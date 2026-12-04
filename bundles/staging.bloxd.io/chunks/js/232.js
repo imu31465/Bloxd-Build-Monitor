@@ -1,61 +1,61 @@
 export const id = 232;
 export const ids = [232];
 export const modules = {
-  36419: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      compilePagePack: () => qs,
-      prefetchCompiler: () => rs,
-      reconcileHint: () => Es
+  36192: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      compilePagePack: () => rF,
+      prefetchCompiler: () => bF,
+      reconcileHint: () => oF
     });
-    var fs = xs(8393),
-      Bs = xs(8428),
-      Gs = xs(4532),
-      Ys = xs(8416),
-      Xs = xs(8421);
+    var KF = IF(8422),
+      sF = IF(8463),
+      AF = IF(4476),
+      uF = IF(8449),
+      iF = IF(8456);
 
-    function rs() {
-      (0, fs.loadPageShaderPackCompiler)()
+    function bF() {
+      (0, KF.loadPageShaderPackCompiler)()
     }
-    async function Es() {
-      const ss = await (0, fs.loadPageShaderPackCompiler)();
-      await (ss ? (0, Bs.reconcileStoredShaderPackHint)(ss) : (0, Bs.forgetShaderPackActiveHint)())
+    async function oF() {
+      const FF = await (0, KF.loadPageShaderPackCompiler)();
+      await (FF ? (0, sF.reconcileStoredShaderPackHint)(FF) : (0, sF.forgetShaderPackActiveHint)())
     }
-    async function qs(ss) {
-      var ds;
-      const xs = await (0, fs.loadPageShaderPackCompiler)();
-      if (!xs) return {
+    async function rF(FF) {
+      var cF;
+      const IF = await (0, KF.loadPageShaderPackCompiler)();
+      if (!IF) return {
         status: "none"
       };
-      const rs = await (0, Xs.withCurrentPreset)(ss, xs);
-      let Es = null;
-      const qs = () => Es ??= xs.K4((0, Bs.storedShaderPackFiles)(rs), (0, Gs.shaderPackTextures)()),
-        Ns = await (0, Ys.f)(rs, xs, qs),
-        Ks = (0, Bs.storedPackOutcome)(Ns, xs);
-      if ("none" === Ks.kind || void 0 !== (null === (ds = ss.validation) || void 0 === ds ? void 0 : ds.failedInGame)) return {
+      const bF = await (0, iF.withCurrentPreset)(FF, IF);
+      let oF = null;
+      const rF = () => oF ??= IF.bZ((0, sF.storedShaderPackFiles)(bF), (0, AF.shaderPackTextures)()),
+        GF = await (0, uF.h)(bF, IF, rF),
+        kF = (0, sF.storedPackOutcome)(GF, IF);
+      if ("none" === kF.kind || void 0 !== (null === (cF = FF.validation) || void 0 === cF ? void 0 : cF.failedInGame)) return {
         status: "none"
       };
-      const ws = qs();
-      if ("blocked" === Ks.kind) return {
+      const QF = rF();
+      if ("blocked" === kF.kind) return {
         status: "blocked",
-        messageKey: Ks.messageKey,
-        variants: 0 === ws.errors.length ? ws.variants : null
+        messageKey: kF.messageKey,
+        variants: 0 === QF.errors.length ? QF.variants : null
       };
-      if (ws.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", ws.errors), {
+      if (QF.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", QF.errors), {
         status: "none"
       };
       const {
-        name: Ls,
-        keepCircleShadows: Vs
-      } = Ns.manifest, Fs = (0, Xs.isShaderPackPreset)(Ns.preset) ? Ns.preset : void 0;
+        name: YF,
+        keepCircleShadows: zF
+      } = GF.manifest, BF = (0, iF.isShaderPackPreset)(GF.preset) ? GF.preset : void 0;
       return {
         status: "active",
         pack: {
-          name: Ls,
-          variants: ws.variants,
-          keepCircleShadows: !0 === Vs,
-          ...Fs && {
-            preset: Fs,
-            presetCopy: Ns
+          name: YF,
+          variants: QF.variants,
+          keepCircleShadows: !0 === zF,
+          ...BF && {
+            preset: BF,
+            presetCopy: GF
           }
         }
       }
@@ -63,4 +63,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

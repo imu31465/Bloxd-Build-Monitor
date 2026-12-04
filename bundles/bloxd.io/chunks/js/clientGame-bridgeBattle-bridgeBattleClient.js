@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  42693: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      default: () => fs
+  42385: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      default: () => KF
     });
-    const fs = function(ss, ds, xs) {
-      let fs;
+    const KF = function(FF, cF, IF) {
+      let KF;
       return {
-        onCreate: ss => {
-          fs = ss
+        onCreate: FF => {
+          KF = FF
         },
-        onPlayerAltAction: (ss, ds, xs, Bs, Gs, Ys) => {
-          Ys && "Mesh" === fs.getEntityType(Ys) && ("Permanent Upgrades" === fs.getEntityName(Ys) ? fs.openShop(ss, !1, "Upgrades") : "Items" === fs.getEntityName(Ys) ? fs.openShop(ss, !1, "Items") : "Prestige" === fs.getEntityName(Ys) && fs.openShop(ss, !1, "Prestige"))
+        onPlayerAltAction: (FF, cF, IF, sF, AF, uF) => {
+          uF && "Mesh" === KF.getEntityType(uF) && ("Permanent Upgrades" === KF.getEntityName(uF) ? KF.openShop(FF, !1, "Upgrades") : "Items" === KF.getEntityName(uF) ? KF.openShop(FF, !1, "Items") : "Prestige" === KF.getEntityName(uF) && KF.openShop(FF, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

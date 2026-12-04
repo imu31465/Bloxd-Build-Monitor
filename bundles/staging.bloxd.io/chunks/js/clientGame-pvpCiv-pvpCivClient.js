@@ -1,22 +1,22 @@
 export const id = 29;
 export const ids = [29];
 export const modules = {
-  43046: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      default: () => fs
+  42743: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      default: () => KF
     });
-    const fs = function(ss, ds, xs) {
-      let fs;
+    const KF = function(FF, cF, IF) {
+      let KF;
       return {
-        onCreate: ss => {
-          fs = ss
+        onCreate: FF => {
+          KF = FF
         },
-        onPlayerAltAction: (ss, ds, xs, Bs, Gs, Ys) => {
-          null !== Ys && "Mesh" === fs.getEntityType(Ys) && "Weaponmaster" === fs.getEntityName(Ys) && fs.openShop(ss, !1, "PvpCivWeapon")
+        onPlayerAltAction: (FF, cF, IF, sF, AF, uF) => {
+          null !== uF && "Mesh" === KF.getEntityType(uF) && "Weaponmaster" === KF.getEntityName(uF) && KF.openShop(FF, !1, "PvpCivWeapon")
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

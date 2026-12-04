@@ -1,291 +1,291 @@
 export const id = 58;
 export const ids = [58, 257];
 export const modules = {
-  36898: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      packDisplayName: () => Vs,
-      packModelMessage: () => Fs,
-      packModelSummary: () => Os,
-      refusedPackModels: () => is
+  36675: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      packDisplayName: () => zF,
+      packModelMessage: () => BF,
+      packModelSummary: () => SF,
+      refusedPackModels: () => JF
     });
-    var fs = xs(36905),
-      Bs = xs(36908);
-    const Gs = "DRACO",
-      Ys = 0,
-      Xs = 1,
-      rs = 0,
-      Es = 1,
-      qs = 32768;
+    var KF = IF(36680),
+      sF = IF(36687);
+    const AF = "DRACO",
+      uF = 0,
+      iF = 1,
+      bF = 0,
+      oF = 1,
+      rF = 32768;
 
-    function Ns(ss) {
-      const ds = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
-      let xs = 0;
-      const fs = () => {
-          if (xs >= ss.byteLength) throw new RangeError("past the stream");
-          return ss[xs++]
+    function GF(FF) {
+      const cF = new DataView(FF.buffer, FF.byteOffset, FF.byteLength);
+      let IF = 0;
+      const KF = () => {
+          if (IF >= FF.byteLength) throw new RangeError("past the stream");
+          return FF[IF++]
         },
-        Bs = () => {
-          if (xs + 4 > ss.byteLength) throw new RangeError("past the stream");
-          const fs = ds.getUint32(xs, !0);
-          return xs += 4, fs
+        sF = () => {
+          if (IF + 4 > FF.byteLength) throw new RangeError("past the stream");
+          const KF = cF.getUint32(IF, !0);
+          return IF += 4, KF
         },
-        Ns = () => {
-          let ss = 0;
-          for (let ds = 0; ds < 35; ds += 7) {
-            const xs = fs();
-            if (ss += (127 & xs) * 2 ** ds, 0 === (128 & xs)) return ss
+        GF = () => {
+          let FF = 0;
+          for (let cF = 0; cF < 35; cF += 7) {
+            const IF = KF();
+            if (FF += (127 & IF) * 2 ** cF, 0 === (128 & IF)) return FF
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let ss = 0; ss < Gs.length; ss++)
-          if (fs() !== Gs.charCodeAt(ss)) return null;
-        const ds = fs(),
-          Ks = fs(),
-          ws = fs(),
-          Ls = fs(),
-          Vs = fs() | fs() << 8;
-        if (2 !== ds) return null;
-        0 !== (Vs & qs) && function(ss, ds, xs) {
-          const fs = () => {
-              ds(xs())
+        for (let FF = 0; FF < AF.length; FF++)
+          if (KF() !== AF.charCodeAt(FF)) return null;
+        const cF = KF(),
+          kF = KF(),
+          QF = KF(),
+          YF = KF(),
+          zF = KF() | KF() << 8;
+        if (2 !== cF) return null;
+        0 !== (zF & rF) && function(FF, cF, IF) {
+          const KF = () => {
+              cF(IF())
             },
-            Bs = () => {
-              let xs = 1,
-                Bs = !0;
-              for (; xs > 0;) {
-                xs--, Bs || fs(), Bs = !1;
-                const Gs = ss();
-                for (let xs = 0; xs < Gs; xs++) fs(), ds(ss());
-                xs += ss()
+            sF = () => {
+              let IF = 1,
+                sF = !0;
+              for (; IF > 0;) {
+                IF--, sF || KF(), sF = !1;
+                const AF = FF();
+                for (let IF = 0; IF < AF; IF++) KF(), cF(FF());
+                IF += FF()
               }
             },
-            Gs = ss();
-          for (let Ys = 0; Ys < Gs; Ys++) ss(), Bs();
-          Bs()
-        }(Ns, (ds => {
-          if (xs + ds > ss.byteLength) throw new RangeError("past the stream");
-          xs += ds
-        }), fs);
-        const Fs = Ks < 2 ? Bs : Ns;
-        if (ws === Ys) return {
+            AF = FF();
+          for (let uF = 0; uF < AF; uF++) FF(), sF();
+          sF()
+        }(GF, (cF => {
+          if (IF + cF > FF.byteLength) throw new RangeError("past the stream");
+          IF += cF
+        }), KF);
+        const BF = kF < 2 ? sF : GF;
+        if (QF === uF) return {
           faces: 0,
-          vertices: Bs(),
-          minor: Ks
+          vertices: sF(),
+          minor: kF
         };
-        if (ws !== Xs) return null;
-        if (Ls === rs) {
+        if (QF !== iF) return null;
+        if (YF === bF) {
           return {
-            faces: Fs(),
-            vertices: Fs(),
-            minor: Ks
+            faces: BF(),
+            vertices: BF(),
+            minor: kF
           }
         }
-        if (Ls !== Es) return null;
-        fs(), Ks < 2 && Ns();
-        const is = Ns();
+        if (YF !== oF) return null;
+        KF(), kF < 2 && GF();
+        const JF = GF();
         return {
-          faces: Ns(),
-          vertices: is,
-          minor: Ks
+          faces: GF(),
+          vertices: JF,
+          minor: kF
         }
       } catch {
         return null
       }
     }
 
-    function Ks(ss, ds, xs) {
-      var fs, Bs;
-      if (null === (fs = null === (Bs = ss.extensionsUsed) || void 0 === Bs ? void 0 : Bs.includes("KHR_draco_mesh_compression")) || void 0 === fs || !fs) return null;
-      for (const Vs of null !== (Gs = ss.meshes) && void 0 !== Gs ? Gs : []) {
-        var Gs;
-        for (const fs of Vs.primitives) {
-          var Ys, Xs, rs, Es, qs, Ks;
-          const Bs = null === (Ys = fs.extensions) || void 0 === Ys ? void 0 : Ys.KHR_draco_mesh_compression;
-          if ("object" !== typeof Bs || null === Bs) continue;
-          const Gs = null === (Xs = ss.bufferViews) || void 0 === Xs ? void 0 : Xs[Bs.bufferView];
-          if (null === ds || void 0 === Gs) return ws;
-          const Vs = null !== (rs = Gs.byteOffset) && void 0 !== rs ? rs : 0,
-            Fs = Ns(ds.subarray(Vs, Vs + Gs.byteLength));
-          if (null === Fs && !xs) continue;
-          const is = null !== (Es = ss.accessors) && void 0 !== Es ? Es : [],
-            Os = null === (qs = is[fs.attributes.POSITION]) || void 0 === qs ? void 0 : qs.count,
-            ps = void 0 === fs.indices ? 0 : null === (Ks = is[fs.indices]) || void 0 === Ks ? void 0 : Ks.count;
-          if (null === Fs || void 0 === Os || void 0 === ps || 3 * Fs.faces !== ps || Fs.vertices > Os) return ws;
-          if (xs && Fs.minor < 2) return Ls
+    function kF(FF, cF, IF) {
+      var KF, sF;
+      if (null === (KF = null === (sF = FF.extensionsUsed) || void 0 === sF ? void 0 : sF.includes("KHR_draco_mesh_compression")) || void 0 === KF || !KF) return null;
+      for (const zF of null !== (AF = FF.meshes) && void 0 !== AF ? AF : []) {
+        var AF;
+        for (const KF of zF.primitives) {
+          var uF, iF, bF, oF, rF, kF;
+          const sF = null === (uF = KF.extensions) || void 0 === uF ? void 0 : uF.KHR_draco_mesh_compression;
+          if ("object" !== typeof sF || null === sF) continue;
+          const AF = null === (iF = FF.bufferViews) || void 0 === iF ? void 0 : iF[sF.bufferView];
+          if (null === cF || void 0 === AF) return QF;
+          const zF = null !== (bF = AF.byteOffset) && void 0 !== bF ? bF : 0,
+            BF = GF(cF.subarray(zF, zF + AF.byteLength));
+          if (null === BF && !IF) continue;
+          const JF = null !== (oF = FF.accessors) && void 0 !== oF ? oF : [],
+            SF = null === (rF = JF[KF.attributes.POSITION]) || void 0 === rF ? void 0 : rF.count,
+            VF = void 0 === KF.indices ? 0 : null === (kF = JF[KF.indices]) || void 0 === kF ? void 0 : kF.count;
+          if (null === BF || void 0 === SF || void 0 === VF || 3 * BF.faces !== VF || BF.vertices > SF) return QF;
+          if (IF && BF.minor < 2) return YF
         }
       }
       return null
     }
-    const ws = "has a Draco stream whose counts don't match its accessors",
-      Ls = "has a Draco stream too old to decode: export it again";
+    const QF = "has a Draco stream whose counts don't match its accessors",
+      YF = "has a Draco stream too old to decode: export it again";
 
-    function Vs(ss) {
-      var ds;
-      return null !== (ds = ss.name) && void 0 !== ds ? ds : ss.fromFolderName || ss.id
+    function zF(FF) {
+      var cF;
+      return null !== (cF = FF.name) && void 0 !== cF ? cF : FF.fromFolderName || FF.id
     }
 
-    function Fs(ss, ds, xs) {
-      return `Texture pack "${ss}": model "${ds}" was not loaded because it ${xs}. The default model is used instead.`
+    function BF(FF, cF, IF) {
+      return `Texture pack "${FF}": model "${cF}" was not loaded because it ${IF}. The default model is used instead.`
     }
 
-    function is(ss, ds, xs) {
+    function JF(FF, cF, IF) {
       let {
-        strictDraco: Gs = !1
+        strictDraco: AF = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Ys = {};
-      for (const [Xs, rs] of Object.entries(ds)) {
-        let ds;
-        if (rs.startsWith("data:")) try {
-          const ss = new Uint8Array((0, Bs.r)(rs));
-          if (ds = (0, fs.c)(ss), null === ds) {
+      const uF = {};
+      for (const [iF, bF] of Object.entries(cF)) {
+        let cF;
+        if (bF.startsWith("data:")) try {
+          const FF = new Uint8Array((0, sF.p)(bF));
+          if (cF = (0, KF.e)(FF), null === cF) {
             const {
-              json: xs,
-              bin: fs
-            } = (0, Bs.z)(ss);
-            ds = Ks(xs, fs, Gs)
+              json: IF,
+              bin: KF
+            } = (0, sF.v)(FF);
+            cF = kF(IF, KF, AF)
           }
         } catch {
-          ds = "is not a binary glTF 2.0 file"
-        } else ds = "loads data from outside the file";
-        ds && (Ys[Xs] = ds, xs && console.warn(Fs(ss, Xs, ds)))
+          cF = "is not a binary glTF 2.0 file"
+        } else cF = "loads data from outside the file";
+        cF && (uF[iF] = cF, IF && console.warn(BF(FF, iF, cF)))
       }
-      return Ys
+      return uF
     }
 
-    function Os(ss, ds) {
-      const xs = Object.keys(ds);
-      if (0 === xs.length) return null;
-      if (1 === xs.length) return Fs(ss, xs[0], ds[xs[0]]);
-      const fs = xs.map((ss => `"${ss}" ${ds[ss]}`)).join("; ");
-      return `Texture pack "${ss}": ${xs.length} models were not loaded (${fs}). The default models are used instead.`
+    function SF(FF, cF) {
+      const IF = Object.keys(cF);
+      if (0 === IF.length) return null;
+      if (1 === IF.length) return BF(FF, IF[0], cF[IF[0]]);
+      const KF = IF.map((FF => `"${FF}" ${cF[FF]}`)).join("; ");
+      return `Texture pack "${FF}": ${IF.length} models were not loaded (${KF}). The default models are used instead.`
     }
   },
-  67381: (ss, ds, xs) => {
-    xs.d(ds, {
-      packAssets: () => is
+  67283: (FF, cF, IF) => {
+    IF.d(cF, {
+      packAssets: () => JF
     });
-    var fs = xs(2732),
-      Bs = xs(2713),
-      Gs = xs(36898),
-      Ys = xs(5098),
-      Xs = xs(5127);
+    var KF = IF(2639),
+      sF = IF(2623),
+      AF = IF(36675),
+      uF = IF(5025),
+      iF = IF(5045);
 
-    function rs(ss, ds, xs, fs) {
-      const Bs = `${(0,Ys.d)(ss,ds)}|sheets${xs}`;
-      return fs === Xs.d ? Bs : `${Bs}|layers${fs}`
+    function bF(FF, cF, IF, KF) {
+      const sF = `${(0,uF.c)(FF,cF)}|sheets${IF}`;
+      return KF === iF.e ? sF : `${sF}|layers${KF}`
     }
-    var Es = xs(5132),
-      qs = xs(5069),
-      Ns = xs(5058),
-      Ks = xs(5100);
-    var ws = xs(57516);
-    const Ls = 256;
-    let Vs = null,
-      Fs = null;
+    var oF = IF(5047),
+      rF = IF(4994),
+      GF = IF(4986),
+      kF = IF(5027);
+    var QF = IF(57449);
+    const YF = 256;
+    let zF = null,
+      BF = null;
 
-    function is(ss) {
-      var ds;
-      let xs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xs.d;
-      if ((null === (ds = Vs) || void 0 === ds ? void 0 : ds.pack) === ss.pack && Vs.maxLayerWidth === xs) return Vs.assets;
-      const is = (0, ws.c)(ss.pack, (0, ws.g)(ss));
-      if (null === is || !(0, Bs.d)(is)) return Promise.resolve(null);
-      const ps = async function(ss, ds, xs) {
-        var ws;
-        const Vs = null !== (ws = ss.textureOverrides) && void 0 !== ws ? ws : {},
+    function JF(FF) {
+      var cF;
+      let IF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : iF.e;
+      if ((null === (cF = zF) || void 0 === cF ? void 0 : cF.pack) === FF.pack && zF.maxLayerWidth === IF) return zF.assets;
+      const JF = (0, QF.e)(FF.pack, (0, QF.k)(FF));
+      if (null === JF || !(0, sF.c)(JF)) return Promise.resolve(null);
+      const VF = async function(FF, cF, IF) {
+        var QF;
+        const zF = null !== (QF = FF.textureOverrides) && void 0 !== QF ? QF : {},
           {
-            id: is,
-            version: ps
-          } = ss.metaData,
-          us = ds && is !== fs.m.CUSTOM,
-          gs = {};
-        us && (Fs = gs);
-        let es, Rs, Ss = us ? await async function(ss, ds, xs, fs) {
-          const Bs = rs(ss, ds, xs, Xs.d),
-            Gs = rs(ss, ds, xs, fs),
-            Es = await (0, Ys.g)((ss => ss === Bs || ss === Gs));
-          return null !== Es && (fs === Xs.d || Es.blockAtlasWidth <= fs) ? Es : null
-        }(is, ps, Ls, xs): null;
-        if (null === Ss) {
+            id: JF,
+            version: VF
+          } = FF.metaData,
+          tF = cF && JF !== KF.o.CUSTOM,
+          RF = {};
+        tF && (BF = RF);
+        let pF, fF, MF = tF ? await async function(FF, cF, IF, KF) {
+          const sF = bF(FF, cF, IF, iF.e),
+            AF = bF(FF, cF, IF, KF),
+            oF = await (0, uF.j)((FF => FF === sF || FF === AF));
+          return null !== oF && (KF === iF.e || oF.blockAtlasWidth <= KF) ? oF : null
+        }(JF, VF, YF, IF): null;
+        if (null === MF) {
           const {
-            blockMetadata: ss,
-            getDefaultTexture: ds,
-            textureNameToIndex: Gs
-          } = await (0, Bs.i)(), Xs = (0, qs.e)(ss, ((ss, xs) => ({
-            url: Os(Vs, ds, ss, "block" === xs ? Ns.e.BLOCK : Ns.e.ITEM)
-          }))), Es = await
-          function(ss, ds, xs, fs, Bs, Gs) {
-            return (0, Ks.d)((Ys => Ys.WasmTextureWorker.generateRequired(ss, ds, xs, fs, Bs, Gs)))
-          }(ss, Gs, Xs, is === fs.d, xs, Ls), ws = Es.assets;
-          Ss = {
-            ...ws,
+            blockMetadata: FF,
+            getDefaultTexture: cF,
+            textureNameToIndex: AF
+          } = await (0, sF.h)(), iF = (0, rF.d)(FF, ((FF, IF) => ({
+            url: SF(zF, cF, FF, "block" === IF ? GF.h.BLOCK : GF.h.ITEM)
+          }))), oF = await
+          function(FF, cF, IF, KF, sF, AF) {
+            return (0, kF.e)((uF => uF.WasmTextureWorker.generateRequired(FF, cF, IF, KF, sF, AF)))
+          }(FF, AF, iF, JF === KF.d, IF, YF), QF = oF.assets;
+          MF = {
+            ...QF,
             averageColors: {}
-          }, es = Es.averageColors(), us && (Rs = es.then((async ss => {
-            null !== ss && Fs === gs && await
-            function(ss, ds, xs, fs, Bs) {
-              return (0, Ys.l)(rs(ss, ds, fs, Bs), xs)
-            }(is, ps, {
-              ...ws,
-              averageColors: ss
-            }, Ls, Es.layerCap)
+          }, pF = oF.averageColors(), tF && (fF = pF.then((async FF => {
+            null !== FF && BF === RF && await
+            function(FF, cF, IF, KF, sF) {
+              return (0, uF.n)(bF(FF, cF, KF, sF), IF)
+            }(JF, VF, {
+              ...QF,
+              averageColors: FF
+            }, YF, oF.layerCap)
           })))
         }
-        return function(ss, ds) {
-          var xs, fs;
-          let Bs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Xs = ss.averageColors, 0 === Object.keys(null !== Xs && void 0 !== Xs ? Xs : {}).length ? null : ss.averageColors)),
-            Ys = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var Xs;
-          const rs = null !== (xs = ds.textureOverrides) && void 0 !== xs ? xs : {},
-            qs = null !== (fs = ds.modelOverrides) && void 0 !== fs ? fs : {},
-            Ns = 0 === Object.keys(qs).length ? {} : (0, Gs.refusedPackModels)((0, Gs.packDisplayName)(ds.metaData), qs, !0, {
+        return function(FF, cF) {
+          var IF, KF;
+          let sF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((iF = FF.averageColors, 0 === Object.keys(null !== iF && void 0 !== iF ? iF : {}).length ? null : FF.averageColors)),
+            uF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var iF;
+          const bF = null !== (IF = cF.textureOverrides) && void 0 !== IF ? IF : {},
+            rF = null !== (KF = cF.modelOverrides) && void 0 !== KF ? KF : {},
+            GF = 0 === Object.keys(rF).length ? {} : (0, AF.refusedPackModels)((0, AF.packDisplayName)(cF.metaData), rF, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: Ks,
-              rotatedBlockTextures: ws
-            } = ss,
-            Ls = ss => {
-              var ds, xs;
-              return null !== (ds = null !== (xs = Ks[ss]) && void 0 !== xs ? xs : ws[ss]) && void 0 !== ds ? ds : null
+              animatedBlockTextures: kF,
+              rotatedBlockTextures: QF
+            } = FF,
+            YF = FF => {
+              var cF, IF;
+              return null !== (cF = null !== (IF = kF[FF]) && void 0 !== IF ? IF : QF[FF]) && void 0 !== cF ? cF : null
             };
           return {
             terrain: {
-              atlasSheets: ss.blockAtlasArr,
-              texture: Ls
+              atlasSheets: FF.blockAtlasArr,
+              texture: YF
             },
-            sheetPixels: [...ss.blockAtlasPixels],
-            heldUntil: Ys,
-            sheetLayout: ss.imagesPerAtlas,
-            sheetWidth: ss.blockAtlasWidth,
-            armourAtlasUrl: ss.armourAtlas,
-            texture: ss => {
-              var ds, xs;
-              return null !== (ds = null !== (xs = Ls(ss)) && void 0 !== xs ? xs : (0, Es.d)(rs, ss)) && void 0 !== ds ? ds : null
+            sheetPixels: [...FF.blockAtlasPixels],
+            heldUntil: uF,
+            sheetLayout: FF.imagesPerAtlas,
+            sheetWidth: FF.blockAtlasWidth,
+            armourAtlasUrl: FF.armourAtlas,
+            texture: FF => {
+              var cF, IF;
+              return null !== (cF = null !== (IF = YF(FF)) && void 0 !== IF ? IF : (0, oF.b)(bF, FF)) && void 0 !== cF ? cF : null
             },
-            model: ss => void 0 === Ns[ss] && qs[ss] || null,
-            averageColours: Bs
+            model: FF => void 0 === GF[FF] && rF[FF] || null,
+            averageColours: sF
           }
-        }(Ss, ss, es, Rs)
-      }(is, null === ss.gameSource, xs), us = {
-        pack: ss.pack,
-        maxLayerWidth: xs,
-        assets: ps
+        }(MF, FF, pF, fF)
+      }(JF, null === FF.gameSource, IF), tF = {
+        pack: FF.pack,
+        maxLayerWidth: IF,
+        assets: VF
       };
-      return Vs = us, ps.catch((() => {
-        Vs === us && (Vs = null)
-      })), ps
+      return zF = tF, VF.catch((() => {
+        zF === tF && (zF = null)
+      })), VF
     }
 
-    function Os(ss, ds, fs, Bs) {
-      const Gs = (0, Es.d)(ss, fs);
-      if (Gs) return Gs;
+    function SF(FF, cF, KF, sF) {
+      const AF = (0, oF.b)(FF, KF);
+      if (AF) return AF;
       try {
-        return ds(fs, Bs).url
+        return cF(KF, sF).url
       } catch {
-        return xs(5182)
+        return IF(5088)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

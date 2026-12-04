@@ -1,369 +1,573 @@
 export const id = 325;
 export const ids = [325];
 export const modules = {
-  56500: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => fs
+  43926: (FF, cF, IF) => {
+    IF.d(cF, {
+      b: () => fF,
+      e: () => RF,
+      g: () => VF,
+      i: () => tF,
+      l: () => SF,
+      o: () => JF
     });
-    class fs {}
-    fs.AUTOSAMPLERSUFFIX = "Sampler", fs.DISABLEUA = "#define DISABLE_UNIFORMITY_ANALYSIS", fs.ALPHA_DISABLE = 0, fs.ALPHA_ADD = 1, fs.ALPHA_COMBINE = 2, fs.ALPHA_SUBTRACT = 3, fs.ALPHA_MULTIPLY = 4, fs.ALPHA_MAXIMIZED = 5, fs.ALPHA_ONEONE = 6, fs.ALPHA_PREMULTIPLIED = 7, fs.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, fs.ALPHA_INTERPOLATE = 9, fs.ALPHA_SCREENMODE = 10, fs.ALPHA_ONEONE_ONEONE = 11, fs.ALPHA_ALPHATOCOLOR = 12, fs.ALPHA_REVERSEONEMINUS = 13, fs.ALPHA_SRC_DSTONEMINUSSRCALPHA = 14, fs.ALPHA_ONEONE_ONEZERO = 15, fs.ALPHA_EXCLUSION = 16, fs.ALPHA_LAYER_ACCUMULATE = 17, fs.ALPHA_MIN = 18, fs.ALPHA_MAX = 19, fs.ALPHA_DUAL_SRC0_ADD_SRC1xDST = 20, fs.ALPHA_REPLACE_COLOR = 21, fs.ALPHA_EQUATION_ADD = 0, fs.ALPHA_EQUATION_SUBSTRACT = 1, fs.ALPHA_EQUATION_REVERSE_SUBTRACT = 2, fs.ALPHA_EQUATION_MAX = 3, fs.ALPHA_EQUATION_MIN = 4, fs.ALPHA_EQUATION_DARKEN = 5, fs.DELAYLOADSTATE_NONE = 0, fs.DELAYLOADSTATE_LOADED = 1, fs.DELAYLOADSTATE_LOADING = 2, fs.DELAYLOADSTATE_NOTLOADED = 4, fs.NEVER = 512, fs.ALWAYS = 519, fs.LESS = 513, fs.EQUAL = 514, fs.LEQUAL = 515, fs.GREATER = 516, fs.GEQUAL = 518, fs.NOTEQUAL = 517, fs.KEEP = 7680, fs.ZERO = 0, fs.REPLACE = 7681, fs.INCR = 7682, fs.DECR = 7683, fs.INVERT = 5386, fs.INCR_WRAP = 34055, fs.DECR_WRAP = 34056, fs.TEXTURE_CLAMP_ADDRESSMODE = 0, fs.TEXTURE_WRAP_ADDRESSMODE = 1, fs.TEXTURE_MIRROR_ADDRESSMODE = 2, fs.TEXTURE_REPETITION_NONE = 0, fs.TEXTURE_REPETITION_NOISE_BLEND = 1, fs.TEXTURE_REPETITION_HEX_TILING = 2, fs.TEXTURE_REPETITION_TILE_RANDOMIZATION = 3, fs.TEXTURE_REPETITION_VORONOI_BOMBING = 4, fs.TEXTURE_CREATIONFLAG_STORAGE = 1, fs.TEXTUREFORMAT_ALPHA = 0, fs.TEXTUREFORMAT_LUMINANCE = 1, fs.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, fs.TEXTUREFORMAT_RGB = 4, fs.TEXTUREFORMAT_RGBA = 5, fs.TEXTUREFORMAT_RED = 6, fs.TEXTUREFORMAT_R = 6, fs.TEXTUREFORMAT_R16_UNORM = 33322, fs.TEXTUREFORMAT_RG16_UNORM = 33324, fs.TEXTUREFORMAT_RGB16_UNORM = 32852, fs.TEXTUREFORMAT_RGBA16_UNORM = 32859, fs.TEXTUREFORMAT_R16_SNORM = 36760, fs.TEXTUREFORMAT_RG16_SNORM = 36761, fs.TEXTUREFORMAT_RGB16_SNORM = 36762, fs.TEXTUREFORMAT_RGBA16_SNORM = 36763, fs.TEXTUREFORMAT_RG = 7, fs.TEXTUREFORMAT_RED_INTEGER = 8, fs.TEXTUREFORMAT_R_INTEGER = 8, fs.TEXTUREFORMAT_RG_INTEGER = 9, fs.TEXTUREFORMAT_RGB_INTEGER = 10, fs.TEXTUREFORMAT_RGBA_INTEGER = 11, fs.TEXTUREFORMAT_BGRA = 12, fs.TEXTUREFORMAT_DEPTH24_STENCIL8 = 13, fs.TEXTUREFORMAT_DEPTH32_FLOAT = 14, fs.TEXTUREFORMAT_DEPTH16 = 15, fs.TEXTUREFORMAT_DEPTH24 = 16, fs.TEXTUREFORMAT_DEPTH24UNORM_STENCIL8 = 17, fs.TEXTUREFORMAT_DEPTH32FLOAT_STENCIL8 = 18, fs.TEXTUREFORMAT_STENCIL8 = 19, fs.TEXTUREFORMAT_UNDEFINED = 4294967295, fs.TEXTUREFORMAT_COMPRESSED_RGBA_BPTC_UNORM = 36492, fs.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_BPTC_UNORM = 36493, fs.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_UNSIGNED_FLOAT = 36495, fs.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_SIGNED_FLOAT = 36494, fs.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT5 = 33779, fs.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = 35919, fs.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT3 = 33778, fs.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT3_EXT = 35918, fs.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT1 = 33777, fs.TEXTUREFORMAT_COMPRESSED_RGB_S3TC_DXT1 = 33776, fs.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = 35917, fs.TEXTUREFORMAT_COMPRESSED_SRGB_S3TC_DXT1_EXT = 35916, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_4x4 = 37808, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x4 = 37809, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x5 = 37810, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x5 = 37811, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x6 = 37812, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x5 = 37813, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x6 = 37814, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x8 = 37815, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x5 = 37816, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x6 = 37817, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x8 = 37818, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x10 = 37819, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x10 = 37820, fs.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x12 = 37821, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = 37840, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = 37841, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = 37842, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = 37843, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = 37844, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = 37845, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = 37846, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = 37847, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = 37848, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = 37849, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = 37850, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = 37851, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = 37852, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = 37853, fs.TEXTUREFORMAT_COMPRESSED_RGB_ETC1_WEBGL = 36196, fs.TEXTUREFORMAT_COMPRESSED_RGB8_ETC2 = 37492, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ETC2 = 37493, fs.TEXTUREFORMAT_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37494, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37495, fs.TEXTUREFORMAT_COMPRESSED_RGBA8_ETC2_EAC = 37496, fs.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = 37497, fs.TEXTURETYPE_UNSIGNED_BYTE = 0, fs.TEXTURETYPE_UNSIGNED_INT = 0, fs.TEXTURETYPE_FLOAT = 1, fs.TEXTURETYPE_HALF_FLOAT = 2, fs.TEXTURETYPE_BYTE = 3, fs.TEXTURETYPE_SHORT = 4, fs.TEXTURETYPE_UNSIGNED_SHORT = 5, fs.TEXTURETYPE_INT = 6, fs.TEXTURETYPE_UNSIGNED_INTEGER = 7, fs.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, fs.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, fs.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, fs.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, fs.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, fs.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, fs.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, fs.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, fs.TEXTURETYPE_UNDEFINED = 16, fs.TEXTURE_2D = 3553, fs.TEXTURE_2D_ARRAY = 35866, fs.TEXTURE_CUBE_MAP = 34067, fs.TEXTURE_CUBE_MAP_ARRAY = 3735928559, fs.TEXTURE_3D = 32879, fs.TEXTURE_NEAREST_SAMPLINGMODE = 1, fs.TEXTURE_NEAREST_NEAREST = 1, fs.TEXTURE_BILINEAR_SAMPLINGMODE = 2, fs.TEXTURE_LINEAR_LINEAR = 2, fs.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, fs.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, fs.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, fs.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, fs.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, fs.TEXTURE_NEAREST_LINEAR = 7, fs.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, fs.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, fs.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, fs.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, fs.TEXTURE_LINEAR_NEAREST = 12, fs.TEXTURE_EXPLICIT_MODE = 0, fs.TEXTURE_SPHERICAL_MODE = 1, fs.TEXTURE_PLANAR_MODE = 2, fs.TEXTURE_CUBIC_MODE = 3, fs.TEXTURE_PROJECTION_MODE = 4, fs.TEXTURE_SKYBOX_MODE = 5, fs.TEXTURE_INVCUBIC_MODE = 6, fs.TEXTURE_EQUIRECTANGULAR_MODE = 7, fs.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, fs.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, fs.TEXTURE_FILTERING_QUALITY_OFFLINE = 4096, fs.TEXTURE_FILTERING_QUALITY_HIGH = 64, fs.TEXTURE_FILTERING_QUALITY_MEDIUM = 16, fs.TEXTURE_FILTERING_QUALITY_LOW = 8, fs.SCALEMODE_FLOOR = 1, fs.SCALEMODE_NEAREST = 2, fs.SCALEMODE_CEILING = 3, fs.MATERIAL_TextureDirtyFlag = 1, fs.MATERIAL_LightDirtyFlag = 2, fs.MATERIAL_FresnelDirtyFlag = 4, fs.MATERIAL_AttributesDirtyFlag = 8, fs.MATERIAL_MiscDirtyFlag = 16, fs.MATERIAL_PrePassDirtyFlag = 32, fs.MATERIAL_ImageProcessingDirtyFlag = 64, fs.MATERIAL_AllDirtyFlag = 127, fs.MATERIAL_TriangleFillMode = 0, fs.MATERIAL_WireFrameFillMode = 1, fs.MATERIAL_PointFillMode = 2, fs.MATERIAL_PointListDrawMode = 3, fs.MATERIAL_LineListDrawMode = 4, fs.MATERIAL_LineLoopDrawMode = 5, fs.MATERIAL_LineStripDrawMode = 6, fs.MATERIAL_TriangleStripDrawMode = 7, fs.MATERIAL_TriangleFanDrawMode = 8, fs.MATERIAL_ClockWiseSideOrientation = 0, fs.MATERIAL_CounterClockWiseSideOrientation = 1, fs.MATERIAL_DIFFUSE_MODEL_E_OREN_NAYAR = 0, fs.MATERIAL_DIFFUSE_MODEL_BURLEY = 1, fs.MATERIAL_DIFFUSE_MODEL_LAMBERT = 2, fs.MATERIAL_DIFFUSE_MODEL_LEGACY = 3, fs.MATERIAL_DIELECTRIC_SPECULAR_MODEL_GLTF = 0, fs.MATERIAL_DIELECTRIC_SPECULAR_MODEL_OPENPBR = 1, fs.MATERIAL_CONDUCTOR_SPECULAR_MODEL_GLTF = 0, fs.MATERIAL_CONDUCTOR_SPECULAR_MODEL_OPENPBR = 1, fs.ACTION_NothingTrigger = 0, fs.ACTION_OnPickTrigger = 1, fs.ACTION_OnLeftPickTrigger = 2, fs.ACTION_OnRightPickTrigger = 3, fs.ACTION_OnCenterPickTrigger = 4, fs.ACTION_OnPickDownTrigger = 5, fs.ACTION_OnDoublePickTrigger = 6, fs.ACTION_OnPickUpTrigger = 7, fs.ACTION_OnPickOutTrigger = 16, fs.ACTION_OnLongPressTrigger = 8, fs.ACTION_OnPointerOverTrigger = 9, fs.ACTION_OnPointerOutTrigger = 10, fs.ACTION_OnEveryFrameTrigger = 11, fs.ACTION_OnIntersectionEnterTrigger = 12, fs.ACTION_OnIntersectionExitTrigger = 13, fs.ACTION_OnKeyDownTrigger = 14, fs.ACTION_OnKeyUpTrigger = 15, fs.PARTICLES_BILLBOARDMODE_Y = 2, fs.PARTICLES_BILLBOARDMODE_ALL = 7, fs.PARTICLES_BILLBOARDMODE_STRETCHED = 8, fs.PARTICLES_BILLBOARDMODE_STRETCHED_LOCAL = 9, fs.MESHES_CULLINGSTRATEGY_STANDARD = 0, fs.MESHES_CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, fs.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, fs.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, fs.SCENELOADER_NO_LOGGING = 0, fs.SCENELOADER_MINIMAL_LOGGING = 1, fs.SCENELOADER_SUMMARY_LOGGING = 2, fs.SCENELOADER_DETAILED_LOGGING = 3, fs.PREPASS_IRRADIANCE_LEGACY_TEXTURE_TYPE = 0, fs.PREPASS_POSITION_TEXTURE_TYPE = 1, fs.PREPASS_VELOCITY_TEXTURE_TYPE = 2, fs.PREPASS_REFLECTIVITY_TEXTURE_TYPE = 3, fs.PREPASS_COLOR_TEXTURE_TYPE = 4, fs.PREPASS_DEPTH_TEXTURE_TYPE = 5, fs.PREPASS_NORMAL_TEXTURE_TYPE = 6, fs.PREPASS_ALBEDO_SQRT_TEXTURE_TYPE = 7, fs.PREPASS_WORLD_NORMAL_TEXTURE_TYPE = 8, fs.PREPASS_LOCAL_POSITION_TEXTURE_TYPE = 9, fs.PREPASS_SCREENSPACE_DEPTH_TEXTURE_TYPE = 10, fs.PREPASS_VELOCITY_LINEAR_TEXTURE_TYPE = 11, fs.PREPASS_ALBEDO_TEXTURE_TYPE = 12, fs.PREPASS_NORMALIZED_VIEW_DEPTH_TEXTURE_TYPE = 13, fs.PREPASS_IRRADIANCE_TEXTURE_TYPE = 14, fs.PREPASS_OBJECT_ID_TEXTURE_TYPE = 15, fs.PREPASS_MESH_BLEND_TAG_TEXTURE_TYPE = 16, fs.BUFFER_CREATIONFLAG_READ = 1, fs.BUFFER_CREATIONFLAG_WRITE = 2, fs.BUFFER_CREATIONFLAG_READWRITE = 3, fs.BUFFER_CREATIONFLAG_UNIFORM = 4, fs.BUFFER_CREATIONFLAG_VERTEX = 8, fs.BUFFER_CREATIONFLAG_INDEX = 16, fs.BUFFER_CREATIONFLAG_STORAGE = 32, fs.BUFFER_CREATIONFLAG_INDIRECT = 64, fs.RENDERPASS_MAIN = 0, fs.INPUT_ALT_KEY = 18, fs.INPUT_CTRL_KEY = 17, fs.INPUT_META_KEY1 = 91, fs.INPUT_META_KEY2 = 92, fs.INPUT_META_KEY3 = 93, fs.INPUT_SHIFT_KEY = 16, fs.SNAPSHOTRENDERING_STANDARD = 0, fs.SNAPSHOTRENDERING_FAST = 1, fs.PERSPECTIVE_CAMERA = 0, fs.ORTHOGRAPHIC_CAMERA = 1, fs.FOVMODE_VERTICAL_FIXED = 0, fs.FOVMODE_HORIZONTAL_FIXED = 1, fs.RIG_MODE_NONE = 0, fs.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, fs.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, fs.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, fs.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, fs.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, fs.RIG_MODE_VR = 20, fs.RIG_MODE_CUSTOM = 22, fs.MAX_SUPPORTED_UV_SETS = 6, fs.GL_ALPHA_EQUATION_ADD = 32774, fs.GL_ALPHA_EQUATION_MIN = 32775, fs.GL_ALPHA_EQUATION_MAX = 32776, fs.GL_ALPHA_EQUATION_SUBTRACT = 32778, fs.GL_ALPHA_EQUATION_REVERSE_SUBTRACT = 32779, fs.GL_ALPHA_FUNCTION_SRC = 768, fs.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_COLOR = 769, fs.GL_ALPHA_FUNCTION_SRC_ALPHA = 770, fs.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_ALPHA = 771, fs.GL_ALPHA_FUNCTION_DST_ALPHA = 772, fs.GL_ALPHA_FUNCTION_ONE_MINUS_DST_ALPHA = 773, fs.GL_ALPHA_FUNCTION_DST_COLOR = 774, fs.GL_ALPHA_FUNCTION_ONE_MINUS_DST_COLOR = 775, fs.GL_ALPHA_FUNCTION_SRC_ALPHA_SATURATED = 776, fs.GL_ALPHA_FUNCTION_CONSTANT_COLOR = 32769, fs.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_COLOR = 32770, fs.GL_ALPHA_FUNCTION_CONSTANT_ALPHA = 32771, fs.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_ALPHA = 32772, fs.GL_ALPHA_FUNCTION_SRC1_COLOR = 35065, fs.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_COLOR = 35066, fs.GL_ALPHA_FUNCTION_SRC1_ALPHA = 34185, fs.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_ALPHA = 35067, fs.SnippetUrl = "https://snippet.babylonjs.com", fs.FOGMODE_NONE = 0, fs.FOGMODE_EXP = 1, fs.FOGMODE_EXP2 = 2, fs.FOGMODE_LINEAR = 3, fs.BYTE = 5120, fs.UNSIGNED_BYTE = 5121, fs.SHORT = 5122, fs.UNSIGNED_SHORT = 5123, fs.INT = 5124, fs.UNSIGNED_INT = 5125, fs.FLOAT = 5126, fs.HALF_FLOAT = 5131, fs.PositionKind = "position", fs.NormalKind = "normal", fs.TangentKind = "tangent", fs.UVKind = "uv", fs.UV2Kind = "uv2", fs.UV3Kind = "uv3", fs.UV4Kind = "uv4", fs.UV5Kind = "uv5", fs.UV6Kind = "uv6", fs.ColorKind = "color", fs.ColorInstanceKind = "instanceColor", fs.MatricesIndicesKind = "matricesIndices", fs.MatricesWeightsKind = "matricesWeights", fs.MatricesIndicesExtraKind = "matricesIndicesExtra", fs.MatricesWeightsExtraKind = "matricesWeightsExtra", fs.ANIMATIONTYPE_FLOAT = 0, fs.ANIMATIONTYPE_VECTOR3 = 1, fs.ANIMATIONTYPE_QUATERNION = 2, fs.ANIMATIONTYPE_MATRIX = 3, fs.ANIMATIONTYPE_COLOR3 = 4, fs.ANIMATIONTYPE_COLOR4 = 7, fs.ANIMATIONTYPE_VECTOR2 = 5, fs.ANIMATIONTYPE_SIZE = 6, fs.ShadowMinZ = 0, fs.ShadowMaxZ = 1e4, fs.OUTLINELAYER_SAMPLING_TRIDIRECTIONAL = 0, fs.OUTLINELAYER_SAMPLING_OCTADIRECTIONAL = 1
-  },
-  56472: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => rs
-    });
-    var fs = xs(43720),
-      Bs = xs(43723),
-      Gs = xs(40273),
-      Ys = xs(43974),
-      Xs = xs(43935);
-    let rs = (() => {
-      var ss;
-      let ds, xs, rs, Es, qs = Ys.e,
-        Ns = [];
-      return ss = class extends qs {
-        constructor() {
-          super(...arguments), this._position = (0, fs.l)(this, Ns), this._needProjectionMatrixCompute = !0, this._viewMatrix = Gs.d.Identity(), this._projectionMatrix = Gs.d.Identity()
-        }
-        _setPosition(ss) {
-          this._position = ss
-        }
-        get position() {
-          return this._position
-        }
-        set position(ss) {
-          this._setPosition(ss)
-        }
-        _setDirection(ss) {
-          this._direction = ss
-        }
-        get direction() {
-          return this._direction
-        }
-        set direction(ss) {
-          this._setDirection(ss)
-        }
-        get shadowMinZ() {
-          return this._shadowMinZ
-        }
-        set shadowMinZ(ss) {
-          this._shadowMinZ = ss, this.forceProjectionMatrixCompute()
-        }
-        get shadowMaxZ() {
-          return this._shadowMaxZ
-        }
-        set shadowMaxZ(ss) {
-          this._shadowMaxZ = ss, this.forceProjectionMatrixCompute()
-        }
-        computeTransformedInformation() {
-          return !(!this.parent || !this.parent.getWorldMatrix) && (this.transformedPosition || (this.transformedPosition = Gs.o.Zero()), Gs.o.TransformCoordinatesToRef(this.position, this.parent.getWorldMatrix(), this.transformedPosition), this.direction && (this.transformedDirection || (this.transformedDirection = Gs.o.Zero()), Gs.o.TransformNormalToRef(this.direction, this.parent.getWorldMatrix(), this.transformedDirection)), !0)
-        }
-        getDepthScale() {
-          return 50
-        }
-        getShadowDirection(ss) {
-          return this.transformedDirection ? this.transformedDirection : this.direction
-        }
-        getAbsolutePosition() {
-          return this.transformedPosition ? this.transformedPosition : this.position
-        }
-        setDirectionToTarget(ss) {
-          return this.direction = Gs.o.Normalize(ss.subtract(this.position)), this.direction
-        }
-        getRotation() {
-          this.direction.normalize();
-          const ss = Gs.o.Cross(this.direction, Xs.d.Y),
-            ds = Gs.o.Cross(ss, this.direction);
-          return Gs.o.RotationFromAxis(ss, ds, this.direction)
-        }
-        needCube() {
-          return !1
-        }
-        needProjectionMatrixCompute() {
-          return this._needProjectionMatrixCompute
-        }
-        forceProjectionMatrixCompute() {
-          this._needProjectionMatrixCompute = !0
-        }
-        _initCache() {
-          super._initCache(), this._cache.position = Gs.o.Zero()
-        }
-        _isSynchronized() {
-          return !!this._cache.position.equals(this.position)
-        }
-        computeWorldMatrix(ss) {
-          return !ss && this.isSynchronized() ? (this._currentRenderId = this.x_().getRenderId(), this._worldMatrix) : (this._updateCache(), this._cache.position.Xk(this.position), this._worldMatrix || (this._worldMatrix = Gs.d.Identity()), Gs.d.TranslationToRef(this.position.x, this.position.y, this.position.z, this._worldMatrix), this.parent && this.parent.getWorldMatrix && (this._worldMatrix.multiplyToRef(this.parent.getWorldMatrix(), this._worldMatrix), this._markSyncedWithParent()), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix)
-        }
-        getDepthMinZ(ss) {
-          return void 0 !== this.shadowMinZ ? this.shadowMinZ : ss?.minZ || 0
-        }
-        getDepthMaxZ(ss) {
-          return void 0 !== this.shadowMaxZ ? this.shadowMaxZ : ss?.maxZ || 1e4
-        }
-        setShadowProjectionMatrix(ss, ds, xs) {
-          return this.customProjectionMatrixBuilder ? this.customProjectionMatrixBuilder(ds, xs, ss) : this._setDefaultShadowProjectionMatrix(ss, ds, xs), this
-        }
-        _syncParentEnabledState() {
-          super._syncParentEnabledState(), this.parent && this.parent.getWorldMatrix || (this.transformedPosition = null, this.transformedDirection = null)
-        }
-        getViewMatrix(ss) {
-          const ds = Gs.k.kK[0];
-          let xs = this.position;
-          this.computeTransformedInformation() && (xs = this.transformedPosition), Gs.o.NormalizeToRef(this.getShadowDirection(ss), ds), 1 === Math.abs(Gs.o.Dot(ds, Gs.o.Up())) && (ds.z = 1e-13);
-          const fs = Gs.k.kK[1];
-          return xs.addToRef(ds, fs), Gs.d.LookAtLHToRef(xs, fs, Gs.o.Up(), this._viewMatrix), this._viewMatrix
-        }
-        getProjectionMatrix(ss, ds) {
-          return this.setShadowProjectionMatrix(this._projectionMatrix, ss ?? this._viewMatrix, ds ?? []), this._projectionMatrix
-        }
-      }, (() => {
-        const Gs = "function" === typeof Symbol && Symbol.metadata ? Object.create(qs[Symbol.metadata] ?? null) : void 0;
-        ds = [(0, Bs.H)()], xs = [(0, Bs.H)()], rs = [(0, Bs.I)()], Es = [(0, Bs.I)()], (0, fs.h)(ss, null, ds, {
-          kind: "getter",
-          name: "position",
-          static: !1,
-          private: !1,
-          access: {
-            has: ss => "position" in ss,
-            get: ss => ss.position
-          },
-          metadata: Gs
-        }, null, Ns), (0, fs.h)(ss, null, xs, {
-          kind: "getter",
-          name: "direction",
-          static: !1,
-          private: !1,
-          access: {
-            has: ss => "direction" in ss,
-            get: ss => ss.direction
-          },
-          metadata: Gs
-        }, null, Ns), (0, fs.h)(ss, null, rs, {
-          kind: "getter",
-          name: "shadowMinZ",
-          static: !1,
-          private: !1,
-          access: {
-            has: ss => "shadowMinZ" in ss,
-            get: ss => ss.shadowMinZ
-          },
-          metadata: Gs
-        }, null, Ns), (0, fs.h)(ss, null, Es, {
-          kind: "getter",
-          name: "shadowMaxZ",
-          static: !1,
-          private: !1,
-          access: {
-            has: ss => "shadowMaxZ" in ss,
-            get: ss => ss.shadowMaxZ
-          },
-          metadata: Gs
-        }, null, Ns), Gs && Object.defineProperty(ss, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: Gs
-        })
-      })(), ss
-    })()
-  },
-  56493: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Bs
-    });
-    var fs = xs(44225);
-    class Bs extends fs.i {
-      constructor(ss, ds, xs, Bs, Gs) {
-        let Ys = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          Xs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-          rs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3,
-          Es = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
-          qs = arguments.length > 9 ? arguments[9] : void 0,
-          Ns = arguments.length > 10 ? arguments[10] : void 0,
-          Ks = arguments.length > 11 ? arguments[11] : void 0,
-          ws = arguments.length > 12 ? arguments[12] : void 0;
-        super(null, Gs, !Ys, Xs, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, qs), this.format = Bs, this._engine && (this._engine._caps.textureFloatLinearFiltering || 1 !== Es || (rs = 1), this._engine._caps.textureHalfFloatLinearFiltering || 2 !== Es || (rs = 1), this._texture = this._engine.createRawTexture(ss, ds, xs, Bs, Ys, Xs, rs, null, Es, qs ?? 0, Ns ?? !1, ws), this.wrapU = fs.i.CLAMP_ADDRESSMODE, this.wrapV = fs.i.CLAMP_ADDRESSMODE, this._waitingForData = !!Ks && !ss)
-      }
-      update(ss) {
-        this.updateMipLevel(ss, 0)
-      }
-      updateMipLevel(ss, ds) {
-        this._getEngine().updateRawTexture(this._texture, ss, this._texture.format, this._texture.invertY, null, this._texture.type, this._texture._useSRGBBuffer, ds), this._waitingForData = !1
-      }
-      clone() {
-        if (!this._texture) return super.clone();
-        const ss = new Bs(null, this.getSize().width, this.getSize().height, this.format, this.x_(), this._texture.generateMipMaps, this._invertY, this.samplingMode, this._texture.type, this._texture._creationFlags, this._useSRGBBuffer);
-        return ss._texture = this._texture, this._texture.incrementReferences(), ss
-      }
-      isReady() {
-        return super.isReady() && !this._waitingForData
-      }
-      static CreateLuminanceTexture(ss, ds, xs, fs) {
-        return new Bs(ss, ds, xs, 1, fs, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
-      }
-      static CreateLuminanceAlphaTexture(ss, ds, xs, fs) {
-        return new Bs(ss, ds, xs, 2, fs, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
-      }
-      static CreateAlphaTexture(ss, ds, xs, fs) {
-        return new Bs(ss, ds, xs, 0, fs, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
-      }
-      static CreateRGBTexture(ss, ds, xs, fs) {
-        return new Bs(ss, ds, xs, 4, fs, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9])
-      }
-      static CreateRGBATexture(ss, ds, xs, fs) {
-        return new Bs(ss, ds, xs, 5, fs, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9], arguments.length > 10 && void 0 !== arguments[10] && arguments[10])
-      }
-      static CreateRGBAStorageTexture(ss, ds, xs, fs) {
-        return new Bs(ss, ds, xs, 5, fs, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, 1, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
-      }
-      static CreateRTexture(ss, ds, xs, Gs) {
-        let Ys = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          Xs = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          rs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : fs.i.TRILINEAR_SAMPLINGMODE;
-        return new Bs(ss, ds, xs, 6, Gs, Ys, Xs, rs, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1)
-      }
-      static CreateRStorageTexture(ss, ds, xs, Gs) {
-        let Ys = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          Xs = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          rs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : fs.i.TRILINEAR_SAMPLINGMODE;
-        return new Bs(ss, ds, xs, 6, Gs, Ys, Xs, rs, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1, 1)
-      }
-    }
-  },
-  56531: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => fs.c
-    });
-    var fs = xs(44178);
-    (0, fs.g)()
-  },
-  56481: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => fs.e
-    });
-    var fs = xs(44204);
-    (0, fs.f)()
-  },
-  44204: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => Ks,
-      f: () => Vs
-    });
-    var fs, Bs, Gs = xs(40390),
-      Ys = xs(43867),
-      Xs = xs(44140),
-      rs = xs(44213),
-      Es = xs(44014),
-      qs = xs(44219),
-      Ns = xs(43610);
-    class Ks extends Xs.b {
-      _isShaderMaterial(ss) {
-        return !!ss && "ShaderMaterial" === ss.getClassName()
-      }
-      constructor(ss) {
-        let ds = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          fs = arguments.length > 5 ? arguments[5] : void 0,
-          Bs = arguments.length > 6 ? arguments[6] : void 0,
-          Xs = arguments.length > 7 ? arguments[7] : void 0;
-        super(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, ds, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = fs, this.useVertexAlpha = Bs, this.color = new Gs.c(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, ds && (this.color = ds.color.clone(), this.alpha = ds.alpha, this.useVertexColor = ds.useVertexColor, this.useVertexAlpha = ds.useVertexAlpha), this.intersectionThreshold = .1;
-        const rs = {
-          attributes: [Ys.l.PositionKind],
-          uniforms: ["world", "viewProjection"],
-          needAlphaBlending: !0,
+    var KF = IF(43481),
+      sF = IF(43549),
+      AF = IF(40071),
+      uF = IF(43592),
+      iF = IF(43929),
+      bF = IF(43815),
+      oF = IF(43511),
+      rF = IF(43813),
+      GF = IF(40093),
+      kF = IF(43805),
+      QF = IF(43798),
+      YF = IF(43830),
+      zF = IF(40111);
+    const BF = {
+      effect: null,
+      subMesh: null
+    };
+    class JF extends rF.c {
+      constructor(FF, cF, IF) {
+        let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        super(FF, cF, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new AF.e, this._cachedWorldViewProjectionMatrix = new AF.e, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = IF, this._options = {
+          needAlphaBlending: !1,
+          needAlphaTesting: !1,
+          attributes: ["position", "normal", "uv"],
+          uniforms: ["worldViewProjection"],
+          uniformBuffers: [],
+          samplers: [],
+          externalTextures: [],
+          samplerObjects: [],
+          storageBuffers: [],
           defines: [],
-          useClipPlane: null,
-          shaderLanguage: 0
-        };
-        if (this.useVertexAlpha ? rs.defines.push("#define VERTEXALPHA") : rs.needAlphaBlending = !1, this.useVertexColor ? (rs.defines.push("#define VERTEXCOLOR"), rs.attributes.push(Ys.l.ColorKind)) : (rs.uniforms.push("color"), this._color4 = new Gs.d), Xs) this.material = Xs;
-        else {
-          this.x_().IK().isWebGPU && !Ks.ForceGLSL && (this._shaderLanguage = 1), rs.shaderLanguage = this._shaderLanguage, rs.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([xs.e(697).then((() => xs(57449))), xs.e(703).then((() => xs(57456)))]) : await Promise.all([xs.e(679).then((() => xs(57460))), xs.e(685).then((() => xs(57466)))])
-          };
-          const ss = new qs.q("colorShader", this.x_(), "color", rs, !1);
-          ss.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(ss)
+          useClipPlane: !1,
+          ...KF
         }
+      }
+      get shaderPath() {
+        return this._shaderPath
+      }
+      set shaderPath(FF) {
+        this._shaderPath = FF
+      }
+      get options() {
+        return this._options
+      }
+      get isMultiview() {
+        return this._multiview
       }
       getClassName() {
-        return "LinesMesh"
+        return "ShaderMaterial"
       }
-      get material() {
-        return this._internalAbstractMeshDataInfo._material
+      needAlphaBlending() {
+        return this.alpha < 1 || this._options.needAlphaBlending
       }
-      set material(ss) {
-        const ds = this.material;
-        if (ds === ss) return;
-        const xs = ds && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(ss), xs && ds?.dispose()
+      needAlphaTesting() {
+        return this._options.needAlphaTesting
       }
-      _setInternalMaterial(ss) {
-        this._setMaterial(ss), this.material && (this.material.fillMode = Es.d.LineListDrawMode, this.material.disableLighting = !0)
+      _checkUniform(FF) {
+        -1 === this._options.uniforms.indexOf(FF) && this._options.uniforms.push(FF)
       }
-      get checkCollisions() {
+      setTexture(FF, cF) {
+        return -1 === this._options.samplers.indexOf(FF) && this._options.samplers.push(FF), this._textures[FF] = cF, this
+      }
+      setInternalTexture(FF, cF) {
+        return -1 === this._options.samplers.indexOf(FF) && this._options.samplers.push(FF), this._internalTextures[FF] = cF, this
+      }
+      removeTexture(FF) {
+        delete this._textures[FF]
+      }
+      setTextureArray(FF, cF) {
+        return -1 === this._options.samplers.indexOf(FF) && this._options.samplers.push(FF), this._checkUniform(FF), this._textureArrays[FF] = cF, this
+      }
+      setExternalTexture(FF, cF) {
+        return -1 === this._options.externalTextures.indexOf(FF) && this._options.externalTextures.push(FF), this._externalTextures[FF] = cF, this
+      }
+      setFloat(FF, cF) {
+        return this._checkUniform(FF), this._floats[FF] = cF, this
+      }
+      setInt(FF, cF) {
+        return this._checkUniform(FF), this._ints[FF] = cF, this
+      }
+      setUInt(FF, cF) {
+        return this._checkUniform(FF), this._uints[FF] = cF, this
+      }
+      setFloats(FF, cF) {
+        return this._checkUniform(FF), this._floatsArrays[FF] = cF, this
+      }
+      setColor3(FF, cF) {
+        return this._checkUniform(FF), this._colors3[FF] = cF, this
+      }
+      setColor3Array(FF, cF) {
+        return this._checkUniform(FF), this._colors3Arrays[FF] = cF.reduce(((FF, cF) => (FF.push(cF.r, cF.g, cF.b), FF)), []), this
+      }
+      setColor4(FF, cF) {
+        return this._checkUniform(FF), this._colors4[FF] = cF, this
+      }
+      setColor4Array(FF, cF) {
+        return this._checkUniform(FF), this._colors4Arrays[FF] = cF.reduce(((FF, cF) => (FF.push(cF.r, cF.g, cF.b, cF.a), FF)), []), this
+      }
+      setVector2(FF, cF) {
+        return this._checkUniform(FF), this._vectors2[FF] = cF, this
+      }
+      setVector3(FF, cF) {
+        return this._checkUniform(FF), this._vectors3[FF] = cF, this
+      }
+      setVector4(FF, cF) {
+        return this._checkUniform(FF), this._vectors4[FF] = cF, this
+      }
+      setQuaternion(FF, cF) {
+        return this._checkUniform(FF), this._quaternions[FF] = cF, this
+      }
+      setQuaternionArray(FF, cF) {
+        return this._checkUniform(FF), this._quaternionsArrays[FF] = cF.reduce(((FF, cF) => (cF.toArray(FF, FF.length), FF)), []), this
+      }
+      setMatrix(FF, cF) {
+        return this._checkUniform(FF), this._matrices[FF] = cF, this
+      }
+      setMatrices(FF, cF) {
+        this._checkUniform(FF);
+        const IF = new Float32Array(16 * cF.length);
+        for (let KF = 0; KF < cF.length; KF++) {
+          cF[KF].copyToArray(IF, 16 * KF)
+        }
+        return this._matrixArrays[FF] = IF, this
+      }
+      setMatrix3x3(FF, cF) {
+        return this._checkUniform(FF), this._matrices3x3[FF] = cF, this
+      }
+      setMatrix2x2(FF, cF) {
+        return this._checkUniform(FF), this._matrices2x2[FF] = cF, this
+      }
+      setArray2(FF, cF) {
+        return this._checkUniform(FF), this._vectors2Arrays[FF] = cF, this
+      }
+      setArray3(FF, cF) {
+        return this._checkUniform(FF), this._vectors3Arrays[FF] = cF, this
+      }
+      setArray4(FF, cF) {
+        return this._checkUniform(FF), this._vectors4Arrays[FF] = cF, this
+      }
+      setUniformBuffer(FF, cF) {
+        return -1 === this._options.uniformBuffers.indexOf(FF) && this._options.uniformBuffers.push(FF), this._uniformBuffers[FF] = cF, this
+      }
+      setTextureSampler(FF, cF) {
+        return -1 === this._options.samplerObjects.indexOf(FF) && this._options.samplerObjects.push(FF), this._textureSamplers[FF] = cF, this
+      }
+      setStorageBuffer(FF, cF) {
+        return -1 === this._options.storageBuffers.indexOf(FF) && this._options.storageBuffers.push(FF), this._storageBuffers[FF] = cF, this
+      }
+      setDefine(FF, cF) {
+        const IF = FF.trimEnd() + " ",
+          KF = this.options.defines.findIndex((cF => cF === FF || cF.startsWith(IF)));
+        return KF >= 0 && this.options.defines.splice(KF, 1), ("boolean" !== typeof cF || cF) && this.options.defines.push(IF + cF), this
+      }
+      isReadyForSubMesh(FF, cF, IF) {
+        return this.isReady(FF, IF, cF)
+      }
+      isReady(FF, cF, IF) {
+        const KF = IF && this._storeEffectOnSubMeshes;
+        if (this.isFrozen) {
+          const FF = KF ? IF._drawWrapper : this._drawWrapper;
+          if (FF.effect && FF._wasPreviouslyReady && FF._wasPreviouslyUsingInstances === cF) return !0
+        }
+        const AF = this.vN(),
+          iF = AF.gY(),
+          oF = [],
+          rF = [];
+        let GF = null,
+          zF = this._shaderPath,
+          JF = this._options.uniforms,
+          SF = this._options.uniformBuffers,
+          VF = this._options.samplers;
+        iF.getCaps().multiview && AF.activeCamera && AF.activeCamera.outputRenderTarget && AF.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, oF.push("#define MULTIVIEW"), -1 !== JF.indexOf("viewProjection") && -1 === JF.indexOf("viewProjectionR") && JF.push("viewProjectionR"));
+        for (let sF = 0; sF < this._options.defines.length; sF++) {
+          const FF = 0 === this._options.defines[sF].indexOf("#define") ? this._options.defines[sF] : `#define ${this._options.defines[sF]}`;
+          oF.push(FF)
+        }
+        for (let sF = 0; sF < this._options.attributes.length; sF++) rF.push(this._options.attributes[sF]);
+        if (FF && FF.isVerticesDataPresent(uF.o.ColorKind) && (-1 === rF.indexOf(uF.o.ColorKind) && rF.push(uF.o.ColorKind), oF.push("#define VERTEXCOLOR")), cF && (oF.push("#define INSTANCES"), (0, QF.Bb)(rF, this._materialHelperNeedsPreviousMatrices), FF?.hasThinInstances && (oF.push("#define THIN_INSTANCES"), FF && FF.isVerticesDataPresent(uF.o.ColorInstanceKind) && (rF.push(uF.o.ColorInstanceKind), oF.push("#define INSTANCESCOLOR")))), FF && FF.useBones && FF.computeBonesUsingShaders && FF.skeleton) {
+          rF.push(uF.o.MatricesIndicesKind), rF.push(uF.o.MatricesWeightsKind), FF.numBoneInfluencers > 4 && (rF.push(uF.o.MatricesIndicesExtraKind), rF.push(uF.o.MatricesWeightsExtraKind));
+          const cF = FF.skeleton;
+          oF.push("#define NUM_BONE_INFLUENCERS " + FF.numBoneInfluencers), GF = new bF.b, GF.addCPUSkinningFallback(0, FF), cF.isUsingTextureForMatrices ? (oF.push("#define BONETEXTURE"), -1 === JF.indexOf("boneTextureInfo") && JF.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (oF.push("#define BonesPerMesh " + (cF.bones.length + 1)), -1 === JF.indexOf("mBones") && JF.push("mBones"))
+        } else oF.push("#define NUM_BONE_INFLUENCERS 0");
+        let tF = 0;
+        const RF = FF ? FF.morphTargetManager : null;
+        if (RF) {
+          const cF = -1 !== oF.indexOf("#define UV1"),
+            IF = -1 !== oF.indexOf("#define UV2"),
+            KF = -1 !== oF.indexOf("#define TANGENT"),
+            sF = -1 !== oF.indexOf("#define NORMAL"),
+            AF = -1 !== oF.indexOf("#define VERTEXCOLOR");
+          tF = (0, QF.Z)(RF, oF, rF, FF, !0, sF, KF, cF, IF, AF), RF.isUsingTextureForTargets && (-1 === JF.indexOf("morphTargetTextureIndices") && JF.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), tF > 0 && (JF = JF.slice(), JF.push("morphTargetInfluences"), JF.push("morphTargetCount"), JF.push("morphTargetTextureInfo"), JF.push("morphTargetTextureIndices"))
+        } else oF.push("#define NUM_MORPH_INFLUENCERS 0");
+        if (FF) {
+          const IF = FF.bakedVertexAnimationManager;
+          IF && IF.isEnabled && (oF.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === JF.indexOf("bakedVertexAnimationSettings") && JF.push("bakedVertexAnimationSettings"), -1 === JF.indexOf("bakedVertexAnimationTextureSizeInverted") && JF.push("bakedVertexAnimationTextureSizeInverted"), -1 === JF.indexOf("bakedVertexAnimationTime") && JF.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), cF && rF.push("bakedVertexAnimationSettingsInstanced"))
+        }
+        for (const sF in this._textures)
+          if (!this._textures[sF].isReady()) return !1;
+        for (const sF in this._internalTextures)
+          if (!this._internalTextures[sF].isReady) return !1;
+        FF && this.needAlphaTestingForMesh(FF) && oF.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, kF.e)(JF), (0, kF.q)(this, AF, oF)), AF.fogEnabled && FF?.applyFog && AF.fogMode !== sF.g.FOGMODE_NONE && (oF.push("#define FOG"), -1 === JF.indexOf("view") && JF.push("view"), -1 === JF.indexOf("vFogInfos") && JF.push("vFogInfos"), -1 === JF.indexOf("vFogColor") && JF.push("vFogColor")), this._useLogarithmicDepth && (oF.push("#define LOGARITHMICDEPTH"), -1 === JF.indexOf("logarithmicDepthConstant") && JF.push("logarithmicDepthConstant"));
+        const pF = IF ? IF.getRenderingMesh() : FF;
+        if (pF && this.useVertexPulling) {
+          const FF = pF.geometry;
+          FF && (this._vertexPullingMetadata = (0, YF.f)(FF), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((FF, cF) => {
+            JF.push(`vp_${cF}_info`)
+          }))), oF.push("#define USE_VERTEX_PULLING");
+          const cF = pF.geometry?.getIndexBuffer();
+          cF && !pF.isUnIndexed && (oF.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), cF.is32Bits && oF.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
+        }
+        this.customShaderNameResolve && (JF = JF.slice(), SF = SF.slice(), VF = VF.slice(), zF = this.customShaderNameResolve(this.name, JF, SF, VF, oF, rF));
+        const fF = KF ? IF._getDrawWrapper(void 0, !0) : this._drawWrapper,
+          MF = fF?.effect ?? null,
+          eF = fF?.defines ?? null,
+          DF = oF.join("\n");
+        let LF = MF;
+        return eF !== DF && (LF = iF.createEffect(zF, {
+          attributes: rF,
+          uniformsNames: JF,
+          uniformBuffersNames: SF,
+          samplers: VF,
+          defines: DF,
+          fallbacks: GF,
+          onCompiled: this.onCompiled,
+          onError: this.onError,
+          indexParameters: {
+            maxSimultaneousMorphTargets: tF
+          },
+          shaderLanguage: this._options.shaderLanguage,
+          extraInitializationsAsync: this._options.extraInitializationsAsync
+        }, iF), KF ? IF.setEffect(LF, DF, this._materialContext) : fF && fF.setEffect(LF, DF), this._onEffectCreatedObservable && (BF.effect = LF, BF.subMesh = IF ?? FF?.dL[0] ?? null, this._onEffectCreatedObservable.notifyObservers(BF))), fF._wasPreviouslyUsingInstances = !!cF, !!LF?.isReady() && (MF !== LF && AF.resetCachedMaterial(), fF._wasPreviouslyReady = !0, !0)
+      }
+      bindOnlyWorldMatrix(FF, cF) {
+        const IF = cF ?? this.getEffect();
+        if (!IF) return;
+        const KF = this._options.uniforms; - 1 !== KF.indexOf("world") && IF.setMatrix("world", FF);
+        const sF = this.vN(); - 1 !== KF.indexOf("worldView") && (FF.multiplyToRef(sF.getViewMatrix(), this._cachedWorldViewMatrix), IF.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== KF.indexOf("worldViewProjection") && (FF.multiplyToRef(sF.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), IF.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== KF.indexOf("view") && IF.setMatrix("view", sF.getViewMatrix())
+      }
+      bindForSubMesh(FF, cF, IF) {
+        this.bind(FF, cF, IF._drawWrapperOverride?.effect, IF)
+      }
+      bind(FF, cF, IF, KF) {
+        const sF = KF && this._storeEffectOnSubMeshes,
+          AF = IF ?? (sF ? KF.effect : this.getEffect());
+        if (!AF) return;
+        const uF = this.vN();
+        this._activeEffect = AF, this.bindOnlyWorldMatrix(FF, IF);
+        const iF = this._options.uniformBuffers;
+        let bF = !1;
+        if (AF && iF && iF.length > 0 && uF.gY().supportsUniformBuffers)
+          for (let rF = 0; rF < iF.length; ++rF) {
+            switch (iF[rF]) {
+              case "Mesh":
+                cF && (cF.getMeshUniformBuffer().bindToEffect(AF, "Mesh"), cF.transferToEffect(FF));
+                break;
+              case "Scene":
+                (0, QF.D)(AF, uF.getSceneUniformBuffer()), uF.finalizeSceneUbo(), bF = !0
+            }
+          }
+        const oF = cF && sF ? this._mustRebind(uF, AF, KF, cF.visibility) : uF.getCachedMaterial() !== this;
+        if (AF && oF) {
+          let FF;
+          for (FF in bF || -1 === this._options.uniforms.indexOf("view") || AF.setMatrix("view", uF.getViewMatrix()), bF || -1 === this._options.uniforms.indexOf("projection") || AF.setMatrix("projection", uF.getProjectionMatrix()), bF || -1 === this._options.uniforms.indexOf("viewProjection") || (AF.setMatrix("viewProjection", uF.getTransformMatrix()), this._multiview && AF.setMatrix("viewProjectionR", uF._transformMatrixR)), uF.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && AF.setVector3("cameraPosition", uF.activeCamera.globalPosition), (0, QF.h)(cF, AF), (0, kF.i)(AF, this, uF), this._vertexPullingMetadata && (0, YF.e)(AF, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, QF.x)(sF ? KF.materialDefines : AF.defines, AF, uF), cF && (0, QF.l)(uF, cF, AF), this._textures) AF.setTexture(FF, this._textures[FF]);
+          for (FF in this._internalTextures) AF._bindTexture(FF, this._internalTextures[FF]);
+          for (FF in this._textureArrays) AF.setTextureArray(FF, this._textureArrays[FF]);
+          for (FF in this._ints) AF.setInt(FF, this._ints[FF]);
+          for (FF in this._uints) AF.setUInt(FF, this._uints[FF]);
+          for (FF in this._floats) AF.setFloat(FF, this._floats[FF]);
+          for (FF in this._floatsArrays) AF.setArray(FF, this._floatsArrays[FF]);
+          for (FF in this._colors3) AF.setColor3(FF, this._colors3[FF]);
+          for (FF in this._colors3Arrays) AF.setArray3(FF, this._colors3Arrays[FF]);
+          for (FF in this._colors4) {
+            const cF = this._colors4[FF];
+            AF.setFloat4(FF, cF.r, cF.g, cF.b, cF.a)
+          }
+          for (FF in this._colors4Arrays) AF.setArray4(FF, this._colors4Arrays[FF]);
+          for (FF in this._vectors2) AF.setVector2(FF, this._vectors2[FF]);
+          for (FF in this._vectors3) AF.setVector3(FF, this._vectors3[FF]);
+          for (FF in this._vectors4) AF.setVector4(FF, this._vectors4[FF]);
+          for (FF in this._quaternions) AF.setQuaternion(FF, this._quaternions[FF]);
+          for (FF in this._matrices) AF.setMatrix(FF, this._matrices[FF]);
+          for (FF in this._matrixArrays) AF.setMatrices(FF, this._matrixArrays[FF]);
+          for (FF in this._matrices3x3) AF.setMatrix3x3(FF, this._matrices3x3[FF]);
+          for (FF in this._matrices2x2) AF.setMatrix2x2(FF, this._matrices2x2[FF]);
+          for (FF in this._vectors2Arrays) AF.setArray2(FF, this._vectors2Arrays[FF]);
+          for (FF in this._vectors3Arrays) AF.setArray3(FF, this._vectors3Arrays[FF]);
+          for (FF in this._vectors4Arrays) AF.setArray4(FF, this._vectors4Arrays[FF]);
+          for (FF in this._quaternionsArrays) AF.setArray4(FF, this._quaternionsArrays[FF]);
+          for (FF in this._uniformBuffers) {
+            const cF = this._uniformBuffers[FF].getBuffer();
+            cF && AF.bindUniformBuffer(cF, FF)
+          }
+          const IF = uF.gY(),
+            iF = IF.setExternalTexture;
+          if (iF)
+            for (FF in this._externalTextures) iF.call(IF, FF, this._externalTextures[FF]);
+          const oF = IF.setTextureSampler;
+          if (oF)
+            for (FF in this._textureSamplers) oF.call(IF, FF, this._textureSamplers[FF]);
+          const rF = IF.setStorageBuffer;
+          if (rF)
+            for (FF in this._storageBuffers) rF.call(IF, FF, this._storageBuffers[FF])
+        }
+        if (AF && cF && (oF || !this.isFrozen)) {
+          (0, QF.A)(cF, AF), cF.morphTargetManager && cF.morphTargetManager.isUsingTextureForTargets && cF.morphTargetManager._bind(AF);
+          const FF = cF.bakedVertexAnimationManager;
+          if (FF && FF.isEnabled) {
+            const FF = sF ? KF._drawWrapper : this._drawWrapper;
+            cF.bakedVertexAnimationManager?.bind(AF, !!FF._wasPreviouslyUsingInstances)
+          }
+        }
+        this._afterBind(cF, AF, KF)
+      }
+      getActiveTextures() {
+        const FF = super.getActiveTextures();
+        for (const cF in this._textures) FF.push(this._textures[cF]);
+        for (const cF in this._textureArrays) {
+          const IF = this._textureArrays[cF];
+          for (let cF = 0; cF < IF.length; cF++) FF.push(IF[cF])
+        }
+        return FF
+      }
+      hasTexture(FF) {
+        if (super.hasTexture(FF)) return !0;
+        for (const IF in this._textures)
+          if (this._textures[IF] === FF) return !0;
+        const cF = FF.getInternalTexture();
+        for (const IF in this._internalTextures)
+          if (this._internalTextures[IF] === cF) return !0;
+        for (const IF in this._textureArrays) {
+          const cF = this._textureArrays[IF];
+          for (let IF = 0; IF < cF.length; IF++)
+            if (cF[IF] === FF) return !0
+        }
         return !1
       }
-      set checkCollisions(ss) {}
-      _bind(ss, ds) {
-        if (!this._geometry) return this;
-        const xs = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(ds, xs) : this._geometry._bind(ds, xs, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
-          const {
-            r: ss,
-            g: ds,
-            b: xs
-          } = this.color;
-          this._color4.set(ss, ds, xs, this.alpha), this.material.setColor4("color", this._color4)
+      clone(FF) {
+        const cF = KF.b.Clone((() => new JF(FF, this.vN(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
+        cF.name = FF, cF.id = FF, "object" === typeof cF._shaderPath && (cF._shaderPath = {
+          ...cF._shaderPath
+        }), this._options = {
+          ...this._options
+        };
+        const IF = Object.keys(this._options);
+        for (const KF of IF) {
+          const FF = this._options[KF];
+          Array.isArray(FF) && (this._options[KF] = FF.slice(0))
         }
-        return this
+        this.stencil.copyTo(cF.stencil);
+        for (const KF in this._textures) cF.setTexture(KF, this._textures[KF]);
+        for (const KF in this._internalTextures) cF.setInternalTexture(KF, this._internalTextures[KF]);
+        for (const KF in this._textureArrays) cF.setTextureArray(KF, this._textureArrays[KF]);
+        for (const KF in this._externalTextures) cF.setExternalTexture(KF, this._externalTextures[KF]);
+        for (const KF in this._ints) cF.setInt(KF, this._ints[KF]);
+        for (const KF in this._uints) cF.setUInt(KF, this._uints[KF]);
+        for (const KF in this._floats) cF.setFloat(KF, this._floats[KF]);
+        for (const KF in this._floatsArrays) cF.setFloats(KF, this._floatsArrays[KF]);
+        for (const KF in this._colors3) cF.setColor3(KF, this._colors3[KF]);
+        for (const KF in this._colors3Arrays) cF._colors3Arrays[KF] = this._colors3Arrays[KF];
+        for (const KF in this._colors4) cF.setColor4(KF, this._colors4[KF]);
+        for (const KF in this._colors4Arrays) cF._colors4Arrays[KF] = this._colors4Arrays[KF];
+        for (const KF in this._vectors2) cF.setVector2(KF, this._vectors2[KF]);
+        for (const KF in this._vectors3) cF.setVector3(KF, this._vectors3[KF]);
+        for (const KF in this._vectors4) cF.setVector4(KF, this._vectors4[KF]);
+        for (const KF in this._quaternions) cF.setQuaternion(KF, this._quaternions[KF]);
+        for (const KF in this._quaternionsArrays) cF._quaternionsArrays[KF] = this._quaternionsArrays[KF];
+        for (const KF in this._matrices) cF.setMatrix(KF, this._matrices[KF]);
+        for (const KF in this._matrixArrays) cF._matrixArrays[KF] = this._matrixArrays[KF].slice();
+        for (const KF in this._matrices3x3) cF.setMatrix3x3(KF, this._matrices3x3[KF]);
+        for (const KF in this._matrices2x2) cF.setMatrix2x2(KF, this._matrices2x2[KF]);
+        for (const KF in this._vectors2Arrays) cF.setArray2(KF, this._vectors2Arrays[KF]);
+        for (const KF in this._vectors3Arrays) cF.setArray3(KF, this._vectors3Arrays[KF]);
+        for (const KF in this._vectors4Arrays) cF.setArray4(KF, this._vectors4Arrays[KF]);
+        for (const KF in this._uniformBuffers) cF.setUniformBuffer(KF, this._uniformBuffers[KF]);
+        for (const KF in this._textureSamplers) cF.setTextureSampler(KF, this._textureSamplers[KF]);
+        for (const KF in this._storageBuffers) cF.setStorageBuffer(KF, this._storageBuffers[KF]);
+        return cF
       }
-      _draw(ss, ds, xs) {
-        if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const fs = this.x_().IK();
-        return this._unIndexed ? fs.drawArraysType(Es.d.LineListDrawMode, ss.verticesStart, ss.verticesCount, xs) : fs.drawElementsType(Es.d.LineListDrawMode, ss.indexStart, ss.indexCount, xs), this
-      }
-      dispose(ss) {
-        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || ds) && this.material?.dispose(!1, !1, !0), super.dispose(ss)
-      }
-      clone(ss) {
-        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          xs = arguments.length > 2 ? arguments[2] : void 0;
-        if (ds && void 0 === ds._addToSceneRootNodes) {
-          const xs = ds;
-          return xs.source = this, new Ks(ss, this.x_(), xs.parent, xs.source, xs.doNotCloneChildren)
+      dispose(FF, cF, IF) {
+        if (cF) {
+          let FF;
+          for (FF in this._textures) this._textures[FF].dispose();
+          for (FF in this._internalTextures) this._internalTextures[FF].dispose();
+          for (FF in this._textureArrays) {
+            const cF = this._textureArrays[FF];
+            for (let FF = 0; FF < cF.length; FF++) cF[FF].dispose()
+          }
         }
-        return new Ks(ss, this.x_(), ds, this, xs)
+        this._textures = {}, this._internalTextures = {}, super.dispose(FF, cF, IF)
       }
-      createInstance(ss) {
-        const ds = new ws(ss, this);
-        if (this.y_) {
-          ds.y_ = {};
-          for (const ss in this.y_) ds.y_[ss] = this.y_[ss]
+      serialize() {
+        const FF = KF.b.Serialize(this);
+        let cF;
+        for (cF in FF.customType = "BABYLON.ShaderMaterial", FF.uniqueId = this.uniqueId, FF.options = this._options, FF.shaderPath = this._shaderPath, FF.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, FF.stencil = this.stencil.serialize(), FF.textures = {}, this._textures) FF.textures[cF] = this._textures[cF].serialize();
+        for (cF in FF.textureArrays = {}, this._textureArrays) {
+          FF.textureArrays[cF] = [];
+          const IF = this._textureArrays[cF];
+          for (let KF = 0; KF < IF.length; KF++) FF.textureArrays[cF].push(IF[KF].serialize())
         }
-        return ds
-      }
-      serialize(ss) {
-        super.serialize(ss), ss.color = this.color.cGs(), ss.alpha = this.alpha
-      }
-      static Parse(ss, ds) {
-        const xs = new Ks(ss.name, ds);
-        return xs.color = Gs.c.FromArray(ss.color), xs.alpha = ss.alpha, xs
+        for (cF in FF.ints = {}, this._ints) FF.ints[cF] = this._ints[cF];
+        for (cF in FF.uints = {}, this._uints) FF.uints[cF] = this._uints[cF];
+        for (cF in FF.floats = {}, this._floats) FF.floats[cF] = this._floats[cF];
+        for (cF in FF.floatsArrays = {}, this._floatsArrays) FF.floatsArrays[cF] = this._floatsArrays[cF];
+        for (cF in FF.colors3 = {}, this._colors3) {
+          const IF = this._colors3[cF];
+          FF.colors3[cF] = [IF.r, IF.g, IF.b]
+        }
+        for (cF in FF.colors3Arrays = {}, this._colors3Arrays) FF.colors3Arrays[cF] = this._colors3Arrays[cF];
+        for (cF in FF.colors4 = {}, this._colors4) {
+          const IF = this._colors4[cF];
+          FF.colors4[cF] = [IF.r, IF.g, IF.b, IF.a]
+        }
+        for (cF in FF.colors4Arrays = {}, this._colors4Arrays) FF.colors4Arrays[cF] = this._colors4Arrays[cF];
+        for (cF in FF.vectors2 = {}, this._vectors2) {
+          const IF = this._vectors2[cF];
+          FF.vectors2[cF] = [IF.x, IF.y]
+        }
+        for (cF in FF.vectors3 = {}, this._vectors3) {
+          const IF = this._vectors3[cF];
+          FF.vectors3[cF] = [IF.x, IF.y, IF.z]
+        }
+        for (cF in FF.vectors4 = {}, this._vectors4) {
+          const IF = this._vectors4[cF];
+          FF.vectors4[cF] = [IF.x, IF.y, IF.z, IF.w]
+        }
+        for (cF in FF.quaternions = {}, this._quaternions) FF.quaternions[cF] = this._quaternions[cF].fuF();
+        for (cF in FF.matrices = {}, this._matrices) FF.matrices[cF] = this._matrices[cF].fuF();
+        for (cF in FF.matrixArray = {}, this._matrixArrays) FF.matrixArray[cF] = this._matrixArrays[cF];
+        for (cF in FF.matrices3x3 = {}, this._matrices3x3) FF.matrices3x3[cF] = this._matrices3x3[cF];
+        for (cF in FF.matrices2x2 = {}, this._matrices2x2) FF.matrices2x2[cF] = this._matrices2x2[cF];
+        for (cF in FF.vectors2Arrays = {}, this._vectors2Arrays) FF.vectors2Arrays[cF] = this._vectors2Arrays[cF];
+        for (cF in FF.vectors3Arrays = {}, this._vectors3Arrays) FF.vectors3Arrays[cF] = this._vectors3Arrays[cF];
+        for (cF in FF.vectors4Arrays = {}, this._vectors4Arrays) FF.vectors4Arrays[cF] = this._vectors4Arrays[cF];
+        for (cF in FF.quaternionsArrays = {}, this._quaternionsArrays) FF.quaternionsArrays[cF] = this._quaternionsArrays[cF];
+        return FF
       }
     }
-    Ks.ForceGLSL = !1;
-    class ws extends rs.b {
-      constructor(ss, ds) {
-        super(ss, ds), this.intersectionThreshold = ds.intersectionThreshold
-      }
-      getClassName() {
-        return "InstancedLinesMesh"
-      }
-    }
-    let Ls = !1;
 
-    function Vs() {
-      Ls || (Ls = !0, Xs.b._LinesMeshParser = (ss, ds) => Ks.Parse(ss, ds))
-    }(fs = Ks.prototype).enableEdgesRendering ?? (fs.enableEdgesRendering = (0, Ns.g)("LinesMesh", "enableEdgesRendering")), (Bs = ws.prototype).enableEdgesRendering ?? (Bs.enableEdgesRendering = (0, Ns.g)("InstancedLinesMesh", "enableEdgesRendering"))
+    function SF(FF, cF, IF) {
+      const sF = KF.b.Parse((() => new JF(FF.name, cF, FF.shaderPath, FF.options, FF.storeEffectOnSubMeshes)), FF, cF, IF);
+      let uF;
+      for (uF in FF.stencil && sF.stencil.parse(FF.stencil, cF, IF), FF.textures) sF.setTexture(uF, iF.e.Parse(FF.textures[uF], cF, IF));
+      for (uF in FF.textureArrays) {
+        const KF = FF.textureArrays[uF],
+          AF = [];
+        for (let FF = 0; FF < KF.length; FF++) AF.push(iF.e.Parse(KF[FF], cF, IF));
+        sF.setTextureArray(uF, AF)
+      }
+      for (uF in FF.ints) sF.setInt(uF, FF.ints[uF]);
+      for (uF in FF.uints) sF.setUInt(uF, FF.uints[uF]);
+      for (uF in FF.floats) sF.setFloat(uF, FF.floats[uF]);
+      for (uF in FF.floatsArrays) sF.setFloats(uF, FF.floatsArrays[uF]);
+      for (uF in FF.colors3) {
+        const cF = FF.colors3[uF];
+        sF.setColor3(uF, {
+          r: cF[0],
+          g: cF[1],
+          b: cF[2]
+        })
+      }
+      for (uF in FF.colors3Arrays) {
+        const cF = FF.colors3Arrays[uF].reduce(((FF, cF, IF) => (IF % 3 === 0 ? FF.push([cF]) : FF[FF.length - 1].push(cF), FF)), []).map((FF => ({
+          r: FF[0],
+          g: FF[1],
+          b: FF[2]
+        })));
+        sF.setColor3Array(uF, cF)
+      }
+      for (uF in FF.colors4) {
+        const cF = FF.colors4[uF];
+        sF.setColor4(uF, {
+          r: cF[0],
+          g: cF[1],
+          b: cF[2],
+          a: cF[3]
+        })
+      }
+      for (uF in FF.colors4Arrays) {
+        const cF = FF.colors4Arrays[uF].reduce(((FF, cF, IF) => (IF % 4 === 0 ? FF.push([cF]) : FF[FF.length - 1].push(cF), FF)), []).map((FF => ({
+          r: FF[0],
+          g: FF[1],
+          b: FF[2],
+          a: FF[3]
+        })));
+        sF.setColor4Array(uF, cF)
+      }
+      for (uF in FF.vectors2) {
+        const cF = FF.vectors2[uF];
+        sF.setVector2(uF, {
+          x: cF[0],
+          y: cF[1]
+        })
+      }
+      for (uF in FF.vectors3) {
+        const cF = FF.vectors3[uF];
+        sF.setVector3(uF, {
+          x: cF[0],
+          y: cF[1],
+          z: cF[2]
+        })
+      }
+      for (uF in FF.vectors4) {
+        const cF = FF.vectors4[uF];
+        sF.setVector4(uF, {
+          x: cF[0],
+          y: cF[1],
+          z: cF[2],
+          w: cF[3]
+        })
+      }
+      for (uF in FF.quaternions) sF.setQuaternion(uF, AF.h.FromArray(FF.quaternions[uF]));
+      for (uF in FF.matrices) sF.setMatrix(uF, AF.e.FromArray(FF.matrices[uF]));
+      const bF = sF;
+      for (uF in FF.matrixArray) bF._matrixArrays[uF] = new Float32Array(FF.matrixArray[uF]);
+      for (uF in FF.matrices3x3) sF.setMatrix3x3(uF, FF.matrices3x3[uF]);
+      for (uF in FF.matrices2x2) sF.setMatrix2x2(uF, FF.matrices2x2[uF]);
+      for (uF in FF.vectors2Arrays) sF.setArray2(uF, FF.vectors2Arrays[uF]);
+      for (uF in FF.vectors3Arrays) sF.setArray3(uF, FF.vectors3Arrays[uF]);
+      for (uF in FF.vectors4Arrays) sF.setArray4(uF, FF.vectors4Arrays[uF]);
+      for (uF in FF.quaternionsArrays) sF.setArray4(uF, FF.quaternionsArrays[uF]);
+      return sF
+    }
+    async function VF(FF, cF, IF) {
+      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
+      return await new Promise(((sF, AF) => {
+        const uF = new oF.d;
+        uF.addEventListener("readystatechange", (() => {
+          if (4 == uF.readyState)
+            if (200 == uF.status) {
+              const cF = SF(JSON.parse(uF.responseText), IF || GF.e.LastCreatedScene, KF);
+              FF && (cF.name = FF), sF(cF)
+            } else AF("Unable to load the ShaderMaterial")
+        })), uF.open("GET", cF), uF.send()
+      }))
+    }
+    async function tF(FF, cF) {
+      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+      const KF = this?.SnippetUrl ?? JF.SnippetUrl;
+      return await new Promise(((sF, AF) => {
+        const uF = new oF.d;
+        uF.addEventListener("readystatechange", (() => {
+          if (4 == uF.readyState)
+            if (200 == uF.status) {
+              const KF = JSON.parse(JSON.parse(uF.responseText).jsonPayload),
+                AF = SF(JSON.parse(KF.shaderMaterial), cF || GF.e.LastCreatedScene, IF);
+              AF.snippetId = FF, sF(AF)
+            } else AF("Unable to load the snippet " + FF)
+        })), uF.open("GET", KF + "/" + FF.replace(/#/g, "/")), uF.send()
+      }))
+    }
+    JF.SnippetUrl = "https://snippet.babylonjs.com";
+    const RF = tF;
+    let pF = !1;
+
+    function fF() {
+      pF || (pF = !0, JF.Parse = SF, JF.ParseFromFileAsync = VF, JF.ParseFromSnippetAsync = tF, JF.CreateFromSnippetAsync = RF, (0, zF.i)("BABYLON.ShaderMaterial", JF))
+    }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

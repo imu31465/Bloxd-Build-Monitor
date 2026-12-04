@@ -1,88 +1,29 @@
 export const id = 713;
 export const ids = [713];
 export const modules = {
-  67285: (ss, ds, xs) => {
-    function fs(ss) {
-      return ss.features.has("timestamp-query")
+  67156: (FF, cF, IF) => {
+    function KF(FF, cF) {
+      for (const IF of FF._frameGraph._tasks)
+        if (IF?._config && IF._colorAttachment && (IF._config.rt === cF.scRT || IF._config.rst === cF.scRT)) return IF
     }
 
-    function Bs(ss) {
-      return fs(ss) ? {
-        device: ss,
-        markerPipeline: ss.createComputePipeline({
-          layout: "auto",
-          compute: {
-            module: ss.createShaderModule({
-              code: "@compute @workgroup_size(1) fn main() {}"
-            }),
-            entryPoint: "main"
-          }
-        }),
-        querySet: ss.createQuerySet({
-          type: "timestamp",
-          count: 2
-        }),
-        resolveBuf: ss.createBuffer({
-          size: 16,
-          usage: GPUBufferUsage.QUERY_RESOLVE | GPUBufferUsage.COPY_SRC
-        }),
-        pool: [],
-        lastMs: 0,
-        inFlight: 0
-      } : null
-    }
-
-    function Gs(ss, ds) {
-      const xs = ds.beginComputePass({
-        timestampWrites: {
-          querySet: ss.querySet,
-          beginningOfPassWriteIndex: 0
-        }
-      });
-      xs.setPipeline(ss.markerPipeline), xs.dispatchWorkgroups(1), xs.end()
-    }
-
-    function Ys(ss, ds) {
-      const xs = ds.beginComputePass({
-        timestampWrites: {
-          querySet: ss.querySet,
-          endOfPassWriteIndex: 1
-        }
-      });
-      xs.setPipeline(ss.markerPipeline), xs.dispatchWorkgroups(1), xs.end()
-    }
-
-    function Xs(ss) {
-      if (ss.inFlight > 3) return;
-      const ds = ss.device,
-        xs = ss.pool.pop() ?? ds.createBuffer({
-          size: 16,
-          usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ
-        }),
-        fs = ds.createCommandEncoder();
-      fs.resolveQuerySet(ss.querySet, 0, 2, ss.resolveBuf, 0), fs.copyBufferToBuffer(ss.resolveBuf, 0, xs, 0, 16), ds.queue.submit([fs.finish()]), ss.inFlight++, xs.mapAsync(GPUMapMode.READ).then((() => {
-        const ds = new BigInt64Array(xs.getMappedRange()),
-          fs = Number(ds[1] - ds[0]) / 1e6;
-        fs >= 0 && fs < 5e3 && (ss.lastMs = ss.lastMs > 0 ? .8 * ss.lastMs + .2 * fs : fs), xs.unmap(), ss.pool.push(xs), ss.inFlight--
-      }), (() => {
-        ss.inFlight--
+    function sF(FF, cF) {
+      const IF = FF._renderingContexts[FF._renderingContexts.length - 1];
+      if (!IF?._frameGraph) return;
+      const sF = KF(cF, FF);
+      if (!sF) return;
+      if (1 === FF.msaaSamples) return void(sF._config.clr = !1);
+      const AF = sF.enabled;
+      sF._config.clr = !0, sF.enabled = !1, cF._beforeRender.unshift((() => {
+        const cF = KF(IF, FF),
+          uF = cF?._config.rst === FF.scRT && cF._config.rt._colorView;
+        sF.enabled = !!uF && AF, sF._config.clr = !uF, uF && (sF._colorAttachment.view = uF)
       }))
     }
-
-    function rs(ss) {
-      ss.querySet.destroy(), ss.resolveBuf.destroy();
-      for (const ds of ss.pool) ds.destroy();
-      ss.pool.length = 0
-    }
-    xs.r(ds), xs.d(ds, {
-      createGpuFrameTimer: () => Bs,
-      destroyGpuFrameTimer: () => rs,
-      gpuFrameTimerBegin: () => Gs,
-      gpuFrameTimerEnd: () => Ys,
-      gpuFrameTimerResolve: () => Xs,
-      gpuTimingSupportedFor: () => fs
+    IF.r(cF), IF.d(cF, {
+      configureSwapchainOverlayScene: () => sF
     })
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

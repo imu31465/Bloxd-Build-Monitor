@@ -1,25 +1,25 @@
 export const id = 101;
 export const ids = [101];
 export const modules = {
-  6495: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => Xs,
-      d: () => rs,
-      e: () => Ks,
-      g: () => Ys,
-      k: () => ws,
-      o: () => Ls
+  6396: (FF, cF, IF) => {
+    IF.d(cF, {
+      b: () => iF,
+      c: () => bF,
+      e: () => kF,
+      g: () => uF,
+      i: () => QF,
+      k: () => YF
     });
-    var fs = xs(1621),
-      Bs = xs(6498);
-    const Gs = "skyblock_hub";
+    var KF = IF(1582),
+      sF = IF(6404);
+    const AF = "skyblock_hub";
 
-    function Ys() {
-      var ss;
-      const ds = (0, fs.d)();
-      return ds.gameNameWithVariation !== Gs || null === ds.websocketUrl ? null : `${ds.websocketUrl} ${null!==(ss=ds.lobbyName)&&void 0!==ss?ss:""}`
+    function uF() {
+      var FF;
+      const cF = (0, KF.e)();
+      return cF.gameNameWithVariation !== AF || null === cF.websocketUrl ? null : `${cF.websocketUrl} ${null!==(FF=cF.lobbyName)&&void 0!==FF?FF:""}`
     }
-    const Xs = new Map([
+    const iF = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      rs = "other",
-      Es = new Map;
-    let qs = null,
-      Ns = new Map;
+      bF = "other",
+      oF = new Map;
+    let rF = null,
+      GF = new Map;
 
-    function Ks() {
-      Es.clear(), qs = null
+    function kF() {
+      oF.clear(), rF = null
     }
 
-    function ws(ss, ds, xs, fs) {
-      var Gs, Ks;
-      const ws = Ys();
-      if (null === ws) return;
-      ws !== qs && (Es.clear(), qs = ws);
-      const Ls = (0, Bs.k)(ss, {}),
-        Vs = "string" === typeof Ls.opts ? Ls.opts : null,
-        Fs = "string" === typeof Ls.top ? Ls.top : null,
-        is = JSON.stringify(null !== (Gs = Ls.around) && void 0 !== Gs ? Gs : null),
-        Os = function(ss) {
-          var ds;
-          const xs = null === (ds = (0, Bs.k)(ss, null)) || void 0 === ds ? void 0 : ds.leaderboard;
-          return "string" === typeof xs ? xs : ""
-        }(Vs),
-        ps = null !== (Ks = Xs.get(Os)) && void 0 !== Ks ? Ks : rs;
-      let us = Ns.get(ps);
-      void 0 === us && (us = {
+    function QF(FF, cF, IF, KF) {
+      var AF, kF;
+      const QF = uF();
+      if (null === QF) return;
+      QF !== rF && (oF.clear(), rF = QF);
+      const YF = (0, sF.n)(FF, {}),
+        zF = "string" === typeof YF.opts ? YF.opts : null,
+        BF = "string" === typeof YF.top ? YF.top : null,
+        JF = JSON.stringify(null !== (AF = YF.around) && void 0 !== AF ? AF : null),
+        SF = function(FF) {
+          var cF;
+          const IF = null === (cF = (0, sF.n)(FF, null)) || void 0 === cF ? void 0 : cF.leaderboard;
+          return "string" === typeof IF ? IF : ""
+        }(zF),
+        VF = null !== (kF = iF.get(SF)) && void 0 !== kF ? kF : bF;
+      let tF = GF.get(VF);
+      void 0 === tF && (tF = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,58 +61,58 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, Ns.set(ps, us)), us.rasters++, us.pixels += ds * xs, us.ms += fs;
-      const gs = Es.get(Os);
-      void 0 === gs ? us.first++ : gs.text === ss ? us.same++ : gs.top !== Fs ? us.top++ : gs.around !== is ? us.around++ : us.opts++, Es.set(Os, {
-        text: ss,
-        top: Fs,
-        around: is
+      }, GF.set(VF, tF)), tF.rasters++, tF.pixels += cF * IF, tF.ms += KF;
+      const RF = oF.get(SF);
+      void 0 === RF ? tF.first++ : RF.text === FF ? tF.same++ : RF.top !== BF ? tF.top++ : RF.around !== JF ? tF.around++ : tF.opts++, oF.set(SF, {
+        text: FF,
+        top: BF,
+        around: JF
       })
     }
 
-    function Ls() {
-      const ss = Ns;
-      return Ns = new Map, ss
+    function YF() {
+      const FF = GF;
+      return GF = new Map, FF
     }
   },
-  38950: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => fs
+  38803: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => KF
     });
-    const fs = {
+    const KF = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  38952: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => Qs,
-      f: () => Ts,
-      g: () => Cs
+  38807: (FF, cF, IF) => {
+    IF.d(cF, {
+      b: () => mF,
+      f: () => qF,
+      j: () => dF
     });
-    var fs = xs(39055),
-      Bs = xs(6495),
-      Gs = xs(4348),
-      Ys = xs(38959),
-      Xs = xs(38963),
-      rs = xs(38971);
+    var KF = IF(38905),
+      sF = IF(6396),
+      AF = IF(4290),
+      uF = IF(38813),
+      iF = IF(38817),
+      bF = IF(38820);
 
-    function Es(ss, ds, xs) {
-      const fs = "object" === typeof ss && null !== ss ? ss : {},
-        Bs = function(ss, ds, xs) {
-          if (!Array.isArray(ss) || 0 === ss.length) return [];
-          const fs = [{
+    function oF(FF, cF, IF) {
+      const KF = "object" === typeof FF && null !== FF ? FF : {},
+        sF = function(FF, cF, IF) {
+          if (!Array.isArray(FF) || 0 === FF.length) return [];
+          const KF = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const Gs of (0, rs.l)(ss, rs.d.DEFAULT_FONT_SIZE, xs)) {
-            if ("text" !== Gs.kind) {
-              fs[fs.length - 1].items.push({
-                content: Gs,
+          for (const AF of (0, bF.i)(FF, bF.e.DEFAULT_FONT_SIZE, IF)) {
+            if ("text" !== AF.kind) {
+              KF[KF.length - 1].items.push({
+                content: AF,
                 chars: 1,
                 size: {
                   x: 0,
@@ -121,20 +121,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === Gs.text.length) continue;
-            const ss = fs[fs.length - 1].items.reduce(((ss, ds) => ss + ("text" === ds.content.kind ? (0, Xs.d)(ds.content.text) : ds.chars)), 0);
-            (0, Xs.e)(Gs.text, ss).forEach(((ss, ds) => {
-              ds > 0 && fs.push({
+            if (0 === AF.text.length) continue;
+            const FF = KF[KF.length - 1].items.reduce(((FF, cF) => FF + ("text" === cF.content.kind ? (0, iF.e)(cF.content.text) : cF.chars)), 0);
+            (0, iF.i)(AF.text, FF).forEach(((FF, cF) => {
+              cF > 0 && KF.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), ss.length > 0 && fs[fs.length - 1].items.push({
+              }), FF.length > 0 && KF[KF.length - 1].items.push({
                 content: {
-                  ...Gs,
-                  text: ss
+                  ...AF,
+                  text: FF
                 },
-                chars: ss.length,
+                chars: FF.length,
                 size: {
                   x: 0,
                   width: 0
@@ -142,274 +142,274 @@ export const modules = {
               })
             }))
           }
-          let Bs = rs.d.VERTICAL_PADDING / 2;
-          for (const Gs of fs) {
-            if (0 === Gs.items.length) continue;
+          let sF = bF.e.VERTICAL_PADDING / 2;
+          for (const AF of KF) {
+            if (0 === AF.items.length) continue;
             const {
-              width: ss,
-              height: fs,
-              sizes: Ys
-            } = (0, rs.h)(Gs.items.map((ss => ss.content)), ds, xs);
-            Gs.items.forEach(((ss, ds) => {
-              ss.size = Ys[ds]
-            })), Gs.width = ss, Gs.height = fs, Gs.y = Bs, Bs += fs + rs.d.LINE_SPACING
+              width: FF,
+              height: KF,
+              sizes: uF
+            } = (0, bF.g)(AF.items.map((FF => FF.content)), cF, IF);
+            AF.items.forEach(((FF, cF) => {
+              FF.size = uF[cF]
+            })), AF.width = FF, AF.height = KF, AF.y = sF, sF += KF + bF.e.LINE_SPACING
           }
-          return fs
-        }(fs.content, ds, xs);
-      let Gs = 0,
-        Ys = rs.d.VERTICAL_PADDING,
-        Es = 0;
-      for (const Xs of Bs) {
-        Gs = Math.max(Gs, Xs.width + 2 * rs.d.HORIZONTAL_PADDING), Ys += Xs.height + rs.d.LINE_SPACING;
-        for (const ss of Xs.items) Es += ss.chars
+          return KF
+        }(KF.content, cF, IF);
+      let AF = 0,
+        uF = bF.e.VERTICAL_PADDING,
+        oF = 0;
+      for (const iF of sF) {
+        AF = Math.max(AF, iF.width + 2 * bF.e.HORIZONTAL_PADDING), uF += iF.height + bF.e.LINE_SPACING;
+        for (const FF of iF.items) oF += FF.chars
       }
-      const qs = "string" === typeof fs.backgroundColor ? fs.backgroundColor : "#22283b";
+      const rF = "string" === typeof KF.backgroundColor ? KF.backgroundColor : "#22283b";
       return {
-        width: Gs,
-        height: Ys,
-        chars: Es,
-        draw: (ss, ds) => {
-          const fs = [];
-          if (ss.fillStyle = qs, ss.fillRect(0, 0, Gs, Ys), null === ds)
-            for (const Gs of Bs) Gs.items.length > 0 && (0, rs.t)(Gs.items.map((ss => ss.content)), 0, Gs.y, Gs.height, ss, xs, fs);
+        width: AF,
+        height: uF,
+        chars: oF,
+        draw: (FF, cF) => {
+          const KF = [];
+          if (FF.fillStyle = rF, FF.fillRect(0, 0, AF, uF), null === cF)
+            for (const AF of sF) AF.items.length > 0 && (0, bF.u)(AF.items.map((FF => FF.content)), 0, AF.y, AF.height, FF, IF, KF);
           else {
-            let Gs = 0;
-            for (const Ys of Bs)
-              for (const Bs of Ys.items) {
-                if (Gs >= ds) break;
-                const Xs = "text" === Bs.content.kind ? {
-                  ...Bs.content,
-                  text: Bs.content.text.substring(0, ds - Gs)
-                } : Bs.content;
-                (0, rs.r)(Xs, Bs.size.x, Ys.y, Ys.height, ss, xs, fs, Bs.size.width), Gs += Bs.chars
+            let AF = 0;
+            for (const uF of sF)
+              for (const sF of uF.items) {
+                if (AF >= cF) break;
+                const iF = "text" === sF.content.kind ? {
+                  ...sF.content,
+                  text: sF.content.text.substring(0, cF - AF)
+                } : sF.content;
+                (0, bF.q)(iF, sF.size.x, uF.y, uF.height, FF, IF, KF, sF.size.width), AF += sF.chars
               }
-          }(0, rs.o)(fs, ss)
+          }(0, bF.m)(KF, FF)
         }
       }
     }
-    var qs = xs(38987),
-      Ns = xs(39051);
-    const Ks = 256,
-      ws = 1024,
-      Ls = {
+    var rF = IF(38834),
+      GF = IF(38896);
+    const kF = 256,
+      QF = 1024,
+      YF = {
         width: 1,
         height: 7 / 8
       };
-    var Vs = xs(6498);
-    const Fs = {
+    var zF = IF(6404);
+    const BF = {
       leaderboard: ""
     };
-    var is = xs(39059),
-      Os = xs(38950);
-    const ps = 2048,
-      us = 256,
-      gs = 10,
-      es = 4,
-      Rs = 65536,
-      Ss = new TextDecoder;
-    let bs = is.p,
-      Ws = -1;
-    const cs = new Map,
-      Hs = new Map;
-    let vs = 0;
-    const Us = new TextEncoder;
+    var JF = IF(38910),
+      SF = IF(38803);
+    const VF = 2048,
+      tF = 256,
+      RF = 10,
+      pF = 4,
+      fF = 65536,
+      MF = new TextDecoder;
+    let eF = JF.o,
+      DF = -1;
+    const LF = new Map,
+      CF = new Map;
+    let xF = 0;
+    const aF = new TextEncoder;
 
-    function Ts(ss, ds) {
-      const xs = Us.encode(JSON.stringify(ds)),
-        fs = new Uint8Array(xs.length + 1);
-      return fs[0] = ss, fs.set(xs, 1), fs
+    function qF(FF, cF) {
+      const IF = aF.encode(JSON.stringify(cF)),
+        KF = new Uint8Array(IF.length + 1);
+      return KF[0] = FF, KF.set(IF, 1), KF
     }
-    const ys = {
+    const PF = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        FX: null,
+        wr: null,
         hideNameSeed: null
       },
-      Zs = [Ts(Os.c.Nametag, ys), Ts(Os.c.Nametag, {
-        ...ys,
+      TF = [qF(SF.d.Nametag, PF), qF(SF.d.Nametag, {
+        ...PF,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), Ts(Os.c.MultilineText, {
+      }), qF(SF.d.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...fs.c.map(((ss, ds) => Ts(Os.c.Board, {
+      }), ...KF.d.map(((FF, cF) => qF(SF.d.Board, {
         shared: {
           text: "Ag",
-          textSize: ds
+          textSize: cF
         },
         w: 0,
         h: 0
       })))];
 
-    function Cs(ss) {
-      is.h.load().then((() => {
-        if (ss()) return;
-        const ds = (0, Ys.f)(1, 1, {
+    function dF(FF) {
+      JF.f.load().then((() => {
+        if (FF()) return;
+        const cF = (0, uF.g)(1, 1, {
           willReadFrequently: !0
         });
-        var xs;
-        ds && (xs = ds.canvas, Zs.map((ss => Qs(ss, xs))))
+        var IF;
+        cF && (IF = cF.canvas, TF.map((FF => mF(FF, IF))))
       }))
     }
-    let As = is.u;
+    let XF = JF.u;
 
-    function zs() {
-      cs.clear(), Hs.clear()
+    function yF() {
+      LF.clear(), CF.clear()
     }
 
-    function as(ss, ds) {
-      const xs = ss.get(ds);
-      return void 0 !== xs && (ss.delete(ds), ss.set(ds, xs)), xs
+    function lF(FF, cF) {
+      const IF = FF.get(cF);
+      return void 0 !== IF && (FF.delete(cF), FF.set(cF, IF)), IF
     }
 
-    function ls(ss, ds, xs) {
-      ss.set(ds, xs), ss.size > us && ss.delete(ss.keys().next().value)
+    function HF(FF, cF, IF) {
+      FF.set(cF, IF), FF.size > tF && FF.delete(FF.keys().next().value)
     }
 
-    function os(ss, ds, xs) {
-      if (ss === Os.c.Nametag) {
-        let ss = as(cs, ds);
-        return void 0 === ss && (ss = (0, qs.d)(JSON.parse(ds), xs, bs), ls(cs, ds, ss)), ss
+    function OF(FF, cF, IF) {
+      if (FF === SF.d.Nametag) {
+        let FF = lF(LF, cF);
+        return void 0 === FF && (FF = (0, rF.e)(JSON.parse(cF), IF, eF), HF(LF, cF, FF)), FF
       }
-      if (ss === Os.c.MultilineText) {
-        var Bs;
-        const ss = JSON.parse(ds),
-          fs = JSON.stringify(null !== (Bs = ss.box) && void 0 !== Bs ? Bs : null),
-          Gs = "number" === typeof ss.shown ? ss.shown : null;
-        let Ys = as(Hs, fs);
-        void 0 === Ys && (Ys = Es(ss.box, xs, bs), ls(Hs, fs, Ys));
-        const Xs = null === Gs ? null : Math.min(Math.max(0, Math.floor(Gs)), Ys.chars),
-          rs = Ys;
+      if (FF === SF.d.MultilineText) {
+        var sF;
+        const FF = JSON.parse(cF),
+          KF = JSON.stringify(null !== (sF = FF.box) && void 0 !== sF ? sF : null),
+          AF = "number" === typeof FF.shown ? FF.shown : null;
+        let uF = lF(CF, KF);
+        void 0 === uF && (uF = oF(FF.box, IF, eF), HF(CF, KF, uF));
+        const iF = null === AF ? null : Math.min(Math.max(0, Math.floor(AF)), uF.chars),
+          bF = uF;
         return {
-          width: rs.width,
-          height: rs.height,
-          draw: ss => {
-            rs.draw(ss, Xs)
+          width: bF.width,
+          height: bF.height,
+          draw: FF => {
+            bF.draw(FF, iF)
           }
         }
       }
-      if (ss === Os.c.Board) return function(ss, ds) {
-        var xs;
-        if (!ds.canSeePlayerWrittenText) return null;
+      if (FF === SF.d.Board) return function(FF, cF) {
+        var IF;
+        if (!cF.canSeePlayerWrittenText) return null;
         const {
-          shared: Bs,
-          w: Gs = 0,
-          h: Ys = 0
-        } = ss, Xs = !Gs;
-        let rs;
-        if (Xs) {
-          var Es, qs;
-          rs = null !== (Es = null === Bs || void 0 === Bs || null === (qs = Bs.text) || void 0 === qs ? void 0 : qs.toString()) && void 0 !== Es ? Es : ""
+          shared: sF,
+          w: AF = 0,
+          h: uF = 0
+        } = FF, iF = !AF;
+        let bF;
+        if (iF) {
+          var oF, rF;
+          bF = null !== (oF = null === sF || void 0 === sF || null === (rF = sF.text) || void 0 === rF ? void 0 : rF.toString()) && void 0 !== oF ? oF : ""
         } else {
-          if ("string" !== typeof(null === Bs || void 0 === Bs ? void 0 : Bs.text)) return null;
-          rs = Bs.text
+          if ("string" !== typeof(null === sF || void 0 === sF ? void 0 : sF.text)) return null;
+          bF = sF.text
         }
-        if ("" === rs.trim()) return null;
-        const Vs = null !== (xs = null === Bs || void 0 === Bs ? void 0 : Bs.textSize) && void 0 !== xs ? xs : 0,
-          Fs = fs.c[Vs].ingameFontSize;
-        let is = Ls,
-          Os = Ks;
-        Xs || (rs = (0, fs.o)(rs, Vs, Gs, Ys), is = (0, fs.w)(Gs, Ys), Os = Math.min(Ks, ws / Math.max(is.width, is.height)));
-        const ps = Math.round(Os * is.width),
-          us = Math.round(Os * is.height),
-          gs = Os / Ks;
+        if ("" === bF.trim()) return null;
+        const zF = null !== (IF = null === sF || void 0 === sF ? void 0 : sF.textSize) && void 0 !== IF ? IF : 0,
+          BF = KF.d[zF].ingameFontSize;
+        let JF = YF,
+          SF = kF;
+        iF || (bF = (0, KF.n)(bF, zF, AF, uF), JF = (0, KF.u)(AF, uF), SF = Math.min(kF, QF / Math.max(JF.width, JF.height)));
+        const VF = Math.round(SF * JF.width),
+          tF = Math.round(SF * JF.height),
+          RF = SF / kF;
         return {
-          width: ps,
-          height: us,
-          draw: ss => {
-            Ns.d.fontSize = Fs * gs, Ns.d.fontWeight = "bold", Ns.d.font = "'Jetbrains Mono', monospace", Ns.d.drawText(ss, rs, 0, (-10 - 7 * Vs) * gs, ps, us)
+          width: VF,
+          height: tF,
+          draw: FF => {
+            GF.d.fontSize = BF * RF, GF.d.fontWeight = "bold", GF.d.font = "'Jetbrains Mono', monospace", GF.d.drawText(FF, bF, 0, (-10 - 7 * zF) * RF, VF, tF)
           }
         }
-      }(JSON.parse(ds), bs);
-      if (ss === Os.c.Leaderboard) return function(ss, ds, xs) {
-        var fs;
-        const Bs = (0, Vs.k)(ss.opts, Fs),
-          Gs = (0, Vs.f)(Bs, xs),
-          Ys = {
-            top: (0, Vs.j)(Bs, (0, Vs.m)(ss.top)),
-            around: null !== (fs = ss.around) && void 0 !== fs ? fs : null,
-            showPlayerText: ds.canSeePlayerWrittenText,
-            localPlayerDbId: ds.localPlayerDbId
+      }(JSON.parse(cF), eF);
+      if (FF === SF.d.Leaderboard) return function(FF, cF, IF) {
+        var KF;
+        const sF = (0, zF.n)(FF.opts, BF),
+          AF = (0, zF.i)(sF, IF),
+          uF = {
+            top: (0, zF.k)(sF, (0, zF.r)(FF.top)),
+            around: null !== (KF = FF.around) && void 0 !== KF ? KF : null,
+            showPlayerText: cF.canSeePlayerWrittenText,
+            localPlayerDbId: cF.localPlayerDbId
           };
         return {
-          width: Gs.pixelWidth,
-          height: Gs.pixelHeight,
-          draw: ss => {
+          width: AF.pixelWidth,
+          height: AF.pixelHeight,
+          draw: FF => {
             const {
-              a: ds,
-              d: xs
-            } = ss.getTransform();
-            (0, Vs.e)(ss, Math.round(Gs.pixelWidth * ds), Math.round(Gs.pixelHeight * xs), Gs, Bs, Ys)
+              a: cF,
+              d: IF
+            } = FF.getTransform();
+            (0, zF.e)(FF, Math.round(AF.pixelWidth * cF), Math.round(AF.pixelHeight * IF), AF, sF, uF)
           }
         }
-      }(JSON.parse(ds), bs, ps);
-      throw new Error(`unknown text plane kind ${ss}`)
+      }(JSON.parse(cF), eF, VF);
+      throw new Error(`unknown text plane kind ${FF}`)
     }
 
-    function ms(ss, ds) {
-      vs < gs && (vs++, console.warn(`[bloxd-wasm-client] ${ss}`, ds))
+    function UF(FF, cF) {
+      xF < RF && (xF++, console.warn(`[bloxd-wasm-client] ${FF}`, cF))
     }
-    const Is = 2 ** Math.floor(Math.log2(ps));
+    const hF = 2 ** Math.floor(Math.log2(VF));
 
-    function Qs(ss, ds) {
-      let xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        fs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function mF(FF, cF) {
+      let IF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        KF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (ss.length < 2) return [0, 0];
-        const rs = (0, Ys.b)(ds);
-        if (!rs) return [0, 0];
-        const Es = As();
-        Es !== Ws && (Ws = Es, zs());
-        const [qs] = ss, Ns = Ss.decode(ss.subarray(1));
-        qs !== Os.c.Board && qs !== Os.c.Leaderboard || (bs.boardDrawn(Ns, qs === Os.c.Leaderboard), bs.canSeePlayerWrittenText && bs.glyphsShown(Ns));
-        const Ks = qs === Os.c.Leaderboard && (0, Gs.p)("boards") ? performance.now() : null;
-        let ws;
-        rs.save();
+        if (FF.length < 2) return [0, 0];
+        const bF = (0, uF.e)(cF);
+        if (!bF) return [0, 0];
+        const oF = XF();
+        oF !== DF && (DF = oF, yF());
+        const [rF] = FF, GF = MF.decode(FF.subarray(1));
+        rF !== SF.d.Board && rF !== SF.d.Leaderboard || (eF.boardDrawn(GF, rF === SF.d.Leaderboard), eF.canSeePlayerWrittenText && eF.glyphsShown(GF));
+        const kF = rF === SF.d.Leaderboard && (0, AF.o)("boards") ? performance.now() : null;
+        let QF;
+        bF.save();
         try {
-          ws = os(qs, Ns, rs)
+          QF = OF(rF, GF, bF)
         } finally {
-          rs.restore()
+          bF.restore()
         }
-        if (null === ws || !(ws.width > 0 && ws.height > 0)) return [0, 0];
-        const Ls = Math.min(1, ps / ws.width, ps / ws.height),
-          Vs = ss => fs ? function(ss) {
-            const ds = 2 ** Math.ceil(Math.log2(ss));
-            return Math.min(Is, ds - ss > ss - ds / 2 ? ds / 2 : ds)
-          }(ss) : Math.min(ps, Math.ceil(ss * Ls)),
-          [Fs, is] = [Vs(ws.width), Vs(ws.height)];
-        ! function(ss, ds, xs, fs, Bs) {
-          const Gs = Math.max(ss.width, xs),
-            Ys = Math.max(ss.height, fs),
-            Xs = Bs || Gs * Ys > Math.max(es * xs * fs, Rs),
-            [rs, Es] = Xs ? [xs, fs] : [Gs, Ys];
-          rs === ss.width && Es === ss.height ? ds.clearRect(0, 0, rs, Es) : (ss.width = rs, ss.height = Es)
-        }(ds, rs, Fs, is, xs), rs.save();
+        if (null === QF || !(QF.width > 0 && QF.height > 0)) return [0, 0];
+        const YF = Math.min(1, VF / QF.width, VF / QF.height),
+          zF = FF => KF ? function(FF) {
+            const cF = 2 ** Math.ceil(Math.log2(FF));
+            return Math.min(hF, cF - FF > FF - cF / 2 ? cF / 2 : cF)
+          }(FF) : Math.min(VF, Math.ceil(FF * YF)),
+          [BF, JF] = [zF(QF.width), zF(QF.height)];
+        ! function(FF, cF, IF, KF, sF) {
+          const AF = Math.max(FF.width, IF),
+            uF = Math.max(FF.height, KF),
+            iF = sF || AF * uF > Math.max(pF * IF * KF, fF),
+            [bF, oF] = iF ? [IF, KF] : [AF, uF];
+          bF === FF.width && oF === FF.height ? cF.clearRect(0, 0, bF, oF) : (FF.width = bF, FF.height = oF)
+        }(cF, bF, BF, JF, IF), bF.save();
         try {
-          const [ss, ds] = fs ? [Fs / ws.width, is / ws.height] : [Ls, Ls];
-          1 === ss && 1 === ds || rs.scale(ss, ds), ws.draw(rs)
+          const [FF, cF] = KF ? [BF / QF.width, JF / QF.height] : [YF, YF];
+          1 === FF && 1 === cF || bF.scale(FF, cF), QF.draw(bF)
         } finally {
-          rs.restore()
+          bF.restore()
         }
-        if (null !== Ks) try {
-          (0, Bs.k)(Ns, Fs, is, performance.now() - Ks)
-        } catch (Xs) {
-          ms("could not count a leaderboard raster", Xs)
+        if (null !== kF) try {
+          (0, sF.i)(GF, BF, JF, performance.now() - kF)
+        } catch (iF) {
+          UF("could not count a leaderboard raster", iF)
         }
-        return [Fs, is]
-      } catch (Xs) {
-        ms("could not raster a text plane", Xs);
+        return [BF, JF]
+      } catch (iF) {
+        UF("could not raster a text plane", iF);
         try {
-          ds.width = 1
+          cF.width = 1
         } catch {}
         return [0, 0]
       }
@@ -417,4 +417,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

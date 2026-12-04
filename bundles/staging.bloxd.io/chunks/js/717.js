@@ -1,19 +1,19 @@
 export const id = 717;
 export const ids = [717];
 export const modules = {
-  67318: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      postprocessVertexShaderWGSL: () => Ys
+  67212: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      lod3DPixelShader: () => uF
     });
-    var fs = xs(43583);
-    const Bs = "postprocessVertexShader",
-      Gs = "attribute position: vec2<f32>;uniform scale: vec2<f32>;varying vUV: vec2<f32>;const madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvertexOutputs.vUV=(vertexInputs.position*madd+madd)*uniforms.scale;vertexOutputs.position=vec4(vertexInputs.position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
-    fs.d.ShadersStoreWGSL[Bs] || (fs.d.ShadersStoreWGSL[Bs] = Gs);
-    const Ys = {
-      name: Bs,
-      shader: Gs
+    var KF = IF(43316);
+    const sF = "lod3DPixelShader",
+      AF = "precision highp float;precision highp sampler3D;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler3D textureSampler;uniform float lod;uniform float slice;uniform int gamma;void main(void)\n{ivec3 textureCoordinates=ivec3(vUV*vec2(textureSize(textureSampler,0).xy),int(slice));gl_FragColor=texelFetch(textureSampler,textureCoordinates,int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
+    KF.e.ShadersStore[sF] || (KF.e.ShadersStore[sF] = AF);
+    const uF = {
+      name: sF,
+      shader: AF
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

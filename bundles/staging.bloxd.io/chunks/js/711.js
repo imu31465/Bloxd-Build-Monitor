@@ -1,62 +1,27 @@
 export const id = 711;
 export const ids = [711];
 export const modules = {
-  67273: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      applyLightFoOffset: () => Ys,
-      getFloatingOriginOffset: () => Bs,
-      lightFoVersion: () => Gs,
-      wrapRenderableForFO: () => Xs
-    });
-    var fs = xs(56655);
+  67145: (FF, cF, IF) => {
+    function KF(FF, cF, IF, KF, sF, AF, uF) {
+      const iF = cF,
+        bF = KF,
+        oF = IF;
+      FF[oF + 0] = iF[bF + 0], FF[oF + 1] = iF[bF + 1], FF[oF + 2] = iF[bF + 2], FF[oF + 3] = iF[bF + 3], FF[oF + 4] = iF[bF + 4], FF[oF + 5] = iF[bF + 5], FF[oF + 6] = iF[bF + 6], FF[oF + 7] = iF[bF + 7], FF[oF + 8] = iF[bF + 8], FF[oF + 9] = iF[bF + 9], FF[oF + 10] = iF[bF + 10], FF[oF + 11] = iF[bF + 11], FF[oF + 12] = iF[bF + 12] - sF, FF[oF + 13] = iF[bF + 13] - AF, FF[oF + 14] = iF[bF + 14] - uF, FF[oF + 15] = iF[bF + 15]
+    }
 
-    function Bs(ss) {
-      const ds = ss.camera;
-      if (!ds) return {
-        x: 0,
-        y: 0,
-        z: 0
-      };
-      const xs = ds.worldMatrix;
-      return {
-        x: xs[12],
-        y: xs[13],
-        z: xs[14]
+    function sF(FF) {
+      return (cF, IF, sF, AF) => {
+        const uF = FF.camera;
+        if (!uF) return void KF(cF, IF, sF, AF, 0, 0, 0);
+        const iF = uF.worldMatrix;
+        KF(cF, IF, sF, AF, iF[12], iF[13], iF[14])
       }
     }
-
-    function Gs(ss) {
-      return ss.camera ? ss.camera.worldMatrixVersion : 0
-    }
-
-    function Ys(ss, ds) {
-      const xs = ds.camera?.worldMatrix;
-      if (!xs) return;
-      const Bs = xs[12],
-        Gs = xs[13],
-        Ys = xs[14];
-      let Xs = 0;
-      for (const rs of ds.lights) {
-        if (Xs >= fs.b) break;
-        if (!rs._writeLightUbo) continue;
-        const ds = 4 + 16 * Xs,
-          xs = ss[ds + 3];
-        if (0 === xs || 2 === xs) {
-          const xs = rs.worldMatrix;
-          ss[ds] = xs[12] - Bs, ss[ds + 1] = xs[13] - Gs, ss[ds + 2] = xs[14] - Ys
-        }
-        Xs++
-      }
-    }
-
-    function Xs(ss, ds, xs) {
-      let fs = -1;
-      return () => {
-        const Bs = ds.camera ? ds.camera.worldMatrixVersion : -1;
-        Bs !== fs && (xs(), fs = Bs), ss()
-      }
-    }
+    IF.r(cF), IF.d(cF, {
+      makePackMeshWorld: () => sF,
+      packMat4IntoF32WithOffset: () => KF
+    })
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

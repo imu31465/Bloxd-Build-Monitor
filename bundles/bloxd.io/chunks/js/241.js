@@ -1,243 +1,243 @@
 export const id = 241;
 export const ids = [241];
 export const modules = {
-  36556: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => dj,
-      e: () => gj,
-      h: () => Zj,
-      l: () => yj,
-      n: () => Aj,
-      o: () => ij,
-      q: () => pj,
-      s: () => uj,
-      v: () => Rj,
-      z: () => Cj,
-      C: () => ej
+  36356: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => Fc,
+      g: () => Rc,
+      h: () => Tc,
+      l: () => Pc,
+      o: () => Xc,
+      s: () => Jc,
+      u: () => Vc,
+      v: () => tc,
+      x: () => fc,
+      z: () => dc,
+      A: () => pc
     });
-    var fs = xs(898),
-      Bs = xs(16),
-      Gs = xs(117),
-      Ys = xs(1956),
-      Xs = xs(5819),
-      rs = xs(4630),
-      Es = xs(4635),
-      qs = xs(4722),
-      Ns = xs(31);
+    var KF = IF(922),
+      sF = IF(26),
+      AF = IF(120),
+      uF = IF(1905),
+      iF = IF(5753),
+      bF = IF(4569),
+      oF = IF(4578),
+      rF = IF(4666),
+      GF = IF(49);
     const {
-      windows: Ks,
-      target: ws,
-      stepDown: Ls,
-      stepUp: Vs,
-      noGain: Fs,
-      probe: is
-    } = Es.e, Os = 1e3 / 60 * 1.08, ps = 1e3 / 55, us = 1e3 / 45, gs = 1e3 / 30 * .92, es = 1e3 / 30 * 1.08;
-    class Rs {
+      windows: kF,
+      target: QF,
+      stepDown: YF,
+      stepUp: zF,
+      noGain: BF,
+      probe: JF
+    } = oF.c, SF = 1e3 / 60 * 1.08, VF = 1e3 / 55, tF = 1e3 / 45, RF = 1e3 / 30 * .92, pF = 1e3 / 30 * 1.08;
+    class fF {
       constructor() {
         this.lastMs = -1, this.runBand = -1, this.runLength = 0, this.votes60 = 0, this.votesMid = 0, this.sumMidMs = 0, this.votes30 = 0, this.steadyVotes30 = 0, this.steadyFastAfter30 = 0, this.capRuledOut = !1
       }
-      frame(ss, ds) {
-        const xs = ss - this.lastMs;
-        this.lastMs = ss;
-        const fs = function(ss) {
-          if (ss <= 0 || ss > 100) return -1;
-          if (ss <= Os) return 0;
-          if (ss >= ps && ss <= us) return 1;
-          return ss >= gs && ss <= es ? 2 : -1
-        }(xs);
-        0 === fs && 2 === this.runBand && ds && (this.steadyFastAfter30++, this.capRuledOut ||= this.steadyVotes30 >= 60 && this.steadyFastAfter30 >= .1 * this.steadyVotes30), fs !== this.runBand && (this.runBand = fs, this.runLength = 0), fs < 0 || ++this.runLength < 3 || (0 === fs ? this.votes60++ : 1 === fs ? (this.votesMid++, this.sumMidMs += xs) : (this.votes30++, ds && this.steadyVotes30++))
+      frame(FF, cF) {
+        const IF = FF - this.lastMs;
+        this.lastMs = FF;
+        const KF = function(FF) {
+          if (FF <= 0 || FF > 100) return -1;
+          if (FF <= SF) return 0;
+          if (FF >= VF && FF <= tF) return 1;
+          return FF >= RF && FF <= pF ? 2 : -1
+        }(IF);
+        0 === KF && 2 === this.runBand && cF && (this.steadyFastAfter30++, this.capRuledOut ||= this.steadyVotes30 >= 60 && this.steadyFastAfter30 >= .1 * this.steadyVotes30), KF !== this.runBand && (this.runBand = KF, this.runLength = 0), KF < 0 || ++this.runLength < 3 || (0 === KF ? this.votes60++ : 1 === KF ? (this.votesMid++, this.sumMidMs += IF) : (this.votes30++, cF && this.steadyVotes30++))
       }
       hz() {
         return this.votes60 >= 60 ? 60 : this.votesMid >= 60 ? 1e3 * this.votesMid / this.sumMidMs : this.votes30 >= 60 && !this.capRuledOut ? 30 : 60
       }
     }
 
-    function Ss(ss, ds, xs) {
+    function MF(FF, cF, IF) {
       const {
-        fast: fs,
-        masked: Bs,
-        longFrame: Gs,
-        paced: Ys
-      } = ss;
-      return !Gs && (fs && !Ys || ds) ? Bs && !xs ? "hold" : "rise" : Bs ? ss.dropping ? "break" : "hold" : (Gs ? fs || ds : fs && !xs) ? "hold" : "break"
+        fast: KF,
+        masked: sF,
+        longFrame: AF,
+        paced: uF
+      } = FF;
+      return !AF && (KF && !uF || cF) ? sF && !IF ? "hold" : "rise" : sF ? FF.dropping ? "break" : "hold" : (AF ? KF || cF : KF && !IF) ? "hold" : "break"
     }
-    const bs = Ks.windowMs,
-      Ws = Ks.settleMs,
-      cs = Ks.graceMs,
-      Hs = Ks.minIntervals,
-      vs = 1e3 * Hs / bs,
-      Us = Math.floor(1e4 / bs),
-      Ts = Fs.backoffMs,
-      ys = Fs.maxMs;
-    class Zs {
-      constructor(ss, ds) {
+    const eF = kF.windowMs,
+      DF = kF.settleMs,
+      LF = kF.graceMs,
+      CF = kF.minIntervals,
+      xF = 1e3 * CF / eF,
+      aF = Math.floor(1e4 / eF),
+      qF = BF.backoffMs,
+      PF = BF.maxMs;
+    class TF {
+      constructor(FF, cF) {
         let {
-          lowest: xs,
-          startStep: fs = 0,
-          noGain: Bs = null,
-          upWait: Gs = null,
-          probeShare: Ys = 0
-        } = ds;
-        this.hooks = ss, this.step = void 0, this.lowest = void 0, this.phase = {
+          lowest: IF,
+          startStep: KF = 0,
+          noGain: sF = null,
+          upWait: AF = null,
+          probeShare: uF = 0
+        } = cF;
+        this.hooks = FF, this.step = void 0, this.lowest = void 0, this.phase = {
           kind: "watch"
-        }, this.noGain = void 0, this.downUntilMs = void 0, this.downBackoffMs = void 0, this.noGainFps = void 0, this.keptFps = void 0, this.lenientUpFps = void 0, this.lenientUpAtMs = void 0, this.upFailures = void 0, this.upUntilMs = void 0, this.probeFailures = void 0, this.probeUntilMs = void 0, this.climbing = void 0, this.climbed = null, this.cleanRun = 0, this.dropRun = 0, this.dropRunMasked = !1, this.dropRunFpsSum = 0, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0, this.probeShare = void 0, this.probeQuiet = 0, this.baseFps = new Float64Array(is.baseWindows), this.baseCount = 0, this.baseNext = 0, this.refresh = new Rs, this.wasMeasuring = !1, this.lastFrameMs = -1, this.resizedMs = Number.NEGATIVE_INFINITY, this.quietUntilMs = 0, this.graceUntilMs = 0, this.windowStartMs = -1, this.lastDrawnMs = 0, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = !1, this.slowStartMs = -1, this.slowIntervals = 0, this.slowMasked = !1, this.log = [], this.windows = [], this.lastTargetFps = ws.maxFps, this.lowest = xs, this.probeShare = Ys, this.step = Math.min(fs, xs), this.noGain = Bs, this.climbing = this.step > 0;
-        const Xs = xs + 1;
-        this.downUntilMs = new Array(Xs).fill(0), this.downBackoffMs = new Array(Xs).fill(0), this.noGainFps = new Array(Xs).fill(0), this.noGainFps[0] = null === Bs ? 0 : Bs.fps, this.keptFps = new Array(Xs).fill(0), this.lenientUpFps = new Array(Xs).fill(0), this.lenientUpAtMs = new Array(Xs).fill(0), this.upFailures = new Array(Xs).fill(0), this.upUntilMs = new Array(Xs).fill(0), this.probeFailures = new Array(Xs).fill(0), this.probeUntilMs = new Array(Xs).fill(0), null !== Gs && Gs.step >= 0 && Gs.step < Xs && (this.upUntilMs[Gs.step] = Gs.untilMs)
+        }, this.noGain = void 0, this.downUntilMs = void 0, this.downBackoffMs = void 0, this.noGainFps = void 0, this.keptFps = void 0, this.lenientUpFps = void 0, this.lenientUpAtMs = void 0, this.upFailures = void 0, this.upUntilMs = void 0, this.probeFailures = void 0, this.probeUntilMs = void 0, this.climbing = void 0, this.climbed = null, this.cleanRun = 0, this.dropRun = 0, this.dropRunMasked = !1, this.dropRunFpsSum = 0, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0, this.probeShare = void 0, this.probeQuiet = 0, this.baseFps = new Float64Array(JF.baseWindows), this.baseCount = 0, this.baseNext = 0, this.refresh = new fF, this.wasMeasuring = !1, this.lastFrameMs = -1, this.resizedMs = Number.NEGATIVE_INFINITY, this.quietUntilMs = 0, this.graceUntilMs = 0, this.windowStartMs = -1, this.lastDrawnMs = 0, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = !1, this.slowStartMs = -1, this.slowIntervals = 0, this.slowMasked = !1, this.log = [], this.windows = [], this.lastTargetFps = QF.maxFps, this.lowest = IF, this.probeShare = uF, this.step = Math.min(KF, IF), this.noGain = sF, this.climbing = this.step > 0;
+        const iF = IF + 1;
+        this.downUntilMs = new Array(iF).fill(0), this.downBackoffMs = new Array(iF).fill(0), this.noGainFps = new Array(iF).fill(0), this.noGainFps[0] = null === sF ? 0 : sF.fps, this.keptFps = new Array(iF).fill(0), this.lenientUpFps = new Array(iF).fill(0), this.lenientUpAtMs = new Array(iF).fill(0), this.upFailures = new Array(iF).fill(0), this.upUntilMs = new Array(iF).fill(0), this.probeFailures = new Array(iF).fill(0), this.probeUntilMs = new Array(iF).fill(0), null !== AF && AF.step >= 0 && AF.step < iF && (this.upUntilMs[AF.step] = AF.untilMs)
       }
       currentStep() {
         return this.step
       }
-      frame(ss, ds, xs) {
-        let fs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (this.refresh.frame(ss, xs && !fs), !xs) return void this.leave(ss);
-        const Bs = ss - this.lastFrameMs,
-          Gs = this.resizeStall(ss);
-        if (Bs > 2e3 && !Gs && this.leave(this.lastFrameMs), !this.wasMeasuring) return this.wasMeasuring = !0, this.lastFrameMs = ss, this.quietUntilMs = Math.max(this.quietUntilMs, ss + cs), this.graceUntilMs = ss + cs, this.windowStartMs = -1, void(this.slowStartMs = -1);
-        Bs > 500 && (this.hitch(ss), Gs && (this.slowStartMs = -1)), this.lastFrameMs = ss, ss >= this.quietUntilMs && this.countWindow(ss, ds, fs) || ds && ss >= this.graceUntilMs && this.countSlow(ss, fs)
+      frame(FF, cF, IF) {
+        let KF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (this.refresh.frame(FF, IF && !KF), !IF) return void this.leave(FF);
+        const sF = FF - this.lastFrameMs,
+          AF = this.resizeStall(FF);
+        if (sF > 2e3 && !AF && this.leave(this.lastFrameMs), !this.wasMeasuring) return this.wasMeasuring = !0, this.lastFrameMs = FF, this.quietUntilMs = Math.max(this.quietUntilMs, FF + LF), this.graceUntilMs = FF + LF, this.windowStartMs = -1, void(this.slowStartMs = -1);
+        sF > 500 && (this.hitch(FF), AF && (this.slowStartMs = -1)), this.lastFrameMs = FF, FF >= this.quietUntilMs && this.countWindow(FF, cF, KF) || cF && FF >= this.graceUntilMs && this.countSlow(FF, KF)
       }
-      countWindow(ss, ds, xs) {
-        if (this.windowStartMs < 0) return !!ds && (this.windowStartMs = ss, this.lastDrawnMs = ss, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = xs, !1);
-        if (this.windowMasked ||= xs, !ds) return this.windowHeld++, !1;
-        this.windowIntervals++, this.windowMaxIntervalMs = Math.max(this.windowMaxIntervalMs, ss - this.lastDrawnMs), this.lastDrawnMs = ss;
-        const fs = ss - this.windowStartMs;
-        if (fs < bs) return !1;
-        const Bs = this.windowIntervals,
-          Gs = 1e3 * Bs / fs,
-          Ys = this.windowHeld,
-          Xs = this.windowMaxIntervalMs,
-          rs = this.windowMasked;
-        if (this.windowStartMs = -1, Bs < Hs) return !1;
+      countWindow(FF, cF, IF) {
+        if (this.windowStartMs < 0) return !!cF && (this.windowStartMs = FF, this.lastDrawnMs = FF, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = IF, !1);
+        if (this.windowMasked ||= IF, !cF) return this.windowHeld++, !1;
+        this.windowIntervals++, this.windowMaxIntervalMs = Math.max(this.windowMaxIntervalMs, FF - this.lastDrawnMs), this.lastDrawnMs = FF;
+        const KF = FF - this.windowStartMs;
+        if (KF < eF) return !1;
+        const sF = this.windowIntervals,
+          AF = 1e3 * sF / KF,
+          uF = this.windowHeld,
+          iF = this.windowMaxIntervalMs,
+          bF = this.windowMasked;
+        if (this.windowStartMs = -1, sF < CF) return !1;
         this.slowStartMs = -1;
-        const Es = this.targetFps();
-        return this.decide(Gs, 1, {
-          fast: Gs >= Es * ws.cleanShare,
-          dropping: Gs < Es * ws.dropShare,
-          masked: rs,
-          longFrame: Xs > ws.cleanMaxIntervalMs,
-          paced: Ys > ws.maxHeldFrames && Gs < .999 * Es
-        }, ss), !0
+        const oF = this.targetFps();
+        return this.decide(AF, 1, {
+          fast: AF >= oF * QF.cleanShare,
+          dropping: AF < oF * QF.dropShare,
+          masked: bF,
+          longFrame: iF > QF.cleanMaxIntervalMs,
+          paced: uF > QF.maxHeldFrames && AF < .999 * oF
+        }, FF), !0
       }
       targetFps() {
-        return this.lastTargetFps = Math.min(ws.maxFps, this.refresh.hz()), this.lastTargetFps
+        return this.lastTargetFps = Math.min(QF.maxFps, this.refresh.hz()), this.lastTargetFps
       }
-      countSlow(ss, ds) {
-        if (this.slowStartMs < 0) return this.slowStartMs = ss, this.slowIntervals = 0, void(this.slowMasked = ds);
-        this.slowMasked ||= ds, this.slowIntervals++;
-        const xs = ss - this.slowStartMs;
-        if (xs < 1e4) return;
-        const fs = 1e3 * this.slowIntervals / xs,
-          Bs = this.slowMasked;
-        this.slowStartMs = -1, this.countSlow(ss, ds), fs < vs && (this.windowStartMs = -1, this.decide(fs, Us, {
+      countSlow(FF, cF) {
+        if (this.slowStartMs < 0) return this.slowStartMs = FF, this.slowIntervals = 0, void(this.slowMasked = cF);
+        this.slowMasked ||= cF, this.slowIntervals++;
+        const IF = FF - this.slowStartMs;
+        if (IF < 1e4) return;
+        const KF = 1e3 * this.slowIntervals / IF,
+          sF = this.slowMasked;
+        this.slowStartMs = -1, this.countSlow(FF, cF), KF < xF && (this.windowStartMs = -1, this.decide(KF, aF, {
           fast: !1,
           dropping: !0,
-          masked: Bs,
+          masked: sF,
           longFrame: !1,
           paced: !1
-        }, ss))
+        }, FF))
       }
-      resizeStall(ss) {
-        return this.lastFrameMs - this.resizedMs <= Ws && ss - this.lastFrameMs <= 15e3
+      resizeStall(FF) {
+        return this.lastFrameMs - this.resizedMs <= DF && FF - this.lastFrameMs <= 15e3
       }
-      paused(ss) {
-        this.refresh.frame(ss, !1), ss - this.lastFrameMs > 2e3 && (this.quietUntilMs = Math.max(this.quietUntilMs, ss + cs), this.graceUntilMs = ss + cs), this.lastFrameMs = ss, this.slowStartMs = -1, this.hitch(ss)
+      paused(FF) {
+        this.refresh.frame(FF, !1), FF - this.lastFrameMs > 2e3 && (this.quietUntilMs = Math.max(this.quietUntilMs, FF + LF), this.graceUntilMs = FF + LF), this.lastFrameMs = FF, this.slowStartMs = -1, this.hitch(FF)
       }
-      resized(ss) {
-        this.resizedMs = ss, this.hitch(ss)
+      resized(FF) {
+        this.resizedMs = FF, this.hitch(FF)
       }
       hidden() {
         this.leave(this.lastFrameMs)
       }
-      leave(ss) {
-        this.wasMeasuring && (this.wasMeasuring = !1, this.left(ss))
+      leave(FF) {
+        this.wasMeasuring && (this.wasMeasuring = !1, this.left(FF))
       }
-      hitch(ss) {
-        this.windowStartMs = -1, this.quietUntilMs = Math.max(this.quietUntilMs, ss + Ws)
+      hitch(FF) {
+        this.windowStartMs = -1, this.quietUntilMs = Math.max(this.quietUntilMs, FF + DF)
       }
-      left(ss) {
+      left(FF) {
         this.windowStartMs = -1, this.slowStartMs = -1, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun();
-        const ds = this.phase;
-        "watch" !== ds.kind && (this.phase = {
+        const cF = this.phase;
+        "watch" !== cF.kind && (this.phase = {
           kind: "watch"
-        }, "down" === ds.kind && (this.downUntilMs[ds.from] = ss + Ts, this.noGainFps[ds.from] = 0, 0 === ds.from && null !== this.noGain && (this.noGain = {
+        }, "down" === cF.kind && (this.downUntilMs[cF.from] = FF + qF, this.noGainFps[cF.from] = 0, 0 === cF.from && null !== this.noGain && (this.noGain = {
           ...this.noGain,
-          untilMs: Math.min(this.noGain.untilMs, ss + Ts)
-        })), this.setStep(ds.from, 0, ss, "left"), "up" === ds.kind && (this.climbed = ds.fromClimbed))
+          untilMs: Math.min(this.noGain.untilMs, FF + qF)
+        })), this.setStep(cF.from, 0, FF, "left"), "up" === cF.kind && (this.climbed = cF.fromClimbed))
       }
-      decide(ss, ds, xs, fs) {
+      decide(FF, cF, IF, KF) {
         const {
-          dropping: Bs,
-          masked: Gs
-        } = xs;
+          dropping: sF,
+          masked: AF
+        } = IF;
         128 === this.windows.length && this.windows.shift(), this.windows.push({
-          atMs: fs,
+          atMs: KF,
           step: this.step,
-          fps: Math.round(10 * ss) / 10,
-          windows: ds,
-          masked: Gs,
-          dropping: Bs
+          fps: Math.round(10 * FF) / 10,
+          windows: cF,
+          masked: AF,
+          dropping: sF
         });
-        const Ys = this.phase;
-        switch (Ys.kind) {
+        const uF = this.phase;
+        switch (uF.kind) {
           case "watch": {
-            Gs || 1 !== ds || (this.baseFps[this.baseNext] = ss, this.baseNext = (this.baseNext + 1) % this.baseFps.length, this.baseCount = Math.min(this.baseCount + 1, this.baseFps.length));
-            const Ys = !Bs && this.keptAfterDip(this.step) && ss >= this.keptFps[this.step] * Vs.recoverGain;
-            return void this.watch(ss, ds, Ss(xs, Ys, !1), Bs, Gs, fs)
+            AF || 1 !== cF || (this.baseFps[this.baseNext] = FF, this.baseNext = (this.baseNext + 1) % this.baseFps.length, this.baseCount = Math.min(this.baseCount + 1, this.baseFps.length));
+            const uF = !sF && this.keptAfterDip(this.step) && FF >= this.keptFps[this.step] * zF.recoverGain;
+            return void this.watch(FF, cF, MF(IF, uF, !1), sF, AF, KF)
           }
           case "down": {
-            if (Ys.judged += ds, Ys.fpsSum += ss * ds, Ys.minFps = Math.min(Ys.minFps, ss), Gs || (Ys.clean += ds, Ys.cleanFpsSum += ss * ds, Ys.cleanMinFps = Math.min(Ys.cleanMinFps, ss)), Ys.judged < Ls.judgeWindows) return;
-            const xs = Ys.clean > 0 ? Ys.cleanFpsSum / Ys.clean : Ys.fpsSum / Ys.judged;
-            if (xs >= Ys.fromFps * Ls.keepGain) {
-              const ss = Ys.clean > 0 ? Ys.cleanMinFps : Ys.minFps;
-              this.keepDown(Ys.from, Ys.fromFps, xs, Math.min(ss, Ys.fromFps * Ls.keepGain), fs)
-            } else this.noGainFrom(Ys, xs, fs);
+            if (uF.judged += cF, uF.fpsSum += FF * cF, uF.minFps = Math.min(uF.minFps, FF), AF || (uF.clean += cF, uF.cleanFpsSum += FF * cF, uF.cleanMinFps = Math.min(uF.cleanMinFps, FF)), uF.judged < YF.judgeWindows) return;
+            const IF = uF.clean > 0 ? uF.cleanFpsSum / uF.clean : uF.fpsSum / uF.judged;
+            if (IF >= uF.fromFps * YF.keepGain) {
+              const FF = uF.clean > 0 ? uF.cleanMinFps : uF.minFps;
+              this.keepDown(uF.from, uF.fromFps, IF, Math.min(FF, uF.fromFps * YF.keepGain), KF)
+            } else this.noGainFrom(uF, IF, KF);
             return
           }
           case "up": {
-            const ds = this.keptAfterDip(Ys.from),
-              Xs = Ss(xs, ds && !Bs, !0);
-            if ("hold" === Xs && (Ys.maskedHolds += Gs ? 1 : 0, ++Ys.holds <= Vs.trialHoldWindows)) return;
-            if ("rise" !== Xs) return Gs || "hold" === Xs && Ys.maskedHolds > 0 ? this.spoilTrial(Ys, ss, fs) : this.failTrialOf(Ys, ss, fs), void(this.climbed = Ys.fromClimbed);
-            if (Ys.fpsSum += ss, Gs || (Ys.cleanJudged++, Ys.cleanFpsSum += ss), ++Ys.judged >= Vs.trialWindows) {
-              const xs = Ys.cleanJudged > 0,
-                Bs = xs ? Ys.cleanFpsSum / Ys.cleanJudged : Ys.fpsSum / Ys.judged;
-              if (ds && !this.probeBarMet(Bs, Ys.baseFps)) return xs ? this.failTrialOf(Ys, ss, fs) : this.spoilTrial(Ys, ss, fs), void(this.climbed = Ys.fromClimbed);
+            const cF = this.keptAfterDip(uF.from),
+              iF = MF(IF, cF && !sF, !0);
+            if ("hold" === iF && (uF.maskedHolds += AF ? 1 : 0, ++uF.holds <= zF.trialHoldWindows)) return;
+            if ("rise" !== iF) return AF || "hold" === iF && uF.maskedHolds > 0 ? this.spoilTrial(uF, FF, KF) : this.failTrialOf(uF, FF, KF), void(this.climbed = uF.fromClimbed);
+            if (uF.fpsSum += FF, AF || (uF.cleanJudged++, uF.cleanFpsSum += FF), ++uF.judged >= zF.trialWindows) {
+              const IF = uF.cleanJudged > 0,
+                sF = IF ? uF.cleanFpsSum / uF.cleanJudged : uF.fpsSum / uF.judged;
+              if (cF && !this.probeBarMet(sF, uF.baseFps)) return IF ? this.failTrialOf(uF, FF, KF) : this.spoilTrial(uF, FF, KF), void(this.climbed = uF.fromClimbed);
               this.watchAt(this.step), this.climbed = {
-                from: Ys.from,
+                from: uF.from,
                 heldWindows: 0,
-                below: Ys.fromClimbed
-              }, this.lenientUpFps[this.step] = ds ? Ys.fpsSum / Ys.judged : 0, this.lenientUpAtMs[this.step] = fs, this.record(fs, ss, "up_kept")
+                below: uF.fromClimbed
+              }, this.lenientUpFps[this.step] = cF ? uF.fpsSum / uF.judged : 0, this.lenientUpAtMs[this.step] = KF, this.record(KF, FF, "up_kept")
             }
             return
           }
         }
       }
-      watch(ss, ds, xs, fs, Bs, Gs) {
-        const Ys = this.climbed;
-        null !== Ys && !fs && !Bs && ++Ys.heldWindows >= Vs.heldWindows && (this.climbed = null, this.record(Gs, ss, "er"), this.hooks.er(this.step)), fs ? (this.dropRun += ds, this.dropRunFpsSum += ss * ds, this.dropRunMasked ||= Bs, Bs || (this.dropRunClean += ds, this.dropRunCleanFpsSum += ss * ds)) : this.resetDropRun(), "hold" !== xs && (this.cleanRun = "rise" === xs ? this.cleanRun + 1 : 0), fs ? this.probeQuiet = 0 : Bs || this.probeQuiet++;
-        const Xs = null !== this.climbed ? Vs : Ls;
-        if (this.dropRun >= (this.dropRunMasked ? Xs.maskedWindows : Xs.dropWindows)) {
-          const ds = this.dropRunClean > 0 ? this.dropRunCleanFpsSum / this.dropRunClean : this.dropRunFpsSum / this.dropRun,
-            xs = this.dropRunClean >= Ls.dropWindows && ds < this.noGainFps[this.step] * Fs.heavierShare;
+      watch(FF, cF, IF, KF, sF, AF) {
+        const uF = this.climbed;
+        null !== uF && !KF && !sF && ++uF.heldWindows >= zF.heldWindows && (this.climbed = null, this.record(AF, FF, "nu"), this.hooks.nu(this.step)), KF ? (this.dropRun += cF, this.dropRunFpsSum += FF * cF, this.dropRunMasked ||= sF, sF || (this.dropRunClean += cF, this.dropRunCleanFpsSum += FF * cF)) : this.resetDropRun(), "hold" !== IF && (this.cleanRun = "rise" === IF ? this.cleanRun + 1 : 0), KF ? this.probeQuiet = 0 : sF || this.probeQuiet++;
+        const iF = null !== this.climbed ? zF : YF;
+        if (this.dropRun >= (this.dropRunMasked ? iF.maskedWindows : iF.dropWindows)) {
+          const cF = this.dropRunClean > 0 ? this.dropRunCleanFpsSum / this.dropRunClean : this.dropRunFpsSum / this.dropRun,
+            IF = this.dropRunClean >= YF.dropWindows && cF < this.noGainFps[this.step] * BF.heavierShare;
           this.resetDropRun();
-          const fs = this.climbed;
-          return void(null !== fs ? (this.failUp(this.step, fs.from, ss, Gs), this.climbed = fs.below) : this.step < this.lowest && (xs || this.waitOver(Gs)) && (this.climbing = !1, this.phase = {
+          const KF = this.climbed;
+          return void(null !== KF ? (this.failUp(this.step, KF.from, FF, AF), this.climbed = KF.below) : this.step < this.lowest && (IF || this.waitOver(AF)) && (this.climbing = !1, this.phase = {
             kind: "down",
             from: this.step,
-            fromFps: ds,
-            early: !this.waitOver(Gs),
+            fromFps: cF,
+            early: !this.waitOver(AF),
             judged: 0,
             fpsSum: 0,
             minFps: 1 / 0,
             clean: 0,
             cleanFpsSum: 0,
             cleanMinFps: 1 / 0
-          }, this.setStep(this.step + 1, ds, Gs, "down")))
+          }, this.setStep(this.step + 1, cF, AF, "down")))
         }
-        const rs = this.step - 1;
-        rs < 0 || Gs < this.upUntilMs[rs] || (this.cleanRun >= (this.climbing ? Vs.climbWindows : Vs.cleanWindows) ? this.tryUp(ss, Gs, "up") : this.probeShare > 0 && this.keptAfterDip(this.step) && this.probeQuiet >= is.windows && this.baseCount > 0 && Gs >= this.probeUntilMs[rs] && this.tryUp(ss, Gs, "probe"))
+        const bF = this.step - 1;
+        bF < 0 || AF < this.upUntilMs[bF] || (this.cleanRun >= (this.climbing ? zF.climbWindows : zF.cleanWindows) ? this.tryUp(FF, AF, "up") : this.probeShare > 0 && this.keptAfterDip(this.step) && this.probeQuiet >= JF.windows && this.baseCount > 0 && AF >= this.probeUntilMs[bF] && this.tryUp(FF, AF, "probe"))
       }
-      tryUp(ss, ds, xs) {
-        const fs = this.probeShare > 0 ? this.baseMedian() : 0;
+      tryUp(FF, cF, IF) {
+        const KF = this.probeShare > 0 ? this.baseMedian() : 0;
         this.phase = {
           kind: "up",
           from: this.step,
@@ -246,424 +246,424 @@ export const modules = {
           holds: 0,
           maskedHolds: 0,
           fromClimbed: this.climbed,
-          baseFps: fs,
-          probe: "probe" === xs,
+          baseFps: KF,
+          probe: "probe" === IF,
           cleanJudged: 0,
           cleanFpsSum: 0
-        }, this.setStep(this.step - 1, ss, ds, xs)
+        }, this.setStep(this.step - 1, FF, cF, IF)
       }
-      probeBarMet(ss, ds) {
-        return 0 === this.probeShare || 0 === ds || ss >= Math.min(ds, this.lastTargetFps) * this.probeShare
+      probeBarMet(FF, cF) {
+        return 0 === this.probeShare || 0 === cF || FF >= Math.min(cF, this.lastTargetFps) * this.probeShare
       }
       baseMedian() {
-        const ss = Array.from(this.baseFps.subarray(0, this.baseCount)).sort(((ss, ds) => ss - ds)),
-          ds = ss.length >> 1;
-        return 0 === ss.length ? 0 : ss.length % 2 === 1 ? ss[ds] : (ss[ds - 1] + ss[ds]) / 2
+        const FF = Array.from(this.baseFps.subarray(0, this.baseCount)).sort(((FF, cF) => FF - cF)),
+          cF = FF.length >> 1;
+        return 0 === FF.length ? 0 : FF.length % 2 === 1 ? FF[cF] : (FF[cF - 1] + FF[cF]) / 2
       }
-      waitOver(ss) {
-        return !(0 === this.step && null !== this.noGain && ss < this.noGain.untilMs) && ss >= this.downUntilMs[this.step]
+      waitOver(FF) {
+        return !(0 === this.step && null !== this.noGain && FF < this.noGain.untilMs) && FF >= this.downUntilMs[this.step]
       }
-      keptAfterDip(ss) {
-        return this.keptFps[ss] > 0
+      keptAfterDip(FF) {
+        return this.keptFps[FF] > 0
       }
-      keepDown(ss, ds, xs, fs, Bs) {
-        this.watchAt(this.step), this.keptFps[this.step] = fs;
-        const Gs = this.lenientUpFps[ss];
-        Gs > 0 && Bs - this.lenientUpAtMs[ss] < Vs.lenientFailMs && ds * Vs.recoverGain >= Gs && this.failTrial(ss, Bs), this.downBackoffMs[ss] = 0, this.noGainFps[ss] = 0, this.record(Bs, xs, "down_kept"), 0 === ss && null !== this.noGain && (this.noGain = null, this.hooks.noGain(null)), this.hooks.KE(this.step)
+      keepDown(FF, cF, IF, KF, sF) {
+        this.watchAt(this.step), this.keptFps[this.step] = KF;
+        const AF = this.lenientUpFps[FF];
+        AF > 0 && sF - this.lenientUpAtMs[FF] < zF.lenientFailMs && cF * zF.recoverGain >= AF && this.failTrial(FF, sF), this.downBackoffMs[FF] = 0, this.noGainFps[FF] = 0, this.record(sF, IF, "down_kept"), 0 === FF && null !== this.noGain && (this.noGain = null, this.hooks.noGain(null)), this.hooks.SG(this.step)
       }
-      noGainFrom(ss, ds, xs) {
-        var fs, Bs;
+      noGainFrom(FF, cF, IF) {
+        var KF, sF;
         let {
-          from: Gs,
-          fromFps: Ys,
-          early: Xs
-        } = ss;
-        const rs = 0 === Gs ? null !== (fs = null === (Bs = this.noGain) || void 0 === Bs ? void 0 : Bs.backoffMs) && void 0 !== fs ? fs : 0 : this.downBackoffMs[Gs],
-          Es = 0 === rs ? Ts : Xs ? rs : Math.min(2 * rs, ys),
-          qs = Math.max(Ys, ds);
-        this.downBackoffMs[Gs] = Es, this.downUntilMs[Gs] = xs + Es, this.noGainFps[Gs] = qs, 0 === Gs && (this.noGain = {
-          untilMs: xs + Es,
-          backoffMs: Es,
-          fps: qs
-        }, this.hooks.noGain(this.noGain)), this.watchAt(Gs), this.setStep(Gs, ds, xs, "no_gain")
+          from: AF,
+          fromFps: uF,
+          early: iF
+        } = FF;
+        const bF = 0 === AF ? null !== (KF = null === (sF = this.noGain) || void 0 === sF ? void 0 : sF.backoffMs) && void 0 !== KF ? KF : 0 : this.downBackoffMs[AF],
+          oF = 0 === bF ? qF : iF ? bF : Math.min(2 * bF, PF),
+          rF = Math.max(uF, cF);
+        this.downBackoffMs[AF] = oF, this.downUntilMs[AF] = IF + oF, this.noGainFps[AF] = rF, 0 === AF && (this.noGain = {
+          untilMs: IF + oF,
+          backoffMs: oF,
+          fps: rF
+        }, this.hooks.noGain(this.noGain)), this.watchAt(AF), this.setStep(AF, cF, IF, "no_gain")
       }
-      spoilTrial(ss, ds, xs) {
-        ss.probe && (this.probeUntilMs[this.step] = xs + Vs.failWaitsMs[0]), this.watchAt(ss.from), this.setStep(ss.from, ds, xs, "spoiled")
+      spoilTrial(FF, cF, IF) {
+        FF.probe && (this.probeUntilMs[this.step] = IF + zF.failWaitsMs[0]), this.watchAt(FF.from), this.setStep(FF.from, cF, IF, "spoiled")
       }
-      failTrialOf(ss, ds, xs) {
-        if (!ss.probe) return void this.failUp(this.step, ss.from, ds, xs);
-        const fs = Vs.failWaitsMs;
-        this.climbing = !1, this.lenientUpFps[this.step] = 0, this.probeUntilMs[this.step] = xs + fs[Math.min(++this.probeFailures[this.step], fs.length) - 1], this.watchAt(ss.from), this.setStep(ss.from, ds, xs, "up_failed")
+      failTrialOf(FF, cF, IF) {
+        if (!FF.probe) return void this.failUp(this.step, FF.from, cF, IF);
+        const KF = zF.failWaitsMs;
+        this.climbing = !1, this.lenientUpFps[this.step] = 0, this.probeUntilMs[this.step] = IF + KF[Math.min(++this.probeFailures[this.step], KF.length) - 1], this.watchAt(FF.from), this.setStep(FF.from, cF, IF, "up_failed")
       }
-      failUp(ss, ds, xs, fs) {
-        this.failTrial(ss, fs), this.watchAt(ds), this.setStep(ds, xs, fs, "up_failed")
+      failUp(FF, cF, IF, KF) {
+        this.failTrial(FF, KF), this.watchAt(cF), this.setStep(cF, IF, KF, "up_failed")
       }
-      failTrial(ss, ds) {
-        this.climbing = !1, this.lenientUpFps[ss] = 0;
-        const xs = Vs.failWaitsMs;
-        this.upUntilMs[ss] = ds + xs[Math.min(++this.upFailures[ss], xs.length) - 1], this.hooks.upFailed(ss)
+      failTrial(FF, cF) {
+        this.climbing = !1, this.lenientUpFps[FF] = 0;
+        const IF = zF.failWaitsMs;
+        this.upUntilMs[FF] = cF + IF[Math.min(++this.upFailures[FF], IF.length) - 1], this.hooks.upFailed(FF)
       }
-      watchAt(ss) {
+      watchAt(FF) {
         this.phase = {
           kind: "watch"
-        }, this.climbed = ss === this.step ? this.climbed : null, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun()
+        }, this.climbed = FF === this.step ? this.climbed : null, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun()
       }
       resetDropRun() {
         this.dropRun = 0, this.dropRunFpsSum = 0, this.dropRunMasked = !1, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0
       }
-      setStep(ss, ds, xs, fs) {
-        const Bs = ss !== this.step;
-        Bs && (this.climbed = null, this.baseCount = 0, this.baseNext = 0), this.step = ss, this.record(xs, ds, fs), Bs && (this.slowStartMs = -1, this.resized(xs), this.hooks.changed(ss))
+      setStep(FF, cF, IF, KF) {
+        const sF = FF !== this.step;
+        sF && (this.climbed = null, this.baseCount = 0, this.baseNext = 0), this.step = FF, this.record(IF, cF, KF), sF && (this.slowStartMs = -1, this.resized(IF), this.hooks.changed(FF))
       }
-      record(ss, ds, xs) {
+      record(FF, cF, IF) {
         64 === this.log.length && this.log.shift(), this.log.push({
-          atMs: ss,
+          atMs: FF,
           step: this.step,
-          fps: Math.round(10 * ds) / 10,
+          fps: Math.round(10 * cF) / 10,
           targetFps: Math.round(10 * this.lastTargetFps) / 10,
-          why: xs
+          why: IF
         })
       }
     }
-    var Cs = xs(36563),
-      As = xs(4343),
-      zs = xs(5031),
-      as = xs(36572);
-    const ls = "autoGraphics",
-      os = "autoGraphicsProbe",
-      ms = 6048e5,
-      Is = "startScale";
+    var dF = IF(36360),
+      XF = IF(4285),
+      yF = IF(4960),
+      lF = IF(36367);
+    const HF = "autoGraphics",
+      OF = "autoGraphicsProbe",
+      UF = 6048e5,
+      hF = "startScale";
 
-    function Qs() {
-      return (0, rs.I)(Bs.c.get("clientEscMenuOptions").pixelScale) * (0, rs.C)()
+    function mF() {
+      return (0, bF.U)(sF.c.get("clientEscMenuOptions").pixelScale) * (0, bF.Q)()
     }
 
-    function ks() {
-      return (0, rs.p)(Qs())
+    function nF() {
+      return (0, bF.x)(mF())
     }
-    let Ps = null;
+    let ZF = null;
 
-    function ns() {
-      if (null === Ps) {
-        const ss = new URLSearchParams(window.location.search).get("stepProbe"),
+    function jF() {
+      if (null === ZF) {
+        const FF = new URLSearchParams(window.location.search).get("stepProbe"),
           {
-            keepShare: ds,
-            weakKeepShare: xs
-          } = Es.e.probe;
-        if (null === ss) Ps = {
-          share: (0, qs.i)() ? xs : 0,
+            keepShare: cF,
+            weakKeepShare: IF
+          } = oF.c.probe;
+        if (null === FF) ZF = {
+          share: (0, rF.f)() ? IF : 0,
           byUrl: !1
         };
         else {
-          const fs = Number(ss),
-            Bs = 1 === fs ? (0, As.i)() ? xs : ds : fs > .5 && fs < 1 ? fs : 0;
-          0 !== fs && 0 === Bs && console.warn(`?stepProbe=${ss} is not 0, 1 or a share over 0.5 and under 1: the probe is off`), Ps = {
-            share: Bs,
-            byUrl: Bs > 0
+          const KF = Number(FF),
+            sF = 1 === KF ? (0, XF.i)() ? IF : cF : KF > .5 && KF < 1 ? KF : 0;
+          0 !== KF && 0 === sF && console.warn(`?stepProbe=${FF} is not 0, 1 or a share over 0.5 and under 1: the probe is off`), ZF = {
+            share: sF,
+            byUrl: sF > 0
           }
         }
       }
-      return Ps
+      return ZF
     }
 
-    function Ms() {
-      return ns().share
+    function NF() {
+      return jF().share
     }
 
-    function ts() {
-      return ns().byUrl ? os : ls
+    function wF() {
+      return jF().byUrl ? OF : HF
     }
 
-    function hs() {
-      const ss = Ns.i.getItem(ts());
-      return "object" !== typeof ss || null === ss || "string" !== typeof ss.gpu ? null : ss
+    function EF() {
+      const FF = GF.g.getItem(wF());
+      return "object" !== typeof FF || null === FF || "string" !== typeof FF.gpu ? null : FF
     }
 
-    function Ds(ss) {
+    function gF(FF) {
       return {
-        untilEpochMs: Date.now() + (ss.untilMs - performance.now()),
-        backoffMs: ss.backoffMs,
-        fps: ss.fps
+        untilEpochMs: Date.now() + (FF.untilMs - performance.now()),
+        backoffMs: FF.backoffMs,
+        fps: FF.fps
       }
     }
 
-    function sj(ss) {
-      return void 0 === ss || "number" !== typeof ss.fps ? null : {
-        untilMs: performance.now() + (ss.untilEpochMs - Date.now()),
-        backoffMs: ss.backoffMs,
-        fps: ss.fps
+    function WF(FF) {
+      return void 0 === FF || "number" !== typeof FF.fps ? null : {
+        untilMs: performance.now() + (FF.untilEpochMs - Date.now()),
+        backoffMs: FF.backoffMs,
+        fps: FF.fps
       }
     }
-    let jj = null;
+    let vF = null;
 
-    function dj() {
-      if (null === jj) {
-        const ss = new URLSearchParams(window.location.search).get("msaa");
-        jj = Bs.c.get("clientEscMenuOptions").antiAliasing && ("0" === ss || "1" !== ss && !(0, Xs.d)("antiAliasing") && (0, As.i)())
+    function Fc() {
+      if (null === vF) {
+        const FF = new URLSearchParams(window.location.search).get("msaa");
+        vF = sF.c.get("clientEscMenuOptions").antiAliasing && ("0" === FF || "1" !== FF && !(0, iF.i)("antiAliasing") && (0, XF.i)())
       }
-      return jj
+      return vF
     }
 
-    function xj(ss) {
-      const ds = "number" === typeof ss ? Date.now() - ss : -1;
-      return ds >= 0 && ds < ms
+    function cc(FF) {
+      const cF = "number" === typeof FF ? Date.now() - FF : -1;
+      return cF >= 0 && cF < UF
     }
-    let fj = null;
+    let Ic = null;
 
-    function Jj() {
-      return fj ??= (0, Gs.getDeviceDefaultPixelScale)(), Bj(fj)
+    function Kc() {
+      return Ic ??= (0, AF.getDeviceDefaultPixelScale)(), sc(Ic)
     }
 
-    function Bj(ss) {
-      const ds = Bs.c.get("clientEscMenuOptions");
-      return ds.pixelSmoothing && !(0, Xs.d)("pixelScale") && ds.pixelScale === ss
+    function sc(FF) {
+      const cF = sF.c.get("clientEscMenuOptions");
+      return cF.pixelSmoothing && !(0, iF.i)("pixelScale") && cF.pixelScale === FF
     }
-    let Gj = null,
-      Yj = 0;
+    let Ac = null,
+      uc = 0;
 
-    function Xj() {
-      if (null === Gj || Yj !== Qs()) {
-        var ss;
-        Yj = Qs();
-        const ds = Number(null !== (ss = new URLSearchParams(window.location.search).get(Is)) && void 0 !== ss ? ss : ""),
-          xs = ks();
-        if (ds > 0 && ds <= 1) Gj = (0, rs.y)(xs, xs[0] / ds);
+    function ic() {
+      if (null === Ac || uc !== mF()) {
+        var FF;
+        uc = mF();
+        const cF = Number(null !== (FF = new URLSearchParams(window.location.search).get(hF)) && void 0 !== FF ? FF : ""),
+          IF = nF();
+        if (cF > 0 && cF <= 1) Ac = (0, bF.I)(IF, IF[0] / cF);
         else {
-          const ss = hs(),
-            ds = rj(xs, Qs()),
-            fs = !(0, As.n)() && xj(null === ss || void 0 === ss ? void 0 : ss.heldAt) && (null === ss || void 0 === ss ? void 0 : ss.heldTarget) === Qs() ? null === ss || void 0 === ss ? void 0 : ss.heldN : void 0;
-          Gj = "number" === typeof fs ? Math.min(ds, (0, rs.y)(xs, fs)) : ds
+          const FF = EF(),
+            cF = bc(IF, mF()),
+            KF = !(0, XF.o)() && cc(null === FF || void 0 === FF ? void 0 : FF.heldAt) && (null === FF || void 0 === FF ? void 0 : FF.heldTarget) === mF() ? null === FF || void 0 === FF ? void 0 : FF.heldN : void 0;
+          Ac = "number" === typeof KF ? Math.min(cF, (0, bF.I)(IF, KF)) : cF
         }
       }
-      return Gj
+      return Ac
     }
 
-    function rj(ss, ds) {
-      return (0, rs.y)(ss, (0, rs.A)(ds))
+    function bc(FF, cF) {
+      return (0, bF.I)(FF, (0, bF.M)(cF))
     }
 
-    function Ej(ss, ds, xs) {
-      const fs = ss.length - 1;
-      return !(0, Gs.isMobile)() || Ms() > 0 && ((0, As.i)() || (0, qs.i)()) ? fs : Math.min(fs, Math.max(xs, rj(ss, ds) + Es.e.pixels.mobileRungsBelowStart))
+    function oc(FF, cF, IF) {
+      const KF = FF.length - 1;
+      return !(0, AF.isMobile)() || NF() > 0 && ((0, XF.i)() || (0, rF.f)()) ? KF : Math.min(KF, Math.max(IF, bc(FF, cF) + oF.c.pixels.mobileRungsBelowStart))
     }
 
-    function qj(ss, ds) {
-      var xs;
-      const fs = ds.indexOf(null !== (xs = ss.failedUpN) && void 0 !== xs ? xs : -1);
-      return fs >= 0 && xj(ss.failedUpAt) ? {
-        step: fs,
-        untilMs: performance.now() + Es.e.stepUp.failWaitsMs[0]
+    function rc(FF, cF) {
+      var IF;
+      const KF = cF.indexOf(null !== (IF = FF.failedUpN) && void 0 !== IF ? IF : -1);
+      return KF >= 0 && cc(FF.failedUpAt) ? {
+        step: KF,
+        untilMs: performance.now() + oF.c.stepUp.failWaitsMs[0]
       } : null
     }
-    let Nj = null,
-      Kj = !1,
-      wj = "";
-    const Lj = new Set;
+    let Gc = null,
+      kc = !1,
+      Qc = "";
+    const Yc = new Set;
 
-    function Vj() {
-      for (const ss of Lj) ss()
+    function zc() {
+      for (const FF of Yc) FF()
     }
 
-    function Fj() {
-      return Kj ? null : (Wj(), null === Nj ? (null !== fj || null !== (0, Gs.peekGpuVendor)() ? Jj() : Bj(1)) ? Xj() : null : Jj() ? Nj.currentStep() : null)
+    function Bc() {
+      return kc ? null : (Dc(), null === Gc ? (null !== Ic || null !== (0, AF.peekGpuVendor)() ? Kc() : sc(1)) ? ic() : null : Kc() ? Gc.currentStep() : null)
     }
 
-    function ij() {
-      const ss = Fj();
-      if (null === ss) return null;
-      const ds = ks(),
-        xs = ds[Math.min(ss, ds.length - 1)];
-      return xs === Oj() ? null : xs
+    function Jc() {
+      const FF = Bc();
+      if (null === FF) return null;
+      const cF = nF(),
+        IF = cF[Math.min(FF, cF.length - 1)];
+      return IF === Sc() ? null : IF
     }
 
-    function Oj() {
-      return (0, rs.s)(Bs.c.get("clientEscMenuOptions").pixelScale, (0, rs.C)())
+    function Sc() {
+      return (0, bF.F)(sF.c.get("clientEscMenuOptions").pixelScale, (0, bF.Q)())
     }
 
-    function pj() {
-      return null !== Nj && null !== ij()
+    function Vc() {
+      return null !== Gc && null !== Jc()
     }
 
-    function uj() {
-      if (null === Nj) return !1;
-      const ss = ij();
-      return null !== ss && ss > Oj()
+    function tc() {
+      if (null === Gc) return !1;
+      const FF = Jc();
+      return null !== FF && FF > Sc()
     }
 
-    function gj() {
-      Vj()
+    function Rc() {
+      zc()
     }
 
-    function ej(ss) {
-      return Lj.add(ss), () => {
-        Lj.delete(ss)
+    function pc(FF) {
+      return Yc.add(FF), () => {
+        Yc.delete(FF)
       }
     }
 
-    function Rj(ss, ds, xs) {
-      var Bs;
-      if (null !== Nj || Kj || (0, As.n)()) return;
-      const Gs = (0, Cs.c)(ss, ds, xs);
-      null !== Gs && ((0, As.q)(Gs.vendor), "" !== Gs.renderer && (0, fs.t)(Gs.vendor, Gs.renderer)), wj = `${ss}:${(null===Gs||void 0===Gs?void 0:Gs.renderer)||(null===Gs||void 0===Gs?void 0:Gs.vendor)||""}`, (null === (Bs = hs()) || void 0 === Bs ? void 0 : Bs.gpu) !== wj && (Ns.i.setItem(ts(), {
-        gpu: wj
-      }), Gj = null), bj(), document.addEventListener("visibilitychange", (() => {
+    function fc(FF, cF, IF) {
+      var sF;
+      if (null !== Gc || kc || (0, XF.o)()) return;
+      const AF = (0, dF.c)(FF, cF, IF);
+      null !== AF && ((0, XF.p)(AF.vendor), "" !== AF.renderer && (0, KF.u)(AF.vendor, AF.renderer)), Qc = `${FF}:${(null===AF||void 0===AF?void 0:AF.renderer)||(null===AF||void 0===AF?void 0:AF.vendor)||""}`, (null === (sF = EF()) || void 0 === sF ? void 0 : sF.gpu) !== Qc && (GF.g.setItem(wF(), {
+        gpu: Qc
+      }), Ac = null), ec(), document.addEventListener("visibilitychange", (() => {
         if (document.hidden) try {
-          var ss;
-          null === (ss = Nj) || void 0 === ss || ss.hidden()
-        } catch (ds) {
-          Cj(), console.error("The quality steps stopped", ds)
+          var FF;
+          null === (FF = Gc) || void 0 === FF || FF.hidden()
+        } catch (cF) {
+          dc(), console.error("The quality steps stopped", cF)
         }
       }))
     }
-    let Sj = 0;
+    let Mc = 0;
 
-    function bj() {
-      var ss;
-      const ds = null !== (ss = hs()) && void 0 !== ss ? ss : {
-          gpu: wj
+    function ec() {
+      var FF;
+      const cF = null !== (FF = EF()) && void 0 !== FF ? FF : {
+          gpu: Qc
         },
-        xs = ks();
-      Sj = Qs();
-      const fs = Xj();
-      Nj = new Zs({
-          changed: Vj,
-          KE: () => {
-            cj({
+        IF = nF();
+      Mc = mF();
+      const KF = ic();
+      Gc = new TF({
+          changed: zc,
+          SG: () => {
+            Lc({
               heldN: void 0
             })
           },
-          er: ss => {
-            var ds;
-            const xs = ks()[ss],
-              fs = {
-                heldN: xs,
+          nu: FF => {
+            var cF;
+            const IF = nF()[FF],
+              KF = {
+                heldN: IF,
                 heldAt: Date.now(),
-                heldTarget: Qs()
+                heldTarget: mF()
               };
-            (null === (ds = hs()) || void 0 === ds ? void 0 : ds.failedUpN) === xs && (fs.failedUpN = void 0), cj(fs)
+            (null === (cF = EF()) || void 0 === cF ? void 0 : cF.failedUpN) === IF && (KF.failedUpN = void 0), Lc(KF)
           },
-          upFailed: ss => {
-            cj({
-              failedUpN: ks()[ss],
+          upFailed: FF => {
+            Lc({
+              failedUpN: nF()[FF],
               failedUpAt: Date.now()
             })
           },
-          noGain: ss => {
-            cj({
-              noGain: null === ss ? void 0 : Ds(ss)
+          noGain: FF => {
+            Lc({
+              noGain: null === FF ? void 0 : gF(FF)
             })
           }
         }, {
-          lowest: Ej(xs, Sj, fs),
-          startStep: fs,
-          noGain: sj(ds.noGain),
-          upWait: qj(ds, xs),
-          probeShare: Ms()
+          lowest: oc(IF, Mc, KF),
+          startStep: KF,
+          noGain: WF(cF.noGain),
+          upWait: rc(cF, IF),
+          probeShare: NF()
         }),
-        function(ss) {
-          const ds = {
+        function(FF) {
+          const cF = {
             get step() {
-              return ss.currentStep()
+              return FF.currentStep()
             },
             get n() {
-              var ss;
-              return null !== (ss = ij()) && void 0 !== ss ? ss : Oj()
+              var FF;
+              return null !== (FF = Jc()) && void 0 !== FF ? FF : Sc()
             },
             get scale() {
-              var ss;
-              return ks()[0] / (null !== (ss = ij()) && void 0 !== ss ? ss : Oj())
+              var FF;
+              return nF()[0] / (null !== (FF = Jc()) && void 0 !== FF ? FF : Sc())
             },
             get msaaOff() {
-              return dj()
+              return Fc()
             },
             get probeShare() {
-              return Ms()
+              return NF()
             },
-            log: ss.log,
-            windows: ss.windows
+            log: FF.log,
+            windows: FF.windows
           };
           Object.defineProperty(window, "__qualitySteps", {
-            value: ds,
+            value: cF,
             configurable: !0
           })
-        }(Nj), Vj()
+        }(Gc), zc()
     }
 
-    function Wj() {
-      null !== Nj && Qs() !== Sj && (Gj = null, bj())
+    function Dc() {
+      null !== Gc && mF() !== Mc && (Ac = null, ec())
     }
 
-    function cj(ss) {
-      Ns.i.setItem(ts(), {
-        ...hs(),
-        ...ss,
-        gpu: wj
+    function Lc(FF) {
+      GF.g.setItem(wF(), {
+        ...EF(),
+        ...FF,
+        gpu: Qc
       })
     }
-    let Hj = 0,
-      vj = 0,
-      Uj = 0,
-      Tj = !1;
+    let Cc = 0,
+      xc = 0,
+      ac = 0,
+      qc = !1;
 
-    function yj() {
-      Hj++
+    function Pc() {
+      Cc++
     }
 
-    function Zj(ss, ds, xs) {
-      let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      Wj(), null !== Nj && (ss - Uj >= 1e3 && (Tj = Hj - vj > Es.e.sceneChange.meshesPerSecond, vj = Hj, Uj = ss), as.d.isHeld() || zs.c.isHeld() ? Nj.paused(ss) : Nj.frame(ss, ds, xs && !document.hidden && Jj(), Tj || fs > 0 || (0, Ys.s)()))
+    function Tc(FF, cF, IF) {
+      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      Dc(), null !== Gc && (FF - ac >= 1e3 && (qc = Cc - xc > oF.c.sceneChange.meshesPerSecond, xc = Cc, ac = FF), lF.d.isHeld() || yF.b.isHeld() ? Gc.paused(FF) : Gc.frame(FF, cF, IF && !document.hidden && Kc(), qc || KF > 0 || (0, uF.n)()))
     }
 
-    function Cj() {
-      if (!Kj) {
-        Kj = !0, null !== Nj && (Nj = null, cj({
+    function dc() {
+      if (!kc) {
+        kc = !0, null !== Gc && (Gc = null, Lc({
           noGain: void 0
         }));
         try {
-          Vj()
-        } catch (ss) {
-          console.error("The quality steps' resize to the player's n failed", ss)
+          zc()
+        } catch (FF) {
+          console.error("The quality steps' resize to the player's n failed", FF)
         }
       }
     }
 
-    function Aj() {
-      var ss;
-      null === (ss = Nj) || void 0 === ss || ss.resized(performance.now())
+    function Xc() {
+      var FF;
+      null === (FF = Gc) || void 0 === FF || FF.resized(performance.now())
     }
   },
-  36563: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Gs
+  36360: (FF, cF, IF) => {
+    IF.d(cF, {
+      c: () => AF
     });
-    var fs = xs(117),
-      Bs = xs(801);
+    var KF = IF(120),
+      sF = IF(804);
 
-    function Gs(ss, ds, xs) {
-      if ("webgpu" === ss) return xs ? ((0, fs.seedGpuVendor)(xs), {
-        vendor: xs,
+    function AF(FF, cF, IF) {
+      if ("webgpu" === FF) return IF ? ((0, KF.seedGpuVendor)(IF), {
+        vendor: IF,
         renderer: ""
       }) : null;
       try {
-        const xs = function(ss, ds) {
-          if ("transferControlToOffscreen" in ds) return "webgl" === ss ? ds.getContext("webgl2") : ds.getContext("webgl");
-          return ds.getContext("webgl2")
-        }(ss, ds);
-        "webgl" === ss && xs && (0, Bs.C)(xs);
-        const Gs = null === xs || void 0 === xs ? void 0 : xs.getExtension("WEBGL_debug_renderer_info");
-        if (xs && Gs) {
-          const ss = String(xs.getParameter(Gs.UNMASKED_VENDOR_WEBGL)),
-            ds = String(xs.getParameter(Gs.UNMASKED_RENDERER_WEBGL));
-          return (0, fs.seedGpuVendor)(ss), (0, Bs.G)(ss, ds), {
-            vendor: ss,
-            renderer: ds
+        const IF = function(FF, cF) {
+          if ("transferControlToOffscreen" in cF) return "webgl" === FF ? cF.getContext("webgl2") : cF.getContext("webgl");
+          return cF.getContext("webgl2")
+        }(FF, cF);
+        "webgl" === FF && IF && (0, sF.B)(IF);
+        const AF = null === IF || void 0 === IF ? void 0 : IF.getExtension("WEBGL_debug_renderer_info");
+        if (IF && AF) {
+          const FF = String(IF.getParameter(AF.UNMASKED_VENDOR_WEBGL)),
+            cF = String(IF.getParameter(AF.UNMASKED_RENDERER_WEBGL));
+          return (0, KF.seedGpuVendor)(FF), (0, sF.F)(FF, cF), {
+            vendor: FF,
+            renderer: cF
           }
         }
-        xs && (0, Bs.G)(String(xs.getParameter(xs.VENDOR)), String(xs.getParameter(xs.RENDERER)))
+        IF && (0, sF.F)(String(IF.getParameter(IF.VENDOR)), String(IF.getParameter(IF.RENDERER)))
       } catch {}
       return null
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,112 +1,76 @@
 export const id = 656;
 export const ids = [656];
 export const modules = {
-  56423: (ss, ds, xs) => {
-    xs.d(ds, {
-      ensureLocalBloxdTypes: () => is
+  56460: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      installImageBitmapTextureLoader: () => oF
     });
-    var fs = xs(6570),
-      Bs = xs(56131),
-      Gs = xs(56124),
-      Ys = xs(40003),
-      Xs = xs(40014),
-      rs = xs(40025);
-    const Es = JSON.stringify({
-      name: "@bloxd",
-      types: "index.d.ts"
-    }, null, "\t") + "\n";
+    var KF = IF(43343),
+      sF = IF(56463),
+      AF = IF(5021);
 
-    function qs(ss) {
-      return ss.replace(/^\//, "")
-    }
-
-    function Ns(ss) {
-      return qs((0, Xs.v)(ss.name, "")).replace(/\/$/, "")
-    }
-
-    function Ks(ss) {
-      return ss.typesVfsPath.slice(ss.typesVfsPath.lastIndexOf("/") + 1)
-    }
-
-    function ws(ss) {
-      return JSON.stringify({
-        name: ss.specifier,
-        types: Ks(ss)
-      }, null, "\t") + "\n"
-    }
-    async function Ls(ss) {
-      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-      const xs = [];
-      for await (const [fs, Bs] of ss.entries()) {
-        const ss = ds ? `${ds}/${fs}` : fs;
-        "directory" !== Bs.kind ? xs.push(ss) : xs.push(...await Ls(Bs, ss))
+    function uF(FF, cF) {
+      if ("string" === typeof FF) {
+        const IF = (0, AF.k)(FF);
+        return IF ? new Blob([(0, AF.d)(IF.base64)], {
+          type: IF.mimeType || cF
+        }) : null
       }
-      return xs
+      return FF instanceof Blob ? FF : new Blob([FF], {
+        type: cF
+      })
     }
-    async function Vs(ss, ds, xs) {
-      const fs = Ns(ds),
-        Bs = await (0, rs.o)(ss, fs);
-      if (!Bs) return;
-      const Gs = new Set([Ks(ds), "package.json"]);
-      if (xs)
-        for (const rs of Object.keys(ds.files)) Gs.add(rs);
-      const Ys = await Ls(Bs),
-        Xs = new Set;
-      for (const Ns of Ys) {
-        if (Gs.has(Ns)) continue;
-        await (0, rs.H)(ss, `${fs}/${Ns}`);
-        const ds = Ns.split("/");
-        for (let ss = 1; ss < ds.length; ss++) Xs.add(ds.slice(0, ss).join("/"))
+    const iF = function(FF, cF, IF, KF) {
+      let AF, iF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+        bF = arguments.length > 5 ? arguments[5] : void 0,
+        oF = arguments.length > 6 ? arguments[6] : void 0;
+      try {
+        AF = uF(FF, iF)
+      } catch {
+        AF = null
       }
-      const Es = [...Xs].sort(((ss, ds) => ds.split("/").length - ss.split("/").length));
-      for (const Ns of Es) try {
-        await (0, rs.H)(ss, `${fs}/${Ns}`)
-      } catch (qs) {
-        if (qs instanceof DOMException && "InvalidModificationError" === qs.name) continue;
-        throw qs
-      }
-    }
+      return AF ? (createImageBitmap(AF, {
+        premultiplyAlpha: "none",
+        colorSpaceConversion: "none",
+        ...bF
+      }).then((FF => {
+        cF(FF)
+      }), (() => {
+        (0, sF.g)(FF, cF, IF, KF, iF, bF, oF)
+      })), null) : (0, sF.g)(FF, cF, IF, KF, iF, bF, oF)
+    };
+    let bF = "idle";
 
-    function Fs(ss) {
-      const ds = {
-        "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
-      };
-      for (const fs of Object.values(Ys.f)) ds[fs.specifier] = [`.${fs.typesVfsPath}`];
-      const xs = [];
-      for (const fs of ss)
-        for (const ss of Object.keys(fs.files)) xs.push(qs((0, Xs.v)(fs.name, ss)));
-      return JSON.stringify({
-        compilerOptions: {
-          allowJs: !0,
-          checkJs: !1,
-          strict: !1,
-          module: "ESNext",
-          moduleResolution: "bundler",
-          target: "ES2015",
-          noEmit: !0,
-          noLib: !0,
-          skipLibCheck: !0,
-          baseUrl: ".",
-          paths: ds
-        },
-        include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
-        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...xs]
-      }, null, "\t") + "\n"
+    function oF() {
+      "idle" === bF && "function" === typeof createImageBitmap && (bF = "pending", async function() {
+        const FF = document.createElement("canvas");
+        FF.width = 1, FF.height = 2;
+        const cF = FF.getContext("2d");
+        if (!cF) throw new Error("2d context unavailable");
+        cF.fillStyle = "#f00", cF.fillRect(0, 0, 1, 1), cF.fillStyle = "#0f0", cF.fillRect(0, 1, 1, 1);
+        const IF = uF(FF.toDataURL(), "");
+        if (!IF) throw new Error("toDataURL did not produce a base64 data URL");
+        const KF = await createImageBitmap(IF, {
+          premultiplyAlpha: "none",
+          colorSpaceConversion: "none",
+          imageOrientation: "flipY"
+        });
+        cF.drawImage(KF, 0, 0);
+        const sF = cF.getImageData(0, 0, 1, 1).data;
+        return sF[1] > sF[0]
+      }().catch((() => (bF = "idle", !1))).then((FF => {
+        "pending" === bF && (bF = "concluded"), FF && (KF.e.loadImage = iF)
+      })))
     }
-    async function is(ss) {
-      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-      const xs = new Set(ds.map((ss => ss.name))),
-        Ks = Object.values(Ys.f).flatMap((ds => {
-          const fs = qs(ds.typesVfsPath),
-            Bs = `${Ns(ds)}/package.json`;
-          return [...xs.has(ds.name) ? Object.entries(ds.files).map((xs => {
-            let [fs, Bs] = xs;
-            return (0, rs.O)(ss, qs((0, Xs.v)(ds.name, fs)), Bs)
-          })) : [], (0, rs.O)(ss, fs, ds.types), (0, rs.O)(ss, Bs, ws(ds))]
-        }));
-      await Promise.all([(0, rs.O)(ss, "node_modules/@bloxd/index.d.ts", fs.default), (0, rs.O)(ss, "node_modules/@bloxd/globals.d.ts", Gs.c), (0, rs.O)(ss, "node_modules/@bloxd/lib.d.ts", Bs.c), (0, rs.O)(ss, "node_modules/@bloxd/package.json", Es), (0, rs.O)(ss, "tsconfig.json", Fs(ds)), ...Ks]), await Promise.all(Object.values(Ys.f).map((ds => Vs(ss, ds, xs.has(ds.name)))))
-    }
+  },
+  56463: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => KF.h,
+      g: () => KF.o
+    });
+    var KF = IF(43507);
+    (0, KF.w)()
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

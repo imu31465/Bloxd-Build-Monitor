@@ -1,115 +1,115 @@
 export const id = 153;
 export const ids = [153];
 export const modules = {
-  36431: (ss, ds, xs) => {
-    xs.d(ds, {
-      startHarnessShaderPack: () => Ns
+  36213: (FF, cF, IF) => {
+    IF.d(cF, {
+      startHarnessShaderPack: () => GF
     });
-    var fs = xs(8337),
-      Bs = xs(4511),
-      Gs = xs(8411),
-      Ys = xs(8393),
-      Xs = xs(4507),
-      rs = xs(4495),
-      Es = xs(4532),
-      qs = xs(8416);
-    async function Ns(ss, ds) {
+    var KF = IF(8377),
+      sF = IF(4446),
+      AF = IF(8443),
+      uF = IF(8422),
+      iF = IF(4443),
+      bF = IF(4430),
+      oF = IF(4476),
+      rF = IF(8449);
+    async function GF(FF, cF) {
       const {
-        stored: xs,
-        info: Ns
-      } = await async function(ss, ds) {
-        const xs = await async function(ss) {
-          const ds = await fetch(ss);
-          if (!ds.ok) throw new Error(`Couldn't fetch the shader pack at ${ss}: HTTP ${ds.status}`);
-          const xs = await ds.json();
-          if (!(0, fs.i)(xs)) throw new Error(`The shader pack at ${ss} isn't a shader pack listing source`);
-          return xs
-        }(ss);
-        if (!(0, Xs.i)(xs.apiVersion)) throw new Error(`The pack is for shader pack API version ${xs.apiVersion}; this build runs version ${Xs.b}`);
-        const rs = {
+        stored: IF,
+        info: GF
+      } = await async function(FF, cF) {
+        const IF = await async function(FF) {
+          const cF = await fetch(FF);
+          if (!cF.ok) throw new Error(`Couldn't fetch the shader pack at ${FF}: HTTP ${cF.status}`);
+          const IF = await cF.json();
+          if (!(0, KF.l)(IF)) throw new Error(`The shader pack at ${FF} isn't a shader pack listing source`);
+          return IF
+        }(FF);
+        if (!(0, iF.i)(IF.apiVersion)) throw new Error(`The pack is for shader pack API version ${IF.apiVersion}; this build runs version ${iF.e}`);
+        const bF = {
             manifest: {
-              apiVersion: xs.apiVersion,
-              name: xs.name,
-              author: xs.author,
+              apiVersion: IF.apiVersion,
+              name: IF.name,
+              author: IF.author,
               description: null,
-              keepCircleShadows: !0 === xs.keepCircleShadows
+              keepCircleShadows: !0 === IF.keepCircleShadows
             },
-            files: xs.files,
+            files: IF.files,
             validation: null
           },
-          Ns = {
-            url: ss,
-            name: xs.name,
+          GF = {
+            url: FF,
+            name: IF.name,
             features: [],
             errors: [],
             runsInMode: !1
           },
-          Ks = (0, Bs.v)(xs.files);
-        if ("string" === typeof Ks) return Ns.errors = [{
+          kF = (0, sF.s)(IF.files);
+        if ("string" === typeof kF) return GF.errors = [{
           file: null,
           line: 0,
-          message: Ks
+          message: kF
         }], {
-          stored: rs,
-          info: Ns
+          stored: bF,
+          info: GF
         };
-        const ws = await (0, Ys.loadPageShaderPackCompiler)();
-        if (!ws) throw new Error("The shader pack compiler couldn't load");
-        const Ls = await (0, qs.i)(ws, Ks, !1);
-        if (!Ls) throw new Error("No WebGPU device could validate the shader pack");
-        if (Ns.errors = [...Ls.errors], Ls.ok) {
-          const ss = ws.K4(Ks, (0, Es.shaderPackTextures)());
-          Ns.features = (0, Bs.u)(ss), Ns.runsInMode = (0, Gs.q)(ss.variants, ds)
+        const QF = await (0, uF.loadPageShaderPackCompiler)();
+        if (!QF) throw new Error("The shader pack compiler couldn't load");
+        const YF = await (0, rF.i)(QF, kF, !1);
+        if (!YF) throw new Error("No WebGPU device could validate the shader pack");
+        if (GF.errors = [...YF.errors], YF.ok) {
+          const FF = QF.bZ(kF, (0, oF.shaderPackTextures)());
+          GF.features = (0, sF.q)(FF), GF.runsInMode = (0, AF.n)(FF.variants, cF)
         }
         return {
           stored: {
-            ...rs,
-            validation: Ls
+            ...bF,
+            validation: YF
           },
-          info: Ns
+          info: GF
         }
-      }(ss, ds), [Ks] = Ns.errors;
-      if (Ks) {
-        const ss = null === Ks.file ? "" : `${Ks.file}:${Ks.line}: `,
-          ds = Ns.errors.length > 1 ? ` (${Ns.errors.length-1} more)` : "";
+      }(FF, cF), [kF] = GF.errors;
+      if (kF) {
+        const FF = null === kF.file ? "" : `${kF.file}:${kF.line}: `,
+          cF = GF.errors.length > 1 ? ` (${GF.errors.length-1} more)` : "";
         return {
-          info: Ns,
-          problem: `The shader pack doesn't compile: ${ss}${Ks.message}${ds}`
+          info: GF,
+          problem: `The shader pack doesn't compile: ${FF}${kF.message}${cF}`
         }
       }
-      return Ns.runsInMode ? ((0, rs.setHarnessUrlShaderPack)(xs, ds), {
-        info: Ns,
+      return GF.runsInMode ? ((0, bF.setHarnessUrlShaderPack)(IF, cF), {
+        info: GF,
         problem: null
       }) : {
-        info: Ns,
-        problem: `The shader pack runs nothing in ${ds} mode`
+        info: GF,
+        problem: `The shader pack runs nothing in ${cF} mode`
       }
     }
   },
-  8337: (ss, ds, xs) => {
-    xs.d(ds, {
-      A: () => es,
-      C: () => Gs,
-      G: () => Xs,
-      I: () => Ys,
-      M: () => fs,
-      P: () => Ks,
-      R: () => qs,
-      S: () => gs,
-      T: () => Ns,
-      X: () => Es,
-      b: () => Vs,
-      d: () => is,
-      h: () => Fs,
-      i: () => ws,
-      m: () => us,
-      n: () => Ls,
-      r: () => Rs,
-      t: () => rs,
-      w: () => Bs
+  8377: (FF, cF, IF) => {
+    IF.d(cF, {
+      B: () => AF,
+      F: () => iF,
+      I: () => uF,
+      L: () => KF,
+      P: () => kF,
+      Q: () => rF,
+      S: () => RF,
+      V: () => GF,
+      Z: () => oF,
+      d: () => zF,
+      h: () => JF,
+      j: () => BF,
+      l: () => QF,
+      o: () => tF,
+      p: () => YF,
+      q: () => fF,
+      t: () => bF,
+      w: () => sF,
+      z: () => pF
     });
-    const fs = ["forest", "desert", "water", "night", "cave"];
-    const Bs = {
+    const KF = ["forest", "desert", "water", "night", "cave"];
+    const sF = {
         full: {
           width: 3840,
           height: 2160
@@ -123,59 +123,59 @@ export const modules = {
           height: 360
         }
       },
-      Gs = ["popular", "updated", "newest"],
-      Ys = 3,
-      Xs = 32,
-      rs = 300;
+      AF = ["popular", "updated", "newest"],
+      uF = 3,
+      iF = 32,
+      bF = 300;
 
-    function Es(ss, ds) {
-      return ss.slice(0, ds).replace(/[\uD800-\uDBFF]$/, "")
+    function oF(FF, cF) {
+      return FF.slice(0, cF).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const qs = 64,
-      Ns = 512,
-      Ks = 18e5;
+    const rF = 64,
+      GF = 512,
+      kF = 18e5;
 
-    function ws(ss) {
-      const ds = ss,
-        xs = null === ds || void 0 === ds ? void 0 : ds.files;
-      return "number" === typeof(null === ds || void 0 === ds ? void 0 : ds.apiVersion) && "string" === typeof ds.name && (null === ds.author || "string" === typeof ds.author) && (void 0 === ds.keepCircleShadows || "boolean" === typeof ds.keepCircleShadows) && "object" === typeof xs && null !== xs && Object.values(xs).every((ss => "string" === typeof ss))
+    function QF(FF) {
+      const cF = FF,
+        IF = null === cF || void 0 === cF ? void 0 : cF.files;
+      return "number" === typeof(null === cF || void 0 === cF ? void 0 : cF.apiVersion) && "string" === typeof cF.name && (null === cF.author || "string" === typeof cF.author) && (void 0 === cF.keepCircleShadows || "boolean" === typeof cF.keepCircleShadows) && "object" === typeof IF && null !== IF && Object.values(IF).every((FF => "string" === typeof FF))
     }
 
-    function Ls(ss, ds) {
+    function YF(FF, cF) {
       return {
-        apiVersion: ds.apiVersion,
-        name: ss.name,
-        author: ss.ownerName,
-        description: ss.description || null,
-        keepCircleShadows: !0 === ds.keepCircleShadows
+        apiVersion: cF.apiVersion,
+        name: FF.name,
+        author: FF.ownerName,
+        description: FF.description || null,
+        keepCircleShadows: !0 === cF.keepCircleShadows
       }
     }
-    const Vs = "Bloxdhub",
-      Fs = "https://bloxdhub.com/shaders";
+    const zF = "Bloxdhub",
+      BF = "https://bloxdhub.com/shaders";
 
-    function is(ss) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(ss)}`
+    function JF(FF) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(FF)}`
     }
-    const Os = "Screenshot generation failed.",
-      ps = "Its screenshots couldn't be generated:";
+    const SF = "Screenshot generation failed.",
+      VF = "Its screenshots couldn't be generated:";
 
-    function us(ss) {
-      var ds;
-      return ss === Os || null !== (ds = null === ss || void 0 === ss ? void 0 : ss.startsWith(ps)) && void 0 !== ds && ds
-    }
-
-    function gs(ss, ds) {
-      return `shaderPacks/${ss}/${ds}.json`
+    function tF(FF) {
+      var cF;
+      return FF === SF || null !== (cF = null === FF || void 0 === FF ? void 0 : FF.startsWith(VF)) && void 0 !== cF && cF
     }
 
-    function es(ss, ds, xs, fs) {
-      return null === ds.renderId ? Rs(ss, ds.baselineVersion, xs, fs) : `${ss}/${function(ss,ds,xs,fs){return`shaderPacks/${ss}/${ds}/${xs}-${fs}.webp`}(ds.packId,ds.renderId,xs,fs)}`
+    function RF(FF, cF) {
+      return `shaderPacks/${FF}/${cF}.json`
     }
 
-    function Rs(ss, ds, xs, fs) {
-      return `${ss}/${function(ss,ds,xs){return`shaderPacks/baseline/${ss}/${ds}-${xs}.webp`}(ds,xs,fs)}`
+    function pF(FF, cF, IF, KF) {
+      return null === cF.renderId ? fF(FF, cF.baselineVersion, IF, KF) : `${FF}/${function(FF,cF,IF,KF){return`shaderPacks/${FF}/${cF}/${IF}-${KF}.webp`}(cF.packId,cF.renderId,IF,KF)}`
+    }
+
+    function fF(FF, cF, IF, KF) {
+      return `${FF}/${function(FF,cF,IF){return`shaderPacks/baseline/${FF}/${cF}-${IF}.webp`}(cF,IF,KF)}`
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

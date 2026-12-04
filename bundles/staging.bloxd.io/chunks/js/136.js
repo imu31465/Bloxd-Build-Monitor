@@ -1,272 +1,272 @@
 export const id = 136;
 export const ids = [136];
 export const modules = {
-  6799: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => Ls,
-      i: () => us,
-      l: () => Vs,
-      o: () => ps
+  6714: (FF, cF, IF) => {
+    IF.d(cF, {
+      c: () => YF,
+      g: () => tF,
+      h: () => zF,
+      i: () => VF
     });
-    var fs = xs(66),
-      Bs = xs(6802),
-      Gs = xs(5695),
-      Ys = xs(1646),
-      Xs = xs(4846),
-      rs = xs(1311),
-      Es = xs.n(rs),
-      qs = xs(1636),
-      Ns = xs(2102),
-      Ks = xs(6824),
-      ws = xs(1518);
+    var KF = IF(83),
+      sF = IF(6722),
+      AF = IF(5628),
+      uF = IF(1600),
+      iF = IF(4794),
+      bF = IF(1294),
+      oF = IF.n(bF),
+      rF = IF(1590),
+      GF = IF(2029),
+      kF = IF(6745),
+      QF = IF(1490);
 
-    function Ls(ss) {
+    function YF(FF) {
       let {
-        label: ds,
-        onClick: xs,
-        checked: fs,
-        circleInfoText: Bs,
-        className: Xs,
-        disabled: rs,
-        note: qs
-      } = ss;
-      return (0, ws.jsxs)("div", {
-        "aria-disabled": rs || void 0,
+        label: cF,
+        onClick: IF,
+        checked: KF,
+        circleInfoText: sF,
+        className: iF,
+        disabled: bF,
+        note: rF
+      } = FF;
+      return (0, QF.jsxs)("div", {
+        "aria-disabled": bF || void 0,
         "data-pad-focusable": !0,
-        className: Es()("SettingBox CheckboxContainer", {
-          [Xs]: Xs,
-          SettingBoxDisabled: rs
+        className: oF()("SettingBox CheckboxContainer", {
+          [iF]: iF,
+          SettingBoxDisabled: bF
         }),
         onClick: () => {
-          rs || xs(!fs)
+          bF || IF(!KF)
         },
-        children: [(0, ws.jsxs)("div", {
+        children: [(0, QF.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, ws.jsx)("label", {
+          children: [(0, QF.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, ws.jsx)(Gs.e, {
+            children: (0, QF.jsx)(AF.c, {
               className: "SettingsCheckbox",
-              checked: fs,
-              disabled: rs,
+              checked: KF,
+              disabled: bF,
               onChange: () => {}
             })
-          }), (0, ws.jsxs)("div", {
+          }), (0, QF.jsxs)("div", {
             className: "CheckboxText",
-            children: [ds, Bs && (0, ws.jsx)("span", {
-              onClick: ss => ss.stopPropagation(),
-              children: (0, ws.jsx)(Ys.b, {
+            children: [cF, sF && (0, QF.jsx)("span", {
+              onClick: FF => FF.stopPropagation(),
+              children: (0, QF.jsx)(uF.d, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: Bs
+                hoverInfo: sF
               })
             })]
           })]
-        }), qs && (0, ws.jsx)("div", {
+        }), rF && (0, QF.jsx)("div", {
           className: "SettingNote",
-          children: qs
+          children: rF
         })]
       })
     }
 
-    function Vs(ss) {
+    function zF(FF) {
       let {
-        name: ds,
-        onChange: xs,
-        min: Bs,
-        max: Gs,
-        step: Xs,
-        initValue: rs,
-        circleInfoText: qs,
-        format: Ns,
-        className: Ks,
-        padStep: Ls,
-        disabled: Vs = !1,
-        selectableMax: Fs,
-        cappedNote: is,
-        note: ps,
-        onChangeComplete: us,
-        labelAction: gs
-      } = ss;
-      const [es, Rs] = (0, fs.useState)(rs), Ss = (0, fs.useRef)(rs);
-      (0, fs.useEffect)((() => {
-        Ss.current = rs, Rs(rs)
-      }), [rs]);
-      const bs = void 0 !== Fs && Fs < Gs,
-        Ws = bs ? {
-          "--slider-selectable": (Fs - Bs) / (Gs - Bs)
+        name: cF,
+        onChange: IF,
+        min: sF,
+        max: AF,
+        step: iF,
+        initValue: bF,
+        circleInfoText: rF,
+        format: GF,
+        className: kF,
+        padStep: YF,
+        disabled: zF = !1,
+        selectableMax: BF,
+        cappedNote: JF,
+        note: VF,
+        onChangeComplete: tF,
+        labelAction: RF
+      } = FF;
+      const [pF, fF] = (0, KF.useState)(bF), MF = (0, KF.useRef)(bF);
+      (0, KF.useEffect)((() => {
+        MF.current = bF, fF(bF)
+      }), [bF]);
+      const eF = void 0 !== BF && BF < AF,
+        DF = eF ? {
+          "--slider-selectable": (BF - sF) / (AF - sF)
         } : void 0,
-        cs = bs && is ? is : ps,
-        Hs = (0, ws.jsxs)("div", {
+        LF = eF && JF ? JF : VF,
+        CF = (0, QF.jsxs)("div", {
           className: "SliderText",
-          children: [`${ds}: ${Ns?Ns(es):es}`, qs && (0, ws.jsx)(Ys.b, {
+          children: [`${cF}: ${GF?GF(pF):pF}`, rF && (0, QF.jsx)(uF.d, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: qs
+            hoverInfo: rF
           })]
         });
-      return (0, ws.jsxs)("div", {
-        className: Es()("SettingBox SettingsSliderDiv", {
-          [Ks]: Ks,
-          SettingBoxDisabled: Vs,
-          SliderCapped: bs
+      return (0, QF.jsxs)("div", {
+        className: oF()("SettingBox SettingsSliderDiv", {
+          [kF]: kF,
+          SettingBoxDisabled: zF,
+          SliderCapped: eF
         }),
-        style: Ws,
-        children: [void 0 === gs && Hs, void 0 !== gs && (0, ws.jsxs)("div", {
+        style: DF,
+        children: [void 0 === RF && CF, void 0 !== RF && (0, QF.jsxs)("div", {
           className: "SliderHeader",
-          children: [Hs, gs]
-        }), (0, ws.jsx)("div", {
+          children: [CF, RF]
+        }), (0, QF.jsx)("div", {
           className: "SliderDiv",
-          children: (0, ws.jsx)(Os, {
-            value: es,
-            min: Bs,
-            max: Gs,
-            step: Xs,
-            onChange: ss => {
-              if (bs && ss >= Fs && es === Fs) return;
-              const ds = bs ? Math.min(ss, Fs) : ss;
-              Ss.current = ds, Rs(ds), xs(ds)
+          children: (0, QF.jsx)(SF, {
+            value: pF,
+            min: sF,
+            max: AF,
+            step: iF,
+            onChange: FF => {
+              if (eF && FF >= BF && pF === BF) return;
+              const cF = eF ? Math.min(FF, BF) : FF;
+              MF.current = cF, fF(cF), IF(cF)
             },
-            onChangeComplete: us && (() => {
-              us(Ss.current)
+            onChangeComplete: tF && (() => {
+              tF(MF.current)
             }),
-            format: Ns,
-            padStep: Ls,
-            disabled: Vs
+            format: GF,
+            padStep: YF,
+            disabled: zF
           })
-        }), cs && (0, ws.jsx)("div", {
+        }), LF && (0, QF.jsx)("div", {
           className: "SettingNote",
-          children: cs
+          children: LF
         })]
       })
     }
-    const Fs = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const BF = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function is(ss) {
-      var ds;
-      return (null !== (ds = String(ss).split(".")[1]) && void 0 !== ds ? ds : "").length
+    function JF(FF) {
+      var cF;
+      return (null !== (cF = String(FF).split(".")[1]) && void 0 !== cF ? cF : "").length
     }
 
-    function Os(ss) {
+    function SF(FF) {
       let {
-        value: ds,
-        min: xs,
-        max: Gs,
-        step: Ys,
-        onChange: Xs,
-        orientation: rs,
-        reverse: Es,
-        setIsChanging: qs,
-        tooltip: Ns,
-        labels: Ls,
-        handleLabel: Vs,
-        format: Os,
-        onChangeStart: ps,
-        onChangeComplete: us,
-        padStep: gs,
-        disabled: es = !1
-      } = ss;
-      const Rs = (0, fs.useRef)(null),
-        Ss = (0, fs.useRef)(null);
-      (0, fs.useLayoutEffect)((() => {
-        var ss, ds, xs;
-        const fs = null !== (ss = null === (ds = Rs.current) || void 0 === ds ? void 0 : ds.querySelector(".rangeslider")) && void 0 !== ss ? ss : null;
-        null === fs || void 0 === fs || fs.setAttribute("data-pad-slider", ""), null === fs || void 0 === fs || fs.setAttribute("data-pad-focusable", ""), null === fs || void 0 === fs || null === (xs = fs.querySelector(".rangeslider__handle")) || void 0 === xs || xs.setAttribute("data-pad-slider-handle", ""), Ss.current = fs
-      }), []), (0, fs.useLayoutEffect)((() => {
-        var ss, ds;
-        es ? null === (ss = Ss.current) || void 0 === ss || ss.setAttribute("aria-disabled", "true") : null === (ds = Ss.current) || void 0 === ds || ds.removeAttribute("aria-disabled")
-      }), [es]);
-      const bs = Math.max(is(Ys), is(xs)),
-        Ws = ss => {
-          if (ss >= Gs) return Gs;
-          if (ss <= xs) return xs;
-          const ds = Number((Math.round((ss - xs) / Ys) * Ys + xs).toFixed(bs));
-          return Math.min(Gs, Math.max(xs, ds))
+        value: cF,
+        min: IF,
+        max: AF,
+        step: uF,
+        onChange: iF,
+        orientation: bF,
+        reverse: oF,
+        setIsChanging: rF,
+        tooltip: GF,
+        labels: YF,
+        handleLabel: zF,
+        format: SF,
+        onChangeStart: VF,
+        onChangeComplete: tF,
+        padStep: RF,
+        disabled: pF = !1
+      } = FF;
+      const fF = (0, KF.useRef)(null),
+        MF = (0, KF.useRef)(null);
+      (0, KF.useLayoutEffect)((() => {
+        var FF, cF, IF;
+        const KF = null !== (FF = null === (cF = fF.current) || void 0 === cF ? void 0 : cF.querySelector(".rangeslider")) && void 0 !== FF ? FF : null;
+        null === KF || void 0 === KF || KF.setAttribute("data-pad-slider", ""), null === KF || void 0 === KF || KF.setAttribute("data-pad-focusable", ""), null === KF || void 0 === KF || null === (IF = KF.querySelector(".rangeslider__handle")) || void 0 === IF || IF.setAttribute("data-pad-slider-handle", ""), MF.current = KF
+      }), []), (0, KF.useLayoutEffect)((() => {
+        var FF, cF;
+        pF ? null === (FF = MF.current) || void 0 === FF || FF.setAttribute("aria-disabled", "true") : null === (cF = MF.current) || void 0 === cF || cF.removeAttribute("aria-disabled")
+      }), [pF]);
+      const eF = Math.max(JF(uF), JF(IF)),
+        DF = FF => {
+          if (FF >= AF) return AF;
+          if (FF <= IF) return IF;
+          const cF = Number((Math.round((FF - IF) / uF) * uF + IF).toFixed(eF));
+          return Math.min(AF, Math.max(IF, cF))
         },
-        cs = (0, fs.useRef)(us);
-      cs.current = us, (0, fs.useEffect)((() => {
-        const ss = Rs.current;
-        if (!ss) return;
-        const ds = ss => {
-          var ds;
-          Fs.has(ss.key) && (null === (ds = cs.current) || void 0 === ds || ds.call(cs))
+        LF = (0, KF.useRef)(tF);
+      LF.current = tF, (0, KF.useEffect)((() => {
+        const FF = fF.current;
+        if (!FF) return;
+        const cF = FF => {
+          var cF;
+          BF.has(FF.key) && (null === (cF = LF.current) || void 0 === cF || cF.call(LF))
         };
-        return ss.addEventListener("keyup", ds), () => {
-          ss.removeEventListener("keyup", ds)
+        return FF.addEventListener("keyup", cF), () => {
+          FF.removeEventListener("keyup", cF)
         }
       }), []);
-      const Hs = (0, fs.useRef)(null),
-        vs = (0, fs.useRef)((() => {}));
-      vs.current = () => {
-        null === qs || void 0 === qs || qs(!1), null === us || void 0 === us || us()
-      }, (0, fs.useLayoutEffect)((() => {
-        const ss = Hs.current,
-          ds = Rs.current;
-        let xs = !1;
-        const fs = () => {
-            ss.state.active && ss.handleEnd()
+      const CF = (0, KF.useRef)(null),
+        xF = (0, KF.useRef)((() => {}));
+      xF.current = () => {
+        null === rF || void 0 === rF || rF(!1), null === tF || void 0 === tF || tF()
+      }, (0, KF.useLayoutEffect)((() => {
+        const FF = CF.current,
+          cF = fF.current;
+        let IF = !1;
+        const KF = () => {
+            FF.state.active && FF.handleEnd()
           },
-          Bs = ss => {
-            xs = Array.from(ss.touches).some((ss => ss.target instanceof Node && ds.contains(ss.target))), "touchcancel" !== ss.type || xs || fs()
+          sF = FF => {
+            IF = Array.from(FF.touches).some((FF => FF.target instanceof Node && cF.contains(FF.target))), "touchcancel" !== FF.type || IF || KF()
           },
-          Gs = () => {
-            xs || document.hasFocus() || fs()
+          AF = () => {
+            IF || document.hasFocus() || KF()
           },
-          Ys = ss => {
-            xs || ss.buttons !== 1 << [0, 2, 1][ss.button] || fs()
+          uF = FF => {
+            IF || FF.buttons !== 1 << [0, 2, 1][FF.button] || KF()
           };
-        return ds.addEventListener("touchstart", Bs, !0), ds.addEventListener("touchend", Bs, !0), ds.addEventListener("touchcancel", Bs, !0), window.addEventListener("blur", Gs), document.addEventListener("mousedown", Ys, !0), () => {
-          ds.removeEventListener("touchstart", Bs, !0), ds.removeEventListener("touchend", Bs, !0), ds.removeEventListener("touchcancel", Bs, !0), window.removeEventListener("blur", Gs), document.removeEventListener("mousedown", Ys, !0), document.removeEventListener("mousemove", ss.handleDrag), document.removeEventListener("mouseup", ss.handleEnd), ss.state.active && vs.current()
+        return cF.addEventListener("touchstart", sF, !0), cF.addEventListener("touchend", sF, !0), cF.addEventListener("touchcancel", sF, !0), window.addEventListener("blur", AF), document.addEventListener("mousedown", uF, !0), () => {
+          cF.removeEventListener("touchstart", sF, !0), cF.removeEventListener("touchend", sF, !0), cF.removeEventListener("touchcancel", sF, !0), window.removeEventListener("blur", AF), document.removeEventListener("mousedown", uF, !0), document.removeEventListener("mousemove", FF.handleDrag), document.removeEventListener("mouseup", FF.handleEnd), FF.state.active && xF.current()
         }
       }), []);
-      const Us = (0, fs.useRef)(!1);
-      return (0, Ks.f)(Ss, {
-        adjust: ss => {
-          if (es) return;
-          const fs = null !== gs && void 0 !== gs ? gs : Math.max(Ys, Math.round((Gs - xs) / 20 / Ys) * Ys),
-            Bs = Ws(ds + ss * fs * (Es ? -1 : 1));
-          Bs !== ds && (null === ps || void 0 === ps || ps(), Xs(Bs), null === us || void 0 === us || us())
+      const aF = (0, KF.useRef)(!1);
+      return (0, kF.g)(MF, {
+        adjust: FF => {
+          if (pF) return;
+          const KF = null !== RF && void 0 !== RF ? RF : Math.max(uF, Math.round((AF - IF) / 20 / uF) * uF),
+            sF = DF(cF + FF * KF * (oF ? -1 : 1));
+          sF !== cF && (null === VF || void 0 === VF || VF(), iF(sF), null === tF || void 0 === tF || tF())
         },
-        setFraction: ss => {
-          if (es) return;
-          const fs = Ws(xs + (Es ? 1 - ss : ss) * (Gs - xs));
-          fs !== ds && (Us.current || (Us.current = !0, null === ps || void 0 === ps || ps()), Xs(fs))
+        setFraction: FF => {
+          if (pF) return;
+          const KF = DF(IF + (oF ? 1 - FF : FF) * (AF - IF));
+          KF !== cF && (aF.current || (aF.current = !0, null === VF || void 0 === VF || VF()), iF(KF))
         },
         endDrag: () => {
-          Us.current && (Us.current = !1, null === us || void 0 === us || us())
+          aF.current && (aF.current = !1, null === tF || void 0 === tF || tF())
         }
-      }), (0, ws.jsx)("div", {
-        ref: Rs,
+      }), (0, QF.jsx)("div", {
+        ref: fF,
         style: {
           display: "contents"
         },
-        children: (0, ws.jsx)(Bs.b, {
-          ref: Hs,
-          value: ds,
-          min: xs,
-          max: Gs,
-          step: Ys,
-          onChange: (ss, ds) => {
-            if ("keydown" !== ds.type) {
-              if ("mousemove" === ds.type && 0 === ds.buttons) return void Hs.current.handleEnd();
-              if (Hs.current.state.limit <= 0) return
+        children: (0, QF.jsx)(sF.e, {
+          ref: CF,
+          value: cF,
+          min: IF,
+          max: AF,
+          step: uF,
+          onChange: (FF, cF) => {
+            if ("keydown" !== cF.type) {
+              if ("mousemove" === cF.type && 0 === cF.buttons) return void CF.current.handleEnd();
+              if (CF.current.state.limit <= 0) return
             }
-            Xs(Ws(ss))
+            iF(DF(FF))
           },
-          orientation: rs,
-          reverse: Es,
-          tooltip: Ns,
-          labels: Ls,
-          handleLabel: Vs,
-          format: Os,
+          orientation: bF,
+          reverse: oF,
+          tooltip: GF,
+          labels: YF,
+          handleLabel: zF,
+          format: SF,
           onChangeStart: () => {
-            null === ps || void 0 === ps || ps(), null === qs || void 0 === qs || qs(!0)
+            null === VF || void 0 === VF || VF(), null === rF || void 0 === rF || rF(!0)
           },
           onChangeComplete: () => {
-            vs.current()
+            xF.current()
           }
         })
       })
     }
-    async function ps() {
-      const ss = qs.NotificationProvider.showPromptPopup({
+    async function VF() {
+      const FF = rF.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -274,457 +274,457 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await ss.getResult() && (0, Ns.reloadBloxd)()
+      !0 === await FF.getResult() && (0, GF.reloadBloxd)()
     }
 
-    function us(ss) {
+    function tF(FF) {
       let {
-        label: ds,
-        options: xs,
-        value: fs,
-        onChange: Bs,
-        circleInfoText: Gs
-      } = ss;
-      return (0, ws.jsxs)("div", {
+        label: cF,
+        options: IF,
+        value: KF,
+        onChange: sF,
+        circleInfoText: AF
+      } = FF;
+      return (0, QF.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, ws.jsxs)("div", {
+        children: [(0, QF.jsxs)("div", {
           className: "SliderText",
-          children: [ds, Gs && (0, ws.jsx)(Ys.b, {
+          children: [cF, AF && (0, QF.jsx)(uF.d, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: Gs
+            hoverInfo: AF
           })]
-        }), (0, ws.jsx)(Xs.d, {
-          ariaLabel: ds,
-          options: xs,
-          value: fs,
-          onChange: Bs
+        }), (0, QF.jsx)(iF.e, {
+          ariaLabel: cF,
+          options: IF,
+          value: KF,
+          onChange: sF
         })]
       })
     }
   },
-  8437: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      default: () => sj
+  8467: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      default: () => WF
     });
-    var fs = xs(66),
-      Bs = xs(1861),
-      Gs = xs(8337),
-      Ys = xs(439),
-      Xs = xs(456),
-      rs = xs(1879),
-      Es = xs(1787),
-      qs = xs(1852),
-      Ns = xs(1774),
-      Ks = xs(1646),
-      ws = xs(1938),
-      Ls = xs(4128),
-      Vs = xs(4251),
-      Fs = xs(5961),
-      is = xs(1331),
-      Os = xs(1831),
-      ps = xs(117),
-      us = xs(1418);
-    const gs = xs.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
-    var es = xs(1311),
-      Rs = xs.n(es),
-      Ss = xs(1676),
-      bs = xs(1636),
-      Ws = xs(8329),
-      cs = xs(1518);
-    const Hs = (0, fs.lazy)((() => Promise.all([xs.e(130), xs.e(99), xs.e(158), xs.e(156), xs.e(137)]).then((() => xs(8373))).then((ss => ({
-      default: ss.ShaderPackPublishForm
+    var KF = IF(83),
+      sF = IF(1786),
+      AF = IF(8377),
+      uF = IF(432),
+      iF = IF(450),
+      bF = IF(1807),
+      oF = IF(1722),
+      rF = IF(1775),
+      GF = IF(1714),
+      kF = IF(1600),
+      QF = IF(1878),
+      YF = IF(4070),
+      zF = IF(4198),
+      BF = IF(5881),
+      JF = IF(1316),
+      SF = IF(1756),
+      VF = IF(120),
+      tF = IF(1393);
+    const RF = IF.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
+    var pF = IF(1294),
+      fF = IF.n(pF),
+      MF = IF(1625),
+      eF = IF(1590),
+      DF = IF(8373),
+      LF = IF(1490);
+    const CF = (0, KF.lazy)((() => Promise.all([IF.e(130), IF.e(99), IF.e(158), IF.e(156), IF.e(137)]).then((() => IF(8402))).then((FF => ({
+      default: FF.ShaderPackPublishForm
     })))));
 
-    function vs(ss) {
+    function xF(FF) {
       let {
-        details: ds,
-        owner: xs,
-        onChanged: Bs
-      } = ss;
+        details: cF,
+        owner: IF,
+        onChanged: sF
+      } = FF;
       const {
-        t: Ys
-      } = (0, us.I)(), Xs = (0, qs.useNavigatePreserveSearch)(), {
-        userContext: rs
-      } = (0, is.d)(), [Ks, ws] = (0, fs.useState)(!1), [Ls, Vs] = (0, fs.useState)(null), [Fs, ps] = (0, fs.useState)(!1), {
-        packId: gs,
-        name: es,
-        description: vs,
-        live: Us
-      } = ds;
-      async function Ts(ss) {
-        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bs;
-        ws(!0), Vs(null);
+        t: uF
+      } = (0, tF.F)(), iF = (0, rF.useNavigatePreserveSearch)(), {
+        userContext: bF
+      } = (0, JF.e)(), [kF, QF] = (0, KF.useState)(!1), [YF, zF] = (0, KF.useState)(null), [BF, VF] = (0, KF.useState)(!1), {
+        packId: RF,
+        name: pF,
+        description: xF,
+        live: aF
+      } = cF;
+      async function qF(FF) {
+        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sF;
+        QF(!0), zF(null);
         try {
-          await ss(), ds()
-        } catch (xs) {
-          console.error("Failed to change a shader pack", xs), Vs((0, Ws.z)(xs, Ys, "shaderPackListing:ownerActionFailed"))
+          await FF(), cF()
+        } catch (IF) {
+          console.error("Failed to change a shader pack", IF), zF((0, DF.v)(IF, uF, "shaderPackListing:ownerActionFailed"))
         } finally {
-          ws(!1)
+          QF(!1)
         }
       }
-      const ys = (0, Ws.u)(rs);
-      return (0, cs.jsxs)("section", {
+      const PF = (0, DF.r)(bF);
+      return (0, LF.jsxs)("section", {
         className: "ShaderPackOwnerPanel",
-        children: [(0, cs.jsx)("h2", {
+        children: [(0, LF.jsx)("h2", {
           className: "ShaderPackSectionTitle",
-          children: Ys("general:manage")
-        }), (0, Ws.Z)(xs, !(null === Us || void 0 === Us || !Us.renderId), Date.now(), Ys).map((ss => (0, cs.jsxs)("div", {
-          className: Rs()("ShaderPackOwnerNotice", {
-            Warning: "warning" === ss.tone
+          children: uF("general:manage")
+        }), (0, DF.R)(IF, !(null === aF || void 0 === aF || !aF.renderId), Date.now(), uF).map((FF => (0, LF.jsxs)("div", {
+          className: fF()("ShaderPackOwnerNotice", {
+            Warning: "warning" === FF.tone
           }),
-          children: [(0, cs.jsx)(Ss.e, {
-            name: "warning" === ss.tone ? "triangle-exclamation" : "circle-info"
-          }), (0, cs.jsxs)("div", {
-            children: [ss.text, ss.detail && (0, cs.jsx)("pre", {
+          children: [(0, LF.jsx)(MF.b, {
+            name: "warning" === FF.tone ? "triangle-exclamation" : "circle-info"
+          }), (0, LF.jsxs)("div", {
+            children: [FF.text, FF.detail && (0, LF.jsx)("pre", {
               className: "ShaderPackOwnerNoticeDetail",
-              children: ss.detail
+              children: FF.detail
             })]
           })]
-        }, ss.text))), ds.ban && (0, cs.jsxs)("div", {
+        }, FF.text))), cF.ban && (0, LF.jsxs)("div", {
           className: "ShaderPackOwnerNotice Warning",
-          children: [(0, cs.jsx)(Ss.e, {
+          children: [(0, LF.jsx)(MF.b, {
             name: "ban"
-          }), (0, cs.jsxs)("div", {
-            children: ["Banned by ", ds.ban.byName, " on ", new Date(ds.ban.at).toLocaleString()]
+          }), (0, LF.jsxs)("div", {
+            children: ["Banned by ", cF.ban.byName, " on ", new Date(cF.ban.at).toLocaleString()]
           })]
-        }), Ls && (0, cs.jsx)("div", {
+        }), YF && (0, LF.jsx)("div", {
           className: "ShaderPackOwnerError",
-          children: Ls
-        }), (0, cs.jsxs)("div", {
+          children: YF
+        }), (0, LF.jsxs)("div", {
           className: "ShaderPackOwnerActions",
-          children: [(0, cs.jsxs)(Ns.Z, {
-            disabled: Ks,
+          children: [(0, LF.jsxs)(GF.T, {
+            disabled: kF,
             onClick: () => {
               !async function() {
-                const ss = await bs.NotificationProvider.showInputPopup({
+                const FF = await eF.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:renameTitle",
-                  initialValue: es,
-                  maxLength: Gs.G,
+                  initialValue: pF,
+                  maxLength: AF.F,
                   submitText: "general:save",
-                  validate: ss => ss.trim().length < Gs.I ? Ys("shaderPackListing:nameTooShort", {
-                    min: String(Gs.I)
+                  validate: FF => FF.trim().length < AF.I ? uF("shaderPackListing:nameTooShort", {
+                    min: String(AF.I)
                   }) : null
                 }).getResult();
-                "notificationTornDown" !== ss && "submit" === (null === ss || void 0 === ss ? void 0 : ss.type) && ss.value.trim() !== es && await Ts((() => Os.b.updateShaderPack(rs, {
-                  packId: gs,
-                  name: ss.value.trim()
+                "notificationTornDown" !== FF && "submit" === (null === FF || void 0 === FF ? void 0 : FF.type) && FF.value.trim() !== pF && await qF((() => SF.d.updateShaderPack(bF, {
+                  packId: RF,
+                  name: FF.value.trim()
                 })))
               }()
             },
-            children: [(0, cs.jsx)(Ss.e, {
+            children: [(0, LF.jsx)(MF.b, {
               name: "pen"
-            }), " ", Ys("shaderPackListing:rename")]
-          }), (0, cs.jsxs)(Ns.Z, {
-            disabled: Ks,
+            }), " ", uF("shaderPackListing:rename")]
+          }), (0, LF.jsxs)(GF.T, {
+            disabled: kF,
             onClick: () => {
               !async function() {
-                const ss = await bs.NotificationProvider.showInputPopup({
+                const FF = await eF.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:editDescription",
-                  initialValue: vs,
-                  maxLength: Gs.t,
+                  initialValue: xF,
+                  maxLength: AF.t,
                   multiline: !0,
                   allowEmptySubmit: !0,
                   submitText: "general:save"
                 }).getResult();
-                "notificationTornDown" !== ss && "submit" === (null === ss || void 0 === ss ? void 0 : ss.type) && ss.value.trim() !== vs && await Ts((() => Os.b.updateShaderPack(rs, {
-                  packId: gs,
-                  description: ss.value.trim()
+                "notificationTornDown" !== FF && "submit" === (null === FF || void 0 === FF ? void 0 : FF.type) && FF.value.trim() !== xF && await qF((() => SF.d.updateShaderPack(bF, {
+                  packId: RF,
+                  description: FF.value.trim()
                 })))
               }()
             },
-            children: [(0, cs.jsx)(Ss.e, {
+            children: [(0, LF.jsx)(MF.b, {
               name: "file-lines"
-            }), " ", Ys("shaderPackListing:editDescription")]
-          }), (0, cs.jsxs)(Ns.Z, {
-            disabled: Ks || xs.isBanned && !xs.listed,
+            }), " ", uF("shaderPackListing:editDescription")]
+          }), (0, LF.jsxs)(GF.T, {
+            disabled: kF || IF.isBanned && !IF.listed,
             onClick: () => {
-              Ts((() => Os.b.updateShaderPack(rs, {
-                packId: gs,
-                listed: !xs.listed
+              qF((() => SF.d.updateShaderPack(bF, {
+                packId: RF,
+                listed: !IF.listed
               })))
             },
-            children: [(0, cs.jsx)(Ss.e, {
-              name: xs.listed ? "eye-slash" : "eye"
-            }), " ", Ys(xs.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
-          }), !xs.isBanned && (0, cs.jsxs)(Ns.e, {
-            disabled: Ks,
+            children: [(0, LF.jsx)(MF.b, {
+              name: IF.listed ? "eye-slash" : "eye"
+            }), " ", uF(IF.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
+          }), !IF.isBanned && (0, LF.jsxs)(GF.e, {
+            disabled: kF,
             onClick: () => {
-              ps(!Fs)
+              VF(!BF)
             },
-            children: [(0, cs.jsx)(Ss.e, {
+            children: [(0, LF.jsx)(MF.b, {
               name: "upload"
-            }), " ", Ys("shaderPackListing:uploadVersion")]
-          }), (0, cs.jsxs)(Ns.S, {
-            disabled: Ks || xs.isBanned,
+            }), " ", uF("shaderPackListing:uploadVersion")]
+          }), (0, LF.jsxs)(GF.M, {
+            disabled: kF || IF.isBanned,
             onClick: () => {
               !async function() {
-                !0 === await bs.NotificationProvider.showPromptPopup({
+                !0 === await eF.NotificationProvider.showPromptPopup({
                   title: "shaderPackListing:deleteTitle",
                   subtitle: "shaderPackListing:deleteSubtitle",
                   confirmText: "general:delete",
                   cancelText: "general:cancel",
                   destructive: !0
-                }).getResult() && await Ts((() => Os.b.deleteShaderPack(rs, gs)), (() => {
-                  Xs(`${Ws.W}?section=mine`, {
+                }).getResult() && await qF((() => SF.d.deleteShaderPack(bF, RF)), (() => {
+                  iF(`${DF.P}?section=mine`, {
                     replace: !0
                   })
                 }))
               }()
             },
-            children: [(0, cs.jsx)(Ss.e, {
+            children: [(0, LF.jsx)(MF.b, {
               name: "trash-can"
-            }), " ", Ys("general:delete")]
-          }), ys && (0, cs.jsxs)(Ns.S, {
-            disabled: Ks,
+            }), " ", uF("general:delete")]
+          }), PF && (0, LF.jsxs)(GF.M, {
+            disabled: kF,
             onClick: () => {
-              Ts((() => Os.b.setShaderPackBanned(rs, gs, !xs.isBanned)))
+              qF((() => SF.d.setShaderPackBanned(bF, RF, !IF.isBanned)))
             },
-            children: [(0, cs.jsx)(Ss.e, {
-              name: xs.isBanned ? "circle-check" : "ban"
-            }), " ", xs.isBanned ? "Unban" : "Ban"]
+            children: [(0, LF.jsx)(MF.b, {
+              name: IF.isBanned ? "circle-check" : "ban"
+            }), " ", IF.isBanned ? "Unban" : "Ban"]
           })]
-        }), Fs && (0, cs.jsx)(fs.Suspense, {
-          fallback: (0, cs.jsx)(Es.d, {}),
-          children: (0, cs.jsx)(Hs, {
+        }), BF && (0, LF.jsx)(KF.Suspense, {
+          fallback: (0, LF.jsx)(oF.b, {}),
+          children: (0, LF.jsx)(CF, {
             existing: {
-              packId: gs,
-              name: es,
-              description: vs
+              packId: RF,
+              name: pF,
+              description: xF
             },
             onPublished: () => {
-              ps(!1), Bs()
+              VF(!1), sF()
             }
           })
         })]
       })
     }
-    var Us = xs(88),
-      Ts = xs(2304),
-      ys = xs(1501),
-      Zs = xs(6824),
-      Cs = xs(1429),
-      As = xs(8350),
-      zs = xs(8343),
-      as = xs(8365);
+    var aF = IF(103),
+      qF = IF(2240),
+      PF = IF(1473),
+      TF = IF(6745),
+      dF = IF(1400),
+      XF = IF(8384),
+      yF = IF(8382),
+      lF = IF(8396);
 
-    function ls(ss) {
+    function HF(FF) {
       let {
-        item: ds
-      } = ss;
+        item: cF
+      } = FF;
       const {
-        t: xs
-      } = (0, us.I)(), [Bs] = (0, As.i)(), [Ys, Xs] = (0, fs.useState)(Bs), [rs, Es] = (0, fs.useState)(!1), [qs, Ns] = (0, fs.useState)(!1), {
-        s3Url: Ks
-      } = Cs.clientSideServerUrls, {
-        width: ws,
-        height: Ls
-      } = Gs.w.large, Vs = (0, Gs.A)(Ks, ds, Ys, "large"), {
-        renderVersion: Fs
-      } = ds;
-      return (0, cs.jsxs)("div", {
+        t: IF
+      } = (0, tF.F)(), [sF] = (0, XF.k)(), [uF, iF] = (0, KF.useState)(sF), [bF, oF] = (0, KF.useState)(!1), [rF, GF] = (0, KF.useState)(!1), {
+        s3Url: kF
+      } = dF.clientSideServerUrls, {
+        width: QF,
+        height: YF
+      } = AF.w.large, zF = (0, AF.z)(kF, cF, uF, "large"), {
+        renderVersion: BF
+      } = cF;
+      return (0, LF.jsxs)("div", {
         className: "ShaderPackPreviews",
-        children: [(0, cs.jsx)(as.b, {
-          selected: Ys,
-          onSelect: ss => {
-            Xs(ss), Es(!1)
+        children: [(0, LF.jsx)(lF.e, {
+          selected: uF,
+          onSelect: FF => {
+            iF(FF), oF(!1)
           },
-          imageUrl: ss => (0, Gs.A)(Ks, ds, ss, "thumb")
-        }), (0, cs.jsxs)("div", {
+          imageUrl: FF => (0, AF.z)(kF, cF, FF, "thumb")
+        }), (0, LF.jsxs)("div", {
           className: "ShaderPackPreviewStage",
-          children: [!rs && (0, cs.jsxs)("button", {
+          children: [!bF && (0, LF.jsxs)("button", {
             type: "button",
             className: "ShaderPackPreviewMain",
-            title: null === Fs ? void 0 : xs("shaderPackListing:fullSize"),
-            disabled: null === Fs,
+            title: null === BF ? void 0 : IF("shaderPackListing:fullSize"),
+            disabled: null === BF,
             onClick: () => {
-              Ns(!0)
+              GF(!0)
             },
-            children: [(0, cs.jsx)("img", {
-              src: Vs,
-              width: ws,
-              height: Ls,
-              alt: xs(Ws.eb[Ys]),
+            children: [(0, LF.jsx)("img", {
+              src: zF,
+              width: QF,
+              height: YF,
+              alt: IF(DF.Y[uF]),
               draggable: !1
-            }), (0, cs.jsx)(zs.c, {
-              item: ds
+            }), (0, LF.jsx)(yF.d, {
+              item: cF
             })]
-          }), !rs && null !== Fs && (0, cs.jsxs)(Qs, {
+          }), !bF && null !== BF && (0, LF.jsxs)(mF, {
             side: "Right",
             onClick: () => {
-              Es(!0)
+              oF(!0)
             },
-            children: [(0, cs.jsx)(Ss.e, {
+            children: [(0, LF.jsx)(MF.b, {
               name: "arrows-left-right"
-            }), " ", xs("shaderPackListing:compare")]
-          }), rs && null !== Fs && (0, cs.jsx)(Is, {
-            item: ds,
-            packUrl: Vs,
-            baselineUrl: (0, Gs.r)(Ks, Fs, Ys, "large")
-          }), rs && (0, cs.jsx)(Qs, {
+            }), " ", IF("shaderPackListing:compare")]
+          }), bF && null !== BF && (0, LF.jsx)(hF, {
+            item: cF,
+            packUrl: zF,
+            baselineUrl: (0, AF.q)(kF, BF, uF, "large")
+          }), bF && (0, LF.jsx)(mF, {
             side: "Left",
             onClick: () => {
-              Es(!1)
+              oF(!1)
             },
-            children: xs("shaderPackListing:withPack")
-          }), rs && (0, cs.jsx)(Qs, {
+            children: IF("shaderPackListing:withPack")
+          }), bF && (0, LF.jsx)(mF, {
             side: "Right",
             onClick: () => {
-              Es(!1)
+              oF(!1)
             },
-            children: xs("shaderPackListing:withoutPack")
+            children: IF("shaderPackListing:withoutPack")
           })]
-        }), qs && (0, cs.jsx)(os, {
-          fullUrl: (0, Gs.A)(Ks, ds, Ys, "full"),
-          largeUrl: Vs,
-          alt: xs(Ws.eb[Ys]),
+        }), rF && (0, LF.jsx)(OF, {
+          fullUrl: (0, AF.z)(kF, cF, uF, "full"),
+          largeUrl: zF,
+          alt: IF(DF.Y[uF]),
           onClose: () => {
-            Ns(!1)
+            GF(!1)
           }
         })]
       })
     }
 
-    function os(ss) {
+    function OF(FF) {
       let {
-        fullUrl: ds,
-        largeUrl: xs,
-        alt: Bs,
-        onClose: Gs
-      } = ss;
-      const Ys = (0, fs.useRef)(null);
-      return (0, ys.s)("popup", Ys, Gs), (0, fs.useEffect)((() => {
-        function ss(ss) {
-          "Escape" === ss.key && (ss.stopPropagation(), Gs())
+        fullUrl: cF,
+        largeUrl: IF,
+        alt: sF,
+        onClose: AF
+      } = FF;
+      const uF = (0, KF.useRef)(null);
+      return (0, PF.u)("popup", uF, AF), (0, KF.useEffect)((() => {
+        function FF(FF) {
+          "Escape" === FF.key && (FF.stopPropagation(), AF())
         }
-        return window.addEventListener("keydown", ss, !0), () => {
-          window.removeEventListener("keydown", ss, !0)
+        return window.addEventListener("keydown", FF, !0), () => {
+          window.removeEventListener("keydown", FF, !0)
         }
-      }), [Gs]), (0, Us.createPortal)((0, cs.jsxs)("div", {
-        ref: Ys,
+      }), [AF]), (0, aF.createPortal)((0, LF.jsxs)("div", {
+        ref: uF,
         className: "ShaderPackFullSize",
-        onClick: Gs,
-        children: [(0, cs.jsx)("img", {
+        onClick: AF,
+        children: [(0, LF.jsx)("img", {
           className: "ShaderPackFullSizeImage",
-          src: ds,
-          alt: Bs,
+          src: cF,
+          alt: sF,
           draggable: !1,
           style: {
-            backgroundImage: `url(${xs})`
+            backgroundImage: `url(${IF})`
           }
-        }), (0, cs.jsx)(Ns.i, {
+        }), (0, LF.jsx)(GF.j, {
           className: "ShaderPackFullSizeClose",
-          onClick: Gs
+          onClick: AF
         })]
       }), document.body)
     }
-    const ms = 5;
+    const UF = 5;
 
-    function Is(ss) {
+    function hF(FF) {
       let {
-        item: ds,
-        packUrl: xs,
-        baselineUrl: Bs
-      } = ss;
+        item: cF,
+        packUrl: IF,
+        baselineUrl: sF
+      } = FF;
       const {
-        t: Ys
-      } = (0, us.I)(), [Xs, rs] = (0, fs.useState)(50), Es = (0, fs.useRef)(!1), qs = (0, fs.useRef)(null), {
-        width: Ns,
-        height: Ks
-      } = Gs.w.large;
+        t: uF
+      } = (0, tF.F)(), [iF, bF] = (0, KF.useState)(50), oF = (0, KF.useRef)(!1), rF = (0, KF.useRef)(null), {
+        width: GF,
+        height: kF
+      } = AF.w.large;
 
-      function ws(ss) {
-        rs((ds => (0, Ts.g)(ds + ss, 0, 100)))
+      function QF(FF) {
+        bF((cF => (0, qF.e)(cF + FF, 0, 100)))
       }
 
-      function Ls(ss) {
-        const ds = ss.currentTarget.getBoundingClientRect();
-        rs((0, Ts.g)((ss.clientX - ds.left) / ds.width * 100, 0, 100))
+      function YF(FF) {
+        const cF = FF.currentTarget.getBoundingClientRect();
+        bF((0, qF.e)((FF.clientX - cF.left) / cF.width * 100, 0, 100))
       }
-      return (0, Zs.f)(qs, {
-        adjust: ss => {
-          ws(ss * ms)
+      return (0, TF.g)(rF, {
+        adjust: FF => {
+          QF(FF * UF)
         },
-        setFraction: ss => {
-          rs(100 * ss)
+        setFraction: FF => {
+          bF(100 * FF)
         },
         endDrag: () => {}
-      }), (0, cs.jsxs)("div", {
-        ref: qs,
+      }), (0, LF.jsxs)("div", {
+        ref: rF,
         className: "ShaderPackCompare",
         "data-pad-slider": "",
         "data-pad-focusable": "",
         role: "slider",
         tabIndex: 0,
-        "aria-label": Ys("shaderPackListing:compare"),
+        "aria-label": uF("shaderPackListing:compare"),
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(Xs),
+        "aria-valuenow": Math.round(iF),
         style: {
-          "--split": `${Xs}%`
+          "--split": `${iF}%`
         },
-        onKeyDown: function(ss) {
-          const ds = "ArrowLeft" === ss.key ? -ms : "ArrowRight" === ss.key ? ms : 0;
-          0 !== ds && (ss.preventDefault(), ws(ds))
+        onKeyDown: function(FF) {
+          const cF = "ArrowLeft" === FF.key ? -UF : "ArrowRight" === FF.key ? UF : 0;
+          0 !== cF && (FF.preventDefault(), QF(cF))
         },
-        onPointerDown: ss => {
-          Es.current = !0, ss.currentTarget.setPointerCapture(ss.pointerId), Ls(ss)
+        onPointerDown: FF => {
+          oF.current = !0, FF.currentTarget.setPointerCapture(FF.pointerId), YF(FF)
         },
-        onPointerMove: ss => {
-          Es.current && Ls(ss)
+        onPointerMove: FF => {
+          oF.current && YF(FF)
         },
         onPointerUp: () => {
-          Es.current = !1
+          oF.current = !1
         },
         onPointerCancel: () => {
-          Es.current = !1
+          oF.current = !1
         },
-        children: [(0, cs.jsx)("img", {
+        children: [(0, LF.jsx)("img", {
           className: "ShaderPackCompareBaseline",
-          src: Bs,
-          width: Ns,
-          height: Ks,
+          src: sF,
+          width: GF,
+          height: kF,
           alt: "",
           draggable: !1,
           style: {
-            backgroundImage: `url(${xs})`
+            backgroundImage: `url(${IF})`
           }
-        }), (0, cs.jsx)("div", {
+        }), (0, LF.jsx)("div", {
           className: "ShaderPackCompareLine"
-        }), (0, cs.jsx)("img", {
+        }), (0, LF.jsx)("img", {
           className: "ShaderPackComparePack",
-          src: xs,
-          width: Ns,
-          height: Ks,
+          src: IF,
+          width: GF,
+          height: kF,
           alt: "",
           draggable: !1
-        }), (0, cs.jsx)(zs.c, {
-          item: ds,
+        }), (0, LF.jsx)(yF.d, {
+          item: cF,
           className: "ShaderPackCompareNotice"
         })]
       })
     }
 
-    function Qs(ss) {
+    function mF(FF) {
       let {
-        side: ds,
-        onClick: xs,
-        children: fs
-      } = ss;
-      return (0, cs.jsx)("button", {
+        side: cF,
+        onClick: IF,
+        children: KF
+      } = FF;
+      return (0, LF.jsx)("button", {
         type: "button",
-        className: `ShaderPackStageButton ${ds}`,
-        onClick: xs,
-        children: (0, cs.jsx)("span", {
+        className: `ShaderPackStageButton ${cF}`,
+        onClick: IF,
+        children: (0, LF.jsx)("span", {
           className: "ShaderPackStageButtonFace SmallTextBold",
-          children: fs
+          children: KF
         })
       })
     }
-    var ks = xs(6799),
-      Ps = xs(976),
-      ns = xs(1115),
-      Ms = xs(4523);
-    const ts = {
+    var nF = IF(6714),
+      ZF = IF(988),
+      jF = IF(1133),
+      NF = IF(4461);
+    const wF = {
       compiler: "shaderPack:compilerUnavailable",
       download: "shaderPackListing:useDownloadFailed",
       apiVersion: "shaderPackListing:useOtherApiVersion",
@@ -733,411 +733,411 @@ export const modules = {
       save: "shaderPack:saveFailed"
     };
 
-    function hs(ss) {
+    function EF(FF) {
       const {
-        userContext: ds
-      } = (0, is.d)(), [Bs, Gs] = (0, fs.useState)(null), [Ys, Xs] = (0, fs.useState)(!1), [rs, Es] = (0, fs.useState)(!1), [qs, Ns] = (0, fs.useState)(null), Ks = null === ss || void 0 === ss ? void 0 : ss.packId, ws = null === ss || void 0 === ss ? void 0 : ss.sourceHash;
-      return (0, fs.useEffect)((() => {
-        if (Xs(!1), Ns(null), void 0 === Ks) return;
-        let ss = !1;
-        return Promise.all([(0, ps.hasUsableWebGpuAdapter)(), (0, Ms.f)()]).then((ds => {
-          let [xs, fs] = ds;
-          var Bs;
-          ss || (Gs(xs), Xs((null === fs || void 0 === fs || null === (Bs = fs.listing) || void 0 === Bs ? void 0 : Bs.packId) === Ks && fs.listing.sourceHash === ws))
-        })).catch((ds => {
-          console.error("Failed to check whether this shader pack can be used", ds), ss || Gs(!1)
+        userContext: cF
+      } = (0, JF.e)(), [sF, AF] = (0, KF.useState)(null), [uF, iF] = (0, KF.useState)(!1), [bF, oF] = (0, KF.useState)(!1), [rF, GF] = (0, KF.useState)(null), kF = null === FF || void 0 === FF ? void 0 : FF.packId, QF = null === FF || void 0 === FF ? void 0 : FF.sourceHash;
+      return (0, KF.useEffect)((() => {
+        if (iF(!1), GF(null), void 0 === kF) return;
+        let FF = !1;
+        return Promise.all([(0, VF.hasUsableWebGpuAdapter)(), (0, NF.i)()]).then((cF => {
+          let [IF, KF] = cF;
+          var sF;
+          FF || (AF(IF), iF((null === KF || void 0 === KF || null === (sF = KF.listing) || void 0 === sF ? void 0 : sF.packId) === kF && KF.listing.sourceHash === QF))
+        })).catch((cF => {
+          console.error("Failed to check whether this shader pack can be used", cF), FF || AF(!1)
         })), () => {
-          ss = !0
+          FF = !0
         }
-      }), [Ks, ws]), {
-        webGpuUsable: Bs,
-        inUse: Ys,
-        busy: rs,
-        errorKey: qs,
+      }), [kF, QF]), {
+        webGpuUsable: sF,
+        inUse: uF,
+        busy: bF,
+        errorKey: rF,
         use: () => {
-          null !== ss && async function(ss) {
-            Es(!0), Ns(null);
+          null !== FF && async function(FF) {
+            oF(!0), GF(null);
             try {
               const {
-                installListedShaderPack: fs
-              } = await Promise.all([xs.e(99), xs.e(158), xs.e(156), xs.e(329)]).then((() => xs(44246))), Bs = await fs({
-                packId: ss.packId,
-                sourceHash: ss.sourceHash,
-                name: ss.name,
-                ownerName: ss.ownerName,
-                description: ss.description
+                installListedShaderPack: KF
+              } = await Promise.all([IF.e(99), IF.e(158), IF.e(156), IF.e(328)]).then((() => IF(43954))), sF = await KF({
+                packId: FF.packId,
+                sourceHash: FF.sourceHash,
+                name: FF.name,
+                ownerName: FF.ownerName,
+                description: FF.description
               });
-              if ("failed" === Bs.kind) return void Ns(ts[Bs.reason]);
-              Xs(!0), Os.b.recordShaderPackDownload(ds, ss.packId).catch((ss => {
-                console.error("Failed to count a shader pack's download", ss)
-              })), (0, ks.o)()
-            } catch (fs) {
-              console.error("Failed to use the shader pack", fs), Ns("shaderPack:unexpectedError")
+              if ("failed" === sF.kind) return void GF(wF[sF.reason]);
+              iF(!0), SF.d.recordShaderPackDownload(cF, FF.packId).catch((FF => {
+                console.error("Failed to count a shader pack's download", FF)
+              })), (0, nF.i)()
+            } catch (KF) {
+              console.error("Failed to use the shader pack", KF), GF("shaderPack:unexpectedError")
             } finally {
-              Es(!1)
+              oF(!1)
             }
-          }(ss)
+          }(FF)
         }
       }
     }
 
-    function Ds(ss) {
+    function gF(FF) {
       let {
-        packUse: ds
-      } = ss;
+        packUse: cF
+      } = FF;
       const {
-        t: xs
-      } = (0, us.I)(), {
-        webGpuUsable: fs,
-        inUse: Bs,
-        busy: Gs,
-        errorKey: Ys,
-        use: Xs
-      } = ds, rs = (0, ns.b)(), Es = Bs && !rs;
-      return (0, cs.jsxs)("div", {
+        t: IF
+      } = (0, tF.F)(), {
+        webGpuUsable: KF,
+        inUse: sF,
+        busy: AF,
+        errorKey: uF,
+        use: iF
+      } = cF, bF = (0, jF.c)(), oF = sF && !bF;
+      return (0, LF.jsxs)("div", {
         className: "ShaderPackUse",
-        children: [(0, cs.jsxs)(Ns.l, {
-          disabled: !0 !== fs || Bs || rs,
-          loading: Gs,
-          onClick: Xs,
-          children: [(0, cs.jsx)(Ss.e, {
-            name: Es ? "check" : "download"
-          }), " ", xs(Es ? "shaderPackListing:inUse" : "shaderPackListing:use")]
-        }), rs && (0, cs.jsx)("div", {
+        children: [(0, LF.jsxs)(GF.m, {
+          disabled: !0 !== KF || sF || bF,
+          loading: AF,
+          onClick: iF,
+          children: [(0, LF.jsx)(MF.b, {
+            name: oF ? "check" : "download"
+          }), " ", IF(oF ? "shaderPackListing:inUse" : "shaderPackListing:use")]
+        }), bF && (0, LF.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: xs("shaderPack:pausedOnIos")
-        }), !rs && !1 === fs && (0, cs.jsx)("div", {
+          children: IF("shaderPack:pausedOnIos")
+        }), !bF && !1 === KF && (0, LF.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: xs((0, Ps.h)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
-        }), Ys && (0, cs.jsx)("div", {
+          children: IF((0, ZF.j)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
+        }), uF && (0, LF.jsx)("div", {
           className: "ShaderPackUseNote Error",
-          children: xs(Ys)
+          children: IF(uF)
         })]
       })
     }
 
-    function sj() {
-      var ss;
+    function WF() {
+      var FF;
       const {
-        t: ds
-      } = (0, us.I)(), xs = (0, qs.useNavigatePreserveSearch)(), {
-        packId: Gs
-      } = (0, Bs.G)(), {
-        userContext: Ys,
-        isUserContextUpdating: Xs
-      } = (0, is.d)(), [Ks, Ls] = (0, fs.useState)(null), [Vs, ps] = (0, fs.useState)(null), [gs, es] = (0, fs.useState)(0), Rs = (0, fs.useRef)(0);
+        t: cF
+      } = (0, tF.F)(), IF = (0, rF.useNavigatePreserveSearch)(), {
+        packId: AF
+      } = (0, sF.E)(), {
+        userContext: uF,
+        isUserContextUpdating: iF
+      } = (0, JF.e)(), [kF, YF] = (0, KF.useState)(null), [zF, VF] = (0, KF.useState)(null), [RF, pF] = (0, KF.useState)(0), fF = (0, KF.useRef)(0);
 
-      function Ss() {
-        var ss;
-        null !== (ss = (0, qs.getPreviousLocation)()) && void 0 !== ss && ss.startsWith(Ws.W) ? xs(-1) : xs(Ws.W)
-      }(0, Fs.b)(Ss), (0, As.b)(), (0, fs.useEffect)((() => {
-        if (Xs || void 0 === Gs) return;
-        const ss = ++Rs.current;
-        ps(null), Os.b.getShaderPack(Ys, Gs).then((ds => {
-          Rs.current === ss && Ls(ds)
-        })).catch((ds => {
-          Rs.current === ss && (console.error("Failed to get the shader pack", ds), Ls(null), ps({
-            error: ds
+      function MF() {
+        var FF;
+        null !== (FF = (0, rF.getPreviousLocation)()) && void 0 !== FF && FF.startsWith(DF.P) ? IF(-1) : IF(DF.P)
+      }(0, BF.b)(MF), (0, XF.e)(), (0, KF.useEffect)((() => {
+        if (iF || void 0 === AF) return;
+        const FF = ++fF.current;
+        VF(null), SF.d.getShaderPack(uF, AF).then((cF => {
+          fF.current === FF && YF(cF)
+        })).catch((cF => {
+          fF.current === FF && (console.error("Failed to get the shader pack", cF), YF(null), VF({
+            error: cF
           }))
         }))
-      }), [Gs, Ys, Xs, gs]);
-      const bs = () => {
-          es((ss => ss + 1))
+      }), [AF, uF, iF, RF]);
+      const eF = () => {
+          pF((FF => FF + 1))
         },
-        Hs = (null === Ks || void 0 === Ks ? void 0 : Ks.packId) === Gs ? Ks : null,
-        Us = (0, As.m)(),
-        Ts = hs(null !== (ss = null === Hs || void 0 === Hs ? void 0 : Hs.live) && void 0 !== ss ? ss : null),
-        ys = null !== Hs && void 0 !== Hs && Hs.live ? (0, cs.jsx)(jj, {
-          item: Hs.live,
-          favourites: Us,
-          packUse: Ts
+        CF = (null === kF || void 0 === kF ? void 0 : kF.packId) === AF ? kF : null,
+        aF = (0, XF.l)(),
+        qF = EF(null !== (FF = null === CF || void 0 === CF ? void 0 : CF.live) && void 0 !== FF ? FF : null),
+        PF = null !== CF && void 0 !== CF && CF.live ? (0, LF.jsx)(vF, {
+          item: CF.live,
+          favourites: aF,
+          packUse: qF
         }) : null;
-      return (0, cs.jsxs)("article", {
+      return (0, LF.jsxs)("article", {
         className: "ShaderPackInformation AnimFadeIn",
-        children: [null !== Hs && (0, cs.jsx)(ws.c, {
-          meta: (0, rs.V)(Hs.name)
-        }), (0, cs.jsx)(Ns.d, {
-          onClick: Ss,
-          children: ds("shaderPackListing:backToPacks")
-        }), null === Hs && null === Vs && (0, cs.jsx)("div", {
+        children: [null !== CF && (0, LF.jsx)(QF.b, {
+          meta: (0, bF.X)(CF.name)
+        }), (0, LF.jsx)(GF.d, {
+          onClick: MF,
+          children: cF("shaderPackListing:backToPacks")
+        }), null === CF && null === zF && (0, LF.jsx)("div", {
           className: "ShaderPackInformationMessage",
-          children: (0, cs.jsx)(Es.d, {})
-        }), null !== Vs && (0, cs.jsxs)("div", {
+          children: (0, LF.jsx)(oF.b, {})
+        }), null !== zF && (0, LF.jsxs)("div", {
           className: "ShaderPackInformationMessage",
-          children: [(0, Ws.z)(Vs.error, ds, "shaderPackListing:loadPackFailed"), (0, cs.jsx)(Ns.e, {
-            onClick: bs,
-            children: ds("general:tryAgain")
+          children: [(0, DF.v)(zF.error, cF, "shaderPackListing:loadPackFailed"), (0, LF.jsx)(GF.e, {
+            onClick: eF,
+            children: cF("general:tryAgain")
           })]
-        }), null !== Hs && null === Vs && (0, cs.jsxs)("div", {
+        }), null !== CF && null === zF && (0, LF.jsxs)("div", {
           className: "ShaderPackInformationBody",
-          children: [(0, cs.jsxs)("header", {
+          children: [(0, LF.jsxs)("header", {
             className: "ShaderPackInformationHeader",
-            children: [(0, cs.jsx)("h1", {
+            children: [(0, LF.jsx)("h1", {
               className: "FullyFancyText",
-              children: Hs.name
-            }), ys]
-          }), Hs.live && (0, cs.jsx)(ls, {
-            item: Hs.live
-          }), Hs.live && (0, cs.jsx)(dj, {
-            item: Hs.live,
-            ownerPreview: Hs.ownerPreview,
-            bloxdhubSlug: Hs.bloxdhubSlug,
-            actions: ys
-          }), Hs.owner && (0, cs.jsx)(vs, {
-            details: Hs,
-            owner: Hs.owner,
-            onChanged: bs
+              children: CF.name
+            }), PF]
+          }), CF.live && (0, LF.jsx)(HF, {
+            item: CF.live
+          }), CF.live && (0, LF.jsx)(Fc, {
+            item: CF.live,
+            ownerPreview: CF.ownerPreview,
+            bloxdhubSlug: CF.bloxdhubSlug,
+            actions: PF
+          }), CF.owner && (0, LF.jsx)(xF, {
+            details: CF,
+            owner: CF.owner,
+            onChanged: eF
           })]
         })]
       })
     }
 
-    function jj(ss) {
+    function vF(FF) {
       let {
-        item: ds,
-        favourites: xs,
-        packUse: fs
-      } = ss;
-      const Bs = xs.isFavourite(ds.packId);
-      return (0, cs.jsxs)("div", {
+        item: cF,
+        favourites: IF,
+        packUse: KF
+      } = FF;
+      const sF = IF.isFavourite(cF.packId);
+      return (0, LF.jsxs)("div", {
         className: "ShaderPackInformationActions",
-        children: [ps.featureFlags.settings.canUseShaderPacks && (0, cs.jsx)(Ds, {
-          packUse: fs
-        }), (0, cs.jsx)(Ns.A, {
+        children: [VF.featureFlags.settings.canUseShaderPacks && (0, LF.jsx)(gF, {
+          packUse: KF
+        }), (0, LF.jsx)(GF.v, {
           className: "ShaderPackInformationLike",
           onClick: () => {
-            xs.toggle(ds.packId)
+            IF.toggle(cF.packId)
           },
-          isLiked: !0 === Bs,
-          isLoading: null === Bs
+          isLiked: !0 === sF,
+          isLoading: null === sF
         })]
       })
     }
 
-    function dj(ss) {
+    function Fc(FF) {
       let {
-        item: ds,
-        ownerPreview: xs,
-        bloxdhubSlug: fs,
-        actions: Bs
-      } = ss;
+        item: cF,
+        ownerPreview: IF,
+        bloxdhubSlug: KF,
+        actions: sF
+      } = FF;
       const {
-        t: Xs
-      } = (0, us.I)(), rs = (0, Vs.m)(), Es = null === fs ? null : (0, Gs.d)(fs);
-      return (0, cs.jsxs)("div", {
+        t: iF
+      } = (0, tF.F)(), bF = (0, zF.o)(), oF = null === KF ? null : (0, AF.h)(KF);
+      return (0, LF.jsxs)("div", {
         className: "ShaderPackFacts",
-        children: [ds.description && (0, cs.jsx)("p", {
+        children: [cF.description && (0, LF.jsx)("p", {
           className: "ShaderPackDescription",
-          children: ds.description
-        }), (0, cs.jsxs)("div", {
+          children: cF.description
+        }), (0, LF.jsxs)("div", {
           className: "ShaderPackFeatureList",
-          children: [(null !== xs || null !== Es) && (0, cs.jsx)("div", {
+          children: [(null !== IF || null !== oF) && (0, LF.jsx)("div", {
             className: "ShaderPackAuthor",
-            children: null !== xs ? (0, cs.jsxs)(cs.Fragment, {
-              children: [(0, cs.jsx)(Ls.f, {
-                playerSocialPreview: xs,
+            children: null !== IF ? (0, LF.jsxs)(LF.Fragment, {
+              children: [(0, LF.jsx)(YF.f, {
+                playerSocialPreview: IF,
                 showLocation: !1,
                 linkToProfile: !0
-              }), null !== Es && (0, cs.jsx)("a", {
+              }), null !== oF && (0, LF.jsx)("a", {
                 className: "ShaderPackBloxdhubLogo",
-                href: Es,
+                href: oF,
                 target: "_blank",
                 rel: "noopener noreferrer",
-                children: (0, cs.jsx)("img", {
-                  src: gs,
-                  alt: Gs.b
+                children: (0, LF.jsx)("img", {
+                  src: RF,
+                  alt: AF.d
                 })
               })]
-            }) : (0, cs.jsxs)("a", {
+            }) : (0, LF.jsxs)("a", {
               className: "ShaderPackBloxdhubName",
-              href: Es,
+              href: oF,
               target: "_blank",
               rel: "noopener noreferrer",
-              children: [Gs.b, (0, cs.jsx)("img", {
-                src: gs,
+              children: [AF.d, (0, LF.jsx)("img", {
+                src: RF,
                 alt: ""
               })]
             })
-          }), Ws.B.filter((ss => ds.features.includes(ss))).map((ss => (0, cs.jsx)(qs.LinkPreserveSearch, {
+          }), DF.y.filter((FF => cF.features.includes(FF))).map((FF => (0, LF.jsx)(rF.LinkPreserveSearch, {
             className: "ShaderPackFeature",
-            to: (0, Ws.M)(ss),
-            children: Xs(Ws.Q[ss])
-          }, ss)))]
-        }), Bs, (0, cs.jsxs)("dl", {
+            to: (0, DF.G)(FF),
+            children: iF(DF.H[FF])
+          }, FF)))]
+        }), sF, (0, LF.jsxs)("dl", {
           className: "ShaderPackFactList",
-          children: [(0, cs.jsxs)("div", {
-            children: [(0, cs.jsx)("dt", {
-              children: Xs("shaderPackListing:downloads")
-            }), (0, cs.jsx)("dd", {
-              children: (0, Ys.M)(ds.downloads)
+          children: [(0, LF.jsxs)("div", {
+            children: [(0, LF.jsx)("dt", {
+              children: iF("shaderPackListing:downloads")
+            }), (0, LF.jsx)("dd", {
+              children: (0, uF.N)(cF.downloads)
             })]
-          }), (0, cs.jsx)(xj, {
-            label: Xs("shaderPackListing:updated"),
-            time: ds.listedUpdatedAt,
-            now: rs
-          }), (0, cs.jsx)(xj, {
-            label: Xs("shaderPackListing:created"),
-            time: ds.publishedAt,
-            now: rs
-          }), null !== ds.gpuCost && (0, cs.jsxs)("div", {
-            children: [(0, cs.jsx)("dt", {
-              children: Xs("shaderPackListing:lag")
-            }), (0, cs.jsx)("dd", {
-              children: Xs("shaderPackListing:lagPercent", {
-                percent: String((0, Ws.T)(ds.gpuCost))
+          }), (0, LF.jsx)(cc, {
+            label: iF("shaderPackListing:updated"),
+            time: cF.listedUpdatedAt,
+            now: bF
+          }), (0, LF.jsx)(cc, {
+            label: iF("shaderPackListing:created"),
+            time: cF.publishedAt,
+            now: bF
+          }), null !== cF.gpuCost && (0, LF.jsxs)("div", {
+            children: [(0, LF.jsx)("dt", {
+              children: iF("shaderPackListing:lag")
+            }), (0, LF.jsx)("dd", {
+              children: iF("shaderPackListing:lagPercent", {
+                percent: String((0, DF.M)(cF.gpuCost))
               })
             })]
-          }), (0, cs.jsxs)("div", {
-            children: [(0, cs.jsx)("dt", {
-              children: Xs("shaderPackListing:size")
-            }), (0, cs.jsx)("dd", {
-              children: Xs("shaderPackListing:sizeValue", {
-                kilobytes: String((0, Ws.R)(ds.sourceBytes))
+          }), (0, LF.jsxs)("div", {
+            children: [(0, LF.jsx)("dt", {
+              children: iF("shaderPackListing:size")
+            }), (0, LF.jsx)("dd", {
+              children: iF("shaderPackListing:sizeValue", {
+                kilobytes: String((0, DF.K)(cF.sourceBytes))
               })
             })]
-          }), (0, cs.jsxs)("div", {
-            children: [(0, cs.jsx)("dt", {
-              children: Xs("shaderPackListing:files")
-            }), (0, cs.jsx)("dd", {
-              children: ds.fileCount
+          }), (0, LF.jsxs)("div", {
+            children: [(0, LF.jsx)("dt", {
+              children: iF("shaderPackListing:files")
+            }), (0, LF.jsx)("dd", {
+              children: cF.fileCount
             })]
           })]
         })]
       })
     }
 
-    function xj(ss) {
+    function cc(FF) {
       let {
-        label: ds,
-        time: xs,
-        now: fs
-      } = ss;
+        label: cF,
+        time: IF,
+        now: KF
+      } = FF;
       const {
-        t: Bs,
-        selectedLanguage: Gs
-      } = (0, us.I)(), Ys = new Date(xs);
-      let rs = Ys.toLocaleDateString();
-      if (fs - xs <= 30 * Xs.g) {
-        const ss = (0, us.q)(Gs.code, "shaderPackListing:timeAgo");
-        rs = Bs("shaderPackListing:timeAgo", {
-          time: (0, Xs.tb)(ss, xs, fs)
+        t: sF,
+        selectedLanguage: AF
+      } = (0, tF.F)(), uF = new Date(IF);
+      let bF = uF.toLocaleDateString();
+      if (KF - IF <= 30 * iF.f) {
+        const FF = (0, tF.n)(AF.code, "shaderPackListing:timeAgo");
+        bF = sF("shaderPackListing:timeAgo", {
+          time: (0, iF.pb)(FF, IF, KF)
         })
       }
-      return (0, cs.jsx)(Ks.e, {
-        tooltipInner: Ys.toLocaleString(),
-        children: (0, cs.jsxs)("div", {
-          children: [(0, cs.jsx)("dt", {
-            children: ds
-          }), (0, cs.jsx)("dd", {
-            children: rs
+      return (0, LF.jsx)(kF.h, {
+        tooltipInner: uF.toLocaleString(),
+        children: (0, LF.jsxs)("div", {
+          children: [(0, LF.jsx)("dt", {
+            children: cF
+          }), (0, LF.jsx)("dd", {
+            children: bF
           })]
         })
       })
     }
   },
-  8343: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Xs
+  8382: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => iF
     });
-    var fs = xs(1311),
-      Bs = xs.n(fs),
-      Gs = xs(1418),
-      Ys = xs(1518);
+    var KF = IF(1294),
+      sF = IF.n(KF),
+      AF = IF(1393),
+      uF = IF(1490);
 
-    function Xs(ss) {
+    function iF(FF) {
       let {
-        item: ds,
-        className: xs
-      } = ss;
+        item: cF,
+        className: IF
+      } = FF;
       const {
-        t: fs
-      } = (0, Gs.I)();
-      return null === ds.renderId || ds.previewsOutdated ? (0, Ys.jsx)("div", {
-        className: Bs()("ShaderPackPreviewsNotice", xs),
-        children: (0, Ys.jsx)("span", {
-          children: fs(null === ds.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: KF
+      } = (0, AF.F)();
+      return null === cF.renderId || cF.previewsOutdated ? (0, uF.jsx)("div", {
+        className: sF()("ShaderPackPreviewsNotice", IF),
+        children: (0, uF.jsx)("span", {
+          children: KF(null === cF.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  8365: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => Es
+  8396: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => oF
     });
-    var fs = xs(1311),
-      Bs = xs.n(fs),
-      Gs = xs(8337),
-      Ys = xs(1418),
-      Xs = xs(8329),
-      rs = xs(1518);
+    var KF = IF(1294),
+      sF = IF.n(KF),
+      AF = IF(8377),
+      uF = IF(1393),
+      iF = IF(8373),
+      bF = IF(1490);
 
-    function Es(ss) {
+    function oF(FF) {
       let {
-        selected: ds,
-        onSelect: xs,
-        imageUrl: fs
-      } = ss;
+        selected: cF,
+        onSelect: IF,
+        imageUrl: KF
+      } = FF;
       const {
-        t: Es
-      } = (0, Ys.I)();
-      return (0, rs.jsx)("div", {
+        t: oF
+      } = (0, uF.F)();
+      return (0, bF.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: Gs.M.map((ss => {
-          const Gs = fs(ss);
-          return (0, rs.jsxs)("button", {
+        children: AF.L.map((FF => {
+          const AF = KF(FF);
+          return (0, bF.jsxs)("button", {
             type: "button",
-            "aria-pressed": ss === ds,
-            className: Bs()("ShaderPackViewOption", {
-              Selected: ss === ds
+            "aria-pressed": FF === cF,
+            className: sF()("ShaderPackViewOption", {
+              Selected: FF === cF
             }),
             onClick: () => {
-              xs(ss)
+              IF(FF)
             },
-            children: [null !== Gs && (0, rs.jsx)("img", {
-              src: Gs,
+            children: [null !== AF && (0, bF.jsx)("img", {
+              src: AF,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, rs.jsx)("span", {
+            }), (0, bF.jsx)("span", {
               className: "SmallTextBold",
-              children: Es(Xs.eb[ss])
+              children: oF(iF.Y[FF])
             })]
-          }, ss)
+          }, FF)
         }))
       })
     }
   },
-  6824: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Gs,
-      f: () => Ys
+  6745: (FF, cF, IF) => {
+    IF.d(cF, {
+      c: () => AF,
+      g: () => uF
     });
-    var fs = xs(66);
-    const Bs = new WeakMap,
-      Gs = ss => {
-        var ds;
-        const xs = ss.closest("[data-pad-slider]");
-        return xs && null !== (ds = Bs.get(xs)) && void 0 !== ds ? ds : null
+    var KF = IF(83);
+    const sF = new WeakMap,
+      AF = FF => {
+        var cF;
+        const IF = FF.closest("[data-pad-slider]");
+        return IF && null !== (cF = sF.get(IF)) && void 0 !== cF ? cF : null
       },
-      Ys = (ss, ds) => {
-        const xs = (0, fs.useRef)(ds);
-        xs.current = ds, (0, fs.useEffect)((() => {
-          if (ss.current) return ((ss, ds) => (Bs.set(ss, ds), () => {
-            Bs.get(ss) === ds && Bs.delete(ss)
-          }))(ss.current, {
-            adjust: ss => {
-              xs.current.adjust(ss)
+      uF = (FF, cF) => {
+        const IF = (0, KF.useRef)(cF);
+        IF.current = cF, (0, KF.useEffect)((() => {
+          if (FF.current) return ((FF, cF) => (sF.set(FF, cF), () => {
+            sF.get(FF) === cF && sF.delete(FF)
+          }))(FF.current, {
+            adjust: FF => {
+              IF.current.adjust(FF)
             },
-            setFraction: ss => {
-              xs.current.setFraction(ss)
+            setFraction: FF => {
+              IF.current.setFraction(FF)
             },
             endDrag: () => {
-              xs.current.endDrag()
+              IF.current.endDrag()
             }
           })
-        }), [ss])
+        }), [FF])
       }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

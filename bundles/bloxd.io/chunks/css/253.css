@@ -420,20 +420,8 @@
   aspect-ratio: 1;
   display: block;
   height: auto;
-  width: 70%
-}
-
-.AchievementIcon .AchievementIconVector {
   overflow: visible;
   width: 75%
-}
-
-.AchievementIcon .AchievementIconPixels {
-  -ms-interpolation-mode: nearest-neighbor;
-  image-rendering: optimizeSpeed;
-  image-rendering: -o-crisp-edges;
-  image-rendering: pixelated;
-  image-rendering: optimize-contrast
 }
 
 .AchievementIcon .AchievementIconSecretMark {
@@ -476,11 +464,6 @@
   --achievement-tile: #6b6f78;
   --achievement-tile-light: #878a92;
   --achievement-tile-dark: #5d5d5d
-}
-
-.AchievementIcon.AchievementIconLocked .AchievementIconPixels {
-  filter: brightness(0);
-  opacity: .55
 }
 
 .AchievementTile-mastery {

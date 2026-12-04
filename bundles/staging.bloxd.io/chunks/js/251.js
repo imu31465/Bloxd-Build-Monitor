@@ -1,346 +1,641 @@
 export const id = 251;
 export const ids = [250, 251];
 export const modules = {
-  39363: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => Fs,
-      h: () => ws,
-      j: () => Vs
+  39237: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => JF
     });
-    var fs = xs(1311),
-      Bs = xs.n(fs),
-      Gs = xs(39395),
-      Ys = xs(39389),
-      Xs = xs(39407),
-      rs = xs(1418),
-      Es = xs(39366),
-      qs = xs(39398),
-      Ns = xs(1518);
+    var KF = IF(83),
+      sF = IF(1294),
+      AF = IF.n(sF),
+      uF = IF(39247),
+      iF = IF(39251),
+      bF = IF(39241);
+    const oF = new Map([
+      [bF.ab, () => IF.e(341).then((() => IF(53856))).then((FF => FF.default))]
+    ]);
+    var rF = IF(1625),
+      GF = IF(1490);
+    const kF = new Map;
 
-    function Ks(ss) {
+    function QF(FF) {
+      var cF;
+      const [IF, sF] = (0, KF.useState)(null);
+      return (0, KF.useEffect)((() => {
+        if (null === FF || kF.has(FF) || ! function(FF) {
+            return oF.has(FF)
+          }(FF)) return;
+        let cF = !0;
+        return async function(FF) {
+          const cF = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : oF).get(FF);
+          return cF ? cF().catch((cF => (console.error(`Failed to load achievement art for ${FF}`, cF), null))) : null
+        }(FF).then((IF => {
+          null !== IF && (kF.set(FF, IF), cF && sF({
+            scope: FF,
+            art: IF
+          }))
+        })), () => {
+          cF = !1
+        }
+      }), [FF]), null === FF ? null : (null === IF || void 0 === IF ? void 0 : IF.scope) === FF ? IF.art : null !== (cF = kF.get(FF)) && void 0 !== cF ? cF : null
+    }
+    const YF = 128;
+    let zF = 0;
+
+    function BF(FF) {
       let {
-        achievementKey: ds,
-        unlockedAt: xs
-      } = ss;
+        src: cF,
+        silhouette: IF
+      } = FF;
+      const [sF] = (0, KF.useState)((() => zF++)), [AF, uF] = (0, KF.useState)(!1);
+      if (AF) return null;
+      const iF = `AchievementArtOutline${sF}${IF?"Silhouette":""}`;
+      return (0, GF.jsxs)("svg", {
+        className: "AchievementIconArt",
+        viewBox: "-8 -8 144 144",
+        children: [(0, GF.jsxs)("filter", {
+          id: iF,
+          colorInterpolationFilters: "sRGB",
+          children: [(0, GF.jsx)("feComponentTransfer", {
+            in: IF ? "SourceAlpha" : "SourceGraphic",
+            result: "art",
+            children: (0, GF.jsx)("feFuncA", {
+              type: "table",
+              tableValues: "0 1 1 1"
+            })
+          }), (0, GF.jsx)("feMorphology", {
+            in: "SourceAlpha",
+            operator: "dilate",
+            radius: 8,
+            result: "outline"
+          }), IF ? (0, GF.jsxs)(GF.Fragment, {
+            children: [(0, GF.jsx)("feComposite", {
+              in: "outline",
+              in2: "art",
+              operator: "out",
+              result: "ring"
+            }), (0, GF.jsx)("feComponentTransfer", {
+              in: "art",
+              children: (0, GF.jsx)("feFuncA", {
+                type: "linear",
+                slope: .55
+              })
+            }), (0, GF.jsx)("feComposite", {
+              in2: "ring",
+              operator: "over"
+            })]
+          }) : (0, GF.jsx)("feComposite", {
+            in: "art",
+            in2: "outline",
+            operator: "over"
+          })]
+        }, iF), (0, GF.jsx)("image", {
+          href: cF,
+          width: YF,
+          height: YF,
+          filter: `url(#${iF})`,
+          onError: () => {
+            uF(!0)
+          }
+        })]
+      })
+    }
+    const JF = (0, KF.memo)((function(FF) {
+      let {
+        scope: cF,
+        id: IF,
+        locked: KF,
+        hidden: sF = !1,
+        lockBadge: bF = !0,
+        className: oF
+      } = FF;
+      const kF = QF(sF ? null : cF),
+        YF = kF && Object.hasOwn(kF, IF) ? kF[IF] : null,
+        zF = sF ? null : function(FF, cF) {
+          var IF, KF;
+          return null !== (IF = null === (KF = uF.e.getDefinition((0, iF.d)(FF, cF))) || void 0 === KF ? void 0 : KF.category) && void 0 !== IF ? IF : null
+        }(cF, IF);
+      return (0, GF.jsxs)("span", {
+        className: AF()("AchievementIcon", zF && `AchievementTile-${zF}`, oF, {
+          AchievementIconLocked: KF
+        }),
+        "aria-hidden": "true",
+        children: [(0, GF.jsxs)("span", {
+          className: "AchievementIconFace",
+          children: [sF && (0, GF.jsx)("span", {
+            className: "AchievementIconSecretMark",
+            children: "?"
+          }), null !== YF && (0, GF.jsx)(BF, {
+            src: YF,
+            silhouette: KF
+          }, YF)]
+        }), KF && bF && (0, GF.jsx)("span", {
+          className: "AchievementIconLockBadge",
+          children: (0, GF.jsx)(rF.b, {
+            name: "lock"
+          })
+        })]
+      })
+    }))
+  },
+  39232: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => BF,
+      h: () => QF,
+      i: () => zF
+    });
+    var KF = IF(1294),
+      sF = IF.n(KF),
+      AF = IF(39251),
+      uF = IF(39247),
+      iF = IF(39266),
+      bF = IF(1393),
+      oF = IF(39237),
+      rF = IF(39262),
+      GF = IF(1490);
+
+    function kF(FF) {
+      let {
+        achievementKey: cF,
+        unlockedAt: IF
+      } = FF;
       const {
-        t: fs,
-        selectedLanguage: Bs
-      } = (0, rs.I)(), Xs = (0, Gs.k)(ds), Ks = Ys.f.getDefinition(ds);
-      if (!Xs || !Ks) return null;
-      const ws = null === xs ? Ks.title : `${Ks.title}\n${fs("achievements:unlockedOn",{date:(0,qs.b)(Bs.code,xs)})}`;
-      return (0, Ns.jsx)("span", {
+        t: KF,
+        selectedLanguage: sF
+      } = (0, bF.F)(), iF = (0, AF.l)(cF), kF = uF.e.getDefinition(cF);
+      if (!iF || !kF) return null;
+      const QF = null === IF ? kF.title : `${kF.title}\n${KF("achievements:unlockedOn",{date:(0,rF.c)(sF.code,IF)})}`;
+      return (0, GF.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: ws,
-        children: (0, Ns.jsx)(Es.d, {
-          scope: Xs.scope,
-          id: Xs.name,
+        title: QF,
+        children: (0, GF.jsx)(oF.d, {
+          scope: iF.scope,
+          id: iF.name,
           locked: !1
         })
       })
     }
 
-    function ws(ss) {
+    function QF(FF) {
       let {
-        unlock: ds
-      } = ss;
+        unlock: cF
+      } = FF;
       const {
-        t: xs
-      } = (0, rs.I)();
-      return null !== ds.achKey ? (0, Ns.jsx)(Ks, {
-        achievementKey: ds.achKey,
-        unlockedAt: ds.achUnlockedAt
-      }) : (0, Ns.jsx)("span", {
+        t: IF
+      } = (0, bF.F)();
+      return null !== cF.achKey ? (0, GF.jsx)(kF, {
+        achievementKey: cF.achKey,
+        unlockedAt: cF.achUnlockedAt
+      }) : (0, GF.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: xs("achievements:secretTitle"),
-        children: (0, Ns.jsx)(Ls, {
-          scope: ds.achScope
+        title: IF("achievements:secretTitle"),
+        children: (0, GF.jsx)(YF, {
+          scope: cF.achScope
         })
       })
     }
 
-    function Ls(ss) {
+    function YF(FF) {
       let {
-        scope: ds
-      } = ss;
-      return (0, Ns.jsx)(Es.d, {
-        scope: ds,
+        scope: cF
+      } = FF;
+      return (0, GF.jsx)(oF.d, {
+        scope: cF,
         id: "",
         locked: !1,
         hidden: !0
       })
     }
 
-    function Vs(ss) {
-      return Ys.f.getKnownKeys(ss)
+    function zF(FF) {
+      return uF.e.getKnownKeys(FF)
     }
 
-    function Fs(ss) {
+    function BF(FF) {
       let {
-        showcase: ds,
-        compact: xs = !1,
-        showsEmptySlots: fs = !1
-      } = ss;
-      const Gs = Vs(ds);
-      return (0, Ns.jsx)("div", {
-        className: Bs()("AchievementShowcaseBanner", {
-          Compact: xs
+        showcase: cF,
+        compact: IF = !1,
+        showsEmptySlots: KF = !1
+      } = FF;
+      const AF = zF(cF);
+      return (0, GF.jsx)("div", {
+        className: sF()("AchievementShowcaseBanner", {
+          Compact: IF
         }),
         children: Array.from({
-          length: fs ? Xs.g : Gs.length
-        }, ((ss, ds) => {
-          const fs = ds < Gs.length ? Gs[ds] : null,
-            Xs = null === fs ? null : Ys.f.getDefinition(fs);
-          return (0, Ns.jsxs)("div", {
-            className: Bs()("AchievementShowcaseSlot", {
-              Empty: null === Xs
+          length: KF ? iF.g : AF.length
+        }, ((FF, cF) => {
+          const KF = cF < AF.length ? AF[cF] : null,
+            iF = null === KF ? null : uF.e.getDefinition(KF);
+          return (0, GF.jsxs)("div", {
+            className: sF()("AchievementShowcaseSlot", {
+              Empty: null === iF
             }),
-            children: [null !== fs && (0, Ns.jsx)(Ks, {
-              achievementKey: fs,
+            children: [null !== KF && (0, GF.jsx)(kF, {
+              achievementKey: KF,
               unlockedAt: null
-            }), !xs && Xs && (0, Ns.jsx)("span", {
+            }), !IF && iF && (0, GF.jsx)("span", {
               className: "AchievementShowcaseSlotTitle",
-              children: Xs.title
+              children: iF.title
             })]
-          }, null !== fs && void 0 !== fs ? fs : `empty${ds}`)
+          }, null !== KF && void 0 !== KF ? KF : `empty${cF}`)
         }))
       })
     }
   },
-  39354: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      ProfileCardAchievements: () => Ks,
-      default: () => Ns
+  39222: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      ProfileCardAchievements: () => kF,
+      default: () => GF
     });
-    xs(39358);
-    var fs = xs(39431),
-      Bs = xs(1418),
-      Gs = xs(1676),
-      Ys = xs(39363),
-      Xs = xs(39398),
-      rs = xs(39424),
-      Es = xs(39426),
-      qs = xs(1518);
+    IF(39227);
+    var KF = IF(39293),
+      sF = IF(1393),
+      AF = IF(1625),
+      uF = IF(39232),
+      iF = IF(39262),
+      bF = IF(39278),
+      oF = IF(39287),
+      rF = IF(1490);
 
-    function Ns(ss) {
+    function GF(FF) {
       let {
-        player: ds
-      } = ss;
-      const xs = (0, rs.i)((0, rs.d)(ds));
-      return "loaded" === xs.status && null !== xs.response.achView && (0, Es.o)(xs.response.achView, !1) ? (0, qs.jsx)(Ks, {
-        view: xs.response.achView
+        player: cF
+      } = FF;
+      const IF = (0, bF.k)((0, bF.e)(cF));
+      return "loaded" === IF.status && null !== IF.response.achView && (0, oF.p)(IF.response.achView, !1) ? (0, rF.jsx)(kF, {
+        view: IF.response.achView
       }) : null
     }
 
-    function Ks(ss) {
-      var ds;
+    function kF(FF) {
+      var cF;
       let {
-        view: xs
-      } = ss;
+        view: IF
+      } = FF;
       const {
-        t: rs,
-        selectedLanguage: Es
-      } = (0, Bs.I)();
-      if (!fs.c && 0 === xs.achShowcase.length) return null;
-      const Ns = (0, fs.i)(null !== (ds = xs.achXp) && void 0 !== ds ? ds : 0);
-      return (0, qs.jsxs)("div", {
+        t: bF,
+        selectedLanguage: oF
+      } = (0, sF.F)();
+      if (!KF.e && 0 === IF.achShowcase.length) return null;
+      const GF = (0, KF.l)(null !== (cF = IF.achXp) && void 0 !== cF ? cF : 0);
+      return (0, rF.jsxs)("div", {
         className: "ProfileCardAchievements",
-        children: [fs.c && (0, qs.jsxs)("span", {
+        children: [KF.e && (0, rF.jsxs)("span", {
           className: "ProfileCardAchievementsLevel SmallTextBold",
-          title: (0, Xs.Q)(rs, Es.code, Ns),
+          title: (0, iF.J)(bF, oF.code, GF),
           style: {
-            color: (0, fs.g)(Ns.level)
+            color: (0, KF.h)(GF.level)
           },
-          children: [(0, qs.jsx)(Gs.e, {
+          children: [(0, rF.jsx)(AF.b, {
             name: "trophy"
-          }), rs("achievements:accountLevel", {
-            level: Ns.level.toLocaleString(Es.code)
+          }), bF("achievements:accountLevel", {
+            level: GF.level.toLocaleString(oF.code)
           })]
-        }), (0, qs.jsx)(Ys.e, {
-          showcase: xs.achShowcase,
+        }), (0, rF.jsx)(uF.d, {
+          showcase: IF.achShowcase,
           compact: !0
         })]
       })
     }
   },
-  39424: (ss, ds, xs) => {
-    xs.d(ds, {
-      d: () => is,
-      g: () => ws,
-      i: () => Os
+  39262: (FF, cF, IF) => {
+    IF.d(cF, {
+      B: () => QF,
+      D: () => iF,
+      F: () => rF,
+      G: () => GF,
+      H: () => oF,
+      J: () => pF,
+      c: () => SF,
+      d: () => VF,
+      g: () => zF,
+      j: () => kF,
+      l: () => RF,
+      o: () => BF,
+      s: () => JF,
+      t: () => uF,
+      x: () => YF,
+      z: () => tF
     });
-    var fs = xs(66),
-      Bs = xs(1971),
-      Gs = xs.n(Bs),
-      Ys = xs(724),
-      Xs = xs(2156),
-      rs = xs(1831),
-      Es = xs(1981),
-      qs = xs(1331);
-    const Ns = new(Gs())({
+    var KF = IF(1835),
+      sF = IF(39251),
+      AF = IF(39241);
+
+    function uF(FF, cF) {
+      return FF(`achievements:set_${cF}`)
+    }
+
+    function iF(FF, cF, IF, KF) {
+      const iF = KF.filter((FF => {
+        var cF;
+        return (null === (cF = (0, sF.l)(FF)) || void 0 === cF ? void 0 : cF.scope) === IF
+      })).length;
+      if (IF === AF.ab) return 1 === iF ? FF("achievements:toastBackfillAccountOne") : FF("achievements:toastBackfillAccountMany", {
+        count: iF.toLocaleString(cF)
+      });
+      const bF = uF(FF, IF);
+      return 1 === iF ? FF("achievements:toastBackfillOne", {
+        game: bF
+      }) : FF("achievements:toastBackfillMany", {
+        count: iF.toLocaleString(cF),
+        game: bF
+      })
+    }
+
+    function bF(FF, cF, IF) {
+      const KF = IF.amount.toLocaleString(cF);
+      return 1 === IF.amount ? FF(`achievements:reward_${IF.currency}_one`, {
+        count: KF
+      }) : FF(`achievements:reward_${IF.currency}_many`, {
+        count: KF
+      })
+    }
+
+    function oF(FF, cF, IF) {
+      let sF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now();
+      return IF <= 0 || null === (0, KF.f)(sF) ? null : FF("achievements:seasonPassXp", {
+        xp: IF.toLocaleString(cF)
+      })
+    }
+
+    function rF(FF, cF, IF, KF) {
+      const sF = oF(FF, cF, IF),
+        AF = null === sF ? [] : [sF];
+      for (const uF of KF) AF.push(bF(FF, cF, uF));
+      return AF
+    }
+
+    function GF(FF, cF, IF, KF, sF) {
+      const AF = rF(FF, cF, IF, KF);
+      if (0 === AF.length) return null;
+      const iF = 1 === AF.length ? AF[0] : FF("achievements:claimAnd", {
+        first: AF.slice(0, -1).join(", "),
+        last: AF.at(-1)
+      });
+      return null === sF ? iF : FF("achievements:toastClaimIn", {
+        what: iF,
+        game: uF(FF, sF)
+      })
+    }
+
+    function kF(FF, cF) {
+      return FF(`achievements:difficulty_${cF}`)
+    }
+
+    function QF(FF, cF) {
+      return cF.hidden ? FF("achievements:secretTitle") : cF.definition.title
+    }
+
+    function YF(FF, cF) {
+      return FF("achievements:tier", {
+        tier: `${cF.index}/${cF.count}`
+      })
+    }
+
+    function zF(FF, cF) {
+      return cF.hidden ? cF.definition.hint ? FF("achievements:secretHint", {
+        hint: cF.definition.hint
+      }) : "" : cF.definition.description
+    }
+
+    function BF(FF, cF) {
+      return null !== cF.unlockedAt || cF.hidden || null === cF.progressLimit ? null : FF(`achievements:progressLimit_${cF.progressLimit}`)
+    }
+
+    function JF(FF, cF, IF) {
+      const KF = FF(`achievements:rarity_${IF.tier}`);
+      if (IF.percent > 0 && IF.percent < .1) return FF("achievements:rarityUnderTenth", {
+        tier: KF
+      });
+      const sF = IF.percent < 1 ? 1 : 0;
+      return FF("achievements:rarityLine", {
+        tier: KF,
+        percent: (Math.floor(IF.percent * 10 ** sF) / 10 ** sF).toLocaleString(cF, {
+          maximumFractionDigits: sF
+        })
+      })
+    }
+
+    function SF(FF, cF) {
+      return new Date(1e3 * cF).toLocaleDateString(FF, {
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+      })
+    }
+
+    function VF(FF, cF) {
+      return new Date(cF).toLocaleDateString(FF, {
+        month: "short",
+        year: "numeric",
+        timeZone: "UTC"
+      })
+    }
+
+    function tF(FF, cF, IF) {
+      return FF(`achievements:timeLeft_${IF.unit}`, {
+        count: IF.count.toLocaleString(cF)
+      })
+    }
+
+    function RF(FF, cF, IF) {
+      return FF("achievements:endsIn", {
+        time: tF(FF, cF, IF)
+      })
+    }
+
+    function pF(FF, cF, IF) {
+      return FF("achievements:levelProgress", {
+        value: IF.xpIntoLevel.toLocaleString(cF),
+        target: IF.xpForNextLevel.toLocaleString(cF),
+        next: (IF.level + 1).toLocaleString(cF)
+      })
+    }
+  },
+  39227: (FF, cF, IF) => {
+    const KF = JSON.parse('{"achievements":{"tab":"Achievements","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public games only","progressLimit_publicGamesNotCreative":"Public games only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
+    (0, IF(1393).d)(KF)
+  },
+  39278: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => JF,
+      g: () => QF,
+      k: () => SF
+    });
+    var KF = IF(83),
+      sF = IF(1914),
+      AF = IF.n(sF),
+      uF = IF(727),
+      iF = IF(2065),
+      bF = IF(1756),
+      oF = IF(1923),
+      rF = IF(1316);
+    const GF = new(AF())({
         ttl: 6e4,
         max: 100
       }),
-      Ks = new Set;
+      kF = new Set;
 
-    function ws() {
-      Ns.clear();
-      for (const ss of Ks) ss()
+    function QF() {
+      GF.clear();
+      for (const FF of kF) FF()
     }
 
-    function Ls(ss) {
-      var ds, xs, fs;
-      return `${null!==(ds=ss.playerUrlId)&&void 0!==ds?ds:""}|${null!==(xs=ss.playerLowerCaseName)&&void 0!==xs?xs:""}|${null!==(fs=ss.achScope)&&void 0!==fs?fs:""}|${!0===ss.achAll}`
+    function YF(FF) {
+      var cF, IF, KF;
+      return `${null!==(cF=FF.playerUrlId)&&void 0!==cF?cF:""}|${null!==(IF=FF.playerLowerCaseName)&&void 0!==IF?IF:""}|${null!==(KF=FF.achScope)&&void 0!==KF?KF:""}|${!0===FF.achAll}`
     }
-    const Vs = new Set([420, 435]);
+    const zF = new Set([420, 435]);
 
-    function Fs(ss, ds) {
-      const xs = Ls(ds),
-        fs = Ns.get(xs);
-      if ((null === fs || void 0 === fs ? void 0 : fs.userContext) === ss) return fs.response;
-      const Bs = rs.b.makeSocialApiRequest("/social/get-player-achievements", ss, ds).then((ss => function(ss) {
-        var ds, xs;
-        return null === ss.achView ? ss : {
-          ...ss,
-          achReleasedScopes: null !== (ds = ss.achReleasedScopes) && void 0 !== ds ? ds : [],
-          achOwnAll: null !== (xs = ss.achOwnAll) && void 0 !== xs ? xs : null
+    function BF(FF, cF) {
+      const IF = YF(cF),
+        KF = GF.get(IF);
+      if ((null === KF || void 0 === KF ? void 0 : KF.userContext) === FF) return KF.response;
+      const sF = bF.d.makeSocialApiRequest("/social/get-player-achievements", FF, cF).then((FF => function(FF) {
+        var cF, IF;
+        return null === FF.achView ? FF : {
+          ...FF,
+          achReleasedScopes: null !== (cF = FF.achReleasedScopes) && void 0 !== cF ? cF : [],
+          achOwnAll: null !== (IF = FF.achOwnAll) && void 0 !== IF ? IF : null
         }
-      }(ss)));
-      return Ns.set(xs, {
-        userContext: ss,
-        response: Bs
-      }), Bs.catch((ss => {
-        var ds;
-        ! function(ss) {
-          ss instanceof Ys.e && Vs.has(ss.httpCode) || (0, Xs.reportClientError)("uncaught", ss, `achievements_${(0,Es.f)(ss)}`)
-        }(ss), (null === (ds = Ns.get(xs)) || void 0 === ds ? void 0 : ds.response) === Bs && Ns.delete(xs)
-      })), Bs
+      }(FF)));
+      return GF.set(IF, {
+        userContext: FF,
+        response: sF
+      }), sF.catch((FF => {
+        var cF;
+        ! function(FF) {
+          FF instanceof uF.d && zF.has(FF.httpCode) || (0, iF.reportClientError)("uncaught", FF, `achievements_${(0,oF.h)(FF)}`)
+        }(FF), (null === (cF = GF.get(IF)) || void 0 === cF ? void 0 : cF.response) === sF && GF.delete(IF)
+      })), sF
     }
 
-    function is(ss) {
-      return ss.urlId ? {
-        playerUrlId: ss.urlId
+    function JF(FF) {
+      return FF.urlId ? {
+        playerUrlId: FF.urlId
       } : {
-        playerLowerCaseName: ss.name.toLowerCase()
+        playerLowerCaseName: FF.name.toLowerCase()
       }
     }
 
-    function Os(ss) {
+    function SF(FF) {
       const {
-        userContext: ds,
-        isUserContextUpdating: xs
-      } = (0, qs.d)(), Bs = null === ss || void 0 === ss ? void 0 : ss.playerUrlId, Gs = null === ss || void 0 === ss ? void 0 : ss.playerLowerCaseName, Ys = null === ss || void 0 === ss ? void 0 : ss.achScope, Xs = null === ss || void 0 === ss ? void 0 : ss.achAll, rs = ss && Ls(ss), [Es, Ns] = (0, fs.useState)({
+        userContext: cF,
+        isUserContextUpdating: IF
+      } = (0, rF.e)(), sF = null === FF || void 0 === FF ? void 0 : FF.playerUrlId, AF = null === FF || void 0 === FF ? void 0 : FF.playerLowerCaseName, uF = null === FF || void 0 === FF ? void 0 : FF.achScope, iF = null === FF || void 0 === FF ? void 0 : FF.achAll, bF = FF && YF(FF), [oF, GF] = (0, KF.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [ws, Vs] = (0, fs.useState)(0);
-      return (0, fs.useEffect)((() => {
-        const ss = () => {
-          Vs((ss => ss + 1))
+      }), [QF, zF] = (0, KF.useState)(0);
+      return (0, KF.useEffect)((() => {
+        const FF = () => {
+          zF((FF => FF + 1))
         };
-        return Ks.add(ss), () => {
-          Ks.delete(ss)
+        return kF.add(FF), () => {
+          kF.delete(FF)
         }
-      }), []), (0, fs.useEffect)((() => {
-        if (null === rs || xs) return;
-        let ss = !0;
-        return Ns((ss => ss.key === rs && ss.userContext === ds && "loaded" === ss.state.status ? ss : {
-          key: rs,
-          userContext: ds,
+      }), []), (0, KF.useEffect)((() => {
+        if (null === bF || IF) return;
+        let FF = !0;
+        return GF((FF => FF.key === bF && FF.userContext === cF && "loaded" === FF.state.status ? FF : {
+          key: bF,
+          userContext: cF,
           state: {
             status: "loading"
           }
-        })), Fs(ds, {
-          playerUrlId: Bs,
-          playerLowerCaseName: Gs,
-          achScope: Ys,
-          achAll: Xs
-        }).then((xs => {
-          ss && Ns({
-            key: rs,
-            userContext: ds,
+        })), BF(cF, {
+          playerUrlId: sF,
+          playerLowerCaseName: AF,
+          achScope: uF,
+          achAll: iF
+        }).then((IF => {
+          FF && GF({
+            key: bF,
+            userContext: cF,
             state: {
               status: "loaded",
-              response: xs
+              response: IF
             }
           })
-        })).catch((xs => {
-          console.error("Failed to load player achievements", xs), ss && Ns({
-            key: rs,
-            userContext: ds,
+        })).catch((IF => {
+          console.error("Failed to load player achievements", IF), FF && GF({
+            key: bF,
+            userContext: cF,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          ss = !1
+          FF = !1
         }
-      }), [rs, xs, ds, ws]), Es.key === rs ? Es.state : {
+      }), [bF, IF, cF, QF]), oF.key === bF ? oF.state : {
         status: "loading"
       }
     }
   },
-  39426: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Ks,
-      f: () => rs,
-      j: () => Ns,
-      k: () => Es,
-      l: () => Ys,
-      o: () => Xs
+  39287: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => kF,
+      h: () => bF,
+      k: () => GF,
+      l: () => oF,
+      o: () => uF,
+      p: () => iF
     });
-    var fs = xs(39389),
-      Bs = xs(39369),
-      Gs = xs(39395);
+    var KF = IF(39247),
+      sF = IF(39241),
+      AF = IF(39251);
 
-    function Ys(ss) {
-      return ss.achRecent.length > 0 || ss.achSets.some((ss => ss.achUnlocked > 0))
+    function uF(FF) {
+      return FF.achRecent.length > 0 || FF.achSets.some((FF => FF.achUnlocked > 0))
     }
 
-    function Xs(ss, ds) {
-      var xs;
-      return ds || (null !== (xs = ss.achXp) && void 0 !== xs ? xs : 0) > 0 || Ys(ss)
+    function iF(FF, cF) {
+      var IF;
+      return cF || (null !== (IF = FF.achXp) && void 0 !== IF ? IF : 0) > 0 || uF(FF)
     }
 
-    function rs(ss) {
-      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fs.f;
-      const xs = [],
-        Ys = [];
-      let Xs = 0;
-      for (const fs of ss) {
-        const ss = ds.getDefinition(fs);
-        ss && (ds.isClaimableIn(fs, []) ? (xs.push(fs), Xs += (0, Bs.V)(ss)) : Ys.push((0, Gs.k)(fs).scope))
+    function bF(FF) {
+      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KF.e;
+      const IF = [],
+        uF = [];
+      let iF = 0;
+      for (const KF of FF) {
+        const FF = cF.getDefinition(KF);
+        FF && (cF.isClaimableIn(KF, []) ? (IF.push(KF), iF += (0, sF.Z)(FF)) : uF.push((0, AF.l)(KF).scope))
       }
-      if (0 === xs.length && 0 === Ys.length) return null;
-      const rs = new Set(Ys);
+      if (0 === IF.length && 0 === uF.length) return null;
+      const bF = new Set(uF);
       return {
-        keys: xs,
-        xp: Xs,
-        inGames: Ys.length,
-        inGameScope: 1 === rs.size ? [...rs][0] : null
+        keys: IF,
+        xp: iF,
+        inGames: uF.length,
+        inGameScope: 1 === bF.size ? [...bF][0] : null
       }
     }
 
-    function Es(ss) {
-      return ss.achSets.filter((ss => ss.achScope !== Bs._ && ss.achUnlocked > 0)).sort(((ss, ds) => ds.achUnlocked - ss.achUnlocked || ds.achUnlocked / ds.achTotal - ss.achUnlocked / ss.achTotal))
+    function oF(FF) {
+      return FF.achSets.filter((FF => FF.achScope !== sF.ab && FF.achUnlocked > 0)).sort(((FF, cF) => cF.achUnlocked - FF.achUnlocked || cF.achUnlocked / cF.achTotal - FF.achUnlocked / FF.achTotal))
     }
-    const qs = 4;
+    const rF = 4;
 
-    function Ns(ss) {
-      return ss > qs + 1 ? qs : ss
+    function GF(FF) {
+      return FF > rF + 1 ? rF : FF
     }
 
-    function Ks(ss) {
-      return ss.achRecent.filter((ds => null === ds.achKey || !ss.achShowcase.includes(ds.achKey)))
+    function kF(FF) {
+      return FF.achRecent.filter((cF => null === cF.achKey || !FF.achShowcase.includes(cF.achKey)))
     }
   },
-  36778: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => fs
+  36578: (FF, cF, IF) => {
+    IF.d(cF, {
+      b: () => KF
     });
-    const fs = 10
+    const KF = 10
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

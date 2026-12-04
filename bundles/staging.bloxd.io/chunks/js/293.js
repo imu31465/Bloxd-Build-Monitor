@@ -1,307 +1,394 @@
 export const id = 293;
 export const ids = [293];
 export const modules = {
-  40293: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Bs
+  40135: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => iF,
+      g: () => uF,
+      i: () => sF
     });
-    var fs = xs(40298);
-    class Bs {
-      static get LastCreatedEngine() {
-        return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
+    const KF = 1024,
+      sF = 16,
+      AF = 36e4;
+    class uF {
+      constructor(FF) {
+        this.boneCount = FF, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * FF), this.position = new Float64Array(3 * FF), this.scale = new Float64Array(3 * FF).fill(1), this.touched = new Uint8Array(FF)
       }
-      static get LastCreatedScene() {
-        return this._LastCreatedScene
+      clampToLimits() {
+        for (let FF = 0; FF < this.boneCount; FF++)
+          if (0 !== this.touched[FF])
+            for (let cF = 3 * FF; cF < 3 * FF + 3; cF++) {
+              const FF = this.rotation[cF],
+                IF = this.position[cF],
+                uF = this.scale[cF];
+              FF >= -36e4 && FF <= AF || (this.rotation[cF] = bF(FF, AF)), IF >= -1024 && IF <= KF || (this.position[cF] = bF(IF, KF)), uF >= -sF && uF <= sF || (this.scale[cF] = bF(uF, sF, 1))
+            }
       }
-    }
-    Bs.Instances = [], Bs.OnEnginesDisposedObservable = new fs.c, Bs._LastCreatedScene = null, Bs.UseFallbackTexture = !0, Bs.FallbackTexture = ""
-  },
-  42002: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => Gs
-    });
-    var fs = xs(42004);
-    const Bs = (ss, ds, xs) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : xs && "object" === typeof ss ? {
-      ...ss
-    } : null : ss.clone(ds) : null;
-    class Gs {
-      static DeepCopy(ss, ds, xs, Gs) {
-        let Ys = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Xs = function(ss) {
-          const ds = [];
-          do {
-            const xs = Object.getOwnPropertyNames(ss);
-            for (const ss of xs) - 1 === ds.indexOf(ss) && ds.push(ss)
-          } while (ss = Object.getPrototypeOf(ss));
-          return ds
-        }(ss);
-        for (const Es of Xs) {
-          if ("_" === Es[0] && (!Gs || -1 === Gs.indexOf(Es))) continue;
-          if (Es.endsWith("Observable")) continue;
-          if (xs && -1 !== xs.indexOf(Es)) continue;
-          const Xs = ss[Es],
-            qs = typeof Xs;
-          if ("function" !== qs) try {
-            if ("object" === qs)
-              if (Xs instanceof Uint8Array) ds[Es] = Uint8Array.from(Xs);
-              else if (Xs instanceof Array) {
-              if (ds[Es] = [], Xs.length > 0)
-                if ("object" == typeof Xs[0])
-                  for (let ss = 0; ss < Xs.length; ss++) {
-                    const xs = Bs(Xs[ss], ds, Ys); - 1 === ds[Es].indexOf(xs) && ds[Es].push(xs)
-                  } else ds[Es] = Xs.slice(0)
-            } else ds[Es] = Bs(Xs, ds, Ys);
-            else ds[Es] = Xs
-          } catch (rs) {
-            fs.d.Warn(rs.message)
-          }
-        }
-      }
-    }
-  },
-  41150: (ss, ds, xs) => {
-    function fs() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ss => {
-        const ds = 16 * Math.random() | 0;
-        return ("x" === ss ? ds : 3 & ds | 8).toString(16)
-      }))
-    }
-    xs.d(ds, {
-      d: () => fs
-    })
-  },
-  42004: (ss, ds, xs) => {
-    xs.d(ds, {
-      d: () => fs
-    });
-    class fs {
-      static _CheckLimit(ss, ds) {
-        let xs = fs._LogLimitOutputs[ss];
-        return xs ? xs.current++ : (xs = {
-          limit: ds,
-          current: 1
-        }, fs._LogLimitOutputs[ss] = xs), xs.current <= xs.limit
-      }
-      static _GenerateLimitMessage(ss) {
-        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const xs = fs._LogLimitOutputs[ss];
-        if (!xs || !fs.MessageLimitReached) return;
-        const Bs = this._Levels[ds];
-        xs.current === xs.limit && fs[Bs.name](fs.MessageLimitReached.replace(/%LIMIT%/g, "" + xs.limit).replace(/%TYPE%/g, Bs.name ?? ""))
-      }
-      static _AddLogEntry(ss) {
-        fs._LogCache = ss + fs._LogCache, fs.OnNewCacheEntry && fs.OnNewCacheEntry(ss)
-      }
-      static _FormatMessage(ss) {
-        const ds = ss => ss < 10 ? "0" + ss : "" + ss,
-          xs = new Date;
-        return "[" + ds(xs.getHours()) + ":" + ds(xs.getMinutes()) + ":" + ds(xs.getSeconds()) + "]: " + ss
-      }
-      static _LogDisabled(ss, ds) {}
-      static _LogEnabled() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          ds = arguments.length > 1 ? arguments[1] : void 0,
-          xs = arguments.length > 2 ? arguments[2] : void 0;
-        const Bs = Array.isArray(ds) ? ds[0] : ds;
-        if (void 0 !== xs && !fs._CheckLimit(Bs, xs)) return;
-        const Gs = fs._FormatMessage(Bs),
-          Ys = this._Levels[ss],
-          Xs = Array.isArray(ds) ? ds.slice(1) : [];
-        Ys.logFunc && Ys.logFunc("BJS - " + Gs, ...Xs);
-        const rs = `<div style='color:${Ys.color}'>${Gs}</div><br>`;
-        fs._AddLogEntry(rs), fs._GenerateLimitMessage(Bs, ss)
-      }
-      static get LogCache() {
-        return fs._LogCache
-      }
-      static ClearLogCache() {
-        fs._LogCache = "", fs._LogLimitOutputs = {}, fs.errorsCount = 0
-      }
-      static set LogLevels(ss) {
-        fs.Log = fs._LogDisabled, fs.Warn = fs._LogDisabled, fs.Error = fs._LogDisabled;
-        const ds = [fs.MessageLogLevel, fs.WarningLogLevel, fs.ErrorLogLevel];
-        for (const xs of ds)
-          if ((ss & xs) === xs) {
-            const ss = this._Levels[xs];
-            fs[ss.name] = fs._LogEnabled.bind(fs, xs)
+      reset() {
+        for (let FF = 0; FF < this.boneCount; FF++)
+          if (0 !== this.touched[FF]) {
+            this.touched[FF] = 0;
+            for (let cF = 3 * FF; cF < 3 * FF + 3; cF++) this.rotation[cF] = 0, this.position[cF] = 0, this.scale[cF] = 1
           }
       }
     }
-    fs.NoneLogLevel = 0, fs.MessageLogLevel = 1, fs.WarningLogLevel = 2, fs.ErrorLogLevel = 4, fs.AllLogLevel = 7, fs.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", fs._LogCache = "", fs._LogLimitOutputs = {}, fs._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], fs.errorsCount = 0, fs.Log = fs._LogEnabled.bind(fs, fs.MessageLogLevel), fs.Warn = fs._LogEnabled.bind(fs, fs.WarningLogLevel), fs.Error = fs._LogEnabled.bind(fs, fs.ErrorLogLevel)
-  },
-  40298: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Ys
-    });
-    const fs = "undefined" !== typeof WeakRef;
-    class Bs {
-      constructor(ss) {
-        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          xs = arguments.length > 2 ? arguments[2] : void 0,
-          fs = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(ss, ds, xs, fs)
+    class iF {
+      constructor(FF) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * FF), this.position = new Float64Array(3 * FF), this.scaleDelta = new Float64Array(3 * FF), this.boneWeight = new Float64Array(FF), this.touched = new Uint8Array(FF), this.overrides = new Uint8Array(FF), this.touchedBones = new Int32Array(FF)
       }
-      initialize(ss) {
-        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          xs = arguments.length > 2 ? arguments[2] : void 0,
-          fs = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = ss, this.skipNextObservers = ds, this.target = xs, this.currentTarget = fs, this
+      touch(FF, cF, IF) {
+        0 === this.touched[FF] && (this.touched[FF] = 1, this.touchedBones[this.touchedCount++] = FF), this.boneWeight[FF] += cF, IF && (this.overrides[FF] = 1)
       }
-    }
-    class Gs {
-      constructor(ss, ds) {
-        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = ss, this.mask = ds, this.scope = xs, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
-      }
-      remove() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(ss)
-      }
-    }
-    class Ys {
-      static FromPromise(ss, ds) {
-        const xs = new Ys;
-        return ss.then((ss => {
-          xs.notifyObservers(ss)
-        })).catch((ss => {
-          if (!ds) throw ss;
-          ds.notifyObservers(ss)
-        })), xs
-      }
-      get observers() {
-        return this._observers
-      }
-      constructor(ss) {
-        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = ds, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new Bs(0), ss && (this._onObserverAdded = ss)
-      }
-      add(ss) {
-        let ds = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          xs = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!ss) return null;
-        const Bs = new Gs(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        Bs.unregisterOnNextCall = xs, ds ? this._observers.unshift(Bs) : this._observers.push(Bs), this._onObserverAdded && this._onObserverAdded(Bs), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(Bs, this._lastNotifiedValue);
-        const Ys = fs ? new WeakRef(this) : {
-          deref: () => this
-        };
-        return Bs._remove = function() {
-          let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const ds = Ys.deref();
-          ds && (ss ? ds.remove(Bs) : ds._remove(Bs))
-        }, Bs
-      }
-      addOnce(ss) {
-        return this.add(ss, void 0, void 0, void 0, !0)
-      }
-      remove(ss) {
-        if (!ss) return !1;
-        ss._remove = null;
-        return -1 !== this._observers.indexOf(ss) && (this._deferUnregister(ss), !0)
-      }
-      removeCallback(ss, ds) {
-        for (let xs = 0; xs < this._observers.length; xs++) {
-          const fs = this._observers[xs];
-          if (!fs._willBeUnregistered && (fs.callback === ss && (!ds || ds === fs.scope))) return this._deferUnregister(fs), !0
+      applyTo(FF, cF, IF) {
+        let KF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let sF = 0; sF < this.touchedCount; sF++) {
+          const AF = this.touchedBones[sF],
+            uF = this.boneWeight[AF];
+          if (IF || 1 === this.overrides[AF]) {
+            const IF = cF * Math.min(1, uF);
+            for (let cF = 3 * AF; cF < 3 * AF + 3; cF++) FF.rotation[cF] += (this.rotation[cF] / uF - FF.rotation[cF]) * IF, FF.position[cF] += (this.position[cF] / uF - FF.position[cF]) * IF, FF.scale[cF] += (1 + this.scaleDelta[cF] / uF - FF.scale[cF]) * IF
+          } else {
+            const IF = KF && uF > 1 ? cF / uF : cF;
+            for (let cF = 3 * AF; cF < 3 * AF + 3; cF++) FF.rotation[cF] += this.rotation[cF] * IF, FF.position[cF] += this.position[cF] * IF, FF.scale[cF] *= 1 + this.scaleDelta[cF] * IF
+          }
+          FF.touched[AF] = 1
         }
-        return !1
-      }
-      _deferUnregister(ss) {
-        ss._willBeUnregistered || (this._numObserversMarkedAsDeleted++, ss.unregisterOnNextCall = !1, ss._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(ss)
-        }), 0))
-      }
-      _remove(ss) {
-        let ds = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!ss) return !1;
-        const xs = this._observers.indexOf(ss);
-        return -1 !== xs && (ds && this._numObserversMarkedAsDeleted--, this._observers.splice(xs, 1), !0)
-      }
-      makeObserverTopPriority(ss) {
-        this._remove(ss, !1), this._observers.unshift(ss)
-      }
-      makeObserverBottomPriority(ss) {
-        this._remove(ss, !1), this._observers.push(ss)
-      }
-      notifyObservers(ss) {
-        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          xs = arguments.length > 2 ? arguments[2] : void 0,
-          fs = arguments.length > 3 ? arguments[3] : void 0,
-          Bs = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = ss), !this._observers.length) return !0;
-        const Gs = this._eventState;
-        Gs.mask = ds, Gs.target = xs, Gs.currentTarget = fs, Gs.skipNextObservers = !1, Gs.lastReturnValue = ss, Gs.userInfo = Bs;
-        for (const Ys of this._observers)
-          if (!Ys._willBeUnregistered && (Ys.mask & ds && (Ys.unregisterOnNextCall && this._deferUnregister(Ys), Ys.scope ? Gs.lastReturnValue = Ys.callback.apply(Ys.scope, [ss, Gs]) : Gs.lastReturnValue = Ys.callback(ss, Gs)), Gs.skipNextObservers)) return !1;
-        return !0
-      }
-      notifyObserver(ss, ds) {
-        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = ds), ss._willBeUnregistered) return;
-        const fs = this._eventState;
-        fs.mask = xs, fs.skipNextObservers = !1, ss.unregisterOnNextCall && this._deferUnregister(ss), ss.callback(ds, fs)
-      }
-      hasObservers() {
-        return this._observers.length - this._numObserversMarkedAsDeleted > 0
       }
       clear() {
-        for (; this._observers.length;) {
-          const ss = this._observers.pop();
-          ss && (ss._remove = null)
+        for (let FF = 0; FF < this.touchedCount; FF++) {
+          const cF = this.touchedBones[FF];
+          this.touched[cF] = 0, this.overrides[cF] = 0, this.boneWeight[cF] = 0;
+          for (let FF = 3 * cF; FF < 3 * cF + 3; FF++) this.rotation[FF] = 0, this.position[FF] = 0, this.scaleDelta[FF] = 0
         }
-        this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
+        this.touchedCount = 0
       }
-      cleanLastNotifiedState() {
-        this._hasNotified = !1, this._lastNotifiedValue = void 0
-      }
-      clone() {
-        const ss = new Ys;
-        return ss._observers = this._observers.slice(0), ss
-      }
-      hasSpecificMask() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const ds of this._observers)
-          if (ds.mask & ss || ds.mask === ss) return !0;
-        return !1
-      }
-    }
-  },
-  67169: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      AsyncLoop: () => fs.b,
-      RegisterTools: () => fs.e,
-      Tools: () => fs.f,
-      className: () => fs.j
-    });
-    var fs = xs(43823);
-    (0, fs.e)()
-  },
-  40317: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Gs,
-      e: () => Bs
-    });
-    const fs = {};
-
-    function Bs(ss, ds) {
-      fs[ss] = ds
     }
 
-    function Gs(ss) {
-      return fs[ss]
+    function bF(FF, cF) {
+      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(FF) ? IF : Math.min(cF, Math.max(-cF, FF))
     }
+  },
+  40133: (FF, cF, IF) => {
+    IF.d(cF, {
+      b: () => bF,
+      d: () => iF
+    });
+    var KF = IF(40123),
+      sF = IF(450),
+      AF = IF(2240),
+      uF = IF(40135);
+
+    function iF(FF) {
+      if ("iF" in FF) return eF.createAnimationScript(FF);
+      return new rF(FF).createAnimationScript()
+    }
+
+    function bF(FF, cF, IF, sF) {
+      const AF = FF.iF <= 0 ? 1 : cF + IF * Math.max(0, sF) / FF.iF;
+      return FF.bF === KF.l.LoopOnLastFrame ? AF % 1 : FF.bF === KF.l.NoLoop && AF >= 1 ? null : Math.min(1, AF)
+    }
+    class oF {
+      createAnimationScript(FF) {
+        const {
+          iF: cF,
+          loop: IF,
+          oF: KF
+        } = FF;
+        return {
+          iF: Math.round(cF),
+          bF: this.createLoopMode(null !== IF && void 0 !== IF && IF),
+          oF: this.createNodeSkeletonAnimationScript(null !== KF && void 0 !== KF ? KF : null)
+        }
+      }
+      createLoopMode(FF) {
+        switch (FF) {
+          case !1:
+            return KF.l.NoLoop;
+          case !0:
+            return KF.l.LoopOnLastFrame;
+          case "hold-on-last-frame":
+            return KF.l.HoldOnLastFrame
+        }
+        throw new Error(`Invalid loop mode schema: ${FF}`)
+      }
+      createNodeSkeletonAnimationScript(FF) {
+        if (null === FF) return null;
+        const cF = {};
+        for (const IF in FF) {
+          const KF = FF[IF];
+          cF[IF] = this.createNodeAnimationScript(KF)
+        }
+        return cF
+      }
+      createNodeAnimationScript(FF) {
+        const {
+          timeline: cF
+        } = FF, IF = cF.filter((FF => Number.isFinite(FF.timeFraction)));
+        return IF.sort(((FF, cF) => FF.timeFraction - cF.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(IF, "rotation", QF),
+          position: this.createTimelineFromKeyframes(IF, "position", zF),
+          scale: this.createTimelineFromKeyframes(IF, "scale", zF, JF)
+        }
+      }
+      createTimelineFromKeyframes(FF, cF, IF) {
+        let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : FF => FF;
+        const sF = [];
+        for (const oF of FF) {
+          const FF = oF[cF];
+          if (FF) {
+            const cF = this.createAnimationFrameWithoutPrecomputes(oF.timeFraction, FF, KF);
+            GF(cF) && sF.push(cF)
+          }
+        }
+        const AF = [];
+        for (let oF = 0; oF < sF.length; oF++) {
+          var uF, iF, bF;
+          const FF = sF[oF],
+            cF = null !== (uF = sF[oF - 1]) && void 0 !== uF ? uF : FF,
+            KF = null !== (iF = sF[oF + 1]) && void 0 !== iF ? iF : FF,
+            rF = null !== (bF = sF[oF + 2]) && void 0 !== bF ? bF : KF;
+          AF.push({
+            ...FF,
+            ...IF(cF.post, cF.timeFraction, FF.post, FF.timeFraction, KF.pre, KF.timeFraction, rF.pre, rF.timeFraction)
+          })
+        }
+        return AF
+      }
+      createAnimationFrameWithoutPrecomputes(FF, cF, IF) {
+        let KF, sF, AF = null;
+        var uF;
+        if ("object" === typeof cF && "point" in cF) AF = null !== (uF = cF.kF) && void 0 !== uF ? uF : null, KF = cF.point, sF = cF.point;
+        else if ("object" === typeof cF && "pre" in cF) {
+          var iF;
+          AF = null !== (iF = cF.kF) && void 0 !== iF ? iF : null, KF = cF.pre, sF = cF.post
+        } else KF = cF, sF = cF;
+        return {
+          timeFraction: FF,
+          kF: this.createLerpMode(AF),
+          pre: IF(KF),
+          post: IF(sF)
+        }
+      }
+      createLerpMode(FF) {
+        return null === FF ? KF.h.Linear : oF.LERP_MODE_SCHEMA_MAPPING[FF]
+      }
+    }
+    oF.LERP_MODE_SCHEMA_MAPPING = {
+      linear: KF.h.Linear,
+      "catmull-rom-spline": KF.h.CatmullRomSpline
+    };
+    class rF {
+      constructor(FF) {
+        this.animationSchema = FF
+      }
+      createAnimationScript() {
+        const {
+          animation_length: FF,
+          loop: cF,
+          bones: IF
+        } = this.animationSchema;
+        return {
+          iF: Math.round(1e3 * FF),
+          bF: this.createLoopMode(null !== cF && void 0 !== cF && cF),
+          oF: this.createNodeSkeletonAnimationScript(null !== IF && void 0 !== IF ? IF : null)
+        }
+      }
+      createLoopMode(FF) {
+        switch (FF) {
+          case !1:
+            return KF.l.NoLoop;
+          case !0:
+            return KF.l.LoopOnLastFrame;
+          case "hold_on_last_frame":
+            return KF.l.HoldOnLastFrame
+        }
+        throw new Error(`Invalid Blockbench loop mode schema: ${FF}`)
+      }
+      createNodeSkeletonAnimationScript(FF) {
+        if (null === FF) return null;
+        const cF = {};
+        for (const IF in FF) {
+          const KF = FF[IF];
+          cF[IF] = this.createNodeAnimationScript(KF)
+        }
+        return cF
+      }
+      createNodeAnimationScript(FF) {
+        const {
+          rotation: cF,
+          position: IF,
+          scale: KF
+        } = FF;
+        return {
+          rotation: this.createAnimationTimeline(null !== cF && void 0 !== cF ? cF : null, VF, QF, !0),
+          position: this.createAnimationTimeline(null !== IF && void 0 !== IF ? IF : null, RF, zF, !1),
+          scale: this.createAnimationTimeline(null !== KF && void 0 !== KF ? KF : null, BF, zF, !1)
+        }
+      }
+      createAnimationTimeline(FF, cF, IF, KF) {
+        if (null === FF) return [];
+        (Array.isArray(FF) || "number" === typeof FF) && (FF = {
+          "0.0": FF
+        });
+        const sF = Object.entries(FF).map((FF => {
+          let [IF, KF] = FF;
+          const sF = Number(IF) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(sF, KF, cF)
+        })).filter(GF);
+        sF.sort(((FF, cF) => FF.timeFraction - cF.timeFraction)), KF && function(FF) {
+          for (let cF = 1; cF < FF.length; cF++) {
+            const IF = FF[cF - 1].post,
+              KF = FF[cF],
+              sF = pF(KF.pre),
+              AF = pF(KF.post),
+              uF = MF(IF, KF.pre);
+            MF(IF, sF) < uF && (FF[cF] = {
+              ...KF,
+              pre: sF,
+              post: AF
+            })
+          }
+        }(sF);
+        const AF = [];
+        for (let oF = 0; oF < sF.length; oF++) {
+          var uF, iF, bF;
+          const FF = sF[oF],
+            cF = null !== (uF = sF[oF - 1]) && void 0 !== uF ? uF : FF,
+            KF = null !== (iF = sF[oF + 1]) && void 0 !== iF ? iF : FF,
+            rF = null !== (bF = sF[oF + 2]) && void 0 !== bF ? bF : KF;
+          AF.push({
+            ...FF,
+            ...IF(cF.post, cF.timeFraction, FF.post, FF.timeFraction, KF.pre, KF.timeFraction, rF.pre, rF.timeFraction)
+          })
+        }
+        return AF
+      }
+      createAnimationFrameWithoutPrecomputes(FF, cF, IF) {
+        let KF, sF, AF = null;
+        if ("object" === typeof cF && "post" in cF) {
+          var uF;
+          AF = null !== (uF = cF.lerp_mode) && void 0 !== uF ? uF : null, sF = IF(cF.post), KF = void 0 !== cF.pre ? IF(cF.pre) : sF
+        } else {
+          const FF = IF(cF);
+          sF = FF, KF = FF
+        }
+        return {
+          timeFraction: FF,
+          kF: this.createLerpMode(AF),
+          pre: KF,
+          post: sF
+        }
+      }
+      createLerpMode(FF) {
+        return null === FF ? KF.h.Linear : rF.LERP_MODE_SCHEMA_MAPPING[FF]
+      }
+    }
+
+    function GF(FF) {
+      return Number.isFinite(FF.timeFraction) && kF(FF.pre) && kF(FF.post)
+    }
+
+    function kF(FF) {
+      return Number.isFinite(FF[0]) && Number.isFinite(FF[1]) && Number.isFinite(FF[2])
+    }
+
+    function QF(FF, cF, IF, KF, sF, AF, uF, iF) {
+      const bF = AF - cF,
+        oF = AF - KF,
+        rF = iF - KF,
+        GF = [null, null, null];
+      for (let kF = 0; kF < GF.length; kF++) GF[kF] = YF(FF[kF], IF[kF], sF[kF], uF[kF], bF, rF);
+      return {
+        QF: oF,
+        YF: GF
+      }
+    }
+
+    function YF(FF, cF, IF, KF, AF, uF) {
+      return {
+        BF: sF.d.computeShortestRotation(FF, IF) / AF,
+        JF: sF.d.computeShortestRotation(cF, KF) / uF,
+        delta: sF.d.computeShortestRotation(cF, IF)
+      }
+    }
+
+    function zF(FF, cF, IF, KF, sF, AF, uF, iF) {
+      const bF = AF - cF,
+        oF = AF - KF,
+        rF = iF - KF,
+        GF = [null, null, null];
+      for (let kF = 0; kF < GF.length; kF++) GF[kF] = {
+        BF: (sF[kF] - FF[kF]) / bF,
+        JF: (uF[kF] - IF[kF]) / rF,
+        delta: sF[kF] - IF[kF]
+      };
+      return {
+        QF: oF,
+        YF: GF
+      }
+    }
+
+    function BF(FF) {
+      return JF("number" === typeof FF ? [FF, FF, FF] : FF)
+    }
+
+    function JF(FF) {
+      return [SF(FF[0]), SF(FF[1]), SF(FF[2])]
+    }
+
+    function SF(FF) {
+      return Number.isFinite(FF) ? Math.min(uF.i, Math.max(-uF.i, FF)) : FF
+    }
+
+    function VF(FF) {
+      const [cF, IF, KF] = FF, uF = -(0, AF.j)(cF), iF = -(0, AF.j)(IF), bF = (0, AF.j)(KF), oF = sF.d.quaternionFromEulerZYX(uF, iF, bF);
+      return sF.d.eulerYXZFromQuaternion(oF)
+    }
+    rF.LERP_MODE_SCHEMA_MAPPING = {
+      linear: KF.h.Linear,
+      catmullrom: KF.h.CatmullRomSpline
+    };
+    const tF = 1 / 16;
+
+    function RF(FF) {
+      return [-FF[0] * tF, FF[1] * tF, FF[2] * tF]
+    }
+
+    function pF(FF) {
+      const [cF, IF, KF] = FF;
+      return [cF >= 0 ? Math.PI - cF : -Math.PI - cF, fF(IF + Math.PI), fF(KF + Math.PI)]
+    }
+
+    function fF(FF) {
+      return sF.d.mod(FF + Math.PI, 2 * Math.PI) - Math.PI
+    }
+
+    function MF(FF, cF) {
+      return Math.abs(sF.d.computeShortestRotation(FF[0], cF[0])) + Math.abs(sF.d.computeShortestRotation(FF[1], cF[1])) + Math.abs(sF.d.computeShortestRotation(FF[2], cF[2]))
+    }
+    const eF = new oF
+  },
+  40123: (FF, cF, IF) => {
+    IF.d(cF, {
+      c: () => uF,
+      e: () => AF,
+      h: () => KF,
+      l: () => sF
+    });
+    let KF = function(FF) {
+        return FF[FF.Linear = 0] = "Linear", FF[FF.CatmullRomSpline = 1] = "CatmullRomSpline", FF
+      }({}),
+      sF = function(FF) {
+        return FF[FF.NoLoop = 0] = "NoLoop", FF[FF.LoopOnLastFrame = 1] = "LoopOnLastFrame", FF[FF.HoldOnLastFrame = 2] = "HoldOnLastFrame", FF
+      }({}),
+      AF = function(FF) {
+        return FF[FF.Movement = 0] = "Movement", FF[FF.Action = 1] = "Action", FF[FF.Emote = 2] = "Emote", FF[FF.Custom = 3] = "Custom", FF
+      }({}),
+      uF = function(FF) {
+        return FF[FF.Start = 0] = "Start", FF[FF.Stop = 1] = "Stop", FF
+      }({})
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,260 +1,260 @@
 export const id = 237;
 export const ids = [236, 237];
 export const modules = {
-  36458: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      CAPPED_COUNTS_VISIT_CAP: () => Gs,
-      reportCappedWasmFailure: () => rs,
-      reportUncappedWasmFailure: () => Xs,
-      reportWasmCrash: () => Bs,
-      reportWasmFailure: () => Ys
+  36235: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      CAPPED_COUNTS_VISIT_CAP: () => AF,
+      reportCappedWasmFailure: () => bF,
+      reportUncappedWasmFailure: () => iF,
+      reportWasmCrash: () => sF,
+      reportWasmFailure: () => uF
     });
-    var fs = xs(2156);
+    var KF = IF(2065);
 
-    function Bs(ss) {
-      (0, fs.reportClientError)("wasm_load", ss.message, ss.code)
+    function sF(FF) {
+      (0, KF.reportClientError)("wasm_load", FF.message, FF.code)
     }
-    const Gs = fs.MAX_ERRORS_PER_VISIT - 4;
+    const AF = KF.MAX_ERRORS_PER_VISIT - 4;
 
-    function Ys(ss, ds, xs, Bs) {
-      (0, fs.reportClientError)(ss, ds, xs, !1, fs.MAX_ERRORS_PER_VISIT, {
-        context: Bs
+    function uF(FF, cF, IF, sF) {
+      (0, KF.reportClientError)(FF, cF, IF, !1, KF.MAX_ERRORS_PER_VISIT, {
+        context: sF
       })
     }
 
-    function Xs(ss, ds, xs, Bs) {
-      (0, fs.reportClientError)(ss, ds, xs, !1, 1 / 0, {
-        context: Bs
+    function iF(FF, cF, IF, sF) {
+      (0, KF.reportClientError)(FF, cF, IF, !1, 1 / 0, {
+        context: sF
       })
     }
 
-    function rs(ss, ds, xs, Bs) {
-      (0, fs.reportClientError)(ss, ds, xs, !1, Gs, {
-        context: Bs
+    function bF(FF, cF, IF, sF) {
+      (0, KF.reportClientError)(FF, cF, IF, !1, AF, {
+        context: sF
       })
     }
   },
-  38862: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => Rs,
-      f: () => Ws,
-      i: () => cs,
-      l: () => Ss
+  38732: (FF, cF, IF) => {
+    IF.d(cF, {
+      b: () => fF,
+      e: () => DF,
+      f: () => LF,
+      i: () => MF
     });
-    var fs = xs(38881),
-      Bs = xs(2822),
-      Gs = xs(38897),
-      Ys = xs(2827),
-      Xs = xs(36458),
-      rs = xs(2176),
-      Es = xs(4656),
-      qs = xs(5115),
-      Ns = xs(5106),
-      Ks = xs(38865),
-      ws = xs(2156),
-      Ls = xs(38869),
-      Vs = xs(38875),
-      Fs = xs(2817);
-    let is = !1;
-    const Os = 40;
-    var ps = xs(970),
-      us = xs(5436);
-    const gs = "bloxdWasmFailureReported";
+    var KF = IF(38750),
+      sF = IF(2727),
+      AF = IF(38758),
+      uF = IF(2729),
+      iF = IF(36235),
+      bF = IF(2090),
+      oF = IF(4589),
+      rF = IF(5039),
+      GF = IF(5033),
+      kF = IF(38735),
+      QF = IF(2065),
+      YF = IF(38743),
+      zF = IF(38748),
+      BF = IF(2721);
+    let JF = !1;
+    const SF = 40;
+    var VF = IF(980),
+      tF = IF(5349);
+    const RF = "bloxdWasmFailureReported";
 
-    function es() {
+    function pF() {
       return "undefined" === typeof WebAssembly
     }
 
-    function Rs() {
-      return (0, fs.g)()
+    function fF() {
+      return (0, KF.f)()
     }
 
-    function Ss() {
-      if (es()) return "this browser has no WebAssembly";
-      const ss = (0, Bs.p)();
-      return "compile" === ss || "instantiate" === ss ? `the core wasm didn't load here (${(0,Bs.g)()})` : null
+    function MF() {
+      if (pF()) return "this browser has no WebAssembly";
+      const FF = (0, sF.p)();
+      return "compile" === FF || "instantiate" === FF ? `the core wasm didn't load here (${(0,sF.j)()})` : null
     }
-    async function bs(ss) {
-      return await (0, ps.i)(), await (0, Gs.e)(Gs.c, void 0, ss)
+    async function eF(FF) {
+      return await (0, VF.n)(), await (0, AF.e)(AF.d, void 0, FF)
     }
 
-    function Ws() {
-      es() || (0, us.h)((() => {
-        bs()
+    function DF() {
+      pF() || (0, tF.e)((() => {
+        eF()
       }))
     }
 
-    function cs() {
-      if (es()) return async () => ((0, Es.g)("unsupported", 0), Hs("unsupported", "This browser has no WebAssembly"), !1);
-      const ss = {
+    function LF() {
+      if (pF()) return async () => ((0, oF.i)("unsupported", 0), CF("unsupported", "This browser has no WebAssembly"), !1);
+      const FF = {
         reloadFailedDownload: !0
       };
-      return bs(ss), async () => {
-        var ds;
-        const xs = performance.now();
-        await bs(ss);
-        const fs = (performance.now() - xs) / 1e3;
-        if ((0, Bs.W)()) return (0, Es.g)("ready", fs), is || (is = !0, (0, Bs.Z)((() => {
-          if ("call" !== (0, Bs.p)()) return;
-          const ss = (0, Bs.o)(),
-            ds = (0, Ks.k)(ss, Bs.F, Bs.kb),
-            xs = (0, Bs.v)().buffer.byteLength,
-            fs = (0, Ks.i)(ds.kind, ds.refusedBytes),
-            Gs = fs ? "alloc_failed" : ds.kind,
-            Ys = (0, Ls.h)(xs),
-            Xs = fs ? `_r${Math.floor(Math.log2(ds.refusedBytes))}` : "",
-            rs = (0, Fs.b)();
-          null === rs && console.warn("A JS client wasm call turned wasm off without naming its site: call markWasmFailedAt, not markBloxdWasmFailed");
-          const Es = new Error((0, Vs.d)(ss, xs, ds));
-          if (ss instanceof Error && void 0 !== ss.stack) {
-            const ds = ss.stack.split("\n"),
-              xs = ds.length > Os ? [...ds.slice(0, Os / 2), ...ds.slice(-Os / 2)] : ds;
-            Es.stack = xs.join("\n")
-          }(0, ws.reportClientError)("wasm_load", Es, `wasm_call_${Gs}_${null!==rs&&void 0!==rs?rs:"unnamed"}_m${Ys}${Xs}`)
-        }))), (0, Ys.R)(Gs.c.url()) && (0, rs.e)((() => {
-          (0, Xs.reportCappedWasmFailure)("wasm_load", qs.b.message, qs.b.code)
+      return eF(FF), async () => {
+        var cF;
+        const IF = performance.now();
+        await eF(FF);
+        const KF = (performance.now() - IF) / 1e3;
+        if ((0, sF.R)()) return (0, oF.i)("ready", KF), JF || (JF = !0, (0, sF.U)((() => {
+          if ("call" !== (0, sF.p)()) return;
+          const FF = (0, sF.n)(),
+            cF = (0, kF.m)(FF, sF.F, sF.eb),
+            IF = (0, sF.s)().buffer.byteLength,
+            KF = (0, kF.h)(cF.kind, cF.refusedBytes),
+            AF = KF ? "alloc_failed" : cF.kind,
+            uF = (0, YF.k)(IF),
+            iF = KF ? `_r${Math.floor(Math.log2(cF.refusedBytes))}` : "",
+            bF = (0, BF.b)();
+          null === bF && console.warn("A JS client wasm call turned wasm off without naming its site: call markWasmFailedAt, not markBloxdWasmFailed");
+          const oF = new Error((0, zF.e)(FF, IF, cF));
+          if (FF instanceof Error && void 0 !== FF.stack) {
+            const cF = FF.stack.split("\n"),
+              IF = cF.length > SF ? [...cF.slice(0, SF / 2), ...cF.slice(-SF / 2)] : cF;
+            oF.stack = IF.join("\n")
+          }(0, QF.reportClientError)("wasm_load", oF, `wasm_call_${AF}_${null!==bF&&void 0!==bF?bF:"unnamed"}_m${uF}${iF}`)
+        }))), (0, uF.M)(AF.d.url()) && (0, bF.c)((() => {
+          (0, iF.reportCappedWasmFailure)("wasm_load", rF.c.message, rF.c.code)
         })), !0;
-        const ps = Ns.d[null !== (ds = (0, Bs.p)()) && void 0 !== ds ? ds : "call"];
-        return (0, Es.g)(ps, fs), Hs(ps, (0, Bs.g)()), !1
+        const VF = GF.e[null !== (cF = (0, sF.p)()) && void 0 !== cF ? cF : "call"];
+        return (0, oF.i)(VF, KF), CF(VF, (0, sF.j)()), !1
       }
     }
 
-    function Hs(ss, ds) {
-      (0, Ns.i)(gs, `Bloxd wasm ${ss}, so the game can't start: ${ds}`, ds, ss)
+    function CF(FF, cF) {
+      (0, GF.k)(RF, `Bloxd wasm ${FF}, so the game can't start: ${cF}`, cF, FF)
     }
   },
-  38875: (ss, ds, xs) => {
-    xs.d(ds, {
-      d: () => Xs,
-      e: () => Es,
-      h: () => Ys,
-      k: () => Ns
+  38748: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => iF,
+      h: () => oF,
+      k: () => uF,
+      n: () => GF
     });
-    var fs = xs(38865),
-      Bs = xs(8);
-    const Gs = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+    var KF = IF(38735),
+      sF = IF(13);
+    const AF = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
 
-    function Ys(ss) {
-      if (ss instanceof WebAssembly.RuntimeError) return !0;
-      const ds = ss instanceof Error ? ss.stack : void 0;
-      return "string" === typeof ds && Gs.test(ds)
+    function uF(FF) {
+      if (FF instanceof WebAssembly.RuntimeError) return !0;
+      const cF = FF instanceof Error ? FF.stack : void 0;
+      return "string" === typeof cF && AF.test(cF)
     }
 
-    function Xs(ss, ds, xs) {
-      var Bs;
-      const Ys = ss instanceof Error ? ss.name : "thrown",
-        Xs = (ss instanceof Error && null !== (Bs = ss.stack) && void 0 !== Bs ? Bs : "").split("\n").filter((ss => Gs.test(ss))).slice(0, 8).map((ss => ss.trim())),
-        rs = null === ds ? "wasm memory unknown" : `wasm memory ${Math.round(ds/2**20)} MB`,
-        Es = null === xs.panic ? "" : `, panic: ${(0,fs.j)(xs.panic)}`,
-        qs = `${Ys}: ${ss instanceof Error?ss.message:String(ss)}`;
-      return `${(0,fs.n)(xs.kind,xs.refusedBytes)} ${qs} (${rs})${Es}${Xs.length>0?` | ${Xs.join(" < ")}`:""}`
+    function iF(FF, cF, IF) {
+      var sF;
+      const uF = FF instanceof Error ? FF.name : "thrown",
+        iF = (FF instanceof Error && null !== (sF = FF.stack) && void 0 !== sF ? sF : "").split("\n").filter((FF => AF.test(FF))).slice(0, 8).map((FF => FF.trim())),
+        bF = null === cF ? "wasm memory unknown" : `wasm memory ${Math.round(cF/2**20)} MB`,
+        oF = null === IF.panic ? "" : `, panic: ${(0,KF.l)(IF.panic)}`,
+        rF = `${uF}: ${FF instanceof Error?FF.message:String(FF)}`;
+      return `${(0,KF.n)(IF.kind,IF.refusedBytes)} ${rF} (${bF})${oF}${iF.length>0?` | ${iF.join(" < ")}`:""}`
     }
-    const rs = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+    const bF = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
 
-    function Es(ss) {
-      var ds;
-      let xs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
-      if (!(ss instanceof Error) || !rs.test(ss.message)) return {};
-      if (!("detached" in xs)) return {
+    function oF(FF) {
+      var cF;
+      let IF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(FF instanceof Error) || !bF.test(FF.message)) return {};
+      if (!("detached" in IF)) return {
         arrayBufferDetached: "absent"
       };
       return {
-        arrayBufferDetached: (0, Bs.W)(null === (ds = (0, Bs.L)(xs, "detached")) || void 0 === ds ? void 0 : ds.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+        arrayBufferDetached: (0, sF.X)(null === (cF = (0, sF.P)(IF, "detached")) || void 0 === cF ? void 0 : cF.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
       }
     }
-    const qs = 500;
+    const rF = 500;
 
-    function Ns(ss) {
-      let ds = "[object Object]";
+    function GF(FF) {
+      let cF = "[object Object]";
       try {
-        ds = String(ss)
+        cF = String(FF)
       } catch {}
-      if ("[object Object]" !== ds) return ds;
+      if ("[object Object]" !== cF) return cF;
       try {
-        var xs, fs;
-        return null !== (xs = null === (fs = JSON.stringify(ss)) || void 0 === fs ? void 0 : fs.slice(0, qs)) && void 0 !== xs ? xs : ds
+        var IF, KF;
+        return null !== (IF = null === (KF = JSON.stringify(FF)) || void 0 === KF ? void 0 : KF.slice(0, rF)) && void 0 !== IF ? IF : cF
       } catch {
-        return ds
+        return cF
       }
     }
   },
-  38920: (ss, ds, xs) => {
-    ss.exports = xs.p + "static/media/bloxd_wasm_bg.81d942ebdfac8b35a314.wasm"
+  38779: (FF, cF, IF) => {
+    FF.exports = IF.p + "static/media/bloxd_wasm_bg.e5fd1217d1a537f70ec7.wasm"
   },
-  38893: (ss, ds, xs) => {
-    ss.exports = xs.p + "static/media/bloxd_wasm_textures_bg.ceb8fa4cb04e45989d40.wasm"
+  38756: (FF, cF, IF) => {
+    FF.exports = IF.p + "static/media/bloxd_wasm_textures_bg.c720cb5d3b0f2e2d6d65.wasm"
   },
-  38899: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      fs: () => fs,
-      EnvelopeKind: () => Bs,
-      ns: () => Gs,
-      PhysicsEngine: () => Ys,
-      td: () => Xs,
-      sx: () => rs,
-      tx: () => Es,
-      xf: () => qs,
-      BG: () => Ns,
-      EG: () => Ks,
-      Or: () => ws,
-      BE: () => Ls,
-      HE: () => Vs,
-      IE: () => Fs,
-      default: () => Rj,
-      initSync: () => ej,
-      QE: () => is,
-      kE: () => Os,
-      PE: () => ps,
-      nE: () => us,
-      ME: () => gs,
-      tE: () => es,
-      hE: () => Rs,
-      DE: () => Ss,
-      jq: () => bs,
-      dq: () => Ws,
-      xq: () => cs,
-      fq: () => Hs,
-      Jq: () => vs,
-      Bq: () => Us,
-      Gq: () => Ts
+  38762: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      OF: () => KF,
+      EnvelopeKind: () => sF,
+      cc: () => AF,
+      PhysicsEngine: () => uF,
+      ec: () => iF,
+      ac: () => bF,
+      fs: () => oF,
+      ns: () => rF,
+      fA: () => GF,
+      Nu: () => kF,
+      Do: () => QF,
+      Lo: () => YF,
+      Or: () => zF,
+      BG: () => BF,
+      default: () => fc,
+      initSync: () => pc,
+      wG: () => JF,
+      EG: () => SF,
+      gG: () => VF,
+      WG: () => tF,
+      vG: () => RF,
+      Fk: () => pF,
+      Ik: () => fF,
+      Kk: () => MF,
+      sk: () => eF,
+      Ak: () => DF,
+      uk: () => LF,
+      ik: () => CF,
+      bk: () => xF,
+      rk: () => aF,
+      Gk: () => qF
     });
-    class fs {
+    class KF {
       __destroy_into_raw() {
-        const ss = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Zs.unregister(this), ss
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, TF.unregister(this), FF
       }
       free() {
-        const ss = this.__destroy_into_raw();
-        pj.pNse(ss, 0)
+        const FF = this.__destroy_into_raw();
+        Vc.zaLP(FF, 0)
       }
-      Yq() {
-        const ss = pj.NqwH(this.__wbg_ptr);
-        if (ss[2]) throw Kj(ss[1]);
-        return ss[0] >>> 0
+      kk() {
+        const FF = Vc.anJY(this.__wbg_ptr);
+        if (FF[2]) throw kc(FF[1]);
+        return FF[0] >>> 0
       }
       capacity() {
-        return pj.s0Pw(this.__wbg_ptr) >>> 0
+        return Vc.NMCK(this.__wbg_ptr) >>> 0
       }
       constructor() {
-        const ss = pj.O5gn();
-        return this.__wbg_ptr = ss, Zs.register(this, this.__wbg_ptr, this), this
+        const FF = Vc.h2V1();
+        return this.__wbg_ptr = FF, TF.register(this, this.__wbg_ptr, this), this
       }
-      Xq() {
-        return pj.gu42(this.__wbg_ptr) >>> 0
+      Qk() {
+        return Vc.EQm6(this.__wbg_ptr) >>> 0
       }
-      rq(ss) {
-        const ds = pj.KB3Z(this.__wbg_ptr, ss);
-        if (ds[2]) throw Kj(ds[1]);
-        return ds[0] >>> 0
+      Yk(FF) {
+        const cF = Vc.Qh3f(this.__wbg_ptr, FF);
+        if (cF[2]) throw kc(cF[1]);
+        return cF[0] >>> 0
       }
-      Eq(ss) {
-        const ds = pj.BQ1Y(this.__wbg_ptr, ss);
-        if (ds[2]) throw Kj(ds[1]);
-        return ds[0] >>> 0
+      zk(FF) {
+        const cF = Vc.bSMg(this.__wbg_ptr, FF);
+        if (cF[2]) throw kc(cF[1]);
+        return cF[0] >>> 0
       }
     }
-    Symbol.dispose && (fs.prototype[Symbol.dispose] = fs.prototype.free);
-    const Bs = Object.freeze({
+    Symbol.dispose && (KF.prototype[Symbol.dispose] = KF.prototype.free);
+    const sF = Object.freeze({
       Js: 0,
       0: "Js",
       Error: 1,
@@ -276,1077 +276,1077 @@ export const modules = {
       StringType: 16,
       16: "StringType"
     });
-    class Gs {
+    class AF {
       __destroy_into_raw() {
-        const ss = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Cs.unregister(this), ss
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, dF.unregister(this), FF
       }
       free() {
-        const ss = this.__destroy_into_raw();
-        pj.ahFo(ss, 0)
+        const FF = this.__destroy_into_raw();
+        Vc.pjvt(FF, 0)
       }
-      Kq(ss, ds) {
-        const xs = pj.w3WY(this.__wbg_ptr, ss, ds);
-        if (xs[2]) throw Kj(xs[1]);
-        return xs[0] >>> 0
+      Sk(FF, cF) {
+        const IF = Vc.SmL0(this.__wbg_ptr, FF, cF);
+        if (IF[2]) throw kc(IF[1]);
+        return IF[0] >>> 0
       }
-      wq(ss) {
-        const ds = pj.I2pC(this.__wbg_ptr, ss);
-        if (ds[2]) throw Kj(ds[1]);
-        return ds[0] >>> 0
+      Vk(FF) {
+        const cF = Vc.QIr4(this.__wbg_ptr, FF);
+        if (cF[2]) throw kc(cF[1]);
+        return cF[0] >>> 0
       }
-      Lq() {
-        pj.RSzC(this.__wbg_ptr)
+      tk() {
+        Vc.oel5(this.__wbg_ptr)
       }
-      static Vq() {
-        return pj.Z8Vw() >>> 0
+      static Rk() {
+        return Vc.lxPc() >>> 0
       }
-      Fq() {
-        return pj.gAHh(this.__wbg_ptr) >>> 0
+      fk() {
+        return Vc.OYSF(this.__wbg_ptr) >>> 0
       }
-      iq() {
-        const ss = pj.tCyW(this.__wbg_ptr);
-        return 0 === ss[0] ? void 0 : ss[1]
+      Mk() {
+        const FF = Vc.vPlI(this.__wbg_ptr);
+        return 0 === FF[0] ? void 0 : FF[1]
       }
-      Oq() {
-        return pj.otp5(this.__wbg_ptr) >>> 0
+      Dk() {
+        return Vc.U4QC(this.__wbg_ptr) >>> 0
       }
-      pq() {
-        return pj.UBya(this.__wbg_ptr) >>> 0
+      Lk() {
+        return Vc.t8x6(this.__wbg_ptr) >>> 0
       }
-      static Nq() {
-        return pj.M1Hu() >>> 0
+      static Jk() {
+        return Vc.dl8S() >>> 0
       }
       constructor() {
-        const ss = pj.eYhA();
-        return this.__wbg_ptr = ss, Cs.register(this, this.__wbg_ptr, this), this
+        const FF = Vc.gXZj();
+        return this.__wbg_ptr = FF, dF.register(this, this.__wbg_ptr, this), this
       }
-      uq() {
-        return pj.lNCw(this.__wbg_ptr) >>> 0
+      Ck() {
+        return Vc.jydn(this.__wbg_ptr) >>> 0
       }
-      eq() {
-        return pj.XtKA(this.__wbg_ptr) >>> 0
+      xk() {
+        return Vc.GxZ6(this.__wbg_ptr) >>> 0
       }
-      Rq() {
-        return pj.M1Bs(this.__wbg_ptr) >>> 0
+      ak() {
+        return Vc.n1Ws(this.__wbg_ptr) >>> 0
       }
-      qq(ss) {
-        return pj.Dqur(this.__wbg_ptr, ss) >>> 0
+      Bk(FF) {
+        return Vc.rG66(this.__wbg_ptr, FF) >>> 0
       }
-      reserve(ss, ds) {
-        const xs = pj.hBZx(this.__wbg_ptr, ss, ds);
-        if (xs[1]) throw Kj(xs[0])
+      reserve(FF, cF) {
+        const IF = Vc.ulRN(this.__wbg_ptr, FF, cF);
+        if (IF[1]) throw kc(IF[0])
       }
-      Wq(ss, ds) {
-        const xs = rj(ss, pj.YhoZ),
-          fs = uj;
-        pj.hTOY(this.__wbg_ptr, xs, fs, ds)
+      Tk(FF, cF) {
+        const IF = bc(FF, Vc.ezFh),
+          KF = tc;
+        Vc.uTcP(this.__wbg_ptr, IF, KF, cF)
       }
       text() {
-        let ss, ds;
+        let FF, cF;
         try {
-          const xs = pj.guWP(this.__wbg_ptr);
-          return ss = xs[0], ds = xs[1], Ds(xs[0], xs[1])
+          const IF = Vc.w76E(this.__wbg_ptr);
+          return FF = IF[0], cF = IF[1], gF(IF[0], IF[1])
         } finally {
-          pj.PrUY(ss, ds, 1)
+          Vc.EEGx(FF, cF, 1)
         }
       }
     }
-    Symbol.dispose && (Gs.prototype[Symbol.dispose] = Gs.prototype.free);
-    class Ys {
+    Symbol.dispose && (AF.prototype[Symbol.dispose] = AF.prototype.free);
+    class uF {
       __destroy_into_raw() {
-        const ss = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, As.unregister(this), ss
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, XF.unregister(this), FF
       }
       free() {
-        const ss = this.__destroy_into_raw();
-        pj.EeB4(ss, 0)
+        const FF = this.__destroy_into_raw();
+        Vc.APjy(FF, 0)
       }
-      Hq(ss, ds) {
-        Qs(ds, fs);
-        const xs = pj.RFcN(this.__wbg_ptr, ss, ds.__wbg_ptr);
-        if (xs[2]) throw Kj(xs[1]);
-        return xs[0] >>> 0
+      yk(FF, cF) {
+        mF(cF, KF);
+        const IF = Vc.p3R9(this.__wbg_ptr, FF, cF.__wbg_ptr);
+        if (IF[2]) throw kc(IF[1]);
+        return IF[0] >>> 0
       }
-      vq() {
-        const ss = pj.p6pI(this.__wbg_ptr);
-        if (ss[1]) throw Kj(ss[0])
+      lk() {
+        const FF = Vc.vZWm(this.__wbg_ptr);
+        if (FF[1]) throw kc(FF[0])
       }
-      Zq(ss, ds, xs, fs, Bs, Gs, Ys, rs, Es, qs, Ns) {
-        Qs(ss, Xs);
-        const Ks = pj.jAV6(this.__wbg_ptr, ss.__wbg_ptr, ds, xs, fs, Bs, Gs, Ys, rs, Es, qs, Ns);
-        if (Ks[2]) throw Kj(Ks[1]);
-        return Ks[0]
+      hk(FF, cF, IF, KF, sF, AF, uF, bF, oF, rF, GF) {
+        mF(FF, iF);
+        const kF = Vc.rpyZ(this.__wbg_ptr, FF.__wbg_ptr, cF, IF, KF, sF, AF, uF, bF, oF, rF, GF);
+        if (kF[2]) throw kc(kF[1]);
+        return kF[0]
       }
-      Cq() {
-        const ss = pj.RKX4(this.__wbg_ptr);
-        var ds = ks(ss[0], ss[1]).slice();
-        return pj.PrUY(ss[0], 8 * ss[1], 8), ds
+      mk() {
+        const FF = Vc.B9ed(this.__wbg_ptr);
+        var cF = nF(FF[0], FF[1]).slice();
+        return Vc.EEGx(FF[0], 8 * FF[1], 8), cF
       }
-      Aq() {
-        return pj.Bq3O(this.__wbg_ptr) >>> 0
+      nk() {
+        return Vc.qTpc(this.__wbg_ptr) >>> 0
       }
-      zq() {
-        return pj.XBUW(this.__wbg_ptr) >>> 0
+      Zk() {
+        return Vc.M75L(this.__wbg_ptr) >>> 0
       }
-      aq() {
-        return pj.G8p0(this.__wbg_ptr) >>> 0
+      jk() {
+        return Vc.AMB0(this.__wbg_ptr) >>> 0
       }
-      constructor(ss, ds, xs, fs, Bs, Gs, Ys, Xs) {
-        const rs = pj.vegR(ss, ds, xs, fs, Bs, Gs, Ys, Xs);
-        if (rs[2]) throw Kj(rs[1]);
-        return this.__wbg_ptr = rs[0], As.register(this, this.__wbg_ptr, this), this
+      constructor(FF, cF, IF, KF, sF, AF, uF, iF) {
+        const bF = Vc.ZQXn(FF, cF, IF, KF, sF, AF, uF, iF);
+        if (bF[2]) throw kc(bF[1]);
+        return this.__wbg_ptr = bF[0], XF.register(this, this.__wbg_ptr, this), this
       }
-      mq(ss) {
-        Qs(ss, fs);
-        const ds = pj.TgZk(this.__wbg_ptr, ss.__wbg_ptr);
-        if (ds[2]) throw Kj(ds[1]);
-        return ds[0] >>> 0
+      Ek(FF) {
+        mF(FF, KF);
+        const cF = Vc.HEUr(this.__wbg_ptr, FF.__wbg_ptr);
+        if (cF[2]) throw kc(cF[1]);
+        return cF[0] >>> 0
       }
-      Iq(ss) {
-        const ds = pj.X4aH(this.__wbg_ptr, ss);
-        if (ds[1]) throw Kj(ds[0])
+      gk(FF) {
+        const cF = Vc.WcJz(this.__wbg_ptr, FF);
+        if (cF[1]) throw kc(cF[0])
       }
-      Qq() {
-        return pj.KqY1(this.__wbg_ptr) >>> 0
+      Wk() {
+        return Vc.swLv(this.__wbg_ptr) >>> 0
       }
-      resume(ss, ds) {
-        Qs(ss, Xs), Qs(ds, fs);
-        const xs = pj.JikQ(this.__wbg_ptr, ss.__wbg_ptr, ds.__wbg_ptr);
-        if (xs[2]) throw Kj(xs[1]);
-        return xs[0] >>> 0
+      resume(FF, cF) {
+        mF(FF, iF), mF(cF, KF);
+        const IF = Vc.Gl3A(this.__wbg_ptr, FF.__wbg_ptr, cF.__wbg_ptr);
+        if (IF[2]) throw kc(IF[1]);
+        return IF[0] >>> 0
       }
-      tq(ss) {
-        const ds = pj.qHQN(this.__wbg_ptr, ss);
-        if (ds[1]) throw Kj(ds[0])
+      KQ(FF) {
+        const cF = Vc.EdLe(this.__wbg_ptr, FF);
+        if (cF[1]) throw kc(cF[0])
       }
-      sN(ss, ds) {
-        Qs(ds, fs);
-        const xs = pj.jfRt(this.__wbg_ptr, ss, ds.__wbg_ptr);
-        if (xs[1]) throw Kj(xs[0])
+      uQ(FF, cF) {
+        mF(cF, KF);
+        const IF = Vc.pARG(this.__wbg_ptr, FF, cF.__wbg_ptr);
+        if (IF[1]) throw kc(IF[0])
       }
-      xN(ss) {
-        const ds = qj(ss, pj.YhoZ),
-          xs = uj,
-          fs = pj.asmf(this.__wbg_ptr, ds, xs);
-        if (fs[1]) throw Kj(fs[0])
+      oQ(FF) {
+        const cF = rc(FF, Vc.ezFh),
+          IF = tc,
+          KF = Vc.wr9v(this.__wbg_ptr, cF, IF);
+        if (KF[1]) throw kc(KF[0])
       }
-      Tq(ss, ds, xs, fs, Bs, Gs) {
-        const Ys = pj.nuyD(this.__wbg_ptr, ss, ds, xs, fs, Bs, Gs);
-        if (Ys[1]) throw Kj(Ys[0])
+      Ok(FF, cF, IF, KF, sF, AF) {
+        const uF = Vc.yNDt(this.__wbg_ptr, FF, cF, IF, KF, sF, AF);
+        if (uF[1]) throw kc(uF[0])
       }
-      yq(ss, ds, xs, fs) {
-        const Bs = rj(ss, pj.YhoZ),
-          Gs = uj,
-          Ys = qj(ds, pj.YhoZ),
-          Xs = uj,
-          rs = qj(xs, pj.YhoZ),
-          Es = uj,
-          qs = qj(fs, pj.YhoZ),
-          Ns = uj,
-          Ks = pj.NIDK(this.__wbg_ptr, Bs, Gs, Ys, Xs, rs, Es, qs, Ns);
-        if (Ks[1]) throw Kj(Ks[0])
+      Uk(FF, cF, IF, KF) {
+        const sF = bc(FF, Vc.ezFh),
+          AF = tc,
+          uF = rc(cF, Vc.ezFh),
+          iF = tc,
+          bF = rc(IF, Vc.ezFh),
+          oF = tc,
+          rF = rc(KF, Vc.ezFh),
+          GF = tc,
+          kF = Vc.NQqr(this.__wbg_ptr, sF, AF, uF, iF, bF, oF, rF, GF);
+        if (kF[1]) throw kc(kF[0])
       }
-      JN(ss, ds) {
-        Qs(ds, fs);
-        const xs = pj.B3Sb(this.__wbg_ptr, ss, ds.__wbg_ptr);
-        if (xs[1]) throw Kj(xs[0])
+      GQ(FF, cF) {
+        mF(cF, KF);
+        const IF = Vc.BX6L(this.__wbg_ptr, FF, cF.__wbg_ptr);
+        if (IF[1]) throw kc(IF[0])
       }
-      oq(ss, ds, xs) {
-        const fs = pj.j6yJ(this.__wbg_ptr, ss, ds, xs);
-        if (fs[1]) throw Kj(fs[0])
+      wk(FF, cF, IF) {
+        const KF = Vc.R5H6(this.__wbg_ptr, FF, cF, IF);
+        if (KF[1]) throw kc(KF[0])
       }
-      GN(ss, ds, xs, fs, Bs, Gs, Ys, rs, Es, qs) {
-        Qs(ss, Xs);
-        return pj.d2KQ(this.__wbg_ptr, ss.__wbg_ptr, ds, xs, fs, Bs, Gs, Ys, rs, Es, qs)
+      QQ(FF, cF, IF, KF, sF, AF, uF, bF, oF, rF) {
+        mF(FF, iF);
+        return Vc.HaTC(this.__wbg_ptr, FF.__wbg_ptr, cF, IF, KF, sF, AF, uF, bF, oF, rF)
       }
     }
-    Symbol.dispose && (Ys.prototype[Symbol.dispose] = Ys.prototype.free);
-    class Xs {
-      static __wrap(ss) {
-        const ds = Object.create(Xs.prototype);
-        return ds.__wbg_ptr = ss, zs.register(ds, ds.__wbg_ptr, ds), ds
+    Symbol.dispose && (uF.prototype[Symbol.dispose] = uF.prototype.free);
+    class iF {
+      static __wrap(FF) {
+        const cF = Object.create(iF.prototype);
+        return cF.__wbg_ptr = FF, yF.register(cF, cF.__wbg_ptr, cF), cF
       }
       __destroy_into_raw() {
-        const ss = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, zs.unregister(this), ss
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, yF.unregister(this), FF
       }
       free() {
-        const ss = this.__destroy_into_raw();
-        pj.I0b7(ss, 0)
+        const FF = this.__destroy_into_raw();
+        Vc.bEzB(FF, 0)
       }
-      XN(ss) {
-        const ds = pj.qIWc(this.__wbg_ptr, ss);
-        if (ds[2]) throw Kj(ds[1]);
-        return ds[0] >>> 0
+      zQ(FF) {
+        const cF = Vc.bYPM(this.__wbg_ptr, FF);
+        if (cF[2]) throw kc(cF[1]);
+        return cF[0] >>> 0
       }
-      rN(ss, ds, xs) {
-        return pj.ayHP(this.__wbg_ptr, ss, ds, xs)
+      BQ(FF, cF, IF) {
+        return Vc.NqzX(this.__wbg_ptr, FF, cF, IF)
       }
-      EN(ss, ds, xs) {
-        return pj.MI9x(this.__wbg_ptr, ss, ds, xs) >>> 0
+      JQ(FF, cF, IF) {
+        return Vc.AhSP(this.__wbg_ptr, FF, cF, IF) >>> 0
       }
-      qN(ss, ds, xs, fs) {
-        return 0 !== pj.nsnX(this.__wbg_ptr, ss, ds, xs, fs)
+      SQ(FF, cF, IF, KF) {
+        return 0 !== Vc.DJ5N(this.__wbg_ptr, FF, cF, IF, KF)
       }
-      NN() {
-        pj.lmKx(this.__wbg_ptr)
+      VQ() {
+        Vc.wy7e(this.__wbg_ptr)
       }
-      KN(ss) {
-        const ds = pj.UpbT(this.__wbg_ptr, ss);
-        if (ds[3]) throw Kj(ds[2]);
-        var xs = ns(ds[0], ds[1]).slice();
-        return pj.PrUY(ds[0], 1 * ds[1], 1), xs
+      tQ(FF) {
+        const cF = Vc.Wgat(this.__wbg_ptr, FF);
+        if (cF[3]) throw kc(cF[2]);
+        var IF = jF(cF[0], cF[1]).slice();
+        return Vc.EEGx(cF[0], 1 * cF[1], 1), IF
       }
-      evict(ss, ds) {
-        return pj.zovC(this.__wbg_ptr, ss, ds) >>> 0
+      evict(FF, cF) {
+        return Vc.ucZP(this.__wbg_ptr, FF, cF) >>> 0
       }
-      wN() {
-        pj.NRC0(this.__wbg_ptr)
+      RQ() {
+        Vc.QrzQ(this.__wbg_ptr)
       }
-      LN(ss, ds, xs) {
-        pj.a3il(this.__wbg_ptr, ss, ds, xs)
+      pQ(FF, cF, IF) {
+        Vc.nJVP(this.__wbg_ptr, FF, cF, IF)
       }
-      VN(ss) {
-        const ds = pj.FYAO(this.__wbg_ptr, ss);
-        if (ds[1]) throw Kj(ds[0])
+      fQ(FF) {
+        const cF = Vc.Iv5Q(this.__wbg_ptr, FF);
+        if (cF[1]) throw kc(cF[0])
       }
-      FN() {
-        return pj.Zn8p(this.__wbg_ptr) >>> 0
+      MQ() {
+        return Vc.D7iV(this.__wbg_ptr) >>> 0
       }
-      iN() {
-        return pj.ioxh(this.__wbg_ptr) >>> 0
+      eQ() {
+        return Vc.Gd27(this.__wbg_ptr) >>> 0
       }
-      ON(ss, ds, xs) {
-        pj.XIrN(this.__wbg_ptr, ss, ds, xs)
+      DQ(FF, cF, IF) {
+        Vc.flEg(this.__wbg_ptr, FF, cF, IF)
       }
-      pN(ss, ds, xs) {
-        pj.LeGy(this.__wbg_ptr, ss, ds, xs)
+      LQ(FF, cF, IF) {
+        Vc.zwCY(this.__wbg_ptr, FF, cF, IF)
       }
-      uN() {
-        return pj.x7oK(this.__wbg_ptr) >>> 0
+      CQ() {
+        return Vc.QCW3(this.__wbg_ptr) >>> 0
       }
-      gN() {
-        return pj.Nrc6(this.__wbg_ptr) >>> 0
+      xQ() {
+        return Vc.uJ8G(this.__wbg_ptr) >>> 0
       }
       constructor() {
-        const ss = pj.P370();
-        return this.__wbg_ptr = ss, zs.register(this, this.__wbg_ptr, this), this
+        const FF = Vc.tOtB();
+        return this.__wbg_ptr = FF, yF.register(this, this.__wbg_ptr, this), this
       }
-      static eN() {
-        const ss = pj.O3Qh();
-        return Xs.__wrap(ss)
+      static aQ() {
+        const FF = Vc.rEjM();
+        return iF.__wrap(FF)
       }
-      RN() {
-        return pj.PxJx(this.__wbg_ptr) >>> 0
+      qQ() {
+        return Vc.j39x(this.__wbg_ptr) >>> 0
       }
-      SN() {
-        return pj.f1k3(this.__wbg_ptr) >>> 0
+      PQ() {
+        return Vc.KRLg(this.__wbg_ptr) >>> 0
       }
-      bN(ss, ds, xs, fs) {
-        const Bs = pj.Vbfv(this.__wbg_ptr, ss, ds, xs, fs);
-        if (Bs[1]) throw Kj(Bs[0])
+      TQ(FF, cF, IF, KF) {
+        const sF = Vc.tggq(this.__wbg_ptr, FF, cF, IF, KF);
+        if (sF[1]) throw kc(sF[0])
       }
-      WN() {
-        return pj.GZo3(this.__wbg_ptr) >>> 0
+      dQ() {
+        return Vc.oHoz(this.__wbg_ptr) >>> 0
       }
-      cN() {
-        return pj.Hspd(this.__wbg_ptr) >>> 0
+      XQ() {
+        return Vc.y1xP(this.__wbg_ptr) >>> 0
       }
-      HN(ss, ds, xs, fs) {
-        pj.E47H(this.__wbg_ptr, ss, ds, xs, fs)
+      yQ(FF, cF, IF, KF) {
+        Vc.T95z(this.__wbg_ptr, FF, cF, IF, KF)
       }
-      vN(ss) {
-        pj.HJ9p(this.__wbg_ptr, ss)
+      lQ(FF) {
+        Vc.Bg63(this.__wbg_ptr, FF)
       }
-      TN(ss) {
-        const ds = Ej(ss, pj.YhoZ),
-          xs = uj;
-        pj.DnU3(this.__wbg_ptr, ds, xs)
+      OQ(FF) {
+        const cF = oc(FF, Vc.ezFh),
+          IF = tc;
+        Vc.ngzl(this.__wbg_ptr, cF, IF)
       }
-      ZN(ss, ds, xs, fs, Bs) {
-        const Gs = Ej(ds, pj.YhoZ),
-          Ys = uj,
-          Xs = rj(xs, pj.YhoZ),
-          rs = uj,
-          Es = qj(fs, pj.YhoZ),
-          qs = uj,
-          Ns = pj.dxwB(this.__wbg_ptr, ss, Gs, Ys, Xs, rs, Es, qs, Bs);
-        if (Ns[1]) throw Kj(Ns[0])
+      hQ(FF, cF, IF, KF, sF) {
+        const AF = oc(cF, Vc.ezFh),
+          uF = tc,
+          iF = bc(IF, Vc.ezFh),
+          bF = tc,
+          oF = rc(KF, Vc.ezFh),
+          rF = tc,
+          GF = Vc.ItSW(this.__wbg_ptr, FF, AF, uF, iF, bF, oF, rF, sF);
+        if (GF[1]) throw kc(GF[0])
       }
-      yN(ss, ds, xs, fs) {
-        const Bs = Ej(ss, pj.YhoZ),
-          Gs = uj,
-          Ys = rj(ds, pj.YhoZ),
-          Xs = uj,
-          rs = qj(xs, pj.YhoZ),
-          Es = uj,
-          qs = Ej(fs, pj.YhoZ),
-          Ns = uj,
-          Ks = pj.qbKA(this.__wbg_ptr, Bs, Gs, Ys, Xs, rs, Es, qs, Ns);
-        if (Ks[1]) throw Kj(Ks[0])
+      UQ(FF, cF, IF, KF) {
+        const sF = oc(FF, Vc.ezFh),
+          AF = tc,
+          uF = bc(cF, Vc.ezFh),
+          iF = tc,
+          bF = rc(IF, Vc.ezFh),
+          oF = tc,
+          rF = oc(KF, Vc.ezFh),
+          GF = tc,
+          kF = Vc.klcQ(this.__wbg_ptr, sF, AF, uF, iF, bF, oF, rF, GF);
+        if (kF[1]) throw kc(kF[0])
       }
-      aN(ss) {
-        const ds = Ej(ss, pj.YhoZ),
-          xs = uj,
-          fs = pj.R2T5(this.__wbg_ptr, ds, xs);
-        if (fs[1]) throw Kj(fs[0])
+      jQ(FF) {
+        const cF = oc(FF, Vc.ezFh),
+          IF = tc,
+          KF = Vc.hhYi(this.__wbg_ptr, cF, IF);
+        if (KF[1]) throw kc(KF[0])
       }
-      lN() {
-        return pj.TVL1(this.__wbg_ptr) >>> 0
+      NQ() {
+        return Vc.uxM4(this.__wbg_ptr) >>> 0
       }
-      oN(ss) {
-        const ds = pj.Tb1A(this.__wbg_ptr, ss);
-        if (ds[2]) throw Kj(ds[1]);
-        return ds[0] >>> 0
+      wQ(FF) {
+        const cF = Vc.nMmL(this.__wbg_ptr, FF);
+        if (cF[2]) throw kc(cF[1]);
+        return cF[0] >>> 0
       }
       steer() {
-        return pj.dipj(this.__wbg_ptr) >>> 0
+        return Vc.pcYT(this.__wbg_ptr) >>> 0
       }
-      mN() {
-        const ss = pj.nl6Q(this.__wbg_ptr);
-        var ds = ks(ss[0], ss[1]).slice();
-        return pj.PrUY(ss[0], 8 * ss[1], 8), ds
+      EQ() {
+        const FF = Vc.LBR4(this.__wbg_ptr);
+        var cF = nF(FF[0], FF[1]).slice();
+        return Vc.EEGx(FF[0], 8 * FF[1], 8), cF
       }
-      IN() {
-        return pj.Vdm1(this.__wbg_ptr) >>> 0
+      gQ() {
+        return Vc.NgCb(this.__wbg_ptr) >>> 0
       }
-      Pq() {
-        const ss = pj.wbZ7(this.__wbg_ptr);
-        var ds, xs, fs = (ds = ss[0], xs = ss[1], ds >>>= 0, (null !== hs && 0 !== hs.byteLength || (hs = new Int32Array(pj.memory.buffer)), hs).subarray(ds / 4, ds / 4 + xs)).slice();
-        return pj.PrUY(ss[0], 4 * ss[1], 4), fs
+      FQ() {
+        const FF = Vc.HdPj(this.__wbg_ptr);
+        var cF, IF, KF = (cF = FF[0], IF = FF[1], cF >>>= 0, (null !== EF && 0 !== EF.byteLength || (EF = new Int32Array(Vc.memory.buffer)), EF).subarray(cF / 4, cF / 4 + IF)).slice();
+        return Vc.EEGx(FF[0], 4 * FF[1], 4), KF
       }
     }
-    Symbol.dispose && (Xs.prototype[Symbol.dispose] = Xs.prototype.free);
-    class rs {
+    Symbol.dispose && (iF.prototype[Symbol.dispose] = iF.prototype.free);
+    class bF {
       __destroy_into_raw() {
-        const ss = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, as.unregister(this), ss
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, lF.unregister(this), FF
       }
       free() {
-        const ss = this.__destroy_into_raw();
-        pj.Ga3i(ss, 0)
+        const FF = this.__destroy_into_raw();
+        Vc.xAdI(FF, 0)
       }
-      WE(ss) {
-        const ds = rj(ss, pj.YhoZ),
-          xs = uj,
-          fs = pj.M5EQ(this.__wbg_ptr, ds, xs);
-        if (fs[1]) throw Kj(fs[0])
+      TG(FF) {
+        const cF = bc(FF, Vc.ezFh),
+          IF = tc,
+          KF = Vc.qmui(this.__wbg_ptr, cF, IF);
+        if (KF[1]) throw kc(KF[0])
       }
-      QN() {
-        return pj.Wrs6(this.__wbg_ptr) >>> 0
+      WQ() {
+        return Vc.aCFP(this.__wbg_ptr) >>> 0
       }
-      kN() {
-        return pj.JmeA(this.__wbg_ptr) >>> 0
+      vQ() {
+        return Vc.EBxq(this.__wbg_ptr) >>> 0
       }
       constructor() {
-        const ss = pj.PgMJ();
-        return this.__wbg_ptr = ss, as.register(this, this.__wbg_ptr, this), this
+        const FF = Vc.goaz();
+        return this.__wbg_ptr = FF, lF.register(this, this.__wbg_ptr, this), this
       }
-      run(ss, ds) {
-        Qs(ss, Xs);
-        const xs = pj.ahIQ(this.__wbg_ptr, ss.__wbg_ptr, ds);
-        if (xs[2]) throw Kj(xs[1]);
-        return xs[0] >>> 0
+      run(FF, cF) {
+        mF(FF, iF);
+        const IF = Vc.f9sJ(this.__wbg_ptr, FF.__wbg_ptr, cF);
+        if (IF[2]) throw kc(IF[1]);
+        return IF[0] >>> 0
       }
-      PN(ss) {
-        const ds = rj(ss, pj.YhoZ),
-          xs = uj;
-        pj.bQcf(this.__wbg_ptr, ds, xs)
+      FY(FF) {
+        const cF = bc(FF, Vc.ezFh),
+          IF = tc;
+        Vc.LTuw(this.__wbg_ptr, cF, IF)
       }
-      nN(ss) {
-        const ds = rj(ss, pj.YhoZ),
-          xs = uj;
-        pj.aBg0(this.__wbg_ptr, ds, xs)
+      cY(FF) {
+        const cF = bc(FF, Vc.ezFh),
+          IF = tc;
+        Vc.YeTM(this.__wbg_ptr, cF, IF)
       }
     }
-    Symbol.dispose && (rs.prototype[Symbol.dispose] = rs.prototype.free);
-    class Es {
+    Symbol.dispose && (bF.prototype[Symbol.dispose] = bF.prototype.free);
+    class oF {
       __destroy_into_raw() {
-        const ss = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, ls.unregister(this), ss
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, HF.unregister(this), FF
       }
       free() {
-        const ss = this.__destroy_into_raw();
-        pj.Iqbb(ss, 0)
+        const FF = this.__destroy_into_raw();
+        Vc.qjUx(FF, 0)
       }
-      tN(ss, ds) {
-        const xs = Ej(ss, pj.YhoZ),
-          fs = uj;
-        return pj.M9S5(this.__wbg_ptr, xs, fs, ds) >>> 0
+      KY(FF, cF) {
+        const IF = oc(FF, Vc.ezFh),
+          KF = tc;
+        return Vc.Pc1A(this.__wbg_ptr, IF, KF, cF) >>> 0
       }
-      hN(ss, ds, xs) {
-        Qs(ss, Xs);
-        const fs = Ej(xs, pj.YhoZ),
-          Bs = uj,
-          Gs = pj.iv6s(this.__wbg_ptr, ss.__wbg_ptr, ds, fs, Bs);
-        if (Gs[2]) throw Kj(Gs[1]);
-        return Gs[0] >>> 0
+      sY(FF, cF, IF) {
+        mF(FF, iF);
+        const KF = oc(IF, Vc.ezFh),
+          sF = tc,
+          AF = Vc.U3f4(this.__wbg_ptr, FF.__wbg_ptr, cF, KF, sF);
+        if (AF[2]) throw kc(AF[1]);
+        return AF[0] >>> 0
       }
-      MN(ss) {
-        return pj.roY0(this.__wbg_ptr, ss) >>> 0
+      IY(FF) {
+        return Vc.IdCr(this.__wbg_ptr, FF) >>> 0
       }
       constructor() {
-        const ss = pj.GJt8();
-        return this.__wbg_ptr = ss, ls.register(this, this.__wbg_ptr, this), this
+        const FF = Vc.YQzA();
+        return this.__wbg_ptr = FF, HF.register(this, this.__wbg_ptr, this), this
       }
-      scan(ss, ds) {
-        Qs(ss, Xs);
-        const xs = pj.uQlV(this.__wbg_ptr, ss.__wbg_ptr, ds);
-        if (xs[2]) throw Kj(xs[1]);
-        return xs[0] >>> 0
+      scan(FF, cF) {
+        mF(FF, iF);
+        const IF = Vc.TrQe(this.__wbg_ptr, FF.__wbg_ptr, cF);
+        if (IF[2]) throw kc(IF[1]);
+        return IF[0] >>> 0
       }
-      jK(ss) {
-        const ds = Ej(ss, pj.YhoZ),
-          xs = uj;
-        pj.GEhy(this.__wbg_ptr, ds, xs)
+      iY(FF) {
+        const cF = oc(FF, Vc.ezFh),
+          IF = tc;
+        Vc.VWoD(this.__wbg_ptr, cF, IF)
       }
-      sK() {
-        return pj.NE0F(this.__wbg_ptr) >>> 0
+      uY() {
+        return Vc.yd2Q(this.__wbg_ptr) >>> 0
       }
-      DN() {
-        return pj.bw09(this.__wbg_ptr) >>> 0
+      AY() {
+        return Vc.w0vt(this.__wbg_ptr) >>> 0
       }
     }
-    Symbol.dispose && (Es.prototype[Symbol.dispose] = Es.prototype.free);
-    class qs {
+    Symbol.dispose && (oF.prototype[Symbol.dispose] = oF.prototype.free);
+    class rF {
       __destroy_into_raw() {
-        const ss = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, os.unregister(this), ss
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, OF.unregister(this), FF
       }
       free() {
-        const ss = this.__destroy_into_raw();
-        pj.UYGZ(ss, 0)
+        const FF = this.__destroy_into_raw();
+        Vc.cUkw(FF, 0)
       }
-      xK(ss) {
-        const ds = pj.rF5t(this.__wbg_ptr, ss);
-        if (ds[2]) throw Kj(ds[1]);
-        return ds[0] >>> 0
+      oY(FF) {
+        const cF = Vc.GPJV(this.__wbg_ptr, FF);
+        if (cF[2]) throw kc(cF[1]);
+        return cF[0] >>> 0
       }
-      compute(ss, ds, xs, fs) {
-        var Bs = Yj(fs) ? 0 : Nj(fs, pj.YhoZ, pj.JPnO),
-          Gs = uj;
-        const Ys = pj.LUcK(this.__wbg_ptr, ss, Yj(ds) ? Number.MAX_SAFE_INTEGER : ds | 0, xs, Bs, Gs);
-        if (Ys[2]) throw Kj(Ys[1]);
-        return Ys[0] >>> 0
+      compute(FF, cF, IF, KF) {
+        var sF = uc(KF) ? 0 : Gc(KF, Vc.ezFh, Vc.YMTL),
+          AF = tc;
+        const uF = Vc.mV4D(this.__wbg_ptr, FF, uc(cF) ? Number.MAX_SAFE_INTEGER : cF | 0, IF, sF, AF);
+        if (uF[2]) throw kc(uF[1]);
+        return uF[0] >>> 0
       }
-      JK(ss) {
-        const ds = Nj(ss, pj.YhoZ, pj.JPnO),
-          xs = uj;
-        pj.riGy(this.__wbg_ptr, ds, xs)
+      GY(FF) {
+        const cF = Gc(FF, Vc.ezFh, Vc.YMTL),
+          IF = tc;
+        Vc.a1UB(this.__wbg_ptr, cF, IF)
       }
-      BK() {
-        return pj.PcrD(this.__wbg_ptr)
+      kY() {
+        return Vc.X3ej(this.__wbg_ptr)
       }
-      GK(ss) {
-        return pj.FVXT(this.__wbg_ptr, ss) >>> 0
+      QY(FF) {
+        return Vc.qzV8(this.__wbg_ptr, FF) >>> 0
       }
-      YK() {
-        return pj.B7Jx(this.__wbg_ptr) >>> 0
+      YY() {
+        return Vc.MBcn(this.__wbg_ptr) >>> 0
       }
-      XK() {
-        return pj.lAwY(this.__wbg_ptr) >>> 0
+      zY() {
+        return Vc.Qn5u(this.__wbg_ptr) >>> 0
       }
-      rK(ss, ds) {
-        const xs = pj.Vfym(this.__wbg_ptr, ss, ds);
-        if (xs[1]) throw Kj(xs[0])
+      BY(FF, cF) {
+        const IF = Vc.lroV(this.__wbg_ptr, FF, cF);
+        if (IF[1]) throw kc(IF[0])
       }
-      EK() {
-        return pj.Xupw(this.__wbg_ptr) >>> 0
+      JY() {
+        return Vc.PwLJ(this.__wbg_ptr) >>> 0
       }
-      qK() {
-        return pj.v2s8(this.__wbg_ptr) >>> 0
+      SY() {
+        return Vc.UCBZ(this.__wbg_ptr) >>> 0
       }
-      NK() {
-        return pj.zJ6T(this.__wbg_ptr) >>> 0
+      VY() {
+        return Vc.URLj(this.__wbg_ptr) >>> 0
       }
-      fK(ss, ds, xs) {
-        const fs = rj(ss, pj.YhoZ),
-          Bs = uj,
-          Gs = rj(ds, pj.YhoZ),
-          Ys = uj,
-          Xs = pj.QWzu(this.__wbg_ptr, fs, Bs, Gs, Ys, xs);
-        if (Xs[1]) throw Kj(Xs[0])
+      rY(FF, cF, IF) {
+        const KF = bc(FF, Vc.ezFh),
+          sF = tc,
+          AF = bc(cF, Vc.ezFh),
+          uF = tc,
+          iF = Vc.GipT(this.__wbg_ptr, KF, sF, AF, uF, IF);
+        if (iF[1]) throw kc(iF[0])
       }
-      wK() {
-        return pj.pV2A(this.__wbg_ptr) >>> 0
+      RY() {
+        return Vc.oM06(this.__wbg_ptr) >>> 0
       }
-      mesh(ss, ds, xs, fs, Bs) {
-        const Gs = pj.Cp2B(this.__wbg_ptr, ss, ds, xs, fs, Bs);
-        if (Gs[2]) throw Kj(Gs[1]);
-        return Gs[0] >>> 0
+      mesh(FF, cF, IF, KF, sF) {
+        const AF = Vc.rjXv(this.__wbg_ptr, FF, cF, IF, KF, sF);
+        if (AF[2]) throw kc(AF[1]);
+        return AF[0] >>> 0
       }
-      constructor(ss, ds, xs, fs, Bs, Gs, Ys, Xs, rs, Es, qs, Ns, Ks, ws, Ls, Vs, Fs, is, Os, ps, us) {
-        const gs = Xj(ss, pj.YhoZ),
-          es = uj,
-          Rs = qj(ds, pj.YhoZ),
-          Ss = uj,
-          bs = rj(xs, pj.YhoZ),
-          Ws = uj,
-          cs = Ej(fs, pj.YhoZ),
-          Hs = uj,
-          vs = Ej(Bs, pj.YhoZ),
-          Us = uj,
-          Ts = rj(Gs, pj.YhoZ),
-          ys = uj,
-          Zs = rj(Ys, pj.YhoZ),
-          Cs = uj,
-          As = qj(Xs, pj.YhoZ),
-          zs = uj,
-          as = qj(rs, pj.YhoZ),
-          ls = uj,
-          ms = Ej(Es, pj.YhoZ),
-          Is = uj;
-        var Qs = Yj(qs) ? 0 : Xj(qs, pj.YhoZ),
-          ks = uj;
-        const Ps = rj(Ns, pj.YhoZ),
-          ns = uj,
-          Ms = Ej(Ks, pj.YhoZ),
-          ts = uj;
-        var hs = Yj(ws) ? 0 : Ej(ws, pj.YhoZ),
-          Ds = uj,
-          sj = Yj(Ls) ? 0 : Ej(Ls, pj.YhoZ),
-          jj = uj;
-        const dj = qj(Vs, pj.YhoZ),
-          xj = uj,
-          fj = pj.YfQD(gs, es, Rs, Ss, bs, Ws, cs, Hs, vs, Us, Ts, ys, Zs, Cs, As, zs, as, ls, ms, Is, Qs, ks, Ps, ns, Ms, ts, hs, Ds, sj, jj, dj, xj, Fs, is, Os, ps, us);
-        if (fj[2]) throw Kj(fj[1]);
-        return this.__wbg_ptr = fj[0], os.register(this, this.__wbg_ptr, this), this
+      constructor(FF, cF, IF, KF, sF, AF, uF, iF, bF, oF, rF, GF, kF, QF, YF, zF, BF, JF, SF, VF, tF) {
+        const RF = ic(FF, Vc.ezFh),
+          pF = tc,
+          fF = rc(cF, Vc.ezFh),
+          MF = tc,
+          eF = bc(IF, Vc.ezFh),
+          DF = tc,
+          LF = oc(KF, Vc.ezFh),
+          CF = tc,
+          xF = oc(sF, Vc.ezFh),
+          aF = tc,
+          qF = bc(AF, Vc.ezFh),
+          PF = tc,
+          TF = bc(uF, Vc.ezFh),
+          dF = tc,
+          XF = rc(iF, Vc.ezFh),
+          yF = tc,
+          lF = rc(bF, Vc.ezFh),
+          HF = tc,
+          UF = oc(oF, Vc.ezFh),
+          hF = tc;
+        var mF = uc(rF) ? 0 : ic(rF, Vc.ezFh),
+          nF = tc;
+        const ZF = bc(GF, Vc.ezFh),
+          jF = tc,
+          NF = oc(kF, Vc.ezFh),
+          wF = tc;
+        var EF = uc(QF) ? 0 : oc(QF, Vc.ezFh),
+          gF = tc,
+          WF = uc(YF) ? 0 : oc(YF, Vc.ezFh),
+          vF = tc;
+        const Fc = rc(zF, Vc.ezFh),
+          cc = tc,
+          Ic = Vc.ajiQ(RF, pF, fF, MF, eF, DF, LF, CF, xF, aF, qF, PF, TF, dF, XF, yF, lF, HF, UF, hF, mF, nF, ZF, jF, NF, wF, EF, gF, WF, vF, Fc, cc, BF, JF, SF, VF, tF);
+        if (Ic[2]) throw kc(Ic[1]);
+        return this.__wbg_ptr = Ic[0], OF.register(this, this.__wbg_ptr, this), this
       }
-      KK(ss, ds) {
-        const xs = rj(ss, pj.YhoZ),
-          fs = uj,
-          Bs = pj.Mua9(this.__wbg_ptr, xs, fs, ds);
-        if (Bs[3]) throw Kj(Bs[2]);
-        var Gs = ns(Bs[0], Bs[1]).slice();
-        return pj.PrUY(Bs[0], 1 * Bs[1], 1), Gs
+      tY(FF, cF) {
+        const IF = bc(FF, Vc.ezFh),
+          KF = tc,
+          sF = Vc.pWY1(this.__wbg_ptr, IF, KF, cF);
+        if (sF[3]) throw kc(sF[2]);
+        var AF = jF(sF[0], sF[1]).slice();
+        return Vc.EEGx(sF[0], 1 * sF[1], 1), AF
       }
-      LK(ss) {
-        pj.U7cF(this.__wbg_ptr, Yj(ss) ? 16777215 : ss)
+      pY(FF) {
+        Vc.bEtI(this.__wbg_ptr, uc(FF) ? 16777215 : FF)
       }
-      VK(ss) {
-        return pj.UzzF(this.__wbg_ptr, ss) >>> 0
+      fY(FF) {
+        return Vc.QUeq(this.__wbg_ptr, FF) >>> 0
       }
-      iK() {
-        return pj.z0Nm(this.__wbg_ptr) >>> 0
+      eY() {
+        return Vc.ePxG(this.__wbg_ptr) >>> 0
       }
-      FK() {
-        const ss = pj.OKEY(this.__wbg_ptr);
-        if (ss[2]) throw Kj(ss[1]);
-        return 0 !== ss[0]
+      MY() {
+        const FF = Vc.RTPc(this.__wbg_ptr);
+        if (FF[2]) throw kc(FF[1]);
+        return 0 !== FF[0]
       }
-      pK() {
-        return pj.dU8T(this.__wbg_ptr) >>> 0
+      DY() {
+        return Vc.aQlG(this.__wbg_ptr) >>> 0
       }
-      uK() {
-        return pj.jEMO(this.__wbg_ptr) >>> 0
+      LY() {
+        return Vc.kZ1s(this.__wbg_ptr) >>> 0
       }
     }
-    Symbol.dispose && (qs.prototype[Symbol.dispose] = qs.prototype.free);
-    class Ns {
+    Symbol.dispose && (rF.prototype[Symbol.dispose] = rF.prototype.free);
+    class GF {
       __destroy_into_raw() {
-        const ss = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, ms.unregister(this), ss
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, UF.unregister(this), FF
       }
       free() {
-        const ss = this.__destroy_into_raw();
-        pj.bAGr(ss, 0)
+        const FF = this.__destroy_into_raw();
+        Vc.s4Mg(FF, 0)
       }
-      compute(ss, ds, xs, fs) {
-        var Bs = Yj(fs) ? 0 : Nj(fs, pj.YhoZ, pj.JPnO),
-          Gs = uj;
-        const Ys = pj.aS1R(this.__wbg_ptr, ss, Yj(ds) ? Number.MAX_SAFE_INTEGER : ds | 0, xs, Bs, Gs);
-        if (Ys[2]) throw Kj(Ys[1]);
-        return Ys[0] >>> 0
+      compute(FF, cF, IF, KF) {
+        var sF = uc(KF) ? 0 : Gc(KF, Vc.ezFh, Vc.YMTL),
+          AF = tc;
+        const uF = Vc.cMyZ(this.__wbg_ptr, FF, uc(cF) ? Number.MAX_SAFE_INTEGER : cF | 0, IF, sF, AF);
+        if (uF[2]) throw kc(uF[1]);
+        return uF[0] >>> 0
       }
-      JK(ss) {
-        const ds = Nj(ss, pj.YhoZ, pj.JPnO),
-          xs = uj;
-        pj.jVVk(this.__wbg_ptr, ds, xs)
+      GY(FF) {
+        const cF = Gc(FF, Vc.ezFh, Vc.YMTL),
+          IF = tc;
+        Vc.cJ67(this.__wbg_ptr, cF, IF)
       }
-      qK() {
-        return pj.xAfF(this.__wbg_ptr) >>> 0
+      SY() {
+        return Vc.CMJD(this.__wbg_ptr) >>> 0
       }
-      NK() {
-        return pj.yqHn(this.__wbg_ptr) >>> 0
+      VY() {
+        return Vc.qJeN(this.__wbg_ptr) >>> 0
       }
-      gK(ss) {
-        const ds = pj.AQOQ(this.__wbg_ptr, ss);
-        if (ds[2]) throw Kj(ds[1]);
-        return ds[0] >>> 0
+      CY(FF) {
+        const cF = Vc.K8Tj(this.__wbg_ptr, FF);
+        if (cF[2]) throw kc(cF[1]);
+        return cF[0] >>> 0
       }
-      constructor(ss, ds, xs, fs, Bs, Gs) {
-        const Ys = Xj(ss, pj.YhoZ),
-          Xs = uj,
-          rs = qj(ds, pj.YhoZ),
-          Es = uj,
-          qs = rj(xs, pj.YhoZ),
-          Ns = uj,
-          Ks = Ej(fs, pj.YhoZ),
-          ws = uj,
-          Ls = pj.KFZB(Ys, Xs, rs, Es, qs, Ns, Ks, ws, Bs, Gs);
-        if (Ls[2]) throw Kj(Ls[1]);
-        return this.__wbg_ptr = Ls[0], ms.register(this, this.__wbg_ptr, this), this
+      constructor(FF, cF, IF, KF, sF, AF) {
+        const uF = ic(FF, Vc.ezFh),
+          iF = tc,
+          bF = rc(cF, Vc.ezFh),
+          oF = tc,
+          rF = bc(IF, Vc.ezFh),
+          GF = tc,
+          kF = oc(KF, Vc.ezFh),
+          QF = tc,
+          YF = Vc.vyEk(uF, iF, bF, oF, rF, GF, kF, QF, sF, AF);
+        if (YF[2]) throw kc(YF[1]);
+        return this.__wbg_ptr = YF[0], UF.register(this, this.__wbg_ptr, this), this
       }
-      iK() {
-        return pj.p7Eg(this.__wbg_ptr) >>> 0
+      eY() {
+        return Vc.TXK8(this.__wbg_ptr) >>> 0
       }
-      FK() {
-        const ss = pj.SVHX(this.__wbg_ptr);
-        if (ss[2]) throw Kj(ss[1]);
-        return 0 !== ss[0]
+      MY() {
+        const FF = Vc.cbL2(this.__wbg_ptr);
+        if (FF[2]) throw kc(FF[1]);
+        return 0 !== FF[0]
       }
-      pK() {
-        return pj.zRGW(this.__wbg_ptr) >>> 0
+      DY() {
+        return Vc.wc61(this.__wbg_ptr) >>> 0
       }
     }
 
-    function Ks() {
-      const ss = pj.HHXJ();
-      var ds = Ps(ss[0], ss[1]).slice();
-      return pj.PrUY(ss[0], 4 * ss[1], 4), ds
+    function kF() {
+      const FF = Vc.z8dO();
+      var cF = ZF(FF[0], FF[1]).slice();
+      return Vc.EEGx(FF[0], 4 * FF[1], 4), cF
     }
 
-    function ws(ss, ds) {
-      let xs, fs;
+    function QF(FF, cF) {
+      let IF, KF;
       try {
-        const Bs = Xj(ss, pj.YhoZ),
-          Gs = uj,
-          Ys = Nj(ds, pj.YhoZ, pj.JPnO),
-          Xs = uj,
-          rs = pj.C7C1(Bs, Gs, Ys, Xs);
-        return xs = rs[0], fs = rs[1], Ds(rs[0], rs[1])
+        const sF = ic(FF, Vc.ezFh),
+          AF = tc,
+          uF = Gc(cF, Vc.ezFh, Vc.YMTL),
+          iF = tc,
+          bF = Vc.D47h(sF, AF, uF, iF);
+        return IF = bF[0], KF = bF[1], gF(bF[0], bF[1])
       } finally {
-        pj.PrUY(xs, fs, 1)
+        Vc.EEGx(IF, KF, 1)
       }
     }
 
-    function Ls() {
-      const ss = pj.uqLv();
-      var ds = Ps(ss[0], ss[1]).slice();
-      return pj.PrUY(ss[0], 4 * ss[1], 4), ds
+    function YF() {
+      const FF = Vc.QBSm();
+      var cF = ZF(FF[0], FF[1]).slice();
+      return Vc.EEGx(FF[0], 4 * FF[1], 4), cF
     }
 
-    function Vs(ss) {
-      return 0 !== pj.JLzV(ss)
+    function zF(FF) {
+      return 0 !== Vc.pfRl(FF)
     }
 
-    function Fs(ss, ds) {
-      const xs = Nj(ss, pj.YhoZ, pj.JPnO),
-        fs = uj,
-        Bs = pj.NQce(xs, fs, ds);
-      if (Bs[1]) throw Kj(Bs[0])
+    function BF(FF, cF) {
+      const IF = Gc(FF, Vc.ezFh, Vc.YMTL),
+        KF = tc,
+        sF = Vc.hJHd(IF, KF, cF);
+      if (sF[1]) throw kc(sF[0])
     }
 
-    function is() {
-      pj.n9wh()
+    function JF() {
+      Vc.kkXf()
     }
 
-    function Os() {
-      return pj.NMWn() >>> 0
+    function SF() {
+      return Vc.Zqlh() >>> 0
     }
 
-    function ps(ss) {
-      return 0 !== pj.wpzg(ss)
+    function VF(FF) {
+      return 0 !== Vc.nmr7(FF)
     }
 
-    function us(ss) {
-      return 0 !== pj.Lj4z(ss)
+    function tF(FF) {
+      return 0 !== Vc.EII9(FF)
     }
 
-    function gs(ss) {
-      pj.tuPq(ss)
+    function RF(FF) {
+      Vc.v8JO(FF)
     }
 
-    function es() {
-      return pj.lya3() >>> 0
+    function pF() {
+      return Vc.hWFX() >>> 0
     }
 
-    function Rs() {
-      return pj.M9pG() >>> 0
+    function fF() {
+      return Vc.r3KO() >>> 0
     }
 
-    function Ss() {
-      return 0 !== pj.AEiy()
+    function MF() {
+      return 0 !== Vc.uQXH()
     }
 
-    function bs() {
-      const ss = pj.QjsE();
-      var ds = Ps(ss[0], ss[1]).slice();
-      return pj.PrUY(ss[0], 4 * ss[1], 4), ds
+    function eF() {
+      const FF = Vc.Z5i3();
+      var cF = ZF(FF[0], FF[1]).slice();
+      return Vc.EEGx(FF[0], 4 * FF[1], 4), cF
     }
 
-    function Ws() {
-      const ss = pj.Oh7x();
-      var ds = Ps(ss[0], ss[1]).slice();
-      return pj.PrUY(ss[0], 4 * ss[1], 4), ds
+    function DF() {
+      const FF = Vc.cd5s();
+      var cF = ZF(FF[0], FF[1]).slice();
+      return Vc.EEGx(FF[0], 4 * FF[1], 4), cF
     }
 
-    function cs() {
-      const ss = pj.knYu();
-      var ds = Ps(ss[0], ss[1]).slice();
-      return pj.PrUY(ss[0], 4 * ss[1], 4), ds
+    function LF() {
+      const FF = Vc.wqDj();
+      var cF = ZF(FF[0], FF[1]).slice();
+      return Vc.EEGx(FF[0], 4 * FF[1], 4), cF
     }
 
-    function Hs() {
-      return pj.FjRq() >>> 0
+    function CF() {
+      return Vc.qlUl() >>> 0
     }
 
-    function vs() {
-      pj.REfV()
+    function xF() {
+      Vc.WbGG()
     }
 
-    function Us() {
-      let ss, ds;
+    function aF() {
+      let FF, cF;
       try {
-        const xs = pj.PsFm();
-        return ss = xs[0], ds = xs[1], Ds(xs[0], xs[1])
+        const IF = Vc.kpCk();
+        return FF = IF[0], cF = IF[1], gF(IF[0], IF[1])
       } finally {
-        pj.PrUY(ss, ds, 1)
+        Vc.EEGx(FF, cF, 1)
       }
     }
 
-    function Ts(ss) {
-      pj.MKKp(Is(ss))
+    function qF(FF) {
+      Vc.SwCN(hF(FF))
     }
 
-    function ys() {
+    function PF() {
       return {
         __proto__: null,
-        AAEq: {
+        kfZm: {
           __proto__: null,
-          S7X9: function(ss, ds) {
-            return Is(Error(Ds(ss, ds)))
+          pnw6: function(FF, cF) {
+            return hF(Error(gF(FF, cF)))
           },
-          aVPa: function(ss, ds) {
-            throw new Error(Ds(ss, ds))
+          I2kn: function(FF, cF) {
+            throw new Error(gF(FF, cF))
           },
-          FcdR: function(ss) {
-            Jj(ss).call()
+          Gc1e: function(FF) {
+            Kc(FF).call()
           },
-          DuMy: function(ss, ds) {
-            console.error(Ds(ss, ds))
+          Rm3n: function(FF, cF) {
+            console.error(gF(FF, cF))
           },
-          QnKp: function() {
+          aPcZ: function() {
             return performance.now()
           },
-          g8gO: function(ss) {
-            Kj(ss)
+          sGj3: function(FF) {
+            kc(FF)
           }
         }
       }
     }
-    Symbol.dispose && (Ns.prototype[Symbol.dispose] = Ns.prototype.free);
-    const Zs = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (GF.prototype[Symbol.dispose] = GF.prototype.free);
+    const TF = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((ss => pj.pNse(ss, 1))),
-      Cs = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((FF => Vc.zaLP(FF, 1))),
+      dF = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((ss => pj.ahFo(ss, 1))),
-      As = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((FF => Vc.pjvt(FF, 1))),
+      XF = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((ss => pj.EeB4(ss, 1))),
-      zs = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((FF => Vc.APjy(FF, 1))),
+      yF = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((ss => pj.I0b7(ss, 1))),
-      as = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((FF => Vc.bEzB(FF, 1))),
+      lF = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((ss => pj.Ga3i(ss, 1))),
-      ls = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((FF => Vc.xAdI(FF, 1))),
+      HF = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((ss => pj.Iqbb(ss, 1))),
-      os = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((FF => Vc.qjUx(FF, 1))),
+      OF = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((ss => pj.UYGZ(ss, 1))),
-      ms = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((FF => Vc.cUkw(FF, 1))),
+      UF = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((ss => pj.bAGr(ss, 1)));
+      } : new FinalizationRegistry((FF => Vc.s4Mg(FF, 1)));
 
-    function Is(ss) {
-      Gj === Bj.length && Bj.push(Bj.length + 1);
-      const ds = Gj;
-      return Gj = Bj[ds], Bj[ds] = ss, ds
+    function hF(FF) {
+      Ac === sc.length && sc.push(sc.length + 1);
+      const cF = Ac;
+      return Ac = sc[cF], sc[cF] = FF, cF
     }
 
-    function Qs(ss, ds) {
-      if (!(ss instanceof ds)) throw new Error(`expected instance of ${ds.name}`)
+    function mF(FF, cF) {
+      if (!(FF instanceof cF)) throw new Error(`expected instance of ${cF.name}`)
     }
 
-    function ks(ss, ds) {
-      return ss >>>= 0, ts().subarray(ss / 8, ss / 8 + ds)
+    function nF(FF, cF) {
+      return FF >>>= 0, wF().subarray(FF / 8, FF / 8 + cF)
     }
 
-    function Ps(ss, ds) {
-      return ss >>>= 0, dj().subarray(ss / 4, ss / 4 + ds)
+    function ZF(FF, cF) {
+      return FF >>>= 0, Fc().subarray(FF / 4, FF / 4 + cF)
     }
 
-    function ns(ss, ds) {
-      return ss >>>= 0, fj().subarray(ss / 1, ss / 1 + ds)
+    function jF(FF, cF) {
+      return FF >>>= 0, Ic().subarray(FF / 1, FF / 1 + cF)
     }
-    let Ms = null;
+    let NF = null;
 
-    function ts() {
-      return null !== Ms && 0 !== Ms.byteLength || (Ms = new Float64Array(pj.memory.buffer)), Ms
+    function wF() {
+      return null !== NF && 0 !== NF.byteLength || (NF = new Float64Array(Vc.memory.buffer)), NF
     }
-    let hs = null;
+    let EF = null;
 
-    function Ds(ss, ds) {
-      return function(ss, ds) {
-        Vj += ds, Vj >= Lj && (wj = new TextDecoder("utf-8", {
+    function gF(FF, cF) {
+      return function(FF, cF) {
+        zc += cF, zc >= Yc && (Qc = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), wj.decode(), Vj = ds);
-        return wj.decode(fj().subarray(ss, ss + ds))
-      }(ss >>> 0, ds)
+        }), Qc.decode(), zc = cF);
+        return Qc.decode(Ic().subarray(FF, FF + cF))
+      }(FF >>> 0, cF)
     }
-    let sj = null;
-    let jj = null;
+    let WF = null;
+    let vF = null;
 
-    function dj() {
-      return null !== jj && 0 !== jj.byteLength || (jj = new Uint32Array(pj.memory.buffer)), jj
+    function Fc() {
+      return null !== vF && 0 !== vF.byteLength || (vF = new Uint32Array(Vc.memory.buffer)), vF
     }
-    let xj = null;
+    let cc = null;
 
-    function fj() {
-      return null !== xj && 0 !== xj.byteLength || (xj = new Uint8Array(pj.memory.buffer)), xj
-    }
-
-    function Jj(ss) {
-      return Bj[ss]
-    }
-    let Bj = new Array(1024).fill(void 0);
-    Bj.push(void 0, null, !0, !1);
-    let Gj = Bj.length;
-
-    function Yj(ss) {
-      return void 0 === ss || null === ss
+    function Ic() {
+      return null !== cc && 0 !== cc.byteLength || (cc = new Uint8Array(Vc.memory.buffer)), cc
     }
 
-    function Xj(ss, ds) {
-      const xs = ds(2 * ss.length, 2) >>> 0;
-      return (null !== sj && 0 !== sj.byteLength || (sj = new Uint16Array(pj.memory.buffer)), sj).set(ss, xs / 2), uj = ss.length, xs
+    function Kc(FF) {
+      return sc[FF]
+    }
+    let sc = new Array(1024).fill(void 0);
+    sc.push(void 0, null, !0, !1);
+    let Ac = sc.length;
+
+    function uc(FF) {
+      return void 0 === FF || null === FF
     }
 
-    function rj(ss, ds) {
-      const xs = ds(4 * ss.length, 4) >>> 0;
-      return dj().set(ss, xs / 4), uj = ss.length, xs
+    function ic(FF, cF) {
+      const IF = cF(2 * FF.length, 2) >>> 0;
+      return (null !== WF && 0 !== WF.byteLength || (WF = new Uint16Array(Vc.memory.buffer)), WF).set(FF, IF / 2), tc = FF.length, IF
     }
 
-    function Ej(ss, ds) {
-      const xs = ds(1 * ss.length, 1) >>> 0;
-      return fj().set(ss, xs / 1), uj = ss.length, xs
+    function bc(FF, cF) {
+      const IF = cF(4 * FF.length, 4) >>> 0;
+      return Fc().set(FF, IF / 4), tc = FF.length, IF
     }
 
-    function qj(ss, ds) {
-      const xs = ds(8 * ss.length, 8) >>> 0;
-      return ts().set(ss, xs / 8), uj = ss.length, xs
+    function oc(FF, cF) {
+      const IF = cF(1 * FF.length, 1) >>> 0;
+      return Ic().set(FF, IF / 1), tc = FF.length, IF
     }
 
-    function Nj(ss, ds, xs) {
-      if (void 0 === xs) {
-        const xs = Fj.encode(ss),
-          fs = ds(xs.length, 1) >>> 0;
-        return fj().subarray(fs, fs + xs.length).set(xs), uj = xs.length, fs
+    function rc(FF, cF) {
+      const IF = cF(8 * FF.length, 8) >>> 0;
+      return wF().set(FF, IF / 8), tc = FF.length, IF
+    }
+
+    function Gc(FF, cF, IF) {
+      if (void 0 === IF) {
+        const IF = Bc.encode(FF),
+          KF = cF(IF.length, 1) >>> 0;
+        return Ic().subarray(KF, KF + IF.length).set(IF), tc = IF.length, KF
       }
-      let fs = ss.length,
-        Bs = ds(fs, 1) >>> 0;
-      const Gs = fj();
-      let Ys = 0;
-      for (; Ys < fs; Ys++) {
-        const ds = ss.charCodeAt(Ys);
-        if (ds > 127) break;
-        Gs[Bs + Ys] = ds
+      let KF = FF.length,
+        sF = cF(KF, 1) >>> 0;
+      const AF = Ic();
+      let uF = 0;
+      for (; uF < KF; uF++) {
+        const cF = FF.charCodeAt(uF);
+        if (cF > 127) break;
+        AF[sF + uF] = cF
       }
-      if (Ys !== fs) {
-        0 !== Ys && (ss = ss.slice(Ys)), Bs = xs(Bs, fs, fs = Ys + 3 * ss.length, 1) >>> 0;
-        const ds = fj().subarray(Bs + Ys, Bs + fs);
-        Ys += Fj.encodeInto(ss, ds).written, Bs = xs(Bs, fs, Ys, 1) >>> 0
+      if (uF !== KF) {
+        0 !== uF && (FF = FF.slice(uF)), sF = IF(sF, KF, KF = uF + 3 * FF.length, 1) >>> 0;
+        const cF = Ic().subarray(sF + uF, sF + KF);
+        uF += Bc.encodeInto(FF, cF).written, sF = IF(sF, KF, uF, 1) >>> 0
       }
-      return uj = Ys, Bs
+      return tc = uF, sF
     }
 
-    function Kj(ss) {
-      const ds = Jj(ss);
-      return function(ss) {
-        ss < 1028 || (Bj[ss] = Gj, Gj = ss)
-      }(ss), ds
+    function kc(FF) {
+      const cF = Kc(FF);
+      return function(FF) {
+        FF < 1028 || (sc[FF] = Ac, Ac = FF)
+      }(FF), cF
     }
-    let wj = new TextDecoder("utf-8", {
+    let Qc = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    wj.decode();
-    const Lj = 2146435072;
-    let Vj = 0;
-    const Fj = new TextEncoder;
-    "encodeInto" in Fj || (Fj.encodeInto = function(ss, ds) {
-      const xs = Fj.encode(ss);
-      return ds.set(xs), {
-        read: ss.length,
-        written: xs.length
+    Qc.decode();
+    const Yc = 2146435072;
+    let zc = 0;
+    const Bc = new TextEncoder;
+    "encodeInto" in Bc || (Bc.encodeInto = function(FF, cF) {
+      const IF = Bc.encode(FF);
+      return cF.set(IF), {
+        read: FF.length,
+        written: IF.length
       }
     });
-    let ij, Oj, pj, uj = 0;
+    let Jc, Sc, Vc, tc = 0;
 
-    function gj(ss, ds) {
-      return Oj = ss, pj = ss.exports, ij = ds, Ms = null, hs = null, sj = null, jj = null, xj = null, pj.qMjj(), pj
+    function Rc(FF, cF) {
+      return Sc = FF, Vc = FF.exports, Jc = cF, NF = null, EF = null, WF = null, vF = null, cc = null, Vc.BerK(), Vc
     }
 
-    function ej(ss) {
-      if (void 0 !== pj) return pj;
-      void 0 !== ss && (Object.getPrototypeOf(ss) === Object.prototype ? ({
-        module: ss
-      } = ss) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const ds = ys();
-      ss instanceof WebAssembly.Module || (ss = new WebAssembly.Module(ss));
-      return gj(new WebAssembly.Instance(ss, ds), ss)
+    function pc(FF) {
+      if (void 0 !== Vc) return Vc;
+      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
+        module: FF
+      } = FF) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const cF = PF();
+      FF instanceof WebAssembly.Module || (FF = new WebAssembly.Module(FF));
+      return Rc(new WebAssembly.Instance(FF, cF), FF)
     }
-    async function Rj(ss) {
-      if (void 0 !== pj) return pj;
-      void 0 !== ss && (Object.getPrototypeOf(ss) === Object.prototype ? ({
-        module_or_path: ss
-      } = ss) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const ds = ys();
-      ("string" === typeof ss || "function" === typeof Request && ss instanceof Request || "function" === typeof URL && ss instanceof URL) && (ss = fetch(ss));
+    async function fc(FF) {
+      if (void 0 !== Vc) return Vc;
+      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
+        module_or_path: FF
+      } = FF) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const cF = PF();
+      ("string" === typeof FF || "function" === typeof Request && FF instanceof Request || "function" === typeof URL && FF instanceof URL) && (FF = fetch(FF));
       const {
-        instance: xs,
-        module: fs
-      } = await async function(ss, ds) {
-        if ("function" === typeof Response && ss instanceof Response) {
-          if (!ss.ok) throw new Error(`failed to fetch Wasm: ${ss.status} ${ss.statusText} fetching '${ss.url}'`);
+        instance: IF,
+        module: KF
+      } = await async function(FF, cF) {
+        if ("function" === typeof Response && FF instanceof Response) {
+          if (!FF.ok) throw new Error(`failed to fetch Wasm: ${FF.status} ${FF.statusText} fetching '${FF.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(ss, ds)
-          } catch (xs) {
-            if (! function(ss) {
-                switch (ss) {
+            return await WebAssembly.instantiateStreaming(FF, cF)
+          } catch (IF) {
+            if (! function(FF) {
+                switch (FF) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(ss.type) || "application/wasm" === ss.headers.get("Content-Type")) throw xs;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", xs)
+              }(FF.type) || "application/wasm" === FF.headers.get("Content-Type")) throw IF;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", IF)
           }
-          const fs = await ss.arrayBuffer();
-          return await WebAssembly.instantiate(fs, ds)
+          const KF = await FF.arrayBuffer();
+          return await WebAssembly.instantiate(KF, cF)
         } {
-          const xs = await WebAssembly.instantiate(ss, ds);
-          return xs instanceof WebAssembly.Instance ? {
-            instance: xs,
-            module: ss
-          } : xs
+          const IF = await WebAssembly.instantiate(FF, cF);
+          return IF instanceof WebAssembly.Instance ? {
+            instance: IF,
+            module: FF
+          } : IF
         }
-      }(await ss, ds);
-      return gj(xs, fs)
+      }(await FF, cF);
+      return Rc(IF, KF)
     }
   },
-  38897: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Ys,
-      e: () => Xs,
-      f: () => rs
+  38758: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => uF,
+      e: () => iF,
+      f: () => bF
     });
-    var fs = xs(38899),
-      Bs = xs(2822),
-      Gs = xs(38903);
-    const Ys = {
-      name: Bs.d,
-      url: () => new xs.U(xs(38920)),
-      init: fs.default,
-      bindings: fs
+    var KF = IF(38762),
+      sF = IF(2727),
+      AF = IF(38770);
+    const uF = {
+      name: sF.c,
+      url: () => new IF.U(IF(38779)),
+      init: KF.default,
+      bindings: KF
     };
 
-    function Xs() {
-      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ys,
-        ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ys,
-        xs = arguments.length > 2 ? arguments[2] : void 0;
-      return (0, Gs.t)(ss, ds, xs)
+    function iF() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF,
+        cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uF,
+        IF = arguments.length > 2 ? arguments[2] : void 0;
+      return (0, AF.q)(FF, cF, IF)
     }
 
-    function rs(ss) {
-      return (0, Bs.L)((() => ss), fs, Ys)
+    function bF(FF) {
+      return (0, sF.J)((() => FF), KF, uF)
     }
   },
-  38887: (ss, ds, xs) => {
-    function fs(ss, ds) {
-      return new Error(`${ss}: ${ds instanceof Error?`${ds.name}: ${ds.message}`:String(ds)}`, {
-        cause: ds
+  38752: (FF, cF, IF) => {
+    function KF(FF, cF) {
+      return new Error(`${FF}: ${cF instanceof Error?`${cF.name}: ${cF.message}`:String(cF)}`, {
+        cause: cF
       })
     }
-    xs.d(ds, {
-      b: () => fs
+    IF.d(cF, {
+      d: () => KF
     })
   },
-  38881: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Ys,
-      g: () => rs
+  38750: (FF, cF, IF) => {
+    IF.d(cF, {
+      b: () => uF,
+      f: () => bF
     });
-    var fs = xs(2827),
-      Bs = xs(8398),
-      Gs = xs(38887);
+    var KF = IF(2729),
+      sF = IF(8427),
+      AF = IF(38752);
 
-    function Ys() {
-      return new URL(new xs.U(xs(38893)).href, globalThis.location?.href).href
+    function uF() {
+      return new URL(new IF.U(IF(38756)).href, globalThis.location?.href).href
     }
-    let Xs = null;
+    let iF = null;
 
-    function rs() {
-      return Xs ??= (async () => (0, fs.J)(new URL(Ys()), (0, Bs.e)("bloxd_wasm_textures")))().catch((ss => {
-        throw (0, Gs.b)((0, fs.N)(ss), ss)
-      })), Xs
+    function bF() {
+      return iF ??= (async () => (0, KF.E)(new URL(uF()), (0, sF.d)("bloxd_wasm_textures")))().catch((FF => {
+        throw (0, AF.d)((0, KF.H)(FF), FF)
+      })), iF
     }
   },
-  38865: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => fs,
-      i: () => Gs,
-      j: () => rs,
-      k: () => Ys,
-      n: () => Bs
+  38735: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => KF,
+      h: () => AF,
+      l: () => bF,
+      m: () => uF,
+      n: () => sF
     });
-    const fs = /^alloc_failed (\d+) bytes$/;
+    const KF = /^alloc_failed (\d+) bytes$/;
 
-    function Bs(ss, ds) {
-      return Gs(ss, ds) ? `trap=alloc_failed ${ds} bytes` : `trap=${ss}`
+    function sF(FF, cF) {
+      return AF(FF, cF) ? `trap=alloc_failed ${cF} bytes` : `trap=${FF}`
     }
 
-    function Gs(ss, ds) {
-      return "unreachable" === ss && ds > 0
+    function AF(FF, cF) {
+      return "unreachable" === FF && cF > 0
     }
 
-    function Ys(ss, ds, xs) {
-      const fs = function(ss) {
-        return ss instanceof WebAssembly.RuntimeError ? /unreachable/i.test(ss.message) ? "unreachable" : /out of bounds/i.test(ss.message) ? "out_of_bounds" : "runtime_error" : (ss instanceof RangeError || ss instanceof Error && "InternalError" === ss.name) && /call stack|recursion/i.test(ss.message) ? "stack_overflow" : "js_error"
-      }(ss);
-      if ("unreachable" !== fs) return {
-        kind: fs,
+    function uF(FF, cF, IF) {
+      const KF = function(FF) {
+        return FF instanceof WebAssembly.RuntimeError ? /unreachable/i.test(FF.message) ? "unreachable" : /out of bounds/i.test(FF.message) ? "out_of_bounds" : "runtime_error" : (FF instanceof RangeError || FF instanceof Error && "InternalError" === FF.name) && /call stack|recursion/i.test(FF.message) ? "stack_overflow" : "js_error"
+      }(FF);
+      if ("unreachable" !== KF) return {
+        kind: KF,
         panic: null,
         refusedBytes: 0
       };
-      const Bs = ds(),
-        Gs = xs();
+      const sF = cF(),
+        AF = IF();
       return {
-        kind: fs,
-        panic: Gs > 0 ? null : Bs,
-        refusedBytes: Gs
+        kind: KF,
+        panic: AF > 0 ? null : sF,
+        refusedBytes: AF
       }
     }
-    const Xs = 300;
+    const iF = 300;
 
-    function rs(ss) {
-      return ss.replace(/\s*\n\s*/g, " / ").slice(0, Xs)
+    function bF(FF) {
+      return FF.replace(/\s*\n\s*/g, " / ").slice(0, iF)
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,411 +1,470 @@
 export const id = 276;
 export const ids = [276];
 export const modules = {
-  39366: (ss, ds, xs) => {
-    xs.d(ds, {
-      d: () => cs
+  44353: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => bF,
+      g: () => iF
     });
-    var fs = xs(66),
-      Bs = xs(1311),
-      Gs = xs.n(Bs),
-      Ys = xs(39378),
-      Xs = xs(39389),
-      rs = xs(39395),
-      Es = xs(39369);
-    const qs = new Map;
+    var KF = IF(39241),
+      sF = IF(1393),
+      AF = IF(39262),
+      uF = IF(1490);
 
-    function Ns(ss) {
-      const ds = `${ss.palette.join(",")}|${ss.pixels}`;
-      let xs = qs.get(ds);
-      if (void 0 === xs) {
-        const fs = document.createElement("canvas");
-        fs.width = Es.g, fs.height = Es.g;
-        const Bs = fs.getContext("2d");
-        (0, Ys.e)(ss).forEach(((ss, ds) => {
-          null !== ss && (Bs.fillStyle = ss, Bs.fillRect(ds % Es.g, Math.floor(ds / Es.g), 1, 1))
-        })), xs = fs.toDataURL(), qs.set(ds, xs)
-      }
-      return xs
-    }
-    var Ks = xs(39387);
-    const ws = new Map(Ks.d.map((ss => {
-        let {
-          set: ds,
-          loadIcons: xs
-        } = ss;
-        return [ds.scope, xs]
-      }))),
-      Ls = new Map;
-
-    function Vs(ss) {
-      return ws.has(ss)
+    function iF(FF) {
+      return `AchievementDifficulty-${FF}`
     }
 
-    function Fs(ss) {
-      const ds = ws.get(ss);
-      if (!ds) return Promise.resolve(null);
-      let xs = Ls.get(ss);
-      return xs || (xs = ds().catch((ds => (console.error(`Failed to load achievement icons for ${ss}`, ds), Ls.delete(ss), null))), Ls.set(ss, xs)), xs
+    function bF(FF) {
+      let {
+        difficulty: cF,
+        labelShown: IF = !0
+      } = FF;
+      const {
+        t: bF
+      } = (0, sF.F)(), oF = KF.e.indexOf(cF) + 1;
+      return (0, uF.jsxs)("span", {
+        className: `AchievementDifficultyPips ${iF(cF)}`,
+        children: [(0, uF.jsx)("span", {
+          className: "AchievementDifficultyPipRow",
+          "aria-hidden": !0,
+          children: KF.e.map(((FF, cF) => (0, uF.jsx)("span", {
+            className: cF < oF ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, FF)))
+        }), (0, uF.jsx)("span", {
+          className: IF ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, AF.j)(bF, cF)
+        })]
+      })
     }
-    const is = new Map([
-      [Es._, () => xs.e(342).then((() => xs(53964))).then((ss => ss.default))]
+  },
+  39237: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => JF
+    });
+    var KF = IF(83),
+      sF = IF(1294),
+      AF = IF.n(sF),
+      uF = IF(39247),
+      iF = IF(39251),
+      bF = IF(39241);
+    const oF = new Map([
+      [bF.ab, () => IF.e(341).then((() => IF(53856))).then((FF => FF.default))]
     ]);
+    var rF = IF(1625),
+      GF = IF(1490);
+    const kF = new Map;
 
-    function Os(ss) {
-      return "svg" in ss
-    }
-    var ps = xs(1676),
-      us = xs(1518);
-    const gs = (0, Ys.f)({
-        palette: {
-          a: "#b9bdc8",
-          b: "#8a8f9e",
-          c: "#5d6272"
-        },
-        grid: ["..aa..", ".aabb.", "aabbbc", ".abbc.", "..bc..", "..cc.."]
-      }),
-      es = new Map;
-
-    function Rs(ss) {
-      var ds;
-      const [xs, Bs] = (0, fs.useState)(null);
-      return (0, fs.useEffect)((() => {
-        if (null === ss || es.has(ss) || ! function(ss) {
-            return Vs(ss) || is.has(ss)
-          }(ss)) return;
-        let ds = !0;
-        return async function(ss) {
-          const ds = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : is).get(ss),
-            [xs, fs] = await Promise.all([Fs(ss), ds ? ds().catch((ds => (console.error(`Failed to load achievement art for ${ss}`, ds), null))) : null]);
-          if (ds && !fs || Vs(ss) && !xs) return null;
-          if (!fs) return xs;
-          const Bs = {
-            ...xs
-          };
-          for (const Gs of Object.keys(fs)) Bs[Gs] = {
-            svg: fs[Gs]
-          };
-          return Bs
-        }(ss).then((xs => {
-          null !== xs && (es.set(ss, xs), ds && Bs({
-            scope: ss,
-            art: xs
+    function QF(FF) {
+      var cF;
+      const [IF, sF] = (0, KF.useState)(null);
+      return (0, KF.useEffect)((() => {
+        if (null === FF || kF.has(FF) || ! function(FF) {
+            return oF.has(FF)
+          }(FF)) return;
+        let cF = !0;
+        return async function(FF) {
+          const cF = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : oF).get(FF);
+          return cF ? cF().catch((cF => (console.error(`Failed to load achievement art for ${FF}`, cF), null))) : null
+        }(FF).then((IF => {
+          null !== IF && (kF.set(FF, IF), cF && sF({
+            scope: FF,
+            art: IF
           }))
         })), () => {
-          ds = !1
+          cF = !1
         }
-      }), [ss]), null === ss ? null : (null === xs || void 0 === xs ? void 0 : xs.scope) === ss ? xs.art : null !== (ds = es.get(ss)) && void 0 !== ds ? ds : null
+      }), [FF]), null === FF ? null : (null === IF || void 0 === IF ? void 0 : IF.scope) === FF ? IF.art : null !== (cF = kF.get(FF)) && void 0 !== cF ? cF : null
     }
-    const Ss = 128;
-    let bs = 0;
+    const YF = 128;
+    let zF = 0;
 
-    function Ws(ss) {
+    function BF(FF) {
       let {
-        src: ds,
-        silhouette: xs
-      } = ss;
-      const [Bs] = (0, fs.useState)((() => bs++)), Gs = `AchievementArtOutline${Bs}${xs?"Silhouette":""}`;
-      return (0, us.jsxs)("svg", {
-        className: "AchievementIconArt AchievementIconVector",
+        src: cF,
+        silhouette: IF
+      } = FF;
+      const [sF] = (0, KF.useState)((() => zF++)), [AF, uF] = (0, KF.useState)(!1);
+      if (AF) return null;
+      const iF = `AchievementArtOutline${sF}${IF?"Silhouette":""}`;
+      return (0, GF.jsxs)("svg", {
+        className: "AchievementIconArt",
         viewBox: "-8 -8 144 144",
-        children: [(0, us.jsxs)("filter", {
-          id: Gs,
+        children: [(0, GF.jsxs)("filter", {
+          id: iF,
           colorInterpolationFilters: "sRGB",
-          children: [(0, us.jsx)("feComponentTransfer", {
-            in: xs ? "SourceAlpha" : "SourceGraphic",
+          children: [(0, GF.jsx)("feComponentTransfer", {
+            in: IF ? "SourceAlpha" : "SourceGraphic",
             result: "art",
-            children: (0, us.jsx)("feFuncA", {
+            children: (0, GF.jsx)("feFuncA", {
               type: "table",
               tableValues: "0 1 1 1"
             })
-          }), (0, us.jsx)("feMorphology", {
+          }), (0, GF.jsx)("feMorphology", {
             in: "SourceAlpha",
             operator: "dilate",
             radius: 8,
             result: "outline"
-          }), xs ? (0, us.jsxs)(us.Fragment, {
-            children: [(0, us.jsx)("feComposite", {
+          }), IF ? (0, GF.jsxs)(GF.Fragment, {
+            children: [(0, GF.jsx)("feComposite", {
               in: "outline",
               in2: "art",
               operator: "out",
               result: "ring"
-            }), (0, us.jsx)("feComponentTransfer", {
+            }), (0, GF.jsx)("feComponentTransfer", {
               in: "art",
-              children: (0, us.jsx)("feFuncA", {
+              children: (0, GF.jsx)("feFuncA", {
                 type: "linear",
                 slope: .55
               })
-            }), (0, us.jsx)("feComposite", {
+            }), (0, GF.jsx)("feComposite", {
               in2: "ring",
               operator: "over"
             })]
-          }) : (0, us.jsx)("feComposite", {
+          }) : (0, GF.jsx)("feComposite", {
             in: "art",
             in2: "outline",
             operator: "over"
           })]
-        }, Gs), (0, us.jsx)("image", {
-          href: ds,
-          width: Ss,
-          height: Ss,
-          filter: `url(#${Gs})`
+        }, iF), (0, GF.jsx)("image", {
+          href: cF,
+          width: YF,
+          height: YF,
+          filter: `url(#${iF})`,
+          onError: () => {
+            uF(!0)
+          }
         })]
       })
     }
-    const cs = (0, fs.memo)((function(ss) {
-      var ds;
+    const JF = (0, KF.memo)((function(FF) {
       let {
-        scope: xs,
-        id: fs,
-        locked: Bs,
-        hidden: Ys = !1,
-        lockBadge: Es = !0,
-        className: qs
-      } = ss;
-      const Ks = Rs(Ys ? null : xs),
-        ws = null !== (ds = Ks && Object.hasOwn(Ks, fs) ? Ks[fs] : null) && void 0 !== ds ? ds : gs,
-        Ls = Ys ? null : function(ss, ds) {
-          var xs, fs;
-          return null !== (xs = null === (fs = Xs.f.getDefinition((0, rs.c)(ss, ds))) || void 0 === fs ? void 0 : fs.category) && void 0 !== xs ? xs : null
-        }(xs, fs);
-      return (0, us.jsxs)("span", {
-        className: Gs()("AchievementIcon", Ls && `AchievementTile-${Ls}`, qs, {
-          AchievementIconLocked: Bs
+        scope: cF,
+        id: IF,
+        locked: KF,
+        hidden: sF = !1,
+        lockBadge: bF = !0,
+        className: oF
+      } = FF;
+      const kF = QF(sF ? null : cF),
+        YF = kF && Object.hasOwn(kF, IF) ? kF[IF] : null,
+        zF = sF ? null : function(FF, cF) {
+          var IF, KF;
+          return null !== (IF = null === (KF = uF.e.getDefinition((0, iF.d)(FF, cF))) || void 0 === KF ? void 0 : KF.category) && void 0 !== IF ? IF : null
+        }(cF, IF);
+      return (0, GF.jsxs)("span", {
+        className: AF()("AchievementIcon", zF && `AchievementTile-${zF}`, oF, {
+          AchievementIconLocked: KF
         }),
         "aria-hidden": "true",
-        children: [(0, us.jsxs)("span", {
+        children: [(0, GF.jsxs)("span", {
           className: "AchievementIconFace",
-          children: [Ys && (0, us.jsx)("span", {
+          children: [sF && (0, GF.jsx)("span", {
             className: "AchievementIconSecretMark",
             children: "?"
-          }), !Ys && (Os(ws) ? (0, us.jsx)(Ws, {
-            src: ws.svg,
-            silhouette: Bs
-          }) : (0, us.jsx)("img", {
-            className: "AchievementIconArt AchievementIconPixels",
-            src: Ns(ws),
-            alt: "",
-            draggable: !1
-          }))]
-        }), Bs && Es && (0, us.jsx)("span", {
+          }), null !== YF && (0, GF.jsx)(BF, {
+            src: YF,
+            silhouette: KF
+          }, YF)]
+        }), KF && bF && (0, GF.jsx)("span", {
           className: "AchievementIconLockBadge",
-          children: (0, us.jsx)(ps.e, {
+          children: (0, GF.jsx)(rF.b, {
             name: "lock"
           })
         })]
       })
     }))
   },
-  39398: (ss, ds, xs) => {
-    xs.d(ds, {
-      C: () => ws,
-      F: () => Xs,
-      J: () => qs,
-      K: () => Ns,
-      N: () => Es,
-      Q: () => es,
-      b: () => Os,
-      c: () => ps,
-      g: () => Vs,
-      j: () => Ks,
-      n: () => gs,
-      p: () => Fs,
-      s: () => is,
-      t: () => Ys,
-      v: () => Ls,
-      y: () => us
+  44372: (FF, cF, IF) => {
+    IF.d(cF, {
+      b: () => iF
     });
-    var fs = xs(1898),
-      Bs = xs(39395),
-      Gs = xs(39369);
+    var KF = IF(1294),
+      sF = IF.n(KF),
+      AF = IF(1393),
+      uF = IF(1490);
 
-    function Ys(ss, ds) {
-      return ss(`achievements:set_${ds}`)
+    function iF(FF) {
+      let {
+        value: cF,
+        target: IF,
+        compact: KF = !1
+      } = FF;
+      const {
+        t: iF,
+        selectedLanguage: bF
+      } = (0, AF.F)(), oF = iF("achievements:progress", {
+        value: cF.toLocaleString(bF.code),
+        target: IF.toLocaleString(bF.code)
+      });
+      return (0, uF.jsxs)("div", {
+        className: sF()("AchievementProgress", {
+          Compact: KF
+        }),
+        children: [(0, uF.jsx)("div", {
+          className: "AchievementProgressBar",
+          role: "progressbar",
+          "aria-valuemin": 0,
+          "aria-valuemax": IF,
+          "aria-valuenow": cF,
+          "aria-valuetext": oF,
+          children: (0, uF.jsx)("div", {
+            className: "AchievementProgressBarFill",
+            style: {
+              width: `${Math.min(100,100*cF/IF)}%`
+            }
+          })
+        }), (0, uF.jsx)("span", {
+          className: "AchievementProgressLabel",
+          children: oF
+        })]
+      })
+    }
+  },
+  44323: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => GF,
+      g: () => oF,
+      h: () => QF
+    });
+    var KF = IF(83),
+      sF = IF(44299);
+
+    function AF(FF) {
+      let {
+        achRarities: cF
+      } = FF;
+      return new Map(Object.entries(cF).map((FF => {
+        let [cF, {
+          achPercent: IF,
+          achTier: KF
+        }] = FF;
+        return [cF, {
+          percent: IF,
+          tier: KF
+        }]
+      })))
+    }
+    var uF = IF(1756),
+      iF = IF(1322),
+      bF = IF(26);
+
+    function oF() {
+      const [FF, cF] = (0, KF.useState)((() => sF.achievementClientState.getSnapshot()));
+      return (0, KF.useEffect)((() => (cF(sF.achievementClientState.getSnapshot()), sF.achievementClientState.subscribe((() => {
+        cF(sF.achievementClientState.getSnapshot())
+      })))), []), FF
+    }
+    const rF = new class {
+      constructor(FF) {
+        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = FF, this.now = cF, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+      }
+      get() {
+        return this.rarities
+      }
+      subscribe(FF) {
+        return this.listeners.add(FF), () => {
+          this.listeners.delete(FF)
+        }
+      }
+      load() {
+        const FF = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && FF - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = FF, this.fetchRarities().then((FF => {
+          this.mocked || this.set(AF(FF))
+        }), (FF => {
+          console.error("Failed to load achievement rarities", FF)
+        })).finally((() => {
+          this.fetching = !1
+        })))
+      }
+      setMock(FF) {
+        this.mocked = !0, this.set(AF(FF))
+      }
+      set(FF) {
+        this.rarities = FF;
+        for (const cF of this.listeners) cF()
+      }
+    }((async () => uF.d.makeSocialApiRequest("/social/get-achievement-rarity", await iF.userContextManager.getCurrentUserContext())));
+
+    function GF() {
+      const [FF, cF] = (0, KF.useState)((() => rF.get()));
+      return (0, KF.useEffect)((() => (rF.load(), cF(rF.get()), rF.subscribe((() => {
+        cF(rF.get())
+      })))), []), FF
+    }
+    const kF = (0, KF.createContext)(null);
+
+    function QF() {
+      const FF = (0, KF.useContext)(kF),
+        {
+          gameState: cF
+        } = (0, bF.n)(["gameState"]),
+        {
+          hasRecord: IF
+        } = oF();
+      return null !== FF && void 0 !== FF ? FF : "inGame" === cF && IF
+    }
+  },
+  39262: (FF, cF, IF) => {
+    IF.d(cF, {
+      B: () => QF,
+      D: () => iF,
+      F: () => rF,
+      G: () => GF,
+      H: () => oF,
+      J: () => pF,
+      c: () => SF,
+      d: () => VF,
+      g: () => zF,
+      j: () => kF,
+      l: () => RF,
+      o: () => BF,
+      s: () => JF,
+      t: () => uF,
+      x: () => YF,
+      z: () => tF
+    });
+    var KF = IF(1835),
+      sF = IF(39251),
+      AF = IF(39241);
+
+    function uF(FF, cF) {
+      return FF(`achievements:set_${cF}`)
     }
 
-    function Xs(ss, ds, xs, fs) {
-      const Xs = fs.filter((ss => {
-        var ds;
-        return (null === (ds = (0, Bs.k)(ss)) || void 0 === ds ? void 0 : ds.scope) === xs
+    function iF(FF, cF, IF, KF) {
+      const iF = KF.filter((FF => {
+        var cF;
+        return (null === (cF = (0, sF.l)(FF)) || void 0 === cF ? void 0 : cF.scope) === IF
       })).length;
-      if (xs === Gs._) return 1 === Xs ? ss("achievements:toastBackfillAccountOne") : ss("achievements:toastBackfillAccountMany", {
-        count: Xs.toLocaleString(ds)
+      if (IF === AF.ab) return 1 === iF ? FF("achievements:toastBackfillAccountOne") : FF("achievements:toastBackfillAccountMany", {
+        count: iF.toLocaleString(cF)
       });
-      const rs = Ys(ss, xs);
-      return 1 === Xs ? ss("achievements:toastBackfillOne", {
-        game: rs
-      }) : ss("achievements:toastBackfillMany", {
-        count: Xs.toLocaleString(ds),
-        game: rs
+      const bF = uF(FF, IF);
+      return 1 === iF ? FF("achievements:toastBackfillOne", {
+        game: bF
+      }) : FF("achievements:toastBackfillMany", {
+        count: iF.toLocaleString(cF),
+        game: bF
       })
     }
 
-    function rs(ss, ds, xs) {
-      const fs = xs.amount.toLocaleString(ds);
-      return 1 === xs.amount ? ss(`achievements:reward_${xs.currency}_one`, {
-        count: fs
-      }) : ss(`achievements:reward_${xs.currency}_many`, {
-        count: fs
+    function bF(FF, cF, IF) {
+      const KF = IF.amount.toLocaleString(cF);
+      return 1 === IF.amount ? FF(`achievements:reward_${IF.currency}_one`, {
+        count: KF
+      }) : FF(`achievements:reward_${IF.currency}_many`, {
+        count: KF
       })
     }
 
-    function Es(ss, ds, xs) {
-      let Bs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now();
-      return xs <= 0 || null === (0, fs.c)(Bs) ? null : ss("achievements:seasonPassXp", {
-        xp: xs.toLocaleString(ds)
+    function oF(FF, cF, IF) {
+      let sF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now();
+      return IF <= 0 || null === (0, KF.f)(sF) ? null : FF("achievements:seasonPassXp", {
+        xp: IF.toLocaleString(cF)
       })
     }
 
-    function qs(ss, ds, xs, fs) {
-      const Bs = Es(ss, ds, xs),
-        Gs = null === Bs ? [] : [Bs];
-      for (const Ys of fs) Gs.push(rs(ss, ds, Ys));
-      return Gs
+    function rF(FF, cF, IF, KF) {
+      const sF = oF(FF, cF, IF),
+        AF = null === sF ? [] : [sF];
+      for (const uF of KF) AF.push(bF(FF, cF, uF));
+      return AF
     }
 
-    function Ns(ss, ds, xs, fs, Bs) {
-      const Gs = qs(ss, ds, xs, fs);
-      if (0 === Gs.length) return null;
-      const Xs = 1 === Gs.length ? Gs[0] : ss("achievements:claimAnd", {
-        first: Gs.slice(0, -1).join(", "),
-        last: Gs.at(-1)
+    function GF(FF, cF, IF, KF, sF) {
+      const AF = rF(FF, cF, IF, KF);
+      if (0 === AF.length) return null;
+      const iF = 1 === AF.length ? AF[0] : FF("achievements:claimAnd", {
+        first: AF.slice(0, -1).join(", "),
+        last: AF.at(-1)
       });
-      return null === Bs ? Xs : ss("achievements:toastClaimIn", {
-        what: Xs,
-        game: Ys(ss, Bs)
+      return null === sF ? iF : FF("achievements:toastClaimIn", {
+        what: iF,
+        game: uF(FF, sF)
       })
     }
 
-    function Ks(ss, ds) {
-      return ss(`achievements:difficulty_${ds}`)
+    function kF(FF, cF) {
+      return FF(`achievements:difficulty_${cF}`)
     }
 
-    function ws(ss, ds) {
-      return ds.hidden ? ss("achievements:secretTitle") : ds.definition.title
+    function QF(FF, cF) {
+      return cF.hidden ? FF("achievements:secretTitle") : cF.definition.title
     }
 
-    function Ls(ss, ds) {
-      return ss("achievements:tier", {
-        tier: `${ds.index}/${ds.count}`
+    function YF(FF, cF) {
+      return FF("achievements:tier", {
+        tier: `${cF.index}/${cF.count}`
       })
     }
 
-    function Vs(ss, ds) {
-      return ds.hidden ? ds.definition.hint ? ss("achievements:secretHint", {
-        hint: ds.definition.hint
-      }) : "" : ds.definition.description
+    function zF(FF, cF) {
+      return cF.hidden ? cF.definition.hint ? FF("achievements:secretHint", {
+        hint: cF.definition.hint
+      }) : "" : cF.definition.description
     }
 
-    function Fs(ss, ds) {
-      return null !== ds.unlockedAt || ds.hidden || null === ds.progressLimit ? null : ss(`achievements:progressLimit_${ds.progressLimit}`)
+    function BF(FF, cF) {
+      return null !== cF.unlockedAt || cF.hidden || null === cF.progressLimit ? null : FF(`achievements:progressLimit_${cF.progressLimit}`)
     }
 
-    function is(ss, ds, xs) {
-      const fs = ss(`achievements:rarity_${xs.tier}`);
-      if (xs.percent > 0 && xs.percent < .1) return ss("achievements:rarityUnderTenth", {
-        tier: fs
+    function JF(FF, cF, IF) {
+      const KF = FF(`achievements:rarity_${IF.tier}`);
+      if (IF.percent > 0 && IF.percent < .1) return FF("achievements:rarityUnderTenth", {
+        tier: KF
       });
-      const Bs = xs.percent < 1 ? 1 : 0;
-      return ss("achievements:rarityLine", {
-        tier: fs,
-        percent: (Math.floor(xs.percent * 10 ** Bs) / 10 ** Bs).toLocaleString(ds, {
-          maximumFractionDigits: Bs
+      const sF = IF.percent < 1 ? 1 : 0;
+      return FF("achievements:rarityLine", {
+        tier: KF,
+        percent: (Math.floor(IF.percent * 10 ** sF) / 10 ** sF).toLocaleString(cF, {
+          maximumFractionDigits: sF
         })
       })
     }
 
-    function Os(ss, ds) {
-      return new Date(1e3 * ds).toLocaleDateString(ss, {
+    function SF(FF, cF) {
+      return new Date(1e3 * cF).toLocaleDateString(FF, {
         day: "numeric",
         month: "short",
         year: "numeric"
       })
     }
 
-    function ps(ss, ds) {
-      return new Date(ds).toLocaleDateString(ss, {
+    function VF(FF, cF) {
+      return new Date(cF).toLocaleDateString(FF, {
         month: "short",
         year: "numeric",
         timeZone: "UTC"
       })
     }
 
-    function us(ss, ds, xs) {
-      return ss(`achievements:timeLeft_${xs.unit}`, {
-        count: xs.count.toLocaleString(ds)
+    function tF(FF, cF, IF) {
+      return FF(`achievements:timeLeft_${IF.unit}`, {
+        count: IF.count.toLocaleString(cF)
       })
     }
 
-    function gs(ss, ds, xs) {
-      return ss("achievements:endsIn", {
-        time: us(ss, ds, xs)
+    function RF(FF, cF, IF) {
+      return FF("achievements:endsIn", {
+        time: tF(FF, cF, IF)
       })
     }
 
-    function es(ss, ds, xs) {
-      return ss("achievements:levelProgress", {
-        value: xs.xpIntoLevel.toLocaleString(ds),
-        target: xs.xpForNextLevel.toLocaleString(ds),
-        next: (xs.level + 1).toLocaleString(ds)
+    function pF(FF, cF, IF) {
+      return FF("achievements:levelProgress", {
+        value: IF.xpIntoLevel.toLocaleString(cF),
+        target: IF.xpForNextLevel.toLocaleString(cF),
+        next: (IF.level + 1).toLocaleString(cF)
       })
     }
   },
-  39358: (ss, ds, xs) => {
-    const fs = JSON.parse('{"achievements":{"tab":"Achievements","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public games only","progressLimit_publicGamesNotCreative":"Public games only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
-    (0, xs(1418).b)(fs)
+  39227: (FF, cF, IF) => {
+    const KF = JSON.parse('{"achievements":{"tab":"Achievements","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public games only","progressLimit_publicGamesNotCreative":"Public games only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
+    (0, IF(1393).d)(KF)
   },
-  39378: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => Es,
-      f: () => rs
-    });
-    var fs = xs(39369);
-    const Bs = ".",
-      Gs = "#000000",
-      Ys = fs.g - 2;
-
-    function Xs(ss, ds, xs) {
-      const Bs = (ds, xs) => ds >= 0 && ds < fs.g && xs >= 0 && xs < fs.g && ss(ds * fs.g + xs);
-      return Bs(ds - 1, xs) || Bs(ds + 1, xs) || Bs(ds, xs - 1) || Bs(ds, xs + 1)
-    }
-
-    function rs(ss) {
-      if (ss.grid.length !== Ys || ss.grid.some((ss => ss.length !== Ys))) throw new Error(`Item-style achievement icons are ${Ys}\xd7${Ys}`);
-      const ds = [Gs],
-        xs = new Map;
-      for (const fs in ss.palette) {
-        const Bs = ss.palette[fs].toLowerCase();
-        if (Bs === Gs) throw new Error("Item art has no pure black fill; the outline is the only black");
-        xs.set(fs, ds.length), ds.push(Bs)
-      }
-      const rs = new Array(fs.g * fs.g).fill(-1);
-      for (let Gs = 0; Gs < Ys; Gs++)
-        for (let ds = 0; ds < Ys; ds++) {
-          const Ys = ss.grid[Gs][ds];
-          if (Ys === Bs) continue;
-          const Xs = xs.get(Ys);
-          if (void 0 === Xs) throw new Error(`Palette has no colour for "${Ys}"`);
-          rs[(Gs + 1) * fs.g + ds + 1] = Xs
-        }
-      const Es = ss => rs[ss] > 0;
-      let qs = "";
-      for (let Gs = 0; Gs < fs.g; Gs++)
-        for (let ss = 0; ss < fs.g; ss++) {
-          const ds = rs[Gs * fs.g + ss];
-          ds > 0 ? qs += ds.toString(36) : Xs(Es, Gs, ss) ? qs += "0" : qs += Bs
-        }
-      return {
-        palette: ds,
-        pixels: qs
-      }
-    }
-
-    function Es(ss) {
-      const ds = [];
-      for (const xs of ss.pixels) ds.push(xs === Bs ? null : ss.palette[parseInt(xs, 36)]);
-      return ds
-    }
-  }
+  44392: () => {}
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

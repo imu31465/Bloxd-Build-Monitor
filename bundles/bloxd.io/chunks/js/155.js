@@ -1,135 +1,135 @@
 export const id = 155;
 export const ids = [155, 238, 239];
 export const modules = {
-  36668: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Gs
+  36441: (FF, cF, IF) => {
+    IF.d(cF, {
+      c: () => AF
     });
-    var fs = xs(456),
-      Bs = xs(36673);
+    var KF = IF(450),
+      sF = IF(36450);
 
-    function Gs(ss, ds, xs) {
-      const Gs = Object.entries(ds).sort(((ss, ds) => ds[1] - ss[1])),
-        Ys = (0, fs.Sb)(ss);
-      Ys.push(ss ? "\n\n" : "\n");
-      for (const [Bs, Ls] of Gs) {
-        var Xs, rs, Es;
-        const ss = null !== (Xs = null === xs || void 0 === xs || null === (rs = xs[Bs]) || void 0 === rs ? void 0 : rs.icon) && void 0 !== Xs ? Xs : `${Bs} Enchantment`;
-        Ys.push({
-          icon: ss,
+    function AF(FF, cF, IF) {
+      const AF = Object.entries(cF).sort(((FF, cF) => cF[1] - FF[1])),
+        uF = (0, KF.Hb)(FF);
+      uF.push(FF ? "\n\n" : "\n");
+      for (const [sF, YF] of AF) {
+        var iF, bF, oF;
+        const FF = null !== (iF = null === IF || void 0 === IF || null === (bF = IF[sF]) || void 0 === bF ? void 0 : bF.icon) && void 0 !== iF ? iF : `${sF} Enchantment`;
+        uF.push({
+          icon: FF,
           style: {
             fontSize: "1.5rem"
           }
-        }), Ys.push({
-          str: `${Bs} ${null!==(Es=(0,fs.X)(Ls))&&void 0!==Es?Es:Ls}\n`
+        }), uF.push({
+          str: `${sF} ${null!==(oF=(0,KF.R)(YF))&&void 0!==oF?oF:YF}\n`
         })
       }
-      Ys.push({
+      uF.push({
         str: "\n"
       });
-      for (const [fs, Ls] of Gs) {
-        var qs, Ns, Ks, ws;
-        const ss = null !== (qs = null === xs || void 0 === xs || null === (Ns = xs[fs]) || void 0 === Ns ? void 0 : Ns.icon) && void 0 !== qs ? qs : `${fs} Enchantment`,
-          ds = null !== (Ks = null === xs || void 0 === xs || null === (ws = xs[fs]) || void 0 === ws ? void 0 : ws.description) && void 0 !== Ks ? Ks : (0, Bs.k)(fs);
-        Ys.push({
-          icon: ss,
+      for (const [KF, YF] of AF) {
+        var rF, GF, kF, QF;
+        const FF = null !== (rF = null === IF || void 0 === IF || null === (GF = IF[KF]) || void 0 === GF ? void 0 : GF.icon) && void 0 !== rF ? rF : `${KF} Enchantment`,
+          cF = null !== (kF = null === IF || void 0 === IF || null === (QF = IF[KF]) || void 0 === QF ? void 0 : QF.description) && void 0 !== kF ? kF : (0, sF.m)(KF);
+        uF.push({
+          icon: FF,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), Ys.push({
-          str: ds,
+        }), uF.push({
+          str: cF,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), Ys.push({
+        }), uF.push({
           str: "\n"
         })
       }
-      return Ys
+      return uF
     }
   },
-  36676: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Es,
-      d: () => Os,
-      h: () => Fs,
-      l: () => rs,
-      m: () => is,
-      n: () => qs,
-      q: () => Ks,
-      r: () => Vs,
-      u: () => Ns
+  36453: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => oF,
+      g: () => SF,
+      j: () => BF,
+      m: () => bF,
+      o: () => JF,
+      r: () => rF,
+      v: () => kF,
+      w: () => zF,
+      z: () => GF
     });
-    var fs = xs(447),
-      Bs = xs(744),
-      Gs = xs(456),
-      Ys = xs(3398),
-      Xs = xs(36668);
+    var KF = IF(440),
+      sF = IF(741),
+      AF = IF(450),
+      uF = IF(3324),
+      iF = IF(36441);
 
-    function rs(ss, ds) {
-      var xs;
+    function bF(FF, cF) {
+      var IF;
       let {
-        player: fs,
-        chestOrCreative: Bs
-      } = ss;
-      var Gs;
-      return ds < fs.length ? null !== (Gs = fs[ds]) && void 0 !== Gs ? Gs : null : null !== (xs = Bs[ds - fs.length]) && void 0 !== xs ? xs : null
+        player: KF,
+        chestOrCreative: sF
+      } = FF;
+      var AF;
+      return cF < KF.length ? null !== (AF = KF[cF]) && void 0 !== AF ? AF : null : null !== (IF = sF[cF - KF.length]) && void 0 !== IF ? IF : null
     }
 
-    function Es(ss) {
-      var ds;
-      return null !== (ds = ss.amount) && void 0 !== ds ? ds : 0
+    function oF(FF) {
+      var cF;
+      return null !== (cF = FF.amount) && void 0 !== cF ? cF : 0
     }
 
-    function qs(ss) {
-      return 0 === ss.button || void 0 === ss.button
+    function rF(FF) {
+      return 0 === FF.button || void 0 === FF.button
     }
 
-    function Ns(ss) {
-      return !!ss.shiftKey
+    function GF(FF) {
+      return !!FF.shiftKey
     }
 
-    function Ks(ss) {
-      return "touches" in ss || "touch" === ss.pointerType || "pen" === ss.pointerType
+    function kF(FF) {
+      return "touches" in FF || "touch" === FF.pointerType || "pen" === FF.pointerType
     }
-    const ws = new Set,
-      Ls = 50;
+    const QF = new Set,
+      YF = 50;
 
-    function Vs(ss, ds) {
-      var xs;
-      const fs = null === (xs = ss[ds]) || void 0 === xs ? void 0 : xs.displayName;
-      return (0, Bs.P)(fs) ? "string" !== typeof ds ? "" : (!ws.has(ds) && ws.size < Ls && (ws.add(ds), console.warn(`No item called "${ds}", so its hover shows the name as given`)), ds) : fs
+    function zF(FF, cF) {
+      var IF;
+      const KF = null === (IF = FF[cF]) || void 0 === IF ? void 0 : IF.displayName;
+      return (0, sF.y)(KF) ? "string" !== typeof cF ? "" : (!QF.has(cF) && QF.size < YF && (QF.add(cF), console.warn(`No item called "${cF}", so its hover shows the name as given`)), cF) : KF
     }
 
-    function Fs(ss, ds, xs) {
-      var rs, Es, qs, Ns, Ks, ws, Ls, Fs, is, Os, ps, us, gs, es;
-      const Rs = ss.attributes,
-        Ss = null !== (rs = null === (Es = ds[ss.name]) || void 0 === Es ? void 0 : Es.rootName) && void 0 !== rs ? rs : ss.name,
-        bs = null !== (qs = null !== (Ns = Rs.customDisplayName) && void 0 !== Ns ? Ns : null === (Ks = ds[ss.name]) || void 0 === Ks ? void 0 : Ks.displayName) && void 0 !== qs ? qs : Vs(ds, Ss);
-      let Ws = bs;
-      const cs = null === (ws = Rs.customAttributes) || void 0 === ws ? void 0 : ws.enchantmentTier;
-      cs && (Ws = (0, Gs.Sb)(bs, {
-        colour: Gs.Kb[cs]
+    function BF(FF, cF, IF) {
+      var bF, oF, rF, GF, kF, QF, YF, BF, JF, SF, VF, tF, RF, pF;
+      const fF = FF.attributes,
+        MF = null !== (bF = null === (oF = cF[FF.name]) || void 0 === oF ? void 0 : oF.rootName) && void 0 !== bF ? bF : FF.name,
+        eF = null !== (rF = null !== (GF = fF.customDisplayName) && void 0 !== GF ? GF : null === (kF = cF[FF.name]) || void 0 === kF ? void 0 : kF.displayName) && void 0 !== rF ? rF : zF(cF, MF);
+      let DF = eF;
+      const LF = null === (QF = fF.customAttributes) || void 0 === QF ? void 0 : QF.enchantmentTier;
+      LF && (DF = (0, AF.Hb)(eF, {
+        colour: AF.yb[LF]
       }));
-      const Hs = null !== (Ls = null !== (Fs = null !== (is = function(ss, ds) {
-        var xs;
-        if (void 0 === ss || null !== (xs = ds.customAttributes) && void 0 !== xs && xs.author) return ss;
-        const Bs = (0, fs.Fc)(ss);
-        return Bs.every((ss => "string" === typeof ss)) ? ss : Bs.map((ss => "string" === typeof ss ? ss : {
-          icon: ss.icon,
+      const CF = null !== (YF = null !== (BF = null !== (JF = function(FF, cF) {
+        var IF;
+        if (void 0 === FF || null !== (IF = cF.customAttributes) && void 0 !== IF && IF.author) return FF;
+        const sF = (0, KF.oc)(FF);
+        return sF.every((FF => "string" === typeof FF)) ? FF : sF.map((FF => "string" === typeof FF ? FF : {
+          icon: FF.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(Rs.customDescription, Rs)) && void 0 !== is ? is : null === (Os = ds[ss.name]) || void 0 === Os ? void 0 : Os.description) && void 0 !== Fs ? Fs : null === (ps = ds[Ss]) || void 0 === ps ? void 0 : ps.description) && void 0 !== Ls ? Ls : "";
-      let vs = Hs;
-      if (null !== (us = Rs.customAttributes) && void 0 !== us && us.enchantments) vs = (0, Xs.c)(Hs, Rs.customAttributes.enchantments, Rs.customAttributes.enchantmentData);
-      else if (xs[Ss]) vs = (0, Gs.Sb)(Hs), vs.push({
+      }(fF.customDescription, fF)) && void 0 !== JF ? JF : null === (SF = cF[FF.name]) || void 0 === SF ? void 0 : SF.description) && void 0 !== BF ? BF : null === (VF = cF[MF]) || void 0 === VF ? void 0 : VF.description) && void 0 !== YF ? YF : "";
+      let xF = CF;
+      if (null !== (tF = fF.customAttributes) && void 0 !== tF && tF.enchantments) xF = (0, iF.c)(CF, fF.customAttributes.enchantments, fF.customAttributes.enchantmentData);
+      else if (IF[MF]) xF = (0, AF.Hb)(CF), xF.push({
         str: "\n"
-      }), vs.push({
+      }), xF.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -137,883 +137,883 @@ export const modules = {
           opacity: .4
         }
       });
-      else if (null !== (gs = Rs.customAttributes) && void 0 !== gs && gs.mobSettings) {
-        var Us, Ts;
-        const ss = Rs.customAttributes.mobSettings;
-        var ys, Zs;
-        if (vs = [], (0, Bs.P)(Rs.customAttributes.health) || (vs.push({
+      else if (null !== (RF = fF.customAttributes) && void 0 !== RF && RF.mobSettings) {
+        var aF, qF;
+        const FF = fF.customAttributes.mobSettings;
+        var PF, TF;
+        if (xF = [], (0, sF.y)(fF.customAttributes.health) || (xF.push({
             str: "\n"
-          }), vs.push({
+          }), xF.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), vs.push({
+          }), xF.push({
             str: " "
-          }), vs.push({
-            str: Rs.customAttributes.health.toString()
-          }), (0, Bs.P)(ss.maxHealth) || (vs.push({
+          }), xF.push({
+            str: fF.customAttributes.health.toString()
+          }), (0, sF.y)(FF.maxHealth) || (xF.push({
             str: "/"
-          }), vs.push({
-            str: ss.maxHealth.toString()
-          }))), !(0, Bs.P)(ss.attackDamage) && ss.attackDamage > 0 && (vs.push({
+          }), xF.push({
+            str: FF.maxHealth.toString()
+          }))), !(0, sF.y)(FF.attackDamage) && FF.attackDamage > 0 && (xF.push({
             str: "\n"
-          }), vs.push({
+          }), xF.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), vs.push({
+          }), xF.push({
             str: " "
-          }), vs.push({
-            str: ss.attackDamage.toString()
-          })), !(0, Bs.P)(ss.secondaryAttackDamage) && ss.secondaryAttackDamage > 0 && (vs.push({
+          }), xF.push({
+            str: FF.attackDamage.toString()
+          })), !(0, sF.y)(FF.secondaryAttackDamage) && FF.secondaryAttackDamage > 0 && (xF.push({
             str: "\n"
-          }), vs.push({
+          }), xF.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), vs.push({
+          }), xF.push({
             str: " "
-          }), vs.push({
-            str: ss.secondaryAttackDamage.toString()
-          })), (0, Bs.P)(ss.baseRunningSpeed) || (vs.push({
+          }), xF.push({
+            str: FF.secondaryAttackDamage.toString()
+          })), (0, sF.y)(FF.baseRunningSpeed) || (xF.push({
             str: "\n"
-          }), vs.push({
+          }), xF.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), vs.push({
+          }), xF.push({
             str: " "
-          }), vs.push({
-            str: ss.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === ss.metaInfo) vs.push({
+          }), xF.push({
+            str: FF.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === FF.metaInfo) xF.push({
           str: "\n"
-        }), vs.push({
+        }), xF.push({
           str: {
             translationKey: "general:has"
           }
-        }), vs.push({
+        }), xF.push({
           str: " "
-        }), vs.push({
-          icon: null !== (ys = null === (Zs = ss.tameInfo) || void 0 === Zs ? void 0 : Zs.saddleItemName) && void 0 !== ys ? ys : "Saddle",
+        }), xF.push({
+          icon: null !== (PF = null === (TF = FF.tameInfo) || void 0 === TF ? void 0 : TF.saddleItemName) && void 0 !== PF ? PF : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (vs.push({
+        if (xF.push({
             str: "\n"
-          }), vs.push({
+          }), xF.push({
             str: "\n"
-          }), ss.petInfo && null !== (Us = ss.tameInfo) && void 0 !== Us && Us.supportsFriendship) {
-          const ds = Ys.d.getIconsFromFriendshipPoints(ss.petInfo.friendshipPoints);
-          for (const ss of ds) vs.push({
-            icon: ss,
+          }), FF.petInfo && null !== (aF = FF.tameInfo) && void 0 !== aF && aF.supportsFriendship) {
+          const cF = uF.e.getIconsFromFriendshipPoints(FF.petInfo.friendshipPoints);
+          for (const FF of cF) xF.push({
+            icon: FF,
             style: {
               fontSize: "1.5em"
             }
           });
-          vs.push({
+          xF.push({
             str: "\n"
           });
-          const xs = Ys.d.getMobHungerLevel(ss.petInfo.lastFedAt);
-          for (const ss of Ys.d.hungerLevelIcons[xs]) vs.push({
-            icon: ss,
+          const IF = uF.e.getMobHungerLevel(FF.petInfo.lastFedAt);
+          for (const FF of uF.e.hungerLevelIcons[IF]) xF.push({
+            icon: FF,
             style: {
               fontSize: "1.5em"
             }
           });
-          vs.push({
+          xF.push({
             str: " "
-          }), vs.push({
-            str: Ys.d.hungerLevelTranslations[xs],
+          }), xF.push({
+            str: uF.e.hungerLevelTranslations[IF],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (ss.tameInfo && null !== (Ts = ss.tameInfo) && void 0 !== Ts && Ts.supportsFriendship) {
-          var Cs, As;
-          let ds = null !== (Cs = ss.tameInfo.likedFoods) && void 0 !== Cs ? Cs : [];
-          vs.push({
+        if (FF.tameInfo && null !== (qF = FF.tameInfo) && void 0 !== qF && qF.supportsFriendship) {
+          var dF, XF;
+          let cF = null !== (dF = FF.tameInfo.likedFoods) && void 0 !== dF ? dF : [];
+          xF.push({
             str: "\n"
-          }), vs.push({
+          }), xF.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Ys.d.feedTextColours[Ys.d.MobFoodType.Superliked]
+              color: uF.e.feedTextColours[uF.e.MobFoodType.Superliked]
             }
-          }), vs.push({
+          }), xF.push({
             str: " "
-          }), null !== (As = ss.petInfo) && void 0 !== As && As.superlikedFoodKnown ? (vs.push({
-            icon: ss.petInfo.superlikedFood,
+          }), null !== (XF = FF.petInfo) && void 0 !== XF && XF.superlikedFoodKnown ? (xF.push({
+            icon: FF.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), ds = ds.filter((ds => ds !== ss.petInfo.superlikedFood))) : vs.push({
+          }), cF = cF.filter((cF => cF !== FF.petInfo.superlikedFood))) : xF.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), vs.push({
+          }), xF.push({
             str: "\n"
-          }), vs.push({
+          }), xF.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Ys.d.feedTextColours[Ys.d.MobFoodType.Liked]
+              color: uF.e.feedTextColours[uF.e.MobFoodType.Liked]
             }
-          }), vs.push({
+          }), xF.push({
             str: " "
           });
-          for (const ss of ds) vs.push({
-            icon: ss,
+          for (const FF of cF) xF.push({
+            icon: FF,
             style: {
               fontSize: "1.5em"
             }
           });
-          vs.push({
+          xF.push({
             str: "\n"
-          }), vs.push({
+          }), xF.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Ys.d.feedTextColours[Ys.d.MobFoodType.Neutral]
+              color: uF.e.feedTextColours[uF.e.MobFoodType.Neutral]
             }
-          }), vs.push({
+          }), xF.push({
             str: " "
           });
-          for (const xs of null !== (zs = ss.tameInfo.neutralFoods) && void 0 !== zs ? zs : []) {
-            var zs;
-            vs.push({
-              icon: xs,
+          for (const IF of null !== (yF = FF.tameInfo.neutralFoods) && void 0 !== yF ? yF : []) {
+            var yF;
+            xF.push({
+              icon: IF,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          vs.push({
+          xF.push({
             str: "\n"
-          }), vs.push({
+          }), xF.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Ys.d.feedTextColours[Ys.d.MobFoodType.Disliked]
+              color: uF.e.feedTextColours[uF.e.MobFoodType.Disliked]
             }
-          }), vs.push({
+          }), xF.push({
             str: " "
           });
-          for (const xs of null !== (as = ss.tameInfo.dislikedFoods) && void 0 !== as ? as : []) {
-            var as;
-            vs.push({
-              icon: xs,
+          for (const IF of null !== (lF = FF.tameInfo.dislikedFoods) && void 0 !== lF ? lF : []) {
+            var lF;
+            xF.push({
+              icon: IF,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        vs.length > 0 ? (vs.shift(), vs.unshift(...(0, Gs.Sb)(Hs))) : vs = (0, Gs.Sb)(Hs)
+        xF.length > 0 ? (xF.shift(), xF.unshift(...(0, AF.Hb)(CF))) : xF = (0, AF.Hb)(CF)
       }
       return {
-        name: Ws,
-        desc: vs,
-        fontStyle: null !== (es = Rs.customAttributes) && void 0 !== es && es.author ? "italic" : "normal"
+        name: DF,
+        desc: xF,
+        fontStyle: null !== (pF = fF.customAttributes) && void 0 !== pF && pF.author ? "italic" : "normal"
       }
     }
 
-    function is(ss, ds, xs, fs) {
-      const Bs = rs(ss, xs),
-        Gs = rs(ss, fs);
-      if (!Bs) return !1;
-      const Ys = ds[Bs.name].armourReduction,
-        Xs = ds[Gs.name].armourReduction;
-      if (Xs === Ys) {
-        var Es, qs, Ns, Ks;
-        const ss = null !== (Es = null === (qs = Bs.attributes.customAttributes) || void 0 === qs ? void 0 : qs.enchantmentTier) && void 0 !== Es ? Es : "Tier 0",
-          ds = null !== (Ns = null === (Ks = Gs.attributes.customAttributes) || void 0 === Ks ? void 0 : Ks.enchantmentTier) && void 0 !== Ns ? Ns : "Tier 0";
-        return parseInt(ss.replace("Tier ", "")) >= parseInt(ds.replace("Tier ", ""))
+    function JF(FF, cF, IF, KF) {
+      const sF = bF(FF, IF),
+        AF = bF(FF, KF);
+      if (!sF) return !1;
+      const uF = cF[sF.name].armourReduction,
+        iF = cF[AF.name].armourReduction;
+      if (iF === uF) {
+        var oF, rF, GF, kF;
+        const FF = null !== (oF = null === (rF = sF.attributes.customAttributes) || void 0 === rF ? void 0 : rF.enchantmentTier) && void 0 !== oF ? oF : "Tier 0",
+          cF = null !== (GF = null === (kF = AF.attributes.customAttributes) || void 0 === kF ? void 0 : kF.enchantmentTier) && void 0 !== GF ? GF : "Tier 0";
+        return parseInt(FF.replace("Tier ", "")) >= parseInt(cF.replace("Tier ", ""))
       }
-      return Ys > Xs
+      return uF > iF
     }
 
-    function Os(ss) {
-      let ds;
-      if ("number" === typeof ss) {
-        const xs = document.querySelector(`[data-inven-idx="${ss}"]`);
-        if (!xs) return null;
-        ds = xs.getBoundingClientRect()
-      } else ds = ss.getBoundingClientRect();
+    function SF(FF) {
+      let cF;
+      if ("number" === typeof FF) {
+        const IF = document.querySelector(`[data-inven-idx="${FF}"]`);
+        if (!IF) return null;
+        cF = IF.getBoundingClientRect()
+      } else cF = FF.getBoundingClientRect();
       return {
-        x: ds.left + ds.width / 2,
-        y: ds.top + ds.height / 2
+        x: cF.left + cF.width / 2,
+        y: cF.top + cF.height / 2
       }
     }
   },
-  36527: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Fs,
-      e: () => is,
-      g: () => Os
+  36318: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => BF,
+      f: () => JF,
+      j: () => SF
     });
-    var fs = xs(66),
-      Bs = xs(5689),
-      Gs = xs(1418),
-      Ys = xs(4228),
-      Xs = xs(1774),
-      rs = xs(1518);
+    var KF = IF(83),
+      sF = IF(5626),
+      AF = IF(1393),
+      uF = IF(4160),
+      iF = IF(1714),
+      bF = IF(1490);
 
-    function Es(ss) {
+    function oF(FF) {
       let {
-        text: ds
-      } = ss;
+        text: cF
+      } = FF;
       const {
-        t: xs
-      } = (0, Gs.I)(), [fs, Es] = (0, Ys.j)();
-      return (0, rs.jsxs)("div", {
+        t: IF
+      } = (0, AF.F)(), [KF, oF] = (0, uF.j)();
+      return (0, bF.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, rs.jsx)("div", {
+        children: [(0, bF.jsx)("div", {
           className: "CopyTextRowText",
-          children: ds
-        }), (0, rs.jsx)(Xs.e, {
+          children: cF
+        }), (0, bF.jsx)(iF.e, {
           className: "CopyTextRowButton",
           onClick: () => {
-            (0, Bs.e)(ds).catch((ss => {
-              console.error("Failed to copy text:", ss)
-            })), Es()
+            (0, sF.b)(cF).catch((FF => {
+              console.error("Failed to copy text:", FF)
+            })), oF()
           },
-          disabled: fs,
-          children: xs(fs ? "general:copied" : "general:copy")
+          disabled: KF,
+          children: IF(KF ? "general:copied" : "general:copy")
         })]
       })
     }
-    var qs = xs(1607),
-      Ns = xs(5944),
-      Ks = xs(3730),
-      ws = xs(117),
-      Ls = xs(2421),
-      Vs = xs(1787);
+    var rF = IF(1576),
+      GF = IF(5858),
+      kF = IF(3662),
+      QF = IF(120),
+      YF = IF(2361),
+      zF = IF(1722);
 
-    function Fs(ss) {
+    function BF(FF) {
       let {
-        show: ds,
-        onClose: xs
-      } = ss;
+        show: cF,
+        onClose: IF
+      } = FF;
       const {
-        requestedGameNameWithVariation: fs,
-        lobbyName: Bs,
-        shownLobbyName: Gs
-      } = (0, Ls.j)("connectedGame"), Ys = (0, Ks.c)(fs, Bs, !1);
-      return ws.featureFlags.canUseInviteLinks && (0, rs.jsx)(Ns.e, {
+        requestedGameNameWithVariation: KF,
+        lobbyName: sF,
+        shownLobbyName: AF
+      } = (0, YF.h)("connectedGame"), uF = (0, kF.c)(KF, sF, !1);
+      return QF.featureFlags.canUseInviteLinks && (0, bF.jsx)(GF.c, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: ds,
-        close: xs,
+        show: cF,
+        close: IF,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, rs.jsxs)("div", {
+        children: (0, bF.jsxs)("div", {
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, rs.jsx)("div", {
+          children: [(0, bF.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, rs.jsxs)("div", {
+          }), (0, bF.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, rs.jsx)("div", {
+            children: [(0, bF.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === Ys ? (0, rs.jsx)(Vs.d, {}) : Ys, (0, rs.jsx)("br", {}), "Lobby Name: ", Gs, (0, rs.jsx)("br", {}), (0, rs.jsx)("br", {}), (0, rs.jsx)("br", {}), (0, rs.jsx)("div", {
+            }), "Game: ", null === uF ? (0, bF.jsx)(zF.b, {}) : uF, (0, bF.jsx)("br", {}), "Lobby Name: ", AF, (0, bF.jsx)("br", {}), (0, bF.jsx)("br", {}), (0, bF.jsx)("br", {}), (0, bF.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, rs.jsx)(is, {})]
+          }), (0, bF.jsx)(JF, {})]
         })
       })
     }
 
-    function is() {
-      var ss;
-      const ds = null !== (ss = Os(ws.featureFlags.canUseInviteLinks)) && void 0 !== ss ? ss : "Loading Link...";
-      return ws.featureFlags.canUseInviteLinks && (0, rs.jsx)(Es, {
-        text: ds
+    function JF() {
+      var FF;
+      const cF = null !== (FF = SF(QF.featureFlags.canUseInviteLinks)) && void 0 !== FF ? FF : "Loading Link...";
+      return QF.featureFlags.canUseInviteLinks && (0, bF.jsx)(oF, {
+        text: cF
       })
     }
 
-    function Os(ss) {
-      const [ds, xs] = (0, fs.useState)(null);
-      return (0, fs.useEffect)((() => {
-        if (!ss) return;
-        let ds = !0;
-        return (0, qs.D)().then((ss => {
-          ds && xs(ss)
-        })).catch((ss => {
-          console.error("Failed to get invite link:", ss)
+    function SF(FF) {
+      const [cF, IF] = (0, KF.useState)(null);
+      return (0, KF.useEffect)((() => {
+        if (!FF) return;
+        let cF = !0;
+        return (0, rF.A)().then((FF => {
+          cF && IF(FF)
+        })).catch((FF => {
+          console.error("Failed to get invite link:", FF)
         })), () => {
-          ds = !1
+          cF = !1
         }
-      }), [ss]), ds
+      }), [FF]), cF
     }
   },
-  36630: (ss, ds, xs) => {
-    xs.d(ds, {
-      d: () => Es
+  36422: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => oF
     });
-    var fs = xs(66),
-      Bs = xs(1311),
-      Gs = xs.n(Bs),
-      Ys = xs(2421),
-      Xs = xs(1518);
+    var KF = IF(83),
+      sF = IF(1294),
+      AF = IF.n(sF),
+      uF = IF(2361),
+      iF = IF(1490);
 
-    function rs(ss) {
-      const ds = Math.floor(ss / 3600),
-        xs = Math.floor(ss % 3600 / 60),
-        fs = Math.floor(ss % 60),
-        Bs = `${xs.toString().padStart(2,"0")}:${fs.toString().padStart(2,"0")}`;
-      return ds > 0 ? `${ds}:${Bs}` : Bs
+    function bF(FF) {
+      const cF = Math.floor(FF / 3600),
+        IF = Math.floor(FF % 3600 / 60),
+        KF = Math.floor(FF % 60),
+        sF = `${IF.toString().padStart(2,"0")}:${KF.toString().padStart(2,"0")}`;
+      return cF > 0 ? `${cF}:${sF}` : sF
     }
-    const Es = (0, fs.memo)((function(ss) {
+    const oF = (0, KF.memo)((function(FF) {
       let {
-        className: ds
-      } = ss;
+        className: cF
+      } = FF;
       const {
-        recording: xs,
-        clipping: fs,
-        seconds: Bs
-      } = (0, Ys.j)("replayRecorder");
-      return xs || fs ? (0, Xs.jsxs)("div", {
-        className: Gs()("RecordingIndicator", {
-          RecordingIndicatorClipping: !xs
-        }, ds),
+        recording: IF,
+        clipping: KF,
+        seconds: sF
+      } = (0, uF.h)("replayRecorder");
+      return IF || KF ? (0, iF.jsxs)("div", {
+        className: AF()("RecordingIndicator", {
+          RecordingIndicatorClipping: !IF
+        }, cF),
         "data-camera-keeper": "",
-        children: [(0, Xs.jsx)("span", {
+        children: [(0, iF.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, Xs.jsx)("span", {
+        }), (0, iF.jsx)("span", {
           className: "RecordingIndicatorLabel",
-          children: xs ? "REC" : "CLIP"
-        }), xs && (0, Xs.jsx)("span", {
+          children: IF ? "REC" : "CLIP"
+        }), IF && (0, iF.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: rs(Bs)
+          children: bF(sF)
         })]
       }) : null
     }))
   },
-  36810: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => rs
+  36597: (FF, cF, IF) => {
+    IF.d(cF, {
+      c: () => bF
     });
-    var fs = xs(1311),
-      Bs = xs.n(fs),
-      Gs = xs(1518);
-    const Ys = 21,
-      Xs = 2 * Math.PI * Ys;
+    var KF = IF(1294),
+      sF = IF.n(KF),
+      AF = IF(1490);
+    const uF = 21,
+      iF = 2 * Math.PI * uF;
 
-    function rs(ss) {
+    function bF(FF) {
       let {
-        tier: ds,
-        state: xs,
-        progress: fs,
-        size: rs = "large"
-      } = ss;
-      const Es = Bs()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === rs,
-        SeasonPassTierNodeLarge: "large" === rs,
-        SeasonPassTierNodeReached: "reached" === xs,
-        SeasonPassTierNodeEarning: "earning" === xs
+        tier: cF,
+        state: IF,
+        progress: KF,
+        size: bF = "large"
+      } = FF;
+      const oF = sF()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === bF,
+        SeasonPassTierNodeLarge: "large" === bF,
+        SeasonPassTierNodeReached: "reached" === IF,
+        SeasonPassTierNodeEarning: "earning" === IF
       });
-      if ("earning" !== xs || "large" === rs) return (0, Gs.jsx)("span", {
-        className: Es,
-        children: (0, Gs.jsx)("span", {
+      if ("earning" !== IF || "large" === bF) return (0, AF.jsx)("span", {
+        className: oF,
+        children: (0, AF.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: ds
+          children: cF
         })
       });
-      const qs = Math.max(0, Math.min(1, fs));
-      return (0, Gs.jsxs)("span", {
-        className: Es,
+      const rF = Math.max(0, Math.min(1, KF));
+      return (0, AF.jsxs)("span", {
+        className: oF,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * qs),
-        children: [(0, Gs.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * rF),
+        children: [(0, AF.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, Gs.jsx)("circle", {
+          children: [(0, AF.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, Gs.jsx)("circle", {
+          }), (0, AF.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: Ys
-          }), (0, Gs.jsx)("circle", {
+            r: uF
+          }), (0, AF.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: Ys,
-            strokeDasharray: `${qs*Xs} ${Xs}`,
+            r: uF,
+            strokeDasharray: `${rF*iF} ${iF}`,
             transform: "rotate(-90 28 28)"
-          }), (0, Gs.jsx)("circle", {
+          }), (0, AF.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, Gs.jsx)("span", {
+        }), (0, AF.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: ds
+          children: cF
         })]
       })
     }
   },
-  8358: (ss, ds, xs) => {
-    xs.d(ds, {
-      d: () => Gs
+  8393: (FF, cF, IF) => {
+    IF.d(cF, {
+      c: () => AF
     });
-    var fs = xs(66),
-      Bs = xs(31);
+    var KF = IF(83),
+      sF = IF(49);
 
-    function Gs(ss, ds) {
-      var xs;
-      const [Gs, Ys] = (0, fs.useState)(null !== (xs = Bs.i.getItem(ss)) && void 0 !== xs ? xs : ds);
-      return [Gs, ds => {
-        Bs.i.setItem(ss, ds), Ys(ds)
+    function AF(FF, cF) {
+      var IF;
+      const [AF, uF] = (0, KF.useState)(null !== (IF = sF.g.getItem(FF)) && void 0 !== IF ? IF : cF);
+      return [AF, cF => {
+        sF.g.setItem(FF, cF), uF(cF)
       }]
     }
   },
-  36713: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => qs,
-      i: () => Ns
+  36494: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => rF,
+      f: () => GF
     });
-    var fs = xs(10837),
-      Bs = xs(19),
-      Gs = xs(1765),
-      Ys = xs(36685),
-      Xs = xs(36702);
-    const rs = "bedwarsShopKey";
-    let Es = null;
+    var KF = IF(10763),
+      sF = IF(34),
+      AF = IF(1710),
+      uF = IF(36466),
+      iF = IF(36489);
+    const bF = "bedwarsShopKey";
+    let oF = null;
 
-    function qs(ss, ds) {
-      const xs = (0, Xs.y)(ss, (ss => (0, Ys.g)(ds, ss, (0, fs.e)(ss, null))));
-      JSON.stringify(xs) !== JSON.stringify(Es) && (Es = xs, Bs.k.EE(rs, xs, !0))
+    function rF(FF, cF) {
+      const IF = (0, iF.v)(FF, (FF => (0, uF.h)(cF, FF, (0, KF.c)(FF, null))));
+      JSON.stringify(IF) !== JSON.stringify(oF) && (oF = IF, sF.k.YG(bF, IF, !0))
     }
 
-    function Ns() {
-      return (0, Gs.f)(rs, Es)
+    function GF() {
+      return (0, AF.g)(bF, oF)
     }
   },
-  36702: (ss, ds, xs) => {
-    xs.d(ds, {
-      A: () => Ks,
-      D: () => Ns,
-      e: () => Ys,
-      h: () => Gs,
-      j: () => rs,
-      m: () => ws,
-      n: () => Es,
-      q: () => Xs,
-      u: () => Ls,
-      y: () => Fs
+  36489: (FF, cF, IF) => {
+    IF.d(cF, {
+      D: () => GF,
+      d: () => uF,
+      g: () => AF,
+      j: () => bF,
+      n: () => QF,
+      o: () => oF,
+      p: () => iF,
+      r: () => YF,
+      v: () => BF,
+      z: () => kF
     });
-    var fs = xs(36710),
-      Bs = xs(36685);
-    const Gs = {
+    var KF = IF(36492),
+      sF = IF(36466);
+    const AF = {
         columns: 6,
         boardRows: 1,
         maxRows: 3
       },
-      Ys = {
+      uF = {
         columns: 4,
         boardRows: 2,
         maxRows: 4
       };
 
-    function Xs(ss) {
-      return Object.keys(ss).some((ds => !!ss[ds].bedwars))
+    function iF(FF) {
+      return Object.keys(FF).some((cF => !!FF[cF].bedwars))
     }
 
-    function rs(ss) {
-      const ds = [],
-        xs = [];
-      for (const fs of (0, Bs.p)(ss)) {
-        const Bs = ss[fs].bedwars;
-        Bs ? ds.push({
-          categoryKey: fs,
-          tab: Bs.tab
-        }) : xs.push({
-          categoryKey: fs,
+    function bF(FF) {
+      const cF = [],
+        IF = [];
+      for (const KF of (0, sF.p)(FF)) {
+        const sF = FF[KF].bedwars;
+        sF ? cF.push({
+          categoryKey: KF,
+          tab: sF.tab
+        }) : IF.push({
+          categoryKey: KF,
           tab: null
         })
       }
-      return [...ds, ...xs]
+      return [...cF, ...IF]
     }
 
-    function Es(ss) {
-      return rs(ss).map((ss => {
+    function oF(FF) {
+      return bF(FF).map((FF => {
         let {
-          categoryKey: ds
-        } = ss;
-        return ds
+          categoryKey: cF
+        } = FF;
+        return cF
       }))
     }
 
-    function qs(ss, ds) {
-      var xs, fs;
-      return null !== (xs = null === (fs = rs(ss).find((ss => ss.tab === ds))) || void 0 === fs ? void 0 : fs.categoryKey) && void 0 !== xs ? xs : null
+    function rF(FF, cF) {
+      var IF, KF;
+      return null !== (IF = null === (KF = bF(FF).find((FF => FF.tab === cF))) || void 0 === KF ? void 0 : KF.categoryKey) && void 0 !== IF ? IF : null
     }
 
-    function Ns(ss, ds) {
-      const xs = ss.bedwars;
-      return null !== xs && void 0 !== xs && xs.lost ? "lost" : !1 === ss.canBuy || null !== xs && void 0 !== xs && xs.tiers && xs.tiers.owned >= xs.tiers.total ? "done" : ds ? "buy" : "short"
+    function GF(FF, cF) {
+      const IF = FF.bedwars;
+      return null !== IF && void 0 !== IF && IF.lost ? "lost" : !1 === FF.canBuy || null !== IF && void 0 !== IF && IF.tiers && IF.tiers.owned >= IF.tiers.total ? "done" : cF ? "buy" : "short"
     }
 
-    function Ks(ss) {
-      return (0, Bs.p)(ss).filter((ds => {
-        var xs;
-        return !(null !== (xs = ss[ds].bedwars) && void 0 !== xs && xs.board)
+    function kF(FF) {
+      return (0, sF.p)(FF).filter((cF => {
+        var IF;
+        return !(null !== (IF = FF[cF].bedwars) && void 0 !== IF && IF.board)
       }))
     }
 
-    function ws(ss) {
-      const ds = [];
-      for (const Bs of fs.h)
-        for (const fs in ss) {
-          var xs;
-          (null === (xs = ss[fs].bedwars) || void 0 === xs ? void 0 : xs.board) === Bs && ds.push({
-            stat: Bs,
-            itemKey: fs
+    function QF(FF) {
+      const cF = [];
+      for (const sF of KF.h)
+        for (const KF in FF) {
+          var IF;
+          (null === (IF = FF[KF].bedwars) || void 0 === IF ? void 0 : IF.board) === sF && cF.push({
+            stat: sF,
+            itemKey: KF
           })
         }
-      return ds
+      return cF
     }
 
-    function Ls(ss, ds) {
+    function YF(FF, cF) {
       let {
-        columns: xs,
-        boardRows: fs
-      } = ds, Bs = 1;
+        columns: IF,
+        boardRows: KF
+      } = cF, sF = 1;
       for (const {
-          categoryKey: Gs,
-          tab: Ys
+          categoryKey: AF,
+          tab: uF
         }
-        of rs(ss)) {
-        if (null === Ys) continue;
-        const ds = ss[Gs].items,
-          Xs = Math.ceil(Ks(ds).length / xs);
-        Bs = Math.max(Bs, ws(ds).length > 0 ? Xs + fs : Xs)
+        of bF(FF)) {
+        if (null === uF) continue;
+        const cF = FF[AF].items,
+          iF = Math.ceil(kF(cF).length / IF);
+        sF = Math.max(sF, QF(cF).length > 0 ? iF + KF : iF)
       }
-      return Bs
+      return sF
     }
 
-    function Vs(ss, ds) {
-      const xs = qs(ss, "quickBuy");
-      return null !== xs && Object.values(ss[xs].items).some(ds)
+    function zF(FF, cF) {
+      const IF = rF(FF, "quickBuy");
+      return null !== IF && Object.values(FF[IF].items).some(cF)
     }
 
-    function Fs(ss, ds) {
-      if (!Xs(ss)) return null;
-      const xs = function(ss) {
-        return null !== qs(ss, "quickBuy") ? "quickBuy" : null !== qs(ss, "upgrades") ? "upgrades" : null
-      }(ss);
+    function BF(FF, cF) {
+      if (!iF(FF)) return null;
+      const IF = function(FF) {
+        return null !== rF(FF, "quickBuy") ? "quickBuy" : null !== rF(FF, "upgrades") ? "upgrades" : null
+      }(FF);
       return {
-        opens: xs && qs(ss, xs),
-        goldDot: Vs(ss, ds)
+        opens: IF && rF(FF, IF),
+        goldDot: zF(FF, cF)
       }
     }
   },
-  36540: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => Bs,
-      c: () => fs
+  36341: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => sF,
+      e: () => KF
     });
-    const fs = "image/jpeg",
-      Bs = "jpg"
+    const KF = "image/jpeg",
+      sF = "jpg"
   },
-  36546: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => rs,
-      d: () => Es,
-      g: () => qs
+  36344: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => bF,
+      g: () => oF,
+      k: () => rF
     });
-    var fs = xs(2037),
-      Bs = xs(5090),
-      Gs = xs(117),
-      Ys = xs(2116),
-      Xs = xs(36540);
+    var KF = IF(1967),
+      sF = IF(5021),
+      AF = IF(120),
+      uF = IF(2044),
+      iF = IF(36341);
 
-    function rs() {
-      return !(0, Gs.isMobileApp)() || fs.appBridge.supports("photos")
+    function bF() {
+      return !(0, AF.isMobileApp)() || KF.appBridge.supports("photos")
     }
-    async function Es(ss) {
-      var ds, xs;
-      if ((0, Gs.isMobileApp)()) {
+    async function oF(FF) {
+      var cF, IF;
+      if ((0, AF.isMobileApp)()) {
         const {
-          saved: ds
-        } = await fs.appBridge.request("photos.save", {
-          data: await (0, Bs.e)(ss),
-          mimeType: Xs.c
+          saved: cF
+        } = await KF.appBridge.request("photos.save", {
+          data: await (0, sF.e)(FF),
+          mimeType: iF.e
         });
-        return ds ? "saved" : "denied"
+        return cF ? "saved" : "denied"
       }
-      return (0, Gs.isIOS)() && null !== (ds = (xs = navigator).canShare) && void 0 !== ds && ds.call(xs, {
-        files: [ss]
-      }) ? qs(ss) : ((0, Ys.d)(ss, ss.name), "saved")
+      return (0, AF.isIOS)() && null !== (cF = (IF = navigator).canShare) && void 0 !== cF && cF.call(IF, {
+        files: [FF]
+      }) ? rF(FF) : ((0, uF.d)(FF, FF.name), "saved")
     }
-    async function qs(ss) {
+    async function rF(FF) {
       try {
         return await navigator.share({
-          files: [ss]
+          files: [FF]
         }), "shared"
-      } catch (ds) {
-        if (ds instanceof DOMException && "AbortError" === ds.name) return "Wj";
-        if (ds instanceof DOMException && "NotAllowedError" === ds.name) return "needsTap";
-        throw ds
+      } catch (cF) {
+        if (cF instanceof DOMException && "AbortError" === cF.name) return "NF";
+        if (cF instanceof DOMException && "NotAllowedError" === cF.name) return "needsTap";
+        throw cF
       }
     }
   },
-  36535: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Ls,
-      g: () => Vs,
-      h: () => Fs,
-      k: () => is
+  36325: (FF, cF, IF) => {
+    IF.d(cF, {
+      b: () => YF,
+      d: () => zF,
+      g: () => BF,
+      i: () => JF
     });
-    var fs = xs(16),
-      Bs = xs(36508),
-      Gs = xs(1956),
-      Ys = xs(36538);
-    const Xs = 64,
-      rs = 8;
-    async function Es(ss) {
+    var KF = IF(26),
+      sF = IF(36289),
+      AF = IF(1905),
+      uF = IF(36334);
+    const iF = 64,
+      bF = 8;
+    async function oF(FF) {
       try {
-        const ds = await createImageBitmap(ss, {
-          resizeWidth: Xs,
-          resizeHeight: Xs,
+        const cF = await createImageBitmap(FF, {
+          resizeWidth: iF,
+          resizeHeight: iF,
           resizeQuality: "high"
         });
         try {
-          const ss = document.createElement("canvas");
-          ss.width = Xs, ss.height = Xs;
-          const xs = ss.getContext("2d", {
+          const FF = document.createElement("canvas");
+          FF.width = iF, FF.height = iF;
+          const IF = FF.getContext("2d", {
             willReadFrequently: !0
           });
-          return xs.drawImage(ds, 0, 0, Xs, Xs),
-            function(ss) {
-              for (let ds = 0; ds < ss.length; ds += 4)
-                if (ss[ds] > rs || ss[ds + 1] > rs || ss[ds + 2] > rs) return !1;
+          return IF.drawImage(cF, 0, 0, iF, iF),
+            function(FF) {
+              for (let cF = 0; cF < FF.length; cF += 4)
+                if (FF[cF] > bF || FF[cF + 1] > bF || FF[cF + 2] > bF) return !1;
               return !0
-            }(xs.getImageData(0, 0, Xs, Xs).data)
+            }(IF.getImageData(0, 0, iF, iF).data)
         } finally {
-          ds.close()
+          cF.close()
         }
-      } catch (ds) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", ds), !1
+      } catch (cF) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", cF), !1
       }
     }
-    var qs = xs(36540);
-    const Ns = 8294400,
-      Ks = .92,
-      ws = 3;
-    class Ls extends Error {
-      constructor(ss) {
-        super(`The photo came out blank ${ss} times`), this.name = "BlankPhotoError"
+    var rF = IF(36341);
+    const GF = 8294400,
+      kF = .92,
+      QF = 3;
+    class YF extends Error {
+      constructor(FF) {
+        super(`The photo came out blank ${FF} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function Vs() {
-      (0, Gs.f)(), fs.c.set({
+    function zF() {
+      (0, AF.d)(), KF.c.set({
         screenshotMode: !0
       })
     }
 
-    function Fs() {
-      fs.c.set({
+    function BF() {
+      KF.c.set({
         screenshotMode: !1
       })
     }
-    async function is() {
-      const ss = performance.now(),
-        ds = await async function(ss, ds) {
-          let xs = 0;
-          for (; xs < ws;) {
-            let Bs;
+    async function JF() {
+      const FF = performance.now(),
+        cF = await async function(FF, cF) {
+          let IF = 0;
+          for (; IF < QF;) {
+            let sF;
             try {
-              Bs = await ss()
-            } catch (fs) {
-              if (0 === xs) throw fs;
+              sF = await FF()
+            } catch (KF) {
+              if (0 === IF) throw KF;
               return {
                 outcome: "failed",
-                error: fs,
-                blanks: xs
+                error: KF,
+                blanks: IF
               }
             }
-            if (!await ds(Bs)) return {
+            if (!await cF(sF)) return {
               outcome: "saved",
-              blob: Bs,
-              blanks: xs
+              blob: sF,
+              blanks: IF
             };
-            xs++
+            IF++
           }
           return {
             outcome: "refused",
-            blanks: xs
+            blanks: IF
           }
         }((async () => {
           const {
-            width: ss,
-            height: ds,
-            scale: xs
-          } = function(ss, ds, xs) {
-            const fs = Math.max(1, ss),
-              Bs = Math.max(1, ds),
-              Gs = Math.min(Math.max(1, xs), Math.sqrt(Ns / (fs * Bs)));
+            width: FF,
+            height: cF,
+            scale: IF
+          } = function(FF, cF, IF) {
+            const KF = Math.max(1, FF),
+              sF = Math.max(1, cF),
+              AF = Math.min(Math.max(1, IF), Math.sqrt(GF / (KF * sF)));
             return {
-              width: Math.round(fs * Gs),
-              height: Math.round(Bs * Gs),
-              scale: Gs
+              width: Math.round(KF * AF),
+              height: Math.round(sF * AF),
+              scale: AF
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await Bs.devTools.capturePhoto(ss, ds, {
-            scale: xs,
-            type: qs.c,
-            quality: Ks
+          return (await sF.devTools.capturePhoto(FF, cF, {
+            scale: IF,
+            type: rF.e,
+            quality: kF
           })).blob
-        }), Es);
-      if (ds.blanks > 0) {
-        const fs = (0, Ys.b)();
-        xs.e(340).then((() => xs(44789))).then((xs => {
+        }), oF);
+      if (cF.blanks > 0) {
+        const KF = (0, uF.d)();
+        IF.e(339).then((() => IF(44432))).then((IF => {
           let {
-            reportBlankPhoto: Bs
-          } = xs;
-          Bs(ds.blanks, ds.outcome, ss, fs)
-        })).catch((ss => {
-          console.warn("Screenshot mode: couldn't report a blank photo", ss)
+            reportBlankPhoto: sF
+          } = IF;
+          sF(cF.blanks, cF.outcome, FF, KF)
+        })).catch((FF => {
+          console.warn("Screenshot mode: couldn't report a blank photo", FF)
         }))
       }
-      switch (ds.outcome) {
+      switch (cF.outcome) {
         case "saved":
-          return new File([ds.blob], function(ss) {
-            const ds = ss => String(ss).padStart(2, "0"),
-              xs = `${ss.getFullYear()}${ds(ss.getMonth()+1)}${ds(ss.getDate())}`,
-              fs = `${ds(ss.getHours())}${ds(ss.getMinutes())}${ds(ss.getSeconds())}`;
-            return `bloxd-${xs}-${fs}.${qs.b}`
+          return new File([cF.blob], function(FF) {
+            const cF = FF => String(FF).padStart(2, "0"),
+              IF = `${FF.getFullYear()}${cF(FF.getMonth()+1)}${cF(FF.getDate())}`,
+              KF = `${cF(FF.getHours())}${cF(FF.getMinutes())}${cF(FF.getSeconds())}`;
+            return `bloxd-${IF}-${KF}.${rF.d}`
           }(new Date), {
-            type: qs.c
+            type: rF.e
           });
         case "refused":
-          throw new Ls(ds.blanks);
+          throw new YF(cF.blanks);
         case "failed":
-          throw ds.error
+          throw cF.error
       }
     }
   },
-  36685: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => Xs,
-      g: () => Gs,
-      j: () => Bs,
-      l: () => rs,
-      p: () => Ys
+  36466: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => iF,
+      h: () => AF,
+      k: () => sF,
+      m: () => bF,
+      p: () => uF
     });
-    var fs = xs(744);
+    var KF = IF(741);
 
-    function Bs(ss, ds) {
-      return !(0, fs.P)(ds) && !(0, fs.P)(ss) && ds in ss
+    function sF(FF, cF) {
+      return !(0, KF.y)(cF) && !(0, KF.y)(FF) && cF in FF
     }
 
-    function Gs(ss, ds, xs) {
-      var Bs, Gs;
-      return (isNaN(xs) || (0, fs.P)(ds.currency) || !(0, fs.P)(ss) && ds.currency in ss && xs <= ss[ds.currency].amount) && (null === (Bs = ds.canBuy) || void 0 === Bs || Bs) && !(null !== (Gs = ds.hidden) && void 0 !== Gs && Gs)
+    function AF(FF, cF, IF) {
+      var sF, AF;
+      return (isNaN(IF) || (0, KF.y)(cF.currency) || !(0, KF.y)(FF) && cF.currency in FF && IF <= FF[cF.currency].amount) && (null === (sF = cF.canBuy) || void 0 === sF || sF) && !(null !== (AF = cF.hidden) && void 0 !== AF && AF)
     }
 
-    function Ys(ss) {
-      return ss ? Object.keys(ss).sort(((ds, xs) => {
-        var fs, Bs, Gs, Ys;
-        const Xs = (null !== (fs = null === (Bs = ss[xs]) || void 0 === Bs ? void 0 : Bs.sortPriority) && void 0 !== fs ? fs : 0) - (null !== (Gs = null === (Ys = ss[ds]) || void 0 === Ys ? void 0 : Ys.sortPriority) && void 0 !== Gs ? Gs : 0);
-        return 0 !== Xs ? Xs : ds.localeCompare(xs)
+    function uF(FF) {
+      return FF ? Object.keys(FF).sort(((cF, IF) => {
+        var KF, sF, AF, uF;
+        const iF = (null !== (KF = null === (sF = FF[IF]) || void 0 === sF ? void 0 : sF.sortPriority) && void 0 !== KF ? KF : 0) - (null !== (AF = null === (uF = FF[cF]) || void 0 === uF ? void 0 : uF.sortPriority) && void 0 !== AF ? AF : 0);
+        return 0 !== iF ? iF : cF.localeCompare(IF)
       })) : []
     }
-    const Xs = 3e3,
-      rs = "openShopOnCategory"
+    const iF = 3e3,
+      bF = "openShopOnCategory"
   },
-  36745: (ss, ds, xs) => {
-    xs.d(ds, {
-      d: () => Gs
+  36544: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => AF
     });
-    const fs = {
+    const KF = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      Bs = {
-        ...fs,
+      sF = {
+        ...KF,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      Gs = {
-        player: fs,
-        store: Bs,
+      AF = {
+        player: KF,
+        store: sF,
         showcase: {
-          ...Bs,
+          ...sF,
           target: [0, 1.9, 0]
         }
       }
   },
-  36512: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => fs
+  36296: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => KF
     });
-    const fs = new Set(["chunkBorders"])
+    const KF = new Set(["chunkBorders"])
   },
-  36508: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      ALL_DEV_TOOLS: () => Ys,
-      coreDevTools: () => Es,
-      devTools: () => rs
+  36289: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      ALL_DEV_TOOLS: () => uF,
+      coreDevTools: () => oF,
+      devTools: () => bF
     });
-    var fs = xs(1015),
-      Bs = xs(1536),
-      Gs = xs(36512);
-    const Ys = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function Xs() {
+    var KF = IF(1032),
+      sF = IF(1509),
+      AF = IF(36296);
+    const uF = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function iF() {
       const {
-        noaDevTools: ss
-      } = await xs.e(297).then((() => xs(44785)));
-      return ss
+        noaDevTools: FF
+      } = await IF.e(296).then((() => IF(44424)));
+      return FF
     }
-    const rs = new class {
+    const bF = new class {
         constructor() {
-          this.loadHost = Xs, this.tools = Ys
+          this.loadHost = iF, this.tools = uF
         }
-        setHost(ss) {
-          this.tools = null === ss ? Ys : ss.tools, this.loadHost = null === ss ? Xs : async () => ss
+        setHost(FF) {
+          this.tools = null === FF ? uF : FF.tools, this.loadHost = null === FF ? iF : async () => FF
         }
-        supports(ss) {
-          return this.tools.has(ss)
+        supports(FF) {
+          return this.tools.has(FF)
         }
-        async downloadScene(ss, ds) {
-          const xs = await this.loadHost();
-          await xs.downloadScene(ss, ds)
+        async downloadScene(FF, cF) {
+          const IF = await this.loadHost();
+          await IF.downloadScene(FF, cF)
         }
-        async setAmbientLightIntensity(ss) {
-          const ds = await this.loadHost();
-          await ds.setAmbientLightIntensity(ss)
+        async setAmbientLightIntensity(FF) {
+          const cF = await this.loadHost();
+          await cF.setAmbientLightIntensity(FF)
         }
-        async capturePhoto(ss, ds, xs) {
-          return (await this.loadHost()).capturePhoto(ss, ds, xs)
+        async capturePhoto(FF, cF, IF) {
+          return (await this.loadHost()).capturePhoto(FF, cF, IF)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      Es = {
-        tools: Gs.c,
+      oF = {
+        tools: AF.d,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -1027,109 +1027,109 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    fs.D && rs.setHost(Es), (0, Bs.U)((() => {
-      rs.setHost(Es)
+    KF.D && bF.setHost(oF), (0, sF.O)((() => {
+      bF.setHost(oF)
     }))
   },
-  36742: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => Bs.d,
-      f: () => Gs,
-      h: () => Es
+  36538: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => sF.d,
+      g: () => AF,
+      j: () => oF
     });
-    var fs = xs(1890),
-      Bs = xs(36745);
+    var KF = IF(1826),
+      sF = IF(36544);
 
-    function Gs(ss) {
-      var ds;
+    function AF(FF) {
+      var cF;
       return {
-        ...Bs.d.store,
-        yaw: Bs.d.store.yaw + (null !== (ds = fs.d[ss].previewYaw) && void 0 !== ds ? ds : 0)
+        ...sF.d.store,
+        yaw: sF.d.store.yaw + (null !== (cF = KF.c[FF].previewYaw) && void 0 !== cF ? cF : 0)
       }
     }
 
-    function Ys(ss, ds) {
-      ss instanceof Promise ? ss.then(ds).catch((ss => {
-        console.error("Couldn't open the preview", ss)
-      })) : ds(ss)
+    function uF(FF, cF) {
+      FF instanceof Promise ? FF.then(cF).catch((FF => {
+        console.error("Couldn't open the preview", FF)
+      })) : cF(FF)
     }
-    class Xs {
-      constructor(ss) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Ys(ss, (ss => {
-          this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(this.size.width, this.size.height), null !== this.view && ss.show(this.view))
+    class iF {
+      constructor(FF) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, uF(FF, (FF => {
+          this.closed ? FF.close() : (this.opened = FF, null !== this.size && FF.resize(this.size.width, this.size.height), null !== this.view && FF.show(this.view))
         }))
       }
-      show(ss) {
-        var ds;
-        this.view = ss, null === (ds = this.opened) || void 0 === ds || ds.show(ss)
+      show(FF) {
+        var cF;
+        this.view = FF, null === (cF = this.opened) || void 0 === cF || cF.show(FF)
       }
-      resize(ss, ds) {
-        var xs;
+      resize(FF, cF) {
+        var IF;
         this.size = {
-          width: ss,
-          height: ds
-        }, null === (xs = this.opened) || void 0 === xs || xs.resize(ss, ds)
+          width: FF,
+          height: cF
+        }, null === (IF = this.opened) || void 0 === IF || IF.resize(FF, cF)
       }
       close() {
-        var ss;
-        this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
+        var FF;
+        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
       }
     }
-    class rs {
-      constructor(ss) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(ss).then((ss => ss.ready)), Ys(ss, (ss => {
-          this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(...this.size))
+    class bF {
+      constructor(FF) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(FF).then((FF => FF.ready)), uF(FF, (FF => {
+          this.closed ? FF.close() : (this.opened = FF, null !== this.size && FF.resize(...this.size))
         }))
       }
       get dev() {
         return this.opened.dev
       }
       isReady() {
-        var ss, ds;
-        return null !== (ss = null === (ds = this.opened) || void 0 === ds ? void 0 : ds.isReady()) && void 0 !== ss && ss
+        var FF, cF;
+        return null !== (FF = null === (cF = this.opened) || void 0 === cF ? void 0 : cF.isReady()) && void 0 !== FF && FF
       }
-      setCosmetic(ss, ds) {
-        var xs;
-        null === (xs = this.opened) || void 0 === xs || xs.setCosmetic(ss, ds)
+      setCosmetic(FF, cF) {
+        var IF;
+        null === (IF = this.opened) || void 0 === IF || IF.setCosmetic(FF, cF)
       }
-      setNametag(ss) {
-        var ds;
-        null === (ds = this.opened) || void 0 === ds || ds.setNametag(ss)
+      setNametag(FF) {
+        var cF;
+        null === (cF = this.opened) || void 0 === cF || cF.setNametag(FF)
       }
-      playEmote(ss) {
-        var ds;
-        null === (ds = this.opened) || void 0 === ds || ds.playEmote(ss)
+      playEmote(FF) {
+        var cF;
+        null === (cF = this.opened) || void 0 === cF || cF.playEmote(FF)
       }
-      setOrbit(ss) {
-        var ds;
-        null === (ds = this.opened) || void 0 === ds || ds.setOrbit(ss)
+      setOrbit(FF) {
+        var cF;
+        null === (cF = this.opened) || void 0 === cF || cF.setOrbit(FF)
       }
       resetCamera() {
-        var ss;
-        null === (ss = this.opened) || void 0 === ss || ss.resetCamera()
+        var FF;
+        null === (FF = this.opened) || void 0 === FF || FF.resetCamera()
       }
-      async untilDrawn(ss) {
-        var ds;
-        await this.ready, await (null === (ds = this.opened) || void 0 === ds ? void 0 : ds.untilDrawn(ss))
+      async untilDrawn(FF) {
+        var cF;
+        await this.ready, await (null === (cF = this.opened) || void 0 === cF ? void 0 : cF.untilDrawn(FF))
       }
       resize() {
-        for (var ss, ds = arguments.length, xs = new Array(ds), fs = 0; fs < ds; fs++) xs[fs] = arguments[fs];
-        this.size = xs, null === (ss = this.opened) || void 0 === ss || ss.resize(...xs)
+        for (var FF, cF = arguments.length, IF = new Array(cF), KF = 0; KF < cF; KF++) IF[KF] = arguments[KF];
+        this.size = IF, null === (FF = this.opened) || void 0 === FF || FF.resize(...IF)
       }
       close() {
-        var ss;
-        this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
+        var FF;
+        this.closed = !0, null === (FF = this.opened) || void 0 === FF || FF.close(), this.opened = null
       }
     }
-    const Es = new class {
+    const oF = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(ss) {
-        this.host = ss
+      setHost(FF) {
+        this.host = FF
       }
-      setDefaultHost(ss) {
-        this.makeDefault = ss
+      setDefaultHost(FF) {
+        this.makeDefault = FF
       }
       current() {
         if (null === this.host) {
@@ -1138,14 +1138,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(ss) {
-        return new Xs(this.current().openMob(ss))
+      openMob(FF) {
+        return new iF(this.current().openMob(FF))
       }
-      openPet(ss) {
-        return new Xs(this.current().openPet(ss))
+      openPet(FF) {
+        return new iF(this.current().openPet(FF))
       }
-      openMobLineup(ss) {
-        return new Xs(this.current().openMobLineup(ss))
+      openMobLineup(FF) {
+        return new iF(this.current().openMobLineup(FF))
       }
       client() {
         return this.current().client
@@ -1153,115 +1153,115 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(ss, ds) {
-        return new rs(this.current().openCharacter(ss, ds))
+      openCharacter(FF, cF) {
+        return new bF(this.current().openCharacter(FF, cF))
       }
     }
   },
-  36740: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => fs.e,
-      f: () => fs.f,
-      j: () => fs.h
+  36535: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => KF.e,
+      f: () => KF.g,
+      i: () => KF.j
     });
-    var fs = xs(36742);
-    class Bs {
-      constructor(ss) {
-        this.load = ss, this.loaded = null, this.loading = null
+    var KF = IF(36538);
+    class sF {
+      constructor(FF) {
+        this.load = FF, this.loaded = null, this.loading = null
       }
-      run(ss) {
-        return null !== this.loaded ? ss(this.loaded) : (this.loading ??= this.load().then((ss => (this.loaded = ss, ss)), (ss => {
-          throw this.loading = null, ss
-        })), this.loading.then(ss))
+      run(FF) {
+        return null !== this.loaded ? FF(this.loaded) : (this.loading ??= this.load().then((FF => (this.loaded = FF, FF)), (FF => {
+          throw this.loading = null, FF
+        })), this.loading.then(FF))
       }
     }
-    class Gs {
+    class AF {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Bs((() => Promise.all([xs.e(92), xs.e(292), xs.e(291), xs.e(316), xs.e(123), xs.e(317), xs.e(96), xs.e(93), xs.e(97), xs.e(314), xs.e(94), xs.e(95), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(341), xs.e(288), xs.e(304), xs.e(319), xs.e(322), xs.e(99), xs.e(281), xs.e(122), xs.e(294), xs.e(224), xs.e(140), xs.e(98), xs.e(186)]).then((() => xs(44802))))), this.characterScene = new Bs((() => Promise.all([xs.e(92), xs.e(292), xs.e(291), xs.e(316), xs.e(123), xs.e(317), xs.e(96), xs.e(93), xs.e(97), xs.e(314), xs.e(94), xs.e(95), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(341), xs.e(176), xs.e(288), xs.e(304), xs.e(319), xs.e(322), xs.e(99), xs.e(242), xs.e(281), xs.e(122), xs.e(294), xs.e(224), xs.e(140), xs.e(269), xs.e(98), xs.e(305), xs.e(184)]).then((() => xs(44916)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new sF((() => Promise.all([IF.e(92), IF.e(291), IF.e(290), IF.e(315), IF.e(123), IF.e(316), IF.e(96), IF.e(93), IF.e(97), IF.e(313), IF.e(94), IF.e(95), IF.e(323), IF.e(317), IF.e(322), IF.e(320), IF.e(312), IF.e(340), IF.e(287), IF.e(303), IF.e(318), IF.e(321), IF.e(99), IF.e(280), IF.e(122), IF.e(293), IF.e(224), IF.e(140), IF.e(98), IF.e(186)]).then((() => IF(44450))))), this.characterScene = new sF((() => Promise.all([IF.e(92), IF.e(291), IF.e(290), IF.e(315), IF.e(123), IF.e(316), IF.e(96), IF.e(93), IF.e(97), IF.e(313), IF.e(94), IF.e(95), IF.e(323), IF.e(317), IF.e(322), IF.e(320), IF.e(312), IF.e(340), IF.e(176), IF.e(287), IF.e(303), IF.e(318), IF.e(321), IF.e(99), IF.e(242), IF.e(280), IF.e(122), IF.e(293), IF.e(224), IF.e(140), IF.e(269), IF.e(98), IF.e(304), IF.e(184)]).then((() => IF(44559)))))
       }
-      openMob(ss) {
-        return this.mobScene.run((ds => ds.openMobPreview(ss)))
+      openMob(FF) {
+        return this.mobScene.run((cF => cF.openMobPreview(FF)))
       }
-      openPet(ss) {
-        return this.mobScene.run((ds => ds.openPetPreview(ss)))
+      openPet(FF) {
+        return this.mobScene.run((cF => cF.openPetPreview(FF)))
       }
-      openMobLineup(ss) {
-        return this.mobScene.run((ds => ds.openMobLineupPreview(ss)))
+      openMobLineup(FF) {
+        return this.mobScene.run((cF => cF.openMobLineupPreview(FF)))
       }
-      openCharacter(ss, ds) {
-        return this.characterScene.run((xs => xs.openCharacterPreview(ss, ds)))
+      openCharacter(FF, cF) {
+        return this.characterScene.run((IF => IF.openCharacterPreview(FF, cF)))
       }
     }
-    fs.h.setDefaultHost((() => new Gs))
+    KF.j.setDefaultHost((() => new AF))
   },
-  36538: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => Gs,
-      c: () => Bs
+  36334: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => AF,
+      f: () => sF
     });
-    let fs = null;
+    let KF = null;
 
-    function Bs() {
-      fs = performance.now()
+    function sF() {
+      KF = performance.now()
     }
 
-    function Gs() {
-      return fs
+    function AF() {
+      return KF
     }
   },
-  36802: (ss, ds, xs) => {
-    xs.d(ds, {
-      d: () => Ks,
-      g: () => qs,
-      j: () => Ns,
-      m: () => Es,
-      q: () => rs
+  36585: (FF, cF, IF) => {
+    IF.d(cF, {
+      c: () => kF,
+      f: () => rF,
+      i: () => GF,
+      k: () => oF,
+      n: () => bF
     });
-    var fs = xs(776),
-      Bs = xs(4029),
-      Gs = xs(1890);
-    const Ys = fs.v.filter((ss => !Gs.g.includes(ss)));
+    var KF = IF(771),
+      sF = IF(3961),
+      AF = IF(1826);
+    const uF = KF.w.filter((FF => !AF.g.includes(FF)));
 
-    function Xs(ss, ds) {
-      return Ys.includes(ss) && "string" === typeof ds && (0, Bs.d)(ss, ds)
+    function iF(FF, cF) {
+      return uF.includes(FF) && "string" === typeof cF && (0, sF.g)(FF, cF)
     }
 
-    function rs(ss) {
-      const ds = {};
-      for (const xs of Ys) {
-        const fs = ss[xs];
-        void 0 !== fs && Xs(xs, fs) && (ds[xs] = fs)
+    function bF(FF) {
+      const cF = {};
+      for (const IF of uF) {
+        const KF = FF[IF];
+        void 0 !== KF && iF(IF, KF) && (cF[IF] = KF)
       }
-      return ds
+      return cF
     }
 
-    function Es(ss) {
-      return 0 === Object.keys(ss).length
+    function oF(FF) {
+      return 0 === Object.keys(FF).length
     }
 
-    function qs(ss, ds) {
-      return Object.entries(ss).every((ss => {
-        let [xs, fs] = ss;
-        return ds[xs] === fs
+    function rF(FF, cF) {
+      return Object.entries(FF).every((FF => {
+        let [IF, KF] = FF;
+        return cF[IF] === KF
       }))
     }
 
-    function Ns(ss, ds) {
-      return qs(ss, ds) && qs(ds, ss)
+    function GF(FF, cF) {
+      return rF(FF, cF) && rF(cF, FF)
     }
 
-    function Ks(ss, ds, xs) {
-      return ss.some(((ss, fs) => fs !== xs && !Es(ss) && Ns(ss, ds)))
+    function kF(FF, cF, IF) {
+      return FF.some(((FF, KF) => KF !== IF && !oF(FF) && GF(FF, cF)))
     }
   },
-  36710: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => fs,
-      h: () => Bs
+  36492: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => KF,
+      h: () => sF
     });
-    const fs = "bedwarsQuickBuy",
-      Bs = ["damage", "protection", "generator"]
+    const KF = "bedwarsQuickBuy",
+      sF = ["damage", "protection", "generator"]
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

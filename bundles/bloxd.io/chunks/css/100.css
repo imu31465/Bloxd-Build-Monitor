@@ -4978,9 +4978,11 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   --bwCloseW: 7rem;
   --bwCloseH: 4rem;
   --bwTop: var(--notchTop);
-  --bwRight: calc(var(--bwCloseW) + max(1rem, 14px) + var(--notchRight));
+  --bwRight: calc(var(--bwCloseW) + max(1rem, 14px));
   --bwLeft: calc(var(--bwCloseW) + max(1rem, 14px) + var(--notchLeft));
-  --bwTileW: max(64px, min(var(--bwTileCap), (100cqw - var(--bwLeft) - var(--bwRight) - 2 * var(--bwPad) - var(--bwBarSpace) - (var(--bwCols) + 1) * var(--bwGap) - 4px)/var(--bwCols)));
+  --bwChromeW: calc(var(--bwPad)*2 + var(--bwBarSpace) + (var(--bwCols) + 1)*var(--bwGap) + 4px);
+  --bwTileW: max(64px, min(var(--bwTileCap), (100cqw - var(--bwLeft) - var(--bwRight) - var(--bwChromeW))/var(--bwCols)));
+  --bwPanelW: calc(var(--bwCols)*var(--bwTileW) + var(--bwChromeW));
   --bwRowH: calc((100cqh - var(--bwTop) - var(--bwMargin)*2 - var(--bwPad)*3 - var(--bwTab) - (var(--bwRows) + 1)*var(--bwGap) - 4px)/var(--bwRows));
   --bwTileH: max(64px, min(var(--bwRowH), max(var(--bwTileW) * 1.1, 8em)));
   grid-gap: var(--bwPad);
@@ -4992,7 +4994,7 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   display: grid;
   gap: var(--bwPad);
   grid-template-rows: auto minmax(0, 1fr);
-  margin: var(--bwTop) auto 0;
+  margin: var(--bwTop) 0 0 clamp(var(--bwLeft), (100cqw + var(--notchLeft) - var(--bwPanelW))/2, 100cqw - var(--bwPanelW) - var(--bwRight));
   max-height: calc(100cqh - var(--bwTop) - var(--bwMargin)*2);
   padding: var(--bwPad);
   position: relative
@@ -5001,9 +5003,7 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 @container (max-width: 1000px) {
   .BedwarsShopHost .BedwarsShop {
     --bwTileCap: 8.5em;
-    --bwLeft: calc(var(--bwMargin) + var(--notchLeft));
-    margin-left: var(--bwLeft);
-    margin-right: var(--bwRight)
+    --bwLeft: calc(var(--bwMargin) + var(--notchLeft))
   }
 }
 
@@ -5017,7 +5017,7 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 @media(orientation:portrait)and (max-width:600px) {
   .BedwarsShopHost .BedwarsShop {
     --bwTop: calc(var(--notchTop) + var(--bwCloseH) + var(--bwGap));
-    --bwRight: calc(var(--bwMargin) + var(--notchRight))
+    --bwRight: var(--bwMargin)
   }
 }
 

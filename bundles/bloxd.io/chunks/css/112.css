@@ -6444,6 +6444,28 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
   }
 }
 
+.ClientGameTopCentre {
+  container: client-game-top-centre/inline-size;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  left: 50%;
+  pointer-events: none;
+  position: fixed;
+  top: max(25vh, var(--top-hud-floor, 0px) + .5rem);
+  top: max(25dvh, var(--top-hud-floor, 0px) + .5rem);
+  translate: -50% 0;
+  width: min(45rem, 100vw - 2*(min(32rem, 32vw) + 1rem));
+  z-index: 1
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .ClientGameTopCentre {
+    width: calc(100vw - 128px)
+  }
+}
+
 .LeftCentre {
   align-items: flex-start;
   bottom: 0;

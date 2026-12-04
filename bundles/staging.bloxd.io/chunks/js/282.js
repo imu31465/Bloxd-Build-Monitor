@@ -1,84 +1,106 @@
 export const id = 282;
 export const ids = [282];
 export const modules = {
-  39596: (ss, ds, xs) => {
-    xs.d(ds, {
-      settleGuestBackupConflict: () => ws
+  42257: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      reportShaderPackCouldntRun: () => GF,
+      reportShaderPackFailedInGame: () => kF,
+      reportShaderPackSession: () => QF
     });
-    var fs = xs(1412),
-      Bs = xs(2284),
-      Gs = xs(1538),
-      Ys = xs(2218),
-      Xs = xs(16),
-      rs = xs(2675),
-      Es = xs(1429),
-      qs = xs(1168),
-      Ns = xs(1339),
-      Ks = xs(2693);
-    async function ws() {
-      try {
-        await Ys.b;
-        const ds = await Ns.userContextManager.getCurrentUserContext(),
-          xs = qs.d.heldConflict();
-        if (null === xs) return;
-        if (!Ls(ds, xs)) return void Vs("er", xs);
-        let fs;
-        try {
-          fs = await (0, Ns.postJsonWithMetricsCookiesAndJsonResponse)(`${Es.clientSideServerUrls.indexUrl}/index/guest-backup/yield`, {
-            token: xs.backup.token,
-            unread: xs.unread
-          }, {
-            retries: 2
-          }, ds.getMetricsCookies())
-        } catch (ss) {
-          return console.error("Couldn't ask whether the page's guest gives way to the app's guest backup's:", ss), void Vs("er", xs)
+    var KF = IF(727),
+      sF = IF(867),
+      AF = IF(1749),
+      uF = IF(2065),
+      iF = IF(1756),
+      bF = IF(39494),
+      oF = IF(1048),
+      rF = IF(4430);
+
+    function GF(FF) {
+      (0, uF.reportClientError)("matchmake_failed", FF, KF.j[KF.j.SHADER_PACK])
+    }
+
+    function kF() {
+      GF("shaderPack:failedToCompile"), rF.shaderPackPage.loadActive().then((async FF => {
+        if (null !== FF && void 0 !== FF && FF.presetCopy) {
+          const {
+            turnOffFailedPreset: cF
+          } = await IF.e(157).then((() => IF(8456)));
+          await cF(FF.presetCopy)
         }
-        await async function(ss, ds) {
-          if ("reason" in ds) {
-            var xs;
-            return "hasProgress" === ds.reason && (null === (xs = qs.d.heldConflict()) || void 0 === xs ? void 0 : xs.pageAccountId) !== ss.pageAccountId ? void Vs("er", ss) : (await qs.d.settle(), void Vs("hasProgress" === ds.reason ? "KE" : ds.reason, ss))
-          }
-          if (!Ls(await Ns.userContextManager.getCurrentUserContext(), ss)) return void Vs("er", ss);
-          const {
-            backup: fs
-          } = ss;
-          Vs("yielded", ss);
-          const {
-            gameAccountReleased: Bs
-          } = ds, Gs = await (0, Ks.h)(fs, {
-            leftKeepsGameAccount: !Bs,
-            gameAccountReleased: Bs
-          });
-          if (Gs !== fs.accountId) return void console.error(`The app's guest backup gave the device ${fs.accountId}, but it signed in as ${Gs}`);
-          (0, rs.g)(await Ns.userContextManager.getCurrentUserContext(), "welcomeBack")
-        }(xs, fs)
-      } catch (ss) {
-        console.error("Failed to settle the app's guest backup's conflict:", ss)
-      }
+      })).catch((FF => {
+        console.error("Failed to turn off the shader pack preset", FF)
+      }))
     }
-
-    function Ls(ss, ds) {
-      let {
-        whamm: xs,
-        type: Gs
-      } = ss;
-      return xs === ds.pageAccountId && null !== Gs && (Gs === fs.c.ANONYMOUS || (0, Bs.e)(Gs)) && !(0, Xs.f)(Xs.c.get("gameState"))
-    }
-
-    function Vs(ss, ds) {
-      let {
-        unread: xs,
-        pageAccountId: fs,
-        backup: Bs
-      } = ds;
-      (0, Gs.logClientLineFromEveryPage)("guest_backup_conflict", {
-        outcome: ss,
-        unread: xs ? "1" : "0",
-        page: fs,
-        backup: Bs.accountId
+    async function QF(FF, cF) {
+      var IF;
+      const KF = null === (IF = await rF.shaderPackPage.preload()) || void 0 === IF ? void 0 : IF.listing,
+        uF = (0, bF.c)();
+      KF && null !== uF && await iF.d.reportShaderPackSession(FF, {
+        packId: KF.packId,
+        sourceHash: KF.sourceHash,
+        game: (0, AF.d)(cF, sF.v, "other"),
+        playSessionId: uF,
+        visitSessionId: (0, oF.getVisitSessionId)()
       })
+    }
+  },
+  39494: (FF, cF, IF) => {
+    IF.d(cF, {
+      c: () => kF,
+      f: () => rF,
+      j: () => QF,
+      k: () => GF
+    });
+    var KF = IF(450),
+      sF = IF(1046),
+      AF = IF(1056),
+      uF = IF(49);
+    const iF = {
+        idStorageKey: "playSessionId",
+        lastActivityStorageKey: "playSessionLastActivityMs",
+        expiryMs: 3e5
+      },
+      bF = "playSessionGameNameWithVariation",
+      oF = "wasMatchmakePlayer";
+
+    function rF() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF.i;
+      (0, AF.e)(FF, iF)
+    }
+
+    function GF() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF.i).setItem(oF, !0)
+    }
+
+    function kF() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF.i;
+      return (0, AF.c)(FF, iF)
+    }
+
+    function QF(FF) {
+      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uF.i;
+      const IF = (0, AF.c)(cF, iF),
+        rF = function(FF) {
+          const cF = FF.getItem(bF);
+          return "string" !== typeof cF ? null : cF
+        }(cF),
+        GF = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF.i).getItem(oF)
+        }(cF);
+      let kF;
+      return kF = null !== IF && null !== rF && (0, AF.d)(cF, iF) && function(FF, cF, IF) {
+          const sF = (0, KF.hc)(FF),
+            AF = (0, KF.hc)(cF),
+            uF = (0, KF.bc)(FF),
+            iF = (0, KF.bc)(cF);
+          return !(sF !== AF || !IF) || sF === AF && uF === iF
+        }(rF, FF, GF) ? IF : (0, sF.e)(), (0, AF.i)(cF, iF, kF), cF.setItem(bF, FF),
+        function() {
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF.i).removeItem(oF)
+        }(cF), kF
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

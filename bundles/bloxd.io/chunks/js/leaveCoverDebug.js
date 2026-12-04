@@ -1,213 +1,213 @@
 export const id = 50;
 export const ids = [50];
 export const modules = {
-  6473: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      LEAVE_POINTER_MARGIN_PX: () => Xs,
-      RECHECK_MS: () => Ys,
-      iframeHost: () => Ks,
-      isNear: () => Ss,
-      leaveCoverLine: () => gs,
-      overlaps: () => Rs,
-      resetLeaveCoverDebugForTest: () => cs,
-      startLeaveCoverDebug: () => vs,
-      startLeaveCoverProbe: () => Hs,
-      whereIs: () => us
+  6373: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      LEAVE_POINTER_MARGIN_PX: () => iF,
+      RECHECK_MS: () => uF,
+      iframeHost: () => kF,
+      isNear: () => MF,
+      leaveCoverLine: () => RF,
+      overlaps: () => fF,
+      resetLeaveCoverDebugForTest: () => LF,
+      startLeaveCoverDebug: () => xF,
+      startLeaveCoverProbe: () => CF,
+      whereIs: () => tF
     });
-    var fs = xs(6481),
-      Bs = xs(4348),
-      Gs = xs(2078);
-    const Ys = 2e3,
-      Xs = 32,
-      rs = 80,
-      Es = ".EverythingMenuBannerDiv",
-      qs = "preroll";
+    var KF = IF(6380),
+      sF = IF(4290),
+      AF = IF(2012);
+    const uF = 2e3,
+      iF = 32,
+      bF = 80,
+      oF = ".EverythingMenuBannerDiv",
+      rF = "preroll";
 
-    function Ns(ss) {
-      const ds = ss.trim().replace(/[\s=]+/g, ".").slice(0, rs);
-      return "" === ds ? "-" : ds
+    function GF(FF) {
+      const cF = FF.trim().replace(/[\s=]+/g, ".").slice(0, bF);
+      return "" === cF ? "-" : cF
     }
 
-    function Ks(ss, ds) {
-      const xs = ss.getAttribute("src");
-      if (null === xs || "" === xs.trim()) return "none";
+    function kF(FF, cF) {
+      const IF = FF.getAttribute("src");
+      if (null === IF || "" === IF.trim()) return "none";
       try {
-        const ss = new URL(xs, ds);
-        return "http:" === ss.protocol || "https:" === ss.protocol ? ss.hostname : ss.protocol.replace(":", "")
+        const FF = new URL(IF, cF);
+        return "http:" === FF.protocol || "https:" === FF.protocol ? FF.hostname : FF.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function ws(ss) {
-      const ds = ss.closest(`#${qs}`);
-      return null === ds ? "no" : ds === ss ? "self" : "inside"
+    function QF(FF) {
+      const cF = FF.closest(`#${rF}`);
+      return null === cF ? "no" : cF === FF ? "self" : "inside"
     }
 
-    function Ls(ss) {
-      const ds = Number.parseFloat(ss.opacity);
-      return Number.isNaN(ds) ? 1 : ds
+    function YF(FF) {
+      const cF = Number.parseFloat(FF.opacity);
+      return Number.isNaN(cF) ? 1 : cF
     }
 
-    function Vs(ss, ds) {
-      return String(Number(ss.toFixed(ds)))
+    function zF(FF, cF) {
+      return String(Number(FF.toFixed(cF)))
     }
-    const Fs = {
+    const BF = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function is(ss, ds) {
-      const xs = ds.getComputedStyle(ss);
-      let fs = Ls(xs);
-      for (let Bs = ss.parentElement; null !== Bs; Bs = Bs.parentElement) fs *= Ls(ds.getComputedStyle(Bs));
+    function JF(FF, cF) {
+      const IF = cF.getComputedStyle(FF);
+      let KF = YF(IF);
+      for (let sF = FF.parentElement; null !== sF; sF = sF.parentElement) KF *= YF(cF.getComputedStyle(sF));
       return {
-        opacity: `${Ns(xs.opacity)}/${Vs(fs,2)}`,
-        visibility: Ns(xs.visibility),
-        display: Ns(xs.display)
+        opacity: `${GF(IF.opacity)}/${zF(KF,2)}`,
+        visibility: GF(IF.visibility),
+        display: GF(IF.display)
       }
     }
 
-    function Os(ss) {
-      const ds = ss.getBoundingClientRect();
-      return `${Math.round(ds.width)}x${Math.round(ds.height)}`
+    function SF(FF) {
+      const cF = FF.getBoundingClientRect();
+      return `${Math.round(cF.width)}x${Math.round(cF.height)}`
     }
 
-    function ps() {
-      if ((0, Gs.f)()) return "showing";
-      const ss = (0, Gs.b)();
-      return null === ss ? "-" : Vs(Math.max(0, performance.now() - ss.endedAt) / 1e3, 1)
+    function VF() {
+      if ((0, AF.c)()) return "showing";
+      const FF = (0, AF.b)();
+      return null === FF ? "-" : zF(Math.max(0, performance.now() - FF.endedAt) / 1e3, 1)
     }
 
-    function us(ss, ds) {
-      return null !== ss.closest(Es) ? "banner" : null !== ds && ds.contains(ss) ? "app" : "body"
+    function tF(FF, cF) {
+      return null !== FF.closest(oF) ? "banner" : null !== cF && cF.contains(FF) ? "app" : "body"
     }
 
-    function gs(ss, ds, xs, fs) {
-      var Bs, Gs, Ys;
-      if (null === ss || ss === ds || ds.contains(ss)) return null;
-      const Xs = ss.ownerDocument.defaultView,
-        rs = null === Xs || void 0 === Xs ? void 0 : Xs.getComputedStyle(ss),
-        Es = null === Xs ? Fs : is(ss, Xs),
-        qs = "IFRAME" === ss.tagName ? ss : ss.contains(ds) ? null : ss.querySelector("iframe"),
-        Ls = null === qs || null === Xs ? Fs : is(qs, Xs);
-      return `leave covered ${[["trigger",fs],["where",us(ss,xs)],["tag",ss.tagName.toLowerCase()],["id",Ns(ss.id)],["class",Ns(null!==(Bs=ss.getAttribute("class"))&&void 0!==Bs?Bs:"")],["z",Ns(null!==(Gs=null===rs||void 0===rs?void 0:rs.zIndex)&&void 0!==Gs?Gs:"")],["position",Ns(null!==(Ys=null===rs||void 0===rs?void 0:rs.position)&&void 0!==Ys?Ys:"")],["size",Os(ss)],["iframe",null===qs?"-":Ns(Ks(qs,ss.ownerDocument.baseURI))],["preroll",ws(ss)],["opacity",Es.opacity],["visibility",Es.visibility],["display",Es.display],["frameSize",null===qs?"-":Os(qs)],["frameOpacity",Ls.opacity],["frameVisibility",Ls.visibility],["frameDisplay",Ls.display],["adEndedAgo",ps()]].map((ss=>{let[ds,xs]=ss;return`${ds}=${xs}`})).join(" ")}`
+    function RF(FF, cF, IF, KF) {
+      var sF, AF, uF;
+      if (null === FF || FF === cF || cF.contains(FF)) return null;
+      const iF = FF.ownerDocument.defaultView,
+        bF = null === iF || void 0 === iF ? void 0 : iF.getComputedStyle(FF),
+        oF = null === iF ? BF : JF(FF, iF),
+        rF = "IFRAME" === FF.tagName ? FF : FF.contains(cF) ? null : FF.querySelector("iframe"),
+        YF = null === rF || null === iF ? BF : JF(rF, iF);
+      return `leave covered ${[["trigger",KF],["where",tF(FF,IF)],["tag",FF.tagName.toLowerCase()],["id",GF(FF.id)],["class",GF(null!==(sF=FF.getAttribute("class"))&&void 0!==sF?sF:"")],["z",GF(null!==(AF=null===bF||void 0===bF?void 0:bF.zIndex)&&void 0!==AF?AF:"")],["position",GF(null!==(uF=null===bF||void 0===bF?void 0:bF.position)&&void 0!==uF?uF:"")],["size",SF(FF)],["iframe",null===rF?"-":GF(kF(rF,FF.ownerDocument.baseURI))],["preroll",QF(FF)],["opacity",oF.opacity],["visibility",oF.visibility],["display",oF.display],["frameSize",null===rF?"-":SF(rF)],["frameOpacity",YF.opacity],["frameVisibility",YF.visibility],["frameDisplay",YF.display],["adEndedAgo",VF()]].map((FF=>{let[cF,IF]=FF;return`${cF}=${IF}`})).join(" ")}`
     }
 
-    function es(ss) {
-      const ds = ss.getBoundingClientRect();
-      return 0 === ds.width || 0 === ds.height ? null : {
-        x: ds.left + ds.width / 2,
-        y: ds.top + ds.height / 2
+    function pF(FF) {
+      const cF = FF.getBoundingClientRect();
+      return 0 === cF.width || 0 === cF.height ? null : {
+        x: cF.left + cF.width / 2,
+        y: cF.top + cF.height / 2
       }
     }
 
-    function Rs(ss, ds) {
-      const xs = ss.getBoundingClientRect(),
-        fs = ds.getBoundingClientRect();
-      return Math.max(xs.left, fs.left) < Math.min(xs.right, fs.right) && Math.max(xs.top, fs.top) < Math.min(xs.bottom, fs.bottom)
+    function fF(FF, cF) {
+      const IF = FF.getBoundingClientRect(),
+        KF = cF.getBoundingClientRect();
+      return Math.max(IF.left, KF.left) < Math.min(IF.right, KF.right) && Math.max(IF.top, KF.top) < Math.min(IF.bottom, KF.bottom)
     }
 
-    function Ss(ss, ds, xs, fs) {
-      const Bs = ss.getBoundingClientRect();
-      return ds >= Bs.left - fs && ds <= Bs.right + fs && xs >= Bs.top - fs && xs <= Bs.bottom + fs
+    function MF(FF, cF, IF, KF) {
+      const sF = FF.getBoundingClientRect();
+      return cF >= sF.left - KF && cF <= sF.right + KF && IF >= sF.top - KF && IF <= sF.bottom + KF
     }
 
-    function bs(ss) {
-      (0, Bs.k)("leavecover", ss)
+    function eF(FF) {
+      (0, sF.i)("leavecover", FF)
     }
-    const Ws = new Set;
+    const DF = new Set;
 
-    function cs() {
-      Ws.clear()
+    function LF() {
+      DF.clear()
     }
 
-    function Hs(ss) {
-      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bs;
-      const xs = ss.ownerDocument,
-        fs = xs.defaultView;
-      if (null === fs) return () => {};
-      const Bs = (ss, xs) => {
-          null === ss || Ws.has(xs) || (Ws.add(xs), ds(ss))
+    function CF(FF) {
+      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eF;
+      const IF = FF.ownerDocument,
+        KF = IF.defaultView;
+      if (null === KF) return () => {};
+      const sF = (FF, IF) => {
+          null === FF || DF.has(IF) || (DF.add(IF), cF(FF))
         },
-        Gs = ds => {
-          const fs = ss.isConnected ? es(ss) : null;
-          if (null === fs) return;
-          const Gs = xs.elementFromPoint(fs.x, fs.y);
-          if (null !== Gs) {
-            const fs = xs.getElementById("root");
-            Bs(gs(Gs, ss, fs, ds), us(Gs, fs))
+        AF = cF => {
+          const KF = FF.isConnected ? pF(FF) : null;
+          if (null === KF) return;
+          const AF = IF.elementFromPoint(KF.x, KF.y);
+          if (null !== AF) {
+            const KF = IF.getElementById("root");
+            sF(RF(AF, FF, KF, cF), tF(AF, KF))
           }
         };
-      let rs = null;
-      const Es = ss => {
-        rs = {
-          x: ss.clientX,
-          y: ss.clientY
+      let bF = null;
+      const oF = FF => {
+        bF = {
+          x: FF.clientX,
+          y: FF.clientY
         }
       };
-      let qs = null;
-      const Ns = () => {
-          qs = setTimeout((() => {
-            qs = null;
-            const ds = xs.activeElement;
-            if ("IFRAME" !== (null === ds || void 0 === ds ? void 0 : ds.tagName) || !ss.isConnected) return;
-            const fs = es(ss),
-              Gs = null !== fs && Ss(ds, fs.x, fs.y, 0),
-              Ys = rs,
-              Es = null !== Ys && Ss(ss, Ys.x, Ys.y, Xs);
-            if (Rs(ds, ss) && (Gs || Es)) {
-              const fs = xs.getElementById("root");
-              Bs(gs(ds, ss, fs, "blurIframe"), us(ds, fs))
+      let rF = null;
+      const GF = () => {
+          rF = setTimeout((() => {
+            rF = null;
+            const cF = IF.activeElement;
+            if ("IFRAME" !== (null === cF || void 0 === cF ? void 0 : cF.tagName) || !FF.isConnected) return;
+            const KF = pF(FF),
+              AF = null !== KF && MF(cF, KF.x, KF.y, 0),
+              uF = bF,
+              oF = null !== uF && MF(FF, uF.x, uF.y, iF);
+            if (fF(cF, FF) && (AF || oF)) {
+              const KF = IF.getElementById("root");
+              sF(RF(cF, FF, KF, "blurIframe"), tF(cF, KF))
             }
           }), 0)
         },
-        Ks = fs.requestAnimationFrame((() => {
-          Gs("open")
+        kF = KF.requestAnimationFrame((() => {
+          AF("open")
         })),
-        ws = setTimeout((() => {
-          Gs("recheck")
-        }), Ys);
-      return fs.addEventListener("pointermove", Es, {
+        QF = setTimeout((() => {
+          AF("recheck")
+        }), uF);
+      return KF.addEventListener("pointermove", oF, {
         capture: !0,
         passive: !0
-      }), fs.addEventListener("pointerdown", Es, {
+      }), KF.addEventListener("pointerdown", oF, {
         capture: !0,
         passive: !0
-      }), fs.addEventListener("blur", Ns), () => {
-        fs.cancelAnimationFrame(Ks), clearTimeout(ws), null !== qs && clearTimeout(qs), fs.removeEventListener("pointermove", Es, {
+      }), KF.addEventListener("blur", GF), () => {
+        KF.cancelAnimationFrame(kF), clearTimeout(QF), null !== rF && clearTimeout(rF), KF.removeEventListener("pointermove", oF, {
           capture: !0
-        }), fs.removeEventListener("pointerdown", Es, {
+        }), KF.removeEventListener("pointerdown", oF, {
           capture: !0
-        }), fs.removeEventListener("blur", Ns)
+        }), KF.removeEventListener("blur", GF)
       }
     }
 
-    function vs() {
-      (0, fs.h)(Hs)
+    function xF() {
+      (0, KF.g)(CF)
     }
   },
-  6481: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => Ys,
-      g: () => Gs,
-      h: () => Bs
+  6380: (FF, cF, IF) => {
+    IF.d(cF, {
+      b: () => uF,
+      f: () => AF,
+      g: () => sF
     });
-    let fs = null;
+    let KF = null;
 
-    function Bs(ss) {
-      fs = ss
+    function sF(FF) {
+      KF = FF
     }
 
-    function Gs() {
-      return fs
+    function AF() {
+      return KF
     }
 
-    function Ys(ss) {
-      return "bloxd" === ss.site && !ss.isMobileApp && !ss.isTouchScreen
+    function uF(FF) {
+      return "bloxd" === FF.site && !FF.isMobileApp && !FF.isTouchScreen
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);
