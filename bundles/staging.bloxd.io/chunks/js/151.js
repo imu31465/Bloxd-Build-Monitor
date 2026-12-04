@@ -1,131 +1,131 @@
 export const id = 151;
 export const ids = [151];
 export const modules = {
-  8253: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => WU,
-      g: () => KU,
-      h: () => oU,
-      l: () => xU
+  8350: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ks,
+      f: () => ws,
+      i: () => Ns,
+      m: () => Ls
     });
-    var tU = FU(55),
-      aU = FU(8242),
-      gU = FU(1849),
-      pU = FU(8237),
-      nU = FU(8262),
-      NU = FU(1342);
-    const dU = "shaderPackListingView",
-      AU = "shaderPackListingFilterOpen";
+    var fs = xs(66),
+      Bs = xs(8337),
+      Gs = xs(1831),
+      Ys = xs(8329),
+      Xs = xs(8358),
+      rs = xs(1331);
+    const Es = "shaderPackListingView",
+      qs = "shaderPackListingFilterOpen";
 
-    function oU() {
-      var UU;
-      const [uU, FU] = (0, nU.b)(dU, aU.F[0]);
-      return [null !== (UU = aU.F.find((UU => UU === uU))) && void 0 !== UU ? UU : aU.F[0], FU]
+    function Ns() {
+      var ss;
+      const [ds, xs] = (0, Xs.d)(Es, Bs.M[0]);
+      return [null !== (ss = Bs.M.find((ss => ss === ds))) && void 0 !== ss ? ss : Bs.M[0], xs]
     }
 
-    function WU() {
-      (0, tU.useEffect)((() => () => {
-        window.location.pathname.startsWith(pU.eb) || (0, pU.n)()
+    function Ks() {
+      (0, fs.useEffect)((() => () => {
+        window.location.pathname.startsWith(Ys.W) || (0, Ys.l)()
       }), [])
     }
 
-    function KU() {
-      return (0, nU.b)(AU, !1)
+    function ws() {
+      return (0, Xs.d)(qs, !1)
     }
 
-    function xU() {
+    function Ls() {
       const {
-        userContext: UU,
-        isUserContextUpdating: uU
-      } = (0, NU.b)(), [FU, aU] = (0, tU.useState)(null), pU = (0, tU.useRef)(new Set);
+        userContext: ss,
+        isUserContextUpdating: ds
+      } = (0, rs.d)(), [xs, Bs] = (0, fs.useState)(null), Ys = (0, fs.useRef)(new Set);
 
-      function nU(UU, uU) {
-        aU((FU => {
-          const tU = new Set(FU);
-          return uU ? tU.add(UU) : tU.delete(UU), tU
+      function Xs(ss, ds) {
+        Bs((xs => {
+          const fs = new Set(xs);
+          return ds ? fs.add(ss) : fs.delete(ss), fs
         }))
       }
-      return (0, tU.useEffect)((() => {
-        if (uU) return;
-        let FU = !1;
-        return gU.e.getFavouriteShaderPacks(UU).then((UU => {
-          FU || aU(new Set(UU))
-        })).catch((UU => {
-          console.error("Failed to get favourite shader packs", UU), FU || aU(new Set)
+      return (0, fs.useEffect)((() => {
+        if (ds) return;
+        let xs = !1;
+        return Gs.b.getFavouriteShaderPacks(ss).then((ss => {
+          xs || Bs(new Set(ss))
+        })).catch((ss => {
+          console.error("Failed to get favourite shader packs", ss), xs || Bs(new Set)
         })), () => {
-          FU = !0
+          xs = !0
         }
-      }), [UU, uU]), {
-        isFavourite: UU => null === FU ? null : FU.has(UU),
-        toggle: function(uU) {
-          if (null === FU || pU.current.has(uU)) return;
-          pU.current.add(uU);
-          const tU = !FU.has(uU);
-          nU(uU, tU), (tU ? gU.e.favouriteShaderPack(UU, uU) : gU.e.unfavouriteShaderPack(UU, uU)).catch((UU => {
-            console.error("Failed to change a favourite shader pack", UU), nU(uU, !tU)
+      }), [ss, ds]), {
+        isFavourite: ss => null === xs ? null : xs.has(ss),
+        toggle: function(ds) {
+          if (null === xs || Ys.current.has(ds)) return;
+          Ys.current.add(ds);
+          const fs = !xs.has(ds);
+          Xs(ds, fs), (fs ? Gs.b.favouriteShaderPack(ss, ds) : Gs.b.unfavouriteShaderPack(ss, ds)).catch((ss => {
+            console.error("Failed to change a favourite shader pack", ss), Xs(ds, !fs)
           })).finally((() => {
-            pU.current.delete(uU)
+            Ys.current.delete(ds)
           }))
         }
       }
     }
   },
-  8237: (UU, uU, FU) => {
-    FU.d(uU, {
-      D: () => BU,
-      H: () => xU,
-      J: () => bU,
-      N: () => yU,
-      R: () => AU,
-      V: () => zU,
-      Z: () => LU,
-      bb: () => kU,
-      cb: () => rU,
-      e: () => qU,
-      eb: () => pU,
-      fb: () => IU,
-      h: () => hU,
-      j: () => eU,
-      jb: () => NU,
-      lb: () => nU,
-      n: () => WU,
-      pb: () => jU,
-      q: () => oU,
-      qb: () => QU,
-      tb: () => CU,
-      u: () => JU,
-      vb: () => cU,
-      w: () => KU,
-      z: () => SU
+  8329: (ss, ds, xs) => {
+    xs.d(ds, {
+      $: () => rs,
+      B: () => Ls,
+      D: () => is,
+      G: () => cs,
+      K: () => qs,
+      M: () => vs,
+      Q: () => Vs,
+      R: () => as,
+      T: () => As,
+      W: () => Ys,
+      Z: () => zs,
+      cb: () => Xs,
+      d: () => Os,
+      db: () => Zs,
+      eb: () => Cs,
+      fb: () => ps,
+      h: () => bs,
+      hb: () => Hs,
+      j: () => Fs,
+      l: () => Ks,
+      o: () => Ns,
+      q: () => Us,
+      u: () => ws,
+      v: () => Ts,
+      z: () => ls
     });
-    var tU = FU(8242),
-      aU = FU(177),
-      gU = FU(6072);
-    const pU = "/shader-packs",
-      nU = `${pU}/publish`;
+    var fs = xs(8337),
+      Bs = xs(724),
+      Gs = xs(5963);
+    const Ys = "/shader-packs",
+      Xs = `${Ys}/publish`;
 
-    function NU(UU) {
-      return `${pU}/${encodeURIComponent(UU)}`
+    function rs(ss) {
+      return `${Ys}/${encodeURIComponent(ss)}`
     }
-    let dU = null;
+    let Es = null;
 
-    function AU(UU) {
-      dU = UU
-    }
-
-    function oU() {
-      return dU
+    function qs(ss) {
+      Es = ss
     }
 
-    function WU() {
-      dU = null
+    function Ns() {
+      return Es
     }
 
-    function KU(UU) {
-      return UU.playerHasRank("developer") || UU.playerHasRank("admin")
+    function Ks() {
+      Es = null
     }
-    const xU = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      LU = {
+
+    function ws(ss) {
+      return ss.playerHasRank("developer") || ss.playerHasRank("admin")
+    }
+    const Ls = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      Vs = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -134,89 +134,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function eU(UU, uU) {
-      return UU.withFeatures.includes(uU) ? "with" : UU.withoutFeatures.includes(uU) ? "without" : null
+    function Fs(ss, ds) {
+      return ss.withFeatures.includes(ds) ? "with" : ss.withoutFeatures.includes(ds) ? "without" : null
     }
 
-    function bU(UU) {
-      return null === UU ? "with" : "with" === UU ? "without" : null
+    function is(ss) {
+      return null === ss ? "with" : "with" === ss ? "without" : null
     }
 
-    function qU(UU) {
-      return "with" === UU ? "only" : null === UU ? "include" : void 0
+    function Os(ss) {
+      return "with" === ss ? "only" : null === ss ? "include" : void 0
     }
 
-    function CU(UU, uU) {
-      const FU = eU(UU, uU),
-        tU = UU => UU.filter((UU => UU !== uU));
+    function ps(ss, ds) {
+      const xs = Fs(ss, ds),
+        fs = ss => ss.filter((ss => ss !== ds));
       return {
-        withFeatures: null === FU ? [...UU.withFeatures, uU] : tU(UU.withFeatures),
-        withoutFeatures: "with" === FU ? [...UU.withoutFeatures, uU] : tU(UU.withoutFeatures)
+        withFeatures: null === xs ? [...ss.withFeatures, ds] : fs(ss.withFeatures),
+        withoutFeatures: "with" === xs ? [...ss.withoutFeatures, ds] : fs(ss.withoutFeatures)
       }
     }
-    const vU = "section",
-      iU = "sort",
-      sU = "filters",
-      GU = "q",
-      PU = "banned",
-      hU = "popular",
-      EU = "strict";
+    const us = "section",
+      gs = "sort",
+      es = "filters",
+      Rs = "q",
+      Ss = "banned",
+      bs = "popular",
+      Ws = "strict";
 
-    function yU(UU) {
-      var uU, FU, aU;
-      const pU = UU.get(vU),
-        nU = (null !== (uU = UU.get(sU)) && void 0 !== uU ? uU : EU).split(","),
-        NU = UU.get(PU);
+    function cs(ss) {
+      var ds, xs, Bs;
+      const Ys = ss.get(us),
+        Xs = (null !== (ds = ss.get(es)) && void 0 !== ds ? ds : Ws).split(","),
+        rs = ss.get(Ss);
       return {
-        section: "favourites" === pU || "mine" === pU ? pU : "explore",
-        sort: null !== (FU = tU.C.find((uU => uU === UU.get(iU)))) && void 0 !== FU ? FU : hU,
-        withFeatures: xU.filter((UU => nU.includes(UU) && !nU.includes(`-${UU}`))),
-        withoutFeatures: xU.filter((UU => nU.includes(`-${UU}`))),
-        searchQuery: (null === (aU = UU.get(GU)) || void 0 === aU ? void 0 : aU.slice(0, tU.L)) || null,
-        pageNumber: (0, gU.f)(UU.get(gU.b)),
-        banned: "only" === NU ? "with" : "include" === NU ? null : "without"
+        section: "favourites" === Ys || "mine" === Ys ? Ys : "explore",
+        sort: null !== (xs = fs.C.find((ds => ds === ss.get(gs)))) && void 0 !== xs ? xs : bs,
+        withFeatures: Ls.filter((ss => Xs.includes(ss) && !Xs.includes(`-${ss}`))),
+        withoutFeatures: Ls.filter((ss => Xs.includes(`-${ss}`))),
+        searchQuery: (null === (Bs = ss.get(Rs)) || void 0 === Bs ? void 0 : Bs.slice(0, fs.R)) || null,
+        pageNumber: (0, Gs.d)(ss.get(Gs.c)),
+        banned: "only" === rs ? "with" : "include" === rs ? null : "without"
       }
     }
 
-    function cU(UU, uU) {
-      var FU;
-      const tU = ZU(uU);
-      (0, gU.i)(UU, vU, "explore" === uU.section ? null : uU.section), (0, gU.i)(UU, iU, uU.sort === hU ? null : uU.sort), (0, gU.i)(UU, sU, tU === EU ? null : tU), (0, gU.i)(UU, GU, uU.searchQuery), (0, gU.i)(UU, PU, null !== (FU = qU(uU.banned)) && void 0 !== FU ? FU : null), (0, gU.m)(UU, uU.pageNumber)
+    function Hs(ss, ds) {
+      var xs;
+      const fs = ys(ds);
+      (0, Gs.f)(ss, us, "explore" === ds.section ? null : ds.section), (0, Gs.f)(ss, gs, ds.sort === bs ? null : ds.sort), (0, Gs.f)(ss, es, fs === Ws ? null : fs), (0, Gs.f)(ss, Rs, ds.searchQuery), (0, Gs.f)(ss, Ss, null !== (xs = Os(ds.banned)) && void 0 !== xs ? xs : null), (0, Gs.j)(ss, ds.pageNumber)
     }
 
-    function zU(UU) {
-      const uU = new URLSearchParams;
-      return cU(uU, {
+    function vs(ss) {
+      const ds = new URLSearchParams;
+      return Hs(ds, {
         section: "explore",
-        sort: hU,
-        withFeatures: "strict" === UU ? [UU] : [UU, "strict"],
+        sort: bs,
+        withFeatures: "strict" === ss ? [ss] : [ss, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${pU}?${uU.toString()}`
+      }), `${Ys}?${ds.toString()}`
     }
 
-    function JU(UU) {
-      return ZU(UU) === EU
+    function Us(ss) {
+      return ys(ss) === Ws
     }
 
-    function SU(UU) {
-      return null !== UU.searchQuery || "with" === UU.banned || ZU(UU) !== EU
+    function Ts(ss) {
+      return null !== ss.searchQuery || "with" === ss.banned || ys(ss) !== Ws
     }
 
-    function ZU(UU) {
-      return xU.flatMap((uU => {
-        const FU = eU(UU, uU);
-        return "with" === FU ? [uU] : "without" === FU ? [`-${uU}`] : []
+    function ys(ss) {
+      return Ls.flatMap((ds => {
+        const xs = Fs(ss, ds);
+        return "with" === xs ? [ds] : "without" === xs ? [`-${ds}`] : []
       })).join(",")
     }
-    const jU = {
+    const Zs = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      QU = {
+      Cs = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -224,95 +224,95 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function rU(UU) {
-      return Math.round(100 * Math.max(0, 1 - 1 / UU))
+    function As(ss) {
+      return Math.round(100 * Math.max(0, 1 - 1 / ss))
     }
 
-    function IU(UU, uU, FU, aU) {
-      const gU = [];
-      UU.isBanned && gU.push({
+    function zs(ss, ds, xs, Bs) {
+      const Gs = [];
+      ss.isBanned && Gs.push({
         tone: "warning",
-        text: aU("shaderPackListing:ownerBanned"),
+        text: Bs("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: pU
-      } = UU;
-      if (null === UU.brokenError || pU && !pU.error || gU.push({
+        pending: Ys
+      } = ss;
+      if (null === ss.brokenError || Ys && !Ys.error || Gs.push({
           tone: "warning",
-          text: aU("shaderPackListing:ownerBroken"),
-          detail: UU.brokenError
-        }), null !== pU && void 0 !== pU && pU.error) gU.push({
+          text: Bs("shaderPackListing:ownerBroken"),
+          detail: ss.brokenError
+        }), null !== Ys && void 0 !== Ys && Ys.error) Gs.push({
         tone: "warning",
-        text: aU(uU ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, tU.o)(pU.error) ? null : pU.error
+        text: Bs(ds ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, fs.m)(Ys.error) ? null : Ys.error
       });
-      else if (pU) {
-        const UU = null === pU.renderNotBefore ? 0 : pU.renderNotBefore - FU,
-          tU = String(Math.ceil(UU / 6e4)),
-          nU = aU(uU ? UU > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : UU > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: tU
+      else if (Ys) {
+        const ss = null === Ys.renderNotBefore ? 0 : Ys.renderNotBefore - xs,
+          fs = String(Math.ceil(ss / 6e4)),
+          Xs = Bs(ds ? ss > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : ss > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: fs
           });
-        gU.push({
+        Gs.push({
           tone: "info",
-          text: nU,
+          text: Xs,
           detail: null
         })
       }
-      return UU.listed || gU.push({
+      return ss.listed || Gs.push({
         tone: "info",
-        text: aU("shaderPackListing:ownerUnlisted"),
+        text: Bs("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), gU
+      }), Gs
     }
 
-    function kU(UU) {
-      return Math.max(1, Math.round(UU / 1024))
+    function as(ss) {
+      return Math.max(1, Math.round(ss / 1024))
     }
 
-    function BU(UU, uU, FU) {
-      return UU instanceof aU.c && UU.errorMessageForUser ? UU.errorMessageForUser : uU(FU)
+    function ls(ss, ds, xs) {
+      return ss instanceof Bs.e && ss.errorMessageForUser ? ss.errorMessageForUser : ds(xs)
     }
   },
-  8262: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => gU
+  8358: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Gs
     });
-    var tU = FU(55),
-      aU = FU(34);
+    var fs = xs(66),
+      Bs = xs(31);
 
-    function gU(UU, uU) {
-      var FU;
-      const [gU, pU] = (0, tU.useState)(null !== (FU = aU.g.getItem(UU)) && void 0 !== FU ? FU : uU);
-      return [gU, uU => {
-        aU.g.setItem(UU, uU), pU(uU)
+    function Gs(ss, ds) {
+      var xs;
+      const [Gs, Ys] = (0, fs.useState)(null !== (xs = Bs.i.getItem(ss)) && void 0 !== xs ? xs : ds);
+      return [Gs, ds => {
+        Bs.i.setItem(ss, ds), Ys(ds)
       }]
     }
   },
-  8242: (UU, uU, FU) => {
-    FU.d(uU, {
-      C: () => gU,
-      D: () => nU,
-      E: () => pU,
-      F: () => tU,
-      J: () => WU,
-      L: () => AU,
-      O: () => iU,
-      R: () => oU,
-      S: () => dU,
-      e: () => LU,
-      h: () => bU,
-      k: () => eU,
-      l: () => KU,
-      o: () => vU,
-      q: () => xU,
-      s: () => GU,
-      v: () => NU,
-      y: () => aU,
-      z: () => sU
+  8337: (ss, ds, xs) => {
+    xs.d(ds, {
+      A: () => es,
+      C: () => Gs,
+      G: () => Xs,
+      I: () => Ys,
+      M: () => fs,
+      P: () => Ks,
+      R: () => qs,
+      S: () => gs,
+      T: () => Ns,
+      X: () => Es,
+      b: () => Vs,
+      d: () => is,
+      h: () => Fs,
+      i: () => ws,
+      m: () => us,
+      n: () => Ls,
+      r: () => Rs,
+      t: () => rs,
+      w: () => Bs
     });
-    const tU = ["forest", "desert", "water", "night", "cave"];
-    const aU = {
+    const fs = ["forest", "desert", "water", "night", "cave"];
+    const Bs = {
         full: {
           width: 3840,
           height: 2160
@@ -326,59 +326,59 @@ export const modules = {
           height: 360
         }
       },
-      gU = ["popular", "updated", "newest"],
-      pU = 3,
-      nU = 32,
-      NU = 300;
+      Gs = ["popular", "updated", "newest"],
+      Ys = 3,
+      Xs = 32,
+      rs = 300;
 
-    function dU(UU, uU) {
-      return UU.slice(0, uU).replace(/[\uD800-\uDBFF]$/, "")
+    function Es(ss, ds) {
+      return ss.slice(0, ds).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const AU = 64,
-      oU = 512,
-      WU = 18e5;
+    const qs = 64,
+      Ns = 512,
+      Ks = 18e5;
 
-    function KU(UU) {
-      const uU = UU,
-        FU = null === uU || void 0 === uU ? void 0 : uU.files;
-      return "number" === typeof(null === uU || void 0 === uU ? void 0 : uU.apiVersion) && "string" === typeof uU.name && (null === uU.author || "string" === typeof uU.author) && (void 0 === uU.keepCircleShadows || "boolean" === typeof uU.keepCircleShadows) && "object" === typeof FU && null !== FU && Object.values(FU).every((UU => "string" === typeof UU))
+    function ws(ss) {
+      const ds = ss,
+        xs = null === ds || void 0 === ds ? void 0 : ds.files;
+      return "number" === typeof(null === ds || void 0 === ds ? void 0 : ds.apiVersion) && "string" === typeof ds.name && (null === ds.author || "string" === typeof ds.author) && (void 0 === ds.keepCircleShadows || "boolean" === typeof ds.keepCircleShadows) && "object" === typeof xs && null !== xs && Object.values(xs).every((ss => "string" === typeof ss))
     }
 
-    function xU(UU, uU) {
+    function Ls(ss, ds) {
       return {
-        apiVersion: uU.apiVersion,
-        name: UU.name,
-        author: UU.ownerName,
-        description: UU.description || null,
-        keepCircleShadows: !0 === uU.keepCircleShadows
+        apiVersion: ds.apiVersion,
+        name: ss.name,
+        author: ss.ownerName,
+        description: ss.description || null,
+        keepCircleShadows: !0 === ds.keepCircleShadows
       }
     }
-    const LU = "Bloxdhub",
-      eU = "https://bloxdhub.com/shaders";
+    const Vs = "Bloxdhub",
+      Fs = "https://bloxdhub.com/shaders";
 
-    function bU(UU) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(UU)}`
+    function is(ss) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(ss)}`
     }
-    const qU = "Screenshot generation failed.",
-      CU = "Its screenshots couldn't be generated:";
+    const Os = "Screenshot generation failed.",
+      ps = "Its screenshots couldn't be generated:";
 
-    function vU(UU) {
-      var uU;
-      return UU === qU || null !== (uU = null === UU || void 0 === UU ? void 0 : UU.startsWith(CU)) && void 0 !== uU && uU
-    }
-
-    function iU(UU, uU) {
-      return `shaderPacks/${UU}/${uU}.json`
+    function us(ss) {
+      var ds;
+      return ss === Os || null !== (ds = null === ss || void 0 === ss ? void 0 : ss.startsWith(ps)) && void 0 !== ds && ds
     }
 
-    function sU(UU, uU, FU, tU) {
-      return null === uU.renderId ? GU(UU, uU.baselineVersion, FU, tU) : `${UU}/${function(UU,uU,FU,tU){return`shaderPacks/${UU}/${uU}/${FU}-${tU}.webp`}(uU.packId,uU.renderId,FU,tU)}`
+    function gs(ss, ds) {
+      return `shaderPacks/${ss}/${ds}.json`
     }
 
-    function GU(UU, uU, FU, tU) {
-      return `${UU}/${function(UU,uU,FU){return`shaderPacks/baseline/${UU}/${uU}-${FU}.webp`}(uU,FU,tU)}`
+    function es(ss, ds, xs, fs) {
+      return null === ds.renderId ? Rs(ss, ds.baselineVersion, xs, fs) : `${ss}/${function(ss,ds,xs,fs){return`shaderPacks/${ss}/${ds}/${xs}-${fs}.webp`}(ds.packId,ds.renderId,xs,fs)}`
+    }
+
+    function Rs(ss, ds, xs, fs) {
+      return `${ss}/${function(ss,ds,xs){return`shaderPacks/baseline/${ss}/${ds}-${xs}.webp`}(ds,xs,fs)}`
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

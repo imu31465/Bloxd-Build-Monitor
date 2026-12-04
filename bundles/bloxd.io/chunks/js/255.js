@@ -1,167 +1,167 @@
 export const id = 255;
 export const ids = [255];
 export const modules = {
-  36915: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => nU,
-      i: () => gU,
-      m: () => aU
+  36859: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Xs,
+      e: () => Gs,
+      h: () => Bs
     });
-    let tU = "/";
+    let fs = "/";
 
-    function aU(UU) {
-      tU = UU
+    function Bs(ss) {
+      fs = ss
     }
 
-    function gU() {
-      return tU
+    function Gs() {
+      return fs
     }
-    let pU = !1;
-    async function nU(UU, uU) {
-      if (!pU) {
-        pU = !0;
+    let Ys = !1;
+    async function Xs(ss, ds) {
+      if (!Ys) {
+        Ys = !0;
         try {
           const [{
-            reloadBloxd: tU
+            reloadBloxd: fs
           }, {
-            NotificationProvider: aU
-          }] = await Promise.all([Promise.resolve().then((() => FU(2155))), Promise.resolve().then((() => FU(1667)))]);
-          if (!UU || !0 === await aU.showPromptPopup({
+            NotificationProvider: Bs
+          }] = await Promise.all([Promise.resolve().then((() => xs(2102))), Promise.resolve().then((() => xs(1636)))]);
+          if (!ss || !0 === await Bs.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void tU(uU)
-        } catch (tU) {
-          console.error("Leaving the replay failed", tU)
+            }).getResult()) return void fs(ds)
+        } catch (fs) {
+          console.error("Leaving the replay failed", fs)
         }
-        pU = !1
+        Ys = !1
       }
     }
   },
-  44574: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => AU,
-      g: () => pU,
-      j: () => NU,
-      n: () => gU,
-      o: () => nU,
-      q: () => dU
+  44532: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => qs,
+      e: () => Ys,
+      h: () => rs,
+      l: () => Gs,
+      m: () => Xs,
+      n: () => Es
     });
-    let tU = null,
-      aU = null;
+    let fs = null,
+      Bs = null;
 
-    function gU(UU, uU) {
-      return tU = UU, aU = null, nU(uU), () => {
-        tU === UU && (tU = null, aU = null)
+    function Gs(ss, ds) {
+      return fs = ss, Bs = null, Xs(ds), () => {
+        fs === ss && (fs = null, Bs = null)
       }
     }
 
-    function pU() {
-      return null === aU ? null : {
-        ...aU
+    function Ys() {
+      return null === Bs ? null : {
+        ...Bs
       }
     }
 
-    function nU(UU) {
-      var uU;
-      null !== (uU = tU) && void 0 !== uU && uU(UU) && (aU = {
-        ...UU
+    function Xs(ss) {
+      var ds;
+      null !== (ds = fs) && void 0 !== ds && ds(ss) && (Bs = {
+        ...ss
       })
     }
 
-    function NU() {
-      return "undefined" === typeof location ? null : function(UU) {
-        const uU = new URLSearchParams(UU).get("renderDistanceMax");
-        if (null === uU || !/^\d{1,2}$/.test(uU)) return null;
-        const FU = Number(uU);
-        return FU >= 1 && FU <= 64 ? FU : null
+    function rs() {
+      return "undefined" === typeof location ? null : function(ss) {
+        const ds = new URLSearchParams(ss).get("renderDistanceMax");
+        if (null === ds || !/^\d{1,2}$/.test(ds)) return null;
+        const xs = Number(ds);
+        return xs >= 1 && xs <= 64 ? xs : null
       }(location.search)
     }
 
-    function dU(UU, uU) {
-      return null === uU ? UU : {
-        horizontal: Math.min(UU.horizontal, uU),
-        vertical: UU.vertical
+    function Es(ss, ds) {
+      return null === ds ? ss : {
+        horizontal: Math.min(ss.horizontal, ds),
+        vertical: ss.vertical
       }
     }
 
-    function AU(UU, uU) {
-      return null === uU ? UU : dU(null !== UU && void 0 !== UU ? UU : {
+    function qs(ss, ds) {
+      return null === ds ? ss : Es(null !== ss && void 0 !== ss ? ss : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, uU)
+      }, ds)
     }
   },
-  44585: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => aU,
-      d: () => gU
+  44543: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Bs,
+      e: () => Gs
     });
-    let tU = null;
+    let fs = null;
 
-    function aU(UU, uU) {
-      tU = {
-        conn: UU,
-        reason: uU
+    function Bs(ss, ds) {
+      fs = {
+        conn: ss,
+        reason: ds
       }
     }
 
-    function gU(UU) {
-      var uU;
-      const FU = (null === (uU = tU) || void 0 === uU ? void 0 : uU.conn) === UU ? tU.reason : null;
-      return tU = null, FU
+    function Gs(ss) {
+      var ds;
+      const xs = (null === (ds = fs) || void 0 === ds ? void 0 : ds.conn) === ss ? fs.reason : null;
+      return fs = null, xs
     }
   },
-  39209: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => AU,
-      e: () => NU,
-      i: () => nU,
-      l: () => dU
+  39062: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => qs,
+      f: () => rs,
+      g: () => Xs,
+      h: () => Es
     });
-    var tU = FU(2408);
-    let aU = null,
-      gU = 0;
-    const pU = new Set;
+    var fs = xs(2379);
+    let Bs = null,
+      Gs = 0;
+    const Ys = new Set;
 
-    function nU() {
-      return aU
+    function Xs() {
+      return Bs
     }
 
-    function NU() {
-      return gU
+    function rs() {
+      return Gs
     }
 
-    function dU(UU) {
-      aU = UU, gU++, (0, tU.e)();
-      for (const uU of pU) uU()
+    function Es(ss) {
+      Bs = ss, Gs++, (0, fs.b)();
+      for (const ds of Ys) ds()
     }
 
-    function AU(UU) {
-      pU.add(UU)
+    function qs(ss) {
+      Ys.add(ss)
     }
   },
-  44637: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => gU,
-      e: () => aU
+  44588: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Gs,
+      d: () => Bs
     });
-    let tU = {
+    let fs = {
       fire: () => {},
       close: () => {}
     };
 
-    function aU(UU) {
-      tU = UU
+    function Bs(ss) {
+      fs = ss
     }
 
-    function gU() {
-      return tU
+    function Gs() {
+      return fs
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

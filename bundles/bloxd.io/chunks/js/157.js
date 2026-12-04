@@ -1,376 +1,376 @@
 export const id = 157;
 export const ids = [157, 162];
 export const modules = {
-  8318: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      SHADER_PACK_PRESETS: () => nU,
-      isShaderPackPreset: () => NU,
-      loadShaderPackPreset: () => dU,
-      toStoredPreset: () => AU,
-      turnOffFailedPreset: () => WU,
-      withCurrentPreset: () => oU
+  8421: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      SHADER_PACK_PRESETS: () => Xs,
+      isShaderPackPreset: () => rs,
+      loadShaderPackPreset: () => Es,
+      toStoredPreset: () => qs,
+      turnOffFailedPreset: () => Ks,
+      withCurrentPreset: () => Ns
     });
-    var tU = FU(8281),
-      aU = FU(8323),
-      gU = FU(4616),
-      pU = FU(776);
-    const nU = ["low", "high", "ultra"];
+    var fs = xs(8388),
+      Bs = xs(8428),
+      Gs = xs(4523),
+      Ys = xs(1040);
+    const Xs = ["low", "high", "ultra"];
 
-    function NU(UU) {
-      return nU.includes(UU)
+    function rs(ss) {
+      return Xs.includes(ss)
     }
-    async function dU(UU) {
+    async function Es(ss) {
       const {
-        PRESET_SOURCES: uU
-      } = await FU.e(233).then((() => FU(36509)));
-      return (0, tU.g)(uU[UU])
+        PRESET_SOURCES: ds
+      } = await xs.e(233).then((() => xs(36421)));
+      return (0, fs.g)(ds[ss])
     }
 
-    function AU(UU, uU, FU) {
+    function qs(ss, ds, xs) {
       return {
-        ...(0, aU.toStoredShaderPack)(UU, uU),
-        preset: FU
+        ...(0, Bs.toStoredShaderPack)(ss, ds),
+        preset: xs
       }
     }
-    async function oU(UU, uU) {
-      var FU;
-      if (!NU(UU.preset)) return UU;
-      let tU;
+    async function Ns(ss, ds) {
+      var xs;
+      if (!rs(ss.preset)) return ss;
+      let fs;
       try {
-        tU = AU(await dU(UU.preset), null, UU.preset)
-      } catch (oU) {
-        return console.error(`Failed to load shader pack preset ${UU.preset}`, oU), UU
+        fs = qs(await Es(ss.preset), null, ss.preset)
+      } catch (Ns) {
+        return console.error(`Failed to load shader pack preset ${ss.preset}`, Ns), ss
       }
-      const gU = null === (FU = UU.validation) || void 0 === FU ? void 0 : FU.failedInGame,
-        nU = void 0 !== gU && (!0 === gU || gU.clientBuild !== (0, pU.g)());
-      return KU(UU, tU) && !nU ? UU : await (0, aU.replaceShaderPack)(UU, tU, uU) ? tU : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), UU)
+      const Gs = null === (xs = ss.validation) || void 0 === xs ? void 0 : xs.failedInGame,
+        Xs = void 0 !== Gs && (!0 === Gs || Gs.clientBuild !== (0, Ys.f)());
+      return ws(ss, fs) && !Xs ? ss : await (0, Bs.replaceShaderPack)(ss, fs, ds) ? fs : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), ss)
     }
-    async function WU(UU) {
-      var uU;
-      const FU = await (0, gU.g)(!0);
-      NU(UU.preset) && (null === FU || void 0 === FU ? void 0 : FU.preset) === UU.preset && !0 === (null === (uU = FU.validation) || void 0 === uU ? void 0 : uU.ok) && KU(FU, UU) && await (0, aU.replaceShaderPack)(FU, {
-        ...FU,
+    async function Ks(ss) {
+      var ds;
+      const xs = await (0, Gs.f)(!0);
+      rs(ss.preset) && (null === xs || void 0 === xs ? void 0 : xs.preset) === ss.preset && !0 === (null === (ds = xs.validation) || void 0 === ds ? void 0 : ds.ok) && ws(xs, ss) && await (0, Bs.replaceShaderPack)(xs, {
+        ...xs,
         validation: {
-          ...FU.validation,
+          ...xs.validation,
           ok: !1,
           failedInGame: {
-            clientBuild: (0, pU.g)()
+            clientBuild: (0, Ys.f)()
           }
         }
       }, null)
     }
 
-    function KU(UU, uU) {
-      const FU = Object.keys(UU.files);
-      return JSON.stringify(UU.manifest) === JSON.stringify(uU.manifest) && FU.length === Object.keys(uU.files).length && FU.every((FU => Object.hasOwn(uU.files, FU) && UU.files[FU] === uU.files[FU]))
+    function ws(ss, ds) {
+      const xs = Object.keys(ss.files);
+      return JSON.stringify(ss.manifest) === JSON.stringify(ds.manifest) && xs.length === Object.keys(ds.files).length && xs.every((xs => Object.hasOwn(ds.files, xs) && ss.files[xs] === ds.files[xs]))
     }
   },
-  8281: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => dU,
-      g: () => AU
+  8388: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Es,
+      g: () => qs
     });
-    var tU = FU(4605),
-      aU = FU(4600),
-      gU = FU(5154);
-    const pU = 33554432,
-      nU = 1024,
-      NU = 65536;
-    async function dU(UU) {
-      const uU = (0, gU.k)(UU);
-      if (uU) {
-        if (uU.size > pU) throw new gU.d("shaderPack:loadZipTooBig", {
-          megabytes: String(pU / 1048576)
+    var fs = xs(4511),
+      Bs = xs(4507),
+      Gs = xs(5054);
+    const Ys = 33554432,
+      Xs = 1024,
+      rs = 65536;
+    async function Es(ss) {
+      const ds = (0, Gs.q)(ss);
+      if (ds) {
+        if (ds.size > Ys) throw new Gs.d("shaderPack:loadZipTooBig", {
+          megabytes: String(Ys / 1048576)
         });
-        return async function(UU) {
-          return oU((0, gU.f)(UU, nU).map((uU => ({
-            path: uU.path,
-            read: FU => (0, gU.h)(UU, uU, FU)
+        return async function(ss) {
+          return Ns((0, Gs.i)(ss, Xs).map((ds => ({
+            path: ds.path,
+            read: xs => (0, Gs.m)(ss, ds, xs)
           }))))
-        }(new Uint8Array(await uU.arrayBuffer()))
+        }(new Uint8Array(await ds.arrayBuffer()))
       }
-      return oU(UU.map((UU => ({
-        path: (0, gU.g)(UU),
-        read: uU => async function(UU, uU) {
-          return UU.size > uU ? null : new Uint8Array(await UU.arrayBuffer())
-        }(UU, uU)
+      return Ns(ss.map((ss => ({
+        path: (0, Gs.k)(ss),
+        read: ds => async function(ss, ds) {
+          return ss.size > ds ? null : new Uint8Array(await ss.arrayBuffer())
+        }(ss, ds)
       }))))
     }
-    async function AU(UU) {
-      return oU(Object.keys(UU).map((uU => {
-        const FU = (new TextEncoder).encode(UU[uU]);
+    async function qs(ss) {
+      return Ns(Object.keys(ss).map((ds => {
+        const xs = (new TextEncoder).encode(ss[ds]);
         return {
-          path: uU,
-          read: async UU => FU.byteLength > UU ? null : FU
+          path: ds,
+          read: async ss => xs.byteLength > ss ? null : xs
         }
       })))
     }
-    async function oU(UU) {
-      const uU = function(UU) {
-          const uU = UU.length > 0 ? UU[0].path.indexOf("/") : -1;
-          if (-1 === uU) return UU;
-          const FU = UU[0].path.slice(0, uU + 1);
-          if (!UU.every((UU => UU.path.startsWith(FU)))) return UU;
-          return UU.map((UU => ({
-            ...UU,
-            path: UU.path.slice(FU.length)
+    async function Ns(ss) {
+      const ds = function(ss) {
+          const ds = ss.length > 0 ? ss[0].path.indexOf("/") : -1;
+          if (-1 === ds) return ss;
+          const xs = ss[0].path.slice(0, ds + 1);
+          if (!ss.every((ss => ss.path.startsWith(xs)))) return ss;
+          return ss.map((ss => ({
+            ...ss,
+            path: ss.path.slice(xs.length)
           })))
-        }(UU.filter((UU => !(0, gU.e)(UU.path)))),
-        FU = uU.filter((UU => "pack.json" === UU.path.toLowerCase()));
-      if (0 === FU.length) throw new gU.d("shaderPack:loadNoManifest");
-      if (FU.length > 1) throw new gU.d("shaderPack:loadDuplicateManifest");
-      const pU = FU[0],
-        nU = await pU.read(NU);
-      if (null === nU) throw new gU.d("shaderPack:loadManifestTooBig", {
-        kilobytes: String(NU / 1024)
+        }(ss.filter((ss => !(0, Gs.g)(ss.path)))),
+        xs = ds.filter((ss => "pack.json" === ss.path.toLowerCase()));
+      if (0 === xs.length) throw new Gs.d("shaderPack:loadNoManifest");
+      if (xs.length > 1) throw new Gs.d("shaderPack:loadDuplicateManifest");
+      const Ys = xs[0],
+        Xs = await Ys.read(rs);
+      if (null === Xs) throw new Gs.d("shaderPack:loadManifestTooBig", {
+        kilobytes: String(rs / 1024)
       });
-      const dU = function(UU) {
-          let uU;
+      const Es = function(ss) {
+          let ds;
           try {
-            uU = JSON.parse(UU)
-          } catch (dU) {
-            throw new gU.d("shaderPack:loadManifestNotJson", {
-              error: dU.message
+            ds = JSON.parse(ss)
+          } catch (Es) {
+            throw new Gs.d("shaderPack:loadManifestNotJson", {
+              error: Es.message
             }, {
-              cause: dU
+              cause: Es
             })
           }
-          if ("object" !== typeof uU || null === uU || Array.isArray(uU)) throw new gU.d("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof ds || null === ds || Array.isArray(ds)) throw new Gs.d("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: FU,
-            name: tU,
-            author: pU,
-            description: nU,
-            keepCircleShadows: NU
-          } = uU;
-          if (void 0 === FU) throw new gU.d("shaderPack:loadNoApiVersion", {
-            version: String(aU.d)
+            apiVersion: xs,
+            name: fs,
+            author: Ys,
+            description: Xs,
+            keepCircleShadows: rs
+          } = ds;
+          if (void 0 === xs) throw new Gs.d("shaderPack:loadNoApiVersion", {
+            version: String(Bs.b)
           });
-          if (!(0, aU.i)(FU)) throw new gU.d("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(FU),
-            version: String(aU.d)
+          if (!(0, Bs.i)(xs)) throw new Gs.d("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(xs),
+            version: String(Bs.b)
           });
-          if ("string" !== typeof tU || "" === tU.trim()) throw new gU.d("shaderPack:loadNoName");
-          if (void 0 !== pU && null !== pU && "string" !== typeof pU) throw new gU.d("shaderPack:loadAuthorNotString");
-          if (void 0 !== nU && null !== nU && "string" !== typeof nU) throw new gU.d("shaderPack:loadDescriptionNotString");
-          if (void 0 !== NU && "boolean" !== typeof NU) throw new gU.d("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof fs || "" === fs.trim()) throw new Gs.d("shaderPack:loadNoName");
+          if (void 0 !== Ys && null !== Ys && "string" !== typeof Ys) throw new Gs.d("shaderPack:loadAuthorNotString");
+          if (void 0 !== Xs && null !== Xs && "string" !== typeof Xs) throw new Gs.d("shaderPack:loadDescriptionNotString");
+          if (void 0 !== rs && "boolean" !== typeof rs) throw new Gs.d("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: FU,
-            name: tU,
-            author: "string" === typeof pU ? pU : null,
-            description: "string" === typeof nU && "" !== nU.trim() ? nU : null,
-            keepCircleShadows: !0 === NU
+            apiVersion: xs,
+            name: fs,
+            author: "string" === typeof Ys ? Ys : null,
+            description: "string" === typeof Xs && "" !== Xs.trim() ? Xs : null,
+            keepCircleShadows: !0 === rs
           }
-        }(WU(nU, pU.path)),
-        AU = uU.filter((UU => UU.path.toLowerCase().endsWith(".wgsl"))).sort(((UU, uU) => (0, tU.j)(UU.path, uU.path)));
-      if (0 === AU.length) throw new gU.d("shaderPack:loadNoWgsl");
-      if (AU.length > tU.d) throw new gU.d("shaderPack:loadTooManyWgsl", {
-        count: String(tU.d)
+        }(Ks(Xs, Ys.path)),
+        qs = ds.filter((ss => ss.path.toLowerCase().endsWith(".wgsl"))).sort(((ss, ds) => (0, fs.o)(ss.path, ds.path)));
+      if (0 === qs.length) throw new Gs.d("shaderPack:loadNoWgsl");
+      if (qs.length > fs.b) throw new Gs.d("shaderPack:loadTooManyWgsl", {
+        count: String(fs.b)
       });
-      const oU = AU.find(((UU, uU) => uU > 0 && UU.path === AU[uU - 1].path));
-      if (oU) throw new gU.d("shaderPack:loadDuplicatePath", {
-        path: oU.path
+      const Ns = qs.find(((ss, ds) => ds > 0 && ss.path === qs[ds - 1].path));
+      if (Ns) throw new Gs.d("shaderPack:loadDuplicatePath", {
+        path: Ns.path
       });
-      const KU = [];
-      let xU = tU.e;
-      for (const aU of AU) {
-        const UU = await aU.read(xU);
-        if (null === UU) throw new gU.d("shaderPack:loadSourceTooBig", {
-          kilobytes: String(tU.e / 1024)
+      const ws = [];
+      let Ls = fs.f;
+      for (const Bs of qs) {
+        const ss = await Bs.read(Ls);
+        if (null === ss) throw new Gs.d("shaderPack:loadSourceTooBig", {
+          kilobytes: String(fs.f / 1024)
         });
-        xU -= UU.byteLength, KU.push({
-          path: aU.path,
-          source: WU(UU, aU.path)
+        Ls -= ss.byteLength, ws.push({
+          path: Bs.path,
+          source: Ks(ss, Bs.path)
         })
       }
       return {
-        manifest: dU,
-        files: KU
+        manifest: Es,
+        files: ws
       }
     }
 
-    function WU(UU, uU) {
+    function Ks(ss, ds) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(UU)
-      } catch (FU) {
-        throw new gU.d("shaderPack:loadNotUtf8", {
-          path: uU
+        }).decode(ss)
+      } catch (xs) {
+        throw new Gs.d("shaderPack:loadNotUtf8", {
+          path: ds
         }, {
-          cause: FU
+          cause: xs
         })
       }
     }
   },
-  8323: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      forgetOwnShaderPack: () => vU,
-      forgetShaderPackActiveHint: () => ZU,
-      isOtherApiVersion: () => cU,
-      isShaderPackActive: () => EU,
-      loadOwnShaderPack: () => CU,
-      pageShaderPackValidationVersion: () => zU,
-      reconcileStoredShaderPackHint: () => SU,
-      removeShaderPack: () => hU,
-      replaceShaderPack: () => sU,
-      restoreOwnShaderPack: () => qU,
-      saveShaderPack: () => eU,
-      saveShaderPackIfNone: () => iU,
-      shaderPackNeedsCheck: () => JU,
-      storedPackOutcome: () => yU,
-      storedShaderPackFiles: () => KU,
-      switchShaderPack: () => bU,
-      toStoredShaderPack: () => WU
+  8428: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      forgetOwnShaderPack: () => us,
+      forgetShaderPackActiveHint: () => ys,
+      isOtherApiVersion: () => Hs,
+      isShaderPackActive: () => Ws,
+      loadOwnShaderPack: () => ps,
+      pageShaderPackValidationVersion: () => vs,
+      reconcileStoredShaderPackHint: () => Ts,
+      removeShaderPack: () => bs,
+      replaceShaderPack: () => es,
+      restoreOwnShaderPack: () => Os,
+      saveShaderPack: () => Fs,
+      saveShaderPackIfNone: () => gs,
+      shaderPackNeedsCheck: () => Us,
+      storedPackOutcome: () => cs,
+      storedShaderPackFiles: () => ws,
+      switchShaderPack: () => is,
+      toStoredShaderPack: () => Ks
     });
-    var tU = FU(4605),
-      aU = FU(4600),
-      gU = FU(34),
-      pU = FU(858),
-      nU = FU(4621),
-      NU = FU(4616),
-      dU = FU(4628);
-    const AU = "shaderPackOwn";
-    let oU = null;
+    var fs = xs(4511),
+      Bs = xs(4507),
+      Gs = xs(31),
+      Ys = xs(1124),
+      Xs = xs(4530),
+      rs = xs(4523),
+      Es = xs(4532);
+    const qs = "shaderPackOwn";
+    let Ns = null;
 
-    function WU(UU, uU, FU) {
+    function Ks(ss, ds, xs) {
       return {
-        manifest: UU.manifest,
-        files: (0, tU.r)(UU.files),
-        validation: uU,
-        ...FU && {
-          listing: FU
+        manifest: ss.manifest,
+        files: (0, fs.x)(ss.files),
+        validation: ds,
+        ...xs && {
+          listing: xs
         }
       }
     }
 
-    function KU(UU) {
-      return Object.keys(UU.files).map((uU => ({
-        path: uU,
-        source: UU.files[uU]
+    function ws(ss) {
+      return Object.keys(ss.files).map((ds => ({
+        path: ds,
+        source: ss.files[ds]
       })))
     }
-    let xU = Promise.resolve();
+    let Ls = Promise.resolve();
 
-    function LU(UU) {
-      const uU = xU.then(UU);
-      return xU = uU.catch((() => {})), uU
+    function Vs(ss) {
+      const ds = Ls.then(ss);
+      return Ls = ds.catch((() => {})), ds
     }
 
-    function eU(UU, uU) {
-      return LU((async () => {
-        const FU = await GU(UU, uU);
-        return FU && void 0 === UU.preset && await gU.e.removeItem(AU), FU
+    function Fs(ss, ds) {
+      return Vs((async () => {
+        const xs = await Rs(ss, ds);
+        return xs && void 0 === ss.preset && await Gs.g.removeItem(qs), xs
       }))
     }
 
-    function bU(UU, uU) {
-      return LU((async () => {
-        const FU = await (0, NU.g)(!0);
-        return !(null !== FU && void 0 === FU.preset && !await gU.e.setItem(AU, FU)) && (null === UU ? (await PU(), !0) : GU(UU, uU))
+    function is(ss, ds) {
+      return Vs((async () => {
+        const xs = await (0, rs.f)(!0);
+        return !(null !== xs && void 0 === xs.preset && !await Gs.g.setItem(qs, xs)) && (null === ss ? (await Ss(), !0) : Rs(ss, ds))
       }))
     }
 
-    function qU(UU) {
-      return LU((async () => {
-        var uU;
-        const FU = null !== (uU = await gU.e.getItem(AU)) && void 0 !== uU ? uU : null;
-        return null !== FU && await GU(FU, UU) ? (await gU.e.removeItem(AU), FU) : null
+    function Os(ss) {
+      return Vs((async () => {
+        var ds;
+        const xs = null !== (ds = await Gs.g.getItem(qs)) && void 0 !== ds ? ds : null;
+        return null !== xs && await Rs(xs, ss) ? (await Gs.g.removeItem(qs), xs) : null
       }))
     }
-    async function CU() {
-      var UU;
-      return null !== (UU = await gU.e.getItem(AU)) && void 0 !== UU ? UU : null
+    async function ps() {
+      var ss;
+      return null !== (ss = await Gs.g.getItem(qs)) && void 0 !== ss ? ss : null
     }
 
-    function vU() {
-      return LU((async () => {
-        await gU.e.removeItem(AU)
+    function us() {
+      return Vs((async () => {
+        await Gs.g.removeItem(qs)
       }))
     }
 
-    function iU(UU, uU) {
-      return LU((async () => null === await (0, NU.g)(!0) && GU(UU, uU)))
+    function gs(ss, ds) {
+      return Vs((async () => null === await (0, rs.f)(!0) && Rs(ss, ds)))
     }
 
-    function sU(UU, uU, FU) {
-      return LU((async () => JSON.stringify(await (0, NU.g)()) === JSON.stringify(UU) && (null === uU ? (await PU(), !0) : GU(uU, FU))))
+    function es(ss, ds, xs) {
+      return Vs((async () => JSON.stringify(await (0, rs.f)()) === JSON.stringify(ss) && (null === ds ? (await Ss(), !0) : Rs(ds, xs))))
     }
-    async function GU(UU, uU) {
-      const FU = await gU.e.setItem(NU.d, UU);
-      return FU && jU(UU, uU), FU
+    async function Rs(ss, ds) {
+      const xs = await Gs.g.setItem(rs.b, ss);
+      return xs && Zs(ss, ds), xs
     }
-    async function PU() {
-      await gU.e.removeItem(NU.d), gU.g.removeItem(pU.b)
-    }
-
-    function hU() {
-      return LU(PU)
+    async function Ss() {
+      await Gs.g.removeItem(rs.b), Gs.i.removeItem(Ys.b)
     }
 
-    function EU(UU, uU) {
-      return "active" === yU(UU, uU).kind
+    function bs() {
+      return Vs(Ss)
     }
 
-    function yU(UU, uU) {
-      var FU;
-      if (null === UU) return {
+    function Ws(ss, ds) {
+      return "active" === cs(ss, ds).kind
+    }
+
+    function cs(ss, ds) {
+      var xs;
+      if (null === ss) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (cU(UU)) return {
+      if (Hs(ss)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (FU = UU.validation) || void 0 === FU ? void 0 : FU.ok) && (UU.validation.failedInGame || !UU.validation.fromRecheck)) return {
+      if (!1 === (null === (xs = ss.validation) || void 0 === xs ? void 0 : xs.ok) && (ss.validation.failedInGame || !ss.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === uU) return {
+      if (null === ds) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const tU = JU(UU, uU);
-      return !tU && UU.validation.ok ? {
+      const fs = Us(ss, ds);
+      return !fs && ss.validation.ok ? {
         kind: "active"
-      } : void 0 !== UU.preset ? {
+      } : void 0 !== ss.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: tU ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: fs ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function cU(UU) {
-      return !(0, aU.i)(UU.manifest.apiVersion)
+    function Hs(ss) {
+      return !(0, Bs.i)(ss.manifest.apiVersion)
     }
 
-    function zU(UU) {
-      return oU ??= UU.Rm((0, dU.shaderPackTextures)()), oU
+    function vs(ss) {
+      return Ns ??= ss.O4((0, Es.shaderPackTextures)()), Ns
     }
 
-    function JU(UU, uU) {
-      var FU;
-      return (null === (FU = UU.validation) || void 0 === FU ? void 0 : FU.headerVersion) !== zU(uU)
+    function Us(ss, ds) {
+      var xs;
+      return (null === (xs = ss.validation) || void 0 === xs ? void 0 : xs.headerVersion) !== vs(ds)
     }
 
-    function SU(UU) {
-      return LU((async () => {
-        jU(await (0, NU.g)(!0), UU)
+    function Ts(ss) {
+      return Vs((async () => {
+        Zs(await (0, rs.f)(!0), ss)
       }))
     }
 
-    function ZU() {
-      return LU((async () => {
-        gU.g.removeItem(pU.b)
+    function ys() {
+      return Vs((async () => {
+        Gs.i.removeItem(Ys.b)
       }))
     }
 
-    function jU(UU, uU) {
-      null !== UU && EU(UU, uU) && !(0, nU.shaderPackPresetTestStopsForcing)(UU) ? gU.g.setItem(pU.b, !0) : gU.g.removeItem(pU.b)
+    function Zs(ss, ds) {
+      null !== ss && Ws(ss, ds) && !(0, Xs.shaderPackPresetTestStopsForcing)(ss) ? Gs.i.setItem(Ys.b, !0) : Gs.i.removeItem(Ys.b)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

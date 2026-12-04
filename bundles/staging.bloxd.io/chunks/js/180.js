@@ -1,607 +1,608 @@
 export const id = 180;
 export const ids = [180];
 export const modules = {
-  10912: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => jU,
-      h: () => IU
+  10962: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Cs,
+      f: () => zs
     });
-    var tU = FU(55),
-      aU = FU(25),
-      gU = FU(4003),
-      pU = FU(5406),
-      nU = FU(10919);
-    const NU = 6,
-      dU = 4,
-      AU = ["HudMove-inventory", "HudLocked-inventory"];
+    var fs = xs(66),
+      Bs = xs(19),
+      Gs = xs(3953),
+      Ys = xs(5282),
+      Xs = xs(1325),
+      rs = xs(10965);
+    const Es = 6,
+      qs = 4,
+      Ns = ["HudMove-inventory", "HudLocked-inventory"];
 
-    function oU(UU) {
+    function Ks(ss) {
       let {
-        left: uU,
-        right: FU,
-        height: tU,
-        rowTop: aU,
-        besideBottom: gU,
-        obstacles: pU
-      } = UU;
-      const nU = pU.filter((UU => UU.left < FU + NU && UU.right > uU - NU));
-      let AU = gU;
-      for (let NU = 0; NU <= nU.length; NU++) {
-        const UU = nU.filter((UU => UU.top < AU + dU && UU.bottom > AU - tU - dU));
-        if (0 === UU.length) break;
-        AU = Math.min(...UU.map((UU => UU.top))) - dU
+        left: ds,
+        right: xs,
+        height: fs,
+        rowTop: Bs,
+        besideBottom: Gs,
+        obstacles: Ys
+      } = ss;
+      const Xs = Ys.filter((ss => ss.left < xs + Es && ss.right > ds - Es));
+      let rs = Gs;
+      for (let Es = 0; Es <= Xs.length; Es++) {
+        const ss = Xs.filter((ss => ss.top < rs + qs && ss.bottom > rs - fs - qs));
+        if (0 === ss.length) break;
+        rs = Math.min(...ss.map((ss => ss.top))) - qs
       }
-      return AU === gU ? null : Math.ceil(aU - AU)
+      return rs === Gs ? null : Math.ceil(Bs - rs)
     }
 
-    function WU(UU) {
+    function ws(ss) {
       let {
-        start: uU,
-        end: FU,
-        width: tU,
-        zoneRight: aU
-      } = UU;
-      const gU = Math.max(0, Math.floor(FU - uU - tU));
-      return null === aU ? 0 : Math.min(gU, Math.max(0, Math.ceil(aU + NU - uU)))
+        start: ds,
+        end: xs,
+        width: fs,
+        zoneRight: Bs
+      } = ss;
+      const Gs = Math.max(0, Math.floor(xs - ds - fs));
+      return null === Bs ? 0 : Math.min(Gs, Math.max(0, Math.ceil(Bs + Es - ds)))
     }
 
-    function KU(UU) {
-      var uU;
-      const FU = UU.querySelector(".JoystickZone"),
-        tU = null === FU || void 0 === FU ? void 0 : FU.getBoundingClientRect();
-      if (!FU || !tU || 0 === tU.width) return null;
-      const aU = null === (uU = FU.parentElement) || void 0 === uU ? void 0 : uU.getBoundingClientRect();
-      return aU && aU.width > 0 ? Math.min(tU.right, aU.left + aU.width * xU) : tU.right
+    function Ls(ss) {
+      var ds;
+      const xs = ss.querySelector(".JoystickZone"),
+        fs = null === xs || void 0 === xs ? void 0 : xs.getBoundingClientRect();
+      if (!xs || !fs || 0 === fs.width) return null;
+      const Bs = null === (ds = xs.parentElement) || void 0 === ds ? void 0 : ds.getBoundingClientRect();
+      return Bs && Bs.width > 0 ? Math.min(fs.right, Bs.left + Bs.width * Vs) : fs.right
     }
-    const xU = .35;
+    const Vs = .35;
 
-    function LU(UU) {
-      return Array.from(UU.children).filter((UU => !UU.classList.contains("HotBarRow")))
+    function Fs(ss) {
+      return Array.from(ss.children).filter((ss => !ss.classList.contains("HotBarRow")))
     }
 
-    function eU(UU) {
-      return function(UU) {
-        const uU = [],
-          FU = (UU, tU) => {
-            const aU = UU.getBoundingClientRect();
-            if (aU.width > 0 && aU.height > 0) uU.push(UU);
-            else if (tU < 2)
-              for (const uU of Array.from(UU.children)) FU(uU, tU + 1)
+    function is(ss) {
+      return function(ss) {
+        const ds = [],
+          xs = (ss, fs) => {
+            const Bs = ss.getBoundingClientRect();
+            if (Bs.width > 0 && Bs.height > 0) ds.push(ss);
+            else if (fs < 2)
+              for (const ds of Array.from(ss.children)) xs(ds, fs + 1)
           };
-        for (const tU of UU) FU(tU, 0);
-        return uU
-      }(LU(UU).flatMap((UU => UU.classList.contains("AuraBarWrapper") ? [] : UU.classList.contains("BottomScreenStatBarList") ? Array.from(UU.children) : [UU]))).filter((UU => !UU.matches(bU)))
+        for (const fs of ss) xs(fs, 0);
+        return ds
+      }(Fs(ss).flatMap((ss => ss.classList.contains("AuraBarWrapper") ? [] : ss.classList.contains("BottomScreenStatBarList") ? Array.from(ss.children) : [ss]))).filter((ss => !ss.matches(Os)))
     }
-    const bU = "[data-over-keys]",
-      qU = 8;
+    const Os = "[data-over-keys]",
+      ps = 8;
 
-    function CU(UU, uU, FU) {
-      const tU = (UU.top + UU.bottom) / 2;
-      let aU = UU.bottom;
-      for (let pU = 0; pU <= uU.length; pU++) {
-        const FU = aU - (UU.bottom - UU.top),
-          gU = uU.filter((uU => uU.left < UU.right && uU.right > UU.left && uU.top < aU + qU && uU.bottom > FU));
-        if (0 === gU.length) break;
-        const pU = gU.reduce(((UU, uU) => uU.top < UU.top ? uU : UU));
-        if (pU.top < tU && pU.bottom < UU.bottom) return 0;
-        aU = pU.top - qU
+    function us(ss, ds, xs) {
+      const fs = (ss.top + ss.bottom) / 2;
+      let Bs = ss.bottom;
+      for (let Ys = 0; Ys <= ds.length; Ys++) {
+        const xs = Bs - (ss.bottom - ss.top),
+          Gs = ds.filter((ds => ds.left < ss.right && ds.right > ss.left && ds.top < Bs + ps && ds.bottom > xs));
+        if (0 === Gs.length) break;
+        const Ys = Gs.reduce(((ss, ds) => ds.top < ss.top ? ds : ss));
+        if (Ys.top < fs && Ys.bottom < ss.bottom) return 0;
+        Bs = Ys.top - ps
       }
-      const gU = Math.ceil(UU.bottom - aU);
-      return UU.top - gU < FU ? 0 : gU
+      const Gs = Math.ceil(ss.bottom - Bs);
+      return ss.top - Gs < xs ? 0 : Gs
     }
 
-    function vU(UU, uU) {
-      var FU;
-      const tU = null === (FU = UU.querySelector(":scope > .AuraBarWrapper")) || void 0 === FU ? void 0 : FU.getBoundingClientRect();
-      return (tU && tU.height > 0 ? tU.top : uU) - dU
+    function gs(ss, ds) {
+      var xs;
+      const fs = null === (xs = ss.querySelector(":scope > .AuraBarWrapper")) || void 0 === xs ? void 0 : xs.getBoundingClientRect();
+      return (fs && fs.height > 0 ? fs.top : ds) - qs
     }
-    const iU = ".BottomScreenMessage, [data-passing-over-row]";
+    const es = ".BottomScreenMessage, [data-passing-over-row]";
 
-    function sU(UU, uU, FU, tU, aU) {
-      const gU = UU => UU.map((UU => UU.getBoundingClientRect())),
-        pU = oU({
-          ...FU,
-          obstacles: gU(FU.obstacles.filter((UU => !UU.matches(iU))))
+    function Rs(ss, ds, xs, fs, Bs) {
+      const Gs = ss => ss.map((ss => ss.getBoundingClientRect())),
+        Ys = Ks({
+          ...xs,
+          obstacles: Gs(xs.obstacles.filter((ss => !ss.matches(es))))
         }),
-        nU = uU.ownerDocument.defaultView,
-        NU = `${null===nU||void 0===nU?void 0:nU.innerWidth}x${null===nU||void 0===nU?void 0:nU.innerHeight}:${tU}:${Math.round(FU.rowTop)}`,
-        dU = UU.get(uU),
-        AU = (null === dU || void 0 === dU ? void 0 : dU.at) === NU ? (WU = dU.rise, KU = pU, null === WU ? KU : null === KU ? WU : Math.max(WU, KU)) : pU;
-      var WU, KU;
-      const xU = oU({
-        ...FU,
-        besideBottom: null === AU ? FU.besideBottom : FU.rowTop - AU,
-        obstacles: gU(FU.obstacles)
+        Xs = ds.ownerDocument.defaultView,
+        rs = `${null===Xs||void 0===Xs?void 0:Xs.innerWidth}x${null===Xs||void 0===Xs?void 0:Xs.innerHeight}:${fs}:${Math.round(xs.rowTop)}`,
+        Es = ss.get(ds),
+        qs = (null === Es || void 0 === Es ? void 0 : Es.at) === rs ? (Ns = Es.rise, ws = Ys, null === Ns ? ws : null === ws ? Ns : Math.max(Ns, ws)) : Ys;
+      var Ns, ws;
+      const Ls = Ks({
+        ...xs,
+        besideBottom: null === qs ? xs.besideBottom : xs.rowTop - qs,
+        obstacles: Gs(xs.obstacles)
       });
-      return aU && UU.set(uU, {
-        at: NU,
-        rise: AU
-      }), null !== xU && void 0 !== xU ? xU : AU
+      return Bs && ss.set(ds, {
+        at: rs,
+        rise: qs
+      }), null !== Ls && void 0 !== Ls ? Ls : qs
     }
 
-    function GU(UU, uU, FU, tU) {
-      var aU;
-      return (null === uU || void 0 === uU ? void 0 : uU.shift) !== FU.shift && UU.style.setProperty(tU.shift, `${FU.shift}px`), (null === uU || void 0 === uU ? void 0 : uU.rise) !== FU.rise && function(UU, uU, FU, tU) {
-        UU.classList.toggle(uU, null !== tU), null === tU ? UU.style.removeProperty(FU) : UU.style.setProperty(FU, `${tU}px`)
-      }(UU, tU.riseClass, tU.rise, FU.rise), (null !== (aU = null === uU || void 0 === uU ? void 0 : uU.shift) && void 0 !== aU ? aU : 0) !== FU.shift
+    function Ss(ss, ds, xs, fs) {
+      var Bs;
+      return (null === ds || void 0 === ds ? void 0 : ds.shift) !== xs.shift && ss.style.setProperty(fs.shift, `${xs.shift}px`), (null === ds || void 0 === ds ? void 0 : ds.rise) !== xs.rise && function(ss, ds, xs, fs) {
+        ss.classList.toggle(ds, null !== fs), null === fs ? ss.style.removeProperty(xs) : ss.style.setProperty(xs, `${fs}px`)
+      }(ss, fs.riseClass, fs.rise, xs.rise), (null !== (Bs = null === ds || void 0 === ds ? void 0 : ds.shift) && void 0 !== Bs ? Bs : 0) !== xs.shift
     }
-    const PU = new WeakMap,
-      hU = new WeakMap,
-      EU = new WeakMap,
-      yU = new WeakMap,
-      cU = "(orientation: portrait) and (max-width: 600px)";
+    const bs = new WeakMap,
+      Ws = new WeakMap,
+      cs = new WeakMap,
+      Hs = new WeakMap,
+      vs = "(orientation: portrait) and (max-width: 600px)";
 
-    function zU(UU, uU) {
-      const FU = UU.getBoundingClientRect();
-      if (0 === FU.width) return null;
-      const tU = [FU, ...Array.from(UU.children).filter((UU => !(UU => uU.contains(UU.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(UU))).map((UU => UU.getBoundingClientRect())).filter((UU => UU.width > 0))];
+    function Us(ss, ds) {
+      const xs = ss.getBoundingClientRect();
+      if (0 === xs.width) return null;
+      const fs = [xs, ...Array.from(ss.children).filter((ss => !(ss => ds.contains(ss.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(ss))).map((ss => ss.getBoundingClientRect())).filter((ss => ss.width > 0))];
       return {
-        left: Math.min(...tU.map((UU => UU.left))),
-        top: Math.min(...tU.map((UU => UU.top))),
-        right: Math.max(...tU.map((UU => UU.right))),
-        bottom: Math.max(...tU.map((UU => UU.bottom)))
+        left: Math.min(...fs.map((ss => ss.left))),
+        top: Math.min(...fs.map((ss => ss.top))),
+        right: Math.max(...fs.map((ss => ss.right))),
+        bottom: Math.max(...fs.map((ss => ss.bottom)))
       }
     }
 
-    function JU(UU) {
-      var uU, FU, tU;
-      const aU = UU.documentElement.classList;
-      if (!aU.contains("TouchHotbar") || !aU.contains("TouchHotbarKeysAbove") || AU.some((UU => aU.contains(UU))) || !1 !== (null === (uU = UU.defaultView) || void 0 === uU || null === (FU = uU.matchMedia) || void 0 === FU ? void 0 : FU.call(uU, cU).matches)) return !1;
-      const gU = UU.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        pU = null === gU || void 0 === gU ? void 0 : gU.closest(".BottomMiddleElements"),
-        nU = null === gU || void 0 === gU ? void 0 : gU.parentElement,
-        NU = null === nU || void 0 === nU ? void 0 : nU.querySelector(".HotBarGameItemsContainer");
-      if (!gU || !pU || !nU || !NU || pU.classList.contains("TouchInventoryOpen") || gU.querySelector("[data-pressing]")) return !1;
-      const dU = zU(gU, aU),
-        oU = EU.get(pU),
-        xU = {
+    function Ts(ss) {
+      var ds, xs, fs;
+      const Bs = ss.documentElement.classList;
+      if (!Bs.contains("TouchHotbar") || !Bs.contains("TouchHotbarKeysAbove") || Ns.some((ss => Bs.contains(ss))) || !1 !== (null === (ds = ss.defaultView) || void 0 === ds || null === (xs = ds.matchMedia) || void 0 === xs ? void 0 : xs.call(ds, vs).matches)) return !1;
+      const Gs = ss.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        Ys = null === Gs || void 0 === Gs ? void 0 : Gs.closest(".BottomMiddleElements"),
+        Xs = null === Gs || void 0 === Gs ? void 0 : Gs.parentElement,
+        rs = null === Xs || void 0 === Xs ? void 0 : Xs.querySelector(".HotBarGameItemsContainer");
+      if (!Gs || !Ys || !Xs || !rs || Ys.classList.contains("TouchInventoryOpen") || Gs.querySelector("[data-pressing]")) return !1;
+      const Es = Us(Gs, Bs),
+        qs = cs.get(Ys),
+        Ks = {
           shift: 0,
           rise: null
         };
-      let LU = 0;
-      if (dU) {
-        var bU;
-        const uU = NU.getBoundingClientRect(),
-          FU = dU.right - dU.left,
-          tU = dU.bottom - dU.top;
-        xU.shift = WU({
-          start: uU.left,
-          end: uU.right,
-          width: FU,
-          zoneRight: KU(UU)
+      let Vs = 0;
+      if (Es) {
+        var Fs;
+        const ds = rs.getBoundingClientRect(),
+          xs = Es.right - Es.left,
+          fs = Es.bottom - Es.top;
+        Ks.shift = ws({
+          start: ds.left,
+          end: ds.right,
+          width: xs,
+          zoneRight: Ls(ss)
         });
-        const gU = nU.getBoundingClientRect().top,
-          AU = vU(pU, gU),
-          qU = eU(pU).filter((UU => !UU.classList.contains("BottomScreenMessage"))),
-          CU = (null !== (bU = null === oU || void 0 === oU ? void 0 : oU.shift) && void 0 !== bU ? bU : 0) === xU.shift,
-          iU = (UU, aU) => {
-            const nU = uU.left + aU;
-            return sU(UU, pU, {
-              left: nU,
-              right: nU + FU,
-              height: tU,
-              rowTop: gU,
-              besideBottom: AU,
-              obstacles: qU
-            }, `${Math.round(uU.left)}+${aU}:${Math.round(FU)}x${Math.round(tU)}`, CU)
+        const Gs = Xs.getBoundingClientRect().top,
+          Ns = gs(Ys, Gs),
+          Os = is(Ys).filter((ss => !ss.classList.contains("BottomScreenMessage"))),
+          ps = (null !== (Fs = null === qs || void 0 === qs ? void 0 : qs.shift) && void 0 !== Fs ? Fs : 0) === Ks.shift,
+          us = (ss, Bs) => {
+            const Xs = ds.left + Bs;
+            return Rs(ss, Ys, {
+              left: Xs,
+              right: Xs + xs,
+              height: fs,
+              rowTop: Gs,
+              besideBottom: Ns,
+              obstacles: Os
+            }, `${Math.round(ds.left)}+${Bs}:${Math.round(xs)}x${Math.round(fs)}`, ps)
           };
-        if (xU.rise = iU(PU, xU.shift), 0 !== xU.shift && (aU.contains("HudMove-shop") || aU.contains("HudMove-bag"))) {
-          const UU = UU => null === UU ? AU : gU - UU;
-          LU = Math.round(UU(iU(hU, 0)) - UU(xU.rise))
+        if (Ks.rise = us(bs, Ks.shift), 0 !== Ks.shift && (Bs.contains("HudMove-shop") || Bs.contains("HudMove-bag"))) {
+          const ss = ss => null === ss ? Ns : Gs - ss;
+          Vs = Math.round(ss(us(Ws, 0)) - ss(Ks.rise))
         }
       }
-      return EU.set(pU, xU), (null !== (tU = yU.get(pU)) && void 0 !== tU ? tU : 0) !== LU && (0 === LU ? pU.style.removeProperty("--touch-keys-above-moved-drop") : pU.style.setProperty("--touch-keys-above-moved-drop", `${LU}px`), yU.set(pU, LU)), GU(pU, oU, xU, {
+      return cs.set(Ys, Ks), (null !== (fs = Hs.get(Ys)) && void 0 !== fs ? fs : 0) !== Vs && (0 === Vs ? Ys.style.removeProperty("--touch-keys-above-moved-drop") : Ys.style.setProperty("--touch-keys-above-moved-drop", `${Vs}px`), Hs.set(Ys, Vs)), Ss(Ys, qs, Ks, {
         shift: "--touch-keys-above-shift",
         riseClass: "KeysAboveUp",
         rise: "--touch-keys-above-rise"
       })
     }
-    const SU = new WeakMap,
-      ZU = new WeakMap;
+    const ys = new WeakMap,
+      Zs = new WeakMap;
 
-    function jU(UU) {
-      QU(UU) && QU(UU),
-        function(UU) {
-          JU(UU) && JU(UU)
-        }(UU),
-        function(UU) {
-          const uU = UU.querySelector(".BottomMiddleElements"),
-            FU = uU ? Array.from(uU.querySelectorAll(bU)) : [];
-          if (0 === FU.length || UU.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-          const tU = Array.from(UU.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(nU.b).filter((UU => null !== UU));
-          for (const aU of FU) {
-            const UU = aU.getBoundingClientRect(),
-              uU = parseFloat(aU.style.getPropertyValue("--over-keys-lift")) || 0,
-              FU = UU.width > 0 ? CU({
-                left: UU.left,
-                top: UU.top + uU,
-                right: UU.right,
-                bottom: UU.bottom + uU
-              }, tU, 0) : 0;
-            FU !== uU && (0 === FU ? aU.style.removeProperty("--over-keys-lift") : aU.style.setProperty("--over-keys-lift", `${FU}px`))
+    function Cs(ss) {
+      As(ss) && As(ss),
+        function(ss) {
+          Ts(ss) && Ts(ss)
+        }(ss),
+        function(ss) {
+          const ds = ss.querySelector(".BottomMiddleElements"),
+            xs = ds ? Array.from(ds.querySelectorAll(Os)) : [];
+          if (0 === xs.length || ss.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+          const fs = Array.from(ss.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(rs.d).filter((ss => null !== ss));
+          for (const Bs of xs) {
+            const ss = Bs.getBoundingClientRect(),
+              ds = parseFloat(Bs.style.getPropertyValue("--over-keys-lift")) || 0,
+              xs = ss.width > 0 ? us({
+                left: ss.left,
+                top: ss.top + ds,
+                right: ss.right,
+                bottom: ss.bottom + ds
+              }, fs, 0) : 0;
+            xs !== ds && (0 === xs ? Bs.style.removeProperty("--over-keys-lift") : Bs.style.setProperty("--over-keys-lift", `${xs}px`))
           }
-        }(UU)
+        }(ss)
     }
 
-    function QU(UU) {
-      var uU, FU, tU;
-      const aU = UU.documentElement.classList;
-      if (!aU.contains("TouchHotbar") || aU.contains("TouchHotbarKeysAbove") || AU.some((UU => aU.contains(UU))) || null === (uU = UU.defaultView) || void 0 === uU || null === (FU = uU.matchMedia) || void 0 === FU || !FU.call(uU, rU).matches) return !1;
-      const gU = UU.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        pU = null === gU || void 0 === gU ? void 0 : gU.parentElement,
-        nU = null === gU || void 0 === gU ? void 0 : gU.closest(".BottomMiddleElements"),
-        NU = null === nU || void 0 === nU ? void 0 : nU.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!gU || !pU || !nU || !NU || nU.classList.contains("TouchInventoryOpen")) return !1;
-      const dU = gU.getBoundingClientRect();
-      if (0 === dU.width) return !1;
-      const oU = NU.getBoundingClientRect(),
-        xU = pU.getBoundingClientRect().top,
-        LU = WU({
-          start: oU.left,
-          end: oU.right,
-          width: dU.width,
-          zoneRight: KU(UU)
+    function As(ss) {
+      var ds, xs, fs;
+      const Bs = ss.documentElement.classList;
+      if (!Bs.contains("TouchHotbar") || Bs.contains("TouchHotbarKeysAbove") || Ns.some((ss => Bs.contains(ss))) || null === (ds = ss.defaultView) || void 0 === ds || null === (xs = ds.matchMedia) || void 0 === xs || !xs.call(ds, Xs.d).matches) return !1;
+      const Gs = ss.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        Ys = null === Gs || void 0 === Gs ? void 0 : Gs.parentElement,
+        rs = null === Gs || void 0 === Gs ? void 0 : Gs.closest(".BottomMiddleElements"),
+        Es = null === rs || void 0 === rs ? void 0 : rs.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!Gs || !Ys || !rs || !Es || rs.classList.contains("TouchInventoryOpen")) return !1;
+      const qs = Gs.getBoundingClientRect();
+      if (0 === qs.width) return !1;
+      const Ks = Es.getBoundingClientRect(),
+        Vs = Ys.getBoundingClientRect().top,
+        Fs = ws({
+          start: Ks.left,
+          end: Ks.right,
+          width: qs.width,
+          zoneRight: Ls(ss)
         }),
-        bU = SU.get(nU),
-        qU = oU.left + LU,
-        CU = {
-          shift: LU,
-          rise: sU(ZU, nU, {
-            left: qU,
-            right: qU + dU.width,
-            height: dU.height,
-            rowTop: xU,
-            besideBottom: vU(nU, xU),
-            obstacles: eU(nU)
-          }, `${LU}:${Math.round(dU.width)}`, (null !== (tU = null === bU || void 0 === bU ? void 0 : bU.shift) && void 0 !== tU ? tU : 0) === LU)
+        Os = ys.get(rs),
+        ps = Ks.left + Fs,
+        us = {
+          shift: Fs,
+          rise: Rs(Zs, rs, {
+            left: ps,
+            right: ps + qs.width,
+            height: qs.height,
+            rowTop: Vs,
+            besideBottom: gs(rs, Vs),
+            obstacles: is(rs)
+          }, `${Fs}:${Math.round(qs.width)}`, (null !== (fs = null === Os || void 0 === Os ? void 0 : Os.shift) && void 0 !== fs ? fs : 0) === Fs)
         };
-      return SU.set(nU, CU), GU(nU, bU, CU, {
+      return ys.set(rs, us), Ss(rs, Os, us, {
         shift: "--touch-shop-above-shift",
         riseClass: "ShopAboveUp",
         rise: "--touch-shop-above-rise"
       })
     }
-    const rU = "(orientation: landscape) and (max-height: 500px)";
 
-    function IU(UU, uU, FU) {
-      (0, tU.useLayoutEffect)((() => {
-        var uU;
-        const tU = null === (uU = UU.current) || void 0 === uU ? void 0 : uU.closest(".BottomMiddleElements");
-        if (!tU || FU) return;
-        const nU = new ResizeObserver((() => {
-            oU(!1)
+    function zs(ss, ds, xs) {
+      (0, fs.useLayoutEffect)((() => {
+        var ds;
+        const fs = null === (ds = ss.current) || void 0 === ds ? void 0 : ds.closest(".BottomMiddleElements");
+        if (!fs || xs) return;
+        const Xs = new ResizeObserver((() => {
+            Ns(!1)
           })),
-          NU = () => {
-            nU.disconnect();
-            const UU = document.querySelector(".JoystickZone");
-            for (const uU of [UU, tU, tU.querySelector(".HotBarGameItemsContainer"), ...eU(tU), ...tU.querySelectorAll(bU)]) uU && nU.observe(uU)
+          rs = () => {
+            Xs.disconnect();
+            const ss = document.querySelector(".JoystickZone");
+            for (const ds of [ss, fs, fs.querySelector(".HotBarGameItemsContainer"), ...is(fs), ...fs.querySelectorAll(Os)]) ds && Xs.observe(ds)
           };
-        let dU = null,
-          AU = !1;
-        const oU = UU => {
-            AU ||= UU, dU ??= requestAnimationFrame((() => {
-              dU = null, AU && (AU = !1, NU()), jU(document)
+        let Es = null,
+          qs = !1;
+        const Ns = ss => {
+            qs ||= ss, Es ??= requestAnimationFrame((() => {
+              Es = null, qs && (qs = !1, rs()), Cs(document)
             }))
           },
-          WU = new MutationObserver((() => {
-            oU(!0)
+          Ks = new MutationObserver((() => {
+            Ns(!0)
           }));
-        WU.observe(tU, {
+        Ks.observe(fs, {
           childList: !0
         });
-        for (const UU of LU(tU)) WU.observe(UU, {
+        for (const ss of Fs(fs)) Ks.observe(ss, {
           childList: !0,
           subtree: !0
         });
-        jU(document), NU();
-        const KU = () => {
-            oU(!0)
+        Cs(document), rs();
+        const ws = () => {
+            Ns(!0)
           },
-          xU = [(0, aU.j)(gU.e, KU), (0, aU.j)(pU.d, KU)],
-          qU = new MutationObserver((() => {
-            oU(!1)
+          Ls = [(0, Bs.m)(Gs.e, ws), (0, Bs.m)(Ys.b, ws)],
+          Vs = new MutationObserver((() => {
+            Ns(!1)
           }));
-        return UU.current && qU.observe(UU.current, {
+        return ss.current && Vs.observe(ss.current, {
           attributes: !0,
           attributeFilter: ["data-pressing"],
           subtree: !0
         }), () => {
-          qU.disconnect(), null !== dU && cancelAnimationFrame(dU), nU.disconnect(), WU.disconnect();
-          for (const UU of xU) UU()
+          Vs.disconnect(), null !== Es && cancelAnimationFrame(Es), Xs.disconnect(), Ks.disconnect();
+          for (const ss of Ls) ss()
         }
-      }), [UU, uU, FU])
+      }), [ss, ds, xs])
     }
   },
-  10919: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => oU,
-      f: () => LU
+  10965: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ns,
+      g: () => Vs
     });
-    var tU = FU(55),
-      aU = FU(25),
-      gU = FU(10896),
-      pU = FU(4003),
-      nU = FU(10907),
-      NU = FU(10898),
-      dU = FU(5406);
+    var fs = xs(66),
+      Bs = xs(19),
+      Gs = xs(10951),
+      Ys = xs(3953),
+      Xs = xs(10955),
+      rs = xs(10953),
+      Es = xs(5282);
 
-    function AU(UU) {
-      const uU = UU.getBoundingClientRect();
-      return uU.width > 0 && uU.height > 0 ? (0, gU.i)(uU) : null
+    function qs(ss) {
+      const ds = ss.getBoundingClientRect();
+      return ds.width > 0 && ds.height > 0 ? (0, Gs.j)(ds) : null
     }
 
-    function oU(UU) {
-      const uU = UU.ownerDocument.documentElement.classList,
-        FU = UU.classList.contains("ShopKey") ? "HudHide-shop" : UU.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== FU && (uU.contains(FU) || uU.contains("HudHide-inventory")) ? null : AU(UU)
+    function Ns(ss) {
+      if (ss.classList.contains("TouchInventoryKey") && ss.classList.contains("Hidden")) return null;
+      const ds = ss.ownerDocument.documentElement.classList,
+        xs = ss.classList.contains("ShopKey") ? "HudHide-shop" : ss.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== xs && (ds.contains(xs) || ds.contains("HudHide-inventory")) ? null : qs(ss)
     }
 
-    function WU(UU) {
-      const uU = AU(UU),
-        FU = UU.firstElementChild;
-      if (null === uU) return null;
+    function Ks(ss) {
+      const ds = qs(ss),
+        xs = ss.firstElementChild;
+      if (null === ds) return null;
       const {
-        x: tU,
-        y: aU
-      } = (0, gU.d)(uU), pU = FU.offsetWidth / 2, nU = FU.offsetHeight / 2;
+        x: fs,
+        y: Bs
+      } = (0, Gs.d)(ds), Ys = xs.offsetWidth / 2, Xs = xs.offsetHeight / 2;
       return {
-        left: tU - pU,
-        top: aU - nU,
-        right: tU + pU,
-        bottom: aU + nU
+        left: fs - Ys,
+        top: Bs - Xs,
+        right: fs + Ys,
+        bottom: Bs + Xs
       }
     }
-    const KU = `.TouchInventoryKey, .TouchSprintKey, ${pU.d}`;
+    const ws = `.TouchInventoryKey, .TouchSprintKey, ${Ys.b}`;
 
-    function xU(UU, uU) {
-      const FU = uU.map((uU => {
-        const FU = UU.ownerDocument.createElement("div");
-        return FU.className = `TouchSlotProbe TouchSlot${uU}`, {
-          slot: uU,
-          probe: FU
+    function Ls(ss, ds) {
+      const xs = ds.map((ds => {
+        const xs = ss.ownerDocument.createElement("div");
+        return xs.className = `TouchSlotProbe TouchSlot${ds}`, {
+          slot: ds,
+          probe: xs
         }
       }));
-      UU.append(...FU.map((UU => {
+      ss.append(...xs.map((ss => {
         let {
-          probe: uU
-        } = UU;
-        return uU
+          probe: ds
+        } = ss;
+        return ds
       })));
       try {
-        const tU = FU.map((UU => {
+        const fs = xs.map((ss => {
           let {
-            slot: uU,
-            probe: FU
-          } = UU;
+            slot: ds,
+            probe: xs
+          } = ss;
           return {
-            slot: uU,
-            face: AU(FU)
+            slot: ds,
+            face: qs(xs)
           }
         }));
-        if (tU.every((UU => {
+        if (fs.every((ss => {
             let {
-              face: uU
-            } = UU;
-            return null === uU
+              face: ds
+            } = ss;
+            return null === ds
           }))) return null;
-        const aU = [...UU.querySelectorAll(":scope > .TouchKeyHit")].filter((UU => UU.classList.contains("BoostKey") || !uU.some((uU => UU.classList.contains(`TouchSlot${uU}`))))).map(WU),
-          pU = [...UU.ownerDocument.querySelectorAll(KU)].map(oU);
-        return function(UU, uU) {
-          const FU = [...uU],
-            tU = [],
-            aU = [];
+        const Bs = [...ss.querySelectorAll(":scope > .TouchKeyHit")].filter((ss => ss.classList.contains("BoostKey") || !ds.some((ds => ss.classList.contains(`TouchSlot${ds}`))))).map(Ks),
+          Ys = [...ss.ownerDocument.querySelectorAll(ws)].map(Ns);
+        return function(ss, ds) {
+          const xs = [...ds],
+            fs = [],
+            Bs = [];
           for (const {
-              face: nU,
-              slot: dU
+              face: Xs,
+              slot: Es
             }
-            of UU) null !== nU && (FU.some((UU => (0, gU.l)(nU, UU, NU.d))) ? aU.push(dU) : (tU.push(dU), FU.push(nU)));
-          const pU = [...tU, ...aU];
-          return UU.map((UU => {
+            of ss) null !== Xs && (xs.some((ss => (0, Gs.r)(Xs, ss, rs.b))) ? Bs.push(Es) : (fs.push(Es), xs.push(Xs)));
+          const Ys = [...fs, ...Bs];
+          return ss.map((ss => {
             let {
-              slot: uU,
-              face: FU
-            } = UU;
-            return null === FU ? uU : pU.shift()
+              slot: ds,
+              face: xs
+            } = ss;
+            return null === xs ? ds : Ys.shift()
           }))
-        }(tU, [...aU, ...pU].filter((UU => null !== UU)))
+        }(fs, [...Bs, ...Ys].filter((ss => null !== ss)))
       } finally {
         for (const {
-            probe: UU
+            probe: ss
           }
-          of FU) UU.remove()
+          of xs) ss.remove()
       }
     }
 
-    function LU(UU, uU) {
-      const [FU, gU] = (0, tU.useState)((() => (0, nU.n)(UU)));
-      return (0, tU.useLayoutEffect)((() => {
-        var FU;
-        const tU = uU.current;
-        if (!tU) return;
-        const NU = (0, nU.n)(UU),
-          AU = () => {
-            const UU = xU(tU, NU);
-            gU((uU => {
-              const FU = null !== UU && void 0 !== UU ? UU : uU.length === NU.length ? uU : NU;
-              return FU.join() === uU.join() ? uU : FU
+    function Vs(ss, ds) {
+      const [xs, Gs] = (0, fs.useState)((() => (0, Xs.m)(ss)));
+      return (0, fs.useLayoutEffect)((() => {
+        var xs;
+        const fs = ds.current;
+        if (!fs) return;
+        const rs = (0, Xs.m)(ss),
+          qs = () => {
+            const ss = Ls(fs, rs);
+            Gs((ds => {
+              const xs = null !== ss && void 0 !== ss ? ss : ds.length === rs.length ? ds : rs;
+              return xs.join() === ds.join() ? ds : xs
             }))
           };
-        AU(), window.addEventListener("resize", AU);
-        const oU = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(AU);
-        null === oU || void 0 === oU || oU.observe(null !== (FU = tU.closest(".BottomRightElements")) && void 0 !== FU ? FU : tU);
-        const WU = [(0, aU.j)(pU.e, AU), (0, aU.j)(dU.d, AU), (0, aU.j)(pU.r, AU)];
+        qs(), window.addEventListener("resize", qs);
+        const Ns = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(qs);
+        null === Ns || void 0 === Ns || Ns.observe(null !== (xs = fs.closest(".BottomRightElements")) && void 0 !== xs ? xs : fs);
+        const Ks = [(0, Bs.m)(Ys.e, qs), (0, Bs.m)(Es.b, qs), (0, Bs.m)(Ys.t, qs)];
         return () => {
-          window.removeEventListener("resize", AU), null === oU || void 0 === oU || oU.disconnect();
-          for (const UU of WU) UU()
+          window.removeEventListener("resize", qs), null === Ns || void 0 === Ns || Ns.disconnect();
+          for (const ss of Ks) ss()
         }
-      }), [UU, uU]), FU.length === (0, nU.n)(UU).length ? FU : (0, nU.n)(UU)
+      }), [ss, ds]), xs.length === (0, Xs.m)(ss).length ? xs : (0, Xs.m)(ss)
     }
   },
-  10896: (UU, uU, FU) => {
-    FU.d(uU, {
-      B: () => WU,
-      E: () => dU,
-      F: () => xU,
-      G: () => gU,
-      d: () => aU,
-      f: () => nU,
-      i: () => tU,
-      k: () => LU,
-      l: () => KU,
-      o: () => AU,
-      p: () => pU,
-      r: () => eU,
-      v: () => oU,
-      x: () => NU
+  10951: (ss, ds, xs) => {
+    xs.d(ds, {
+      A: () => Fs,
+      C: () => Ns,
+      D: () => rs,
+      G: () => Ks,
+      I: () => Es,
+      J: () => Ls,
+      L: () => Gs,
+      d: () => Bs,
+      f: () => Xs,
+      j: () => fs,
+      n: () => Vs,
+      r: () => ws,
+      v: () => qs,
+      y: () => Ys
     });
-    const tU = UU => ({
-      left: UU.left,
-      top: UU.top,
-      right: UU.right,
-      bottom: UU.bottom
+    const fs = ss => ({
+      left: ss.left,
+      top: ss.top,
+      right: ss.right,
+      bottom: ss.bottom
     });
 
-    function aU(UU) {
+    function Bs(ss) {
       return {
-        x: (UU.left + UU.right) / 2,
-        y: (UU.top + UU.bottom) / 2
+        x: (ss.left + ss.right) / 2,
+        y: (ss.top + ss.bottom) / 2
       }
     }
 
-    function gU(UU) {
-      return 0 === UU.length ? null : UU.reduce(((UU, uU) => ({
-        left: Math.min(UU.left, uU.left),
-        top: Math.min(UU.top, uU.top),
-        right: Math.max(UU.right, uU.right),
-        bottom: Math.max(UU.bottom, uU.bottom)
+    function Gs(ss) {
+      return 0 === ss.length ? null : ss.reduce(((ss, ds) => ({
+        left: Math.min(ss.left, ds.left),
+        top: Math.min(ss.top, ds.top),
+        right: Math.max(ss.right, ds.right),
+        bottom: Math.max(ss.bottom, ds.bottom)
       })))
     }
 
-    function pU(UU, uU) {
-      const FU = Math.max(0, (uU - (UU.right - UU.left)) / 2),
-        tU = Math.max(0, (uU - (UU.bottom - UU.top)) / 2);
+    function Ys(ss, ds) {
+      const xs = Math.max(0, (ds - (ss.right - ss.left)) / 2),
+        fs = Math.max(0, (ds - (ss.bottom - ss.top)) / 2);
       return {
-        left: UU.left - FU,
-        top: UU.top - tU,
-        right: UU.right + FU,
-        bottom: UU.bottom + tU
+        left: ss.left - xs,
+        top: ss.top - fs,
+        right: ss.right + xs,
+        bottom: ss.bottom + fs
       }
     }
 
-    function nU(UU, uU) {
-      return uU.x >= UU.left && uU.x <= UU.right && uU.y >= UU.top && uU.y <= UU.bottom
+    function Xs(ss, ds) {
+      return ds.x >= ss.left && ds.x <= ss.right && ds.y >= ss.top && ds.y <= ss.bottom
     }
 
-    function NU(UU, uU, FU) {
-      let tU = null,
-        gU = 1 / 0;
+    function rs(ss, ds, xs) {
+      let fs = null,
+        Gs = 1 / 0;
       for (const {
-          id: aU,
-          box: pU
+          id: Bs,
+          box: Ys
         }
-        of uU) {
-        const uU = (pU.right - pU.left) * (pU.bottom - pU.top);
-        nU(pU, UU) && uU < gU && (gU = uU, tU = aU)
+        of ds) {
+        const ds = (Ys.right - Ys.left) * (Ys.bottom - Ys.top);
+        Xs(Ys, ss) && ds < Gs && (Gs = ds, fs = Bs)
       }
-      if (null !== tU) return tU;
-      let NU = 1 / 0;
+      if (null !== fs) return fs;
+      let rs = 1 / 0;
       for (const {
-          id: dU,
-          box: AU
+          id: Es,
+          box: qs
         }
-        of uU) {
-        if (!nU(pU(AU, FU), UU)) continue;
-        const uU = aU(AU),
-          gU = Math.hypot(UU.x - uU.x, UU.y - uU.y);
-        gU < NU && (NU = gU, tU = dU)
+        of ds) {
+        if (!Xs(Ys(qs, xs), ss)) continue;
+        const ds = Bs(qs),
+          Gs = Math.hypot(ss.x - ds.x, ss.y - ds.y);
+        Gs < rs && (rs = Gs, fs = Es)
       }
-      return tU
+      return fs
     }
 
-    function dU(UU, uU, FU) {
+    function Es(ss, ds, xs) {
       return {
-        left: FU.left,
-        top: FU.top,
-        right: UU - FU.right,
-        bottom: uU - FU.bottom
+        left: xs.left,
+        top: xs.top,
+        right: ss - xs.right,
+        bottom: ds - xs.bottom
       }
     }
 
-    function AU(UU, uU, FU, tU) {
-      const aU = (UU, uU, FU) => Math.max(Math.min(uU, 0), Math.min(Math.max(FU, 0), UU));
+    function qs(ss, ds, xs, fs) {
+      const Bs = (ss, ds, xs) => Math.max(Math.min(ds, 0), Math.min(Math.max(xs, 0), ss));
       return {
-        x: aU(uU, tU.left - UU.left, tU.right - UU.right),
-        y: aU(FU, tU.top - UU.top, tU.bottom - UU.bottom)
+        x: Bs(ds, fs.left - ss.left, fs.right - ss.right),
+        y: Bs(xs, fs.top - ss.top, fs.bottom - ss.bottom)
       }
     }
 
-    function oU(UU, uU, FU, tU, aU) {
-      const gU = UU.dx * tU + uU,
-        pU = UU.dy * aU + FU,
-        nU = UU => Math.max(-1, Math.min(1, UU));
+    function Ns(ss, ds, xs, fs, Bs) {
+      const Gs = ss.dx * fs + ds,
+        Ys = ss.dy * Bs + xs,
+        Xs = ss => Math.max(-1, Math.min(1, ss));
       return {
-        dx: nU(gU / tU),
-        dy: nU(pU / aU)
+        dx: Xs(Gs / fs),
+        dy: Xs(Ys / Bs)
       }
     }
 
-    function WU(UU, uU, FU, tU) {
-      return uU <= 0 || FU <= 0 ? 1 : Math.max(.05, Math.min(1, UU / uU, tU / FU))
+    function Ks(ss, ds, xs, fs) {
+      return ds <= 0 || xs <= 0 ? 1 : Math.max(.05, Math.min(1, ss / ds, fs / xs))
     }
 
-    function KU(UU, uU, FU) {
-      return Math.min(UU.right, uU.right) - Math.max(UU.left, uU.left) > FU && Math.min(UU.bottom, uU.bottom) - Math.max(UU.top, uU.top) > FU
+    function ws(ss, ds, xs) {
+      return Math.min(ss.right, ds.right) - Math.max(ss.left, ds.left) > xs && Math.min(ss.bottom, ds.bottom) - Math.max(ss.top, ds.top) > xs
     }
 
-    function xU(UU, uU) {
-      const FU = (UU, uU, FU, tU) => uU - UU > tU - FU ? FU - UU > uU - tU ? tU - uU : FU - UU : UU < FU ? FU - UU : uU > tU ? tU - uU : 0;
+    function Ls(ss, ds) {
+      const xs = (ss, ds, xs, fs) => ds - ss > fs - xs ? xs - ss > ds - fs ? fs - ds : xs - ss : ss < xs ? xs - ss : ds > fs ? fs - ds : 0;
       return {
-        x: FU(UU.left, UU.right, uU.left, uU.right),
-        y: FU(UU.top, UU.bottom, uU.top, uU.bottom)
+        x: xs(ss.left, ss.right, ds.left, ds.right),
+        y: xs(ss.top, ss.bottom, ds.top, ds.bottom)
       }
     }
 
-    function LU(UU, uU, FU) {
-      return KU(UU, {
+    function Vs(ss, ds, xs) {
+      return ws(ss, {
         left: 0,
         top: 0,
-        right: uU,
-        bottom: FU
+        right: ds,
+        bottom: xs
       }, 0)
     }
 
-    function eU(UU, uU) {
+    function Fs(ss, ds) {
       let {
-        avoid: FU = null,
-        bounds: tU = null
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, aU = 0, gU = 1 / 0;
-      return UU.forEach(((UU, pU) => {
-        const nU = uU.filter((uU => KU(UU, uU, 0))).length,
-          NU = null !== tU && (UU.left < tU.left || UU.top < tU.top || UU.right > tU.right || UU.bottom > tU.bottom),
-          dU = nU + (FU && KU(UU, FU, 0) ? 1e3 : 0) + (NU ? 1e6 : 0);
-        dU < gU && (aU = pU, gU = dU)
-      })), aU
+        avoid: xs = null,
+        bounds: fs = null
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, Bs = 0, Gs = 1 / 0;
+      return ss.forEach(((ss, Ys) => {
+        const Xs = ds.filter((ds => ws(ss, ds, 0))).length,
+          rs = null !== fs && (ss.left < fs.left || ss.top < fs.top || ss.right > fs.right || ss.bottom > fs.bottom),
+          Es = Xs + (xs && ws(ss, xs, 0) ? 1e3 : 0) + (rs ? 1e6 : 0);
+        Es < Gs && (Bs = Ys, Gs = Es)
+      })), Bs
     }
   },
-  10890: (UU, uU, FU) => {
-    FU.d(uU, {
-      A: () => dU,
-      C: () => KU,
-      D: () => WU,
-      H: () => oU,
-      d: () => nU,
-      f: () => vU,
-      i: () => CU,
-      m: () => qU,
-      q: () => NU,
-      t: () => xU,
-      v: () => AU,
-      y: () => sU,
-      z: () => iU
+  10947: (ss, ds, xs) => {
+    xs.d(ds, {
+      A: () => Ks,
+      C: () => Ns,
+      c: () => Xs,
+      f: () => us,
+      j: () => ps,
+      k: () => Os,
+      o: () => rs,
+      s: () => Ls,
+      t: () => qs,
+      u: () => es,
+      v: () => gs,
+      y: () => Es,
+      z: () => ws
     });
-    var tU = FU(10896),
-      aU = FU(3934);
-    const gU = {
+    var fs = xs(10951),
+      Bs = xs(3887);
+    const Gs = {
         sprint: "joystick",
         quickChat: "chat",
         jump: "cluster",
@@ -616,88 +617,88 @@ export const modules = {
         inventory: "hotbar",
         shop: "inventory",
         bag: "inventory",
-        ...Object.fromEntries(aU.B.map((UU => [UU, "menu"])))
+        ...Object.fromEntries(Bs.J.map((ss => [ss, "menu"])))
       },
-      pU = UU => aU.u.filter((uU => gU[uU] === UU)),
-      nU = new Set(pU("cluster")),
-      NU = new Set(pU("inventory")),
-      dU = UU => "inventory" === UU || NU.has(UU),
-      AU = UU => {
-        const uU = gU[UU];
-        return void 0 === uU ? [] : [uU, ...AU(uU)]
+      Ys = ss => Bs.z.filter((ds => Gs[ds] === ss)),
+      Xs = new Set(Ys("cluster")),
+      rs = new Set(Ys("inventory")),
+      Es = ss => "inventory" === ss || rs.has(ss),
+      qs = ss => {
+        const ds = Gs[ss];
+        return void 0 === ds ? [] : [ds, ...qs(ds)]
       },
-      oU = UU => [UU, ...AU(UU)],
-      WU = (UU, uU, FU) => "shop" === UU && uU ? FU("inventory") ? ["inventory"] : FU("bag") ? [UU, "bag"] : [UU] : [UU],
-      KU = (UU, uU, FU, aU) => {
-        const gU = UU => {
-          const gU = uU[UU],
+      Ns = ss => [ss, ...qs(ss)],
+      Ks = (ss, ds, xs) => "shop" === ss && ds ? xs("inventory") ? ["inventory"] : xs("bag") ? [ss, "bag"] : [ss] : [ss],
+      ws = (ss, ds, xs, Bs) => {
+        const Gs = ss => {
+          const Gs = ds[ss],
             {
-              x: pU,
-              y: nU
-            } = gU && aU(UU) ? (0, tU.F)(gU, FU) : {
+              x: Ys,
+              y: Xs
+            } = Gs && Bs(ss) ? (0, fs.J)(Gs, xs) : {
               x: 0,
               y: 0
             };
-          return gU && {
-            left: gU.left + pU,
-            top: gU.top + nU,
-            right: gU.right + pU,
-            bottom: gU.bottom + nU
+          return Gs && {
+            left: Gs.left + Ys,
+            top: Gs.top + Xs,
+            right: Gs.right + Ys,
+            bottom: Gs.bottom + Xs
           }
         };
-        return UU.flatMap((UU => {
-          const pU = uU[UU];
-          if ("inventory" !== UU || !pU || pU.right - pU.left <= FU.right - FU.left && pU.bottom - pU.top <= FU.bottom - FU.top) return [UU];
-          const [nU, NU] = [gU("shop"), gU("bag")];
-          return nU && NU && !(0, tU.l)(nU, NU, 0) ? ["shop", "bag"].filter(aU) : [UU]
+        return ss.flatMap((ss => {
+          const Ys = ds[ss];
+          if ("inventory" !== ss || !Ys || Ys.right - Ys.left <= xs.right - xs.left && Ys.bottom - Ys.top <= xs.bottom - xs.top) return [ss];
+          const [Xs, rs] = [Gs("shop"), Gs("bag")];
+          return Xs && rs && !(0, fs.r)(Xs, rs, 0) ? ["shop", "bag"].filter(Bs) : [ss]
         }))
       },
-      xU = new Map([
-        ["cluster", nU],
-        ["inventory", NU]
+      Ls = new Map([
+        ["cluster", Xs],
+        ["inventory", rs]
       ]),
-      LU = ["cluster"],
-      eU = [...LU, ...aU.u.filter((UU => !LU.includes(UU) && !gU[UU]))],
-      bU = UU => [UU, ...pU(UU).flatMap(bU)],
-      qU = eU.flatMap(bU).map((UU => ({
-        id: UU,
-        label: `hudLayout:${UU}`,
-        ...aU.r[UU],
-        parent: gU[UU]
+      Vs = ["cluster"],
+      Fs = [...Vs, ...Bs.z.filter((ss => !Vs.includes(ss) && !Gs[ss]))],
+      is = ss => [ss, ...Ys(ss).flatMap(is)],
+      Os = Fs.flatMap(is).map((ss => ({
+        id: ss,
+        label: `hudLayout:${ss}`,
+        ...Bs.w[ss],
+        parent: Gs[ss]
       }))),
-      CU = Object.fromEntries(qU.map((UU => [UU.id, UU]))),
-      vU = "data-hud-el";
+      ps = Object.fromEntries(Os.map((ss => [ss.id, ss]))),
+      us = "data-hud-el";
 
-    function iU(UU, uU, FU, tU) {
-      const aU = FU(function(UU, uU) {
-          return "attack" !== UU || uU ? CU[UU].label : "hudLayout:attackContext"
-        }(UU, uU)),
-        gU = tU[UU];
-      return gU ? FU("hudLayout:slotWithKey", {
-        slot: aU,
-        key: gU
-      }) : aU
+    function gs(ss, ds, xs, fs) {
+      const Bs = xs(function(ss, ds) {
+          return "attack" !== ss || ds ? ps[ss].label : "hudLayout:attackContext"
+        }(ss, ds)),
+        Gs = fs[ss];
+      return Gs ? xs("hudLayout:slotWithKey", {
+        slot: Bs,
+        key: Gs
+      }) : Bs
     }
 
-    function sU(UU, uU, FU, tU) {
-      return UU.map((UU => iU(UU, uU, FU, tU))).join(", ")
+    function es(ss, ds, xs, fs) {
+      return ss.map((ss => gs(ss, ds, xs, fs))).join(", ")
     }
   },
-  10907: (UU, uU, FU) => {
-    FU.d(uU, {
-      A: () => AU,
-      D: () => NU,
-      d: () => nU,
-      h: () => gU,
-      j: () => aU,
-      n: () => pU,
-      r: () => WU,
-      v: () => dU,
-      z: () => oU
+  10955: (ss, ds, xs) => {
+    xs.d(ds, {
+      C: () => rs,
+      d: () => Xs,
+      h: () => Gs,
+      k: () => Bs,
+      m: () => Ys,
+      q: () => Ks,
+      u: () => Es,
+      v: () => Ns,
+      y: () => qs
     });
-    var tU = FU(3934);
-    const aU = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      gU = {
+    var fs = xs(3887);
+    const Bs = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      Gs = {
         J: "jump",
         C: "crouch",
         A: "attack",
@@ -709,156 +710,156 @@ export const modules = {
         D: "drop"
       };
 
-    function pU(UU) {
-      return UU ? ["X"] : ["P", "X"]
+    function Ys(ss) {
+      return ss ? ["X"] : ["P", "X"]
     }
-    const nU = Object.freeze({
+    const Xs = Object.freeze({
       faces: null,
       names: Object.freeze({}),
       shop: !0,
       bag: !0,
       sprint: !0,
       items: null,
-      rowIcons: tU.B,
+      rowIcons: fs.J,
       pinnedIcons: Object.freeze({
         rightOfCamera: null,
         leftEnd: null
       })
     });
 
-    function NU(UU, uU, FU) {
-      const tU = UU.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!tU) return nU;
-      const gU = {},
-        pU = {};
-      for (const nU of aU) {
-        const UU = tU.querySelector(`.TouchSlot${nU} > .TouchKey`);
-        if (UU) {
-          var NU, dU;
-          gU[nU] = UU.cloneNode(!0);
-          const uU = (null !== (NU = null === (dU = UU.querySelector(".TouchKeyLabel")) || void 0 === dU ? void 0 : dU.textContent) && void 0 !== NU ? NU : "").split(/\s+/).filter((UU => !/[\d\xd7]/.test(UU))).join(" ");
-          uU && (pU[nU] = uU)
+    function rs(ss, ds, xs) {
+      const fs = ss.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!fs) return Xs;
+      const Gs = {},
+        Ys = {};
+      for (const Xs of Bs) {
+        const ss = fs.querySelector(`.TouchSlot${Xs} > .TouchKey`);
+        if (ss) {
+          var rs, Es;
+          Gs[Xs] = ss.cloneNode(!0);
+          const ds = (null !== (rs = null === (Es = ss.querySelector(".TouchKeyLabel")) || void 0 === Es ? void 0 : Es.textContent) && void 0 !== rs ? rs : "").split(/\s+/).filter((ss => !/[\d\xd7]/.test(ss))).join(" ");
+          ds && (Ys[Xs] = ds)
         }
       }
-      const AU = uU => {
-          const FU = UU.querySelector(`.InGameUi ${uU}`);
-          return null !== FU && !FU.classList.contains("Hidden")
+      const qs = ds => {
+          const xs = ss.querySelector(`.InGameUi ${ds}`);
+          return null !== xs && !xs.classList.contains("Hidden")
         },
-        oU = [...UU.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((UU => UU.cloneNode(!0)));
+        Ns = [...ss.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((ss => ss.cloneNode(!0)));
       return {
-        faces: Object.keys(gU).length > 0 ? gU : null,
-        names: pU,
-        shop: AU(".TouchInventoryKey.ShopKey"),
-        bag: AU(".TouchInventoryKey.BagKey"),
-        sprint: AU(".TouchSprintHit"),
-        items: oU.length > 0 ? oU : null,
-        rowIcons: uU,
-        pinnedIcons: FU
+        faces: Object.keys(Gs).length > 0 ? Gs : null,
+        names: Ys,
+        shop: qs(".TouchInventoryKey.ShopKey"),
+        bag: qs(".TouchInventoryKey.BagKey"),
+        sprint: qs(".TouchSprintHit"),
+        items: Ns.length > 0 ? Ns : null,
+        rowIcons: ds,
+        pinnedIcons: xs
       }
     }
 
-    function dU(UU, uU) {
+    function Es(ss, ds) {
       const {
-        faces: FU
-      } = UU;
-      return null === FU || aU.some((UU => gU[UU] === uU && void 0 !== FU[UU]))
+        faces: xs
+      } = ss;
+      return null === xs || Bs.some((ss => Gs[ss] === ds && void 0 !== xs[ss]))
     }
 
-    function AU(UU, uU) {
-      const FU = {};
-      for (const tU of [...pU(uU), "G"]) {
-        const uU = UU.names[tU];
-        uU && (FU[gU[tU]] = uU)
+    function qs(ss, ds) {
+      const xs = {};
+      for (const fs of [...Ys(ds), "G"]) {
+        const ds = ss.names[fs];
+        ds && (xs[Gs[fs]] = ds)
       }
-      return FU
+      return xs
     }
 
-    function oU(UU, uU) {
+    function Ns(ss, ds) {
       const {
-        faces: FU
-      } = UU;
-      if (null === FU) return [];
-      const tU = new Set(Object.keys(FU).map((UU => gU[UU])));
-      return pU(uU).filter((UU => !tU.has(gU[UU])))
+        faces: xs
+      } = ss;
+      if (null === xs) return [];
+      const fs = new Set(Object.keys(xs).map((ss => Gs[ss])));
+      return Ys(ds).filter((ss => !fs.has(Gs[ss])))
     }
 
-    function WU(UU, uU) {
-      UU.replaceChildren(...[...uU.childNodes].map((UU => UU.cloneNode(!0))))
+    function Ks(ss, ds) {
+      ss.replaceChildren(...[...ds.childNodes].map((ss => ss.cloneNode(!0))))
     }
   },
-  10898: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => nU,
-      g: () => AU
+  10953: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Xs,
+      c: () => qs
     });
-    var tU = FU(10896),
-      aU = FU(10890),
-      gU = FU(3934),
-      pU = FU(3989);
-    const nU = 2,
-      NU = new Set(["effects"]),
-      dU = (UU, uU, FU) => {
-        const tU = (0, aU.v)(uU).includes(UU) ? UU : (0, aU.v)(UU).includes(uU) ? uU : null;
-        if (null === tU || "joystick" === tU || "chat" === tU) return !1;
-        const nU = tU === UU ? uU : UU;
-        if ("menu" === tU) return (0, pU.B)(nU, FU.hudElements[nU]);
-        if ("hotbar" !== tU || !(0, aU.A)(nU)) return !0;
-        if ((0, gU.G)(FU.hudElements[nU]) || (0, gU.G)(FU.hudElements.inventory)) return !1;
-        return !(FU.hudLocked.includes(nU) || FU.hudLocked.includes("inventory")) || (0, gU.E)(FU.hudElements.hotbar)
+    var fs = xs(10951),
+      Bs = xs(10947),
+      Gs = xs(3887),
+      Ys = xs(3948);
+    const Xs = 2,
+      rs = new Set(["effects"]),
+      Es = (ss, ds, xs) => {
+        const fs = (0, Bs.t)(ds).includes(ss) ? ss : (0, Bs.t)(ss).includes(ds) ? ds : null;
+        if (null === fs || "joystick" === fs || "chat" === fs) return !1;
+        const Xs = fs === ss ? ds : ss;
+        if ("menu" === fs) return (0, Ys.D)(Xs, xs.hudElements[Xs]);
+        if ("hotbar" !== fs || !(0, Bs.y)(Xs)) return !0;
+        if ((0, Gs.T)(xs.hudElements[Xs]) || (0, Gs.T)(xs.hudElements.inventory)) return !1;
+        return !(xs.hudLocked.includes(Xs) || xs.hudLocked.includes("inventory")) || (0, Gs.P)(xs.hudElements.hotbar)
       };
 
-    function AU(UU, uU, FU, AU) {
-      const oU = UU => (0, aU.H)(UU).some((UU => (0, gU.p)(FU.hudElements, UU) || (0, pU.z)(UU, FU, AU)));
-      if (oU(UU) || NU.has(UU)) return [];
-      const WU = UU => {
-          var uU, tU;
-          return "bag" === UU && 1 !== (null !== (uU = null === (tU = FU.hudElements.shop) || void 0 === tU ? void 0 : tU[2]) && void 0 !== uU ? uU : 1) || (0, aU.H)(UU).some((UU => void 0 !== FU.hudElements[UU]))
+    function qs(ss, ds, xs, qs) {
+      const Ns = ss => (0, Bs.C)(ss).some((ss => (0, Gs.u)(xs.hudElements, ss) || (0, Ys.z)(ss, xs, qs)));
+      if (Ns(ss) || rs.has(ss)) return [];
+      const Ks = ss => {
+          var ds, fs;
+          return "bag" === ss && 1 !== (null !== (ds = null === (fs = xs.hudElements.shop) || void 0 === fs ? void 0 : fs[2]) && void 0 !== ds ? ds : 1) || (0, Bs.C)(ss).some((ss => void 0 !== xs.hudElements[ss]))
         },
-        KU = aU.t.get(UU),
-        xU = uU.filter((uU => {
+        ws = Bs.s.get(ss),
+        Ls = ds.filter((ds => {
           let {
-            id: FU
-          } = uU;
-          return KU ? KU.has(FU) && !oU(FU) : FU === UU
+            id: xs
+          } = ds;
+          return ws ? ws.has(xs) && !Ns(xs) : xs === ss
         })),
-        LU = new Set;
-      for (const aU of uU) aU.id === UU || null !== KU && void 0 !== KU && KU.has(aU.id) || LU.has(aU.id) || oU(aU.id) || NU.has(aU.id) || xU.some((UU => {
+        Vs = new Set;
+      for (const Bs of ds) Bs.id === ss || null !== ws && void 0 !== ws && ws.has(Bs.id) || Vs.has(Bs.id) || Ns(Bs.id) || rs.has(Bs.id) || Ls.some((ss => {
         let {
-          id: uU,
-          box: gU
-        } = UU;
-        return !dU(uU, aU.id, FU) && (WU(uU) || WU(aU.id)) && (0, tU.l)(gU, aU.box, nU)
-      })) && LU.add(aU.id);
-      return [...LU]
+          id: ds,
+          box: Gs
+        } = ss;
+        return !Es(ds, Bs.id, xs) && (Ks(ds) || Ks(Bs.id)) && (0, fs.r)(Gs, Bs.box, Xs)
+      })) && Vs.add(Bs.id);
+      return [...Vs]
     }
   },
-  10678: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => aU,
-      h: () => tU
+  10733: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Bs,
+      g: () => fs
     });
-    const tU = "controllerOpenKeyboard",
-      aU = "controllerKeyboardVisible"
+    const fs = "controllerOpenKeyboard",
+      Bs = "controllerKeyboardVisible"
   },
-  10792: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => bU,
-      h: () => iU,
-      k: () => vU,
-      m: () => CU,
-      q: () => sU,
-      r: () => GU
+  10849: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => is,
+      d: () => gs,
+      h: () => us,
+      k: () => ps,
+      o: () => es,
+      r: () => Rs
     });
-    var tU = FU(384),
-      aU = FU(55),
-      gU = FU(1789),
-      pU = FU(1424),
-      nU = FU(25),
-      NU = FU(34),
-      dU = FU(10785);
-    const AU = "quickChatPhrases",
-      oU = "quickChatCustomPhrasesChanged",
-      WU = {
+    var fs = xs(456),
+      Bs = xs(66),
+      Gs = xs(1765),
+      Ys = xs(1418),
+      Xs = xs(19),
+      rs = xs(31),
+      Es = xs(10842);
+    const qs = "quickChatPhrases",
+      Ns = "quickChatCustomPhrasesChanged",
+      Ks = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -868,106 +869,106 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      KU = UU => {
-        if ("string" !== typeof UU) return null;
-        const uU = UU.trim().slice(0, tU.id).trim();
-        return "" === uU || uU.startsWith("/") ? null : uU
+      ws = ss => {
+        if ("string" !== typeof ss) return null;
+        const ds = ss.trim().slice(0, fs.Dd).trim();
+        return "" === ds || ds.startsWith("/") ? null : ds
       },
-      xU = UU => {
-        const uU = {};
-        if (!Array.isArray(UU)) return uU;
-        for (const FU of UU) {
-          if (!Array.isArray(FU)) continue;
-          const UU = dU.d.find((UU => WU[UU] === FU[0])),
-            tU = KU(FU[1]);
-          void 0 !== UU && null !== tU && (uU[UU] = tU)
+      Ls = ss => {
+        const ds = {};
+        if (!Array.isArray(ss)) return ds;
+        for (const xs of ss) {
+          if (!Array.isArray(xs)) continue;
+          const ss = Es.i.find((ss => Ks[ss] === xs[0])),
+            fs = ws(xs[1]);
+          void 0 !== ss && null !== fs && (ds[ss] = fs)
         }
-        return uU
+        return ds
       };
-    let LU = xU(NU.g.getItem(AU));
-    const eU = () => {
-      LU = xU(NU.g.getItem(AU))
+    let Vs = Ls(rs.i.getItem(qs));
+    const Fs = () => {
+      Vs = Ls(rs.i.getItem(qs))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (UU => {
-      UU.key !== NU.g.userKeyToStorageKey(AU) && null !== UU.key || (eU(), nU.h.ao(oU, LU))
+    "undefined" !== typeof window && window.addEventListener("storage", (ss => {
+      ss.key !== rs.i.userKeyToStorageKey(qs) && null !== ss.key || (Fs(), Xs.k.EE(Ns, Vs))
     }));
-    const bU = () => LU,
-      qU = UU => {
-        LU = UU;
-        const uU = (UU => dU.d.flatMap((uU => {
-          const FU = UU[uU];
-          return void 0 === FU ? [] : [
-            [WU[uU], FU]
+    const is = () => Vs,
+      Os = ss => {
+        Vs = ss;
+        const ds = (ss => Es.i.flatMap((ds => {
+          const xs = ss[ds];
+          return void 0 === xs ? [] : [
+            [Ks[ds], xs]
           ]
-        })))(UU);
-        0 === uU.length ? NU.g.removeItem(AU) : NU.g.setItem(AU, uU), nU.h.ao(oU, UU)
+        })))(ss);
+        0 === ds.length ? rs.i.removeItem(qs) : rs.i.setItem(qs, ds), Xs.k.EE(Ns, ss)
       },
-      CU = (UU, uU, FU) => {
-        const tU = KU(uU),
-          aU = {
-            ...LU
+      ps = (ss, ds, xs) => {
+        const fs = ws(ds),
+          Bs = {
+            ...Vs
           };
-        null === tU || tU === FU ? delete aU[UU] : aU[UU] = tU, aU[UU] !== LU[UU] && qU(aU)
+        null === fs || fs === xs ? delete Bs[ss] : Bs[ss] = fs, Bs[ss] !== Vs[ss] && Os(Bs)
       },
-      vU = UU => {
-        if (void 0 !== LU[UU]) {
-          const uU = {
-            ...LU
+      us = ss => {
+        if (void 0 !== Vs[ss]) {
+          const ds = {
+            ...Vs
           };
-          delete uU[UU], qU(uU)
+          delete ds[ss], Os(ds)
         }
       },
-      iU = () => {
-        Object.keys(LU).length > 0 && qU({})
+      gs = () => {
+        Object.keys(Vs).length > 0 && Os({})
       },
-      sU = () => (0, gU.h)(oU, LU),
-      GU = () => {
+      es = () => (0, Gs.f)(Ns, Vs),
+      Rs = () => {
         const {
-          t: UU
-        } = (0, pU.C)(), uU = sU();
-        return (0, aU.useMemo)((() => dU.d.map((FU => {
-          var tU;
-          return null !== (tU = uU[FU]) && void 0 !== tU ? tU : UU(FU)
-        }))), [UU, uU])
+          t: ss
+        } = (0, Ys.I)(), ds = es();
+        return (0, Bs.useMemo)((() => Es.i.map((xs => {
+          var fs;
+          return null !== (fs = ds[xs]) && void 0 !== fs ? fs : ss(xs)
+        }))), [ss, ds])
       }
   },
-  10785: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => gU,
-      d: () => tU,
-      g: () => aU
+  10842: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      i: () => fs,
+      j: () => Bs
     });
-    const tU = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const aU = new class {
+    const fs = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const Bs = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(UU) {
-          return !(UU - this.lastSendMs < 2e3) && (this.lastSendMs = UU, !0)
+        claim(ss) {
+          return !(ss - this.lastSendMs < 2e3) && (this.lastSendMs = ss, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      gU = (UU, uU, FU) => {
-        if (!UU.startsWith("/")) return [];
-        const tU = [];
-        for (let aU = uU.length - 1; aU >= 0 && tU.length < FU; aU--) {
-          const FU = uU[aU].trim();
-          FU.startsWith(UU) && FU !== UU && !tU.includes(FU) && tU.push(FU)
+      Gs = (ss, ds, xs) => {
+        if (!ss.startsWith("/")) return [];
+        const fs = [];
+        for (let Bs = ds.length - 1; Bs >= 0 && fs.length < xs; Bs--) {
+          const xs = ds[Bs].trim();
+          xs.startsWith(ss) && xs !== ss && !fs.includes(xs) && fs.push(xs)
         }
-        return tU
+        return fs
       }
   },
-  10877: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => nU,
-      g: () => NU
+  10929: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Xs,
+      f: () => rs
     });
-    var tU = FU(22),
-      aU = FU(1646),
-      gU = FU(101);
-    const pU = {
+    var fs = xs(16),
+      Bs = xs(1621),
+      Gs = xs(117);
+    const Ys = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -1015,84 +1016,84 @@ export const modules = {
       }
     };
 
-    function nU() {
-      return (0, gU.isMobile)() && "function" === typeof navigator.vibrate
+    function Xs() {
+      return (0, Gs.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const NU = new class {
-      constructor(UU) {
-        this.deps = UU, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const rs = new class {
+      constructor(ss) {
+        this.deps = ss, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(UU, uU) {
-        var FU;
+      play(ss, ds) {
+        var xs;
         if (!this.deps.enabled()) return;
-        const tU = pU[UU],
-          aU = null !== uU && void 0 !== uU ? uU : tU.pattern;
-        if (null === aU) return void console.warn("No vibration pattern for", UU);
-        const gU = this.deps.now();
-        gU - this.lastAnyAt < 40 && tU.priority < this.playingPriority || gU - (null !== (FU = this.lastAt.get(UU)) && void 0 !== FU ? FU : -1 / 0) < tU.minGapMs || gU < this.playingUntil && tU.priority < this.playingPriority || (this.lastAt.set(UU, gU), this.lastAnyAt = gU, this.playingUntil = gU + aU.reduce(((UU, uU) => UU + uU), 0), this.playingPriority = tU.priority, this.deps.vibrate(aU))
+        const fs = Ys[ss],
+          Bs = null !== ds && void 0 !== ds ? ds : fs.pattern;
+        if (null === Bs) return void console.warn("No vibration pattern for", ss);
+        const Gs = this.deps.now();
+        Gs - this.lastAnyAt < 40 && fs.priority < this.playingPriority || Gs - (null !== (xs = this.lastAt.get(ss)) && void 0 !== xs ? xs : -1 / 0) < fs.minGapMs || Gs < this.playingUntil && fs.priority < this.playingPriority || (this.lastAt.set(ss, Gs), this.lastAnyAt = Gs, this.playingUntil = Gs + Bs.reduce(((ss, ds) => ss + ds), 0), this.playingPriority = fs.priority, this.deps.vibrate(Bs))
       }
     }({
-      vibrate: UU => {
-        navigator.vibrate([...UU])
+      vibrate: ss => {
+        navigator.vibrate([...ss])
       },
       now: () => performance.now(),
-      enabled: () => nU() && tU.d.get("isTouchScreen") && tU.d.get("clientEscMenuOptions").vibration && !(0, aU.g)()
+      enabled: () => Xs() && fs.c.get("isTouchScreen") && fs.c.get("clientEscMenuOptions").vibration && !(0, Bs.e)()
     })
   },
-  10871: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => aU,
-      h: () => pU,
-      k: () => nU,
-      l: () => NU
+  10927: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Bs,
+      f: () => Ys,
+      h: () => Xs,
+      l: () => rs
     });
-    var tU = FU(25);
-    const aU = "touchSprintChanged";
-    let gU = !0;
+    var fs = xs(19);
+    const Bs = "touchSprintChanged";
+    let Gs = !0;
 
-    function pU() {
-      return gU
+    function Ys() {
+      return Gs
     }
 
-    function nU(UU) {
-      UU !== gU && (gU = UU, tU.h.ao(aU, UU))
+    function Xs(ss) {
+      ss !== Gs && (Gs = ss, fs.k.EE(Bs, ss))
     }
 
-    function NU(UU, uU) {
-      return null !== UU && null !== uU && UU > uU
+    function rs(ss, ds) {
+      return null !== ss && null !== ds && ss > ds
     }
   },
-  10783: (UU, uU, FU) => {
-    function tU(UU, uU) {
-      return !UU.hidden && (uU || !UU.isRewardedAd)
+  10837: (ss, ds, xs) => {
+    function fs(ss, ds) {
+      return !ss.hidden && (ds || !ss.isRewardedAd)
     }
 
-    function aU(UU) {
-      return "object" === typeof UU ? UU.option : UU
+    function Bs(ss) {
+      return "object" === typeof ss ? ss.option : ss
     }
 
-    function gU(UU, uU) {
-      var FU;
-      if ("dropdown" === (null === (FU = UU.userInput) || void 0 === FU ? void 0 : FU.type) && "object" === typeof UU.userInput.dropdownOptions[0]) {
-        for (const FU of UU.userInput.dropdownOptions)
-          if (aU(FU) === uU) return "object" === typeof FU ? FU.cost : UU.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", UU, "input:", uU)
+    function Gs(ss, ds) {
+      var xs;
+      if ("dropdown" === (null === (xs = ss.userInput) || void 0 === xs ? void 0 : xs.type) && "object" === typeof ss.userInput.dropdownOptions[0]) {
+        for (const xs of ss.userInput.dropdownOptions)
+          if (Bs(xs) === ds) return "object" === typeof xs ? xs.cost : ss.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", ss, "input:", ds)
       }
-      return UU.cost
+      return ss.cost
     }
 
-    function pU(UU, uU, FU) {
-      var tU;
-      const aU = null !== (tU = FU.excludedPlayers) && void 0 !== tU ? tU : [uU];
-      return UU.filter((UU => !aU.includes(UU)))
+    function Ys(ss, ds, xs) {
+      var fs;
+      const Bs = null !== (fs = xs.excludedPlayers) && void 0 !== fs ? fs : [ds];
+      return ss.filter((ss => !Bs.includes(ss)))
     }
-    FU.d(uU, {
-      b: () => gU,
-      c: () => aU,
-      e: () => pU,
-      g: () => tU
+    xs.d(ds, {
+      e: () => Gs,
+      f: () => Bs,
+      g: () => Ys,
+      j: () => fs
     })
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

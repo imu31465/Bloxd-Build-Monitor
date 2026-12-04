@@ -1,22 +1,22 @@
 export const id = 16;
 export const ids = [16];
 export const modules = {
-  42774: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      default: () => tU
+  42725: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      default: () => fs
     });
-    const tU = function(UU, uU, FU) {
-      let tU;
+    const fs = function(ss, ds, xs) {
+      let fs;
       return {
-        onCreate: UU => {
-          tU = UU
+        onCreate: ss => {
+          fs = ss
         },
-        onPlayerAltAction: (UU, uU, FU, aU, gU, pU) => {
-          pU && "Mesh" === tU.getEntityType(pU) && "Quartermaster" === tU.getEntityName(pU) && tU.openShop(UU, !1, "Armoury")
+        onPlayerAltAction: (ss, ds, xs, Bs, Gs, Ys) => {
+          Ys && "Mesh" === fs.getEntityType(Ys) && "Quartermaster" === fs.getEntityName(Ys) && fs.openShop(ss, !1, "Armoury")
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

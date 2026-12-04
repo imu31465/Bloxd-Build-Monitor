@@ -1,3 +1,551 @@
+@keyframes newPlayerDealRise {
+  0% {
+    opacity: 0;
+    translate: 0 .8rem
+  }
+}
+
+@keyframes newPlayerDealDrop {
+  0% {
+    opacity: 0;
+    translate: 0 -.6rem
+  }
+}
+
+@keyframes newPlayerDealPop {
+  0% {
+    opacity: 0;
+    scale: .3
+  }
+}
+
+@keyframes newPlayerDealSlide {
+  0% {
+    translate: 0 .8rem
+  }
+}
+
+@keyframes newPlayerDealGrow {
+  0% {
+    scale: .6
+  }
+}
+
+@keyframes newPlayerDealStamp {
+  0% {
+    opacity: 0;
+    scale: 2.2
+  }
+
+  60% {
+    opacity: 1;
+    scale: .9
+  }
+
+  to {
+    scale: 1
+  }
+}
+
+@keyframes newPlayerDealRaysTurn {
+  0% {
+    opacity: 0;
+    rotate: -40deg
+  }
+
+  15% {
+    opacity: 1
+  }
+}
+
+@keyframes newPlayerDealSparkle {
+
+  0%,
+  55%,
+  to {
+    opacity: 0;
+    scale: .2
+  }
+
+  70% {
+    opacity: 1;
+    scale: 1
+  }
+}
+
+@keyframes newPlayerDealSheen {
+  0% {
+    translate: -110% 0
+  }
+
+  20%,
+  to {
+    translate: 110% 0
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel {
+  animation-duration: .35s;
+  box-sizing: border-box;
+  max-height: 94vh;
+  max-height: 94dvh;
+  max-width: 94vw;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: 1.6rem 1.6rem 1.2rem;
+  white-space: normal;
+  width: min(56rem, 94vw)
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel .GenericPopupExitButton .NewButton {
+  transform-origin: top right
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel {
+  background: radial-gradient(circle at 50% 52%, #545efa, #463bd9 45%, #222a9f);
+  border: 1px solid #ffb914;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32)
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel {
+    box-sizing: border-box;
+    max-width: none;
+    padding: 1.2rem .7rem .9rem;
+    width: calc(100vw - 2rem)
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel {
+    padding: .8rem 1.2rem .7rem
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup {
+  container: newPlayerDealPopup/inline-size;
+  align-items: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: .8rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1;
+  text-align: center;
+  text-shadow: -2px -2px 0 #1a1f2e, -2px -1px 0 #1a1f2e, -2px 0 0 #1a1f2e, -2px 1px 0 #1a1f2e, -2px 2px 0 #1a1f2e, -1px -2px 0 #1a1f2e, -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, -1px 2px 0 #1a1f2e, 0 -2px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 0 2px 0 #1a1f2e, 1px -2px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e, 1px 2px 0 #1a1f2e, 2px -2px 0 #1a1f2e, 2px -1px 0 #1a1f2e, 2px 0 0 #1a1f2e, 2px 1px 0 #1a1f2e, 2px 2px 0 #1a1f2e
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle .svg-inline--fa,
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle .svg-inline--fa path:only-of-type,
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle {
+  animation: newPlayerDealDrop .35s cubic-bezier(.2, .9, .3, 1) .1s backwards
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub {
+  color: #fcd373;
+  font-size: 1.45rem;
+  font-weight: 900;
+  text-align: center;
+  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub .svg-inline--fa,
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub .svg-inline--fa path:only-of-type,
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub {
+  animation: newPlayerDealDrop .35s cubic-bezier(.2, .9, .3, 1) .16s backwards
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealClock {
+  animation: newPlayerDealRise .3s cubic-bezier(.2, .9, .3, 1) .22s backwards
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealClock {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealClock .NewPlayerDealClockLimit {
+  color: #ffb914;
+  margin-left: .6rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks {
+  width: 100%
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack {
+  animation: newPlayerDealSlide .35s cubic-bezier(.2, .9, .3, 1) .28s backwards;
+  background: rgba(57, 73, 128, .4);
+  isolation: isolate
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack~.NewPlayerDealPack {
+  animation-delay: .36s
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt {
+  height: 8rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt img {
+  animation: newPlayerDealPop .45s cubic-bezier(.3, 1.5, .5, 1) .4s backwards
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt img {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt .NewPlayerDealTag {
+  animation: newPlayerDealStamp .35s ease-out .75s backwards
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt .NewPlayerDealTag {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+  animation: newPlayerDealPop .4s cubic-bezier(.3, 1.5, .5, 1) .55s backwards;
+  font-size: 2.2rem
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealSplit {
+  animation: newPlayerDealPop .35s cubic-bezier(.3, 1.5, .5, 1) .7s backwards;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  font-size: 1rem
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealSplit {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy {
+  animation: newPlayerDealGrow .35s cubic-bezier(.3, 1.5, .5, 1) .85s backwards;
+  border-color: #ffb914;
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32);
+  font-size: 1.4rem
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy .ButtonBody {
+  padding-block: .55rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy:after {
+  animation: newPlayerDealSheen 4s ease-in-out 1.3s infinite;
+  background: linear-gradient(105deg, transparent 30%, hsla(42, 96%, 72%, .7) 50%, transparent 70%);
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  translate: -110% 0;
+  z-index: 1
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy:after {
+    display: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy[data-off-screen]:after,
+html[data-app-covered] .WholeAppWrapper .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy:after {
+  animation-play-state: paused
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy.DisabledNewButton:after,
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy.LoadingNewButton:after {
+  display: none
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight {
+  inset: -1rem 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: -1
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackRays {
+  animation: newPlayerDealRaysTurn 3s cubic-bezier(.2, .6, .3, 1) .4s backwards;
+  background: radial-gradient(closest-side, hsla(42, 96%, 72%, .55), hsla(42, 96%, 72%, 0) 70%), repeating-conic-gradient(from 0deg, hsla(42, 96%, 72%, .28) 0deg 8deg, transparent 8deg 30deg);
+  inset: 0;
+  -webkit-mask-image: radial-gradient(closest-side, #000 25%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 25%, transparent 100%);
+  position: absolute
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackSparkle {
+  animation: newPlayerDealSparkle 2.4s ease-in-out 1.2s infinite;
+  background: #fcd373;
+  height: .7rem;
+  left: 30%;
+  opacity: 0;
+  position: absolute;
+  rotate: 45deg;
+  top: 28%;
+  width: .7rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackSparkle+.NewPlayerDealPackSparkle {
+  animation-delay: 2s;
+  height: .5rem;
+  left: 68%;
+  top: 34%;
+  width: .5rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackSparkle+.NewPlayerDealPackSparkle+.NewPlayerDealPackSparkle {
+  animation-delay: 2.8s;
+  height: .45rem;
+  left: 58%;
+  top: 68%;
+  width: .45rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight[data-off-screen] .NewPlayerDealPackSparkle,
+html[data-app-covered] .WholeAppWrapper .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackSparkle {
+  animation-play-state: paused
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackRays {
+    animation: none
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackSparkle {
+    display: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack {
+  gap: 1.4rem;
+  padding: 1rem 1.4rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackArt {
+  flex-basis: 12rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+  flex-shrink: 0
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+  font-size: 3rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealBuy {
+  flex: 0 1 auto;
+  font-size: 1.6rem;
+  min-width: 13rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackArt {
+  width: 12rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealNoThanks {
+  font-size: 1.1rem;
+  width: 12rem
+}
+
+@media(pointer:coarse) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealNoThanks {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@container newPlayerDealPopup (max-width: 50rem) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack {
+    flex-direction: column;
+    gap: .6rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackArt {
+    flex: 0 0 auto;
+    width: 12rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+    align-items: center
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealBuy {
+    align-self: stretch
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup {
+    gap: .6rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle {
+    font-size: 2rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub {
+    font-size: 1.05rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount,
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+    font-size: 1.7rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealSplit {
+    font-size: .85rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack {
+    flex-direction: column;
+    gap: .5rem;
+    padding: .8rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackArt {
+    flex: 0 0 auto;
+    height: 7rem;
+    width: 10rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+    align-items: center
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealBuy {
+    align-self: stretch;
+    flex: 0 0 auto;
+    font-size: 1.3rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackArt {
+    height: 5rem;
+    width: 6rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealBuy {
+    font-size: .8rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealNoThanks {
+    font-size: 1rem
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup {
+    gap: .45rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle {
+    font-size: 2rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub {
+    font-size: 1.05rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealClock.NewPlayerDealClockBig {
+    font-size: 1rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt {
+    height: 5.5rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack {
+    padding: .6rem 1.2rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackArt {
+    flex-basis: 8.5rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+    font-size: 2.4rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackArt {
+    height: 3.6rem;
+    width: 7rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+    font-size: 1.7rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealBuy {
+    font-size: 1.05rem
+  }
+}
+
 @keyframes rainbowShimmer {
   0% {
     transform: translateX(0)
@@ -182,10 +730,10 @@
   line-height: 1.15;
   padding: .1rem .55rem;
   position: absolute;
+  rotate: -7deg;
   text-shadow: none;
   text-transform: uppercase;
   top: -.5rem;
-  transform: rotate(-7deg);
   white-space: nowrap
 }
 
@@ -378,176 +926,6 @@
   font-size: 1rem;
   padding: .15rem .6rem;
   text-align: center
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel {
-  box-sizing: border-box;
-  max-height: 94vh;
-  max-height: 94dvh;
-  max-width: 94vw;
-  overflow-x: hidden;
-  overflow-y: auto;
-  padding: 1.6rem 1.6rem 1.2rem;
-  white-space: normal;
-  width: min(56rem, 94vw)
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel .GenericPopupExitButton .NewButton {
-  transform-origin: top right
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel {
-  background: radial-gradient(circle at 50% 52%, #545efa, #463bd9 45%, #222a9f);
-  border: 1px solid #ffb914;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32)
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel {
-    box-sizing: border-box;
-    max-width: none;
-    padding: 1.2rem .7rem .9rem;
-    width: calc(100vw - 2rem)
-  }
-}
-
-.NewPlayerDealPopup {
-  align-items: center;
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  gap: .8rem
-}
-
-.NewPlayerDealPopup .NewPlayerDealPopupTitle {
-  font-size: 3rem;
-  font-weight: 900;
-  line-height: 1;
-  text-shadow: -2px -2px 0 #1a1f2e, -2px -1px 0 #1a1f2e, -2px 0 0 #1a1f2e, -2px 1px 0 #1a1f2e, -2px 2px 0 #1a1f2e, -1px -2px 0 #1a1f2e, -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, -1px 2px 0 #1a1f2e, 0 -2px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 0 2px 0 #1a1f2e, 1px -2px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e, 1px 2px 0 #1a1f2e, 2px -2px 0 #1a1f2e, 2px -1px 0 #1a1f2e, 2px 0 0 #1a1f2e, 2px 1px 0 #1a1f2e, 2px 2px 0 #1a1f2e
-}
-
-.NewPlayerDealPopup .NewPlayerDealPopupTitle .svg-inline--fa,
-.NewPlayerDealPopup .NewPlayerDealPopupTitle.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.NewPlayerDealPopup .NewPlayerDealPopupTitle .svg-inline--fa path:only-of-type,
-.NewPlayerDealPopup .NewPlayerDealPopupTitle.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 4px;
-  stroke-linejoin: round
-}
-
-.NewPlayerDealPopup .NewPlayerDealPopupSub {
-  font-size: 1.45rem;
-  font-weight: 900;
-  text-align: center;
-  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
-}
-
-.NewPlayerDealPopup .NewPlayerDealPopupSub .svg-inline--fa,
-.NewPlayerDealPopup .NewPlayerDealPopupSub.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.NewPlayerDealPopup .NewPlayerDealPopupSub .svg-inline--fa path:only-of-type,
-.NewPlayerDealPopup .NewPlayerDealPopupSub.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.NewPlayerDealPopup .NewPlayerDealPacks {
-  width: 100%
-}
-
-.NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt {
-  height: 8rem
-}
-
-.NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
-  font-size: 2.2rem
-}
-
-.NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack {
-  padding: 1rem 1.4rem
-}
-
-.NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackArt {
-  flex-basis: 12rem
-}
-
-.NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
-  font-size: 2.6rem
-}
-
-.NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackArt {
-  width: 12rem
-}
-
-.NewPlayerDealPopup .NewPlayerDealNoThanks {
-  font-size: 1.25rem;
-  width: 14rem
-}
-
-@media(pointer:coarse) {
-  .NewPlayerDealPopup .NewPlayerDealNoThanks {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .NewPlayerDealPopup {
-    gap: .6rem
-  }
-
-  .NewPlayerDealPopup .NewPlayerDealPopupTitle {
-    font-size: 2rem
-  }
-
-  .NewPlayerDealPopup .NewPlayerDealPopupSub {
-    font-size: 1.05rem
-  }
-
-  .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount,
-  .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
-    font-size: 1.5rem
-  }
-
-  .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack {
-    flex-direction: column;
-    padding: .8rem
-  }
-
-  .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackArt {
-    flex: 0 0 auto;
-    height: 7rem;
-    width: 10rem
-  }
-
-  .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
-    align-items: center
-  }
-
-  .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealBuy {
-    align-self: stretch;
-    flex: 0 0 auto
-  }
-
-  .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackArt {
-    height: 5rem;
-    width: 6rem
-  }
-
-  .NewPlayerDealPopup .NewPlayerDealNoThanks {
-    font-size: 1.1rem
-  }
 }
 
 .NewPlayerDealBanner {

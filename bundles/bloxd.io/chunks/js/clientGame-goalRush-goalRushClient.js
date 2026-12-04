@@ -1,73 +1,73 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  42951: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      default: () => aU
+  42882: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      default: () => Bs
     });
-    const tU = .4,
-      aU = function(UU, uU, FU, aU) {
-        let gU, {
-            localPlayerId: pU
-          } = aU,
-          nU = !1,
-          NU = null,
-          dU = null,
-          AU = null,
-          oU = 1,
-          WU = null,
-          KU = 0,
-          xU = 0;
+    const fs = .4,
+      Bs = function(ss, ds, xs, Bs) {
+        let Gs, {
+            localPlayerId: Ys
+          } = Bs,
+          Xs = !1,
+          rs = null,
+          Es = null,
+          qs = null,
+          Ns = 1,
+          Ks = null,
+          ws = 0,
+          Ls = 0;
 
-        function LU() {
-          if (WU) {
-            const UU = WU;
-            UU.fade(UU.getVolume(), 0, 500), setTimeout((() => {
-              UU.stop()
-            }), 500), WU = null
+        function Vs() {
+          if (Ks) {
+            const ss = Ks;
+            ss.fade(ss.getVolume(), 0, 500), setTimeout((() => {
+              ss.stop()
+            }), 500), Ks = null
           }
-          xU = 0
+          Ls = 0
         }
 
-        function eU(UU) {
-          var uU;
-          if (!NU || nU || null === dU) return void(WU && LU());
-          const FU = Date.now();
-          if (!WU || FU - KU > 54e3) {
-            if (WU) {
-              const UU = WU;
-              UU.fade(UU.getVolume(), 0, 2e3), setTimeout((() => {
-                UU.stop()
+        function Fs(ss) {
+          var ds;
+          if (!rs || Xs || null === Es) return void(Ks && Vs());
+          const xs = Date.now();
+          if (!Ks || xs - ws > 54e3) {
+            if (Ks) {
+              const ss = Ks;
+              ss.fade(ss.getVolume(), 0, 2e3), setTimeout((() => {
+                ss.stop()
               }), 2e3)
             }
-            WU = gU.playSound(pU, "crowdAmbience", tU, 1), KU = FU, xU = tU
+            Ks = Gs.playSound(Ys, "crowdAmbience", fs, 1), ws = xs, Ls = fs
           }
-          const aU = function() {
-              if (null === dU || null === AU || !NU) return 0;
-              const UU = gU.getPositionView(NU);
-              if (!UU) return 0;
-              const uU = Math.abs(UU[2] - dU),
-                FU = Math.abs(UU[2] - AU),
-                tU = Math.min(uU, FU);
-              return Math.max(0, 1 - tU / oU)
+          const Bs = function() {
+              if (null === Es || null === qs || !rs) return 0;
+              const ss = Gs.getPositionView(rs);
+              if (!ss) return 0;
+              const ds = Math.abs(ss[2] - Es),
+                xs = Math.abs(ss[2] - qs),
+                fs = Math.min(ds, xs);
+              return Math.max(0, 1 - fs / Ns)
             }(),
-            eU = UU / 1e3;
-          xU += (tU + .6 * aU - xU) * Math.min(1, 2 * eU), null === (uU = WU) || void 0 === uU || uU.setRelativeVolume(xU)
+            Fs = ss / 1e3;
+          Ls += (fs + .6 * Bs - Ls) * Math.min(1, 2 * Fs), null === (ds = Ks) || void 0 === ds || ds.setRelativeVolume(Ls)
         }
         return {
-          onCreate: UU => {
-            gU = UU
+          onCreate: ss => {
+            Gs = ss
           },
-          onReceivedMessageFromServer: (UU, uU) => {
-            var FU;
-            "ballState" === UU ? (NU = null !== (FU = uU.eId) && void 0 !== FU ? FU : null, NU || LU()) : "frozen" === UU ? nU = uU.frozen : "pitchInfo" === UU && (dU = uU.goalZRed, AU = uU.goalZBlue, oU = Math.abs(AU - dU) / 2)
+          onReceivedMessageFromServer: (ss, ds) => {
+            var xs;
+            "ballState" === ss ? (rs = null !== (xs = ds.eId) && void 0 !== xs ? xs : null, rs || Vs()) : "frozen" === ss ? Xs = ds.frozen : "pitchInfo" === ss && (Es = ds.goalZRed, qs = ds.goalZBlue, Ns = Math.abs(qs - Es) / 2)
           },
-          Bo: UU => {
-            eU(UU)
+          zE: ss => {
+            Fs(ss)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

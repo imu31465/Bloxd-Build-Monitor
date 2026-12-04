@@ -1,23 +1,23 @@
 export const id = 323;
 export const ids = [323];
 export const modules = {
-  44170: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => aU
+  44128: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Bs
     });
-    var tU = FU(43782);
+    var fs = xs(43727);
 
-    function aU(UU) {
-      return class extends UU {
+    function Bs(ss) {
+      return class extends ss {
         constructor() {
           super(...arguments);
-          const UU = new.target;
-          if (!UU[Symbol.metadata]) {
-            const uU = Object.getPrototypeOf(UU)?.[Symbol.metadata];
-            UU[Symbol.metadata] = uU ? Object.create(uU) : {}
+          const ss = new.target;
+          if (!ss[Symbol.metadata]) {
+            const ds = Object.getPrototypeOf(ss)?.[Symbol.metadata];
+            ss[Symbol.metadata] = ds ? Object.create(ds) : {}
           }
-          const uU = (0, tU.d)(UU[Symbol.metadata]);
-          uU._imageProcessingConfiguration || (uU._imageProcessingConfiguration = {
+          const ds = (0, fs.e)(ss[Symbol.metadata]);
+          ds._imageProcessingConfiguration || (ds._imageProcessingConfiguration = {
             type: 9,
             sourceName: void 0
           })
@@ -25,128 +25,128 @@ export const modules = {
         get imageProcessingConfiguration() {
           return this._imageProcessingConfiguration
         }
-        set imageProcessingConfiguration(UU) {
-          this._attachImageProcessingConfiguration(UU), this._markAllSubMeshesAsImageProcessingDirty && this._markAllSubMeshesAsImageProcessingDirty()
+        set imageProcessingConfiguration(ss) {
+          this._attachImageProcessingConfiguration(ss), this._markAllSubMeshesAsImageProcessingDirty && this._markAllSubMeshesAsImageProcessingDirty()
         }
-        _attachImageProcessingConfiguration(UU) {
-          UU !== this._imageProcessingConfiguration && (this._imageProcessingConfiguration && this._imageProcessingObserver && this._imageProcessingConfiguration.onUpdateParameters.remove(this._imageProcessingObserver), !UU && this.vY ? this._imageProcessingConfiguration = this.vY().imageProcessingConfiguration : UU && (this._imageProcessingConfiguration = UU), this._imageProcessingConfiguration && (this._imageProcessingObserver = this._imageProcessingConfiguration.onUpdateParameters.add((() => {
+        _attachImageProcessingConfiguration(ss) {
+          ss !== this._imageProcessingConfiguration && (this._imageProcessingConfiguration && this._imageProcessingObserver && this._imageProcessingConfiguration.onUpdateParameters.remove(this._imageProcessingObserver), !ss && this.x_ ? this._imageProcessingConfiguration = this.x_().imageProcessingConfiguration : ss && (this._imageProcessingConfiguration = ss), this._imageProcessingConfiguration && (this._imageProcessingObserver = this._imageProcessingConfiguration.onUpdateParameters.add((() => {
             this._markAllSubMeshesAsImageProcessingDirty && this._markAllSubMeshesAsImageProcessingDirty()
           }))))
         }
         get cameraColorCurvesEnabled() {
           return this.imageProcessingConfiguration.colorCurvesEnabled
         }
-        set cameraColorCurvesEnabled(UU) {
-          this.imageProcessingConfiguration.colorCurvesEnabled = UU
+        set cameraColorCurvesEnabled(ss) {
+          this.imageProcessingConfiguration.colorCurvesEnabled = ss
         }
         get cameraColorGradingEnabled() {
           return this.imageProcessingConfiguration.colorGradingEnabled
         }
-        set cameraColorGradingEnabled(UU) {
-          this.imageProcessingConfiguration.colorGradingEnabled = UU
+        set cameraColorGradingEnabled(ss) {
+          this.imageProcessingConfiguration.colorGradingEnabled = ss
         }
         get cameraToneMappingEnabled() {
           return this._imageProcessingConfiguration.toneMappingEnabled
         }
-        set cameraToneMappingEnabled(UU) {
-          this._imageProcessingConfiguration.toneMappingEnabled = UU
+        set cameraToneMappingEnabled(ss) {
+          this._imageProcessingConfiguration.toneMappingEnabled = ss
         }
         get cameraExposure() {
           return this._imageProcessingConfiguration.exposure
         }
-        set cameraExposure(UU) {
-          this._imageProcessingConfiguration.exposure = UU
+        set cameraExposure(ss) {
+          this._imageProcessingConfiguration.exposure = ss
         }
         get cameraContrast() {
           return this._imageProcessingConfiguration.contrast
         }
-        set cameraContrast(UU) {
-          this._imageProcessingConfiguration.contrast = UU
+        set cameraContrast(ss) {
+          this._imageProcessingConfiguration.contrast = ss
         }
         get cameraColorGradingTexture() {
           return this._imageProcessingConfiguration.colorGradingTexture
         }
-        set cameraColorGradingTexture(UU) {
-          this._imageProcessingConfiguration.colorGradingTexture = UU
+        set cameraColorGradingTexture(ss) {
+          this._imageProcessingConfiguration.colorGradingTexture = ss
         }
         get cameraColorCurves() {
           return this._imageProcessingConfiguration.colorCurves
         }
-        set cameraColorCurves(UU) {
-          this._imageProcessingConfiguration.colorCurves = UU
+        set cameraColorCurves(ss) {
+          this._imageProcessingConfiguration.colorCurves = ss
         }
       }
     }
   },
-  44049: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => gU,
-      g: () => aU
+  43998: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Gs,
+      g: () => Bs
     });
-    var tU = FU(44057);
+    var fs = xs(44005);
 
-    function aU(UU) {
-      return class extends UU {
+    function Bs(ss) {
+      return class extends ss {
         constructor() {
           super(...arguments), this.IMAGEPROCESSING = !1, this.WHITEBALANCE = !1, this.VIGNETTE = !1, this.VIGNETTEBLENDMODEMULTIPLY = !1, this.VIGNETTEBLENDMODEOPAQUE = !1, this.TONEMAPPING = 0, this.CONTRAST = !1, this.COLORCURVES = !1, this.COLORGRADING = !1, this.COLORGRADING3D = !1, this.SAMPLER3DGREENDEPTH = !1, this.SAMPLER3DBGRMAP = !1, this.DITHER = !1, this.IMAGEPROCESSINGPOSTPROCESS = !1, this.SKIPFINALCOLORCLAMP = !1, this.EXPOSURE = !1
         }
       }
     }
-    class gU extends tU.b {
+    class Gs extends fs.e {
       constructor() {
         super(), this.IMAGEPROCESSING = !1, this.WHITEBALANCE = !1, this.VIGNETTE = !1, this.VIGNETTEBLENDMODEMULTIPLY = !1, this.VIGNETTEBLENDMODEOPAQUE = !1, this.TONEMAPPING = 0, this.CONTRAST = !1, this.COLORCURVES = !1, this.COLORGRADING = !1, this.COLORGRADING3D = !1, this.SAMPLER3DGREENDEPTH = !1, this.SAMPLER3DBGRMAP = !1, this.DITHER = !1, this.IMAGEPROCESSINGPOSTPROCESS = !1, this.EXPOSURE = !1, this.SKIPFINALCOLORCLAMP = !1, this.rebuild()
       }
     }
   },
-  44124: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => oU
+  44089: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ns
     });
-    var tU = FU(43768),
-      aU = FU(44063),
-      gU = FU(43775),
-      pU = FU(44110),
-      nU = FU(44057),
-      NU = FU(44129),
-      dU = FU(44099);
-    class AU extends nU.b {
+    var fs = xs(43720),
+      Bs = xs(44014),
+      Gs = xs(43723),
+      Ys = xs(44075),
+      Xs = xs(44005),
+      rs = xs(44098),
+      Es = xs(44060);
+    class qs extends Xs.e {
       constructor() {
         super(...arguments), this.DETAIL = !1, this.DETAILDIRECTUV = 0, this.DETAIL_NORMALBLENDMETHOD = 0
       }
     }
-    let oU = (() => {
-      var UU, uU, FU, nU;
-      let oU, WU, KU, xU, LU, eU, bU = NU.e,
-        qU = [],
-        CU = [],
-        vU = [],
-        iU = [],
-        sU = [],
-        GU = [],
-        PU = [],
-        hU = [],
-        EU = [],
-        yU = [],
-        cU = [],
-        zU = [];
-      return UU = class extends bU {
+    let Ns = (() => {
+      var ss, ds, xs, Xs;
+      let Ns, Ks, ws, Ls, Vs, Fs, is = rs.b,
+        Os = [],
+        ps = [],
+        us = [],
+        gs = [],
+        es = [],
+        Rs = [],
+        Ss = [],
+        bs = [],
+        Ws = [],
+        cs = [],
+        Hs = [],
+        vs = [];
+      return ss = class extends is {
         get texture() {
-          return (0, tU.c)(this, uU, "f")
+          return (0, fs.b)(this, ds, "f")
         }
-        set texture(UU) {
-          (0, tU.g)(this, uU, UU, "f")
+        set texture(ss) {
+          (0, fs.d)(this, ds, ss, "f")
         }
         get normalBlendMethod() {
-          return (0, tU.c)(this, FU, "f")
+          return (0, fs.b)(this, xs, "f")
         }
-        set normalBlendMethod(UU) {
-          (0, tU.g)(this, FU, UU, "f")
+        set normalBlendMethod(ss) {
+          (0, fs.d)(this, xs, ss, "f")
         }
         get isEnabled() {
-          return (0, tU.c)(this, nU, "f")
+          return (0, fs.b)(this, Xs, "f")
         }
-        set isEnabled(UU) {
-          (0, tU.g)(this, nU, UU, "f")
+        set isEnabled(ss) {
+          (0, fs.d)(this, Xs, ss, "f")
         }
         _markAllSubMeshesAsTexturesDirty() {
           this._enable(this._isEnabled), this._internalMarkAllSubMeshesAsTexturesDirty()
@@ -154,42 +154,42 @@ export const modules = {
         isCompatible() {
           return !0
         }
-        constructor(UU) {
-          let gU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          super(UU, "DetailMap", 140, new AU, gU), this._texture = null, uU.set(this, (0, tU.l)(this, qU, void 0)), this.diffuseBlendLevel = ((0, tU.l)(this, CU), (0, tU.l)(this, vU, 1)), this.roughnessBlendLevel = ((0, tU.l)(this, iU), (0, tU.l)(this, sU, 1)), this.bumpLevel = ((0, tU.l)(this, GU), (0, tU.l)(this, PU, 1)), this._normalBlendMethod = ((0, tU.l)(this, hU), aU.c.MATERIAL_NORMALBLENDMETHOD_WHITEOUT), FU.set(this, (0, tU.l)(this, EU, void 0)), this._isEnabled = ((0, tU.l)(this, yU), !1), nU.set(this, (0, tU.l)(this, cU, !1)), this._internalMarkAllSubMeshesAsTexturesDirty = (0, tU.l)(this, zU), this._internalMarkAllSubMeshesAsTexturesDirty = UU._dirtyCallbacks[1]
+        constructor(ss) {
+          let Gs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          super(ss, "DetailMap", 140, new qs, Gs), this._texture = null, ds.set(this, (0, fs.l)(this, Os, void 0)), this.diffuseBlendLevel = ((0, fs.l)(this, ps), (0, fs.l)(this, us, 1)), this.roughnessBlendLevel = ((0, fs.l)(this, gs), (0, fs.l)(this, es, 1)), this.bumpLevel = ((0, fs.l)(this, Rs), (0, fs.l)(this, Ss, 1)), this._normalBlendMethod = ((0, fs.l)(this, bs), Bs.d.MATERIAL_NORMALBLENDMETHOD_WHITEOUT), xs.set(this, (0, fs.l)(this, Ws, void 0)), this._isEnabled = ((0, fs.l)(this, cs), !1), Xs.set(this, (0, fs.l)(this, Hs, !1)), this._internalMarkAllSubMeshesAsTexturesDirty = (0, fs.l)(this, vs), this._internalMarkAllSubMeshesAsTexturesDirty = ss._dirtyCallbacks[1]
         }
-        isReadyForSubMesh(UU, uU, FU) {
-          return !this._isEnabled || !(UU._areTexturesDirty && uU.texturesEnabled && FU.getCaps().standardDerivatives && this._texture && pU.e.DetailTextureEnabled && !this._texture.isReady())
+        isReadyForSubMesh(ss, ds, xs) {
+          return !this._isEnabled || !(ss._areTexturesDirty && ds.texturesEnabled && xs.getCaps().standardDerivatives && this._texture && Ys.b.DetailTextureEnabled && !this._texture.isReady())
         }
-        prepareDefines(UU, uU) {
+        prepareDefines(ss, ds) {
           if (this._isEnabled) {
-            UU.DETAIL_NORMALBLENDMETHOD = this._normalBlendMethod;
-            const FU = uU.uL();
-            UU._areTexturesDirty && (FU.getCaps().standardDerivatives && this._texture && pU.e.DetailTextureEnabled && this._isEnabled ? ((0, dU.$)(this._texture, UU, "DETAIL"), UU.DETAIL_NORMALBLENDMETHOD = this._normalBlendMethod) : UU.DETAIL = !1)
-          } else UU.DETAIL = !1
+            ss.DETAIL_NORMALBLENDMETHOD = this._normalBlendMethod;
+            const xs = ds.IK();
+            ss._areTexturesDirty && (xs.getCaps().standardDerivatives && this._texture && Ys.b.DetailTextureEnabled && this._isEnabled ? ((0, Es.jb)(this._texture, ss, "DETAIL"), ss.DETAIL_NORMALBLENDMETHOD = this._normalBlendMethod) : ss.DETAIL = !1)
+          } else ss.DETAIL = !1
         }
-        bindForSubMesh(UU, uU) {
+        bindForSubMesh(ss, ds) {
           if (!this._isEnabled) return;
-          const FU = this._material.isFrozen;
-          UU.useUbo && FU && UU.isSync || this._texture && pU.e.DetailTextureEnabled && (UU.updateFloat4("vDetailInfos", this._texture.coordinatesIndex, this.diffuseBlendLevel, this.bumpLevel, this.roughnessBlendLevel), (0, dU.x)(this._texture, UU, "detail")), uU.texturesEnabled && this._texture && pU.e.DetailTextureEnabled && UU.setTexture("detailSampler", this._texture)
+          const xs = this._material.isFrozen;
+          ss.useUbo && xs && ss.isSync || this._texture && Ys.b.DetailTextureEnabled && (ss.updateFloat4("vDetailInfos", this._texture.coordinatesIndex, this.diffuseBlendLevel, this.bumpLevel, this.roughnessBlendLevel), (0, Es.H)(this._texture, ss, "detail")), ds.texturesEnabled && this._texture && Ys.b.DetailTextureEnabled && ss.setTexture("detailSampler", this._texture)
         }
-        hasTexture(UU) {
-          return this._texture === UU
+        hasTexture(ss) {
+          return this._texture === ss
         }
-        getActiveTextures(UU) {
-          this._texture && UU.push(this._texture)
+        getActiveTextures(ss) {
+          this._texture && ss.push(this._texture)
         }
-        getAnimatables(UU) {
-          this._texture && this._texture.animations && this._texture.animations.length > 0 && UU.push(this._texture)
+        getAnimatables(ss) {
+          this._texture && this._texture.animations && this._texture.animations.length > 0 && ss.push(this._texture)
         }
-        dispose(UU) {
-          UU && this._texture?.dispose()
+        dispose(ss) {
+          ss && this._texture?.dispose()
         }
         getClassName() {
           return "DetailMapConfiguration"
         }
-        getSamplers(UU) {
-          UU.push("detailSampler")
+        getSamplers(ss) {
+          ss.push("detailSampler")
         }
         getUniforms() {
           return {
@@ -204,103 +204,103 @@ export const modules = {
             }]
           }
         }
-      }, uU = new WeakMap, FU = new WeakMap, nU = new WeakMap, (() => {
-        const uU = "function" === typeof Symbol && Symbol.metadata ? Object.create(bU[Symbol.metadata] ?? null) : void 0;
-        oU = [(0, gU.D)("detailTexture"), (0, gU.e)("_markAllSubMeshesAsTexturesDirty")], WU = [(0, gU.K)()], KU = [(0, gU.K)()], xU = [(0, gU.K)()], LU = [(0, gU.K)(), (0, gU.e)("_markAllSubMeshesAsTexturesDirty")], eU = [(0, gU.K)(), (0, gU.e)("_markAllSubMeshesAsTexturesDirty")], (0, tU.j)(UU, null, oU, {
+      }, ds = new WeakMap, xs = new WeakMap, Xs = new WeakMap, (() => {
+        const ds = "function" === typeof Symbol && Symbol.metadata ? Object.create(is[Symbol.metadata] ?? null) : void 0;
+        Ns = [(0, Gs.A)("detailTexture"), (0, Gs.e)("_markAllSubMeshesAsTexturesDirty")], Ks = [(0, Gs.I)()], ws = [(0, Gs.I)()], Ls = [(0, Gs.I)()], Vs = [(0, Gs.I)(), (0, Gs.e)("_markAllSubMeshesAsTexturesDirty")], Fs = [(0, Gs.I)(), (0, Gs.e)("_markAllSubMeshesAsTexturesDirty")], (0, fs.h)(ss, null, Ns, {
           kind: "accessor",
           name: "texture",
           static: !1,
           private: !1,
           access: {
-            has: UU => "texture" in UU,
-            get: UU => UU.texture,
-            set: (UU, uU) => {
-              UU.texture = uU
+            has: ss => "texture" in ss,
+            get: ss => ss.texture,
+            set: (ss, ds) => {
+              ss.texture = ds
             }
           },
-          metadata: uU
-        }, qU, CU), (0, tU.j)(UU, null, LU, {
+          metadata: ds
+        }, Os, ps), (0, fs.h)(ss, null, Vs, {
           kind: "accessor",
           name: "normalBlendMethod",
           static: !1,
           private: !1,
           access: {
-            has: UU => "normalBlendMethod" in UU,
-            get: UU => UU.normalBlendMethod,
-            set: (UU, uU) => {
-              UU.normalBlendMethod = uU
+            has: ss => "normalBlendMethod" in ss,
+            get: ss => ss.normalBlendMethod,
+            set: (ss, ds) => {
+              ss.normalBlendMethod = ds
             }
           },
-          metadata: uU
-        }, EU, yU), (0, tU.j)(UU, null, eU, {
+          metadata: ds
+        }, Ws, cs), (0, fs.h)(ss, null, Fs, {
           kind: "accessor",
           name: "isEnabled",
           static: !1,
           private: !1,
           access: {
-            has: UU => "isEnabled" in UU,
-            get: UU => UU.isEnabled,
-            set: (UU, uU) => {
-              UU.isEnabled = uU
+            has: ss => "isEnabled" in ss,
+            get: ss => ss.isEnabled,
+            set: (ss, ds) => {
+              ss.isEnabled = ds
             }
           },
-          metadata: uU
-        }, cU, zU), (0, tU.j)(null, null, WU, {
+          metadata: ds
+        }, Hs, vs), (0, fs.h)(null, null, Ks, {
           kind: "field",
           name: "diffuseBlendLevel",
           static: !1,
           private: !1,
           access: {
-            has: UU => "diffuseBlendLevel" in UU,
-            get: UU => UU.diffuseBlendLevel,
-            set: (UU, uU) => {
-              UU.diffuseBlendLevel = uU
+            has: ss => "diffuseBlendLevel" in ss,
+            get: ss => ss.diffuseBlendLevel,
+            set: (ss, ds) => {
+              ss.diffuseBlendLevel = ds
             }
           },
-          metadata: uU
-        }, vU, iU), (0, tU.j)(null, null, KU, {
+          metadata: ds
+        }, us, gs), (0, fs.h)(null, null, ws, {
           kind: "field",
           name: "roughnessBlendLevel",
           static: !1,
           private: !1,
           access: {
-            has: UU => "roughnessBlendLevel" in UU,
-            get: UU => UU.roughnessBlendLevel,
-            set: (UU, uU) => {
-              UU.roughnessBlendLevel = uU
+            has: ss => "roughnessBlendLevel" in ss,
+            get: ss => ss.roughnessBlendLevel,
+            set: (ss, ds) => {
+              ss.roughnessBlendLevel = ds
             }
           },
-          metadata: uU
-        }, sU, GU), (0, tU.j)(null, null, xU, {
+          metadata: ds
+        }, es, Rs), (0, fs.h)(null, null, Ls, {
           kind: "field",
           name: "bumpLevel",
           static: !1,
           private: !1,
           access: {
-            has: UU => "bumpLevel" in UU,
-            get: UU => UU.bumpLevel,
-            set: (UU, uU) => {
-              UU.bumpLevel = uU
+            has: ss => "bumpLevel" in ss,
+            get: ss => ss.bumpLevel,
+            set: (ss, ds) => {
+              ss.bumpLevel = ds
             }
           },
-          metadata: uU
-        }, PU, hU), uU && Object.defineProperty(UU, Symbol.metadata, {
+          metadata: ds
+        }, Ss, bs), ds && Object.defineProperty(ss, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: uU
+          value: ds
         })
-      })(), UU
+      })(), ss
     })()
   },
-  44057: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => tU
+  44005: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs
     });
-    class tU {
-      constructor(UU) {
-        if (this.VERTEXOUTPUT_INVARIANT = !1, this._keys = [], this._isDirty = !0, this._areLightsDirty = !0, this._areLightsDisposed = !1, this._areAttributesDirty = !0, this._areTexturesDirty = !0, this._areFresnelDirty = !0, this._areMiscDirty = !0, this._arePrePassDirty = !0, this._areImageProcessingDirty = !0, this._normals = !1, this._uvs = !1, this._needNormals = !1, this._needUVs = !1, this._externalProperties = UU, UU)
-          for (const uU in UU) Object.prototype.hasOwnProperty.call(UU, uU) && this._setDefaultValue(uU)
+    class fs {
+      constructor(ss) {
+        if (this.VERTEXOUTPUT_INVARIANT = !1, this._keys = [], this._isDirty = !0, this._areLightsDirty = !0, this._areLightsDisposed = !1, this._areAttributesDirty = !0, this._areTexturesDirty = !0, this._areFresnelDirty = !0, this._areMiscDirty = !0, this._arePrePassDirty = !0, this._areImageProcessingDirty = !0, this._normals = !1, this._uvs = !1, this._needNormals = !1, this._needUVs = !1, this._externalProperties = ss, ss)
+          for (const ds in ss) Object.prototype.hasOwnProperty.call(ss, ds) && this._setDefaultValue(ds)
       }
       get isDirty() {
         return this._isDirty
@@ -318,8 +318,8 @@ export const modules = {
         this._areImageProcessingDirty = !0, this._isDirty = !0
       }
       markAsLightDirty() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._areLightsDirty = !0, this._areLightsDisposed = this._areLightsDisposed || UU, this._isDirty = !0
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._areLightsDirty = !0, this._areLightsDisposed = this._areLightsDisposed || ss, this._isDirty = !0
       }
       markAsAttributesDirty() {
         this._areAttributesDirty = !0, this._isDirty = !0
@@ -338,192 +338,192 @@ export const modules = {
       }
       rebuild() {
         this._keys.length = 0;
-        for (const UU of Object.keys(this)) "_" !== UU[0] && this._keys.push(UU);
+        for (const ss of Object.keys(this)) "_" !== ss[0] && this._keys.push(ss);
         if (this._externalProperties)
-          for (const UU in this._externalProperties) - 1 === this._keys.indexOf(UU) && this._keys.push(UU)
+          for (const ss in this._externalProperties) - 1 === this._keys.indexOf(ss) && this._keys.push(ss)
       }
-      isEqual(UU) {
-        if (this._keys.length !== UU._keys.length) return !1;
-        for (let uU = 0; uU < this._keys.length; uU++) {
-          const FU = this._keys[uU];
-          if (this[FU] !== UU[FU]) return !1
+      isEqual(ss) {
+        if (this._keys.length !== ss._keys.length) return !1;
+        for (let ds = 0; ds < this._keys.length; ds++) {
+          const xs = this._keys[ds];
+          if (this[xs] !== ss[xs]) return !1
         }
         return !0
       }
-      cloneTo(UU) {
-        this._keys.length !== UU._keys.length && (UU._keys = this._keys.slice(0));
-        for (let uU = 0; uU < this._keys.length; uU++) {
-          const FU = this._keys[uU];
-          UU[FU] = this[FU]
+      cloneTo(ss) {
+        this._keys.length !== ss._keys.length && (ss._keys = this._keys.slice(0));
+        for (let ds = 0; ds < this._keys.length; ds++) {
+          const xs = this._keys[ds];
+          ss[xs] = this[xs]
         }
       }
       reset() {
-        for (const UU of this._keys) this._setDefaultValue(UU)
+        for (const ss of this._keys) this._setDefaultValue(ss)
       }
-      _setDefaultValue(UU) {
-        const uU = this._externalProperties?.[UU]?.type ?? typeof this[UU],
-          FU = this._externalProperties?.[UU]?.default;
-        switch (uU) {
+      _setDefaultValue(ss) {
+        const ds = this._externalProperties?.[ss]?.type ?? typeof this[ss],
+          xs = this._externalProperties?.[ss]?.default;
+        switch (ds) {
           case "number":
-            this[UU] = FU ?? 0;
+            this[ss] = xs ?? 0;
             break;
           case "string":
-            this[UU] = FU ?? "";
+            this[ss] = xs ?? "";
             break;
           default:
-            this[UU] = FU ?? !1
+            this[ss] = xs ?? !1
         }
       }
       toString() {
-        let UU = "";
-        for (let uU = 0; uU < this._keys.length; uU++) {
-          const FU = this._keys[uU],
-            tU = this[FU];
-          switch (typeof tU) {
+        let ss = "";
+        for (let ds = 0; ds < this._keys.length; ds++) {
+          const xs = this._keys[ds],
+            fs = this[xs];
+          switch (typeof fs) {
             case "number":
             case "string":
-              UU += "#define " + FU + " " + tU + "\n";
+              ss += "#define " + xs + " " + fs + "\n";
               break;
             default:
-              tU && (UU += "#define " + FU + "\n")
+              fs && (ss += "#define " + xs + "\n")
           }
         }
-        return UU
+        return ss
       }
     }
   },
-  44148: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => nU,
-      h: () => pU,
-      k: () => gU
+  44114: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Xs,
+      d: () => Ys,
+      e: () => Gs
     });
-    var tU, aU = FU(40401);
+    var fs, Bs = xs(40273);
 
-    function gU(UU, uU) {
-      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 16777215;
-      const tU = uU(UU);
-      if (!Number.isInteger(tU) || tU < 0 || tU > FU) throw new Error(`Invalid geometry object ID ${tU} for mesh "${UU.name}". Object IDs must be integers between 0 and 0x${FU.toString(16).toUpperCase()}.`);
-      return tU
+    function Gs(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 16777215;
+      const fs = ds(ss);
+      if (!Number.isInteger(fs) || fs < 0 || fs > xs) throw new Error(`Invalid geometry object ID ${fs} for mesh "${ss.name}". Object IDs must be integers between 0 and 0x${xs.toString(16).toUpperCase()}.`);
+      return fs
     }
 
-    function pU(UU, uU) {
-      const FU = uU(UU);
-      if (!Number.isInteger(FU) || FU < 0 || FU > 255 || 0 !== FU && 0 === (63 & FU)) throw new Error(`Invalid geometry mesh-blending tag ${FU} for mesh "${UU.name}". Tags must be 0 or contain a group ID between 1 and 63.`);
-      return FU
-    }! function(UU) {
-      UU[UU.Zero = 0] = "Zero", UU[UU.One = 1] = "One", UU[UU.MaxViewZ = 2] = "MaxViewZ", UU[UU.NoClear = 3] = "NoClear"
-    }(tU || (tU = {}));
-    class nU {
-      static CreateConfiguration(UU) {
-        return nU._Configurations[UU] = {
+    function Ys(ss, ds) {
+      const xs = ds(ss);
+      if (!Number.isInteger(xs) || xs < 0 || xs > 255 || 0 !== xs && 0 === (63 & xs)) throw new Error(`Invalid geometry mesh-blending tag ${xs} for mesh "${ss.name}". Tags must be 0 or contain a group ID between 1 and 63.`);
+      return xs
+    }! function(ss) {
+      ss[ss.Zero = 0] = "Zero", ss[ss.One = 1] = "One", ss[ss.MaxViewZ = 2] = "MaxViewZ", ss[ss.NoClear = 3] = "NoClear"
+    }(fs || (fs = {}));
+    class Xs {
+      static CreateConfiguration(ss) {
+        return Xs._Configurations[ss] = {
           defines: {},
           previousWorldMatrices: {},
-          previousViewProjection: aU.e.Zero(),
-          currentViewProjection: aU.e.Zero(),
+          previousViewProjection: Bs.d.Zero(),
+          currentViewProjection: Bs.d.Zero(),
           previousBones: {},
           lastUpdateFrameId: -1,
           excludedSkinnedMesh: [],
           reverseCulling: !1,
           objectIdIsRedFormat: !1
-        }, nU._Configurations[UU]
+        }, Xs._Configurations[ss]
       }
-      static DeleteConfiguration(UU) {
-        delete nU._Configurations[UU]
+      static DeleteConfiguration(ss) {
+        delete Xs._Configurations[ss]
       }
-      static GetConfiguration(UU) {
-        return nU._Configurations[UU]
+      static GetConfiguration(ss) {
+        return Xs._Configurations[ss]
       }
-      static _PrepareConfiguration(UU, uU, FU) {
-        const tU = nU._Configurations[UU];
-        tU._attachments = uU, tU._colorAttachments = FU, tU._mrtCount = uU.length;
-        let aU = "#define PREPASS\n";
-        for (const gU of nU.GeometryTextureDescriptions) {
-          const UU = tU.defines[gU.defineIndex];
-          void 0 !== UU && (aU += `#define ${gU.define}\n#define ${gU.defineIndex} ${UU}\n`)
+      static _PrepareConfiguration(ss, ds, xs) {
+        const fs = Xs._Configurations[ss];
+        fs._attachments = ds, fs._colorAttachments = xs, fs._mrtCount = ds.length;
+        let Bs = "#define PREPASS\n";
+        for (const Gs of Xs.GeometryTextureDescriptions) {
+          const ss = fs.defines[Gs.defineIndex];
+          void 0 !== ss && (Bs += `#define ${Gs.define}\n#define ${Gs.defineIndex} ${ss}\n`)
         }
-        tU.objectIdIsRedFormat && (aU += "#define PREPASS_OBJECT_ID_R8\n"), tU._defines = aU + `#define SCENE_MRT_COUNT ${uU.length}\n`
+        fs.objectIdIsRedFormat && (Bs += "#define PREPASS_OBJECT_ID_R8\n"), fs._defines = Bs + `#define SCENE_MRT_COUNT ${ds.length}\n`
       }
-      static _PrepareStringDefines(UU, uU) {
-        const FU = nU._Configurations[UU];
-        return !!FU?._defines && (uU.push(FU._defines), !0)
+      static _PrepareStringDefines(ss, ds) {
+        const xs = Xs._Configurations[ss];
+        return !!xs?._defines && (ds.push(xs._defines), !0)
       }
-      static _BindAttachmentsForEffect(UU, uU) {
-        const FU = nU._Configurations[UU.currentRenderPassId];
-        return !FU?._attachments || (UU.bindAttachments(uU._multiTarget ? FU._attachments : FU._colorAttachments), uU._multiTarget || void 0 !== FU.defines.PREPASS_COLOR_INDEX)
+      static _BindAttachmentsForEffect(ss, ds) {
+        const xs = Xs._Configurations[ss.currentRenderPassId];
+        return !xs?._attachments || (ss.bindAttachments(ds._multiTarget ? xs._attachments : xs._colorAttachments), ds._multiTarget || void 0 !== xs.defines.PREPASS_COLOR_INDEX)
       }
-      static _RestoreAttachments(UU) {
-        const uU = nU._Configurations[UU.currentRenderPassId];
-        uU?._colorAttachments && UU.bindAttachments(uU._colorAttachments)
+      static _RestoreAttachments(ss) {
+        const ds = Xs._Configurations[ss.currentRenderPassId];
+        ds?._colorAttachments && ss.bindAttachments(ds._colorAttachments)
       }
-      static _BindColorAttachments(UU) {
-        const uU = nU._Configurations[UU.currentRenderPassId];
-        return !uU?._colorAttachments || (UU.bindAttachments(uU._colorAttachments), void 0 !== uU.defines.PREPASS_COLOR_INDEX)
+      static _BindColorAttachments(ss) {
+        const ds = Xs._Configurations[ss.currentRenderPassId];
+        return !ds?._colorAttachments || (ss.bindAttachments(ds._colorAttachments), void 0 !== ds.defines.PREPASS_COLOR_INDEX)
       }
-      static _IsColorAttachmentEnabled(UU) {
-        const uU = nU._Configurations[UU.currentRenderPassId];
-        return !uU?._colorAttachments || void 0 !== uU.defines.PREPASS_COLOR_INDEX
+      static _IsColorAttachmentEnabled(ss) {
+        const ds = Xs._Configurations[ss.currentRenderPassId];
+        return !ds?._colorAttachments || void 0 !== ds.defines.PREPASS_COLOR_INDEX
       }
-      static _BindZeroAlphaDiscard(UU, uU) {
-        const FU = nU._Configurations[UU.currentRenderPassId];
-        if (!FU) return;
-        const tU = UU.getAlphaMode(),
-          aU = void 0 === FU.defines.PREPASS_COLOR_INDEX || 2 === tU || 1 === tU || 17 === tU;
-        uU.setFloat("geometryZeroAlphaDiscard", aU ? 1 : 0)
+      static _BindZeroAlphaDiscard(ss, ds) {
+        const xs = Xs._Configurations[ss.currentRenderPassId];
+        if (!xs) return;
+        const fs = ss.getAlphaMode(),
+          Bs = void 0 === xs.defines.PREPASS_COLOR_INDEX || 2 === fs || 1 === fs || 17 === fs;
+        ds.setFloat("geometryZeroAlphaDiscard", Bs ? 1 : 0)
       }
-      static AddUniformsAndSamplers(UU, uU) {
-        UU.push("previousWorld", "previousViewProjection", "mPreviousBones", "objectId", "meshBlendTag")
+      static AddUniformsAndSamplers(ss, ds) {
+        ss.push("previousWorld", "previousViewProjection", "mPreviousBones", "objectId", "meshBlendTag")
       }
-      static MarkAsDirty(UU, uU) {
-        for (const FU of uU)
-          if (FU.LJ)
-            for (const uU of FU.LJ) uU._removeDrawWrapper(UU)
+      static MarkAsDirty(ss, ds) {
+        for (const xs of ds)
+          if (xs.KU)
+            for (const ds of xs.KU) ds._removeDrawWrapper(ss)
       }
-      static PrepareDefines(UU, uU, FU) {
-        if (!FU._arePrePassDirty) return;
-        const tU = nU._Configurations[UU];
-        if (!tU) return;
-        FU.PREPASS = !0;
-        let aU = 0;
-        for (let gU = 0; gU < nU.GeometryTextureDescriptions.length; gU++) {
-          const UU = nU.GeometryTextureDescriptions[gU],
-            uU = UU.define,
-            pU = UU.defineIndex,
-            NU = tU.defines[pU];
-          void 0 !== NU ? (FU[uU] = !0, FU[pU] = NU, aU++) : (FU[uU] = !1, delete FU[pU])
+      static PrepareDefines(ss, ds, xs) {
+        if (!xs._arePrePassDirty) return;
+        const fs = Xs._Configurations[ss];
+        if (!fs) return;
+        xs.PREPASS = !0;
+        let Bs = 0;
+        for (let Gs = 0; Gs < Xs.GeometryTextureDescriptions.length; Gs++) {
+          const ss = Xs.GeometryTextureDescriptions[Gs],
+            ds = ss.define,
+            Ys = ss.defineIndex,
+            rs = fs.defines[Ys];
+          void 0 !== rs ? (xs[ds] = !0, xs[Ys] = rs, Bs++) : (xs[ds] = !1, delete xs[Ys])
         }
-        FU.PREPASS_OBJECT_ID_R8 = tU.objectIdIsRedFormat, FU.SCENE_MRT_COUNT = tU._mrtCount ?? aU, FU.BONES_VELOCITY_ENABLED = uU.useBones && uU.computeBonesUsingShaders && uU.skeleton && !uU.skeleton.isUsingTextureForMatrices && -1 === tU.excludedSkinnedMesh.indexOf(uU)
+        xs.PREPASS_OBJECT_ID_R8 = fs.objectIdIsRedFormat, xs.SCENE_MRT_COUNT = fs._mrtCount ?? Bs, xs.BONES_VELOCITY_ENABLED = ds.useBones && ds.computeBonesUsingShaders && ds.skeleton && !ds.skeleton.isUsingTextureForMatrices && -1 === fs.excludedSkinnedMesh.indexOf(ds)
       }
-      static Bind(UU, uU, FU, tU, aU) {
-        const NU = nU._Configurations[UU];
-        if (!NU) return;
-        const dU = FU.vY(),
-          AU = dU.uL();
-        if (NU.reverseCulling && AU.setStateCullFaceType(dU._mirroredCameraPosition ? aU.cullBackFaces : !aU.cullBackFaces), void 0 !== NU.defines.PREPASS_OBJECT_ID_INDEX) {
-          const UU = NU.objectIdIsRedFormat ? 255 : 16777215;
-          let tU = FU.uniqueId;
-          if (NU.objectIdProvider) tU = gU(FU, NU.objectIdProvider, UU);
-          else if (tU > UU) throw new Error(`Invalid geometry object ID ${tU} for mesh "${FU.name}". Object IDs must be integers between 0 and 0x${UU.toString(16).toUpperCase()}.`);
-          uU.setFloat("objectId", tU)
+      static Bind(ss, ds, xs, fs, Bs) {
+        const rs = Xs._Configurations[ss];
+        if (!rs) return;
+        const Es = xs.x_(),
+          qs = Es.IK();
+        if (rs.reverseCulling && qs.setStateCullFaceType(Es._mirroredCameraPosition ? Bs.cullBackFaces : !Bs.cullBackFaces), void 0 !== rs.defines.PREPASS_OBJECT_ID_INDEX) {
+          const ss = rs.objectIdIsRedFormat ? 255 : 16777215;
+          let fs = xs.uniqueId;
+          if (rs.objectIdProvider) fs = Gs(xs, rs.objectIdProvider, ss);
+          else if (fs > ss) throw new Error(`Invalid geometry object ID ${fs} for mesh "${xs.name}". Object IDs must be integers between 0 and 0x${ss.toString(16).toUpperCase()}.`);
+          ds.setFloat("objectId", fs)
         }
-        if (void 0 !== NU.defines.PREPASS_MESH_BLEND_TAG_INDEX) {
-          const UU = NU.meshBlendTagProvider ? pU(FU, NU.meshBlendTagProvider) : FU.meshBlendingTag;
-          uU.setInt("meshBlendTag", UU)
+        if (void 0 !== rs.defines.PREPASS_MESH_BLEND_TAG_INDEX) {
+          const ss = rs.meshBlendTagProvider ? Ys(xs, rs.meshBlendTagProvider) : xs.meshBlendingTag;
+          ds.setInt("meshBlendTag", ss)
         }
-        if (void 0 !== NU.defines.PREPASS_VELOCITY_INDEX || void 0 !== NU.defines.PREPASS_VELOCITY_LINEAR_INDEX) {
-          const UU = NU._currentWorldMatrices ?? (NU._currentWorldMatrices = {}),
-            aU = NU._worldMatrixFrameIds ?? (NU._worldMatrixFrameIds = {});
-          if (UU[FU.uniqueId] || (UU[FU.uniqueId] = tU.clone(), NU.previousWorldMatrices[FU.uniqueId] = tU.clone()), aU[FU.uniqueId] !== AU.frameId && (NU.previousWorldMatrices[FU.uniqueId].XM(UU[FU.uniqueId]), aU[FU.uniqueId] = AU.frameId), UU[FU.uniqueId].XM(tU), -1 === NU.lastUpdateFrameId ? (NU.lastUpdateFrameId = AU.frameId, NU.previousViewProjection.XM(dU.getTransformMatrix()), NU.currentViewProjection.XM(dU.getTransformMatrix())) : NU.currentViewProjection.updateFlag !== dU.getTransformMatrix().updateFlag ? (NU.lastUpdateFrameId = AU.frameId, NU.previousViewProjection.XM(NU.currentViewProjection), NU.currentViewProjection.XM(dU.getTransformMatrix())) : NU.lastUpdateFrameId !== AU.frameId && (NU.lastUpdateFrameId = AU.frameId, NU.previousViewProjection.XM(NU.currentViewProjection)), uU.setMatrix("previousWorld", NU.previousWorldMatrices[FU.uniqueId]), uU.setMatrix("previousViewProjection", NU.previousViewProjection), FU.useBones && FU.computeBonesUsingShaders && FU.skeleton) {
-            const UU = FU.skeleton;
-            if (!UU.isUsingTextureForMatrices || -1 === uU.getUniformIndex("boneTextureInfo")) {
-              const tU = UU.getTransformMatrices(FU);
-              tU && (NU.previousBones[FU.uniqueId] || (NU.previousBones[FU.uniqueId] = tU.slice()), uU.setMatrices("mPreviousBones", NU.previousBones[FU.uniqueId]), NU.previousBones[FU.uniqueId].set(tU))
+        if (void 0 !== rs.defines.PREPASS_VELOCITY_INDEX || void 0 !== rs.defines.PREPASS_VELOCITY_LINEAR_INDEX) {
+          const ss = rs._currentWorldMatrices ?? (rs._currentWorldMatrices = {}),
+            Bs = rs._worldMatrixFrameIds ?? (rs._worldMatrixFrameIds = {});
+          if (ss[xs.uniqueId] || (ss[xs.uniqueId] = fs.clone(), rs.previousWorldMatrices[xs.uniqueId] = fs.clone()), Bs[xs.uniqueId] !== qs.frameId && (rs.previousWorldMatrices[xs.uniqueId].Xk(ss[xs.uniqueId]), Bs[xs.uniqueId] = qs.frameId), ss[xs.uniqueId].Xk(fs), -1 === rs.lastUpdateFrameId ? (rs.lastUpdateFrameId = qs.frameId, rs.previousViewProjection.Xk(Es.getTransformMatrix()), rs.currentViewProjection.Xk(Es.getTransformMatrix())) : rs.currentViewProjection.updateFlag !== Es.getTransformMatrix().updateFlag ? (rs.lastUpdateFrameId = qs.frameId, rs.previousViewProjection.Xk(rs.currentViewProjection), rs.currentViewProjection.Xk(Es.getTransformMatrix())) : rs.lastUpdateFrameId !== qs.frameId && (rs.lastUpdateFrameId = qs.frameId, rs.previousViewProjection.Xk(rs.currentViewProjection)), ds.setMatrix("previousWorld", rs.previousWorldMatrices[xs.uniqueId]), ds.setMatrix("previousViewProjection", rs.previousViewProjection), xs.useBones && xs.computeBonesUsingShaders && xs.skeleton) {
+            const ss = xs.skeleton;
+            if (!ss.isUsingTextureForMatrices || -1 === ds.getUniformIndex("boneTextureInfo")) {
+              const fs = ss.getTransformMatrices(xs);
+              fs && (rs.previousBones[xs.uniqueId] || (rs.previousBones[xs.uniqueId] = fs.slice()), ds.setMatrices("mPreviousBones", rs.previousBones[xs.uniqueId]), rs.previousBones[xs.uniqueId].set(fs))
             }
           }
         }
       }
     }
-    nU.GeometryTextureDescriptions = [{
+    Xs.GeometryTextureDescriptions = [{
       type: 0,
       name: "IrradianceLegacy",
       clearType: 0,
@@ -625,777 +625,777 @@ export const modules = {
       clearType: 0,
       define: "PREPASS_MESH_BLEND_TAG",
       defineIndex: "PREPASS_MESH_BLEND_TAG_INDEX"
-    }], nU._Configurations = {}
+    }], Xs._Configurations = {}
   },
-  44129: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => WU,
-      g: () => xU
+  44098: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ks,
+      e: () => Ls
     });
-    var tU = FU(43768),
-      aU = FU(43775),
-      gU = FU(43662),
-      pU = FU(43635);
-    const nU = new RegExp("^([gimus]+)!");
-    class NU {
-      constructor(UU) {
-        this._plugins = [], this._activePlugins = [], this._activePluginsForExtraEvents = [], this._material = UU, this._scene = UU.vY(), this._engine = this._scene.uL()
+    var fs = xs(43720),
+      Bs = xs(43723),
+      Gs = xs(43617),
+      Ys = xs(43583);
+    const Xs = new RegExp("^([gimus]+)!");
+    class rs {
+      constructor(ss) {
+        this._plugins = [], this._activePlugins = [], this._activePluginsForExtraEvents = [], this._material = ss, this._scene = ss.x_(), this._engine = this._scene.IK()
       }
-      _addPlugin(UU) {
-        for (let tU = 0; tU < this._plugins.length; ++tU)
-          if (this._plugins[tU].name === UU.name) return !1;
-        if (this._material._uniformBufferLayoutBuilt && (this._material.resetDrawCache(), this._material._createUniformBuffer()), !UU.isCompatible(this._material.shaderLanguage)) throw `The plugin "${UU.name}" can't be added to the material "${this._material.name}" because the plugin is not compatible with the shader language of the material.`;
-        const uU = UU.getClassName();
-        NU._MaterialPluginClassToMainDefine[uU] || (NU._MaterialPluginClassToMainDefine[uU] = "MATERIALPLUGIN_" + ++NU._MaterialPluginCounter), this._material._callbackPluginEventGeneric = (UU, uU) => this._handlePluginEvent(UU, uU), this._plugins.push(UU), this._plugins.sort(((UU, uU) => UU.priority - uU.priority)), this._codeInjectionPoints = {};
-        const FU = {};
-        FU[NU._MaterialPluginClassToMainDefine[uU]] = {
+      _addPlugin(ss) {
+        for (let fs = 0; fs < this._plugins.length; ++fs)
+          if (this._plugins[fs].name === ss.name) return !1;
+        if (this._material._uniformBufferLayoutBuilt && (this._material.resetDrawCache(), this._material._createUniformBuffer()), !ss.isCompatible(this._material.shaderLanguage)) throw `The plugin "${ss.name}" can't be added to the material "${this._material.name}" because the plugin is not compatible with the shader language of the material.`;
+        const ds = ss.getClassName();
+        rs._MaterialPluginClassToMainDefine[ds] || (rs._MaterialPluginClassToMainDefine[ds] = "MATERIALPLUGIN_" + ++rs._MaterialPluginCounter), this._material._callbackPluginEventGeneric = (ss, ds) => this._handlePluginEvent(ss, ds), this._plugins.push(ss), this._plugins.sort(((ss, ds) => ss.priority - ds.priority)), this._codeInjectionPoints = {};
+        const xs = {};
+        xs[rs._MaterialPluginClassToMainDefine[ds]] = {
           type: "boolean",
           default: !0
         };
-        for (const tU of this._plugins) tU.collectDefines(FU), this._collectPointNames("vertex", tU.getCustomCode("vertex", this._material.shaderLanguage)), this._collectPointNames("fragment", tU.getCustomCode("fragment", this._material.shaderLanguage));
-        return this._defineNamesFromPlugins = FU, !0
+        for (const fs of this._plugins) fs.collectDefines(xs), this._collectPointNames("vertex", fs.getCustomCode("vertex", this._material.shaderLanguage)), this._collectPointNames("fragment", fs.getCustomCode("fragment", this._material.shaderLanguage));
+        return this._defineNamesFromPlugins = xs, !0
       }
-      _activatePlugin(UU) {
-        -1 === this._activePlugins.indexOf(UU) && (this._activePlugins.push(UU), this._activePlugins.sort(((UU, uU) => UU.priority - uU.priority)), this._material._callbackPluginEventIsReadyForSubMesh = this._handlePluginEventIsReadyForSubMesh.bind(this), this._material._callbackPluginEventPrepareDefinesBeforeAttributes = this._handlePluginEventPrepareDefinesBeforeAttributes.bind(this), this._material._callbackPluginEventPrepareDefines = this._handlePluginEventPrepareDefines.bind(this), this._material._callbackPluginEventBindForSubMesh = this._handlePluginEventBindForSubMesh.bind(this), UU.registerForExtraEvents && (this._activePluginsForExtraEvents.push(UU), this._activePluginsForExtraEvents.sort(((UU, uU) => UU.priority - uU.priority)), this._material._callbackPluginEventHasRenderTargetTextures = this._handlePluginEventHasRenderTargetTextures.bind(this), this._material._callbackPluginEventFillRenderTargetTextures = this._handlePluginEventFillRenderTargetTextures.bind(this), this._material._callbackPluginEventHardBindForSubMesh = this._handlePluginEventHardBindForSubMesh.bind(this)))
+      _activatePlugin(ss) {
+        -1 === this._activePlugins.indexOf(ss) && (this._activePlugins.push(ss), this._activePlugins.sort(((ss, ds) => ss.priority - ds.priority)), this._material._callbackPluginEventIsReadyForSubMesh = this._handlePluginEventIsReadyForSubMesh.bind(this), this._material._callbackPluginEventPrepareDefinesBeforeAttributes = this._handlePluginEventPrepareDefinesBeforeAttributes.bind(this), this._material._callbackPluginEventPrepareDefines = this._handlePluginEventPrepareDefines.bind(this), this._material._callbackPluginEventBindForSubMesh = this._handlePluginEventBindForSubMesh.bind(this), ss.registerForExtraEvents && (this._activePluginsForExtraEvents.push(ss), this._activePluginsForExtraEvents.sort(((ss, ds) => ss.priority - ds.priority)), this._material._callbackPluginEventHasRenderTargetTextures = this._handlePluginEventHasRenderTargetTextures.bind(this), this._material._callbackPluginEventFillRenderTargetTextures = this._handlePluginEventFillRenderTargetTextures.bind(this), this._material._callbackPluginEventHardBindForSubMesh = this._handlePluginEventHardBindForSubMesh.bind(this)))
       }
-      getPlugin(UU) {
-        for (let uU = 0; uU < this._plugins.length; ++uU)
-          if (this._plugins[uU].name === UU) return this._plugins[uU];
+      getPlugin(ss) {
+        for (let ds = 0; ds < this._plugins.length; ++ds)
+          if (this._plugins[ds].name === ss) return this._plugins[ds];
         return null
       }
-      _handlePluginEventIsReadyForSubMesh(UU) {
-        let uU = !0;
-        for (const FU of this._activePlugins) uU = uU && FU.isReadyForSubMesh(UU.defines, this._scene, this._engine, UU.subMesh);
-        UU.isReadyForSubMesh = uU
+      _handlePluginEventIsReadyForSubMesh(ss) {
+        let ds = !0;
+        for (const xs of this._activePlugins) ds = ds && xs.isReadyForSubMesh(ss.defines, this._scene, this._engine, ss.subMesh);
+        ss.isReadyForSubMesh = ds
       }
-      _handlePluginEventPrepareDefinesBeforeAttributes(UU) {
-        for (const uU of this._activePlugins) uU.prepareDefinesBeforeAttributes(UU.defines, this._scene, UU.mesh)
+      _handlePluginEventPrepareDefinesBeforeAttributes(ss) {
+        for (const ds of this._activePlugins) ds.prepareDefinesBeforeAttributes(ss.defines, this._scene, ss.mesh)
       }
-      _handlePluginEventPrepareDefines(UU) {
-        for (const uU of this._activePlugins) uU.prepareDefines(UU.defines, this._scene, UU.mesh)
+      _handlePluginEventPrepareDefines(ss) {
+        for (const ds of this._activePlugins) ds.prepareDefines(ss.defines, this._scene, ss.mesh)
       }
-      _handlePluginEventHardBindForSubMesh(UU) {
-        for (const uU of this._activePluginsForExtraEvents) uU.hardBindForSubMesh(this._material._uniformBuffer, this._scene, this._engine, UU.subMesh)
+      _handlePluginEventHardBindForSubMesh(ss) {
+        for (const ds of this._activePluginsForExtraEvents) ds.hardBindForSubMesh(this._material._uniformBuffer, this._scene, this._engine, ss.subMesh)
       }
-      _handlePluginEventBindForSubMesh(UU) {
-        for (const uU of this._activePlugins) uU.bindForSubMesh(this._material._uniformBuffer, this._scene, this._engine, UU.subMesh)
+      _handlePluginEventBindForSubMesh(ss) {
+        for (const ds of this._activePlugins) ds.bindForSubMesh(this._material._uniformBuffer, this._scene, this._engine, ss.subMesh)
       }
-      _handlePluginEventHasRenderTargetTextures(UU) {
-        let uU = !1;
-        for (const FU of this._activePluginsForExtraEvents)
-          if (uU = FU.hasRenderTargetTextures(), uU) break;
-        UU.hasRenderTargetTextures = uU
+      _handlePluginEventHasRenderTargetTextures(ss) {
+        let ds = !1;
+        for (const xs of this._activePluginsForExtraEvents)
+          if (ds = xs.hasRenderTargetTextures(), ds) break;
+        ss.hasRenderTargetTextures = ds
       }
-      _handlePluginEventFillRenderTargetTextures(UU) {
-        for (const uU of this._activePluginsForExtraEvents) uU.fillRenderTargetTextures(UU.renderTargets)
+      _handlePluginEventFillRenderTargetTextures(ss) {
+        for (const ds of this._activePluginsForExtraEvents) ds.fillRenderTargetTextures(ss.renderTargets)
       }
-      _handlePluginEvent(UU, uU) {
-        switch (UU) {
+      _handlePluginEvent(ss, ds) {
+        switch (ss) {
           case 512: {
-            const UU = uU;
-            for (const uU of this._activePlugins) uU.getActiveTextures(UU.activeTextures);
+            const ss = ds;
+            for (const ds of this._activePlugins) ds.getActiveTextures(ss.activeTextures);
             break
           }
           case 256: {
-            const UU = uU;
-            for (const uU of this._activePlugins) uU.getAnimatables(UU.animatables);
+            const ss = ds;
+            for (const ds of this._activePlugins) ds.getAnimatables(ss.animatables);
             break
           }
           case 1024: {
-            const UU = uU;
-            let FU = !1;
-            for (const uU of this._activePlugins)
-              if (FU = uU.hasTexture(UU.texture), FU) break;
-            UU.hasTexture = FU;
+            const ss = ds;
+            let xs = !1;
+            for (const ds of this._activePlugins)
+              if (xs = ds.hasTexture(ss.texture), xs) break;
+            ss.hasTexture = xs;
             break
           }
           case 2: {
-            const UU = uU;
-            for (const uU of this._plugins) uU.dispose(UU.forceDisposeTextures);
+            const ss = ds;
+            for (const ds of this._plugins) ds.dispose(ss.forceDisposeTextures);
             break
           }
           case 4:
-            uU.defineNames = this._defineNamesFromPlugins;
+            ds.defineNames = this._defineNamesFromPlugins;
             break;
           case 128: {
-            const UU = uU;
-            for (const uU of this._activePlugins) UU.fallbackRank = uU.addFallbacks(UU.defines, UU.fallbacks, UU.fallbackRank), uU.getAttributes(UU.attributes, this._scene, UU.mesh);
-            this._uniformList.length > 0 && UU.uniforms.push(...this._uniformList), this._samplerList.length > 0 && UU.samplers.push(...this._samplerList), this._uboList.length > 0 && UU.uniformBuffersNames.push(...this._uboList), UU.customCode = this._injectCustomCode(UU, UU.customCode);
+            const ss = ds;
+            for (const ds of this._activePlugins) ss.fallbackRank = ds.addFallbacks(ss.defines, ss.fallbacks, ss.fallbackRank), ds.getAttributes(ss.attributes, this._scene, ss.mesh);
+            this._uniformList.length > 0 && ss.uniforms.push(...this._uniformList), this._samplerList.length > 0 && ss.samplers.push(...this._samplerList), this._uboList.length > 0 && ss.uniformBuffersNames.push(...this._uboList), ss.customCode = this._injectCustomCode(ss, ss.customCode);
             break
           }
           case 8: {
-            const UU = uU;
+            const ss = ds;
             this._uboDeclaration = "", this._vertexDeclaration = "", this._fragmentDeclaration = "", this._uniformList = [], this._samplerList = [], this._uboList = [];
-            const FU = 1 === this._material.shaderLanguage;
-            for (const uU of this._plugins) {
-              const tU = uU.getUniforms(this._material.shaderLanguage);
-              if (tU) {
-                if (tU.ubo)
-                  for (const uU of tU.ubo) {
-                    if (uU.size && uU.type) {
-                      const tU = uU.arraySize ?? 0;
-                      if (UU.ubo.addUniform(uU.name, uU.size, tU), FU) {
-                        let UU;
-                        switch (uU.type) {
+            const xs = 1 === this._material.shaderLanguage;
+            for (const ds of this._plugins) {
+              const fs = ds.getUniforms(this._material.shaderLanguage);
+              if (fs) {
+                if (fs.ubo)
+                  for (const ds of fs.ubo) {
+                    if (ds.size && ds.type) {
+                      const fs = ds.arraySize ?? 0;
+                      if (ss.ubo.addUniform(ds.name, ds.size, fs), xs) {
+                        let ss;
+                        switch (ds.type) {
                           case "mat4":
-                            UU = "mat4x4f";
+                            ss = "mat4x4f";
                             break;
                           case "float":
-                            UU = "f32";
+                            ss = "f32";
                             break;
                           default:
-                            UU = `${uU.type}f`
+                            ss = `${ds.type}f`
                         }
-                        this._uboDeclaration += tU > 0 ? `uniform ${uU.name}: array<${UU}, ${tU}>;\n` : `uniform ${uU.name}: ${UU};\n`
-                      } else this._uboDeclaration += `${uU.type} ${uU.name}${tU>0?`[${tU}]`:""};\n`
+                        this._uboDeclaration += fs > 0 ? `uniform ${ds.name}: array<${ss}, ${fs}>;\n` : `uniform ${ds.name}: ${ss};\n`
+                      } else this._uboDeclaration += `${ds.type} ${ds.name}${fs>0?`[${fs}]`:""};\n`
                     }
-                    this._uniformList.push(uU.name)
+                    this._uniformList.push(ds.name)
                   }
-                tU.vertex && (this._vertexDeclaration += tU.vertex + "\n"), tU.fragment && (this._fragmentDeclaration += tU.fragment + "\n"), tU.externalUniforms && this._uniformList.push(...tU.externalUniforms)
+                fs.vertex && (this._vertexDeclaration += fs.vertex + "\n"), fs.fragment && (this._fragmentDeclaration += fs.fragment + "\n"), fs.externalUniforms && this._uniformList.push(...fs.externalUniforms)
               }
-              uU.getSamplers(this._samplerList), uU.getUniformBuffersNames(this._uboList)
+              ds.getSamplers(this._samplerList), ds.getUniformBuffersNames(this._uboList)
             }
             break
           }
         }
       }
-      _collectPointNames(UU, uU) {
-        if (uU)
-          for (const FU in uU) this._codeInjectionPoints[UU] || (this._codeInjectionPoints[UU] = {}), this._codeInjectionPoints[UU][FU] = !0
+      _collectPointNames(ss, ds) {
+        if (ds)
+          for (const xs in ds) this._codeInjectionPoints[ss] || (this._codeInjectionPoints[ss] = {}), this._codeInjectionPoints[ss][xs] = !0
       }
-      _injectCustomCode(UU, uU) {
-        return (FU, tU) => {
-          uU && (tU = uU(FU, tU)), this._uboDeclaration && (tU = tU.replace("#define ADDITIONAL_UBO_DECLARATION", this._uboDeclaration)), this._vertexDeclaration && (tU = tU.replace("#define ADDITIONAL_VERTEX_DECLARATION", this._vertexDeclaration)), this._fragmentDeclaration && (tU = tU.replace("#define ADDITIONAL_FRAGMENT_DECLARATION", this._fragmentDeclaration));
-          const aU = this._codeInjectionPoints?.[FU];
-          if (!aU) return tU;
-          let NU = null;
-          for (let uU in aU) {
-            let aU = "";
-            for (const tU of this._activePlugins) {
-              const nU = this._material.shaderLanguage;
-              let dU = tU.getCustomCode(FU, nU)?.[uU];
-              dU && (tU.resolveIncludes && (null === NU && (NU = {
+      _injectCustomCode(ss, ds) {
+        return (xs, fs) => {
+          ds && (fs = ds(xs, fs)), this._uboDeclaration && (fs = fs.replace("#define ADDITIONAL_UBO_DECLARATION", this._uboDeclaration)), this._vertexDeclaration && (fs = fs.replace("#define ADDITIONAL_VERTEX_DECLARATION", this._vertexDeclaration)), this._fragmentDeclaration && (fs = fs.replace("#define ADDITIONAL_FRAGMENT_DECLARATION", this._fragmentDeclaration));
+          const Bs = this._codeInjectionPoints?.[xs];
+          if (!Bs) return fs;
+          let rs = null;
+          for (let ds in Bs) {
+            let Bs = "";
+            for (const fs of this._activePlugins) {
+              const Xs = this._material.shaderLanguage;
+              let Es = fs.getCustomCode(xs, Xs)?.[ds];
+              Es && (fs.resolveIncludes && (null === rs && (rs = {
                 defines: [],
-                indexParameters: UU.indexParameters,
+                indexParameters: ss.indexParameters,
                 isFragment: !1,
                 shouldUseHighPrecisionShader: this._engine._shouldUseHighPrecisionShader,
                 processor: void 0,
                 supportsUniformBuffers: this._engine.supportsUniformBuffers,
-                shadersRepository: pU.b.GetShadersRepository(nU),
-                includesShadersStore: pU.b.GetIncludesShadersStore(nU),
+                shadersRepository: Ys.d.GetShadersRepository(Xs),
+                includesShadersStore: Ys.d.GetIncludesShadersStore(Xs),
                 version: void 0,
                 platformName: this._engine.shaderPlatformName,
                 processingContext: void 0,
                 isNDCHalfZRange: this._engine.isNDCHalfZRange,
-                NpU: this._engine.NpU,
+                bGs: this._engine.bGs,
                 processCodeAfterIncludes: void 0
-              }), NU.isFragment = "fragment" === FU, (0, gU.i)(dU, NU, (UU => dU = UU))), aU += dU + "\n")
+              }), rs.isFragment = "fragment" === xs, (0, Gs.l)(Es, rs, (ss => Es = ss))), Bs += Es + "\n")
             }
-            if (aU.length > 0)
-              if ("!" === uU.charAt(0)) {
-                uU = uU.substring(1);
-                let UU = "g";
-                if ("!" === uU.charAt(0)) UU = "", uU = uU.substring(1);
+            if (Bs.length > 0)
+              if ("!" === ds.charAt(0)) {
+                ds = ds.substring(1);
+                let ss = "g";
+                if ("!" === ds.charAt(0)) ss = "", ds = ds.substring(1);
                 else {
-                  const FU = nU.exec(uU);
-                  FU && FU.length >= 2 && (UU = FU[1], uU = uU.substring(UU.length + 1))
+                  const xs = Xs.exec(ds);
+                  xs && xs.length >= 2 && (ss = xs[1], ds = ds.substring(ss.length + 1))
                 }
-                UU.indexOf("g") < 0 && (UU += "g");
-                const FU = new RegExp(uU, UU);
-                let gU = FU.exec(tU);
-                for (; null !== gU;) {
+                ss.indexOf("g") < 0 && (ss += "g");
+                const xs = new RegExp(ds, ss);
+                let Gs = xs.exec(fs);
+                for (; null !== Gs;) {
                   const {
-                    index: UU
-                  } = gU, uU = dU(aU, gU);
-                  tU = tU.substring(0, UU) + uU + tU.substring(UU + gU[0].length), FU.lastIndex = UU + uU.length, gU = FU.exec(tU)
+                    index: ss
+                  } = Gs, ds = Es(Bs, Gs);
+                  fs = fs.substring(0, ss) + ds + fs.substring(ss + Gs[0].length), xs.lastIndex = ss + ds.length, Gs = xs.exec(fs)
                 }
               } else {
-                const UU = "#define " + uU;
-                tU = tU.replace(UU, "\n" + aU + "\n" + UU)
+                const ss = "#define " + ds;
+                fs = fs.replace(ss, "\n" + Bs + "\n" + ss)
               }
           }
-          return tU
+          return fs
         }
       }
     }
-    NU._MaterialPluginClassToMainDefine = {}, NU._MaterialPluginCounter = 0;
+    rs._MaterialPluginClassToMainDefine = {}, rs._MaterialPluginCounter = 0;
 
-    function dU(UU, uU) {
-      return UU.replace(/\$(\d+)/g, ((UU, FU) => {
-        const tU = Number(FU);
-        return tU < uU.length ? uU[tU] : ""
+    function Es(ss, ds) {
+      return ss.replace(/\$(\d+)/g, ((ss, xs) => {
+        const fs = Number(xs);
+        return fs < ds.length ? ds[fs] : ""
       }))
     }
-    var AU = FU(43795),
-      oU = FU(40440);
-    let WU = (() => {
-        var UU;
-        let uU, FU, gU, pU, nU = [],
-          dU = [],
-          oU = [],
-          WU = [],
-          KU = [],
-          xU = [],
-          LU = [],
-          eU = [];
-        return UU = class {
-          isCompatible(UU) {
-            return 0 === UU
+    var qs = xs(43740),
+      Ns = xs(40317);
+    let Ks = (() => {
+        var ss;
+        let ds, xs, Gs, Ys, Xs = [],
+          Es = [],
+          Ns = [],
+          Ks = [],
+          ws = [],
+          Ls = [],
+          Vs = [],
+          Fs = [];
+        return ss = class {
+          isCompatible(ss) {
+            return 0 === ss
           }
-          _enable(UU) {
-            UU && this._pluginManager._activatePlugin(this)
+          _enable(ss) {
+            ss && this._pluginManager._activatePlugin(this)
           }
-          constructor(UU, uU, FU, aU) {
-            let gU = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-              pU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-              AU = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-            this.name = (0, tU.l)(this, nU, void 0), this.priority = ((0, tU.l)(this, dU), (0, tU.l)(this, oU, 500)), this.resolveIncludes = ((0, tU.l)(this, WU), (0, tU.l)(this, KU, !1)), this.registerForExtraEvents = ((0, tU.l)(this, xU), (0, tU.l)(this, LU, !1)), this.doNotSerialize = ((0, tU.l)(this, eU), !1), this._material = UU, this.name = uU, this.priority = FU, this.resolveIncludes = AU, UU.pluginManager || (UU.pluginManager = new NU(UU), UU.EY.add((() => {
-              UU.pluginManager = void 0
-            }))), this._pluginDefineNames = aU, this._pluginManager = UU.pluginManager, gU && this._pluginManager._addPlugin(this), pU && this._enable(!0), this.markAllDefinesAsDirty = UU._dirtyCallbacks[127]
+          constructor(ss, ds, xs, Bs) {
+            let Gs = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+              Ys = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+              qs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+            this.name = (0, fs.l)(this, Xs, void 0), this.priority = ((0, fs.l)(this, Es), (0, fs.l)(this, Ns, 500)), this.resolveIncludes = ((0, fs.l)(this, Ks), (0, fs.l)(this, ws, !1)), this.registerForExtraEvents = ((0, fs.l)(this, Ls), (0, fs.l)(this, Vs, !1)), this.doNotSerialize = ((0, fs.l)(this, Fs), !1), this._material = ss, this.name = ds, this.priority = xs, this.resolveIncludes = qs, ss.pluginManager || (ss.pluginManager = new rs(ss), ss.f_.add((() => {
+              ss.pluginManager = void 0
+            }))), this._pluginDefineNames = Bs, this._pluginManager = ss.pluginManager, Gs && this._pluginManager._addPlugin(this), Ys && this._enable(!0), this.markAllDefinesAsDirty = ss._dirtyCallbacks[127]
           }
           getClassName() {
             return "MaterialPluginBase"
           }
-          isReadyForSubMesh(UU, uU, FU, tU) {
+          isReadyForSubMesh(ss, ds, xs, fs) {
             return !0
           }
-          hardBindForSubMesh(UU, uU, FU, tU) {}
-          bindForSubMesh(UU, uU, FU, tU) {}
-          dispose(UU) {}
-          getCustomCode(UU) {
+          hardBindForSubMesh(ss, ds, xs, fs) {}
+          bindForSubMesh(ss, ds, xs, fs) {}
+          dispose(ss) {}
+          getCustomCode(ss) {
             return null
           }
-          collectDefines(UU) {
+          collectDefines(ss) {
             if (this._pluginDefineNames)
-              for (const uU of Object.keys(this._pluginDefineNames)) {
-                if ("_" === uU[0]) continue;
-                const FU = typeof this._pluginDefineNames[uU];
-                UU[uU] = {
-                  type: "number" === FU ? "number" : "string" === FU ? "string" : "boolean" === FU ? "boolean" : "object",
-                  default: this._pluginDefineNames[uU]
+              for (const ds of Object.keys(this._pluginDefineNames)) {
+                if ("_" === ds[0]) continue;
+                const xs = typeof this._pluginDefineNames[ds];
+                ss[ds] = {
+                  type: "number" === xs ? "number" : "string" === xs ? "string" : "boolean" === xs ? "boolean" : "object",
+                  default: this._pluginDefineNames[ds]
                 }
               }
           }
-          prepareDefinesBeforeAttributes(UU, uU, FU) {}
-          prepareDefines(UU, uU, FU) {}
-          hasTexture(UU) {
+          prepareDefinesBeforeAttributes(ss, ds, xs) {}
+          prepareDefines(ss, ds, xs) {}
+          hasTexture(ss) {
             return !1
           }
           hasRenderTargetTextures() {
             return !1
           }
-          fillRenderTargetTextures(UU) {}
-          getActiveTextures(UU) {}
-          getAnimatables(UU) {}
-          addFallbacks(UU, uU, FU) {
-            return FU
+          fillRenderTargetTextures(ss) {}
+          getActiveTextures(ss) {}
+          getAnimatables(ss) {}
+          addFallbacks(ss, ds, xs) {
+            return xs
           }
-          getSamplers(UU) {}
-          getAttributes(UU, uU, FU) {}
-          getUniformBuffersNames(UU) {}
+          getSamplers(ss) {}
+          getAttributes(ss, ds, xs) {}
+          getUniformBuffersNames(ss) {}
           getUniforms() {
             return {}
           }
-          copyTo(UU) {
-            AU.b.Clone((() => UU), this)
+          copyTo(ss) {
+            qs.b.Clone((() => ss), this)
           }
           serialize() {
-            return AU.b.Serialize(this)
+            return qs.b.Serialize(this)
           }
-          parse(UU, uU, FU) {
-            AU.b.Parse((() => this), UU, uU, FU)
+          parse(ss, ds, xs) {
+            qs.b.Parse((() => this), ss, ds, xs)
           }
         }, (() => {
-          const NU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          uU = [(0, aU.K)()], FU = [(0, aU.K)()], gU = [(0, aU.K)()], pU = [(0, aU.K)()], (0, tU.j)(null, null, uU, {
+          const rs = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+          ds = [(0, Bs.I)()], xs = [(0, Bs.I)()], Gs = [(0, Bs.I)()], Ys = [(0, Bs.I)()], (0, fs.h)(null, null, ds, {
             kind: "field",
             name: "name",
             static: !1,
             private: !1,
             access: {
-              has: UU => "name" in UU,
-              get: UU => UU.name,
-              set: (UU, uU) => {
-                UU.name = uU
+              has: ss => "name" in ss,
+              get: ss => ss.name,
+              set: (ss, ds) => {
+                ss.name = ds
               }
             },
-            metadata: NU
-          }, nU, dU), (0, tU.j)(null, null, FU, {
+            metadata: rs
+          }, Xs, Es), (0, fs.h)(null, null, xs, {
             kind: "field",
             name: "priority",
             static: !1,
             private: !1,
             access: {
-              has: UU => "priority" in UU,
-              get: UU => UU.priority,
-              set: (UU, uU) => {
-                UU.priority = uU
+              has: ss => "priority" in ss,
+              get: ss => ss.priority,
+              set: (ss, ds) => {
+                ss.priority = ds
               }
             },
-            metadata: NU
-          }, oU, WU), (0, tU.j)(null, null, gU, {
+            metadata: rs
+          }, Ns, Ks), (0, fs.h)(null, null, Gs, {
             kind: "field",
             name: "resolveIncludes",
             static: !1,
             private: !1,
             access: {
-              has: UU => "resolveIncludes" in UU,
-              get: UU => UU.resolveIncludes,
-              set: (UU, uU) => {
-                UU.resolveIncludes = uU
+              has: ss => "resolveIncludes" in ss,
+              get: ss => ss.resolveIncludes,
+              set: (ss, ds) => {
+                ss.resolveIncludes = ds
               }
             },
-            metadata: NU
-          }, KU, xU), (0, tU.j)(null, null, pU, {
+            metadata: rs
+          }, ws, Ls), (0, fs.h)(null, null, Ys, {
             kind: "field",
             name: "registerForExtraEvents",
             static: !1,
             private: !1,
             access: {
-              has: UU => "registerForExtraEvents" in UU,
-              get: UU => UU.registerForExtraEvents,
-              set: (UU, uU) => {
-                UU.registerForExtraEvents = uU
+              has: ss => "registerForExtraEvents" in ss,
+              get: ss => ss.registerForExtraEvents,
+              set: (ss, ds) => {
+                ss.registerForExtraEvents = ds
               }
             },
-            metadata: NU
-          }, LU, eU), NU && Object.defineProperty(UU, Symbol.metadata, {
+            metadata: rs
+          }, Vs, Fs), rs && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: NU
+            value: rs
           })
-        })(), UU
+        })(), ss
       })(),
-      KU = !1;
+      ws = !1;
 
-    function xU() {
-      KU || (KU = !0, (0, oU.f)("BABYLON.MaterialPluginBase", WU))
+    function Ls() {
+      ws || (ws = !0, (0, Ns.e)("BABYLON.MaterialPluginBase", Ks))
     }
   },
-  44042: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => tU
+  43992: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => fs
     });
-    class tU {
+    class fs {
       constructor() {
         this.previousWorldMatrices = {}, this.previousBones = {}
       }
-      static AddUniforms(UU) {
-        UU.push("previousWorld", "previousViewProjection", "mPreviousBones")
+      static AddUniforms(ss) {
+        ss.push("previousWorld", "previousViewProjection", "mPreviousBones")
       }
-      static AddSamplers(UU) {}
-      bindForSubMesh(UU, uU, FU, tU, aU) {
-        if (uU.prePassRenderer && uU.prePassRenderer.enabled && uU.prePassRenderer.currentRTisSceneRT && (-1 !== uU.prePassRenderer.getIndex(2) || -1 !== uU.prePassRenderer.getIndex(11))) {
-          this.previousWorldMatrices[FU.uniqueId] || (this.previousWorldMatrices[FU.uniqueId] = tU.clone()), this.previousViewProjection || (this.previousViewProjection = uU.getTransformMatrix().clone(), this.currentViewProjection = uU.getTransformMatrix().clone());
-          const aU = uU.uL();
-          this.currentViewProjection.updateFlag !== uU.getTransformMatrix().updateFlag ? (this._lastUpdateFrameId = aU.frameId, this.previousViewProjection.XM(this.currentViewProjection), this.currentViewProjection.XM(uU.getTransformMatrix())) : this._lastUpdateFrameId !== aU.frameId && (this._lastUpdateFrameId = aU.frameId, this.previousViewProjection.XM(this.currentViewProjection)), UU.setMatrix("previousWorld", this.previousWorldMatrices[FU.uniqueId]), UU.setMatrix("previousViewProjection", this.previousViewProjection), this.previousWorldMatrices[FU.uniqueId] = tU.clone()
+      static AddSamplers(ss) {}
+      bindForSubMesh(ss, ds, xs, fs, Bs) {
+        if (ds.prePassRenderer && ds.prePassRenderer.enabled && ds.prePassRenderer.currentRTisSceneRT && (-1 !== ds.prePassRenderer.getIndex(2) || -1 !== ds.prePassRenderer.getIndex(11))) {
+          this.previousWorldMatrices[xs.uniqueId] || (this.previousWorldMatrices[xs.uniqueId] = fs.clone()), this.previousViewProjection || (this.previousViewProjection = ds.getTransformMatrix().clone(), this.currentViewProjection = ds.getTransformMatrix().clone());
+          const Bs = ds.IK();
+          this.currentViewProjection.updateFlag !== ds.getTransformMatrix().updateFlag ? (this._lastUpdateFrameId = Bs.frameId, this.previousViewProjection.Xk(this.currentViewProjection), this.currentViewProjection.Xk(ds.getTransformMatrix())) : this._lastUpdateFrameId !== Bs.frameId && (this._lastUpdateFrameId = Bs.frameId, this.previousViewProjection.Xk(this.currentViewProjection)), ss.setMatrix("previousWorld", this.previousWorldMatrices[xs.uniqueId]), ss.setMatrix("previousViewProjection", this.previousViewProjection), this.previousWorldMatrices[xs.uniqueId] = fs.clone()
         }
       }
     }
   },
-  44162: (UU, uU, FU) => {
-    function tU(UU) {
-      return class extends UU {
+  44123: (ss, ds, xs) => {
+    function fs(ss) {
+      return class extends ss {
         constructor() {
           super(...arguments), this.PREPASS = !1, this.PREPASS_COLOR = !1, this.PREPASS_COLOR_INDEX = -1, this.PREPASS_IRRADIANCE_LEGACY = !1, this.PREPASS_IRRADIANCE_LEGACY_INDEX = -1, this.PREPASS_IRRADIANCE = !1, this.PREPASS_IRRADIANCE_INDEX = -1, this.PREPASS_ALBEDO = !1, this.PREPASS_ALBEDO_INDEX = -1, this.PREPASS_ALBEDO_SQRT = !1, this.PREPASS_ALBEDO_SQRT_INDEX = -1, this.PREPASS_DEPTH = !1, this.PREPASS_DEPTH_INDEX = -1, this.PREPASS_SCREENSPACE_DEPTH = !1, this.PREPASS_SCREENSPACE_DEPTH_INDEX = -1, this.PREPASS_NORMALIZED_VIEW_DEPTH = !1, this.PREPASS_NORMALIZED_VIEW_DEPTH_INDEX = -1, this.PREPASS_NORMAL = !1, this.PREPASS_NORMAL_INDEX = -1, this.PREPASS_NORMAL_WORLDSPACE = !1, this.PREPASS_WORLD_NORMAL = !1, this.PREPASS_WORLD_NORMAL_INDEX = -1, this.PREPASS_POSITION = !1, this.PREPASS_POSITION_INDEX = -1, this.PREPASS_LOCAL_POSITION = !1, this.PREPASS_LOCAL_POSITION_INDEX = -1, this.PREPASS_VELOCITY = !1, this.PREPASS_VELOCITY_INDEX = -1, this.PREPASS_VELOCITY_LINEAR = !1, this.PREPASS_VELOCITY_LINEAR_INDEX = -1, this.PREPASS_REFLECTIVITY = !1, this.PREPASS_REFLECTIVITY_INDEX = -1, this.PREPASS_OBJECT_ID = !1, this.PREPASS_OBJECT_ID_INDEX = -1, this.PREPASS_OBJECT_ID_R8 = !1, this.PREPASS_MESH_BLEND_TAG = !1, this.PREPASS_MESH_BLEND_TAG_INDEX = -1, this.SCENE_MRT_COUNT = 0
         }
       }
     }
-    FU.d(uU, {
-      c: () => tU
+    xs.d(ds, {
+      e: () => fs
     })
   },
-  44034: (UU, uU, FU) => {
-    FU.d(uU, {
-      StandardMaterial: () => tU.e
+  43983: (ss, ds, xs) => {
+    xs.d(ds, {
+      StandardMaterial: () => fs.g
     });
-    var tU = FU(44037);
-    (0, tU.d)()
+    var fs = xs(43988);
+    (0, fs.c)()
   },
-  44037: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => rU,
-      e: () => jU
+  43988: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => As,
+      g: () => Zs
     });
-    var tU = FU(43768),
-      aU = FU(43775),
-      gU = FU(43867),
-      pU = FU(43850),
-      nU = FU(40516),
-      NU = FU(43903),
-      dU = FU(44042),
-      AU = FU(44049),
-      oU = FU(43875),
-      WU = FU(44063),
-      KU = FU(44057),
-      xU = FU(44113),
-      LU = FU(44110),
-      eU = FU(44120),
-      bU = FU(44124),
-      qU = FU(44102),
-      CU = FU(44137),
-      vU = FU(44099),
-      iU = FU(43795),
-      sU = FU(44141),
-      GU = FU(44148),
-      PU = FU(44155),
-      hU = FU(44162),
-      EU = FU(44170),
-      yU = FU(40440),
-      cU = FU(43658);
-    const zU = {
+    var fs = xs(43720),
+      Bs = xs(43723),
+      Gs = xs(43834),
+      Ys = xs(43818),
+      Xs = xs(40390),
+      rs = xs(43867),
+      Es = xs(43992),
+      qs = xs(43998),
+      Ns = xs(43843),
+      Ks = xs(44014),
+      ws = xs(44005),
+      Ls = xs(44082),
+      Vs = xs(44075),
+      Fs = xs(44086),
+      is = xs(44089),
+      Os = xs(44066),
+      ps = xs(44106),
+      us = xs(44060),
+      gs = xs(43740),
+      es = xs(44108),
+      Rs = xs(44114),
+      Ss = xs(44120),
+      bs = xs(44123),
+      Ws = xs(44128),
+      cs = xs(40317),
+      Hs = xs(43610);
+    const vs = {
       effect: null,
       subMesh: null
     };
-    class JU extends((0, hU.c)((0, PU.b)(KU.b))) {}
-    class SU extends((0, AU.g)(JU)) {
-      constructor(UU) {
-        super(UU), this.DIFFUSE = !1, this.DIFFUSEDIRECTUV = 0, this.BAKED_VERTEX_ANIMATION_TEXTURE = !1, this.AMBIENT = !1, this.AMBIENTDIRECTUV = 0, this.OPACITY = !1, this.OPACITYDIRECTUV = 0, this.OPACITYRGB = !1, this.REFLECTION = !1, this.EMISSIVE = !1, this.EMISSIVEDIRECTUV = 0, this.SPECULAR = !1, this.SPECULARDIRECTUV = 0, this.BUMP = !1, this.BUMPDIRECTUV = 0, this.PARALLAX = !1, this.PARALLAX_RHS = !1, this.PARALLAXOCCLUSION = !1, this.SPECULAROVERALPHA = !1, this.CLIPPLANE = !1, this.CLIPPLANE2 = !1, this.CLIPPLANE3 = !1, this.CLIPPLANE4 = !1, this.CLIPPLANE5 = !1, this.CLIPPLANE6 = !1, this.ALPHATEST = !1, this.DEPTHPREPASS = !1, this.ALPHAFROMDIFFUSE = !1, this.POINTSIZE = !1, this.FOG = !1, this.SPECULARTERM = !1, this.DIFFUSEFRESNEL = !1, this.OPACITYFRESNEL = !1, this.REFLECTIONFRESNEL = !1, this.REFRACTIONFRESNEL = !1, this.EMISSIVEFRESNEL = !1, this.FRESNEL = !1, this.NORMAL = !1, this.TANGENT = !1, this.VERTEXCOLOR = !1, this.VERTEXALPHA = !1, this.NUM_BONE_INFLUENCERS = 0, this.BonesPerMesh = 0, this.BONETEXTURE = !1, this.BONES_VELOCITY_ENABLED = !1, this.INSTANCES = !1, this.THIN_INSTANCES = !1, this.INSTANCESCOLOR = !1, this.GLOSSINESS = !1, this.ROUGHNESS = !1, this.EMISSIVEASILLUMINATION = !1, this.LINKEMISSIVEWITHDIFFUSE = !1, this.REFLECTIONFRESNELFROMSPECULAR = !1, this.LIGHTMAP = !1, this.LIGHTMAPDIRECTUV = 0, this.OBJECTSPACE_NORMALMAP = !1, this.USELIGHTMAPASSHADOWMAP = !1, this.REFLECTIONMAP_3D = !1, this.REFLECTIONMAP_SPHERICAL = !1, this.REFLECTIONMAP_PLANAR = !1, this.REFLECTIONMAP_CUBIC = !1, this.USE_LOCAL_REFLECTIONMAP_CUBIC = !1, this.USE_LOCAL_REFRACTIONMAP_CUBIC = !1, this.REFLECTIONMAP_PROJECTION = !1, this.REFLECTIONMAP_SKYBOX = !1, this.REFLECTIONMAP_EXPLICIT = !1, this.REFLECTIONMAP_EQUIRECTANGULAR = !1, this.REFLECTIONMAP_EQUIRECTANGULAR_FIXED = !1, this.REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED = !1, this.REFLECTIONMAP_OPPOSITEZ = !1, this.INVERTCUBICMAP = !1, this.LOGARITHMICDEPTH = !1, this.REFRACTION = !1, this.REFRACTIONMAP_3D = !1, this.REFLECTIONOVERALPHA = !1, this.TWOSIDEDLIGHTING = !1, this.SHADOWFLOAT = !1, this.MORPHTARGETS = !1, this.MORPHTARGETS_POSITION = !1, this.MORPHTARGETS_NORMAL = !1, this.MORPHTARGETS_TANGENT = !1, this.MORPHTARGETS_UV = !1, this.MORPHTARGETS_UV2 = !1, this.MORPHTARGETS_COLOR = !1, this.MORPHTARGETTEXTURE_HASPOSITIONS = !1, this.MORPHTARGETTEXTURE_HASNORMALS = !1, this.MORPHTARGETTEXTURE_HASTANGENTS = !1, this.MORPHTARGETTEXTURE_HASUVS = !1, this.MORPHTARGETTEXTURE_HASUV2S = !1, this.MORPHTARGETTEXTURE_HASCOLORS = !1, this.NUM_MORPH_INFLUENCERS = 0, this.MORPHTARGETS_TEXTURE = !1, this.NONUNIFORMSCALING = !1, this.PREMULTIPLYALPHA = !1, this.ALPHATEST_AFTERALLALPHACOMPUTATIONS = !1, this.ALPHABLEND = !0, this.RGBDLIGHTMAP = !1, this.RGBDREFLECTION = !1, this.RGBDREFRACTION = !1, this.MULTIVIEW = !1, this.ORDER_INDEPENDENT_TRANSPARENCY = !1, this.ORDER_INDEPENDENT_TRANSPARENCY_16BITS = !1, this.CAMERA_ORTHOGRAPHIC = !1, this.CAMERA_PERSPECTIVE = !1, this.AREALIGHTSUPPORTED = !0, this.USE_VERTEX_PULLING = !1, this.VERTEX_PULLING_USE_INDEX_BUFFER = !1, this.VERTEX_PULLING_INDEX_BUFFER_32BITS = !1, this.RIGHT_HANDED = !1, this.CLUSTLIGHT_SLICES = 0, this.CLUSTLIGHT_BATCH = 0, this.IS_REFLECTION_LINEAR = !1, this.IS_REFRACTION_LINEAR = !1, this.DECAL_AFTER_DETAIL = !1, this.TEXTURE_REPETITION_MODE = 0, this.rebuild()
+    class Us extends((0, bs.e)((0, Ss.e)(ws.e))) {}
+    class Ts extends((0, qs.g)(Us)) {
+      constructor(ss) {
+        super(ss), this.DIFFUSE = !1, this.DIFFUSEDIRECTUV = 0, this.BAKED_VERTEX_ANIMATION_TEXTURE = !1, this.AMBIENT = !1, this.AMBIENTDIRECTUV = 0, this.OPACITY = !1, this.OPACITYDIRECTUV = 0, this.OPACITYRGB = !1, this.REFLECTION = !1, this.EMISSIVE = !1, this.EMISSIVEDIRECTUV = 0, this.SPECULAR = !1, this.SPECULARDIRECTUV = 0, this.BUMP = !1, this.BUMPDIRECTUV = 0, this.PARALLAX = !1, this.PARALLAX_RHS = !1, this.PARALLAXOCCLUSION = !1, this.SPECULAROVERALPHA = !1, this.CLIPPLANE = !1, this.CLIPPLANE2 = !1, this.CLIPPLANE3 = !1, this.CLIPPLANE4 = !1, this.CLIPPLANE5 = !1, this.CLIPPLANE6 = !1, this.ALPHATEST = !1, this.DEPTHPREPASS = !1, this.ALPHAFROMDIFFUSE = !1, this.POINTSIZE = !1, this.FOG = !1, this.SPECULARTERM = !1, this.DIFFUSEFRESNEL = !1, this.OPACITYFRESNEL = !1, this.REFLECTIONFRESNEL = !1, this.REFRACTIONFRESNEL = !1, this.EMISSIVEFRESNEL = !1, this.FRESNEL = !1, this.NORMAL = !1, this.TANGENT = !1, this.VERTEXCOLOR = !1, this.VERTEXALPHA = !1, this.NUM_BONE_INFLUENCERS = 0, this.BonesPerMesh = 0, this.BONETEXTURE = !1, this.BONES_VELOCITY_ENABLED = !1, this.INSTANCES = !1, this.THIN_INSTANCES = !1, this.INSTANCESCOLOR = !1, this.GLOSSINESS = !1, this.ROUGHNESS = !1, this.EMISSIVEASILLUMINATION = !1, this.LINKEMISSIVEWITHDIFFUSE = !1, this.REFLECTIONFRESNELFROMSPECULAR = !1, this.LIGHTMAP = !1, this.LIGHTMAPDIRECTUV = 0, this.OBJECTSPACE_NORMALMAP = !1, this.USELIGHTMAPASSHADOWMAP = !1, this.REFLECTIONMAP_3D = !1, this.REFLECTIONMAP_SPHERICAL = !1, this.REFLECTIONMAP_PLANAR = !1, this.REFLECTIONMAP_CUBIC = !1, this.USE_LOCAL_REFLECTIONMAP_CUBIC = !1, this.USE_LOCAL_REFRACTIONMAP_CUBIC = !1, this.REFLECTIONMAP_PROJECTION = !1, this.REFLECTIONMAP_SKYBOX = !1, this.REFLECTIONMAP_EXPLICIT = !1, this.REFLECTIONMAP_EQUIRECTANGULAR = !1, this.REFLECTIONMAP_EQUIRECTANGULAR_FIXED = !1, this.REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED = !1, this.REFLECTIONMAP_OPPOSITEZ = !1, this.INVERTCUBICMAP = !1, this.LOGARITHMICDEPTH = !1, this.REFRACTION = !1, this.REFRACTIONMAP_3D = !1, this.REFLECTIONOVERALPHA = !1, this.TWOSIDEDLIGHTING = !1, this.SHADOWFLOAT = !1, this.MORPHTARGETS = !1, this.MORPHTARGETS_POSITION = !1, this.MORPHTARGETS_NORMAL = !1, this.MORPHTARGETS_TANGENT = !1, this.MORPHTARGETS_UV = !1, this.MORPHTARGETS_UV2 = !1, this.MORPHTARGETS_COLOR = !1, this.MORPHTARGETTEXTURE_HASPOSITIONS = !1, this.MORPHTARGETTEXTURE_HASNORMALS = !1, this.MORPHTARGETTEXTURE_HASTANGENTS = !1, this.MORPHTARGETTEXTURE_HASUVS = !1, this.MORPHTARGETTEXTURE_HASUV2S = !1, this.MORPHTARGETTEXTURE_HASCOLORS = !1, this.NUM_MORPH_INFLUENCERS = 0, this.MORPHTARGETS_TEXTURE = !1, this.NONUNIFORMSCALING = !1, this.PREMULTIPLYALPHA = !1, this.ALPHATEST_AFTERALLALPHACOMPUTATIONS = !1, this.ALPHABLEND = !0, this.RGBDLIGHTMAP = !1, this.RGBDREFLECTION = !1, this.RGBDREFRACTION = !1, this.MULTIVIEW = !1, this.ORDER_INDEPENDENT_TRANSPARENCY = !1, this.ORDER_INDEPENDENT_TRANSPARENCY_16BITS = !1, this.CAMERA_ORTHOGRAPHIC = !1, this.CAMERA_PERSPECTIVE = !1, this.AREALIGHTSUPPORTED = !0, this.USE_VERTEX_PULLING = !1, this.VERTEX_PULLING_USE_INDEX_BUFFER = !1, this.VERTEX_PULLING_INDEX_BUFFER_32BITS = !1, this.RIGHT_HANDED = !1, this.CLUSTLIGHT_SLICES = 0, this.CLUSTLIGHT_BATCH = 0, this.IS_REFLECTION_LINEAR = !1, this.IS_REFRACTION_LINEAR = !1, this.DECAL_AFTER_DETAIL = !1, this.TEXTURE_REPETITION_MODE = 0, this.rebuild()
       }
     }
-    class ZU extends((0, EU.d)(xU.e)) {}
-    let jU = (() => {
-        var UU, uU, AU, KU, PU, hU, EU, yU, cU, JU, jU, QU, rU, IU, kU, BU, MU, XU, RU, fU, lU, OU, TU, HU, mU, wU, YU, VU, DU, Uu, uu, Fu, tu;
-        let au, gu, pu, nu, Nu, du, Au, ou, Wu, Ku, xu, Lu, eu, bu, qu, Cu, vu, iu, su, Gu, Pu, hu, Eu, yu, cu, zu, Ju, Su, Zu, ju, Qu, ru, Iu, ku, Bu, Mu, Xu, Ru, fu, lu, Ou, Tu, Hu, mu, wu, Yu, Vu, Du, UF, uF, FF, tF, aF, gF, pF, nF, NF, dF, AF, oF, WF, KF, xF, LF, eF, bF, qF, CF, vF, iF, sF, GF, PF, hF = ZU,
-          EF = [],
-          yF = [],
-          cF = [],
-          zF = [],
-          JF = [],
-          SF = [],
-          ZF = [],
-          jF = [],
-          QF = [],
-          rF = [],
-          IF = [],
-          kF = [],
-          BF = [],
-          MF = [],
-          XF = [],
-          RF = [],
-          fF = [],
-          lF = [],
-          OF = [],
-          TF = [],
-          HF = [],
-          mF = [],
-          wF = [],
-          YF = [],
-          VF = [],
-          DF = [],
-          Ut = [],
-          ut = [],
-          Ft = [],
-          tt = [],
-          gt = [],
-          pt = [],
-          nt = [],
-          Nt = [],
-          dt = [],
-          At = [],
-          ot = [],
-          Wt = [],
-          Kt = [],
-          xt = [],
-          Lt = [],
-          et = [],
-          bt = [],
-          qt = [],
-          Ct = [],
-          vt = [],
-          it = [],
-          st = [],
-          Gt = [],
-          Pt = [],
-          ht = [],
-          Et = [],
-          yt = [],
-          ct = [],
-          zt = [],
-          Jt = [],
-          St = [],
-          Zt = [],
-          jt = [],
-          Qt = [],
-          rt = [],
-          It = [],
-          kt = [],
-          Bt = [],
-          Mt = [],
-          Xt = [],
-          Rt = [],
-          ft = [],
-          lt = [],
-          Ot = [],
-          Tt = [],
-          Ht = [],
-          mt = [],
-          wt = [],
-          Yt = [],
-          Vt = [],
-          Dt = [],
-          Ua = [],
-          ua = [],
-          Fa = [],
-          ta = [],
-          aa = [],
-          ga = [],
-          pa = [],
-          na = [],
-          Na = [],
-          da = [],
-          Aa = [],
-          oa = [],
-          Wa = [],
-          Ka = [],
-          xa = [],
-          La = [],
-          ea = [],
-          ba = [],
-          qa = [],
-          Ca = [],
-          va = [],
-          ia = [],
-          sa = [],
-          Ga = [],
-          Pa = [],
-          ha = [],
-          Ea = [],
-          ya = [],
-          ca = [],
-          za = [],
-          Ja = [],
-          Sa = [],
-          Za = [],
-          ja = [],
-          Qa = [],
-          ra = [],
-          Ia = [],
-          ka = [],
-          Ba = [],
-          Ma = [],
-          Xa = [],
-          Ra = [],
-          fa = [],
-          la = [],
-          Oa = [],
-          Ta = [],
-          Ha = [],
-          ma = [],
-          wa = [],
-          Ya = [],
-          Va = [],
-          Da = [],
-          Ug = [],
-          ug = [],
-          Fg = [],
-          tg = [],
-          ag = [],
-          gg = [],
-          pg = [],
-          ng = [],
-          Ng = [],
-          dg = [],
-          Ag = [],
-          og = [],
-          Wg = [],
-          Kg = [],
-          xg = [],
-          Lg = [],
-          eg = [];
-        return UU = class extends hF {
+    class ys extends((0, Ws.b)(Ls.d)) {}
+    let Zs = (() => {
+        var ss, ds, qs, ws, Ss, bs, Ws, cs, Hs, Us, Zs, Cs, As, zs, as, ls, os, ms, Is, Qs, ks, Ps, ns, Ms, ts, hs, Ds, sj, jj, dj, xj, fj, Jj;
+        let Bj, Gj, Yj, Xj, rj, Ej, qj, Nj, Kj, wj, Lj, Vj, Fj, ij, Oj, pj, uj, gj, ej, Rj, Sj, bj, Wj, cj, Hj, vj, Uj, Tj, yj, Zj, Cj, Aj, zj, aj, lj, oj, mj, Ij, Qj, kj, Pj, nj, Mj, tj, hj, Dj, sd, jd, dd, xd, fd, Jd, Bd, Gd, Yd, Xd, rd, Ed, qd, Nd, Kd, wd, Ld, Vd, Fd, Od, pd, ud, gd, ed, Rd, Sd, bd, Wd = ys,
+          cd = [],
+          Hd = [],
+          vd = [],
+          Ud = [],
+          Td = [],
+          yd = [],
+          Zd = [],
+          Cd = [],
+          Ad = [],
+          zd = [],
+          ld = [],
+          od = [],
+          md = [],
+          Id = [],
+          Qd = [],
+          kd = [],
+          Pd = [],
+          nd = [],
+          Md = [],
+          td = [],
+          hd = [],
+          Dd = [],
+          sx = [],
+          jx = [],
+          dx = [],
+          xx = [],
+          fx = [],
+          Jx = [],
+          Bx = [],
+          Gx = [],
+          Yx = [],
+          Xx = [],
+          rx = [],
+          Ex = [],
+          qx = [],
+          Nx = [],
+          Kx = [],
+          wx = [],
+          Lx = [],
+          Vx = [],
+          Fx = [],
+          ix = [],
+          Ox = [],
+          px = [],
+          ux = [],
+          gx = [],
+          ex = [],
+          Rx = [],
+          Sx = [],
+          bx = [],
+          Wx = [],
+          cx = [],
+          Hx = [],
+          vx = [],
+          Ux = [],
+          Tx = [],
+          yx = [],
+          Zx = [],
+          Cx = [],
+          Ax = [],
+          zx = [],
+          ax = [],
+          lx = [],
+          ox = [],
+          mx = [],
+          Ix = [],
+          Qx = [],
+          kx = [],
+          Px = [],
+          nx = [],
+          Mx = [],
+          tx = [],
+          hx = [],
+          Dx = [],
+          sf = [],
+          jf = [],
+          df = [],
+          xf = [],
+          ff = [],
+          Jf = [],
+          Bf = [],
+          Gf = [],
+          Yf = [],
+          Xf = [],
+          rf = [],
+          Ef = [],
+          qf = [],
+          Nf = [],
+          Kf = [],
+          wf = [],
+          Lf = [],
+          Vf = [],
+          Ff = [],
+          Of = [],
+          pf = [],
+          uf = [],
+          gf = [],
+          ef = [],
+          Rf = [],
+          Sf = [],
+          bf = [],
+          Wf = [],
+          Hf = [],
+          vf = [],
+          Uf = [],
+          Tf = [],
+          yf = [],
+          Zf = [],
+          Cf = [],
+          Af = [],
+          zf = [],
+          af = [],
+          lf = [],
+          of = [],
+          mf = [],
+          If = [],
+          Qf = [],
+          kf = [],
+          Pf = [],
+          nf = [],
+          Mf = [],
+          tf = [],
+          hf = [],
+          Df = [],
+          sJ = [],
+          jJ = [],
+          dJ = [],
+          xJ = [],
+          fJ = [],
+          JJ = [],
+          BJ = [],
+          GJ = [],
+          YJ = [],
+          XJ = [],
+          rJ = [],
+          EJ = [],
+          qJ = [],
+          NJ = [],
+          KJ = [],
+          wJ = [],
+          LJ = [],
+          VJ = [],
+          FJ = [],
+          iJ = [],
+          OJ = [],
+          pJ = [];
+        return ss = class extends Wd {
           get diffuseTexture() {
-            return (0, tU.c)(this, uU, "f")
+            return (0, fs.b)(this, ds, "f")
           }
-          set diffuseTexture(UU) {
-            (0, tU.g)(this, uU, UU, "f")
+          set diffuseTexture(ss) {
+            (0, fs.d)(this, ds, ss, "f")
           }
           get ambientTexture() {
-            return (0, tU.c)(this, AU, "f")
+            return (0, fs.b)(this, qs, "f")
           }
-          set ambientTexture(UU) {
-            (0, tU.g)(this, AU, UU, "f")
+          set ambientTexture(ss) {
+            (0, fs.d)(this, qs, ss, "f")
           }
           get opacityTexture() {
-            return (0, tU.c)(this, KU, "f")
+            return (0, fs.b)(this, ws, "f")
           }
-          set opacityTexture(UU) {
-            (0, tU.g)(this, KU, UU, "f")
+          set opacityTexture(ss) {
+            (0, fs.d)(this, ws, ss, "f")
           }
           get reflectionTexture() {
-            return (0, tU.c)(this, PU, "f")
+            return (0, fs.b)(this, Ss, "f")
           }
-          set reflectionTexture(UU) {
-            (0, tU.g)(this, PU, UU, "f")
+          set reflectionTexture(ss) {
+            (0, fs.d)(this, Ss, ss, "f")
           }
           get emissiveTexture() {
-            return (0, tU.c)(this, hU, "f")
+            return (0, fs.b)(this, bs, "f")
           }
-          set emissiveTexture(UU) {
-            (0, tU.g)(this, hU, UU, "f")
+          set emissiveTexture(ss) {
+            (0, fs.d)(this, bs, ss, "f")
           }
           get specularTexture() {
-            return (0, tU.c)(this, EU, "f")
+            return (0, fs.b)(this, Ws, "f")
           }
-          set specularTexture(UU) {
-            (0, tU.g)(this, EU, UU, "f")
+          set specularTexture(ss) {
+            (0, fs.d)(this, Ws, ss, "f")
           }
           get bumpTexture() {
-            return (0, tU.c)(this, yU, "f")
+            return (0, fs.b)(this, cs, "f")
           }
-          set bumpTexture(UU) {
-            (0, tU.g)(this, yU, UU, "f")
+          set bumpTexture(ss) {
+            (0, fs.d)(this, cs, ss, "f")
           }
           get lightmapTexture() {
-            return (0, tU.c)(this, cU, "f")
+            return (0, fs.b)(this, Hs, "f")
           }
-          set lightmapTexture(UU) {
-            (0, tU.g)(this, cU, UU, "f")
+          set lightmapTexture(ss) {
+            (0, fs.d)(this, Hs, ss, "f")
           }
           get refractionTexture() {
-            return (0, tU.c)(this, JU, "f")
+            return (0, fs.b)(this, Us, "f")
           }
-          set refractionTexture(UU) {
-            (0, tU.g)(this, JU, UU, "f")
+          set refractionTexture(ss) {
+            (0, fs.d)(this, Us, ss, "f")
           }
           get useAlphaFromDiffuseTexture() {
-            return (0, tU.c)(this, jU, "f")
+            return (0, fs.b)(this, Zs, "f")
           }
-          set useAlphaFromDiffuseTexture(UU) {
-            (0, tU.g)(this, jU, UU, "f")
+          set useAlphaFromDiffuseTexture(ss) {
+            (0, fs.d)(this, Zs, ss, "f")
           }
           get useEmissiveAsIllumination() {
-            return (0, tU.c)(this, QU, "f")
+            return (0, fs.b)(this, Cs, "f")
           }
-          set useEmissiveAsIllumination(UU) {
-            (0, tU.g)(this, QU, UU, "f")
+          set useEmissiveAsIllumination(ss) {
+            (0, fs.d)(this, Cs, ss, "f")
           }
           get linkEmissiveWithDiffuse() {
-            return (0, tU.c)(this, rU, "f")
+            return (0, fs.b)(this, As, "f")
           }
-          set linkEmissiveWithDiffuse(UU) {
-            (0, tU.g)(this, rU, UU, "f")
+          set linkEmissiveWithDiffuse(ss) {
+            (0, fs.d)(this, As, ss, "f")
           }
           get useSpecularOverAlpha() {
-            return (0, tU.c)(this, IU, "f")
+            return (0, fs.b)(this, zs, "f")
           }
-          set useSpecularOverAlpha(UU) {
-            (0, tU.g)(this, IU, UU, "f")
+          set useSpecularOverAlpha(ss) {
+            (0, fs.d)(this, zs, ss, "f")
           }
           get useReflectionOverAlpha() {
-            return (0, tU.c)(this, kU, "f")
+            return (0, fs.b)(this, as, "f")
           }
-          set useReflectionOverAlpha(UU) {
-            (0, tU.g)(this, kU, UU, "f")
+          set useReflectionOverAlpha(ss) {
+            (0, fs.d)(this, as, ss, "f")
           }
           get disableLighting() {
-            return (0, tU.c)(this, BU, "f")
+            return (0, fs.b)(this, ls, "f")
           }
-          set disableLighting(UU) {
-            (0, tU.g)(this, BU, UU, "f")
+          set disableLighting(ss) {
+            (0, fs.d)(this, ls, ss, "f")
           }
           get useObjectSpaceNormalMap() {
-            return (0, tU.c)(this, MU, "f")
+            return (0, fs.b)(this, os, "f")
           }
-          set useObjectSpaceNormalMap(UU) {
-            (0, tU.g)(this, MU, UU, "f")
+          set useObjectSpaceNormalMap(ss) {
+            (0, fs.d)(this, os, ss, "f")
           }
           get useParallax() {
-            return (0, tU.c)(this, XU, "f")
+            return (0, fs.b)(this, ms, "f")
           }
-          set useParallax(UU) {
-            (0, tU.g)(this, XU, UU, "f")
+          set useParallax(ss) {
+            (0, fs.d)(this, ms, ss, "f")
           }
           get useParallaxOcclusion() {
-            return (0, tU.c)(this, RU, "f")
+            return (0, fs.b)(this, Is, "f")
           }
-          set useParallaxOcclusion(UU) {
-            (0, tU.g)(this, RU, UU, "f")
+          set useParallaxOcclusion(ss) {
+            (0, fs.d)(this, Is, ss, "f")
           }
           get roughness() {
-            return (0, tU.c)(this, fU, "f")
+            return (0, fs.b)(this, Qs, "f")
           }
-          set roughness(UU) {
-            (0, tU.g)(this, fU, UU, "f")
+          set roughness(ss) {
+            (0, fs.d)(this, Qs, ss, "f")
           }
           get useLightmapAsShadowmap() {
-            return (0, tU.c)(this, lU, "f")
+            return (0, fs.b)(this, ks, "f")
           }
-          set useLightmapAsShadowmap(UU) {
-            (0, tU.g)(this, lU, UU, "f")
+          set useLightmapAsShadowmap(ss) {
+            (0, fs.d)(this, ks, ss, "f")
           }
           get diffuseFresnelParameters() {
-            return (0, tU.c)(this, OU, "f")
+            return (0, fs.b)(this, Ps, "f")
           }
-          set diffuseFresnelParameters(UU) {
-            (0, tU.g)(this, OU, UU, "f")
+          set diffuseFresnelParameters(ss) {
+            (0, fs.d)(this, Ps, ss, "f")
           }
           get opacityFresnelParameters() {
-            return (0, tU.c)(this, TU, "f")
+            return (0, fs.b)(this, ns, "f")
           }
-          set opacityFresnelParameters(UU) {
-            (0, tU.g)(this, TU, UU, "f")
+          set opacityFresnelParameters(ss) {
+            (0, fs.d)(this, ns, ss, "f")
           }
           get reflectionFresnelParameters() {
-            return (0, tU.c)(this, HU, "f")
+            return (0, fs.b)(this, Ms, "f")
           }
-          set reflectionFresnelParameters(UU) {
-            (0, tU.g)(this, HU, UU, "f")
+          set reflectionFresnelParameters(ss) {
+            (0, fs.d)(this, Ms, ss, "f")
           }
           get refractionFresnelParameters() {
-            return (0, tU.c)(this, mU, "f")
+            return (0, fs.b)(this, ts, "f")
           }
-          set refractionFresnelParameters(UU) {
-            (0, tU.g)(this, mU, UU, "f")
+          set refractionFresnelParameters(ss) {
+            (0, fs.d)(this, ts, ss, "f")
           }
           get emissiveFresnelParameters() {
-            return (0, tU.c)(this, wU, "f")
+            return (0, fs.b)(this, hs, "f")
           }
-          set emissiveFresnelParameters(UU) {
-            (0, tU.g)(this, wU, UU, "f")
+          set emissiveFresnelParameters(ss) {
+            (0, fs.d)(this, hs, ss, "f")
           }
           get useReflectionFresnelFromSpecular() {
-            return (0, tU.c)(this, YU, "f")
+            return (0, fs.b)(this, Ds, "f")
           }
-          set useReflectionFresnelFromSpecular(UU) {
-            (0, tU.g)(this, YU, UU, "f")
+          set useReflectionFresnelFromSpecular(ss) {
+            (0, fs.d)(this, Ds, ss, "f")
           }
           get useGlossinessFromSpecularMapAlpha() {
-            return (0, tU.c)(this, VU, "f")
+            return (0, fs.b)(this, sj, "f")
           }
-          set useGlossinessFromSpecularMapAlpha(UU) {
-            (0, tU.g)(this, VU, UU, "f")
+          set useGlossinessFromSpecularMapAlpha(ss) {
+            (0, fs.d)(this, sj, ss, "f")
           }
           get maxSimultaneousLights() {
-            return (0, tU.c)(this, DU, "f")
+            return (0, fs.b)(this, jj, "f")
           }
-          set maxSimultaneousLights(UU) {
-            (0, tU.g)(this, DU, UU, "f")
+          set maxSimultaneousLights(ss) {
+            (0, fs.d)(this, jj, ss, "f")
           }
           get invertNormalMapX() {
-            return (0, tU.c)(this, Uu, "f")
+            return (0, fs.b)(this, dj, "f")
           }
-          set invertNormalMapX(UU) {
-            (0, tU.g)(this, Uu, UU, "f")
+          set invertNormalMapX(ss) {
+            (0, fs.d)(this, dj, ss, "f")
           }
           get invertNormalMapY() {
-            return (0, tU.c)(this, uu, "f")
+            return (0, fs.b)(this, xj, "f")
           }
-          set invertNormalMapY(UU) {
-            (0, tU.g)(this, uu, UU, "f")
+          set invertNormalMapY(ss) {
+            (0, fs.d)(this, xj, ss, "f")
           }
           get twoSidedLighting() {
-            return (0, tU.c)(this, Fu, "f")
+            return (0, fs.b)(this, fj, "f")
           }
-          set twoSidedLighting(UU) {
-            (0, tU.g)(this, Fu, UU, "f")
+          set twoSidedLighting(ss) {
+            (0, fs.d)(this, fj, ss, "f")
           }
           get applyDecalMapAfterDetailMap() {
-            return (0, tU.c)(this, tu, "f")
+            return (0, fs.b)(this, Jj, "f")
           }
-          set applyDecalMapAfterDetailMap(UU) {
-            (0, tU.g)(this, tu, UU, "f")
+          set applyDecalMapAfterDetailMap(ss) {
+            (0, fs.d)(this, Jj, ss, "f")
           }
           get isPrePassCapable() {
             return !this.disableDepthWrite
@@ -1403,11 +1403,11 @@ export const modules = {
           get canRenderToMRT() {
             return !0
           }
-          constructor(FU, aU) {
-            super(FU, aU, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] || UU.ForceGLSL), this._diffuseTexture = (0, tU.l)(this, EF, null), uU.set(this, ((0, tU.l)(this, yF), (0, tU.l)(this, cF, void 0))), this._ambientTexture = ((0, tU.l)(this, zF), (0, tU.l)(this, JF, null)), AU.set(this, ((0, tU.l)(this, SF), (0, tU.l)(this, ZF, void 0))), this._opacityTexture = ((0, tU.l)(this, jF), (0, tU.l)(this, QF, null)), KU.set(this, ((0, tU.l)(this, rF), (0, tU.l)(this, IF, void 0))), this._reflectionTexture = ((0, tU.l)(this, kF), (0, tU.l)(this, BF, null)), PU.set(this, ((0, tU.l)(this, MF), (0, tU.l)(this, XF, void 0))), this._emissiveTexture = ((0, tU.l)(this, RF), (0, tU.l)(this, fF, null)), hU.set(this, ((0, tU.l)(this, lF), (0, tU.l)(this, OF, void 0))), this._specularTexture = ((0, tU.l)(this, TF), (0, tU.l)(this, HF, null)), EU.set(this, ((0, tU.l)(this, mF), (0, tU.l)(this, wF, void 0))), this._bumpTexture = ((0, tU.l)(this, YF), (0, tU.l)(this, VF, null)), yU.set(this, ((0, tU.l)(this, DF), (0, tU.l)(this, Ut, void 0))), this._lightmapTexture = ((0, tU.l)(this, ut), (0, tU.l)(this, Ft, null)), cU.set(this, ((0, tU.l)(this, tt), (0, tU.l)(this, gt, void 0))), this._refractionTexture = ((0, tU.l)(this, pt), (0, tU.l)(this, nt, null)), JU.set(this, ((0, tU.l)(this, Nt), (0, tU.l)(this, dt, void 0))), this.ambientColor = ((0, tU.l)(this, At), (0, tU.l)(this, ot, new nU.c(0, 0, 0))), this.diffuseColor = ((0, tU.l)(this, Wt), (0, tU.l)(this, Kt, new nU.c(1, 1, 1))), this.specularColor = ((0, tU.l)(this, xt), (0, tU.l)(this, Lt, new nU.c(1, 1, 1))), this.emissiveColor = ((0, tU.l)(this, et), (0, tU.l)(this, bt, new nU.c(0, 0, 0))), this.specularPower = ((0, tU.l)(this, qt), (0, tU.l)(this, Ct, 64)), this._useAlphaFromDiffuseTexture = ((0, tU.l)(this, vt), (0, tU.l)(this, it, !1)), jU.set(this, ((0, tU.l)(this, st), (0, tU.l)(this, Gt, void 0))), this._useEmissiveAsIllumination = ((0, tU.l)(this, Pt), (0, tU.l)(this, ht, !1)), QU.set(this, ((0, tU.l)(this, Et), (0, tU.l)(this, yt, void 0))), this._linkEmissiveWithDiffuse = ((0, tU.l)(this, ct), (0, tU.l)(this, zt, !1)), rU.set(this, ((0, tU.l)(this, Jt), (0, tU.l)(this, St, void 0))), this._useSpecularOverAlpha = ((0, tU.l)(this, Zt), (0, tU.l)(this, jt, !1)), IU.set(this, ((0, tU.l)(this, Qt), (0, tU.l)(this, rt, void 0))), this._useReflectionOverAlpha = ((0, tU.l)(this, It), (0, tU.l)(this, kt, !1)), kU.set(this, ((0, tU.l)(this, Bt), (0, tU.l)(this, Mt, void 0))), this._disableLighting = ((0, tU.l)(this, Xt), (0, tU.l)(this, Rt, !1)), BU.set(this, ((0, tU.l)(this, ft), (0, tU.l)(this, lt, void 0))), this._useObjectSpaceNormalMap = ((0, tU.l)(this, Ot), (0, tU.l)(this, Tt, !1)), MU.set(this, ((0, tU.l)(this, Ht), (0, tU.l)(this, mt, void 0))), this._useParallax = ((0, tU.l)(this, wt), (0, tU.l)(this, Yt, !1)), XU.set(this, ((0, tU.l)(this, Vt), (0, tU.l)(this, Dt, void 0))), this._useParallaxOcclusion = ((0, tU.l)(this, Ua), (0, tU.l)(this, ua, !1)), RU.set(this, ((0, tU.l)(this, Fa), (0, tU.l)(this, ta, void 0))), this.parallaxScaleBias = ((0, tU.l)(this, aa), (0, tU.l)(this, ga, .05)), this._roughness = ((0, tU.l)(this, pa), (0, tU.l)(this, na, 0)), fU.set(this, ((0, tU.l)(this, Na), (0, tU.l)(this, da, void 0))), this.indexOfRefraction = ((0, tU.l)(this, Aa), (0, tU.l)(this, oa, .98)), this.invertRefractionY = ((0, tU.l)(this, Wa), (0, tU.l)(this, Ka, !0)), this.alphaCutOff = ((0, tU.l)(this, xa), (0, tU.l)(this, La, .4)), this._useLightmapAsShadowmap = ((0, tU.l)(this, ea), (0, tU.l)(this, ba, !1)), lU.set(this, ((0, tU.l)(this, qa), (0, tU.l)(this, Ca, void 0))), this._diffuseFresnelParameters = ((0, tU.l)(this, va), (0, tU.l)(this, ia, void 0)), OU.set(this, ((0, tU.l)(this, sa), (0, tU.l)(this, Ga, void 0))), this._opacityFresnelParameters = ((0, tU.l)(this, Pa), (0, tU.l)(this, ha, void 0)), TU.set(this, ((0, tU.l)(this, Ea), (0, tU.l)(this, ya, void 0))), this._reflectionFresnelParameters = ((0, tU.l)(this, ca), (0, tU.l)(this, za, void 0)), HU.set(this, ((0, tU.l)(this, Ja), (0, tU.l)(this, Sa, void 0))), this._refractionFresnelParameters = ((0, tU.l)(this, Za), (0, tU.l)(this, ja, void 0)), mU.set(this, ((0, tU.l)(this, Qa), (0, tU.l)(this, ra, void 0))), this._emissiveFresnelParameters = ((0, tU.l)(this, Ia), (0, tU.l)(this, ka, void 0)), wU.set(this, ((0, tU.l)(this, Ba), (0, tU.l)(this, Ma, void 0))), this._useReflectionFresnelFromSpecular = ((0, tU.l)(this, Xa), (0, tU.l)(this, Ra, !1)), YU.set(this, ((0, tU.l)(this, fa), (0, tU.l)(this, la, void 0))), this._useGlossinessFromSpecularMapAlpha = ((0, tU.l)(this, Oa), (0, tU.l)(this, Ta, !1)), VU.set(this, ((0, tU.l)(this, Ha), (0, tU.l)(this, ma, void 0))), this._maxSimultaneousLights = ((0, tU.l)(this, wa), (0, tU.l)(this, Ya, 4)), DU.set(this, ((0, tU.l)(this, Va), (0, tU.l)(this, Da, void 0))), this._invertNormalMapX = ((0, tU.l)(this, Ug), (0, tU.l)(this, ug, !1)), Uu.set(this, ((0, tU.l)(this, Fg), (0, tU.l)(this, tg, void 0))), this._invertNormalMapY = ((0, tU.l)(this, ag), (0, tU.l)(this, gg, !1)), uu.set(this, ((0, tU.l)(this, pg), (0, tU.l)(this, ng, void 0))), this._twoSidedLighting = ((0, tU.l)(this, Ng), (0, tU.l)(this, dg, !1)), Fu.set(this, ((0, tU.l)(this, Ag), (0, tU.l)(this, og, void 0))), this._applyDecalMapAfterDetailMap = ((0, tU.l)(this, Wg), (0, tU.l)(this, Kg, !1)), tu.set(this, ((0, tU.l)(this, xg), (0, tU.l)(this, Lg, void 0))), this._vertexPullingMetadata = ((0, tU.l)(this, eg), null), this._renderTargets = new gU.g(16), this._globalAmbientColor = new nU.c(0, 0, 0), this._cacheHasRenderTargetTextures = !1, this.detailMap = new bU.d(this), this._attachImageProcessingConfiguration(null), this.prePassConfiguration = new dU.d, this.getRenderTargetTextures = () => (this._renderTargets.reset(), UU.ReflectionTextureEnabled && this._reflectionTexture && this._reflectionTexture.isRenderTarget && this._renderTargets.push(this._reflectionTexture), UU.RefractionTextureEnabled && this._refractionTexture && this._refractionTexture.isRenderTarget && this._renderTargets.push(this._refractionTexture), this._eventInfo.renderTargets = this._renderTargets, this._callbackPluginEventFillRenderTargetTextures(this._eventInfo), this._renderTargets)
+          constructor(xs, Bs) {
+            super(xs, Bs, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] || ss.ForceGLSL), this._diffuseTexture = (0, fs.l)(this, cd, null), ds.set(this, ((0, fs.l)(this, Hd), (0, fs.l)(this, vd, void 0))), this._ambientTexture = ((0, fs.l)(this, Ud), (0, fs.l)(this, Td, null)), qs.set(this, ((0, fs.l)(this, yd), (0, fs.l)(this, Zd, void 0))), this._opacityTexture = ((0, fs.l)(this, Cd), (0, fs.l)(this, Ad, null)), ws.set(this, ((0, fs.l)(this, zd), (0, fs.l)(this, ld, void 0))), this._reflectionTexture = ((0, fs.l)(this, od), (0, fs.l)(this, md, null)), Ss.set(this, ((0, fs.l)(this, Id), (0, fs.l)(this, Qd, void 0))), this._emissiveTexture = ((0, fs.l)(this, kd), (0, fs.l)(this, Pd, null)), bs.set(this, ((0, fs.l)(this, nd), (0, fs.l)(this, Md, void 0))), this._specularTexture = ((0, fs.l)(this, td), (0, fs.l)(this, hd, null)), Ws.set(this, ((0, fs.l)(this, Dd), (0, fs.l)(this, sx, void 0))), this._bumpTexture = ((0, fs.l)(this, jx), (0, fs.l)(this, dx, null)), cs.set(this, ((0, fs.l)(this, xx), (0, fs.l)(this, fx, void 0))), this._lightmapTexture = ((0, fs.l)(this, Jx), (0, fs.l)(this, Bx, null)), Hs.set(this, ((0, fs.l)(this, Gx), (0, fs.l)(this, Yx, void 0))), this._refractionTexture = ((0, fs.l)(this, Xx), (0, fs.l)(this, rx, null)), Us.set(this, ((0, fs.l)(this, Ex), (0, fs.l)(this, qx, void 0))), this.ambientColor = ((0, fs.l)(this, Nx), (0, fs.l)(this, Kx, new Xs.c(0, 0, 0))), this.diffuseColor = ((0, fs.l)(this, wx), (0, fs.l)(this, Lx, new Xs.c(1, 1, 1))), this.specularColor = ((0, fs.l)(this, Vx), (0, fs.l)(this, Fx, new Xs.c(1, 1, 1))), this.emissiveColor = ((0, fs.l)(this, ix), (0, fs.l)(this, Ox, new Xs.c(0, 0, 0))), this.specularPower = ((0, fs.l)(this, px), (0, fs.l)(this, ux, 64)), this._useAlphaFromDiffuseTexture = ((0, fs.l)(this, gx), (0, fs.l)(this, ex, !1)), Zs.set(this, ((0, fs.l)(this, Rx), (0, fs.l)(this, Sx, void 0))), this._useEmissiveAsIllumination = ((0, fs.l)(this, bx), (0, fs.l)(this, Wx, !1)), Cs.set(this, ((0, fs.l)(this, cx), (0, fs.l)(this, Hx, void 0))), this._linkEmissiveWithDiffuse = ((0, fs.l)(this, vx), (0, fs.l)(this, Ux, !1)), As.set(this, ((0, fs.l)(this, Tx), (0, fs.l)(this, yx, void 0))), this._useSpecularOverAlpha = ((0, fs.l)(this, Zx), (0, fs.l)(this, Cx, !1)), zs.set(this, ((0, fs.l)(this, Ax), (0, fs.l)(this, zx, void 0))), this._useReflectionOverAlpha = ((0, fs.l)(this, ax), (0, fs.l)(this, lx, !1)), as.set(this, ((0, fs.l)(this, ox), (0, fs.l)(this, mx, void 0))), this._disableLighting = ((0, fs.l)(this, Ix), (0, fs.l)(this, Qx, !1)), ls.set(this, ((0, fs.l)(this, kx), (0, fs.l)(this, Px, void 0))), this._useObjectSpaceNormalMap = ((0, fs.l)(this, nx), (0, fs.l)(this, Mx, !1)), os.set(this, ((0, fs.l)(this, tx), (0, fs.l)(this, hx, void 0))), this._useParallax = ((0, fs.l)(this, Dx), (0, fs.l)(this, sf, !1)), ms.set(this, ((0, fs.l)(this, jf), (0, fs.l)(this, df, void 0))), this._useParallaxOcclusion = ((0, fs.l)(this, xf), (0, fs.l)(this, ff, !1)), Is.set(this, ((0, fs.l)(this, Jf), (0, fs.l)(this, Bf, void 0))), this.parallaxScaleBias = ((0, fs.l)(this, Gf), (0, fs.l)(this, Yf, .05)), this._roughness = ((0, fs.l)(this, Xf), (0, fs.l)(this, rf, 0)), Qs.set(this, ((0, fs.l)(this, Ef), (0, fs.l)(this, qf, void 0))), this.indexOfRefraction = ((0, fs.l)(this, Nf), (0, fs.l)(this, Kf, .98)), this.invertRefractionY = ((0, fs.l)(this, wf), (0, fs.l)(this, Lf, !0)), this.alphaCutOff = ((0, fs.l)(this, Vf), (0, fs.l)(this, Ff, .4)), this._useLightmapAsShadowmap = ((0, fs.l)(this, Of), (0, fs.l)(this, pf, !1)), ks.set(this, ((0, fs.l)(this, uf), (0, fs.l)(this, gf, void 0))), this._diffuseFresnelParameters = ((0, fs.l)(this, ef), (0, fs.l)(this, Rf, void 0)), Ps.set(this, ((0, fs.l)(this, Sf), (0, fs.l)(this, bf, void 0))), this._opacityFresnelParameters = ((0, fs.l)(this, Wf), (0, fs.l)(this, Hf, void 0)), ns.set(this, ((0, fs.l)(this, vf), (0, fs.l)(this, Uf, void 0))), this._reflectionFresnelParameters = ((0, fs.l)(this, Tf), (0, fs.l)(this, yf, void 0)), Ms.set(this, ((0, fs.l)(this, Zf), (0, fs.l)(this, Cf, void 0))), this._refractionFresnelParameters = ((0, fs.l)(this, Af), (0, fs.l)(this, zf, void 0)), ts.set(this, ((0, fs.l)(this, af), (0, fs.l)(this, lf, void 0))), this._emissiveFresnelParameters = ((0, fs.l)(this, of), (0, fs.l)(this, mf, void 0)), hs.set(this, ((0, fs.l)(this, If), (0, fs.l)(this, Qf, void 0))), this._useReflectionFresnelFromSpecular = ((0, fs.l)(this, kf), (0, fs.l)(this, Pf, !1)), Ds.set(this, ((0, fs.l)(this, nf), (0, fs.l)(this, Mf, void 0))), this._useGlossinessFromSpecularMapAlpha = ((0, fs.l)(this, tf), (0, fs.l)(this, hf, !1)), sj.set(this, ((0, fs.l)(this, Df), (0, fs.l)(this, sJ, void 0))), this._maxSimultaneousLights = ((0, fs.l)(this, jJ), (0, fs.l)(this, dJ, 4)), jj.set(this, ((0, fs.l)(this, xJ), (0, fs.l)(this, fJ, void 0))), this._invertNormalMapX = ((0, fs.l)(this, JJ), (0, fs.l)(this, BJ, !1)), dj.set(this, ((0, fs.l)(this, GJ), (0, fs.l)(this, YJ, void 0))), this._invertNormalMapY = ((0, fs.l)(this, XJ), (0, fs.l)(this, rJ, !1)), xj.set(this, ((0, fs.l)(this, EJ), (0, fs.l)(this, qJ, void 0))), this._twoSidedLighting = ((0, fs.l)(this, NJ), (0, fs.l)(this, KJ, !1)), fj.set(this, ((0, fs.l)(this, wJ), (0, fs.l)(this, LJ, void 0))), this._applyDecalMapAfterDetailMap = ((0, fs.l)(this, VJ), (0, fs.l)(this, FJ, !1)), Jj.set(this, ((0, fs.l)(this, iJ), (0, fs.l)(this, OJ, void 0))), this._vertexPullingMetadata = ((0, fs.l)(this, pJ), null), this._renderTargets = new Gs.c(16), this._globalAmbientColor = new Xs.c(0, 0, 0), this._cacheHasRenderTargetTextures = !1, this.detailMap = new is.c(this), this._attachImageProcessingConfiguration(null), this.prePassConfiguration = new Es.c, this.getRenderTargetTextures = () => (this._renderTargets.reset(), ss.ReflectionTextureEnabled && this._reflectionTexture && this._reflectionTexture.isRenderTarget && this._renderTargets.push(this._reflectionTexture), ss.RefractionTextureEnabled && this._refractionTexture && this._refractionTexture.isRenderTarget && this._renderTargets.push(this._refractionTexture), this._eventInfo.renderTargets = this._renderTargets, this._callbackPluginEventFillRenderTargetTextures(this._eventInfo), this._renderTargets)
           }
           get hasRenderTargetTextures() {
-            return !!(UU.ReflectionTextureEnabled && this._reflectionTexture && this._reflectionTexture.isRenderTarget) || (!!(UU.RefractionTextureEnabled && this._refractionTexture && this._refractionTexture.isRenderTarget) || this._cacheHasRenderTargetTextures)
+            return !!(ss.ReflectionTextureEnabled && this._reflectionTexture && this._reflectionTexture.isRenderTarget) || (!!(ss.RefractionTextureEnabled && this._refractionTexture && this._refractionTexture.isRenderTarget) || this._cacheHasRenderTargetTextures)
           }
           getClassName() {
             return "StandardMaterial"
@@ -1416,10 +1416,10 @@ export const modules = {
             return this._hasTransparencyMode ? this._transparencyModeIsBlend : !this._disableAlphaBlending && (this.alpha < 1 || null != this._opacityTexture || this._shouldUseAlphaFromDiffuseTexture() || this._opacityFresnelParameters && this._opacityFresnelParameters.isEnabled)
           }
           needAlphaTesting() {
-            return this._hasTransparencyMode ? this._transparencyModeIsTest : this._hasAlphaChannel() && (null == this._transparencyMode || this._transparencyMode === WU.c.MATERIAL_ALPHATEST)
+            return this._hasTransparencyMode ? this._transparencyModeIsTest : this._hasAlphaChannel() && (null == this._transparencyMode || this._transparencyMode === Ks.d.MATERIAL_ALPHATEST)
           }
           _shouldUseAlphaFromDiffuseTexture() {
-            return null != this._diffuseTexture && this._diffuseTexture.hasAlpha && this._useAlphaFromDiffuseTexture && this._transparencyMode !== WU.c.MATERIAL_OPAQUE
+            return null != this._diffuseTexture && this._diffuseTexture.hasAlpha && this._useAlphaFromDiffuseTexture && this._transparencyMode !== Ks.d.MATERIAL_OPAQUE
           }
           _hasAlphaChannel() {
             return null != this._diffuseTexture && this._diffuseTexture.hasAlpha || null != this._opacityTexture
@@ -1427,1308 +1427,1308 @@ export const modules = {
           getAlphaTestTexture() {
             return this._diffuseTexture
           }
-          isReadyForSubMesh(uU, FU) {
-            let tU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+          isReadyForSubMesh(ds, xs) {
+            let fs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
             this._uniformBufferLayoutBuilt || this.buildUniformLayout();
-            const aU = FU._drawWrapper;
-            if (aU.effect && this.isFrozen && aU._wasPreviouslyReady && aU._wasPreviouslyUsingInstances === tU) return !0;
-            FU.materialDefines || (this._callbackPluginEventGeneric(4, this._eventInfo), FU.materialDefines = new SU(this._eventInfo.defineNames));
-            const gU = this.vY(),
-              pU = FU.materialDefines;
-            if (this._isReadyForSubMesh(FU)) return !0;
-            const nU = gU.uL();
-            if (pU._needNormals = (0, vU.Y)(gU, uU, pU, !0, this._maxSimultaneousLights, this._disableLighting), !(0, vU.c)(gU, uU, this._maxSimultaneousLights, this._disableLighting)) return !1;
-            (0, vU.gb)(gU, pU);
-            const AU = this.needAlphaBlendingForMesh(uU) && this.vY().useOrderIndependentTransparency;
-            if ((0, vU.nb)(gU, pU, this.canRenderToMRT && !AU), (0, vU.jb)(gU, pU, AU), GU.d.PrepareDefines(nU.currentRenderPassId, uU, pU), pU._areTexturesDirty) {
-              this._eventInfo.hasRenderTargetTextures = !1, this._callbackPluginEventHasRenderTargetTextures(this._eventInfo), this._cacheHasRenderTargetTextures = this._eventInfo.hasRenderTargetTextures, pU._needUVs = !1;
-              for (let UU = 1; UU <= 6; ++UU) pU["MAINUV" + UU] = !1;
-              if (gU.texturesEnabled) {
-                if (pU.DIFFUSEDIRECTUV = 0, pU.BUMPDIRECTUV = 0, pU.AMBIENTDIRECTUV = 0, pU.OPACITYDIRECTUV = 0, pU.EMISSIVEDIRECTUV = 0, pU.SPECULARDIRECTUV = 0, pU.LIGHTMAPDIRECTUV = 0, this._diffuseTexture && UU.DiffuseTextureEnabled) {
+            const Bs = xs._drawWrapper;
+            if (Bs.effect && this.isFrozen && Bs._wasPreviouslyReady && Bs._wasPreviouslyUsingInstances === fs) return !0;
+            xs.materialDefines || (this._callbackPluginEventGeneric(4, this._eventInfo), xs.materialDefines = new Ts(this._eventInfo.defineNames));
+            const Gs = this.x_(),
+              Ys = xs.materialDefines;
+            if (this._isReadyForSubMesh(xs)) return !0;
+            const Xs = Gs.IK();
+            if (Ys._needNormals = (0, us.fb)(Gs, ds, Ys, !0, this._maxSimultaneousLights, this._disableLighting), !(0, us.e)(Gs, ds, this._maxSimultaneousLights, this._disableLighting)) return !1;
+            (0, us.pb)(Gs, Ys);
+            const qs = this.needAlphaBlendingForMesh(ds) && this.x_().useOrderIndependentTransparency;
+            if ((0, us.sb)(Gs, Ys, this.canRenderToMRT && !qs), (0, us.qb)(Gs, Ys, qs), Rs.b.PrepareDefines(Xs.currentRenderPassId, ds, Ys), Ys._areTexturesDirty) {
+              this._eventInfo.hasRenderTargetTextures = !1, this._callbackPluginEventHasRenderTargetTextures(this._eventInfo), this._cacheHasRenderTargetTextures = this._eventInfo.hasRenderTargetTextures, Ys._needUVs = !1;
+              for (let ss = 1; ss <= 6; ++ss) Ys["MAINUV" + ss] = !1;
+              if (Gs.texturesEnabled) {
+                if (Ys.DIFFUSEDIRECTUV = 0, Ys.BUMPDIRECTUV = 0, Ys.AMBIENTDIRECTUV = 0, Ys.OPACITYDIRECTUV = 0, Ys.EMISSIVEDIRECTUV = 0, Ys.SPECULARDIRECTUV = 0, Ys.LIGHTMAPDIRECTUV = 0, this._diffuseTexture && ss.DiffuseTextureEnabled) {
                   if (!this._diffuseTexture.isReadyOrNotBlocking()) return !1;
-                  (0, vU.$)(this._diffuseTexture, pU, "DIFFUSE")
-                } else pU.DIFFUSE = !1;
-                if (this._ambientTexture && UU.AmbientTextureEnabled) {
+                  (0, us.jb)(this._diffuseTexture, Ys, "DIFFUSE")
+                } else Ys.DIFFUSE = !1;
+                if (this._ambientTexture && ss.AmbientTextureEnabled) {
                   if (!this._ambientTexture.isReadyOrNotBlocking()) return !1;
-                  (0, vU.$)(this._ambientTexture, pU, "AMBIENT")
-                } else pU.AMBIENT = !1;
-                if (this._opacityTexture && UU.OpacityTextureEnabled) {
+                  (0, us.jb)(this._ambientTexture, Ys, "AMBIENT")
+                } else Ys.AMBIENT = !1;
+                if (this._opacityTexture && ss.OpacityTextureEnabled) {
                   if (!this._opacityTexture.isReadyOrNotBlocking()) return !1;
-                  (0, vU.$)(this._opacityTexture, pU, "OPACITY"), pU.OPACITYRGB = this._opacityTexture.getAlphaFromRGB
-                } else pU.OPACITY = !1;
-                if (this._reflectionTexture && UU.ReflectionTextureEnabled ? (pU.ROUGHNESS = this._roughness > 0, pU.REFLECTIONOVERALPHA = this._useReflectionOverAlpha) : (pU.ROUGHNESS = !1, pU.REFLECTIONOVERALPHA = !1), !(0, vU.X)(gU, this._reflectionTexture, pU)) return !1;
-                if (this._emissiveTexture && UU.EmissiveTextureEnabled) {
+                  (0, us.jb)(this._opacityTexture, Ys, "OPACITY"), Ys.OPACITYRGB = this._opacityTexture.getAlphaFromRGB
+                } else Ys.OPACITY = !1;
+                if (this._reflectionTexture && ss.ReflectionTextureEnabled ? (Ys.ROUGHNESS = this._roughness > 0, Ys.REFLECTIONOVERALPHA = this._useReflectionOverAlpha) : (Ys.ROUGHNESS = !1, Ys.REFLECTIONOVERALPHA = !1), !(0, us.db)(Gs, this._reflectionTexture, Ys)) return !1;
+                if (this._emissiveTexture && ss.EmissiveTextureEnabled) {
                   if (!this._emissiveTexture.isReadyOrNotBlocking()) return !1;
-                  (0, vU.$)(this._emissiveTexture, pU, "EMISSIVE")
-                } else pU.EMISSIVE = !1;
-                if (this._lightmapTexture && UU.LightmapTextureEnabled) {
+                  (0, us.jb)(this._emissiveTexture, Ys, "EMISSIVE")
+                } else Ys.EMISSIVE = !1;
+                if (this._lightmapTexture && ss.LightmapTextureEnabled) {
                   if (!this._lightmapTexture.isReadyOrNotBlocking()) return !1;
-                  (0, vU.$)(this._lightmapTexture, pU, "LIGHTMAP"), pU.USELIGHTMAPASSHADOWMAP = this._useLightmapAsShadowmap, pU.RGBDLIGHTMAP = this._lightmapTexture.isRGBD
-                } else pU.LIGHTMAP = !1;
-                if (this._specularTexture && UU.SpecularTextureEnabled) {
+                  (0, us.jb)(this._lightmapTexture, Ys, "LIGHTMAP"), Ys.USELIGHTMAPASSHADOWMAP = this._useLightmapAsShadowmap, Ys.RGBDLIGHTMAP = this._lightmapTexture.isRGBD
+                } else Ys.LIGHTMAP = !1;
+                if (this._specularTexture && ss.SpecularTextureEnabled) {
                   if (!this._specularTexture.isReadyOrNotBlocking()) return !1;
-                  (0, vU.$)(this._specularTexture, pU, "SPECULAR"), pU.GLOSSINESS = this._useGlossinessFromSpecularMapAlpha
-                } else pU.SPECULAR = !1;
-                if (gU.uL().getCaps().standardDerivatives && this._bumpTexture && UU.BumpTextureEnabled) {
+                  (0, us.jb)(this._specularTexture, Ys, "SPECULAR"), Ys.GLOSSINESS = this._useGlossinessFromSpecularMapAlpha
+                } else Ys.SPECULAR = !1;
+                if (Gs.IK().getCaps().standardDerivatives && this._bumpTexture && ss.BumpTextureEnabled) {
                   if (!this._bumpTexture.isReady()) return !1;
-                  (0, vU.$)(this._bumpTexture, pU, "BUMP"), pU.PARALLAX = this._useParallax, pU.PARALLAX_RHS = gU.useRightHandedSystem, pU.PARALLAXOCCLUSION = this._useParallaxOcclusion, pU.OBJECTSPACE_NORMALMAP = this._useObjectSpaceNormalMap
-                } else pU.BUMP = !1, pU.PARALLAX = !1, pU.PARALLAX_RHS = !1, pU.PARALLAXOCCLUSION = !1;
-                if (this._refractionTexture && UU.RefractionTextureEnabled) {
+                  (0, us.jb)(this._bumpTexture, Ys, "BUMP"), Ys.PARALLAX = this._useParallax, Ys.PARALLAX_RHS = Gs.useRightHandedSystem, Ys.PARALLAXOCCLUSION = this._useParallaxOcclusion, Ys.OBJECTSPACE_NORMALMAP = this._useObjectSpaceNormalMap
+                } else Ys.BUMP = !1, Ys.PARALLAX = !1, Ys.PARALLAX_RHS = !1, Ys.PARALLAXOCCLUSION = !1;
+                if (this._refractionTexture && ss.RefractionTextureEnabled) {
                   if (!this._refractionTexture.isReadyOrNotBlocking()) return !1;
-                  pU._needUVs = !0, pU.REFRACTION = !0, pU.REFRACTIONMAP_3D = this._refractionTexture.isCube, pU.RGBDREFRACTION = this._refractionTexture.isRGBD, pU.USE_LOCAL_REFRACTIONMAP_CUBIC = !!this._refractionTexture.boundingBoxSize
-                } else pU.REFRACTION = !1;
-                pU.TWOSIDEDLIGHTING = !this._backFaceCulling && this._twoSidedLighting
-              } else pU.DIFFUSE = !1, pU.AMBIENT = !1, pU.OPACITY = !1, pU.REFLECTION = !1, pU.EMISSIVE = !1, pU.LIGHTMAP = !1, pU.BUMP = !1, pU.REFRACTION = !1;
-              pU.ALPHAFROMDIFFUSE = this._shouldUseAlphaFromDiffuseTexture(), pU.EMISSIVEASILLUMINATION = this._useEmissiveAsIllumination, pU.LINKEMISSIVEWITHDIFFUSE = this._linkEmissiveWithDiffuse, pU.SPECULAROVERALPHA = this._useSpecularOverAlpha, pU.PREMULTIPLYALPHA = 7 === this.alphaMode || 8 === this.alphaMode, pU.ALPHATEST_AFTERALLALPHACOMPUTATIONS = null !== this.transparencyMode, pU.ALPHABLEND = null === this.transparencyMode || this.needAlphaBlendingForMesh(uU), pU.TEXTURE_REPETITION_MODE = nU.version > 1 || nU.isWebGPU ? this.textureRepetitionMode : 0
+                  Ys._needUVs = !0, Ys.REFRACTION = !0, Ys.REFRACTIONMAP_3D = this._refractionTexture.isCube, Ys.RGBDREFRACTION = this._refractionTexture.isRGBD, Ys.USE_LOCAL_REFRACTIONMAP_CUBIC = !!this._refractionTexture.boundingBoxSize
+                } else Ys.REFRACTION = !1;
+                Ys.TWOSIDEDLIGHTING = !this._backFaceCulling && this._twoSidedLighting
+              } else Ys.DIFFUSE = !1, Ys.AMBIENT = !1, Ys.OPACITY = !1, Ys.REFLECTION = !1, Ys.EMISSIVE = !1, Ys.LIGHTMAP = !1, Ys.BUMP = !1, Ys.REFRACTION = !1;
+              Ys.ALPHAFROMDIFFUSE = this._shouldUseAlphaFromDiffuseTexture(), Ys.EMISSIVEASILLUMINATION = this._useEmissiveAsIllumination, Ys.LINKEMISSIVEWITHDIFFUSE = this._linkEmissiveWithDiffuse, Ys.SPECULAROVERALPHA = this._useSpecularOverAlpha, Ys.PREMULTIPLYALPHA = 7 === this.alphaMode || 8 === this.alphaMode, Ys.ALPHATEST_AFTERALLALPHACOMPUTATIONS = null !== this.transparencyMode, Ys.ALPHABLEND = null === this.transparencyMode || this.needAlphaBlendingForMesh(ds), Ys.TEXTURE_REPETITION_MODE = Xs.version > 1 || Xs.isWebGPU ? this.textureRepetitionMode : 0
             }
-            if (this._eventInfo.isReadyForSubMesh = !0, this._eventInfo.defines = pU, this._eventInfo.subMesh = FU, this._callbackPluginEventIsReadyForSubMesh(this._eventInfo), !this._eventInfo.isReadyForSubMesh) return !1;
-            if (pU._areImageProcessingDirty && this._imageProcessingConfiguration) {
+            if (this._eventInfo.isReadyForSubMesh = !0, this._eventInfo.defines = Ys, this._eventInfo.subMesh = xs, this._callbackPluginEventIsReadyForSubMesh(this._eventInfo), !this._eventInfo.isReadyForSubMesh) return !1;
+            if (Ys._areImageProcessingDirty && this._imageProcessingConfiguration) {
               if (!this._imageProcessingConfiguration.isReady()) return !1;
-              this._imageProcessingConfiguration.prepareDefines(pU), pU.IS_REFLECTION_LINEAR = null != this.reflectionTexture && !this.reflectionTexture.gammaSpace, pU.IS_REFRACTION_LINEAR = null != this.refractionTexture && !this.refractionTexture.gammaSpace
+              this._imageProcessingConfiguration.prepareDefines(Ys), Ys.IS_REFLECTION_LINEAR = null != this.reflectionTexture && !this.reflectionTexture.gammaSpace, Ys.IS_REFRACTION_LINEAR = null != this.refractionTexture && !this.refractionTexture.gammaSpace
             }
-            if (pU._areFresnelDirty && (UU.FresnelEnabled ? (this._diffuseFresnelParameters || this._opacityFresnelParameters || this._emissiveFresnelParameters || this._refractionFresnelParameters || this._reflectionFresnelParameters) && (pU.DIFFUSEFRESNEL = this._diffuseFresnelParameters && this._diffuseFresnelParameters.isEnabled, pU.OPACITYFRESNEL = this._opacityFresnelParameters && this._opacityFresnelParameters.isEnabled, pU.REFLECTIONFRESNEL = this._reflectionFresnelParameters && this._reflectionFresnelParameters.isEnabled, pU.REFLECTIONFRESNELFROMSPECULAR = this._useReflectionFresnelFromSpecular, pU.REFRACTIONFRESNEL = this._refractionFresnelParameters && this._refractionFresnelParameters.isEnabled, pU.EMISSIVEFRESNEL = this._emissiveFresnelParameters && this._emissiveFresnelParameters.isEnabled, pU._needNormals = !0, pU.FRESNEL = !0) : pU.FRESNEL = !1), pU.AREALIGHTUSED || pU.CLUSTLIGHT_BATCH)
-              for (let UU = 0; UU < uU.lightSources.length; UU++)
-                if (!uU.lightSources[UU]._isReady()) return !1;
-            (0, vU.db)(uU, gU, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, this.needAlphaTestingForMesh(uU), pU, this._applyDecalMapAfterDetailMap, this._useVertexPulling, FU.getRenderingMesh(), this._isVertexOutputInvariant), (0, vU.V)(gU, nU, this, pU, tU, null, FU.getRenderingMesh().hasThinInstances), this._eventInfo.defines = pU, this._eventInfo.mesh = uU, this._callbackPluginEventPrepareDefinesBeforeAttributes(this._eventInfo), (0, vU.R)(uU, pU, !0, !0, !0), this._callbackPluginEventPrepareDefines(this._eventInfo);
-            let WU = !1;
-            if (pU.isDirty) {
-              const tU = pU._areLightsDisposed;
-              pU.markAsProcessed();
-              const aU = new eU.e;
-              pU.REFLECTION && aU.addFallback(0, "REFLECTION"), pU.SPECULAR && aU.addFallback(0, "SPECULAR"), pU.BUMP && aU.addFallback(0, "BUMP"), pU.PARALLAX && aU.addFallback(1, "PARALLAX"), pU.PARALLAX_RHS && aU.addFallback(1, "PARALLAX_RHS"), pU.PARALLAXOCCLUSION && aU.addFallback(0, "PARALLAXOCCLUSION"), pU.SPECULAROVERALPHA && aU.addFallback(0, "SPECULAROVERALPHA"), pU.FOG && aU.addFallback(1, "FOG"), pU.POINTSIZE && aU.addFallback(0, "POINTSIZE"), pU.LOGARITHMICDEPTH && aU.addFallback(0, "LOGARITHMICDEPTH"), (0, vU.y)(pU, aU, this._maxSimultaneousLights), pU.SPECULARTERM && aU.addFallback(0, "SPECULARTERM"), pU.DIFFUSEFRESNEL && aU.addFallback(1, "DIFFUSEFRESNEL"), pU.OPACITYFRESNEL && aU.addFallback(2, "OPACITYFRESNEL"), pU.REFLECTIONFRESNEL && aU.addFallback(3, "REFLECTIONFRESNEL"), pU.EMISSIVEFRESNEL && aU.addFallback(4, "EMISSIVEFRESNEL"), pU.FRESNEL && aU.addFallback(4, "FRESNEL"), pU.MULTIVIEW && aU.addFallback(0, "MULTIVIEW");
-              const AU = [NU.n.PositionKind];
-              pU.NORMAL && AU.push(NU.n.NormalKind), pU.TANGENT && AU.push(NU.n.TangentKind);
-              for (let UU = 1; UU <= 6; ++UU) pU["UV" + UU] && AU.push(`uv${1===UU?"":UU}`);
-              pU.VERTEXCOLOR && AU.push(NU.n.ColorKind), (0, vU.F)(AU, uU, pU, aU), (0, vU.J)(AU, pU), (0, vU.K)(AU, uU, pU), (0, vU.C)(AU, uU, pU);
-              let KU = "default";
-              const xU = ["world", "view", "viewProjection", "vEyePosition", "vLightsType", "vAmbientColor", "vDiffuseColor", "vSpecularColor", "vEmissiveColor", "visibility", "vFogInfos", "vFogColor", "pointSize", "vDiffuseInfos", "vAmbientInfos", "vOpacityInfos", "vEmissiveInfos", "vSpecularInfos", "vBumpInfos", "vLightmapInfos", "vRefractionInfos", "mBones", "diffuseMatrix", "ambientMatrix", "opacityMatrix", "emissiveMatrix", "specularMatrix", "bumpMatrix", "normalMatrix", "lightmapMatrix", "refractionMatrix", "diffuseLeftColor", "diffuseRightColor", "opacityParts", "reflectionLeftColor", "reflectionRightColor", "emissiveLeftColor", "emissiveRightColor", "refractionLeftColor", "refractionRightColor", "vRefractionPosition", "vRefractionSize", "logarithmicDepthConstant", "vTangentSpaceParams", "alphaCutOff", "boneTextureInfo", "morphTargetTextureInfo", "morphTargetTextureIndices", "cameraInfo", "vTextureRepetitionHexTilingParams"],
-                LU = ["diffuseSampler", "ambientSampler", "opacitySampler", "reflectionCubeSampler", "reflection2DSampler", "emissiveSampler", "specularSampler", "bumpSampler", "lightmapSampler", "refractionCubeSampler", "refraction2DSampler", "boneSampler", "morphTargets", "oitDepthSampler", "oitFrontColorSampler", "areaLightsLTC1Sampler", "areaLightsLTC2Sampler"];
-              (0, vU.tb)(xU, LU, !1);
-              const bU = ["Material", "Scene", "Mesh"],
-                iU = {
+            if (Ys._areFresnelDirty && (ss.FresnelEnabled ? (this._diffuseFresnelParameters || this._opacityFresnelParameters || this._emissiveFresnelParameters || this._refractionFresnelParameters || this._reflectionFresnelParameters) && (Ys.DIFFUSEFRESNEL = this._diffuseFresnelParameters && this._diffuseFresnelParameters.isEnabled, Ys.OPACITYFRESNEL = this._opacityFresnelParameters && this._opacityFresnelParameters.isEnabled, Ys.REFLECTIONFRESNEL = this._reflectionFresnelParameters && this._reflectionFresnelParameters.isEnabled, Ys.REFLECTIONFRESNELFROMSPECULAR = this._useReflectionFresnelFromSpecular, Ys.REFRACTIONFRESNEL = this._refractionFresnelParameters && this._refractionFresnelParameters.isEnabled, Ys.EMISSIVEFRESNEL = this._emissiveFresnelParameters && this._emissiveFresnelParameters.isEnabled, Ys._needNormals = !0, Ys.FRESNEL = !0) : Ys.FRESNEL = !1), Ys.AREALIGHTUSED || Ys.CLUSTLIGHT_BATCH)
+              for (let ss = 0; ss < ds.lightSources.length; ss++)
+                if (!ds.lightSources[ss]._isReady()) return !1;
+            (0, us.mb)(ds, Gs, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, this.needAlphaTestingForMesh(ds), Ys, this._applyDecalMapAfterDetailMap, this._useVertexPulling, xs.getRenderingMesh(), this._isVertexOutputInvariant), (0, us.$)(Gs, Xs, this, Ys, fs, null, xs.getRenderingMesh().hasThinInstances), this._eventInfo.defines = Ys, this._eventInfo.mesh = ds, this._callbackPluginEventPrepareDefinesBeforeAttributes(this._eventInfo), (0, us.Z)(ds, Ys, !0, !0, !0), this._callbackPluginEventPrepareDefines(this._eventInfo);
+            let Ks = !1;
+            if (Ys.isDirty) {
+              const fs = Ys._areLightsDisposed;
+              Ys.markAsProcessed();
+              const Bs = new Fs.c;
+              Ys.REFLECTION && Bs.addFallback(0, "REFLECTION"), Ys.SPECULAR && Bs.addFallback(0, "SPECULAR"), Ys.BUMP && Bs.addFallback(0, "BUMP"), Ys.PARALLAX && Bs.addFallback(1, "PARALLAX"), Ys.PARALLAX_RHS && Bs.addFallback(1, "PARALLAX_RHS"), Ys.PARALLAXOCCLUSION && Bs.addFallback(0, "PARALLAXOCCLUSION"), Ys.SPECULAROVERALPHA && Bs.addFallback(0, "SPECULAROVERALPHA"), Ys.FOG && Bs.addFallback(1, "FOG"), Ys.POINTSIZE && Bs.addFallback(0, "POINTSIZE"), Ys.LOGARITHMICDEPTH && Bs.addFallback(0, "LOGARITHMICDEPTH"), (0, us.K)(Ys, Bs, this._maxSimultaneousLights), Ys.SPECULARTERM && Bs.addFallback(0, "SPECULARTERM"), Ys.DIFFUSEFRESNEL && Bs.addFallback(1, "DIFFUSEFRESNEL"), Ys.OPACITYFRESNEL && Bs.addFallback(2, "OPACITYFRESNEL"), Ys.REFLECTIONFRESNEL && Bs.addFallback(3, "REFLECTIONFRESNEL"), Ys.EMISSIVEFRESNEL && Bs.addFallback(4, "EMISSIVEFRESNEL"), Ys.FRESNEL && Bs.addFallback(4, "FRESNEL"), Ys.MULTIVIEW && Bs.addFallback(0, "MULTIVIEW");
+              const qs = [rs.l.PositionKind];
+              Ys.NORMAL && qs.push(rs.l.NormalKind), Ys.TANGENT && qs.push(rs.l.TangentKind);
+              for (let ss = 1; ss <= 6; ++ss) Ys["UV" + ss] && qs.push(`uv${1===ss?"":ss}`);
+              Ys.VERTEXCOLOR && qs.push(rs.l.ColorKind), (0, us.Q)(qs, ds, Ys, Bs), (0, us.S)(qs, Ys), (0, us.W)(qs, ds, Ys), (0, us.M)(qs, ds, Ys);
+              let ws = "default";
+              const Ls = ["world", "view", "viewProjection", "vEyePosition", "vLightsType", "vAmbientColor", "vDiffuseColor", "vSpecularColor", "vEmissiveColor", "visibility", "vFogInfos", "vFogColor", "pointSize", "vDiffuseInfos", "vAmbientInfos", "vOpacityInfos", "vEmissiveInfos", "vSpecularInfos", "vBumpInfos", "vLightmapInfos", "vRefractionInfos", "mBones", "diffuseMatrix", "ambientMatrix", "opacityMatrix", "emissiveMatrix", "specularMatrix", "bumpMatrix", "normalMatrix", "lightmapMatrix", "refractionMatrix", "diffuseLeftColor", "diffuseRightColor", "opacityParts", "reflectionLeftColor", "reflectionRightColor", "emissiveLeftColor", "emissiveRightColor", "refractionLeftColor", "refractionRightColor", "vRefractionPosition", "vRefractionSize", "logarithmicDepthConstant", "vTangentSpaceParams", "alphaCutOff", "boneTextureInfo", "morphTargetTextureInfo", "morphTargetTextureIndices", "cameraInfo", "vTextureRepetitionHexTilingParams"],
+                Vs = ["diffuseSampler", "ambientSampler", "opacitySampler", "reflectionCubeSampler", "reflection2DSampler", "emissiveSampler", "specularSampler", "bumpSampler", "lightmapSampler", "refractionCubeSampler", "refraction2DSampler", "boneSampler", "morphTargets", "oitDepthSampler", "oitFrontColorSampler", "areaLightsLTC1Sampler", "areaLightsLTC2Sampler"];
+              (0, us.zb)(Ls, Vs, !1);
+              const is = ["Material", "Scene", "Mesh"],
+                gs = {
                   maxSimultaneousLights: this._maxSimultaneousLights,
-                  maxSimultaneousMorphTargets: pU.NUM_MORPH_INFLUENCERS
+                  maxSimultaneousMorphTargets: Ys.NUM_MORPH_INFLUENCERS
                 };
-              if (this._eventInfo.fallbacks = aU, this._eventInfo.fallbackRank = 0, this._eventInfo.defines = pU, this._eventInfo.uniforms = xU, this._eventInfo.attributes = AU, this._eventInfo.samplers = LU, this._eventInfo.uniformBuffersNames = bU, this._eventInfo.customCode = void 0, this._eventInfo.mesh = uU, this._eventInfo.indexParameters = iU, this._callbackPluginEventGeneric(128, this._eventInfo), GU.d.AddUniformsAndSamplers(xU, LU), dU.d.AddUniforms(xU), dU.d.AddSamplers(LU), oU.e && (oU.e.PrepareUniforms(xU, pU), oU.e.PrepareSamplers(LU, pU)), (0, vU.vb)({
-                  uniformsNames: xU,
-                  uniformBuffersNames: bU,
-                  samplers: LU,
-                  defines: pU,
+              if (this._eventInfo.fallbacks = Bs, this._eventInfo.fallbackRank = 0, this._eventInfo.defines = Ys, this._eventInfo.uniforms = Ls, this._eventInfo.attributes = qs, this._eventInfo.samplers = Vs, this._eventInfo.uniformBuffersNames = is, this._eventInfo.customCode = void 0, this._eventInfo.mesh = ds, this._eventInfo.indexParameters = gs, this._callbackPluginEventGeneric(128, this._eventInfo), Rs.b.AddUniformsAndSamplers(Ls, Vs), Es.c.AddUniforms(Ls), Es.c.AddSamplers(Vs), Ns.e && (Ns.e.PrepareUniforms(Ls, Ys), Ns.e.PrepareSamplers(Vs, Ys)), (0, us.Ab)({
+                  uniformsNames: Ls,
+                  uniformBuffersNames: is,
+                  samplers: Vs,
+                  defines: Ys,
                   maxSimultaneousLights: this._maxSimultaneousLights,
                   shaderLanguage: this._shaderLanguage
-                }), (0, qU.e)(xU), this._useVertexPulling) {
-                const UU = FU.getRenderingMesh(),
-                  uU = UU?.geometry;
-                uU && (this._vertexPullingMetadata = (0, CU.e)(uU), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((UU, uU) => {
-                  xU.push(`vp_${uU}_info`)
+                }), (0, Os.e)(Ls), this._useVertexPulling) {
+                const ss = xs.getRenderingMesh(),
+                  ds = ss?.geometry;
+                ds && (this._vertexPullingMetadata = (0, ps.f)(ds), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((ss, ds) => {
+                  Ls.push(`vp_${ds}_info`)
                 })))
               } else this._vertexPullingMetadata = null;
-              const sU = {};
-              this.customShaderNameResolve && (KU = this.customShaderNameResolve(KU, xU, bU, LU, pU, AU, sU));
-              const PU = pU.toString(),
-                hU = FU.effect,
-                EU = gU.uL().createEffect(KU, {
-                  attributes: AU,
-                  uniformsNames: xU,
-                  uniformBuffersNames: bU,
-                  samplers: LU,
-                  defines: PU,
-                  fallbacks: aU,
+              const es = {};
+              this.customShaderNameResolve && (ws = this.customShaderNameResolve(ws, Ls, is, Vs, Ys, qs, es));
+              const Ss = Ys.toString(),
+                bs = xs.effect,
+                Ws = Gs.IK().createEffect(ws, {
+                  attributes: qs,
+                  uniformsNames: Ls,
+                  uniformBuffersNames: is,
+                  samplers: Vs,
+                  defines: Ss,
+                  fallbacks: Bs,
                   onCompiled: this.onCompiled,
                   onError: this.onError,
-                  indexParameters: iU,
-                  processFinalCode: sU.processFinalCode,
+                  indexParameters: gs,
+                  processFinalCode: es.processFinalCode,
                   processCodeAfterIncludes: this._eventInfo.customCode,
-                  multiTarget: pU.PREPASS,
+                  multiTarget: Ys.PREPASS,
                   shaderLanguage: this._shaderLanguage,
-                  extraInitializationsAsync: UU._ShaderLoader.getLoadCallback(this._shaderLanguage)
-                }, nU);
-              if (this._eventInfo.customCode = void 0, EU)
-                if (this._onEffectCreatedObservable && (zU.effect = EU, zU.subMesh = FU, this._onEffectCreatedObservable.notifyObservers(zU)), this.allowShaderHotSwapping && hU && !EU.isReady()) {
-                  if (pU.markAsUnprocessed(), WU = this.isFrozen, tU) return pU._areLightsDisposed = !0, !1
-                } else gU.resetCachedMaterial(), FU.setEffect(EU, pU, this._materialContext)
+                  extraInitializationsAsync: ss._ShaderLoader.getLoadCallback(this._shaderLanguage)
+                }, Xs);
+              if (this._eventInfo.customCode = void 0, Ws)
+                if (this._onEffectCreatedObservable && (vs.effect = Ws, vs.subMesh = xs, this._onEffectCreatedObservable.notifyObservers(vs)), this.allowShaderHotSwapping && bs && !Ws.isReady()) {
+                  if (Ys.markAsUnprocessed(), Ks = this.isFrozen, fs) return Ys._areLightsDisposed = !0, !1
+                } else Gs.resetCachedMaterial(), xs.setEffect(Ws, Ys, this._materialContext)
             }
-            return !(!FU.effect || !FU.effect.isReady()) && (pU._renderId = gU.getRenderId(), aU._wasPreviouslyReady = !WU, aU._wasPreviouslyUsingInstances = tU, this._checkScenePerformancePriority(), !0)
+            return !(!xs.effect || !xs.effect.isReady()) && (Ys._renderId = Gs.getRenderId(), Bs._wasPreviouslyReady = !Ks, Bs._wasPreviouslyUsingInstances = fs, this._checkScenePerformancePriority(), !0)
           }
           buildUniformLayout() {
-            const UU = this._uniformBuffer;
-            UU.addUniform("diffuseLeftColor", 4), UU.addUniform("diffuseRightColor", 4), UU.addUniform("opacityParts", 4), UU.addUniform("reflectionLeftColor", 4), UU.addUniform("reflectionRightColor", 4), UU.addUniform("refractionLeftColor", 4), UU.addUniform("refractionRightColor", 4), UU.addUniform("emissiveLeftColor", 4), UU.addUniform("emissiveRightColor", 4), UU.addUniform("vDiffuseInfos", 2), UU.addUniform("vAmbientInfos", 2), UU.addUniform("vOpacityInfos", 2), UU.addUniform("vEmissiveInfos", 2), UU.addUniform("vLightmapInfos", 2), UU.addUniform("vSpecularInfos", 2), UU.addUniform("vBumpInfos", 3), UU.addUniform("diffuseMatrix", 16), UU.addUniform("ambientMatrix", 16), UU.addUniform("opacityMatrix", 16), UU.addUniform("emissiveMatrix", 16), UU.addUniform("lightmapMatrix", 16), UU.addUniform("specularMatrix", 16), UU.addUniform("bumpMatrix", 16), UU.addUniform("vTangentSpaceParams", 2), UU.addUniform("pointSize", 1), UU.addUniform("alphaCutOff", 1), UU.addUniform("refractionMatrix", 16), UU.addUniform("vRefractionInfos", 4), UU.addUniform("vRefractionPosition", 3), UU.addUniform("vRefractionSize", 3), UU.addUniform("vSpecularColor", 4), UU.addUniform("vEmissiveColor", 3), UU.addUniform("vDiffuseColor", 4), UU.addUniform("vAmbientColor", 3), UU.addUniform("cameraInfo", 4), UU.addUniform("vTextureRepetitionHexTilingParams", 4), (0, vU.pb)(UU, !1, !0), super.buildUniformLayout()
+            const ss = this._uniformBuffer;
+            ss.addUniform("diffuseLeftColor", 4), ss.addUniform("diffuseRightColor", 4), ss.addUniform("opacityParts", 4), ss.addUniform("reflectionLeftColor", 4), ss.addUniform("reflectionRightColor", 4), ss.addUniform("refractionLeftColor", 4), ss.addUniform("refractionRightColor", 4), ss.addUniform("emissiveLeftColor", 4), ss.addUniform("emissiveRightColor", 4), ss.addUniform("vDiffuseInfos", 2), ss.addUniform("vAmbientInfos", 2), ss.addUniform("vOpacityInfos", 2), ss.addUniform("vEmissiveInfos", 2), ss.addUniform("vLightmapInfos", 2), ss.addUniform("vSpecularInfos", 2), ss.addUniform("vBumpInfos", 3), ss.addUniform("diffuseMatrix", 16), ss.addUniform("ambientMatrix", 16), ss.addUniform("opacityMatrix", 16), ss.addUniform("emissiveMatrix", 16), ss.addUniform("lightmapMatrix", 16), ss.addUniform("specularMatrix", 16), ss.addUniform("bumpMatrix", 16), ss.addUniform("vTangentSpaceParams", 2), ss.addUniform("pointSize", 1), ss.addUniform("alphaCutOff", 1), ss.addUniform("refractionMatrix", 16), ss.addUniform("vRefractionInfos", 4), ss.addUniform("vRefractionPosition", 3), ss.addUniform("vRefractionSize", 3), ss.addUniform("vSpecularColor", 4), ss.addUniform("vEmissiveColor", 3), ss.addUniform("vDiffuseColor", 4), ss.addUniform("vAmbientColor", 3), ss.addUniform("cameraInfo", 4), ss.addUniform("vTextureRepetitionHexTilingParams", 4), (0, us.vb)(ss, !1, !0), super.buildUniformLayout()
           }
-          bindForSubMesh(uU, FU, tU) {
-            const aU = this.vY(),
-              gU = tU.materialDefines;
-            if (!gU) return;
-            const NU = tU.effect;
-            if (!NU) return;
-            this._activeEffect = NU, FU.getMeshUniformBuffer().bindToEffect(NU, "Mesh"), FU.transferToEffect(uU), this._uniformBuffer.bindToEffect(NU, "Material"), this.prePassConfiguration.bindForSubMesh(this._activeEffect, aU, FU, uU, this.isFrozen), GU.d.Bind(aU.uL().currentRenderPassId, this._activeEffect, FU, uU, this);
-            const dU = aU.activeCamera;
-            dU ? this._uniformBuffer.updateFloat4("cameraInfo", dU.minZ, dU.maxZ, 0, 0) : this._uniformBuffer.updateFloat4("cameraInfo", 0, 0, 0, 0);
-            const AU = this.textureRepetitionHexTilingParams;
-            this._uniformBuffer.updateFloat4("vTextureRepetitionHexTilingParams", AU[0], AU[1], AU[2], AU[3]), this._eventInfo.subMesh = tU, this._callbackPluginEventHardBindForSubMesh(this._eventInfo), gU.OBJECTSPACE_NORMALMAP && (uU.toNormalMatrix(this._normalMatrix), this.bindOnlyNormalMatrix(this._normalMatrix));
-            const oU = this._mustRebind(aU, NU, tU, FU.visibility),
-              WU = aU.uL()._features.needToAlwaysBindUniformBuffers;
-            (0, vU.d)(FU, NU), this._vertexPullingMetadata && (0, CU.b)(NU, this._vertexPullingMetadata);
-            const KU = this._uniformBuffer;
-            if (oU) {
-              if (this.bindViewProjection(NU), !KU.useUbo || !this.isFrozen || !KU.isSync || tU._drawWrapper._forceRebindOnNextCall) {
-                if (UU.FresnelEnabled && gU.FRESNEL) {
-                  if (this.diffuseFresnelParameters && this.diffuseFresnelParameters.isEnabled && (KU.updateColor4("diffuseLeftColor", this.diffuseFresnelParameters.leftColor, this.diffuseFresnelParameters.power), KU.updateColor4("diffuseRightColor", this.diffuseFresnelParameters.rightColor, this.diffuseFresnelParameters.bias)), this.opacityFresnelParameters && this.opacityFresnelParameters.isEnabled) {
-                    const UU = nU.g.Color3[0];
-                    UU.set(this.opacityFresnelParameters.leftColor.toLuminance(), this.opacityFresnelParameters.rightColor.toLuminance(), this.opacityFresnelParameters.bias), KU.updateColor4("opacityParts", UU, this.opacityFresnelParameters.power)
+          bindForSubMesh(ds, xs, fs) {
+            const Bs = this.x_(),
+              Gs = fs.materialDefines;
+            if (!Gs) return;
+            const rs = fs.effect;
+            if (!rs) return;
+            this._activeEffect = rs, xs.getMeshUniformBuffer().bindToEffect(rs, "Mesh"), xs.transferToEffect(ds), this._uniformBuffer.bindToEffect(rs, "Material"), this.prePassConfiguration.bindForSubMesh(this._activeEffect, Bs, xs, ds, this.isFrozen), Rs.b.Bind(Bs.IK().currentRenderPassId, this._activeEffect, xs, ds, this);
+            const Es = Bs.activeCamera;
+            Es ? this._uniformBuffer.updateFloat4("cameraInfo", Es.minZ, Es.maxZ, 0, 0) : this._uniformBuffer.updateFloat4("cameraInfo", 0, 0, 0, 0);
+            const qs = this.textureRepetitionHexTilingParams;
+            this._uniformBuffer.updateFloat4("vTextureRepetitionHexTilingParams", qs[0], qs[1], qs[2], qs[3]), this._eventInfo.subMesh = fs, this._callbackPluginEventHardBindForSubMesh(this._eventInfo), Gs.OBJECTSPACE_NORMALMAP && (ds.toNormalMatrix(this._normalMatrix), this.bindOnlyNormalMatrix(this._normalMatrix));
+            const Ns = this._mustRebind(Bs, rs, fs, xs.visibility),
+              Ks = Bs.IK()._features.needToAlwaysBindUniformBuffers;
+            (0, us.i)(xs, rs), this._vertexPullingMetadata && (0, ps.b)(rs, this._vertexPullingMetadata);
+            const ws = this._uniformBuffer;
+            if (Ns) {
+              if (this.bindViewProjection(rs), !ws.useUbo || !this.isFrozen || !ws.isSync || fs._drawWrapper._forceRebindOnNextCall) {
+                if (ss.FresnelEnabled && Gs.FRESNEL) {
+                  if (this.diffuseFresnelParameters && this.diffuseFresnelParameters.isEnabled && (ws.updateColor4("diffuseLeftColor", this.diffuseFresnelParameters.leftColor, this.diffuseFresnelParameters.power), ws.updateColor4("diffuseRightColor", this.diffuseFresnelParameters.rightColor, this.diffuseFresnelParameters.bias)), this.opacityFresnelParameters && this.opacityFresnelParameters.isEnabled) {
+                    const ss = Xs.k.Color3[0];
+                    ss.set(this.opacityFresnelParameters.leftColor.toLuminance(), this.opacityFresnelParameters.rightColor.toLuminance(), this.opacityFresnelParameters.bias), ws.updateColor4("opacityParts", ss, this.opacityFresnelParameters.power)
                   }
-                  this.reflectionFresnelParameters && this.reflectionFresnelParameters.isEnabled && (KU.updateColor4("reflectionLeftColor", this.reflectionFresnelParameters.leftColor, this.reflectionFresnelParameters.power), KU.updateColor4("reflectionRightColor", this.reflectionFresnelParameters.rightColor, this.reflectionFresnelParameters.bias)), this.refractionFresnelParameters && this.refractionFresnelParameters.isEnabled && (KU.updateColor4("refractionLeftColor", this.refractionFresnelParameters.leftColor, this.refractionFresnelParameters.power), KU.updateColor4("refractionRightColor", this.refractionFresnelParameters.rightColor, this.refractionFresnelParameters.bias)), this.emissiveFresnelParameters && this.emissiveFresnelParameters.isEnabled && (KU.updateColor4("emissiveLeftColor", this.emissiveFresnelParameters.leftColor, this.emissiveFresnelParameters.power), KU.updateColor4("emissiveRightColor", this.emissiveFresnelParameters.rightColor, this.emissiveFresnelParameters.bias))
+                  this.reflectionFresnelParameters && this.reflectionFresnelParameters.isEnabled && (ws.updateColor4("reflectionLeftColor", this.reflectionFresnelParameters.leftColor, this.reflectionFresnelParameters.power), ws.updateColor4("reflectionRightColor", this.reflectionFresnelParameters.rightColor, this.reflectionFresnelParameters.bias)), this.refractionFresnelParameters && this.refractionFresnelParameters.isEnabled && (ws.updateColor4("refractionLeftColor", this.refractionFresnelParameters.leftColor, this.refractionFresnelParameters.power), ws.updateColor4("refractionRightColor", this.refractionFresnelParameters.rightColor, this.refractionFresnelParameters.bias)), this.emissiveFresnelParameters && this.emissiveFresnelParameters.isEnabled && (ws.updateColor4("emissiveLeftColor", this.emissiveFresnelParameters.leftColor, this.emissiveFresnelParameters.power), ws.updateColor4("emissiveRightColor", this.emissiveFresnelParameters.rightColor, this.emissiveFresnelParameters.bias))
                 }
-                if (gU.ALPHATEST && KU.updateFloat("alphaCutOff", this.alphaCutOff), aU.texturesEnabled && (this._diffuseTexture && UU.DiffuseTextureEnabled && (KU.updateFloat2("vDiffuseInfos", this._diffuseTexture.coordinatesIndex, this._diffuseTexture.level), (0, vU.x)(this._diffuseTexture, KU, "diffuse")), this._ambientTexture && UU.AmbientTextureEnabled && (KU.updateFloat2("vAmbientInfos", this._ambientTexture.coordinatesIndex, this._ambientTexture.level), (0, vU.x)(this._ambientTexture, KU, "ambient")), this._opacityTexture && UU.OpacityTextureEnabled && (KU.updateFloat2("vOpacityInfos", this._opacityTexture.coordinatesIndex, this._opacityTexture.level), (0, vU.x)(this._opacityTexture, KU, "opacity")), (0, vU.h)(aU, gU, KU, nU.c.White(), this._reflectionTexture, !1, !1, !0, !1, !1, !1, this.roughness), this._reflectionTexture && UU.ReflectionTextureEnabled || KU.updateFloat2("vReflectionInfos", 0, this.roughness), this._emissiveTexture && UU.EmissiveTextureEnabled && (KU.updateFloat2("vEmissiveInfos", this._emissiveTexture.coordinatesIndex, this._emissiveTexture.level), (0, vU.x)(this._emissiveTexture, KU, "emissive")), this._lightmapTexture && UU.LightmapTextureEnabled && (KU.updateFloat2("vLightmapInfos", this._lightmapTexture.coordinatesIndex, this._lightmapTexture.level), (0, vU.x)(this._lightmapTexture, KU, "lightmap")), this._specularTexture && UU.SpecularTextureEnabled && (KU.updateFloat2("vSpecularInfos", this._specularTexture.coordinatesIndex, this._specularTexture.level), (0, vU.x)(this._specularTexture, KU, "specular")), this._bumpTexture && aU.uL().getCaps().standardDerivatives && UU.BumpTextureEnabled && (KU.updateFloat3("vBumpInfos", this._bumpTexture.coordinatesIndex, 1 / this._bumpTexture.level, this.parallaxScaleBias), (0, vU.x)(this._bumpTexture, KU, "bump"), aU._mirroredCameraPosition ? KU.updateFloat2("vTangentSpaceParams", this._invertNormalMapX ? 1 : -1, this._invertNormalMapY ? 1 : -1) : KU.updateFloat2("vTangentSpaceParams", this._invertNormalMapX ? -1 : 1, this._invertNormalMapY ? -1 : 1)), this._refractionTexture && UU.RefractionTextureEnabled)) {
-                  let UU = 1;
-                  if (this._refractionTexture.isCube || (KU.cFU("refractionMatrix", this._refractionTexture.getReflectionTextureMatrix()), this._refractionTexture.depth && (UU = this._refractionTexture.depth)), KU.updateFloat4("vRefractionInfos", this._refractionTexture.level, this.indexOfRefraction, UU, this.invertRefractionY ? -1 : 1), this._refractionTexture.boundingBoxSize) {
-                    const UU = this._refractionTexture;
-                    KU.updateVector3("vRefractionPosition", UU.boundingBoxPosition), KU.updateVector3("vRefractionSize", UU.boundingBoxSize)
+                if (Gs.ALPHATEST && ws.updateFloat("alphaCutOff", this.alphaCutOff), Bs.texturesEnabled && (this._diffuseTexture && ss.DiffuseTextureEnabled && (ws.updateFloat2("vDiffuseInfos", this._diffuseTexture.coordinatesIndex, this._diffuseTexture.level), (0, us.H)(this._diffuseTexture, ws, "diffuse")), this._ambientTexture && ss.AmbientTextureEnabled && (ws.updateFloat2("vAmbientInfos", this._ambientTexture.coordinatesIndex, this._ambientTexture.level), (0, us.H)(this._ambientTexture, ws, "ambient")), this._opacityTexture && ss.OpacityTextureEnabled && (ws.updateFloat2("vOpacityInfos", this._opacityTexture.coordinatesIndex, this._opacityTexture.level), (0, us.H)(this._opacityTexture, ws, "opacity")), (0, us.p)(Bs, Gs, ws, Xs.c.White(), this._reflectionTexture, !1, !1, !0, !1, !1, !1, this.roughness), this._reflectionTexture && ss.ReflectionTextureEnabled || ws.updateFloat2("vReflectionInfos", 0, this.roughness), this._emissiveTexture && ss.EmissiveTextureEnabled && (ws.updateFloat2("vEmissiveInfos", this._emissiveTexture.coordinatesIndex, this._emissiveTexture.level), (0, us.H)(this._emissiveTexture, ws, "emissive")), this._lightmapTexture && ss.LightmapTextureEnabled && (ws.updateFloat2("vLightmapInfos", this._lightmapTexture.coordinatesIndex, this._lightmapTexture.level), (0, us.H)(this._lightmapTexture, ws, "lightmap")), this._specularTexture && ss.SpecularTextureEnabled && (ws.updateFloat2("vSpecularInfos", this._specularTexture.coordinatesIndex, this._specularTexture.level), (0, us.H)(this._specularTexture, ws, "specular")), this._bumpTexture && Bs.IK().getCaps().standardDerivatives && ss.BumpTextureEnabled && (ws.updateFloat3("vBumpInfos", this._bumpTexture.coordinatesIndex, 1 / this._bumpTexture.level, this.parallaxScaleBias), (0, us.H)(this._bumpTexture, ws, "bump"), Bs._mirroredCameraPosition ? ws.updateFloat2("vTangentSpaceParams", this._invertNormalMapX ? 1 : -1, this._invertNormalMapY ? 1 : -1) : ws.updateFloat2("vTangentSpaceParams", this._invertNormalMapX ? -1 : 1, this._invertNormalMapY ? -1 : 1)), this._refractionTexture && ss.RefractionTextureEnabled)) {
+                  let ss = 1;
+                  if (this._refractionTexture.isCube || (ws.Qxs("refractionMatrix", this._refractionTexture.getReflectionTextureMatrix()), this._refractionTexture.depth && (ss = this._refractionTexture.depth)), ws.updateFloat4("vRefractionInfos", this._refractionTexture.level, this.indexOfRefraction, ss, this.invertRefractionY ? -1 : 1), this._refractionTexture.boundingBoxSize) {
+                    const ss = this._refractionTexture;
+                    ws.updateVector3("vRefractionPosition", ss.boundingBoxPosition), ws.updateVector3("vRefractionSize", ss.boundingBoxSize)
                   }
                 }
-                this.pointsCloud && KU.updateFloat("pointSize", this.pointSize), KU.updateColor4("vSpecularColor", this.specularColor, this.specularPower), KU.updateColor3("vEmissiveColor", UU.EmissiveTextureEnabled ? this.emissiveColor : nU.c.BlackReadOnly), KU.updateColor4("vDiffuseColor", this.diffuseColor, this.alpha), aU.ambientColor.multiplyToRef(this.ambientColor, this._globalAmbientColor), KU.updateColor3("vAmbientColor", this._globalAmbientColor)
+                this.pointsCloud && ws.updateFloat("pointSize", this.pointSize), ws.updateColor4("vSpecularColor", this.specularColor, this.specularPower), ws.updateColor3("vEmissiveColor", ss.EmissiveTextureEnabled ? this.emissiveColor : Xs.c.BlackReadOnly), ws.updateColor4("vDiffuseColor", this.diffuseColor, this.alpha), Bs.ambientColor.multiplyToRef(this.ambientColor, this._globalAmbientColor), ws.updateColor3("vAmbientColor", this._globalAmbientColor)
               }
-              aU.texturesEnabled && (this._diffuseTexture && UU.DiffuseTextureEnabled && NU.setTexture("diffuseSampler", this._diffuseTexture), this._ambientTexture && UU.AmbientTextureEnabled && NU.setTexture("ambientSampler", this._ambientTexture), this._opacityTexture && UU.OpacityTextureEnabled && NU.setTexture("opacitySampler", this._opacityTexture), this._reflectionTexture && UU.ReflectionTextureEnabled && (this._reflectionTexture.isCube ? NU.setTexture("reflectionCubeSampler", this._reflectionTexture) : NU.setTexture("reflection2DSampler", this._reflectionTexture)), this._emissiveTexture && UU.EmissiveTextureEnabled && NU.setTexture("emissiveSampler", this._emissiveTexture), this._lightmapTexture && UU.LightmapTextureEnabled && NU.setTexture("lightmapSampler", this._lightmapTexture), this._specularTexture && UU.SpecularTextureEnabled && NU.setTexture("specularSampler", this._specularTexture), this._bumpTexture && aU.uL().getCaps().standardDerivatives && UU.BumpTextureEnabled && NU.setTexture("bumpSampler", this._bumpTexture), this._refractionTexture && UU.RefractionTextureEnabled && (this._refractionTexture.isCube ? NU.setTexture("refractionCubeSampler", this._refractionTexture) : NU.setTexture("refraction2DSampler", this._refractionTexture))), this.vY().useOrderIndependentTransparency && this.needAlphaBlendingForMesh(FU) && this.vY().depthPeelingRenderer.bind(NU), this._eventInfo.subMesh = tU, this._callbackPluginEventBindForSubMesh(this._eventInfo), (0, qU.g)(NU, this, aU), this.bindEyePosition(NU)
-            } else WU && (this._needToBindSceneUbo = !0);
-            !oU && this.isFrozen && !WU || !aU.lightsEnabled || this._disableLighting || (0, vU.m)(aU, FU, NU, gU, this._maxSimultaneousLights), !oU && this.isFrozen || ((aU.fogEnabled && FU.applyFog && aU.fogMode !== pU.g.FOGMODE_NONE || this._reflectionTexture || this._refractionTexture || FU.receiveShadows || gU.PREPASS || gU.CLUSTLIGHT_BATCH) && this.bindView(NU), (0, vU.e)(aU, FU, NU), gU.NUM_MORPH_INFLUENCERS && (0, vU.r)(FU, NU), gU.BAKED_VERTEX_ANIMATION_TEXTURE && FU.bakedVertexAnimationManager?.bind(NU, gU.INSTANCES), this.useLogarithmicDepth && (0, vU.p)(gU, NU, aU), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(this._activeEffect)), this._afterBind(FU, this._activeEffect, tU), KU.update()
+              Bs.texturesEnabled && (this._diffuseTexture && ss.DiffuseTextureEnabled && rs.setTexture("diffuseSampler", this._diffuseTexture), this._ambientTexture && ss.AmbientTextureEnabled && rs.setTexture("ambientSampler", this._ambientTexture), this._opacityTexture && ss.OpacityTextureEnabled && rs.setTexture("opacitySampler", this._opacityTexture), this._reflectionTexture && ss.ReflectionTextureEnabled && (this._reflectionTexture.isCube ? rs.setTexture("reflectionCubeSampler", this._reflectionTexture) : rs.setTexture("reflection2DSampler", this._reflectionTexture)), this._emissiveTexture && ss.EmissiveTextureEnabled && rs.setTexture("emissiveSampler", this._emissiveTexture), this._lightmapTexture && ss.LightmapTextureEnabled && rs.setTexture("lightmapSampler", this._lightmapTexture), this._specularTexture && ss.SpecularTextureEnabled && rs.setTexture("specularSampler", this._specularTexture), this._bumpTexture && Bs.IK().getCaps().standardDerivatives && ss.BumpTextureEnabled && rs.setTexture("bumpSampler", this._bumpTexture), this._refractionTexture && ss.RefractionTextureEnabled && (this._refractionTexture.isCube ? rs.setTexture("refractionCubeSampler", this._refractionTexture) : rs.setTexture("refraction2DSampler", this._refractionTexture))), this.x_().useOrderIndependentTransparency && this.needAlphaBlendingForMesh(xs) && this.x_().depthPeelingRenderer.bind(rs), this._eventInfo.subMesh = fs, this._callbackPluginEventBindForSubMesh(this._eventInfo), (0, Os.f)(rs, this, Bs), this.bindEyePosition(rs)
+            } else Ks && (this._needToBindSceneUbo = !0);
+            !Ns && this.isFrozen && !Ks || !Bs.lightsEnabled || this._disableLighting || (0, us.v)(Bs, xs, rs, Gs, this._maxSimultaneousLights), !Ns && this.isFrozen || ((Bs.fogEnabled && xs.applyFog && Bs.fogMode !== Ys.h.FOGMODE_NONE || this._reflectionTexture || this._refractionTexture || xs.receiveShadows || Gs.PREPASS || Gs.CLUSTLIGHT_BATCH) && this.bindView(rs), (0, us.l)(Bs, xs, rs), Gs.NUM_MORPH_INFLUENCERS && (0, us.A)(xs, rs), Gs.BAKED_VERTEX_ANIMATION_TEXTURE && xs.bakedVertexAnimationManager?.bind(rs, Gs.INSTANCES), this.useLogarithmicDepth && (0, us.z)(Gs, rs, Bs), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(this._activeEffect)), this._afterBind(xs, this._activeEffect, fs), ws.update()
           }
-          _canBindRunFollower(uU, FU, tU, aU, gU) {
-            const pU = uU.prePassRenderer;
-            return this.isFrozen && this._storeEffectOnSubMeshes && this._uniformBufferLayoutBuilt && !this._needToBindSceneUbo && this.isReadyForSubMesh === UU.prototype.isReadyForSubMesh && this.bindForSubMesh === UU.prototype.bindForSubMesh && this._mustRebind === xU.e.prototype._mustRebind && !(!this.backFaceCulling && this.separateCullingPass) && !(this.pluginManager && 0 !== this.pluginManager._activePluginsForExtraEvents.length) && !this._vertexPullingMetadata && !FU._features.needToAlwaysBindUniformBuffers && !(pU && pU.enabled && pU.currentRTisSceneRT) && !GU.d._Configurations[FU.currentRenderPassId] && !aU.materialDefines?.OBJECTSPACE_NORMALMAP && !tU.skeleton && !gU._bonesComputationForcedToCPU
+          _canBindRunFollower(ds, xs, fs, Bs, Gs) {
+            const Ys = ds.prePassRenderer;
+            return this.isFrozen && this._storeEffectOnSubMeshes && this._uniformBufferLayoutBuilt && !this._needToBindSceneUbo && this.isReadyForSubMesh === ss.prototype.isReadyForSubMesh && this.bindForSubMesh === ss.prototype.bindForSubMesh && this._mustRebind === Ls.d.prototype._mustRebind && !(!this.backFaceCulling && this.separateCullingPass) && !(this.pluginManager && 0 !== this.pluginManager._activePluginsForExtraEvents.length) && !this._vertexPullingMetadata && !xs._features.needToAlwaysBindUniformBuffers && !(Ys && Ys.enabled && Ys.currentRTisSceneRT) && !Rs.b._Configurations[xs.currentRenderPassId] && !Bs.materialDefines?.OBJECTSPACE_NORMALMAP && !fs.skeleton && !Gs._bonesComputationForcedToCPU
           }
-          _bindRunFollower(UU, uU, FU, tU) {
-            this._activeEffect = tU, uU.getMeshUniformBuffer().bindToEffect(tU, "Mesh"), uU.transferToEffect(UU);
-            const aU = this._uniformBuffer;
-            aU.bindToEffect(tU, "Material");
-            const gU = this._scene.activeCamera;
-            gU ? aU.updateFloat4("cameraInfo", gU.minZ, gU.maxZ, 0, 0) : aU.updateFloat4("cameraInfo", 0, 0, 0, 0);
-            const pU = this.textureRepetitionHexTilingParams;
-            aU.updateFloat4("vTextureRepetitionHexTilingParams", pU[0], pU[1], pU[2], pU[3]), this._afterBind(uU, tU, FU), aU.update()
+          _bindRunFollower(ss, ds, xs, fs) {
+            this._activeEffect = fs, ds.getMeshUniformBuffer().bindToEffect(fs, "Mesh"), ds.transferToEffect(ss);
+            const Bs = this._uniformBuffer;
+            Bs.bindToEffect(fs, "Material");
+            const Gs = this._scene.activeCamera;
+            Gs ? Bs.updateFloat4("cameraInfo", Gs.minZ, Gs.maxZ, 0, 0) : Bs.updateFloat4("cameraInfo", 0, 0, 0, 0);
+            const Ys = this.textureRepetitionHexTilingParams;
+            Bs.updateFloat4("vTextureRepetitionHexTilingParams", Ys[0], Ys[1], Ys[2], Ys[3]), this._afterBind(ds, fs, xs), Bs.update()
           }
           getAnimatables() {
-            const UU = super.getAnimatables();
-            return this._diffuseTexture && this._diffuseTexture.animations && this._diffuseTexture.animations.length > 0 && UU.push(this._diffuseTexture), this._ambientTexture && this._ambientTexture.animations && this._ambientTexture.animations.length > 0 && UU.push(this._ambientTexture), this._opacityTexture && this._opacityTexture.animations && this._opacityTexture.animations.length > 0 && UU.push(this._opacityTexture), this._reflectionTexture && this._reflectionTexture.animations && this._reflectionTexture.animations.length > 0 && UU.push(this._reflectionTexture), this._emissiveTexture && this._emissiveTexture.animations && this._emissiveTexture.animations.length > 0 && UU.push(this._emissiveTexture), this._specularTexture && this._specularTexture.animations && this._specularTexture.animations.length > 0 && UU.push(this._specularTexture), this._bumpTexture && this._bumpTexture.animations && this._bumpTexture.animations.length > 0 && UU.push(this._bumpTexture), this._lightmapTexture && this._lightmapTexture.animations && this._lightmapTexture.animations.length > 0 && UU.push(this._lightmapTexture), this._refractionTexture && this._refractionTexture.animations && this._refractionTexture.animations.length > 0 && UU.push(this._refractionTexture), UU
+            const ss = super.getAnimatables();
+            return this._diffuseTexture && this._diffuseTexture.animations && this._diffuseTexture.animations.length > 0 && ss.push(this._diffuseTexture), this._ambientTexture && this._ambientTexture.animations && this._ambientTexture.animations.length > 0 && ss.push(this._ambientTexture), this._opacityTexture && this._opacityTexture.animations && this._opacityTexture.animations.length > 0 && ss.push(this._opacityTexture), this._reflectionTexture && this._reflectionTexture.animations && this._reflectionTexture.animations.length > 0 && ss.push(this._reflectionTexture), this._emissiveTexture && this._emissiveTexture.animations && this._emissiveTexture.animations.length > 0 && ss.push(this._emissiveTexture), this._specularTexture && this._specularTexture.animations && this._specularTexture.animations.length > 0 && ss.push(this._specularTexture), this._bumpTexture && this._bumpTexture.animations && this._bumpTexture.animations.length > 0 && ss.push(this._bumpTexture), this._lightmapTexture && this._lightmapTexture.animations && this._lightmapTexture.animations.length > 0 && ss.push(this._lightmapTexture), this._refractionTexture && this._refractionTexture.animations && this._refractionTexture.animations.length > 0 && ss.push(this._refractionTexture), ss
           }
           getActiveTextures() {
-            const UU = super.getActiveTextures();
-            return this._diffuseTexture && UU.push(this._diffuseTexture), this._ambientTexture && UU.push(this._ambientTexture), this._opacityTexture && UU.push(this._opacityTexture), this._reflectionTexture && UU.push(this._reflectionTexture), this._emissiveTexture && UU.push(this._emissiveTexture), this._specularTexture && UU.push(this._specularTexture), this._bumpTexture && UU.push(this._bumpTexture), this._lightmapTexture && UU.push(this._lightmapTexture), this._refractionTexture && UU.push(this._refractionTexture), UU
+            const ss = super.getActiveTextures();
+            return this._diffuseTexture && ss.push(this._diffuseTexture), this._ambientTexture && ss.push(this._ambientTexture), this._opacityTexture && ss.push(this._opacityTexture), this._reflectionTexture && ss.push(this._reflectionTexture), this._emissiveTexture && ss.push(this._emissiveTexture), this._specularTexture && ss.push(this._specularTexture), this._bumpTexture && ss.push(this._bumpTexture), this._lightmapTexture && ss.push(this._lightmapTexture), this._refractionTexture && ss.push(this._refractionTexture), ss
           }
-          hasTexture(UU) {
-            return !!super.hasTexture(UU) || (this._diffuseTexture === UU || (this._ambientTexture === UU || (this._opacityTexture === UU || (this._reflectionTexture === UU || (this._emissiveTexture === UU || (this._specularTexture === UU || (this._bumpTexture === UU || (this._lightmapTexture === UU || this._refractionTexture === UU))))))))
+          hasTexture(ss) {
+            return !!super.hasTexture(ss) || (this._diffuseTexture === ss || (this._ambientTexture === ss || (this._opacityTexture === ss || (this._reflectionTexture === ss || (this._emissiveTexture === ss || (this._specularTexture === ss || (this._bumpTexture === ss || (this._lightmapTexture === ss || this._refractionTexture === ss))))))))
           }
-          dispose(UU, uU) {
-            uU && (this._diffuseTexture?.dispose(), this._ambientTexture?.dispose(), this._opacityTexture?.dispose(), this._reflectionTexture?.dispose(), this._emissiveTexture?.dispose(), this._specularTexture?.dispose(), this._bumpTexture?.dispose(), this._lightmapTexture?.dispose(), this._refractionTexture?.dispose()), this._imageProcessingConfiguration && this._imageProcessingObserver && this._imageProcessingConfiguration.onUpdateParameters.remove(this._imageProcessingObserver), super.dispose(UU, uU)
+          dispose(ss, ds) {
+            ds && (this._diffuseTexture?.dispose(), this._ambientTexture?.dispose(), this._opacityTexture?.dispose(), this._reflectionTexture?.dispose(), this._emissiveTexture?.dispose(), this._specularTexture?.dispose(), this._bumpTexture?.dispose(), this._lightmapTexture?.dispose(), this._refractionTexture?.dispose()), this._imageProcessingConfiguration && this._imageProcessingObserver && this._imageProcessingConfiguration.onUpdateParameters.remove(this._imageProcessingObserver), super.dispose(ss, ds)
           }
-          clone(uU) {
-            let FU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-              tU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-            const aU = iU.b.Clone((() => new UU(uU, this.vY())), this, {
-              cloneTexturesOnlyOnce: FU
+          clone(ds) {
+            let xs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+              fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+            const Bs = gs.b.Clone((() => new ss(ds, this.x_())), this, {
+              cloneTexturesOnlyOnce: xs
             });
-            return aU.name = uU, aU.id = uU, this.stencil.copyTo(aU.stencil), this._clonePlugins(aU, tU), aU
+            return Bs.name = ds, Bs.id = ds, this.stencil.copyTo(Bs.stencil), this._clonePlugins(Bs, fs), Bs
           }
-          static Parse(uU, FU, tU) {
-            const aU = iU.b.Parse((() => new UU(uU.name, FU)), uU, FU, tU);
-            return uU.stencil && aU.stencil.parse(uU.stencil, FU, tU), WU.c._ParsePlugins(uU, aU, FU, tU), aU
+          static Parse(ds, xs, fs) {
+            const Bs = gs.b.Parse((() => new ss(ds.name, xs)), ds, xs, fs);
+            return ds.stencil && Bs.stencil.parse(ds.stencil, xs, fs), Ks.d._ParsePlugins(ds, Bs, xs, fs), Bs
           }
           static get DiffuseTextureEnabled() {
-            return LU.e.DiffuseTextureEnabled
+            return Vs.b.DiffuseTextureEnabled
           }
-          static set DiffuseTextureEnabled(UU) {
-            LU.e.DiffuseTextureEnabled = UU
+          static set DiffuseTextureEnabled(ss) {
+            Vs.b.DiffuseTextureEnabled = ss
           }
           static get DetailTextureEnabled() {
-            return LU.e.DetailTextureEnabled
+            return Vs.b.DetailTextureEnabled
           }
-          static set DetailTextureEnabled(UU) {
-            LU.e.DetailTextureEnabled = UU
+          static set DetailTextureEnabled(ss) {
+            Vs.b.DetailTextureEnabled = ss
           }
           static get AmbientTextureEnabled() {
-            return LU.e.AmbientTextureEnabled
+            return Vs.b.AmbientTextureEnabled
           }
-          static set AmbientTextureEnabled(UU) {
-            LU.e.AmbientTextureEnabled = UU
+          static set AmbientTextureEnabled(ss) {
+            Vs.b.AmbientTextureEnabled = ss
           }
           static get OpacityTextureEnabled() {
-            return LU.e.OpacityTextureEnabled
+            return Vs.b.OpacityTextureEnabled
           }
-          static set OpacityTextureEnabled(UU) {
-            LU.e.OpacityTextureEnabled = UU
+          static set OpacityTextureEnabled(ss) {
+            Vs.b.OpacityTextureEnabled = ss
           }
           static get ReflectionTextureEnabled() {
-            return LU.e.ReflectionTextureEnabled
+            return Vs.b.ReflectionTextureEnabled
           }
-          static set ReflectionTextureEnabled(UU) {
-            LU.e.ReflectionTextureEnabled = UU
+          static set ReflectionTextureEnabled(ss) {
+            Vs.b.ReflectionTextureEnabled = ss
           }
           static get EmissiveTextureEnabled() {
-            return LU.e.EmissiveTextureEnabled
+            return Vs.b.EmissiveTextureEnabled
           }
-          static set EmissiveTextureEnabled(UU) {
-            LU.e.EmissiveTextureEnabled = UU
+          static set EmissiveTextureEnabled(ss) {
+            Vs.b.EmissiveTextureEnabled = ss
           }
           static get SpecularTextureEnabled() {
-            return LU.e.SpecularTextureEnabled
+            return Vs.b.SpecularTextureEnabled
           }
-          static set SpecularTextureEnabled(UU) {
-            LU.e.SpecularTextureEnabled = UU
+          static set SpecularTextureEnabled(ss) {
+            Vs.b.SpecularTextureEnabled = ss
           }
           static get BumpTextureEnabled() {
-            return LU.e.BumpTextureEnabled
+            return Vs.b.BumpTextureEnabled
           }
-          static set BumpTextureEnabled(UU) {
-            LU.e.BumpTextureEnabled = UU
+          static set BumpTextureEnabled(ss) {
+            Vs.b.BumpTextureEnabled = ss
           }
           static get LightmapTextureEnabled() {
-            return LU.e.LightmapTextureEnabled
+            return Vs.b.LightmapTextureEnabled
           }
-          static set LightmapTextureEnabled(UU) {
-            LU.e.LightmapTextureEnabled = UU
+          static set LightmapTextureEnabled(ss) {
+            Vs.b.LightmapTextureEnabled = ss
           }
           static get RefractionTextureEnabled() {
-            return LU.e.RefractionTextureEnabled
+            return Vs.b.RefractionTextureEnabled
           }
-          static set RefractionTextureEnabled(UU) {
-            LU.e.RefractionTextureEnabled = UU
+          static set RefractionTextureEnabled(ss) {
+            Vs.b.RefractionTextureEnabled = ss
           }
           static get ColorGradingTextureEnabled() {
-            return LU.e.ColorGradingTextureEnabled
+            return Vs.b.ColorGradingTextureEnabled
           }
-          static set ColorGradingTextureEnabled(UU) {
-            LU.e.ColorGradingTextureEnabled = UU
+          static set ColorGradingTextureEnabled(ss) {
+            Vs.b.ColorGradingTextureEnabled = ss
           }
           static get FresnelEnabled() {
-            return LU.e.FresnelEnabled
+            return Vs.b.FresnelEnabled
           }
-          static set FresnelEnabled(UU) {
-            LU.e.FresnelEnabled = UU
+          static set FresnelEnabled(ss) {
+            Vs.b.FresnelEnabled = ss
           }
-        }, uU = new WeakMap, AU = new WeakMap, KU = new WeakMap, PU = new WeakMap, hU = new WeakMap, EU = new WeakMap, yU = new WeakMap, cU = new WeakMap, JU = new WeakMap, jU = new WeakMap, QU = new WeakMap, rU = new WeakMap, IU = new WeakMap, kU = new WeakMap, BU = new WeakMap, MU = new WeakMap, XU = new WeakMap, RU = new WeakMap, fU = new WeakMap, lU = new WeakMap, OU = new WeakMap, TU = new WeakMap, HU = new WeakMap, mU = new WeakMap, wU = new WeakMap, YU = new WeakMap, VU = new WeakMap, DU = new WeakMap, Uu = new WeakMap, uu = new WeakMap, Fu = new WeakMap, tu = new WeakMap, (() => {
-          const uU = "function" === typeof Symbol && Symbol.metadata ? Object.create(hF[Symbol.metadata] ?? null) : void 0;
-          au = [(0, aU.D)("diffuseTexture")], gu = [(0, aU.e)("_markAllSubMeshesAsTexturesAndMiscDirty")], pu = [(0, aU.D)("ambientTexture")], nu = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], Nu = [(0, aU.D)("opacityTexture")], du = [(0, aU.e)("_markAllSubMeshesAsTexturesAndMiscDirty")], Au = [(0, aU.D)("reflectionTexture")], ou = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], Wu = [(0, aU.D)("emissiveTexture")], Ku = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], xu = [(0, aU.D)("specularTexture")], Lu = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], eu = [(0, aU.D)("bumpTexture")], bu = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], qu = [(0, aU.D)("lightmapTexture")], Cu = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], vu = [(0, aU.D)("refractionTexture")], iu = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], su = [(0, aU.m)("ambient")], Gu = [(0, aU.m)("diffuse")], Pu = [(0, aU.m)("specular")], hu = [(0, aU.m)("emissive")], Eu = [(0, aU.K)()], yu = [(0, aU.K)("useAlphaFromDiffuseTexture")], cu = [() => ({
-            init(UU) {
-              return void 0 === UU && "_useAlphaFromDiffuseTexture" in this || (this._useAlphaFromDiffuseTexture = UU), UU
+        }, ds = new WeakMap, qs = new WeakMap, ws = new WeakMap, Ss = new WeakMap, bs = new WeakMap, Ws = new WeakMap, cs = new WeakMap, Hs = new WeakMap, Us = new WeakMap, Zs = new WeakMap, Cs = new WeakMap, As = new WeakMap, zs = new WeakMap, as = new WeakMap, ls = new WeakMap, os = new WeakMap, ms = new WeakMap, Is = new WeakMap, Qs = new WeakMap, ks = new WeakMap, Ps = new WeakMap, ns = new WeakMap, Ms = new WeakMap, ts = new WeakMap, hs = new WeakMap, Ds = new WeakMap, sj = new WeakMap, jj = new WeakMap, dj = new WeakMap, xj = new WeakMap, fj = new WeakMap, Jj = new WeakMap, (() => {
+          const ds = "function" === typeof Symbol && Symbol.metadata ? Object.create(Wd[Symbol.metadata] ?? null) : void 0;
+          Bj = [(0, Bs.A)("diffuseTexture")], Gj = [(0, Bs.e)("_markAllSubMeshesAsTexturesAndMiscDirty")], Yj = [(0, Bs.A)("ambientTexture")], Xj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], rj = [(0, Bs.A)("opacityTexture")], Ej = [(0, Bs.e)("_markAllSubMeshesAsTexturesAndMiscDirty")], qj = [(0, Bs.A)("reflectionTexture")], Nj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], Kj = [(0, Bs.A)("emissiveTexture")], wj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], Lj = [(0, Bs.A)("specularTexture")], Vj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], Fj = [(0, Bs.A)("bumpTexture")], ij = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], Oj = [(0, Bs.A)("lightmapTexture")], pj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], uj = [(0, Bs.A)("refractionTexture")], gj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], ej = [(0, Bs.p)("ambient")], Rj = [(0, Bs.p)("diffuse")], Sj = [(0, Bs.p)("specular")], bj = [(0, Bs.p)("emissive")], Wj = [(0, Bs.I)()], cj = [(0, Bs.I)("useAlphaFromDiffuseTexture")], Hj = [() => ({
+            init(ss) {
+              return void 0 === ss && "_useAlphaFromDiffuseTexture" in this || (this._useAlphaFromDiffuseTexture = ss), ss
             },
             get() {
               return this._useAlphaFromDiffuseTexture
             },
-            set(UU) {
-              this._useAlphaFromDiffuseTexture = UU
+            set(ss) {
+              this._useAlphaFromDiffuseTexture = ss
             }
-          })], zu = [(0, aU.K)("useEmissiveAsIllumination")], Ju = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], Su = [(0, aU.K)("linkEmissiveWithDiffuse")], Zu = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], ju = [(0, aU.K)("useSpecularOverAlpha")], Qu = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], ru = [(0, aU.K)("useReflectionOverAlpha")], Iu = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], ku = [(0, aU.K)("disableLighting")], Bu = [(0, aU.e)("_markAllSubMeshesAsLightsDirty")], Mu = [(0, aU.K)("useObjectSpaceNormalMap")], Xu = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], Ru = [(0, aU.K)("useParallax")], fu = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], lu = [(0, aU.K)("useParallaxOcclusion")], Ou = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], Tu = [(0, aU.K)()], Hu = [(0, aU.K)("roughness")], mu = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], wu = [(0, aU.K)()], Yu = [(0, aU.K)()], Vu = [(0, aU.K)()], Du = [(0, aU.K)("useLightmapAsShadowmap")], UF = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], uF = [(0, aU.q)("diffuseFresnelParameters")], FF = [(0, aU.e)("_markAllSubMeshesAsFresnelDirty")], tF = [(0, aU.q)("opacityFresnelParameters")], aF = [(0, aU.e)("_markAllSubMeshesAsFresnelAndMiscDirty")], gF = [(0, aU.q)("reflectionFresnelParameters")], pF = [(0, aU.e)("_markAllSubMeshesAsFresnelDirty")], nF = [(0, aU.q)("refractionFresnelParameters")], NF = [(0, aU.e)("_markAllSubMeshesAsFresnelDirty")], dF = [(0, aU.q)("emissiveFresnelParameters")], AF = [(0, aU.e)("_markAllSubMeshesAsFresnelDirty")], oF = [(0, aU.K)("useReflectionFresnelFromSpecular")], WF = [(0, aU.e)("_markAllSubMeshesAsFresnelDirty")], KF = [(0, aU.K)("useGlossinessFromSpecularMapAlpha")], xF = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], LF = [(0, aU.K)("maxSimultaneousLights")], eF = [(0, aU.e)("_markAllSubMeshesAsLightsDirty")], bF = [(0, aU.K)("invertNormalMapX")], qF = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], CF = [(0, aU.K)("invertNormalMapY")], vF = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], iF = [(0, aU.K)("twoSidedLighting")], sF = [(0, aU.e)("_markAllSubMeshesAsTexturesDirty")], GF = [(0, aU.K)("applyDecalMapAfterDetailMap")], PF = [(0, aU.e)("_markAllSubMeshesAsMiscDirty")], (0, tU.j)(UU, null, gu, {
+          })], vj = [(0, Bs.I)("useEmissiveAsIllumination")], Uj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], Tj = [(0, Bs.I)("linkEmissiveWithDiffuse")], yj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], Zj = [(0, Bs.I)("useSpecularOverAlpha")], Cj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], Aj = [(0, Bs.I)("useReflectionOverAlpha")], zj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], aj = [(0, Bs.I)("disableLighting")], lj = [(0, Bs.e)("_markAllSubMeshesAsLightsDirty")], oj = [(0, Bs.I)("useObjectSpaceNormalMap")], mj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], Ij = [(0, Bs.I)("useParallax")], Qj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], kj = [(0, Bs.I)("useParallaxOcclusion")], Pj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], nj = [(0, Bs.I)()], Mj = [(0, Bs.I)("roughness")], tj = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], hj = [(0, Bs.I)()], Dj = [(0, Bs.I)()], sd = [(0, Bs.I)()], jd = [(0, Bs.I)("useLightmapAsShadowmap")], dd = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], xd = [(0, Bs.s)("diffuseFresnelParameters")], fd = [(0, Bs.e)("_markAllSubMeshesAsFresnelDirty")], Jd = [(0, Bs.s)("opacityFresnelParameters")], Bd = [(0, Bs.e)("_markAllSubMeshesAsFresnelAndMiscDirty")], Gd = [(0, Bs.s)("reflectionFresnelParameters")], Yd = [(0, Bs.e)("_markAllSubMeshesAsFresnelDirty")], Xd = [(0, Bs.s)("refractionFresnelParameters")], rd = [(0, Bs.e)("_markAllSubMeshesAsFresnelDirty")], Ed = [(0, Bs.s)("emissiveFresnelParameters")], qd = [(0, Bs.e)("_markAllSubMeshesAsFresnelDirty")], Nd = [(0, Bs.I)("useReflectionFresnelFromSpecular")], Kd = [(0, Bs.e)("_markAllSubMeshesAsFresnelDirty")], wd = [(0, Bs.I)("useGlossinessFromSpecularMapAlpha")], Ld = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], Vd = [(0, Bs.I)("maxSimultaneousLights")], Fd = [(0, Bs.e)("_markAllSubMeshesAsLightsDirty")], Od = [(0, Bs.I)("invertNormalMapX")], pd = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], ud = [(0, Bs.I)("invertNormalMapY")], gd = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], ed = [(0, Bs.I)("twoSidedLighting")], Rd = [(0, Bs.e)("_markAllSubMeshesAsTexturesDirty")], Sd = [(0, Bs.I)("applyDecalMapAfterDetailMap")], bd = [(0, Bs.e)("_markAllSubMeshesAsMiscDirty")], (0, fs.h)(ss, null, Gj, {
             kind: "accessor",
             name: "diffuseTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "diffuseTexture" in UU,
-              get: UU => UU.diffuseTexture,
-              set: (UU, uU) => {
-                UU.diffuseTexture = uU
+              has: ss => "diffuseTexture" in ss,
+              get: ss => ss.diffuseTexture,
+              set: (ss, ds) => {
+                ss.diffuseTexture = ds
               }
             },
-            metadata: uU
-          }, cF, zF), (0, tU.j)(UU, null, nu, {
+            metadata: ds
+          }, vd, Ud), (0, fs.h)(ss, null, Xj, {
             kind: "accessor",
             name: "ambientTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "ambientTexture" in UU,
-              get: UU => UU.ambientTexture,
-              set: (UU, uU) => {
-                UU.ambientTexture = uU
+              has: ss => "ambientTexture" in ss,
+              get: ss => ss.ambientTexture,
+              set: (ss, ds) => {
+                ss.ambientTexture = ds
               }
             },
-            metadata: uU
-          }, ZF, jF), (0, tU.j)(UU, null, du, {
+            metadata: ds
+          }, Zd, Cd), (0, fs.h)(ss, null, Ej, {
             kind: "accessor",
             name: "opacityTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "opacityTexture" in UU,
-              get: UU => UU.opacityTexture,
-              set: (UU, uU) => {
-                UU.opacityTexture = uU
+              has: ss => "opacityTexture" in ss,
+              get: ss => ss.opacityTexture,
+              set: (ss, ds) => {
+                ss.opacityTexture = ds
               }
             },
-            metadata: uU
-          }, IF, kF), (0, tU.j)(UU, null, ou, {
+            metadata: ds
+          }, ld, od), (0, fs.h)(ss, null, Nj, {
             kind: "accessor",
             name: "reflectionTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "reflectionTexture" in UU,
-              get: UU => UU.reflectionTexture,
-              set: (UU, uU) => {
-                UU.reflectionTexture = uU
+              has: ss => "reflectionTexture" in ss,
+              get: ss => ss.reflectionTexture,
+              set: (ss, ds) => {
+                ss.reflectionTexture = ds
               }
             },
-            metadata: uU
-          }, XF, RF), (0, tU.j)(UU, null, Ku, {
+            metadata: ds
+          }, Qd, kd), (0, fs.h)(ss, null, wj, {
             kind: "accessor",
             name: "emissiveTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "emissiveTexture" in UU,
-              get: UU => UU.emissiveTexture,
-              set: (UU, uU) => {
-                UU.emissiveTexture = uU
+              has: ss => "emissiveTexture" in ss,
+              get: ss => ss.emissiveTexture,
+              set: (ss, ds) => {
+                ss.emissiveTexture = ds
               }
             },
-            metadata: uU
-          }, OF, TF), (0, tU.j)(UU, null, Lu, {
+            metadata: ds
+          }, Md, td), (0, fs.h)(ss, null, Vj, {
             kind: "accessor",
             name: "specularTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "specularTexture" in UU,
-              get: UU => UU.specularTexture,
-              set: (UU, uU) => {
-                UU.specularTexture = uU
+              has: ss => "specularTexture" in ss,
+              get: ss => ss.specularTexture,
+              set: (ss, ds) => {
+                ss.specularTexture = ds
               }
             },
-            metadata: uU
-          }, wF, YF), (0, tU.j)(UU, null, bu, {
+            metadata: ds
+          }, sx, jx), (0, fs.h)(ss, null, ij, {
             kind: "accessor",
             name: "bumpTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "bumpTexture" in UU,
-              get: UU => UU.bumpTexture,
-              set: (UU, uU) => {
-                UU.bumpTexture = uU
+              has: ss => "bumpTexture" in ss,
+              get: ss => ss.bumpTexture,
+              set: (ss, ds) => {
+                ss.bumpTexture = ds
               }
             },
-            metadata: uU
-          }, Ut, ut), (0, tU.j)(UU, null, Cu, {
+            metadata: ds
+          }, fx, Jx), (0, fs.h)(ss, null, pj, {
             kind: "accessor",
             name: "lightmapTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "lightmapTexture" in UU,
-              get: UU => UU.lightmapTexture,
-              set: (UU, uU) => {
-                UU.lightmapTexture = uU
+              has: ss => "lightmapTexture" in ss,
+              get: ss => ss.lightmapTexture,
+              set: (ss, ds) => {
+                ss.lightmapTexture = ds
               }
             },
-            metadata: uU
-          }, gt, pt), (0, tU.j)(UU, null, iu, {
+            metadata: ds
+          }, Yx, Xx), (0, fs.h)(ss, null, gj, {
             kind: "accessor",
             name: "refractionTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "refractionTexture" in UU,
-              get: UU => UU.refractionTexture,
-              set: (UU, uU) => {
-                UU.refractionTexture = uU
+              has: ss => "refractionTexture" in ss,
+              get: ss => ss.refractionTexture,
+              set: (ss, ds) => {
+                ss.refractionTexture = ds
               }
             },
-            metadata: uU
-          }, dt, At), (0, tU.j)(UU, null, cu, {
+            metadata: ds
+          }, qx, Nx), (0, fs.h)(ss, null, Hj, {
             kind: "accessor",
             name: "useAlphaFromDiffuseTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "useAlphaFromDiffuseTexture" in UU,
-              get: UU => UU.useAlphaFromDiffuseTexture,
-              set: (UU, uU) => {
-                UU.useAlphaFromDiffuseTexture = uU
+              has: ss => "useAlphaFromDiffuseTexture" in ss,
+              get: ss => ss.useAlphaFromDiffuseTexture,
+              set: (ss, ds) => {
+                ss.useAlphaFromDiffuseTexture = ds
               }
             },
-            metadata: uU
-          }, Gt, Pt), (0, tU.j)(UU, null, Ju, {
+            metadata: ds
+          }, Sx, bx), (0, fs.h)(ss, null, Uj, {
             kind: "accessor",
             name: "useEmissiveAsIllumination",
             static: !1,
             private: !1,
             access: {
-              has: UU => "useEmissiveAsIllumination" in UU,
-              get: UU => UU.useEmissiveAsIllumination,
-              set: (UU, uU) => {
-                UU.useEmissiveAsIllumination = uU
+              has: ss => "useEmissiveAsIllumination" in ss,
+              get: ss => ss.useEmissiveAsIllumination,
+              set: (ss, ds) => {
+                ss.useEmissiveAsIllumination = ds
               }
             },
-            metadata: uU
-          }, yt, ct), (0, tU.j)(UU, null, Zu, {
+            metadata: ds
+          }, Hx, vx), (0, fs.h)(ss, null, yj, {
             kind: "accessor",
             name: "linkEmissiveWithDiffuse",
             static: !1,
             private: !1,
             access: {
-              has: UU => "linkEmissiveWithDiffuse" in UU,
-              get: UU => UU.linkEmissiveWithDiffuse,
-              set: (UU, uU) => {
-                UU.linkEmissiveWithDiffuse = uU
+              has: ss => "linkEmissiveWithDiffuse" in ss,
+              get: ss => ss.linkEmissiveWithDiffuse,
+              set: (ss, ds) => {
+                ss.linkEmissiveWithDiffuse = ds
               }
             },
-            metadata: uU
-          }, St, Zt), (0, tU.j)(UU, null, Qu, {
+            metadata: ds
+          }, yx, Zx), (0, fs.h)(ss, null, Cj, {
             kind: "accessor",
             name: "useSpecularOverAlpha",
             static: !1,
             private: !1,
             access: {
-              has: UU => "useSpecularOverAlpha" in UU,
-              get: UU => UU.useSpecularOverAlpha,
-              set: (UU, uU) => {
-                UU.useSpecularOverAlpha = uU
+              has: ss => "useSpecularOverAlpha" in ss,
+              get: ss => ss.useSpecularOverAlpha,
+              set: (ss, ds) => {
+                ss.useSpecularOverAlpha = ds
               }
             },
-            metadata: uU
-          }, rt, It), (0, tU.j)(UU, null, Iu, {
+            metadata: ds
+          }, zx, ax), (0, fs.h)(ss, null, zj, {
             kind: "accessor",
             name: "useReflectionOverAlpha",
             static: !1,
             private: !1,
             access: {
-              has: UU => "useReflectionOverAlpha" in UU,
-              get: UU => UU.useReflectionOverAlpha,
-              set: (UU, uU) => {
-                UU.useReflectionOverAlpha = uU
+              has: ss => "useReflectionOverAlpha" in ss,
+              get: ss => ss.useReflectionOverAlpha,
+              set: (ss, ds) => {
+                ss.useReflectionOverAlpha = ds
               }
             },
-            metadata: uU
-          }, Mt, Xt), (0, tU.j)(UU, null, Bu, {
+            metadata: ds
+          }, mx, Ix), (0, fs.h)(ss, null, lj, {
             kind: "accessor",
             name: "disableLighting",
             static: !1,
             private: !1,
             access: {
-              has: UU => "disableLighting" in UU,
-              get: UU => UU.disableLighting,
-              set: (UU, uU) => {
-                UU.disableLighting = uU
+              has: ss => "disableLighting" in ss,
+              get: ss => ss.disableLighting,
+              set: (ss, ds) => {
+                ss.disableLighting = ds
               }
             },
-            metadata: uU
-          }, lt, Ot), (0, tU.j)(UU, null, Xu, {
+            metadata: ds
+          }, Px, nx), (0, fs.h)(ss, null, mj, {
             kind: "accessor",
             name: "useObjectSpaceNormalMap",
             static: !1,
             private: !1,
             access: {
-              has: UU => "useObjectSpaceNormalMap" in UU,
-              get: UU => UU.useObjectSpaceNormalMap,
-              set: (UU, uU) => {
-                UU.useObjectSpaceNormalMap = uU
+              has: ss => "useObjectSpaceNormalMap" in ss,
+              get: ss => ss.useObjectSpaceNormalMap,
+              set: (ss, ds) => {
+                ss.useObjectSpaceNormalMap = ds
               }
             },
-            metadata: uU
-          }, mt, wt), (0, tU.j)(UU, null, fu, {
+            metadata: ds
+          }, hx, Dx), (0, fs.h)(ss, null, Qj, {
             kind: "accessor",
             name: "useParallax",
             static: !1,
             private: !1,
             access: {
-              has: UU => "useParallax" in UU,
-              get: UU => UU.useParallax,
-              set: (UU, uU) => {
-                UU.useParallax = uU
+              has: ss => "useParallax" in ss,
+              get: ss => ss.useParallax,
+              set: (ss, ds) => {
+                ss.useParallax = ds
               }
             },
-            metadata: uU
-          }, Dt, Ua), (0, tU.j)(UU, null, Ou, {
+            metadata: ds
+          }, df, xf), (0, fs.h)(ss, null, Pj, {
             kind: "accessor",
             name: "useParallaxOcclusion",
             static: !1,
             private: !1,
             access: {
-              has: UU => "useParallaxOcclusion" in UU,
-              get: UU => UU.useParallaxOcclusion,
-              set: (UU, uU) => {
-                UU.useParallaxOcclusion = uU
+              has: ss => "useParallaxOcclusion" in ss,
+              get: ss => ss.useParallaxOcclusion,
+              set: (ss, ds) => {
+                ss.useParallaxOcclusion = ds
               }
             },
-            metadata: uU
-          }, ta, aa), (0, tU.j)(UU, null, mu, {
+            metadata: ds
+          }, Bf, Gf), (0, fs.h)(ss, null, tj, {
             kind: "accessor",
             name: "roughness",
             static: !1,
             private: !1,
             access: {
-              has: UU => "roughness" in UU,
-              get: UU => UU.roughness,
-              set: (UU, uU) => {
-                UU.roughness = uU
+              has: ss => "roughness" in ss,
+              get: ss => ss.roughness,
+              set: (ss, ds) => {
+                ss.roughness = ds
               }
             },
-            metadata: uU
-          }, da, Aa), (0, tU.j)(UU, null, UF, {
+            metadata: ds
+          }, qf, Nf), (0, fs.h)(ss, null, dd, {
             kind: "accessor",
             name: "useLightmapAsShadowmap",
             static: !1,
             private: !1,
             access: {
-              has: UU => "useLightmapAsShadowmap" in UU,
-              get: UU => UU.useLightmapAsShadowmap,
-              set: (UU, uU) => {
-                UU.useLightmapAsShadowmap = uU
+              has: ss => "useLightmapAsShadowmap" in ss,
+              get: ss => ss.useLightmapAsShadowmap,
+              set: (ss, ds) => {
+                ss.useLightmapAsShadowmap = ds
               }
             },
-            metadata: uU
-          }, Ca, va), (0, tU.j)(UU, null, FF, {
+            metadata: ds
+          }, gf, ef), (0, fs.h)(ss, null, fd, {
             kind: "accessor",
             name: "diffuseFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: UU => "diffuseFresnelParameters" in UU,
-              get: UU => UU.diffuseFresnelParameters,
-              set: (UU, uU) => {
-                UU.diffuseFresnelParameters = uU
+              has: ss => "diffuseFresnelParameters" in ss,
+              get: ss => ss.diffuseFresnelParameters,
+              set: (ss, ds) => {
+                ss.diffuseFresnelParameters = ds
               }
             },
-            metadata: uU
-          }, Ga, Pa), (0, tU.j)(UU, null, aF, {
+            metadata: ds
+          }, bf, Wf), (0, fs.h)(ss, null, Bd, {
             kind: "accessor",
             name: "opacityFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: UU => "opacityFresnelParameters" in UU,
-              get: UU => UU.opacityFresnelParameters,
-              set: (UU, uU) => {
-                UU.opacityFresnelParameters = uU
+              has: ss => "opacityFresnelParameters" in ss,
+              get: ss => ss.opacityFresnelParameters,
+              set: (ss, ds) => {
+                ss.opacityFresnelParameters = ds
               }
             },
-            metadata: uU
-          }, ya, ca), (0, tU.j)(UU, null, pF, {
+            metadata: ds
+          }, Uf, Tf), (0, fs.h)(ss, null, Yd, {
             kind: "accessor",
             name: "reflectionFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: UU => "reflectionFresnelParameters" in UU,
-              get: UU => UU.reflectionFresnelParameters,
-              set: (UU, uU) => {
-                UU.reflectionFresnelParameters = uU
+              has: ss => "reflectionFresnelParameters" in ss,
+              get: ss => ss.reflectionFresnelParameters,
+              set: (ss, ds) => {
+                ss.reflectionFresnelParameters = ds
               }
             },
-            metadata: uU
-          }, Sa, Za), (0, tU.j)(UU, null, NF, {
+            metadata: ds
+          }, Cf, Af), (0, fs.h)(ss, null, rd, {
             kind: "accessor",
             name: "refractionFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: UU => "refractionFresnelParameters" in UU,
-              get: UU => UU.refractionFresnelParameters,
-              set: (UU, uU) => {
-                UU.refractionFresnelParameters = uU
+              has: ss => "refractionFresnelParameters" in ss,
+              get: ss => ss.refractionFresnelParameters,
+              set: (ss, ds) => {
+                ss.refractionFresnelParameters = ds
               }
             },
-            metadata: uU
-          }, ra, Ia), (0, tU.j)(UU, null, AF, {
+            metadata: ds
+          }, lf, of), (0, fs.h)(ss, null, qd, {
             kind: "accessor",
             name: "emissiveFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: UU => "emissiveFresnelParameters" in UU,
-              get: UU => UU.emissiveFresnelParameters,
-              set: (UU, uU) => {
-                UU.emissiveFresnelParameters = uU
+              has: ss => "emissiveFresnelParameters" in ss,
+              get: ss => ss.emissiveFresnelParameters,
+              set: (ss, ds) => {
+                ss.emissiveFresnelParameters = ds
               }
             },
-            metadata: uU
-          }, Ma, Xa), (0, tU.j)(UU, null, WF, {
+            metadata: ds
+          }, Qf, kf), (0, fs.h)(ss, null, Kd, {
             kind: "accessor",
             name: "useReflectionFresnelFromSpecular",
             static: !1,
             private: !1,
             access: {
-              has: UU => "useReflectionFresnelFromSpecular" in UU,
-              get: UU => UU.useReflectionFresnelFromSpecular,
-              set: (UU, uU) => {
-                UU.useReflectionFresnelFromSpecular = uU
+              has: ss => "useReflectionFresnelFromSpecular" in ss,
+              get: ss => ss.useReflectionFresnelFromSpecular,
+              set: (ss, ds) => {
+                ss.useReflectionFresnelFromSpecular = ds
               }
             },
-            metadata: uU
-          }, la, Oa), (0, tU.j)(UU, null, xF, {
+            metadata: ds
+          }, Mf, tf), (0, fs.h)(ss, null, Ld, {
             kind: "accessor",
             name: "useGlossinessFromSpecularMapAlpha",
             static: !1,
             private: !1,
             access: {
-              has: UU => "useGlossinessFromSpecularMapAlpha" in UU,
-              get: UU => UU.useGlossinessFromSpecularMapAlpha,
-              set: (UU, uU) => {
-                UU.useGlossinessFromSpecularMapAlpha = uU
+              has: ss => "useGlossinessFromSpecularMapAlpha" in ss,
+              get: ss => ss.useGlossinessFromSpecularMapAlpha,
+              set: (ss, ds) => {
+                ss.useGlossinessFromSpecularMapAlpha = ds
               }
             },
-            metadata: uU
-          }, ma, wa), (0, tU.j)(UU, null, eF, {
+            metadata: ds
+          }, sJ, jJ), (0, fs.h)(ss, null, Fd, {
             kind: "accessor",
             name: "maxSimultaneousLights",
             static: !1,
             private: !1,
             access: {
-              has: UU => "maxSimultaneousLights" in UU,
-              get: UU => UU.maxSimultaneousLights,
-              set: (UU, uU) => {
-                UU.maxSimultaneousLights = uU
+              has: ss => "maxSimultaneousLights" in ss,
+              get: ss => ss.maxSimultaneousLights,
+              set: (ss, ds) => {
+                ss.maxSimultaneousLights = ds
               }
             },
-            metadata: uU
-          }, Da, Ug), (0, tU.j)(UU, null, qF, {
+            metadata: ds
+          }, fJ, JJ), (0, fs.h)(ss, null, pd, {
             kind: "accessor",
             name: "invertNormalMapX",
             static: !1,
             private: !1,
             access: {
-              has: UU => "invertNormalMapX" in UU,
-              get: UU => UU.invertNormalMapX,
-              set: (UU, uU) => {
-                UU.invertNormalMapX = uU
+              has: ss => "invertNormalMapX" in ss,
+              get: ss => ss.invertNormalMapX,
+              set: (ss, ds) => {
+                ss.invertNormalMapX = ds
               }
             },
-            metadata: uU
-          }, tg, ag), (0, tU.j)(UU, null, vF, {
+            metadata: ds
+          }, YJ, XJ), (0, fs.h)(ss, null, gd, {
             kind: "accessor",
             name: "invertNormalMapY",
             static: !1,
             private: !1,
             access: {
-              has: UU => "invertNormalMapY" in UU,
-              get: UU => UU.invertNormalMapY,
-              set: (UU, uU) => {
-                UU.invertNormalMapY = uU
+              has: ss => "invertNormalMapY" in ss,
+              get: ss => ss.invertNormalMapY,
+              set: (ss, ds) => {
+                ss.invertNormalMapY = ds
               }
             },
-            metadata: uU
-          }, ng, Ng), (0, tU.j)(UU, null, sF, {
+            metadata: ds
+          }, qJ, NJ), (0, fs.h)(ss, null, Rd, {
             kind: "accessor",
             name: "twoSidedLighting",
             static: !1,
             private: !1,
             access: {
-              has: UU => "twoSidedLighting" in UU,
-              get: UU => UU.twoSidedLighting,
-              set: (UU, uU) => {
-                UU.twoSidedLighting = uU
+              has: ss => "twoSidedLighting" in ss,
+              get: ss => ss.twoSidedLighting,
+              set: (ss, ds) => {
+                ss.twoSidedLighting = ds
               }
             },
-            metadata: uU
-          }, og, Wg), (0, tU.j)(UU, null, PF, {
+            metadata: ds
+          }, LJ, VJ), (0, fs.h)(ss, null, bd, {
             kind: "accessor",
             name: "applyDecalMapAfterDetailMap",
             static: !1,
             private: !1,
             access: {
-              has: UU => "applyDecalMapAfterDetailMap" in UU,
-              get: UU => UU.applyDecalMapAfterDetailMap,
-              set: (UU, uU) => {
-                UU.applyDecalMapAfterDetailMap = uU
+              has: ss => "applyDecalMapAfterDetailMap" in ss,
+              get: ss => ss.applyDecalMapAfterDetailMap,
+              set: (ss, ds) => {
+                ss.applyDecalMapAfterDetailMap = ds
               }
             },
-            metadata: uU
-          }, Lg, eg), (0, tU.j)(null, null, au, {
+            metadata: ds
+          }, OJ, pJ), (0, fs.h)(null, null, Bj, {
             kind: "field",
             name: "_diffuseTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_diffuseTexture" in UU,
-              get: UU => UU._diffuseTexture,
-              set: (UU, uU) => {
-                UU._diffuseTexture = uU
+              has: ss => "_diffuseTexture" in ss,
+              get: ss => ss._diffuseTexture,
+              set: (ss, ds) => {
+                ss._diffuseTexture = ds
               }
             },
-            metadata: uU
-          }, EF, yF), (0, tU.j)(null, null, pu, {
+            metadata: ds
+          }, cd, Hd), (0, fs.h)(null, null, Yj, {
             kind: "field",
             name: "_ambientTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_ambientTexture" in UU,
-              get: UU => UU._ambientTexture,
-              set: (UU, uU) => {
-                UU._ambientTexture = uU
+              has: ss => "_ambientTexture" in ss,
+              get: ss => ss._ambientTexture,
+              set: (ss, ds) => {
+                ss._ambientTexture = ds
               }
             },
-            metadata: uU
-          }, JF, SF), (0, tU.j)(null, null, Nu, {
+            metadata: ds
+          }, Td, yd), (0, fs.h)(null, null, rj, {
             kind: "field",
             name: "_opacityTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_opacityTexture" in UU,
-              get: UU => UU._opacityTexture,
-              set: (UU, uU) => {
-                UU._opacityTexture = uU
+              has: ss => "_opacityTexture" in ss,
+              get: ss => ss._opacityTexture,
+              set: (ss, ds) => {
+                ss._opacityTexture = ds
               }
             },
-            metadata: uU
-          }, QF, rF), (0, tU.j)(null, null, Au, {
+            metadata: ds
+          }, Ad, zd), (0, fs.h)(null, null, qj, {
             kind: "field",
             name: "_reflectionTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_reflectionTexture" in UU,
-              get: UU => UU._reflectionTexture,
-              set: (UU, uU) => {
-                UU._reflectionTexture = uU
+              has: ss => "_reflectionTexture" in ss,
+              get: ss => ss._reflectionTexture,
+              set: (ss, ds) => {
+                ss._reflectionTexture = ds
               }
             },
-            metadata: uU
-          }, BF, MF), (0, tU.j)(null, null, Wu, {
+            metadata: ds
+          }, md, Id), (0, fs.h)(null, null, Kj, {
             kind: "field",
             name: "_emissiveTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_emissiveTexture" in UU,
-              get: UU => UU._emissiveTexture,
-              set: (UU, uU) => {
-                UU._emissiveTexture = uU
+              has: ss => "_emissiveTexture" in ss,
+              get: ss => ss._emissiveTexture,
+              set: (ss, ds) => {
+                ss._emissiveTexture = ds
               }
             },
-            metadata: uU
-          }, fF, lF), (0, tU.j)(null, null, xu, {
+            metadata: ds
+          }, Pd, nd), (0, fs.h)(null, null, Lj, {
             kind: "field",
             name: "_specularTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_specularTexture" in UU,
-              get: UU => UU._specularTexture,
-              set: (UU, uU) => {
-                UU._specularTexture = uU
+              has: ss => "_specularTexture" in ss,
+              get: ss => ss._specularTexture,
+              set: (ss, ds) => {
+                ss._specularTexture = ds
               }
             },
-            metadata: uU
-          }, HF, mF), (0, tU.j)(null, null, eu, {
+            metadata: ds
+          }, hd, Dd), (0, fs.h)(null, null, Fj, {
             kind: "field",
             name: "_bumpTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_bumpTexture" in UU,
-              get: UU => UU._bumpTexture,
-              set: (UU, uU) => {
-                UU._bumpTexture = uU
+              has: ss => "_bumpTexture" in ss,
+              get: ss => ss._bumpTexture,
+              set: (ss, ds) => {
+                ss._bumpTexture = ds
               }
             },
-            metadata: uU
-          }, VF, DF), (0, tU.j)(null, null, qu, {
+            metadata: ds
+          }, dx, xx), (0, fs.h)(null, null, Oj, {
             kind: "field",
             name: "_lightmapTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_lightmapTexture" in UU,
-              get: UU => UU._lightmapTexture,
-              set: (UU, uU) => {
-                UU._lightmapTexture = uU
+              has: ss => "_lightmapTexture" in ss,
+              get: ss => ss._lightmapTexture,
+              set: (ss, ds) => {
+                ss._lightmapTexture = ds
               }
             },
-            metadata: uU
-          }, Ft, tt), (0, tU.j)(null, null, vu, {
+            metadata: ds
+          }, Bx, Gx), (0, fs.h)(null, null, uj, {
             kind: "field",
             name: "_refractionTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_refractionTexture" in UU,
-              get: UU => UU._refractionTexture,
-              set: (UU, uU) => {
-                UU._refractionTexture = uU
+              has: ss => "_refractionTexture" in ss,
+              get: ss => ss._refractionTexture,
+              set: (ss, ds) => {
+                ss._refractionTexture = ds
               }
             },
-            metadata: uU
-          }, nt, Nt), (0, tU.j)(null, null, su, {
+            metadata: ds
+          }, rx, Ex), (0, fs.h)(null, null, ej, {
             kind: "field",
             name: "ambientColor",
             static: !1,
             private: !1,
             access: {
-              has: UU => "ambientColor" in UU,
-              get: UU => UU.ambientColor,
-              set: (UU, uU) => {
-                UU.ambientColor = uU
+              has: ss => "ambientColor" in ss,
+              get: ss => ss.ambientColor,
+              set: (ss, ds) => {
+                ss.ambientColor = ds
               }
             },
-            metadata: uU
-          }, ot, Wt), (0, tU.j)(null, null, Gu, {
+            metadata: ds
+          }, Kx, wx), (0, fs.h)(null, null, Rj, {
             kind: "field",
             name: "diffuseColor",
             static: !1,
             private: !1,
             access: {
-              has: UU => "diffuseColor" in UU,
-              get: UU => UU.diffuseColor,
-              set: (UU, uU) => {
-                UU.diffuseColor = uU
+              has: ss => "diffuseColor" in ss,
+              get: ss => ss.diffuseColor,
+              set: (ss, ds) => {
+                ss.diffuseColor = ds
               }
             },
-            metadata: uU
-          }, Kt, xt), (0, tU.j)(null, null, Pu, {
+            metadata: ds
+          }, Lx, Vx), (0, fs.h)(null, null, Sj, {
             kind: "field",
             name: "specularColor",
             static: !1,
             private: !1,
             access: {
-              has: UU => "specularColor" in UU,
-              get: UU => UU.specularColor,
-              set: (UU, uU) => {
-                UU.specularColor = uU
+              has: ss => "specularColor" in ss,
+              get: ss => ss.specularColor,
+              set: (ss, ds) => {
+                ss.specularColor = ds
               }
             },
-            metadata: uU
-          }, Lt, et), (0, tU.j)(null, null, hu, {
+            metadata: ds
+          }, Fx, ix), (0, fs.h)(null, null, bj, {
             kind: "field",
             name: "emissiveColor",
             static: !1,
             private: !1,
             access: {
-              has: UU => "emissiveColor" in UU,
-              get: UU => UU.emissiveColor,
-              set: (UU, uU) => {
-                UU.emissiveColor = uU
+              has: ss => "emissiveColor" in ss,
+              get: ss => ss.emissiveColor,
+              set: (ss, ds) => {
+                ss.emissiveColor = ds
               }
             },
-            metadata: uU
-          }, bt, qt), (0, tU.j)(null, null, Eu, {
+            metadata: ds
+          }, Ox, px), (0, fs.h)(null, null, Wj, {
             kind: "field",
             name: "specularPower",
             static: !1,
             private: !1,
             access: {
-              has: UU => "specularPower" in UU,
-              get: UU => UU.specularPower,
-              set: (UU, uU) => {
-                UU.specularPower = uU
+              has: ss => "specularPower" in ss,
+              get: ss => ss.specularPower,
+              set: (ss, ds) => {
+                ss.specularPower = ds
               }
             },
-            metadata: uU
-          }, Ct, vt), (0, tU.j)(null, null, yu, {
+            metadata: ds
+          }, ux, gx), (0, fs.h)(null, null, cj, {
             kind: "field",
             name: "_useAlphaFromDiffuseTexture",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_useAlphaFromDiffuseTexture" in UU,
-              get: UU => UU._useAlphaFromDiffuseTexture,
-              set: (UU, uU) => {
-                UU._useAlphaFromDiffuseTexture = uU
+              has: ss => "_useAlphaFromDiffuseTexture" in ss,
+              get: ss => ss._useAlphaFromDiffuseTexture,
+              set: (ss, ds) => {
+                ss._useAlphaFromDiffuseTexture = ds
               }
             },
-            metadata: uU
-          }, it, st), (0, tU.j)(null, null, zu, {
+            metadata: ds
+          }, ex, Rx), (0, fs.h)(null, null, vj, {
             kind: "field",
             name: "_useEmissiveAsIllumination",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_useEmissiveAsIllumination" in UU,
-              get: UU => UU._useEmissiveAsIllumination,
-              set: (UU, uU) => {
-                UU._useEmissiveAsIllumination = uU
+              has: ss => "_useEmissiveAsIllumination" in ss,
+              get: ss => ss._useEmissiveAsIllumination,
+              set: (ss, ds) => {
+                ss._useEmissiveAsIllumination = ds
               }
             },
-            metadata: uU
-          }, ht, Et), (0, tU.j)(null, null, Su, {
+            metadata: ds
+          }, Wx, cx), (0, fs.h)(null, null, Tj, {
             kind: "field",
             name: "_linkEmissiveWithDiffuse",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_linkEmissiveWithDiffuse" in UU,
-              get: UU => UU._linkEmissiveWithDiffuse,
-              set: (UU, uU) => {
-                UU._linkEmissiveWithDiffuse = uU
+              has: ss => "_linkEmissiveWithDiffuse" in ss,
+              get: ss => ss._linkEmissiveWithDiffuse,
+              set: (ss, ds) => {
+                ss._linkEmissiveWithDiffuse = ds
               }
             },
-            metadata: uU
-          }, zt, Jt), (0, tU.j)(null, null, ju, {
+            metadata: ds
+          }, Ux, Tx), (0, fs.h)(null, null, Zj, {
             kind: "field",
             name: "_useSpecularOverAlpha",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_useSpecularOverAlpha" in UU,
-              get: UU => UU._useSpecularOverAlpha,
-              set: (UU, uU) => {
-                UU._useSpecularOverAlpha = uU
+              has: ss => "_useSpecularOverAlpha" in ss,
+              get: ss => ss._useSpecularOverAlpha,
+              set: (ss, ds) => {
+                ss._useSpecularOverAlpha = ds
               }
             },
-            metadata: uU
-          }, jt, Qt), (0, tU.j)(null, null, ru, {
+            metadata: ds
+          }, Cx, Ax), (0, fs.h)(null, null, Aj, {
             kind: "field",
             name: "_useReflectionOverAlpha",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_useReflectionOverAlpha" in UU,
-              get: UU => UU._useReflectionOverAlpha,
-              set: (UU, uU) => {
-                UU._useReflectionOverAlpha = uU
+              has: ss => "_useReflectionOverAlpha" in ss,
+              get: ss => ss._useReflectionOverAlpha,
+              set: (ss, ds) => {
+                ss._useReflectionOverAlpha = ds
               }
             },
-            metadata: uU
-          }, kt, Bt), (0, tU.j)(null, null, ku, {
+            metadata: ds
+          }, lx, ox), (0, fs.h)(null, null, aj, {
             kind: "field",
             name: "_disableLighting",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_disableLighting" in UU,
-              get: UU => UU._disableLighting,
-              set: (UU, uU) => {
-                UU._disableLighting = uU
+              has: ss => "_disableLighting" in ss,
+              get: ss => ss._disableLighting,
+              set: (ss, ds) => {
+                ss._disableLighting = ds
               }
             },
-            metadata: uU
-          }, Rt, ft), (0, tU.j)(null, null, Mu, {
+            metadata: ds
+          }, Qx, kx), (0, fs.h)(null, null, oj, {
             kind: "field",
             name: "_useObjectSpaceNormalMap",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_useObjectSpaceNormalMap" in UU,
-              get: UU => UU._useObjectSpaceNormalMap,
-              set: (UU, uU) => {
-                UU._useObjectSpaceNormalMap = uU
+              has: ss => "_useObjectSpaceNormalMap" in ss,
+              get: ss => ss._useObjectSpaceNormalMap,
+              set: (ss, ds) => {
+                ss._useObjectSpaceNormalMap = ds
               }
             },
-            metadata: uU
-          }, Tt, Ht), (0, tU.j)(null, null, Ru, {
+            metadata: ds
+          }, Mx, tx), (0, fs.h)(null, null, Ij, {
             kind: "field",
             name: "_useParallax",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_useParallax" in UU,
-              get: UU => UU._useParallax,
-              set: (UU, uU) => {
-                UU._useParallax = uU
+              has: ss => "_useParallax" in ss,
+              get: ss => ss._useParallax,
+              set: (ss, ds) => {
+                ss._useParallax = ds
               }
             },
-            metadata: uU
-          }, Yt, Vt), (0, tU.j)(null, null, lu, {
+            metadata: ds
+          }, sf, jf), (0, fs.h)(null, null, kj, {
             kind: "field",
             name: "_useParallaxOcclusion",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_useParallaxOcclusion" in UU,
-              get: UU => UU._useParallaxOcclusion,
-              set: (UU, uU) => {
-                UU._useParallaxOcclusion = uU
+              has: ss => "_useParallaxOcclusion" in ss,
+              get: ss => ss._useParallaxOcclusion,
+              set: (ss, ds) => {
+                ss._useParallaxOcclusion = ds
               }
             },
-            metadata: uU
-          }, ua, Fa), (0, tU.j)(null, null, Tu, {
+            metadata: ds
+          }, ff, Jf), (0, fs.h)(null, null, nj, {
             kind: "field",
             name: "parallaxScaleBias",
             static: !1,
             private: !1,
             access: {
-              has: UU => "parallaxScaleBias" in UU,
-              get: UU => UU.parallaxScaleBias,
-              set: (UU, uU) => {
-                UU.parallaxScaleBias = uU
+              has: ss => "parallaxScaleBias" in ss,
+              get: ss => ss.parallaxScaleBias,
+              set: (ss, ds) => {
+                ss.parallaxScaleBias = ds
               }
             },
-            metadata: uU
-          }, ga, pa), (0, tU.j)(null, null, Hu, {
+            metadata: ds
+          }, Yf, Xf), (0, fs.h)(null, null, Mj, {
             kind: "field",
             name: "_roughness",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_roughness" in UU,
-              get: UU => UU._roughness,
-              set: (UU, uU) => {
-                UU._roughness = uU
+              has: ss => "_roughness" in ss,
+              get: ss => ss._roughness,
+              set: (ss, ds) => {
+                ss._roughness = ds
               }
             },
-            metadata: uU
-          }, na, Na), (0, tU.j)(null, null, wu, {
+            metadata: ds
+          }, rf, Ef), (0, fs.h)(null, null, hj, {
             kind: "field",
             name: "indexOfRefraction",
             static: !1,
             private: !1,
             access: {
-              has: UU => "indexOfRefraction" in UU,
-              get: UU => UU.indexOfRefraction,
-              set: (UU, uU) => {
-                UU.indexOfRefraction = uU
+              has: ss => "indexOfRefraction" in ss,
+              get: ss => ss.indexOfRefraction,
+              set: (ss, ds) => {
+                ss.indexOfRefraction = ds
               }
             },
-            metadata: uU
-          }, oa, Wa), (0, tU.j)(null, null, Yu, {
+            metadata: ds
+          }, Kf, wf), (0, fs.h)(null, null, Dj, {
             kind: "field",
             name: "invertRefractionY",
             static: !1,
             private: !1,
             access: {
-              has: UU => "invertRefractionY" in UU,
-              get: UU => UU.invertRefractionY,
-              set: (UU, uU) => {
-                UU.invertRefractionY = uU
+              has: ss => "invertRefractionY" in ss,
+              get: ss => ss.invertRefractionY,
+              set: (ss, ds) => {
+                ss.invertRefractionY = ds
               }
             },
-            metadata: uU
-          }, Ka, xa), (0, tU.j)(null, null, Vu, {
+            metadata: ds
+          }, Lf, Vf), (0, fs.h)(null, null, sd, {
             kind: "field",
             name: "alphaCutOff",
             static: !1,
             private: !1,
             access: {
-              has: UU => "alphaCutOff" in UU,
-              get: UU => UU.alphaCutOff,
-              set: (UU, uU) => {
-                UU.alphaCutOff = uU
+              has: ss => "alphaCutOff" in ss,
+              get: ss => ss.alphaCutOff,
+              set: (ss, ds) => {
+                ss.alphaCutOff = ds
               }
             },
-            metadata: uU
-          }, La, ea), (0, tU.j)(null, null, Du, {
+            metadata: ds
+          }, Ff, Of), (0, fs.h)(null, null, jd, {
             kind: "field",
             name: "_useLightmapAsShadowmap",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_useLightmapAsShadowmap" in UU,
-              get: UU => UU._useLightmapAsShadowmap,
-              set: (UU, uU) => {
-                UU._useLightmapAsShadowmap = uU
+              has: ss => "_useLightmapAsShadowmap" in ss,
+              get: ss => ss._useLightmapAsShadowmap,
+              set: (ss, ds) => {
+                ss._useLightmapAsShadowmap = ds
               }
             },
-            metadata: uU
-          }, ba, qa), (0, tU.j)(null, null, uF, {
+            metadata: ds
+          }, pf, uf), (0, fs.h)(null, null, xd, {
             kind: "field",
             name: "_diffuseFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_diffuseFresnelParameters" in UU,
-              get: UU => UU._diffuseFresnelParameters,
-              set: (UU, uU) => {
-                UU._diffuseFresnelParameters = uU
+              has: ss => "_diffuseFresnelParameters" in ss,
+              get: ss => ss._diffuseFresnelParameters,
+              set: (ss, ds) => {
+                ss._diffuseFresnelParameters = ds
               }
             },
-            metadata: uU
-          }, ia, sa), (0, tU.j)(null, null, tF, {
+            metadata: ds
+          }, Rf, Sf), (0, fs.h)(null, null, Jd, {
             kind: "field",
             name: "_opacityFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_opacityFresnelParameters" in UU,
-              get: UU => UU._opacityFresnelParameters,
-              set: (UU, uU) => {
-                UU._opacityFresnelParameters = uU
+              has: ss => "_opacityFresnelParameters" in ss,
+              get: ss => ss._opacityFresnelParameters,
+              set: (ss, ds) => {
+                ss._opacityFresnelParameters = ds
               }
             },
-            metadata: uU
-          }, ha, Ea), (0, tU.j)(null, null, gF, {
+            metadata: ds
+          }, Hf, vf), (0, fs.h)(null, null, Gd, {
             kind: "field",
             name: "_reflectionFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_reflectionFresnelParameters" in UU,
-              get: UU => UU._reflectionFresnelParameters,
-              set: (UU, uU) => {
-                UU._reflectionFresnelParameters = uU
+              has: ss => "_reflectionFresnelParameters" in ss,
+              get: ss => ss._reflectionFresnelParameters,
+              set: (ss, ds) => {
+                ss._reflectionFresnelParameters = ds
               }
             },
-            metadata: uU
-          }, za, Ja), (0, tU.j)(null, null, nF, {
+            metadata: ds
+          }, yf, Zf), (0, fs.h)(null, null, Xd, {
             kind: "field",
             name: "_refractionFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_refractionFresnelParameters" in UU,
-              get: UU => UU._refractionFresnelParameters,
-              set: (UU, uU) => {
-                UU._refractionFresnelParameters = uU
+              has: ss => "_refractionFresnelParameters" in ss,
+              get: ss => ss._refractionFresnelParameters,
+              set: (ss, ds) => {
+                ss._refractionFresnelParameters = ds
               }
             },
-            metadata: uU
-          }, ja, Qa), (0, tU.j)(null, null, dF, {
+            metadata: ds
+          }, zf, af), (0, fs.h)(null, null, Ed, {
             kind: "field",
             name: "_emissiveFresnelParameters",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_emissiveFresnelParameters" in UU,
-              get: UU => UU._emissiveFresnelParameters,
-              set: (UU, uU) => {
-                UU._emissiveFresnelParameters = uU
+              has: ss => "_emissiveFresnelParameters" in ss,
+              get: ss => ss._emissiveFresnelParameters,
+              set: (ss, ds) => {
+                ss._emissiveFresnelParameters = ds
               }
             },
-            metadata: uU
-          }, ka, Ba), (0, tU.j)(null, null, oF, {
+            metadata: ds
+          }, mf, If), (0, fs.h)(null, null, Nd, {
             kind: "field",
             name: "_useReflectionFresnelFromSpecular",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_useReflectionFresnelFromSpecular" in UU,
-              get: UU => UU._useReflectionFresnelFromSpecular,
-              set: (UU, uU) => {
-                UU._useReflectionFresnelFromSpecular = uU
+              has: ss => "_useReflectionFresnelFromSpecular" in ss,
+              get: ss => ss._useReflectionFresnelFromSpecular,
+              set: (ss, ds) => {
+                ss._useReflectionFresnelFromSpecular = ds
               }
             },
-            metadata: uU
-          }, Ra, fa), (0, tU.j)(null, null, KF, {
+            metadata: ds
+          }, Pf, nf), (0, fs.h)(null, null, wd, {
             kind: "field",
             name: "_useGlossinessFromSpecularMapAlpha",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_useGlossinessFromSpecularMapAlpha" in UU,
-              get: UU => UU._useGlossinessFromSpecularMapAlpha,
-              set: (UU, uU) => {
-                UU._useGlossinessFromSpecularMapAlpha = uU
+              has: ss => "_useGlossinessFromSpecularMapAlpha" in ss,
+              get: ss => ss._useGlossinessFromSpecularMapAlpha,
+              set: (ss, ds) => {
+                ss._useGlossinessFromSpecularMapAlpha = ds
               }
             },
-            metadata: uU
-          }, Ta, Ha), (0, tU.j)(null, null, LF, {
+            metadata: ds
+          }, hf, Df), (0, fs.h)(null, null, Vd, {
             kind: "field",
             name: "_maxSimultaneousLights",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_maxSimultaneousLights" in UU,
-              get: UU => UU._maxSimultaneousLights,
-              set: (UU, uU) => {
-                UU._maxSimultaneousLights = uU
+              has: ss => "_maxSimultaneousLights" in ss,
+              get: ss => ss._maxSimultaneousLights,
+              set: (ss, ds) => {
+                ss._maxSimultaneousLights = ds
               }
             },
-            metadata: uU
-          }, Ya, Va), (0, tU.j)(null, null, bF, {
+            metadata: ds
+          }, dJ, xJ), (0, fs.h)(null, null, Od, {
             kind: "field",
             name: "_invertNormalMapX",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_invertNormalMapX" in UU,
-              get: UU => UU._invertNormalMapX,
-              set: (UU, uU) => {
-                UU._invertNormalMapX = uU
+              has: ss => "_invertNormalMapX" in ss,
+              get: ss => ss._invertNormalMapX,
+              set: (ss, ds) => {
+                ss._invertNormalMapX = ds
               }
             },
-            metadata: uU
-          }, ug, Fg), (0, tU.j)(null, null, CF, {
+            metadata: ds
+          }, BJ, GJ), (0, fs.h)(null, null, ud, {
             kind: "field",
             name: "_invertNormalMapY",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_invertNormalMapY" in UU,
-              get: UU => UU._invertNormalMapY,
-              set: (UU, uU) => {
-                UU._invertNormalMapY = uU
+              has: ss => "_invertNormalMapY" in ss,
+              get: ss => ss._invertNormalMapY,
+              set: (ss, ds) => {
+                ss._invertNormalMapY = ds
               }
             },
-            metadata: uU
-          }, gg, pg), (0, tU.j)(null, null, iF, {
+            metadata: ds
+          }, rJ, EJ), (0, fs.h)(null, null, ed, {
             kind: "field",
             name: "_twoSidedLighting",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_twoSidedLighting" in UU,
-              get: UU => UU._twoSidedLighting,
-              set: (UU, uU) => {
-                UU._twoSidedLighting = uU
+              has: ss => "_twoSidedLighting" in ss,
+              get: ss => ss._twoSidedLighting,
+              set: (ss, ds) => {
+                ss._twoSidedLighting = ds
               }
             },
-            metadata: uU
-          }, dg, Ag), (0, tU.j)(null, null, GF, {
+            metadata: ds
+          }, KJ, wJ), (0, fs.h)(null, null, Sd, {
             kind: "field",
             name: "_applyDecalMapAfterDetailMap",
             static: !1,
             private: !1,
             access: {
-              has: UU => "_applyDecalMapAfterDetailMap" in UU,
-              get: UU => UU._applyDecalMapAfterDetailMap,
-              set: (UU, uU) => {
-                UU._applyDecalMapAfterDetailMap = uU
+              has: ss => "_applyDecalMapAfterDetailMap" in ss,
+              get: ss => ss._applyDecalMapAfterDetailMap,
+              set: (ss, ds) => {
+                ss._applyDecalMapAfterDetailMap = ds
               }
             },
-            metadata: uU
-          }, Kg, xg), uU && Object.defineProperty(UU, Symbol.metadata, {
+            metadata: ds
+          }, FJ, iJ), ds && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: uU
+            value: ds
           })
-        })(), UU.ForceGLSL = !1, UU._ShaderLoader = new sU.e((() => [Promise.all([FU.e(670), FU.e(669)]).then((() => FU(56929))), Promise.all([FU.e(675), FU.e(671), FU.e(684), FU.e(674)]).then((() => FU(57122)))]), (() => [Promise.all([FU.e(691), FU.e(686)]).then((() => FU(57285))), Promise.all([FU.e(692), FU.e(702), FU.e(688)]).then((() => FU(57485)))])), UU
+        })(), ss.ForceGLSL = !1, ss._ShaderLoader = new es.c((() => [Promise.all([xs.e(670), xs.e(669)]).then((() => xs(56765))), Promise.all([xs.e(675), xs.e(671), xs.e(684), xs.e(674)]).then((() => xs(56942)))]), (() => [Promise.all([xs.e(691), xs.e(686)]).then((() => xs(57092))), Promise.all([xs.e(692), xs.e(702), xs.e(688)]).then((() => xs(57285)))])), ss
       })(),
-      QU = !1;
+      Cs = !1;
 
-    function rU() {
-      QU || (QU = !0, (0, oU.i)(), (0, yU.f)("BABYLON.StandardMaterial", jU), pU.g.DefaultMaterialFactory = UU => new jU("default material", UU))
+    function As() {
+      Cs || (Cs = !0, (0, Ns.h)(), (0, cs.e)("BABYLON.StandardMaterial", Zs), Ys.h.DefaultMaterialFactory = ss => new Zs("default material", ss))
     }
-    Object.getOwnPropertyDescriptor(jU.prototype, "decalMap") || Object.defineProperty(jU.prototype, "decalMap", (0, cU.c)("StandardMaterial", "decalMap"))
+    Object.getOwnPropertyDescriptor(Zs.prototype, "decalMap") || Object.defineProperty(Zs.prototype, "decalMap", (0, Hs.f)("StandardMaterial", "decalMap"))
   },
-  44155: (UU, uU, FU) => {
-    function tU(UU) {
-      return class extends UU {
+  44120: (ss, ds, xs) => {
+    function fs(ss) {
+      return class extends ss {
         constructor() {
           super(...arguments), this.MAINUV1 = !1, this.MAINUV2 = !1, this.MAINUV3 = !1, this.MAINUV4 = !1, this.MAINUV5 = !1, this.MAINUV6 = !1, this.UV1 = !1, this.UV2 = !1, this.UV3 = !1, this.UV4 = !1, this.UV5 = !1, this.UV6 = !1
         }
       }
     }
-    FU.d(uU, {
-      b: () => tU
+    xs.d(ds, {
+      e: () => fs
     })
   },
-  44141: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => tU
+  44108: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => fs
     });
-    class tU {
-      constructor(UU, uU) {
+    class fs {
+      constructor(ss, ds) {
         this._webGL = {
-          load: UU,
+          load: ss,
           loaded: !1,
           loadPromise: null
         }, this._webGPU = {
-          load: uU,
+          load: ds,
           loaded: !1,
           loadPromise: null
         }
       }
-      getLoadCallback(UU) {
-        const uU = 1 === UU ? this._webGPU : this._webGL;
-        return uU.loaded ? void 0 : async () => {
-          await this._loadAsync(uU)
+      getLoadCallback(ss) {
+        const ds = 1 === ss ? this._webGPU : this._webGL;
+        return ds.loaded ? void 0 : async () => {
+          await this._loadAsync(ds)
         }
       }
-      async _loadAsync(UU) {
-        if (UU.loaded) return;
-        let uU = UU.loadPromise;
-        const FU = null === uU;
-        FU && (uU = Promise.all(UU.load()), UU.loadPromise = uU);
-        let tU = !1;
+      async _loadAsync(ss) {
+        if (ss.loaded) return;
+        let ds = ss.loadPromise;
+        const xs = null === ds;
+        xs && (ds = Promise.all(ss.load()), ss.loadPromise = ds);
+        let fs = !1;
         try {
-          await uU, tU = !0
+          await ds, fs = !0
         } finally {
-          FU && this._completeLoad(UU, tU)
+          xs && this._completeLoad(ss, fs)
         }
       }
-      _completeLoad(UU, uU) {
-        UU.loaded = uU, UU.loadPromise = null
+      _completeLoad(ss, ds) {
+        ss.loaded = ds, ss.loadPromise = null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

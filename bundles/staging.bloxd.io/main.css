@@ -12515,10 +12515,6 @@ html[data-app-covered] .WholeAppWrapper .AdBannerContainer .AdBanner.CosmeticPac
   font-size: 1.8rem
 }
 
-.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftReady .CosmeticShopGiftError {
-  color: #e34f4f
-}
-
 .CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow {
   align-items: center;
   box-sizing: border-box;
@@ -12535,20 +12531,13 @@ html[data-app-covered] .WholeAppWrapper .AdBannerContainer .AdBanner.CosmeticPac
   padding: .4rem 0
 }
 
-.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow .RainbowButton {
-  animation: buyButtonPulse 2s ease-in-out infinite;
+.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow .StoreCta {
   flex-shrink: 0;
-  font-size: 1.6rem;
-  font-weight: 800;
   margin-left: 1.5rem
 }
 
-.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow .RainbowButton:before {
-  animation: none
-}
-
-.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow .RainbowButton .ButtonBody {
-  padding: .5rem 2rem
+.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftRow .StoreCta .NewButton {
+  font-size: 1.6rem
 }
 
 .CosmeticShopDetail .CosmeticShopDetailFooter>.RainbowButton {
@@ -12565,14 +12554,10 @@ html[data-app-covered] .WholeAppWrapper .AdBannerContainer .AdBanner.CosmeticPac
   padding: .7rem 4rem
 }
 
-.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopPurchaseOutcome {
-  color: #1dd06d;
+.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopPurchaseError {
+  color: #ff8a80;
   font-size: 1.3rem;
   margin-top: .5rem
-}
-
-.CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopPurchaseOutcome.CosmeticShopPurchaseOutcomeFailed {
-  color: #ff8a80
 }
 
 .CosmeticShopDetail .CosmeticShopDetailFooter .CosmeticShopGiftToggle {
@@ -13056,6 +13041,10 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
 .PremiumCurrencyBundles .PremiumCurrencyBundleGrid[data-off-screen] .PremiumCurrencyBundle:before,
 html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrencyBundleGrid .PremiumCurrencyBundle:before {
   animation-play-state: paused
+}
+
+.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleBuyArea {
+  display: contents
 }
 
 .PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleBuy {
@@ -14119,6 +14108,11 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   border-color: #f38ab6
 }
 
+.PackPerkChips.PackPerkChips-ultra .PackPerkChipTop {
+  background-color: hsla(5, 100%, 75%, .15);
+  border-color: #ff8a80
+}
+
 .PackPerkChips.CosmeticShopDetailPerks {
   background-color: rgba(57, 73, 128, .4);
   flex-shrink: 0;
@@ -14250,6 +14244,15 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 
 .StoreTierLabel.StoreTierLabelMythic {
   color: #f38ab6
+}
+
+.StoreTierLabel.StoreTierLabelUltra {
+  -webkit-text-fill-color: transparent;
+  background: linear-gradient(90deg, #ff6b9d, #ffa64d, gold, #7dd87d, #6bb5ff, #c084fc, #ff6b9d);
+  background-clip: text;
+  -webkit-background-clip: text;
+  filter: drop-shadow(0 0 .1rem #22283b);
+  text-shadow: none
 }
 
 .CharCustomPart {
@@ -16858,6 +16861,40 @@ html[data-app-covered] .WholeAppWrapper .GameThumbnailPlaceholderContainer .Game
 
 .GameCardContainer .AvailableGame .ProgressiveImagePlaceholderFadeOut~.AvailableGameInner .AvailableGameTextWrapper .AvailableGameText:before {
   background-image: none
+}
+
+@supports not (aspect-ratio:1/1) {
+  .GameCardContainer {
+    display: flex
+  }
+
+  .GameCardContainer:before {
+    content: "";
+    flex: 0 0;
+    padding-top: calc(100%*var(--card-height-per-width, 1) + (var(--card-height-per-width, 1) - 1)*2*.35rem)
+  }
+
+  .GameCardContainer>.AvailableGame {
+    flex: 1 1 auto;
+    height: auto;
+    min-width: 0
+  }
+
+  .GameThumbnailPlaceholderContainer {
+    display: flex
+  }
+
+  .GameThumbnailPlaceholderContainer:before {
+    content: "";
+    flex: 0 0;
+    padding-top: calc(100%*var(--card-height-per-width, 1) + (var(--card-height-per-width, 1) - 1)*2*.35rem)
+  }
+
+  .GameThumbnailPlaceholderContainer>.GameThumbnailPlaceholderInner {
+    flex: 1 1 auto;
+    height: auto;
+    min-width: 0
+  }
 }
 
 .GameBadgeLiveDot {
@@ -19922,6 +19959,12 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   padding: 0
 }
 
+@supports not (aspect-ratio:1/1) {
+  .MyWorldsSection .MyWorldButton:before {
+    display: none
+  }
+}
+
 .MyWorldsSection .CreateCustomLobby {
   border: 1px solid #ffb914
 }
@@ -20319,6 +20362,24 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   max-width: 100%;
   overflow: hidden;
   padding: .1rem .5rem
+}
+
+@supports not (aspect-ratio:1/1) {
+  .MyWorldButton {
+    display: flex
+  }
+
+  .MyWorldButton:before {
+    content: "";
+    flex: 0 0;
+    padding-top: 100%
+  }
+
+  .MyWorldButton>.MyWorldButtonInner {
+    flex: 1 1 auto;
+    height: auto;
+    min-width: 0
+  }
 }
 
 .CreateCustomGamePopup {
@@ -21521,6 +21582,79 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   initial-value: 0
 }
 
+.SeasonPassStripBar {
+  display: flex;
+  gap: .75rem;
+  margin-bottom: .75rem;
+  width: 100%
+}
+
+.SeasonPassStripBar .SeasonPassStrip {
+  flex: 1 1;
+  margin-bottom: 0;
+  min-width: 0
+}
+
+.SeasonPassStripBar .SeasonPassStripGifting {
+  align-items: center;
+  background: none;
+  background-color: #394980;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-sizing: content-box;
+  box-sizing: border-box;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  font: inherit;
+  gap: .2rem;
+  justify-content: center;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  width: calc(5.2rem + 2px)
+}
+
+@media(hover:hover) {
+  .SeasonPassStripBar .SeasonPassStripGifting:hover {
+    filter: brightness(1.15)
+  }
+}
+
+.SeasonPassStripBar .SeasonPassStripGifting.pad-focused {
+  filter: brightness(1.15)
+}
+
+@media(hover:none) {
+  .SeasonPassStripBar .SeasonPassStripGifting:active {
+    filter: brightness(1.15)
+  }
+}
+
+.SeasonPassStripBar .SeasonPassStripGifting[data-pressing] {
+  border-color: #ffb914;
+  filter: brightness(.8);
+  transition: none
+}
+
+.SeasonPassStripBar .SeasonPassStripGifting .SeasonPassStripGiftingIcon {
+  font-size: 1.6rem;
+  line-height: 1
+}
+
+.SeasonPassStripBar .SeasonPassStripGifting .SeasonPassStripGiftingTier {
+  color: #fcd373;
+  font-size: .8rem;
+  white-space: nowrap
+}
+
 .SeasonPassStrip {
   align-items: center;
   background: none;
@@ -22033,6 +22167,17 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   content: "";
   inset: 0;
   position: absolute
+}
+
+@supports not (inset:0) {
+
+  .SeasonPassBackdrop,
+  .SeasonPassBackdrop:after {
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: 0
+  }
 }
 
 .ClassicHomeActionBar {

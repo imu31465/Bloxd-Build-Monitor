@@ -1,80 +1,93 @@
 export const id = 277;
 export const ids = [277];
 export const modules = {
-  39557: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => nU,
-      c: () => dU,
-      e: () => NU
+  39387: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => qs,
+      h: () => Ks,
+      l: () => Ns
     });
-    var tU = FU(39540);
+    var fs = xs(39369);
 
-    function aU(UU) {
-      return Number.isInteger(UU) && UU > 0 && UU <= tU.q
+    function Bs(ss) {
+      return Number.isInteger(ss) && ss > 0 && ss <= fs.r
     }
 
-    function gU(UU, uU, FU, gU) {
-      const pU = (0, tU.eb)(uU);
-      return void 0 === uU.reward || gU && aU(uU.reward) || pU.push(`reward must be an integer 1-${tU.q}, in a set with a reward`), (0, tU.bb)(UU) || pU.push(`id must match ${tU.j} and not be a prototype key`), uU.progress && (Object.hasOwn(FU, uU.progress.counter) || pU.push(`progress counter "${uU.progress.counter}" is not declared`), (0, tU.db)(uU.progress.target, tU.D) || pU.push(`progress target must be an integer ${tU.D}-${tU.n}`)), void 0 === uU.xp || Number.isInteger(uU.xp) && uU.xp > 0 && uU.xp <= tU.w || pU.push(`xp must be an integer 1-${tU.w}`), void 0 === uU.category || tU.b.includes(uU.category) || pU.push(`category must be one of ${tU.b.join(", ")}`), void 0 !== uU.addedAt && Number.isNaN(Date.parse(uU.addedAt)) && pU.push("addedAt must be an ISO date"), pU.map((uU => `${UU}: ${uU}`))
+    function Gs(ss, ds, xs, Gs) {
+      const rs = (0, fs.lb)(ds);
+      return void 0 === ds.reward || Gs && Bs(ds.reward) || rs.push(`reward must be an integer 1-${fs.r}, in a set with a reward`), (0, fs.eb)(ss) || rs.push(`id must match ${fs.i} and not be a prototype key`), ds.progress && (Object.hasOwn(xs, ds.progress.counter) || rs.push(`progress counter "${ds.progress.counter}" is not declared`), (0, fs.ib)(ds.progress.target, fs.D) || rs.push(`progress target must be an integer ${fs.D}-${fs.n}`)), void 0 === ds.xp || Number.isInteger(ds.xp) && ds.xp > 0 && ds.xp <= fs.x || rs.push(`xp must be an integer 1-${fs.x}`), void 0 === ds.category || fs.b.includes(ds.category) || rs.push(`category must be one of ${fs.b.join(", ")}`), void 0 !== ds.addedAt && Number.isNaN(Date.parse(ds.addedAt)) && rs.push("addedAt must be an ISO date"), Xs(ds.retiresAt) || rs.push(Ys), rs.map((ds => `${ss}: ${ds}`))
     }
-    const pU = function(UU) {
-        var uU, FU, pU, nU, NU;
-        const dU = null !== (uU = UU.counters) && void 0 !== uU ? uU : {},
-          AU = function(UU) {
-            const uU = [],
-              FU = UU.scope === tU.ab;
-            (0, tU.bb)(UU.scope) || uU.push(`scope must match ${tU.j} and not be a prototype key`), FU !== (UU.games === tU.x) ? uU.push(`games is "${tU.x}" exactly for the ${tU.ab} set`) : 0 === UU.games.length && uU.push("games must list at least one analytics id"), Number.isNaN(Date.parse(UU.launchedAt)) && uU.push("launchedAt must be an ISO date"), void 0 === UU.killsPerVictim || Number.isInteger(UU.killsPerVictim) && UU.killsPerVictim > 0 || uU.push("killsPerVictim must be a positive integer");
+    const Ys = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+
+    function Xs(ss) {
+      return void 0 === ss || /(Z|[+-]\d\d:\d\d)$/.test(ss) && !Number.isNaN(Date.parse(ss))
+    }
+
+    function rs(ss, ds) {
+      return void 0 === ds || void 0 !== ss.retiresAt && Date.parse(ss.retiresAt) <= Date.parse(ds) ? ss : {
+        ...ss,
+        retiresAt: ds
+      }
+    }
+    const Es = function(ss) {
+        var ds, xs, Es, qs, Ns;
+        const Ks = null !== (ds = ss.counters) && void 0 !== ds ? ds : {},
+          ws = function(ss) {
+            const ds = [],
+              xs = ss.scope === fs._;
+            (0, fs.eb)(ss.scope) || ds.push(`scope must match ${fs.i} and not be a prototype key`), xs !== (ss.games === fs.z) ? ds.push(`games is "${fs.z}" exactly for the ${fs._} set`) : 0 === ss.games.length && ds.push("games must list at least one analytics id"), Number.isNaN(Date.parse(ss.launchedAt)) && ds.push("launchedAt must be an ISO date"), Xs(ss.retiresAt) || ds.push(Ys), void 0 === ss.killsPerVictim || Number.isInteger(ss.killsPerVictim) && ss.killsPerVictim > 0 || ds.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: aU = null
-            } = UU;
-            null === aU || Number.isInteger(aU) && aU > 0 || uU.push("seedVersion must be a positive integer");
-            for (const gU in UU.counters) {
-              (0, tU.bb)(gU) || uU.push(`counter ${gU} must match ${tU.j} and not be a prototype key`);
+              seedVersion: Bs = null
+            } = ss;
+            null === Bs || Number.isInteger(Bs) && Bs > 0 || ds.push("seedVersion must be a positive integer");
+            for (const Gs in ss.counters) {
+              (0, fs.eb)(Gs) || ds.push(`counter ${Gs} must match ${fs.i} and not be a prototype key`);
               const {
-                kind: aU = "sum",
-                mirrorsStat: pU,
-                mirrorsMatch: nU,
-                maxPerMinute: NU,
-                counts: dU,
-                skipsCreative: AU
-              } = UU.counters[gU];
-              AU && !FU && uU.push(`counter ${gU}: only the ${tU.ab} set's counters skip creative (achievementsPlugin)`), "derived" !== aU || FU && tU.A.includes(gU) || uU.push(`counter ${gU}: only the ${tU.ab} set has derived counters, named ${tU.A.join(", ")}`), void 0 === pU || !FU && "derived" !== aU && 0 !== pU.length || uU.push(`counter ${gU}: only a game set's stored counters mirror a stat`), void 0 === nU || !FU && "sum" === aU && "won" === nU === ("matchResults" === dU) || uU.push(`counter ${gU}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === NU ? FU && "sum" === aU : "sum" !== aU || !(Number.isInteger(NU) && NU > 0)) && uU.push(`counter ${gU}: the ${tU.ab} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 !== dU && "sum" !== aU && uU.push(`counter ${gU}: only a "sum" counter counts events`)
+                kind: Bs = "sum",
+                mirrorsStat: Ys,
+                mirrorsMatch: Xs,
+                maxPerMinute: rs,
+                counts: Es,
+                skipsCreative: qs
+              } = ss.counters[Gs];
+              qs && !xs && ds.push(`counter ${Gs}: only the ${fs._} set's counters skip creative (achievementsPlugin)`), "derived" !== Bs || xs && fs.A.includes(Gs) || ds.push(`counter ${Gs}: only the ${fs._} set has derived counters, named ${fs.A.join(", ")}`), void 0 === Ys || !xs && "derived" !== Bs && 0 !== Ys.length || ds.push(`counter ${Gs}: only a game set's stored counters mirror a stat`), void 0 === Xs || !xs && "sum" === Bs && "won" === Xs === ("matchResults" === Es) || ds.push(`counter ${Gs}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === rs ? xs && "sum" === Bs : "sum" !== Bs || !(Number.isInteger(rs) && rs > 0)) && ds.push(`counter ${Gs}: the ${fs._} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 !== Es && "sum" !== Bs && ds.push(`counter ${Gs}: only a "sum" counter counts events`)
             }
-            return uU
-          }(UU),
-          oU = null !== (FU = UU.reward) && void 0 !== FU ? FU : null,
-          WU = oU && function(UU, uU) {
-            return !uU && tU.u.includes(UU.currency) && tU.d.every((uU => {
-              var FU;
-              return aU(null === (FU = UU.byDifficulty) || void 0 === FU ? void 0 : FU[uU])
+            return ds
+          }(ss),
+          Ls = null !== (xs = ss.reward) && void 0 !== xs ? xs : null,
+          Vs = Ls && function(ss, ds) {
+            return !ds && fs.t.includes(ss.currency) && fs.d.every((ds => {
+              var xs;
+              return Bs(null === (xs = ss.byDifficulty) || void 0 === xs ? void 0 : xs[ds])
             }))
-          }(oU, UU.scope === tU.ab) ? oU : null;
-        null !== oU && null === WU && AU.push(`reward: only a game set pays one, in a known currency, an integer 1-${tU.q} for each difficulty`);
-        const KU = {};
-        for (const tU in UU.achievements) {
-          const uU = gU(tU, UU.achievements[tU], dU, null !== oU);
-          0 === uU.length && (KU[tU] = UU.achievements[tU]), AU.push(...uU)
+          }(Ls, ss.scope === fs._) ? Ls : null;
+        null !== Ls && null === Vs && ws.push(`reward: only a game set pays one, in a known currency, an integer 1-${fs.r} for each difficulty`);
+        const Fs = Xs(ss.retiresAt) ? ss.retiresAt : void 0,
+          is = {};
+        for (const fs in ss.achievements) {
+          const ds = Gs(fs, ss.achievements[fs], Ks, null !== Ls);
+          0 === ds.length && (is[fs] = rs(ss.achievements[fs], Fs)), ws.push(...ds)
         }
-        if (AU.length > 0) {
-          const uU = `Invalid achievement set "${UU.scope}":\n${AU.join("\n")}`;
-          0, console.error(uU)
+        if (ws.length > 0) {
+          const ds = `Invalid achievement set "${ss.scope}":\n${ws.join("\n")}`;
+          0, console.error(ds)
         }
         return {
-          scope: UU.scope,
-          games: UU.games,
-          earnIn: null !== (pU = UU.earnIn) && void 0 !== pU ? pU : "publicLobbies",
-          seedVersion: null !== (nU = UU.seedVersion) && void 0 !== nU ? nU : null,
-          killsPerVictim: null !== (NU = UU.killsPerVictim) && void 0 !== NU ? NU : 3,
-          reward: WU,
-          launchedAt: UU.launchedAt,
-          counters: dU,
-          achievements: KU
+          scope: ss.scope,
+          games: ss.games,
+          earnIn: null !== (Es = ss.earnIn) && void 0 !== Es ? Es : "publicLobbies",
+          seedVersion: null !== (qs = ss.seedVersion) && void 0 !== qs ? qs : null,
+          killsPerVictim: null !== (Ns = ss.killsPerVictim) && void 0 !== Ns ? Ns : 3,
+          reward: Vs,
+          launchedAt: ss.launchedAt,
+          counters: Ks,
+          achievements: is
         }
       }({
-        scope: tU.ab,
-        games: tU.x,
+        scope: fs._,
+        games: fs.z,
         launchedAt: "2026-11-12",
-        seedVersion: 2,
+        seedVersion: 3,
         counters: {
           games_played: {
             maxPerMinute: 5,
@@ -111,7 +124,7 @@ export const modules = {
             publicOnly: !0
           },
           items_crafted: {
-            maxPerMinute: 600,
+            maxPerMinute: 100,
             publicOnly: !0
           },
           fish_caught: {
@@ -119,11 +132,11 @@ export const modules = {
             publicOnly: !0
           },
           chests_opened: {
-            maxPerMinute: 60,
+            maxPerMinute: 20,
             publicOnly: !0
           },
           emotes_played: {
-            maxPerMinute: 30,
+            maxPerMinute: 6,
             publicOnly: !0
           },
           jumps: {
@@ -149,6 +162,16 @@ export const modules = {
               counter: "games_played",
               target: 10
             }
+          },
+          games_25: {
+            title: "Back for More",
+            description: "Play 25 games",
+            category: "general",
+            progress: {
+              counter: "games_played",
+              target: 25
+            },
+            addedAt: "2026-12-04"
           },
           games_100: {
             title: "Seasoned Player",
@@ -178,6 +201,16 @@ export const modules = {
               counter: "play_minutes",
               target: 60
             }
+          },
+          play_3_hours: {
+            title: "Getting Comfy",
+            description: "Play for 3 hours in total",
+            category: "general",
+            progress: {
+              counter: "play_minutes",
+              target: 180
+            },
+            addedAt: "2026-12-04"
           },
           play_10_hours: {
             title: "Time Flies",
@@ -230,6 +263,32 @@ export const modules = {
             hint: "Keep going, even when it doesn't go your way",
             addedAt: "2026-11-12"
           },
+          losses_100: {
+            title: "Never Give Up",
+            description: "Play on through 100 lost matches",
+            category: "general",
+            progress: {
+              counter: "losses",
+              target: 100
+            },
+            difficulty: "medium",
+            secret: !0,
+            hint: "Get back up, again and again",
+            addedAt: "2026-12-04"
+          },
+          losses_1000: {
+            title: "Unbreakable",
+            description: "Play on through 1,000 lost matches",
+            category: "general",
+            progress: {
+              counter: "losses",
+              target: 1e3
+            },
+            difficulty: "hard",
+            secret: !0,
+            hint: "Nothing keeps you down for long",
+            addedAt: "2026-12-04"
+          },
           blocks_placed_100: {
             title: "Builder",
             description: "Place 100 blocks",
@@ -248,6 +307,17 @@ export const modules = {
               target: 1e4
             },
             difficulty: "medium"
+          },
+          blocks_placed_100000: {
+            title: "Grand Architect",
+            description: "Place 100,000 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_placed",
+              target: 1e5
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
           },
           blocks_broken_100: {
             title: "Breaking Ground",
@@ -268,6 +338,17 @@ export const modules = {
             },
             difficulty: "medium"
           },
+          blocks_broken_100000: {
+            title: "Wrecking Ball",
+            description: "Break 100,000 blocks",
+            category: "building",
+            progress: {
+              counter: "blocks_broken",
+              target: 1e5
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
           items_crafted_50: {
             title: "Crafty",
             description: "Craft 50 items",
@@ -277,6 +358,28 @@ export const modules = {
               target: 50
             }
           },
+          items_crafted_1000: {
+            title: "Artisan",
+            description: "Craft 1,000 items",
+            category: "building",
+            progress: {
+              counter: "items_crafted",
+              target: 1e3
+            },
+            difficulty: "medium",
+            addedAt: "2026-12-04"
+          },
+          items_crafted_10000: {
+            title: "Crafting Legend",
+            description: "Craft 10,000 items",
+            category: "building",
+            progress: {
+              counter: "items_crafted",
+              target: 1e4
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
           first_player_kill: {
             title: "Worthy Opponent",
             description: "Defeat another player",
@@ -285,6 +388,17 @@ export const modules = {
               counter: "player_kills",
               target: 1
             }
+          },
+          player_kills_50: {
+            title: "Contender",
+            description: "Defeat 50 players",
+            category: "combat",
+            progress: {
+              counter: "player_kills",
+              target: 50
+            },
+            difficulty: "medium",
+            addedAt: "2026-12-04"
           },
           player_kills_500: {
             title: "Battle Hardened",
@@ -296,6 +410,16 @@ export const modules = {
             },
             difficulty: "hard"
           },
+          mob_kills_10: {
+            title: "Mob Swatter",
+            description: "Defeat 10 mobs",
+            category: "combat",
+            progress: {
+              counter: "mob_kills",
+              target: 10
+            },
+            addedAt: "2026-12-04"
+          },
           mob_kills_100: {
             title: "Monster Hunter",
             description: "Defeat 100 mobs",
@@ -306,6 +430,17 @@ export const modules = {
             },
             difficulty: "medium"
           },
+          mob_kills_1000: {
+            title: "Monster Slayer",
+            description: "Defeat 1,000 mobs",
+            category: "combat",
+            progress: {
+              counter: "mob_kills",
+              target: 1e3
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
           fish_10: {
             title: "Gone Fishing",
             description: "Catch 10 fish",
@@ -314,6 +449,40 @@ export const modules = {
               counter: "fish_caught",
               target: 10
             }
+          },
+          fish_100: {
+            title: "Catch of the Day",
+            description: "Catch 100 fish",
+            category: "exploration",
+            progress: {
+              counter: "fish_caught",
+              target: 100
+            },
+            difficulty: "medium",
+            addedAt: "2026-12-04"
+          },
+          fish_1000: {
+            title: "Master Angler",
+            description: "Catch 1,000 fish",
+            category: "exploration",
+            progress: {
+              counter: "fish_caught",
+              target: 1e3
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
+          },
+          chests_10: {
+            title: "Sneak Peek",
+            description: "Open 10 chests",
+            category: "exploration",
+            progress: {
+              counter: "chests_opened",
+              target: 10
+            },
+            secret: !0,
+            hint: "Some boxes are worth a look",
+            addedAt: "2026-12-04"
           },
           chests_100: {
             title: "Treasure Seeker",
@@ -327,6 +496,19 @@ export const modules = {
             secret: !0,
             hint: "What could be inside all those boxes?"
           },
+          chests_1000: {
+            title: "Treasure Hoarder",
+            description: "Open 1,000 chests",
+            category: "exploration",
+            progress: {
+              counter: "chests_opened",
+              target: 1e3
+            },
+            difficulty: "hard",
+            secret: !0,
+            hint: "Leave no lid unlifted",
+            addedAt: "2026-12-04"
+          },
           jumps_1000: {
             title: "Bouncy",
             description: "Jump 1,000 times",
@@ -335,6 +517,28 @@ export const modules = {
               counter: "jumps",
               target: 1e3
             }
+          },
+          jumps_25000: {
+            title: "Spring Loaded",
+            description: "Jump 25,000 times",
+            category: "exploration",
+            progress: {
+              counter: "jumps",
+              target: 25e3
+            },
+            difficulty: "medium",
+            addedAt: "2026-12-04"
+          },
+          jumps_250000: {
+            title: "Defying Gravity",
+            description: "Jump 250,000 times",
+            category: "exploration",
+            progress: {
+              counter: "jumps",
+              target: 25e4
+            },
+            difficulty: "hard",
+            addedAt: "2026-12-04"
           },
           first_emote: {
             title: "Express Yourself",
@@ -346,6 +550,29 @@ export const modules = {
             },
             secret: !0,
             hint: "Show everyone how you feel"
+          },
+          emotes_100: {
+            title: "Showstopper",
+            description: "Play 100 emotes",
+            category: "social",
+            progress: {
+              counter: "emotes_played",
+              target: 100
+            },
+            difficulty: "medium",
+            secret: !0,
+            hint: "Keep the show going",
+            addedAt: "2026-12-04"
+          },
+          modes_2: {
+            title: "Day Tripper",
+            description: "Play 2 different games",
+            category: "exploration",
+            progress: {
+              counter: "modes_played",
+              target: 2
+            },
+            addedAt: "2026-12-04"
           },
           explorer: {
             title: "Explorer",
@@ -412,7 +639,19 @@ export const modules = {
             difficulty: "medium",
             secret: !0,
             hint: "Even the one who built Bloxd can be beaten",
-            addedAt: "2026-11-17"
+            addedAt: "2026-11-17",
+            retired: !0,
+            retiresAt: "2026-12-04T12:00:00Z"
+          },
+          defeat_slushie: {
+            title: "Brain Freeze",
+            description: "Defeat Slushie, a Bloxd developer",
+            category: "combat",
+            difficulty: "medium",
+            secret: !0,
+            hint: "This week only: a frosty developer can be beaten",
+            addedAt: "2026-12-04",
+            retiresAt: "2026-12-11T17:00:00Z"
           },
           add_friend: {
             title: "Friendly Face",
@@ -443,92 +682,92 @@ export const modules = {
           }
         }
       }),
-      nU = [{
-        set: pU,
-        loadIcons: () => FU.e(278).then((() => FU(54473))).then((UU => UU.globalAchievementIcons))
+      qs = [{
+        set: Es,
+        loadIcons: () => xs.e(278).then((() => xs(54266))).then((ss => ss.globalAchievementIcons))
       }],
-      NU = nU.map((UU => {
+      Ns = qs.map((ss => {
         let {
-          set: uU
-        } = UU;
-        return uU.scope
+          set: ds
+        } = ss;
+        return ds.scope
       }));
 
-    function dU(UU, uU) {
-      var FU;
-      let tU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const aU = null === (FU = nU.find((uU => uU.set.scope === UU))) || void 0 === FU ? void 0 : FU.set;
-      return void 0 !== aU && Object.hasOwn("achievement" === tU ? aU.achievements : aU.counters, uU)
+    function Ks(ss, ds) {
+      var xs;
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const Bs = null === (xs = qs.find((ds => ds.set.scope === ss))) || void 0 === xs ? void 0 : xs.set;
+      return void 0 !== Bs && Object.hasOwn("achievement" === fs ? Bs.achievements : Bs.counters, ds)
     }
   },
-  39566: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => pU,
-      f: () => gU,
-      h: () => nU,
-      i: () => NU
+  39395: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ys,
+      c: () => Gs,
+      g: () => Xs,
+      k: () => rs
     });
-    var tU = FU(39540);
-    const aU = /^custom_[A-Za-z0-9_-]{21}$/;
+    var fs = xs(39369);
+    const Bs = /^custom_[A-Za-z0-9_-]{21}$/;
 
-    function gU(UU, uU) {
-      return `${UU}/${uU}`
+    function Gs(ss, ds) {
+      return `${ss}/${ds}`
     }
-    const pU = gU(tU.ab, tU.m);
+    const Ys = Gs(fs._, fs.j);
 
-    function nU(UU) {
-      return aU.test(UU)
+    function Xs(ss) {
+      return Bs.test(ss)
     }
 
-    function NU(UU) {
-      const uU = UU.indexOf("/"),
-        FU = UU.slice(0, uU),
-        aU = UU.slice(uU + 1);
-      return uU > 0 && ((0, tU.bb)(FU) || nU(FU)) && (0, tU.bb)(aU) ? {
-        scope: FU,
-        name: aU
+    function rs(ss) {
+      const ds = ss.indexOf("/"),
+        xs = ss.slice(0, ds),
+        Bs = ss.slice(ds + 1);
+      return ds > 0 && ((0, fs.eb)(xs) || Xs(xs)) && (0, fs.eb)(Bs) ? {
+        scope: xs,
+        name: Bs
       } : null
     }
   },
-  39610: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => aU,
-      c: () => xU,
-      e: () => oU
+  39431: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Bs,
+      g: () => Ls,
+      i: () => Ns
     });
-    var tU = FU(36838);
-    const aU = !1,
-      gU = 12e3,
-      pU = 101,
-      nU = tU.c,
-      NU = (() => {
-        const UU = (gU / 1e3) ** (1 / (pU - 2)),
-          uU = 1e3 / nU,
-          FU = [0, 0];
-        for (let tU = 2; tU <= pU; tU++) FU.push(FU[tU - 1] + Math.round(uU * UU ** (tU - 2)) * nU);
-        return FU
+    var fs = xs(36778);
+    const Bs = !1,
+      Gs = 12e3,
+      Ys = 101,
+      Xs = fs.e,
+      rs = (() => {
+        const ss = (Gs / 1e3) ** (1 / (Ys - 2)),
+          ds = 1e3 / Xs,
+          xs = [0, 0];
+        for (let fs = 2; fs <= Ys; fs++) xs.push(xs[fs - 1] + Math.round(ds * ss ** (fs - 2)) * Xs);
+        return xs
       })();
 
-    function dU(UU) {
-      return UU < pU ? NU[UU + 1] - NU[UU] : gU
+    function Es(ss) {
+      return ss < Ys ? rs[ss + 1] - rs[ss] : Gs
     }
 
-    function AU(UU) {
-      return UU <= pU ? NU[Math.max(UU, 1)] : NU[pU] + (UU - pU) * gU
+    function qs(ss) {
+      return ss <= Ys ? rs[Math.max(ss, 1)] : rs[Ys] + (ss - Ys) * Gs
     }
 
-    function oU(UU) {
-      let uU;
-      if (UU >= NU[pU]) uU = pU + Math.floor((UU - NU[pU]) / gU);
+    function Ns(ss) {
+      let ds;
+      if (ss >= rs[Ys]) ds = Ys + Math.floor((ss - rs[Ys]) / Gs);
       else
-        for (uU = 1; NU[uU + 1] <= UU;) uU++;
+        for (ds = 1; rs[ds + 1] <= ss;) ds++;
       return {
-        level: uU,
-        xpIntoLevel: UU - AU(uU),
-        xpForNextLevel: dU(uU)
+        level: ds,
+        xpIntoLevel: ss - qs(ds),
+        xpForNextLevel: Es(ds)
       }
     }
-    const WU = [
+    const Ks = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -538,7 +777,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      KU = {
+      ws = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -549,259 +788,266 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function xU(UU) {
-      return KU[function(UU) {
-        var uU;
-        return (null !== (uU = WU.findLast((uU => {
-          let [, FU] = uU;
-          return UU >= FU
-        }))) && void 0 !== uU ? uU : WU[0])[0]
-      }(UU)]
+    function Ls(ss) {
+      return ws[function(ss) {
+        var ds;
+        return (null !== (ds = Ks.findLast((ds => {
+          let [, xs] = ds;
+          return ss >= xs
+        }))) && void 0 !== ds ? ds : Ks[0])[0]
+      }(ss)]
     }
   },
-  39582: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => NU,
-      e: () => nU,
-      g: () => WU,
-      k: () => dU,
-      m: () => KU
+  39407: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => rs,
+      g: () => Xs,
+      k: () => Ks,
+      m: () => Es,
+      o: () => ws
     });
-    var tU = FU(229),
-      aU = FU(39566),
-      gU = FU(39540),
-      pU = FU(39591);
-    const nU = 3,
-      NU = 64,
-      dU = 20,
-      AU = 64,
-      oU = 1;
+    var fs = xs(139),
+      Bs = xs(39395),
+      Gs = xs(39369),
+      Ys = xs(39416);
+    const Xs = 3,
+      rs = 64,
+      Es = 20,
+      qs = 64,
+      Ns = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function WU() {
+    function Ks() {
       return {
-        unlocks: (0, tU.f)(),
-        claims: (0, tU.f)(),
-        counters: (0, tU.f)(),
+        unlocks: (0, fs.f)(),
+        claims: (0, fs.f)(),
+        counters: (0, fs.f)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, tU.f)(),
-        companions: (0, tU.f)(),
+        seeds: (0, fs.f)(),
+        companions: (0, fs.f)(),
         announcedOutOfGame: [],
-        schema: oU,
-        unknownFields: (0, tU.f)()
+        schema: Ns,
+        unknownFields: (0, fs.f)()
       }
     }
 
-    function KU(UU) {
-      const uU = new Set(UU.filter((UU => {
-          var uU;
-          return "string" === typeof UU && (null === (uU = (0, aU.i)(UU)) || void 0 === uU ? void 0 : uU.scope) === gU.ab
+    function ws(ss) {
+      const ds = new Set(ss.filter((ss => {
+          var ds;
+          return "string" === typeof ss && (null === (ds = (0, Bs.k)(ss)) || void 0 === ds ? void 0 : ds.scope) === Gs._
         }))),
-        FU = pU.b.filter((UU => uU.has(UU)));
-      return [...new Set([...FU, ...uU])].slice(0, AU)
+        xs = Ys.b.filter((ss => ds.has(ss)));
+      return [...new Set([...xs, ...ds])].slice(0, qs)
     }
   },
-  39564: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => pU,
-      h: () => nU
+  39389: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ys,
+      f: () => Xs
     });
-    var tU = FU(39566),
-      aU = FU(39540),
-      gU = FU(39557);
-    class pU {
-      constructor(UU) {
-        this.sets = UU, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const uU = UU.filter((UU => UU.games === aU.x));
-        if (1 !== uU.length) throw new Error(`Expected one global achievement set, got ${uU.length}`);
-        this.globalSet = uU[0];
-        for (const FU of UU) this.add(FU);
-        for (const FU of this.setsByGame.values()) FU.sort(((UU, uU) => UU.games.length - uU.games.length))
+    var fs = xs(39395),
+      Bs = xs(39369),
+      Gs = xs(39387);
+    class Ys {
+      constructor(ss) {
+        this.sets = ss, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const ds = ss.filter((ss => ss.games === Bs.z));
+        if (1 !== ds.length) throw new Error(`Expected one global achievement set, got ${ds.length}`);
+        this.globalSet = ds[0];
+        for (const xs of ss) this.add(xs);
+        for (const xs of this.setsByGame.values()) xs.sort(((ss, ds) => ss.games.length - ds.games.length))
       }
-      add(UU) {
-        if (this.setByScope.has(UU.scope) || (0, tU.h)(UU.scope)) throw new Error(`Achievement set scope ${UU.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(UU.scope, UU), UU.games !== aU.x)
-          for (const FU of UU.games) {
-            var uU;
-            const tU = null !== (uU = this.setsByGame.get(FU)) && void 0 !== uU ? uU : [];
-            tU.push(UU), this.setsByGame.set(FU, tU)
+      add(ss) {
+        if (this.setByScope.has(ss.scope) || (0, fs.g)(ss.scope)) throw new Error(`Achievement set scope ${ss.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(ss.scope, ss), ss.games !== Bs.z)
+          for (const xs of ss.games) {
+            var ds;
+            const fs = null !== (ds = this.setsByGame.get(xs)) && void 0 !== ds ? ds : [];
+            fs.push(ss), this.setsByGame.set(xs, fs)
           }
       }
-      getAchievementSet(UU) {
-        var uU;
-        return null !== (uU = this.setByScope.get(UU)) && void 0 !== uU ? uU : null
+      getAchievementSet(ss) {
+        var ds;
+        return null !== (ds = this.setByScope.get(ss)) && void 0 !== ds ? ds : null
       }
-      getAchievementSetsForGame(UU) {
-        var uU;
-        return null !== (uU = this.setsByGame.get(UU)) && void 0 !== uU ? uU : []
+      getAchievementSetsForGame(ss) {
+        var ds;
+        return null !== (ds = this.setsByGame.get(ss)) && void 0 !== ds ? ds : []
       }
-      getModeKey(UU) {
-        var uU, FU;
-        return null !== (uU = null === (FU = this.getAchievementSetsForGame(UU)[0]) || void 0 === FU ? void 0 : FU.scope) && void 0 !== uU ? uU : UU
+      getModeKey(ss) {
+        var ds, xs;
+        return null !== (ds = null === (xs = this.getAchievementSetsForGame(ss)[0]) || void 0 === xs ? void 0 : xs.scope) && void 0 !== ds ? ds : ss
       }
-      getDefinition(UU) {
-        const uU = (0, tU.i)(UU),
-          FU = uU && this.getAchievementSet(uU.scope);
-        return FU && Object.hasOwn(FU.achievements, uU.name) ? FU.achievements[uU.name] : null
+      getDefinition(ss) {
+        const ds = (0, fs.k)(ss),
+          xs = ds && this.getAchievementSet(ds.scope);
+        return xs && Object.hasOwn(xs.achievements, ds.name) ? xs.achievements[ds.name] : null
       }
-      getReward(UU) {
-        const uU = (0, tU.i)(UU),
-          FU = uU && this.getAchievementSet(uU.scope);
-        return FU ? (0, aU.N)(FU, uU.name) : null
+      getReward(ss) {
+        const ds = (0, fs.k)(ss),
+          xs = ds && this.getAchievementSet(ds.scope);
+        return xs ? (0, Bs.N)(xs, ds.name) : null
       }
-      isClaimableIn(UU, uU) {
-        var FU;
-        if (null === this.getReward(UU)) return !0;
-        const aU = null === (FU = (0, tU.i)(UU)) || void 0 === FU ? void 0 : FU.scope;
-        return void 0 !== aU && uU.includes(aU)
+      isClaimableIn(ss, ds) {
+        var xs;
+        if (null === this.getReward(ss)) return !0;
+        const Bs = null === (xs = (0, fs.k)(ss)) || void 0 === xs ? void 0 : xs.scope;
+        return void 0 !== Bs && ds.includes(Bs)
       }
-      getKnownKeys(UU) {
-        return UU.filter((UU => null !== this.getDefinition(UU)))
+      getKnownKeys(ss) {
+        return ss.filter((ss => null !== this.getDefinition(ss)))
       }
     }
-    const nU = new pU(gU.b.map((UU => {
+    const Xs = new Ys(Gs.d.map((ss => {
       let {
-        set: uU
-      } = UU;
-      return uU
-    })).sort(((UU, uU) => Number(uU.games === aU.x) - Number(UU.games === aU.x) || (UU.scope < uU.scope ? -1 : UU.scope > uU.scope ? 1 : 0))))
+        set: ds
+      } = ss;
+      return ds
+    })).sort(((ss, ds) => Number(ds.games === Bs.z) - Number(ss.games === Bs.z) || (ss.scope < ds.scope ? -1 : ss.scope > ds.scope ? 1 : 0))))
   },
-  39540: (UU, uU, FU) => {
-    FU.d(uU, {
-      A: () => KU,
-      D: () => vU,
-      F: () => cU,
-      G: () => hU,
-      K: () => JU,
-      L: () => sU,
-      N: () => yU,
-      P: () => SU,
-      S: () => ZU,
-      U: () => EU,
-      Y: () => zU,
-      ab: () => oU,
-      b: () => dU,
-      bb: () => eU,
-      d: () => aU,
-      db: () => PU,
-      eb: () => GU,
-      g: () => xU,
-      j: () => LU,
-      m: () => WU,
-      n: () => iU,
-      q: () => NU,
-      u: () => nU,
-      w: () => pU,
-      x: () => AU
+  39369: (ss, ds, xs) => {
+    xs.d(ds, {
+      A: () => ws,
+      D: () => us,
+      E: () => Hs,
+      F: () => bs,
+      J: () => Ts,
+      L: () => es,
+      N: () => cs,
+      O: () => ys,
+      S: () => Zs,
+      V: () => Ws,
+      W: () => Us,
+      _: () => Ns,
+      b: () => Es,
+      bb: () => vs,
+      d: () => Bs,
+      eb: () => Fs,
+      g: () => Ls,
+      i: () => Vs,
+      ib: () => Ss,
+      j: () => Ks,
+      lb: () => Rs,
+      n: () => gs,
+      r: () => rs,
+      t: () => Xs,
+      x: () => Ys,
+      z: () => qs
     });
-    var tU = FU(229);
-    const aU = ["easy", "medium", "hard"],
-      gU = {
+    var fs = xs(139);
+    const Bs = ["easy", "medium", "hard"],
+      Gs = {
         easy: 100,
         medium: 250,
         hard: 500
       },
-      pU = 5e3,
-      nU = ["coins", "diamonds"],
-      NU = 1e3,
-      dU = ["general", "combat", "building", "exploration", "social", "mastery"],
-      AU = "*",
-      oU = "account",
-      WU = "play_minutes",
-      KU = ["modes_played", "achievements_unlocked", "achievement_xp", "games_mastered"],
-      xU = 8,
-      LU = /^[a-z0-9_]{1,32}$/;
+      Ys = 5e3,
+      Xs = ["coins", "diamonds"],
+      rs = 1e3,
+      Es = ["general", "combat", "building", "exploration", "social", "mastery"],
+      qs = "*",
+      Ns = "account",
+      Ks = "play_minutes",
+      ws = ["modes_played", "achievements_unlocked", "achievement_xp", "games_mastered"],
+      Ls = 8,
+      Vs = /^[a-z0-9_]{1,32}$/;
 
-    function eU(UU) {
-      return LU.test(UU) && !(0, tU.e)(UU)
+    function Fs(ss) {
+      return Vs.test(ss) && !(0, fs.d)(ss)
     }
-    const bU = 32,
-      qU = 80,
-      CU = 60,
-      vU = 1,
-      iU = 1e6;
+    const is = 32,
+      Os = 80,
+      ps = 60,
+      us = 1,
+      gs = 1e6;
 
-    function sU(UU, uU) {
-      var FU;
-      const tU = null === (FU = uU.progress) || void 0 === FU ? void 0 : FU.counter,
-        aU = void 0 !== tU && Object.hasOwn(UU.counters, tU) ? UU.counters[tU] : void 0;
-      return (UU.games === AU || "anyLobby" === UU.earnIn) && void 0 !== aU && function(UU) {
-        return !0 === UU.publicOnly || "matchResults" === UU.counts || void 0 !== UU.mirrorsMatch
-      }(aU) ? aU.skipsCreative ? "publicGamesNotCreative" : "publicGames" : null
-    }
-
-    function GU(UU) {
-      const uU = [];
-      return (0 === UU.title.trim().length || UU.title.length > bU) && uU.push(`title must be 1-${bU} characters`), (0 === UU.description.trim().length || UU.description.length > qU) && uU.push(`description must be 1-${qU} characters`), void 0 !== UU.hint && (0 === UU.hint.trim().length || UU.hint.length > CU) && uU.push(`hint must be 1-${CU} characters`), void 0 === UU.hint || UU.secret || uU.push("only secret achievements have hints"), uU
+    function es(ss, ds) {
+      var xs;
+      const fs = null === (xs = ds.progress) || void 0 === xs ? void 0 : xs.counter,
+        Bs = void 0 !== fs && Object.hasOwn(ss.counters, fs) ? ss.counters[fs] : void 0;
+      return (ss.games === qs || "anyLobby" === ss.earnIn) && void 0 !== Bs && function(ss) {
+        return !0 === ss.publicOnly || "matchResults" === ss.counts || void 0 !== ss.mirrorsMatch
+      }(Bs) ? Bs.skipsCreative ? "publicGamesNotCreative" : "publicGames" : null
     }
 
-    function PU(UU, uU) {
-      return Number.isInteger(UU) && UU >= uU && UU <= iU
+    function Rs(ss) {
+      const ds = [];
+      return (0 === ss.title.trim().length || ss.title.length > is) && ds.push(`title must be 1-${is} characters`), (0 === ss.description.trim().length || ss.description.length > Os) && ds.push(`description must be 1-${Os} characters`), void 0 !== ss.hint && (0 === ss.hint.trim().length || ss.hint.length > ps) && ds.push(`hint must be 1-${ps} characters`), void 0 === ss.hint || ss.secret || ds.push("only secret achievements have hints"), ds
     }
 
-    function hU(UU) {
-      var uU;
-      return null !== (uU = UU.difficulty) && void 0 !== uU ? uU : "easy"
+    function Ss(ss, ds) {
+      return Number.isInteger(ss) && ss >= ds && ss <= gs
     }
 
-    function EU(UU) {
-      var uU;
-      return null !== (uU = UU.xp) && void 0 !== uU ? uU : gU[hU(UU)]
+    function bs(ss) {
+      var ds;
+      return null !== (ds = ss.difficulty) && void 0 !== ds ? ds : "easy"
     }
 
-    function yU(UU, uU) {
-      var FU;
-      if (!UU.reward || !Object.hasOwn(UU.achievements, uU)) return null;
-      const tU = UU.achievements[uU];
+    function Ws(ss) {
+      var ds;
+      return null !== (ds = ss.xp) && void 0 !== ds ? ds : Gs[bs(ss)]
+    }
+
+    function cs(ss, ds) {
+      var xs;
+      if (!ss.reward || !Object.hasOwn(ss.achievements, ds)) return null;
+      const fs = ss.achievements[ds];
       return {
-        currency: UU.reward.currency,
-        amount: null !== (FU = tU.reward) && void 0 !== FU ? FU : UU.reward.byDifficulty[hU(tU)]
+        currency: ss.reward.currency,
+        amount: null !== (xs = fs.reward) && void 0 !== xs ? xs : ss.reward.byDifficulty[bs(fs)]
       }
     }
 
-    function cU(UU, uU) {
-      var FU;
-      return null !== (FU = UU.counters[uU].kind) && void 0 !== FU ? FU : "sum"
+    function Hs(ss, ds) {
+      var xs;
+      return null !== (xs = ss.counters[ds].kind) && void 0 !== xs ? xs : "sum"
     }
 
-    function zU(UU) {
-      return Object.keys(UU.achievements).filter((uU => !UU.achievements[uU].retired))
+    function vs(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      return !0 === ss.retired || void 0 !== ss.retiresAt && ds >= Date.parse(ss.retiresAt)
     }
 
-    function JU(UU, uU) {
-      return Object.keys(UU.achievements).filter((FU => {
-        var tU;
-        return (null === (tU = UU.achievements[FU].progress) || void 0 === tU ? void 0 : tU.counter) === uU
-      })).sort(((uU, FU) => UU.achievements[uU].progress.target - UU.achievements[FU].progress.target))
+    function Us(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      return Object.keys(ss.achievements).filter((xs => !vs(ss.achievements[xs], ds)))
     }
 
-    function SU(UU, uU) {
-      return JU(UU, uU).filter((uU => !UU.achievements[uU].retired))
+    function Ts(ss, ds) {
+      return Object.keys(ss.achievements).filter((xs => {
+        var fs;
+        return (null === (fs = ss.achievements[xs].progress) || void 0 === fs ? void 0 : fs.counter) === ds
+      })).sort(((ds, xs) => ss.achievements[ds].progress.target - ss.achievements[xs].progress.target))
     }
 
-    function ZU(UU) {
-      const uU = [];
-      for (const FU in UU.counters) {
-        const tU = SU(UU, FU);
-        tU.length >= 2 && uU.push({
-          counter: FU,
-          ids: tU
+    function ys(ss, ds) {
+      return Ts(ss, ds).filter((ds => !vs(ss.achievements[ds])))
+    }
+
+    function Zs(ss) {
+      const ds = [];
+      for (const xs in ss.counters) {
+        const fs = ys(ss, xs);
+        fs.length >= 2 && ds.push({
+          counter: xs,
+          ids: fs
         })
       }
-      return uU
+      return ds
     }
   },
-  39591: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => gU
+  39416: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Gs
     });
-    var tU = FU(39566),
-      aU = FU(39540);
-    const gU = ["create_party", "add_friend", "publish_game", "own_world", "youtube_visit", "discord_visit"].map((UU => (0, tU.f)(aU.ab, UU)))
+    var fs = xs(39395),
+      Bs = xs(39369);
+    const Gs = ["create_party", "add_friend", "publish_game", "own_world", "youtube_visit", "discord_visit"].map((ss => (0, fs.c)(Bs._, ss)))
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

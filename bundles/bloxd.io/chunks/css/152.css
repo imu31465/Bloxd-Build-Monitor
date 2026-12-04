@@ -108,6 +108,7 @@
   color: #ff8a80
 }
 
+.ShaderPackCategory .ShaderPackSummary .ShaderPackStatus.NotEveryBrowser,
 .ShaderPackCategory .ShaderPackSummary .ShaderPackStatus.OffInStrict {
   color: #fcd373
 }

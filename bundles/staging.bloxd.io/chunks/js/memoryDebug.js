@@ -1,80 +1,80 @@
 export const id = 52;
 export const ids = [52];
 export const modules = {
-  6337: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      startMemoryDebug: () => KU
+  6506: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      startMemoryDebug: () => ws
     });
-    var tU = FU(2863),
-      aU = FU(4437);
-    const gU = 6e4,
-      pU = 5,
-      nU = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const NU = 900,
-      dU = 30;
-    var AU = FU(757);
-    const oU = [];
-    let WU = 0;
+    var fs = xs(2822),
+      Bs = xs(4348);
+    const Gs = 6e4,
+      Ys = 5,
+      Xs = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const rs = 900,
+      Es = 30;
+    var qs = xs(1018);
+    const Ns = [];
+    let Ks = 0;
 
-    function KU() {
-      (0, aU.s)() && (0, aU.C)(LU), xU(), setInterval(xU, gU)
+    function ws() {
+      (0, Bs.q)() && (0, Bs.w)(Vs), Ls(), setInterval(Ls, Gs)
     }
 
-    function xU() {
-      var UU;
+    function Ls() {
+      var ss;
       const {
-        client: uU,
-        playedS: FU,
-        snapshot: gU
-      } = (0, AU.r)(), KU = null !== (UU = gU.wasmMainMiB) && void 0 !== UU ? UU : function() {
+        client: ds,
+        playedS: xs,
+        snapshot: Gs
+      } = (0, qs.p)(), ws = null !== (ss = Gs.wasmMainMiB) && void 0 !== ss ? ss : function() {
         try {
-          return (0, AU.W)((0, tU.v)().buffer.byteLength)
+          return (0, qs.T)((0, fs.v)().buffer.byteLength)
         } catch {
           return null
         }
-      }(), xU = {
-        client: uU,
-        playedS: FU,
+      }(), Ls = {
+        client: ds,
+        playedS: xs,
         hidden: document.hidden,
         snapshot: {
-          ...gU,
-          wasmMainMiB: KU
+          ...Gs,
+          wasmMainMiB: ws
         }
-      }, eU = function(UU) {
+      }, Fs = function(ss) {
         let {
-          client: uU,
-          playedS: FU,
-          hidden: tU,
-          snapshot: aU
-        } = UU;
-        const gU = [`client=${null!==uU&&void 0!==uU?uU:"none"}`];
-        null !== FU && gU.push(`playedS=${FU}`);
-        const pU = aU.pageAgeS;
-        "number" === typeof pU && gU.push(`pageAgeS=${pU}`), gU.push("hidden=" + (tU ? 1 : 0));
-        for (const NU of nU) {
-          const UU = aU[NU];
-          "number" === typeof UU && Number.isFinite(UU) && gU.push(`${NU}=${UU}`)
+          client: ds,
+          playedS: xs,
+          hidden: fs,
+          snapshot: Bs
+        } = ss;
+        const Gs = [`client=${null!==ds&&void 0!==ds?ds:"none"}`];
+        null !== xs && Gs.push(`playedS=${xs}`);
+        const Ys = Bs.pageAgeS;
+        "number" === typeof Ys && Gs.push(`pageAgeS=${Ys}`), Gs.push("hidden=" + (fs ? 1 : 0));
+        for (const rs of Xs) {
+          const ss = Bs[rs];
+          "number" === typeof ss && Number.isFinite(ss) && Gs.push(`${rs}=${ss}`)
         }
-        return gU.join(" ")
-      }(xU);
-      if (!(0, aU.s)()) return void(0, aU.l)("memory", eU);
-      oU.push(eU);
-      const bU = WU < dU && function(UU) {
+        return Gs.join(" ")
+      }(Ls);
+      if (!(0, Bs.q)()) return void(0, Bs.k)("memory", Fs);
+      Ns.push(Fs);
+      const is = Ks < Es && function(ss) {
         let {
-          client: uU,
-          playedS: FU,
-          hidden: tU,
-          snapshot: aU
-        } = UU;
-        return "home" === uU && !0 === aU.afterJoin && !tU && null !== FU && FU < NU
-      }(xU);
-      bU && WU++, (bU || oU.length >= pU) && LU()
+          client: ds,
+          playedS: xs,
+          hidden: fs,
+          snapshot: Bs
+        } = ss;
+        return "home" === ds && !0 === Bs.afterJoin && !fs && null !== xs && xs < rs
+      }(Ls);
+      is && Ks++, (is || Ns.length >= Ys) && Vs()
     }
 
-    function LU() {
-      for (const UU of oU.splice(0))(0, aU.l)("memory", UU)
+    function Vs() {
+      for (const ss of Ns.splice(0))(0, Bs.k)("memory", ss)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,34 +1,34 @@
 export const id = 304;
 export const ids = [304];
 export const modules = {
-  44864: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => pU,
-      e: () => AU,
-      g: () => dU
+  44811: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ys,
+      f: () => qs,
+      j: () => Es
     });
-    var tU, aU = FU(40429),
-      gU = FU(40401);
-    ! function(UU) {
-      UU[UU.CW = 0] = "CW", UU[UU.CCW = 1] = "CCW"
-    }(tU || (tU = {}));
-    class pU {
-      static Interpolate(UU, uU, FU, tU, aU) {
-        if (0 === UU) return 0;
-        const gU = 1 - 3 * tU + 3 * uU,
-          pU = 3 * tU - 6 * uU,
-          nU = 3 * uU;
-        let NU = UU;
-        for (let dU = 0; dU < 5; dU++) {
-          const uU = NU * NU;
-          NU -= (gU * (uU * NU) + pU * uU + nU * NU - UU) * (1 / (3 * gU * uU + 2 * pU * NU + nU)), NU = Math.min(1, Math.max(0, NU))
+    var fs, Bs = xs(40301),
+      Gs = xs(40273);
+    ! function(ss) {
+      ss[ss.CW = 0] = "CW", ss[ss.CCW = 1] = "CCW"
+    }(fs || (fs = {}));
+    class Ys {
+      static Interpolate(ss, ds, xs, fs, Bs) {
+        if (0 === ss) return 0;
+        const Gs = 1 - 3 * fs + 3 * ds,
+          Ys = 3 * fs - 6 * ds,
+          Xs = 3 * ds;
+        let rs = ss;
+        for (let Es = 0; Es < 5; Es++) {
+          const ds = rs * rs;
+          rs -= (Gs * (ds * rs) + Ys * ds + Xs * rs - ss) * (1 / (3 * Gs * ds + 2 * Ys * rs + Xs)), rs = Math.min(1, Math.max(0, rs))
         }
-        return 3 * Math.pow(1 - NU, 2) * NU * FU + 3 * (1 - NU) * Math.pow(NU, 2) * aU + Math.pow(NU, 3)
+        return 3 * Math.pow(1 - rs, 2) * rs * xs + 3 * (1 - rs) * Math.pow(rs, 2) * Bs + Math.pow(rs, 3)
       }
     }
-    class nU {
-      constructor(UU) {
-        this._radians = UU, this._radians < 0 && (this._radians += 2 * Math.PI)
+    class Xs {
+      constructor(ss) {
+        this._radians = ss, this._radians < 0 && (this._radians += 2 * Math.PI)
       }
       degrees() {
         return 180 * this._radians / Math.PI
@@ -36,242 +36,242 @@ export const modules = {
       radians() {
         return this._radians
       }
-      static BetweenTwoPoints(UU, uU) {
-        const FU = uU.subtract(UU),
-          tU = Math.atan2(FU.y, FU.x);
-        return new nU(tU)
+      static BetweenTwoPoints(ss, ds) {
+        const xs = ds.subtract(ss),
+          fs = Math.atan2(xs.y, xs.x);
+        return new Xs(fs)
       }
-      static BetweenTwoVectors(UU, uU) {
-        let FU = UU.lengthSquared() * uU.lengthSquared();
-        if (0 === FU) return new nU(Math.PI / 2);
-        FU = Math.sqrt(FU);
-        let tU = UU.dot(uU) / FU;
-        tU = (0, aU.Clamp)(tU, -1, 1);
-        const gU = Math.acos(tU);
-        return new nU(gU)
+      static BetweenTwoVectors(ss, ds) {
+        let xs = ss.lengthSquared() * ds.lengthSquared();
+        if (0 === xs) return new Xs(Math.PI / 2);
+        xs = Math.sqrt(xs);
+        let fs = ss.dot(ds) / xs;
+        fs = (0, Bs.Clamp)(fs, -1, 1);
+        const Gs = Math.acos(fs);
+        return new Xs(Gs)
       }
-      static FromRadians(UU) {
-        return new nU(UU)
+      static FromRadians(ss) {
+        return new Xs(ss)
       }
-      static FromDegrees(UU) {
-        return new nU(UU * Math.PI / 180)
-      }
-    }
-    class NU {
-      constructor(UU, uU, FU) {
-        this.startPoint = UU, this.midPoint = uU, this.endPoint = FU;
-        const tU = Math.pow(uU.x, 2) + Math.pow(uU.y, 2),
-          aU = (Math.pow(UU.x, 2) + Math.pow(UU.y, 2) - tU) / 2,
-          pU = (tU - Math.pow(FU.x, 2) - Math.pow(FU.y, 2)) / 2,
-          NU = (UU.x - uU.x) * (uU.y - FU.y) - (uU.x - FU.x) * (UU.y - uU.y);
-        this.centerPoint = new gU.n((aU * (uU.y - FU.y) - pU * (UU.y - uU.y)) / NU, ((UU.x - uU.x) * pU - (uU.x - FU.x) * aU) / NU), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = nU.BetweenTwoPoints(this.centerPoint, this.startPoint);
-        const dU = this.startAngle.degrees();
-        let AU = nU.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
-          oU = nU.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
-        AU - dU > 180 && (AU -= 360), AU - dU < -180 && (AU += 360), oU - AU > 180 && (oU -= 360), oU - AU < -180 && (oU += 360), this.orientation = AU - dU < 0 ? 0 : 1, this.angle = nU.FromDegrees(0 === this.orientation ? dU - oU : oU - dU)
+      static FromDegrees(ss) {
+        return new Xs(ss * Math.PI / 180)
       }
     }
-    class dU {
-      constructor(UU, uU) {
-        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new gU.n(UU, uU))
+    class rs {
+      constructor(ss, ds, xs) {
+        this.startPoint = ss, this.midPoint = ds, this.endPoint = xs;
+        const fs = Math.pow(ds.x, 2) + Math.pow(ds.y, 2),
+          Bs = (Math.pow(ss.x, 2) + Math.pow(ss.y, 2) - fs) / 2,
+          Ys = (fs - Math.pow(xs.x, 2) - Math.pow(xs.y, 2)) / 2,
+          rs = (ss.x - ds.x) * (ds.y - xs.y) - (ds.x - xs.x) * (ss.y - ds.y);
+        this.centerPoint = new Gs.m((Bs * (ds.y - xs.y) - Ys * (ss.y - ds.y)) / rs, ((ss.x - ds.x) * Ys - (ds.x - xs.x) * Bs) / rs), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = Xs.BetweenTwoPoints(this.centerPoint, this.startPoint);
+        const Es = this.startAngle.degrees();
+        let qs = Xs.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
+          Ns = Xs.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
+        qs - Es > 180 && (qs -= 360), qs - Es < -180 && (qs += 360), Ns - qs > 180 && (Ns -= 360), Ns - qs < -180 && (Ns += 360), this.orientation = qs - Es < 0 ? 0 : 1, this.angle = Xs.FromDegrees(0 === this.orientation ? Es - Ns : Ns - Es)
       }
-      addLineTo(UU, uU) {
-        if (this.closed) return this;
-        const FU = new gU.n(UU, uU),
-          tU = this._points[this._points.length - 1];
-        return this._points.push(FU), this._length += FU.subtract(tU).length(), this
+    }
+    class Es {
+      constructor(ss, ds) {
+        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new Gs.m(ss, ds))
       }
-      addArcTo(UU, uU, FU, tU) {
-        let aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+      addLineTo(ss, ds) {
         if (this.closed) return this;
-        const pU = this._points[this._points.length - 1],
-          nU = new gU.n(UU, uU),
-          dU = new gU.n(FU, tU),
-          AU = new NU(pU, nU, dU);
-        let oU = AU.angle.radians() / aU;
-        0 === AU.orientation && (oU *= -1);
-        let WU = AU.startAngle.radians() + oU;
-        for (let gU = 0; gU < aU; gU++) {
-          const UU = Math.cos(WU) * AU.radius + AU.centerPoint.x,
-            uU = Math.sin(WU) * AU.radius + AU.centerPoint.y;
-          this.addLineTo(UU, uU), WU += oU
+        const xs = new Gs.m(ss, ds),
+          fs = this._points[this._points.length - 1];
+        return this._points.push(xs), this._length += xs.subtract(fs).length(), this
+      }
+      addArcTo(ss, ds, xs, fs) {
+        let Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+        if (this.closed) return this;
+        const Ys = this._points[this._points.length - 1],
+          Xs = new Gs.m(ss, ds),
+          Es = new Gs.m(xs, fs),
+          qs = new rs(Ys, Xs, Es);
+        let Ns = qs.angle.radians() / Bs;
+        0 === qs.orientation && (Ns *= -1);
+        let Ks = qs.startAngle.radians() + Ns;
+        for (let Gs = 0; Gs < Bs; Gs++) {
+          const ss = Math.cos(Ks) * qs.radius + qs.centerPoint.x,
+            ds = Math.sin(Ks) * qs.radius + qs.centerPoint.y;
+          this.addLineTo(ss, ds), Ks += Ns
         }
         return this
       }
-      addQuadraticCurveTo(UU, uU, FU, tU) {
-        let aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+      addQuadraticCurveTo(ss, ds, xs, fs) {
+        let Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
         if (this.closed) return this;
-        const gU = (UU, uU, FU, tU) => (1 - UU) * (1 - UU) * uU + 2 * UU * (1 - UU) * FU + UU * UU * tU,
-          pU = this._points[this._points.length - 1];
-        for (let nU = 0; nU <= aU; nU++) {
-          const NU = nU / aU,
-            dU = gU(NU, pU.x, UU, FU),
-            AU = gU(NU, pU.y, uU, tU);
-          this.addLineTo(dU, AU)
+        const Gs = (ss, ds, xs, fs) => (1 - ss) * (1 - ss) * ds + 2 * ss * (1 - ss) * xs + ss * ss * fs,
+          Ys = this._points[this._points.length - 1];
+        for (let Xs = 0; Xs <= Bs; Xs++) {
+          const rs = Xs / Bs,
+            Es = Gs(rs, Ys.x, ss, xs),
+            qs = Gs(rs, Ys.y, ds, fs);
+          this.addLineTo(Es, qs)
         }
         return this
       }
-      addBezierCurveTo(UU, uU, FU, tU, aU, gU) {
-        let pU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
+      addBezierCurveTo(ss, ds, xs, fs, Bs, Gs) {
+        let Ys = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
         if (this.closed) return this;
-        const nU = (UU, uU, FU, tU, aU) => (1 - UU) * (1 - UU) * (1 - UU) * uU + 3 * UU * (1 - UU) * (1 - UU) * FU + 3 * UU * UU * (1 - UU) * tU + UU * UU * UU * aU,
-          NU = this._points[this._points.length - 1];
-        for (let dU = 0; dU <= pU; dU++) {
-          const AU = dU / pU,
-            oU = nU(AU, NU.x, UU, FU, aU),
-            WU = nU(AU, NU.y, uU, tU, gU);
-          this.addLineTo(oU, WU)
+        const Xs = (ss, ds, xs, fs, Bs) => (1 - ss) * (1 - ss) * (1 - ss) * ds + 3 * ss * (1 - ss) * (1 - ss) * xs + 3 * ss * ss * (1 - ss) * fs + ss * ss * ss * Bs,
+          rs = this._points[this._points.length - 1];
+        for (let Es = 0; Es <= Ys; Es++) {
+          const qs = Es / Ys,
+            Ns = Xs(qs, rs.x, ss, xs, Bs),
+            Ks = Xs(qs, rs.y, ds, fs, Gs);
+          this.addLineTo(Ns, Ks)
         }
         return this
       }
-      isPointInside(UU) {
-        let uU = !1;
-        const FU = this._points.length;
-        for (let tU = FU - 1, aU = 0; aU < FU; tU = aU++) {
-          let FU = this._points[tU],
-            gU = this._points[aU],
-            pU = gU.x - FU.x,
-            nU = gU.y - FU.y;
-          if (Math.abs(nU) > Number.EPSILON) {
-            if (nU < 0 && (FU = this._points[aU], pU = -pU, gU = this._points[tU], nU = -nU), UU.y < FU.y || UU.y > gU.y) continue;
-            if (UU.y === FU.y && UU.x === FU.x) return !0;
+      isPointInside(ss) {
+        let ds = !1;
+        const xs = this._points.length;
+        for (let fs = xs - 1, Bs = 0; Bs < xs; fs = Bs++) {
+          let xs = this._points[fs],
+            Gs = this._points[Bs],
+            Ys = Gs.x - xs.x,
+            Xs = Gs.y - xs.y;
+          if (Math.abs(Xs) > Number.EPSILON) {
+            if (Xs < 0 && (xs = this._points[Bs], Ys = -Ys, Gs = this._points[fs], Xs = -Xs), ss.y < xs.y || ss.y > Gs.y) continue;
+            if (ss.y === xs.y && ss.x === xs.x) return !0;
             {
-              const tU = nU * (UU.x - FU.x) - pU * (UU.y - FU.y);
-              if (0 === tU) return !0;
-              if (tU < 0) continue;
-              uU = !uU
+              const fs = Xs * (ss.x - xs.x) - Ys * (ss.y - xs.y);
+              if (0 === fs) return !0;
+              if (fs < 0) continue;
+              ds = !ds
             }
           } else {
-            if (UU.y !== FU.y) continue;
-            if (gU.x <= UU.x && UU.x <= FU.x || FU.x <= UU.x && UU.x <= gU.x) return !0
+            if (ss.y !== xs.y) continue;
+            if (Gs.x <= ss.x && ss.x <= xs.x || xs.x <= ss.x && ss.x <= Gs.x) return !0
           }
         }
-        return uU
+        return ds
       }
       close() {
         return this.closed = !0, this
       }
       length() {
-        let UU = this._length;
+        let ss = this._length;
         if (this.closed) {
-          const uU = this._points[this._points.length - 1];
-          UU += this._points[0].subtract(uU).length()
+          const ds = this._points[this._points.length - 1];
+          ss += this._points[0].subtract(ds).length()
         }
-        return UU
+        return ss
       }
       area() {
-        const UU = this._points.length;
-        let uU = 0;
-        for (let FU = UU - 1, tU = 0; tU < UU; FU = tU++) uU += this._points[FU].x * this._points[tU].y - this._points[tU].x * this._points[FU].y;
-        return .5 * uU
+        const ss = this._points.length;
+        let ds = 0;
+        for (let xs = ss - 1, fs = 0; fs < ss; xs = fs++) ds += this._points[xs].x * this._points[fs].y - this._points[fs].x * this._points[xs].y;
+        return .5 * ds
       }
       getPoints() {
         return this._points
       }
-      getPointAtLengthPosition(UU) {
-        if (UU < 0 || UU > 1) return gU.n.Zero();
-        const uU = UU * this.length();
-        let FU = 0;
-        for (let tU = 0; tU < this._points.length; tU++) {
-          const UU = (tU + 1) % this._points.length,
-            aU = this._points[tU],
-            pU = this._points[UU].subtract(aU),
-            nU = pU.length() + FU;
-          if (uU >= FU && uU <= nU) {
-            const UU = pU.normalize(),
-              tU = uU - FU;
-            return new gU.n(aU.x + UU.x * tU, aU.y + UU.y * tU)
+      getPointAtLengthPosition(ss) {
+        if (ss < 0 || ss > 1) return Gs.m.Zero();
+        const ds = ss * this.length();
+        let xs = 0;
+        for (let fs = 0; fs < this._points.length; fs++) {
+          const ss = (fs + 1) % this._points.length,
+            Bs = this._points[fs],
+            Ys = this._points[ss].subtract(Bs),
+            Xs = Ys.length() + xs;
+          if (ds >= xs && ds <= Xs) {
+            const ss = Ys.normalize(),
+              fs = ds - xs;
+            return new Gs.m(Bs.x + ss.x * fs, Bs.y + ss.y * fs)
           }
-          FU = nU
+          xs = Xs
         }
-        return gU.n.Zero()
+        return Gs.m.Zero()
       }
-      static StartingAt(UU, uU) {
-        return new dU(UU, uU)
+      static StartingAt(ss, ds) {
+        return new Es(ss, ds)
       }
     }
-    class AU {
-      static CreateQuadraticBezier(UU, uU, FU, tU) {
-        tU = tU > 2 ? tU : 3;
-        const aU = [],
-          pU = (UU, uU, FU, tU) => (1 - UU) * (1 - UU) * uU + 2 * UU * (1 - UU) * FU + UU * UU * tU;
-        for (let nU = 0; nU <= tU; nU++) aU.push(new gU.p(pU(nU / tU, UU.x, uU.x, FU.x), pU(nU / tU, UU.y, uU.y, FU.y), pU(nU / tU, UU.z, uU.z, FU.z)));
-        return new AU(aU)
+    class qs {
+      static CreateQuadraticBezier(ss, ds, xs, fs) {
+        fs = fs > 2 ? fs : 3;
+        const Bs = [],
+          Ys = (ss, ds, xs, fs) => (1 - ss) * (1 - ss) * ds + 2 * ss * (1 - ss) * xs + ss * ss * fs;
+        for (let Xs = 0; Xs <= fs; Xs++) Bs.push(new Gs.o(Ys(Xs / fs, ss.x, ds.x, xs.x), Ys(Xs / fs, ss.y, ds.y, xs.y), Ys(Xs / fs, ss.z, ds.z, xs.z)));
+        return new qs(Bs)
       }
-      static CreateCubicBezier(UU, uU, FU, tU, aU) {
-        aU = aU > 3 ? aU : 4;
-        const pU = [],
-          nU = (UU, uU, FU, tU, aU) => (1 - UU) * (1 - UU) * (1 - UU) * uU + 3 * UU * (1 - UU) * (1 - UU) * FU + 3 * UU * UU * (1 - UU) * tU + UU * UU * UU * aU;
-        for (let NU = 0; NU <= aU; NU++) pU.push(new gU.p(nU(NU / aU, UU.x, uU.x, FU.x, tU.x), nU(NU / aU, UU.y, uU.y, FU.y, tU.y), nU(NU / aU, UU.z, uU.z, FU.z, tU.z)));
-        return new AU(pU)
+      static CreateCubicBezier(ss, ds, xs, fs, Bs) {
+        Bs = Bs > 3 ? Bs : 4;
+        const Ys = [],
+          Xs = (ss, ds, xs, fs, Bs) => (1 - ss) * (1 - ss) * (1 - ss) * ds + 3 * ss * (1 - ss) * (1 - ss) * xs + 3 * ss * ss * (1 - ss) * fs + ss * ss * ss * Bs;
+        for (let rs = 0; rs <= Bs; rs++) Ys.push(new Gs.o(Xs(rs / Bs, ss.x, ds.x, xs.x, fs.x), Xs(rs / Bs, ss.y, ds.y, xs.y, fs.y), Xs(rs / Bs, ss.z, ds.z, xs.z, fs.z)));
+        return new qs(Ys)
       }
-      static CreateHermiteSpline(UU, uU, FU, tU, aU) {
-        const pU = [],
-          nU = 1 / aU;
-        for (let NU = 0; NU <= aU; NU++) pU.push(gU.p.Hermite(UU, uU, FU, tU, NU * nU));
-        return new AU(pU)
+      static CreateHermiteSpline(ss, ds, xs, fs, Bs) {
+        const Ys = [],
+          Xs = 1 / Bs;
+        for (let rs = 0; rs <= Bs; rs++) Ys.push(Gs.o.Hermite(ss, ds, xs, fs, rs * Xs));
+        return new qs(Ys)
       }
-      static CreateCatmullRomSpline(UU, uU, FU) {
-        const tU = [],
-          aU = 1 / uU;
-        let pU = 0;
-        if (FU) {
-          const FU = UU.length;
-          for (let nU = 0; nU < FU; nU++) {
-            pU = 0;
-            for (let NU = 0; NU < uU; NU++) tU.push(gU.p.CatmullRom(UU[nU % FU], UU[(nU + 1) % FU], UU[(nU + 2) % FU], UU[(nU + 3) % FU], pU)), pU += aU
+      static CreateCatmullRomSpline(ss, ds, xs) {
+        const fs = [],
+          Bs = 1 / ds;
+        let Ys = 0;
+        if (xs) {
+          const xs = ss.length;
+          for (let Xs = 0; Xs < xs; Xs++) {
+            Ys = 0;
+            for (let rs = 0; rs < ds; rs++) fs.push(Gs.o.CatmullRom(ss[Xs % xs], ss[(Xs + 1) % xs], ss[(Xs + 2) % xs], ss[(Xs + 3) % xs], Ys)), Ys += Bs
           }
-          tU.push(tU[0])
+          fs.push(fs[0])
         } else {
-          const FU = [];
-          FU.push(UU[0].clone()), FU.push(...UU), FU.push(UU[UU.length - 1].clone());
-          let nU = 0;
-          for (; nU < FU.length - 3; nU++) {
-            pU = 0;
-            for (let UU = 0; UU < uU; UU++) tU.push(gU.p.CatmullRom(FU[nU], FU[nU + 1], FU[nU + 2], FU[nU + 3], pU)), pU += aU
+          const xs = [];
+          xs.push(ss[0].clone()), xs.push(...ss), xs.push(ss[ss.length - 1].clone());
+          let Xs = 0;
+          for (; Xs < xs.length - 3; Xs++) {
+            Ys = 0;
+            for (let ss = 0; ss < ds; ss++) fs.push(Gs.o.CatmullRom(xs[Xs], xs[Xs + 1], xs[Xs + 2], xs[Xs + 3], Ys)), Ys += Bs
           }
-          nU--, tU.push(gU.p.CatmullRom(FU[nU], FU[nU + 1], FU[nU + 2], FU[nU + 3], pU))
+          Xs--, fs.push(Gs.o.CatmullRom(xs[Xs], xs[Xs + 1], xs[Xs + 2], xs[Xs + 3], Ys))
         }
-        return new AU(tU)
+        return new qs(fs)
       }
-      static ArcThru3Points(UU, uU, FU) {
-        let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
-          aU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          pU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const nU = [],
-          NU = uU.subtract(UU),
-          dU = FU.subtract(uU),
-          oU = UU.subtract(FU),
-          WU = gU.p.Cross(NU, dU),
-          KU = WU.length();
-        if (KU < Math.pow(10, -8)) return new AU(nU);
-        const xU = NU.lengthSquared(),
-          LU = dU.lengthSquared(),
-          eU = oU.lengthSquared(),
-          bU = WU.lengthSquared(),
-          qU = .5 * NU.length() * dU.length() * oU.length() / KU,
-          CU = -.5 * LU * gU.p.Dot(NU, oU) / bU,
-          vU = -.5 * eU * gU.p.Dot(NU, dU) / bU,
-          iU = -.5 * xU * gU.p.Dot(dU, oU) / bU,
-          sU = UU.scale(CU).add(uU.scale(vU)).add(FU.scale(iU)),
-          GU = UU.subtract(sU).normalize(),
-          PU = gU.p.Cross(WU, GU).normalize();
-        if (pU) {
-          const uU = 2 * Math.PI / tU;
-          for (let UU = 0; UU <= 2 * Math.PI; UU += uU) nU.push(sU.add(GU.scale(qU * Math.cos(UU)).add(PU.scale(qU * Math.sin(UU)))));
-          nU.push(UU)
+      static ArcThru3Points(ss, ds, xs) {
+        let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
+          Bs = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          Ys = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        const Xs = [],
+          rs = ds.subtract(ss),
+          Es = xs.subtract(ds),
+          Ns = ss.subtract(xs),
+          Ks = Gs.o.Cross(rs, Es),
+          ws = Ks.length();
+        if (ws < Math.pow(10, -8)) return new qs(Xs);
+        const Ls = rs.lengthSquared(),
+          Vs = Es.lengthSquared(),
+          Fs = Ns.lengthSquared(),
+          is = Ks.lengthSquared(),
+          Os = .5 * rs.length() * Es.length() * Ns.length() / ws,
+          ps = -.5 * Vs * Gs.o.Dot(rs, Ns) / is,
+          us = -.5 * Fs * Gs.o.Dot(rs, Es) / is,
+          gs = -.5 * Ls * Gs.o.Dot(Es, Ns) / is,
+          es = ss.scale(ps).add(ds.scale(us)).add(xs.scale(gs)),
+          Rs = ss.subtract(es).normalize(),
+          Ss = Gs.o.Cross(Ks, Rs).normalize();
+        if (Ys) {
+          const ds = 2 * Math.PI / fs;
+          for (let ss = 0; ss <= 2 * Math.PI; ss += ds) Xs.push(es.add(Rs.scale(Os * Math.cos(ss)).add(Ss.scale(Os * Math.sin(ss)))));
+          Xs.push(ss)
         } else {
-          const uU = 1 / tU;
-          let gU, pU = 0;
+          const ds = 1 / fs;
+          let Gs, Ys = 0;
           do {
-            gU = sU.add(GU.scale(qU * Math.cos(pU)).add(PU.scale(qU * Math.sin(pU)))), nU.push(gU), pU += uU
-          } while (!gU.equalsWithEpsilon(FU, qU * uU * 1.1));
-          nU.push(FU), aU && nU.push(UU)
+            Gs = es.add(Rs.scale(Os * Math.cos(Ys)).add(Ss.scale(Os * Math.sin(Ys)))), Xs.push(Gs), Ys += ds
+          } while (!Gs.equalsWithEpsilon(xs, Os * ds * 1.1));
+          Xs.push(xs), Bs && Xs.push(ss)
         }
-        return new AU(nU)
+        return new qs(Xs)
       }
-      constructor(UU) {
-        this._length = 0, this._points = UU, this._length = this._computeLength(UU)
+      constructor(ss) {
+        this._length = 0, this._points = ss, this._length = this._computeLength(ss)
       }
       getPoints() {
         return this._points
@@ -279,121 +279,121 @@ export const modules = {
       length() {
         return this._length
       }
-      continue (UU) {
-        const uU = this._points[this._points.length - 1],
-          FU = this._points.slice(),
-          tU = UU.getPoints();
-        for (let aU = 1; aU < tU.length; aU++) FU.push(tU[aU].subtract(tU[0]).add(uU));
-        return new AU(FU)
+      continue (ss) {
+        const ds = this._points[this._points.length - 1],
+          xs = this._points.slice(),
+          fs = ss.getPoints();
+        for (let Bs = 1; Bs < fs.length; Bs++) xs.push(fs[Bs].subtract(fs[0]).add(ds));
+        return new qs(xs)
       }
-      _computeLength(UU) {
-        let uU = 0;
-        for (let FU = 1; FU < UU.length; FU++) uU += UU[FU].subtract(UU[FU - 1]).length();
-        return uU
+      _computeLength(ss) {
+        let ds = 0;
+        for (let xs = 1; xs < ss.length; xs++) ds += ss[xs].subtract(ss[xs - 1]).length();
+        return ds
       }
     }
   },
-  42042: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => gU
+  42002: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Gs
     });
-    var tU = FU(42047);
-    const aU = (UU, uU, FU) => UU ? UU.getClassName && "Mesh" === UU.getClassName() ? null : !UU.getClassName || "SubMesh" !== UU.getClassName() && "PhysicsBody" !== UU.getClassName() ? UU.clone ? UU.clone() : Array.isArray(UU) ? UU.slice() : FU && "object" === typeof UU ? {
-      ...UU
-    } : null : UU.clone(uU) : null;
-    class gU {
-      static DeepCopy(UU, uU, FU, gU) {
-        let pU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const nU = function(UU) {
-          const uU = [];
+    var fs = xs(42004);
+    const Bs = (ss, ds, xs) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : xs && "object" === typeof ss ? {
+      ...ss
+    } : null : ss.clone(ds) : null;
+    class Gs {
+      static DeepCopy(ss, ds, xs, Gs) {
+        let Ys = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Xs = function(ss) {
+          const ds = [];
           do {
-            const FU = Object.getOwnPropertyNames(UU);
-            for (const UU of FU) - 1 === uU.indexOf(UU) && uU.push(UU)
-          } while (UU = Object.getPrototypeOf(UU));
-          return uU
-        }(UU);
-        for (const dU of nU) {
-          if ("_" === dU[0] && (!gU || -1 === gU.indexOf(dU))) continue;
-          if (dU.endsWith("Observable")) continue;
-          if (FU && -1 !== FU.indexOf(dU)) continue;
-          const nU = UU[dU],
-            AU = typeof nU;
-          if ("function" !== AU) try {
-            if ("object" === AU)
-              if (nU instanceof Uint8Array) uU[dU] = Uint8Array.from(nU);
-              else if (nU instanceof Array) {
-              if (uU[dU] = [], nU.length > 0)
-                if ("object" == typeof nU[0])
-                  for (let UU = 0; UU < nU.length; UU++) {
-                    const FU = aU(nU[UU], uU, pU); - 1 === uU[dU].indexOf(FU) && uU[dU].push(FU)
-                  } else uU[dU] = nU.slice(0)
-            } else uU[dU] = aU(nU, uU, pU);
-            else uU[dU] = nU
-          } catch (NU) {
-            tU.c.Warn(NU.message)
+            const xs = Object.getOwnPropertyNames(ss);
+            for (const ss of xs) - 1 === ds.indexOf(ss) && ds.push(ss)
+          } while (ss = Object.getPrototypeOf(ss));
+          return ds
+        }(ss);
+        for (const Es of Xs) {
+          if ("_" === Es[0] && (!Gs || -1 === Gs.indexOf(Es))) continue;
+          if (Es.endsWith("Observable")) continue;
+          if (xs && -1 !== xs.indexOf(Es)) continue;
+          const Xs = ss[Es],
+            qs = typeof Xs;
+          if ("function" !== qs) try {
+            if ("object" === qs)
+              if (Xs instanceof Uint8Array) ds[Es] = Uint8Array.from(Xs);
+              else if (Xs instanceof Array) {
+              if (ds[Es] = [], Xs.length > 0)
+                if ("object" == typeof Xs[0])
+                  for (let ss = 0; ss < Xs.length; ss++) {
+                    const xs = Bs(Xs[ss], ds, Ys); - 1 === ds[Es].indexOf(xs) && ds[Es].push(xs)
+                  } else ds[Es] = Xs.slice(0)
+            } else ds[Es] = Bs(Xs, ds, Ys);
+            else ds[Es] = Xs
+          } catch (rs) {
+            fs.d.Warn(rs.message)
           }
         }
       }
     }
   },
-  42047: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => tU
+  42004: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => fs
     });
-    class tU {
-      static _CheckLimit(UU, uU) {
-        let FU = tU._LogLimitOutputs[UU];
-        return FU ? FU.current++ : (FU = {
-          limit: uU,
+    class fs {
+      static _CheckLimit(ss, ds) {
+        let xs = fs._LogLimitOutputs[ss];
+        return xs ? xs.current++ : (xs = {
+          limit: ds,
           current: 1
-        }, tU._LogLimitOutputs[UU] = FU), FU.current <= FU.limit
+        }, fs._LogLimitOutputs[ss] = xs), xs.current <= xs.limit
       }
-      static _GenerateLimitMessage(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const FU = tU._LogLimitOutputs[UU];
-        if (!FU || !tU.MessageLimitReached) return;
-        const aU = this._Levels[uU];
-        FU.current === FU.limit && tU[aU.name](tU.MessageLimitReached.replace(/%LIMIT%/g, "" + FU.limit).replace(/%TYPE%/g, aU.name ?? ""))
+      static _GenerateLimitMessage(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const xs = fs._LogLimitOutputs[ss];
+        if (!xs || !fs.MessageLimitReached) return;
+        const Bs = this._Levels[ds];
+        xs.current === xs.limit && fs[Bs.name](fs.MessageLimitReached.replace(/%LIMIT%/g, "" + xs.limit).replace(/%TYPE%/g, Bs.name ?? ""))
       }
-      static _AddLogEntry(UU) {
-        tU._LogCache = UU + tU._LogCache, tU.OnNewCacheEntry && tU.OnNewCacheEntry(UU)
+      static _AddLogEntry(ss) {
+        fs._LogCache = ss + fs._LogCache, fs.OnNewCacheEntry && fs.OnNewCacheEntry(ss)
       }
-      static _FormatMessage(UU) {
-        const uU = UU => UU < 10 ? "0" + UU : "" + UU,
-          FU = new Date;
-        return "[" + uU(FU.getHours()) + ":" + uU(FU.getMinutes()) + ":" + uU(FU.getSeconds()) + "]: " + UU
+      static _FormatMessage(ss) {
+        const ds = ss => ss < 10 ? "0" + ss : "" + ss,
+          xs = new Date;
+        return "[" + ds(xs.getHours()) + ":" + ds(xs.getMinutes()) + ":" + ds(xs.getSeconds()) + "]: " + ss
       }
-      static _LogDisabled(UU, uU) {}
+      static _LogDisabled(ss, ds) {}
       static _LogEnabled() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          uU = arguments.length > 1 ? arguments[1] : void 0,
-          FU = arguments.length > 2 ? arguments[2] : void 0;
-        const aU = Array.isArray(uU) ? uU[0] : uU;
-        if (void 0 !== FU && !tU._CheckLimit(aU, FU)) return;
-        const gU = tU._FormatMessage(aU),
-          pU = this._Levels[UU],
-          nU = Array.isArray(uU) ? uU.slice(1) : [];
-        pU.logFunc && pU.logFunc("BJS - " + gU, ...nU);
-        const NU = `<div style='color:${pU.color}'>${gU}</div><br>`;
-        tU._AddLogEntry(NU), tU._GenerateLimitMessage(aU, UU)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ds = arguments.length > 1 ? arguments[1] : void 0,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        const Bs = Array.isArray(ds) ? ds[0] : ds;
+        if (void 0 !== xs && !fs._CheckLimit(Bs, xs)) return;
+        const Gs = fs._FormatMessage(Bs),
+          Ys = this._Levels[ss],
+          Xs = Array.isArray(ds) ? ds.slice(1) : [];
+        Ys.logFunc && Ys.logFunc("BJS - " + Gs, ...Xs);
+        const rs = `<div style='color:${Ys.color}'>${Gs}</div><br>`;
+        fs._AddLogEntry(rs), fs._GenerateLimitMessage(Bs, ss)
       }
       static get LogCache() {
-        return tU._LogCache
+        return fs._LogCache
       }
       static ClearLogCache() {
-        tU._LogCache = "", tU._LogLimitOutputs = {}, tU.errorsCount = 0
+        fs._LogCache = "", fs._LogLimitOutputs = {}, fs.errorsCount = 0
       }
-      static set LogLevels(UU) {
-        tU.Log = tU._LogDisabled, tU.Warn = tU._LogDisabled, tU.Error = tU._LogDisabled;
-        const uU = [tU.MessageLogLevel, tU.WarningLogLevel, tU.ErrorLogLevel];
-        for (const FU of uU)
-          if ((UU & FU) === FU) {
-            const UU = this._Levels[FU];
-            tU[UU.name] = tU._LogEnabled.bind(tU, FU)
+      static set LogLevels(ss) {
+        fs.Log = fs._LogDisabled, fs.Warn = fs._LogDisabled, fs.Error = fs._LogDisabled;
+        const ds = [fs.MessageLogLevel, fs.WarningLogLevel, fs.ErrorLogLevel];
+        for (const xs of ds)
+          if ((ss & xs) === xs) {
+            const ss = this._Levels[xs];
+            fs[ss.name] = fs._LogEnabled.bind(fs, xs)
           }
       }
     }
-    tU.NoneLogLevel = 0, tU.MessageLogLevel = 1, tU.WarningLogLevel = 2, tU.ErrorLogLevel = 4, tU.AllLogLevel = 7, tU.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", tU._LogCache = "", tU._LogLimitOutputs = {}, tU._Levels = [{}, {
+    fs.NoneLogLevel = 0, fs.MessageLogLevel = 1, fs.WarningLogLevel = 2, fs.ErrorLogLevel = 4, fs.AllLogLevel = 7, fs.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", fs._LogCache = "", fs._LogLimitOutputs = {}, fs._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -405,8 +405,8 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], tU.errorsCount = 0, tU.Log = tU._LogEnabled.bind(tU, tU.MessageLogLevel), tU.Warn = tU._LogEnabled.bind(tU, tU.WarningLogLevel), tU.Error = tU._LogEnabled.bind(tU, tU.ErrorLogLevel)
+    }], fs.errorsCount = 0, fs.Log = fs._LogEnabled.bind(fs, fs.MessageLogLevel), fs.Warn = fs._LogEnabled.bind(fs, fs.WarningLogLevel), fs.Error = fs._LogEnabled.bind(fs, fs.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

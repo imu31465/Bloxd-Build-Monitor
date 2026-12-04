@@ -1,286 +1,286 @@
 export const id = 243;
 export const ids = [243];
 export const modules = {
-  42789: (UU, uU, FU) => {
-    var tU = {
-      "./breach-zero-uncaught.webp": 42797,
-      "./breach-zero.webp": 42806,
-      "./brood-father-uncaught.webp": 42810,
-      "./brood-father.webp": 42814,
-      "./carousel-uncaught.webp": 42818,
-      "./carousel.webp": 42820,
-      "./deadlock-uncaught.webp": 42825,
-      "./deadlock.webp": 42828,
-      "./doom-warlord-uncaught.webp": 42833,
-      "./doom-warlord.webp": 42842,
-      "./frost-revenant-uncaught.webp": 42847,
-      "./frost-revenant.webp": 42855,
-      "./hollow-choir-uncaught.webp": 42863,
-      "./hollow-choir.webp": 42870,
-      "./magma-warden-uncaught.webp": 42872,
-      "./magma-warden.webp": 42876,
-      "./patient-zero-uncaught.webp": 42879,
-      "./patient-zero.webp": 42884,
-      "./siege-engine-uncaught.webp": 42889,
-      "./siege-engine.webp": 42892,
-      "./warp-stalker-uncaught.webp": 42896,
-      "./warp-stalker.webp": 42899
+  42736: (ss, ds, xs) => {
+    var fs = {
+      "./breach-zero-uncaught.webp": 42745,
+      "./breach-zero.webp": 42747,
+      "./brood-father-uncaught.webp": 42750,
+      "./brood-father.webp": 42759,
+      "./carousel-uncaught.webp": 42766,
+      "./carousel.webp": 42768,
+      "./deadlock-uncaught.webp": 42771,
+      "./deadlock.webp": 42773,
+      "./doom-warlord-uncaught.webp": 42776,
+      "./doom-warlord.webp": 42778,
+      "./frost-revenant-uncaught.webp": 42786,
+      "./frost-revenant.webp": 42794,
+      "./hollow-choir-uncaught.webp": 42798,
+      "./hollow-choir.webp": 42803,
+      "./magma-warden-uncaught.webp": 42811,
+      "./magma-warden.webp": 42816,
+      "./patient-zero-uncaught.webp": 42821,
+      "./patient-zero.webp": 42826,
+      "./siege-engine-uncaught.webp": 42829,
+      "./siege-engine.webp": 42833,
+      "./warp-stalker-uncaught.webp": 42838,
+      "./warp-stalker.webp": 42841
     };
 
-    function aU(UU) {
-      var uU = gU(UU);
-      return FU(uU)
+    function Bs(ss) {
+      var ds = Gs(ss);
+      return xs(ds)
     }
 
-    function gU(UU) {
-      if (!FU.o(tU, UU)) {
-        var uU = new Error("Cannot find module '" + UU + "'");
-        throw uU.code = "MODULE_NOT_FOUND", uU
+    function Gs(ss) {
+      if (!xs.o(fs, ss)) {
+        var ds = new Error("Cannot find module '" + ss + "'");
+        throw ds.code = "MODULE_NOT_FOUND", ds
       }
-      return tU[UU]
+      return fs[ss]
     }
-    aU.keys = function() {
-      return Object.keys(tU)
-    }, aU.resolve = gU, UU.exports = aU, aU.id = 42789
+    Bs.keys = function() {
+      return Object.keys(fs)
+    }, Bs.resolve = Gs, ss.exports = Bs, Bs.id = 42736
   },
-  36780: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => pU
+  36720: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys
     });
-    var tU = FU(1331),
-      aU = FU.n(tU),
-      gU = FU(1548);
+    var fs = xs(1311),
+      Bs = xs.n(fs),
+      Gs = xs(1518);
 
-    function pU(UU) {
+    function Ys(ss) {
       let {
-        owned: uU,
-        total: FU
-      } = UU;
-      return FU <= 1 ? null : (0, gU.jsx)("span", {
+        owned: ds,
+        total: xs
+      } = ss;
+      return xs <= 1 ? null : (0, Gs.jsx)("span", {
         className: "TierPips",
         children: Array.from({
-          length: FU
-        }, ((UU, FU) => (0, gU.jsx)("span", {
-          className: aU()("TierPip", {
-            Filled: FU < uU
+          length: xs
+        }, ((ss, xs) => (0, Gs.jsx)("span", {
+          className: Bs()("TierPip", {
+            Filled: xs < ds
           })
-        }, FU)))
+        }, xs)))
       })
     }
   },
-  42783: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      default: () => AF
+  42732: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      default: () => qd
     });
-    var tU = FU(55);
-    var aU = FU(22),
-      gU = FU(2537),
-      pU = FU(25),
-      nU = FU(3919),
-      NU = FU(1331),
-      dU = FU.n(NU),
-      AU = FU(1789),
-      oU = FU(1424),
-      WU = FU(6043),
-      KU = FU(1816),
-      xU = FU(1796),
-      LU = FU(2539),
-      eU = FU(1679),
-      bU = FU(2363),
-      qU = FU(2453),
-      CU = FU(229);
-    const vU = FU(42789),
-      iU = Object.fromEntries(vU.keys().map((UU => [UU.replace(/^\.\/(.*)\.webp$/, "$1"), vU(UU)]))),
-      sU = new Set;
+    var fs = xs(66);
+    var Bs = xs(16),
+      Gs = xs(2490),
+      Ys = xs(19),
+      Xs = xs(3872),
+      rs = xs(1311),
+      Es = xs.n(rs),
+      qs = xs(1765),
+      Ns = xs(1418),
+      Ks = xs(5944),
+      ws = xs(1793),
+      Ls = xs(1774),
+      Vs = xs(2492),
+      Fs = xs(1646),
+      is = xs(2307),
+      Os = xs(2421),
+      ps = xs(139);
+    const us = xs(42736),
+      gs = Object.fromEntries(us.keys().map((ss => [ss.replace(/^\.\/(.*)\.webp$/, "$1"), us(ss)]))),
+      es = new Set;
 
-    function GU(UU, uU) {
-      const FU = uU ? UU : `${UU}-uncaught`,
-        tU = (0, CU.b)(iU, FU);
-      return void 0 !== tU || sU.has(FU) || (sU.add(FU), console.warn(`Containment Breach has no mugshot ${FU}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), tU
+    function Rs(ss, ds) {
+      const xs = ds ? ss : `${ss}-uncaught`,
+        fs = (0, ps.b)(gs, xs);
+      return void 0 !== fs || es.has(xs) || (es.add(xs), console.warn(`Containment Breach has no mugshot ${xs}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), fs
     }
-    var PU = FU(1548);
-    const hU = "containmentBreach",
-      EU = "Gold Coin";
+    var Ss = xs(1518);
+    const bs = "containmentBreach",
+      Ws = "Gold Coin";
 
-    function yU(UU) {
+    function cs(ss) {
       let {
-        open: uU,
-        onDismiss: FU,
-        title: tU,
-        className: aU,
-        decor: gU,
-        headerExtra: pU,
-        status: nU,
-        statusRefused: NU = !1,
-        children: AU
-      } = UU;
-      const oU = `${aU}Title`;
-      return (0, PU.jsx)(WU.c, {
-        show: uU,
-        close: FU,
+        open: ds,
+        onDismiss: xs,
+        title: fs,
+        className: Bs,
+        decor: Gs,
+        headerExtra: Ys,
+        status: Xs,
+        statusRefused: rs = !1,
+        children: qs
+      } = ss;
+      const Ns = `${Bs}Title`;
+      return (0, Ss.jsx)(Ks.e, {
+        show: ds,
+        close: xs,
         togglePointerLock: !1,
         className: "ContainmentBoardOverlay",
-        children: (0, PU.jsxs)("section", {
-          className: dU()("ContainmentBoardPanel", aU),
+        children: (0, Ss.jsxs)("section", {
+          className: Es()("ContainmentBoardPanel", Bs),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": oU,
-          children: [gU && (0, PU.jsx)("div", {
+          "aria-labelledby": Ns,
+          children: [Gs && (0, Ss.jsx)("div", {
             className: "BoardDecor",
             "aria-hidden": "true",
-            children: gU
-          }), (0, PU.jsxs)("header", {
+            children: Gs
+          }), (0, Ss.jsxs)("header", {
             className: "BoardHeader",
-            children: [(0, PU.jsx)("h2", {
-              id: oU,
+            children: [(0, Ss.jsx)("h2", {
+              id: Ns,
               className: "VisuallyHidden",
-              children: tU
-            }), pU, (0, PU.jsx)(xU.n, {
-              onClick: FU
+              children: fs
+            }), Ys, (0, Ss.jsx)(Ls.i, {
+              onClick: xs
             })]
-          }), (0, PU.jsx)("div", {
+          }), (0, Ss.jsx)("div", {
             className: "BoardBody",
-            children: AU
-          }), void 0 !== nU && (0, PU.jsx)("footer", {
-            className: dU()("BoardStatus", {
-              Refused: NU
+            children: qs
+          }), void 0 !== Xs && (0, Ss.jsx)("footer", {
+            className: Es()("BoardStatus", {
+              Refused: rs
             }),
-            children: nU
+            children: Xs
           })]
         })
       })
     }
 
-    function cU(UU) {
+    function Hs(ss) {
       let {
-        itemName: uU
-      } = UU;
-      return (0, PU.jsx)(LU.e, {
-        itemName: uU,
+        itemName: ds
+      } = ss;
+      return (0, Ss.jsx)(Vs.d, {
+        itemName: ds,
         amount: 0
       })
     }
 
-    function zU(UU) {
+    function vs(ss) {
       let {
-        anomalyId: uU,
-        caught: FU
-      } = UU;
-      const aU = (0, tU.useRef)(null);
-      return (0, KU.d)(aU, !FU), (0, PU.jsx)("span", {
-        ref: aU,
-        className: dU()("BoardMugshot", {
-          Uncaught: !FU
+        anomalyId: ds,
+        caught: xs
+      } = ss;
+      const Bs = (0, fs.useRef)(null);
+      return (0, ws.c)(Bs, !xs), (0, Ss.jsx)("span", {
+        ref: Bs,
+        className: Es()("BoardMugshot", {
+          Uncaught: !xs
         }),
-        children: (0, PU.jsx)("img", {
-          src: GU(uU, FU),
+        children: (0, Ss.jsx)("img", {
+          src: Rs(ds, xs),
           alt: "",
           draggable: !1
         })
       })
     }
 
-    function JU(UU) {
+    function Us(ss) {
       let {
-        itemName: uU,
-        amount: FU,
-        ld: tU,
-        inTile: aU = !1
-      } = UU;
-      return (0, PU.jsx)(eU.e, {
+        itemName: ds,
+        amount: xs,
+        er: fs,
+        inTile: Bs = !1
+      } = ss;
+      return (0, Ss.jsx)(Fs.e, {
         delayShow: 200,
-        hoverOnly: aU,
+        hoverOnly: Bs,
         placement: "top",
         tooltipClassName: "BoardChipTooltipBox",
-        tooltipInner: (0, PU.jsx)(ZU, {
-          itemName: uU,
-          amount: FU,
-          ld: tU
+        tooltipInner: (0, Ss.jsx)(ys, {
+          itemName: ds,
+          amount: xs,
+          er: fs
         }),
-        children: (0, PU.jsxs)("span", {
-          className: dU()("BoardChip", {
-            Short: void 0 !== tU && tU < FU
+        children: (0, Ss.jsxs)("span", {
+          className: Es()("BoardChip", {
+            Short: void 0 !== fs && fs < xs
           }),
-          children: [(0, PU.jsx)("span", {
+          children: [(0, Ss.jsx)("span", {
             className: "BoardChipIcon",
-            children: (0, PU.jsx)(cU, {
-              itemName: uU
+            children: (0, Ss.jsx)(Hs, {
+              itemName: ds
             })
-          }), FU.toLocaleString()]
+          }), xs.toLocaleString()]
         })
       })
     }
-    const SU = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
+    const Ts = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
 
-    function ZU(UU) {
-      var uU;
+    function ys(ss) {
+      var ds;
       let {
-        itemName: FU,
-        amount: tU,
-        ld: aU
-      } = UU;
+        itemName: xs,
+        amount: fs,
+        er: Bs
+      } = ss;
       const {
-        t: gU
-      } = (0, oU.C)(), pU = (0, qU.g)("itemInfo", (UU => UU[FU])), {
-        lore: nU,
-        droppedBy: NU
-      } = function(UU) {
-        if ("string" !== typeof UU) return {
-          lore: UU,
+        t: Gs
+      } = (0, Ns.I)(), Ys = (0, Os.h)("itemInfo", (ss => ss[xs])), {
+        lore: Xs,
+        droppedBy: rs
+      } = function(ss) {
+        if ("string" !== typeof ss) return {
+          lore: ss,
           droppedBy: null
         };
-        const uU = SU.exec(UU);
-        return null === uU ? {
-          lore: UU,
+        const ds = Ts.exec(ss);
+        return null === ds ? {
+          lore: ss,
           droppedBy: null
         } : {
-          lore: "" === uU[1] ? void 0 : uU[1],
-          droppedBy: uU[2]
+          lore: "" === ds[1] ? void 0 : ds[1],
+          droppedBy: ds[2]
         }
-      }(null === pU || void 0 === pU ? void 0 : pU.description);
-      return (0, PU.jsxs)("div", {
+      }(null === Ys || void 0 === Ys ? void 0 : Ys.description);
+      return (0, Ss.jsxs)("div", {
         className: "BoardChipTooltip",
-        children: [(0, PU.jsxs)("div", {
+        children: [(0, Ss.jsxs)("div", {
           className: "BoardChipTooltipHeader",
-          children: [(0, PU.jsx)("span", {
+          children: [(0, Ss.jsx)("span", {
             className: "BoardChipTooltipIcon",
-            children: (0, PU.jsx)(cU, {
-              itemName: FU
+            children: (0, Ss.jsx)(Hs, {
+              itemName: xs
             })
-          }), (0, PU.jsx)(bU.c, {
-            text: null !== (uU = null === pU || void 0 === pU ? void 0 : pU.displayName) && void 0 !== uU ? uU : FU,
+          }), (0, Ss.jsx)(is.e, {
+            text: null !== (ds = null === Ys || void 0 === Ys ? void 0 : Ys.displayName) && void 0 !== ds ? ds : xs,
             className: "BoardChipTooltipName"
           })]
-        }), (void 0 !== nU || null !== NU) && (0, PU.jsxs)("div", {
+        }), (void 0 !== Xs || null !== rs) && (0, Ss.jsxs)("div", {
           className: "BoardChipTooltipBody",
-          children: [void 0 !== nU && (0, PU.jsx)(bU.c, {
-            text: nU,
+          children: [void 0 !== Xs && (0, Ss.jsx)(is.e, {
+            text: Xs,
             className: "BoardChipTooltipDescription"
-          }), null !== NU && (0, PU.jsxs)("span", {
+          }), null !== rs && (0, Ss.jsxs)("span", {
             className: "BoardChipTooltipSource",
-            children: [(0, PU.jsx)("span", {
+            children: [(0, Ss.jsx)("span", {
               className: "BoardChipTooltipLabel",
-              children: gU(`${hU}:chipDroppedBy`)
-            }), NU]
+              children: Gs(`${bs}:chipDroppedBy`)
+            }), rs]
           })]
-        }), void 0 !== aU && (0, PU.jsxs)("div", {
-          className: dU()("BoardChipTooltipHeld", {
-            Short: aU < tU
+        }), void 0 !== Bs && (0, Ss.jsxs)("div", {
+          className: Es()("BoardChipTooltipHeld", {
+            Short: Bs < fs
           }),
-          children: [(0, PU.jsx)("span", {
+          children: [(0, Ss.jsx)("span", {
             className: "BoardChipTooltipLabel",
-            children: gU(`${hU}:chipYouHave`)
-          }), (0, PU.jsxs)("span", {
+            children: Gs(`${bs}:chipYouHave`)
+          }), (0, Ss.jsxs)("span", {
             className: "BoardChipTooltipCount",
-            children: [(0, PU.jsx)("span", {
+            children: [(0, Ss.jsx)("span", {
               className: "BoardChipTooltipHeldAmount",
-              children: aU.toLocaleString()
-            }), ` / ${tU.toLocaleString()}`]
-          }), (0, PU.jsx)("span", {
+              children: Bs.toLocaleString()
+            }), ` / ${fs.toLocaleString()}`]
+          }), (0, Ss.jsx)("span", {
             className: "BoardChipTooltipMeter",
-            children: (0, PU.jsx)("span", {
+            children: (0, Ss.jsx)("span", {
               style: {
-                width: (tU > 0 ? 100 * Math.min(1, aU / tU) : 100) + "%"
+                width: (fs > 0 ? 100 * Math.min(1, Bs / fs) : 100) + "%"
               }
             })
           })]
@@ -288,81 +288,81 @@ export const modules = {
       })
     }
 
-    function jU(UU) {
+    function Zs(ss) {
       let {
-        icon: uU,
-        name: FU,
-        selected: tU,
-        locked: aU,
-        className: gU,
-        buttonRef: pU,
-        onSelect: nU,
-        children: NU
-      } = UU;
-      return (0, PU.jsxs)("button", {
-        ref: pU,
+        icon: ds,
+        name: xs,
+        selected: fs,
+        locked: Bs,
+        className: Gs,
+        buttonRef: Ys,
+        onSelect: Xs,
+        children: rs
+      } = ss;
+      return (0, Ss.jsxs)("button", {
+        ref: Ys,
         type: "button",
-        className: dU()("BoardTile", gU, {
-          Selected: tU,
-          Locked: aU
+        className: Es()("BoardTile", Gs, {
+          Selected: fs,
+          Locked: Bs
         }),
-        onClick: nU,
-        children: [(0, PU.jsx)("span", {
+        onClick: Xs,
+        children: [(0, Ss.jsx)("span", {
           className: "BoardTileIcon",
-          children: uU
-        }), (0, PU.jsx)("span", {
+          children: ds
+        }), (0, Ss.jsx)("span", {
           className: "BoardTileName",
-          children: FU
-        }), NU]
+          children: xs
+        }), rs]
       })
     }
 
-    function QU(UU) {
+    function Cs(ss) {
       let {
-        icon: uU,
-        name: FU,
-        children: tU
-      } = UU;
-      return (0, PU.jsxs)("header", {
+        icon: ds,
+        name: xs,
+        children: fs
+      } = ss;
+      return (0, Ss.jsxs)("header", {
         className: "BoardDetailHeader",
-        children: [(0, PU.jsx)("span", {
+        children: [(0, Ss.jsx)("span", {
           className: "BoardDetailIcon",
-          children: uU
-        }), (0, PU.jsxs)("div", {
+          children: ds
+        }), (0, Ss.jsxs)("div", {
           className: "BoardDetailHeading",
-          children: [(0, PU.jsx)("h3", {
-            children: FU
-          }), (0, PU.jsx)("span", {
+          children: [(0, Ss.jsx)("h3", {
+            children: xs
+          }), (0, Ss.jsx)("span", {
             className: "BoardDetailStatus",
-            children: tU
+            children: fs
           })]
         })]
       })
     }
 
-    function rU(UU) {
+    function As(ss) {
       let {
-        coins: uU,
-        children: FU
-      } = UU;
-      return (0, PU.jsxs)("div", {
+        coins: ds,
+        children: xs
+      } = ss;
+      return (0, Ss.jsxs)("div", {
         className: "BoardWallet",
-        children: [(0, PU.jsx)(JU, {
-          itemName: EU,
-          amount: uU
-        }), FU]
+        children: [(0, Ss.jsx)(Us, {
+          itemName: Ws,
+          amount: ds
+        }), xs]
       })
     }
-    var IU = FU(41883);
-    const kU = "containmentCodexView";
-    class BU extends IU.c {
+    var zs = xs(41824);
+    const as = "containmentCodexView";
+    class ls extends zs.c {
       constructor() {
-        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = UU => {
-          this.selectedId = UU, this.emit()
+        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = ss => {
+          this.selectedId = ss, this.emit()
         }
       }
-      ro(UU) {
-        this.entries = UU.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
+      ZE(ss) {
+        this.entries = ss.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
       }
       buildSnapshot() {
         return {
@@ -372,55 +372,55 @@ export const modules = {
         }
       }
     }
-    const MU = {
-        codexAnyDifficulty: `${hU}:codexNeedsAny`,
-        codexNormalOnly: `${hU}:codexNeedsNormal`,
-        codexHardOnly: `${hU}:codexNeedsHard`
+    const os = {
+        codexAnyDifficulty: `${bs}:codexNeedsAny`,
+        codexNormalOnly: `${bs}:codexNeedsNormal`,
+        codexHardOnly: `${bs}:codexNeedsHard`
       },
-      XU = {
+      ms = {
         codexContained: "Contained",
         codexEncountered: "Sighted",
         codexUnidentified: "Unknown"
       },
-      RU = {
-        codexContained: `${hU}:codexContainedBadge`,
-        codexEncountered: `${hU}:codexEncounteredBadge`,
-        codexUnidentified: `${hU}:codexUnidentifiedBadge`
+      Is = {
+        codexContained: `${bs}:codexContainedBadge`,
+        codexEncountered: `${bs}:codexEncounteredBadge`,
+        codexUnidentified: `${bs}:codexUnidentifiedBadge`
       },
-      fU = ["94%", "81%", "88%", "46%", "72%"];
+      Qs = ["94%", "81%", "88%", "46%", "72%"];
 
-    function lU(UU) {
+    function ks(ss) {
       let {
-        entry: uU
-      } = UU;
+        entry: ds
+      } = ss;
       const {
-        t: FU
-      } = (0, oU.C)();
-      return (0, PU.jsx)("span", {
-        className: dU()("BoardBadge", XU[uU.codexEntryState]),
-        children: FU(RU[uU.codexEntryState])
+        t: xs
+      } = (0, Ns.I)();
+      return (0, Ss.jsx)("span", {
+        className: Es()("BoardBadge", ms[ds.codexEntryState]),
+        children: xs(Is[ds.codexEntryState])
       })
     }
 
-    function OU(UU) {
+    function Ps(ss) {
       const {
-        t: uU
-      } = (0, oU.C)();
-      return "codexUnidentified" === UU.codexEntryState ? uU(`${hU}:codexUnidentifiedName`) : UU.codexEntryName
+        t: ds
+      } = (0, Ns.I)();
+      return "codexUnidentified" === ss.codexEntryState ? ds(`${bs}:codexUnidentifiedName`) : ss.codexEntryName
     }
 
-    function TU(UU) {
+    function ns(ss) {
       let {
-        entry: uU
-      } = UU;
-      return "codexUnidentified" === uU.codexEntryState ? (0, PU.jsx)(cU, {
+        entry: ds
+      } = ss;
+      return "codexUnidentified" === ds.codexEntryState ? (0, Ss.jsx)(Hs, {
         itemName: "Book"
-      }) : (0, PU.jsxs)("span", {
+      }) : (0, Ss.jsxs)("span", {
         className: "CodexPhoto",
-        children: [(0, PU.jsx)(zU, {
-          anomalyId: uU.codexEntryId,
-          caught: "codexContained" === uU.codexEntryState
-        }), (0, PU.jsx)("img", {
+        children: [(0, Ss.jsx)(vs, {
+          anomalyId: ds.codexEntryId,
+          caught: "codexContained" === ds.codexEntryState
+        }), (0, Ss.jsx)("img", {
           className: "CodexPaperclip",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
           alt: "",
@@ -429,27 +429,27 @@ export const modules = {
       })
     }
 
-    function HU(UU) {
+    function Ms(ss) {
       let {
-        entry: uU,
-        selected: FU,
-        onSelect: tU
-      } = UU;
-      const aU = "codexUnidentified" === uU.codexEntryState;
-      return (0, PU.jsxs)(jU, {
-        icon: (0, PU.jsx)(TU, {
-          entry: uU
+        entry: ds,
+        selected: xs,
+        onSelect: fs
+      } = ss;
+      const Bs = "codexUnidentified" === ds.codexEntryState;
+      return (0, Ss.jsxs)(Zs, {
+        icon: (0, Ss.jsx)(ns, {
+          entry: ds
         }),
-        name: OU(uU),
-        selected: FU,
-        locked: aU,
-        className: dU()("CodexFolder", XU[uU.codexEntryState]),
+        name: Ps(ds),
+        selected: xs,
+        locked: Bs,
+        className: Es()("CodexFolder", ms[ds.codexEntryState]),
         onSelect: () => {
-          tU(uU.codexEntryId)
+          fs(ds.codexEntryId)
         },
-        children: [!aU && (0, PU.jsx)(lU, {
-          entry: uU
-        }), aU && (0, PU.jsx)("img", {
+        children: [!Bs && (0, Ss.jsx)(ks, {
+          entry: ds
+        }), Bs && (0, Ss.jsx)("img", {
           className: "CodexSeal",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
           alt: "",
@@ -458,179 +458,179 @@ export const modules = {
       })
     }
 
-    function mU(UU) {
+    function ts(ss) {
       let {
-        count: uU
-      } = UU;
-      const FU = [];
-      for (let tU = Math.min(uU, 25); tU > 0; tU -= 5) FU.push(Math.min(tU, 5));
-      return (0, PU.jsx)("span", {
+        count: ds
+      } = ss;
+      const xs = [];
+      for (let fs = Math.min(ds, 25); fs > 0; fs -= 5) xs.push(Math.min(fs, 5));
+      return (0, Ss.jsx)("span", {
         className: "CodexTallyMarks",
         "aria-hidden": "true",
-        children: FU.map(((UU, uU) => (0, PU.jsx)("span", {
-          className: dU()("CodexTallyGroup", {
-            Gate: 5 === UU
+        children: xs.map(((ss, ds) => (0, Ss.jsx)("span", {
+          className: Es()("CodexTallyGroup", {
+            Gate: 5 === ss
           }),
           children: Array.from({
-            length: Math.min(UU, 4)
-          }, ((UU, uU) => (0, PU.jsx)("span", {
+            length: Math.min(ss, 4)
+          }, ((ss, ds) => (0, Ss.jsx)("span", {
             className: "CodexTallyMark"
-          }, uU)))
-        }, uU)))
+          }, ds)))
+        }, ds)))
       })
     }
 
-    function wU(UU) {
+    function hs(ss) {
       let {
-        contained: uU,
-        total: FU
-      } = UU;
+        contained: ds,
+        total: xs
+      } = ss;
       const {
-        t: tU
-      } = (0, oU.C)();
-      return (0, PU.jsxs)("div", {
+        t: fs
+      } = (0, Ns.I)();
+      return (0, Ss.jsxs)("div", {
         className: "CodexProgress",
-        children: [tU(`${hU}:codexProgress`, {
-          contained: String(uU),
-          total: String(FU)
-        }), (0, PU.jsx)("span", {
+        children: [fs(`${bs}:codexProgress`, {
+          contained: String(ds),
+          total: String(xs)
+        }), (0, Ss.jsx)("span", {
           className: "CodexProgressMeter",
-          children: (0, PU.jsx)("span", {
+          children: (0, Ss.jsx)("span", {
             style: {
-              width: uU / FU * 100 + "%"
+              width: ds / xs * 100 + "%"
             }
           })
         })]
       })
     }
 
-    function YU(UU) {
+    function Ds(ss) {
       let {
-        entry: uU,
-        fileNumber: FU
-      } = UU;
+        entry: ds,
+        fileNumber: xs
+      } = ss;
       const {
-        t: tU
-      } = (0, oU.C)(), aU = "codexContained" === uU.codexEntryState;
-      return (0, PU.jsx)("section", {
+        t: fs
+      } = (0, Ns.I)(), Bs = "codexContained" === ds.codexEntryState;
+      return (0, Ss.jsx)("section", {
         className: "BoardDetail",
-        children: (0, PU.jsxs)("article", {
-          className: dU()("CodexDossier", XU[uU.codexEntryState]),
-          children: [(0, PU.jsx)("span", {
+        children: (0, Ss.jsxs)("article", {
+          className: Es()("CodexDossier", ms[ds.codexEntryState]),
+          children: [(0, Ss.jsx)("span", {
             className: "CodexFileNumber",
-            children: tU(`${hU}:codexFileNumber`, {
-              number: String(FU).padStart(3, "0")
+            children: fs(`${bs}:codexFileNumber`, {
+              number: String(xs).padStart(3, "0")
             })
-          }), (0, PU.jsx)(QU, {
-            icon: (0, PU.jsx)(TU, {
-              entry: uU
+          }), (0, Ss.jsx)(Cs, {
+            icon: (0, Ss.jsx)(ns, {
+              entry: ds
             }),
-            name: OU(uU),
-            children: (0, PU.jsx)(lU, {
-              entry: uU
+            name: Ps(ds),
+            children: (0, Ss.jsx)(ks, {
+              entry: ds
             })
-          }), aU && (0, PU.jsxs)(PU.Fragment, {
-            children: [(0, PU.jsx)("p", {
+          }), Bs && (0, Ss.jsxs)(Ss.Fragment, {
+            children: [(0, Ss.jsx)("p", {
               className: "BoardDescription",
-              children: uU.codexEntryLore
-            }), (0, PU.jsxs)("p", {
+              children: ds.codexEntryLore
+            }), (0, Ss.jsxs)("p", {
               className: "CodexTally",
-              children: [tU(`${hU}:codexContainments`, {
-                count: String(uU.codexEntryContainedCount)
-              }), (0, PU.jsx)(mU, {
-                count: uU.codexEntryContainedCount
+              children: [fs(`${bs}:codexContainments`, {
+                count: String(ds.codexEntryContainedCount)
+              }), (0, Ss.jsx)(ts, {
+                count: ds.codexEntryContainedCount
               })]
-            }), (0, PU.jsx)("span", {
+            }), (0, Ss.jsx)("span", {
               className: "CodexClosedStamp",
               "aria-hidden": "true",
-              children: tU(`${hU}:codexContainedBadge`)
+              children: fs(`${bs}:codexContainedBadge`)
             })]
-          }), !aU && (0, PU.jsxs)(PU.Fragment, {
-            children: [(0, PU.jsxs)("div", {
+          }), !Bs && (0, Ss.jsxs)(Ss.Fragment, {
+            children: [(0, Ss.jsxs)("div", {
               className: "CodexRedaction",
-              children: [fU.map((UU => (0, PU.jsx)("span", {
+              children: [Qs.map((ss => (0, Ss.jsx)("span", {
                 className: "CodexRedactedLine",
                 style: {
-                  width: UU
+                  width: ss
                 }
-              }, UU))), (0, PU.jsx)("p", {
+              }, ss))), (0, Ss.jsx)("p", {
                 className: "CodexRedacted",
-                children: tU(`${hU}:codexRedacted`)
+                children: fs(`${bs}:codexRedacted`)
               })]
-            }), "" !== uU.codexEntryHint && (0, PU.jsxs)("aside", {
+            }), "" !== ds.codexEntryHint && (0, Ss.jsxs)("aside", {
               className: "CodexNote",
-              children: [(0, PU.jsx)("h4", {
-                children: tU(`${hU}:codexHintLabel`)
-              }), (0, PU.jsx)("p", {
-                children: uU.codexEntryHint
+              children: [(0, Ss.jsx)("h4", {
+                children: fs(`${bs}:codexHintLabel`)
+              }), (0, Ss.jsx)("p", {
+                children: ds.codexEntryHint
               })]
-            }), (0, PU.jsx)("p", {
+            }), (0, Ss.jsx)("p", {
               className: "CodexClearance",
-              children: tU(MU[uU.codexEntryDifficulty])
+              children: fs(os[ds.codexEntryDifficulty])
             })]
           })]
         })
       })
     }
 
-    function VU(UU) {
+    function sj(ss) {
       let {
-        controller: uU
-      } = UU;
-      const FU = (0, AU.h)(kU, uU.getSnapshot()),
+        controller: ds
+      } = ss;
+      const xs = (0, qs.f)(as, ds.getSnapshot()),
         {
-          t: tU
-        } = (0, oU.C)();
-      if (0 === FU.entries.length) return null;
-      const aU = FU.entries.find((UU => UU.codexEntryId === FU.selectedId)),
-        gU = FU.entries.filter((UU => "codexContained" === UU.codexEntryState)).length,
-        pU = FU.entries.map((UU => UU.codexEntryId)).sort().indexOf(aU.codexEntryId) + 1;
-      return (0, PU.jsxs)(yU, {
-        open: FU.open,
-        onDismiss: uU.dismiss,
-        title: tU(`${hU}:codexTitle`),
+          t: fs
+        } = (0, Ns.I)();
+      if (0 === xs.entries.length) return null;
+      const Bs = xs.entries.find((ss => ss.codexEntryId === xs.selectedId)),
+        Gs = xs.entries.filter((ss => "codexContained" === ss.codexEntryState)).length,
+        Ys = xs.entries.map((ss => ss.codexEntryId)).sort().indexOf(Bs.codexEntryId) + 1;
+      return (0, Ss.jsxs)(cs, {
+        open: xs.open,
+        onDismiss: ds.dismiss,
+        title: fs(`${bs}:codexTitle`),
         className: "ContainmentCodexPanel",
-        headerExtra: (0, PU.jsx)(wU, {
-          contained: gU,
-          total: FU.entries.length
+        headerExtra: (0, Ss.jsx)(hs, {
+          contained: Gs,
+          total: xs.entries.length
         }),
-        children: [(0, PU.jsx)("div", {
+        children: [(0, Ss.jsx)("div", {
           className: "BoardTiles",
-          children: FU.entries.map((UU => (0, PU.jsx)(HU, {
-            entry: UU,
-            selected: UU === aU,
-            onSelect: uU.select
-          }, UU.codexEntryId)))
-        }), (0, PU.jsx)(YU, {
-          entry: aU,
-          fileNumber: pU
+          children: xs.entries.map((ss => (0, Ss.jsx)(Ms, {
+            entry: ss,
+            selected: ss === Bs,
+            onSelect: ds.select
+          }, ss.codexEntryId)))
+        }), (0, Ss.jsx)(Ds, {
+          entry: Bs,
+          fileNumber: Ys
         })]
       })
     }
-    var DU = FU(384),
-      Uu = FU(36780);
-    class uu extends IU.c {
-      constructor(UU, uU, FU, tU, aU, gU) {
-        super(UU, uU, FU), this.requests = tU, this.toRequest = aU, this.predict = gU, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = UU => {
-          this.selectedId = UU, this.emit()
-        }, this.act = (UU, uU) => {
-          if (!this.open || null === this.board || !this.requests.send(this.toRequest(UU, uU), this.rollBack)) return;
-          const FU = this.predict(this.board, UU, uU);
-          null !== FU && (this.board = FU.board, this.notice = FU.notice, this.emit())
+    var jj = xs(456),
+      dj = xs(36720);
+    class xj extends zs.c {
+      constructor(ss, ds, xs, fs, Bs, Gs) {
+        super(ss, ds, xs), this.requests = fs, this.toRequest = Bs, this.predict = Gs, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = ss => {
+          this.selectedId = ss, this.emit()
+        }, this.act = (ss, ds) => {
+          if (!this.open || null === this.board || !this.requests.send(this.toRequest(ss, ds), this.rollBack)) return;
+          const xs = this.predict(this.board, ss, ds);
+          null !== xs && (this.board = xs.board, this.notice = xs.notice, this.emit())
         }, this.rollBack = () => {
           this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
-        }, this.unsubscribeRequests = tU.subscribe((() => {
+        }, this.unsubscribeRequests = fs.subscribe((() => {
           this.emit()
         }))
       }
-      ro(UU) {
-        const uU = this.messageOpens(UU);
-        if (uU && this.open) return this.board === this.confirmed && (this.board = UU), this.confirmed = UU, void this.emit();
-        this.board = UU, this.confirmed = UU;
-        const FU = this.requests.settle();
-        if (uU) return this.notice = null, this.selectedId = this.openingSelection(UU), void this.show();
-        const tU = this.messageNotice(UU);
-        (null !== tU || FU) && (this.notice = tU), this.emit()
+      ZE(ss) {
+        const ds = this.messageOpens(ss);
+        if (ds && this.open) return this.board === this.confirmed && (this.board = ss), this.confirmed = ss, void this.emit();
+        this.board = ss, this.confirmed = ss;
+        const xs = this.requests.settle();
+        if (ds) return this.notice = null, this.selectedId = this.openingSelection(ss), void this.show();
+        const fs = this.messageNotice(ss);
+        (null !== fs || xs) && (this.notice = fs), this.emit()
       }
       dispose() {
         this.unsubscribeRequests(), super.dispose()
@@ -640,159 +640,159 @@ export const modules = {
       }
     }
 
-    function Fu(UU, uU) {
-      return UU.loadoutCoins >= uU.loadoutCostCoins && uU.loadoutCostParts.every((uU => function(UU, uU) {
-        return tu(UU, uU).loadoutHeldPartAmount
-      }(UU, uU.loadoutPartCurrency) >= uU.loadoutPartAmount))
+    function fj(ss, ds) {
+      return ss.loadoutCoins >= ds.loadoutCostCoins && ds.loadoutCostParts.every((ds => function(ss, ds) {
+        return Jj(ss, ds).loadoutHeldPartAmount
+      }(ss, ds.loadoutPartCurrency) >= ds.loadoutPartAmount))
     }
 
-    function tu(UU, uU) {
-      return UU.loadoutHeldParts.find((UU => UU.loadoutHeldPartCurrency === uU))
+    function Jj(ss, ds) {
+      return ss.loadoutHeldParts.find((ss => ss.loadoutHeldPartCurrency === ds))
     }
 
-    function au(UU, uU) {
-      return UU.loadoutSlots.find((UU => UU.loadoutSlotKind === uU))
+    function Bj(ss, ds) {
+      return ss.loadoutSlots.find((ss => ss.loadoutSlotKind === ds))
     }
 
-    function gu(UU) {
-      return UU.loadoutPerks.filter((UU => UU.loadoutPerkEquipped)).length >= UU.loadoutMaxPerks
+    function Gj(ss) {
+      return ss.loadoutPerks.filter((ss => ss.loadoutPerkEquipped)).length >= ss.loadoutMaxPerks
     }
 
-    function pu(UU, uU, FU) {
-      for (const aU of UU.loadoutSlots) {
-        const tU = aU.loadoutSlotOptions.find((UU => UU.loadoutOptionId === FU));
-        if (tU) return "loadoutArmour" === aU.loadoutSlotKind ? Nu(UU, aU, tU, uU) : nu(UU, aU, tU, uU)
+    function Yj(ss, ds, xs) {
+      for (const Bs of ss.loadoutSlots) {
+        const fs = Bs.loadoutSlotOptions.find((ss => ss.loadoutOptionId === xs));
+        if (fs) return "loadoutArmour" === Bs.loadoutSlotKind ? rj(ss, Bs, fs, ds) : Xj(ss, Bs, fs, ds)
       }
-      const tU = UU.loadoutPerks.find((UU => UU.loadoutPerkId === FU));
-      return tU ? function(UU, uU, FU) {
-        const tU = uU.loadoutPerkOwned,
-          aU = uU.loadoutPerkEquipped,
-          gU = uU.loadoutPerkName,
-          pU = gu(UU);
-        if ("loadoutUnlock" === FU) {
-          if (tU || !Fu(UU, uU.loadoutPerkCost)) return null;
-          const FU = {
-            ...uU,
+      const fs = ss.loadoutPerks.find((ss => ss.loadoutPerkId === xs));
+      return fs ? function(ss, ds, xs) {
+        const fs = ds.loadoutPerkOwned,
+          Bs = ds.loadoutPerkEquipped,
+          Gs = ds.loadoutPerkName,
+          Ys = Gj(ss);
+        if ("loadoutUnlock" === xs) {
+          if (fs || !fj(ss, ds.loadoutPerkCost)) return null;
+          const xs = {
+            ...ds,
             loadoutPerkOwned: !0,
-            loadoutPerkEquipped: !pU
+            loadoutPerkEquipped: !Ys
           };
           return {
-            board: Au(ou(UU, uU.loadoutPerkCost), FU),
-            notice: Wu(pU ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", gU)
+            board: qj(Nj(ss, ds.loadoutPerkCost), xs),
+            notice: Kj(Ys ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", Gs)
           }
         }
-        if ("loadoutUpgrade" === FU || !tU || "loadoutEquip" === FU === aU || !aU && pU) return null;
+        if ("loadoutUpgrade" === xs || !fs || "loadoutEquip" === xs === Bs || !Bs && Ys) return null;
         return {
-          board: Au(UU, {
-            ...uU,
-            loadoutPerkEquipped: !aU
+          board: qj(ss, {
+            ...ds,
+            loadoutPerkEquipped: !Bs
           }),
-          notice: Wu(aU ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", gU)
+          notice: Kj(Bs ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", Gs)
         }
-      }(UU, tU, uU) : null
+      }(ss, fs, ds) : null
     }
 
-    function nu(UU, uU, FU, tU) {
-      const aU = FU.loadoutOptionOwnedTier,
-        gU = FU.loadoutOptionName;
-      if ("loadoutEquip" === tU) return 0 === aU ? null : {
-        board: du(UU, uU, FU.loadoutOptionId, null),
-        notice: Wu("loadoutNoticeEquipped", gU)
+    function Xj(ss, ds, xs, fs) {
+      const Bs = xs.loadoutOptionOwnedTier,
+        Gs = xs.loadoutOptionName;
+      if ("loadoutEquip" === fs) return 0 === Bs ? null : {
+        board: Ej(ss, ds, xs.loadoutOptionId, null),
+        notice: Kj("loadoutNoticeEquipped", Gs)
       };
-      const pU = "loadoutUnlock" === tU;
-      if (pU && 0 !== aU || "loadoutUpgrade" === tU && (0 === aU || aU >= FU.loadoutOptionTiers.length) || "loadoutUnequip" === tU) return null;
-      const nU = FU.loadoutOptionTiers[aU].loadoutTierCost;
-      if (!Fu(UU, nU)) return null;
-      const NU = {
-          ...FU,
-          loadoutOptionOwnedTier: aU + 1
+      const Ys = "loadoutUnlock" === fs;
+      if (Ys && 0 !== Bs || "loadoutUpgrade" === fs && (0 === Bs || Bs >= xs.loadoutOptionTiers.length) || "loadoutUnequip" === fs) return null;
+      const Xs = xs.loadoutOptionTiers[Bs].loadoutTierCost;
+      if (!fj(ss, Xs)) return null;
+      const rs = {
+          ...xs,
+          loadoutOptionOwnedTier: Bs + 1
         },
-        dU = pU ? FU.loadoutOptionId : uU.loadoutSlotEquippedId;
+        Es = Ys ? xs.loadoutOptionId : ds.loadoutSlotEquippedId;
       return {
-        board: du(ou(UU, nU), uU, dU, NU),
-        notice: pU ? Wu("loadoutNoticeUnlocked", gU) : Wu("loadoutNoticeUpgraded", gU, aU + 1)
+        board: Ej(Nj(ss, Xs), ds, Es, rs),
+        notice: Ys ? Kj("loadoutNoticeUnlocked", Gs) : Kj("loadoutNoticeUpgraded", Gs, Bs + 1)
       }
     }
 
-    function Nu(UU, uU, FU, tU) {
-      const aU = FU.loadoutOptionOwnedTier > 0,
-        gU = FU.loadoutOptionName;
-      if ("loadoutEquip" === tU && aU) return {
-        board: du(UU, uU, FU.loadoutOptionId, null),
-        notice: Wu("loadoutNoticeEquipped", gU)
+    function rj(ss, ds, xs, fs) {
+      const Bs = xs.loadoutOptionOwnedTier > 0,
+        Gs = xs.loadoutOptionName;
+      if ("loadoutEquip" === fs && Bs) return {
+        board: Ej(ss, ds, xs.loadoutOptionId, null),
+        notice: Kj("loadoutNoticeEquipped", Gs)
       };
-      const pU = FU.loadoutOptionTiers[0].loadoutTierCost;
-      return "loadoutUnlock" !== tU || aU || !Fu(UU, pU) ? null : {
-        board: du(ou(UU, pU), uU, FU.loadoutOptionId, {
-          ...FU,
+      const Ys = xs.loadoutOptionTiers[0].loadoutTierCost;
+      return "loadoutUnlock" !== fs || Bs || !fj(ss, Ys) ? null : {
+        board: Ej(Nj(ss, Ys), ds, xs.loadoutOptionId, {
+          ...xs,
           loadoutOptionOwnedTier: 1
         }),
-        notice: Wu("loadoutNoticeUnlocked", gU)
+        notice: Kj("loadoutNoticeUnlocked", Gs)
       }
     }
 
-    function du(UU, uU, FU, tU) {
-      const aU = {
-        ...uU,
-        loadoutSlotEquippedId: FU,
-        loadoutSlotOptions: uU.loadoutSlotOptions.map((UU => null !== tU && UU.loadoutOptionId === tU.loadoutOptionId ? tU : UU))
+    function Ej(ss, ds, xs, fs) {
+      const Bs = {
+        ...ds,
+        loadoutSlotEquippedId: xs,
+        loadoutSlotOptions: ds.loadoutSlotOptions.map((ss => null !== fs && ss.loadoutOptionId === fs.loadoutOptionId ? fs : ss))
       };
       return {
-        ...UU,
-        loadoutSlots: UU.loadoutSlots.map((UU => UU === uU ? aU : UU))
+        ...ss,
+        loadoutSlots: ss.loadoutSlots.map((ss => ss === ds ? Bs : ss))
       }
     }
 
-    function Au(UU, uU) {
+    function qj(ss, ds) {
       return {
-        ...UU,
-        loadoutPerks: UU.loadoutPerks.map((UU => UU.loadoutPerkId === uU.loadoutPerkId ? uU : UU))
+        ...ss,
+        loadoutPerks: ss.loadoutPerks.map((ss => ss.loadoutPerkId === ds.loadoutPerkId ? ds : ss))
       }
     }
 
-    function ou(UU, uU) {
+    function Nj(ss, ds) {
       return {
-        ...UU,
-        loadoutCoins: UU.loadoutCoins - uU.loadoutCostCoins,
-        loadoutHeldParts: UU.loadoutHeldParts.map((UU => {
-          const FU = uU.loadoutCostParts.find((uU => uU.loadoutPartCurrency === UU.loadoutHeldPartCurrency));
-          return FU ? {
-            ...UU,
-            loadoutHeldPartAmount: UU.loadoutHeldPartAmount - FU.loadoutPartAmount
-          } : UU
+        ...ss,
+        loadoutCoins: ss.loadoutCoins - ds.loadoutCostCoins,
+        loadoutHeldParts: ss.loadoutHeldParts.map((ss => {
+          const xs = ds.loadoutCostParts.find((ds => ds.loadoutPartCurrency === ss.loadoutHeldPartCurrency));
+          return xs ? {
+            ...ss,
+            loadoutHeldPartAmount: ss.loadoutHeldPartAmount - xs.loadoutPartAmount
+          } : ss
         }))
       }
     }
 
-    function Wu(UU, uU) {
+    function Kj(ss, ds) {
       return {
-        loadoutNoticeKey: UU,
+        loadoutNoticeKey: ss,
         loadoutNoticeRefused: !1,
-        loadoutNoticeName: uU,
+        loadoutNoticeName: ds,
         loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
       }
     }
-    const Ku = "containmentLoadoutView";
-    class xu extends uu {
-      constructor(UU, uU, FU, tU) {
-        super(UU, uU, FU, tU, ((UU, uU) => ({
+    const wj = "containmentLoadoutView";
+    class Lj extends xj {
+      constructor(ss, ds, xs, fs) {
+        super(ss, ds, xs, fs, ((ss, ds) => ({
           messageType: "containmentLoadoutAction",
           data: {
-            loadoutAction: UU,
-            loadoutOptionId: uU
+            loadoutAction: ss,
+            loadoutOptionId: ds
           }
-        })), pu), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = UU => {
-          this.slot = UU, this.selectedId = Lu(this.board, UU), this.emit()
+        })), Yj), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = ss => {
+          this.slot = ss, this.selectedId = Vj(this.board, ss), this.emit()
         }
       }
-      messageOpens(UU) {
-        return UU.loadoutMessageOpens
+      messageOpens(ss) {
+        return ss.loadoutMessageOpens
       }
-      messageNotice(UU) {
-        return UU.loadoutNotice
+      messageNotice(ss) {
+        return ss.loadoutNotice
       }
-      openingSelection(UU) {
-        return Lu(UU, this.slot)
+      openingSelection(ss) {
+        return Vj(ss, this.slot)
       }
       buildSnapshot() {
         return {
@@ -806,754 +806,754 @@ export const modules = {
       }
     }
 
-    function Lu(UU, uU) {
-      if ("loadoutPerks" === uU) {
-        var FU;
-        const uU = UU.loadoutPerks;
-        return (null !== (FU = uU.find((UU => UU.loadoutPerkEquipped))) && void 0 !== FU ? FU : uU[0]).loadoutPerkId
+    function Vj(ss, ds) {
+      if ("loadoutPerks" === ds) {
+        var xs;
+        const ds = ss.loadoutPerks;
+        return (null !== (xs = ds.find((ss => ss.loadoutPerkEquipped))) && void 0 !== xs ? xs : ds[0]).loadoutPerkId
       }
-      return au(UU, uU).loadoutSlotEquippedId
+      return Bj(ss, ds).loadoutSlotEquippedId
     }
-    const eu = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
-    var bu = FU(40196),
-      qu = FU(1530);
-    const Cu = {
-        loadoutPrimary: `${hU}:loadoutSlotPrimary`,
-        loadoutSecondary: `${hU}:loadoutSlotSecondary`,
-        loadoutOffensive: `${hU}:loadoutSlotOffensive`,
-        loadoutSelfHelp: `${hU}:loadoutSlotSelfHelp`,
-        loadoutArmour: `${hU}:loadoutSlotArmour`,
-        loadoutPerks: `${hU}:loadoutSlotPerks`
+    const Fj = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
+    var ij = xs(40066),
+      Oj = xs(1501);
+    const pj = {
+        loadoutPrimary: `${bs}:loadoutSlotPrimary`,
+        loadoutSecondary: `${bs}:loadoutSlotSecondary`,
+        loadoutOffensive: `${bs}:loadoutSlotOffensive`,
+        loadoutSelfHelp: `${bs}:loadoutSlotSelfHelp`,
+        loadoutArmour: `${bs}:loadoutSlotArmour`,
+        loadoutPerks: `${bs}:loadoutSlotPerks`
       },
-      vu = {
+      uj = {
         section: "right",
-        hK: "bottom",
+        RN: "bottom",
         act: "top"
       },
-      iu = (0, tU.createContext)({
+      gj = (0, fs.createContext)({
         step: null,
         targetRef: () => {}
       });
 
-    function su() {
+    function ej() {
       const {
-        step: UU,
-        targetRef: uU
-      } = (0, tU.useContext)(iu);
-      return (FU, tU) => (null === UU || void 0 === UU ? void 0 : UU.kind) === FU && UU.id === tU ? uU : void 0
+        step: ss,
+        targetRef: ds
+      } = (0, fs.useContext)(gj);
+      return (xs, fs) => (null === ss || void 0 === ss ? void 0 : ss.kind) === xs && ss.id === fs ? ds : void 0
     }
 
-    function Gu(UU, uU) {
-      const FU = uU.loadoutTargetId;
-      if ("loadoutPerks" === uU.loadoutTargetSection) {
-        const uU = UU.loadoutPerks.find((UU => UU.loadoutPerkId === FU));
+    function Rj(ss, ds) {
+      const xs = ds.loadoutTargetId;
+      if ("loadoutPerks" === ds.loadoutTargetSection) {
+        const ds = ss.loadoutPerks.find((ss => ss.loadoutPerkId === xs));
         return {
-          name: uU.loadoutPerkName,
-          owned: uU.loadoutPerkOwned,
-          equipped: uU.loadoutPerkEquipped
+          name: ds.loadoutPerkName,
+          owned: ds.loadoutPerkOwned,
+          equipped: ds.loadoutPerkEquipped
         }
       }
-      const tU = au(UU, uU.loadoutTargetSection),
-        aU = tU.loadoutSlotOptions.find((UU => UU.loadoutOptionId === FU));
+      const fs = Bj(ss, ds.loadoutTargetSection),
+        Bs = fs.loadoutSlotOptions.find((ss => ss.loadoutOptionId === xs));
       return {
-        name: aU.loadoutOptionName,
-        owned: aU.loadoutOptionOwnedTier > 0,
-        equipped: tU.loadoutSlotEquippedId === FU
+        name: Bs.loadoutOptionName,
+        owned: Bs.loadoutOptionOwnedTier > 0,
+        equipped: fs.loadoutSlotEquippedId === xs
       }
     }
 
-    function Pu(UU, uU, FU, tU) {
-      const [aU, gU] = UU(`${hU}:${uU}`, {
-        [FU]: "\x01"
+    function Sj(ss, ds, xs, fs) {
+      const [Bs, Gs] = ss(`${bs}:${ds}`, {
+        [xs]: "\x01"
       }).split("\x01");
-      return (0, PU.jsxs)(PU.Fragment, {
-        children: [aU, (0, PU.jsx)("span", {
+      return (0, Ss.jsxs)(Ss.Fragment, {
+        children: [Bs, (0, Ss.jsx)("span", {
           className: "LoadoutWalkthroughName",
-          children: tU
-        }), gU]
+          children: fs
+        }), Gs]
       })
     }
 
-    function hu(UU) {
+    function bj(ss) {
       let {
-        view: uU,
-        onDismiss: FU,
-        children: aU
-      } = UU;
+        view: ds,
+        onDismiss: xs,
+        children: Bs
+      } = ss;
       const {
-        t: gU
-      } = (0, oU.C)(), pU = uU.loadout, nU = uU.open ? pU.loadoutWalkthrough.map((UU => ({
-        target: UU,
-        info: Gu(pU, UU)
-      }))).find((UU => {
+        t: Gs
+      } = (0, Ns.I)(), Ys = ds.loadout, Xs = ds.open ? Ys.loadoutWalkthrough.map((ss => ({
+        target: ss,
+        info: Rj(Ys, ss)
+      }))).find((ss => {
         let {
-          info: uU
-        } = UU;
-        return !uU.equipped
+          info: ds
+        } = ss;
+        return !ds.equipped
       })) : void 0;
-      let NU = null,
-        dU = null;
-      if (void 0 !== nU) {
+      let rs = null,
+        Es = null;
+      if (void 0 !== Xs) {
         const {
-          target: UU,
-          info: FU
-        } = nU;
-        uU.slot !== UU.loadoutTargetSection ? (NU = {
+          target: ss,
+          info: xs
+        } = Xs;
+        ds.slot !== ss.loadoutTargetSection ? (rs = {
           kind: "section",
-          id: UU.loadoutTargetSection
-        }, dU = Pu(gU, "loadoutWalkthroughSection", "section", gU(Cu[UU.loadoutTargetSection]))) : uU.selectedId !== UU.loadoutTargetId ? (NU = {
-          kind: "hK",
-          id: UU.loadoutTargetId
-        }, dU = Pu(gU, "loadoutWalkthroughPick", "name", FU.name)) : (NU = {
+          id: ss.loadoutTargetSection
+        }, Es = Sj(Gs, "loadoutWalkthroughSection", "section", Gs(pj[ss.loadoutTargetSection]))) : ds.selectedId !== ss.loadoutTargetId ? (rs = {
+          kind: "RN",
+          id: ss.loadoutTargetId
+        }, Es = Sj(Gs, "loadoutWalkthroughPick", "name", xs.name)) : (rs = {
           kind: "act",
-          id: UU.loadoutTargetId
-        }, dU = Pu(gU, FU.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", FU.name))
+          id: ss.loadoutTargetId
+        }, Es = Sj(Gs, xs.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", xs.name))
       }
-      const AU = null === NU ? null : function(UU) {
-          return `${UU.kind}:${UU.id}`
-        }(NU),
-        [WU, KU] = (0, tU.useState)(null),
-        xU = (0, tU.useCallback)((UU => {
-          KU((uU => null !== UU ? {
-            key: AU,
-            node: UU
-          } : (null === uU || void 0 === uU ? void 0 : uU.key) === AU ? null : uU))
-        }), [AU]),
-        LU = null !== AU && (null === WU || void 0 === WU ? void 0 : WU.key) === AU ? WU.node : null;
-      return (0, PU.jsxs)(iu.Provider, {
+      const qs = null === rs ? null : function(ss) {
+          return `${ss.kind}:${ss.id}`
+        }(rs),
+        [Ks, ws] = (0, fs.useState)(null),
+        Ls = (0, fs.useCallback)((ss => {
+          ws((ds => null !== ss ? {
+            key: qs,
+            node: ss
+          } : (null === ds || void 0 === ds ? void 0 : ds.key) === qs ? null : ds))
+        }), [qs]),
+        Vs = null !== qs && (null === Ks || void 0 === Ks ? void 0 : Ks.key) === qs ? Ks.node : null;
+      return (0, Ss.jsxs)(gj.Provider, {
         value: {
-          step: NU,
-          targetRef: xU
+          step: rs,
+          targetRef: Ls
         },
-        children: [aU, null !== NU && null !== LU && (0, PU.jsx)(Eu, {
-          target: LU,
-          placement: vu[NU.kind],
-          onDismiss: FU,
-          children: dU
-        }, AU)]
+        children: [Bs, null !== rs && null !== Vs && (0, Ss.jsx)(Wj, {
+          target: Vs,
+          placement: uj[rs.kind],
+          onDismiss: xs,
+          children: Es
+        }, qs)]
       })
     }
 
-    function Eu(UU) {
+    function Wj(ss) {
       let {
-        target: uU,
-        placement: FU,
-        onDismiss: aU,
-        children: gU
-      } = UU;
+        target: ds,
+        placement: xs,
+        onDismiss: Bs,
+        children: Gs
+      } = ss;
       const {
-        t: pU
-      } = (0, oU.C)(), nU = (0, tU.useRef)(uU);
-      return nU.current = uU, (0, qu.v)("popup", nU, aU), (0, PU.jsxs)(bu.g, {
-        target: uU,
-        placement: FU,
+        t: Ys
+      } = (0, Ns.I)(), Xs = (0, fs.useRef)(ds);
+      return Xs.current = ds, (0, Oj.s)("popup", Xs, Bs), (0, Ss.jsxs)(ij.d, {
+        target: ds,
+        placement: xs,
         className: "LoadoutWalkthroughStep",
         spotlightMargin: 10,
-        children: [(0, PU.jsxs)("div", {
+        children: [(0, Ss.jsxs)("div", {
           className: "LoadoutWalkthroughHeader",
-          children: [(0, PU.jsx)("img", {
+          children: [(0, Ss.jsx)("img", {
             className: "LoadoutWalkthroughPortrait",
-            src: eu,
+            src: Fj,
             alt: "",
             draggable: !1
-          }), (0, PU.jsx)("span", {
+          }), (0, Ss.jsx)("span", {
             className: "LoadoutWalkthroughSpeaker",
-            children: pU(`${hU}:operatorName`)
-          }), (0, PU.jsx)(xU.n, {
-            onClick: aU,
-            ariaLabel: pU(`${hU}:loadoutWalkthroughClose`),
+            children: Ys(`${bs}:operatorName`)
+          }), (0, Ss.jsx)(Ls.i, {
+            onClick: Bs,
+            ariaLabel: Ys(`${bs}:loadoutWalkthroughClose`),
             padIgnore: !0
           })]
-        }), (0, PU.jsx)("p", {
+        }), (0, Ss.jsx)("p", {
           className: "LoadoutWalkthroughText",
-          children: gU
+          children: Gs
         })]
       })
     }
-    const yu = new Set(["loadoutStatReload", "loadoutStatResupply"]);
+    const cj = new Set(["loadoutStatReload", "loadoutStatResupply"]);
 
-    function cu(UU) {
+    function Hj(ss) {
       let {
-        cost: uU,
-        loadout: FU
-      } = UU;
+        cost: ds,
+        loadout: xs
+      } = ss;
       const {
-        t: tU
-      } = (0, oU.C)();
-      return uU.loadoutCostCoins <= 0 && 0 === uU.loadoutCostParts.length ? (0, PU.jsx)("span", {
+        t: fs
+      } = (0, Ns.I)();
+      return ds.loadoutCostCoins <= 0 && 0 === ds.loadoutCostParts.length ? (0, Ss.jsx)("span", {
         className: "LoadoutCost",
-        children: tU(`${hU}:loadoutFree`)
-      }) : (0, PU.jsxs)("span", {
+        children: fs(`${bs}:loadoutFree`)
+      }) : (0, Ss.jsxs)("span", {
         className: "LoadoutCost",
-        children: [uU.loadoutCostCoins > 0 && (0, PU.jsx)(JU, {
-          itemName: EU,
-          amount: uU.loadoutCostCoins,
-          ld: FU.loadoutCoins
-        }), uU.loadoutCostParts.map((UU => {
-          const uU = tu(FU, UU.loadoutPartCurrency);
-          return (0, PU.jsx)(JU, {
-            itemName: uU.loadoutHeldPartItem,
-            amount: UU.loadoutPartAmount,
-            ld: uU.loadoutHeldPartAmount
-          }, UU.loadoutPartCurrency)
+        children: [ds.loadoutCostCoins > 0 && (0, Ss.jsx)(Us, {
+          itemName: Ws,
+          amount: ds.loadoutCostCoins,
+          er: xs.loadoutCoins
+        }), ds.loadoutCostParts.map((ss => {
+          const ds = Jj(xs, ss.loadoutPartCurrency);
+          return (0, Ss.jsx)(Us, {
+            itemName: ds.loadoutHeldPartItem,
+            amount: ss.loadoutPartAmount,
+            er: ds.loadoutHeldPartAmount
+          }, ss.loadoutPartCurrency)
         }))]
       })
     }
-    const zu = {
-      loadoutStatFireRate: `${hU}:loadoutUnitPerMinute`,
-      loadoutStatReload: `${hU}:loadoutUnitSeconds`,
-      loadoutStatResupply: `${hU}:loadoutUnitSeconds`
+    const vj = {
+      loadoutStatFireRate: `${bs}:loadoutUnitPerMinute`,
+      loadoutStatReload: `${bs}:loadoutUnitSeconds`,
+      loadoutStatResupply: `${bs}:loadoutUnitSeconds`
     };
 
-    function Ju(UU) {
-      return "loadoutStatPotency" === UU.loadoutStatKind ? (0, DU.P)(UU.loadoutStatValue) : String(UU.loadoutStatValue)
+    function Uj(ss) {
+      return "loadoutStatPotency" === ss.loadoutStatKind ? (0, jj.X)(ss.loadoutStatValue) : String(ss.loadoutStatValue)
     }
 
-    function Su(UU) {
-      var uU;
+    function Tj(ss) {
+      var ds;
       let {
-        option: FU
-      } = UU;
+        option: xs
+      } = ss;
       const {
-        t: tU
-      } = (0, oU.C)(), aU = FU.loadoutOptionTiers, gU = null === (uU = aU[0]) || void 0 === uU ? void 0 : uU.loadoutTierStats.map((UU => UU.loadoutStatKind));
-      if (!gU || 0 === gU.length) return null;
-      const pU = FU.loadoutOptionOwnedTier,
-        nU = (UU, uU) => {
-          var FU;
-          return null === (FU = aU[UU]) || void 0 === FU ? void 0 : FU.loadoutTierStats.find((UU => UU.loadoutStatKind === uU))
+        t: fs
+      } = (0, Ns.I)(), Bs = xs.loadoutOptionTiers, Gs = null === (ds = Bs[0]) || void 0 === ds ? void 0 : ds.loadoutTierStats.map((ss => ss.loadoutStatKind));
+      if (!Gs || 0 === Gs.length) return null;
+      const Ys = xs.loadoutOptionOwnedTier,
+        Xs = (ss, ds) => {
+          var xs;
+          return null === (xs = Bs[ss]) || void 0 === xs ? void 0 : xs.loadoutTierStats.find((ss => ss.loadoutStatKind === ds))
         };
-      return (0, PU.jsxs)("table", {
+      return (0, Ss.jsxs)("table", {
         className: "LoadoutTierTable",
-        children: [(0, PU.jsx)("thead", {
-          children: (0, PU.jsxs)("tr", {
-            children: [(0, PU.jsx)("th", {}), aU.map(((UU, uU) => (0, PU.jsx)("th", {
-              className: dU()({
-                Current: uU + 1 === pU,
-                Next: uU === pU
+        children: [(0, Ss.jsx)("thead", {
+          children: (0, Ss.jsxs)("tr", {
+            children: [(0, Ss.jsx)("th", {}), Bs.map(((ss, ds) => (0, Ss.jsx)("th", {
+              className: Es()({
+                Current: ds + 1 === Ys,
+                Next: ds === Ys
               }),
-              children: tU(`${hU}:loadoutTier`, {
-                tier: (0, DU.P)(uU + 1)
+              children: fs(`${bs}:loadoutTier`, {
+                tier: (0, jj.X)(ds + 1)
               })
-            }, uU)))]
+            }, ds)))]
           })
-        }), (0, PU.jsx)("tbody", {
-          children: gU.map((UU => {
-            const uU = zu[UU];
-            return (0, PU.jsxs)("tr", {
-              children: [(0, PU.jsxs)("th", {
+        }), (0, Ss.jsx)("tbody", {
+          children: Gs.map((ss => {
+            const ds = vj[ss];
+            return (0, Ss.jsxs)("tr", {
+              children: [(0, Ss.jsxs)("th", {
                 scope: "row",
-                children: [tU(`${hU}:${UU}`), uU && (0, PU.jsx)("span", {
+                children: [fs(`${bs}:${ss}`), ds && (0, Ss.jsx)("span", {
                   className: "LoadoutStatUnit",
-                  children: tU(uU)
+                  children: fs(ds)
                 })]
-              }), aU.map(((uU, FU) => {
-                const tU = nU(FU, UU),
-                  aU = FU > 0 ? nU(FU - 1, UU) : void 0,
-                  gU = tU && aU ? tU.loadoutStatValue - aU.loadoutStatValue : 0,
-                  NU = yu.has(UU) ? gU < 0 : gU > 0,
-                  AU = FU === pU;
-                return (0, PU.jsxs)("td", {
-                  className: dU()({
-                    Current: FU + 1 === pU,
-                    Next: AU,
-                    Gain: NU,
-                    Owned: FU < pU
+              }), Bs.map(((ds, xs) => {
+                const fs = Xs(xs, ss),
+                  Bs = xs > 0 ? Xs(xs - 1, ss) : void 0,
+                  Gs = fs && Bs ? fs.loadoutStatValue - Bs.loadoutStatValue : 0,
+                  rs = cj.has(ss) ? Gs < 0 : Gs > 0,
+                  qs = xs === Ys;
+                return (0, Ss.jsxs)("td", {
+                  className: Es()({
+                    Current: xs + 1 === Ys,
+                    Next: qs,
+                    Gain: rs,
+                    Owned: xs < Ys
                   }),
-                  children: [AU && NU && (0, PU.jsx)("span", {
+                  children: [qs && rs && (0, Ss.jsx)("span", {
                     className: "LoadoutGainArrow",
                     "aria-hidden": "true",
-                    children: gU < 0 ? "\u25bc" : "\u25b2"
-                  }), tU ? Ju(tU) : "-"]
-                }, FU)
+                    children: Gs < 0 ? "\u25bc" : "\u25b2"
+                  }), fs ? Uj(fs) : "-"]
+                }, xs)
               }))]
-            }, UU)
+            }, ss)
           }))
         })]
       })
     }
 
-    function Zu(UU) {
+    function yj(ss) {
       let {
-        view: uU,
-        controller: FU,
-        slot: tU,
-        option: aU
-      } = UU;
+        view: ds,
+        controller: xs,
+        slot: fs,
+        option: Bs
+      } = ss;
       const {
-        t: gU
-      } = (0, oU.C)(), pU = uU.loadout, nU = aU.loadoutOptionOwnedTier, NU = aU.loadoutOptionTiers.length, dU = tU.loadoutSlotEquippedId === aU.loadoutOptionId, AU = nU < NU ? aU.loadoutOptionTiers[nU].loadoutTierCost : null, WU = null !== AU && Fu(pU, AU), KU = aU.loadoutOptionId, LU = su();
-      return (0, PU.jsxs)(PU.Fragment, {
-        children: [(0, PU.jsx)(Qu, {
-          icon: aU.loadoutOptionIcon,
-          name: aU.loadoutOptionName,
-          status: 0 === nU ? gU(`${hU}:loadoutLocked`) : NU > 1 ? gU(`${hU}:loadoutTier`, {
-            tier: (0, DU.P)(nU)
+        t: Gs
+      } = (0, Ns.I)(), Ys = ds.loadout, Xs = Bs.loadoutOptionOwnedTier, rs = Bs.loadoutOptionTiers.length, Es = fs.loadoutSlotEquippedId === Bs.loadoutOptionId, qs = Xs < rs ? Bs.loadoutOptionTiers[Xs].loadoutTierCost : null, Ks = null !== qs && fj(Ys, qs), ws = Bs.loadoutOptionId, Vs = ej();
+      return (0, Ss.jsxs)(Ss.Fragment, {
+        children: [(0, Ss.jsx)(Cj, {
+          icon: Bs.loadoutOptionIcon,
+          name: Bs.loadoutOptionName,
+          status: 0 === Xs ? Gs(`${bs}:loadoutLocked`) : rs > 1 ? Gs(`${bs}:loadoutTier`, {
+            tier: (0, jj.X)(Xs)
           }) : null,
-          locked: 0 === nU,
-          equipped: dU
-        }), (0, PU.jsx)("p", {
+          locked: 0 === Xs,
+          equipped: Es
+        }), (0, Ss.jsx)("p", {
           className: "BoardDescription",
-          children: aU.loadoutOptionDescription
-        }), (0, PU.jsx)(Su, {
-          option: aU
-        }), (0, PU.jsxs)("div", {
-          ref: LU("act", KU),
+          children: Bs.loadoutOptionDescription
+        }), (0, Ss.jsx)(Tj, {
+          option: Bs
+        }), (0, Ss.jsxs)("div", {
+          ref: Vs("act", ws),
           className: "BoardActions",
-          children: [null !== AU && (0, PU.jsxs)("div", {
+          children: [null !== qs && (0, Ss.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, PU.jsx)(cu, {
-              cost: AU,
-              loadout: pU
-            }), (0, PU.jsx)(xU.r, {
-              disabled: !WU || uU.pending,
+            children: [(0, Ss.jsx)(Hj, {
+              cost: qs,
+              loadout: Ys
+            }), (0, Ss.jsx)(Ls.l, {
+              disabled: !Ks || ds.pending,
               onClick: () => {
-                FU.act(0 === nU ? "loadoutUnlock" : "loadoutUpgrade", KU)
+                xs.act(0 === Xs ? "loadoutUnlock" : "loadoutUpgrade", ws)
               },
-              children: 0 === nU ? gU(`${hU}:loadoutUnlock`) : gU(`${hU}:loadoutUpgrade`, {
-                tier: (0, DU.P)(nU + 1)
+              children: 0 === Xs ? Gs(`${bs}:loadoutUnlock`) : Gs(`${bs}:loadoutUpgrade`, {
+                tier: (0, jj.X)(Xs + 1)
               })
             })]
-          }), null === AU && NU > 1 && (0, PU.jsx)("span", {
+          }), null === qs && rs > 1 && (0, Ss.jsx)("span", {
             className: "BoardHint",
-            children: gU(`${hU}:loadoutMaxed`)
-          }), nU > 0 && !dU && (0, PU.jsx)(xU.f, {
-            disabled: uU.pending,
+            children: Gs(`${bs}:loadoutMaxed`)
+          }), Xs > 0 && !Es && (0, Ss.jsx)(Ls.e, {
+            disabled: ds.pending,
             onClick: () => {
-              FU.act("loadoutEquip", KU)
+              xs.act("loadoutEquip", ws)
             },
-            children: gU(`${hU}:loadoutEquip`)
+            children: Gs(`${bs}:loadoutEquip`)
           })]
         })]
       })
     }
 
-    function ju(UU) {
+    function Zj(ss) {
       let {
-        view: uU,
-        controller: FU,
-        perk: tU
-      } = UU;
+        view: ds,
+        controller: xs,
+        perk: fs
+      } = ss;
       const {
-        t: aU
-      } = (0, oU.C)(), gU = uU.loadout, pU = gu(gU), nU = tU.loadoutPerkId, NU = su();
-      return (0, PU.jsxs)(PU.Fragment, {
-        children: [(0, PU.jsx)(Qu, {
-          icon: tU.loadoutPerkIcon,
-          name: tU.loadoutPerkName,
-          status: tU.loadoutPerkOwned ? null : aU(`${hU}:loadoutLocked`),
-          locked: !tU.loadoutPerkOwned,
-          equipped: tU.loadoutPerkEquipped
-        }), (0, PU.jsx)("p", {
+        t: Bs
+      } = (0, Ns.I)(), Gs = ds.loadout, Ys = Gj(Gs), Xs = fs.loadoutPerkId, rs = ej();
+      return (0, Ss.jsxs)(Ss.Fragment, {
+        children: [(0, Ss.jsx)(Cj, {
+          icon: fs.loadoutPerkIcon,
+          name: fs.loadoutPerkName,
+          status: fs.loadoutPerkOwned ? null : Bs(`${bs}:loadoutLocked`),
+          locked: !fs.loadoutPerkOwned,
+          equipped: fs.loadoutPerkEquipped
+        }), (0, Ss.jsx)("p", {
           className: "BoardDescription",
-          children: tU.loadoutPerkDescription
-        }), (0, PU.jsxs)("div", {
-          ref: NU("act", nU),
+          children: fs.loadoutPerkDescription
+        }), (0, Ss.jsxs)("div", {
+          ref: rs("act", Xs),
           className: "BoardActions",
-          children: [!tU.loadoutPerkOwned && (0, PU.jsxs)("div", {
+          children: [!fs.loadoutPerkOwned && (0, Ss.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, PU.jsx)(cu, {
-              cost: tU.loadoutPerkCost,
-              loadout: gU
-            }), (0, PU.jsx)(xU.r, {
-              disabled: !Fu(gU, tU.loadoutPerkCost) || uU.pending,
+            children: [(0, Ss.jsx)(Hj, {
+              cost: fs.loadoutPerkCost,
+              loadout: Gs
+            }), (0, Ss.jsx)(Ls.l, {
+              disabled: !fj(Gs, fs.loadoutPerkCost) || ds.pending,
               onClick: () => {
-                FU.act("loadoutUnlock", nU)
+                xs.act("loadoutUnlock", Xs)
               },
-              children: aU(`${hU}:loadoutUnlock`)
+              children: Bs(`${bs}:loadoutUnlock`)
             })]
-          }), tU.loadoutPerkOwned && !tU.loadoutPerkEquipped && (0, PU.jsx)(xU.f, {
-            disabled: pU || uU.pending,
+          }), fs.loadoutPerkOwned && !fs.loadoutPerkEquipped && (0, Ss.jsx)(Ls.e, {
+            disabled: Ys || ds.pending,
             onClick: () => {
-              FU.act("loadoutEquip", nU)
+              xs.act("loadoutEquip", Xs)
             },
-            children: aU(`${hU}:loadoutEquip`)
-          }), tU.loadoutPerkOwned && !tU.loadoutPerkEquipped && pU && (0, PU.jsx)("span", {
+            children: Bs(`${bs}:loadoutEquip`)
+          }), fs.loadoutPerkOwned && !fs.loadoutPerkEquipped && Ys && (0, Ss.jsx)("span", {
             className: "BoardHint",
-            children: aU(`${hU}:loadoutSocketsFullHint`)
-          }), tU.loadoutPerkEquipped && (0, PU.jsx)(xU.bb, {
-            disabled: uU.pending,
+            children: Bs(`${bs}:loadoutSocketsFullHint`)
+          }), fs.loadoutPerkEquipped && (0, Ss.jsx)(Ls.Z, {
+            disabled: ds.pending,
             onClick: () => {
-              FU.act("loadoutUnequip", nU)
+              xs.act("loadoutUnequip", Xs)
             },
-            children: aU(`${hU}:loadoutUnequip`)
+            children: Bs(`${bs}:loadoutUnequip`)
           })]
         })]
       })
     }
 
-    function Qu(UU) {
+    function Cj(ss) {
       let {
-        icon: uU,
-        name: FU,
-        status: tU,
-        locked: aU,
-        equipped: gU
-      } = UU;
+        icon: ds,
+        name: xs,
+        status: fs,
+        locked: Bs,
+        equipped: Gs
+      } = ss;
       const {
-        t: pU
-      } = (0, oU.C)();
-      return (0, PU.jsxs)(QU, {
-        icon: (0, PU.jsx)(cU, {
-          itemName: uU
+        t: Ys
+      } = (0, Ns.I)();
+      return (0, Ss.jsxs)(Cs, {
+        icon: (0, Ss.jsx)(Hs, {
+          itemName: ds
         }),
-        name: FU,
-        children: [null !== tU && (0, PU.jsx)("span", {
-          className: dU()("LoadoutStatusText", {
-            Locked: aU
+        name: xs,
+        children: [null !== fs && (0, Ss.jsx)("span", {
+          className: Es()("LoadoutStatusText", {
+            Locked: Bs
           }),
-          children: tU
-        }), gU && (0, PU.jsx)("span", {
+          children: fs
+        }), Gs && (0, Ss.jsx)("span", {
           className: "BoardBadge",
-          children: pU(`${hU}:loadoutEquippedBadge`)
+          children: Ys(`${bs}:loadoutEquippedBadge`)
         })]
       })
     }
 
-    function ru(UU) {
+    function Aj(ss) {
       let {
-        view: uU,
-        controller: FU
-      } = UU;
-      const tU = uU.loadout;
-      if ("loadoutPerks" === uU.slot) {
-        const UU = tU.loadoutPerks.find((UU => UU.loadoutPerkId === uU.selectedId));
-        return (0, PU.jsx)("section", {
+        view: ds,
+        controller: xs
+      } = ss;
+      const fs = ds.loadout;
+      if ("loadoutPerks" === ds.slot) {
+        const ss = fs.loadoutPerks.find((ss => ss.loadoutPerkId === ds.selectedId));
+        return (0, Ss.jsx)("section", {
           className: "BoardDetail",
-          children: UU && (0, PU.jsx)(ju, {
-            view: uU,
-            controller: FU,
-            perk: UU
+          children: ss && (0, Ss.jsx)(Zj, {
+            view: ds,
+            controller: xs,
+            perk: ss
           })
         })
       }
-      const aU = au(tU, uU.slot),
-        gU = aU.loadoutSlotOptions.find((UU => UU.loadoutOptionId === uU.selectedId));
-      return (0, PU.jsx)("section", {
+      const Bs = Bj(fs, ds.slot),
+        Gs = Bs.loadoutSlotOptions.find((ss => ss.loadoutOptionId === ds.selectedId));
+      return (0, Ss.jsx)("section", {
         className: "BoardDetail",
-        children: gU && (0, PU.jsx)(Zu, {
-          view: uU,
-          controller: FU,
-          slot: aU,
-          option: gU
+        children: Gs && (0, Ss.jsx)(yj, {
+          view: ds,
+          controller: xs,
+          slot: Bs,
+          option: Gs
         })
       })
     }
 
-    function Iu(UU) {
+    function zj(ss) {
       let {
-        view: uU,
-        controller: FU
-      } = UU;
+        view: ds,
+        controller: xs
+      } = ss;
       const {
-        t: tU
-      } = (0, oU.C)(), aU = uU.loadout, gU = su();
-      return (0, PU.jsxs)("nav", {
+        t: fs
+      } = (0, Ns.I)(), Bs = ds.loadout, Gs = ej();
+      return (0, Ss.jsxs)("nav", {
         className: "LoadoutKit",
-        "aria-label": tU(`${hU}:loadoutKit`),
-        children: [aU.loadoutSlots.map((UU => {
-          const aU = UU.loadoutSlotOptions.find((uU => uU.loadoutOptionId === UU.loadoutSlotEquippedId));
-          return (0, PU.jsxs)("button", {
-            ref: gU("section", UU.loadoutSlotKind),
+        "aria-label": fs(`${bs}:loadoutKit`),
+        children: [Bs.loadoutSlots.map((ss => {
+          const Bs = ss.loadoutSlotOptions.find((ds => ds.loadoutOptionId === ss.loadoutSlotEquippedId));
+          return (0, Ss.jsxs)("button", {
+            ref: Gs("section", ss.loadoutSlotKind),
             type: "button",
-            className: dU()("LoadoutKitSlot", {
-              Selected: uU.slot === UU.loadoutSlotKind
+            className: Es()("LoadoutKitSlot", {
+              Selected: ds.slot === ss.loadoutSlotKind
             }),
             onClick: () => {
-              FU.selectSlot(UU.loadoutSlotKind)
+              xs.selectSlot(ss.loadoutSlotKind)
             },
-            children: [(0, PU.jsx)("span", {
+            children: [(0, Ss.jsx)("span", {
               className: "LoadoutKitIcon",
-              children: aU && (0, PU.jsx)(cU, {
-                itemName: aU.loadoutOptionIcon
+              children: Bs && (0, Ss.jsx)(Hs, {
+                itemName: Bs.loadoutOptionIcon
               })
-            }), (0, PU.jsxs)("span", {
+            }), (0, Ss.jsxs)("span", {
               className: "LoadoutKitText",
-              children: [(0, PU.jsxs)("span", {
+              children: [(0, Ss.jsxs)("span", {
                 className: "LoadoutKitTop",
-                children: [(0, PU.jsx)("span", {
+                children: [(0, Ss.jsx)("span", {
                   className: "LoadoutKitLabel",
-                  children: tU(Cu[UU.loadoutSlotKind])
-                }), aU && (0, PU.jsx)(Uu.b, {
-                  owned: aU.loadoutOptionOwnedTier,
-                  total: aU.loadoutOptionTiers.length
+                  children: fs(pj[ss.loadoutSlotKind])
+                }), Bs && (0, Ss.jsx)(dj.d, {
+                  owned: Bs.loadoutOptionOwnedTier,
+                  total: Bs.loadoutOptionTiers.length
                 })]
-              }), (0, PU.jsx)("span", {
+              }), (0, Ss.jsx)("span", {
                 className: "LoadoutKitName",
-                children: null === aU || void 0 === aU ? void 0 : aU.loadoutOptionName
+                children: null === Bs || void 0 === Bs ? void 0 : Bs.loadoutOptionName
               })]
             })]
-          }, UU.loadoutSlotKind)
-        })), (0, PU.jsx)(ku, {
-          view: uU,
-          controller: FU
+          }, ss.loadoutSlotKind)
+        })), (0, Ss.jsx)(aj, {
+          view: ds,
+          controller: xs
         })]
       })
     }
 
-    function ku(UU) {
+    function aj(ss) {
       let {
-        view: uU,
-        controller: FU
-      } = UU;
+        view: ds,
+        controller: xs
+      } = ss;
       const {
-        t: tU
-      } = (0, oU.C)(), aU = uU.loadout, gU = aU.loadoutPerks.filter((UU => UU.loadoutPerkEquipped)), pU = su();
-      return (0, PU.jsxs)("button", {
-        ref: pU("section", "loadoutPerks"),
+        t: fs
+      } = (0, Ns.I)(), Bs = ds.loadout, Gs = Bs.loadoutPerks.filter((ss => ss.loadoutPerkEquipped)), Ys = ej();
+      return (0, Ss.jsxs)("button", {
+        ref: Ys("section", "loadoutPerks"),
         type: "button",
-        className: dU()("LoadoutKitSlot", "LoadoutPerks", {
-          Selected: "loadoutPerks" === uU.slot
+        className: Es()("LoadoutKitSlot", "LoadoutPerks", {
+          Selected: "loadoutPerks" === ds.slot
         }),
         onClick: () => {
-          FU.selectSlot("loadoutPerks")
+          xs.selectSlot("loadoutPerks")
         },
-        children: [(0, PU.jsxs)("span", {
+        children: [(0, Ss.jsxs)("span", {
           className: "LoadoutKitTop",
-          children: [(0, PU.jsx)("span", {
+          children: [(0, Ss.jsx)("span", {
             className: "LoadoutKitLabel",
-            children: tU(Cu.loadoutPerks)
-          }), (0, PU.jsx)("span", {
+            children: fs(pj.loadoutPerks)
+          }), (0, Ss.jsx)("span", {
             className: "LoadoutPerkCount",
-            children: tU(`${hU}:loadoutPerkCount`, {
-              equipped: String(gU.length),
-              max: String(aU.loadoutMaxPerks)
+            children: fs(`${bs}:loadoutPerkCount`, {
+              equipped: String(Gs.length),
+              max: String(Bs.loadoutMaxPerks)
             })
           })]
-        }), (0, PU.jsx)("span", {
+        }), (0, Ss.jsx)("span", {
           className: "LoadoutSockets",
           children: Array.from({
-            length: aU.loadoutMaxPerks
-          }, ((UU, uU) => {
-            const FU = gU[uU];
-            return (0, PU.jsxs)("span", {
-              className: dU()("LoadoutSocket", {
-                Filled: FU,
-                Empty: !FU
+            length: Bs.loadoutMaxPerks
+          }, ((ss, ds) => {
+            const xs = Gs[ds];
+            return (0, Ss.jsxs)("span", {
+              className: Es()("LoadoutSocket", {
+                Filled: xs,
+                Empty: !xs
               }),
-              children: [(0, PU.jsx)("span", {
+              children: [(0, Ss.jsx)("span", {
                 className: "LoadoutSocketWell",
-                children: FU && (0, PU.jsx)(cU, {
-                  itemName: FU.loadoutPerkIcon
+                children: xs && (0, Ss.jsx)(Hs, {
+                  itemName: xs.loadoutPerkIcon
                 })
-              }), (0, PU.jsx)("span", {
+              }), (0, Ss.jsx)("span", {
                 className: "LoadoutSocketName",
-                children: FU ? FU.loadoutPerkName : tU(`${hU}:loadoutPerkSocketEmpty`)
+                children: xs ? xs.loadoutPerkName : fs(`${bs}:loadoutPerkSocketEmpty`)
               })]
-            }, uU)
+            }, ds)
           }))
         })]
       })
     }
 
-    function Bu(UU) {
+    function lj(ss) {
       let {
-        icon: uU,
-        name: FU,
-        selected: tU,
-        equipped: aU,
-        locked: gU,
-        ownedTier: pU,
-        tiers: nU,
-        buttonRef: NU,
-        onSelect: dU
-      } = UU;
+        icon: ds,
+        name: xs,
+        selected: fs,
+        equipped: Bs,
+        locked: Gs,
+        ownedTier: Ys,
+        tiers: Xs,
+        buttonRef: rs,
+        onSelect: Es
+      } = ss;
       const {
-        t: AU
-      } = (0, oU.C)();
-      return (0, PU.jsxs)(jU, {
-        icon: (0, PU.jsx)(cU, {
-          itemName: uU
+        t: qs
+      } = (0, Ns.I)();
+      return (0, Ss.jsxs)(Zs, {
+        icon: (0, Ss.jsx)(Hs, {
+          itemName: ds
         }),
-        name: FU,
-        selected: tU,
-        locked: gU,
-        buttonRef: NU,
-        onSelect: dU,
-        children: [aU && (0, PU.jsx)("span", {
+        name: xs,
+        selected: fs,
+        locked: Gs,
+        buttonRef: rs,
+        onSelect: Es,
+        children: [Bs && (0, Ss.jsx)("span", {
           className: "BoardBadge",
-          children: AU(`${hU}:loadoutEquippedBadge`)
-        }), gU && (0, PU.jsx)("span", {
+          children: qs(`${bs}:loadoutEquippedBadge`)
+        }), Gs && (0, Ss.jsx)("span", {
           className: "BoardBadge Muted",
-          children: AU(`${hU}:loadoutLocked`)
-        }), !gU && (0, PU.jsx)(Uu.b, {
-          owned: pU,
-          total: nU
+          children: qs(`${bs}:loadoutLocked`)
+        }), !Gs && (0, Ss.jsx)(dj.d, {
+          owned: Ys,
+          total: Xs
         })]
       })
     }
 
-    function Mu(UU) {
+    function oj(ss) {
       let {
-        view: uU,
-        controller: FU
-      } = UU;
-      const tU = uU.loadout,
-        aU = su();
-      if ("loadoutPerks" === uU.slot) return (0, PU.jsx)("div", {
+        view: ds,
+        controller: xs
+      } = ss;
+      const fs = ds.loadout,
+        Bs = ej();
+      if ("loadoutPerks" === ds.slot) return (0, Ss.jsx)("div", {
         className: "BoardTiles",
-        children: tU.loadoutPerks.map((UU => (0, PU.jsx)(Bu, {
-          icon: UU.loadoutPerkIcon,
-          name: UU.loadoutPerkName,
-          selected: uU.selectedId === UU.loadoutPerkId,
-          equipped: UU.loadoutPerkEquipped,
-          locked: !UU.loadoutPerkOwned,
+        children: fs.loadoutPerks.map((ss => (0, Ss.jsx)(lj, {
+          icon: ss.loadoutPerkIcon,
+          name: ss.loadoutPerkName,
+          selected: ds.selectedId === ss.loadoutPerkId,
+          equipped: ss.loadoutPerkEquipped,
+          locked: !ss.loadoutPerkOwned,
           ownedTier: 0,
           tiers: 0,
-          buttonRef: aU("hK", UU.loadoutPerkId),
+          buttonRef: Bs("RN", ss.loadoutPerkId),
           onSelect: () => {
-            FU.select(UU.loadoutPerkId)
+            xs.select(ss.loadoutPerkId)
           }
-        }, UU.loadoutPerkId)))
+        }, ss.loadoutPerkId)))
       });
-      const gU = au(tU, uU.slot);
-      return (0, PU.jsx)("div", {
+      const Gs = Bj(fs, ds.slot);
+      return (0, Ss.jsx)("div", {
         className: "BoardTiles",
-        children: gU.loadoutSlotOptions.map((UU => (0, PU.jsx)(Bu, {
-          icon: UU.loadoutOptionIcon,
-          name: UU.loadoutOptionName,
-          selected: uU.selectedId === UU.loadoutOptionId,
-          equipped: gU.loadoutSlotEquippedId === UU.loadoutOptionId,
-          locked: 0 === UU.loadoutOptionOwnedTier,
-          ownedTier: UU.loadoutOptionOwnedTier,
-          tiers: UU.loadoutOptionTiers.length,
-          buttonRef: aU("hK", UU.loadoutOptionId),
+        children: Gs.loadoutSlotOptions.map((ss => (0, Ss.jsx)(lj, {
+          icon: ss.loadoutOptionIcon,
+          name: ss.loadoutOptionName,
+          selected: ds.selectedId === ss.loadoutOptionId,
+          equipped: Gs.loadoutSlotEquippedId === ss.loadoutOptionId,
+          locked: 0 === ss.loadoutOptionOwnedTier,
+          ownedTier: ss.loadoutOptionOwnedTier,
+          tiers: ss.loadoutOptionTiers.length,
+          buttonRef: Bs("RN", ss.loadoutOptionId),
           onSelect: () => {
-            FU.select(UU.loadoutOptionId)
+            xs.select(ss.loadoutOptionId)
           }
-        }, UU.loadoutOptionId)))
+        }, ss.loadoutOptionId)))
       })
     }
 
-    function Xu(UU) {
+    function mj(ss) {
       let {
-        loadout: uU
-      } = UU;
-      return (0, PU.jsx)(rU, {
-        coins: uU.loadoutCoins,
-        children: uU.loadoutHeldParts.filter((UU => UU.loadoutHeldPartAmount > 0)).map((UU => (0, PU.jsx)(JU, {
-          itemName: UU.loadoutHeldPartItem,
-          amount: UU.loadoutHeldPartAmount
-        }, UU.loadoutHeldPartCurrency)))
+        loadout: ds
+      } = ss;
+      return (0, Ss.jsx)(As, {
+        coins: ds.loadoutCoins,
+        children: ds.loadoutHeldParts.filter((ss => ss.loadoutHeldPartAmount > 0)).map((ss => (0, Ss.jsx)(Us, {
+          itemName: ss.loadoutHeldPartItem,
+          amount: ss.loadoutHeldPartAmount
+        }, ss.loadoutHeldPartCurrency)))
       })
     }
 
-    function Ru(UU) {
+    function Ij(ss) {
       let {
-        controller: uU
-      } = UU;
-      const FU = (0, AU.h)(Ku, uU.getSnapshot()),
+        controller: ds
+      } = ss;
+      const xs = (0, qs.f)(wj, ds.getSnapshot()),
         {
-          t: tU
-        } = (0, oU.C)();
-      if (null === FU.loadout) return null;
-      const aU = FU.notice;
-      return (0, PU.jsx)(hu, {
-        view: FU,
-        onDismiss: uU.dismiss,
-        children: (0, PU.jsxs)(yU, {
-          open: FU.open,
-          onDismiss: uU.dismiss,
-          title: tU(`${hU}:loadoutTitle`),
+          t: fs
+        } = (0, Ns.I)();
+      if (null === xs.loadout) return null;
+      const Bs = xs.notice;
+      return (0, Ss.jsx)(bj, {
+        view: xs,
+        onDismiss: ds.dismiss,
+        children: (0, Ss.jsxs)(cs, {
+          open: xs.open,
+          onDismiss: ds.dismiss,
+          title: fs(`${bs}:loadoutTitle`),
           className: "ContainmentLoadoutPanel",
-          headerExtra: (0, PU.jsx)(Xu, {
-            loadout: FU.loadout
+          headerExtra: (0, Ss.jsx)(mj, {
+            loadout: xs.loadout
           }),
-          statusRefused: null === aU || void 0 === aU ? void 0 : aU.loadoutNoticeRefused,
-          status: (0, PU.jsxs)(PU.Fragment, {
-            children: [(0, PU.jsx)("span", {
+          statusRefused: null === Bs || void 0 === Bs ? void 0 : Bs.loadoutNoticeRefused,
+          status: (0, Ss.jsxs)(Ss.Fragment, {
+            children: [(0, Ss.jsx)("span", {
               className: "LoadoutRadioBadge",
-              children: tU(`${hU}:loadoutRadioBadge`)
-            }), null !== aU && tU(`${hU}:${aU.loadoutNoticeKey}`, {
-              name: aU.loadoutNoticeName,
-              tier: (0, DU.P)(aU.loadoutNoticeTier),
-              max: String(FU.loadout.loadoutMaxPerks)
+              children: fs(`${bs}:loadoutRadioBadge`)
+            }), null !== Bs && fs(`${bs}:${Bs.loadoutNoticeKey}`, {
+              name: Bs.loadoutNoticeName,
+              tier: (0, jj.X)(Bs.loadoutNoticeTier),
+              max: String(xs.loadout.loadoutMaxPerks)
             })]
           }),
-          children: [(0, PU.jsx)(Iu, {
-            view: FU,
-            controller: uU
-          }), (0, PU.jsx)(Mu, {
-            view: FU,
-            controller: uU
-          }), (0, PU.jsx)(ru, {
-            view: FU,
-            controller: uU
+          children: [(0, Ss.jsx)(zj, {
+            view: xs,
+            controller: ds
+          }), (0, Ss.jsx)(oj, {
+            view: xs,
+            controller: ds
+          }), (0, Ss.jsx)(Aj, {
+            view: xs,
+            controller: ds
           })]
         })
       })
     }
 
-    function fu(UU, uU, FU) {
-      const tU = UU.locatorEntries.find((UU => UU.locatorEntryId === FU));
-      if (!tU) return null;
-      const aU = tU.locatorEntryName;
-      if ("locatorDisarm" === uU) return tU.locatorEntryArmed ? {
-        board: lu(UU, null),
-        notice: Ou("locatorNoticeDisarmed", aU)
+    function Qj(ss, ds, xs) {
+      const fs = ss.locatorEntries.find((ss => ss.locatorEntryId === xs));
+      if (!fs) return null;
+      const Bs = fs.locatorEntryName;
+      if ("locatorDisarm" === ds) return fs.locatorEntryArmed ? {
+        board: kj(ss, null),
+        notice: Pj("locatorNoticeDisarmed", Bs)
       } : null;
-      if ("locatorArm" === uU) return tU.locatorEntryOwned && !tU.locatorEntryArmed ? {
-        board: lu(UU, FU),
-        notice: Ou("locatorNoticeArmed", aU)
+      if ("locatorArm" === ds) return fs.locatorEntryOwned && !fs.locatorEntryArmed ? {
+        board: kj(ss, xs),
+        notice: Pj("locatorNoticeArmed", Bs)
       } : null;
-      if (tU.locatorEntryOwned || UU.locatorCoins < tU.locatorEntryPrice) return null;
-      const gU = lu({
-        ...UU,
-        locatorCoins: UU.locatorCoins - tU.locatorEntryPrice
-      }, FU);
+      if (fs.locatorEntryOwned || ss.locatorCoins < fs.locatorEntryPrice) return null;
+      const Gs = kj({
+        ...ss,
+        locatorCoins: ss.locatorCoins - fs.locatorEntryPrice
+      }, xs);
       return {
         board: {
-          ...gU,
-          locatorEntries: gU.locatorEntries.map((UU => UU.locatorEntryId === FU ? {
-            ...UU,
+          ...Gs,
+          locatorEntries: Gs.locatorEntries.map((ss => ss.locatorEntryId === xs ? {
+            ...ss,
             locatorEntryOwned: !0
-          } : UU))
+          } : ss))
         },
-        notice: Ou("locatorNoticeBought", aU)
+        notice: Pj("locatorNoticeBought", Bs)
       }
     }
 
-    function lu(UU, uU) {
+    function kj(ss, ds) {
       return {
-        ...UU,
-        locatorEntries: UU.locatorEntries.map((UU => {
-          const FU = UU.locatorEntryId === uU;
-          return UU.locatorEntryArmed === FU ? UU : {
-            ...UU,
-            locatorEntryArmed: FU
+        ...ss,
+        locatorEntries: ss.locatorEntries.map((ss => {
+          const xs = ss.locatorEntryId === ds;
+          return ss.locatorEntryArmed === xs ? ss : {
+            ...ss,
+            locatorEntryArmed: xs
           }
         }))
       }
     }
 
-    function Ou(UU, uU) {
+    function Pj(ss, ds) {
       return {
-        locatorNoticeKey: UU,
+        locatorNoticeKey: ss,
         locatorNoticeRefused: !1,
-        locatorNoticeName: uU
+        locatorNoticeName: ds
       }
     }
-    const Tu = "containmentLocatorView";
-    class Hu extends uu {
-      constructor(UU, uU, FU, tU) {
-        super(UU, uU, FU, tU, ((UU, uU) => ({
+    const nj = "containmentLocatorView";
+    class Mj extends xj {
+      constructor(ss, ds, xs, fs) {
+        super(ss, ds, xs, fs, ((ss, ds) => ({
           messageType: "containmentLocatorAction",
           data: {
-            locatorAction: UU,
-            locatorAnomalyId: uU
+            locatorAction: ss,
+            locatorAnomalyId: ds
           }
-        })), fu), this.snapshot = this.buildSnapshot()
+        })), Qj), this.snapshot = this.buildSnapshot()
       }
-      messageOpens(UU) {
-        return UU.locatorMessageOpens
+      messageOpens(ss) {
+        return ss.locatorMessageOpens
       }
-      messageNotice(UU) {
-        return UU.locatorNotice
+      messageNotice(ss) {
+        return ss.locatorNotice
       }
-      openingSelection(UU) {
-        var uU;
-        const FU = UU.locatorEntries;
-        return (null !== (uU = FU.find((UU => UU.locatorEntryArmed))) && void 0 !== uU ? uU : FU[0]).locatorEntryId
+      openingSelection(ss) {
+        var ds;
+        const xs = ss.locatorEntries;
+        return (null !== (ds = xs.find((ss => ss.locatorEntryArmed))) && void 0 !== ds ? ds : xs[0]).locatorEntryId
       }
       buildSnapshot() {
         return {
@@ -1565,397 +1565,397 @@ export const modules = {
         }
       }
     }
-    const mu = {
-        locatorContained: `${hU}:locatorFlavourContained`,
-        locatorEncountered: `${hU}:locatorFlavourEncountered`,
-        locatorUnseen: `${hU}:locatorFlavourUnseen`
+    const tj = {
+        locatorContained: `${bs}:locatorFlavourContained`,
+        locatorEncountered: `${bs}:locatorFlavourEncountered`,
+        locatorUnseen: `${bs}:locatorFlavourUnseen`
       },
-      wu = {
+      hj = {
         codexAnyDifficulty: null,
-        codexNormalOnly: `${hU}:locatorAttunedNormal`,
-        codexHardOnly: `${hU}:locatorAttunedHard`
+        codexNormalOnly: `${bs}:locatorAttunedNormal`,
+        codexHardOnly: `${bs}:locatorAttunedHard`
       };
 
-    function Yu() {
-      return (0, PU.jsx)(PU.Fragment, {
+    function Dj() {
+      return (0, Ss.jsx)(Ss.Fragment, {
         children: Array.from({
           length: 5
-        }, ((UU, uU) => (0, PU.jsx)("span", {
+        }, ((ss, ds) => (0, Ss.jsx)("span", {
           className: "LocatorFly",
-          children: (0, PU.jsx)("img", {
+          children: (0, Ss.jsx)("img", {
             src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
             alt: "",
             draggable: !1
           })
-        }, uU)))
+        }, ds)))
       })
     }
 
-    function Vu(UU) {
+    function sd(ss) {
       let {
-        entry: uU
-      } = UU;
+        entry: ds
+      } = ss;
       const {
-        t: FU
-      } = (0, oU.C)();
-      return uU.locatorEntryArmed ? (0, PU.jsx)("span", {
+        t: xs
+      } = (0, Ns.I)();
+      return ds.locatorEntryArmed ? (0, Ss.jsx)("span", {
         className: "BoardBadge Armed",
-        children: FU(`${hU}:locatorArmedBadge`)
-      }) : uU.locatorEntryOwned ? (0, PU.jsx)("span", {
+        children: xs(`${bs}:locatorArmedBadge`)
+      }) : ds.locatorEntryOwned ? (0, Ss.jsx)("span", {
         className: "BoardBadge",
-        children: FU(`${hU}:locatorOwnedBadge`)
+        children: xs(`${bs}:locatorOwnedBadge`)
       }) : null
     }
 
-    function Du(UU) {
+    function jd(ss) {
       let {
-        entry: uU,
-        coins: FU,
-        inTile: tU = !1
-      } = UU;
-      return (0, PU.jsx)(JU, {
-        itemName: EU,
-        amount: uU.locatorEntryPrice,
-        ld: FU,
-        inTile: tU
+        entry: ds,
+        coins: xs,
+        inTile: fs = !1
+      } = ss;
+      return (0, Ss.jsx)(Us, {
+        itemName: Ws,
+        amount: ds.locatorEntryPrice,
+        er: xs,
+        inTile: fs
       })
     }
 
-    function UF(UU) {
+    function dd(ss) {
       let {
-        view: uU,
-        controller: FU,
-        entry: tU
-      } = UU;
+        view: ds,
+        controller: xs,
+        entry: fs
+      } = ss;
       const {
-        t: aU
-      } = (0, oU.C)(), gU = tU.locatorEntryId, pU = uU.locators.locatorEntries.find((UU => UU.locatorEntryArmed && UU !== tU));
-      return (0, PU.jsxs)("div", {
+        t: Bs
+      } = (0, Ns.I)(), Gs = fs.locatorEntryId, Ys = ds.locators.locatorEntries.find((ss => ss.locatorEntryArmed && ss !== fs));
+      return (0, Ss.jsxs)("div", {
         className: "BoardActions",
-        children: [tU.locatorEntryArmed && (0, PU.jsx)(xU.bb, {
-          disabled: uU.pending,
+        children: [fs.locatorEntryArmed && (0, Ss.jsx)(Ls.Z, {
+          disabled: ds.pending,
           onClick: () => {
-            FU.act("locatorDisarm", gU)
+            xs.act("locatorDisarm", Gs)
           },
-          children: aU(`${hU}:locatorDisarm`)
-        }), tU.locatorEntryOwned && !tU.locatorEntryArmed && (0, PU.jsx)(xU.f, {
-          disabled: uU.pending,
+          children: Bs(`${bs}:locatorDisarm`)
+        }), fs.locatorEntryOwned && !fs.locatorEntryArmed && (0, Ss.jsx)(Ls.e, {
+          disabled: ds.pending,
           onClick: () => {
-            FU.act("locatorArm", gU)
+            xs.act("locatorArm", Gs)
           },
-          children: aU(`${hU}:locatorArm`)
-        }), !tU.locatorEntryOwned && (0, PU.jsxs)("div", {
+          children: Bs(`${bs}:locatorArm`)
+        }), !fs.locatorEntryOwned && (0, Ss.jsxs)("div", {
           className: "LocatorBuy",
-          children: [(0, PU.jsx)(Du, {
-            entry: tU,
-            coins: uU.locators.locatorCoins
-          }), (0, PU.jsx)(xU.r, {
-            disabled: uU.locators.locatorCoins < tU.locatorEntryPrice || uU.pending,
+          children: [(0, Ss.jsx)(jd, {
+            entry: fs,
+            coins: ds.locators.locatorCoins
+          }), (0, Ss.jsx)(Ls.l, {
+            disabled: ds.locators.locatorCoins < fs.locatorEntryPrice || ds.pending,
             onClick: () => {
-              FU.act("locatorBuy", gU)
+              xs.act("locatorBuy", Gs)
             },
-            children: aU(`${hU}:locatorBuy`)
+            children: Bs(`${bs}:locatorBuy`)
           })]
-        }), pU && !tU.locatorEntryArmed && (0, PU.jsx)("span", {
+        }), Ys && !fs.locatorEntryArmed && (0, Ss.jsx)("span", {
           className: "BoardHint",
-          children: aU(`${hU}:locatorReplacesHint`, {
-            name: pU.locatorEntryName
+          children: Bs(`${bs}:locatorReplacesHint`, {
+            name: Ys.locatorEntryName
           })
         })]
       })
     }
 
-    function uF(UU) {
+    function xd(ss) {
       let {
-        entry: uU
-      } = UU;
-      return "locatorUnseen" === uU.locatorEntryStanding ? (0, PU.jsx)(cU, {
+        entry: ds
+      } = ss;
+      return "locatorUnseen" === ds.locatorEntryStanding ? (0, Ss.jsx)(Hs, {
         itemName: "Compass"
-      }) : (0, PU.jsx)(zU, {
-        anomalyId: uU.locatorEntryId,
-        caught: "locatorContained" === uU.locatorEntryStanding
+      }) : (0, Ss.jsx)(vs, {
+        anomalyId: ds.locatorEntryId,
+        caught: "locatorContained" === ds.locatorEntryStanding
       })
     }
 
-    function FF(UU) {
+    function fd(ss) {
       let {
-        view: uU,
-        controller: FU,
-        entry: tU
-      } = UU;
+        view: ds,
+        controller: xs,
+        entry: fs
+      } = ss;
       const {
-        t: aU
-      } = (0, oU.C)(), gU = wu[tU.locatorEntryDifficulty];
-      return (0, PU.jsxs)("section", {
+        t: Bs
+      } = (0, Ns.I)(), Gs = hj[fs.locatorEntryDifficulty];
+      return (0, Ss.jsxs)("section", {
         className: "BoardDetail",
-        children: [(0, PU.jsxs)("div", {
-          className: dU()("LocatorLabel", {
-            Armed: tU.locatorEntryArmed
+        children: [(0, Ss.jsxs)("div", {
+          className: Es()("LocatorLabel", {
+            Armed: fs.locatorEntryArmed
           }),
-          children: [(0, PU.jsx)(QU, {
-            icon: (0, PU.jsx)(uF, {
-              entry: tU
+          children: [(0, Ss.jsx)(Cs, {
+            icon: (0, Ss.jsx)(xd, {
+              entry: fs
             }),
-            name: aU(`${hU}:locatorName`, {
-              name: tU.locatorEntryName
+            name: Bs(`${bs}:locatorName`, {
+              name: fs.locatorEntryName
             }),
-            children: (0, PU.jsx)(Vu, {
-              entry: tU
+            children: (0, Ss.jsx)(sd, {
+              entry: fs
             })
-          }), (0, PU.jsx)("p", {
+          }), (0, Ss.jsx)("p", {
             className: "BoardDescription",
-            children: aU(tU.locatorEntryArmed ? `${hU}:locatorFlavourArmed` : mu[tU.locatorEntryStanding])
-          }), null !== gU && (0, PU.jsx)("p", {
+            children: Bs(fs.locatorEntryArmed ? `${bs}:locatorFlavourArmed` : tj[fs.locatorEntryStanding])
+          }), null !== Gs && (0, Ss.jsx)("p", {
             className: "LocatorAttuned",
-            children: aU(gU)
-          }), (0, PU.jsx)("p", {
+            children: Bs(Gs)
+          }), (0, Ss.jsx)("p", {
             className: "BoardDescription LocatorUsage",
-            children: aU(`${hU}:locatorUsage`)
+            children: Bs(`${bs}:locatorUsage`)
           })]
-        }), (0, PU.jsx)(UF, {
-          view: uU,
-          controller: FU,
-          entry: tU
+        }), (0, Ss.jsx)(dd, {
+          view: ds,
+          controller: xs,
+          entry: fs
         })]
       })
     }
 
-    function tF(UU) {
+    function Jd(ss) {
       let {
-        controller: uU
-      } = UU;
-      const FU = (0, AU.h)(Tu, uU.getSnapshot()),
+        controller: ds
+      } = ss;
+      const xs = (0, qs.f)(nj, ds.getSnapshot()),
         {
-          t: tU
-        } = (0, oU.C)(),
-        aU = FU.locators;
-      if (null === aU) return null;
-      const gU = aU.locatorEntries.find((UU => UU.locatorEntryId === FU.selectedId)),
-        pU = FU.notice;
-      return (0, PU.jsxs)(yU, {
-        open: FU.open,
-        onDismiss: uU.dismiss,
-        title: tU(`${hU}:locatorTitle`),
+          t: fs
+        } = (0, Ns.I)(),
+        Bs = xs.locators;
+      if (null === Bs) return null;
+      const Gs = Bs.locatorEntries.find((ss => ss.locatorEntryId === xs.selectedId)),
+        Ys = xs.notice;
+      return (0, Ss.jsxs)(cs, {
+        open: xs.open,
+        onDismiss: ds.dismiss,
+        title: fs(`${bs}:locatorTitle`),
         className: "ContainmentLocatorPanel",
-        decor: (0, PU.jsx)(Yu, {}),
-        headerExtra: (0, PU.jsx)(rU, {
-          coins: aU.locatorCoins
+        decor: (0, Ss.jsx)(Dj, {}),
+        headerExtra: (0, Ss.jsx)(As, {
+          coins: Bs.locatorCoins
         }),
-        statusRefused: null === pU || void 0 === pU ? void 0 : pU.locatorNoticeRefused,
-        status: (0, PU.jsxs)(PU.Fragment, {
-          children: [(0, PU.jsx)("span", {
+        statusRefused: null === Ys || void 0 === Ys ? void 0 : Ys.locatorNoticeRefused,
+        status: (0, Ss.jsxs)(Ss.Fragment, {
+          children: [(0, Ss.jsx)("span", {
             className: "LocatorKeeperBadge",
-            children: tU(`${hU}:locatorKeeperName`)
-          }), null !== pU && tU(`${hU}:${pU.locatorNoticeKey}`, {
-            name: pU.locatorNoticeName
+            children: fs(`${bs}:locatorKeeperName`)
+          }), null !== Ys && fs(`${bs}:${Ys.locatorNoticeKey}`, {
+            name: Ys.locatorNoticeName
           })]
         }),
-        children: [(0, PU.jsx)("div", {
+        children: [(0, Ss.jsx)("div", {
           className: "BoardTiles",
-          children: aU.locatorEntries.map((UU => (0, PU.jsxs)(jU, {
-            icon: (0, PU.jsx)(uF, {
-              entry: UU
+          children: Bs.locatorEntries.map((ss => (0, Ss.jsxs)(Zs, {
+            icon: (0, Ss.jsx)(xd, {
+              entry: ss
             }),
-            name: UU.locatorEntryName,
-            selected: UU === gU,
+            name: ss.locatorEntryName,
+            selected: ss === Gs,
             locked: !1,
-            className: dU()("LocatorTag", {
-              Armed: UU.locatorEntryArmed
+            className: Es()("LocatorTag", {
+              Armed: ss.locatorEntryArmed
             }),
             onSelect: () => {
-              uU.select(UU.locatorEntryId)
+              ds.select(ss.locatorEntryId)
             },
-            children: [(0, PU.jsx)(Vu, {
-              entry: UU
-            }), !UU.locatorEntryOwned && (0, PU.jsx)(Du, {
-              entry: UU,
-              coins: aU.locatorCoins,
+            children: [(0, Ss.jsx)(sd, {
+              entry: ss
+            }), !ss.locatorEntryOwned && (0, Ss.jsx)(jd, {
+              entry: ss,
+              coins: Bs.locatorCoins,
               inTile: !0
             })]
-          }, UU.locatorEntryId)))
-        }), (0, PU.jsx)(FF, {
-          view: FU,
-          controller: uU,
-          entry: gU
+          }, ss.locatorEntryId)))
+        }), (0, Ss.jsx)(fd, {
+          view: xs,
+          controller: ds,
+          entry: Gs
         })]
       })
     }
 
-    function aF(UU) {
+    function Bd(ss) {
       let {
-        loadout: uU,
-        codex: FU,
-        locator: tU
-      } = UU;
-      return (0, PU.jsxs)(PU.Fragment, {
-        children: [(0, PU.jsx)(Ru, {
-          controller: uU
-        }), (0, PU.jsx)(VU, {
-          controller: FU
-        }), (0, PU.jsx)(tF, {
-          controller: tU
+        loadout: ds,
+        codex: xs,
+        locator: fs
+      } = ss;
+      return (0, Ss.jsxs)(Ss.Fragment, {
+        children: [(0, Ss.jsx)(Ij, {
+          controller: ds
+        }), (0, Ss.jsx)(sj, {
+          controller: xs
+        }), (0, Ss.jsx)(Jd, {
+          controller: fs
         })]
       })
     }
-    var gF = FU(41801);
-    class pF {
-      constructor(UU) {
-        this.sendMessageToServer = UU, this.replyTimer = null, this.listeners = new Set
+    var Gd = xs(41751);
+    class Yd {
+      constructor(ss) {
+        this.sendMessageToServer = ss, this.replyTimer = null, this.listeners = new Set
       }
       isPending() {
         return null !== this.replyTimer
       }
-      send(UU, uU) {
+      send(ss, ds) {
         return !this.isPending() && (this.replyTimer = setTimeout((() => {
-          this.replyTimer = null, uU(), this.notify()
-        }), gF.d), this.sendMessageToServer(UU), this.notify(), !0)
+          this.replyTimer = null, ds(), this.notify()
+        }), Gd.b), this.sendMessageToServer(ss), this.notify(), !0)
       }
       settle() {
         return null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null, !0)
       }
-      subscribe(UU) {
-        return this.listeners.add(UU), () => {
-          this.listeners.delete(UU)
+      subscribe(ss) {
+        return this.listeners.add(ss), () => {
+          this.listeners.delete(ss)
         }
       }
       dispose() {
         this.settle(), this.listeners.clear()
       }
       notify() {
-        for (const UU of this.listeners) UU()
+        for (const ss of this.listeners) ss()
       }
     }
-    var nF = FU(41909);
-    const NF = new Map([
-      ["npc_general", eu],
-      ["npc_tentacle_guy", nF]
+    var Xd = xs(41854);
+    const rd = new Map([
+      ["npc_general", Fj],
+      ["npc_tentacle_guy", Xd]
     ]);
 
-    function dF(UU) {
-      const uU = NF.get(UU);
-      if (void 0 === uU) return null;
-      const FU = document.createElement("img");
-      return FU.src = uU, FU.alt = "", FU.draggable = !1, FU.style.imageRendering = "pixelated", FU
+    function Ed(ss) {
+      const ds = rd.get(ss);
+      if (void 0 === ds) return null;
+      const xs = document.createElement("img");
+      return xs.src = ds, xs.alt = "", xs.draggable = !1, xs.style.imageRendering = "pixelated", xs
     }
-    const AF = function() {
-      let UU, uU = !1,
-        FU = null,
-        NU = null;
-      const dU = [],
-        AU = UU => {
-          for (const uU of dU) uU !== UU && uU.close();
-          (0, nU.E)()
+    const qd = function() {
+      let ss, ds = !1,
+        xs = null,
+        rs = null;
+      const Es = [],
+        qs = ss => {
+          for (const ds of Es) ds !== ss && ds.close();
+          (0, Xs.D)()
         },
-        oU = UU => {
-          UU && (0, nU.o)()
+        Ns = ss => {
+          ss && (0, Xs.q)()
         },
-        WU = new pF((uU => {
-          UU.sendMessageToServer(uU.messageType, uU.data)
+        Ks = new Yd((ds => {
+          ss.sendMessageToServer(ds.messageType, ds.data)
         })),
-        KU = new xu((UU => {
-          pU.h.ao(Ku, UU, !0)
-        }), AU, oU, WU),
-        xU = new BU((UU => {
-          pU.h.ao(kU, UU, !0)
-        }), AU, oU),
-        LU = new Hu((UU => {
-          pU.h.ao(Tu, UU, !0)
-        }), AU, oU, WU);
-      dU.push(KU, xU, LU);
+        ws = new Lj((ss => {
+          Ys.k.EE(wj, ss, !0)
+        }), qs, Ns, Ks),
+        Ls = new ls((ss => {
+          Ys.k.EE(as, ss, !0)
+        }), qs, Ns),
+        Vs = new Mj((ss => {
+          Ys.k.EE(nj, ss, !0)
+        }), qs, Ns, Ks);
+      Es.push(ws, Ls, Vs);
       return {
-        onCreate: uU => {
-          UU = uU, FU = (0, nU.O)(null, {
-            content: (0, tU.createElement)(aF, {
-              loadout: KU,
-              codex: xU,
-              locator: LU
+        onCreate: ds => {
+          ss = ds, xs = (0, Xs.P)(null, {
+            content: (0, fs.createElement)(Bd, {
+              loadout: ws,
+              codex: Ls,
+              locator: Vs
             }),
             onClose: () => {
-              for (const UU of dU) UU.close()
+              for (const ss of Es) ss.close()
             }
-          }), NU = (0, gU.d)(dF)
+          }), rs = (0, Gs.e)(Ed)
         },
-        onReceivedMessageFromServer: (UU, uU) => {
-          "containmentLoadout" === UU ? KU.ro(uU) : "containmentLoadoutClose" === UU ? KU.isOpen() && (KU.close(), (0, nU.l)()) : "containmentCodex" === UU ? xU.ro(uU) : "containmentLocator" === UU && LU.ro(uU)
+        onReceivedMessageFromServer: (ss, ds) => {
+          "containmentLoadout" === ss ? ws.ZE(ds) : "containmentLoadoutClose" === ss ? ws.isOpen() && (ws.close(), (0, Xs.p)()) : "containmentCodex" === ss ? Ls.ZE(ds) : "containmentLocator" === ss && Vs.ZE(ds)
         },
-        Bo: () => {
-          uU || aU.d.get("loadingOverlayVisible") || (uU = !0, UU.sendMessageToServer("containmentEntered", null))
+        zE: () => {
+          ds || Bs.c.get("loadingOverlayVisible") || (ds = !0, ss.sendMessageToServer("containmentEntered", null))
         },
         onClose: () => {
-          var UU, uU;
-          null === (UU = FU) || void 0 === UU || UU(), FU = null, null === (uU = NU) || void 0 === uU || uU(), NU = null;
-          for (const FU of dU) FU.dispose();
-          WU.dispose()
+          var ss, ds;
+          null === (ss = xs) || void 0 === ss || ss(), xs = null, null === (ds = rs) || void 0 === ds || ds(), rs = null;
+          for (const xs of Es) xs.dispose();
+          Ks.dispose()
         }
       }
     }
   },
-  42797: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
+  42745: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
   },
-  42806: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
+  42747: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
   },
-  42810: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
+  42750: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
   },
-  42814: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/brood-father.e48391955a574c1155fa.webp"
+  42759: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/brood-father.e48391955a574c1155fa.webp"
   },
-  42818: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
+  42766: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
   },
-  42820: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
+  42768: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
   },
-  42825: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
+  42771: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
   },
-  42828: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
+  42773: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
   },
-  42833: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
+  42776: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
   },
-  42842: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
+  42778: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
   },
-  42847: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
+  42786: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
   },
-  42855: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
+  42794: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
   },
-  42863: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
+  42798: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
   },
-  42870: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
+  42803: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
   },
-  42872: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
+  42811: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
   },
-  42876: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
+  42816: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
   },
-  42879: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
+  42821: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
   },
-  42884: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
+  42826: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
   },
-  42889: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
+  42829: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
   },
-  42892: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
+  42833: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
   },
-  42896: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
+  42838: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
   },
-  42899: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
+  42841: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

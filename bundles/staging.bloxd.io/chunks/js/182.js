@@ -1,247 +1,247 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  39947: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => eU,
-      g: () => bU,
-      j: () => WU,
-      m: () => oU
+  39810: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Fs,
+      h: () => is,
+      j: () => Ks,
+      m: () => Ns
     });
-    var tU = FU(36733),
-      aU = FU(3919),
-      gU = FU(3925),
-      pU = FU(10709),
-      nU = FU(1789),
-      NU = FU(55),
-      dU = FU(76),
-      AU = FU(1548);
+    var fs = xs(36659),
+      Bs = xs(3872),
+      Gs = xs(3875),
+      Ys = xs(10785),
+      Xs = xs(1765),
+      rs = xs(66),
+      Es = xs(88),
+      qs = xs(1518);
 
-    function oU() {
-      var UU;
-      return (0, nU.h)(aU.h, (0, aU.B)()), (0, AU.jsx)(AU.Fragment, {
-        children: null === (UU = (0, aU.B)()) || void 0 === UU ? void 0 : UU.content
+    function Ns() {
+      var ss;
+      return (0, Xs.f)(Bs.i, (0, Bs.A)()), (0, qs.jsx)(qs.Fragment, {
+        children: null === (ss = (0, Bs.A)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function WU(UU) {
-      var uU;
+    function Ks(ss) {
+      var ds;
       let {
-        show: FU
-      } = UU;
-      (0, nU.h)(aU.h, (0, aU.B)());
-      const dU = null === (uU = (0, aU.B)()) || void 0 === uU ? void 0 : uU.menu;
-      return (0, NU.useEffect)((() => {
-        var UU;
-        FU || (null === dU || void 0 === dU || null === (UU = dU.onClose) || void 0 === UU || UU.call(dU), (0, gU.n)())
-      }), [FU, dU]), (0, NU.useEffect)((() => FU ? (0, pU.h)(gU.t, gU.f) : void 0), [FU]), (0, AU.jsx)(tU.e, {
-        showing: FU,
+        show: xs
+      } = ss;
+      (0, Xs.f)(Bs.i, (0, Bs.A)());
+      const Es = null === (ds = (0, Bs.A)()) || void 0 === ds ? void 0 : ds.menu;
+      return (0, rs.useEffect)((() => {
+        var ss;
+        xs || (null === Es || void 0 === Es || null === (ss = Es.onClose) || void 0 === ss || ss.call(Es), (0, Gs.r)())
+      }), [xs, Es]), (0, rs.useEffect)((() => xs ? (0, Ys.i)(Gs.A, Gs.f) : void 0), [xs]), (0, qs.jsx)(fs.e, {
+        showing: xs,
         globallyUniqueKey: "clientGameMenu",
-        children: null === dU || void 0 === dU ? void 0 : dU.content
+        children: null === Es || void 0 === Es ? void 0 : Es.content
       })
     }
-    const KU = new Map,
-      xU = new Set;
+    const ws = new Map,
+      Ls = new Set;
 
-    function LU(UU, uU) {
-      uU ? KU.set(UU, uU) : KU.delete(UU);
-      for (const FU of xU) FU()
+    function Vs(ss, ds) {
+      ds ? ws.set(ss, ds) : ws.delete(ss);
+      for (const xs of Ls) xs()
     }
 
-    function eU(UU) {
+    function Fs(ss) {
       let {
-        placement: uU = "bottom"
-      } = UU;
-      const FU = (0, NU.useRef)(null);
-      return (0, NU.useLayoutEffect)((() => {
-        const UU = FU.current;
-        return LU(uU, UU), () => {
-          KU.get(uU) === UU && LU(uU, null)
+        placement: ds = "bottom"
+      } = ss;
+      const xs = (0, rs.useRef)(null);
+      return (0, rs.useLayoutEffect)((() => {
+        const ss = xs.current;
+        return Vs(ds, ss), () => {
+          ws.get(ds) === ss && Vs(ds, null)
         }
-      }), [uU]), (0, AU.jsx)("div", {
-        ref: FU,
-        id: `clientGameHud-${uU}`,
+      }), [ds]), (0, qs.jsx)("div", {
+        ref: xs,
+        id: `clientGameHud-${ds}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function bU(UU) {
+    function is(ss) {
       let {
-        children: uU,
-        placement: FU = "bottom"
-      } = UU;
-      const [tU, aU] = (0, NU.useState)((() => {
-        var UU;
-        return null !== (UU = KU.get(FU)) && void 0 !== UU ? UU : null
+        children: ds,
+        placement: xs = "bottom"
+      } = ss;
+      const [fs, Bs] = (0, rs.useState)((() => {
+        var ss;
+        return null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null
       }));
-      return (0, NU.useEffect)((() => {
-        const UU = () => {
-          var UU;
-          aU(null !== (UU = KU.get(FU)) && void 0 !== UU ? UU : null)
+      return (0, rs.useEffect)((() => {
+        const ss = () => {
+          var ss;
+          Bs(null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null)
         };
-        return xU.add(UU), UU(), () => {
-          xU.delete(UU)
+        return Ls.add(ss), ss(), () => {
+          Ls.delete(ss)
         }
-      }), [FU]), tU ? (0, dU.createPortal)(uU, tU) : null
+      }), [xs]), fs ? (0, Es.createPortal)(ds, fs) : null
     }
   },
-  36733: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => gU
+  36659: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs
     });
-    var tU = FU(6046),
-      aU = FU(6053);
+    var fs = xs(5946),
+      Bs = xs(5948);
 
-    function gU(UU) {
+    function Gs(ss) {
       let {
-        children: uU,
-        showing: FU,
-        globallyUniqueKey: gU,
-        alwaysMountChildren: pU = !1,
-        doGameplayStartStopOnShow: nU = !0,
-        keepsMovement: NU = !1
-      } = UU;
-      return (0, aU.d)(!0, FU, gU, NU), (0, tU.b)(nU, FU), FU || pU ? uU : null
+        children: ds,
+        showing: xs,
+        globallyUniqueKey: Gs,
+        alwaysMountChildren: Ys = !1,
+        doGameplayStartStopOnShow: Xs = !0,
+        keepsMovement: rs = !1
+      } = ss;
+      return (0, Bs.c)(!0, xs, Gs, rs), (0, fs.d)(Xs, xs), xs || Ys ? ds : null
     }
   },
-  10709: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU,
-      h: () => aU
+  10785: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      i: () => Bs
     });
-    let tU = null;
-    const aU = function(UU) {
-        const uU = {
-          cycle: UU,
+    let fs = null;
+    const Bs = function(ss) {
+        const ds = {
+          cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return tU = uU, () => {
-          tU === uU && (tU = null)
+        return fs = ds, () => {
+          fs === ds && (fs = null)
         }
       },
-      gU = () => {
-        var UU;
-        return null !== (UU = tU) && void 0 !== UU && UU.canCycle() ? tU.cycle : null
+      Gs = () => {
+        var ss;
+        return null !== (ss = fs) && void 0 !== ss && ss.canCycle() ? fs.cycle : null
       }
   },
-  56819: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      Smp2OnboardingUi: () => LU
+  56663: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      Smp2OnboardingUi: () => Vs
     });
-    var tU = FU(55),
-      aU = FU(1331),
-      gU = FU.n(aU),
-      pU = FU(42766),
-      nU = FU(25),
-      NU = FU(39947),
-      dU = FU(3589),
-      AU = FU(2539),
-      oU = FU(4199),
-      WU = FU(22),
-      KU = FU(42762),
-      xU = FU(1548);
+    var fs = xs(66),
+      Bs = xs(1311),
+      Gs = xs.n(Bs),
+      Ys = xs(42723),
+      Xs = xs(19),
+      rs = xs(39810),
+      Es = xs(3574),
+      qs = xs(2492),
+      Ns = xs(4126),
+      Ks = xs(16),
+      ws = xs(42721),
+      Ls = xs(1518);
 
-    function LU(UU) {
+    function Vs(ss) {
       let {
-        store: uU
-      } = UU;
-      const FU = function(UU) {
-          const [uU, FU] = (0, tU.useState)((() => UU.get()));
-          return (0, tU.useEffect)((() => {
-            const uU = nU.h.subscribe(KU.d, (UU => {
-              FU(UU)
+        store: ds
+      } = ss;
+      const xs = function(ss) {
+          const [ds, xs] = (0, fs.useState)((() => ss.get()));
+          return (0, fs.useEffect)((() => {
+            const ds = Xs.k.subscribe(ws.b, (ss => {
+              xs(ss)
             }));
-            return FU(UU.get()), () => {
-              nU.h.unsubscribe(uU)
+            return xs(ss.get()), () => {
+              Xs.k.unsubscribe(ds)
             }
-          }), [UU]), uU
-        }(uU),
-        aU = (0, oU.b)(),
+          }), [ss]), ds
+        }(ds),
+        Bs = (0, Ns.b)(),
         {
-          openInGameMenuName: gU,
-          openEverythingMenuName: pU
-        } = (0, WU.m)(["openInGameMenuName", "openEverythingMenuName"]),
-        LU = !aU && null === gU && null === pU;
-      (0, tU.useEffect)((() => {
-        uU.setShowing(LU)
-      }), [uU, LU]);
-      const bU = Boolean(FU.path);
-      return (0, tU.useEffect)((() => {
-        if (bU) return (0, dU.g)()
-      }), [bU]), LU ? (0, xU.jsxs)(xU.Fragment, {
-        children: [FU.path && (0, xU.jsx)(NU.g, {
+          openInGameMenuName: Gs,
+          openEverythingMenuName: Ys
+        } = (0, Ks.o)(["openInGameMenuName", "openEverythingMenuName"]),
+        Vs = !Bs && null === Gs && null === Ys;
+      (0, fs.useEffect)((() => {
+        ds.setShowing(Vs)
+      }), [ds, Vs]);
+      const is = Boolean(xs.path);
+      return (0, fs.useEffect)((() => {
+        if (is) return (0, Es.c)()
+      }), [is]), Vs ? (0, Ls.jsxs)(Ls.Fragment, {
+        children: [xs.path && (0, Ls.jsx)(rs.h, {
           placement: "topRight",
-          children: (0, xU.jsx)(eU, {
-            path: FU.path
+          children: (0, Ls.jsx)(Fs, {
+            path: xs.path
           })
-        }), FU.reward && (0, xU.jsxs)("div", {
+        }), xs.reward && (0, Ls.jsxs)("div", {
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${KU.f}ms`
+            "--smp2-reward-show-ms": `${ws.d}ms`
           },
-          children: [(0, xU.jsx)("span", {
+          children: [(0, Ls.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, xU.jsx)("div", {
+          }), (0, Ls.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, xU.jsx)(AU.e, {
-              itemName: FU.reward.icon,
+            children: (0, Ls.jsx)(qs.d, {
+              itemName: xs.reward.icon,
               amount: 1
             })
-          }), (0, xU.jsxs)("div", {
+          }), (0, Ls.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, xU.jsx)("strong", {
-              children: FU.reward.title
-            }), (0, xU.jsx)("span", {
-              children: FU.reward.text
+            children: [(0, Ls.jsx)("strong", {
+              children: xs.reward.title
+            }), (0, Ls.jsx)("span", {
+              children: xs.reward.text
             })]
           })]
-        }, FU.reward.id)]
+        }, xs.reward.id)]
       }) : null
     }
 
-    function eU(UU) {
+    function Fs(ss) {
       let {
-        path: uU
-      } = UU;
-      const FU = uU.steps[uU.step],
-        tU = (0, pU.n)(FU);
-      return (0, xU.jsxs)("div", {
+        path: ds
+      } = ss;
+      const xs = ds.steps[ds.step],
+        fs = (0, Ys.j)(xs);
+      return (0, Ls.jsxs)("div", {
         className: "Smp2PathCard",
-        children: [(0, xU.jsx)("span", {
+        children: [(0, Ls.jsx)("span", {
           className: "Smp2PathTitle",
-          children: uU.title
-        }), (0, xU.jsx)("div", {
+          children: ds.title
+        }), (0, Ls.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: uU.steps.map(((UU, FU) => (0, xU.jsx)("span", {
-            className: gU()("Smp2PathSegment", {
-              Filled: FU < uU.step,
-              Current: FU === uU.step
+          children: ds.steps.map(((ss, xs) => (0, Ls.jsx)("span", {
+            className: Gs()("Smp2PathSegment", {
+              Filled: xs < ds.step,
+              Current: xs === ds.step
             })
-          }, UU.key)))
-        }), (0, xU.jsxs)("div", {
+          }, ss.key)))
+        }), (0, Ls.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, xU.jsx)("div", {
+          children: [(0, Ls.jsx)("div", {
             className: "Smp2PathStepIcon",
-            children: (0, xU.jsx)(AU.e, {
-              itemName: FU.icon,
+            children: (0, Ls.jsx)(qs.d, {
+              itemName: xs.icon,
               amount: 1
             })
-          }), (0, xU.jsx)("span", {
+          }), (0, Ls.jsx)("span", {
             className: "Smp2PathStepText",
-            children: FU.text
-          }), tU > 1 && (0, xU.jsxs)("span", {
+            children: xs.text
+          }), fs > 1 && (0, Ls.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [uU.progress, "/", tU]
+            children: [ds.progress, "/", fs]
           })]
-        }, `${uU.step}`)]
+        }, `${ds.step}`)]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

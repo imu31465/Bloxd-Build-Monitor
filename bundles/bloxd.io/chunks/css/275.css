@@ -231,6 +231,40 @@
   padding: 0
 }
 
+@supports not (aspect-ratio:1/1) {
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameCardContainer {
+    display: flex
+  }
+
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameCardContainer:before {
+    content: "";
+    flex: 0 0;
+    padding-top: calc(100%*var(--card-height-per-width, 1))
+  }
+
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameCardContainer>.AvailableGame {
+    flex: 1 1 auto;
+    height: auto;
+    min-width: 0
+  }
+
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameThumbnailPlaceholderContainer {
+    display: flex
+  }
+
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameThumbnailPlaceholderContainer:before {
+    content: "";
+    flex: 0 0;
+    padding-top: calc(100%*var(--card-height-per-width, 1))
+  }
+
+  .CustomGamePlaceContainer .CustomGamePlaceMosaic .CustomGamePlacePanel .CustomGamePlacePanelGames .GameThumbnailPlaceholderContainer>.GameThumbnailPlaceholderInner {
+    flex: 1 1 auto;
+    height: auto;
+    min-width: 0
+  }
+}
+
 .CustomGamePlaceContainer .CustomGamePlaceMosaic.CustomGamePlaceMosaicLandscape {
   container-type: inline-size;
   --custom-game-place-tile-width: calc(100cqw/7 - 1rem);

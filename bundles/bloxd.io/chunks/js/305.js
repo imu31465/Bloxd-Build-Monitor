@@ -1,75 +1,76 @@
 export const id = 305;
 export const ids = [305];
 export const modules = {
-  42179: (UU, uU, FU) => {
-    var tU = {
-      "./cape_cow_cream.png": 30166,
-      "./cape_cow_normal.png": 30174,
-      "./cape_creator_level1.png": 30177,
-      "./cape_creator_level2.png": 30184,
-      "./cape_creator_level3.png": 30193,
-      "./cape_none.png": 30202,
-      "./cape_pig.png": 30211,
-      "./cape_sheep.png": 30220,
-      "./cape_super.png": 30229,
-      "./cape_super_inverted.png": 30238,
-      "./cape_youtuber.png": 30247
+  42123: (ss, ds, xs) => {
+    var fs = {
+      "./cape_cow_cream.png": 30016,
+      "./cape_cow_normal.png": 30022,
+      "./cape_creator_level1.png": 30030,
+      "./cape_creator_level2.png": 30038,
+      "./cape_creator_level3.png": 30043,
+      "./cape_gift.png": 30047,
+      "./cape_none.png": 30053,
+      "./cape_pig.png": 30056,
+      "./cape_sheep.png": 30061,
+      "./cape_super.png": 30063,
+      "./cape_super_inverted.png": 30067,
+      "./cape_youtuber.png": 30071
     };
 
-    function aU(UU) {
-      var uU = gU(UU);
-      return FU(uU)
+    function Bs(ss) {
+      var ds = Gs(ss);
+      return xs(ds)
     }
 
-    function gU(UU) {
-      if (!FU.o(tU, UU)) {
-        var uU = new Error("Cannot find module '" + UU + "'");
-        throw uU.code = "MODULE_NOT_FOUND", uU
+    function Gs(ss) {
+      if (!xs.o(fs, ss)) {
+        var ds = new Error("Cannot find module '" + ss + "'");
+        throw ds.code = "MODULE_NOT_FOUND", ds
       }
-      return tU[UU]
+      return fs[ss]
     }
-    aU.keys = function() {
-      return Object.keys(tU)
-    }, aU.resolve = gU, UU.exports = aU, aU.id = 42179
+    Bs.keys = function() {
+      return Object.keys(fs)
+    }, Bs.resolve = Gs, ss.exports = Bs, Bs.id = 42123
   },
-  42538: (UU, uU, FU) => {
-    function tU(UU) {
-      return void 0 === UU ? void 0 : [UU[0], UU[1], UU[2]]
+  42491: (ss, ds, xs) => {
+    function fs(ss) {
+      return void 0 === ss ? void 0 : [ss[0], ss[1], ss[2]]
     }
 
-    function aU(UU) {
-      const uU = UU.particles;
+    function Bs(ss) {
+      const ds = ss.particles;
       return {
         opts: {
-          texture: uU.texture,
-          capacity: uU.capacity,
-          minLifeTime: uU.minLifeTime,
-          maxLifeTime: uU.maxLifeTime,
-          minSize: uU.minSize,
-          maxSize: uU.maxSize,
-          minEmitPower: uU.minEmitPower,
-          maxEmitPower: uU.maxEmitPower,
-          emitRate: uU.emitRate,
-          gravity: tU(uU.gravity),
-          dir1: tU(uU.dir1),
-          dir2: tU(uU.dir2),
-          colorGradients: uU.colorGradients,
-          blendMode: uU.blendMode
+          texture: ds.texture,
+          capacity: ds.capacity,
+          minLifeTime: ds.minLifeTime,
+          maxLifeTime: ds.maxLifeTime,
+          minSize: ds.minSize,
+          maxSize: ds.maxSize,
+          minEmitPower: ds.minEmitPower,
+          maxEmitPower: ds.maxEmitPower,
+          emitRate: ds.emitRate,
+          gravity: fs(ds.gravity),
+          dir1: fs(ds.dir1),
+          dir2: fs(ds.dir2),
+          colorGradients: ds.colorGradients,
+          blendMode: ds.blendMode
         },
-        half: [uU.width / 2, uU.height / 2, uU.depth / 2]
+        half: [ds.width / 2, ds.height / 2, ds.depth / 2]
       }
     }
-    FU.d(uU, {
-      b: () => aU
+    xs.d(ds, {
+      d: () => Bs
     })
   },
-  42536: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => aU,
-      g: () => tU
+  42485: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Bs,
+      f: () => fs
     });
-    const tU = 130,
-      aU = {
+    const fs = 130,
+      Bs = {
         hat: {
           hat_0_0: 141,
           hat_0_1: 141,
@@ -178,7 +179,8 @@ export const modules = {
           hat_34: 153,
           hat_35: 151,
           hat_36: 170,
-          hat_37: 151
+          hat_37: 151,
+          hat_38: 168
         },
         head: {
           head_10_0: 139,
@@ -218,611 +220,633 @@ export const modules = {
         }
       }
   },
-  42500: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => gU,
-      f: () => dU,
-      j: () => NU,
-      k: () => pU
+  42455: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Gs,
+      d: () => Es,
+      g: () => rs,
+      k: () => Ys
     });
-    var tU = FU(229);
-    const aU = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
-      gU = "PetRoot";
-    let pU = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      nU = aU;
+    var fs = xs(139);
+    const Bs = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
+      Gs = "PetRoot";
+    let Ys = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      Xs = Bs;
     new Map, new Map;
 
-    function NU(UU) {
-      var uU;
-      return null !== (uU = (0, tU.b)(pU, UU)) && void 0 !== uU ? uU : null
+    function rs(ss) {
+      var ds;
+      return null !== (ds = (0, fs.b)(Ys, ss)) && void 0 !== ds ? ds : null
     }
 
-    function dU(UU) {
-      var uU;
-      return null !== (uU = (0, tU.b)(nU, UU)) && void 0 !== uU ? uU : null
+    function Es(ss) {
+      var ds;
+      return null !== (ds = (0, fs.b)(Xs, ss)) && void 0 !== ds ? ds : null
     }
   },
-  42531: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => nU,
-      f: () => dU,
-      g: () => NU,
-      i: () => oU
+  42483: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Xs,
+      g: () => Es,
+      h: () => rs,
+      j: () => Ns
     });
-    var tU = FU(229),
-      aU = FU(3516),
-      gU = FU(42536);
-    const pU = ["hat", "head"];
-    class nU {
+    var fs = xs(139),
+      Bs = xs(3499),
+      Gs = xs(42485);
+    const Ys = ["hat", "head"];
+    class Xs {
       constructor() {
-        this.pose = {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = ss, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
+          moving: !1,
           clip: void 0
-        }, this.Re = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0
+        }, this.RL = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(UU) {
-        var uU;
+      step(ss) {
+        var ds;
         const {
-          feet: FU,
-          heading: tU,
-          tuning: aU
-        } = UU, gU = Math.min(Math.max(UU.dt, 0), .1), {
-          pose: pU,
-          Re: nU,
-          target: dU
+          feet: xs,
+          heading: fs,
+          tuning: Bs
+        } = ss, Gs = Math.min(Math.max(ss.dt, 0), .1), {
+          pose: Ys,
+          RL: Xs,
+          target: Es
         } = this;
-        if (this.started && gU > 0) {
-          const UU = Math.hypot(FU[0] - this.lastFeet[0], FU[1] - this.lastFeet[1], FU[2] - this.lastFeet[2]);
-          this.speed += (UU / gU - this.speed) * Math.min(gU / .15, 1)
+        if (this.started && Gs > 0) {
+          const ss = Math.hypot(xs[0] - this.lastFeet[0], xs[1] - this.lastFeet[1], xs[2] - this.lastFeet[2]);
+          this.speed += (ss / Gs - this.speed) * Math.min(Gs / .15, 1)
         }
-        this.lastFeet[0] = FU[0], this.lastFeet[1] = FU[1], this.lastFeet[2] = FU[2], this.stillS = this.speed > .3 ? 0 : this.stillS + gU;
-        const AU = this.stillS >= .6 ? "perched" : "flying";
-        "flying" === AU && "perched" === pU.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += gU, pU.mode = AU;
-        const WU = Math.sin(tU),
-          KU = Math.cos(tU);
-        "perched" === AU ? (oU(dU, FU, aU.perchOffset, WU, KU), dU[1] += UU.headTopY - FU[1]) : (oU(dU, FU, aU.followOffset, WU, KU), dU[1] += NU(aU, UU.timeS));
+        this.lastFeet[0] = xs[0], this.lastFeet[1] = xs[1], this.lastFeet[2] = xs[2];
+        const qs = this.speed > .3;
+        this.stillS = qs ? 0 : this.stillS + Gs;
+        const Ks = this.stillS >= .6 && !this.tricking(Bs) ? "perched" : "flying";
+        "flying" === Ks && "perched" === Ys.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Gs, this.stepTrick(Bs, "flying" === Ks && qs && this.sinceTakeOffS >= .4, Gs), Ys.mode = Ks, Ys.moving = qs;
+        const ws = Math.sin(fs),
+          Ls = Math.cos(fs);
+        "perched" === Ks ? (Ns(Es, xs, Bs.perchOffset, ws, Ls), Es[1] += ss.headTopY - xs[1]) : (Ns(Es, xs, Bs.followOffset, ws, Ls), Es[1] += rs(Bs, ss.timeS));
         const {
-          pos: xU
-        } = pU, LU = Math.hypot(dU[0] - xU[0], dU[1] - xU[1], dU[2] - xU[2]);
-        if (!this.started || LU > 8 || "perched" === AU && (this.perchLocked || LU < .05)) this.perchLocked = this.started && "perched" === AU, xU[0] = dU[0], xU[1] = dU[1], xU[2] = dU[2], nU[0] = nU[1] = nU[2] = 0;
+          pos: Vs
+        } = Ys, Fs = Math.hypot(Es[0] - Vs[0], Es[1] - Vs[1], Es[2] - Vs[2]);
+        if (!this.started || Fs > 8 || "perched" === Ks && (this.perchLocked || Fs < .05)) this.perchLocked = this.started && "perched" === Ks, Vs[0] = Es[0], Vs[1] = Es[1], Vs[2] = Es[2], Xs[0] = Xs[1] = Xs[2] = 0;
         else {
-          const UU = aU.followStiffness;
-          for (let uU = 0; uU < 3; uU++) nU[uU] += (UU * UU * (dU[uU] - xU[uU]) - 2 * UU * nU[uU]) * gU, xU[uU] += nU[uU] * gU
+          const ss = Bs.followStiffness;
+          for (let ds = 0; ds < 3; ds++) Xs[ds] += (ss * ss * (Es[ds] - Vs[ds]) - 2 * ss * Xs[ds]) * Gs, Vs[ds] += Xs[ds] * Gs
         }
-        const eU = tU + aU.yawOffset;
-        var bU;
-        return this.started ? pU.yaw += ((bU = eU - pU.yaw) - 2 * Math.PI * Math.round(bU / (2 * Math.PI))) * Math.min(8 * gU, 1) : pU.yaw = eU, this.started = !0, pU.seated = "perched" === AU && this.perchLocked, pU.clip = null === (uU = aU.clips) || void 0 === uU ? void 0 : uU[this.SU(AU)], pU
+        const is = fs + Bs.yawOffset;
+        var Os;
+        return this.started ? Ys.yaw += ((Os = is - Ys.yaw) - 2 * Math.PI * Math.round(Os / (2 * Math.PI))) * Math.min(8 * Gs, 1) : Ys.yaw = is, this.started = !0, Ys.seated = "perched" === Ks && this.perchLocked, Ys.clip = null === (ds = Bs.clips) || void 0 === ds ? void 0 : ds[this.iJ(Ks, Bs)], Ys
       }
       reset() {
-        this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.pose.mode = "flying", this.pose.seated = !1
+        this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      SU(UU) {
-        return "perched" === UU ? this.perchLocked ? "perch" : "land" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      tricking(ss) {
+        return void 0 !== ss.trick && this.trickS < ss.trick.lengthS
+      }
+      stepTrick(ss, ds, xs) {
+        var fs;
+        this.trickS += xs;
+        const {
+          trick: Bs
+        } = ss;
+        Bs && void 0 !== (null === (fs = ss.clips) || void 0 === fs ? void 0 : fs.trick) && ds && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Bs)), this.untilTrickS -= xs, this.untilTrickS <= 0 && !this.tricking(ss) && (this.trickS = 0, this.untilTrickS = this.trickGap(Bs)))
+      }
+      trickGap(ss) {
+        let {
+          minGapS: ds,
+          maxGapS: xs
+        } = ss;
+        return ds + (xs - ds) * this.random()
+      }
+      iJ(ss, ds) {
+        return "perched" === ss ? this.perchLocked ? "perch" : "land" : this.tricking(ds) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function NU(UU, uU) {
-      return UU.bobAmplitude * Math.sin(2 * Math.PI * UU.bobHz * uU)
+    function rs(ss, ds) {
+      return ss.bobAmplitude * Math.sin(2 * Math.PI * ss.bobHz * ds)
     }
 
-    function dU(UU, uU) {
-      let FU = gU.g;
-      for (const nU of pU) {
-        const pU = UU[nU];
-        if (void 0 === pU) continue;
-        const NU = (0, tU.b)(gU.d[nU], pU);
-        void 0 !== NU && NU > FU && !AU((0, tU.b)(aU.g[nU], pU), uU) && (FU = NU)
+    function Es(ss, ds) {
+      let xs = Gs.f;
+      for (const Xs of Ys) {
+        const Ys = ss[Xs];
+        if (void 0 === Ys) continue;
+        const rs = (0, fs.b)(Gs.c[Xs], Ys);
+        void 0 !== rs && rs > xs && !qs((0, fs.b)(Bs.f[Xs], Ys), ds) && (xs = rs)
       }
-      return (FU - gU.g) / 64
+      return (xs - Gs.f) / 64
     }
 
-    function AU(UU, uU) {
-      var FU;
-      const tU = null !== (FU = null === UU || void 0 === UU ? void 0 : UU.attachments) && void 0 !== FU ? FU : [];
-      return tU.length > 0 && tU.every((UU => {
-        var FU, tU;
-        return null !== (FU = null === (tU = UU.hideOnArmourPartsEquip) || void 0 === tU ? void 0 : tU.some(uU)) && void 0 !== FU && FU
+    function qs(ss, ds) {
+      var xs;
+      const fs = null !== (xs = null === ss || void 0 === ss ? void 0 : ss.attachments) && void 0 !== xs ? xs : [];
+      return fs.length > 0 && fs.every((ss => {
+        var xs, fs;
+        return null !== (xs = null === (fs = ss.hideOnArmourPartsEquip) || void 0 === fs ? void 0 : fs.some(ds)) && void 0 !== xs && xs
       }))
     }
 
-    function oU(UU, uU, FU, tU, aU) {
-      const [gU, pU, nU] = FU;
-      UU[0] = uU[0] + gU * aU + nU * tU, UU[1] = uU[1] + pU, UU[2] = uU[2] - gU * tU + nU * aU
+    function Ns(ss, ds, xs, fs, Bs) {
+      const [Gs, Ys, Xs] = xs;
+      ss[0] = ds[0] + Gs * Bs + Xs * fs, ss[1] = ds[1] + Ys, ss[2] = ds[2] - Gs * fs + Xs * Bs
     }
   },
-  42249: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => pU
+  42189: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys
     });
-    var tU = FU(402),
-      aU = FU.n(tU);
-    const gU = [0, 0, 0];
+    var fs = xs(467),
+      Bs = xs.n(fs);
+    const Gs = [0, 0, 0];
 
-    function pU(UU, uU, FU, tU, pU, nU) {
-      const NU = tU ? UU.cameraRotationOffset : aU().ZERO;
-      aU().set(gU, pU[0], pU[1], 0), aU().ce(gU, gU, aU().ZERO, UU.Go + UU.je[2] + NU[2]), aU().he(gU, gU, aU().ZERO, FU + UU.je[0] + NU[0]), aU().ye(gU, gU, aU().ZERO, uU + UU.je[1] + NU[1]), aU().add(nU, nU, gU)
+    function Ys(ss, ds, xs, fs, Ys, Xs) {
+      const rs = fs ? ss.cameraRotationOffset : Bs().ZERO;
+      Bs().set(Gs, Ys[0], Ys[1], 0), Bs().KL(Gs, Gs, Bs().ZERO, ss.gE + ss.iL[2] + rs[2]), Bs().qL(Gs, Gs, Bs().ZERO, xs + ss.iL[0] + rs[0]), Bs().NL(Gs, Gs, Bs().ZERO, ds + ss.iL[1] + rs[1]), Bs().add(Xs, Xs, Gs)
     }
   },
-  42507: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => gU
+  42457: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs
     });
-    var tU = FU(40392),
-      aU = FU(41191);
+    var fs = xs(40271),
+      Bs = xs(41102);
 
-    function gU(UU, uU) {
-      var FU;
-      UU.blendMode = uU.blendMode, UU.minLifeTime = uU.minLifeTime, UU.maxLifeTime = uU.maxLifeTime, UU.minSize = uU.minSize, UU.maxSize = uU.maxSize, UU.minEmitPower = uU.minEmitPower, UU.maxEmitPower = uU.maxEmitPower;
-      const gU = null !== (FU = uU.gravity) && void 0 !== FU ? FU : [0, 0, 0];
-      UU.gravity = new tU.tL(gU[0], gU[1], gU[2]);
-      for (const tU of uU.colorGradients) UU.addColorGradient(tU.timeFraction, (0, aU.j)(tU.minColor), tU.maxColor ? (0, aU.j)(tU.maxColor) : void 0)
+    function Gs(ss, ds) {
+      var xs;
+      ss.blendMode = ds.blendMode, ss.minLifeTime = ds.minLifeTime, ss.maxLifeTime = ds.maxLifeTime, ss.minSize = ds.minSize, ss.maxSize = ds.maxSize, ss.minEmitPower = ds.minEmitPower, ss.maxEmitPower = ds.maxEmitPower;
+      const Gs = null !== (xs = ds.gravity) && void 0 !== xs ? xs : [0, 0, 0];
+      ss.gravity = new fs.kK(Gs[0], Gs[1], Gs[2]);
+      for (const fs of ds.colorGradients) ss.addColorGradient(fs.timeFraction, (0, Bs.h)(fs.minColor), fs.maxColor ? (0, Bs.h)(fs.maxColor) : void 0)
     }
   },
-  42108: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => vU,
-      f: () => GU,
-      g: () => sU,
-      k: () => hU,
-      n: () => EU,
-      o: () => CU
+  42052: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => us,
+      g: () => Rs,
+      j: () => es,
+      k: () => bs,
+      o: () => Ws,
+      q: () => ps
     });
-    var tU = FU(371),
-      aU = FU(42122),
-      gU = FU(4552),
-      pU = FU(4561),
-      nU = FU(42110),
-      NU = FU(42118),
-      dU = FU(22),
-      AU = FU(112),
-      oU = FU(4742),
-      WU = FU(101),
-      KU = FU(139),
-      xU = FU(34),
-      LU = FU(349),
-      eU = FU(5589),
-      bU = FU(126);
-    const qU = {
+    var fs = xs(447),
+      Bs = xs(42069),
+      Gs = xs(4478),
+      Ys = xs(4483),
+      Xs = xs(42059),
+      rs = xs(42067),
+      Es = xs(16),
+      qs = xs(131),
+      Ns = xs(4630),
+      Ks = xs(117),
+      ws = xs(801),
+      Ls = xs(31),
+      Vs = xs(970),
+      Fs = xs(5436),
+      is = xs(791);
+    const Os = {
       no_adapter: "start_no_adapter",
       device: "device_failed"
     };
 
-    function CU(UU) {
-      var uU;
-      const FU = null !== (uU = AU.currentUrl.getSearchParam(UU)) && void 0 !== uU ? uU : xU.g.getItem(UU);
-      return null === FU || void 0 === FU || "" === FU ? null : "0" !== FU && "false" !== FU && !1 !== FU && 0 !== FU
+    function ps(ss) {
+      var ds;
+      const xs = null !== (ds = qs.currentUrl.getSearchParam(ss)) && void 0 !== ds ? ds : Ls.i.getItem(ss);
+      return null === xs || void 0 === xs || "" === xs ? null : "0" !== xs && "false" !== xs && !1 !== xs && 0 !== xs
     }
-    async function vU(UU, uU) {
-      (0, gU.z)(null);
-      const FU = (0, pU.n)((0, pU.m)(uU.useWebGpu, !0));
-      (0, WU.setWebGpuRequested)("lite" === FU.requested && (0, WU.getWebGpuSupported)());
-      const nU = (0, pU.e)(FU.source);
-      null !== nU && console.info(`Renderer: ${FU.requested} from ${nU}`), null !== FU.fallbackReason && console.warn(`Renderer: ${FU.fallbackReason}`);
-      let AU = FU.fallbackReason;
-      if ("webgl2" !== FU.choice) {
-        const nU = await async function(UU, uU, FU, pU) {
-          const nU = await (0, WU.probeWebGpuAdapter)();
-          if ("usable" !== nU) return (0, WU.setWebGpuFallbackReason)(nU), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
-          if (FU && !0 !== xU.g.getItem(tU.sc)) {
-            if (!0 === xU.g.getItem(bU.L)) return (0, WU.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), bU.e;
-            if (!uU.packForcesWebGpu && !0 === xU.g.getItem(bU.G)) return (0, WU.setWebGpuFallbackReason)(bU.b), console.info("The WebGPU adapter is a ChromeOS Intel gen-11 GPU, whose WebGPU can flash, rendering with WebGL."), bU.d;
-            if (await (0, LU.n)(), (0, LU.g)()) return (0, WU.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), LU.c
+    async function us(ss, ds) {
+      (0, Gs.A)(null);
+      const xs = (0, Ys.o)((0, Ys.m)(ds.useWebGpu, !0));
+      (0, Ks.setWebGpuRequested)("lite" === xs.requested && (0, Ks.getWebGpuSupported)());
+      const Xs = (0, Ys.f)(xs.source);
+      null !== Xs && console.info(`Renderer: ${xs.requested} from ${Xs}`), null !== xs.fallbackReason && console.warn(`Renderer: ${xs.fallbackReason}`);
+      let qs = xs.fallbackReason;
+      if ("webgl2" !== xs.choice) {
+        const Xs = await async function(ss, ds, xs, Ys) {
+          const Xs = await (0, Ks.probeWebGpuAdapter)();
+          if ("usable" !== Xs) return (0, Ks.setWebGpuFallbackReason)(Xs), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
+          if (xs && !0 !== Ls.i.getItem(fs.Kc)) {
+            if (!0 === Ls.i.getItem(is.V)) return (0, Ks.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), is.m;
+            if (!ds.packForcesWebGpu && !0 === Ls.i.getItem(is.N)) return (0, Ks.setWebGpuFallbackReason)(is.e), console.info("The WebGPU adapter is a ChromeOS Intel gen-11 GPU, whose WebGPU can flash, rendering with WebGL."), is.i;
+            if (await (0, Vs.i)(), (0, Vs.d)()) return (0, Ks.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), Vs.b
           }
-          let AU = "load_failed";
+          let qs = "load_failed";
           try {
             const {
-              create: FU
-            } = await (0, gU.q)(pU).load();
-            AU = "start_failed";
-            const tU = dU.d.antiAliasingOnWebGpuAdapter((0, KU.h)()),
-              aU = (0, NU.e)(UU),
-              nU = (0, NU.d)(aU, {
-                size: UU => (0, oU.o)(aU, UU)
+              create: xs
+            } = await (0, Gs.q)(Ys).load();
+            qs = "start_failed";
+            const fs = Es.c.antiAliasingOnWebGpuAdapter((0, ws.m)()),
+              Bs = (0, rs.f)(ss),
+              Xs = (0, rs.d)(Bs, {
+                size: ss => (0, Ns.i)(Bs, ss)
               });
-            return await FU(UU, {
-              Qm: tU,
-              sceneDepth: uU.sceneDepth,
-              sunShadow: uU.sunShadow,
-              bufferSize: nU
+            return await xs(ss, {
+              i4: fs,
+              sceneDepth: ds.sceneDepth,
+              sunShadow: ds.sunShadow,
+              bufferSize: Xs
             })
-          } catch (eU) {
-            const UU = (0, aU.c)(eU);
-            (0, WU.setWebGpuFallbackReason)(UU ? qU[UU] : AU);
-            const uU = null === eU || void 0 === eU ? void 0 : eU.fallbackReason;
-            return "string" === typeof uU ? (console.warn(`Lite could not start, falling back to WebGL: ${String(eU)}`), uU) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", eU), "it failed to start (see the console)")
+          } catch (Fs) {
+            const ss = (0, Bs.b)(Fs);
+            (0, Ks.setWebGpuFallbackReason)(ss ? Os[ss] : qs);
+            const ds = null === Fs || void 0 === Fs ? void 0 : Fs.fallbackReason;
+            return "string" === typeof ds ? (console.warn(`Lite could not start, falling back to WebGL: ${String(Fs)}`), ds) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", Fs), "it failed to start (see the console)")
           }
-        }(UU, uU, "setting" === FU.source, FU.choice);
-        if ("lite" === FU.choice && xU.g.setItem(bU.u, "string" === typeof nU), "string" !== typeof nU) return dU.d.followGameGpu((0, KU.h)(), nU.sampleCount > 1), (0, WU.setWebGpuFallbackReason)("none"), (0, pU.q)(FU), (0, gU.z)(nU), {
-          lite: nU
+        }(ss, ds, "setting" === xs.source, xs.choice);
+        if ("lite" === xs.choice && Ls.i.setItem(is.G, "string" === typeof Xs), "string" !== typeof Xs) return Es.c.followGameGpu((0, ws.m)(), Xs.sampleCount > 1), (0, Ks.setWebGpuFallbackReason)("none"), (0, Ys.r)(xs), (0, Gs.A)(Xs), {
+          lite: Xs
         };
-        AU = (0, pU.b)(FU.choice, [nU]), UU.replaceWith(UU.cloneNode(!1))
-      } else "lite" === FU.requested ? (0, WU.setWebGpuFallbackReason)("load_failed") : "default" === FU.source && uU.webGpuDefaultOffReason ? (0, WU.setWebGpuFallbackReason)(uU.webGpuDefaultOffReason) : (0, WU.setWebGpuFallbackReason)("not_requested");
-      return (0, pU.q)({
-        ...FU,
+        qs = (0, Ys.e)(xs.choice, [Xs]), ss.replaceWith(ss.cloneNode(!1))
+      } else "lite" === xs.requested ? (0, Ks.setWebGpuFallbackReason)("load_failed") : "default" === xs.source && ds.webGpuDefaultOffReason ? (0, Ks.setWebGpuFallbackReason)(ds.webGpuDefaultOffReason) : (0, Ks.setWebGpuFallbackReason)("not_requested");
+      return (0, Ys.r)({
+        ...xs,
         choice: "webgl2",
-        fallbackReason: AU
-      }), dU.d.followGameGpu(null), {
+        fallbackReason: qs
+      }), Es.c.followGameGpu(null), {
         lite: null
       }
     }
 
-    function iU() {
-      return Promise.all([FU.e(316), FU.e(317), FU.e(314), FU.e(324), FU.e(318), FU.e(323), FU.e(321), FU.e(313), FU.e(326), FU.e(341), FU.e(325), FU.e(319), FU.e(320), FU.e(303), FU.e(0)]).then((() => FU(56642)))
+    function gs() {
+      return Promise.all([xs.e(316), xs.e(317), xs.e(314), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(326), xs.e(341), xs.e(325), xs.e(319), xs.e(320), xs.e(303), xs.e(0)]).then((() => xs(56452)))
     }
-    async function sU() {
-      return (await iU()).createSceneParticleSystem
+    async function es() {
+      return (await gs()).createSceneParticleSystem
     }
-    async function GU() {
-      Promise.all([FU.e(316), FU.e(657)]).then((() => FU(56716))).then((UU => {
-        UU.installImageBitmapTextureLoader()
+    async function Rs() {
+      Promise.all([xs.e(316), xs.e(657)]).then((() => xs(56540))).then((ss => {
+        ss.installImageBitmapTextureLoader()
       })).catch((() => {}));
-      const [UU, uU] = await Promise.all([iU(), Promise.all([FU.e(316), FU.e(317), FU.e(314), FU.e(324), FU.e(318), FU.e(323), FU.e(321), FU.e(313), FU.e(326), FU.e(341), FU.e(325), FU.e(319), FU.e(320), FU.e(303), FU.e(0)]).then((() => FU(56730))), Promise.all([FU.e(316), FU.e(317), FU.e(314), FU.e(324), FU.e(318), FU.e(323), FU.e(321), FU.e(313), FU.e(326), FU.e(341), FU.e(325), FU.e(319), FU.e(320), FU.e(303), FU.e(0)]).then((() => FU(44887)))]);
-      return (0, nU.e)(uU.SkyMaterial), UU.default
+      const [ss, ds] = await Promise.all([gs(), Promise.all([xs.e(316), xs.e(317), xs.e(314), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(326), xs.e(341), xs.e(325), xs.e(319), xs.e(320), xs.e(303), xs.e(0)]).then((() => xs(56554))), Promise.all([xs.e(316), xs.e(317), xs.e(314), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(326), xs.e(341), xs.e(325), xs.e(319), xs.e(320), xs.e(303), xs.e(0)]).then((() => xs(44847)))]);
+      return (0, Xs.h)(ds.SkyMaterial), ss.default
     }
 
-    function PU(UU) {
-      return "lite" === (0, pU.n)((0, pU.m)(UU, !1)).choice && (0, WU.getWebGpuSupported)() && !xU.g.getItem(bU.u)
+    function Ss(ss) {
+      return "lite" === (0, Ys.o)((0, Ys.m)(ss, !1)).choice && (0, Ks.getWebGpuSupported)() && !Ls.i.getItem(is.G)
     }
 
-    function hU(UU) {
-      PU(UU) || GU().catch((UU => {
-        console.warn("Failed to prefetch noa's Babylon backend.", UU)
+    function bs(ss) {
+      Ss(ss) || Rs().catch((ss => {
+        console.warn("Failed to prefetch noa's Babylon backend.", ss)
       }))
     }
 
-    function EU(UU) {
-      (0, eU.g)((() => {
-        PU(UU) ? (0, gU.m)().load().catch((UU => {
-          console.warn("Failed to prefetch the Lite renderer.", UU)
-        })) : hU(UU)
+    function Ws(ss) {
+      (0, Fs.h)((() => {
+        Ss(ss) ? (0, Gs.m)().load().catch((ss => {
+          console.warn("Failed to prefetch the Lite renderer.", ss)
+        })) : bs(ss)
       }))
     }
   },
-  42118: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => nU,
-      e: () => pU
+  42067: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Xs,
+      f: () => Ys
     });
-    var tU = FU(22),
-      aU = FU(36663),
-      gU = FU(4742);
+    var fs = xs(16),
+      Bs = xs(36572),
+      Gs = xs(4630);
 
-    function pU(UU) {
-      var uU;
-      return null !== (uU = UU.parentElement) && void 0 !== uU ? uU : UU
+    function Ys(ss) {
+      var ds;
+      return null !== (ds = ss.parentElement) && void 0 !== ds ? ds : ss
     }
 
-    function nU(UU, uU) {
-      if (UU.clientWidth <= 0 || UU.clientHeight <= 0 || aU.d.isHeld()) return null;
-      const FU = (0, gU.r)(),
-        [pU, nU] = uU.size(FU);
-      return (0, gU.v)(pU, nU, FU, tU.d.get("clientEscMenuOptions").pixelScale)
+    function Xs(ss, ds) {
+      if (ss.clientWidth <= 0 || ss.clientHeight <= 0 || Bs.d.isHeld()) return null;
+      const xs = (0, Gs.j)(),
+        [Ys, Xs] = ds.size(xs);
+      return (0, Gs.m)(Ys, Xs, xs, fs.c.get("clientEscMenuOptions").pixelScale)
     }
   },
-  42261: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => tU,
-      d: () => aU
+  42198: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs,
+      i: () => Bs
     });
-    const tU = 2.2;
+    const fs = 2.2;
 
-    function aU(UU) {
-      let uU = 0;
-      return UU > 5 && (uU = .12 * Math.min(UU - 5, 15), UU > 20 && (uU += .01 * (UU - 20))), 1.4 + uU
+    function Bs(ss) {
+      let ds = 0;
+      return ss > 5 && (ds = .12 * Math.min(ss - 5, 15), ss > 20 && (ds += .01 * (ss - 20))), 1.4 + ds
     }
   },
-  42243: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => nU,
-      f: () => NU,
-      h: () => pU,
-      l: () => eU,
-      o: () => xU,
-      q: () => dU,
-      r: () => oU,
-      v: () => AU,
-      x: () => LU
+  42182: (ss, ds, xs) => {
+    xs.d(ds, {
+      A: () => Ns,
+      D: () => qs,
+      G: () => Vs,
+      e: () => Xs,
+      i: () => rs,
+      m: () => Ys,
+      p: () => Fs,
+      s: () => Ls,
+      w: () => Es
     });
-    var tU = FU(40392),
-      aU = FU(40684),
-      gU = FU(42249);
-    const pU = 0,
-      nU = 1,
-      NU = 18;
+    var fs = xs(40271),
+      Bs = xs(40546),
+      Gs = xs(42189);
+    const Ys = 0,
+      Xs = 1,
+      rs = 18;
 
-    function dU(UU) {
-      return !1 !== UU && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
+    function Es(ss) {
+      return !1 !== ss && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
     }
 
-    function AU(UU, uU) {
-      return null !== UU && void 0 !== UU ? UU : uU
+    function qs(ss, ds) {
+      return null !== ss && void 0 !== ss ? ss : ds
     }
 
-    function oU(UU, uU, FU) {
-      return uU && !FU ? Math.max(1, UU / NU) : 1
+    function Ns(ss, ds, xs) {
+      return ds && !xs ? Math.max(1, ss / rs) : 1
     }
-    const WU = new WeakMap,
-      KU = [0, 0, 0];
+    const Ks = new WeakMap,
+      ws = [0, 0, 0];
 
-    function xU(UU) {
-      const uU = UU.camera,
-        FU = Math.min(uU.PUU, uU.jUU),
-        tU = 0 !== FU ? uU.MUU() : UU.Gy.sUU(uU.vUU).XUU,
-        aU = FU * UU.bloxd.fUU(UU.pY),
-        pU = uU.VUU();
-      for (let gU = 0; gU < 3; gU++) KU[gU] = tU[gU] - pU[gU] * aU;
-      return (0, gU.e)(uU, uU.heading, uU.pitch, 0 !== FU, UU.Io.puU().nuU, KU), KU
+    function Ls(ss) {
+      const ds = ss.camera,
+        xs = Math.min(ds.Rjs, ds.Ajs),
+        fs = 0 !== xs ? ds.kjs() : ss.uH.gjs(ds.pjs).Pjs,
+        Bs = xs * ss.bloxd.hjs(ss.I5),
+        Ys = ds.Yds();
+      for (let Gs = 0; Gs < 3; Gs++) ws[Gs] = fs[Gs] - Ys[Gs] * Bs;
+      return (0, Gs.d)(ds, ds.heading, ds.pitch, 0 !== xs, ss.CE.Lds().Vds, ws), ws
     }
 
-    function LU(UU, uU, FU, aU) {
-      const gU = UU.Gy.daU(FU),
-        pU = gU.offset;
-      pU[0] = pU[1] = pU[2] = 0;
-      const nU = UU.Gy.daU(uU);
-      if (aU || !nU || !gU.mesh.isEnabled() || !gU.mesh.isVisible) return 1;
-      const NU = UU.Gy.sUU(FU).XUU,
-        dU = xU(UU),
-        AU = UU.camera.VUU(),
-        oU = dU[0] - NU[0],
-        KU = dU[1] - NU[1],
-        LU = dU[2] - NU[2];
-      if (-(AU[0] * oU + AU[1] * KU + AU[2] * LU) <= 0 || Math.hypot(oU, KU, LU) < .1) return 1;
-      const eU = UU.Io.vY().getFrameId();
-      let bU = WU.get(nU);
-      if (bU || (bU = {
+    function Vs(ss, ds, xs, Bs) {
+      const Gs = ss.uH.RJs(xs),
+        Ys = Gs.offset;
+      Ys[0] = Ys[1] = Ys[2] = 0;
+      const Xs = ss.uH.RJs(ds);
+      if (Bs || !Xs || !Gs.mesh.isEnabled() || !Gs.mesh.isVisible) return 1;
+      const rs = ss.uH.gjs(xs).Pjs,
+        Es = Ls(ss),
+        qs = ss.camera.Yds(),
+        Ns = Es[0] - rs[0],
+        ws = Es[1] - rs[1],
+        Vs = Es[2] - rs[2];
+      if (-(qs[0] * Ns + qs[1] * ws + qs[2] * Vs) <= 0 || Math.hypot(Ns, ws, Vs) < .1) return 1;
+      const Fs = ss.CE.x_().getFrameId();
+      let is = Ks.get(Xs);
+      if (is || (is = {
           frame: -1,
-          minimum: new tU.tL,
-          maximum: new tU.tL,
+          minimum: new fs.kK,
+          maximum: new fs.kK,
           valid: !1
-        }, WU.set(nU, bU)), bU.frame !== eU)
-        if (bU.frame = eU, nU.sgU) bU.valid = UU.Io.ZY.getObjectBounds(nU.rY, bU.minimum, bU.maximum);
+        }, Ks.set(Xs, is)), is.frame !== Fs)
+        if (is.frame = Fs, Xs.zBs) is.valid = ss.CE.B_.getObjectBounds(Xs.Y_, is.minimum, is.maximum);
         else {
-          bU.minimum.xFU(1 / 0), bU.maximum.xFU(-1 / 0), bU.valid = !1;
-          const UU = [nU.mesh, ...nU.mesh.getChildMeshes(!1)];
-          for (const uU of UU) {
-            if (!("getTotalVertices" in uU) || !uU.isEnabled() || !uU.isVisible || !uU.getTotalVertices()) continue;
-            uU.computeWorldMatrix();
-            const UU = uU.nD().boundingBox;
-            bU.minimum.minimizeInPlace(UU.minimumWorld), bU.maximum.maximizeInPlace(UU.maximumWorld), bU.valid = !0
+          is.minimum.vxs(1 / 0), is.maximum.vxs(-1 / 0), is.valid = !1;
+          const ss = [Xs.mesh, ...Xs.mesh.getChildMeshes(!1)];
+          for (const ds of ss) {
+            if (!("getTotalVertices" in ds) || !ds.isEnabled() || !ds.isVisible || !ds.getTotalVertices()) continue;
+            ds.computeWorldMatrix();
+            const ss = ds.A_().boundingBox;
+            is.minimum.minimizeInPlace(ss.minimumWorld), is.maximum.maximizeInPlace(ss.maximumWorld), is.valid = !0
           }
-        } if (!bU.valid) return 1;
-      const qU = function(UU, uU, FU, tU, aU) {
-        const gU = uU[0] - UU[0],
-          pU = uU[1] - UU[1],
-          nU = uU[2] - UU[2],
-          NU = Math.hypot(gU, pU, nU),
-          dU = -(aU[0] * gU + aU[1] * pU + aU[2] * nU);
-        if (NU < .1 || dU <= 0) return 0;
-        const AU = (Math.abs(aU[0]) * (tU.x - FU.x) + Math.abs(aU[1]) * (tU.y - FU.y) + Math.abs(aU[2]) * (tU.z - FU.z)) / 2,
-          oU = -(aU[0] * ((FU.x + tU.x) / 2 - UU[0]) + aU[1] * ((FU.y + tU.y) / 2 - UU[1]) + aU[2] * ((FU.z + tU.z) / 2 - UU[2]));
-        return Math.max(0, Math.min((oU + AU + .01) / dU, 2 * AU / dU, 1 - .1 / dU))
-      }(NU, dU, bU.minimum, bU.maximum, UU.camera.VUU());
-      for (let tU = 0; tU < 3; tU++) pU[tU] = (dU[tU] - NU[tU]) * qU;
-      return 1 - qU
+        } if (!is.valid) return 1;
+      const Os = function(ss, ds, xs, fs, Bs) {
+        const Gs = ds[0] - ss[0],
+          Ys = ds[1] - ss[1],
+          Xs = ds[2] - ss[2],
+          rs = Math.hypot(Gs, Ys, Xs),
+          Es = -(Bs[0] * Gs + Bs[1] * Ys + Bs[2] * Xs);
+        if (rs < .1 || Es <= 0) return 0;
+        const qs = (Math.abs(Bs[0]) * (fs.x - xs.x) + Math.abs(Bs[1]) * (fs.y - xs.y) + Math.abs(Bs[2]) * (fs.z - xs.z)) / 2,
+          Ns = -(Bs[0] * ((xs.x + fs.x) / 2 - ss[0]) + Bs[1] * ((xs.y + fs.y) / 2 - ss[1]) + Bs[2] * ((xs.z + fs.z) / 2 - ss[2]));
+        return Math.max(0, Math.min((Ns + qs + .01) / Es, 2 * qs / Es, 1 - .1 / Es))
+      }(rs, Es, is.minimum, is.maximum, ss.camera.Yds());
+      for (let fs = 0; fs < 3; fs++) Ys[fs] = (Es[fs] - rs[fs]) * Os;
+      return 1 - Os
     }
 
-    function eU(UU, uU) {
+    function Fs(ss, ds) {
       const {
-        mesh: FU,
-        offset: tU
-      } = UU.Gy.daU(uU), gU = UU.Gy.sUU(uU).XUU, pU = gU[0] + tU[0], nU = gU[1] + tU[1], NU = gU[2] + tU[2];
-      (0, aU.q)(FU, pU, nU, NU)
+        mesh: xs,
+        offset: fs
+      } = ss.uH.RJs(ds), Gs = ss.uH.gjs(ds).Pjs, Ys = Gs[0] + fs[0], Xs = Gs[1] + fs[1], rs = Gs[2] + fs[2];
+      (0, Bs.s)(xs, Ys, Xs, rs)
     }
   },
-  42171: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => WU
+  42119: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ks
     });
-    var tU = FU(40523),
-      aU = FU(40642),
-      gU = FU(40632),
-      pU = FU(40546),
-      nU = FU(40530);
+    var fs = xs(40404),
+      Bs = xs(40511),
+      Gs = xs(40494),
+      Ys = xs(40418),
+      Xs = xs(40406);
 
-    function NU(UU) {
-      return `\n\t\t\t\t${(0,nU.w)(UU,"mat2","rotate",[{name:"ang",type:"float"}],`\
+    function rs(ss) {
+      return `\n\t\t\t\t${(0,Xs.A)(ss,"mat2","rotate",[{name:"ang",type:"float"}],`\
       n\ t\ t\ t\ t\ t$ {
-        (0, nU.A)(UU, "float", "s", "sin(ang)")
+        (0, Xs.C)(ss, "float", "s", "sin(ang)")
       }\
       n\ t\ t\ t\ t\ t$ {
-        (0, nU.A)(UU, "float", "c", "cos(ang)")
+        (0, Xs.C)(ss, "float", "c", "cos(ang)")
       }\
       n\ t\ t\ t\ t\ treturn $ {
-        (0, nU.o)(UU, "mat2", "c", "s", "-s", "c")
+        (0, Xs.o)(ss, "mat2", "c", "s", "-s", "c")
       };\
       n\ t\ t\ t\ t`)}\n\t\t\t`
     }
 
-    function dU(UU, uU) {
-      let FU = (0, nU.zb)(UU, "skele" + (uU - 1));
-      for (let aU = uU - 2; aU >= 0; aU--) FU = (0, nU.rb)(UU, `boneIdx == ${aU}`, (0, nU.zb)(UU, `skele${aU}`), FU);
-      const tU = "bone.yz + rotate(bone.x) * pivot - pivot";
-      return `\n\t\t\t\t${(0,nU.A)(UU,"int","boneIdx",(0,nU.ub)(UU,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,nU.A)(UU,"vec3","bone",FU)}\n\t\t\t\t${(0,nU.A)(UU,"vec2","pivot",(0,nU.o)(UU,"vec2","0.0",`${(0,nU.Fb)(UU,"position")}.z`))}\n\t\t\t\t${(0,nU.$)(UU)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${tU}));`:`positionUpdated.yz += ${tU};`}\n\t\t`
+    function Es(ss, ds) {
+      let xs = (0, Xs.xb)(ss, "skele" + (ds - 1));
+      for (let Bs = ds - 2; Bs >= 0; Bs--) xs = (0, Xs.lb)(ss, `boneIdx == ${Bs}`, (0, Xs.xb)(ss, `skele${Bs}`), xs);
+      const fs = "bone.yz + rotate(bone.x) * pivot - pivot";
+      return `\n\t\t\t\t${(0,Xs.C)(ss,"int","boneIdx",(0,Xs.sb)(ss,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,Xs.C)(ss,"vec3","bone",xs)}\n\t\t\t\t${(0,Xs.C)(ss,"vec2","pivot",(0,Xs.o)(ss,"vec2","0.0",`${(0,Xs.Gb)(ss,"position")}.z`))}\n\t\t\t\t${(0,Xs.V)(ss)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${fs}));`:`positionUpdated.yz += ${fs};`}\n\t\t`
     }
 
-    function AU(UU) {
-      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,nU.o)(UU,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
+    function qs(ss) {
+      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,Xs.o)(ss,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
     }
-    const oU = {
+    const Ns = {
         x: 0,
         y: 0,
         z: 0,
-        Ao(UU, uU) {
-          return this.x = UU[uU], this.y = UU[uU + 1], this.z = UU[uU + 2], this
+        NE(ss, ds) {
+          return this.x = ss[ds], this.y = ss[ds + 1], this.z = ss[ds + 2], this
         }
       },
-      WU = {
+      Ks = {
         name: "Cape",
         className: "CapeMaterialPlugin",
         priority: 200,
-        defines: (UU, uU) => ({
-          ...(0, tU.c)("CAPE"),
-          BLOXD_CAPE_BONES: `${UU}`,
-          BLOXD_CAPE_MAX_Y: (0, aU.ub)(uU)
+        defines: (ss, ds) => ({
+          ...(0, fs.d)("CAPE"),
+          BLOXD_CAPE_BONES: `${ss}`,
+          BLOXD_CAPE_MAX_Y: (0, Bs.tb)(ds)
         }),
-        getUniforms(UU) {
-          return (0, gU.c)(function(UU) {
-            const uU = [];
-            for (let FU = 0; FU < UU; FU++) uU.push({
-              name: `skele${FU}`,
+        getUniforms(ss) {
+          return (0, Gs.b)(function(ss) {
+            const ds = [];
+            for (let xs = 0; xs < ss; xs++) ds.push({
+              name: `skele${xs}`,
               type: "highp vec3"
             });
-            return uU
-          }(this.skeleLen), "vertex", UU)
+            return ds
+          }(this.skeleLen), "vertex", ss)
         },
-        bind(UU) {
-          for (let uU = 0; uU < this.skeleLen; uU++) UU.updateVector3(`skele${uU}`, oU.Ao(this.skele, 3 * uU))
+        bind(ss) {
+          for (let ds = 0; ds < this.skeleLen; ds++) ss.updateVector3(`skele${ds}`, Ns.NE(this.skele, 3 * ds))
         },
         uniformsVersion() {
           return this.bonesVersion
         },
-        getCustomCode(UU, uU) {
-          return "vertex" !== UU ? null : {
-            CUSTOM_VERTEX_DEFINITIONS: NU(uU),
-            CUSTOM_VERTEX_UPDATE_POSITION: dU(uU, this.skeleLen),
-            CUSTOM_VERTEX_UPDATE_NORMAL: AU(uU)
+        getCustomCode(ss, ds) {
+          return "vertex" !== ss ? null : {
+            CUSTOM_VERTEX_DEFINITIONS: rs(ds),
+            CUSTOM_VERTEX_UPDATE_POSITION: Es(ds, this.skeleLen),
+            CUSTOM_VERTEX_UPDATE_NORMAL: qs(ds)
           }
         }
       };
-    (0, pU.k)(WU)
+    (0, Ys.i)(Ks)
   },
-  42059: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => AU,
-      i: () => oU
+  42016: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => qs,
+      e: () => Ns
     });
-    var tU = FU(40523),
-      aU = FU(40632),
-      gU = FU(40530),
-      pU = FU(40546);
-    const nU = "bloxdTextLodBias",
-      NU = [{
-        name: nU,
+    var fs = xs(40404),
+      Bs = xs(40494),
+      Gs = xs(40406),
+      Ys = xs(40418);
+    const Xs = "bloxdTextLodBias",
+      rs = [{
+        name: Xs,
         type: "float"
       }],
-      dU = "bloxdTextSample",
-      AU = {
+      Es = "bloxdTextSample",
+      qs = {
         planes: -.5,
         boards: -.5
       },
-      oU = {
+      Ns = {
         name: "TextSampler",
         className: "TextSamplerMaterialPlugin",
         priority: 60,
-        defines: () => (0, tU.c)("TEXT_SAMPLER"),
-        getUniforms: UU => (0, aU.c)(NU, "fragment", UU),
-        bind(UU) {
-          UU.updateFloat(nU, this.lodBias)
+        defines: () => (0, fs.d)("TEXT_SAMPLER"),
+        getUniforms: ss => (0, Bs.b)(rs, "fragment", ss),
+        bind(ss) {
+          ss.updateFloat(Xs, this.lodBias)
         },
         uniformsVersion: () => 0,
-        getCustomCode(UU, uU) {
-          if ("fragment" !== UU) return null;
-          const FU = (0, gU.F)(uU, `vec4 ${dU}(sampler2D s, vec2 uv, float bias)`, `fn ${dU}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
-            tU = (0, gU.F)(uU, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
-            aU = `${(0,gU.T)(uU,"vDiffuseUV")} + uvOffset`,
-            pU = (0, gU.F)(uU, `${dU}(diffuseSampler, ${aU}, ${(0,gU.zb)(uU,nU)})`, `${dU}(diffuseSampler, diffuseSamplerSampler, ${aU}, ${(0,gU.zb)(uU,nU)})`);
+        getCustomCode(ss, ds) {
+          if ("fragment" !== ss) return null;
+          const xs = (0, Gs.K)(ds, `vec4 ${Es}(sampler2D s, vec2 uv, float bias)`, `fn ${Es}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
+            fs = (0, Gs.K)(ds, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
+            Bs = `${(0,Gs.R)(ds,"vDiffuseUV")} + uvOffset`,
+            Ys = (0, Gs.K)(ds, `${Es}(diffuseSampler, ${Bs}, ${(0,Gs.xb)(ds,Xs)})`, `${Es}(diffuseSampler, diffuseSamplerSampler, ${Bs}, ${(0,Gs.xb)(ds,Xs)})`);
           return {
-            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${FU} {\n\t\t\t\t\t${(0,gU.A)(uU,"vec4","texel",tU)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,gU.o)(uU,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,gU.o)(uU,"vec3","0.0")}, ${(0,gU.o)(uU,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
-            [(0, gU.B)(uU)]: `baseColor = ${pU};`
+            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${xs} {\n\t\t\t\t\t${(0,Gs.C)(ds,"vec4","texel",fs)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,Gs.o)(ds,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,Gs.o)(ds,"vec3","0.0")}, ${(0,Gs.o)(ds,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
+            [(0, Gs.E)(ds)]: `baseColor = ${Ys};`
           }
         }
       };
-    (0, pU.k)(oU)
+    (0, Ys.i)(Ns)
   },
-  42110: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => dU,
-      e: () => nU,
-      g: () => NU
+  42059: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Es,
+      h: () => Xs,
+      j: () => rs
     });
-    var tU = FU(40676),
-      aU = FU(40563);
-    const gU = new Set;
-    let pU = null;
+    var fs = xs(40542),
+      Bs = xs(40434);
+    const Gs = new Set;
+    let Ys = null;
 
-    function nU(UU) {
-      pU = UU
+    function Xs(ss) {
+      Ys = ss
     }
 
-    function NU(UU) {
-      if (!pU) throw new Error("No SkyMaterial: WebGL2's backend installs it");
-      return new pU("sky", UU)
+    function rs(ss) {
+      if (!Ys) throw new Error("No SkyMaterial: WebGL2's backend installs it");
+      return new Ys("sky", ss)
     }
 
-    function dU(UU, uU, FU) {
-      if (!(0, tU.f)(UU)) return void UU.material.forceCompilation(UU, uU);
-      const pU = () => {
-        if (UU.uZ()) return void gU.delete(UU);
-        const tU = (0, aU.jb)(UU.material);
-        if (![null === tU || void 0 === tU ? void 0 : tU.diffuseTexture, null === tU || void 0 === tU ? void 0 : tU.opacityTexture, null === tU || void 0 === tU ? void 0 : tU.emissiveTexture, null === tU || void 0 === tU ? void 0 : tU.reflectionTexture].every((UU => !UU || FU.prepareTexture(UU)))) return gU.add(UU), void setTimeout(pU, 16);
-        gU.delete(UU), uU()
+    function Es(ss, ds, xs) {
+      if (!(0, fs.h)(ss)) return void ss.material.forceCompilation(ss, ds);
+      const Ys = () => {
+        if (ss.vy()) return void Gs.delete(ss);
+        const fs = (0, Bs.jb)(ss.material);
+        if (![null === fs || void 0 === fs ? void 0 : fs.diffuseTexture, null === fs || void 0 === fs ? void 0 : fs.opacityTexture, null === fs || void 0 === fs ? void 0 : fs.emissiveTexture, null === fs || void 0 === fs ? void 0 : fs.reflectionTexture].every((ss => !ss || xs.prepareTexture(ss)))) return Gs.add(ss), void setTimeout(Ys, 16);
+        Gs.delete(ss), ds()
       };
-      pU()
+      Ys()
     }
   },
-  42235: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => XU,
-      f: () => Uu,
-      j: () => OU,
-      l: () => Wu,
-      o: () => Nu,
-      q: () => nu,
-      t: () => lU,
-      w: () => VU,
-      x: () => TU,
-      y: () => gu,
-      B: () => Ku
+  42176: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => ms,
+      g: () => dj,
+      k: () => Ps,
+      o: () => Kj,
+      p: () => rj,
+      r: () => Xj,
+      t: () => ks,
+      u: () => sj,
+      w: () => ns,
+      z: () => Gj,
+      A: () => wj
     });
-    var tU = FU(1424),
-      aU = FU(1498),
-      gU = FU(371),
-      pU = FU(703),
-      nU = FU(2565),
-      NU = FU(1717),
-      dU = FU(5989),
-      AU = FU(6011),
-      oU = FU(2841),
-      WU = FU(40584),
-      KU = FU(40577),
-      xU = FU(41226),
-      LU = FU(40841),
-      eU = FU(40713),
-      bU = FU(40504),
-      qU = FU(42243),
-      CU = FU(41258),
-      vU = FU(42051),
-      iU = FU(40551),
-      sU = FU(40652),
-      GU = FU(721),
-      PU = FU(1512),
-      hU = FU(2406),
-      EU = FU(5147),
-      yU = FU(5144),
-      cU = FU(2371),
-      zU = FU(22),
-      JU = FU(10820),
-      SU = FU(5968),
-      ZU = FU(5995),
-      jU = FU(5998);
+    var fs = xs(1418),
+      Bs = xs(1477),
+      Gs = xs(447),
+      Ys = xs(721),
+      Xs = xs(2524),
+      rs = xs(1693),
+      Es = xs(5875),
+      qs = xs(5900),
+      Ns = xs(2807),
+      Ks = xs(40455),
+      ws = xs(40451),
+      Ls = xs(41142),
+      Vs = xs(40737),
+      Fs = xs(40579),
+      is = xs(40380),
+      Os = xs(42182),
+      ps = xs(41178),
+      us = xs(42011),
+      gs = xs(40422),
+      es = xs(40522),
+      Rs = xs(744),
+      Ss = xs(1492),
+      bs = xs(2371),
+      Ws = xs(5051),
+      cs = xs(5046),
+      Hs = xs(2330),
+      vs = xs(16),
+      Us = xs(10876),
+      Ts = xs(5848),
+      ys = xs(5881),
+      Zs = xs(5885);
 
-    function QU(UU, uU, FU, tU, aU, gU, pU, nU) {
-      for (const NU of [-1, 1])
-        for (const gU of [-1, 1]) rU(UU, uU, FU + nU * NU, tU + nU * gU, aU, pU);
-      rU(UU, uU, FU, tU, aU, gU)
+    function Cs(ss, ds, xs, fs, Bs, Gs, Ys, Xs) {
+      for (const rs of [-1, 1])
+        for (const Gs of [-1, 1]) As(ss, ds, xs + Xs * rs, fs + Xs * Gs, Bs, Ys);
+      As(ss, ds, xs, fs, Bs, Gs)
     }
 
-    function rU(UU, uU, FU, tU, aU, gU) {
-      UU.save(), UU.translate(FU, tU), UU.scale(aU, aU), UU.fillStyle = gU, UU.fill(uU), UU.restore()
+    function As(ss, ds, xs, fs, Bs, Gs) {
+      ss.save(), ss.translate(xs, fs), ss.scale(Bs, Bs), ss.fillStyle = Gs, ss.fill(ds), ss.restore()
     }
-    var IU = FU(39134),
-      kU = FU(39141);
-    const BU = Object.create(null),
-      MU = Object.create(null),
-      XU = {
+    var zs = xs(38980),
+      as = xs(38990);
+    const ls = Object.create(null),
+      os = Object.create(null),
+      ms = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -834,368 +858,368 @@ export const modules = {
         ANIMATE_IN_DELAY: 40,
         EFFECT_ICON_SIZE: 70
       },
-      RU = {
-        text: UU => `bolder ${UU}px 'Jetbrains Mono'`
+      Is = {
+        text: ss => `bolder ${ss}px 'Jetbrains Mono'`
       },
-      fU = 41;
+      Qs = 41;
 
-    function lU(UU, uU) {
-      return UU.flatMap((UU => {
-        var FU;
-        if ("object" === typeof UU && "chatTag" in UU) return [UU];
-        if (HU(UU)) return [UU];
-        if ((0, gU.Jb)(UU)) return [{
+    function ks(ss, ds) {
+      return ss.flatMap((ss => {
+        var xs;
+        if ("object" === typeof ss && "chatTag" in ss) return [ss];
+        if (Ms(ss)) return [ss];
+        if ((0, Gs.Qb)(ss)) return [{
           str: ""
         }];
-        if ((0, gU.Hb)(UU)) {
-          const FU = (0, JU.b)(UU.action);
-          if (FU) {
-            var pU;
-            const tU = UU.style;
+        if ((0, Gs.Nb)(ss)) {
+          const xs = (0, Us.d)(ss.action);
+          if (xs) {
+            var Ys;
+            const fs = ss.style;
             return [{
-              icon: (0, JU.c)(FU),
+              icon: (0, Us.e)(xs),
               style: {
-                fontSize: null !== (pU = null === tU || void 0 === tU ? void 0 : tU.fontSize) && void 0 !== pU ? pU : `${uU}px`,
-                opacity: null === tU || void 0 === tU ? void 0 : tU.opacity
+                fontSize: null !== (Ys = null === fs || void 0 === fs ? void 0 : fs.fontSize) && void 0 !== Ys ? Ys : `${ds}px`,
+                opacity: null === fs || void 0 === fs ? void 0 : fs.opacity
               }
             }]
           }
-          const tU = (0, cU.p)(UU.action, zU.d.get("isTouchScreen")),
-            aU = (0, cU.n)(UU.action);
-          null === tU && null === aU && console.warn(`No key binding found for action: ${UU.action}`), UU = {
-            str: null !== tU && void 0 !== tU ? tU : (0, cU.j)(aU),
-            style: UU.style
+          const fs = (0, Hs.u)(ss.action, vs.c.get("isTouchScreen")),
+            Bs = (0, Hs.t)(ss.action);
+          null === fs && null === Bs && console.warn(`No key binding found for action: ${ss.action}`), ss = {
+            str: null !== fs && void 0 !== fs ? fs : (0, Hs.q)(Bs),
+            style: ss.style
           }
         }
-        let nU;
-        return nU = "string" !== typeof UU && "str" in UU ? UU : {
-            str: UU
-          }, null !== (FU = nU.style) && void 0 !== FU && FU.fontSize ? nU.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : nU.style ? nU.style.fontSize = `${uU}px` : nU.style = {
-            fontSize: `${uU}px`
+        let Xs;
+        return Xs = "string" !== typeof ss && "str" in ss ? ss : {
+            str: ss
+          }, null !== (xs = Xs.style) && void 0 !== xs && xs.fontSize ? Xs.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : Xs.style ? Xs.style.fontSize = `${ds}px` : Xs.style = {
+            fontSize: `${ds}px`
           },
-          function(UU) {
-            if ("object" !== typeof UU.str || !("translationKey" in UU.str)) return [UU];
-            const uU = aU.h.get().getCurrentLanguageCode(),
-              FU = (0, tU.r)(UU.str.params, hU.b.shown),
-              gU = (0, tU.u)(uU, UU.str.translationKey, FU);
-            if (gU.every((UU => "string" === typeof UU))) return [UU];
-            return gU.map((uU => "string" === typeof uU ? {
-              str: uU,
-              style: UU.style
+          function(ss) {
+            if ("object" !== typeof ss.str || !("translationKey" in ss.str)) return [ss];
+            const ds = Bs.h.get().getCurrentLanguageCode(),
+              xs = (0, fs.t)(ss.str.params, bs.e.shown),
+              Gs = (0, fs.y)(ds, ss.str.translationKey, xs);
+            if (Gs.every((ss => "string" === typeof ss))) return [ss];
+            return Gs.map((ds => "string" === typeof ds ? {
+              str: ds,
+              style: ss.style
             } : {
-              icon: uU.icon,
+              icon: ds.icon,
               style: {
-                fontSize: UU.style.fontSize,
-                opacity: UU.style.opacity
+                fontSize: ss.style.fontSize,
+                opacity: ss.style.opacity
               }
             }))
-          }(nU)
+          }(Xs)
       }))
     }
 
-    function OU(UU) {
-      const uU = Object.keys(UU).length;
+    function Ps(ss) {
+      const ds = Object.keys(ss).length;
       return {
-        width: XU.EFFECT_ICON_SIZE * uU,
-        height: uU > 0 ? XU.EFFECT_ICON_SIZE : 0
+        width: ms.EFFECT_ICON_SIZE * ds,
+        height: ds > 0 ? ms.EFFECT_ICON_SIZE : 0
       }
     }
 
-    function TU(UU) {
-      return UU && void 0 !== UU.str
+    function ns(ss) {
+      return ss && void 0 !== ss.str
     }
 
-    function HU(UU) {
-      return UU && "object" === typeof UU && "icon" in UU && !("mainRGB" in UU)
+    function Ms(ss) {
+      return ss && "object" === typeof ss && "icon" in ss && !("mainRGB" in ss)
     }
 
-    function mU(UU) {
-      return UU && "object" === typeof UU && "mainRGB" in UU
+    function ts(ss) {
+      return ss && "object" === typeof ss && "mainRGB" in ss
     }
 
-    function wU(UU) {
-      var uU, FU;
-      const tU = null !== (uU = TU(UU) ? null === (FU = UU.style) || void 0 === FU ? void 0 : FU.fontSize : void 0) && void 0 !== uU ? uU : `${XU.DEFAULT_FONT_SIZE}px`;
-      return RU.text(Number(tU.replace("px", "")))
+    function hs(ss) {
+      var ds, xs;
+      const fs = null !== (ds = ns(ss) ? null === (xs = ss.style) || void 0 === xs ? void 0 : xs.fontSize : void 0) && void 0 !== ds ? ds : `${ms.DEFAULT_FONT_SIZE}px`;
+      return Is.text(Number(fs.replace("px", "")))
     }
 
-    function YU(UU) {
-      var uU;
-      const FU = null !== (uU = Object.hasOwn(kU.e, UU) ? kU.e[UU] : null) && void 0 !== uU ? uU : (0, NU.d)(UU, (0, NU.m)(UU));
-      return FU || console.warn(`Unknown rank icon "${UU}" \u2014 not in the bundled Font Awesome subset.`), FU
+    function Ds(ss) {
+      var ds;
+      const xs = null !== (ds = Object.hasOwn(as.e, ss) ? as.e[ss] : null) && void 0 !== ds ? ds : (0, rs.e)(ss, (0, rs.l)(ss));
+      return xs || console.warn(`Unknown rank icon "${ss}" \u2014 not in the bundled Font Awesome subset.`), xs
     }
 
-    function VU(UU) {
-      return mU(UU) ? "" : DU(UU)
+    function sj(ss) {
+      return ts(ss) ? "" : jj(ss)
     }
 
-    function DU(UU) {
-      if (!TU(UU)) return "";
-      if ("string" === typeof UU.str) return UU.str;
-      if ("translationKey" in UU.str) {
-        const uU = aU.h.get().getCurrentLanguageCode(),
-          FU = (0, tU.r)(UU.str.params, hU.b.shown);
-        return (0, tU.x)(uU, UU.str.translationKey, FU)
+    function jj(ss) {
+      if (!ns(ss)) return "";
+      if ("string" === typeof ss.str) return ss.str;
+      if ("translationKey" in ss.str) {
+        const ds = Bs.h.get().getCurrentLanguageCode(),
+          xs = (0, fs.t)(ss.str.params, bs.e.shown);
+        return (0, fs.B)(ds, ss.str.translationKey, xs)
       }
-      return "entityName" in UU.str ? (0, PU.g)(UU.str.entityName, hU.b.shown) : ""
+      return "entityName" in ss.str ? (0, Ss.e)(ss.str.entityName, bs.e.shown) : ""
     }
 
-    function Uu(UU, uU) {
-      if ((0, GU.Q)(UU) || 0 === UU.length) return {
+    function dj(ss, ds) {
+      if ((0, Rs.P)(ss) || 0 === ss.length) return {
         width: 0,
         height: 0,
         sizeCache: []
       };
-      let FU = 0;
-      for (const pU of UU) {
-        const UU = ou(pU);
-        FU = Math.max(FU, UU)
+      let xs = 0;
+      for (const Ys of ss) {
+        const ss = Nj(Ys);
+        xs = Math.max(xs, ss)
       }
-      const tU = FU + XU.VERTICAL_PADDING,
-        aU = [];
-      let gU = 0;
-      gU += tu(void 0, UU[0]);
-      for (let pU = 0; pU < UU.length; pU++) {
-        const FU = UU[pU],
-          tU = {
-            x: gU,
+      const fs = xs + ms.VERTICAL_PADDING,
+        Bs = [];
+      let Gs = 0;
+      Gs += Jj(void 0, ss[0]);
+      for (let Ys = 0; Ys < ss.length; Ys++) {
+        const xs = ss[Ys],
+          fs = {
+            x: Gs,
             width: 0
           };
-        gU += uu(FU, uU), gU += tu(FU, UU[pU + 1]), tU.width = gU - tU.x, aU.push(tU)
+        Gs += xj(xs, ds), Gs += Jj(xs, ss[Ys + 1]), fs.width = Gs - fs.x, Bs.push(fs)
       }
       return {
-        width: gU,
-        height: tU,
-        sizeCache: aU
+        width: Gs,
+        height: fs,
+        sizeCache: Bs
       }
     }
 
-    function uu(UU, uU) {
-      if (HU(UU)) return ou(UU);
-      if (mU(UU)) return UU.icon === pU.r ? nU.c + XU.HORIZONTAL_PADDING : function(UU) {
-        const uU = YU(UU);
-        if (!uU) return fU;
-        const [FU, tU] = uU.icon;
-        return fU * (FU / tU)
-      }(UU.icon) + XU.HORIZONTAL_PADDING;
-      const FU = wU(UU);
-      return function(UU, uU, FU) {
-        return FU.font = uU, FU.measureText(UU).width
-      }(DU(UU), FU, uU)
+    function xj(ss, ds) {
+      if (Ms(ss)) return Nj(ss);
+      if (ts(ss)) return ss.icon === Ys.t ? Xs.e + ms.HORIZONTAL_PADDING : function(ss) {
+        const ds = Ds(ss);
+        if (!ds) return Qs;
+        const [xs, fs] = ds.icon;
+        return Qs * (xs / fs)
+      }(ss.icon) + ms.HORIZONTAL_PADDING;
+      const xs = hs(ss);
+      return function(ss, ds, xs) {
+        return xs.font = ds, xs.measureText(ss).width
+      }(jj(ss), xs, ds)
     }
 
-    function Fu(UU) {
-      return TU(UU) || HU(UU)
+    function fj(ss) {
+      return ns(ss) || Ms(ss)
     }
 
-    function tu(UU, uU) {
-      const FU = Fu(UU),
-        tU = Fu(uU);
-      return void 0 === UU && !tU || !FU && void 0 === uU ? 0 : FU !== tU ? .5 * XU.HORIZONTAL_PADDING : 0
+    function Jj(ss, ds) {
+      const xs = fj(ss),
+        fs = fj(ds);
+      return void 0 === ss && !fs || !xs && void 0 === ds ? 0 : xs !== fs ? .5 * ms.HORIZONTAL_PADDING : 0
     }
-    let au;
+    let Bj;
 
-    function gu() {
-      return au ??= document.createElement("canvas").getContext("2d"), au
+    function Gj() {
+      return Bj ??= document.createElement("canvas").getContext("2d"), Bj
     }
-    const pu = () => 0;
+    const Yj = () => 0;
 
-    function nu(UU, uU, FU, tU, aU) {
-      let gU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : pu;
-      uU += tu(void 0, UU[0]);
-      for (let pU = 0; pU < UU.length; pU++) {
-        const nU = UU[pU],
-          NU = Nu(nU, uU, FU, tU, aU, void 0, gU);
-        uU += 0 === NU ? 0 : NU + tu(nU, UU[pU + 1])
+    function Xj(ss, ds, xs, fs, Bs) {
+      let Gs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Yj;
+      ds += Jj(void 0, ss[0]);
+      for (let Ys = 0; Ys < ss.length; Ys++) {
+        const Xs = ss[Ys],
+          rs = rj(Xs, ds, xs, fs, Bs, void 0, Gs);
+        ds += 0 === rs ? 0 : rs + Jj(Xs, ss[Ys + 1])
       }
     }
 
-    function Nu(UU, uU, FU, tU, aU, NU) {
-      var KU;
-      let xU = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : pu;
-      if (HU(UU)) {
-        const tU = ou(UU);
-        return function(UU, uU, FU, tU, aU) {
-          var pU;
-          let nU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : pu;
-          const NU = (0, WU.f)(aU);
-          FU += XU.VERTICAL_PADDING / 2;
-          const KU = nU(),
-            xU = (0, JU.h)(UU.icon),
-            LU = (0, IU.f)(UU.icon);
-          if (LU) {
-            var eU;
-            const aU = null !== (eU = (0, gU.jc)(UU.style)) && void 0 !== eU ? eU : "white";
+    function rj(ss, ds, xs, fs, Bs, rs) {
+      var ws;
+      let Ls = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : Yj;
+      if (Ms(ss)) {
+        const fs = Nj(ss);
+        return function(ss, ds, xs, fs, Bs) {
+          var Ys;
+          let Xs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Yj;
+          const rs = (0, Ks.f)(Bs);
+          xs += ms.VERTICAL_PADDING / 2;
+          const ws = Xs(),
+            Ls = (0, Us.m)(ss.icon),
+            Vs = (0, zs.h)(ss.icon);
+          if (Vs) {
+            var Fs;
+            const Bs = null !== (Fs = (0, Gs.zc)(ss.style)) && void 0 !== Fs ? Fs : "white";
             return void
-            function(UU, uU, FU, tU, aU, gU, pU) {
+            function(ss, ds, xs, fs, Bs, Gs, Ys) {
               let {
-                width: nU,
-                height: NU,
-                path: dU
-              } = uU;
-              const AU = aU / Math.max(nU, NU);
-              QU(UU, new Path2D(dU), FU + (aU - nU * AU) / 2, tU + (aU - NU * AU) / 2, AU, gU, "black", pU)
-            }(NU, LU, uU, FU, tU, aU, XU.TEXT_SHADOW_WIDTH)
+                width: Xs,
+                height: rs,
+                path: Es
+              } = ds;
+              const qs = Bs / Math.max(Xs, rs);
+              Cs(ss, new Path2D(Es), xs + (Bs - Xs * qs) / 2, fs + (Bs - rs * qs) / 2, qs, Gs, "black", Ys)
+            }(rs, Vs, ds, xs, fs, Bs, ms.TEXT_SHADOW_WIDTH)
           }
-          const bU = UU => {
-            if (KU === nU())
-              if (NU.imageSmoothingEnabled = xU, xU && UU.width > UU.height) {
-                const aU = tU * UU.height / UU.width;
-                NU.drawImage(UU, uU, FU + (tU - aU) / 2, tU, aU)
-              } else NU.drawImage(UU, uU, FU, tU, tU)
+          const is = ss => {
+            if (ws === Xs())
+              if (rs.imageSmoothingEnabled = Ls, Ls && ss.width > ss.height) {
+                const Bs = fs * ss.height / ss.width;
+                rs.drawImage(ss, ds, xs + (fs - Bs) / 2, fs, Bs)
+              } else rs.drawImage(ss, ds, xs, fs, fs)
           };
-          if (MU[UU.icon]) return void bU(MU[UU.icon]);
-          if (BU[UU.icon]) {
-            const uU = BU[UU.icon];
-            if (uU.complete) return void bU(uU)
+          if (os[ss.icon]) return void is(os[ss.icon]);
+          if (ls[ss.icon]) {
+            const ds = ls[ss.icon];
+            if (ds.complete) return void is(ds)
           }
-          const qU = (0, SU.k)(UU.icon, tU);
-          if (qU) return void bU(qU);
-          const CU = function(UU) {
-              const uU = (0, JU.e)(UU);
-              if (null !== uU) return {
-                url: uU,
+          const Os = (0, Ts.g)(ss.icon, fs);
+          if (Os) return void is(Os);
+          const ps = function(ss) {
+              const ds = (0, Us.i)(ss);
+              if (null !== ds) return {
+                url: ds,
                 type: "padGlyph"
               };
-              if (dU.c.includes(UU)) return {
-                url: yU.e.getTexture(UU, EU.j.ICON).url,
+              if (Es.b.includes(ss)) return {
+                url: cs.c.getTexture(ss, Ws.j.ICON).url,
                 type: "ingameIcon"
               };
               {
-                var FU;
-                const uU = null === (FU = oU.k.itemsClient[UU]) || void 0 === FU ? void 0 : FU.type;
-                return Au.includes(uU) ? (console.error(new Error(`Invalid icon type ${uU} is not supported in nametags`).stack), {
+                var xs;
+                const ds = null === (xs = Ns.g.itemsClient[ss]) || void 0 === xs ? void 0 : xs.type;
+                return qj.includes(ds) ? (console.error(new Error(`Invalid icon type ${ds} is not supported in nametags`).stack), {
                   url: "",
                   type: ""
-                }) : (0, ZU.b)(uU) ? {
+                }) : (0, ys.b)(ds) ? {
                   url: "",
-                  type: uU
-                } : "GrayscaleArmour" === uU || AU.b[UU] ? {
-                  url: (0, jU.g)(UU),
-                  type: uU,
-                  tint: (0, AU.e)(UU)
+                  type: ds
+                } : "GrayscaleArmour" === ds || qs.d[ss] ? {
+                  url: (0, Zs.d)(ss),
+                  type: ds,
+                  tint: (0, qs.g)(ss)
                 } : {
-                  url: (0, jU.g)(UU),
-                  type: uU
+                  url: (0, Zs.d)(ss),
+                  type: ds
                 }
               }
-            }(UU.icon),
-            iU = CU.tint;
-          let sU = CU.url;
-          if ((0, ZU.b)(null === (pU = oU.k.itemsClient[UU.icon]) || void 0 === pU ? void 0 : pU.type)) {
-            const uU = UU.icon;
-            if (!oU.k.itemsClient[uU].itemTexture) return void(0, SU.g)(uU, tU).then((UU => {
-              bU(UU), (0, vU.o)(aU)
+            }(ss.icon),
+            gs = ps.tint;
+          let es = ps.url;
+          if ((0, ys.b)(null === (Ys = Ns.g.itemsClient[ss.icon]) || void 0 === Ys ? void 0 : Ys.type)) {
+            const ds = ss.icon;
+            if (!Ns.g.itemsClient[ds].itemTexture) return void(0, Ts.f)(ds, fs).then((ss => {
+              is(ss), (0, us.j)(Bs)
             }), (() => {}));
-            sU = (0, jU.g)(uU)
+            es = (0, Zs.d)(ds)
           }
-          if (!sU) return;
-          const GU = new Image;
-          xU && (GU.crossOrigin = "anonymous");
-          if (GU.src = sU, iU) return void(GU.onload = () => {
-            const uU = function(UU, uU) {
-              let [FU, tU, aU] = uU;
-              const gU = document.createElement("canvas");
-              gU.width = UU.naturalWidth, gU.height = UU.naturalHeight;
-              const pU = gU.getContext("2d", {
+          if (!es) return;
+          const Rs = new Image;
+          Ls && (Rs.crossOrigin = "anonymous");
+          if (Rs.src = es, gs) return void(Rs.onload = () => {
+            const ds = function(ss, ds) {
+              let [xs, fs, Bs] = ds;
+              const Gs = document.createElement("canvas");
+              Gs.width = ss.naturalWidth, Gs.height = ss.naturalHeight;
+              const Ys = Gs.getContext("2d", {
                 willReadFrequently: !0
               });
-              return pU.drawImage(UU, 0, 0), pU.globalCompositeOperation = "multiply", pU.fillStyle = `rgb(${FU}, ${tU}, ${aU})`, pU.fillRect(0, 0, gU.width, gU.height), pU.globalCompositeOperation = "destination-in", pU.drawImage(UU, 0, 0), gU
-            }(GU, iU);
-            MU[UU.icon] = uU, bU(uU), (0, vU.o)(aU)
+              return Ys.drawImage(ss, 0, 0), Ys.globalCompositeOperation = "multiply", Ys.fillStyle = `rgb(${xs}, ${fs}, ${Bs})`, Ys.fillRect(0, 0, Gs.width, Gs.height), Ys.globalCompositeOperation = "destination-in", Ys.drawImage(ss, 0, 0), Gs
+            }(Rs, gs);
+            os[ss.icon] = ds, is(ds), (0, us.j)(Bs)
           });
-          BU[UU.icon] = GU, GU.onload = () => {
-            bU(GU), (0, vU.o)(aU)
+          ls[ss.icon] = Rs, Rs.onload = () => {
+            is(Rs), (0, us.j)(Bs)
           }
-        }(UU, uU, FU, tU, aU, xU), tU
+        }(ss, ds, xs, fs, Bs, Ls), fs
       }
-      const LU = (0, WU.f)(aU);
-      if (mU(UU)) {
-        const aU = null !== NU && void 0 !== NU ? NU : uu(UU, LU);
-        return function(UU, uU, FU, tU, aU, gU) {
-          var NU, dU;
-          if (UU.icon === pU.r) {
-            const UU = gU;
-            return void(0, nU.h)(UU, uU, FU, tU, aU, ((uU, FU, tU, aU, gU, pU) => {
-              QU(UU, uU, FU, tU, aU, gU, pU, XU.TEXT_SHADOW_WIDTH)
+      const Vs = (0, Ks.f)(Bs);
+      if (ts(ss)) {
+        const Bs = null !== rs && void 0 !== rs ? rs : xj(ss, Vs);
+        return function(ss, ds, xs, fs, Bs, Gs) {
+          var rs, Es;
+          if (ss.icon === Ys.t) {
+            const ss = Gs;
+            return void(0, Xs.j)(ss, ds, xs, fs, Bs, ((ds, xs, fs, Bs, Gs, Ys) => {
+              Cs(ss, ds, xs, fs, Bs, Gs, Ys, ms.TEXT_SHADOW_WIDTH)
             }))
           }
-          gU.fillStyle = UU.mainRGB, gU.fillRect(uU, FU, tU, aU);
-          const AU = YU(UU.icon);
-          if (!AU) return;
-          const oU = (null === (NU = UU.nameTag) || void 0 === NU ? void 0 : NU.iconRGB) || "white",
-            WU = (null === (dU = UU.nameTag) || void 0 === dU ? void 0 : dU.iconShadowRGB) || "black",
-            [KU, xU, , , LU] = AU.icon,
-            eU = "string" === typeof LU ? LU : LU.join(" "),
-            bU = fU / xU,
-            qU = uU + (tU - KU * bU) / 2,
-            CU = FU + (aU - fU) / 2,
-            vU = gU;
-          QU(vU, new Path2D(eU), qU, CU, bU, oU, WU, XU.TEXT_SHADOW_WIDTH)
-        }(UU, uU, FU, aU, tU, LU), aU
+          Gs.fillStyle = ss.mainRGB, Gs.fillRect(ds, xs, fs, Bs);
+          const qs = Ds(ss.icon);
+          if (!qs) return;
+          const Ns = (null === (rs = ss.nameTag) || void 0 === rs ? void 0 : rs.iconRGB) || "white",
+            Ks = (null === (Es = ss.nameTag) || void 0 === Es ? void 0 : Es.iconShadowRGB) || "black",
+            [ws, Ls, , , Vs] = qs.icon,
+            Fs = "string" === typeof Vs ? Vs : Vs.join(" "),
+            is = Qs / Ls,
+            Os = ds + (fs - ws * is) / 2,
+            ps = xs + (Bs - Qs) / 2,
+            us = Gs;
+          Cs(us, new Path2D(Fs), Os, ps, is, Ns, Ks, ms.TEXT_SHADOW_WIDTH)
+        }(ss, ds, xs, Bs, fs, Vs), Bs
       }
-      const eU = DU(UU);
-      if (0 === eU.length) return 0;
-      const bU = wU(UU);
-      LU.font = bU;
-      const qU = null !== NU && void 0 !== NU ? NU : uu(UU, LU),
-        CU = TU(UU) && null !== (KU = (0, gU.jc)(UU.style)) && void 0 !== KU ? KU : "white";
-      let iU = FU + tU;
-      return iU -= XU.VERTICAL_PADDING, iU += TU(UU) ? 5 : 0,
-        function(UU, uU, FU, tU, aU, gU, pU) {
-          let nU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : XU.TEXT_SHADOW_WIDTH;
-          for (const NU of [-1, 1])
-            for (const aU of [-1, 1]) du(pU, UU, uU + nU * NU, FU + nU * aU, tU, gU);
-          du(pU, UU, uU, FU, tU, aU)
-        }(eU, uU, iU, bU, CU, "black", LU), qU
+      const Fs = jj(ss);
+      if (0 === Fs.length) return 0;
+      const is = hs(ss);
+      Vs.font = is;
+      const Os = null !== rs && void 0 !== rs ? rs : xj(ss, Vs),
+        ps = ns(ss) && null !== (ws = (0, Gs.zc)(ss.style)) && void 0 !== ws ? ws : "white";
+      let gs = xs + fs;
+      return gs -= ms.VERTICAL_PADDING, gs += ns(ss) ? 5 : 0,
+        function(ss, ds, xs, fs, Bs, Gs, Ys) {
+          let Xs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : ms.TEXT_SHADOW_WIDTH;
+          for (const rs of [-1, 1])
+            for (const Bs of [-1, 1]) Ej(Ys, ss, ds + Xs * rs, xs + Xs * Bs, fs, Gs);
+          Ej(Ys, ss, ds, xs, fs, Bs)
+        }(Fs, ds, gs, is, ps, "black", Vs), Os
     }
 
-    function du(UU, uU, FU, tU, aU, gU) {
-      UU.font = aU, UU.fillStyle = gU, UU.fillText(uU, FU, tU)
+    function Ej(ss, ds, xs, fs, Bs, Gs) {
+      ss.font = Bs, ss.fillStyle = Gs, ss.fillText(ds, xs, fs)
     }
-    const Au = ["Gun"];
+    const qj = ["Gun"];
 
-    function ou(UU) {
-      if (TU(UU) || HU(UU)) {
-        var uU, FU;
-        const tU = null !== (uU = null === (FU = UU.style) || void 0 === FU ? void 0 : FU.fontSize) && void 0 !== uU ? uU : `${XU.DEFAULT_FONT_SIZE}px`;
-        return Number(tU.replace("px", "")) || XU.DEFAULT_FONT_SIZE
+    function Nj(ss) {
+      if (ns(ss) || Ms(ss)) {
+        var ds, xs;
+        const fs = null !== (ds = null === (xs = ss.style) || void 0 === xs ? void 0 : xs.fontSize) && void 0 !== ds ? ds : `${ms.DEFAULT_FONT_SIZE}px`;
+        return Number(fs.replace("px", "")) || ms.DEFAULT_FONT_SIZE
       }
-      return XU.DEFAULT_FONT_SIZE
+      return ms.DEFAULT_FONT_SIZE
     }
 
-    function Wu(UU, uU, FU) {
-      let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-        aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        gU = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const pU = UU.Io.vY(),
-        nU = (0, vU.h)(UU, `${FU}Tex`, tU, aU, {
-          mipped: KU.j.nearestLinearMipLinear,
-          unmipped: KU.j.nearestLinearMipNearest
+    function Kj(ss, ds, xs) {
+      let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+        Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        Gs = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const Ys = ss.CE.x_(),
+        Xs = (0, us.e)(ss, `${xs}Tex`, fs, Bs, {
+          mipped: ws.i.nearestLinearMipLinear,
+          unmipped: ws.i.nearestLinearMipNearest
         }),
-        NU = (0, xU.q)(UU.Io, FU, (0, LU.j)({
+        rs = (0, Ls.q)(ss.CE, xs, (0, Vs.f)({
           width: 1,
           height: 1
         }));
-      NU.metadata = new UU.Io.Ke, NU.metadata[eU.C] = !0, NU.billboardMode = bU.c.BILLBOARDMODE_ALL, NU.renderingGroupId = qU.c;
-      const dU = UU.Gy.add([0, 0, 0], 1, 1, NU, [0, 0, 0]);
-      let AU;
-      UU.Gy.cV(dU, UU.Gy.names.Wy, {
-        Qx: uU
+      rs.metadata = new ss.CE.dL, rs.metadata[Fs.F] = !0, rs.billboardMode = is.b.BILLBOARDMODE_ALL, rs.renderingGroupId = Os.e;
+      const Es = ss.uH.add([0, 0, 0], 1, 1, rs, [0, 0, 0]);
+      let qs;
+      ss.uH.R_(Es, ss.uH.names.iH, {
+        SK: ds
       });
       const {
-        mirror: oU
-      } = (0, iU.d)({
-        name: `${FU}Mat`,
-        de: pU,
+        mirror: Ns
+      } = (0, gs.e)({
+        name: `${xs}Mat`,
+        Dw: Ys,
         sets: {
           specularColor: [0, 0, 0],
           ambientColor: [1.3, 1.3, 1.3],
           emissiveColor: [1, 1, 1],
-          ...(0, vU.k)(nU)
+          ...(0, us.g)(Xs)
         },
-        features: uU => {
-          (0, vU.d)(uU, "planes"), AU = (0, sU.c)(uU, UU.Io, gU ? {
+        features: ds => {
+          (0, us.c)(ds, "planes"), qs = (0, es.d)(ds, ss.CE, Gs ? {
             x: 1,
             y: 1,
             z: 1,
@@ -1205,84 +1229,84 @@ export const modules = {
         unrendered: !0,
         freeze: !0
       });
-      return NU.material = oU, gU ? UU.Gy.daU(dU).aAU = !1 : (0, CU.e)(NU), NU.EY.add((() => {
-        oU.dispose(!1, !0)
+      return rs.material = Ns, Gs ? ss.uH.RJs(Es).zEs = !1 : (0, ps.i)(rs), rs.f_.add((() => {
+        Ns.dispose(!1, !0)
       })), {
-        planeEId: dU,
-        plane: NU,
-        texture: nU,
-        lightState: AU
+        planeEId: Es,
+        plane: rs,
+        texture: Xs,
+        lightState: qs
       }
     }
 
-    function Ku(UU, uU) {
-      let FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const aU = (0, qU.q)(uU, FU, tU);
-      return UU.renderingGroupId = aU ? qU.c : qU.h, aU
+    function wj(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        fs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Bs = (0, Os.w)(ds, xs, fs);
+      return ss.renderingGroupId = Bs ? Os.e : Os.m, Bs
     }
   },
-  42051: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => dU,
-      h: () => pU,
-      k: () => NU,
-      o: () => nU
+  42011: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Es,
+      e: () => Ys,
+      g: () => rs,
+      j: () => Xs
     });
-    var tU = FU(40584),
-      aU = FU(40563),
-      gU = FU(42059);
+    var fs = xs(40455),
+      Bs = xs(40434),
+      Gs = xs(42016);
 
-    function pU(UU, uU, FU, aU, gU) {
-      const pU = function(UU) {
-          return !UU.Io.engine.needPOTTextures
-        }(UU),
-        nU = pU ? gU.mipped : gU.unmipped;
-      return (0, tU.j)(UU.Io.vY(), uU, {
-        width: FU,
-        height: aU,
-        mipmaps: pU,
-        samplingMode: nU,
+    function Ys(ss, ds, xs, Bs, Gs) {
+      const Ys = function(ss) {
+          return !ss.CE.engine.needPOTTextures
+        }(ss),
+        Xs = Ys ? Gs.mipped : Gs.unmipped;
+      return (0, fs.h)(ss.CE.x_(), ds, {
+        width: xs,
+        height: Bs,
+        mipmaps: Ys,
+        samplingMode: Xs,
         hasAlpha: !0
       })
     }
 
-    function nU(UU) {
-      (0, tU.N)(UU, !0, !UU.sampler.noMipmap)
+    function Xs(ss) {
+      (0, fs.J)(ss, !0, !ss.sampler.noMipmap)
     }
 
-    function NU(UU) {
+    function rs(ss) {
       return {
-        diffuseTexture: UU,
+        diffuseTexture: ss,
         useAlphaFromDiffuseTexture: !0,
-        transparencyMode: aU.p.alphaTestAndBlend,
+        transparencyMode: Bs.s.alphaTestAndBlend,
         alphaCutOff: .05,
-        alphaMode: aU.b.premultiplied,
+        alphaMode: Bs.d.premultiplied,
         forceDepthWrite: !0
       }
     }
 
-    function dU(UU, uU) {
-      UU.diffuseTexture.sampler.noMipmap || (0, aU.t)(UU, gU.i, {
-        lodBias: gU.e[uU]
+    function Es(ss, ds) {
+      ss.diffuseTexture.sampler.noMipmap || (0, Bs.w)(ss, Gs.e, {
+        lodBias: Gs.c[ds]
       })
     }
   },
-  42122: (UU, uU, FU) => {
-    function tU(UU, uU) {
-      return "object" === typeof UU && null !== UU ? Object.assign(UU, {
-        startStep: uU
-      }) : UU
+  42069: (ss, ds, xs) => {
+    function fs(ss, ds) {
+      return "object" === typeof ss && null !== ss ? Object.assign(ss, {
+        startStep: ds
+      }) : ss
     }
 
-    function aU(UU) {
-      return "object" === typeof UU && null !== UU && "startStep" in UU ? UU.startStep : null
+    function Bs(ss) {
+      return "object" === typeof ss && null !== ss && "startStep" in ss ? ss.startStep : null
     }
-    FU.d(uU, {
-      c: () => aU,
-      d: () => tU
+    xs.d(ds, {
+      b: () => Bs,
+      c: () => fs
     })
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

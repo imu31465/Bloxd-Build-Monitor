@@ -1,95 +1,95 @@
 export const id = 296;
 export const ids = [296];
 export const modules = {
-  67304: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      DEVTOOLS_SHADERS: () => gU,
-      registerDevtoolsShader: () => pU
+  67195: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      DEVTOOLS_SHADERS: () => Gs,
+      registerDevtoolsShader: () => Ys
     });
-    var tU = FU(43635),
-      aU = FU(40530);
-    const gU = {
-      devtoolsNormal: function(UU) {
+    var fs = xs(43583),
+      Bs = xs(40406);
+    const Gs = {
+      devtoolsNormal: function(ss) {
         return {
-          vertex: `\n\t\t\t${(0,aU.f)(UU,"position","vec3")}\n\t\t\t${(0,aU.f)(UU,"normal","vec3")}\n\t\t\t${(0,aU.vb)(UU,"worldViewProjection","mat4")}\n\t\t\t${(0,aU.vb)(UU,"world","mat4")}\n\t\t\t${(0,aU.Bb)(UU,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,aU.Cb)(UU,`\n\t\t\t\t${(0,aU.k)(UU)} = ${(0,aU.zb)(UU,"worldViewProjection")} * ${(0,aU.o)(UU,"vec4",(0,aU.Fb)(UU,"position"),"1.0")};\n\t\t\t\t${(0,aU.Jb)(UU,"vNormal")} = normalize((${(0,aU.zb)(UU,"world")} * ${(0,aU.o)(UU,"vec4",(0,aU.Fb)(UU,"normal"),"0.0")}).xyz);\n\t\t\t`)}\n\t\t`,
-          fragment: `\n\t\t\t${(0,aU.Bb)(UU,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,aU.Q)(UU,`\n\t\t\t\t\n\t\t\t\t${(0,aU.A)(UU,"vec3","normalColor",`abs(${(0,aU.T)(UU,"vNormal")})`)}\n\t\t\t\t${(0,aU.J)(UU)} = ${(0,aU.o)(UU,"vec4","normalColor","1.0")};\n\t\t\t`)}\n\t\t`
+          vertex: `\n\t\t\t${(0,Bs.f)(ss,"position","vec3")}\n\t\t\t${(0,Bs.f)(ss,"normal","vec3")}\n\t\t\t${(0,Bs.tb)(ss,"worldViewProjection","mat4")}\n\t\t\t${(0,Bs.tb)(ss,"world","mat4")}\n\t\t\t${(0,Bs.Bb)(ss,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,Bs.Cb)(ss,`\n\t\t\t\t${(0,Bs.k)(ss)} = ${(0,Bs.xb)(ss,"worldViewProjection")} * ${(0,Bs.o)(ss,"vec4",(0,Bs.Gb)(ss,"position"),"1.0")};\n\t\t\t\t${(0,Bs.Hb)(ss,"vNormal")} = normalize((${(0,Bs.xb)(ss,"world")} * ${(0,Bs.o)(ss,"vec4",(0,Bs.Gb)(ss,"normal"),"0.0")}).xyz);\n\t\t\t`)}\n\t\t`,
+          fragment: `\n\t\t\t${(0,Bs.Bb)(ss,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,Bs.Q)(ss,`\n\t\t\t\t\n\t\t\t\t${(0,Bs.C)(ss,"vec3","normalColor",`abs(${(0,Bs.R)(ss,"vNormal")})`)}\n\t\t\t\t${(0,Bs.M)(ss)} = ${(0,Bs.o)(ss,"vec4","normalColor","1.0")};\n\t\t\t`)}\n\t\t`
         }
       },
-      devtoolsWhite: function(UU) {
+      devtoolsWhite: function(ss) {
         return {
-          vertex: `\n\t\t\t${(0,aU.f)(UU,"position","vec3")}\n\t\t\t${(0,aU.vb)(UU,"worldViewProjection","mat4")}\n\n\t\t\t${(0,aU.Cb)(UU,`\n\t\t\t\t${(0,aU.k)(UU)} = ${(0,aU.zb)(UU,"worldViewProjection")} * ${(0,aU.o)(UU,"vec4",(0,aU.Fb)(UU,"position"),"1.0")};\n\t\t\t`)}\n\t\t`,
-          fragment: `\n\t\t\t${(0,aU.Q)(UU,`\n\t\t\t\t${(0,aU.J)(UU)} = ${(0,aU.o)(UU,"vec4","1.0","1.0","1.0","1.0")};\n\t\t\t`)}\n\t\t`
+          vertex: `\n\t\t\t${(0,Bs.f)(ss,"position","vec3")}\n\t\t\t${(0,Bs.tb)(ss,"worldViewProjection","mat4")}\n\n\t\t\t${(0,Bs.Cb)(ss,`\n\t\t\t\t${(0,Bs.k)(ss)} = ${(0,Bs.xb)(ss,"worldViewProjection")} * ${(0,Bs.o)(ss,"vec4",(0,Bs.Gb)(ss,"position"),"1.0")};\n\t\t\t`)}\n\t\t`,
+          fragment: `\n\t\t\t${(0,Bs.Q)(ss,`\n\t\t\t\t${(0,Bs.M)(ss)} = ${(0,Bs.o)(ss,"vec4","1.0","1.0","1.0","1.0")};\n\t\t\t`)}\n\t\t`
         }
       },
-      devtoolsDepth: function(UU) {
+      devtoolsDepth: function(ss) {
         return {
-          vertex: `\n\t\t\t${(0,aU.f)(UU,"position","vec3")}\n\t\t\t${(0,aU.vb)(UU,"worldViewProjection","mat4")}\n\t\t\t${(0,aU.vb)(UU,"world","mat4")}\n\t\t\t${(0,aU.vb)(UU,"cameraPosition","vec3")}\n\t\t\t${(0,aU.Bb)(UU,"vDepth","float","mediump")}\n\n\t\t\t${(0,aU.Cb)(UU,`\n\t\t\t\t${(0,aU.k)(UU)} = ${(0,aU.zb)(UU,"worldViewProjection")} * ${(0,aU.o)(UU,"vec4",(0,aU.Fb)(UU,"position"),"1.0")};\n\t\t\t\t${(0,aU.A)(UU,"vec3","worldPosition",`(${(0,aU.zb)(UU,"world")} * ${(0,aU.o)(UU,"vec4",(0,aU.Fb)(UU,"position"),"1.0")}).xyz`)}\n\t\t\t\t${(0,aU.Jb)(UU,"vDepth")} = distance(worldPosition, ${(0,aU.zb)(UU,"cameraPosition")});\n\t\t\t`)}\n\t\t`,
-          fragment: `\n\t\t\t${(0,aU.Bb)(UU,"vDepth","float","mediump")}\n\t\t\t${(0,aU.vb)(UU,"maxDepth","float")}\n\t\t\t${(0,aU.vb)(UU,"minDepth","float")}\n\n\t\t\t${(0,aU.Q)(UU,`\n\t\t\t\t\n\t\t\t\t${(0,aU.A)(UU,"float","normalizedDepth",`clamp((${(0,aU.T)(UU,"vDepth")} - ${(0,aU.zb)(UU,"minDepth")}) / (${(0,aU.zb)(UU,"maxDepth")} - ${(0,aU.zb)(UU,"minDepth")}), 0.0, 1.0)`)}\n\t\t\t\t${(0,aU.A)(UU,"float","gray","1.0 - normalizedDepth")}\n\t\t\t\t${(0,aU.J)(UU)} = ${(0,aU.o)(UU,"vec4","gray","gray","gray","1.0")};\n\t\t\t`)}\n\t\t`
+          vertex: `\n\t\t\t${(0,Bs.f)(ss,"position","vec3")}\n\t\t\t${(0,Bs.tb)(ss,"worldViewProjection","mat4")}\n\t\t\t${(0,Bs.tb)(ss,"world","mat4")}\n\t\t\t${(0,Bs.tb)(ss,"cameraPosition","vec3")}\n\t\t\t${(0,Bs.Bb)(ss,"vDepth","float","mediump")}\n\n\t\t\t${(0,Bs.Cb)(ss,`\n\t\t\t\t${(0,Bs.k)(ss)} = ${(0,Bs.xb)(ss,"worldViewProjection")} * ${(0,Bs.o)(ss,"vec4",(0,Bs.Gb)(ss,"position"),"1.0")};\n\t\t\t\t${(0,Bs.C)(ss,"vec3","worldPosition",`(${(0,Bs.xb)(ss,"world")} * ${(0,Bs.o)(ss,"vec4",(0,Bs.Gb)(ss,"position"),"1.0")}).xyz`)}\n\t\t\t\t${(0,Bs.Hb)(ss,"vDepth")} = distance(worldPosition, ${(0,Bs.xb)(ss,"cameraPosition")});\n\t\t\t`)}\n\t\t`,
+          fragment: `\n\t\t\t${(0,Bs.Bb)(ss,"vDepth","float","mediump")}\n\t\t\t${(0,Bs.tb)(ss,"maxDepth","float")}\n\t\t\t${(0,Bs.tb)(ss,"minDepth","float")}\n\n\t\t\t${(0,Bs.Q)(ss,`\n\t\t\t\t\n\t\t\t\t${(0,Bs.C)(ss,"float","normalizedDepth",`clamp((${(0,Bs.R)(ss,"vDepth")} - ${(0,Bs.xb)(ss,"minDepth")}) / (${(0,Bs.xb)(ss,"maxDepth")} - ${(0,Bs.xb)(ss,"minDepth")}), 0.0, 1.0)`)}\n\t\t\t\t${(0,Bs.C)(ss,"float","gray","1.0 - normalizedDepth")}\n\t\t\t\t${(0,Bs.M)(ss)} = ${(0,Bs.o)(ss,"vec4","gray","gray","gray","1.0")};\n\t\t\t`)}\n\t\t`
         }
       }
     };
 
-    function pU(UU, uU) {
+    function Ys(ss, ds) {
       const {
-        vertex: FU,
-        fragment: aU
-      } = gU[UU](uU), pU = tU.b.GetShadersStore(uU);
-      pU[`${UU}VertexShader`] = FU, pU[`${UU}FragmentShader`] = aU
+        vertex: xs,
+        fragment: Bs
+      } = Gs[ss](ds), Ys = fs.d.GetShadersStore(ds);
+      Ys[`${ss}VertexShader`] = xs, Ys[`${ss}FragmentShader`] = Bs
     }
   },
-  40530: (UU, uU, FU) => {
-    FU.d(uU, {
-      $: () => aU,
-      A: () => AU,
-      B: () => PU,
-      Bb: () => eU,
-      Cb: () => CU,
-      D: () => SU,
-      F: () => gU,
-      Fb: () => EU,
-      J: () => QU,
-      Jb: () => yU,
-      N: () => jU,
-      Q: () => vU,
-      T: () => cU,
-      W: () => JU,
-      _: () => kU,
-      bb: () => ZU,
-      c: () => tU,
-      db: () => MU,
-      f: () => LU,
-      gb: () => RU,
-      i: () => hU,
-      jb: () => GU,
-      k: () => qU,
-      mb: () => sU,
-      o: () => NU,
-      ob: () => XU,
-      q: () => rU,
-      qb: () => fU,
-      r: () => IU,
-      rb: () => BU,
-      tb: () => iU,
-      ub: () => dU,
-      v: () => WU,
-      vb: () => bU,
-      w: () => KU,
-      z: () => oU,
-      zb: () => zU
+  40406: (ss, ds, xs) => {
+    xs.d(ds, {
+      $: () => os,
+      A: () => ws,
+      B: () => Ns,
+      Bb: () => Fs,
+      C: () => qs,
+      Cb: () => ps,
+      E: () => Ss,
+      G: () => Ts,
+      Gb: () => Ws,
+      Hb: () => cs,
+      K: () => Gs,
+      M: () => Cs,
+      O: () => Zs,
+      Q: () => us,
+      R: () => Hs,
+      S: () => Us,
+      T: () => as,
+      V: () => Bs,
+      X: () => ys,
+      c: () => fs,
+      cb: () => Is,
+      db: () => Rs,
+      f: () => Vs,
+      fb: () => es,
+      hb: () => ms,
+      j: () => bs,
+      jb: () => Qs,
+      k: () => Os,
+      lb: () => ls,
+      o: () => rs,
+      ob: () => gs,
+      q: () => As,
+      sb: () => Es,
+      tb: () => is,
+      u: () => zs,
+      xb: () => vs,
+      y: () => Ks
     });
-    const tU = {
+    const fs = {
       GLSL: 0,
       WGSL: 1
     };
 
-    function aU(UU) {
-      return UU === tU.WGSL
+    function Bs(ss) {
+      return ss === fs.WGSL
     }
 
-    function gU(UU, uU, FU) {
-      return aU(UU) ? FU : uU
+    function Gs(ss, ds, xs) {
+      return Bs(ss) ? xs : ds
     }
-    const pU = new Map([
+    const Ys = new Map([
       ["int", "i32"],
       ["float", "f32"],
       ["vec2", "vec2f"],
@@ -100,185 +100,185 @@ export const modules = {
       ["mat4", "mat4x4f"]
     ]);
 
-    function nU(UU, uU) {
-      if (!aU(UU)) return uU;
-      const FU = pU.get(uU);
-      if (!FU) throw new Error(`No WGSL name for shader type "${uU}"`);
-      return FU
+    function Xs(ss, ds) {
+      if (!Bs(ss)) return ds;
+      const xs = Ys.get(ds);
+      if (!xs) throw new Error(`No WGSL name for shader type "${ds}"`);
+      return xs
     }
 
-    function NU(UU, uU) {
-      for (var FU = arguments.length, tU = new Array(FU > 2 ? FU - 2 : 0), aU = 2; aU < FU; aU++) tU[aU - 2] = arguments[aU];
-      return `${nU(UU,uU)}(${tU.join(", ")})`
+    function rs(ss, ds) {
+      for (var xs = arguments.length, fs = new Array(xs > 2 ? xs - 2 : 0), Bs = 2; Bs < xs; Bs++) fs[Bs - 2] = arguments[Bs];
+      return `${Xs(ss,ds)}(${fs.join(", ")})`
     }
 
-    function dU(UU, uU) {
-      return NU(UU, "int", uU)
+    function Es(ss, ds) {
+      return rs(ss, "int", ds)
     }
 
-    function AU(UU, uU, FU, tU, gU) {
-      return aU(UU) ? `var ${FU}: ${nU(UU,uU)} = ${tU};` : `${xU(UU,gU)}${uU} ${FU} = ${tU};`
+    function qs(ss, ds, xs, fs, Gs) {
+      return Bs(ss) ? `var ${xs}: ${Xs(ss,ds)} = ${fs};` : `${Ls(ss,Gs)}${ds} ${xs} = ${fs};`
     }
 
-    function oU(UU, uU, FU) {
-      return aU(UU) ? `var ${FU}: ${nU(UU,uU)};` : `${uU} ${FU};`
+    function Ns(ss, ds, xs) {
+      return Bs(ss) ? `var ${xs}: ${Xs(ss,ds)};` : `${ds} ${xs};`
     }
 
-    function WU(UU, uU, FU, tU) {
-      return aU(UU) ? `const ${FU}: ${nU(UU,uU)} = ${tU};` : `const ${uU} ${FU} = ${tU};`
+    function Ks(ss, ds, xs, fs) {
+      return Bs(ss) ? `const ${xs}: ${Xs(ss,ds)} = ${fs};` : `const ${ds} ${xs} = ${fs};`
     }
 
-    function KU(UU, uU, FU, tU, gU) {
-      if (aU(UU)) {
-        return `fn ${FU}(${tU.map((uU=>`${uU.name}: ${nU(UU,uU.type)}`)).join(", ")}) -> ${nU(UU,uU)} {${gU}}`
+    function ws(ss, ds, xs, fs, Gs) {
+      if (Bs(ss)) {
+        return `fn ${xs}(${fs.map((ds=>`${ds.name}: ${Xs(ss,ds.type)}`)).join(", ")}) -> ${Xs(ss,ds)} {${Gs}}`
       }
-      return `${uU} ${FU}(${tU.map((UU=>`${UU.type} ${UU.name}`)).join(", ")}) {${gU}}`
+      return `${ds} ${xs}(${fs.map((ss=>`${ss.type} ${ss.name}`)).join(", ")}) {${Gs}}`
     }
 
-    function xU(UU, uU) {
-      return !uU || aU(UU) ? "" : `${uU} `
+    function Ls(ss, ds) {
+      return !ds || Bs(ss) ? "" : `${ds} `
     }
 
-    function LU(UU, uU, FU, tU) {
-      return aU(UU) ? `attribute ${uU}: ${nU(UU,FU)};` : `attribute ${xU(UU,tU)}${FU} ${uU};`
+    function Vs(ss, ds, xs, fs) {
+      return Bs(ss) ? `attribute ${ds}: ${Xs(ss,xs)};` : `attribute ${Ls(ss,fs)}${xs} ${ds};`
     }
 
-    function eU(UU, uU, FU, tU) {
-      return aU(UU) ? `varying ${uU}: ${nU(UU,FU)};` : `varying ${xU(UU,tU)}${FU} ${uU};`
+    function Fs(ss, ds, xs, fs) {
+      return Bs(ss) ? `varying ${ds}: ${Xs(ss,xs)};` : `varying ${Ls(ss,fs)}${xs} ${ds};`
     }
 
-    function bU(UU, uU, FU) {
-      return aU(UU) ? `uniform ${uU}: ${nU(UU,FU)};` : `uniform ${FU} ${uU};`
+    function is(ss, ds, xs) {
+      return Bs(ss) ? `uniform ${ds}: ${Xs(ss,xs)};` : `uniform ${xs} ${ds};`
     }
 
-    function qU(UU) {
-      return aU(UU) ? "vertexOutputs.position" : "gl_Position"
+    function Os(ss) {
+      return Bs(ss) ? "vertexOutputs.position" : "gl_Position"
     }
 
-    function CU(UU, uU) {
-      return aU(UU) ? `@vertex\nfn main(input: VertexInputs) -> FragmentInputs {${uU}}` : `void main() {${uU}}`
+    function ps(ss, ds) {
+      return Bs(ss) ? `@vertex\nfn main(input: VertexInputs) -> FragmentInputs {${ds}}` : `void main() {${ds}}`
     }
 
-    function vU(UU, uU) {
-      return aU(UU) ? `@fragment\nfn main(input: FragmentInputs) -> FragmentOutputs {${uU}}` : `void main() {${uU}}`
+    function us(ss, ds) {
+      return Bs(ss) ? `@fragment\nfn main(input: FragmentInputs) -> FragmentOutputs {${ds}}` : `void main() {${ds}}`
     }
 
-    function iU(UU, uU, FU) {
-      if (aU(UU)) {
-        return [`var ${uU}Sampler: sampler;`, `var ${uU}: ${"2dArray"===FU?"texture_2d_array<f32>":"texture_2d<f32>"};`].join("\n")
+    function gs(ss, ds, xs) {
+      if (Bs(ss)) {
+        return [`var ${ds}Sampler: sampler;`, `var ${ds}: ${"2dArray"===xs?"texture_2d_array<f32>":"texture_2d<f32>"};`].join("\n")
       }
-      return `uniform highp ${"2dArray"===FU?"sampler2DArray":"sampler2D"} ${uU};`
+      return `uniform highp ${"2dArray"===xs?"sampler2DArray":"sampler2D"} ${ds};`
     }
 
-    function sU(UU, uU, FU) {
-      return aU(UU) ? `textureSample(${uU}, ${uU}Sampler, ${FU})` : `texture2D(${uU}, ${FU})`
+    function es(ss, ds, xs) {
+      return Bs(ss) ? `textureSample(${ds}, ${ds}Sampler, ${xs})` : `texture2D(${ds}, ${xs})`
     }
 
-    function GU(UU, uU, FU, tU, gU) {
-      if (aU(UU)) {
-        return `${gU?"textureSampleLevel":"textureSample"}(${uU}, ${uU}Sampler, ${FU}, ${dU(UU,`round(${tU})`)}${gU?`, ${gU}`:""})`
+    function Rs(ss, ds, xs, fs, Gs) {
+      if (Bs(ss)) {
+        return `${Gs?"textureSampleLevel":"textureSample"}(${ds}, ${ds}Sampler, ${xs}, ${Es(ss,`round(${fs})`)}${Gs?`, ${Gs}`:""})`
       }
-      const pU = NU(UU, "vec3", FU, tU);
-      return gU ? `textureLod(${uU}, ${pU}, ${gU})` : `texture(${uU}, ${pU})`
+      const Ys = rs(ss, "vec3", xs, fs);
+      return Gs ? `textureLod(${ds}, ${Ys}, ${Gs})` : `texture(${ds}, ${Ys})`
     }
 
-    function PU(UU) {
-      return aU(UU) ? "!baseColor\\=\\w+\\(diffuseSampler,diffuseSamplerSampler,fragmentInputs\\.vDiffuseUV\\+uvOffset\\);" : "!baseColor\\=\\w+\\(diffuseSampler,vDiffuseUV\\+uvOffset\\);"
+    function Ss(ss) {
+      return Bs(ss) ? "!baseColor\\=\\w+\\(diffuseSampler,diffuseSamplerSampler,fragmentInputs\\.vDiffuseUV\\+uvOffset\\);" : "!baseColor\\=\\w+\\(diffuseSampler,vDiffuseUV\\+uvOffset\\);"
     }
 
-    function hU(UU) {
-      return aU(UU) ? {
+    function bs(ss) {
+      return Bs(ss) ? {
         "!varying vMainUV1: vec2f;": "centroid varying vMainUV1: vec2f;"
       } : {
         "!varying vec2 vMainUV1;": "#ifdef WEBGL2\ncentroid varying vec2 vMainUV1;\n#else\nvarying vec2 vMainUV1;\n#endif"
       }
     }
 
-    function EU(UU, uU) {
-      return aU(UU) ? `vertexInputs.${uU}` : uU
+    function Ws(ss, ds) {
+      return Bs(ss) ? `vertexInputs.${ds}` : ds
     }
 
-    function yU(UU, uU) {
-      return aU(UU) ? `vertexOutputs.${uU}` : uU
+    function cs(ss, ds) {
+      return Bs(ss) ? `vertexOutputs.${ds}` : ds
     }
 
-    function cU(UU, uU) {
-      return aU(UU) ? `fragmentInputs.${uU}` : uU
+    function Hs(ss, ds) {
+      return Bs(ss) ? `fragmentInputs.${ds}` : ds
     }
 
-    function zU(UU, uU) {
-      return aU(UU) ? `uniforms.${uU}` : uU
+    function vs(ss, ds) {
+      return Bs(ss) ? `uniforms.${ds}` : ds
     }
 
-    function JU(UU, uU, FU) {
-      return aU(UU) ? `frame.${uU}` : FU
+    function Us(ss, ds, xs) {
+      return Bs(ss) ? `frame.${ds}` : xs
     }
 
-    function SU(UU) {
-      return aU(UU) ? "scene.vEyePosition" : "vEyePosition"
+    function Ts(ss) {
+      return Bs(ss) ? "scene.vEyePosition" : "vEyePosition"
     }
 
-    function ZU(UU) {
-      return aU(UU) ? "mesh.visibility" : "visibility"
+    function ys(ss) {
+      return Bs(ss) ? "mesh.visibility" : "visibility"
     }
 
-    function jU(UU) {
-      return aU(UU) ? "fragmentInputs.position" : "gl_FragCoord"
+    function Zs(ss) {
+      return Bs(ss) ? "fragmentInputs.position" : "gl_FragCoord"
     }
 
-    function QU(UU) {
-      return aU(UU) ? "fragmentOutputs.color" : "gl_FragColor"
+    function Cs(ss) {
+      return Bs(ss) ? "fragmentOutputs.color" : "gl_FragColor"
     }
 
-    function rU(UU, uU) {
-      return aU(UU) ? `dpdx(${uU})` : `dFdx(${uU})`
+    function As(ss, ds) {
+      return Bs(ss) ? `dpdx(${ds})` : `dFdx(${ds})`
     }
 
-    function IU(UU, uU) {
-      return aU(UU) ? `dpdy(${uU})` : `dFdy(${uU})`
+    function zs(ss, ds) {
+      return Bs(ss) ? `dpdy(${ds})` : `dFdy(${ds})`
     }
 
-    function kU(UU, uU) {
-      return aU(UU) ? `inverseSqrt(${uU})` : `inversesqrt(${uU})`
+    function as(ss, ds) {
+      return Bs(ss) ? `inverseSqrt(${ds})` : `inversesqrt(${ds})`
     }
 
-    function BU(UU, uU, FU, tU) {
-      return aU(UU) ? `select(${tU}, ${FU}, ${uU})` : `((${uU}) ? (${FU}) : (${tU}))`
+    function ls(ss, ds, xs, fs) {
+      return Bs(ss) ? `select(${fs}, ${xs}, ${ds})` : `((${ds}) ? (${xs}) : (${fs}))`
     }
 
-    function MU(UU, uU, FU) {
-      return aU(UU) ? `((${uU}) - (${FU}) * floor((${uU}) / (${FU})))` : `mod(${uU}, ${FU})`
+    function os(ss, ds, xs) {
+      return Bs(ss) ? `((${ds}) - (${xs}) * floor((${ds}) / (${xs})))` : `mod(${ds}, ${xs})`
     }
 
-    function XU(UU, uU, FU) {
-      return aU(UU) ? `${uU} = vec4f(${FU}, ${uU}.a);` : `${uU}.rgb = ${FU};`
+    function ms(ss, ds, xs) {
+      return Bs(ss) ? `${ds} = vec4f(${xs}, ${ds}.a);` : `${ds}.rgb = ${xs};`
     }
 
-    function RU(UU, uU, FU) {
-      return aU(UU) ? `${uU} = vec4f(${uU}.rgb * (${FU}), ${uU}.a);` : `${uU}.rgb *= ${FU};`
+    function Is(ss, ds, xs) {
+      return Bs(ss) ? `${ds} = vec4f(${ds}.rgb * (${xs}), ${ds}.a);` : `${ds}.rgb *= ${xs};`
     }
 
-    function fU(UU, uU, FU) {
-      return aU(UU) ? `${uU} = vec4f(${FU}, ${uU}.w);` : `${uU}.xyz = ${FU};`
+    function Qs(ss, ds, xs) {
+      return Bs(ss) ? `${ds} = vec4f(${xs}, ${ds}.w);` : `${ds}.xyz = ${xs};`
     }
   },
-  43635: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => tU
+  43583: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => fs
     });
-    class tU {
+    class fs {
       static GetShadersRepository() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? tU.ShadersRepository : tU.ShadersRepositoryWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? fs.ShadersRepository : fs.ShadersRepositoryWGSL
       }
       static GetShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? tU.ShadersStore : tU.ShadersStoreWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? fs.ShadersStore : fs.ShadersStoreWGSL
       }
       static GetIncludesShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? tU.IncludesShadersStore : tU.IncludesShadersStoreWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? fs.IncludesShadersStore : fs.IncludesShadersStoreWGSL
       }
     }
-    tU.ShadersRepository = "src/Shaders/", tU.ShadersStore = {}, tU.IncludesShadersStore = {}, tU.ShadersRepositoryWGSL = "src/ShadersWGSL/", tU.ShadersStoreWGSL = {}, tU.IncludesShadersStoreWGSL = {}
+    fs.ShadersRepository = "src/Shaders/", fs.ShadersStore = {}, fs.IncludesShadersStore = {}, fs.ShadersRepositoryWGSL = "src/ShadersWGSL/", fs.ShadersStoreWGSL = {}, fs.IncludesShadersStoreWGSL = {}
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

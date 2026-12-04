@@ -1,11 +1,11 @@
 export const id = 111;
 export const ids = [111];
 export const modules = {
-  6402: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      default: () => tU
+  6570: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      default: () => fs
     });
-    const tU = String.raw`export interface GameApi {
+    const fs = String.raw`export interface GameApi {
 		/** The ID of the player running the code.
 		 *
 		 * Lobby code usually has nobody running it, so this is null.
@@ -1792,7 +1792,7 @@ despawnVehicle(vehicleId: EntityId): void
  */
 addFollowingEntityToPlayer(playerId: EntityId, eId: EntityId, offset?: number[], followsPlayerRotation?: boolean): void
 /**
- * Remove following entity from an entity
+ * Remove following entity from an entity. Does nothing for an entity that follows nothing, such as a dropped item
  * @param playerId
  * @param entityEId
  */
@@ -2695,10 +2695,12 @@ export type BedwarsShopItemMeta = {
 	stackable?: true
 	/** A tiered line's offer (gear, Alarm): how many of its \`total\` tiers the player owns, all of them once maxed */
 	tiers?: { owned: number; total: number }
-	/** One of the Upgrade board's stats: \`tiers.owned\` of its tiers owned, each tier's price in the item's currency */
-	board?: { stat: BedwarsBoardStat; prices: number[] }
+	/** One of the Upgrade board's stats, \`tiers.owned\` of its tiers owned: the item is its next tier, or its maxed one */
+	board?: BedwarsBoardStat
 	/** Can no longer be had (Fortified Bed once the bed is gone): shown crossed out rather than owned */
 	lost?: true
+	/** Its Quick Buy entry, the same for every tier of a line: set on the items a player can pin, in every tab */
+	pin?: string
 }
 
 export type BedwarsBoardStat = (_TypeOf["bedwarsBoardStats"])[number]
@@ -2723,7 +2725,14 @@ export type SmpShopCategoryKind = "sell" | "market" | "collect" | "orders" | "my
 
 export type LoadoutShopCategory = { slot: "gun" } | { slot: "perk"; tier: number; points: number; pointsCurrency: string }
 
-export type BedwarsShopCategory = { tab: BedwarsShopTab }
+export type BedwarsShopCategory = {
+	tab: BedwarsShopTab
+	/**
+	 * Quick Buy's, for a player who may edit it: the \`pin\` of each item they pinned, in their order, Reset's list and how
+	 * many they may pin
+	 */
+	quickBuy?: { pins: string[]; defaults: string[]; maxPins: number }
+}
 
 export type BedwarsShopTab = "quickBuy" | "blocks" | "combat" | "utility" | "upgrades" | "lucky" | "luckyUpgrades"
 
@@ -4554,4 +4563,4 @@ export type OtherEntitySettings = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

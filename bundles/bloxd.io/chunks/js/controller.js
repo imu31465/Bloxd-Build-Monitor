@@ -1,609 +1,609 @@
 export const id = 37;
 export const ids = [37];
 export const modules = {
-  10194: (UU, uU, FU) => {
-    var tU = {
-      "./nintendo/A.svg": 10199,
-      "./nintendo/B.svg": 10203,
-      "./nintendo/Down.svg": 10207,
-      "./nintendo/Home.svg": 10214,
-      "./nintendo/LB.svg": 10220,
-      "./nintendo/LS.svg": 10227,
-      "./nintendo/LT.svg": 10233,
-      "./nintendo/Left.svg": 10241,
-      "./nintendo/LeftStick.svg": 10243,
-      "./nintendo/Menu.svg": 10251,
-      "./nintendo/RB.svg": 10260,
-      "./nintendo/RS.svg": 10268,
-      "./nintendo/RT.svg": 10277,
-      "./nintendo/Right.svg": 10286,
-      "./nintendo/RightStick.svg": 10290,
-      "./nintendo/Up.svg": 10296,
-      "./nintendo/View.svg": 10300,
-      "./nintendo/X.svg": 10302,
-      "./nintendo/Y.svg": 10304,
-      "./playstation/A.svg": 10311,
-      "./playstation/B.svg": 10319,
-      "./playstation/Down.svg": 10323,
-      "./playstation/Home.svg": 10328,
-      "./playstation/LB.svg": 10331,
-      "./playstation/LS.svg": 10339,
-      "./playstation/LT.svg": 10346,
-      "./playstation/Left.svg": 10353,
-      "./playstation/LeftStick.svg": 10362,
-      "./playstation/Menu.svg": 10365,
-      "./playstation/RB.svg": 10374,
-      "./playstation/RS.svg": 10377,
-      "./playstation/RT.svg": 10385,
-      "./playstation/Right.svg": 10394,
-      "./playstation/RightStick.svg": 10397,
-      "./playstation/Up.svg": 10406,
-      "./playstation/View.svg": 10408,
-      "./playstation/X.svg": 10415,
-      "./playstation/Y.svg": 10422,
-      "./steamdeck/A.svg": 10430,
-      "./steamdeck/B.svg": 10439,
-      "./steamdeck/Down.svg": 10443,
-      "./steamdeck/Home.svg": 10451,
-      "./steamdeck/LB.svg": 10455,
-      "./steamdeck/LS.svg": 10459,
-      "./steamdeck/LT.svg": 10467,
-      "./steamdeck/Left.svg": 10474,
-      "./steamdeck/LeftStick.svg": 10483,
-      "./steamdeck/Menu.svg": 10485,
-      "./steamdeck/RB.svg": 10488,
-      "./steamdeck/RS.svg": 10496,
-      "./steamdeck/RT.svg": 10500,
-      "./steamdeck/Right.svg": 10503,
-      "./steamdeck/RightStick.svg": 10505,
-      "./steamdeck/Up.svg": 10508,
-      "./steamdeck/View.svg": 10517,
-      "./steamdeck/X.svg": 10524,
-      "./steamdeck/Y.svg": 10531,
-      "./xbox/A.svg": 10534,
-      "./xbox/B.svg": 10540,
-      "./xbox/Down.svg": 10546,
-      "./xbox/Home.svg": 10553,
-      "./xbox/LB.svg": 10559,
-      "./xbox/LS.svg": 10566,
-      "./xbox/LT.svg": 10570,
-      "./xbox/Left.svg": 10573,
-      "./xbox/LeftStick.svg": 10581,
-      "./xbox/Menu.svg": 10589,
-      "./xbox/RB.svg": 10593,
-      "./xbox/RS.svg": 10602,
-      "./xbox/RT.svg": 10604,
-      "./xbox/Right.svg": 10611,
-      "./xbox/RightStick.svg": 10616,
-      "./xbox/Up.svg": 10618,
-      "./xbox/View.svg": 10625,
-      "./xbox/X.svg": 10633,
-      "./xbox/Y.svg": 10640
+  10264: (ss, ds, xs) => {
+    var fs = {
+      "./nintendo/A.svg": 10269,
+      "./nintendo/B.svg": 10278,
+      "./nintendo/Down.svg": 10287,
+      "./nintendo/Home.svg": 10295,
+      "./nintendo/LB.svg": 10303,
+      "./nintendo/LS.svg": 10310,
+      "./nintendo/LT.svg": 10314,
+      "./nintendo/Left.svg": 10316,
+      "./nintendo/LeftStick.svg": 10318,
+      "./nintendo/Menu.svg": 10324,
+      "./nintendo/RB.svg": 10333,
+      "./nintendo/RS.svg": 10337,
+      "./nintendo/RT.svg": 10344,
+      "./nintendo/Right.svg": 10350,
+      "./nintendo/RightStick.svg": 10355,
+      "./nintendo/Up.svg": 10359,
+      "./nintendo/View.svg": 10364,
+      "./nintendo/X.svg": 10373,
+      "./nintendo/Y.svg": 10378,
+      "./playstation/A.svg": 10383,
+      "./playstation/B.svg": 10389,
+      "./playstation/Down.svg": 10398,
+      "./playstation/Home.svg": 10405,
+      "./playstation/LB.svg": 10411,
+      "./playstation/LS.svg": 10419,
+      "./playstation/LT.svg": 10427,
+      "./playstation/Left.svg": 10436,
+      "./playstation/LeftStick.svg": 10442,
+      "./playstation/Menu.svg": 10446,
+      "./playstation/RB.svg": 10453,
+      "./playstation/RS.svg": 10459,
+      "./playstation/RT.svg": 10465,
+      "./playstation/Right.svg": 10474,
+      "./playstation/RightStick.svg": 10476,
+      "./playstation/Up.svg": 10483,
+      "./playstation/View.svg": 10492,
+      "./playstation/X.svg": 10499,
+      "./playstation/Y.svg": 10504,
+      "./steamdeck/A.svg": 10509,
+      "./steamdeck/B.svg": 10513,
+      "./steamdeck/Down.svg": 10517,
+      "./steamdeck/Home.svg": 10519,
+      "./steamdeck/LB.svg": 10523,
+      "./steamdeck/LS.svg": 10531,
+      "./steamdeck/LT.svg": 10539,
+      "./steamdeck/Left.svg": 10541,
+      "./steamdeck/LeftStick.svg": 10546,
+      "./steamdeck/Menu.svg": 10555,
+      "./steamdeck/RB.svg": 10560,
+      "./steamdeck/RS.svg": 10567,
+      "./steamdeck/RT.svg": 10572,
+      "./steamdeck/Right.svg": 10575,
+      "./steamdeck/RightStick.svg": 10579,
+      "./steamdeck/Up.svg": 10586,
+      "./steamdeck/View.svg": 10592,
+      "./steamdeck/X.svg": 10596,
+      "./steamdeck/Y.svg": 10603,
+      "./xbox/A.svg": 10606,
+      "./xbox/B.svg": 10613,
+      "./xbox/Down.svg": 10618,
+      "./xbox/Home.svg": 10622,
+      "./xbox/LB.svg": 10628,
+      "./xbox/LS.svg": 10631,
+      "./xbox/LT.svg": 10636,
+      "./xbox/Left.svg": 10640,
+      "./xbox/LeftStick.svg": 10648,
+      "./xbox/Menu.svg": 10652,
+      "./xbox/RB.svg": 10659,
+      "./xbox/RS.svg": 10668,
+      "./xbox/RT.svg": 10672,
+      "./xbox/Right.svg": 10679,
+      "./xbox/RightStick.svg": 10685,
+      "./xbox/Up.svg": 10687,
+      "./xbox/View.svg": 10694,
+      "./xbox/X.svg": 10697,
+      "./xbox/Y.svg": 10706
     };
 
-    function aU(UU) {
-      var uU = gU(UU);
-      return FU(uU)
+    function Bs(ss) {
+      var ds = Gs(ss);
+      return xs(ds)
     }
 
-    function gU(UU) {
-      if (!FU.o(tU, UU)) {
-        var uU = new Error("Cannot find module '" + UU + "'");
-        throw uU.code = "MODULE_NOT_FOUND", uU
+    function Gs(ss) {
+      if (!xs.o(fs, ss)) {
+        var ds = new Error("Cannot find module '" + ss + "'");
+        throw ds.code = "MODULE_NOT_FOUND", ds
       }
-      return tU[UU]
+      return fs[ss]
     }
-    aU.keys = function() {
-      return Object.keys(tU)
-    }, aU.resolve = gU, UU.exports = aU, aU.id = 10194
+    Bs.keys = function() {
+      return Object.keys(fs)
+    }, Bs.resolve = Gs, ss.exports = Bs, Bs.id = 10264
   },
-  10797: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => SU,
-      g: () => yU,
-      h: () => cU
+  10854: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ts,
+      g: () => cs,
+      i: () => Hs
     });
-    var tU = FU(55),
-      aU = FU(6053),
-      gU = FU(1342),
-      pU = FU(1789),
-      nU = FU(25),
-      NU = FU(5429),
-      dU = FU(3523),
-      AU = FU(1487),
-      oU = FU(4089),
-      WU = FU(2400),
-      KU = FU(2453),
-      xU = FU(1424),
-      LU = FU(22),
-      eU = FU(1999),
-      bU = FU(1331),
-      qU = FU.n(bU),
-      CU = FU(10802),
-      vU = FU(10804),
-      iU = FU(10806),
-      sU = FU(10706),
-      GU = FU(10809),
-      PU = FU(4461),
-      hU = (FU(10814), FU(1548));
-    let EU = null;
+    var fs = xs(66),
+      Bs = xs(5948),
+      Gs = xs(1331),
+      Ys = xs(1765),
+      Xs = xs(19),
+      rs = xs(5297),
+      Es = xs(3505),
+      qs = xs(776),
+      Ns = xs(4029),
+      Ks = xs(2367),
+      ws = xs(2421),
+      Ls = xs(1418),
+      Vs = xs(16),
+      Fs = xs(1956),
+      is = xs(1311),
+      Os = xs.n(is),
+      ps = xs(10860),
+      us = xs(10862),
+      gs = xs(10865),
+      es = xs(10782),
+      Rs = xs(10872),
+      Ss = xs(4387),
+      bs = (xs(10874), xs(1518));
+    let Ws = null;
 
-    function yU() {
-      return null !== EU
+    function cs() {
+      return null !== Ws
     }
 
-    function cU() {
-      return "pad" === EU
+    function Hs() {
+      return "pad" === Ws
     }
 
-    function zU() {
-      return "inGame" === LU.d.get("gameState") && !(0, eU.n)()
+    function vs() {
+      return "inGame" === Vs.c.get("gameState") && !(0, Fs.s)()
     }
 
-    function JU(UU) {
-      return (0, vU.w)(UU, AU.k, vU.h, vU.j, vU.m)
+    function Us(ss) {
+      return (0, us.q)(ss, qs.m, us.g, us.h, us.i)
     }
-    const SU = (0, tU.memo)((function() {
+    const Ts = (0, fs.memo)((function() {
       const {
-        t: UU
-      } = (0, xU.C)(), {
-        userContext: uU
-      } = (0, gU.b)(), [FU, LU] = (0, tU.useState)(null), [bU, yU] = (0, tU.useState)(null), cU = (0, tU.useRef)(null), SU = (0, tU.useCallback)((UU => {
-        cU.current = UU, yU(UU)
-      }), []), ZU = (0, tU.useRef)(0), jU = (0, tU.useRef)(null), QU = (0, tU.useRef)({
+        t: ss
+      } = (0, Ls.I)(), {
+        userContext: ds
+      } = (0, Gs.d)(), [xs, Vs] = (0, fs.useState)(null), [is, cs] = (0, fs.useState)(null), Hs = (0, fs.useRef)(null), Ts = (0, fs.useCallback)((ss => {
+        Hs.current = ss, cs(ss)
+      }), []), ys = (0, fs.useRef)(0), Zs = (0, fs.useRef)(null), Cs = (0, fs.useRef)({
         x: 0,
         y: 0
-      }), [rU, IU] = (0, tU.useState)(0), kU = (0, tU.useMemo)((() => function(UU) {
-        const uU = [];
-        for (let tU = 0; tU < AU.k; tU++) {
-          var FU;
-          uU.push(null !== (FU = UU[tU]) && void 0 !== FU ? FU : null)
+      }), [As, zs] = (0, fs.useState)(0), as = (0, fs.useMemo)((() => function(ss) {
+        const ds = [];
+        for (let fs = 0; fs < qs.m; fs++) {
+          var xs;
+          ds.push(null !== (xs = ss[fs]) && void 0 !== xs ? xs : null)
         }
-        return uU
-      }((0, oU.j)(uU.getPlayerCosmetics().emote))), [uU, rU]);
-      (0, KU.c)("cosmeticsUpdated", (UU => {
-        UU.some((UU => UU.local && "emote" === UU.hU)) && IU((UU => UU + 1))
+        return ds
+      }((0, Ns.e)(ds.getPlayerCosmetics().emote))), [ds, As]);
+      (0, ws.d)("cosmeticsUpdated", (ss => {
+        ss.some((ss => ss.local && "emote" === ss.pj)) && zs((ss => ss + 1))
       }));
-      const BU = (0, tU.useRef)(!1),
-        MU = (0, tU.useCallback)((function(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          "pad" === UU && (0, iU.f)(), BU.current = uU, QU.current = {
+      const ls = (0, fs.useRef)(!1),
+        os = (0, fs.useCallback)((function(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          "pad" === ss && (0, gs.c)(), ls.current = ds, Cs.current = {
             x: 0,
             y: 0
-          }, SU(null), LU(UU)
-        }), [SU]),
-        XU = (0, tU.useCallback)((() => {
-          LU(null), SU(null), QU.current = {
+          }, Ts(null), Vs(ss)
+        }), [Ts]),
+        ms = (0, fs.useCallback)((() => {
+          Vs(null), Ts(null), Cs.current = {
             x: 0,
             y: 0
           }
-        }), [SU]),
-        RU = (0, tU.useCallback)((UU => {
-          if (Date.now() < ZU.current) return;
-          const uU = (0, dU.g)(UU),
-            FU = !!uU.holdUntilMove,
-            tU = FU ? 600 : Math.ceil(1e3 * uU.animation.animation_length / dU.b) + 200;
-          ZU.current = Date.now() + tU, jU.current = UU, WU.gameBridge.send("playEmote", UU), WU.gameBridge.send("applyTemporaryThirdPerson", FU ? {} : {
-            durationMs: tU
+        }), [Ts]),
+        Is = (0, fs.useCallback)((ss => {
+          if (Date.now() < ys.current) return;
+          const ds = (0, Es.l)(ss),
+            xs = !!ds.holdUntilMove,
+            fs = xs ? 600 : Math.ceil(1e3 * ds.animation.animation_length / Es.e) + 200;
+          ys.current = Date.now() + fs, Zs.current = ss, Ks.gameBridge.send("playEmote", ss), Ks.gameBridge.send("applyTemporaryThirdPerson", xs ? {} : {
+            durationMs: fs
           })
         }), []);
-      (0, pU.d)("requestToggleEmoteWheel", (() => {
-        null === FU ? zU() && MU("click") : XU()
-      })), (0, pU.d)("requestEmoteWheelHoldOpen", (() => {
-        null === FU && zU() && MU((0, CU.b)() ? "hold" : "click")
-      })), (0, pU.d)("requestEmoteWheelPadOpen", (UU => {
-        null !== FU || !zU() || (0, sU.e)() || (0, GU.r)() || MU("pad", UU)
-      })), (0, pU.d)("requestEmoteRepeatLast", (() => {
-        if (null !== FU || !zU() || (0, sU.e)() || (0, GU.r)()) return;
-        const UU = jU.current;
-        null !== UU && kU.includes(UU) ? RU(UU) : MU("pad", !0)
+      (0, Ys.e)("requestToggleEmoteWheel", (() => {
+        null === xs ? vs() && os("click") : ms()
+      })), (0, Ys.e)("requestEmoteWheelHoldOpen", (() => {
+        null === xs && vs() && os((0, ps.d)() ? "hold" : "click")
+      })), (0, Ys.e)("requestEmoteWheelPadOpen", (ss => {
+        null !== xs || !vs() || (0, es.d)() || (0, Rs.t)() || os("pad", ss)
+      })), (0, Ys.e)("requestEmoteRepeatLast", (() => {
+        if (null !== xs || !vs() || (0, es.d)() || (0, Rs.t)()) return;
+        const ss = Zs.current;
+        null !== ss && as.includes(ss) ? Is(ss) : os("pad", !0)
       }));
-      const fU = () => {
-        const UU = cU.current,
-          uU = null !== UU ? kU[UU] : null;
-        null !== uU && "pad" === FU && Date.now() < ZU.current || (XU(), null !== uU && RU(uU))
+      const Qs = () => {
+        const ss = Hs.current,
+          ds = null !== ss ? as[ss] : null;
+        null !== ds && "pad" === xs && Date.now() < ys.current || (ms(), null !== ds && Is(ds))
       };
-      (0, pU.d)("emoteWheelPadAim", (UU => {
-        if ("pad" !== FU) return;
-        const uU = (0, vU.J)(UU, AU.k, cU.current);
-        SU(null !== uU && null !== kU[uU] ? uU : null)
-      })), (0, pU.d)("requestEmoteWheelPadCommit", (UU => {
-        "pad" !== FU || UU && BU.current || fU()
-      })), (0, pU.d)("appManagerUpdated|activeInputDevice", (UU => {
-        null !== FU && "pad" === FU !== ("gamepad" === UU) && XU()
-      })), (0, tU.useLayoutEffect)((() => (EU = FU, (0, NU.v)("emoteWheel", "pad" === FU), nU.h.ao(NU.n), () => {
-        EU = null, (0, NU.v)("emoteWheel", !1), nU.h.ao(NU.n)
-      })), [FU]), (0, pU.d)("requestEmoteWheelHoldRelease", (() => {
-        "hold" === FU && fU()
-      })), (0, pU.d)("requestEmoteWheelClose", (() => {
-        null !== FU && XU()
-      })), (0, pU.d)("appManagerUpdated|gameState", (UU => {
-        "inGame" !== UU && XU()
+      (0, Ys.e)("emoteWheelPadAim", (ss => {
+        if ("pad" !== xs) return;
+        const ds = (0, us.x)(ss, qs.m, Hs.current);
+        Ts(null !== ds && null !== as[ds] ? ds : null)
+      })), (0, Ys.e)("requestEmoteWheelPadCommit", (ss => {
+        "pad" !== xs || ss && ls.current || Qs()
+      })), (0, Ys.e)("appManagerUpdated|activeInputDevice", (ss => {
+        null !== xs && "pad" === xs !== ("gamepad" === ss) && ms()
+      })), (0, fs.useLayoutEffect)((() => (Ws = xs, (0, rs.t)("emoteWheel", "pad" === xs), Xs.k.EE(rs.l), () => {
+        Ws = null, (0, rs.t)("emoteWheel", !1), Xs.k.EE(rs.l)
+      })), [xs]), (0, Ys.e)("requestEmoteWheelHoldRelease", (() => {
+        "hold" === xs && Qs()
+      })), (0, Ys.e)("requestEmoteWheelClose", (() => {
+        null !== xs && ms()
+      })), (0, Ys.e)("appManagerUpdated|gameState", (ss => {
+        "inGame" !== ss && ms()
       }));
-      const lU = () => {
-        (0, eU.n)() && XU()
+      const ks = () => {
+        (0, Fs.s)() && ms()
       };
-      if ((0, pU.d)("appManagerUpdated|openEverythingMenuName", lU), (0, pU.d)("appManagerUpdated|openInGameMenuName", lU), (0, pU.d)("pointerLockUpdate", (UU => {
-          UU || "hold" !== FU || XU()
-        })), (0, tU.useEffect)((() => {
-          if (null === FU) return;
-          const UU = UU => {
-            "Escape" === UU.key && (UU.stopImmediatePropagation(), UU.preventDefault(), XU())
+      if ((0, Ys.e)("appManagerUpdated|openEverythingMenuName", ks), (0, Ys.e)("appManagerUpdated|openInGameMenuName", ks), (0, Ys.e)("pointerLockUpdate", (ss => {
+          ss || "hold" !== xs || ms()
+        })), (0, fs.useEffect)((() => {
+          if (null === xs) return;
+          const ss = ss => {
+            "Escape" === ss.key && (ss.stopImmediatePropagation(), ss.preventDefault(), ms())
           };
-          return document.addEventListener("keydown", UU, !0), () => {
-            document.removeEventListener("keydown", UU, !0)
+          return document.addEventListener("keydown", ss, !0), () => {
+            document.removeEventListener("keydown", ss, !0)
           }
-        }), [FU, XU]), (0, aU.d)(!0, "click" === FU, "EmoteWheelOverlay"), (0, tU.useEffect)((() => {
-          if ("hold" === FU) return WU.gameBridge.send("holdEmoteWheel", !0), () => {
-            WU.gameBridge.send("holdEmoteWheel", !1)
+        }), [xs, ms]), (0, Bs.c)(!0, "click" === xs, "EmoteWheelOverlay"), (0, fs.useEffect)((() => {
+          if ("hold" === xs) return Ks.gameBridge.send("holdEmoteWheel", !0), () => {
+            Ks.gameBridge.send("holdEmoteWheel", !1)
           }
-        }), [FU]), (0, tU.useEffect)((() => {
-          if ("hold" !== FU) return;
-          const UU = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
-            uU = vU.t * UU,
-            tU = vU.r * UU,
-            aU = UU => {
-              let FU = QU.current.x + UU.movementX,
-                aU = QU.current.y + UU.movementY;
-              const gU = Math.hypot(FU, aU);
-              if (gU > uU) {
-                const UU = uU / gU;
-                FU *= UU, aU *= UU
+        }), [xs]), (0, fs.useEffect)((() => {
+          if ("hold" !== xs) return;
+          const ss = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
+            ds = us.n * ss,
+            fs = us.m * ss,
+            Bs = ss => {
+              let xs = Cs.current.x + ss.movementX,
+                Bs = Cs.current.y + ss.movementY;
+              const Gs = Math.hypot(xs, Bs);
+              if (Gs > ds) {
+                const ss = ds / Gs;
+                xs *= ss, Bs *= ss
               }
-              QU.current = {
-                x: FU,
-                y: aU
-              }, SU(function(UU, uU, FU, tU) {
-                if (Math.hypot(UU, uU) < FU) return null;
-                const aU = (0, vU.A)(UU, uU, AU.k);
-                return null === tU[aU] ? null : aU
-              }(FU, aU, tU, kU))
+              Cs.current = {
+                x: xs,
+                y: Bs
+              }, Ts(function(ss, ds, xs, fs) {
+                if (Math.hypot(ss, ds) < xs) return null;
+                const Bs = (0, us.r)(ss, ds, qs.m);
+                return null === fs[Bs] ? null : Bs
+              }(xs, Bs, fs, as))
             };
-          return document.addEventListener("mousemove", aU), () => {
-            document.removeEventListener("mousemove", aU)
+          return document.addEventListener("mousemove", Bs), () => {
+            document.removeEventListener("mousemove", Bs)
           }
-        }), [FU, kU, SU]), null === FU) return null;
-      const OU = "hold" === FU || "pad" === FU,
-        TU = null !== bU ? kU[bU] : null,
-        HU = null !== TU ? (0, dU.g)(TU).displayName : UU("emotes:pickEmote");
-      return (0, hU.jsx)("div", {
-        className: qU()("EmoteWheelOverlay", {
-          EmoteWheelOverlayPad: "pad" === FU
+        }), [xs, as, Ts]), null === xs) return null;
+      const Ps = "hold" === xs || "pad" === xs,
+        ns = null !== is ? as[is] : null,
+        Ms = null !== ns ? (0, Es.l)(ns).displayName : ss("emotes:pickEmote");
+      return (0, bs.jsx)("div", {
+        className: Os()("EmoteWheelOverlay", {
+          EmoteWheelOverlayPad: "pad" === xs
         }),
-        onMouseDown: UU => {
-          UU.target === UU.currentTarget && XU()
+        onMouseDown: ss => {
+          ss.target === ss.currentTarget && ms()
         },
-        children: (0, hU.jsxs)("div", {
+        children: (0, bs.jsxs)("div", {
           className: "EmoteWheel",
           style: {
-            width: 2 * vU.t + "rem",
-            height: 2 * vU.t + "rem"
+            width: 2 * us.n + "rem",
+            height: 2 * us.n + "rem"
           },
-          children: [(0, hU.jsxs)("svg", {
+          children: [(0, bs.jsxs)("svg", {
             className: "EmoteWheelSvg",
-            viewBox: `0 0 ${vU.p} ${vU.p}`,
-            children: [kU.map(((uU, FU) => {
-              const tU = null !== uU,
-                aU = OU && FU === bU;
-              return (0, hU.jsx)("path", {
-                d: JU(FU),
-                className: qU()("EmoteWheelWedge", {
-                  EmoteWheelWedgeHighlighted: aU,
-                  EmoteWheelWedgeDisabled: !tU
+            viewBox: `0 0 ${us.k} ${us.k}`,
+            children: [as.map(((ds, xs) => {
+              const fs = null !== ds,
+                Bs = Ps && xs === is;
+              return (0, bs.jsx)("path", {
+                d: Us(xs),
+                className: Os()("EmoteWheelWedge", {
+                  EmoteWheelWedgeHighlighted: Bs,
+                  EmoteWheelWedgeDisabled: !fs
                 }),
-                onClick: UU => {
-                  UU.stopPropagation(), null !== uU && (UU => {
-                    XU(), RU(UU)
-                  })(uU)
+                onClick: ss => {
+                  ss.stopPropagation(), null !== ds && (ss => {
+                    ms(), Is(ss)
+                  })(ds)
                 },
-                "aria-label": null !== uU ? (0, dU.g)(uU).displayName : UU("emotes:emptySlot")
-              }, FU)
-            })), (0, hU.jsx)("circle", {
+                "aria-label": null !== ds ? (0, Es.l)(ds).displayName : ss("emotes:emptySlot")
+              }, xs)
+            })), (0, bs.jsx)("circle", {
               className: "EmoteWheelOuterRing",
-              cx: vU.h,
-              cy: vU.h,
-              r: vU.m
-            }), (0, hU.jsx)("circle", {
+              cx: us.g,
+              cy: us.g,
+              r: us.i
+            }), (0, bs.jsx)("circle", {
               className: "EmoteWheelInnerRing",
-              cx: vU.h,
-              cy: vU.h,
-              r: vU.j
-            }), OU && null !== bU && (0, hU.jsx)("path", {
+              cx: us.g,
+              cy: us.g,
+              r: us.h
+            }), Ps && null !== is && (0, bs.jsx)("path", {
               className: "EmoteWheelWedgeOutline",
-              d: JU(bU)
+              d: Us(is)
             })]
-          }), kU.map(((UU, uU) => {
-            const FU = null !== UU,
-              tU = OU && uU === bU,
-              aU = (0, vU.D)(uU, AU.k),
-              gU = vU.d * Math.cos(aU),
-              pU = vU.d * Math.sin(aU);
-            return (0, hU.jsx)("div", {
-              className: qU()("EmoteWheelSlotIcon", {
-                EmoteWheelSlotIconHighlighted: tU,
-                EmoteWheelSlotIconDisabled: !FU
+          }), as.map(((ss, ds) => {
+            const xs = null !== ss,
+              fs = Ps && ds === is,
+              Bs = (0, us.v)(ds, qs.m),
+              Gs = us.e * Math.cos(Bs),
+              Ys = us.e * Math.sin(Bs);
+            return (0, bs.jsx)("div", {
+              className: Os()("EmoteWheelSlotIcon", {
+                EmoteWheelSlotIconHighlighted: fs,
+                EmoteWheelSlotIconDisabled: !xs
               }),
               style: {
-                left: `calc(50% + ${gU}rem)`,
-                top: `calc(50% + ${pU}rem)`,
-                backgroundImage: FU ? `url(${(0,PU.e)("emote",UU)})` : void 0
+                left: `calc(50% + ${Gs}rem)`,
+                top: `calc(50% + ${Ys}rem)`,
+                backgroundImage: xs ? `url(${(0,Ss.e)("emote",ss)})` : void 0
               },
               "aria-hidden": !0
-            }, uU)
-          })), (0, hU.jsx)("div", {
+            }, ds)
+          })), (0, bs.jsx)("div", {
             className: "EmoteWheelHint SmallTextBold",
-            children: HU
+            children: Ms
           })]
         })
       })
     }))
   },
-  6617: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => xU,
-      d: () => vU,
-      g: () => LU,
-      k: () => CU
+  6799: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ls,
+      i: () => us,
+      l: () => Vs,
+      o: () => ps
     });
-    var tU = FU(55),
-      aU = FU(6621),
-      gU = FU(5834),
-      pU = FU(1679),
-      nU = FU(4961),
-      NU = FU(1331),
-      dU = FU.n(NU),
-      AU = FU(1667),
-      oU = FU(2155),
-      WU = FU(6641),
-      KU = FU(1548);
+    var fs = xs(66),
+      Bs = xs(6802),
+      Gs = xs(5695),
+      Ys = xs(1646),
+      Xs = xs(4846),
+      rs = xs(1311),
+      Es = xs.n(rs),
+      qs = xs(1636),
+      Ns = xs(2102),
+      Ks = xs(6824),
+      ws = xs(1518);
 
-    function xU(UU) {
+    function Ls(ss) {
       let {
-        label: uU,
-        onClick: FU,
-        checked: tU,
-        circleInfoText: aU,
-        className: nU,
-        disabled: NU,
-        note: AU
-      } = UU;
-      return (0, KU.jsxs)("div", {
-        "aria-disabled": NU || void 0,
+        label: ds,
+        onClick: xs,
+        checked: fs,
+        circleInfoText: Bs,
+        className: Xs,
+        disabled: rs,
+        note: qs
+      } = ss;
+      return (0, ws.jsxs)("div", {
+        "aria-disabled": rs || void 0,
         "data-pad-focusable": !0,
-        className: dU()("SettingBox CheckboxContainer", {
-          [nU]: nU,
-          SettingBoxDisabled: NU
+        className: Es()("SettingBox CheckboxContainer", {
+          [Xs]: Xs,
+          SettingBoxDisabled: rs
         }),
         onClick: () => {
-          NU || FU(!tU)
+          rs || xs(!fs)
         },
-        children: [(0, KU.jsxs)("div", {
+        children: [(0, ws.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, KU.jsx)("label", {
+          children: [(0, ws.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, KU.jsx)(gU.d, {
+            children: (0, ws.jsx)(Gs.e, {
               className: "SettingsCheckbox",
-              checked: tU,
-              disabled: NU,
+              checked: fs,
+              disabled: rs,
               onChange: () => {}
             })
-          }), (0, KU.jsxs)("div", {
+          }), (0, ws.jsxs)("div", {
             className: "CheckboxText",
-            children: [uU, aU && (0, KU.jsx)("span", {
-              onClick: UU => UU.stopPropagation(),
-              children: (0, KU.jsx)(pU.b, {
+            children: [ds, Bs && (0, ws.jsx)("span", {
+              onClick: ss => ss.stopPropagation(),
+              children: (0, ws.jsx)(Ys.b, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: aU
+                hoverInfo: Bs
               })
             })]
           })]
-        }), AU && (0, KU.jsx)("div", {
+        }), qs && (0, ws.jsx)("div", {
           className: "SettingNote",
-          children: AU
+          children: qs
         })]
       })
     }
 
-    function LU(UU) {
+    function Vs(ss) {
       let {
-        name: uU,
-        onChange: FU,
-        min: aU,
-        max: gU,
-        step: nU,
-        initValue: NU,
-        circleInfoText: AU,
-        format: oU,
-        className: WU,
-        padStep: xU,
-        disabled: LU = !1,
-        selectableMax: eU,
-        cappedNote: bU,
-        note: CU,
-        onChangeComplete: vU,
-        labelAction: iU
-      } = UU;
-      const [sU, GU] = (0, tU.useState)(NU), PU = (0, tU.useRef)(NU);
-      (0, tU.useEffect)((() => {
-        PU.current = NU, GU(NU)
-      }), [NU]);
-      const hU = void 0 !== eU && eU < gU,
-        EU = hU ? {
-          "--slider-selectable": (eU - aU) / (gU - aU)
+        name: ds,
+        onChange: xs,
+        min: Bs,
+        max: Gs,
+        step: Xs,
+        initValue: rs,
+        circleInfoText: qs,
+        format: Ns,
+        className: Ks,
+        padStep: Ls,
+        disabled: Vs = !1,
+        selectableMax: Fs,
+        cappedNote: is,
+        note: ps,
+        onChangeComplete: us,
+        labelAction: gs
+      } = ss;
+      const [es, Rs] = (0, fs.useState)(rs), Ss = (0, fs.useRef)(rs);
+      (0, fs.useEffect)((() => {
+        Ss.current = rs, Rs(rs)
+      }), [rs]);
+      const bs = void 0 !== Fs && Fs < Gs,
+        Ws = bs ? {
+          "--slider-selectable": (Fs - Bs) / (Gs - Bs)
         } : void 0,
-        yU = hU && bU ? bU : CU,
-        cU = (0, KU.jsxs)("div", {
+        cs = bs && is ? is : ps,
+        Hs = (0, ws.jsxs)("div", {
           className: "SliderText",
-          children: [`${uU}: ${oU?oU(sU):sU}`, AU && (0, KU.jsx)(pU.b, {
+          children: [`${ds}: ${Ns?Ns(es):es}`, qs && (0, ws.jsx)(Ys.b, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: AU
+            hoverInfo: qs
           })]
         });
-      return (0, KU.jsxs)("div", {
-        className: dU()("SettingBox SettingsSliderDiv", {
-          [WU]: WU,
-          SettingBoxDisabled: LU,
-          SliderCapped: hU
+      return (0, ws.jsxs)("div", {
+        className: Es()("SettingBox SettingsSliderDiv", {
+          [Ks]: Ks,
+          SettingBoxDisabled: Vs,
+          SliderCapped: bs
         }),
-        style: EU,
-        children: [void 0 === iU && cU, void 0 !== iU && (0, KU.jsxs)("div", {
+        style: Ws,
+        children: [void 0 === gs && Hs, void 0 !== gs && (0, ws.jsxs)("div", {
           className: "SliderHeader",
-          children: [cU, iU]
-        }), (0, KU.jsx)("div", {
+          children: [Hs, gs]
+        }), (0, ws.jsx)("div", {
           className: "SliderDiv",
-          children: (0, KU.jsx)(qU, {
-            value: sU,
-            min: aU,
-            max: gU,
-            step: nU,
-            onChange: UU => {
-              if (hU && UU >= eU && sU === eU) return;
-              const uU = hU ? Math.min(UU, eU) : UU;
-              PU.current = uU, GU(uU), FU(uU)
+          children: (0, ws.jsx)(Os, {
+            value: es,
+            min: Bs,
+            max: Gs,
+            step: Xs,
+            onChange: ss => {
+              if (bs && ss >= Fs && es === Fs) return;
+              const ds = bs ? Math.min(ss, Fs) : ss;
+              Ss.current = ds, Rs(ds), xs(ds)
             },
-            onChangeComplete: vU && (() => {
-              vU(PU.current)
+            onChangeComplete: us && (() => {
+              us(Ss.current)
             }),
-            format: oU,
-            padStep: xU,
-            disabled: LU
+            format: Ns,
+            padStep: Ls,
+            disabled: Vs
           })
-        }), yU && (0, KU.jsx)("div", {
+        }), cs && (0, ws.jsx)("div", {
           className: "SettingNote",
-          children: yU
+          children: cs
         })]
       })
     }
-    const eU = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const Fs = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function bU(UU) {
-      var uU;
-      return (null !== (uU = String(UU).split(".")[1]) && void 0 !== uU ? uU : "").length
+    function is(ss) {
+      var ds;
+      return (null !== (ds = String(ss).split(".")[1]) && void 0 !== ds ? ds : "").length
     }
 
-    function qU(UU) {
+    function Os(ss) {
       let {
-        value: uU,
-        min: FU,
-        max: gU,
-        step: pU,
-        onChange: nU,
-        orientation: NU,
-        reverse: dU,
-        setIsChanging: AU,
-        tooltip: oU,
-        labels: xU,
-        handleLabel: LU,
-        format: qU,
-        onChangeStart: CU,
-        onChangeComplete: vU,
-        padStep: iU,
-        disabled: sU = !1
-      } = UU;
-      const GU = (0, tU.useRef)(null),
-        PU = (0, tU.useRef)(null);
-      (0, tU.useLayoutEffect)((() => {
-        var UU, uU, FU;
-        const tU = null !== (UU = null === (uU = GU.current) || void 0 === uU ? void 0 : uU.querySelector(".rangeslider")) && void 0 !== UU ? UU : null;
-        null === tU || void 0 === tU || tU.setAttribute("data-pad-slider", ""), null === tU || void 0 === tU || tU.setAttribute("data-pad-focusable", ""), null === tU || void 0 === tU || null === (FU = tU.querySelector(".rangeslider__handle")) || void 0 === FU || FU.setAttribute("data-pad-slider-handle", ""), PU.current = tU
-      }), []), (0, tU.useLayoutEffect)((() => {
-        var UU, uU;
-        sU ? null === (UU = PU.current) || void 0 === UU || UU.setAttribute("aria-disabled", "true") : null === (uU = PU.current) || void 0 === uU || uU.removeAttribute("aria-disabled")
-      }), [sU]);
-      const hU = Math.max(bU(pU), bU(FU)),
-        EU = UU => {
-          if (UU >= gU) return gU;
-          if (UU <= FU) return FU;
-          const uU = Number((Math.round((UU - FU) / pU) * pU + FU).toFixed(hU));
-          return Math.min(gU, Math.max(FU, uU))
+        value: ds,
+        min: xs,
+        max: Gs,
+        step: Ys,
+        onChange: Xs,
+        orientation: rs,
+        reverse: Es,
+        setIsChanging: qs,
+        tooltip: Ns,
+        labels: Ls,
+        handleLabel: Vs,
+        format: Os,
+        onChangeStart: ps,
+        onChangeComplete: us,
+        padStep: gs,
+        disabled: es = !1
+      } = ss;
+      const Rs = (0, fs.useRef)(null),
+        Ss = (0, fs.useRef)(null);
+      (0, fs.useLayoutEffect)((() => {
+        var ss, ds, xs;
+        const fs = null !== (ss = null === (ds = Rs.current) || void 0 === ds ? void 0 : ds.querySelector(".rangeslider")) && void 0 !== ss ? ss : null;
+        null === fs || void 0 === fs || fs.setAttribute("data-pad-slider", ""), null === fs || void 0 === fs || fs.setAttribute("data-pad-focusable", ""), null === fs || void 0 === fs || null === (xs = fs.querySelector(".rangeslider__handle")) || void 0 === xs || xs.setAttribute("data-pad-slider-handle", ""), Ss.current = fs
+      }), []), (0, fs.useLayoutEffect)((() => {
+        var ss, ds;
+        es ? null === (ss = Ss.current) || void 0 === ss || ss.setAttribute("aria-disabled", "true") : null === (ds = Ss.current) || void 0 === ds || ds.removeAttribute("aria-disabled")
+      }), [es]);
+      const bs = Math.max(is(Ys), is(xs)),
+        Ws = ss => {
+          if (ss >= Gs) return Gs;
+          if (ss <= xs) return xs;
+          const ds = Number((Math.round((ss - xs) / Ys) * Ys + xs).toFixed(bs));
+          return Math.min(Gs, Math.max(xs, ds))
         },
-        yU = (0, tU.useRef)(vU);
-      yU.current = vU, (0, tU.useEffect)((() => {
-        const UU = GU.current;
-        if (!UU) return;
-        const uU = UU => {
-          var uU;
-          eU.has(UU.key) && (null === (uU = yU.current) || void 0 === uU || uU.call(yU))
+        cs = (0, fs.useRef)(us);
+      cs.current = us, (0, fs.useEffect)((() => {
+        const ss = Rs.current;
+        if (!ss) return;
+        const ds = ss => {
+          var ds;
+          Fs.has(ss.key) && (null === (ds = cs.current) || void 0 === ds || ds.call(cs))
         };
-        return UU.addEventListener("keyup", uU), () => {
-          UU.removeEventListener("keyup", uU)
+        return ss.addEventListener("keyup", ds), () => {
+          ss.removeEventListener("keyup", ds)
         }
       }), []);
-      const cU = (0, tU.useRef)(null),
-        zU = (0, tU.useRef)((() => {}));
-      zU.current = () => {
-        null === AU || void 0 === AU || AU(!1), null === vU || void 0 === vU || vU()
-      }, (0, tU.useLayoutEffect)((() => {
-        const UU = cU.current,
-          uU = GU.current;
-        let FU = !1;
-        const tU = () => {
-            UU.state.active && UU.handleEnd()
+      const Hs = (0, fs.useRef)(null),
+        vs = (0, fs.useRef)((() => {}));
+      vs.current = () => {
+        null === qs || void 0 === qs || qs(!1), null === us || void 0 === us || us()
+      }, (0, fs.useLayoutEffect)((() => {
+        const ss = Hs.current,
+          ds = Rs.current;
+        let xs = !1;
+        const fs = () => {
+            ss.state.active && ss.handleEnd()
           },
-          aU = UU => {
-            FU = Array.from(UU.touches).some((UU => UU.target instanceof Node && uU.contains(UU.target))), "touchcancel" !== UU.type || FU || tU()
+          Bs = ss => {
+            xs = Array.from(ss.touches).some((ss => ss.target instanceof Node && ds.contains(ss.target))), "touchcancel" !== ss.type || xs || fs()
           },
-          gU = () => {
-            FU || document.hasFocus() || tU()
+          Gs = () => {
+            xs || document.hasFocus() || fs()
           },
-          pU = UU => {
-            FU || UU.buttons !== 1 << [0, 2, 1][UU.button] || tU()
+          Ys = ss => {
+            xs || ss.buttons !== 1 << [0, 2, 1][ss.button] || fs()
           };
-        return uU.addEventListener("touchstart", aU, !0), uU.addEventListener("touchend", aU, !0), uU.addEventListener("touchcancel", aU, !0), window.addEventListener("blur", gU), document.addEventListener("mousedown", pU, !0), () => {
-          uU.removeEventListener("touchstart", aU, !0), uU.removeEventListener("touchend", aU, !0), uU.removeEventListener("touchcancel", aU, !0), window.removeEventListener("blur", gU), document.removeEventListener("mousedown", pU, !0), document.removeEventListener("mousemove", UU.handleDrag), document.removeEventListener("mouseup", UU.handleEnd), UU.state.active && zU.current()
+        return ds.addEventListener("touchstart", Bs, !0), ds.addEventListener("touchend", Bs, !0), ds.addEventListener("touchcancel", Bs, !0), window.addEventListener("blur", Gs), document.addEventListener("mousedown", Ys, !0), () => {
+          ds.removeEventListener("touchstart", Bs, !0), ds.removeEventListener("touchend", Bs, !0), ds.removeEventListener("touchcancel", Bs, !0), window.removeEventListener("blur", Gs), document.removeEventListener("mousedown", Ys, !0), document.removeEventListener("mousemove", ss.handleDrag), document.removeEventListener("mouseup", ss.handleEnd), ss.state.active && vs.current()
         }
       }), []);
-      const JU = (0, tU.useRef)(!1);
-      return (0, WU.f)(PU, {
-        adjust: UU => {
-          if (sU) return;
-          const tU = null !== iU && void 0 !== iU ? iU : Math.max(pU, Math.round((gU - FU) / 20 / pU) * pU),
-            aU = EU(uU + UU * tU * (dU ? -1 : 1));
-          aU !== uU && (null === CU || void 0 === CU || CU(), nU(aU), null === vU || void 0 === vU || vU())
+      const Us = (0, fs.useRef)(!1);
+      return (0, Ks.f)(Ss, {
+        adjust: ss => {
+          if (es) return;
+          const fs = null !== gs && void 0 !== gs ? gs : Math.max(Ys, Math.round((Gs - xs) / 20 / Ys) * Ys),
+            Bs = Ws(ds + ss * fs * (Es ? -1 : 1));
+          Bs !== ds && (null === ps || void 0 === ps || ps(), Xs(Bs), null === us || void 0 === us || us())
         },
-        setFraction: UU => {
-          if (sU) return;
-          const tU = EU(FU + (dU ? 1 - UU : UU) * (gU - FU));
-          tU !== uU && (JU.current || (JU.current = !0, null === CU || void 0 === CU || CU()), nU(tU))
+        setFraction: ss => {
+          if (es) return;
+          const fs = Ws(xs + (Es ? 1 - ss : ss) * (Gs - xs));
+          fs !== ds && (Us.current || (Us.current = !0, null === ps || void 0 === ps || ps()), Xs(fs))
         },
         endDrag: () => {
-          JU.current && (JU.current = !1, null === vU || void 0 === vU || vU())
+          Us.current && (Us.current = !1, null === us || void 0 === us || us())
         }
-      }), (0, KU.jsx)("div", {
-        ref: GU,
+      }), (0, ws.jsx)("div", {
+        ref: Rs,
         style: {
           display: "contents"
         },
-        children: (0, KU.jsx)(aU.e, {
-          ref: cU,
-          value: uU,
-          min: FU,
-          max: gU,
-          step: pU,
-          onChange: (UU, uU) => {
-            if ("keydown" !== uU.type) {
-              if ("mousemove" === uU.type && 0 === uU.buttons) return void cU.current.handleEnd();
-              if (cU.current.state.limit <= 0) return
+        children: (0, ws.jsx)(Bs.b, {
+          ref: Hs,
+          value: ds,
+          min: xs,
+          max: Gs,
+          step: Ys,
+          onChange: (ss, ds) => {
+            if ("keydown" !== ds.type) {
+              if ("mousemove" === ds.type && 0 === ds.buttons) return void Hs.current.handleEnd();
+              if (Hs.current.state.limit <= 0) return
             }
-            nU(EU(UU))
+            Xs(Ws(ss))
           },
-          orientation: NU,
-          reverse: dU,
-          tooltip: oU,
-          labels: xU,
-          handleLabel: LU,
-          format: qU,
+          orientation: rs,
+          reverse: Es,
+          tooltip: Ns,
+          labels: Ls,
+          handleLabel: Vs,
+          format: Os,
           onChangeStart: () => {
-            null === CU || void 0 === CU || CU(), null === AU || void 0 === AU || AU(!0)
+            null === ps || void 0 === ps || ps(), null === qs || void 0 === qs || qs(!0)
           },
           onChangeComplete: () => {
-            zU.current()
+            vs.current()
           }
         })
       })
     }
-    async function CU() {
-      const UU = AU.NotificationProvider.showPromptPopup({
+    async function ps() {
+      const ss = qs.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -611,128 +611,128 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await UU.getResult() && (0, oU.reloadBloxd)()
+      !0 === await ss.getResult() && (0, Ns.reloadBloxd)()
     }
 
-    function vU(UU) {
+    function us(ss) {
       let {
-        label: uU,
-        options: FU,
-        value: tU,
-        onChange: aU,
-        circleInfoText: gU
-      } = UU;
-      return (0, KU.jsxs)("div", {
+        label: ds,
+        options: xs,
+        value: fs,
+        onChange: Bs,
+        circleInfoText: Gs
+      } = ss;
+      return (0, ws.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, KU.jsxs)("div", {
+        children: [(0, ws.jsxs)("div", {
           className: "SliderText",
-          children: [uU, gU && (0, KU.jsx)(pU.b, {
+          children: [ds, Gs && (0, ws.jsx)(Ys.b, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: gU
+            hoverInfo: Gs
           })]
-        }), (0, KU.jsx)(nU.b, {
-          ariaLabel: uU,
-          options: FU,
-          value: tU,
-          onChange: aU
+        }), (0, ws.jsx)(Xs.d, {
+          ariaLabel: ds,
+          options: xs,
+          value: fs,
+          onChange: Bs
         })]
       })
     }
   },
-  10745: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => pU,
-      f: () => gU
+  10800: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ys,
+      h: () => Gs
     });
-    var tU = FU(2383);
-    const aU = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      gU = UU => "string" === typeof UU.icon && "" !== UU.icon && "string" === typeof UU.keycode && aU.test(UU.keycode),
-      pU = UU => "Space" === UU ? "_" : tU.j[UU]
+    var fs = xs(2342);
+    const Bs = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      Gs = ss => "string" === typeof ss.icon && "" !== ss.icon && "string" === typeof ss.keycode && Bs.test(ss.keycode),
+      Ys = ss => "Space" === ss ? "_" : fs.j[ss]
   },
-  10802: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => aU
+  10860: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Bs
     });
-    var tU = FU(22);
+    var fs = xs(16);
 
-    function aU() {
-      return !tU.d.get("isTouchScreen") && null !== document.pointerLockElement
+    function Bs() {
+      return !fs.c.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  10804: (UU, uU, FU) => {
-    FU.d(uU, {
-      A: () => oU,
-      D: () => AU,
-      H: () => WU,
-      J: () => KU,
-      d: () => gU,
-      h: () => nU,
-      j: () => dU,
-      m: () => NU,
-      p: () => pU,
-      r: () => aU,
-      t: () => tU,
-      w: () => xU
+  10862: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      g: () => Xs,
+      h: () => Es,
+      i: () => rs,
+      k: () => Ys,
+      m: () => Bs,
+      n: () => fs,
+      q: () => Ls,
+      r: () => Ns,
+      v: () => qs,
+      w: () => Ks,
+      x: () => ws
     });
-    const tU = 14,
-      aU = 6,
-      gU = (tU + aU) / 2,
-      pU = 200,
-      nU = pU / 2,
-      NU = pU / 2 - 1,
-      dU = aU / tU * (pU / 2),
-      AU = (UU, uU) => -Math.PI / 2 + 2 * UU * Math.PI / uU,
-      oU = (UU, uU, FU) => {
-        const tU = 2 * Math.PI / FU;
-        return (Math.round((Math.atan2(uU, UU) + Math.PI / 2) / tU) % FU + FU) % FU
+    const fs = 14,
+      Bs = 6,
+      Gs = (fs + Bs) / 2,
+      Ys = 200,
+      Xs = Ys / 2,
+      rs = Ys / 2 - 1,
+      Es = Bs / fs * (Ys / 2),
+      qs = (ss, ds) => -Math.PI / 2 + 2 * ss * Math.PI / ds,
+      Ns = (ss, ds, xs) => {
+        const fs = 2 * Math.PI / xs;
+        return (Math.round((Math.atan2(ds, ss) + Math.PI / 2) / fs) % xs + xs) % xs
       },
-      WU = .5,
-      KU = (UU, uU, FU) => Math.hypot(UU.x, UU.y) < WU ? FU : oU(UU.x, UU.y, uU),
-      xU = (UU, uU, FU, tU, aU) => {
-        const gU = Math.PI / uU,
-          pU = AU(UU, uU),
-          nU = pU - gU,
-          NU = pU + gU,
-          dU = (UU, uU) => `${FU+UU*Math.cos(uU)} ${FU+UU*Math.sin(uU)}`;
-        return [`M ${dU(tU,nU)}`, `L ${dU(aU,nU)}`, `A ${aU} ${aU} 0 0 1 ${dU(aU,NU)}`, `L ${dU(tU,NU)}`, `A ${tU} ${tU} 0 0 0 ${dU(tU,nU)}`, "Z"].join(" ")
+      Ks = .5,
+      ws = (ss, ds, xs) => Math.hypot(ss.x, ss.y) < Ks ? xs : Ns(ss.x, ss.y, ds),
+      Ls = (ss, ds, xs, fs, Bs) => {
+        const Gs = Math.PI / ds,
+          Ys = qs(ss, ds),
+          Xs = Ys - Gs,
+          rs = Ys + Gs,
+          Es = (ss, ds) => `${xs+ss*Math.cos(ds)} ${xs+ss*Math.sin(ds)}`;
+        return [`M ${Es(fs,Xs)}`, `L ${Es(Bs,Xs)}`, `A ${Bs} ${Bs} 0 0 1 ${Es(Bs,rs)}`, `L ${Es(fs,rs)}`, `A ${fs} ${fs} 0 0 0 ${Es(fs,Xs)}`, "Z"].join(" ")
       }
   },
-  10831: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => pU
+  10886: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys
     });
-    var tU = FU(55),
-      aU = FU(10777),
-      gU = FU(3888);
+    var fs = xs(66),
+      Bs = xs(10831),
+      Gs = xs(3847);
 
-    function pU() {
-      const UU = (0, gU.i)("shopInfo"),
-        [, uU] = (0, tU.useState)((() => (0, aU.c)(UU)));
-      return (0, gU.f)("shopInfo", (UU => {
-        uU((0, aU.c)(UU))
-      })), !(0, aU.c)(UU)
+    function Ys() {
+      const ss = (0, Gs.g)("shopInfo"),
+        [, ds] = (0, fs.useState)((() => (0, Bs.b)(ss)));
+      return (0, Gs.d)("shopInfo", (ss => {
+        ds((0, Bs.b)(ss))
+      })), !(0, Bs.b)(ss)
     }
   },
-  10139: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => pU,
-      g: () => aU,
-      i: () => gU,
-      l: () => WU,
-      m: () => oU,
-      p: () => dU,
-      q: () => nU,
-      r: () => tU,
-      v: () => KU,
-      z: () => xU
+  10213: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ys,
+      g: () => Bs,
+      i: () => Gs,
+      k: () => Ks,
+      m: () => Ns,
+      n: () => Es,
+      p: () => Xs,
+      t: () => fs,
+      u: () => ws,
+      v: () => Ls
     });
-    const tU = ["menuConfirm", "menuBack", "menuTabPrevious", "menuTabNext", "menuPageUp", "menuPageDown", "menuSecondary", "menuToggleCursor"],
-      aU = [{
+    const fs = ["menuConfirm", "menuBack", "menuTabPrevious", "menuTabNext", "menuPageUp", "menuPageDown", "menuSecondary", "menuToggleCursor"],
+      Bs = [{
         group: "gameplay",
         actions: ["jump", "sneak", "sneakToggle", "zoom", "sprint", "attack", "use", "hotbarPrevious", "hotbarNext", "inventory", "actionButton", "perspective", "pickBlock", "drop", "emoteWheel", "chat", "pause", "leaderboard"]
       }, {
         group: "menu",
-        actions: tU
+        actions: fs
       }, {
         group: "inventory",
         actions: ["inventoryPrimary", "inventorySecondary", "inventoryQuickMove", "inventoryClose", "inventoryPanelPrevious", "inventoryPanelNext", "inventoryDrop", "inventoryHotbarSwap"]
@@ -740,7 +740,7 @@ export const modules = {
         group: "keyboard",
         actions: ["keyboardType", "keyboardBackspace", "keyboardSpace", "keyboardCaretLeft", "keyboardCaretRight", "keyboardShift", "keyboardSymbols", "keyboardSubmit", "keyboardClose", "keyboardChannel"]
       }],
-      gU = {
+      Gs = {
         jump: "A",
         sneak: "B",
         sneakToggle: "RS",
@@ -786,35 +786,35 @@ export const modules = {
         keyboardClose: "B",
         keyboardChannel: "View"
       },
-      pU = [
+      Ys = [
         ["pickBlock", "perspective"],
         ["zoom", "sneakToggle"]
       ],
-      nU = UU => {
-        var uU;
-        return null !== (uU = pU.find((uU => uU.includes(UU)))) && void 0 !== uU ? uU : [UU]
+      Xs = ss => {
+        var ds;
+        return null !== (ds = Ys.find((ds => ds.includes(ss)))) && void 0 !== ds ? ds : [ss]
       },
-      NU = Object.fromEntries(aU.flatMap((UU => {
+      rs = Object.fromEntries(Bs.flatMap((ss => {
         let {
-          group: uU,
-          actions: FU
-        } = UU;
-        return FU.map((UU => [UU, uU]))
+          group: ds,
+          actions: xs
+        } = ss;
+        return xs.map((ss => [ss, ds]))
       }))),
-      dU = UU => NU[UU],
-      AU = {
+      Es = ss => rs[ss],
+      qs = {
         pause: ["menu"],
         leaderboard: ["menu"],
         inventory: ["menu"],
         menuPageUp: ["inventory"],
         menuPageDown: ["inventory"]
       },
-      oU = UU => {
-        var uU;
-        return [dU(UU), ...null !== (uU = AU[UU]) && void 0 !== uU ? uU : []]
+      Ns = ss => {
+        var ds;
+        return [Es(ss), ...null !== (ds = qs[ss]) && void 0 !== ds ? ds : []]
       },
-      WU = new Set(["menu", "inventory", "keyboard"]),
-      KU = {
+      Ks = new Set(["menu", "inventory", "keyboard"]),
+      ws = {
         jump: "jump",
         crouch: "sneak",
         sprint: "sprint",
@@ -833,98 +833,98 @@ export const modules = {
         OpenShop: "leaderboard",
         OpenEmoteWheel: "emoteWheel"
       },
-      xU = new Set(["forward", "backward", "left", "right"])
+      Ls = new Set(["forward", "backward", "left", "right"])
   },
-  10132: (UU, uU, FU) => {
-    FU.d(uU, {
-      A: () => PU,
-      D: () => CU,
-      F: () => EU,
-      I: () => AU,
-      J: () => hU,
-      L: () => zU,
-      e: () => qU,
-      h: () => iU,
-      k: () => WU,
-      l: () => KU,
-      o: () => SU,
-      s: () => cU,
-      t: () => yU,
-      v: () => vU,
-      w: () => JU
+  10209: (ss, ds, xs) => {
+    xs.d(ds, {
+      B: () => Ss,
+      F: () => ps,
+      G: () => Ws,
+      H: () => qs,
+      I: () => bs,
+      M: () => vs,
+      b: () => Os,
+      d: () => gs,
+      h: () => Ks,
+      k: () => ws,
+      o: () => Ts,
+      r: () => Hs,
+      u: () => cs,
+      v: () => us,
+      y: () => Us
     });
-    var tU = FU(10139),
-      aU = FU(10145),
-      gU = FU(10120),
-      pU = FU(10161);
-    const nU = UU => {
-        var uU, FU;
-        return null !== (uU = null === (FU = tU.d.find((uU => {
-          let [FU] = uU;
-          return FU === UU
-        }))) || void 0 === FU ? void 0 : FU[1]) && void 0 !== uU ? uU : UU
+    var fs = xs(10213),
+      Bs = xs(10216),
+      Gs = xs(10197),
+      Ys = xs(10237);
+    const Xs = ss => {
+        var ds, xs;
+        return null !== (ds = null === (xs = fs.c.find((ds => {
+          let [xs] = ds;
+          return xs === ss
+        }))) || void 0 === xs ? void 0 : xs[1]) && void 0 !== ds ? ds : ss
       },
-      NU = (UU, uU) => {
-        var FU;
-        const aU = nU(uU);
-        return null !== (FU = UU[aU]) && void 0 !== FU ? FU : tU.i[aU]
+      rs = (ss, ds) => {
+        var xs;
+        const Bs = Xs(ds);
+        return null !== (xs = ss[Bs]) && void 0 !== xs ? xs : fs.i[Bs]
       },
-      dU = new Map([
+      Es = new Map([
         ["menuConfirm", "menuBack"],
         ["inventoryPrimary", "inventoryClose"],
         ["keyboardType", "keyboardClose"]
-      ].flatMap((UU => {
-        let [uU, FU] = UU;
+      ].flatMap((ss => {
+        let [ds, xs] = ss;
         return [
-          [uU, FU],
-          [FU, uU]
+          [ds, xs],
+          [xs, ds]
         ]
       }))),
-      AU = (UU, uU) => null !== UU && void 0 !== UU ? UU : "nintendo" === uU,
-      oU = UU => AU((0, aU.i)().swapConfirmBack, (0, aU.k)()) && dU.get(UU) || UU,
-      WU = UU => NU((0, aU.i)().bindings, oU(UU)),
-      KU = UU => tU.i[nU(oU(UU))],
-      xU = Object.keys(tU.i),
-      LU = UU => "gameplay" === (0, tU.p)(UU) ? ["gameplay"] : (0, tU.m)(UU),
-      eU = (UU, uU) => {
-        const FU = LU(uU);
-        return LU(UU).some((UU => FU.includes(UU)))
+      qs = (ss, ds) => null !== ss && void 0 !== ss ? ss : "nintendo" === ds,
+      Ns = ss => qs((0, Bs.l)().swapConfirmBack, (0, Bs.m)()) && Es.get(ss) || ss,
+      Ks = ss => rs((0, Bs.l)().bindings, Ns(ss)),
+      ws = ss => fs.i[Xs(Ns(ss))],
+      Ls = Object.keys(fs.i),
+      Vs = ss => "gameplay" === (0, fs.n)(ss) ? ["gameplay"] : (0, fs.m)(ss),
+      Fs = (ss, ds) => {
+        const xs = Vs(ds);
+        return Vs(ss).some((ss => xs.includes(ss)))
       },
-      bU = (UU, uU, FU) => {
-        const aU = NU(UU, uU),
-          pU = new Set((0, tU.q)(uU)),
-          dU = [...pU];
-        for (let tU = dU.pop(); tU; tU = dU.pop())
-          for (const uU of xU) {
-            const gU = NU(UU, uU);
-            pU.has(uU) || gU !== FU && gU !== aU || !eU(tU, uU) || (pU.add(uU), dU.push(uU))
+      is = (ss, ds, xs) => {
+        const Bs = rs(ss, ds),
+          Ys = new Set((0, fs.p)(ds)),
+          Es = [...Ys];
+        for (let fs = Es.pop(); fs; fs = Es.pop())
+          for (const ds of Ls) {
+            const Gs = rs(ss, ds);
+            Ys.has(ds) || Gs !== xs && Gs !== Bs || !Fs(fs, ds) || (Ys.add(ds), Es.push(ds))
           }
-        const AU = {
-          ...UU
+        const qs = {
+          ...ss
         };
-        for (const oU of pU) {
-          const uU = NU(UU, oU) === aU ? FU : aU,
-            pU = (0, tU.m)(oU).some((UU => tU.l.has(UU)));
-          if ((0, gU.N)(uU) && pU) return null;
-          AU[nU(oU)] = uU
+        for (const Ns of Ys) {
+          const ds = rs(ss, Ns) === Bs ? xs : Bs,
+            Ys = (0, fs.m)(Ns).some((ss => fs.k.has(ss)));
+          if ((0, Gs.F)(ds) && Ys) return null;
+          qs[Xs(Ns)] = ds
         }
-        for (const gU of Object.keys(AU)) AU[gU] === tU.i[gU] && delete AU[gU];
-        return AU
+        for (const Gs of Object.keys(qs)) qs[Gs] === fs.i[Gs] && delete qs[Gs];
+        return qs
       },
-      qU = (UU, uU) => null !== bU((0, aU.i)().bindings, oU(UU), uU),
-      CU = (UU, uU) => {
-        if (WU(UU) === uU) return !0;
-        const FU = bU((0, aU.i)().bindings, oU(UU), uU);
-        return !!FU && ((0, aU.o)({
-          bindings: FU
+      Os = (ss, ds) => null !== is((0, Bs.l)().bindings, Ns(ss), ds),
+      ps = (ss, ds) => {
+        if (Ks(ss) === ds) return !0;
+        const xs = is((0, Bs.l)().bindings, Ns(ss), ds);
+        return !!xs && ((0, Bs.o)({
+          bindings: xs
         }), !0)
       },
-      vU = (UU, uU) => {
-        const FU = (0, tU.q)(uU);
-        return xU.filter((uU => nU(uU) === uU && !FU.includes(uU) && NU(UU, oU(uU)) !== WU(uU)))
+      us = (ss, ds) => {
+        const xs = (0, fs.p)(ds);
+        return Ls.filter((ds => Xs(ds) === ds && !xs.includes(ds) && rs(ss, Ns(ds)) !== Ks(ds)))
       },
-      iU = ["southpaw", "triggersSwapped"],
-      sU = {
+      gs = ["southpaw", "triggersSwapped"],
+      es = {
         southpaw: {
           sprint: "RS",
           sneakToggle: "LS"
@@ -934,580 +934,580 @@ export const modules = {
           use: "RT"
         }
       },
-      GU = UU => Object.keys(sU[UU]),
-      PU = (UU, uU) => "southpaw" === UU ? uU.swapSticks : GU(UU).every((FU => NU(uU.bindings, FU) === sU[UU][FU])),
-      hU = (UU, uU) => {
-        const FU = (0, aU.i)();
-        let gU = FU.bindings;
-        for (const aU of GU(UU)) {
-          const FU = uU ? sU[UU][aU] : tU.i[aU];
-          if (gU = bU(gU, aU, FU), !gU) return !1
+      Rs = ss => Object.keys(es[ss]),
+      Ss = (ss, ds) => "southpaw" === ss ? ds.swapSticks : Rs(ss).every((xs => rs(ds.bindings, xs) === es[ss][xs])),
+      bs = (ss, ds) => {
+        const xs = (0, Bs.l)();
+        let Gs = xs.bindings;
+        for (const Bs of Rs(ss)) {
+          const xs = ds ? es[ss][Bs] : fs.i[Bs];
+          if (Gs = is(Gs, Bs, xs), !Gs) return !1
         }
-        return (0, aU.o)({
-          swapSticks: "southpaw" === UU ? uU : FU.swapSticks,
-          bindings: gU
+        return (0, Bs.o)({
+          swapSticks: "southpaw" === ss ? ds : xs.swapSticks,
+          bindings: Gs
         }), !0
       },
-      EU = () => {
-        (0, aU.o)({
+      Ws = () => {
+        (0, Bs.o)({
           swapSticks: !1,
           bindings: {}
         })
       },
-      yU = () => (0, aU.i)().swapSticks ? "RightStick" : "LeftStick",
-      cU = () => (0, aU.i)().swapSticks ? "LeftStick" : "RightStick",
-      zU = UU => (0, aU.i)().swapSticks && (0, gU.N)(UU),
-      JU = UU => zU(UU) ? yU() : cU(),
-      SU = UU => {
-        if (tU.z.has(UU)) return yU();
-        const uU = tU.v[UU];
-        return uU && ("leaderboard" !== uU || (0, pU.g)(UU, (0, pU.e)())) ? WU(uU) : null
+      cs = () => (0, Bs.l)().swapSticks ? "RightStick" : "LeftStick",
+      Hs = () => (0, Bs.l)().swapSticks ? "LeftStick" : "RightStick",
+      vs = ss => (0, Bs.l)().swapSticks && (0, Gs.F)(ss),
+      Us = ss => vs(ss) ? cs() : Hs(),
+      Ts = ss => {
+        if (fs.v.has(ss)) return cs();
+        const ds = fs.u[ss];
+        return ds && ("leaderboard" !== ds || (0, Ys.f)(ss, (0, Ys.d)())) ? Ks(ds) : null
       }
   },
-  10110: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      ControllerCategory: () => sn,
-      ControllerGlyph: () => Ga,
-      ControllerRoot: () => vp,
-      PadLobbyShortcuts: () => Ip,
-      PadSneakChip: () => yp,
-      PadTooltip: () => zp,
-      attachPressToContinue: () => Op,
-      getBoundButton: () => AU.k,
-      getControllerSettings: () => WU.i,
-      getGlyphForNoaAction: () => AU.o,
-      getInventoryCursorState: () => Pn,
-      getMenuShortcutButton: () => lF,
-      getPadGlyphIconName: () => Pp,
-      getPadGlyphIconUrl: () => hp,
-      getPadRepeatTiming: () => LU.d,
-      handOverPadFocus: () => En,
-      hasActivePad: () => Gn,
-      isPadSteppingSlots: () => hn
+  10187: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      ControllerCategory: () => RG,
+      ControllerGlyph: () => bf,
+      ControllerRoot: () => eB,
+      PadLobbyShortcuts: () => oB,
+      PadSneakChip: () => vB,
+      PadTooltip: () => TB,
+      attachPressToContinue: () => tB,
+      getBoundButton: () => qs.h,
+      getControllerSettings: () => Ks.l,
+      getGlyphForNoaAction: () => qs.o,
+      getInventoryCursorState: () => bG,
+      getMenuShortcutButton: () => nd,
+      getPadGlyphIconName: () => WB,
+      getPadGlyphIconUrl: () => cB,
+      getPadRepeatTiming: () => Vs.g,
+      handOverPadFocus: () => cG,
+      hasActivePad: () => SG,
+      isPadSteppingSlots: () => WG
     });
-    const tU = JSON.parse('{"controller":{"inventoryTake":"Take","inventoryTakeHalf":"Take half","inventoryPlace":"Place","inventoryPlaceOne":"Place one","inventoryQuickMove":"Quick move","inventoryToHotbar":"To hotbar","inventoryPutBack":"Put back","inventoryHotbarSwap":"Swap with hotbar","inventorySwapHere":"Swap here","inventoryCancel":"Cancel","inventoryClose":"Close","inventoryDrop":"Drop (hold: stack)","inventorySelect":"Select","inventoryCraft":"Craft (hold to repeat)","inventoryCraftAll":"Craft all","inventoryChooseRecipe":"Choose","inventoryBackToRecipes":"Back to recipes","inventoryType":"Type","inventoryPanels":"Switch panel","inventoryCategory":"Category","inventoryPage":"Page","disconnected":"Controller disconnected","gameplayReload":"Reload","gameplayActionWheelHint":"(hold for more)","gameplaySneaking":"Sneaking","gameplayLoadFailedTitle":"Controller unavailable","gameplayLoadFailedSubtitle":"Reload the page to play with your controller.","gameplayDropStack":"Keep holding to drop the stack","gameplayAttackLatched":"Attacking","gameplayPickBlock":"Pick block","padButtonView":"View","padButtonMenu":"Menu","padButtonHome":"Home","padButtonCreate":"Create","padButtonOptions":"Options","padButtonDpadUp":"D-pad \u2191","padButtonDpadDown":"D-pad \u2193","padButtonDpadLeft":"D-pad \u2190","padButtonDpadRight":"D-pad \u2192","padButtonLeftStick":"L Stick","padButtonRightStick":"R Stick","settingsLook":"Look","settingsLookSensitivityX":"Look sensitivity (horizontal)","settingsLookSensitivityY":"Look sensitivity (vertical)","settingsAimLookSensitivity":"Look sensitivity while aiming (use held)","settingsInvertLookX":"Invert horizontal look","settingsInvertLookY":"Invert vertical look","settingsLookCurve":"Look curve","settingsLookCurveHint":"Steep gives finer aim near the centre, Linear turns at an even rate, and Boost turns faster when you hold the stick all the way.","settingsCurveExponential":"Steep","settingsCurveLinear":"Linear","settingsCurveBoost":"Boost","settingsLookDeadzone":"Look deadzone","settingsGyro":"Gyro aiming","settingsGyroToggle":"Aim by moving the controller","settingsGyroToggleInfo":"Turn and tilt the controller to aim, on top of the right stick.","settingsGyroTogglePhone":"Aim by moving your phone or tablet","settingsGyroToggleInfoPhone":"Turn and tilt your phone or tablet to aim, on top of the right stick.","settingsGyroUnsupported":"Gyro aiming needs Chrome or Edge.","settingsGyroBlocked":"Gyro aiming isn\'t available on this site.","settingsGyroPhoneNeedsController":"Connect a controller to aim by moving your phone or tablet.","settingsGyroSteamHint":"If Steam already turns your gyro into mouse movement, leave this off.","settingsGyroConnect":"Connect motion controller","settingsGyroConnectHint":"Works with DualSense, DualShock 4 and Switch controllers.","settingsGyroConnectNeedsClick":"Click Connect with your mouse: the browser asks before sharing a controller.","settingsGyroOpenFailed":"Another app is using the controller. Close apps such as Steam or DS4Windows, then try again.","settingsGyroConnected":"Aiming with {{name}}.","settingsGyroAllowMotion":"Allow motion sensor","settingsGyroAllowNeedsTap":"Tap Allow motion sensor on your screen to turn it on.","settingsGyroPhoneOn":"Aiming with this device\'s motion sensor.","settingsGyroPhoneWaiting":"Waiting for this device\'s motion sensor\u2026","settingsGyroPhoneNoSensor":"No motion sensor found on this device.","settingsGyroPhoneDenied":"Motion access is blocked. Allow it in your browser settings.","settingsGyroSensitivity":"Gyro sensitivity","settingsGyroActivation":"Gyro turns on","settingsGyroAlways":"Always","settingsGyroWhileAiming":"While aiming","settingsGyroWhileButton":"While holding a button","settingsGyroAimingHint":"Hold {{button}} to aim with motion.","settingsGyroButton":"Gyro button","settingsGyroButtonHint":"While gyro aiming is on, this button only turns the gyro on in game, so pick one you rarely use.","settingsMovement":"Movement","settingsMoveDeadzone":"Move deadzone","settingsAutoSprint":"Sprint at full tilt","settingsAutoSprintInfo":"Push the movement stick all the way to sprint.","settingsSneak":"Sneak","settingsSneakHold":"Hold","settingsSneakToggle":"Toggle","settingsButtons":"Buttons","settingsPromptFamily":"Button prompts","settingsPromptAuto":"Match my controller","settingsPromptXbox":"Xbox","settingsPromptPlayStation":"PlayStation","settingsPromptNintendo":"Nintendo","settingsPromptSteamDeck":"Steam Deck","settingsPromptGeneric":"Generic","settingsHideButtonHints":"Hide button hints","settingsVibration":"Vibration","settingsCursorSpeed":"Virtual cursor speed","settingsCursorMagnetism":"Cursor snaps onto buttons","settingsMenuBackToCategories":"Back returns to the category list first","settingsAccessibility":"Accessibility","settingsSwapConfirmBack":"Swap confirm and back","settingsSwapToast":"Select and Back have swapped buttons.","settingsLayoutRefusedToast":"This layout doesn\'t fit your current buttons. Reset them to use it.","settingsSwapConfirmBackInfo":"Select with the right face button and go back with the bottom one, in menus, the inventory and the on-screen keyboard. On by default for Nintendo controllers.","settingsButtonRepeat":"Button repeat","settingsButtonRepeatHint":"How a held button repeats in menus, sliders, the on-screen keyboard and crafting. Off acts once per press, and holding drop in game drops just one item.","settingsButtonRepeatDefault":"Default","settingsButtonRepeatSlow":"Slow (0.8 s, then 4 a second)","settingsButtonRepeatOff":"Off (once per press)","settingsTapHoldTime":"Tap/hold time","settingsTapHoldTimeHint":"How long to hold the chat, emote or action button to open its wheel, or the view button to change view where a tap picks a block. Dropping a whole stack takes 0.8, 1 or 1.3 s.","settingsTapHoldShort":"Short (0.25 s)","settingsTapHoldMedium":"Medium (0.5 s)","settingsTapHoldLong":"Long (0.8 s)","settingsEmoteButton":"Emote button","settingsEmoteButtonTapHoldHint":"Tap to repeat your last emote, or hold to open the emote wheel.","settingsEmoteButtonWheelHint":"Any press opens the emote wheel, with no hold to time. Pick with the stick, then select.","settingsEmoteButtonTapHold":"Tap repeats, hold opens wheel","settingsEmoteButtonWheel":"Opens the wheel","settingsAttackMode":"Attack / mine","settingsAttackHoldHint":"Hold attack to keep attacking or mining.","settingsAttackToggleHint":"Press attack once to keep attacking or mining, and again to stop.","settingsAttackHold":"Hold","settingsAttackToggle":"Toggle","settingsLargePointer":"Large pointer and focus","settingsLargePointerInfo":"A bigger menu cursor, thicker selection brackets and bigger button hints.","settingsRemap":"Remap buttons","settingsRemapHint":"Select an action, then press a button. If that button is taken, the two swap.","settingsLayoutSouthpaw":"Southpaw (move with the right stick)","settingsLayoutTriggersSwapped":"Triggers swapped (attack with the left trigger)","settingsCapturePrompt":"Press a button","settingsCaptureCancelHint":"Press {{button}} to cancel","settingsCaptureCancelOrBindHint":"Tap {{button}} to cancel, or hold it to choose it","settingsReset":"Reset","settingsSwapNotice":"{{action}} moved to {{button}}","settingsResetAll":"Reset all buttons and sticks","settingsGroupGameplay":"Movement & gameplay","settingsGroupMenus":"Menus","settingsGroupInventory":"Inventory","settingsGroupKeyboard":"On-screen keyboard","settingsActionMove":"Move","settingsActionLook":"Look around","settingsActionJump":"Jump","settingsActionSneak":"Sneak","settingsActionSneakToggle":"Toggle sneak","settingsActionZoom":"Zoom (hold)","settingsActionSprint":"Sprint","settingsActionAttack":"Attack / mine","settingsActionUse":"Use / place","settingsActionHotbarPrevious":"Previous hotbar slot","settingsActionHotbarNext":"Next hotbar slot","settingsActionInventory":"Inventory","settingsActionActionButton":"Game action","settingsActionPerspective":"Change view","settingsActionPickBlock":"Pick block (creative)","settingsActionDrop":"Drop item","settingsActionEmoteWheel":"Emotes","settingsActionChat":"Chat","settingsActionPause":"Pause menu","settingsActionLeaderboard":"Shop / leaderboard","settingsActionMenuConfirm":"Select","settingsActionMenuBack":"Back","settingsActionMenuTabPrevious":"Previous tab","settingsActionMenuTabNext":"Next tab","settingsActionMenuPageUp":"Page up","settingsActionMenuPageDown":"Page down","settingsActionMenuSecondary":"Secondary action","settingsActionMenuToggleCursor":"Switch to virtual cursor","settingsActionInventoryPrimary":"Pick up / place","settingsActionInventorySecondary":"Pick up half / place one","settingsActionInventoryQuickMove":"Quick move","settingsActionInventoryHotbarSwap":"Swap with hotbar slot","settingsActionInventoryClose":"Close","settingsActionInventoryPanelPrevious":"Previous panel","settingsActionInventoryPanelNext":"Next panel","settingsActionInventoryDrop":"Drop item","settingsActionKeyboardType":"Type key","settingsActionKeyboardBackspace":"Backspace","settingsActionKeyboardSpace":"Space","settingsActionKeyboardCaretLeft":"Move cursor left","settingsActionKeyboardCaretRight":"Move cursor right","settingsActionKeyboardShift":"Shift","settingsActionKeyboardSymbols":"Accents and symbols","settingsActionKeyboardSubmit":"Send","settingsActionKeyboardClose":"Close keyboard","settingsActionKeyboardChannel":"Chat channel","settingsAlternatives":"Try alternatives","settingsAlternativesHint":"Try each way of playing and keep the one that feels best.","settingsMenuNavigation":"Menu navigation","settingsMenuNavigationHint":"Steer a cursor with the stick and jump between buttons with the D-pad, or use just one.","settingsNavHybrid":"Cursor and D-pad","settingsMenuNavFocus":"Jump between buttons","settingsVirtualCursor":"Virtual cursor","settingsInventoryNavigation":"Inventory","settingsInventoryNavigationHint":"Steer a cursor with the stick and step slot by slot with the D-pad, or use just one.","settingsInventoryNavSlot":"Slot by slot","settingsQuickChat":"Hold chat button","settingsQuickChatHint":"Hold the chat button to pick a quick phrase. Tapping it still opens chat.","settingsQuickChatWheel":"Quick chat wheel","settingsQuickChatOff":"Off","settingsLeaderboardButton":"Shop / leaderboard button","settingsLeaderboardButtonHint":"Open the shop in one press in games that have one. The lobby leaderboard is still in the pause menu.","settingsLeaderboardButtonShop":"Shop, in games with one","settingsLeaderboardButtonLeaderboard":"Always the leaderboard","settingsTester":"Gamepad tester","settingsTesterNoPad":"Connect a gamepad and press any button to test it.","settingsTesterFamily":"Detected: {{family}}","settingsTesterHint":"Start a test to try every button and stick without moving through the menu.","settingsTesterStart":"Start test","settingsTesterStop":"Stop test","settingsTesterTesting":"Press anything to see it light up. To stop, hold {{button}} or press it three times.","settingsControlsNote":"Playing with a gamepad? Change its buttons and feel in Gamepad settings.","settingsOpenController":"Gamepad settings","keyboardSpace":"Space","keyboardSend":"Send","keyboardDone":"Done","keyboardTargetChat":"Chat","keyboardTargetSign":"Sign","keyboardTargetNameTag":"Name tag","keyboardTargetBook":"Book page","keyboardTargetBookTitle":"Book title","keyboardTargetText":"Text","quickChatPick":"Pick a phrase","actionWheelPick":"Pick an action","wheelReleaseToPick":"Release to pick","wheelClose":"Close","wheelChoose":"Choose","menusSelect":"Select","menusBack":"Back","menusClose":"Close","menusQuickChat":"Quick chat (hold)","menusSkipTutorial":"Skip tutorial","menusTabs":"Tabs","menusRows":"Rows","menusCursorMode":"Cursor","menusFocusMode":"Focus","menusClick":"Click","menusRightClick":"Right-click","menusScroll":"Scroll","menusFriends":"Friends","menusSearch":"Search","menusSettings":"Settings","menusLeaveGameTitle":"Leave the game?","menusLeaveGameLeave":"Leave","menusLeaveGameStay":"Stay","menusNotifications":"Notifications","menusLobby":"Lobby","menusShop":"Shop","menusTasks":"Tasks & leaderboards","menusInvite":"Invite friends","menusAdjust":"Adjust","menusFavourite":"Favourite","screensPressToContinue":"Press {{button}} to continue","screensPressToEnterGame":"Press {{button}} to enter game","screensEnterGame":"Enter game","screensBackToGames":"Back to games","tutorialMine":"Mine","tutorialPlace":"Place / Use","tutorialInventory":"Inventory","tutorialPause":"Pause","menusUseMouse":"Use a mouse or touch here"}}');
-    var aU = FU(1424),
-      gU = FU(1740),
-      pU = FU(10113),
-      nU = FU(76),
-      NU = FU(22),
-      dU = FU(25),
-      AU = FU(10132),
-      oU = FU(10167),
-      WU = FU(10145),
-      KU = FU(10172),
-      xU = FU(10120),
-      LU = FU(10656),
-      eU = FU(10663),
-      bU = FU(2060);
-    const qU = (UU, uU, FU) => Math.max(uU, Math.min(FU, UU)),
-      CU = UU => Math.min(UU.width, UU.height) / 720,
-      vU = UU => Math.max(.15, UU);
-    class iU {
+    const fs = JSON.parse('{"controller":{"inventoryTake":"Take","inventoryTakeHalf":"Take half","inventoryPlace":"Place","inventoryPlaceOne":"Place one","inventoryQuickMove":"Quick move","inventoryToHotbar":"To hotbar","inventoryPutBack":"Put back","inventoryHotbarSwap":"Swap with hotbar","inventorySwapHere":"Swap here","inventoryCancel":"Cancel","inventoryClose":"Close","inventoryDrop":"Drop (hold: stack)","inventorySelect":"Select","inventoryCraft":"Craft (hold to repeat)","inventoryCraftAll":"Craft all","inventoryChooseRecipe":"Choose","inventoryBackToRecipes":"Back to recipes","inventoryType":"Type","inventoryPanels":"Switch panel","inventoryCategory":"Category","inventoryPage":"Page","disconnected":"Controller disconnected","gameplayReload":"Reload","gameplayActionWheelHint":"(hold for more)","gameplaySneaking":"Sneaking","gameplayLoadFailedTitle":"Controller unavailable","gameplayLoadFailedSubtitle":"Reload the page to play with your controller.","gameplayDropStack":"Keep holding to drop the stack","gameplayAttackLatched":"Attacking","gameplayPickBlock":"Pick block","padButtonView":"View","padButtonMenu":"Menu","padButtonHome":"Home","padButtonCreate":"Create","padButtonOptions":"Options","padButtonDpadUp":"D-pad \u2191","padButtonDpadDown":"D-pad \u2193","padButtonDpadLeft":"D-pad \u2190","padButtonDpadRight":"D-pad \u2192","padButtonLeftStick":"L Stick","padButtonRightStick":"R Stick","settingsLook":"Look","settingsLookSensitivityX":"Look sensitivity (horizontal)","settingsLookSensitivityY":"Look sensitivity (vertical)","settingsAimLookSensitivity":"Look sensitivity while aiming (use held)","settingsInvertLookX":"Invert horizontal look","settingsInvertLookY":"Invert vertical look","settingsLookCurve":"Look curve","settingsLookCurveHint":"Steep gives finer aim near the centre, Linear turns at an even rate, and Boost turns faster when you hold the stick all the way.","settingsCurveExponential":"Steep","settingsCurveLinear":"Linear","settingsCurveBoost":"Boost","settingsLookDeadzone":"Look deadzone","settingsGyro":"Gyro aiming","settingsGyroToggle":"Aim by moving the controller","settingsGyroToggleInfo":"Turn and tilt the controller to aim, on top of the right stick.","settingsGyroTogglePhone":"Aim by moving your phone or tablet","settingsGyroToggleInfoPhone":"Turn and tilt your phone or tablet to aim, on top of the right stick.","settingsGyroUnsupported":"Gyro aiming needs Chrome or Edge.","settingsGyroBlocked":"Gyro aiming isn\'t available on this site.","settingsGyroPhoneNeedsController":"Connect a controller to aim by moving your phone or tablet.","settingsGyroSteamHint":"If Steam already turns your gyro into mouse movement, leave this off.","settingsGyroConnect":"Connect motion controller","settingsGyroConnectHint":"Works with DualSense, DualShock 4 and Switch controllers.","settingsGyroConnectNeedsClick":"Click Connect with your mouse: the browser asks before sharing a controller.","settingsGyroOpenFailed":"Another app is using the controller. Close apps such as Steam or DS4Windows, then try again.","settingsGyroConnected":"Aiming with {{name}}.","settingsGyroAllowMotion":"Allow motion sensor","settingsGyroAllowNeedsTap":"Tap Allow motion sensor on your screen to turn it on.","settingsGyroPhoneOn":"Aiming with this device\'s motion sensor.","settingsGyroPhoneWaiting":"Waiting for this device\'s motion sensor\u2026","settingsGyroPhoneNoSensor":"No motion sensor found on this device.","settingsGyroPhoneDenied":"Motion access is blocked. Allow it in your browser settings.","settingsGyroSensitivity":"Gyro sensitivity","settingsGyroActivation":"Gyro turns on","settingsGyroAlways":"Always","settingsGyroWhileAiming":"While aiming","settingsGyroWhileButton":"While holding a button","settingsGyroAimingHint":"Hold {{button}} to aim with motion.","settingsGyroButton":"Gyro button","settingsGyroButtonHint":"While gyro aiming is on, this button only turns the gyro on in game, so pick one you rarely use.","settingsMovement":"Movement","settingsMoveDeadzone":"Move deadzone","settingsAutoSprint":"Sprint at full tilt","settingsAutoSprintInfo":"Push the movement stick all the way to sprint.","settingsSneak":"Sneak","settingsSneakHold":"Hold","settingsSneakToggle":"Toggle","settingsButtons":"Buttons","settingsPromptFamily":"Button prompts","settingsPromptAuto":"Match my controller","settingsPromptXbox":"Xbox","settingsPromptPlayStation":"PlayStation","settingsPromptNintendo":"Nintendo","settingsPromptSteamDeck":"Steam Deck","settingsPromptGeneric":"Generic","settingsHideButtonHints":"Hide button hints","settingsVibration":"Vibration","settingsCursorSpeed":"Virtual cursor speed","settingsCursorMagnetism":"Cursor snaps onto buttons","settingsMenuBackToCategories":"Back returns to the category list first","settingsAccessibility":"Accessibility","settingsSwapConfirmBack":"Swap confirm and back","settingsSwapToast":"Select and Back have swapped buttons.","settingsLayoutRefusedToast":"This layout doesn\'t fit your current buttons. Reset them to use it.","settingsSwapConfirmBackInfo":"Select with the right face button and go back with the bottom one, in menus, the inventory and the on-screen keyboard. On by default for Nintendo controllers.","settingsButtonRepeat":"Button repeat","settingsButtonRepeatHint":"How a held button repeats in menus, sliders, the on-screen keyboard and crafting. Off acts once per press, and holding drop in game drops just one item.","settingsButtonRepeatDefault":"Default","settingsButtonRepeatSlow":"Slow (0.8 s, then 4 a second)","settingsButtonRepeatOff":"Off (once per press)","settingsTapHoldTime":"Tap/hold time","settingsTapHoldTimeHint":"How long to hold the chat, emote or action button to open its wheel, or the view button to change view where a tap picks a block. Dropping a whole stack takes 0.8, 1 or 1.3 s.","settingsTapHoldShort":"Short (0.25 s)","settingsTapHoldMedium":"Medium (0.5 s)","settingsTapHoldLong":"Long (0.8 s)","settingsEmoteButton":"Emote button","settingsEmoteButtonTapHoldHint":"Tap to repeat your last emote, or hold to open the emote wheel.","settingsEmoteButtonWheelHint":"Any press opens the emote wheel, with no hold to time. Pick with the stick, then select.","settingsEmoteButtonTapHold":"Tap repeats, hold opens wheel","settingsEmoteButtonWheel":"Opens the wheel","settingsAttackMode":"Attack / mine","settingsAttackHoldHint":"Hold attack to keep attacking or mining.","settingsAttackToggleHint":"Press attack once to keep attacking or mining, and again to stop.","settingsAttackHold":"Hold","settingsAttackToggle":"Toggle","settingsLargePointer":"Large pointer and focus","settingsLargePointerInfo":"A bigger menu cursor, thicker selection brackets and bigger button hints.","settingsRemap":"Remap buttons","settingsRemapHint":"Select an action, then press a button. If that button is taken, the two swap.","settingsLayoutSouthpaw":"Southpaw (move with the right stick)","settingsLayoutTriggersSwapped":"Triggers swapped (attack with the left trigger)","settingsCapturePrompt":"Press a button","settingsCaptureCancelHint":"Press {{button}} to cancel","settingsCaptureCancelOrBindHint":"Tap {{button}} to cancel, or hold it to choose it","settingsReset":"Reset","settingsSwapNotice":"{{action}} moved to {{button}}","settingsResetAll":"Reset all buttons and sticks","settingsGroupGameplay":"Movement & gameplay","settingsGroupMenus":"Menus","settingsGroupInventory":"Inventory","settingsGroupKeyboard":"On-screen keyboard","settingsActionMove":"Move","settingsActionLook":"Look around","settingsActionJump":"Jump","settingsActionSneak":"Sneak","settingsActionSneakToggle":"Toggle sneak","settingsActionZoom":"Zoom (hold)","settingsActionSprint":"Sprint","settingsActionAttack":"Attack / mine","settingsActionUse":"Use / place","settingsActionHotbarPrevious":"Previous hotbar slot","settingsActionHotbarNext":"Next hotbar slot","settingsActionInventory":"Inventory","settingsActionActionButton":"Game action","settingsActionPerspective":"Change view","settingsActionPickBlock":"Pick block (creative)","settingsActionDrop":"Drop item","settingsActionEmoteWheel":"Emotes","settingsActionChat":"Chat","settingsActionPause":"Pause menu","settingsActionLeaderboard":"Shop / leaderboard","settingsActionMenuConfirm":"Select","settingsActionMenuBack":"Back","settingsActionMenuTabPrevious":"Previous tab","settingsActionMenuTabNext":"Next tab","settingsActionMenuPageUp":"Page up","settingsActionMenuPageDown":"Page down","settingsActionMenuSecondary":"Secondary action","settingsActionMenuToggleCursor":"Switch to virtual cursor","settingsActionInventoryPrimary":"Pick up / place","settingsActionInventorySecondary":"Pick up half / place one","settingsActionInventoryQuickMove":"Quick move","settingsActionInventoryHotbarSwap":"Swap with hotbar slot","settingsActionInventoryClose":"Close","settingsActionInventoryPanelPrevious":"Previous panel","settingsActionInventoryPanelNext":"Next panel","settingsActionInventoryDrop":"Drop item","settingsActionKeyboardType":"Type key","settingsActionKeyboardBackspace":"Backspace","settingsActionKeyboardSpace":"Space","settingsActionKeyboardCaretLeft":"Move cursor left","settingsActionKeyboardCaretRight":"Move cursor right","settingsActionKeyboardShift":"Shift","settingsActionKeyboardSymbols":"Accents and symbols","settingsActionKeyboardSubmit":"Send","settingsActionKeyboardClose":"Close keyboard","settingsActionKeyboardChannel":"Chat channel","settingsAlternatives":"Try alternatives","settingsAlternativesHint":"Try each way of playing and keep the one that feels best.","settingsMenuNavigation":"Menu navigation","settingsMenuNavigationHint":"Steer a cursor with the stick and jump between buttons with the D-pad, or use just one.","settingsNavHybrid":"Cursor and D-pad","settingsMenuNavFocus":"Jump between buttons","settingsVirtualCursor":"Virtual cursor","settingsInventoryNavigation":"Inventory","settingsInventoryNavigationHint":"Steer a cursor with the stick and step slot by slot with the D-pad, or use just one.","settingsInventoryNavSlot":"Slot by slot","settingsQuickChat":"Hold chat button","settingsQuickChatHint":"Hold the chat button to pick a quick phrase. Tapping it still opens chat.","settingsQuickChatWheel":"Quick chat wheel","settingsQuickChatOff":"Off","settingsLeaderboardButton":"Shop / leaderboard button","settingsLeaderboardButtonHint":"Open the shop in one press in games that have one. The lobby leaderboard is still in the pause menu.","settingsLeaderboardButtonShop":"Shop, in games with one","settingsLeaderboardButtonLeaderboard":"Always the leaderboard","settingsTester":"Gamepad tester","settingsTesterNoPad":"Connect a gamepad and press any button to test it.","settingsTesterFamily":"Detected: {{family}}","settingsTesterHint":"Start a test to try every button and stick without moving through the menu.","settingsTesterStart":"Start test","settingsTesterStop":"Stop test","settingsTesterTesting":"Press anything to see it light up. To stop, hold {{button}} or press it three times.","settingsControlsNote":"Playing with a gamepad? Change its buttons and feel in Gamepad settings.","settingsOpenController":"Gamepad settings","keyboardSpace":"Space","keyboardSend":"Send","keyboardDone":"Done","keyboardTargetChat":"Chat","keyboardTargetSign":"Sign","keyboardTargetNameTag":"Name tag","keyboardTargetBook":"Book page","keyboardTargetBookTitle":"Book title","keyboardTargetText":"Text","quickChatPick":"Pick a phrase","actionWheelPick":"Pick an action","wheelReleaseToPick":"Release to pick","wheelClose":"Close","wheelChoose":"Choose","menusSelect":"Select","menusBack":"Back","menusClose":"Close","menusQuickChat":"Quick chat (hold)","menusSkipTutorial":"Skip tutorial","menusTabs":"Tabs","menusRows":"Rows","menusCursorMode":"Cursor","menusFocusMode":"Focus","menusClick":"Click","menusRightClick":"Right-click","menusScroll":"Scroll","menusFriends":"Friends","menusSearch":"Search","menusSettings":"Settings","menusLeaveGameTitle":"Leave the game?","menusLeaveGameLeave":"Leave","menusLeaveGameStay":"Stay","menusNotifications":"Notifications","menusLobby":"Lobby","menusShop":"Shop","menusTasks":"Tasks & leaderboards","menusInvite":"Invite friends","menusAdjust":"Adjust","menusFavourite":"Favourite","screensPressToContinue":"Press {{button}} to continue","screensPressToEnterGame":"Press {{button}} to enter game","screensEnterGame":"Enter game","screensBackToGames":"Back to games","tutorialMine":"Mine","tutorialPlace":"Place / Use","tutorialInventory":"Inventory","tutorialPause":"Pause","menusUseMouse":"Use a mouse or touch here"}}');
+    var Bs = xs(1418),
+      Gs = xs(1725),
+      Ys = xs(10192),
+      Xs = xs(88),
+      rs = xs(16),
+      Es = xs(19),
+      qs = xs(10209),
+      Ns = xs(10243),
+      Ks = xs(10216),
+      ws = xs(10250),
+      Ls = xs(10197),
+      Vs = xs(10716),
+      Fs = xs(10722),
+      is = xs(2017);
+    const Os = (ss, ds, xs) => Math.max(ds, Math.min(xs, ss)),
+      ps = ss => Math.min(ss.width, ss.height) / 720,
+      us = ss => Math.max(.15, ss);
+    class gs {
       constructor() {
         this.locked = !1
       }
       lock() {
         this.locked = !0
       }
-      update(UU, uU) {
-        const FU = Math.hypot(UU.x, UU.y) >= (UU => Math.max(.3, UU))(uU);
-        return this.locked ? (this.locked = FU, !1) : FU
+      update(ss, ds) {
+        const xs = Math.hypot(ss.x, ss.y) >= (ss => Math.max(.3, ss))(ds);
+        return this.locked ? (this.locked = xs, !1) : xs
       }
     }
-    const sU = (UU, uU) => {
-        const FU = qU(uU.dtMs, 0, 100),
-          tU = FU / 1e3,
-          aU = CU(uU.viewport) * (uU.cursorSpeedPercent / 100),
-          gU = (0, xU.n)(uU.stick, vU(uU.moveDeadzone)),
-          pU = Math.hypot(gU.x, gU.y),
-          nU = ((UU, uU, FU) => {
-            if (uU < .3) return 0;
-            const tU = FU / 350;
-            return uU >= .85 ? Math.min(1, UU + tU) : Math.max(0, UU - tU)
-          })(UU.speedRamp, pU, FU);
-        let NU = UU.x,
-          dU = UU.y;
-        if (pU > 0) {
-          const UU = .45 + .55 * nU,
-            FU = uU.context.overInteractive ? .45 : 1,
-            AU = 1400 * (UU => {
-              const uU = qU(UU, 0, 1);
-              return .3 * uU + .7 * uU * uU
-            })(pU) * aU * UU * FU;
-          NU += gU.x / pU * AU * tU, dU += gU.y / pU * AU * tU
+    const es = (ss, ds) => {
+        const xs = Os(ds.dtMs, 0, 100),
+          fs = xs / 1e3,
+          Bs = ps(ds.viewport) * (ds.cursorSpeedPercent / 100),
+          Gs = (0, Ls.i)(ds.stick, us(ds.moveDeadzone)),
+          Ys = Math.hypot(Gs.x, Gs.y),
+          Xs = ((ss, ds, xs) => {
+            if (ds < .3) return 0;
+            const fs = xs / 350;
+            return ds >= .85 ? Math.min(1, ss + fs) : Math.max(0, ss - fs)
+          })(ss.speedRamp, Ys, xs);
+        let rs = ss.x,
+          Es = ss.y;
+        if (Ys > 0) {
+          const ss = .45 + .55 * Xs,
+            xs = ds.context.overInteractive ? .45 : 1,
+            qs = 1400 * (ss => {
+              const ds = Os(ss, 0, 1);
+              return .3 * ds + .7 * ds * ds
+            })(Ys) * Bs * ss * xs;
+          rs += Gs.x / Ys * qs * fs, Es += Gs.y / Ys * qs * fs
         }
-        const AU = Math.hypot(uU.dpad.x, uU.dpad.y);
-        if (AU > 0) {
-          const UU = 500 * aU;
-          NU += uU.dpad.x / AU * UU * tU, dU += uU.dpad.y / AU * UU * tU
+        const qs = Math.hypot(ds.dpad.x, ds.dpad.y);
+        if (qs > 0) {
+          const ss = 500 * Bs;
+          rs += ds.dpad.x / qs * ss * fs, Es += ds.dpad.y / qs * ss * fs
         }
-        const oU = uU.context.magnetTarget;
-        if (oU && pU < .3 && 0 === AU) {
-          const UU = ((UU, uU, FU, tU, aU) => {
-            const gU = uU.x - UU.x,
-              pU = uU.y - UU.y,
-              nU = Math.hypot(gU, pU);
-            if (0 === nU) return {
+        const Ns = ds.context.magnetTarget;
+        if (Ns && Ys < .3 && 0 === qs) {
+          const ss = ((ss, ds, xs, fs, Bs) => {
+            const Gs = ds.x - ss.x,
+              Ys = ds.y - ss.y,
+              Xs = Math.hypot(Gs, Ys);
+            if (0 === Xs) return {
               x: 0,
               y: 0
             };
-            const NU = Math.min(nU, aU * (1 - tU / .3));
-            let dU = gU / nU * NU,
-              AU = pU / nU * NU;
-            if (tU > 0) {
-              const UU = FU.x / tU,
-                uU = FU.y / tU,
-                aU = dU * UU + AU * uU;
-              aU < 0 && (dU -= aU * UU, AU -= aU * uU)
+            const rs = Math.min(Xs, Bs * (1 - fs / .3));
+            let Es = Gs / Xs * rs,
+              qs = Ys / Xs * rs;
+            if (fs > 0) {
+              const ss = xs.x / fs,
+                ds = xs.y / fs,
+                Bs = Es * ss + qs * ds;
+              Bs < 0 && (Es -= Bs * ss, qs -= Bs * ds)
             }
             return {
-              x: dU,
-              y: AU
+              x: Es,
+              y: qs
             }
           })({
-            x: NU,
-            y: dU
-          }, oU, gU, pU, 120 * CU(uU.viewport) * tU);
-          NU += UU.x, dU += UU.y
+            x: rs,
+            y: Es
+          }, Ns, Gs, Ys, 120 * ps(ds.viewport) * fs);
+          rs += ss.x, Es += ss.y
         }
         return {
-          x: qU(NU, 0, Math.max(0, uU.viewport.width - 1)),
-          y: qU(dU, 0, Math.max(0, uU.viewport.height - 1)),
-          speedRamp: nU
+          x: Os(rs, 0, Math.max(0, ds.viewport.width - 1)),
+          y: Os(Es, 0, Math.max(0, ds.viewport.height - 1)),
+          speedRamp: Xs
         }
       },
-      GU = UU => {
-        const uU = (0, xU.n)(UU, .2);
-        return 0 !== uU.x || 0 !== uU.y
+      Rs = ss => {
+        const ds = (0, Ls.i)(ss, .2);
+        return 0 !== ds.x || 0 !== ds.y
       },
-      PU = (UU, uU) => {
-        const FU = (0, xU.n)(UU, .2),
-          tU = Math.hypot(FU.x, FU.y);
-        if (0 === tU) return {
+      Ss = (ss, ds) => {
+        const xs = (0, Ls.i)(ss, .2),
+          fs = Math.hypot(xs.x, xs.y);
+        if (0 === fs) return {
           x: 0,
           y: 0
         };
-        const aU = tU * tU * 1600,
-          gU = qU(uU, 0, 100) / 1e3;
+        const Bs = fs * fs * 1600,
+          Gs = Os(ds, 0, 100) / 1e3;
         return {
-          x: FU.x / tU * aU * gU,
-          y: FU.y / tU * aU * gU
+          x: xs.x / fs * Bs * Gs,
+          y: xs.y / fs * Bs * Gs
         }
       },
-      hU = (UU, uU) => "y" === uU ? UU.scrollHeight > UU.clientHeight + 1 : UU.scrollWidth > UU.clientWidth + 1,
-      EU = (UU, uU) => {
-        if (!hU(UU, uU)) return !1;
-        const FU = getComputedStyle(UU),
-          tU = "y" === uU ? FU.overflowY : FU.overflowX;
-        return "auto" === tU || "scroll" === tU
+      bs = (ss, ds) => "y" === ds ? ss.scrollHeight > ss.clientHeight + 1 : ss.scrollWidth > ss.clientWidth + 1,
+      Ws = (ss, ds) => {
+        if (!bs(ss, ds)) return !1;
+        const xs = getComputedStyle(ss),
+          fs = "y" === ds ? xs.overflowY : xs.overflowX;
+        return "auto" === fs || "scroll" === fs
       },
-      yU = (UU, uU, FU) => {
-        for (let gU = UU instanceof HTMLElement ? UU : null !== (tU = null === UU || void 0 === UU ? void 0 : UU.parentElement) && void 0 !== tU ? tU : null; gU; gU = gU.parentElement) {
-          var tU;
-          if (EU(gU, uU)) return gU;
-          if (gU === FU) return null
+      cs = (ss, ds, xs) => {
+        for (let Gs = ss instanceof HTMLElement ? ss : null !== (fs = null === ss || void 0 === ss ? void 0 : ss.parentElement) && void 0 !== fs ? fs : null; Gs; Gs = Gs.parentElement) {
+          var fs;
+          if (Ws(Gs, ds)) return Gs;
+          if (Gs === xs) return null
         }
-        if (FU) return null;
-        const aU = document.scrollingElement;
-        return aU instanceof HTMLElement && hU(aU, uU) ? aU : null
+        if (xs) return null;
+        const Bs = document.scrollingElement;
+        return Bs instanceof HTMLElement && bs(Bs, ds) ? Bs : null
       },
-      cU = new WeakMap,
-      zU = (UU, uU) => {
-        const FU = performance.now(),
-          tU = cU.get(UU);
-        if (tU && tU.axis === uU && FU - tU.atMs < 500 && (!tU.container || tU.container.isConnected)) return tU.container;
-        const aU = JU(UU, uU);
-        return cU.set(UU, {
-          axis: uU,
-          atMs: FU,
-          container: aU
-        }), aU
+      Hs = new WeakMap,
+      vs = (ss, ds) => {
+        const xs = performance.now(),
+          fs = Hs.get(ss);
+        if (fs && fs.axis === ds && xs - fs.atMs < 500 && (!fs.container || fs.container.isConnected)) return fs.container;
+        const Bs = Us(ss, ds);
+        return Hs.set(ss, {
+          axis: ds,
+          atMs: xs,
+          container: Bs
+        }), Bs
       },
-      JU = (UU, uU) => {
-        let FU = EU(UU, uU) ? UU : null,
-          tU = FU ? FU.clientWidth * FU.clientHeight : 0;
-        for (const aU of UU.querySelectorAll("*")) {
-          const UU = aU.clientWidth * aU.clientHeight;
-          UU > tU && EU(aU, uU) && (FU = aU, tU = UU)
+      Us = (ss, ds) => {
+        let xs = Ws(ss, ds) ? ss : null,
+          fs = xs ? xs.clientWidth * xs.clientHeight : 0;
+        for (const Bs of ss.querySelectorAll("*")) {
+          const ss = Bs.clientWidth * Bs.clientHeight;
+          ss > fs && Ws(Bs, ds) && (xs = Bs, fs = ss)
         }
-        return FU
+        return xs
       },
-      SU = (UU, uU, FU) => "y" === uU ? FU < 0 ? UU.scrollTop > 0 : UU.scrollTop + UU.clientHeight < UU.scrollHeight - 1 : FU < 0 ? UU.scrollLeft > 0 : UU.scrollLeft + UU.clientWidth < UU.scrollWidth - 1,
-      ZU = (UU, uU, FU) => {
-        "y" === uU ? UU.scrollBy({
-          top: FU,
+      Ts = (ss, ds, xs) => "y" === ds ? xs < 0 ? ss.scrollTop > 0 : ss.scrollTop + ss.clientHeight < ss.scrollHeight - 1 : xs < 0 ? ss.scrollLeft > 0 : ss.scrollLeft + ss.clientWidth < ss.scrollWidth - 1,
+      ys = (ss, ds, xs) => {
+        "y" === ds ? ss.scrollBy({
+          top: xs,
           behavior: "instant"
-        }) : UU.scrollBy({
-          left: FU,
+        }) : ss.scrollBy({
+          left: xs,
           behavior: "instant"
         })
       },
-      jU = UU => {
-        if (!UU || UU === document.scrollingElement) return new DOMRect(0, 0, window.innerWidth, window.innerHeight);
-        const uU = UU.getBoundingClientRect(),
-          FU = Math.max(0, uU.left),
-          tU = Math.max(0, uU.top);
-        return new DOMRect(FU, tU, Math.min(window.innerWidth, uU.right) - FU, Math.min(window.innerHeight, uU.bottom) - tU)
+      Zs = ss => {
+        if (!ss || ss === document.scrollingElement) return new DOMRect(0, 0, window.innerWidth, window.innerHeight);
+        const ds = ss.getBoundingClientRect(),
+          xs = Math.max(0, ds.left),
+          fs = Math.max(0, ds.top);
+        return new DOMRect(xs, fs, Math.min(window.innerWidth, ds.right) - xs, Math.min(window.innerHeight, ds.bottom) - fs)
       },
-      QU = (UU, uU) => UU.left < uU.right && uU.left < UU.right && UU.top < uU.bottom && uU.top < UU.bottom;
-    var rU = FU(55),
-      IU = FU(1331),
-      kU = FU.n(IU),
-      BU = FU(1548);
-    let MU = 0,
-      XU = !1;
-    class RU {
+      Cs = (ss, ds) => ss.left < ds.right && ds.left < ss.right && ss.top < ds.bottom && ds.top < ss.bottom;
+    var As = xs(66),
+      zs = xs(1311),
+      as = xs.n(zs),
+      ls = xs(1518);
+    let os = 0,
+      ms = !1;
+    class Is {
       constructor() {
         this.element = null, this.shownKey = "", this.gap = null
       }
-      setElement(UU) {
-        this.element = UU, this.shownKey = "", this.gap = null
+      setElement(ss) {
+        this.element = ss, this.shownKey = "", this.gap = null
       }
-      show(UU) {
-        const uU = this.element;
-        if (!uU) return;
-        const FU = UU ? this.keepOnScreen(uU, UU) : null,
-          tU = FU ? `${FU.left},${FU.top},${FU.width},${FU.height}` : "";
-        if (tU === this.shownKey) return;
-        const aU = "" === this.shownKey;
-        this.shownKey = tU, uU.classList.toggle("Visible", null !== FU), FU && (uU.classList.toggle("Snap", aU), uU.style.width = `${FU.width}px`, uU.style.height = `${FU.height}px`, uU.style.transform = `translate(${FU.left}px, ${FU.top}px)`, aU && (uU.offsetWidth, uU.classList.remove("Snap")))
+      show(ss) {
+        const ds = this.element;
+        if (!ds) return;
+        const xs = ss ? this.keepOnScreen(ds, ss) : null,
+          fs = xs ? `${xs.left},${xs.top},${xs.width},${xs.height}` : "";
+        if (fs === this.shownKey) return;
+        const Bs = "" === this.shownKey;
+        this.shownKey = fs, ds.classList.toggle("Visible", null !== xs), xs && (ds.classList.toggle("Snap", Bs), ds.style.width = `${xs.width}px`, ds.style.height = `${xs.height}px`, ds.style.transform = `translate(${xs.left}px, ${xs.top}px)`, Bs && (ds.offsetWidth, ds.classList.remove("Snap")))
       }
       hide() {
         this.show(null)
       }
-      keepOnScreen(UU, uU) {
-        var FU;
-        const tU = `${window.innerWidth}x${window.innerHeight}@${(()=>{if("undefined"===typeof ResizeObserver)return getComputedStyle(document.documentElement).fontSize;if(!XU){XU=!0;const UU=document.createElement("div");UU.setAttribute("aria-hidden","true"),UU.style.cssText="position: fixed; top: 0; left: 0; width: 1rem; height: 0; visibility: hidden; pointer-events: none",document.body.appendChild(UU),new ResizeObserver((()=>{MU++})).observe(UU)}return String(MU)})()}`;
-        (null === (FU = this.gap) || void 0 === FU ? void 0 : FU.key) !== tU && (this.gap = {
-          px: parseFloat(getComputedStyle(UU).paddingLeft) || 0,
-          key: tU
+      keepOnScreen(ss, ds) {
+        var xs;
+        const fs = `${window.innerWidth}x${window.innerHeight}@${(()=>{if("undefined"===typeof ResizeObserver)return getComputedStyle(document.documentElement).fontSize;if(!ms){ms=!0;const ss=document.createElement("div");ss.setAttribute("aria-hidden","true"),ss.style.cssText="position: fixed; top: 0; left: 0; width: 1rem; height: 0; visibility: hidden; pointer-events: none",document.body.appendChild(ss),new ResizeObserver((()=>{os++})).observe(ss)}return String(os)})()}`;
+        (null === (xs = this.gap) || void 0 === xs ? void 0 : xs.key) !== fs && (this.gap = {
+          px: parseFloat(getComputedStyle(ss).paddingLeft) || 0,
+          key: fs
         });
-        const aU = this.gap.px + 2,
-          gU = Math.max(uU.left, aU),
-          pU = Math.max(uU.top, aU),
-          nU = Math.min(uU.left + uU.width, window.innerWidth - aU),
-          NU = Math.min(uU.top + uU.height, window.innerHeight - aU);
-        return nU <= gU || NU <= pU ? uU : {
-          left: gU,
-          top: pU,
-          width: nU - gU,
-          height: NU - pU
+        const Bs = this.gap.px + 2,
+          Gs = Math.max(ds.left, Bs),
+          Ys = Math.max(ds.top, Bs),
+          Xs = Math.min(ds.left + ds.width, window.innerWidth - Bs),
+          rs = Math.min(ds.top + ds.height, window.innerHeight - Bs);
+        return Xs <= Gs || rs <= Ys ? ds : {
+          left: Gs,
+          top: Ys,
+          width: Xs - Gs,
+          height: rs - Ys
         }
       }
     }
-    const fU = UU => {
+    const Qs = ss => {
       let {
-        placer: uU,
-        className: FU
-      } = UU;
-      const tU = (0, rU.useCallback)((UU => {
-        uU.setElement(UU)
-      }), [uU]);
-      return (0, BU.jsx)("div", {
-        ref: tU,
-        className: kU()("PadReticle", FU),
+        placer: ds,
+        className: xs
+      } = ss;
+      const fs = (0, As.useCallback)((ss => {
+        ds.setElement(ss)
+      }), [ds]);
+      return (0, ls.jsx)("div", {
+        ref: fs,
+        className: as()("PadReticle", xs),
         "aria-hidden": !0
       })
     };
-    var lU = FU(10671);
-    const OU = {
+    var ks = xs(10728);
+    const Ps = {
       x: 0,
       y: 0,
       visible: !1,
       pressed: !1
     };
-    const TU = new class {
+    const ns = new class {
       constructor() {
-        this.state = OU, this.listeners = new Set
+        this.state = Ps, this.listeners = new Set
       }
       get() {
         return this.state
       }
-      set(UU) {
-        if (uU = this.state, FU = UU, (uU.visible || FU.visible) && (uU.visible !== FU.visible || uU.x !== FU.x || uU.y !== FU.y || uU.pressed !== FU.pressed)) {
-          var uU, FU;
-          this.state = UU;
-          for (const uU of this.listeners) uU(UU)
+      set(ss) {
+        if (ds = this.state, xs = ss, (ds.visible || xs.visible) && (ds.visible !== xs.visible || ds.x !== xs.x || ds.y !== xs.y || ds.pressed !== xs.pressed)) {
+          var ds, xs;
+          this.state = ss;
+          for (const ds of this.listeners) ds(ss)
         }
       }
       hide() {
-        this.set(OU)
+        this.set(Ps)
       }
-      subscribe(UU) {
-        return this.listeners.add(UU), () => {
-          this.listeners.delete(UU)
+      subscribe(ss) {
+        return this.listeners.add(ss), () => {
+          this.listeners.delete(ss)
         }
       }
     };
-    var HU = FU(10683);
-    const mU = (UU, uU) => {
+    var Ms = xs(10739);
+    const ts = (ss, ds) => {
         let {
-          kind: FU,
-          holding: tU,
-          hasPress: aU,
-          hasBack: gU,
-          slotHasItem: pU
-        } = uU;
-        switch (UU) {
+          kind: xs,
+          holding: fs,
+          hasPress: Bs,
+          hasBack: Gs,
+          slotHasItem: Ys
+        } = ds;
+        switch (ss) {
           case "primary":
-            return "slot" === FU ? "slotPrimary" : "recipe" === FU || "button" === FU ? aU ? "pressPrimary" : "click" : "textField" === FU ? "openKeyboard" : null;
+            return "slot" === xs ? "slotPrimary" : "recipe" === xs || "button" === xs ? Bs ? "pressPrimary" : "click" : "textField" === xs ? "openKeyboard" : null;
           case "secondary":
-            return "slot" === FU ? "slotSecondary" : "button" !== FU && "recipe" !== FU || !aU ? null : "pressSecondary";
+            return "slot" === xs ? "slotSecondary" : "button" !== xs && "recipe" !== xs || !Bs ? null : "pressSecondary";
           case "quickMove":
-            return "slot" === FU && pU ? "slotQuickMove" : null;
+            return "slot" === xs && Ys ? "slotQuickMove" : null;
           case "hotbarSwap":
-            return "slot" === FU && pU && !tU ? "hotbarPick" : null;
+            return "slot" === xs && Ys && !fs ? "hotbarPick" : null;
           case "openButton":
             return "close";
           case "back":
-            return tU ? "cancel" : gU ? "pressBack" : "close"
+            return fs ? "cancel" : Gs ? "pressBack" : "close"
         }
       },
-      wU = UU => {
-        const uU = [];
-        if (UU.hotbarPicking) return uU.push({
+      hs = ss => {
+        const ds = [];
+        if (ss.hotbarPicking) return ds.push({
           actions: ["inventoryPrimary", "inventoryHotbarSwap"],
           labelKey: "inventorySwapHere"
-        }), uU.push({
+        }), ds.push({
           actions: ["inventoryClose"],
           labelKey: "inventoryCancel"
-        }), uU;
-        if (UU.holding) "slot" === UU.kind ? (uU.push({
+        }), ds;
+        if (ss.holding) "slot" === ss.kind ? (ds.push({
           actions: ["inventoryPrimary"],
           labelKey: "inventoryPlace"
-        }), uU.push({
+        }), ds.push({
           actions: ["inventorySecondary"],
           labelKey: "inventoryPlaceOne"
-        })) : "textField" === UU.kind && uU.push({
+        })) : "textField" === ss.kind && ds.push({
           actions: ["inventoryPrimary"],
           labelKey: "inventoryType"
-        }), uU.push({
+        }), ds.push({
           actions: ["inventoryClose"],
           labelKey: "inventoryPutBack"
-        }), uU.push({
+        }), ds.push({
           actions: ["inventoryDrop"],
           labelKey: "inventoryDrop"
-        }), UU.openButtonCloses && uU.push({
+        }), ss.openButtonCloses && ds.push({
           actions: ["inventory"],
           labelKey: "inventoryClose"
         });
         else {
-          var FU;
-          "slot" === UU.kind && UU.slotHasItem ? (uU.push({
+          var xs;
+          "slot" === ss.kind && ss.slotHasItem ? (ds.push({
             actions: ["inventoryPrimary"],
             labelKey: "inventoryTake"
-          }), uU.push({
+          }), ds.push({
             actions: ["inventorySecondary"],
             labelKey: "inventoryTakeHalf"
-          }), uU.push({
+          }), ds.push({
             actions: ["inventoryQuickMove"],
-            labelKey: UU.quickMoveToHotbar ? "inventoryToHotbar" : "inventoryQuickMove"
-          }), uU.push({
+            labelKey: ss.quickMoveToHotbar ? "inventoryToHotbar" : "inventoryQuickMove"
+          }), ds.push({
             actions: ["inventoryHotbarSwap"],
             labelKey: "inventoryHotbarSwap"
-          }), uU.push({
+          }), ds.push({
             actions: ["inventoryDrop"],
             labelKey: "inventoryDrop"
-          })) : "button" !== UU.kind && "recipe" !== UU.kind || !UU.pressHints ? "button" === UU.kind || "recipe" === UU.kind ? uU.push({
+          })) : "button" !== ss.kind && "recipe" !== ss.kind || !ss.pressHints ? "button" === ss.kind || "recipe" === ss.kind ? ds.push({
             actions: ["inventoryPrimary"],
             labelKey: "inventorySelect"
-          }) : "textField" === UU.kind && uU.push({
+          }) : "textField" === ss.kind && ds.push({
             actions: ["inventoryPrimary"],
             labelKey: "inventoryType"
-          }) : (UU.pressHints.primary && uU.push({
+          }) : (ss.pressHints.primary && ds.push({
             actions: ["inventoryPrimary"],
-            labelKey: UU.pressHints.primary
-          }), UU.pressHints.secondary && uU.push({
+            labelKey: ss.pressHints.primary
+          }), ss.pressHints.secondary && ds.push({
             actions: ["inventorySecondary"],
-            labelKey: UU.pressHints.secondary
+            labelKey: ss.pressHints.secondary
           }));
-          const tU = null === (FU = UU.pressHints) || void 0 === FU ? void 0 : FU.back;
-          tU && uU.push({
+          const fs = null === (xs = ss.pressHints) || void 0 === xs ? void 0 : xs.back;
+          fs && ds.push({
             actions: ["inventoryClose"],
-            labelKey: tU
+            labelKey: fs
           });
-          const aU = [];
-          UU.openButtonCloses && aU.push("inventory"), tU || aU.push("inventoryClose"), aU.length > 0 && uU.push({
-            actions: aU,
+          const Bs = [];
+          ss.openButtonCloses && Bs.push("inventory"), fs || Bs.push("inventoryClose"), Bs.length > 0 && ds.push({
+            actions: Bs,
             labelKey: "inventoryClose"
           })
         }
-        return uU.push({
+        return ds.push({
           actions: ["inventoryPanelPrevious", "inventoryPanelNext"],
           labelKey: "inventoryPanels"
-        }), UU.hasCategories ? uU.push({
+        }), ss.hasCategories ? ds.push({
           actions: ["menuPageUp", "menuPageDown"],
           labelKey: "inventoryCategory"
-        }) : UU.hasList && uU.push({
+        }) : ss.hasList && ds.push({
           actions: ["menuPageUp", "menuPageDown"],
           labelKey: "inventoryPage"
-        }), uU
+        }), ds
       };
-    var YU = FU(10685),
-      VU = FU(3786);
-    class DU {
-      constructor(UU) {
-        this.probes = UU, this.byContainer = new Map, this.byParent = new Map
+    var Ds = xs(10746),
+      sj = xs(3773);
+    class jj {
+      constructor(ss) {
+        this.probes = ss, this.byContainer = new Map, this.byParent = new Map
       }
-      find(UU, uU) {
-        const FU = yU(UU, "y", uU);
-        if (!FU) return null;
-        let tU = this.byContainer.get(FU);
-        return tU || (this.probes.push({
-          element: FU,
-          rect: tu(FU.getBoundingClientRect())
-        }), tU = {
-          container: FU,
-          box: jU(FU),
-          group: Fu(FU)
-        }, this.byContainer.set(FU, tU)), tU
+      find(ss, ds) {
+        const xs = cs(ss, "y", ds);
+        if (!xs) return null;
+        let fs = this.byContainer.get(xs);
+        return fs || (this.probes.push({
+          element: xs,
+          rect: Jj(xs.getBoundingClientRect())
+        }), fs = {
+          container: xs,
+          box: Zs(xs),
+          group: fj(xs)
+        }, this.byContainer.set(xs, fs)), fs
       }
-      findForParent(UU, uU) {
-        let FU = this.byParent.get(UU);
-        return void 0 === FU && (FU = this.find(UU, uU), this.byParent.set(UU, FU)), FU
+      findForParent(ss, ds) {
+        let xs = this.byParent.get(ss);
+        return void 0 === xs && (xs = this.find(ss, ds), this.byParent.set(ss, xs)), xs
       }
     }
-    const Uu = new WeakMap;
-    let uu = 0;
-    const Fu = UU => {
-        let uU = Uu.get(UU);
-        return uU || (uU = "el:" + uu++, Uu.set(UU, uU)), uU
+    const dj = new WeakMap;
+    let xj = 0;
+    const fj = ss => {
+        let ds = dj.get(ss);
+        return ds || (ds = "el:" + xj++, dj.set(ss, ds)), ds
       },
-      tu = UU => ({
-        left: UU.left,
-        top: UU.top,
-        width: UU.width,
-        height: UU.height
+      Jj = ss => ({
+        left: ss.left,
+        top: ss.top,
+        width: ss.width,
+        height: ss.height
       }),
-      au = UU => UU.width > 0 && UU.height > 0,
-      gu = (UU, uU) => au(UU) && UU.left + UU.width > 0 && UU.top + UU.height > 0 && UU.left < uU.width && UU.top < uU.height,
-      pu = (UU, uU, FU) => {
-        const tU = UU.top + UU.height / 2;
-        return gu(UU, uU) && (!FU || tU >= FU.top && tU <= FU.bottom)
+      Bj = ss => ss.width > 0 && ss.height > 0,
+      Gj = (ss, ds) => Bj(ss) && ss.left + ss.width > 0 && ss.top + ss.height > 0 && ss.left < ds.width && ss.top < ds.height,
+      Yj = (ss, ds, xs) => {
+        const fs = ss.top + ss.height / 2;
+        return Gj(ss, ds) && (!xs || fs >= xs.top && fs <= xs.bottom)
       },
-      nu = UU => ({
-        x: UU.left + UU.width / 2,
-        y: UU.top + UU.height / 2
+      Xj = ss => ({
+        x: ss.left + ss.width / 2,
+        y: ss.top + ss.height / 2
       }),
-      Nu = (UU, uU, FU) => UU < 0 ? FU >= 0 ? 0 : uU - 1 : ((UU + FU) % uU + uU) % uU,
-      du = UU => "Left" === UU || "Right" === UU,
-      Au = (UU, uU, FU) => {
-        const tU = du(FU),
-          aU = tU ? UU.top : UU.left,
-          gU = tU ? UU.height : UU.width,
-          pU = tU ? uU.top : uU.left,
-          nU = tU ? uU.height : uU.width,
-          NU = Math.max(0, Math.max(pU - (aU + gU), aU - (pU + nU)));
-        return gU > 1.5 * nU ? {
-          gap: NU,
-          offset: Math.max(0, pU - aU) + .1 * Math.max(0, aU - pU)
+      rj = (ss, ds, xs) => ss < 0 ? xs >= 0 ? 0 : ds - 1 : ((ss + xs) % ds + ds) % ds,
+      Ej = ss => "Left" === ss || "Right" === ss,
+      qj = (ss, ds, xs) => {
+        const fs = Ej(xs),
+          Bs = fs ? ss.top : ss.left,
+          Gs = fs ? ss.height : ss.width,
+          Ys = fs ? ds.top : ds.left,
+          Xs = fs ? ds.height : ds.width,
+          rs = Math.max(0, Math.max(Ys - (Bs + Gs), Bs - (Ys + Xs)));
+        return Gs > 1.5 * Xs ? {
+          gap: rs,
+          offset: Math.max(0, Ys - Bs) + .1 * Math.max(0, Bs - Ys)
         } : {
-          gap: NU,
-          offset: Math.abs(pU + nU / 2 - (aU + gU / 2))
+          gap: rs,
+          offset: Math.abs(Ys + Xs / 2 - (Bs + Gs / 2))
         }
       },
-      ou = (UU, uU, FU) => {
-        const tU = ((UU, uU, FU) => {
-          const tU = nu(UU),
-            aU = nu(uU),
-            gU = du(FU) ? Math.min(UU.width, uU.width) / 4 : Math.min(UU.height, uU.height) / 4;
-          switch (FU) {
+      Nj = (ss, ds, xs) => {
+        const fs = ((ss, ds, xs) => {
+          const fs = Xj(ss),
+            Bs = Xj(ds),
+            Gs = Ej(xs) ? Math.min(ss.width, ds.width) / 4 : Math.min(ss.height, ds.height) / 4;
+          switch (xs) {
             case "Right":
-              return aU.x - tU.x >= gU ? Math.max(0, uU.left - (UU.left + UU.width)) : null;
+              return Bs.x - fs.x >= Gs ? Math.max(0, ds.left - (ss.left + ss.width)) : null;
             case "Left":
-              return tU.x - aU.x >= gU ? Math.max(0, UU.left - (uU.left + uU.width)) : null;
+              return fs.x - Bs.x >= Gs ? Math.max(0, ss.left - (ds.left + ds.width)) : null;
             case "Down":
-              return aU.y - tU.y >= gU ? Math.max(0, uU.top - (UU.top + UU.height)) : null;
+              return Bs.y - fs.y >= Gs ? Math.max(0, ds.top - (ss.top + ss.height)) : null;
             case "Up":
-              return tU.y - aU.y >= gU ? Math.max(0, UU.top - (uU.top + uU.height)) : null
+              return fs.y - Bs.y >= Gs ? Math.max(0, ss.top - (ds.top + ds.height)) : null
           }
-        })(UU, uU, FU);
-        if (null === tU) return null;
-        const aU = Au(UU, uU, FU);
-        return tU + 3 * aU.gap + .5 * aU.offset
+        })(ss, ds, xs);
+        if (null === fs) return null;
+        const Bs = qj(ss, ds, xs);
+        return fs + 3 * Bs.gap + .5 * Bs.offset
       },
-      Wu = (UU, uU) => uU.visible || null !== uU.scrollGroup && uU.scrollGroup === UU.scrollGroup,
-      Ku = (UU, uU, FU, tU) => {
-        let aU = null,
-          gU = 1 / 0;
-        for (const pU of uU) {
-          if (pU.key === UU.key || !Wu(UU, pU) || !tU(pU)) continue;
-          const uU = ou(UU.rect, pU.rect, FU);
-          null !== uU && uU < gU && (aU = pU, gU = uU)
+      Kj = (ss, ds) => ds.visible || null !== ds.scrollGroup && ds.scrollGroup === ss.scrollGroup,
+      wj = (ss, ds, xs, fs) => {
+        let Bs = null,
+          Gs = 1 / 0;
+        for (const Ys of ds) {
+          if (Ys.key === ss.key || !Kj(ss, Ys) || !fs(Ys)) continue;
+          const ds = Nj(ss.rect, Ys.rect, xs);
+          null !== ds && ds < Gs && (Bs = Ys, Gs = ds)
         }
-        return aU
+        return Bs
       },
-      xu = (UU, uU, FU) => {
-        const tU = Ku(UU, uU, FU, (() => !0));
-        if (!tU || du(FU) || null === UU.scrollGroup || tU.scrollGroup === UU.scrollGroup) return tU;
-        const aU = Ku(UU, uU, FU, (uU => 0 === Au(UU.rect, uU.rect, FU).gap));
-        return null !== aU && void 0 !== aU ? aU : tU
+      Lj = (ss, ds, xs) => {
+        const fs = wj(ss, ds, xs, (() => !0));
+        if (!fs || Ej(xs) || null === ss.scrollGroup || fs.scrollGroup === ss.scrollGroup) return fs;
+        const Bs = wj(ss, ds, xs, (ds => 0 === qj(ss.rect, ds.rect, xs).gap));
+        return null !== Bs && void 0 !== Bs ? Bs : fs
       },
-      Lu = (UU, uU, FU) => {
-        let tU = null,
-          aU = 1 / 0;
-        for (const gU of uU) {
-          if (!gU.visible || FU && !FU(gU)) continue;
-          const uU = nu(gU.rect),
-            pU = Math.hypot(uU.x - UU.x, uU.y - UU.y);
-          pU < aU && (tU = gU, aU = pU)
+      Vj = (ss, ds, xs) => {
+        let fs = null,
+          Bs = 1 / 0;
+        for (const Gs of ds) {
+          if (!Gs.visible || xs && !xs(Gs)) continue;
+          const ds = Xj(Gs.rect),
+            Ys = Math.hypot(ds.x - ss.x, ds.y - ss.y);
+          Ys < Bs && (fs = Gs, Bs = Ys)
         }
-        return tU
+        return fs
       },
-      eu = UU => {
+      Fj = ss => {
         const {
-          rect: uU,
-          clip: FU
-        } = UU;
-        if (!FU) return uU;
-        const tU = Math.max(uU.left, FU.left),
-          aU = Math.max(uU.top, FU.top);
+          rect: ds,
+          clip: xs
+        } = ss;
+        if (!xs) return ds;
+        const fs = Math.max(ds.left, xs.left),
+          Bs = Math.max(ds.top, xs.top);
         return {
-          left: tU,
-          top: aU,
-          width: Math.min(uU.left + uU.width, FU.left + FU.width) - tU,
-          height: Math.min(uU.top + uU.height, FU.top + FU.height) - aU
+          left: fs,
+          top: Bs,
+          width: Math.min(ds.left + ds.width, xs.left + xs.width) - fs,
+          height: Math.min(ds.top + ds.height, xs.top + xs.height) - Bs
         }
       },
-      bu = (UU, uU) => uU.x >= UU.left && uU.x < UU.left + UU.width && uU.y >= UU.top && uU.y < UU.top + UU.height,
-      qu = (UU, uU) => {
-        let FU = null,
-          tU = 1 / 0;
-        for (const aU of uU) {
-          const uU = eu(aU);
-          (aU.visible || aU.clip) && bu(uU, UU) && (uU.width * uU.height < tU && (FU = aU, tU = uU.width * uU.height))
+      ij = (ss, ds) => ds.x >= ss.left && ds.x < ss.left + ss.width && ds.y >= ss.top && ds.y < ss.top + ss.height,
+      Oj = (ss, ds) => {
+        let xs = null,
+          fs = 1 / 0;
+        for (const Bs of ds) {
+          const ds = Fj(Bs);
+          (Bs.visible || Bs.clip) && ij(ds, ss) && (ds.width * ds.height < fs && (xs = Bs, fs = ds.width * ds.height))
         }
-        return FU
+        return xs
       },
-      Cu = UU => {
-        let uU = null;
-        for (const FU of UU) {
-          if (!FU.visible) continue;
-          if (!uU) {
-            uU = FU;
+      pj = ss => {
+        let ds = null;
+        for (const xs of ss) {
+          if (!xs.visible) continue;
+          if (!ds) {
+            ds = xs;
             continue
           }
-          const UU = Math.min(uU.rect.height, FU.rect.height) / 2,
-            tU = FU.rect.top - uU.rect.top;
-          (tU < -UU || Math.abs(tU) <= UU && FU.rect.left < uU.rect.left) && (uU = FU)
+          const ss = Math.min(ds.rect.height, xs.rect.height) / 2,
+            fs = xs.rect.top - ds.rect.top;
+          (fs < -ss || Math.abs(fs) <= ss && xs.rect.left < ds.rect.left) && (ds = xs)
         }
-        return uU
+        return ds
       },
-      vu = (UU, uU, FU, tU, aU) => {
-        const gU = aU % uU,
-          pU = Math.floor(aU / uU);
+      uj = (ss, ds, xs, fs, Bs) => {
+        const Gs = Bs % ds,
+          Ys = Math.floor(Bs / ds);
         return {
-          left: UU.left + gU * FU,
-          top: UU.top + pU * tU,
-          width: UU.width,
-          height: UU.height
+          left: ss.left + Gs * xs,
+          top: ss.top + Ys * fs,
+          width: ss.width,
+          height: ss.height
         }
       },
-      iu = ".EntireInventoryWrapper .Inventory, .HotBarGameItemsContainer",
-      su = ".LazyLoadedItemWrapper",
-      Gu = ["[data-inven-idx]", "[data-recipe-key]", "[role=button]", "button", "input:not([type=hidden])", "textarea", ".CreativeCategoryTab", ".CreativeCategoryDropdownButton", ".CreativeCategoryDropdownOption", "[data-craft-ingredient]"].join(","),
-      Pu = [
+      gj = ".EntireInventoryWrapper .Inventory, .HotBarGameItemsContainer",
+      ej = ".LazyLoadedItemWrapper",
+      Rj = ["[data-inven-idx]", "[data-recipe-key]", "[role=button]", "button", "input:not([type=hidden])", "textarea", ".CreativeCategoryTab", ".CreativeCategoryDropdownButton", ".CreativeCategoryDropdownOption", "[data-craft-ingredient]"].join(","),
+      Sj = [
         ["hotbar", ".HotBarGameItemsContainer"],
         ["gameButtons", ".ClientGameInventoryButtons"],
         ["categories", ".CreativeCategoryRail"],
@@ -1516,219 +1516,219 @@ export const modules = {
         ["main", ".InvenBodyRight"],
         ["left", ".InvenLeftSide"]
       ],
-      hu = ["gameButtons", "categories", "left", "recipe", "armour", "main", "hotbar"],
-      Eu = UU => UU.hasAttribute("data-inven-idx") ? "slot" : UU.hasAttribute("data-recipe-key") ? "recipe" : UU.hasAttribute("data-craft-ingredient") || (0, VU.s)(UU) ? "info" : (0, lU.O)(UU) ? "textField" : "button",
-      yu = (UU, uU) => "slot" === uU ? Number(UU.getAttribute("data-inven-idx")) : null,
-      cu = UU => UU.matches(su) ? UU.querySelector(Gu) : UU,
-      zu = UU => {
-        var uU, FU;
+      bj = ["gameButtons", "categories", "left", "recipe", "armour", "main", "hotbar"],
+      Wj = ss => ss.hasAttribute("data-inven-idx") ? "slot" : ss.hasAttribute("data-recipe-key") ? "recipe" : ss.hasAttribute("data-craft-ingredient") || (0, sj.w)(ss) ? "info" : (0, ks.P)(ss) ? "textField" : "button",
+      cj = (ss, ds) => "slot" === ds ? Number(ss.getAttribute("data-inven-idx")) : null,
+      Hj = ss => ss.matches(ej) ? ss.querySelector(Rj) : ss,
+      vj = ss => {
+        var ds, xs;
         return {
-          element: UU,
-          recipe: null !== (uU = UU && (null === (FU = cu(UU)) || void 0 === FU ? void 0 : FU.getAttribute("data-recipe-key"))) && void 0 !== uU ? uU : null
+          element: ss,
+          recipe: null !== (ds = ss && (null === (xs = Hj(ss)) || void 0 === xs ? void 0 : xs.getAttribute("data-recipe-key"))) && void 0 !== ds ? ds : null
         }
       },
-      Ju = UU => {
-        const uU = cu(UU);
-        if (!uU) return {
+      Uj = ss => {
+        const ds = Hj(ss);
+        if (!ds) return {
           kind: "pending",
           idx: null
         };
-        const FU = Eu(uU);
+        const xs = Wj(ds);
         return {
-          kind: FU,
-          idx: yu(uU, FU)
+          kind: xs,
+          idx: cj(ds, xs)
         }
       },
-      Su = UU => {
-        const uU = [];
-        for (const [FU, tU] of Pu) {
-          UU.matches(tU) && uU.push([FU, UU]);
-          for (const aU of UU.querySelectorAll(tU)) uU.push([FU, aU])
+      Tj = ss => {
+        const ds = [];
+        for (const [xs, fs] of Sj) {
+          ss.matches(fs) && ds.push([xs, ss]);
+          for (const Bs of ss.querySelectorAll(fs)) ds.push([xs, Bs])
         }
-        return uU
+        return ds
       },
-      Zu = (UU, uU) => {
-        for (const [FU, tU] of UU)
-          if (tU.contains(uU)) return FU;
+      yj = (ss, ds) => {
+        for (const [xs, fs] of ss)
+          if (fs.contains(ds)) return xs;
         return "other"
       },
-      ju = (UU, uU, FU, tU, aU, gU, pU, nU) => {
-        var NU;
-        const dU = UU.children,
-          AU = tu(dU[0].getBoundingClientRect()),
-          oU = [{
-            element: dU[0],
-            rect: AU
+      Zj = (ss, ds, xs, fs, Bs, Gs, Ys, Xs) => {
+        var rs;
+        const Es = ss.children,
+          qs = Jj(Es[0].getBoundingClientRect()),
+          Ns = [{
+            element: Es[0],
+            rect: qs
           }];
-        if (gU.push(oU[0]), 0 === AU.width || 0 === AU.height) return;
-        let WU = 1;
-        for (; WU < dU.length && Math.abs(dU[WU].getBoundingClientRect().top - AU.top) < 1;) WU++;
-        const KU = UU => {
-            const uU = {
-              element: dU[UU],
-              rect: tu(dU[UU].getBoundingClientRect())
+        if (Gs.push(Ns[0]), 0 === qs.width || 0 === qs.height) return;
+        let Ks = 1;
+        for (; Ks < Es.length && Math.abs(Es[Ks].getBoundingClientRect().top - qs.top) < 1;) Ks++;
+        const ws = ss => {
+            const ds = {
+              element: Es[ss],
+              rect: Jj(Es[ss].getBoundingClientRect())
             };
-            return gU.push(uU), oU.push(uU), uU.rect
+            return Gs.push(ds), Ns.push(ds), ds.rect
           },
-          xU = WU > 1 ? KU(1).left - AU.left : AU.width,
-          LU = dU.length > WU ? KU(WU).top - AU.top : AU.height,
-          eU = pU.find(UU, uU);
-        let bU = null;
-        if (eU) {
-          var qU;
+          Ls = Ks > 1 ? ws(1).left - qs.left : qs.width,
+          Vs = Es.length > Ks ? ws(Ks).top - qs.top : qs.height,
+          Fs = Ys.find(ss, ds);
+        let is = null;
+        if (Fs) {
+          var Os;
           const {
-            container: UU,
-            box: uU
-          } = eU;
-          bU = null !== (qU = nU.get(UU)) && void 0 !== qU ? qU : null, bU || (bU = {
-            top: UU.scrollTop,
-            left: UU.scrollLeft,
-            box: uU,
-            viewport: tU,
+            container: ss,
+            box: ds
+          } = Fs;
+          is = null !== (Os = Xs.get(ss)) && void 0 !== Os ? Os : null, is || (is = {
+            top: ss.scrollTop,
+            left: ss.scrollLeft,
+            box: ds,
+            viewport: fs,
             targets: [],
             probes: [],
             holdsOthers: !1
-          }, nU.set(UU, bU)), bU.probes.push(...oU)
+          }, Xs.set(ss, is)), is.probes.push(...Ns)
         }
-        const CU = aU.length;
-        for (let GU = 0; GU < dU.length; GU++) {
-          var vU, iU, sU;
-          const UU = dU[GU],
-            uU = vu(AU, WU, xU, LU, GU),
-            gU = UU.firstElementChild ? UU.querySelector(Gu) : null,
-            pU = gU ? Eu(gU) : "pending";
-          aU.push({
-            key: Fu(UU),
-            rect: uU,
-            panel: FU,
-            scrollGroup: null !== (vU = null === eU || void 0 === eU ? void 0 : eU.group) && void 0 !== vU ? vU : null,
-            visible: pu(uU, tU, null === eU || void 0 === eU ? void 0 : eU.box),
-            clip: null !== (iU = null === eU || void 0 === eU ? void 0 : eU.box) && void 0 !== iU ? iU : null,
-            element: UU,
-            kind: pU,
-            idx: gU ? yu(gU, pU) : null,
-            scrollContainer: null !== (sU = null === eU || void 0 === eU ? void 0 : eU.container) && void 0 !== sU ? sU : null
+        const ps = Bs.length;
+        for (let Rs = 0; Rs < Es.length; Rs++) {
+          var us, gs, es;
+          const ss = Es[Rs],
+            ds = uj(qs, Ks, Ls, Vs, Rs),
+            Gs = ss.firstElementChild ? ss.querySelector(Rj) : null,
+            Ys = Gs ? Wj(Gs) : "pending";
+          Bs.push({
+            key: fj(ss),
+            rect: ds,
+            panel: xs,
+            scrollGroup: null !== (us = null === Fs || void 0 === Fs ? void 0 : Fs.group) && void 0 !== us ? us : null,
+            visible: Yj(ds, fs, null === Fs || void 0 === Fs ? void 0 : Fs.box),
+            clip: null !== (gs = null === Fs || void 0 === Fs ? void 0 : Fs.box) && void 0 !== gs ? gs : null,
+            element: ss,
+            kind: Ys,
+            idx: Gs ? cj(Gs, Ys) : null,
+            scrollContainer: null !== (es = null === Fs || void 0 === Fs ? void 0 : Fs.container) && void 0 !== es ? es : null
           })
         }
-        null === (NU = bU) || void 0 === NU || NU.targets.push(...aU.slice(CU))
+        null === (rs = is) || void 0 === rs || rs.targets.push(...Bs.slice(ps))
       },
-      Qu = UU => UU instanceof Element && null !== UU.closest(su),
-      ru = UU => null !== UU.scrollContainer && Qu(UU.element);
-    class Iu {
+      Cj = ss => ss instanceof Element && null !== ss.closest(ej),
+      Aj = ss => null !== ss.scrollContainer && Cj(ss.element);
+    class zj {
       constructor() {
         this.latched = null, this.presses = 0
       }
-      press(UU, uU, FU, tU) {
+      press(ss, ds, xs, fs) {
         this.latched = {
-          source: UU,
-          focusKey: uU,
-          sinceMs: FU,
+          source: ss,
+          focusKey: ds,
+          sinceMs: xs,
           hold: {
             id: ++this.presses,
-            holdMs: tU
+            holdMs: fs
           }
         }
       }
-      update(UU, uU, FU) {
-        const tU = this.latched;
-        return tU ? UU && uU === tU.focusKey ? FU - tU.sinceMs < tU.hold.holdMs ? null : (this.latched = null, tU.source) : (this.latched = null, null) : null
+      update(ss, ds, xs) {
+        const fs = this.latched;
+        return fs ? ss && ds === fs.focusKey ? xs - fs.sinceMs < fs.hold.holdMs ? null : (this.latched = null, fs.source) : (this.latched = null, null) : null
       }
       getHold() {
-        var UU, uU;
-        return null !== (UU = null === (uU = this.latched) || void 0 === uU ? void 0 : uU.hold) && void 0 !== UU ? UU : null
+        var ss, ds;
+        return null !== (ss = null === (ds = this.latched) || void 0 === ds ? void 0 : ds.hold) && void 0 !== ss ? ss : null
       }
       reset() {
         this.latched = null
       }
     }
-    var ku = FU(10688);
-    const Bu = {
+    var aj = xs(10750);
+    const lj = {
         kind: "none"
       },
-      Mu = UU => ({
-        x: UU.clientX,
-        y: UU.clientY
+      oj = ss => ({
+        x: ss.clientX,
+        y: ss.clientY
       }),
-      Xu = () => 2 * (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16);
-    class Ru {
+      mj = () => 2 * (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16);
+    class Ij {
       constructor() {
-        this.hovered = Bu, this.signature = "", this.holding = !1, this.lastPoint = {
+        this.hovered = lj, this.signature = "", this.holding = !1, this.lastPoint = {
           clientX: 0,
           clientY: 0
         }
       }
-      sync(UU, uU, FU, tU, aU) {
-        const gU = null !== uU ? {
+      sync(ss, ds, xs, fs, Bs) {
+        const Gs = null !== ds ? {
             kind: "slot",
-            idx: uU
-          } : FU ? {
+            idx: ds
+          } : xs ? {
             kind: "element",
-            element: FU
-          } : Bu,
-          pU = `${aU}|${Math.round(tU.clientX)},${Math.round(tU.clientY)}`,
-          nU = (NU = this.hovered, dU = gU, "slot" === NU.kind && "slot" === dU.kind ? NU.idx === dU.idx : "element" === NU.kind && "element" === dU.kind ? NU.element === dU.element : NU.kind === dU.kind);
-        var NU, dU;
-        if (nU && pU === this.signature) return;
-        const AU = !nU || aU !== this.holding || "" === this.signature;
-        this.signature = pU, this.holding = aU, this.lastPoint = tU;
-        const oU = this.hovered;
-        if (this.hovered = gU, "slot" === gU.kind) return this.leaveElement(oU, null, tU), void(AU ? UU.hover(gU.idx, tU) : UU.moveTo(tU));
-        if (nU) return void("element" === gU.kind ? (0, lU.s)(gU.element, gU.element, Mu(tU)) : UU.hover(null, tU));
-        UU.hover(null, tU);
-        const WU = "element" === gU.kind ? gU.element : null;
-        "element" === oU.kind ? (0, lU.s)(oU.element, WU, Mu(tU)) : WU && (0, lU.s)(null, WU, Mu(tU))
+            element: xs
+          } : lj,
+          Ys = `${Bs}|${Math.round(fs.clientX)},${Math.round(fs.clientY)}`,
+          Xs = (rs = this.hovered, Es = Gs, "slot" === rs.kind && "slot" === Es.kind ? rs.idx === Es.idx : "element" === rs.kind && "element" === Es.kind ? rs.element === Es.element : rs.kind === Es.kind);
+        var rs, Es;
+        if (Xs && Ys === this.signature) return;
+        const qs = !Xs || Bs !== this.holding || "" === this.signature;
+        this.signature = Ys, this.holding = Bs, this.lastPoint = fs;
+        const Ns = this.hovered;
+        if (this.hovered = Gs, "slot" === Gs.kind) return this.leaveElement(Ns, null, fs), void(qs ? ss.hover(Gs.idx, fs) : ss.moveTo(fs));
+        if (Xs) return void("element" === Gs.kind ? (0, ks.q)(Gs.element, Gs.element, oj(fs)) : ss.hover(null, fs));
+        ss.hover(null, fs);
+        const Ks = "element" === Gs.kind ? Gs.element : null;
+        "element" === Ns.kind ? (0, ks.q)(Ns.element, Ks, oj(fs)) : Ks && (0, ks.q)(null, Ks, oj(fs))
       }
       invalidate() {
         this.signature = ""
       }
-      clear(UU) {
-        const uU = this.hovered;
-        this.hovered = Bu, this.signature = "", "none" !== uU.kind && (this.leaveElement(uU, null, this.lastPoint), UU && "slot" === uU.kind && UU.hover(null, this.lastPoint))
+      clear(ss) {
+        const ds = this.hovered;
+        this.hovered = lj, this.signature = "", "none" !== ds.kind && (this.leaveElement(ds, null, this.lastPoint), ss && "slot" === ds.kind && ss.hover(null, this.lastPoint))
       }
-      leaveElement(UU, uU, FU) {
-        "element" === UU.kind && (0, lU.s)(UU.element, uU, Mu(FU))
+      leaveElement(ss, ds, xs) {
+        "element" === ss.kind && (0, ks.q)(ss.element, ds, oj(xs))
       }
     }
-    class fu {
+    class Qj {
       constructor() {
         this.lastTiltedMs = -1 / 0
       }
-      update(UU, uU) {
-        GU(UU) && (this.lastTiltedMs = uU)
+      update(ss, ds) {
+        Rs(ss) && (this.lastTiltedMs = ds)
       }
-      allowsClick(UU) {
-        return UU - this.lastTiltedMs > 150
+      allowsClick(ss) {
+        return ss - this.lastTiltedMs > 150
       }
     }
-    class lu {
+    class kj {
       constructor() {
         this.remainder = 0, this.container = null
       }
-      isScrolling(UU) {
-        return 0 !== (0, xU.n)(UU, .2).y
+      isScrolling(ss) {
+        return 0 !== (0, Ls.i)(ss, .2).y
       }
-      step(UU, uU, FU) {
-        UU !== this.container && (this.container = UU, this.remainder = 0);
-        const tU = PU(uU, FU).y;
-        if (0 === tU) return this.remainder = 0, !1;
-        const aU = this.remainder + tU,
-          gU = Math.trunc(aU);
-        if (this.remainder = aU - gU, 0 === gU) return !1;
-        const pU = UU.scrollTop;
-        return UU.scrollTop = pU + gU, UU.scrollTop !== pU
+      step(ss, ds, xs) {
+        ss !== this.container && (this.container = ss, this.remainder = 0);
+        const fs = Ss(ds, xs).y;
+        if (0 === fs) return this.remainder = 0, !1;
+        const Bs = this.remainder + fs,
+          Gs = Math.trunc(Bs);
+        if (this.remainder = Bs - Gs, 0 === Gs) return !1;
+        const Ys = ss.scrollTop;
+        return ss.scrollTop = Ys + Gs, ss.scrollTop !== Ys
       }
       current() {
-        var UU;
-        return null !== (UU = this.container) && void 0 !== UU && UU.isConnected ? this.container : null
+        var ss;
+        return null !== (ss = this.container) && void 0 !== ss && ss.isConnected ? this.container : null
       }
       reset() {
         this.remainder = 0, this.container = null
       }
     }
-    var Ou = FU(10694);
-    const Tu = "[data-pad-inventory-default]",
-      Hu = ".HotBarGameItemsContainer .InvenItem.Selected",
-      mu = {
+    var Pj = xs(10759);
+    const nj = "[data-pad-inventory-default]",
+      Mj = ".HotBarGameItemsContainer .InvenItem.Selected",
+      tj = {
         Up: {
           x: 0,
           y: -1
@@ -1746,7 +1746,7 @@ export const modules = {
           y: 0
         }
       },
-      wu = [
+      hj = [
         ["primary", "inventoryPrimary"],
         ["secondary", "inventorySecondary"],
         ["quickMove", "inventoryQuickMove"],
@@ -1754,102 +1754,102 @@ export const modules = {
         ["back", "inventoryClose"],
         ["openButton", "inventory"]
       ],
-      Yu = ["inventoryPrimary", "inventorySecondary", "inventoryQuickMove", "inventoryHotbarSwap", "inventoryClose", "inventoryDrop"],
-      Vu = ["inventoryPanelPrevious", "inventoryPanelNext", "menuPageUp", "menuPageDown"],
-      Du = [...Yu, ...Vu],
-      UF = () => {
-        return UU = (0, AU.k)("inventory"), !Du.map(AU.k).includes(UU) && !(0, xU.N)(UU);
-        var UU
+      Dj = ["inventoryPrimary", "inventorySecondary", "inventoryQuickMove", "inventoryHotbarSwap", "inventoryClose", "inventoryDrop"],
+      sd = ["inventoryPanelPrevious", "inventoryPanelNext", "menuPageUp", "menuPageDown"],
+      jd = [...Dj, ...sd],
+      dd = () => {
+        return ss = (0, qs.h)("inventory"), !jd.map(qs.h).includes(ss) && !(0, Ls.F)(ss);
+        var ss
       },
-      uF = new Set(["slotPrimary", "slotSecondary", "slotQuickMove", "pressPrimary", "pressSecondary", "openKeyboard"]),
-      FF = (UU, uU) => {
-        const FU = !(null === uU || void 0 === uU || !uU.isHolding());
-        return function(UU, uU) {
-          const FU = UU.find((UU => UU.visible && uU(UU)));
-          if (FU) return FU;
-          for (var tU = arguments.length, aU = new Array(tU > 2 ? tU - 2 : 0), gU = 2; gU < tU; gU++) aU[gU - 2] = arguments[gU];
-          for (const pU of aU) {
-            const uU = Cu(UU.filter(pU));
-            if (uU) return uU
+      xd = new Set(["slotPrimary", "slotSecondary", "slotQuickMove", "pressPrimary", "pressSecondary", "openKeyboard"]),
+      fd = (ss, ds) => {
+        const xs = !(null === ds || void 0 === ds || !ds.isHolding());
+        return function(ss, ds) {
+          const xs = ss.find((ss => ss.visible && ds(ss)));
+          if (xs) return xs;
+          for (var fs = arguments.length, Bs = new Array(fs > 2 ? fs - 2 : 0), Gs = 2; Gs < fs; Gs++) Bs[Gs - 2] = arguments[Gs];
+          for (const Ys of Bs) {
+            const ds = pj(ss.filter(Ys));
+            if (ds) return ds
           }
-          return Cu(UU)
-        }(UU, (UU => {
+          return pj(ss)
+        }(ss, (ss => {
           const {
-            element: uU
-          } = UU;
-          return uU.matches(Tu) || null !== uU.querySelector(Tu) || uU.matches(Hu)
-        }), (UU => "slot" === UU.kind ? FU || null !== UU.idx && !(null === uU || void 0 === uU || !uU.hasItemAt(UU.idx)) : "recipe" === UU.kind || "pending" === UU.kind), (UU => "slot" === UU.kind || "button" === UU.kind))
+            element: ds
+          } = ss;
+          return ds.matches(nj) || null !== ds.querySelector(nj) || ds.matches(Mj)
+        }), (ss => "slot" === ss.kind ? xs || null !== ss.idx && !(null === ds || void 0 === ds || !ds.hasItemAt(ss.idx)) : "recipe" === ss.kind || "pending" === ss.kind), (ss => "slot" === ss.kind || "button" === ss.kind))
       };
-    class tF {
+    class Jd {
       constructor() {
-        this.set = null, this.observer = new MutationObserver((UU => {
-          UU.some((UU => !Qu(UU.target))) && (this.set = null)
+        this.set = null, this.observer = new MutationObserver((ss => {
+          ss.some((ss => !Cj(ss.target))) && (this.set = null)
         })), this.invalidate = () => {
           this.set = null
-        }, this.onScroll = UU => {
-          this.scrolled(UU.target)
+        }, this.onScroll = ss => {
+          this.scrolled(ss.target)
         }
       }
       get() {
         if (!this.set) {
           this.set = (() => {
-            const UU = [],
-              uU = [];
-            let FU = !1;
-            const tU = {
+            const ss = [],
+              ds = [];
+            let xs = !1;
+            const fs = {
                 width: window.innerWidth,
                 height: window.innerHeight
               },
-              aU = new Map,
-              gU = new DU(uU);
-            for (const oU of document.querySelectorAll(iu)) {
-              const AU = Su(oU);
-              FU ||= null !== oU.querySelector(".CreativeCategoryTab");
-              for (const FU of oU.querySelectorAll(`${su}:first-child`)) {
-                const pU = FU.parentElement;
-                ju(pU, oU, Zu(AU, pU), tU, UU, uU, gU, aU)
+              Bs = new Map,
+              Gs = new jj(ds);
+            for (const Ns of document.querySelectorAll(gj)) {
+              const qs = Tj(Ns);
+              xs ||= null !== Ns.querySelector(".CreativeCategoryTab");
+              for (const xs of Ns.querySelectorAll(`${ej}:first-child`)) {
+                const Ys = xs.parentElement;
+                Zj(Ys, Ns, yj(qs, Ys), fs, ss, ds, Gs, Bs)
               }
-              for (const FU of oU.querySelectorAll(Gu)) {
-                var pU, nU, NU, dU;
-                if (FU.closest(su) || FU.closest("[data-pad-ignore]")) continue;
-                const WU = null === (pU = FU.parentElement) || void 0 === pU ? void 0 : pU.closest(Gu);
-                if (WU && oU.contains(WU)) continue;
-                const KU = Eu(FU),
-                  xU = yu(FU, KU);
-                if (-1 === xU) continue;
-                const LU = tu(FU.getBoundingClientRect());
-                uU.push({
-                  element: FU,
-                  rect: LU
+              for (const xs of Ns.querySelectorAll(Rj)) {
+                var Ys, Xs, rs, Es;
+                if (xs.closest(ej) || xs.closest("[data-pad-ignore]")) continue;
+                const Ks = null === (Ys = xs.parentElement) || void 0 === Ys ? void 0 : Ys.closest(Rj);
+                if (Ks && Ns.contains(Ks)) continue;
+                const ws = Wj(xs),
+                  Ls = cj(xs, ws);
+                if (-1 === Ls) continue;
+                const Vs = Jj(xs.getBoundingClientRect());
+                ds.push({
+                  element: xs,
+                  rect: Vs
                 });
-                const eU = gU.findForParent(FU.parentElement, oU),
-                  bU = eU && !aU.has(eU.container) ? eU : null;
-                (bU ? au(LU) : gu(LU, tU)) && UU.push({
-                  key: Fu(FU),
-                  rect: LU,
-                  panel: Zu(AU, FU),
-                  scrollGroup: null !== (nU = null === bU || void 0 === bU ? void 0 : bU.group) && void 0 !== nU ? nU : null,
-                  visible: pu(LU, tU, null === bU || void 0 === bU ? void 0 : bU.box),
-                  clip: null !== (NU = null === bU || void 0 === bU ? void 0 : bU.box) && void 0 !== NU ? NU : null,
-                  element: FU,
-                  kind: KU,
-                  idx: xU,
-                  scrollContainer: null !== (dU = null === bU || void 0 === bU ? void 0 : bU.container) && void 0 !== dU ? dU : null
+                const Fs = Gs.findForParent(xs.parentElement, Ns),
+                  is = Fs && !Bs.has(Fs.container) ? Fs : null;
+                (is ? Bj(Vs) : Gj(Vs, fs)) && ss.push({
+                  key: fj(xs),
+                  rect: Vs,
+                  panel: yj(qs, xs),
+                  scrollGroup: null !== (Xs = null === is || void 0 === is ? void 0 : is.group) && void 0 !== Xs ? Xs : null,
+                  visible: Yj(Vs, fs, null === is || void 0 === is ? void 0 : is.box),
+                  clip: null !== (rs = null === is || void 0 === is ? void 0 : is.box) && void 0 !== rs ? rs : null,
+                  element: xs,
+                  kind: ws,
+                  idx: Ls,
+                  scrollContainer: null !== (Es = null === is || void 0 === is ? void 0 : is.container) && void 0 !== Es ? Es : null
                 })
               }
             }
-            for (const [oU, WU] of aU) WU.holdsOthers = uU.some((UU => UU.element !== oU && oU.contains(UU.element) && !UU.element.closest(su)));
-            const AU = new Map;
-            for (const oU of UU) AU.set(oU.element, oU);
+            for (const [Ns, Ks] of Bs) Ks.holdsOthers = ds.some((ss => ss.element !== Ns && Ns.contains(ss.element) && !ss.element.closest(ej)));
+            const qs = new Map;
+            for (const Ns of ss) qs.set(Ns.element, Ns);
             return {
-              targets: UU,
-              byElement: AU,
-              hasCategories: FU,
-              probes: uU,
-              scrollers: aU
+              targets: ss,
+              byElement: qs,
+              hasCategories: xs,
+              probes: ds,
+              scrollers: Bs
             }
           })(), this.observer.disconnect();
-          for (const UU of document.querySelectorAll(iu)) this.observer.observe(UU, {
+          for (const ss of document.querySelectorAll(gj)) this.observer.observe(ss, {
             childList: !0,
             subtree: !0,
             attributes: !0,
@@ -1858,242 +1858,242 @@ export const modules = {
         }
         return this.set
       }
-      scrolled(UU) {
-        !this.set || UU instanceof Element && ((UU, uU) => {
-          const FU = UU.scrollers.get(uU);
-          if (!FU || FU.holdsOthers || uU.scrollLeft !== FU.left) return !1;
-          const tU = uU.scrollTop - FU.top;
-          if (0 === tU) return !0;
-          FU.top = uU.scrollTop;
-          for (const aU of FU.probes) aU.rect.top -= tU;
-          for (const aU of FU.targets) aU.rect.top -= tU, aU.visible = pu(aU.rect, FU.viewport, FU.box);
+      scrolled(ss) {
+        !this.set || ss instanceof Element && ((ss, ds) => {
+          const xs = ss.scrollers.get(ds);
+          if (!xs || xs.holdsOthers || ds.scrollLeft !== xs.left) return !1;
+          const fs = ds.scrollTop - xs.top;
+          if (0 === fs) return !0;
+          xs.top = ds.scrollTop;
+          for (const Bs of xs.probes) Bs.rect.top -= fs;
+          for (const Bs of xs.targets) Bs.rect.top -= fs, Bs.visible = Yj(Bs.rect, xs.viewport, xs.box);
           return !0
-        })(this.set, UU) || (this.set = null)
+        })(this.set, ss) || (this.set = null)
       }
       revalidate() {
-        this.set && this.set.probes.some((UU => {
-          return uU = UU.rect, FU = UU.element.getBoundingClientRect(), !(uU.left === FU.left && uU.top === FU.top && uU.width === FU.width && uU.height === FU.height);
-          var uU, FU
+        this.set && this.set.probes.some((ss => {
+          return ds = ss.rect, xs = ss.element.getBoundingClientRect(), !(ds.left === xs.left && ds.top === xs.top && ds.width === xs.width && ds.height === xs.height);
+          var ds, xs
         })) && (this.set = null)
       }
       disconnect() {
         this.observer.disconnect(), this.set = null
       }
     }
-    const aF = new class {
+    const Bd = new class {
         constructor() {
-          this.focused = null, this.focusTarget = null, this.lastRect = null, this.panelMemory = new Map, this.reopenSlotIdx = null, this.dpadTimers = new Map(xU.H.map((UU => [UU, (0, LU.b)(xU.L)]))), this.stickRepeat = new xU.e((0, LU.b)(xU.lb)), this.pageUpTimer = (0, LU.b)(xU.gb), this.pageDownTimer = (0, LU.b)(xU.gb), this.stickGate = new iU, this.pointer = null, this.activePress = null, this.dropLatch = new Iu, this.scroller = new lu, this.scrollStickClick = new fu, this.hover = new Ru, this.lastRealPointer = null, this.placeAfterCategory = null, this.hotbarPick = null, this.ring = new RU, this.targets = new tF, this.hasCategories = !1, this.wasShowing = !1, this.state = ku.e, this.isActive = () => (0, YU.g)(), this.isShowing = () => "inventory" === oU.b.getActiveConsumerName() && (0, KU.j)(), this.getState = () => this.state, this.isSteppingSlots = () => this.isShowing() && null === this.pointer, this.onDeactivate = () => {
-            this.endInteraction((0, YU.f)()), (0, YU.g)() || this.forgetSurface()
+          this.focused = null, this.focusTarget = null, this.lastRect = null, this.panelMemory = new Map, this.reopenSlotIdx = null, this.dpadTimers = new Map(Ls.A.map((ss => [ss, (0, Vs.d)(Ls.B)]))), this.stickRepeat = new Ls.c((0, Vs.d)(Ls.ab)), this.pageUpTimer = (0, Vs.d)(Ls._), this.pageDownTimer = (0, Vs.d)(Ls._), this.stickGate = new gs, this.pointer = null, this.activePress = null, this.dropLatch = new zj, this.scroller = new kj, this.scrollStickClick = new Qj, this.hover = new Ij, this.lastRealPointer = null, this.placeAfterCategory = null, this.hotbarPick = null, this.ring = new Is, this.targets = new Jd, this.hasCategories = !1, this.wasShowing = !1, this.state = aj.d, this.isActive = () => (0, Ds.i)(), this.isShowing = () => "inventory" === Ns.d.getActiveConsumerName() && (0, ws.m)(), this.getState = () => this.state, this.isSteppingSlots = () => this.isShowing() && null === this.pointer, this.onDeactivate = () => {
+            this.endInteraction((0, Ds.h)()), (0, Ds.i)() || this.forgetSurface()
           }, this.forgetSurface = () => {
-            var UU;
-            this.reopenSlotIdx = null !== (UU = this.focused ? Ju(this.focused).idx : null) && void 0 !== UU ? UU : this.reopenSlotIdx, this.focused = null, this.focusTarget = null, this.lastRect = null, this.placeAfterCategory = null, (0, YU.o)(), this.panelMemory.clear(), this.targets.disconnect()
-          }, this.onFrame = UU => {
-            (0, nU.unstable_batchedUpdates)((() => {
-              this.frame(UU)
+            var ss;
+            this.reopenSlotIdx = null !== (ss = this.focused ? Uj(this.focused).idx : null) && void 0 !== ss ? ss : this.reopenSlotIdx, this.focused = null, this.focusTarget = null, this.lastRect = null, this.placeAfterCategory = null, (0, Ds.p)(), this.panelMemory.clear(), this.targets.disconnect()
+          }, this.onFrame = ss => {
+            (0, Xs.unstable_batchedUpdates)((() => {
+              this.frame(ss)
             }))
-          }, this.shouldBlockRealPointer = UU => UU.isTrusted && !(0, bU.p)(UU) && this.isShowing(), this.noteRealPointer = UU => {
-            UU instanceof MouseEvent && UU.isTrusted && !(0, bU.p)(UU) && (this.lastRealPointer ??= {
+          }, this.shouldBlockRealPointer = ss => ss.isTrusted && !(0, is.v)(ss) && this.isShowing(), this.noteRealPointer = ss => {
+            ss instanceof MouseEvent && ss.isTrusted && !(0, is.v)(ss) && (this.lastRealPointer ??= {
               x: 0,
               y: 0
-            }, this.lastRealPointer.x = UU.clientX, this.lastRealPointer.y = UU.clientY)
-          }, this.wakePressActs = UU => {
-            var uU;
-            return UU === (0, AU.k)("inventoryClose") ? !(null !== (uU = (0, YU.f)()) && void 0 !== uU && uU.isHolding()) : !(UU !== (0, AU.k)("inventory") || !UF()) || ((0, xU.N)(UU) ? this.isNavButton(UU) : Vu.some((uU => (0, AU.k)(uU) === UU)))
+            }, this.lastRealPointer.x = ss.clientX, this.lastRealPointer.y = ss.clientY)
+          }, this.wakePressActs = ss => {
+            var ds;
+            return ss === (0, qs.h)("inventoryClose") ? !(null !== (ds = (0, Ds.h)()) && void 0 !== ds && ds.isHolding()) : !(ss !== (0, qs.h)("inventory") || !dd()) || ((0, Ls.F)(ss) ? this.isNavButton(ss) : sd.some((ds => (0, qs.h)(ds) === ss)))
           }
         }
-        frame(UU) {
-          var uU, FU, tU, aU, gU;
-          const pU = (0, YU.f)();
-          if (!(0, KU.j)()) return void(this.wasShowing && (this.endInteraction(pU), this.rehoverRealPointer()));
-          this.wasShowing = !0, this.applyFocusRequest(), UU.wokeDevice && this.focusWakePointer(!(null === pU || void 0 === pU || !pU.isHolding())), this.applyCategoryPlace(), this.ensureFocus(), "cursor" !== (0, WU.i)().inventoryNavigation || this.pointer || this.engagePointer();
-          const nU = performance.now();
-          this.handleNavigation(UU, nU), this.handlePanels(UU), this.handlePaging(UU, nU), this.handleScroll(UU), this.handleButtons(UU, nU, pU), this.applyFocusRequest(), this.pointer && this.hoverAtPointer();
-          const NU = this.ensureFocus(),
-            dU = this.focusContext(pU);
-          this.ring.show(NU);
-          const oU = "slot" === dU.kind ? dU.idx : null,
-            xU = null !== (uU = null === (FU = dU.actionElement) || void 0 === FU ? void 0 : FU.querySelector(".DoCraftItem")) && void 0 !== uU ? uU : dU.actionElement;
-          this.pointer ? (this.hover.sync(pU, oU, xU, ((UU, uU) => {
-            const FU = uU ? Xu() : 0;
+        frame(ss) {
+          var ds, xs, fs, Bs, Gs;
+          const Ys = (0, Ds.h)();
+          if (!(0, ws.m)()) return void(this.wasShowing && (this.endInteraction(Ys), this.rehoverRealPointer()));
+          this.wasShowing = !0, this.applyFocusRequest(), ss.wokeDevice && this.focusWakePointer(!(null === Ys || void 0 === Ys || !Ys.isHolding())), this.applyCategoryPlace(), this.ensureFocus(), "cursor" !== (0, Ks.l)().inventoryNavigation || this.pointer || this.engagePointer();
+          const Xs = performance.now();
+          this.handleNavigation(ss, Xs), this.handlePanels(ss), this.handlePaging(ss, Xs), this.handleScroll(ss), this.handleButtons(ss, Xs, Ys), this.applyFocusRequest(), this.pointer && this.hoverAtPointer();
+          const rs = this.ensureFocus(),
+            Es = this.focusContext(Ys);
+          this.ring.show(rs);
+          const Ns = "slot" === Es.kind ? Es.idx : null,
+            Ls = null !== (ds = null === (xs = Es.actionElement) || void 0 === xs ? void 0 : xs.querySelector(".DoCraftItem")) && void 0 !== ds ? ds : Es.actionElement;
+          this.pointer ? (this.hover.sync(Ys, Ns, Ls, ((ss, ds) => {
+            const xs = ds ? mj() : 0;
             return {
-              clientX: UU.x - FU,
-              clientY: UU.y - FU
+              clientX: ss.x - xs,
+              clientY: ss.y - xs
             }
-          })(this.pointer, dU.holding), dU.holding), TU.set({
+          })(this.pointer, Es.holding), Es.holding), ns.set({
             x: this.pointer.x,
             y: this.pointer.y,
             visible: !0,
-            pressed: UU.isHeld((0, AU.k)("inventoryPrimary"))
-          })) : NU && this.focused && this.hover.sync(pU, oU, xU, ((UU, uU) => {
-            if (!uU) return {
-              clientX: UU.left + UU.width - 10,
-              clientY: UU.top + UU.height / 2 - 10
+            pressed: ss.isHeld((0, qs.h)("inventoryPrimary"))
+          })) : rs && this.focused && this.hover.sync(Ys, Ns, Ls, ((ss, ds) => {
+            if (!ds) return {
+              clientX: ss.left + ss.width - 10,
+              clientY: ss.top + ss.height / 2 - 10
             };
-            const FU = Xu();
+            const xs = mj();
             return {
-              clientX: UU.left + UU.width / 2 - FU,
-              clientY: UU.top + UU.height / 2 - FU
+              clientX: ss.left + ss.width / 2 - xs,
+              clientY: ss.top + ss.height / 2 - xs
             }
-          })(NU, dU.holding), dU.holding), this.publishState({
+          })(rs, Es.holding), Es.holding), this.publishState({
             showing: !0,
-            kind: dU.kind,
-            holding: dU.holding,
-            slotHasItem: dU.slotHasItem,
-            pressHints: null !== (tU = null === (aU = dU.press) || void 0 === aU ? void 0 : aU.hints) && void 0 !== tU ? tU : null,
+            kind: Es.kind,
+            holding: Es.holding,
+            slotHasItem: Es.slotHasItem,
+            pressHints: null !== (fs = null === (Bs = Es.press) || void 0 === Bs ? void 0 : Bs.hints) && void 0 !== fs ? fs : null,
             hasCategories: this.hasCategories,
-            hasList: !!this.focusTarget && ru(this.focusTarget),
-            openButtonCloses: UF(),
+            hasList: !!this.focusTarget && Aj(this.focusTarget),
+            openButtonCloses: dd(),
             steppingSlots: null === this.pointer,
-            quickMoveToHotbar: "slot" === dU.kind && !(null === (gU = dU.actionElement) || void 0 === gU || !gU.closest(".CreativeItemSlots")),
+            quickMoveToHotbar: "slot" === Es.kind && !(null === (Gs = Es.actionElement) || void 0 === Gs || !Gs.closest(".CreativeItemSlots")),
             dropStackHold: this.dropLatch.getHold(),
             hotbarPicking: null !== this.hotbarPick
           })
         }
-        focusWakePointer(UU) {
-          var uU;
-          const FU = (0, KU.e)();
-          if (!FU) return;
+        focusWakePointer(ss) {
+          var ds;
+          const xs = (0, ws.e)();
+          if (!xs) return;
           this.targets.revalidate();
-          const tU = this.getTargets().targets;
-          this.setFocus(null !== (uU = qu(FU, tU)) && void 0 !== uU ? uU : UU ? Lu(FU, tU, (UU => {
+          const fs = this.getTargets().targets;
+          this.setFocus(null !== (ds = Oj(xs, fs)) && void 0 !== ds ? ds : ss ? Vj(xs, fs, (ss => {
             let {
-              rect: uU
-            } = UU;
-            const tU = Math.max(uU.left - FU.x, 0, FU.x - (uU.left + uU.width)),
-              aU = Math.max(uU.top - FU.y, 0, FU.y - (uU.top + uU.height));
-            return Math.hypot(tU, aU) <= Math.min(uU.width, uU.height) / 2
-          })) : null, !1), "cursor" === (0, WU.i)().inventoryNavigation && (this.pointer = {
-            x: FU.x,
-            y: FU.y,
+              rect: ds
+            } = ss;
+            const fs = Math.max(ds.left - xs.x, 0, xs.x - (ds.left + ds.width)),
+              Bs = Math.max(ds.top - xs.y, 0, xs.y - (ds.top + ds.height));
+            return Math.hypot(fs, Bs) <= Math.min(ds.width, ds.height) / 2
+          })) : null, !1), "cursor" === (0, Ks.l)().inventoryNavigation && (this.pointer = {
+            x: xs.x,
+            y: xs.y,
             speedRamp: 0
           })
         }
         rehoverRealPointer() {
-          const UU = this.lastRealPointer;
-          if (!UU || "keyboardMouse" !== NU.d.get("activeInputDevice")) return;
-          const uU = document.elementFromPoint(UU.x, UU.y);
-          uU && (0, lU.s)(null, uU, UU)
+          const ss = this.lastRealPointer;
+          if (!ss || "keyboardMouse" !== rs.c.get("activeInputDevice")) return;
+          const ds = document.elementFromPoint(ss.x, ss.y);
+          ds && (0, ks.q)(null, ds, ss)
         }
-        endInteraction(UU) {
+        endInteraction(ss) {
           this.wasShowing = !1, this.hotbarPick = null, this.releasePress(), this.dropLatch.reset(), this.scroller.reset();
-          for (const uU of this.dpadTimers.values()) uU.reset();
-          this.stickRepeat.reset(), this.pageUpTimer.reset(), this.pageDownTimer.reset(), this.hover.clear(UU), this.ring.hide(), this.releasePointer(), this.publishState(ku.e)
+          for (const ds of this.dpadTimers.values()) ds.reset();
+          this.stickRepeat.reset(), this.pageUpTimer.reset(), this.pageDownTimer.reset(), this.hover.clear(ss), this.ring.hide(), this.releasePointer(), this.publishState(aj.d)
         }
         getTargets() {
-          const UU = this.targets.get();
-          return this.hasCategories = UU.hasCategories, UU
+          const ss = this.targets.get();
+          return this.hasCategories = ss.hasCategories, ss
         }
         currentTarget() {
-          var UU;
-          return this.focused && null !== (UU = this.getTargets().byElement.get(this.focused)) && void 0 !== UU ? UU : null
+          var ss;
+          return this.focused && null !== (ss = this.getTargets().byElement.get(this.focused)) && void 0 !== ss ? ss : null
         }
         readFocusRect() {
-          const UU = this.focused;
-          if (null === UU || void 0 === UU || !UU.isConnected || !UU.closest(iu)) return null;
-          const uU = UU.getBoundingClientRect();
-          return uU.width > 0 && uU.height > 0 ? {
-            left: uU.left,
-            top: uU.top,
-            width: uU.width,
-            height: uU.height
+          const ss = this.focused;
+          if (null === ss || void 0 === ss || !ss.isConnected || !ss.closest(gj)) return null;
+          const ds = ss.getBoundingClientRect();
+          return ds.width > 0 && ds.height > 0 ? {
+            left: ds.left,
+            top: ds.top,
+            width: ds.width,
+            height: ds.height
           } : null
         }
         ensureFocus() {
-          const UU = this.readFocusRect();
-          if (UU || this.pointer) return UU;
+          const ss = this.readFocusRect();
+          if (ss || this.pointer) return ss;
           const {
-            targets: uU,
-            byElement: FU
+            targets: ds,
+            byElement: xs
           } = this.getTargets();
-          let tU = null,
-            aU = !1;
-          if (this.lastRect) tU = Lu(nu(this.lastRect), uU);
+          let fs = null,
+            Bs = !1;
+          if (this.lastRect) fs = Vj(Xj(this.lastRect), ds);
           else {
-            var gU, pU;
-            const UU = ((UU, uU) => {
-                const FU = document.querySelector(".EntireInventoryWrapper [data-pad-inventory-start]");
-                return FU ? FF(UU.filter((UU => FU.contains(UU.element))), uU) : null
-              })(uU, (0, YU.f)()),
-              nU = uU.find((UU => null !== UU.idx && UU.idx === this.reopenSlotIdx)),
-              NU = document.querySelector(Hu);
-            aU = null !== UU || void 0 !== nU, tU = null !== (gU = null !== (pU = null !== UU && void 0 !== UU ? UU : nU) && void 0 !== pU ? pU : NU && FU.get(NU)) && void 0 !== gU ? gU : Cu(uU)
+            var Gs, Ys;
+            const ss = ((ss, ds) => {
+                const xs = document.querySelector(".EntireInventoryWrapper [data-pad-inventory-start]");
+                return xs ? fd(ss.filter((ss => xs.contains(ss.element))), ds) : null
+              })(ds, (0, Ds.h)()),
+              Xs = ds.find((ss => null !== ss.idx && ss.idx === this.reopenSlotIdx)),
+              rs = document.querySelector(Mj);
+            Bs = null !== ss || void 0 !== Xs, fs = null !== (Gs = null !== (Ys = null !== ss && void 0 !== ss ? ss : Xs) && void 0 !== Ys ? Ys : rs && xs.get(rs)) && void 0 !== Gs ? Gs : pj(ds)
           }
-          return this.setFocus(tU, aU), this.lastRect
+          return this.setFocus(fs, Bs), this.lastRect
         }
-        setFocus(UU) {
-          let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          UU && (this.focused = UU.element, this.focusTarget = UU, this.panelMemory.set(UU.panel, UU.element), uU && UU.scrollContainer && ((UU, uU) => {
-            const FU = UU.getBoundingClientRect(),
-              tU = jU(uU),
-              aU = uU.scrollTop;
-            return FU.top < tU.top ? uU.scrollTop -= tU.top - FU.top : FU.bottom > tU.bottom && (uU.scrollTop += FU.bottom - tU.bottom), uU.scrollTop !== aU
-          })(UU.element, UU.scrollContainer) && this.targets.invalidate(), this.lastRect = this.readFocusRect(), this.followFocusJump())
+        setFocus(ss) {
+          let ds = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          ss && (this.focused = ss.element, this.focusTarget = ss, this.panelMemory.set(ss.panel, ss.element), ds && ss.scrollContainer && ((ss, ds) => {
+            const xs = ss.getBoundingClientRect(),
+              fs = Zs(ds),
+              Bs = ds.scrollTop;
+            return xs.top < fs.top ? ds.scrollTop -= fs.top - xs.top : xs.bottom > fs.bottom && (ds.scrollTop += xs.bottom - fs.bottom), ds.scrollTop !== Bs
+          })(ss.element, ss.scrollContainer) && this.targets.invalidate(), this.lastRect = this.readFocusRect(), this.followFocusJump())
         }
         followFocusJump() {
           if (this.pointer)
-            if ("cursor" === (0, WU.i)().inventoryNavigation) {
+            if ("cursor" === (0, Ks.l)().inventoryNavigation) {
               if (this.lastRect) {
-                const UU = nu(this.lastRect);
+                const ss = Xj(this.lastRect);
                 this.pointer = {
-                  x: UU.x,
-                  y: UU.y,
+                  x: ss.x,
+                  y: ss.y,
                   speedRamp: 0
                 }
               }
             } else this.releasePointer()
         }
         engagePointer() {
-          const UU = this.lastRect ? nu(this.lastRect) : {
+          const ss = this.lastRect ? Xj(this.lastRect) : {
             x: window.innerWidth / 2,
             y: window.innerHeight / 2
           };
           this.pointer = {
-            x: UU.x,
-            y: UU.y,
+            x: ss.x,
+            y: ss.y,
             speedRamp: 0
           }
         }
         releasePointer() {
-          this.pointer = null, TU.hide()
+          this.pointer = null, ns.hide()
         }
         hoverAtPointer() {
-          var UU;
-          const uU = qu(this.pointer, this.getTargets().targets);
-          this.focusTarget = uU, (null === uU || void 0 === uU ? void 0 : uU.element) !== this.focused && (this.focused = null !== (UU = null === uU || void 0 === uU ? void 0 : uU.element) && void 0 !== UU ? UU : null, uU && (this.panelMemory.set(uU.panel, uU.element), this.lastRect = this.readFocusRect()))
+          var ss;
+          const ds = Oj(this.pointer, this.getTargets().targets);
+          this.focusTarget = ds, (null === ds || void 0 === ds ? void 0 : ds.element) !== this.focused && (this.focused = null !== (ss = null === ds || void 0 === ds ? void 0 : ds.element) && void 0 !== ss ? ss : null, ds && (this.panelMemory.set(ds.panel, ds.element), this.lastRect = this.readFocusRect()))
         }
-        moveCursor(UU, uU) {
-          const FU = this.focusTarget,
-            tU = FU && (0, WU.i)().cursorMagnetism ? nu(eu(FU)) : null;
-          this.pointer = sU(this.pointer, {
-            stick: UU.leftStick,
-            moveDeadzone: (0, WU.i)().moveDeadzone,
-            dpad: uU,
-            dtMs: UU.dtMs,
-            cursorSpeedPercent: (0, WU.i)().cursorSpeed,
+        moveCursor(ss, ds) {
+          const xs = this.focusTarget,
+            fs = xs && (0, Ks.l)().cursorMagnetism ? Xj(Fj(xs)) : null;
+          this.pointer = es(this.pointer, {
+            stick: ss.leftStick,
+            moveDeadzone: (0, Ks.l)().moveDeadzone,
+            dpad: ds,
+            dtMs: ss.dtMs,
+            cursorSpeedPercent: (0, Ks.l)().cursorSpeed,
             viewport: {
               width: window.innerWidth,
               height: window.innerHeight
             },
             context: {
               overInteractive: !1,
-              magnetTarget: tU
+              magnetTarget: fs
             }
           })
         }
-        move(UU) {
+        move(ss) {
           this.targets.revalidate();
-          const uU = this.currentTarget();
-          uU && this.setFocus(xu(uU, this.getTargets().targets, UU))
+          const ds = this.currentTarget();
+          ds && this.setFocus(Lj(ds, this.getTargets().targets, ss))
         }
-        step(UU) {
-          const uU = this.pointer;
-          if (uU && (this.releasePointer(), !this.focused)) return this.targets.revalidate(), void this.setFocus(((UU, uU, FU) => {
-            var tU;
-            const aU = {
+        step(ss) {
+          const ds = this.pointer;
+          if (ds && (this.releasePointer(), !this.focused)) return this.targets.revalidate(), void this.setFocus(((ss, ds, xs) => {
+            var fs;
+            const Bs = {
               key: "",
               rect: {
-                left: UU.x,
-                top: UU.y,
+                left: ss.x,
+                top: ss.y,
                 width: 0,
                 height: 0
               },
@@ -2102,982 +2102,982 @@ export const modules = {
               visible: !0,
               clip: null
             };
-            return null !== (tU = xu(aU, uU, FU)) && void 0 !== tU ? tU : Lu(UU, uU)
-          })(uU, this.getTargets().targets, UU));
-          this.move(UU)
+            return null !== (fs = Lj(Bs, ds, xs)) && void 0 !== fs ? fs : Vj(ss, ds)
+          })(ds, this.getTargets().targets, ss));
+          this.move(ss)
         }
-        isNavButton(UU) {
-          return !Yu.some((uU => (0, AU.k)(uU) === UU)) && !(UU === (0, AU.k)("inventory") && UF())
+        isNavButton(ss) {
+          return !Dj.some((ds => (0, qs.h)(ds) === ss)) && !(ss === (0, qs.h)("inventory") && dd())
         }
-        handleNavigation(UU, uU) {
-          const FU = (0, WU.i)().inventoryNavigation,
-            tU = {
+        handleNavigation(ss, ds) {
+          const xs = (0, Ks.l)().inventoryNavigation,
+            fs = {
               x: 0,
               y: 0
             };
-          let aU = null;
-          for (const NU of xU.H) {
-            const gU = this.isNavButton(NU) && UU.isHeld(NU);
-            gU && (tU.x += mu[NU].x, tU.y += mu[NU].y), this.dpadTimers.get(NU).update(gU, uU) && "cursor" !== FU && (aU ??= NU)
+          let Bs = null;
+          for (const rs of Ls.A) {
+            const Gs = this.isNavButton(rs) && ss.isHeld(rs);
+            Gs && (fs.x += tj[rs].x, fs.y += tj[rs].y), this.dpadTimers.get(rs).update(Gs, ds) && "cursor" !== xs && (Bs ??= rs)
           }
-          const gU = this.stickGate.update(UU.leftStick, (0, WU.i)().moveDeadzone);
-          if (aU && (this.step(aU), this.stickGate.lock()), "slot" !== FU) {
-            const uU = ((UU, uU, FU, tU) => "hybrid" !== UU ? "cursor" === UU : !tU && (uU || FU))(FU, null !== this.pointer, gU, null !== aU);
-            return uU && !this.pointer && this.engagePointer(), void(this.pointer && this.moveCursor(UU, "cursor" === FU ? tU : {
+          const Gs = this.stickGate.update(ss.leftStick, (0, Ks.l)().moveDeadzone);
+          if (Bs && (this.step(Bs), this.stickGate.lock()), "slot" !== xs) {
+            const ds = ((ss, ds, xs, fs) => "hybrid" !== ss ? "cursor" === ss : !fs && (ds || xs))(xs, null !== this.pointer, Gs, null !== Bs);
+            return ds && !this.pointer && this.engagePointer(), void(this.pointer && this.moveCursor(ss, "cursor" === xs ? fs : {
               x: 0,
               y: 0
             }))
           }
-          const pU = (0, xU.n)(UU.leftStick, (0, WU.i)().moveDeadzone),
-            nU = this.stickRepeat.update(gU ? (0, xU.pb)(pU) : null, uU);
-          nU && this.move(nU)
+          const Ys = (0, Ls.i)(ss.leftStick, (0, Ks.l)().moveDeadzone),
+            Xs = this.stickRepeat.update(Gs ? (0, Ls.cb)(Ys) : null, ds);
+          Xs && this.move(Xs)
         }
         applyCategoryPlace() {
-          const UU = this.placeAfterCategory;
-          if (!UU) return;
+          const ss = this.placeAfterCategory;
+          if (!ss) return;
           this.placeAfterCategory = null, this.targets.invalidate();
-          const uU = Lu(nu(UU.rect), this.getTargets().targets, (uU => uU.scrollGroup === UU.scrollGroup));
-          this.setFocus(uU, !1)
+          const ds = Vj(Xj(ss.rect), this.getTargets().targets, (ds => ds.scrollGroup === ss.scrollGroup));
+          this.setFocus(ds, !1)
         }
         applyFocusRequest() {
-          const UU = (0, YU.o)();
-          UU && (this.targets.invalidate(), this.setFocus((0, YU.e)(this.getTargets().targets, UU)))
+          const ss = (0, Ds.p)();
+          ss && (this.targets.invalidate(), this.setFocus((0, Ds.e)(this.getTargets().targets, ss)))
         }
-        handlePanels(UU) {
-          var uU, FU, tU;
-          const aU = UU.wasPressed((0, AU.k)("inventoryPanelPrevious")),
-            gU = UU.wasPressed((0, AU.k)("inventoryPanelNext"));
-          if (!aU && !gU) return;
+        handlePanels(ss) {
+          var ds, xs, fs;
+          const Bs = ss.wasPressed((0, qs.h)("inventoryPanelPrevious")),
+            Gs = ss.wasPressed((0, qs.h)("inventoryPanelNext"));
+          if (!Bs && !Gs) return;
           const {
-            targets: pU
-          } = this.getTargets(), nU = (NU = ((UU, uU) => {
-            const FU = [];
-            for (const aU of UU) aU.visible && !FU.includes(aU.panel) && FU.push(aU.panel);
-            const tU = UU => {
-              const tU = uU.indexOf(UU);
-              return -1 === tU ? uU.length + FU.indexOf(UU) : tU
+            targets: Ys
+          } = this.getTargets(), Xs = (rs = ((ss, ds) => {
+            const xs = [];
+            for (const Bs of ss) Bs.visible && !xs.includes(Bs.panel) && xs.push(Bs.panel);
+            const fs = ss => {
+              const fs = ds.indexOf(ss);
+              return -1 === fs ? ds.length + xs.indexOf(ss) : fs
             };
-            return FU.sort(((UU, uU) => tU(UU) - tU(uU)))
-          })(pU, hu), dU = null !== (uU = null === (FU = this.focusTarget) || void 0 === FU ? void 0 : FU.panel) && void 0 !== uU ? uU : null, oU = gU ? 1 : -1, 0 === NU.length ? null : NU[Nu(null === dU ? -1 : NU.indexOf(dU), NU.length, oU)]);
-          var NU, dU, oU;
-          if (null === nU) return;
-          const WU = this.panelMemory.get(nU),
-            KU = pU.filter((UU => UU.panel === nU)),
-            xU = null !== (tU = KU.find((UU => UU.element === WU && UU.visible))) && void 0 !== tU ? tU : FF(KU, (0, YU.f)());
-          this.setFocus(xU)
+            return xs.sort(((ss, ds) => fs(ss) - fs(ds)))
+          })(Ys, bj), Es = null !== (ds = null === (xs = this.focusTarget) || void 0 === xs ? void 0 : xs.panel) && void 0 !== ds ? ds : null, Ns = Gs ? 1 : -1, 0 === rs.length ? null : rs[rj(null === Es ? -1 : rs.indexOf(Es), rs.length, Ns)]);
+          var rs, Es, Ns;
+          if (null === Xs) return;
+          const Ks = this.panelMemory.get(Xs),
+            ws = Ys.filter((ss => ss.panel === Xs)),
+            Ls = null !== (fs = ws.find((ss => ss.element === Ks && ss.visible))) && void 0 !== fs ? fs : fd(ws, (0, Ds.h)());
+          this.setFocus(Ls)
         }
-        handlePaging(UU, uU) {
-          const FU = (0, AU.k)("menuPageUp"),
-            tU = (0, AU.k)("menuPageDown"),
-            aU = this.pageUpTimer.update(UU.isHeld(FU), uU),
-            gU = this.pageDownTimer.update(UU.isHeld(tU), uU);
-          if (!aU && !gU) return;
-          const pU = gU ? 1 : -1;
-          if (!UU.wasPressed(gU ? tU : FU) && this.hasCategories) return;
-          if ((UU => {
-              const uU = Array.from(document.querySelectorAll(".EntireInventoryWrapper .CreativeCategoryTab"));
-              if (0 === uU.length) return !1;
-              const FU = uU.findIndex((UU => UU.classList.contains("Selected"))),
-                tU = uU[Nu(FU, uU.length, UU)];
-              return (0, lU.p)(tU, (0, lU.D)(tU)), !0
-            })(pU)) {
-            var nU, NU;
+        handlePaging(ss, ds) {
+          const xs = (0, qs.h)("menuPageUp"),
+            fs = (0, qs.h)("menuPageDown"),
+            Bs = this.pageUpTimer.update(ss.isHeld(xs), ds),
+            Gs = this.pageDownTimer.update(ss.isHeld(fs), ds);
+          if (!Bs && !Gs) return;
+          const Ys = Gs ? 1 : -1;
+          if (!ss.wasPressed(Gs ? fs : xs) && this.hasCategories) return;
+          if ((ss => {
+              const ds = Array.from(document.querySelectorAll(".EntireInventoryWrapper .CreativeCategoryTab"));
+              if (0 === ds.length) return !1;
+              const xs = ds.findIndex((ss => ss.classList.contains("Selected"))),
+                fs = ds[rj(xs, ds.length, ss)];
+              return (0, ks.n)(fs, (0, ks.z)(fs)), !0
+            })(Ys)) {
+            var Xs, rs;
             this.targets.invalidate();
-            const UU = null !== (nU = null === (NU = this.focusTarget) || void 0 === NU ? void 0 : NU.scrollGroup) && void 0 !== nU ? nU : null,
-              uU = this.readFocusRect();
-            return void(this.placeAfterCategory = null !== UU && uU && !this.pointer ? {
-              rect: uU,
-              scrollGroup: UU
+            const ss = null !== (Xs = null === (rs = this.focusTarget) || void 0 === rs ? void 0 : rs.scrollGroup) && void 0 !== Xs ? Xs : null,
+              ds = this.readFocusRect();
+            return void(this.placeAfterCategory = null !== ss && ds && !this.pointer ? {
+              rect: ds,
+              scrollGroup: ss
             } : null)
           }
           const {
-            targets: dU
-          } = this.getTargets(), oU = this.currentTarget(), WU = oU && ru(oU) ? oU : dU.find((UU => ru(UU) && UU.visible));
-          if (!WU) return;
-          const KU = ((UU, uU, FU, tU) => {
-            if (null === UU.scrollGroup) return null;
-            const aU = nu(UU.rect),
-              gU = aU.x,
-              pU = aU.y + ("Down" === FU ? tU : -tU);
-            let nU = null,
-              NU = 1 / 0;
-            for (const dU of uU) {
-              if (dU.scrollGroup !== UU.scrollGroup || dU.key === UU.key) continue;
-              const uU = nu(dU.rect);
-              if ("Down" === FU ? uU.y <= aU.y : uU.y >= aU.y) continue;
-              const tU = Math.hypot(uU.x - gU, uU.y - pU);
-              tU < NU && (nU = dU, NU = tU)
+            targets: Es
+          } = this.getTargets(), Ns = this.currentTarget(), Ks = Ns && Aj(Ns) ? Ns : Es.find((ss => Aj(ss) && ss.visible));
+          if (!Ks) return;
+          const ws = ((ss, ds, xs, fs) => {
+            if (null === ss.scrollGroup) return null;
+            const Bs = Xj(ss.rect),
+              Gs = Bs.x,
+              Ys = Bs.y + ("Down" === xs ? fs : -fs);
+            let Xs = null,
+              rs = 1 / 0;
+            for (const Es of ds) {
+              if (Es.scrollGroup !== ss.scrollGroup || Es.key === ss.key) continue;
+              const ds = Xj(Es.rect);
+              if ("Down" === xs ? ds.y <= Bs.y : ds.y >= Bs.y) continue;
+              const fs = Math.hypot(ds.x - Gs, ds.y - Ys);
+              fs < rs && (Xs = Es, rs = fs)
             }
-            return nU
-          })(WU, dU, pU > 0 ? "Down" : "Up", WU.scrollContainer.clientHeight);
-          this.setFocus(null !== KU && void 0 !== KU ? KU : WU)
+            return Xs
+          })(Ks, Es, Ys > 0 ? "Down" : "Up", Ks.scrollContainer.clientHeight);
+          this.setFocus(null !== ws && void 0 !== ws ? ws : Ks)
         }
-        handleScroll(UU) {
-          var uU, FU, tU, aU, gU, pU;
-          if (!this.scroller.isScrolling(UU.rightStick)) return void this.scroller.reset();
+        handleScroll(ss) {
+          var ds, xs, fs, Bs, Gs, Ys;
+          if (!this.scroller.isScrolling(ss.rightStick)) return void this.scroller.reset();
           const {
-            targets: nU
-          } = this.getTargets(), NU = this.pointer, dU = !NU && this.focusTarget && ru(this.focusTarget) ? this.focusTarget.scrollContainer : null, AU = NU && (null === (uU = nU.find((UU => UU.clip && bu(UU.clip, NU)))) || void 0 === uU ? void 0 : uU.scrollContainer), oU = null !== (FU = null !== (tU = null !== (aU = this.scroller.current()) && void 0 !== aU ? aU : AU) && void 0 !== tU ? tU : dU) && void 0 !== FU ? FU : null === (gU = nU.find(ru)) || void 0 === gU ? void 0 : gU.scrollContainer;
-          if (!oU || !this.scroller.step(oU, UU.rightStick, UU.dtMs)) return;
-          this.targets.scrolled(oU);
-          const WU = NU || (null === (pU = this.focusTarget) || void 0 === pU ? void 0 : pU.scrollContainer) !== oU ? null : this.readFocusRect();
-          if (!WU) return;
-          const KU = jU(oU),
-            xU = nu(WU);
-          if (xU.y < KU.top || xU.y > KU.bottom) {
-            const UU = this.focusTarget.scrollGroup,
-              uU = Lu(xU, this.getTargets().targets, (uU => uU.scrollGroup === UU));
-            this.setFocus(uU, !1)
+            targets: Xs
+          } = this.getTargets(), rs = this.pointer, Es = !rs && this.focusTarget && Aj(this.focusTarget) ? this.focusTarget.scrollContainer : null, qs = rs && (null === (ds = Xs.find((ss => ss.clip && ij(ss.clip, rs)))) || void 0 === ds ? void 0 : ds.scrollContainer), Ns = null !== (xs = null !== (fs = null !== (Bs = this.scroller.current()) && void 0 !== Bs ? Bs : qs) && void 0 !== fs ? fs : Es) && void 0 !== xs ? xs : null === (Gs = Xs.find(Aj)) || void 0 === Gs ? void 0 : Gs.scrollContainer;
+          if (!Ns || !this.scroller.step(Ns, ss.rightStick, ss.dtMs)) return;
+          this.targets.scrolled(Ns);
+          const Ks = rs || (null === (Ys = this.focusTarget) || void 0 === Ys ? void 0 : Ys.scrollContainer) !== Ns ? null : this.readFocusRect();
+          if (!Ks) return;
+          const ws = Zs(Ns),
+            Ls = Xj(Ks);
+          if (Ls.y < ws.top || Ls.y > ws.bottom) {
+            const ss = this.focusTarget.scrollGroup,
+              ds = Vj(Ls, this.getTargets().targets, (ds => ds.scrollGroup === ss));
+            this.setFocus(ds, !1)
           }
         }
-        focusContext(UU) {
+        focusContext(ss) {
           const {
-            kind: uU,
-            idx: FU
-          } = this.focused ? Ju(this.focused) : {
+            kind: ds,
+            idx: xs
+          } = this.focused ? Uj(this.focused) : {
             kind: null,
             idx: null
-          }, tU = this.focused ? cu(this.focused) : null, aU = tU ? (0, Ou.e)(tU) : null;
+          }, fs = this.focused ? Hj(this.focused) : null, Bs = fs ? (0, Pj.c)(fs) : null;
           return {
-            kind: uU,
-            idx: FU,
-            actionElement: tU,
-            press: aU,
-            hasPress: null !== aU,
-            hasBack: !(null === aU || void 0 === aU || !aU.back),
-            holding: UU.isHolding(),
-            slotHasItem: null !== FU && UU.hasItemAt(FU)
+            kind: ds,
+            idx: xs,
+            actionElement: fs,
+            press: Bs,
+            hasPress: null !== Bs,
+            hasBack: !(null === Bs || void 0 === Bs || !Bs.back),
+            holding: ss.isHolding(),
+            slotHasItem: null !== xs && ss.hasItemAt(xs)
           }
         }
-        handleButtons(UU, uU, FU) {
-          var tU, aU;
-          if (!this.activePress || UU.isHeld(this.activePress.button) && (tU = this.activePress.target, aU = this.focused, null !== tU.recipe ? zu(aU).recipe === tU.recipe : aU === tU.element) || this.releasePress(), this.scrollStickClick.update(UU.rightStick, uU), !this.handleHotbarPick(UU, FU)) {
-            for (const [tU, aU] of wu) {
-              const gU = (0, AU.k)(aU);
-              if (!UU.wasPressed(gU) || "openButton" === tU && !UF()) continue;
-              if ("RS" === gU && !this.scrollStickClick.allowsClick(uU)) continue;
-              const pU = this.focusContext(FU),
-                nU = mU(tU, pU);
-              nU && this.runIntent(nU, pU, gU, FU)
+        handleButtons(ss, ds, xs) {
+          var fs, Bs;
+          if (!this.activePress || ss.isHeld(this.activePress.button) && (fs = this.activePress.target, Bs = this.focused, null !== fs.recipe ? vj(Bs).recipe === fs.recipe : Bs === fs.element) || this.releasePress(), this.scrollStickClick.update(ss.rightStick, ds), !this.handleHotbarPick(ss, xs)) {
+            for (const [fs, Bs] of hj) {
+              const Gs = (0, qs.h)(Bs);
+              if (!ss.wasPressed(Gs) || "openButton" === fs && !dd()) continue;
+              if ("RS" === Gs && !this.scrollStickClick.allowsClick(ds)) continue;
+              const Ys = this.focusContext(xs),
+                Xs = ts(fs, Ys);
+              Xs && this.runIntent(Xs, Ys, Gs, xs)
             }
-            this.handleDrop(UU, uU, FU)
+            this.handleDrop(ss, ds, xs)
           }
         }
-        handleHotbarPick(UU, uU) {
-          const FU = this.hotbarPick;
-          if (!FU) return !1;
-          const tU = UU.wasPressed((0, AU.k)("inventoryPrimary")) || UU.wasPressed((0, AU.k)("inventoryHotbarSwap"));
-          if (!tU && !UU.wasPressed((0, AU.k)("inventoryClose")) && !uU.isHolding()) return !(UU.wasPressed((0, AU.k)("inventory")) && UF());
-          const aU = this.focusTarget;
-          tU && "hotbar" === (null === aU || void 0 === aU ? void 0 : aU.panel) && null !== aU.idx && aU.idx !== FU.idx && (uU.swapWithHotbar(aU.idx, FU.idx), this.afterAction()), this.hotbarPick = null;
-          const gU = FU.element.isConnected ? this.getTargets().byElement.get(FU.element) : void 0;
-          return gU && this.setFocus(gU), !0
+        handleHotbarPick(ss, ds) {
+          const xs = this.hotbarPick;
+          if (!xs) return !1;
+          const fs = ss.wasPressed((0, qs.h)("inventoryPrimary")) || ss.wasPressed((0, qs.h)("inventoryHotbarSwap"));
+          if (!fs && !ss.wasPressed((0, qs.h)("inventoryClose")) && !ds.isHolding()) return !(ss.wasPressed((0, qs.h)("inventory")) && dd());
+          const Bs = this.focusTarget;
+          fs && "hotbar" === (null === Bs || void 0 === Bs ? void 0 : Bs.panel) && null !== Bs.idx && Bs.idx !== xs.idx && (ds.swapWithHotbar(Bs.idx, xs.idx), this.afterAction()), this.hotbarPick = null;
+          const Gs = xs.element.isConnected ? this.getTargets().byElement.get(xs.element) : void 0;
+          return Gs && this.setFocus(Gs), !0
         }
-        startHotbarPick(UU) {
-          var uU;
+        startHotbarPick(ss) {
+          var ds;
           const {
-            targets: FU,
-            byElement: tU
-          } = this.getTargets(), aU = document.querySelector(Hu), gU = null !== (uU = aU && tU.get(aU)) && void 0 !== uU ? uU : FU.find((UU => "hotbar" === UU.panel));
-          gU && this.focused && (this.hotbarPick = {
-            idx: UU,
+            targets: xs,
+            byElement: fs
+          } = this.getTargets(), Bs = document.querySelector(Mj), Gs = null !== (ds = Bs && fs.get(Bs)) && void 0 !== ds ? ds : xs.find((ss => "hotbar" === ss.panel));
+          Gs && this.focused && (this.hotbarPick = {
+            idx: ss,
             element: this.focused
-          }, this.setFocus(gU))
+          }, this.setFocus(Gs))
         }
         focusKey() {
-          return this.focused ? Fu(this.focused) : null
+          return this.focused ? fj(this.focused) : null
         }
-        handleDrop(UU, uU, FU) {
-          const tU = (0, AU.k)("inventoryDrop");
-          if (UU.wasPressed(tU)) {
-            const UU = (aU = this.focusContext(FU)).holding ? {
-              kind: "ld"
-            } : "slot" === aU.kind && aU.slotHasItem && null !== aU.idx ? {
+        handleDrop(ss, ds, xs) {
+          const fs = (0, qs.h)("inventoryDrop");
+          if (ss.wasPressed(fs)) {
+            const ss = (Bs = this.focusContext(xs)).holding ? {
+              kind: "er"
+            } : "slot" === Bs.kind && Bs.slotHasItem && null !== Bs.idx ? {
               kind: "slot",
-              idx: aU.idx
+              idx: Bs.idx
             } : null;
-            return void(UU && (this.dropFrom(UU, !1, FU), this.dropLatch.press(UU, this.focusKey(), uU, eU.e[(0, WU.i)().tapHoldTime].dropStackMs), this.afterAction()))
+            return void(ss && (this.dropFrom(ss, !1, xs), this.dropLatch.press(ss, this.focusKey(), ds, Fs.c[(0, Ks.l)().tapHoldTime].dropStackMs), this.afterAction()))
           }
-          var aU;
-          const gU = this.dropLatch.update(UU.isHeld(tU), this.focusKey(), uU);
-          gU && ((UU, uU, FU) => "ld" === UU.kind ? uU : !uU && FU(UU.idx))(gU, FU.isHolding(), FU.hasItemAt) && (this.dropFrom(gU, !0, FU), this.afterAction())
+          var Bs;
+          const Gs = this.dropLatch.update(ss.isHeld(fs), this.focusKey(), ds);
+          Gs && ((ss, ds, xs) => "er" === ss.kind ? ds : !ds && xs(ss.idx))(Gs, xs.isHolding(), xs.hasItemAt) && (this.dropFrom(Gs, !0, xs), this.afterAction())
         }
-        dropFrom(UU, uU, FU) {
-          "ld" === UU.kind ? FU.dropHeld(uU, this.slotPoint()) : FU.dropSlot(UU.idx, uU)
+        dropFrom(ss, ds, xs) {
+          "er" === ss.kind ? xs.dropHeld(ds, this.slotPoint()) : xs.dropSlot(ss.idx, ds)
         }
         slotPoint() {
           return this.pointer ? {
             clientX: this.pointer.x,
             clientY: this.pointer.y
-          } : this.lastRect ? (UU => {
-            const uU = nu(UU);
+          } : this.lastRect ? (ss => {
+            const ds = Xj(ss);
             return {
-              clientX: uU.x,
-              clientY: uU.y
+              clientX: ds.x,
+              clientY: ds.y
             }
           })(this.lastRect) : {
             clientX: 0,
             clientY: 0
           }
         }
-        runIntent(UU, uU, FU, tU) {
-          const aU = uU.idx,
-            gU = uU.actionElement;
-          switch (gU && uF.has(UU) && (0, bU.u)(gU), UU) {
+        runIntent(ss, ds, xs, fs) {
+          const Bs = ds.idx,
+            Gs = ds.actionElement;
+          switch (Gs && xd.has(ss) && (0, is.y)(Gs), ss) {
             case "slotPrimary":
-              tU.primary(aU, this.slotPoint());
+              fs.primary(Bs, this.slotPoint());
               break;
             case "slotSecondary":
-              tU.secondary(aU, this.slotPoint());
+              fs.secondary(Bs, this.slotPoint());
               break;
             case "slotQuickMove":
-              tU.quickMove(aU, this.slotPoint());
+              fs.quickMove(Bs, this.slotPoint());
               break;
             case "hotbarPick":
-              this.startHotbarPick(aU);
+              this.startHotbarPick(Bs);
               break;
             case "pressPrimary":
             case "pressSecondary":
-              this.startPress(uU.press, "pressPrimary" === UU ? "primary" : "secondary", FU);
+              this.startPress(ds.press, "pressPrimary" === ss ? "primary" : "secondary", xs);
               break;
             case "click":
-              (0, lU.p)(gU, (0, lU.D)(gU));
+              (0, ks.n)(Gs, (0, ks.z)(Gs));
               break;
             case "openKeyboard":
-              (0, lU.O)(gU) && (0, lU.M)(gU);
+              (0, ks.P)(Gs) && (0, ks.N)(Gs);
               break;
             case "pressBack":
-              uU.press.back();
+              ds.press.back();
               break;
             case "cancel":
-              tU.cancel();
+              fs.cancel();
               break;
             case "close":
-              return this.releasePress(), void tU.close()
+              return this.releasePress(), void fs.close()
           }
           this.afterAction()
         }
-        startPress(UU, uU, FU) {
-          this.releasePress(), UU.press(uU) && (this.activePress = {
-            handlers: UU,
-            button: FU,
-            target: zu(this.focused)
+        startPress(ss, ds, xs) {
+          this.releasePress(), ss.press(ds) && (this.activePress = {
+            handlers: ss,
+            button: xs,
+            target: vj(this.focused)
           })
         }
         releasePress() {
-          var UU, uU, FU;
-          null === (UU = this.activePress) || void 0 === UU || null === (uU = (FU = UU.handlers).release) || void 0 === uU || uU.call(FU), this.activePress = null
+          var ss, ds, xs;
+          null === (ss = this.activePress) || void 0 === ss || null === (ds = (xs = ss.handlers).release) || void 0 === ds || ds.call(xs), this.activePress = null
         }
         afterAction() {
           this.targets.invalidate(), this.hover.invalidate()
         }
-        publishState(UU) {
-          ((UU, uU) => {
-            var FU, tU, aU, gU, pU, nU;
-            return UU.showing === uU.showing && UU.kind === uU.kind && UU.holding === uU.holding && UU.slotHasItem === uU.slotHasItem && (null === (FU = UU.pressHints) || void 0 === FU ? void 0 : FU.primary) === (null === (tU = uU.pressHints) || void 0 === tU ? void 0 : tU.primary) && (null === (aU = UU.pressHints) || void 0 === aU ? void 0 : aU.secondary) === (null === (gU = uU.pressHints) || void 0 === gU ? void 0 : gU.secondary) && (null === (pU = UU.pressHints) || void 0 === pU ? void 0 : pU.back) === (null === (nU = uU.pressHints) || void 0 === nU ? void 0 : nU.back) && UU.hasCategories === uU.hasCategories && UU.hasList === uU.hasList && UU.openButtonCloses === uU.openButtonCloses && UU.steppingSlots === uU.steppingSlots && UU.hotbarPicking === uU.hotbarPicking && UU.quickMoveToHotbar === uU.quickMoveToHotbar && UU.dropStackHold === uU.dropStackHold
-          })(UU, this.state) || (this.state = UU, dU.h.ao(ku.h, UU))
+        publishState(ss) {
+          ((ss, ds) => {
+            var xs, fs, Bs, Gs, Ys, Xs;
+            return ss.showing === ds.showing && ss.kind === ds.kind && ss.holding === ds.holding && ss.slotHasItem === ds.slotHasItem && (null === (xs = ss.pressHints) || void 0 === xs ? void 0 : xs.primary) === (null === (fs = ds.pressHints) || void 0 === fs ? void 0 : fs.primary) && (null === (Bs = ss.pressHints) || void 0 === Bs ? void 0 : Bs.secondary) === (null === (Gs = ds.pressHints) || void 0 === Gs ? void 0 : Gs.secondary) && (null === (Ys = ss.pressHints) || void 0 === Ys ? void 0 : Ys.back) === (null === (Xs = ds.pressHints) || void 0 === Xs ? void 0 : Xs.back) && ss.hasCategories === ds.hasCategories && ss.hasList === ds.hasList && ss.openButtonCloses === ds.openButtonCloses && ss.steppingSlots === ds.steppingSlots && ss.hotbarPicking === ds.hotbarPicking && ss.quickMoveToHotbar === ds.quickMoveToHotbar && ss.dropStackHold === ds.dropStackHold
+          })(ss, this.state) || (this.state = ss, Es.k.EE(aj.f, ss))
         }
       },
-      gF = ["pointermove", "pointerover", "pointerout", "mouseover", "mouseout"];
-    var pF = FU(10698),
-      nF = FU(371),
-      NF = FU(1999),
-      dF = FU(10139);
-    const AF = "[data-pad-secondary]",
-      oF = UU => UU instanceof HTMLElement && (0, VU.n)(UU) && !(0, VU.s)(UU),
-      WF = UU => {
-        const uU = UU.querySelector(AF);
-        if (uU && oF(uU)) return uU;
-        for (const aU of null !== (FU = null === (tU = UU.parentElement) || void 0 === tU ? void 0 : tU.children) && void 0 !== FU ? FU : []) {
-          var FU, tU;
-          if (aU !== UU && aU.matches(AF) && oF(aU)) return aU
+      Gd = ["pointermove", "pointerover", "pointerout", "mouseover", "mouseout"];
+    var Yd = xs(10766),
+      Xd = xs(447),
+      rd = xs(1956),
+      Ed = xs(10213);
+    const qd = "[data-pad-secondary]",
+      Nd = ss => ss instanceof HTMLElement && (0, sj.p)(ss) && !(0, sj.w)(ss),
+      Kd = ss => {
+        const ds = ss.querySelector(qd);
+        if (ds && Nd(ds)) return ds;
+        for (const Bs of null !== (xs = null === (fs = ss.parentElement) || void 0 === fs ? void 0 : fs.children) && void 0 !== xs ? xs : []) {
+          var xs, fs;
+          if (Bs !== ss && Bs.matches(qd) && Nd(Bs)) return Bs
         }
         return null
       },
-      KF = (UU, uU, FU, tU) => Math.max(0, Math.max(UU, FU) - Math.min(uU, tU)),
-      xF = (UU, uU, FU, tU) => Math.max(0, Math.min(uU, tU) - Math.max(UU, FU)),
-      LF = (UU, uU, FU) => {
-        const tU = (UU.left + UU.right) / 2,
-          aU = (UU.top + UU.bottom) / 2,
-          gU = (uU.left + uU.right) / 2,
-          pU = (uU.top + uU.bottom) / 2;
-        if ("Left" === FU || "Right" === FU) {
-          const nU = "Right" === FU ? 1 : -1;
+      wd = (ss, ds, xs, fs) => Math.max(0, Math.max(ss, xs) - Math.min(ds, fs)),
+      Ld = (ss, ds, xs, fs) => Math.max(0, Math.min(ds, fs) - Math.max(ss, xs)),
+      Vd = (ss, ds, xs) => {
+        const fs = (ss.left + ss.right) / 2,
+          Bs = (ss.top + ss.bottom) / 2,
+          Gs = (ds.left + ds.right) / 2,
+          Ys = (ds.top + ds.bottom) / 2;
+        if ("Left" === xs || "Right" === xs) {
+          const Xs = "Right" === xs ? 1 : -1;
           return {
-            forwardGap: "Right" === FU ? uU.left - UU.right : UU.left - uU.right,
-            centreForward: (gU - tU) * nU,
-            sidewaysGap: KF(UU.top, UU.bottom, uU.top, uU.bottom),
-            sidewaysOverlap: xF(UU.top, UU.bottom, uU.top, uU.bottom),
-            centreSideways: Math.abs(pU - aU),
-            startSideways: Math.abs(uU.top - UU.top),
-            fromSidewaysSize: UU.bottom - UU.top,
-            toSidewaysSize: uU.bottom - uU.top,
-            toLength: uU.right - uU.left
+            forwardGap: "Right" === xs ? ds.left - ss.right : ss.left - ds.right,
+            centreForward: (Gs - fs) * Xs,
+            sidewaysGap: wd(ss.top, ss.bottom, ds.top, ds.bottom),
+            sidewaysOverlap: Ld(ss.top, ss.bottom, ds.top, ds.bottom),
+            centreSideways: Math.abs(Ys - Bs),
+            startSideways: Math.abs(ds.top - ss.top),
+            fromSidewaysSize: ss.bottom - ss.top,
+            toSidewaysSize: ds.bottom - ds.top,
+            toLength: ds.right - ds.left
           }
         }
-        const nU = "Down" === FU ? 1 : -1;
+        const Xs = "Down" === xs ? 1 : -1;
         return {
-          forwardGap: "Down" === FU ? uU.top - UU.bottom : UU.top - uU.bottom,
-          centreForward: (pU - aU) * nU,
-          sidewaysGap: KF(UU.left, UU.right, uU.left, uU.right),
-          sidewaysOverlap: xF(UU.left, UU.right, uU.left, uU.right),
-          centreSideways: Math.abs(gU - tU),
-          startSideways: Math.abs(uU.left - UU.left),
-          fromSidewaysSize: UU.right - UU.left,
-          toSidewaysSize: uU.right - uU.left,
-          toLength: uU.bottom - uU.top
+          forwardGap: "Down" === xs ? ds.top - ss.bottom : ss.top - ds.bottom,
+          centreForward: (Ys - Bs) * Xs,
+          sidewaysGap: wd(ss.left, ss.right, ds.left, ds.right),
+          sidewaysOverlap: Ld(ss.left, ss.right, ds.left, ds.right),
+          centreSideways: Math.abs(Gs - fs),
+          startSideways: Math.abs(ds.left - ss.left),
+          fromSidewaysSize: ss.right - ss.left,
+          toSidewaysSize: ds.right - ds.left,
+          toLength: ds.bottom - ds.top
         }
       },
-      eF = UU => UU.centreForward > .5 && UU.forwardGap >= -UU.toLength / 2,
-      bF = UU => {
-        const uU = UU.sidewaysOverlap > 0 ? 0 : 2 * UU.fromSidewaysSize,
-          FU = UU.fromSidewaysSize > 1.5 * UU.toSidewaysSize ? UU.startSideways : UU.centreSideways;
-        return Math.max(0, UU.forwardGap) + 3 * UU.sidewaysGap + uU + .1 * FU
+      Fd = ss => ss.centreForward > .5 && ss.forwardGap >= -ss.toLength / 2,
+      Od = ss => {
+        const ds = ss.sidewaysOverlap > 0 ? 0 : 2 * ss.fromSidewaysSize,
+          xs = ss.fromSidewaysSize > 1.5 * ss.toSidewaysSize ? ss.startSideways : ss.centreSideways;
+        return Math.max(0, ss.forwardGap) + 3 * ss.sidewaysGap + ds + .1 * xs
       },
-      qF = (UU, uU) => xF(UU.top, UU.bottom, uU.top, uU.bottom) > 0 || uU.bottom - uU.top > uU.right - uU.left,
-      CF = (UU, uU, FU, tU, aU, gU) => {
-        const pU = aU ? iF(UU, uU, FU, aU) : new Set,
-          nU = GF(UU, uU, FU, pU);
-        return nU < 0 && pU.size > 0 && gU ? vF(UU, uU, FU, gU) : tU && nU >= 0 ? sF(UU, uU, FU, tU, nU, pU) : nU
+      pd = (ss, ds) => Ld(ss.top, ss.bottom, ds.top, ds.bottom) > 0 || ds.bottom - ds.top > ds.right - ds.left,
+      ud = (ss, ds, xs, fs, Bs, Gs) => {
+        const Ys = Bs ? ed(ss, ds, xs, Bs) : new Set,
+          Xs = Sd(ss, ds, xs, Ys);
+        return Xs < 0 && Ys.size > 0 && Gs ? gd(ss, ds, xs, Gs) : fs && Xs >= 0 ? Rd(ss, ds, xs, fs, Xs, Ys) : Xs
       },
-      vF = (UU, uU, FU, tU) => {
-        const aU = new Set,
-          gU = GF(UU, uU, "Up", aU) >= 0,
-          pU = GF(UU, uU, "Down", aU) >= 0,
-          nU = new Set;
-        return uU.forEach(((uU, FU) => {
-          const aU = uU.top + uU.bottom < UU.top + UU.bottom;
-          tU[FU] && !(aU ? gU : pU) || nU.add(FU)
-        })), GF(UU, uU, FU, nU)
+      gd = (ss, ds, xs, fs) => {
+        const Bs = new Set,
+          Gs = Sd(ss, ds, "Up", Bs) >= 0,
+          Ys = Sd(ss, ds, "Down", Bs) >= 0,
+          Xs = new Set;
+        return ds.forEach(((ds, xs) => {
+          const Bs = ds.top + ds.bottom < ss.top + ss.bottom;
+          fs[xs] && !(Bs ? Gs : Ys) || Xs.add(xs)
+        })), Sd(ss, ds, xs, Xs)
       },
-      iF = (UU, uU, FU, tU) => {
-        const aU = new Set;
-        return "Left" !== FU && "Right" !== FU || uU.forEach(((uU, FU) => {
-          tU[FU] && xF(UU.top, UU.bottom, uU.top, uU.bottom) <= 0 && aU.add(FU)
-        })), aU
+      ed = (ss, ds, xs, fs) => {
+        const Bs = new Set;
+        return "Left" !== xs && "Right" !== xs || ds.forEach(((ds, xs) => {
+          fs[xs] && Ld(ss.top, ss.bottom, ds.top, ds.bottom) <= 0 && Bs.add(xs)
+        })), Bs
       },
-      sF = (UU, uU, FU, tU, aU, gU) => {
-        const pU = LF(UU, uU[aU], FU).forwardGap;
-        let nU = aU,
-          NU = tU[aU],
-          dU = 1 / 0;
-        return uU.forEach(((uU, AU) => {
-          const oU = tU[AU];
-          if (gU.has(AU) || oU < NU || oU === NU && nU === aU) return;
-          const WU = LF(UU, uU, FU);
-          if (!eF(WU) || WU.forwardGap < 0 || WU.forwardGap >= pU) return;
-          const KU = bF(WU);
-          (oU > NU || KU < dU) && (nU = AU, NU = oU, dU = KU)
-        })), nU
+      Rd = (ss, ds, xs, fs, Bs, Gs) => {
+        const Ys = Vd(ss, ds[Bs], xs).forwardGap;
+        let Xs = Bs,
+          rs = fs[Bs],
+          Es = 1 / 0;
+        return ds.forEach(((ds, qs) => {
+          const Ns = fs[qs];
+          if (Gs.has(qs) || Ns < rs || Ns === rs && Xs === Bs) return;
+          const Ks = Vd(ss, ds, xs);
+          if (!Fd(Ks) || Ks.forwardGap < 0 || Ks.forwardGap >= Ys) return;
+          const ws = Od(Ks);
+          (Ns > rs || ws < Es) && (Xs = qs, rs = Ns, Es = ws)
+        })), Xs
       },
-      GF = (UU, uU, FU, tU) => {
-        let aU = -1,
-          gU = 1 / 0;
-        if (uU.forEach(((uU, pU) => {
-            const nU = ((UU, uU, FU) => {
-              const tU = LF(UU, uU, FU);
-              if (!eF(tU)) return null;
-              const aU = Math.max(0, tU.forwardGap);
-              return tU.sidewaysOverlap <= 0 && tU.sidewaysGap > 2 * (aU + 1) ? null : bF(tU)
-            })(UU, uU, FU);
-            null !== nU && nU < gU && !tU.has(pU) && (gU = nU, aU = pU)
-          })), aU < 0) return -1;
-        const pU = uU[aU],
-          nU = LF(UU, pU, FU).forwardGap;
-        let NU = nU,
-          dU = aU;
-        return uU.forEach(((uU, gU) => {
-          if (gU === aU || tU.has(gU) || !((UU, uU, FU) => {
-              const tU = "Left" === FU || "Right" === FU,
-                aU = tU ? xF(UU.top, UU.bottom, uU.top, uU.bottom) : xF(UU.left, UU.right, uU.left, uU.right),
-                gU = tU ? Math.min(UU.bottom - UU.top, uU.bottom - uU.top) : Math.min(UU.right - UU.left, uU.right - uU.left);
-              return aU > 0 && aU >= gU / 2
-            })(uU, pU, FU)) return;
-          const AU = LF(UU, uU, FU);
-          eF(AU) && AU.forwardGap + AU.toLength <= nU + 1 && AU.forwardGap < NU && (NU = AU.forwardGap, dU = gU)
-        })), dU
+      Sd = (ss, ds, xs, fs) => {
+        let Bs = -1,
+          Gs = 1 / 0;
+        if (ds.forEach(((ds, Ys) => {
+            const Xs = ((ss, ds, xs) => {
+              const fs = Vd(ss, ds, xs);
+              if (!Fd(fs)) return null;
+              const Bs = Math.max(0, fs.forwardGap);
+              return fs.sidewaysOverlap <= 0 && fs.sidewaysGap > 2 * (Bs + 1) ? null : Od(fs)
+            })(ss, ds, xs);
+            null !== Xs && Xs < Gs && !fs.has(Ys) && (Gs = Xs, Bs = Ys)
+          })), Bs < 0) return -1;
+        const Ys = ds[Bs],
+          Xs = Vd(ss, Ys, xs).forwardGap;
+        let rs = Xs,
+          Es = Bs;
+        return ds.forEach(((ds, Gs) => {
+          if (Gs === Bs || fs.has(Gs) || !((ss, ds, xs) => {
+              const fs = "Left" === xs || "Right" === xs,
+                Bs = fs ? Ld(ss.top, ss.bottom, ds.top, ds.bottom) : Ld(ss.left, ss.right, ds.left, ds.right),
+                Gs = fs ? Math.min(ss.bottom - ss.top, ds.bottom - ds.top) : Math.min(ss.right - ss.left, ds.right - ds.left);
+              return Bs > 0 && Bs >= Gs / 2
+            })(ds, Ys, xs)) return;
+          const qs = Vd(ss, ds, xs);
+          Fd(qs) && qs.forwardGap + qs.toLength <= Xs + 1 && qs.forwardGap < rs && (rs = qs.forwardGap, Es = Gs)
+        })), Es
       },
-      PF = (UU, uU) => {
-        let FU = -1,
-          tU = 1 / 0;
-        return uU.forEach(((uU, aU) => {
-          const gU = Math.max(uU.left - UU.x, 0, UU.x - uU.right),
-            pU = Math.max(uU.top - UU.y, 0, UU.y - uU.bottom),
-            nU = Math.hypot(gU, pU);
-          nU < tU && (tU = nU, FU = aU)
-        })), FU
+      bd = (ss, ds) => {
+        let xs = -1,
+          fs = 1 / 0;
+        return ds.forEach(((ds, Bs) => {
+          const Gs = Math.max(ds.left - ss.x, 0, ss.x - ds.right),
+            Ys = Math.max(ds.top - ss.y, 0, ss.y - ds.bottom),
+            Xs = Math.hypot(Gs, Ys);
+          Xs < fs && (fs = Xs, xs = Bs)
+        })), xs
       },
-      hF = (UU, uU) => {
-        const FU = Math.min(UU.bottom - UU.top, uU.bottom - uU.top) / 2;
-        return Math.abs(UU.top - uU.top) > FU ? UU.top - uU.top : UU.left - uU.left
+      Wd = (ss, ds) => {
+        const xs = Math.min(ss.bottom - ss.top, ds.bottom - ds.top) / 2;
+        return Math.abs(ss.top - ds.top) > xs ? ss.top - ds.top : ss.left - ds.left
       },
-      EF = UU => {
-        let uU = -1;
-        for (let FU = 0; FU < UU.length; FU++)(uU < 0 || hF(UU[FU], UU[uU]) < 0) && (uU = FU);
-        return uU
+      cd = ss => {
+        let ds = -1;
+        for (let xs = 0; xs < ss.length; xs++)(ds < 0 || Wd(ss[xs], ss[ds]) < 0) && (ds = xs);
+        return ds
       };
-    var yF = FU(2078),
-      cF = FU(10704),
-      zF = FU(10706);
-    const JF = UU => {
-        if ("death" !== UU || "inGame" !== NU.d.get("gameState") || "off" === (0, WU.i)().quickChat || null === (0, yF.d)()) return !1;
-        const uU = (0, AU.k)("chat");
-        return uU !== (0, AU.k)("menuConfirm") && uU !== (0, AU.k)("menuBack")
+    var Hd = xs(2034),
+      vd = xs(10775),
+      Ud = xs(10782);
+    const Td = ss => {
+        if ("death" !== ss || "inGame" !== rs.c.get("gameState") || "off" === (0, Ks.l)().quickChat || null === (0, Hd.e)()) return !1;
+        const ds = (0, qs.h)("chat");
+        return ds !== (0, qs.h)("menuConfirm") && ds !== (0, qs.h)("menuBack")
       },
-      SF = new cF.d;
-    var ZF = FU(5718),
-      jF = FU(10709),
-      QF = FU(10712);
-    const rF = UU => {
-        let uU = null;
-        for (const FU of UU.querySelectorAll("[data-pad-tabs]"))(0, VU.n)(FU) && (!uU || Number(FU.dataset.padTabs) < Number(uU.dataset.padTabs)) && (uU = FU);
-        return uU
+      yd = new vd.c;
+    var Zd = xs(5544),
+      Cd = xs(10785),
+      Ad = xs(10790);
+    const zd = ss => {
+        let ds = null;
+        for (const xs of ss.querySelectorAll("[data-pad-tabs]"))(0, sj.p)(xs) && (!ds || Number(xs.dataset.padTabs) < Number(ds.dataset.padTabs)) && (ds = xs);
+        return ds
       },
-      IF = (UU, uU, FU, tU) => {
-        UU.focusWhenFound((() => {
-          const aU = UU.pickInitial(uU);
-          if (aU && !FU.has(aU) && (null === tU || void 0 === tU || !tU.contains(aU))) return aU;
-          const gU = ((UU, uU) => {
-              const FU = uU => UU.getEnabledCandidates(uU).filter((UU => !UU.closest("[data-pad-tabs]")));
-              for (const tU of (0, VU.i)(uU)) {
-                const UU = FU(tU);
-                if (UU.length > 0) return UU
+      ld = (ss, ds, xs, fs) => {
+        ss.focusWhenFound((() => {
+          const Bs = ss.pickInitial(ds);
+          if (Bs && !xs.has(Bs) && (null === fs || void 0 === fs || !fs.contains(Bs))) return Bs;
+          const Gs = ((ss, ds) => {
+              const xs = ds => ss.getEnabledCandidates(ds).filter((ss => !ss.closest("[data-pad-tabs]")));
+              for (const fs of (0, sj.i)(ds)) {
+                const ss = xs(fs);
+                if (ss.length > 0) return ss
               }
-              return FU(uU)
-            })(UU, uU).filter((UU => !FU.has(UU))),
-            pU = EF(gU.map((UU => UU.getBoundingClientRect())));
-          return pU >= 0 ? gU[pU] : null
+              return xs(ds)
+            })(ss, ds).filter((ss => !xs.has(ss))),
+            Ys = cd(Gs.map((ss => ss.getBoundingClientRect())));
+          return Ys >= 0 ? Gs[Ys] : null
         }), 3e3)
       },
-      kF = (UU, uU, FU, tU) => {
-        var aU;
-        const gU = ((UU, uU) => {
-          if (0 === UU.length) return null;
-          const FU = UU.findIndex((UU => "true" === UU.dataset.padSelected));
-          return FU < 0 ? uU > 0 ? UU[0] : UU[UU.length - 1] : UU[(FU + uU + UU.length) % UU.length]
-        })([...FU.querySelectorAll("[data-pad-tab]")].filter((UU => (0, VU.n)(UU) && !(0, VU.s)(UU))), tU);
-        if (!gU) return;
-        const pU = null !== (aU = null === UU || void 0 === UU ? void 0 : UU.getFocused()) && void 0 !== aU ? aU : null,
-          nU = !(null === pU || void 0 === pU || !pU.isConnected) && FU.contains(pU),
-          NU = UU && !nU ? new Set(UU.getEnabledCandidates(uU)) : null;
-        (0, lU.e)(gU), UU && (NU ? IF(UU, uU, NU, FU) : UU.setFocus(gU, {
+      od = (ss, ds, xs, fs) => {
+        var Bs;
+        const Gs = ((ss, ds) => {
+          if (0 === ss.length) return null;
+          const xs = ss.findIndex((ss => "true" === ss.dataset.padSelected));
+          return xs < 0 ? ds > 0 ? ss[0] : ss[ss.length - 1] : ss[(xs + ds + ss.length) % ss.length]
+        })([...xs.querySelectorAll("[data-pad-tab]")].filter((ss => (0, sj.p)(ss) && !(0, sj.w)(ss))), fs);
+        if (!Gs) return;
+        const Ys = null !== (Bs = null === ss || void 0 === ss ? void 0 : ss.getFocused()) && void 0 !== Bs ? Bs : null,
+          Xs = !(null === Ys || void 0 === Ys || !Ys.isConnected) && xs.contains(Ys),
+          rs = ss && !Xs ? new Set(ss.getEnabledCandidates(ds)) : null;
+        (0, ks.c)(Gs), ss && (rs ? ld(ss, ds, rs, xs) : ss.setFocus(Gs, {
           byUser: !0
         }))
       },
-      BF = UU => {
-        var uU;
-        const FU = jU(null !== (uU = yU(UU, "x")) && void 0 !== uU ? uU : UU),
-          tU = (0, VU.f)(UU).filter((UU => !(0, VU.s)(UU))),
-          aU = tU.filter((UU => QU(UU.getBoundingClientRect(), FU)));
-        return (aU.length > 0 ? aU : tU).sort(((UU, uU) => hF(UU.getBoundingClientRect(), uU.getBoundingClientRect())))
+      md = ss => {
+        var ds;
+        const xs = Zs(null !== (ds = cs(ss, "x")) && void 0 !== ds ? ds : ss),
+          fs = (0, sj.e)(ss).filter((ss => !(0, sj.w)(ss))),
+          Bs = fs.filter((ss => Cs(ss.getBoundingClientRect(), xs)));
+        return (Bs.length > 0 ? Bs : fs).sort(((ss, ds) => Wd(ss.getBoundingClientRect(), ds.getBoundingClientRect())))
       },
-      MF = (UU, uU, FU) => {
-        const tU = [...uU.querySelectorAll("[data-pad-row]")].filter(VU.n),
-          aU = UU.getFocused(),
-          gU = aU ? tU.findIndex((UU => UU.contains(aU))) : -1;
-        let pU = 0,
-          nU = FU > 0 ? 0 : tU.length - 1;
-        if (gU >= 0 && aU) pU = Math.max(0, BF(tU[gU]).indexOf(aU)), nU = gU + FU;
-        else if (aU) {
-          const UU = aU.getBoundingClientRect(),
-            uU = tU.map((uU => {
-              const tU = uU.getBoundingClientRect();
-              return FU > 0 ? tU.top >= UU.top : tU.bottom <= UU.bottom
+      Id = (ss, ds, xs) => {
+        const fs = [...ds.querySelectorAll("[data-pad-row]")].filter(sj.p),
+          Bs = ss.getFocused(),
+          Gs = Bs ? fs.findIndex((ss => ss.contains(Bs))) : -1;
+        let Ys = 0,
+          Xs = xs > 0 ? 0 : fs.length - 1;
+        if (Gs >= 0 && Bs) Ys = Math.max(0, md(fs[Gs]).indexOf(Bs)), Xs = Gs + xs;
+        else if (Bs) {
+          const ss = Bs.getBoundingClientRect(),
+            ds = fs.map((ds => {
+              const fs = ds.getBoundingClientRect();
+              return xs > 0 ? fs.top >= ss.top : fs.bottom <= ss.bottom
             }));
-          nU = FU > 0 ? uU.indexOf(!0) : uU.lastIndexOf(!0)
+          Xs = xs > 0 ? ds.indexOf(!0) : ds.lastIndexOf(!0)
         }
-        for (let NU = nU; NU >= 0 && NU < tU.length; NU += FU) {
-          const uU = BF(tU[NU]);
-          if (uU.length > 0) return void UU.setFocus(uU[Math.min(pU, uU.length - 1)], {
+        for (let rs = Xs; rs >= 0 && rs < fs.length; rs += xs) {
+          const ds = md(fs[rs]);
+          if (ds.length > 0) return void ss.setFocus(ds[Math.min(Ys, ds.length - 1)], {
             byUser: !0
           })
         }
       },
-      XF = (UU, uU, FU) => {
-        var tU, aU;
-        const gU = null !== (tU = null === UU || void 0 === UU ? void 0 : UU.getFocused()) && void 0 !== tU ? tU : null,
-          pU = null !== gU && void 0 !== gU && gU.closest("[data-pad-row]") ? "x" : "y",
-          nU = null !== (aU = gU ? yU(gU, pU, uU) : null) && void 0 !== aU ? aU : zU(uU, pU);
-        if (!nU) return;
-        const NU = gU ? (0, lU.D)(gU) : null;
-        if (ZU(nU, pU, FU * ("y" === pU ? nU.clientHeight : nU.clientWidth) * .85), !UU || !NU) return;
-        const dU = jU(nU),
-          AU = UU.getEnabledCandidates(uU).filter((UU => nU.contains(UU) && QU(UU.getBoundingClientRect(), dU))),
-          oU = PF(NU, AU.map((UU => UU.getBoundingClientRect())));
-        oU >= 0 && UU.setFocus(AU[oU], {
+      Qd = (ss, ds, xs) => {
+        var fs, Bs;
+        const Gs = null !== (fs = null === ss || void 0 === ss ? void 0 : ss.getFocused()) && void 0 !== fs ? fs : null,
+          Ys = null !== Gs && void 0 !== Gs && Gs.closest("[data-pad-row]") ? "x" : "y",
+          Xs = null !== (Bs = Gs ? cs(Gs, Ys, ds) : null) && void 0 !== Bs ? Bs : vs(ds, Ys);
+        if (!Xs) return;
+        const rs = Gs ? (0, ks.z)(Gs) : null;
+        if (ys(Xs, Ys, xs * ("y" === Ys ? Xs.clientHeight : Xs.clientWidth) * .85), !ss || !rs) return;
+        const Es = Zs(Xs),
+          qs = ss.getEnabledCandidates(ds).filter((ss => Xs.contains(ss) && Cs(ss.getBoundingClientRect(), Es))),
+          Ns = bd(rs, qs.map((ss => ss.getBoundingClientRect())));
+        Ns >= 0 && ss.setFocus(qs[Ns], {
           scroll: !1,
           byUser: !0
         })
       };
-    let RF = null;
-    const fF = (UU, uU) => {
-        var FU, tU;
-        const aU = uU.querySelector("[data-pad-friends-column]"),
-          gU = UU.getFocused();
-        if (!aU || !gU || !aU.contains(gU)) return !1;
-        const pU = UU.getEnabledCandidates(uU).filter((UU => !aU.contains(UU))),
-          nU = PF((0, lU.D)(gU), pU.map((UU => UU.getBoundingClientRect()))),
-          NU = null === (FU = RF) || void 0 === FU ? void 0 : FU.deref();
-        return UU.setFocus(null !== NU && void 0 !== NU && NU.isConnected ? NU : null !== (tU = pU[nU]) && void 0 !== tU ? tU : null, {
+    let kd = null;
+    const Pd = (ss, ds) => {
+        var xs, fs;
+        const Bs = ds.querySelector("[data-pad-friends-column]"),
+          Gs = ss.getFocused();
+        if (!Bs || !Gs || !Bs.contains(Gs)) return !1;
+        const Ys = ss.getEnabledCandidates(ds).filter((ss => !Bs.contains(ss))),
+          Xs = bd((0, ks.z)(Gs), Ys.map((ss => ss.getBoundingClientRect()))),
+          rs = null === (xs = kd) || void 0 === xs ? void 0 : xs.deref();
+        return ss.setFocus(null !== rs && void 0 !== rs && rs.isConnected ? rs : null !== (fs = Ys[Xs]) && void 0 !== fs ? fs : null, {
           byUser: !0
         }), !0
       },
-      lF = UU => {
-        const uU = (0, AU.k)(UU);
-        return (0, xU.N)(uU) || dF.r.some((UU => (0, AU.k)(UU) === uU)) ? null : uU
+      nd = ss => {
+        const ds = (0, qs.h)(ss);
+        return (0, Ls.F)(ds) || Ed.t.some((ss => (0, qs.h)(ss) === ds)) ? null : ds
       },
-      OF = (UU, uU) => {
-        const FU = lF(uU);
-        return null !== FU && UU.wasPressed(FU)
+      Md = (ss, ds) => {
+        const xs = nd(ds);
+        return null !== xs && ss.wasPressed(xs)
       },
-      TF = function(UU, uU, FU) {
-        let tU = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const aU = (UU => {
-            var uU, FU;
-            return null !== (uU = null === (FU = rF(UU)) || void 0 === FU ? void 0 : FU.querySelector("[data-pad-tab][data-pad-selected='true']")) && void 0 !== uU ? uU : null
-          })(uU),
-          gU = UU && aU ? new Set(UU.getEnabledCandidates(uU)) : null;
-        (0, pF.e)(), FU === nF.q.SETTINGS && (0, NF.j)(NU.d.get("openEverythingMenuName")) ? NU.d.set({
-          openEverythingMenuName: FU
-        }) : (0, NF.J)((0, QF.c)("padMenuShortcut"), FU, tU), UU && gU && aU && IF(UU, uU, gU, aU.closest("[data-pad-tabs]"))
+      td = function(ss, ds, xs) {
+        let fs = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const Bs = (ss => {
+            var ds, xs;
+            return null !== (ds = null === (xs = zd(ss)) || void 0 === xs ? void 0 : xs.querySelector("[data-pad-tab][data-pad-selected='true']")) && void 0 !== ds ? ds : null
+          })(ds),
+          Gs = ss && Bs ? new Set(ss.getEnabledCandidates(ds)) : null;
+        (0, Yd.d)(), xs === Xd.u.SETTINGS && (0, rd.m)(rs.c.get("openEverythingMenuName")) ? rs.c.set({
+          openEverythingMenuName: xs
+        }) : (0, rd.T)((0, Ad.e)("padMenuShortcut"), xs, fs), ss && Gs && Bs && ld(ss, ds, Gs, Bs.closest("[data-pad-tabs]"))
       },
-      HF = UU => null !== UU.closest(".Dropdown-root") || null !== UU.querySelector(".Dropdown-root.is-open"),
-      mF = UU => null !== (0, jF.d)() && "popup" !== UU.layer.kind && !rF(UU.root) && !HF(UU.root),
-      wF = (0, LU.b)(xU.gb),
-      YF = (0, LU.b)(xU.gb),
-      VF = (UU, uU, FU) => {
-        if (((UU, uU) => {
-            const FU = (0, AU.k)("chat");
-            return JF(uU) && UU.isHeld(FU) ? "hold" === SF.update(UU.wasPressed(FU), UU.isHeld(FU), performance.now(), eU.e[(0, WU.i)().tapHoldTime].wheelMs) && (oU.b.consumeButton(FU), dU.h.ao(zF.p), !0) : (SF.release(), !1)
-          })(uU, FU.layer.kind)) return !0;
-        const tU = FU.root;
-        for (const [pU, nU] of [
+      hd = ss => null !== ss.closest(".Dropdown-root") || null !== ss.querySelector(".Dropdown-root.is-open"),
+      Dd = ss => null !== (0, Cd.e)() && "popup" !== ss.layer.kind && !zd(ss.root) && !hd(ss.root),
+      sx = (0, Vs.d)(Ls._),
+      jx = (0, Vs.d)(Ls._),
+      dx = (ss, ds, xs) => {
+        if (((ss, ds) => {
+            const xs = (0, qs.h)("chat");
+            return Td(ds) && ss.isHeld(xs) ? "hold" === yd.update(ss.wasPressed(xs), ss.isHeld(xs), performance.now(), Fs.c[(0, Ks.l)().tapHoldTime].wheelMs) && (Ns.d.consumeButton(xs), Es.k.EE(Ud.l), !0) : (yd.release(), !1)
+          })(ds, xs.layer.kind)) return !0;
+        const fs = xs.root;
+        for (const [Ys, Xs] of [
             ["menuTabPrevious", -1],
             ["menuTabNext", 1]
           ])
-          if (uU.wasPressed((0, AU.k)(pU))) {
-            const uU = HF(tU) ? null : rF(tU);
-            if (uU) kF(UU, tU, uU, nU);
-            else if (mF(FU)) {
-              var aU;
-              const uU = UU ? new Set(UU.getEnabledCandidates(tU)) : null;
-              null !== (aU = (0, jF.d)()) && void 0 !== aU && aU(nU) && UU && uU && IF(UU, tU, uU, null)
-            } else UU && MF(UU, tU, nU);
+          if (ds.wasPressed((0, qs.h)(Ys))) {
+            const ds = hd(fs) ? null : zd(fs);
+            if (ds) od(ss, fs, ds, Xs);
+            else if (Dd(xs)) {
+              var Bs;
+              const ds = ss ? new Set(ss.getEnabledCandidates(fs)) : null;
+              null !== (Bs = (0, Cd.e)()) && void 0 !== Bs && Bs(Xs) && ss && ds && ld(ss, fs, ds, null)
+            } else ss && Id(ss, fs, Xs);
             return !0
-          } for (const [pU, nU, NU] of [
-            ["menuPageUp", -1, wF],
-            ["menuPageDown", 1, YF]
+          } for (const [Ys, Xs, rs] of [
+            ["menuPageUp", -1, sx],
+            ["menuPageDown", 1, jx]
           ]) {
-          const FU = (0, AU.k)(pU);
-          if (uU.wasPressed(FU) && NU.reset(), NU.update(uU.isHeld(FU), performance.now())) return XF(UU, tU, nU), !0
+          const xs = (0, qs.h)(Ys);
+          if (ds.wasPressed(xs) && rs.reset(), rs.update(ds.isHeld(xs), performance.now())) return Qd(ss, fs, Xs), !0
         }
-        const gU = "popup" === FU.layer.kind;
-        return OF(uU, "pause") ? (gU || (0, NF.p)() && "menu" !== FU.layer.kind || TF(UU, tU, (0, NF.p)() ? nF.q.SETTINGS : (0, ZF.e)()), !0) : !!OF(uU, "leaderboard") && ("home" === FU.layer.kind ? (UU => {
-          const uU = [...UU.querySelectorAll("[data-pad-notifications]")].find(VU.n);
-          uU && (0, lU.e)(uU)
-        })(tU) : gU || TF(UU, tU, nF.q.LOBBY_LEADERBOARD, "inGame" === NU.d.get("gameState")), !0)
+        const Gs = "popup" === xs.layer.kind;
+        return Md(ds, "pause") ? (Gs || (0, rd.w)() && "menu" !== xs.layer.kind || td(ss, fs, (0, rd.w)() ? Xd.u.SETTINGS : (0, Zd.b)()), !0) : !!Md(ds, "leaderboard") && ("home" === xs.layer.kind ? (ss => {
+          const ds = [...ss.querySelectorAll("[data-pad-notifications]")].find(sj.p);
+          ds && (0, ks.c)(ds)
+        })(fs) : Gs || td(ss, fs, Xd.u.LOBBY_LEADERBOARD, "inGame" === rs.c.get("gameState")), !0)
       },
-      DF = (UU, uU, FU) => {
-        if (VF(UU, uU, FU)) return !0;
-        const tU = "home" === FU.layer.kind;
-        if (uU.wasPressed((0, AU.k)("menuSecondary"))) {
-          const uU = UU.getFocused(),
-            aU = uU ? WF(uU) : null;
-          if (aU) return (0, lU.e)(aU), !0;
-          if (tU) {
-            const uU = FU.root.querySelector("[data-pad-search] input");
-            return uU && (0, VU.r)(uU, FU.root) ? (UU.setFocus(uU, {
+      xx = (ss, ds, xs) => {
+        if (dx(ss, ds, xs)) return !0;
+        const fs = "home" === xs.layer.kind;
+        if (ds.wasPressed((0, qs.h)("menuSecondary"))) {
+          const ds = ss.getFocused(),
+            Bs = ds ? Kd(ds) : null;
+          if (Bs) return (0, ks.c)(Bs), !0;
+          if (fs) {
+            const ds = xs.root.querySelector("[data-pad-search] input");
+            return ds && (0, sj.s)(ds, xs.root) ? (ss.setFocus(ds, {
               byUser: !0
-            }), (0, lU.e)(uU)) : NU.d.set({
+            }), (0, ks.c)(ds)) : rs.c.set({
               searchOpen: !0
             }), !0
           }
         }
-        return !(!tU || !OF(uU, "inventory")) && (((UU, uU) => {
-          var FU, tU;
-          const aU = uU.querySelector("[data-pad-friends-column]");
-          if (!aU || !(0, VU.n)(aU)) return void(0, NF.J)((0, QF.c)("padMenuShortcut"), nF.q.SOCIAL);
-          if (fF(UU, uU)) return;
-          const gU = null !== (FU = null === (tU = aU.querySelector("[data-pad-friends-start]")) || void 0 === tU ? void 0 : tU.getBoundingClientRect().top) && void 0 !== FU ? FU : -1 / 0,
-            pU = UU.getEnabledCandidates(aU),
-            nU = pU.filter((UU => UU.getBoundingClientRect().top >= gU)),
-            NU = nU.length > 0 ? nU : pU,
-            dU = EF(NU.map((UU => UU.getBoundingClientRect())));
-          UU.setFocus(dU >= 0 ? NU[dU] : null, {
+        return !(!fs || !Md(ds, "inventory")) && (((ss, ds) => {
+          var xs, fs;
+          const Bs = ds.querySelector("[data-pad-friends-column]");
+          if (!Bs || !(0, sj.p)(Bs)) return void(0, rd.T)((0, Ad.e)("padMenuShortcut"), Xd.u.SOCIAL);
+          if (Pd(ss, ds)) return;
+          const Gs = null !== (xs = null === (fs = Bs.querySelector("[data-pad-friends-start]")) || void 0 === fs ? void 0 : fs.getBoundingClientRect().top) && void 0 !== xs ? xs : -1 / 0,
+            Ys = ss.getEnabledCandidates(Bs),
+            Xs = Ys.filter((ss => ss.getBoundingClientRect().top >= Gs)),
+            rs = Xs.length > 0 ? Xs : Ys,
+            Es = cd(rs.map((ss => ss.getBoundingClientRect())));
+          ss.setFocus(Es >= 0 ? rs[Es] : null, {
             byUser: !0
           })
-        })(UU, FU.root), !0)
+        })(ss, xs.root), !0)
       },
-      Ut = UU => {
-        var uU, FU, tU;
-        const aU = (0, lU.F)(UU);
-        if (null !== aU) return aU;
-        const gU = (null !== (uU = null !== (FU = null !== (tU = UU.getAttribute("aria-label")) && void 0 !== tU ? tU : UU.getAttribute("title")) && void 0 !== FU ? FU : UU.textContent) && void 0 !== uU ? uU : "").replace(/\s+/g, " ").trim();
-        return gU ? `${UU.tagName}:${gU.slice(0,100)}` : null
+      fx = ss => {
+        var ds, xs, fs;
+        const Bs = (0, ks.D)(ss);
+        if (null !== Bs) return Bs;
+        const Gs = (null !== (ds = null !== (xs = null !== (fs = ss.getAttribute("aria-label")) && void 0 !== fs ? fs : ss.getAttribute("title")) && void 0 !== xs ? xs : ss.textContent) && void 0 !== ds ? ds : "").replace(/\s+/g, " ").trim();
+        return Gs ? `${ss.tagName}:${Gs.slice(0,100)}` : null
       };
-    class ut {
+    class Jx {
       constructor() {
         this.remembered = new Map, this.history = []
       }
-      enter(UU) {
-        const uU = this.history.indexOf(UU);
-        if (uU >= 0) {
-          for (const UU of this.history.splice(uU + 1)) this.remembered.delete(UU);
+      enter(ss) {
+        const ds = this.history.indexOf(ss);
+        if (ds >= 0) {
+          for (const ss of this.history.splice(ds + 1)) this.remembered.delete(ss);
           return !0
         }
-        return this.remembered.delete(UU), this.history.push(UU), this.history.length > 32 && this.forget(this.history[0]), !1
+        return this.remembered.delete(ss), this.history.push(ss), this.history.length > 32 && this.forget(this.history[0]), !1
       }
-      forget(UU) {
-        this.remembered.delete(UU);
-        const uU = this.history.indexOf(UU);
-        uU >= 0 && this.history.splice(uU, 1)
+      forget(ss) {
+        this.remembered.delete(ss);
+        const ds = this.history.indexOf(ss);
+        ds >= 0 && this.history.splice(ds, 1)
       }
-      remember(UU, uU, FU, tU) {
-        const aU = Ut(uU),
-          gU = (0, lU.F)(uU),
-          pU = null !== gU && ((UU, uU) => {
-            let FU = 0;
-            for (const tU of UU.querySelectorAll("[data-pad-key], [href]"))
-              if ((tU.getAttribute("data-pad-key") === uU || tU.getAttribute("href") === uU) && (FU++, FU > 1)) return !0;
+      remember(ss, ds, xs, fs) {
+        const Bs = fx(ds),
+          Gs = (0, ks.D)(ds),
+          Ys = null !== Gs && ((ss, ds) => {
+            let xs = 0;
+            for (const fs of ss.querySelectorAll("[data-pad-key], [href]"))
+              if ((fs.getAttribute("data-pad-key") === ds || fs.getAttribute("href") === ds) && (xs++, xs > 1)) return !0;
             return !1
-          })(FU, gU) ? Math.max(0, this.twins(tU(), gU).indexOf(uU)) : 0;
-        this.remembered.set(UU, {
-          element: new WeakRef(uU),
-          identity: aU,
-          ordinal: pU
+          })(xs, Gs) ? Math.max(0, this.twins(fs(), Gs).indexOf(ds)) : 0;
+        this.remembered.set(ss, {
+          element: new WeakRef(ds),
+          identity: Bs,
+          ordinal: Ys
         })
       }
-      has(UU) {
-        return this.remembered.has(UU)
+      has(ss) {
+        return this.remembered.has(ss)
       }
-      recall(UU, uU) {
-        var FU, tU;
-        const aU = this.remembered.get(UU);
-        if (!aU) return null;
-        const gU = aU.element.deref();
-        if (gU && uU.includes(gU)) return gU;
-        if (null === aU.identity) return null;
-        const pU = this.twins(uU, aU.identity);
-        return null !== (FU = null !== (tU = pU[aU.ordinal]) && void 0 !== tU ? tU : pU[0]) && void 0 !== FU ? FU : null
+      recall(ss, ds) {
+        var xs, fs;
+        const Bs = this.remembered.get(ss);
+        if (!Bs) return null;
+        const Gs = Bs.element.deref();
+        if (Gs && ds.includes(Gs)) return Gs;
+        if (null === Bs.identity) return null;
+        const Ys = this.twins(ds, Bs.identity);
+        return null !== (xs = null !== (fs = Ys[Bs.ordinal]) && void 0 !== fs ? fs : Ys[0]) && void 0 !== xs ? xs : null
       }
-      twins(UU, uU) {
-        return UU.filter((UU => Ut(UU) === uU))
+      twins(ss, ds) {
+        return ss.filter((ss => fx(ss) === ds))
       }
     }
-    var Ft = FU(1530);
-    const tt = UU => {
-        const uU = [];
-        let FU = UU;
-        for (; FU && FU !== document.body;) {
-          const UU = getComputedStyle(FU).zIndex;
-          "auto" !== UU && uU.push(Number(UU) || 0), FU = FU.parentElement
+    var Bx = xs(1501);
+    const Gx = ss => {
+        const ds = [];
+        let xs = ss;
+        for (; xs && xs !== document.body;) {
+          const ss = getComputedStyle(xs).zIndex;
+          "auto" !== ss && ds.push(Number(ss) || 0), xs = xs.parentElement
         }
-        return uU.reverse()
+        return ds.reverse()
       },
-      gt = (UU, uU) => {
-        const FU = ((UU, uU) => {
-          const FU = Math.max(UU.length, uU.length);
-          for (let gU = 0; gU < FU; gU++) {
-            var tU, aU;
-            const FU = (null !== (tU = UU[gU]) && void 0 !== tU ? tU : 0) - (null !== (aU = uU[gU]) && void 0 !== aU ? aU : 0);
-            if (0 !== FU) return FU
+      Yx = (ss, ds) => {
+        const xs = ((ss, ds) => {
+          const xs = Math.max(ss.length, ds.length);
+          for (let Gs = 0; Gs < xs; Gs++) {
+            var fs, Bs;
+            const xs = (null !== (fs = ss[Gs]) && void 0 !== fs ? fs : 0) - (null !== (Bs = ds[Gs]) && void 0 !== Bs ? Bs : 0);
+            if (0 !== xs) return xs
           }
           return 0
-        })(tt(UU), tt(uU));
-        if (0 !== FU) return FU > 0;
-        if (UU.contains(uU)) return !1;
-        if (uU.contains(UU)) return !0;
-        const tU = UU.compareDocumentPosition(uU);
-        return !!(tU & Node.DOCUMENT_POSITION_PRECEDING) || !(tU & Node.DOCUMENT_POSITION_FOLLOWING) && null
+        })(Gx(ss), Gx(ds));
+        if (0 !== xs) return xs > 0;
+        if (ss.contains(ds)) return !1;
+        if (ds.contains(ss)) return !0;
+        const fs = ss.compareDocumentPosition(ds);
+        return !!(fs & Node.DOCUMENT_POSITION_PRECEDING) || !(fs & Node.DOCUMENT_POSITION_FOLLOWING) && null
       },
-      pt = (UU, uU) => {
-        var FU;
-        return null !== (FU = gt(UU.root, uU.root)) && void 0 !== FU ? FU : UU.order > uU.order
+      Xx = (ss, ds) => {
+        var xs;
+        return null !== (xs = Yx(ss.root, ds.root)) && void 0 !== xs ? xs : ss.order > ds.order
       },
-      nt = (UU, uU) => uU.some((uU => !uU.contains(UU) && !UU.contains(uU) && !0 === gt(uU, UU)));
-    let Nt = null,
-      dt = null,
-      At = -1;
-    const ot = () => {
-        var UU;
-        const uU = null === (UU = document.timeline) || void 0 === UU ? void 0 : UU.currentTime,
-          FU = "number" === typeof uU ? uU : null;
-        if (null !== FU && FU === dt && At === (0, Ft.d)()) return Nt;
-        let tU = null;
-        const aU = [],
-          gU = [...document.querySelectorAll("[data-pad-covers]")].filter(VU.n);
-        for (const pU of (0, Ft.e)()) {
-          const UU = pU.getRoot(),
-            uU = !!UU && (0, VU.n)(UU) && !nt(UU, gU);
-          if (pU.shown && !uU && aU.push(pU), pU.shown = uU, !UU || !uU) continue;
-          const FU = {
-            layer: pU,
-            root: UU,
-            order: pU.order
+      rx = (ss, ds) => ds.some((ds => !ds.contains(ss) && !ss.contains(ds) && !0 === Yx(ds, ss)));
+    let Ex = null,
+      qx = null,
+      Nx = -1;
+    const Kx = () => {
+        var ss;
+        const ds = null === (ss = document.timeline) || void 0 === ss ? void 0 : ss.currentTime,
+          xs = "number" === typeof ds ? ds : null;
+        if (null !== xs && xs === qx && Nx === (0, Bx.c)()) return Ex;
+        let fs = null;
+        const Bs = [],
+          Gs = [...document.querySelectorAll("[data-pad-covers]")].filter(sj.p);
+        for (const Ys of (0, Bx.f)()) {
+          const ss = Ys.getRoot(),
+            ds = !!ss && (0, sj.p)(ss) && !rx(ss, Gs);
+          if (Ys.shown && !ds && Bs.push(Ys), Ys.shown = ds, !ss || !ds) continue;
+          const xs = {
+            layer: Ys,
+            root: ss,
+            order: Ys.order
           };
-          tU && !pt(FU, tU) || (tU = FU)
+          fs && !Xx(xs, fs) || (fs = xs)
         }
-        Nt = tU, dt = FU, At = (0, Ft.d)();
-        for (const pU of aU)(0, Ft.i)(pU);
-        return Nt
+        Ex = fs, qx = xs, Nx = (0, Bx.c)();
+        for (const Ys of Bs)(0, Bx.g)(Ys);
+        return Ex
       },
-      Wt = () => {
-        const UU = ot();
-        return !(null === UU || void 0 === UU || !UU.layer.close) && (UU.layer.close(), dt = null, !0)
+      wx = () => {
+        const ss = Kx();
+        return !(null === ss || void 0 === ss || !ss.layer.close) && (ss.layer.close(), qx = null, !0)
       },
-      Kt = () => {
-        var UU, uU;
-        return null !== (UU = null === (uU = ot()) || void 0 === uU ? void 0 : uU.root) && void 0 !== UU ? UU : null
+      Lx = () => {
+        var ss, ds;
+        return null !== (ss = null === (ds = Kx()) || void 0 === ds ? void 0 : ds.root) && void 0 !== ss ? ss : null
       },
-      xt = UU => UU ? {
-        ...UU,
-        root: Kt()
+      Vx = ss => ss ? {
+        ...ss,
+        root: Lx()
       } : null;
-    let Lt = null,
-      et = null,
-      bt = (0, WU.i)().menuNavigation,
-      qt = null;
-    const Ct = new iU;
-    let vt = null;
-    dU.h.subscribe(WU.e, (() => {
-      const UU = (0, WU.i)().menuNavigation;
-      UU !== bt && (bt = UU, Lt = null, et = null)
+    let Fx = null,
+      ix = null,
+      Ox = (0, Ks.l)().menuNavigation,
+      px = null;
+    const ux = new gs;
+    let gx = null;
+    Es.k.subscribe(Ks.i, (() => {
+      const ss = (0, Ks.l)().menuNavigation;
+      ss !== Ox && (Ox = ss, Fx = null, ix = null)
     }));
-    const it = () => {
-        var UU;
-        return null !== (UU = Lt) && void 0 !== UU ? UU : (0, WU.i)().menuNavigation
+    const ex = () => {
+        var ss;
+        return null !== (ss = Fx) && void 0 !== ss ? ss : (0, Ks.l)().menuNavigation
       },
-      st = UU => {
-        if (Et()) {
-          if (qt = xt(UU), "hybrid" === it()) return Ct.lock(), void(et = et ? null : Kt());
-          Lt = "focus" === it() ? "cursor" : "focus"
+      Rx = ss => {
+        if (cx()) {
+          if (px = Vx(ss), "hybrid" === ex()) return ux.lock(), void(ix = ix ? null : Lx());
+          Fx = "focus" === ex() ? "cursor" : "focus"
         }
       },
-      Gt = () => {
-        const UU = qt;
-        return qt = null, UU
+      Sx = () => {
+        const ss = px;
+        return px = null, ss
       };
-    let Pt = {
+    let bx = {
       root: null,
       firstSeenMs: -1 / 0,
       atMs: -1 / 0,
       has: !1
     };
-    const ht = function(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        const FU = Pt.root === UU,
-          tU = FU ? Pt.firstSeenMs : uU,
-          aU = Pt.has || uU - tU > 1e3;
-        return (!FU || !aU || uU - Pt.atMs > 250) && (Pt = {
-          root: UU,
-          firstSeenMs: tU,
-          atMs: uU,
-          has: (0, VU.j)(UU)
-        }), Pt.has
+    const Wx = function(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        const xs = bx.root === ss,
+          fs = xs ? bx.firstSeenMs : ds,
+          Bs = bx.has || ds - fs > 1e3;
+        return (!xs || !Bs || ds - bx.atMs > 250) && (bx = {
+          root: ss,
+          firstSeenMs: fs,
+          atMs: ds,
+          has: (0, sj.k)(ss)
+        }), bx.has
       },
-      Et = () => {
-        const UU = Kt();
-        return null !== UU && ht(UU)
+      cx = () => {
+        const ss = Lx();
+        return null !== ss && Wx(ss)
       },
-      yt = () => {
-        const UU = ot();
-        return et && (null === UU || void 0 === UU ? void 0 : UU.root) !== et && (et = null), (UU => {
+      Hx = () => {
+        const ss = Kx();
+        return ix && (null === ss || void 0 === ss ? void 0 : ss.root) !== ix && (ix = null), (ss => {
           let {
-            mode: uU,
-            hasLayer: FU,
-            hasCandidates: tU,
-            hybridCursorEngaged: aU
-          } = UU;
-          return FU ? "cursor" !== uU && tU() ? "hybrid" === uU && aU ? "cursor" : "focus" : "cursor" : null
+            mode: ds,
+            hasLayer: xs,
+            hasCandidates: fs,
+            hybridCursorEngaged: Bs
+          } = ss;
+          return xs ? "cursor" !== ds && fs() ? "hybrid" === ds && Bs ? "cursor" : "focus" : "cursor" : null
         })({
-          mode: it(),
-          hasLayer: null !== UU,
-          hasCandidates: () => null !== UU && ht(UU.root),
-          hybridCursorEngaged: null !== et
+          mode: ex(),
+          hasLayer: null !== ss,
+          hasCandidates: () => null !== ss && Wx(ss.root),
+          hybridCursorEngaged: null !== ix
         })
       },
-      ct = () => "hybrid" === it() && Et(),
-      zt = "pad-focused";
-    var Jt = FU(6058),
-      St = FU(6641);
-    const Zt = "[data-pad-destructive]",
-      jt = `${Zt}, [data-pad-back]`,
-      Qt = UU => ({
-        rect: UU.getBoundingClientRect(),
-        destructive: UU.matches(Zt),
-        closes: null !== UU.closest("[data-pad-close-button]"),
-        unavailable: UU.matches("[data-pad-unavailable]")
+      vx = () => "hybrid" === ex() && cx(),
+      Ux = "pad-focused";
+    var Tx = xs(5952),
+      yx = xs(6824);
+    const Zx = "[data-pad-destructive]",
+      Cx = `${Zx}, [data-pad-back]`,
+      Ax = ss => ({
+        rect: ss.getBoundingClientRect(),
+        destructive: ss.matches(Zx),
+        closes: null !== ss.closest("[data-pad-close-button]"),
+        unavailable: ss.matches("[data-pad-unavailable]")
       }),
-      rt = UU => {
+      zx = ss => {
         let {
-          destructive: uU,
-          closes: FU,
-          unavailable: tU
-        } = UU;
-        return uU ? FU ? 2 : 3 : tU ? 1 : 0
+          destructive: ds,
+          closes: xs,
+          unavailable: fs
+        } = ss;
+        return ds ? xs ? 2 : 3 : fs ? 1 : 0
       },
-      It = UU => {
-        let uU = -1;
-        for (let FU = 0; FU < UU.length; FU++) {
-          if (uU < 0) {
-            uU = FU;
+      ax = ss => {
+        let ds = -1;
+        for (let xs = 0; xs < ss.length; xs++) {
+          if (ds < 0) {
+            ds = xs;
             continue
           }
-          const tU = UU[FU],
-            aU = UU[uU];
-          rt(tU) === rt(aU) ? hF(tU.rect, aU.rect) < 0 && (uU = FU) : rt(tU) < rt(aU) && (uU = FU)
+          const fs = ss[xs],
+            Bs = ss[ds];
+          zx(fs) === zx(Bs) ? Wd(fs.rect, Bs.rect) < 0 && (ds = xs) : zx(fs) < zx(Bs) && (ds = xs)
         }
-        return uU
+        return ds
       },
-      kt = "[data-pad-tabs]",
-      Bt = "[data-pad-tab]",
-      Mt = (UU, uU) => {
-        const FU = UU.querySelector(`${Bt}[data-pad-selected='true']`);
-        return FU && uU.includes(FU) ? FU : null
+      lx = "[data-pad-tabs]",
+      ox = "[data-pad-tab]",
+      mx = (ss, ds) => {
+        const xs = ss.querySelector(`${ox}[data-pad-selected='true']`);
+        return xs && ds.includes(xs) ? xs : null
       },
-      Xt = (UU, uU) => {
-        let FU = uU;
-        for (let tU = uU.parentElement; tU && !tU.contains(UU); tU = tU.parentElement) FU = tU;
-        return FU
+      Ix = (ss, ds) => {
+        let xs = ds;
+        for (let fs = ds.parentElement; fs && !fs.contains(ss); fs = fs.parentElement) xs = fs;
+        return xs
       };
-    class Rt {
+    class Qx {
       constructor() {
         this.contentReturn = null
       }
-      redirect(UU, uU, FU, tU) {
-        var aU, gU;
-        const pU = UU.closest(kt),
-          nU = uU.closest(kt);
-        var NU;
-        if (nU && nU !== pU) return pU || (this.contentReturn = new WeakRef(UU)), null !== (NU = Mt(nU, FU)) && void 0 !== NU ? NU : uU;
-        if (!pU || nU) return uU;
-        const dU = Xt(UU, uU),
-          AU = null === (aU = this.contentReturn) || void 0 === aU ? void 0 : aU.deref();
-        return AU && dU.contains(AU) && FU.includes(AU) ? AU : null !== (gU = this.pickRegionStart(dU, yU(uU, "y", tU), FU)) && void 0 !== gU ? gU : uU
+      redirect(ss, ds, xs, fs) {
+        var Bs, Gs;
+        const Ys = ss.closest(lx),
+          Xs = ds.closest(lx);
+        var rs;
+        if (Xs && Xs !== Ys) return Ys || (this.contentReturn = new WeakRef(ss)), null !== (rs = mx(Xs, xs)) && void 0 !== rs ? rs : ds;
+        if (!Ys || Xs) return ds;
+        const Es = Ix(ss, ds),
+          qs = null === (Bs = this.contentReturn) || void 0 === Bs ? void 0 : Bs.deref();
+        return qs && Es.contains(qs) && xs.includes(qs) ? qs : null !== (Gs = this.pickRegionStart(Es, cs(ds, "y", fs), xs)) && void 0 !== Gs ? Gs : ds
       }
-      findTabContent(UU, uU, FU) {
-        const tU = UU.closest(kt);
-        if (!tU || !UU.matches(Bt) || tU.contains(uU)) return null;
-        const aU = uU.closest(kt);
-        if (aU && Number(aU.dataset.padTabs) <= Number(tU.dataset.padTabs)) return null;
-        const gU = Xt(UU, uU);
-        return FU.some((UU => gU.contains(UU) && !UU.closest(jt))) || !uU.closest(jt) ? gU : null
+      findTabContent(ss, ds, xs) {
+        const fs = ss.closest(lx);
+        if (!fs || !ss.matches(ox) || fs.contains(ds)) return null;
+        const Bs = ds.closest(lx);
+        if (Bs && Number(Bs.dataset.padTabs) <= Number(fs.dataset.padTabs)) return null;
+        const Gs = Ix(ss, ds);
+        return xs.some((ss => Gs.contains(ss) && !ss.closest(Cx))) || !ds.closest(Cx) ? Gs : null
       }
-      pickContentStart(UU, uU, FU) {
-        return this.contentReturn = null, this.pickRegionStart(UU, yU(UU, "y", FU), uU)
+      pickContentStart(ss, ds, xs) {
+        return this.contentReturn = null, this.pickRegionStart(ss, cs(ss, "y", xs), ds)
       }
-      pickReplacedContentStart(UU, uU, FU, tU) {
-        if (!uU.contains(UU)) return null;
-        const aU = Xt(uU, UU),
-          gU = FU.filter((UU => uU.contains(UU) && !aU.contains(UU) && !UU.closest(jt)));
-        return 0 === gU.length ? null : (this.contentReturn = null, this.pickRegionStart(uU, yU(gU[0], "y", tU), gU))
+      pickReplacedContentStart(ss, ds, xs, fs) {
+        if (!ds.contains(ss)) return null;
+        const Bs = Ix(ds, ss),
+          Gs = xs.filter((ss => ds.contains(ss) && !Bs.contains(ss) && !ss.closest(Cx)));
+        return 0 === Gs.length ? null : (this.contentReturn = null, this.pickRegionStart(ds, cs(Gs[0], "y", fs), Gs))
       }
-      backToStrip(UU, uU, FU) {
-        if (UU.closest(kt)) return null;
-        const tU = rF(FU);
-        for (const aU of FU.querySelectorAll(kt)) {
-          if (Number(aU.dataset.padTabs) <= 1 || aU === tU) continue;
-          const gU = Mt(aU, uU),
-            pU = gU ? Xt(UU, aU).parentElement : null;
-          if (gU && pU && pU !== FU && FU.contains(pU)) return this.contentReturn = new WeakRef(UU), gU
+      backToStrip(ss, ds, xs) {
+        if (ss.closest(lx)) return null;
+        const fs = zd(xs);
+        for (const Bs of xs.querySelectorAll(lx)) {
+          if (Number(Bs.dataset.padTabs) <= 1 || Bs === fs) continue;
+          const Gs = mx(Bs, ds),
+            Ys = Gs ? Ix(ss, Bs).parentElement : null;
+          if (Gs && Ys && Ys !== xs && xs.contains(Ys)) return this.contentReturn = new WeakRef(ss), Gs
         }
         return null
       }
-      pickRegionStart(UU, uU, FU) {
-        const tU = jU(uU),
-          aU = UU => {
-            const uU = FU.filter((uU => UU.contains(uU) && !uU.closest(kt) && QU(uU.getBoundingClientRect(), tU))),
-              aU = It(uU.map(Qt));
-            return aU >= 0 ? uU[aU] : null
+      pickRegionStart(ss, ds, xs) {
+        const fs = Zs(ds),
+          Bs = ss => {
+            const ds = xs.filter((ds => ss.contains(ds) && !ds.closest(lx) && Cs(ds.getBoundingClientRect(), fs))),
+              Bs = ax(ds.map(Ax));
+            return Bs >= 0 ? ds[Bs] : null
           };
-        for (const gU of (0, VU.i)(UU)) {
-          const UU = aU(gU);
-          if (UU) return UU
+        for (const Gs of (0, sj.i)(ss)) {
+          const ss = Bs(Gs);
+          if (ss) return ss
         }
-        for (const gU of UU.querySelectorAll(kt)) {
-          const UU = Mt(gU, FU);
-          if (UU) return UU
+        for (const Gs of ss.querySelectorAll(lx)) {
+          const ss = mx(Gs, xs);
+          if (ss) return ss
         }
-        return aU(UU)
+        return Bs(ss)
       }
     }
-    const ft = "[data-pad-default-focus], .Dropdown-option.is-selected",
-      lt = ".Dropdown-root.is-open > .Dropdown-menu",
-      Ot = "[data-pad-no-step-in]",
-      Tt = "[data-pad-tabs]",
-      Ht = "[data-pad-press-area]",
-      mt = UU => {
-        let uU = UU;
-        for (let FU = 0; uU && FU <= 4; FU++, uU = uU.parentElement) {
-          const FU = uU.querySelector(".CircleInfo");
-          if (FU) return uU === UU || uU.querySelectorAll(VU.c).length <= 1 ? FU : null;
-          if (uU !== UU && uU.querySelectorAll(VU.c).length > 1) return null
+    const kx = "[data-pad-default-focus], .Dropdown-option.is-selected",
+      Px = ".Dropdown-root.is-open > .Dropdown-menu",
+      nx = "[data-pad-no-step-in]",
+      Mx = "[data-pad-tabs]",
+      tx = "[data-pad-press-area]",
+      hx = ss => {
+        let ds = ss;
+        for (let xs = 0; ds && xs <= 4; xs++, ds = ds.parentElement) {
+          const xs = ds.querySelector(".CircleInfo");
+          if (xs) return ds === ss || ds.querySelectorAll(sj.b).length <= 1 ? xs : null;
+          if (ds !== ss && ds.querySelectorAll(sj.b).length > 1) return null
         }
         return null
       },
-      wt = (UU, uU, FU) => {
-        (0, lU.s)(UU, uU, FU);
-        const tU = null !== UU && void 0 !== UU && UU.isConnected ? mt(UU) : null,
-          aU = mt(uU);
-        tU !== aU && (0, lU.s)(tU, aU, aU ? (0, lU.D)(aU) : FU, {
-          leaveBelow: UU,
-          enterBelow: uU
+      Dx = (ss, ds, xs) => {
+        (0, ks.q)(ss, ds, xs);
+        const fs = null !== ss && void 0 !== ss && ss.isConnected ? hx(ss) : null,
+          Bs = hx(ds);
+        fs !== Bs && (0, ks.q)(fs, Bs, Bs ? (0, ks.z)(Bs) : xs, {
+          leaveBelow: ss,
+          enterBelow: ds
         })
       },
-      Yt = UU => UU.getBoundingClientRect(),
-      Vt = (UU, uU, FU) => {
-        const tU = new Set(FU);
-        for (let aU = UU; aU; aU = aU === uU ? null : aU.parentElement)
-          if (tU.has(aU)) return aU;
+      sf = ss => ss.getBoundingClientRect(),
+      jf = (ss, ds, xs) => {
+        const fs = new Set(xs);
+        for (let Bs = ss; Bs; Bs = Bs === ds ? null : Bs.parentElement)
+          if (fs.has(Bs)) return Bs;
         return null
       },
-      Dt = (UU, uU) => !UU.root || UU.root === uU || uU.matches(lt) && UU.root.contains(uU);
-    const Ua = new class {
+      df = (ss, ds) => !ss.root || ss.root === ds || ds.matches(Px) && ss.root.contains(ds);
+    const xf = new class {
       constructor() {
-        this.focused = null, this.layerKey = null, this.layerRoot = null, this.memory = new ut, this.tabStripNav = new Rt, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.confirmPressedOn = null, this.confirmRepeatKey = null, this.confirmRepeated = !1, this.confirmRepeat = (0, LU.b)(xU.y), this.dpadRepeats = new Map(xU.H.map((UU => [UU, (0, LU.b)(xU.L)]))), this.stickRepeat = new xU.e((0, LU.b)(xU.lb)), this.lastRefocusCheckMs = -1 / 0, this.enteredLayerAtMs = 0, this.lastFocusedCentre = null, this.lastActivatedKey = null, this.lastActivated = null, this.lastActivatedAtMs = -1 / 0, this.pendingFocus = null, this.tabOpenWait = null, this.retryMove = null, this.scrollRemainder = {
+        this.focused = null, this.layerKey = null, this.layerRoot = null, this.memory = new Jx, this.tabStripNav = new Qx, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.confirmPressedOn = null, this.confirmRepeatKey = null, this.confirmRepeated = !1, this.confirmRepeat = (0, Vs.d)(Ls.s), this.dpadRepeats = new Map(Ls.A.map((ss => [ss, (0, Vs.d)(Ls.B)]))), this.stickRepeat = new Ls.c((0, Vs.d)(Ls.ab)), this.lastRefocusCheckMs = -1 / 0, this.enteredLayerAtMs = 0, this.lastFocusedCentre = null, this.lastActivatedKey = null, this.lastActivated = null, this.lastActivatedAtMs = -1 / 0, this.pendingFocus = null, this.tabOpenWait = null, this.retryMove = null, this.scrollRemainder = {
           x: 0,
           y: 0
         }, this.wasActive = !1, this.layerKind = null, this.pressGuardUntilMs = -1 / 0, this.pressGuardExtends = !1, this.listeners = new Set, this.dropdownLayers = new WeakMap, this.dropdownLayerCounter = 0
       }
       install() {
-        const UU = oU.b.register({
+        const ss = Ns.d.register({
             name: "focus",
-            isActive: () => (0, KU.j)() && "focus" === yt(),
-            onFrame: UU => {
-              this.onFrame(UU)
+            isActive: () => (0, ws.m)() && "focus" === Hx(),
+            onFrame: ss => {
+              this.onFrame(ss)
             },
             onDeactivate: () => {
               this.deactivate()
             },
-            wakePressActs: UU => (0, oU.f)(UU) || UU === (0, AU.k)("menuConfirm") && (0, lU.L)((0, KU.e)())
+            wakePressActs: ss => (0, Ns.f)(ss) || ss === (0, qs.h)("menuConfirm") && (0, ks.J)((0, ws.e)())
           }),
-          uU = (0, Ft.k)((UU => {
-            const uU = (0, Ft.r)(UU);
-            null === UU.memoryKey && this.memory.forget(uU), uU === this.layerKey && (this.layerKey = null)
+          ds = (0, Bx.j)((ss => {
+            const ds = (0, Bx.p)(ss);
+            null === ss.memoryKey && this.memory.forget(ds), ds === this.layerKey && (this.layerKey = null)
           }));
-        let FU = -1 / 0;
-        const tU = pU.h.onFrame((UU => {
-            (0, KU.j)() || UU.timestampMs - FU < 100 || (FU = UU.timestampMs, ot())
+        let xs = -1 / 0;
+        const fs = Ys.f.onFrame((ss => {
+            (0, ws.m)() || ss.timestampMs - xs < 100 || (xs = ss.timestampMs, Kx())
           })),
-          aU = UU => {
-            UU.isTrusted && UU.target instanceof Element && pU.h.getActivePad() && this.noteChosenStop(UU.target)
+          Bs = ss => {
+            ss.isTrusted && ss.target instanceof Element && Ys.f.getActivePad() && this.noteChosenStop(ss.target)
           };
-        return document.addEventListener("click", aU, !0), () => {
-          UU(), uU(), tU(), document.removeEventListener("click", aU, !0), this.deactivate()
+        return document.addEventListener("click", Bs, !0), () => {
+          ss(), ds(), fs(), document.removeEventListener("click", Bs, !0), this.deactivate()
         }
       }
-      noteChosenStop(UU) {
-        var uU, FU;
-        const tU = ot();
-        if (!tU || !tU.root.contains(UU)) return;
-        const aU = null !== (uU = null === (FU = UU.closest(".Dropdown-root")) || void 0 === FU ? void 0 : FU.querySelector(".Dropdown-control")) && void 0 !== uU ? uU : UU,
-          gU = Vt(aU, tU.root, this.getEnabledCandidates(tU.root));
-        if (!gU) return;
-        const pU = (0, Ft.r)(tU.layer);
-        pU === this.layerKey && tU.root === this.layerRoot || this.beginLayer(tU, pU), this.wasActive ? this.setFocus(gU, {
+      noteChosenStop(ss) {
+        var ds, xs;
+        const fs = Kx();
+        if (!fs || !fs.root.contains(ss)) return;
+        const Bs = null !== (ds = null === (xs = ss.closest(".Dropdown-root")) || void 0 === xs ? void 0 : xs.querySelector(".Dropdown-control")) && void 0 !== ds ? ds : ss,
+          Gs = jf(Bs, fs.root, this.getEnabledCandidates(fs.root));
+        if (!Gs) return;
+        const Ys = (0, Bx.p)(fs.layer);
+        Ys === this.layerKey && fs.root === this.layerRoot || this.beginLayer(fs, Ys), this.wasActive ? this.setFocus(Gs, {
           scroll: !1,
           byUser: !0
-        }) : (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.focused = gU, this.lastFocusedCentre = (0, lU.D)(gU), this.rememberFocus(gU), this.notify())
+        }) : (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.focused = Gs, this.lastFocusedCentre = (0, ks.z)(Gs), this.rememberFocus(Gs), this.notify())
       }
       getFocused() {
         return this.focused
@@ -3085,513 +3085,513 @@ export const modules = {
       isActive() {
         return this.wasActive
       }
-      onChange(UU) {
-        return this.listeners.add(UU), () => {
-          this.listeners.delete(UU)
+      onChange(ss) {
+        return this.listeners.add(ss), () => {
+          this.listeners.delete(ss)
         }
       }
       notify() {
-        for (const UU of this.listeners) UU()
+        for (const ss of this.listeners) ss()
       }
       deactivate() {
-        var UU;
+        var ss;
         if (this.wasActive) {
           this.wasActive = !1, this.layerKind = null, this.confirmPressedOn = null, this.retryMove = null, this.pendingFocus = null;
-          for (const UU of this.dpadRepeats.values()) UU.reset();
-          this.stickRepeat.reset(), null !== (UU = this.focused) && void 0 !== UU && UU.isConnected && wt(this.focused, null, (0, lU.D)(this.focused)), this.notify()
+          for (const ss of this.dpadRepeats.values()) ss.reset();
+          this.stickRepeat.reset(), null !== (ss = this.focused) && void 0 !== ss && ss.isConnected && Dx(this.focused, null, (0, ks.z)(this.focused)), this.notify()
         }
       }
-      setFocus(UU) {
-        var uU;
+      setFocus(ss) {
+        var ds;
         let {
-          scroll: FU = !0,
-          byUser: tU = !1
+          scroll: xs = !0,
+          byUser: fs = !1
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (tU && (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1), UU === this.focused) return;
-        const aU = null !== (uU = this.focused) && void 0 !== uU && uU.isConnected ? this.focused : null;
-        if (this.focused = UU, UU) {
-          FU && (UU.classList.add(zt), UU.scrollIntoView({
+        if (fs && (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1), ss === this.focused) return;
+        const Bs = null !== (ds = this.focused) && void 0 !== ds && ds.isConnected ? this.focused : null;
+        if (this.focused = ss, ss) {
+          xs && (ss.classList.add(Ux), ss.scrollIntoView({
             block: "nearest",
             inline: "nearest",
             behavior: "instant"
-          })), tU && ((UU, uU) => {
-            const FU = uU.closest("[data-pad-friends-column]");
-            FU && UU && !FU.contains(UU) && (RF = new WeakRef(UU))
-          })(aU, UU);
-          const uU = (0, lU.D)(UU);
-          this.lastFocusedCentre = uU, this.movedInLayer && this.rememberFocus(UU), wt(aU, UU, uU), "false" === UU.getAttribute("aria-pressed") && UU.closest("[data-pad-select-on-focus]") && (0, lU.e)(UU)
-        } else aU && wt(aU, null, (0, lU.D)(aU));
+          })), fs && ((ss, ds) => {
+            const xs = ds.closest("[data-pad-friends-column]");
+            xs && ss && !xs.contains(ss) && (kd = new WeakRef(ss))
+          })(Bs, ss);
+          const ds = (0, ks.z)(ss);
+          this.lastFocusedCentre = ds, this.movedInLayer && this.rememberFocus(ss), Dx(Bs, ss, ds), "false" === ss.getAttribute("aria-pressed") && ss.closest("[data-pad-select-on-focus]") && (0, ks.c)(ss)
+        } else Bs && Dx(Bs, null, (0, ks.z)(Bs));
         this.notify()
       }
-      rememberFocus(UU) {
-        const uU = this.layerRoot;
-        this.layerKey && uU && this.memory.remember(this.layerKey, UU, uU, (() => this.getEnabledCandidates(uU)))
+      rememberFocus(ss) {
+        const ds = this.layerRoot;
+        this.layerKey && ds && this.memory.remember(this.layerKey, ss, ds, (() => this.getEnabledCandidates(ds)))
       }
-      noteCursorActivation(UU) {
-        const uU = ot();
-        if (!uU || !uU.root.contains(UU)) return;
-        const FU = this.getEnabledCandidates(uU.root),
-          tU = new Set(FU);
-        let aU = UU;
-        for (; aU && !tU.has(aU);) aU = aU === uU.root ? null : aU.parentElement;
-        if (!(aU instanceof HTMLElement)) return;
-        const gU = (0, Ft.r)(uU.layer);
-        this.memory.enter(gU), this.memory.remember(gU, aU, uU.root, (() => FU))
+      noteCursorActivation(ss) {
+        const ds = Kx();
+        if (!ds || !ds.root.contains(ss)) return;
+        const xs = this.getEnabledCandidates(ds.root),
+          fs = new Set(xs);
+        let Bs = ss;
+        for (; Bs && !fs.has(Bs);) Bs = Bs === ds.root ? null : Bs.parentElement;
+        if (!(Bs instanceof HTMLElement)) return;
+        const Gs = (0, Bx.p)(ds.layer);
+        this.memory.enter(Gs), this.memory.remember(Gs, Bs, ds.root, (() => xs))
       }
-      notePageEnteredByCursor(UU) {
-        return this.memory.enter(UU)
+      notePageEnteredByCursor(ss) {
+        return this.memory.enter(ss)
       }
-      recallStop(UU, uU) {
-        return this.findRemembered(UU, uU)
+      recallStop(ss, ds) {
+        return this.findRemembered(ss, ds)
       }
-      focusWhenFound(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500,
-          FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      focusWhenFound(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
         this.pendingFocus = {
-          find: UU,
-          untilMs: performance.now() + uU,
-          holdWhile: FU
+          find: ss,
+          untilMs: performance.now() + ds,
+          holdWhile: xs
         }
       }
-      getEnabledCandidates(UU) {
-        return (0, VU.f)(UU).filter((UU => !(0, VU.s)(UU)))
+      getEnabledCandidates(ss) {
+        return (0, sj.e)(ss).filter((ss => !(0, sj.w)(ss)))
       }
-      onFrame(UU) {
-        var uU;
-        const FU = ot();
-        if (!FU) return;
-        const tU = null !== (uU = this.findOpenDropdown(FU)) && void 0 !== uU ? uU : FU,
-          aU = performance.now(),
-          gU = (0, Ft.r)(tU.layer);
-        if (gU !== this.layerKey || tU.root !== this.layerRoot) {
-          const uU = this.focused;
-          if (null !== this.layerKey && tU.root === this.layerRoot && uU && (0, VU.r)(uU, tU.root)) this.continueLayer(gU, uU), this.wasActive || this.resume(tU.root, aU);
+      onFrame(ss) {
+        var ds;
+        const xs = Kx();
+        if (!xs) return;
+        const fs = null !== (ds = this.findOpenDropdown(xs)) && void 0 !== ds ? ds : xs,
+          Bs = performance.now(),
+          Gs = (0, Bx.p)(fs.layer);
+        if (Gs !== this.layerKey || fs.root !== this.layerRoot) {
+          const ds = this.focused;
+          if (null !== this.layerKey && fs.root === this.layerRoot && ds && (0, sj.s)(ds, fs.root)) this.continueLayer(Gs, ds), this.wasActive || this.resume(fs.root, Bs);
           else {
-            const uU = !this.wasActive && !UU.wokeDevice,
-              pU = "death" === this.layerKind || uU,
-              nU = this.enterLayer(tU, gU);
-            "popup" !== tU.layer.kind || tU !== FU || nU ? "menu" === tU.layer.kind && pU && "inGame" === NU.d.get("gameState") && !(0, pF.f)(3e3) && (this.pressGuardExtends = !0, this.pressGuardUntilMs = aU + Jt.e) : (this.pressGuardExtends = uU, this.pressGuardUntilMs = aU + (uU ? Jt.e : pU ? 500 : 250))
+            const ds = !this.wasActive && !ss.wokeDevice,
+              Ys = "death" === this.layerKind || ds,
+              Xs = this.enterLayer(fs, Gs);
+            "popup" !== fs.layer.kind || fs !== xs || Xs ? "menu" === fs.layer.kind && Ys && "inGame" === rs.c.get("gameState") && !(0, Yd.g)(3e3) && (this.pressGuardExtends = !0, this.pressGuardUntilMs = Bs + Tx.b) : (this.pressGuardExtends = ds, this.pressGuardUntilMs = Bs + (ds ? Tx.b : Ys ? 500 : 250))
           }
-        } else this.wasActive || this.resume(tU.root, aU);
-        if (this.layerKind = tU.layer.kind, this.wasActive || (this.wasActive = !0, this.notify()), UU.wokeDevice && this.focusPointedStop(tU.root), this.validateFocus(tU, aU), aU < this.pressGuardUntilMs && this.pressGuardExtends && (UU.wasPressed((0, AU.k)("menuConfirm")) || UU.wasPressed((0, AU.k)("menuBack"))) && (this.pressGuardUntilMs = aU + Jt.e), aU >= this.pressGuardUntilMs && this.handleButtons(UU, tU)) return;
-        const pU = "hybrid" === it();
-        if (pU && (UU => {
-            const uU = Kt();
-            return uU !== vt && (vt = uU, Ct.lock()), Ct.update(UU, (0, WU.i)().moveDeadzone)
-          })(UU.leftStick)) return nU = this.getHandoff(), qt = xt(nU), et = Kt(), void oU.b.handOffHeldInput();
-        var nU;
-        this.handleDirections(UU, tU, aU, !pU), this.handleScroll(UU, tU)
+        } else this.wasActive || this.resume(fs.root, Bs);
+        if (this.layerKind = fs.layer.kind, this.wasActive || (this.wasActive = !0, this.notify()), ss.wokeDevice && this.focusPointedStop(fs.root), this.validateFocus(fs, Bs), Bs < this.pressGuardUntilMs && this.pressGuardExtends && (ss.wasPressed((0, qs.h)("menuConfirm")) || ss.wasPressed((0, qs.h)("menuBack"))) && (this.pressGuardUntilMs = Bs + Tx.b), Bs >= this.pressGuardUntilMs && this.handleButtons(ss, fs)) return;
+        const Ys = "hybrid" === ex();
+        if (Ys && (ss => {
+            const ds = Lx();
+            return ds !== gx && (gx = ds, ux.lock()), ux.update(ss, (0, Ks.l)().moveDeadzone)
+          })(ss.leftStick)) return Xs = this.getHandoff(), px = Vx(Xs), ix = Lx(), void Ns.d.handOffHeldInput();
+        var Xs;
+        this.handleDirections(ss, fs, Bs, !Ys), this.handleScroll(ss, fs)
       }
-      findOpenDropdown(UU) {
-        const uU = UU.root.querySelector(lt);
-        if (!uU || !(0, VU.n)(uU)) return null;
-        let FU = this.dropdownLayers.get(uU);
-        return FU || (this.dropdownLayerCounter++, FU = {
+      findOpenDropdown(ss) {
+        const ds = ss.root.querySelector(Px);
+        if (!ds || !(0, sj.p)(ds)) return null;
+        let xs = this.dropdownLayers.get(ds);
+        return xs || (this.dropdownLayerCounter++, xs = {
           id: `dropdown-${this.dropdownLayerCounter}`,
-          kind: UU.layer.kind,
-          getRoot: () => uU,
+          kind: ss.layer.kind,
+          getRoot: () => ds,
           close: () => {
-            (0, lU.m)(uU)
+            (0, ks.l)(ds)
           },
           memoryKey: null
-        }, this.dropdownLayers.set(uU, FU)), {
-          layer: FU,
-          root: uU,
-          order: UU.order
+        }, this.dropdownLayers.set(ds, xs)), {
+          layer: xs,
+          root: ds,
+          order: ss.order
         }
       }
-      focusPointedStop(UU) {
-        const uU = (0, KU.e)(),
-          FU = uU ? document.elementFromPoint(uU.x, uU.y) : null;
-        if (!FU || !UU.contains(FU)) return;
-        const tU = Vt(FU, UU, this.getEnabledCandidates(UU));
-        tU && this.setFocus(tU, {
+      focusPointedStop(ss) {
+        const ds = (0, ws.e)(),
+          xs = ds ? document.elementFromPoint(ds.x, ds.y) : null;
+        if (!xs || !ss.contains(xs)) return;
+        const fs = jf(xs, ss, this.getEnabledCandidates(ss));
+        fs && this.setFocus(fs, {
           scroll: !1,
           byUser: !0
         })
       }
-      enterLayer(UU, uU) {
-        const FU = this.beginLayer(UU, uU),
-          tU = Gt();
-        return tU && Dt(tU, UU.root) ? (this.takeOver(UU.root, tU, this.enteredLayerAtMs), FU) : (this.restoreLayerFocus(UU.root, FU), FU)
+      enterLayer(ss, ds) {
+        const xs = this.beginLayer(ss, ds),
+          fs = Sx();
+        return fs && df(fs, ss.root) ? (this.takeOver(ss.root, fs, this.enteredLayerAtMs), xs) : (this.restoreLayerFocus(ss.root, xs), xs)
       }
-      beginLayer(UU, uU) {
-        return this.layerKey = uU, this.layerRoot = UU.root, this.lastActivatedKey = null, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoreOnFocusLoss = !1, this.retryMove = null, this.pendingFocus = null, this.confirmPressedOn = null, this.lastRefocusCheckMs = -1 / 0, this.pressGuardUntilMs = -1 / 0, this.pressGuardExtends = !1, this.enteredLayerAtMs = performance.now(), this.lastFocusedCentre = null, this.memory.enter(uU)
+      beginLayer(ss, ds) {
+        return this.layerKey = ds, this.layerRoot = ss.root, this.lastActivatedKey = null, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoreOnFocusLoss = !1, this.retryMove = null, this.pendingFocus = null, this.confirmPressedOn = null, this.lastRefocusCheckMs = -1 / 0, this.pressGuardUntilMs = -1 / 0, this.pressGuardExtends = !1, this.enteredLayerAtMs = performance.now(), this.lastFocusedCentre = null, this.memory.enter(ds)
       }
-      restoreLayerFocus(UU, uU) {
-        const FU = uU && this.layerKey ? this.findRemembered(UU, this.layerKey) : null;
-        this.restoredFromMemory = null !== FU, this.setFocus(null !== FU && void 0 !== FU ? FU : this.pickInitial(UU, {
+      restoreLayerFocus(ss, ds) {
+        const xs = ds && this.layerKey ? this.findRemembered(ss, this.layerKey) : null;
+        this.restoredFromMemory = null !== xs, this.setFocus(null !== xs && void 0 !== xs ? xs : this.pickInitial(ss, {
           waitForContent: !0
         }))
       }
-      continueLayer(UU, uU) {
-        this.layerKey = UU;
-        const FU = this.memory.enter(UU);
-        this.restoreOnFocusLoss = FU, this.movedInLayer && !FU && this.rememberFocus(uU)
+      continueLayer(ss, ds) {
+        this.layerKey = ss;
+        const xs = this.memory.enter(ss);
+        this.restoreOnFocusLoss = xs, this.movedInLayer && !xs && this.rememberFocus(ds)
       }
-      resume(UU, uU) {
-        var FU;
-        const tU = Gt();
-        tU && Dt(tU, UU) ? this.takeOver(UU, tU, uU) : null !== (FU = this.focused) && void 0 !== FU && FU.isConnected && wt(null, this.focused, (0, lU.D)(this.focused))
+      resume(ss, ds) {
+        var xs;
+        const fs = Sx();
+        fs && df(fs, ss) ? this.takeOver(ss, fs, ds) : null !== (xs = this.focused) && void 0 !== xs && xs.isConnected && Dx(null, this.focused, (0, ks.z)(this.focused))
       }
-      pickPreferred(UU) {
-        var uU;
-        return null !== (uU = this.layerKey ? this.findRemembered(UU, this.layerKey) : null) && void 0 !== uU ? uU : this.pickInitial(UU, {
+      pickPreferred(ss) {
+        var ds;
+        return null !== (ds = this.layerKey ? this.findRemembered(ss, this.layerKey) : null) && void 0 !== ds ? ds : this.pickInitial(ss, {
           waitForContent: !0
         })
       }
-      findRemembered(UU, uU) {
-        return this.memory.has(uU) ? this.memory.recall(uU, this.getEnabledCandidates(UU)) : null
+      findRemembered(ss, ds) {
+        return this.memory.has(ds) ? this.memory.recall(ds, this.getEnabledCandidates(ss)) : null
       }
       getHandoff() {
-        var UU, uU, FU;
-        const tU = null !== (UU = this.focused) && void 0 !== UU && UU.isConnected ? this.focused : null,
-          aU = null !== (uU = this.layerRoot) && void 0 !== uU && uU.isConnected ? this.layerRoot : null;
+        var ss, ds, xs;
+        const fs = null !== (ss = this.focused) && void 0 !== ss && ss.isConnected ? this.focused : null,
+          Bs = null !== (ds = this.layerRoot) && void 0 !== ds && ds.isConnected ? this.layerRoot : null;
         return {
-          point: tU ? (0, lU.D)(tU) : null !== (FU = this.lastFocusedCentre) && void 0 !== FU ? FU : this.getLayerStartPoint(aU),
-          element: tU,
+          point: fs ? (0, ks.z)(fs) : null !== (xs = this.lastFocusedCentre) && void 0 !== xs ? xs : this.getLayerStartPoint(Bs),
+          element: fs,
           direction: null
         }
       }
-      getLayerStartPoint(UU) {
-        if (!UU) return {
+      getLayerStartPoint(ss) {
+        if (!ss) return {
           x: window.innerWidth / 2,
           y: window.innerHeight / 2
         };
-        const uU = this.pickInitial(UU, {
+        const ds = this.pickInitial(ss, {
           includeDisabled: !0
         });
-        return (0, lU.D)(null !== uU && void 0 !== uU ? uU : UU)
+        return (0, ks.z)(null !== ds && void 0 !== ds ? ds : ss)
       }
-      takeOver(UU, uU, FU) {
+      takeOver(ss, ds, xs) {
         const {
-          element: tU,
-          direction: aU,
-          point: gU
-        } = uU, pU = tU instanceof HTMLElement && (0, VU.r)(tU, UU) ? tU : null;
-        if (!aU) {
-          const uU = this.focused;
-          return pU ? this.setFocus(pU, {
+          element: fs,
+          direction: Bs,
+          point: Gs
+        } = ds, Ys = fs instanceof HTMLElement && (0, sj.s)(fs, ss) ? fs : null;
+        if (!Bs) {
+          const ds = this.focused;
+          return Ys ? this.setFocus(Ys, {
             scroll: !1,
             byUser: !0
-          }) : this.focusNearest(UU, gU), void(this.focused && this.focused === uU && this.focused.isConnected && wt(null, this.focused, (0, lU.D)(this.focused)))
+          }) : this.focusNearest(ss, Gs), void(this.focused && this.focused === ds && this.focused.isConnected && Dx(null, this.focused, (0, ks.z)(this.focused)))
         }
-        if (this.dpadRepeats.get(aU).update(!0, FU), pU) return this.setFocus(pU, {
+        if (this.dpadRepeats.get(Bs).update(!0, xs), Ys) return this.setFocus(Ys, {
           scroll: !1,
           byUser: !0
-        }), void this.move(UU, aU, FU, !0);
-        const nU = this.getEnabledCandidates(UU),
-          NU = nU.map(Yt),
-          dU = CF(new DOMRect(gU.x, gU.y, 0, 0), NU, aU),
-          AU = dU >= 0 ? dU : PF(gU, NU);
-        this.setFocus(AU >= 0 ? nU[AU] : this.pickInitial(UU), {
+        }), void this.move(ss, Bs, xs, !0);
+        const Xs = this.getEnabledCandidates(ss),
+          rs = Xs.map(sf),
+          Es = ud(new DOMRect(Gs.x, Gs.y, 0, 0), rs, Bs),
+          qs = Es >= 0 ? Es : bd(Gs, rs);
+        this.setFocus(qs >= 0 ? Xs[qs] : this.pickInitial(ss), {
           byUser: !0
         })
       }
-      focusNearest(UU, uU) {
-        const FU = this.getEnabledCandidates(UU),
-          tU = PF(uU, FU.map(Yt));
-        this.setFocus(tU >= 0 ? FU[tU] : this.pickInitial(UU), {
+      focusNearest(ss, ds) {
+        const xs = this.getEnabledCandidates(ss),
+          fs = bd(ds, xs.map(sf));
+        this.setFocus(fs >= 0 ? xs[fs] : this.pickInitial(ss), {
           byUser: !0
         })
       }
-      pickDefault(UU) {
+      pickDefault(ss) {
         let {
-          includeDisabled: uU = !1,
-          exclude: FU = null
+          includeDisabled: ds = !1,
+          exclude: xs = null
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const tU = [...UU.querySelectorAll(ft)].filter((tU => (null === FU || void 0 === FU || !FU.has(tU)) && (uU ? (0, VU.v)(tU, UU) : (0, VU.r)(tU, UU)))),
-          aU = It(tU.map(Qt));
-        return aU >= 0 ? tU[aU] : null
+        const fs = [...ss.querySelectorAll(kx)].filter((fs => (null === xs || void 0 === xs || !xs.has(fs)) && (ds ? (0, sj.A)(fs, ss) : (0, sj.s)(fs, ss)))),
+          Bs = ax(fs.map(Ax));
+        return Bs >= 0 ? fs[Bs] : null
       }
-      pickNewAreaStart(UU, uU) {
-        const FU = [...UU.querySelectorAll(Ht)].filter(VU.n);
-        for (const tU of [...(0, VU.i)(UU), ...FU]) {
-          if (uU.has(tU)) continue;
-          const UU = this.getEnabledCandidates(tU),
-            FU = It(UU.map(Qt));
-          if (FU >= 0) return UU[FU]
+      pickNewAreaStart(ss, ds) {
+        const xs = [...ss.querySelectorAll(tx)].filter(sj.p);
+        for (const fs of [...(0, sj.i)(ss), ...xs]) {
+          if (ds.has(fs)) continue;
+          const ss = this.getEnabledCandidates(fs),
+            xs = ax(ss.map(Ax));
+          if (xs >= 0) return ss[xs]
         }
         return null
       }
-      pickInitial(UU) {
+      pickInitial(ss) {
         let {
-          includeDisabled: uU = !1,
-          waitForContent: FU = !1,
-          enteredAtMs: tU = this.enteredLayerAtMs
+          includeDisabled: ds = !1,
+          waitForContent: xs = !1,
+          enteredAtMs: fs = this.enteredLayerAtMs
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const aU = this.pickDefault(UU, {
-          includeDisabled: uU
+        const Bs = this.pickDefault(ss, {
+          includeDisabled: ds
         });
-        if (aU) return aU;
-        const gU = UU => uU ? (0, VU.f)(UU) : this.getEnabledCandidates(UU);
-        let pU = [];
-        for (const WU of (0, VU.i)(UU))
-          if (pU = gU(WU), pU.length > 0) break;
-        if (0 === pU.length) {
-          if (FU && performance.now() - tU < 1e4 && (0, VU.k)(UU)) return null;
-          pU = gU(UU)
+        if (Bs) return Bs;
+        const Gs = ss => ds ? (0, sj.e)(ss) : this.getEnabledCandidates(ss);
+        let Ys = [];
+        for (const Ks of (0, sj.i)(ss))
+          if (Ys = Gs(Ks), Ys.length > 0) break;
+        if (0 === Ys.length) {
+          if (xs && performance.now() - fs < 1e4 && (0, sj.o)(ss)) return null;
+          Ys = Gs(ss)
         }
-        const nU = pU.map(Yt),
-          NU = jU(null),
-          dU = pU.filter(((UU, uU) => QU(nU[uU], NU))),
-          AU = dU.length > 0 ? dU : pU,
-          oU = It(AU.map(Qt));
-        return oU >= 0 ? AU[oU] : null
+        const Xs = Ys.map(sf),
+          rs = Zs(null),
+          Es = Ys.filter(((ss, ds) => Cs(Xs[ds], rs))),
+          qs = Es.length > 0 ? Es : Ys,
+          Ns = ax(qs.map(Ax));
+        return Ns >= 0 ? qs[Ns] : null
       }
-      validateFocus(UU, uU) {
+      validateFocus(ss, ds) {
         if (this.pendingFocus) {
-          var FU, tU;
-          const aU = this.pendingFocus.find();
-          if (aU && (0, VU.r)(aU, UU.root)) return this.pendingFocus = null, void this.setFocus(aU, {
+          var xs, fs;
+          const Bs = this.pendingFocus.find();
+          if (Bs && (0, sj.s)(Bs, ss.root)) return this.pendingFocus = null, void this.setFocus(Bs, {
             byUser: !0
           });
-          uU > this.pendingFocus.untilMs && (null === (FU = (tU = this.pendingFocus).holdWhile) || void 0 === FU || !FU.call(tU)) && (this.pendingFocus = null)
+          ds > this.pendingFocus.untilMs && (null === (xs = (fs = this.pendingFocus).holdWhile) || void 0 === xs || !xs.call(fs)) && (this.pendingFocus = null)
         }
-        const aU = this.focused,
-          gU = !!aU && (0, VU.r)(aU, UU.root);
-        if (!(!gU && aU && aU === this.lastActivated && uU - this.lastActivatedAtMs < 5e3 && UU.root.contains(aU) && (0, VU.n)(aU) && (0, VU.s)(aU))) {
-          if (!gU && this.restoreOnFocusLoss && this.layerKey) return this.restoreOnFocusLoss = !1, this.movedInLayer = !1, this.scrolledInLayer = !1, this.enteredLayerAtMs = uU, void this.restoreLayerFocus(UU.root, !0);
-          if ((!gU || !this.movedInLayer && !this.scrolledInLayer) && !(uU - this.lastRefocusCheckMs < (gU ? 200 : 50)))
-            if (this.lastRefocusCheckMs = uU, gU) {
-              const FU = uU - this.enteredLayerAtMs < 15e3 ? this.pickPreferred(UU.root) : null,
-                tU = null !== FU && void 0 !== FU ? FU : this.restoredFromMemory ? null : this.pickDefault(UU.root);
-              tU && tU !== aU && this.setFocus(tU)
+        const Bs = this.focused,
+          Gs = !!Bs && (0, sj.s)(Bs, ss.root);
+        if (!(!Gs && Bs && Bs === this.lastActivated && ds - this.lastActivatedAtMs < 5e3 && ss.root.contains(Bs) && (0, sj.p)(Bs) && (0, sj.w)(Bs))) {
+          if (!Gs && this.restoreOnFocusLoss && this.layerKey) return this.restoreOnFocusLoss = !1, this.movedInLayer = !1, this.scrolledInLayer = !1, this.enteredLayerAtMs = ds, void this.restoreLayerFocus(ss.root, !0);
+          if ((!Gs || !this.movedInLayer && !this.scrolledInLayer) && !(ds - this.lastRefocusCheckMs < (Gs ? 200 : 50)))
+            if (this.lastRefocusCheckMs = ds, Gs) {
+              const xs = ds - this.enteredLayerAtMs < 15e3 ? this.pickPreferred(ss.root) : null,
+                fs = null !== xs && void 0 !== xs ? xs : this.restoredFromMemory ? null : this.pickDefault(ss.root);
+              fs && fs !== Bs && this.setFocus(fs)
             } else {
               if (this.lastFocusedCentre && this.movedInLayer) {
-                const uU = this.pendingFocus;
-                return this.focusNearest(UU.root, this.lastFocusedCentre), void(this.pendingFocus = uU)
+                const ds = this.pendingFocus;
+                return this.focusNearest(ss.root, this.lastFocusedCentre), void(this.pendingFocus = ds)
               }
-              this.setFocus(this.pickPreferred(UU.root))
+              this.setFocus(this.pickPreferred(ss.root))
             }
         }
       }
-      handleButtons(UU, uU) {
-        if (UU.wasPressed((0, AU.k)("menuToggleCursor"))) return st(this.getHandoff()), !0;
-        if (UU.wasPressed((0, AU.k)("menuBack"))) {
-          const UU = (0, lU.m)(uU.root);
-          return UU ? this.setFocus(UU, {
+      handleButtons(ss, ds) {
+        if (ss.wasPressed((0, qs.h)("menuToggleCursor"))) return Rx(this.getHandoff()), !0;
+        if (ss.wasPressed((0, qs.h)("menuBack"))) {
+          const ss = (0, ks.l)(ds.root);
+          return ss ? this.setFocus(ss, {
             byUser: !0
-          }) : fF(this, uU.root) || ((0, lU.h)(uU.root) ? this.returnToOpener(uU.root) : this.backToStrip(uU.root) || Wt()), !0
+          }) : Pd(this, ds.root) || ((0, ks.g)(ds.root) ? this.returnToOpener(ds.root) : this.backToStrip(ds.root) || wx()), !0
         }
-        const FU = (0, AU.k)("menuConfirm");
-        var tU, aU;
-        UU.wasPressed(FU) && (this.confirmPressedOn = this.focused, this.confirmRepeatKey = null !== (tU = null === (aU = this.focused) || void 0 === aU ? void 0 : aU.getAttribute("data-pad-repeat")) && void 0 !== tU ? tU : null, this.confirmRepeated = UU.wokeDevice, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now()));
-        if (UU.wasReleased(FU)) {
-          const UU = this.confirmPressedOn;
-          if (this.confirmPressedOn = null, UU && !this.confirmRepeated && UU === this.focused && UU.isConnected && !(0, VU.s)(UU)) {
-            const FU = UU.matches("[data-pad-tab]") ? UU.closest(Tt) : null;
-            FU ? this.enterTab(UU, FU, uU.root, performance.now()) : this.activate(UU)
+        const xs = (0, qs.h)("menuConfirm");
+        var fs, Bs;
+        ss.wasPressed(xs) && (this.confirmPressedOn = this.focused, this.confirmRepeatKey = null !== (fs = null === (Bs = this.focused) || void 0 === Bs ? void 0 : Bs.getAttribute("data-pad-repeat")) && void 0 !== fs ? fs : null, this.confirmRepeated = ss.wokeDevice, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now()));
+        if (ss.wasReleased(xs)) {
+          const ss = this.confirmPressedOn;
+          if (this.confirmPressedOn = null, ss && !this.confirmRepeated && ss === this.focused && ss.isConnected && !(0, sj.w)(ss)) {
+            const xs = ss.matches("[data-pad-tab]") ? ss.closest(Mx) : null;
+            xs ? this.enterTab(ss, xs, ds.root, performance.now()) : this.activate(ss)
           }
           return !0
         }
-        return this.repeatConfirm(UU, FU), DF(this, UU, uU)
+        return this.repeatConfirm(ss, xs), xx(this, ss, ds)
       }
-      repeatConfirm(UU, uU) {
-        const FU = this.confirmPressedOn;
-        FU && null !== this.confirmRepeatKey && UU.isHeld(uU) && (FU === this.focused && FU.isConnected && !(0, VU.s)(FU) && FU.getAttribute("data-pad-repeat") === this.confirmRepeatKey ? FU.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.confirmRepeated = !0, this.activate(FU)) : this.confirmRepeatKey = null)
+      repeatConfirm(ss, ds) {
+        const xs = this.confirmPressedOn;
+        xs && null !== this.confirmRepeatKey && ss.isHeld(ds) && (xs === this.focused && xs.isConnected && !(0, sj.w)(xs) && xs.getAttribute("data-pad-repeat") === this.confirmRepeatKey ? xs.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.confirmRepeated = !0, this.activate(xs)) : this.confirmRepeatKey = null)
       }
-      backToStrip(UU) {
-        const uU = this.focused;
-        if (!(0, WU.i)().menuBackToCategories) return !1;
-        const FU = null !== uU && void 0 !== uU && uU.isConnected ? this.tabStripNav.backToStrip(uU, this.getEnabledCandidates(UU), UU) : null;
-        return FU && this.setFocus(FU, {
+      backToStrip(ss) {
+        const ds = this.focused;
+        if (!(0, Ks.l)().menuBackToCategories) return !1;
+        const xs = null !== ds && void 0 !== ds && ds.isConnected ? this.tabStripNav.backToStrip(ds, this.getEnabledCandidates(ss), ss) : null;
+        return xs && this.setFocus(xs, {
           byUser: !0
-        }), null !== FU
+        }), null !== xs
       }
-      returnToOpener(UU) {
-        const uU = this.lastActivatedKey;
-        uU && (this.lastActivatedKey = null, this.focusWhenFound((() => {
-          var FU;
-          return null !== (FU = this.getEnabledCandidates(UU).find((UU => (0, lU.F)(UU) === uU))) && void 0 !== FU ? FU : null
+      returnToOpener(ss) {
+        const ds = this.lastActivatedKey;
+        ds && (this.lastActivatedKey = null, this.focusWhenFound((() => {
+          var xs;
+          return null !== (xs = this.getEnabledCandidates(ss).find((ss => (0, ks.D)(ss) === ds))) && void 0 !== xs ? xs : null
         })))
       }
-      activate(UU) {
-        var uU;
-        if ((0, St.d)(UU) || (0, lU.H)(UU)) return;
-        this.lastActivatedKey = null !== (uU = (0, lU.F)(UU)) && void 0 !== uU ? uU : this.lastActivatedKey, this.lastActivated = UU, this.lastActivatedAtMs = performance.now(), this.rememberFocus(UU);
-        const FU = this.layerRoot;
-        if (FU) {
-          const uU = new Set(FU.querySelectorAll(ft)),
-            tU = new Set(FU.querySelectorAll(`[data-pad-initial-area], ${Ht}`)),
-            aU = this.lastActivatedAtMs;
+      activate(ss) {
+        var ds;
+        if ((0, yx.c)(ss) || (0, ks.F)(ss)) return;
+        this.lastActivatedKey = null !== (ds = (0, ks.D)(ss)) && void 0 !== ds ? ds : this.lastActivatedKey, this.lastActivated = ss, this.lastActivatedAtMs = performance.now(), this.rememberFocus(ss);
+        const xs = this.layerRoot;
+        if (xs) {
+          const ds = new Set(xs.querySelectorAll(kx)),
+            fs = new Set(xs.querySelectorAll(`[data-pad-initial-area], ${tx}`)),
+            Bs = this.lastActivatedAtMs;
           this.focusWhenFound((() => {
-            var aU;
-            return (0, VU.r)(UU, FU) ? null : null !== (aU = this.pickDefault(FU, {
-              exclude: uU
-            })) && void 0 !== aU ? aU : this.pickNewAreaStart(FU, tU)
-          }), 5e3, (() => UU.isConnected && (0, VU.s)(UU) && performance.now() - aU < 6e4))
-        }(0, lU.e)(UU), (0, lU.i)(UU)
+            var Bs;
+            return (0, sj.s)(ss, xs) ? null : null !== (Bs = this.pickDefault(xs, {
+              exclude: ds
+            })) && void 0 !== Bs ? Bs : this.pickNewAreaStart(xs, fs)
+          }), 5e3, (() => ss.isConnected && (0, sj.w)(ss) && performance.now() - Bs < 6e4))
+        }(0, ks.c)(ss), (0, ks.j)(ss)
       }
-      handleDirections(UU, uU, FU, tU) {
-        const aU = JF(uU.layer.kind) ? (0, AU.k)("chat") : null;
-        for (const nU of xU.H) {
-          this.dpadRepeats.get(nU).update(UU.isHeld(nU), FU) && (nU !== aU || UU.wasPressed(nU)) && this.move(uU.root, nU, FU, !0)
+      handleDirections(ss, ds, xs, fs) {
+        const Bs = Td(ds.layer.kind) ? (0, qs.h)("chat") : null;
+        for (const Xs of Ls.A) {
+          this.dpadRepeats.get(Xs).update(ss.isHeld(Xs), xs) && (Xs !== Bs || ss.wasPressed(Xs)) && this.move(ds.root, Xs, xs, !0)
         }
-        const gU = tU ? (0, xU.n)(UU.leftStick, (0, WU.i)().moveDeadzone) : {
+        const Gs = fs ? (0, Ls.i)(ss.leftStick, (0, Ks.l)().moveDeadzone) : {
             x: 0,
             y: 0
           },
-          pU = this.stickRepeat.update((0, xU.pb)(gU), FU);
-        if (pU && this.move(uU.root, pU, FU, !0), this.retryMove && FU >= this.retryMove.atMs) {
+          Ys = this.stickRepeat.update((0, Ls.cb)(Gs), xs);
+        if (Ys && this.move(ds.root, Ys, xs, !0), this.retryMove && xs >= this.retryMove.atMs) {
           const {
-            direction: UU
+            direction: ss
           } = this.retryMove;
-          this.retryMove = null, this.move(uU.root, UU, FU, !1)
+          this.retryMove = null, this.move(ds.root, ss, xs, !1)
         }
       }
-      move(UU, uU, FU, tU) {
-        var aU;
-        let gU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (this.pendingFocus && this.pendingFocus === (null === (aU = this.tabOpenWait) || void 0 === aU ? void 0 : aU.wait) && uU === this.tabOpenWait.direction) return;
+      move(ss, ds, xs, fs) {
+        var Bs;
+        let Gs = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (this.pendingFocus && this.pendingFocus === (null === (Bs = this.tabOpenWait) || void 0 === Bs ? void 0 : Bs.wait) && ds === this.tabOpenWait.direction) return;
         this.pendingFocus = null;
-        const pU = this.focused;
-        if (!pU || !pU.isConnected) {
-          const uU = this.pickInitial(UU);
-          return void(uU && this.setFocus(uU, {
+        const Ys = this.focused;
+        if (!Ys || !Ys.isConnected) {
+          const ds = this.pickInitial(ss);
+          return void(ds && this.setFocus(ds, {
             byUser: !0
           }))
         }
-        const nU = "Left" === uU || "Right" === uU,
-          NU = nU ? (0, St.d)(pU) : null;
-        if (NU) return void NU.adjust("Left" === uU ? -1 : 1);
-        const dU = UU => null !== UU.closest("[data-pad-friends-column]"),
-          AU = dU(pU),
-          oU = Yt(pU),
-          WU = nU || pU.closest(Tt) ? null : (UU => {
-            const uU = new Map;
-            return FU => {
-              const tU = FU.closest(Tt);
-              if (!tU) return !1;
-              let aU = uU.get(tU);
-              if (void 0 === aU) {
-                const FU = Yt(tU);
-                aU = qF(UU, FU) && (FU.right <= UU.left || FU.left >= UU.right), uU.set(tU, aU)
+        const Xs = "Left" === ds || "Right" === ds,
+          rs = Xs ? (0, yx.c)(Ys) : null;
+        if (rs) return void rs.adjust("Left" === ds ? -1 : 1);
+        const Es = ss => null !== ss.closest("[data-pad-friends-column]"),
+          qs = Es(Ys),
+          Ns = sf(Ys),
+          Ks = Xs || Ys.closest(Mx) ? null : (ss => {
+            const ds = new Map;
+            return xs => {
+              const fs = xs.closest(Mx);
+              if (!fs) return !1;
+              let Bs = ds.get(fs);
+              if (void 0 === Bs) {
+                const xs = sf(fs);
+                Bs = pd(ss, xs) && (xs.right <= ss.left || xs.left >= ss.right), ds.set(fs, Bs)
               }
-              return aU
+              return Bs
             }
-          })(oU),
-          KU = null !== pU.closest(Ot),
-          xU = this.getEnabledCandidates(UU).filter((UU => UU !== pU && (nU || dU(UU) === AU) && !(null !== WU && void 0 !== WU && WU(UU)) && (KU || !UU.closest(Ot)))),
-          LU = xU.map(Yt),
-          eU = yU(pU, "y", UU),
-          bU = jU(eU);
-        if (!gU && !QU(oU, bU)) {
-          const UU = xU.filter(((UU, uU) => QU(LU[uU], bU)));
-          if (UU.length > 0) {
-            const uU = {
-              x: bU.left + bU.width / 2,
-              y: bU.top + bU.height / 2
+          })(Ns),
+          ws = null !== Ys.closest(nx),
+          Ls = this.getEnabledCandidates(ss).filter((ss => ss !== Ys && (Xs || Es(ss) === qs) && !(null !== Ks && void 0 !== Ks && Ks(ss)) && (ws || !ss.closest(nx)))),
+          Vs = Ls.map(sf),
+          Fs = cs(Ys, "y", ss),
+          is = Zs(Fs);
+        if (!Gs && !Cs(Ns, is)) {
+          const ss = Ls.filter(((ss, ds) => Cs(Vs[ds], is)));
+          if (ss.length > 0) {
+            const ds = {
+              x: is.left + is.width / 2,
+              y: is.top + is.height / 2
             };
-            return void this.setFocus(UU[PF(uU, UU.map(Yt))], {
+            return void this.setFocus(ss[bd(ds, ss.map(sf))], {
               byUser: !0
             })
           }
         }
-        const qU = nU ? ((UU, uU, FU) => {
-            const tU = Yt(UU),
-              aU = UU.closest(Tt),
-              gU = aU ? Yt(aU) : null;
-            return uU.map(((uU, pU) => {
-              const nU = FU[pU];
-              if (nU.bottom > tU.top && nU.top < tU.bottom) return !0;
-              const NU = uU.closest(Tt);
-              if (aU && gU) return NU !== aU && (null !== NU || nU.bottom <= gU.top || nU.top >= gU.bottom);
-              if (NU) return !qF(tU, Yt(NU));
-              let dU = UU;
-              for (let FU = UU.parentElement; FU && !FU.contains(uU); FU = FU.parentElement) dU = FU;
-              const AU = Yt(dU);
-              return nU.right > AU.left && nU.left < AU.right
+        const Os = Xs ? ((ss, ds, xs) => {
+            const fs = sf(ss),
+              Bs = ss.closest(Mx),
+              Gs = Bs ? sf(Bs) : null;
+            return ds.map(((ds, Ys) => {
+              const Xs = xs[Ys];
+              if (Xs.bottom > fs.top && Xs.top < fs.bottom) return !0;
+              const rs = ds.closest(Mx);
+              if (Bs && Gs) return rs !== Bs && (null !== rs || Xs.bottom <= Gs.top || Xs.top >= Gs.bottom);
+              if (rs) return !pd(fs, sf(rs));
+              let Es = ss;
+              for (let xs = ss.parentElement; xs && !xs.contains(ds); xs = xs.parentElement) Es = xs;
+              const qs = sf(Es);
+              return Xs.right > qs.left && Xs.left < qs.right
             }))
-          })(pU, xU, LU) : void 0,
-          CU = nU && !pU.closest(Tt) ? (UU => UU.map((UU => !UU.closest(jt))))(xU) : void 0,
-          vU = ((UU, uU) => {
-            const FU = [];
-            for (let aU = UU; aU; aU = aU.parentElement) FU.push(aU);
-            const tU = new Map;
-            return FU.forEach(((UU, uU) => {
-              tU.set(UU, FU.length - 1 - uU)
-            })), uU.map((UU => {
-              for (let uU = UU; uU; uU = uU.parentElement) {
-                const UU = tU.get(uU);
-                if (void 0 !== UU) return UU
+          })(Ys, Ls, Vs) : void 0,
+          ps = Xs && !Ys.closest(Mx) ? (ss => ss.map((ss => !ss.closest(Cx))))(Ls) : void 0,
+          us = ((ss, ds) => {
+            const xs = [];
+            for (let Bs = ss; Bs; Bs = Bs.parentElement) xs.push(Bs);
+            const fs = new Map;
+            return xs.forEach(((ss, ds) => {
+              fs.set(ss, xs.length - 1 - ds)
+            })), ds.map((ss => {
+              for (let ds = ss; ds; ds = ds.parentElement) {
+                const ss = fs.get(ds);
+                if (void 0 !== ss) return ss
               }
               return -1
             }))
-          })(pU, xU),
-          iU = nU ? "x" : "y",
-          sU = yU(pU, iU, UU);
-        let GU = CF(oU, LU, uU, vU, qU, CU);
-        if (GU >= 0 && sU && !sU.contains(xU[GU])) {
-          const UU = xU.flatMap(((UU, uU) => sU.contains(UU) ? [uU] : [])),
-            FU = uU => uU && UU.map((UU => uU[UU])),
-            tU = CF(oU, UU.map((UU => LU[UU])), uU, UU.map((UU => vU[UU])), FU(qU), FU(CU));
-          GU = tU >= 0 ? UU[tU] : GU
+          })(Ys, Ls),
+          gs = Xs ? "x" : "y",
+          es = cs(Ys, gs, ss);
+        let Rs = ud(Ns, Vs, ds, us, Os, ps);
+        if (Rs >= 0 && es && !es.contains(Ls[Rs])) {
+          const ss = Ls.flatMap(((ss, ds) => es.contains(ss) ? [ds] : [])),
+            xs = ds => ds && ss.map((ss => ds[ss])),
+            fs = ud(Ns, ss.map((ss => Vs[ss])), ds, ss.map((ss => us[ss])), xs(Os), xs(ps));
+          Rs = fs >= 0 ? ss[fs] : Rs
         }
-        if (GU >= 0) return void this.moveTo(pU, xU[GU], xU, UU, uU, gU);
-        if (!tU) return;
-        const PU = "Right" === uU || "Down" === uU ? 1 : -1;
-        if (sU && SU(sU, iU, PU)) {
-          const UU = "y" === iU ? sU.clientHeight : sU.clientWidth;
-          ZU(sU, iU, PU * UU * .5), this.retryMove = {
-            direction: uU,
-            atMs: FU + 80
+        if (Rs >= 0) return void this.moveTo(Ys, Ls[Rs], Ls, ss, ds, Gs);
+        if (!fs) return;
+        const Ss = "Right" === ds || "Down" === ds ? 1 : -1;
+        if (es && Ts(es, gs, Ss)) {
+          const ss = "y" === gs ? es.clientHeight : es.clientWidth;
+          ys(es, gs, Ss * ss * .5), this.retryMove = {
+            direction: ds,
+            atMs: xs + 80
           }
         }
       }
-      moveTo(UU, uU, FU, tU, aU, gU) {
-        const pU = this.tabStripNav.findTabContent(UU, uU, FU);
-        pU && "true" !== UU.dataset.padSelected ? this.openTab(UU, pU, tU, aU) : gU && !pU || this.setFocus(this.tabStripNav.redirect(UU, uU, FU, tU), {
+      moveTo(ss, ds, xs, fs, Bs, Gs) {
+        const Ys = this.tabStripNav.findTabContent(ss, ds, xs);
+        Ys && "true" !== ss.dataset.padSelected ? this.openTab(ss, Ys, fs, Bs) : Gs && !Ys || this.setFocus(this.tabStripNav.redirect(ss, ds, xs, fs), {
           byUser: !0
         })
       }
-      openTab(UU, uU, FU, tU) {
-        const aU = uU.parentElement;
-        (0, lU.e)(UU), this.focusWhenFound((() => "true" !== UU.dataset.padSelected ? null : uU.isConnected ? this.tabStripNav.pickContentStart(uU, this.getEnabledCandidates(FU), FU) : aU ? this.tabStripNav.pickReplacedContentStart(UU, aU, this.getEnabledCandidates(FU), FU) : null), 3e3), this.tabOpenWait = {
+      openTab(ss, ds, xs, fs) {
+        const Bs = ds.parentElement;
+        (0, ks.c)(ss), this.focusWhenFound((() => "true" !== ss.dataset.padSelected ? null : ds.isConnected ? this.tabStripNav.pickContentStart(ds, this.getEnabledCandidates(xs), xs) : Bs ? this.tabStripNav.pickReplacedContentStart(ss, Bs, this.getEnabledCandidates(xs), xs) : null), 3e3), this.tabOpenWait = {
           wait: this.pendingFocus,
-          direction: tU
+          direction: fs
         }
       }
-      enterTab(UU, uU, FU, tU) {
-        this.move(FU, (UU => {
-          const uU = [...UU.querySelectorAll(Bt)].filter((uU => uU.closest(kt) === UU));
-          if (uU.length >= 2) {
-            const UU = uU[0].getBoundingClientRect(),
-              FU = uU[1].getBoundingClientRect();
-            return Math.abs(FU.top - UU.top) > Math.abs(FU.left - UU.left) ? "Right" : "Down"
+      enterTab(ss, ds, xs, fs) {
+        this.move(xs, (ss => {
+          const ds = [...ss.querySelectorAll(ox)].filter((ds => ds.closest(lx) === ss));
+          if (ds.length >= 2) {
+            const ss = ds[0].getBoundingClientRect(),
+              xs = ds[1].getBoundingClientRect();
+            return Math.abs(xs.top - ss.top) > Math.abs(xs.left - ss.left) ? "Right" : "Down"
           }
-          const FU = UU.getBoundingClientRect();
-          return FU.height > FU.width ? "Right" : "Down"
-        })(uU), tU, !1, !0), this.focused !== UU || this.pendingFocus || this.activate(UU)
+          const xs = ss.getBoundingClientRect();
+          return xs.height > xs.width ? "Right" : "Down"
+        })(ds), fs, !1, !0), this.focused !== ss || this.pendingFocus || this.activate(ss)
       }
-      handleScroll(UU, uU) {
-        const FU = (0, xU.n)(UU.rightStick, .2);
-        if (0 === FU.x && 0 === FU.y) return void(this.scrollRemainder = {
+      handleScroll(ss, ds) {
+        const xs = (0, Ls.i)(ss.rightStick, .2);
+        if (0 === xs.x && 0 === xs.y) return void(this.scrollRemainder = {
           x: 0,
           y: 0
         });
-        const tU = UU.dtMs / 1e3;
-        for (const gU of ["x", "y"]) {
-          var aU;
-          const UU = FU[gU];
-          if (0 === UU) continue;
-          const pU = null !== (aU = yU(this.focused, gU, uU.root)) && void 0 !== aU ? aU : zU(uU.root, gU);
-          if (!pU) continue;
-          const nU = Math.sign(UU) * UU * UU * 1500 * tU + this.scrollRemainder[gU],
-            NU = Math.trunc(nU);
-          this.scrollRemainder[gU] = nU - NU, 0 !== NU && (ZU(pU, gU, NU), this.scrolledInLayer = !0)
+        const fs = ss.dtMs / 1e3;
+        for (const Gs of ["x", "y"]) {
+          var Bs;
+          const ss = xs[Gs];
+          if (0 === ss) continue;
+          const Ys = null !== (Bs = cs(this.focused, Gs, ds.root)) && void 0 !== Bs ? Bs : vs(ds.root, Gs);
+          if (!Ys) continue;
+          const Xs = Math.sign(ss) * ss * ss * 1500 * fs + this.scrollRemainder[Gs],
+            rs = Math.trunc(Xs);
+          this.scrollRemainder[Gs] = Xs - rs, 0 !== rs && (ys(Ys, Gs, rs), this.scrolledInLayer = !0)
         }
       }
     };
-    var ua = FU(10181);
-    var Fa = FU(10721);
-    const ta = {
+    var ff = xs(10254);
+    var Jf = xs(10793);
+    const Bf = {
         duration: 80,
         strongMagnitude: .2,
         weakMagnitude: .2,
         needsPadInUse: !1
       },
-      aa = {
+      Gf = {
         damage: {
           duration: 120,
           strongMagnitude: .45,
@@ -3614,82 +3614,82 @@ export const modules = {
           needsPadInUse: !0
         },
         connect: {
-          ...ta,
+          ...Bf,
           minIntervalMs: 1e3
         },
         preview: {
-          ...ta,
+          ...Bf,
           minIntervalMs: 0
         }
       };
-    const ga = new class {
-        constructor(UU) {
-          this.deps = UU, this.lastPlayedMs = {}, this.loggedFailure = !1, this.logFailure = UU => {
-            this.loggedFailure || (this.loggedFailure = !0, console.warn("Controller vibration failed; further failures are not logged.", UU))
+    const Yf = new class {
+        constructor(ss) {
+          this.deps = ss, this.lastPlayedMs = {}, this.loggedFailure = !1, this.logFailure = ss => {
+            this.loggedFailure || (this.loggedFailure = !0, console.warn("Controller vibration failed; further failures are not logged.", ss))
           }
         }
-        play(UU, uU) {
-          const FU = aa[UU];
-          if (!this.deps.isVibrationOn() || FU.needsPadInUse && !this.deps.isPadInUse()) return !1;
-          const tU = this.lastPlayedMs[UU];
-          if (void 0 !== tU && uU - tU < FU.minIntervalMs) return !1;
-          const aU = this.deps.getActuator();
-          if (!aU) return !1;
-          this.lastPlayedMs[UU] = uU;
+        play(ss, ds) {
+          const xs = Gf[ss];
+          if (!this.deps.isVibrationOn() || xs.needsPadInUse && !this.deps.isPadInUse()) return !1;
+          const fs = this.lastPlayedMs[ss];
+          if (void 0 !== fs && ds - fs < xs.minIntervalMs) return !1;
+          const Bs = this.deps.getActuator();
+          if (!Bs) return !1;
+          this.lastPlayedMs[ss] = ds;
           const {
-            duration: gU,
-            strongMagnitude: pU,
-            weakMagnitude: nU
-          } = FU;
+            duration: Gs,
+            strongMagnitude: Ys,
+            weakMagnitude: Xs
+          } = xs;
           try {
-            aU.playEffect("dual-rumble", {
-              duration: gU,
-              strongMagnitude: pU,
-              weakMagnitude: nU
+            Bs.playEffect("dual-rumble", {
+              duration: Gs,
+              strongMagnitude: Ys,
+              weakMagnitude: Xs
             }).catch(this.logFailure)
-          } catch (NU) {
-            this.logFailure(NU)
+          } catch (rs) {
+            this.logFailure(rs)
           }
           return !0
         }
       }({
-        getActuator: () => (UU => {
-          const uU = null === UU || void 0 === UU ? void 0 : UU.vibrationActuator;
-          return "function" === typeof(null === uU || void 0 === uU ? void 0 : uU.playEffect) ? uU : null
-        })(pU.h.getActiveGamepad()),
-        isVibrationOn: () => (0, WU.i)().vibration,
-        isPadInUse: KU.j
+        getActuator: () => (ss => {
+          const ds = null === ss || void 0 === ss ? void 0 : ss.vibrationActuator;
+          return "function" === typeof(null === ds || void 0 === ds ? void 0 : ds.playEffect) ? ds : null
+        })(Ys.f.getActiveGamepad()),
+        isVibrationOn: () => (0, Ks.l)().vibration,
+        isPadInUse: ws.m
       }),
-      pa = UU => {
-        ga.play(UU, performance.now())
+      Xf = ss => {
+        Yf.play(ss, performance.now())
       };
-    var na = FU(10186),
-      Na = FU(4753),
-      da = FU(121),
-      Aa = FU(34),
-      oa = FU(763);
-    class Wa {
-      constructor(UU) {
-        this.deps = UU
+    var rf = xs(10256),
+      Ef = xs(4644),
+      qf = xs(788),
+      Nf = xs(31),
+      Kf = xs(1034);
+    class wf {
+      constructor(ss) {
+        this.deps = ss
       }
       check() {
-        let UU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        const uU = this.deps.isPadActive() ? this.deps.getPadFamily() : null;
-        if (!uU) return "skipped";
-        const FU = UU ? this.deps.getVisitId() : this.deps.peekVisitId();
-        return null === FU || this.deps.readReportedVisitId() === FU ? "skipped" : this.deps.canReport() ? (this.deps.writeReportedVisitId(FU), this.deps.bo(uU, this.deps.getInputType()), "reported") : "notReady"
+        let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        const ds = this.deps.isPadActive() ? this.deps.getPadFamily() : null;
+        if (!ds) return "skipped";
+        const xs = ss ? this.deps.getVisitId() : this.deps.peekVisitId();
+        return null === xs || this.deps.readReportedVisitId() === xs ? "skipped" : this.deps.canReport() ? (this.deps.writeReportedVisitId(xs), this.deps.iE(ds, this.deps.getInputType()), "reported") : "notReady"
       }
     }
-    const Ka = "controllerUsageReportedVisit";
-    var xa = FU(1667),
-      La = FU(2155),
-      ea = FU(755),
-      ba = FU(1789),
-      qa = FU(1498);
-    const Ca = UU => ({
-        translationKey: `controller:${UU}`
+    const Lf = "controllerUsageReportedVisit";
+    var Vf = xs(1636),
+      Ff = xs(2102),
+      Of = xs(1015),
+      pf = xs(1765),
+      uf = xs(1477);
+    const gf = ss => ({
+        translationKey: `controller:${ss}`
       }),
-      va = {
+      ef = {
         A: "A",
         B: "B",
         X: "X",
@@ -3698,19 +3698,19 @@ export const modules = {
         RB: "RB",
         LT: "LT",
         RT: "RT",
-        View: Ca("padButtonView"),
-        Menu: Ca("padButtonMenu"),
+        View: gf("padButtonView"),
+        Menu: gf("padButtonMenu"),
         LS: "L3",
         RS: "R3",
-        Up: Ca("padButtonDpadUp"),
-        Down: Ca("padButtonDpadDown"),
-        Left: Ca("padButtonDpadLeft"),
-        Right: Ca("padButtonDpadRight"),
-        Home: Ca("padButtonHome"),
-        LeftStick: Ca("padButtonLeftStick"),
-        RightStick: Ca("padButtonRightStick")
+        Up: gf("padButtonDpadUp"),
+        Down: gf("padButtonDpadDown"),
+        Left: gf("padButtonDpadLeft"),
+        Right: gf("padButtonDpadRight"),
+        Home: gf("padButtonHome"),
+        LeftStick: gf("padButtonLeftStick"),
+        RightStick: gf("padButtonRightStick")
       },
-      ia = {
+      Rf = {
         xbox: {
           LS: "LS",
           RS: "RS"
@@ -3731,8 +3731,8 @@ export const modules = {
           RB: "R1",
           LT: "L2",
           RT: "R2",
-          View: Ca("padButtonCreate"),
-          Menu: Ca("padButtonOptions")
+          View: gf("padButtonCreate"),
+          Menu: gf("padButtonOptions")
         },
         nintendo: {
           A: "B",
@@ -3747,252 +3747,249 @@ export const modules = {
           Menu: "+"
         }
       },
-      sa = (UU, uU) => {
-        var FU;
-        const tU = null !== (FU = ia[UU][uU]) && void 0 !== FU ? FU : va[uU];
-        return "string" === typeof tU ? tU : (0, aU.x)(qa.h.get().getCurrentLanguageCode(), tU.translationKey)
+      Sf = (ss, ds) => {
+        var xs;
+        const fs = null !== (xs = Rf[ss][ds]) && void 0 !== xs ? xs : ef[ds];
+        return "string" === typeof fs ? fs : (0, Bs.B)(uf.h.get().getCurrentLanguageCode(), fs.translationKey)
       },
-      Ga = UU => {
+      bf = ss => {
         let {
-          glyph: uU,
-          family: FU,
-          className: tU
-        } = UU;
-        const aU = (0, KU.z)(),
-          gU = null !== FU && void 0 !== FU ? FU : aU,
-          pU = (0, na.d)(gU, uU);
-        return (0, BU.jsx)("span", {
-          className: kU()("ControllerGlyph", tU),
+          glyph: ds,
+          family: xs,
+          className: fs
+        } = ss;
+        const Bs = (0, ws.C)(),
+          Gs = null !== xs && void 0 !== xs ? xs : Bs,
+          Ys = (0, rf.f)(Gs, ds);
+        return (0, ls.jsx)("span", {
+          className: as()("ControllerGlyph", fs),
           role: "img",
-          "aria-label": sa(gU, uU),
+          "aria-label": Sf(Gs, ds),
           style: {
-            "--pad-glyph-mask": `url(${pU})`,
-            "--pad-glyph-aspect": (0, na.b)(gU, uU)
+            "--pad-glyph-mask": `url(${Ys})`,
+            "--pad-glyph-aspect": (0, rf.d)(Gs, ds)
           }
         })
       };
-    var Pa = FU(2363);
-    const ha = UU => {
+    var Wf = xs(2307);
+    const Hf = ss => {
       let {
-        action: uU
-      } = UU;
+        action: ds
+      } = ss;
       const {
-        t: FU
-      } = (0, aU.C)();
-      switch (uU.kind) {
+        t: xs
+      } = (0, Bs.I)();
+      switch (ds.kind) {
         case "reload":
-          return (0, BU.jsx)("span", {
-            children: FU("controller:gameplayReload")
+          return (0, ls.jsx)("span", {
+            children: xs("controller:gameplayReload")
           });
         case "specialAction":
           return null;
         case "customButton":
-          return (0, BU.jsx)(Pa.c, {
-            text: uU.description ? [{
-              icon: uU.icon
-            }, ` ${uU.description}`] : [{
-              icon: uU.icon
+          return (0, ls.jsx)(Wf.e, {
+            text: ds.description ? [{
+              icon: ds.icon
+            }, ` ${ds.description}`] : [{
+              icon: ds.icon
             }]
           });
         case "touchButton":
-          return (0, BU.jsx)(Pa.c, {
-            text: uU.label
+          return (0, ls.jsx)(Wf.e, {
+            text: ds.label
           })
       }
     };
-    var Ea = FU(10730);
-    const ya = UU => {
+    var vf = xs(10795);
+    const Uf = ss => {
       let {
-        hold: uU
-      } = UU;
-      return (0, BU.jsx)("div", {
+        hold: ds
+      } = ss;
+      return (0, ls.jsx)("div", {
         className: "DropStackFillTrack",
         style: {
-          "--pad-drop-stack-hold": `${uU.holdMs}ms`
+          "--pad-drop-stack-hold": `${ds.holdMs}ms`
         },
-        children: (0, BU.jsx)("div", {
+        children: (0, ls.jsx)("div", {
           className: "DropStackFillBar"
         })
-      }, uU.id)
+      }, ds.id)
     };
-    var ca = FU(10763),
-      za = FU(10766),
-      Ja = FU(10773),
-      Sa = FU(10754);
-    const Za = () => {
+    var Tf = xs(10807),
+      yf = xs(10815),
+      Zf = xs(10823),
+      Cf = xs(10805);
+    const Af = () => {
         const {
-          gameState: UU
-        } = (0, NU.m)(["gameState"]), uU = (0, KU.w)(), [tU, aU] = (0, rU.useState)(!1), [gU, pU] = (0, rU.useState)(!1);
-        return (0, rU.useEffect)((() => {
-          "inGame" === UU && aU(!0)
-        }), [UU]), (0, rU.useEffect)((() => {
-          if (!tU) return;
-          let UU = null,
-            uU = !1;
-          return (ea.H ? Promise.all([FU.e(92), FU.e(116), FU.e(334), FU.e(335), FU.e(285), FU.e(226), FU.e(115)]).then((() => FU(44332))).then((UU => UU.startWasmPadGameplay)) : Promise.all([FU.e(92), FU.e(292), FU.e(291), FU.e(123), FU.e(96), FU.e(93), FU.e(97), FU.e(94), FU.e(95), FU.e(219), FU.e(288), FU.e(99), FU.e(116), FU.e(281), FU.e(142), FU.e(122), FU.e(294), FU.e(224), FU.e(140), FU.e(113), FU.e(98), FU.e(188), FU.e(189), FU.e(285), FU.e(223)]).then((() => FU(44474))).then((UU => UU.startPadGameplay))).then((FU => {
-            uU || (UU = FU())
-          })).catch((UU => {
-            console.error("Pad gameplay failed to load", UU), uU || pU(!0)
+          gameState: ss
+        } = (0, rs.o)(["gameState"]), ds = (0, ws.z)(), [fs, Bs] = (0, As.useState)(!1), [Gs, Ys] = (0, As.useState)(!1);
+        return (0, As.useEffect)((() => {
+          "inGame" === ss && Bs(!0)
+        }), [ss]), (0, As.useEffect)((() => {
+          if (!fs) return;
+          let ss = null,
+            ds = !1;
+          return (Of.D ? Promise.all([xs.e(92), xs.e(116), xs.e(334), xs.e(335), xs.e(285), xs.e(226), xs.e(115)]).then((() => xs(44303))).then((ss => ss.startWasmPadGameplay)) : Promise.all([xs.e(92), xs.e(292), xs.e(291), xs.e(123), xs.e(96), xs.e(93), xs.e(97), xs.e(94), xs.e(95), xs.e(219), xs.e(288), xs.e(99), xs.e(116), xs.e(281), xs.e(142), xs.e(122), xs.e(294), xs.e(224), xs.e(140), xs.e(113), xs.e(98), xs.e(188), xs.e(189), xs.e(285), xs.e(223)]).then((() => xs(44428))).then((ss => ss.startPadGameplay))).then((xs => {
+            ds || (ss = xs())
+          })).catch((ss => {
+            console.error("Pad gameplay failed to load", ss), ds || Ys(!0)
           })), () => {
-            var FU;
-            uU = !0, null === (FU = UU) || void 0 === FU || FU()
+            var xs;
+            ds = !0, null === (xs = ss) || void 0 === xs || xs()
           }
-        }), [tU]), (0, rU.useEffect)((() => {
-          gU && uU && (pU(!1), xa.NotificationProvider.showPromptPopup({
+        }), [fs]), (0, As.useEffect)((() => {
+          Gs && ds && (Ys(!1), Vf.NotificationProvider.showPromptPopup({
             title: "controller:gameplayLoadFailedTitle",
             subtitle: "controller:gameplayLoadFailedSubtitle",
             confirmText: "settingsMenu:reloadPagePopupConfirm",
             confirmTooltip: "",
             cancelText: "general:cancel",
             cancelTooltip: ""
-          }).getResult().then((UU => {
-            !0 === UU && (0, La.reloadBloxd)()
+          }).getResult().then((ss => {
+            !0 === ss && (0, Ff.reloadBloxd)()
           })))
-        }), [gU, uU]), (0, BU.jsxs)(BU.Fragment, {
-          children: [(0, BU.jsx)(ja, {}), (0, BU.jsx)(Qa, {}), (0, BU.jsx)(ra, {})]
+        }), [Gs, ds]), (0, ls.jsxs)(ls.Fragment, {
+          children: [(0, ls.jsx)(zf, {}), (0, ls.jsx)(af, {}), (0, ls.jsx)(lf, {})]
         })
       },
-      ja = () => {
+      zf = () => {
         const {
-          t: UU
-        } = (0, aU.C)(), uU = (0, KU.w)(), {
-          gameState: FU,
-          isUiHidden: tU
-        } = (0, NU.m)(["gameState", "isUiHidden"]), {
-          hideButtonHints: gU
-        } = (0, WU.q)(), pU = (0, Ea.i)(), nU = (0, Ea.m)(), [dU, oU] = (0, rU.useState)(Ja.d);
-        return (0, ba.d)(Sa.p, oU), !uU || gU || tU || "inGame" !== FU || !pU && !dU ? null : (0, BU.jsxs)("div", {
+          t: ss
+        } = (0, Bs.I)(), ds = (0, ws.z)(), {
+          gameState: xs,
+          isUiHidden: fs
+        } = (0, rs.o)(["gameState", "isUiHidden"]), {
+          hideButtonHints: Gs
+        } = (0, Ks.q)(), Ys = (0, vf.i)(), Xs = (0, vf.j)(), [Es, Ns] = (0, As.useState)(Zf.e);
+        return (0, pf.e)(Cf.q, Ns), !ds || Gs || fs || "inGame" !== xs || !Ys && !Es ? null : (0, ls.jsxs)("div", {
           className: "PadActionHint SmallTextBold",
-          children: [pU && (0, BU.jsxs)("span", {
+          children: [Ys && (0, ls.jsxs)("span", {
             className: "PadActionHintEntry",
-            children: [(0, BU.jsx)(Ga, {
-              glyph: (0, AU.k)("actionButton")
-            }), (0, BU.jsx)(ha, {
-              action: pU
-            }), nU && (0, BU.jsx)("span", {
+            children: [(0, ls.jsx)(bf, {
+              glyph: (0, qs.h)("actionButton")
+            }), (0, ls.jsx)(Hf, {
+              action: Ys
+            }), Xs && (0, ls.jsx)("span", {
               className: "PadActionHintMore",
-              children: UU("controller:gameplayActionWheelHint")
+              children: ss("controller:gameplayActionWheelHint")
             })]
-          }), dU && (0, BU.jsxs)("span", {
+          }), Es && (0, ls.jsxs)("span", {
             className: "PadActionHintEntry",
-            children: [(0, BU.jsx)(Ga, {
-              glyph: (0, AU.k)("pickBlock")
-            }), (0, BU.jsx)("span", {
-              children: UU("controller:gameplayPickBlock")
+            children: [(0, ls.jsx)(bf, {
+              glyph: (0, qs.h)("pickBlock")
+            }), (0, ls.jsx)("span", {
+              children: ss("controller:gameplayPickBlock")
             })]
           })]
         })
       },
-      Qa = () => {
+      af = () => {
         const {
-          t: UU
-        } = (0, aU.C)(), uU = (0, KU.w)(), {
-          gameState: FU,
-          isUiHidden: tU
-        } = (0, NU.m)(["gameState", "isUiHidden"]), [gU, pU] = (0, rU.useState)(ca.e);
-        return (0, ba.d)(Sa.n, pU), uU && !tU && "inGame" === FU && gU ? (0, BU.jsxs)("div", {
+          t: ss
+        } = (0, Bs.I)(), ds = (0, ws.z)(), {
+          gameState: xs,
+          isUiHidden: fs
+        } = (0, rs.o)(["gameState", "isUiHidden"]), [Gs, Ys] = (0, As.useState)(Tf.d);
+        return (0, pf.e)(Cf.n, Ys), ds && !fs && "inGame" === xs && Gs ? (0, ls.jsxs)("div", {
           className: "PadDropStackFill SmallTextBold",
-          children: [(0, BU.jsx)("span", {
-            children: UU("controller:gameplayDropStack")
-          }), (0, BU.jsx)(ya, {
-            hold: gU
+          children: [(0, ls.jsx)("span", {
+            children: ss("controller:gameplayDropStack")
+          }), (0, ls.jsx)(Uf, {
+            hold: Gs
           })]
         }) : null
       },
-      ra = () => {
+      lf = () => {
         const {
-          t: UU
-        } = (0, aU.C)(), uU = (0, KU.w)(), {
-          gameState: FU,
-          isUiHidden: tU
-        } = (0, NU.m)(["gameState", "isUiHidden"]), {
-          hideButtonHints: gU
-        } = (0, WU.q)(), [pU, nU] = (0, rU.useState)(za.d);
-        return (0, ba.d)(Sa.j, nU), uU && !tU && "inGame" === FU && pU ? (0, BU.jsxs)("div", {
+          t: ss
+        } = (0, Bs.I)(), ds = (0, ws.z)(), {
+          gameState: xs,
+          isUiHidden: fs
+        } = (0, rs.o)(["gameState", "isUiHidden"]), {
+          hideButtonHints: Gs
+        } = (0, Ks.q)(), [Ys, Xs] = (0, As.useState)(yf.d);
+        return (0, pf.e)(Cf.l, Xs), ds && !fs && "inGame" === xs && Ys ? (0, ls.jsxs)("div", {
           className: "PadAttackLatchedHint SmallTextBold",
-          children: [!gU && (0, BU.jsx)(Ga, {
-            glyph: (0, AU.k)("attack")
-          }), (0, BU.jsx)("span", {
-            children: UU("controller:gameplayAttackLatched")
+          children: [!Gs && (0, ls.jsx)(bf, {
+            glyph: (0, qs.h)("attack")
+          }), (0, ls.jsx)("span", {
+            children: ss("controller:gameplayAttackLatched")
           })]
         }) : null
       };
-    var Ia = FU(10777),
-      ka = FU(2430),
-      Ba = FU(3888),
-      Ma = FU(10161);
-    const Xa = UU => UU && !(0, Ia.c)(ka.d.get("shopInfo")),
-      Ra = () => {
-        const UU = "inGame" === (0, NU.m)(["gameState"]).gameState;
-        return (0, Ba.f)("shopInfo", (() => {
-          (0, Ma.j)(Xa(UU))
-        })), (0, rU.useEffect)((() => {
-          (0, Ma.j)(Xa(UU))
-        }), [UU]), null
+    var of = xs(10831), mf = xs(2396), If = xs(3847), Qf = xs(10237);
+    const kf = ss => ss && !(0, of.b)(mf.c.get("shopInfo")),
+      Pf = () => {
+        const ss = "inGame" === (0, rs.o)(["gameState"]).gameState;
+        return (0, If.d)("shopInfo", (() => {
+          (0, Qf.j)(kf(ss))
+        })), (0, As.useEffect)((() => {
+          (0, Qf.j)(kf(ss))
+        }), [ss]), null
       },
-      fa = () => {
+      nf = () => {
         const {
-          t: UU
-        } = (0, aU.C)(), {
-          hideButtonHints: uU
-        } = (0, WU.q)();
-        (0, KU.z)();
-        const FU = (0, ku.j)();
-        return (0, rU.useEffect)((() => (() => {
-          const UU = oU.b.register({
+          t: ss
+        } = (0, Bs.I)(), {
+          hideButtonHints: ds
+        } = (0, Ks.q)();
+        (0, ws.C)();
+        const xs = (0, aj.h)();
+        return (0, As.useEffect)((() => (() => {
+          const ss = Ns.d.register({
               name: "inventory",
-              isActive: aF.isActive,
-              onFrame: aF.onFrame,
-              onDeactivate: aF.onDeactivate,
-              wakePressActs: aF.wakePressActs
+              isActive: Bd.isActive,
+              onFrame: Bd.onFrame,
+              onDeactivate: Bd.onDeactivate,
+              wakePressActs: Bd.wakePressActs
             }),
-            uU = UU => {
-              aF.noteRealPointer(UU), aF.shouldBlockRealPointer(UU) && UU.stopPropagation()
+            ds = ss => {
+              Bd.noteRealPointer(ss), Bd.shouldBlockRealPointer(ss) && ss.stopPropagation()
             };
-          for (const pU of gF) window.addEventListener(pU, uU, !0);
-          const FU = (0, YU.h)((() => {
-              "inventory" !== oU.b.getActiveConsumerName() && aF.forgetSurface()
+          for (const Ys of Gd) window.addEventListener(Ys, ds, !0);
+          const xs = (0, Ds.m)((() => {
+              "inventory" !== Ns.d.getActiveConsumerName() && Bd.forgetSurface()
             })),
-            tU = UU => {
-              const uU = UU.target;
-              (0, KU.j)() && (0, HU.g)(uU) && uU.closest(iu) && (0, YU.g)() && (0, YU.m)(uU)
+            fs = ss => {
+              const ds = ss.target;
+              (0, ws.m)() && (0, Ms.i)(ds) && ds.closest(gj) && (0, Ds.i)() && (0, Ds.o)(ds)
             };
-          document.addEventListener("focusout", tU, !0);
+          document.addEventListener("focusout", fs, !0);
           const {
-            invalidate: aU,
-            onScroll: gU
-          } = aF.targets;
-          return document.addEventListener("scroll", gU, !0), window.addEventListener("resize", aU), () => {
-            UU(), FU();
-            for (const UU of gF) window.removeEventListener(UU, uU, !0);
-            document.removeEventListener("scroll", gU, !0), document.removeEventListener("focusout", tU, !0), window.removeEventListener("resize", aU), aF.targets.disconnect()
+            invalidate: Bs,
+            onScroll: Gs
+          } = Bd.targets;
+          return document.addEventListener("scroll", Gs, !0), window.addEventListener("resize", Bs), () => {
+            ss(), xs();
+            for (const ss of Gd) window.removeEventListener(ss, ds, !0);
+            document.removeEventListener("scroll", Gs, !0), document.removeEventListener("focusout", fs, !0), window.removeEventListener("resize", Bs), Bd.targets.disconnect()
           }
-        })()), []), (0, BU.jsxs)(BU.Fragment, {
-          children: [(0, BU.jsx)(fU, {
-            placer: aF.ring,
+        })()), []), (0, ls.jsxs)(ls.Fragment, {
+          children: [(0, ls.jsx)(Qs, {
+            placer: Bd.ring,
             className: "InventorySlotCursorRing"
-          }), FU.showing && !uU && (0, BU.jsx)("div", {
+          }), xs.showing && !ds && (0, ls.jsx)("div", {
             className: "InventorySlotCursorHints SmallTextBold",
-            children: wU(FU).map((uU => {
+            children: hs(xs).map((ds => {
               let {
-                actions: tU,
-                labelKey: aU
-              } = uU;
-              return (0, BU.jsxs)("div", {
+                actions: fs,
+                labelKey: Bs
+              } = ds;
+              return (0, ls.jsxs)("div", {
                 className: "InventorySlotCursorHint",
-                children: [tU.map((UU => (0, BU.jsx)(Ga, {
-                  glyph: (0, AU.k)(UU)
-                }, UU))), (0, BU.jsx)("span", {
-                  children: UU(`controller:${aU}`)
-                }), "inventoryDrop" === aU && FU.dropStackHold && (0, BU.jsx)(ya, {
-                  hold: FU.dropStackHold
+                children: [fs.map((ss => (0, ls.jsx)(bf, {
+                  glyph: (0, qs.h)(ss)
+                }, ss))), (0, ls.jsx)("span", {
+                  children: ss(`controller:${Bs}`)
+                }), "inventoryDrop" === Bs && xs.dropStackHold && (0, ls.jsx)(Uf, {
+                  hold: xs.dropStackHold
                 })]
-              }, aU)
+              }, Bs)
             }))
           })]
         })
       },
-      la = [{
+      Mf = [{
         command: "close",
         action: "keyboardClose",
         repeats: !1
@@ -4029,35 +4026,35 @@ export const modules = {
         action: "keyboardChannel",
         repeats: !1
       }],
-      Oa = UU => Array.from(UU).map((UU => ({
+      tf = ss => Array.from(ss).map((ss => ({
         type: "char",
-        char: UU,
+        char: ss,
         width: 1
       }))),
-      Ta = function(UU) {
+      hf = function(ss) {
         return {
           type: "command",
-          command: UU,
+          command: ss,
           width: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1
         }
       },
-      Ha = [Ta("page", 2), Ta("otherPage"), Ta("caretLeft"), Ta("space", 3), Ta("caretRight"), Ta("close", 1.5), Ta("submit", 1.5)],
-      ma = [Ta("page", 2), Ta("otherPage"), Ta("caretLeft"), Ta("space", 2), Ta("caretRight"), Ta("newline"), Ta("close", 1.5), Ta("submit", 1.5)],
-      wa = [
-        [...Oa("1234567890"), Ta("backspace")], Oa("qwertyuiop/"), Oa("asdfghjkl'?"), [Ta("shift", 2), ...Oa("zxcvbnm,.")]
+      Df = [hf("page", 2), hf("otherPage"), hf("caretLeft"), hf("space", 3), hf("caretRight"), hf("close", 1.5), hf("submit", 1.5)],
+      sJ = [hf("page", 2), hf("otherPage"), hf("caretLeft"), hf("space", 2), hf("caretRight"), hf("newline"), hf("close", 1.5), hf("submit", 1.5)],
+      jJ = [
+        [...tf("1234567890"), hf("backspace")], tf("qwertyuiop/"), tf("asdfghjkl'?"), [hf("shift", 2), ...tf("zxcvbnm,.")]
       ],
-      Ya = [
-        [...Oa("1234567890"), Ta("backspace")], Oa("!@#$%^&*()/"), Oa('-_=+[]{};:"'), Oa("~`|\\<>'\u20ac\xa3,.")
+      dJ = [
+        [...tf("1234567890"), hf("backspace")], tf("!@#$%^&*()/"), tf('-_=+[]{};:"'), tf("~`|\\<>'\u20ac\xa3,.")
       ],
-      Va = {
-        letters: wa,
+      xJ = {
+        letters: jJ,
         accents: [
-          [...Oa("1234567890"), Ta("backspace")], Oa("\xe1\xe9\xed\xf3\xfa\xe0\xe8\xec\xf2\xf9\xf1"), Oa("\xe2\xea\xee\xf4\xfb\xe4\xeb\xef\xf6\xfc\xe7"), [Ta("shift", 2), ...Oa("\xe3\xf5\xdf\u0153\u011f\u015f\u0131\xbf\xa1")]
+          [...tf("1234567890"), hf("backspace")], tf("\xe1\xe9\xed\xf3\xfa\xe0\xe8\xec\xf2\xf9\xf1"), tf("\xe2\xea\xee\xf4\xfb\xe4\xeb\xef\xf6\xfc\xe7"), [hf("shift", 2), ...tf("\xe3\xf5\xdf\u0153\u011f\u015f\u0131\xbf\xa1")]
         ],
-        symbols: Ya
+        symbols: dJ
       },
-      Da = new Set(["de", "es", "fr", "it", "nl", "pt", "pt-BR", "tr", "vi"]),
-      Ug = (UU, uU) => "letters" === UU ? uU ? {
+      fJ = new Set(["de", "es", "fr", "it", "nl", "pt", "pt-BR", "tr", "vi"]),
+      JJ = (ss, ds) => "letters" === ss ? ds ? {
         page: "accents",
         otherPage: "symbols"
       } : {
@@ -4065,57 +4062,57 @@ export const modules = {
         otherPage: "accents"
       } : {
         page: "letters",
-        otherPage: "accents" === UU ? "symbols" : "accents"
+        otherPage: "accents" === ss ? "symbols" : "accents"
       },
-      ug = function(UU, uU) {
-        const FU = ((UU, uU) => [...Va[UU], uU ? ma : Ha])(UU, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]);
-        if (0 === uU) return FU;
-        const tU = Math.min(2, Fg(FU[0]) / uU);
+      BJ = function(ss, ds) {
+        const xs = ((ss, ds) => [...xJ[ss], ds ? sJ : Df])(ss, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]);
+        if (0 === ds) return xs;
+        const fs = Math.min(2, GJ(xs[0]) / ds);
         return [Array.from({
-          length: uU
-        }, ((UU, uU) => ({
+          length: ds
+        }, ((ss, ds) => ({
           type: "phrase",
-          phraseIndex: uU,
-          width: tU
-        }))), ...FU]
+          phraseIndex: ds,
+          width: fs
+        }))), ...xs]
       },
-      Fg = UU => UU.reduce(((UU, uU) => UU + uU.width), 0),
-      tg = UU => Math.max(...UU.map(Fg)),
-      ag = (UU, uU) => {
-        const FU = UU[uU.row];
-        let tU = (tg(UU) - Fg(FU)) / 2;
-        for (let aU = 0; aU < uU.col; aU++) tU += FU[aU].width;
-        return tU + FU[uU.col].width / 2
+      GJ = ss => ss.reduce(((ss, ds) => ss + ds.width), 0),
+      YJ = ss => Math.max(...ss.map(GJ)),
+      XJ = (ss, ds) => {
+        const xs = ss[ds.row];
+        let fs = (YJ(ss) - GJ(xs)) / 2;
+        for (let Bs = 0; Bs < ds.col; Bs++) fs += xs[Bs].width;
+        return fs + xs[ds.col].width / 2
       },
-      gg = (UU, uU, FU) => {
-        let tU = 0,
-          aU = 1 / 0;
-        for (let gU = 0; gU < UU[uU].length; gU++) {
-          const pU = Math.abs(ag(UU, {
-            row: uU,
-            col: gU
-          }) - FU);
-          pU < aU - 1e-9 && (tU = gU, aU = pU)
+      rJ = (ss, ds, xs) => {
+        let fs = 0,
+          Bs = 1 / 0;
+        for (let Gs = 0; Gs < ss[ds].length; Gs++) {
+          const Ys = Math.abs(XJ(ss, {
+            row: ds,
+            col: Gs
+          }) - xs);
+          Ys < Bs - 1e-9 && (fs = Gs, Bs = Ys)
         }
-        return tU
+        return fs
       },
-      pg = (UU, uU) => {
-        const FU = Math.max(0, Math.min(UU.length - 1, uU.row));
+      EJ = (ss, ds) => {
+        const xs = Math.max(0, Math.min(ss.length - 1, ds.row));
         return {
-          row: FU,
-          col: Math.max(0, Math.min(UU[FU].length - 1, uU.col))
+          row: xs,
+          col: Math.max(0, Math.min(ss[xs].length - 1, ds.col))
         }
       },
-      ng = (UU, uU, FU) => "once" === UU && uU - FU <= 400 ? "caps" : "off" === UU ? "once" : "off",
-      Ng = (UU, uU) => "once" === UU && (UU => UU.toLowerCase() !== UU.toUpperCase())(uU) ? "off" : UU,
-      dg = (UU, uU, FU) => {
-        if ("symbols" === uU || "off" === FU) return UU;
-        const tU = UU.toUpperCase();
-        return 1 === tU.length ? tU : UU
+      qJ = (ss, ds, xs) => "once" === ss && ds - xs <= 400 ? "caps" : "off" === ss ? "once" : "off",
+      NJ = (ss, ds) => "once" === ss && (ss => ss.toLowerCase() !== ss.toUpperCase())(ds) ? "off" : ss,
+      KJ = (ss, ds, xs) => {
+        if ("symbols" === ds || "off" === xs) return ss;
+        const fs = ss.toUpperCase();
+        return 1 === fs.length ? fs : ss
       };
-    var Ag = FU(10649),
-      og = FU(10785);
-    const Wg = {
+    var wJ = xs(10712),
+      LJ = xs(10842);
+    const VJ = {
         visible: !1,
         target: null,
         kind: null,
@@ -4130,77 +4127,77 @@ export const modules = {
         placement: "bottom",
         maxHeightPx: 0
       },
-      Kg = ["vd", "nameTag"],
-      xg = UU => {
-        const uU = UU.target instanceof HTMLTextAreaElement && !Kg.includes(UU.kind);
-        return ug(UU.page, "chat" === UU.kind ? og.d.length : 0, uU)
+      FJ = ["WB", "nameTag"],
+      iJ = ss => {
+        const ds = ss.target instanceof HTMLTextAreaElement && !FJ.includes(ss.kind);
+        return BJ(ss.page, "chat" === ss.kind ? LJ.i.length : 0, ds)
       },
-      Lg = UU => {
-        const uU = UU.getBoundingClientRect(),
-          FU = window.innerHeight,
-          tU = uU.top + uU.height / 2 < FU / 2 ? "bottom" : "top",
-          aU = "bottom" === tU ? FU - uU.bottom - 6 : uU.top - 6;
+      OJ = ss => {
+        const ds = ss.getBoundingClientRect(),
+          xs = window.innerHeight,
+          fs = ds.top + ds.height / 2 < xs / 2 ? "bottom" : "top",
+          Bs = "bottom" === fs ? xs - ds.bottom - 6 : ds.top - 6;
         return {
-          placement: tU,
-          maxHeightPx: Math.min(.46 * FU, Math.max(.3 * FU, aU))
+          placement: fs,
+          maxHeightPx: Math.min(.46 * xs, Math.max(.3 * xs, Bs))
         }
       },
-      eg = UU => {
-        (0, yF.j)(UU) ? (0, yF.d)().close(): (Ua.noteChosenStop(UU), UU.blur())
+      pJ = ss => {
+        (0, Hd.i)(ss) ? (0, Hd.e)().close(): (xf.noteChosenStop(ss), ss.blur())
       };
-    class bg {
-      constructor(UU) {
-        this.host = UU, this.lastShiftPressMs = -1 / 0, this.phraseTexts = [], this.phrasesFill = !1
+    class uJ {
+      constructor(ss) {
+        this.host = ss, this.lastShiftPressMs = -1 / 0, this.phraseTexts = [], this.phrasesFill = !1
       }
-      setPhraseRow(UU, uU) {
-        this.phraseTexts = UU, this.phrasesFill = uU
+      setPhraseRow(ss, ds) {
+        this.phraseTexts = ss, this.phrasesFill = ds
       }
-      pressKey(UU) {
-        const uU = this.host.getState(),
-          FU = xg(uU),
-          tU = FU[UU.row][UU.col];
+      pressKey(ss) {
+        const ds = this.host.getState(),
+          xs = iJ(ds),
+          fs = xs[ss.row][ss.col];
         this.host.setState({
-          ...uU,
-          focus: UU,
-          preferredX: ag(FU, UU)
-        }), "char" === tU.type ? this.typeChar(tU.char) : "command" === tU.type ? this.runCommand(tU.command) : this.sendPhrase(tU.phraseIndex)
+          ...ds,
+          focus: ss,
+          preferredX: XJ(xs, ss)
+        }), "char" === fs.type ? this.typeChar(fs.char) : "command" === fs.type ? this.runCommand(fs.command) : this.sendPhrase(fs.phraseIndex)
       }
-      runCommand(UU) {
-        const uU = this.host.getState();
-        switch (UU) {
+      runCommand(ss) {
+        const ds = this.host.getState();
+        switch (ss) {
           case "backspace":
-            (0, HU.c)(uU.target);
+            (0, Ms.b)(ds.target);
             break;
           case "space":
-            (0, HU.d)(uU.target, " ");
+            (0, Ms.f)(ds.target, " ");
             break;
           case "newline":
-            (0, HU.d)(uU.target, "\n");
+            (0, Ms.f)(ds.target, "\n");
             break;
           case "caretLeft":
-            (0, HU.k)(uU.target, -1);
+            (0, Ms.j)(ds.target, -1);
             break;
           case "caretRight":
-            (0, HU.k)(uU.target, 1);
+            (0, Ms.j)(ds.target, 1);
             break;
           case "shift": {
-            const UU = performance.now();
+            const ss = performance.now();
             this.host.setState({
-              ...uU,
-              shift: ng(uU.shift, UU, this.lastShiftPressMs)
-            }), this.lastShiftPressMs = UU;
+              ...ds,
+              shift: qJ(ds.shift, ss, this.lastShiftPressMs)
+            }), this.lastShiftPressMs = ss;
             break
           }
           case "page":
           case "otherPage": {
-            const FU = Ug(uU.page, uU.accentsFirst)[UU];
+            const xs = JJ(ds.page, ds.accentsFirst)[ss];
             this.host.setState({
-              ...uU,
-              page: FU,
-              focus: pg(xg({
-                ...uU,
-                page: FU
-              }), uU.focus)
+              ...ds,
+              page: xs,
+              focus: EJ(iJ({
+                ...ds,
+                page: xs
+              }), ds.focus)
             });
             break
           }
@@ -4211,355 +4208,355 @@ export const modules = {
             this.close();
             break;
           case "channel":
-            (0, yF.j)(uU.target) && (0, yF.d)().selectNextChannel()
+            (0, Hd.i)(ds.target) && (0, Hd.e)().selectNextChannel()
         }
       }
       submit() {
-        var UU, uU;
+        var ss, ds;
         const {
-          target: FU
+          target: xs
         } = this.host.getState();
-        this.host.hide(), (0, yF.j)(FU) ? (0, yF.d)().submit() : (Ua.noteChosenStop(FU), null === (UU = (uU = (0, yF.f)(FU)).submit) || void 0 === UU || UU.call(uU), document.activeElement === FU && FU.blur())
+        this.host.hide(), (0, Hd.i)(xs) ? (0, Hd.e)().submit() : (xf.noteChosenStop(xs), null === (ss = (ds = (0, Hd.g)(xs)).submit) || void 0 === ss || ss.call(ds), document.activeElement === xs && xs.blur())
       }
       close() {
         const {
-          target: UU
+          target: ss
         } = this.host.getState();
-        this.host.hide(), eg(UU)
+        this.host.hide(), pJ(ss)
       }
-      typeChar(UU) {
+      typeChar(ss) {
         const {
-          target: uU,
-          page: FU,
-          shift: tU
+          target: ds,
+          page: xs,
+          shift: fs
         } = this.host.getState();
-        (0, HU.d)(uU, dg(UU, FU, tU)), this.host.setState({
+        (0, Ms.f)(ds, KJ(ss, xs, fs)), this.host.setState({
           ...this.host.getState(),
-          shift: Ng(tU, UU)
+          shift: NJ(fs, ss)
         })
       }
-      sendPhrase(UU) {
+      sendPhrase(ss) {
         if (this.phrasesFill) {
           const {
-            target: uU
-          } = this.host.getState(), FU = this.phraseTexts[UU];
-          FU && (uU.setSelectionRange(0, uU.value.length), (0, HU.d)(uU, FU))
-        } else og.g.claim(performance.now()) && (this.host.hide(), (0, yF.d)().sendLine(this.phraseTexts[UU]))
+            target: ds
+          } = this.host.getState(), xs = this.phraseTexts[ss];
+          xs && (ds.setSelectionRange(0, ds.value.length), (0, Ms.f)(ds, xs))
+        } else LJ.j.claim(performance.now()) && (this.host.hide(), (0, Hd.e)().sendLine(this.phraseTexts[ss]))
       }
     }
-    var qg = FU(10678);
-    const Cg = {
+    var gJ = xs(10733);
+    const eJ = {
         initialDelayMs: 380,
         intervalMs: 85
       },
-      vg = {
+      RJ = {
         initialDelayMs: 400,
         intervalMs: 55
       };
-    class ig {
-      constructor(UU, uU) {
-        this.host = UU, this.editor = uU, this.lastDirection = null, this.navRepeat = new xU.e((0, LU.b)(Cg)), this.commandRepeats = new Map(la.filter((UU => {
+    class SJ {
+      constructor(ss, ds) {
+        this.host = ss, this.editor = ds, this.lastDirection = null, this.navRepeat = new Ls.c((0, Vs.d)(eJ)), this.commandRepeats = new Map(Mf.filter((ss => {
           let {
-            repeats: uU
-          } = UU;
-          return uU
-        })).map((UU => {
+            repeats: ds
+          } = ss;
+          return ds
+        })).map((ss => {
           let {
-            command: uU
-          } = UU;
-          return [uU, (0, LU.b)(vg)]
+            command: ds
+          } = ss;
+          return [ds, (0, Vs.d)(RJ)]
         })))
       }
       reset() {
         this.navRepeat.reset();
-        for (const UU of this.commandRepeats.values()) UU.reset()
+        for (const ss of this.commandRepeats.values()) ss.reset()
       }
-      onVisibleFrame(UU) {
-        const uU = performance.now();
+      onVisibleFrame(ss) {
+        const ds = performance.now();
         for (const {
-            command: aU,
-            action: gU
+            command: Bs,
+            action: Gs
           }
-          of la) {
-          const FU = (0, AU.k)(gU),
-            tU = this.commandRepeats.get(aU);
-          if ((tU ? tU.update(UU.isHeld(FU), uU) : UU.wasPressed(FU)) && (this.editor.runCommand(aU), !this.host.getState().visible)) return
+          of Mf) {
+          const xs = (0, qs.h)(Gs),
+            fs = this.commandRepeats.get(Bs);
+          if ((fs ? fs.update(ss.isHeld(xs), ds) : ss.wasPressed(xs)) && (this.editor.runCommand(Bs), !this.host.getState().visible)) return
         }
-        if (UU.wasPressed((0, AU.k)("keyboardType")) && (this.editor.pressKey(this.host.getState().focus), !this.host.getState().visible)) return;
-        const FU = this.readNavDirection(UU);
-        this.lastDirection = FU;
-        const tU = this.navRepeat.update(FU, uU);
-        tU && this.navigate(tU)
+        if (ss.wasPressed((0, qs.h)("keyboardType")) && (this.editor.pressKey(this.host.getState().focus), !this.host.getState().visible)) return;
+        const xs = this.readNavDirection(ss);
+        this.lastDirection = xs;
+        const fs = this.navRepeat.update(xs, ds);
+        fs && this.navigate(fs)
       }
-      onHiddenFrame(UU, uU) {
-        var FU;
-        if (UU.wasPressed((0, AU.k)("keyboardClose"))) return void eg(uU);
-        const tU = (0, AU.k)("keyboardType");
-        if (UU.wasPressed(tU)) return oU.b.consumeButton(tU), void this.host.open(uU);
-        const aU = this.readNavDirection(UU),
-          gU = null !== aU && aU !== this.lastDirection;
-        if (this.lastDirection = aU, !gU || (0, yF.j)(uU)) return;
-        const pU = (null === (FU = ot()) || void 0 === FU ? void 0 : FU.root.contains(uU)) || null !== uU.closest(".EntireInventoryWrapper");
-        eg(uU), pU && oU.b.handOffHeldInput()
+      onHiddenFrame(ss, ds) {
+        var xs;
+        if (ss.wasPressed((0, qs.h)("keyboardClose"))) return void pJ(ds);
+        const fs = (0, qs.h)("keyboardType");
+        if (ss.wasPressed(fs)) return Ns.d.consumeButton(fs), void this.host.open(ds);
+        const Bs = this.readNavDirection(ss),
+          Gs = null !== Bs && Bs !== this.lastDirection;
+        if (this.lastDirection = Bs, !Gs || (0, Hd.i)(ds)) return;
+        const Ys = (null === (xs = Kx()) || void 0 === xs ? void 0 : xs.root.contains(ds)) || null !== ds.closest(".EntireInventoryWrapper");
+        pJ(ds), Ys && Ns.d.handOffHeldInput()
       }
-      navigate(UU) {
-        const uU = this.host.getState();
-        if ("Up" === UU && 0 === uU.focus.row && "chat" === uU.kind) return (0, yF.d)().stepHistory(), void this.host.setState({
-          ...uU
+      navigate(ss) {
+        const ds = this.host.getState();
+        if ("Up" === ss && 0 === ds.focus.row && "chat" === ds.kind) return (0, Hd.e)().stepHistory(), void this.host.setState({
+          ...ds
         });
-        const FU = ((UU, uU, FU, tU) => {
-          if ("Left" === FU || "Right" === FU) {
-            const tU = UU[uU.row].length,
-              aU = (uU.col + ("Right" === FU ? 1 : -1) + tU) % tU,
-              gU = {
-                row: uU.row,
-                col: aU
+        const xs = ((ss, ds, xs, fs) => {
+          if ("Left" === xs || "Right" === xs) {
+            const fs = ss[ds.row].length,
+              Bs = (ds.col + ("Right" === xs ? 1 : -1) + fs) % fs,
+              Gs = {
+                row: ds.row,
+                col: Bs
               };
             return {
-              pos: gU,
-              preferredX: ag(UU, gU)
+              pos: Gs,
+              preferredX: XJ(ss, Gs)
             }
           }
-          const aU = (uU.row + ("Down" === FU ? 1 : -1) + UU.length) % UU.length;
+          const Bs = (ds.row + ("Down" === xs ? 1 : -1) + ss.length) % ss.length;
           return {
             pos: {
-              row: aU,
-              col: gg(UU, aU, tU)
+              row: Bs,
+              col: rJ(ss, Bs, fs)
             },
-            preferredX: tU
+            preferredX: fs
           }
-        })(xg(uU), uU.focus, UU, uU.preferredX);
+        })(iJ(ds), ds.focus, ss, ds.preferredX);
         this.host.setState({
-          ...uU,
-          focus: FU.pos,
-          preferredX: FU.preferredX
+          ...ds,
+          focus: xs.pos,
+          preferredX: xs.preferredX
         })
       }
-      readNavDirection(UU) {
-        for (const uU of xU.H)
-          if (UU.isHeld(uU)) return uU;
-        return (0, xU.pb)((0, xU.n)(UU.leftStick, (0, WU.i)().moveDeadzone))
+      readNavDirection(ss) {
+        for (const ds of Ls.A)
+          if (ss.isHeld(ds)) return ds;
+        return (0, Ls.cb)((0, Ls.i)(ss.leftStick, (0, Ks.l)().moveDeadzone))
       }
     }
-    const sg = ["Up", "Down", "Left", "Right"],
-      Gg = new Set(["CapsLock", "Control", "Fn", "FnLock", "Hyper", "NumLock", "ScrollLock", "Shift", "Super"]);
-    const Pg = new class {
+    const bJ = ["Up", "Down", "Left", "Right"],
+      WJ = new Set(["CapsLock", "Control", "Fn", "FnLock", "Hyper", "NumLock", "ScrollLock", "Shift", "Super"]);
+    const cJ = new class {
       constructor() {
-        this.state = Wg, this.listeners = new Set, this.ownedField = null, this.pendingChatInput = null, this.pendingChatTimeout = 0, this.savedInputMode = null, this.editor = new bg(this), this.padInput = new ig(this, this.editor)
+        this.state = VJ, this.listeners = new Set, this.ownedField = null, this.pendingChatInput = null, this.pendingChatTimeout = 0, this.savedInputMode = null, this.editor = new uJ(this), this.padInput = new SJ(this, this.editor)
       }
       getState() {
         return this.state
       }
-      setState(UU) {
-        const uU = UU.visible !== this.state.visible;
-        this.state = UU;
-        for (const FU of this.listeners) FU();
-        uU && dU.h.ao(qg.d, UU.visible)
+      setState(ss) {
+        const ds = ss.visible !== this.state.visible;
+        this.state = ss;
+        for (const xs of this.listeners) xs();
+        ds && Es.k.EE(gJ.c, ss.visible)
       }
-      subscribe(UU) {
-        return this.listeners.add(UU), () => {
-          this.listeners.delete(UU)
+      subscribe(ss) {
+        return this.listeners.add(ss), () => {
+          this.listeners.delete(ss)
         }
       }
       install() {
-        const UU = oU.b.register({
+        const ss = Ns.d.register({
             name: "keyboard",
-            isActive: () => this.state.visible || (0, HU.g)(document.activeElement),
-            onFrame: UU => {
-              this.onFrame(UU)
+            isActive: () => this.state.visible || (0, Ms.i)(document.activeElement),
+            onFrame: ss => {
+              this.onFrame(ss)
             },
             onDeactivate: () => {
               this.padInput.reset()
             },
-            wakePressActs: UU => sg.includes(UU) || !this.state.visible && UU === (0, AU.k)("keyboardType")
+            wakePressActs: ss => bJ.includes(ss) || !this.state.visible && ss === (0, qs.h)("keyboardType")
           }),
-          uU = UU => {
-            const uU = UU.target;
-            (0, HU.g)(uU) && (uU === this.pendingChatInput || (0, KU.j)() ? this.open(uU) : this.state.visible && uU !== this.state.target && (this.ownedField = null, this.hide()))
+          ds = ss => {
+            const ds = ss.target;
+            (0, Ms.i)(ds) && (ds === this.pendingChatInput || (0, ws.m)() ? this.open(ds) : this.state.visible && ds !== this.state.target && (this.ownedField = null, this.hide()))
           },
-          FU = () => {
+          xs = () => {
             setTimeout((() => {
               this.releaseLostField()
             }), 0)
           },
-          tU = UU => {
-            UU.isTrusted && this.state.visible && (UU => !UU.repeat && !Gg.has(UU.key) && !(0, Ag.d)(UU.key) && !/^(Audio|Media|Browser|Launch|Gamepad)/.test(UU.key))(UU) && this.hide()
+          fs = ss => {
+            ss.isTrusted && this.state.visible && (ss => !ss.repeat && !WJ.has(ss.key) && !(0, wJ.c)(ss.key) && !/^(Audio|Media|Browser|Launch|Gamepad)/.test(ss.key))(ss) && this.hide()
           },
-          aU = () => {
+          Bs = () => {
             this.state.visible && this.setState({
               ...this.state,
-              ...Lg(this.state.target)
+              ...OJ(this.state.target)
             })
           };
-        document.addEventListener("focusin", uU, !0), document.addEventListener("focusout", FU, !0), window.addEventListener("keydown", tU, !0), window.addEventListener("resize", aU);
-        const gU = dU.h.subscribe(Sa.d, (() => {
+        document.addEventListener("focusin", ds, !0), document.addEventListener("focusout", xs, !0), window.addEventListener("keydown", fs, !0), window.addEventListener("resize", Bs);
+        const Gs = Es.k.subscribe(Cf.e, (() => {
             this.openChat()
           })),
-          pU = dU.h.subscribe(qg.h, (UU => {
-            this.openForField(UU)
+          Ys = Es.k.subscribe(gJ.g, (ss => {
+            this.openForField(ss)
           }));
         return () => {
-          UU(), document.removeEventListener("focusin", uU, !0), document.removeEventListener("focusout", FU, !0), window.removeEventListener("keydown", tU, !0), window.removeEventListener("resize", aU), dU.h.unsubscribe(gU), dU.h.unsubscribe(pU), this.clearPendingChat(), this.hide(), this.ownedField = null
+          ss(), document.removeEventListener("focusin", ds, !0), document.removeEventListener("focusout", xs, !0), window.removeEventListener("keydown", fs, !0), window.removeEventListener("resize", Bs), Es.k.unsubscribe(Gs), Es.k.unsubscribe(Ys), this.clearPendingChat(), this.hide(), this.ownedField = null
         }
       }
       openChat() {
-        const UU = (0, yF.d)();
-        UU ? document.activeElement !== UU.input ? (this.clearPendingChat(), this.pendingChatInput = UU.input, this.pendingChatTimeout = window.setTimeout((() => {
+        const ss = (0, Hd.e)();
+        ss ? document.activeElement !== ss.input ? (this.clearPendingChat(), this.pendingChatInput = ss.input, this.pendingChatTimeout = window.setTimeout((() => {
           this.pendingChatInput = null
-        }), 250), UU.open()) : this.open(UU.input) : console.warn("controllerOpenChat with no chat mounted")
+        }), 250), ss.open()) : this.open(ss.input) : console.warn("controllerOpenChat with no chat mounted")
       }
-      openForField(UU) {
-        (0, HU.g)(UU) ? (document.activeElement !== UU && UU.focus(), document.activeElement === UU && this.open(UU)) : console.warn("controllerOpenKeyboard needs an editable input or textarea", UU)
+      openForField(ss) {
+        (0, Ms.i)(ss) ? (document.activeElement !== ss && ss.focus(), document.activeElement === ss && this.open(ss)) : console.warn("controllerOpenKeyboard needs an editable input or textarea", ss)
       }
-      open(UU) {
-        var uU;
-        if (this.clearPendingChat(), this.ownedField = UU, this.state.visible && this.state.target === UU) return;
-        this.restoreInputMode(), (0, HU.l)(UU), this.savedInputMode = UU.getAttribute("inputmode"), UU.setAttribute("inputmode", "none");
-        const FU = {
-          ...Wg,
+      open(ss) {
+        var ds;
+        if (this.clearPendingChat(), this.ownedField = ss, this.state.visible && this.state.target === ss) return;
+        this.restoreInputMode(), (0, Ms.m)(ss), this.savedInputMode = ss.getAttribute("inputmode"), ss.setAttribute("inputmode", "none");
+        const xs = {
+          ...VJ,
           visible: !0,
-          target: UU,
-          kind: (0, yF.j)(UU) ? "chat" : null !== (uU = (0, yF.f)(UU).kind) && void 0 !== uU ? uU : null,
-          accentsFirst: (tU = qa.h.get().getCurrentLanguageCode(), Da.has(tU)),
-          ...Lg(UU)
+          target: ss,
+          kind: (0, Hd.i)(ss) ? "chat" : null !== (ds = (0, Hd.g)(ss).kind) && void 0 !== ds ? ds : null,
+          accentsFirst: (fs = uf.h.get().getCurrentLanguageCode(), fJ.has(fs)),
+          ...OJ(ss)
         };
-        var tU;
-        const aU = xg(FU),
-          gU = ((UU, uU) => {
-            for (let FU = 0; FU < UU.length; FU++) {
-              const tU = UU[FU].findIndex((UU => "char" === UU.type && UU.char === uU));
-              if (-1 !== tU) return {
-                row: FU,
-                col: tU
+        var fs;
+        const Bs = iJ(xs),
+          Gs = ((ss, ds) => {
+            for (let xs = 0; xs < ss.length; xs++) {
+              const fs = ss[xs].findIndex((ss => "char" === ss.type && ss.char === ds));
+              if (-1 !== fs) return {
+                row: xs,
+                col: fs
               }
             }
             return null
-          })(aU, "q");
+          })(Bs, "q");
         this.padInput.reset(), this.setState({
-          ...FU,
-          focus: gU,
-          preferredX: ag(aU, gU)
+          ...xs,
+          focus: Gs,
+          preferredX: XJ(Bs, Gs)
         })
       }
       hide() {
-        this.state.visible && (this.restoreInputMode(), this.padInput.reset(), this.setState(Wg))
+        this.state.visible && (this.restoreInputMode(), this.padInput.reset(), this.setState(VJ))
       }
-      onFrame(UU) {
+      onFrame(ss) {
         if (this.releaseLostField()) return;
-        const uU = document.activeElement;
-        this.state.visible ? this.padInput.onVisibleFrame(UU) : (0, HU.g)(uU) && this.padInput.onHiddenFrame(UU, uU)
+        const ds = document.activeElement;
+        this.state.visible ? this.padInput.onVisibleFrame(ss) : (0, Ms.i)(ds) && this.padInput.onHiddenFrame(ss, ds)
       }
       releaseLostField() {
-        const UU = this.ownedField;
-        return !(null === UU || UU.isConnected && document.activeElement === UU) && (this.ownedField = null, this.hide(), !0)
+        const ss = this.ownedField;
+        return !(null === ss || ss.isConnected && document.activeElement === ss) && (this.ownedField = null, this.hide(), !0)
       }
       clearPendingChat() {
         window.clearTimeout(this.pendingChatTimeout), this.pendingChatInput = null
       }
       restoreInputMode() {
         const {
-          target: UU
+          target: ss
         } = this.state;
-        UU && (null === this.savedInputMode ? UU.removeAttribute("inputmode") : UU.setAttribute("inputmode", this.savedInputMode), this.savedInputMode = null)
+        ss && (null === this.savedInputMode ? ss.removeAttribute("inputmode") : ss.setAttribute("inputmode", this.savedInputMode), this.savedInputMode = null)
       }
     };
-    var hg = FU(10792),
-      Eg = FU(4369);
-    const yg = new Map(la.map((UU => {
+    var HJ = xs(10849),
+      vJ = xs(4280);
+    const UJ = new Map(Mf.map((ss => {
         let {
-          command: uU,
-          action: FU
-        } = UU;
-        return [uU, FU]
+          command: ds,
+          action: xs
+        } = ss;
+        return [ds, xs]
       }))),
-      cg = {
+      TJ = {
         letters: "ABC",
         accents: "\xe0\xe9",
         symbols: "&123"
       },
-      zg = {
+      yJ = {
         chat: "controller:keyboardTargetChat",
         sign: "controller:keyboardTargetSign",
         nameTag: "controller:keyboardTargetNameTag",
         book: "controller:keyboardTargetBook",
-        vd: "controller:keyboardTargetBookTitle"
+        WB: "controller:keyboardTargetBookTitle"
       },
-      Jg = UU => {
-        const uU = (() => {
-          const [, UU] = (0, rU.useReducer)((UU => UU + 1), 0);
-          return UU
+      ZJ = ss => {
+        const ds = (() => {
+          const [, ss] = (0, As.useReducer)((ss => ss + 1), 0);
+          return ss
         })();
-        (0, rU.useEffect)((() => {
-          if (!UU) return;
-          const FU = ["input", "select", "selectionchange", "keyup", "pointerup"];
-          for (const aU of FU) UU.addEventListener(aU, uU);
-          document.addEventListener("selectionchange", uU);
-          const tU = new MutationObserver(uU);
-          return tU.observe(UU, {
+        (0, As.useEffect)((() => {
+          if (!ss) return;
+          const xs = ["input", "select", "selectionchange", "keyup", "pointerup"];
+          for (const Bs of xs) ss.addEventListener(Bs, ds);
+          document.addEventListener("selectionchange", ds);
+          const fs = new MutationObserver(ds);
+          return fs.observe(ss, {
             attributeFilter: ["placeholder"]
           }), () => {
-            tU.disconnect();
-            for (const tU of FU) UU.removeEventListener(tU, uU);
-            document.removeEventListener("selectionchange", uU)
+            fs.disconnect();
+            for (const fs of xs) ss.removeEventListener(fs, ds);
+            document.removeEventListener("selectionchange", ds)
           }
-        }), [UU, uU])
+        }), [ss, ds])
       },
-      Sg = UU => {
-        UU.preventDefault()
+      CJ = ss => {
+        ss.preventDefault()
       },
-      Zg = UU => {
-        "mouse" !== UU.pointerType && UU.preventDefault()
+      AJ = ss => {
+        "mouse" !== ss.pointerType && ss.preventDefault()
       },
-      jg = () => {
-        var UU;
+      zJ = () => {
+        var ss;
         const {
-          t: uU
-        } = (0, aU.C)(), FU = (() => {
-          const [UU, uU] = (0, rU.useState)(Pg.getState());
-          return (0, rU.useEffect)((() => Pg.subscribe((() => {
-            uU(Pg.getState())
-          }))), []), UU
-        })(), tU = (0, KU.w)(), gU = (0, rU.useRef)(null);
-        (0, WU.q)(), (0, KU.z)(), (0, rU.useEffect)((() => {
-          const UU = Pg.install(),
-            uU = null;
+          t: ds
+        } = (0, Bs.I)(), xs = (() => {
+          const [ss, ds] = (0, As.useState)(cJ.getState());
+          return (0, As.useEffect)((() => cJ.subscribe((() => {
+            ds(cJ.getState())
+          }))), []), ss
+        })(), fs = (0, ws.z)(), Gs = (0, As.useRef)(null);
+        (0, Ks.q)(), (0, ws.C)(), (0, As.useEffect)((() => {
+          const ss = cJ.install(),
+            ds = null;
           return () => {
-            UU(), null === uU || void 0 === uU || uU()
+            ss(), null === ds || void 0 === ds || ds()
           }
         }), []);
-        const pU = (0, hg.r)(),
-          nU = FU.visible && "chat" === FU.kind ? FU.target : null;
-        Jg(nU);
-        const NU = null !== (UU = null === nU || void 0 === nU ? void 0 : nU.value) && void 0 !== UU ? UU : "",
-          dU = (0, og.c)(NU, NU.startsWith("/") ? (0, Eg.c)() : [], og.d.length),
-          oU = NU.startsWith("/"),
-          xU = oU ? og.d.map(((UU, uU) => {
-            var FU;
-            return null !== (FU = dU[uU]) && void 0 !== FU ? FU : ""
-          })) : pU;
-        if ((0, rU.useEffect)((() => {
-            Pg.editor.setPhraseRow(xU, oU)
-          })), (0, rU.useEffect)((() => {
-            const UU = gU.current;
-            if (UU) return UU.addEventListener("touchstart", Sg, {
+        const Ys = (0, HJ.r)(),
+          Xs = xs.visible && "chat" === xs.kind ? xs.target : null;
+        ZJ(Xs);
+        const rs = null !== (ss = null === Xs || void 0 === Xs ? void 0 : Xs.value) && void 0 !== ss ? ss : "",
+          Es = (0, LJ.e)(rs, rs.startsWith("/") ? (0, vJ.f)() : [], LJ.i.length),
+          Ns = rs.startsWith("/"),
+          Ls = Ns ? LJ.i.map(((ss, ds) => {
+            var xs;
+            return null !== (xs = Es[ds]) && void 0 !== xs ? xs : ""
+          })) : Ys;
+        if ((0, As.useEffect)((() => {
+            cJ.editor.setPhraseRow(Ls, Ns)
+          })), (0, As.useEffect)((() => {
+            const ss = Gs.current;
+            if (ss) return ss.addEventListener("touchstart", CJ, {
               passive: !1
             }), () => {
-              UU.removeEventListener("touchstart", Sg)
+              ss.removeEventListener("touchstart", CJ)
             }
-          }), [FU.visible]), !FU.visible) return null;
-        const LU = xg(FU),
-          eU = tg(LU),
-          bU = UU => "char" === UU.type ? dg(UU.char, FU.page, FU.shift) : "phrase" === UU.type ? xU[UU.phraseIndex] : (UU => {
-            switch (UU) {
+          }), [xs.visible]), !xs.visible) return null;
+        const Vs = iJ(xs),
+          Fs = YJ(Vs),
+          is = ss => "char" === ss.type ? KJ(ss.char, xs.page, xs.shift) : "phrase" === ss.type ? Ls[ss.phraseIndex] : (ss => {
+            switch (ss) {
               case "backspace":
                 return "\u232b";
               case "shift":
-                return "caps" === FU.shift ? "\u21ea" : "\u21e7";
+                return "caps" === xs.shift ? "\u21ea" : "\u21e7";
               case "page":
               case "otherPage":
-                return cg[Ug(FU.page, FU.accentsFirst)[UU]];
+                return TJ[JJ(xs.page, xs.accentsFirst)[ss]];
               case "space":
-                return uU("controller:keyboardSpace");
+                return ds("controller:keyboardSpace");
               case "caretLeft":
                 return "\u2190";
               case "caretRight":
@@ -4567,385 +4564,385 @@ export const modules = {
               case "newline":
                 return "\u21b5";
               case "submit":
-                return uU("chat" === FU.kind ? "controller:keyboardSend" : "controller:keyboardDone");
+                return ds("chat" === xs.kind ? "controller:keyboardSend" : "controller:keyboardDone");
               case "close":
                 return "\u2715";
               case "channel":
                 return "\u21c4"
             }
-          })(UU.command),
-          qU = UU => {
-            Pg.editor.pressKey(UU)
+          })(ss.command),
+          Os = ss => {
+            cJ.editor.pressKey(ss)
           };
-        return (0, BU.jsxs)("div", {
-          ref: gU,
-          className: kU()(yF.o, "top" === FU.placement ? "PadKeyboardTop" : "PadKeyboardBottom", {
-            PadKeyboardMultiline: FU.target instanceof HTMLTextAreaElement
+        return (0, ls.jsxs)("div", {
+          ref: Gs,
+          className: as()(Hd.m, "top" === xs.placement ? "PadKeyboardTop" : "PadKeyboardBottom", {
+            PadKeyboardMultiline: xs.target instanceof HTMLTextAreaElement
           }),
           style: {
-            "--pad-keyboard-rows": LU.length,
-            "--pad-keyboard-height": `${FU.maxHeightPx}px`
+            "--pad-keyboard-rows": Vs.length,
+            "--pad-keyboard-height": `${xs.maxHeightPx}px`
           },
-          onPointerDown: Zg,
-          onMouseDown: Sg,
-          children: [(0, BU.jsx)(Qg, {
-            target: FU.target,
-            label: FU.kind ? uU(zg[FU.kind]) : FU.target.placeholder || uU("controller:keyboardTargetText")
-          }), (0, BU.jsx)("div", {
+          onPointerDown: AJ,
+          onMouseDown: CJ,
+          children: [(0, ls.jsx)(aJ, {
+            target: xs.target,
+            label: xs.kind ? ds(yJ[xs.kind]) : xs.target.placeholder || ds("controller:keyboardTargetText")
+          }), (0, ls.jsx)("div", {
             className: "PadKeyboardRows",
-            children: LU.map(((UU, uU) => (0, BU.jsx)("div", {
-              className: kU()("PadKeyboardRow", {
-                PadKeyboardPhraseRow: "phrase" === UU[0].type
+            children: Vs.map(((ss, ds) => (0, ls.jsx)("div", {
+              className: as()("PadKeyboardRow", {
+                PadKeyboardPhraseRow: "phrase" === ss[0].type
               }),
-              children: UU.map(((UU, aU) => {
-                const gU = tU && FU.focus.row === uU && FU.focus.col === aU,
-                  pU = "command" === UU.type ? yg.get(UU.command) : void 0;
-                return (0, BU.jsx)("div", {
+              children: ss.map(((ss, Bs) => {
+                const Gs = fs && xs.focus.row === ds && xs.focus.col === Bs,
+                  Ys = "command" === ss.type ? UJ.get(ss.command) : void 0;
+                return (0, ls.jsx)("div", {
                   className: "PadKeyboardKeySlot",
                   style: {
-                    width: UU.width / eU * 100 + "%"
+                    width: ss.width / Fs * 100 + "%"
                   },
-                  children: (0, BU.jsxs)("div", {
-                    className: kU()("PadKeyboardKey", {
-                      PadKeyboardKeyFocused: gU,
-                      PadKeyboardKeyCommand: "command" === UU.type,
-                      PadKeyboardKeyPhrase: "phrase" === UU.type,
-                      PadKeyboardKeyActive: "command" === UU.type && "shift" === UU.command && "off" !== FU.shift,
-                      PadKeyboardKeySubmit: "command" === UU.type && "submit" === UU.command
+                  children: (0, ls.jsxs)("div", {
+                    className: as()("PadKeyboardKey", {
+                      PadKeyboardKeyFocused: Gs,
+                      PadKeyboardKeyCommand: "command" === ss.type,
+                      PadKeyboardKeyPhrase: "phrase" === ss.type,
+                      PadKeyboardKeyActive: "command" === ss.type && "shift" === ss.command && "off" !== xs.shift,
+                      PadKeyboardKeySubmit: "command" === ss.type && "submit" === ss.command
                     }),
                     role: "button",
                     onClick: () => {
-                      qU({
-                        row: uU,
-                        col: aU
+                      Os({
+                        row: ds,
+                        col: Bs
                       })
                     },
-                    onTouchEnd: UU => {
-                      var FU, tU;
-                      UU.preventDefault(), FU = UU.changedTouches[0], tU = UU.currentTarget.getBoundingClientRect(), FU && FU.clientX >= tU.left && FU.clientX <= tU.right && FU.clientY >= tU.top && FU.clientY <= tU.bottom && qU({
-                        row: uU,
-                        col: aU
+                    onTouchEnd: ss => {
+                      var xs, fs;
+                      ss.preventDefault(), xs = ss.changedTouches[0], fs = ss.currentTarget.getBoundingClientRect(), xs && xs.clientX >= fs.left && xs.clientX <= fs.right && xs.clientY >= fs.top && xs.clientY <= fs.bottom && Os({
+                        row: ds,
+                        col: Bs
                       })
                     },
-                    children: [(0, BU.jsx)("span", {
+                    children: [(0, ls.jsx)("span", {
                       className: "PadKeyboardKeyLabel",
-                      children: bU(UU)
-                    }), tU && pU && (0, BU.jsx)(Ga, {
+                      children: is(ss)
+                    }), fs && Ys && (0, ls.jsx)(bf, {
                       className: "PadKeyboardKeyGlyph",
-                      glyph: (0, AU.k)(pU)
+                      glyph: (0, qs.h)(Ys)
                     })]
                   })
-                }, aU)
+                }, Bs)
               }))
-            }, uU)))
+            }, ds)))
           })]
         })
       },
-      Qg = UU => {
+      aJ = ss => {
         let {
-          target: uU,
-          label: FU
-        } = UU;
-        Jg(uU);
-        const tU = (0, rU.useRef)(null),
-          aU = (0, rU.useRef)(null),
-          gU = uU instanceof HTMLTextAreaElement;
-        (0, rU.useLayoutEffect)((() => {
-          const UU = tU.current,
-            uU = aU.current;
-          gU ? UU.scrollTop = uU.offsetTop - UU.clientHeight / 2 : UU.scrollLeft = uU.offsetLeft - UU.clientWidth / 2
+          target: ds,
+          label: xs
+        } = ss;
+        ZJ(ds);
+        const fs = (0, As.useRef)(null),
+          Bs = (0, As.useRef)(null),
+          Gs = ds instanceof HTMLTextAreaElement;
+        (0, As.useLayoutEffect)((() => {
+          const ss = fs.current,
+            ds = Bs.current;
+          Gs ? ss.scrollTop = ds.offsetTop - ss.clientHeight / 2 : ss.scrollLeft = ds.offsetLeft - ss.clientWidth / 2
         }));
         const {
-          value: pU,
-          start: nU,
-          end: NU
-        } = (0, HU.p)(uU), dU = "password" === uU.type ? "\u2022".repeat(pU.length) : pU;
-        return (0, BU.jsxs)("div", {
+          value: Ys,
+          start: Xs,
+          end: rs
+        } = (0, Ms.q)(ds), Es = "password" === ds.type ? "\u2022".repeat(Ys.length) : Ys;
+        return (0, ls.jsxs)("div", {
           className: "PadKeyboardPreview",
-          children: [(0, BU.jsx)("div", {
+          children: [(0, ls.jsx)("div", {
             className: "PadKeyboardPreviewLabel SmallTextBold",
-            children: FU
-          }), (0, BU.jsxs)("div", {
-            ref: tU,
-            className: kU()("PadKeyboardPreviewText", {
-              PadKeyboardPreviewMultiline: gU
+            children: xs
+          }), (0, ls.jsxs)("div", {
+            ref: fs,
+            className: as()("PadKeyboardPreviewText", {
+              PadKeyboardPreviewMultiline: Gs
             }),
-            children: [(0, BU.jsx)("span", {
-              children: dU.slice(0, nU)
-            }), (0, BU.jsx)("span", {
-              ref: aU,
+            children: [(0, ls.jsx)("span", {
+              children: Es.slice(0, Xs)
+            }), (0, ls.jsx)("span", {
+              ref: Bs,
               className: "PadKeyboardCaret"
-            }), nU !== NU && (0, BU.jsx)("span", {
+            }), Xs !== rs && (0, ls.jsx)("span", {
               className: "PadKeyboardPreviewSelection",
-              children: dU.slice(nU, NU)
-            }), (0, BU.jsx)("span", {
-              children: dU.slice(NU)
-            }), 0 === dU.length && uU.placeholder && uU.placeholder !== FU && (0, BU.jsx)("span", {
+              children: Es.slice(Xs, rs)
+            }), (0, ls.jsx)("span", {
+              children: Es.slice(rs)
+            }), 0 === Es.length && ds.placeholder && ds.placeholder !== xs && (0, ls.jsx)("span", {
               className: "PadKeyboardPreviewPlaceholder",
-              children: uU.placeholder
+              children: ds.placeholder
             })]
           })]
         })
       };
-    var rg = FU(1727),
-      Ig = FU(5429);
-    const kg = function() {
-        for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-        return uU.map(AU.k)
+    var lJ = xs(1704),
+      oJ = xs(5297);
+    const mJ = function() {
+        for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+        return ds.map(qs.h)
       },
-      Bg = (UU, uU) => {
-        const FU = lF(UU);
-        return FU ? [{
-          glyphs: [FU],
-          labelKey: uU
+      IJ = (ss, ds) => {
+        const xs = nd(ss);
+        return xs ? [{
+          glyphs: [xs],
+          labelKey: ds
         }] : []
       },
-      Mg = [".BottomMiddleElements", ".BottomLeftElements > *", ".BottomRightElements > *", ".MiddleTextBottom .MiddleText"],
-      Xg = "--pad-hint-bar-clearance",
-      Rg = "[data-pad-hint-bar-avoid]",
-      fg = UU => {
-        const uU = [];
-        for (const FU of UU)(0, VU.n)(FU) && uU.push(FU.getBoundingClientRect());
-        return uU
+      QJ = [".BottomMiddleElements", ".BottomLeftElements > *", ".BottomRightElements > *", ".MiddleTextBottom .MiddleText"],
+      kJ = "--pad-hint-bar-clearance",
+      PJ = "[data-pad-hint-bar-avoid]",
+      nJ = ss => {
+        const ds = [];
+        for (const xs of ss)(0, sj.p)(xs) && ds.push(xs.getBoundingClientRect());
+        return ds
       },
-      lg = UU => {
-        if (!UU) return null;
-        const uU = ot(),
-          FU = uU ? fg(((UU, uU) => {
-            const FU = UU.closest(Rg);
-            return FU ? [FU] : ("popup" === uU ? document : UU).querySelectorAll(Rg)
-          })(uU.root, uU.layer.kind)) : [],
-          tU = !uU || uU.root.hasAttribute("data-pad-shows-hud");
-        if (((0, Ig.g)(null === uU || void 0 === uU ? void 0 : uU.layer.kind, (0, Ig.j)()) || tU) && FU.push(...fg(document.querySelectorAll(Mg.join(",")))), 0 === FU.length) return null;
+      MJ = ss => {
+        if (!ss) return null;
+        const ds = Kx(),
+          xs = ds ? nJ(((ss, ds) => {
+            const xs = ss.closest(PJ);
+            return xs ? [xs] : ("popup" === ds ? document : ss).querySelectorAll(PJ)
+          })(ds.root, ds.layer.kind)) : [],
+          fs = !ds || ds.root.hasAttribute("data-pad-shows-hud");
+        if (((0, oJ.h)(null === ds || void 0 === ds ? void 0 : ds.layer.kind, (0, oJ.j)()) || fs) && xs.push(...nJ(document.querySelectorAll(QJ.join(",")))), 0 === xs.length) return null;
         const {
-          width: aU,
-          height: gU
-        } = UU.getBoundingClientRect(), pU = window.innerHeight - 8, nU = (0, Ig.o)(pU, {
-          width: aU,
-          height: gU
-        }, window.innerWidth / 2, FU, 8);
-        return nU === pU ? null : Math.round(window.innerHeight - nU)
+          width: Bs,
+          height: Gs
+        } = ss.getBoundingClientRect(), Ys = window.innerHeight - 8, Xs = (0, oJ.m)(Ys, {
+          width: Bs,
+          height: Gs
+        }, window.innerWidth / 2, xs, 8);
+        return Xs === Ys ? null : Math.round(window.innerHeight - Xs)
       },
-      Og = UU => {
-        const uU = document.documentElement.style,
-          FU = UU ? `${Math.round(window.innerHeight-UU.getBoundingClientRect().top)}px` : "";
-        uU.getPropertyValue(Xg) !== FU && (FU ? uU.setProperty(Xg, FU) : uU.removeProperty(Xg))
+      tJ = ss => {
+        const ds = document.documentElement.style,
+          xs = ss ? `${Math.round(window.innerHeight-ss.getBoundingClientRect().top)}px` : "";
+        ds.getPropertyValue(kJ) !== xs && (xs ? ds.setProperty(kJ, xs) : ds.removeProperty(kJ))
       },
-      Tg = () => {
+      hJ = () => {
         const {
-          t: UU
-        } = (0, aU.C)(), {
-          hideButtonHints: uU
-        } = (0, WU.q)(), FU = (0, KU.w)(), [tU, gU] = (0, rU.useState)(!1), [pU, dU] = (0, rU.useState)([]), [LU, eU] = (0, rU.useState)(null), bU = (0, rU.useRef)(null), qU = (0, rU.useRef)(null);
-        (0, ba.d)(qg.d, (UU => {
-          gU(UU)
-        })), (0, ba.d)(Ig.n, (() => {
-          var UU;
-          null === (UU = qU.current) || void 0 === UU || UU.call(qU)
+          t: ss
+        } = (0, Bs.I)(), {
+          hideButtonHints: ds
+        } = (0, Ks.q)(), xs = (0, ws.z)(), [fs, Gs] = (0, As.useState)(!1), [Ys, Es] = (0, As.useState)([]), [Vs, Fs] = (0, As.useState)(null), is = (0, As.useRef)(null), Os = (0, As.useRef)(null);
+        (0, pf.e)(gJ.c, (ss => {
+          Gs(ss)
+        })), (0, pf.e)(oJ.l, (() => {
+          var ss;
+          null === (ss = Os.current) || void 0 === ss || ss.call(Os)
         }));
-        const CU = FU && !uU && !tU;
-        return (0, rU.useEffect)((() => {
-          if (!CU) return;
-          let UU = null;
-          const uU = () => {
-            const uU = (() => {
-                var UU;
-                const uU = oU.b.getActiveConsumerName(),
-                  FU = (0, Ig.e)();
-                if (FU) {
-                  const UU = (0, AU.k)(FU),
-                    uU = "emoteWheel" === FU && "wheel" === (0, WU.i)().emoteButton || !(0, xU.O)(oU.b.getLastFrame().values, UU) ? {
-                      glyphs: kg("menuConfirm"),
+        const ps = xs && !ds && !fs;
+        return (0, As.useEffect)((() => {
+          if (!ps) return;
+          let ss = null;
+          const ds = () => {
+            const ds = (() => {
+                var ss;
+                const ds = Ns.d.getActiveConsumerName(),
+                  xs = (0, oJ.f)();
+                if (xs) {
+                  const ss = (0, qs.h)(xs),
+                    ds = "emoteWheel" === xs && "wheel" === (0, Ks.l)().emoteButton || !(0, Ls.J)(Ns.d.getLastFrame().values, ss) ? {
+                      glyphs: mJ("menuConfirm"),
                       labelKey: "controller:menusSelect"
                     } : {
-                      glyphs: [UU],
+                      glyphs: [ss],
                       labelKey: "controller:wheelReleaseToPick"
                     };
                   return [{
-                    glyphs: [(0, AU.w)(UU)],
+                    glyphs: [(0, qs.y)(ss)],
                     labelKey: "controller:wheelChoose"
-                  }, uU, {
-                    glyphs: kg("menuBack"),
+                  }, ds, {
+                    glyphs: mJ("menuBack"),
                     labelKey: "controller:wheelClose"
                   }]
                 }
-                const tU = ot();
-                if (!tU || "focus" !== uU && "cursor" !== uU) return (0, Ig.b)(AU.k);
-                const aU = [],
-                  gU = {
-                    glyphs: kg("menuBack"),
+                const fs = Kx();
+                if (!fs || "focus" !== ds && "cursor" !== ds) return (0, oJ.e)(qs.h);
+                const Bs = [],
+                  Gs = {
+                    glyphs: mJ("menuBack"),
                     labelKey: "controller:menusBack"
                   },
-                  pU = (0, lU.B)(tU.root),
-                  nU = pU ? !(0, VU.s)(pU) : Boolean(tU.layer.close),
-                  dU = !pU && tU.layer.closeLabelKey ? tU.layer.closeLabelKey : gU.labelKey,
-                  KU = nU ? [{
-                    ...gU,
-                    labelKey: dU
+                  Ys = (0, ks.w)(fs.root),
+                  Xs = Ys ? !(0, sj.w)(Ys) : Boolean(fs.layer.close),
+                  Es = !Ys && fs.layer.closeLabelKey ? fs.layer.closeLabelKey : Gs.labelKey,
+                  ws = Xs ? [{
+                    ...Gs,
+                    labelKey: Es
                   }] : [],
-                  LU = JF(tU.layer.kind) ? [{
-                    glyphs: kg("chat"),
+                  Vs = Td(fs.layer.kind) ? [{
+                    glyphs: mJ("chat"),
                     labelKey: "controller:menusQuickChat"
                   }] : [];
-                if ("cursor" === uU) return aU.push({
-                  glyphs: kg("menuConfirm"),
+                if ("cursor" === ds) return Bs.push({
+                  glyphs: mJ("menuConfirm"),
                   labelKey: "controller:menusClick"
-                }), aU.push({
-                  glyphs: kg("menuSecondary"),
+                }), Bs.push({
+                  glyphs: mJ("menuSecondary"),
                   labelKey: "controller:menusRightClick"
-                }), aU.push(...KU), aU.push(...LU), aU.push({
+                }), Bs.push(...ws), Bs.push(...Vs), Bs.push({
                   glyphs: ["RightStick"],
                   labelKey: "controller:menusScroll"
-                }), Et() && aU.push({
-                  glyphs: kg("menuToggleCursor"),
+                }), cx() && Bs.push({
+                  glyphs: mJ("menuToggleCursor"),
                   labelKey: "controller:menusFocusMode"
-                }), aU;
-                const eU = Ua.getFocused();
-                eU && (0, St.d)(eU) ? aU.push({
+                }), Bs;
+                const Fs = xf.getFocused();
+                Fs && (0, yx.c)(Fs) ? Bs.push({
                   glyphs: ["Left", "Right"],
                   labelKey: "controller:menusAdjust"
-                }) : eU && (0, lU.H)(eU) ? aU.push({
+                }) : Fs && (0, ks.F)(Fs) ? Bs.push({
                   glyphs: [],
                   labelKey: "controller:menusUseMouse"
-                }) : aU.push({
-                  glyphs: kg("menuConfirm"),
+                }) : Bs.push({
+                  glyphs: mJ("menuConfirm"),
                   labelKey: "controller:menusSelect"
                 });
-                const bU = eU ? null === (UU = WF(eU)) || void 0 === UU ? void 0 : UU.dataset.padSecondary : void 0;
-                bU && aU.push({
-                  glyphs: kg("menuSecondary"),
-                  labelKey: bU
-                }), aU.push(...null !== eU && void 0 !== eU && eU.closest("[data-pad-friends-column]") ? [gU] : KU), aU.push(...LU);
-                const qU = "home" === tU.layer.kind;
-                HF(tU.root) || !rF(tU.root) && !mF(tU) ? qU && aU.push({
-                  glyphs: kg("menuTabPrevious", "menuTabNext"),
+                const is = Fs ? null === (ss = Kd(Fs)) || void 0 === ss ? void 0 : ss.dataset.padSecondary : void 0;
+                is && Bs.push({
+                  glyphs: mJ("menuSecondary"),
+                  labelKey: is
+                }), Bs.push(...null !== Fs && void 0 !== Fs && Fs.closest("[data-pad-friends-column]") ? [Gs] : ws), Bs.push(...Vs);
+                const Os = "home" === fs.layer.kind;
+                hd(fs.root) || !zd(fs.root) && !Dd(fs) ? Os && Bs.push({
+                  glyphs: mJ("menuTabPrevious", "menuTabNext"),
                   labelKey: "controller:menusRows"
-                }) : aU.push({
-                  glyphs: kg("menuTabPrevious", "menuTabNext"),
+                }) : Bs.push({
+                  glyphs: mJ("menuTabPrevious", "menuTabNext"),
                   labelKey: "controller:menusTabs"
-                }), qU && (aU.push(...Bg("inventory", "controller:menusFriends")), bU || aU.push({
-                  glyphs: kg("menuSecondary"),
+                }), Os && (Bs.push(...IJ("inventory", "controller:menusFriends")), is || Bs.push({
+                  glyphs: mJ("menuSecondary"),
                   labelKey: "controller:menusSearch"
-                }), aU.push(...Bg("pause", "controller:menusSettings")), aU.push(...Bg("leaderboard", "controller:menusNotifications")));
-                const CU = NU.d.get("openEverythingMenuName");
-                return "inGame" === NU.d.get("gameState") && "popup" !== tU.layer.kind && null !== CU && ((0, NF.j)(CU) ? aU.push(...Bg("leaderboard", "controller:menusClose")) : CU !== nF.q.LOBBY_LEADERBOARD && aU.push(...Bg("leaderboard", "controller:menusLobby"))), aU.push({
-                  glyphs: kg("menuToggleCursor"),
+                }), Bs.push(...IJ("pause", "controller:menusSettings")), Bs.push(...IJ("leaderboard", "controller:menusNotifications")));
+                const ps = rs.c.get("openEverythingMenuName");
+                return "inGame" === rs.c.get("gameState") && "popup" !== fs.layer.kind && null !== ps && ((0, rd.m)(ps) ? Bs.push(...IJ("leaderboard", "controller:menusClose")) : ps !== Xd.u.LOBBY_LEADERBOARD && Bs.push(...IJ("leaderboard", "controller:menusLobby"))), Bs.push({
+                  glyphs: mJ("menuToggleCursor"),
                   labelKey: "controller:menusCursorMode"
-                }), aU
+                }), Bs
               })(),
-              FU = lg(bU.current),
-              tU = ((UU, uU) => `${UU.map((UU=>`${UU.glyphs.join("+")}:${UU.labelKey}`)).join("|")}@${uU}`)(uU, FU);
-            tU !== UU && (UU = tU, (0, nU.unstable_batchedUpdates)((() => {
-              dU(uU), eU(FU)
-            }))), Og(bU.current)
+              xs = MJ(is.current),
+              fs = ((ss, ds) => `${ss.map((ss=>`${ss.glyphs.join("+")}:${ss.labelKey}`)).join("|")}@${ds}`)(ds, xs);
+            fs !== ss && (ss = fs, (0, Xs.unstable_batchedUpdates)((() => {
+              Es(ds), Fs(xs)
+            }))), tJ(is.current)
           };
-          uU(), qU.current = uU;
-          const FU = requestAnimationFrame(uU),
-            tU = setInterval(uU, 150);
+          ds(), Os.current = ds;
+          const xs = requestAnimationFrame(ds),
+            fs = setInterval(ds, 150);
           return () => {
-            qU.current = null, cancelAnimationFrame(FU), clearInterval(tU), Og(null)
+            Os.current = null, cancelAnimationFrame(xs), clearInterval(fs), tJ(null)
           }
-        }), [CU]), (0, rU.useLayoutEffect)((() => {
-          if (!CU) return;
-          if (0 === pU.length) return void Og(null);
-          const UU = lg(bU.current);
-          UU === LU ? Og(bU.current) : eU(UU)
-        }), [CU, pU, LU]), CU && 0 !== pU.length ? (0, BU.jsx)("div", {
-          ref: bU,
+        }), [ps]), (0, As.useLayoutEffect)((() => {
+          if (!ps) return;
+          if (0 === Ys.length) return void tJ(null);
+          const ss = MJ(is.current);
+          ss === Vs ? tJ(is.current) : Fs(ss)
+        }), [ps, Ys, Vs]), ps && 0 !== Ys.length ? (0, ls.jsx)("div", {
+          ref: is,
           className: "PadButtonHintBar SmallTextBold",
-          style: null === LU ? void 0 : {
-            bottom: LU
+          style: null === Vs ? void 0 : {
+            bottom: Vs
           },
           "aria-hidden": !0,
-          children: pU.map((uU => (0, BU.jsxs)("div", {
+          children: Ys.map((ds => (0, ls.jsxs)("div", {
             className: "PadButtonHint",
-            children: [uU.glyphs.map((UU => (0, BU.jsx)(Ga, {
-              glyph: UU,
+            children: [ds.glyphs.map((ss => (0, ls.jsx)(bf, {
+              glyph: ss,
               className: "PadButtonHintGlyph"
-            }, UU))), (0, BU.jsx)("span", {
-              children: UU(uU.labelKey)
+            }, ss))), (0, ls.jsx)("span", {
+              children: ss(ds.labelKey)
             })]
-          }, uU.labelKey)))
+          }, ds.labelKey)))
         }) : null
       };
-    var Hg = FU(2163);
-    const mg = [VU.c, "label", "[data-pad-slider]"].join(","),
-      wg = "data-pad-cursor-probe",
-      Yg = UU => {
-        var uU;
-        const FU = (UU => {
-          const uU = [];
-          for (let tU = UU; tU && tU !== document.body && tU !== document.documentElement && (uU.push(tU), !(uU.length > 8)); tU = tU.parentElement);
-          const FU = document.documentElement.classList.contains(KU.q) ? uU[uU.length - 1] : void 0;
-          null === FU || void 0 === FU || FU.setAttribute(wg, "");
+    var DJ = xs(2106);
+    const sB = [sj.b, "label", "[data-pad-slider]"].join(","),
+      jB = "data-pad-cursor-probe",
+      dB = ss => {
+        var ds;
+        const xs = (ss => {
+          const ds = [];
+          for (let fs = ss; fs && fs !== document.body && fs !== document.documentElement && (ds.push(fs), !(ds.length > 8)); fs = fs.parentElement);
+          const xs = document.documentElement.classList.contains(ws.s) ? ds[ds.length - 1] : void 0;
+          null === xs || void 0 === xs || xs.setAttribute(jB, "");
           try {
-            return uU.map((UU => ({
-              element: UU,
-              cursor: getComputedStyle(UU).cursor
+            return ds.map((ss => ({
+              element: ss,
+              cursor: getComputedStyle(ss).cursor
             })))
           } finally {
-            null === FU || void 0 === FU || FU.removeAttribute(wg)
+            null === xs || void 0 === xs || xs.removeAttribute(jB)
           }
-        })(UU);
-        if ("pointer" !== (null === (uU = FU[0]) || void 0 === uU ? void 0 : uU.cursor)) return null;
-        let tU = 0;
-        for (; tU + 1 < FU.length && "pointer" === FU[tU + 1].cursor;) tU++;
-        return FU[tU].element
+        })(ss);
+        if ("pointer" !== (null === (ds = xs[0]) || void 0 === ds ? void 0 : ds.cursor)) return null;
+        let fs = 0;
+        for (; fs + 1 < xs.length && "pointer" === xs[fs + 1].cursor;) fs++;
+        return xs[fs].element
       },
-      Vg = (UU, uU, FU, tU) => {
-        const aU = tU.root.contains(UU) ? tU.root : null;
-        for (let gU = UU; gU && gU !== document.body && gU !== document.documentElement; gU = gU.parentElement) {
-          if (gU instanceof HTMLElement && EU(gU, uU) && SU(gU, uU, FU)) return gU;
-          if (gU === aU) break
+      xB = (ss, ds, xs, fs) => {
+        const Bs = fs.root.contains(ss) ? fs.root : null;
+        for (let Gs = ss; Gs && Gs !== document.body && Gs !== document.documentElement; Gs = Gs.parentElement) {
+          if (Gs instanceof HTMLElement && Ws(Gs, ds) && Ts(Gs, ds, xs)) return Gs;
+          if (Gs === Bs) break
         }
-        return "home" === tU.layer.kind || "gamePage" === tU.layer.kind ? ((UU, uU) => {
-          const FU = document.scrollingElement;
-          return FU instanceof HTMLElement && ![document.documentElement, document.body].some((uU => {
-            const FU = getComputedStyle(uU),
-              tU = "y" === UU ? FU.overflowY : FU.overflowX;
-            return "hidden" === tU || "clip" === tU
-          })) && SU(FU, UU, uU) ? FU : null
-        })(uU, FU) : null
+        return "home" === fs.layer.kind || "gamePage" === fs.layer.kind ? ((ss, ds) => {
+          const xs = document.scrollingElement;
+          return xs instanceof HTMLElement && ![document.documentElement, document.body].some((ds => {
+            const xs = getComputedStyle(ds),
+              fs = "y" === ss ? xs.overflowY : xs.overflowX;
+            return "hidden" === fs || "clip" === fs
+          })) && Ts(xs, ss, ds) ? xs : null
+        })(ds, xs) : null
       };
-    const Dg = new class {
+    const fB = new class {
         constructor() {
           this.state = {
             x: 0,
             y: 0,
             speedRamp: 0
-          }, this.hasPosition = !1, this.active = !1, this.hidden = !1, this.hit = null, this.interactive = null, this.magnet = null, this.lastHitTestMs = -1 / 0, this.press = null, this.draggedSlider = null, this.repeatStop = null, this.repeatKey = null, this.repeated = !1, this.confirmRepeat = (0, LU.b)(xU.y), this.secondaryArmed = !1, this.scrollRemainder = {
+          }, this.hasPosition = !1, this.active = !1, this.hidden = !1, this.hit = null, this.interactive = null, this.magnet = null, this.lastHitTestMs = -1 / 0, this.press = null, this.draggedSlider = null, this.repeatStop = null, this.repeatKey = null, this.repeated = !1, this.confirmRepeat = (0, Vs.d)(Ls.s), this.secondaryArmed = !1, this.scrollRemainder = {
             x: 0,
             y: 0
           }, this.layerRoot = null, this.layerOrder = 0, this.layerPoints = new WeakMap, this.page = null, this.pendingPageStart = null
         }
         install() {
-          const UU = oU.b.register({
+          const ss = Ns.d.register({
               name: "cursor",
-              isActive: () => "cursor" === yt(),
-              onFrame: UU => {
-                this.onFrame(UU)
+              isActive: () => "cursor" === Hx(),
+              onFrame: ss => {
+                this.onFrame(ss)
               },
               onDeactivate: () => {
                 this.deactivate()
               },
-              wakePressActs: UU => (0, oU.f)(UU) || UU === (0, AU.k)("menuConfirm") && (0, lU.L)((0, KU.e)())
+              wakePressActs: ss => (0, Ns.f)(ss) || ss === (0, qs.h)("menuConfirm") && (0, ks.J)((0, ws.e)())
             }),
-            uU = (0, Ft.k)((UU => {
-              const uU = UU.getRoot();
-              uU && this.layerPoints.delete(uU), uU === this.layerRoot && (this.layerRoot = null)
+            ds = (0, Bx.j)((ss => {
+              const ds = ss.getRoot();
+              ds && this.layerPoints.delete(ds), ds === this.layerRoot && (this.layerRoot = null)
             })),
-            FU = dU.h.subscribe("appManagerUpdated|activeInputDevice", (UU => {
-              "gamepad" !== UU && this.active && !this.hidden && this.hide()
+            xs = Es.k.subscribe("appManagerUpdated|activeInputDevice", (ss => {
+              "gamepad" !== ss && this.active && !this.hidden && this.hide()
             }));
           return () => {
-            UU(), uU(), dU.h.unsubscribe(FU), this.deactivate()
+            ss(), ds(), Es.k.unsubscribe(xs), this.deactivate()
           }
         }
         getHighlighted() {
           return this.isVisible() ? this.interactive : null
         }
         isVisible() {
-          return this.active && !this.hidden && (0, KU.j)()
+          return this.active && !this.hidden && (0, ws.m)()
         }
         getPoint() {
           return {
@@ -4954,20 +4951,20 @@ export const modules = {
           }
         }
         hide() {
-          this.hidden = !0, this.cancelPress(), this.secondaryArmed = !1, this.clearHover(), this.ao()
+          this.hidden = !0, this.cancelPress(), this.secondaryArmed = !1, this.clearHover(), this.EE()
         }
-        activate(UU) {
+        activate(ss) {
           this.active = !0, this.hidden = !1;
-          const uU = Gt();
-          !uU || uU.root && uU.root !== UU.root ? this.jumpTo(this.hasPosition ? this.getPoint() : {
+          const ds = Sx();
+          !ds || ds.root && ds.root !== ss.root ? this.jumpTo(this.hasPosition ? this.getPoint() : {
             x: window.innerWidth / 2,
             y: window.innerHeight / 2
-          }) : (this.setLayer(UU), this.jumpTo(uU.point))
+          }) : (this.setLayer(ss), this.jumpTo(ds.point))
         }
-        jumpTo(UU) {
+        jumpTo(ss) {
           this.state = {
-            x: UU.x,
-            y: UU.y,
+            x: ss.x,
+            y: ss.y,
             speedRamp: 0
           }, this.hasPosition = !0, this.lastHitTestMs = -1 / 0
         }
@@ -4975,306 +4972,306 @@ export const modules = {
           this.active && (this.active = !1, this.page = null, this.pendingPageStart = null, this.cancelPress(), this.clearHover(), this.draggedSlider = null, this.secondaryArmed = !1, this.scrollRemainder = {
             x: 0,
             y: 0
-          }, this.ao())
+          }, this.EE())
         }
-        onFrame(UU) {
-          const uU = ot();
-          if (!uU) return;
-          if (this.active || this.activate(uU), this.followPage(uU)) return;
-          this.followLayer(uU);
-          const FU = UU.wokeDevice ? (0, KU.e)() : null;
-          if (FU && this.jumpTo(FU), !(0, KU.j)()) return void this.hide();
-          const tU = (0, AU.k)("menuToggleCursor");
-          if (UU.wasPressed(tU)) return oU.b.consumeButton(tU), void st(this.getHandoff(null));
-          if (this.handBackToFocus(UU)) return;
-          const aU = (0, AU.k)("menuConfirm"),
-            gU = (0, AU.k)("menuSecondary");
-          if (UU.wasPressed((0, AU.k)("menuBack"))) return (0, lU.m)(uU.root) || (0, lU.h)(uU.root) || Wt(), void this.ao();
-          if (VF(null, UU, uU)) return UU.wasReleased(aU) && this.press && (this.updateHit(!1), this.updateConfirm(UU, aU)), void this.ao();
+        onFrame(ss) {
+          const ds = Kx();
+          if (!ds) return;
+          if (this.active || this.activate(ds), this.followPage(ds)) return;
+          this.followLayer(ds);
+          const xs = ss.wokeDevice ? (0, ws.e)() : null;
+          if (xs && this.jumpTo(xs), !(0, ws.m)()) return void this.hide();
+          const fs = (0, qs.h)("menuToggleCursor");
+          if (ss.wasPressed(fs)) return Ns.d.consumeButton(fs), void Rx(this.getHandoff(null));
+          if (this.handBackToFocus(ss)) return;
+          const Bs = (0, qs.h)("menuConfirm"),
+            Gs = (0, qs.h)("menuSecondary");
+          if (ss.wasPressed((0, qs.h)("menuBack"))) return (0, ks.l)(ds.root) || (0, ks.g)(ds.root) || wx(), void this.EE();
+          if (dx(null, ss, ds)) return ss.wasReleased(Bs) && this.press && (this.updateHit(!1), this.updateConfirm(ss, Bs)), void this.EE();
           if (document.pointerLockElement) return void this.hide();
-          const pU = ct() ? {
+          const Ys = vx() ? {
               x: 0,
               y: 0
-            } : (UU => {
-              const uU = (UU, uU) => (UU ? 1 : 0) - (uU ? 1 : 0);
+            } : (ss => {
+              const ds = (ss, ds) => (ss ? 1 : 0) - (ds ? 1 : 0);
               return {
-                x: uU(UU.isHeld("Right"), UU.isHeld("Left")),
-                y: uU(UU.isHeld("Down"), UU.isHeld("Up"))
+                x: ds(ss.isHeld("Right"), ss.isHeld("Left")),
+                y: ds(ss.isHeld("Down"), ss.isHeld("Up"))
               }
-            })(UU),
-            nU = (0, WU.i)().moveDeadzone,
-            NU = ((UU, uU) => {
-              const FU = (0, xU.n)(UU, vU(uU));
-              return Math.hypot(FU.x, FU.y)
-            })(UU.leftStick, nU) > 0 || 0 !== pU.x || 0 !== pU.y;
+            })(ss),
+            Xs = (0, Ks.l)().moveDeadzone,
+            rs = ((ss, ds) => {
+              const xs = (0, Ls.i)(ss, us(ds));
+              return Math.hypot(xs.x, xs.y)
+            })(ss.leftStick, Xs) > 0 || 0 !== Ys.x || 0 !== Ys.y;
           if (this.hidden) {
-            const uU = UU.wasPressed(aU),
-              FU = UU.wasPressed(gU);
-            if (!NU && !GU(UU.rightStick) && !uU && !FU && !UU.wokeDevice) return void this.ao();
-            if (this.hidden = !1, this.updateHit(!1), uU || FU) return uU && (this.press = {
+            const ds = ss.wasPressed(Bs),
+              xs = ss.wasPressed(Gs);
+            if (!rs && !Rs(ss.rightStick) && !ds && !xs && !ss.wokeDevice) return void this.EE();
+            if (this.hidden = !1, this.updateHit(!1), ds || xs) return ds && (this.press = {
               kind: "ignored"
-            }, UU.wokeDevice && this.beginRepeat()), this.secondaryArmed = !1, void this.ao()
+            }, ss.wokeDevice && this.beginRepeat()), this.secondaryArmed = !1, void this.EE()
           }
-          this.movePendingPageStart(NU);
-          const dU = this.getPoint();
-          this.state = sU(this.state, {
-            stick: UU.leftStick,
-            moveDeadzone: nU,
-            dpad: pU,
-            dtMs: UU.dtMs,
-            cursorSpeedPercent: (0, WU.i)().cursorSpeed,
+          this.movePendingPageStart(rs);
+          const Es = this.getPoint();
+          this.state = es(this.state, {
+            stick: ss.leftStick,
+            moveDeadzone: Xs,
+            dpad: Ys,
+            dtMs: ss.dtMs,
+            cursorSpeedPercent: (0, Ks.l)().cursorSpeed,
             viewport: {
               width: window.innerWidth,
               height: window.innerHeight
             },
             context: this.getAssistContext()
           });
-          const LU = this.state.x !== dU.x || this.state.y !== dU.y,
-            eU = [aU, gU].some((uU => UU.wasPressed(uU) || UU.wasReleased(uU)));
-          (LU || eU || performance.now() - this.lastHitTestMs >= 100) && this.updateHit(LU), this.updateConfirm(UU, aU), this.updateSecondary(UU, gU), this.updateScroll(UU, uU), this.ao()
+          const Vs = this.state.x !== Es.x || this.state.y !== Es.y,
+            Fs = [Bs, Gs].some((ds => ss.wasPressed(ds) || ss.wasReleased(ds)));
+          (Vs || Fs || performance.now() - this.lastHitTestMs >= 100) && this.updateHit(Vs), this.updateConfirm(ss, Bs), this.updateSecondary(ss, Gs), this.updateScroll(ss, ds), this.EE()
         }
-        followPage(UU) {
-          const uU = "home" === UU.layer.kind || "gamePage" === UU.layer.kind,
-            FU = this.page;
-          if (this.page = uU ? {
-              key: (0, Ft.r)(UU.layer),
-              root: UU.root
-            } : null, !this.page || !FU || FU.root !== UU.root || FU.key === this.page.key) return !1;
-          if (this.cancelPress(), this.secondaryArmed = !1, this.setLayer(UU), "hybrid" === it()) return qt = null, et = null, Ct.lock(), !0;
+        followPage(ss) {
+          const ds = "home" === ss.layer.kind || "gamePage" === ss.layer.kind,
+            xs = this.page;
+          if (this.page = ds ? {
+              key: (0, Bx.p)(ss.layer),
+              root: ss.root
+            } : null, !this.page || !xs || xs.root !== ss.root || xs.key === this.page.key) return !1;
+          if (this.cancelPress(), this.secondaryArmed = !1, this.setLayer(ss), "hybrid" === ex()) return px = null, ix = null, ux.lock(), !0;
           const {
-            key: tU
+            key: fs
           } = this.page;
           return this.pendingPageStart = {
-            root: UU.root,
-            key: tU,
-            returning: Ua.notePageEnteredByCursor(tU),
+            root: ss.root,
+            key: fs,
+            returning: xf.notePageEnteredByCursor(fs),
             enteredAtMs: performance.now()
           }, !1
         }
-        movePendingPageStart(UU) {
-          const uU = this.pendingPageStart;
-          if (!uU) return;
-          if (UU || uU.root !== this.layerRoot) return void(this.pendingPageStart = null);
-          const FU = uU.returning ? Ua.recallStop(uU.root, uU.key) : null;
-          if (!FU && uU.returning && performance.now() - uU.enteredAtMs < 1e3) return;
-          const tU = null !== FU && void 0 !== FU ? FU : Ua.pickInitial(uU.root, {
+        movePendingPageStart(ss) {
+          const ds = this.pendingPageStart;
+          if (!ds) return;
+          if (ss || ds.root !== this.layerRoot) return void(this.pendingPageStart = null);
+          const xs = ds.returning ? xf.recallStop(ds.root, ds.key) : null;
+          if (!xs && ds.returning && performance.now() - ds.enteredAtMs < 1e3) return;
+          const fs = null !== xs && void 0 !== xs ? xs : xf.pickInitial(ds.root, {
             includeDisabled: !0,
             waitForContent: !0,
-            enteredAtMs: uU.enteredAtMs
+            enteredAtMs: ds.enteredAtMs
           });
-          tU && (this.pendingPageStart = null, this.jumpTo((0, lU.D)(tU)))
+          fs && (this.pendingPageStart = null, this.jumpTo((0, ks.z)(fs)))
         }
-        setLayer(UU) {
-          this.layerRoot = UU.root, this.layerOrder = UU.order
+        setLayer(ss) {
+          this.layerRoot = ss.root, this.layerOrder = ss.order
         }
-        followLayer(UU) {
-          var uU;
-          if (UU.root === this.layerRoot) return;
-          null !== (uU = this.layerRoot) && void 0 !== uU && uU.isConnected && this.layerPoints.set(this.layerRoot, this.getPoint()), this.cancelPress(), this.draggedSlider = null, this.secondaryArmed = !1;
-          const FU = this.layerPoints.get(UU.root),
-            tU = FU && UU.order <= this.layerOrder ? FU : Ua.getLayerStartPoint(UU.root);
-          this.setLayer(UU), this.jumpTo(tU)
+        followLayer(ss) {
+          var ds;
+          if (ss.root === this.layerRoot) return;
+          null !== (ds = this.layerRoot) && void 0 !== ds && ds.isConnected && this.layerPoints.set(this.layerRoot, this.getPoint()), this.cancelPress(), this.draggedSlider = null, this.secondaryArmed = !1;
+          const xs = this.layerPoints.get(ss.root),
+            fs = xs && ss.order <= this.layerOrder ? xs : xf.getLayerStartPoint(ss.root);
+          this.setLayer(ss), this.jumpTo(fs)
         }
-        getHandoff(UU) {
-          var uU;
+        getHandoff(ss) {
+          var ds;
           return {
             point: this.getPoint(),
-            element: null !== (uU = this.interactive) && void 0 !== uU ? uU : this.findDraggedSliderNearby(),
-            direction: UU
+            element: null !== (ds = this.interactive) && void 0 !== ds ? ds : this.findDraggedSliderNearby(),
+            direction: ss
           }
         }
         findDraggedSliderNearby() {
-          const UU = this.draggedSlider;
-          if (null === UU || void 0 === UU || !UU.isConnected) return null;
-          const uU = UU.getBoundingClientRect(),
+          const ss = this.draggedSlider;
+          if (null === ss || void 0 === ss || !ss.isConnected) return null;
+          const ds = ss.getBoundingClientRect(),
             {
-              y: FU
+              y: xs
             } = this.getPoint();
-          return FU >= uU.top - 40 && FU <= uU.bottom + 40 ? UU : null
+          return xs >= ds.top - 40 && xs <= ds.bottom + 40 ? ss : null
         }
-        handBackToFocus(UU) {
-          if (!ct()) return !1;
-          const uU = xU.H.find((uU => UU.wasPressed(uU)));
-          return !!uU && (FU = this.getHandoff(uU), qt = xt(FU), et = null, Ct.lock(), oU.b.handOffHeldInput(), !0);
-          var FU
+        handBackToFocus(ss) {
+          if (!vx()) return !1;
+          const ds = Ls.A.find((ds => ss.wasPressed(ds)));
+          return !!ds && (xs = this.getHandoff(ds), px = Vx(xs), ix = null, ux.lock(), Ns.d.handOffHeldInput(), !0);
+          var xs
         }
         getAssistContext() {
-          const UU = this.interactive;
-          if (null === UU || void 0 === UU || !UU.isConnected) return {
+          const ss = this.interactive;
+          if (null === ss || void 0 === ss || !ss.isConnected) return {
             overInteractive: !1,
             magnetTarget: null
           };
-          const uU = UU.getBoundingClientRect();
-          if (uU.width > .4 * window.innerWidth || uU.height > .4 * window.innerHeight) return {
+          const ds = ss.getBoundingClientRect();
+          if (ds.width > .4 * window.innerWidth || ds.height > .4 * window.innerHeight) return {
             overInteractive: !1,
             magnetTarget: null
           };
-          const FU = (0, WU.i)().cursorMagnetism && !(0, Hg.e)(UU) && !UU.closest("[data-pad-slider]"),
-            tU = this.magnet && this.magnet !== UU && this.magnet.isConnected ? this.magnet.getBoundingClientRect() : uU;
+          const xs = (0, Ks.l)().cursorMagnetism && !(0, DJ.c)(ss) && !ss.closest("[data-pad-slider]"),
+            fs = this.magnet && this.magnet !== ss && this.magnet.isConnected ? this.magnet.getBoundingClientRect() : ds;
           return {
             overInteractive: !0,
-            magnetTarget: FU ? {
-              x: tU.left + tU.width / 2,
-              y: tU.top + tU.height / 2
+            magnetTarget: xs ? {
+              x: fs.left + fs.width / 2,
+              y: fs.top + fs.height / 2
             } : null
           }
         }
-        updateHit(UU) {
+        updateHit(ss) {
           this.lastHitTestMs = performance.now();
-          const uU = this.getPoint(),
-            FU = document.elementFromPoint(uU.x, uU.y),
-            tU = FU && !(0, bU.o)(FU) && (UU => {
-              var uU;
-              const FU = ot();
-              return !(FU && !FU.root.contains(UU) && !UU.closest(".tooltip-container")) || !(null !== (uU = document.getElementById("root")) && void 0 !== uU && uU.contains(UU))
-            })(FU) ? FU : null;
-          if (tU !== this.hit) return (0, lU.s)(this.hit, tU, uU), this.hit = tU, void this.setInteractive(tU ? (UU => {
-            const uU = UU.closest(mg);
-            if (uU) {
-              var FU, tU;
-              const UU = null !== (FU = null === (tU = uU.parentElement) || void 0 === tU ? void 0 : tU.closest("[data-pad-focusable]")) && void 0 !== FU ? FU : uU;
-              return (0, VU.s)(UU) ? {
+          const ds = this.getPoint(),
+            xs = document.elementFromPoint(ds.x, ds.y),
+            fs = xs && !(0, is.s)(xs) && (ss => {
+              var ds;
+              const xs = Kx();
+              return !(xs && !xs.root.contains(ss) && !ss.closest(".tooltip-container")) || !(null !== (ds = document.getElementById("root")) && void 0 !== ds && ds.contains(ss))
+            })(xs) ? xs : null;
+          if (fs !== this.hit) return (0, ks.q)(this.hit, fs, ds), this.hit = fs, void this.setInteractive(fs ? (ss => {
+            const ds = ss.closest(sB);
+            if (ds) {
+              var xs, fs;
+              const ss = null !== (xs = null === (fs = ds.parentElement) || void 0 === fs ? void 0 : fs.closest("[data-pad-focusable]")) && void 0 !== xs ? xs : ds;
+              return (0, sj.w)(ss) ? {
                 element: null,
                 magnet: null
               } : {
-                element: UU,
-                magnet: uU
+                element: ss,
+                magnet: ds
               }
             }
-            const aU = Yg(UU);
+            const Bs = dB(ss);
             return {
-              element: aU,
-              magnet: aU
+              element: Bs,
+              magnet: Bs
             }
-          })(tU) : {
+          })(fs) : {
             element: null,
             magnet: null
           });
-          UU && tU && (0, lU.s)(tU, tU, uU)
+          ss && fs && (0, ks.q)(fs, fs, ds)
         }
-        setInteractive(UU) {
+        setInteractive(ss) {
           let {
-            element: uU,
-            magnet: FU
-          } = UU;
-          this.interactive = uU, this.magnet = FU
+            element: ds,
+            magnet: xs
+          } = ss;
+          this.interactive = ds, this.magnet = xs
         }
         clearHover() {
-          this.hit && (0, lU.s)(this.hit, null, this.getPoint()), this.hit = null, this.setInteractive({
+          this.hit && (0, ks.q)(this.hit, null, this.getPoint()), this.hit = null, this.setInteractive({
             element: null,
             magnet: null
           })
         }
         beginPress() {
-          const UU = this.hit;
-          if (!UU || (0, lU.H)(UU)) return {
+          const ss = this.hit;
+          if (!ss || (0, ks.F)(ss)) return {
             kind: "ignored"
           };
-          const uU = (0, St.d)(UU),
-            FU = UU.closest("[data-pad-slider]");
-          return uU && FU ? {
+          const ds = (0, yx.c)(ss),
+            xs = ss.closest("[data-pad-slider]");
+          return ds && xs ? {
             kind: "slider",
-            slider: FU,
-            adjuster: uU
-          } : ((0, lU.t)(UU, this.getPoint()), {
+            slider: xs,
+            adjuster: ds
+          } : ((0, ks.r)(ss, this.getPoint()), {
             kind: "pointer",
-            target: UU
+            target: ss
           })
         }
-        applySliderFraction(UU) {
-          var uU;
-          const FU = UU.slider.getBoundingClientRect(),
-            tU = FU.height > FU.width,
-            aU = null === (uU = UU.slider.querySelector("[data-pad-slider-handle]")) || void 0 === uU ? void 0 : uU.getBoundingClientRect(),
-            gU = aU ? tU ? aU.height : aU.width : 0,
-            pU = (tU ? FU.height : FU.width) - gU;
-          if (pU <= 0) return;
-          const nU = tU ? FU.bottom - gU / 2 - this.state.y : this.state.x - FU.left - gU / 2;
-          UU.adjuster.setFraction(Math.max(0, Math.min(1, nU / pU)))
+        applySliderFraction(ss) {
+          var ds;
+          const xs = ss.slider.getBoundingClientRect(),
+            fs = xs.height > xs.width,
+            Bs = null === (ds = ss.slider.querySelector("[data-pad-slider-handle]")) || void 0 === ds ? void 0 : ds.getBoundingClientRect(),
+            Gs = Bs ? fs ? Bs.height : Bs.width : 0,
+            Ys = (fs ? xs.height : xs.width) - Gs;
+          if (Ys <= 0) return;
+          const Xs = fs ? xs.bottom - Gs / 2 - this.state.y : this.state.x - xs.left - Gs / 2;
+          ss.adjuster.setFraction(Math.max(0, Math.min(1, Xs / Ys)))
         }
-        updateConfirm(UU, uU) {
-          UU.wasPressed(uU) && (this.press = UU.wokeDevice ? {
+        updateConfirm(ss, ds) {
+          ss.wasPressed(ds) && (this.press = ss.wokeDevice ? {
             kind: "ignored"
           } : this.beginPress(), this.draggedSlider = "slider" === this.press.kind ? this.press.slider : null, this.beginRepeat());
-          const FU = this.press;
-          if (!FU) return;
-          if (UU.isHeld(uU)) return "slider" === FU.kind && this.applySliderFraction(FU), void this.updateRepeat();
+          const xs = this.press;
+          if (!xs) return;
+          if (ss.isHeld(ds)) return "slider" === xs.kind && this.applySliderFraction(xs), void this.updateRepeat();
           this.press = null;
-          const tU = this.repeated;
-          if (this.endRepeat(), !UU.wasReleased(uU)) return void this.endPressWithoutClick(FU);
-          const aU = this.getPoint(),
-            gU = this.hit;
-          if ("slider" === FU.kind && FU.adjuster.endDrag(), "pointer" === FU.kind) {
-            const UU = null !== gU && void 0 !== gU ? gU : FU.target.isConnected ? FU.target : null;
-            UU && (0, lU.x)(UU, aU);
-            const uU = gU && FU.target.isConnected && !tU ? ((UU, uU) => {
-              for (let FU = UU; FU; FU = FU.parentElement)
-                if (FU.contains(uU)) return FU;
+          const fs = this.repeated;
+          if (this.endRepeat(), !ss.wasReleased(ds)) return void this.endPressWithoutClick(xs);
+          const Bs = this.getPoint(),
+            Gs = this.hit;
+          if ("slider" === xs.kind && xs.adjuster.endDrag(), "pointer" === xs.kind) {
+            const ss = null !== Gs && void 0 !== Gs ? Gs : xs.target.isConnected ? xs.target : null;
+            ss && (0, ks.t)(ss, Bs);
+            const ds = Gs && xs.target.isConnected && !fs ? ((ss, ds) => {
+              for (let xs = ss; xs; xs = xs.parentElement)
+                if (xs.contains(ds)) return xs;
               return null
-            })(FU.target, gU) : null;
-            uU && (Ua.noteCursorActivation(uU), (0, bU.f)(uU, new MouseEvent("click", (0, lU.R)(aU, 0, 0))), (0, lU.i)(uU), (0, lU.O)(uU) && (0, lU.M)(uU))
+            })(xs.target, Gs) : null;
+            ds && (xf.noteCursorActivation(ds), (0, is.h)(ds, new MouseEvent("click", (0, ks.Q)(Bs, 0, 0))), (0, ks.j)(ds), (0, ks.P)(ds) && (0, ks.N)(ds))
           }
         }
         beginRepeat() {
-          var UU, uU, FU;
-          const tU = null !== (UU = null === (uU = this.hit) || void 0 === uU ? void 0 : uU.closest("[data-pad-repeat]")) && void 0 !== UU ? UU : null;
-          this.repeatStop = tU, this.repeatKey = null !== (FU = null === tU || void 0 === tU ? void 0 : tU.getAttribute("data-pad-repeat")) && void 0 !== FU ? FU : null, this.repeated = !1, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now())
+          var ss, ds, xs;
+          const fs = null !== (ss = null === (ds = this.hit) || void 0 === ds ? void 0 : ds.closest("[data-pad-repeat]")) && void 0 !== ss ? ss : null;
+          this.repeatStop = fs, this.repeatKey = null !== (xs = null === fs || void 0 === fs ? void 0 : fs.getAttribute("data-pad-repeat")) && void 0 !== xs ? xs : null, this.repeated = !1, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now())
         }
         updateRepeat() {
-          const UU = this.repeatStop;
-          if (!UU) return;
-          const uU = this.hit;
-          UU.isConnected && !(0, VU.s)(UU) && UU.getAttribute("data-pad-repeat") === this.repeatKey && uU && UU.contains(uU) ? UU.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.repeated = !0, Ua.noteCursorActivation(UU), (0, bU.f)(UU, new MouseEvent("click", (0, lU.R)(this.getPoint(), 0, 0)))) : this.repeatStop = null
+          const ss = this.repeatStop;
+          if (!ss) return;
+          const ds = this.hit;
+          ss.isConnected && !(0, sj.w)(ss) && ss.getAttribute("data-pad-repeat") === this.repeatKey && ds && ss.contains(ds) ? ss.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.repeated = !0, xf.noteCursorActivation(ss), (0, is.h)(ss, new MouseEvent("click", (0, ks.Q)(this.getPoint(), 0, 0)))) : this.repeatStop = null
         }
         endRepeat() {
           this.repeatStop = null, this.repeated = !1
         }
-        endPressWithoutClick(UU) {
-          "slider" === UU.kind && UU.adjuster.endDrag(), "pointer" === UU.kind && UU.target.isConnected && (0, lU.x)(UU.target, this.getPoint())
+        endPressWithoutClick(ss) {
+          "slider" === ss.kind && ss.adjuster.endDrag(), "pointer" === ss.kind && ss.target.isConnected && (0, ks.t)(ss.target, this.getPoint())
         }
         cancelPress() {
           this.endRepeat(), this.press && (this.endPressWithoutClick(this.press), this.press = null)
         }
-        updateSecondary(UU, uU) {
-          UU.wasPressed(uU) && (this.secondaryArmed = null !== this.hit), this.secondaryArmed && !UU.isHeld(uU) && (this.secondaryArmed = !1, UU.wasReleased(uU) && this.hit && (0, lU.p)(this.hit, this.getPoint(), 2))
+        updateSecondary(ss, ds) {
+          ss.wasPressed(ds) && (this.secondaryArmed = null !== this.hit), this.secondaryArmed && !ss.isHeld(ds) && (this.secondaryArmed = !1, ss.wasReleased(ds) && this.hit && (0, ks.n)(this.hit, this.getPoint(), 2))
         }
-        updateScroll(UU, uU) {
-          const FU = PU(UU.rightStick, UU.dtMs);
-          if (0 === FU.x && 0 === FU.y) return void(this.scrollRemainder = {
+        updateScroll(ss, ds) {
+          const xs = Ss(ss.rightStick, ss.dtMs);
+          if (0 === xs.x && 0 === xs.y) return void(this.scrollRemainder = {
             x: 0,
             y: 0
           });
           this.scrollRemainder = {
-            x: this.scrollRemainder.x + FU.x,
-            y: this.scrollRemainder.y + FU.y
+            x: this.scrollRemainder.x + xs.x,
+            y: this.scrollRemainder.y + xs.y
           };
-          const tU = Math.trunc(this.scrollRemainder.x),
-            aU = Math.trunc(this.scrollRemainder.y);
+          const fs = Math.trunc(this.scrollRemainder.x),
+            Bs = Math.trunc(this.scrollRemainder.y);
           this.scrollRemainder = {
-            x: this.scrollRemainder.x - tU,
-            y: this.scrollRemainder.y - aU
+            x: this.scrollRemainder.x - fs,
+            y: this.scrollRemainder.y - Bs
           };
-          const gU = this.hit;
-          if (!gU) return;
-          let pU = !1;
-          if (0 !== aU) {
-            const UU = Vg(gU, "y", aU > 0 ? 1 : -1, uU);
-            UU && (UU.scrollBy({
-              top: aU,
+          const Gs = this.hit;
+          if (!Gs) return;
+          let Ys = !1;
+          if (0 !== Bs) {
+            const ss = xB(Gs, "y", Bs > 0 ? 1 : -1, ds);
+            ss && (ss.scrollBy({
+              top: Bs,
               behavior: "instant"
-            }), pU = !0)
+            }), Ys = !0)
           }
-          if (0 !== tU) {
-            const UU = Vg(gU, "x", tU > 0 ? 1 : -1, uU);
-            UU && (UU.scrollBy({
-              left: tU,
+          if (0 !== fs) {
+            const ss = xB(Gs, "x", fs > 0 ? 1 : -1, ds);
+            ss && (ss.scrollBy({
+              left: fs,
               behavior: "instant"
-            }), pU = !0)
+            }), Ys = !0)
           }
-          pU && (this.lastHitTestMs = -1 / 0)
+          Ys && (this.lastHitTestMs = -1 / 0)
         }
-        ao() {
-          TU.set({
+        EE() {
+          ns.set({
             x: this.state.x,
             y: this.state.y,
             visible: this.isVisible(),
@@ -5282,493 +5279,494 @@ export const modules = {
           })
         }
       },
-      Up = () => {
-        const UU = (0, rU.useMemo)((() => new RU), []),
-          uU = (0, KU.w)();
-        return (0, rU.useEffect)((() => {
-          if (!uU) return;
-          let FU = 0,
-            tU = {
+      JB = () => {
+        const ss = (0, As.useMemo)((() => new Is), []),
+          ds = (0, ws.z)();
+        return (0, As.useEffect)((() => {
+          if (!ds) return;
+          let xs = 0,
+            fs = {
               of: null,
               atMs: 0,
               list: []
             };
-          const aU = document.getElementsByClassName(zt),
-            gU = UU => {
-              for (const uU of [...aU]) uU !== UU && uU.classList.remove(zt)
+          const Bs = document.getElementsByClassName(Ux),
+            Gs = ss => {
+              for (const ds of [...Bs]) ds !== ss && ds.classList.remove(Ux)
             },
-            pU = () => {
-              var uU;
-              FU = requestAnimationFrame(pU);
-              const aU = (() => {
-                const UU = Ua.getFocused();
-                if (Ua.isActive() && null !== UU && void 0 !== UU && UU.isConnected) return UU;
-                const uU = Dg.getHighlighted();
-                return null !== uU && void 0 !== uU && uU.isConnected ? uU : null
+            Ys = () => {
+              var ds;
+              xs = requestAnimationFrame(Ys);
+              const Bs = (() => {
+                const ss = xf.getFocused();
+                if (xf.isActive() && null !== ss && void 0 !== ss && ss.isConnected) return ss;
+                const ds = fB.getHighlighted();
+                return null !== ds && void 0 !== ds && ds.isConnected ? ds : null
               })();
-              gU(aU), aU && !aU.classList.contains(zt) && aU.classList.add(zt);
-              const nU = null !== (uU = null === aU || void 0 === aU ? void 0 : aU.closest("[data-pad-reticle-box]")) && void 0 !== uU ? uU : aU;
-              UU.show(nU ? ((UU, uU) => {
-                let FU = UU.left,
-                  tU = UU.top,
-                  aU = UU.right,
-                  gU = UU.bottom;
-                for (const pU of uU) {
-                  if (!pU) continue;
-                  const UU = jU(pU);
-                  FU = Math.max(FU, UU.left), tU = Math.max(tU, UU.top), aU = Math.min(aU, UU.right), gU = Math.min(gU, UU.bottom)
+              Gs(Bs), Bs && !Bs.classList.contains(Ux) && Bs.classList.add(Ux);
+              const Xs = null !== (ds = null === Bs || void 0 === Bs ? void 0 : Bs.closest("[data-pad-reticle-box]")) && void 0 !== ds ? ds : Bs;
+              ss.show(Xs ? ((ss, ds) => {
+                let xs = ss.left,
+                  fs = ss.top,
+                  Bs = ss.right,
+                  Gs = ss.bottom;
+                for (const Ys of ds) {
+                  if (!Ys) continue;
+                  const ss = Zs(Ys);
+                  xs = Math.max(xs, ss.left), fs = Math.max(fs, ss.top), Bs = Math.min(Bs, ss.right), Gs = Math.min(Gs, ss.bottom)
                 }
-                return aU <= FU || gU <= tU ? null : {
-                  left: FU,
-                  top: tU,
-                  width: aU - FU,
-                  height: gU - tU
+                return Bs <= xs || Gs <= fs ? null : {
+                  left: xs,
+                  top: fs,
+                  width: Bs - xs,
+                  height: Gs - fs
                 }
-              })(nU.getBoundingClientRect(), (UU => {
-                const uU = performance.now();
-                return (tU.of !== UU || uU - tU.atMs > 500) && (tU = {
-                  of: UU,
-                  atMs: uU,
-                  list: [yU(UU, "y"), yU(UU, "x")]
-                }), tU.list
-              })(nU)) : null)
+              })(Xs.getBoundingClientRect(), (ss => {
+                const ds = performance.now();
+                return (fs.of !== ss || ds - fs.atMs > 500) && (fs = {
+                  of: ss,
+                  atMs: ds,
+                  list: [cs(ss, "y"), cs(ss, "x")]
+                }), fs.list
+              })(Xs)) : null)
             };
-          return FU = requestAnimationFrame(pU), () => {
-            cancelAnimationFrame(FU), gU(null), UU.hide()
+          return xs = requestAnimationFrame(Ys), () => {
+            cancelAnimationFrame(xs), Gs(null), ss.hide()
           }
-        }), [uU, UU]), (0, BU.jsx)(fU, {
-          placer: UU,
+        }), [ds, ss]), (0, ls.jsx)(Qs, {
+          placer: ss,
           className: "PadFocusRing"
         })
       },
-      Fp = (UU, uU) => {
-        UU.style.transform = `translate3d(${uU.x}px, ${uU.y}px, 0)`, UU.classList.toggle("Visible", uU.visible), UU.classList.toggle("Pressed", uU.pressed)
+      BB = (ss, ds) => {
+        ss.style.transform = `translate3d(${ds.x}px, ${ds.y}px, 0)`, ss.classList.toggle("Visible", ds.visible), ss.classList.toggle("Pressed", ds.pressed)
       },
-      tp = () => {
-        const UU = (0, rU.useRef)(null);
-        return (0, rU.useEffect)((() => {
-          const uU = TU.subscribe((uU => {
-            UU.current && Fp(UU.current, uU)
+      GB = () => {
+        const ss = (0, As.useRef)(null);
+        return (0, As.useEffect)((() => {
+          const ds = ns.subscribe((ds => {
+            ss.current && BB(ss.current, ds)
           }));
-          return UU.current && Fp(UU.current, TU.get()), uU
-        }), []), (0, BU.jsx)("div", {
-          ref: UU,
+          return ss.current && BB(ss.current, ns.get()), ds
+        }), []), (0, ls.jsx)("div", {
+          ref: ss,
           className: "PadCursorView",
           "aria-hidden": "true",
-          children: (0, BU.jsx)("div", {
+          children: (0, ls.jsx)("div", {
             className: "PadCursorGlyph",
             children: "+"
           })
         })
       },
-      ap = [{
+      YB = [{
         id: "google-consent",
         find: () => document.querySelector(".fc-consent-root"),
         startSelectors: [".fc-cta-do-not-consent", ".fc-cta-manage-options"]
       }],
-      gp = "PadOverThirdParty",
-      pp = new Set(ap.map((UU => UU.id))),
-      np = () => {
-        const UU = ap.map((UU => {
+      XB = "PadOverThirdParty",
+      rB = new Set(YB.map((ss => ss.id))),
+      EB = () => {
+        const ss = YB.map((ss => {
             let {
-              id: uU,
-              find: FU,
-              startSelectors: tU
-            } = UU;
-            return (0, Ft.n)({
-              id: uU,
+              id: ds,
+              find: xs,
+              startSelectors: fs
+            } = ss;
+            return (0, Bx.m)({
+              id: ds,
               kind: "popup",
               getRoot: () => {
-                const UU = FU(),
-                  uU = UU ? ((UU, uU) => {
-                    var FU;
-                    for (const tU of uU) {
-                      const uU = UU.querySelector(tU);
-                      if (uU) return uU
+                const ss = xs(),
+                  ds = ss ? ((ss, ds) => {
+                    var xs;
+                    for (const fs of ds) {
+                      const ds = ss.querySelector(fs);
+                      if (ds) return ds
                     }
-                    return null !== (FU = [...UU.querySelectorAll("button")].find((UU => !UU.matches(".fc-cta-consent")))) && void 0 !== FU ? FU : null
-                  })(UU, tU) : null;
-                if (UU && uU && !uU.hasAttribute("data-pad-default-focus")) {
-                  for (const uU of UU.querySelectorAll("[data-pad-default-focus]")) uU.removeAttribute("data-pad-default-focus");
-                  for (const uU of UU.querySelectorAll("[data-pad-hint-bar-avoid]")) uU.removeAttribute("data-pad-hint-bar-avoid");
-                  uU.setAttribute("data-pad-default-focus", ""), ((UU, uU) => {
-                    let FU = UU;
-                    for (let tU = UU.parentElement; tU && uU.contains(tU) && !(tU.getBoundingClientRect().height >= window.innerHeight / 2); tU = tU.parentElement) FU = tU;
-                    return FU
-                  })(uU, UU).setAttribute("data-pad-hint-bar-avoid", "")
+                    return null !== (xs = [...ss.querySelectorAll("button")].find((ss => !ss.matches(".fc-cta-consent")))) && void 0 !== xs ? xs : null
+                  })(ss, fs) : null;
+                if (ss && ds && !ds.hasAttribute("data-pad-default-focus")) {
+                  for (const ds of ss.querySelectorAll("[data-pad-default-focus]")) ds.removeAttribute("data-pad-default-focus");
+                  for (const ds of ss.querySelectorAll("[data-pad-hint-bar-avoid]")) ds.removeAttribute("data-pad-hint-bar-avoid");
+                  ds.setAttribute("data-pad-default-focus", ""), ((ss, ds) => {
+                    let xs = ss;
+                    for (let fs = ss.parentElement; fs && ds.contains(fs) && !(fs.getBoundingClientRect().height >= window.innerHeight / 2); fs = fs.parentElement) xs = fs;
+                    return xs
+                  })(ds, ss).setAttribute("data-pad-hint-bar-avoid", "")
                 }
-                return UU
+                return ss
               },
               close: null,
               memoryKey: null
             })
           })),
-          uU = document.documentElement,
-          FU = pU.h.onFrame((() => {
-            const UU = (0, KU.j)() ? ot() : null,
-              FU = !!UU && (tU = UU.layer, pp.has(tU.id));
-            var tU;
-            uU.classList.contains(gp) !== FU && uU.classList.toggle(gp, FU)
+          ds = document.documentElement,
+          xs = Ys.f.onFrame((() => {
+            const ss = (0, ws.m)() ? Kx() : null,
+              xs = !!ss && (fs = ss.layer, rB.has(fs.id));
+            var fs;
+            ds.classList.contains(XB) !== xs && ds.classList.toggle(XB, xs)
           }));
         return () => {
-          for (const uU of UU) uU();
-          FU(), uU.classList.remove(gp)
+          for (const ds of ss) ds();
+          xs(), ds.classList.remove(XB)
         }
       },
-      Np = "PadLargePointer",
-      dp = () => {
-        (0, rU.useEffect)((() => {
-          const UU = (0, bU.k)(document.body),
-            uU = Ua.install(),
-            FU = Dg.install(),
-            tU = np();
+      qB = "PadLargePointer",
+      NB = () => {
+        (0, As.useEffect)((() => {
+          const ss = (0, is.n)(document.body),
+            ds = xf.install(),
+            xs = fB.install(),
+            fs = EB();
           return () => {
-            UU(), uU(), FU(), tU()
+            ss(), ds(), xs(), fs()
           }
         }), []);
         const {
-          largePointer: UU
-        } = (0, WU.q)(), uU = (0, rg.z)() && UU;
-        return (0, rU.useEffect)((() => {
-          if (uU) return document.documentElement.classList.add(Np), () => {
-            document.documentElement.classList.remove(Np)
+          largePointer: ss
+        } = (0, Ks.q)(), ds = (0, lJ.s)() && ss;
+        return (0, As.useEffect)((() => {
+          if (ds) return document.documentElement.classList.add(qB), () => {
+            document.documentElement.classList.remove(qB)
           }
-        }), [uU]), (0, nU.createPortal)((0, BU.jsxs)(BU.Fragment, {
-          children: [(0, BU.jsx)(Tg, {}), (0, BU.jsx)(Up, {}), (0, BU.jsx)(tp, {})]
+        }), [ds]), (0, Xs.createPortal)((0, ls.jsxs)(ls.Fragment, {
+          children: [(0, ls.jsx)(hJ, {}), (0, ls.jsx)(JB, {}), (0, ls.jsx)(GB, {})]
         }), document.body)
       };
-    var Ap = FU(10797),
-      op = FU(10809),
-      Wp = FU(10804);
-    FU(10814);
-    const Kp = (UU, uU) => {
-        const [FU, tU] = (0, rU.useState)(!1), [aU, gU] = (0, rU.useState)(null), pU = (0, rU.useRef)(null), nU = (0, rU.useCallback)((UU => {
-          pU.current = UU, gU(UU)
-        }), []), NU = (0, rU.useCallback)((() => {
-          tU(!1), nU(null)
-        }), [nU]), AU = (0, rU.useCallback)((() => {
-          tU(!0)
-        }), []), oU = (0, rU.useCallback)(((UU, uU) => {
-          nU((0, Wp.J)(UU, uU, pU.current))
-        }), [nU]);
-        (0, rU.useLayoutEffect)((() => (uU(FU), (0, Ig.v)(UU, FU), dU.h.ao(Ig.n), () => {
-          uU(!1), (0, Ig.v)(UU, !1), dU.h.ao(Ig.n)
-        })), [FU, UU, uU]), (0, ba.d)("appManagerUpdated|activeInputDevice", (UU => {
-          "gamepad" !== UU && NU()
-        })), (0, ba.d)("appManagerUpdated|gameState", (UU => {
-          "inGame" !== UU && NU()
+    var KB = xs(10854),
+      wB = xs(10872),
+      LB = xs(10862);
+    xs(10874);
+    const VB = (ss, ds) => {
+        const [xs, fs] = (0, As.useState)(!1), [Bs, Gs] = (0, As.useState)(null), Ys = (0, As.useRef)(null), Xs = (0, As.useCallback)((ss => {
+          Ys.current = ss, Gs(ss)
+        }), []), rs = (0, As.useCallback)((() => {
+          fs(!1), Xs(null)
+        }), [Xs]), qs = (0, As.useCallback)((() => {
+          fs(!0)
+        }), []), Ns = (0, As.useCallback)(((ss, ds) => {
+          Xs((0, LB.x)(ss, ds, Ys.current))
+        }), [Xs]);
+        (0, As.useLayoutEffect)((() => (ds(xs), (0, oJ.t)(ss, xs), Es.k.EE(oJ.l), () => {
+          ds(!1), (0, oJ.t)(ss, !1), Es.k.EE(oJ.l)
+        })), [xs, ss, ds]), (0, pf.e)("appManagerUpdated|activeInputDevice", (ss => {
+          "gamepad" !== ss && rs()
+        })), (0, pf.e)("appManagerUpdated|gameState", (ss => {
+          "inGame" !== ss && rs()
         }));
-        const WU = () => {
-          (0, NF.n)() && NU()
+        const Ks = () => {
+          (0, rd.s)() && rs()
         };
-        return (0, ba.d)("appManagerUpdated|openEverythingMenuName", WU), (0, ba.d)("appManagerUpdated|openInGameMenuName", WU), {
-          open: FU,
-          picked: aU,
-          pickedRef: pU,
-          show: AU,
-          aim: oU,
-          close: NU
+        return (0, pf.e)("appManagerUpdated|openEverythingMenuName", Ks), (0, pf.e)("appManagerUpdated|openInGameMenuName", Ks), {
+          open: xs,
+          picked: Bs,
+          pickedRef: Ys,
+          show: qs,
+          aim: Ns,
+          close: rs
         }
       },
-      xp = UU => {
+      FB = ss => {
         let {
-          className: uU,
-          slotCount: FU,
-          picked: tU,
-          slotLabel: aU,
-          renderSlot: gU,
-          centre: pU
-        } = UU;
-        const nU = Array.from({
-          length: FU
-        }, ((UU, uU) => uU));
-        return (0, BU.jsx)("div", {
-          className: kU()("EmoteWheelOverlay PadRadialWheel", uU),
-          children: (0, BU.jsxs)("div", {
+          className: ds,
+          slotCount: xs,
+          picked: fs,
+          slotLabel: Bs,
+          renderSlot: Gs,
+          centre: Ys
+        } = ss;
+        const Xs = Array.from({
+          length: xs
+        }, ((ss, ds) => ds));
+        return (0, ls.jsx)("div", {
+          className: as()("EmoteWheelOverlay PadRadialWheel", ds),
+          children: (0, ls.jsxs)("div", {
             className: "EmoteWheel",
             style: {
-              width: 2 * Wp.t + "rem",
-              height: 2 * Wp.t + "rem"
+              width: 2 * LB.n + "rem",
+              height: 2 * LB.n + "rem"
             },
-            children: [(0, BU.jsxs)("svg", {
+            children: [(0, ls.jsxs)("svg", {
               className: "EmoteWheelSvg",
-              viewBox: `0 0 ${Wp.p} ${Wp.p}`,
-              children: [nU.map((UU => (0, BU.jsx)("path", {
-                d: (0, Wp.w)(UU, FU, Wp.h, Wp.j, Wp.m),
-                className: kU()("EmoteWheelWedge", {
-                  EmoteWheelWedgeHighlighted: UU === tU
+              viewBox: `0 0 ${LB.k} ${LB.k}`,
+              children: [Xs.map((ss => (0, ls.jsx)("path", {
+                d: (0, LB.q)(ss, xs, LB.g, LB.h, LB.i),
+                className: as()("EmoteWheelWedge", {
+                  EmoteWheelWedgeHighlighted: ss === fs
                 }),
-                "aria-label": aU(UU)
-              }, UU))), (0, BU.jsx)("circle", {
+                "aria-label": Bs(ss)
+              }, ss))), (0, ls.jsx)("circle", {
                 className: "EmoteWheelOuterRing",
-                cx: Wp.h,
-                cy: Wp.h,
-                r: Wp.m
-              }), (0, BU.jsx)("circle", {
+                cx: LB.g,
+                cy: LB.g,
+                r: LB.i
+              }), (0, ls.jsx)("circle", {
                 className: "EmoteWheelInnerRing",
-                cx: Wp.h,
-                cy: Wp.h,
-                r: Wp.j
-              }), null !== tU && (0, BU.jsx)("path", {
+                cx: LB.g,
+                cy: LB.g,
+                r: LB.h
+              }), null !== fs && (0, ls.jsx)("path", {
                 className: "EmoteWheelWedgeOutline",
-                d: (0, Wp.w)(tU, FU, Wp.h, Wp.j, Wp.m)
+                d: (0, LB.q)(fs, xs, LB.g, LB.h, LB.i)
               })]
-            }), nU.map((UU => {
-              const uU = (0, Wp.D)(UU, FU);
-              return (0, BU.jsx)("div", {
-                className: kU()("PadRadialWheelSlot SmallTextBold", {
-                  PadRadialWheelSlotPicked: UU === tU
+            }), Xs.map((ss => {
+              const ds = (0, LB.v)(ss, xs);
+              return (0, ls.jsx)("div", {
+                className: as()("PadRadialWheelSlot SmallTextBold", {
+                  PadRadialWheelSlotPicked: ss === fs
                 }),
                 style: {
-                  left: `calc(50% + ${Wp.d*Math.cos(uU)}rem)`,
-                  top: `calc(50% + ${Wp.d*Math.sin(uU)}rem)`
+                  left: `calc(50% + ${LB.e*Math.cos(ds)}rem)`,
+                  top: `calc(50% + ${LB.e*Math.sin(ds)}rem)`
                 },
                 "aria-hidden": !0,
-                children: gU(UU)
-              }, UU)
-            })), (0, BU.jsx)("div", {
+                children: Gs(ss)
+              }, ss)
+            })), (0, ls.jsx)("div", {
               className: "EmoteWheelHint SmallTextBold",
-              children: pU
+              children: Ys
             })]
           })
         })
       },
-      Lp = og.d.length,
-      ep = () => {
+      iB = LJ.i.length,
+      OB = () => {
         const {
-          t: UU
-        } = (0, aU.C)(), uU = Kp("chat", zF.t), FU = (0, hg.r)();
-        return (0, ba.d)(zF.p, (() => {
-          uU.open || (0, Ap.g)() || (0, op.r)() || "inGame" !== NU.d.get("gameState") || (0, NF.n)() || !(0, yF.d)() || uU.show()
-        })), (0, ba.d)(zF.g, (UU => {
-          uU.open && uU.aim(UU, Lp)
-        })), (0, ba.d)(zF.n, (() => {
-          var UU;
-          if (!uU.open) return;
-          const tU = uU.pickedRef.current;
-          null !== tU ? og.g.claim(performance.now()) && (uU.close(), null === (UU = (0, yF.d)()) || void 0 === UU || UU.sendLine(FU[tU])) : uU.close()
-        })), (0, ba.d)(zF.j, uU.close), uU.open ? (0, BU.jsx)(xp, {
+          t: ss
+        } = (0, Bs.I)(), ds = VB("chat", Ud.m), xs = (0, HJ.r)();
+        return (0, pf.e)(Ud.l, (() => {
+          ds.open || (0, KB.g)() || (0, wB.t)() || "inGame" !== rs.c.get("gameState") || (0, rd.s)() || !(0, Hd.e)() || ds.show()
+        })), (0, pf.e)(Ud.e, (ss => {
+          ds.open && ds.aim(ss, iB)
+        })), (0, pf.e)(Ud.k, (() => {
+          var ss;
+          if (!ds.open) return;
+          const fs = ds.pickedRef.current;
+          null !== fs ? LJ.j.claim(performance.now()) && (ds.close(), null === (ss = (0, Hd.e)()) || void 0 === ss || ss.sendLine(xs[fs])) : ds.close()
+        })), (0, pf.e)(Ud.g, ds.close), ds.open ? (0, ls.jsx)(FB, {
           className: "QuickChatWheel",
-          slotCount: Lp,
-          picked: uU.picked,
-          slotLabel: UU => FU[UU],
-          renderSlot: UU => FU[UU],
-          centre: null !== uU.picked ? FU[uU.picked] : UU("controller:quickChatPick")
+          slotCount: iB,
+          picked: ds.picked,
+          slotLabel: ss => xs[ss],
+          renderSlot: ss => xs[ss],
+          centre: null !== ds.picked ? xs[ds.picked] : ss("controller:quickChatPick")
         }) : null
       },
-      bp = () => {
+      pB = () => {
         const {
-          t: UU
-        } = (0, aU.C)(), uU = Kp("actionButton", op.u), [FU, tU] = (0, rU.useState)([]);
-        if ((0, ba.d)(op.l, (UU => {
-            uU.open || (0, Ap.g)() || (0, zF.e)() || "inGame" !== NU.d.get("gameState") || (0, NF.n)() || (tU(UU), uU.show())
-          })), (0, ba.d)(op.b, (UU => {
-            uU.open && uU.aim(UU, FU.length)
-          })), (0, ba.d)(op.h, (() => {
-            if (!uU.open) return;
-            const UU = uU.pickedRef.current;
-            uU.close(), null !== UU && dU.h.ao(op.n, FU[UU])
-          })), (0, ba.d)(op.d, uU.close), !uU.open) return null;
-        const gU = null !== uU.picked ? FU[uU.picked] : null;
-        return (0, BU.jsx)(xp, {
+          t: ss
+        } = (0, Bs.I)(), ds = VB("actionButton", wB.v), [xs, fs] = (0, As.useState)([]);
+        if ((0, pf.e)(wB.m, (ss => {
+            ds.open || (0, KB.g)() || (0, Ud.d)() || "inGame" !== rs.c.get("gameState") || (0, rd.s)() || (fs(ss), ds.show())
+          })), (0, pf.e)(wB.c, (ss => {
+            ds.open && ds.aim(ss, xs.length)
+          })), (0, pf.e)(wB.k, (() => {
+            if (!ds.open) return;
+            const ss = ds.pickedRef.current;
+            ds.close(), null !== ss && Es.k.EE(wB.q, xs[ss])
+          })), (0, pf.e)(wB.g, ds.close), !ds.open) return null;
+        const Gs = null !== ds.picked ? xs[ds.picked] : null;
+        return (0, ls.jsx)(FB, {
           className: "ActionWheel",
-          slotCount: FU.length,
-          picked: uU.picked,
-          slotLabel: uU => {
-            const tU = FU[uU];
-            return "reload" === tU.kind ? UU("controller:gameplayReload") : "customButton" === tU.kind ? tU.description || tU.icon : "touchButton" === tU.kind && "string" === typeof tU.label ? tU.label : ""
+          slotCount: xs.length,
+          picked: ds.picked,
+          slotLabel: ds => {
+            const fs = xs[ds];
+            return "reload" === fs.kind ? ss("controller:gameplayReload") : "customButton" === fs.kind ? fs.description || fs.icon : "touchButton" === fs.kind && "string" === typeof fs.label ? fs.label : ""
           },
-          renderSlot: UU => (0, BU.jsx)(ha, {
-            action: FU[UU]
+          renderSlot: ss => (0, ls.jsx)(Hf, {
+            action: xs[ss]
           }),
-          centre: gU ? (0, BU.jsx)(ha, {
-            action: gU
-          }) : UU("controller:actionWheelPick")
+          centre: Gs ? (0, ls.jsx)(Hf, {
+            action: Gs
+          }) : ss("controller:actionWheelPick")
         })
       };
-    var qp = FU(101);
-    const Cp = () => ((0, rU.useEffect)((() => {
-        var UU, uU;
-        const FU = (0, bU.k)(document.getElementById("root")),
-          tU = (0, KU.f)(),
-          aU = (() => {
-            const UU = [dU.h.subscribe(Fa.g, (() => {
-                pa("blockBreak")
-              })), dU.h.subscribe("damagedByOtherPlayer", (() => {
-                pa("damage")
-              })), dU.h.subscribe("yourAttackHit", (UU => {
+    var uB = xs(117);
+    const gB = () => ((0, As.useEffect)((() => {
+        var ss, ds;
+        const xs = (0, is.n)(document.getElementById("root")),
+          fs = (0, ws.f)(),
+          Bs = (() => {
+            const ss = [Es.k.subscribe(Jf.e, (() => {
+                Xf("blockBreak")
+              })), Es.k.subscribe("damagedByOtherPlayer", (() => {
+                Xf("damage")
+              })), Es.k.subscribe("yourAttackHit", (ss => {
                 let {
-                  hitSelf: uU
-                } = UU;
-                uU || pa("hit")
+                  hitSelf: ds
+                } = ss;
+                ds || Xf("hit")
               }))],
-              uU = pU.h.onActivePadChanged((UU => {
-                UU && pa("connect")
+              ds = Ys.f.onActivePadChanged((ss => {
+                ss && Xf("connect")
               }));
             return () => {
-              for (const uU of UU) dU.h.unsubscribe(uU);
-              uU()
+              for (const ds of ss) Es.k.unsubscribe(ds);
+              ds()
             }
           })(),
-          gU = (() => {
-            const UU = new Wa({
-              getVisitId: oa.getVisitSessionId,
-              peekVisitId: oa.peekVisitSessionId,
+          Gs = (() => {
+            const ss = new wf({
+              getVisitId: Kf.getVisitSessionId,
+              peekVisitId: Kf.peekVisitSessionId,
               readReportedVisitId: () => {
-                const UU = Aa.i.getItem(Ka);
-                return "string" === typeof UU ? UU : null
+                const ss = Nf.m.getItem(Lf);
+                return "string" === typeof ss ? ss : null
               },
-              writeReportedVisitId: UU => {
-                Aa.i.setItem(Ka, UU)
+              writeReportedVisitId: ss => {
+                Nf.m.setItem(Lf, ss)
               },
-              isPadActive: KU.j,
+              isPadActive: ws.m,
               getPadFamily: () => {
-                var UU, uU;
-                return null !== (UU = null === (uU = pU.h.getActivePad()) || void 0 === uU ? void 0 : uU.family) && void 0 !== UU ? UU : null
+                var ss, ds;
+                return null !== (ss = null === (ds = Ys.f.getActivePad()) || void 0 === ds ? void 0 : ds.family) && void 0 !== ss ? ss : null
               },
-              canReport: Na.isBloxdGa4Ready,
-              getInputType: da.d,
-              bo: Na.logControllerUsedToGtag
+              canReport: Ef.isBloxdGa4Ready,
+              getInputType: qf.d,
+              iE: Ef.logControllerUsedToGtag
             });
-            let uU = 0,
-              FU = null;
-            const tU = aU => {
-                null === FU && ("notReady" !== UU.check(aU) || null !== FU || uU >= 20 || (uU++, FU = setTimeout((() => {
-                  FU = null, tU(!1)
+            let ds = 0,
+              xs = null;
+            const fs = Bs => {
+                null === xs && ("notReady" !== ss.check(Bs) || null !== xs || ds >= 20 || (ds++, xs = setTimeout((() => {
+                  xs = null, fs(!1)
                 }), 3e3)))
               },
-              aU = dU.h.subscribe("appManagerUpdated|activeInputDevice", (() => {
-                tU(!0)
+              Bs = Es.k.subscribe("appManagerUpdated|activeInputDevice", (() => {
+                fs(!0)
               })),
-              gU = (0, oa.onVisitStarted)((() => {
-                uU = 0, tU(!0)
+              Gs = (0, Kf.onVisitStarted)((() => {
+                ds = 0, fs(!0)
               }));
             return () => {
-              dU.h.unsubscribe(aU), gU(), null !== FU && clearTimeout(FU)
+              Es.k.unsubscribe(Bs), Gs(), null !== xs && clearTimeout(xs)
             }
           })(),
-          nU = pU.h.onFrame(((UU, uU, FU) => {
-            const tU = (0, KU.o)(UU, FU);
-            oU.b.dispatch(UU, uU, tU)
+          Xs = Ys.f.onFrame(((ss, ds, xs) => {
+            const fs = (0, ws.q)(ss, xs);
+            Ns.d.dispatch(ss, ds, fs)
           }));
-        let AU = null !== (UU = null === (uU = pU.h.getActivePad()) || void 0 === uU ? void 0 : uU.family) && void 0 !== UU ? UU : null;
-        const xU = pU.h.onActivePadChanged((UU => {
-            var uU, FU;
-            (oU.b.reset(), (0, KU.s)(), dU.h.ao(pU.e, UU), (null !== (uU = null === UU || void 0 === UU ? void 0 : UU.family) && void 0 !== uU ? uU : null) !== AU) && (AU = null !== (FU = null === UU || void 0 === UU ? void 0 : UU.family) && void 0 !== FU ? FU : null, dU.h.ao(WU.d, (0, WU.i)()));
-            !UU && (0, KU.j)() && (0, KU.u)(NU.d.get("isTouchScreen") ? "touch" : "keyboardMouse")
+        let qs = null !== (ss = null === (ds = Ys.f.getActivePad()) || void 0 === ds ? void 0 : ds.family) && void 0 !== ss ? ss : null;
+        const Ls = Ys.f.onActivePadChanged((ss => {
+            var ds, xs;
+            (Ns.d.reset(), (0, ws.u)(), Es.k.EE(Ys.e, ss), (null !== (ds = null === ss || void 0 === ss ? void 0 : ss.family) && void 0 !== ds ? ds : null) !== qs) && (qs = null !== (xs = null === ss || void 0 === ss ? void 0 : ss.family) && void 0 !== xs ? xs : null, Es.k.EE(Ks.e, (0, Ks.l)()));
+            !ss && (0, ws.m)() && (0, ws.y)(rs.c.get("isTouchScreen") ? "touch" : "keyboardMouse")
           })),
-          LU = () => {
-            "visible" !== document.visibilityState && oU.b.clear()
+          Vs = () => {
+            "visible" !== document.visibilityState && Ns.d.clear()
           },
-          eU = () => {
-            oU.b.clear()
+          Fs = () => {
+            Ns.d.clear()
           };
-        document.addEventListener("visibilitychange", LU), window.addEventListener("blur", eU), pU.h.start(), (0, na.g)();
-        const qU = null;
+        document.addEventListener("visibilitychange", Vs), window.addEventListener("blur", Fs), Ys.f.start(), (0, rf.l)();
+        const Os = null;
         return () => {
-          FU(), tU(), aU(), gU(), nU(), xU(), document.removeEventListener("visibilitychange", LU), window.removeEventListener("blur", eU), pU.h.stop(), null === qU || void 0 === qU || qU()
+          xs(), fs(), Bs(), Gs(), Xs(), Ls(), document.removeEventListener("visibilitychange", Vs), window.removeEventListener("blur", Fs), Ys.f.stop(), null === Os || void 0 === Os || Os()
         }
-      }), []), (0, BU.jsxs)("div", {
+      }), []), (0, ls.jsxs)("div", {
         className: "ControllerRoot",
-        children: [(0, BU.jsx)(Za, {}), (0, BU.jsx)(Ra, {}), (0, BU.jsx)(fa, {}), (0, BU.jsx)(jg, {}), (0, BU.jsx)(dp, {}), (0, BU.jsx)(ep, {}), (0, BU.jsx)(bp, {})]
+        children: [(0, ls.jsx)(Af, {}), (0, ls.jsx)(Pf, {}), (0, ls.jsx)(nf, {}), (0, ls.jsx)(zJ, {}), (0, ls.jsx)(NB, {}), (0, ls.jsx)(OB, {}), (0, ls.jsx)(pB, {})]
       })),
-      vp = () => qp.featureFlags.useControllerSupport ? (0, BU.jsx)(Cp, {}) : null;
-    var ip = FU(10152),
-      sp = FU(10820);
-    const Gp = new Set(na.e),
-      Pp = UU => `${sp.k}${(0,WU.k)()}/${UU}`,
-      hp = UU => {
-        if (!(0, sp.h)(UU)) return null;
-        const [uU, FU] = UU.slice(sp.k.length).split("/");
-        return (0, ip.f)(uU) && Gp.has(FU) ? (0, na.d)(uU, FU) : null
+      eB = () => uB.featureFlags.useControllerSupport ? (0, ls.jsx)(gB, {}) : null;
+    var RB = xs(10221),
+      SB = xs(10876);
+    const bB = new Set(rf.j),
+      WB = ss => `${SB.o}${(0,Ks.m)()}/${ss}`,
+      cB = ss => {
+        if (!(0, SB.m)(ss)) return null;
+        const [ds, xs] = ss.slice(SB.o.length).split("/");
+        return (0, RB.g)(ds) && bB.has(xs) ? (0, rf.f)(ds, xs) : null
       };
-    var Ep = FU(10828);
-    const yp = () => {
+    var HB = xs(10880);
+    const vB = () => {
         const {
-          t: UU
-        } = (0, aU.C)(), uU = (0, KU.w)(), {
-          gameState: FU,
-          isUiHidden: tU
-        } = (0, NU.m)(["gameState", "isUiHidden"]), {
-          hideButtonHints: gU,
-          sneakMode: pU
-        } = (0, WU.q)(), [nU, dU] = (0, rU.useState)(Ep.e);
-        return (0, ba.d)(Sa.r, dU), uU && !tU && "inGame" === FU && nU ? (0, BU.jsxs)("div", {
+          t: ss
+        } = (0, Bs.I)(), ds = (0, ws.z)(), {
+          gameState: xs,
+          isUiHidden: fs
+        } = (0, rs.o)(["gameState", "isUiHidden"]), {
+          hideButtonHints: Gs,
+          sneakMode: Ys
+        } = (0, Ks.q)(), [Xs, Es] = (0, As.useState)(HB.b);
+        return (0, pf.e)(Cf.t, Es), ds && !fs && "inGame" === xs && Xs ? (0, ls.jsxs)("div", {
           className: "PadSneakChip SmallTextBold",
-          children: [!gU && (0, BU.jsx)(Ga, {
-            glyph: (0, AU.k)("toggle" === pU ? "sneak" : "sneakToggle")
-          }), (0, BU.jsx)("span", {
-            children: UU("controller:gameplaySneaking")
+          children: [!Gs && (0, ls.jsx)(bf, {
+            glyph: (0, qs.h)("toggle" === Ys ? "sneak" : "sneakToggle")
+          }), (0, ls.jsx)("span", {
+            children: ss("controller:gameplaySneaking")
           })]
         }) : null
       },
-      cp = 12,
-      zp = UU => {
+      UB = 12,
+      TB = ss => {
         let {
-          trigger: uU,
-          className: FU,
-          children: tU
-        } = UU;
-        const aU = (0, rU.useRef)(null);
-        return (0, rU.useEffect)((() => {
-          let UU = 0;
-          const FU = yU(uU, "y"),
-            tU = () => {
-              UU = requestAnimationFrame(tU);
-              const gU = aU.current;
-              if (!gU || null === uU || void 0 === uU || !uU.isConnected) return;
+          trigger: ds,
+          className: xs,
+          children: fs
+        } = ss;
+        const Bs = (0, As.useRef)(null);
+        return (0, As.useEffect)((() => {
+          let ss = 0;
+          const xs = cs(ds, "y"),
+            fs = () => {
+              ss = requestAnimationFrame(fs);
+              const Gs = Bs.current;
+              if (!Gs || null === ds || void 0 === ds || !ds.isConnected) return;
               const {
-                left: pU,
-                top: nU
-              } = function(UU, uU, FU) {
-                let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-                  aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-                const gU = UU.left + UU.width / 2,
-                  pU = Math.max(cp, FU.width - cp - uU.width),
-                  nU = Math.min(Math.max(gU - uU.width / 2, cp), pU),
-                  NU = FU.height - tU;
-                let dU = 0,
-                  AU = NU;
-                if (aU) {
-                  const UU = Math.max(0, aU.top),
-                    tU = Math.min(NU, aU.bottom);
-                  tU - UU >= Math.max(FU.height / 2, uU.height + 24) && (dU = UU, AU = tU)
+                left: Ys,
+                top: Xs
+              } = function(ss, ds, xs) {
+                let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+                  Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+                const Gs = ss.left + ss.width / 2,
+                  Ys = Math.max(UB, xs.width - UB - ds.width),
+                  Xs = Math.min(Math.max(Gs - ds.width / 2, UB), Ys),
+                  rs = xs.height - fs;
+                let Es = 0,
+                  qs = rs;
+                if (Bs) {
+                  const ss = Math.max(0, Bs.top),
+                    fs = Math.min(rs, Bs.bottom);
+                  fs - ss >= Math.max(xs.height / 2, ds.height + 24) && (Es = ss, qs = fs)
                 }
-                const oU = UU.top + UU.height / 2 < (dU + AU) / 2 ? AU - cp - uU.height : dU + cp;
+                const Ns = ss.top + ss.height / 2 < (Es + qs) / 2 ? qs - UB - ds.height : Es + UB;
                 return {
-                  left: nU,
-                  top: Math.max(cp, oU)
+                  left: Xs,
+                  top: Math.max(UB, Ns)
                 }
-              }(uU.getBoundingClientRect(), {
-                width: gU.offsetWidth,
-                height: gU.offsetHeight
+              }(ds.getBoundingClientRect(), {
+                width: Gs.offsetWidth,
+                height: Gs.offsetHeight
               }, {
                 width: window.innerWidth,
                 height: window.innerHeight
-              }, parseFloat(document.documentElement.style.getPropertyValue(Xg)) || 0, null !== FU && void 0 !== FU && FU.isConnected ? FU.getBoundingClientRect() : null);
-              gU.style.transform = `translate3d(${Math.round(pU)}px, ${Math.round(nU)}px, 0)`, gU.style.visibility = "visible"
+              }, parseFloat(document.documentElement.style.getPropertyValue(kJ)) || 0, null !== xs && void 0 !== xs && xs.isConnected ? xs.getBoundingClientRect() : null);
+              Gs.style.transform = `translate3d(${Math.round(Ys)}px, ${Math.round(Xs)}px, 0)`, Gs.style.visibility = "visible"
             };
-          return tU(), () => {
-            cancelAnimationFrame(UU)
+          return fs(), () => {
+            cancelAnimationFrame(ss)
           }
-        }), [uU]), (0, BU.jsx)("div", {
-          ref: aU,
-          className: FU,
+        }), [ds]), (0, ls.jsx)("div", {
+          ref: Bs,
+          className: xs,
           style: {
             position: "fixed",
             left: 0,
             top: 0,
             visibility: "hidden"
           },
-          children: tU
+          children: fs
         })
       };
-    var Jp = FU(1712),
-      Sp = FU(10831),
-      Zp = FU(1796),
-      jp = FU(10833),
-      Qp = FU(10837);
-    const rp = {
+    var yB = xs(1676),
+      ZB = xs(10886),
+      CB = xs(1774),
+      AB = xs(3878),
+      zB = xs(10893),
+      aB = xs(10897);
+    const lB = {
         shop: {
           icon: "cart-shopping",
           labelKey: "controller:menusShop"
@@ -5786,539 +5784,539 @@ export const modules = {
           labelKey: "settingsMenu:exitGame"
         }
       },
-      Ip = () => {
+      oB = () => {
         const {
-          t: UU
-        } = (0, aU.C)(), uU = (0, KU.w)(), FU = (0, Sp.e)(), tU = (0, Ba.i)("_tasks"), gU = (0, Ba.i)("_availableLeaderboards");
-        if (!uU) return null;
-        const pU = (UU => {
+          t: ss
+        } = (0, Bs.I)(), ds = (0, ws.z)(), xs = (0, ZB.d)(), fs = (0, If.g)("_tasks"), Gs = (0, If.g)("_availableLeaderboards");
+        if (!ds) return null;
+        const Ys = (ss => {
           let {
-            hasShop: uU,
-            hasTasksOrLeaderboards: FU,
-            canInvite: tU
-          } = UU;
-          const aU = [];
-          return uU && aU.push("shop"), FU && aU.push("tasks"), tU && aU.push("invite"), aU.push("leave"), aU
+            hasShop: ds,
+            hasTasksOrLeaderboards: xs,
+            canInvite: fs
+          } = ss;
+          const Bs = [];
+          return ds && Bs.push("shop"), xs && Bs.push("tasks"), fs && Bs.push("invite"), Bs.push("leave"), Bs
         })({
-          hasShop: FU,
-          hasTasksOrLeaderboards: !(!tU && !gU),
-          canInvite: !!qp.featureFlags.canUseInviteLinks
+          hasShop: xs,
+          hasTasksOrLeaderboards: !(!fs && !Gs),
+          canInvite: (0, AB.b)()
         });
-        return (0, BU.jsx)("div", {
+        return (0, ls.jsx)("div", {
           className: "PadLobbyShortcuts",
-          children: pU.map((uU => {
+          children: Ys.map((ds => {
             const {
-              icon: FU,
-              labelKey: tU
-            } = rp[uU], aU = "leave" === uU ? Zp.W : Zp.f;
-            return (0, BU.jsx)(aU, {
+              icon: xs,
+              labelKey: fs
+            } = lB[ds], Bs = "leave" === ds ? CB.Q : CB.e;
+            return (0, ls.jsx)(Bs, {
               className: "PadLobbyShortcut",
               onClick: () => {
-                (UU => {
-                  switch (UU) {
+                (ss => {
+                  switch (ss) {
                     case "shop":
-                      return dU.h.ao(Qp.i), void NU.d.set({
-                        openEverythingMenuName: nF.q.SHOP
+                      return Es.k.EE(aB.k), void rs.c.set({
+                        openEverythingMenuName: Xd.u.SHOP
                       });
                     case "tasks":
-                      return void dU.h.ao("toggleMenu", "retentionFeatures");
+                      return void Es.k.EE("toggleMenu", "retentionFeatures");
                     case "invite":
-                      return void dU.h.ao("toggleMenu", "inviteLink");
+                      return void(0, AB.h)();
                     case "leave":
-                      (0, jp.d)()
+                      (0, zB.c)()
                   }
-                })(uU)
+                })(ds)
               },
-              children: (0, BU.jsxs)("div", {
+              children: (0, ls.jsxs)("div", {
                 className: "PadLobbyShortcutInner",
-                children: [(0, BU.jsx)(Jp.c, {
-                  name: FU
-                }), (0, BU.jsx)("span", {
-                  children: UU(tU)
+                children: [(0, ls.jsx)(yB.e, {
+                  name: xs
+                }), (0, ls.jsx)("span", {
+                  children: ss(fs)
                 })]
               })
-            }, uU)
+            }, ds)
           }))
         })
       };
-    var kp = FU(2371);
-    const Bp = xU.G,
-      Mp = ["forward", "backward", "left", "right", "sprint"],
-      Xp = UU => UU.ctrlKey || UU.altKey || "Alt" === UU.key || "ArrowUp" === UU.key || "ArrowDown" === UU.key || "Tab" === UU.code || "/" === UU.key || "Slash" === UU.code;
-    class Rp {
+    var mB = xs(2330);
+    const IB = Ls.z,
+      QB = ["forward", "backward", "left", "right", "sprint"],
+      kB = ss => ss.ctrlKey || ss.altKey || "Alt" === ss.key || "ArrowUp" === ss.key || "ArrowDown" === ss.key || "Tab" === ss.code || "/" === ss.key || "Slash" === ss.code;
+    class PB {
       constructor() {
-        this.armed = !1, this.swallowedKeys = new Set, this.previousHeld = new Array(xU.bb).fill(!1), this.leftStickWasPressed = !1, this.rightStickWasPressed = !1, this.consumeNextFrame = !1, this.consumeAfterContinue = !1
+        this.armed = !1, this.swallowedKeys = new Set, this.previousHeld = new Array(Ls.W).fill(!1), this.leftStickWasPressed = !1, this.rightStickWasPressed = !1, this.consumeNextFrame = !1, this.consumeAfterContinue = !1
       }
-      setArmed(UU) {
-        this.armed = UU
+      setArmed(ss) {
+        this.armed = ss
       }
       blocksGameplay() {
         return this.armed || this.consumeNextFrame
       }
-      onKeyDown(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        return !this.armed || uU ? !UU.repeat && this.swallowedKeys.delete(UU.code) ? {
+      onKeyDown(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        return !this.armed || ds ? !ss.repeat && this.swallowedKeys.delete(ss.code) ? {
           swallow: !1,
           continues: !1
         } : {
-          swallow: this.swallowedKeys.has(UU.code),
+          swallow: this.swallowedKeys.has(ss.code),
           continues: !1
-        } : "Escape" === UU.key || UU.repeat && !this.swallowedKeys.has(UU.code) ? {
+        } : "Escape" === ss.key || ss.repeat && !this.swallowedKeys.has(ss.code) ? {
           swallow: !1,
           continues: !1
-        } : FU ? {
+        } : xs ? {
           swallow: !1,
           continues: !0
-        } : (this.swallowedKeys.add(UU.code), {
+        } : (this.swallowedKeys.add(ss.code), {
           swallow: !0,
-          continues: (0, KU.g)(UU)
+          continues: (0, ws.j)(ss)
         })
       }
-      onKeyUp(UU) {
-        return this.swallowedKeys.delete(UU.code)
+      onKeyUp(ss) {
+        return this.swallowedKeys.delete(ss.code)
       }
       forgetKeys() {
         this.swallowedKeys.clear()
       }
-      onPadFrame(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          tU = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const aU = (0, xU.v)(UU.values, this.previousHeld),
-          gU = null === FU ? -1 : (0, xU.p)(FU),
-          pU = gU >= 0 && aU[gU] && !this.previousHeld[gU],
-          nU = aU.some(((UU, uU) => UU && !this.previousHeld[uU] && uU !== gU)),
-          NU = Math.hypot(UU.leftStick.x, UU.leftStick.y) >= Bp,
-          dU = Math.hypot(UU.rightStick.x, UU.rightStick.y) >= Bp,
-          AU = NU && !this.leftStickWasPressed || dU && !this.rightStickWasPressed;
-        this.previousHeld = aU, this.leftStickWasPressed = NU, this.rightStickWasPressed = dU;
-        let oU = !1;
-        this.consumeNextFrame && (this.consumeNextFrame = !1, oU = !0);
-        const WU = !uU && pU && !tU,
-          KU = !WU && this.armed && !uU && (nU || AU);
-        return (WU || KU) && (this.consumeNextFrame = !0, this.consumeAfterContinue = KU, oU = !0), {
-          continues: KU,
-          back: WU,
-          consumeHeld: oU
+      onPadFrame(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          fs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const Bs = (0, Ls.p)(ss.values, this.previousHeld),
+          Gs = null === xs ? -1 : (0, Ls.k)(xs),
+          Ys = Gs >= 0 && Bs[Gs] && !this.previousHeld[Gs],
+          Xs = Bs.some(((ss, ds) => ss && !this.previousHeld[ds] && ds !== Gs)),
+          rs = Math.hypot(ss.leftStick.x, ss.leftStick.y) >= IB,
+          Es = Math.hypot(ss.rightStick.x, ss.rightStick.y) >= IB,
+          qs = rs && !this.leftStickWasPressed || Es && !this.rightStickWasPressed;
+        this.previousHeld = Bs, this.leftStickWasPressed = rs, this.rightStickWasPressed = Es;
+        let Ns = !1;
+        this.consumeNextFrame && (this.consumeNextFrame = !1, Ns = !0);
+        const Ks = !ds && Ys && !fs,
+          ws = !Ks && this.armed && !ds && (Xs || qs);
+        return (Ks || ws) && (this.consumeNextFrame = !0, this.consumeAfterContinue = ws, Ns = !0), {
+          continues: ws,
+          back: Ks,
+          consumeHeld: Ns
         }
       }
       consumeLeavesMoveStick() {
         return this.consumeAfterContinue
       }
     }
-    const fp = new Set([...kp.f, ...kp.y]),
-      lp = UU => ((UU, uU, FU) => {
-        const tU = Object.keys(uU).filter((tU => !FU.has(tU) && uU[tU].includes(UU)));
-        return tU.length > 0 && tU.every((UU => Mp.includes(UU)))
-      })(UU, kp.s, fp),
-      Op = (UU, uU, FU) => {
-        const tU = new Rp,
-          aU = UU => {
-            if (!UU.isTrusted) return;
+    const nB = new Set([...mB.o, ...mB.F]),
+      MB = ss => ((ss, ds, xs) => {
+        const fs = Object.keys(ds).filter((fs => !xs.has(fs) && ds[fs].includes(ss)));
+        return fs.length > 0 && fs.every((ss => QB.includes(ss)))
+      })(ss, mB.v, nB),
+      tB = (ss, ds, xs) => {
+        const fs = new PB,
+          Bs = ss => {
+            if (!ss.isTrusted) return;
             const {
-              swallow: FU,
-              continues: aU
-            } = tU.onKeyDown(UU, !(0, KU.C)(UU) || (0, ua.i)() || (0, NF.n)(), lp(UU.code));
-            FU && (UU.stopImmediatePropagation(), Xp(UU) && UU.preventDefault()), aU && ((0, KU.u)("keyboardMouse"), uU())
+              swallow: xs,
+              continues: Bs
+            } = fs.onKeyDown(ss, !(0, ws.E)(ss) || (0, ff.f)() || (0, rd.s)(), MB(ss.code));
+            xs && (ss.stopImmediatePropagation(), kB(ss) && ss.preventDefault()), Bs && ((0, ws.y)("keyboardMouse"), ds())
           },
-          gU = UU => {
-            UU.isTrusted && tU.onKeyUp(UU) && (UU.stopImmediatePropagation(), Xp(UU) && UU.preventDefault())
+          Gs = ss => {
+            ss.isTrusted && fs.onKeyUp(ss) && (ss.stopImmediatePropagation(), kB(ss) && ss.preventDefault())
           },
-          nU = () => {
-            tU.forgetKeys()
+          Xs = () => {
+            fs.forgetKeys()
           };
-        window.addEventListener("keydown", aU, !0), window.addEventListener("keyup", gU, !0), window.addEventListener("blur", nU);
-        const NU = pU.h.onFrame((UU => {
-            const aU = oU.b.getActiveConsumerName(),
-              gU = FU(),
-              pU = gU ? (0, AU.k)("menuBack") : null,
-              nU = null !== aU && "gameplay" !== aU,
+        window.addEventListener("keydown", Bs, !0), window.addEventListener("keyup", Gs, !0), window.addEventListener("blur", Xs);
+        const rs = Ys.f.onFrame((ss => {
+            const Bs = Ns.d.getActiveConsumerName(),
+              Gs = xs(),
+              Ys = Gs ? (0, qs.h)("menuBack") : null,
+              Xs = null !== Bs && "gameplay" !== Bs,
               {
-                continues: NU,
-                back: dU,
-                consumeHeld: xU
-              } = tU.onPadFrame(UU, nU, pU, (0, KU.l)(UU));
-            if (xU) {
-              const UU = (0, WU.i)().swapSticks ? "right" : "left";
-              oU.b.consumeAllHeld(tU.consumeLeavesMoveStick() ? UU : null)
+                continues: rs,
+                back: Es,
+                consumeHeld: Ls
+              } = fs.onPadFrame(ss, Xs, Ys, (0, ws.n)(ss));
+            if (Ls) {
+              const ss = (0, Ks.l)().swapSticks ? "right" : "left";
+              Ns.d.consumeAllHeld(fs.consumeLeavesMoveStick() ? ss : null)
             }
-            dU ? null === gU || void 0 === gU || gU() : NU && uU()
+            Es ? null === Gs || void 0 === Gs || Gs() : rs && ds()
           })),
-          dU = (0, ua.m)(`pressToContinue:${UU}`, (() => tU.blocksGameplay()));
+          Es = (0, ff.i)(`pressToContinue:${ss}`, (() => fs.blocksGameplay()));
         return {
-          setArmed: UU => {
-            tU.setArmed(UU)
+          setArmed: ss => {
+            fs.setArmed(ss)
           },
           dispose: () => {
-            window.removeEventListener("keydown", aU, !0), window.removeEventListener("keyup", gU, !0), window.removeEventListener("blur", nU), NU(), dU()
+            window.removeEventListener("keydown", Bs, !0), window.removeEventListener("keyup", Gs, !0), window.removeEventListener("blur", Xs), rs(), Es()
           }
         }
       };
-    var Tp = FU(6617),
-      Hp = FU(5431),
-      mp = FU(5100),
-      wp = FU(10159);
-    const Yp = UU => {
+    var hB = xs(6799),
+      DB = xs(5306),
+      sG = xs(5012),
+      jG = xs(10229);
+    const dG = ss => {
         let {
-          text: uU
-        } = UU;
-        return (0, BU.jsx)("div", {
+          text: ds
+        } = ss;
+        return (0, ls.jsx)("div", {
           className: "ControllerSettingsHeading",
-          children: uU
+          children: ds
         })
       },
-      Vp = UU => {
+      xG = ss => {
         let {
-          label: uU,
-          hint: FU,
-          options: tU,
-          value: gU,
-          onChange: pU
-        } = UU;
+          label: ds,
+          hint: xs,
+          options: fs,
+          value: Gs,
+          onChange: Ys
+        } = ss;
         const {
-          t: nU
-        } = (0, aU.C)();
-        return (0, BU.jsx)("div", {
+          t: Xs
+        } = (0, Bs.I)();
+        return (0, ls.jsx)("div", {
           className: "SettingBox ControllerChoiceSetting",
-          children: (0, BU.jsxs)("div", {
+          children: (0, ls.jsxs)("div", {
             className: "ControllerChoiceRow",
-            children: [(0, BU.jsxs)("div", {
+            children: [(0, ls.jsxs)("div", {
               className: "ControllerChoiceText",
-              children: [(0, BU.jsx)("div", {
+              children: [(0, ls.jsx)("div", {
                 className: "SliderText",
-                children: uU
-              }), FU && (0, BU.jsx)("div", {
+                children: ds
+              }), xs && (0, ls.jsx)("div", {
                 className: "ControllerSettingsHint",
-                children: FU
+                children: xs
               })]
-            }), (0, BU.jsx)(mp.c, {
-              options: tU.map((UU => ({
-                label: "label" in UU ? UU.label : nU(UU.labelKey),
-                value: UU.value
+            }), (0, ls.jsx)(sG.d, {
+              options: fs.map((ss => ({
+                label: "label" in ss ? ss.label : Xs(ss.labelKey),
+                value: ss.value
               }))),
-              value: gU,
-              onChange: UU => {
-                pU(UU.value)
+              value: Gs,
+              onChange: ss => {
+                Ys(ss.value)
               }
             })]
           })
         })
       },
-      Dp = UU => {
+      fG = ss => {
         let {
-          settingKey: uU,
-          label: FU,
-          range: tU,
-          format: aU
-        } = UU;
-        const gU = (0, WU.q)();
-        return (0, BU.jsx)(Tp.g, {
-          name: FU,
-          min: tU.min,
-          max: tU.max,
-          step: tU.step,
-          padStep: tU.step,
-          initValue: gU[uU],
-          format: aU,
-          onChange: UU => {
-            (0, WU.o)({
-              [uU]: (0, wp.y)(UU, tU)
+          settingKey: ds,
+          label: xs,
+          range: fs,
+          format: Bs
+        } = ss;
+        const Gs = (0, Ks.q)();
+        return (0, ls.jsx)(hB.l, {
+          name: xs,
+          min: fs.min,
+          max: fs.max,
+          step: fs.step,
+          padStep: fs.step,
+          initValue: Gs[ds],
+          format: Bs,
+          onChange: ss => {
+            (0, Ks.o)({
+              [ds]: (0, jG.D)(ss, fs)
             })
           }
         })
       };
-    var Un = FU(10843),
-      un = FU(10851);
-    const Fn = UU => UU instanceof DOMException && ("SecurityError" === UU.name || "NotAllowedError" === UU.name),
-      tn = UU => {
-        const [uU] = [...UU.controllers].sort(((UU, uU) => un.q[UU] - un.q[uU]));
-        return un.n[uU]
+    var JG = xs(10906),
+      BG = xs(10909);
+    const GG = ss => ss instanceof DOMException && ("SecurityError" === ss.name || "NotAllowedError" === ss.name),
+      YG = ss => {
+        const [ds] = [...ss.controllers].sort(((ss, ds) => BG.n[ss] - BG.n[ds]));
+        return BG.m[ds]
       },
-      an = UU => {
-        (0, Un.d)().allowPhoneMotion().catch((uU => {
-          UU && Fn(uU) ? UU() : console.warn("Could not enable the motion sensor", uU)
+      XG = ss => {
+        (0, JG.c)().allowPhoneMotion().catch((ds => {
+          ss && GG(ds) ? ss() : console.warn("Could not enable the motion sensor", ds)
         }))
       },
-      gn = {
+      rG = {
         waiting: "controller:settingsGyroPhoneWaiting",
         noSensor: "controller:settingsGyroPhoneNoSensor",
         on: "controller:settingsGyroPhoneOn",
         denied: "controller:settingsGyroPhoneDenied"
       },
-      pn = UU => {
+      EG = ss => {
         let {
-          status: uU
-        } = UU;
+          status: ds
+        } = ss;
         const {
-          t: FU
-        } = (0, aU.C)(), [tU, gU] = (0, rU.useState)(null), pU = `${uU.controllers.join(",")}|${uU.phoneMotion}`;
-        (0, rU.useEffect)((() => {
-          gU(null)
-        }), [pU]);
-        const nU = () => {
-          (0, Un.d)().connectController().then((UU => {
-            gU(UU > 0 ? "openFailed" : null)
-          })).catch((UU => {
-            Fn(UU) ? gU("needsClick") : console.warn("Could not connect motion controller", UU)
+          t: xs
+        } = (0, Bs.I)(), [fs, Gs] = (0, As.useState)(null), Ys = `${ds.controllers.join(",")}|${ds.phoneMotion}`;
+        (0, As.useEffect)((() => {
+          Gs(null)
+        }), [Ys]);
+        const Xs = () => {
+          (0, JG.c)().connectController().then((ss => {
+            Gs(ss > 0 ? "openFailed" : null)
+          })).catch((ss => {
+            GG(ss) ? Gs("needsClick") : console.warn("Could not connect motion controller", ss)
           }))
         };
-        if (uU.hidSupported) {
-          let UU = FU("controller:settingsGyroConnectHint");
-          return "needsClick" === tU ? UU = FU("controller:settingsGyroConnectNeedsClick") : "openFailed" === tU ? UU = FU("controller:settingsGyroOpenFailed") : uU.controllers.length > 0 && (UU = FU("controller:settingsGyroConnected", {
-            name: tn(uU)
-          })), (0, BU.jsx)("div", {
+        if (ds.hidSupported) {
+          let ss = xs("controller:settingsGyroConnectHint");
+          return "needsClick" === fs ? ss = xs("controller:settingsGyroConnectNeedsClick") : "openFailed" === fs ? ss = xs("controller:settingsGyroOpenFailed") : ds.controllers.length > 0 && (ss = xs("controller:settingsGyroConnected", {
+            name: YG(ds)
+          })), (0, ls.jsx)("div", {
             className: "SettingBox ControllerChoiceSetting",
-            children: (0, BU.jsxs)("div", {
+            children: (0, ls.jsxs)("div", {
               className: "ControllerChoiceRow",
-              children: [(0, BU.jsx)("div", {
+              children: [(0, ls.jsx)("div", {
                 className: "ControllerSettingsHint",
-                children: UU
-              }), (0, BU.jsx)(Zp.f, {
-                onClick: nU,
-                children: FU("controller:settingsGyroConnect")
+                children: ss
+              }), (0, ls.jsx)(CB.e, {
+                onClick: Xs,
+                children: xs("controller:settingsGyroConnect")
               })]
             })
           })
         }
-        if ("needsPermission" === uU.phoneMotion) return (0, BU.jsx)("div", {
+        if ("needsPermission" === ds.phoneMotion) return (0, ls.jsx)("div", {
           className: "SettingBox ControllerChoiceSetting",
-          children: (0, BU.jsxs)("div", {
+          children: (0, ls.jsxs)("div", {
             className: "ControllerChoiceRow",
-            children: ["needsTap" === tU && (0, BU.jsx)("div", {
+            children: ["needsTap" === fs && (0, ls.jsx)("div", {
               className: "ControllerSettingsHint",
-              children: FU("controller:settingsGyroAllowNeedsTap")
-            }), (0, BU.jsx)(Zp.f, {
+              children: xs("controller:settingsGyroAllowNeedsTap")
+            }), (0, ls.jsx)(CB.e, {
               onClick: () => {
-                an((() => {
-                  gU("needsTap")
+                XG((() => {
+                  Gs("needsTap")
                 }))
               },
-              children: FU("controller:settingsGyroAllowMotion")
+              children: xs("controller:settingsGyroAllowMotion")
             })]
           })
         });
-        const NU = gn[uU.phoneMotion];
-        return NU ? (0, BU.jsx)("div", {
+        const rs = rG[ds.phoneMotion];
+        return rs ? (0, ls.jsx)("div", {
           className: "ControllerSettingsHint",
-          children: FU(NU)
+          children: xs(rs)
         }) : null
       },
-      nn = () => {
+      qG = () => {
         const {
-          t: UU
-        } = (0, aU.C)(), uU = (0, WU.q)(), FU = (0, Un.g)(), tU = (0, KU.z)(), gU = !FU.hidSupported && FU.phoneSupported && !FU.padConnected, pU = (FU.hidSupported || FU.phoneSupported) && !gU, nU = (0, AU.k)("pause");
-        return (0, BU.jsxs)(BU.Fragment, {
-          children: [(0, BU.jsx)(Yp, {
-            text: UU("controller:settingsGyro")
-          }), gU && (0, BU.jsx)("div", {
+          t: ss
+        } = (0, Bs.I)(), ds = (0, Ks.q)(), xs = (0, JG.d)(), fs = (0, ws.C)(), Gs = !xs.hidSupported && xs.phoneSupported && !xs.padConnected, Ys = (xs.hidSupported || xs.phoneSupported) && !Gs, Xs = (0, qs.h)("pause");
+        return (0, ls.jsxs)(ls.Fragment, {
+          children: [(0, ls.jsx)(dG, {
+            text: ss("controller:settingsGyro")
+          }), Gs && (0, ls.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: UU("controller:settingsGyroPhoneNeedsController")
-          }), !pU && !gU && (0, BU.jsx)("div", {
+            children: ss("controller:settingsGyroPhoneNeedsController")
+          }), !Ys && !Gs && (0, ls.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: UU(FU.hidBlocked || FU.phoneBlocked ? "controller:settingsGyroBlocked" : "controller:settingsGyroUnsupported")
-          }), pU && (0, BU.jsx)(Tp.c, {
-            label: UU(FU.hidSupported ? "controller:settingsGyroToggle" : "controller:settingsGyroTogglePhone"),
-            checked: uU.gyroAiming,
-            onClick: UU => {
-              var uU, FU;
-              (0, WU.o)({
-                gyroAiming: UU
+            children: ss(xs.hidBlocked || xs.phoneBlocked ? "controller:settingsGyroBlocked" : "controller:settingsGyroUnsupported")
+          }), Ys && (0, ls.jsx)(hB.e, {
+            label: ss(xs.hidSupported ? "controller:settingsGyroToggle" : "controller:settingsGyroTogglePhone"),
+            checked: ds.gyroAiming,
+            onClick: ss => {
+              var ds, xs;
+              (0, Ks.o)({
+                gyroAiming: ss
               });
-              const tU = null === (uU = null === (FU = navigator.userActivation) || void 0 === FU ? void 0 : FU.isActive) || void 0 === uU || uU;
-              if (!UU || !tU) return;
-              const aU = (0, Un.d)(),
-                gU = aU.getStatus();
-              gU.hidSupported ? aU.connectControllerIfNoneGranted().catch((UU => {
-                console.warn("Motion controller picker unavailable", UU)
-              })) : "needsPermission" === gU.phoneMotion && an()
+              const fs = null === (ds = null === (xs = navigator.userActivation) || void 0 === xs ? void 0 : xs.isActive) || void 0 === ds || ds;
+              if (!ss || !fs) return;
+              const Bs = (0, JG.c)(),
+                Gs = Bs.getStatus();
+              Gs.hidSupported ? Bs.connectControllerIfNoneGranted().catch((ss => {
+                console.warn("Motion controller picker unavailable", ss)
+              })) : "needsPermission" === Gs.phoneMotion && XG()
             },
-            circleInfoText: UU(FU.hidSupported ? "controller:settingsGyroToggleInfo" : "controller:settingsGyroToggleInfoPhone")
-          }), pU && FU.hidSupported && (0, BU.jsx)("div", {
+            circleInfoText: ss(xs.hidSupported ? "controller:settingsGyroToggleInfo" : "controller:settingsGyroToggleInfoPhone")
+          }), Ys && xs.hidSupported && (0, ls.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: UU("controller:settingsGyroSteamHint")
-          }), pU && uU.gyroAiming && (0, BU.jsxs)(BU.Fragment, {
-            children: [(0, BU.jsx)(pn, {
-              status: FU
-            }), (0, BU.jsx)(Dp, {
+            children: ss("controller:settingsGyroSteamHint")
+          }), Ys && ds.gyroAiming && (0, ls.jsxs)(ls.Fragment, {
+            children: [(0, ls.jsx)(EG, {
+              status: xs
+            }), (0, ls.jsx)(fG, {
               settingKey: "gyroSensitivity",
-              label: UU("controller:settingsGyroSensitivity"),
-              range: wp.Q,
-              format: wp.I
-            }), (0, BU.jsx)(Vp, {
-              label: UU("controller:settingsGyroActivation"),
-              hint: "aiming" === uU.gyroActivation && (0, BU.jsx)(Hp.b, {
-                text: UU("controller:settingsGyroAimingHint", {
-                  button: Hp.f
+              label: ss("controller:settingsGyroSensitivity"),
+              range: jG._,
+              format: jG.U
+            }), (0, ls.jsx)(xG, {
+              label: ss("controller:settingsGyroActivation"),
+              hint: "aiming" === ds.gyroActivation && (0, ls.jsx)(DB.e, {
+                text: ss("controller:settingsGyroAimingHint", {
+                  button: DB.f
                 }),
-                glyph: (0, AU.k)("use")
+                glyph: (0, qs.h)("use")
               }),
-              options: wp.P,
-              value: uU.gyroActivation,
-              onChange: UU => {
-                (0, WU.o)({
-                  gyroActivation: UU
+              options: jG.Z,
+              value: ds.gyroActivation,
+              onChange: ss => {
+                (0, Ks.o)({
+                  gyroActivation: ss
                 })
               }
-            }), "button" === uU.gyroActivation && (0, BU.jsx)(Vp, {
-              label: UU("controller:settingsGyroButton"),
-              hint: UU("controller:settingsGyroButtonHint"),
-              options: wp.u.filter((UU => UU !== nU || UU === uU.gyroButton)).map((UU => ({
-                label: sa(tU, UU),
-                value: UU
+            }), "button" === ds.gyroActivation && (0, ls.jsx)(xG, {
+              label: ss("controller:settingsGyroButton"),
+              hint: ss("controller:settingsGyroButtonHint"),
+              options: jG.y.filter((ss => ss !== Xs || ss === ds.gyroButton)).map((ss => ({
+                label: Sf(fs, ss),
+                value: ss
               }))),
-              value: uU.gyroButton,
-              onChange: UU => {
-                (0, WU.o)({
-                  gyroButton: UU
+              value: ds.gyroButton,
+              onChange: ss => {
+                (0, Ks.o)({
+                  gyroButton: ss
                 })
               }
             })]
           })]
         })
       };
-    var Nn = FU(2305);
-    const dn = () => {
+    var NG = xs(2268);
+    const KG = () => {
       const {
-        t: UU
-      } = (0, aU.C)(), uU = (0, WU.q)(), FU = (0, KU.z)();
-      return (0, BU.jsxs)(BU.Fragment, {
-        children: [(0, BU.jsx)(Yp, {
-          text: UU("controller:settingsAccessibility")
-        }), (0, BU.jsx)(Tp.c, {
-          label: UU("controller:settingsSwapConfirmBack"),
-          checked: (0, AU.I)(uU.swapConfirmBack, FU),
-          onClick: UU => {
-            (0, WU.o)({
-              swapConfirmBack: UU === (0, AU.I)(null, FU) ? null : UU
-            }), Nn.i.showMessage({
+        t: ss
+      } = (0, Bs.I)(), ds = (0, Ks.q)(), xs = (0, ws.C)();
+      return (0, ls.jsxs)(ls.Fragment, {
+        children: [(0, ls.jsx)(dG, {
+          text: ss("controller:settingsAccessibility")
+        }), (0, ls.jsx)(hB.e, {
+          label: ss("controller:settingsSwapConfirmBack"),
+          checked: (0, qs.H)(ds.swapConfirmBack, xs),
+          onClick: ss => {
+            (0, Ks.o)({
+              swapConfirmBack: ss === (0, qs.H)(null, xs) ? null : ss
+            }), NG.g.showMessage({
               translationKey: "controller:settingsSwapToast"
             })
           },
-          circleInfoText: UU("controller:settingsSwapConfirmBackInfo")
-        }), (0, BU.jsx)(Vp, {
-          label: UU("controller:settingsButtonRepeat"),
-          hint: UU("controller:settingsButtonRepeatHint"),
-          options: wp.s,
-          value: uU.buttonRepeat,
-          onChange: UU => {
-            (0, WU.o)({
-              buttonRepeat: UU
+          circleInfoText: ss("controller:settingsSwapConfirmBackInfo")
+        }), (0, ls.jsx)(xG, {
+          label: ss("controller:settingsButtonRepeat"),
+          hint: ss("controller:settingsButtonRepeatHint"),
+          options: jG.w,
+          value: ds.buttonRepeat,
+          onChange: ss => {
+            (0, Ks.o)({
+              buttonRepeat: ss
             })
           }
-        }), (0, BU.jsx)(Vp, {
-          label: UU("controller:settingsTapHoldTime"),
-          hint: UU("controller:settingsTapHoldTimeHint"),
-          options: wp.zb,
-          value: uU.tapHoldTime,
-          onChange: UU => {
-            (0, WU.o)({
-              tapHoldTime: UU
+        }), (0, ls.jsx)(xG, {
+          label: ss("controller:settingsTapHoldTime"),
+          hint: ss("controller:settingsTapHoldTimeHint"),
+          options: jG.Ab,
+          value: ds.tapHoldTime,
+          onChange: ss => {
+            (0, Ks.o)({
+              tapHoldTime: ss
             })
           }
-        }), (0, BU.jsx)(Vp, {
-          label: UU("controller:settingsEmoteButton"),
-          hint: UU("wheel" === uU.emoteButton ? "controller:settingsEmoteButtonWheelHint" : "controller:settingsEmoteButtonTapHoldHint"),
-          options: wp.D,
-          value: uU.emoteButton,
-          onChange: UU => {
-            (0, WU.o)({
-              emoteButton: UU
+        }), (0, ls.jsx)(xG, {
+          label: ss("controller:settingsEmoteButton"),
+          hint: ss("wheel" === ds.emoteButton ? "controller:settingsEmoteButtonWheelHint" : "controller:settingsEmoteButtonTapHoldHint"),
+          options: jG.O,
+          value: ds.emoteButton,
+          onChange: ss => {
+            (0, Ks.o)({
+              emoteButton: ss
             })
           }
-        }), (0, BU.jsx)(Vp, {
-          label: UU("controller:settingsAttackMode"),
-          hint: UU("toggle" === uU.attackMode ? "controller:settingsAttackToggleHint" : "controller:settingsAttackHoldHint"),
-          options: wp.r,
-          value: uU.attackMode,
-          onChange: UU => {
-            (0, WU.o)({
-              attackMode: UU
+        }), (0, ls.jsx)(xG, {
+          label: ss("controller:settingsAttackMode"),
+          hint: ss("toggle" === ds.attackMode ? "controller:settingsAttackToggleHint" : "controller:settingsAttackHoldHint"),
+          options: jG.s,
+          value: ds.attackMode,
+          onChange: ss => {
+            (0, Ks.o)({
+              attackMode: ss
             })
           }
-        }), (0, BU.jsx)(Tp.c, {
-          label: UU("controller:settingsLargePointer"),
-          checked: uU.largePointer,
-          onClick: UU => {
-            (0, WU.o)({
-              largePointer: UU
+        }), (0, ls.jsx)(hB.e, {
+          label: ss("controller:settingsLargePointer"),
+          checked: ds.largePointer,
+          onClick: ss => {
+            (0, Ks.o)({
+              largePointer: ss
             })
           },
-          circleInfoText: UU("controller:settingsLargePointerInfo")
+          circleInfoText: ss("controller:settingsLargePointerInfo")
         })]
       })
     };
-    var An = FU(10855);
-    const Wn = new class {
-        constructor(UU) {
-          this.router = UU, this.current = null
+    var wG = xs(10916);
+    const LG = new class {
+        constructor(ss) {
+          this.router = ss, this.current = null
         }
-        claim(UU, uU) {
-          const FU = this.current;
-          FU && (this.current = null, FU.release(), FU.onTakenOver());
-          const tU = this.router.register({
-              ...UU,
+        claim(ss, ds) {
+          const xs = this.current;
+          xs && (this.current = null, xs.release(), xs.onTakenOver());
+          const fs = this.router.register({
+              ...ss,
               name: "capture"
             }),
-            aU = {
-              release: tU,
-              onTakenOver: uU
+            Bs = {
+              release: fs,
+              onTakenOver: ds
             };
-          return this.current = aU, () => {
-            this.current === aU && (this.current = null), tU()
+          return this.current = Bs, () => {
+            this.current === Bs && (this.current = null), fs()
           }
         }
-      }(oU.b),
-      Kn = UU => {
-        (0, rU.useEffect)((() => {
-          if (!UU) return;
-          const uU = UU();
-          let FU = !1;
-          const tU = () => {
-              FU || (FU = !0, uU.onEnd())
+      }(Ns.d),
+      VG = ss => {
+        (0, As.useEffect)((() => {
+          if (!ss) return;
+          const ds = ss();
+          let xs = !1;
+          const fs = () => {
+              xs || (xs = !0, ds.onEnd())
             },
-            aU = Wn.claim({
-              isActive: () => !FU,
-              onFrame: UU => {
-                uU.onFrame(UU, tU)
+            Bs = LG.claim({
+              isActive: () => !xs,
+              onFrame: ss => {
+                ds.onFrame(ss, fs)
               }
-            }, tU),
-            gU = void 0 === uU.timeoutMs ? void 0 : window.setTimeout(tU, uU.timeoutMs),
-            pU = UU => {
-              "Escape" === UU.key && (UU.preventDefault(), UU.stopPropagation(), tU())
+            }, fs),
+            Gs = void 0 === ds.timeoutMs ? void 0 : window.setTimeout(fs, ds.timeoutMs),
+            Ys = ss => {
+              "Escape" === ss.key && (ss.preventDefault(), ss.stopPropagation(), fs())
             };
-          return window.addEventListener("keydown", pU, !0), () => {
-            FU = !0, aU(), window.clearTimeout(gU), window.removeEventListener("keydown", pU, !0)
+          return window.addEventListener("keydown", Ys, !0), () => {
+            xs = !0, Bs(), window.clearTimeout(Gs), window.removeEventListener("keydown", Ys, !0)
           }
-        }), [UU])
+        }), [ss])
       },
-      xn = UU => {
+      FG = ss => {
         let {
-          row: uU,
-          capturing: FU,
-          onCapture: tU,
-          holdFillRef: gU,
-          onRebind: pU,
-          swapped: nU
-        } = UU;
+          row: ds,
+          capturing: xs,
+          onCapture: fs,
+          holdFillRef: Gs,
+          onRebind: Ys,
+          swapped: Xs
+        } = ss;
         const {
-          t: NU
-        } = (0, aU.C)();
-        if ("fixed" === uU.kind) return (0, BU.jsx)("div", {
+          t: rs
+        } = (0, Bs.I)();
+        if ("fixed" === ds.kind) return (0, ls.jsx)("div", {
           className: "ControlRow PadControlRow PadControlRowFixed",
-          children: (0, BU.jsxs)("div", {
+          children: (0, ls.jsxs)("div", {
             className: "ControlRowInner",
-            children: [(0, BU.jsx)("div", {
+            children: [(0, ls.jsx)("div", {
               className: "ControlName",
-              children: NU(uU.labelKey)
-            }), (0, BU.jsx)("div", {
+              children: rs(ds.labelKey)
+            }), (0, ls.jsx)("div", {
               className: "ControlBindingsContainer",
-              children: (0, BU.jsx)("div", {
+              children: (0, ls.jsx)("div", {
                 className: "ControlBindingsList",
-                children: (0, BU.jsx)("div", {
+                children: (0, ls.jsx)("div", {
                   className: "ControlBinding PadBinding",
-                  children: (0, BU.jsx)(Ga, {
-                    glyph: "move" === uU.stick ? (0, AU.t)() : (0, AU.s)()
+                  children: (0, ls.jsx)(bf, {
+                    glyph: "move" === ds.stick ? (0, qs.u)() : (0, qs.r)()
                   })
                 })
               })
@@ -6326,602 +6324,602 @@ export const modules = {
           })
         });
         const {
-          action: dU
-        } = uU, oU = (0, AU.k)(dU), WU = (0, AU.l)(dU), KU = oU !== WU && (0, AU.e)(dU, WU);
-        return (0, BU.jsxs)("div", {
-          className: kU()("ControlRow PadControlRow", {
-            Capturing: FU
+          action: Es
+        } = ds, Ns = (0, qs.h)(Es), Ks = (0, qs.k)(Es), ws = Ns !== Ks && (0, qs.b)(Es, Ks);
+        return (0, ls.jsxs)("div", {
+          className: as()("ControlRow PadControlRow", {
+            Capturing: xs
           }),
-          children: [(0, BU.jsxs)("div", {
+          children: [(0, ls.jsxs)("div", {
             className: "ControlRowInner",
-            children: [(0, BU.jsx)("div", {
+            children: [(0, ls.jsx)("div", {
               className: "ControlName",
-              children: NU(wp.l[dU])
-            }), (0, BU.jsxs)("div", {
+              children: rs(jG.k[Es])
+            }), (0, ls.jsxs)("div", {
               className: "ControlBindingsContainer",
-              children: [!FU && (0, BU.jsxs)("div", {
+              children: [!xs && (0, ls.jsxs)("div", {
                 className: "ControlBindingsList",
-                children: [(0, BU.jsx)("div", {
+                children: [(0, ls.jsx)("div", {
                   className: "ControlBinding PadBinding",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    tU(dU)
+                    fs(Es)
                   },
-                  children: (0, BU.jsx)(Ga, {
-                    glyph: oU
+                  children: (0, ls.jsx)(bf, {
+                    glyph: Ns
                   })
-                }), KU && (0, BU.jsx)("div", {
+                }), ws && (0, ls.jsx)("div", {
                   className: "ControlBinding PadBindingReset",
-                  title: NU("controller:settingsReset"),
+                  title: rs("controller:settingsReset"),
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    pU(dU, WU)
+                    Ys(Es, Ks)
                   },
-                  children: (0, BU.jsx)(Jp.c, {
+                  children: (0, ls.jsx)(yB.e, {
                     name: "arrows-rotate"
                   })
                 })]
-              }), FU && (0, BU.jsxs)("div", {
+              }), xs && (0, ls.jsxs)("div", {
                 className: "ControlBindingAddInput",
-                children: [(0, BU.jsxs)("div", {
+                children: [(0, ls.jsxs)("div", {
                   className: "PadCaptureBox",
-                  children: [(0, BU.jsx)("span", {
-                    children: NU("controller:settingsCapturePrompt")
-                  }), (0, BU.jsx)("div", {
-                    ref: gU,
+                  children: [(0, ls.jsx)("span", {
+                    children: rs("controller:settingsCapturePrompt")
+                  }), (0, ls.jsx)("div", {
+                    ref: Gs,
                     className: "PadCaptureHoldFill"
                   })]
-                }), (0, BU.jsx)("div", {
+                }), (0, ls.jsx)("div", {
                   className: "ControlBindingAddCancel",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    tU(null)
+                    fs(null)
                   },
                   children: "\xd7"
                 })]
-              }), FU && (0, BU.jsx)("div", {
+              }), xs && (0, ls.jsx)("div", {
                 className: "PadCaptureHint",
-                children: (0, BU.jsx)(Hp.b, {
-                  text: NU((0, AU.e)(dU, (0, AU.k)("menuBack")) ? "controller:settingsCaptureCancelOrBindHint" : "controller:settingsCaptureCancelHint", {
-                    button: Hp.f
+                children: (0, ls.jsx)(DB.e, {
+                  text: rs((0, qs.b)(Es, (0, qs.h)("menuBack")) ? "controller:settingsCaptureCancelOrBindHint" : "controller:settingsCaptureCancelHint", {
+                    button: DB.f
                   }),
-                  glyph: (0, AU.k)("menuBack")
+                  glyph: (0, qs.h)("menuBack")
                 })
               })]
             })]
-          }), nU.map((UU => (0, BU.jsx)("div", {
+          }), Xs.map((ss => (0, ls.jsx)("div", {
             className: "ControlRowWarning PadSwapNotice",
-            children: (0, BU.jsx)(Hp.b, {
-              text: NU("controller:settingsSwapNotice", {
-                action: NU(wp.l[UU]),
-                button: Hp.f
+            children: (0, ls.jsx)(DB.e, {
+              text: rs("controller:settingsSwapNotice", {
+                action: rs(jG.k[ss]),
+                button: DB.f
               }),
-              glyph: (0, AU.k)(UU)
+              glyph: (0, qs.h)(ss)
             })
-          }, UU))), FU && (0, BU.jsx)("div", {
+          }, ss))), xs && (0, ls.jsx)("div", {
             className: "PadCaptureTimer",
             style: {
-              animationDuration: `${wp.w}ms`
+              animationDuration: `${jG.z}ms`
             }
           })]
         })
       },
-      Ln = [],
-      en = UU => {
+      iG = [],
+      OG = ss => {
         let {
-          layoutSetting: uU
-        } = UU;
+          layoutSetting: ds
+        } = ss;
         const {
-          t: FU
-        } = (0, aU.C)(), tU = (0, WU.q)();
-        (0, KU.z)();
-        const gU = (0, rU.useRef)(null),
-          [pU, nU] = (0, rU.useState)(null),
-          NU = (0, rU.useCallback)(((UU, uU) => {
-            const FU = (0, WU.i)().bindings;
-            (0, AU.D)(UU, uU);
-            const tU = (0, AU.v)(FU, UU);
-            nU(tU.length > 0 ? {
-              action: UU,
-              swapped: tU
+          t: xs
+        } = (0, Bs.I)(), fs = (0, Ks.q)();
+        (0, ws.C)();
+        const Gs = (0, As.useRef)(null),
+          [Ys, Xs] = (0, As.useState)(null),
+          rs = (0, As.useCallback)(((ss, ds) => {
+            const xs = (0, Ks.l)().bindings;
+            (0, qs.F)(ss, ds);
+            const fs = (0, qs.v)(xs, ss);
+            Xs(fs.length > 0 ? {
+              action: ss,
+              swapped: fs
             } : null)
           }), []),
-          [dU, LU] = ((UU, uU) => {
-            const [FU, tU] = (0, rU.useState)(null), aU = (0, rU.useMemo)((() => FU ? () => {
-              const aU = (0, AU.k)("menuBack"),
-                gU = new wp.e(aU, (0, AU.k)("menuConfirm"), (UU => (0, AU.e)(FU, UU)));
+          [Es, Vs] = ((ss, ds) => {
+            const [xs, fs] = (0, As.useState)(null), Bs = (0, As.useMemo)((() => xs ? () => {
+              const Bs = (0, qs.h)("menuBack"),
+                Gs = new jG.d(Bs, (0, qs.h)("menuConfirm"), (ss => (0, qs.b)(xs, ss)));
               return {
-                onFrame: (tU, pU) => {
-                  var nU;
-                  const NU = tU.frame.timestampMs,
-                    dU = gU.update({
-                      ...tU,
-                      isDown: UU => (0, xU.O)(tU.frame.values, UU)
-                    }, NU);
-                  null === (nU = UU.current) || void 0 === nU || nU.style.setProperty("width", 100 * gU.getBindHoldProgress(NU) + "%"), dU && ("bind" === dU.kind ? (oU.b.consumeButton(dU.button), uU(FU, dU.button)) : oU.b.consumeButton(aU), pU())
+                onFrame: (fs, Ys) => {
+                  var Xs;
+                  const rs = fs.frame.timestampMs,
+                    Es = Gs.update({
+                      ...fs,
+                      isDown: ss => (0, Ls.J)(fs.frame.values, ss)
+                    }, rs);
+                  null === (Xs = ss.current) || void 0 === Xs || Xs.style.setProperty("width", 100 * Gs.getBindHoldProgress(rs) + "%"), Es && ("bind" === Es.kind ? (Ns.d.consumeButton(Es.button), ds(xs, Es.button)) : Ns.d.consumeButton(Bs), Ys())
                 },
                 onEnd: () => {
-                  tU(null)
+                  fs(null)
                 },
-                timeoutMs: wp.w
+                timeoutMs: jG.z
               }
-            } : null), [FU, UU, uU]);
-            return Kn(aU), [FU, tU]
-          })(gU, NU),
-          eU = UU => {
-            UU && nU(null), LU(UU)
+            } : null), [xs, ss, ds]);
+            return VG(Bs), [xs, fs]
+          })(Gs, rs),
+          Fs = ss => {
+            ss && Xs(null), Vs(ss)
           };
-        (0, rU.useEffect)((() => {
-          if (!pU) return;
-          const UU = window.setTimeout((() => {
-            nU(null)
-          }), wp.xb);
+        (0, As.useEffect)((() => {
+          if (!Ys) return;
+          const ss = window.setTimeout((() => {
+            Xs(null)
+          }), jG.xb);
           return () => {
-            window.clearTimeout(UU)
+            window.clearTimeout(ss)
           }
-        }), [pU]);
-        const bU = !tU.swapSticks && 0 === Object.keys(tU.bindings).length;
-        return (0, BU.jsxs)("div", {
+        }), [Ys]);
+        const is = !fs.swapSticks && 0 === Object.keys(fs.bindings).length;
+        return (0, ls.jsxs)("div", {
           className: "ControlsContainer PadControlsContainer",
-          children: [(0, BU.jsx)("div", {
+          children: [(0, ls.jsx)("div", {
             className: "SliderText",
-            children: FU("controller:settingsRemap")
-          }), (0, BU.jsx)("div", {
+            children: xs("controller:settingsRemap")
+          }), (0, ls.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: FU("controller:settingsRemapHint")
-          }), (0, BU.jsx)(Zp.W, {
+            children: xs("controller:settingsRemapHint")
+          }), (0, ls.jsx)(CB.Q, {
             className: "ResetBindingsButton PadResetAllButton",
-            disabled: bU,
+            disabled: is,
             onClick: () => {
-              eU(null), nU(null), (0, AU.F)()
+              Fs(null), Xs(null), (0, qs.G)()
             },
-            children: FU("controller:settingsResetAll")
-          }), uU, wp.mb.map(((UU, uU) => (0, BU.jsx)(An.c, {
-            title: FU(UU.titleKey),
-            defaultOpen: 0 === uU,
-            children: UU.rows.map((UU => (0, BU.jsx)(xn, {
-              row: UU,
-              capturing: "action" === UU.kind && UU.action === dU,
-              onCapture: eU,
-              holdFillRef: gU,
-              onRebind: NU,
-              swapped: "action" === UU.kind && (null === pU || void 0 === pU ? void 0 : pU.action) === UU.action ? pU.swapped : Ln
-            }, "action" === UU.kind ? UU.action : UU.labelKey)))
-          }, UU.titleKey)))]
+            children: xs("controller:settingsResetAll")
+          }), ds, jG.qb.map(((ss, ds) => (0, ls.jsx)(wG.c, {
+            title: xs(ss.titleKey),
+            defaultOpen: 0 === ds,
+            children: ss.rows.map((ss => (0, ls.jsx)(FG, {
+              row: ss,
+              capturing: "action" === ss.kind && ss.action === Es,
+              onCapture: Fs,
+              holdFillRef: Gs,
+              onRebind: rs,
+              swapped: "action" === ss.kind && (null === Ys || void 0 === Ys ? void 0 : Ys.action) === ss.action ? Ys.swapped : iG
+            }, "action" === ss.kind ? ss.action : ss.labelKey)))
+          }, ss.titleKey)))]
         })
       },
-      bn = UU => {
+      pG = ss => {
         let {
-          deadzone: uU,
-          dotRef: FU,
-          labelKey: tU
-        } = UU;
+          deadzone: ds,
+          dotRef: xs,
+          labelKey: fs
+        } = ss;
         const {
-          t: gU
-        } = (0, aU.C)();
-        return (0, BU.jsxs)("div", {
+          t: Gs
+        } = (0, Bs.I)();
+        return (0, ls.jsxs)("div", {
           className: "ControllerTesterStick",
-          children: [(0, BU.jsxs)("div", {
+          children: [(0, ls.jsxs)("div", {
             className: "ControllerTesterStickCircle",
-            children: [(0, BU.jsx)("div", {
+            children: [(0, ls.jsx)("div", {
               className: "ControllerTesterDeadzone",
               style: {
-                width: 100 * uU + "%",
-                height: 100 * uU + "%"
+                width: 100 * ds + "%",
+                height: 100 * ds + "%"
               }
-            }), (0, BU.jsx)("div", {
-              ref: FU,
+            }), (0, ls.jsx)("div", {
+              ref: xs,
               className: "ControllerTesterDot"
             })]
-          }), (0, BU.jsx)("div", {
+          }), (0, ls.jsx)("div", {
             className: "ControllerTesterStickLabel",
-            children: gU(tU)
+            children: Gs(fs)
           })]
         })
       },
-      qn = (UU, uU, FU, tU) => {
-        var aU;
-        UU && (UU.style.left = 50 + 50 * Math.max(-1, Math.min(1, uU.x)) + "%", UU.style.top = 50 + 50 * Math.max(-1, Math.min(1, uU.y)) + "%", null === (aU = UU.parentElement) || void 0 === aU || aU.classList.toggle("Active", tU || Math.hypot(uU.x, uU.y) > FU))
+      uG = (ss, ds, xs, fs) => {
+        var Bs;
+        ss && (ss.style.left = 50 + 50 * Math.max(-1, Math.min(1, ds.x)) + "%", ss.style.top = 50 + 50 * Math.max(-1, Math.min(1, ds.y)) + "%", null === (Bs = ss.parentElement) || void 0 === Bs || Bs.classList.toggle("Active", fs || Math.hypot(ds.x, ds.y) > xs))
       },
-      Cn = UU => {
-        const uU = {
-            deadzone: UU.moveDeadzone,
+      gG = ss => {
+        const ds = {
+            deadzone: ss.moveDeadzone,
             labelKey: "controller:settingsActionMove"
           },
-          FU = {
-            deadzone: UU.lookDeadzone,
+          xs = {
+            deadzone: ss.lookDeadzone,
             labelKey: "controller:settingsActionLook"
           };
-        return UU.swapSticks ? {
-          left: FU,
-          right: uU
+        return ss.swapSticks ? {
+          left: xs,
+          right: ds
         } : {
-          left: uU,
-          right: FU
+          left: ds,
+          right: xs
         }
       },
-      vn = () => {
+      eG = () => {
         const {
-          t: UU
-        } = (0, aU.C)(), uU = (() => {
-          const [UU, uU] = (0, rU.useState)((() => pU.h.getActivePad()));
-          return (0, ba.d)(pU.e, (() => {
-            uU(pU.h.getActivePad())
-          })), UU
-        })(), FU = Cn((0, WU.q)()), tU = (0, rU.useRef)(null), gU = (0, rU.useRef)(null), nU = (0, rU.useRef)([]), NU = (0, rU.useRef)(null), dU = (0, rU.useRef)(null), [KU, LU] = (UU => {
-          const [uU, FU] = (0, rU.useState)(!1), tU = (0, rU.useMemo)((() => uU ? () => {
-            const uU = (0, AU.k)("menuBack"),
-              tU = new wp.i;
+          t: ss
+        } = (0, Bs.I)(), ds = (() => {
+          const [ss, ds] = (0, As.useState)((() => Ys.f.getActivePad()));
+          return (0, pf.e)(Ys.e, (() => {
+            ds(Ys.f.getActivePad())
+          })), ss
+        })(), xs = gG((0, Ks.q)()), fs = (0, As.useRef)(null), Gs = (0, As.useRef)(null), Xs = (0, As.useRef)([]), rs = (0, As.useRef)(null), Es = (0, As.useRef)(null), [ws, Vs] = (ss => {
+          const [ds, xs] = (0, As.useState)(!1), fs = (0, As.useMemo)((() => ds ? () => {
+            const ds = (0, qs.h)("menuBack"),
+              fs = new jG.h;
             return {
-              onFrame: (FU, aU) => {
-                var gU;
-                const pU = tU.update({
-                  pressed: FU.wasPressed(uU),
-                  ld: FU.isHeld(uU)
-                }, FU.frame.timestampMs);
-                null === (gU = UU.current) || void 0 === gU || gU.style.setProperty("width", 100 * pU + "%"), pU >= 1 && (oU.b.consumeButton(uU), aU())
+              onFrame: (xs, Bs) => {
+                var Gs;
+                const Ys = fs.update({
+                  pressed: xs.wasPressed(ds),
+                  er: xs.isHeld(ds)
+                }, xs.frame.timestampMs);
+                null === (Gs = ss.current) || void 0 === Gs || Gs.style.setProperty("width", 100 * Ys + "%"), Ys >= 1 && (Ns.d.consumeButton(ds), Bs())
               },
               onEnd: () => {
-                FU(!1)
+                xs(!1)
               }
             }
-          } : null), [uU, UU]);
-          return Kn(tU), [uU, FU]
-        })(gU);
-        (0, rU.useEffect)((() => {
-          const UU = UU => {
-            for (const FU of xU.fb) {
-              const uU = (0, xU.p)(FU),
-                tU = nU.current[uU];
-              if (!tU) continue;
-              const aU = UU.values[uU];
-              tU.classList.toggle("Pressed", aU >= xU.G), (0, xU.R)(uU) && tU.style.setProperty("--trigger-fill", `${Math.round(100*aU)}%`)
+          } : null), [ds, ss]);
+          return VG(fs), [ds, xs]
+        })(Gs);
+        (0, As.useEffect)((() => {
+          const ss = ss => {
+            for (const xs of Ls.Z) {
+              const ds = (0, Ls.k)(xs),
+                fs = Xs.current[ds];
+              if (!fs) continue;
+              const Bs = ss.values[ds];
+              fs.classList.toggle("Pressed", Bs >= Ls.z), (0, Ls.N)(ds) && fs.style.setProperty("--trigger-fill", `${Math.round(100*Bs)}%`)
             }
-            const uU = Cn((0, WU.i)());
-            qn(NU.current, UU.leftStick, uU.left.deadzone, UU.values[(0, xU.p)("LS")] >= xU.G), qn(dU.current, UU.rightStick, uU.right.deadzone, UU.values[(0, xU.p)("RS")] >= xU.G)
+            const ds = gG((0, Ks.l)());
+            uG(rs.current, ss.leftStick, ds.left.deadzone, ss.values[(0, Ls.k)("LS")] >= Ls.z), uG(Es.current, ss.rightStick, ds.right.deadzone, ss.values[(0, Ls.k)("RS")] >= Ls.z)
           };
-          return uU || UU((0, xU.C)()), pU.h.onFrame(UU)
-        }), [uU]), (0, rU.useEffect)((() => {
-          uU || LU(!1)
-        }), [uU, LU]), (0, rU.useEffect)((() => {
-          var UU;
-          KU && (null === (UU = tU.current) || void 0 === UU || UU.scrollIntoView({
+          return ds || ss((0, Ls.w)()), Ys.f.onFrame(ss)
+        }), [ds]), (0, As.useEffect)((() => {
+          ds || Vs(!1)
+        }), [ds, Vs]), (0, As.useEffect)((() => {
+          var ss;
+          ws && (null === (ss = fs.current) || void 0 === ss || ss.scrollIntoView({
             block: "nearest"
           }))
-        }), [KU]);
-        const eU = wp.gb.find((UU => UU.value === (null === uU || void 0 === uU ? void 0 : uU.family)));
-        return (0, BU.jsxs)("div", {
-          ref: tU,
-          className: kU()("SettingBox ControllerTester", {
-            Testing: KU
+        }), [ws]);
+        const Fs = jG.nb.find((ss => ss.value === (null === ds || void 0 === ds ? void 0 : ds.family)));
+        return (0, ls.jsxs)("div", {
+          ref: fs,
+          className: as()("SettingBox ControllerTester", {
+            Testing: ws
           }),
-          children: [(0, BU.jsxs)("div", {
+          children: [(0, ls.jsxs)("div", {
             className: "ControllerTesterHeader",
-            children: [(0, BU.jsxs)("div", {
+            children: [(0, ls.jsxs)("div", {
               className: "ControllerTesterInfo",
-              children: [uU && (0, BU.jsx)("div", {
-                children: UU("controller:settingsTesterFamily", {
-                  family: eU ? UU(eU.labelKey) : uU.family
+              children: [ds && (0, ls.jsx)("div", {
+                children: ss("controller:settingsTesterFamily", {
+                  family: Fs ? ss(Fs.labelKey) : ds.family
                 })
-              }), uU && (0, BU.jsx)("div", {
+              }), ds && (0, ls.jsx)("div", {
                 className: "ControllerTesterPadId",
-                children: uU.id
-              }), !uU && (0, BU.jsx)("div", {
-                children: UU("controller:settingsTesterNoPad")
+                children: ds.id
+              }), !ds && (0, ls.jsx)("div", {
+                children: ss("controller:settingsTesterNoPad")
               })]
-            }), (uU || KU) && (0, BU.jsx)(Zp.f, {
+            }), (ds || ws) && (0, ls.jsx)(CB.e, {
               className: "ControllerTesterToggle",
               onClick: () => {
-                LU(!KU)
+                Vs(!ws)
               },
-              children: UU(KU ? "controller:settingsTesterStop" : "controller:settingsTesterStart")
+              children: ss(ws ? "controller:settingsTesterStop" : "controller:settingsTesterStart")
             })]
-          }), uU && !KU && (0, BU.jsx)("div", {
+          }), ds && !ws && (0, ls.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: UU("controller:settingsTesterHint")
-          }), KU && (0, BU.jsxs)("div", {
+            children: ss("controller:settingsTesterHint")
+          }), ws && (0, ls.jsxs)("div", {
             className: "ControllerTesterBanner",
-            children: [(0, BU.jsx)(Hp.b, {
-              text: UU("controller:settingsTesterTesting", {
-                button: Hp.f
+            children: [(0, ls.jsx)(DB.e, {
+              text: ss("controller:settingsTesterTesting", {
+                button: DB.f
               }),
-              glyph: (0, AU.k)("menuBack")
-            }), (0, BU.jsx)("div", {
-              ref: gU,
+              glyph: (0, qs.h)("menuBack")
+            }), (0, ls.jsx)("div", {
+              ref: Gs,
               className: "ControllerTesterExitFill"
             })]
-          }), (0, BU.jsxs)("div", {
+          }), (0, ls.jsxs)("div", {
             className: "ControllerTesterBody",
-            children: [(0, BU.jsx)(bn, {
-              deadzone: FU.left.deadzone,
-              dotRef: NU,
-              labelKey: FU.left.labelKey
-            }), (0, BU.jsx)("div", {
+            children: [(0, ls.jsx)(pG, {
+              deadzone: xs.left.deadzone,
+              dotRef: rs,
+              labelKey: xs.left.labelKey
+            }), (0, ls.jsx)("div", {
               className: "ControllerTesterButtons",
-              children: xU.fb.map((UU => {
-                const FU = (0, xU.p)(UU);
-                return (0, BU.jsx)("div", {
-                  ref: UU => {
-                    nU.current[FU] = UU
+              children: Ls.Z.map((ss => {
+                const xs = (0, Ls.k)(ss);
+                return (0, ls.jsx)("div", {
+                  ref: ss => {
+                    Xs.current[xs] = ss
                   },
-                  className: (0, xU.R)(FU) ? "ControllerTesterButton ControllerTesterTrigger" : "ControllerTesterButton",
-                  children: (0, BU.jsx)(Ga, {
-                    glyph: UU,
-                    family: null === uU || void 0 === uU ? void 0 : uU.family
+                  className: (0, Ls.N)(xs) ? "ControllerTesterButton ControllerTesterTrigger" : "ControllerTesterButton",
+                  children: (0, ls.jsx)(bf, {
+                    glyph: ss,
+                    family: null === ds || void 0 === ds ? void 0 : ds.family
                   })
-                }, UU)
+                }, ss)
               }))
-            }), (0, BU.jsx)(bn, {
-              deadzone: FU.right.deadzone,
-              dotRef: dU,
-              labelKey: FU.right.labelKey
+            }), (0, ls.jsx)(pG, {
+              deadzone: xs.right.deadzone,
+              dotRef: Es,
+              labelKey: xs.right.labelKey
             })]
           })]
         })
       },
-      sn = (0, rU.memo)((function() {
+      RG = (0, As.memo)((function() {
         const {
-          t: UU
-        } = (0, aU.C)(), uU = (0, WU.q)(), [FU, tU] = (0, rU.useState)(!1);
-        return (0, rU.useEffect)((() => {
-          if (!FU) return;
-          const UU = window.setTimeout((() => {
-            tU(!1)
-          }), wp.xb);
+          t: ss
+        } = (0, Bs.I)(), ds = (0, Ks.q)(), [xs, fs] = (0, As.useState)(!1);
+        return (0, As.useEffect)((() => {
+          if (!xs) return;
+          const ss = window.setTimeout((() => {
+            fs(!1)
+          }), jG.xb);
           return () => {
-            window.clearTimeout(UU)
+            window.clearTimeout(ss)
           }
-        }), [FU]), (0, BU.jsxs)("div", {
+        }), [xs]), (0, ls.jsxs)("div", {
           className: "SettingsMenuRightInner ControllerCategory",
-          children: [(0, BU.jsx)(Yp, {
-            text: UU("controller:settingsLook")
-          }), (0, BU.jsx)(Dp, {
+          children: [(0, ls.jsx)(dG, {
+            text: ss("controller:settingsLook")
+          }), (0, ls.jsx)(fG, {
             settingKey: "lookSensitivityX",
-            label: UU("controller:settingsLookSensitivityX"),
-            range: wp.qb,
-            format: wp.L
-          }), (0, BU.jsx)(Dp, {
+            label: ss("controller:settingsLookSensitivityX"),
+            range: jG.rb,
+            format: jG.Y
+          }), (0, ls.jsx)(fG, {
             settingKey: "lookSensitivityY",
-            label: UU("controller:settingsLookSensitivityY"),
-            range: wp.qb,
-            format: wp.L
-          }), (0, BU.jsx)(Dp, {
+            label: ss("controller:settingsLookSensitivityY"),
+            range: jG.rb,
+            format: jG.Y
+          }), (0, ls.jsx)(fG, {
             settingKey: "aimLookSensitivity",
-            label: UU("controller:settingsAimLookSensitivity"),
-            range: wp.o,
-            format: wp.L
-          }), (0, BU.jsx)(Vp, {
-            label: UU("controller:settingsLookCurve"),
-            hint: UU("controller:settingsLookCurveHint"),
-            options: wp.bb,
-            value: uU.lookCurve,
-            onChange: UU => {
-              (0, WU.o)({
-                lookCurve: UU
+            label: ss("controller:settingsAimLookSensitivity"),
+            range: jG.o,
+            format: jG.Y
+          }), (0, ls.jsx)(xG, {
+            label: ss("controller:settingsLookCurve"),
+            hint: ss("controller:settingsLookCurveHint"),
+            options: jG.hb,
+            value: ds.lookCurve,
+            onChange: ss => {
+              (0, Ks.o)({
+                lookCurve: ss
               })
             }
-          }), (0, BU.jsx)(Tp.c, {
-            label: UU("controller:settingsInvertLookX"),
-            checked: uU.invertLookX,
-            onClick: UU => {
-              (0, WU.o)({
-                invertLookX: UU
+          }), (0, ls.jsx)(hB.e, {
+            label: ss("controller:settingsInvertLookX"),
+            checked: ds.invertLookX,
+            onClick: ss => {
+              (0, Ks.o)({
+                invertLookX: ss
               })
             }
-          }), (0, BU.jsx)(Tp.c, {
-            label: UU("controller:settingsInvertLookY"),
-            checked: uU.invertLookY,
-            onClick: UU => {
-              (0, WU.o)({
-                invertLookY: UU
+          }), (0, ls.jsx)(hB.e, {
+            label: ss("controller:settingsInvertLookY"),
+            checked: ds.invertLookY,
+            onClick: ss => {
+              (0, Ks.o)({
+                invertLookY: ss
               })
             }
-          }), (0, BU.jsx)(Dp, {
+          }), (0, ls.jsx)(fG, {
             settingKey: "lookDeadzone",
-            label: UU("controller:settingsLookDeadzone"),
-            range: wp.B,
-            format: wp.F
-          }), (0, BU.jsx)(nn, {}), (0, BU.jsx)(Yp, {
-            text: UU("controller:settingsMovement")
-          }), (0, BU.jsx)(Dp, {
+            label: ss("controller:settingsLookDeadzone"),
+            range: jG.K,
+            format: jG.S
+          }), (0, ls.jsx)(qG, {}), (0, ls.jsx)(dG, {
+            text: ss("controller:settingsMovement")
+          }), (0, ls.jsx)(fG, {
             settingKey: "moveDeadzone",
-            label: UU("controller:settingsMoveDeadzone"),
-            range: wp.B,
-            format: wp.F
-          }), (0, BU.jsx)(Tp.c, {
-            label: UU("controller:settingsAutoSprint"),
-            checked: uU.autoSprint,
-            onClick: UU => {
-              (0, WU.o)({
-                autoSprint: UU
+            label: ss("controller:settingsMoveDeadzone"),
+            range: jG.K,
+            format: jG.S
+          }), (0, ls.jsx)(hB.e, {
+            label: ss("controller:settingsAutoSprint"),
+            checked: ds.autoSprint,
+            onClick: ss => {
+              (0, Ks.o)({
+                autoSprint: ss
               })
             },
-            circleInfoText: UU("controller:settingsAutoSprintInfo")
-          }), (0, BU.jsx)(Vp, {
-            label: UU("controller:settingsSneak"),
-            options: wp.tb,
-            value: uU.sneakMode,
-            onChange: UU => {
-              (0, WU.o)({
-                sneakMode: UU
+            circleInfoText: ss("controller:settingsAutoSprintInfo")
+          }), (0, ls.jsx)(xG, {
+            label: ss("controller:settingsSneak"),
+            options: jG.ub,
+            value: ds.sneakMode,
+            onChange: ss => {
+              (0, Ks.o)({
+                sneakMode: ss
               })
             }
-          }), (0, BU.jsx)(Yp, {
-            text: UU("controller:settingsButtons")
-          }), (0, BU.jsx)(Vp, {
-            label: UU("controller:settingsPromptFamily"),
-            options: wp.gb,
-            value: uU.promptFamily,
-            onChange: UU => {
-              (0, WU.o)({
-                promptFamily: UU
+          }), (0, ls.jsx)(dG, {
+            text: ss("controller:settingsButtons")
+          }), (0, ls.jsx)(xG, {
+            label: ss("controller:settingsPromptFamily"),
+            options: jG.nb,
+            value: ds.promptFamily,
+            onChange: ss => {
+              (0, Ks.o)({
+                promptFamily: ss
               })
             }
-          }), (0, BU.jsx)(Tp.c, {
-            label: UU("controller:settingsHideButtonHints"),
-            checked: uU.hideButtonHints,
-            onClick: UU => {
-              (0, WU.o)({
-                hideButtonHints: UU
+          }), (0, ls.jsx)(hB.e, {
+            label: ss("controller:settingsHideButtonHints"),
+            checked: ds.hideButtonHints,
+            onClick: ss => {
+              (0, Ks.o)({
+                hideButtonHints: ss
               })
             }
-          }), (0, BU.jsx)(Tp.c, {
-            label: UU("controller:settingsVibration"),
-            checked: uU.vibration,
-            onClick: UU => {
-              (0, WU.o)({
-                vibration: UU
-              }), UU && pa("preview")
+          }), (0, ls.jsx)(hB.e, {
+            label: ss("controller:settingsVibration"),
+            checked: ds.vibration,
+            onClick: ss => {
+              (0, Ks.o)({
+                vibration: ss
+              }), ss && Xf("preview")
             }
-          }), (0, BU.jsx)(Dp, {
+          }), (0, ls.jsx)(fG, {
             settingKey: "cursorSpeed",
-            label: UU("controller:settingsCursorSpeed"),
-            range: wp.z,
-            format: wp.L
-          }), (0, BU.jsx)(Tp.c, {
-            label: UU("controller:settingsCursorMagnetism"),
-            checked: uU.cursorMagnetism,
-            onClick: UU => {
-              (0, WU.o)({
-                cursorMagnetism: UU
+            label: ss("controller:settingsCursorSpeed"),
+            range: jG.G,
+            format: jG.Y
+          }), (0, ls.jsx)(hB.e, {
+            label: ss("controller:settingsCursorMagnetism"),
+            checked: ds.cursorMagnetism,
+            onClick: ss => {
+              (0, Ks.o)({
+                cursorMagnetism: ss
               })
             }
-          }), (0, BU.jsx)(Tp.c, {
-            label: UU("controller:settingsMenuBackToCategories"),
-            checked: uU.menuBackToCategories,
-            onClick: UU => {
-              (0, WU.o)({
-                menuBackToCategories: UU
+          }), (0, ls.jsx)(hB.e, {
+            label: ss("controller:settingsMenuBackToCategories"),
+            checked: ds.menuBackToCategories,
+            onClick: ss => {
+              (0, Ks.o)({
+                menuBackToCategories: ss
               })
             }
-          }), (0, BU.jsx)(en, {
-            layoutSetting: (0, BU.jsxs)(BU.Fragment, {
-              children: [AU.h.map((FU => (0, BU.jsx)(Tp.c, {
-                label: UU(wp.X[FU]),
-                checked: (0, AU.A)(FU, uU),
-                onClick: UU => {
-                  tU(!(0, AU.J)(FU, UU))
+          }), (0, ls.jsx)(OG, {
+            layoutSetting: (0, ls.jsxs)(ls.Fragment, {
+              children: [qs.d.map((xs => (0, ls.jsx)(hB.e, {
+                label: ss(jG.cb[xs]),
+                checked: (0, qs.B)(xs, ds),
+                onClick: ss => {
+                  fs(!(0, qs.I)(xs, ss))
                 }
-              }, FU))), FU && (0, BU.jsx)("div", {
+              }, xs))), xs && (0, ls.jsx)("div", {
                 className: "PadLayoutRefusedNotice",
                 role: "status",
-                children: UU("controller:settingsLayoutRefusedToast")
+                children: ss("controller:settingsLayoutRefusedToast")
               })]
             })
-          }), (0, BU.jsx)(dn, {}), (0, BU.jsx)(Yp, {
-            text: UU("controller:settingsAlternatives")
-          }), (0, BU.jsx)("div", {
+          }), (0, ls.jsx)(KG, {}), (0, ls.jsx)(dG, {
+            text: ss("controller:settingsAlternatives")
+          }), (0, ls.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: UU("controller:settingsAlternativesHint")
-          }), (0, BU.jsx)(Vp, {
-            label: UU("controller:settingsMenuNavigation"),
-            hint: UU("controller:settingsMenuNavigationHint"),
-            options: wp.eb,
-            value: uU.menuNavigation,
-            onChange: UU => {
-              (0, WU.o)({
-                menuNavigation: UU
+            children: ss("controller:settingsAlternativesHint")
+          }), (0, ls.jsx)(xG, {
+            label: ss("controller:settingsMenuNavigation"),
+            hint: ss("controller:settingsMenuNavigationHint"),
+            options: jG.jb,
+            value: ds.menuNavigation,
+            onChange: ss => {
+              (0, Ks.o)({
+                menuNavigation: ss
               })
             }
-          }), (0, BU.jsx)(Vp, {
-            label: UU("controller:settingsInventoryNavigation"),
-            hint: UU("controller:settingsInventoryNavigationHint"),
-            options: wp.T,
-            value: uU.inventoryNavigation,
-            onChange: UU => {
-              (0, WU.o)({
-                inventoryNavigation: UU
+          }), (0, ls.jsx)(xG, {
+            label: ss("controller:settingsInventoryNavigation"),
+            hint: ss("controller:settingsInventoryNavigationHint"),
+            options: jG.$,
+            value: ds.inventoryNavigation,
+            onChange: ss => {
+              (0, Ks.o)({
+                inventoryNavigation: ss
               })
             }
-          }), (0, BU.jsx)(Vp, {
-            label: UU("controller:settingsQuickChat"),
-            hint: UU("controller:settingsQuickChatHint"),
-            options: wp.kb,
-            value: uU.quickChat,
-            onChange: UU => {
-              (0, WU.o)({
-                quickChat: UU
+          }), (0, ls.jsx)(xG, {
+            label: ss("controller:settingsQuickChat"),
+            hint: ss("controller:settingsQuickChatHint"),
+            options: jG.pb,
+            value: ds.quickChat,
+            onChange: ss => {
+              (0, Ks.o)({
+                quickChat: ss
               })
             }
-          }), (0, BU.jsx)(Vp, {
-            label: UU("controller:settingsLeaderboardButton"),
-            hint: UU("controller:settingsLeaderboardButtonHint"),
-            options: wp.Z,
-            value: uU.leaderboardButton,
-            onChange: UU => {
-              (0, WU.o)({
-                leaderboardButton: UU
+          }), (0, ls.jsx)(xG, {
+            label: ss("controller:settingsLeaderboardButton"),
+            hint: ss("controller:settingsLeaderboardButtonHint"),
+            options: jG.gb,
+            value: ds.leaderboardButton,
+            onChange: ss => {
+              (0, Ks.o)({
+                leaderboardButton: ss
               })
             }
-          }), (0, BU.jsx)(Yp, {
-            text: UU("controller:settingsTester")
-          }), (0, BU.jsx)(vn, {})]
+          }), (0, ls.jsx)(dG, {
+            text: ss("controller:settingsTester")
+          }), (0, ls.jsx)(eG, {})]
         })
       }));
-    (0, aU.d)(tU);
-    for (const yn of (0, gU.o)()) yn.connected ? pU.h.handleConnectionEvent(yn) : pU.h.handleDisconnectionEvent(yn);
-    const Gn = () => null !== pU.h.getActivePad(),
-      Pn = () => aF.getState(),
-      hn = () => aF.isSteppingSlots(),
-      En = (UU, uU) => {
-        const FU = Ua.getFocused();
-        Ua.isActive() && FU && UU.contains(FU) && Ua.setFocus(uU, {
+    (0, Bs.b)(fs);
+    for (const HG of (0, Gs.u)()) HG.connected ? Ys.f.handleConnectionEvent(HG) : Ys.f.handleDisconnectionEvent(HG);
+    const SG = () => null !== Ys.f.getActivePad(),
+      bG = () => Bd.getState(),
+      WG = () => Bd.isSteppingSlots(),
+      cG = (ss, ds) => {
+        const xs = xf.getFocused();
+        xf.isActive() && xs && ss.contains(xs) && xf.setFocus(ds, {
           scroll: !1
         })
       }
   },
-  10123: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => NU,
-      g: () => dU
+  10204: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => rs,
+      f: () => Es
     });
-    var tU = FU(1762),
-      aU = FU(1755);
-    const gU = {
+    var fs = xs(1747),
+      Bs = xs(1742);
+    const Gs = {
         "054c": "playstation",
         "057e": "nintendo"
       },
-      pU = "28de",
-      nU = new Set(["1205"]),
-      NU = (UU, uU) => {
-        const FU = (0, tU.d)(UU);
-        if ((null === FU || void 0 === FU ? void 0 : FU.vendor) === pU) return nU.has(FU.product) ? "steamdeck" : "xbox";
-        if (FU && gU[FU.vendor]) return gU[FU.vendor];
-        if ((0, aU.c)(UU)) return "nintendo";
-        const NU = `${UU} ${null!==uU&&void 0!==uU?uU:""}`.toLowerCase();
-        return /dualsense|dualshock|playstation|sony/.test(NU) ? "playstation" : /nintendo|switch|joy-con|pro controller/.test(NU) ? "nintendo" : /steam deck/.test(NU) ? "steamdeck" : "xbox"
+      Ys = "28de",
+      Xs = new Set(["1205"]),
+      rs = (ss, ds) => {
+        const xs = (0, fs.e)(ss);
+        if ((null === xs || void 0 === xs ? void 0 : xs.vendor) === Ys) return Xs.has(xs.product) ? "steamdeck" : "xbox";
+        if (xs && Gs[xs.vendor]) return Gs[xs.vendor];
+        if ((0, Bs.b)(ss)) return "nintendo";
+        const rs = `${ss} ${null!==ds&&void 0!==ds?ds:""}`.toLowerCase();
+        return /dualsense|dualshock|playstation|sony/.test(rs) ? "playstation" : /nintendo|switch|joy-con|pro controller/.test(rs) ? "nintendo" : /steam deck/.test(rs) ? "steamdeck" : "xbox"
       },
-      dU = UU => {
-        var uU;
-        return (null === (uU = (0, tU.d)(UU)) || void 0 === uU ? void 0 : uU.vendor) === pU
+      Es = ss => {
+        var ds;
+        return (null === (ds = (0, fs.e)(ss)) || void 0 === ds ? void 0 : ds.vendor) === Ys
       }
   },
-  10167: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => dU,
-      f: () => nU
+  10243: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Es,
+      f: () => Xs
     });
-    var tU = FU(10120);
-    const aU = ["capture", "keyboard", "wheel", "inventory", "cursor", "focus", "gameplay"],
-      gU = new Set(["capture", "gameplay"]),
-      pU = ["Up", "Down", "Left", "Right"],
-      nU = UU => pU.includes(UU),
-      NU = .25;
-    const dU = new class {
+    var fs = xs(10197);
+    const Bs = ["capture", "keyboard", "wheel", "inventory", "cursor", "focus", "gameplay"],
+      Gs = new Set(["capture", "gameplay"]),
+      Ys = ["Up", "Down", "Left", "Right"],
+      Xs = ss => Ys.includes(ss),
+      rs = .25;
+    const Es = new class {
       constructor() {
-        this.consumers = new Map, this.activeName = null, this.ld = new Array(tU.bb).fill(!1), this.previousHeld = new Array(tU.bb).fill(!1), this.consumedButtons = new Array(tU.bb).fill(!1), this.suppressedReleases = new Array(tU.bb).fill(!1), this.wakeOwned = new Array(tU.bb).fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.peek = null, this.lastFrame = (0, tU.C)()
+        this.consumers = new Map, this.activeName = null, this.er = new Array(fs.W).fill(!1), this.previousHeld = new Array(fs.W).fill(!1), this.consumedButtons = new Array(fs.W).fill(!1), this.suppressedReleases = new Array(fs.W).fill(!1), this.wakeOwned = new Array(fs.W).fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.peek = null, this.lastFrame = (0, fs.w)()
       }
-      register(UU) {
-        return this.consumers.has(UU.name) && console.warn(`Controller consumer "${UU.name}" registered twice; the newer one replaces it.`), this.consumers.set(UU.name, UU), () => {
-          var uU;
-          this.consumers.get(UU.name) === UU && (this.activeName === UU.name ? (this.deactivateCurrent(), this.activeName = null, this.consumeAllHeld()) : (null === (uU = this.peek) || void 0 === uU ? void 0 : uU.over) === UU.name && (this.peek = null), this.consumers.delete(UU.name))
+      register(ss) {
+        return this.consumers.has(ss.name) && console.warn(`Controller consumer "${ss.name}" registered twice; the newer one replaces it.`), this.consumers.set(ss.name, ss), () => {
+          var ds;
+          this.consumers.get(ss.name) === ss && (this.activeName === ss.name ? (this.deactivateCurrent(), this.activeName = null, this.consumeAllHeld()) : (null === (ds = this.peek) || void 0 === ds ? void 0 : ds.over) === ss.name && (this.peek = null), this.consumers.delete(ss.name))
         }
       }
       getActiveConsumerName() {
         return this.activeName
       }
-      isButtonHeld(UU) {
-        return this.ld[(0, tU.p)(UU)]
+      isButtonHeld(ss) {
+        return this.er[(0, fs.k)(ss)]
       }
       getLastFrame() {
         return this.lastFrame
@@ -6930,135 +6928,135 @@ export const modules = {
         this.deactivateCurrent(), this.activeName = null, this.consumeAllHeld()
       }
       reset() {
-        this.deactivateCurrent(), this.activeName = null, this.ld = new Array(tU.bb).fill(!1), this.previousHeld = new Array(tU.bb).fill(!1), this.consumedButtons.fill(!1), this.suppressedReleases.fill(!1), this.wakeOwned.fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.lastFrame = (0, tU.C)()
+        this.deactivateCurrent(), this.activeName = null, this.er = new Array(fs.W).fill(!1), this.previousHeld = new Array(fs.W).fill(!1), this.consumedButtons.fill(!1), this.suppressedReleases.fill(!1), this.wakeOwned.fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.lastFrame = (0, fs.w)()
       }
-      dispatch(UU, uU) {
-        let FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this.lastFrame = UU, this.previousHeld = this.ld, this.ld = (0, tU.v)(UU.values, this.previousHeld);
-        for (let gU = 0; gU < tU.bb; gU++) this.suppressedReleases[gU] = !this.ld[gU] && this.consumedButtons[gU], this.ld[gU] || (this.consumedButtons[gU] = !1), this.wakeOwned[gU] && (this.ld[gU] ? (this.consumedButtons[gU] = !0, this.wakeOwned[gU] = !1) : UU.values[gU] < tU.Z && (this.wakeOwned[gU] = !1));
-        Math.hypot(UU.leftStick.x, UU.leftStick.y) < NU && (this.leftStickConsumed = !1), Math.hypot(UU.rightStick.x, UU.rightStick.y) < NU && (this.rightStickConsumed = !1);
-        const aU = this.pickActive();
-        if ((null === aU || void 0 === aU ? void 0 : aU.name) !== this.activeName) {
-          var pU, nU, dU, AU, oU, WU;
-          const UU = this.activeName,
-            uU = {
+      dispatch(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this.lastFrame = ss, this.previousHeld = this.er, this.er = (0, fs.p)(ss.values, this.previousHeld);
+        for (let Gs = 0; Gs < fs.W; Gs++) this.suppressedReleases[Gs] = !this.er[Gs] && this.consumedButtons[Gs], this.er[Gs] || (this.consumedButtons[Gs] = !1), this.wakeOwned[Gs] && (this.er[Gs] ? (this.consumedButtons[Gs] = !0, this.wakeOwned[Gs] = !1) : ss.values[Gs] < fs.V && (this.wakeOwned[Gs] = !1));
+        Math.hypot(ss.leftStick.x, ss.leftStick.y) < rs && (this.leftStickConsumed = !1), Math.hypot(ss.rightStick.x, ss.rightStick.y) < rs && (this.rightStickConsumed = !1);
+        const Bs = this.pickActive();
+        if ((null === Bs || void 0 === Bs ? void 0 : Bs.name) !== this.activeName) {
+          var Ys, Xs, Es, qs, Ns, Ks;
+          const ss = this.activeName,
+            ds = {
               left: !this.leftStickConsumed,
               right: !this.rightStickConsumed
             },
-            FU = null !== (pU = null === aU || void 0 === aU || null === (nU = aU.peek) || void 0 === nU ? void 0 : nU.call(aU)) && void 0 !== pU ? pU : null,
-            gU = null === UU && !!FU && !(null === (dU = this.consumers.get(FU.over)) || void 0 === dU || !dU.onPeekFrame),
-            NU = FU && (FU.over === UU || gU) ? FU : null,
-            KU = null !== this.peek && this.peek.over === (null === aU || void 0 === aU ? void 0 : aU.name) ? this.peek : null;
-          this.deactivateCurrent(null !== NU, null !== KU), this.activeName = null !== (AU = null === aU || void 0 === aU ? void 0 : aU.name) && void 0 !== AU ? AU : null, null === UU || this.handOffPending || this.consumeAllHeld();
-          const xU = null === (oU = null !== NU && void 0 !== NU ? NU : KU) || void 0 === oU ? void 0 : oU.stick;
-          "left" === xU && uU.left ? this.leftStickConsumed = !1 : "right" === xU && uU.right && (this.rightStickConsumed = !1), this.peek = NU, aU || null === UU ? aU && (null === (WU = this.idleResume) || void 0 === WU ? void 0 : WU.name) === aU.name && (this.idleResume.left && (this.leftStickConsumed = !1), this.idleResume.right && (this.rightStickConsumed = !1)) : this.idleResume = {
-            name: UU,
-            left: uU.left && this.leftStickConsumed,
-            right: uU.right && this.rightStickConsumed
-          }, aU && (this.idleResume = null);
-          for (let aU = 0; aU < tU.bb; aU++) this.previousHeld[aU] && !this.ld[aU] && (this.suppressedReleases[aU] = !0)
+            xs = null !== (Ys = null === Bs || void 0 === Bs || null === (Xs = Bs.peek) || void 0 === Xs ? void 0 : Xs.call(Bs)) && void 0 !== Ys ? Ys : null,
+            Gs = null === ss && !!xs && !(null === (Es = this.consumers.get(xs.over)) || void 0 === Es || !Es.onPeekFrame),
+            rs = xs && (xs.over === ss || Gs) ? xs : null,
+            ws = null !== this.peek && this.peek.over === (null === Bs || void 0 === Bs ? void 0 : Bs.name) ? this.peek : null;
+          this.deactivateCurrent(null !== rs, null !== ws), this.activeName = null !== (qs = null === Bs || void 0 === Bs ? void 0 : Bs.name) && void 0 !== qs ? qs : null, null === ss || this.handOffPending || this.consumeAllHeld();
+          const Ls = null === (Ns = null !== rs && void 0 !== rs ? rs : ws) || void 0 === Ns ? void 0 : Ns.stick;
+          "left" === Ls && ds.left ? this.leftStickConsumed = !1 : "right" === Ls && ds.right && (this.rightStickConsumed = !1), this.peek = rs, Bs || null === ss ? Bs && (null === (Ks = this.idleResume) || void 0 === Ks ? void 0 : Ks.name) === Bs.name && (this.idleResume.left && (this.leftStickConsumed = !1), this.idleResume.right && (this.rightStickConsumed = !1)) : this.idleResume = {
+            name: ss,
+            left: ds.left && this.leftStickConsumed,
+            right: ds.right && this.rightStickConsumed
+          }, Bs && (this.idleResume = null);
+          for (let Bs = 0; Bs < fs.W; Bs++) this.previousHeld[Bs] && !this.er[Bs] && (this.suppressedReleases[Bs] = !0)
         }
-        var KU, xU;
-        (this.handOffPending = !1, aU) && (FU && !gU.has(aU.name) && this.consumeWakePress(aU), aU.onFrame(this.buildInput(UU, uU, FU)), this.peek && (null === (KU = this.consumers.get(this.peek.over)) || void 0 === KU || null === (xU = KU.onPeekFrame) || void 0 === xU || xU.call(KU, this.buildInput(UU, uU, !1, this.peek.stick))))
+        var ws, Ls;
+        (this.handOffPending = !1, Bs) && (xs && !Gs.has(Bs.name) && this.consumeWakePress(Bs), Bs.onFrame(this.buildInput(ss, ds, xs)), this.peek && (null === (ws = this.consumers.get(this.peek.over)) || void 0 === ws || null === (Ls = ws.onPeekFrame) || void 0 === Ls || Ls.call(ws, this.buildInput(ss, ds, !1, this.peek.stick))))
       }
-      consumeWakePress(UU) {
-        for (let aU = 0; aU < tU.bb; aU++) {
-          var uU, FU;
-          const gU = tU.fb[aU];
-          (null !== (uU = null === (FU = UU.wakePressActs) || void 0 === FU ? void 0 : FU.call(UU, gU)) && void 0 !== uU ? uU : pU.includes(gU)) || (this.ld[aU] ? this.consumedButtons[aU] = !0 : this.lastFrame.values[aU] >= tU.W && (this.wakeOwned[aU] = !0))
+      consumeWakePress(ss) {
+        for (let Bs = 0; Bs < fs.W; Bs++) {
+          var ds, xs;
+          const Gs = fs.Z[Bs];
+          (null !== (ds = null === (xs = ss.wakePressActs) || void 0 === xs ? void 0 : xs.call(ss, Gs)) && void 0 !== ds ? ds : Ys.includes(Gs)) || (this.er[Bs] ? this.consumedButtons[Bs] = !0 : this.lastFrame.values[Bs] >= fs.U && (this.wakeOwned[Bs] = !0))
         }
       }
       pickActive() {
-        for (const UU of aU) {
-          const uU = this.consumers.get(UU);
-          if (uU && uU.isActive()) return uU
+        for (const ss of Bs) {
+          const ds = this.consumers.get(ss);
+          if (ds && ds.isActive()) return ds
         }
         return null
       }
       deactivateCurrent() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        var FU, tU, aU, gU;
-        this.activeName && (null === (FU = this.consumers.get(this.activeName)) || void 0 === FU || null === (tU = FU.onDeactivate) || void 0 === tU || tU.call(FU, UU));
-        this.peek && !uU && (null === (aU = this.consumers.get(this.peek.over)) || void 0 === aU || null === (gU = aU.onDeactivate) || void 0 === gU || gU.call(aU, !1));
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        var xs, fs, Bs, Gs;
+        this.activeName && (null === (xs = this.consumers.get(this.activeName)) || void 0 === xs || null === (fs = xs.onDeactivate) || void 0 === fs || fs.call(xs, ss));
+        this.peek && !ds && (null === (Bs = this.consumers.get(this.peek.over)) || void 0 === Bs || null === (Gs = Bs.onDeactivate) || void 0 === Gs || Gs.call(Bs, !1));
         this.peek = null
       }
       consumeAllHeld() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         this.idleResume = null;
-        for (let aU = 0; aU < tU.bb; aU++) this.ld[aU] && (this.consumedButtons[aU] = !0);
+        for (let Bs = 0; Bs < fs.W; Bs++) this.er[Bs] && (this.consumedButtons[Bs] = !0);
         const {
-          leftStick: uU,
-          rightStick: FU
+          leftStick: ds,
+          rightStick: xs
         } = this.lastFrame;
-        this.leftStickConsumed = "left" !== UU && (this.leftStickConsumed || Math.hypot(uU.x, uU.y) >= NU), this.rightStickConsumed = "right" !== UU && (this.rightStickConsumed || Math.hypot(FU.x, FU.y) >= NU)
+        this.leftStickConsumed = "left" !== ss && (this.leftStickConsumed || Math.hypot(ds.x, ds.y) >= rs), this.rightStickConsumed = "right" !== ss && (this.rightStickConsumed || Math.hypot(xs.x, xs.y) >= rs)
       }
       handOffHeldInput() {
         this.handOffPending = !0
       }
-      consumeButton(UU) {
-        const uU = (0, tU.p)(UU);
-        this.ld[uU] && (this.consumedButtons[uU] = !0)
+      consumeButton(ss) {
+        const ds = (0, fs.k)(ss);
+        this.er[ds] && (this.consumedButtons[ds] = !0)
       }
-      buildInput(UU, uU, FU, aU) {
-        const gU = this.ld,
-          pU = this.previousHeld,
-          nU = aU ? new Array(tU.bb).fill(!0) : [...this.consumedButtons],
-          NU = aU ? nU : [...this.suppressedReleases],
-          dU = !this.leftStickConsumed && (!aU || "left" === aU),
-          AU = !this.rightStickConsumed && (!aU || "right" === aU);
+      buildInput(ss, ds, xs, Bs) {
+        const Gs = this.er,
+          Ys = this.previousHeld,
+          Xs = Bs ? new Array(fs.W).fill(!0) : [...this.consumedButtons],
+          rs = Bs ? Xs : [...this.suppressedReleases],
+          Es = !this.leftStickConsumed && (!Bs || "left" === Bs),
+          qs = !this.rightStickConsumed && (!Bs || "right" === Bs);
         return {
-          frame: UU,
-          dtMs: uU,
-          isHeld: UU => {
-            const uU = (0, tU.p)(UU);
-            return gU[uU] && !nU[uU]
+          frame: ss,
+          dtMs: ds,
+          isHeld: ss => {
+            const ds = (0, fs.k)(ss);
+            return Gs[ds] && !Xs[ds]
           },
-          wasPressed: UU => {
-            const uU = (0, tU.p)(UU);
-            return gU[uU] && !pU[uU] && !nU[uU]
+          wasPressed: ss => {
+            const ds = (0, fs.k)(ss);
+            return Gs[ds] && !Ys[ds] && !Xs[ds]
           },
-          wasReleased: UU => {
-            const uU = (0, tU.p)(UU);
-            return !gU[uU] && pU[uU] && !NU[uU]
+          wasReleased: ss => {
+            const ds = (0, fs.k)(ss);
+            return !Gs[ds] && Ys[ds] && !rs[ds]
           },
-          value: uU => {
-            const FU = (0, tU.p)(uU);
-            return nU[FU] ? 0 : UU.values[FU]
+          value: ds => {
+            const xs = (0, fs.k)(ds);
+            return Xs[xs] ? 0 : ss.values[xs]
           },
-          leftStick: dU ? UU.leftStick : {
+          leftStick: Es ? ss.leftStick : {
             x: 0,
             y: 0
           },
-          rightStick: AU ? UU.rightStick : {
+          rightStick: qs ? ss.rightStick : {
             x: 0,
             y: 0
           },
-          wokeDevice: FU
+          wokeDevice: xs
         }
       }
     }
   },
-  10145: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => oU.d,
-      e: () => oU.f,
-      i: () => yU,
-      k: () => cU,
-      o: () => zU,
-      q: () => JU
+  10216: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ns.d,
+      i: () => Ns.e,
+      l: () => cs,
+      m: () => Hs,
+      o: () => vs,
+      q: () => Us
     });
-    var tU = FU(55),
-      aU = FU(25),
-      gU = FU(1789),
-      pU = FU(34),
-      nU = FU(10152),
-      NU = FU(10120),
-      dU = FU(10139),
-      AU = FU(10113),
-      oU = FU(2393),
-      WU = FU(10159);
-    const KU = {
+    var fs = xs(66),
+      Bs = xs(19),
+      Gs = xs(1765),
+      Ys = xs(31),
+      Xs = xs(10221),
+      rs = xs(10197),
+      Es = xs(10213),
+      qs = xs(10192),
+      Ns = xs(2364),
+      Ks = xs(10229);
+    const ws = {
         lookSensitivityX: 100,
         lookSensitivityY: 100,
         aimLookSensitivity: 100,
@@ -7092,47 +7090,47 @@ export const modules = {
         emoteButton: "tapHold",
         bindings: {}
       },
-      xU = "controllerSettings",
-      LU = ["bindings", "promptFamily", "hideButtonHints", "swapSticks", "swapConfirmBack", "leaderboardButton"],
-      eU = ["auto", ...nU.c],
-      bU = (UU, uU) => "string" === typeof uU && UU.includes(uU),
-      qU = UU => uU => "number" === typeof uU && Number.isFinite(uU) ? (0, WU.y)(uU, UU) : void 0,
-      CU = UU => "boolean" === typeof UU ? UU : void 0,
-      vU = UU => uU => bU(UU, uU) ? uU : void 0,
-      iU = {
-        lookSensitivityX: qU(WU.qb),
-        lookSensitivityY: qU(WU.qb),
-        aimLookSensitivity: qU(WU.o),
-        invertLookX: CU,
-        invertLookY: CU,
-        lookCurve: vU(NU.V),
-        lookDeadzone: qU(WU.B),
-        moveDeadzone: qU(WU.B),
-        swapSticks: CU,
-        autoSprint: CU,
-        sneakMode: vU(["toggle", "hold"]),
-        tapHoldTime: vU(["short", "medium", "long"]),
-        attackMode: vU(["hold", "toggle"]),
-        promptFamily: vU(eU),
-        hideButtonHints: CU,
-        vibration: CU,
-        cursorSpeed: qU(WU.z),
-        cursorMagnetism: CU,
-        buttonRepeat: vU(NU.r),
-        largePointer: CU,
-        menuBackToCategories: CU,
-        swapConfirmBack: CU,
-        menuNavigation: vU(["hybrid", "focus", "cursor"]),
-        inventoryNavigation: vU(["hybrid", "slot", "cursor"]),
-        quickChat: vU(["wheel", "off"]),
-        leaderboardButton: vU(["shop", "leaderboard"]),
-        gyroAiming: CU,
-        gyroSensitivity: qU(WU.Q),
-        gyroActivation: vU(["always", "aiming", "button"]),
-        gyroButton: vU(NU.fb),
-        emoteButton: vU(["tapHold", "wheel"])
+      Ls = "controllerSettings",
+      Vs = ["bindings", "promptFamily", "hideButtonHints", "swapSticks", "swapConfirmBack", "leaderboardButton"],
+      Fs = ["auto", ...Xs.c],
+      is = (ss, ds) => "string" === typeof ds && ss.includes(ds),
+      Os = ss => ds => "number" === typeof ds && Number.isFinite(ds) ? (0, Ks.D)(ds, ss) : void 0,
+      ps = ss => "boolean" === typeof ss ? ss : void 0,
+      us = ss => ds => is(ss, ds) ? ds : void 0,
+      gs = {
+        lookSensitivityX: Os(Ks.rb),
+        lookSensitivityY: Os(Ks.rb),
+        aimLookSensitivity: Os(Ks.o),
+        invertLookX: ps,
+        invertLookY: ps,
+        lookCurve: us(rs.R),
+        lookDeadzone: Os(Ks.K),
+        moveDeadzone: Os(Ks.K),
+        swapSticks: ps,
+        autoSprint: ps,
+        sneakMode: us(["toggle", "hold"]),
+        tapHoldTime: us(["short", "medium", "long"]),
+        attackMode: us(["hold", "toggle"]),
+        promptFamily: us(Fs),
+        hideButtonHints: ps,
+        vibration: ps,
+        cursorSpeed: Os(Ks.G),
+        cursorMagnetism: ps,
+        buttonRepeat: us(rs.l),
+        largePointer: ps,
+        menuBackToCategories: ps,
+        swapConfirmBack: ps,
+        menuNavigation: us(["hybrid", "focus", "cursor"]),
+        inventoryNavigation: us(["hybrid", "slot", "cursor"]),
+        quickChat: us(["wheel", "off"]),
+        leaderboardButton: us(["shop", "leaderboard"]),
+        gyroAiming: ps,
+        gyroSensitivity: Os(Ks._),
+        gyroActivation: us(["always", "aiming", "button"]),
+        gyroButton: us(rs.Z),
+        emoteButton: us(["tapHold", "wheel"])
       },
-      sU = [{
+      es = [{
         param: "padMenuNav",
         key: "menuNavigation"
       }, {
@@ -7151,195 +7149,195 @@ export const modules = {
         param: "padLeaderboardButton",
         key: "leaderboardButton"
       }],
-      GU = UU => {
-        const uU = {};
-        if ("object" !== typeof UU || null === UU) return uU;
-        for (const [FU, tU] of Object.entries(UU)) Object.prototype.hasOwnProperty.call(dU.i, FU) && bU(NU.fb, tU) && (uU[FU] = tU);
-        return uU
+      Rs = ss => {
+        const ds = {};
+        if ("object" !== typeof ss || null === ss) return ds;
+        for (const [xs, fs] of Object.entries(ss)) Object.prototype.hasOwnProperty.call(Es.i, xs) && is(rs.Z, fs) && (ds[xs] = fs);
+        return ds
       },
-      PU = UU => {
-        const uU = {};
-        for (const FU of Object.keys(KU))("bindings" === FU ? Object.keys(UU.bindings).length > 0 : UU[FU] !== KU[FU]) && (uU[FU] = UU[FU]);
-        0 !== Object.keys(uU).length ? pU.g.setItem(xU, uU) : pU.g.removeItem(xU)
+      Ss = ss => {
+        const ds = {};
+        for (const xs of Object.keys(ws))("bindings" === xs ? Object.keys(ss.bindings).length > 0 : ss[xs] !== ws[xs]) && (ds[xs] = ss[xs]);
+        0 !== Object.keys(ds).length ? Ys.i.setItem(Ls, ds) : Ys.i.removeItem(Ls)
       };
-    let hU = (() => {
-        const UU = pU.g.getItem(xU),
-          uU = (UU => {
-            const uU = "object" === typeof UU && null !== UU ? UU : {},
-              FU = {
-                ...KU,
-                bindings: GU(uU.bindings)
+    let bs = (() => {
+        const ss = Ys.i.getItem(Ls),
+          ds = (ss => {
+            const ds = "object" === typeof ss && null !== ss ? ss : {},
+              xs = {
+                ...ws,
+                bindings: Rs(ds.bindings)
               };
-            for (const aU of Object.keys(iU)) {
-              const UU = iU[aU](uU[aU]);
-              void 0 !== UU && (FU[aU] = UU)
+            for (const Bs of Object.keys(gs)) {
+              const ss = gs[Bs](ds[Bs]);
+              void 0 !== ss && (xs[Bs] = ss)
             }
-            const tU = Object.keys(uU).filter((UU => !!Object.prototype.hasOwnProperty.call(KU, UU) && ("bindings" === UU ? "object" !== typeof uU.bindings || null === uU.bindings || Object.keys(uU.bindings).length !== Object.keys(FU.bindings).length : FU[UU] !== uU[UU])));
-            return tU.length > 0 && console.warn(`Stored controller settings had invalid values, replaced with defaults: ${tU.join(", ")}`), FU
-          })(UU);
-        return null !== UU && void 0 !== UU && PU(uU), uU
+            const fs = Object.keys(ds).filter((ss => !!Object.prototype.hasOwnProperty.call(ws, ss) && ("bindings" === ss ? "object" !== typeof ds.bindings || null === ds.bindings || Object.keys(ds.bindings).length !== Object.keys(xs.bindings).length : xs[ss] !== ds[ss])));
+            return fs.length > 0 && console.warn(`Stored controller settings had invalid values, replaced with defaults: ${fs.join(", ")}`), xs
+          })(ss);
+        return null !== ss && void 0 !== ss && Ss(ds), ds
       })(),
-      EU = {
-        ...hU,
+      Ws = {
+        ...bs,
         ...(() => {
           if ("undefined" === typeof window) return {};
-          const UU = {},
-            uU = new URLSearchParams(window.location.search);
+          const ss = {},
+            ds = new URLSearchParams(window.location.search);
           for (const {
-              param: FU,
-              key: tU
+              param: xs,
+              key: fs
             }
-            of sU) {
-            const aU = iU[tU](uU.get(FU));
-            void 0 !== aU && (UU[tU] = aU)
+            of es) {
+            const Bs = gs[fs](ds.get(xs));
+            void 0 !== Bs && (ss[fs] = Bs)
           }
-          return UU
+          return ss
         })()
       };
-    const yU = () => EU,
-      cU = () => {
-        var UU, uU;
-        const FU = yU().promptFamily;
-        return "auto" !== FU ? FU : null !== (UU = null === (uU = AU.h.getActivePad()) || void 0 === uU ? void 0 : uU.family) && void 0 !== UU ? UU : "xbox"
+    const cs = () => Ws,
+      Hs = () => {
+        var ss, ds;
+        const xs = cs().promptFamily;
+        return "auto" !== xs ? xs : null !== (ss = null === (ds = qs.f.getActivePad()) || void 0 === ds ? void 0 : ds.family) && void 0 !== ss ? ss : "xbox"
       },
-      zU = UU => {
-        const uU = EU;
-        hU = {
-          ...hU,
-          ...UU
-        }, PU(hU), EU = {
-          ...EU,
-          ...UU
-        }, (UU => {
-          aU.h.ao(oU.f, EU), LU.some((uU => UU[uU] !== EU[uU])) && aU.h.ao(oU.d, EU)
-        })(uU)
+      vs = ss => {
+        const ds = Ws;
+        bs = {
+          ...bs,
+          ...ss
+        }, Ss(bs), Ws = {
+          ...Ws,
+          ...ss
+        }, (ss => {
+          Bs.k.EE(Ns.e, Ws), Vs.some((ds => ss[ds] !== Ws[ds])) && Bs.k.EE(Ns.d, Ws)
+        })(ds)
       },
-      JU = () => {
-        const [UU, uU] = (0, tU.useState)(EU);
-        return (0, gU.d)(oU.f, uU), UU
+      Us = () => {
+        const [ss, ds] = (0, fs.useState)(Ws);
+        return (0, Gs.e)(Ns.e, ds), ss
       }
   },
-  10649: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => aU
+  10712: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Bs
     });
-    const tU = new Set(["Alt", "AltGraph", "Meta", "OS", "AudioVolumeUp", "AudioVolumeDown", "AudioVolumeMute", "MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaTrackNext", "MediaTrackPrevious", "BrowserBack", "BrowserForward", "BrowserHome", "GoBack", "LaunchApplication1", "LaunchApplication2", "LaunchMail", "PrintScreen", "Unidentified"]),
-      aU = UU => tU.has(UU)
+    const fs = new Set(["Alt", "AltGraph", "Meta", "OS", "AudioVolumeUp", "AudioVolumeDown", "AudioVolumeMute", "MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaTrackNext", "MediaTrackPrevious", "BrowserBack", "BrowserForward", "BrowserHome", "GoBack", "LaunchApplication1", "LaunchApplication2", "LaunchMail", "PrintScreen", "Unidentified"]),
+      Bs = ss => fs.has(ss)
   },
-  10113: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => LU.c,
-      h: () => CU
+  10192: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Vs.b,
+      f: () => ps
     });
-    var tU = FU(10120),
-      aU = FU(10123);
-    const gU = .1,
-      pU = .3;
-    class nU {
+    var fs = xs(10197),
+      Bs = xs(10204);
+    const Gs = .1,
+      Ys = .3;
+    class Xs {
       constructor() {
         this.deadzone = 0, this.anchor = null, this.steadyMs = 0, this.lastMs = null, this.returning = !0, this.anchorLearned = !1
       }
-      observe(UU, uU) {
-        const FU = null === this.lastMs ? 0 : Math.min(Math.max(0, uU - this.lastMs), 100);
-        this.lastMs = uU;
-        const tU = Math.hypot(UU.x, UU.y);
-        if (tU >= pU) return this.anchor = null, void(this.returning = !0);
-        tU >= gU || (this.returning = !1);
-        const aU = this.anchor;
-        if (!aU || Math.hypot(UU.x - aU.x, UU.y - aU.y) > .03) return this.anchorLearned && (this.returning = !1), this.anchor = {
-          x: UU.x,
-          y: UU.y
+      observe(ss, ds) {
+        const xs = null === this.lastMs ? 0 : Math.min(Math.max(0, ds - this.lastMs), 100);
+        this.lastMs = ds;
+        const fs = Math.hypot(ss.x, ss.y);
+        if (fs >= Ys) return this.anchor = null, void(this.returning = !0);
+        fs >= Gs || (this.returning = !1);
+        const Bs = this.anchor;
+        if (!Bs || Math.hypot(ss.x - Bs.x, ss.y - Bs.y) > .03) return this.anchorLearned && (this.returning = !1), this.anchor = {
+          x: ss.x,
+          y: ss.y
         }, this.steadyMs = 0, void(this.anchorLearned = !1);
-        if (this.steadyMs += FU, this.steadyMs < 1e3) return;
-        const nU = Math.max(tU, Math.hypot(aU.x, aU.y));
-        nU < gU ? this.deadzone = 0 : this.returning && (this.deadzone = nU + .05, this.anchorLearned = !0)
+        if (this.steadyMs += xs, this.steadyMs < 1e3) return;
+        const Xs = Math.max(fs, Math.hypot(Bs.x, Bs.y));
+        Xs < Gs ? this.deadzone = 0 : this.returning && (this.deadzone = Xs + .05, this.anchorLearned = !0)
       }
       getDeadzone() {
         return this.deadzone
       }
-      apply(UU) {
-        return Math.hypot(UU.x, UU.y) < this.deadzone ? {
+      apply(ss) {
+        return Math.hypot(ss.x, ss.y) < this.deadzone ? {
           x: 0,
           y: 0
-        } : UU
+        } : ss
       }
     }
-    const NU = (UU, uU) => {
-        var FU, tU;
-        return null !== (FU = UU && (null === (tU = Object.getOwnPropertyDescriptor(UU, uU)) || void 0 === tU ? void 0 : tU.get)) && void 0 !== FU ? FU : null
+    const rs = (ss, ds) => {
+        var xs, fs;
+        return null !== (xs = ss && (null === (fs = Object.getOwnPropertyDescriptor(ss, ds)) || void 0 === fs ? void 0 : fs.get)) && void 0 !== xs ? xs : null
       },
-      dU = UU => {
-        const uU = UU.vendorName;
-        return "string" === typeof uU ? uU : void 0
+      Es = ss => {
+        const ds = ss.vendorName;
+        return "string" === typeof ds ? ds : void 0
       },
-      AU = ((UU, uU) => {
-        const FU = NU(UU, "index"),
-          tU = NU(UU, "id"),
-          aU = NU(UU, "connected"),
-          gU = NU(UU, "mapping"),
-          pU = NU(UU, "buttons"),
-          nU = NU(UU, "axes"),
-          AU = NU(uU, "pressed"),
-          oU = NU(uU, "value");
-        return FU && tU && aU && gU && pU && nU && AU && oU ? UU => {
-          const uU = pU.call(UU),
-            NU = nU.call(UU),
-            WU = {
-              index: Number(FU.call(UU)),
-              id: String(tU.call(UU)),
-              connected: !0 === aU.call(UU),
-              mapping: String(gU.call(UU)),
+      qs = ((ss, ds) => {
+        const xs = rs(ss, "index"),
+          fs = rs(ss, "id"),
+          Bs = rs(ss, "connected"),
+          Gs = rs(ss, "mapping"),
+          Ys = rs(ss, "buttons"),
+          Xs = rs(ss, "axes"),
+          qs = rs(ds, "pressed"),
+          Ns = rs(ds, "value");
+        return xs && fs && Bs && Gs && Ys && Xs && qs && Ns ? ss => {
+          const ds = Ys.call(ss),
+            rs = Xs.call(ss),
+            Ks = {
+              index: Number(xs.call(ss)),
+              id: String(fs.call(ss)),
+              connected: !0 === Bs.call(ss),
+              mapping: String(Gs.call(ss)),
               buttons: [],
               axes: [],
-              vendorName: dU(UU)
+              vendorName: Es(ss)
             };
-          for (let FU = 0; FU < uU.length; FU++) WU.buttons.push({
-            pressed: !0 === AU.call(uU[FU]),
-            value: Number(oU.call(uU[FU]))
+          for (let xs = 0; xs < ds.length; xs++) Ks.buttons.push({
+            pressed: !0 === qs.call(ds[xs]),
+            value: Number(Ns.call(ds[xs]))
           });
-          for (let FU = 0; FU < NU.length; FU++) WU.axes.push(Number(NU[FU]));
-          return WU
+          for (let xs = 0; xs < rs.length; xs++) Ks.axes.push(Number(rs[xs]));
+          return Ks
         } : null
       })("undefined" === typeof Gamepad ? null : Gamepad.prototype, "undefined" === typeof GamepadButton ? null : GamepadButton.prototype),
-      oU = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads;
-    var WU = FU(1747),
-      KU = FU(1755);
-    const xU = UU => ({
-      pressed: UU,
-      value: UU ? 1 : 0
+      Ns = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads;
+    var Ks = xs(1734),
+      ws = xs(1742);
+    const Ls = ss => ({
+      pressed: ss,
+      value: ss ? 1 : 0
     });
-    var LU = FU(2393);
-    const eU = pU,
-      bU = UU => {
-        const uU = new Array(tU.bb).fill(0);
-        for (let FU = 0; FU < tU.bb && FU < UU.buttons.length; FU++) {
-          const aU = UU.buttons[FU];
-          uU[FU] = aU.pressed && !(0, tU.R)(FU) ? Math.max(aU.value, tU.G) : aU.value
+    var Vs = xs(2364);
+    const Fs = Ys,
+      is = ss => {
+        const ds = new Array(fs.W).fill(0);
+        for (let xs = 0; xs < fs.W && xs < ss.buttons.length; xs++) {
+          const Bs = ss.buttons[xs];
+          ds[xs] = Bs.pressed && !(0, fs.N)(xs) ? Math.max(Bs.value, fs.z) : Bs.value
         }
-        return uU
+        return ds
       },
-      qU = (UU, uU) => {
-        var FU, tU;
+      Os = (ss, ds) => {
+        var xs, fs;
         return {
-          x: null !== (FU = UU.axes[uU]) && void 0 !== FU ? FU : 0,
-          y: null !== (tU = UU.axes[uU + 1]) && void 0 !== tU ? tU : 0
+          x: null !== (xs = ss.axes[ds]) && void 0 !== xs ? xs : 0,
+          y: null !== (fs = ss.axes[ds + 1]) && void 0 !== fs ? fs : 0
         }
       };
-    const CU = new class {
-      constructor(UU, uU) {
-        let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : AU;
-        this.readGamepads = UU, this.requireTrustedPads = uU, this.nativeReader = FU, this.running = !1, this.listening = !1, this.rafId = 0, this.lastTimestampMs = 0, this.activeInfo = null, this.slots = [], this.trustedIndices = new Set, this.warnedNonStandardIds = new Set, this.loggedReadError = !1, this.frameListeners = new Set, this.connectionListeners = new Set, this.anyPadConnected = !1, this.connectedListeners = new Set, this.handleConnectionEvent = UU => {
-          UU.isTrusted && this.trustedIndices.add(UU.gamepad.index), this.wake()
-        }, this.handleDisconnectionEvent = UU => {
-          this.trustedIndices.delete(UU.gamepad.index)
-        }, this.Bo = UU => {
+    const ps = new class {
+      constructor(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : qs;
+        this.readGamepads = ss, this.requireTrustedPads = ds, this.nativeReader = xs, this.running = !1, this.listening = !1, this.rafId = 0, this.lastTimestampMs = 0, this.activeInfo = null, this.slots = [], this.trustedIndices = new Set, this.warnedNonStandardIds = new Set, this.loggedReadError = !1, this.frameListeners = new Set, this.connectionListeners = new Set, this.anyPadConnected = !1, this.connectedListeners = new Set, this.handleConnectionEvent = ss => {
+          ss.isTrusted && this.trustedIndices.add(ss.gamepad.index), this.wake()
+        }, this.handleDisconnectionEvent = ss => {
+          this.trustedIndices.delete(ss.gamepad.index)
+        }, this.zE = ss => {
           if (this.rafId = 0, !this.running) return;
-          const uU = 0 === this.lastTimestampMs ? 16 : Math.min(100, UU - this.lastTimestampMs);
-          this.lastTimestampMs = UU;
+          const ds = 0 === this.lastTimestampMs ? 16 : Math.min(100, ss - this.lastTimestampMs);
+          this.lastTimestampMs = ss;
           try {
-            this.poll(UU, uU)
+            this.poll(ss, ds)
           } finally {
-            this.anyPadConnected && (this.rafId = requestAnimationFrame(this.Bo))
+            this.anyPadConnected && (this.rafId = requestAnimationFrame(this.zE))
           }
         }
       }
@@ -7352,14 +7350,14 @@ export const modules = {
       listenForConnections() {
         this.listening || "undefined" === typeof window || (this.listening = !0, window.addEventListener("gamepadconnected", this.handleConnectionEvent), window.addEventListener("gamepaddisconnected", this.handleDisconnectionEvent))
       }
-      onFrame(UU) {
-        return this.frameListeners.add(UU), () => {
-          this.frameListeners.delete(UU)
+      onFrame(ss) {
+        return this.frameListeners.add(ss), () => {
+          this.frameListeners.delete(ss)
         }
       }
-      onActivePadChanged(UU) {
-        return this.connectionListeners.add(UU), () => {
-          this.connectionListeners.delete(UU)
+      onActivePadChanged(ss) {
+        return this.connectionListeners.add(ss), () => {
+          this.connectionListeners.delete(ss)
         }
       }
       getActivePad() {
@@ -7368,212 +7366,212 @@ export const modules = {
       hasConnectedPad() {
         return this.anyPadConnected
       }
-      onConnectedPadsChanged(UU) {
-        return this.connectedListeners.add(UU), () => {
-          this.connectedListeners.delete(UU)
+      onConnectedPadsChanged(ss) {
+        return this.connectedListeners.add(ss), () => {
+          this.connectedListeners.delete(ss)
         }
       }
       getActiveGamepad() {
         if (!this.activeInfo) return null;
-        const UU = this.readPads()[this.activeInfo.index],
-          uU = UU ? this.readPad(UU) : null;
-        return uU && uU.id === this.activeInfo.id ? UU : null
+        const ss = this.readPads()[this.activeInfo.index],
+          ds = ss ? this.readPad(ss) : null;
+        return ds && ds.id === this.activeInfo.id ? ss : null
       }
-      poll(UU, uU) {
-        var FU, aU;
-        const gU = this.readPads();
-        let pU = null,
-          NU = !1;
-        const dU = [],
-          AU = Math.max(gU.length, this.slots.length);
-        for (let CU = 0; CU < AU; CU++) {
-          var oU;
-          const uU = CU < gU.length ? gU[CU] : null,
-            FU = uU ? this.readPad(uU) : null;
-          if (!FU || !FU.connected || !this.isUsable(FU)) {
-            this.slots[CU] = null;
+      poll(ss, ds) {
+        var xs, Bs;
+        const Gs = this.readPads();
+        let Ys = null,
+          rs = !1;
+        const Es = [],
+          qs = Math.max(Gs.length, this.slots.length);
+        for (let ps = 0; ps < qs; ps++) {
+          var Ns;
+          const ds = ps < Gs.length ? Gs[ps] : null,
+            xs = ds ? this.readPad(ds) : null;
+          if (!xs || !xs.connected || !this.isUsable(xs)) {
+            this.slots[ps] = null;
             continue
           }
-          let aU = this.slots[CU];
-          aU && aU.id === FU.id || (aU = {
-            id: FU.id,
-            ld: [],
+          let Bs = this.slots[ps];
+          Bs && Bs.id === xs.id || (Bs = {
+            id: xs.id,
+            er: [],
             leftSettled: !1,
             rightSettled: !1,
-            leftRest: new nU,
-            rightRest: new nU
-          }, this.slots[CU] = aU);
-          const AU = qU(FU, 0),
-            WU = qU(FU, 2);
-          !aU.leftSettled && Math.hypot(AU.x, AU.y) < eU && (aU.leftSettled = !0), !aU.rightSettled && Math.hypot(WU.x, WU.y) < eU && (aU.rightSettled = !0), aU.leftRest.observe(AU, UU), aU.rightRest.observe(WU, UU);
-          const KU = bU(FU),
-            xU = (0, tU.v)(KU, aU.ld),
-            LU = aU.ld,
-            vU = xU.map(((UU, uU) => UU && !LU[uU]));
-          aU.ld = xU;
-          const iU = {
-            pad: FU,
-            slot: aU,
-            values: KU
+            leftRest: new Xs,
+            rightRest: new Xs
+          }, this.slots[ps] = Bs);
+          const qs = Os(xs, 0),
+            Ks = Os(xs, 2);
+          !Bs.leftSettled && Math.hypot(qs.x, qs.y) < Fs && (Bs.leftSettled = !0), !Bs.rightSettled && Math.hypot(Ks.x, Ks.y) < Fs && (Bs.rightSettled = !0), Bs.leftRest.observe(qs, ss), Bs.rightRest.observe(Ks, ss);
+          const ws = is(xs),
+            Ls = (0, fs.p)(ws, Bs.er),
+            Vs = Bs.er,
+            us = Ls.map(((ss, ds) => ss && !Vs[ds]));
+          Bs.er = Ls;
+          const gs = {
+            pad: xs,
+            slot: Bs,
+            values: ws
           };
-          CU === (null === (oU = this.activeInfo) || void 0 === oU ? void 0 : oU.index) && FU.id === this.activeInfo.id ? (pU = iU, NU = vU.includes(!0)) : vU.includes(!0) && dU.push({
-            polled: iU,
-            rose: vU
+          ps === (null === (Ns = this.activeInfo) || void 0 === Ns ? void 0 : Ns.index) && xs.id === this.activeInfo.id ? (Ys = gs, rs = us.includes(!0)) : us.includes(!0) && Es.push({
+            polled: gs,
+            rose: us
           })
         }
-        const WU = this.slots.some((UU => null !== UU));
-        if (WU !== this.anyPadConnected) {
-          this.anyPadConnected = WU;
-          for (const UU of this.connectedListeners) UU()
+        const Ks = this.slots.some((ss => null !== ss));
+        if (Ks !== this.anyPadConnected) {
+          this.anyPadConnected = Ks;
+          for (const ss of this.connectedListeners) ss()
         }
-        const KU = null !== (FU = null === (aU = pU) || void 0 === aU ? void 0 : aU.slot.ld) && void 0 !== FU ? FU : [],
-          xU = NU ? void 0 : dU.find((UU => {
+        const ws = null !== (xs = null === (Bs = Ys) || void 0 === Bs ? void 0 : Bs.slot.er) && void 0 !== xs ? xs : [],
+          Ls = rs ? void 0 : Es.find((ss => {
             let {
-              rose: uU
-            } = UU;
-            return uU.some(((UU, uU) => UU && !KU[uU]))
+              rose: ds
+            } = ss;
+            return ds.some(((ss, ds) => ss && !ws[ds]))
           }));
-        if (xU ? (pU = xU.polled, this.setActive(xU.polled.pad)) : this.activeInfo && !pU && this.setActive(null), !pU || !this.activeInfo) return;
-        const LU = ((UU, uU) => {
+        if (Ls ? (Ys = Ls.polled, this.setActive(Ls.polled.pad)) : this.activeInfo && !Ys && this.setActive(null), !Ys || !this.activeInfo) return;
+        const Vs = ((ss, ds) => {
           let {
-            pad: FU,
-            slot: aU,
-            values: gU
-          } = UU;
-          const pU = (0, tU.C)(uU);
-          return pU.values = gU, aU.leftSettled && (pU.leftStick = aU.leftRest.apply(qU(FU, 0))), aU.rightSettled && (pU.rightStick = aU.rightRest.apply(qU(FU, 2))), pU
-        })(pU, UU);
-        for (const tU of this.frameListeners) tU(LU, uU, this.activeInfo)
+            pad: xs,
+            slot: Bs,
+            values: Gs
+          } = ss;
+          const Ys = (0, fs.w)(ds);
+          return Ys.values = Gs, Bs.leftSettled && (Ys.leftStick = Bs.leftRest.apply(Os(xs, 0))), Bs.rightSettled && (Ys.rightStick = Bs.rightRest.apply(Os(xs, 2))), Ys
+        })(Ys, ss);
+        for (const fs of this.frameListeners) fs(Vs, ds, this.activeInfo)
       }
-      readPad(UU) {
-        const uU = this.readSnapshot(UU);
-        return uU && (0, KU.d)(uU) ? (UU => {
-          const uU = uU => {
-              var FU;
-              return null !== (FU = UU.buttons[uU]) && void 0 !== FU ? FU : xU(!1)
+      readPad(ss) {
+        const ds = this.readSnapshot(ss);
+        return ds && (0, ws.f)(ds) ? (ss => {
+          const ds = ds => {
+              var xs;
+              return null !== (xs = ss.buttons[ds]) && void 0 !== xs ? xs : Ls(!1)
             },
-            FU = uU => {
-              var FU;
-              return null !== (FU = UU.axes[uU]) && void 0 !== FU ? FU : 0
+            xs = ds => {
+              var xs;
+              return null !== (xs = ss.axes[ds]) && void 0 !== xs ? xs : 0
             },
-            tU = UU.axes.length > 9,
-            aU = tU ? (UU => {
-              const uU = 0 !== UU;
+            fs = ss.axes.length > 9,
+            Bs = fs ? (ss => {
+              const ds = 0 !== ss;
               return {
-                up: uU && (UU >= -1 && UU < -.7 || UU >= .95 && UU <= 1),
-                right: uU && UU >= -.75 && UU < -.1,
-                down: uU && UU >= -.2 && UU < .45,
-                left: uU && UU >= .4 && UU <= 1
+                up: ds && (ss >= -1 && ss < -.7 || ss >= .95 && ss <= 1),
+                right: ds && ss >= -.75 && ss < -.1,
+                down: ds && ss >= -.2 && ss < .45,
+                left: ds && ss >= .4 && ss <= 1
               }
-            })(FU(9)) : {
-              up: FU(5) < -.5,
-              down: FU(5) > .5,
-              left: FU(4) < -.5,
-              right: FU(4) > .5
+            })(xs(9)) : {
+              up: xs(5) < -.5,
+              down: xs(5) > .5,
+              left: xs(4) < -.5,
+              right: xs(4) > .5
             };
           return {
-            ...UU,
+            ...ss,
             mapping: "standard",
-            buttons: [uU(1), uU(2), uU(0), uU(3), uU(4), uU(5), uU(6), uU(7), uU(8), uU(9), uU(10), uU(11), xU(aU.up), xU(aU.down), xU(aU.left), xU(aU.right), uU(12)],
-            axes: [FU(0), FU(1), FU(2), FU(tU ? 5 : 3)]
+            buttons: [ds(1), ds(2), ds(0), ds(3), ds(4), ds(5), ds(6), ds(7), ds(8), ds(9), ds(10), ds(11), Ls(Bs.up), Ls(Bs.down), Ls(Bs.left), Ls(Bs.right), ds(12)],
+            axes: [xs(0), xs(1), xs(2), xs(fs ? 5 : 3)]
           }
-        })(uU) : uU
+        })(ds) : ds
       }
-      readSnapshot(UU) {
+      readSnapshot(ss) {
         if (this.nativeReader) try {
-          return this.nativeReader(UU)
+          return this.nativeReader(ss)
         } catch {
           if (this.requireTrustedPads) return null
         }
-        return this.requireTrustedPads ? null : (UU => {
-          const uU = UU;
+        return this.requireTrustedPads ? null : (ss => {
+          const ds = ss;
           return {
-            index: uU.index,
-            id: uU.id,
-            connected: uU.connected,
-            mapping: uU.mapping,
-            buttons: Array.from(uU.buttons, (UU => ({
-              pressed: UU.pressed,
-              value: UU.value
+            index: ds.index,
+            id: ds.id,
+            connected: ds.connected,
+            mapping: ds.mapping,
+            buttons: Array.from(ds.buttons, (ss => ({
+              pressed: ss.pressed,
+              value: ss.value
             }))),
-            axes: Array.from(uU.axes),
-            vendorName: dU(UU)
+            axes: Array.from(ds.axes),
+            vendorName: Es(ss)
           }
-        })(UU)
+        })(ss)
       }
-      isUsable(UU) {
-        return !(0, WU.d)(UU.id) && ("standard" !== UU.mapping ? (this.warnedNonStandardIds.has(UU.id) || (this.warnedNonStandardIds.add(UU.id), console.warn(`Controller "${UU.id}" has no standard button mapping, so it is ignored.`)), !1) : !this.requireTrustedPads || this.trustedIndices.has(UU.index))
+      isUsable(ss) {
+        return !(0, Ks.h)(ss.id) && ("standard" !== ss.mapping ? (this.warnedNonStandardIds.has(ss.id) || (this.warnedNonStandardIds.add(ss.id), console.warn(`Controller "${ss.id}" has no standard button mapping, so it is ignored.`)), !1) : !this.requireTrustedPads || this.trustedIndices.has(ss.index))
       }
-      setActive(UU) {
-        this.activeInfo = UU ? {
-          index: UU.index,
-          id: UU.id,
-          family: (0, aU.c)(UU.id, UU.vendorName)
+      setActive(ss) {
+        this.activeInfo = ss ? {
+          index: ss.index,
+          id: ss.id,
+          family: (0, Bs.e)(ss.id, ss.vendorName)
         } : null;
-        for (const uU of this.connectionListeners) uU(this.activeInfo)
+        for (const ds of this.connectionListeners) ds(this.activeInfo)
       }
       readPads() {
         try {
           return this.readGamepads()
-        } catch (UU) {
-          return this.loggedReadError || (this.loggedReadError = !0, console.warn("Reading gamepads failed; controller input is unavailable.", UU)), []
+        } catch (ss) {
+          return this.loggedReadError || (this.loggedReadError = !0, console.warn("Reading gamepads failed; controller input is unavailable.", ss)), []
         }
       }
       wake() {
-        this.running && 0 === this.rafId && (this.lastTimestampMs = 0, this.rafId = requestAnimationFrame(this.Bo))
+        this.running && 0 === this.rafId && (this.lastTimestampMs = 0, this.rafId = requestAnimationFrame(this.zE))
       }
-    }((() => oU ? oU.call(navigator) : []), !0);
-    CU.listenForConnections()
+    }((() => Ns ? Ns.call(navigator) : []), !0);
+    ps.listenForConnections()
   },
-  10736: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU,
-      h: () => pU,
-      j: () => nU,
-      k: () => aU
+  10797: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      i: () => Ys,
+      l: () => Xs,
+      o: () => Bs
     });
-    var tU = FU(10745);
-    const aU = UU => {
-        const uU = [];
-        UU.holdingGun && uU.push({
+    var fs = xs(10800);
+    const Bs = ss => {
+        const ds = [];
+        ss.holdingGun && ds.push({
           kind: "reload"
-        }), UU.touchscreenActionButton && uU.push({
+        }), ss.touchscreenActionButton && ds.push({
           kind: "touchButton",
-          label: UU.touchscreenActionButton
+          label: ss.touchscreenActionButton
         });
-        for (const gU of null !== (FU = null === (aU = UU.customButtons) || void 0 === aU ? void 0 : aU.filter(tU.f)) && void 0 !== FU ? FU : []) {
-          var FU, aU;
-          uU.push({
+        for (const Gs of null !== (xs = null === (Bs = ss.customButtons) || void 0 === Bs ? void 0 : Bs.filter(fs.h)) && void 0 !== xs ? xs : []) {
+          var xs, Bs;
+          ds.push({
             kind: "customButton",
-            id: gU.id,
-            icon: gU.icon,
-            description: gU.description
+            id: Gs.id,
+            icon: Gs.icon,
+            description: Gs.description
           })
         }
-        return uU
+        return ds
       },
-      gU = UU => UU.length >= 2,
-      pU = UU => "specialAction" !== UU.kind,
-      nU = (UU, uU) => {
-        if (null === UU || null === uU) return UU === uU;
-        if (UU.kind !== uU.kind) return !1;
-        switch (UU.kind) {
+      Gs = ss => ss.length >= 2,
+      Ys = ss => "specialAction" !== ss.kind,
+      Xs = (ss, ds) => {
+        if (null === ss || null === ds) return ss === ds;
+        if (ss.kind !== ds.kind) return !1;
+        switch (ss.kind) {
           case "reload":
             return !0;
           case "specialAction":
-            return UU.action === uU.action;
+            return ss.action === ds.action;
           case "customButton":
-            return UU.id === uU.id && UU.icon === uU.icon;
+            return ss.id === ds.id && ss.icon === ds.icon;
           case "touchButton":
-            return UU.label === uU.label
+            return ss.label === ds.label
         }
       }
   },
-  10663: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => tU
+  10722: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => fs
     });
-    const tU = {
+    const fs = {
       short: {
         wheelMs: 250,
         dropStackMs: 800
@@ -7588,157 +7586,157 @@ export const modules = {
       }
     }
   },
-  10730: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => AU,
-      g: () => KU,
-      i: () => oU,
-      m: () => xU
+  10795: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => qs,
+      e: () => ws,
+      i: () => Ns,
+      j: () => Ls
     });
-    var tU = FU(55),
-      aU = FU(25),
-      gU = FU(1789),
-      pU = FU(10736),
-      nU = FU(10754);
-    let NU = null;
-    const dU = () => NU,
-      AU = UU => {
-        (0, pU.j)(NU, UU) || (NU = UU, aU.h.ao(nU.f, NU))
+    var fs = xs(66),
+      Bs = xs(19),
+      Gs = xs(1765),
+      Ys = xs(10797),
+      Xs = xs(10805);
+    let rs = null;
+    const Es = () => rs,
+      qs = ss => {
+        (0, Ys.l)(rs, ss) || (rs = ss, Bs.k.EE(Xs.h, rs))
       },
-      oU = () => {
-        const [UU, uU] = (0, tU.useState)(dU);
-        return (0, gU.d)(nU.f, uU), UU
+      Ns = () => {
+        const [ss, ds] = (0, fs.useState)(Es);
+        return (0, Gs.e)(Xs.h, ds), ss
       };
-    let WU = !1;
-    const KU = UU => {
-        UU !== WU && (WU = UU, aU.h.ao(nU.h, UU))
+    let Ks = !1;
+    const ws = ss => {
+        ss !== Ks && (Ks = ss, Bs.k.EE(Xs.j, ss))
       },
-      xU = () => {
-        const [UU, uU] = (0, tU.useState)(WU);
-        return (0, gU.d)(nU.h, uU), UU
+      Ls = () => {
+        const [ss, ds] = (0, fs.useState)(Ks);
+        return (0, Gs.e)(Xs.j, ds), ss
       }
   },
-  10766: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => pU,
-      g: () => nU
+  10815: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys,
+      h: () => Xs
     });
-    var tU = FU(25),
-      aU = FU(10754);
-    let gU = !1;
-    const pU = () => gU,
-      nU = UU => {
-        UU !== gU && (gU = UU, tU.h.ao(aU.j, gU))
+    var fs = xs(19),
+      Bs = xs(10805);
+    let Gs = !1;
+    const Ys = () => Gs,
+      Xs = ss => {
+        ss !== Gs && (Gs = ss, fs.k.EE(Bs.l, Gs))
       }
   },
-  10763: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => nU,
-      h: () => NU
+  10807: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Xs,
+      g: () => rs
     });
-    var tU = FU(25),
-      aU = FU(10754);
-    let gU = null,
-      pU = 0;
-    const nU = () => gU,
-      NU = UU => {
-        null === UU && null === gU || (gU = null === UU ? null : {
-          id: ++pU,
-          holdMs: UU
-        }, tU.h.ao(aU.n, gU))
+    var fs = xs(19),
+      Bs = xs(10805);
+    let Gs = null,
+      Ys = 0;
+    const Xs = () => Gs,
+      rs = ss => {
+        null === ss && null === Gs || (Gs = null === ss ? null : {
+          id: ++Ys,
+          holdMs: ss
+        }, fs.k.EE(Bs.n, Gs))
       }
   },
-  10754: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU,
-      f: () => tU,
-      h: () => aU,
-      j: () => nU,
-      n: () => NU,
-      p: () => dU,
-      r: () => pU
+  10805: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      h: () => fs,
+      j: () => Bs,
+      l: () => Xs,
+      n: () => rs,
+      q: () => Es,
+      t: () => Ys
     });
-    const tU = "controllerActionHintChanged",
-      aU = "controllerActionWheelHintChanged",
-      gU = "controllerOpenChat",
-      pU = "controllerSneakToggledChanged",
-      nU = "controllerAttackLatchedChanged",
-      NU = "controllerDropStackHoldChanged",
-      dU = "controllerPickBlockHintChanged"
+    const fs = "controllerActionHintChanged",
+      Bs = "controllerActionWheelHintChanged",
+      Gs = "controllerOpenChat",
+      Ys = "controllerSneakToggledChanged",
+      Xs = "controllerAttackLatchedChanged",
+      rs = "controllerDropStackHoldChanged",
+      Es = "controllerPickBlockHintChanged"
   },
-  10773: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => pU,
-      e: () => nU
+  10823: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ys,
+      h: () => Xs
     });
-    var tU = FU(25),
-      aU = FU(10754);
-    let gU = !1;
-    const pU = () => gU,
-      nU = UU => {
-        UU !== gU && (gU = UU, tU.h.ao(aU.p, gU))
+    var fs = xs(19),
+      Bs = xs(10805);
+    let Gs = !1;
+    const Ys = () => Gs,
+      Xs = ss => {
+        ss !== Gs && (Gs = ss, fs.k.EE(Bs.q, Gs))
       }
   },
-  10828: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => pU,
-      i: () => nU
+  10880: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ys,
+      e: () => Xs
     });
-    var tU = FU(25),
-      aU = FU(10754);
-    let gU = !1;
-    const pU = () => gU,
-      nU = UU => {
-        UU !== gU && (gU = UU, tU.h.ao(aU.r, gU))
+    var fs = xs(19),
+      Bs = xs(10805);
+    let Gs = !1;
+    const Ys = () => Gs,
+      Xs = ss => {
+        ss !== Gs && (Gs = ss, fs.k.EE(Bs.t, Gs))
       }
   },
-  10704: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => tU
+  10775: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => fs
     });
-    class tU {
+    class fs {
       constructor() {
         this.downAtMs = null
       }
-      update(UU, uU, FU, tU) {
-        if (UU) return this.downAtMs = FU, null;
+      update(ss, ds, xs, fs) {
+        if (ss) return this.downAtMs = xs, null;
         if (null === this.downAtMs) return null;
-        const aU = FU - this.downAtMs >= tU;
-        return uU ? aU ? (this.downAtMs = null, "hold") : null : (this.downAtMs = null, aU ? "hold" : "tap")
+        const Bs = xs - this.downAtMs >= fs;
+        return ds ? Bs ? (this.downAtMs = null, "hold") : null : (this.downAtMs = null, Bs ? "hold" : "tap")
       }
       release() {
         this.downAtMs = null
       }
     }
   },
-  10186: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => oU,
-      d: () => WU,
-      e: () => nU,
-      g: () => CU,
-      k: () => qU
+  10256: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ns,
+      f: () => Ks,
+      j: () => Xs,
+      l: () => ps,
+      m: () => Os
     });
-    var tU = FU(34),
-      aU = FU(10152),
-      gU = FU(10120);
-    const pU = (() => {
+    var fs = xs(31),
+      Bs = xs(10221),
+      Gs = xs(10197);
+    const Ys = (() => {
         try {
-          return FU(10194)
+          return xs(10264)
         } catch {
           return null
         }
       })(),
-      nU = [...gU.fb, "LeftStick", "RightStick"],
-      NU = new Map,
-      dU = {
+      Xs = [...Gs.Z, "LeftStick", "RightStick"],
+      rs = new Map,
+      Es = {
         xbox: "xbox",
         playstation: "playstation",
         nintendo: "nintendo",
         steamdeck: "steamdeck",
         generic: "xbox"
       },
-      AU = (new Set(Object.values(dU)), {
+      qs = (new Set(Object.values(Es)), {
         xbox: {
           LB: 1.5,
           RB: 1.5
@@ -7749,115 +7747,115 @@ export const modules = {
           View: 2
         }
       }),
-      oU = (UU, uU) => {
-        var FU, tU;
-        return null !== (FU = null === (tU = AU[dU[UU]]) || void 0 === tU ? void 0 : tU[uU]) && void 0 !== FU ? FU : 1
+      Ns = (ss, ds) => {
+        var xs, fs;
+        return null !== (xs = null === (fs = qs[Es[ss]]) || void 0 === fs ? void 0 : fs[ds]) && void 0 !== xs ? xs : 1
       },
-      WU = (UU, uU) => {
-        const FU = `./${dU[UU]}/${uU}.svg`;
-        let tU = NU.get(FU);
-        return void 0 === tU && (tU = pU ? pU(FU) : "", NU.set(FU, tU)), tU
+      Ks = (ss, ds) => {
+        const xs = `./${Es[ss]}/${ds}.svg`;
+        let fs = rs.get(xs);
+        return void 0 === fs && (fs = Ys ? Ys(xs) : "", rs.set(xs, fs)), fs
       },
-      KU = new Set,
-      xU = [],
-      LU = UU => {
-        if (!KU.has(UU)) {
-          KU.add(UU);
-          for (const uU of nU) {
-            const FU = WU(UU, uU);
-            if (FU) {
-              const UU = new Image;
-              UU.crossOrigin = "anonymous", UU.src = FU, xU.push(UU)
+      ws = new Set,
+      Ls = [],
+      Vs = ss => {
+        if (!ws.has(ss)) {
+          ws.add(ss);
+          for (const ds of Xs) {
+            const xs = Ks(ss, ds);
+            if (xs) {
+              const ss = new Image;
+              ss.crossOrigin = "anonymous", ss.src = xs, Ls.push(ss)
             }
           }
         }
       },
-      eU = "controllerGlyphFamily";
-    let bU = null;
-    const qU = UU => {
-        UU !== bU && (bU = UU, tU.g.setItem(eU, UU), LU(UU))
+      Fs = "controllerGlyphFamily";
+    let is = null;
+    const Os = ss => {
+        ss !== is && (is = ss, fs.i.setItem(Fs, ss), Vs(ss))
       },
-      CU = () => {
-        const UU = tU.g.getItem(eU);
-        (0, aU.f)(UU) && UU !== bU && (bU = UU, LU(UU))
+      ps = () => {
+        const ss = fs.i.getItem(Fs);
+        (0, Bs.g)(ss) && ss !== is && (is = ss, Vs(ss))
       }
   },
-  10843: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => kU,
-      g: () => BU
+  10906: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => as,
+      d: () => ls
     });
-    var tU = FU(55),
-      aU = FU(25),
-      gU = FU(1789),
-      pU = FU(10132),
-      nU = FU(10113),
-      NU = FU(10167),
-      dU = FU(10145);
-    const AU = {
+    var fs = xs(66),
+      Bs = xs(19),
+      Gs = xs(1765),
+      Ys = xs(10209),
+      Xs = xs(10192),
+      rs = xs(10243),
+      Es = xs(10216);
+    const qs = {
         x: 0,
         y: 0,
         z: 0
       },
-      oU = Math.PI / 180,
-      WU = UU => Math.hypot(UU.x, UU.y, UU.z),
-      KU = (UU, uU) => ({
-        x: UU.x * uU,
-        y: UU.y * uU,
-        z: UU.z * uU
+      Ns = Math.PI / 180,
+      Ks = ss => Math.hypot(ss.x, ss.y, ss.z),
+      ws = (ss, ds) => ({
+        x: ss.x * ds,
+        y: ss.y * ds,
+        z: ss.z * ds
       }),
-      xU = (UU, uU) => ({
-        x: UU.x + uU.x,
-        y: UU.y + uU.y,
-        z: UU.z + uU.z
+      Ls = (ss, ds) => ({
+        x: ss.x + ds.x,
+        y: ss.y + ds.y,
+        z: ss.z + ds.z
       }),
-      LU = (UU, uU) => ({
-        x: UU.x - uU.x,
-        y: UU.y - uU.y,
-        z: UU.z - uU.z
+      Vs = (ss, ds) => ({
+        x: ss.x - ds.x,
+        y: ss.y - ds.y,
+        z: ss.z - ds.z
       }),
-      eU = UU => {
-        const uU = WU(UU);
-        return 0 === uU ? AU : KU(UU, 1 / uU)
+      Fs = ss => {
+        const ds = Ks(ss);
+        return 0 === ds ? qs : ws(ss, 1 / ds)
       },
-      bU = UU => ({
+      is = ss => ({
         min: {
-          ...UU
+          ...ss
         },
         max: {
-          ...UU
+          ...ss
         }
       }),
-      qU = (UU, uU) => ({
+      Os = (ss, ds) => ({
         min: {
-          x: Math.min(UU.min.x, uU.x),
-          y: Math.min(UU.min.y, uU.y),
-          z: Math.min(UU.min.z, uU.z)
+          x: Math.min(ss.min.x, ds.x),
+          y: Math.min(ss.min.y, ds.y),
+          z: Math.min(ss.min.z, ds.z)
         },
         max: {
-          x: Math.max(UU.max.x, uU.x),
-          y: Math.max(UU.max.y, uU.y),
-          z: Math.max(UU.max.z, uU.z)
+          x: Math.max(ss.max.x, ds.x),
+          y: Math.max(ss.max.y, ds.y),
+          z: Math.max(ss.max.z, ds.z)
         }
       }),
-      CU = (UU, uU) => UU.max.x - UU.min.x <= uU && UU.max.y - UU.min.y <= uU && UU.max.z - UU.min.z <= uU;
-    class vU {
+      ps = (ss, ds) => ss.max.x - ss.min.x <= ds && ss.max.y - ss.min.y <= ds && ss.max.z - ss.min.z <= ds;
+    class us {
       constructor() {
-        this.bias = AU, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = AU, this.windowSec = 0
+        this.bias = qs, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = qs, this.windowSec = 0
       }
-      update(UU) {
-        const uU = this.gyroRange ? qU(this.gyroRange, UU.gyro) : bU(UU.gyro),
-          FU = UU.accel ? this.accelRange ? qU(this.accelRange, UU.accel) : bU(UU.accel) : null;
-        if (!CU(uU, 1) || FU && !CU(FU, .01)) return void this.restartWindow(UU);
-        if (this.gyroRange = uU, this.accelRange = FU, this.sum = xU(this.sum, KU(UU.gyro, UU.dtSec)), this.windowSec += UU.dtSec, this.windowSec < 1) return;
-        const tU = KU(this.sum, 1 / this.windowSec);
-        if (WU(tU) > 5) return;
-        const aU = LU(tU, this.bias);
-        let gU = 0;
-        !this.calibrated || this.windowSec >= 3 ? gU = 1 : WU(aU) <= 1 && (gU = Math.min(1, UU.dtSec / 1)), this.bias = xU(this.bias, KU(aU, gU)), this.calibrated = this.calibrated || gU > 0
+      update(ss) {
+        const ds = this.gyroRange ? Os(this.gyroRange, ss.gyro) : is(ss.gyro),
+          xs = ss.accel ? this.accelRange ? Os(this.accelRange, ss.accel) : is(ss.accel) : null;
+        if (!ps(ds, 1) || xs && !ps(xs, .01)) return void this.restartWindow(ss);
+        if (this.gyroRange = ds, this.accelRange = xs, this.sum = Ls(this.sum, ws(ss.gyro, ss.dtSec)), this.windowSec += ss.dtSec, this.windowSec < 1) return;
+        const fs = ws(this.sum, 1 / this.windowSec);
+        if (Ks(fs) > 5) return;
+        const Bs = Vs(fs, this.bias);
+        let Gs = 0;
+        !this.calibrated || this.windowSec >= 3 ? Gs = 1 : Ks(Bs) <= 1 && (Gs = Math.min(1, ss.dtSec / 1)), this.bias = Ls(this.bias, ws(Bs, Gs)), this.calibrated = this.calibrated || Gs > 0
       }
-      correct(UU) {
-        return LU(UU, this.bias)
+      correct(ss) {
+        return Vs(ss, this.bias)
       }
       getBias() {
         return this.bias
@@ -7866,98 +7864,98 @@ export const modules = {
         return this.calibrated
       }
       reset() {
-        this.bias = AU, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = AU, this.windowSec = 0
+        this.bias = qs, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = qs, this.windowSec = 0
       }
-      restartWindow(UU) {
-        this.gyroRange = bU(UU.gyro), this.accelRange = UU.accel ? bU(UU.accel) : null, this.sum = AU, this.windowSec = 0
+      restartWindow(ss) {
+        this.gyroRange = is(ss.gyro), this.accelRange = ss.accel ? is(ss.accel) : null, this.sum = qs, this.windowSec = 0
       }
     }
-    class iU {
+    class gs {
       constructor() {
         this.down = null
       }
-      update(UU, uU, FU) {
-        const tU = eU(KU(uU, -1));
-        if (!this.down) return this.down = tU, tU;
-        const aU = KU(UU, oU * FU),
-          gU = this.down,
-          pU = {
-            x: gU.x - (aU.y * gU.z - aU.z * gU.y),
-            y: gU.y - (aU.z * gU.x - aU.x * gU.z),
-            z: gU.z - (aU.x * gU.y - aU.y * gU.x)
+      update(ss, ds, xs) {
+        const fs = Fs(ws(ds, -1));
+        if (!this.down) return this.down = fs, fs;
+        const Bs = ws(ss, Ns * xs),
+          Gs = this.down,
+          Ys = {
+            x: Gs.x - (Bs.y * Gs.z - Bs.z * Gs.y),
+            y: Gs.y - (Bs.z * Gs.x - Bs.x * Gs.z),
+            z: Gs.z - (Bs.x * Gs.y - Bs.y * Gs.x)
           },
-          nU = 0 === WU(tU) ? 0 : Math.min(1, FU / .25);
-        var NU, dU;
-        return this.down = eU((dU = nU, xU(NU = pU, KU(LU(tU, NU), dU)))), this.down
+          Xs = 0 === Ks(fs) ? 0 : Math.min(1, xs / .25);
+        var rs, Es;
+        return this.down = Fs((Es = Xs, Ls(rs = Ys, ws(Vs(fs, rs), Es)))), this.down
       }
       reset() {
         this.down = null
       }
     }
-    class sU {
+    class es {
       constructor() {
         this.entries = [], this.windowSec = 0
       }
-      apply(UU, uU, FU) {
-        const tU = Math.hypot(UU, uU),
-          aU = Math.max(0, Math.min(1, (tU - 2) / 2)),
-          gU = {
-            yaw: UU * (1 - aU),
-            pitch: uU * (1 - aU),
-            dtSec: FU
+      apply(ss, ds, xs) {
+        const fs = Math.hypot(ss, ds),
+          Bs = Math.max(0, Math.min(1, (fs - 2) / 2)),
+          Gs = {
+            yaw: ss * (1 - Bs),
+            pitch: ds * (1 - Bs),
+            dtSec: xs
           };
-        for (this.entries.push(gU), this.windowSec += FU; this.entries.length > 1 && this.windowSec - this.entries[0].dtSec >= .125;) this.windowSec -= this.entries[0].dtSec, this.entries.shift();
-        let pU = 0,
-          nU = 0;
-        for (const dU of this.entries) pU += dU.yaw * dU.dtSec, nU += dU.pitch * dU.dtSec;
-        const NU = this.windowSec > 0 ? {
-          yaw: pU / this.windowSec,
-          pitch: nU / this.windowSec
+        for (this.entries.push(Gs), this.windowSec += xs; this.entries.length > 1 && this.windowSec - this.entries[0].dtSec >= .125;) this.windowSec -= this.entries[0].dtSec, this.entries.shift();
+        let Ys = 0,
+          Xs = 0;
+        for (const Es of this.entries) Ys += Es.yaw * Es.dtSec, Xs += Es.pitch * Es.dtSec;
+        const rs = this.windowSec > 0 ? {
+          yaw: Ys / this.windowSec,
+          pitch: Xs / this.windowSec
         } : {
-          yaw: gU.yaw,
-          pitch: gU.pitch
+          yaw: Gs.yaw,
+          pitch: Gs.pitch
         };
         return {
-          yaw: UU * aU + NU.yaw,
-          pitch: uU * aU + NU.pitch
+          yaw: ss * Bs + rs.yaw,
+          pitch: ds * Bs + rs.pitch
         }
       }
       reset() {
         this.entries = [], this.windowSec = 0
       }
     }
-    class GU {
+    class Rs {
       constructor() {
-        this.calibrator = new vU, this.gravity = new iU, this.smoother = new sU
+        this.calibrator = new us, this.gravity = new gs, this.smoother = new es
       }
-      process(UU, uU, FU) {
-        const tU = Math.max(0, Math.min(.05, uU));
+      process(ss, ds, xs) {
+        const fs = Math.max(0, Math.min(.05, ds));
         this.calibrator.update({
-          ...UU,
-          dtSec: tU
+          ...ss,
+          dtSec: fs
         });
-        const aU = this.calibrator.correct(UU.gyro);
-        let gU = aU.y;
-        "player" === FU && UU.accel && (gU = ((UU, uU) => {
-          const FU = UU.y * uU.y + UU.z * uU.z;
-          return -Math.sign(FU) * Math.min(1.41 * Math.abs(FU), Math.hypot(UU.y, UU.z))
-        })(aU, this.gravity.update(aU, UU.accel, tU)));
-        const pU = this.smoother.apply(gU, aU.x, tU),
-          nU = ((UU, uU) => {
-            const FU = Math.hypot(UU, uU);
-            if (FU >= 1) return {
-              yaw: UU,
-              pitch: uU
+        const Bs = this.calibrator.correct(ss.gyro);
+        let Gs = Bs.y;
+        "player" === xs && ss.accel && (Gs = ((ss, ds) => {
+          const xs = ss.y * ds.y + ss.z * ds.z;
+          return -Math.sign(xs) * Math.min(1.41 * Math.abs(xs), Math.hypot(ss.y, ss.z))
+        })(Bs, this.gravity.update(Bs, ss.accel, fs)));
+        const Ys = this.smoother.apply(Gs, Bs.x, fs),
+          Xs = ((ss, ds) => {
+            const xs = Math.hypot(ss, ds);
+            if (xs >= 1) return {
+              yaw: ss,
+              pitch: ds
             };
-            const tU = FU / 1;
+            const fs = xs / 1;
             return {
-              yaw: UU * tU,
-              pitch: uU * tU
+              yaw: ss * fs,
+              pitch: ds * fs
             }
-          })(pU.yaw, pU.pitch);
+          })(Ys.yaw, Ys.pitch);
         return {
-          yawDeg: nU.yaw * tU,
-          pitchDeg: nU.pitch * tU
+          yawDeg: Xs.yaw * fs,
+          pitchDeg: Xs.pitch * fs
         }
       }
       getCalibration() {
@@ -7970,165 +7968,165 @@ export const modules = {
         this.calibrator.reset(), this.gravity.reset(), this.smoother.reset()
       }
     }
-    const PU = (UU, uU) => {
-      var FU, tU, aU;
-      const gU = uU * oU,
-        pU = null !== (FU = UU.beta) && void 0 !== FU ? FU : 0,
-        nU = null !== (tU = UU.gamma) && void 0 !== tU ? tU : 0;
+    const Ss = (ss, ds) => {
+      var xs, fs, Bs;
+      const Gs = ds * Ns,
+        Ys = null !== (xs = ss.beta) && void 0 !== xs ? xs : 0,
+        Xs = null !== (fs = ss.gamma) && void 0 !== fs ? fs : 0;
       return {
-        x: pU * Math.cos(gU) - nU * Math.sin(gU),
-        y: pU * Math.sin(gU) + nU * Math.cos(gU),
-        z: null !== (aU = UU.alpha) && void 0 !== aU ? aU : 0
+        x: Ys * Math.cos(Gs) - Xs * Math.sin(Gs),
+        y: Ys * Math.sin(Gs) + Xs * Math.cos(Gs),
+        z: null !== (Bs = ss.alpha) && void 0 !== Bs ? Bs : 0
       }
     };
-    var hU = FU(10851);
-    class EU {
-      constructor(UU, uU, FU) {
-        this.hid = UU, this.sink = uU, this.onControllersChanged = FU, this.controllers = new Map, this.running = !1, this.openedCount = 0, this.opening = new Set, this.disconnectedWhileOpening = new Set, this.switchPacketCounter = 0, this.onConnect = UU => {
-          this.openController(UU.device).catch((UU => {
-            console.warn("Could not open motion controller", UU)
+    var bs = xs(10909);
+    class Ws {
+      constructor(ss, ds, xs) {
+        this.hid = ss, this.sink = ds, this.onControllersChanged = xs, this.controllers = new Map, this.running = !1, this.openedCount = 0, this.opening = new Set, this.disconnectedWhileOpening = new Set, this.switchPacketCounter = 0, this.onConnect = ss => {
+          this.openController(ss.device).catch((ss => {
+            console.warn("Could not open motion controller", ss)
           }))
-        }, this.onDisconnect = UU => {
-          this.opening.has(UU.device) && this.disconnectedWhileOpening.add(UU.device);
-          const uU = this.controllers.get(UU.device);
-          uU && (this.forget(uU), this.onControllersChanged())
+        }, this.onDisconnect = ss => {
+          this.opening.has(ss.device) && this.disconnectedWhileOpening.add(ss.device);
+          const ds = this.controllers.get(ss.device);
+          ds && (this.forget(ds), this.onControllersChanged())
         }
       }
       async start() {
         if (this.running) return;
         this.running = !0, this.hid.addEventListener("connect", this.onConnect), this.hid.addEventListener("disconnect", this.onDisconnect);
-        const UU = await this.hid.getDevices();
-        for (const uU of UU) await this.openController(uU).catch((UU => {
-          console.warn("Could not open motion controller", UU)
+        const ss = await this.hid.getDevices();
+        for (const ds of ss) await this.openController(ds).catch((ss => {
+          console.warn("Could not open motion controller", ss)
         }))
       }
       stop() {
         this.running = !1, this.hid.removeEventListener("connect", this.onConnect), this.hid.removeEventListener("disconnect", this.onDisconnect);
-        for (const UU of [...this.controllers.values()]) this.forget(UU);
+        for (const ss of [...this.controllers.values()]) this.forget(ss);
         this.onControllersChanged()
       }
       async request() {
-        const UU = await this.hid.requestDevice({
-          filters: hU.k
+        const ss = await this.hid.requestDevice({
+          filters: bs.l
         });
-        let uU = 0;
-        for (const FU of UU) await this.openController(FU).catch((UU => {
-          console.warn("Could not open motion controller", UU), uU++
+        let ds = 0;
+        for (const xs of ss) await this.openController(xs).catch((ss => {
+          console.warn("Could not open motion controller", ss), ds++
         }));
-        return uU
+        return ds
       }
       async hasGrantedController() {
-        return (await this.hid.getDevices()).some((UU => null !== (0, hU.d)(UU.vendorId, UU.productId)))
+        return (await this.hid.getDevices()).some((ss => null !== (0, bs.e)(ss.vendorId, ss.productId)))
       }
       getConnectedKinds() {
-        return [...this.controllers.values()].map((UU => UU.kind))
+        return [...this.controllers.values()].map((ss => ss.kind))
       }
-      forget(UU) {
-        UU.device.removeEventListener("inputreport", UU.onReport), this.controllers.get(UU.device) === UU && this.controllers.delete(UU.device)
+      forget(ss) {
+        ss.device.removeEventListener("inputreport", ss.onReport), this.controllers.get(ss.device) === ss && this.controllers.delete(ss.device)
       }
-      async openController(UU) {
-        const uU = (0, hU.d)(UU.vendorId, UU.productId);
-        if (!uU || !this.running || this.controllers.has(UU) || this.opening.has(UU)) return;
-        this.opening.add(UU);
-        let FU = !1;
+      async openController(ss) {
+        const ds = (0, bs.e)(ss.vendorId, ss.productId);
+        if (!ds || !this.running || this.controllers.has(ss) || this.opening.has(ss)) return;
+        this.opening.add(ss);
+        let xs = !1;
         try {
-          UU.opened || await UU.open()
+          ss.opened || await ss.open()
         } finally {
-          this.opening.delete(UU), FU = this.disconnectedWhileOpening.delete(UU)
+          this.opening.delete(ss), xs = this.disconnectedWhileOpening.delete(ss)
         }
-        if (FU) return void UU.close().catch((UU => {
-          console.debug("Could not close an unplugged motion controller", UU)
+        if (xs) return void ss.close().catch((ss => {
+          console.debug("Could not close an unplugged motion controller", ss)
         }));
         if (!this.running) return;
-        const tU = {
-          device: UU,
-          kind: uU,
+        const fs = {
+          device: ss,
+          kind: ds,
           lastClock: null,
           lastEventMs: null,
           lastReadingMs: -1 / 0,
           openedOrder: this.openedCount++,
-          onReport: UU => {
-            this.onReport(tU, UU)
+          onReport: ss => {
+            this.onReport(fs, ss)
           }
         };
-        this.controllers.set(UU, tU), UU.addEventListener("inputreport", tU.onReport), this.onControllersChanged();
+        this.controllers.set(ss, fs), ss.addEventListener("inputreport", fs.onReport), this.onControllersChanged();
         try {
-          await this.enableMotion(tU)
-        } catch (aU) {
-          console.warn(`Could not turn on motion for ${uU}`, aU), this.controllers.get(UU) === tU && (this.forget(tU), this.onControllersChanged())
+          await this.enableMotion(fs)
+        } catch (Bs) {
+          console.warn(`Could not turn on motion for ${ds}`, Bs), this.controllers.get(ss) === fs && (this.forget(fs), this.onControllersChanged())
         }
       }
-      async enableMotion(UU) {
+      async enableMotion(ss) {
         let {
-          device: uU,
-          kind: FU
-        } = UU;
-        if ((0, hU.h)(FU))
-          for (const tU of hU.B[FU]) await uU.receiveFeatureReport(tU).catch((UU => {
-            console.debug(`Motion controller feature report ${tU} unavailable`, UU)
+          device: ds,
+          kind: xs
+        } = ss;
+        if ((0, bs.h)(xs))
+          for (const fs of bs.w[xs]) await ds.receiveFeatureReport(fs).catch((ss => {
+            console.debug(`Motion controller feature report ${fs} unavailable`, ss)
           }));
         else
-          for (let tU = 0; tU < 2; tU++)
+          for (let fs = 0; fs < 2; fs++)
             for (const {
-                subcommand: UU,
-                args: FU
+                subcommand: ss,
+                args: xs
               }
-              of hU.D) await uU.sendReport(hU.H, (0, hU.c)(this.switchPacketCounter++, UU, FU)), await new Promise((UU => {
-              setTimeout(UU, 60)
+              of bs.A) await ds.sendReport(bs.B, (0, bs.c)(this.switchPacketCounter++, ss, xs)), await new Promise((ss => {
+              setTimeout(ss, 60)
             }))
       }
-      onReport(UU, uU) {
-        const FU = (0, hU.u)(UU.kind, uU.reportId, uU.data, UU.device.productId);
-        if (!FU) return;
-        const tU = null === UU.lastEventMs ? 0 : (uU.timeStamp - UU.lastEventMs) / 1e3;
-        UU.lastEventMs = uU.timeStamp;
-        let aU = FU.dtSec;
-        if (null !== aU && tU > 0 && (aU = Math.max(.001, Math.min(.017, tU / FU.readings.length))), null === aU && null !== FU.sensorClock && (0, hU.h)(UU.kind)) {
-          const uU = (0, hU.y)(UU.kind, UU.lastClock, FU.sensorClock);
-          UU.lastClock = FU.sensorClock, aU = 0 === uU ? null : uU
+      onReport(ss, ds) {
+        const xs = (0, bs.p)(ss.kind, ds.reportId, ds.data, ss.device.productId);
+        if (!xs) return;
+        const fs = null === ss.lastEventMs ? 0 : (ds.timeStamp - ss.lastEventMs) / 1e3;
+        ss.lastEventMs = ds.timeStamp;
+        let Bs = xs.dtSec;
+        if (null !== Bs && fs > 0 && (Bs = Math.max(.001, Math.min(.017, fs / xs.readings.length))), null === Bs && null !== xs.sensorClock && (0, bs.h)(ss.kind)) {
+          const ds = (0, bs.s)(ss.kind, ss.lastClock, xs.sensorClock);
+          ss.lastClock = xs.sensorClock, Bs = 0 === ds ? null : ds
         }
-        if (UU.lastReadingMs = uU.timeStamp, this.isPreferred(UU, uU.timeStamp))
-          for (const pU of FU.readings) {
-            var gU;
-            this.sink(pU, null !== (gU = aU) && void 0 !== gU ? gU : tU, `hid${UU.openedOrder}`)
+        if (ss.lastReadingMs = ds.timeStamp, this.isPreferred(ss, ds.timeStamp))
+          for (const Ys of xs.readings) {
+            var Gs;
+            this.sink(Ys, null !== (Gs = Bs) && void 0 !== Gs ? Gs : fs, `hid${ss.openedOrder}`)
           }
       }
-      isPreferred(UU, uU) {
-        const FU = UU => 1e6 * hU.q[UU.kind] + UU.openedOrder;
-        for (const tU of this.controllers.values())
-          if (tU !== UU && uU - tU.lastReadingMs < 500 && FU(tU) < FU(UU)) return !1;
+      isPreferred(ss, ds) {
+        const xs = ss => 1e6 * bs.n[ss.kind] + ss.openedOrder;
+        for (const fs of this.controllers.values())
+          if (fs !== ss && ds - fs.lastReadingMs < 500 && xs(fs) < xs(ss)) return !1;
         return !0
       }
     }
-    var yU = FU(101);
-    const cU = () => DeviceMotionEvent,
-      zU = () => "undefined" !== typeof window && "undefined" !== typeof DeviceMotionEvent && window.isSecureContext && (0, yU.isMobile)(),
-      JU = () => {
-        var UU;
-        const uU = null === (UU = window.screen.orientation) || void 0 === UU ? void 0 : UU.angle;
-        return "number" === typeof uU ? uU : "number" === typeof window.orientation ? window.orientation : 0
+    var cs = xs(117);
+    const Hs = () => DeviceMotionEvent,
+      vs = () => "undefined" !== typeof window && "undefined" !== typeof DeviceMotionEvent && window.isSecureContext && (0, cs.isMobile)(),
+      Us = () => {
+        var ss;
+        const ds = null === (ss = window.screen.orientation) || void 0 === ss ? void 0 : ss.angle;
+        return "number" === typeof ds ? ds : "number" === typeof window.orientation ? window.orientation : 0
       };
-    class SU {
-      constructor(UU, uU) {
-        this.sink = UU, this.onStateChanged = uU, this.state = "off", this.lastEventMs = null, this.noSensorTimer = null, this.wanted = !1, this.permissionRequest = null, this.granted = !1, this.onGesture = () => {
-          this.requestPermission().catch((UU => {
-            console.warn("Could not enable the motion sensor", UU)
+    class Ts {
+      constructor(ss, ds) {
+        this.sink = ss, this.onStateChanged = ds, this.state = "off", this.lastEventMs = null, this.noSensorTimer = null, this.wanted = !1, this.permissionRequest = null, this.granted = !1, this.onGesture = () => {
+          this.requestPermission().catch((ss => {
+            console.warn("Could not enable the motion sensor", ss)
           }))
-        }, this.onMotion = UU => {
-          const uU = UU.rotationRate;
-          if (!uU || null === uU.alpha && null === uU.beta && null === uU.gamma) return;
-          const FU = null === this.lastEventMs ? 0 : (UU.timeStamp - this.lastEventMs) / 1e3;
-          this.lastEventMs = UU.timeStamp, this.clearNoSensorTimer(), this.setState("on"), this.sink({
-            gyro: PU(uU, JU()),
+        }, this.onMotion = ss => {
+          const ds = ss.rotationRate;
+          if (!ds || null === ds.alpha && null === ds.beta && null === ds.gamma) return;
+          const xs = null === this.lastEventMs ? 0 : (ss.timeStamp - this.lastEventMs) / 1e3;
+          this.lastEventMs = ss.timeStamp, this.clearNoSensorTimer(), this.setState("on"), this.sink({
+            gyro: Ss(ds, Us()),
             accel: null
-          }, FU, "phone")
+          }, xs, "phone")
         }
       }
       getState() {
         return this.state
       }
       start() {
-        if (this.wanted = !0, "off" === this.state) return "function" !== typeof cU().requestPermission || this.granted ? void this.listen() : (this.setState("needsPermission"), void this.armGestureRequest())
+        if (this.wanted = !0, "off" === this.state) return "function" !== typeof Hs().requestPermission || this.granted ? void this.listen() : (this.setState("needsPermission"), void this.armGestureRequest())
       }
       requestPermission() {
         return this.permissionRequest || (this.permissionRequest = this.askPermission().finally((() => {
@@ -8136,17 +8134,17 @@ export const modules = {
         }))), this.permissionRequest
       }
       async askPermission() {
-        const UU = cU().requestPermission;
+        const ss = Hs().requestPermission;
         if (!this.wanted) return;
-        if ("function" !== typeof UU) return void this.listen();
-        let uU;
+        if ("function" !== typeof ss) return void this.listen();
+        let ds;
         this.disarmGestureRequest();
         try {
-          uU = await UU.call(DeviceMotionEvent)
-        } catch (FU) {
-          throw this.wanted && "needsPermission" === this.state && this.armGestureRequest(), FU
+          ds = await ss.call(DeviceMotionEvent)
+        } catch (xs) {
+          throw this.wanted && "needsPermission" === this.state && this.armGestureRequest(), xs
         }
-        this.wanted && ("granted" === uU ? (this.granted = !0, this.listen()) : this.setState("denied"))
+        this.wanted && ("granted" === ds ? (this.granted = !0, this.listen()) : this.setState("denied"))
       }
       stop() {
         this.wanted = !1, this.disarmGestureRequest(), window.removeEventListener("devicemotion", this.onMotion), this.clearNoSensorTimer(), this.lastEventMs = null, this.setState("off")
@@ -8165,64 +8163,64 @@ export const modules = {
       clearNoSensorTimer() {
         null !== this.noSensorTimer && (clearTimeout(this.noSensorTimer), this.noSensorTimer = null)
       }
-      setState(UU) {
-        this.state !== UU && (this.state = UU, this.onStateChanged())
+      setState(ss) {
+        this.state !== ss && (this.state = ss, this.onStateChanged())
       }
     }
-    const ZU = "controllerGyroStatusChanged",
-      jU = {
-        uH: 0,
-        nH: 0
+    const ys = "controllerGyroStatusChanged",
+      Zs = {
+        bD: 0,
+        zD: 0
       },
-      QU = UU => {
-        var uU, FU;
-        return "undefined" === typeof document || (null === (uU = null === (FU = document.featurePolicy) || void 0 === FU ? void 0 : FU.allowsFeature(UU)) || void 0 === uU || uU)
+      Cs = ss => {
+        var ds, xs;
+        return "undefined" === typeof document || (null === (ds = null === (xs = document.featurePolicy) || void 0 === xs ? void 0 : xs.allowsFeature(ss)) || void 0 === ds || ds)
       };
-    class rU {
+    class As {
       constructor() {
-        this.processor = new GU, this.hid = void 0, this.hidBlocked = void 0, this.phone = void 0, this.phoneBlocked = void 0, this.source = null, this.pendingYawDeg = 0, this.pendingPitchDeg = 0, this.lastDrainMs = -1 / 0, this.lastHidReadingMs = -1 / 0, this.running = !1, this.phoneRunning = !1, this.syncWithSettings = UU => {
-          const uU = UU.gyroAiming && nU.h.hasConnectedPad();
-          var FU, tU;
-          uU !== this.phoneRunning && (this.phoneRunning = uU, uU ? null === (FU = this.phone) || void 0 === FU || FU.start() : null === (tU = this.phone) || void 0 === tU || tU.stop());
-          if (UU.gyroAiming !== this.running) {
-            var aU, gU;
-            if (this.running = UU.gyroAiming, this.running) null === (aU = this.hid) || void 0 === aU || aU.start().catch((UU => {
-              console.warn("Could not open motion controllers", UU)
+        this.processor = new Rs, this.hid = void 0, this.hidBlocked = void 0, this.phone = void 0, this.phoneBlocked = void 0, this.source = null, this.pendingYawDeg = 0, this.pendingPitchDeg = 0, this.lastDrainMs = -1 / 0, this.lastHidReadingMs = -1 / 0, this.running = !1, this.phoneRunning = !1, this.syncWithSettings = ss => {
+          const ds = ss.gyroAiming && Xs.f.hasConnectedPad();
+          var xs, fs;
+          ds !== this.phoneRunning && (this.phoneRunning = ds, ds ? null === (xs = this.phone) || void 0 === xs || xs.start() : null === (fs = this.phone) || void 0 === fs || fs.stop());
+          if (ss.gyroAiming !== this.running) {
+            var Bs, Gs;
+            if (this.running = ss.gyroAiming, this.running) null === (Bs = this.hid) || void 0 === Bs || Bs.start().catch((ss => {
+              console.warn("Could not open motion controllers", ss)
             }));
-            else null === (gU = this.hid) || void 0 === gU || gU.stop(), this.processor.reset(), this.source = null, this.discardPending();
+            else null === (Gs = this.hid) || void 0 === Gs || Gs.stop(), this.processor.reset(), this.source = null, this.discardPending();
             this.publishStatus()
           }
         }, this.publishStatus = () => {
-          aU.h.ao(ZU, this.getStatus())
+          Bs.k.EE(ys, this.getStatus())
         };
-        const UU = (() => {
-            var UU;
-            return "undefined" !== typeof navigator && window.isSecureContext && null !== (UU = navigator.hid) && void 0 !== UU ? UU : null
+        const ss = (() => {
+            var ss;
+            return "undefined" !== typeof navigator && window.isSecureContext && null !== (ss = navigator.hid) && void 0 !== ss ? ss : null
           })(),
-          uU = QU("hid");
-        this.hidBlocked = null !== UU && !uU, this.hid = UU && uU ? new EU(UU, ((UU, uU, FU) => {
-          this.lastHidReadingMs = performance.now(), this.feed(UU, uU, "player", FU)
+          ds = Cs("hid");
+        this.hidBlocked = null !== ss && !ds, this.hid = ss && ds ? new Ws(ss, ((ss, ds, xs) => {
+          this.lastHidReadingMs = performance.now(), this.feed(ss, ds, "player", xs)
         }), this.publishStatus) : null;
-        const FU = QU("accelerometer") && QU("gyroscope");
-        this.phoneBlocked = zU() && !FU, this.phone = zU() && FU ? new SU(((UU, uU, FU) => {
-          performance.now() - this.lastHidReadingMs >= 500 && this.feed(UU, uU, "local", FU)
-        }), this.publishStatus) : null, aU.h.subscribe(dU.e, this.syncWithSettings), nU.h.onConnectedPadsChanged((() => {
-          this.syncWithSettings((0, dU.i)()), this.publishStatus()
-        })), this.syncWithSettings((0, dU.i)())
+        const xs = Cs("accelerometer") && Cs("gyroscope");
+        this.phoneBlocked = vs() && !xs, this.phone = vs() && xs ? new Ts(((ss, ds, xs) => {
+          performance.now() - this.lastHidReadingMs >= 500 && this.feed(ss, ds, "local", xs)
+        }), this.publishStatus) : null, Bs.k.subscribe(Es.i, this.syncWithSettings), Xs.f.onConnectedPadsChanged((() => {
+          this.syncWithSettings((0, Es.l)()), this.publishStatus()
+        })), this.syncWithSettings((0, Es.l)())
       }
       isSupported() {
         return null !== this.hid || null !== this.phone
       }
       getStatus() {
-        var UU, uU, FU, tU;
+        var ss, ds, xs, fs;
         return {
           hidSupported: null !== this.hid,
           hidBlocked: this.hidBlocked,
           phoneSupported: null !== this.phone,
           phoneBlocked: this.phoneBlocked,
-          controllers: null !== (UU = null === (uU = this.hid) || void 0 === uU ? void 0 : uU.getConnectedKinds()) && void 0 !== UU ? UU : [],
-          phoneMotion: null !== (FU = null === (tU = this.phone) || void 0 === tU ? void 0 : tU.getState()) && void 0 !== FU ? FU : "off",
-          padConnected: nU.h.hasConnectedPad()
+          controllers: null !== (ss = null === (ds = this.hid) || void 0 === ds ? void 0 : ds.getConnectedKinds()) && void 0 !== ss ? ss : [],
+          phoneMotion: null !== (xs = null === (fs = this.phone) || void 0 === fs ? void 0 : fs.getState()) && void 0 !== xs ? xs : "off",
+          padConnected: Xs.f.hasConnectedPad()
         }
       }
       async connectController() {
@@ -8232,457 +8230,457 @@ export const modules = {
         this.hid && !await this.hid.hasGrantedController() && await this.hid.request()
       }
       async allowPhoneMotion() {
-        var UU;
-        await (null === (UU = this.phone) || void 0 === UU ? void 0 : UU.requestPermission())
+        var ss;
+        await (null === (ss = this.phone) || void 0 === ss ? void 0 : ss.requestPermission())
       }
       drainLookDelta() {
-        const UU = performance.now();
-        UU - this.lastDrainMs > 500 && this.discardPending(), this.lastDrainMs = UU;
-        const uU = {
+        const ss = performance.now();
+        ss - this.lastDrainMs > 500 && this.discardPending(), this.lastDrainMs = ss;
+        const ds = {
           yawDeg: this.pendingYawDeg,
           pitchDeg: this.pendingPitchDeg
         };
         this.pendingYawDeg = 0, this.pendingPitchDeg = 0;
-        const FU = (0, dU.i)();
-        return FU.gyroAiming && (UU => {
+        const xs = (0, Es.l)();
+        return xs.gyroAiming && (ss => {
           let {
-            activation: uU,
-            isHeld: FU,
-            useButton: tU,
-            gyroButton: aU
-          } = UU;
-          return "always" === uU || FU("aiming" === uU ? tU : aU)
+            activation: ds,
+            isHeld: xs,
+            useButton: fs,
+            gyroButton: Bs
+          } = ss;
+          return "always" === ds || xs("aiming" === ds ? fs : Bs)
         })({
-          activation: FU.gyroActivation,
-          isHeld: UU => NU.b.isButtonHeld(UU),
-          useButton: (0, pU.k)("use"),
-          gyroButton: FU.gyroButton
-        }) ? ((UU, uU) => ({
-          uH: -UU.yawDeg * uU * oU,
-          nH: -UU.pitchDeg * uU * oU
-        }))(uU, FU.gyroSensitivity) : jU
+          activation: xs.gyroActivation,
+          isHeld: ss => rs.d.isButtonHeld(ss),
+          useButton: (0, Ys.h)("use"),
+          gyroButton: xs.gyroButton
+        }) ? ((ss, ds) => ({
+          bD: -ss.yawDeg * ds * Ns,
+          zD: -ss.pitchDeg * ds * Ns
+        }))(ds, xs.gyroSensitivity) : Zs
       }
       discardPending() {
         this.pendingYawDeg = 0, this.pendingPitchDeg = 0
       }
-      injectMotion(UU, uU) {
-        this.feed(UU, uU, "local", "injected")
+      injectMotion(ss, ds) {
+        this.feed(ss, ds, "local", "injected")
       }
       getCalibration() {
         return this.processor.getCalibration()
       }
-      feed(UU, uU, FU, tU) {
-        this.source !== tU && (this.processor.reset(), this.source = tU);
-        const aU = this.processor.process(UU, uU, FU);
-        this.pendingYawDeg += aU.yawDeg, this.pendingPitchDeg += aU.pitchDeg
+      feed(ss, ds, xs, fs) {
+        this.source !== fs && (this.processor.reset(), this.source = fs);
+        const Bs = this.processor.process(ss, ds, xs);
+        this.pendingYawDeg += Bs.yawDeg, this.pendingPitchDeg += Bs.pitchDeg
       }
     }
-    let IU = null;
-    const kU = () => (IU || (IU = new rU), IU),
-      BU = () => {
-        const [UU, uU] = (0, tU.useState)((() => kU().getStatus()));
-        return (0, gU.d)(ZU, uU), (0, tU.useEffect)((() => {
-          uU(kU().getStatus())
-        }), []), UU
+    let zs = null;
+    const as = () => (zs || (zs = new As), zs),
+      ls = () => {
+        const [ss, ds] = (0, fs.useState)((() => as().getStatus()));
+        return (0, Gs.e)(ys, ds), (0, fs.useEffect)((() => {
+          ds(as().getStatus())
+        }), []), ss
       }
   },
-  10851: (UU, uU, FU) => {
-    FU.d(uU, {
-      B: () => GU,
-      D: () => sU,
-      H: () => CU,
-      c: () => iU,
-      d: () => NU,
-      h: () => tU,
-      k: () => nU,
-      n: () => dU,
-      q: () => AU,
-      u: () => qU,
-      y: () => eU
+  10909: (ss, ds, xs) => {
+    xs.d(ds, {
+      A: () => es,
+      B: () => ps,
+      c: () => gs,
+      e: () => rs,
+      h: () => fs,
+      l: () => Xs,
+      m: () => Es,
+      n: () => qs,
+      p: () => Os,
+      s: () => Fs,
+      w: () => Rs
     });
-    const tU = UU => "dualShock4" === UU || "dualSense" === UU,
-      aU = 1356,
-      gU = 1406,
-      pU = [{
-        vendorId: aU,
+    const fs = ss => "dualShock4" === ss || "dualSense" === ss,
+      Bs = 1356,
+      Gs = 1406,
+      Ys = [{
+        vendorId: Bs,
         productId: 1476,
         kind: "dualShock4"
       }, {
-        vendorId: aU,
+        vendorId: Bs,
         productId: 2508,
         kind: "dualShock4"
       }, {
-        vendorId: aU,
+        vendorId: Bs,
         productId: 2976,
         kind: "dualShock4"
       }, {
-        vendorId: aU,
+        vendorId: Bs,
         productId: 3302,
         kind: "dualSense"
       }, {
-        vendorId: aU,
+        vendorId: Bs,
         productId: 3570,
         kind: "dualSense"
       }, {
-        vendorId: gU,
+        vendorId: Gs,
         productId: 8201,
         kind: "switchPro"
       }, {
-        vendorId: gU,
+        vendorId: Gs,
         productId: 8198,
         kind: "joyConLeft"
       }, {
-        vendorId: gU,
+        vendorId: Gs,
         productId: 8199,
         kind: "joyConRight"
       }],
-      nU = pU.map((UU => {
+      Xs = Ys.map((ss => {
         let {
-          vendorId: uU,
-          productId: FU
-        } = UU;
+          vendorId: ds,
+          productId: xs
+        } = ss;
         return {
-          vendorId: uU,
-          productId: FU
+          vendorId: ds,
+          productId: xs
         }
       })),
-      NU = (UU, uU) => {
-        var FU, tU;
-        return null !== (FU = null === (tU = pU.find((FU => FU.vendorId === UU && FU.productId === uU))) || void 0 === tU ? void 0 : tU.kind) && void 0 !== FU ? FU : null
+      rs = (ss, ds) => {
+        var xs, fs;
+        return null !== (xs = null === (fs = Ys.find((xs => xs.vendorId === ss && xs.productId === ds))) || void 0 === fs ? void 0 : fs.kind) && void 0 !== xs ? xs : null
       },
-      dU = {
+      Es = {
         dualShock4: "DualShock 4",
         dualSense: "DualSense",
         switchPro: "Switch Pro Controller",
         joyConLeft: "Joy-Con (L)",
         joyConRight: "Joy-Con (R)"
       },
-      AU = {
+      qs = {
         dualSense: 0,
         dualShock4: 0,
         switchPro: 0,
         joyConRight: 1,
         joyConLeft: 2
       },
-      oU = 2e3 / 32767,
-      WU = 1 / 8192,
-      KU = 936 / 13371,
-      xU = (UU, uU, FU) => ({
-        x: UU.getInt16(uU, !0) * FU,
-        y: UU.getInt16(uU + 2, !0) * FU,
-        z: UU.getInt16(uU + 4, !0) * FU
+      Ns = 2e3 / 32767,
+      Ks = 1 / 8192,
+      ws = 936 / 13371,
+      Ls = (ss, ds, xs) => ({
+        x: ss.getInt16(ds, !0) * xs,
+        y: ss.getInt16(ds + 2, !0) * xs,
+        z: ss.getInt16(ds + 4, !0) * xs
       }),
-      LU = UU => 0 === UU.x && 0 === UU.y && 0 === UU.z,
-      eU = (UU, uU, FU) => null === uU ? null : "dualShock4" === UU ? 16 * (FU - uU & 65535) / 3 / 1e6 : (FU - uU >>> 0) / 3 / 1e6,
-      bU = (UU, uU) => "joyConRight" === uU ? {
-        x: UU.y,
-        y: -UU.z,
-        z: -UU.x
+      Vs = ss => 0 === ss.x && 0 === ss.y && 0 === ss.z,
+      Fs = (ss, ds, xs) => null === ds ? null : "dualShock4" === ss ? 16 * (xs - ds & 65535) / 3 / 1e6 : (xs - ds >>> 0) / 3 / 1e6,
+      is = (ss, ds) => "joyConRight" === ds ? {
+        x: ss.y,
+        y: -ss.z,
+        z: -ss.x
       } : {
-        x: -UU.y,
-        y: UU.z,
-        z: -UU.x
+        x: -ss.y,
+        y: ss.z,
+        z: -ss.x
       },
-      qU = (UU, uU, FU, aU) => tU(UU) ? ((UU, uU, FU, tU) => {
-        const aU = ((UU, uU, FU) => "dualShock4" === UU ? 1 === uU && FU >= 63 ? 0 : 17 === uU && FU >= 65 ? 2 : null : 1 === uU && FU >= 62 ? 0 : 49 === uU && FU >= 63 ? 1 : null)(UU, uU, FU.byteLength);
-        if (null === aU) return null;
-        if (2976 === tU && 1 === uU && 0 !== (4 & FU.getUint8(30))) return null;
-        const gU = aU + ("dualShock4" === UU ? 12 : 15),
-          pU = xU(FU, gU, oU),
-          nU = xU(FU, gU + 6, WU);
-        return LU(pU) && LU(nU) ? null : {
+      Os = (ss, ds, xs, Bs) => fs(ss) ? ((ss, ds, xs, fs) => {
+        const Bs = ((ss, ds, xs) => "dualShock4" === ss ? 1 === ds && xs >= 63 ? 0 : 17 === ds && xs >= 65 ? 2 : null : 1 === ds && xs >= 62 ? 0 : 49 === ds && xs >= 63 ? 1 : null)(ss, ds, xs.byteLength);
+        if (null === Bs) return null;
+        if (2976 === fs && 1 === ds && 0 !== (4 & xs.getUint8(30))) return null;
+        const Gs = Bs + ("dualShock4" === ss ? 12 : 15),
+          Ys = Ls(xs, Gs, Ns),
+          Xs = Ls(xs, Gs + 6, Ks);
+        return Vs(Ys) && Vs(Xs) ? null : {
           readings: [{
-            gyro: pU,
-            accel: nU
+            gyro: Ys,
+            accel: Xs
           }],
           dtSec: null,
-          sensorClock: "dualShock4" === UU ? FU.getUint16(aU + 9, !0) : FU.getUint32(aU + 27, !0)
+          sensorClock: "dualShock4" === ss ? xs.getUint16(Bs + 9, !0) : xs.getUint32(Bs + 27, !0)
         }
-      })(UU, uU, FU, aU) : ((UU, uU, FU) => {
-        if (48 !== uU && 49 !== uU || FU.byteLength < 48) return null;
-        const tU = [];
-        for (let aU = 0; aU < 3; aU++) {
-          const uU = xU(FU, 12 + 12 * aU, 244e-6),
-            gU = xU(FU, 18 + 12 * aU, KU);
-          if (LU(gU) && LU(uU)) return null;
-          tU.push({
-            gyro: bU(gU, UU),
-            accel: bU(uU, UU)
+      })(ss, ds, xs, Bs) : ((ss, ds, xs) => {
+        if (48 !== ds && 49 !== ds || xs.byteLength < 48) return null;
+        const fs = [];
+        for (let Bs = 0; Bs < 3; Bs++) {
+          const ds = Ls(xs, 12 + 12 * Bs, 244e-6),
+            Gs = Ls(xs, 18 + 12 * Bs, ws);
+          if (Vs(Gs) && Vs(ds)) return null;
+          fs.push({
+            gyro: is(Gs, ss),
+            accel: is(ds, ss)
           })
         }
         return {
-          readings: tU,
+          readings: fs,
           dtSec: .005,
           sensorClock: null
         }
-      })(UU, uU, FU),
-      CU = 1,
-      vU = [0, 1, 64, 64, 0, 1, 64, 64],
-      iU = (UU, uU, FU) => new Uint8Array([15 & UU, ...vU, uU, ...FU]),
-      sU = [{
+      })(ss, ds, xs),
+      ps = 1,
+      us = [0, 1, 64, 64, 0, 1, 64, 64],
+      gs = (ss, ds, xs) => new Uint8Array([15 & ss, ...us, ds, ...xs]),
+      es = [{
         subcommand: 64,
         args: [1]
       }, {
         subcommand: 3,
         args: [48]
       }],
-      GU = {
+      Rs = {
         dualShock4: [2, 5],
         dualSense: [5]
       }
   },
-  10172: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => rU,
-      f: () => fU,
-      g: () => sU,
-      j: () => KU.m,
-      l: () => BU,
-      o: () => kU,
-      q: () => GU,
-      s: () => MU,
-      u: () => KU.v,
-      w: () => KU.z,
-      z: () => lU,
-      C: () => KU.D,
-      G: () => SU
+  10250: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => As,
+      f: () => Qs,
+      j: () => es,
+      m: () => ws.j,
+      n: () => ls,
+      q: () => as,
+      s: () => Rs,
+      u: () => os,
+      y: () => ws.n,
+      z: () => ws.s,
+      C: () => ks,
+      E: () => ws.u,
+      F: () => Ts
     });
-    var tU = FU(55),
-      aU = FU(22),
-      gU = FU(25),
-      pU = FU(1789),
-      nU = FU(1565),
-      NU = FU(10145),
-      dU = FU(10181),
-      AU = FU(10123),
-      oU = FU(10113),
-      WU = FU(10186),
-      KU = FU(1727),
-      xU = FU(10120),
-      LU = FU(10649),
-      eU = FU(5846),
-      bU = FU(121);
-    class qU {
-      constructor(UU) {
-        this.deps = UU, this.pads = new Map
+    var fs = xs(66),
+      Bs = xs(16),
+      Gs = xs(19),
+      Ys = xs(1765),
+      Xs = xs(1530),
+      rs = xs(10216),
+      Es = xs(10254),
+      qs = xs(10204),
+      Ns = xs(10192),
+      Ks = xs(10256),
+      ws = xs(1704),
+      Ls = xs(10197),
+      Vs = xs(10712),
+      Fs = xs(5707),
+      is = xs(788);
+    class Os {
+      constructor(ss) {
+        this.deps = ss, this.pads = new Map
       }
-      observe(UU, uU, FU) {
+      observe(ss, ds, xs) {
         if (!this.deps.touchOnly) return;
-        const tU = this.pads.get(uU.id);
-        "proven" !== tU && FU ? (this.pads.set(uU.id, "proven"), void 0 !== tU && this.deps.onReleased(uU, UU, UU.timestampMs - tU)) : void 0 === tU && (this.pads.set(uU.id, UU.timestampMs), this.deps.onHeld(uU, UU)), this.deps.setMayHide("proven" === this.pads.get(uU.id))
+        const fs = this.pads.get(ds.id);
+        "proven" !== fs && xs ? (this.pads.set(ds.id, "proven"), void 0 !== fs && this.deps.onReleased(ds, ss, ss.timestampMs - fs)) : void 0 === fs && (this.pads.set(ds.id, ss.timestampMs), this.deps.onHeld(ds, ss)), this.deps.setMayHide("proven" === this.pads.get(ds.id))
       }
     }
-    const CU = UU => UU.values.flatMap(((UU, uU) => UU >= xU.W ? [String(uU)] : [])).join(",") || "none",
-      vU = (UU, uU, tU, aU, gU) => {
-        const pU = (0, KU.i)(),
-          nU = document.visibilityState,
-          NU = document.hasFocus(),
-          dU = "ld" === UU ? "touch HUD pad held" : "touch HUD pad released";
-        Promise.all([Promise.resolve().then((() => FU(4753))), Promise.resolve().then((() => FU(1583))), Promise.resolve().then((() => FU(147)))]).then((FU => {
+    const ps = ss => ss.values.flatMap(((ss, ds) => ss >= Ls.U ? [String(ds)] : [])).join(",") || "none",
+      us = (ss, ds, fs, Bs, Gs) => {
+        const Ys = (0, ws.f)(),
+          Xs = document.visibilityState,
+          rs = document.hasFocus(),
+          Es = "er" === ss ? "touch HUD pad held" : "touch HUD pad released";
+        Promise.all([Promise.resolve().then((() => xs(4644))), Promise.resolve().then((() => xs(1538))), Promise.resolve().then((() => xs(803)))]).then((xs => {
           let [{
-            logControllerHudHoldToGtag: AU
+            logControllerHudHoldToGtag: qs
           }, {
-            logClientLineFromEveryPage: oU
+            logClientLineFromEveryPage: Ns
           }, {
-            siteUsed: WU
-          }] = FU;
-          AU(UU, uU.family, null === gU ? void 0 : Math.round(gU / 1e3)), oU(dU, iU(uU, tU, aU, gU, pU, nU, NU, WU))
+            siteUsed: Ks
+          }] = xs;
+          qs(ss, ds.family, null === Gs ? void 0 : Math.round(Gs / 1e3)), Ns(Es, gs(ds, fs, Bs, Gs, Ys, Xs, rs, Ks))
         }), (() => {}))
       },
-      iU = (UU, uU, FU, tU, aU, gU, pU, nU) => {
-        var NU;
-        const dU = {
-          pad_id: UU.id.slice(0, 120),
-          pad_family: UU.family,
-          pad_mapping: null !== (NU = null === FU || void 0 === FU ? void 0 : FU.mapping) && void 0 !== NU ? NU : "unread",
-          pad_axes: FU ? String(FU.axes.length) : "unread",
-          pad_buttons: FU ? String(FU.buttons.length) : "unread",
-          pressed: CU(uU),
-          ms_since_touch: null === aU ? "none" : String(Math.round(uU.timestampMs - aU)),
-          visibility: gU,
-          focused: String(pU),
-          site: nU
+      gs = (ss, ds, xs, fs, Bs, Gs, Ys, Xs) => {
+        var rs;
+        const Es = {
+          pad_id: ss.id.slice(0, 120),
+          pad_family: ss.family,
+          pad_mapping: null !== (rs = null === xs || void 0 === xs ? void 0 : xs.mapping) && void 0 !== rs ? rs : "unread",
+          pad_axes: xs ? String(xs.axes.length) : "unread",
+          pad_buttons: xs ? String(xs.buttons.length) : "unread",
+          pressed: ps(ds),
+          ms_since_touch: null === Bs ? "none" : String(Math.round(ds.timestampMs - Bs)),
+          visibility: Gs,
+          focused: String(Ys),
+          site: Xs
         };
-        return null !== tU && (dU.held_ms = String(Math.round(tU))), dU
+        return null !== fs && (Es.held_ms = String(Math.round(fs))), Es
       };
-    const sU = UU => !UU.repeat && !(0, LU.d)(UU.key),
-      GU = "PadHidesCursor";
-    let PU = !1;
-    const hU = UU => {
-        UU !== PU && (PU = UU, document.documentElement.classList.toggle(GU, UU))
+    const es = ss => !ss.repeat && !(0, Vs.c)(ss.key),
+      Rs = "PadHidesCursor";
+    let Ss = !1;
+    const bs = ss => {
+        ss !== Ss && (Ss = ss, document.documentElement.classList.toggle(Rs, ss))
       },
-      EU = new class {
+      Ws = new class {
         constructor() {
           this.buttonsDown = [], this.stickAnchors = [null, null], this.lastActivityMs = -1 / 0, this.onlyMovedOn = !1
         }
-        observe(UU) {
-          let uU = !1,
-            FU = !1;
-          UU.values.forEach(((UU, tU) => {
-            const aU = UU >= (this.buttonsDown[tU] ? xU.Z : xU.W);
-            aU && !this.buttonsDown[tU] && (uU = !0, FU = !0), this.buttonsDown[tU] = aU
+        observe(ss) {
+          let ds = !1,
+            xs = !1;
+          ss.values.forEach(((ss, fs) => {
+            const Bs = ss >= (this.buttonsDown[fs] ? Ls.V : Ls.U);
+            Bs && !this.buttonsDown[fs] && (ds = !0, xs = !0), this.buttonsDown[fs] = Bs
           }));
-          return [UU.leftStick, UU.rightStick].forEach(((UU, tU) => {
-            const aU = this.stickAnchors[tU];
-            Math.hypot(UU.x, UU.y) < (aU ? xU.Z : .3) ? this.stickAnchors[tU] = null : (!aU || Math.hypot(UU.x - aU.x, UU.y - aU.y) >= .3) && (this.stickAnchors[tU] = {
-              x: UU.x,
-              y: UU.y
-            }, uU = !0, FU ||= !aU)
-          })), uU && (this.lastActivityMs = UU.timestampMs), this.onlyMovedOn = uU && !FU, uU
+          return [ss.leftStick, ss.rightStick].forEach(((ss, fs) => {
+            const Bs = this.stickAnchors[fs];
+            Math.hypot(ss.x, ss.y) < (Bs ? Ls.V : .3) ? this.stickAnchors[fs] = null : (!Bs || Math.hypot(ss.x - Bs.x, ss.y - Bs.y) >= .3) && (this.stickAnchors[fs] = {
+              x: ss.x,
+              y: ss.y
+            }, ds = !0, xs ||= !Bs)
+          })), ds && (this.lastActivityMs = ss.timestampMs), this.onlyMovedOn = ds && !xs, ds
         }
         wasOnlyMoveOn() {
           return this.onlyMovedOn
         }
-        isHolding(UU) {
-          return !(UU - this.lastActivityMs >= 1e3) && (this.buttonsDown.some((UU => UU)) || this.stickAnchors.some((UU => null !== UU)))
+        isHolding(ss) {
+          return !(ss - this.lastActivityMs >= 1e3) && (this.buttonsDown.some((ss => ss)) || this.stickAnchors.some((ss => null !== ss)))
         }
         isStickOffRest() {
-          return this.stickAnchors.some((UU => null !== UU))
+          return this.stickAnchors.some((ss => null !== ss))
         }
         reset() {
           this.buttonsDown = [], this.stickAnchors = [null, null], this.lastActivityMs = -1 / 0, this.onlyMovedOn = !1
         }
       },
-      yU = (cU = () => oU.h.getActiveGamepad(), new qU({
-        touchOnly: "touchOnly" === (0, bU.d)(),
-        setMayHide: KU.x,
-        onHeld: (UU, uU) => {
-          vU("ld", UU, uU, cU(), null)
+      cs = (Hs = () => Ns.f.getActiveGamepad(), new Os({
+        touchOnly: "touchOnly" === (0, is.d)(),
+        setMayHide: ws.p,
+        onHeld: (ss, ds) => {
+          us("er", ss, ds, Hs(), null)
         },
-        onReleased: (UU, uU, FU) => {
-          vU("released", UU, uU, cU(), FU)
+        onReleased: (ss, ds, xs) => {
+          us("released", ss, ds, Hs(), xs)
         }
       }));
-    var cU;
-    let zU = null,
-      JU = !1;
-    const SU = () => JU;
-    let ZU = null,
-      jU = !1,
-      QU = null;
-    const rU = () => QU;
-    let IU = !1;
-    const kU = (UU, uU) => {
-        if (!EU.observe(UU)) return !1;
-        if (yU.observe(UU, uU, EU.isStickOffRest()), IU && EU.wasOnlyMoveOn() && !(0, KU.m)()) return !1;
-        IU = !1, JU = !1;
-        const FU = !(0, KU.m)();
-        return FU && (zU = UU, QU = !PU && jU && ZU ? {
-          ...ZU
-        } : null), jU = !1, (0, KU.v)("gamepad"), hU(!0), (0, WU.k)((0, NU.k)()), FU
+    var Hs;
+    let vs = null,
+      Us = !1;
+    const Ts = () => Us;
+    let ys = null,
+      Zs = !1,
+      Cs = null;
+    const As = () => Cs;
+    let zs = !1;
+    const as = (ss, ds) => {
+        if (!Ws.observe(ss)) return !1;
+        if (cs.observe(ss, ds, Ws.isStickOffRest()), zs && Ws.wasOnlyMoveOn() && !(0, ws.j)()) return !1;
+        zs = !1, Us = !1;
+        const xs = !(0, ws.j)();
+        return xs && (vs = ss, Cs = !Ss && Zs && ys ? {
+          ...ys
+        } : null), Zs = !1, (0, ws.n)("gamepad"), bs(!0), (0, Ks.m)((0, rs.m)()), xs
       },
-      BU = UU => !(0, KU.m)() || UU === zU,
-      MU = () => {
-        EU.reset()
+      ls = ss => !(0, ws.j)() || ss === vs,
+      os = () => {
+        Ws.reset()
       },
-      XU = () => {
-        const UU = aU.d.get("activeInputDevice"),
-          uU = "gamepad" === UU ? oU.h.getActivePad() : null;
+      ms = () => {
+        const ss = Bs.c.get("activeInputDevice"),
+          ds = "gamepad" === ss ? Ns.f.getActivePad() : null;
         return {
-          device: UU,
-          inGame: (0, nU.C)(),
-          padMovesMouse: null !== uU && (0, AU.g)(uU.id)
+          device: ss,
+          inGame: (0, Xs.u)(),
+          padMovesMouse: null !== ds && (0, qs.f)(ds.id)
         }
       },
-      RU = UU => {
-        document.pointerLockElement ? ZU = null : (ZU ??= {
+      Is = ss => {
+        document.pointerLockElement ? ys = null : (ys ??= {
           x: 0,
           y: 0
-        }, ZU.x = UU.clientX, ZU.y = UU.clientY)
+        }, ys.x = ss.clientX, ys.y = ss.clientY)
       },
-      fU = () => {
-        const UU = new eU.b,
-          uU = uU => {
-            UU.reset(), IU = !1, (0, KU.v)(uU)
+      Qs = () => {
+        const ss = new Fs.c,
+          ds = ds => {
+            ss.reset(), zs = !1, (0, ws.n)(ds)
           },
-          FU = UU => {
-            if (UU.isTrusted) {
-              if (UU instanceof KeyboardEvent) {
-                if ((0, KU.s)(UU), !sU(UU)) return;
-                JU = !0
+          xs = ss => {
+            if (ss.isTrusted) {
+              if (ss instanceof KeyboardEvent) {
+                if ((0, ws.m)(ss), !es(ss)) return;
+                Us = !0
               }
-              if (UU instanceof PointerEvent && "touch" === UU.pointerType) return ZU = null, void uU("touch");
-              UU instanceof PointerEvent && (RU(UU), jU = !0), ("pointerdown" !== UU.type || (UU => {
+              if (ss instanceof PointerEvent && "touch" === ss.pointerType) return ys = null, void ds("touch");
+              ss instanceof PointerEvent && (Is(ss), Zs = !0), ("pointerdown" !== ss.type || (ss => {
                 let {
-                  device: uU,
-                  inGame: FU,
-                  padMovesMouse: tU
-                } = UU;
-                return !("gamepad" === uU && tU && FU)
-              })(XU())) && uU("keyboardMouse")
+                  device: ds,
+                  inGame: xs,
+                  padMovesMouse: fs
+                } = ss;
+                return !("gamepad" === ds && fs && xs)
+              })(ms())) && ds("keyboardMouse")
             }
           },
-          tU = UU => {
-            UU.isTrusted && (ZU = null, uU("touch"))
+          fs = ss => {
+            ss.isTrusted && (ys = null, ds("touch"))
           },
-          pU = UU => {
-            UU.isTrusted && "touch" !== UU.pointerType && !UU.relatedTarget && (ZU = null)
+          Ys = ss => {
+            ss.isTrusted && "touch" !== ss.pointerType && !ss.relatedTarget && (ys = null)
           },
-          nU = FU => {
-            if (!FU.isTrusted || "touch" === FU.pointerType) return;
-            RU(FU);
-            const tU = FU.movementX || 0,
-              gU = FU.movementY || 0;
-            if (0 === tU && 0 === gU) return;
-            if (jU = !0, hU(!1), "keyboardMouse" === aU.d.get("activeInputDevice")) return;
-            const pU = EU.isHolding(FU.timeStamp),
-              nU = XU(),
-              NU = (UU => {
+          Xs = xs => {
+            if (!xs.isTrusted || "touch" === xs.pointerType) return;
+            Is(xs);
+            const fs = xs.movementX || 0,
+              Gs = xs.movementY || 0;
+            if (0 === fs && 0 === Gs) return;
+            if (Zs = !0, bs(!1), "keyboardMouse" === Bs.c.get("activeInputDevice")) return;
+            const Ys = Ws.isHolding(xs.timeStamp),
+              Xs = ms(),
+              rs = (ss => {
                 let {
-                  device: uU,
-                  inGame: FU,
-                  padMovesMouse: tU,
-                  padHolding: aU
-                } = UU;
-                return ("gamepad" !== uU || !tU) && "keyboardMouse" !== uU && (FU || !aU)
+                  device: ds,
+                  inGame: xs,
+                  padMovesMouse: fs,
+                  padHolding: Bs
+                } = ss;
+                return ("gamepad" !== ds || !fs) && "keyboardMouse" !== ds && (xs || !Bs)
               })({
-                ...nU,
-                inGame: nU.inGame && (0, dU.f)(),
-                padHolding: pU
+                ...Xs,
+                inGame: Xs.inGame && (0, Es.c)(),
+                padHolding: Ys
               });
-            NU && UU.add(tU, gU, FU.timeStamp) && (uU("keyboardMouse"), IU = EU.isStickOffRest())
+            rs && ss.add(fs, Gs, xs.timeStamp) && (ds("keyboardMouse"), zs = Ws.isStickOffRest())
           },
-          NU = UU => {
-            hU("gamepad" === UU)
+          rs = ss => {
+            bs("gamepad" === ss)
           },
-          AU = {
+          qs = {
             capture: !0,
             passive: !0
           };
-        window.addEventListener("keydown", FU, AU), window.addEventListener("pointerdown", FU, AU), window.addEventListener("wheel", FU, AU), window.addEventListener("touchstart", tU, AU), window.addEventListener("pointermove", nU, AU), window.addEventListener("pointerout", pU, AU);
-        const oU = gU.h.subscribe("appManagerUpdated|activeInputDevice", NU);
-        return NU(aU.d.get("activeInputDevice")), () => {
-          window.removeEventListener("keydown", FU, AU), window.removeEventListener("pointerdown", FU, AU), window.removeEventListener("wheel", FU, AU), window.removeEventListener("touchstart", tU, AU), window.removeEventListener("pointermove", nU, AU), window.removeEventListener("pointerout", pU, AU), ZU = null, gU.h.unsubscribe(oU), hU(!1)
+        window.addEventListener("keydown", xs, qs), window.addEventListener("pointerdown", xs, qs), window.addEventListener("wheel", xs, qs), window.addEventListener("touchstart", fs, qs), window.addEventListener("pointermove", Xs, qs), window.addEventListener("pointerout", Ys, qs);
+        const Ns = Gs.k.subscribe("appManagerUpdated|activeInputDevice", rs);
+        return rs(Bs.c.get("activeInputDevice")), () => {
+          window.removeEventListener("keydown", xs, qs), window.removeEventListener("pointerdown", xs, qs), window.removeEventListener("wheel", xs, qs), window.removeEventListener("touchstart", fs, qs), window.removeEventListener("pointermove", Xs, qs), window.removeEventListener("pointerout", Ys, qs), ys = null, Gs.k.unsubscribe(Ns), bs(!1)
         }
       },
-      lU = () => {
-        const [UU, uU] = (0, tU.useState)(NU.k);
-        return (0, pU.d)(NU.d, (() => {
-          uU((0, NU.k)())
-        })), (0, pU.d)(oU.e, (() => {
-          uU((0, NU.k)())
-        })), UU
+      ks = () => {
+        const [ss, ds] = (0, fs.useState)(rs.m);
+        return (0, Ys.e)(rs.e, (() => {
+          ds((0, rs.m)())
+        })), (0, Ys.e)(Ns.e, (() => {
+          ds((0, rs.m)())
+        })), ss
       }
   },
-  10152: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => tU,
-      f: () => aU
+  10221: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => fs,
+      g: () => Bs
     });
-    const tU = ["xbox", "playstation", "nintendo", "steamdeck", "generic"],
-      aU = UU => tU.includes(UU)
+    const fs = ["xbox", "playstation", "nintendo", "steamdeck", "generic"],
+      Bs = ss => fs.includes(ss)
   },
-  10688: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => pU,
-      h: () => gU,
-      i: () => NU,
-      j: () => nU
+  10750: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys,
+      f: () => Gs,
+      g: () => rs,
+      h: () => Xs
     });
-    var tU = FU(1789),
-      aU = FU(1740);
-    const gU = "controllerInventoryCursorChanged",
-      pU = {
+    var fs = xs(1765),
+      Bs = xs(1725);
+    const Gs = "controllerInventoryCursorChanged",
+      Ys = {
         showing: !1,
         kind: null,
         holding: !1,
@@ -8696,170 +8694,170 @@ export const modules = {
         dropStackHold: null,
         hotbarPicking: !1
       },
-      nU = () => {
-        var UU, uU;
-        return (0, tU.h)(gU, null !== (UU = null === (uU = (0, aU.h)()) || void 0 === uU ? void 0 : uU.getInventoryCursorState()) && void 0 !== UU ? UU : pU)
+      Xs = () => {
+        var ss, ds;
+        return (0, fs.f)(Gs, null !== (ss = null === (ds = (0, Bs.f)()) || void 0 === ds ? void 0 : ds.getInventoryCursorState()) && void 0 !== ss ? ss : Ys)
       },
-      NU = () => {
-        var UU, uU;
-        return null !== (UU = null === (uU = (0, aU.h)()) || void 0 === uU ? void 0 : uU.isPadSteppingSlots()) && void 0 !== UU && UU
+      rs = () => {
+        var ss, ds;
+        return null !== (ss = null === (ds = (0, Bs.f)()) || void 0 === ds ? void 0 : ds.isPadSteppingSlots()) && void 0 !== ss && ss
       }
   },
-  10685: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => WU,
-      f: () => nU,
-      g: () => NU,
-      h: () => pU,
-      j: () => gU,
-      m: () => AU,
-      o: () => oU
+  10746: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ks,
+      h: () => Xs,
+      i: () => rs,
+      m: () => Ys,
+      n: () => Gs,
+      o: () => qs,
+      p: () => Ns
     });
-    let tU = null;
-    const aU = new Set,
-      gU = UU => (tU = UU, () => {
-        if (tU === UU) {
-          tU = null;
-          for (const UU of aU) UU()
+    let fs = null;
+    const Bs = new Set,
+      Gs = ss => (fs = ss, () => {
+        if (fs === ss) {
+          fs = null;
+          for (const ss of Bs) ss()
         }
       }),
-      pU = UU => (aU.add(UU), () => {
-        aU.delete(UU)
+      Ys = ss => (Bs.add(ss), () => {
+        Bs.delete(ss)
       }),
-      nU = () => tU,
-      NU = () => null !== tU;
-    let dU = null;
-    const AU = UU => {
-        dU = UU
+      Xs = () => fs,
+      rs = () => null !== fs;
+    let Es = null;
+    const qs = ss => {
+        Es = ss
       },
-      oU = () => {
-        const UU = dU;
-        return dU = null, UU
+      Ns = () => {
+        const ss = Es;
+        return Es = null, ss
       },
-      WU = (UU, uU) => {
-        var FU, tU;
-        return null !== (FU = null !== (tU = UU.find((UU => UU.element === uU))) && void 0 !== tU ? tU : UU.find((UU => UU.element.contains(uU)))) && void 0 !== FU ? FU : null
+      Ks = (ss, ds) => {
+        var xs, fs;
+        return null !== (xs = null !== (fs = ss.find((ss => ss.element === ds))) && void 0 !== fs ? fs : ss.find((ss => ss.element.contains(ds)))) && void 0 !== xs ? xs : null
       }
   },
-  10694: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => gU,
-      i: () => pU
+  10759: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Gs,
+      f: () => Ys
     });
-    var tU = FU(55);
-    const aU = new WeakMap,
-      gU = UU => {
-        var uU, FU;
-        return null !== (uU = null === (FU = aU.get(UU)) || void 0 === FU ? void 0 : FU.current) && void 0 !== uU ? uU : null
+    var fs = xs(66);
+    const Bs = new WeakMap,
+      Gs = ss => {
+        var ds, xs;
+        return null !== (ds = null === (xs = Bs.get(ss)) || void 0 === xs ? void 0 : xs.current) && void 0 !== ds ? ds : null
       },
-      pU = (UU, uU) => {
-        const FU = (0, tU.useRef)(uU);
-        FU.current = uU;
-        const gU = (0, tU.useRef)(null);
-        (0, tU.useEffect)((() => {
-          const uU = UU.current,
-            tU = gU.current;
-          uU !== tU && (tU && aU.get(tU) === FU && aU.delete(tU), gU.current = uU, uU && aU.set(uU, FU))
-        })), (0, tU.useEffect)((() => () => {
-          const UU = gU.current;
-          UU && aU.get(UU) === FU && aU.delete(UU), gU.current = null
+      Ys = (ss, ds) => {
+        const xs = (0, fs.useRef)(ds);
+        xs.current = ds;
+        const Gs = (0, fs.useRef)(null);
+        (0, fs.useEffect)((() => {
+          const ds = ss.current,
+            fs = Gs.current;
+          ds !== fs && (fs && Bs.get(fs) === xs && Bs.delete(fs), Gs.current = ds, ds && Bs.set(ds, xs))
+        })), (0, fs.useEffect)((() => () => {
+          const ss = Gs.current;
+          ss && Bs.get(ss) === xs && Bs.delete(ss), Gs.current = null
         }), [])
       }
   },
-  10820: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => nU,
-      c: () => dU,
-      e: () => oU,
-      h: () => AU,
-      k: () => NU,
-      l: () => KU
+  10876: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Xs,
+      e: () => Es,
+      i: () => Ns,
+      m: () => qs,
+      o: () => rs,
+      p: () => ws
     });
-    var tU = FU(25),
-      aU = FU(2393),
-      gU = FU(1740),
-      pU = FU(1727);
-    const nU = UU => {
-        var uU, FU;
-        return (0, pU.m)() && null !== (uU = null === (FU = (0, gU.h)()) || void 0 === FU ? void 0 : FU.getGlyphForNoaAction(UU)) && void 0 !== uU ? uU : null
+    var fs = xs(19),
+      Bs = xs(2364),
+      Gs = xs(1725),
+      Ys = xs(1704);
+    const Xs = ss => {
+        var ds, xs;
+        return (0, Ys.j)() && null !== (ds = null === (xs = (0, Gs.f)()) || void 0 === xs ? void 0 : xs.getGlyphForNoaAction(ss)) && void 0 !== ds ? ds : null
       },
-      NU = "controllerGlyph:",
-      dU = UU => {
-        var uU, FU;
-        return null !== (uU = null === (FU = (0, gU.h)()) || void 0 === FU ? void 0 : FU.getPadGlyphIconName(UU)) && void 0 !== uU ? uU : `${NU}xbox/${UU}`
+      rs = "controllerGlyph:",
+      Es = ss => {
+        var ds, xs;
+        return null !== (ds = null === (xs = (0, Gs.f)()) || void 0 === xs ? void 0 : xs.getPadGlyphIconName(ss)) && void 0 !== ds ? ds : `${rs}xbox/${ss}`
       },
-      AU = UU => UU.startsWith(NU),
-      oU = UU => {
-        var uU, FU;
-        return AU(UU) && null !== (uU = null === (FU = (0, gU.h)()) || void 0 === FU ? void 0 : FU.getPadGlyphIconUrl(UU)) && void 0 !== uU ? uU : null
+      qs = ss => ss.startsWith(rs),
+      Ns = ss => {
+        var ds, xs;
+        return qs(ss) && null !== (ds = null === (xs = (0, Gs.f)()) || void 0 === xs ? void 0 : xs.getPadGlyphIconUrl(ss)) && void 0 !== ds ? ds : null
       },
-      WU = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", pU.e, aU.d, aU.c],
-      KU = UU => {
-        const uU = WU.map((uU => tU.h.subscribe(uU, UU)));
+      Ks = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", Ys.d, Bs.d, Bs.b],
+      ws = ss => {
+        const ds = Ks.map((ds => fs.k.subscribe(ds, ss)));
         return () => {
-          for (const UU of uU) tU.h.unsubscribe(UU)
+          for (const ss of ds) fs.k.unsubscribe(ss)
         }
       }
   },
-  10181: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => dU,
-      f: () => AU,
-      i: () => NU,
-      m: () => nU
+  10254: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Es,
+      c: () => qs,
+      f: () => rs,
+      i: () => Xs
     });
-    var tU = FU(22),
-      aU = FU(1999),
-      gU = FU(2163);
-    const pU = new Map,
-      nU = (UU, uU) => (pU.has(UU) && console.warn(`Gameplay blocker "${UU}" registered twice; the newer one replaces it.`), pU.set(UU, uU), () => {
-        pU.get(UU) === uU && pU.delete(UU)
+    var fs = xs(16),
+      Bs = xs(1956),
+      Gs = xs(2106);
+    const Ys = new Map,
+      Xs = (ss, ds) => (Ys.has(ss) && console.warn(`Gameplay blocker "${ss}" registered twice; the newer one replaces it.`), Ys.set(ss, ds), () => {
+        Ys.get(ss) === ds && Ys.delete(ss)
       }),
-      NU = () => (0, gU.e)(document.activeElement),
-      dU = function() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        for (const [uU, FU] of pU)
-          if (!UU.includes(uU) && FU()) return uU;
+      rs = () => (0, Gs.c)(document.activeElement),
+      Es = function() {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        for (const [ds, xs] of Ys)
+          if (!ss.includes(ds) && xs()) return ds;
         return null
       },
-      AU = function() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return "inGame" === tU.d.get("gameState") && (!(0, aU.n)() && (!NU() && null === dU(UU)))
+      qs = function() {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return "inGame" === fs.c.get("gameState") && (!(0, Bs.s)() && (!rs() && null === Es(ss)))
       }
   },
-  10120: (UU, uU, FU) => {
-    FU.d(uU, {
-      C: () => gU,
-      G: () => oU,
-      H: () => CU,
-      L: () => zU,
-      N: () => vU,
-      O: () => bU,
-      R: () => eU,
-      V: () => dU,
-      W: () => WU,
-      Z: () => KU,
-      bb: () => aU,
-      e: () => SU,
-      fb: () => tU,
-      gb: () => sU,
-      i: () => cU,
-      kb: () => yU,
-      lb: () => JU,
-      m: () => AU,
-      n: () => NU,
-      p: () => nU,
-      pb: () => iU,
-      r: () => PU,
-      v: () => qU,
-      y: () => GU
+  10197: (ss, ds, xs) => {
+    xs.d(ds, {
+      $: () => cs,
+      A: () => ps,
+      B: () => vs,
+      F: () => us,
+      J: () => is,
+      N: () => Fs,
+      R: () => Es,
+      U: () => Ks,
+      V: () => ws,
+      W: () => Bs,
+      Z: () => fs,
+      _: () => es,
+      ab: () => Us,
+      c: () => Ts,
+      cb: () => gs,
+      f: () => Hs,
+      g: () => qs,
+      i: () => rs,
+      k: () => Xs,
+      l: () => Ss,
+      p: () => Os,
+      s: () => Rs,
+      w: () => Gs,
+      z: () => Ns
     });
-    const tU = ["A", "B", "X", "Y", "LB", "RB", "LT", "RT", "View", "Menu", "LS", "RS", "Up", "Down", "Left", "Right", "Home"],
-      aU = tU.length,
-      gU = function() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+    const fs = ["A", "B", "X", "Y", "LB", "RB", "LT", "RT", "View", "Menu", "LS", "RS", "Up", "Down", "Left", "Right", "Home"],
+      Bs = fs.length,
+      Gs = function() {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
         return {
-          values: new Array(aU).fill(0),
+          values: new Array(Bs).fill(0),
           leftStick: {
             x: 0,
             y: 0
@@ -8868,209 +8866,209 @@ export const modules = {
             x: 0,
             y: 0
           },
-          timestampMs: UU
+          timestampMs: ss
         }
       },
-      pU = Object.fromEntries(tU.map(((UU, uU) => [UU, uU]))),
-      nU = UU => pU[UU],
-      NU = function(UU, uU) {
-        let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .95;
-        const tU = Math.hypot(UU.x, UU.y);
-        if (tU <= uU) return {
+      Ys = Object.fromEntries(fs.map(((ss, ds) => [ss, ds]))),
+      Xs = ss => Ys[ss],
+      rs = function(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .95;
+        const fs = Math.hypot(ss.x, ss.y);
+        if (fs <= ds) return {
           x: 0,
           y: 0
         };
-        const aU = Math.min(1, (tU - uU) / Math.max(1e-4, FU - uU));
+        const Bs = Math.min(1, (fs - ds) / Math.max(1e-4, xs - ds));
         return {
-          x: UU.x / tU * aU,
-          y: UU.y / tU * aU
+          x: ss.x / fs * Bs,
+          y: ss.y / fs * Bs
         }
       },
-      dU = ["exponential", "linear", "boost"],
-      AU = (UU, uU) => {
-        const FU = Math.hypot(UU.x, UU.y);
-        if (0 === FU) return {
+      Es = ["exponential", "linear", "boost"],
+      qs = (ss, ds) => {
+        const xs = Math.hypot(ss.x, ss.y);
+        if (0 === xs) return {
           x: 0,
           y: 0
         };
-        const tU = ((UU, uU) => {
-          const FU = Math.max(0, Math.min(1, UU));
-          return "linear" === uU ? FU : FU * FU
-        })(FU, uU);
+        const fs = ((ss, ds) => {
+          const xs = Math.max(0, Math.min(1, ss));
+          return "linear" === ds ? xs : xs * xs
+        })(xs, ds);
         return {
-          x: UU.x / FU * tU,
-          y: UU.y / FU * tU
+          x: ss.x / xs * fs,
+          y: ss.y / xs * fs
         }
       },
-      oU = .5,
-      WU = .3,
-      KU = .2,
-      xU = nU("LT"),
-      LU = nU("RT"),
-      eU = UU => UU === xU || UU === LU,
-      bU = (UU, uU) => {
-        const FU = nU(uU);
-        return eU(FU) ? UU[FU] > .35 : UU[FU] >= oU
+      Ns = .5,
+      Ks = .3,
+      ws = .2,
+      Ls = Xs("LT"),
+      Vs = Xs("RT"),
+      Fs = ss => ss === Ls || ss === Vs,
+      is = (ss, ds) => {
+        const xs = Xs(ds);
+        return Fs(xs) ? ss[xs] > .35 : ss[xs] >= Ns
       },
-      qU = (UU, uU) => UU.map(((UU, FU) => eU(FU) ? uU[FU] ? UU > .35 : UU >= .55 : UU >= oU)),
-      CU = ["Up", "Down", "Left", "Right"],
-      vU = UU => CU.includes(UU),
-      iU = function(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : .5;
-        return Math.hypot(UU.x, UU.y) < uU ? null : Math.abs(UU.x) > Math.abs(UU.y) ? UU.x > 0 ? "Right" : "Left" : UU.y > 0 ? "Down" : "Up"
+      Os = (ss, ds) => ss.map(((ss, xs) => Fs(xs) ? ds[xs] ? ss > .35 : ss >= .55 : ss >= Ns)),
+      ps = ["Up", "Down", "Left", "Right"],
+      us = ss => ps.includes(ss),
+      gs = function(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : .5;
+        return Math.hypot(ss.x, ss.y) < ds ? null : Math.abs(ss.x) > Math.abs(ss.y) ? ss.x > 0 ? "Right" : "Left" : ss.y > 0 ? "Down" : "Up"
       },
-      sU = {
+      es = {
         initialDelayMs: 350,
         intervalMs: 120
       },
-      GU = {
+      Rs = {
         initialDelayMs: 350,
         intervalMs: 150
       },
-      PU = ["default", "slow", "off"],
-      hU = 800,
-      EU = 250,
-      yU = (UU, uU) => "off" === uU ? null : "slow" === uU ? {
-        initialDelayMs: Math.max(UU.initialDelayMs, hU),
-        intervalMs: Math.max(UU.intervalMs, EU)
-      } : UU;
-    class cU {
-      constructor(UU) {
-        this.readTiming = UU, this.ld = !1, this.timing = null, this.nextFireMs = 0
+      Ss = ["default", "slow", "off"],
+      bs = 800,
+      Ws = 250,
+      cs = (ss, ds) => "off" === ds ? null : "slow" === ds ? {
+        initialDelayMs: Math.max(ss.initialDelayMs, bs),
+        intervalMs: Math.max(ss.intervalMs, Ws)
+      } : ss;
+    class Hs {
+      constructor(ss) {
+        this.readTiming = ss, this.er = !1, this.timing = null, this.nextFireMs = 0
       }
-      update(UU, uU) {
-        return UU ? this.ld ? !!(this.timing && uU >= this.nextFireMs) && (this.nextFireMs = uU + this.timing.intervalMs, !0) : (this.ld = !0, this.timing = this.readTiming(), this.nextFireMs = uU + (null !== (FU = null === (tU = this.timing) || void 0 === tU ? void 0 : tU.initialDelayMs) && void 0 !== FU ? FU : 0), !0) : (this.ld = !1, !1);
-        var FU, tU
+      update(ss, ds) {
+        return ss ? this.er ? !!(this.timing && ds >= this.nextFireMs) && (this.nextFireMs = ds + this.timing.intervalMs, !0) : (this.er = !0, this.timing = this.readTiming(), this.nextFireMs = ds + (null !== (xs = null === (fs = this.timing) || void 0 === fs ? void 0 : fs.initialDelayMs) && void 0 !== xs ? xs : 0), !0) : (this.er = !1, !1);
+        var xs, fs
       }
       reset() {
-        this.ld = !1
+        this.er = !1
       }
     }
-    const zU = {
+    const vs = {
         initialDelayMs: 350,
         intervalMs: 80
       },
-      JU = {
+      Us = {
         initialDelayMs: 400,
         intervalMs: 90
       };
-    class SU {
-      constructor(UU) {
-        this.timer = UU, this.direction = null
+    class Ts {
+      constructor(ss) {
+        this.timer = ss, this.direction = null
       }
-      update(UU, uU) {
-        return UU !== this.direction && (this.timer.reset(), this.direction = UU), this.timer.update(null !== UU, uU) ? UU : null
+      update(ss, ds) {
+        return ss !== this.direction && (this.timer.reset(), this.direction = ss), this.timer.update(null !== ss, ds) ? ss : null
       }
       reset() {
         this.timer.reset(), this.direction = null
       }
     }
   },
-  10698: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => aU,
-      f: () => gU
+  10766: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Bs,
+      g: () => Gs
     });
-    let tU = -1 / 0;
-    const aU = () => {
-        tU = performance.now()
+    let fs = -1 / 0;
+    const Bs = () => {
+        fs = performance.now()
       },
-      gU = UU => performance.now() - tU < UU
+      Gs = ss => performance.now() - fs < ss
   },
-  10656: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => pU,
-      d: () => gU
+  10716: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys,
+      g: () => Gs
     });
-    var tU = FU(10145),
-      aU = FU(10120);
-    const gU = UU => (0, aU.kb)(UU, (0, tU.i)().buttonRepeat),
-      pU = UU => new aU.i((() => gU(UU)))
+    var fs = xs(10216),
+      Bs = xs(10197);
+    const Gs = ss => (0, Bs.$)(ss, (0, fs.l)().buttonRepeat),
+      Ys = ss => new Bs.f((() => Gs(ss)))
   },
-  10161: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => NU,
-      g: () => gU,
-      j: () => nU
+  10237: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => rs,
+      f: () => Gs,
+      j: () => Xs
     });
-    var tU = FU(25),
-      aU = FU(10145);
-    const gU = (UU, uU) => "OpenShop" === UU ? "shop" === uU : "OpenLobbyLeaderboard" !== UU || "leaderboard" === uU;
-    let pU = !1;
-    const nU = UU => {
-        UU !== pU && (pU = UU, tU.h.ao(aU.d, (0, aU.i)()))
+    var fs = xs(19),
+      Bs = xs(10216);
+    const Gs = (ss, ds) => "OpenShop" === ss ? "shop" === ds : "OpenLobbyLeaderboard" !== ss || "leaderboard" === ds;
+    let Ys = !1;
+    const Xs = ss => {
+        ss !== Ys && (Ys = ss, fs.k.EE(Bs.e, (0, Bs.l)()))
       },
-      NU = () => ((UU, uU) => "shop" === UU && uU ? "shop" : "leaderboard")((0, aU.i)().leaderboardButton, pU)
+      rs = () => ((ss, ds) => "shop" === ss && ds ? "shop" : "leaderboard")((0, Bs.l)().leaderboardButton, Ys)
   },
-  10159: (UU, uU, FU) => {
-    FU.d(uU, {
-      B: () => nU,
-      D: () => iU,
-      F: () => WU,
-      I: () => KU,
-      L: () => oU,
-      P: () => vU,
-      Q: () => dU,
-      T: () => bU,
-      X: () => EU,
-      Z: () => CU,
-      bb: () => LU,
-      e: () => jU,
-      eb: () => eU,
-      gb: () => xU,
-      i: () => rU,
-      kb: () => qU,
-      l: () => yU,
-      mb: () => JU,
-      o: () => pU,
-      qb: () => gU,
-      r: () => hU,
-      s: () => GU,
-      tb: () => sU,
-      u: () => SU,
-      w: () => ZU,
-      xb: () => QU,
-      y: () => AU,
-      z: () => NU,
-      zb: () => PU
+  10229: (ss, ds, xs) => {
+    xs.d(ds, {
+      $: () => is,
+      Ab: () => Ss,
+      D: () => qs,
+      G: () => rs,
+      K: () => Xs,
+      O: () => gs,
+      S: () => Ks,
+      U: () => ws,
+      Y: () => Ns,
+      Z: () => us,
+      _: () => Es,
+      cb: () => Ws,
+      d: () => Zs,
+      gb: () => ps,
+      h: () => As,
+      hb: () => Vs,
+      jb: () => Fs,
+      k: () => cs,
+      nb: () => Ls,
+      o: () => Ys,
+      pb: () => Os,
+      qb: () => Us,
+      rb: () => Gs,
+      s: () => bs,
+      ub: () => es,
+      w: () => Rs,
+      xb: () => Cs,
+      y: () => Ts,
+      z: () => ys
     });
-    var tU = FU(10139),
-      aU = FU(10120);
-    const gU = {
+    var fs = xs(10213),
+      Bs = xs(10197);
+    const Gs = {
         min: 25,
         max: 500,
         step: 5
       },
-      pU = {
+      Ys = {
         min: 25,
         max: 100,
         step: 5
       },
-      nU = {
+      Xs = {
         min: 0,
         max: .4,
         step: .01
       },
-      NU = {
+      rs = {
         min: 25,
         max: 300,
         step: 5
       },
-      dU = {
+      Es = {
         min: .5,
         max: 6,
         step: .1
       },
-      AU = (UU, uU) => {
-        if (!Number.isFinite(UU)) return uU.min;
-        const FU = uU.min + Math.round((UU - uU.min) / uU.step) * uU.step,
-          tU = Math.min(uU.max, Math.max(uU.min, FU));
-        return Math.round(1e3 * tU) / 1e3
+      qs = (ss, ds) => {
+        if (!Number.isFinite(ss)) return ds.min;
+        const xs = ds.min + Math.round((ss - ds.min) / ds.step) * ds.step,
+          fs = Math.min(ds.max, Math.max(ds.min, xs));
+        return Math.round(1e3 * fs) / 1e3
       },
-      oU = UU => `${Math.round(UU)}%`,
-      WU = UU => oU(100 * UU),
-      KU = UU => `${UU.toFixed(1)}\xd7`,
-      xU = [{
+      Ns = ss => `${Math.round(ss)}%`,
+      Ks = ss => Ns(100 * ss),
+      ws = ss => `${ss.toFixed(1)}\xd7`,
+      Ls = [{
         value: "auto",
         labelKey: "controller:settingsPromptAuto"
       }, {
@@ -9089,7 +9087,7 @@ export const modules = {
         value: "generic",
         labelKey: "controller:settingsPromptGeneric"
       }],
-      LU = [{
+      Vs = [{
         value: "exponential",
         labelKey: "controller:settingsCurveExponential"
       }, {
@@ -9099,7 +9097,7 @@ export const modules = {
         value: "boost",
         labelKey: "controller:settingsCurveBoost"
       }],
-      eU = [{
+      Fs = [{
         value: "hybrid",
         labelKey: "controller:settingsNavHybrid"
       }, {
@@ -9109,7 +9107,7 @@ export const modules = {
         value: "cursor",
         labelKey: "controller:settingsVirtualCursor"
       }],
-      bU = [{
+      is = [{
         value: "hybrid",
         labelKey: "controller:settingsNavHybrid"
       }, {
@@ -9119,21 +9117,21 @@ export const modules = {
         value: "cursor",
         labelKey: "controller:settingsVirtualCursor"
       }],
-      qU = [{
+      Os = [{
         value: "wheel",
         labelKey: "controller:settingsQuickChatWheel"
       }, {
         value: "off",
         labelKey: "controller:settingsQuickChatOff"
       }],
-      CU = [{
+      ps = [{
         value: "shop",
         labelKey: "controller:settingsLeaderboardButtonShop"
       }, {
         value: "leaderboard",
         labelKey: "controller:settingsLeaderboardButtonLeaderboard"
       }],
-      vU = [{
+      us = [{
         value: "always",
         labelKey: "controller:settingsGyroAlways"
       }, {
@@ -9143,21 +9141,21 @@ export const modules = {
         value: "button",
         labelKey: "controller:settingsGyroWhileButton"
       }],
-      iU = [{
+      gs = [{
         value: "tapHold",
         labelKey: "controller:settingsEmoteButtonTapHold"
       }, {
         value: "wheel",
         labelKey: "controller:settingsEmoteButtonWheel"
       }],
-      sU = [{
+      es = [{
         value: "toggle",
         labelKey: "controller:settingsSneakToggle"
       }, {
         value: "hold",
         labelKey: "controller:settingsSneakHold"
       }],
-      GU = [{
+      Rs = [{
         value: "default",
         labelKey: "controller:settingsButtonRepeatDefault"
       }, {
@@ -9167,7 +9165,7 @@ export const modules = {
         value: "off",
         labelKey: "controller:settingsButtonRepeatOff"
       }],
-      PU = [{
+      Ss = [{
         value: "short",
         labelKey: "controller:settingsTapHoldShort"
       }, {
@@ -9177,18 +9175,18 @@ export const modules = {
         value: "long",
         labelKey: "controller:settingsTapHoldLong"
       }],
-      hU = [{
+      bs = [{
         value: "hold",
         labelKey: "controller:settingsAttackHold"
       }, {
         value: "toggle",
         labelKey: "controller:settingsAttackToggle"
       }],
-      EU = {
+      Ws = {
         southpaw: "controller:settingsLayoutSouthpaw",
         triggersSwapped: "controller:settingsLayoutTriggersSwapped"
       },
-      yU = {
+      cs = {
         jump: "controller:settingsActionJump",
         sneak: "controller:settingsActionSneak",
         sneakToggle: "controller:settingsActionSneakToggle",
@@ -9234,13 +9232,13 @@ export const modules = {
         keyboardClose: "controller:settingsActionKeyboardClose",
         keyboardChannel: "controller:settingsActionKeyboardChannel"
       },
-      cU = {
+      Hs = {
         gameplay: "controller:settingsGroupGameplay",
         menu: "controller:settingsGroupMenus",
         inventory: "controller:settingsGroupInventory",
         keyboard: "controller:settingsGroupKeyboard"
       },
-      zU = [{
+      vs = [{
         kind: "fixed",
         stick: "move",
         labelKey: "controller:settingsActionMove"
@@ -9249,471 +9247,471 @@ export const modules = {
         stick: "look",
         labelKey: "controller:settingsActionLook"
       }],
-      JU = tU.g.map((UU => {
+      Us = fs.g.map((ss => {
         let {
-          group: uU,
-          actions: FU
-        } = UU;
-        const tU = FU.map((UU => ({
+          group: ds,
+          actions: xs
+        } = ss;
+        const fs = xs.map((ss => ({
           kind: "action",
-          action: UU
+          action: ss
         })));
         return {
-          titleKey: cU[uU],
-          rows: "gameplay" === uU ? [...zU, ...tU] : tU
+          titleKey: Hs[ds],
+          rows: "gameplay" === ds ? [...vs, ...fs] : fs
         }
       })),
-      SU = aU.fb.filter((UU => "Home" !== UU)),
-      ZU = 1e4;
-    class jU {
-      constructor(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
-        this.cancelButton = UU, this.openButton = uU, this.accepts = FU, this.startMs = null, this.ignoredUntilMs = new Map, this.cancelDownAtMs = null
+      Ts = Bs.Z.filter((ss => "Home" !== ss)),
+      ys = 1e4;
+    class Zs {
+      constructor(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
+        this.cancelButton = ss, this.openButton = ds, this.accepts = xs, this.startMs = null, this.ignoredUntilMs = new Map, this.cancelDownAtMs = null
       }
-      update(UU, uU) {
-        var FU;
-        this.updateIgnored(UU, uU);
-        const tU = uU - (null !== (FU = this.startMs) && void 0 !== FU ? FU : uU) >= 250;
-        for (const aU of SU)
-          if (aU !== this.cancelButton && tU && !this.ignoredUntilMs.has(aU) && UU.wasPressed(aU) && this.accepts(aU)) return {
+      update(ss, ds) {
+        var xs;
+        this.updateIgnored(ss, ds);
+        const fs = ds - (null !== (xs = this.startMs) && void 0 !== xs ? xs : ds) >= 250;
+        for (const Bs of Ts)
+          if (Bs !== this.cancelButton && fs && !this.ignoredUntilMs.has(Bs) && ss.wasPressed(Bs) && this.accepts(Bs)) return {
             kind: "bind",
-            button: aU
+            button: Bs
           };
         if (this.ignoredUntilMs.has(this.cancelButton)) return null;
-        if (UU.wasPressed(this.cancelButton)) {
+        if (ss.wasPressed(this.cancelButton)) {
           if (!this.accepts(this.cancelButton)) return {
             kind: "cancel"
           };
-          this.cancelDownAtMs = uU
+          this.cancelDownAtMs = ds
         }
-        return null === this.cancelDownAtMs ? null : UU.isHeld(this.cancelButton) && uU - this.cancelDownAtMs >= 700 ? (this.cancelDownAtMs = null, {
+        return null === this.cancelDownAtMs ? null : ss.isHeld(this.cancelButton) && ds - this.cancelDownAtMs >= 700 ? (this.cancelDownAtMs = null, {
           kind: "bind",
           button: this.cancelButton
-        }) : UU.wasReleased(this.cancelButton) ? (this.cancelDownAtMs = null, {
+        }) : ss.wasReleased(this.cancelButton) ? (this.cancelDownAtMs = null, {
           kind: "cancel"
         }) : null
       }
-      getBindHoldProgress(UU) {
-        return null === this.cancelDownAtMs ? 0 : Math.min(1, (UU - this.cancelDownAtMs) / 700)
+      getBindHoldProgress(ss) {
+        return null === this.cancelDownAtMs ? 0 : Math.min(1, (ss - this.cancelDownAtMs) / 700)
       }
-      updateIgnored(UU, uU) {
+      updateIgnored(ss, ds) {
         if (null === this.startMs) {
-          this.startMs = uU;
-          for (const uU of SU) UU.isDown(uU) && this.ignoredUntilMs.set(uU, 1 / 0);
-          this.openButton && !this.ignoredUntilMs.has(this.openButton) && this.ignoredUntilMs.set(this.openButton, uU + 250)
+          this.startMs = ds;
+          for (const ds of Ts) ss.isDown(ds) && this.ignoredUntilMs.set(ds, 1 / 0);
+          this.openButton && !this.ignoredUntilMs.has(this.openButton) && this.ignoredUntilMs.set(this.openButton, ds + 250)
         }
-        for (const [FU, tU] of this.ignoredUntilMs) {
-          const aU = UU.isDown(FU);
-          tU === 1 / 0 ? aU || FU !== this.openButton ? aU || this.ignoredUntilMs.delete(FU) : this.ignoredUntilMs.set(FU, uU + 250) : uU >= tU ? this.ignoredUntilMs.delete(FU) : aU && this.ignoredUntilMs.set(FU, 1 / 0)
+        for (const [xs, fs] of this.ignoredUntilMs) {
+          const Bs = ss.isDown(xs);
+          fs === 1 / 0 ? Bs || xs !== this.openButton ? Bs || this.ignoredUntilMs.delete(xs) : this.ignoredUntilMs.set(xs, ds + 250) : ds >= fs ? this.ignoredUntilMs.delete(xs) : Bs && this.ignoredUntilMs.set(xs, 1 / 0)
         }
       }
     }
-    const QU = 6e3;
-    class rU {
+    const Cs = 6e3;
+    class As {
       constructor() {
         this.downAtMs = null, this.pressesAtMs = []
       }
-      update(UU, uU) {
+      update(ss, ds) {
         let {
-          pressed: FU,
-          ld: tU
-        } = UU;
-        if (FU) {
-          const UU = this.pressesAtMs.at(-1);
-          if (this.pressesAtMs = void 0 !== UU && uU - UU < 1500 ? [...this.pressesAtMs, uU] : [uU], this.pressesAtMs.length >= 3) return 1
+          pressed: xs,
+          er: fs
+        } = ss;
+        if (xs) {
+          const ss = this.pressesAtMs.at(-1);
+          if (this.pressesAtMs = void 0 !== ss && ds - ss < 1500 ? [...this.pressesAtMs, ds] : [ds], this.pressesAtMs.length >= 3) return 1
         }
-        return tU ? (this.downAtMs ??= uU, Math.min(1, (uU - this.downAtMs) / 1500)) : (this.downAtMs = null, 0)
+        return fs ? (this.downAtMs ??= ds, Math.min(1, (ds - this.downAtMs) / 1500)) : (this.downAtMs = null, 0)
       }
     }
   },
-  10709: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU,
-      h: () => aU
+  10785: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      i: () => Bs
     });
-    let tU = null;
-    const aU = function(UU) {
-        const uU = {
-          cycle: UU,
+    let fs = null;
+    const Bs = function(ss) {
+        const ds = {
+          cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return tU = uU, () => {
-          tU === uU && (tU = null)
+        return fs = ds, () => {
+          fs === ds && (fs = null)
         }
       },
-      gU = () => {
-        var UU;
-        return null !== (UU = tU) && void 0 !== UU && UU.canCycle() ? tU.cycle : null
+      Gs = () => {
+        var ss;
+        return null !== (ss = fs) && void 0 !== ss && ss.canCycle() ? fs.cycle : null
       }
   },
-  6641: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU,
-      f: () => pU
+  6824: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Gs,
+      f: () => Ys
     });
-    var tU = FU(55);
-    const aU = new WeakMap,
-      gU = UU => {
-        var uU;
-        const FU = UU.closest("[data-pad-slider]");
-        return FU && null !== (uU = aU.get(FU)) && void 0 !== uU ? uU : null
+    var fs = xs(66);
+    const Bs = new WeakMap,
+      Gs = ss => {
+        var ds;
+        const xs = ss.closest("[data-pad-slider]");
+        return xs && null !== (ds = Bs.get(xs)) && void 0 !== ds ? ds : null
       },
-      pU = (UU, uU) => {
-        const FU = (0, tU.useRef)(uU);
-        FU.current = uU, (0, tU.useEffect)((() => {
-          if (UU.current) return ((UU, uU) => (aU.set(UU, uU), () => {
-            aU.get(UU) === uU && aU.delete(UU)
-          }))(UU.current, {
-            adjust: UU => {
-              FU.current.adjust(UU)
+      Ys = (ss, ds) => {
+        const xs = (0, fs.useRef)(ds);
+        xs.current = ds, (0, fs.useEffect)((() => {
+          if (ss.current) return ((ss, ds) => (Bs.set(ss, ds), () => {
+            Bs.get(ss) === ds && Bs.delete(ss)
+          }))(ss.current, {
+            adjust: ss => {
+              xs.current.adjust(ss)
             },
-            setFraction: UU => {
-              FU.current.setFraction(UU)
+            setFraction: ss => {
+              xs.current.setFraction(ss)
             },
             endDrag: () => {
-              FU.current.endDrag()
+              xs.current.endDrag()
             }
           })
-        }), [UU])
+        }), [ss])
       }
   },
-  10809: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => aU,
-      d: () => pU,
-      h: () => gU,
-      l: () => tU,
-      n: () => nU,
-      r: () => dU,
-      u: () => AU
+  10872: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Bs,
+      g: () => Ys,
+      k: () => Gs,
+      m: () => fs,
+      q: () => Xs,
+      t: () => Es,
+      v: () => qs
     });
-    const tU = "controllerActionWheelOpen",
-      aU = "controllerActionWheelAim",
-      gU = "controllerActionWheelCommit",
-      pU = "controllerActionWheelClose",
-      nU = "controllerActionWheelPick";
-    let NU = !1;
-    const dU = () => NU,
-      AU = UU => {
-        NU = UU
+    const fs = "controllerActionWheelOpen",
+      Bs = "controllerActionWheelAim",
+      Gs = "controllerActionWheelCommit",
+      Ys = "controllerActionWheelClose",
+      Xs = "controllerActionWheelPick";
+    let rs = !1;
+    const Es = () => rs,
+      qs = ss => {
+        rs = ss
       }
   },
-  10806: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => gU,
-      f: () => aU
+  10865: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Gs,
+      c: () => Bs
     });
-    let tU = 0;
-    const aU = () => {
-        tU++
+    let fs = 0;
+    const Bs = () => {
+        fs++
       },
-      gU = () => tU
+      Gs = () => fs
   },
-  10706: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => NU,
-      g: () => aU,
-      j: () => pU,
-      n: () => gU,
-      p: () => tU,
-      t: () => dU
+  10782: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => rs,
+      e: () => Bs,
+      g: () => Ys,
+      k: () => Gs,
+      l: () => fs,
+      m: () => Es
     });
-    const tU = "controllerQuickChatWheelOpen",
-      aU = "controllerQuickChatWheelAim",
-      gU = "controllerQuickChatWheelCommit",
-      pU = "controllerQuickChatWheelClose";
-    let nU = !1;
-    const NU = () => nU,
-      dU = UU => {
-        nU = UU
+    const fs = "controllerQuickChatWheelOpen",
+      Bs = "controllerQuickChatWheelAim",
+      Gs = "controllerQuickChatWheelCommit",
+      Ys = "controllerQuickChatWheelClose";
+    let Xs = !1;
+    const rs = () => Xs,
+      Es = ss => {
+        Xs = ss
       }
   },
-  10721: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU,
-      g: () => aU
+  10793: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Gs,
+      e: () => Bs
     });
-    var tU = FU(25);
-    const aU = "localBlockBroken";
+    var fs = xs(19);
+    const Bs = "localBlockBroken";
 
-    function gU() {
+    function Gs() {
       return {
-        onPlayerChangeBlock(UU, uU, FU, gU, pU, nU) {
-          "Air" === nU && tU.h.ao(aU)
+        onPlayerChangeBlock(ss, ds, xs, Gs, Ys, Xs) {
+          "Air" === Xs && fs.k.EE(Bs)
         }
       }
     }
   },
-  10712: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => aU
+  10790: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Bs
     });
-    var tU = FU(1506);
+    var fs = xs(1484);
 
-    function aU(UU, uU) {
-      var FU, aU;
+    function Bs(ss, ds) {
+      var xs, Bs;
       try {
-        const FU = (0, tU.e)();
-        if ("function" === typeof FU) {
-          const tU = new FU(UU, uU);
-          if (tU.type === UU) return tU
+        const xs = (0, fs.e)();
+        if ("function" === typeof xs) {
+          const fs = new xs(ss, ds);
+          if (fs.type === ss) return fs
         }
       } catch {}
-      const gU = document.createEvent("Event");
-      return gU.initEvent(UU, null !== (FU = null === uU || void 0 === uU ? void 0 : uU.bubbles) && void 0 !== FU && FU, null !== (aU = null === uU || void 0 === uU ? void 0 : uU.cancelable) && void 0 !== aU && aU), gU
+      const Gs = document.createEvent("Event");
+      return Gs.initEvent(ss, null !== (xs = null === ds || void 0 === ds ? void 0 : ds.bubbles) && void 0 !== xs && xs, null !== (Bs = null === ds || void 0 === ds ? void 0 : ds.cancelable) && void 0 !== Bs && Bs), Gs
     }
   },
-  10777: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => pU
+  10831: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ys
     });
-    var tU = FU(10783),
-      aU = FU(721),
-      gU = FU(147);
+    var fs = xs(10837),
+      Bs = xs(744),
+      Gs = xs(803);
 
-    function pU(UU) {
-      var uU, FU;
-      if ((0, aU.Q)(UU)) return !0;
-      const pU = null !== (uU = null === (FU = gU.siteUsedData[gU.siteUsed]) || void 0 === FU ? void 0 : FU.adConfig.showRewardedAds) && void 0 !== uU && uU;
-      for (const aU in UU) {
-        const uU = UU[aU];
-        if (null !== uU && void 0 !== uU && uU.items)
-          for (const UU in uU.items)
-            if ((0, tU.g)(uU.items[UU], pU)) return !1
+    function Ys(ss) {
+      var ds, xs;
+      if ((0, Bs.P)(ss)) return !0;
+      const Ys = null !== (ds = null === (xs = Gs.siteUsedData[Gs.siteUsed]) || void 0 === xs ? void 0 : xs.adConfig.showRewardedAds) && void 0 !== ds && ds;
+      for (const Bs in ss) {
+        const ds = ss[Bs];
+        if (null !== ds && void 0 !== ds && ds.items)
+          for (const ss in ds.items)
+            if ((0, fs.j)(ds.items[ss], Ys)) return !1
       }
       return !0
     }
   },
-  10814: () => {},
-  10199: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/A.926fb88933484dfbde14.svg"
+  10874: () => {},
+  10269: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/A.926fb88933484dfbde14.svg"
   },
-  10203: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/B.9f5ec099f78f84e44427.svg"
+  10278: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/B.9f5ec099f78f84e44427.svg"
   },
-  10207: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Down.b1852f687e6dd088dc83.svg"
+  10287: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Down.b1852f687e6dd088dc83.svg"
   },
-  10214: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
+  10295: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
   },
-  10220: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LB.3a20b15927b55d5d8b60.svg"
+  10303: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LB.3a20b15927b55d5d8b60.svg"
   },
-  10227: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
+  10310: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
   },
-  10233: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LT.9fdc5e69011b9d41f50a.svg"
+  10314: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LT.9fdc5e69011b9d41f50a.svg"
   },
-  10241: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Left.c380211d278e5ad37395.svg"
+  10316: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Left.c380211d278e5ad37395.svg"
   },
-  10243: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  10318: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  10251: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Menu.c903a662eb685211e52e.svg"
+  10324: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Menu.c903a662eb685211e52e.svg"
   },
-  10260: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RB.bba470ddb76ceec5d168.svg"
+  10333: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RB.bba470ddb76ceec5d168.svg"
   },
-  10268: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RS.faed29b08b9895ac7291.svg"
+  10337: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RS.faed29b08b9895ac7291.svg"
   },
-  10277: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RT.e5a9fbcc3c79550111ca.svg"
+  10344: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RT.e5a9fbcc3c79550111ca.svg"
   },
-  10286: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Right.01eea634de7e4fea174f.svg"
+  10350: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Right.01eea634de7e4fea174f.svg"
   },
-  10290: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  10355: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  10296: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Up.0c878a914746e22612b1.svg"
+  10359: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Up.0c878a914746e22612b1.svg"
   },
-  10300: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/View.0c9378b5d720a636d50d.svg"
+  10364: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/View.0c9378b5d720a636d50d.svg"
   },
-  10302: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/X.c9377519af94e6dce1d7.svg"
+  10373: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/X.c9377519af94e6dce1d7.svg"
   },
-  10304: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Y.62d8c17731dd2e172426.svg"
+  10378: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Y.62d8c17731dd2e172426.svg"
   },
-  10311: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/A.958a6de9474f8d0c9caf.svg"
+  10383: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/A.958a6de9474f8d0c9caf.svg"
   },
-  10319: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/B.d05958bfa88a1162b47a.svg"
+  10389: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/B.d05958bfa88a1162b47a.svg"
   },
-  10323: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Down.db68fb3980768eb54671.svg"
+  10398: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Down.db68fb3980768eb54671.svg"
   },
-  10328: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
+  10405: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
   },
-  10331: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LB.37a3c5128c958ec2a0c2.svg"
+  10411: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LB.37a3c5128c958ec2a0c2.svg"
   },
-  10339: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LS.15b0cc5bf3f2fe7bbd8b.svg"
+  10419: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LS.15b0cc5bf3f2fe7bbd8b.svg"
   },
-  10346: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LT.5412ae5222c69f8c833f.svg"
+  10427: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LT.5412ae5222c69f8c833f.svg"
   },
-  10353: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Left.4457b2895ce94a5df32e.svg"
+  10436: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Left.4457b2895ce94a5df32e.svg"
   },
-  10362: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  10442: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  10365: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Menu.1e8427f8133c9d456c53.svg"
+  10446: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Menu.1e8427f8133c9d456c53.svg"
   },
-  10374: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RB.c96c4aa2590209e930c7.svg"
+  10453: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RB.c96c4aa2590209e930c7.svg"
   },
-  10377: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RS.8d70d147cf1ab136e845.svg"
+  10459: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RS.8d70d147cf1ab136e845.svg"
   },
-  10385: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RT.1e4691bb5a7c049693df.svg"
+  10465: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RT.1e4691bb5a7c049693df.svg"
   },
-  10394: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Right.a1e101413040c540b879.svg"
+  10474: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Right.a1e101413040c540b879.svg"
   },
-  10397: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  10476: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  10406: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Up.7544a65ad4f611a55775.svg"
+  10483: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Up.7544a65ad4f611a55775.svg"
   },
-  10408: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/View.003cae39de89cae0b9d8.svg"
+  10492: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/View.003cae39de89cae0b9d8.svg"
   },
-  10415: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/X.d88b6e62dd8fb4bda32a.svg"
+  10499: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/X.d88b6e62dd8fb4bda32a.svg"
   },
-  10422: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Y.428d3e70775877892f82.svg"
+  10504: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Y.428d3e70775877892f82.svg"
   },
-  10430: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/A.9f5ec099f78f84e44427.svg"
+  10509: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/A.9f5ec099f78f84e44427.svg"
   },
-  10439: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/B.926fb88933484dfbde14.svg"
+  10513: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/B.926fb88933484dfbde14.svg"
   },
-  10443: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Down.b1852f687e6dd088dc83.svg"
+  10517: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Down.b1852f687e6dd088dc83.svg"
   },
-  10451: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Home.ea8b009cfa9562aa644e.svg"
+  10519: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Home.ea8b009cfa9562aa644e.svg"
   },
-  10455: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LB.f283d355d22fc107d6d6.svg"
+  10523: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LB.f283d355d22fc107d6d6.svg"
   },
-  10459: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
+  10531: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
   },
-  10467: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LT.13e66c122e7ee04bb876.svg"
+  10539: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LT.13e66c122e7ee04bb876.svg"
   },
-  10474: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Left.c380211d278e5ad37395.svg"
+  10541: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Left.c380211d278e5ad37395.svg"
   },
-  10483: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  10546: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  10485: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Menu.90fc4e918900eb5062a0.svg"
+  10555: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Menu.90fc4e918900eb5062a0.svg"
   },
-  10488: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RB.918a7f16dc054d96b6f3.svg"
+  10560: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RB.918a7f16dc054d96b6f3.svg"
   },
-  10496: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RS.faed29b08b9895ac7291.svg"
+  10567: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RS.faed29b08b9895ac7291.svg"
   },
-  10500: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RT.a0523211130959598bed.svg"
+  10572: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RT.a0523211130959598bed.svg"
   },
-  10503: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Right.01eea634de7e4fea174f.svg"
+  10575: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Right.01eea634de7e4fea174f.svg"
   },
-  10505: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  10579: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  10508: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Up.0c878a914746e22612b1.svg"
+  10586: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Up.0c878a914746e22612b1.svg"
   },
-  10517: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/View.0bc952e292c28c3baac2.svg"
+  10592: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/View.0bc952e292c28c3baac2.svg"
   },
-  10524: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/X.62d8c17731dd2e172426.svg"
+  10596: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/X.62d8c17731dd2e172426.svg"
   },
-  10531: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Y.c9377519af94e6dce1d7.svg"
+  10603: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Y.c9377519af94e6dce1d7.svg"
   },
-  10534: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/A.9f5ec099f78f84e44427.svg"
+  10606: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/A.9f5ec099f78f84e44427.svg"
   },
-  10540: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/B.926fb88933484dfbde14.svg"
+  10613: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/B.926fb88933484dfbde14.svg"
   },
-  10546: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Down.b1852f687e6dd088dc83.svg"
+  10618: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Down.b1852f687e6dd088dc83.svg"
   },
-  10553: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Home.8898f76b20962fe52ab7.svg"
+  10622: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Home.8898f76b20962fe52ab7.svg"
   },
-  10559: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LB.689ba3703ae248f2e4cc.svg"
+  10628: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LB.689ba3703ae248f2e4cc.svg"
   },
-  10566: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
+  10631: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
   },
-  10570: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LT.9c2d10d335ab5c590525.svg"
+  10636: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LT.9c2d10d335ab5c590525.svg"
   },
-  10573: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Left.c380211d278e5ad37395.svg"
+  10640: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Left.c380211d278e5ad37395.svg"
   },
-  10581: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  10648: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  10589: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Menu.9e485791ea97009871ca.svg"
+  10652: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Menu.9e485791ea97009871ca.svg"
   },
-  10593: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RB.7ee5ce48dd551f993f80.svg"
+  10659: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RB.7ee5ce48dd551f993f80.svg"
   },
-  10602: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RS.faed29b08b9895ac7291.svg"
+  10668: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RS.faed29b08b9895ac7291.svg"
   },
-  10604: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RT.903ecadc55a9e9e00f07.svg"
+  10672: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RT.903ecadc55a9e9e00f07.svg"
   },
-  10611: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Right.01eea634de7e4fea174f.svg"
+  10679: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Right.01eea634de7e4fea174f.svg"
   },
-  10616: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  10685: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  10618: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Up.0c878a914746e22612b1.svg"
+  10687: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Up.0c878a914746e22612b1.svg"
   },
-  10625: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/View.3c5eeb34f0413bde4a65.svg"
+  10694: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/View.3c5eeb34f0413bde4a65.svg"
   },
-  10633: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/X.62d8c17731dd2e172426.svg"
+  10697: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/X.62d8c17731dd2e172426.svg"
   },
-  10640: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/Y.c9377519af94e6dce1d7.svg"
+  10706: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/Y.c9377519af94e6dce1d7.svg"
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

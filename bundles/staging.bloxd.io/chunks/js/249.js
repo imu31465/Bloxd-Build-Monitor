@@ -1,638 +1,662 @@
 export const id = 249;
 export const ids = [249];
 export const modules = {
-  39638: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      default: () => Fu
+  39474: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      default: () => fj
     });
-    var tU = FU(55);
-    const aU = "newPlayerDeal",
-      gU = 36e5,
-      pU = [4, 12, 20, 20, 30];
-    const nU = 12 * gU;
+    var fs = xs(66);
+    const Bs = "newPlayerDeal",
+      Gs = 36e5,
+      Ys = [4, 12, 20, 20, 30];
+    const Xs = 12 * Gs;
 
-    function NU(UU) {
-      return UU - nU
+    function rs(ss) {
+      return ss - Xs
     }
 
-    function dU(UU, uU, FU) {
-      const tU = NU(FU);
-      return uU >= tU && uU < FU && (null === UU.lastShownAt || UU.lastShownAt < tU)
+    function Es(ss, ds, xs) {
+      const fs = rs(xs);
+      return ds >= fs && ds < xs && (null === ss.lastShownAt || ss.lastShownAt < fs)
     }
 
-    function AU(UU, uU) {
+    function qs(ss, ds) {
       const {
-        arrival: FU,
-        now: tU,
-        endsAt: aU,
-        playedOnDevice: nU
-      } = uU;
-      return !(tU >= aU || !nU) && (!(!dU(UU, tU, aU) && 0 !== UU.shownCount && null !== UU.lastShownAt) || "open" === FU && tU - UU.lastShownAt >= (NU = UU.shownCount, pU[Math.min(Math.max(NU, 1), pU.length) - 1] * gU));
-      var NU
+        arrival: xs,
+        now: fs,
+        endsAt: Bs,
+        playedOnDevice: Xs
+      } = ds;
+      return !(fs >= Bs || !Xs) && (!(!Es(ss, fs, Bs) && 0 !== ss.shownCount && null !== ss.lastShownAt) || "open" === xs && fs - ss.lastShownAt >= (rs = ss.shownCount, Ys[Math.min(Math.max(rs, 1), Ys.length) - 1] * Gs));
+      var rs
     }
-    var oU = FU(371),
-      WU = FU(1833),
-      KU = FU(22),
-      xU = FU(2497),
-      LU = FU(4899),
-      eU = FU(4403),
-      bU = FU(2425),
-      qU = FU(1437),
-      CU = FU(1345);
-    var vU = FU(1667),
-      iU = FU(34),
-      sU = FU(763),
-      GU = FU(4065),
-      PU = FU(1670),
-      hU = FU(4072),
-      EU = FU(3458),
-      yU = FU(1342),
-      cU = FU(5799),
-      zU = FU(4103),
-      JU = FU(4112),
-      SU = FU(1424),
-      ZU = FU(1796),
-      jU = FU(4946),
-      QU = FU(36820),
-      rU = FU(4119),
-      IU = FU(36829),
-      kU = FU(1548);
+    var Ns = xs(447),
+      Ks = xs(1807),
+      ws = xs(16),
+      Ls = xs(2452),
+      Vs = xs(4773),
+      Fs = xs(4304),
+      is = xs(2389),
+      Os = xs(1429),
+      ps = xs(1339);
+    var us = xs(1636),
+      gs = xs(31),
+      es = xs(1034),
+      Rs = xs(4004),
+      Ss = xs(1644),
+      bs = xs(4009),
+      Ws = xs(3438),
+      cs = xs(1331),
+      Hs = xs(5656),
+      vs = xs(4044),
+      Us = xs(4050),
+      Ts = xs(1418),
+      ys = xs(1774),
+      Zs = xs(4829),
+      Cs = xs(36762),
+      As = xs(4059),
+      zs = xs(36769),
+      as = xs(1518);
 
-    function BU(UU) {
+    function ls(ss) {
       let {
-        shownView: uU,
-        close: FU,
-        shownAt: aU
-      } = UU;
+        shownView: ds,
+        close: xs,
+        shownAt: Bs
+      } = ss;
       const {
-        t: gU
-      } = (0, SU.C)(), pU = (0, zU.K)(), {
-        purchaseUnderWay: nU,
-        notice: NU,
-        needsLogin: dU,
-        buyPack: AU
-      } = (0, IU.g)("popup", (() => {
-        FU(!1)
-      })), oU = null === pU;
-      (0, tU.useEffect)((() => {
-        oU && FU(!1)
-      }), [oU, FU]);
-      const WU = null !== pU && void 0 !== pU ? pU : uU;
-      (0, tU.useLayoutEffect)((() => {
-        aU.current = performance.now()
-      }), [aU]);
-      const KU = UU => {
-        (0, rU.h)(aU.current, performance.now()) || UU()
+        t: Gs
+      } = (0, Ts.I)(), Ys = (0, vs.Q)(), {
+        purchaseUnderWay: Xs,
+        notice: rs,
+        needsLogin: Es,
+        buyPack: qs
+      } = (0, zs.e)("popup", (() => {
+        xs(!1)
+      })), Ns = null === Ys;
+      (0, fs.useEffect)((() => {
+        Ns && xs(!1)
+      }), [Ns, xs]);
+      const Ks = null !== Ys && void 0 !== Ys ? Ys : ds;
+      (0, fs.useLayoutEffect)((() => {
+        Bs.current = performance.now()
+      }), [Bs]);
+      const ws = ss => {
+        (0, As.i)(Bs.current, performance.now()) || ss()
       };
-      return (0, kU.jsxs)("div", {
+      return (0, as.jsxs)("div", {
         className: "NewPlayerDealPopup",
-        children: [(0, kU.jsx)("div", {
+        children: [(0, as.jsx)("div", {
           className: "NewPlayerDealPopupTitle",
-          children: gU("newPlayerDeal:title")
-        }), (0, kU.jsx)("div", {
+          children: Gs("newPlayerDeal:title")
+        }), (0, as.jsx)("div", {
           className: "NewPlayerDealPopupSub",
-          children: gU("newPlayerDeal:samePrice")
-        }), (0, kU.jsx)(QU.d, {
+          children: Gs("newPlayerDeal:samePrice")
+        }), (0, as.jsx)(Cs.e, {
           className: "NewPlayerDealClockBig",
-          endsAt: WU.endsAt
-        }), (0, kU.jsx)(QU.f, {
-          view: WU,
-          needsLogin: dU,
-          busy: nU,
+          endsAt: Ks.endsAt,
+          children: (0, as.jsx)("span", {
+            className: "NewPlayerDealClockLimit",
+            children: Gs("newPlayerDeal:limit")
+          })
+        }), (0, as.jsx)(Cs.g, {
+          view: Ks,
+          needsLogin: Es,
+          busy: Xs,
           highlight: null,
-          onBuy: UU => {
-            KU((() => {
-              AU(WU, UU)
+          lit: !0,
+          limitBelow: !1,
+          onBuy: ss => {
+            ws((() => {
+              qs(Ks, ss)
             }))
           }
-        }), (0, kU.jsx)(jU.c, {
-          notice: NU,
+        }), (0, as.jsx)(Zs.h, {
+          notice: rs,
           className: "SmallTextBold NewPlayerDealNotice"
-        }), (0, kU.jsx)(ZU.W, {
+        }), (0, as.jsx)(ys.g, {
           className: "NewPlayerDealNoThanks",
+          padDestructive: !0,
           onClick: () => {
-            KU((() => {
-              FU(!0)
+            ws((() => {
+              xs(!0)
             }))
           },
-          children: gU("newPlayerDeal:noThanks")
+          children: Gs("newPlayerDeal:noThanks")
         })]
       })
     }
 
-    function MU(UU) {
+    function os(ss) {
       let {
-        arm: uU,
-        children: FU
-      } = UU;
-      return (0, tU.useEffect)((() => {
-        (0, zU.E)(!0)
-      }), []), (0, zU.L)(uU, "popup"), FU
+        arm: ds,
+        children: xs
+      } = ss;
+      return (0, fs.useEffect)((() => {
+        (0, vs.H)(!0)
+      }), []), (0, vs.T)(ds, "popup"), xs
     }
 
-    function XU(UU) {
-      let uU = null;
-      const FU = {
+    function ms(ss) {
+      let ds = null;
+      const xs = {
         current: 1 / 0
       };
-      let tU = () => {};
-      vU.NotificationProvider.showCustomPopup({
-        body: aU => (tU = aU, (0, kU.jsx)(MU, {
-          arm: UU.arm,
-          children: (0, kU.jsx)(BU, {
-            shownView: UU,
-            close: UU => {
-              uU ??= UU, aU()
+      let fs = () => {};
+      us.NotificationProvider.showCustomPopup({
+        body: Bs => (fs = Bs, (0, as.jsx)(os, {
+          arm: ss.arm,
+          children: (0, as.jsx)(ls, {
+            shownView: ss,
+            close: ss => {
+              ds ??= ss, Bs()
             },
-            shownAt: FU
+            shownAt: xs
           })
         })),
         middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
         middleScreenPopupClassName: "NewPlayerDealPopupPanel",
         dismiss: () => {
-          (0, rU.h)(FU.current, performance.now()) || tU()
+          (0, As.i)(xs.current, performance.now()) || fs()
         },
         unlockPointerKey: "NewPlayerDealPopup"
-      }).getResult().then((FU => {
-        (0, zU.E)(!1), !1 !== uU && "notificationTornDown" !== FU && (0, zU.B)("new_player_deal.close", (0, rU.d)(UU.arm, "popup"))
+      }).getResult().then((xs => {
+        (0, vs.H)(!1), !1 !== ds && "notificationTornDown" !== xs && (0, vs.D)("new_player_deal.close", (0, As.d)(ss.arm, "popup"))
       }))
     }
-    const RU = 2500,
-      fU = 6e4;
-    const lU = 500,
-      OU = 6e4;
+    const Is = 2500,
+      Qs = 6e4;
+    const ks = 500,
+      Ps = 6e4;
 
-    function TU(UU) {
-      const uU = Date.now() + OU;
-      return new Promise((FU => {
-        const tU = () => {
-          UU() ? (0, hU.e)() || vU.NotificationProvider.hasPopup() || (0, PU.m)() || (0, zU.p)() || null !== KU.d.get("openEverythingMenuName") ? Date.now() > uU ? FU(!1) : setTimeout(tU, lU) : FU(!0) : FU(!1)
+    function ns(ss) {
+      const ds = Date.now() + Ps;
+      return new Promise((xs => {
+        const fs = () => {
+          ss() ? (0, bs.f)() || us.NotificationProvider.hasPopup() || (0, Ss.j)() || (0, vs.t)() || null !== ws.c.get("openEverythingMenuName") ? Date.now() > ds ? xs(!1) : setTimeout(fs, ks) : xs(!0) : xs(!1)
         };
-        tU()
+        fs()
       }))
     }
-    const HU = "newPlayerDealPointerDeferred_";
-    let mU = !1,
-      wU = null;
+    const Ms = "newPlayerDealPointerDeferred_";
+    let ts = !1,
+      hs = null;
 
-    function YU(UU, uU) {
-      var FU;
-      return (null === (FU = wU) || void 0 === FU ? void 0 : FU.accountId) === uU && wU.shownCount === UU.shownCount
+    function Ds(ss, ds) {
+      var xs;
+      return (null === (xs = hs) || void 0 === xs ? void 0 : xs.accountId) === ds && hs.shownCount === ss.shownCount
     }
 
-    function VU(UU, uU, FU) {
-      return !!YU(uU, FU) && (wU = null, (0, zU.v)(FU), XU(UU), !0)
+    function sj(ss, ds, xs) {
+      return !!Ds(ds, xs) && (hs = null, (0, vs.y)(xs), ms(ss), !0)
     }
-    async function DU(UU, uU, FU, tU) {
-      if (mU) return !1;
-      let aU;
-      mU = !0;
+    async function jj(ss, ds, xs, fs) {
+      if (ts) return !1;
+      let Bs;
+      ts = !0;
       try {
-        aU = await async function(UU) {
+        Bs = await async function(ss) {
           const {
-            newPlayerDeal: uU,
-            counted: FU
-          } = await (0, CU.postJsonWithMetricsCookiesAndJsonResponse)(`${qU.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
-            shownCount: UU
+            newPlayerDeal: ds,
+            counted: xs
+          } = await (0, ps.postJsonWithMetricsCookiesAndJsonResponse)(`${Os.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
+            shownCount: ss
           }, {
             retries: 1
           });
           return {
-            newPlayerDeal: uU,
-            counted: !0 === FU
+            newPlayerDeal: ds,
+            counted: !0 === xs
           }
-        }(uU.shownCount)
-      } catch (gU) {
-        return console.error("New player deal: counting a showing of its popup failed", gU), !1
+        }(ds.shownCount)
+      } catch (Gs) {
+        return console.error("New player deal: counting a showing of its popup failed", Gs), !1
       } finally {
-        mU = !1
+        ts = !1
       }
-      return (0, zU.F)(FU, aU.newPlayerDeal), aU.counted && null !== aU.newPlayerDeal && (wU = {
-        accountId: tU,
-        shownCount: aU.newPlayerDeal.shownCount
-      }, "landingPage" === KU.d.get("gameState") && VU(UU, aU.newPlayerDeal, tU)), !0
+      return (0, vs.K)(xs, Bs.newPlayerDeal), Bs.counted && null !== Bs.newPlayerDeal && (hs = {
+        accountId: fs,
+        shownCount: Bs.newPlayerDeal.shownCount
+      }, "landingPage" === ws.c.get("gameState") && sj(ss, Bs.newPlayerDeal, fs)), !0
     }
-    let Uu = null;
+    let dj = null;
 
-    function uu(UU, uU, FU, aU, gU) {
-      var pU;
+    function xj(ss, ds, xs, Bs, Gs) {
+      var Ys;
       const {
-        gameState: nU
-      } = (0, KU.m)(["gameState"]), WU = "landingPage" === nU, {
-        pointing: xU
-      } = (0, GU.g)(), LU = (0, tU.useRef)(xU);
-      LU.current = xU;
-      const eU = (0, tU.useRef)(UU);
-      eU.current = UU;
-      const qU = (0, tU.useRef)(uU);
-      qU.current = uU;
-      const CU = (0, tU.useRef)(FU);
-      CU.current = FU;
-      const [vU, PU] = (0, tU.useState)(null), hU = (0, tU.useRef)(0), EU = (0, tU.useRef)(0), yU = (0, tU.useRef)(!1), cU = (0, tU.useCallback)((UU => {
-        "open" === function(UU) {
-          const uU = UU ? (0, sU.getVisitSessionId)() : (0, sU.peekVisitSessionId)(),
-            FU = null !== uU && uU === Uu ? "return" : "open";
-          return Uu = uU, FU
-        }(UU) && (yU.current = !0), hU.current++, PU({
-          seq: hU.current,
-          kind: yU.current ? "open" : "return"
+        gameState: Xs
+      } = (0, ws.o)(["gameState"]), Ks = "landingPage" === Xs, {
+        pointing: Ls
+      } = (0, Rs.g)(), Vs = (0, fs.useRef)(Ls);
+      Vs.current = Ls;
+      const Fs = (0, fs.useRef)(ss);
+      Fs.current = ss;
+      const Os = (0, fs.useRef)(ds);
+      Os.current = ds;
+      const ps = (0, fs.useRef)(xs);
+      ps.current = xs;
+      const [us, Ss] = (0, fs.useState)(null), bs = (0, fs.useRef)(0), Ws = (0, fs.useRef)(0), cs = (0, fs.useRef)(!1), Hs = (0, fs.useCallback)((ss => {
+        "open" === function(ss) {
+          const ds = ss ? (0, es.getVisitSessionId)() : (0, es.peekVisitSessionId)(),
+            xs = null !== ds && ds === dj ? "return" : "open";
+          return dj = ds, xs
+        }(ss) && (cs.current = !0), bs.current++, Ss({
+          seq: bs.current,
+          kind: cs.current ? "open" : "return"
         })
       }), []);
-      (0, tU.useEffect)((() => {
-        if (!WU) return void PU(null);
-        cU(!0);
-        const UU = () => {
-          "visible" === document.visibilityState && cU(!0)
+      (0, fs.useEffect)((() => {
+        if (!Ks) return void Ss(null);
+        Hs(!0);
+        const ss = () => {
+          "visible" === document.visibilityState && Hs(!0)
         };
-        return document.addEventListener("visibilitychange", UU), () => {
-          document.removeEventListener("visibilitychange", UU)
+        return document.addEventListener("visibilitychange", ss), () => {
+          document.removeEventListener("visibilitychange", ss)
         }
-      }), [WU, cU]);
-      const zU = null !== (pU = null === UU || void 0 === UU ? void 0 : UU.endsAt) && void 0 !== pU ? pU : null;
-      (0, tU.useEffect)((() => {
-        if (!WU || null === zU) return;
-        const UU = NU(zU) - Date.now();
-        if (UU <= 0 || UU > bU.c) return;
-        const uU = setTimeout((() => {
-          cU(!1)
-        }), UU);
+      }), [Ks, Hs]);
+      const vs = null !== (Ys = null === ss || void 0 === ss ? void 0 : ss.endsAt) && void 0 !== Ys ? Ys : null;
+      (0, fs.useEffect)((() => {
+        if (!Ks || null === vs) return;
+        const ss = rs(vs) - Date.now();
+        if (ss <= 0 || ss > is.e) return;
+        const ds = setTimeout((() => {
+          Hs(!1)
+        }), ss);
         return () => {
-          clearTimeout(uU)
+          clearTimeout(ds)
         }
-      }), [WU, zU, cU]);
-      const JU = null !== UU && null !== aU && null === gU;
-      (0, tU.useEffect)((() => {
-        if (null === vU || !JU || EU.current >= vU.seq) return;
-        const UU = () => hU.current === vU.seq && "landingPage" === KU.d.get("gameState"),
-          uU = setTimeout((() => {
-            const uU = eU.current,
-              FU = qU.current;
-            if (null === uU || null === FU || !UU()) return;
-            EU.current = vU.seq;
-            const tU = Date.now(),
-              gU = YU(FU, aU);
-            if (!(gU || AU(FU, {
-                arrival: vU.kind,
-                now: tU,
-                endsAt: uU.endsAt,
-                playedOnDevice: iU.g.getItem(oU.Rb) > 0
-              }))) return void(yU.current = !1);
-            const pU = dU(FU, tU, uU.endsAt);
-            TU(UU).then((async UU => {
-              const uU = eU.current;
-              UU && null !== uU && qU.current === FU && (!LU.current || pU || function(UU, uU) {
-                return iU.g.getItem(HU + UU) === uU
-              }(aU, FU.shownCount) ? gU ? VU(uU, FU, aU) && (yU.current = !1) : await DU(uU, FU, CU.current, aU) && (yU.current = !1) : function(UU, uU) {
-                iU.g.setItem(HU + UU, uU)
-              }(aU, FU.shownCount))
+      }), [Ks, vs, Hs]);
+      const Us = null !== ss && null !== Bs && null === Gs;
+      (0, fs.useEffect)((() => {
+        if (null === us || !Us || Ws.current >= us.seq) return;
+        const ss = () => bs.current === us.seq && "landingPage" === ws.c.get("gameState"),
+          ds = setTimeout((() => {
+            const ds = Fs.current,
+              xs = Os.current;
+            if (null === ds || null === xs || !ss()) return;
+            Ws.current = us.seq;
+            const fs = Date.now(),
+              Gs = Ds(xs, Bs);
+            if (!(Gs || qs(xs, {
+                arrival: us.kind,
+                now: fs,
+                endsAt: ds.endsAt,
+                playedOnDevice: gs.i.getItem(Ns.ec) > 0
+              }))) return void(cs.current = !1);
+            const Ys = Es(xs, fs, ds.endsAt);
+            ns(ss).then((async ss => {
+              const ds = Fs.current;
+              ss && null !== ds && Os.current === xs && (!Vs.current || Ys || function(ss, ds) {
+                return gs.i.getItem(Ms + ss) === ds
+              }(Bs, xs.shownCount) ? Gs ? sj(ds, xs, Bs) && (cs.current = !1) : await jj(ds, xs, ps.current, Bs) && (cs.current = !1) : function(ss, ds) {
+                gs.i.setItem(Ms + ss, ds)
+              }(Bs, xs.shownCount))
             }))
-          }), RU);
+          }), Is);
         return () => {
-          clearTimeout(uU)
+          clearTimeout(ds)
         }
-      }), [vU, JU, aU])
+      }), [us, Us, Bs])
     }
 
-    function Fu() {
+    function fj() {
       const {
-        userContext: UU
-      } = (0, yU.b)(), uU = (0, xU.usePurchasesAllowed)(), [FU, gU] = (0, tU.useState)(JU.i);
-      (0, tU.useEffect)((() => (gU((0, JU.i)()), (0, JU.j)(gU))), []);
-      const pU = (0, zU.e)(UU);
-      ! function(UU, uU, FU) {
-        const [gU, pU] = (0, tU.useState)(0);
-        (0, tU.useEffect)((() => {
-          if (!uU || null === UU) return;
-          if (null !== FU) return void(0, zU.C)(UU, (0, JU.e)());
-          if (null !== (0, zU.h)(UU)) return;
-          let tU, gU = !1;
-          return (0, eU.getBillingClient)().getOfferings(aU).then((uU => {
+        userContext: ss
+      } = (0, cs.d)(), ds = (0, Ls.usePurchasesAllowed)(), [xs, Gs] = (0, fs.useState)(Us.k);
+      (0, fs.useEffect)((() => (Gs((0, Us.k)()), (0, Us.o)(Gs))), []);
+      const Ys = (0, vs.c)(ss);
+      ! function(ss, ds, xs) {
+        const [Gs, Ys] = (0, fs.useState)(0);
+        (0, fs.useEffect)((() => {
+          if (!ds || null === ss) return;
+          if (null !== xs) return void(0, vs.E)(ss, (0, Us.c)());
+          if (null !== (0, vs.i)(ss)) return;
+          let fs, Gs = !1;
+          return (0, Fs.getBillingClient)().getOfferings(Bs).then((ds => {
             let {
-              offering: FU
-            } = uU;
-            (0, zU.C)(UU, null === FU ? [] : FU.packages.filter(LU.isPricedPackage))
-          }), (UU => {
-            console.error("New player deal: loading its prices failed", UU), gU || (tU = setTimeout((() => {
-              pU((UU => UU + 1))
-            }), fU))
+              offering: xs
+            } = ds;
+            (0, vs.E)(ss, null === xs ? [] : xs.packages.filter(Vs.isPricedPackage))
+          }), (ss => {
+            console.error("New player deal: loading its prices failed", ss), Gs || (fs = setTimeout((() => {
+              Ys((ss => ss + 1))
+            }), Qs))
           })), () => {
-            gU = !0, clearTimeout(tU)
+            Gs = !0, clearTimeout(fs)
           }
-        }), [UU, uU, FU, gU])
-      }(pU, null !== (0, zU.j)(UU) && (uU || null !== FU), FU);
-      const nU = (0, zU.K)();
-      return uu(nU, (0, zU.j)(UU), UU, pU, FU),
+        }), [ss, ds, xs, Gs])
+      }(Ys, null !== (0, vs.j)(ss) && (ds || null !== xs), xs);
+      const Xs = (0, vs.Q)();
+      return xj(Xs, (0, vs.j)(ss), ss, Ys, xs),
         function() {
           const {
-            userContext: UU
-          } = (0, yU.b)(), {
-            gameState: uU
-          } = (0, KU.m)(["gameState"]);
-          (0, tU.useEffect)((() => {
-            if ("landingPage" !== uU || !UU.isLoggedIn()) return;
-            const FU = (0, zU.f)(UU),
-              tU = (0, EU.C)((UU => FU.includes(UU.item)));
-            null !== tU && ((0, WU.reportAnalyticsClick)({
+            userContext: ss
+          } = (0, cs.d)(), {
+            gameState: ds
+          } = (0, ws.o)(["gameState"]);
+          (0, fs.useEffect)((() => {
+            if ("landingPage" !== ds || !ss.isLoggedIn()) return;
+            const xs = (0, vs.e)(ss),
+              fs = (0, Ws.C)((ss => xs.includes(ss.item)));
+            null !== fs && ((0, Ks.reportAnalyticsClick)({
               id: "store.login_resume",
-              value: tU.item
-            }), (0, EU.p)({
+              value: fs.item
+            }), (0, Ws.q)({
               mode: "self",
               source: "loginResume",
-              highlight: tU.item
+              highlight: fs.item
             }))
-          }), [UU, uU])
+          }), [ss, ds])
         }(),
-        function(UU, uU, FU) {
-          const aU = (0, tU.useRef)(null);
-          (0, tU.useEffect)((() => {
-            if (null === FU || null === UU || null === uU || aU.current === FU) return;
-            aU.current = FU;
-            const tU = UU.packs[0].pack;
-            switch (FU.show) {
+        function(ss, ds, xs) {
+          const Bs = (0, fs.useRef)(null);
+          (0, fs.useEffect)((() => {
+            if (null === xs || null === ss || null === ds || Bs.current === xs) return;
+            Bs.current = xs;
+            const fs = ss.packs[0].pack;
+            switch (xs.show) {
               case "popup":
-                (0, zU.v)(uU), XU(UU);
+                (0, vs.y)(ds), ms(ss);
                 break;
               case "store":
-                (0, EU.p)({
+                (0, Ws.q)({
                   mode: "self",
                   source: "newPlayerDeal"
                 });
                 break;
               case "resume":
-                (0, EU.p)({
+                (0, Ws.q)({
                   mode: "self",
                   source: "loginResume",
-                  highlight: tU.packageId
+                  highlight: fs.packageId
                 });
                 break;
               case "bought":
-                (0, EU.p)({
+                (0, Ws.q)({
                   mode: "self",
                   source: "newPlayerDeal"
-                }), (0, zU.s)(uU), (0, IU.e)(tU.gems);
+                }), (0, vs.u)(ds), (0, zs.d)(fs.gems);
                 break;
               case "gift":
-                (0, EU.p)({
+                (0, Ws.q)({
                   mode: "gift",
                   source: "newPlayerDeal",
                   giftRecipientName: "Friend"
                 });
                 break;
               case "notNew":
-                (0, cU.g)()
+                (0, Hs.g)()
             }
-          }), [FU, UU, uU])
-        }(nU, pU, FU), null
+          }), [xs, ss, ds])
+        }(Xs, Ys, xs), null
     }
   },
-  36820: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => xU,
-      f: () => eU
+  36762: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ls,
+      g: () => Fs
     });
-    FU(36825);
-    var tU = FU(55),
-      aU = FU(1331),
-      gU = FU.n(aU),
-      pU = FU(1424),
-      nU = FU(1796),
-      NU = FU(4134),
-      dU = FU(1712),
-      AU = FU(3826),
-      oU = FU(4940),
-      WU = FU(3467),
-      KU = FU(1548);
+    xs(36765);
+    var fs = xs(66),
+      Bs = xs(1311),
+      Gs = xs.n(Bs),
+      Ys = xs(1418),
+      Xs = xs(1774),
+      rs = xs(4072),
+      Es = xs(1676),
+      qs = xs(3808),
+      Ns = xs(4824),
+      Ks = xs(3441),
+      ws = xs(1518);
 
-    function xU(UU) {
+    function Ls(ss) {
       let {
-        endsAt: uU,
-        className: FU
-      } = UU;
-      return (0, KU.jsxs)("span", {
-        className: gU()("NewPlayerDealClock", FU),
-        children: [(0, KU.jsx)(dU.c, {
+        endsAt: ds,
+        className: xs,
+        children: fs
+      } = ss;
+      return (0, ws.jsxs)("span", {
+        className: Gs()("NewPlayerDealClock", xs),
+        children: [(0, ws.jsx)(Es.e, {
           name: "hourglass"
-        }), (0, KU.jsx)(NU.g, {
-          toTime: uU
-        })]
+        }), (0, ws.jsx)(rs.h, {
+          toTime: ds
+        }), fs]
       })
     }
 
-    function LU(UU) {
+    function Vs(ss) {
       let {
-        offered: uU,
-        needsLogin: FU,
-        busy: tU,
-        highlight: aU,
-        onBuy: NU
-      } = UU;
+        offered: ds,
+        needsLogin: xs,
+        busy: fs,
+        highlight: Bs,
+        lit: rs,
+        onBuy: Es
+      } = ss;
       const {
-        t: dU
-      } = (0, pU.C)(), {
-        pack: xU
-      } = uU, LU = (0, oU.h)(uU.package);
-      return (0, KU.jsxs)("div", {
-        className: gU()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: aU
+        t: Ls
+      } = (0, Ys.I)(), {
+        pack: Vs
+      } = ds, Fs = (0, Ns.f)(ds.package);
+      return (0, ws.jsxs)("div", {
+        className: Gs()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: Bs
         }),
-        children: [(0, KU.jsxs)("div", {
+        children: [(0, ws.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [(0, KU.jsx)("img", {
-            src: WU.e[uU.tier],
+          children: [rs && (0, ws.jsxs)("span", {
+            className: "NewPlayerDealPackLight",
+            "aria-hidden": !0,
+            children: [(0, ws.jsx)("span", {
+              className: "NewPlayerDealPackRays"
+            }), (0, ws.jsx)("i", {
+              className: "NewPlayerDealPackSparkle"
+            }), (0, ws.jsx)("i", {
+              className: "NewPlayerDealPackSparkle"
+            }), (0, ws.jsx)("i", {
+              className: "NewPlayerDealPackSparkle"
+            })]
+          }), (0, ws.jsx)("img", {
+            src: Ks.c[ds.tier],
             alt: "",
             draggable: !1
-          }), (0, KU.jsx)("span", {
+          }), (0, ws.jsx)("span", {
             className: "NewPlayerDealTag",
-            children: dU("newPlayerDeal:tag")
+            children: Ls("newPlayerDeal:tag")
           })]
-        }), (0, KU.jsxs)("div", {
+        }), (0, ws.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, KU.jsx)(AU.d, {
+          children: [(0, ws.jsx)(qs.c, {
             className: "NewPlayerDealPackAmount",
-            amount: xU.gems
-          }), (0, KU.jsx)("span", {
+            amount: Vs.gems
+          }), (0, ws.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: dU("newPlayerDeal:split", {
-              usual: xU.usualGems.toLocaleString(),
-              bonus: (xU.gems - xU.usualGems).toLocaleString()
+            children: Ls("newPlayerDeal:split", {
+              usual: Vs.usualGems.toLocaleString(),
+              bonus: (Vs.gems - Vs.usualGems).toLocaleString()
             })
           })]
-        }), (0, KU.jsx)(nU.r, {
+        }), (0, ws.jsx)(Xs.l, {
           className: "NewPlayerDealBuy",
-          loading: tU,
-          onClick: NU,
-          ariaLabel: dU("newPlayerDeal:buyLabel", {
-            amount: xU.gems.toLocaleString(),
-            price: LU
+          loading: fs,
+          onClick: Es,
+          ariaLabel: Ls("newPlayerDeal:buyLabel", {
+            amount: Vs.gems.toLocaleString(),
+            price: Fs
           }),
-          children: dU(FU ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: LU
+          children: Ls(xs ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: Fs
           })
         })]
       })
     }
 
-    function eU(UU) {
+    function Fs(ss) {
       let {
-        view: uU,
-        needsLogin: FU,
-        busy: aU,
-        highlight: nU,
-        onBuy: NU
-      } = UU;
+        view: ds,
+        needsLogin: xs,
+        busy: Bs,
+        highlight: Xs,
+        lit: rs = !1,
+        limitBelow: Es = !0,
+        onBuy: qs
+      } = ss;
       const {
-        t: dU
-      } = (0, pU.C)();
-      return (0, KU.jsxs)("div", {
-        className: gU()("NewPlayerDealPacks", uU.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [uU.packs.map(((UU, uU) => (0, KU.jsxs)(tU.Fragment, {
-          children: [uU > 0 && (0, KU.jsx)("div", {
+        t: Ns
+      } = (0, Ys.I)();
+      return (0, ws.jsxs)("div", {
+        className: Gs()("NewPlayerDealPacks", ds.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [ds.packs.map(((ss, ds) => (0, ws.jsxs)(fs.Fragment, {
+          children: [ds > 0 && (0, ws.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, KU.jsx)("i", {})
-          }), (0, KU.jsx)(LU, {
-            offered: UU,
-            needsLogin: FU,
-            busy: aU,
-            highlight: nU === UU.pack.packageId,
+            children: (0, ws.jsx)("i", {})
+          }), (0, ws.jsx)(Vs, {
+            offered: ss,
+            needsLogin: xs,
+            busy: Bs,
+            highlight: Xs === ss.pack.packageId,
+            lit: rs,
             onBuy: () => {
-              NU(UU)
+              qs(ss)
             }
           })]
-        }, UU.pack.packageId))), (0, KU.jsx)("div", {
+        }, ss.pack.packageId))), Es && (0, ws.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, KU.jsx)("span", {
+          children: (0, ws.jsx)("span", {
             className: "NewPlayerDealLimit",
-            children: dU("newPlayerDeal:limit")
+            children: Ns("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  36829: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => sU,
-      g: () => PU
+  36769: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => es,
+      e: () => Ss
     });
-    FU(36825);
-    var tU = FU(4929),
-      aU = FU(1833),
-      gU = FU(4918),
-      pU = FU(4902),
-      nU = FU(4391),
-      NU = FU(4403),
-      dU = FU(1424),
-      AU = FU(1667),
-      oU = FU(1342),
-      WU = FU(1796),
-      KU = FU(1712),
-      xU = FU(3826),
-      LU = FU(4157),
-      eU = FU(4103),
-      bU = FU(4112),
-      qU = FU(4119),
-      CU = FU(1548);
-    const vU = new nU.c(NU.getBillingClient, NU.addPurchaseRecordListener);
+    xs(36765);
+    var fs = xs(4813),
+      Bs = xs(1807),
+      Gs = xs(4801),
+      Ys = xs(4775),
+      Xs = xs(4291),
+      rs = xs(4304),
+      Es = xs(1418),
+      qs = xs(1636),
+      Ns = xs(1331),
+      Ks = xs(1774),
+      ws = xs(1676),
+      Ls = xs(3808),
+      Vs = xs(4095),
+      Fs = xs(4044),
+      is = xs(4050),
+      Os = xs(4059),
+      ps = xs(1518);
+    const us = new Xs.d(rs.getBillingClient, rs.addPurchaseRecordListener);
 
-    function iU(UU, uU) {
-      null !== UU && (0, eU.l)(UU) || ((0, aU.reportAnalyticsClick)({
+    function gs(ss, ds) {
+      null !== ss && (0, Fs.p)(ss) || ((0, Bs.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${uU.pack.packageId}`
-      }), null !== UU && (0, eU.s)(UU), sU(uU.pack.gems))
+        value: `self:${ds.pack.packageId}`
+      }), null !== ss && (0, Fs.u)(ss), es(ds.pack.gems))
     }
 
-    function sU(UU) {
-      AU.NotificationProvider.showCustomPopup({
-        body: uU => (0, CU.jsx)(GU, {
-          gems: UU,
-          close: uU
+    function es(ss) {
+      qs.NotificationProvider.showCustomPopup({
+        body: ds => (0, ps.jsx)(Rs, {
+          gems: ss,
+          close: ds
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function GU(UU) {
+    function Rs(ss) {
       let {
-        gems: uU,
-        close: FU
-      } = UU;
+        gems: ds,
+        close: xs
+      } = ss;
       const {
-        t: tU
-      } = (0, dU.C)();
-      return (0, CU.jsxs)("div", {
+        t: fs
+      } = (0, Es.I)();
+      return (0, ps.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, CU.jsxs)("div", {
+        children: [(0, ps.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, CU.jsx)(KU.c, {
+          children: [(0, ps.jsx)(ws.e, {
             name: "circle-check"
-          }), (0, CU.jsx)(xU.d, {
-            amount: uU
-          }), (0, CU.jsx)("span", {
-            children: tU("newPlayerDeal:added")
+          }), (0, ps.jsx)(Ls.c, {
+            amount: ds
+          }), (0, ps.jsx)("span", {
+            children: fs("newPlayerDeal:added")
           })]
-        }), (0, CU.jsx)(WU.r, {
+        }), (0, ps.jsx)(Ks.l, {
           className: "NewPlayerDealAddedOk",
-          onClick: FU,
-          children: tU("general:ok")
+          onClick: xs,
+          children: fs("general:ok")
         })]
       })
     }
 
-    function PU(UU) {
-      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function Ss(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: FU
-      } = (0, oU.b)(), aU = (UU, FU) => {
-        uU(), (0, gU.e)(UU, FU, {
+        userContext: xs
+      } = (0, Ns.d)(), Bs = (ss, xs) => {
+        ds(), (0, Gs.c)(ss, xs, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: nU,
-        notice: dU,
-        buy: AU
-      } = (0, pU.c)(aU), WU = (0, NU.usePageBillingEligible)(FU), KU = (0, bU.i)(), xU = null === KU ? !WU : KU.guest && !FU.isLoggedIn();
+        purchaseUnderWay: Xs,
+        notice: Es,
+        buy: qs
+      } = (0, Ys.e)(Bs), Ks = (0, rs.usePageBillingEligible)(xs), ws = (0, is.k)(), Ls = null === ws ? !Ks : ws.guest && !xs.isLoggedIn();
       return {
-        purchaseUnderWay: nU,
-        notice: dU,
-        needsLogin: xU,
-        buyPack: function(uU, gU) {
-          (0, eU.B)("new_player_deal.buy", (0, qU.d)(uU.arm, UU, gU.pack.packageId)), null === KU ? AU(function(UU) {
+        purchaseUnderWay: Xs,
+        notice: Es,
+        needsLogin: Ls,
+        buyPack: function(ds, Gs) {
+          (0, Fs.D)("new_player_deal.buy", (0, Os.d)(ds.arm, ss, Gs.pack.packageId)), null === ws ? qs(function(ss) {
             return {
-              sku: UU.pack.packageId,
-              tier: UU.tier,
-              amount: UU.pack.gems,
+              sku: ss.pack.packageId,
+              tier: ss.tier,
+              amount: ss.pack.gems,
               bonusPercent: 0,
-              package: UU.package
+              package: ss.package
             }
-          }(gU), null, "newPlayerDeal", {
+          }(Gs), null, "newPlayerDeal", {
             followPending: !1
-          }).then((UU => {
-            ! function(UU, uU, FU) {
-              const aU = (0, eU.e)(uU);
-              switch (UU.kind) {
+          }).then((ss => {
+            ! function(ss, ds, xs) {
+              const Bs = (0, Fs.c)(ds);
+              switch (ss.kind) {
                 case "completed":
-                  iU(aU, FU);
+                  gs(Bs, xs);
                   break;
                 case "pending":
                 case "blocked":
-                  vU.followForPage(UU.intentId, (() => {
-                    LU.premiumCurrencyWalletStore.refresh(), iU(aU, FU)
+                  us.followForPage(ss.intentId, (() => {
+                    Vs.premiumCurrencyWalletStore.refresh(), gs(Bs, xs)
                   }));
                   break;
                 case "unknownPackage":
-                  (0, eU.F)(uU, null);
+                  (0, Fs.K)(ds, null);
                   break;
                 case "failed":
-                  UU.errorKey === tU.c.newPlayerDealUnavailable && (0, eU.F)(uU, null)
+                  ss.errorKey === fs.d.newPlayerDealUnavailable && (0, Fs.K)(ds, null)
               }
-            }(UU, FU, gU)
-          })) : xU ? aU(gU.pack.packageId, null) : iU((0, eU.e)(FU), gU)
+            }(ss, xs, Gs)
+          })) : Ls ? Bs(Gs.pack.packageId, null) : gs((0, Fs.c)(xs), Gs)
         }
       }
     }
   },
-  36825: () => {}
+  36765: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,225 +1,235 @@
 export const id = 336;
 export const ids = [336];
 export const modules = {
-  44691: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      AchievementsMenuBody: () => cU,
-      AchievementsTabLabel: () => sU,
-      AchievementsTabShown: () => EU,
-      default: () => PU
+  44640: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      AchievementsMenuBody: () => vs,
+      AchievementsTabLabel: () => Rs,
+      AchievementsTabShown: () => cs,
+      default: () => bs
     });
-    FU(39516);
-    var tU = FU(55),
-      aU = FU(371),
-      gU = FU(22),
-      pU = FU(1424),
-      nU = FU(1833),
-      NU = FU(44698),
-      dU = FU(44732),
-      AU = FU(44735),
-      oU = FU(44753),
-      WU = FU(44793),
-      KU = FU(1849),
-      xU = FU(1342);
-    const LU = 6e4;
-    let eU = null;
+    xs(39358);
+    var fs = xs(66),
+      Bs = xs(447),
+      Gs = xs(16),
+      Ys = xs(1418),
+      Xs = xs(1807),
+      rs = xs(44646),
+      Es = xs(44677),
+      qs = xs(44682),
+      Ns = xs(44697),
+      Ks = xs(44763),
+      ws = xs(1831),
+      Ls = xs(1331);
+    const Vs = 6e4;
+    let Fs = null;
 
-    function bU() {
+    function is() {
       const {
-        userContext: UU,
-        isUserContextUpdating: uU
-      } = (0, xU.b)(), [FU, aU] = (0, tU.useState)(null);
-      return (0, tU.useEffect)((() => {
-        if (uU) return;
-        let FU = !0;
-        return aU(null),
-          function(UU, uU) {
-            var FU;
-            if ((null === (FU = eU) || void 0 === FU ? void 0 : FU.userContext) === UU && uU - eU.requestedAtMs < LU) return eU.response;
-            const tU = KU.e.makeSocialApiRequest("/social/get-friends-achievements", UU, {}),
-              aU = {
-                userContext: UU,
-                response: tU,
-                requestedAtMs: uU
+        userContext: ss,
+        isUserContextUpdating: ds
+      } = (0, Ls.d)(), [xs, Bs] = (0, fs.useState)(null);
+      return (0, fs.useEffect)((() => {
+        if (ds) return;
+        let xs = !0;
+        return Bs(null),
+          function(ss, ds) {
+            var xs;
+            if ((null === (xs = Fs) || void 0 === xs ? void 0 : xs.userContext) === ss && ds - Fs.requestedAtMs < Vs) return Fs.response;
+            const fs = ws.b.makeSocialApiRequest("/social/get-friends-achievements", ss, {}),
+              Bs = {
+                userContext: ss,
+                response: fs,
+                requestedAtMs: ds
               };
-            return eU = aU, tU.catch((() => {
-              eU === aU && (eU = null)
-            })), tU
-          }(UU, Date.now()).then((UU => {
-            FU && null !== UU.achHeld && aU(UU)
-          })).catch((UU => {
-            console.error("Failed to load friends' achievements", UU)
+            return Fs = Bs, fs.catch((() => {
+              Fs === Bs && (Fs = null)
+            })), fs
+          }(ss, Date.now()).then((ss => {
+            xs && null !== ss.achHeld && Bs(ss)
+          })).catch((ss => {
+            console.error("Failed to load friends' achievements", ss)
           })), () => {
-            FU = !1
+            xs = !1
           }
-      }), [uU, UU]), FU
+      }), [ds, ss]), xs
     }
-    var qU = FU(44801),
-      CU = FU(39595),
-      vU = FU(44817),
-      iU = FU(1548);
+    var Os = xs(44765),
+      ps = xs(39424),
+      us = xs(44778),
+      gs = xs(1518);
+    const es = 9;
 
-    function sU() {
+    function Rs() {
+      var ss, ds;
       const {
-        t: UU
-      } = (0, pU.C)(), {
-        claimable: uU
-      } = (0, dU.e)(), FU = (0, dU.g)();
-      return (0, iU.jsxs)(iU.Fragment, {
-        children: [UU("achievements:tab"), FU && uU.length > 0 && (0, iU.jsx)("span", {
-          className: "AchievementsTabDot"
+        t: xs,
+        selectedLanguage: fs
+      } = (0, Ys.I)(), {
+        claimable: Bs
+      } = (0, Es.g)(), Xs = (0, Es.k)(), {
+        openEverythingMenuName: rs
+      } = (0, Gs.o)(["openEverythingMenuName"]), qs = (0, ps.i)(Xs || null === rs ? null : Os.f), Ns = (0, Os.g)("loaded" === qs.status ? qs.response : null, null), Ks = Xs ? Bs.length : null !== (ss = null === (ds = Ns.snapshot) || void 0 === ds ? void 0 : ds.claimable.length) && void 0 !== ss ? ss : 0, ws = fs.code;
+      return (0, gs.jsxs)(gs.Fragment, {
+        children: [xs("achievements:tab"), Ks > 0 && (0, gs.jsx)("span", {
+          className: "AchievementsTabCount",
+          role: "img",
+          "aria-label": xs("achievements:toClaim", {
+            count: Ks.toLocaleString(ws)
+          }),
+          children: Ks > es ? `${es.toLocaleString(ws)}+` : Ks.toLocaleString(ws)
         })]
       })
     }
-    const GU = {
-      claim: async UU => {
-        if (!NU.achievementClientState.claim(UU)) throw new Error("The claim request wasn't sent")
+    const Ss = {
+      claim: async ss => {
+        if (!rs.achievementClientState.claim(ss)) throw new Error("The claim request wasn't sent");
+        (0, ps.g)()
       },
       claimAll: async () => {
-        if (!NU.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent")
+        if (!rs.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, ps.g)()
       }
     };
 
-    function PU() {
-      const UU = (0, dU.e)(),
-        uU = (0, dU.g)(),
-        FU = bU(),
-        [aU] = (0, tU.useState)(vU.f);
-      (0, tU.useEffect)((() => {
-        (0, nU.reportAnalyticsClick)({
+    function bs() {
+      const ss = (0, Es.g)(),
+        ds = (0, Es.k)(),
+        xs = is(),
+        [Bs] = (0, fs.useState)(us.d);
+      (0, fs.useEffect)((() => {
+        (0, Xs.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, vU.d)()
+        }), (0, us.b)()
       }), []);
-      const gU = (0, CU.h)(uU ? null : {
-          achAll: !0
-        }),
-        pU = (0, qU.e)("loaded" === gU.status ? gU.response : null, qU.b);
-      return uU || null !== pU.snapshot ? (0, iU.jsx)(cU, {
-        snapshot: uU ? UU : pU.snapshot,
-        canChange: uU,
-        saveShowcase: uU ? yU : pU.saveShowcase,
-        claims: uU ? GU : pU.claims,
-        friends: FU,
-        openOnKey: aU
-      }) : (0, iU.jsx)(hU, {
-        failed: "loading" !== gU.status
+      const Gs = (0, ps.i)(ds ? null : Os.f),
+        Ys = (0, Os.g)("loaded" === Gs.status ? Gs.response : null, Os.d);
+      return ds || null !== Ys.snapshot ? (0, gs.jsx)(vs, {
+        snapshot: ds ? ss : Ys.snapshot,
+        canChange: ds,
+        saveShowcase: ds ? Hs : Ys.saveShowcase,
+        claims: ds ? Ss : Ys.claims,
+        friends: xs,
+        openOnKey: Bs
+      }) : (0, gs.jsx)(Ws, {
+        failed: "loading" !== Gs.status
       })
     }
 
-    function hU(UU) {
+    function Ws(ss) {
       let {
-        failed: uU
-      } = UU;
+        failed: ds
+      } = ss;
       const {
-        t: FU
-      } = (0, pU.C)();
-      return (0, iU.jsx)("div", {
+        t: xs
+      } = (0, Ys.I)();
+      return (0, gs.jsx)("div", {
         className: "AchievementsMenu",
-        children: (0, iU.jsx)("div", {
+        children: (0, gs.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, iU.jsx)("div", {
+          children: (0, gs.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: uU && (0, iU.jsx)("span", {
+            children: ds && (0, gs.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: FU("achievements:loadFailed")
+              children: xs("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function EU(UU) {
+    function cs(ss) {
       let {
-        children: uU
-      } = UU;
+        children: ds
+      } = ss;
       const {
-        hidden: FU
-      } = (0, dU.e)(), {
-        openEverythingMenuName: pU
-      } = (0, gU.m)(["openEverythingMenuName"]), nU = !0 === FU && pU === aU.A;
-      return (0, tU.useEffect)((() => {
-        nU && gU.d.set({
-          openEverythingMenuName: aU.q.SETTINGS
+        hidden: xs
+      } = (0, Es.g)(), {
+        openEverythingMenuName: Ys
+      } = (0, Gs.o)(["openEverythingMenuName"]), Xs = !0 === xs && Ys === Bs.G;
+      return (0, fs.useEffect)((() => {
+        Xs && Gs.c.set({
+          openEverythingMenuName: Bs.u.SETTINGS
         })
-      }), [nU]), !0 === FU ? null : (0, iU.jsx)(iU.Fragment, {
-        children: uU
+      }), [Xs]), !0 === xs ? null : (0, gs.jsx)(gs.Fragment, {
+        children: ds
       })
     }
-    async function yU(UU) {
-      if (!NU.achievementClientState.setShowcase(UU)) throw new Error("The showcase request wasn't sent")
+    async function Hs(ss) {
+      if (!rs.achievementClientState.setShowcase(ss)) throw new Error("The showcase request wasn't sent")
     }
 
-    function cU(UU) {
+    function vs(ss) {
       let {
-        snapshot: uU,
-        canChange: FU,
-        saveShowcase: tU = (FU ? yU : null),
-        claims: aU = (FU ? GU : null),
-        friends: gU,
-        openOnKey: nU = null
-      } = UU;
+        snapshot: ds,
+        canChange: xs,
+        saveShowcase: fs = (xs ? Hs : null),
+        claims: Bs = (xs ? Ss : null),
+        friends: Gs,
+        openOnKey: Xs = null
+      } = ss;
       const {
-        t: NU
-      } = (0, pU.C)(), KU = {
-        claims: aU,
-        saveShowcase: tU,
-        rarities: (0, dU.d)(),
-        friends: gU
+        t: rs
+      } = (0, Ys.I)(), ws = {
+        claims: Bs,
+        saveShowcase: fs,
+        rarities: (0, Es.c)(),
+        friends: Gs
       };
-      return (0, iU.jsx)("div", {
+      return (0, gs.jsx)("div", {
         className: "AchievementsMenu",
-        children: (0, iU.jsxs)("div", {
+        children: (0, gs.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, iU.jsxs)("div", {
+          children: [(0, gs.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, iU.jsx)(WU.e, {
-              level: uU.level,
+            children: [(0, gs.jsx)(Ks.d, {
+              level: ds.level,
               wide: !0
-            }), aU && (0, iU.jsx)(oU.b, {
-              snapshot: uU,
-              claims: aU,
+            }), Bs && (0, gs.jsx)(Ns.b, {
+              snapshot: ds,
+              claims: Bs,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !uU.hasRecord && (0, iU.jsx)("span", {
+            }), !ds.hasRecord && (0, gs.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: NU("achievements:noRecordYet")
-            }), !FU && 0 === uU.claimable.length && uU.unclaimed.length > 0 && (0, iU.jsx)("span", {
+              children: rs("achievements:noRecordYet")
+            }), !xs && 0 === ds.claimable.length && ds.unclaimed.length > 0 && (0, gs.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: NU("achievements:readOnly")
+              children: rs("achievements:readOnly")
             })]
-          }), (0, iU.jsx)(AU.b, {
-            snapshot: uU,
-            context: KU,
-            openOnKey: nU
+          }), (0, gs.jsx)(qs.d, {
+            snapshot: ds,
+            context: ws,
+            openOnKey: Xs
           })]
         })
       })
     }
   },
-  44817: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => nU,
-      f: () => pU,
-      g: () => gU
+  44778: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Xs,
+      d: () => Ys,
+      g: () => Gs
     });
-    const tU = 5e3;
-    let aU = null;
+    const fs = 5e3;
+    let Bs = null;
 
-    function gU(UU) {
-      aU = {
-        key: UU,
+    function Gs(ss) {
+      Bs = {
+        key: ss,
         atMs: performance.now()
       }
     }
 
-    function pU() {
-      return aU && performance.now() - aU.atMs < tU ? aU.key : null
+    function Ys() {
+      return Bs && performance.now() - Bs.atMs < fs ? Bs.key : null
     }
 
-    function nU() {
-      aU = null
+    function Xs() {
+      Bs = null
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

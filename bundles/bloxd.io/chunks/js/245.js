@@ -1,575 +1,534 @@
 export const id = 245;
 export const ids = [245, 271];
 export const modules = {
-  39089: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      capturePreviewPicture: () => lU,
-      holdPreviewsLow: () => pU.g,
-      openLiveFigure: () => fU,
-      pageRenderBackend: () => rU.z,
-      rasterNametag: () => mU
+  38926: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      capturePreviewPicture: () => Qs,
+      holdPreviewsLow: () => Ys.g,
+      openLiveFigure: () => Is,
+      pageRenderBackend: () => Cs.F,
+      rasterNametag: () => Ms
     });
-    var tU = FU(1487),
-      aU = FU(4089),
-      gU = FU(36805),
-      pU = FU(39097),
-      nU = FU(39100),
-      NU = FU(4445),
-      dU = FU(39105),
-      AU = FU(39114),
-      oU = FU(39200),
-      WU = FU(5475);
-    var KU = FU(5501);
-    var xU = FU(5492);
-    const LU = new(FU(39243).d)(new URL(FU.p + FU.u(43), FU.b), {
+    var fs = xs(776),
+      Bs = xs(4029),
+      Gs = xs(36740),
+      Ys = xs(38935),
+      Xs = xs(38941),
+      rs = xs(4357),
+      Es = xs(38950),
+      qs = xs(38952),
+      Ns = xs(39059),
+      Ks = xs(5348);
+    var ws = xs(5354);
+    const Ls = new(xs(39095).e)(new URL(xs.p + xs.u(43), xs.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var eU = FU(888),
-      bU = FU(101);
-    const qU = 3e4,
-      CU = 1e4;
-    let vU = null,
-      iU = !1,
-      sU = 0;
-    const GU = new Map;
-    const PU = !1;
+    var Vs = xs(1176),
+      Fs = xs(117);
+    const is = 3e4,
+      Os = 1e4;
+    let ps = null,
+      us = !1,
+      gs = 0;
+    const es = new Map;
+    const Rs = !1;
 
-    function hU() {
-      return !iU && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, bU.isWebKit)()
+    function Ss() {
+      return !us && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, Fs.isWebKit)()
     }
 
-    function EU(UU) {
-      var uU;
-      iU || console.warn(`[loading-character] pictures are taken on the page, as their worker ${UU}`), iU = !0, null === (uU = vU) || void 0 === uU || uU.then((UU => {
-        UU.terminate()
-      }), (() => {})), vU = null;
-      for (const FU of GU.values()) FU("failed");
-      GU.clear()
+    function bs(ss) {
+      var ds;
+      us || console.warn(`[loading-character] pictures are taken on the page, as their worker ${ss}`), us = !0, null === (ds = ps) || void 0 === ds || ds.then((ss => {
+        ss.terminate()
+      }), (() => {})), ps = null;
+      for (const xs of es.values()) xs("failed");
+      es.clear()
     }
 
-    function yU() {
-      return vU ??= (async () => {
-        const UU = await async function() {
-          return await LU.ready(), LU.start()
-        }(), uU = new Promise(((uU, FU) => {
-          UU.onmessage = FU => {
-            var tU;
+    function Ws() {
+      return ps ??= (async () => {
+        const ss = await async function() {
+          return await Ls.ready(), Ls.start()
+        }(), ds = new Promise(((ds, xs) => {
+          ss.onmessage = xs => {
+            var fs;
             let {
-              data: aU
-            } = FU;
-            "started" !== aU.type ? "failed" !== aU.type ? (null === (tU = GU.get(aU.id)) || void 0 === tU || tU(aU.url), GU.delete(aU.id)) : EU(`failed a picture (${aU.message})`) : uU(UU)
-          }, UU.onerror = UU => {
-            UU.preventDefault();
-            const uU = UU.message || "its script did not load or run";
-            EU(`stopped (${uU})`), FU(new Error(uU))
+              data: Bs
+            } = xs;
+            "started" !== Bs.type ? "failed" !== Bs.type ? (null === (fs = es.get(Bs.id)) || void 0 === fs || fs(Bs.url), es.delete(Bs.id)) : bs(`failed a picture (${Bs.message})`) : ds(ss)
+          }, ss.onerror = ss => {
+            ss.preventDefault();
+            const ds = ss.message || "its script did not load or run";
+            bs(`stopped (${ds})`), xs(new Error(ds))
           }
         }));
-        return (0, eU.h)(uU, qU, `did not start in ${qU/1e3} s`).catch((uU => {
-          throw UU.terminate(), uU
+        return (0, Vs.j)(ds, is, `did not start in ${is/1e3} s`).catch((ds => {
+          throw ss.terminate(), ds
         }))
-      })(), vU
+      })(), ps
     }
-    const cU = 480,
-      zU = {
+    const cs = 480,
+      Hs = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function JU(UU, uU) {
+    function vs(ss, ds) {
       try {
-        performance.measure(UU, {
-          start: uU,
+        performance.measure(ss, {
+          start: ds,
           end: performance.now()
         })
       } catch {}
     }
 
-    function SU(UU) {
-      const uU = Math.min(UU.width, Math.round(UU.height * WU.f));
+    function Us(ss) {
+      const ds = Math.min(ss.width, Math.round(ss.height * Ks.i));
       return {
-        canvas: UU,
-        x: Math.round((UU.width - uU) / 2),
-        width: uU
+        canvas: ss,
+        x: Math.round((ss.width - ds) / 2),
+        width: ds
       }
     }
 
-    function ZU(UU, uU, FU, tU) {
-      return new Promise((aU => {
-        let gU = !1;
-        const nU = tU => {
-          (0, pU.d)((() => {
-            if (!uU() || !UU.isConnected) return void aU();
-            const pU = SU(UU),
-              NU = jU(pU);
-            if (null === NU) return void aU();
-            const dU = FU.wanted(NU.height);
-            if ("take" !== dU) return "oo" === dU && FU.oo(), void aU();
-            const AU = (0, xU.t)(),
-              oU = () => {
-                tU > 1 && uU() ? nU(tU - 1) : aU()
+    function Ts(ss, ds, xs, fs) {
+      return new Promise((Bs => {
+        let Gs = !1;
+        const Xs = fs => {
+          (0, Ys.c)((() => {
+            if (!ds() || !ss.isConnected) return void Bs();
+            const Ys = Us(ss),
+              rs = ys(Ys);
+            if (null === rs) return void Bs();
+            if ("KE" === xs.wanted(rs.height)) return xs.KE(), void Bs();
+            const Es = (0, ws.p)(),
+              qs = () => {
+                fs > 1 && ds() ? Xs(fs - 1) : Bs()
               },
-              WU = UU => {
-                const uU = performance.now();
-                FU.taken(UU, NU.height, AU), JU(zU.keep, uU)
+              Ns = ss => {
+                const ds = performance.now();
+                xs.taken(ss, rs.height, Es), vs(Hs.keep, ds)
               },
-              KU = performance.now(),
-              LU = !gU && FU.offThread() && PU && hU() ? function(UU, uU) {
+              Ks = performance.now(),
+              Ls = !Gs && Rs && Ss() ? function(ss, ds) {
                 const {
-                  canvas: FU,
-                  x: tU,
-                  width: aU
-                } = UU;
+                  canvas: xs,
+                  x: fs,
+                  width: Bs
+                } = ss;
                 try {
-                  if ((0, bU.isBlink)()) {
-                    const UU = {
-                      resizeWidth: uU.width,
-                      resizeHeight: uU.height,
+                  if ((0, Fs.isBlink)()) {
+                    const ss = {
+                      resizeWidth: ds.width,
+                      resizeHeight: ds.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(FU, tU, 0, aU, FU.height, UU).then((UU => ({
-                      bitmap: UU,
+                    return createImageBitmap(xs, fs, 0, Bs, xs.height, ss).then((ss => ({
+                      bitmap: ss,
                       crop: {
                         x: 0,
-                        width: UU.width
+                        width: ss.width
                       }
                     })))
                   }
-                  return createImageBitmap(FU).then((UU => ({
-                    bitmap: UU,
+                  return createImageBitmap(xs).then((ss => ({
+                    bitmap: ss,
                     crop: {
-                      x: tU,
-                      width: aU
+                      x: fs,
+                      width: Bs
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(pU, NU) : null;
-            if (null === LU) {
-              const UU = QU(pU);
-              return JU(zU.page, KU), null === UU ? void oU() : (WU(UU), void aU())
+              }(Ys, rs) : null;
+            if (null === Ls) {
+              const ss = Zs(Ys);
+              return vs(Hs.page, Ks), null === ss ? void qs() : (Ns(ss), void Bs())
             }
-            JU(zU.snapshot, KU);
+            vs(Hs.snapshot, Ks);
             (async () => {
-              let UU;
+              let ss;
               try {
-                UU = await LU
+                ss = await Ls
               } catch {
-                return gU = !0, void oU()
+                return Gs = !0, void qs()
               }
-              const uU = await async function(UU, uU, FU, tU) {
-                let aU = null;
-                if (!iU) try {
-                  aU = await yU()
-                } catch (dU) {
-                  EU(`did not start (${String(dU)})`)
+              const ds = await async function(ss, ds, xs, fs) {
+                let Bs = null;
+                if (!us) try {
+                  Bs = await Ws()
+                } catch (Es) {
+                  bs(`did not start (${String(Es)})`)
                 }
-                if (null === aU || iU) return UU.close(), "failed";
-                const gU = ++sU,
-                  pU = new Promise((UU => {
-                    GU.set(gU, UU)
+                if (null === Bs || us) return ss.close(), "failed";
+                const Gs = ++gs,
+                  Ys = new Promise((ss => {
+                    es.set(Gs, ss)
                   })),
-                  nU = {
+                  Xs = {
                     type: "picture",
-                    id: gU,
-                    bitmap: UU,
-                    crop: uU,
-                    width: FU,
-                    height: tU
+                    id: Gs,
+                    bitmap: ss,
+                    crop: ds,
+                    width: xs,
+                    height: fs
                   };
                 try {
-                  aU.postMessage(nU, [UU])
-                } catch (dU) {
-                  return GU.delete(gU), UU.close(), EU(`refused a picture (${String(dU)})`), "failed"
+                  Bs.postMessage(Xs, [ss])
+                } catch (Es) {
+                  return es.delete(Gs), ss.close(), bs(`refused a picture (${String(Es)})`), "failed"
                 }
-                const NU = `did not answer in ${CU/1e3} s`;
-                return (0, eU.h)(pU, CU, NU).catch((() => (EU(NU), "failed")))
-              }(UU.bitmap, UU.crop, NU.width, NU.height).catch((() => "failed"));
-              JU(zU.worker, KU), null !== uU && "failed" !== uU ? (WU(uU), aU()) : oU()
+                const rs = `did not answer in ${Os/1e3} s`;
+                return (0, Vs.j)(Ys, Os, rs).catch((() => (bs(rs), "failed")))
+              }(ss.bitmap, ss.crop, rs.width, rs.height).catch((() => "failed"));
+              vs(Hs.worker, Ks), null !== ds && "failed" !== ds ? (Ns(ds), Bs()) : qs()
             })()
           }))
         };
-        nU(tU)
+        Xs(fs)
       }))
     }
 
-    function jU(UU) {
+    function ys(ss) {
       let {
-        canvas: uU,
-        width: FU
-      } = UU;
-      if (0 === FU || 0 === uU.height) return null;
-      const tU = Math.min(1, cU / uU.height);
+        canvas: ds,
+        width: xs
+      } = ss;
+      if (0 === xs || 0 === ds.height) return null;
+      const fs = Math.min(1, cs / ds.height);
       return {
-        width: Math.max(1, Math.round(FU * tU)),
-        height: Math.max(1, Math.round(uU.height * tU))
+        width: Math.max(1, Math.round(xs * fs)),
+        height: Math.max(1, Math.round(ds.height * fs))
       }
     }
 
-    function QU(UU) {
-      const uU = jU(UU);
-      if (null === uU) return null;
+    function Zs(ss) {
+      const ds = ys(ss);
+      if (null === ds) return null;
       const {
-        canvas: FU,
-        x: tU,
-        width: aU
-      } = UU, gU = document.createElement("canvas");
-      gU.width = uU.width, gU.height = uU.height;
-      const pU = gU.getContext("2d", {
+        canvas: xs,
+        x: fs,
+        width: Bs
+      } = ss, Gs = document.createElement("canvas");
+      Gs.width = ds.width, Gs.height = ds.height;
+      const Ys = Gs.getContext("2d", {
         willReadFrequently: !0
       });
-      return pU ? (pU.drawImage(FU, tU, 0, aU, FU.height, 0, 0, gU.width, gU.height), function(UU) {
-        for (let uU = 3; uU < UU.length; uU += 4)
-          if (0 !== UU[uU]) return !0;
+      return Ys ? (Ys.drawImage(xs, fs, 0, Bs, xs.height, 0, 0, Gs.width, Gs.height), function(ss) {
+        for (let ds = 3; ds < ss.length; ds += 4)
+          if (0 !== ss[ds]) return !0;
         return !1
-      }(pU.getImageData(0, 0, gU.width, gU.height).data) ? gU.toDataURL("image/webp", .85) : null) : null
+      }(Ys.getImageData(0, 0, Gs.width, Gs.height).data) ? Gs.toDataURL("image/webp", .85) : null) : null
     }
-    var rU = FU(39249);
-    const IU = 16,
-      kU = {
+    var Cs = xs(39097);
+    const As = 16,
+      zs = {
         minGapMs: 250,
         now: () => performance.now(),
-        skip: pU.s
+        skip: Ys.q
       },
-      BU = 30,
-      MU = 1e4,
-      XU = nU.e * WU.f / WU.d,
-      RU = 40;
+      as = 30,
+      ls = 1e4,
+      os = Xs.e * Ks.i / Ks.e,
+      ms = 40;
 
-    function fU(UU, uU, FU, dU) {
-      let AU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => ({
-        dx: 0,
-        dy: 0
-      });
-      const oU = gU.i.openCharacter(UU, "player");
-      let WU = !1,
-        xU = !1,
-        LU = null;
-      const eU = {
-        alpha: gU.c.player.yaw,
-        beta: gU.c.player.pitch
-      };
-      let bU = eU,
-        qU = null;
-      const CU = () => {
-          var UU;
-          null === (UU = qU) || void 0 === UU || UU(), qU = null
-        },
-        vU = (UU, uU) => {
-          bU = (0, NU.i)(bU, UU, uU), oU.setOrbit({
-            yaw: bU.alpha,
-            pitch: bU.beta
-          })
+    function Is(ss, ds, xs, Es) {
+      const qs = Gs.j.openCharacter(ss, "player");
+      let Ns = !1,
+        Ks = !1,
+        ws = null,
+        Ls = {
+          alpha: Gs.b.player.yaw,
+          beta: Gs.b.player.pitch
         };
-      let iU = null,
-        sU = null;
-      const GU = (UU, uU) => {
-          (0, KU.n)((() => WU ? {
-            dx: 0,
-            dy: 0
-          } : UU()), ((UU, uU) => {
-            WU || vU(UU, uU)
-          }), pU.d, (() => {
-            WU || uU()
-          }))
-        },
-        PU = async () => {
-          const UU = oU.dev.canvas(),
-            uU = await (tU = () => UU.isConnected && function(UU) {
-              const uU = TU(SU(UU), IU);
-              return null !== uU && HU(uU.pixels)
-            }(UU), aU = pU.d, gU = () => !WU && oU.isReady(), nU = kU, new Promise((UU => {
-              let uU = Number.NEGATIVE_INFINITY;
-              const FU = () => {
-                aU((() => {
-                  try {
-                    if (!gU()) return void UU(!1);
-                    if (nU.skip()) return void UU(!0);
-                    const aU = nU.now();
-                    if (aU - uU >= nU.minGapMs && (uU = aU, tU())) return void UU(!0);
-                    FU()
-                  } catch (aU) {
-                    console.warn("[loading-character] couldn't read a figure's frame", aU), UU(!1)
-                  }
-                }))
-              };
-              FU()
-            })));
-          var tU, aU, gU, nU;
-          return !uU || WU || xU || (xU = !0, GU(AU, (() => {
-            xU && FU(!0)
-          }))), uU
-        };
-      return oU.ready.then((() => {
-        if (WU) return !1;
-        for (const pU of tU.r) {
-          var UU;
-          oU.setCosmetic(pU, null !== (UU = uU.cosmetics[pU]) && void 0 !== UU ? UU : (0, aU.e)(pU))
-        }
-        const FU = Promise.all(tU.r.map((UU => oU.untilDrawn(UU)))).then((() => !0)),
-          gU = new Promise((UU => {
-            setTimeout((() => {
-              (0, pU.d)((() => {
-                UU(!1)
+      let Vs = null,
+        Fs = null;
+      const is = async () => {
+        const ss = qs.dev.canvas(),
+          ds = await (fs = () => ss.isConnected && function(ss) {
+            const ds = Ps(Us(ss), As);
+            return null !== ds && ns(ds.pixels)
+          }(ss), Bs = Ys.c, Gs = () => !Ns && qs.isReady(), Xs = zs, new Promise((ss => {
+            let ds = Number.NEGATIVE_INFINITY;
+            const xs = () => {
+              Bs((() => {
+                try {
+                  if (!Gs()) return void ss(!1);
+                  if (Xs.skip()) return void ss(!0);
+                  const Bs = Xs.now();
+                  if (Bs - ds >= Xs.minGapMs && (ds = Bs, fs())) return void ss(!0);
+                  xs()
+                } catch (Bs) {
+                  console.warn("[loading-character] couldn't read a figure's frame", Bs), ss(!1)
+                }
               }))
-            }), MU)
+            };
+            xs()
+          })));
+        var fs, Bs, Gs, Xs;
+        return !ds || Ns || Ks || (Ks = !0, xs(!0)), ds
+      };
+      return qs.ready.then((() => {
+        if (Ns) return !1;
+        for (const Ys of fs.v) {
+          var ss;
+          qs.setCosmetic(Ys, null !== (ss = ds.cosmetics[Ys]) && void 0 !== ss ? ss : (0, Bs.b)(Ys))
+        }
+        const xs = Promise.all(fs.v.map((ss => qs.untilDrawn(ss)))).then((() => !0)),
+          Gs = new Promise((ss => {
+            setTimeout((() => {
+              (0, Ys.c)((() => {
+                ss(!1)
+              }))
+            }), ls)
           }));
-        return Promise.race([FU, gU])
-      })).then((async UU => {
-        if (!WU && oU.isReady() && await PU() && UU) return ZU(oU.dev.canvas(), (() => !WU && oU.isReady()), dU, BU)
-      })).catch((UU => {
-        console.warn("[loading-character] a figure couldn't draw", UU)
+        return Promise.race([xs, Gs])
+      })).then((async ss => {
+        if (!Ns && qs.isReady() && await is() && ss) return Ts(qs.dev.canvas(), (() => !Ns && qs.isReady()), Es, as)
+      })).catch((ss => {
+        console.warn("[loading-character] a figure couldn't draw", ss)
       })), {
-        resize: (UU, uU) => {
-          const tU = (0, nU.f)(UU, uU, window.devicePixelRatio, void 0, XU),
-            aU = null !== LU && (LU[0] !== tU[0] || LU[1] !== tU[1]);
-          LU = tU, oU.resize(UU, uU, XU), aU && xU && (xU = !1, FU(!1), PU())
+        resize: (ss, ds) => {
+          const fs = (0, Xs.i)(ss, ds, window.devicePixelRatio, void 0, os),
+            Bs = null !== ws && (ws[0] !== fs[0] || ws[1] !== fs[1]);
+          ws = fs, qs.resize(ss, ds, os), Bs && Ks && (Ks = !1, xs(!1), is())
         },
-        turn: (UU, uU) => {
-          CU(), !WU && oU.isReady() && vU(UU, uU)
+        turn: (ss, ds) => {
+          !Ns && qs.isReady() && ((ss, ds) => {
+            Ls = (0, rs.i)(Ls, ss, ds), qs.setOrbit({
+              yaw: Ls.alpha,
+              pitch: Ls.beta
+            })
+          })(ss, ds)
         },
-        settle: UU => {
-          if (CU(), WU || !oU.isReady()) return;
-          const uU = bU,
-            FU = {
-              alpha: (0, KU.h)(bU.alpha, eU.alpha),
-              beta: eU.beta
-            },
-            tU = performance.now();
-          let aU = 0;
-          const gU = () => {
-            const pU = (performance.now() - tU) / UU;
-            bU = (0, KU.k)(uU, FU, pU), oU.setOrbit({
-              yaw: bU.alpha,
-              pitch: bU.beta
-            }), aU = pU < 1 ? requestAnimationFrame(gU) : 0
-          };
-          aU = requestAnimationFrame(gU), qU = () => {
-            cancelAnimationFrame(aU)
-          }
-        },
-        stopSettle: CU,
-        showTurned: GU,
         readHitMask: () => {
-          var UU;
-          null === (UU = sU) || void 0 === UU || UU();
-          const uU = UU => {
-            sU = (0, pU.d)((() => {
-              sU = null;
-              const FU = oU.dev.canvas(),
-                tU = !WU && oU.isReady() && FU.isConnected ? function(UU) {
-                  const uU = TU({
-                    canvas: UU,
+          var ss;
+          null === (ss = Fs) || void 0 === ss || ss();
+          const ds = ss => {
+            Fs = (0, Ys.c)((() => {
+              Fs = null;
+              const xs = qs.dev.canvas(),
+                fs = !Ns && qs.isReady() && xs.isConnected ? function(ss) {
+                  const ds = Ps({
+                    canvas: ss,
                     x: 0,
-                    width: UU.width
-                  }, RU);
-                  if (null === uU || !HU(uU.pixels)) return null;
-                  const FU = new Uint8Array(uU.cols * uU.rows);
-                  for (let tU = 0; tU < FU.length; tU++) FU[tU] = 0 !== uU.pixels[4 * tU + 3] ? 1 : 0;
+                    width: ss.width
+                  }, ms);
+                  if (null === ds || !ns(ds.pixels)) return null;
+                  const xs = new Uint8Array(ds.cols * ds.rows);
+                  for (let fs = 0; fs < xs.length; fs++) xs[fs] = 0 !== ds.pixels[4 * fs + 3] ? 1 : 0;
                   return {
-                    cols: uU.cols,
-                    rows: uU.rows,
-                    drawn: FU
+                    cols: ds.cols,
+                    rows: ds.rows,
+                    drawn: xs
                   }
-                }(FU) : null;
-              null !== tU ? iU = tU : UU > 1 && !WU && uU(UU - 1)
+                }(xs) : null;
+              null !== fs ? Vs = fs : ss > 1 && !Ns && ds(ss - 1)
             }))
           };
-          uU(BU)
+          ds(as)
         },
-        hitMask: () => iU,
+        hitMask: () => Vs,
         close: () => {
-          var UU;
-          WU = !0, CU(), null === (UU = sU) || void 0 === UU || UU(), oU.close()
+          var ss;
+          Ns = !0, null === (ss = Fs) || void 0 === ss || ss(), qs.close()
         }
       }
     }
 
-    function lU(UU, uU) {
-      return new Promise((FU => {
-        const tU = aU => {
-          (0, pU.d)((() => {
-            if (!uU()) return void FU(null);
-            const gU = UU.isConnected ? QU(SU(UU)) : null;
-            null !== gU || aU <= 1 || !UU.isConnected ? FU(gU) : tU(aU - 1)
+    function Qs(ss, ds) {
+      return new Promise((xs => {
+        const fs = Bs => {
+          (0, Ys.c)((() => {
+            if (!ds()) return void xs(null);
+            const Gs = ss.isConnected ? Zs(Us(ss)) : null;
+            null !== Gs || Bs <= 1 || !ss.isConnected ? xs(Gs) : fs(Bs - 1)
           }))
         };
-        tU(BU)
+        fs(as)
       }))
     }
-    let OU = null;
+    let ks = null;
 
-    function TU(UU, uU) {
+    function Ps(ss, ds) {
       let {
-        canvas: FU,
-        x: tU,
-        width: aU
-      } = UU;
-      if (0 === aU || 0 === FU.height) return null;
-      if (OU ??= document.createElement("canvas").getContext("2d", {
+        canvas: xs,
+        x: fs,
+        width: Bs
+      } = ss;
+      if (0 === Bs || 0 === xs.height) return null;
+      if (ks ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === OU) return null;
-      const gU = OU.canvas;
-      gU.height = Math.min(FU.height, uU), gU.width = Math.max(1, Math.round(aU * gU.height / FU.height));
-      const pU = OU;
-      return pU.imageSmoothingQuality = "high", pU.drawImage(FU, tU, 0, aU, FU.height, 0, 0, gU.width, gU.height), {
-        cols: gU.width,
-        rows: gU.height,
-        pixels: pU.getImageData(0, 0, gU.width, gU.height).data
+        }), null === ks) return null;
+      const Gs = ks.canvas;
+      Gs.height = Math.min(xs.height, ds), Gs.width = Math.max(1, Math.round(Bs * Gs.height / xs.height));
+      const Ys = ks;
+      return Ys.imageSmoothingQuality = "high", Ys.drawImage(xs, fs, 0, Bs, xs.height, 0, 0, Gs.width, Gs.height), {
+        cols: Gs.width,
+        rows: Gs.height,
+        pixels: Ys.getImageData(0, 0, Gs.width, Gs.height).data
       }
     }
 
-    function HU(UU) {
-      for (let uU = 3; uU < UU.length; uU += 4)
-        if (0 !== UU[uU]) return !0;
+    function ns(ss) {
+      for (let ds = 3; ds < ss.length; ds += 4)
+        if (0 !== ss[ds]) return !0;
       return !1
     }
-    async function mU(UU) {
-      var uU;
-      await oU.j.load();
-      const FU = {
-          name: UU.name,
+    async function Ms(ss) {
+      var ds;
+      await Ns.h.load();
+      const xs = {
+          name: ss.name,
           info: null,
-          colour: null !== (uU = UU.nameColour) && void 0 !== uU ? uU : "default",
-          ranks: UU.ranks,
+          colour: null !== (ds = ss.nameColour) && void 0 !== ds ? ds : "default",
+          ranks: ss.ranks,
           effects: [],
           health: null,
-          Zp: null,
+          FX: null,
           hideNameSeed: null,
-          player: !UU.isYou && void 0 === UU.relation
+          player: !ss.isYou && void 0 === ss.relation
         },
-        tU = document.createElement("canvas");
-      tU.getContext("2d", {
+        fs = document.createElement("canvas");
+      fs.getContext("2d", {
         willReadFrequently: !0
       });
-      const [aU, gU] = (0, AU.b)((0, AU.f)(dU.e.Nametag, FU), tU, !0);
-      return 0 === aU || 0 === gU ? null : {
-        src: tU.toDataURL("image/png"),
-        width: aU,
-        height: gU
+      const [Bs, Gs] = (0, qs.b)((0, qs.f)(Es.c.Nametag, xs), fs, !0);
+      return 0 === Bs || 0 === Gs ? null : {
+        src: fs.toDataURL("image/png"),
+        width: Bs,
+        height: Gs
       }
     }
   },
-  36814: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => nU,
-      h: () => aU,
-      i: () => oU
+  36745: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Gs
     });
-    var tU = FU(1906);
-
-    function aU(UU) {
-      var uU;
-      return {
-        ...nU.store,
-        yaw: nU.store.yaw + (null !== (uU = tU.e[UU].previewYaw) && void 0 !== uU ? uU : 0)
-      }
-    }
-    const gU = {
+    const fs = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      pU = {
-        ...gU,
+      Bs = {
+        ...fs,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      nU = {
-        player: gU,
-        store: pU,
+      Gs = {
+        player: fs,
+        store: Bs,
         showcase: {
-          ...pU,
+          ...Bs,
           target: [0, 1.9, 0]
         }
-      };
+      }
+  },
+  36742: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Bs.d,
+      f: () => Gs,
+      h: () => Es
+    });
+    var fs = xs(1890),
+      Bs = xs(36745);
 
-    function NU(UU, uU) {
-      UU instanceof Promise ? UU.then(uU).catch((UU => {
-        console.error("Couldn't open the preview", UU)
-      })) : uU(UU)
+    function Gs(ss) {
+      var ds;
+      return {
+        ...Bs.d.store,
+        yaw: Bs.d.store.yaw + (null !== (ds = fs.d[ss].previewYaw) && void 0 !== ds ? ds : 0)
+      }
     }
-    class dU {
-      constructor(UU) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, NU(UU, (UU => {
-          this.closed ? UU.close() : (this.opened = UU, null !== this.size && UU.resize(this.size.width, this.size.height), null !== this.view && UU.show(this.view))
+
+    function Ys(ss, ds) {
+      ss instanceof Promise ? ss.then(ds).catch((ss => {
+        console.error("Couldn't open the preview", ss)
+      })) : ds(ss)
+    }
+    class Xs {
+      constructor(ss) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Ys(ss, (ss => {
+          this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(this.size.width, this.size.height), null !== this.view && ss.show(this.view))
         }))
       }
-      show(UU) {
-        var uU;
-        this.view = UU, null === (uU = this.opened) || void 0 === uU || uU.show(UU)
+      show(ss) {
+        var ds;
+        this.view = ss, null === (ds = this.opened) || void 0 === ds || ds.show(ss)
       }
-      resize(UU, uU) {
-        var FU;
+      resize(ss, ds) {
+        var xs;
         this.size = {
-          width: UU,
-          height: uU
-        }, null === (FU = this.opened) || void 0 === FU || FU.resize(UU, uU)
+          width: ss,
+          height: ds
+        }, null === (xs = this.opened) || void 0 === xs || xs.resize(ss, ds)
       }
       close() {
-        var UU;
-        this.closed = !0, null === (UU = this.opened) || void 0 === UU || UU.close(), this.opened = null
+        var ss;
+        this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
       }
     }
-    class AU {
-      constructor(UU) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(UU).then((UU => UU.ready)), NU(UU, (UU => {
-          this.closed ? UU.close() : (this.opened = UU, null !== this.size && UU.resize(...this.size))
+    class rs {
+      constructor(ss) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(ss).then((ss => ss.ready)), Ys(ss, (ss => {
+          this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(...this.size))
         }))
       }
       get dev() {
         return this.opened.dev
       }
       isReady() {
-        var UU, uU;
-        return null !== (UU = null === (uU = this.opened) || void 0 === uU ? void 0 : uU.isReady()) && void 0 !== UU && UU
+        var ss, ds;
+        return null !== (ss = null === (ds = this.opened) || void 0 === ds ? void 0 : ds.isReady()) && void 0 !== ss && ss
       }
-      setCosmetic(UU, uU) {
-        var FU;
-        null === (FU = this.opened) || void 0 === FU || FU.setCosmetic(UU, uU)
+      setCosmetic(ss, ds) {
+        var xs;
+        null === (xs = this.opened) || void 0 === xs || xs.setCosmetic(ss, ds)
       }
-      setNametag(UU) {
-        var uU;
-        null === (uU = this.opened) || void 0 === uU || uU.setNametag(UU)
+      setNametag(ss) {
+        var ds;
+        null === (ds = this.opened) || void 0 === ds || ds.setNametag(ss)
       }
-      playEmote(UU) {
-        var uU;
-        null === (uU = this.opened) || void 0 === uU || uU.playEmote(UU)
+      playEmote(ss) {
+        var ds;
+        null === (ds = this.opened) || void 0 === ds || ds.playEmote(ss)
       }
-      setOrbit(UU) {
-        var uU;
-        null === (uU = this.opened) || void 0 === uU || uU.setOrbit(UU)
+      setOrbit(ss) {
+        var ds;
+        null === (ds = this.opened) || void 0 === ds || ds.setOrbit(ss)
       }
       resetCamera() {
-        var UU;
-        null === (UU = this.opened) || void 0 === UU || UU.resetCamera()
+        var ss;
+        null === (ss = this.opened) || void 0 === ss || ss.resetCamera()
       }
-      async untilDrawn(UU) {
-        var uU;
-        await this.ready, await (null === (uU = this.opened) || void 0 === uU ? void 0 : uU.untilDrawn(UU))
+      async untilDrawn(ss) {
+        var ds;
+        await this.ready, await (null === (ds = this.opened) || void 0 === ds ? void 0 : ds.untilDrawn(ss))
       }
       resize() {
-        for (var UU, uU = arguments.length, FU = new Array(uU), tU = 0; tU < uU; tU++) FU[tU] = arguments[tU];
-        this.size = FU, null === (UU = this.opened) || void 0 === UU || UU.resize(...FU)
+        for (var ss, ds = arguments.length, xs = new Array(ds), fs = 0; fs < ds; fs++) xs[fs] = arguments[fs];
+        this.size = xs, null === (ss = this.opened) || void 0 === ss || ss.resize(...xs)
       }
       close() {
-        var UU;
-        this.closed = !0, null === (UU = this.opened) || void 0 === UU || UU.close(), this.opened = null
+        var ss;
+        this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
       }
     }
-    const oU = new class {
+    const Es = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(UU) {
-        this.host = UU
+      setHost(ss) {
+        this.host = ss
       }
-      setDefaultHost(UU) {
-        this.makeDefault = UU
+      setDefaultHost(ss) {
+        this.makeDefault = ss
       }
       current() {
         if (null === this.host) {
@@ -578,155 +537,158 @@ export const modules = {
         }
         return this.host
       }
-      openMob(UU) {
-        return new dU(this.current().openMob(UU))
+      openMob(ss) {
+        return new Xs(this.current().openMob(ss))
       }
-      openPet(UU) {
-        return new dU(this.current().openPet(UU))
+      openPet(ss) {
+        return new Xs(this.current().openPet(ss))
       }
-      openMobLineup(UU) {
-        return new dU(this.current().openMobLineup(UU))
+      openMobLineup(ss) {
+        return new Xs(this.current().openMobLineup(ss))
+      }
+      client() {
+        return this.current().client
       }
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(UU, uU) {
-        return new AU(this.current().openCharacter(UU, uU))
+      openCharacter(ss, ds) {
+        return new rs(this.current().openCharacter(ss, ds))
       }
     }
   },
-  36805: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => tU.e,
-      g: () => tU.h,
-      i: () => tU.i
+  36740: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => fs.e,
+      f: () => fs.f,
+      j: () => fs.h
     });
-    var tU = FU(36814);
-    class aU {
-      constructor(UU) {
-        this.load = UU, this.loaded = null, this.loading = null
+    var fs = xs(36742);
+    class Bs {
+      constructor(ss) {
+        this.load = ss, this.loaded = null, this.loading = null
       }
-      run(UU) {
-        return null !== this.loaded ? UU(this.loaded) : (this.loading ??= this.load().then((UU => (this.loaded = UU, UU)), (UU => {
-          throw this.loading = null, UU
-        })), this.loading.then(UU))
+      run(ss) {
+        return null !== this.loaded ? ss(this.loaded) : (this.loading ??= this.load().then((ss => (this.loaded = ss, ss)), (ss => {
+          throw this.loading = null, ss
+        })), this.loading.then(ss))
       }
     }
-    class gU {
+    class Gs {
       constructor() {
-        this.sharesCharacter = !0, this.mobScene = new aU((() => Promise.all([FU.e(92), FU.e(292), FU.e(291), FU.e(316), FU.e(123), FU.e(317), FU.e(96), FU.e(93), FU.e(97), FU.e(314), FU.e(94), FU.e(95), FU.e(324), FU.e(318), FU.e(323), FU.e(321), FU.e(313), FU.e(341), FU.e(288), FU.e(304), FU.e(319), FU.e(322), FU.e(99), FU.e(281), FU.e(122), FU.e(294), FU.e(224), FU.e(140), FU.e(98), FU.e(186)]).then((() => FU(44853))))), this.characterScene = new aU((() => Promise.all([FU.e(92), FU.e(292), FU.e(291), FU.e(316), FU.e(123), FU.e(317), FU.e(96), FU.e(93), FU.e(97), FU.e(314), FU.e(94), FU.e(95), FU.e(324), FU.e(318), FU.e(323), FU.e(321), FU.e(313), FU.e(341), FU.e(176), FU.e(288), FU.e(304), FU.e(319), FU.e(322), FU.e(99), FU.e(242), FU.e(281), FU.e(122), FU.e(294), FU.e(224), FU.e(140), FU.e(269), FU.e(98), FU.e(305), FU.e(184)]).then((() => FU(44934)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Bs((() => Promise.all([xs.e(92), xs.e(292), xs.e(291), xs.e(316), xs.e(123), xs.e(317), xs.e(96), xs.e(93), xs.e(97), xs.e(314), xs.e(94), xs.e(95), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(341), xs.e(288), xs.e(304), xs.e(319), xs.e(322), xs.e(99), xs.e(281), xs.e(122), xs.e(294), xs.e(224), xs.e(140), xs.e(98), xs.e(186)]).then((() => xs(44802))))), this.characterScene = new Bs((() => Promise.all([xs.e(92), xs.e(292), xs.e(291), xs.e(316), xs.e(123), xs.e(317), xs.e(96), xs.e(93), xs.e(97), xs.e(314), xs.e(94), xs.e(95), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(341), xs.e(176), xs.e(288), xs.e(304), xs.e(319), xs.e(322), xs.e(99), xs.e(242), xs.e(281), xs.e(122), xs.e(294), xs.e(224), xs.e(140), xs.e(269), xs.e(98), xs.e(305), xs.e(184)]).then((() => xs(44916)))))
       }
-      openMob(UU) {
-        return this.mobScene.run((uU => uU.openMobPreview(UU)))
+      openMob(ss) {
+        return this.mobScene.run((ds => ds.openMobPreview(ss)))
       }
-      openPet(UU) {
-        return this.mobScene.run((uU => uU.openPetPreview(UU)))
+      openPet(ss) {
+        return this.mobScene.run((ds => ds.openPetPreview(ss)))
       }
-      openMobLineup(UU) {
-        return this.mobScene.run((uU => uU.openMobLineupPreview(UU)))
+      openMobLineup(ss) {
+        return this.mobScene.run((ds => ds.openMobLineupPreview(ss)))
       }
-      openCharacter(UU, uU) {
-        return this.characterScene.run((FU => FU.openCharacterPreview(UU, uU)))
+      openCharacter(ss, ds) {
+        return this.characterScene.run((xs => xs.openCharacterPreview(ss, ds)))
       }
     }
-    tU.i.setDefaultHost((() => new gU))
+    fs.h.setDefaultHost((() => new Gs))
   },
-  39100: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => tU,
-      f: () => gU
+  38941: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs,
+      i: () => Gs
     });
-    const tU = 4e5,
-      aU = 2;
+    const fs = 4e5,
+      Bs = 2;
 
-    function gU(UU, uU, FU) {
-      let [gU, pU] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [UU, uU], nU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : tU, NU = Math.min(Number.isFinite(FU) && FU > 0 ? FU : 1, aU);
-      const dU = Math.max(0, gU, UU) * Math.max(0, pU, uU) * NU * NU;
-      return dU > nU && (NU *= Math.sqrt(nU / dU)), [Math.max(1, Math.floor(Math.max(0, UU) * NU)), Math.max(1, Math.floor(Math.max(0, uU) * NU))]
+    function Gs(ss, ds, xs) {
+      let [Gs, Ys] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ss, ds], Xs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : fs, rs = Math.min(Number.isFinite(xs) && xs > 0 ? xs : 1, Bs);
+      const Es = Math.max(0, Gs, ss) * Math.max(0, Ys, ds) * rs * rs;
+      return Es > Xs && (rs *= Math.sqrt(Xs / Es)), [Math.max(1, Math.floor(Math.max(0, ss) * rs)), Math.max(1, Math.floor(Math.max(0, ds) * rs))]
     }
   },
-  39097: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => eU,
-      g: () => AU,
-      h: () => KU,
-      i: () => oU,
-      j: () => bU,
-      m: () => xU,
-      p: () => LU,
-      s: () => WU
+  38935: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Fs,
+      g: () => qs,
+      h: () => ws,
+      i: () => Ns,
+      j: () => is,
+      k: () => Ls,
+      o: () => Vs,
+      q: () => Ks
     });
-    const tU = 30,
-      aU = 4;
-    let gU = 0,
-      pU = !1,
-      nU = !1,
-      NU = Number.NEGATIVE_INFINITY,
-      dU = [];
+    const fs = 30,
+      Bs = 4;
+    let Gs = 0,
+      Ys = !1,
+      Xs = !1,
+      rs = Number.NEGATIVE_INFINITY,
+      Es = [];
 
-    function AU() {
-      0 === gU && (pU = !1, nU = !1), gU++;
-      let UU = !1;
+    function qs() {
+      0 === Gs && (Ys = !1, Xs = !1), Gs++;
+      let ss = !1;
       return () => {
-        UU || (UU = !0, gU--)
+        ss || (ss = !0, Gs--)
       }
     }
 
-    function oU(UU) {
-      UU && (nU = !0)
+    function Ns(ss) {
+      ss && (Xs = !0)
     }
 
-    function WU() {
-      return nU
+    function Ks() {
+      return Xs
     }
 
-    function KU(UU) {
-      pU = UU
+    function ws(ss) {
+      Ys = ss
     }
 
-    function xU() {
-      return gU > 0
+    function Ls() {
+      return Gs > 0
     }
 
-    function LU(UU) {
-      return !(gU > 0 && (pU || UU - NU < 1e3 / tU - aU)) && (NU = UU, !0)
+    function Vs(ss) {
+      return !(Gs > 0 && (Ys || ss - rs < 1e3 / fs - Bs)) && (rs = ss, !0)
     }
 
-    function eU(UU) {
-      return dU.push(UU), () => {
-        dU = dU.filter((uU => uU !== UU))
+    function Fs(ss) {
+      return Es.push(ss), () => {
+        Es = Es.filter((ds => ds !== ss))
       }
     }
 
-    function bU() {
-      if (0 === dU.length) return;
-      const UU = dU;
-      dU = [];
-      for (const FU of UU) try {
-        FU()
-      } catch (uU) {
-        console.warn("[bloxd-previews] an after-draw callback threw", uU)
+    function is() {
+      if (0 === Es.length) return;
+      const ss = Es;
+      Es = [];
+      for (const xs of ss) try {
+        xs()
+      } catch (ds) {
+        console.warn("[bloxd-previews] an after-draw callback threw", ds)
       }
     }
   },
-  39446: (UU, uU, FU) => {
-    function tU(UU) {
-      return "fetch" === UU || "timeout" === UU || "integrity" === UU ? "download" : "browser"
+  39299: (ss, ds, xs) => {
+    function fs(ss) {
+      return "fetch" === ss || "timeout" === ss || "integrity" === ss ? "download" : "browser"
     }
-    FU.d(uU, {
-      b: () => aU,
-      d: () => NU,
-      e: () => AU,
-      g: () => nU,
-      k: () => pU,
-      n: () => dU,
-      q: () => tU,
-      t: () => gU
+    xs.d(ds, {
+      d: () => Bs,
+      f: () => rs,
+      h: () => qs,
+      k: () => Xs,
+      l: () => Ys,
+      m: () => Es,
+      n: () => fs,
+      p: () => Gs
     });
-    const aU = "https://discord.gg/playbloxd";
+    const Bs = "https://discord.gg/playbloxd";
 
-    function gU(UU, uU) {
-      return "download" === UU ? {
+    function Gs(ss, ds) {
+      return "download" === ss ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -734,18 +696,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === UU || "noContext" === UU || "graphicsLost" === UU ? {
+      } : "memory" === ss || "noContext" === ss || "graphicsLost" === ss ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${UU}Title`,
-        help: `wasmUnsupported:${UU}Help${uU?"App":""}`,
+        title: `wasmUnsupported:${ss}Title`,
+        help: `wasmUnsupported:${ss}Help${ds?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: uU ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: uU ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === UU ? "noWebAssemblyHelp" : "help"),
+        title: ds ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: ds ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === ss ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -753,17 +715,17 @@ export const modules = {
       }
     }
 
-    function pU(UU, uU) {
+    function Ys(ss, ds) {
       return {
-        ...gU(UU, uU),
-        help: uU ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${UU}StillHelp`
+        ...Gs(ss, ds),
+        help: ds ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${ss}StillHelp`
       }
     }
 
-    function nU(UU) {
+    function Xs(ss) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${UU}Title`,
+        title: `wasmUnsupported:${ss}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -772,21 +734,21 @@ export const modules = {
       }
     }
 
-    function NU(UU, uU) {
+    function rs(ss, ds) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: uU ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: ds ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: UU.code
+          code: ss.code
         },
-        discordLink: uU,
+        discordLink: ds,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function dU() {
+    function Es() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -798,42 +760,42 @@ export const modules = {
       }
     }
 
-    function AU(UU, uU, FU) {
+    function qs(ss, ds, xs) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: FU ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: xs ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: UU.reason
+          reason: ss.reason
         },
-        discordLink: null === UU.name,
-        confirm: uU ? "general:reconnect" : UU.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === ss.name,
+        confirm: ds ? "general:reconnect" : ss.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   },
-  39243: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => aU
+  39095: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Bs
     });
-    const tU = {
-      wait: function(UU) {
-        return new Promise((uU => {
-          setTimeout(uU, UU)
+    const fs = {
+      wait: function(ss) {
+        return new Promise((ds => {
+          setTimeout(ds, ss)
         }))
       },
       stallMs: 2e4
     };
-    class aU {
-      constructor(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : tU;
-        this.url = UU, this.options = uU, this.timing = FU, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = UU
+    class Bs {
+      constructor(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fs;
+        this.url = ss, this.options = ds, this.timing = xs, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ss
       }
       ready() {
         if (null === this.fetched) {
-          const UU = new AbortController;
-          this.fetchAbort = UU, this.fetched = this.fetchWithRetries(UU.signal).then((uU => (this.fetchAbort === UU && (this.fetchAbort = null), uU)))
+          const ss = new AbortController;
+          this.fetchAbort = ss, this.fetched = this.fetchWithRetries(ss.signal).then((ds => (this.fetchAbort === ss && (this.fetchAbort = null), ds)))
         }
         return this.fetched
       }
@@ -849,51 +811,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(UU) {
-        for (let uU = 0;; uU++) {
-          const FU = new URL(this.url);
-          if (uU > 0 && FU.searchParams.set("cache-bust", `${Date.now()}-${uU}`), await this.fetchWhole(FU, UU)) return this.scriptUrl = FU, !0;
-          if (uU >= 3 || UU.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** uU), UU.aborted) return !1
+      async fetchWithRetries(ss) {
+        for (let ds = 0;; ds++) {
+          const xs = new URL(this.url);
+          if (ds > 0 && xs.searchParams.set("cache-bust", `${Date.now()}-${ds}`), await this.fetchWhole(xs, ss)) return this.scriptUrl = xs, !0;
+          if (ds >= 3 || ss.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** ds), ss.aborted) return !1
         }
       }
-      async fetchWhole(UU, uU) {
-        const FU = new AbortController;
-        let tU;
-        const aU = () => {
-            clearTimeout(tU), tU = setTimeout((() => {
-              FU.abort()
+      async fetchWhole(ss, ds) {
+        const xs = new AbortController;
+        let fs;
+        const Bs = () => {
+            clearTimeout(fs), fs = setTimeout((() => {
+              xs.abort()
             }), this.timing.stallMs)
           },
-          gU = () => {
-            FU.abort()
+          Gs = () => {
+            xs.abort()
           };
-        uU.addEventListener("abort", gU, {
+        ds.addEventListener("abort", Gs, {
           once: !0
-        }), aU();
+        }), Bs();
         try {
-          var pU;
-          const uU = await fetch(UU, {
-            signal: FU.signal
+          var Ys;
+          const ds = await fetch(ss, {
+            signal: xs.signal
           });
-          if (!uU.ok) return !1;
-          const tU = null === (pU = uU.body) || void 0 === pU ? void 0 : pU.getReader();
-          if (!tU) return !1;
+          if (!ds.ok) return !1;
+          const fs = null === (Ys = ds.body) || void 0 === Ys ? void 0 : Ys.getReader();
+          if (!fs) return !1;
           for (;;) {
             const {
-              done: UU
-            } = await tU.read();
-            if (UU) return !0;
-            aU()
+              done: ss
+            } = await fs.read();
+            if (ss) return !0;
+            Bs()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(tU), uU.removeEventListener("abort", gU)
+          clearTimeout(fs), ds.removeEventListener("abort", Gs)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,75 +1,75 @@
 export const id = 22;
 export const ids = [22];
 export const modules = {
-  36733: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => gU
+  36659: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs
     });
-    var tU = FU(6046),
-      aU = FU(6053);
+    var fs = xs(5946),
+      Bs = xs(5948);
 
-    function gU(UU) {
+    function Gs(ss) {
       let {
-        children: uU,
-        showing: FU,
-        globallyUniqueKey: gU,
-        alwaysMountChildren: pU = !1,
-        doGameplayStartStopOnShow: nU = !0,
-        keepsMovement: NU = !1
-      } = UU;
-      return (0, aU.d)(!0, FU, gU, NU), (0, tU.b)(nU, FU), FU || pU ? uU : null
+        children: ds,
+        showing: xs,
+        globallyUniqueKey: Gs,
+        alwaysMountChildren: Ys = !1,
+        doGameplayStartStopOnShow: Xs = !0,
+        keepsMovement: rs = !1
+      } = ss;
+      return (0, Bs.c)(!0, xs, Gs, rs), (0, fs.d)(Xs, xs), xs || Ys ? ds : null
     }
   },
-  39982: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => pU,
-      g: () => aU,
-      j: () => gU
+  39838: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ys,
+      d: () => Bs,
+      f: () => Gs
     });
-    var tU = FU(55);
+    var fs = xs(66);
 
-    function aU(UU) {
-      return nU(UU, NU)
+    function Bs(ss) {
+      return Xs(ss, rs)
     }
 
-    function gU(UU) {
-      return nU(UU, dU)
+    function Gs(ss) {
+      return Xs(ss, Es)
     }
 
-    function pU(UU) {
-      return `${Math.floor(UU/60)}:${String(UU%60).padStart(2,"0")}`
+    function Ys(ss) {
+      return `${Math.floor(ss/60)}:${String(ss%60).padStart(2,"0")}`
     }
 
-    function nU(UU, uU) {
-      const [, FU] = (0, tU.useState)(null);
-      return (0, tU.useEffect)((() => {
-        if (0 === UU) return;
-        const tU = window.setInterval((() => {
-          const tU = uU(UU);
-          FU((uU => (null === uU || void 0 === uU ? void 0 : uU.endsAt) === UU && uU.value === tU ? uU : {
-            endsAt: UU,
-            value: tU
+    function Xs(ss, ds) {
+      const [, xs] = (0, fs.useState)(null);
+      return (0, fs.useEffect)((() => {
+        if (0 === ss) return;
+        const fs = window.setInterval((() => {
+          const fs = ds(ss);
+          xs((ds => (null === ds || void 0 === ds ? void 0 : ds.endsAt) === ss && ds.value === fs ? ds : {
+            endsAt: ss,
+            value: fs
           }))
         }), 250);
         return () => {
-          window.clearInterval(tU)
+          window.clearInterval(fs)
         }
-      }), [UU, uU]), uU(UU)
+      }), [ss, ds]), ds(ss)
     }
 
-    function NU(UU) {
-      return (UU - performance.now()) / 1e3
+    function rs(ss) {
+      return (ss - performance.now()) / 1e3
     }
 
-    function dU(UU) {
-      return Math.max(0, Math.ceil(NU(UU)))
+    function Es(ss) {
+      return Math.max(0, Math.ceil(rs(ss)))
     }
   },
-  40031: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => aU
+  39872: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Bs
     });
-    const tU = [{
+    const fs = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -86,178 +86,178 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function aU(UU, uU, FU) {
-      const aU = Math.abs(UU - uU),
-        gU = Date.now() - FU;
-      for (const pU of tU)
-        if (UU < pU.maxDist) return aU >= pU.hardUpdateDist || gU > pU.timeBetweenSoftChecks && aU >= pU.softUpdateDist;
+    function Bs(ss, ds, xs) {
+      const Bs = Math.abs(ss - ds),
+        Gs = Date.now() - xs;
+      for (const Ys of fs)
+        if (ss < Ys.maxDist) return Bs >= Ys.hardUpdateDist || Gs > Ys.timeBetweenSoftChecks && Bs >= Ys.softUpdateDist;
       return !1
     }
   },
-  41856: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => NU,
-      e: () => pU,
-      g: () => nU,
-      j: () => dU,
-      m: () => oU,
-      p: () => WU,
-      t: () => AU
+  41798: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => rs,
+      e: () => Ys,
+      h: () => Xs,
+      l: () => Es,
+      n: () => Ns,
+      o: () => Ks,
+      q: () => qs
     });
-    const tU = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      aU = [0, 1, 2, 0, 2, 3],
-      gU = [4, 5];
+    const fs = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      Bs = [0, 1, 2, 0, 2, 3],
+      Gs = [4, 5];
 
-    function pU(UU, uU, FU, tU, aU) {
-      for (let pU = 0; pU < 6; pU++) gU.includes(pU) === aU && KU(UU, uU, FU, tU, pU)
+    function Ys(ss, ds, xs, fs, Bs) {
+      for (let Ys = 0; Ys < 6; Ys++) Gs.includes(Ys) === Bs && ws(ss, ds, xs, fs, Ys)
     }
 
-    function nU(UU, uU, FU, tU) {
-      for (let aU = 0; aU < 6; aU++) KU(UU, uU, FU, tU, aU)
+    function Xs(ss, ds, xs, fs) {
+      for (let Bs = 0; Bs < 6; Bs++) ws(ss, ds, xs, fs, Bs)
     }
 
-    function NU(UU, uU, FU, tU, aU) {
-      for (let gU = 0; gU < 3; gU++) {
-        const [pU, NU] = [(gU + 1) % 3, (gU + 2) % 3];
-        for (const dU of [-1, 1])
-          for (const AU of [-1, 1]) {
-            const oU = [FU[0], FU[1], FU[2]];
-            oU[pU] += dU * tU[pU] / 2, oU[NU] += AU * tU[NU] / 2;
-            const WU = [aU, aU, aU];
-            WU[gU] = tU[gU] + aU, nU(UU, uU, oU, WU)
+    function rs(ss, ds, xs, fs, Bs) {
+      for (let Gs = 0; Gs < 3; Gs++) {
+        const [Ys, rs] = [(Gs + 1) % 3, (Gs + 2) % 3];
+        for (const Es of [-1, 1])
+          for (const qs of [-1, 1]) {
+            const Ns = [xs[0], xs[1], xs[2]];
+            Ns[Ys] += Es * fs[Ys] / 2, Ns[rs] += qs * fs[rs] / 2;
+            const Ks = [Bs, Bs, Bs];
+            Ks[Gs] = fs[Gs] + Bs, Xs(ss, ds, Ns, Ks)
           }
       }
     }
 
-    function dU(UU, uU, FU, gU, pU) {
-      for (let nU = 0; nU < 6; nU++)
-        for (const NU of [0, 1]) {
-          const [dU, AU, oU] = [NU + 2, NU + 1, (NU + 3) % 4], WU = UU.length / 3;
-          for (const [uU, aU] of [
-              [NU, AU],
-              [dU, AU],
-              [dU, oU],
-              [NU, oU]
+    function Es(ss, ds, xs, Gs, Ys) {
+      for (let Xs = 0; Xs < 6; Xs++)
+        for (const rs of [0, 1]) {
+          const [Es, qs, Ns] = [rs + 2, rs + 1, (rs + 3) % 4], Ks = ss.length / 3;
+          for (const [ds, Bs] of [
+              [rs, qs],
+              [Es, qs],
+              [Es, Ns],
+              [rs, Ns]
             ])
-            for (let NU = 0; NU < 3; NU++) {
-              const dU = tU[3 * (4 * nU + uU) + NU],
-                AU = tU[3 * (4 * nU + aU) + NU];
-              UU.push((dU + (AU - dU) * pU) * gU / 2 + FU[NU])
+            for (let rs = 0; rs < 3; rs++) {
+              const Es = fs[3 * (4 * Xs + ds) + rs],
+                qs = fs[3 * (4 * Xs + Bs) + rs];
+              ss.push((Es + (qs - Es) * Ys) * Gs / 2 + xs[rs])
             }
-          for (const UU of aU) uU.push(WU + UU)
+          for (const ss of Bs) ds.push(Ks + ss)
         }
     }
 
-    function AU(UU, uU, FU) {
-      const tU = [uU[0] - UU[0], uU[1] - UU[1], uU[2] - UU[2]],
-        aU = [(UU[0] + uU[0]) / 2, (UU[1] + uU[1]) / 2, (UU[2] + uU[2]) / 2],
-        gU = [];
-      for (let pU = 0; pU < 3; pU++) {
-        const nU = (pU + 1) % 3,
-          NU = (pU + 2) % 3;
-        for (const dU of [UU[nU], uU[nU]])
-          for (const AU of [UU[NU], uU[NU]]) {
-            const UU = [0, 0, 0],
-              uU = [FU, FU, FU];
-            UU[pU] = aU[pU], uU[pU] = tU[pU] + FU, UU[nU] = dU, UU[NU] = AU, gU.push([UU, uU])
+    function qs(ss, ds, xs) {
+      const fs = [ds[0] - ss[0], ds[1] - ss[1], ds[2] - ss[2]],
+        Bs = [(ss[0] + ds[0]) / 2, (ss[1] + ds[1]) / 2, (ss[2] + ds[2]) / 2],
+        Gs = [];
+      for (let Ys = 0; Ys < 3; Ys++) {
+        const Xs = (Ys + 1) % 3,
+          rs = (Ys + 2) % 3;
+        for (const Es of [ss[Xs], ds[Xs]])
+          for (const qs of [ss[rs], ds[rs]]) {
+            const ss = [0, 0, 0],
+              ds = [xs, xs, xs];
+            ss[Ys] = Bs[Ys], ds[Ys] = fs[Ys] + xs, ss[Xs] = Es, ss[rs] = qs, Gs.push([ss, ds])
           }
       }
-      return gU
+      return Gs
     }
 
-    function oU(UU, uU, FU) {
-      const tU = uU[0][0],
-        aU = [],
-        gU = [];
-      for (const [pU, NU] of uU) nU(aU, gU, [pU[0] - tU[0], pU[1] - tU[1], pU[2] - tU[2]], NU);
-      return UU.createGameMesh({
-        positions: aU,
-        indices: gU
-      }, FU, tU)
+    function Ns(ss, ds, xs) {
+      const fs = ds[0][0],
+        Bs = [],
+        Gs = [];
+      for (const [Ys, rs] of ds) Xs(Bs, Gs, [Ys[0] - fs[0], Ys[1] - fs[1], Ys[2] - fs[2]], rs);
+      return ss.createGameMesh({
+        positions: Bs,
+        indices: Gs
+      }, xs, fs)
     }
 
-    function WU(UU, uU, FU, tU) {
-      const aU = [],
-        gU = [];
-      for (const [pU, NU, dU, AU, oU, WU] of uU) nU(aU, gU, [AU + .5, oU + .5, WU + .5], [pU, NU, dU]);
-      return UU.createGameMesh({
-        positions: aU,
-        indices: gU
-      }, FU, tU)
+    function Ks(ss, ds, xs, fs) {
+      const Bs = [],
+        Gs = [];
+      for (const [Ys, rs, Es, qs, Ns, Ks] of ds) Xs(Bs, Gs, [qs + .5, Ns + .5, Ks + .5], [Ys, rs, Es]);
+      return ss.createGameMesh({
+        positions: Bs,
+        indices: Gs
+      }, xs, fs)
     }
 
-    function KU(UU, uU, FU, gU, pU) {
-      let [nU, NU, dU] = FU, [AU, oU, WU] = gU;
-      const KU = UU.length / 3;
-      for (let aU = 4 * pU; aU < 4 * pU + 4; aU++) UU.push(tU[3 * aU] * AU / 2 + nU, tU[3 * aU + 1] * oU / 2 + NU, tU[3 * aU + 2] * WU / 2 + dU);
-      for (const tU of aU) uU.push(KU + tU)
-    }
-  },
-  41809: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => pU,
-      g: () => nU
-    });
-    var tU = FU(384),
-      aU = FU(36762),
-      gU = FU(5294);
-
-    function pU(UU) {
-      const uU = (0, gU.c)(UU);
-      return (0, tU.ac)(UU, void 0 === uU ? void 0 : (0, aU.displayNameOf)(uU))
-    }
-
-    function nU(UU, uU) {
-      return UU(pU(uU))
+    function ws(ss, ds, xs, Gs, Ys) {
+      let [Xs, rs, Es] = xs, [qs, Ns, Ks] = Gs;
+      const ws = ss.length / 3;
+      for (let Bs = 4 * Ys; Bs < 4 * Ys + 4; Bs++) ss.push(fs[3 * Bs] * qs / 2 + Xs, fs[3 * Bs + 1] * Ns / 2 + rs, fs[3 * Bs + 2] * Ks / 2 + Es);
+      for (const fs of Bs) ds.push(ws + fs)
     }
   },
-  41812: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU,
-      g: () => nU,
-      i: () => pU
+  41754: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys,
+      h: () => Xs
     });
-    var tU = FU(913);
-    const aU = "(max-height: 420px), (max-width: 650px)";
+    var fs = xs(456),
+      Bs = xs(36692),
+      Gs = xs(5161);
 
-    function gU() {
-      return (0, tU.d)(aU)
+    function Ys(ss) {
+      const ds = (0, Gs.b)(ss);
+      return (0, fs.vc)(ss, void 0 === ds ? void 0 : (0, Bs.displayNameOf)(ds))
     }
 
-    function pU(UU) {
-      return (0, tU.i)(aU, UU)
-    }
-
-    function nU() {
-      return (0, tU.h)(aU)
+    function Xs(ss, ds) {
+      return ss(Ys(ds))
     }
   },
-  41820: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => pU,
-      i: () => gU
+  41760: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Gs,
+      d: () => Xs,
+      f: () => Ys
     });
-    const tU = new WeakMap;
+    var fs = xs(1201);
+    const Bs = "(max-height: 420px), (max-width: 650px)";
 
-    function aU(UU) {
-      let uU = tU.get(UU);
-      return uU || (uU = {
-        hidden: UU.hidden,
+    function Gs() {
+      return (0, fs.e)(Bs)
+    }
+
+    function Ys(ss) {
+      return (0, fs.h)(Bs, ss)
+    }
+
+    function Xs() {
+      return (0, fs.g)(Bs)
+    }
+  },
+  41767: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ys,
+      g: () => Gs
+    });
+    const fs = new WeakMap;
+
+    function Bs(ss) {
+      let ds = fs.get(ss);
+      return ds || (ds = {
+        hidden: ss.hidden,
         x: NaN,
         y: NaN
-      }, tU.set(UU, uU)), uU
+      }, fs.set(ss, ds)), ds
     }
 
-    function gU(UU, uU) {
-      const FU = aU(UU);
-      FU.hidden !== uU && (FU.hidden = uU, UU.hidden = uU)
+    function Gs(ss, ds) {
+      const xs = Bs(ss);
+      xs.hidden !== ds && (xs.hidden = ds, ss.hidden = ds)
     }
 
-    function pU(UU, uU, FU) {
-      const tU = aU(UU);
-      tU.x === uU && tU.y === FU || (tU.x = uU, tU.y = FU, UU.style.translate = `${uU}vw ${FU}vh`)
+    function Ys(ss, ds, xs) {
+      const fs = Bs(ss);
+      fs.x === ds && fs.y === xs || (fs.x = ds, fs.y = xs, ss.style.translate = `${ds}vw ${xs}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

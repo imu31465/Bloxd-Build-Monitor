@@ -1382,6 +1382,11 @@
   width: 1.4em
 }
 
+.GreenvilleBoardChip .GreenvilleBoardChipFull {
+  color: #cfcfcf;
+  font-weight: 800
+}
+
 .GreenvilleBoardChip.Short {
   border-color: #fc6464;
   color: #ff8a80
@@ -4549,5 +4554,63 @@ html[data-app-covered] .WholeAppWrapper .GreenvilleNavMap .GreenvilleNavMapPlan 
 
   to {
     translate: 0 0
+  }
+}
+
+.GreenvilleLightningFlash {
+  background: #f2f2f2;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  position: fixed;
+  z-index: 1
+}
+
+.GreenvilleWeatherChip {
+  --greenville-weather-icon: #fff;
+  align-items: center;
+  background: rgba(26, 31, 46, .9);
+  border: 1px solid #0f0f0f;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex: 0 0 auto;
+  gap: max(.4rem, 4px);
+  height: calc(2.5rem + 2px);
+  padding: 0 max(.6rem, 5px);
+  pointer-events: none;
+  white-space: nowrap
+}
+
+.GreenvilleWeatherChip.Rain {
+  --greenville-weather-icon: #85baff
+}
+
+.GreenvilleWeatherChip.Storm {
+  --greenville-weather-icon: #fcd373
+}
+
+.GreenvilleWeatherChip.Fog {
+  --greenville-weather-icon: #cfcfcf
+}
+
+.GreenvilleWeatherChip .GreenvilleWeatherChipIcon {
+  color: var(--greenville-weather-icon);
+  flex: none;
+  font-size: max(1.3rem, 14px)
+}
+
+.GreenvilleWeatherChip .GreenvilleWeatherChipPerk {
+  font-feature-settings: "tnum";
+  color: #ffb914;
+  font-size: max(1rem, 11px);
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  line-height: 1
+}
+
+@media(max-height:420px), (max-width:650px) {
+  .GreenvilleWeatherChip .GreenvilleWeatherChipPerk {
+    display: none
   }
 }

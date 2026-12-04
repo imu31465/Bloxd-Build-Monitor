@@ -1,127 +1,127 @@
 export const id = 289;
 export const ids = [289, 295, 299];
 export const modules = {
-  44008: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => pU,
-      e: () => nU
+  43957: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys,
+      h: () => Xs
     });
-    var tU = FU(42047),
-      aU = FU(43795),
-      gU = FU(43972),
-      pU = {};
-    class nU {
-      constructor(UU) {
-        this.attachedToElement = !1, this.attached = {}, this.camera = UU, this.checkInputs = () => {}
+    var fs = xs(42004),
+      Bs = xs(43740),
+      Gs = xs(43928),
+      Ys = {};
+    class Xs {
+      constructor(ss) {
+        this.attachedToElement = !1, this.attached = {}, this.camera = ss, this.checkInputs = () => {}
       }
-      add(UU) {
-        const uU = UU.getSimpleName();
-        this.attached[uU] ? tU.c.Warn("camera input of type " + uU + " already exists on camera") : (this.attached[uU] = UU, UU.camera = this.camera, UU.checkInputs && (this.checkInputs = this._addCheckInputs(UU.checkInputs.bind(UU))), this.attachedToElement && UU.attachControl(this.noPreventDefault))
+      add(ss) {
+        const ds = ss.getSimpleName();
+        this.attached[ds] ? fs.d.Warn("camera input of type " + ds + " already exists on camera") : (this.attached[ds] = ss, ss.camera = this.camera, ss.checkInputs && (this.checkInputs = this._addCheckInputs(ss.checkInputs.bind(ss))), this.attachedToElement && ss.attachControl(this.noPreventDefault))
       }
-      remove(UU) {
-        for (const uU in this.attached) {
-          const FU = this.attached[uU];
-          if (FU === UU) return FU.detachControl(), FU.camera = null, delete this.attached[uU], void this.rebuildInputCheck()
+      remove(ss) {
+        for (const ds in this.attached) {
+          const xs = this.attached[ds];
+          if (xs === ss) return xs.detachControl(), xs.camera = null, delete this.attached[ds], void this.rebuildInputCheck()
         }
       }
-      removeByType(UU) {
-        for (const uU in this.attached) {
-          const FU = this.attached[uU];
-          FU.getClassName() === UU && (FU.detachControl(), FU.camera = null, delete this.attached[uU], this.rebuildInputCheck())
+      removeByType(ss) {
+        for (const ds in this.attached) {
+          const xs = this.attached[ds];
+          xs.getClassName() === ss && (xs.detachControl(), xs.camera = null, delete this.attached[ds], this.rebuildInputCheck())
         }
       }
-      _addCheckInputs(UU) {
-        const uU = this.checkInputs;
+      _addCheckInputs(ss) {
+        const ds = this.checkInputs;
         return () => {
-          uU(), UU()
+          ds(), ss()
         }
       }
-      attachInput(UU) {
-        this.attachedToElement && UU.attachControl(this.noPreventDefault)
+      attachInput(ss) {
+        this.attachedToElement && ss.attachControl(this.noPreventDefault)
       }
       attachElement() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (!this.attachedToElement) {
-          UU = !gU.d.ForceAttachControlToAlwaysPreventDefault && UU, this.attachedToElement = !0, this.noPreventDefault = UU;
-          for (const uU in this.attached) this.attached[uU].attachControl(UU)
+          ss = !Gs.b.ForceAttachControlToAlwaysPreventDefault && ss, this.attachedToElement = !0, this.noPreventDefault = ss;
+          for (const ds in this.attached) this.attached[ds].attachControl(ss)
         }
       }
       detachElement() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        for (const uU in this.attached) this.attached[uU].detachControl(), UU && (this.attached[uU].camera = null);
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        for (const ds in this.attached) this.attached[ds].detachControl(), ss && (this.attached[ds].camera = null);
         this.attachedToElement = !1
       }
       rebuildInputCheck() {
         this.checkInputs = () => {};
-        for (const UU in this.attached) {
-          const uU = this.attached[UU];
-          uU.checkInputs && (this.checkInputs = this._addCheckInputs(uU.checkInputs.bind(uU)))
+        for (const ss in this.attached) {
+          const ds = this.attached[ss];
+          ds.checkInputs && (this.checkInputs = this._addCheckInputs(ds.checkInputs.bind(ds)))
         }
       }
       clear() {
         this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
       }
-      serialize(UU) {
-        const uU = {};
-        for (const FU in this.attached) {
-          const UU = this.attached[FU],
-            tU = aU.b.Serialize(UU);
-          uU[UU.getClassName()] = tU
+      serialize(ss) {
+        const ds = {};
+        for (const xs in this.attached) {
+          const ss = this.attached[xs],
+            fs = Bs.b.Serialize(ss);
+          ds[ss.getClassName()] = fs
         }
-        UU.inputsmgr = uU
+        ss.inputsmgr = ds
       }
-      parse(UU) {
-        const uU = UU.inputsmgr;
-        if (uU) {
+      parse(ss) {
+        const ds = ss.inputsmgr;
+        if (ds) {
           this.clear();
-          for (const UU in uU) {
-            const FU = pU[UU];
-            if (FU) {
-              const tU = uU[UU],
-                gU = aU.b.Parse((() => new FU), tU, null);
-              this.add(gU)
+          for (const ss in ds) {
+            const xs = Ys[ss];
+            if (xs) {
+              const fs = ds[ss],
+                Gs = Bs.b.Parse((() => new xs), fs, null);
+              this.add(Gs)
             }
           }
         } else
-          for (const FU in this.attached) {
-            const uU = pU[this.attached[FU].getClassName()];
-            if (uU) {
-              const tU = aU.b.Parse((() => new uU), UU, null);
-              this.remove(this.attached[FU]), this.add(tU)
+          for (const xs in this.attached) {
+            const ds = Ys[this.attached[xs].getClassName()];
+            if (ds) {
+              const fs = Bs.b.Parse((() => new ds), ss, null);
+              this.remove(this.attached[xs]), this.add(fs)
             }
           }
       }
     }
   },
-  44014: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => tU.c
+  43965: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs.b
     });
-    var tU = FU(44019);
-    (0, tU.e)()
+    var fs = xs(43970);
+    (0, fs.c)()
   },
-  44019: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => AU,
-      e: () => WU
+  43970: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => qs,
+      c: () => Ks
     });
-    var tU = FU(43768),
-      aU = FU(43775),
-      gU = FU(40401),
-      pU = FU(40516),
-      nU = FU(44027),
-      NU = FU(43979),
-      dU = FU(40440);
-    let AU = (() => {
-        var UU;
-        let uU, FU, NU = nU.c,
-          dU = [],
-          AU = [],
-          oU = [],
-          WU = [];
-        return UU = class extends NU {
-          constructor(UU, uU, FU, aU) {
-            super(UU, FU, aU), this.groundColor = (0, tU.l)(this, dU, new pU.c(0, 0, 0)), this.direction = ((0, tU.l)(this, AU), (0, tU.l)(this, oU, void 0)), (0, tU.l)(this, WU), this.direction = uU || gU.p.Up()
+    var fs = xs(43720),
+      Bs = xs(43723),
+      Gs = xs(40273),
+      Ys = xs(40390),
+      Xs = xs(43974),
+      rs = xs(43930),
+      Es = xs(40317);
+    let qs = (() => {
+        var ss;
+        let ds, xs, rs = Xs.e,
+          Es = [],
+          qs = [],
+          Ns = [],
+          Ks = [];
+        return ss = class extends rs {
+          constructor(ss, ds, xs, Bs) {
+            super(ss, xs, Bs), this.groundColor = (0, fs.l)(this, Es, new Ys.c(0, 0, 0)), this.direction = ((0, fs.l)(this, qs), (0, fs.l)(this, Ns, void 0)), (0, fs.l)(this, Ks), this.direction = ds || Gs.o.Up()
           }
           _buildUniformLayout() {
             this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
@@ -129,499 +129,499 @@ export const modules = {
           getClassName() {
             return "HemisphericLight"
           }
-          setDirectionToTarget(UU) {
-            return this.direction = gU.p.Normalize(UU.subtract(gU.p.Zero())), this.direction
+          setDirectionToTarget(ss) {
+            return this.direction = Gs.o.Normalize(ss.subtract(Gs.o.Zero())), this.direction
           }
           getShadowGenerator() {
             return null
           }
-          transferToEffect(UU, uU) {
-            const FU = gU.p.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", FU.x, FU.y, FU.z, 0, uU), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), uU), this
+          transferToEffect(ss, ds) {
+            const xs = Gs.o.Normalize(this.direction);
+            return this._uniformBuffer.updateFloat4("vLightData", xs.x, xs.y, xs.z, 0, ds), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), ds), this
           }
-          transferToNodeMaterialEffect(UU, uU) {
-            const FU = gU.p.Normalize(this.direction);
-            return UU.setFloat3(uU, FU.x, FU.y, FU.z), this
+          transferToNodeMaterialEffect(ss, ds) {
+            const xs = Gs.o.Normalize(this.direction);
+            return ss.setFloat3(ds, xs.x, xs.y, xs.z), this
           }
           computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = gU.e.Identity()), this._worldMatrix
+            return this._worldMatrix || (this._worldMatrix = Gs.d.Identity()), this._worldMatrix
           }
           getTypeID() {
-            return nU.c.LIGHTTYPEID_HEMISPHERICLIGHT
+            return Xs.e.LIGHTTYPEID_HEMISPHERICLIGHT
           }
-          prepareLightSpecificDefines(UU, uU) {
-            UU["HEMILIGHT" + uU] = !0
+          prepareLightSpecificDefines(ss, ds) {
+            ss["HEMILIGHT" + ds] = !0
           }
         }, (() => {
-          const gU = "function" === typeof Symbol && Symbol.metadata ? Object.create(NU[Symbol.metadata] ?? null) : void 0;
-          uU = [(0, aU.m)()], FU = [(0, aU.I)()], (0, tU.j)(null, null, uU, {
+          const Gs = "function" === typeof Symbol && Symbol.metadata ? Object.create(rs[Symbol.metadata] ?? null) : void 0;
+          ds = [(0, Bs.p)()], xs = [(0, Bs.H)()], (0, fs.h)(null, null, ds, {
             kind: "field",
             name: "groundColor",
             static: !1,
             private: !1,
             access: {
-              has: UU => "groundColor" in UU,
-              get: UU => UU.groundColor,
-              set: (UU, uU) => {
-                UU.groundColor = uU
+              has: ss => "groundColor" in ss,
+              get: ss => ss.groundColor,
+              set: (ss, ds) => {
+                ss.groundColor = ds
               }
             },
-            metadata: gU
-          }, dU, AU), (0, tU.j)(null, null, FU, {
+            metadata: Gs
+          }, Es, qs), (0, fs.h)(null, null, xs, {
             kind: "field",
             name: "direction",
             static: !1,
             private: !1,
             access: {
-              has: UU => "direction" in UU,
-              get: UU => UU.direction,
-              set: (UU, uU) => {
-                UU.direction = uU
+              has: ss => "direction" in ss,
+              get: ss => ss.direction,
+              set: (ss, ds) => {
+                ss.direction = ds
               }
             },
-            metadata: gU
-          }, oU, WU), gU && Object.defineProperty(UU, Symbol.metadata, {
+            metadata: Gs
+          }, Ns, Ks), Gs && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: gU
+            value: Gs
           })
-        })(), UU
+        })(), ss
       })(),
-      oU = !1;
+      Ns = !1;
 
-    function WU() {
-      oU || (oU = !0, NU.b.AddNodeConstructor("Light_Type_3", ((UU, uU) => () => new AU(UU, gU.p.Zero(), uU))), (0, dU.f)("BABYLON.HemisphericLight", AU))
+    function Ks() {
+      Ns || (Ns = !0, rs.e.AddNodeConstructor("Light_Type_3", ((ss, ds) => () => new qs(ss, Gs.o.Zero(), ds))), (0, Es.e)("BABYLON.HemisphericLight", qs))
     }
   },
-  40512: (UU, uU, FU) => {
-    FU.d(uU, {
-      Color3: () => tU.c,
-      d: () => tU.e
+  40387: (ss, ds, xs) => {
+    xs.d(ds, {
+      Color3: () => fs.c,
+      b: () => fs.d
     });
-    var tU = FU(40516);
-    (0, tU.f)()
+    var fs = xs(40390);
+    (0, fs.g)()
   },
-  41077: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => aU
+  40990: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Bs
     });
-    var tU = FU(41083);
-    class aU {
-      static GetPlanes(UU) {
-        const uU = [];
-        for (let FU = 0; FU < 6; FU++) uU.push(new tU.b(0, 0, 0, 0));
-        return aU.GetPlanesToRef(UU, uU), uU
+    var fs = xs(40997);
+    class Bs {
+      static GetPlanes(ss) {
+        const ds = [];
+        for (let xs = 0; xs < 6; xs++) ds.push(new fs.b(0, 0, 0, 0));
+        return Bs.GetPlanesToRef(ss, ds), ds
       }
-      static GetNearPlaneToRef(UU, uU) {
-        const FU = UU.m;
-        uU.normal.x = FU[3] + FU[2], uU.normal.y = FU[7] + FU[6], uU.normal.z = FU[11] + FU[10], uU.d = FU[15] + FU[14], uU.normalize()
+      static GetNearPlaneToRef(ss, ds) {
+        const xs = ss.m;
+        ds.normal.x = xs[3] + xs[2], ds.normal.y = xs[7] + xs[6], ds.normal.z = xs[11] + xs[10], ds.d = xs[15] + xs[14], ds.normalize()
       }
-      static GetFarPlaneToRef(UU, uU) {
-        const FU = UU.m;
-        uU.normal.x = FU[3] - FU[2], uU.normal.y = FU[7] - FU[6], uU.normal.z = FU[11] - FU[10], uU.d = FU[15] - FU[14], uU.normalize()
+      static GetFarPlaneToRef(ss, ds) {
+        const xs = ss.m;
+        ds.normal.x = xs[3] - xs[2], ds.normal.y = xs[7] - xs[6], ds.normal.z = xs[11] - xs[10], ds.d = xs[15] - xs[14], ds.normalize()
       }
-      static GetLeftPlaneToRef(UU, uU) {
-        const FU = UU.m;
-        uU.normal.x = FU[3] + FU[0], uU.normal.y = FU[7] + FU[4], uU.normal.z = FU[11] + FU[8], uU.d = FU[15] + FU[12], uU.normalize()
+      static GetLeftPlaneToRef(ss, ds) {
+        const xs = ss.m;
+        ds.normal.x = xs[3] + xs[0], ds.normal.y = xs[7] + xs[4], ds.normal.z = xs[11] + xs[8], ds.d = xs[15] + xs[12], ds.normalize()
       }
-      static GetRightPlaneToRef(UU, uU) {
-        const FU = UU.m;
-        uU.normal.x = FU[3] - FU[0], uU.normal.y = FU[7] - FU[4], uU.normal.z = FU[11] - FU[8], uU.d = FU[15] - FU[12], uU.normalize()
+      static GetRightPlaneToRef(ss, ds) {
+        const xs = ss.m;
+        ds.normal.x = xs[3] - xs[0], ds.normal.y = xs[7] - xs[4], ds.normal.z = xs[11] - xs[8], ds.d = xs[15] - xs[12], ds.normalize()
       }
-      static GetTopPlaneToRef(UU, uU) {
-        const FU = UU.m;
-        uU.normal.x = FU[3] - FU[1], uU.normal.y = FU[7] - FU[5], uU.normal.z = FU[11] - FU[9], uU.d = FU[15] - FU[13], uU.normalize()
+      static GetTopPlaneToRef(ss, ds) {
+        const xs = ss.m;
+        ds.normal.x = xs[3] - xs[1], ds.normal.y = xs[7] - xs[5], ds.normal.z = xs[11] - xs[9], ds.d = xs[15] - xs[13], ds.normalize()
       }
-      static GetBottomPlaneToRef(UU, uU) {
-        const FU = UU.m;
-        uU.normal.x = FU[3] + FU[1], uU.normal.y = FU[7] + FU[5], uU.normal.z = FU[11] + FU[9], uU.d = FU[15] + FU[13], uU.normalize()
+      static GetBottomPlaneToRef(ss, ds) {
+        const xs = ss.m;
+        ds.normal.x = xs[3] + xs[1], ds.normal.y = xs[7] + xs[5], ds.normal.z = xs[11] + xs[9], ds.d = xs[15] + xs[13], ds.normalize()
       }
-      static GetPlanesToRef(UU, uU) {
-        aU.GetNearPlaneToRef(UU, uU[0]), aU.GetFarPlaneToRef(UU, uU[1]), aU.GetLeftPlaneToRef(UU, uU[2]), aU.GetRightPlaneToRef(UU, uU[3]), aU.GetTopPlaneToRef(UU, uU[4]), aU.GetBottomPlaneToRef(UU, uU[5])
+      static GetPlanesToRef(ss, ds) {
+        Bs.GetNearPlaneToRef(ss, ds[0]), Bs.GetFarPlaneToRef(ss, ds[1]), Bs.GetLeftPlaneToRef(ss, ds[2]), Bs.GetRightPlaneToRef(ss, ds[3]), Bs.GetTopPlaneToRef(ss, ds[4]), Bs.GetBottomPlaneToRef(ss, ds[5])
       }
-      static IsPointInFrustum(UU, uU) {
-        for (let FU = 0; FU < 6; FU++)
-          if (uU[FU].dotCoordinate(UU) < 0) return !1;
+      static IsPointInFrustum(ss, ds) {
+        for (let xs = 0; xs < 6; xs++)
+          if (ds[xs].dotCoordinate(ss) < 0) return !1;
         return !0
       }
     }
   },
-  41083: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => aU
+  40997: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Bs
     });
-    var tU = FU(40401);
-    class aU {
-      constructor(UU, uU, FU, aU) {
-        this.normal = new tU.p(UU, uU, FU), this.d = aU
+    var fs = xs(40273);
+    class Bs {
+      constructor(ss, ds, xs, Bs) {
+        this.normal = new fs.o(ss, ds, xs), this.d = Bs
       }
-      opU() {
+      cGs() {
         return [this.normal.x, this.normal.y, this.normal.z, this.d]
       }
       clone() {
-        return new aU(this.normal.x, this.normal.y, this.normal.z, this.d)
+        return new Bs(this.normal.x, this.normal.y, this.normal.z, this.d)
       }
       getClassName() {
         return "Plane"
       }
       getHashCode() {
-        let UU = this.normal.getHashCode();
-        return UU = 397 * UU ^ this.d, UU
+        let ss = this.normal.getHashCode();
+        return ss = 397 * ss ^ this.d, ss
       }
       normalize() {
-        const UU = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let uU = 0;
-        return 0 !== UU && (uU = 1 / UU), this.normal.x *= uU, this.normal.y *= uU, this.normal.z *= uU, this.d *= uU, this
+        const ss = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let ds = 0;
+        return 0 !== ss && (ds = 1 / ss), this.normal.x *= ds, this.normal.y *= ds, this.normal.z *= ds, this.d *= ds, this
       }
-      transform(UU) {
-        const uU = aU._TmpMatrix;
-        UU.invertToRef(uU);
-        const FU = uU.m,
-          tU = this.normal.x,
-          gU = this.normal.y,
-          pU = this.normal.z,
-          nU = this.d,
-          NU = tU * FU[0] + gU * FU[1] + pU * FU[2] + nU * FU[3],
-          dU = tU * FU[4] + gU * FU[5] + pU * FU[6] + nU * FU[7],
-          AU = tU * FU[8] + gU * FU[9] + pU * FU[10] + nU * FU[11],
-          oU = tU * FU[12] + gU * FU[13] + pU * FU[14] + nU * FU[15];
-        return new aU(NU, dU, AU, oU)
+      transform(ss) {
+        const ds = Bs._TmpMatrix;
+        ss.invertToRef(ds);
+        const xs = ds.m,
+          fs = this.normal.x,
+          Gs = this.normal.y,
+          Ys = this.normal.z,
+          Xs = this.d,
+          rs = fs * xs[0] + Gs * xs[1] + Ys * xs[2] + Xs * xs[3],
+          Es = fs * xs[4] + Gs * xs[5] + Ys * xs[6] + Xs * xs[7],
+          qs = fs * xs[8] + Gs * xs[9] + Ys * xs[10] + Xs * xs[11],
+          Ns = fs * xs[12] + Gs * xs[13] + Ys * xs[14] + Xs * xs[15];
+        return new Bs(rs, Es, qs, Ns)
       }
-      dotCoordinate(UU) {
-        return this.normal.x * UU.x + this.normal.y * UU.y + this.normal.z * UU.z + this.d
+      dotCoordinate(ss) {
+        return this.normal.x * ss.x + this.normal.y * ss.y + this.normal.z * ss.z + this.d
       }
-      copyFromPoints(UU, uU, FU) {
-        const tU = uU.x - UU.x,
-          aU = uU.y - UU.y,
-          gU = uU.z - UU.z,
-          pU = FU.x - UU.x,
-          nU = FU.y - UU.y,
-          NU = FU.z - UU.z,
-          dU = aU * NU - gU * nU,
-          AU = gU * pU - tU * NU,
-          oU = tU * nU - aU * pU,
-          WU = Math.sqrt(dU * dU + AU * AU + oU * oU);
-        let KU;
-        return KU = 0 !== WU ? 1 / WU : 0, this.normal.x = dU * KU, this.normal.y = AU * KU, this.normal.z = oU * KU, this.d = -(this.normal.x * UU.x + this.normal.y * UU.y + this.normal.z * UU.z), this
+      copyFromPoints(ss, ds, xs) {
+        const fs = ds.x - ss.x,
+          Bs = ds.y - ss.y,
+          Gs = ds.z - ss.z,
+          Ys = xs.x - ss.x,
+          Xs = xs.y - ss.y,
+          rs = xs.z - ss.z,
+          Es = Bs * rs - Gs * Xs,
+          qs = Gs * Ys - fs * rs,
+          Ns = fs * Xs - Bs * Ys,
+          Ks = Math.sqrt(Es * Es + qs * qs + Ns * Ns);
+        let ws;
+        return ws = 0 !== Ks ? 1 / Ks : 0, this.normal.x = Es * ws, this.normal.y = qs * ws, this.normal.z = Ns * ws, this.d = -(this.normal.x * ss.x + this.normal.y * ss.y + this.normal.z * ss.z), this
       }
-      isFrontFacingTo(UU, uU) {
-        return tU.p.Dot(this.normal, UU) <= uU
+      isFrontFacingTo(ss, ds) {
+        return fs.o.Dot(this.normal, ss) <= ds
       }
-      signedDistanceTo(UU) {
-        return tU.p.Dot(UU, this.normal) + this.d
+      signedDistanceTo(ss) {
+        return fs.o.Dot(ss, this.normal) + this.d
       }
-      static FromArray(UU) {
-        return new aU(UU[0], UU[1], UU[2], UU[3])
+      static FromArray(ss) {
+        return new Bs(ss[0], ss[1], ss[2], ss[3])
       }
-      static FromPoints(UU, uU, FU) {
-        const tU = new aU(0, 0, 0, 0);
-        return tU.copyFromPoints(UU, uU, FU), tU
+      static FromPoints(ss, ds, xs) {
+        const fs = new Bs(0, 0, 0, 0);
+        return fs.copyFromPoints(ss, ds, xs), fs
       }
-      static FromPositionAndNormal(UU, uU) {
-        const FU = new aU(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(UU, uU, FU)
+      static FromPositionAndNormal(ss, ds) {
+        const xs = new Bs(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(ss, ds, xs)
       }
-      static FromPositionAndNormalToRef(UU, uU, FU) {
-        return FU.normal.XM(uU), FU.normal.normalize(), FU.d = -UU.dot(FU.normal), FU
+      static FromPositionAndNormalToRef(ss, ds, xs) {
+        return xs.normal.Xk(ds), xs.normal.normalize(), xs.d = -ss.dot(xs.normal), xs
       }
-      static SignedDistanceToPlaneFromPositionAndNormal(UU, uU, FU) {
-        const aU = -(uU.x * UU.x + uU.y * UU.y + uU.z * UU.z);
-        return tU.p.Dot(FU, uU) + aU
+      static SignedDistanceToPlaneFromPositionAndNormal(ss, ds, xs) {
+        const Bs = -(ds.x * ss.x + ds.y * ss.y + ds.z * ss.z);
+        return fs.o.Dot(xs, ds) + Bs
       }
     }
-    aU._TmpMatrix = tU.e.Identity()
+    Bs._TmpMatrix = fs.d.Identity()
   },
-  40392: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      Matrix: () => tU.e,
-      Quaternion: () => tU.h,
-      RegisterMathVector: () => tU.j,
-      TmpVectors: () => tU.m,
-      Vector2: () => tU.n,
-      tL: () => tU.p,
-      Vector4: () => tU.s
+  40271: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      Matrix: () => fs.d,
+      Quaternion: () => fs.f,
+      RegisterMathVector: () => fs.j,
+      TmpVectors: () => fs.k,
+      Vector2: () => fs.m,
+      kK: () => fs.o,
+      Vector4: () => fs.p
     });
-    var tU = FU(40401);
-    (0, tU.j)()
+    var fs = xs(40273);
+    (0, fs.j)()
   },
-  41436: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => tU
+  41336: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => fs
     });
-    class tU {
-      constructor(UU, uU, FU, tU) {
-        this.x = UU, this.y = uU, this.width = FU, this.height = tU
+    class fs {
+      constructor(ss, ds, xs, fs) {
+        this.x = ss, this.y = ds, this.width = xs, this.height = fs
       }
-      toGlobal(UU, uU) {
-        return new tU(this.x * UU, this.y * uU, this.width * UU, this.height * uU)
+      toGlobal(ss, ds) {
+        return new fs(this.x * ss, this.y * ds, this.width * ss, this.height * ds)
       }
-      toGlobalToRef(UU, uU, FU) {
-        return FU.x = this.x * UU, FU.y = this.y * uU, FU.width = this.width * UU, FU.height = this.height * uU, this
+      toGlobalToRef(ss, ds, xs) {
+        return xs.x = this.x * ss, xs.y = this.y * ds, xs.width = this.width * ss, xs.height = this.height * ds, this
       }
       clone() {
-        return new tU(this.x, this.y, this.width, this.height)
+        return new fs(this.x, this.y, this.width, this.height)
       }
     }
   },
-  44174: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => dU
+  44132: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Es
     });
-    var tU = FU(40401),
-      aU = FU(40516),
-      gU = FU(44183),
-      pU = FU(44188),
-      nU = FU(44207);
+    var fs = xs(40273),
+      Bs = xs(40390),
+      Gs = xs(44140),
+      Ys = xs(44152),
+      Xs = xs(44170);
 
-    function NU(UU) {
-      let uU = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
-      const FU = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
-        gU = [],
-        NU = UU.width || UU.size || 1,
-        dU = UU.height || UU.size || 1,
-        AU = UU.depth || UU.size || 1,
-        oU = UU.wrap || !1;
-      let WU = void 0 === UU.topBaseAt ? 1 : UU.topBaseAt,
-        KU = void 0 === UU.bottomBaseAt ? 0 : UU.bottomBaseAt;
-      WU = (WU + 4) % 4, KU = (KU + 4) % 4;
-      let xU = [2, 0, 3, 1][WU],
-        LU = [2, 0, 1, 3][KU],
-        eU = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
-      if (oU) {
-        uU = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], eU = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
-        let UU = [
+    function rs(ss) {
+      let ds = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
+      const xs = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
+        Gs = [],
+        rs = ss.width || ss.size || 1,
+        Es = ss.height || ss.size || 1,
+        qs = ss.depth || ss.size || 1,
+        Ns = ss.wrap || !1;
+      let Ks = void 0 === ss.topBaseAt ? 1 : ss.topBaseAt,
+        ws = void 0 === ss.bottomBaseAt ? 0 : ss.bottomBaseAt;
+      Ks = (Ks + 4) % 4, ws = (ws + 4) % 4;
+      let Ls = [2, 0, 3, 1][Ks],
+        Vs = [2, 0, 1, 3][ws],
+        Fs = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
+      if (Ns) {
+        ds = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], Fs = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
+        let ss = [
             [1, 1, 1],
             [-1, 1, 1],
             [-1, 1, -1],
             [1, 1, -1]
           ],
-          FU = [
+          xs = [
             [-1, -1, 1],
             [1, -1, 1],
             [1, -1, -1],
             [-1, -1, -1]
           ];
-        const tU = [17, 18, 19, 16],
-          aU = [22, 23, 20, 21];
-        for (; xU > 0;) UU.unshift(UU.pop()), tU.unshift(tU.pop()), xU--;
-        for (; LU > 0;) FU.unshift(FU.pop()), aU.unshift(aU.pop()), LU--;
-        UU = UU.flat(), FU = FU.flat(), eU = eU.concat(UU).concat(FU), uU.push(tU[0], tU[2], tU[3], tU[0], tU[1], tU[2]), uU.push(aU[0], aU[2], aU[3], aU[0], aU[1], aU[2])
+        const fs = [17, 18, 19, 16],
+          Bs = [22, 23, 20, 21];
+        for (; Ls > 0;) ss.unshift(ss.pop()), fs.unshift(fs.pop()), Ls--;
+        for (; Vs > 0;) xs.unshift(xs.pop()), Bs.unshift(Bs.pop()), Vs--;
+        ss = ss.flat(), xs = xs.flat(), Fs = Fs.concat(ss).concat(xs), ds.push(fs[0], fs[2], fs[3], fs[0], fs[1], fs[2]), ds.push(Bs[0], Bs[2], Bs[3], Bs[0], Bs[1], Bs[2])
       }
-      const bU = [NU / 2, dU / 2, AU / 2],
-        qU = eU.reduce(((UU, uU, FU) => UU.concat(uU * bU[FU % 3])), []),
-        CU = 0 === UU.sideOrientation ? 0 : UU.sideOrientation || pU.e.DEFAULTSIDE,
-        vU = UU.faceUV || new Array(6),
-        iU = UU.faceColors,
-        sU = [];
-      for (let pU = 0; pU < 6; pU++) void 0 === vU[pU] && (vU[pU] = new tU.s(0, 0, 1, 1)), iU && void 0 === iU[pU] && (iU[pU] = new aU.e(1, 1, 1, 1));
-      for (let tU = 0; tU < 6; tU++)
-        if (gU.push(vU[tU].z, nU.d ? 1 - vU[tU].w : vU[tU].w), gU.push(vU[tU].x, nU.d ? 1 - vU[tU].w : vU[tU].w), gU.push(vU[tU].x, nU.d ? 1 - vU[tU].y : vU[tU].y), gU.push(vU[tU].z, nU.d ? 1 - vU[tU].y : vU[tU].y), iU)
-          for (let UU = 0; UU < 4; UU++) sU.push(iU[tU].r, iU[tU].g, iU[tU].b, iU[tU].a);
-      pU.e._ComputeSides(CU, qU, uU, FU, gU, UU.frontUVs, UU.backUVs);
-      const GU = new pU.e;
-      if (GU.indices = uU, GU.positions = qU, GU.normals = FU, GU.uvs = gU, iU) {
-        const UU = CU === pU.e.DOUBLESIDE ? sU.concat(sU) : sU;
-        GU.colors = UU
+      const is = [rs / 2, Es / 2, qs / 2],
+        Os = Fs.reduce(((ss, ds, xs) => ss.concat(ds * is[xs % 3])), []),
+        ps = 0 === ss.sideOrientation ? 0 : ss.sideOrientation || Ys.d.DEFAULTSIDE,
+        us = ss.faceUV || new Array(6),
+        gs = ss.faceColors,
+        es = [];
+      for (let Ys = 0; Ys < 6; Ys++) void 0 === us[Ys] && (us[Ys] = new fs.p(0, 0, 1, 1)), gs && void 0 === gs[Ys] && (gs[Ys] = new Bs.d(1, 1, 1, 1));
+      for (let fs = 0; fs < 6; fs++)
+        if (Gs.push(us[fs].z, Xs.b ? 1 - us[fs].w : us[fs].w), Gs.push(us[fs].x, Xs.b ? 1 - us[fs].w : us[fs].w), Gs.push(us[fs].x, Xs.b ? 1 - us[fs].y : us[fs].y), Gs.push(us[fs].z, Xs.b ? 1 - us[fs].y : us[fs].y), gs)
+          for (let ss = 0; ss < 4; ss++) es.push(gs[fs].r, gs[fs].g, gs[fs].b, gs[fs].a);
+      Ys.d._ComputeSides(ps, Os, ds, xs, Gs, ss.frontUVs, ss.backUVs);
+      const Rs = new Ys.d;
+      if (Rs.indices = ds, Rs.positions = Os, Rs.normals = xs, Rs.uvs = Gs, gs) {
+        const ss = ps === Ys.d.DOUBLESIDE ? es.concat(es) : es;
+        Rs.colors = ss
       }
-      return GU
+      return Rs
     }
 
-    function dU(UU) {
-      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const tU = new gU.e(UU, FU);
-      uU.sideOrientation = gU.e._GetDefaultSideOrientation(uU.sideOrientation), tU._originalBuilderSideOrientation = uU.sideOrientation;
-      return NU(uU).applyToMesh(tU, uU.updatable), tU
+    function Es(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const fs = new Gs.b(ss, xs);
+      ds.sideOrientation = Gs.b._GetDefaultSideOrientation(ds.sideOrientation), fs._originalBuilderSideOrientation = ds.sideOrientation;
+      return rs(ds).applyToMesh(fs, ds.updatable), fs
     }
-    let AU = !1;
-    AU || (AU = !0, pU.e.CreateBox = NU, gU.e.CreateBox = function(UU, uU) {
-      return dU(UU, {
-        size: uU,
+    let qs = !1;
+    qs || (qs = !0, Ys.d.CreateBox = rs, Gs.b.CreateBox = function(ss, ds) {
+      return Es(ss, {
+        size: ds,
         sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
         updatable: arguments.length > 3 ? arguments[3] : void 0
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     })
   },
-  44235: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => oU
+  44199: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ns
     });
-    var tU = FU(40401),
-      aU = FU(44183),
-      gU = FU(44188),
-      pU = FU(44242),
-      nU = FU(43903),
-      NU = FU(42047);
+    var fs = xs(40273),
+      Bs = xs(44140),
+      Gs = xs(44152),
+      Ys = xs(44204),
+      Xs = xs(43867),
+      rs = xs(42004);
 
-    function dU(UU) {
-      const uU = [],
-        FU = [],
-        tU = UU.lines,
-        aU = UU.colors,
-        pU = [];
-      let nU = 0;
-      for (let gU = 0; gU < tU.length; gU++) {
-        const UU = tU[gU];
-        for (let tU = 0; tU < UU.length; tU++) {
+    function Es(ss) {
+      const ds = [],
+        xs = [],
+        fs = ss.lines,
+        Bs = ss.colors,
+        Ys = [];
+      let Xs = 0;
+      for (let Gs = 0; Gs < fs.length; Gs++) {
+        const ss = fs[Gs];
+        for (let fs = 0; fs < ss.length; fs++) {
           const {
-            x: NU,
-            y: dU,
-            z: AU
-          } = UU[tU];
-          if (FU.push(NU, dU, AU), aU) {
-            const UU = aU[gU],
+            x: rs,
+            y: Es,
+            z: qs
+          } = ss[fs];
+          if (xs.push(rs, Es, qs), Bs) {
+            const ss = Bs[Gs],
               {
-                r: uU,
-                g: FU,
-                b: nU,
-                a: NU
-              } = UU[tU];
-            pU.push(uU, FU, nU, NU)
+                r: ds,
+                g: xs,
+                b: Xs,
+                a: rs
+              } = ss[fs];
+            Ys.push(ds, xs, Xs, rs)
           }
-          tU > 0 && (uU.push(nU - 1), uU.push(nU)), nU++
+          fs > 0 && (ds.push(Xs - 1), ds.push(Xs)), Xs++
         }
       }
-      const NU = new gU.e;
-      return NU.indices = uU, NU.positions = FU, aU && (NU.colors = pU), NU
+      const rs = new Gs.d;
+      return rs.indices = ds, rs.positions = xs, Bs && (rs.colors = Ys), rs
     }
 
-    function AU(UU) {
-      const uU = UU.dashSize || 3,
-        FU = UU.gapSize || 1,
-        aU = UU.dashNb || 200,
-        pU = UU.points,
-        nU = [],
-        NU = [],
-        dU = tU.p.Zero();
-      let AU, oU, WU, KU = 0,
-        xU = 0;
-      for (WU = 0; WU < pU.length - 1; WU++) pU[WU + 1].subtractToRef(pU[WU], dU), KU += dU.length();
-      const LU = KU / aU,
-        eU = uU * LU / (uU + FU);
-      for (WU = 0; WU < pU.length - 1; WU++) {
-        pU[WU + 1].subtractToRef(pU[WU], dU), AU = Math.floor(dU.length() / LU), dU.normalize();
-        for (let UU = 0; UU < AU; UU++) oU = LU * UU, nU.push(pU[WU].x + oU * dU.x, pU[WU].y + oU * dU.y, pU[WU].z + oU * dU.z), nU.push(pU[WU].x + (oU + eU) * dU.x, pU[WU].y + (oU + eU) * dU.y, pU[WU].z + (oU + eU) * dU.z), NU.push(xU, xU + 1), xU += 2
+    function qs(ss) {
+      const ds = ss.dashSize || 3,
+        xs = ss.gapSize || 1,
+        Bs = ss.dashNb || 200,
+        Ys = ss.points,
+        Xs = [],
+        rs = [],
+        Es = fs.o.Zero();
+      let qs, Ns, Ks, ws = 0,
+        Ls = 0;
+      for (Ks = 0; Ks < Ys.length - 1; Ks++) Ys[Ks + 1].subtractToRef(Ys[Ks], Es), ws += Es.length();
+      const Vs = ws / Bs,
+        Fs = ds * Vs / (ds + xs);
+      for (Ks = 0; Ks < Ys.length - 1; Ks++) {
+        Ys[Ks + 1].subtractToRef(Ys[Ks], Es), qs = Math.floor(Es.length() / Vs), Es.normalize();
+        for (let ss = 0; ss < qs; ss++) Ns = Vs * ss, Xs.push(Ys[Ks].x + Ns * Es.x, Ys[Ks].y + Ns * Es.y, Ys[Ks].z + Ns * Es.z), Xs.push(Ys[Ks].x + (Ns + Fs) * Es.x, Ys[Ks].y + (Ns + Fs) * Es.y, Ys[Ks].z + (Ns + Fs) * Es.z), rs.push(Ls, Ls + 1), Ls += 2
       }
-      const bU = new gU.e;
-      return bU.positions = nU, bU.indices = NU, bU
+      const is = new Gs.d;
+      return is.positions = Xs, is.indices = rs, is
     }
 
-    function oU(UU, uU) {
-      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const tU = uU.instance,
-        aU = uU.lines,
-        gU = uU.colors;
-      if (tU) {
-        const UU = tU.getVerticesData(nU.n.PositionKind);
-        let uU, FU;
-        gU && (uU = tU.getVerticesData(nU.n.ColorKind));
-        let pU = 0,
-          NU = 0;
-        for (let tU = 0; tU < aU.length; tU++) {
-          const nU = aU[tU];
-          for (let aU = 0; aU < nU.length; aU++) UU[pU] = nU[aU].x, UU[pU + 1] = nU[aU].y, UU[pU + 2] = nU[aU].z, gU && uU && (FU = gU[tU], uU[NU] = FU[aU].r, uU[NU + 1] = FU[aU].g, uU[NU + 2] = FU[aU].b, uU[NU + 3] = FU[aU].a, NU += 4), pU += 3
+    function Ns(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const fs = ds.instance,
+        Bs = ds.lines,
+        Gs = ds.colors;
+      if (fs) {
+        const ss = fs.getVerticesData(Xs.l.PositionKind);
+        let ds, xs;
+        Gs && (ds = fs.getVerticesData(Xs.l.ColorKind));
+        let Ys = 0,
+          rs = 0;
+        for (let fs = 0; fs < Bs.length; fs++) {
+          const Xs = Bs[fs];
+          for (let Bs = 0; Bs < Xs.length; Bs++) ss[Ys] = Xs[Bs].x, ss[Ys + 1] = Xs[Bs].y, ss[Ys + 2] = Xs[Bs].z, Gs && ds && (xs = Gs[fs], ds[rs] = xs[Bs].r, ds[rs + 1] = xs[Bs].g, ds[rs + 2] = xs[Bs].b, ds[rs + 3] = xs[Bs].a, rs += 4), Ys += 3
         }
-        return tU.updateVerticesData(nU.n.PositionKind, UU, !1, !1), gU && uU && tU.updateVerticesData(nU.n.ColorKind, uU, !1, !1), tU.refreshBoundingInfo(), tU
+        return fs.updateVerticesData(Xs.l.PositionKind, ss, !1, !1), Gs && ds && fs.updateVerticesData(Xs.l.ColorKind, ds, !1, !1), fs.refreshBoundingInfo(), fs
       }
-      const NU = !!gU,
-        AU = new pU.d(UU, FU, null, void 0, void 0, NU, uU.useVertexAlpha, uU.material);
-      return dU(uU).applyToMesh(AU, uU.updatable), AU
+      const rs = !!Gs,
+        qs = new Ys.e(ss, xs, null, void 0, void 0, rs, ds.useVertexAlpha, ds.material);
+      return Es(ds).applyToMesh(qs, ds.updatable), qs
     }
 
-    function WU(UU, uU) {
-      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const tU = uU.colors ? [uU.colors] : null;
-      return oU(UU, {
-        lines: [uU.points],
-        updatable: uU.updatable,
-        instance: uU.instance,
-        colors: tU,
-        useVertexAlpha: uU.useVertexAlpha,
-        material: uU.material
-      }, FU)
+    function Ks(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const fs = ds.colors ? [ds.colors] : null;
+      return Ns(ss, {
+        lines: [ds.points],
+        updatable: ds.updatable,
+        instance: ds.instance,
+        colors: fs,
+        useVertexAlpha: ds.useVertexAlpha,
+        material: ds.material
+      }, xs)
     }
 
-    function KU(UU, uU) {
-      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const gU = uU.points,
-        nU = uU.instance,
-        dU = uU.gapSize || 1,
-        oU = uU.dashSize || 3;
-      if (nU) {
-        const UU = UU => {
-          const uU = tU.p.Zero(),
-            FU = UU.length / 6;
-          let aU, pU, NU, dU, AU = 0,
-            oU = 0;
-          for (NU = 0; NU < gU.length - 1; NU++) gU[NU + 1].subtractToRef(gU[NU], uU), AU += uU.length();
-          const WU = AU / FU,
-            KU = nU._creationDataStorage.dashSize,
-            xU = KU * WU / (KU + nU._creationDataStorage.gapSize);
-          for (NU = 0; NU < gU.length - 1; NU++)
-            for (gU[NU + 1].subtractToRef(gU[NU], uU), aU = Math.floor(uU.length() / WU), uU.normalize(), dU = 0; dU < aU && oU < UU.length;) pU = WU * dU, UU[oU] = gU[NU].x + pU * uU.x, UU[oU + 1] = gU[NU].y + pU * uU.y, UU[oU + 2] = gU[NU].z + pU * uU.z, UU[oU + 3] = gU[NU].x + (pU + xU) * uU.x, UU[oU + 4] = gU[NU].y + (pU + xU) * uU.y, UU[oU + 5] = gU[NU].z + (pU + xU) * uU.z, oU += 6, dU++;
-          for (; oU < UU.length;) UU[oU] = gU[NU].x, UU[oU + 1] = gU[NU].y, UU[oU + 2] = gU[NU].z, oU += 3
+    function ws(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Gs = ds.points,
+        Xs = ds.instance,
+        Es = ds.gapSize || 1,
+        Ns = ds.dashSize || 3;
+      if (Xs) {
+        const ss = ss => {
+          const ds = fs.o.Zero(),
+            xs = ss.length / 6;
+          let Bs, Ys, rs, Es, qs = 0,
+            Ns = 0;
+          for (rs = 0; rs < Gs.length - 1; rs++) Gs[rs + 1].subtractToRef(Gs[rs], ds), qs += ds.length();
+          const Ks = qs / xs,
+            ws = Xs._creationDataStorage.dashSize,
+            Ls = ws * Ks / (ws + Xs._creationDataStorage.gapSize);
+          for (rs = 0; rs < Gs.length - 1; rs++)
+            for (Gs[rs + 1].subtractToRef(Gs[rs], ds), Bs = Math.floor(ds.length() / Ks), ds.normalize(), Es = 0; Es < Bs && Ns < ss.length;) Ys = Ks * Es, ss[Ns] = Gs[rs].x + Ys * ds.x, ss[Ns + 1] = Gs[rs].y + Ys * ds.y, ss[Ns + 2] = Gs[rs].z + Ys * ds.z, ss[Ns + 3] = Gs[rs].x + (Ys + Ls) * ds.x, ss[Ns + 4] = Gs[rs].y + (Ys + Ls) * ds.y, ss[Ns + 5] = Gs[rs].z + (Ys + Ls) * ds.z, Ns += 6, Es++;
+          for (; Ns < ss.length;) ss[Ns] = Gs[rs].x, ss[Ns + 1] = Gs[rs].y, ss[Ns + 2] = Gs[rs].z, Ns += 3
         };
-        return (uU.dashNb || uU.dashSize || uU.gapSize || uU.useVertexAlpha || uU.material) && NU.c.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), nU.updateMeshPositions(UU, !1), nU
+        return (ds.dashNb || ds.dashSize || ds.gapSize || ds.useVertexAlpha || ds.material) && rs.d.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), Xs.updateMeshPositions(ss, !1), Xs
       }
-      const WU = new pU.d(UU, FU, null, void 0, void 0, void 0, uU.useVertexAlpha, uU.material);
-      return AU(uU).applyToMesh(WU, uU.updatable), WU._creationDataStorage = new aU.i, WU._creationDataStorage.dashSize = oU, WU._creationDataStorage.gapSize = dU, WU
+      const Ks = new Ys.e(ss, xs, null, void 0, void 0, void 0, ds.useVertexAlpha, ds.material);
+      return qs(ds).applyToMesh(Ks, ds.updatable), Ks._creationDataStorage = new Bs.g, Ks._creationDataStorage.dashSize = Ns, Ks._creationDataStorage.gapSize = Es, Ks
     }
-    let xU = !1;
-    xU || (xU = !0, gU.e.CreateLineSystem = dU, gU.e.CreateDashedLines = AU, aU.e.CreateLines = function(UU, uU) {
-      return WU(UU, {
-        points: uU,
+    let Ls = !1;
+    Ls || (Ls = !0, Gs.d.CreateLineSystem = Es, Gs.d.CreateDashedLines = qs, Bs.b.CreateLines = function(ss, ds) {
+      return Ks(ss, {
+        points: ds,
         updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
         instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }, aU.e.CreateDashedLines = function(UU, uU, FU, tU, aU) {
-      return KU(UU, {
-        points: uU,
-        dashSize: FU,
-        gapSize: tU,
-        dashNb: aU,
+    }, Bs.b.CreateDashedLines = function(ss, ds, xs, fs, Bs) {
+      return ws(ss, {
+        points: ds,
+        dashSize: xs,
+        gapSize: fs,
+        dashNb: Bs,
         updatable: arguments.length > 6 ? arguments[6] : void 0,
         instance: arguments.length > 7 ? arguments[7] : void 0
       }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
     })
   },
-  44242: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => WU,
-      h: () => LU
+  44204: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ks,
+      f: () => Vs
     });
-    var tU, aU, gU = FU(40516),
-      pU = FU(43903),
-      nU = FU(44183),
-      NU = FU(44247),
-      dU = FU(44063),
-      AU = FU(44256),
-      oU = FU(43658);
-    class WU extends nU.e {
-      _isShaderMaterial(UU) {
-        return !!UU && "ShaderMaterial" === UU.getClassName()
+    var fs, Bs, Gs = xs(40390),
+      Ys = xs(43867),
+      Xs = xs(44140),
+      rs = xs(44213),
+      Es = xs(44014),
+      qs = xs(44219),
+      Ns = xs(43610);
+    class Ks extends Xs.b {
+      _isShaderMaterial(ss) {
+        return !!ss && "ShaderMaterial" === ss.getClassName()
       }
-      constructor(UU) {
-        let uU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          tU = arguments.length > 5 ? arguments[5] : void 0,
-          aU = arguments.length > 6 ? arguments[6] : void 0,
-          nU = arguments.length > 7 ? arguments[7] : void 0;
-        super(UU, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, uU, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = tU, this.useVertexAlpha = aU, this.color = new gU.c(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, uU && (this.color = uU.color.clone(), this.alpha = uU.alpha, this.useVertexColor = uU.useVertexColor, this.useVertexAlpha = uU.useVertexAlpha), this.intersectionThreshold = .1;
-        const NU = {
-          attributes: [pU.n.PositionKind],
+      constructor(ss) {
+        let ds = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          fs = arguments.length > 5 ? arguments[5] : void 0,
+          Bs = arguments.length > 6 ? arguments[6] : void 0,
+          Xs = arguments.length > 7 ? arguments[7] : void 0;
+        super(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, ds, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = fs, this.useVertexAlpha = Bs, this.color = new Gs.c(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, ds && (this.color = ds.color.clone(), this.alpha = ds.alpha, this.useVertexColor = ds.useVertexColor, this.useVertexAlpha = ds.useVertexAlpha), this.intersectionThreshold = .1;
+        const rs = {
+          attributes: [Ys.l.PositionKind],
           uniforms: ["world", "viewProjection"],
           needAlphaBlending: !0,
           defines: [],
           useClipPlane: null,
           shaderLanguage: 0
         };
-        if (this.useVertexAlpha ? NU.defines.push("#define VERTEXALPHA") : NU.needAlphaBlending = !1, this.useVertexColor ? (NU.defines.push("#define VERTEXCOLOR"), NU.attributes.push(pU.n.ColorKind)) : (NU.uniforms.push("color"), this._color4 = new gU.e), nU) this.material = nU;
+        if (this.useVertexAlpha ? rs.defines.push("#define VERTEXALPHA") : rs.needAlphaBlending = !1, this.useVertexColor ? (rs.defines.push("#define VERTEXCOLOR"), rs.attributes.push(Ys.l.ColorKind)) : (rs.uniforms.push("color"), this._color4 = new Gs.d), Xs) this.material = Xs;
         else {
-          this.vY().uL().isWebGPU && !WU.ForceGLSL && (this._shaderLanguage = 1), NU.shaderLanguage = this._shaderLanguage, NU.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([FU.e(697).then((() => FU(57632))), FU.e(703).then((() => FU(57638)))]) : await Promise.all([FU.e(679).then((() => FU(57640))), FU.e(685).then((() => FU(57642)))])
+          this.x_().IK().isWebGPU && !Ks.ForceGLSL && (this._shaderLanguage = 1), rs.shaderLanguage = this._shaderLanguage, rs.extraInitializationsAsync = async () => {
+            1 === this._shaderLanguage ? await Promise.all([xs.e(697).then((() => xs(57449))), xs.e(703).then((() => xs(57456)))]) : await Promise.all([xs.e(679).then((() => xs(57460))), xs.e(685).then((() => xs(57466)))])
           };
-          const UU = new AU.q("colorShader", this.vY(), "color", NU, !1);
-          UU.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(UU)
+          const ss = new qs.q("colorShader", this.x_(), "color", rs, !1);
+          ss.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(ss)
         }
       }
       getClassName() {
@@ -630,193 +630,193 @@ export const modules = {
       get material() {
         return this._internalAbstractMeshDataInfo._material
       }
-      set material(UU) {
-        const uU = this.material;
-        if (uU === UU) return;
-        const FU = uU && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(UU), FU && uU?.dispose()
+      set material(ss) {
+        const ds = this.material;
+        if (ds === ss) return;
+        const xs = ds && this._ownsMaterial;
+        this._ownsMaterial = !1, this._setInternalMaterial(ss), xs && ds?.dispose()
       }
-      _setInternalMaterial(UU) {
-        this._setMaterial(UU), this.material && (this.material.fillMode = dU.c.LineListDrawMode, this.material.disableLighting = !0)
+      _setInternalMaterial(ss) {
+        this._setMaterial(ss), this.material && (this.material.fillMode = Es.d.LineListDrawMode, this.material.disableLighting = !0)
       }
       get checkCollisions() {
         return !1
       }
-      set checkCollisions(UU) {}
-      _bind(UU, uU) {
+      set checkCollisions(ss) {}
+      _bind(ss, ds) {
         if (!this._geometry) return this;
-        const FU = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(uU, FU) : this._geometry._bind(uU, FU, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+        const xs = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
+        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(ds, xs) : this._geometry._bind(ds, xs, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
           const {
-            r: UU,
-            g: uU,
-            b: FU
+            r: ss,
+            g: ds,
+            b: xs
           } = this.color;
-          this._color4.set(UU, uU, FU, this.alpha), this.material.setColor4("color", this._color4)
+          this._color4.set(ss, ds, xs, this.alpha), this.material.setColor4("color", this._color4)
         }
         return this
       }
-      _draw(UU, uU, FU) {
+      _draw(ss, ds, xs) {
         if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const tU = this.vY().uL();
-        return this._unIndexed ? tU.drawArraysType(dU.c.LineListDrawMode, UU.verticesStart, UU.verticesCount, FU) : tU.drawElementsType(dU.c.LineListDrawMode, UU.indexStart, UU.indexCount, FU), this
+        const fs = this.x_().IK();
+        return this._unIndexed ? fs.drawArraysType(Es.d.LineListDrawMode, ss.verticesStart, ss.verticesCount, xs) : fs.drawElementsType(Es.d.LineListDrawMode, ss.indexStart, ss.indexCount, xs), this
       }
-      dispose(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || uU) && this.material?.dispose(!1, !1, !0), super.dispose(UU)
+      dispose(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || ds) && this.material?.dispose(!1, !1, !0), super.dispose(ss)
       }
-      clone(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          FU = arguments.length > 2 ? arguments[2] : void 0;
-        if (uU && void 0 === uU._addToSceneRootNodes) {
-          const FU = uU;
-          return FU.source = this, new WU(UU, this.vY(), FU.parent, FU.source, FU.doNotCloneChildren)
+      clone(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        if (ds && void 0 === ds._addToSceneRootNodes) {
+          const xs = ds;
+          return xs.source = this, new Ks(ss, this.x_(), xs.parent, xs.source, xs.doNotCloneChildren)
         }
-        return new WU(UU, this.vY(), uU, this, FU)
+        return new Ks(ss, this.x_(), ds, this, xs)
       }
-      createInstance(UU) {
-        const uU = new KU(UU, this);
-        if (this.pD) {
-          uU.pD = {};
-          for (const UU in this.pD) uU.pD[UU] = this.pD[UU]
+      createInstance(ss) {
+        const ds = new ws(ss, this);
+        if (this.y_) {
+          ds.y_ = {};
+          for (const ss in this.y_) ds.y_[ss] = this.y_[ss]
         }
-        return uU
+        return ds
       }
-      serialize(UU) {
-        super.serialize(UU), UU.color = this.color.opU(), UU.alpha = this.alpha
+      serialize(ss) {
+        super.serialize(ss), ss.color = this.color.cGs(), ss.alpha = this.alpha
       }
-      static Parse(UU, uU) {
-        const FU = new WU(UU.name, uU);
-        return FU.color = gU.c.FromArray(UU.color), FU.alpha = UU.alpha, FU
+      static Parse(ss, ds) {
+        const xs = new Ks(ss.name, ds);
+        return xs.color = Gs.c.FromArray(ss.color), xs.alpha = ss.alpha, xs
       }
     }
-    WU.ForceGLSL = !1;
-    class KU extends NU.e {
-      constructor(UU, uU) {
-        super(UU, uU), this.intersectionThreshold = uU.intersectionThreshold
+    Ks.ForceGLSL = !1;
+    class ws extends rs.b {
+      constructor(ss, ds) {
+        super(ss, ds), this.intersectionThreshold = ds.intersectionThreshold
       }
       getClassName() {
         return "InstancedLinesMesh"
       }
     }
-    let xU = !1;
+    let Ls = !1;
 
-    function LU() {
-      xU || (xU = !0, nU.e._LinesMeshParser = (UU, uU) => WU.Parse(UU, uU))
-    }(tU = WU.prototype).enableEdgesRendering ?? (tU.enableEdgesRendering = (0, oU.g)("LinesMesh", "enableEdgesRendering")), (aU = KU.prototype).enableEdgesRendering ?? (aU.enableEdgesRendering = (0, oU.g)("InstancedLinesMesh", "enableEdgesRendering"))
+    function Vs() {
+      Ls || (Ls = !0, Xs.b._LinesMeshParser = (ss, ds) => Ks.Parse(ss, ds))
+    }(fs = Ks.prototype).enableEdgesRendering ?? (fs.enableEdgesRendering = (0, Ns.g)("LinesMesh", "enableEdgesRendering")), (Bs = ws.prototype).enableEdgesRendering ?? (Bs.enableEdgesRendering = (0, Ns.g)("InstancedLinesMesh", "enableEdgesRendering"))
   },
-  42042: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => gU
+  42002: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Gs
     });
-    var tU = FU(42047);
-    const aU = (UU, uU, FU) => UU ? UU.getClassName && "Mesh" === UU.getClassName() ? null : !UU.getClassName || "SubMesh" !== UU.getClassName() && "PhysicsBody" !== UU.getClassName() ? UU.clone ? UU.clone() : Array.isArray(UU) ? UU.slice() : FU && "object" === typeof UU ? {
-      ...UU
-    } : null : UU.clone(uU) : null;
-    class gU {
-      static DeepCopy(UU, uU, FU, gU) {
-        let pU = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const nU = function(UU) {
-          const uU = [];
+    var fs = xs(42004);
+    const Bs = (ss, ds, xs) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : xs && "object" === typeof ss ? {
+      ...ss
+    } : null : ss.clone(ds) : null;
+    class Gs {
+      static DeepCopy(ss, ds, xs, Gs) {
+        let Ys = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Xs = function(ss) {
+          const ds = [];
           do {
-            const FU = Object.getOwnPropertyNames(UU);
-            for (const UU of FU) - 1 === uU.indexOf(UU) && uU.push(UU)
-          } while (UU = Object.getPrototypeOf(UU));
-          return uU
-        }(UU);
-        for (const dU of nU) {
-          if ("_" === dU[0] && (!gU || -1 === gU.indexOf(dU))) continue;
-          if (dU.endsWith("Observable")) continue;
-          if (FU && -1 !== FU.indexOf(dU)) continue;
-          const nU = UU[dU],
-            AU = typeof nU;
-          if ("function" !== AU) try {
-            if ("object" === AU)
-              if (nU instanceof Uint8Array) uU[dU] = Uint8Array.from(nU);
-              else if (nU instanceof Array) {
-              if (uU[dU] = [], nU.length > 0)
-                if ("object" == typeof nU[0])
-                  for (let UU = 0; UU < nU.length; UU++) {
-                    const FU = aU(nU[UU], uU, pU); - 1 === uU[dU].indexOf(FU) && uU[dU].push(FU)
-                  } else uU[dU] = nU.slice(0)
-            } else uU[dU] = aU(nU, uU, pU);
-            else uU[dU] = nU
-          } catch (NU) {
-            tU.c.Warn(NU.message)
+            const xs = Object.getOwnPropertyNames(ss);
+            for (const ss of xs) - 1 === ds.indexOf(ss) && ds.push(ss)
+          } while (ss = Object.getPrototypeOf(ss));
+          return ds
+        }(ss);
+        for (const Es of Xs) {
+          if ("_" === Es[0] && (!Gs || -1 === Gs.indexOf(Es))) continue;
+          if (Es.endsWith("Observable")) continue;
+          if (xs && -1 !== xs.indexOf(Es)) continue;
+          const Xs = ss[Es],
+            qs = typeof Xs;
+          if ("function" !== qs) try {
+            if ("object" === qs)
+              if (Xs instanceof Uint8Array) ds[Es] = Uint8Array.from(Xs);
+              else if (Xs instanceof Array) {
+              if (ds[Es] = [], Xs.length > 0)
+                if ("object" == typeof Xs[0])
+                  for (let ss = 0; ss < Xs.length; ss++) {
+                    const xs = Bs(Xs[ss], ds, Ys); - 1 === ds[Es].indexOf(xs) && ds[Es].push(xs)
+                  } else ds[Es] = Xs.slice(0)
+            } else ds[Es] = Bs(Xs, ds, Ys);
+            else ds[Es] = Xs
+          } catch (rs) {
+            fs.d.Warn(rs.message)
           }
         }
       }
     }
   },
-  41232: (UU, uU, FU) => {
-    function tU() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (UU => {
-        const uU = 16 * Math.random() | 0;
-        return ("x" === UU ? uU : 3 & uU | 8).toString(16)
+  41150: (ss, ds, xs) => {
+    function fs() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ss => {
+        const ds = 16 * Math.random() | 0;
+        return ("x" === ss ? ds : 3 & ds | 8).toString(16)
       }))
     }
-    FU.d(uU, {
-      d: () => tU
+    xs.d(ds, {
+      d: () => fs
     })
   },
-  42047: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => tU
+  42004: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => fs
     });
-    class tU {
-      static _CheckLimit(UU, uU) {
-        let FU = tU._LogLimitOutputs[UU];
-        return FU ? FU.current++ : (FU = {
-          limit: uU,
+    class fs {
+      static _CheckLimit(ss, ds) {
+        let xs = fs._LogLimitOutputs[ss];
+        return xs ? xs.current++ : (xs = {
+          limit: ds,
           current: 1
-        }, tU._LogLimitOutputs[UU] = FU), FU.current <= FU.limit
+        }, fs._LogLimitOutputs[ss] = xs), xs.current <= xs.limit
       }
-      static _GenerateLimitMessage(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const FU = tU._LogLimitOutputs[UU];
-        if (!FU || !tU.MessageLimitReached) return;
-        const aU = this._Levels[uU];
-        FU.current === FU.limit && tU[aU.name](tU.MessageLimitReached.replace(/%LIMIT%/g, "" + FU.limit).replace(/%TYPE%/g, aU.name ?? ""))
+      static _GenerateLimitMessage(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const xs = fs._LogLimitOutputs[ss];
+        if (!xs || !fs.MessageLimitReached) return;
+        const Bs = this._Levels[ds];
+        xs.current === xs.limit && fs[Bs.name](fs.MessageLimitReached.replace(/%LIMIT%/g, "" + xs.limit).replace(/%TYPE%/g, Bs.name ?? ""))
       }
-      static _AddLogEntry(UU) {
-        tU._LogCache = UU + tU._LogCache, tU.OnNewCacheEntry && tU.OnNewCacheEntry(UU)
+      static _AddLogEntry(ss) {
+        fs._LogCache = ss + fs._LogCache, fs.OnNewCacheEntry && fs.OnNewCacheEntry(ss)
       }
-      static _FormatMessage(UU) {
-        const uU = UU => UU < 10 ? "0" + UU : "" + UU,
-          FU = new Date;
-        return "[" + uU(FU.getHours()) + ":" + uU(FU.getMinutes()) + ":" + uU(FU.getSeconds()) + "]: " + UU
+      static _FormatMessage(ss) {
+        const ds = ss => ss < 10 ? "0" + ss : "" + ss,
+          xs = new Date;
+        return "[" + ds(xs.getHours()) + ":" + ds(xs.getMinutes()) + ":" + ds(xs.getSeconds()) + "]: " + ss
       }
-      static _LogDisabled(UU, uU) {}
+      static _LogDisabled(ss, ds) {}
       static _LogEnabled() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          uU = arguments.length > 1 ? arguments[1] : void 0,
-          FU = arguments.length > 2 ? arguments[2] : void 0;
-        const aU = Array.isArray(uU) ? uU[0] : uU;
-        if (void 0 !== FU && !tU._CheckLimit(aU, FU)) return;
-        const gU = tU._FormatMessage(aU),
-          pU = this._Levels[UU],
-          nU = Array.isArray(uU) ? uU.slice(1) : [];
-        pU.logFunc && pU.logFunc("BJS - " + gU, ...nU);
-        const NU = `<div style='color:${pU.color}'>${gU}</div><br>`;
-        tU._AddLogEntry(NU), tU._GenerateLimitMessage(aU, UU)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ds = arguments.length > 1 ? arguments[1] : void 0,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        const Bs = Array.isArray(ds) ? ds[0] : ds;
+        if (void 0 !== xs && !fs._CheckLimit(Bs, xs)) return;
+        const Gs = fs._FormatMessage(Bs),
+          Ys = this._Levels[ss],
+          Xs = Array.isArray(ds) ? ds.slice(1) : [];
+        Ys.logFunc && Ys.logFunc("BJS - " + Gs, ...Xs);
+        const rs = `<div style='color:${Ys.color}'>${Gs}</div><br>`;
+        fs._AddLogEntry(rs), fs._GenerateLimitMessage(Bs, ss)
       }
       static get LogCache() {
-        return tU._LogCache
+        return fs._LogCache
       }
       static ClearLogCache() {
-        tU._LogCache = "", tU._LogLimitOutputs = {}, tU.errorsCount = 0
+        fs._LogCache = "", fs._LogLimitOutputs = {}, fs.errorsCount = 0
       }
-      static set LogLevels(UU) {
-        tU.Log = tU._LogDisabled, tU.Warn = tU._LogDisabled, tU.Error = tU._LogDisabled;
-        const uU = [tU.MessageLogLevel, tU.WarningLogLevel, tU.ErrorLogLevel];
-        for (const FU of uU)
-          if ((UU & FU) === FU) {
-            const UU = this._Levels[FU];
-            tU[UU.name] = tU._LogEnabled.bind(tU, FU)
+      static set LogLevels(ss) {
+        fs.Log = fs._LogDisabled, fs.Warn = fs._LogDisabled, fs.Error = fs._LogDisabled;
+        const ds = [fs.MessageLogLevel, fs.WarningLogLevel, fs.ErrorLogLevel];
+        for (const xs of ds)
+          if ((ss & xs) === xs) {
+            const ss = this._Levels[xs];
+            fs[ss.name] = fs._LogEnabled.bind(fs, xs)
           }
       }
     }
-    tU.NoneLogLevel = 0, tU.MessageLogLevel = 1, tU.WarningLogLevel = 2, tU.ErrorLogLevel = 4, tU.AllLogLevel = 7, tU.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", tU._LogCache = "", tU._LogLimitOutputs = {}, tU._Levels = [{}, {
+    fs.NoneLogLevel = 0, fs.MessageLogLevel = 1, fs.WarningLogLevel = 2, fs.ErrorLogLevel = 4, fs.AllLogLevel = 7, fs.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", fs._LogCache = "", fs._LogLimitOutputs = {}, fs._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -828,15 +828,15 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], tU.errorsCount = 0, tU.Log = tU._LogEnabled.bind(tU, tU.MessageLogLevel), tU.Warn = tU._LogEnabled.bind(tU, tU.WarningLogLevel), tU.Error = tU._LogEnabled.bind(tU, tU.ErrorLogLevel)
+    }], fs.errorsCount = 0, fs.Log = fs._LogEnabled.bind(fs, fs.MessageLogLevel), fs.Warn = fs._LogEnabled.bind(fs, fs.WarningLogLevel), fs.Error = fs._LogEnabled.bind(fs, fs.ErrorLogLevel)
   },
-  43845: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => tU.g
+  43812: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => fs.h
     });
-    var tU = FU(43850);
-    (0, tU.e)()
+    var fs = xs(43818);
+    (0, fs.e)()
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

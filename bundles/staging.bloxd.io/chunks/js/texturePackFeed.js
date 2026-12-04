@@ -1,30 +1,30 @@
 export const id = 74;
 export const ids = [74];
 export const modules = {
-  57698: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      startPageTexturePackFeed: () => pU
+  57539: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      startPageTexturePackFeed: () => Ys
     });
-    var tU = FU(1437),
-      aU = FU(34),
-      gU = FU(57689);
+    var fs = xs(1429),
+      Bs = xs(31),
+      Gs = xs(57524);
 
-    function pU(UU, uU) {
-      const FU = new gU.b({
-        store: aU.e,
-        warn: UU,
-        oneShot: uU,
-        fetchLatest: async UU => {
-          const uU = await fetch(`${tU.clientSideServerUrls.texturePackUrl}/${UU}.json`, {
+    function Ys(ss, ds) {
+      const xs = new Gs.c({
+        store: Bs.g,
+        warn: ss,
+        oneShot: ds,
+        fetchLatest: async ss => {
+          const ds = await fetch(`${fs.clientSideServerUrls.texturePackUrl}/${ss}.json`, {
             cache: "reload"
           });
-          if (!uU.ok) throw new Error(`fetching texture pack ${UU} answered HTTP ${uU.status}`);
-          return await uU.json()
+          if (!ds.ok) throw new Error(`fetching texture pack ${ss} answered HTTP ${ds.status}`);
+          return await ds.json()
         }
       });
-      return (0, gU.e)(FU), FU
+      return (0, Gs.e)(xs), xs
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

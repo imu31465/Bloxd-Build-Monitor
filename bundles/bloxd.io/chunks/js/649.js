@@ -1,29 +1,29 @@
 export const id = 649;
 export const ids = [649];
 export const modules = {
-  56333: UU => {
-    function uU(UU) {
-      var uU = new Error("Cannot find module '" + UU + "'");
-      throw uU.code = "MODULE_NOT_FOUND", uU
+  56152: ss => {
+    function ds(ss) {
+      var ds = new Error("Cannot find module '" + ss + "'");
+      throw ds.code = "MODULE_NOT_FOUND", ds
     }
-    uU.keys = () => [], uU.resolve = uU, uU.id = 56333, UU.exports = uU
+    ds.keys = () => [], ds.resolve = ds, ds.id = 56152, ss.exports = ds
   },
-  56393: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => tU,
-      g: () => aU
+  56219: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs,
+      h: () => Bs
     });
-    const tU = "Sends one question to the AI",
-      aU = {
-        title: tU,
+    const fs = "Sends one question to the AI",
+      Bs = {
+        title: fs,
         "data-asks-ai": !0
       }
   },
-  56307: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => tU
+  56121: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs
     });
-    const tU = String.raw`
+    const fs = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -1827,7 +1827,7 @@ despawnVehicle(vehicleId: EntityId): void
  */
 addFollowingEntityToPlayer(playerId: EntityId, eId: EntityId, offset?: number[], followsPlayerRotation?: boolean): void
 /**
- * Remove following entity from an entity
+ * Remove following entity from an entity. Does nothing for an entity that follows nothing, such as a dropped item
  * @param playerId
  * @param entityEId
  */
@@ -2664,10 +2664,12 @@ type BedwarsShopItemMeta = {
 	stackable?: true
 	/** A tiered line's offer (gear, Alarm): how many of its \`total\` tiers the player owns, all of them once maxed */
 	tiers?: { owned: number; total: number }
-	/** One of the Upgrade board's stats: \`tiers.owned\` of its tiers owned, each tier's price in the item's currency */
-	board?: { stat: BedwarsBoardStat; prices: number[] }
+	/** One of the Upgrade board's stats, \`tiers.owned\` of its tiers owned: the item is its next tier, or its maxed one */
+	board?: BedwarsBoardStat
 	/** Can no longer be had (Fortified Bed once the bed is gone): shown crossed out rather than owned */
 	lost?: true
+	/** Its Quick Buy entry, the same for every tier of a line: set on the items a player can pin, in every tab */
+	pin?: string
 }
 type BedwarsBoardStat = (_TypeOf["bedwarsBoardStats"])[number]
 type SchematicId = string
@@ -2685,7 +2687,14 @@ type ShopCategoryConfig = Partial<{
 }>
 type SmpShopCategoryKind = "sell" | "market" | "collect" | "orders" | "myOrders"
 type LoadoutShopCategory = { slot: "gun" } | { slot: "perk"; tier: number; points: number; pointsCurrency: string }
-type BedwarsShopCategory = { tab: BedwarsShopTab }
+type BedwarsShopCategory = {
+	tab: BedwarsShopTab
+	/**
+	 * Quick Buy's, for a player who may edit it: the \`pin\` of each item they pinned, in their order, Reset's list and how
+	 * many they may pin
+	 */
+	quickBuy?: { pins: string[]; defaults: string[]; maxPins: number }
+}
 type BedwarsShopTab = "quickBuy" | "blocks" | "combat" | "utility" | "upgrades" | "lucky" | "luckyUpgrades"
 type OtherEntitySetting = keyof OtherEntitySettings
 type EntityMeshScalingMap = {
@@ -4311,21 +4320,21 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  56376: UU => {
-    function uU(UU) {
-      var uU = new Error("Cannot find module '" + UU + "'");
-      throw uU.code = "MODULE_NOT_FOUND", uU
+  56203: ss => {
+    function ds(ss) {
+      var ds = new Error("Cannot find module '" + ss + "'");
+      throw ds.code = "MODULE_NOT_FOUND", ds
     }
-    uU.keys = () => [], uU.resolve = uU, uU.id = 56376, UU.exports = uU
+    ds.keys = () => [], ds.resolve = ds, ds.id = 56203, ss.exports = ds
   },
-  56325: () => {},
-  56365: () => {},
-  56351: () => {},
-  56381: () => {},
-  56363: () => {},
-  56358: () => {},
-  56346: () => {},
-  56368: () => {}
+  56145: () => {},
+  56187: () => {},
+  56178: () => {},
+  56206: () => {},
+  56184: () => {},
+  56180: () => {},
+  56169: () => {},
+  56195: () => {}
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

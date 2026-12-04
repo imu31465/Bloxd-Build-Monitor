@@ -1,14 +1,14 @@
 export const id = 258;
 export const ids = [258];
 export const modules = {
-  36972: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => SU,
-      g: () => JU,
-      j: () => zU
+  36905: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ts,
+      f: () => Us,
+      i: () => vs
     });
-    var tU = FU(36975);
-    const aU = {
+    var fs = xs(36908);
+    const Bs = {
         fileBytes: 4194304,
         vertices: 65535,
         indices: 196608,
@@ -20,7 +20,7 @@ export const modules = {
         images: 8,
         imageSide: 1024
       },
-      gU = {
+      Gs = {
         items: 1024,
         perFile: 1024,
         surfaces: 256,
@@ -28,471 +28,471 @@ export const modules = {
         bounds: 16,
         attributeMembers: 32
       },
-      pU = 1048576,
-      nU = "is not a binary glTF 2.0 file",
-      NU = "loads data from outside the file",
-      dU = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
-      AU = {
+      Ys = 1048576,
+      Xs = "is not a binary glTF 2.0 file",
+      rs = "loads data from outside the file",
+      Es = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
+      qs = {
         POSITION: "VEC3",
         NORMAL: "VEC3",
         TEXCOORD_0: "VEC2",
         COLOR_0: "VEC4"
       },
-      oU = {
+      Ns = {
         type: "VEC2",
         componentTypes: [5126, 5121, 5123]
       },
-      WU = {
+      Ks = {
         TANGENT: {
           type: "VEC4",
           componentTypes: [5126]
         },
-        TEXCOORD_1: oU,
-        TEXCOORD_2: oU,
-        TEXCOORD_3: oU,
-        TEXCOORD_4: oU,
-        TEXCOORD_5: oU
+        TEXCOORD_1: Ns,
+        TEXCOORD_2: Ns,
+        TEXCOORD_3: Ns,
+        TEXCOORD_4: Ns,
+        TEXCOORD_5: Ns
       },
-      KU = new Set(tU.f.map((UU => {
-        let [uU] = UU;
-        return uU
+      ws = new Set(fs.f.map((ss => {
+        let [ds] = ss;
+        return ds
       }))),
-      xU = {
+      Ls = {
         1: "line",
         2: "line loop",
         3: "line strip",
         5: "triangle strip",
         6: "triangle fan"
       },
-      LU = 5126;
+      Vs = 5126;
 
-    function eU(UU) {
-      return UU.toLocaleString("en-US")
+    function Fs(ss) {
+      return ss.toLocaleString("en-US")
     }
 
-    function bU(UU, uU, FU) {
-      return UU > uU ? `has ${eU(UU)} ${FU} (the limit is ${eU(uU)})` : null
+    function is(ss, ds, xs) {
+      return ss > ds ? `has ${Fs(ss)} ${xs} (the limit is ${Fs(ds)})` : null
     }
 
-    function qU(UU, uU) {
-      return Number.isInteger(UU) && UU >= 0 && UU < (null !== uU && void 0 !== uU ? uU : 0)
+    function Os(ss, ds) {
+      return Number.isInteger(ss) && ss >= 0 && ss < (null !== ds && void 0 !== ds ? ds : 0)
     }
 
-    function CU(UU) {
-      return Number.isInteger(UU) && UU >= 0
+    function ps(ss) {
+      return Number.isInteger(ss) && ss >= 0
     }
 
-    function vU(UU, uU) {
-      return void 0 !== UU && (!Array.isArray(UU) || UU.length > uU)
+    function us(ss, ds) {
+      return void 0 !== ss && (!Array.isArray(ss) || ss.length > ds)
     }
 
-    function iU(UU, uU) {
-      return "object" === typeof UU && null !== UU && Object.keys(UU).length > uU
+    function gs(ss, ds) {
+      return "object" === typeof ss && null !== ss && Object.keys(ss).length > ds
     }
 
-    function sU(UU) {
-      var uU;
-      return `${UU.normalized?"normalized ":""}${null!==(uU=tU.e[UU.componentType])&&void 0!==uU?uU:UU.componentType} ${UU.type}`
+    function es(ss) {
+      var ds;
+      return `${ss.normalized?"normalized ":""}${null!==(ds=fs.d[ss.componentType])&&void 0!==ds?ds:ss.componentType} ${ss.type}`
     }
 
-    function GU(UU) {
-      const uU = uU => {
-        var FU;
-        return null !== (FU = UU[uU]) && void 0 !== FU ? FU : -1
+    function Rs(ss) {
+      const ds = ds => {
+        var xs;
+        return null !== (xs = ss[ds]) && void 0 !== xs ? xs : -1
       };
-      return 255 === uU(0) && 216 === uU(1) ? "JPEG" : 82 === uU(0) && 73 === uU(1) && 87 === uU(8) && 69 === uU(9) ? "WebP" : 171 === uU(0) && 75 === uU(1) && 84 === uU(2) && 88 === uU(3) ? "KTX2" : "non-PNG"
+      return 255 === ds(0) && 216 === ds(1) ? "JPEG" : 82 === ds(0) && 73 === ds(1) && 87 === ds(8) && 69 === ds(9) ? "WebP" : 171 === ds(0) && 75 === ds(1) && 84 === ds(2) && 88 === ds(3) ? "KTX2" : "non-PNG"
     }
 
-    function PU(UU) {
-      return UU.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((uU, FU) => UU[FU] === uU)) && 73 === UU[12] && 72 === UU[13] && 68 === UU[14] && 82 === UU[15]
+    function Ss(ss) {
+      return ss.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((ds, xs) => ss[xs] === ds)) && 73 === ss[12] && 72 === ss[13] && 68 === ss[14] && 82 === ss[15]
     }
 
-    function hU(UU) {
-      return /^[aeiou]/i.test(UU) ? `an ${UU}` : `a ${UU}`
+    function bs(ss) {
+      return /^[aeiou]/i.test(ss) ? `an ${ss}` : `a ${ss}`
     }
 
-    function EU(UU) {
-      const uU = UU.byteStride;
-      return void 0 === uU || Number.isInteger(uU) && uU >= 4 && uU <= 252 && uU % 4 === 0
+    function Ws(ss) {
+      const ds = ss.byteStride;
+      return void 0 === ds || Number.isInteger(ds) && ds >= 4 && ds <= 252 && ds % 4 === 0
     }
 
-    function yU(UU, uU, FU) {
-      var tU, aU;
-      const gU = null === (tU = UU.bufferViews) || void 0 === tU ? void 0 : tU[FU];
-      if (!gU || !uU || 0 !== gU.buffer) return null;
-      const pU = null !== (aU = gU.byteOffset) && void 0 !== aU ? aU : 0;
-      return !CU(pU) || !CU(gU.byteLength) || pU + gU.byteLength > uU.byteLength ? null : uU.subarray(pU, pU + gU.byteLength)
+    function cs(ss, ds, xs) {
+      var fs, Bs;
+      const Gs = null === (fs = ss.bufferViews) || void 0 === fs ? void 0 : fs[xs];
+      if (!Gs || !ds || 0 !== Gs.buffer) return null;
+      const Ys = null !== (Bs = Gs.byteOffset) && void 0 !== Bs ? Bs : 0;
+      return !ps(Ys) || !ps(Gs.byteLength) || Ys + Gs.byteLength > ds.byteLength ? null : ds.subarray(Ys, Ys + Gs.byteLength)
     }
 
-    function cU(UU, uU) {
-      var FU, aU, gU;
-      const pU = tU.k[uU.type],
-        nU = tU.d[uU.componentType];
-      if (!pU || !nU || !Number.isInteger(uU.count) || uU.count < 0) return !1;
-      if (void 0 === uU.bufferView) return !0;
-      const NU = null === (FU = UU.bufferViews) || void 0 === FU ? void 0 : FU[uU.bufferView],
-        dU = null !== (aU = uU.byteOffset) && void 0 !== aU ? aU : 0;
-      if (!NU || !CU(dU) || dU % nU !== 0) return !1;
-      const AU = pU * nU,
-        oU = null !== (gU = NU.byteStride) && void 0 !== gU ? gU : AU;
-      if (oU < AU) return !1;
-      return (0 === uU.count ? 0 : dU + oU * (uU.count - 1) + AU) <= NU.byteLength
+    function Hs(ss, ds) {
+      var xs, Bs, Gs;
+      const Ys = fs.n[ds.type],
+        Xs = fs.c[ds.componentType];
+      if (!Ys || !Xs || !Number.isInteger(ds.count) || ds.count < 0) return !1;
+      if (void 0 === ds.bufferView) return !0;
+      const rs = null === (xs = ss.bufferViews) || void 0 === xs ? void 0 : xs[ds.bufferView],
+        Es = null !== (Bs = ds.byteOffset) && void 0 !== Bs ? Bs : 0;
+      if (!rs || !ps(Es) || Es % Xs !== 0) return !1;
+      const qs = Ys * Xs,
+        Ns = null !== (Gs = rs.byteStride) && void 0 !== Gs ? Gs : qs;
+      if (Ns < qs) return !1;
+      return (0 === ds.count ? 0 : Es + Ns * (ds.count - 1) + qs) <= rs.byteLength
     }
 
-    function zU(UU) {
-      return UU > aU.fileBytes ? `is ${(UU/pU).toFixed(1)} MiB (the limit is ${aU.fileBytes/pU} MiB)` : null
+    function vs(ss) {
+      return ss > Bs.fileBytes ? `is ${(ss/Ys).toFixed(1)} MiB (the limit is ${Bs.fileBytes/Ys} MiB)` : null
     }
 
-    function JU(UU, uU) {
+    function Us(ss, ds) {
       try {
-        return function(UU, uU) {
-          var FU, pU, oU, eU, CU, zU, JU, SU, ZU, jU, QU, rU, IU, kU, BU, MU, XU;
-          const RU = Array.isArray(UU.extensionsUsed) && UU.extensionsUsed.includes("KHR_draco_mesh_compression");
-          if (function(UU, uU) {
-              var FU, tU;
+        return function(ss, ds) {
+          var xs, Ys, Ns, Fs, ps, vs, Us, Ts, ys, Zs, Cs, As, zs, as, ls, os, ms;
+          const Is = Array.isArray(ss.extensionsUsed) && ss.extensionsUsed.includes("KHR_draco_mesh_compression");
+          if (function(ss, ds) {
+              var xs, fs;
               const {
-                items: aU,
-                perFile: pU,
-                surfaces: nU,
-                few: NU,
-                bounds: dU,
-                attributeMembers: AU
-              } = gU;
-              if (vU(UU.extensionsRequired, NU) || vU(UU.animations, 1 / 0) || vU(UU.skins, 1 / 0)) return !0;
-              if (null !== (FU = UU.animations) && void 0 !== FU && FU.length || null !== (tU = UU.skins) && void 0 !== tU && tU.length) return !1;
+                items: Bs,
+                perFile: Ys,
+                surfaces: Xs,
+                few: rs,
+                bounds: Es,
+                attributeMembers: qs
+              } = Gs;
+              if (us(ss.extensionsRequired, rs) || us(ss.animations, 1 / 0) || us(ss.skins, 1 / 0)) return !0;
+              if (null !== (xs = ss.animations) && void 0 !== xs && xs.length || null !== (fs = ss.skins) && void 0 !== fs && fs.length) return !1;
               if ([
-                  [UU.buffers, NU],
-                  [UU.scenes, NU],
-                  [UU.bufferViews, aU],
-                  [UU.accessors, aU],
-                  [UU.nodes, aU],
-                  [UU.meshes, aU],
-                  [UU.materials, nU],
-                  [UU.textures, nU],
-                  [UU.samplers, nU],
-                  [UU.images, nU]
-                ].some((UU => {
-                  let [uU, FU] = UU;
-                  return vU(uU, FU)
+                  [ss.buffers, rs],
+                  [ss.scenes, rs],
+                  [ss.bufferViews, Bs],
+                  [ss.accessors, Bs],
+                  [ss.nodes, Bs],
+                  [ss.meshes, Bs],
+                  [ss.materials, Xs],
+                  [ss.textures, Xs],
+                  [ss.samplers, Xs],
+                  [ss.images, Xs]
+                ].some((ss => {
+                  let [ds, xs] = ss;
+                  return us(ds, xs)
                 }))) return !0;
-              for (const gU of null !== (oU = UU.accessors) && void 0 !== oU ? oU : []) {
-                var oU, WU, KU;
-                if (Number.isInteger(gU.count) && (!Number.isSafeInteger(gU.count) || Object.is(gU.count, -0)) || vU(null !== (WU = gU.min) && void 0 !== WU ? WU : void 0, dU) || vU(null !== (KU = gU.max) && void 0 !== KU ? KU : void 0, dU)) return !0
+              for (const Gs of null !== (Ns = ss.accessors) && void 0 !== Ns ? Ns : []) {
+                var Ns, Ks, ws;
+                if (Number.isInteger(Gs.count) && (!Number.isSafeInteger(Gs.count) || Object.is(Gs.count, -0)) || us(null !== (Ks = Gs.min) && void 0 !== Ks ? Ks : void 0, Es) || us(null !== (ws = Gs.max) && void 0 !== ws ? ws : void 0, Es)) return !0
               }
-              for (const gU of null !== (xU = UU.scenes) && void 0 !== xU ? xU : []) {
-                var xU;
-                if (vU(gU.nodes, aU)) return !0
+              for (const Gs of null !== (Ls = ss.scenes) && void 0 !== Ls ? Ls : []) {
+                var Ls;
+                if (us(Gs.nodes, Bs)) return !0
               }
-              let LU = 0;
-              for (const gU of null !== (eU = UU.nodes) && void 0 !== eU ? eU : []) {
-                var eU, bU, qU;
-                if (vU(gU.children, pU)) return !0;
-                LU += null !== (bU = null === (qU = gU.children) || void 0 === qU ? void 0 : qU.length) && void 0 !== bU ? bU : 0
+              let Vs = 0;
+              for (const Gs of null !== (Fs = ss.nodes) && void 0 !== Fs ? Fs : []) {
+                var Fs, is, Os;
+                if (us(Gs.children, Ys)) return !0;
+                Vs += null !== (is = null === (Os = Gs.children) || void 0 === Os ? void 0 : Os.length) && void 0 !== is ? is : 0
               }
-              if (LU > pU) return !0;
-              let CU = 0;
-              for (const gU of null !== (sU = UU.meshes) && void 0 !== sU ? sU : []) {
-                var sU;
-                if (!Array.isArray(gU.primitives)) return !0;
-                if (CU += gU.primitives.length, CU > pU) return !0;
-                for (const UU of gU.primitives) {
-                  var GU;
-                  const FU = uU ? null === (GU = UU.extensions) || void 0 === GU ? void 0 : GU.KHR_draco_mesh_compression : void 0;
-                  if (iU(UU.attributes, AU) || iU(null === FU || void 0 === FU ? void 0 : FU.attributes, AU)) return !0
+              if (Vs > Ys) return !0;
+              let ps = 0;
+              for (const Gs of null !== (es = ss.meshes) && void 0 !== es ? es : []) {
+                var es;
+                if (!Array.isArray(Gs.primitives)) return !0;
+                if (ps += Gs.primitives.length, ps > Ys) return !0;
+                for (const ss of Gs.primitives) {
+                  var Rs;
+                  const xs = ds ? null === (Rs = ss.extensions) || void 0 === Rs ? void 0 : Rs.KHR_draco_mesh_compression : void 0;
+                  if (gs(ss.attributes, qs) || gs(null === xs || void 0 === xs ? void 0 : xs.attributes, qs)) return !0
                 }
               }
               return !1
-            }(UU, RU)) return nU;
-          const fU = null === (FU = UU.asset) || void 0 === FU ? void 0 : FU.version;
-          if ("string" !== typeof fU || !/^2\.\d+/.test(fU)) return `uses glTF version ${null!==fU&&void 0!==fU?fU:"(none)"}`;
-          const lU = null === (pU = UU.asset) || void 0 === pU ? void 0 : pU.minVersion;
-          if (void 0 !== lU && "2.0" !== lU) return `uses glTF version ${lU}`;
-          for (const tU of null !== (OU = UU.extensionsRequired) && void 0 !== OU ? OU : []) {
-            var OU;
-            if (!dU.has(tU)) return `requires the glTF extension ${tU}`
+            }(ss, Is)) return Xs;
+          const Qs = null === (xs = ss.asset) || void 0 === xs ? void 0 : xs.version;
+          if ("string" !== typeof Qs || !/^2\.\d+/.test(Qs)) return `uses glTF version ${null!==Qs&&void 0!==Qs?Qs:"(none)"}`;
+          const ks = null === (Ys = ss.asset) || void 0 === Ys ? void 0 : Ys.minVersion;
+          if (void 0 !== ks && "2.0" !== ks) return `uses glTF version ${ks}`;
+          for (const fs of null !== (Ps = ss.extensionsRequired) && void 0 !== Ps ? Ps : []) {
+            var Ps;
+            if (!Es.has(fs)) return `requires the glTF extension ${fs}`
           }
-          if (null !== (oU = UU.animations) && void 0 !== oU && oU.length) return "has animations";
-          if (null !== (eU = UU.skins) && void 0 !== eU && eU.length) return "uses skins";
-          const TU = null !== (CU = UU.buffers) && void 0 !== CU ? CU : [];
-          for (const [tU, aU] of TU.entries()) {
-            if (void 0 !== aU.uri) return NU;
-            if (tU > 0 || !uU) return nU
+          if (null !== (Ns = ss.animations) && void 0 !== Ns && Ns.length) return "has animations";
+          if (null !== (Fs = ss.skins) && void 0 !== Fs && Fs.length) return "uses skins";
+          const ns = null !== (ps = ss.buffers) && void 0 !== ps ? ps : [];
+          for (const [fs, Bs] of ns.entries()) {
+            if (void 0 !== Bs.uri) return rs;
+            if (fs > 0 || !ds) return Xs
           }
-          for (const [tU, aU] of(null !== (HU = UU.bufferViews) && void 0 !== HU ? HU : []).entries()) {
-            var HU;
-            if (!yU(UU, uU, tU) || !EU(aU)) return nU
+          for (const [fs, Bs] of(null !== (Ms = ss.bufferViews) && void 0 !== Ms ? Ms : []).entries()) {
+            var Ms;
+            if (!cs(ss, ds, fs) || !Ws(Bs)) return Xs
           }
-          const mU = null !== (zU = UU.accessors) && void 0 !== zU ? zU : [];
-          for (const tU of mU) {
-            if (void 0 !== tU.sparse) return "uses sparse accessors";
-            const uU = Number.isInteger(tU.count) ? bU(tU.count, aU.accessorElements, "elements in an accessor") : null;
-            if (uU) return uU;
-            if (!cU(UU, tU)) return nU
+          const ts = null !== (vs = ss.accessors) && void 0 !== vs ? vs : [];
+          for (const fs of ts) {
+            if (void 0 !== fs.sparse) return "uses sparse accessors";
+            const ds = Number.isInteger(fs.count) ? is(fs.count, Bs.accessorElements, "elements in an accessor") : null;
+            if (ds) return ds;
+            if (!Hs(ss, fs)) return Xs
           }
-          const wU = null !== (JU = UU.scenes) && void 0 !== JU ? JU : [];
-          if (1 !== wU.length) return `has ${wU.length} scenes`;
-          const YU = (0, tU.s)(UU);
-          if (void 0 !== YU && 0 !== YU) return nU;
-          const VU = null !== (SU = UU.nodes) && void 0 !== SU ? SU : [],
-            DU = null !== (ZU = UU.meshes) && void 0 !== ZU ? ZU : [],
-            Uu = null !== (jU = UU.materials) && void 0 !== jU ? jU : [],
-            uu = null !== (QU = UU.textures) && void 0 !== QU ? QU : [],
-            Fu = null !== (rU = UU.images) && void 0 !== rU ? rU : [],
-            tu = null !== (IU = null !== (kU = null !== (BU = bU(VU.length, aU.nodes, "nodes")) && void 0 !== BU ? BU : bU(DU.length, aU.meshes, "meshes")) && void 0 !== kU ? kU : bU(Uu.length, aU.materials, "materials")) && void 0 !== IU ? IU : bU(Fu.length, aU.images, "images");
-          if (tu) return tu;
-          const au = new Set;
-          for (const tU of VU)
-            for (const UU of null !== (gu = tU.children) && void 0 !== gu ? gu : []) {
-              var gu;
-              if (!qU(UU, VU.length) || au.has(UU)) return nU;
-              au.add(UU)
+          const hs = null !== (Us = ss.scenes) && void 0 !== Us ? Us : [];
+          if (1 !== hs.length) return `has ${hs.length} scenes`;
+          const Ds = (0, fs.y)(ss);
+          if (void 0 !== Ds && 0 !== Ds) return Xs;
+          const sj = null !== (Ts = ss.nodes) && void 0 !== Ts ? Ts : [],
+            jj = null !== (ys = ss.meshes) && void 0 !== ys ? ys : [],
+            dj = null !== (Zs = ss.materials) && void 0 !== Zs ? Zs : [],
+            xj = null !== (Cs = ss.textures) && void 0 !== Cs ? Cs : [],
+            fj = null !== (As = ss.images) && void 0 !== As ? As : [],
+            Jj = null !== (zs = null !== (as = null !== (ls = is(sj.length, Bs.nodes, "nodes")) && void 0 !== ls ? ls : is(jj.length, Bs.meshes, "meshes")) && void 0 !== as ? as : is(dj.length, Bs.materials, "materials")) && void 0 !== zs ? zs : is(fj.length, Bs.images, "images");
+          if (Jj) return Jj;
+          const Bj = new Set;
+          for (const fs of sj)
+            for (const ss of null !== (Gj = fs.children) && void 0 !== Gj ? Gj : []) {
+              var Gj;
+              if (!Os(ss, sj.length) || Bj.has(ss)) return Xs;
+              Bj.add(ss)
             }
-          const pu = new Set,
-            nu = UU => {
-              var uU;
-              return !pu.has(UU) && (pu.add(UU), (null !== (uU = VU[UU].children) && void 0 !== uU ? uU : []).every(nu))
+          const Yj = new Set,
+            Xj = ss => {
+              var ds;
+              return !Yj.has(ss) && (Yj.add(ss), (null !== (ds = sj[ss].children) && void 0 !== ds ? ds : []).every(Xj))
             };
-          for (const tU of null !== (Nu = wU[0].nodes) && void 0 !== Nu ? Nu : []) {
-            var Nu;
-            if (!qU(tU, VU.length) || au.has(tU) || !nu(tU)) return nU
+          for (const fs of null !== (rj = hs[0].nodes) && void 0 !== rj ? rj : []) {
+            var rj;
+            if (!Os(fs, sj.length) || Bj.has(fs) || !Xj(fs)) return Xs
           }
-          for (const tU of VU) {
-            if (void 0 !== tU.matrix) return "uses node matrices";
-            if (void 0 !== tU.skin) return "uses skins";
-            if (void 0 !== tU.weights) return "uses morph targets";
-            if (void 0 !== tU.mesh && !qU(tU.mesh, DU.length)) return nU;
-            const UU = [
-              [tU.translation, 3],
-              [tU.rotation, 4],
-              [tU.scale, 3]
+          for (const fs of sj) {
+            if (void 0 !== fs.matrix) return "uses node matrices";
+            if (void 0 !== fs.skin) return "uses skins";
+            if (void 0 !== fs.weights) return "uses morph targets";
+            if (void 0 !== fs.mesh && !Os(fs.mesh, jj.length)) return Xs;
+            const ss = [
+              [fs.translation, 3],
+              [fs.rotation, 4],
+              [fs.scale, 3]
             ];
-            for (const [uU, FU] of UU)
-              if (void 0 !== uU && (!Array.isArray(uU) || uU.length !== FU || !uU.every((UU => Number.isFinite(UU))))) return nU
+            for (const [ds, xs] of ss)
+              if (void 0 !== ds && (!Array.isArray(ds) || ds.length !== xs || !ds.every((ss => Number.isFinite(ss))))) return Xs
           }
-          let du = -1,
-            Au = 0,
-            ou = 0,
-            Wu = null;
-          for (const aU of DU) {
-            if (void 0 !== aU.weights) return "uses morph targets";
-            if (0 === aU.primitives.length) return nU;
-            for (const FU of aU.primitives) {
-              var Ku, xu;
-              const aU = null !== (Ku = FU.mode) && void 0 !== Ku ? Ku : 4;
-              var Lu;
-              if (4 !== aU && 0 !== aU) return `uses ${null!==(Lu=xU[aU])&&void 0!==Lu?Lu:`mode ${aU}`} primitives`;
-              if (void 0 !== FU.targets) return "uses morph targets";
-              if (void 0 !== FU.material && !qU(FU.material, Uu.length)) return nU;
-              const gU = RU ? null === (xu = FU.extensions) || void 0 === xu ? void 0 : xu.KHR_draco_mesh_compression : void 0;
-              if (gU) {
-                if (4 !== aU) return "uses Draco-compressed points";
-                if (!yU(UU, uU, gU.bufferView) || "object" !== typeof gU.attributes) return nU
+          let Ej = -1,
+            qj = 0,
+            Nj = 0,
+            Kj = null;
+          for (const Bs of jj) {
+            if (void 0 !== Bs.weights) return "uses morph targets";
+            if (0 === Bs.primitives.length) return Xs;
+            for (const xs of Bs.primitives) {
+              var wj, Lj;
+              const Bs = null !== (wj = xs.mode) && void 0 !== wj ? wj : 4;
+              var Vj;
+              if (4 !== Bs && 0 !== Bs) return `uses ${null!==(Vj=Ls[Bs])&&void 0!==Vj?Vj:`mode ${Bs}`} primitives`;
+              if (void 0 !== xs.targets) return "uses morph targets";
+              if (void 0 !== xs.material && !Os(xs.material, dj.length)) return Xs;
+              const Gs = Is ? null === (Lj = xs.extensions) || void 0 === Lj ? void 0 : Lj.KHR_draco_mesh_compression : void 0;
+              if (Gs) {
+                if (4 !== Bs) return "uses Draco-compressed points";
+                if (!cs(ss, ds, Gs.bufferView) || "object" !== typeof Gs.attributes) return Xs
               }
-              const pU = FU.attributes;
-              if ("object" !== typeof pU || null === pU) return nU;
-              if (void 0 === pU.POSITION) return "has a primitive with no positions";
-              if (!qU(pU.POSITION, mU.length)) return nU;
-              const NU = mU[pU.POSITION].count;
-              for (const [UU, uU] of Object.entries(pU)) {
-                if (!qU(uU, mU.length)) return nU;
-                if (/^(JOINTS|WEIGHTS)_\d+$/.test(UU)) return "uses skins";
-                const FU = mU[uU],
-                  tU = AU[UU];
-                if (tU && (FU.componentType !== LU || FU.normalized || FU.type !== tU)) return `stores ${UU} as ${sU(FU)}`;
-                const aU = WU[UU];
-                if (aU && (FU.type !== aU.type || !aU.componentTypes.includes(FU.componentType) || FU.componentType === LU === !!FU.normalized)) return `stores ${UU} as ${sU(FU)}`;
-                if (KU.has(UU) && FU.count !== NU) return "has vertex attributes of different lengths"
+              const Ys = xs.attributes;
+              if ("object" !== typeof Ys || null === Ys) return Xs;
+              if (void 0 === Ys.POSITION) return "has a primitive with no positions";
+              if (!Os(Ys.POSITION, ts.length)) return Xs;
+              const rs = ts[Ys.POSITION].count;
+              for (const [ss, ds] of Object.entries(Ys)) {
+                if (!Os(ds, ts.length)) return Xs;
+                if (/^(JOINTS|WEIGHTS)_\d+$/.test(ss)) return "uses skins";
+                const xs = ts[ds],
+                  fs = qs[ss];
+                if (fs && (xs.componentType !== Vs || xs.normalized || xs.type !== fs)) return `stores ${ss} as ${es(xs)}`;
+                const Bs = Ks[ss];
+                if (Bs && (xs.type !== Bs.type || !Bs.componentTypes.includes(xs.componentType) || xs.componentType === Vs === !!xs.normalized)) return `stores ${ss} as ${es(xs)}`;
+                if (ws.has(ss) && xs.count !== rs) return "has vertex attributes of different lengths"
               }
-              if (gU) {
-                if (void 0 === FU.indices) return nU;
-                for (const uU in gU.attributes)
-                  if (KU.has(uU) && void 0 === pU[uU]) return nU;
-                if (void 0 === gU.attributes.POSITION) return nU;
-                const UU = qU(FU.indices, mU.length) ? mU[FU.indices].count : -1;
-                if (0 === UU) return nU;
-                if (-1 === du) du = gU.bufferView, Au = NU, ou = UU;
+              if (Gs) {
+                if (void 0 === xs.indices) return Xs;
+                for (const ds in Gs.attributes)
+                  if (ws.has(ds) && void 0 === Ys[ds]) return Xs;
+                if (void 0 === Gs.attributes.POSITION) return Xs;
+                const ss = Os(xs.indices, ts.length) ? ts[xs.indices].count : -1;
+                if (0 === ss) return Xs;
+                if (-1 === Ej) Ej = Gs.bufferView, qj = rs, Nj = ss;
                 else {
-                  Wu ??= new Map([
-                    [du, [Au, ou]]
+                  Kj ??= new Map([
+                    [Ej, [qj, Nj]]
                   ]);
-                  const uU = Wu.get(gU.bufferView);
-                  if (uU && (uU[0] !== NU || uU[1] !== UU)) return nU;
-                  Wu.set(gU.bufferView, null !== uU && void 0 !== uU ? uU : [NU, UU])
+                  const ds = Kj.get(Gs.bufferView);
+                  if (ds && (ds[0] !== rs || ds[1] !== ss)) return Xs;
+                  Kj.set(Gs.bufferView, null !== ds && void 0 !== ds ? ds : [rs, ss])
                 }
               }
-              let dU = NU;
-              if (void 0 !== FU.indices) {
-                if (!qU(FU.indices, mU.length)) return nU;
-                const UU = mU[FU.indices];
-                if ("SCALAR" !== UU.type) return nU;
-                if (5121 === UU.componentType) return "uses 8-bit indices";
-                var eu;
-                if (5123 !== UU.componentType && 5125 !== UU.componentType) return `stores indices as ${null!==(eu=tU.e[UU.componentType])&&void 0!==eu?eu:UU.componentType}`;
-                if (!gU && void 0 === UU.bufferView) return nU;
-                dU = UU.count
+              let Es = rs;
+              if (void 0 !== xs.indices) {
+                if (!Os(xs.indices, ts.length)) return Xs;
+                const ss = ts[xs.indices];
+                if ("SCALAR" !== ss.type) return Xs;
+                if (5121 === ss.componentType) return "uses 8-bit indices";
+                var Fj;
+                if (5123 !== ss.componentType && 5125 !== ss.componentType) return `stores indices as ${null!==(Fj=fs.d[ss.componentType])&&void 0!==Fj?Fj:ss.componentType}`;
+                if (!Gs && void 0 === ss.bufferView) return Xs;
+                Es = ss.count
               }
-              if (4 === aU && dU % 3 !== 0) return nU
+              if (4 === Bs && Es % 3 !== 0) return Xs
             }
           }
-          let bu = 0,
-            qu = 0,
-            Cu = 0;
-          for (let tU = 0; tU < VU.length; tU++) {
-            const UU = VU[tU].mesh;
-            if (void 0 !== UU && pu.has(tU))
-              for (const uU of DU[UU].primitives) Cu++, bu += mU[uU.attributes.POSITION].count, void 0 !== uU.indices && (qu += mU[uU.indices].count)
+          let ij = 0,
+            Oj = 0,
+            pj = 0;
+          for (let fs = 0; fs < sj.length; fs++) {
+            const ss = sj[fs].mesh;
+            if (void 0 !== ss && Yj.has(fs))
+              for (const ds of jj[ss].primitives) pj++, ij += ts[ds.attributes.POSITION].count, void 0 !== ds.indices && (Oj += ts[ds.indices].count)
           }
-          const vu = null !== (MU = null !== (XU = bU(bu, aU.vertices, "vertices")) && void 0 !== XU ? XU : bU(qu, aU.indices, "indices")) && void 0 !== MU ? MU : bU(Cu, aU.primitives, "primitives");
-          if (vu) return vu;
-          for (const tU of Uu) {
-            var iu, su;
-            if (void 0 !== tU.emissiveTexture) return "uses an emissive texture";
-            const uU = null !== (iu = tU.alphaMode) && void 0 !== iu ? iu : "OPAQUE";
-            if ("OPAQUE" !== uU && "MASK" !== uU && "BLEND" !== uU) return nU;
-            const FU = null === (su = tU.pbrMetallicRoughness) || void 0 === su ? void 0 : su.baseColorTexture;
-            if (FU) {
-              var Gu, Pu, hu, Eu, yu;
-              const uU = null !== (Gu = UU.extensionsUsed) && void 0 !== Gu && Gu.includes("KHR_texture_transform") ? null === (Pu = FU.extensions) || void 0 === Pu ? void 0 : Pu.KHR_texture_transform : void 0;
-              if (0 !== (null !== (hu = FU.texCoord) && void 0 !== hu ? hu : 0) || 0 !== (null !== (Eu = null === uU || void 0 === uU ? void 0 : uU.texCoord) && void 0 !== Eu ? Eu : 0)) return "uses a second UV set";
-              const tU = uu[FU.index];
-              if (!tU || !qU(tU.source, Fu.length) || void 0 !== tU.sampler && !qU(tU.sampler, null === (yu = UU.samplers) || void 0 === yu ? void 0 : yu.length)) return nU
+          const uj = null !== (os = null !== (ms = is(ij, Bs.vertices, "vertices")) && void 0 !== ms ? ms : is(Oj, Bs.indices, "indices")) && void 0 !== os ? os : is(pj, Bs.primitives, "primitives");
+          if (uj) return uj;
+          for (const fs of dj) {
+            var gj, ej;
+            if (void 0 !== fs.emissiveTexture) return "uses an emissive texture";
+            const ds = null !== (gj = fs.alphaMode) && void 0 !== gj ? gj : "OPAQUE";
+            if ("OPAQUE" !== ds && "MASK" !== ds && "BLEND" !== ds) return Xs;
+            const xs = null === (ej = fs.pbrMetallicRoughness) || void 0 === ej ? void 0 : ej.baseColorTexture;
+            if (xs) {
+              var Rj, Sj, bj, Wj, cj;
+              const ds = null !== (Rj = ss.extensionsUsed) && void 0 !== Rj && Rj.includes("KHR_texture_transform") ? null === (Sj = xs.extensions) || void 0 === Sj ? void 0 : Sj.KHR_texture_transform : void 0;
+              if (0 !== (null !== (bj = xs.texCoord) && void 0 !== bj ? bj : 0) || 0 !== (null !== (Wj = null === ds || void 0 === ds ? void 0 : ds.texCoord) && void 0 !== Wj ? Wj : 0)) return "uses a second UV set";
+              const fs = xj[xs.index];
+              if (!fs || !Os(fs.source, fj.length) || void 0 !== fs.sampler && !Os(fs.sampler, null === (cj = ss.samplers) || void 0 === cj ? void 0 : cj.length)) return Xs
             }
           }
-          for (const tU of Fu) {
-            if (void 0 !== tU.uri) return NU;
-            if (void 0 === tU.bufferView) return nU;
-            const FU = yU(UU, uU, tU.bufferView);
-            if (!FU) return nU;
-            if ("image/png" !== tU.mimeType) {
-              var cu, zu, Ju;
-              return `has ${hU(null!==(cu=null!==(zu={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(Ju=tU.mimeType)&&void 0!==Ju?Ju:""])&&void 0!==zu?zu:tU.mimeType)&&void 0!==cu?cu:"untyped")} image`
+          for (const fs of fj) {
+            if (void 0 !== fs.uri) return rs;
+            if (void 0 === fs.bufferView) return Xs;
+            const xs = cs(ss, ds, fs.bufferView);
+            if (!xs) return Xs;
+            if ("image/png" !== fs.mimeType) {
+              var Hj, vj, Uj;
+              return `has ${bs(null!==(Hj=null!==(vj={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(Uj=fs.mimeType)&&void 0!==Uj?Uj:""])&&void 0!==vj?vj:fs.mimeType)&&void 0!==Hj?Hj:"untyped")} image`
             }
-            if (!PU(FU)) return `has ${hU(GU(FU))} image`;
-            const gU = new DataView(FU.buffer, FU.byteOffset, FU.byteLength),
-              pU = gU.getUint32(16),
-              dU = gU.getUint32(20);
-            if (pU > aU.imageSide || dU > aU.imageSide) return `has a ${pU} \xd7 ${dU} image (the limit is ${aU.imageSide})`
+            if (!Ss(xs)) return `has ${bs(Rs(xs))} image`;
+            const Gs = new DataView(xs.buffer, xs.byteOffset, xs.byteLength),
+              Ys = Gs.getUint32(16),
+              Es = Gs.getUint32(20);
+            if (Ys > Bs.imageSide || Es > Bs.imageSide) return `has a ${Ys} \xd7 ${Es} image (the limit is ${Bs.imageSide})`
           }
           return null
-        }(UU, uU)
+        }(ss, ds)
       } catch {
-        return nU
+        return Xs
       }
     }
 
-    function SU(UU) {
-      const uU = zU(UU.byteLength);
-      if (uU) return uU;
+    function Ts(ss) {
+      const ds = vs(ss.byteLength);
+      if (ds) return ds;
       try {
         const {
-          json: uU,
-          bin: FU
-        } = (0, tU.u)(UU);
-        return JU(uU, FU)
-      } catch (FU) {
-        if (FU instanceof tU.j) return FU.reason;
-        throw FU
+          json: ds,
+          bin: xs
+        } = (0, fs.z)(ss);
+        return Us(ds, xs)
+      } catch (xs) {
+        if (xs instanceof fs.l) return xs.reason;
+        throw xs
       }
     }
   },
-  36975: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => xU,
-      e: () => KU,
-      f: () => eU,
-      h: () => pU,
-      j: () => gU,
-      k: () => LU,
-      l: () => oU,
-      p: () => WU,
-      s: () => nU,
-      u: () => AU
+  36908: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ls,
+      d: () => ws,
+      f: () => Fs,
+      h: () => Ys,
+      l: () => Gs,
+      n: () => Vs,
+      r: () => Ns,
+      v: () => Ks,
+      y: () => Xs,
+      z: () => qs
     });
-    const tU = 1179937895,
-      aU = 1313821514;
-    class gU extends Error {
-      constructor(UU) {
-        super(`GLB refused: it ${UU}`), this.reason = UU, this.name = "GlbRefused"
+    const fs = 1179937895,
+      Bs = 1313821514;
+    class Gs extends Error {
+      constructor(ss) {
+        super(`GLB refused: it ${ss}`), this.reason = ss, this.name = "GlbRefused"
       }
     }
-    class pU extends Error {
-      constructor(UU) {
-        super(UU), this.name = "GlbError"
+    class Ys extends Error {
+      constructor(ss) {
+        super(ss), this.name = "GlbError"
       }
     }
 
-    function nU(UU) {
-      return Reflect.get(UU, "scene")
+    function Xs(ss) {
+      return Reflect.get(ss, "scene")
     }
-    const NU = 5130562,
-      dU = "is not a binary glTF 2.0 file";
+    const rs = 5130562,
+      Es = "is not a binary glTF 2.0 file";
 
-    function AU(UU) {
-      var uU;
-      const FU = UU instanceof Uint8Array ? UU : new Uint8Array(UU),
-        pU = function(UU) {
-          const uU = new DataView(UU.buffer, UU.byteOffset, UU.byteLength);
-          if (UU.byteLength < 20 || uU.getUint32(0, !0) !== tU || 2 !== uU.getUint32(4, !0)) return null;
-          const FU = Math.min(uU.getUint32(8, !0), UU.byteLength),
-            gU = uU.getUint32(12, !0);
-          if (uU.getUint32(16, !0) !== aU || 20 + gU > FU) return null;
-          let pU;
+    function qs(ss) {
+      var ds;
+      const xs = ss instanceof Uint8Array ? ss : new Uint8Array(ss),
+        Ys = function(ss) {
+          const ds = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+          if (ss.byteLength < 20 || ds.getUint32(0, !0) !== fs || 2 !== ds.getUint32(4, !0)) return null;
+          const xs = Math.min(ds.getUint32(8, !0), ss.byteLength),
+            Gs = ds.getUint32(12, !0);
+          if (ds.getUint32(16, !0) !== Bs || 20 + Gs > xs) return null;
+          let Ys;
           try {
-            pU = JSON.parse((new TextDecoder).decode(UU.subarray(20, 20 + gU)))
+            Ys = JSON.parse((new TextDecoder).decode(ss.subarray(20, 20 + Gs)))
           } catch {
             return null
           }
-          return "object" === typeof pU && null !== pU ? {
-            json: pU,
-            jsonEnd: 20 + gU,
-            length: FU
+          return "object" === typeof Ys && null !== Ys ? {
+            json: Ys,
+            jsonEnd: 20 + Gs,
+            length: xs
           } : null
-        }(FU);
-      if (null === pU) throw new gU(dU);
-      const nU = pU.json,
+        }(xs);
+      if (null === Ys) throw new Gs(Es);
+      const Xs = Ys.json,
         {
-          jsonEnd: AU,
-          length: oU
-        } = pU,
-        WU = new DataView(FU.buffer, FU.byteOffset, FU.byteLength);
-      let KU = -1,
-        xU = 0;
-      for (let tU = AU; tU < oU;) {
-        if (tU + 8 > oU) throw new gU(dU);
-        const UU = WU.getUint32(tU, !0),
-          uU = WU.getUint32(tU + 4, !0);
-        if (tU + 8 + UU > oU || uU === aU || uU === NU && -1 !== KU) throw new gU(dU);
-        uU === NU && (KU = tU + 8, xU = UU), tU += 8 + UU
+          jsonEnd: qs,
+          length: Ns
+        } = Ys,
+        Ks = new DataView(xs.buffer, xs.byteOffset, xs.byteLength);
+      let ws = -1,
+        Ls = 0;
+      for (let fs = qs; fs < Ns;) {
+        if (fs + 8 > Ns) throw new Gs(Es);
+        const ss = Ks.getUint32(fs, !0),
+          ds = Ks.getUint32(fs + 4, !0);
+        if (fs + 8 + ss > Ns || ds === Bs || ds === rs && -1 !== ws) throw new Gs(Es);
+        ds === rs && (ws = fs + 8, Ls = ss), fs += 8 + ss
       }
-      let LU = null;
-      const eU = null === (uU = nU.buffers) || void 0 === uU ? void 0 : uU[0];
-      if (-1 !== KU && eU && void 0 === eU.uri) {
-        if (!(eU.byteLength >= 0) || eU.byteLength > xU) throw new gU(dU);
-        LU = new Uint8Array(FU.buffer, FU.byteOffset + KU, eU.byteLength)
+      let Vs = null;
+      const Fs = null === (ds = Xs.buffers) || void 0 === ds ? void 0 : ds[0];
+      if (-1 !== ws && Fs && void 0 === Fs.uri) {
+        if (!(Fs.byteLength >= 0) || Fs.byteLength > Ls) throw new Gs(Es);
+        Vs = new Uint8Array(xs.buffer, xs.byteOffset + ws, Fs.byteLength)
       }
       return {
-        json: nU,
-        bin: LU,
-        fileBytes: FU.byteLength
+        json: Xs,
+        bin: Vs,
+        fileBytes: xs.byteLength
       }
     }
 
-    function oU(UU) {
-      const uU = UU.slice(UU.indexOf(",") + 1),
-        FU = Uint8Array.fromBase64;
-      if (FU) return FU(uU).buffer;
-      const tU = atob(uU),
-        aU = new Uint8Array(tU.length);
-      for (let gU = 0; gU < tU.length; gU++) aU[gU] = tU.charCodeAt(gU);
-      return aU.buffer
+    function Ns(ss) {
+      const ds = ss.slice(ss.indexOf(",") + 1),
+        xs = Uint8Array.fromBase64;
+      if (xs) return xs(ds).buffer;
+      const fs = atob(ds),
+        Bs = new Uint8Array(fs.length);
+      for (let Gs = 0; Gs < fs.length; Gs++) Bs[Gs] = fs.charCodeAt(Gs);
+      return Bs.buffer
     }
-    async function WU(UU) {
-      if (UU.startsWith("data:")) return oU(UU);
-      const uU = await fetch(UU);
-      if (!uU.ok) throw new pU(`fetching ${UU} failed: ${uU.status} ${uU.statusText}`);
-      return await uU.arrayBuffer()
+    async function Ks(ss) {
+      if (ss.startsWith("data:")) return Ns(ss);
+      const ds = await fetch(ss);
+      if (!ds.ok) throw new Ys(`fetching ${ss} failed: ${ds.status} ${ds.statusText}`);
+      return await ds.arrayBuffer()
     }
-    const KU = {
+    const ws = {
         5120: "i8",
         5121: "u8",
         5122: "i16",
@@ -500,7 +500,7 @@ export const modules = {
         5125: "u32",
         5126: "f32"
       },
-      xU = {
+      Ls = {
         5120: 1,
         5121: 1,
         5122: 2,
@@ -508,7 +508,7 @@ export const modules = {
         5125: 4,
         5126: 4
       },
-      LU = {
+      Vs = {
         SCALAR: 1,
         VEC2: 2,
         VEC3: 3,
@@ -517,7 +517,7 @@ export const modules = {
         MAT3: 9,
         MAT4: 16
       },
-      eU = [
+      Fs = [
         ["POSITION", "position"],
         ["NORMAL", "normal"],
         ["TANGENT", "tangent"],
@@ -532,4 +532,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

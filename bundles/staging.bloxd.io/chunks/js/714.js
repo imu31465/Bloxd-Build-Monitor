@@ -1,29 +1,29 @@
 export const id = 714;
 export const ids = [714];
 export const modules = {
-  67437: (UU, uU, FU) => {
-    function tU(UU, uU) {
-      for (const FU of UU._frameGraph._tasks)
-        if (FU?._config && FU._colorAttachment && (FU._config.rt === uU.scRT || FU._config.rst === uU.scRT)) return FU
+  67289: (ss, ds, xs) => {
+    function fs(ss, ds) {
+      for (const xs of ss._frameGraph._tasks)
+        if (xs?._config && xs._colorAttachment && (xs._config.rt === ds.scRT || xs._config.rst === ds.scRT)) return xs
     }
 
-    function aU(UU, uU) {
-      const FU = UU._renderingContexts[UU._renderingContexts.length - 1];
-      if (!FU?._frameGraph) return;
-      const aU = tU(uU, UU);
-      if (!aU) return;
-      if (1 === UU.msaaSamples) return void(aU._config.clr = !1);
-      const gU = aU.enabled;
-      aU._config.clr = !0, aU.enabled = !1, uU._beforeRender.unshift((() => {
-        const uU = tU(FU, UU),
-          pU = uU?._config.rst === UU.scRT && uU._config.rt._colorView;
-        aU.enabled = !!pU && gU, aU._config.clr = !pU, pU && (aU._colorAttachment.view = pU)
+    function Bs(ss, ds) {
+      const xs = ss._renderingContexts[ss._renderingContexts.length - 1];
+      if (!xs?._frameGraph) return;
+      const Bs = fs(ds, ss);
+      if (!Bs) return;
+      if (1 === ss.msaaSamples) return void(Bs._config.clr = !1);
+      const Gs = Bs.enabled;
+      Bs._config.clr = !0, Bs.enabled = !1, ds._beforeRender.unshift((() => {
+        const ds = fs(xs, ss),
+          Ys = ds?._config.rst === ss.scRT && ds._config.rt._colorView;
+        Bs.enabled = !!Ys && Gs, Bs._config.clr = !Ys, Ys && (Bs._colorAttachment.view = Ys)
       }))
     }
-    FU.r(uU), FU.d(uU, {
-      configureSwapchainOverlayScene: () => aU
+    xs.r(ds), xs.d(ds, {
+      configureSwapchainOverlayScene: () => Bs
     })
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -180,6 +180,19 @@
   }
 }
 
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyError {
+  align-items: center;
+  background-color: rgba(204, 20, 20, .1);
+  border-radius: 0;
+  color: #ff8a80;
+  display: flex;
+  font-size: 1.25rem;
+  justify-content: center;
+  min-width: 0;
+  padding: 0 1rem;
+  text-align: left
+}
+
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter {
   align-items: center;
   border-top: 2px solid hsla(0, 0%, 95%, .1);
@@ -206,17 +219,7 @@
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyError {
-  align-items: center;
-  background-color: rgba(204, 20, 20, .1);
-  border-radius: 0;
-  color: #ff8a80;
-  display: flex;
-  flex-basis: 100%;
-  font-size: 1.25rem;
-  justify-content: center;
-  min-width: 0;
-  padding: 0 1rem;
-  text-align: left
+  flex-basis: 100%
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyButton {

@@ -1,156 +1,157 @@
-/*! For license information please see gn1nl.328.ee7bb3fd.chunk.js.LICENSE.txt */
+/*! For license information please see d74n7s.328.5806c887.chunk.js.LICENSE.txt */
 export const id = 328;
 export const ids = [328];
 export const modules = {
-  44280: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => zp,
-      i: () => Jp,
-      l: () => WN
+  44239: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => TB,
+      c: () => yB,
+      e: () => ZB,
+      f: () => NY
     });
-    var tU, aU = Object.defineProperty,
-      gU = (UU, uU, FU) => ((UU, uU, FU) => uU in UU ? aU(UU, uU, {
+    var fs, Bs = Object.defineProperty,
+      Gs = (ss, ds, xs) => ((ss, ds, xs) => ds in ss ? Bs(ss, ds, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: FU
-      }) : UU[uU] = FU)(UU, "symbol" !== typeof uU ? uU + "" : uU, FU),
-      pU = Object.defineProperty,
-      nU = (UU, uU, FU) => ((UU, uU, FU) => uU in UU ? pU(UU, uU, {
+        value: xs
+      }) : ss[ds] = xs)(ss, "symbol" !== typeof ds ? ds + "" : ds, xs),
+      Ys = Object.defineProperty,
+      Xs = (ss, ds, xs) => ((ss, ds, xs) => ds in ss ? Ys(ss, ds, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: FU
-      }) : UU[uU] = FU)(UU, "symbol" !== typeof uU ? uU + "" : uU, FU),
-      NU = (UU => (UU[UU.Document = 0] = "Document", UU[UU.DocumentType = 1] = "DocumentType", UU[UU.Element = 2] = "Element", UU[UU.Text = 3] = "Text", UU[UU.CDATA = 4] = "CDATA", UU[UU.Comment = 5] = "Comment", UU))(NU || {});
-    const dU = {
+        value: xs
+      }) : ss[ds] = xs)(ss, "symbol" !== typeof ds ? ds + "" : ds, xs),
+      rs = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(rs || {});
+    const Es = {
         Node: ["childNodes", "parentNode", "parentElement", "textContent", "ownerDocument", "firstChild", "lastChild", "nextSibling", "previousSibling"],
         ShadowRoot: ["host", "styleSheets"],
         Element: ["shadowRoot", "querySelector", "querySelectorAll"],
         MutationObserver: []
       },
-      AU = {
+      qs = {
         Node: ["contains", "getRootNode"],
         ShadowRoot: ["getSelection"],
         Element: [],
         MutationObserver: ["constructor"]
       },
-      oU = {},
-      WU = {};
+      Ns = {},
+      Ks = {};
 
-    function KU(UU) {
-      if (oU[UU]) return oU[UU];
-      const uU = globalThis[UU],
-        FU = uU.prototype,
-        tU = UU in dU ? dU[UU] : void 0,
-        aU = Boolean(tU && tU.every((UU => {
-          var uU, tU;
-          return Boolean(null == (tU = null == (uU = Object.getOwnPropertyDescriptor(FU, UU)) ? void 0 : uU.get) ? void 0 : tU.toString().includes("[native code]"))
+    function ws(ss) {
+      if (Ns[ss]) return Ns[ss];
+      const ds = globalThis[ss],
+        xs = ds.prototype,
+        fs = ss in Es ? Es[ss] : void 0,
+        Bs = Boolean(fs && fs.every((ss => {
+          var ds, fs;
+          return Boolean(null == (fs = null == (ds = Object.getOwnPropertyDescriptor(xs, ss)) ? void 0 : ds.get) ? void 0 : fs.toString().includes("[native code]"))
         }))),
-        gU = UU in AU ? AU[UU] : void 0,
-        pU = Boolean(gU && gU.every((UU => {
-          var uU;
-          return "function" === typeof FU[UU] && (null == (uU = FU[UU]) ? void 0 : uU.toString().includes("[native code]"))
+        Gs = ss in qs ? qs[ss] : void 0,
+        Ys = Boolean(Gs && Gs.every((ss => {
+          var ds;
+          return "function" === typeof xs[ss] && (null == (ds = xs[ss]) ? void 0 : ds.toString().includes("[native code]"))
         })));
-      if (aU && pU && !globalThis.Zone) return oU[UU] = uU.prototype, uU.prototype;
+      if (Bs && Ys && !globalThis.Zone) return Ns[ss] = ds.prototype, ds.prototype;
       try {
-        const tU = document.createElement("iframe");
-        tU.style.display = "none", document.body.appendChild(tU);
-        const aU = tU.contentWindow;
-        if (!aU) return uU.prototype;
-        const gU = aU[UU].prototype;
-        if (!gU) return tU.remove(), FU;
-        const pU = navigator.userAgent;
-        return pU.includes("Safari") && !pU.includes("Chrome") ? (tU.classList.add("rr-block"), tU.setAttribute("__rrwebUntaintedMutationObserver", ""), WU[UU] = () => tU.remove()) : tU.remove(), oU[UU] = gU
+        const fs = document.createElement("iframe");
+        fs.style.display = "none", document.body.appendChild(fs);
+        const Bs = fs.contentWindow;
+        if (!Bs) return ds.prototype;
+        const Gs = Bs[ss].prototype;
+        if (!Gs) return fs.remove(), xs;
+        const Ys = navigator.userAgent;
+        return Ys.includes("Safari") && !Ys.includes("Chrome") ? (fs.classList.add("rr-block"), fs.setAttribute("__rrwebUntaintedMutationObserver", ""), Ks[ss] = () => fs.remove()) : fs.remove(), Ns[ss] = Gs
       } catch {
-        return FU
+        return xs
       }
     }
-    const xU = {};
+    const Ls = {};
 
-    function LU(UU, uU, FU) {
-      var tU, aU;
-      const gU = null == (tU = xU[UU]) ? void 0 : tU[FU];
-      if (gU) return gU.call(uU);
-      const pU = KU(UU),
-        nU = null == (aU = Object.getOwnPropertyDescriptor(pU, FU)) ? void 0 : aU.get;
-      return nU ? ((xU[UU] || (xU[UU] = {}))[FU] = nU, nU.call(uU)) : uU[FU]
+    function Vs(ss, ds, xs) {
+      var fs, Bs;
+      const Gs = null == (fs = Ls[ss]) ? void 0 : fs[xs];
+      if (Gs) return Gs.call(ds);
+      const Ys = ws(ss),
+        Xs = null == (Bs = Object.getOwnPropertyDescriptor(Ys, xs)) ? void 0 : Bs.get;
+      return Xs ? ((Ls[ss] || (Ls[ss] = {}))[xs] = Xs, Xs.call(ds)) : ds[xs]
     }
-    const eU = {};
+    const Fs = {};
 
-    function bU(UU, uU, FU) {
-      const tU = `${UU}.${String(FU)}`;
-      if (eU[tU]) return eU[tU].bind(uU);
-      const aU = KU(UU)[FU];
-      return "function" !== typeof aU ? uU[FU] : (eU[tU] = aU, aU.bind(uU))
+    function is(ss, ds, xs) {
+      const fs = `${ss}.${String(xs)}`;
+      if (Fs[fs]) return Fs[fs].bind(ds);
+      const Bs = ws(ss)[xs];
+      return "function" !== typeof Bs ? ds[xs] : (Fs[fs] = Bs, Bs.bind(ds))
     }
-    let qU = Date.now;
-    /[1-9][0-9]{12}/.test(Date.now().toString()) || (qU = () => (new Date).getTime());
-    const CU = {
-      ownerDocument: function(UU) {
-        return LU("Node", UU, "ownerDocument")
+    let Os = Date.now;
+    /[1-9][0-9]{12}/.test(Date.now().toString()) || (Os = () => (new Date).getTime());
+    const ps = {
+      ownerDocument: function(ss) {
+        return Vs("Node", ss, "ownerDocument")
       },
-      childNodes: function(UU) {
-        return LU("Node", UU, "childNodes")
+      childNodes: function(ss) {
+        return Vs("Node", ss, "childNodes")
       },
-      parentNode: function(UU) {
-        return LU("Node", UU, "parentNode")
+      parentNode: function(ss) {
+        return Vs("Node", ss, "parentNode")
       },
-      parentElement: function(UU) {
-        return LU("Node", UU, "parentElement")
+      parentElement: function(ss) {
+        return Vs("Node", ss, "parentElement")
       },
-      textContent: function(UU) {
-        return LU("Node", UU, "textContent")
+      textContent: function(ss) {
+        return Vs("Node", ss, "textContent")
       },
-      firstChild: function(UU) {
-        return LU("Node", UU, "firstChild")
+      firstChild: function(ss) {
+        return Vs("Node", ss, "firstChild")
       },
-      lastChild: function(UU) {
-        return LU("Node", UU, "lastChild")
+      lastChild: function(ss) {
+        return Vs("Node", ss, "lastChild")
       },
-      nextSibling: function(UU) {
-        return LU("Node", UU, "nextSibling")
+      nextSibling: function(ss) {
+        return Vs("Node", ss, "nextSibling")
       },
-      previousSibling: function(UU) {
-        return LU("Node", UU, "previousSibling")
+      previousSibling: function(ss) {
+        return Vs("Node", ss, "previousSibling")
       },
-      contains: function(UU, uU) {
-        return bU("Node", UU, "contains")(uU)
+      contains: function(ss, ds) {
+        return is("Node", ss, "contains")(ds)
       },
-      getRootNode: function(UU) {
-        return bU("Node", UU, "getRootNode")()
+      getRootNode: function(ss) {
+        return is("Node", ss, "getRootNode")()
       },
-      host: function(UU) {
-        return UU && "host" in UU ? LU("ShadowRoot", UU, "host") : null
+      host: function(ss) {
+        return ss && "host" in ss ? Vs("ShadowRoot", ss, "host") : null
       },
-      styleSheets: function(UU) {
-        return UU.styleSheets
+      styleSheets: function(ss) {
+        return ss.styleSheets
       },
-      shadowRoot: function(UU) {
-        return UU && "shadowRoot" in UU ? LU("Element", UU, "shadowRoot") : null
+      shadowRoot: function(ss) {
+        return ss && "shadowRoot" in ss ? Vs("Element", ss, "shadowRoot") : null
       },
-      querySelector: function(UU, uU) {
-        return LU("Element", UU, "querySelector")(uU)
+      querySelector: function(ss, ds) {
+        return Vs("Element", ss, "querySelector")(ds)
       },
-      querySelectorAll: function(UU, uU) {
-        return LU("Element", UU, "querySelectorAll")(uU)
+      querySelectorAll: function(ss, ds) {
+        return Vs("Element", ss, "querySelectorAll")(ds)
       },
-      nowTimestamp: qU,
+      nowTimestamp: Os,
       mutationObserverCtor: function() {
-        return [KU("MutationObserver").constructor, WU.MutationObserver ?? (() => {})]
+        return [ws("MutationObserver").constructor, Ks.MutationObserver ?? (() => {})]
       },
-      patch: function(UU, uU, FU) {
+      patch: function(ss, ds, xs) {
         try {
-          if (!(uU in UU)) return () => {};
-          const tU = UU[uU],
-            aU = FU(tU);
-          return "function" === typeof aU && (aU.prototype = aU.prototype || {}, Object.defineProperties(aU, {
+          if (!(ds in ss)) return () => {};
+          const fs = ss[ds],
+            Bs = xs(fs);
+          return "function" === typeof Bs && (Bs.prototype = Bs.prototype || {}, Object.defineProperties(Bs, {
             __rrweb_original__: {
               enumerable: !1,
-              value: tU
+              value: fs
             }
-          })), UU[uU] = aU, () => {
-            UU[uU] = tU
+          })), ss[ds] = Bs, () => {
+            ss[ds] = fs
           }
         } catch {
           return () => {}
@@ -158,548 +159,548 @@ export const modules = {
       }
     };
 
-    function vU(UU) {
-      return UU.nodeType === UU.ELEMENT_NODE
+    function us(ss) {
+      return ss.nodeType === ss.ELEMENT_NODE
     }
 
-    function iU(UU) {
-      const uU = UU && "host" in UU && "mode" in UU && CU.host(UU) || null;
-      return Boolean(uU && "shadowRoot" in uU && CU.shadowRoot(uU) === UU)
+    function gs(ss) {
+      const ds = ss && "host" in ss && "mode" in ss && ps.host(ss) || null;
+      return Boolean(ds && "shadowRoot" in ds && ps.shadowRoot(ds) === ss)
     }
 
-    function sU(UU) {
-      return "[object ShadowRoot]" === Object.prototype.toString.call(UU)
+    function es(ss) {
+      return "[object ShadowRoot]" === Object.prototype.toString.call(ss)
     }
 
-    function GU(UU) {
+    function Rs(ss) {
       try {
-        const FU = UU.rules || UU.cssRules;
-        if (!FU) return null;
-        let tU = UU.href;
-        !tU && UU.ownerNode && (tU = UU.ownerNode.baseURI);
-        const aU = Array.from(FU, (UU => PU(UU, tU))).join("");
-        return (uU = aU).includes(" background-clip: text;") && !uU.includes(" -webkit-background-clip: text;") && (uU = uU.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), uU
-      } catch (FU) {
+        const xs = ss.rules || ss.cssRules;
+        if (!xs) return null;
+        let fs = ss.href;
+        !fs && ss.ownerNode && (fs = ss.ownerNode.baseURI);
+        const Bs = Array.from(xs, (ss => Ss(ss, fs))).join("");
+        return (ds = Bs).includes(" background-clip: text;") && !ds.includes(" -webkit-background-clip: text;") && (ds = ds.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), ds
+      } catch (xs) {
         return null
       }
-      var uU
+      var ds
     }
 
-    function PU(UU, uU) {
-      if (function(UU) {
-          return "styleSheet" in UU
-        }(UU)) {
-        let uU;
+    function Ss(ss, ds) {
+      if (function(ss) {
+          return "styleSheet" in ss
+        }(ss)) {
+        let ds;
         try {
-          uU = GU(UU.styleSheet) || function(UU) {
+          ds = Rs(ss.styleSheet) || function(ss) {
             const {
-              cssText: uU
-            } = UU;
-            if (uU.split('"').length < 3) return uU;
-            const FU = ["@import", `url(${JSON.stringify(UU.href)})`];
-            return "" === UU.layerName ? FU.push("layer") : UU.layerName && FU.push(`layer(${UU.layerName})`), UU.supportsText && FU.push(`supports(${UU.supportsText})`), UU.media.length && FU.push(UU.media.mediaText), FU.join(" ") + ";"
-          }(UU)
-        } catch (FU) {
-          uU = UU.cssText
+              cssText: ds
+            } = ss;
+            if (ds.split('"').length < 3) return ds;
+            const xs = ["@import", `url(${JSON.stringify(ss.href)})`];
+            return "" === ss.layerName ? xs.push("layer") : ss.layerName && xs.push(`layer(${ss.layerName})`), ss.supportsText && xs.push(`supports(${ss.supportsText})`), ss.media.length && xs.push(ss.media.mediaText), xs.join(" ") + ";"
+          }(ss)
+        } catch (xs) {
+          ds = ss.cssText
         }
-        return UU.styleSheet.href ? IU(uU, UU.styleSheet.href) : uU
+        return ss.styleSheet.href ? zs(ds, ss.styleSheet.href) : ds
       } {
-        let FU = UU.cssText;
-        return function(UU) {
-          return "selectorText" in UU
-        }(UU) && UU.selectorText.includes(":") && (FU = function(UU) {
-          const uU = /(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm;
-          return UU.replace(uU, "$1\\$2")
-        }(FU)), uU ? IU(FU, uU) : FU
+        let xs = ss.cssText;
+        return function(ss) {
+          return "selectorText" in ss
+        }(ss) && ss.selectorText.includes(":") && (xs = function(ss) {
+          const ds = /(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm;
+          return ss.replace(ds, "$1\\$2")
+        }(xs)), ds ? zs(xs, ds) : xs
       }
     }
-    class hU {
+    class bs {
       constructor() {
-        nU(this, "idNodeMap", new Map), nU(this, "nodeMetaMap", new WeakMap)
+        Xs(this, "idNodeMap", new Map), Xs(this, "nodeMetaMap", new WeakMap)
       }
-      getId(UU) {
-        var uU;
-        if (!UU) return -1;
-        return (null == (uU = this.getMeta(UU)) ? void 0 : uU.id) ?? -1
+      getId(ss) {
+        var ds;
+        if (!ss) return -1;
+        return (null == (ds = this.getMeta(ss)) ? void 0 : ds.id) ?? -1
       }
-      rgU(UU) {
-        return this.idNodeMap.get(UU) || null
+      dGs(ss) {
+        return this.idNodeMap.get(ss) || null
       }
       getIds() {
         return Array.from(this.idNodeMap.keys())
       }
-      getMeta(UU) {
-        return this.nodeMetaMap.get(UU) || null
+      getMeta(ss) {
+        return this.nodeMetaMap.get(ss) || null
       }
-      removeNodeFromMap(UU) {
-        const uU = this.getId(UU);
-        this.idNodeMap.delete(uU), UU.childNodes && UU.childNodes.forEach((UU => this.removeNodeFromMap(UU)))
+      removeNodeFromMap(ss) {
+        const ds = this.getId(ss);
+        this.idNodeMap.delete(ds), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
       }
-      has(UU) {
-        return this.idNodeMap.has(UU)
+      has(ss) {
+        return this.idNodeMap.has(ss)
       }
-      hasNode(UU) {
-        return this.nodeMetaMap.has(UU)
+      hasNode(ss) {
+        return this.nodeMetaMap.has(ss)
       }
-      add(UU, uU) {
-        const FU = uU.id;
-        this.idNodeMap.set(FU, UU), this.nodeMetaMap.set(UU, uU)
+      add(ss, ds) {
+        const xs = ds.id;
+        this.idNodeMap.set(xs, ss), this.nodeMetaMap.set(ss, ds)
       }
-      replace(UU, uU) {
-        const FU = this.rgU(UU);
-        if (FU) {
-          const UU = this.nodeMetaMap.get(FU);
-          UU && this.nodeMetaMap.set(uU, UU)
+      replace(ss, ds) {
+        const xs = this.dGs(ss);
+        if (xs) {
+          const ss = this.nodeMetaMap.get(xs);
+          ss && this.nodeMetaMap.set(ds, ss)
         }
-        this.idNodeMap.set(UU, uU)
+        this.idNodeMap.set(ss, ds)
       }
       reset() {
         this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
       }
     }
 
-    function EU() {
-      return new hU
+    function Ws() {
+      return new bs
     }
 
-    function yU(UU) {
+    function cs(ss) {
       let {
-        element: uU,
-        maskInputOptions: FU,
-        tagName: tU,
-        type: aU,
-        value: gU,
-        maskInputFn: pU
-      } = UU, nU = gU || "";
-      const NU = aU && cU(aU);
-      return (FU[tU.toLowerCase()] || NU && FU[NU]) && (nU = pU ? pU(nU, uU) : "*".repeat(nU.length)), nU
+        element: ds,
+        maskInputOptions: xs,
+        tagName: fs,
+        type: Bs,
+        value: Gs,
+        maskInputFn: Ys
+      } = ss, Xs = Gs || "";
+      const rs = Bs && Hs(Bs);
+      return (xs[fs.toLowerCase()] || rs && xs[rs]) && (Xs = Ys ? Ys(Xs, ds) : "*".repeat(Xs.length)), Xs
     }
 
-    function cU(UU) {
-      return UU.toLowerCase()
+    function Hs(ss) {
+      return ss.toLowerCase()
     }
-    const zU = "__rrweb_original__";
+    const vs = "__rrweb_original__";
 
-    function JU(UU) {
-      const uU = UU.type;
-      return UU.hasAttribute("data-rr-is-password") ? "password" : uU ? cU(uU) : null
+    function Us(ss) {
+      const ds = ss.type;
+      return ss.hasAttribute("data-rr-is-password") ? "password" : ds ? Hs(ds) : null
     }
 
-    function SU(UU, uU) {
-      let FU;
+    function Ts(ss, ds) {
+      let xs;
       try {
-        FU = new URL(UU, uU ?? window.location.href)
-      } catch (aU) {
+        xs = new URL(ss, ds ?? window.location.href)
+      } catch (Bs) {
         return null
       }
-      const tU = FU.pathname.match(/\.([0-9a-z]+)(?:$)/i);
-      return (null == tU ? void 0 : tU[1]) ?? null
+      const fs = xs.pathname.match(/\.([0-9a-z]+)(?:$)/i);
+      return (null == fs ? void 0 : fs[1]) ?? null
     }
-    const ZU = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
-      jU = /^(?:[a-z+]+:)?\/\//i,
-      QU = /^www\..*/i,
-      rU = /^(data:)([^,]*),(.*)/i;
+    const ys = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
+      Zs = /^(?:[a-z+]+:)?\/\//i,
+      Cs = /^www\..*/i,
+      As = /^(data:)([^,]*),(.*)/i;
 
-    function IU(UU, uU) {
-      return (UU || "").replace(ZU, ((UU, FU, tU, aU, gU, pU) => {
-        const nU = tU || gU || pU,
-          NU = FU || aU || "";
-        if (!nU) return UU;
-        if (jU.test(nU) || QU.test(nU)) return `url(${NU}${nU}${NU})`;
-        if (rU.test(nU)) return `url(${NU}${nU}${NU})`;
-        if ("/" === nU[0]) return `url(${NU}${function(UU){let uU="";return uU=UU.indexOf("//")>-1?UU.split("/").slice(0,3).join("/"):UU.split("/")[0],uU=uU.split("?")[0],uU}(uU)+nU}${NU})`;
-        const dU = nU.split("#")[0],
-          AU = nU.substring(dU.length),
-          oU = uU.split("#")[0].split("/"),
-          WU = dU.split("/");
-        oU.pop();
-        for (const uU of WU) "." !== uU && (".." === uU ? oU.pop() : oU.push(uU));
-        return `url(${NU}${oU.join("/")}${AU}${NU})`
+    function zs(ss, ds) {
+      return (ss || "").replace(ys, ((ss, xs, fs, Bs, Gs, Ys) => {
+        const Xs = fs || Gs || Ys,
+          rs = xs || Bs || "";
+        if (!Xs) return ss;
+        if (Zs.test(Xs) || Cs.test(Xs)) return `url(${rs}${Xs}${rs})`;
+        if (As.test(Xs)) return `url(${rs}${Xs}${rs})`;
+        if ("/" === Xs[0]) return `url(${rs}${function(ss){let ds="";return ds=ss.indexOf("//")>-1?ss.split("/").slice(0,3).join("/"):ss.split("/")[0],ds=ds.split("?")[0],ds}(ds)+Xs}${rs})`;
+        const Es = Xs.split("#")[0],
+          qs = Xs.substring(Es.length),
+          Ns = ds.split("#")[0].split("/"),
+          Ks = Es.split("/");
+        Ns.pop();
+        for (const ds of Ks) "." !== ds && (".." === ds ? Ns.pop() : Ns.push(ds));
+        return `url(${rs}${Ns.join("/")}${qs}${rs})`
       }))
     }
-    const kU = "(?:/\\*[^*]*\\*/)|[\\s;]",
-      BU = new RegExp(`${kU}|\\b(0)px?`, "g"),
-      MU = new RegExp(kU, "g");
+    const as = "(?:/\\*[^*]*\\*/)|[\\s;]",
+      ls = new RegExp(`${as}|\\b(0)px?`, "g"),
+      os = new RegExp(as, "g");
 
-    function XU(UU) {
-      return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? UU.replace(MU, "") : UU.replace(BU, "$1")
+    function ms(ss) {
+      return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? ss.replace(os, "") : ss.replace(ls, "$1")
     }
 
-    function RU(UU, uU) {
-      return function(UU, uU) {
-        let FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const tU = Array.from(uU.childNodes),
-          aU = [];
-        let gU = 0;
-        if (tU.length > 1 && UU && "string" === typeof UU) {
-          let uU = XU(UU, FU);
-          const pU = uU.length / UU.length;
-          for (let nU = 1; nU < tU.length; nU++)
-            if (tU[nU].textContent && "string" === typeof tU[nU].textContent) {
-              const NU = XU(tU[nU].textContent, FU),
-                dU = 100;
-              let AU = 3;
-              for (; AU < NU.length && (NU[AU].match(/[a-zA-Z0-9]/) || -1 !== NU.indexOf(NU.substring(0, AU), 1)); AU++);
-              for (; AU < NU.length; AU++) {
-                let oU = NU.substring(0, AU),
-                  WU = uU.split(oU),
-                  KU = -1;
-                if (2 === WU.length) KU = WU[0].length;
-                else if (WU.length > 2 && "" === WU[0] && "" !== tU[nU - 1].textContent) KU = uU.indexOf(oU, 1);
-                else if (1 === WU.length) {
-                  if (oU = oU.substring(0, oU.length - 1), WU = uU.split(oU), WU.length <= 1) return aU.push(UU), aU;
-                  AU = dU + 1
-                } else AU === NU.length - 1 && (KU = uU.indexOf(oU));
-                if (WU.length >= 2 && AU > dU) {
-                  const UU = tU[nU - 1].textContent;
-                  if (UU && "string" === typeof UU) {
-                    const FU = XU(UU).length;
-                    KU = uU.indexOf(oU, FU)
-                  } - 1 === KU && (KU = WU[0].length)
+    function Is(ss, ds) {
+      return function(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const fs = Array.from(ds.childNodes),
+          Bs = [];
+        let Gs = 0;
+        if (fs.length > 1 && ss && "string" === typeof ss) {
+          let ds = ms(ss, xs);
+          const Ys = ds.length / ss.length;
+          for (let Xs = 1; Xs < fs.length; Xs++)
+            if (fs[Xs].textContent && "string" === typeof fs[Xs].textContent) {
+              const rs = ms(fs[Xs].textContent, xs),
+                Es = 100;
+              let qs = 3;
+              for (; qs < rs.length && (rs[qs].match(/[a-zA-Z0-9]/) || -1 !== rs.indexOf(rs.substring(0, qs), 1)); qs++);
+              for (; qs < rs.length; qs++) {
+                let Ns = rs.substring(0, qs),
+                  Ks = ds.split(Ns),
+                  ws = -1;
+                if (2 === Ks.length) ws = Ks[0].length;
+                else if (Ks.length > 2 && "" === Ks[0] && "" !== fs[Xs - 1].textContent) ws = ds.indexOf(Ns, 1);
+                else if (1 === Ks.length) {
+                  if (Ns = Ns.substring(0, Ns.length - 1), Ks = ds.split(Ns), Ks.length <= 1) return Bs.push(ss), Bs;
+                  qs = Es + 1
+                } else qs === rs.length - 1 && (ws = ds.indexOf(Ns));
+                if (Ks.length >= 2 && qs > Es) {
+                  const ss = fs[Xs - 1].textContent;
+                  if (ss && "string" === typeof ss) {
+                    const xs = ms(ss).length;
+                    ws = ds.indexOf(Ns, xs)
+                  } - 1 === ws && (ws = Ks[0].length)
                 }
-                if (-1 !== KU) {
-                  let nU = Math.floor(KU / pU);
-                  for (; nU > 0 && nU < UU.length;) {
-                    if (gU += 1, gU > 50 * tU.length) return aU.push(UU), aU;
-                    const NU = XU(UU.substring(0, nU), FU);
-                    if (NU.length === KU) {
-                      aU.push(UU.substring(0, nU)), UU = UU.substring(nU), uU = uU.substring(KU);
+                if (-1 !== ws) {
+                  let Xs = Math.floor(ws / Ys);
+                  for (; Xs > 0 && Xs < ss.length;) {
+                    if (Gs += 1, Gs > 50 * fs.length) return Bs.push(ss), Bs;
+                    const rs = ms(ss.substring(0, Xs), xs);
+                    if (rs.length === ws) {
+                      Bs.push(ss.substring(0, Xs)), ss = ss.substring(Xs), ds = ds.substring(ws);
                       break
                     }
-                    NU.length < KU ? nU += Math.max(1, Math.floor((KU - NU.length) / pU)) : nU -= Math.max(1, Math.floor((NU.length - KU) * pU))
+                    rs.length < ws ? Xs += Math.max(1, Math.floor((ws - rs.length) / Ys)) : Xs -= Math.max(1, Math.floor((rs.length - ws) * Ys))
                   }
                   break
                 }
               }
             }
         }
-        return aU.push(UU), aU
-      }(UU, uU).join("/* rr_split */")
+        return Bs.push(ss), Bs
+      }(ss, ds).join("/* rr_split */")
     }
-    let fU = 1;
-    const lU = new RegExp("[^a-z0-9-_:]");
+    let Qs = 1;
+    const ks = new RegExp("[^a-z0-9-_:]");
 
-    function OU() {
-      return fU++
+    function Ps() {
+      return Qs++
     }
-    let TU, HU;
-    const mU = /^[^ \t\n\r\u000c]+/,
-      wU = /^[, \t\n\r\u000c]+/;
-    const YU = new WeakMap;
+    let ns, Ms;
+    const ts = /^[^ \t\n\r\u000c]+/,
+      hs = /^[, \t\n\r\u000c]+/;
+    const Ds = new WeakMap;
 
-    function VU(UU, uU) {
-      return uU && "" !== uU.trim() ? Uu(UU, uU) : uU
-    }
-
-    function DU(UU) {
-      return Boolean("svg" === UU.tagName || UU.ownerSVGElement)
+    function sj(ss, ds) {
+      return ds && "" !== ds.trim() ? dj(ss, ds) : ds
     }
 
-    function Uu(UU, uU) {
-      let FU = YU.get(UU);
-      if (FU || (FU = UU.createElement("a"), YU.set(UU, FU)), uU) {
-        if (uU.startsWith("blob:") || uU.startsWith("data:")) return uU
-      } else uU = "";
-      return FU.setAttribute("href", uU), FU.href
+    function jj(ss) {
+      return Boolean("svg" === ss.tagName || ss.ownerSVGElement)
     }
 
-    function uu(UU, uU, FU, tU) {
-      return tU ? "src" === FU || "href" === FU && ("use" !== uU || "#" !== tU[0]) || "xlink:href" === FU && "#" !== tU[0] || "background" === FU && ["table", "td", "th"].includes(uU) ? VU(UU, tU) : "srcset" === FU ? function(UU, uU) {
-        if ("" === uU.trim()) return uU;
-        let FU = 0;
+    function dj(ss, ds) {
+      let xs = Ds.get(ss);
+      if (xs || (xs = ss.createElement("a"), Ds.set(ss, xs)), ds) {
+        if (ds.startsWith("blob:") || ds.startsWith("data:")) return ds
+      } else ds = "";
+      return xs.setAttribute("href", ds), xs.href
+    }
 
-        function tU(UU) {
-          let tU;
-          const aU = UU.exec(uU.substring(FU));
-          return aU ? (tU = aU[0], FU += tU.length, tU) : ""
+    function xj(ss, ds, xs, fs) {
+      return fs ? "src" === xs || "href" === xs && ("use" !== ds || "#" !== fs[0]) || "xlink:href" === xs && "#" !== fs[0] || "background" === xs && ["table", "td", "th"].includes(ds) ? sj(ss, fs) : "srcset" === xs ? function(ss, ds) {
+        if ("" === ds.trim()) return ds;
+        let xs = 0;
+
+        function fs(ss) {
+          let fs;
+          const Bs = ss.exec(ds.substring(xs));
+          return Bs ? (fs = Bs[0], xs += fs.length, fs) : ""
         }
-        const aU = [];
-        for (; tU(wU), !(FU >= uU.length);) {
-          let gU = tU(mU);
-          if ("," === gU.slice(-1)) gU = VU(UU, gU.substring(0, gU.length - 1)), aU.push(gU);
+        const Bs = [];
+        for (; fs(hs), !(xs >= ds.length);) {
+          let Gs = fs(ts);
+          if ("," === Gs.slice(-1)) Gs = sj(ss, Gs.substring(0, Gs.length - 1)), Bs.push(Gs);
           else {
-            let tU = "";
-            gU = VU(UU, gU);
-            let pU = !1;
+            let fs = "";
+            Gs = sj(ss, Gs);
+            let Ys = !1;
             for (;;) {
-              const UU = uU.charAt(FU);
-              if ("" === UU) {
-                aU.push((gU + tU).trim());
+              const ss = ds.charAt(xs);
+              if ("" === ss) {
+                Bs.push((Gs + fs).trim());
                 break
               }
-              if (pU) ")" === UU && (pU = !1);
+              if (Ys) ")" === ss && (Ys = !1);
               else {
-                if ("," === UU) {
-                  FU += 1, aU.push((gU + tU).trim());
+                if ("," === ss) {
+                  xs += 1, Bs.push((Gs + fs).trim());
                   break
                 }
-                "(" === UU && (pU = !0)
+                "(" === ss && (Ys = !0)
               }
-              tU += UU, FU += 1
+              fs += ss, xs += 1
             }
           }
         }
-        return aU.join(", ")
-      }(UU, tU) : "style" === FU ? IU(tU, Uu(UU)) : "object" === uU && "data" === FU ? VU(UU, tU) : tU : tU
+        return Bs.join(", ")
+      }(ss, fs) : "style" === xs ? zs(fs, dj(ss)) : "object" === ds && "data" === xs ? sj(ss, fs) : fs : fs
     }
 
-    function Fu(UU, uU, FU) {
-      return ["video", "audio"].includes(UU) && "autoplay" === cU(uU)
+    function fj(ss, ds, xs) {
+      return ["video", "audio"].includes(ss) && "autoplay" === Hs(ds)
     }
 
-    function tu(UU, uU, FU) {
-      if (!UU) return !1;
-      if (UU.nodeType !== UU.ELEMENT_NODE) return !!FU && tu(CU.parentNode(UU), uU, FU);
-      for (let tU = UU.classList.length; tU--;) {
-        const FU = UU.classList[tU];
-        if (uU.test(FU)) return !0
+    function Jj(ss, ds, xs) {
+      if (!ss) return !1;
+      if (ss.nodeType !== ss.ELEMENT_NODE) return !!xs && Jj(ps.parentNode(ss), ds, xs);
+      for (let fs = ss.classList.length; fs--;) {
+        const xs = ss.classList[fs];
+        if (ds.test(xs)) return !0
       }
-      return !!FU && tu(CU.parentNode(UU), uU, FU)
+      return !!xs && Jj(ps.parentNode(ss), ds, xs)
     }
 
-    function au(UU, uU, FU, tU) {
-      let aU;
-      if (vU(UU)) {
-        if (aU = UU, !CU.childNodes(aU).length) return !1
+    function Bj(ss, ds, xs, fs) {
+      let Bs;
+      if (us(ss)) {
+        if (Bs = ss, !ps.childNodes(Bs).length) return !1
       } else {
-        if (null === CU.parentElement(UU)) return !1;
-        aU = CU.parentElement(UU)
+        if (null === ps.parentElement(ss)) return !1;
+        Bs = ps.parentElement(ss)
       }
       try {
-        if ("string" === typeof uU) {
-          if (tU) {
-            if (aU.closest(`.${uU}`)) return !0
-          } else if (aU.classList.contains(uU)) return !0
-        } else if (tu(aU, uU, tU)) return !0;
-        if (FU)
-          if (tU) {
-            if (aU.closest(FU)) return !0
-          } else if (aU.matches(FU)) return !0
-      } catch (gU) {}
+        if ("string" === typeof ds) {
+          if (fs) {
+            if (Bs.closest(`.${ds}`)) return !0
+          } else if (Bs.classList.contains(ds)) return !0
+        } else if (Jj(Bs, ds, fs)) return !0;
+        if (xs)
+          if (fs) {
+            if (Bs.closest(xs)) return !0
+          } else if (Bs.matches(xs)) return !0
+      } catch (Gs) {}
       return !1
     }
 
-    function gu(UU, uU) {
+    function Gj(ss, ds) {
       const {
-        doc: FU,
-        mirror: tU,
-        blockClass: aU,
-        blockSelector: gU,
-        needsMask: pU,
-        inlineStylesheet: nU,
-        maskInputOptions: dU = {},
-        maskTextFn: AU,
-        maskInputFn: oU,
-        dataURLOptions: WU = {},
-        inlineImages: KU,
-        recordCanvas: xU,
-        keepIframeSrcFn: LU,
-        newlyAddedElement: eU = !1,
-        cssCaptured: bU = !1
-      } = uU, qU = function(UU, uU) {
-        if (!uU.hasNode(UU)) return;
-        const FU = uU.getId(UU);
-        return 1 === FU ? void 0 : FU
-      }(FU, tU);
-      switch (UU.nodeType) {
-        case UU.DOCUMENT_NODE:
-          return "CSS1Compat" !== UU.compatMode ? {
-            type: NU.Document,
+        doc: xs,
+        mirror: fs,
+        blockClass: Bs,
+        blockSelector: Gs,
+        needsMask: Ys,
+        inlineStylesheet: Xs,
+        maskInputOptions: Es = {},
+        maskTextFn: qs,
+        maskInputFn: Ns,
+        dataURLOptions: Ks = {},
+        inlineImages: ws,
+        recordCanvas: Ls,
+        keepIframeSrcFn: Vs,
+        newlyAddedElement: Fs = !1,
+        cssCaptured: is = !1
+      } = ds, Os = function(ss, ds) {
+        if (!ds.hasNode(ss)) return;
+        const xs = ds.getId(ss);
+        return 1 === xs ? void 0 : xs
+      }(xs, fs);
+      switch (ss.nodeType) {
+        case ss.DOCUMENT_NODE:
+          return "CSS1Compat" !== ss.compatMode ? {
+            type: rs.Document,
             childNodes: [],
-            compatMode: UU.compatMode
+            compatMode: ss.compatMode
           } : {
-            type: NU.Document,
+            type: rs.Document,
             childNodes: []
           };
-        case UU.DOCUMENT_TYPE_NODE:
+        case ss.DOCUMENT_TYPE_NODE:
           return {
-            type: NU.DocumentType, name: UU.name, publicId: UU.publicId, systemId: UU.systemId, rootId: qU
+            type: rs.DocumentType, name: ss.name, publicId: ss.publicId, systemId: ss.systemId, rootId: Os
           };
-        case UU.ELEMENT_NODE:
-          return function(UU, uU) {
+        case ss.ELEMENT_NODE:
+          return function(ss, ds) {
             const {
-              doc: FU,
-              blockClass: tU,
-              blockSelector: aU,
-              inlineStylesheet: gU,
-              maskInputOptions: pU = {},
-              maskInputFn: nU,
-              dataURLOptions: dU = {},
-              inlineImages: AU,
-              recordCanvas: oU,
-              keepIframeSrcFn: WU,
-              newlyAddedElement: KU = !1,
-              rootId: xU
-            } = uU, LU = function(UU, uU, FU) {
+              doc: xs,
+              blockClass: fs,
+              blockSelector: Bs,
+              inlineStylesheet: Gs,
+              maskInputOptions: Ys = {},
+              maskInputFn: Xs,
+              dataURLOptions: Es = {},
+              inlineImages: qs,
+              recordCanvas: Ns,
+              keepIframeSrcFn: Ks,
+              newlyAddedElement: ws = !1,
+              rootId: Ls
+            } = ds, Vs = function(ss, ds, xs) {
               try {
-                if ("string" === typeof uU) {
-                  if (UU.classList.contains(uU)) return !0
+                if ("string" === typeof ds) {
+                  if (ss.classList.contains(ds)) return !0
                 } else
-                  for (let FU = UU.classList.length; FU--;) {
-                    const tU = UU.classList[FU];
-                    if (uU.test(tU)) return !0
+                  for (let xs = ss.classList.length; xs--;) {
+                    const fs = ss.classList[xs];
+                    if (ds.test(fs)) return !0
                   }
-                if (FU) return UU.matches(FU)
-              } catch (tU) {}
+                if (xs) return ss.matches(xs)
+              } catch (fs) {}
               return !1
-            }(UU, tU, aU), eU = function(UU) {
-              if (UU instanceof HTMLFormElement) return "form";
-              const uU = cU(UU.tagName);
-              return lU.test(uU) ? "div" : uU
-            }(UU);
-            let bU = {};
-            const qU = UU.attributes.length;
-            for (let NU = 0; NU < qU; NU++) {
-              const uU = UU.attributes[NU];
-              Fu(eU, uU.name, uU.value) || (bU[uU.name] = uu(FU, eU, cU(uU.name), uU.value))
+            }(ss, fs, Bs), Fs = function(ss) {
+              if (ss instanceof HTMLFormElement) return "form";
+              const ds = Hs(ss.tagName);
+              return ks.test(ds) ? "div" : ds
+            }(ss);
+            let is = {};
+            const Os = ss.attributes.length;
+            for (let rs = 0; rs < Os; rs++) {
+              const ds = ss.attributes[rs];
+              fj(Fs, ds.name, ds.value) || (is[ds.name] = xj(xs, Fs, Hs(ds.name), ds.value))
             }
-            if ("link" === eU && gU) {
-              const uU = Array.from(FU.styleSheets).find((uU => uU.href === UU.href));
-              let tU = null;
-              uU && (tU = GU(uU)), tU && (delete bU.rel, delete bU.href, bU._cssText = tU)
+            if ("link" === Fs && Gs) {
+              const ds = Array.from(xs.styleSheets).find((ds => ds.href === ss.href));
+              let fs = null;
+              ds && (fs = Rs(ds)), fs && (delete is.rel, delete is.href, is._cssText = fs)
             }
-            if ("style" === eU && UU.sheet) {
-              let uU = GU(UU.sheet);
-              uU && (UU.childNodes.length > 1 && (uU = RU(uU, UU)), bU._cssText = uU)
+            if ("style" === Fs && ss.sheet) {
+              let ds = Rs(ss.sheet);
+              ds && (ss.childNodes.length > 1 && (ds = Is(ds, ss)), is._cssText = ds)
             }
-            if (["input", "textarea", "select"].includes(eU)) {
-              const uU = UU.value,
-                FU = UU.checked;
-              "radio" !== bU.type && "checkbox" !== bU.type && "submit" !== bU.type && "button" !== bU.type && uU ? bU.value = yU({
-                element: UU,
-                type: JU(UU),
-                tagName: eU,
-                value: uU,
-                maskInputOptions: pU,
-                maskInputFn: nU
-              }) : FU && (bU.checked = FU)
+            if (["input", "textarea", "select"].includes(Fs)) {
+              const ds = ss.value,
+                xs = ss.checked;
+              "radio" !== is.type && "checkbox" !== is.type && "submit" !== is.type && "button" !== is.type && ds ? is.value = cs({
+                element: ss,
+                type: Us(ss),
+                tagName: Fs,
+                value: ds,
+                maskInputOptions: Ys,
+                maskInputFn: Xs
+              }) : xs && (is.checked = xs)
             }
-            "option" === eU && (UU.selected && !pU.select ? bU.selected = !0 : delete bU.selected);
-            "dialog" === eU && UU.open && (bU.rr_open_mode = UU.matches("dialog:modal") ? "modal" : "non-modal");
-            if ("canvas" === eU && oU)
-              if ("2d" === UU.__context)(function(UU) {
-                const uU = UU.getContext("2d");
-                if (!uU) return !0;
-                for (let FU = 0; FU < UU.width; FU += 50)
-                  for (let tU = 0; tU < UU.height; tU += 50) {
-                    const aU = uU.getImageData,
-                      gU = zU in aU ? aU[zU] : aU;
-                    if (new Uint32Array(gU.call(uU, FU, tU, Math.min(50, UU.width - FU), Math.min(50, UU.height - tU)).data.buffer).some((UU => 0 !== UU))) return !1
+            "option" === Fs && (ss.selected && !Ys.select ? is.selected = !0 : delete is.selected);
+            "dialog" === Fs && ss.open && (is.rr_open_mode = ss.matches("dialog:modal") ? "modal" : "non-modal");
+            if ("canvas" === Fs && Ns)
+              if ("2d" === ss.__context)(function(ss) {
+                const ds = ss.getContext("2d");
+                if (!ds) return !0;
+                for (let xs = 0; xs < ss.width; xs += 50)
+                  for (let fs = 0; fs < ss.height; fs += 50) {
+                    const Bs = ds.getImageData,
+                      Gs = vs in Bs ? Bs[vs] : Bs;
+                    if (new Uint32Array(Gs.call(ds, xs, fs, Math.min(50, ss.width - xs), Math.min(50, ss.height - fs)).data.buffer).some((ss => 0 !== ss))) return !1
                   }
                 return !0
-              })(UU) || (bU.rr_dataURL = UU.toDataURL(dU.type, dU.quality));
-              else if (!("__context" in UU)) {
-              const uU = UU.toDataURL(dU.type, dU.quality),
-                tU = FU.createElement("canvas");
-              tU.width = UU.width, tU.height = UU.height;
-              uU !== tU.toDataURL(dU.type, dU.quality) && (bU.rr_dataURL = uU)
+              })(ss) || (is.rr_dataURL = ss.toDataURL(Es.type, Es.quality));
+              else if (!("__context" in ss)) {
+              const ds = ss.toDataURL(Es.type, Es.quality),
+                fs = xs.createElement("canvas");
+              fs.width = ss.width, fs.height = ss.height;
+              ds !== fs.toDataURL(Es.type, Es.quality) && (is.rr_dataURL = ds)
             }
-            if ("img" === eU && AU) {
-              TU || (TU = FU.createElement("canvas"), HU = TU.getContext("2d"));
-              const uU = UU,
-                tU = uU.currentSrc || uU.getAttribute("src") || "<unknown-src>",
-                aU = uU.crossOrigin,
-                gU = () => {
-                  uU.removeEventListener("load", gU);
+            if ("img" === Fs && qs) {
+              ns || (ns = xs.createElement("canvas"), Ms = ns.getContext("2d"));
+              const ds = ss,
+                fs = ds.currentSrc || ds.getAttribute("src") || "<unknown-src>",
+                Bs = ds.crossOrigin,
+                Gs = () => {
+                  ds.removeEventListener("load", Gs);
                   try {
-                    TU.width = uU.naturalWidth, TU.height = uU.naturalHeight, HU.drawImage(uU, 0, 0), bU.rr_dataURL = TU.toDataURL(dU.type, dU.quality)
-                  } catch (UU) {
-                    if ("anonymous" !== uU.crossOrigin) return uU.crossOrigin = "anonymous", void(uU.complete && 0 !== uU.naturalWidth ? gU() : uU.addEventListener("load", gU));
-                    console.warn(`Cannot inline img src=${tU}! Error: ${UU}`)
+                    ns.width = ds.naturalWidth, ns.height = ds.naturalHeight, Ms.drawImage(ds, 0, 0), is.rr_dataURL = ns.toDataURL(Es.type, Es.quality)
+                  } catch (ss) {
+                    if ("anonymous" !== ds.crossOrigin) return ds.crossOrigin = "anonymous", void(ds.complete && 0 !== ds.naturalWidth ? Gs() : ds.addEventListener("load", Gs));
+                    console.warn(`Cannot inline img src=${fs}! Error: ${ss}`)
                   }
-                  "anonymous" === uU.crossOrigin && (aU ? bU.crossOrigin = aU : uU.removeAttribute("crossorigin"))
+                  "anonymous" === ds.crossOrigin && (Bs ? is.crossOrigin = Bs : ds.removeAttribute("crossorigin"))
                 };
-              uU.complete && 0 !== uU.naturalWidth ? gU() : uU.addEventListener("load", gU)
+              ds.complete && 0 !== ds.naturalWidth ? Gs() : ds.addEventListener("load", Gs)
             }
-            if (["audio", "video"].includes(eU)) {
-              const uU = bU;
-              uU.rr_mediaState = UU.paused ? "paused" : "played", uU.rr_mediaCurrentTime = UU.currentTime, uU.rr_mediaPlaybackRate = UU.playbackRate, uU.rr_mediaMuted = UU.muted, uU.rr_mediaLoop = UU.loop, uU.rr_mediaVolume = UU.volume
+            if (["audio", "video"].includes(Fs)) {
+              const ds = is;
+              ds.rr_mediaState = ss.paused ? "paused" : "played", ds.rr_mediaCurrentTime = ss.currentTime, ds.rr_mediaPlaybackRate = ss.playbackRate, ds.rr_mediaMuted = ss.muted, ds.rr_mediaLoop = ss.loop, ds.rr_mediaVolume = ss.volume
             }
-            KU || (UU.scrollLeft && (bU.rr_scrollLeft = UU.scrollLeft), UU.scrollTop && (bU.rr_scrollTop = UU.scrollTop));
-            if (LU) {
+            ws || (ss.scrollLeft && (is.rr_scrollLeft = ss.scrollLeft), ss.scrollTop && (is.rr_scrollTop = ss.scrollTop));
+            if (Vs) {
               const {
-                width: uU,
-                height: FU
-              } = UU.getBoundingClientRect();
-              bU = {
-                class: bU.class,
-                rr_width: `${uU}px`,
-                rr_height: `${FU}px`
+                width: ds,
+                height: xs
+              } = ss.getBoundingClientRect();
+              is = {
+                class: is.class,
+                rr_width: `${ds}px`,
+                rr_height: `${xs}px`
               }
             }
-            "iframe" !== eU || WU(bU.src) || (UU.contentDocument || (bU.rr_src = bU.src), delete bU.src);
-            let CU;
+            "iframe" !== Fs || Ks(is.src) || (ss.contentDocument || (is.rr_src = is.src), delete is.src);
+            let ps;
             try {
-              customElements.get(eU) && (CU = !0)
-            } catch (vU) {}
+              customElements.get(Fs) && (ps = !0)
+            } catch (us) {}
             return {
-              type: NU.Element,
-              tagName: eU,
-              attributes: bU,
+              type: rs.Element,
+              tagName: Fs,
+              attributes: is,
               childNodes: [],
-              isSVG: DU(UU) || void 0,
-              needBlock: LU,
-              rootId: xU,
-              isCustom: CU
+              isSVG: jj(ss) || void 0,
+              needBlock: Vs,
+              rootId: Ls,
+              isCustom: ps
             }
-          }(UU, {
-            doc: FU,
-            blockClass: aU,
-            blockSelector: gU,
-            inlineStylesheet: nU,
-            maskInputOptions: dU,
-            maskInputFn: oU,
-            dataURLOptions: WU,
-            inlineImages: KU,
-            recordCanvas: xU,
-            keepIframeSrcFn: LU,
-            newlyAddedElement: eU,
-            rootId: qU
+          }(ss, {
+            doc: xs,
+            blockClass: Bs,
+            blockSelector: Gs,
+            inlineStylesheet: Xs,
+            maskInputOptions: Es,
+            maskInputFn: Ns,
+            dataURLOptions: Ks,
+            inlineImages: ws,
+            recordCanvas: Ls,
+            keepIframeSrcFn: Vs,
+            newlyAddedElement: Fs,
+            rootId: Os
           });
-        case UU.TEXT_NODE:
-          return function(UU, uU) {
+        case ss.TEXT_NODE:
+          return function(ss, ds) {
             const {
-              needsMask: FU,
-              maskTextFn: tU,
-              rootId: aU,
-              cssCaptured: gU
-            } = uU, pU = CU.parentNode(UU), nU = pU && pU.tagName;
-            let dU = "";
-            const AU = "STYLE" === nU || void 0,
-              oU = "SCRIPT" === nU || void 0;
-            oU ? dU = "SCRIPT_PLACEHOLDER" : gU || (dU = CU.textContent(UU), AU && dU && (dU = IU(dU, Uu(uU.doc))));
-            !AU && !oU && dU && FU && (dU = tU ? tU(dU, CU.parentElement(UU)) : dU.replace(/[\S]/g, "*"));
+              needsMask: xs,
+              maskTextFn: fs,
+              rootId: Bs,
+              cssCaptured: Gs
+            } = ds, Ys = ps.parentNode(ss), Xs = Ys && Ys.tagName;
+            let Es = "";
+            const qs = "STYLE" === Xs || void 0,
+              Ns = "SCRIPT" === Xs || void 0;
+            Ns ? Es = "SCRIPT_PLACEHOLDER" : Gs || (Es = ps.textContent(ss), qs && Es && (Es = zs(Es, dj(ds.doc))));
+            !qs && !Ns && Es && xs && (Es = fs ? fs(Es, ps.parentElement(ss)) : Es.replace(/[\S]/g, "*"));
             return {
-              type: NU.Text,
-              textContent: dU || "",
-              rootId: aU
+              type: rs.Text,
+              textContent: Es || "",
+              rootId: Bs
             }
-          }(UU, {
-            doc: FU,
-            needsMask: pU,
-            maskTextFn: AU,
-            rootId: qU,
-            cssCaptured: bU
+          }(ss, {
+            doc: xs,
+            needsMask: Ys,
+            maskTextFn: qs,
+            rootId: Os,
+            cssCaptured: is
           });
-        case UU.CDATA_SECTION_NODE:
+        case ss.CDATA_SECTION_NODE:
           return {
-            type: NU.CDATA, textContent: "", rootId: qU
+            type: rs.CDATA, textContent: "", rootId: Os
           };
-        case UU.COMMENT_NODE:
+        case ss.COMMENT_NODE:
           return {
-            type: NU.Comment, textContent: CU.textContent(UU) || "", rootId: qU
+            type: rs.Comment, textContent: ps.textContent(ss) || "", rootId: Os
           };
         default:
           return !1
       }
     }
 
-    function pu(UU) {
-      return void 0 === UU || null === UU ? "" : UU.toLowerCase()
+    function Yj(ss) {
+      return void 0 === ss || null === ss ? "" : ss.toLowerCase()
     }
 
-    function nu(UU) {
-      return !0 === UU || "all" === UU ? {
+    function Xj(ss) {
+      return !0 === ss || "all" === ss ? {
         script: !0,
         comment: !0,
         headFavicon: !0,
@@ -708,383 +709,383 @@ export const modules = {
         headMetaRobots: !0,
         headMetaHttpEquiv: !0,
         headMetaVerification: !0,
-        headMetaAuthorship: "all" === UU,
-        headMetaDescKeywords: "all" === UU,
-        headTitleMutations: "all" === UU
-      } : UU || {}
+        headMetaAuthorship: "all" === ss,
+        headMetaDescKeywords: "all" === ss,
+        headTitleMutations: "all" === ss
+      } : ss || {}
     }
 
-    function Nu(UU, uU) {
+    function rj(ss, ds) {
       const {
-        doc: FU,
-        mirror: tU,
-        blockClass: aU,
-        blockSelector: gU,
-        maskTextClass: pU,
-        maskTextSelector: nU,
-        skipChild: dU = !1,
-        inlineStylesheet: AU = !0,
-        maskInputOptions: oU = {},
-        maskTextFn: WU,
-        maskInputFn: KU,
-        slimDOMOptions: xU,
-        dataURLOptions: LU = {},
-        inlineImages: eU = !1,
-        recordCanvas: bU = !1,
-        onSerialize: qU,
-        onIframeLoad: GU,
-        iframeLoadTimeout: PU = 5e3,
-        onStylesheetLoad: hU,
-        stylesheetLoadTimeout: EU = 5e3,
-        keepIframeSrcFn: yU = () => !1,
-        newlyAddedElement: cU = !1,
-        cssCaptured: zU = !1
-      } = uU;
+        doc: xs,
+        mirror: fs,
+        blockClass: Bs,
+        blockSelector: Gs,
+        maskTextClass: Ys,
+        maskTextSelector: Xs,
+        skipChild: Es = !1,
+        inlineStylesheet: qs = !0,
+        maskInputOptions: Ns = {},
+        maskTextFn: Ks,
+        maskInputFn: ws,
+        slimDOMOptions: Ls,
+        dataURLOptions: Vs = {},
+        inlineImages: Fs = !1,
+        recordCanvas: is = !1,
+        onSerialize: Os,
+        onIframeLoad: Rs,
+        iframeLoadTimeout: Ss = 5e3,
+        onStylesheetLoad: bs,
+        stylesheetLoadTimeout: Ws = 5e3,
+        keepIframeSrcFn: cs = () => !1,
+        newlyAddedElement: Hs = !1,
+        cssCaptured: vs = !1
+      } = ds;
       let {
-        needsMask: JU
-      } = uU, {
-        preserveWhiteSpace: ZU = !0
-      } = uU;
-      if (!JU) {
-        JU = au(UU, pU, nU, void 0 === JU)
+        needsMask: Us
+      } = ds, {
+        preserveWhiteSpace: ys = !0
+      } = ds;
+      if (!Us) {
+        Us = Bj(ss, Ys, Xs, void 0 === Us)
       }
-      const jU = gu(UU, {
-        doc: FU,
-        mirror: tU,
-        blockClass: aU,
-        blockSelector: gU,
-        needsMask: JU,
-        inlineStylesheet: AU,
-        maskInputOptions: oU,
-        maskTextFn: WU,
-        maskInputFn: KU,
-        dataURLOptions: LU,
-        inlineImages: eU,
-        recordCanvas: bU,
-        keepIframeSrcFn: yU,
-        newlyAddedElement: cU,
-        cssCaptured: zU
+      const Zs = Gj(ss, {
+        doc: xs,
+        mirror: fs,
+        blockClass: Bs,
+        blockSelector: Gs,
+        needsMask: Us,
+        inlineStylesheet: qs,
+        maskInputOptions: Ns,
+        maskTextFn: Ks,
+        maskInputFn: ws,
+        dataURLOptions: Vs,
+        inlineImages: Fs,
+        recordCanvas: is,
+        keepIframeSrcFn: cs,
+        newlyAddedElement: Hs,
+        cssCaptured: vs
       });
-      if (!jU) return console.warn(UU, "not serialized"), null;
-      let QU;
-      QU = tU.hasNode(UU) ? tU.getId(UU) : function(UU, uU) {
-        if (uU.comment && UU.type === NU.Comment) return !0;
-        if (UU.type === NU.Element) {
-          if (uU.script && ("script" === UU.tagName || "link" === UU.tagName && ("preload" === UU.attributes.rel && "script" === UU.attributes.as || "modulepreload" === UU.attributes.rel) || "link" === UU.tagName && "prefetch" === UU.attributes.rel && "string" === typeof UU.attributes.href && "js" === SU(UU.attributes.href))) return !0;
-          if (uU.headFavicon && ("link" === UU.tagName && "shortcut icon" === UU.attributes.rel || "meta" === UU.tagName && (pu(UU.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === pu(UU.attributes.name) || "icon" === pu(UU.attributes.rel) || "apple-touch-icon" === pu(UU.attributes.rel) || "shortcut icon" === pu(UU.attributes.rel)))) return !0;
-          if ("meta" === UU.tagName) {
-            if (uU.headMetaDescKeywords && pu(UU.attributes.name).match(/^description|keywords$/)) return !0;
-            if (uU.headMetaSocial && (pu(UU.attributes.property).match(/^(og|twitter|fb):/) || pu(UU.attributes.name).match(/^(og|twitter):/) || "pinterest" === pu(UU.attributes.name))) return !0;
-            if (uU.headMetaRobots && ("robots" === pu(UU.attributes.name) || "googlebot" === pu(UU.attributes.name) || "bingbot" === pu(UU.attributes.name))) return !0;
-            if (uU.headMetaHttpEquiv && void 0 !== UU.attributes["http-equiv"]) return !0;
-            if (uU.headMetaAuthorship && ("author" === pu(UU.attributes.name) || "generator" === pu(UU.attributes.name) || "framework" === pu(UU.attributes.name) || "publisher" === pu(UU.attributes.name) || "progid" === pu(UU.attributes.name) || pu(UU.attributes.property).match(/^article:/) || pu(UU.attributes.property).match(/^product:/))) return !0;
-            if (uU.headMetaVerification && ("google-site-verification" === pu(UU.attributes.name) || "yandex-verification" === pu(UU.attributes.name) || "csrf-token" === pu(UU.attributes.name) || "p:domain_verify" === pu(UU.attributes.name) || "verify-v1" === pu(UU.attributes.name) || "verification" === pu(UU.attributes.name) || "shopify-checkout-api-token" === pu(UU.attributes.name))) return !0
+      if (!Zs) return console.warn(ss, "not serialized"), null;
+      let Cs;
+      Cs = fs.hasNode(ss) ? fs.getId(ss) : function(ss, ds) {
+        if (ds.comment && ss.type === rs.Comment) return !0;
+        if (ss.type === rs.Element) {
+          if (ds.script && ("script" === ss.tagName || "link" === ss.tagName && ("preload" === ss.attributes.rel && "script" === ss.attributes.as || "modulepreload" === ss.attributes.rel) || "link" === ss.tagName && "prefetch" === ss.attributes.rel && "string" === typeof ss.attributes.href && "js" === Ts(ss.attributes.href))) return !0;
+          if (ds.headFavicon && ("link" === ss.tagName && "shortcut icon" === ss.attributes.rel || "meta" === ss.tagName && (Yj(ss.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === Yj(ss.attributes.name) || "icon" === Yj(ss.attributes.rel) || "apple-touch-icon" === Yj(ss.attributes.rel) || "shortcut icon" === Yj(ss.attributes.rel)))) return !0;
+          if ("meta" === ss.tagName) {
+            if (ds.headMetaDescKeywords && Yj(ss.attributes.name).match(/^description|keywords$/)) return !0;
+            if (ds.headMetaSocial && (Yj(ss.attributes.property).match(/^(og|twitter|fb):/) || Yj(ss.attributes.name).match(/^(og|twitter):/) || "pinterest" === Yj(ss.attributes.name))) return !0;
+            if (ds.headMetaRobots && ("robots" === Yj(ss.attributes.name) || "googlebot" === Yj(ss.attributes.name) || "bingbot" === Yj(ss.attributes.name))) return !0;
+            if (ds.headMetaHttpEquiv && void 0 !== ss.attributes["http-equiv"]) return !0;
+            if (ds.headMetaAuthorship && ("author" === Yj(ss.attributes.name) || "generator" === Yj(ss.attributes.name) || "framework" === Yj(ss.attributes.name) || "publisher" === Yj(ss.attributes.name) || "progid" === Yj(ss.attributes.name) || Yj(ss.attributes.property).match(/^article:/) || Yj(ss.attributes.property).match(/^product:/))) return !0;
+            if (ds.headMetaVerification && ("google-site-verification" === Yj(ss.attributes.name) || "yandex-verification" === Yj(ss.attributes.name) || "csrf-token" === Yj(ss.attributes.name) || "p:domain_verify" === Yj(ss.attributes.name) || "verify-v1" === Yj(ss.attributes.name) || "verification" === Yj(ss.attributes.name) || "shopify-checkout-api-token" === Yj(ss.attributes.name))) return !0
           }
         }
         return !1
-      }(jU, xU) || !ZU && jU.type === NU.Text && !jU.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : OU();
-      const rU = Object.assign(jU, {
-        id: QU
+      }(Zs, Ls) || !ys && Zs.type === rs.Text && !Zs.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : Ps();
+      const As = Object.assign(Zs, {
+        id: Cs
       });
-      if (tU.add(UU, rU), -2 === QU) return null;
-      qU && qU(UU);
-      let IU = !dU;
-      if (rU.type === NU.Element) {
-        IU = IU && !rU.needBlock, delete rU.needBlock;
-        const uU = CU.shadowRoot(UU);
-        uU && sU(uU) && (rU.isShadowHost = !0)
+      if (fs.add(ss, As), -2 === Cs) return null;
+      Os && Os(ss);
+      let zs = !Es;
+      if (As.type === rs.Element) {
+        zs = zs && !As.needBlock, delete As.needBlock;
+        const ds = ps.shadowRoot(ss);
+        ds && es(ds) && (As.isShadowHost = !0)
       }
-      if ((rU.type === NU.Document || rU.type === NU.Element) && IU) {
-        xU.headWhitespace && rU.type === NU.Element && "head" === rU.tagName && (ZU = !1);
-        const uU = {
-          doc: FU,
-          mirror: tU,
-          blockClass: aU,
-          blockSelector: gU,
-          needsMask: JU,
-          maskTextClass: pU,
-          maskTextSelector: nU,
-          skipChild: dU,
-          inlineStylesheet: AU,
-          maskInputOptions: oU,
-          maskTextFn: WU,
-          maskInputFn: KU,
-          slimDOMOptions: xU,
-          dataURLOptions: LU,
-          inlineImages: eU,
-          recordCanvas: bU,
-          preserveWhiteSpace: ZU,
-          onSerialize: qU,
-          onIframeLoad: GU,
-          iframeLoadTimeout: PU,
-          onStylesheetLoad: hU,
-          stylesheetLoadTimeout: EU,
-          keepIframeSrcFn: yU,
+      if ((As.type === rs.Document || As.type === rs.Element) && zs) {
+        Ls.headWhitespace && As.type === rs.Element && "head" === As.tagName && (ys = !1);
+        const ds = {
+          doc: xs,
+          mirror: fs,
+          blockClass: Bs,
+          blockSelector: Gs,
+          needsMask: Us,
+          maskTextClass: Ys,
+          maskTextSelector: Xs,
+          skipChild: Es,
+          inlineStylesheet: qs,
+          maskInputOptions: Ns,
+          maskTextFn: Ks,
+          maskInputFn: ws,
+          slimDOMOptions: Ls,
+          dataURLOptions: Vs,
+          inlineImages: Fs,
+          recordCanvas: is,
+          preserveWhiteSpace: ys,
+          onSerialize: Os,
+          onIframeLoad: Rs,
+          iframeLoadTimeout: Ss,
+          onStylesheetLoad: bs,
+          stylesheetLoadTimeout: Ws,
+          keepIframeSrcFn: cs,
           cssCaptured: !1
         };
-        if (rU.type === NU.Element && "textarea" === rU.tagName && void 0 !== rU.attributes.value);
+        if (As.type === rs.Element && "textarea" === As.tagName && void 0 !== As.attributes.value);
         else {
-          rU.type === NU.Element && void 0 !== rU.attributes._cssText && "string" === typeof rU.attributes._cssText && (uU.cssCaptured = !0);
-          for (const FU of Array.from(CU.childNodes(UU))) {
-            const UU = Nu(FU, uU);
-            UU && rU.childNodes.push(UU)
+          As.type === rs.Element && void 0 !== As.attributes._cssText && "string" === typeof As.attributes._cssText && (ds.cssCaptured = !0);
+          for (const xs of Array.from(ps.childNodes(ss))) {
+            const ss = rj(xs, ds);
+            ss && As.childNodes.push(ss)
           }
         }
-        let iU = null;
-        if (vU(UU) && (iU = CU.shadowRoot(UU)))
-          for (const UU of Array.from(CU.childNodes(iU))) {
-            const FU = Nu(UU, uU);
-            FU && (sU(iU) && (FU.isShadow = !0), rU.childNodes.push(FU))
+        let gs = null;
+        if (us(ss) && (gs = ps.shadowRoot(ss)))
+          for (const ss of Array.from(ps.childNodes(gs))) {
+            const xs = rj(ss, ds);
+            xs && (es(gs) && (xs.isShadow = !0), As.childNodes.push(xs))
           }
       }
-      const kU = CU.parentNode(UU);
-      return kU && iU(kU) && sU(kU) && (rU.isShadow = !0), rU.type === NU.Element && "iframe" === rU.tagName && function(UU, uU, FU) {
-        const tU = UU.contentWindow;
-        if (!tU) return;
-        let aU, gU = !1;
+      const as = ps.parentNode(ss);
+      return as && gs(as) && es(as) && (As.isShadow = !0), As.type === rs.Element && "iframe" === As.tagName && function(ss, ds, xs) {
+        const fs = ss.contentWindow;
+        if (!fs) return;
+        let Bs, Gs = !1;
         try {
-          aU = tU.document.readyState
-        } catch (nU) {
+          Bs = fs.document.readyState
+        } catch (Xs) {
           return
         }
-        if ("complete" !== aU) {
-          const tU = setTimeout((() => {
-            gU || (uU(), gU = !0)
-          }), FU);
-          return void UU.addEventListener("load", (() => {
-            clearTimeout(tU), gU = !0, uU()
+        if ("complete" !== Bs) {
+          const fs = setTimeout((() => {
+            Gs || (ds(), Gs = !0)
+          }), xs);
+          return void ss.addEventListener("load", (() => {
+            clearTimeout(fs), Gs = !0, ds()
           }))
         }
-        const pU = "about:blank";
-        if (tU.location.href !== pU || UU.src === pU || "" === UU.src) return setTimeout(uU, 0), UU.addEventListener("load", uU);
-        UU.addEventListener("load", uU)
-      }(UU, (() => {
-        const uU = UU.contentDocument;
-        if (uU && GU) {
-          const FU = Nu(uU, {
-            doc: uU,
-            mirror: tU,
-            blockClass: aU,
-            blockSelector: gU,
-            needsMask: JU,
-            maskTextClass: pU,
-            maskTextSelector: nU,
+        const Ys = "about:blank";
+        if (fs.location.href !== Ys || ss.src === Ys || "" === ss.src) return setTimeout(ds, 0), ss.addEventListener("load", ds);
+        ss.addEventListener("load", ds)
+      }(ss, (() => {
+        const ds = ss.contentDocument;
+        if (ds && Rs) {
+          const xs = rj(ds, {
+            doc: ds,
+            mirror: fs,
+            blockClass: Bs,
+            blockSelector: Gs,
+            needsMask: Us,
+            maskTextClass: Ys,
+            maskTextSelector: Xs,
             skipChild: !1,
-            inlineStylesheet: AU,
-            maskInputOptions: oU,
-            maskTextFn: WU,
-            maskInputFn: KU,
-            slimDOMOptions: xU,
-            dataURLOptions: LU,
-            inlineImages: eU,
-            recordCanvas: bU,
-            preserveWhiteSpace: ZU,
-            onSerialize: qU,
-            onIframeLoad: GU,
-            iframeLoadTimeout: PU,
-            onStylesheetLoad: hU,
-            stylesheetLoadTimeout: EU,
-            keepIframeSrcFn: yU
+            inlineStylesheet: qs,
+            maskInputOptions: Ns,
+            maskTextFn: Ks,
+            maskInputFn: ws,
+            slimDOMOptions: Ls,
+            dataURLOptions: Vs,
+            inlineImages: Fs,
+            recordCanvas: is,
+            preserveWhiteSpace: ys,
+            onSerialize: Os,
+            onIframeLoad: Rs,
+            iframeLoadTimeout: Ss,
+            onStylesheetLoad: bs,
+            stylesheetLoadTimeout: Ws,
+            keepIframeSrcFn: cs
           });
-          FU && GU(UU, FU)
+          xs && Rs(ss, xs)
         }
-      }), PU), rU.type === NU.Element && "link" === rU.tagName && "string" === typeof rU.attributes.rel && ("stylesheet" === rU.attributes.rel || "preload" === rU.attributes.rel && "string" === typeof rU.attributes.href && "css" === SU(rU.attributes.href)) && function(UU, uU, FU) {
-        let tU, aU = !1;
+      }), Ss), As.type === rs.Element && "link" === As.tagName && "string" === typeof As.attributes.rel && ("stylesheet" === As.attributes.rel || "preload" === As.attributes.rel && "string" === typeof As.attributes.href && "css" === Ts(As.attributes.href)) && function(ss, ds, xs) {
+        let fs, Bs = !1;
         try {
-          tU = UU.sheet
-        } catch (pU) {
+          fs = ss.sheet
+        } catch (Ys) {
           return
         }
-        if (tU) return;
-        const gU = setTimeout((() => {
-          aU || (uU(), aU = !0)
-        }), FU);
-        UU.addEventListener("load", (() => {
-          clearTimeout(gU), aU = !0, uU()
+        if (fs) return;
+        const Gs = setTimeout((() => {
+          Bs || (ds(), Bs = !0)
+        }), xs);
+        ss.addEventListener("load", (() => {
+          clearTimeout(Gs), Bs = !0, ds()
         }))
-      }(UU, (() => {
-        if (hU) {
-          const uU = Nu(UU, {
-            doc: FU,
-            mirror: tU,
-            blockClass: aU,
-            blockSelector: gU,
-            needsMask: JU,
-            maskTextClass: pU,
-            maskTextSelector: nU,
+      }(ss, (() => {
+        if (bs) {
+          const ds = rj(ss, {
+            doc: xs,
+            mirror: fs,
+            blockClass: Bs,
+            blockSelector: Gs,
+            needsMask: Us,
+            maskTextClass: Ys,
+            maskTextSelector: Xs,
             skipChild: !1,
-            inlineStylesheet: AU,
-            maskInputOptions: oU,
-            maskTextFn: WU,
-            maskInputFn: KU,
-            slimDOMOptions: xU,
-            dataURLOptions: LU,
-            inlineImages: eU,
-            recordCanvas: bU,
-            preserveWhiteSpace: ZU,
-            onSerialize: qU,
-            onIframeLoad: GU,
-            iframeLoadTimeout: PU,
-            onStylesheetLoad: hU,
-            stylesheetLoadTimeout: EU,
-            keepIframeSrcFn: yU
+            inlineStylesheet: qs,
+            maskInputOptions: Ns,
+            maskTextFn: Ks,
+            maskInputFn: ws,
+            slimDOMOptions: Ls,
+            dataURLOptions: Vs,
+            inlineImages: Fs,
+            recordCanvas: is,
+            preserveWhiteSpace: ys,
+            onSerialize: Os,
+            onIframeLoad: Rs,
+            iframeLoadTimeout: Ss,
+            onStylesheetLoad: bs,
+            stylesheetLoadTimeout: Ws,
+            keepIframeSrcFn: cs
           });
-          uU && hU(UU, uU)
+          ds && bs(ss, ds)
         }
-      }), EU), rU
+      }), Ws), As
     }
-    const du = new RegExp(/(max|min)-device-(width|height)/.source, "g"),
-      Au = {
+    const Ej = new RegExp(/(max|min)-device-(width|height)/.source, "g"),
+      qj = {
         postcssPlugin: "postcss-custom-selectors",
         prepare: () => ({
           postcssPlugin: "postcss-custom-selectors",
-          AtRule: function(UU) {
-            UU.params.match(du) && (UU.params = UU.params.replace(du, "$1-$2"))
+          AtRule: function(ss) {
+            ss.params.match(Ej) && (ss.params = ss.params.replace(Ej, "$1-$2"))
           }
         })
       },
-      ou = {
+      Nj = {
         postcssPlugin: "postcss-hover-classes",
         prepare: function() {
-          const UU = [];
+          const ss = [];
           return {
-            Rule: function(uU) {
-              -1 === UU.indexOf(uU) && (UU.push(uU), uU.selectors.forEach((function(UU) {
-                UU.includes(":hover") && (uU.selector += ",\n" + UU.replace(/:hover/g, ".\\:hover"))
+            Rule: function(ds) {
+              -1 === ss.indexOf(ds) && (ss.push(ds), ds.selectors.forEach((function(ss) {
+                ss.includes(":hover") && (ds.selector += ",\n" + ss.replace(/:hover/g, ".\\:hover"))
               })))
             }
           }
         }
       };
 
-    function Wu(UU) {
-      return UU && UU.__esModule && Object.prototype.hasOwnProperty.call(UU, "default") ? UU.default : UU
+    function Kj(ss) {
+      return ss && ss.__esModule && Object.prototype.hasOwnProperty.call(ss, "default") ? ss.default : ss
     }
 
-    function Ku(UU) {
-      if (UU.__esModule) return UU;
-      var uU = UU.default;
-      if ("function" == typeof uU) {
-        var FU = function UU() {
-          return this instanceof UU ? Reflect.construct(uU, arguments, this.constructor) : uU.apply(this, arguments)
+    function wj(ss) {
+      if (ss.__esModule) return ss;
+      var ds = ss.default;
+      if ("function" == typeof ds) {
+        var xs = function ss() {
+          return this instanceof ss ? Reflect.construct(ds, arguments, this.constructor) : ds.apply(this, arguments)
         };
-        FU.prototype = uU.prototype
-      } else FU = {};
-      return Object.defineProperty(FU, "__esModule", {
+        xs.prototype = ds.prototype
+      } else xs = {};
+      return Object.defineProperty(xs, "__esModule", {
         value: !0
-      }), Object.keys(UU).forEach((function(uU) {
-        var tU = Object.getOwnPropertyDescriptor(UU, uU);
-        Object.defineProperty(FU, uU, tU.get ? tU : {
+      }), Object.keys(ss).forEach((function(ds) {
+        var fs = Object.getOwnPropertyDescriptor(ss, ds);
+        Object.defineProperty(xs, ds, fs.get ? fs : {
           enumerable: !0,
           get: function() {
-            return UU[uU]
+            return ss[ds]
           }
         })
-      })), FU
+      })), xs
     }
-    var xu, Lu = {
+    var Lj, Vj = {
       exports: {}
     };
 
-    function eu() {
-      if (xu) return Lu.exports;
-      xu = 1;
-      var UU = String,
-        uU = function() {
+    function Fj() {
+      if (Lj) return Vj.exports;
+      Lj = 1;
+      var ss = String,
+        ds = function() {
           return {
             isColorSupported: !1,
-            reset: UU,
-            bold: UU,
-            dim: UU,
-            italic: UU,
-            underline: UU,
-            inverse: UU,
-            hidden: UU,
-            strikethrough: UU,
-            black: UU,
-            red: UU,
-            green: UU,
-            yellow: UU,
-            blue: UU,
-            magenta: UU,
-            cyan: UU,
-            white: UU,
-            gray: UU,
-            bgBlack: UU,
-            bgRed: UU,
-            bgGreen: UU,
-            bgYellow: UU,
-            bgBlue: UU,
-            bgMagenta: UU,
-            bgCyan: UU,
-            bgWhite: UU
+            reset: ss,
+            bold: ss,
+            dim: ss,
+            italic: ss,
+            underline: ss,
+            inverse: ss,
+            hidden: ss,
+            strikethrough: ss,
+            black: ss,
+            red: ss,
+            green: ss,
+            yellow: ss,
+            blue: ss,
+            magenta: ss,
+            cyan: ss,
+            white: ss,
+            gray: ss,
+            bgBlack: ss,
+            bgRed: ss,
+            bgGreen: ss,
+            bgYellow: ss,
+            bgBlue: ss,
+            bgMagenta: ss,
+            bgCyan: ss,
+            bgWhite: ss
           }
         };
-      return Lu.exports = uU(), Lu.exports.createColors = uU, Lu.exports
+      return Vj.exports = ds(), Vj.exports.createColors = ds, Vj.exports
     }
-    const bu = Ku(Object.freeze(Object.defineProperty({
+    const ij = wj(Object.freeze(Object.defineProperty({
       __proto__: null,
       default: {}
     }, Symbol.toStringTag, {
       value: "Module"
     })));
-    var qu, Cu;
+    var Oj, pj;
 
-    function vu() {
-      if (Cu) return qu;
-      Cu = 1;
-      let UU = eu(),
-        uU = bu;
-      class FU extends Error {
-        constructor(UU, uU, tU, aU, gU, pU) {
-          super(UU), this.name = "CssSyntaxError", this.reason = UU, gU && (this.file = gU), aU && (this.source = aU), pU && (this.plugin = pU), "undefined" !== typeof uU && "undefined" !== typeof tU && ("number" === typeof uU ? (this.line = uU, this.column = tU) : (this.line = uU.line, this.column = uU.column, this.endLine = tU.line, this.endColumn = tU.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, FU)
+    function uj() {
+      if (pj) return Oj;
+      pj = 1;
+      let ss = Fj(),
+        ds = ij;
+      class xs extends Error {
+        constructor(ss, ds, fs, Bs, Gs, Ys) {
+          super(ss), this.name = "CssSyntaxError", this.reason = ss, Gs && (this.file = Gs), Bs && (this.source = Bs), Ys && (this.plugin = Ys), "undefined" !== typeof ds && "undefined" !== typeof fs && ("number" === typeof ds ? (this.line = ds, this.column = fs) : (this.line = ds.line, this.column = ds.column, this.endLine = fs.line, this.endColumn = fs.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, xs)
         }
         setMessage() {
           this.message = this.plugin ? this.plugin + ": " : "", this.message += this.file ? this.file : "<css input>", "undefined" !== typeof this.line && (this.message += ":" + this.line + ":" + this.column), this.message += ": " + this.reason
         }
-        showSourceCode(FU) {
+        showSourceCode(xs) {
           if (!this.source) return "";
-          let tU = this.source;
-          null == FU && (FU = UU.isColorSupported), uU && FU && (tU = uU(tU));
-          let aU, gU, pU = tU.split(/\r?\n/),
-            nU = Math.max(this.line - 3, 0),
-            NU = Math.min(this.line + 2, pU.length),
-            dU = String(NU).length;
-          if (FU) {
+          let fs = this.source;
+          null == xs && (xs = ss.isColorSupported), ds && xs && (fs = ds(fs));
+          let Bs, Gs, Ys = fs.split(/\r?\n/),
+            Xs = Math.max(this.line - 3, 0),
+            rs = Math.min(this.line + 2, Ys.length),
+            Es = String(rs).length;
+          if (xs) {
             let {
-              bold: uU,
-              gray: FU,
-              red: tU
-            } = UU.createColors(!0);
-            aU = UU => uU(tU(UU)), gU = UU => FU(UU)
-          } else aU = gU = UU => UU;
-          return pU.slice(nU, NU).map(((UU, uU) => {
-            let FU = nU + 1 + uU,
-              tU = " " + (" " + FU).slice(-dU) + " | ";
-            if (FU === this.line) {
-              let uU = gU(tU.replace(/\d/g, " ")) + UU.slice(0, this.column - 1).replace(/[^\t]/g, " ");
-              return aU(">") + gU(tU) + UU + "\n " + uU + aU("^")
+              bold: ds,
+              gray: xs,
+              red: fs
+            } = ss.createColors(!0);
+            Bs = ss => ds(fs(ss)), Gs = ss => xs(ss)
+          } else Bs = Gs = ss => ss;
+          return Ys.slice(Xs, rs).map(((ss, ds) => {
+            let xs = Xs + 1 + ds,
+              fs = " " + (" " + xs).slice(-Es) + " | ";
+            if (xs === this.line) {
+              let ds = Gs(fs.replace(/\d/g, " ")) + ss.slice(0, this.column - 1).replace(/[^\t]/g, " ");
+              return Bs(">") + Gs(fs) + ss + "\n " + ds + Bs("^")
             }
-            return " " + gU(tU) + UU
+            return " " + Gs(fs) + ss
           })).join("\n")
         }
         toString() {
-          let UU = this.showSourceCode();
-          return UU && (UU = "\n\n" + UU + "\n"), this.name + ": " + this.message + UU
+          let ss = this.showSourceCode();
+          return ss && (ss = "\n\n" + ss + "\n"), this.name + ": " + this.message + ss
         }
       }
-      return qu = FU, FU.default = FU, qu
+      return Oj = xs, xs.default = xs, Oj
     }
-    var iu, su, Gu, Pu, hu, Eu, yu, cu, zu, Ju, Su, Zu, ju, Qu, ru, Iu, ku, Bu, Mu, Xu, Ru, fu, lu, Ou, Tu, Hu, mu, wu, Yu, Vu, Du, UF, uF, FF, tF, aF, gF, pF, nF, NF, dF, AF, oF, WF, KF, xF, LF, eF, bF, qF, CF, vF, iF, sF = {};
+    var gj, ej, Rj, Sj, bj, Wj, cj, Hj, vj, Uj, Tj, yj, Zj, Cj, Aj, zj, aj, lj, oj, mj, Ij, Qj, kj, Pj, nj, Mj, tj, hj, Dj, sd, jd, dd, xd, fd, Jd, Bd, Gd, Yd, Xd, rd, Ed, qd, Nd, Kd, wd, Ld, Vd, Fd, Od, pd, ud, gd, ed, Rd = {};
 
-    function GF() {
-      return iu || (iu = 1, sF.isClean = Symbol("isClean"), sF.my = Symbol("my")), sF
+    function Sd() {
+      return gj || (gj = 1, Rd.isClean = Symbol("isClean"), Rd.my = Symbol("my")), Rd
     }
 
-    function PF() {
-      if (Gu) return su;
-      Gu = 1;
-      const UU = {
+    function bd() {
+      if (Rj) return ej;
+      Rj = 1;
+      const ss = {
         after: "\n",
         beforeClose: "\n",
         beforeComment: "\n",
@@ -1098,708 +1099,708 @@ export const modules = {
         indent: "    ",
         semicolon: !1
       };
-      class uU {
-        constructor(UU) {
-          this.builder = UU
+      class ds {
+        constructor(ss) {
+          this.builder = ss
         }
-        atrule(UU, uU) {
-          let FU = "@" + UU.name,
-            tU = UU.params ? this.rawValue(UU, "params") : "";
-          if ("undefined" !== typeof UU.raws.afterName ? FU += UU.raws.afterName : tU && (FU += " "), UU.nodes) this.block(UU, FU + tU);
+        atrule(ss, ds) {
+          let xs = "@" + ss.name,
+            fs = ss.params ? this.rawValue(ss, "params") : "";
+          if ("undefined" !== typeof ss.raws.afterName ? xs += ss.raws.afterName : fs && (xs += " "), ss.nodes) this.block(ss, xs + fs);
           else {
-            let aU = (UU.raws.between || "") + (uU ? ";" : "");
-            this.builder(FU + tU + aU, UU)
+            let Bs = (ss.raws.between || "") + (ds ? ";" : "");
+            this.builder(xs + fs + Bs, ss)
           }
         }
-        beforeAfter(UU, uU) {
-          let FU;
-          FU = "decl" === UU.type ? this.raw(UU, null, "beforeDecl") : "comment" === UU.type ? this.raw(UU, null, "beforeComment") : "before" === uU ? this.raw(UU, null, "beforeRule") : this.raw(UU, null, "beforeClose");
-          let tU = UU.parent,
-            aU = 0;
-          for (; tU && "root" !== tU.type;) aU += 1, tU = tU.parent;
-          if (FU.includes("\n")) {
-            let uU = this.raw(UU, null, "indent");
-            if (uU.length)
-              for (let UU = 0; UU < aU; UU++) FU += uU
+        beforeAfter(ss, ds) {
+          let xs;
+          xs = "decl" === ss.type ? this.raw(ss, null, "beforeDecl") : "comment" === ss.type ? this.raw(ss, null, "beforeComment") : "before" === ds ? this.raw(ss, null, "beforeRule") : this.raw(ss, null, "beforeClose");
+          let fs = ss.parent,
+            Bs = 0;
+          for (; fs && "root" !== fs.type;) Bs += 1, fs = fs.parent;
+          if (xs.includes("\n")) {
+            let ds = this.raw(ss, null, "indent");
+            if (ds.length)
+              for (let ss = 0; ss < Bs; ss++) xs += ds
           }
-          return FU
+          return xs
         }
-        block(UU, uU) {
-          let FU, tU = this.raw(UU, "between", "beforeOpen");
-          this.builder(uU + tU + "{", UU, "start"), UU.nodes && UU.nodes.length ? (this.body(UU), FU = this.raw(UU, "after")) : FU = this.raw(UU, "after", "emptyBody"), FU && this.builder(FU), this.builder("}", UU, "end")
+        block(ss, ds) {
+          let xs, fs = this.raw(ss, "between", "beforeOpen");
+          this.builder(ds + fs + "{", ss, "start"), ss.nodes && ss.nodes.length ? (this.body(ss), xs = this.raw(ss, "after")) : xs = this.raw(ss, "after", "emptyBody"), xs && this.builder(xs), this.builder("}", ss, "end")
         }
-        body(UU) {
-          let uU = UU.nodes.length - 1;
-          for (; uU > 0 && "comment" === UU.nodes[uU].type;) uU -= 1;
-          let FU = this.raw(UU, "semicolon");
-          for (let tU = 0; tU < UU.nodes.length; tU++) {
-            let aU = UU.nodes[tU],
-              gU = this.raw(aU, "before");
-            gU && this.builder(gU), this.stringify(aU, uU !== tU || FU)
+        body(ss) {
+          let ds = ss.nodes.length - 1;
+          for (; ds > 0 && "comment" === ss.nodes[ds].type;) ds -= 1;
+          let xs = this.raw(ss, "semicolon");
+          for (let fs = 0; fs < ss.nodes.length; fs++) {
+            let Bs = ss.nodes[fs],
+              Gs = this.raw(Bs, "before");
+            Gs && this.builder(Gs), this.stringify(Bs, ds !== fs || xs)
           }
         }
-        comment(UU) {
-          let uU = this.raw(UU, "left", "commentLeft"),
-            FU = this.raw(UU, "right", "commentRight");
-          this.builder("/*" + uU + UU.text + FU + "*/", UU)
+        comment(ss) {
+          let ds = this.raw(ss, "left", "commentLeft"),
+            xs = this.raw(ss, "right", "commentRight");
+          this.builder("/*" + ds + ss.text + xs + "*/", ss)
         }
-        decl(UU, uU) {
-          let FU = this.raw(UU, "between", "colon"),
-            tU = UU.prop + FU + this.rawValue(UU, "value");
-          UU.important && (tU += UU.raws.important || " !important"), uU && (tU += ";"), this.builder(tU, UU)
+        decl(ss, ds) {
+          let xs = this.raw(ss, "between", "colon"),
+            fs = ss.prop + xs + this.rawValue(ss, "value");
+          ss.important && (fs += ss.raws.important || " !important"), ds && (fs += ";"), this.builder(fs, ss)
         }
-        document(UU) {
-          this.body(UU)
+        document(ss) {
+          this.body(ss)
         }
-        raw(uU, FU, tU) {
-          let aU;
-          if (tU || (tU = FU), FU && (aU = uU.raws[FU], "undefined" !== typeof aU)) return aU;
-          let gU = uU.parent;
-          if ("before" === tU) {
-            if (!gU || "root" === gU.type && gU.first === uU) return "";
-            if (gU && "document" === gU.type) return ""
+        raw(ds, xs, fs) {
+          let Bs;
+          if (fs || (fs = xs), xs && (Bs = ds.raws[xs], "undefined" !== typeof Bs)) return Bs;
+          let Gs = ds.parent;
+          if ("before" === fs) {
+            if (!Gs || "root" === Gs.type && Gs.first === ds) return "";
+            if (Gs && "document" === Gs.type) return ""
           }
-          if (!gU) return UU[tU];
-          let pU = uU.root();
-          if (pU.rawCache || (pU.rawCache = {}), "undefined" !== typeof pU.rawCache[tU]) return pU.rawCache[tU];
-          if ("before" === tU || "after" === tU) return this.beforeAfter(uU, tU);
+          if (!Gs) return ss[fs];
+          let Ys = ds.root();
+          if (Ys.rawCache || (Ys.rawCache = {}), "undefined" !== typeof Ys.rawCache[fs]) return Ys.rawCache[fs];
+          if ("before" === fs || "after" === fs) return this.beforeAfter(ds, fs);
           {
-            let UU = "raw" + ((nU = tU)[0].toUpperCase() + nU.slice(1));
-            this[UU] ? aU = this[UU](pU, uU) : pU.walk((UU => {
-              if (aU = UU.raws[FU], "undefined" !== typeof aU) return !1
+            let ss = "raw" + ((Xs = fs)[0].toUpperCase() + Xs.slice(1));
+            this[ss] ? Bs = this[ss](Ys, ds) : Ys.walk((ss => {
+              if (Bs = ss.raws[xs], "undefined" !== typeof Bs) return !1
             }))
           }
-          var nU;
-          return "undefined" === typeof aU && (aU = UU[tU]), pU.rawCache[tU] = aU, aU
+          var Xs;
+          return "undefined" === typeof Bs && (Bs = ss[fs]), Ys.rawCache[fs] = Bs, Bs
         }
-        rawBeforeClose(UU) {
-          let uU;
-          return UU.walk((UU => {
-            if (UU.nodes && UU.nodes.length > 0 && "undefined" !== typeof UU.raws.after) return uU = UU.raws.after, uU.includes("\n") && (uU = uU.replace(/[^\n]+$/, "")), !1
-          })), uU && (uU = uU.replace(/\S/g, "")), uU
+        rawBeforeClose(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if (ss.nodes && ss.nodes.length > 0 && "undefined" !== typeof ss.raws.after) return ds = ss.raws.after, ds.includes("\n") && (ds = ds.replace(/[^\n]+$/, "")), !1
+          })), ds && (ds = ds.replace(/\S/g, "")), ds
         }
-        rawBeforeComment(UU, uU) {
-          let FU;
-          return UU.walkComments((UU => {
-            if ("undefined" !== typeof UU.raws.before) return FU = UU.raws.before, FU.includes("\n") && (FU = FU.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof FU ? FU = this.raw(uU, null, "beforeDecl") : FU && (FU = FU.replace(/\S/g, "")), FU
+        rawBeforeComment(ss, ds) {
+          let xs;
+          return ss.walkComments((ss => {
+            if ("undefined" !== typeof ss.raws.before) return xs = ss.raws.before, xs.includes("\n") && (xs = xs.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof xs ? xs = this.raw(ds, null, "beforeDecl") : xs && (xs = xs.replace(/\S/g, "")), xs
         }
-        rawBeforeDecl(UU, uU) {
-          let FU;
-          return UU.walkDecls((UU => {
-            if ("undefined" !== typeof UU.raws.before) return FU = UU.raws.before, FU.includes("\n") && (FU = FU.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof FU ? FU = this.raw(uU, null, "beforeRule") : FU && (FU = FU.replace(/\S/g, "")), FU
+        rawBeforeDecl(ss, ds) {
+          let xs;
+          return ss.walkDecls((ss => {
+            if ("undefined" !== typeof ss.raws.before) return xs = ss.raws.before, xs.includes("\n") && (xs = xs.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof xs ? xs = this.raw(ds, null, "beforeRule") : xs && (xs = xs.replace(/\S/g, "")), xs
         }
-        rawBeforeOpen(UU) {
-          let uU;
-          return UU.walk((UU => {
-            if ("decl" !== UU.type && (uU = UU.raws.between, "undefined" !== typeof uU)) return !1
-          })), uU
+        rawBeforeOpen(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if ("decl" !== ss.type && (ds = ss.raws.between, "undefined" !== typeof ds)) return !1
+          })), ds
         }
-        rawBeforeRule(UU) {
-          let uU;
-          return UU.walk((FU => {
-            if (FU.nodes && (FU.parent !== UU || UU.first !== FU) && "undefined" !== typeof FU.raws.before) return uU = FU.raws.before, uU.includes("\n") && (uU = uU.replace(/[^\n]+$/, "")), !1
-          })), uU && (uU = uU.replace(/\S/g, "")), uU
+        rawBeforeRule(ss) {
+          let ds;
+          return ss.walk((xs => {
+            if (xs.nodes && (xs.parent !== ss || ss.first !== xs) && "undefined" !== typeof xs.raws.before) return ds = xs.raws.before, ds.includes("\n") && (ds = ds.replace(/[^\n]+$/, "")), !1
+          })), ds && (ds = ds.replace(/\S/g, "")), ds
         }
-        rawColon(UU) {
-          let uU;
-          return UU.walkDecls((UU => {
-            if ("undefined" !== typeof UU.raws.between) return uU = UU.raws.between.replace(/[^\s:]/g, ""), !1
-          })), uU
+        rawColon(ss) {
+          let ds;
+          return ss.walkDecls((ss => {
+            if ("undefined" !== typeof ss.raws.between) return ds = ss.raws.between.replace(/[^\s:]/g, ""), !1
+          })), ds
         }
-        rawEmptyBody(UU) {
-          let uU;
-          return UU.walk((UU => {
-            if (UU.nodes && 0 === UU.nodes.length && (uU = UU.raws.after, "undefined" !== typeof uU)) return !1
-          })), uU
+        rawEmptyBody(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if (ss.nodes && 0 === ss.nodes.length && (ds = ss.raws.after, "undefined" !== typeof ds)) return !1
+          })), ds
         }
-        rawIndent(UU) {
-          if (UU.raws.indent) return UU.raws.indent;
-          let uU;
-          return UU.walk((FU => {
-            let tU = FU.parent;
-            if (tU && tU !== UU && tU.parent && tU.parent === UU && "undefined" !== typeof FU.raws.before) {
-              let UU = FU.raws.before.split("\n");
-              return uU = UU[UU.length - 1], uU = uU.replace(/\S/g, ""), !1
+        rawIndent(ss) {
+          if (ss.raws.indent) return ss.raws.indent;
+          let ds;
+          return ss.walk((xs => {
+            let fs = xs.parent;
+            if (fs && fs !== ss && fs.parent && fs.parent === ss && "undefined" !== typeof xs.raws.before) {
+              let ss = xs.raws.before.split("\n");
+              return ds = ss[ss.length - 1], ds = ds.replace(/\S/g, ""), !1
             }
-          })), uU
+          })), ds
         }
-        rawSemicolon(UU) {
-          let uU;
-          return UU.walk((UU => {
-            if (UU.nodes && UU.nodes.length && "decl" === UU.last.type && (uU = UU.raws.semicolon, "undefined" !== typeof uU)) return !1
-          })), uU
+        rawSemicolon(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if (ss.nodes && ss.nodes.length && "decl" === ss.last.type && (ds = ss.raws.semicolon, "undefined" !== typeof ds)) return !1
+          })), ds
         }
-        rawValue(UU, uU) {
-          let FU = UU[uU],
-            tU = UU.raws[uU];
-          return tU && tU.value === FU ? tU.raw : FU
+        rawValue(ss, ds) {
+          let xs = ss[ds],
+            fs = ss.raws[ds];
+          return fs && fs.value === xs ? fs.raw : xs
         }
-        root(UU) {
-          this.body(UU), UU.raws.after && this.builder(UU.raws.after)
+        root(ss) {
+          this.body(ss), ss.raws.after && this.builder(ss.raws.after)
         }
-        rule(UU) {
-          this.block(UU, this.rawValue(UU, "selector")), UU.raws.ownSemicolon && this.builder(UU.raws.ownSemicolon, UU, "end")
+        rule(ss) {
+          this.block(ss, this.rawValue(ss, "selector")), ss.raws.ownSemicolon && this.builder(ss.raws.ownSemicolon, ss, "end")
         }
-        stringify(UU, uU) {
-          if (!this[UU.type]) throw new Error("Unknown AST node type " + UU.type + ". Maybe you need to change PostCSS stringifier.");
-          this[UU.type](UU, uU)
+        stringify(ss, ds) {
+          if (!this[ss.type]) throw new Error("Unknown AST node type " + ss.type + ". Maybe you need to change PostCSS stringifier.");
+          this[ss.type](ss, ds)
         }
       }
-      return su = uU, uU.default = uU, su
+      return ej = ds, ds.default = ds, ej
     }
 
-    function hF() {
-      if (hu) return Pu;
-      hu = 1;
-      let UU = PF();
+    function Wd() {
+      if (bj) return Sj;
+      bj = 1;
+      let ss = bd();
 
-      function uU(uU, FU) {
-        new UU(FU).stringify(uU)
+      function ds(ds, xs) {
+        new ss(xs).stringify(ds)
       }
-      return Pu = uU, uU.default = uU, Pu
+      return Sj = ds, ds.default = ds, Sj
     }
 
-    function EF() {
-      if (yu) return Eu;
-      yu = 1;
+    function cd() {
+      if (cj) return Wj;
+      cj = 1;
       let {
-        isClean: UU,
-        my: uU
-      } = GF(), FU = vu(), tU = PF(), aU = hF();
+        isClean: ss,
+        my: ds
+      } = Sd(), xs = uj(), fs = bd(), Bs = Wd();
 
-      function gU(UU, uU) {
-        let FU = new UU.constructor;
-        for (let tU in UU) {
-          if (!Object.prototype.hasOwnProperty.call(UU, tU)) continue;
-          if ("proxyCache" === tU) continue;
-          let aU = UU[tU],
-            pU = typeof aU;
-          "parent" === tU && "object" === pU ? uU && (FU[tU] = uU) : "source" === tU ? FU[tU] = aU : Array.isArray(aU) ? FU[tU] = aU.map((UU => gU(UU, FU))) : ("object" === pU && null !== aU && (aU = gU(aU)), FU[tU] = aU)
+      function Gs(ss, ds) {
+        let xs = new ss.constructor;
+        for (let fs in ss) {
+          if (!Object.prototype.hasOwnProperty.call(ss, fs)) continue;
+          if ("proxyCache" === fs) continue;
+          let Bs = ss[fs],
+            Ys = typeof Bs;
+          "parent" === fs && "object" === Ys ? ds && (xs[fs] = ds) : "source" === fs ? xs[fs] = Bs : Array.isArray(Bs) ? xs[fs] = Bs.map((ss => Gs(ss, xs))) : ("object" === Ys && null !== Bs && (Bs = Gs(Bs)), xs[fs] = Bs)
         }
-        return FU
+        return xs
       }
-      class pU {
+      class Ys {
         constructor() {
-          let FU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          this.raws = {}, this[UU] = !1, this[uU] = !0;
-          for (let UU in FU)
-            if ("nodes" === UU) {
+          let xs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          this.raws = {}, this[ss] = !1, this[ds] = !0;
+          for (let ss in xs)
+            if ("nodes" === ss) {
               this.nodes = [];
-              for (let uU of FU[UU]) "function" === typeof uU.clone ? this.append(uU.clone()) : this.append(uU)
-            } else this[UU] = FU[UU]
+              for (let ds of xs[ss]) "function" === typeof ds.clone ? this.append(ds.clone()) : this.append(ds)
+            } else this[ss] = xs[ss]
         }
-        addToError(UU) {
-          if (UU.postcssNode = this, UU.stack && this.source && /\n\s{4}at /.test(UU.stack)) {
-            let uU = this.source;
-            UU.stack = UU.stack.replace(/\n\s{4}at /, `$&${uU.input.from}:${uU.start.line}:${uU.start.column}$&`)
+        addToError(ss) {
+          if (ss.postcssNode = this, ss.stack && this.source && /\n\s{4}at /.test(ss.stack)) {
+            let ds = this.source;
+            ss.stack = ss.stack.replace(/\n\s{4}at /, `$&${ds.input.from}:${ds.start.line}:${ds.start.column}$&`)
           }
-          return UU
+          return ss
         }
-        after(UU) {
-          return this.parent.insertAfter(this, UU), this
+        after(ss) {
+          return this.parent.insertAfter(this, ss), this
         }
         assign() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          for (let uU in UU) this[uU] = UU[uU];
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          for (let ds in ss) this[ds] = ss[ds];
           return this
         }
-        before(UU) {
-          return this.parent.insertBefore(this, UU), this
+        before(ss) {
+          return this.parent.insertBefore(this, ss), this
         }
-        cleanRaws(UU) {
-          delete this.raws.before, delete this.raws.after, UU || delete this.raws.between
+        cleanRaws(ss) {
+          delete this.raws.before, delete this.raws.after, ss || delete this.raws.between
         }
         clone() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            uU = gU(this);
-          for (let FU in UU) uU[FU] = UU[FU];
-          return uU
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            ds = Gs(this);
+          for (let xs in ss) ds[xs] = ss[xs];
+          return ds
         }
         cloneAfter() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            uU = this.clone(UU);
-          return this.parent.insertAfter(this, uU), uU
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            ds = this.clone(ss);
+          return this.parent.insertAfter(this, ds), ds
         }
         cloneBefore() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            uU = this.clone(UU);
-          return this.parent.insertBefore(this, uU), uU
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            ds = this.clone(ss);
+          return this.parent.insertBefore(this, ds), ds
         }
-        error(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        error(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
           if (this.source) {
             let {
-              end: FU,
-              start: tU
-            } = this.rangeBy(uU);
-            return this.source.input.error(UU, {
-              column: tU.column,
-              line: tU.line
+              end: xs,
+              start: fs
+            } = this.rangeBy(ds);
+            return this.source.input.error(ss, {
+              column: fs.column,
+              line: fs.line
             }, {
-              column: FU.column,
-              line: FU.line
-            }, uU)
+              column: xs.column,
+              line: xs.line
+            }, ds)
           }
-          return new FU(UU)
+          return new xs(ss)
         }
         getProxyProcessor() {
           return {
-            get: (UU, uU) => "proxyOf" === uU ? UU : "root" === uU ? () => UU.root().toProxy() : UU[uU],
-            set: (UU, uU, FU) => (UU[uU] === FU || (UU[uU] = FU, "prop" !== uU && "value" !== uU && "name" !== uU && "params" !== uU && "important" !== uU && "text" !== uU || UU.markDirty()), !0)
+            get: (ss, ds) => "proxyOf" === ds ? ss : "root" === ds ? () => ss.root().toProxy() : ss[ds],
+            set: (ss, ds, xs) => (ss[ds] === xs || (ss[ds] = xs, "prop" !== ds && "value" !== ds && "name" !== ds && "params" !== ds && "important" !== ds && "text" !== ds || ss.markDirty()), !0)
           }
         }
         markDirty() {
-          if (this[UU]) {
-            this[UU] = !1;
-            let uU = this;
-            for (; uU = uU.parent;) uU[UU] = !1
+          if (this[ss]) {
+            this[ss] = !1;
+            let ds = this;
+            for (; ds = ds.parent;) ds[ss] = !1
           }
         }
         next() {
           if (!this.parent) return;
-          let UU = this.parent.index(this);
-          return this.parent.nodes[UU + 1]
+          let ss = this.parent.index(this);
+          return this.parent.nodes[ss + 1]
         }
-        positionBy(UU, uU) {
-          let FU = this.source.start;
-          if (UU.index) FU = this.positionInside(UU.index, uU);
-          else if (UU.word) {
-            let tU = (uU = this.toString()).indexOf(UU.word); - 1 !== tU && (FU = this.positionInside(tU, uU))
+        positionBy(ss, ds) {
+          let xs = this.source.start;
+          if (ss.index) xs = this.positionInside(ss.index, ds);
+          else if (ss.word) {
+            let fs = (ds = this.toString()).indexOf(ss.word); - 1 !== fs && (xs = this.positionInside(fs, ds))
           }
-          return FU
+          return xs
         }
-        positionInside(UU, uU) {
-          let FU = uU || this.toString(),
-            tU = this.source.start.column,
-            aU = this.source.start.line;
-          for (let gU = 0; gU < UU; gU++) "\n" === FU[gU] ? (tU = 1, aU += 1) : tU += 1;
+        positionInside(ss, ds) {
+          let xs = ds || this.toString(),
+            fs = this.source.start.column,
+            Bs = this.source.start.line;
+          for (let Gs = 0; Gs < ss; Gs++) "\n" === xs[Gs] ? (fs = 1, Bs += 1) : fs += 1;
           return {
-            column: tU,
-            line: aU
+            column: fs,
+            line: Bs
           }
         }
         prev() {
           if (!this.parent) return;
-          let UU = this.parent.index(this);
-          return this.parent.nodes[UU - 1]
+          let ss = this.parent.index(this);
+          return this.parent.nodes[ss - 1]
         }
-        rangeBy(UU) {
-          let uU = {
+        rangeBy(ss) {
+          let ds = {
               column: this.source.start.column,
               line: this.source.start.line
             },
-            FU = this.source.end ? {
+            xs = this.source.end ? {
               column: this.source.end.column + 1,
               line: this.source.end.line
             } : {
-              column: uU.column + 1,
-              line: uU.line
+              column: ds.column + 1,
+              line: ds.line
             };
-          if (UU.word) {
-            let tU = this.toString(),
-              aU = tU.indexOf(UU.word); - 1 !== aU && (uU = this.positionInside(aU, tU), FU = this.positionInside(aU + UU.word.length, tU))
-          } else UU.start ? uU = {
-            column: UU.start.column,
-            line: UU.start.line
-          } : UU.index && (uU = this.positionInside(UU.index)), UU.end ? FU = {
-            column: UU.end.column,
-            line: UU.end.line
-          } : "number" === typeof UU.endIndex ? FU = this.positionInside(UU.endIndex) : UU.index && (FU = this.positionInside(UU.index + 1));
-          return (FU.line < uU.line || FU.line === uU.line && FU.column <= uU.column) && (FU = {
-            column: uU.column + 1,
-            line: uU.line
+          if (ss.word) {
+            let fs = this.toString(),
+              Bs = fs.indexOf(ss.word); - 1 !== Bs && (ds = this.positionInside(Bs, fs), xs = this.positionInside(Bs + ss.word.length, fs))
+          } else ss.start ? ds = {
+            column: ss.start.column,
+            line: ss.start.line
+          } : ss.index && (ds = this.positionInside(ss.index)), ss.end ? xs = {
+            column: ss.end.column,
+            line: ss.end.line
+          } : "number" === typeof ss.endIndex ? xs = this.positionInside(ss.endIndex) : ss.index && (xs = this.positionInside(ss.index + 1));
+          return (xs.line < ds.line || xs.line === ds.line && xs.column <= ds.column) && (xs = {
+            column: ds.column + 1,
+            line: ds.line
           }), {
-            end: FU,
-            start: uU
+            end: xs,
+            start: ds
           }
         }
-        raw(UU, uU) {
-          return (new tU).raw(this, UU, uU)
+        raw(ss, ds) {
+          return (new fs).raw(this, ss, ds)
         }
         remove() {
           return this.parent && this.parent.removeChild(this), this.parent = void 0, this
         }
         replaceWith() {
           if (this.parent) {
-            let tU = this,
-              aU = !1;
-            for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-            for (let UU of uU) UU === this ? aU = !0 : aU ? (this.parent.insertAfter(tU, UU), tU = UU) : this.parent.insertBefore(tU, UU);
-            aU || this.remove()
+            let fs = this,
+              Bs = !1;
+            for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+            for (let ss of ds) ss === this ? Bs = !0 : Bs ? (this.parent.insertAfter(fs, ss), fs = ss) : this.parent.insertBefore(fs, ss);
+            Bs || this.remove()
           }
           return this
         }
         root() {
-          let UU = this;
-          for (; UU.parent && "document" !== UU.parent.type;) UU = UU.parent;
-          return UU
+          let ss = this;
+          for (; ss.parent && "document" !== ss.parent.type;) ss = ss.parent;
+          return ss
         }
-        toJSON(UU, uU) {
-          let FU = {},
-            tU = null == uU;
-          uU = uU || new Map;
-          let aU = 0;
-          for (let gU in this) {
-            if (!Object.prototype.hasOwnProperty.call(this, gU)) continue;
-            if ("parent" === gU || "proxyCache" === gU) continue;
-            let UU = this[gU];
-            if (Array.isArray(UU)) FU[gU] = UU.map((UU => "object" === typeof UU && UU.toJSON ? UU.toJSON(null, uU) : UU));
-            else if ("object" === typeof UU && UU.toJSON) FU[gU] = UU.toJSON(null, uU);
-            else if ("source" === gU) {
-              let tU = uU.get(UU.input);
-              null == tU && (tU = aU, uU.set(UU.input, aU), aU++), FU[gU] = {
-                end: UU.end,
-                inputId: tU,
-                start: UU.start
+        toJSON(ss, ds) {
+          let xs = {},
+            fs = null == ds;
+          ds = ds || new Map;
+          let Bs = 0;
+          for (let Gs in this) {
+            if (!Object.prototype.hasOwnProperty.call(this, Gs)) continue;
+            if ("parent" === Gs || "proxyCache" === Gs) continue;
+            let ss = this[Gs];
+            if (Array.isArray(ss)) xs[Gs] = ss.map((ss => "object" === typeof ss && ss.toJSON ? ss.toJSON(null, ds) : ss));
+            else if ("object" === typeof ss && ss.toJSON) xs[Gs] = ss.toJSON(null, ds);
+            else if ("source" === Gs) {
+              let fs = ds.get(ss.input);
+              null == fs && (fs = Bs, ds.set(ss.input, Bs), Bs++), xs[Gs] = {
+                end: ss.end,
+                inputId: fs,
+                start: ss.start
               }
-            } else FU[gU] = UU
+            } else xs[Gs] = ss
           }
-          return tU && (FU.inputs = [...uU.keys()].map((UU => UU.toJSON()))), FU
+          return fs && (xs.inputs = [...ds.keys()].map((ss => ss.toJSON()))), xs
         }
         toProxy() {
           return this.proxyCache || (this.proxyCache = new Proxy(this, this.getProxyProcessor())), this.proxyCache
         }
         toString() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : aU;
-          UU.stringify && (UU = UU.stringify);
-          let uU = "";
-          return UU(this, (UU => {
-            uU += UU
-          })), uU
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bs;
+          ss.stringify && (ss = ss.stringify);
+          let ds = "";
+          return ss(this, (ss => {
+            ds += ss
+          })), ds
         }
-        warn(UU, uU, FU) {
-          let tU = {
+        warn(ss, ds, xs) {
+          let fs = {
             node: this
           };
-          for (let aU in FU) tU[aU] = FU[aU];
-          return UU.warn(uU, tU)
+          for (let Bs in xs) fs[Bs] = xs[Bs];
+          return ss.warn(ds, fs)
         }
         get proxyOf() {
           return this
         }
       }
-      return Eu = pU, pU.default = pU, Eu
+      return Wj = Ys, Ys.default = Ys, Wj
     }
 
-    function yF() {
-      if (zu) return cu;
-      zu = 1;
-      let UU = EF();
-      class uU extends UU {
-        constructor(UU) {
-          UU && "undefined" !== typeof UU.value && "string" !== typeof UU.value && (UU = {
-            ...UU,
-            value: String(UU.value)
-          }), super(UU), this.type = "decl"
+    function Hd() {
+      if (vj) return Hj;
+      vj = 1;
+      let ss = cd();
+      class ds extends ss {
+        constructor(ss) {
+          ss && "undefined" !== typeof ss.value && "string" !== typeof ss.value && (ss = {
+            ...ss,
+            value: String(ss.value)
+          }), super(ss), this.type = "decl"
         }
         get variable() {
           return this.prop.startsWith("--") || "$" === this.prop[0]
         }
       }
-      return cu = uU, uU.default = uU, cu
+      return Hj = ds, ds.default = ds, Hj
     }
 
-    function cF() {
-      if (Su) return Ju;
-      Su = 1;
-      return Ju = {
+    function vd() {
+      if (Tj) return Uj;
+      Tj = 1;
+      return Uj = {
         nanoid: function() {
-          let UU = "",
-            uU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
-          for (; uU--;) UU += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
-          return UU
+          let ss = "",
+            ds = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
+          for (; ds--;) ss += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
+          return ss
         },
-        customAlphabet: function(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
+        customAlphabet: function(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
           return function() {
-            let FU = "",
-              tU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uU;
-            for (; tU--;) FU += UU[Math.random() * UU.length | 0];
-            return FU
+            let xs = "",
+              fs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ds;
+            for (; fs--;) xs += ss[Math.random() * ss.length | 0];
+            return xs
           }
         }
-      }, Ju
+      }, Uj
     }
 
-    function zF() {
-      if (ju) return Zu;
-      ju = 1;
+    function Ud() {
+      if (Zj) return yj;
+      Zj = 1;
       let {
-        SourceMapConsumer: UU,
-        SourceMapGenerator: uU
-      } = bu, {
-        existsSync: FU,
-        readFileSync: tU
-      } = bu, {
-        dirname: aU,
-        join: gU
-      } = bu;
-      class pU {
-        constructor(UU, uU) {
-          if (!1 === uU.map) return;
-          this.loadAnnotation(UU), this.inline = this.startWith(this.annotation, "data:");
-          let FU = uU.map ? uU.map.prev : void 0,
-            tU = this.loadMap(uU.from, FU);
-          !this.mapFile && uU.from && (this.mapFile = uU.from), this.mapFile && (this.root = aU(this.mapFile)), tU && (this.text = tU)
+        SourceMapConsumer: ss,
+        SourceMapGenerator: ds
+      } = ij, {
+        existsSync: xs,
+        readFileSync: fs
+      } = ij, {
+        dirname: Bs,
+        join: Gs
+      } = ij;
+      class Ys {
+        constructor(ss, ds) {
+          if (!1 === ds.map) return;
+          this.loadAnnotation(ss), this.inline = this.startWith(this.annotation, "data:");
+          let xs = ds.map ? ds.map.prev : void 0,
+            fs = this.loadMap(ds.from, xs);
+          !this.mapFile && ds.from && (this.mapFile = ds.from), this.mapFile && (this.root = Bs(this.mapFile)), fs && (this.text = fs)
         }
         consumer() {
-          return this.consumerCache || (this.consumerCache = new UU(this.text)), this.consumerCache
+          return this.consumerCache || (this.consumerCache = new ss(this.text)), this.consumerCache
         }
-        decodeInline(UU) {
-          if (/^data:application\/json;charset=utf-?8,/.test(UU) || /^data:application\/json,/.test(UU)) return decodeURIComponent(UU.substr(RegExp.lastMatch.length));
-          if (/^data:application\/json;charset=utf-?8;base64,/.test(UU) || /^data:application\/json;base64,/.test(UU)) return uU = UU.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(uU, "base64").toString() : window.atob(uU);
-          var uU;
-          let FU = UU.match(/data:application\/json;([^,]+),/)[1];
-          throw new Error("Unsupported source map encoding " + FU)
+        decodeInline(ss) {
+          if (/^data:application\/json;charset=utf-?8,/.test(ss) || /^data:application\/json,/.test(ss)) return decodeURIComponent(ss.substr(RegExp.lastMatch.length));
+          if (/^data:application\/json;charset=utf-?8;base64,/.test(ss) || /^data:application\/json;base64,/.test(ss)) return ds = ss.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(ds, "base64").toString() : window.atob(ds);
+          var ds;
+          let xs = ss.match(/data:application\/json;([^,]+),/)[1];
+          throw new Error("Unsupported source map encoding " + xs)
         }
-        getAnnotationURL(UU) {
-          return UU.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
+        getAnnotationURL(ss) {
+          return ss.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
         }
-        isMap(UU) {
-          return "object" === typeof UU && ("string" === typeof UU.mappings || "string" === typeof UU._mappings || Array.isArray(UU.sections))
+        isMap(ss) {
+          return "object" === typeof ss && ("string" === typeof ss.mappings || "string" === typeof ss._mappings || Array.isArray(ss.sections))
         }
-        loadAnnotation(UU) {
-          let uU = UU.match(/\/\*\s*# sourceMappingURL=/gm);
-          if (!uU) return;
-          let FU = UU.lastIndexOf(uU.pop()),
-            tU = UU.indexOf("*/", FU);
-          FU > -1 && tU > -1 && (this.annotation = this.getAnnotationURL(UU.substring(FU, tU)))
+        loadAnnotation(ss) {
+          let ds = ss.match(/\/\*\s*# sourceMappingURL=/gm);
+          if (!ds) return;
+          let xs = ss.lastIndexOf(ds.pop()),
+            fs = ss.indexOf("*/", xs);
+          xs > -1 && fs > -1 && (this.annotation = this.getAnnotationURL(ss.substring(xs, fs)))
         }
-        loadFile(UU) {
-          if (this.root = aU(UU), FU(UU)) return this.mapFile = UU, tU(UU, "utf-8").toString().trim()
+        loadFile(ss) {
+          if (this.root = Bs(ss), xs(ss)) return this.mapFile = ss, fs(ss, "utf-8").toString().trim()
         }
-        loadMap(FU, tU) {
-          if (!1 === tU) return !1;
-          if (tU) {
-            if ("string" === typeof tU) return tU;
-            if ("function" !== typeof tU) {
-              if (tU instanceof UU) return uU.fromSourceMap(tU).toString();
-              if (tU instanceof uU) return tU.toString();
-              if (this.isMap(tU)) return JSON.stringify(tU);
-              throw new Error("Unsupported previous source map format: " + tU.toString())
+        loadMap(xs, fs) {
+          if (!1 === fs) return !1;
+          if (fs) {
+            if ("string" === typeof fs) return fs;
+            if ("function" !== typeof fs) {
+              if (fs instanceof ss) return ds.fromSourceMap(fs).toString();
+              if (fs instanceof ds) return fs.toString();
+              if (this.isMap(fs)) return JSON.stringify(fs);
+              throw new Error("Unsupported previous source map format: " + fs.toString())
             } {
-              let UU = tU(FU);
-              if (UU) {
-                let uU = this.loadFile(UU);
-                if (!uU) throw new Error("Unable to load previous source map: " + UU.toString());
-                return uU
+              let ss = fs(xs);
+              if (ss) {
+                let ds = this.loadFile(ss);
+                if (!ds) throw new Error("Unable to load previous source map: " + ss.toString());
+                return ds
               }
             }
           } else {
             if (this.inline) return this.decodeInline(this.annotation);
             if (this.annotation) {
-              let UU = this.annotation;
-              return FU && (UU = gU(aU(FU), UU)), this.loadFile(UU)
+              let ss = this.annotation;
+              return xs && (ss = Gs(Bs(xs), ss)), this.loadFile(ss)
             }
           }
         }
-        startWith(UU, uU) {
-          return !!UU && UU.substr(0, uU.length) === uU
+        startWith(ss, ds) {
+          return !!ss && ss.substr(0, ds.length) === ds
         }
         withContent() {
           return !!(this.consumer().sourcesContent && this.consumer().sourcesContent.length > 0)
         }
       }
-      return Zu = pU, pU.default = pU, Zu
+      return yj = Ys, Ys.default = Ys, yj
     }
 
-    function JF() {
-      if (ru) return Qu;
-      ru = 1;
+    function Td() {
+      if (Aj) return Cj;
+      Aj = 1;
       let {
-        SourceMapConsumer: UU,
-        SourceMapGenerator: uU
-      } = bu, {
-        fileURLToPath: FU,
-        pathToFileURL: tU
-      } = bu, {
-        isAbsolute: aU,
-        resolve: gU
-      } = bu, {
-        nanoid: pU
-      } = cF(), nU = bu, NU = vu(), dU = zF(), AU = Symbol("fromOffsetCache"), oU = Boolean(UU && uU), WU = Boolean(gU && aU);
-      class KU {
-        constructor(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (null === UU || "undefined" === typeof UU || "object" === typeof UU && !UU.toString) throw new Error(`PostCSS received ${UU} instead of CSS string`);
-          if (this.css = UU.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, uU.from && (!WU || /^\w+:\/\//.test(uU.from) || aU(uU.from) ? this.file = uU.from : this.file = gU(uU.from)), WU && oU) {
-            let UU = new dU(this.css, uU);
-            if (UU.text) {
-              this.map = UU;
-              let uU = UU.consumer().file;
-              !this.file && uU && (this.file = this.mapResolve(uU))
+        SourceMapConsumer: ss,
+        SourceMapGenerator: ds
+      } = ij, {
+        fileURLToPath: xs,
+        pathToFileURL: fs
+      } = ij, {
+        isAbsolute: Bs,
+        resolve: Gs
+      } = ij, {
+        nanoid: Ys
+      } = vd(), Xs = ij, rs = uj(), Es = Ud(), qs = Symbol("fromOffsetCache"), Ns = Boolean(ss && ds), Ks = Boolean(Gs && Bs);
+      class ws {
+        constructor(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (null === ss || "undefined" === typeof ss || "object" === typeof ss && !ss.toString) throw new Error(`PostCSS received ${ss} instead of CSS string`);
+          if (this.css = ss.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, ds.from && (!Ks || /^\w+:\/\//.test(ds.from) || Bs(ds.from) ? this.file = ds.from : this.file = Gs(ds.from)), Ks && Ns) {
+            let ss = new Es(this.css, ds);
+            if (ss.text) {
+              this.map = ss;
+              let ds = ss.consumer().file;
+              !this.file && ds && (this.file = this.mapResolve(ds))
             }
           }
-          this.file || (this.id = "<input css " + pU(6) + ">"), this.map && (this.map.file = this.from)
+          this.file || (this.id = "<input css " + Ys(6) + ">"), this.map && (this.map.file = this.from)
         }
-        error(UU, uU, FU) {
-          let aU, gU, pU, nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-          if (uU && "object" === typeof uU) {
-            let UU = uU,
-              tU = FU;
-            if ("number" === typeof UU.offset) {
-              let tU = this.fromOffset(UU.offset);
-              uU = tU.line, FU = tU.col
-            } else uU = UU.line, FU = UU.column;
-            if ("number" === typeof tU.offset) {
-              let UU = this.fromOffset(tU.offset);
-              gU = UU.line, pU = UU.col
-            } else gU = tU.line, pU = tU.column
-          } else if (!FU) {
-            let UU = this.fromOffset(uU);
-            uU = UU.line, FU = UU.col
+        error(ss, ds, xs) {
+          let Bs, Gs, Ys, Xs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+          if (ds && "object" === typeof ds) {
+            let ss = ds,
+              fs = xs;
+            if ("number" === typeof ss.offset) {
+              let fs = this.fromOffset(ss.offset);
+              ds = fs.line, xs = fs.col
+            } else ds = ss.line, xs = ss.column;
+            if ("number" === typeof fs.offset) {
+              let ss = this.fromOffset(fs.offset);
+              Gs = ss.line, Ys = ss.col
+            } else Gs = fs.line, Ys = fs.column
+          } else if (!xs) {
+            let ss = this.fromOffset(ds);
+            ds = ss.line, xs = ss.col
           }
-          let dU = this.origin(uU, FU, gU, pU);
-          return aU = dU ? new NU(UU, void 0 === dU.endLine ? dU.line : {
-            column: dU.column,
-            line: dU.line
-          }, void 0 === dU.endLine ? dU.column : {
-            column: dU.endColumn,
-            line: dU.endLine
-          }, dU.source, dU.file, nU.plugin) : new NU(UU, void 0 === gU ? uU : {
-            column: FU,
-            line: uU
-          }, void 0 === gU ? FU : {
-            column: pU,
-            line: gU
-          }, this.css, this.file, nU.plugin), aU.input = {
-            column: FU,
-            endColumn: pU,
-            endLine: gU,
-            line: uU,
+          let Es = this.origin(ds, xs, Gs, Ys);
+          return Bs = Es ? new rs(ss, void 0 === Es.endLine ? Es.line : {
+            column: Es.column,
+            line: Es.line
+          }, void 0 === Es.endLine ? Es.column : {
+            column: Es.endColumn,
+            line: Es.endLine
+          }, Es.source, Es.file, Xs.plugin) : new rs(ss, void 0 === Gs ? ds : {
+            column: xs,
+            line: ds
+          }, void 0 === Gs ? xs : {
+            column: Ys,
+            line: Gs
+          }, this.css, this.file, Xs.plugin), Bs.input = {
+            column: xs,
+            endColumn: Ys,
+            endLine: Gs,
+            line: ds,
             source: this.css
-          }, this.file && (tU && (aU.input.url = tU(this.file).toString()), aU.input.file = this.file), aU
+          }, this.file && (fs && (Bs.input.url = fs(this.file).toString()), Bs.input.file = this.file), Bs
         }
-        fromOffset(UU) {
-          let uU, FU;
-          if (this[AU]) FU = this[AU];
+        fromOffset(ss) {
+          let ds, xs;
+          if (this[qs]) xs = this[qs];
           else {
-            let UU = this.css.split("\n");
-            FU = new Array(UU.length);
-            let uU = 0;
-            for (let tU = 0, aU = UU.length; tU < aU; tU++) FU[tU] = uU, uU += UU[tU].length + 1;
-            this[AU] = FU
+            let ss = this.css.split("\n");
+            xs = new Array(ss.length);
+            let ds = 0;
+            for (let fs = 0, Bs = ss.length; fs < Bs; fs++) xs[fs] = ds, ds += ss[fs].length + 1;
+            this[qs] = xs
           }
-          uU = FU[FU.length - 1];
-          let tU = 0;
-          if (UU >= uU) tU = FU.length - 1;
+          ds = xs[xs.length - 1];
+          let fs = 0;
+          if (ss >= ds) fs = xs.length - 1;
           else {
-            let uU, aU = FU.length - 2;
-            for (; tU < aU;)
-              if (uU = tU + (aU - tU >> 1), UU < FU[uU]) aU = uU - 1;
+            let ds, Bs = xs.length - 2;
+            for (; fs < Bs;)
+              if (ds = fs + (Bs - fs >> 1), ss < xs[ds]) Bs = ds - 1;
               else {
-                if (!(UU >= FU[uU + 1])) {
-                  tU = uU;
+                if (!(ss >= xs[ds + 1])) {
+                  fs = ds;
                   break
                 }
-                tU = uU + 1
+                fs = ds + 1
               }
           }
           return {
-            col: UU - FU[tU] + 1,
-            line: tU + 1
+            col: ss - xs[fs] + 1,
+            line: fs + 1
           }
         }
-        mapResolve(UU) {
-          return /^\w+:\/\//.test(UU) ? UU : gU(this.map.consumer().sourceRoot || this.map.root || ".", UU)
+        mapResolve(ss) {
+          return /^\w+:\/\//.test(ss) ? ss : Gs(this.map.consumer().sourceRoot || this.map.root || ".", ss)
         }
-        origin(UU, uU, gU, pU) {
+        origin(ss, ds, Gs, Ys) {
           if (!this.map) return !1;
-          let nU, NU, dU = this.map.consumer(),
-            AU = dU.originalPositionFor({
-              column: uU,
-              line: UU
+          let Xs, rs, Es = this.map.consumer(),
+            qs = Es.originalPositionFor({
+              column: ds,
+              line: ss
             });
-          if (!AU.source) return !1;
-          "number" === typeof gU && (nU = dU.originalPositionFor({
-            column: pU,
-            line: gU
-          })), NU = aU(AU.source) ? tU(AU.source) : new URL(AU.source, this.map.consumer().sourceRoot || tU(this.map.mapFile));
-          let oU = {
-            column: AU.column,
-            endColumn: nU && nU.column,
-            endLine: nU && nU.line,
-            line: AU.line,
-            url: NU.toString()
+          if (!qs.source) return !1;
+          "number" === typeof Gs && (Xs = Es.originalPositionFor({
+            column: Ys,
+            line: Gs
+          })), rs = Bs(qs.source) ? fs(qs.source) : new URL(qs.source, this.map.consumer().sourceRoot || fs(this.map.mapFile));
+          let Ns = {
+            column: qs.column,
+            endColumn: Xs && Xs.column,
+            endLine: Xs && Xs.line,
+            line: qs.line,
+            url: rs.toString()
           };
-          if ("file:" === NU.protocol) {
-            if (!FU) throw new Error("file: protocol is not available in this PostCSS build");
-            oU.file = FU(NU)
+          if ("file:" === rs.protocol) {
+            if (!xs) throw new Error("file: protocol is not available in this PostCSS build");
+            Ns.file = xs(rs)
           }
-          let WU = dU.sourceContentFor(AU.source);
-          return WU && (oU.source = WU), oU
+          let Ks = Es.sourceContentFor(qs.source);
+          return Ks && (Ns.source = Ks), Ns
         }
         toJSON() {
-          let UU = {};
-          for (let uU of ["hasBOM", "css", "file", "id"]) null != this[uU] && (UU[uU] = this[uU]);
-          return this.map && (UU.map = {
+          let ss = {};
+          for (let ds of ["hasBOM", "css", "file", "id"]) null != this[ds] && (ss[ds] = this[ds]);
+          return this.map && (ss.map = {
             ...this.map
-          }, UU.map.consumerCache && (UU.map.consumerCache = void 0)), UU
+          }, ss.map.consumerCache && (ss.map.consumerCache = void 0)), ss
         }
         get from() {
           return this.file || this.id
         }
       }
-      return Qu = KU, KU.default = KU, nU && nU.registerInput && nU.registerInput(KU), Qu
+      return Cj = ws, ws.default = ws, Xs && Xs.registerInput && Xs.registerInput(ws), Cj
     }
 
-    function SF() {
-      if (ku) return Iu;
-      ku = 1;
+    function yd() {
+      if (aj) return zj;
+      aj = 1;
       let {
-        SourceMapConsumer: UU,
-        SourceMapGenerator: uU
-      } = bu, {
-        dirname: FU,
-        relative: tU,
-        resolve: aU,
-        sep: gU
-      } = bu, {
-        pathToFileURL: pU
-      } = bu, nU = JF(), NU = Boolean(UU && uU), dU = Boolean(FU && aU && tU && gU);
-      return Iu = class {
-        constructor(UU, uU, FU, tU) {
-          this.stringify = UU, this.mapOpts = FU.map || {}, this.root = uU, this.opts = FU, this.css = tU, this.originalCSS = tU, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
+        SourceMapConsumer: ss,
+        SourceMapGenerator: ds
+      } = ij, {
+        dirname: xs,
+        relative: fs,
+        resolve: Bs,
+        sep: Gs
+      } = ij, {
+        pathToFileURL: Ys
+      } = ij, Xs = Td(), rs = Boolean(ss && ds), Es = Boolean(xs && Bs && fs && Gs);
+      return zj = class {
+        constructor(ss, ds, xs, fs) {
+          this.stringify = ss, this.mapOpts = xs.map || {}, this.root = ds, this.opts = xs, this.css = fs, this.originalCSS = fs, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
         }
         addAnnotation() {
-          let UU;
-          UU = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
-          let uU = "\n";
-          this.css.includes("\r\n") && (uU = "\r\n"), this.css += uU + "/*# sourceMappingURL=" + UU + " */"
+          let ss;
+          ss = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
+          let ds = "\n";
+          this.css.includes("\r\n") && (ds = "\r\n"), this.css += ds + "/*# sourceMappingURL=" + ss + " */"
         }
         applyPrevMaps() {
-          for (let uU of this.previous()) {
-            let tU, aU = this.toUrl(this.path(uU.file)),
-              gU = uU.root || FU(uU.file);
-            !1 === this.mapOpts.sourcesContent ? (tU = new UU(uU.text), tU.sourcesContent && (tU.sourcesContent = null)) : tU = uU.consumer(), this.map.applySourceMap(tU, aU, this.toUrl(this.path(gU)))
+          for (let ds of this.previous()) {
+            let fs, Bs = this.toUrl(this.path(ds.file)),
+              Gs = ds.root || xs(ds.file);
+            !1 === this.mapOpts.sourcesContent ? (fs = new ss(ds.text), fs.sourcesContent && (fs.sourcesContent = null)) : fs = ds.consumer(), this.map.applySourceMap(fs, Bs, this.toUrl(this.path(Gs)))
           }
         }
         clearAnnotation() {
           if (!1 !== this.mapOpts.annotation)
             if (this.root) {
-              let UU;
-              for (let uU = this.root.nodes.length - 1; uU >= 0; uU--) UU = this.root.nodes[uU], "comment" === UU.type && 0 === UU.text.indexOf("# sourceMappingURL=") && this.root.removeChild(uU)
+              let ss;
+              for (let ds = this.root.nodes.length - 1; ds >= 0; ds--) ss = this.root.nodes[ds], "comment" === ss.type && 0 === ss.text.indexOf("# sourceMappingURL=") && this.root.removeChild(ds)
             } else this.css && (this.css = this.css.replace(/\n*?\/\*#[\S\s]*?\*\/$/gm, ""))
         }
         generate() {
-          if (this.clearAnnotation(), dU && NU && this.isMap()) return this.generateMap();
+          if (this.clearAnnotation(), Es && rs && this.isMap()) return this.generateMap();
           {
-            let UU = "";
-            return this.stringify(this.root, (uU => {
-              UU += uU
-            })), [UU]
+            let ss = "";
+            return this.stringify(this.root, (ds => {
+              ss += ds
+            })), [ss]
           }
         }
         generateMap() {
           if (this.root) this.generateString();
           else if (1 === this.previous().length) {
-            let UU = this.previous()[0].consumer();
-            UU.file = this.outputFile(), this.map = uU.fromSourceMap(UU, {
+            let ss = this.previous()[0].consumer();
+            ss.file = this.outputFile(), this.map = ds.fromSourceMap(ss, {
               ignoreInvalidMapping: !0
             })
-          } else this.map = new uU({
+          } else this.map = new ds({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           }), this.map.addMapping({
@@ -1816,14 +1817,14 @@ export const modules = {
           return this.isSourcesContent() && this.setSourcesContent(), this.root && this.previous().length > 0 && this.applyPrevMaps(), this.isAnnotation() && this.addAnnotation(), this.isInline() ? [this.css] : [this.css, this.map]
         }
         generateString() {
-          this.css = "", this.map = new uU({
+          this.css = "", this.map = new ds({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           });
-          let UU, FU, tU = 1,
-            aU = 1,
-            gU = "<no source>",
-            pU = {
+          let ss, xs, fs = 1,
+            Bs = 1,
+            Gs = "<no source>",
+            Ys = {
               generated: {
                 column: 0,
                 line: 0
@@ -1834,281 +1835,281 @@ export const modules = {
               },
               source: ""
             };
-          this.stringify(this.root, ((uU, nU, NU) => {
-            if (this.css += uU, nU && "end" !== NU && (pU.generated.line = tU, pU.generated.column = aU - 1, nU.source && nU.source.start ? (pU.source = this.sourcePath(nU), pU.original.line = nU.source.start.line, pU.original.column = nU.source.start.column - 1, this.map.addMapping(pU)) : (pU.source = gU, pU.original.line = 1, pU.original.column = 0, this.map.addMapping(pU))), UU = uU.match(/\n/g), UU ? (tU += UU.length, FU = uU.lastIndexOf("\n"), aU = uU.length - FU) : aU += uU.length, nU && "start" !== NU) {
-              let UU = nU.parent || {
+          this.stringify(this.root, ((ds, Xs, rs) => {
+            if (this.css += ds, Xs && "end" !== rs && (Ys.generated.line = fs, Ys.generated.column = Bs - 1, Xs.source && Xs.source.start ? (Ys.source = this.sourcePath(Xs), Ys.original.line = Xs.source.start.line, Ys.original.column = Xs.source.start.column - 1, this.map.addMapping(Ys)) : (Ys.source = Gs, Ys.original.line = 1, Ys.original.column = 0, this.map.addMapping(Ys))), ss = ds.match(/\n/g), ss ? (fs += ss.length, xs = ds.lastIndexOf("\n"), Bs = ds.length - xs) : Bs += ds.length, Xs && "start" !== rs) {
+              let ss = Xs.parent || {
                 raws: {}
               };
-              ("decl" === nU.type || "atrule" === nU.type && !nU.nodes) && nU === UU.last && !UU.raws.semicolon || (nU.source && nU.source.end ? (pU.source = this.sourcePath(nU), pU.original.line = nU.source.end.line, pU.original.column = nU.source.end.column - 1, pU.generated.line = tU, pU.generated.column = aU - 2, this.map.addMapping(pU)) : (pU.source = gU, pU.original.line = 1, pU.original.column = 0, pU.generated.line = tU, pU.generated.column = aU - 1, this.map.addMapping(pU)))
+              ("decl" === Xs.type || "atrule" === Xs.type && !Xs.nodes) && Xs === ss.last && !ss.raws.semicolon || (Xs.source && Xs.source.end ? (Ys.source = this.sourcePath(Xs), Ys.original.line = Xs.source.end.line, Ys.original.column = Xs.source.end.column - 1, Ys.generated.line = fs, Ys.generated.column = Bs - 2, this.map.addMapping(Ys)) : (Ys.source = Gs, Ys.original.line = 1, Ys.original.column = 0, Ys.generated.line = fs, Ys.generated.column = Bs - 1, this.map.addMapping(Ys)))
             }
           }))
         }
         isAnnotation() {
-          return !!this.isInline() || ("undefined" !== typeof this.mapOpts.annotation ? this.mapOpts.annotation : !this.previous().length || this.previous().some((UU => UU.annotation)))
+          return !!this.isInline() || ("undefined" !== typeof this.mapOpts.annotation ? this.mapOpts.annotation : !this.previous().length || this.previous().some((ss => ss.annotation)))
         }
         isInline() {
           if ("undefined" !== typeof this.mapOpts.inline) return this.mapOpts.inline;
-          let UU = this.mapOpts.annotation;
-          return ("undefined" === typeof UU || !0 === UU) && (!this.previous().length || this.previous().some((UU => UU.inline)))
+          let ss = this.mapOpts.annotation;
+          return ("undefined" === typeof ss || !0 === ss) && (!this.previous().length || this.previous().some((ss => ss.inline)))
         }
         isMap() {
           return "undefined" !== typeof this.opts.map ? !!this.opts.map : this.previous().length > 0
         }
         isSourcesContent() {
-          return "undefined" !== typeof this.mapOpts.sourcesContent ? this.mapOpts.sourcesContent : !this.previous().length || this.previous().some((UU => UU.withContent()))
+          return "undefined" !== typeof this.mapOpts.sourcesContent ? this.mapOpts.sourcesContent : !this.previous().length || this.previous().some((ss => ss.withContent()))
         }
         outputFile() {
           return this.opts.to ? this.path(this.opts.to) : this.opts.from ? this.path(this.opts.from) : "to.css"
         }
-        path(UU) {
-          if (this.mapOpts.absolute) return UU;
-          if (60 === UU.charCodeAt(0)) return UU;
-          if (/^\w+:\/\//.test(UU)) return UU;
-          let uU = this.memoizedPaths.get(UU);
-          if (uU) return uU;
-          let gU = this.opts.to ? FU(this.opts.to) : ".";
-          "string" === typeof this.mapOpts.annotation && (gU = FU(aU(gU, this.mapOpts.annotation)));
-          let pU = tU(gU, UU);
-          return this.memoizedPaths.set(UU, pU), pU
+        path(ss) {
+          if (this.mapOpts.absolute) return ss;
+          if (60 === ss.charCodeAt(0)) return ss;
+          if (/^\w+:\/\//.test(ss)) return ss;
+          let ds = this.memoizedPaths.get(ss);
+          if (ds) return ds;
+          let Gs = this.opts.to ? xs(this.opts.to) : ".";
+          "string" === typeof this.mapOpts.annotation && (Gs = xs(Bs(Gs, this.mapOpts.annotation)));
+          let Ys = fs(Gs, ss);
+          return this.memoizedPaths.set(ss, Ys), Ys
         }
         previous() {
           if (!this.previousMaps)
-            if (this.previousMaps = [], this.root) this.root.walk((UU => {
-              if (UU.source && UU.source.input.map) {
-                let uU = UU.source.input.map;
-                this.previousMaps.includes(uU) || this.previousMaps.push(uU)
+            if (this.previousMaps = [], this.root) this.root.walk((ss => {
+              if (ss.source && ss.source.input.map) {
+                let ds = ss.source.input.map;
+                this.previousMaps.includes(ds) || this.previousMaps.push(ds)
               }
             }));
             else {
-              let UU = new nU(this.originalCSS, this.opts);
-              UU.map && this.previousMaps.push(UU.map)
+              let ss = new Xs(this.originalCSS, this.opts);
+              ss.map && this.previousMaps.push(ss.map)
             } return this.previousMaps
         }
         setSourcesContent() {
-          let UU = {};
-          if (this.root) this.root.walk((uU => {
-            if (uU.source) {
-              let FU = uU.source.input.from;
-              if (FU && !UU[FU]) {
-                UU[FU] = !0;
-                let tU = this.usesFileUrls ? this.toFileUrl(FU) : this.toUrl(this.path(FU));
-                this.map.setSourceContent(tU, uU.source.input.css)
+          let ss = {};
+          if (this.root) this.root.walk((ds => {
+            if (ds.source) {
+              let xs = ds.source.input.from;
+              if (xs && !ss[xs]) {
+                ss[xs] = !0;
+                let fs = this.usesFileUrls ? this.toFileUrl(xs) : this.toUrl(this.path(xs));
+                this.map.setSourceContent(fs, ds.source.input.css)
               }
             }
           }));
           else if (this.css) {
-            let UU = this.opts.from ? this.toUrl(this.path(this.opts.from)) : "<no source>";
-            this.map.setSourceContent(UU, this.css)
+            let ss = this.opts.from ? this.toUrl(this.path(this.opts.from)) : "<no source>";
+            this.map.setSourceContent(ss, this.css)
           }
         }
-        sourcePath(UU) {
-          return this.mapOpts.from ? this.toUrl(this.mapOpts.from) : this.usesFileUrls ? this.toFileUrl(UU.source.input.from) : this.toUrl(this.path(UU.source.input.from))
+        sourcePath(ss) {
+          return this.mapOpts.from ? this.toUrl(this.mapOpts.from) : this.usesFileUrls ? this.toFileUrl(ss.source.input.from) : this.toUrl(this.path(ss.source.input.from))
         }
-        toBase64(UU) {
-          return Buffer ? Buffer.from(UU).toString("base64") : window.btoa(unescape(encodeURIComponent(UU)))
+        toBase64(ss) {
+          return Buffer ? Buffer.from(ss).toString("base64") : window.btoa(unescape(encodeURIComponent(ss)))
         }
-        toFileUrl(UU) {
-          let uU = this.memoizedFileURLs.get(UU);
-          if (uU) return uU;
-          if (pU) {
-            let uU = pU(UU).toString();
-            return this.memoizedFileURLs.set(UU, uU), uU
+        toFileUrl(ss) {
+          let ds = this.memoizedFileURLs.get(ss);
+          if (ds) return ds;
+          if (Ys) {
+            let ds = Ys(ss).toString();
+            return this.memoizedFileURLs.set(ss, ds), ds
           }
           throw new Error("`map.absolute` option is not available in this PostCSS build")
         }
-        toUrl(UU) {
-          let uU = this.memoizedURLs.get(UU);
-          if (uU) return uU;
-          "\\" === gU && (UU = UU.replace(/\\/g, "/"));
-          let FU = encodeURI(UU).replace(/[#?]/g, encodeURIComponent);
-          return this.memoizedURLs.set(UU, FU), FU
+        toUrl(ss) {
+          let ds = this.memoizedURLs.get(ss);
+          if (ds) return ds;
+          "\\" === Gs && (ss = ss.replace(/\\/g, "/"));
+          let xs = encodeURI(ss).replace(/[#?]/g, encodeURIComponent);
+          return this.memoizedURLs.set(ss, xs), xs
         }
       }
     }
 
-    function ZF() {
-      if (Mu) return Bu;
-      Mu = 1;
-      let UU = EF();
-      class uU extends UU {
-        constructor(UU) {
-          super(UU), this.type = "comment"
+    function Zd() {
+      if (oj) return lj;
+      oj = 1;
+      let ss = cd();
+      class ds extends ss {
+        constructor(ss) {
+          super(ss), this.type = "comment"
         }
       }
-      return Bu = uU, uU.default = uU, Bu
+      return lj = ds, ds.default = ds, lj
     }
 
-    function jF() {
-      if (Ru) return Xu;
-      Ru = 1;
-      let UU, uU, FU, tU, {
-          isClean: aU,
-          my: gU
-        } = GF(),
-        pU = yF(),
-        nU = ZF(),
-        NU = EF();
+    function Cd() {
+      if (Ij) return mj;
+      Ij = 1;
+      let ss, ds, xs, fs, {
+          isClean: Bs,
+          my: Gs
+        } = Sd(),
+        Ys = Hd(),
+        Xs = Zd(),
+        rs = cd();
 
-      function dU(UU) {
-        return UU.map((UU => (UU.nodes && (UU.nodes = dU(UU.nodes)), delete UU.source, UU)))
+      function Es(ss) {
+        return ss.map((ss => (ss.nodes && (ss.nodes = Es(ss.nodes)), delete ss.source, ss)))
       }
 
-      function AU(UU) {
-        if (UU[aU] = !1, UU.proxyOf.nodes)
-          for (let uU of UU.proxyOf.nodes) AU(uU)
+      function qs(ss) {
+        if (ss[Bs] = !1, ss.proxyOf.nodes)
+          for (let ds of ss.proxyOf.nodes) qs(ds)
       }
-      class oU extends NU {
+      class Ns extends rs {
         append() {
-          for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-          for (let tU of uU) {
-            let UU = this.normalize(tU, this.last);
-            for (let uU of UU) this.proxyOf.nodes.push(uU)
+          for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+          for (let fs of ds) {
+            let ss = this.normalize(fs, this.last);
+            for (let ds of ss) this.proxyOf.nodes.push(ds)
           }
           return this.markDirty(), this
         }
-        cleanRaws(UU) {
-          if (super.cleanRaws(UU), this.nodes)
-            for (let uU of this.nodes) uU.cleanRaws(UU)
+        cleanRaws(ss) {
+          if (super.cleanRaws(ss), this.nodes)
+            for (let ds of this.nodes) ds.cleanRaws(ss)
         }
-        each(UU) {
+        each(ss) {
           if (!this.proxyOf.nodes) return;
-          let uU, FU, tU = this.getIterator();
-          for (; this.indexes[tU] < this.proxyOf.nodes.length && (uU = this.indexes[tU], FU = UU(this.proxyOf.nodes[uU], uU), !1 !== FU);) this.indexes[tU] += 1;
-          return delete this.indexes[tU], FU
+          let ds, xs, fs = this.getIterator();
+          for (; this.indexes[fs] < this.proxyOf.nodes.length && (ds = this.indexes[fs], xs = ss(this.proxyOf.nodes[ds], ds), !1 !== xs);) this.indexes[fs] += 1;
+          return delete this.indexes[fs], xs
         }
-        every(UU) {
-          return this.nodes.every(UU)
+        every(ss) {
+          return this.nodes.every(ss)
         }
         getIterator() {
           this.lastEach || (this.lastEach = 0), this.indexes || (this.indexes = {}), this.lastEach += 1;
-          let UU = this.lastEach;
-          return this.indexes[UU] = 0, UU
+          let ss = this.lastEach;
+          return this.indexes[ss] = 0, ss
         }
         getProxyProcessor() {
           return {
-            get: (UU, uU) => "proxyOf" === uU ? UU : UU[uU] ? "each" === uU || "string" === typeof uU && uU.startsWith("walk") ? function() {
-              for (var FU = arguments.length, tU = new Array(FU), aU = 0; aU < FU; aU++) tU[aU] = arguments[aU];
-              return UU[uU](...tU.map((UU => "function" === typeof UU ? (uU, FU) => UU(uU.toProxy(), FU) : UU)))
-            } : "every" === uU || "some" === uU ? FU => UU[uU]((function(UU) {
-              for (var uU = arguments.length, tU = new Array(uU > 1 ? uU - 1 : 0), aU = 1; aU < uU; aU++) tU[aU - 1] = arguments[aU];
-              return FU(UU.toProxy(), ...tU)
-            })) : "root" === uU ? () => UU.root().toProxy() : "nodes" === uU ? UU.nodes.map((UU => UU.toProxy())) : "first" === uU || "last" === uU ? UU[uU].toProxy() : UU[uU] : UU[uU],
-            set: (UU, uU, FU) => (UU[uU] === FU || (UU[uU] = FU, "name" !== uU && "params" !== uU && "selector" !== uU || UU.markDirty()), !0)
+            get: (ss, ds) => "proxyOf" === ds ? ss : ss[ds] ? "each" === ds || "string" === typeof ds && ds.startsWith("walk") ? function() {
+              for (var xs = arguments.length, fs = new Array(xs), Bs = 0; Bs < xs; Bs++) fs[Bs] = arguments[Bs];
+              return ss[ds](...fs.map((ss => "function" === typeof ss ? (ds, xs) => ss(ds.toProxy(), xs) : ss)))
+            } : "every" === ds || "some" === ds ? xs => ss[ds]((function(ss) {
+              for (var ds = arguments.length, fs = new Array(ds > 1 ? ds - 1 : 0), Bs = 1; Bs < ds; Bs++) fs[Bs - 1] = arguments[Bs];
+              return xs(ss.toProxy(), ...fs)
+            })) : "root" === ds ? () => ss.root().toProxy() : "nodes" === ds ? ss.nodes.map((ss => ss.toProxy())) : "first" === ds || "last" === ds ? ss[ds].toProxy() : ss[ds] : ss[ds],
+            set: (ss, ds, xs) => (ss[ds] === xs || (ss[ds] = xs, "name" !== ds && "params" !== ds && "selector" !== ds || ss.markDirty()), !0)
           }
         }
-        index(UU) {
-          return "number" === typeof UU ? UU : (UU.proxyOf && (UU = UU.proxyOf), this.proxyOf.nodes.indexOf(UU))
+        index(ss) {
+          return "number" === typeof ss ? ss : (ss.proxyOf && (ss = ss.proxyOf), this.proxyOf.nodes.indexOf(ss))
         }
-        insertAfter(UU, uU) {
-          let FU, tU = this.index(UU),
-            aU = this.normalize(uU, this.proxyOf.nodes[tU]).reverse();
-          tU = this.index(UU);
-          for (let gU of aU) this.proxyOf.nodes.splice(tU + 1, 0, gU);
-          for (let gU in this.indexes) FU = this.indexes[gU], tU < FU && (this.indexes[gU] = FU + aU.length);
+        insertAfter(ss, ds) {
+          let xs, fs = this.index(ss),
+            Bs = this.normalize(ds, this.proxyOf.nodes[fs]).reverse();
+          fs = this.index(ss);
+          for (let Gs of Bs) this.proxyOf.nodes.splice(fs + 1, 0, Gs);
+          for (let Gs in this.indexes) xs = this.indexes[Gs], fs < xs && (this.indexes[Gs] = xs + Bs.length);
           return this.markDirty(), this
         }
-        insertBefore(UU, uU) {
-          let FU, tU = this.index(UU),
-            aU = 0 === tU && "prepend",
-            gU = this.normalize(uU, this.proxyOf.nodes[tU], aU).reverse();
-          tU = this.index(UU);
-          for (let pU of gU) this.proxyOf.nodes.splice(tU, 0, pU);
-          for (let pU in this.indexes) FU = this.indexes[pU], tU <= FU && (this.indexes[pU] = FU + gU.length);
+        insertBefore(ss, ds) {
+          let xs, fs = this.index(ss),
+            Bs = 0 === fs && "prepend",
+            Gs = this.normalize(ds, this.proxyOf.nodes[fs], Bs).reverse();
+          fs = this.index(ss);
+          for (let Ys of Gs) this.proxyOf.nodes.splice(fs, 0, Ys);
+          for (let Ys in this.indexes) xs = this.indexes[Ys], fs <= xs && (this.indexes[Ys] = xs + Gs.length);
           return this.markDirty(), this
         }
-        normalize(tU, NU) {
-          if ("string" === typeof tU) tU = dU(UU(tU).nodes);
-          else if ("undefined" === typeof tU) tU = [];
-          else if (Array.isArray(tU)) {
-            tU = tU.slice(0);
-            for (let UU of tU) UU.parent && UU.parent.removeChild(UU, "ignore")
-          } else if ("root" === tU.type && "document" !== this.type) {
-            tU = tU.nodes.slice(0);
-            for (let UU of tU) UU.parent && UU.parent.removeChild(UU, "ignore")
-          } else if (tU.type) tU = [tU];
-          else if (tU.prop) {
-            if ("undefined" === typeof tU.value) throw new Error("Value field is missed in node creation");
-            "string" !== typeof tU.value && (tU.value = String(tU.value)), tU = [new pU(tU)]
-          } else if (tU.selector) tU = [new uU(tU)];
-          else if (tU.name) tU = [new FU(tU)];
+        normalize(fs, rs) {
+          if ("string" === typeof fs) fs = Es(ss(fs).nodes);
+          else if ("undefined" === typeof fs) fs = [];
+          else if (Array.isArray(fs)) {
+            fs = fs.slice(0);
+            for (let ss of fs) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if ("root" === fs.type && "document" !== this.type) {
+            fs = fs.nodes.slice(0);
+            for (let ss of fs) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if (fs.type) fs = [fs];
+          else if (fs.prop) {
+            if ("undefined" === typeof fs.value) throw new Error("Value field is missed in node creation");
+            "string" !== typeof fs.value && (fs.value = String(fs.value)), fs = [new Ys(fs)]
+          } else if (fs.selector) fs = [new ds(fs)];
+          else if (fs.name) fs = [new xs(fs)];
           else {
-            if (!tU.text) throw new Error("Unknown node type in node creation");
-            tU = [new nU(tU)]
+            if (!fs.text) throw new Error("Unknown node type in node creation");
+            fs = [new Xs(fs)]
           }
-          return tU.map((UU => (UU[gU] || oU.rebuild(UU), (UU = UU.proxyOf).parent && UU.parent.removeChild(UU), UU[aU] && AU(UU), "undefined" === typeof UU.raws.before && NU && "undefined" !== typeof NU.raws.before && (UU.raws.before = NU.raws.before.replace(/\S/g, "")), UU.parent = this.proxyOf, UU)))
+          return fs.map((ss => (ss[Gs] || Ns.rebuild(ss), (ss = ss.proxyOf).parent && ss.parent.removeChild(ss), ss[Bs] && qs(ss), "undefined" === typeof ss.raws.before && rs && "undefined" !== typeof rs.raws.before && (ss.raws.before = rs.raws.before.replace(/\S/g, "")), ss.parent = this.proxyOf, ss)))
         }
         prepend() {
-          for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-          uU = uU.reverse();
-          for (let tU of uU) {
-            let UU = this.normalize(tU, this.first, "prepend").reverse();
-            for (let uU of UU) this.proxyOf.nodes.unshift(uU);
-            for (let uU in this.indexes) this.indexes[uU] = this.indexes[uU] + UU.length
+          for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+          ds = ds.reverse();
+          for (let fs of ds) {
+            let ss = this.normalize(fs, this.first, "prepend").reverse();
+            for (let ds of ss) this.proxyOf.nodes.unshift(ds);
+            for (let ds in this.indexes) this.indexes[ds] = this.indexes[ds] + ss.length
           }
           return this.markDirty(), this
         }
-        push(UU) {
-          return UU.parent = this, this.proxyOf.nodes.push(UU), this
+        push(ss) {
+          return ss.parent = this, this.proxyOf.nodes.push(ss), this
         }
         removeAll() {
-          for (let UU of this.proxyOf.nodes) UU.parent = void 0;
+          for (let ss of this.proxyOf.nodes) ss.parent = void 0;
           return this.proxyOf.nodes = [], this.markDirty(), this
         }
-        removeChild(UU) {
-          let uU;
-          UU = this.index(UU), this.proxyOf.nodes[UU].parent = void 0, this.proxyOf.nodes.splice(UU, 1);
-          for (let FU in this.indexes) uU = this.indexes[FU], uU >= UU && (this.indexes[FU] = uU - 1);
+        removeChild(ss) {
+          let ds;
+          ss = this.index(ss), this.proxyOf.nodes[ss].parent = void 0, this.proxyOf.nodes.splice(ss, 1);
+          for (let xs in this.indexes) ds = this.indexes[xs], ds >= ss && (this.indexes[xs] = ds - 1);
           return this.markDirty(), this
         }
-        replaceValues(UU, uU, FU) {
-          return FU || (FU = uU, uU = {}), this.walkDecls((tU => {
-            uU.props && !uU.props.includes(tU.prop) || uU.fast && !tU.value.includes(uU.fast) || (tU.value = tU.value.replace(UU, FU))
+        replaceValues(ss, ds, xs) {
+          return xs || (xs = ds, ds = {}), this.walkDecls((fs => {
+            ds.props && !ds.props.includes(fs.prop) || ds.fast && !fs.value.includes(ds.fast) || (fs.value = fs.value.replace(ss, xs))
           })), this.markDirty(), this
         }
-        some(UU) {
-          return this.nodes.some(UU)
+        some(ss) {
+          return this.nodes.some(ss)
         }
-        walk(UU) {
-          return this.each(((uU, FU) => {
-            let tU;
+        walk(ss) {
+          return this.each(((ds, xs) => {
+            let fs;
             try {
-              tU = UU(uU, FU)
-            } catch (aU) {
-              throw uU.addToError(aU)
+              fs = ss(ds, xs)
+            } catch (Bs) {
+              throw ds.addToError(Bs)
             }
-            return !1 !== tU && uU.walk && (tU = uU.walk(UU)), tU
+            return !1 !== fs && ds.walk && (fs = ds.walk(ss)), fs
           }))
         }
-        walkAtRules(UU, uU) {
-          return uU ? UU instanceof RegExp ? this.walk(((FU, tU) => {
-            if ("atrule" === FU.type && UU.test(FU.name)) return uU(FU, tU)
-          })) : this.walk(((FU, tU) => {
-            if ("atrule" === FU.type && FU.name === UU) return uU(FU, tU)
-          })) : (uU = UU, this.walk(((UU, FU) => {
-            if ("atrule" === UU.type) return uU(UU, FU)
+        walkAtRules(ss, ds) {
+          return ds ? ss instanceof RegExp ? this.walk(((xs, fs) => {
+            if ("atrule" === xs.type && ss.test(xs.name)) return ds(xs, fs)
+          })) : this.walk(((xs, fs) => {
+            if ("atrule" === xs.type && xs.name === ss) return ds(xs, fs)
+          })) : (ds = ss, this.walk(((ss, xs) => {
+            if ("atrule" === ss.type) return ds(ss, xs)
           })))
         }
-        walkComments(UU) {
-          return this.walk(((uU, FU) => {
-            if ("comment" === uU.type) return UU(uU, FU)
+        walkComments(ss) {
+          return this.walk(((ds, xs) => {
+            if ("comment" === ds.type) return ss(ds, xs)
           }))
         }
-        walkDecls(UU, uU) {
-          return uU ? UU instanceof RegExp ? this.walk(((FU, tU) => {
-            if ("decl" === FU.type && UU.test(FU.prop)) return uU(FU, tU)
-          })) : this.walk(((FU, tU) => {
-            if ("decl" === FU.type && FU.prop === UU) return uU(FU, tU)
-          })) : (uU = UU, this.walk(((UU, FU) => {
-            if ("decl" === UU.type) return uU(UU, FU)
+        walkDecls(ss, ds) {
+          return ds ? ss instanceof RegExp ? this.walk(((xs, fs) => {
+            if ("decl" === xs.type && ss.test(xs.prop)) return ds(xs, fs)
+          })) : this.walk(((xs, fs) => {
+            if ("decl" === xs.type && xs.prop === ss) return ds(xs, fs)
+          })) : (ds = ss, this.walk(((ss, xs) => {
+            if ("decl" === ss.type) return ds(ss, xs)
           })))
         }
-        walkRules(UU, uU) {
-          return uU ? UU instanceof RegExp ? this.walk(((FU, tU) => {
-            if ("rule" === FU.type && UU.test(FU.selector)) return uU(FU, tU)
-          })) : this.walk(((FU, tU) => {
-            if ("rule" === FU.type && FU.selector === UU) return uU(FU, tU)
-          })) : (uU = UU, this.walk(((UU, FU) => {
-            if ("rule" === UU.type) return uU(UU, FU)
+        walkRules(ss, ds) {
+          return ds ? ss instanceof RegExp ? this.walk(((xs, fs) => {
+            if ("rule" === xs.type && ss.test(xs.selector)) return ds(xs, fs)
+          })) : this.walk(((xs, fs) => {
+            if ("rule" === xs.type && xs.selector === ss) return ds(xs, fs)
+          })) : (ds = ss, this.walk(((ss, xs) => {
+            if ("rule" === ss.type) return ds(ss, xs)
           })))
         }
         get first() {
@@ -2118,64 +2119,64 @@ export const modules = {
           if (this.proxyOf.nodes) return this.proxyOf.nodes[this.proxyOf.nodes.length - 1]
         }
       }
-      return oU.registerParse = uU => {
-        UU = uU
-      }, oU.registerRule = UU => {
-        uU = UU
-      }, oU.registerAtRule = UU => {
-        FU = UU
-      }, oU.registerRoot = UU => {
-        tU = UU
-      }, Xu = oU, oU.default = oU, oU.rebuild = UU => {
-        "atrule" === UU.type ? Object.setPrototypeOf(UU, FU.prototype) : "rule" === UU.type ? Object.setPrototypeOf(UU, uU.prototype) : "decl" === UU.type ? Object.setPrototypeOf(UU, pU.prototype) : "comment" === UU.type ? Object.setPrototypeOf(UU, nU.prototype) : "root" === UU.type && Object.setPrototypeOf(UU, tU.prototype), UU[gU] = !0, UU.nodes && UU.nodes.forEach((UU => {
-          oU.rebuild(UU)
+      return Ns.registerParse = ds => {
+        ss = ds
+      }, Ns.registerRule = ss => {
+        ds = ss
+      }, Ns.registerAtRule = ss => {
+        xs = ss
+      }, Ns.registerRoot = ss => {
+        fs = ss
+      }, mj = Ns, Ns.default = Ns, Ns.rebuild = ss => {
+        "atrule" === ss.type ? Object.setPrototypeOf(ss, xs.prototype) : "rule" === ss.type ? Object.setPrototypeOf(ss, ds.prototype) : "decl" === ss.type ? Object.setPrototypeOf(ss, Ys.prototype) : "comment" === ss.type ? Object.setPrototypeOf(ss, Xs.prototype) : "root" === ss.type && Object.setPrototypeOf(ss, fs.prototype), ss[Gs] = !0, ss.nodes && ss.nodes.forEach((ss => {
+          Ns.rebuild(ss)
         }))
-      }, Xu
+      }, mj
     }
 
-    function QF() {
-      if (lu) return fu;
-      lu = 1;
-      let UU, uU, FU = jF();
-      class tU extends FU {
-        constructor(UU) {
+    function Ad() {
+      if (kj) return Qj;
+      kj = 1;
+      let ss, ds, xs = Cd();
+      class fs extends xs {
+        constructor(ss) {
           super({
             type: "document",
-            ...UU
+            ...ss
           }), this.nodes || (this.nodes = [])
         }
         toResult() {
-          let FU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new UU(new uU, this, FU).stringify()
+          let xs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new ds, this, xs).stringify()
         }
       }
-      return tU.registerLazyResult = uU => {
-        UU = uU
-      }, tU.registerProcessor = UU => {
-        uU = UU
-      }, fu = tU, tU.default = tU, fu
+      return fs.registerLazyResult = ds => {
+        ss = ds
+      }, fs.registerProcessor = ss => {
+        ds = ss
+      }, Qj = fs, fs.default = fs, Qj
     }
 
-    function rF() {
-      if (Tu) return Ou;
-      Tu = 1;
-      let UU = {};
-      return Ou = function(uU) {
-        UU[uU] || (UU[uU] = !0, "undefined" !== typeof console && console.warn && console.warn(uU))
+    function zd() {
+      if (nj) return Pj;
+      nj = 1;
+      let ss = {};
+      return Pj = function(ds) {
+        ss[ds] || (ss[ds] = !0, "undefined" !== typeof console && console.warn && console.warn(ds))
       }
     }
 
-    function IF() {
-      if (mu) return Hu;
-      mu = 1;
-      class UU {
-        constructor(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (this.type = "warning", this.text = UU, uU.node && uU.node.source) {
-            let UU = uU.node.rangeBy(uU);
-            this.line = UU.start.line, this.column = UU.start.column, this.endLine = UU.end.line, this.endColumn = UU.end.column
+    function ld() {
+      if (tj) return Mj;
+      tj = 1;
+      class ss {
+        constructor(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (this.type = "warning", this.text = ss, ds.node && ds.node.source) {
+            let ss = ds.node.rangeBy(ds);
+            this.line = ss.start.line, this.column = ss.start.column, this.endLine = ss.end.line, this.endColumn = ss.end.column
           }
-          for (let FU in uU) this[FU] = uU[FU]
+          for (let xs in ds) this[xs] = ds[xs]
         }
         toString() {
           return this.node ? this.node.error(this.text, {
@@ -2185,43 +2186,43 @@ export const modules = {
           }).message : this.plugin ? this.plugin + ": " + this.text : this.text
         }
       }
-      return Hu = UU, UU.default = UU, Hu
+      return Mj = ss, ss.default = ss, Mj
     }
 
-    function kF() {
-      if (Yu) return wu;
-      Yu = 1;
-      let UU = IF();
-      class uU {
-        constructor(UU, uU, FU) {
-          this.processor = UU, this.messages = [], this.root = uU, this.opts = FU, this.css = void 0, this.map = void 0
+    function od() {
+      if (Dj) return hj;
+      Dj = 1;
+      let ss = ld();
+      class ds {
+        constructor(ss, ds, xs) {
+          this.processor = ss, this.messages = [], this.root = ds, this.opts = xs, this.css = void 0, this.map = void 0
         }
         toString() {
           return this.css
         }
-        warn(uU) {
-          let FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          FU.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (FU.plugin = this.lastPlugin.postcssPlugin);
-          let tU = new UU(uU, FU);
-          return this.messages.push(tU), tU
+        warn(ds) {
+          let xs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          xs.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (xs.plugin = this.lastPlugin.postcssPlugin);
+          let fs = new ss(ds, xs);
+          return this.messages.push(fs), fs
         }
         warnings() {
-          return this.messages.filter((UU => "warning" === UU.type))
+          return this.messages.filter((ss => "warning" === ss.type))
         }
         get content() {
           return this.css
         }
       }
-      return wu = uU, uU.default = uU, wu
+      return hj = ds, ds.default = ds, hj
     }
 
-    function BF() {
-      if (uF) return UF;
-      uF = 1;
-      let UU = jF();
-      class uU extends UU {
-        constructor(UU) {
-          super(UU), this.type = "atrule"
+    function md() {
+      if (xd) return dd;
+      xd = 1;
+      let ss = Cd();
+      class ds extends ss {
+        constructor(ss) {
+          super(ss), this.type = "atrule"
         }
         append() {
           return this.proxyOf.nodes || (this.nodes = []), super.append(...arguments)
@@ -2230,224 +2231,224 @@ export const modules = {
           return this.proxyOf.nodes || (this.nodes = []), super.prepend(...arguments)
         }
       }
-      return UF = uU, uU.default = uU, UU.registerAtRule(uU), UF
+      return dd = ds, ds.default = ds, ss.registerAtRule(ds), dd
     }
 
-    function MF() {
-      if (tF) return FF;
-      tF = 1;
-      let UU, uU, FU = jF();
-      class tU extends FU {
-        constructor(UU) {
-          super(UU), this.type = "root", this.nodes || (this.nodes = [])
+    function Id() {
+      if (Jd) return fd;
+      Jd = 1;
+      let ss, ds, xs = Cd();
+      class fs extends xs {
+        constructor(ss) {
+          super(ss), this.type = "root", this.nodes || (this.nodes = [])
         }
-        normalize(UU, uU, FU) {
-          let tU = super.normalize(UU);
-          if (uU)
-            if ("prepend" === FU) this.nodes.length > 1 ? uU.raws.before = this.nodes[1].raws.before : delete uU.raws.before;
-            else if (this.first !== uU)
-            for (let aU of tU) aU.raws.before = uU.raws.before;
-          return tU
+        normalize(ss, ds, xs) {
+          let fs = super.normalize(ss);
+          if (ds)
+            if ("prepend" === xs) this.nodes.length > 1 ? ds.raws.before = this.nodes[1].raws.before : delete ds.raws.before;
+            else if (this.first !== ds)
+            for (let Bs of fs) Bs.raws.before = ds.raws.before;
+          return fs
         }
-        removeChild(UU, uU) {
-          let FU = this.index(UU);
-          return !uU && 0 === FU && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[FU].raws.before), super.removeChild(UU)
+        removeChild(ss, ds) {
+          let xs = this.index(ss);
+          return !ds && 0 === xs && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[xs].raws.before), super.removeChild(ss)
         }
         toResult() {
-          let FU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new UU(new uU, this, FU).stringify()
+          let xs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new ds, this, xs).stringify()
         }
       }
-      return tU.registerLazyResult = uU => {
-        UU = uU
-      }, tU.registerProcessor = UU => {
-        uU = UU
-      }, FF = tU, tU.default = tU, FU.registerRoot(tU), FF
+      return fs.registerLazyResult = ds => {
+        ss = ds
+      }, fs.registerProcessor = ss => {
+        ds = ss
+      }, fd = fs, fs.default = fs, xs.registerRoot(fs), fd
     }
 
-    function XF() {
-      if (gF) return aF;
-      gF = 1;
-      let UU = {
-        comma: uU => UU.split(uU, [","], !0),
-        space: uU => UU.split(uU, [" ", "\n", "\t"]),
-        split(UU, uU, FU) {
-          let tU = [],
-            aU = "",
-            gU = !1,
-            pU = 0,
-            nU = !1,
-            NU = "",
-            dU = !1;
-          for (let AU of UU) dU ? dU = !1 : "\\" === AU ? dU = !0 : nU ? AU === NU && (nU = !1) : '"' === AU || "'" === AU ? (nU = !0, NU = AU) : "(" === AU ? pU += 1 : ")" === AU ? pU > 0 && (pU -= 1) : 0 === pU && uU.includes(AU) && (gU = !0), gU ? ("" !== aU && tU.push(aU.trim()), aU = "", gU = !1) : aU += AU;
-          return (FU || "" !== aU) && tU.push(aU.trim()), tU
+    function Qd() {
+      if (Gd) return Bd;
+      Gd = 1;
+      let ss = {
+        comma: ds => ss.split(ds, [","], !0),
+        space: ds => ss.split(ds, [" ", "\n", "\t"]),
+        split(ss, ds, xs) {
+          let fs = [],
+            Bs = "",
+            Gs = !1,
+            Ys = 0,
+            Xs = !1,
+            rs = "",
+            Es = !1;
+          for (let qs of ss) Es ? Es = !1 : "\\" === qs ? Es = !0 : Xs ? qs === rs && (Xs = !1) : '"' === qs || "'" === qs ? (Xs = !0, rs = qs) : "(" === qs ? Ys += 1 : ")" === qs ? Ys > 0 && (Ys -= 1) : 0 === Ys && ds.includes(qs) && (Gs = !0), Gs ? ("" !== Bs && fs.push(Bs.trim()), Bs = "", Gs = !1) : Bs += qs;
+          return (xs || "" !== Bs) && fs.push(Bs.trim()), fs
         }
       };
-      return aF = UU, UU.default = UU, aF
+      return Bd = ss, ss.default = ss, Bd
     }
 
-    function RF() {
-      if (nF) return pF;
-      nF = 1;
-      let UU = jF(),
-        uU = XF();
-      class FU extends UU {
-        constructor(UU) {
-          super(UU), this.type = "rule", this.nodes || (this.nodes = [])
+    function kd() {
+      if (Xd) return Yd;
+      Xd = 1;
+      let ss = Cd(),
+        ds = Qd();
+      class xs extends ss {
+        constructor(ss) {
+          super(ss), this.type = "rule", this.nodes || (this.nodes = [])
         }
         get selectors() {
-          return uU.comma(this.selector)
+          return ds.comma(this.selector)
         }
-        set selectors(UU) {
-          let uU = this.selector ? this.selector.match(/,\s*/) : null,
-            FU = uU ? uU[0] : "," + this.raw("between", "beforeOpen");
-          this.selector = UU.join(FU)
+        set selectors(ss) {
+          let ds = this.selector ? this.selector.match(/,\s*/) : null,
+            xs = ds ? ds[0] : "," + this.raw("between", "beforeOpen");
+          this.selector = ss.join(xs)
         }
       }
-      return pF = FU, FU.default = FU, UU.registerRule(FU), pF
+      return Yd = xs, xs.default = xs, ss.registerRule(xs), Yd
     }
 
-    function fF() {
-      if (dF) return NF;
-      dF = 1;
-      let UU = yF(),
-        uU = function() {
-          if (Du) return Vu;
-          Du = 1;
-          const UU = "'".charCodeAt(0),
-            uU = '"'.charCodeAt(0),
-            FU = "\\".charCodeAt(0),
-            tU = "/".charCodeAt(0),
-            aU = "\n".charCodeAt(0),
-            gU = " ".charCodeAt(0),
-            pU = "\f".charCodeAt(0),
-            nU = "\t".charCodeAt(0),
-            NU = "\r".charCodeAt(0),
-            dU = "[".charCodeAt(0),
-            AU = "]".charCodeAt(0),
-            oU = "(".charCodeAt(0),
-            WU = ")".charCodeAt(0),
-            KU = "{".charCodeAt(0),
-            xU = "}".charCodeAt(0),
-            LU = ";".charCodeAt(0),
-            eU = "*".charCodeAt(0),
-            bU = ":".charCodeAt(0),
-            qU = "@".charCodeAt(0),
-            CU = /[\t\n\f\r "#'()/;[\\\]{}]/g,
-            vU = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
-            iU = /.[\r\n"'(/\\]/,
-            sU = /[\da-f]/i;
-          return Vu = function(GU) {
-            let PU, hU, EU, yU, cU, zU, JU, SU, ZU, jU, QU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-              rU = GU.css.valueOf(),
-              IU = QU.ignoreErrors,
-              kU = rU.length,
-              BU = 0,
-              MU = [],
-              XU = [];
+    function Pd() {
+      if (Ed) return rd;
+      Ed = 1;
+      let ss = Hd(),
+        ds = function() {
+          if (jd) return sd;
+          jd = 1;
+          const ss = "'".charCodeAt(0),
+            ds = '"'.charCodeAt(0),
+            xs = "\\".charCodeAt(0),
+            fs = "/".charCodeAt(0),
+            Bs = "\n".charCodeAt(0),
+            Gs = " ".charCodeAt(0),
+            Ys = "\f".charCodeAt(0),
+            Xs = "\t".charCodeAt(0),
+            rs = "\r".charCodeAt(0),
+            Es = "[".charCodeAt(0),
+            qs = "]".charCodeAt(0),
+            Ns = "(".charCodeAt(0),
+            Ks = ")".charCodeAt(0),
+            ws = "{".charCodeAt(0),
+            Ls = "}".charCodeAt(0),
+            Vs = ";".charCodeAt(0),
+            Fs = "*".charCodeAt(0),
+            is = ":".charCodeAt(0),
+            Os = "@".charCodeAt(0),
+            ps = /[\t\n\f\r "#'()/;[\\\]{}]/g,
+            us = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
+            gs = /.[\r\n"'(/\\]/,
+            es = /[\da-f]/i;
+          return sd = function(Rs) {
+            let Ss, bs, Ws, cs, Hs, vs, Us, Ts, ys, Zs, Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+              As = Rs.css.valueOf(),
+              zs = Cs.ignoreErrors,
+              as = As.length,
+              ls = 0,
+              os = [],
+              ms = [];
 
-            function RU(UU) {
-              throw GU.error("Unclosed " + UU, BU)
+            function Is(ss) {
+              throw Rs.error("Unclosed " + ss, ls)
             }
             return {
-              back: function(UU) {
-                XU.push(UU)
+              back: function(ss) {
+                ms.push(ss)
               },
               endOfFile: function() {
-                return 0 === XU.length && BU >= kU
+                return 0 === ms.length && ls >= as
               },
-              nextToken: function(GU) {
-                if (XU.length) return XU.pop();
-                if (BU >= kU) return;
-                let QU = !!GU && GU.ignoreUnclosed;
-                switch (PU = rU.charCodeAt(BU), PU) {
-                  case aU:
-                  case gU:
-                  case nU:
-                  case NU:
-                  case pU:
-                    hU = BU;
+              nextToken: function(Rs) {
+                if (ms.length) return ms.pop();
+                if (ls >= as) return;
+                let Cs = !!Rs && Rs.ignoreUnclosed;
+                switch (Ss = As.charCodeAt(ls), Ss) {
+                  case Bs:
+                  case Gs:
+                  case Xs:
+                  case rs:
+                  case Ys:
+                    bs = ls;
                     do {
-                      hU += 1, PU = rU.charCodeAt(hU)
-                    } while (PU === gU || PU === aU || PU === nU || PU === NU || PU === pU);
-                    jU = ["space", rU.slice(BU, hU)], BU = hU - 1;
+                      bs += 1, Ss = As.charCodeAt(bs)
+                    } while (Ss === Gs || Ss === Bs || Ss === Xs || Ss === rs || Ss === Ys);
+                    Zs = ["space", As.slice(ls, bs)], ls = bs - 1;
                     break;
-                  case dU:
-                  case AU:
-                  case KU:
-                  case xU:
-                  case bU:
-                  case LU:
-                  case WU: {
-                    let UU = String.fromCharCode(PU);
-                    jU = [UU, UU, BU];
+                  case Es:
+                  case qs:
+                  case ws:
+                  case Ls:
+                  case is:
+                  case Vs:
+                  case Ks: {
+                    let ss = String.fromCharCode(Ss);
+                    Zs = [ss, ss, ls];
                     break
                   }
-                  case oU:
-                    if (SU = MU.length ? MU.pop()[1] : "", ZU = rU.charCodeAt(BU + 1), "url" === SU && ZU !== UU && ZU !== uU && ZU !== gU && ZU !== aU && ZU !== nU && ZU !== pU && ZU !== NU) {
-                      hU = BU;
+                  case Ns:
+                    if (Ts = os.length ? os.pop()[1] : "", ys = As.charCodeAt(ls + 1), "url" === Ts && ys !== ss && ys !== ds && ys !== Gs && ys !== Bs && ys !== Xs && ys !== Ys && ys !== rs) {
+                      bs = ls;
                       do {
-                        if (zU = !1, hU = rU.indexOf(")", hU + 1), -1 === hU) {
-                          if (IU || QU) {
-                            hU = BU;
+                        if (vs = !1, bs = As.indexOf(")", bs + 1), -1 === bs) {
+                          if (zs || Cs) {
+                            bs = ls;
                             break
                           }
-                          RU("bracket")
+                          Is("bracket")
                         }
-                        for (JU = hU; rU.charCodeAt(JU - 1) === FU;) JU -= 1, zU = !zU
-                      } while (zU);
-                      jU = ["brackets", rU.slice(BU, hU + 1), BU, hU], BU = hU
-                    } else hU = rU.indexOf(")", BU + 1), yU = rU.slice(BU, hU + 1), -1 === hU || iU.test(yU) ? jU = ["(", "(", BU] : (jU = ["brackets", yU, BU, hU], BU = hU);
+                        for (Us = bs; As.charCodeAt(Us - 1) === xs;) Us -= 1, vs = !vs
+                      } while (vs);
+                      Zs = ["brackets", As.slice(ls, bs + 1), ls, bs], ls = bs
+                    } else bs = As.indexOf(")", ls + 1), cs = As.slice(ls, bs + 1), -1 === bs || gs.test(cs) ? Zs = ["(", "(", ls] : (Zs = ["brackets", cs, ls, bs], ls = bs);
                     break;
-                  case UU:
-                  case uU:
-                    EU = PU === UU ? "'" : '"', hU = BU;
+                  case ss:
+                  case ds:
+                    Ws = Ss === ss ? "'" : '"', bs = ls;
                     do {
-                      if (zU = !1, hU = rU.indexOf(EU, hU + 1), -1 === hU) {
-                        if (IU || QU) {
-                          hU = BU + 1;
+                      if (vs = !1, bs = As.indexOf(Ws, bs + 1), -1 === bs) {
+                        if (zs || Cs) {
+                          bs = ls + 1;
                           break
                         }
-                        RU("string")
+                        Is("string")
                       }
-                      for (JU = hU; rU.charCodeAt(JU - 1) === FU;) JU -= 1, zU = !zU
-                    } while (zU);
-                    jU = ["string", rU.slice(BU, hU + 1), BU, hU], BU = hU;
+                      for (Us = bs; As.charCodeAt(Us - 1) === xs;) Us -= 1, vs = !vs
+                    } while (vs);
+                    Zs = ["string", As.slice(ls, bs + 1), ls, bs], ls = bs;
                     break;
-                  case qU:
-                    CU.lastIndex = BU + 1, CU.test(rU), hU = 0 === CU.lastIndex ? rU.length - 1 : CU.lastIndex - 2, jU = ["at-word", rU.slice(BU, hU + 1), BU, hU], BU = hU;
+                  case Os:
+                    ps.lastIndex = ls + 1, ps.test(As), bs = 0 === ps.lastIndex ? As.length - 1 : ps.lastIndex - 2, Zs = ["at-word", As.slice(ls, bs + 1), ls, bs], ls = bs;
                     break;
-                  case FU:
-                    for (hU = BU, cU = !0; rU.charCodeAt(hU + 1) === FU;) hU += 1, cU = !cU;
-                    if (PU = rU.charCodeAt(hU + 1), cU && PU !== tU && PU !== gU && PU !== aU && PU !== nU && PU !== NU && PU !== pU && (hU += 1, sU.test(rU.charAt(hU)))) {
-                      for (; sU.test(rU.charAt(hU + 1));) hU += 1;
-                      rU.charCodeAt(hU + 1) === gU && (hU += 1)
+                  case xs:
+                    for (bs = ls, Hs = !0; As.charCodeAt(bs + 1) === xs;) bs += 1, Hs = !Hs;
+                    if (Ss = As.charCodeAt(bs + 1), Hs && Ss !== fs && Ss !== Gs && Ss !== Bs && Ss !== Xs && Ss !== rs && Ss !== Ys && (bs += 1, es.test(As.charAt(bs)))) {
+                      for (; es.test(As.charAt(bs + 1));) bs += 1;
+                      As.charCodeAt(bs + 1) === Gs && (bs += 1)
                     }
-                    jU = ["word", rU.slice(BU, hU + 1), BU, hU], BU = hU;
+                    Zs = ["word", As.slice(ls, bs + 1), ls, bs], ls = bs;
                     break;
                   default:
-                    PU === tU && rU.charCodeAt(BU + 1) === eU ? (hU = rU.indexOf("*/", BU + 2) + 1, 0 === hU && (IU || QU ? hU = rU.length : RU("comment")), jU = ["comment", rU.slice(BU, hU + 1), BU, hU], BU = hU) : (vU.lastIndex = BU + 1, vU.test(rU), hU = 0 === vU.lastIndex ? rU.length - 1 : vU.lastIndex - 2, jU = ["word", rU.slice(BU, hU + 1), BU, hU], MU.push(jU), BU = hU)
+                    Ss === fs && As.charCodeAt(ls + 1) === Fs ? (bs = As.indexOf("*/", ls + 2) + 1, 0 === bs && (zs || Cs ? bs = As.length : Is("comment")), Zs = ["comment", As.slice(ls, bs + 1), ls, bs], ls = bs) : (us.lastIndex = ls + 1, us.test(As), bs = 0 === us.lastIndex ? As.length - 1 : us.lastIndex - 2, Zs = ["word", As.slice(ls, bs + 1), ls, bs], os.push(Zs), ls = bs)
                 }
-                return BU++, jU
+                return ls++, Zs
               },
               position: function() {
-                return BU
+                return ls
               }
             }
-          }, Vu
+          }, sd
         }(),
-        FU = ZF(),
-        tU = BF(),
-        aU = MF(),
-        gU = RF();
-      const pU = {
+        xs = Zd(),
+        fs = md(),
+        Bs = Id(),
+        Gs = kd();
+      const Ys = {
         empty: !0,
         space: !0
       };
-      return NF = class {
-        constructor(UU) {
-          this.input = UU, this.root = new aU, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
-            input: UU,
+      return rd = class {
+        constructor(ss) {
+          this.input = ss, this.root = new Bs, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
+            input: ss,
             start: {
               column: 1,
               line: 1,
@@ -2455,321 +2456,321 @@ export const modules = {
             }
           }
         }
-        atrule(UU) {
-          let uU, FU, aU, gU = new tU;
-          gU.name = UU[1].slice(1), "" === gU.name && this.unnamedAtrule(gU, UU), this.init(gU, UU[2]);
-          let pU = !1,
-            nU = !1,
-            NU = [],
-            dU = [];
+        atrule(ss) {
+          let ds, xs, Bs, Gs = new fs;
+          Gs.name = ss[1].slice(1), "" === Gs.name && this.unnamedAtrule(Gs, ss), this.init(Gs, ss[2]);
+          let Ys = !1,
+            Xs = !1,
+            rs = [],
+            Es = [];
           for (; !this.tokenizer.endOfFile();) {
-            if (uU = (UU = this.tokenizer.nextToken())[0], "(" === uU || "[" === uU ? dU.push("(" === uU ? ")" : "]") : "{" === uU && dU.length > 0 ? dU.push("}") : uU === dU[dU.length - 1] && dU.pop(), 0 === dU.length) {
-              if (";" === uU) {
-                gU.source.end = this.mC(UU[2]), gU.source.end.offset++, this.semicolon = !0;
+            if (ds = (ss = this.tokenizer.nextToken())[0], "(" === ds || "[" === ds ? Es.push("(" === ds ? ")" : "]") : "{" === ds && Es.length > 0 ? Es.push("}") : ds === Es[Es.length - 1] && Es.pop(), 0 === Es.length) {
+              if (";" === ds) {
+                Gs.source.end = this.JR(ss[2]), Gs.source.end.offset++, this.semicolon = !0;
                 break
               }
-              if ("{" === uU) {
-                nU = !0;
+              if ("{" === ds) {
+                Xs = !0;
                 break
               }
-              if ("}" === uU) {
-                if (NU.length > 0) {
-                  for (aU = NU.length - 1, FU = NU[aU]; FU && "space" === FU[0];) FU = NU[--aU];
-                  FU && (gU.source.end = this.mC(FU[3] || FU[2]), gU.source.end.offset++)
+              if ("}" === ds) {
+                if (rs.length > 0) {
+                  for (Bs = rs.length - 1, xs = rs[Bs]; xs && "space" === xs[0];) xs = rs[--Bs];
+                  xs && (Gs.source.end = this.JR(xs[3] || xs[2]), Gs.source.end.offset++)
                 }
-                this.end(UU);
+                this.end(ss);
                 break
               }
-              NU.push(UU)
-            } else NU.push(UU);
+              rs.push(ss)
+            } else rs.push(ss);
             if (this.tokenizer.endOfFile()) {
-              pU = !0;
+              Ys = !0;
               break
             }
           }
-          gU.raws.between = this.spacesAndCommentsFromEnd(NU), NU.length ? (gU.raws.afterName = this.spacesAndCommentsFromStart(NU), this.raw(gU, "params", NU), pU && (UU = NU[NU.length - 1], gU.source.end = this.mC(UU[3] || UU[2]), gU.source.end.offset++, this.spaces = gU.raws.between, gU.raws.between = "")) : (gU.raws.afterName = "", gU.params = ""), nU && (gU.nodes = [], this.current = gU)
+          Gs.raws.between = this.spacesAndCommentsFromEnd(rs), rs.length ? (Gs.raws.afterName = this.spacesAndCommentsFromStart(rs), this.raw(Gs, "params", rs), Ys && (ss = rs[rs.length - 1], Gs.source.end = this.JR(ss[3] || ss[2]), Gs.source.end.offset++, this.spaces = Gs.raws.between, Gs.raws.between = "")) : (Gs.raws.afterName = "", Gs.params = ""), Xs && (Gs.nodes = [], this.current = Gs)
         }
-        checkMissedSemicolon(UU) {
-          let uU = this.colon(UU);
-          if (!1 === uU) return;
-          let FU, tU = 0;
-          for (let aU = uU - 1; aU >= 0 && (FU = UU[aU], "space" === FU[0] || (tU += 1, 2 !== tU)); aU--);
-          throw this.input.error("Missed semicolon", "word" === FU[0] ? FU[3] + 1 : FU[2])
+        checkMissedSemicolon(ss) {
+          let ds = this.colon(ss);
+          if (!1 === ds) return;
+          let xs, fs = 0;
+          for (let Bs = ds - 1; Bs >= 0 && (xs = ss[Bs], "space" === xs[0] || (fs += 1, 2 !== fs)); Bs--);
+          throw this.input.error("Missed semicolon", "word" === xs[0] ? xs[3] + 1 : xs[2])
         }
-        colon(UU) {
-          let uU, FU, tU, aU = 0;
-          for (let [gU, pU] of UU.entries()) {
-            if (uU = pU, FU = uU[0], "(" === FU && (aU += 1), ")" === FU && (aU -= 1), 0 === aU && ":" === FU) {
-              if (tU) {
-                if ("word" === tU[0] && "progid" === tU[1]) continue;
-                return gU
+        colon(ss) {
+          let ds, xs, fs, Bs = 0;
+          for (let [Gs, Ys] of ss.entries()) {
+            if (ds = Ys, xs = ds[0], "(" === xs && (Bs += 1), ")" === xs && (Bs -= 1), 0 === Bs && ":" === xs) {
+              if (fs) {
+                if ("word" === fs[0] && "progid" === fs[1]) continue;
+                return Gs
               }
-              this.doubleColon(uU)
+              this.doubleColon(ds)
             }
-            tU = uU
+            fs = ds
           }
           return !1
         }
-        comment(UU) {
-          let uU = new FU;
-          this.init(uU, UU[2]), uU.source.end = this.mC(UU[3] || UU[2]), uU.source.end.offset++;
-          let tU = UU[1].slice(2, -2);
-          if (/^\s*$/.test(tU)) uU.text = "", uU.raws.left = tU, uU.raws.right = "";
+        comment(ss) {
+          let ds = new xs;
+          this.init(ds, ss[2]), ds.source.end = this.JR(ss[3] || ss[2]), ds.source.end.offset++;
+          let fs = ss[1].slice(2, -2);
+          if (/^\s*$/.test(fs)) ds.text = "", ds.raws.left = fs, ds.raws.right = "";
           else {
-            let UU = tU.match(/^(\s*)([^]*\S)(\s*)$/);
-            uU.text = UU[2], uU.raws.left = UU[1], uU.raws.right = UU[3]
+            let ss = fs.match(/^(\s*)([^]*\S)(\s*)$/);
+            ds.text = ss[2], ds.raws.left = ss[1], ds.raws.right = ss[3]
           }
         }
         createTokenizer() {
-          this.tokenizer = uU(this.input)
+          this.tokenizer = ds(this.input)
         }
-        decl(uU, FU) {
-          let tU = new UU;
-          this.init(tU, uU[0][2]);
-          let aU, gU = uU[uU.length - 1];
-          for (";" === gU[0] && (this.semicolon = !0, uU.pop()), tU.source.end = this.mC(gU[3] || gU[2] || function(UU) {
-              for (let uU = UU.length - 1; uU >= 0; uU--) {
-                let FU = UU[uU],
-                  tU = FU[3] || FU[2];
-                if (tU) return tU
+        decl(ds, xs) {
+          let fs = new ss;
+          this.init(fs, ds[0][2]);
+          let Bs, Gs = ds[ds.length - 1];
+          for (";" === Gs[0] && (this.semicolon = !0, ds.pop()), fs.source.end = this.JR(Gs[3] || Gs[2] || function(ss) {
+              for (let ds = ss.length - 1; ds >= 0; ds--) {
+                let xs = ss[ds],
+                  fs = xs[3] || xs[2];
+                if (fs) return fs
               }
-            }(uU)), tU.source.end.offset++;
-            "word" !== uU[0][0];) 1 === uU.length && this.unknownWord(uU), tU.raws.before += uU.shift()[1];
-          for (tU.source.start = this.mC(uU[0][2]), tU.prop = ""; uU.length;) {
-            let UU = uU[0][0];
-            if (":" === UU || "space" === UU || "comment" === UU) break;
-            tU.prop += uU.shift()[1]
+            }(ds)), fs.source.end.offset++;
+            "word" !== ds[0][0];) 1 === ds.length && this.unknownWord(ds), fs.raws.before += ds.shift()[1];
+          for (fs.source.start = this.JR(ds[0][2]), fs.prop = ""; ds.length;) {
+            let ss = ds[0][0];
+            if (":" === ss || "space" === ss || "comment" === ss) break;
+            fs.prop += ds.shift()[1]
           }
-          for (tU.raws.between = ""; uU.length;) {
-            if (aU = uU.shift(), ":" === aU[0]) {
-              tU.raws.between += aU[1];
+          for (fs.raws.between = ""; ds.length;) {
+            if (Bs = ds.shift(), ":" === Bs[0]) {
+              fs.raws.between += Bs[1];
               break
             }
-            "word" === aU[0] && /\w/.test(aU[1]) && this.unknownWord([aU]), tU.raws.between += aU[1]
+            "word" === Bs[0] && /\w/.test(Bs[1]) && this.unknownWord([Bs]), fs.raws.between += Bs[1]
           }
-          "_" !== tU.prop[0] && "*" !== tU.prop[0] || (tU.raws.before += tU.prop[0], tU.prop = tU.prop.slice(1));
-          let pU, nU = [];
-          for (; uU.length && (pU = uU[0][0], "space" === pU || "comment" === pU);) nU.push(uU.shift());
-          this.precheckMissedSemicolon(uU);
-          for (let UU = uU.length - 1; UU >= 0; UU--) {
-            if (aU = uU[UU], "!important" === aU[1].toLowerCase()) {
-              tU.important = !0;
-              let FU = this.stringFrom(uU, UU);
-              FU = this.spacesFromEnd(uU) + FU, " !important" !== FU && (tU.raws.important = FU);
+          "_" !== fs.prop[0] && "*" !== fs.prop[0] || (fs.raws.before += fs.prop[0], fs.prop = fs.prop.slice(1));
+          let Ys, Xs = [];
+          for (; ds.length && (Ys = ds[0][0], "space" === Ys || "comment" === Ys);) Xs.push(ds.shift());
+          this.precheckMissedSemicolon(ds);
+          for (let ss = ds.length - 1; ss >= 0; ss--) {
+            if (Bs = ds[ss], "!important" === Bs[1].toLowerCase()) {
+              fs.important = !0;
+              let xs = this.stringFrom(ds, ss);
+              xs = this.spacesFromEnd(ds) + xs, " !important" !== xs && (fs.raws.important = xs);
               break
             }
-            if ("important" === aU[1].toLowerCase()) {
-              let FU = uU.slice(0),
-                aU = "";
-              for (let uU = UU; uU > 0; uU--) {
-                let UU = FU[uU][0];
-                if (0 === aU.trim().indexOf("!") && "space" !== UU) break;
-                aU = FU.pop()[1] + aU
+            if ("important" === Bs[1].toLowerCase()) {
+              let xs = ds.slice(0),
+                Bs = "";
+              for (let ds = ss; ds > 0; ds--) {
+                let ss = xs[ds][0];
+                if (0 === Bs.trim().indexOf("!") && "space" !== ss) break;
+                Bs = xs.pop()[1] + Bs
               }
-              0 === aU.trim().indexOf("!") && (tU.important = !0, tU.raws.important = aU, uU = FU)
+              0 === Bs.trim().indexOf("!") && (fs.important = !0, fs.raws.important = Bs, ds = xs)
             }
-            if ("space" !== aU[0] && "comment" !== aU[0]) break
+            if ("space" !== Bs[0] && "comment" !== Bs[0]) break
           }
-          uU.some((UU => "space" !== UU[0] && "comment" !== UU[0])) && (tU.raws.between += nU.map((UU => UU[1])).join(""), nU = []), this.raw(tU, "value", nU.concat(uU), FU), tU.value.includes(":") && !FU && this.checkMissedSemicolon(uU)
+          ds.some((ss => "space" !== ss[0] && "comment" !== ss[0])) && (fs.raws.between += Xs.map((ss => ss[1])).join(""), Xs = []), this.raw(fs, "value", Xs.concat(ds), xs), fs.value.includes(":") && !xs && this.checkMissedSemicolon(ds)
         }
-        doubleColon(UU) {
+        doubleColon(ss) {
           throw this.input.error("Double colon", {
-            offset: UU[2]
+            offset: ss[2]
           }, {
-            offset: UU[2] + UU[1].length
+            offset: ss[2] + ss[1].length
           })
         }
-        emptyRule(UU) {
-          let uU = new gU;
-          this.init(uU, UU[2]), uU.selector = "", uU.raws.between = "", this.current = uU
+        emptyRule(ss) {
+          let ds = new Gs;
+          this.init(ds, ss[2]), ds.selector = "", ds.raws.between = "", this.current = ds
         }
-        end(UU) {
-          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.mC(UU[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(UU)
+        end(ss) {
+          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.JR(ss[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(ss)
         }
         endFile() {
-          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.mC(this.tokenizer.position())
+          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.JR(this.tokenizer.position())
         }
-        freeSemicolon(UU) {
-          if (this.spaces += UU[1], this.current.nodes) {
-            let UU = this.current.nodes[this.current.nodes.length - 1];
-            UU && "rule" === UU.type && !UU.raws.ownSemicolon && (UU.raws.ownSemicolon = this.spaces, this.spaces = "")
+        freeSemicolon(ss) {
+          if (this.spaces += ss[1], this.current.nodes) {
+            let ss = this.current.nodes[this.current.nodes.length - 1];
+            ss && "rule" === ss.type && !ss.raws.ownSemicolon && (ss.raws.ownSemicolon = this.spaces, this.spaces = "")
           }
         }
-        mC(UU) {
-          let uU = this.input.fromOffset(UU);
+        JR(ss) {
+          let ds = this.input.fromOffset(ss);
           return {
-            column: uU.col,
-            line: uU.line,
-            offset: UU
+            column: ds.col,
+            line: ds.line,
+            offset: ss
           }
         }
-        init(UU, uU) {
-          this.current.push(UU), UU.source = {
+        init(ss, ds) {
+          this.current.push(ss), ss.source = {
             input: this.input,
-            start: this.mC(uU)
-          }, UU.raws.before = this.spaces, this.spaces = "", "comment" !== UU.type && (this.semicolon = !1)
+            start: this.JR(ds)
+          }, ss.raws.before = this.spaces, this.spaces = "", "comment" !== ss.type && (this.semicolon = !1)
         }
-        other(UU) {
-          let uU = !1,
-            FU = null,
-            tU = !1,
-            aU = null,
-            gU = [],
-            pU = UU[1].startsWith("--"),
-            nU = [],
-            NU = UU;
-          for (; NU;) {
-            if (FU = NU[0], nU.push(NU), "(" === FU || "[" === FU) aU || (aU = NU), gU.push("(" === FU ? ")" : "]");
-            else if (pU && tU && "{" === FU) aU || (aU = NU), gU.push("}");
-            else if (0 === gU.length) {
-              if (";" === FU) {
-                if (tU) return void this.decl(nU, pU);
+        other(ss) {
+          let ds = !1,
+            xs = null,
+            fs = !1,
+            Bs = null,
+            Gs = [],
+            Ys = ss[1].startsWith("--"),
+            Xs = [],
+            rs = ss;
+          for (; rs;) {
+            if (xs = rs[0], Xs.push(rs), "(" === xs || "[" === xs) Bs || (Bs = rs), Gs.push("(" === xs ? ")" : "]");
+            else if (Ys && fs && "{" === xs) Bs || (Bs = rs), Gs.push("}");
+            else if (0 === Gs.length) {
+              if (";" === xs) {
+                if (fs) return void this.decl(Xs, Ys);
                 break
               }
-              if ("{" === FU) return void this.rule(nU);
-              if ("}" === FU) {
-                this.tokenizer.back(nU.pop()), uU = !0;
+              if ("{" === xs) return void this.rule(Xs);
+              if ("}" === xs) {
+                this.tokenizer.back(Xs.pop()), ds = !0;
                 break
               }
-              ":" === FU && (tU = !0)
-            } else FU === gU[gU.length - 1] && (gU.pop(), 0 === gU.length && (aU = null));
-            NU = this.tokenizer.nextToken()
+              ":" === xs && (fs = !0)
+            } else xs === Gs[Gs.length - 1] && (Gs.pop(), 0 === Gs.length && (Bs = null));
+            rs = this.tokenizer.nextToken()
           }
-          if (this.tokenizer.endOfFile() && (uU = !0), gU.length > 0 && this.unclosedBracket(aU), uU && tU) {
-            if (!pU)
-              for (; nU.length && (NU = nU[nU.length - 1][0], "space" === NU || "comment" === NU);) this.tokenizer.back(nU.pop());
-            this.decl(nU, pU)
-          } else this.unknownWord(nU)
+          if (this.tokenizer.endOfFile() && (ds = !0), Gs.length > 0 && this.unclosedBracket(Bs), ds && fs) {
+            if (!Ys)
+              for (; Xs.length && (rs = Xs[Xs.length - 1][0], "space" === rs || "comment" === rs);) this.tokenizer.back(Xs.pop());
+            this.decl(Xs, Ys)
+          } else this.unknownWord(Xs)
         }
         parse() {
-          let UU;
-          for (; !this.tokenizer.endOfFile();) switch (UU = this.tokenizer.nextToken(), UU[0]) {
+          let ss;
+          for (; !this.tokenizer.endOfFile();) switch (ss = this.tokenizer.nextToken(), ss[0]) {
             case "space":
-              this.spaces += UU[1];
+              this.spaces += ss[1];
               break;
             case ";":
-              this.freeSemicolon(UU);
+              this.freeSemicolon(ss);
               break;
             case "}":
-              this.end(UU);
+              this.end(ss);
               break;
             case "comment":
-              this.comment(UU);
+              this.comment(ss);
               break;
             case "at-word":
-              this.atrule(UU);
+              this.atrule(ss);
               break;
             case "{":
-              this.emptyRule(UU);
+              this.emptyRule(ss);
               break;
             default:
-              this.other(UU)
+              this.other(ss)
           }
           this.endFile()
         }
         precheckMissedSemicolon() {}
-        raw(UU, uU, FU, tU) {
-          let aU, gU, nU, NU, dU = FU.length,
-            AU = "",
-            oU = !0;
-          for (let WU = 0; WU < dU; WU += 1) aU = FU[WU], gU = aU[0], "space" !== gU || WU !== dU - 1 || tU ? "comment" === gU ? (NU = FU[WU - 1] ? FU[WU - 1][0] : "empty", nU = FU[WU + 1] ? FU[WU + 1][0] : "empty", pU[NU] || pU[nU] || "," === AU.slice(-1) ? oU = !1 : AU += aU[1]) : AU += aU[1] : oU = !1;
-          if (!oU) {
-            let tU = FU.reduce(((UU, uU) => UU + uU[1]), "");
-            UU.raws[uU] = {
-              raw: tU,
-              value: AU
+        raw(ss, ds, xs, fs) {
+          let Bs, Gs, Xs, rs, Es = xs.length,
+            qs = "",
+            Ns = !0;
+          for (let Ks = 0; Ks < Es; Ks += 1) Bs = xs[Ks], Gs = Bs[0], "space" !== Gs || Ks !== Es - 1 || fs ? "comment" === Gs ? (rs = xs[Ks - 1] ? xs[Ks - 1][0] : "empty", Xs = xs[Ks + 1] ? xs[Ks + 1][0] : "empty", Ys[rs] || Ys[Xs] || "," === qs.slice(-1) ? Ns = !1 : qs += Bs[1]) : qs += Bs[1] : Ns = !1;
+          if (!Ns) {
+            let fs = xs.reduce(((ss, ds) => ss + ds[1]), "");
+            ss.raws[ds] = {
+              raw: fs,
+              value: qs
             }
           }
-          UU[uU] = AU
+          ss[ds] = qs
         }
-        rule(UU) {
-          UU.pop();
-          let uU = new gU;
-          this.init(uU, UU[0][2]), uU.raws.between = this.spacesAndCommentsFromEnd(UU), this.raw(uU, "selector", UU), this.current = uU
+        rule(ss) {
+          ss.pop();
+          let ds = new Gs;
+          this.init(ds, ss[0][2]), ds.raws.between = this.spacesAndCommentsFromEnd(ss), this.raw(ds, "selector", ss), this.current = ds
         }
-        spacesAndCommentsFromEnd(UU) {
-          let uU, FU = "";
-          for (; UU.length && (uU = UU[UU.length - 1][0], "space" === uU || "comment" === uU);) FU = UU.pop()[1] + FU;
-          return FU
+        spacesAndCommentsFromEnd(ss) {
+          let ds, xs = "";
+          for (; ss.length && (ds = ss[ss.length - 1][0], "space" === ds || "comment" === ds);) xs = ss.pop()[1] + xs;
+          return xs
         }
-        spacesAndCommentsFromStart(UU) {
-          let uU, FU = "";
-          for (; UU.length && (uU = UU[0][0], "space" === uU || "comment" === uU);) FU += UU.shift()[1];
-          return FU
+        spacesAndCommentsFromStart(ss) {
+          let ds, xs = "";
+          for (; ss.length && (ds = ss[0][0], "space" === ds || "comment" === ds);) xs += ss.shift()[1];
+          return xs
         }
-        spacesFromEnd(UU) {
-          let uU, FU = "";
-          for (; UU.length && (uU = UU[UU.length - 1][0], "space" === uU);) FU = UU.pop()[1] + FU;
-          return FU
+        spacesFromEnd(ss) {
+          let ds, xs = "";
+          for (; ss.length && (ds = ss[ss.length - 1][0], "space" === ds);) xs = ss.pop()[1] + xs;
+          return xs
         }
-        stringFrom(UU, uU) {
-          let FU = "";
-          for (let tU = uU; tU < UU.length; tU++) FU += UU[tU][1];
-          return UU.splice(uU, UU.length - uU), FU
+        stringFrom(ss, ds) {
+          let xs = "";
+          for (let fs = ds; fs < ss.length; fs++) xs += ss[fs][1];
+          return ss.splice(ds, ss.length - ds), xs
         }
         unclosedBlock() {
-          let UU = this.current.source.start;
-          throw this.input.error("Unclosed block", UU.line, UU.column)
+          let ss = this.current.source.start;
+          throw this.input.error("Unclosed block", ss.line, ss.column)
         }
-        unclosedBracket(UU) {
+        unclosedBracket(ss) {
           throw this.input.error("Unclosed bracket", {
-            offset: UU[2]
+            offset: ss[2]
           }, {
-            offset: UU[2] + 1
+            offset: ss[2] + 1
           })
         }
-        unexpectedClose(UU) {
+        unexpectedClose(ss) {
           throw this.input.error("Unexpected }", {
-            offset: UU[2]
+            offset: ss[2]
           }, {
-            offset: UU[2] + 1
+            offset: ss[2] + 1
           })
         }
-        unknownWord(UU) {
+        unknownWord(ss) {
           throw this.input.error("Unknown word", {
-            offset: UU[0][2]
+            offset: ss[0][2]
           }, {
-            offset: UU[0][2] + UU[0][1].length
+            offset: ss[0][2] + ss[0][1].length
           })
         }
-        unnamedAtrule(UU, uU) {
+        unnamedAtrule(ss, ds) {
           throw this.input.error("At-rule without name", {
-            offset: uU[2]
+            offset: ds[2]
           }, {
-            offset: uU[2] + uU[1].length
+            offset: ds[2] + ds[1].length
           })
         }
       }
     }
 
-    function lF() {
-      if (oF) return AF;
-      oF = 1;
-      let UU = jF(),
-        uU = fF(),
-        FU = JF();
+    function nd() {
+      if (Nd) return qd;
+      Nd = 1;
+      let ss = Cd(),
+        ds = Pd(),
+        xs = Td();
 
-      function tU(UU, tU) {
-        let aU = new FU(UU, tU),
-          gU = new uU(aU);
+      function fs(ss, fs) {
+        let Bs = new xs(ss, fs),
+          Gs = new ds(Bs);
         try {
-          gU.parse()
-        } catch (pU) {
-          throw pU
+          Gs.parse()
+        } catch (Ys) {
+          throw Ys
         }
-        return gU.root
+        return Gs.root
       }
-      return AF = tU, tU.default = tU, UU.registerParse(tU), AF
+      return qd = fs, fs.default = fs, ss.registerParse(fs), qd
     }
 
-    function OF() {
-      if (KF) return WF;
-      KF = 1;
+    function Md() {
+      if (wd) return Kd;
+      wd = 1;
       let {
-        isClean: UU,
-        my: uU
-      } = GF(), FU = SF(), tU = hF(), aU = jF(), gU = QF(), pU = (rF(), kF()), nU = lF(), NU = MF();
-      const dU = {
+        isClean: ss,
+        my: ds
+      } = Sd(), xs = yd(), fs = Wd(), Bs = Cd(), Gs = Ad(), Ys = (zd(), od()), Xs = nd(), rs = Id();
+      const Es = {
           atrule: "AtRule",
           comment: "Comment",
           decl: "Declaration",
@@ -2777,7 +2778,7 @@ export const modules = {
           root: "Root",
           rule: "Rule"
         },
-        AU = {
+        qs = {
           AtRule: !0,
           AtRuleExit: !0,
           Comment: !0,
@@ -2795,240 +2796,240 @@ export const modules = {
           Rule: !0,
           RuleExit: !0
         },
-        oU = {
+        Ns = {
           Once: !0,
           postcssPlugin: !0,
           prepare: !0
         };
 
-      function WU(UU) {
-        return "object" === typeof UU && "function" === typeof UU.then
+      function Ks(ss) {
+        return "object" === typeof ss && "function" === typeof ss.then
       }
 
-      function KU(UU) {
-        let uU = !1,
-          FU = dU[UU.type];
-        return "decl" === UU.type ? uU = UU.prop.toLowerCase() : "atrule" === UU.type && (uU = UU.name.toLowerCase()), uU && UU.append ? [FU, FU + "-" + uU, 0, FU + "Exit", FU + "Exit-" + uU] : uU ? [FU, FU + "-" + uU, FU + "Exit", FU + "Exit-" + uU] : UU.append ? [FU, 0, FU + "Exit"] : [FU, FU + "Exit"]
+      function ws(ss) {
+        let ds = !1,
+          xs = Es[ss.type];
+        return "decl" === ss.type ? ds = ss.prop.toLowerCase() : "atrule" === ss.type && (ds = ss.name.toLowerCase()), ds && ss.append ? [xs, xs + "-" + ds, 0, xs + "Exit", xs + "Exit-" + ds] : ds ? [xs, xs + "-" + ds, xs + "Exit", xs + "Exit-" + ds] : ss.append ? [xs, 0, xs + "Exit"] : [xs, xs + "Exit"]
       }
 
-      function xU(UU) {
-        let uU;
-        return uU = "document" === UU.type ? ["Document", 0, "DocumentExit"] : "root" === UU.type ? ["Root", 0, "RootExit"] : KU(UU), {
+      function Ls(ss) {
+        let ds;
+        return ds = "document" === ss.type ? ["Document", 0, "DocumentExit"] : "root" === ss.type ? ["Root", 0, "RootExit"] : ws(ss), {
           eventIndex: 0,
-          events: uU,
+          events: ds,
           iterator: 0,
-          node: UU,
+          node: ss,
           visitorIndex: 0,
           visitors: []
         }
       }
 
-      function LU(uU) {
-        return uU[UU] = !1, uU.nodes && uU.nodes.forEach((UU => LU(UU))), uU
+      function Vs(ds) {
+        return ds[ss] = !1, ds.nodes && ds.nodes.forEach((ss => Vs(ss))), ds
       }
-      let eU = {};
-      class bU {
-        constructor(UU, FU, tU) {
-          let gU;
-          if (this.stringified = !1, this.processed = !1, "object" !== typeof FU || null === FU || "root" !== FU.type && "document" !== FU.type)
-            if (FU instanceof bU || FU instanceof pU) gU = LU(FU.root), FU.map && ("undefined" === typeof tU.map && (tU.map = {}), tU.map.inline || (tU.map.inline = !1), tU.map.prev = FU.map);
+      let Fs = {};
+      class is {
+        constructor(ss, xs, fs) {
+          let Gs;
+          if (this.stringified = !1, this.processed = !1, "object" !== typeof xs || null === xs || "root" !== xs.type && "document" !== xs.type)
+            if (xs instanceof is || xs instanceof Ys) Gs = Vs(xs.root), xs.map && ("undefined" === typeof fs.map && (fs.map = {}), fs.map.inline || (fs.map.inline = !1), fs.map.prev = xs.map);
             else {
-              let UU = nU;
-              tU.syntax && (UU = tU.syntax.parse), tU.parser && (UU = tU.parser), UU.parse && (UU = UU.parse);
+              let ss = Xs;
+              fs.syntax && (ss = fs.syntax.parse), fs.parser && (ss = fs.parser), ss.parse && (ss = ss.parse);
               try {
-                gU = UU(FU, tU)
-              } catch (NU) {
-                this.processed = !0, this.error = NU
+                Gs = ss(xs, fs)
+              } catch (rs) {
+                this.processed = !0, this.error = rs
               }
-              gU && !gU[uU] && aU.rebuild(gU)
+              Gs && !Gs[ds] && Bs.rebuild(Gs)
             }
-          else gU = LU(FU);
-          this.result = new pU(UU, gU, tU), this.helpers = {
-            ...eU,
-            postcss: eU,
+          else Gs = Vs(xs);
+          this.result = new Ys(ss, Gs, fs), this.helpers = {
+            ...Fs,
+            postcss: Fs,
             result: this.result
-          }, this.plugins = this.processor.plugins.map((UU => "object" === typeof UU && UU.prepare ? {
-            ...UU,
-            ...UU.prepare(this.result)
-          } : UU))
+          }, this.plugins = this.processor.plugins.map((ss => "object" === typeof ss && ss.prepare ? {
+            ...ss,
+            ...ss.prepare(this.result)
+          } : ss))
         }
         async () {
           return this.error ? Promise.reject(this.error) : this.processed ? Promise.resolve(this.result) : (this.processing || (this.processing = this.runAsync()), this.processing)
-        } catch (UU) {
-          return this.async().catch(UU)
-        } finally(UU) {
-          return this.async().then(UU, UU)
+        } catch (ss) {
+          return this.async().catch(ss)
+        } finally(ss) {
+          return this.async().then(ss, ss)
         }
         getAsyncError() {
           throw new Error("Use process(css).then(cb) to work with async plugins")
         }
-        handleError(UU, uU) {
-          let FU = this.result.lastPlugin;
+        handleError(ss, ds) {
+          let xs = this.result.lastPlugin;
           try {
-            uU && uU.addToError(UU), this.error = UU, "CssSyntaxError" !== UU.name || UU.plugin ? FU.postcssVersion : (UU.plugin = FU.postcssPlugin, UU.setMessage())
-          } catch (tU) {
-            console && console.error && console.error(tU)
+            ds && ds.addToError(ss), this.error = ss, "CssSyntaxError" !== ss.name || ss.plugin ? xs.postcssVersion : (ss.plugin = xs.postcssPlugin, ss.setMessage())
+          } catch (fs) {
+            console && console.error && console.error(fs)
           }
-          return UU
+          return ss
         }
         prepareVisitors() {
           this.listeners = {};
-          let UU = (UU, uU, FU) => {
-            this.listeners[uU] || (this.listeners[uU] = []), this.listeners[uU].push([UU, FU])
+          let ss = (ss, ds, xs) => {
+            this.listeners[ds] || (this.listeners[ds] = []), this.listeners[ds].push([ss, xs])
           };
-          for (let uU of this.plugins)
-            if ("object" === typeof uU)
-              for (let FU in uU) {
-                if (!AU[FU] && /^[A-Z]/.test(FU)) throw new Error(`Unknown event ${FU} in ${uU.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
-                if (!oU[FU])
-                  if ("object" === typeof uU[FU])
-                    for (let tU in uU[FU]) UU(uU, "*" === tU ? FU : FU + "-" + tU.toLowerCase(), uU[FU][tU]);
-                  else "function" === typeof uU[FU] && UU(uU, FU, uU[FU])
+          for (let ds of this.plugins)
+            if ("object" === typeof ds)
+              for (let xs in ds) {
+                if (!qs[xs] && /^[A-Z]/.test(xs)) throw new Error(`Unknown event ${xs} in ${ds.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
+                if (!Ns[xs])
+                  if ("object" === typeof ds[xs])
+                    for (let fs in ds[xs]) ss(ds, "*" === fs ? xs : xs + "-" + fs.toLowerCase(), ds[xs][fs]);
+                  else "function" === typeof ds[xs] && ss(ds, xs, ds[xs])
               }
           this.hasListener = Object.keys(this.listeners).length > 0
         }
         async runAsync() {
           this.plugin = 0;
-          for (let UU = 0; UU < this.plugins.length; UU++) {
-            let FU = this.plugins[UU],
-              tU = this.runOnRoot(FU);
-            if (WU(tU)) try {
-              await tU
-            } catch (uU) {
-              throw this.handleError(uU)
+          for (let ss = 0; ss < this.plugins.length; ss++) {
+            let xs = this.plugins[ss],
+              fs = this.runOnRoot(xs);
+            if (Ks(fs)) try {
+              await fs
+            } catch (ds) {
+              throw this.handleError(ds)
             }
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let uU = this.result.root;
-            for (; !uU[UU];) {
-              uU[UU] = !0;
-              let tU = [xU(uU)];
-              for (; tU.length > 0;) {
-                let UU = this.visitTick(tU);
-                if (WU(UU)) try {
-                  await UU
-                } catch (FU) {
-                  let UU = tU[tU.length - 1].node;
-                  throw this.handleError(FU, UU)
+            let ds = this.result.root;
+            for (; !ds[ss];) {
+              ds[ss] = !0;
+              let fs = [Ls(ds)];
+              for (; fs.length > 0;) {
+                let ss = this.visitTick(fs);
+                if (Ks(ss)) try {
+                  await ss
+                } catch (xs) {
+                  let ss = fs[fs.length - 1].node;
+                  throw this.handleError(xs, ss)
                 }
               }
             }
             if (this.listeners.OnceExit)
-              for (let [UU, tU] of this.listeners.OnceExit) {
-                this.result.lastPlugin = UU;
+              for (let [ss, fs] of this.listeners.OnceExit) {
+                this.result.lastPlugin = ss;
                 try {
-                  if ("document" === uU.type) {
-                    let UU = uU.nodes.map((UU => tU(UU, this.helpers)));
-                    await Promise.all(UU)
-                  } else await tU(uU, this.helpers)
-                } catch (FU) {
-                  throw this.handleError(FU)
+                  if ("document" === ds.type) {
+                    let ss = ds.nodes.map((ss => fs(ss, this.helpers)));
+                    await Promise.all(ss)
+                  } else await fs(ds, this.helpers)
+                } catch (xs) {
+                  throw this.handleError(xs)
                 }
               }
           }
           return this.processed = !0, this.stringify()
         }
-        runOnRoot(UU) {
-          this.result.lastPlugin = UU;
+        runOnRoot(ss) {
+          this.result.lastPlugin = ss;
           try {
-            if ("object" === typeof UU && UU.Once) {
+            if ("object" === typeof ss && ss.Once) {
               if ("document" === this.result.root.type) {
-                let uU = this.result.root.nodes.map((uU => UU.Once(uU, this.helpers)));
-                return WU(uU[0]) ? Promise.all(uU) : uU
+                let ds = this.result.root.nodes.map((ds => ss.Once(ds, this.helpers)));
+                return Ks(ds[0]) ? Promise.all(ds) : ds
               }
-              return UU.Once(this.result.root, this.helpers)
+              return ss.Once(this.result.root, this.helpers)
             }
-            if ("function" === typeof UU) return UU(this.result.root, this.result)
-          } catch (uU) {
-            throw this.handleError(uU)
+            if ("function" === typeof ss) return ss(this.result.root, this.result)
+          } catch (ds) {
+            throw this.handleError(ds)
           }
         }
         stringify() {
           if (this.error) throw this.error;
           if (this.stringified) return this.result;
           this.stringified = !0, this.sync();
-          let UU = this.result.opts,
-            uU = tU;
-          UU.syntax && (uU = UU.syntax.stringify), UU.stringifier && (uU = UU.stringifier), uU.stringify && (uU = uU.stringify);
-          let aU = new FU(uU, this.result.root, this.result.opts).generate();
-          return this.result.css = aU[0], this.result.map = aU[1], this.result
+          let ss = this.result.opts,
+            ds = fs;
+          ss.syntax && (ds = ss.syntax.stringify), ss.stringifier && (ds = ss.stringifier), ds.stringify && (ds = ds.stringify);
+          let Bs = new xs(ds, this.result.root, this.result.opts).generate();
+          return this.result.css = Bs[0], this.result.map = Bs[1], this.result
         }
         sync() {
           if (this.error) throw this.error;
           if (this.processed) return this.result;
           if (this.processed = !0, this.processing) throw this.getAsyncError();
-          for (let UU of this.plugins) {
-            if (WU(this.runOnRoot(UU))) throw this.getAsyncError()
+          for (let ss of this.plugins) {
+            if (Ks(this.runOnRoot(ss))) throw this.getAsyncError()
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let uU = this.result.root;
-            for (; !uU[UU];) uU[UU] = !0, this.walkSync(uU);
+            let ds = this.result.root;
+            for (; !ds[ss];) ds[ss] = !0, this.walkSync(ds);
             if (this.listeners.OnceExit)
-              if ("document" === uU.type)
-                for (let UU of uU.nodes) this.visitSync(this.listeners.OnceExit, UU);
-              else this.visitSync(this.listeners.OnceExit, uU)
+              if ("document" === ds.type)
+                for (let ss of ds.nodes) this.visitSync(this.listeners.OnceExit, ss);
+              else this.visitSync(this.listeners.OnceExit, ds)
           }
           return this.result
         }
-        then(UU, uU) {
-          return this.async().then(UU, uU)
+        then(ss, ds) {
+          return this.async().then(ss, ds)
         }
         toString() {
           return this.css
         }
-        visitSync(UU, uU) {
-          for (let [tU, aU] of UU) {
-            let UU;
-            this.result.lastPlugin = tU;
+        visitSync(ss, ds) {
+          for (let [fs, Bs] of ss) {
+            let ss;
+            this.result.lastPlugin = fs;
             try {
-              UU = aU(uU, this.helpers)
-            } catch (FU) {
-              throw this.handleError(FU, uU.proxyOf)
+              ss = Bs(ds, this.helpers)
+            } catch (xs) {
+              throw this.handleError(xs, ds.proxyOf)
             }
-            if ("root" !== uU.type && "document" !== uU.type && !uU.parent) return !0;
-            if (WU(UU)) throw this.getAsyncError()
+            if ("root" !== ds.type && "document" !== ds.type && !ds.parent) return !0;
+            if (Ks(ss)) throw this.getAsyncError()
           }
         }
-        visitTick(uU) {
-          let FU = uU[uU.length - 1],
+        visitTick(ds) {
+          let xs = ds[ds.length - 1],
             {
-              node: tU,
-              visitors: aU
-            } = FU;
-          if ("root" !== tU.type && "document" !== tU.type && !tU.parent) return void uU.pop();
-          if (aU.length > 0 && FU.visitorIndex < aU.length) {
-            let [UU, uU] = aU[FU.visitorIndex];
-            FU.visitorIndex += 1, FU.visitorIndex === aU.length && (FU.visitors = [], FU.visitorIndex = 0), this.result.lastPlugin = UU;
+              node: fs,
+              visitors: Bs
+            } = xs;
+          if ("root" !== fs.type && "document" !== fs.type && !fs.parent) return void ds.pop();
+          if (Bs.length > 0 && xs.visitorIndex < Bs.length) {
+            let [ss, ds] = Bs[xs.visitorIndex];
+            xs.visitorIndex += 1, xs.visitorIndex === Bs.length && (xs.visitors = [], xs.visitorIndex = 0), this.result.lastPlugin = ss;
             try {
-              return uU(tU.toProxy(), this.helpers)
-            } catch (pU) {
-              throw this.handleError(pU, tU)
+              return ds(fs.toProxy(), this.helpers)
+            } catch (Ys) {
+              throw this.handleError(Ys, fs)
             }
           }
-          if (0 !== FU.iterator) {
-            let aU, gU = FU.iterator;
-            for (; aU = tU.nodes[tU.indexes[gU]];)
-              if (tU.indexes[gU] += 1, !aU[UU]) return aU[UU] = !0, void uU.push(xU(aU));
-            FU.iterator = 0, delete tU.indexes[gU]
+          if (0 !== xs.iterator) {
+            let Bs, Gs = xs.iterator;
+            for (; Bs = fs.nodes[fs.indexes[Gs]];)
+              if (fs.indexes[Gs] += 1, !Bs[ss]) return Bs[ss] = !0, void ds.push(Ls(Bs));
+            xs.iterator = 0, delete fs.indexes[Gs]
           }
-          let gU = FU.events;
-          for (; FU.eventIndex < gU.length;) {
-            let uU = gU[FU.eventIndex];
-            if (FU.eventIndex += 1, 0 === uU) return void(tU.nodes && tU.nodes.length && (tU[UU] = !0, FU.iterator = tU.getIterator()));
-            if (this.listeners[uU]) return void(FU.visitors = this.listeners[uU])
+          let Gs = xs.events;
+          for (; xs.eventIndex < Gs.length;) {
+            let ds = Gs[xs.eventIndex];
+            if (xs.eventIndex += 1, 0 === ds) return void(fs.nodes && fs.nodes.length && (fs[ss] = !0, xs.iterator = fs.getIterator()));
+            if (this.listeners[ds]) return void(xs.visitors = this.listeners[ds])
           }
-          uU.pop()
+          ds.pop()
         }
-        walkSync(uU) {
-          uU[UU] = !0;
-          let FU = KU(uU);
-          for (let tU of FU)
-            if (0 === tU) uU.nodes && uU.each((uU => {
-              uU[UU] || this.walkSync(uU)
+        walkSync(ds) {
+          ds[ss] = !0;
+          let xs = ws(ds);
+          for (let fs of xs)
+            if (0 === fs) ds.nodes && ds.each((ds => {
+              ds[ss] || this.walkSync(ds)
             }));
             else {
-              let UU = this.listeners[tU];
-              if (UU && this.visitSync(UU, uU.toProxy())) return
+              let ss = this.listeners[fs];
+              if (ss && this.visitSync(ss, ds.toProxy())) return
             }
         }
         warnings() {
@@ -3059,50 +3060,50 @@ export const modules = {
           return "LazyResult"
         }
       }
-      return bU.registerPostcss = UU => {
-        eU = UU
-      }, WF = bU, bU.default = bU, NU.registerLazyResult(bU), gU.registerLazyResult(bU), WF
+      return is.registerPostcss = ss => {
+        Fs = ss
+      }, Kd = is, is.default = is, rs.registerLazyResult(is), Gs.registerLazyResult(is), Kd
     }
 
-    function TF() {
-      if (bF) return eF;
-      bF = 1;
-      let UU = function() {
-          if (LF) return xF;
-          LF = 1;
-          let UU = SF(),
-            uU = hF(),
-            FU = (rF(), lF());
-          const tU = kF();
-          class aU {
-            constructor(FU, aU, gU) {
-              let pU;
-              aU = aU.toString(), this.stringified = !1, this._processor = FU, this._css = aU, this._opts = gU, this._map = void 0;
-              let nU = uU;
-              this.result = new tU(this._processor, pU, this._opts), this.result.css = aU;
-              let NU = this;
+    function td() {
+      if (Od) return Fd;
+      Od = 1;
+      let ss = function() {
+          if (Vd) return Ld;
+          Vd = 1;
+          let ss = yd(),
+            ds = Wd(),
+            xs = (zd(), nd());
+          const fs = od();
+          class Bs {
+            constructor(xs, Bs, Gs) {
+              let Ys;
+              Bs = Bs.toString(), this.stringified = !1, this._processor = xs, this._css = Bs, this._opts = Gs, this._map = void 0;
+              let Xs = ds;
+              this.result = new fs(this._processor, Ys, this._opts), this.result.css = Bs;
+              let rs = this;
               Object.defineProperty(this.result, "root", {
-                get: () => NU.root
+                get: () => rs.root
               });
-              let dU = new UU(nU, pU, this._opts, aU);
-              if (dU.isMap()) {
-                let [UU, uU] = dU.generate();
-                UU && (this.result.css = UU), uU && (this.result.map = uU)
-              } else dU.clearAnnotation(), this.result.css = dU.css
+              let Es = new ss(Xs, Ys, this._opts, Bs);
+              if (Es.isMap()) {
+                let [ss, ds] = Es.generate();
+                ss && (this.result.css = ss), ds && (this.result.map = ds)
+              } else Es.clearAnnotation(), this.result.css = Es.css
             }
             async () {
               return this.error ? Promise.reject(this.error) : Promise.resolve(this.result)
-            } catch (UU) {
-              return this.async().catch(UU)
-            } finally(UU) {
-              return this.async().then(UU, UU)
+            } catch (ss) {
+              return this.async().catch(ss)
+            } finally(ss) {
+              return this.async().then(ss, ss)
             }
             sync() {
               if (this.error) throw this.error;
               return this.result
             }
-            then(UU, uU) {
-              return this.async().then(UU, uU)
+            then(ss, ds) {
+              return this.async().then(ss, ds)
             }
             toString() {
               return this._css
@@ -3130,126 +3131,126 @@ export const modules = {
             }
             get root() {
               if (this._root) return this._root;
-              let UU, uU = FU;
+              let ss, ds = xs;
               try {
-                UU = uU(this._css, this._opts)
-              } catch (tU) {
-                this.error = tU
+                ss = ds(this._css, this._opts)
+              } catch (fs) {
+                this.error = fs
               }
               if (this.error) throw this.error;
-              return this._root = UU, UU
+              return this._root = ss, ss
             }
             get[Symbol.toStringTag]() {
               return "NoWorkResult"
             }
           }
-          return xF = aU, aU.default = aU, xF
+          return Ld = Bs, Bs.default = Bs, Ld
         }(),
-        uU = OF(),
-        FU = QF(),
-        tU = MF();
-      class aU {
+        ds = Md(),
+        xs = Ad(),
+        fs = Id();
+      class Bs {
         constructor() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-          this.version = "8.4.38", this.plugins = this.normalize(UU)
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+          this.version = "8.4.38", this.plugins = this.normalize(ss)
         }
-        normalize(UU) {
-          let uU = [];
-          for (let FU of UU)
-            if (!0 === FU.postcss ? FU = FU() : FU.postcss && (FU = FU.postcss), "object" === typeof FU && Array.isArray(FU.plugins)) uU = uU.concat(FU.plugins);
-            else if ("object" === typeof FU && FU.postcssPlugin) uU.push(FU);
-          else if ("function" === typeof FU) uU.push(FU);
+        normalize(ss) {
+          let ds = [];
+          for (let xs of ss)
+            if (!0 === xs.postcss ? xs = xs() : xs.postcss && (xs = xs.postcss), "object" === typeof xs && Array.isArray(xs.plugins)) ds = ds.concat(xs.plugins);
+            else if ("object" === typeof xs && xs.postcssPlugin) ds.push(xs);
+          else if ("function" === typeof xs) ds.push(xs);
           else {
-            if ("object" !== typeof FU || !FU.parse && !FU.stringify) throw new Error(FU + " is not a PostCSS plugin")
+            if ("object" !== typeof xs || !xs.parse && !xs.stringify) throw new Error(xs + " is not a PostCSS plugin")
           }
-          return uU
+          return ds
         }
-        process(FU) {
-          let tU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return this.plugins.length || tU.parser || tU.stringifier || tU.syntax ? new uU(this, FU, tU) : new UU(this, FU, tU)
+        process(xs) {
+          let fs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return this.plugins.length || fs.parser || fs.stringifier || fs.syntax ? new ds(this, xs, fs) : new ss(this, xs, fs)
         }
-        use(UU) {
-          return this.plugins = this.plugins.concat(this.normalize([UU])), this
+        use(ss) {
+          return this.plugins = this.plugins.concat(this.normalize([ss])), this
         }
       }
-      return eF = aU, aU.default = aU, tU.registerProcessor(aU), FU.registerProcessor(aU), eF
+      return Fd = Bs, Bs.default = Bs, fs.registerProcessor(Bs), xs.registerProcessor(Bs), Fd
     }
-    const HF = Wu(function() {
-      if (iF) return vF;
-      iF = 1;
-      let UU = vu(),
-        uU = yF(),
-        FU = OF(),
-        tU = jF(),
-        aU = TF(),
-        gU = hF(),
-        pU = function() {
-          if (CF) return qF;
-          CF = 1;
-          let UU = yF(),
-            uU = zF(),
-            FU = ZF(),
-            tU = BF(),
-            aU = JF(),
-            gU = MF(),
-            pU = RF();
+    const hd = Kj(function() {
+      if (ed) return gd;
+      ed = 1;
+      let ss = uj(),
+        ds = Hd(),
+        xs = Md(),
+        fs = Cd(),
+        Bs = td(),
+        Gs = Wd(),
+        Ys = function() {
+          if (ud) return pd;
+          ud = 1;
+          let ss = Hd(),
+            ds = Ud(),
+            xs = Zd(),
+            fs = md(),
+            Bs = Td(),
+            Gs = Id(),
+            Ys = kd();
 
-          function nU(NU, dU) {
-            if (Array.isArray(NU)) return NU.map((UU => nU(UU)));
+          function Xs(rs, Es) {
+            if (Array.isArray(rs)) return rs.map((ss => Xs(ss)));
             let {
-              inputs: AU,
-              ...oU
-            } = NU;
-            if (AU) {
-              dU = [];
-              for (let UU of AU) {
-                let FU = {
-                  ...UU,
-                  __proto__: aU.prototype
+              inputs: qs,
+              ...Ns
+            } = rs;
+            if (qs) {
+              Es = [];
+              for (let ss of qs) {
+                let xs = {
+                  ...ss,
+                  __proto__: Bs.prototype
                 };
-                FU.map && (FU.map = {
-                  ...FU.map,
-                  __proto__: uU.prototype
-                }), dU.push(FU)
+                xs.map && (xs.map = {
+                  ...xs.map,
+                  __proto__: ds.prototype
+                }), Es.push(xs)
               }
             }
-            if (oU.nodes && (oU.nodes = NU.nodes.map((UU => nU(UU, dU)))), oU.source) {
+            if (Ns.nodes && (Ns.nodes = rs.nodes.map((ss => Xs(ss, Es)))), Ns.source) {
               let {
-                inputId: UU,
-                ...uU
-              } = oU.source;
-              oU.source = uU, null != UU && (oU.source.input = dU[UU])
+                inputId: ss,
+                ...ds
+              } = Ns.source;
+              Ns.source = ds, null != ss && (Ns.source.input = Es[ss])
             }
-            if ("root" === oU.type) return new gU(oU);
-            if ("decl" === oU.type) return new UU(oU);
-            if ("rule" === oU.type) return new pU(oU);
-            if ("comment" === oU.type) return new FU(oU);
-            if ("atrule" === oU.type) return new tU(oU);
-            throw new Error("Unknown node type: " + NU.type)
+            if ("root" === Ns.type) return new Gs(Ns);
+            if ("decl" === Ns.type) return new ss(Ns);
+            if ("rule" === Ns.type) return new Ys(Ns);
+            if ("comment" === Ns.type) return new xs(Ns);
+            if ("atrule" === Ns.type) return new fs(Ns);
+            throw new Error("Unknown node type: " + rs.type)
           }
-          return qF = nU, nU.default = nU, qF
+          return pd = Xs, Xs.default = Xs, pd
         }(),
-        nU = QF(),
-        NU = IF(),
-        dU = ZF(),
-        AU = BF(),
-        oU = kF(),
-        WU = JF(),
-        KU = lF(),
-        xU = XF(),
-        LU = RF(),
-        eU = MF(),
-        bU = EF();
+        Xs = Ad(),
+        rs = ld(),
+        Es = Zd(),
+        qs = md(),
+        Ns = od(),
+        Ks = Td(),
+        ws = nd(),
+        Ls = Qd(),
+        Vs = kd(),
+        Fs = Id(),
+        is = cd();
 
-      function qU() {
-        for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-        return 1 === uU.length && Array.isArray(uU[0]) && (uU = uU[0]), new aU(uU)
+      function Os() {
+        for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+        return 1 === ds.length && Array.isArray(ds[0]) && (ds = ds[0]), new Bs(ds)
       }
-      return qU.plugin = function(UU, uU) {
-        let FU, tU = !1;
+      return Os.plugin = function(ss, ds) {
+        let xs, fs = !1;
 
-        function gU() {
-          console && console.warn && !tU && (tU = !0, console.warn(UU + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
+        function Gs() {
+          console && console.warn && !fs && (fs = !0, console.warn(ss + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
             NODE_ENV: "production",
             PUBLIC_URL: "",
             WDS_SOCKET_HOST: void 0,
@@ -3265,19 +3266,19 @@ export const modules = {
             WDS_SOCKET_PORT: void 0,
             FAST_REFRESH: !0,
             REACT_APP_DEV_URLS: "false"
-          }.LANG.startsWith("cn") && console.warn(UU + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
-          let FU = uU(...arguments);
-          return FU.postcssPlugin = UU, FU.postcssVersion = (new aU).version, FU
+          }.LANG.startsWith("cn") && console.warn(ss + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
+          let xs = ds(...arguments);
+          return xs.postcssPlugin = ss, xs.postcssVersion = (new Bs).version, xs
         }
-        return Object.defineProperty(gU, "postcss", {
-          get: () => (FU || (FU = gU()), FU)
-        }), gU.process = function(UU, uU, FU) {
-          return qU([gU(FU)]).process(UU, uU)
-        }, gU
-      }, qU.stringify = gU, qU.parse = KU, qU.fromJSON = pU, qU.list = xU, qU.comment = UU => new dU(UU), qU.atRule = UU => new AU(UU), qU.decl = UU => new uU(UU), qU.rule = UU => new LU(UU), qU.root = UU => new eU(UU), qU.document = UU => new nU(UU), qU.CssSyntaxError = UU, qU.Declaration = uU, qU.bD = tU, qU.Processor = aU, qU.Document = nU, qU.Comment = dU, qU.Warning = NU, qU.AtRule = AU, qU.Result = oU, qU.Input = WU, qU.Rule = LU, qU.Root = eU, qU.Node = bU, FU.registerPostcss(qU), vF = qU, qU.default = qU, vF
+        return Object.defineProperty(Gs, "postcss", {
+          get: () => (xs || (xs = Gs()), xs)
+        }), Gs.process = function(ss, ds, xs) {
+          return Os([Gs(xs)]).process(ss, ds)
+        }, Gs
+      }, Os.stringify = Gs, Os.parse = ws, Os.fromJSON = Ys, Os.list = Ls, Os.comment = ss => new Es(ss), Os.atRule = ss => new qs(ss), Os.decl = ss => new ds(ss), Os.rule = ss => new Vs(ss), Os.root = ss => new Fs(ss), Os.document = ss => new Xs(ss), Os.CssSyntaxError = ss, Os.Declaration = ds, Os.o_ = fs, Os.Processor = Bs, Os.Document = Xs, Os.Comment = Es, Os.Warning = rs, Os.AtRule = qs, Os.Result = Ns, Os.Input = Ks, Os.Rule = Vs, Os.Root = Fs, Os.Node = is, xs.registerPostcss(Os), gd = Os, Os.default = Os, gd
     }());
-    HF.stringify, HF.fromJSON, HF.plugin, HF.parse, HF.list, HF.document, HF.comment, HF.atRule, HF.rule, HF.decl, HF.root, HF.CssSyntaxError, HF.Declaration, HF.bD, HF.Processor, HF.Document, HF.Comment, HF.Warning, HF.AtRule, HF.Result, HF.Input, HF.Rule, HF.Root, HF.Node;
-    const mF = {
+    hd.stringify, hd.fromJSON, hd.plugin, hd.parse, hd.list, hd.document, hd.comment, hd.atRule, hd.rule, hd.decl, hd.root, hd.CssSyntaxError, hd.Declaration, hd.o_, hd.Processor, hd.Document, hd.Comment, hd.Warning, hd.AtRule, hd.Result, hd.Input, hd.Rule, hd.Root, hd.Node;
+    const Dd = {
       script: "noscript",
       altglyph: "altGlyph",
       altglyphdef: "altGlyphDef",
@@ -3317,435 +3318,435 @@ export const modules = {
       radialgradient: "radialGradient"
     };
 
-    function wF(UU, uU) {
-      const FU = null == uU ? void 0 : uU.stylesWithHoverClass.get(UU);
-      if (FU) return FU;
-      let tU = UU;
+    function sx(ss, ds) {
+      const xs = null == ds ? void 0 : ds.stylesWithHoverClass.get(ss);
+      if (xs) return xs;
+      let fs = ss;
       try {
-        tU = HF([Au, ou]).process(UU).css
-      } catch (aU) {
-        console.warn("Failed to adapt css for replay", aU)
+        fs = hd([qj, Nj]).process(ss).css
+      } catch (Bs) {
+        console.warn("Failed to adapt css for replay", Bs)
       }
-      return null == uU || uU.stylesWithHoverClass.set(UU, tU), tU
+      return null == ds || ds.stylesWithHoverClass.set(ss, fs), fs
     }
 
-    function YF() {
+    function jx() {
       return {
         stylesWithHoverClass: new Map
       }
     }
-    const VF = "rrweb-snapshot.createSandboxedIframe() requires root to be connected to a document before creating a sandboxed iframe.",
-      DF = new WeakSet;
+    const dx = "rrweb-snapshot.createSandboxedIframe() requires root to be connected to a document before creating a sandboxed iframe.",
+      xx = new WeakSet;
 
-    function Ut(UU) {
-      if (UU.UNSAFE_allowUnprotectedRebuild) return;
-      const uU = UU.doc.defaultView;
-      if (uU && (!DF.has(UU.doc) || ! function(UU) {
-          if (!UU || "IFRAME" !== UU.tagName) return !1;
-          if (!("sandbox" in UU)) return !1;
-          const uU = Array.from(UU.sandbox);
-          return 1 === uU.length && "allow-same-origin" === uU[0]
-        }(uU.frameElement))) throw new Error("rrweb-snapshot.rebuild() cannot rebuild into an unprotected browser document. Use rebuildIntoSandboxedIframe() or set UNSAFE_allowUnprotectedRebuild: true only when you accept the script-execution risk.")
+    function fx(ss) {
+      if (ss.UNSAFE_allowUnprotectedRebuild) return;
+      const ds = ss.doc.defaultView;
+      if (ds && (!xx.has(ss.doc) || ! function(ss) {
+          if (!ss || "IFRAME" !== ss.tagName) return !1;
+          if (!("sandbox" in ss)) return !1;
+          const ds = Array.from(ss.sandbox);
+          return 1 === ds.length && "allow-same-origin" === ds[0]
+        }(ds.frameElement))) throw new Error("rrweb-snapshot.rebuild() cannot rebuild into an unprotected browser document. Use rebuildIntoSandboxedIframe() or set UNSAFE_allowUnprotectedRebuild: true only when you accept the script-execution risk.")
     }
 
-    function ut(UU, uU, FU, tU) {
+    function Jx(ss, ds, xs, fs) {
       const {
-        doc: aU,
-        hackCss: gU,
-        cache: pU
-      } = tU;
-      UU.childNodes.length ? function(UU, uU, FU, tU) {
-        const aU = [];
-        for (const AU of UU.childNodes) AU.type === NU.Text && aU.push(AU);
-        const gU = uU.split("/* rr_split */");
-        for (; gU.length > 1 && gU.length > aU.length;) gU.splice(-2, 2, gU.slice(-2).join(""));
-        let pU = "";
-        FU && (pU = wF(gU.join(""), tU));
-        let nU = 0,
-          dU = -1;
-        for (let NU = 0; NU < aU.length && NU !== gU.length; NU++) {
-          const UU = aU[NU];
-          let uU = gU[NU];
-          const tU = NU < gU.length - 1 ? gU[NU + 1] : null;
-          if (FU && tU) {
-            let UU = nU,
-              FU = tU.length;
-            FU = Math.min(FU, 30);
-            let aU = !1;
-            for (; FU > 2; FU--) {
-              const uU = tU.substring(0, FU),
-                gU = pU.substring(nU).indexOf(uU);
-              if (aU = -1 !== gU, aU) {
-                UU += gU;
+        doc: Bs,
+        hackCss: Gs,
+        cache: Ys
+      } = fs;
+      ss.childNodes.length ? function(ss, ds, xs, fs) {
+        const Bs = [];
+        for (const qs of ss.childNodes) qs.type === rs.Text && Bs.push(qs);
+        const Gs = ds.split("/* rr_split */");
+        for (; Gs.length > 1 && Gs.length > Bs.length;) Gs.splice(-2, 2, Gs.slice(-2).join(""));
+        let Ys = "";
+        xs && (Ys = sx(Gs.join(""), fs));
+        let Xs = 0,
+          Es = -1;
+        for (let rs = 0; rs < Bs.length && rs !== Gs.length; rs++) {
+          const ss = Bs[rs];
+          let ds = Gs[rs];
+          const fs = rs < Gs.length - 1 ? Gs[rs + 1] : null;
+          if (xs && fs) {
+            let ss = Xs,
+              xs = fs.length;
+            xs = Math.min(xs, 30);
+            let Bs = !1;
+            for (; xs > 2; xs--) {
+              const ds = fs.substring(0, xs),
+                Gs = Ys.substring(Xs).indexOf(ds);
+              if (Bs = -1 !== Gs, Bs) {
+                ss += Gs;
                 break
               }
             }
-            aU || (UU += uU.length), uU = pU.substring(nU, UU), nU = UU
-          } else FU && (uU = pU.substring(nU)); - 1 !== dU && (uU = uU.substring(dU)), tU && (-1 !== dU || uU.endsWith("0p") && tU.startsWith("x")) && (dU = tU.indexOf("}"), -1 !== dU && (dU += 1, uU += tU.substring(0, dU))), UU.textContent = uU
+            Bs || (ss += ds.length), ds = Ys.substring(Xs, ss), Xs = ss
+          } else xs && (ds = Ys.substring(Xs)); - 1 !== Es && (ds = ds.substring(Es)), fs && (-1 !== Es || ds.endsWith("0p") && fs.startsWith("x")) && (Es = fs.indexOf("}"), -1 !== Es && (Es += 1, ds += fs.substring(0, Es))), ss.textContent = ds
         }
-      }(UU, FU, gU, pU) : (gU && (FU = wF(FU, pU)), uU.appendChild(aU.createTextNode(FU)))
+      }(ss, xs, Gs, Ys) : (Gs && (xs = sx(xs, Ys)), ds.appendChild(Bs.createTextNode(xs)))
     }
 
-    function Ft(UU, uU) {
-      var FU;
+    function Bx(ss, ds) {
+      var xs;
       const {
-        doc: tU,
-        hackCss: aU,
-        cache: gU
-      } = uU;
-      switch (UU.type) {
-        case NU.Document:
-          return tU.implementation.createDocument(null, "", null);
-        case NU.DocumentType:
-          return tU.implementation.createDocumentType(UU.name || "html", UU.publicId, UU.systemId);
-        case NU.Element: {
-          const aU = function(UU) {
-            let uU = mF[UU.tagName] ? mF[UU.tagName] : UU.tagName;
-            return "link" === uU && UU.attributes._cssText && (uU = "style"), uU
-          }(UU);
-          let gU;
-          UU.isSVG ? gU = tU.createElementNS("http://www.w3.org/2000/svg", aU) : (UU.isCustom && (null == (FU = tU.defaultView) ? void 0 : FU.customElements) && !tU.defaultView.customElements.get(UU.tagName) && tU.defaultView.customElements.define(UU.tagName, class extends tU.defaultView.HTMLElement {}), gU = tU.createElement(aU));
-          const nU = {};
-          for (const FU in UU.attributes) {
-            if (!Object.prototype.hasOwnProperty.call(UU.attributes, FU)) continue;
-            let NU = UU.attributes[FU];
-            if (("option" !== aU || "selected" !== FU || !1 !== NU) && null !== NU)
-              if (!0 === NU && (NU = ""), FU.startsWith("rr_")) nU[FU] = NU;
+        doc: fs,
+        hackCss: Bs,
+        cache: Gs
+      } = ds;
+      switch (ss.type) {
+        case rs.Document:
+          return fs.implementation.createDocument(null, "", null);
+        case rs.DocumentType:
+          return fs.implementation.createDocumentType(ss.name || "html", ss.publicId, ss.systemId);
+        case rs.Element: {
+          const Bs = function(ss) {
+            let ds = Dd[ss.tagName] ? Dd[ss.tagName] : ss.tagName;
+            return "link" === ds && ss.attributes._cssText && (ds = "style"), ds
+          }(ss);
+          let Gs;
+          ss.isSVG ? Gs = fs.createElementNS("http://www.w3.org/2000/svg", Bs) : (ss.isCustom && (null == (xs = fs.defaultView) ? void 0 : xs.customElements) && !fs.defaultView.customElements.get(ss.tagName) && fs.defaultView.customElements.define(ss.tagName, class extends fs.defaultView.HTMLElement {}), Gs = fs.createElement(Bs));
+          const Xs = {};
+          for (const xs in ss.attributes) {
+            if (!Object.prototype.hasOwnProperty.call(ss.attributes, xs)) continue;
+            let rs = ss.attributes[xs];
+            if (("option" !== Bs || "selected" !== xs || !1 !== rs) && null !== rs)
+              if (!0 === rs && (rs = ""), xs.startsWith("rr_")) Xs[xs] = rs;
               else {
-                if ("string" !== typeof NU);
+                if ("string" !== typeof rs);
                 else {
-                  if ("style" === aU && "_cssText" === FU) {
-                    ut(UU, gU, NU, uU);
+                  if ("style" === Bs && "_cssText" === xs) {
+                    Jx(ss, Gs, rs, ds);
                     continue
                   }
-                  if ("textarea" === aU && "value" === FU) {
-                    gU.appendChild(tU.createTextNode(NU)), UU.childNodes = [];
+                  if ("textarea" === Bs && "value" === xs) {
+                    Gs.appendChild(fs.createTextNode(rs)), ss.childNodes = [];
                     continue
                   }
                 }
                 try {
-                  if (UU.isSVG && "xlink:href" === FU) gU.setAttributeNS("http://www.w3.org/1999/xlink", FU, NU.toString());
-                  else if ("onload" === FU || "onclick" === FU || "onmouse" === FU.substring(0, 7)) gU.setAttribute("_" + FU, NU.toString());
+                  if (ss.isSVG && "xlink:href" === xs) Gs.setAttributeNS("http://www.w3.org/1999/xlink", xs, rs.toString());
+                  else if ("onload" === xs || "onclick" === xs || "onmouse" === xs.substring(0, 7)) Gs.setAttribute("_" + xs, rs.toString());
                   else {
-                    if ("meta" === aU && "Content-Security-Policy" === UU.attributes["http-equiv"] && "content" === FU) {
-                      gU.setAttribute("csp-content", NU.toString());
+                    if ("meta" === Bs && "Content-Security-Policy" === ss.attributes["http-equiv"] && "content" === xs) {
+                      Gs.setAttribute("csp-content", rs.toString());
                       continue
                     }
-                    "link" === aU && ("preload" === UU.attributes.rel && "script" === UU.attributes.as || "modulepreload" === UU.attributes.rel) || "link" === aU && "prefetch" === UU.attributes.rel && "string" === typeof UU.attributes.href && "js" === SU(UU.attributes.href) || ("img" === aU && UU.attributes.srcset && UU.attributes.rr_dataURL ? gU.setAttribute("rrweb-original-srcset", UU.attributes.srcset) : gU.setAttribute(FU, NU.toString()))
+                    "link" === Bs && ("preload" === ss.attributes.rel && "script" === ss.attributes.as || "modulepreload" === ss.attributes.rel) || "link" === Bs && "prefetch" === ss.attributes.rel && "string" === typeof ss.attributes.href && "js" === Ts(ss.attributes.href) || ("img" === Bs && ss.attributes.srcset && ss.attributes.rr_dataURL ? Gs.setAttribute("rrweb-original-srcset", ss.attributes.srcset) : Gs.setAttribute(xs, rs.toString()))
                   }
-                } catch (pU) {}
+                } catch (Ys) {}
               }
           }
-          for (const uU in nU) {
-            const FU = nU[uU];
-            if ("canvas" === aU && "rr_dataURL" === uU) {
-              const UU = tU.createElement("img");
-              UU.onload = () => {
-                const uU = gU.getContext("2d");
-                uU && uU.drawImage(UU, 0, 0, UU.width, UU.height)
-              }, UU.src = FU.toString(), gU.RRNodeType && (gU.rr_dataURL = FU.toString())
-            } else if ("img" === aU && "rr_dataURL" === uU) {
-              const uU = gU;
-              uU.currentSrc.startsWith("data:") || (uU.setAttribute("rrweb-original-src", UU.attributes.src), uU.src = FU.toString())
+          for (const ds in Xs) {
+            const xs = Xs[ds];
+            if ("canvas" === Bs && "rr_dataURL" === ds) {
+              const ss = fs.createElement("img");
+              ss.onload = () => {
+                const ds = Gs.getContext("2d");
+                ds && ds.drawImage(ss, 0, 0, ss.width, ss.height)
+              }, ss.src = xs.toString(), Gs.RRNodeType && (Gs.rr_dataURL = xs.toString())
+            } else if ("img" === Bs && "rr_dataURL" === ds) {
+              const ds = Gs;
+              ds.currentSrc.startsWith("data:") || (ds.setAttribute("rrweb-original-src", ss.attributes.src), ds.src = xs.toString())
             }
-            if ("rr_width" === uU) gU.style.setProperty("width", FU.toString());
-            else if ("rr_height" === uU) gU.style.setProperty("height", FU.toString());
-            else if ("rr_mediaCurrentTime" === uU && "number" === typeof FU) gU.currentTime = FU;
-            else if ("rr_mediaState" === uU) switch (FU) {
+            if ("rr_width" === ds) Gs.style.setProperty("width", xs.toString());
+            else if ("rr_height" === ds) Gs.style.setProperty("height", xs.toString());
+            else if ("rr_mediaCurrentTime" === ds && "number" === typeof xs) Gs.currentTime = xs;
+            else if ("rr_mediaState" === ds) switch (xs) {
               case "played":
-                gU.play().catch((UU => console.warn("media playback error", UU)));
+                Gs.play().catch((ss => console.warn("media playback error", ss)));
                 break;
               case "paused":
-                gU.pause()
-            } else "rr_mediaPlaybackRate" === uU && "number" === typeof FU ? gU.playbackRate = FU : "rr_mediaMuted" === uU && "boolean" === typeof FU ? gU.muted = FU : "rr_mediaLoop" === uU && "boolean" === typeof FU ? gU.loop = FU : "rr_mediaVolume" === uU && "number" === typeof FU ? gU.volume = FU : "rr_open_mode" === uU && gU.setAttribute("rr_open_mode", FU)
+                Gs.pause()
+            } else "rr_mediaPlaybackRate" === ds && "number" === typeof xs ? Gs.playbackRate = xs : "rr_mediaMuted" === ds && "boolean" === typeof xs ? Gs.muted = xs : "rr_mediaLoop" === ds && "boolean" === typeof xs ? Gs.loop = xs : "rr_mediaVolume" === ds && "number" === typeof xs ? Gs.volume = xs : "rr_open_mode" === ds && Gs.setAttribute("rr_open_mode", xs)
           }
-          if (UU.isShadowHost)
-            if (gU.shadowRoot)
-              for (; gU.shadowRoot.firstChild;) gU.shadowRoot.removeChild(gU.shadowRoot.firstChild);
-            else gU.attachShadow({
+          if (ss.isShadowHost)
+            if (Gs.shadowRoot)
+              for (; Gs.shadowRoot.firstChild;) Gs.shadowRoot.removeChild(Gs.shadowRoot.firstChild);
+            else Gs.attachShadow({
               mode: "open"
             });
-          return "input" !== aU && "textarea" !== aU || gU.setAttribute("autocomplete", "off"), gU
+          return "input" !== Bs && "textarea" !== Bs || Gs.setAttribute("autocomplete", "off"), Gs
         }
-        case NU.Text:
-          return UU.isStyle && aU ? tU.createTextNode(wF(UU.textContent, gU)) : tU.createTextNode(UU.textContent);
-        case NU.CDATA:
-          return tU.createCDATASection(UU.textContent);
-        case NU.Comment:
-          return tU.createComment(UU.textContent);
+        case rs.Text:
+          return ss.isStyle && Bs ? fs.createTextNode(sx(ss.textContent, Gs)) : fs.createTextNode(ss.textContent);
+        case rs.CDATA:
+          return fs.createCDATASection(ss.textContent);
+        case rs.Comment:
+          return fs.createComment(ss.textContent);
         default:
           return null
       }
     }
 
-    function tt(UU, uU) {
+    function Gx(ss, ds) {
       const {
-        doc: FU,
-        mirror: tU,
-        skipChild: aU = !1,
-        hackCss: gU = !0,
-        afterAppend: pU,
-        cache: nU
-      } = uU;
-      if (tU.has(UU.id)) {
-        const uU = tU.rgU(UU.id),
-          FU = tU.getMeta(uU);
-        if (AU = UU, (dU = FU) && AU && dU.type === AU.type && (dU.type === NU.Document ? dU.compatMode === AU.compatMode : dU.type === NU.DocumentType ? dU.name === AU.name && dU.publicId === AU.publicId && dU.systemId === AU.systemId : dU.type === NU.Comment || dU.type === NU.Text || dU.type === NU.CDATA ? dU.textContent === AU.textContent : dU.type === NU.Element && dU.tagName === AU.tagName && JSON.stringify(dU.attributes) === JSON.stringify(AU.attributes) && dU.isSVG === AU.isSVG && dU.needBlock === AU.needBlock)) return tU.rgU(UU.id)
+        doc: xs,
+        mirror: fs,
+        skipChild: Bs = !1,
+        hackCss: Gs = !0,
+        afterAppend: Ys,
+        cache: Xs
+      } = ds;
+      if (fs.has(ss.id)) {
+        const ds = fs.dGs(ss.id),
+          xs = fs.getMeta(ds);
+        if (qs = ss, (Es = xs) && qs && Es.type === qs.type && (Es.type === rs.Document ? Es.compatMode === qs.compatMode : Es.type === rs.DocumentType ? Es.name === qs.name && Es.publicId === qs.publicId && Es.systemId === qs.systemId : Es.type === rs.Comment || Es.type === rs.Text || Es.type === rs.CDATA ? Es.textContent === qs.textContent : Es.type === rs.Element && Es.tagName === qs.tagName && JSON.stringify(Es.attributes) === JSON.stringify(qs.attributes) && Es.isSVG === qs.isSVG && Es.needBlock === qs.needBlock)) return fs.dGs(ss.id)
       }
-      var dU, AU;
-      let oU = Ft(UU, {
-        doc: FU,
-        hackCss: gU,
-        cache: nU
+      var Es, qs;
+      let Ns = Bx(ss, {
+        doc: xs,
+        hackCss: Gs,
+        cache: Xs
       });
-      if (!oU) return null;
-      if (UU.rootId && tU.rgU(UU.rootId) !== FU && tU.replace(UU.rootId, FU), UU.type === NU.Document && (FU.close(), FU.open(), "BackCompat" === UU.compatMode && UU.childNodes && UU.childNodes[0].type !== NU.DocumentType && (UU.childNodes[0].type === NU.Element && "xmlns" in UU.childNodes[0].attributes && "http://www.w3.org/1999/xhtml" === UU.childNodes[0].attributes.xmlns ? FU.write('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">') : FU.write('<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">')), oU = FU), tU.add(oU, UU), (UU.type === NU.Document || UU.type === NU.Element) && !aU)
-        for (const WU of UU.childNodes) {
-          const uU = tt(WU, {
-            doc: FU,
-            mirror: tU,
+      if (!Ns) return null;
+      if (ss.rootId && fs.dGs(ss.rootId) !== xs && fs.replace(ss.rootId, xs), ss.type === rs.Document && (xs.close(), xs.open(), "BackCompat" === ss.compatMode && ss.childNodes && ss.childNodes[0].type !== rs.DocumentType && (ss.childNodes[0].type === rs.Element && "xmlns" in ss.childNodes[0].attributes && "http://www.w3.org/1999/xhtml" === ss.childNodes[0].attributes.xmlns ? xs.write('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">') : xs.write('<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">')), Ns = xs), fs.add(Ns, ss), (ss.type === rs.Document || ss.type === rs.Element) && !Bs)
+        for (const Ks of ss.childNodes) {
+          const ds = Gx(Ks, {
+            doc: xs,
+            mirror: fs,
             skipChild: !1,
-            hackCss: gU,
-            afterAppend: pU,
-            cache: nU
+            hackCss: Gs,
+            afterAppend: Ys,
+            cache: Xs
           });
-          if (uU) {
-            if (WU.isShadow && vU(oU) && oU.shadowRoot) oU.shadowRoot.appendChild(uU);
-            else if (UU.type === NU.Document && WU.type == NU.Element) {
-              const UU = uU;
-              let FU = null;
-              UU.childNodes.forEach((UU => {
-                "BODY" === UU.nodeName && (FU = UU)
-              })), FU ? (UU.removeChild(FU), oU.appendChild(uU), UU.appendChild(FU)) : oU.appendChild(uU)
-            } else oU.appendChild(uU);
-            pU && pU(uU, WU.id)
-          } else console.warn("Failed to rebuild", WU)
+          if (ds) {
+            if (Ks.isShadow && us(Ns) && Ns.shadowRoot) Ns.shadowRoot.appendChild(ds);
+            else if (ss.type === rs.Document && Ks.type == rs.Element) {
+              const ss = ds;
+              let xs = null;
+              ss.childNodes.forEach((ss => {
+                "BODY" === ss.nodeName && (xs = ss)
+              })), xs ? (ss.removeChild(xs), Ns.appendChild(ds), ss.appendChild(xs)) : Ns.appendChild(ds)
+            } else Ns.appendChild(ds);
+            Ys && Ys(ds, Ks.id)
+          } else console.warn("Failed to rebuild", Ks)
         }
-      return oU
+      return Ns
     }
 
-    function gt(UU, uU) {
-      Ut(uU);
+    function Yx(ss, ds) {
+      fx(ds);
       const {
-        doc: FU,
-        onVisit: tU,
-        hackCss: aU = !0,
-        afterAppend: gU,
-        cache: pU,
-        mirror: nU = new hU
-      } = uU, dU = tt(UU, {
-        doc: FU,
-        mirror: nU,
+        doc: xs,
+        onVisit: fs,
+        hackCss: Bs = !0,
+        afterAppend: Gs,
+        cache: Ys,
+        mirror: Xs = new bs
+      } = ds, Es = Gx(ss, {
+        doc: xs,
+        mirror: Xs,
         skipChild: !1,
-        hackCss: aU,
-        afterAppend: gU,
-        cache: pU
+        hackCss: Bs,
+        afterAppend: Gs,
+        cache: Ys
       });
-      return function(UU, uU) {
-        for (const tU of UU.getIds()) UU.has(tU) && (FU = UU.rgU(tU), uU(FU));
-        var FU
-      }(nU, (UU => {
-        tU && tU(UU),
-          function(UU, uU) {
-            const FU = uU.getMeta(UU);
-            if ((null == FU ? void 0 : FU.type) !== NU.Element) return;
-            const tU = UU;
-            for (const aU in FU.attributes) {
-              if (!Object.prototype.hasOwnProperty.call(FU.attributes, aU) || !aU.startsWith("rr_")) continue;
-              const UU = FU.attributes[aU];
-              "rr_scrollLeft" === aU && (tU.scrollLeft = UU), "rr_scrollTop" === aU && (tU.scrollTop = UU)
+      return function(ss, ds) {
+        for (const fs of ss.getIds()) ss.has(fs) && (xs = ss.dGs(fs), ds(xs));
+        var xs
+      }(Xs, (ss => {
+        fs && fs(ss),
+          function(ss, ds) {
+            const xs = ds.getMeta(ss);
+            if ((null == xs ? void 0 : xs.type) !== rs.Element) return;
+            const fs = ss;
+            for (const Bs in xs.attributes) {
+              if (!Object.prototype.hasOwnProperty.call(xs.attributes, Bs) || !Bs.startsWith("rr_")) continue;
+              const ss = xs.attributes[Bs];
+              "rr_scrollLeft" === Bs && (fs.scrollLeft = ss), "rr_scrollTop" === Bs && (fs.scrollTop = ss)
             }
-          }(UU, nU)
-      })), dU
+          }(ss, Xs)
+      })), Es
     }
-    var pt = Object.defineProperty,
-      nt = (UU, uU, FU) => ((UU, uU, FU) => uU in UU ? pt(UU, uU, {
+    var Xx = Object.defineProperty,
+      rx = (ss, ds, xs) => ((ss, ds, xs) => ds in ss ? Xx(ss, ds, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: FU
-      }) : UU[uU] = FU)(UU, "symbol" !== typeof uU ? uU + "" : uU, FU),
-      Nt = Object.defineProperty,
-      dt = (UU, uU, FU) => ((UU, uU, FU) => uU in UU ? Nt(UU, uU, {
+        value: xs
+      }) : ss[ds] = xs)(ss, "symbol" !== typeof ds ? ds + "" : ds, xs),
+      Ex = Object.defineProperty,
+      qx = (ss, ds, xs) => ((ss, ds, xs) => ds in ss ? Ex(ss, ds, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: FU
-      }) : UU[uU] = FU)(UU, "symbol" !== typeof uU ? uU + "" : uU, FU);
+        value: xs
+      }) : ss[ds] = xs)(ss, "symbol" !== typeof ds ? ds + "" : ds, xs);
     Date.now().toString();
-    let At = class {
+    let Nx = class {
       constructor() {
-        dt(this, "idNodeMap", new Map), dt(this, "nodeMetaMap", new WeakMap)
+        qx(this, "idNodeMap", new Map), qx(this, "nodeMetaMap", new WeakMap)
       }
-      getId(UU) {
-        var uU;
-        if (!UU) return -1;
-        return (null == (uU = this.getMeta(UU)) ? void 0 : uU.id) ?? -1
+      getId(ss) {
+        var ds;
+        if (!ss) return -1;
+        return (null == (ds = this.getMeta(ss)) ? void 0 : ds.id) ?? -1
       }
-      rgU(UU) {
-        return this.idNodeMap.get(UU) || null
+      dGs(ss) {
+        return this.idNodeMap.get(ss) || null
       }
       getIds() {
         return Array.from(this.idNodeMap.keys())
       }
-      getMeta(UU) {
-        return this.nodeMetaMap.get(UU) || null
+      getMeta(ss) {
+        return this.nodeMetaMap.get(ss) || null
       }
-      removeNodeFromMap(UU) {
-        const uU = this.getId(UU);
-        this.idNodeMap.delete(uU), UU.childNodes && UU.childNodes.forEach((UU => this.removeNodeFromMap(UU)))
+      removeNodeFromMap(ss) {
+        const ds = this.getId(ss);
+        this.idNodeMap.delete(ds), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
       }
-      has(UU) {
-        return this.idNodeMap.has(UU)
+      has(ss) {
+        return this.idNodeMap.has(ss)
       }
-      hasNode(UU) {
-        return this.nodeMetaMap.has(UU)
+      hasNode(ss) {
+        return this.nodeMetaMap.has(ss)
       }
-      add(UU, uU) {
-        const FU = uU.id;
-        this.idNodeMap.set(FU, UU), this.nodeMetaMap.set(UU, uU)
+      add(ss, ds) {
+        const xs = ds.id;
+        this.idNodeMap.set(xs, ss), this.nodeMetaMap.set(ss, ds)
       }
-      replace(UU, uU) {
-        const FU = this.rgU(UU);
-        if (FU) {
-          const UU = this.nodeMetaMap.get(FU);
-          UU && this.nodeMetaMap.set(uU, UU)
+      replace(ss, ds) {
+        const xs = this.dGs(ss);
+        if (xs) {
+          const ss = this.nodeMetaMap.get(xs);
+          ss && this.nodeMetaMap.set(ds, ss)
         }
-        this.idNodeMap.set(UU, uU)
+        this.idNodeMap.set(ss, ds)
       }
       reset() {
         this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
       }
     };
 
-    function ot(UU) {
-      return UU && UU.__esModule && Object.prototype.hasOwnProperty.call(UU, "default") ? UU.default : UU
+    function Kx(ss) {
+      return ss && ss.__esModule && Object.prototype.hasOwnProperty.call(ss, "default") ? ss.default : ss
     }
 
-    function Wt(UU) {
-      if (UU.__esModule) return UU;
-      var uU = UU.default;
-      if ("function" == typeof uU) {
-        var FU = function UU() {
-          return this instanceof UU ? Reflect.construct(uU, arguments, this.constructor) : uU.apply(this, arguments)
+    function wx(ss) {
+      if (ss.__esModule) return ss;
+      var ds = ss.default;
+      if ("function" == typeof ds) {
+        var xs = function ss() {
+          return this instanceof ss ? Reflect.construct(ds, arguments, this.constructor) : ds.apply(this, arguments)
         };
-        FU.prototype = uU.prototype
-      } else FU = {};
-      return Object.defineProperty(FU, "__esModule", {
+        xs.prototype = ds.prototype
+      } else xs = {};
+      return Object.defineProperty(xs, "__esModule", {
         value: !0
-      }), Object.keys(UU).forEach((function(uU) {
-        var tU = Object.getOwnPropertyDescriptor(UU, uU);
-        Object.defineProperty(FU, uU, tU.get ? tU : {
+      }), Object.keys(ss).forEach((function(ds) {
+        var fs = Object.getOwnPropertyDescriptor(ss, ds);
+        Object.defineProperty(xs, ds, fs.get ? fs : {
           enumerable: !0,
           get: function() {
-            return UU[uU]
+            return ss[ds]
           }
         })
-      })), FU
+      })), xs
     }
-    var Kt, xt = {
+    var Lx, Vx = {
       exports: {}
     };
 
-    function Lt() {
-      if (Kt) return xt.exports;
-      Kt = 1;
-      var UU = String,
-        uU = function() {
+    function Fx() {
+      if (Lx) return Vx.exports;
+      Lx = 1;
+      var ss = String,
+        ds = function() {
           return {
             isColorSupported: !1,
-            reset: UU,
-            bold: UU,
-            dim: UU,
-            italic: UU,
-            underline: UU,
-            inverse: UU,
-            hidden: UU,
-            strikethrough: UU,
-            black: UU,
-            red: UU,
-            green: UU,
-            yellow: UU,
-            blue: UU,
-            magenta: UU,
-            cyan: UU,
-            white: UU,
-            gray: UU,
-            bgBlack: UU,
-            bgRed: UU,
-            bgGreen: UU,
-            bgYellow: UU,
-            bgBlue: UU,
-            bgMagenta: UU,
-            bgCyan: UU,
-            bgWhite: UU
+            reset: ss,
+            bold: ss,
+            dim: ss,
+            italic: ss,
+            underline: ss,
+            inverse: ss,
+            hidden: ss,
+            strikethrough: ss,
+            black: ss,
+            red: ss,
+            green: ss,
+            yellow: ss,
+            blue: ss,
+            magenta: ss,
+            cyan: ss,
+            white: ss,
+            gray: ss,
+            bgBlack: ss,
+            bgRed: ss,
+            bgGreen: ss,
+            bgYellow: ss,
+            bgBlue: ss,
+            bgMagenta: ss,
+            bgCyan: ss,
+            bgWhite: ss
           }
         };
-      return xt.exports = uU(), xt.exports.createColors = uU, xt.exports
+      return Vx.exports = ds(), Vx.exports.createColors = ds, Vx.exports
     }
-    const et = Wt(Object.freeze(Object.defineProperty({
+    const ix = wx(Object.freeze(Object.defineProperty({
       __proto__: null,
       default: {}
     }, Symbol.toStringTag, {
       value: "Module"
     })));
-    var bt, qt;
+    var Ox, px;
 
-    function Ct() {
-      if (qt) return bt;
-      qt = 1;
-      let UU = Lt(),
-        uU = et;
-      class FU extends Error {
-        constructor(UU, uU, tU, aU, gU, pU) {
-          super(UU), this.name = "CssSyntaxError", this.reason = UU, gU && (this.file = gU), aU && (this.source = aU), pU && (this.plugin = pU), "undefined" !== typeof uU && "undefined" !== typeof tU && ("number" === typeof uU ? (this.line = uU, this.column = tU) : (this.line = uU.line, this.column = uU.column, this.endLine = tU.line, this.endColumn = tU.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, FU)
+    function ux() {
+      if (px) return Ox;
+      px = 1;
+      let ss = Fx(),
+        ds = ix;
+      class xs extends Error {
+        constructor(ss, ds, fs, Bs, Gs, Ys) {
+          super(ss), this.name = "CssSyntaxError", this.reason = ss, Gs && (this.file = Gs), Bs && (this.source = Bs), Ys && (this.plugin = Ys), "undefined" !== typeof ds && "undefined" !== typeof fs && ("number" === typeof ds ? (this.line = ds, this.column = fs) : (this.line = ds.line, this.column = ds.column, this.endLine = fs.line, this.endColumn = fs.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, xs)
         }
         setMessage() {
           this.message = this.plugin ? this.plugin + ": " : "", this.message += this.file ? this.file : "<css input>", "undefined" !== typeof this.line && (this.message += ":" + this.line + ":" + this.column), this.message += ": " + this.reason
         }
-        showSourceCode(FU) {
+        showSourceCode(xs) {
           if (!this.source) return "";
-          let tU = this.source;
-          null == FU && (FU = UU.isColorSupported), uU && FU && (tU = uU(tU));
-          let aU, gU, pU = tU.split(/\r?\n/),
-            nU = Math.max(this.line - 3, 0),
-            NU = Math.min(this.line + 2, pU.length),
-            dU = String(NU).length;
-          if (FU) {
+          let fs = this.source;
+          null == xs && (xs = ss.isColorSupported), ds && xs && (fs = ds(fs));
+          let Bs, Gs, Ys = fs.split(/\r?\n/),
+            Xs = Math.max(this.line - 3, 0),
+            rs = Math.min(this.line + 2, Ys.length),
+            Es = String(rs).length;
+          if (xs) {
             let {
-              bold: uU,
-              gray: FU,
-              red: tU
-            } = UU.createColors(!0);
-            aU = UU => uU(tU(UU)), gU = UU => FU(UU)
-          } else aU = gU = UU => UU;
-          return pU.slice(nU, NU).map(((UU, uU) => {
-            let FU = nU + 1 + uU,
-              tU = " " + (" " + FU).slice(-dU) + " | ";
-            if (FU === this.line) {
-              let uU = gU(tU.replace(/\d/g, " ")) + UU.slice(0, this.column - 1).replace(/[^\t]/g, " ");
-              return aU(">") + gU(tU) + UU + "\n " + uU + aU("^")
+              bold: ds,
+              gray: xs,
+              red: fs
+            } = ss.createColors(!0);
+            Bs = ss => ds(fs(ss)), Gs = ss => xs(ss)
+          } else Bs = Gs = ss => ss;
+          return Ys.slice(Xs, rs).map(((ss, ds) => {
+            let xs = Xs + 1 + ds,
+              fs = " " + (" " + xs).slice(-Es) + " | ";
+            if (xs === this.line) {
+              let ds = Gs(fs.replace(/\d/g, " ")) + ss.slice(0, this.column - 1).replace(/[^\t]/g, " ");
+              return Bs(">") + Gs(fs) + ss + "\n " + ds + Bs("^")
             }
-            return " " + gU(tU) + UU
+            return " " + Gs(fs) + ss
           })).join("\n")
         }
         toString() {
-          let UU = this.showSourceCode();
-          return UU && (UU = "\n\n" + UU + "\n"), this.name + ": " + this.message + UU
+          let ss = this.showSourceCode();
+          return ss && (ss = "\n\n" + ss + "\n"), this.name + ": " + this.message + ss
         }
       }
-      return bt = FU, FU.default = FU, bt
+      return Ox = xs, xs.default = xs, Ox
     }
-    var vt, it, st, Gt, Pt, ht, Et, yt, ct, zt, Jt, St, Zt, jt, Qt, rt, It, kt, Bt, Mt, Xt, Rt, ft, lt, Ot, Tt, Ht, mt, wt, Yt, Vt, Dt, Ua, ua, Fa, ta, aa, ga, pa, na, Na, da, Aa, oa, Wa, Ka, xa, La, ea, ba, qa, Ca, va, ia = {};
+    var gx, ex, Rx, Sx, bx, Wx, cx, Hx, vx, Ux, Tx, yx, Zx, Cx, Ax, zx, ax, lx, ox, mx, Ix, Qx, kx, Px, nx, Mx, tx, hx, Dx, sf, jf, df, xf, ff, Jf, Bf, Gf, Yf, Xf, rf, Ef, qf, Nf, Kf, wf, Lf, Vf, Ff, Of, pf, uf, gf, ef, Rf = {};
 
-    function sa() {
-      return vt || (vt = 1, ia.isClean = Symbol("isClean"), ia.my = Symbol("my")), ia
+    function Sf() {
+      return gx || (gx = 1, Rf.isClean = Symbol("isClean"), Rf.my = Symbol("my")), Rf
     }
 
-    function Ga() {
-      if (st) return it;
-      st = 1;
-      const UU = {
+    function bf() {
+      if (Rx) return ex;
+      Rx = 1;
+      const ss = {
         after: "\n",
         beforeClose: "\n",
         beforeComment: "\n",
@@ -3759,708 +3760,708 @@ export const modules = {
         indent: "    ",
         semicolon: !1
       };
-      class uU {
-        constructor(UU) {
-          this.builder = UU
+      class ds {
+        constructor(ss) {
+          this.builder = ss
         }
-        atrule(UU, uU) {
-          let FU = "@" + UU.name,
-            tU = UU.params ? this.rawValue(UU, "params") : "";
-          if ("undefined" !== typeof UU.raws.afterName ? FU += UU.raws.afterName : tU && (FU += " "), UU.nodes) this.block(UU, FU + tU);
+        atrule(ss, ds) {
+          let xs = "@" + ss.name,
+            fs = ss.params ? this.rawValue(ss, "params") : "";
+          if ("undefined" !== typeof ss.raws.afterName ? xs += ss.raws.afterName : fs && (xs += " "), ss.nodes) this.block(ss, xs + fs);
           else {
-            let aU = (UU.raws.between || "") + (uU ? ";" : "");
-            this.builder(FU + tU + aU, UU)
+            let Bs = (ss.raws.between || "") + (ds ? ";" : "");
+            this.builder(xs + fs + Bs, ss)
           }
         }
-        beforeAfter(UU, uU) {
-          let FU;
-          FU = "decl" === UU.type ? this.raw(UU, null, "beforeDecl") : "comment" === UU.type ? this.raw(UU, null, "beforeComment") : "before" === uU ? this.raw(UU, null, "beforeRule") : this.raw(UU, null, "beforeClose");
-          let tU = UU.parent,
-            aU = 0;
-          for (; tU && "root" !== tU.type;) aU += 1, tU = tU.parent;
-          if (FU.includes("\n")) {
-            let uU = this.raw(UU, null, "indent");
-            if (uU.length)
-              for (let UU = 0; UU < aU; UU++) FU += uU
+        beforeAfter(ss, ds) {
+          let xs;
+          xs = "decl" === ss.type ? this.raw(ss, null, "beforeDecl") : "comment" === ss.type ? this.raw(ss, null, "beforeComment") : "before" === ds ? this.raw(ss, null, "beforeRule") : this.raw(ss, null, "beforeClose");
+          let fs = ss.parent,
+            Bs = 0;
+          for (; fs && "root" !== fs.type;) Bs += 1, fs = fs.parent;
+          if (xs.includes("\n")) {
+            let ds = this.raw(ss, null, "indent");
+            if (ds.length)
+              for (let ss = 0; ss < Bs; ss++) xs += ds
           }
-          return FU
+          return xs
         }
-        block(UU, uU) {
-          let FU, tU = this.raw(UU, "between", "beforeOpen");
-          this.builder(uU + tU + "{", UU, "start"), UU.nodes && UU.nodes.length ? (this.body(UU), FU = this.raw(UU, "after")) : FU = this.raw(UU, "after", "emptyBody"), FU && this.builder(FU), this.builder("}", UU, "end")
+        block(ss, ds) {
+          let xs, fs = this.raw(ss, "between", "beforeOpen");
+          this.builder(ds + fs + "{", ss, "start"), ss.nodes && ss.nodes.length ? (this.body(ss), xs = this.raw(ss, "after")) : xs = this.raw(ss, "after", "emptyBody"), xs && this.builder(xs), this.builder("}", ss, "end")
         }
-        body(UU) {
-          let uU = UU.nodes.length - 1;
-          for (; uU > 0 && "comment" === UU.nodes[uU].type;) uU -= 1;
-          let FU = this.raw(UU, "semicolon");
-          for (let tU = 0; tU < UU.nodes.length; tU++) {
-            let aU = UU.nodes[tU],
-              gU = this.raw(aU, "before");
-            gU && this.builder(gU), this.stringify(aU, uU !== tU || FU)
+        body(ss) {
+          let ds = ss.nodes.length - 1;
+          for (; ds > 0 && "comment" === ss.nodes[ds].type;) ds -= 1;
+          let xs = this.raw(ss, "semicolon");
+          for (let fs = 0; fs < ss.nodes.length; fs++) {
+            let Bs = ss.nodes[fs],
+              Gs = this.raw(Bs, "before");
+            Gs && this.builder(Gs), this.stringify(Bs, ds !== fs || xs)
           }
         }
-        comment(UU) {
-          let uU = this.raw(UU, "left", "commentLeft"),
-            FU = this.raw(UU, "right", "commentRight");
-          this.builder("/*" + uU + UU.text + FU + "*/", UU)
+        comment(ss) {
+          let ds = this.raw(ss, "left", "commentLeft"),
+            xs = this.raw(ss, "right", "commentRight");
+          this.builder("/*" + ds + ss.text + xs + "*/", ss)
         }
-        decl(UU, uU) {
-          let FU = this.raw(UU, "between", "colon"),
-            tU = UU.prop + FU + this.rawValue(UU, "value");
-          UU.important && (tU += UU.raws.important || " !important"), uU && (tU += ";"), this.builder(tU, UU)
+        decl(ss, ds) {
+          let xs = this.raw(ss, "between", "colon"),
+            fs = ss.prop + xs + this.rawValue(ss, "value");
+          ss.important && (fs += ss.raws.important || " !important"), ds && (fs += ";"), this.builder(fs, ss)
         }
-        document(UU) {
-          this.body(UU)
+        document(ss) {
+          this.body(ss)
         }
-        raw(uU, FU, tU) {
-          let aU;
-          if (tU || (tU = FU), FU && (aU = uU.raws[FU], "undefined" !== typeof aU)) return aU;
-          let gU = uU.parent;
-          if ("before" === tU) {
-            if (!gU || "root" === gU.type && gU.first === uU) return "";
-            if (gU && "document" === gU.type) return ""
+        raw(ds, xs, fs) {
+          let Bs;
+          if (fs || (fs = xs), xs && (Bs = ds.raws[xs], "undefined" !== typeof Bs)) return Bs;
+          let Gs = ds.parent;
+          if ("before" === fs) {
+            if (!Gs || "root" === Gs.type && Gs.first === ds) return "";
+            if (Gs && "document" === Gs.type) return ""
           }
-          if (!gU) return UU[tU];
-          let pU = uU.root();
-          if (pU.rawCache || (pU.rawCache = {}), "undefined" !== typeof pU.rawCache[tU]) return pU.rawCache[tU];
-          if ("before" === tU || "after" === tU) return this.beforeAfter(uU, tU);
+          if (!Gs) return ss[fs];
+          let Ys = ds.root();
+          if (Ys.rawCache || (Ys.rawCache = {}), "undefined" !== typeof Ys.rawCache[fs]) return Ys.rawCache[fs];
+          if ("before" === fs || "after" === fs) return this.beforeAfter(ds, fs);
           {
-            let UU = "raw" + ((nU = tU)[0].toUpperCase() + nU.slice(1));
-            this[UU] ? aU = this[UU](pU, uU) : pU.walk((UU => {
-              if (aU = UU.raws[FU], "undefined" !== typeof aU) return !1
+            let ss = "raw" + ((Xs = fs)[0].toUpperCase() + Xs.slice(1));
+            this[ss] ? Bs = this[ss](Ys, ds) : Ys.walk((ss => {
+              if (Bs = ss.raws[xs], "undefined" !== typeof Bs) return !1
             }))
           }
-          var nU;
-          return "undefined" === typeof aU && (aU = UU[tU]), pU.rawCache[tU] = aU, aU
+          var Xs;
+          return "undefined" === typeof Bs && (Bs = ss[fs]), Ys.rawCache[fs] = Bs, Bs
         }
-        rawBeforeClose(UU) {
-          let uU;
-          return UU.walk((UU => {
-            if (UU.nodes && UU.nodes.length > 0 && "undefined" !== typeof UU.raws.after) return uU = UU.raws.after, uU.includes("\n") && (uU = uU.replace(/[^\n]+$/, "")), !1
-          })), uU && (uU = uU.replace(/\S/g, "")), uU
+        rawBeforeClose(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if (ss.nodes && ss.nodes.length > 0 && "undefined" !== typeof ss.raws.after) return ds = ss.raws.after, ds.includes("\n") && (ds = ds.replace(/[^\n]+$/, "")), !1
+          })), ds && (ds = ds.replace(/\S/g, "")), ds
         }
-        rawBeforeComment(UU, uU) {
-          let FU;
-          return UU.walkComments((UU => {
-            if ("undefined" !== typeof UU.raws.before) return FU = UU.raws.before, FU.includes("\n") && (FU = FU.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof FU ? FU = this.raw(uU, null, "beforeDecl") : FU && (FU = FU.replace(/\S/g, "")), FU
+        rawBeforeComment(ss, ds) {
+          let xs;
+          return ss.walkComments((ss => {
+            if ("undefined" !== typeof ss.raws.before) return xs = ss.raws.before, xs.includes("\n") && (xs = xs.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof xs ? xs = this.raw(ds, null, "beforeDecl") : xs && (xs = xs.replace(/\S/g, "")), xs
         }
-        rawBeforeDecl(UU, uU) {
-          let FU;
-          return UU.walkDecls((UU => {
-            if ("undefined" !== typeof UU.raws.before) return FU = UU.raws.before, FU.includes("\n") && (FU = FU.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof FU ? FU = this.raw(uU, null, "beforeRule") : FU && (FU = FU.replace(/\S/g, "")), FU
+        rawBeforeDecl(ss, ds) {
+          let xs;
+          return ss.walkDecls((ss => {
+            if ("undefined" !== typeof ss.raws.before) return xs = ss.raws.before, xs.includes("\n") && (xs = xs.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof xs ? xs = this.raw(ds, null, "beforeRule") : xs && (xs = xs.replace(/\S/g, "")), xs
         }
-        rawBeforeOpen(UU) {
-          let uU;
-          return UU.walk((UU => {
-            if ("decl" !== UU.type && (uU = UU.raws.between, "undefined" !== typeof uU)) return !1
-          })), uU
+        rawBeforeOpen(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if ("decl" !== ss.type && (ds = ss.raws.between, "undefined" !== typeof ds)) return !1
+          })), ds
         }
-        rawBeforeRule(UU) {
-          let uU;
-          return UU.walk((FU => {
-            if (FU.nodes && (FU.parent !== UU || UU.first !== FU) && "undefined" !== typeof FU.raws.before) return uU = FU.raws.before, uU.includes("\n") && (uU = uU.replace(/[^\n]+$/, "")), !1
-          })), uU && (uU = uU.replace(/\S/g, "")), uU
+        rawBeforeRule(ss) {
+          let ds;
+          return ss.walk((xs => {
+            if (xs.nodes && (xs.parent !== ss || ss.first !== xs) && "undefined" !== typeof xs.raws.before) return ds = xs.raws.before, ds.includes("\n") && (ds = ds.replace(/[^\n]+$/, "")), !1
+          })), ds && (ds = ds.replace(/\S/g, "")), ds
         }
-        rawColon(UU) {
-          let uU;
-          return UU.walkDecls((UU => {
-            if ("undefined" !== typeof UU.raws.between) return uU = UU.raws.between.replace(/[^\s:]/g, ""), !1
-          })), uU
+        rawColon(ss) {
+          let ds;
+          return ss.walkDecls((ss => {
+            if ("undefined" !== typeof ss.raws.between) return ds = ss.raws.between.replace(/[^\s:]/g, ""), !1
+          })), ds
         }
-        rawEmptyBody(UU) {
-          let uU;
-          return UU.walk((UU => {
-            if (UU.nodes && 0 === UU.nodes.length && (uU = UU.raws.after, "undefined" !== typeof uU)) return !1
-          })), uU
+        rawEmptyBody(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if (ss.nodes && 0 === ss.nodes.length && (ds = ss.raws.after, "undefined" !== typeof ds)) return !1
+          })), ds
         }
-        rawIndent(UU) {
-          if (UU.raws.indent) return UU.raws.indent;
-          let uU;
-          return UU.walk((FU => {
-            let tU = FU.parent;
-            if (tU && tU !== UU && tU.parent && tU.parent === UU && "undefined" !== typeof FU.raws.before) {
-              let UU = FU.raws.before.split("\n");
-              return uU = UU[UU.length - 1], uU = uU.replace(/\S/g, ""), !1
+        rawIndent(ss) {
+          if (ss.raws.indent) return ss.raws.indent;
+          let ds;
+          return ss.walk((xs => {
+            let fs = xs.parent;
+            if (fs && fs !== ss && fs.parent && fs.parent === ss && "undefined" !== typeof xs.raws.before) {
+              let ss = xs.raws.before.split("\n");
+              return ds = ss[ss.length - 1], ds = ds.replace(/\S/g, ""), !1
             }
-          })), uU
+          })), ds
         }
-        rawSemicolon(UU) {
-          let uU;
-          return UU.walk((UU => {
-            if (UU.nodes && UU.nodes.length && "decl" === UU.last.type && (uU = UU.raws.semicolon, "undefined" !== typeof uU)) return !1
-          })), uU
+        rawSemicolon(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if (ss.nodes && ss.nodes.length && "decl" === ss.last.type && (ds = ss.raws.semicolon, "undefined" !== typeof ds)) return !1
+          })), ds
         }
-        rawValue(UU, uU) {
-          let FU = UU[uU],
-            tU = UU.raws[uU];
-          return tU && tU.value === FU ? tU.raw : FU
+        rawValue(ss, ds) {
+          let xs = ss[ds],
+            fs = ss.raws[ds];
+          return fs && fs.value === xs ? fs.raw : xs
         }
-        root(UU) {
-          this.body(UU), UU.raws.after && this.builder(UU.raws.after)
+        root(ss) {
+          this.body(ss), ss.raws.after && this.builder(ss.raws.after)
         }
-        rule(UU) {
-          this.block(UU, this.rawValue(UU, "selector")), UU.raws.ownSemicolon && this.builder(UU.raws.ownSemicolon, UU, "end")
+        rule(ss) {
+          this.block(ss, this.rawValue(ss, "selector")), ss.raws.ownSemicolon && this.builder(ss.raws.ownSemicolon, ss, "end")
         }
-        stringify(UU, uU) {
-          if (!this[UU.type]) throw new Error("Unknown AST node type " + UU.type + ". Maybe you need to change PostCSS stringifier.");
-          this[UU.type](UU, uU)
+        stringify(ss, ds) {
+          if (!this[ss.type]) throw new Error("Unknown AST node type " + ss.type + ". Maybe you need to change PostCSS stringifier.");
+          this[ss.type](ss, ds)
         }
       }
-      return it = uU, uU.default = uU, it
+      return ex = ds, ds.default = ds, ex
     }
 
-    function Pa() {
-      if (Pt) return Gt;
-      Pt = 1;
-      let UU = Ga();
+    function Wf() {
+      if (bx) return Sx;
+      bx = 1;
+      let ss = bf();
 
-      function uU(uU, FU) {
-        new UU(FU).stringify(uU)
+      function ds(ds, xs) {
+        new ss(xs).stringify(ds)
       }
-      return Gt = uU, uU.default = uU, Gt
+      return Sx = ds, ds.default = ds, Sx
     }
 
-    function ha() {
-      if (Et) return ht;
-      Et = 1;
+    function Hf() {
+      if (cx) return Wx;
+      cx = 1;
       let {
-        isClean: UU,
-        my: uU
-      } = sa(), FU = Ct(), tU = Ga(), aU = Pa();
+        isClean: ss,
+        my: ds
+      } = Sf(), xs = ux(), fs = bf(), Bs = Wf();
 
-      function gU(UU, uU) {
-        let FU = new UU.constructor;
-        for (let tU in UU) {
-          if (!Object.prototype.hasOwnProperty.call(UU, tU)) continue;
-          if ("proxyCache" === tU) continue;
-          let aU = UU[tU],
-            pU = typeof aU;
-          "parent" === tU && "object" === pU ? uU && (FU[tU] = uU) : "source" === tU ? FU[tU] = aU : Array.isArray(aU) ? FU[tU] = aU.map((UU => gU(UU, FU))) : ("object" === pU && null !== aU && (aU = gU(aU)), FU[tU] = aU)
+      function Gs(ss, ds) {
+        let xs = new ss.constructor;
+        for (let fs in ss) {
+          if (!Object.prototype.hasOwnProperty.call(ss, fs)) continue;
+          if ("proxyCache" === fs) continue;
+          let Bs = ss[fs],
+            Ys = typeof Bs;
+          "parent" === fs && "object" === Ys ? ds && (xs[fs] = ds) : "source" === fs ? xs[fs] = Bs : Array.isArray(Bs) ? xs[fs] = Bs.map((ss => Gs(ss, xs))) : ("object" === Ys && null !== Bs && (Bs = Gs(Bs)), xs[fs] = Bs)
         }
-        return FU
+        return xs
       }
-      class pU {
+      class Ys {
         constructor() {
-          let FU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          this.raws = {}, this[UU] = !1, this[uU] = !0;
-          for (let UU in FU)
-            if ("nodes" === UU) {
+          let xs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          this.raws = {}, this[ss] = !1, this[ds] = !0;
+          for (let ss in xs)
+            if ("nodes" === ss) {
               this.nodes = [];
-              for (let uU of FU[UU]) "function" === typeof uU.clone ? this.append(uU.clone()) : this.append(uU)
-            } else this[UU] = FU[UU]
+              for (let ds of xs[ss]) "function" === typeof ds.clone ? this.append(ds.clone()) : this.append(ds)
+            } else this[ss] = xs[ss]
         }
-        addToError(UU) {
-          if (UU.postcssNode = this, UU.stack && this.source && /\n\s{4}at /.test(UU.stack)) {
-            let uU = this.source;
-            UU.stack = UU.stack.replace(/\n\s{4}at /, `$&${uU.input.from}:${uU.start.line}:${uU.start.column}$&`)
+        addToError(ss) {
+          if (ss.postcssNode = this, ss.stack && this.source && /\n\s{4}at /.test(ss.stack)) {
+            let ds = this.source;
+            ss.stack = ss.stack.replace(/\n\s{4}at /, `$&${ds.input.from}:${ds.start.line}:${ds.start.column}$&`)
           }
-          return UU
+          return ss
         }
-        after(UU) {
-          return this.parent.insertAfter(this, UU), this
+        after(ss) {
+          return this.parent.insertAfter(this, ss), this
         }
         assign() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          for (let uU in UU) this[uU] = UU[uU];
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          for (let ds in ss) this[ds] = ss[ds];
           return this
         }
-        before(UU) {
-          return this.parent.insertBefore(this, UU), this
+        before(ss) {
+          return this.parent.insertBefore(this, ss), this
         }
-        cleanRaws(UU) {
-          delete this.raws.before, delete this.raws.after, UU || delete this.raws.between
+        cleanRaws(ss) {
+          delete this.raws.before, delete this.raws.after, ss || delete this.raws.between
         }
         clone() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            uU = gU(this);
-          for (let FU in UU) uU[FU] = UU[FU];
-          return uU
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            ds = Gs(this);
+          for (let xs in ss) ds[xs] = ss[xs];
+          return ds
         }
         cloneAfter() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            uU = this.clone(UU);
-          return this.parent.insertAfter(this, uU), uU
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            ds = this.clone(ss);
+          return this.parent.insertAfter(this, ds), ds
         }
         cloneBefore() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            uU = this.clone(UU);
-          return this.parent.insertBefore(this, uU), uU
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            ds = this.clone(ss);
+          return this.parent.insertBefore(this, ds), ds
         }
-        error(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        error(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
           if (this.source) {
             let {
-              end: FU,
-              start: tU
-            } = this.rangeBy(uU);
-            return this.source.input.error(UU, {
-              column: tU.column,
-              line: tU.line
+              end: xs,
+              start: fs
+            } = this.rangeBy(ds);
+            return this.source.input.error(ss, {
+              column: fs.column,
+              line: fs.line
             }, {
-              column: FU.column,
-              line: FU.line
-            }, uU)
+              column: xs.column,
+              line: xs.line
+            }, ds)
           }
-          return new FU(UU)
+          return new xs(ss)
         }
         getProxyProcessor() {
           return {
-            get: (UU, uU) => "proxyOf" === uU ? UU : "root" === uU ? () => UU.root().toProxy() : UU[uU],
-            set: (UU, uU, FU) => (UU[uU] === FU || (UU[uU] = FU, "prop" !== uU && "value" !== uU && "name" !== uU && "params" !== uU && "important" !== uU && "text" !== uU || UU.markDirty()), !0)
+            get: (ss, ds) => "proxyOf" === ds ? ss : "root" === ds ? () => ss.root().toProxy() : ss[ds],
+            set: (ss, ds, xs) => (ss[ds] === xs || (ss[ds] = xs, "prop" !== ds && "value" !== ds && "name" !== ds && "params" !== ds && "important" !== ds && "text" !== ds || ss.markDirty()), !0)
           }
         }
         markDirty() {
-          if (this[UU]) {
-            this[UU] = !1;
-            let uU = this;
-            for (; uU = uU.parent;) uU[UU] = !1
+          if (this[ss]) {
+            this[ss] = !1;
+            let ds = this;
+            for (; ds = ds.parent;) ds[ss] = !1
           }
         }
         next() {
           if (!this.parent) return;
-          let UU = this.parent.index(this);
-          return this.parent.nodes[UU + 1]
+          let ss = this.parent.index(this);
+          return this.parent.nodes[ss + 1]
         }
-        positionBy(UU, uU) {
-          let FU = this.source.start;
-          if (UU.index) FU = this.positionInside(UU.index, uU);
-          else if (UU.word) {
-            let tU = (uU = this.toString()).indexOf(UU.word); - 1 !== tU && (FU = this.positionInside(tU, uU))
+        positionBy(ss, ds) {
+          let xs = this.source.start;
+          if (ss.index) xs = this.positionInside(ss.index, ds);
+          else if (ss.word) {
+            let fs = (ds = this.toString()).indexOf(ss.word); - 1 !== fs && (xs = this.positionInside(fs, ds))
           }
-          return FU
+          return xs
         }
-        positionInside(UU, uU) {
-          let FU = uU || this.toString(),
-            tU = this.source.start.column,
-            aU = this.source.start.line;
-          for (let gU = 0; gU < UU; gU++) "\n" === FU[gU] ? (tU = 1, aU += 1) : tU += 1;
+        positionInside(ss, ds) {
+          let xs = ds || this.toString(),
+            fs = this.source.start.column,
+            Bs = this.source.start.line;
+          for (let Gs = 0; Gs < ss; Gs++) "\n" === xs[Gs] ? (fs = 1, Bs += 1) : fs += 1;
           return {
-            column: tU,
-            line: aU
+            column: fs,
+            line: Bs
           }
         }
         prev() {
           if (!this.parent) return;
-          let UU = this.parent.index(this);
-          return this.parent.nodes[UU - 1]
+          let ss = this.parent.index(this);
+          return this.parent.nodes[ss - 1]
         }
-        rangeBy(UU) {
-          let uU = {
+        rangeBy(ss) {
+          let ds = {
               column: this.source.start.column,
               line: this.source.start.line
             },
-            FU = this.source.end ? {
+            xs = this.source.end ? {
               column: this.source.end.column + 1,
               line: this.source.end.line
             } : {
-              column: uU.column + 1,
-              line: uU.line
+              column: ds.column + 1,
+              line: ds.line
             };
-          if (UU.word) {
-            let tU = this.toString(),
-              aU = tU.indexOf(UU.word); - 1 !== aU && (uU = this.positionInside(aU, tU), FU = this.positionInside(aU + UU.word.length, tU))
-          } else UU.start ? uU = {
-            column: UU.start.column,
-            line: UU.start.line
-          } : UU.index && (uU = this.positionInside(UU.index)), UU.end ? FU = {
-            column: UU.end.column,
-            line: UU.end.line
-          } : "number" === typeof UU.endIndex ? FU = this.positionInside(UU.endIndex) : UU.index && (FU = this.positionInside(UU.index + 1));
-          return (FU.line < uU.line || FU.line === uU.line && FU.column <= uU.column) && (FU = {
-            column: uU.column + 1,
-            line: uU.line
+          if (ss.word) {
+            let fs = this.toString(),
+              Bs = fs.indexOf(ss.word); - 1 !== Bs && (ds = this.positionInside(Bs, fs), xs = this.positionInside(Bs + ss.word.length, fs))
+          } else ss.start ? ds = {
+            column: ss.start.column,
+            line: ss.start.line
+          } : ss.index && (ds = this.positionInside(ss.index)), ss.end ? xs = {
+            column: ss.end.column,
+            line: ss.end.line
+          } : "number" === typeof ss.endIndex ? xs = this.positionInside(ss.endIndex) : ss.index && (xs = this.positionInside(ss.index + 1));
+          return (xs.line < ds.line || xs.line === ds.line && xs.column <= ds.column) && (xs = {
+            column: ds.column + 1,
+            line: ds.line
           }), {
-            end: FU,
-            start: uU
+            end: xs,
+            start: ds
           }
         }
-        raw(UU, uU) {
-          return (new tU).raw(this, UU, uU)
+        raw(ss, ds) {
+          return (new fs).raw(this, ss, ds)
         }
         remove() {
           return this.parent && this.parent.removeChild(this), this.parent = void 0, this
         }
         replaceWith() {
           if (this.parent) {
-            let tU = this,
-              aU = !1;
-            for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-            for (let UU of uU) UU === this ? aU = !0 : aU ? (this.parent.insertAfter(tU, UU), tU = UU) : this.parent.insertBefore(tU, UU);
-            aU || this.remove()
+            let fs = this,
+              Bs = !1;
+            for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+            for (let ss of ds) ss === this ? Bs = !0 : Bs ? (this.parent.insertAfter(fs, ss), fs = ss) : this.parent.insertBefore(fs, ss);
+            Bs || this.remove()
           }
           return this
         }
         root() {
-          let UU = this;
-          for (; UU.parent && "document" !== UU.parent.type;) UU = UU.parent;
-          return UU
+          let ss = this;
+          for (; ss.parent && "document" !== ss.parent.type;) ss = ss.parent;
+          return ss
         }
-        toJSON(UU, uU) {
-          let FU = {},
-            tU = null == uU;
-          uU = uU || new Map;
-          let aU = 0;
-          for (let gU in this) {
-            if (!Object.prototype.hasOwnProperty.call(this, gU)) continue;
-            if ("parent" === gU || "proxyCache" === gU) continue;
-            let UU = this[gU];
-            if (Array.isArray(UU)) FU[gU] = UU.map((UU => "object" === typeof UU && UU.toJSON ? UU.toJSON(null, uU) : UU));
-            else if ("object" === typeof UU && UU.toJSON) FU[gU] = UU.toJSON(null, uU);
-            else if ("source" === gU) {
-              let tU = uU.get(UU.input);
-              null == tU && (tU = aU, uU.set(UU.input, aU), aU++), FU[gU] = {
-                end: UU.end,
-                inputId: tU,
-                start: UU.start
+        toJSON(ss, ds) {
+          let xs = {},
+            fs = null == ds;
+          ds = ds || new Map;
+          let Bs = 0;
+          for (let Gs in this) {
+            if (!Object.prototype.hasOwnProperty.call(this, Gs)) continue;
+            if ("parent" === Gs || "proxyCache" === Gs) continue;
+            let ss = this[Gs];
+            if (Array.isArray(ss)) xs[Gs] = ss.map((ss => "object" === typeof ss && ss.toJSON ? ss.toJSON(null, ds) : ss));
+            else if ("object" === typeof ss && ss.toJSON) xs[Gs] = ss.toJSON(null, ds);
+            else if ("source" === Gs) {
+              let fs = ds.get(ss.input);
+              null == fs && (fs = Bs, ds.set(ss.input, Bs), Bs++), xs[Gs] = {
+                end: ss.end,
+                inputId: fs,
+                start: ss.start
               }
-            } else FU[gU] = UU
+            } else xs[Gs] = ss
           }
-          return tU && (FU.inputs = [...uU.keys()].map((UU => UU.toJSON()))), FU
+          return fs && (xs.inputs = [...ds.keys()].map((ss => ss.toJSON()))), xs
         }
         toProxy() {
           return this.proxyCache || (this.proxyCache = new Proxy(this, this.getProxyProcessor())), this.proxyCache
         }
         toString() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : aU;
-          UU.stringify && (UU = UU.stringify);
-          let uU = "";
-          return UU(this, (UU => {
-            uU += UU
-          })), uU
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bs;
+          ss.stringify && (ss = ss.stringify);
+          let ds = "";
+          return ss(this, (ss => {
+            ds += ss
+          })), ds
         }
-        warn(UU, uU, FU) {
-          let tU = {
+        warn(ss, ds, xs) {
+          let fs = {
             node: this
           };
-          for (let aU in FU) tU[aU] = FU[aU];
-          return UU.warn(uU, tU)
+          for (let Bs in xs) fs[Bs] = xs[Bs];
+          return ss.warn(ds, fs)
         }
         get proxyOf() {
           return this
         }
       }
-      return ht = pU, pU.default = pU, ht
+      return Wx = Ys, Ys.default = Ys, Wx
     }
 
-    function Ea() {
-      if (ct) return yt;
-      ct = 1;
-      let UU = ha();
-      class uU extends UU {
-        constructor(UU) {
-          UU && "undefined" !== typeof UU.value && "string" !== typeof UU.value && (UU = {
-            ...UU,
-            value: String(UU.value)
-          }), super(UU), this.type = "decl"
+    function vf() {
+      if (vx) return Hx;
+      vx = 1;
+      let ss = Hf();
+      class ds extends ss {
+        constructor(ss) {
+          ss && "undefined" !== typeof ss.value && "string" !== typeof ss.value && (ss = {
+            ...ss,
+            value: String(ss.value)
+          }), super(ss), this.type = "decl"
         }
         get variable() {
           return this.prop.startsWith("--") || "$" === this.prop[0]
         }
       }
-      return yt = uU, uU.default = uU, yt
+      return Hx = ds, ds.default = ds, Hx
     }
 
-    function ya() {
-      if (Jt) return zt;
-      Jt = 1;
-      return zt = {
+    function Uf() {
+      if (Tx) return Ux;
+      Tx = 1;
+      return Ux = {
         nanoid: function() {
-          let UU = "",
-            uU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
-          for (; uU--;) UU += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
-          return UU
+          let ss = "",
+            ds = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
+          for (; ds--;) ss += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
+          return ss
         },
-        customAlphabet: function(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
+        customAlphabet: function(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
           return function() {
-            let FU = "",
-              tU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uU;
-            for (; tU--;) FU += UU[Math.random() * UU.length | 0];
-            return FU
+            let xs = "",
+              fs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ds;
+            for (; fs--;) xs += ss[Math.random() * ss.length | 0];
+            return xs
           }
         }
-      }, zt
+      }, Ux
     }
 
-    function ca() {
-      if (Zt) return St;
-      Zt = 1;
+    function Tf() {
+      if (Zx) return yx;
+      Zx = 1;
       let {
-        SourceMapConsumer: UU,
-        SourceMapGenerator: uU
-      } = et, {
-        existsSync: FU,
-        readFileSync: tU
-      } = et, {
-        dirname: aU,
-        join: gU
-      } = et;
-      class pU {
-        constructor(UU, uU) {
-          if (!1 === uU.map) return;
-          this.loadAnnotation(UU), this.inline = this.startWith(this.annotation, "data:");
-          let FU = uU.map ? uU.map.prev : void 0,
-            tU = this.loadMap(uU.from, FU);
-          !this.mapFile && uU.from && (this.mapFile = uU.from), this.mapFile && (this.root = aU(this.mapFile)), tU && (this.text = tU)
+        SourceMapConsumer: ss,
+        SourceMapGenerator: ds
+      } = ix, {
+        existsSync: xs,
+        readFileSync: fs
+      } = ix, {
+        dirname: Bs,
+        join: Gs
+      } = ix;
+      class Ys {
+        constructor(ss, ds) {
+          if (!1 === ds.map) return;
+          this.loadAnnotation(ss), this.inline = this.startWith(this.annotation, "data:");
+          let xs = ds.map ? ds.map.prev : void 0,
+            fs = this.loadMap(ds.from, xs);
+          !this.mapFile && ds.from && (this.mapFile = ds.from), this.mapFile && (this.root = Bs(this.mapFile)), fs && (this.text = fs)
         }
         consumer() {
-          return this.consumerCache || (this.consumerCache = new UU(this.text)), this.consumerCache
+          return this.consumerCache || (this.consumerCache = new ss(this.text)), this.consumerCache
         }
-        decodeInline(UU) {
-          if (/^data:application\/json;charset=utf-?8,/.test(UU) || /^data:application\/json,/.test(UU)) return decodeURIComponent(UU.substr(RegExp.lastMatch.length));
-          if (/^data:application\/json;charset=utf-?8;base64,/.test(UU) || /^data:application\/json;base64,/.test(UU)) return uU = UU.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(uU, "base64").toString() : window.atob(uU);
-          var uU;
-          let FU = UU.match(/data:application\/json;([^,]+),/)[1];
-          throw new Error("Unsupported source map encoding " + FU)
+        decodeInline(ss) {
+          if (/^data:application\/json;charset=utf-?8,/.test(ss) || /^data:application\/json,/.test(ss)) return decodeURIComponent(ss.substr(RegExp.lastMatch.length));
+          if (/^data:application\/json;charset=utf-?8;base64,/.test(ss) || /^data:application\/json;base64,/.test(ss)) return ds = ss.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(ds, "base64").toString() : window.atob(ds);
+          var ds;
+          let xs = ss.match(/data:application\/json;([^,]+),/)[1];
+          throw new Error("Unsupported source map encoding " + xs)
         }
-        getAnnotationURL(UU) {
-          return UU.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
+        getAnnotationURL(ss) {
+          return ss.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
         }
-        isMap(UU) {
-          return "object" === typeof UU && ("string" === typeof UU.mappings || "string" === typeof UU._mappings || Array.isArray(UU.sections))
+        isMap(ss) {
+          return "object" === typeof ss && ("string" === typeof ss.mappings || "string" === typeof ss._mappings || Array.isArray(ss.sections))
         }
-        loadAnnotation(UU) {
-          let uU = UU.match(/\/\*\s*# sourceMappingURL=/gm);
-          if (!uU) return;
-          let FU = UU.lastIndexOf(uU.pop()),
-            tU = UU.indexOf("*/", FU);
-          FU > -1 && tU > -1 && (this.annotation = this.getAnnotationURL(UU.substring(FU, tU)))
+        loadAnnotation(ss) {
+          let ds = ss.match(/\/\*\s*# sourceMappingURL=/gm);
+          if (!ds) return;
+          let xs = ss.lastIndexOf(ds.pop()),
+            fs = ss.indexOf("*/", xs);
+          xs > -1 && fs > -1 && (this.annotation = this.getAnnotationURL(ss.substring(xs, fs)))
         }
-        loadFile(UU) {
-          if (this.root = aU(UU), FU(UU)) return this.mapFile = UU, tU(UU, "utf-8").toString().trim()
+        loadFile(ss) {
+          if (this.root = Bs(ss), xs(ss)) return this.mapFile = ss, fs(ss, "utf-8").toString().trim()
         }
-        loadMap(FU, tU) {
-          if (!1 === tU) return !1;
-          if (tU) {
-            if ("string" === typeof tU) return tU;
-            if ("function" !== typeof tU) {
-              if (tU instanceof UU) return uU.fromSourceMap(tU).toString();
-              if (tU instanceof uU) return tU.toString();
-              if (this.isMap(tU)) return JSON.stringify(tU);
-              throw new Error("Unsupported previous source map format: " + tU.toString())
+        loadMap(xs, fs) {
+          if (!1 === fs) return !1;
+          if (fs) {
+            if ("string" === typeof fs) return fs;
+            if ("function" !== typeof fs) {
+              if (fs instanceof ss) return ds.fromSourceMap(fs).toString();
+              if (fs instanceof ds) return fs.toString();
+              if (this.isMap(fs)) return JSON.stringify(fs);
+              throw new Error("Unsupported previous source map format: " + fs.toString())
             } {
-              let UU = tU(FU);
-              if (UU) {
-                let uU = this.loadFile(UU);
-                if (!uU) throw new Error("Unable to load previous source map: " + UU.toString());
-                return uU
+              let ss = fs(xs);
+              if (ss) {
+                let ds = this.loadFile(ss);
+                if (!ds) throw new Error("Unable to load previous source map: " + ss.toString());
+                return ds
               }
             }
           } else {
             if (this.inline) return this.decodeInline(this.annotation);
             if (this.annotation) {
-              let UU = this.annotation;
-              return FU && (UU = gU(aU(FU), UU)), this.loadFile(UU)
+              let ss = this.annotation;
+              return xs && (ss = Gs(Bs(xs), ss)), this.loadFile(ss)
             }
           }
         }
-        startWith(UU, uU) {
-          return !!UU && UU.substr(0, uU.length) === uU
+        startWith(ss, ds) {
+          return !!ss && ss.substr(0, ds.length) === ds
         }
         withContent() {
           return !!(this.consumer().sourcesContent && this.consumer().sourcesContent.length > 0)
         }
       }
-      return St = pU, pU.default = pU, St
+      return yx = Ys, Ys.default = Ys, yx
     }
 
-    function za() {
-      if (Qt) return jt;
-      Qt = 1;
+    function yf() {
+      if (Ax) return Cx;
+      Ax = 1;
       let {
-        SourceMapConsumer: UU,
-        SourceMapGenerator: uU
-      } = et, {
-        fileURLToPath: FU,
-        pathToFileURL: tU
-      } = et, {
-        isAbsolute: aU,
-        resolve: gU
-      } = et, {
-        nanoid: pU
-      } = ya(), nU = et, NU = Ct(), dU = ca(), AU = Symbol("fromOffsetCache"), oU = Boolean(UU && uU), WU = Boolean(gU && aU);
-      class KU {
-        constructor(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (null === UU || "undefined" === typeof UU || "object" === typeof UU && !UU.toString) throw new Error(`PostCSS received ${UU} instead of CSS string`);
-          if (this.css = UU.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, uU.from && (!WU || /^\w+:\/\//.test(uU.from) || aU(uU.from) ? this.file = uU.from : this.file = gU(uU.from)), WU && oU) {
-            let UU = new dU(this.css, uU);
-            if (UU.text) {
-              this.map = UU;
-              let uU = UU.consumer().file;
-              !this.file && uU && (this.file = this.mapResolve(uU))
+        SourceMapConsumer: ss,
+        SourceMapGenerator: ds
+      } = ix, {
+        fileURLToPath: xs,
+        pathToFileURL: fs
+      } = ix, {
+        isAbsolute: Bs,
+        resolve: Gs
+      } = ix, {
+        nanoid: Ys
+      } = Uf(), Xs = ix, rs = ux(), Es = Tf(), qs = Symbol("fromOffsetCache"), Ns = Boolean(ss && ds), Ks = Boolean(Gs && Bs);
+      class ws {
+        constructor(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (null === ss || "undefined" === typeof ss || "object" === typeof ss && !ss.toString) throw new Error(`PostCSS received ${ss} instead of CSS string`);
+          if (this.css = ss.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, ds.from && (!Ks || /^\w+:\/\//.test(ds.from) || Bs(ds.from) ? this.file = ds.from : this.file = Gs(ds.from)), Ks && Ns) {
+            let ss = new Es(this.css, ds);
+            if (ss.text) {
+              this.map = ss;
+              let ds = ss.consumer().file;
+              !this.file && ds && (this.file = this.mapResolve(ds))
             }
           }
-          this.file || (this.id = "<input css " + pU(6) + ">"), this.map && (this.map.file = this.from)
+          this.file || (this.id = "<input css " + Ys(6) + ">"), this.map && (this.map.file = this.from)
         }
-        error(UU, uU, FU) {
-          let aU, gU, pU, nU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-          if (uU && "object" === typeof uU) {
-            let UU = uU,
-              tU = FU;
-            if ("number" === typeof UU.offset) {
-              let tU = this.fromOffset(UU.offset);
-              uU = tU.line, FU = tU.col
-            } else uU = UU.line, FU = UU.column;
-            if ("number" === typeof tU.offset) {
-              let UU = this.fromOffset(tU.offset);
-              gU = UU.line, pU = UU.col
-            } else gU = tU.line, pU = tU.column
-          } else if (!FU) {
-            let UU = this.fromOffset(uU);
-            uU = UU.line, FU = UU.col
+        error(ss, ds, xs) {
+          let Bs, Gs, Ys, Xs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+          if (ds && "object" === typeof ds) {
+            let ss = ds,
+              fs = xs;
+            if ("number" === typeof ss.offset) {
+              let fs = this.fromOffset(ss.offset);
+              ds = fs.line, xs = fs.col
+            } else ds = ss.line, xs = ss.column;
+            if ("number" === typeof fs.offset) {
+              let ss = this.fromOffset(fs.offset);
+              Gs = ss.line, Ys = ss.col
+            } else Gs = fs.line, Ys = fs.column
+          } else if (!xs) {
+            let ss = this.fromOffset(ds);
+            ds = ss.line, xs = ss.col
           }
-          let dU = this.origin(uU, FU, gU, pU);
-          return aU = dU ? new NU(UU, void 0 === dU.endLine ? dU.line : {
-            column: dU.column,
-            line: dU.line
-          }, void 0 === dU.endLine ? dU.column : {
-            column: dU.endColumn,
-            line: dU.endLine
-          }, dU.source, dU.file, nU.plugin) : new NU(UU, void 0 === gU ? uU : {
-            column: FU,
-            line: uU
-          }, void 0 === gU ? FU : {
-            column: pU,
-            line: gU
-          }, this.css, this.file, nU.plugin), aU.input = {
-            column: FU,
-            endColumn: pU,
-            endLine: gU,
-            line: uU,
+          let Es = this.origin(ds, xs, Gs, Ys);
+          return Bs = Es ? new rs(ss, void 0 === Es.endLine ? Es.line : {
+            column: Es.column,
+            line: Es.line
+          }, void 0 === Es.endLine ? Es.column : {
+            column: Es.endColumn,
+            line: Es.endLine
+          }, Es.source, Es.file, Xs.plugin) : new rs(ss, void 0 === Gs ? ds : {
+            column: xs,
+            line: ds
+          }, void 0 === Gs ? xs : {
+            column: Ys,
+            line: Gs
+          }, this.css, this.file, Xs.plugin), Bs.input = {
+            column: xs,
+            endColumn: Ys,
+            endLine: Gs,
+            line: ds,
             source: this.css
-          }, this.file && (tU && (aU.input.url = tU(this.file).toString()), aU.input.file = this.file), aU
+          }, this.file && (fs && (Bs.input.url = fs(this.file).toString()), Bs.input.file = this.file), Bs
         }
-        fromOffset(UU) {
-          let uU, FU;
-          if (this[AU]) FU = this[AU];
+        fromOffset(ss) {
+          let ds, xs;
+          if (this[qs]) xs = this[qs];
           else {
-            let UU = this.css.split("\n");
-            FU = new Array(UU.length);
-            let uU = 0;
-            for (let tU = 0, aU = UU.length; tU < aU; tU++) FU[tU] = uU, uU += UU[tU].length + 1;
-            this[AU] = FU
+            let ss = this.css.split("\n");
+            xs = new Array(ss.length);
+            let ds = 0;
+            for (let fs = 0, Bs = ss.length; fs < Bs; fs++) xs[fs] = ds, ds += ss[fs].length + 1;
+            this[qs] = xs
           }
-          uU = FU[FU.length - 1];
-          let tU = 0;
-          if (UU >= uU) tU = FU.length - 1;
+          ds = xs[xs.length - 1];
+          let fs = 0;
+          if (ss >= ds) fs = xs.length - 1;
           else {
-            let uU, aU = FU.length - 2;
-            for (; tU < aU;)
-              if (uU = tU + (aU - tU >> 1), UU < FU[uU]) aU = uU - 1;
+            let ds, Bs = xs.length - 2;
+            for (; fs < Bs;)
+              if (ds = fs + (Bs - fs >> 1), ss < xs[ds]) Bs = ds - 1;
               else {
-                if (!(UU >= FU[uU + 1])) {
-                  tU = uU;
+                if (!(ss >= xs[ds + 1])) {
+                  fs = ds;
                   break
                 }
-                tU = uU + 1
+                fs = ds + 1
               }
           }
           return {
-            col: UU - FU[tU] + 1,
-            line: tU + 1
+            col: ss - xs[fs] + 1,
+            line: fs + 1
           }
         }
-        mapResolve(UU) {
-          return /^\w+:\/\//.test(UU) ? UU : gU(this.map.consumer().sourceRoot || this.map.root || ".", UU)
+        mapResolve(ss) {
+          return /^\w+:\/\//.test(ss) ? ss : Gs(this.map.consumer().sourceRoot || this.map.root || ".", ss)
         }
-        origin(UU, uU, gU, pU) {
+        origin(ss, ds, Gs, Ys) {
           if (!this.map) return !1;
-          let nU, NU, dU = this.map.consumer(),
-            AU = dU.originalPositionFor({
-              column: uU,
-              line: UU
+          let Xs, rs, Es = this.map.consumer(),
+            qs = Es.originalPositionFor({
+              column: ds,
+              line: ss
             });
-          if (!AU.source) return !1;
-          "number" === typeof gU && (nU = dU.originalPositionFor({
-            column: pU,
-            line: gU
-          })), NU = aU(AU.source) ? tU(AU.source) : new URL(AU.source, this.map.consumer().sourceRoot || tU(this.map.mapFile));
-          let oU = {
-            column: AU.column,
-            endColumn: nU && nU.column,
-            endLine: nU && nU.line,
-            line: AU.line,
-            url: NU.toString()
+          if (!qs.source) return !1;
+          "number" === typeof Gs && (Xs = Es.originalPositionFor({
+            column: Ys,
+            line: Gs
+          })), rs = Bs(qs.source) ? fs(qs.source) : new URL(qs.source, this.map.consumer().sourceRoot || fs(this.map.mapFile));
+          let Ns = {
+            column: qs.column,
+            endColumn: Xs && Xs.column,
+            endLine: Xs && Xs.line,
+            line: qs.line,
+            url: rs.toString()
           };
-          if ("file:" === NU.protocol) {
-            if (!FU) throw new Error("file: protocol is not available in this PostCSS build");
-            oU.file = FU(NU)
+          if ("file:" === rs.protocol) {
+            if (!xs) throw new Error("file: protocol is not available in this PostCSS build");
+            Ns.file = xs(rs)
           }
-          let WU = dU.sourceContentFor(AU.source);
-          return WU && (oU.source = WU), oU
+          let Ks = Es.sourceContentFor(qs.source);
+          return Ks && (Ns.source = Ks), Ns
         }
         toJSON() {
-          let UU = {};
-          for (let uU of ["hasBOM", "css", "file", "id"]) null != this[uU] && (UU[uU] = this[uU]);
-          return this.map && (UU.map = {
+          let ss = {};
+          for (let ds of ["hasBOM", "css", "file", "id"]) null != this[ds] && (ss[ds] = this[ds]);
+          return this.map && (ss.map = {
             ...this.map
-          }, UU.map.consumerCache && (UU.map.consumerCache = void 0)), UU
+          }, ss.map.consumerCache && (ss.map.consumerCache = void 0)), ss
         }
         get from() {
           return this.file || this.id
         }
       }
-      return jt = KU, KU.default = KU, nU && nU.registerInput && nU.registerInput(KU), jt
+      return Cx = ws, ws.default = ws, Xs && Xs.registerInput && Xs.registerInput(ws), Cx
     }
 
-    function Ja() {
-      if (It) return rt;
-      It = 1;
+    function Zf() {
+      if (ax) return zx;
+      ax = 1;
       let {
-        SourceMapConsumer: UU,
-        SourceMapGenerator: uU
-      } = et, {
-        dirname: FU,
-        relative: tU,
-        resolve: aU,
-        sep: gU
-      } = et, {
-        pathToFileURL: pU
-      } = et, nU = za(), NU = Boolean(UU && uU), dU = Boolean(FU && aU && tU && gU);
-      return rt = class {
-        constructor(UU, uU, FU, tU) {
-          this.stringify = UU, this.mapOpts = FU.map || {}, this.root = uU, this.opts = FU, this.css = tU, this.originalCSS = tU, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
+        SourceMapConsumer: ss,
+        SourceMapGenerator: ds
+      } = ix, {
+        dirname: xs,
+        relative: fs,
+        resolve: Bs,
+        sep: Gs
+      } = ix, {
+        pathToFileURL: Ys
+      } = ix, Xs = yf(), rs = Boolean(ss && ds), Es = Boolean(xs && Bs && fs && Gs);
+      return zx = class {
+        constructor(ss, ds, xs, fs) {
+          this.stringify = ss, this.mapOpts = xs.map || {}, this.root = ds, this.opts = xs, this.css = fs, this.originalCSS = fs, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
         }
         addAnnotation() {
-          let UU;
-          UU = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
-          let uU = "\n";
-          this.css.includes("\r\n") && (uU = "\r\n"), this.css += uU + "/*# sourceMappingURL=" + UU + " */"
+          let ss;
+          ss = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
+          let ds = "\n";
+          this.css.includes("\r\n") && (ds = "\r\n"), this.css += ds + "/*# sourceMappingURL=" + ss + " */"
         }
         applyPrevMaps() {
-          for (let uU of this.previous()) {
-            let tU, aU = this.toUrl(this.path(uU.file)),
-              gU = uU.root || FU(uU.file);
-            !1 === this.mapOpts.sourcesContent ? (tU = new UU(uU.text), tU.sourcesContent && (tU.sourcesContent = null)) : tU = uU.consumer(), this.map.applySourceMap(tU, aU, this.toUrl(this.path(gU)))
+          for (let ds of this.previous()) {
+            let fs, Bs = this.toUrl(this.path(ds.file)),
+              Gs = ds.root || xs(ds.file);
+            !1 === this.mapOpts.sourcesContent ? (fs = new ss(ds.text), fs.sourcesContent && (fs.sourcesContent = null)) : fs = ds.consumer(), this.map.applySourceMap(fs, Bs, this.toUrl(this.path(Gs)))
           }
         }
         clearAnnotation() {
           if (!1 !== this.mapOpts.annotation)
             if (this.root) {
-              let UU;
-              for (let uU = this.root.nodes.length - 1; uU >= 0; uU--) UU = this.root.nodes[uU], "comment" === UU.type && 0 === UU.text.indexOf("# sourceMappingURL=") && this.root.removeChild(uU)
+              let ss;
+              for (let ds = this.root.nodes.length - 1; ds >= 0; ds--) ss = this.root.nodes[ds], "comment" === ss.type && 0 === ss.text.indexOf("# sourceMappingURL=") && this.root.removeChild(ds)
             } else this.css && (this.css = this.css.replace(/\n*?\/\*#[\S\s]*?\*\/$/gm, ""))
         }
         generate() {
-          if (this.clearAnnotation(), dU && NU && this.isMap()) return this.generateMap();
+          if (this.clearAnnotation(), Es && rs && this.isMap()) return this.generateMap();
           {
-            let UU = "";
-            return this.stringify(this.root, (uU => {
-              UU += uU
-            })), [UU]
+            let ss = "";
+            return this.stringify(this.root, (ds => {
+              ss += ds
+            })), [ss]
           }
         }
         generateMap() {
           if (this.root) this.generateString();
           else if (1 === this.previous().length) {
-            let UU = this.previous()[0].consumer();
-            UU.file = this.outputFile(), this.map = uU.fromSourceMap(UU, {
+            let ss = this.previous()[0].consumer();
+            ss.file = this.outputFile(), this.map = ds.fromSourceMap(ss, {
               ignoreInvalidMapping: !0
             })
-          } else this.map = new uU({
+          } else this.map = new ds({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           }), this.map.addMapping({
@@ -4477,14 +4478,14 @@ export const modules = {
           return this.isSourcesContent() && this.setSourcesContent(), this.root && this.previous().length > 0 && this.applyPrevMaps(), this.isAnnotation() && this.addAnnotation(), this.isInline() ? [this.css] : [this.css, this.map]
         }
         generateString() {
-          this.css = "", this.map = new uU({
+          this.css = "", this.map = new ds({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           });
-          let UU, FU, tU = 1,
-            aU = 1,
-            gU = "<no source>",
-            pU = {
+          let ss, xs, fs = 1,
+            Bs = 1,
+            Gs = "<no source>",
+            Ys = {
               generated: {
                 column: 0,
                 line: 0
@@ -4495,281 +4496,281 @@ export const modules = {
               },
               source: ""
             };
-          this.stringify(this.root, ((uU, nU, NU) => {
-            if (this.css += uU, nU && "end" !== NU && (pU.generated.line = tU, pU.generated.column = aU - 1, nU.source && nU.source.start ? (pU.source = this.sourcePath(nU), pU.original.line = nU.source.start.line, pU.original.column = nU.source.start.column - 1, this.map.addMapping(pU)) : (pU.source = gU, pU.original.line = 1, pU.original.column = 0, this.map.addMapping(pU))), UU = uU.match(/\n/g), UU ? (tU += UU.length, FU = uU.lastIndexOf("\n"), aU = uU.length - FU) : aU += uU.length, nU && "start" !== NU) {
-              let UU = nU.parent || {
+          this.stringify(this.root, ((ds, Xs, rs) => {
+            if (this.css += ds, Xs && "end" !== rs && (Ys.generated.line = fs, Ys.generated.column = Bs - 1, Xs.source && Xs.source.start ? (Ys.source = this.sourcePath(Xs), Ys.original.line = Xs.source.start.line, Ys.original.column = Xs.source.start.column - 1, this.map.addMapping(Ys)) : (Ys.source = Gs, Ys.original.line = 1, Ys.original.column = 0, this.map.addMapping(Ys))), ss = ds.match(/\n/g), ss ? (fs += ss.length, xs = ds.lastIndexOf("\n"), Bs = ds.length - xs) : Bs += ds.length, Xs && "start" !== rs) {
+              let ss = Xs.parent || {
                 raws: {}
               };
-              ("decl" === nU.type || "atrule" === nU.type && !nU.nodes) && nU === UU.last && !UU.raws.semicolon || (nU.source && nU.source.end ? (pU.source = this.sourcePath(nU), pU.original.line = nU.source.end.line, pU.original.column = nU.source.end.column - 1, pU.generated.line = tU, pU.generated.column = aU - 2, this.map.addMapping(pU)) : (pU.source = gU, pU.original.line = 1, pU.original.column = 0, pU.generated.line = tU, pU.generated.column = aU - 1, this.map.addMapping(pU)))
+              ("decl" === Xs.type || "atrule" === Xs.type && !Xs.nodes) && Xs === ss.last && !ss.raws.semicolon || (Xs.source && Xs.source.end ? (Ys.source = this.sourcePath(Xs), Ys.original.line = Xs.source.end.line, Ys.original.column = Xs.source.end.column - 1, Ys.generated.line = fs, Ys.generated.column = Bs - 2, this.map.addMapping(Ys)) : (Ys.source = Gs, Ys.original.line = 1, Ys.original.column = 0, Ys.generated.line = fs, Ys.generated.column = Bs - 1, this.map.addMapping(Ys)))
             }
           }))
         }
         isAnnotation() {
-          return !!this.isInline() || ("undefined" !== typeof this.mapOpts.annotation ? this.mapOpts.annotation : !this.previous().length || this.previous().some((UU => UU.annotation)))
+          return !!this.isInline() || ("undefined" !== typeof this.mapOpts.annotation ? this.mapOpts.annotation : !this.previous().length || this.previous().some((ss => ss.annotation)))
         }
         isInline() {
           if ("undefined" !== typeof this.mapOpts.inline) return this.mapOpts.inline;
-          let UU = this.mapOpts.annotation;
-          return ("undefined" === typeof UU || !0 === UU) && (!this.previous().length || this.previous().some((UU => UU.inline)))
+          let ss = this.mapOpts.annotation;
+          return ("undefined" === typeof ss || !0 === ss) && (!this.previous().length || this.previous().some((ss => ss.inline)))
         }
         isMap() {
           return "undefined" !== typeof this.opts.map ? !!this.opts.map : this.previous().length > 0
         }
         isSourcesContent() {
-          return "undefined" !== typeof this.mapOpts.sourcesContent ? this.mapOpts.sourcesContent : !this.previous().length || this.previous().some((UU => UU.withContent()))
+          return "undefined" !== typeof this.mapOpts.sourcesContent ? this.mapOpts.sourcesContent : !this.previous().length || this.previous().some((ss => ss.withContent()))
         }
         outputFile() {
           return this.opts.to ? this.path(this.opts.to) : this.opts.from ? this.path(this.opts.from) : "to.css"
         }
-        path(UU) {
-          if (this.mapOpts.absolute) return UU;
-          if (60 === UU.charCodeAt(0)) return UU;
-          if (/^\w+:\/\//.test(UU)) return UU;
-          let uU = this.memoizedPaths.get(UU);
-          if (uU) return uU;
-          let gU = this.opts.to ? FU(this.opts.to) : ".";
-          "string" === typeof this.mapOpts.annotation && (gU = FU(aU(gU, this.mapOpts.annotation)));
-          let pU = tU(gU, UU);
-          return this.memoizedPaths.set(UU, pU), pU
+        path(ss) {
+          if (this.mapOpts.absolute) return ss;
+          if (60 === ss.charCodeAt(0)) return ss;
+          if (/^\w+:\/\//.test(ss)) return ss;
+          let ds = this.memoizedPaths.get(ss);
+          if (ds) return ds;
+          let Gs = this.opts.to ? xs(this.opts.to) : ".";
+          "string" === typeof this.mapOpts.annotation && (Gs = xs(Bs(Gs, this.mapOpts.annotation)));
+          let Ys = fs(Gs, ss);
+          return this.memoizedPaths.set(ss, Ys), Ys
         }
         previous() {
           if (!this.previousMaps)
-            if (this.previousMaps = [], this.root) this.root.walk((UU => {
-              if (UU.source && UU.source.input.map) {
-                let uU = UU.source.input.map;
-                this.previousMaps.includes(uU) || this.previousMaps.push(uU)
+            if (this.previousMaps = [], this.root) this.root.walk((ss => {
+              if (ss.source && ss.source.input.map) {
+                let ds = ss.source.input.map;
+                this.previousMaps.includes(ds) || this.previousMaps.push(ds)
               }
             }));
             else {
-              let UU = new nU(this.originalCSS, this.opts);
-              UU.map && this.previousMaps.push(UU.map)
+              let ss = new Xs(this.originalCSS, this.opts);
+              ss.map && this.previousMaps.push(ss.map)
             } return this.previousMaps
         }
         setSourcesContent() {
-          let UU = {};
-          if (this.root) this.root.walk((uU => {
-            if (uU.source) {
-              let FU = uU.source.input.from;
-              if (FU && !UU[FU]) {
-                UU[FU] = !0;
-                let tU = this.usesFileUrls ? this.toFileUrl(FU) : this.toUrl(this.path(FU));
-                this.map.setSourceContent(tU, uU.source.input.css)
+          let ss = {};
+          if (this.root) this.root.walk((ds => {
+            if (ds.source) {
+              let xs = ds.source.input.from;
+              if (xs && !ss[xs]) {
+                ss[xs] = !0;
+                let fs = this.usesFileUrls ? this.toFileUrl(xs) : this.toUrl(this.path(xs));
+                this.map.setSourceContent(fs, ds.source.input.css)
               }
             }
           }));
           else if (this.css) {
-            let UU = this.opts.from ? this.toUrl(this.path(this.opts.from)) : "<no source>";
-            this.map.setSourceContent(UU, this.css)
+            let ss = this.opts.from ? this.toUrl(this.path(this.opts.from)) : "<no source>";
+            this.map.setSourceContent(ss, this.css)
           }
         }
-        sourcePath(UU) {
-          return this.mapOpts.from ? this.toUrl(this.mapOpts.from) : this.usesFileUrls ? this.toFileUrl(UU.source.input.from) : this.toUrl(this.path(UU.source.input.from))
+        sourcePath(ss) {
+          return this.mapOpts.from ? this.toUrl(this.mapOpts.from) : this.usesFileUrls ? this.toFileUrl(ss.source.input.from) : this.toUrl(this.path(ss.source.input.from))
         }
-        toBase64(UU) {
-          return Buffer ? Buffer.from(UU).toString("base64") : window.btoa(unescape(encodeURIComponent(UU)))
+        toBase64(ss) {
+          return Buffer ? Buffer.from(ss).toString("base64") : window.btoa(unescape(encodeURIComponent(ss)))
         }
-        toFileUrl(UU) {
-          let uU = this.memoizedFileURLs.get(UU);
-          if (uU) return uU;
-          if (pU) {
-            let uU = pU(UU).toString();
-            return this.memoizedFileURLs.set(UU, uU), uU
+        toFileUrl(ss) {
+          let ds = this.memoizedFileURLs.get(ss);
+          if (ds) return ds;
+          if (Ys) {
+            let ds = Ys(ss).toString();
+            return this.memoizedFileURLs.set(ss, ds), ds
           }
           throw new Error("`map.absolute` option is not available in this PostCSS build")
         }
-        toUrl(UU) {
-          let uU = this.memoizedURLs.get(UU);
-          if (uU) return uU;
-          "\\" === gU && (UU = UU.replace(/\\/g, "/"));
-          let FU = encodeURI(UU).replace(/[#?]/g, encodeURIComponent);
-          return this.memoizedURLs.set(UU, FU), FU
+        toUrl(ss) {
+          let ds = this.memoizedURLs.get(ss);
+          if (ds) return ds;
+          "\\" === Gs && (ss = ss.replace(/\\/g, "/"));
+          let xs = encodeURI(ss).replace(/[#?]/g, encodeURIComponent);
+          return this.memoizedURLs.set(ss, xs), xs
         }
       }
     }
 
-    function Sa() {
-      if (Bt) return kt;
-      Bt = 1;
-      let UU = ha();
-      class uU extends UU {
-        constructor(UU) {
-          super(UU), this.type = "comment"
+    function Cf() {
+      if (ox) return lx;
+      ox = 1;
+      let ss = Hf();
+      class ds extends ss {
+        constructor(ss) {
+          super(ss), this.type = "comment"
         }
       }
-      return kt = uU, uU.default = uU, kt
+      return lx = ds, ds.default = ds, lx
     }
 
-    function Za() {
-      if (Xt) return Mt;
-      Xt = 1;
-      let UU, uU, FU, tU, {
-          isClean: aU,
-          my: gU
-        } = sa(),
-        pU = Ea(),
-        nU = Sa(),
-        NU = ha();
+    function Af() {
+      if (Ix) return mx;
+      Ix = 1;
+      let ss, ds, xs, fs, {
+          isClean: Bs,
+          my: Gs
+        } = Sf(),
+        Ys = vf(),
+        Xs = Cf(),
+        rs = Hf();
 
-      function dU(UU) {
-        return UU.map((UU => (UU.nodes && (UU.nodes = dU(UU.nodes)), delete UU.source, UU)))
+      function Es(ss) {
+        return ss.map((ss => (ss.nodes && (ss.nodes = Es(ss.nodes)), delete ss.source, ss)))
       }
 
-      function AU(UU) {
-        if (UU[aU] = !1, UU.proxyOf.nodes)
-          for (let uU of UU.proxyOf.nodes) AU(uU)
+      function qs(ss) {
+        if (ss[Bs] = !1, ss.proxyOf.nodes)
+          for (let ds of ss.proxyOf.nodes) qs(ds)
       }
-      class oU extends NU {
+      class Ns extends rs {
         append() {
-          for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-          for (let tU of uU) {
-            let UU = this.normalize(tU, this.last);
-            for (let uU of UU) this.proxyOf.nodes.push(uU)
+          for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+          for (let fs of ds) {
+            let ss = this.normalize(fs, this.last);
+            for (let ds of ss) this.proxyOf.nodes.push(ds)
           }
           return this.markDirty(), this
         }
-        cleanRaws(UU) {
-          if (super.cleanRaws(UU), this.nodes)
-            for (let uU of this.nodes) uU.cleanRaws(UU)
+        cleanRaws(ss) {
+          if (super.cleanRaws(ss), this.nodes)
+            for (let ds of this.nodes) ds.cleanRaws(ss)
         }
-        each(UU) {
+        each(ss) {
           if (!this.proxyOf.nodes) return;
-          let uU, FU, tU = this.getIterator();
-          for (; this.indexes[tU] < this.proxyOf.nodes.length && (uU = this.indexes[tU], FU = UU(this.proxyOf.nodes[uU], uU), !1 !== FU);) this.indexes[tU] += 1;
-          return delete this.indexes[tU], FU
+          let ds, xs, fs = this.getIterator();
+          for (; this.indexes[fs] < this.proxyOf.nodes.length && (ds = this.indexes[fs], xs = ss(this.proxyOf.nodes[ds], ds), !1 !== xs);) this.indexes[fs] += 1;
+          return delete this.indexes[fs], xs
         }
-        every(UU) {
-          return this.nodes.every(UU)
+        every(ss) {
+          return this.nodes.every(ss)
         }
         getIterator() {
           this.lastEach || (this.lastEach = 0), this.indexes || (this.indexes = {}), this.lastEach += 1;
-          let UU = this.lastEach;
-          return this.indexes[UU] = 0, UU
+          let ss = this.lastEach;
+          return this.indexes[ss] = 0, ss
         }
         getProxyProcessor() {
           return {
-            get: (UU, uU) => "proxyOf" === uU ? UU : UU[uU] ? "each" === uU || "string" === typeof uU && uU.startsWith("walk") ? function() {
-              for (var FU = arguments.length, tU = new Array(FU), aU = 0; aU < FU; aU++) tU[aU] = arguments[aU];
-              return UU[uU](...tU.map((UU => "function" === typeof UU ? (uU, FU) => UU(uU.toProxy(), FU) : UU)))
-            } : "every" === uU || "some" === uU ? FU => UU[uU]((function(UU) {
-              for (var uU = arguments.length, tU = new Array(uU > 1 ? uU - 1 : 0), aU = 1; aU < uU; aU++) tU[aU - 1] = arguments[aU];
-              return FU(UU.toProxy(), ...tU)
-            })) : "root" === uU ? () => UU.root().toProxy() : "nodes" === uU ? UU.nodes.map((UU => UU.toProxy())) : "first" === uU || "last" === uU ? UU[uU].toProxy() : UU[uU] : UU[uU],
-            set: (UU, uU, FU) => (UU[uU] === FU || (UU[uU] = FU, "name" !== uU && "params" !== uU && "selector" !== uU || UU.markDirty()), !0)
+            get: (ss, ds) => "proxyOf" === ds ? ss : ss[ds] ? "each" === ds || "string" === typeof ds && ds.startsWith("walk") ? function() {
+              for (var xs = arguments.length, fs = new Array(xs), Bs = 0; Bs < xs; Bs++) fs[Bs] = arguments[Bs];
+              return ss[ds](...fs.map((ss => "function" === typeof ss ? (ds, xs) => ss(ds.toProxy(), xs) : ss)))
+            } : "every" === ds || "some" === ds ? xs => ss[ds]((function(ss) {
+              for (var ds = arguments.length, fs = new Array(ds > 1 ? ds - 1 : 0), Bs = 1; Bs < ds; Bs++) fs[Bs - 1] = arguments[Bs];
+              return xs(ss.toProxy(), ...fs)
+            })) : "root" === ds ? () => ss.root().toProxy() : "nodes" === ds ? ss.nodes.map((ss => ss.toProxy())) : "first" === ds || "last" === ds ? ss[ds].toProxy() : ss[ds] : ss[ds],
+            set: (ss, ds, xs) => (ss[ds] === xs || (ss[ds] = xs, "name" !== ds && "params" !== ds && "selector" !== ds || ss.markDirty()), !0)
           }
         }
-        index(UU) {
-          return "number" === typeof UU ? UU : (UU.proxyOf && (UU = UU.proxyOf), this.proxyOf.nodes.indexOf(UU))
+        index(ss) {
+          return "number" === typeof ss ? ss : (ss.proxyOf && (ss = ss.proxyOf), this.proxyOf.nodes.indexOf(ss))
         }
-        insertAfter(UU, uU) {
-          let FU, tU = this.index(UU),
-            aU = this.normalize(uU, this.proxyOf.nodes[tU]).reverse();
-          tU = this.index(UU);
-          for (let gU of aU) this.proxyOf.nodes.splice(tU + 1, 0, gU);
-          for (let gU in this.indexes) FU = this.indexes[gU], tU < FU && (this.indexes[gU] = FU + aU.length);
+        insertAfter(ss, ds) {
+          let xs, fs = this.index(ss),
+            Bs = this.normalize(ds, this.proxyOf.nodes[fs]).reverse();
+          fs = this.index(ss);
+          for (let Gs of Bs) this.proxyOf.nodes.splice(fs + 1, 0, Gs);
+          for (let Gs in this.indexes) xs = this.indexes[Gs], fs < xs && (this.indexes[Gs] = xs + Bs.length);
           return this.markDirty(), this
         }
-        insertBefore(UU, uU) {
-          let FU, tU = this.index(UU),
-            aU = 0 === tU && "prepend",
-            gU = this.normalize(uU, this.proxyOf.nodes[tU], aU).reverse();
-          tU = this.index(UU);
-          for (let pU of gU) this.proxyOf.nodes.splice(tU, 0, pU);
-          for (let pU in this.indexes) FU = this.indexes[pU], tU <= FU && (this.indexes[pU] = FU + gU.length);
+        insertBefore(ss, ds) {
+          let xs, fs = this.index(ss),
+            Bs = 0 === fs && "prepend",
+            Gs = this.normalize(ds, this.proxyOf.nodes[fs], Bs).reverse();
+          fs = this.index(ss);
+          for (let Ys of Gs) this.proxyOf.nodes.splice(fs, 0, Ys);
+          for (let Ys in this.indexes) xs = this.indexes[Ys], fs <= xs && (this.indexes[Ys] = xs + Gs.length);
           return this.markDirty(), this
         }
-        normalize(tU, NU) {
-          if ("string" === typeof tU) tU = dU(UU(tU).nodes);
-          else if ("undefined" === typeof tU) tU = [];
-          else if (Array.isArray(tU)) {
-            tU = tU.slice(0);
-            for (let UU of tU) UU.parent && UU.parent.removeChild(UU, "ignore")
-          } else if ("root" === tU.type && "document" !== this.type) {
-            tU = tU.nodes.slice(0);
-            for (let UU of tU) UU.parent && UU.parent.removeChild(UU, "ignore")
-          } else if (tU.type) tU = [tU];
-          else if (tU.prop) {
-            if ("undefined" === typeof tU.value) throw new Error("Value field is missed in node creation");
-            "string" !== typeof tU.value && (tU.value = String(tU.value)), tU = [new pU(tU)]
-          } else if (tU.selector) tU = [new uU(tU)];
-          else if (tU.name) tU = [new FU(tU)];
+        normalize(fs, rs) {
+          if ("string" === typeof fs) fs = Es(ss(fs).nodes);
+          else if ("undefined" === typeof fs) fs = [];
+          else if (Array.isArray(fs)) {
+            fs = fs.slice(0);
+            for (let ss of fs) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if ("root" === fs.type && "document" !== this.type) {
+            fs = fs.nodes.slice(0);
+            for (let ss of fs) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if (fs.type) fs = [fs];
+          else if (fs.prop) {
+            if ("undefined" === typeof fs.value) throw new Error("Value field is missed in node creation");
+            "string" !== typeof fs.value && (fs.value = String(fs.value)), fs = [new Ys(fs)]
+          } else if (fs.selector) fs = [new ds(fs)];
+          else if (fs.name) fs = [new xs(fs)];
           else {
-            if (!tU.text) throw new Error("Unknown node type in node creation");
-            tU = [new nU(tU)]
+            if (!fs.text) throw new Error("Unknown node type in node creation");
+            fs = [new Xs(fs)]
           }
-          return tU.map((UU => (UU[gU] || oU.rebuild(UU), (UU = UU.proxyOf).parent && UU.parent.removeChild(UU), UU[aU] && AU(UU), "undefined" === typeof UU.raws.before && NU && "undefined" !== typeof NU.raws.before && (UU.raws.before = NU.raws.before.replace(/\S/g, "")), UU.parent = this.proxyOf, UU)))
+          return fs.map((ss => (ss[Gs] || Ns.rebuild(ss), (ss = ss.proxyOf).parent && ss.parent.removeChild(ss), ss[Bs] && qs(ss), "undefined" === typeof ss.raws.before && rs && "undefined" !== typeof rs.raws.before && (ss.raws.before = rs.raws.before.replace(/\S/g, "")), ss.parent = this.proxyOf, ss)))
         }
         prepend() {
-          for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-          uU = uU.reverse();
-          for (let tU of uU) {
-            let UU = this.normalize(tU, this.first, "prepend").reverse();
-            for (let uU of UU) this.proxyOf.nodes.unshift(uU);
-            for (let uU in this.indexes) this.indexes[uU] = this.indexes[uU] + UU.length
+          for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+          ds = ds.reverse();
+          for (let fs of ds) {
+            let ss = this.normalize(fs, this.first, "prepend").reverse();
+            for (let ds of ss) this.proxyOf.nodes.unshift(ds);
+            for (let ds in this.indexes) this.indexes[ds] = this.indexes[ds] + ss.length
           }
           return this.markDirty(), this
         }
-        push(UU) {
-          return UU.parent = this, this.proxyOf.nodes.push(UU), this
+        push(ss) {
+          return ss.parent = this, this.proxyOf.nodes.push(ss), this
         }
         removeAll() {
-          for (let UU of this.proxyOf.nodes) UU.parent = void 0;
+          for (let ss of this.proxyOf.nodes) ss.parent = void 0;
           return this.proxyOf.nodes = [], this.markDirty(), this
         }
-        removeChild(UU) {
-          let uU;
-          UU = this.index(UU), this.proxyOf.nodes[UU].parent = void 0, this.proxyOf.nodes.splice(UU, 1);
-          for (let FU in this.indexes) uU = this.indexes[FU], uU >= UU && (this.indexes[FU] = uU - 1);
+        removeChild(ss) {
+          let ds;
+          ss = this.index(ss), this.proxyOf.nodes[ss].parent = void 0, this.proxyOf.nodes.splice(ss, 1);
+          for (let xs in this.indexes) ds = this.indexes[xs], ds >= ss && (this.indexes[xs] = ds - 1);
           return this.markDirty(), this
         }
-        replaceValues(UU, uU, FU) {
-          return FU || (FU = uU, uU = {}), this.walkDecls((tU => {
-            uU.props && !uU.props.includes(tU.prop) || uU.fast && !tU.value.includes(uU.fast) || (tU.value = tU.value.replace(UU, FU))
+        replaceValues(ss, ds, xs) {
+          return xs || (xs = ds, ds = {}), this.walkDecls((fs => {
+            ds.props && !ds.props.includes(fs.prop) || ds.fast && !fs.value.includes(ds.fast) || (fs.value = fs.value.replace(ss, xs))
           })), this.markDirty(), this
         }
-        some(UU) {
-          return this.nodes.some(UU)
+        some(ss) {
+          return this.nodes.some(ss)
         }
-        walk(UU) {
-          return this.each(((uU, FU) => {
-            let tU;
+        walk(ss) {
+          return this.each(((ds, xs) => {
+            let fs;
             try {
-              tU = UU(uU, FU)
-            } catch (aU) {
-              throw uU.addToError(aU)
+              fs = ss(ds, xs)
+            } catch (Bs) {
+              throw ds.addToError(Bs)
             }
-            return !1 !== tU && uU.walk && (tU = uU.walk(UU)), tU
+            return !1 !== fs && ds.walk && (fs = ds.walk(ss)), fs
           }))
         }
-        walkAtRules(UU, uU) {
-          return uU ? UU instanceof RegExp ? this.walk(((FU, tU) => {
-            if ("atrule" === FU.type && UU.test(FU.name)) return uU(FU, tU)
-          })) : this.walk(((FU, tU) => {
-            if ("atrule" === FU.type && FU.name === UU) return uU(FU, tU)
-          })) : (uU = UU, this.walk(((UU, FU) => {
-            if ("atrule" === UU.type) return uU(UU, FU)
+        walkAtRules(ss, ds) {
+          return ds ? ss instanceof RegExp ? this.walk(((xs, fs) => {
+            if ("atrule" === xs.type && ss.test(xs.name)) return ds(xs, fs)
+          })) : this.walk(((xs, fs) => {
+            if ("atrule" === xs.type && xs.name === ss) return ds(xs, fs)
+          })) : (ds = ss, this.walk(((ss, xs) => {
+            if ("atrule" === ss.type) return ds(ss, xs)
           })))
         }
-        walkComments(UU) {
-          return this.walk(((uU, FU) => {
-            if ("comment" === uU.type) return UU(uU, FU)
+        walkComments(ss) {
+          return this.walk(((ds, xs) => {
+            if ("comment" === ds.type) return ss(ds, xs)
           }))
         }
-        walkDecls(UU, uU) {
-          return uU ? UU instanceof RegExp ? this.walk(((FU, tU) => {
-            if ("decl" === FU.type && UU.test(FU.prop)) return uU(FU, tU)
-          })) : this.walk(((FU, tU) => {
-            if ("decl" === FU.type && FU.prop === UU) return uU(FU, tU)
-          })) : (uU = UU, this.walk(((UU, FU) => {
-            if ("decl" === UU.type) return uU(UU, FU)
+        walkDecls(ss, ds) {
+          return ds ? ss instanceof RegExp ? this.walk(((xs, fs) => {
+            if ("decl" === xs.type && ss.test(xs.prop)) return ds(xs, fs)
+          })) : this.walk(((xs, fs) => {
+            if ("decl" === xs.type && xs.prop === ss) return ds(xs, fs)
+          })) : (ds = ss, this.walk(((ss, xs) => {
+            if ("decl" === ss.type) return ds(ss, xs)
           })))
         }
-        walkRules(UU, uU) {
-          return uU ? UU instanceof RegExp ? this.walk(((FU, tU) => {
-            if ("rule" === FU.type && UU.test(FU.selector)) return uU(FU, tU)
-          })) : this.walk(((FU, tU) => {
-            if ("rule" === FU.type && FU.selector === UU) return uU(FU, tU)
-          })) : (uU = UU, this.walk(((UU, FU) => {
-            if ("rule" === UU.type) return uU(UU, FU)
+        walkRules(ss, ds) {
+          return ds ? ss instanceof RegExp ? this.walk(((xs, fs) => {
+            if ("rule" === xs.type && ss.test(xs.selector)) return ds(xs, fs)
+          })) : this.walk(((xs, fs) => {
+            if ("rule" === xs.type && xs.selector === ss) return ds(xs, fs)
+          })) : (ds = ss, this.walk(((ss, xs) => {
+            if ("rule" === ss.type) return ds(ss, xs)
           })))
         }
         get first() {
@@ -4779,64 +4780,64 @@ export const modules = {
           if (this.proxyOf.nodes) return this.proxyOf.nodes[this.proxyOf.nodes.length - 1]
         }
       }
-      return oU.registerParse = uU => {
-        UU = uU
-      }, oU.registerRule = UU => {
-        uU = UU
-      }, oU.registerAtRule = UU => {
-        FU = UU
-      }, oU.registerRoot = UU => {
-        tU = UU
-      }, Mt = oU, oU.default = oU, oU.rebuild = UU => {
-        "atrule" === UU.type ? Object.setPrototypeOf(UU, FU.prototype) : "rule" === UU.type ? Object.setPrototypeOf(UU, uU.prototype) : "decl" === UU.type ? Object.setPrototypeOf(UU, pU.prototype) : "comment" === UU.type ? Object.setPrototypeOf(UU, nU.prototype) : "root" === UU.type && Object.setPrototypeOf(UU, tU.prototype), UU[gU] = !0, UU.nodes && UU.nodes.forEach((UU => {
-          oU.rebuild(UU)
+      return Ns.registerParse = ds => {
+        ss = ds
+      }, Ns.registerRule = ss => {
+        ds = ss
+      }, Ns.registerAtRule = ss => {
+        xs = ss
+      }, Ns.registerRoot = ss => {
+        fs = ss
+      }, mx = Ns, Ns.default = Ns, Ns.rebuild = ss => {
+        "atrule" === ss.type ? Object.setPrototypeOf(ss, xs.prototype) : "rule" === ss.type ? Object.setPrototypeOf(ss, ds.prototype) : "decl" === ss.type ? Object.setPrototypeOf(ss, Ys.prototype) : "comment" === ss.type ? Object.setPrototypeOf(ss, Xs.prototype) : "root" === ss.type && Object.setPrototypeOf(ss, fs.prototype), ss[Gs] = !0, ss.nodes && ss.nodes.forEach((ss => {
+          Ns.rebuild(ss)
         }))
-      }, Mt
+      }, mx
     }
 
-    function ja() {
-      if (ft) return Rt;
-      ft = 1;
-      let UU, uU, FU = Za();
-      class tU extends FU {
-        constructor(UU) {
+    function zf() {
+      if (kx) return Qx;
+      kx = 1;
+      let ss, ds, xs = Af();
+      class fs extends xs {
+        constructor(ss) {
           super({
             type: "document",
-            ...UU
+            ...ss
           }), this.nodes || (this.nodes = [])
         }
         toResult() {
-          let FU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new UU(new uU, this, FU).stringify()
+          let xs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new ds, this, xs).stringify()
         }
       }
-      return tU.registerLazyResult = uU => {
-        UU = uU
-      }, tU.registerProcessor = UU => {
-        uU = UU
-      }, Rt = tU, tU.default = tU, Rt
+      return fs.registerLazyResult = ds => {
+        ss = ds
+      }, fs.registerProcessor = ss => {
+        ds = ss
+      }, Qx = fs, fs.default = fs, Qx
     }
 
-    function Qa() {
-      if (Ot) return lt;
-      Ot = 1;
-      let UU = {};
-      return lt = function(uU) {
-        UU[uU] || (UU[uU] = !0, "undefined" !== typeof console && console.warn && console.warn(uU))
+    function af() {
+      if (nx) return Px;
+      nx = 1;
+      let ss = {};
+      return Px = function(ds) {
+        ss[ds] || (ss[ds] = !0, "undefined" !== typeof console && console.warn && console.warn(ds))
       }
     }
 
-    function ra() {
-      if (Ht) return Tt;
-      Ht = 1;
-      class UU {
-        constructor(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (this.type = "warning", this.text = UU, uU.node && uU.node.source) {
-            let UU = uU.node.rangeBy(uU);
-            this.line = UU.start.line, this.column = UU.start.column, this.endLine = UU.end.line, this.endColumn = UU.end.column
+    function lf() {
+      if (tx) return Mx;
+      tx = 1;
+      class ss {
+        constructor(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (this.type = "warning", this.text = ss, ds.node && ds.node.source) {
+            let ss = ds.node.rangeBy(ds);
+            this.line = ss.start.line, this.column = ss.start.column, this.endLine = ss.end.line, this.endColumn = ss.end.column
           }
-          for (let FU in uU) this[FU] = uU[FU]
+          for (let xs in ds) this[xs] = ds[xs]
         }
         toString() {
           return this.node ? this.node.error(this.text, {
@@ -4846,43 +4847,43 @@ export const modules = {
           }).message : this.plugin ? this.plugin + ": " + this.text : this.text
         }
       }
-      return Tt = UU, UU.default = UU, Tt
+      return Mx = ss, ss.default = ss, Mx
     }
 
-    function Ia() {
-      if (wt) return mt;
-      wt = 1;
-      let UU = ra();
-      class uU {
-        constructor(UU, uU, FU) {
-          this.processor = UU, this.messages = [], this.root = uU, this.opts = FU, this.css = void 0, this.map = void 0
+    function of() {
+      if (Dx) return hx;
+      Dx = 1;
+      let ss = lf();
+      class ds {
+        constructor(ss, ds, xs) {
+          this.processor = ss, this.messages = [], this.root = ds, this.opts = xs, this.css = void 0, this.map = void 0
         }
         toString() {
           return this.css
         }
-        warn(uU) {
-          let FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          FU.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (FU.plugin = this.lastPlugin.postcssPlugin);
-          let tU = new UU(uU, FU);
-          return this.messages.push(tU), tU
+        warn(ds) {
+          let xs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          xs.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (xs.plugin = this.lastPlugin.postcssPlugin);
+          let fs = new ss(ds, xs);
+          return this.messages.push(fs), fs
         }
         warnings() {
-          return this.messages.filter((UU => "warning" === UU.type))
+          return this.messages.filter((ss => "warning" === ss.type))
         }
         get content() {
           return this.css
         }
       }
-      return mt = uU, uU.default = uU, mt
+      return hx = ds, ds.default = ds, hx
     }
 
-    function ka() {
-      if (Ua) return Dt;
-      Ua = 1;
-      let UU = Za();
-      class uU extends UU {
-        constructor(UU) {
-          super(UU), this.type = "atrule"
+    function mf() {
+      if (xf) return df;
+      xf = 1;
+      let ss = Af();
+      class ds extends ss {
+        constructor(ss) {
+          super(ss), this.type = "atrule"
         }
         append() {
           return this.proxyOf.nodes || (this.nodes = []), super.append(...arguments)
@@ -4891,224 +4892,224 @@ export const modules = {
           return this.proxyOf.nodes || (this.nodes = []), super.prepend(...arguments)
         }
       }
-      return Dt = uU, uU.default = uU, UU.registerAtRule(uU), Dt
+      return df = ds, ds.default = ds, ss.registerAtRule(ds), df
     }
 
-    function Ba() {
-      if (Fa) return ua;
-      Fa = 1;
-      let UU, uU, FU = Za();
-      class tU extends FU {
-        constructor(UU) {
-          super(UU), this.type = "root", this.nodes || (this.nodes = [])
+    function If() {
+      if (Jf) return ff;
+      Jf = 1;
+      let ss, ds, xs = Af();
+      class fs extends xs {
+        constructor(ss) {
+          super(ss), this.type = "root", this.nodes || (this.nodes = [])
         }
-        normalize(UU, uU, FU) {
-          let tU = super.normalize(UU);
-          if (uU)
-            if ("prepend" === FU) this.nodes.length > 1 ? uU.raws.before = this.nodes[1].raws.before : delete uU.raws.before;
-            else if (this.first !== uU)
-            for (let aU of tU) aU.raws.before = uU.raws.before;
-          return tU
+        normalize(ss, ds, xs) {
+          let fs = super.normalize(ss);
+          if (ds)
+            if ("prepend" === xs) this.nodes.length > 1 ? ds.raws.before = this.nodes[1].raws.before : delete ds.raws.before;
+            else if (this.first !== ds)
+            for (let Bs of fs) Bs.raws.before = ds.raws.before;
+          return fs
         }
-        removeChild(UU, uU) {
-          let FU = this.index(UU);
-          return !uU && 0 === FU && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[FU].raws.before), super.removeChild(UU)
+        removeChild(ss, ds) {
+          let xs = this.index(ss);
+          return !ds && 0 === xs && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[xs].raws.before), super.removeChild(ss)
         }
         toResult() {
-          let FU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new UU(new uU, this, FU).stringify()
+          let xs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new ds, this, xs).stringify()
         }
       }
-      return tU.registerLazyResult = uU => {
-        UU = uU
-      }, tU.registerProcessor = UU => {
-        uU = UU
-      }, ua = tU, tU.default = tU, FU.registerRoot(tU), ua
+      return fs.registerLazyResult = ds => {
+        ss = ds
+      }, fs.registerProcessor = ss => {
+        ds = ss
+      }, ff = fs, fs.default = fs, xs.registerRoot(fs), ff
     }
 
-    function Ma() {
-      if (aa) return ta;
-      aa = 1;
-      let UU = {
-        comma: uU => UU.split(uU, [","], !0),
-        space: uU => UU.split(uU, [" ", "\n", "\t"]),
-        split(UU, uU, FU) {
-          let tU = [],
-            aU = "",
-            gU = !1,
-            pU = 0,
-            nU = !1,
-            NU = "",
-            dU = !1;
-          for (let AU of UU) dU ? dU = !1 : "\\" === AU ? dU = !0 : nU ? AU === NU && (nU = !1) : '"' === AU || "'" === AU ? (nU = !0, NU = AU) : "(" === AU ? pU += 1 : ")" === AU ? pU > 0 && (pU -= 1) : 0 === pU && uU.includes(AU) && (gU = !0), gU ? ("" !== aU && tU.push(aU.trim()), aU = "", gU = !1) : aU += AU;
-          return (FU || "" !== aU) && tU.push(aU.trim()), tU
+    function Qf() {
+      if (Gf) return Bf;
+      Gf = 1;
+      let ss = {
+        comma: ds => ss.split(ds, [","], !0),
+        space: ds => ss.split(ds, [" ", "\n", "\t"]),
+        split(ss, ds, xs) {
+          let fs = [],
+            Bs = "",
+            Gs = !1,
+            Ys = 0,
+            Xs = !1,
+            rs = "",
+            Es = !1;
+          for (let qs of ss) Es ? Es = !1 : "\\" === qs ? Es = !0 : Xs ? qs === rs && (Xs = !1) : '"' === qs || "'" === qs ? (Xs = !0, rs = qs) : "(" === qs ? Ys += 1 : ")" === qs ? Ys > 0 && (Ys -= 1) : 0 === Ys && ds.includes(qs) && (Gs = !0), Gs ? ("" !== Bs && fs.push(Bs.trim()), Bs = "", Gs = !1) : Bs += qs;
+          return (xs || "" !== Bs) && fs.push(Bs.trim()), fs
         }
       };
-      return ta = UU, UU.default = UU, ta
+      return Bf = ss, ss.default = ss, Bf
     }
 
-    function Xa() {
-      if (pa) return ga;
-      pa = 1;
-      let UU = Za(),
-        uU = Ma();
-      class FU extends UU {
-        constructor(UU) {
-          super(UU), this.type = "rule", this.nodes || (this.nodes = [])
+    function kf() {
+      if (Xf) return Yf;
+      Xf = 1;
+      let ss = Af(),
+        ds = Qf();
+      class xs extends ss {
+        constructor(ss) {
+          super(ss), this.type = "rule", this.nodes || (this.nodes = [])
         }
         get selectors() {
-          return uU.comma(this.selector)
+          return ds.comma(this.selector)
         }
-        set selectors(UU) {
-          let uU = this.selector ? this.selector.match(/,\s*/) : null,
-            FU = uU ? uU[0] : "," + this.raw("between", "beforeOpen");
-          this.selector = UU.join(FU)
+        set selectors(ss) {
+          let ds = this.selector ? this.selector.match(/,\s*/) : null,
+            xs = ds ? ds[0] : "," + this.raw("between", "beforeOpen");
+          this.selector = ss.join(xs)
         }
       }
-      return ga = FU, FU.default = FU, UU.registerRule(FU), ga
+      return Yf = xs, xs.default = xs, ss.registerRule(xs), Yf
     }
 
-    function Ra() {
-      if (Na) return na;
-      Na = 1;
-      let UU = Ea(),
-        uU = function() {
-          if (Vt) return Yt;
-          Vt = 1;
-          const UU = "'".charCodeAt(0),
-            uU = '"'.charCodeAt(0),
-            FU = "\\".charCodeAt(0),
-            tU = "/".charCodeAt(0),
-            aU = "\n".charCodeAt(0),
-            gU = " ".charCodeAt(0),
-            pU = "\f".charCodeAt(0),
-            nU = "\t".charCodeAt(0),
-            NU = "\r".charCodeAt(0),
-            dU = "[".charCodeAt(0),
-            AU = "]".charCodeAt(0),
-            oU = "(".charCodeAt(0),
-            WU = ")".charCodeAt(0),
-            KU = "{".charCodeAt(0),
-            xU = "}".charCodeAt(0),
-            LU = ";".charCodeAt(0),
-            eU = "*".charCodeAt(0),
-            bU = ":".charCodeAt(0),
-            qU = "@".charCodeAt(0),
-            CU = /[\t\n\f\r "#'()/;[\\\]{}]/g,
-            vU = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
-            iU = /.[\r\n"'(/\\]/,
-            sU = /[\da-f]/i;
-          return Yt = function(GU) {
-            let PU, hU, EU, yU, cU, zU, JU, SU, ZU, jU, QU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-              rU = GU.css.valueOf(),
-              IU = QU.ignoreErrors,
-              kU = rU.length,
-              BU = 0,
-              MU = [],
-              XU = [];
+    function Pf() {
+      if (Ef) return rf;
+      Ef = 1;
+      let ss = vf(),
+        ds = function() {
+          if (jf) return sf;
+          jf = 1;
+          const ss = "'".charCodeAt(0),
+            ds = '"'.charCodeAt(0),
+            xs = "\\".charCodeAt(0),
+            fs = "/".charCodeAt(0),
+            Bs = "\n".charCodeAt(0),
+            Gs = " ".charCodeAt(0),
+            Ys = "\f".charCodeAt(0),
+            Xs = "\t".charCodeAt(0),
+            rs = "\r".charCodeAt(0),
+            Es = "[".charCodeAt(0),
+            qs = "]".charCodeAt(0),
+            Ns = "(".charCodeAt(0),
+            Ks = ")".charCodeAt(0),
+            ws = "{".charCodeAt(0),
+            Ls = "}".charCodeAt(0),
+            Vs = ";".charCodeAt(0),
+            Fs = "*".charCodeAt(0),
+            is = ":".charCodeAt(0),
+            Os = "@".charCodeAt(0),
+            ps = /[\t\n\f\r "#'()/;[\\\]{}]/g,
+            us = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
+            gs = /.[\r\n"'(/\\]/,
+            es = /[\da-f]/i;
+          return sf = function(Rs) {
+            let Ss, bs, Ws, cs, Hs, vs, Us, Ts, ys, Zs, Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+              As = Rs.css.valueOf(),
+              zs = Cs.ignoreErrors,
+              as = As.length,
+              ls = 0,
+              os = [],
+              ms = [];
 
-            function RU(UU) {
-              throw GU.error("Unclosed " + UU, BU)
+            function Is(ss) {
+              throw Rs.error("Unclosed " + ss, ls)
             }
             return {
-              back: function(UU) {
-                XU.push(UU)
+              back: function(ss) {
+                ms.push(ss)
               },
               endOfFile: function() {
-                return 0 === XU.length && BU >= kU
+                return 0 === ms.length && ls >= as
               },
-              nextToken: function(GU) {
-                if (XU.length) return XU.pop();
-                if (BU >= kU) return;
-                let QU = !!GU && GU.ignoreUnclosed;
-                switch (PU = rU.charCodeAt(BU), PU) {
-                  case aU:
-                  case gU:
-                  case nU:
-                  case NU:
-                  case pU:
-                    hU = BU;
+              nextToken: function(Rs) {
+                if (ms.length) return ms.pop();
+                if (ls >= as) return;
+                let Cs = !!Rs && Rs.ignoreUnclosed;
+                switch (Ss = As.charCodeAt(ls), Ss) {
+                  case Bs:
+                  case Gs:
+                  case Xs:
+                  case rs:
+                  case Ys:
+                    bs = ls;
                     do {
-                      hU += 1, PU = rU.charCodeAt(hU)
-                    } while (PU === gU || PU === aU || PU === nU || PU === NU || PU === pU);
-                    jU = ["space", rU.slice(BU, hU)], BU = hU - 1;
+                      bs += 1, Ss = As.charCodeAt(bs)
+                    } while (Ss === Gs || Ss === Bs || Ss === Xs || Ss === rs || Ss === Ys);
+                    Zs = ["space", As.slice(ls, bs)], ls = bs - 1;
                     break;
-                  case dU:
-                  case AU:
-                  case KU:
-                  case xU:
-                  case bU:
-                  case LU:
-                  case WU: {
-                    let UU = String.fromCharCode(PU);
-                    jU = [UU, UU, BU];
+                  case Es:
+                  case qs:
+                  case ws:
+                  case Ls:
+                  case is:
+                  case Vs:
+                  case Ks: {
+                    let ss = String.fromCharCode(Ss);
+                    Zs = [ss, ss, ls];
                     break
                   }
-                  case oU:
-                    if (SU = MU.length ? MU.pop()[1] : "", ZU = rU.charCodeAt(BU + 1), "url" === SU && ZU !== UU && ZU !== uU && ZU !== gU && ZU !== aU && ZU !== nU && ZU !== pU && ZU !== NU) {
-                      hU = BU;
+                  case Ns:
+                    if (Ts = os.length ? os.pop()[1] : "", ys = As.charCodeAt(ls + 1), "url" === Ts && ys !== ss && ys !== ds && ys !== Gs && ys !== Bs && ys !== Xs && ys !== Ys && ys !== rs) {
+                      bs = ls;
                       do {
-                        if (zU = !1, hU = rU.indexOf(")", hU + 1), -1 === hU) {
-                          if (IU || QU) {
-                            hU = BU;
+                        if (vs = !1, bs = As.indexOf(")", bs + 1), -1 === bs) {
+                          if (zs || Cs) {
+                            bs = ls;
                             break
                           }
-                          RU("bracket")
+                          Is("bracket")
                         }
-                        for (JU = hU; rU.charCodeAt(JU - 1) === FU;) JU -= 1, zU = !zU
-                      } while (zU);
-                      jU = ["brackets", rU.slice(BU, hU + 1), BU, hU], BU = hU
-                    } else hU = rU.indexOf(")", BU + 1), yU = rU.slice(BU, hU + 1), -1 === hU || iU.test(yU) ? jU = ["(", "(", BU] : (jU = ["brackets", yU, BU, hU], BU = hU);
+                        for (Us = bs; As.charCodeAt(Us - 1) === xs;) Us -= 1, vs = !vs
+                      } while (vs);
+                      Zs = ["brackets", As.slice(ls, bs + 1), ls, bs], ls = bs
+                    } else bs = As.indexOf(")", ls + 1), cs = As.slice(ls, bs + 1), -1 === bs || gs.test(cs) ? Zs = ["(", "(", ls] : (Zs = ["brackets", cs, ls, bs], ls = bs);
                     break;
-                  case UU:
-                  case uU:
-                    EU = PU === UU ? "'" : '"', hU = BU;
+                  case ss:
+                  case ds:
+                    Ws = Ss === ss ? "'" : '"', bs = ls;
                     do {
-                      if (zU = !1, hU = rU.indexOf(EU, hU + 1), -1 === hU) {
-                        if (IU || QU) {
-                          hU = BU + 1;
+                      if (vs = !1, bs = As.indexOf(Ws, bs + 1), -1 === bs) {
+                        if (zs || Cs) {
+                          bs = ls + 1;
                           break
                         }
-                        RU("string")
+                        Is("string")
                       }
-                      for (JU = hU; rU.charCodeAt(JU - 1) === FU;) JU -= 1, zU = !zU
-                    } while (zU);
-                    jU = ["string", rU.slice(BU, hU + 1), BU, hU], BU = hU;
+                      for (Us = bs; As.charCodeAt(Us - 1) === xs;) Us -= 1, vs = !vs
+                    } while (vs);
+                    Zs = ["string", As.slice(ls, bs + 1), ls, bs], ls = bs;
                     break;
-                  case qU:
-                    CU.lastIndex = BU + 1, CU.test(rU), hU = 0 === CU.lastIndex ? rU.length - 1 : CU.lastIndex - 2, jU = ["at-word", rU.slice(BU, hU + 1), BU, hU], BU = hU;
+                  case Os:
+                    ps.lastIndex = ls + 1, ps.test(As), bs = 0 === ps.lastIndex ? As.length - 1 : ps.lastIndex - 2, Zs = ["at-word", As.slice(ls, bs + 1), ls, bs], ls = bs;
                     break;
-                  case FU:
-                    for (hU = BU, cU = !0; rU.charCodeAt(hU + 1) === FU;) hU += 1, cU = !cU;
-                    if (PU = rU.charCodeAt(hU + 1), cU && PU !== tU && PU !== gU && PU !== aU && PU !== nU && PU !== NU && PU !== pU && (hU += 1, sU.test(rU.charAt(hU)))) {
-                      for (; sU.test(rU.charAt(hU + 1));) hU += 1;
-                      rU.charCodeAt(hU + 1) === gU && (hU += 1)
+                  case xs:
+                    for (bs = ls, Hs = !0; As.charCodeAt(bs + 1) === xs;) bs += 1, Hs = !Hs;
+                    if (Ss = As.charCodeAt(bs + 1), Hs && Ss !== fs && Ss !== Gs && Ss !== Bs && Ss !== Xs && Ss !== rs && Ss !== Ys && (bs += 1, es.test(As.charAt(bs)))) {
+                      for (; es.test(As.charAt(bs + 1));) bs += 1;
+                      As.charCodeAt(bs + 1) === Gs && (bs += 1)
                     }
-                    jU = ["word", rU.slice(BU, hU + 1), BU, hU], BU = hU;
+                    Zs = ["word", As.slice(ls, bs + 1), ls, bs], ls = bs;
                     break;
                   default:
-                    PU === tU && rU.charCodeAt(BU + 1) === eU ? (hU = rU.indexOf("*/", BU + 2) + 1, 0 === hU && (IU || QU ? hU = rU.length : RU("comment")), jU = ["comment", rU.slice(BU, hU + 1), BU, hU], BU = hU) : (vU.lastIndex = BU + 1, vU.test(rU), hU = 0 === vU.lastIndex ? rU.length - 1 : vU.lastIndex - 2, jU = ["word", rU.slice(BU, hU + 1), BU, hU], MU.push(jU), BU = hU)
+                    Ss === fs && As.charCodeAt(ls + 1) === Fs ? (bs = As.indexOf("*/", ls + 2) + 1, 0 === bs && (zs || Cs ? bs = As.length : Is("comment")), Zs = ["comment", As.slice(ls, bs + 1), ls, bs], ls = bs) : (us.lastIndex = ls + 1, us.test(As), bs = 0 === us.lastIndex ? As.length - 1 : us.lastIndex - 2, Zs = ["word", As.slice(ls, bs + 1), ls, bs], os.push(Zs), ls = bs)
                 }
-                return BU++, jU
+                return ls++, Zs
               },
               position: function() {
-                return BU
+                return ls
               }
             }
-          }, Yt
+          }, sf
         }(),
-        FU = Sa(),
-        tU = ka(),
-        aU = Ba(),
-        gU = Xa();
-      const pU = {
+        xs = Cf(),
+        fs = mf(),
+        Bs = If(),
+        Gs = kf();
+      const Ys = {
         empty: !0,
         space: !0
       };
-      return na = class {
-        constructor(UU) {
-          this.input = UU, this.root = new aU, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
-            input: UU,
+      return rf = class {
+        constructor(ss) {
+          this.input = ss, this.root = new Bs, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
+            input: ss,
             start: {
               column: 1,
               line: 1,
@@ -5116,321 +5117,321 @@ export const modules = {
             }
           }
         }
-        atrule(UU) {
-          let uU, FU, aU, gU = new tU;
-          gU.name = UU[1].slice(1), "" === gU.name && this.unnamedAtrule(gU, UU), this.init(gU, UU[2]);
-          let pU = !1,
-            nU = !1,
-            NU = [],
-            dU = [];
+        atrule(ss) {
+          let ds, xs, Bs, Gs = new fs;
+          Gs.name = ss[1].slice(1), "" === Gs.name && this.unnamedAtrule(Gs, ss), this.init(Gs, ss[2]);
+          let Ys = !1,
+            Xs = !1,
+            rs = [],
+            Es = [];
           for (; !this.tokenizer.endOfFile();) {
-            if (uU = (UU = this.tokenizer.nextToken())[0], "(" === uU || "[" === uU ? dU.push("(" === uU ? ")" : "]") : "{" === uU && dU.length > 0 ? dU.push("}") : uU === dU[dU.length - 1] && dU.pop(), 0 === dU.length) {
-              if (";" === uU) {
-                gU.source.end = this.mC(UU[2]), gU.source.end.offset++, this.semicolon = !0;
+            if (ds = (ss = this.tokenizer.nextToken())[0], "(" === ds || "[" === ds ? Es.push("(" === ds ? ")" : "]") : "{" === ds && Es.length > 0 ? Es.push("}") : ds === Es[Es.length - 1] && Es.pop(), 0 === Es.length) {
+              if (";" === ds) {
+                Gs.source.end = this.JR(ss[2]), Gs.source.end.offset++, this.semicolon = !0;
                 break
               }
-              if ("{" === uU) {
-                nU = !0;
+              if ("{" === ds) {
+                Xs = !0;
                 break
               }
-              if ("}" === uU) {
-                if (NU.length > 0) {
-                  for (aU = NU.length - 1, FU = NU[aU]; FU && "space" === FU[0];) FU = NU[--aU];
-                  FU && (gU.source.end = this.mC(FU[3] || FU[2]), gU.source.end.offset++)
+              if ("}" === ds) {
+                if (rs.length > 0) {
+                  for (Bs = rs.length - 1, xs = rs[Bs]; xs && "space" === xs[0];) xs = rs[--Bs];
+                  xs && (Gs.source.end = this.JR(xs[3] || xs[2]), Gs.source.end.offset++)
                 }
-                this.end(UU);
+                this.end(ss);
                 break
               }
-              NU.push(UU)
-            } else NU.push(UU);
+              rs.push(ss)
+            } else rs.push(ss);
             if (this.tokenizer.endOfFile()) {
-              pU = !0;
+              Ys = !0;
               break
             }
           }
-          gU.raws.between = this.spacesAndCommentsFromEnd(NU), NU.length ? (gU.raws.afterName = this.spacesAndCommentsFromStart(NU), this.raw(gU, "params", NU), pU && (UU = NU[NU.length - 1], gU.source.end = this.mC(UU[3] || UU[2]), gU.source.end.offset++, this.spaces = gU.raws.between, gU.raws.between = "")) : (gU.raws.afterName = "", gU.params = ""), nU && (gU.nodes = [], this.current = gU)
+          Gs.raws.between = this.spacesAndCommentsFromEnd(rs), rs.length ? (Gs.raws.afterName = this.spacesAndCommentsFromStart(rs), this.raw(Gs, "params", rs), Ys && (ss = rs[rs.length - 1], Gs.source.end = this.JR(ss[3] || ss[2]), Gs.source.end.offset++, this.spaces = Gs.raws.between, Gs.raws.between = "")) : (Gs.raws.afterName = "", Gs.params = ""), Xs && (Gs.nodes = [], this.current = Gs)
         }
-        checkMissedSemicolon(UU) {
-          let uU = this.colon(UU);
-          if (!1 === uU) return;
-          let FU, tU = 0;
-          for (let aU = uU - 1; aU >= 0 && (FU = UU[aU], "space" === FU[0] || (tU += 1, 2 !== tU)); aU--);
-          throw this.input.error("Missed semicolon", "word" === FU[0] ? FU[3] + 1 : FU[2])
+        checkMissedSemicolon(ss) {
+          let ds = this.colon(ss);
+          if (!1 === ds) return;
+          let xs, fs = 0;
+          for (let Bs = ds - 1; Bs >= 0 && (xs = ss[Bs], "space" === xs[0] || (fs += 1, 2 !== fs)); Bs--);
+          throw this.input.error("Missed semicolon", "word" === xs[0] ? xs[3] + 1 : xs[2])
         }
-        colon(UU) {
-          let uU, FU, tU, aU = 0;
-          for (let [gU, pU] of UU.entries()) {
-            if (uU = pU, FU = uU[0], "(" === FU && (aU += 1), ")" === FU && (aU -= 1), 0 === aU && ":" === FU) {
-              if (tU) {
-                if ("word" === tU[0] && "progid" === tU[1]) continue;
-                return gU
+        colon(ss) {
+          let ds, xs, fs, Bs = 0;
+          for (let [Gs, Ys] of ss.entries()) {
+            if (ds = Ys, xs = ds[0], "(" === xs && (Bs += 1), ")" === xs && (Bs -= 1), 0 === Bs && ":" === xs) {
+              if (fs) {
+                if ("word" === fs[0] && "progid" === fs[1]) continue;
+                return Gs
               }
-              this.doubleColon(uU)
+              this.doubleColon(ds)
             }
-            tU = uU
+            fs = ds
           }
           return !1
         }
-        comment(UU) {
-          let uU = new FU;
-          this.init(uU, UU[2]), uU.source.end = this.mC(UU[3] || UU[2]), uU.source.end.offset++;
-          let tU = UU[1].slice(2, -2);
-          if (/^\s*$/.test(tU)) uU.text = "", uU.raws.left = tU, uU.raws.right = "";
+        comment(ss) {
+          let ds = new xs;
+          this.init(ds, ss[2]), ds.source.end = this.JR(ss[3] || ss[2]), ds.source.end.offset++;
+          let fs = ss[1].slice(2, -2);
+          if (/^\s*$/.test(fs)) ds.text = "", ds.raws.left = fs, ds.raws.right = "";
           else {
-            let UU = tU.match(/^(\s*)([^]*\S)(\s*)$/);
-            uU.text = UU[2], uU.raws.left = UU[1], uU.raws.right = UU[3]
+            let ss = fs.match(/^(\s*)([^]*\S)(\s*)$/);
+            ds.text = ss[2], ds.raws.left = ss[1], ds.raws.right = ss[3]
           }
         }
         createTokenizer() {
-          this.tokenizer = uU(this.input)
+          this.tokenizer = ds(this.input)
         }
-        decl(uU, FU) {
-          let tU = new UU;
-          this.init(tU, uU[0][2]);
-          let aU, gU = uU[uU.length - 1];
-          for (";" === gU[0] && (this.semicolon = !0, uU.pop()), tU.source.end = this.mC(gU[3] || gU[2] || function(UU) {
-              for (let uU = UU.length - 1; uU >= 0; uU--) {
-                let FU = UU[uU],
-                  tU = FU[3] || FU[2];
-                if (tU) return tU
+        decl(ds, xs) {
+          let fs = new ss;
+          this.init(fs, ds[0][2]);
+          let Bs, Gs = ds[ds.length - 1];
+          for (";" === Gs[0] && (this.semicolon = !0, ds.pop()), fs.source.end = this.JR(Gs[3] || Gs[2] || function(ss) {
+              for (let ds = ss.length - 1; ds >= 0; ds--) {
+                let xs = ss[ds],
+                  fs = xs[3] || xs[2];
+                if (fs) return fs
               }
-            }(uU)), tU.source.end.offset++;
-            "word" !== uU[0][0];) 1 === uU.length && this.unknownWord(uU), tU.raws.before += uU.shift()[1];
-          for (tU.source.start = this.mC(uU[0][2]), tU.prop = ""; uU.length;) {
-            let UU = uU[0][0];
-            if (":" === UU || "space" === UU || "comment" === UU) break;
-            tU.prop += uU.shift()[1]
+            }(ds)), fs.source.end.offset++;
+            "word" !== ds[0][0];) 1 === ds.length && this.unknownWord(ds), fs.raws.before += ds.shift()[1];
+          for (fs.source.start = this.JR(ds[0][2]), fs.prop = ""; ds.length;) {
+            let ss = ds[0][0];
+            if (":" === ss || "space" === ss || "comment" === ss) break;
+            fs.prop += ds.shift()[1]
           }
-          for (tU.raws.between = ""; uU.length;) {
-            if (aU = uU.shift(), ":" === aU[0]) {
-              tU.raws.between += aU[1];
+          for (fs.raws.between = ""; ds.length;) {
+            if (Bs = ds.shift(), ":" === Bs[0]) {
+              fs.raws.between += Bs[1];
               break
             }
-            "word" === aU[0] && /\w/.test(aU[1]) && this.unknownWord([aU]), tU.raws.between += aU[1]
+            "word" === Bs[0] && /\w/.test(Bs[1]) && this.unknownWord([Bs]), fs.raws.between += Bs[1]
           }
-          "_" !== tU.prop[0] && "*" !== tU.prop[0] || (tU.raws.before += tU.prop[0], tU.prop = tU.prop.slice(1));
-          let pU, nU = [];
-          for (; uU.length && (pU = uU[0][0], "space" === pU || "comment" === pU);) nU.push(uU.shift());
-          this.precheckMissedSemicolon(uU);
-          for (let UU = uU.length - 1; UU >= 0; UU--) {
-            if (aU = uU[UU], "!important" === aU[1].toLowerCase()) {
-              tU.important = !0;
-              let FU = this.stringFrom(uU, UU);
-              FU = this.spacesFromEnd(uU) + FU, " !important" !== FU && (tU.raws.important = FU);
+          "_" !== fs.prop[0] && "*" !== fs.prop[0] || (fs.raws.before += fs.prop[0], fs.prop = fs.prop.slice(1));
+          let Ys, Xs = [];
+          for (; ds.length && (Ys = ds[0][0], "space" === Ys || "comment" === Ys);) Xs.push(ds.shift());
+          this.precheckMissedSemicolon(ds);
+          for (let ss = ds.length - 1; ss >= 0; ss--) {
+            if (Bs = ds[ss], "!important" === Bs[1].toLowerCase()) {
+              fs.important = !0;
+              let xs = this.stringFrom(ds, ss);
+              xs = this.spacesFromEnd(ds) + xs, " !important" !== xs && (fs.raws.important = xs);
               break
             }
-            if ("important" === aU[1].toLowerCase()) {
-              let FU = uU.slice(0),
-                aU = "";
-              for (let uU = UU; uU > 0; uU--) {
-                let UU = FU[uU][0];
-                if (0 === aU.trim().indexOf("!") && "space" !== UU) break;
-                aU = FU.pop()[1] + aU
+            if ("important" === Bs[1].toLowerCase()) {
+              let xs = ds.slice(0),
+                Bs = "";
+              for (let ds = ss; ds > 0; ds--) {
+                let ss = xs[ds][0];
+                if (0 === Bs.trim().indexOf("!") && "space" !== ss) break;
+                Bs = xs.pop()[1] + Bs
               }
-              0 === aU.trim().indexOf("!") && (tU.important = !0, tU.raws.important = aU, uU = FU)
+              0 === Bs.trim().indexOf("!") && (fs.important = !0, fs.raws.important = Bs, ds = xs)
             }
-            if ("space" !== aU[0] && "comment" !== aU[0]) break
+            if ("space" !== Bs[0] && "comment" !== Bs[0]) break
           }
-          uU.some((UU => "space" !== UU[0] && "comment" !== UU[0])) && (tU.raws.between += nU.map((UU => UU[1])).join(""), nU = []), this.raw(tU, "value", nU.concat(uU), FU), tU.value.includes(":") && !FU && this.checkMissedSemicolon(uU)
+          ds.some((ss => "space" !== ss[0] && "comment" !== ss[0])) && (fs.raws.between += Xs.map((ss => ss[1])).join(""), Xs = []), this.raw(fs, "value", Xs.concat(ds), xs), fs.value.includes(":") && !xs && this.checkMissedSemicolon(ds)
         }
-        doubleColon(UU) {
+        doubleColon(ss) {
           throw this.input.error("Double colon", {
-            offset: UU[2]
+            offset: ss[2]
           }, {
-            offset: UU[2] + UU[1].length
+            offset: ss[2] + ss[1].length
           })
         }
-        emptyRule(UU) {
-          let uU = new gU;
-          this.init(uU, UU[2]), uU.selector = "", uU.raws.between = "", this.current = uU
+        emptyRule(ss) {
+          let ds = new Gs;
+          this.init(ds, ss[2]), ds.selector = "", ds.raws.between = "", this.current = ds
         }
-        end(UU) {
-          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.mC(UU[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(UU)
+        end(ss) {
+          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.JR(ss[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(ss)
         }
         endFile() {
-          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.mC(this.tokenizer.position())
+          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.JR(this.tokenizer.position())
         }
-        freeSemicolon(UU) {
-          if (this.spaces += UU[1], this.current.nodes) {
-            let UU = this.current.nodes[this.current.nodes.length - 1];
-            UU && "rule" === UU.type && !UU.raws.ownSemicolon && (UU.raws.ownSemicolon = this.spaces, this.spaces = "")
+        freeSemicolon(ss) {
+          if (this.spaces += ss[1], this.current.nodes) {
+            let ss = this.current.nodes[this.current.nodes.length - 1];
+            ss && "rule" === ss.type && !ss.raws.ownSemicolon && (ss.raws.ownSemicolon = this.spaces, this.spaces = "")
           }
         }
-        mC(UU) {
-          let uU = this.input.fromOffset(UU);
+        JR(ss) {
+          let ds = this.input.fromOffset(ss);
           return {
-            column: uU.col,
-            line: uU.line,
-            offset: UU
+            column: ds.col,
+            line: ds.line,
+            offset: ss
           }
         }
-        init(UU, uU) {
-          this.current.push(UU), UU.source = {
+        init(ss, ds) {
+          this.current.push(ss), ss.source = {
             input: this.input,
-            start: this.mC(uU)
-          }, UU.raws.before = this.spaces, this.spaces = "", "comment" !== UU.type && (this.semicolon = !1)
+            start: this.JR(ds)
+          }, ss.raws.before = this.spaces, this.spaces = "", "comment" !== ss.type && (this.semicolon = !1)
         }
-        other(UU) {
-          let uU = !1,
-            FU = null,
-            tU = !1,
-            aU = null,
-            gU = [],
-            pU = UU[1].startsWith("--"),
-            nU = [],
-            NU = UU;
-          for (; NU;) {
-            if (FU = NU[0], nU.push(NU), "(" === FU || "[" === FU) aU || (aU = NU), gU.push("(" === FU ? ")" : "]");
-            else if (pU && tU && "{" === FU) aU || (aU = NU), gU.push("}");
-            else if (0 === gU.length) {
-              if (";" === FU) {
-                if (tU) return void this.decl(nU, pU);
+        other(ss) {
+          let ds = !1,
+            xs = null,
+            fs = !1,
+            Bs = null,
+            Gs = [],
+            Ys = ss[1].startsWith("--"),
+            Xs = [],
+            rs = ss;
+          for (; rs;) {
+            if (xs = rs[0], Xs.push(rs), "(" === xs || "[" === xs) Bs || (Bs = rs), Gs.push("(" === xs ? ")" : "]");
+            else if (Ys && fs && "{" === xs) Bs || (Bs = rs), Gs.push("}");
+            else if (0 === Gs.length) {
+              if (";" === xs) {
+                if (fs) return void this.decl(Xs, Ys);
                 break
               }
-              if ("{" === FU) return void this.rule(nU);
-              if ("}" === FU) {
-                this.tokenizer.back(nU.pop()), uU = !0;
+              if ("{" === xs) return void this.rule(Xs);
+              if ("}" === xs) {
+                this.tokenizer.back(Xs.pop()), ds = !0;
                 break
               }
-              ":" === FU && (tU = !0)
-            } else FU === gU[gU.length - 1] && (gU.pop(), 0 === gU.length && (aU = null));
-            NU = this.tokenizer.nextToken()
+              ":" === xs && (fs = !0)
+            } else xs === Gs[Gs.length - 1] && (Gs.pop(), 0 === Gs.length && (Bs = null));
+            rs = this.tokenizer.nextToken()
           }
-          if (this.tokenizer.endOfFile() && (uU = !0), gU.length > 0 && this.unclosedBracket(aU), uU && tU) {
-            if (!pU)
-              for (; nU.length && (NU = nU[nU.length - 1][0], "space" === NU || "comment" === NU);) this.tokenizer.back(nU.pop());
-            this.decl(nU, pU)
-          } else this.unknownWord(nU)
+          if (this.tokenizer.endOfFile() && (ds = !0), Gs.length > 0 && this.unclosedBracket(Bs), ds && fs) {
+            if (!Ys)
+              for (; Xs.length && (rs = Xs[Xs.length - 1][0], "space" === rs || "comment" === rs);) this.tokenizer.back(Xs.pop());
+            this.decl(Xs, Ys)
+          } else this.unknownWord(Xs)
         }
         parse() {
-          let UU;
-          for (; !this.tokenizer.endOfFile();) switch (UU = this.tokenizer.nextToken(), UU[0]) {
+          let ss;
+          for (; !this.tokenizer.endOfFile();) switch (ss = this.tokenizer.nextToken(), ss[0]) {
             case "space":
-              this.spaces += UU[1];
+              this.spaces += ss[1];
               break;
             case ";":
-              this.freeSemicolon(UU);
+              this.freeSemicolon(ss);
               break;
             case "}":
-              this.end(UU);
+              this.end(ss);
               break;
             case "comment":
-              this.comment(UU);
+              this.comment(ss);
               break;
             case "at-word":
-              this.atrule(UU);
+              this.atrule(ss);
               break;
             case "{":
-              this.emptyRule(UU);
+              this.emptyRule(ss);
               break;
             default:
-              this.other(UU)
+              this.other(ss)
           }
           this.endFile()
         }
         precheckMissedSemicolon() {}
-        raw(UU, uU, FU, tU) {
-          let aU, gU, nU, NU, dU = FU.length,
-            AU = "",
-            oU = !0;
-          for (let WU = 0; WU < dU; WU += 1) aU = FU[WU], gU = aU[0], "space" !== gU || WU !== dU - 1 || tU ? "comment" === gU ? (NU = FU[WU - 1] ? FU[WU - 1][0] : "empty", nU = FU[WU + 1] ? FU[WU + 1][0] : "empty", pU[NU] || pU[nU] || "," === AU.slice(-1) ? oU = !1 : AU += aU[1]) : AU += aU[1] : oU = !1;
-          if (!oU) {
-            let tU = FU.reduce(((UU, uU) => UU + uU[1]), "");
-            UU.raws[uU] = {
-              raw: tU,
-              value: AU
+        raw(ss, ds, xs, fs) {
+          let Bs, Gs, Xs, rs, Es = xs.length,
+            qs = "",
+            Ns = !0;
+          for (let Ks = 0; Ks < Es; Ks += 1) Bs = xs[Ks], Gs = Bs[0], "space" !== Gs || Ks !== Es - 1 || fs ? "comment" === Gs ? (rs = xs[Ks - 1] ? xs[Ks - 1][0] : "empty", Xs = xs[Ks + 1] ? xs[Ks + 1][0] : "empty", Ys[rs] || Ys[Xs] || "," === qs.slice(-1) ? Ns = !1 : qs += Bs[1]) : qs += Bs[1] : Ns = !1;
+          if (!Ns) {
+            let fs = xs.reduce(((ss, ds) => ss + ds[1]), "");
+            ss.raws[ds] = {
+              raw: fs,
+              value: qs
             }
           }
-          UU[uU] = AU
+          ss[ds] = qs
         }
-        rule(UU) {
-          UU.pop();
-          let uU = new gU;
-          this.init(uU, UU[0][2]), uU.raws.between = this.spacesAndCommentsFromEnd(UU), this.raw(uU, "selector", UU), this.current = uU
+        rule(ss) {
+          ss.pop();
+          let ds = new Gs;
+          this.init(ds, ss[0][2]), ds.raws.between = this.spacesAndCommentsFromEnd(ss), this.raw(ds, "selector", ss), this.current = ds
         }
-        spacesAndCommentsFromEnd(UU) {
-          let uU, FU = "";
-          for (; UU.length && (uU = UU[UU.length - 1][0], "space" === uU || "comment" === uU);) FU = UU.pop()[1] + FU;
-          return FU
+        spacesAndCommentsFromEnd(ss) {
+          let ds, xs = "";
+          for (; ss.length && (ds = ss[ss.length - 1][0], "space" === ds || "comment" === ds);) xs = ss.pop()[1] + xs;
+          return xs
         }
-        spacesAndCommentsFromStart(UU) {
-          let uU, FU = "";
-          for (; UU.length && (uU = UU[0][0], "space" === uU || "comment" === uU);) FU += UU.shift()[1];
-          return FU
+        spacesAndCommentsFromStart(ss) {
+          let ds, xs = "";
+          for (; ss.length && (ds = ss[0][0], "space" === ds || "comment" === ds);) xs += ss.shift()[1];
+          return xs
         }
-        spacesFromEnd(UU) {
-          let uU, FU = "";
-          for (; UU.length && (uU = UU[UU.length - 1][0], "space" === uU);) FU = UU.pop()[1] + FU;
-          return FU
+        spacesFromEnd(ss) {
+          let ds, xs = "";
+          for (; ss.length && (ds = ss[ss.length - 1][0], "space" === ds);) xs = ss.pop()[1] + xs;
+          return xs
         }
-        stringFrom(UU, uU) {
-          let FU = "";
-          for (let tU = uU; tU < UU.length; tU++) FU += UU[tU][1];
-          return UU.splice(uU, UU.length - uU), FU
+        stringFrom(ss, ds) {
+          let xs = "";
+          for (let fs = ds; fs < ss.length; fs++) xs += ss[fs][1];
+          return ss.splice(ds, ss.length - ds), xs
         }
         unclosedBlock() {
-          let UU = this.current.source.start;
-          throw this.input.error("Unclosed block", UU.line, UU.column)
+          let ss = this.current.source.start;
+          throw this.input.error("Unclosed block", ss.line, ss.column)
         }
-        unclosedBracket(UU) {
+        unclosedBracket(ss) {
           throw this.input.error("Unclosed bracket", {
-            offset: UU[2]
+            offset: ss[2]
           }, {
-            offset: UU[2] + 1
+            offset: ss[2] + 1
           })
         }
-        unexpectedClose(UU) {
+        unexpectedClose(ss) {
           throw this.input.error("Unexpected }", {
-            offset: UU[2]
+            offset: ss[2]
           }, {
-            offset: UU[2] + 1
+            offset: ss[2] + 1
           })
         }
-        unknownWord(UU) {
+        unknownWord(ss) {
           throw this.input.error("Unknown word", {
-            offset: UU[0][2]
+            offset: ss[0][2]
           }, {
-            offset: UU[0][2] + UU[0][1].length
+            offset: ss[0][2] + ss[0][1].length
           })
         }
-        unnamedAtrule(UU, uU) {
+        unnamedAtrule(ss, ds) {
           throw this.input.error("At-rule without name", {
-            offset: uU[2]
+            offset: ds[2]
           }, {
-            offset: uU[2] + uU[1].length
+            offset: ds[2] + ds[1].length
           })
         }
       }
     }
 
-    function fa() {
-      if (Aa) return da;
-      Aa = 1;
-      let UU = Za(),
-        uU = Ra(),
-        FU = za();
+    function nf() {
+      if (Nf) return qf;
+      Nf = 1;
+      let ss = Af(),
+        ds = Pf(),
+        xs = yf();
 
-      function tU(UU, tU) {
-        let aU = new FU(UU, tU),
-          gU = new uU(aU);
+      function fs(ss, fs) {
+        let Bs = new xs(ss, fs),
+          Gs = new ds(Bs);
         try {
-          gU.parse()
-        } catch (pU) {
-          throw pU
+          Gs.parse()
+        } catch (Ys) {
+          throw Ys
         }
-        return gU.root
+        return Gs.root
       }
-      return da = tU, tU.default = tU, UU.registerParse(tU), da
+      return qf = fs, fs.default = fs, ss.registerParse(fs), qf
     }
 
-    function la() {
-      if (Wa) return oa;
-      Wa = 1;
+    function Mf() {
+      if (wf) return Kf;
+      wf = 1;
       let {
-        isClean: UU,
-        my: uU
-      } = sa(), FU = Ja(), tU = Pa(), aU = Za(), gU = ja(), pU = (Qa(), Ia()), nU = fa(), NU = Ba();
-      const dU = {
+        isClean: ss,
+        my: ds
+      } = Sf(), xs = Zf(), fs = Wf(), Bs = Af(), Gs = zf(), Ys = (af(), of()), Xs = nf(), rs = If();
+      const Es = {
           atrule: "AtRule",
           comment: "Comment",
           decl: "Declaration",
@@ -5438,7 +5439,7 @@ export const modules = {
           root: "Root",
           rule: "Rule"
         },
-        AU = {
+        qs = {
           AtRule: !0,
           AtRuleExit: !0,
           Comment: !0,
@@ -5456,240 +5457,240 @@ export const modules = {
           Rule: !0,
           RuleExit: !0
         },
-        oU = {
+        Ns = {
           Once: !0,
           postcssPlugin: !0,
           prepare: !0
         };
 
-      function WU(UU) {
-        return "object" === typeof UU && "function" === typeof UU.then
+      function Ks(ss) {
+        return "object" === typeof ss && "function" === typeof ss.then
       }
 
-      function KU(UU) {
-        let uU = !1,
-          FU = dU[UU.type];
-        return "decl" === UU.type ? uU = UU.prop.toLowerCase() : "atrule" === UU.type && (uU = UU.name.toLowerCase()), uU && UU.append ? [FU, FU + "-" + uU, 0, FU + "Exit", FU + "Exit-" + uU] : uU ? [FU, FU + "-" + uU, FU + "Exit", FU + "Exit-" + uU] : UU.append ? [FU, 0, FU + "Exit"] : [FU, FU + "Exit"]
+      function ws(ss) {
+        let ds = !1,
+          xs = Es[ss.type];
+        return "decl" === ss.type ? ds = ss.prop.toLowerCase() : "atrule" === ss.type && (ds = ss.name.toLowerCase()), ds && ss.append ? [xs, xs + "-" + ds, 0, xs + "Exit", xs + "Exit-" + ds] : ds ? [xs, xs + "-" + ds, xs + "Exit", xs + "Exit-" + ds] : ss.append ? [xs, 0, xs + "Exit"] : [xs, xs + "Exit"]
       }
 
-      function xU(UU) {
-        let uU;
-        return uU = "document" === UU.type ? ["Document", 0, "DocumentExit"] : "root" === UU.type ? ["Root", 0, "RootExit"] : KU(UU), {
+      function Ls(ss) {
+        let ds;
+        return ds = "document" === ss.type ? ["Document", 0, "DocumentExit"] : "root" === ss.type ? ["Root", 0, "RootExit"] : ws(ss), {
           eventIndex: 0,
-          events: uU,
+          events: ds,
           iterator: 0,
-          node: UU,
+          node: ss,
           visitorIndex: 0,
           visitors: []
         }
       }
 
-      function LU(uU) {
-        return uU[UU] = !1, uU.nodes && uU.nodes.forEach((UU => LU(UU))), uU
+      function Vs(ds) {
+        return ds[ss] = !1, ds.nodes && ds.nodes.forEach((ss => Vs(ss))), ds
       }
-      let eU = {};
-      class bU {
-        constructor(UU, FU, tU) {
-          let gU;
-          if (this.stringified = !1, this.processed = !1, "object" !== typeof FU || null === FU || "root" !== FU.type && "document" !== FU.type)
-            if (FU instanceof bU || FU instanceof pU) gU = LU(FU.root), FU.map && ("undefined" === typeof tU.map && (tU.map = {}), tU.map.inline || (tU.map.inline = !1), tU.map.prev = FU.map);
+      let Fs = {};
+      class is {
+        constructor(ss, xs, fs) {
+          let Gs;
+          if (this.stringified = !1, this.processed = !1, "object" !== typeof xs || null === xs || "root" !== xs.type && "document" !== xs.type)
+            if (xs instanceof is || xs instanceof Ys) Gs = Vs(xs.root), xs.map && ("undefined" === typeof fs.map && (fs.map = {}), fs.map.inline || (fs.map.inline = !1), fs.map.prev = xs.map);
             else {
-              let UU = nU;
-              tU.syntax && (UU = tU.syntax.parse), tU.parser && (UU = tU.parser), UU.parse && (UU = UU.parse);
+              let ss = Xs;
+              fs.syntax && (ss = fs.syntax.parse), fs.parser && (ss = fs.parser), ss.parse && (ss = ss.parse);
               try {
-                gU = UU(FU, tU)
-              } catch (NU) {
-                this.processed = !0, this.error = NU
+                Gs = ss(xs, fs)
+              } catch (rs) {
+                this.processed = !0, this.error = rs
               }
-              gU && !gU[uU] && aU.rebuild(gU)
+              Gs && !Gs[ds] && Bs.rebuild(Gs)
             }
-          else gU = LU(FU);
-          this.result = new pU(UU, gU, tU), this.helpers = {
-            ...eU,
-            postcss: eU,
+          else Gs = Vs(xs);
+          this.result = new Ys(ss, Gs, fs), this.helpers = {
+            ...Fs,
+            postcss: Fs,
             result: this.result
-          }, this.plugins = this.processor.plugins.map((UU => "object" === typeof UU && UU.prepare ? {
-            ...UU,
-            ...UU.prepare(this.result)
-          } : UU))
+          }, this.plugins = this.processor.plugins.map((ss => "object" === typeof ss && ss.prepare ? {
+            ...ss,
+            ...ss.prepare(this.result)
+          } : ss))
         }
         async () {
           return this.error ? Promise.reject(this.error) : this.processed ? Promise.resolve(this.result) : (this.processing || (this.processing = this.runAsync()), this.processing)
-        } catch (UU) {
-          return this.async().catch(UU)
-        } finally(UU) {
-          return this.async().then(UU, UU)
+        } catch (ss) {
+          return this.async().catch(ss)
+        } finally(ss) {
+          return this.async().then(ss, ss)
         }
         getAsyncError() {
           throw new Error("Use process(css).then(cb) to work with async plugins")
         }
-        handleError(UU, uU) {
-          let FU = this.result.lastPlugin;
+        handleError(ss, ds) {
+          let xs = this.result.lastPlugin;
           try {
-            uU && uU.addToError(UU), this.error = UU, "CssSyntaxError" !== UU.name || UU.plugin ? FU.postcssVersion : (UU.plugin = FU.postcssPlugin, UU.setMessage())
-          } catch (tU) {
-            console && console.error && console.error(tU)
+            ds && ds.addToError(ss), this.error = ss, "CssSyntaxError" !== ss.name || ss.plugin ? xs.postcssVersion : (ss.plugin = xs.postcssPlugin, ss.setMessage())
+          } catch (fs) {
+            console && console.error && console.error(fs)
           }
-          return UU
+          return ss
         }
         prepareVisitors() {
           this.listeners = {};
-          let UU = (UU, uU, FU) => {
-            this.listeners[uU] || (this.listeners[uU] = []), this.listeners[uU].push([UU, FU])
+          let ss = (ss, ds, xs) => {
+            this.listeners[ds] || (this.listeners[ds] = []), this.listeners[ds].push([ss, xs])
           };
-          for (let uU of this.plugins)
-            if ("object" === typeof uU)
-              for (let FU in uU) {
-                if (!AU[FU] && /^[A-Z]/.test(FU)) throw new Error(`Unknown event ${FU} in ${uU.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
-                if (!oU[FU])
-                  if ("object" === typeof uU[FU])
-                    for (let tU in uU[FU]) UU(uU, "*" === tU ? FU : FU + "-" + tU.toLowerCase(), uU[FU][tU]);
-                  else "function" === typeof uU[FU] && UU(uU, FU, uU[FU])
+          for (let ds of this.plugins)
+            if ("object" === typeof ds)
+              for (let xs in ds) {
+                if (!qs[xs] && /^[A-Z]/.test(xs)) throw new Error(`Unknown event ${xs} in ${ds.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
+                if (!Ns[xs])
+                  if ("object" === typeof ds[xs])
+                    for (let fs in ds[xs]) ss(ds, "*" === fs ? xs : xs + "-" + fs.toLowerCase(), ds[xs][fs]);
+                  else "function" === typeof ds[xs] && ss(ds, xs, ds[xs])
               }
           this.hasListener = Object.keys(this.listeners).length > 0
         }
         async runAsync() {
           this.plugin = 0;
-          for (let UU = 0; UU < this.plugins.length; UU++) {
-            let FU = this.plugins[UU],
-              tU = this.runOnRoot(FU);
-            if (WU(tU)) try {
-              await tU
-            } catch (uU) {
-              throw this.handleError(uU)
+          for (let ss = 0; ss < this.plugins.length; ss++) {
+            let xs = this.plugins[ss],
+              fs = this.runOnRoot(xs);
+            if (Ks(fs)) try {
+              await fs
+            } catch (ds) {
+              throw this.handleError(ds)
             }
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let uU = this.result.root;
-            for (; !uU[UU];) {
-              uU[UU] = !0;
-              let tU = [xU(uU)];
-              for (; tU.length > 0;) {
-                let UU = this.visitTick(tU);
-                if (WU(UU)) try {
-                  await UU
-                } catch (FU) {
-                  let UU = tU[tU.length - 1].node;
-                  throw this.handleError(FU, UU)
+            let ds = this.result.root;
+            for (; !ds[ss];) {
+              ds[ss] = !0;
+              let fs = [Ls(ds)];
+              for (; fs.length > 0;) {
+                let ss = this.visitTick(fs);
+                if (Ks(ss)) try {
+                  await ss
+                } catch (xs) {
+                  let ss = fs[fs.length - 1].node;
+                  throw this.handleError(xs, ss)
                 }
               }
             }
             if (this.listeners.OnceExit)
-              for (let [UU, tU] of this.listeners.OnceExit) {
-                this.result.lastPlugin = UU;
+              for (let [ss, fs] of this.listeners.OnceExit) {
+                this.result.lastPlugin = ss;
                 try {
-                  if ("document" === uU.type) {
-                    let UU = uU.nodes.map((UU => tU(UU, this.helpers)));
-                    await Promise.all(UU)
-                  } else await tU(uU, this.helpers)
-                } catch (FU) {
-                  throw this.handleError(FU)
+                  if ("document" === ds.type) {
+                    let ss = ds.nodes.map((ss => fs(ss, this.helpers)));
+                    await Promise.all(ss)
+                  } else await fs(ds, this.helpers)
+                } catch (xs) {
+                  throw this.handleError(xs)
                 }
               }
           }
           return this.processed = !0, this.stringify()
         }
-        runOnRoot(UU) {
-          this.result.lastPlugin = UU;
+        runOnRoot(ss) {
+          this.result.lastPlugin = ss;
           try {
-            if ("object" === typeof UU && UU.Once) {
+            if ("object" === typeof ss && ss.Once) {
               if ("document" === this.result.root.type) {
-                let uU = this.result.root.nodes.map((uU => UU.Once(uU, this.helpers)));
-                return WU(uU[0]) ? Promise.all(uU) : uU
+                let ds = this.result.root.nodes.map((ds => ss.Once(ds, this.helpers)));
+                return Ks(ds[0]) ? Promise.all(ds) : ds
               }
-              return UU.Once(this.result.root, this.helpers)
+              return ss.Once(this.result.root, this.helpers)
             }
-            if ("function" === typeof UU) return UU(this.result.root, this.result)
-          } catch (uU) {
-            throw this.handleError(uU)
+            if ("function" === typeof ss) return ss(this.result.root, this.result)
+          } catch (ds) {
+            throw this.handleError(ds)
           }
         }
         stringify() {
           if (this.error) throw this.error;
           if (this.stringified) return this.result;
           this.stringified = !0, this.sync();
-          let UU = this.result.opts,
-            uU = tU;
-          UU.syntax && (uU = UU.syntax.stringify), UU.stringifier && (uU = UU.stringifier), uU.stringify && (uU = uU.stringify);
-          let aU = new FU(uU, this.result.root, this.result.opts).generate();
-          return this.result.css = aU[0], this.result.map = aU[1], this.result
+          let ss = this.result.opts,
+            ds = fs;
+          ss.syntax && (ds = ss.syntax.stringify), ss.stringifier && (ds = ss.stringifier), ds.stringify && (ds = ds.stringify);
+          let Bs = new xs(ds, this.result.root, this.result.opts).generate();
+          return this.result.css = Bs[0], this.result.map = Bs[1], this.result
         }
         sync() {
           if (this.error) throw this.error;
           if (this.processed) return this.result;
           if (this.processed = !0, this.processing) throw this.getAsyncError();
-          for (let UU of this.plugins) {
-            if (WU(this.runOnRoot(UU))) throw this.getAsyncError()
+          for (let ss of this.plugins) {
+            if (Ks(this.runOnRoot(ss))) throw this.getAsyncError()
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let uU = this.result.root;
-            for (; !uU[UU];) uU[UU] = !0, this.walkSync(uU);
+            let ds = this.result.root;
+            for (; !ds[ss];) ds[ss] = !0, this.walkSync(ds);
             if (this.listeners.OnceExit)
-              if ("document" === uU.type)
-                for (let UU of uU.nodes) this.visitSync(this.listeners.OnceExit, UU);
-              else this.visitSync(this.listeners.OnceExit, uU)
+              if ("document" === ds.type)
+                for (let ss of ds.nodes) this.visitSync(this.listeners.OnceExit, ss);
+              else this.visitSync(this.listeners.OnceExit, ds)
           }
           return this.result
         }
-        then(UU, uU) {
-          return this.async().then(UU, uU)
+        then(ss, ds) {
+          return this.async().then(ss, ds)
         }
         toString() {
           return this.css
         }
-        visitSync(UU, uU) {
-          for (let [tU, aU] of UU) {
-            let UU;
-            this.result.lastPlugin = tU;
+        visitSync(ss, ds) {
+          for (let [fs, Bs] of ss) {
+            let ss;
+            this.result.lastPlugin = fs;
             try {
-              UU = aU(uU, this.helpers)
-            } catch (FU) {
-              throw this.handleError(FU, uU.proxyOf)
+              ss = Bs(ds, this.helpers)
+            } catch (xs) {
+              throw this.handleError(xs, ds.proxyOf)
             }
-            if ("root" !== uU.type && "document" !== uU.type && !uU.parent) return !0;
-            if (WU(UU)) throw this.getAsyncError()
+            if ("root" !== ds.type && "document" !== ds.type && !ds.parent) return !0;
+            if (Ks(ss)) throw this.getAsyncError()
           }
         }
-        visitTick(uU) {
-          let FU = uU[uU.length - 1],
+        visitTick(ds) {
+          let xs = ds[ds.length - 1],
             {
-              node: tU,
-              visitors: aU
-            } = FU;
-          if ("root" !== tU.type && "document" !== tU.type && !tU.parent) return void uU.pop();
-          if (aU.length > 0 && FU.visitorIndex < aU.length) {
-            let [UU, uU] = aU[FU.visitorIndex];
-            FU.visitorIndex += 1, FU.visitorIndex === aU.length && (FU.visitors = [], FU.visitorIndex = 0), this.result.lastPlugin = UU;
+              node: fs,
+              visitors: Bs
+            } = xs;
+          if ("root" !== fs.type && "document" !== fs.type && !fs.parent) return void ds.pop();
+          if (Bs.length > 0 && xs.visitorIndex < Bs.length) {
+            let [ss, ds] = Bs[xs.visitorIndex];
+            xs.visitorIndex += 1, xs.visitorIndex === Bs.length && (xs.visitors = [], xs.visitorIndex = 0), this.result.lastPlugin = ss;
             try {
-              return uU(tU.toProxy(), this.helpers)
-            } catch (pU) {
-              throw this.handleError(pU, tU)
+              return ds(fs.toProxy(), this.helpers)
+            } catch (Ys) {
+              throw this.handleError(Ys, fs)
             }
           }
-          if (0 !== FU.iterator) {
-            let aU, gU = FU.iterator;
-            for (; aU = tU.nodes[tU.indexes[gU]];)
-              if (tU.indexes[gU] += 1, !aU[UU]) return aU[UU] = !0, void uU.push(xU(aU));
-            FU.iterator = 0, delete tU.indexes[gU]
+          if (0 !== xs.iterator) {
+            let Bs, Gs = xs.iterator;
+            for (; Bs = fs.nodes[fs.indexes[Gs]];)
+              if (fs.indexes[Gs] += 1, !Bs[ss]) return Bs[ss] = !0, void ds.push(Ls(Bs));
+            xs.iterator = 0, delete fs.indexes[Gs]
           }
-          let gU = FU.events;
-          for (; FU.eventIndex < gU.length;) {
-            let uU = gU[FU.eventIndex];
-            if (FU.eventIndex += 1, 0 === uU) return void(tU.nodes && tU.nodes.length && (tU[UU] = !0, FU.iterator = tU.getIterator()));
-            if (this.listeners[uU]) return void(FU.visitors = this.listeners[uU])
+          let Gs = xs.events;
+          for (; xs.eventIndex < Gs.length;) {
+            let ds = Gs[xs.eventIndex];
+            if (xs.eventIndex += 1, 0 === ds) return void(fs.nodes && fs.nodes.length && (fs[ss] = !0, xs.iterator = fs.getIterator()));
+            if (this.listeners[ds]) return void(xs.visitors = this.listeners[ds])
           }
-          uU.pop()
+          ds.pop()
         }
-        walkSync(uU) {
-          uU[UU] = !0;
-          let FU = KU(uU);
-          for (let tU of FU)
-            if (0 === tU) uU.nodes && uU.each((uU => {
-              uU[UU] || this.walkSync(uU)
+        walkSync(ds) {
+          ds[ss] = !0;
+          let xs = ws(ds);
+          for (let fs of xs)
+            if (0 === fs) ds.nodes && ds.each((ds => {
+              ds[ss] || this.walkSync(ds)
             }));
             else {
-              let UU = this.listeners[tU];
-              if (UU && this.visitSync(UU, uU.toProxy())) return
+              let ss = this.listeners[fs];
+              if (ss && this.visitSync(ss, ds.toProxy())) return
             }
         }
         warnings() {
@@ -5720,50 +5721,50 @@ export const modules = {
           return "LazyResult"
         }
       }
-      return bU.registerPostcss = UU => {
-        eU = UU
-      }, oa = bU, bU.default = bU, NU.registerLazyResult(bU), gU.registerLazyResult(bU), oa
+      return is.registerPostcss = ss => {
+        Fs = ss
+      }, Kf = is, is.default = is, rs.registerLazyResult(is), Gs.registerLazyResult(is), Kf
     }
 
-    function Oa() {
-      if (ea) return La;
-      ea = 1;
-      let UU = function() {
-          if (xa) return Ka;
-          xa = 1;
-          let UU = Ja(),
-            uU = Pa(),
-            FU = (Qa(), fa());
-          const tU = Ia();
-          class aU {
-            constructor(FU, aU, gU) {
-              let pU;
-              aU = aU.toString(), this.stringified = !1, this._processor = FU, this._css = aU, this._opts = gU, this._map = void 0;
-              let nU = uU;
-              this.result = new tU(this._processor, pU, this._opts), this.result.css = aU;
-              let NU = this;
+    function tf() {
+      if (Of) return Ff;
+      Of = 1;
+      let ss = function() {
+          if (Vf) return Lf;
+          Vf = 1;
+          let ss = Zf(),
+            ds = Wf(),
+            xs = (af(), nf());
+          const fs = of();
+          class Bs {
+            constructor(xs, Bs, Gs) {
+              let Ys;
+              Bs = Bs.toString(), this.stringified = !1, this._processor = xs, this._css = Bs, this._opts = Gs, this._map = void 0;
+              let Xs = ds;
+              this.result = new fs(this._processor, Ys, this._opts), this.result.css = Bs;
+              let rs = this;
               Object.defineProperty(this.result, "root", {
-                get: () => NU.root
+                get: () => rs.root
               });
-              let dU = new UU(nU, pU, this._opts, aU);
-              if (dU.isMap()) {
-                let [UU, uU] = dU.generate();
-                UU && (this.result.css = UU), uU && (this.result.map = uU)
-              } else dU.clearAnnotation(), this.result.css = dU.css
+              let Es = new ss(Xs, Ys, this._opts, Bs);
+              if (Es.isMap()) {
+                let [ss, ds] = Es.generate();
+                ss && (this.result.css = ss), ds && (this.result.map = ds)
+              } else Es.clearAnnotation(), this.result.css = Es.css
             }
             async () {
               return this.error ? Promise.reject(this.error) : Promise.resolve(this.result)
-            } catch (UU) {
-              return this.async().catch(UU)
-            } finally(UU) {
-              return this.async().then(UU, UU)
+            } catch (ss) {
+              return this.async().catch(ss)
+            } finally(ss) {
+              return this.async().then(ss, ss)
             }
             sync() {
               if (this.error) throw this.error;
               return this.result
             }
-            then(UU, uU) {
-              return this.async().then(UU, uU)
+            then(ss, ds) {
+              return this.async().then(ss, ds)
             }
             toString() {
               return this._css
@@ -5791,126 +5792,126 @@ export const modules = {
             }
             get root() {
               if (this._root) return this._root;
-              let UU, uU = FU;
+              let ss, ds = xs;
               try {
-                UU = uU(this._css, this._opts)
-              } catch (tU) {
-                this.error = tU
+                ss = ds(this._css, this._opts)
+              } catch (fs) {
+                this.error = fs
               }
               if (this.error) throw this.error;
-              return this._root = UU, UU
+              return this._root = ss, ss
             }
             get[Symbol.toStringTag]() {
               return "NoWorkResult"
             }
           }
-          return Ka = aU, aU.default = aU, Ka
+          return Lf = Bs, Bs.default = Bs, Lf
         }(),
-        uU = la(),
-        FU = ja(),
-        tU = Ba();
-      class aU {
+        ds = Mf(),
+        xs = zf(),
+        fs = If();
+      class Bs {
         constructor() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-          this.version = "8.4.38", this.plugins = this.normalize(UU)
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+          this.version = "8.4.38", this.plugins = this.normalize(ss)
         }
-        normalize(UU) {
-          let uU = [];
-          for (let FU of UU)
-            if (!0 === FU.postcss ? FU = FU() : FU.postcss && (FU = FU.postcss), "object" === typeof FU && Array.isArray(FU.plugins)) uU = uU.concat(FU.plugins);
-            else if ("object" === typeof FU && FU.postcssPlugin) uU.push(FU);
-          else if ("function" === typeof FU) uU.push(FU);
+        normalize(ss) {
+          let ds = [];
+          for (let xs of ss)
+            if (!0 === xs.postcss ? xs = xs() : xs.postcss && (xs = xs.postcss), "object" === typeof xs && Array.isArray(xs.plugins)) ds = ds.concat(xs.plugins);
+            else if ("object" === typeof xs && xs.postcssPlugin) ds.push(xs);
+          else if ("function" === typeof xs) ds.push(xs);
           else {
-            if ("object" !== typeof FU || !FU.parse && !FU.stringify) throw new Error(FU + " is not a PostCSS plugin")
+            if ("object" !== typeof xs || !xs.parse && !xs.stringify) throw new Error(xs + " is not a PostCSS plugin")
           }
-          return uU
+          return ds
         }
-        process(FU) {
-          let tU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return this.plugins.length || tU.parser || tU.stringifier || tU.syntax ? new uU(this, FU, tU) : new UU(this, FU, tU)
+        process(xs) {
+          let fs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return this.plugins.length || fs.parser || fs.stringifier || fs.syntax ? new ds(this, xs, fs) : new ss(this, xs, fs)
         }
-        use(UU) {
-          return this.plugins = this.plugins.concat(this.normalize([UU])), this
+        use(ss) {
+          return this.plugins = this.plugins.concat(this.normalize([ss])), this
         }
       }
-      return La = aU, aU.default = aU, tU.registerProcessor(aU), FU.registerProcessor(aU), La
+      return Ff = Bs, Bs.default = Bs, fs.registerProcessor(Bs), xs.registerProcessor(Bs), Ff
     }
-    const Ta = ot(function() {
-      if (va) return Ca;
-      va = 1;
-      let UU = Ct(),
-        uU = Ea(),
-        FU = la(),
-        tU = Za(),
-        aU = Oa(),
-        gU = Pa(),
-        pU = function() {
-          if (qa) return ba;
-          qa = 1;
-          let UU = Ea(),
-            uU = ca(),
-            FU = Sa(),
-            tU = ka(),
-            aU = za(),
-            gU = Ba(),
-            pU = Xa();
+    const hf = Kx(function() {
+      if (ef) return gf;
+      ef = 1;
+      let ss = ux(),
+        ds = vf(),
+        xs = Mf(),
+        fs = Af(),
+        Bs = tf(),
+        Gs = Wf(),
+        Ys = function() {
+          if (uf) return pf;
+          uf = 1;
+          let ss = vf(),
+            ds = Tf(),
+            xs = Cf(),
+            fs = mf(),
+            Bs = yf(),
+            Gs = If(),
+            Ys = kf();
 
-          function nU(NU, dU) {
-            if (Array.isArray(NU)) return NU.map((UU => nU(UU)));
+          function Xs(rs, Es) {
+            if (Array.isArray(rs)) return rs.map((ss => Xs(ss)));
             let {
-              inputs: AU,
-              ...oU
-            } = NU;
-            if (AU) {
-              dU = [];
-              for (let UU of AU) {
-                let FU = {
-                  ...UU,
-                  __proto__: aU.prototype
+              inputs: qs,
+              ...Ns
+            } = rs;
+            if (qs) {
+              Es = [];
+              for (let ss of qs) {
+                let xs = {
+                  ...ss,
+                  __proto__: Bs.prototype
                 };
-                FU.map && (FU.map = {
-                  ...FU.map,
-                  __proto__: uU.prototype
-                }), dU.push(FU)
+                xs.map && (xs.map = {
+                  ...xs.map,
+                  __proto__: ds.prototype
+                }), Es.push(xs)
               }
             }
-            if (oU.nodes && (oU.nodes = NU.nodes.map((UU => nU(UU, dU)))), oU.source) {
+            if (Ns.nodes && (Ns.nodes = rs.nodes.map((ss => Xs(ss, Es)))), Ns.source) {
               let {
-                inputId: UU,
-                ...uU
-              } = oU.source;
-              oU.source = uU, null != UU && (oU.source.input = dU[UU])
+                inputId: ss,
+                ...ds
+              } = Ns.source;
+              Ns.source = ds, null != ss && (Ns.source.input = Es[ss])
             }
-            if ("root" === oU.type) return new gU(oU);
-            if ("decl" === oU.type) return new UU(oU);
-            if ("rule" === oU.type) return new pU(oU);
-            if ("comment" === oU.type) return new FU(oU);
-            if ("atrule" === oU.type) return new tU(oU);
-            throw new Error("Unknown node type: " + NU.type)
+            if ("root" === Ns.type) return new Gs(Ns);
+            if ("decl" === Ns.type) return new ss(Ns);
+            if ("rule" === Ns.type) return new Ys(Ns);
+            if ("comment" === Ns.type) return new xs(Ns);
+            if ("atrule" === Ns.type) return new fs(Ns);
+            throw new Error("Unknown node type: " + rs.type)
           }
-          return ba = nU, nU.default = nU, ba
+          return pf = Xs, Xs.default = Xs, pf
         }(),
-        nU = ja(),
-        NU = ra(),
-        dU = Sa(),
-        AU = ka(),
-        oU = Ia(),
-        WU = za(),
-        KU = fa(),
-        xU = Ma(),
-        LU = Xa(),
-        eU = Ba(),
-        bU = ha();
+        Xs = zf(),
+        rs = lf(),
+        Es = Cf(),
+        qs = mf(),
+        Ns = of(),
+        Ks = yf(),
+        ws = nf(),
+        Ls = Qf(),
+        Vs = kf(),
+        Fs = If(),
+        is = Hf();
 
-      function qU() {
-        for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-        return 1 === uU.length && Array.isArray(uU[0]) && (uU = uU[0]), new aU(uU)
+      function Os() {
+        for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+        return 1 === ds.length && Array.isArray(ds[0]) && (ds = ds[0]), new Bs(ds)
       }
-      return qU.plugin = function(UU, uU) {
-        let FU, tU = !1;
+      return Os.plugin = function(ss, ds) {
+        let xs, fs = !1;
 
-        function gU() {
-          console && console.warn && !tU && (tU = !0, console.warn(UU + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
+        function Gs() {
+          console && console.warn && !fs && (fs = !0, console.warn(ss + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
             NODE_ENV: "production",
             PUBLIC_URL: "",
             WDS_SOCKET_HOST: void 0,
@@ -5926,83 +5927,83 @@ export const modules = {
             WDS_SOCKET_PORT: void 0,
             FAST_REFRESH: !0,
             REACT_APP_DEV_URLS: "false"
-          }.LANG.startsWith("cn") && console.warn(UU + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
-          let FU = uU(...arguments);
-          return FU.postcssPlugin = UU, FU.postcssVersion = (new aU).version, FU
+          }.LANG.startsWith("cn") && console.warn(ss + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
+          let xs = ds(...arguments);
+          return xs.postcssPlugin = ss, xs.postcssVersion = (new Bs).version, xs
         }
-        return Object.defineProperty(gU, "postcss", {
-          get: () => (FU || (FU = gU()), FU)
-        }), gU.process = function(UU, uU, FU) {
-          return qU([gU(FU)]).process(UU, uU)
-        }, gU
-      }, qU.stringify = gU, qU.parse = KU, qU.fromJSON = pU, qU.list = xU, qU.comment = UU => new dU(UU), qU.atRule = UU => new AU(UU), qU.decl = UU => new uU(UU), qU.rule = UU => new LU(UU), qU.root = UU => new eU(UU), qU.document = UU => new nU(UU), qU.CssSyntaxError = UU, qU.Declaration = uU, qU.bD = tU, qU.Processor = aU, qU.Document = nU, qU.Comment = dU, qU.Warning = NU, qU.AtRule = AU, qU.Result = oU, qU.Input = WU, qU.Rule = LU, qU.Root = eU, qU.Node = bU, FU.registerPostcss(qU), Ca = qU, qU.default = qU, Ca
+        return Object.defineProperty(Gs, "postcss", {
+          get: () => (xs || (xs = Gs()), xs)
+        }), Gs.process = function(ss, ds, xs) {
+          return Os([Gs(xs)]).process(ss, ds)
+        }, Gs
+      }, Os.stringify = Gs, Os.parse = ws, Os.fromJSON = Ys, Os.list = Ls, Os.comment = ss => new Es(ss), Os.atRule = ss => new qs(ss), Os.decl = ss => new ds(ss), Os.rule = ss => new Vs(ss), Os.root = ss => new Fs(ss), Os.document = ss => new Xs(ss), Os.CssSyntaxError = ss, Os.Declaration = ds, Os.o_ = fs, Os.Processor = Bs, Os.Document = Xs, Os.Comment = Es, Os.Warning = rs, Os.AtRule = qs, Os.Result = Ns, Os.Input = Ks, Os.Rule = Vs, Os.Root = Fs, Os.Node = is, xs.registerPostcss(Os), gf = Os, Os.default = Os, gf
     }());
-    Ta.stringify, Ta.fromJSON, Ta.plugin, Ta.parse, Ta.list, Ta.document, Ta.comment, Ta.atRule, Ta.rule, Ta.decl, Ta.root, Ta.CssSyntaxError, Ta.Declaration, Ta.bD, Ta.Processor, Ta.Document, Ta.Comment, Ta.Warning, Ta.AtRule, Ta.Result, Ta.Input, Ta.Rule, Ta.Root, Ta.Node;
-    var Ha = (UU => (UU[UU.Document = 0] = "Document", UU[UU.DocumentType = 1] = "DocumentType", UU[UU.Element = 2] = "Element", UU[UU.Text = 3] = "Text", UU[UU.CDATA = 4] = "CDATA", UU[UU.Comment = 5] = "Comment", UU))(Ha || {});
+    hf.stringify, hf.fromJSON, hf.plugin, hf.parse, hf.list, hf.document, hf.comment, hf.atRule, hf.rule, hf.decl, hf.root, hf.CssSyntaxError, hf.Declaration, hf.o_, hf.Processor, hf.Document, hf.Comment, hf.Warning, hf.AtRule, hf.Result, hf.Input, hf.Rule, hf.Root, hf.Node;
+    var Df = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(Df || {});
 
-    function ma(UU) {
-      const uU = [];
-      for (const FU in UU) {
-        const tU = UU[FU];
-        if ("string" !== typeof tU) continue;
-        const aU = Ug(FU);
-        uU.push(`${aU}: ${tU};`)
+    function sJ(ss) {
+      const ds = [];
+      for (const xs in ss) {
+        const fs = ss[xs];
+        if ("string" !== typeof fs) continue;
+        const Bs = JJ(xs);
+        ds.push(`${Bs}: ${fs};`)
       }
-      return uU.join(" ")
+      return ds.join(" ")
     }
-    const wa = /-([a-z])/g,
-      Ya = /^--[a-zA-Z0-9-]+$/,
-      Va = UU => Ya.test(UU) ? UU : UU.replace(wa, ((UU, uU) => uU ? uU.toUpperCase() : "")),
-      Da = /\B([A-Z])/g,
-      Ug = UU => UU.replace(Da, "-$1").toLowerCase();
-    class ug {
+    const jJ = /-([a-z])/g,
+      dJ = /^--[a-zA-Z0-9-]+$/,
+      xJ = ss => dJ.test(ss) ? ss : ss.replace(jJ, ((ss, ds) => ds ? ds.toUpperCase() : "")),
+      fJ = /\B([A-Z])/g,
+      JJ = ss => ss.replace(fJ, "-$1").toLowerCase();
+    class BJ {
       constructor() {
-        nt(this, "parentElement", null), nt(this, "parentNode", null), nt(this, "ownerDocument"), nt(this, "firstChild", null), nt(this, "lastChild", null), nt(this, "previousSibling", null), nt(this, "nextSibling", null), nt(this, "ELEMENT_NODE", 1), nt(this, "TEXT_NODE", 3), nt(this, "nodeType"), nt(this, "nodeName"), nt(this, "RRNodeType")
+        rx(this, "parentElement", null), rx(this, "parentNode", null), rx(this, "ownerDocument"), rx(this, "firstChild", null), rx(this, "lastChild", null), rx(this, "previousSibling", null), rx(this, "nextSibling", null), rx(this, "ELEMENT_NODE", 1), rx(this, "TEXT_NODE", 3), rx(this, "nodeType"), rx(this, "nodeName"), rx(this, "RRNodeType")
       }
       get childNodes() {
-        const UU = [];
-        let uU = this.firstChild;
-        for (; uU;) UU.push(uU), uU = uU.nextSibling;
-        return UU
+        const ss = [];
+        let ds = this.firstChild;
+        for (; ds;) ss.push(ds), ds = ds.nextSibling;
+        return ss
       }
-      contains(UU) {
-        if (!(UU instanceof ug)) return !1;
-        if (UU.ownerDocument !== this.ownerDocument) return !1;
-        if (UU === this) return !0;
-        for (; UU.parentNode;) {
-          if (UU.parentNode === this) return !0;
-          UU = UU.parentNode
+      contains(ss) {
+        if (!(ss instanceof BJ)) return !1;
+        if (ss.ownerDocument !== this.ownerDocument) return !1;
+        if (ss === this) return !0;
+        for (; ss.parentNode;) {
+          if (ss.parentNode === this) return !0;
+          ss = ss.parentNode
         }
         return !1
       }
-      appendChild(UU) {
+      appendChild(ss) {
         throw new Error("RRDomException: Failed to execute 'appendChild' on 'RRNode': This RRNode type does not support this method.")
       }
-      insertBefore(UU, uU) {
+      insertBefore(ss, ds) {
         throw new Error("RRDomException: Failed to execute 'insertBefore' on 'RRNode': This RRNode type does not support this method.")
       }
-      removeChild(UU) {
+      removeChild(ss) {
         throw new Error("RRDomException: Failed to execute 'removeChild' on 'RRNode': This RRNode type does not support this method.")
       }
       toString() {
         return "RRNode"
       }
     }
-    class Fg extends ug {
+    class GJ extends BJ {
       constructor() {
-        for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-        super(uU), nt(this, "nodeType", 9), nt(this, "nodeName", "#document"), nt(this, "compatMode", "CSS1Compat"), nt(this, "RRNodeType", Ha.Document), nt(this, "textContent", null), this.ownerDocument = this
+        for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+        super(ds), rx(this, "nodeType", 9), rx(this, "nodeName", "#document"), rx(this, "compatMode", "CSS1Compat"), rx(this, "RRNodeType", Df.Document), rx(this, "textContent", null), this.ownerDocument = this
       }
       get documentElement() {
-        return this.childNodes.find((UU => UU.RRNodeType === Ha.Element && "HTML" === UU.tagName)) || null
+        return this.childNodes.find((ss => ss.RRNodeType === Df.Element && "HTML" === ss.tagName)) || null
       }
       get body() {
-        var UU;
-        return (null == (UU = this.documentElement) ? void 0 : UU.childNodes.find((UU => UU.RRNodeType === Ha.Element && "BODY" === UU.tagName))) || null
+        var ss;
+        return (null == (ss = this.documentElement) ? void 0 : ss.childNodes.find((ss => ss.RRNodeType === Df.Element && "BODY" === ss.tagName))) || null
       }
       get head() {
-        var UU;
-        return (null == (UU = this.documentElement) ? void 0 : UU.childNodes.find((UU => UU.RRNodeType === Ha.Element && "HEAD" === UU.tagName))) || null
+        var ss;
+        return (null == (ss = this.documentElement) ? void 0 : ss.childNodes.find((ss => ss.RRNodeType === Df.Element && "HEAD" === ss.tagName))) || null
       }
       get implementation() {
         return this
@@ -6010,84 +6011,84 @@ export const modules = {
       get firstElementChild() {
         return this.documentElement
       }
-      appendChild(UU) {
-        const uU = UU.RRNodeType;
-        if ((uU === Ha.Element || uU === Ha.DocumentType) && this.childNodes.some((UU => UU.RRNodeType === uU))) throw new Error(`RRDomException: Failed to execute 'appendChild' on 'RRNode': Only one ${uU===Ha.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
-        const FU = og(this, UU);
-        return FU.parentElement = null, FU
+      appendChild(ss) {
+        const ds = ss.RRNodeType;
+        if ((ds === Df.Element || ds === Df.DocumentType) && this.childNodes.some((ss => ss.RRNodeType === ds))) throw new Error(`RRDomException: Failed to execute 'appendChild' on 'RRNode': Only one ${ds===Df.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
+        const xs = LJ(this, ss);
+        return xs.parentElement = null, xs
       }
-      insertBefore(UU, uU) {
-        const FU = UU.RRNodeType;
-        if ((FU === Ha.Element || FU === Ha.DocumentType) && this.childNodes.some((UU => UU.RRNodeType === FU))) throw new Error(`RRDomException: Failed to execute 'insertBefore' on 'RRNode': Only one ${FU===Ha.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
-        const tU = Wg(this, UU, uU);
-        return tU.parentElement = null, tU
+      insertBefore(ss, ds) {
+        const xs = ss.RRNodeType;
+        if ((xs === Df.Element || xs === Df.DocumentType) && this.childNodes.some((ss => ss.RRNodeType === xs))) throw new Error(`RRDomException: Failed to execute 'insertBefore' on 'RRNode': Only one ${xs===Df.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
+        const fs = VJ(this, ss, ds);
+        return fs.parentElement = null, fs
       }
-      removeChild(UU) {
-        return Kg(this, UU)
+      removeChild(ss) {
+        return FJ(this, ss)
       }
       open() {
         this.firstChild = null, this.lastChild = null
       }
       close() {}
-      write(UU) {
-        let uU;
-        if ('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">' === UU ? uU = "-//W3C//DTD XHTML 1.0 Transitional//EN" : '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">' === UU && (uU = "-//W3C//DTD HTML 4.0 Transitional//EN"), uU) {
-          const UU = this.createDocumentType("html", uU, "");
-          this.open(), this.appendChild(UU)
+      write(ss) {
+        let ds;
+        if ('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">' === ss ? ds = "-//W3C//DTD XHTML 1.0 Transitional//EN" : '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">' === ss && (ds = "-//W3C//DTD HTML 4.0 Transitional//EN"), ds) {
+          const ss = this.createDocumentType("html", ds, "");
+          this.open(), this.appendChild(ss)
         }
       }
-      createDocument(UU, uU, FU) {
-        return new Fg
+      createDocument(ss, ds, xs) {
+        return new GJ
       }
-      createDocumentType(UU, uU, FU) {
-        const tU = new tg(UU, uU, FU);
-        return tU.ownerDocument = this, tU
+      createDocumentType(ss, ds, xs) {
+        const fs = new YJ(ss, ds, xs);
+        return fs.ownerDocument = this, fs
       }
-      createElement(UU) {
-        const uU = new ag(UU);
-        return uU.ownerDocument = this, uU
+      createElement(ss) {
+        const ds = new XJ(ss);
+        return ds.ownerDocument = this, ds
       }
-      createElementNS(UU, uU) {
-        return this.createElement(uU)
+      createElementNS(ss, ds) {
+        return this.createElement(ds)
       }
-      createTextNode(UU) {
-        const uU = new ng(UU);
-        return uU.ownerDocument = this, uU
+      createTextNode(ss) {
+        const ds = new qJ(ss);
+        return ds.ownerDocument = this, ds
       }
-      createComment(UU) {
-        const uU = new Ng(UU);
-        return uU.ownerDocument = this, uU
+      createComment(ss) {
+        const ds = new NJ(ss);
+        return ds.ownerDocument = this, ds
       }
-      createCDATASection(UU) {
-        const uU = new dg(UU);
-        return uU.ownerDocument = this, uU
+      createCDATASection(ss) {
+        const ds = new KJ(ss);
+        return ds.ownerDocument = this, ds
       }
       toString() {
         return "RRDocument"
       }
     }
-    class tg extends ug {
-      constructor(UU, uU, FU) {
-        super(), nt(this, "nodeType", 10), nt(this, "RRNodeType", Ha.DocumentType), nt(this, "name"), nt(this, "publicId"), nt(this, "systemId"), nt(this, "textContent", null), this.name = UU, this.publicId = uU, this.systemId = FU, this.nodeName = UU
+    class YJ extends BJ {
+      constructor(ss, ds, xs) {
+        super(), rx(this, "nodeType", 10), rx(this, "RRNodeType", Df.DocumentType), rx(this, "name"), rx(this, "publicId"), rx(this, "systemId"), rx(this, "textContent", null), this.name = ss, this.publicId = ds, this.systemId = xs, this.nodeName = ss
       }
       toString() {
         return "RRDocumentType"
       }
     }
-    class ag extends ug {
-      constructor(UU) {
-        super(), nt(this, "nodeType", 1), nt(this, "RRNodeType", Ha.Element), nt(this, "tagName"), nt(this, "attributes", {}), nt(this, "shadowRoot", null), nt(this, "scrollLeft"), nt(this, "scrollTop"), this.tagName = UU.toUpperCase(), this.nodeName = UU.toUpperCase()
+    class XJ extends BJ {
+      constructor(ss) {
+        super(), rx(this, "nodeType", 1), rx(this, "RRNodeType", Df.Element), rx(this, "tagName"), rx(this, "attributes", {}), rx(this, "shadowRoot", null), rx(this, "scrollLeft"), rx(this, "scrollTop"), this.tagName = ss.toUpperCase(), this.nodeName = ss.toUpperCase()
       }
       get textContent() {
-        let UU = "";
-        return this.childNodes.forEach((uU => UU += uU.textContent)), UU
+        let ss = "";
+        return this.childNodes.forEach((ds => ss += ds.textContent)), ss
       }
-      set textContent(UU) {
-        this.firstChild = null, this.lastChild = null, this.appendChild(this.ownerDocument.createTextNode(UU))
+      set textContent(ss) {
+        this.firstChild = null, this.lastChild = null, this.appendChild(this.ownerDocument.createTextNode(ss))
       }
       get classList() {
-        return new Ag(this.attributes.class, (UU => {
-          this.attributes.class = UU
+        return new wJ(this.attributes.class, (ss => {
+          this.attributes.class = ss
         }))
       }
       get id() {
@@ -6097,67 +6098,67 @@ export const modules = {
         return this.attributes.class || ""
       }
       get style() {
-        const UU = this.attributes.style ? function(UU) {
-            const uU = {},
-              FU = /:(.+)/;
-            return UU.replace(/\/\*.*?\*\//g, "").split(/;(?![^(]*\))/g).forEach((function(UU) {
-              if (UU) {
-                const tU = UU.split(FU);
-                tU.length > 1 && (uU[Va(tU[0].trim())] = tU[1].trim())
+        const ss = this.attributes.style ? function(ss) {
+            const ds = {},
+              xs = /:(.+)/;
+            return ss.replace(/\/\*.*?\*\//g, "").split(/;(?![^(]*\))/g).forEach((function(ss) {
+              if (ss) {
+                const fs = ss.split(xs);
+                fs.length > 1 && (ds[xJ(fs[0].trim())] = fs[1].trim())
               }
-            })), uU
+            })), ds
           }(this.attributes.style) : {},
-          uU = /\B([A-Z])/g;
-        return UU.setProperty = (FU, tU, aU) => {
-          if (uU.test(FU)) return;
-          const gU = Va(FU);
-          tU ? UU[gU] = tU : delete UU[gU], "important" === aU && (UU[gU] += " !important"), this.attributes.style = ma(UU)
-        }, UU.removeProperty = FU => {
-          if (uU.test(FU)) return "";
-          const tU = Va(FU),
-            aU = UU[tU] || "";
-          return delete UU[tU], this.attributes.style = ma(UU), aU
-        }, UU
+          ds = /\B([A-Z])/g;
+        return ss.setProperty = (xs, fs, Bs) => {
+          if (ds.test(xs)) return;
+          const Gs = xJ(xs);
+          fs ? ss[Gs] = fs : delete ss[Gs], "important" === Bs && (ss[Gs] += " !important"), this.attributes.style = sJ(ss)
+        }, ss.removeProperty = xs => {
+          if (ds.test(xs)) return "";
+          const fs = xJ(xs),
+            Bs = ss[fs] || "";
+          return delete ss[fs], this.attributes.style = sJ(ss), Bs
+        }, ss
       }
-      getAttribute(UU) {
-        return void 0 === this.attributes[UU] ? null : this.attributes[UU]
+      getAttribute(ss) {
+        return void 0 === this.attributes[ss] ? null : this.attributes[ss]
       }
-      setAttribute(UU, uU) {
-        this.attributes[UU] = uU
+      setAttribute(ss, ds) {
+        this.attributes[ss] = ds
       }
-      setAttributeNS(UU, uU, FU) {
-        this.setAttribute(uU, FU)
+      setAttributeNS(ss, ds, xs) {
+        this.setAttribute(ds, xs)
       }
-      removeAttribute(UU) {
-        delete this.attributes[UU]
+      removeAttribute(ss) {
+        delete this.attributes[ss]
       }
-      appendChild(UU) {
-        return og(this, UU)
+      appendChild(ss) {
+        return LJ(this, ss)
       }
-      insertBefore(UU, uU) {
-        return Wg(this, UU, uU)
+      insertBefore(ss, ds) {
+        return VJ(this, ss, ds)
       }
-      removeChild(UU) {
-        return Kg(this, UU)
+      removeChild(ss) {
+        return FJ(this, ss)
       }
-      attachShadow(UU) {
-        const uU = this.ownerDocument.createElement("SHADOWROOT");
-        return this.shadowRoot = uU, uU
+      attachShadow(ss) {
+        const ds = this.ownerDocument.createElement("SHADOWROOT");
+        return this.shadowRoot = ds, ds
       }
-      dispatchEvent(UU) {
+      dispatchEvent(ss) {
         return !0
       }
       toString() {
-        let UU = "";
-        for (const uU in this.attributes) UU += `${uU}="${this.attributes[uU]}" `;
-        return `${this.tagName} ${UU}`
+        let ss = "";
+        for (const ds in this.attributes) ss += `${ds}="${this.attributes[ds]}" `;
+        return `${this.tagName} ${ss}`
       }
     }
-    class gg extends ag {
+    class rJ extends XJ {
       constructor() {
-        super(...arguments), nt(this, "currentTime"), nt(this, "volume"), nt(this, "paused"), nt(this, "muted"), nt(this, "playbackRate"), nt(this, "loop")
+        super(...arguments), rx(this, "currentTime"), rx(this, "volume"), rx(this, "paused"), rx(this, "muted"), rx(this, "playbackRate"), rx(this, "loop")
       }
-      attachShadow(UU) {
+      attachShadow(ss) {
         throw new Error("RRDomException: Failed to execute 'attachShadow' on 'RRElement': This RRElement does not support attachShadow")
       }
       play() {
@@ -6167,9 +6168,9 @@ export const modules = {
         this.paused = !0
       }
     }
-    class pg extends ag {
+    class EJ extends XJ {
       constructor() {
-        super(...arguments), nt(this, "tagName", "DIALOG"), nt(this, "nodeName", "DIALOG")
+        super(...arguments), rx(this, "tagName", "DIALOG"), rx(this, "nodeName", "DIALOG")
       }
       get isModal() {
         return "modal" === this.getAttribute("rr_open_mode")
@@ -6187,90 +6188,90 @@ export const modules = {
         this.setAttribute("open", ""), this.setAttribute("rr_open_mode", "modal")
       }
     }
-    class ng extends ug {
-      constructor(UU) {
-        super(), nt(this, "nodeType", 3), nt(this, "nodeName", "#text"), nt(this, "RRNodeType", Ha.Text), nt(this, "data"), this.data = UU
+    class qJ extends BJ {
+      constructor(ss) {
+        super(), rx(this, "nodeType", 3), rx(this, "nodeName", "#text"), rx(this, "RRNodeType", Df.Text), rx(this, "data"), this.data = ss
       }
       get textContent() {
         return this.data
       }
-      set textContent(UU) {
-        this.data = UU
+      set textContent(ss) {
+        this.data = ss
       }
       toString() {
         return `RRText text=${JSON.stringify(this.data)}`
       }
     }
-    class Ng extends ug {
-      constructor(UU) {
-        super(), nt(this, "nodeType", 8), nt(this, "nodeName", "#comment"), nt(this, "RRNodeType", Ha.Comment), nt(this, "data"), this.data = UU
+    class NJ extends BJ {
+      constructor(ss) {
+        super(), rx(this, "nodeType", 8), rx(this, "nodeName", "#comment"), rx(this, "RRNodeType", Df.Comment), rx(this, "data"), this.data = ss
       }
       get textContent() {
         return this.data
       }
-      set textContent(UU) {
-        this.data = UU
+      set textContent(ss) {
+        this.data = ss
       }
       toString() {
         return `RRComment text=${JSON.stringify(this.data)}`
       }
     }
-    class dg extends ug {
-      constructor(UU) {
-        super(), nt(this, "nodeName", "#cdata-section"), nt(this, "nodeType", 4), nt(this, "RRNodeType", Ha.CDATA), nt(this, "data"), this.data = UU
+    class KJ extends BJ {
+      constructor(ss) {
+        super(), rx(this, "nodeName", "#cdata-section"), rx(this, "nodeType", 4), rx(this, "RRNodeType", Df.CDATA), rx(this, "data"), this.data = ss
       }
       get textContent() {
         return this.data
       }
-      set textContent(UU) {
-        this.data = UU
+      set textContent(ss) {
+        this.data = ss
       }
       toString() {
         return `RRCDATASection data=${JSON.stringify(this.data)}`
       }
     }
-    class Ag {
-      constructor(UU, uU) {
-        var FU = this;
-        if (nt(this, "onChange"), nt(this, "classes", []), nt(this, "add", (function() {
-            for (var UU = arguments.length, uU = new Array(UU), tU = 0; tU < UU; tU++) uU[tU] = arguments[tU];
-            for (const aU of uU) {
-              const UU = String(aU);
-              FU.classes.indexOf(UU) >= 0 || FU.classes.push(UU)
+    class wJ {
+      constructor(ss, ds) {
+        var xs = this;
+        if (rx(this, "onChange"), rx(this, "classes", []), rx(this, "add", (function() {
+            for (var ss = arguments.length, ds = new Array(ss), fs = 0; fs < ss; fs++) ds[fs] = arguments[fs];
+            for (const Bs of ds) {
+              const ss = String(Bs);
+              xs.classes.indexOf(ss) >= 0 || xs.classes.push(ss)
             }
-            FU.onChange && FU.onChange(FU.classes.join(" "))
-          })), nt(this, "remove", (function() {
-            for (var UU = arguments.length, uU = new Array(UU), tU = 0; tU < UU; tU++) uU[tU] = arguments[tU];
-            FU.classes = FU.classes.filter((UU => -1 === uU.indexOf(UU))), FU.onChange && FU.onChange(FU.classes.join(" "))
-          })), UU) {
-          const uU = UU.trim().split(/\s+/);
-          this.classes.push(...uU)
+            xs.onChange && xs.onChange(xs.classes.join(" "))
+          })), rx(this, "remove", (function() {
+            for (var ss = arguments.length, ds = new Array(ss), fs = 0; fs < ss; fs++) ds[fs] = arguments[fs];
+            xs.classes = xs.classes.filter((ss => -1 === ds.indexOf(ss))), xs.onChange && xs.onChange(xs.classes.join(" "))
+          })), ss) {
+          const ds = ss.trim().split(/\s+/);
+          this.classes.push(...ds)
         }
-        this.onChange = uU
+        this.onChange = ds
       }
     }
 
-    function og(UU, uU) {
-      return uU.parentNode && uU.parentNode.removeChild(uU), UU.lastChild ? (UU.lastChild.nextSibling = uU, uU.previousSibling = UU.lastChild) : (UU.firstChild = uU, uU.previousSibling = null), UU.lastChild = uU, uU.nextSibling = null, uU.parentNode = UU, uU.parentElement = UU, uU.ownerDocument = UU.ownerDocument, uU
+    function LJ(ss, ds) {
+      return ds.parentNode && ds.parentNode.removeChild(ds), ss.lastChild ? (ss.lastChild.nextSibling = ds, ds.previousSibling = ss.lastChild) : (ss.firstChild = ds, ds.previousSibling = null), ss.lastChild = ds, ds.nextSibling = null, ds.parentNode = ss, ds.parentElement = ss, ds.ownerDocument = ss.ownerDocument, ds
     }
 
-    function Wg(UU, uU, FU) {
-      if (!FU) return og(UU, uU);
-      if (FU.parentNode !== UU) throw new Error("Failed to execute 'insertBefore' on 'RRNode': The RRNode before which the new node is to be inserted is not a child of this RRNode.");
-      return uU === FU || (uU.parentNode && uU.parentNode.removeChild(uU), uU.previousSibling = FU.previousSibling, FU.previousSibling = uU, uU.nextSibling = FU, uU.previousSibling ? uU.previousSibling.nextSibling = uU : UU.firstChild = uU, uU.parentElement = UU, uU.parentNode = UU, uU.ownerDocument = UU.ownerDocument), uU
+    function VJ(ss, ds, xs) {
+      if (!xs) return LJ(ss, ds);
+      if (xs.parentNode !== ss) throw new Error("Failed to execute 'insertBefore' on 'RRNode': The RRNode before which the new node is to be inserted is not a child of this RRNode.");
+      return ds === xs || (ds.parentNode && ds.parentNode.removeChild(ds), ds.previousSibling = xs.previousSibling, xs.previousSibling = ds, ds.nextSibling = xs, ds.previousSibling ? ds.previousSibling.nextSibling = ds : ss.firstChild = ds, ds.parentElement = ss, ds.parentNode = ss, ds.ownerDocument = ss.ownerDocument), ds
     }
 
-    function Kg(UU, uU) {
-      if (uU.parentNode !== UU) throw new Error("Failed to execute 'removeChild' on 'RRNode': The RRNode to be removed is not a child of this RRNode.");
-      return uU.previousSibling ? uU.previousSibling.nextSibling = uU.nextSibling : UU.firstChild = uU.nextSibling, uU.nextSibling ? uU.nextSibling.previousSibling = uU.previousSibling : UU.lastChild = uU.previousSibling, uU.previousSibling = null, uU.nextSibling = null, uU.parentElement = null, uU.parentNode = null, uU
+    function FJ(ss, ds) {
+      if (ds.parentNode !== ss) throw new Error("Failed to execute 'removeChild' on 'RRNode': The RRNode to be removed is not a child of this RRNode.");
+      return ds.previousSibling ? ds.previousSibling.nextSibling = ds.nextSibling : ss.firstChild = ds.nextSibling, ds.nextSibling ? ds.nextSibling.previousSibling = ds.previousSibling : ss.lastChild = ds.previousSibling, ds.previousSibling = null, ds.nextSibling = null, ds.parentElement = null, ds.parentNode = null, ds
     }
-    var xg = (UU => (UU[UU.PLACEHOLDER = 0] = "PLACEHOLDER", UU[UU.ELEMENT_NODE = 1] = "ELEMENT_NODE", UU[UU.ATTRIBUTE_NODE = 2] = "ATTRIBUTE_NODE", UU[UU.TEXT_NODE = 3] = "TEXT_NODE", UU[UU.CDATA_SECTION_NODE = 4] = "CDATA_SECTION_NODE", UU[UU.ENTITY_REFERENCE_NODE = 5] = "ENTITY_REFERENCE_NODE", UU[UU.ENTITY_NODE = 6] = "ENTITY_NODE", UU[UU.PROCESSING_INSTRUCTION_NODE = 7] = "PROCESSING_INSTRUCTION_NODE", UU[UU.COMMENT_NODE = 8] = "COMMENT_NODE", UU[UU.DOCUMENT_NODE = 9] = "DOCUMENT_NODE", UU[UU.DOCUMENT_TYPE_NODE = 10] = "DOCUMENT_TYPE_NODE", UU[UU.DOCUMENT_FRAGMENT_NODE = 11] = "DOCUMENT_FRAGMENT_NODE", UU))(xg || {});
-    const Lg = {
+    var iJ = (ss => (ss[ss.PLACEHOLDER = 0] = "PLACEHOLDER", ss[ss.ELEMENT_NODE = 1] = "ELEMENT_NODE", ss[ss.ATTRIBUTE_NODE = 2] = "ATTRIBUTE_NODE", ss[ss.TEXT_NODE = 3] = "TEXT_NODE", ss[ss.CDATA_SECTION_NODE = 4] = "CDATA_SECTION_NODE", ss[ss.ENTITY_REFERENCE_NODE = 5] = "ENTITY_REFERENCE_NODE", ss[ss.ENTITY_NODE = 6] = "ENTITY_NODE", ss[ss.PROCESSING_INSTRUCTION_NODE = 7] = "PROCESSING_INSTRUCTION_NODE", ss[ss.COMMENT_NODE = 8] = "COMMENT_NODE", ss[ss.DOCUMENT_NODE = 9] = "DOCUMENT_NODE", ss[ss.DOCUMENT_TYPE_NODE = 10] = "DOCUMENT_TYPE_NODE", ss[ss.DOCUMENT_FRAGMENT_NODE = 11] = "DOCUMENT_FRAGMENT_NODE", ss))(iJ || {});
+    const OJ = {
         svg: "http://www.w3.org/2000/svg",
         "xlink:href": "http://www.w3.org/1999/xlink",
         xmlns: "http://www.w3.org/2000/xmlns/"
       },
-      eg = {
+      pJ = {
         altglyph: "altGlyph",
         altglyphdef: "altGlyphDef",
         altglyphitem: "altGlyphItem",
@@ -6308,314 +6309,314 @@ export const modules = {
         lineargradient: "linearGradient",
         radialgradient: "radialGradient"
       };
-    let bg = null;
+    let uJ = null;
 
-    function qg(UU, uU, FU) {
-      let tU = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : uU.mirror || uU.ownerDocument.mirror;
-      UU = function(UU, uU, FU, tU) {
-          var aU;
-          FU.afterAppend && !bg && (bg = new WeakSet, setTimeout((() => {
-            bg = null
+    function gJ(ss, ds, xs) {
+      let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ds.mirror || ds.ownerDocument.mirror;
+      ss = function(ss, ds, xs, fs) {
+          var Bs;
+          xs.afterAppend && !uJ && (uJ = new WeakSet, setTimeout((() => {
+            uJ = null
           }), 0));
-          if (!ig(UU, uU)) {
-            const gU = vg(uU, FU.mirror, tU);
-            null == (aU = UU.parentNode) || aU.replaceChild(gU, UU), UU = gU
+          if (!SJ(ss, ds)) {
+            const Gs = RJ(ds, xs.mirror, fs);
+            null == (Bs = ss.parentNode) || Bs.replaceChild(Gs, ss), ss = Gs
           }
-          switch (uU.RRNodeType) {
-            case Ha.Document:
-              if (!sg(UU, uU, FU.mirror, tU)) {
-                const aU = tU.getMeta(uU);
-                aU && (FU.mirror.removeNodeFromMap(UU), UU.close(), UU.open(), FU.mirror.add(UU, aU), null == bg || bg.add(UU))
+          switch (ds.RRNodeType) {
+            case Df.Document:
+              if (!bJ(ss, ds, xs.mirror, fs)) {
+                const Bs = fs.getMeta(ds);
+                Bs && (xs.mirror.removeNodeFromMap(ss), ss.close(), ss.open(), xs.mirror.add(ss, Bs), null == uJ || uJ.add(ss))
               }
               break;
-            case Ha.Element: {
-              const aU = UU,
-                gU = uU;
-              switch (gU.tagName) {
+            case Df.Element: {
+              const Bs = ss,
+                Gs = ds;
+              switch (Gs.tagName) {
                 case "IFRAME": {
-                  const aU = UU.contentDocument;
-                  if (!aU) break;
-                  qg(aU, uU.contentDocument, FU, tU);
+                  const Bs = ss.contentDocument;
+                  if (!Bs) break;
+                  gJ(Bs, ds.contentDocument, xs, fs);
                   break
                 }
               }
-              gU.shadowRoot && (aU.shadowRoot || aU.attachShadow({
+              Gs.shadowRoot && (Bs.shadowRoot || Bs.attachShadow({
                   mode: "open"
-                }), Cg(aU.shadowRoot, gU.shadowRoot, FU, tU)),
-                function(UU, uU, FU) {
-                  const tU = UU.attributes,
-                    aU = uU.attributes;
-                  for (const pU in aU) {
-                    const tU = aU[pU],
-                      nU = FU.getMeta(uU);
-                    if ((null == nU ? void 0 : nU.isSVG) && Lg[pU]) UU.setAttributeNS(Lg[pU], pU, tU);
-                    else if ("CANVAS" === uU.tagName && "rr_dataURL" === pU) {
-                      const uU = document.createElement("img");
-                      uU.src = tU, uU.onload = () => {
-                        const FU = UU.getContext("2d");
-                        FU && FU.drawImage(uU, 0, 0, uU.width, uU.height)
+                }), eJ(Bs.shadowRoot, Gs.shadowRoot, xs, fs)),
+                function(ss, ds, xs) {
+                  const fs = ss.attributes,
+                    Bs = ds.attributes;
+                  for (const Ys in Bs) {
+                    const fs = Bs[Ys],
+                      Xs = xs.getMeta(ds);
+                    if ((null == Xs ? void 0 : Xs.isSVG) && OJ[Ys]) ss.setAttributeNS(OJ[Ys], Ys, fs);
+                    else if ("CANVAS" === ds.tagName && "rr_dataURL" === Ys) {
+                      const ds = document.createElement("img");
+                      ds.src = fs, ds.onload = () => {
+                        const xs = ss.getContext("2d");
+                        xs && xs.drawImage(ds, 0, 0, ds.width, ds.height)
                       }
                     } else {
-                      if ("IFRAME" === uU.tagName && "srcdoc" === pU) continue;
+                      if ("IFRAME" === ds.tagName && "srcdoc" === Ys) continue;
                       try {
-                        UU.setAttribute(pU, tU)
-                      } catch (gU) {
-                        console.warn(gU)
+                        ss.setAttribute(Ys, fs)
+                      } catch (Gs) {
+                        console.warn(Gs)
                       }
                     }
                   }
                   for (const {
-                      name: pU
+                      name: Ys
                     }
-                    of Array.from(tU)) pU in aU || UU.removeAttribute(pU);
-                  uU.scrollLeft && (UU.scrollLeft = uU.scrollLeft), uU.scrollTop && (UU.scrollTop = uU.scrollTop)
-                }(aU, gU, tU);
+                    of Array.from(fs)) Ys in Bs || ss.removeAttribute(Ys);
+                  ds.scrollLeft && (ss.scrollLeft = ds.scrollLeft), ds.scrollTop && (ss.scrollTop = ds.scrollTop)
+                }(Bs, Gs, fs);
               break
             }
           }
-          return UU
-        }(UU, uU, FU, tU), Cg(UU, uU, FU, tU),
-        function(UU, uU, FU) {
-          var tU;
-          switch (uU.RRNodeType) {
-            case Ha.Document: {
-              const UU = uU.scrollData;
-              UU && FU.applyScroll(UU, !0);
+          return ss
+        }(ss, ds, xs, fs), eJ(ss, ds, xs, fs),
+        function(ss, ds, xs) {
+          var fs;
+          switch (ds.RRNodeType) {
+            case Df.Document: {
+              const ss = ds.scrollData;
+              ss && xs.applyScroll(ss, !0);
               break
             }
-            case Ha.Element: {
-              const tU = UU,
-                gU = uU;
-              switch (gU.scrollData && FU.applyScroll(gU.scrollData, !0), gU.inputData && FU.applyInput(gU.inputData), gU.tagName) {
+            case Df.Element: {
+              const fs = ss,
+                Gs = ds;
+              switch (Gs.scrollData && xs.applyScroll(Gs.scrollData, !0), Gs.inputData && xs.applyInput(Gs.inputData), Gs.tagName) {
                 case "AUDIO":
                 case "VIDEO": {
-                  const uU = UU,
-                    FU = gU;
-                  void 0 !== FU.paused && (FU.paused ? uU.pause() : uU.play()), void 0 !== FU.muted && (uU.muted = FU.muted), void 0 !== FU.volume && (uU.volume = FU.volume), void 0 !== FU.currentTime && (uU.currentTime = FU.currentTime), void 0 !== FU.playbackRate && (uU.playbackRate = FU.playbackRate), void 0 !== FU.loop && (uU.loop = FU.loop);
+                  const ds = ss,
+                    xs = Gs;
+                  void 0 !== xs.paused && (xs.paused ? ds.pause() : ds.play()), void 0 !== xs.muted && (ds.muted = xs.muted), void 0 !== xs.volume && (ds.volume = xs.volume), void 0 !== xs.currentTime && (ds.currentTime = xs.currentTime), void 0 !== xs.playbackRate && (ds.playbackRate = xs.playbackRate), void 0 !== xs.loop && (ds.loop = xs.loop);
                   break
                 }
                 case "CANVAS": {
-                  const aU = uU;
-                  if (null !== aU.rr_dataURL) {
-                    const UU = document.createElement("img");
-                    UU.onload = () => {
-                      const uU = tU.getContext("2d");
-                      uU && uU.drawImage(UU, 0, 0, UU.width, UU.height)
-                    }, UU.src = aU.rr_dataURL
+                  const Bs = ds;
+                  if (null !== Bs.rr_dataURL) {
+                    const ss = document.createElement("img");
+                    ss.onload = () => {
+                      const ds = fs.getContext("2d");
+                      ds && ds.drawImage(ss, 0, 0, ss.width, ss.height)
+                    }, ss.src = Bs.rr_dataURL
                   }
-                  aU.canvasMutations.forEach((uU => FU.applyCanvas(uU.event, uU.mutation, UU)));
+                  Bs.canvasMutations.forEach((ds => xs.applyCanvas(ds.event, ds.mutation, ss)));
                   break
                 }
                 case "STYLE": {
-                  const UU = tU.sheet;
-                  UU && uU.rules.forEach((uU => FU.applyStyleSheetMutation(uU, UU)));
+                  const ss = fs.sheet;
+                  ss && ds.rules.forEach((ds => xs.applyStyleSheetMutation(ds, ss)));
                   break
                 }
                 case "DIALOG": {
-                  const UU = tU,
-                    uU = gU,
-                    FU = UU.open,
-                    pU = UU.matches("dialog:modal"),
-                    nU = uU.open,
-                    NU = uU.isModal,
-                    dU = pU !== NU,
-                    AU = FU !== nU;
-                  if ((dU || FU && AU) && UU.close(), nU && (AU || dU)) try {
-                    NU ? UU.showModal() : UU.show()
-                  } catch (aU) {
-                    console.warn(aU)
+                  const ss = fs,
+                    ds = Gs,
+                    xs = ss.open,
+                    Ys = ss.matches("dialog:modal"),
+                    Xs = ds.open,
+                    rs = ds.isModal,
+                    Es = Ys !== rs,
+                    qs = xs !== Xs;
+                  if ((Es || xs && qs) && ss.close(), Xs && (qs || Es)) try {
+                    rs ? ss.showModal() : ss.show()
+                  } catch (Bs) {
+                    console.warn(Bs)
                   }
                   break
                 }
               }
               break
             }
-            case Ha.Text:
-            case Ha.Comment:
-            case Ha.CDATA:
-              UU.textContent !== uU.data && (UU.textContent = uU.data)
-          }(null == bg ? void 0 : bg.has(UU)) && (bg.delete(UU), null == (tU = FU.afterAppend) || tU.call(FU, UU, FU.mirror.getId(UU)))
-        }(UU, uU, FU)
+            case Df.Text:
+            case Df.Comment:
+            case Df.CDATA:
+              ss.textContent !== ds.data && (ss.textContent = ds.data)
+          }(null == uJ ? void 0 : uJ.has(ss)) && (uJ.delete(ss), null == (fs = xs.afterAppend) || fs.call(xs, ss, xs.mirror.getId(ss)))
+        }(ss, ds, xs)
     }
 
-    function Cg(UU, uU, FU, tU) {
-      const aU = Array.from(UU.childNodes),
-        gU = uU.childNodes;
-      if (0 === aU.length && 0 === gU.length) return;
-      let pU, nU, NU = 0,
-        dU = aU.length - 1,
-        AU = 0,
-        oU = gU.length - 1,
-        WU = aU[NU],
-        KU = aU[dU],
-        xU = gU[AU],
-        LU = gU[oU];
-      for (; NU <= dU && AU <= oU;)
-        if (void 0 === WU) WU = aU[++NU];
-        else if (void 0 === KU) KU = aU[--dU];
-      else if (sg(WU, xU, FU.mirror, tU)) WU = aU[++NU], xU = gU[++AU];
-      else if (sg(KU, LU, FU.mirror, tU)) KU = aU[--dU], LU = gU[--oU];
-      else if (sg(WU, LU, FU.mirror, tU)) {
+    function eJ(ss, ds, xs, fs) {
+      const Bs = Array.from(ss.childNodes),
+        Gs = ds.childNodes;
+      if (0 === Bs.length && 0 === Gs.length) return;
+      let Ys, Xs, rs = 0,
+        Es = Bs.length - 1,
+        qs = 0,
+        Ns = Gs.length - 1,
+        Ks = Bs[rs],
+        ws = Bs[Es],
+        Ls = Gs[qs],
+        Vs = Gs[Ns];
+      for (; rs <= Es && qs <= Ns;)
+        if (void 0 === Ks) Ks = Bs[++rs];
+        else if (void 0 === ws) ws = Bs[--Es];
+      else if (bJ(Ks, Ls, xs.mirror, fs)) Ks = Bs[++rs], Ls = Gs[++qs];
+      else if (bJ(ws, Vs, xs.mirror, fs)) ws = Bs[--Es], Vs = Gs[--Ns];
+      else if (bJ(Ks, Vs, xs.mirror, fs)) {
         try {
-          UU.insertBefore(WU, KU.nextSibling)
-        } catch (qU) {
-          console.warn(qU)
+          ss.insertBefore(Ks, ws.nextSibling)
+        } catch (Os) {
+          console.warn(Os)
         }
-        WU = aU[++NU], LU = gU[--oU]
-      } else if (sg(KU, xU, FU.mirror, tU)) {
+        Ks = Bs[++rs], Vs = Gs[--Ns]
+      } else if (bJ(ws, Ls, xs.mirror, fs)) {
         try {
-          UU.insertBefore(KU, WU)
-        } catch (qU) {
-          console.warn(qU)
+          ss.insertBefore(ws, Ks)
+        } catch (Os) {
+          console.warn(Os)
         }
-        KU = aU[--dU], xU = gU[++AU]
+        ws = Bs[--Es], Ls = Gs[++qs]
       } else {
-        if (!pU) {
-          pU = {};
-          for (let UU = NU; UU <= dU; UU++) {
-            const uU = aU[UU];
-            uU && FU.mirror.hasNode(uU) && (pU[FU.mirror.getId(uU)] = UU)
+        if (!Ys) {
+          Ys = {};
+          for (let ss = rs; ss <= Es; ss++) {
+            const ds = Bs[ss];
+            ds && xs.mirror.hasNode(ds) && (Ys[xs.mirror.getId(ds)] = ss)
           }
         }
-        nU = pU[tU.getId(xU)];
-        const uU = aU[nU];
-        if (void 0 !== nU && uU && sg(uU, xU, FU.mirror, tU)) {
+        Xs = Ys[fs.getId(Ls)];
+        const ds = Bs[Xs];
+        if (void 0 !== Xs && ds && bJ(ds, Ls, xs.mirror, fs)) {
           try {
-            UU.insertBefore(uU, WU)
-          } catch (qU) {
-            console.warn(qU)
+            ss.insertBefore(ds, Ks)
+          } catch (Os) {
+            console.warn(Os)
           }
-          aU[nU] = void 0
+          Bs[Xs] = void 0
         } else {
-          const uU = vg(xU, FU.mirror, tU);
-          "#document" === UU.nodeName && WU && (uU.nodeType === uU.DOCUMENT_TYPE_NODE && WU.nodeType === WU.DOCUMENT_TYPE_NODE || uU.nodeType === uU.ELEMENT_NODE && WU.nodeType === WU.ELEMENT_NODE) && (UU.removeChild(WU), FU.mirror.removeNodeFromMap(WU), WU = aU[++NU]);
+          const ds = RJ(Ls, xs.mirror, fs);
+          "#document" === ss.nodeName && Ks && (ds.nodeType === ds.DOCUMENT_TYPE_NODE && Ks.nodeType === Ks.DOCUMENT_TYPE_NODE || ds.nodeType === ds.ELEMENT_NODE && Ks.nodeType === Ks.ELEMENT_NODE) && (ss.removeChild(Ks), xs.mirror.removeNodeFromMap(Ks), Ks = Bs[++rs]);
           try {
-            UU.insertBefore(uU, WU || null)
-          } catch (qU) {
-            console.warn(qU)
+            ss.insertBefore(ds, Ks || null)
+          } catch (Os) {
+            console.warn(Os)
           }
         }
-        xU = gU[++AU]
+        Ls = Gs[++qs]
       }
-      if (NU > dU) {
-        const uU = gU[oU + 1];
-        let aU = null;
-        for (uU && (aU = FU.mirror.rgU(tU.getId(uU))); AU <= oU; ++AU) {
-          const uU = vg(gU[AU], FU.mirror, tU);
+      if (rs > Es) {
+        const ds = Gs[Ns + 1];
+        let Bs = null;
+        for (ds && (Bs = xs.mirror.dGs(fs.getId(ds))); qs <= Ns; ++qs) {
+          const ds = RJ(Gs[qs], xs.mirror, fs);
           try {
-            UU.insertBefore(uU, aU)
-          } catch (qU) {
-            console.warn(qU)
+            ss.insertBefore(ds, Bs)
+          } catch (Os) {
+            console.warn(Os)
           }
         }
-      } else if (AU > oU)
-        for (; NU <= dU; NU++) {
-          const uU = aU[NU];
-          if (uU && uU.parentNode === UU) try {
-            UU.removeChild(uU), FU.mirror.removeNodeFromMap(uU)
-          } catch (qU) {
-            console.warn(qU)
+      } else if (qs > Ns)
+        for (; rs <= Es; rs++) {
+          const ds = Bs[rs];
+          if (ds && ds.parentNode === ss) try {
+            ss.removeChild(ds), xs.mirror.removeNodeFromMap(ds)
+          } catch (Os) {
+            console.warn(Os)
           }
         }
-      let eU = UU.firstChild,
-        bU = uU.firstChild;
-      for (; null !== eU && null !== bU;) qg(eU, bU, FU, tU), eU = eU.nextSibling, bU = bU.nextSibling
+      let Fs = ss.firstChild,
+        is = ds.firstChild;
+      for (; null !== Fs && null !== is;) gJ(Fs, is, xs, fs), Fs = Fs.nextSibling, is = is.nextSibling
     }
 
-    function vg(UU, uU, FU) {
-      const tU = FU.getId(UU),
-        aU = FU.getMeta(UU);
-      let gU = null;
-      if (tU > -1 && (gU = uU.rgU(tU)), null !== gU && ig(gU, UU)) return gU;
-      switch (UU.RRNodeType) {
-        case Ha.Document:
-          gU = new Document;
+    function RJ(ss, ds, xs) {
+      const fs = xs.getId(ss),
+        Bs = xs.getMeta(ss);
+      let Gs = null;
+      if (fs > -1 && (Gs = ds.dGs(fs)), null !== Gs && SJ(Gs, ss)) return Gs;
+      switch (ss.RRNodeType) {
+        case Df.Document:
+          Gs = new Document;
           break;
-        case Ha.DocumentType:
-          gU = document.implementation.createDocumentType(UU.name, UU.publicId, UU.systemId);
+        case Df.DocumentType:
+          Gs = document.implementation.createDocumentType(ss.name, ss.publicId, ss.systemId);
           break;
-        case Ha.Element: {
-          let uU = UU.tagName.toLowerCase();
-          uU = eg[uU] || uU, gU = aU && "isSVG" in aU && (null == aU ? void 0 : aU.isSVG) ? document.createElementNS(Lg.svg, uU) : document.createElement(UU.tagName);
+        case Df.Element: {
+          let ds = ss.tagName.toLowerCase();
+          ds = pJ[ds] || ds, Gs = Bs && "isSVG" in Bs && (null == Bs ? void 0 : Bs.isSVG) ? document.createElementNS(OJ.svg, ds) : document.createElement(ss.tagName);
           break
         }
-        case Ha.Text:
-          gU = document.createTextNode(UU.data);
+        case Df.Text:
+          Gs = document.createTextNode(ss.data);
           break;
-        case Ha.Comment:
-          gU = document.createComment(UU.data);
+        case Df.Comment:
+          Gs = document.createComment(ss.data);
           break;
-        case Ha.CDATA:
-          gU = document.createCDATASection(UU.data)
+        case Df.CDATA:
+          Gs = document.createCDATASection(ss.data)
       }
-      aU && uU.add(gU, {
-        ...aU
+      Bs && ds.add(Gs, {
+        ...Bs
       });
       try {
-        null == bg || bg.add(gU)
-      } catch (pU) {}
-      return gU
+        null == uJ || uJ.add(Gs)
+      } catch (Ys) {}
+      return Gs
     }
 
-    function ig(UU, uU) {
-      return UU.nodeType === uU.nodeType && (UU.nodeType !== UU.ELEMENT_NODE || UU.tagName.toUpperCase() === uU.tagName)
+    function SJ(ss, ds) {
+      return ss.nodeType === ds.nodeType && (ss.nodeType !== ss.ELEMENT_NODE || ss.tagName.toUpperCase() === ds.tagName)
     }
 
-    function sg(UU, uU, FU, tU) {
-      const aU = FU.getId(UU),
-        gU = tU.getId(uU);
-      return -1 !== aU && aU === gU && ig(UU, uU)
+    function bJ(ss, ds, xs, fs) {
+      const Bs = xs.getId(ss),
+        Gs = fs.getId(ds);
+      return -1 !== Bs && Bs === Gs && SJ(ss, ds)
     }
-    class Gg extends Fg {
-      constructor(UU) {
-        super(), nt(this, "UNSERIALIZED_STARTING_ID", -2), nt(this, "_unserializedId", this.UNSERIALIZED_STARTING_ID), nt(this, "mirror", new Ig), nt(this, "scrollData", null), UU && (this.mirror = UU)
+    class WJ extends GJ {
+      constructor(ss) {
+        super(), rx(this, "UNSERIALIZED_STARTING_ID", -2), rx(this, "_unserializedId", this.UNSERIALIZED_STARTING_ID), rx(this, "mirror", new oJ), rx(this, "scrollData", null), ss && (this.mirror = ss)
       }
       get unserializedId() {
         return this._unserializedId--
       }
-      createDocument(UU, uU, FU) {
-        return new Gg
+      createDocument(ss, ds, xs) {
+        return new WJ
       }
-      createDocumentType(UU, uU, FU) {
-        const tU = new Pg(UU, uU, FU);
-        return tU.ownerDocument = this, tU
+      createDocumentType(ss, ds, xs) {
+        const fs = new cJ(ss, ds, xs);
+        return fs.ownerDocument = this, fs
       }
-      createElement(UU) {
-        const uU = UU.toUpperCase();
-        let FU;
-        switch (uU) {
+      createElement(ss) {
+        const ds = ss.toUpperCase();
+        let xs;
+        switch (ds) {
           case "AUDIO":
           case "VIDEO":
-            FU = new Eg(uU);
+            xs = new vJ(ds);
             break;
           case "IFRAME":
-            FU = new Jg(uU, this.mirror);
+            xs = new ZJ(ds, this.mirror);
             break;
           case "CANVAS":
-            FU = new cg(uU);
+            xs = new TJ(ds);
             break;
           case "STYLE":
-            FU = new zg(uU);
+            xs = new yJ(ds);
             break;
           case "DIALOG":
-            FU = new yg(uU);
+            xs = new UJ(ds);
             break;
           default:
-            FU = new hg(uU)
+            xs = new HJ(ds)
         }
-        return FU.ownerDocument = this, FU
+        return xs.ownerDocument = this, xs
       }
-      createComment(UU) {
-        const uU = new Zg(UU);
-        return uU.ownerDocument = this, uU
+      createComment(ss) {
+        const ds = new AJ(ss);
+        return ds.ownerDocument = this, ds
       }
-      createCDATASection(UU) {
-        const uU = new jg(UU);
-        return uU.ownerDocument = this, uU
+      createCDATASection(ss) {
+        const ds = new zJ(ss);
+        return ds.ownerDocument = this, ds
       }
-      createTextNode(UU) {
-        const uU = new Sg(UU);
-        return uU.ownerDocument = this, uU
+      createTextNode(ss) {
+        const ds = new CJ(ss);
+        return ds.ownerDocument = this, ds
       }
       destroyTree() {
         this.firstChild = null, this.lastChild = null, this.mirror.reset()
@@ -6624,538 +6625,538 @@ export const modules = {
         super.open(), this._unserializedId = this.UNSERIALIZED_STARTING_ID
       }
     }
-    const Pg = tg;
-    class hg extends ag {
+    const cJ = YJ;
+    class HJ extends XJ {
       constructor() {
-        super(...arguments), nt(this, "inputData", null), nt(this, "scrollData", null)
+        super(...arguments), rx(this, "inputData", null), rx(this, "scrollData", null)
       }
     }
-    class Eg extends gg {}
-    class yg extends pg {}
-    class cg extends hg {
+    class vJ extends rJ {}
+    class UJ extends EJ {}
+    class TJ extends HJ {
       constructor() {
-        super(...arguments), nt(this, "rr_dataURL", null), nt(this, "canvasMutations", [])
+        super(...arguments), rx(this, "rr_dataURL", null), rx(this, "canvasMutations", [])
       }
       getContext() {
         return null
       }
     }
-    class zg extends hg {
+    class yJ extends HJ {
       constructor() {
-        super(...arguments), nt(this, "rules", [])
+        super(...arguments), rx(this, "rules", [])
       }
     }
-    class Jg extends hg {
-      constructor(UU, uU) {
-        super(UU), nt(this, "contentDocument", new Gg), this.contentDocument.mirror = uU
+    class ZJ extends HJ {
+      constructor(ss, ds) {
+        super(ss), rx(this, "contentDocument", new WJ), this.contentDocument.mirror = ds
       }
     }
-    const Sg = ng,
-      Zg = Ng,
-      jg = dg;
+    const CJ = qJ,
+      AJ = NJ,
+      zJ = KJ;
 
-    function Qg(UU, uU, FU, tU) {
-      let aU;
-      switch (UU.nodeType) {
-        case xg.DOCUMENT_NODE:
-          tU && "IFRAME" === tU.nodeName ? aU = tU.contentDocument : (aU = uU, aU.compatMode = UU.compatMode);
+    function aJ(ss, ds, xs, fs) {
+      let Bs;
+      switch (ss.nodeType) {
+        case iJ.DOCUMENT_NODE:
+          fs && "IFRAME" === fs.nodeName ? Bs = fs.contentDocument : (Bs = ds, Bs.compatMode = ss.compatMode);
           break;
-        case xg.DOCUMENT_TYPE_NODE: {
-          const FU = UU;
-          aU = uU.createDocumentType(FU.name, FU.publicId, FU.systemId);
+        case iJ.DOCUMENT_TYPE_NODE: {
+          const xs = ss;
+          Bs = ds.createDocumentType(xs.name, xs.publicId, xs.systemId);
           break
         }
-        case xg.ELEMENT_NODE: {
-          const FU = UU,
-            tU = (gU = FU) instanceof HTMLFormElement ? "FORM" : gU.tagName.toUpperCase();
-          aU = uU.createElement(tU);
-          const pU = aU;
+        case iJ.ELEMENT_NODE: {
+          const xs = ss,
+            fs = (Gs = xs) instanceof HTMLFormElement ? "FORM" : Gs.tagName.toUpperCase();
+          Bs = ds.createElement(fs);
+          const Ys = Bs;
           for (const {
-              name: UU,
-              value: uU
+              name: ss,
+              value: ds
             }
-            of Array.from(FU.attributes)) pU.attributes[UU] = uU;
-          FU.scrollLeft && (pU.scrollLeft = FU.scrollLeft), FU.scrollTop && (pU.scrollTop = FU.scrollTop);
+            of Array.from(xs.attributes)) Ys.attributes[ss] = ds;
+          xs.scrollLeft && (Ys.scrollLeft = xs.scrollLeft), xs.scrollTop && (Ys.scrollTop = xs.scrollTop);
           break
         }
-        case xg.TEXT_NODE:
-          aU = uU.createTextNode(UU.textContent || "");
+        case iJ.TEXT_NODE:
+          Bs = ds.createTextNode(ss.textContent || "");
           break;
-        case xg.CDATA_SECTION_NODE:
-          aU = uU.createCDATASection(UU.data);
+        case iJ.CDATA_SECTION_NODE:
+          Bs = ds.createCDATASection(ss.data);
           break;
-        case xg.COMMENT_NODE:
-          aU = uU.createComment(UU.textContent || "");
+        case iJ.COMMENT_NODE:
+          Bs = ds.createComment(ss.textContent || "");
           break;
-        case xg.DOCUMENT_FRAGMENT_NODE:
-          aU = tU.attachShadow({
+        case iJ.DOCUMENT_FRAGMENT_NODE:
+          Bs = fs.attachShadow({
             mode: "open"
           });
           break;
         default:
           return null
       }
-      var gU;
-      let pU = FU.getMeta(UU);
-      return uU instanceof Gg && (pU || (pU = kg(aU, uU.unserializedId), FU.add(UU, pU)), uU.mirror.add(aU, {
-        ...pU
-      })), aU
+      var Gs;
+      let Ys = xs.getMeta(ss);
+      return ds instanceof WJ && (Ys || (Ys = mJ(Bs, ds.unserializedId), xs.add(ss, Ys)), ds.mirror.add(Bs, {
+        ...Ys
+      })), Bs
     }
 
-    function rg(UU) {
-      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new At,
-        FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Gg;
-      return function UU(tU, aU) {
-        const gU = Qg(tU, FU, uU, aU);
-        if (null !== gU)
-          if ("IFRAME" !== (null == aU ? void 0 : aU.nodeName) && tU.nodeType !== xg.DOCUMENT_FRAGMENT_NODE && (null == aU || aU.appendChild(gU), gU.parentNode = aU, gU.parentElement = aU), "IFRAME" === tU.nodeName) {
-            const uU = tU.contentDocument;
-            uU && UU(uU, gU)
-          } else tU.nodeType !== xg.DOCUMENT_NODE && tU.nodeType !== xg.ELEMENT_NODE && tU.nodeType !== xg.DOCUMENT_FRAGMENT_NODE || (tU.nodeType === xg.ELEMENT_NODE && tU.shadowRoot && UU(tU.shadowRoot, gU), tU.childNodes.forEach((uU => UU(uU, gU))))
-      }(UU, null), FU
+    function lJ(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Nx,
+        xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new WJ;
+      return function ss(fs, Bs) {
+        const Gs = aJ(fs, xs, ds, Bs);
+        if (null !== Gs)
+          if ("IFRAME" !== (null == Bs ? void 0 : Bs.nodeName) && fs.nodeType !== iJ.DOCUMENT_FRAGMENT_NODE && (null == Bs || Bs.appendChild(Gs), Gs.parentNode = Bs, Gs.parentElement = Bs), "IFRAME" === fs.nodeName) {
+            const ds = fs.contentDocument;
+            ds && ss(ds, Gs)
+          } else fs.nodeType !== iJ.DOCUMENT_NODE && fs.nodeType !== iJ.ELEMENT_NODE && fs.nodeType !== iJ.DOCUMENT_FRAGMENT_NODE || (fs.nodeType === iJ.ELEMENT_NODE && fs.shadowRoot && ss(fs.shadowRoot, Gs), fs.childNodes.forEach((ds => ss(ds, Gs))))
+      }(ss, null), xs
     }
-    class Ig {
+    class oJ {
       constructor() {
-        nt(this, "idNodeMap", new Map), nt(this, "nodeMetaMap", new WeakMap)
+        rx(this, "idNodeMap", new Map), rx(this, "nodeMetaMap", new WeakMap)
       }
-      getId(UU) {
-        var uU;
-        if (!UU) return -1;
-        return (null == (uU = this.getMeta(UU)) ? void 0 : uU.id) ?? -1
+      getId(ss) {
+        var ds;
+        if (!ss) return -1;
+        return (null == (ds = this.getMeta(ss)) ? void 0 : ds.id) ?? -1
       }
-      rgU(UU) {
-        return this.idNodeMap.get(UU) || null
+      dGs(ss) {
+        return this.idNodeMap.get(ss) || null
       }
       getIds() {
         return Array.from(this.idNodeMap.keys())
       }
-      getMeta(UU) {
-        return this.nodeMetaMap.get(UU) || null
+      getMeta(ss) {
+        return this.nodeMetaMap.get(ss) || null
       }
-      removeNodeFromMap(UU) {
-        const uU = this.getId(UU);
-        this.idNodeMap.delete(uU), UU.childNodes && UU.childNodes.forEach((UU => this.removeNodeFromMap(UU)))
+      removeNodeFromMap(ss) {
+        const ds = this.getId(ss);
+        this.idNodeMap.delete(ds), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
       }
-      has(UU) {
-        return this.idNodeMap.has(UU)
+      has(ss) {
+        return this.idNodeMap.has(ss)
       }
-      hasNode(UU) {
-        return this.nodeMetaMap.has(UU)
+      hasNode(ss) {
+        return this.nodeMetaMap.has(ss)
       }
-      add(UU, uU) {
-        const FU = uU.id;
-        this.idNodeMap.set(FU, UU), this.nodeMetaMap.set(UU, uU)
+      add(ss, ds) {
+        const xs = ds.id;
+        this.idNodeMap.set(xs, ss), this.nodeMetaMap.set(ss, ds)
       }
-      replace(UU, uU) {
-        const FU = this.rgU(UU);
-        if (FU) {
-          const UU = this.nodeMetaMap.get(FU);
-          UU && this.nodeMetaMap.set(uU, UU)
+      replace(ss, ds) {
+        const xs = this.dGs(ss);
+        if (xs) {
+          const ss = this.nodeMetaMap.get(xs);
+          ss && this.nodeMetaMap.set(ds, ss)
         }
-        this.idNodeMap.set(UU, uU)
+        this.idNodeMap.set(ss, ds)
       }
       reset() {
         this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
       }
     }
 
-    function kg(UU, uU) {
-      switch (UU.RRNodeType) {
-        case Ha.Document:
+    function mJ(ss, ds) {
+      switch (ss.RRNodeType) {
+        case Df.Document:
           return {
-            id: uU, type: UU.RRNodeType, childNodes: []
+            id: ds, type: ss.RRNodeType, childNodes: []
           };
-        case Ha.DocumentType: {
-          const FU = UU;
+        case Df.DocumentType: {
+          const xs = ss;
           return {
-            id: uU,
-            type: UU.RRNodeType,
-            name: FU.name,
-            publicId: FU.publicId,
-            systemId: FU.systemId
+            id: ds,
+            type: ss.RRNodeType,
+            name: xs.name,
+            publicId: xs.publicId,
+            systemId: xs.systemId
           }
         }
-        case Ha.Element:
+        case Df.Element:
           return {
-            id: uU, type: UU.RRNodeType, tagName: UU.tagName.toLowerCase(), attributes: {}, childNodes: []
+            id: ds, type: ss.RRNodeType, tagName: ss.tagName.toLowerCase(), attributes: {}, childNodes: []
           };
-        case Ha.Text:
-        case Ha.Comment:
+        case Df.Text:
+        case Df.Comment:
           return {
-            id: uU, type: UU.RRNodeType, textContent: UU.textContent || ""
+            id: ds, type: ss.RRNodeType, textContent: ss.textContent || ""
           };
-        case Ha.CDATA:
+        case Df.CDATA:
           return {
-            id: uU, type: UU.RRNodeType, textContent: ""
+            id: ds, type: ss.RRNodeType, textContent: ""
           }
       }
     }
-    const Bg = {
+    const IJ = {
         Node: ["childNodes", "parentNode", "parentElement", "textContent", "ownerDocument", "firstChild", "lastChild", "nextSibling", "previousSibling"],
         ShadowRoot: ["host", "styleSheets"],
         Element: ["shadowRoot", "querySelector", "querySelectorAll"],
         MutationObserver: []
       },
-      Mg = {
+      QJ = {
         Node: ["contains", "getRootNode"],
         ShadowRoot: ["getSelection"],
         Element: [],
         MutationObserver: ["constructor"]
       },
-      Xg = {},
-      Rg = {};
+      kJ = {},
+      PJ = {};
 
-    function fg(UU) {
-      if (Xg[UU]) return Xg[UU];
-      const uU = globalThis[UU],
-        FU = uU.prototype,
-        tU = UU in Bg ? Bg[UU] : void 0,
-        aU = Boolean(tU && tU.every((UU => {
-          var uU, tU;
-          return Boolean(null == (tU = null == (uU = Object.getOwnPropertyDescriptor(FU, UU)) ? void 0 : uU.get) ? void 0 : tU.toString().includes("[native code]"))
+    function nJ(ss) {
+      if (kJ[ss]) return kJ[ss];
+      const ds = globalThis[ss],
+        xs = ds.prototype,
+        fs = ss in IJ ? IJ[ss] : void 0,
+        Bs = Boolean(fs && fs.every((ss => {
+          var ds, fs;
+          return Boolean(null == (fs = null == (ds = Object.getOwnPropertyDescriptor(xs, ss)) ? void 0 : ds.get) ? void 0 : fs.toString().includes("[native code]"))
         }))),
-        gU = UU in Mg ? Mg[UU] : void 0,
-        pU = Boolean(gU && gU.every((UU => {
-          var uU;
-          return "function" === typeof FU[UU] && (null == (uU = FU[UU]) ? void 0 : uU.toString().includes("[native code]"))
+        Gs = ss in QJ ? QJ[ss] : void 0,
+        Ys = Boolean(Gs && Gs.every((ss => {
+          var ds;
+          return "function" === typeof xs[ss] && (null == (ds = xs[ss]) ? void 0 : ds.toString().includes("[native code]"))
         })));
-      if (aU && pU && !globalThis.Zone) return Xg[UU] = uU.prototype, uU.prototype;
+      if (Bs && Ys && !globalThis.Zone) return kJ[ss] = ds.prototype, ds.prototype;
       try {
-        const tU = document.createElement("iframe");
-        tU.style.display = "none", document.body.appendChild(tU);
-        const aU = tU.contentWindow;
-        if (!aU) return uU.prototype;
-        const gU = aU[UU].prototype;
-        if (!gU) return tU.remove(), FU;
-        const pU = navigator.userAgent;
-        return pU.includes("Safari") && !pU.includes("Chrome") ? (tU.classList.add("rr-block"), tU.setAttribute("__rrwebUntaintedMutationObserver", ""), Rg[UU] = () => tU.remove()) : tU.remove(), Xg[UU] = gU
+        const fs = document.createElement("iframe");
+        fs.style.display = "none", document.body.appendChild(fs);
+        const Bs = fs.contentWindow;
+        if (!Bs) return ds.prototype;
+        const Gs = Bs[ss].prototype;
+        if (!Gs) return fs.remove(), xs;
+        const Ys = navigator.userAgent;
+        return Ys.includes("Safari") && !Ys.includes("Chrome") ? (fs.classList.add("rr-block"), fs.setAttribute("__rrwebUntaintedMutationObserver", ""), PJ[ss] = () => fs.remove()) : fs.remove(), kJ[ss] = Gs
       } catch {
-        return FU
+        return xs
       }
     }
-    const lg = {};
+    const MJ = {};
 
-    function Og(UU, uU, FU) {
-      var tU, aU;
-      const gU = null == (tU = lg[UU]) ? void 0 : tU[FU];
-      if (gU) return gU.call(uU);
-      const pU = fg(UU),
-        nU = null == (aU = Object.getOwnPropertyDescriptor(pU, FU)) ? void 0 : aU.get;
-      return nU ? ((lg[UU] || (lg[UU] = {}))[FU] = nU, nU.call(uU)) : uU[FU]
+    function tJ(ss, ds, xs) {
+      var fs, Bs;
+      const Gs = null == (fs = MJ[ss]) ? void 0 : fs[xs];
+      if (Gs) return Gs.call(ds);
+      const Ys = nJ(ss),
+        Xs = null == (Bs = Object.getOwnPropertyDescriptor(Ys, xs)) ? void 0 : Bs.get;
+      return Xs ? ((MJ[ss] || (MJ[ss] = {}))[xs] = Xs, Xs.call(ds)) : ds[xs]
     }
-    const Tg = {};
+    const hJ = {};
 
-    function Hg(UU, uU, FU) {
-      const tU = `${UU}.${String(FU)}`;
-      if (Tg[tU]) return Tg[tU].bind(uU);
-      const aU = fg(UU)[FU];
-      return "function" !== typeof aU ? uU[FU] : (Tg[tU] = aU, aU.bind(uU))
+    function DJ(ss, ds, xs) {
+      const fs = `${ss}.${String(xs)}`;
+      if (hJ[fs]) return hJ[fs].bind(ds);
+      const Bs = nJ(ss)[xs];
+      return "function" !== typeof Bs ? ds[xs] : (hJ[fs] = Bs, Bs.bind(ds))
     }
 
-    function mg() {
-      return [fg("MutationObserver").constructor, Rg.MutationObserver ?? (() => {})]
+    function sB() {
+      return [nJ("MutationObserver").constructor, PJ.MutationObserver ?? (() => {})]
     }
-    let wg = Date.now;
+    let jB = Date.now;
 
-    function Yg(UU, uU, FU) {
+    function dB(ss, ds, xs) {
       try {
-        if (!(uU in UU)) return () => {};
-        const tU = UU[uU],
-          aU = FU(tU);
-        return "function" === typeof aU && (aU.prototype = aU.prototype || {}, Object.defineProperties(aU, {
+        if (!(ds in ss)) return () => {};
+        const fs = ss[ds],
+          Bs = xs(fs);
+        return "function" === typeof Bs && (Bs.prototype = Bs.prototype || {}, Object.defineProperties(Bs, {
           __rrweb_original__: {
             enumerable: !1,
-            value: tU
+            value: fs
           }
-        })), UU[uU] = aU, () => {
-          UU[uU] = tU
+        })), ss[ds] = Bs, () => {
+          ss[ds] = fs
         }
       } catch {
         return () => {}
       }
     }
-    /[1-9][0-9]{12}/.test(Date.now().toString()) || (wg = () => (new Date).getTime());
-    const Vg = {
-      ownerDocument: function(UU) {
-        return Og("Node", UU, "ownerDocument")
+    /[1-9][0-9]{12}/.test(Date.now().toString()) || (jB = () => (new Date).getTime());
+    const xB = {
+      ownerDocument: function(ss) {
+        return tJ("Node", ss, "ownerDocument")
       },
-      childNodes: function(UU) {
-        return Og("Node", UU, "childNodes")
+      childNodes: function(ss) {
+        return tJ("Node", ss, "childNodes")
       },
-      parentNode: function(UU) {
-        return Og("Node", UU, "parentNode")
+      parentNode: function(ss) {
+        return tJ("Node", ss, "parentNode")
       },
-      parentElement: function(UU) {
-        return Og("Node", UU, "parentElement")
+      parentElement: function(ss) {
+        return tJ("Node", ss, "parentElement")
       },
-      textContent: function(UU) {
-        return Og("Node", UU, "textContent")
+      textContent: function(ss) {
+        return tJ("Node", ss, "textContent")
       },
-      firstChild: function(UU) {
-        return Og("Node", UU, "firstChild")
+      firstChild: function(ss) {
+        return tJ("Node", ss, "firstChild")
       },
-      lastChild: function(UU) {
-        return Og("Node", UU, "lastChild")
+      lastChild: function(ss) {
+        return tJ("Node", ss, "lastChild")
       },
-      nextSibling: function(UU) {
-        return Og("Node", UU, "nextSibling")
+      nextSibling: function(ss) {
+        return tJ("Node", ss, "nextSibling")
       },
-      previousSibling: function(UU) {
-        return Og("Node", UU, "previousSibling")
+      previousSibling: function(ss) {
+        return tJ("Node", ss, "previousSibling")
       },
-      contains: function(UU, uU) {
-        return Hg("Node", UU, "contains")(uU)
+      contains: function(ss, ds) {
+        return DJ("Node", ss, "contains")(ds)
       },
-      getRootNode: function(UU) {
-        return Hg("Node", UU, "getRootNode")()
+      getRootNode: function(ss) {
+        return DJ("Node", ss, "getRootNode")()
       },
-      host: function(UU) {
-        return UU && "host" in UU ? Og("ShadowRoot", UU, "host") : null
+      host: function(ss) {
+        return ss && "host" in ss ? tJ("ShadowRoot", ss, "host") : null
       },
-      styleSheets: function(UU) {
-        return UU.styleSheets
+      styleSheets: function(ss) {
+        return ss.styleSheets
       },
-      shadowRoot: function(UU) {
-        return UU && "shadowRoot" in UU ? Og("Element", UU, "shadowRoot") : null
+      shadowRoot: function(ss) {
+        return ss && "shadowRoot" in ss ? tJ("Element", ss, "shadowRoot") : null
       },
-      querySelector: function(UU, uU) {
-        return Og("Element", UU, "querySelector")(uU)
+      querySelector: function(ss, ds) {
+        return tJ("Element", ss, "querySelector")(ds)
       },
-      querySelectorAll: function(UU, uU) {
-        return Og("Element", UU, "querySelectorAll")(uU)
+      querySelectorAll: function(ss, ds) {
+        return tJ("Element", ss, "querySelectorAll")(ds)
       },
-      nowTimestamp: wg,
-      mutationObserverCtor: mg,
-      patch: Yg
+      nowTimestamp: jB,
+      mutationObserverCtor: sB,
+      patch: dB
     };
 
-    function Dg(UU, uU) {
-      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
-      const tU = {
+    function fB(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
+      const fs = {
         capture: !0,
         passive: !0
       };
-      return FU.addEventListener(UU, uU, tU), () => FU.removeEventListener(UU, uU, tU)
+      return xs.addEventListener(ss, ds, fs), () => xs.removeEventListener(ss, ds, fs)
     }
-    const Up = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.";
-    let Fp = {
+    const JB = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.";
+    let BB = {
       map: {},
-      getId: () => (console.error(Up), -1),
-      rgU: () => (console.error(Up), null),
+      getId: () => (console.error(JB), -1),
+      dGs: () => (console.error(JB), null),
       removeNodeFromMap() {
-        console.error(Up)
+        console.error(JB)
       },
-      has: () => (console.error(Up), !1),
+      has: () => (console.error(JB), !1),
       reset() {
-        console.error(Up)
+        console.error(JB)
       }
     };
 
-    function tp(UU, uU) {
-      let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        tU = null,
-        aU = 0;
+    function GB(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        fs = null,
+        Bs = 0;
       return function() {
-        for (var gU = arguments.length, pU = new Array(gU), nU = 0; nU < gU; nU++) pU[nU] = arguments[nU];
-        const NU = Date.now();
-        aU || !1 !== FU.leading || (aU = NU);
-        const dU = uU - (NU - aU),
-          AU = this;
-        dU <= 0 || dU > uU ? (tU && (clearTimeout(tU), tU = null), aU = NU, UU.apply(AU, pU)) : tU || !1 === FU.trailing || (tU = setTimeout((() => {
-          aU = !1 === FU.leading ? 0 : Date.now(), tU = null, UU.apply(AU, pU)
-        }), dU))
+        for (var Gs = arguments.length, Ys = new Array(Gs), Xs = 0; Xs < Gs; Xs++) Ys[Xs] = arguments[Xs];
+        const rs = Date.now();
+        Bs || !1 !== xs.leading || (Bs = rs);
+        const Es = ds - (rs - Bs),
+          qs = this;
+        Es <= 0 || Es > ds ? (fs && (clearTimeout(fs), fs = null), Bs = rs, ss.apply(qs, Ys)) : fs || !1 === xs.trailing || (fs = setTimeout((() => {
+          Bs = !1 === xs.leading ? 0 : Date.now(), fs = null, ss.apply(qs, Ys)
+        }), Es))
       }
     }
 
-    function ap(UU, uU, FU, tU) {
-      let aU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
-      const gU = aU.Object.getOwnPropertyDescriptor(UU, uU);
-      return aU.Object.defineProperty(UU, uU, tU ? FU : {
-        set(UU) {
+    function YB(ss, ds, xs, fs) {
+      let Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
+      const Gs = Bs.Object.getOwnPropertyDescriptor(ss, ds);
+      return Bs.Object.defineProperty(ss, ds, fs ? xs : {
+        set(ss) {
           setTimeout((() => {
-            FU.set.call(this, UU)
-          }), 0), gU && gU.set && gU.set.call(this, UU)
+            xs.set.call(this, ss)
+          }), 0), Gs && Gs.set && Gs.set.call(this, ss)
         }
-      }), () => ap(UU, uU, gU || {}, !0)
+      }), () => YB(ss, ds, Gs || {}, !0)
     }
 
-    function gp(UU) {
-      var uU, FU, tU, aU;
-      const gU = UU.document;
+    function XB(ss) {
+      var ds, xs, fs, Bs;
+      const Gs = ss.document;
       return {
-        left: gU.scrollingElement ? gU.scrollingElement.scrollLeft : void 0 !== UU.pageXOffset ? UU.pageXOffset : gU.documentElement.scrollLeft || (null == gU ? void 0 : gU.body) && (null == (uU = Vg.parentElement(gU.body)) ? void 0 : uU.scrollLeft) || (null == (FU = null == gU ? void 0 : gU.body) ? void 0 : FU.scrollLeft) || 0,
-        top: gU.scrollingElement ? gU.scrollingElement.scrollTop : void 0 !== UU.pageYOffset ? UU.pageYOffset : (null == gU ? void 0 : gU.documentElement.scrollTop) || (null == gU ? void 0 : gU.body) && (null == (tU = Vg.parentElement(gU.body)) ? void 0 : tU.scrollTop) || (null == (aU = null == gU ? void 0 : gU.body) ? void 0 : aU.scrollTop) || 0
+        left: Gs.scrollingElement ? Gs.scrollingElement.scrollLeft : void 0 !== ss.pageXOffset ? ss.pageXOffset : Gs.documentElement.scrollLeft || (null == Gs ? void 0 : Gs.body) && (null == (ds = xB.parentElement(Gs.body)) ? void 0 : ds.scrollLeft) || (null == (xs = null == Gs ? void 0 : Gs.body) ? void 0 : xs.scrollLeft) || 0,
+        top: Gs.scrollingElement ? Gs.scrollingElement.scrollTop : void 0 !== ss.pageYOffset ? ss.pageYOffset : (null == Gs ? void 0 : Gs.documentElement.scrollTop) || (null == Gs ? void 0 : Gs.body) && (null == (fs = xB.parentElement(Gs.body)) ? void 0 : fs.scrollTop) || (null == (Bs = null == Gs ? void 0 : Gs.body) ? void 0 : Bs.scrollTop) || 0
       }
     }
 
-    function pp() {
+    function rB() {
       return window.innerHeight || document.documentElement && document.documentElement.clientHeight || document.body && document.body.clientHeight
     }
 
-    function np() {
+    function EB() {
       return window.innerWidth || document.documentElement && document.documentElement.clientWidth || document.body && document.body.clientWidth
     }
 
-    function Np(UU) {
-      if (!UU) return null;
-      return UU.nodeType === UU.ELEMENT_NODE ? UU : Vg.parentElement(UU)
+    function qB(ss) {
+      if (!ss) return null;
+      return ss.nodeType === ss.ELEMENT_NODE ? ss : xB.parentElement(ss)
     }
 
-    function dp(UU, uU, FU, tU) {
-      if (!UU) return !1;
-      const aU = Np(UU);
-      if (!aU) return !1;
+    function NB(ss, ds, xs, fs) {
+      if (!ss) return !1;
+      const Bs = qB(ss);
+      if (!Bs) return !1;
       try {
-        if ("string" === typeof uU) {
-          if (aU.classList.contains(uU)) return !0;
-          if (tU && null !== aU.closest("." + uU)) return !0
-        } else if (tu(aU, uU, tU)) return !0
-      } catch (gU) {}
-      if (FU) {
-        if (aU.matches(FU)) return !0;
-        if (tU && null !== aU.closest(FU)) return !0
+        if ("string" === typeof ds) {
+          if (Bs.classList.contains(ds)) return !0;
+          if (fs && null !== Bs.closest("." + ds)) return !0
+        } else if (Jj(Bs, ds, fs)) return !0
+      } catch (Gs) {}
+      if (xs) {
+        if (Bs.matches(xs)) return !0;
+        if (fs && null !== Bs.closest(xs)) return !0
       }
       return !1
     }
 
-    function Ap(UU, uU) {
-      return -1 !== uU.getId(UU)
+    function KB(ss, ds) {
+      return -1 !== ds.getId(ss)
     }
 
-    function op(UU, uU, FU) {
-      return !("TITLE" !== UU.tagName || !FU.headTitleMutations) || -2 === uU.getId(UU)
+    function wB(ss, ds, xs) {
+      return !("TITLE" !== ss.tagName || !xs.headTitleMutations) || -2 === ds.getId(ss)
     }
 
-    function Wp(UU, uU) {
-      if (iU(UU)) return !1;
-      const FU = uU.getId(UU);
-      if (!uU.has(FU)) return !0;
-      const tU = Vg.parentNode(UU);
-      return (!tU || tU.nodeType !== UU.DOCUMENT_NODE) && (!tU || Wp(tU, uU))
+    function LB(ss, ds) {
+      if (gs(ss)) return !1;
+      const xs = ds.getId(ss);
+      if (!ds.has(xs)) return !0;
+      const fs = xB.parentNode(ss);
+      return (!fs || fs.nodeType !== ss.DOCUMENT_NODE) && (!fs || LB(fs, ds))
     }
 
-    function Kp(UU) {
-      return Boolean(UU.changedTouches)
+    function VB(ss) {
+      return Boolean(ss.changedTouches)
     }
 
-    function xp() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      "NodeList" in UU && !UU.NodeList.prototype.forEach && (UU.NodeList.prototype.forEach = Array.prototype.forEach), "DOMTokenList" in UU && !UU.DOMTokenList.prototype.forEach && (UU.DOMTokenList.prototype.forEach = Array.prototype.forEach)
+    function FB() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      "NodeList" in ss && !ss.NodeList.prototype.forEach && (ss.NodeList.prototype.forEach = Array.prototype.forEach), "DOMTokenList" in ss && !ss.DOMTokenList.prototype.forEach && (ss.DOMTokenList.prototype.forEach = Array.prototype.forEach)
     }
 
-    function Lp(UU) {
-      const uU = {},
-        FU = (UU, FU) => {
-          const tU = {
-            value: UU,
-            parent: FU,
+    function iB(ss) {
+      const ds = {},
+        xs = (ss, xs) => {
+          const fs = {
+            value: ss,
+            parent: xs,
             children: []
           };
-          return uU[UU.node.id] = tU, tU
+          return ds[ss.node.id] = fs, fs
         },
-        tU = [];
-      for (const aU of UU) {
+        fs = [];
+      for (const Bs of ss) {
         const {
-          nextId: UU,
-          parentId: gU
-        } = aU;
-        if (UU && UU in uU) {
-          const gU = uU[UU];
-          if (gU.parent) {
-            const UU = gU.parent.children.indexOf(gU);
-            gU.parent.children.splice(UU, 0, FU(aU, gU.parent))
+          nextId: ss,
+          parentId: Gs
+        } = Bs;
+        if (ss && ss in ds) {
+          const Gs = ds[ss];
+          if (Gs.parent) {
+            const ss = Gs.parent.children.indexOf(Gs);
+            Gs.parent.children.splice(ss, 0, xs(Bs, Gs.parent))
           } else {
-            const UU = tU.indexOf(gU);
-            tU.splice(UU, 0, FU(aU, null))
+            const ss = fs.indexOf(Gs);
+            fs.splice(ss, 0, xs(Bs, null))
           }
-        } else if (gU in uU) {
-          const UU = uU[gU];
-          UU.children.push(FU(aU, UU))
-        } else tU.push(FU(aU, null))
+        } else if (Gs in ds) {
+          const ss = ds[Gs];
+          ss.children.push(xs(Bs, ss))
+        } else fs.push(xs(Bs, null))
       }
-      return tU
+      return fs
     }
 
-    function ep(UU, uU) {
-      uU(UU.value);
-      for (let FU = UU.children.length - 1; FU >= 0; FU--) ep(UU.children[FU], uU)
+    function OB(ss, ds) {
+      ds(ss.value);
+      for (let xs = ss.children.length - 1; xs >= 0; xs--) OB(ss.children[xs], ds)
     }
 
-    function bp(UU, uU) {
-      return Boolean("IFRAME" === UU.nodeName && uU.getMeta(UU))
+    function pB(ss, ds) {
+      return Boolean("IFRAME" === ss.nodeName && ds.getMeta(ss))
     }
 
-    function qp(UU, uU) {
-      return Boolean("LINK" === UU.nodeName && UU.nodeType === UU.ELEMENT_NODE && UU.getAttribute && "stylesheet" === UU.getAttribute("rel") && uU.getMeta(UU))
+    function uB(ss, ds) {
+      return Boolean("LINK" === ss.nodeName && ss.nodeType === ss.ELEMENT_NODE && ss.getAttribute && "stylesheet" === ss.getAttribute("rel") && ds.getMeta(ss))
     }
 
-    function Cp(UU, uU) {
-      var FU, tU;
-      const aU = null == (tU = null == (FU = UU.ownerDocument) ? void 0 : FU.defaultView) ? void 0 : tU.frameElement;
-      if (!aU || aU === uU) return {
+    function gB(ss, ds) {
+      var xs, fs;
+      const Bs = null == (fs = null == (xs = ss.ownerDocument) ? void 0 : xs.defaultView) ? void 0 : fs.frameElement;
+      if (!Bs || Bs === ds) return {
         x: 0,
         y: 0,
         relativeScale: 1,
         absoluteScale: 1
       };
-      const gU = aU.getBoundingClientRect(),
-        pU = Cp(aU, uU),
-        nU = gU.height / aU.clientHeight;
+      const Gs = Bs.getBoundingClientRect(),
+        Ys = gB(Bs, ds),
+        Xs = Gs.height / Bs.clientHeight;
       return {
-        x: gU.x * pU.relativeScale + pU.x,
-        y: gU.y * pU.relativeScale + pU.y,
-        relativeScale: nU,
-        absoluteScale: pU.absoluteScale * nU
+        x: Gs.x * Ys.relativeScale + Ys.x,
+        y: Gs.y * Ys.relativeScale + Ys.y,
+        relativeScale: Xs,
+        absoluteScale: Ys.absoluteScale * Xs
       }
     }
 
-    function vp(UU) {
-      return !!UU && (UU instanceof ug && "shadowRoot" in UU ? Boolean(UU.shadowRoot) : Boolean(Vg.shadowRoot(UU)))
+    function eB(ss) {
+      return !!ss && (ss instanceof BJ && "shadowRoot" in ss ? Boolean(ss.shadowRoot) : Boolean(xB.shadowRoot(ss)))
     }
 
-    function ip(UU, uU) {
-      const FU = null == UU ? void 0 : UU[uU[0]];
-      return FU ? 1 === uU.length ? FU : ip(FU.cssRules, uU.slice(1)) : null
+    function RB(ss, ds) {
+      const xs = null == ss ? void 0 : ss[ds[0]];
+      return xs ? 1 === ds.length ? xs : RB(xs.cssRules, ds.slice(1)) : null
     }
 
-    function sp(UU) {
-      const uU = [...UU],
-        FU = uU.pop();
+    function SB(ss) {
+      const ds = [...ss],
+        xs = ds.pop();
       return {
-        positions: uU,
-        index: FU
+        positions: ds,
+        index: xs
       }
     }
 
-    function Gp(UU) {
-      const uU = new Set,
-        FU = [];
-      for (let tU = UU.length; tU--;) {
-        const aU = UU[tU];
-        uU.has(aU.id) || (FU.push(aU), uU.add(aU.id))
+    function bB(ss) {
+      const ds = new Set,
+        xs = [];
+      for (let fs = ss.length; fs--;) {
+        const Bs = ss[fs];
+        ds.has(Bs.id) || (xs.push(Bs), ds.add(Bs.id))
       }
-      return FU
+      return xs
     }
-    "undefined" !== typeof window && window.Proxy && window.Reflect && (Fp = new Proxy(Fp, {
-      get: (UU, uU, FU) => ("map" === uU && console.error(Up), Reflect.get(UU, uU, FU))
+    "undefined" !== typeof window && window.Proxy && window.Reflect && (BB = new Proxy(BB, {
+      get: (ss, ds, xs) => ("map" === ds && console.error(JB), Reflect.get(ss, ds, xs))
     }));
-    class Pp {
+    class WB {
       constructor() {
-        gU(this, "id", 1), gU(this, "styleIDMap", new WeakMap), gU(this, "idStyleMap", new Map)
+        Gs(this, "id", 1), Gs(this, "styleIDMap", new WeakMap), Gs(this, "idStyleMap", new Map)
       }
-      getId(UU) {
-        return this.styleIDMap.get(UU) ?? -1
+      getId(ss) {
+        return this.styleIDMap.get(ss) ?? -1
       }
-      has(UU) {
-        return this.styleIDMap.has(UU)
+      has(ss) {
+        return this.styleIDMap.has(ss)
       }
-      add(UU, uU) {
-        if (this.has(UU)) return this.getId(UU);
-        let FU;
-        return FU = void 0 === uU ? this.id++ : uU, this.styleIDMap.set(UU, FU), this.idStyleMap.set(FU, UU), FU
+      add(ss, ds) {
+        if (this.has(ss)) return this.getId(ss);
+        let xs;
+        return xs = void 0 === ds ? this.id++ : ds, this.styleIDMap.set(ss, xs), this.idStyleMap.set(xs, ss), xs
       }
-      getStyle(UU) {
-        return this.idStyleMap.get(UU) || null
+      getStyle(ss) {
+        return this.idStyleMap.get(ss) || null
       }
       reset() {
         this.styleIDMap = new WeakMap, this.idStyleMap = new Map, this.id = 1
@@ -7165,96 +7166,96 @@ export const modules = {
       }
     }
 
-    function hp(UU) {
-      var uU;
-      let FU = null;
-      return "getRootNode" in UU && (null == (uU = Vg.getRootNode(UU)) ? void 0 : uU.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && Vg.host(Vg.getRootNode(UU)) && (FU = Vg.host(Vg.getRootNode(UU))), FU
+    function cB(ss) {
+      var ds;
+      let xs = null;
+      return "getRootNode" in ss && (null == (ds = xB.getRootNode(ss)) ? void 0 : ds.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && xB.host(xB.getRootNode(ss)) && (xs = xB.host(xB.getRootNode(ss))), xs
     }
 
-    function Ep(UU) {
-      let uU, FU = UU;
-      for (; uU = hp(FU);) FU = uU;
-      return FU
+    function HB(ss) {
+      let ds, xs = ss;
+      for (; ds = cB(xs);) xs = ds;
+      return xs
     }
 
-    function yp(UU) {
-      const uU = Vg.ownerDocument(UU);
-      if (!uU) return !1;
-      const FU = Ep(UU);
-      return Vg.contains(uU, FU)
+    function vB(ss) {
+      const ds = xB.ownerDocument(ss);
+      if (!ds) return !1;
+      const xs = HB(ss);
+      return xB.contains(ds, xs)
     }
 
-    function cp(UU) {
-      const uU = Vg.ownerDocument(UU);
-      return !!uU && (Vg.contains(uU, UU) || yp(UU))
+    function UB(ss) {
+      const ds = xB.ownerDocument(ss);
+      return !!ds && (xB.contains(ds, ss) || vB(ss))
     }
     Symbol.toStringTag;
-    var zp = (UU => (UU[UU.DomContentLoaded = 0] = "DomContentLoaded", UU[UU.Load = 1] = "Load", UU[UU.FullSnapshot = 2] = "FullSnapshot", UU[UU.IncrementalSnapshot = 3] = "IncrementalSnapshot", UU[UU.Meta = 4] = "Meta", UU[UU.Custom = 5] = "Custom", UU[UU.Plugin = 6] = "Plugin", UU[UU.Asset = 7] = "Asset", UU))(zp || {}),
-      Jp = (UU => (UU[UU.Mutation = 0] = "Mutation", UU[UU.MouseMove = 1] = "MouseMove", UU[UU.MouseInteraction = 2] = "MouseInteraction", UU[UU.Scroll = 3] = "Scroll", UU[UU.ViewportResize = 4] = "ViewportResize", UU[UU.Input = 5] = "Input", UU[UU.TouchMove = 6] = "TouchMove", UU[UU.MediaInteraction = 7] = "MediaInteraction", UU[UU.StyleSheetRule = 8] = "StyleSheetRule", UU[UU.CanvasMutation = 9] = "CanvasMutation", UU[UU.Font = 10] = "Font", UU[UU.Log = 11] = "Log", UU[UU.Drag = 12] = "Drag", UU[UU.StyleDeclaration = 13] = "StyleDeclaration", UU[UU.Selection = 14] = "Selection", UU[UU.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", UU[UU.CustomElement = 16] = "CustomElement", UU))(Jp || {}),
-      Sp = (UU => (UU[UU.MouseUp = 0] = "MouseUp", UU[UU.MouseDown = 1] = "MouseDown", UU[UU.Click = 2] = "Click", UU[UU.ContextMenu = 3] = "ContextMenu", UU[UU.DblClick = 4] = "DblClick", UU[UU.Focus = 5] = "Focus", UU[UU.Blur = 6] = "Blur", UU[UU.TouchStart = 7] = "TouchStart", UU[UU.TouchMove_Departed = 8] = "TouchMove_Departed", UU[UU.TouchEnd = 9] = "TouchEnd", UU[UU.TouchCancel = 10] = "TouchCancel", UU))(Sp || {}),
-      Zp = (UU => (UU[UU.Mouse = 0] = "Mouse", UU[UU.Pen = 1] = "Pen", UU[UU.Touch = 2] = "Touch", UU))(Zp || {}),
-      jp = (UU => (UU[UU["2D"] = 0] = "2D", UU[UU.WebGL = 1] = "WebGL", UU[UU.WebGL2 = 2] = "WebGL2", UU))(jp || {}),
-      Qp = (UU => (UU[UU.Play = 0] = "Play", UU[UU.Pause = 1] = "Pause", UU[UU.Seeked = 2] = "Seeked", UU[UU.VolumeChange = 3] = "VolumeChange", UU[UU.RateChange = 4] = "RateChange", UU))(Qp || {}),
-      rp = (UU => (UU.Start = "start", UU.Pause = "pause", UU.Resume = "resume", UU.Resize = "resize", UU.Finish = "finish", UU.FullsnapshotRebuilded = "fullsnapshot-rebuilded", UU.LoadStylesheetStart = "load-stylesheet-start", UU.LoadStylesheetEnd = "load-stylesheet-end", UU.SkipStart = "skip-start", UU.SkipEnd = "skip-end", UU.MouseInteraction = "mouse-interaction", UU.EventCast = "event-cast", UU.CustomEvent = "custom-event", UU.Flush = "flush", UU.StateChange = "state-change", UU.PlayBack = "play-back", UU.Destroy = "destroy", UU))(rp || {}),
-      Ip = (UU => (UU[UU.Document = 0] = "Document", UU[UU.DocumentType = 1] = "DocumentType", UU[UU.Element = 2] = "Element", UU[UU.Text = 3] = "Text", UU[UU.CDATA = 4] = "CDATA", UU[UU.Comment = 5] = "Comment", UU))(Ip || {});
-    const kp = (UU, uU) => `${UU}@${uU}`;
-    class Bp {
+    var TB = (ss => (ss[ss.DomContentLoaded = 0] = "DomContentLoaded", ss[ss.Load = 1] = "Load", ss[ss.FullSnapshot = 2] = "FullSnapshot", ss[ss.IncrementalSnapshot = 3] = "IncrementalSnapshot", ss[ss.Meta = 4] = "Meta", ss[ss.Custom = 5] = "Custom", ss[ss.Plugin = 6] = "Plugin", ss[ss.Asset = 7] = "Asset", ss))(TB || {}),
+      yB = (ss => (ss[ss.Mutation = 0] = "Mutation", ss[ss.MouseMove = 1] = "MouseMove", ss[ss.MouseInteraction = 2] = "MouseInteraction", ss[ss.Scroll = 3] = "Scroll", ss[ss.ViewportResize = 4] = "ViewportResize", ss[ss.Input = 5] = "Input", ss[ss.TouchMove = 6] = "TouchMove", ss[ss.MediaInteraction = 7] = "MediaInteraction", ss[ss.StyleSheetRule = 8] = "StyleSheetRule", ss[ss.CanvasMutation = 9] = "CanvasMutation", ss[ss.Font = 10] = "Font", ss[ss.Log = 11] = "Log", ss[ss.Drag = 12] = "Drag", ss[ss.StyleDeclaration = 13] = "StyleDeclaration", ss[ss.Selection = 14] = "Selection", ss[ss.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", ss[ss.CustomElement = 16] = "CustomElement", ss))(yB || {}),
+      ZB = (ss => (ss[ss.MouseUp = 0] = "MouseUp", ss[ss.MouseDown = 1] = "MouseDown", ss[ss.Click = 2] = "Click", ss[ss.ContextMenu = 3] = "ContextMenu", ss[ss.DblClick = 4] = "DblClick", ss[ss.Focus = 5] = "Focus", ss[ss.Blur = 6] = "Blur", ss[ss.TouchStart = 7] = "TouchStart", ss[ss.TouchMove_Departed = 8] = "TouchMove_Departed", ss[ss.TouchEnd = 9] = "TouchEnd", ss[ss.TouchCancel = 10] = "TouchCancel", ss))(ZB || {}),
+      CB = (ss => (ss[ss.Mouse = 0] = "Mouse", ss[ss.Pen = 1] = "Pen", ss[ss.Touch = 2] = "Touch", ss))(CB || {}),
+      AB = (ss => (ss[ss["2D"] = 0] = "2D", ss[ss.WebGL = 1] = "WebGL", ss[ss.WebGL2 = 2] = "WebGL2", ss))(AB || {}),
+      zB = (ss => (ss[ss.Play = 0] = "Play", ss[ss.Pause = 1] = "Pause", ss[ss.Seeked = 2] = "Seeked", ss[ss.VolumeChange = 3] = "VolumeChange", ss[ss.RateChange = 4] = "RateChange", ss))(zB || {}),
+      aB = (ss => (ss.Start = "start", ss.Pause = "pause", ss.Resume = "resume", ss.Resize = "resize", ss.Finish = "finish", ss.FullsnapshotRebuilded = "fullsnapshot-rebuilded", ss.LoadStylesheetStart = "load-stylesheet-start", ss.LoadStylesheetEnd = "load-stylesheet-end", ss.SkipStart = "skip-start", ss.SkipEnd = "skip-end", ss.MouseInteraction = "mouse-interaction", ss.EventCast = "event-cast", ss.CustomEvent = "custom-event", ss.Flush = "flush", ss.StateChange = "state-change", ss.PlayBack = "play-back", ss.Destroy = "destroy", ss))(aB || {}),
+      lB = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(lB || {});
+    const oB = (ss, ds) => `${ss}@${ds}`;
+    class mB {
       constructor() {
-        gU(this, "frozen", !1), gU(this, "locked", !1), gU(this, "texts", []), gU(this, "attributes", []), gU(this, "attributeMap", new WeakMap), gU(this, "removes", []), gU(this, "mapRemoves", []), gU(this, "movedMap", {}), gU(this, "addedSet", new Set), gU(this, "movedSet", new Set), gU(this, "droppedSet", new Set), gU(this, "removesSubTreeCache", new Set), gU(this, "mutationCb"), gU(this, "blockClass"), gU(this, "blockSelector"), gU(this, "maskTextClass"), gU(this, "maskTextSelector"), gU(this, "inlineStylesheet"), gU(this, "maskInputOptions"), gU(this, "maskTextFn"), gU(this, "maskInputFn"), gU(this, "keepIframeSrcFn"), gU(this, "recordCanvas"), gU(this, "inlineImages"), gU(this, "slimDOMOptions"), gU(this, "dataURLOptions"), gU(this, "doc"), gU(this, "mirror"), gU(this, "iframeManager"), gU(this, "stylesheetManager"), gU(this, "shadowDomManager"), gU(this, "canvasManager"), gU(this, "processedNodeManager"), gU(this, "unattachedDoc"), gU(this, "processMutations", (UU => {
-          UU.forEach(this.processMutation), this.emit()
-        })), gU(this, "emit", (() => {
+        Gs(this, "frozen", !1), Gs(this, "locked", !1), Gs(this, "texts", []), Gs(this, "attributes", []), Gs(this, "attributeMap", new WeakMap), Gs(this, "removes", []), Gs(this, "mapRemoves", []), Gs(this, "movedMap", {}), Gs(this, "addedSet", new Set), Gs(this, "movedSet", new Set), Gs(this, "droppedSet", new Set), Gs(this, "removesSubTreeCache", new Set), Gs(this, "mutationCb"), Gs(this, "blockClass"), Gs(this, "blockSelector"), Gs(this, "maskTextClass"), Gs(this, "maskTextSelector"), Gs(this, "inlineStylesheet"), Gs(this, "maskInputOptions"), Gs(this, "maskTextFn"), Gs(this, "maskInputFn"), Gs(this, "keepIframeSrcFn"), Gs(this, "recordCanvas"), Gs(this, "inlineImages"), Gs(this, "slimDOMOptions"), Gs(this, "dataURLOptions"), Gs(this, "doc"), Gs(this, "mirror"), Gs(this, "iframeManager"), Gs(this, "stylesheetManager"), Gs(this, "shadowDomManager"), Gs(this, "canvasManager"), Gs(this, "processedNodeManager"), Gs(this, "unattachedDoc"), Gs(this, "processMutations", (ss => {
+          ss.forEach(this.processMutation), this.emit()
+        })), Gs(this, "emit", (() => {
           if (this.frozen || this.locked) return;
-          const UU = [],
-            uU = new Set;
+          const ss = [],
+            ds = new Set;
           for (; this.mapRemoves.length;) this.mirror.removeNodeFromMap(this.mapRemoves.shift());
-          for (const oU of this.movedSet) {
-            const UU = Vg.parentNode(oU);
-            this.removesSubTreeCache.has(UU) && !this.movedSet.has(UU) || this.addedSet.add(oU)
+          for (const Ns of this.movedSet) {
+            const ss = xB.parentNode(Ns);
+            this.removesSubTreeCache.has(ss) && !this.movedSet.has(ss) || this.addedSet.add(Ns)
           }
-          let FU = null,
-            tU = null,
-            aU = -1,
-            gU = null,
-            pU = !1;
-          const nU = new Set,
-            NU = this.addedSet.values();
-          let dU = NU.next();
+          let xs = null,
+            fs = null,
+            Bs = -1,
+            Gs = null,
+            Ys = !1;
+          const Xs = new Set,
+            rs = this.addedSet.values();
+          let Es = rs.next();
           for (; this.addedSet.size;) {
-            if (null !== FU && this.addedSet.has(Vg.previousSibling(FU))) gU = FU, FU = Vg.previousSibling(FU);
+            if (null !== xs && this.addedSet.has(xB.previousSibling(xs))) Gs = xs, xs = xB.previousSibling(xs);
             else {
-              for (this.addedSet.has(dU.value) || (dU = NU.next()), FU = dU.value; tU = Vg.parentNode(FU), this.addedSet.has(tU);) FU = tU;
-              if (nU.has(tU)) tU = null;
-              else if (tU) {
-                if (cp(tU) ? (pU = Xp(this.droppedSet, tU) || this.removesSubTreeCache.has(tU), pU && Xp(this.movedSet, FU) && (pU = !1)) : pU = !0, this.addedSet.has(Vg.lastChild(tU))) FU = Vg.lastChild(tU), gU = null;
+              for (this.addedSet.has(Es.value) || (Es = rs.next()), xs = Es.value; fs = xB.parentNode(xs), this.addedSet.has(fs);) xs = fs;
+              if (Xs.has(fs)) fs = null;
+              else if (fs) {
+                if (UB(fs) ? (Ys = QB(this.droppedSet, fs) || this.removesSubTreeCache.has(fs), Ys && QB(this.movedSet, xs) && (Ys = !1)) : Ys = !0, this.addedSet.has(xB.lastChild(fs))) xs = xB.lastChild(fs), Gs = null;
                 else
-                  for (; gU = Vg.nextSibling(FU), this.addedSet.has(gU);) FU = gU;
-                if (aU = iU(tU) ? this.mirror.getId(hp(FU)) : this.mirror.getId(tU), -1 === aU && tU.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
-                  const UU = Vg.host(tU);
-                  aU = this.mirror.getId(UU)
+                  for (; Gs = xB.nextSibling(xs), this.addedSet.has(Gs);) xs = Gs;
+                if (Bs = gs(fs) ? this.mirror.getId(cB(xs)) : this.mirror.getId(fs), -1 === Bs && fs.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
+                  const ss = xB.host(fs);
+                  Bs = this.mirror.getId(ss)
                 }
               }
             }
-            if (this.addedSet.delete(FU), !tU || -1 === aU) {
-              nU.add(FU);
+            if (this.addedSet.delete(xs), !fs || -1 === Bs) {
+              Xs.add(xs);
               continue
             }
-            if (pU) {
-              this.droppedSet.add(FU);
+            if (Ys) {
+              this.droppedSet.add(xs);
               continue
             }
-            let AU = !1;
-            if (FU.nodeType === Node.TEXT_NODE) {
-              const UU = tU.tagName;
-              if ("TEXTAREA" === UU) continue;
-              "STYLE" === UU && uU.has(aU) && (AU = !0)
+            let qs = !1;
+            if (xs.nodeType === Node.TEXT_NODE) {
+              const ss = fs.tagName;
+              if ("TEXTAREA" === ss) continue;
+              "STYLE" === ss && ds.has(Bs) && (qs = !0)
             }
-            let oU = gU ? this.mirror.getId(gU) : null;
-            for (; - 2 === oU;) gU = gU && Vg.nextSibling(gU), oU = gU && this.mirror.getId(gU);
-            if (-1 === oU) {
-              console.warn("Couldn't record new node. Couldn't find mirror id for nextSibling:", gU), FU = null;
+            let Ns = Gs ? this.mirror.getId(Gs) : null;
+            for (; - 2 === Ns;) Gs = Gs && xB.nextSibling(Gs), Ns = Gs && this.mirror.getId(Gs);
+            if (-1 === Ns) {
+              console.warn("Couldn't record new node. Couldn't find mirror id for nextSibling:", Gs), xs = null;
               continue
             }
-            const WU = Nu(FU, {
+            const Ks = rj(xs, {
               doc: this.doc,
               mirror: this.mirror,
               blockClass: this.blockClass,
@@ -7271,158 +7272,158 @@ export const modules = {
               dataURLOptions: this.dataURLOptions,
               recordCanvas: this.recordCanvas,
               inlineImages: this.inlineImages,
-              onSerialize: UU => {
-                bp(UU, this.mirror) && this.iframeManager.addIframe(UU), qp(UU, this.mirror) && this.stylesheetManager.trackLinkElement(UU), vp(FU) && this.shadowDomManager.addShadowRoot(Vg.shadowRoot(FU), this.doc)
+              onSerialize: ss => {
+                pB(ss, this.mirror) && this.iframeManager.addIframe(ss), uB(ss, this.mirror) && this.stylesheetManager.trackLinkElement(ss), eB(xs) && this.shadowDomManager.addShadowRoot(xB.shadowRoot(xs), this.doc)
               },
-              onIframeLoad: (UU, uU) => {
-                this.iframeManager.attachIframe(UU, uU), this.shadowDomManager.observeAttachShadow(UU)
+              onIframeLoad: (ss, ds) => {
+                this.iframeManager.attachIframe(ss, ds), this.shadowDomManager.observeAttachShadow(ss)
               },
-              onStylesheetLoad: (UU, uU) => {
-                this.stylesheetManager.attachLinkElement(UU, uU)
+              onStylesheetLoad: (ss, ds) => {
+                this.stylesheetManager.attachLinkElement(ss, ds)
               },
-              cssCaptured: AU
+              cssCaptured: qs
             });
-            WU && (UU.push({
-              parentId: aU,
-              nextId: oU,
-              node: WU
-            }), uU.add(WU.id))
+            Ks && (ss.push({
+              parentId: Bs,
+              nextId: Ns,
+              node: Ks
+            }), ds.add(Ks.id))
           }
-          const AU = {
-            texts: this.texts.map((UU => {
-              const uU = UU.node,
-                FU = Vg.parentNode(uU);
-              return FU && "TEXTAREA" === FU.tagName && this.genTextAreaValueMutation(FU), {
-                id: this.mirror.getId(uU),
-                value: UU.value
+          const qs = {
+            texts: this.texts.map((ss => {
+              const ds = ss.node,
+                xs = xB.parentNode(ds);
+              return xs && "TEXTAREA" === xs.tagName && this.genTextAreaValueMutation(xs), {
+                id: this.mirror.getId(ds),
+                value: ss.value
               }
-            })).filter((UU => !uU.has(UU.id))).filter((UU => this.mirror.has(UU.id))),
-            attributes: this.attributes.map((UU => {
+            })).filter((ss => !ds.has(ss.id))).filter((ss => this.mirror.has(ss.id))),
+            attributes: this.attributes.map((ss => {
               const {
-                attributes: uU
-              } = UU;
-              if ("string" === typeof uU.style) {
-                const FU = JSON.stringify(UU.styleDiff),
-                  tU = JSON.stringify(UU._unchangedStyles);
-                FU.length < uU.style.length && (FU + tU).split("var(").length === uU.style.split("var(").length && (uU.style = UU.styleDiff)
+                attributes: ds
+              } = ss;
+              if ("string" === typeof ds.style) {
+                const xs = JSON.stringify(ss.styleDiff),
+                  fs = JSON.stringify(ss._unchangedStyles);
+                xs.length < ds.style.length && (xs + fs).split("var(").length === ds.style.split("var(").length && (ds.style = ss.styleDiff)
               }
               return {
-                id: this.mirror.getId(UU.node),
-                attributes: uU
+                id: this.mirror.getId(ss.node),
+                attributes: ds
               }
-            })).filter((UU => !uU.has(UU.id))).filter((UU => this.mirror.has(UU.id))),
+            })).filter((ss => !ds.has(ss.id))).filter((ss => this.mirror.has(ss.id))),
             removes: this.removes,
-            adds: UU
+            adds: ss
           };
-          (AU.texts.length || AU.attributes.length || AU.removes.length || AU.adds.length) && (this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, this.mutationCb(AU))
-        })), gU(this, "genTextAreaValueMutation", (UU => {
-          let uU = this.attributeMap.get(UU);
-          uU || (uU = {
-            node: UU,
+          (qs.texts.length || qs.attributes.length || qs.removes.length || qs.adds.length) && (this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, this.mutationCb(qs))
+        })), Gs(this, "genTextAreaValueMutation", (ss => {
+          let ds = this.attributeMap.get(ss);
+          ds || (ds = {
+            node: ss,
             attributes: {},
             styleDiff: {},
             _unchangedStyles: {}
-          }, this.attributes.push(uU), this.attributeMap.set(UU, uU));
-          const FU = Array.from(Vg.childNodes(UU), (UU => Vg.textContent(UU) || "")).join("");
-          uU.attributes.value = yU({
-            element: UU,
+          }, this.attributes.push(ds), this.attributeMap.set(ss, ds));
+          const xs = Array.from(xB.childNodes(ss), (ss => xB.textContent(ss) || "")).join("");
+          ds.attributes.value = cs({
+            element: ss,
             maskInputOptions: this.maskInputOptions,
-            tagName: UU.tagName,
-            type: JU(UU),
-            value: FU,
+            tagName: ss.tagName,
+            type: Us(ss),
+            value: xs,
             maskInputFn: this.maskInputFn
           })
-        })), gU(this, "processMutation", (UU => {
-          if (!op(UU.target, this.mirror, this.slimDOMOptions)) switch (UU.type) {
+        })), Gs(this, "processMutation", (ss => {
+          if (!wB(ss.target, this.mirror, this.slimDOMOptions)) switch (ss.type) {
             case "characterData": {
-              const uU = Vg.textContent(UU.target);
-              dp(UU.target, this.blockClass, this.blockSelector, !1) || uU === UU.oldValue || this.texts.push({
-                value: au(UU.target, this.maskTextClass, this.maskTextSelector, !0) && uU ? this.maskTextFn ? this.maskTextFn(uU, Np(UU.target)) : uU.replace(/[\S]/g, "*") : uU,
-                node: UU.target
+              const ds = xB.textContent(ss.target);
+              NB(ss.target, this.blockClass, this.blockSelector, !1) || ds === ss.oldValue || this.texts.push({
+                value: Bj(ss.target, this.maskTextClass, this.maskTextSelector, !0) && ds ? this.maskTextFn ? this.maskTextFn(ds, qB(ss.target)) : ds.replace(/[\S]/g, "*") : ds,
+                node: ss.target
               });
               break
             }
             case "attributes": {
-              const FU = UU.target,
-                tU = cU(FU.tagName);
-              let aU = UU.attributeName,
-                gU = UU.target.getAttribute(aU);
-              if ("value" === aU) {
-                const UU = JU(FU);
-                gU = yU({
-                  element: FU,
+              const xs = ss.target,
+                fs = Hs(xs.tagName);
+              let Bs = ss.attributeName,
+                Gs = ss.target.getAttribute(Bs);
+              if ("value" === Bs) {
+                const ss = Us(xs);
+                Gs = cs({
+                  element: xs,
                   maskInputOptions: this.maskInputOptions,
-                  tagName: FU.tagName,
-                  type: UU,
-                  value: gU,
+                  tagName: xs.tagName,
+                  type: ss,
+                  value: Gs,
                   maskInputFn: this.maskInputFn
                 })
               }
-              if (dp(UU.target, this.blockClass, this.blockSelector, !1) || gU === UU.oldValue) return;
-              let pU = this.attributeMap.get(UU.target);
-              if ("iframe" === tU && "src" === aU && !this.keepIframeSrcFn(gU)) {
-                if (FU.contentDocument) return;
-                aU = "rr_src"
+              if (NB(ss.target, this.blockClass, this.blockSelector, !1) || Gs === ss.oldValue) return;
+              let Ys = this.attributeMap.get(ss.target);
+              if ("iframe" === fs && "src" === Bs && !this.keepIframeSrcFn(Gs)) {
+                if (xs.contentDocument) return;
+                Bs = "rr_src"
               }
-              if (pU || (pU = {
-                  node: UU.target,
+              if (Ys || (Ys = {
+                  node: ss.target,
                   attributes: {},
                   styleDiff: {},
                   _unchangedStyles: {}
-                }, this.attributes.push(pU), this.attributeMap.set(UU.target, pU)), "type" === aU && "input" === tU && "password" === (UU.oldValue || "").toLowerCase() && FU.setAttribute("data-rr-is-password", "true"), !Fu(tU, aU))
-                if (pU.attributes[aU] = uu(this.doc, tU, cU(aU), gU), "style" === aU) {
+                }, this.attributes.push(Ys), this.attributeMap.set(ss.target, Ys)), "type" === Bs && "input" === fs && "password" === (ss.oldValue || "").toLowerCase() && xs.setAttribute("data-rr-is-password", "true"), !fj(fs, Bs))
+                if (Ys.attributes[Bs] = xj(this.doc, fs, Hs(Bs), Gs), "style" === Bs) {
                   if (!this.unattachedDoc) try {
                     this.unattachedDoc = document.implementation.createHTMLDocument()
-                  } catch (uU) {
+                  } catch (ds) {
                     this.unattachedDoc = this.doc
                   }
-                  const tU = this.unattachedDoc.createElement("span");
-                  UU.oldValue && tU.setAttribute("style", UU.oldValue);
-                  for (const UU of Array.from(FU.style)) {
-                    const uU = FU.style.getPropertyValue(UU),
-                      aU = FU.style.getPropertyPriority(UU);
-                    uU !== tU.style.getPropertyValue(UU) || aU !== tU.style.getPropertyPriority(UU) ? pU.styleDiff[UU] = "" === aU ? uU : [uU, aU] : pU._unchangedStyles[UU] = [uU, aU]
+                  const fs = this.unattachedDoc.createElement("span");
+                  ss.oldValue && fs.setAttribute("style", ss.oldValue);
+                  for (const ss of Array.from(xs.style)) {
+                    const ds = xs.style.getPropertyValue(ss),
+                      Bs = xs.style.getPropertyPriority(ss);
+                    ds !== fs.style.getPropertyValue(ss) || Bs !== fs.style.getPropertyPriority(ss) ? Ys.styleDiff[ss] = "" === Bs ? ds : [ds, Bs] : Ys._unchangedStyles[ss] = [ds, Bs]
                   }
-                  for (const UU of Array.from(tU.style)) "" === FU.style.getPropertyValue(UU) && (pU.styleDiff[UU] = !1)
-                } else "open" === aU && "DIALOG" === FU.tagName && (FU.matches("dialog:modal") ? pU.attributes.rr_open_mode = "modal" : pU.attributes.rr_open_mode = "non-modal");
+                  for (const ss of Array.from(fs.style)) "" === xs.style.getPropertyValue(ss) && (Ys.styleDiff[ss] = !1)
+                } else "open" === Bs && "DIALOG" === xs.tagName && (xs.matches("dialog:modal") ? Ys.attributes.rr_open_mode = "modal" : Ys.attributes.rr_open_mode = "non-modal");
               break
             }
             case "childList":
-              if (dp(UU.target, this.blockClass, this.blockSelector, !0)) return;
-              if ("TEXTAREA" === UU.target.tagName) return void this.genTextAreaValueMutation(UU.target);
-              UU.addedNodes.forEach((uU => this.genAdds(uU, UU.target))), UU.removedNodes.forEach((uU => {
-                const FU = this.mirror.getId(uU),
-                  tU = iU(UU.target) ? this.mirror.getId(Vg.host(UU.target)) : this.mirror.getId(UU.target);
-                dp(UU.target, this.blockClass, this.blockSelector, !1) || op(uU, this.mirror, this.slimDOMOptions) || !Ap(uU, this.mirror) || (this.addedSet.has(uU) ? (Mp(this.addedSet, uU), this.droppedSet.add(uU)) : this.addedSet.has(UU.target) && -1 === FU || Wp(UU.target, this.mirror) || (this.movedSet.has(uU) && this.movedMap[kp(FU, tU)] ? Mp(this.movedSet, uU) : (this.removes.push({
-                  parentId: tU,
-                  id: FU,
-                  isShadow: !(!iU(UU.target) || !sU(UU.target)) || void 0
-                }), function(UU, uU) {
-                  const FU = [UU];
-                  for (; FU.length;) {
-                    const UU = FU.pop();
-                    uU.has(UU) || (uU.add(UU), Vg.childNodes(UU).forEach((UU => FU.push(UU))))
+              if (NB(ss.target, this.blockClass, this.blockSelector, !0)) return;
+              if ("TEXTAREA" === ss.target.tagName) return void this.genTextAreaValueMutation(ss.target);
+              ss.addedNodes.forEach((ds => this.genAdds(ds, ss.target))), ss.removedNodes.forEach((ds => {
+                const xs = this.mirror.getId(ds),
+                  fs = gs(ss.target) ? this.mirror.getId(xB.host(ss.target)) : this.mirror.getId(ss.target);
+                NB(ss.target, this.blockClass, this.blockSelector, !1) || wB(ds, this.mirror, this.slimDOMOptions) || !KB(ds, this.mirror) || (this.addedSet.has(ds) ? (IB(this.addedSet, ds), this.droppedSet.add(ds)) : this.addedSet.has(ss.target) && -1 === xs || LB(ss.target, this.mirror) || (this.movedSet.has(ds) && this.movedMap[oB(xs, fs)] ? IB(this.movedSet, ds) : (this.removes.push({
+                  parentId: fs,
+                  id: xs,
+                  isShadow: !(!gs(ss.target) || !es(ss.target)) || void 0
+                }), function(ss, ds) {
+                  const xs = [ss];
+                  for (; xs.length;) {
+                    const ss = xs.pop();
+                    ds.has(ss) || (ds.add(ss), xB.childNodes(ss).forEach((ss => xs.push(ss))))
                   }
-                }(uU, this.removesSubTreeCache))), this.mapRemoves.push(uU))
+                }(ds, this.removesSubTreeCache))), this.mapRemoves.push(ds))
               }))
           }
-        })), gU(this, "genAdds", ((UU, uU) => {
-          if (!this.processedNodeManager.inOtherBuffer(UU, this) && !this.addedSet.has(UU) && !this.movedSet.has(UU)) {
-            if (this.mirror.hasNode(UU)) {
-              if (op(UU, this.mirror, this.slimDOMOptions)) return;
-              this.movedSet.add(UU);
-              let FU = null;
-              uU && this.mirror.hasNode(uU) && (FU = this.mirror.getId(uU)), FU && -1 !== FU && (this.movedMap[kp(this.mirror.getId(UU), FU)] = !0)
-            } else this.addedSet.add(UU), this.droppedSet.delete(UU);
-            dp(UU, this.blockClass, this.blockSelector, !1) || (Vg.childNodes(UU).forEach((UU => this.genAdds(UU))), vp(UU) && Vg.childNodes(Vg.shadowRoot(UU)).forEach((uU => {
-              this.processedNodeManager.add(uU, this), this.genAdds(uU, UU)
+        })), Gs(this, "genAdds", ((ss, ds) => {
+          if (!this.processedNodeManager.inOtherBuffer(ss, this) && !this.addedSet.has(ss) && !this.movedSet.has(ss)) {
+            if (this.mirror.hasNode(ss)) {
+              if (wB(ss, this.mirror, this.slimDOMOptions)) return;
+              this.movedSet.add(ss);
+              let xs = null;
+              ds && this.mirror.hasNode(ds) && (xs = this.mirror.getId(ds)), xs && -1 !== xs && (this.movedMap[oB(this.mirror.getId(ss), xs)] = !0)
+            } else this.addedSet.add(ss), this.droppedSet.delete(ss);
+            NB(ss, this.blockClass, this.blockSelector, !1) || (xB.childNodes(ss).forEach((ss => this.genAdds(ss))), eB(ss) && xB.childNodes(xB.shadowRoot(ss)).forEach((ds => {
+              this.processedNodeManager.add(ds, this), this.genAdds(ds, ss)
             })))
           }
         }))
       }
-      init(UU) {
-        ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "keepIframeSrcFn", "recordCanvas", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((uU => {
-          this[uU] = UU[uU]
+      init(ss) {
+        ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "keepIframeSrcFn", "recordCanvas", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((ds => {
+          this[ds] = ss[ds]
         }))
       }
       freeze() {
@@ -7445,809 +7446,809 @@ export const modules = {
       }
     }
 
-    function Mp(UU, uU) {
-      UU.delete(uU), Vg.childNodes(uU).forEach((uU => Mp(UU, uU)))
+    function IB(ss, ds) {
+      ss.delete(ds), xB.childNodes(ds).forEach((ds => IB(ss, ds)))
     }
 
-    function Xp(UU, uU) {
-      return 0 !== UU.size && Rp(UU, uU)
+    function QB(ss, ds) {
+      return 0 !== ss.size && kB(ss, ds)
     }
 
-    function Rp(UU, uU) {
-      if (UU.has(uU)) return !0;
-      const FU = Vg.parentNode(uU);
-      return !!FU && Rp(UU, FU)
+    function kB(ss, ds) {
+      if (ss.has(ds)) return !0;
+      const xs = xB.parentNode(ds);
+      return !!xs && kB(ss, xs)
     }
-    let fp;
-    const lp = UU => {
-        if (!fp) return UU;
+    let PB;
+    const nB = ss => {
+        if (!PB) return ss;
         return function() {
           try {
-            return UU(...arguments)
-          } catch (uU) {
-            if (fp && !0 === fp(uU)) return;
-            throw uU
+            return ss(...arguments)
+          } catch (ds) {
+            if (PB && !0 === PB(ds)) return;
+            throw ds
           }
         }
       },
-      Op = [];
+      MB = [];
 
-    function Tp(UU) {
+    function tB(ss) {
       try {
-        if ("composedPath" in UU) {
-          const uU = UU.composedPath();
-          if (uU.length) return uU[0]
-        } else if ("path" in UU && UU.path.length) return UU.path[0]
+        if ("composedPath" in ss) {
+          const ds = ss.composedPath();
+          if (ds.length) return ds[0]
+        } else if ("path" in ss && ss.path.length) return ss.path[0]
       } catch {}
-      return UU && UU.target
+      return ss && ss.target
     }
 
-    function Hp(UU, uU) {
-      const FU = new Bp;
-      Op.push(FU), FU.init(UU);
-      const [tU, aU] = mg(), gU = new tU(lp(FU.processMutations.bind(FU)));
-      return gU.observe(uU, {
+    function hB(ss, ds) {
+      const xs = new mB;
+      MB.push(xs), xs.init(ss);
+      const [fs, Bs] = sB(), Gs = new fs(nB(xs.processMutations.bind(xs)));
+      return Gs.observe(ds, {
         attributes: !0,
         attributeOldValue: !0,
         characterData: !0,
         characterDataOldValue: !0,
         childList: !0,
         subtree: !0
-      }), [gU, aU]
+      }), [Gs, Bs]
     }
 
-    function mp(UU) {
+    function DB(ss) {
       let {
-        mouseInteractionCb: uU,
-        doc: FU,
-        mirror: tU,
-        blockClass: aU,
-        blockSelector: gU,
-        sampling: pU
-      } = UU;
-      if (!1 === pU.mouseInteraction) return () => {};
-      const nU = !0 === pU.mouseInteraction || void 0 === pU.mouseInteraction ? {} : pU.mouseInteraction,
-        NU = [];
-      let dU = null;
-      return Object.keys(Sp).filter((UU => Number.isNaN(Number(UU)) && !UU.endsWith("_Departed") && !1 !== nU[UU])).forEach((UU => {
-        let pU = cU(UU);
-        const nU = (UU => FU => {
-          const pU = Tp(FU);
-          if (dp(pU, aU, gU, !0)) return;
-          let nU = null,
-            NU = UU;
-          if ("pointerType" in FU) {
-            switch (FU.pointerType) {
+        mouseInteractionCb: ds,
+        doc: xs,
+        mirror: fs,
+        blockClass: Bs,
+        blockSelector: Gs,
+        sampling: Ys
+      } = ss;
+      if (!1 === Ys.mouseInteraction) return () => {};
+      const Xs = !0 === Ys.mouseInteraction || void 0 === Ys.mouseInteraction ? {} : Ys.mouseInteraction,
+        rs = [];
+      let Es = null;
+      return Object.keys(ZB).filter((ss => Number.isNaN(Number(ss)) && !ss.endsWith("_Departed") && !1 !== Xs[ss])).forEach((ss => {
+        let Ys = Hs(ss);
+        const Xs = (ss => xs => {
+          const Ys = tB(xs);
+          if (NB(Ys, Bs, Gs, !0)) return;
+          let Xs = null,
+            rs = ss;
+          if ("pointerType" in xs) {
+            switch (xs.pointerType) {
               case "mouse":
-                nU = Zp.Mouse;
+                Xs = CB.Mouse;
                 break;
               case "touch":
-                nU = Zp.Touch;
+                Xs = CB.Touch;
                 break;
               case "pen":
-                nU = Zp.Pen
+                Xs = CB.Pen
             }
-            nU === Zp.Touch ? Sp[UU] === Sp.MouseDown ? NU = "TouchStart" : Sp[UU] === Sp.MouseUp && (NU = "TouchEnd") : Zp.Pen
-          } else Kp(FU) && (nU = Zp.Touch);
-          null !== nU ? (dU = nU, (NU.startsWith("Touch") && nU === Zp.Touch || NU.startsWith("Mouse") && nU === Zp.Mouse) && (nU = null)) : Sp[UU] === Sp.Click && (nU = dU, dU = null);
-          const AU = Kp(FU) ? FU.changedTouches[0] : FU;
-          if (!AU) return;
-          const oU = tU.getId(pU),
+            Xs === CB.Touch ? ZB[ss] === ZB.MouseDown ? rs = "TouchStart" : ZB[ss] === ZB.MouseUp && (rs = "TouchEnd") : CB.Pen
+          } else VB(xs) && (Xs = CB.Touch);
+          null !== Xs ? (Es = Xs, (rs.startsWith("Touch") && Xs === CB.Touch || rs.startsWith("Mouse") && Xs === CB.Mouse) && (Xs = null)) : ZB[ss] === ZB.Click && (Xs = Es, Es = null);
+          const qs = VB(xs) ? xs.changedTouches[0] : xs;
+          if (!qs) return;
+          const Ns = fs.getId(Ys),
             {
-              clientX: WU,
-              clientY: KU
-            } = AU;
-          lp(uU)({
-            type: Sp[NU],
-            id: oU,
-            x: WU,
-            y: KU,
-            ...null !== nU && {
-              pointerType: nU
+              clientX: Ks,
+              clientY: ws
+            } = qs;
+          nB(ds)({
+            type: ZB[rs],
+            id: Ns,
+            x: Ks,
+            y: ws,
+            ...null !== Xs && {
+              pointerType: Xs
             }
           })
-        })(UU);
-        if (window.PointerEvent) switch (Sp[UU]) {
-          case Sp.MouseDown:
-          case Sp.MouseUp:
-            pU = pU.replace("mouse", "pointer");
+        })(ss);
+        if (window.PointerEvent) switch (ZB[ss]) {
+          case ZB.MouseDown:
+          case ZB.MouseUp:
+            Ys = Ys.replace("mouse", "pointer");
             break;
-          case Sp.TouchStart:
-          case Sp.TouchEnd:
+          case ZB.TouchStart:
+          case ZB.TouchEnd:
             return
         }
-        NU.push(Dg(pU, nU, FU))
-      })), lp((() => {
-        NU.forEach((UU => UU()))
+        rs.push(fB(Ys, Xs, xs))
+      })), nB((() => {
+        rs.forEach((ss => ss()))
       }))
     }
 
-    function wp(UU) {
+    function sG(ss) {
       let {
-        scrollCb: uU,
-        doc: FU,
-        mirror: tU,
-        blockClass: aU,
-        blockSelector: gU,
-        sampling: pU
-      } = UU;
-      const nU = lp(tp(lp((UU => {
-        const pU = Tp(UU);
-        if (!pU || dp(pU, aU, gU, !0)) return;
-        const nU = tU.getId(pU);
-        if (pU === FU && FU.defaultView) {
-          const UU = gp(FU.defaultView);
-          uU({
-            id: nU,
-            x: UU.left,
-            y: UU.top
+        scrollCb: ds,
+        doc: xs,
+        mirror: fs,
+        blockClass: Bs,
+        blockSelector: Gs,
+        sampling: Ys
+      } = ss;
+      const Xs = nB(GB(nB((ss => {
+        const Ys = tB(ss);
+        if (!Ys || NB(Ys, Bs, Gs, !0)) return;
+        const Xs = fs.getId(Ys);
+        if (Ys === xs && xs.defaultView) {
+          const ss = XB(xs.defaultView);
+          ds({
+            id: Xs,
+            x: ss.left,
+            y: ss.top
           })
-        } else uU({
-          id: nU,
-          x: pU.scrollLeft,
-          y: pU.scrollTop
+        } else ds({
+          id: Xs,
+          x: Ys.scrollLeft,
+          y: Ys.scrollTop
         })
-      })), pU.scroll || 100));
-      return Dg("scroll", nU, FU)
+      })), Ys.scroll || 100));
+      return fB("scroll", Xs, xs)
     }
-    const Yp = ["INPUT", "TEXTAREA", "SELECT"],
-      Vp = new WeakMap;
+    const jG = ["INPUT", "TEXTAREA", "SELECT"],
+      dG = new WeakMap;
 
-    function Dp(UU) {
-      return function UU(uU, FU) {
-        if (tn("CSSGroupingRule") && uU.parentRule instanceof CSSGroupingRule || tn("CSSMediaRule") && uU.parentRule instanceof CSSMediaRule || tn("CSSSupportsRule") && uU.parentRule instanceof CSSSupportsRule || tn("CSSConditionRule") && uU.parentRule instanceof CSSConditionRule) {
-          const tU = Array.from(uU.parentRule.cssRules).indexOf(uU);
-          return FU.unshift(tU), UU(uU.parentRule, FU)
+    function xG(ss) {
+      return function ss(ds, xs) {
+        if (GG("CSSGroupingRule") && ds.parentRule instanceof CSSGroupingRule || GG("CSSMediaRule") && ds.parentRule instanceof CSSMediaRule || GG("CSSSupportsRule") && ds.parentRule instanceof CSSSupportsRule || GG("CSSConditionRule") && ds.parentRule instanceof CSSConditionRule) {
+          const fs = Array.from(ds.parentRule.cssRules).indexOf(ds);
+          return xs.unshift(fs), ss(ds.parentRule, xs)
         }
-        if (uU.parentStyleSheet) {
-          const UU = Array.from(uU.parentStyleSheet.cssRules).indexOf(uU);
-          FU.unshift(UU)
+        if (ds.parentStyleSheet) {
+          const ss = Array.from(ds.parentStyleSheet.cssRules).indexOf(ds);
+          xs.unshift(ss)
         }
-        return FU
-      }(UU, [])
+        return xs
+      }(ss, [])
     }
 
-    function Un(UU, uU, FU) {
-      let tU, aU;
-      return UU ? (UU.ownerNode ? tU = uU.getId(UU.ownerNode) : aU = FU.getId(UU), {
-        styleId: aU,
-        id: tU
+    function fG(ss, ds, xs) {
+      let fs, Bs;
+      return ss ? (ss.ownerNode ? fs = ds.getId(ss.ownerNode) : Bs = xs.getId(ss), {
+        styleId: Bs,
+        id: fs
       }) : {}
     }
 
-    function un(UU, uU) {
+    function JG(ss, ds) {
       let {
-        mirror: FU,
-        stylesheetManager: tU
-      } = UU;
-      var aU, gU, pU;
-      let nU = null;
-      nU = "#document" === uU.nodeName ? FU.getId(uU) : FU.getId(Vg.host(uU));
-      const NU = "#document" === uU.nodeName ? null == (aU = uU.defaultView) ? void 0 : aU.Document : null == (pU = null == (gU = uU.ownerDocument) ? void 0 : gU.defaultView) ? void 0 : pU.ShadowRoot,
-        dU = (null == NU ? void 0 : NU.prototype) ? Object.getOwnPropertyDescriptor(null == NU ? void 0 : NU.prototype, "adoptedStyleSheets") : void 0;
-      return null !== nU && -1 !== nU && NU && dU ? (Object.defineProperty(uU, "adoptedStyleSheets", {
-        configurable: dU.configurable,
-        enumerable: dU.enumerable,
+        mirror: xs,
+        stylesheetManager: fs
+      } = ss;
+      var Bs, Gs, Ys;
+      let Xs = null;
+      Xs = "#document" === ds.nodeName ? xs.getId(ds) : xs.getId(xB.host(ds));
+      const rs = "#document" === ds.nodeName ? null == (Bs = ds.defaultView) ? void 0 : Bs.Document : null == (Ys = null == (Gs = ds.ownerDocument) ? void 0 : Gs.defaultView) ? void 0 : Ys.ShadowRoot,
+        Es = (null == rs ? void 0 : rs.prototype) ? Object.getOwnPropertyDescriptor(null == rs ? void 0 : rs.prototype, "adoptedStyleSheets") : void 0;
+      return null !== Xs && -1 !== Xs && rs && Es ? (Object.defineProperty(ds, "adoptedStyleSheets", {
+        configurable: Es.configurable,
+        enumerable: Es.enumerable,
         get() {
-          var UU;
-          return null == (UU = dU.get) ? void 0 : UU.call(this)
+          var ss;
+          return null == (ss = Es.get) ? void 0 : ss.call(this)
         },
-        set(UU) {
-          var uU;
-          const FU = null == (uU = dU.set) ? void 0 : uU.call(this, UU);
-          if (null !== nU && -1 !== nU) try {
-            tU.adoptStyleSheets(UU, nU)
-          } catch (aU) {}
-          return FU
+        set(ss) {
+          var ds;
+          const xs = null == (ds = Es.set) ? void 0 : ds.call(this, ss);
+          if (null !== Xs && -1 !== Xs) try {
+            fs.adoptStyleSheets(ss, Xs)
+          } catch (Bs) {}
+          return xs
         }
-      }), lp((() => {
-        Object.defineProperty(uU, "adoptedStyleSheets", {
-          configurable: dU.configurable,
-          enumerable: dU.enumerable,
-          get: dU.get,
-          set: dU.set
+      }), nB((() => {
+        Object.defineProperty(ds, "adoptedStyleSheets", {
+          configurable: Es.configurable,
+          enumerable: Es.enumerable,
+          get: Es.get,
+          set: Es.set
         })
       }))) : () => {}
     }
 
-    function Fn(UU) {
-      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const FU = UU.doc.defaultView;
-      if (!FU) return () => {};
-      let tU;
-      ! function(UU, uU) {
+    function BG(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const xs = ss.doc.defaultView;
+      if (!xs) return () => {};
+      let fs;
+      ! function(ss, ds) {
         const {
-          mutationCb: FU,
-          mousemoveCb: tU,
-          mouseInteractionCb: aU,
-          scrollCb: gU,
-          viewportResizeCb: pU,
-          inputCb: nU,
-          mediaInteractionCb: NU,
-          styleSheetRuleCb: dU,
-          styleDeclarationCb: AU,
-          canvasMutationCb: oU,
-          fontCb: WU,
-          selectionCb: KU,
-          customElementCb: xU
-        } = UU;
-        UU.mutationCb = function() {
-          uU.mutation && uU.mutation(...arguments), FU(...arguments)
-        }, UU.mousemoveCb = function() {
-          uU.mousemove && uU.mousemove(...arguments), tU(...arguments)
-        }, UU.mouseInteractionCb = function() {
-          uU.mouseInteraction && uU.mouseInteraction(...arguments), aU(...arguments)
-        }, UU.scrollCb = function() {
-          uU.scroll && uU.scroll(...arguments), gU(...arguments)
-        }, UU.viewportResizeCb = function() {
-          uU.viewportResize && uU.viewportResize(...arguments), pU(...arguments)
-        }, UU.inputCb = function() {
-          uU.input && uU.input(...arguments), nU(...arguments)
-        }, UU.mediaInteractionCb = function() {
-          uU.mediaInteaction && uU.mediaInteaction(...arguments), NU(...arguments)
-        }, UU.styleSheetRuleCb = function() {
-          uU.styleSheetRule && uU.styleSheetRule(...arguments), dU(...arguments)
-        }, UU.styleDeclarationCb = function() {
-          uU.styleDeclaration && uU.styleDeclaration(...arguments), AU(...arguments)
-        }, UU.canvasMutationCb = function() {
-          uU.canvasMutation && uU.canvasMutation(...arguments), oU(...arguments)
-        }, UU.fontCb = function() {
-          uU.font && uU.font(...arguments), WU(...arguments)
-        }, UU.selectionCb = function() {
-          uU.selection && uU.selection(...arguments), KU(...arguments)
-        }, UU.customElementCb = function() {
-          uU.customElement && uU.customElement(...arguments), xU(...arguments)
+          mutationCb: xs,
+          mousemoveCb: fs,
+          mouseInteractionCb: Bs,
+          scrollCb: Gs,
+          viewportResizeCb: Ys,
+          inputCb: Xs,
+          mediaInteractionCb: rs,
+          styleSheetRuleCb: Es,
+          styleDeclarationCb: qs,
+          canvasMutationCb: Ns,
+          fontCb: Ks,
+          selectionCb: ws,
+          customElementCb: Ls
+        } = ss;
+        ss.mutationCb = function() {
+          ds.mutation && ds.mutation(...arguments), xs(...arguments)
+        }, ss.mousemoveCb = function() {
+          ds.mousemove && ds.mousemove(...arguments), fs(...arguments)
+        }, ss.mouseInteractionCb = function() {
+          ds.mouseInteraction && ds.mouseInteraction(...arguments), Bs(...arguments)
+        }, ss.scrollCb = function() {
+          ds.scroll && ds.scroll(...arguments), Gs(...arguments)
+        }, ss.viewportResizeCb = function() {
+          ds.viewportResize && ds.viewportResize(...arguments), Ys(...arguments)
+        }, ss.inputCb = function() {
+          ds.input && ds.input(...arguments), Xs(...arguments)
+        }, ss.mediaInteractionCb = function() {
+          ds.mediaInteaction && ds.mediaInteaction(...arguments), rs(...arguments)
+        }, ss.styleSheetRuleCb = function() {
+          ds.styleSheetRule && ds.styleSheetRule(...arguments), Es(...arguments)
+        }, ss.styleDeclarationCb = function() {
+          ds.styleDeclaration && ds.styleDeclaration(...arguments), qs(...arguments)
+        }, ss.canvasMutationCb = function() {
+          ds.canvasMutation && ds.canvasMutation(...arguments), Ns(...arguments)
+        }, ss.fontCb = function() {
+          ds.font && ds.font(...arguments), Ks(...arguments)
+        }, ss.selectionCb = function() {
+          ds.selection && ds.selection(...arguments), ws(...arguments)
+        }, ss.customElementCb = function() {
+          ds.customElement && ds.customElement(...arguments), Ls(...arguments)
         }
-      }(UU, uU);
-      let aU = () => {};
-      UU.recordDOM && ([tU, aU] = Hp(UU, UU.doc));
-      const gU = function(UU) {
+      }(ss, ds);
+      let Bs = () => {};
+      ss.recordDOM && ([fs, Bs] = hB(ss, ss.doc));
+      const Gs = function(ss) {
           let {
-            mousemoveCb: uU,
-            sampling: FU,
-            doc: tU,
-            mirror: aU
-          } = UU;
-          if (!1 === FU.mousemove) return () => {};
-          const gU = "number" === typeof FU.mousemove ? FU.mousemove : 50,
-            pU = "number" === typeof FU.mousemoveCallback ? FU.mousemoveCallback : 500;
-          let nU, NU = [];
-          const dU = tp(lp((UU => {
-              const FU = Date.now() - nU;
-              uU(NU.map((UU => (UU.timeOffset -= FU, UU))), UU), NU = [], nU = null
-            })), pU),
-            AU = lp(tp(lp((UU => {
-              const uU = Tp(UU),
+            mousemoveCb: ds,
+            sampling: xs,
+            doc: fs,
+            mirror: Bs
+          } = ss;
+          if (!1 === xs.mousemove) return () => {};
+          const Gs = "number" === typeof xs.mousemove ? xs.mousemove : 50,
+            Ys = "number" === typeof xs.mousemoveCallback ? xs.mousemoveCallback : 500;
+          let Xs, rs = [];
+          const Es = GB(nB((ss => {
+              const xs = Date.now() - Xs;
+              ds(rs.map((ss => (ss.timeOffset -= xs, ss))), ss), rs = [], Xs = null
+            })), Ys),
+            qs = nB(GB(nB((ss => {
+              const ds = tB(ss),
                 {
-                  clientX: FU,
-                  clientY: tU
-                } = Kp(UU) ? UU.changedTouches[0] : UU;
-              nU || (nU = wg()), NU.push({
-                x: FU,
-                y: tU,
-                id: aU.getId(uU),
-                timeOffset: wg() - nU
-              }), dU("undefined" !== typeof DragEvent && UU instanceof DragEvent ? Jp.Drag : UU instanceof MouseEvent ? Jp.MouseMove : Jp.TouchMove)
-            })), gU, {
+                  clientX: xs,
+                  clientY: fs
+                } = VB(ss) ? ss.changedTouches[0] : ss;
+              Xs || (Xs = jB()), rs.push({
+                x: xs,
+                y: fs,
+                id: Bs.getId(ds),
+                timeOffset: jB() - Xs
+              }), Es("undefined" !== typeof DragEvent && ss instanceof DragEvent ? yB.Drag : ss instanceof MouseEvent ? yB.MouseMove : yB.TouchMove)
+            })), Gs, {
               trailing: !1
             })),
-            oU = [Dg("mousemove", AU, tU), Dg("touchmove", AU, tU), Dg("drag", AU, tU)];
-          return lp((() => {
-            oU.forEach((UU => UU()))
+            Ns = [fB("mousemove", qs, fs), fB("touchmove", qs, fs), fB("drag", qs, fs)];
+          return nB((() => {
+            Ns.forEach((ss => ss()))
           }))
-        }(UU),
-        pU = mp(UU),
-        nU = wp(UU),
-        NU = function(UU, uU) {
+        }(ss),
+        Ys = DB(ss),
+        Xs = sG(ss),
+        rs = function(ss, ds) {
           let {
-            viewportResizeCb: FU
-          } = UU, {
-            win: tU
-          } = uU, aU = -1, gU = -1;
-          return Dg("resize", lp(tp(lp((() => {
-            const UU = pp(),
-              uU = np();
-            aU === UU && gU === uU || (FU({
-              width: Number(uU),
-              height: Number(UU)
-            }), aU = UU, gU = uU)
-          })), 200)), tU)
-        }(UU, {
-          win: FU
+            viewportResizeCb: xs
+          } = ss, {
+            win: fs
+          } = ds, Bs = -1, Gs = -1;
+          return fB("resize", nB(GB(nB((() => {
+            const ss = rB(),
+              ds = EB();
+            Bs === ss && Gs === ds || (xs({
+              width: Number(ds),
+              height: Number(ss)
+            }), Bs = ss, Gs = ds)
+          })), 200)), fs)
+        }(ss, {
+          win: xs
         }),
-        dU = function(UU) {
+        Es = function(ss) {
           let {
-            inputCb: uU,
-            doc: FU,
-            mirror: tU,
-            blockClass: aU,
-            blockSelector: gU,
-            ignoreClass: pU,
-            ignoreSelector: nU,
-            maskInputOptions: NU,
-            maskInputFn: dU,
-            sampling: AU,
-            userTriggeredOnInput: oU
-          } = UU;
+            inputCb: ds,
+            doc: xs,
+            mirror: fs,
+            blockClass: Bs,
+            blockSelector: Gs,
+            ignoreClass: Ys,
+            ignoreSelector: Xs,
+            maskInputOptions: rs,
+            maskInputFn: Es,
+            sampling: qs,
+            userTriggeredOnInput: Ns
+          } = ss;
 
-          function WU(UU) {
-            let uU = Tp(UU);
-            const tU = UU.isTrusted,
-              AU = uU && uU.tagName;
-            if (uU && "OPTION" === AU && (uU = Vg.parentElement(uU)), !uU || !AU || Yp.indexOf(AU) < 0 || dp(uU, aU, gU, !0)) return;
-            if (uU.classList.contains(pU) || nU && uU.matches(nU)) return;
-            let WU = uU.value,
-              xU = !1;
-            const LU = JU(uU) || "";
-            "radio" === LU || "checkbox" === LU ? xU = uU.checked : (NU[AU.toLowerCase()] || NU[LU]) && (WU = yU({
-              element: uU,
-              maskInputOptions: NU,
-              tagName: AU,
-              type: LU,
-              value: WU,
-              maskInputFn: dU
-            })), KU(uU, oU ? {
-              text: WU,
-              isChecked: xU,
-              userTriggered: tU
+          function Ks(ss) {
+            let ds = tB(ss);
+            const fs = ss.isTrusted,
+              qs = ds && ds.tagName;
+            if (ds && "OPTION" === qs && (ds = xB.parentElement(ds)), !ds || !qs || jG.indexOf(qs) < 0 || NB(ds, Bs, Gs, !0)) return;
+            if (ds.classList.contains(Ys) || Xs && ds.matches(Xs)) return;
+            let Ks = ds.value,
+              Ls = !1;
+            const Vs = Us(ds) || "";
+            "radio" === Vs || "checkbox" === Vs ? Ls = ds.checked : (rs[qs.toLowerCase()] || rs[Vs]) && (Ks = cs({
+              element: ds,
+              maskInputOptions: rs,
+              tagName: qs,
+              type: Vs,
+              value: Ks,
+              maskInputFn: Es
+            })), ws(ds, Ns ? {
+              text: Ks,
+              isChecked: Ls,
+              userTriggered: fs
             } : {
-              text: WU,
-              isChecked: xU
+              text: Ks,
+              isChecked: Ls
             });
-            const eU = uU.name;
-            "radio" === LU && eU && xU && FU.querySelectorAll(`input[type="radio"][name="${eU}"]`).forEach((UU => {
-              if (UU !== uU) {
-                const uU = UU.value;
-                KU(UU, oU ? {
-                  text: uU,
-                  isChecked: !xU,
+            const Fs = ds.name;
+            "radio" === Vs && Fs && Ls && xs.querySelectorAll(`input[type="radio"][name="${Fs}"]`).forEach((ss => {
+              if (ss !== ds) {
+                const ds = ss.value;
+                ws(ss, Ns ? {
+                  text: ds,
+                  isChecked: !Ls,
                   userTriggered: !1
                 } : {
-                  text: uU,
-                  isChecked: !xU
+                  text: ds,
+                  isChecked: !Ls
                 })
               }
             }))
           }
 
-          function KU(UU, FU) {
-            const aU = Vp.get(UU);
-            if (!aU || aU.text !== FU.text || aU.isChecked !== FU.isChecked) {
-              Vp.set(UU, FU);
-              const aU = tU.getId(UU);
-              lp(uU)({
-                ...FU,
-                id: aU
+          function ws(ss, xs) {
+            const Bs = dG.get(ss);
+            if (!Bs || Bs.text !== xs.text || Bs.isChecked !== xs.isChecked) {
+              dG.set(ss, xs);
+              const Bs = fs.getId(ss);
+              nB(ds)({
+                ...xs,
+                id: Bs
               })
             }
           }
-          const xU = ("last" === AU.input ? ["change"] : ["input", "change"]).map((UU => Dg(UU, lp(WU), FU))),
-            LU = FU.defaultView;
-          if (!LU) return () => {
-            xU.forEach((UU => UU()))
+          const Ls = ("last" === qs.input ? ["change"] : ["input", "change"]).map((ss => fB(ss, nB(Ks), xs))),
+            Vs = xs.defaultView;
+          if (!Vs) return () => {
+            Ls.forEach((ss => ss()))
           };
-          const eU = LU.Object.getOwnPropertyDescriptor(LU.HTMLInputElement.prototype, "value"),
-            bU = [
-              [LU.HTMLInputElement.prototype, "value"],
-              [LU.HTMLInputElement.prototype, "checked"],
-              [LU.HTMLSelectElement.prototype, "value"],
-              [LU.HTMLTextAreaElement.prototype, "value"],
-              [LU.HTMLSelectElement.prototype, "selectedIndex"],
-              [LU.HTMLOptionElement.prototype, "selected"]
+          const Fs = Vs.Object.getOwnPropertyDescriptor(Vs.HTMLInputElement.prototype, "value"),
+            is = [
+              [Vs.HTMLInputElement.prototype, "value"],
+              [Vs.HTMLInputElement.prototype, "checked"],
+              [Vs.HTMLSelectElement.prototype, "value"],
+              [Vs.HTMLTextAreaElement.prototype, "value"],
+              [Vs.HTMLSelectElement.prototype, "selectedIndex"],
+              [Vs.HTMLOptionElement.prototype, "selected"]
             ];
-          return eU && eU.set && xU.push(...bU.map((UU => ap(UU[0], UU[1], {
+          return Fs && Fs.set && Ls.push(...is.map((ss => YB(ss[0], ss[1], {
             set() {
-              lp(WU)({
+              nB(Ks)({
                 target: this,
                 isTrusted: !1
               })
             }
-          }, !1, LU)))), lp((() => {
-            xU.forEach((UU => UU()))
+          }, !1, Vs)))), nB((() => {
+            Ls.forEach((ss => ss()))
           }))
-        }(UU),
-        AU = function(UU) {
+        }(ss),
+        qs = function(ss) {
           let {
-            mediaInteractionCb: uU,
-            blockClass: FU,
-            blockSelector: tU,
-            mirror: aU,
-            sampling: gU,
-            doc: pU
-          } = UU;
-          const nU = lp((UU => tp(lp((gU => {
-              const pU = Tp(gU);
-              if (!pU || dp(pU, FU, tU, !0)) return;
+            mediaInteractionCb: ds,
+            blockClass: xs,
+            blockSelector: fs,
+            mirror: Bs,
+            sampling: Gs,
+            doc: Ys
+          } = ss;
+          const Xs = nB((ss => GB(nB((Gs => {
+              const Ys = tB(Gs);
+              if (!Ys || NB(Ys, xs, fs, !0)) return;
               const {
-                currentTime: nU,
-                volume: NU,
-                muted: dU,
-                playbackRate: AU,
-                loop: oU
-              } = pU;
-              uU({
-                type: UU,
-                id: aU.getId(pU),
-                currentTime: nU,
-                volume: NU,
-                muted: dU,
-                playbackRate: AU,
-                loop: oU
+                currentTime: Xs,
+                volume: rs,
+                muted: Es,
+                playbackRate: qs,
+                loop: Ns
+              } = Ys;
+              ds({
+                type: ss,
+                id: Bs.getId(Ys),
+                currentTime: Xs,
+                volume: rs,
+                muted: Es,
+                playbackRate: qs,
+                loop: Ns
               })
-            })), gU.media || 500))),
-            NU = [Dg("play", nU(Qp.Play), pU), Dg("pause", nU(Qp.Pause), pU), Dg("seeked", nU(Qp.Seeked), pU), Dg("volumechange", nU(Qp.VolumeChange), pU), Dg("ratechange", nU(Qp.RateChange), pU)];
-          return lp((() => {
-            NU.forEach((UU => UU()))
+            })), Gs.media || 500))),
+            rs = [fB("play", Xs(zB.Play), Ys), fB("pause", Xs(zB.Pause), Ys), fB("seeked", Xs(zB.Seeked), Ys), fB("volumechange", Xs(zB.VolumeChange), Ys), fB("ratechange", Xs(zB.RateChange), Ys)];
+          return nB((() => {
+            rs.forEach((ss => ss()))
           }))
-        }(UU);
-      let oU = () => {},
-        WU = () => {},
-        KU = () => {},
-        xU = () => {};
-      UU.recordDOM && (oU = function(UU, uU) {
+        }(ss);
+      let Ns = () => {},
+        Ks = () => {},
+        ws = () => {},
+        Ls = () => {};
+      ss.recordDOM && (Ns = function(ss, ds) {
         let {
-          styleSheetRuleCb: FU,
-          mirror: tU,
-          stylesheetManager: aU
-        } = UU, {
-          win: gU
-        } = uU;
-        if (!gU.CSSStyleSheet || !gU.CSSStyleSheet.prototype) return () => {};
-        const pU = gU.CSSStyleSheet.prototype.insertRule;
-        gU.CSSStyleSheet.prototype.insertRule = new Proxy(pU, {
-          apply: lp(((UU, uU, gU) => {
-            const [pU, nU] = gU, {
-              id: NU,
-              styleId: dU
-            } = Un(uU, tU, aU.styleMirror);
-            return (NU && -1 !== NU || dU && -1 !== dU) && FU({
-              id: NU,
-              styleId: dU,
+          styleSheetRuleCb: xs,
+          mirror: fs,
+          stylesheetManager: Bs
+        } = ss, {
+          win: Gs
+        } = ds;
+        if (!Gs.CSSStyleSheet || !Gs.CSSStyleSheet.prototype) return () => {};
+        const Ys = Gs.CSSStyleSheet.prototype.insertRule;
+        Gs.CSSStyleSheet.prototype.insertRule = new Proxy(Ys, {
+          apply: nB(((ss, ds, Gs) => {
+            const [Ys, Xs] = Gs, {
+              id: rs,
+              styleId: Es
+            } = fG(ds, fs, Bs.styleMirror);
+            return (rs && -1 !== rs || Es && -1 !== Es) && xs({
+              id: rs,
+              styleId: Es,
               adds: [{
-                rule: pU,
-                index: nU
+                rule: Ys,
+                index: Xs
               }]
-            }), UU.apply(uU, gU)
+            }), ss.apply(ds, Gs)
           }))
-        }), gU.CSSStyleSheet.prototype.addRule = function(UU, uU) {
-          let FU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
-          const tU = `${UU} { ${uU} }`;
-          return gU.CSSStyleSheet.prototype.insertRule.apply(this, [tU, FU])
+        }), Gs.CSSStyleSheet.prototype.addRule = function(ss, ds) {
+          let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
+          const fs = `${ss} { ${ds} }`;
+          return Gs.CSSStyleSheet.prototype.insertRule.apply(this, [fs, xs])
         };
-        const nU = gU.CSSStyleSheet.prototype.deleteRule;
-        let NU, dU;
-        gU.CSSStyleSheet.prototype.deleteRule = new Proxy(nU, {
-          apply: lp(((UU, uU, gU) => {
-            const [pU] = gU, {
-              id: nU,
-              styleId: NU
-            } = Un(uU, tU, aU.styleMirror);
-            return (nU && -1 !== nU || NU && -1 !== NU) && FU({
-              id: nU,
-              styleId: NU,
+        const Xs = Gs.CSSStyleSheet.prototype.deleteRule;
+        let rs, Es;
+        Gs.CSSStyleSheet.prototype.deleteRule = new Proxy(Xs, {
+          apply: nB(((ss, ds, Gs) => {
+            const [Ys] = Gs, {
+              id: Xs,
+              styleId: rs
+            } = fG(ds, fs, Bs.styleMirror);
+            return (Xs && -1 !== Xs || rs && -1 !== rs) && xs({
+              id: Xs,
+              styleId: rs,
               removes: [{
-                index: pU
+                index: Ys
               }]
-            }), UU.apply(uU, gU)
+            }), ss.apply(ds, Gs)
           }))
-        }), gU.CSSStyleSheet.prototype.removeRule = function(UU) {
-          return gU.CSSStyleSheet.prototype.deleteRule.apply(this, [UU])
-        }, gU.CSSStyleSheet.prototype.replace && (NU = gU.CSSStyleSheet.prototype.replace, gU.CSSStyleSheet.prototype.replace = new Proxy(NU, {
-          apply: lp(((UU, uU, gU) => {
-            const [pU] = gU, {
-              id: nU,
-              styleId: NU
-            } = Un(uU, tU, aU.styleMirror);
-            return (nU && -1 !== nU || NU && -1 !== NU) && FU({
-              id: nU,
-              styleId: NU,
-              replace: pU
-            }), UU.apply(uU, gU)
+        }), Gs.CSSStyleSheet.prototype.removeRule = function(ss) {
+          return Gs.CSSStyleSheet.prototype.deleteRule.apply(this, [ss])
+        }, Gs.CSSStyleSheet.prototype.replace && (rs = Gs.CSSStyleSheet.prototype.replace, Gs.CSSStyleSheet.prototype.replace = new Proxy(rs, {
+          apply: nB(((ss, ds, Gs) => {
+            const [Ys] = Gs, {
+              id: Xs,
+              styleId: rs
+            } = fG(ds, fs, Bs.styleMirror);
+            return (Xs && -1 !== Xs || rs && -1 !== rs) && xs({
+              id: Xs,
+              styleId: rs,
+              replace: Ys
+            }), ss.apply(ds, Gs)
           }))
-        })), gU.CSSStyleSheet.prototype.replaceSync && (dU = gU.CSSStyleSheet.prototype.replaceSync, gU.CSSStyleSheet.prototype.replaceSync = new Proxy(dU, {
-          apply: lp(((UU, uU, gU) => {
-            const [pU] = gU, {
-              id: nU,
-              styleId: NU
-            } = Un(uU, tU, aU.styleMirror);
-            return (nU && -1 !== nU || NU && -1 !== NU) && FU({
-              id: nU,
-              styleId: NU,
-              replaceSync: pU
-            }), UU.apply(uU, gU)
+        })), Gs.CSSStyleSheet.prototype.replaceSync && (Es = Gs.CSSStyleSheet.prototype.replaceSync, Gs.CSSStyleSheet.prototype.replaceSync = new Proxy(Es, {
+          apply: nB(((ss, ds, Gs) => {
+            const [Ys] = Gs, {
+              id: Xs,
+              styleId: rs
+            } = fG(ds, fs, Bs.styleMirror);
+            return (Xs && -1 !== Xs || rs && -1 !== rs) && xs({
+              id: Xs,
+              styleId: rs,
+              replaceSync: Ys
+            }), ss.apply(ds, Gs)
           }))
         }));
-        const AU = {};
-        an("CSSGroupingRule") ? AU.CSSGroupingRule = gU.CSSGroupingRule : (an("CSSMediaRule") && (AU.CSSMediaRule = gU.CSSMediaRule), an("CSSConditionRule") && (AU.CSSConditionRule = gU.CSSConditionRule), an("CSSSupportsRule") && (AU.CSSSupportsRule = gU.CSSSupportsRule));
-        const oU = {};
-        return Object.entries(AU).forEach((UU => {
-          let [uU, gU] = UU;
-          oU[uU] = {
-            insertRule: gU.prototype.insertRule,
-            deleteRule: gU.prototype.deleteRule
-          }, gU.prototype.insertRule = new Proxy(oU[uU].insertRule, {
-            apply: lp(((UU, uU, gU) => {
-              const [pU, nU] = gU, {
-                id: NU,
-                styleId: dU
-              } = Un(uU.parentStyleSheet, tU, aU.styleMirror);
-              return (NU && -1 !== NU || dU && -1 !== dU) && FU({
-                id: NU,
-                styleId: dU,
+        const qs = {};
+        YG("CSSGroupingRule") ? qs.CSSGroupingRule = Gs.CSSGroupingRule : (YG("CSSMediaRule") && (qs.CSSMediaRule = Gs.CSSMediaRule), YG("CSSConditionRule") && (qs.CSSConditionRule = Gs.CSSConditionRule), YG("CSSSupportsRule") && (qs.CSSSupportsRule = Gs.CSSSupportsRule));
+        const Ns = {};
+        return Object.entries(qs).forEach((ss => {
+          let [ds, Gs] = ss;
+          Ns[ds] = {
+            insertRule: Gs.prototype.insertRule,
+            deleteRule: Gs.prototype.deleteRule
+          }, Gs.prototype.insertRule = new Proxy(Ns[ds].insertRule, {
+            apply: nB(((ss, ds, Gs) => {
+              const [Ys, Xs] = Gs, {
+                id: rs,
+                styleId: Es
+              } = fG(ds.parentStyleSheet, fs, Bs.styleMirror);
+              return (rs && -1 !== rs || Es && -1 !== Es) && xs({
+                id: rs,
+                styleId: Es,
                 adds: [{
-                  rule: pU,
-                  index: [...Dp(uU), nU || 0]
+                  rule: Ys,
+                  index: [...xG(ds), Xs || 0]
                 }]
-              }), UU.apply(uU, gU)
+              }), ss.apply(ds, Gs)
             }))
-          }), gU.prototype.deleteRule = new Proxy(oU[uU].deleteRule, {
-            apply: lp(((UU, uU, gU) => {
-              const [pU] = gU, {
-                id: nU,
-                styleId: NU
-              } = Un(uU.parentStyleSheet, tU, aU.styleMirror);
-              return (nU && -1 !== nU || NU && -1 !== NU) && FU({
-                id: nU,
-                styleId: NU,
+          }), Gs.prototype.deleteRule = new Proxy(Ns[ds].deleteRule, {
+            apply: nB(((ss, ds, Gs) => {
+              const [Ys] = Gs, {
+                id: Xs,
+                styleId: rs
+              } = fG(ds.parentStyleSheet, fs, Bs.styleMirror);
+              return (Xs && -1 !== Xs || rs && -1 !== rs) && xs({
+                id: Xs,
+                styleId: rs,
                 removes: [{
-                  index: [...Dp(uU), pU]
+                  index: [...xG(ds), Ys]
                 }]
-              }), UU.apply(uU, gU)
+              }), ss.apply(ds, Gs)
             }))
           })
-        })), lp((() => {
-          gU.CSSStyleSheet.prototype.insertRule = pU, gU.CSSStyleSheet.prototype.deleteRule = nU, NU && (gU.CSSStyleSheet.prototype.replace = NU), dU && (gU.CSSStyleSheet.prototype.replaceSync = dU), Object.entries(AU).forEach((UU => {
-            let [uU, FU] = UU;
-            FU.prototype.insertRule = oU[uU].insertRule, FU.prototype.deleteRule = oU[uU].deleteRule
+        })), nB((() => {
+          Gs.CSSStyleSheet.prototype.insertRule = Ys, Gs.CSSStyleSheet.prototype.deleteRule = Xs, rs && (Gs.CSSStyleSheet.prototype.replace = rs), Es && (Gs.CSSStyleSheet.prototype.replaceSync = Es), Object.entries(qs).forEach((ss => {
+            let [ds, xs] = ss;
+            xs.prototype.insertRule = Ns[ds].insertRule, xs.prototype.deleteRule = Ns[ds].deleteRule
           }))
         }))
-      }(UU, {
-        win: FU
-      }), WU = un(UU, UU.doc), KU = function(UU, uU) {
+      }(ss, {
+        win: xs
+      }), Ks = JG(ss, ss.doc), ws = function(ss, ds) {
         let {
-          styleDeclarationCb: FU,
-          mirror: tU,
-          ignoreCSSAttributes: aU,
-          stylesheetManager: gU
-        } = UU, {
-          win: pU
-        } = uU;
-        const nU = pU.CSSStyleDeclaration.prototype.setProperty;
-        pU.CSSStyleDeclaration.prototype.setProperty = new Proxy(nU, {
-          apply: lp(((UU, uU, pU) => {
-            var NU;
-            const [dU, AU, oU] = pU;
-            if (aU.has(dU)) return nU.apply(uU, [dU, AU, oU]);
+          styleDeclarationCb: xs,
+          mirror: fs,
+          ignoreCSSAttributes: Bs,
+          stylesheetManager: Gs
+        } = ss, {
+          win: Ys
+        } = ds;
+        const Xs = Ys.CSSStyleDeclaration.prototype.setProperty;
+        Ys.CSSStyleDeclaration.prototype.setProperty = new Proxy(Xs, {
+          apply: nB(((ss, ds, Ys) => {
+            var rs;
+            const [Es, qs, Ns] = Ys;
+            if (Bs.has(Es)) return Xs.apply(ds, [Es, qs, Ns]);
             const {
-              id: WU,
-              styleId: KU
-            } = Un(null == (NU = uU.parentRule) ? void 0 : NU.parentStyleSheet, tU, gU.styleMirror);
-            return (WU && -1 !== WU || KU && -1 !== KU) && FU({
-              id: WU,
-              styleId: KU,
+              id: Ks,
+              styleId: ws
+            } = fG(null == (rs = ds.parentRule) ? void 0 : rs.parentStyleSheet, fs, Gs.styleMirror);
+            return (Ks && -1 !== Ks || ws && -1 !== ws) && xs({
+              id: Ks,
+              styleId: ws,
               set: {
-                property: dU,
-                value: AU,
-                priority: oU
+                property: Es,
+                value: qs,
+                priority: Ns
               },
-              index: Dp(uU.parentRule)
-            }), UU.apply(uU, pU)
+              index: xG(ds.parentRule)
+            }), ss.apply(ds, Ys)
           }))
         });
-        const NU = pU.CSSStyleDeclaration.prototype.removeProperty;
-        return pU.CSSStyleDeclaration.prototype.removeProperty = new Proxy(NU, {
-          apply: lp(((UU, uU, pU) => {
-            var nU;
-            const [dU] = pU;
-            if (aU.has(dU)) return NU.apply(uU, [dU]);
+        const rs = Ys.CSSStyleDeclaration.prototype.removeProperty;
+        return Ys.CSSStyleDeclaration.prototype.removeProperty = new Proxy(rs, {
+          apply: nB(((ss, ds, Ys) => {
+            var Xs;
+            const [Es] = Ys;
+            if (Bs.has(Es)) return rs.apply(ds, [Es]);
             const {
-              id: AU,
-              styleId: oU
-            } = Un(null == (nU = uU.parentRule) ? void 0 : nU.parentStyleSheet, tU, gU.styleMirror);
-            return (AU && -1 !== AU || oU && -1 !== oU) && FU({
-              id: AU,
-              styleId: oU,
+              id: qs,
+              styleId: Ns
+            } = fG(null == (Xs = ds.parentRule) ? void 0 : Xs.parentStyleSheet, fs, Gs.styleMirror);
+            return (qs && -1 !== qs || Ns && -1 !== Ns) && xs({
+              id: qs,
+              styleId: Ns,
               remove: {
-                property: dU
+                property: Es
               },
-              index: Dp(uU.parentRule)
-            }), UU.apply(uU, pU)
+              index: xG(ds.parentRule)
+            }), ss.apply(ds, Ys)
           }))
-        }), lp((() => {
-          pU.CSSStyleDeclaration.prototype.setProperty = nU, pU.CSSStyleDeclaration.prototype.removeProperty = NU
+        }), nB((() => {
+          Ys.CSSStyleDeclaration.prototype.setProperty = Xs, Ys.CSSStyleDeclaration.prototype.removeProperty = rs
         }))
-      }(UU, {
-        win: FU
-      }), UU.collectFonts && (xU = function(UU) {
+      }(ss, {
+        win: xs
+      }), ss.collectFonts && (Ls = function(ss) {
         let {
-          fontCb: uU,
-          doc: FU
-        } = UU;
-        const tU = FU.defaultView;
-        if (!tU) return () => {};
-        const aU = [],
-          gU = new WeakMap,
-          pU = tU.FontFace;
-        tU.FontFace = function(UU, uU, FU) {
-          const tU = new pU(UU, uU, FU);
-          return gU.set(tU, {
-            family: UU,
-            buffer: "string" !== typeof uU,
-            descriptors: FU,
-            fontSource: "string" === typeof uU ? uU : JSON.stringify(Array.from(new Uint8Array(uU)))
-          }), tU
+          fontCb: ds,
+          doc: xs
+        } = ss;
+        const fs = xs.defaultView;
+        if (!fs) return () => {};
+        const Bs = [],
+          Gs = new WeakMap,
+          Ys = fs.FontFace;
+        fs.FontFace = function(ss, ds, xs) {
+          const fs = new Ys(ss, ds, xs);
+          return Gs.set(fs, {
+            family: ss,
+            buffer: "string" !== typeof ds,
+            descriptors: xs,
+            fontSource: "string" === typeof ds ? ds : JSON.stringify(Array.from(new Uint8Array(ds)))
+          }), fs
         };
-        const nU = Yg(FU.fonts, "add", (function(UU) {
-          return function(FU) {
-            return setTimeout(lp((() => {
-              const UU = gU.get(FU);
-              UU && (uU(UU), gU.delete(FU))
-            })), 0), UU.apply(this, [FU])
+        const Xs = dB(xs.fonts, "add", (function(ss) {
+          return function(xs) {
+            return setTimeout(nB((() => {
+              const ss = Gs.get(xs);
+              ss && (ds(ss), Gs.delete(xs))
+            })), 0), ss.apply(this, [xs])
           }
         }));
-        return aU.push((() => {
-          tU.FontFace = pU
-        })), aU.push(nU), lp((() => {
-          aU.forEach((UU => UU()))
+        return Bs.push((() => {
+          fs.FontFace = Ys
+        })), Bs.push(Xs), nB((() => {
+          Bs.forEach((ss => ss()))
         }))
-      }(UU)));
-      const LU = function(UU) {
+      }(ss)));
+      const Vs = function(ss) {
           const {
-            doc: uU,
-            mirror: FU,
-            blockClass: tU,
-            blockSelector: aU,
-            selectionCb: gU
-          } = UU;
-          let pU = !0;
-          const nU = lp((() => {
-            const UU = uU.getSelection();
-            if (!UU || pU && (null == UU ? void 0 : UU.isCollapsed)) return;
-            pU = UU.isCollapsed || !1;
-            const nU = [],
-              NU = UU.rangeCount || 0;
-            for (let uU = 0; uU < NU; uU++) {
-              const gU = UU.getRangeAt(uU),
+            doc: ds,
+            mirror: xs,
+            blockClass: fs,
+            blockSelector: Bs,
+            selectionCb: Gs
+          } = ss;
+          let Ys = !0;
+          const Xs = nB((() => {
+            const ss = ds.getSelection();
+            if (!ss || Ys && (null == ss ? void 0 : ss.isCollapsed)) return;
+            Ys = ss.isCollapsed || !1;
+            const Xs = [],
+              rs = ss.rangeCount || 0;
+            for (let ds = 0; ds < rs; ds++) {
+              const Gs = ss.getRangeAt(ds),
                 {
-                  startContainer: pU,
-                  startOffset: NU,
-                  endContainer: dU,
-                  endOffset: AU
-                } = gU;
-              dp(pU, tU, aU, !0) || dp(dU, tU, aU, !0) || nU.push({
-                start: FU.getId(pU),
-                startOffset: NU,
-                end: FU.getId(dU),
-                endOffset: AU
+                  startContainer: Ys,
+                  startOffset: rs,
+                  endContainer: Es,
+                  endOffset: qs
+                } = Gs;
+              NB(Ys, fs, Bs, !0) || NB(Es, fs, Bs, !0) || Xs.push({
+                start: xs.getId(Ys),
+                startOffset: rs,
+                end: xs.getId(Es),
+                endOffset: qs
               })
             }
-            gU({
-              Ie: nU
+            Gs({
+              pL: Xs
             })
           }));
-          return nU(), Dg("selectionchange", nU)
-        }(UU),
-        eU = function(UU) {
+          return Xs(), fB("selectionchange", Xs)
+        }(ss),
+        Fs = function(ss) {
           let {
-            doc: uU,
-            customElementCb: FU
-          } = UU;
-          const tU = uU.defaultView;
-          return tU && tU.customElements ? Yg(tU.customElements, "define", (function(UU) {
-            return function(uU, tU, aU) {
+            doc: ds,
+            customElementCb: xs
+          } = ss;
+          const fs = ds.defaultView;
+          return fs && fs.customElements ? dB(fs.customElements, "define", (function(ss) {
+            return function(ds, fs, Bs) {
               try {
-                FU({
+                xs({
                   define: {
-                    name: uU
+                    name: ds
                   }
                 })
-              } catch (gU) {
-                console.warn(`Custom element callback failed for ${uU}`)
+              } catch (Gs) {
+                console.warn(`Custom element callback failed for ${ds}`)
               }
-              return UU.apply(this, [uU, tU, aU])
+              return ss.apply(this, [ds, fs, Bs])
             }
           })) : () => {}
-        }(UU),
-        bU = [];
-      for (const qU of UU.plugins) bU.push(qU.observer(qU.callback, FU, qU.options));
-      return lp((() => {
-        Op.forEach((UU => UU.reset())), null == tU || tU.disconnect(), aU(), gU(), pU(), nU(), NU(), dU(), AU(), oU(), WU(), KU(), xU(), LU(), eU(), bU.forEach((UU => UU()))
+        }(ss),
+        is = [];
+      for (const Os of ss.plugins) is.push(Os.observer(Os.callback, xs, Os.options));
+      return nB((() => {
+        MB.forEach((ss => ss.reset())), null == fs || fs.disconnect(), Bs(), Gs(), Ys(), Xs(), rs(), Es(), qs(), Ns(), Ks(), ws(), Ls(), Vs(), Fs(), is.forEach((ss => ss()))
       }))
     }
 
-    function tn(UU) {
-      return "undefined" !== typeof window[UU]
+    function GG(ss) {
+      return "undefined" !== typeof window[ss]
     }
 
-    function an(UU) {
-      return Boolean("undefined" !== typeof window[UU] && window[UU].prototype && "insertRule" in window[UU].prototype && "deleteRule" in window[UU].prototype)
+    function YG(ss) {
+      return Boolean("undefined" !== typeof window[ss] && window[ss].prototype && "insertRule" in window[ss].prototype && "deleteRule" in window[ss].prototype)
     }
-    class gn {
-      constructor(UU) {
-        gU(this, "iframeIdToRemoteIdMap", new WeakMap), gU(this, "iframeRemoteIdToIdMap", new WeakMap), this.generateIdFn = UU
+    class XG {
+      constructor(ss) {
+        Gs(this, "iframeIdToRemoteIdMap", new WeakMap), Gs(this, "iframeRemoteIdToIdMap", new WeakMap), this.generateIdFn = ss
       }
-      getId(UU, uU, FU, tU) {
-        const aU = FU || this.getIdToRemoteIdMap(UU),
-          gU = tU || this.getRemoteIdToIdMap(UU);
-        let pU = aU.get(uU);
-        return pU || (pU = this.generateIdFn(), aU.set(uU, pU), gU.set(pU, uU)), pU
+      getId(ss, ds, xs, fs) {
+        const Bs = xs || this.getIdToRemoteIdMap(ss),
+          Gs = fs || this.getRemoteIdToIdMap(ss);
+        let Ys = Bs.get(ds);
+        return Ys || (Ys = this.generateIdFn(), Bs.set(ds, Ys), Gs.set(Ys, ds)), Ys
       }
-      getIds(UU, uU) {
-        const FU = this.getIdToRemoteIdMap(UU),
-          tU = this.getRemoteIdToIdMap(UU);
-        return uU.map((uU => this.getId(UU, uU, FU, tU)))
+      getIds(ss, ds) {
+        const xs = this.getIdToRemoteIdMap(ss),
+          fs = this.getRemoteIdToIdMap(ss);
+        return ds.map((ds => this.getId(ss, ds, xs, fs)))
       }
-      getRemoteId(UU, uU, FU) {
-        const tU = FU || this.getRemoteIdToIdMap(UU);
-        if ("number" !== typeof uU) return uU;
-        const aU = tU.get(uU);
-        return aU || -1
+      getRemoteId(ss, ds, xs) {
+        const fs = xs || this.getRemoteIdToIdMap(ss);
+        if ("number" !== typeof ds) return ds;
+        const Bs = fs.get(ds);
+        return Bs || -1
       }
-      getRemoteIds(UU, uU) {
-        const FU = this.getRemoteIdToIdMap(UU);
-        return uU.map((uU => this.getRemoteId(UU, uU, FU)))
+      getRemoteIds(ss, ds) {
+        const xs = this.getRemoteIdToIdMap(ss);
+        return ds.map((ds => this.getRemoteId(ss, ds, xs)))
       }
-      reset(UU) {
-        if (!UU) return this.iframeIdToRemoteIdMap = new WeakMap, void(this.iframeRemoteIdToIdMap = new WeakMap);
-        this.iframeIdToRemoteIdMap.delete(UU), this.iframeRemoteIdToIdMap.delete(UU)
+      reset(ss) {
+        if (!ss) return this.iframeIdToRemoteIdMap = new WeakMap, void(this.iframeRemoteIdToIdMap = new WeakMap);
+        this.iframeIdToRemoteIdMap.delete(ss), this.iframeRemoteIdToIdMap.delete(ss)
       }
-      getIdToRemoteIdMap(UU) {
-        let uU = this.iframeIdToRemoteIdMap.get(UU);
-        return uU || (uU = new Map, this.iframeIdToRemoteIdMap.set(UU, uU)), uU
+      getIdToRemoteIdMap(ss) {
+        let ds = this.iframeIdToRemoteIdMap.get(ss);
+        return ds || (ds = new Map, this.iframeIdToRemoteIdMap.set(ss, ds)), ds
       }
-      getRemoteIdToIdMap(UU) {
-        let uU = this.iframeRemoteIdToIdMap.get(UU);
-        return uU || (uU = new Map, this.iframeRemoteIdToIdMap.set(UU, uU)), uU
+      getRemoteIdToIdMap(ss) {
+        let ds = this.iframeRemoteIdToIdMap.get(ss);
+        return ds || (ds = new Map, this.iframeRemoteIdToIdMap.set(ss, ds)), ds
       }
     }
-    class pn {
-      constructor(UU) {
-        gU(this, "iframes", new WeakMap), gU(this, "crossOriginIframeMap", new WeakMap), gU(this, "crossOriginIframeMirror", new gn(OU)), gU(this, "crossOriginIframeStyleMirror"), gU(this, "crossOriginIframeRootIdMap", new WeakMap), gU(this, "mirror"), gU(this, "mutationCb"), gU(this, "wrappedEmit"), gU(this, "loadListener"), gU(this, "stylesheetManager"), gU(this, "recordCrossOriginIframes"), this.mutationCb = UU.mutationCb, this.wrappedEmit = UU.wrappedEmit, this.stylesheetManager = UU.stylesheetManager, this.recordCrossOriginIframes = UU.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new gn(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = UU.mirror, this.recordCrossOriginIframes && window.addEventListener("message", this.handleMessage.bind(this))
+    class rG {
+      constructor(ss) {
+        Gs(this, "iframes", new WeakMap), Gs(this, "crossOriginIframeMap", new WeakMap), Gs(this, "crossOriginIframeMirror", new XG(Ps)), Gs(this, "crossOriginIframeStyleMirror"), Gs(this, "crossOriginIframeRootIdMap", new WeakMap), Gs(this, "mirror"), Gs(this, "mutationCb"), Gs(this, "wrappedEmit"), Gs(this, "loadListener"), Gs(this, "stylesheetManager"), Gs(this, "recordCrossOriginIframes"), this.mutationCb = ss.mutationCb, this.wrappedEmit = ss.wrappedEmit, this.stylesheetManager = ss.stylesheetManager, this.recordCrossOriginIframes = ss.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new XG(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = ss.mirror, this.recordCrossOriginIframes && window.addEventListener("message", this.handleMessage.bind(this))
       }
-      addIframe(UU) {
-        this.iframes.set(UU, !0), UU.contentWindow && this.crossOriginIframeMap.set(UU.contentWindow, UU)
+      addIframe(ss) {
+        this.iframes.set(ss, !0), ss.contentWindow && this.crossOriginIframeMap.set(ss.contentWindow, ss)
       }
-      addLoadListener(UU) {
-        this.loadListener = UU
+      addLoadListener(ss) {
+        this.loadListener = ss
       }
-      attachIframe(UU, uU) {
-        var FU, tU;
+      attachIframe(ss, ds) {
+        var xs, fs;
         this.mutationCb({
           adds: [{
-            parentId: this.mirror.getId(UU),
+            parentId: this.mirror.getId(ss),
             nextId: null,
-            node: uU
+            node: ds
           }],
           removes: [],
           texts: [],
           attributes: [],
           isAttachIframe: !0
-        }), this.recordCrossOriginIframes && (null == (FU = UU.contentWindow) || FU.addEventListener("message", this.handleMessage.bind(this))), null == (tU = this.loadListener) || tU.call(this, UU), UU.contentDocument && UU.contentDocument.adoptedStyleSheets && UU.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(UU.contentDocument.adoptedStyleSheets, this.mirror.getId(UU.contentDocument))
+        }), this.recordCrossOriginIframes && (null == (xs = ss.contentWindow) || xs.addEventListener("message", this.handleMessage.bind(this))), null == (fs = this.loadListener) || fs.call(this, ss), ss.contentDocument && ss.contentDocument.adoptedStyleSheets && ss.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(ss.contentDocument.adoptedStyleSheets, this.mirror.getId(ss.contentDocument))
       }
-      handleMessage(UU) {
-        const uU = UU;
-        if ("rrweb" !== uU.data.type || uU.origin !== uU.data.origin) return;
-        if (!UU.source) return;
-        const FU = this.crossOriginIframeMap.get(UU.source);
-        if (!FU) return;
-        const tU = this.transformCrossOriginEvent(FU, uU.data.event);
-        tU && this.wrappedEmit(tU, uU.data.isCheckout)
+      handleMessage(ss) {
+        const ds = ss;
+        if ("rrweb" !== ds.data.type || ds.origin !== ds.data.origin) return;
+        if (!ss.source) return;
+        const xs = this.crossOriginIframeMap.get(ss.source);
+        if (!xs) return;
+        const fs = this.transformCrossOriginEvent(xs, ds.data.event);
+        fs && this.wrappedEmit(fs, ds.data.isCheckout)
       }
-      transformCrossOriginEvent(UU, uU) {
-        var FU;
-        switch (uU.type) {
-          case zp.FullSnapshot: {
-            this.crossOriginIframeMirror.reset(UU), this.crossOriginIframeStyleMirror.reset(UU), this.replaceIdOnNode(uU.data.node, UU);
-            const FU = uU.data.node.id;
-            return this.crossOriginIframeRootIdMap.set(UU, FU), this.patchRootIdOnNode(uU.data.node, FU), {
-              timestamp: uU.timestamp,
-              type: zp.IncrementalSnapshot,
+      transformCrossOriginEvent(ss, ds) {
+        var xs;
+        switch (ds.type) {
+          case TB.FullSnapshot: {
+            this.crossOriginIframeMirror.reset(ss), this.crossOriginIframeStyleMirror.reset(ss), this.replaceIdOnNode(ds.data.node, ss);
+            const xs = ds.data.node.id;
+            return this.crossOriginIframeRootIdMap.set(ss, xs), this.patchRootIdOnNode(ds.data.node, xs), {
+              timestamp: ds.timestamp,
+              type: TB.IncrementalSnapshot,
               data: {
-                source: Jp.Mutation,
+                source: yB.Mutation,
                 adds: [{
-                  parentId: this.mirror.getId(UU),
+                  parentId: this.mirror.getId(ss),
                   nextId: null,
-                  node: uU.data.node
+                  node: ds.data.node
                 }],
                 removes: [],
                 texts: [],
@@ -8256,315 +8257,315 @@ export const modules = {
               }
             }
           }
-          case zp.Meta:
-          case zp.Load:
-          case zp.DomContentLoaded:
+          case TB.Meta:
+          case TB.Load:
+          case TB.DomContentLoaded:
             return !1;
-          case zp.Plugin:
-            return uU;
-          case zp.Custom:
-            return this.replaceIds(uU.data.payload, UU, ["id", "parentId", "previousId", "nextId"]), uU;
-          case zp.IncrementalSnapshot:
-            switch (uU.data.source) {
-              case Jp.Mutation:
-                return uU.data.adds.forEach((uU => {
-                  this.replaceIds(uU, UU, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(uU.node, UU);
-                  const FU = this.crossOriginIframeRootIdMap.get(UU);
-                  FU && this.patchRootIdOnNode(uU.node, FU)
-                })), uU.data.removes.forEach((uU => {
-                  this.replaceIds(uU, UU, ["parentId", "id"])
-                })), uU.data.attributes.forEach((uU => {
-                  this.replaceIds(uU, UU, ["id"])
-                })), uU.data.texts.forEach((uU => {
-                  this.replaceIds(uU, UU, ["id"])
-                })), uU;
-              case Jp.Drag:
-              case Jp.TouchMove:
-              case Jp.MouseMove:
-                return uU.data.positions.forEach((uU => {
-                  this.replaceIds(uU, UU, ["id"])
-                })), uU;
-              case Jp.ViewportResize:
+          case TB.Plugin:
+            return ds;
+          case TB.Custom:
+            return this.replaceIds(ds.data.payload, ss, ["id", "parentId", "previousId", "nextId"]), ds;
+          case TB.IncrementalSnapshot:
+            switch (ds.data.source) {
+              case yB.Mutation:
+                return ds.data.adds.forEach((ds => {
+                  this.replaceIds(ds, ss, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(ds.node, ss);
+                  const xs = this.crossOriginIframeRootIdMap.get(ss);
+                  xs && this.patchRootIdOnNode(ds.node, xs)
+                })), ds.data.removes.forEach((ds => {
+                  this.replaceIds(ds, ss, ["parentId", "id"])
+                })), ds.data.attributes.forEach((ds => {
+                  this.replaceIds(ds, ss, ["id"])
+                })), ds.data.texts.forEach((ds => {
+                  this.replaceIds(ds, ss, ["id"])
+                })), ds;
+              case yB.Drag:
+              case yB.TouchMove:
+              case yB.MouseMove:
+                return ds.data.positions.forEach((ds => {
+                  this.replaceIds(ds, ss, ["id"])
+                })), ds;
+              case yB.ViewportResize:
                 return !1;
-              case Jp.MediaInteraction:
-              case Jp.MouseInteraction:
-              case Jp.Scroll:
-              case Jp.CanvasMutation:
-              case Jp.Input:
-                return this.replaceIds(uU.data, UU, ["id"]), uU;
-              case Jp.StyleSheetRule:
-              case Jp.StyleDeclaration:
-                return this.replaceIds(uU.data, UU, ["id"]), this.replaceStyleIds(uU.data, UU, ["styleId"]), uU;
-              case Jp.Font:
-                return uU;
-              case Jp.Selection:
-                return uU.data.Ie.forEach((uU => {
-                  this.replaceIds(uU, UU, ["start", "end"])
-                })), uU;
-              case Jp.AdoptedStyleSheet:
-                return this.replaceIds(uU.data, UU, ["id"]), this.replaceStyleIds(uU.data, UU, ["styleIds"]), null == (FU = uU.data.styles) || FU.forEach((uU => {
-                  this.replaceStyleIds(uU, UU, ["styleId"])
-                })), uU
+              case yB.MediaInteraction:
+              case yB.MouseInteraction:
+              case yB.Scroll:
+              case yB.CanvasMutation:
+              case yB.Input:
+                return this.replaceIds(ds.data, ss, ["id"]), ds;
+              case yB.StyleSheetRule:
+              case yB.StyleDeclaration:
+                return this.replaceIds(ds.data, ss, ["id"]), this.replaceStyleIds(ds.data, ss, ["styleId"]), ds;
+              case yB.Font:
+                return ds;
+              case yB.Selection:
+                return ds.data.pL.forEach((ds => {
+                  this.replaceIds(ds, ss, ["start", "end"])
+                })), ds;
+              case yB.AdoptedStyleSheet:
+                return this.replaceIds(ds.data, ss, ["id"]), this.replaceStyleIds(ds.data, ss, ["styleIds"]), null == (xs = ds.data.styles) || xs.forEach((ds => {
+                  this.replaceStyleIds(ds, ss, ["styleId"])
+                })), ds
             }
         }
         return !1
       }
-      replace(UU, uU, FU, tU) {
-        for (const aU of tU)(Array.isArray(uU[aU]) || "number" === typeof uU[aU]) && (Array.isArray(uU[aU]) ? uU[aU] = UU.getIds(FU, uU[aU]) : uU[aU] = UU.getId(FU, uU[aU]));
-        return uU
+      replace(ss, ds, xs, fs) {
+        for (const Bs of fs)(Array.isArray(ds[Bs]) || "number" === typeof ds[Bs]) && (Array.isArray(ds[Bs]) ? ds[Bs] = ss.getIds(xs, ds[Bs]) : ds[Bs] = ss.getId(xs, ds[Bs]));
+        return ds
       }
-      replaceIds(UU, uU, FU) {
-        return this.replace(this.crossOriginIframeMirror, UU, uU, FU)
+      replaceIds(ss, ds, xs) {
+        return this.replace(this.crossOriginIframeMirror, ss, ds, xs)
       }
-      replaceStyleIds(UU, uU, FU) {
-        return this.replace(this.crossOriginIframeStyleMirror, UU, uU, FU)
+      replaceStyleIds(ss, ds, xs) {
+        return this.replace(this.crossOriginIframeStyleMirror, ss, ds, xs)
       }
-      replaceIdOnNode(UU, uU) {
-        this.replaceIds(UU, uU, ["id", "rootId"]), "childNodes" in UU && UU.childNodes.forEach((UU => {
-          this.replaceIdOnNode(UU, uU)
+      replaceIdOnNode(ss, ds) {
+        this.replaceIds(ss, ds, ["id", "rootId"]), "childNodes" in ss && ss.childNodes.forEach((ss => {
+          this.replaceIdOnNode(ss, ds)
         }))
       }
-      patchRootIdOnNode(UU, uU) {
-        UU.type === Ip.Document || UU.rootId || (UU.rootId = uU), "childNodes" in UU && UU.childNodes.forEach((UU => {
-          this.patchRootIdOnNode(UU, uU)
+      patchRootIdOnNode(ss, ds) {
+        ss.type === lB.Document || ss.rootId || (ss.rootId = ds), "childNodes" in ss && ss.childNodes.forEach((ss => {
+          this.patchRootIdOnNode(ss, ds)
         }))
       }
     }
-    class nn {
-      constructor(UU) {
-        gU(this, "shadowDoms", new WeakSet), gU(this, "mutationCb"), gU(this, "scrollCb"), gU(this, "bypassOptions"), gU(this, "mirror"), gU(this, "restoreHandlers", []), this.mutationCb = UU.mutationCb, this.scrollCb = UU.scrollCb, this.bypassOptions = UU.bypassOptions, this.mirror = UU.mirror, this.init()
+    class EG {
+      constructor(ss) {
+        Gs(this, "shadowDoms", new WeakSet), Gs(this, "mutationCb"), Gs(this, "scrollCb"), Gs(this, "bypassOptions"), Gs(this, "mirror"), Gs(this, "restoreHandlers", []), this.mutationCb = ss.mutationCb, this.scrollCb = ss.scrollCb, this.bypassOptions = ss.bypassOptions, this.mirror = ss.mirror, this.init()
       }
       init() {
         this.reset(), this.patchAttachShadow(Element, document)
       }
-      addShadowRoot(UU, uU) {
-        if (!sU(UU)) return;
-        if (this.shadowDoms.has(UU)) return;
-        this.shadowDoms.add(UU);
-        const [FU] = Hp({
+      addShadowRoot(ss, ds) {
+        if (!es(ss)) return;
+        if (this.shadowDoms.has(ss)) return;
+        this.shadowDoms.add(ss);
+        const [xs] = hB({
           ...this.bypassOptions,
-          doc: uU,
+          doc: ds,
           mutationCb: this.mutationCb,
           mirror: this.mirror,
           shadowDomManager: this
-        }, UU);
-        this.restoreHandlers.push((() => FU.disconnect())), this.restoreHandlers.push(wp({
+        }, ss);
+        this.restoreHandlers.push((() => xs.disconnect())), this.restoreHandlers.push(sG({
           ...this.bypassOptions,
           scrollCb: this.scrollCb,
-          doc: UU,
+          doc: ss,
           mirror: this.mirror
         })), setTimeout((() => {
-          UU.adoptedStyleSheets && UU.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(UU.adoptedStyleSheets, this.mirror.getId(Vg.host(UU))), this.restoreHandlers.push(un({
+          ss.adoptedStyleSheets && ss.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(ss.adoptedStyleSheets, this.mirror.getId(xB.host(ss))), this.restoreHandlers.push(JG({
             mirror: this.mirror,
             stylesheetManager: this.bypassOptions.stylesheetManager
-          }, UU))
+          }, ss))
         }), 0)
       }
-      observeAttachShadow(UU) {
-        UU.contentWindow && UU.contentDocument && this.patchAttachShadow(UU.contentWindow.Element, UU.contentDocument)
+      observeAttachShadow(ss) {
+        ss.contentWindow && ss.contentDocument && this.patchAttachShadow(ss.contentWindow.Element, ss.contentDocument)
       }
-      patchAttachShadow(UU, uU) {
-        const FU = this;
-        this.restoreHandlers.push(Yg(UU.prototype, "attachShadow", (function(UU) {
-          return function(tU) {
-            const aU = UU.call(this, tU),
-              gU = Vg.shadowRoot(this);
-            return gU && cp(this) && FU.addShadowRoot(gU, uU), aU
+      patchAttachShadow(ss, ds) {
+        const xs = this;
+        this.restoreHandlers.push(dB(ss.prototype, "attachShadow", (function(ss) {
+          return function(fs) {
+            const Bs = ss.call(this, fs),
+              Gs = xB.shadowRoot(this);
+            return Gs && UB(this) && xs.addShadowRoot(Gs, ds), Bs
           }
         })))
       }
       reset() {
-        this.restoreHandlers.forEach((UU => {
+        this.restoreHandlers.forEach((ss => {
           try {
-            UU()
-          } catch (uU) {}
+            ss()
+          } catch (ds) {}
         })), this.restoreHandlers = [], this.shadowDoms = new WeakSet
       }
     }
-    for (var Nn = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", dn = "undefined" === typeof Uint8Array ? [] : new Uint8Array(256), An = 0; An < 64; An++) dn[Nn.charCodeAt(An)] = An;
-    const Wn = new Map;
-    const Kn = (UU, uU, FU) => {
-      if (!UU || !en(UU, uU) && "object" !== typeof UU) return;
-      const tU = function(UU, uU) {
-        let FU = Wn.get(UU);
-        return FU || (FU = new Map, Wn.set(UU, FU)), FU.has(uU) || FU.set(uU, []), FU.get(uU)
-      }(FU, UU.constructor.name);
-      let aU = tU.indexOf(UU);
-      return -1 === aU && (aU = tU.length, tU.push(UU)), aU
+    for (var qG = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", NG = "undefined" === typeof Uint8Array ? [] : new Uint8Array(256), KG = 0; KG < 64; KG++) NG[qG.charCodeAt(KG)] = KG;
+    const wG = new Map;
+    const LG = (ss, ds, xs) => {
+      if (!ss || !iG(ss, ds) && "object" !== typeof ss) return;
+      const fs = function(ss, ds) {
+        let xs = wG.get(ss);
+        return xs || (xs = new Map, wG.set(ss, xs)), xs.has(ds) || xs.set(ds, []), xs.get(ds)
+      }(xs, ss.constructor.name);
+      let Bs = fs.indexOf(ss);
+      return -1 === Bs && (Bs = fs.length, fs.push(ss)), Bs
     };
 
-    function xn(UU, uU, FU) {
-      if (UU instanceof Array) return UU.map((UU => xn(UU, uU, FU)));
-      if (null === UU) return UU;
-      if (UU instanceof Float32Array || UU instanceof Float64Array || UU instanceof Int32Array || UU instanceof Uint32Array || UU instanceof Uint8Array || UU instanceof Uint16Array || UU instanceof Int16Array || UU instanceof Int8Array || UU instanceof Uint8ClampedArray) {
+    function VG(ss, ds, xs) {
+      if (ss instanceof Array) return ss.map((ss => VG(ss, ds, xs)));
+      if (null === ss) return ss;
+      if (ss instanceof Float32Array || ss instanceof Float64Array || ss instanceof Int32Array || ss instanceof Uint32Array || ss instanceof Uint8Array || ss instanceof Uint16Array || ss instanceof Int16Array || ss instanceof Int8Array || ss instanceof Uint8ClampedArray) {
         return {
-          rr_type: UU.constructor.name,
-          args: [Object.values(UU)]
+          rr_type: ss.constructor.name,
+          args: [Object.values(ss)]
         }
       }
-      if (UU instanceof ArrayBuffer) {
+      if (ss instanceof ArrayBuffer) {
         return {
-          rr_type: UU.constructor.name,
-          base64: function(UU) {
-            var uU, FU = new Uint8Array(UU),
-              tU = FU.length,
-              aU = "";
-            for (uU = 0; uU < tU; uU += 3) aU += Nn[FU[uU] >> 2], aU += Nn[(3 & FU[uU]) << 4 | FU[uU + 1] >> 4], aU += Nn[(15 & FU[uU + 1]) << 2 | FU[uU + 2] >> 6], aU += Nn[63 & FU[uU + 2]];
-            return tU % 3 === 2 ? aU = aU.substring(0, aU.length - 1) + "=" : tU % 3 === 1 && (aU = aU.substring(0, aU.length - 2) + "=="), aU
-          }(UU)
+          rr_type: ss.constructor.name,
+          base64: function(ss) {
+            var ds, xs = new Uint8Array(ss),
+              fs = xs.length,
+              Bs = "";
+            for (ds = 0; ds < fs; ds += 3) Bs += qG[xs[ds] >> 2], Bs += qG[(3 & xs[ds]) << 4 | xs[ds + 1] >> 4], Bs += qG[(15 & xs[ds + 1]) << 2 | xs[ds + 2] >> 6], Bs += qG[63 & xs[ds + 2]];
+            return fs % 3 === 2 ? Bs = Bs.substring(0, Bs.length - 1) + "=" : fs % 3 === 1 && (Bs = Bs.substring(0, Bs.length - 2) + "=="), Bs
+          }(ss)
         }
       }
-      if (UU instanceof DataView) {
+      if (ss instanceof DataView) {
         return {
-          rr_type: UU.constructor.name,
-          args: [xn(UU.buffer, uU, FU), UU.byteOffset, UU.byteLength]
+          rr_type: ss.constructor.name,
+          args: [VG(ss.buffer, ds, xs), ss.byteOffset, ss.byteLength]
         }
       }
-      if (UU instanceof HTMLImageElement) {
-        const uU = UU.constructor.name,
+      if (ss instanceof HTMLImageElement) {
+        const ds = ss.constructor.name,
           {
-            src: FU
-          } = UU;
+            src: xs
+          } = ss;
         return {
-          rr_type: uU,
-          src: FU
+          rr_type: ds,
+          src: xs
         }
       }
-      if (UU instanceof HTMLCanvasElement) {
+      if (ss instanceof HTMLCanvasElement) {
         return {
           rr_type: "HTMLImageElement",
-          src: UU.toDataURL()
+          src: ss.toDataURL()
         }
       }
-      if (UU instanceof ImageData) {
+      if (ss instanceof ImageData) {
         return {
-          rr_type: UU.constructor.name,
-          args: [xn(UU.data, uU, FU), UU.width, UU.height]
+          rr_type: ss.constructor.name,
+          args: [VG(ss.data, ds, xs), ss.width, ss.height]
         }
       }
-      if (en(UU, uU) || "object" === typeof UU) {
+      if (iG(ss, ds) || "object" === typeof ss) {
         return {
-          rr_type: UU.constructor.name,
-          index: Kn(UU, uU, FU)
+          rr_type: ss.constructor.name,
+          index: LG(ss, ds, xs)
         }
       }
-      return UU
+      return ss
     }
-    const Ln = (UU, uU, FU) => UU.map((UU => xn(UU, uU, FU))),
-      en = (UU, uU) => {
-        const FU = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((UU => "function" === typeof uU[UU]));
-        return Boolean(FU.find((FU => UU instanceof uU[FU])))
+    const FG = (ss, ds, xs) => ss.map((ss => VG(ss, ds, xs))),
+      iG = (ss, ds) => {
+        const xs = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((ss => "function" === typeof ds[ss]));
+        return Boolean(xs.find((xs => ss instanceof ds[xs])))
       };
 
-    function bn(UU, uU, FU, tU) {
-      const aU = [];
+    function OG(ss, ds, xs, fs) {
+      const Bs = [];
       try {
-        const gU = Yg(UU.HTMLCanvasElement.prototype, "getContext", (function(UU) {
-          return function(aU) {
-            for (var gU = arguments.length, pU = new Array(gU > 1 ? gU - 1 : 0), nU = 1; nU < gU; nU++) pU[nU - 1] = arguments[nU];
-            if (!dp(this, uU, FU, !0)) {
-              const UU = function(UU) {
-                return "experimental-webgl" === UU ? "webgl" : UU
-              }(aU);
-              if ("__context" in this || (this.__context = UU), tU && ["webgl", "webgl2"].includes(UU))
-                if (pU[0] && "object" === typeof pU[0]) {
-                  const UU = pU[0];
-                  UU.preserveDrawingBuffer || (UU.preserveDrawingBuffer = !0)
-                } else pU.splice(0, 1, {
+        const Gs = dB(ss.HTMLCanvasElement.prototype, "getContext", (function(ss) {
+          return function(Bs) {
+            for (var Gs = arguments.length, Ys = new Array(Gs > 1 ? Gs - 1 : 0), Xs = 1; Xs < Gs; Xs++) Ys[Xs - 1] = arguments[Xs];
+            if (!NB(this, ds, xs, !0)) {
+              const ss = function(ss) {
+                return "experimental-webgl" === ss ? "webgl" : ss
+              }(Bs);
+              if ("__context" in this || (this.__context = ss), fs && ["webgl", "webgl2"].includes(ss))
+                if (Ys[0] && "object" === typeof Ys[0]) {
+                  const ss = Ys[0];
+                  ss.preserveDrawingBuffer || (ss.preserveDrawingBuffer = !0)
+                } else Ys.splice(0, 1, {
                   preserveDrawingBuffer: !0
                 })
             }
-            return UU.apply(this, [aU, ...pU])
+            return ss.apply(this, [Bs, ...Ys])
           }
         }));
-        aU.push(gU)
+        Bs.push(Gs)
       } catch {
         console.error("failed to patch HTMLCanvasElement.prototype.getContext")
       }
       return () => {
-        aU.forEach((UU => UU()))
+        Bs.forEach((ss => ss()))
       }
     }
 
-    function qn(UU, uU, FU, tU, aU, gU) {
-      const pU = [],
-        nU = Object.getOwnPropertyNames(UU);
-      for (const NU of nU)
-        if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(NU)) try {
-          if ("function" !== typeof UU[NU]) continue;
-          const nU = Yg(UU, NU, (function(UU) {
+    function pG(ss, ds, xs, fs, Bs, Gs) {
+      const Ys = [],
+        Xs = Object.getOwnPropertyNames(ss);
+      for (const rs of Xs)
+        if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(rs)) try {
+          if ("function" !== typeof ss[rs]) continue;
+          const Xs = dB(ss, rs, (function(ss) {
             return function() {
-              for (var pU = arguments.length, nU = new Array(pU), dU = 0; dU < pU; dU++) nU[dU] = arguments[dU];
-              const AU = UU.apply(this, nU);
-              if (Kn(AU, gU, this), "tagName" in this.canvas && !dp(this.canvas, tU, aU, !0)) {
-                const UU = Ln(nU, gU, this),
-                  tU = {
-                    type: uU,
-                    property: NU,
-                    args: UU
+              for (var Ys = arguments.length, Xs = new Array(Ys), Es = 0; Es < Ys; Es++) Xs[Es] = arguments[Es];
+              const qs = ss.apply(this, Xs);
+              if (LG(qs, Gs, this), "tagName" in this.canvas && !NB(this.canvas, fs, Bs, !0)) {
+                const ss = FG(Xs, Gs, this),
+                  fs = {
+                    type: ds,
+                    property: rs,
+                    args: ss
                   };
-                FU(this.canvas, tU)
+                xs(this.canvas, fs)
               }
-              return AU
+              return qs
             }
           }));
-          pU.push(nU)
+          Ys.push(Xs)
         } catch {
-          const tU = ap(UU, NU, {
-            set(UU) {
-              FU(this.canvas, {
-                type: uU,
-                property: NU,
-                args: [UU],
+          const fs = YB(ss, rs, {
+            set(ss) {
+              xs(this.canvas, {
+                type: ds,
+                property: rs,
+                args: [ss],
                 setter: !0
               })
             }
           });
-          pU.push(tU)
+          Ys.push(fs)
         }
-      return pU
+      return Ys
     }
-    const Cn = '(function() {\n  "use strict";\n  var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n  var lookup = typeof Uint8Array === "undefined" ? [] : new Uint8Array(256);\n  for (var i = 0; i < chars.length; i++) {\n    lookup[chars.charCodeAt(i)] = i;\n  }\n  var encode = function(arraybuffer) {\n    var bytes = new Uint8Array(arraybuffer), i2, len = bytes.length, base64 = "";\n    for (i2 = 0; i2 < len; i2 += 3) {\n      base64 += chars[bytes[i2] >> 2];\n      base64 += chars[(bytes[i2] & 3) << 4 | bytes[i2 + 1] >> 4];\n      base64 += chars[(bytes[i2 + 1] & 15) << 2 | bytes[i2 + 2] >> 6];\n      base64 += chars[bytes[i2 + 2] & 63];\n    }\n    if (len % 3 === 2) {\n      base64 = base64.substring(0, base64.length - 1) + "=";\n    } else if (len % 3 === 1) {\n      base64 = base64.substring(0, base64.length - 2) + "==";\n    }\n    return base64;\n  };\n  const lastBlobMap = /* @__PURE__ */ new Map();\n  const transparentBlobMap = /* @__PURE__ */ new Map();\n  async function getTransparentBlobFor(width, height, dataURLOptions) {\n    const id = `${width}-${height}`;\n    if ("OffscreenCanvas" in globalThis) {\n      if (transparentBlobMap.has(id)) return transparentBlobMap.get(id);\n      const offscreen = new OffscreenCanvas(width, height);\n      offscreen.getContext("2d");\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      transparentBlobMap.set(id, base64);\n      return base64;\n    } else {\n      return "";\n    }\n  }\n  const worker = self;\n  worker.onmessage = async function(e) {\n    if ("OffscreenCanvas" in globalThis) {\n      const { id, bitmap, width, height, dataURLOptions } = e.data;\n      const transparentBase64 = getTransparentBlobFor(\n        width,\n        height,\n        dataURLOptions\n      );\n      const offscreen = new OffscreenCanvas(width, height);\n      const ctx = offscreen.getContext("2d");\n      ctx.drawImage(bitmap, 0, 0);\n      bitmap.close();\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const type = blob.type;\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      if (!lastBlobMap.has(id) && await transparentBase64 === base64) {\n        lastBlobMap.set(id, base64);\n        return worker.postMessage({ id });\n      }\n      if (lastBlobMap.get(id) === base64) return worker.postMessage({ id });\n      worker.postMessage({\n        id,\n        type,\n        base64,\n        width,\n        height\n      });\n      lastBlobMap.set(id, base64);\n    } else {\n      return worker.postMessage({ id: e.data.id });\n    }\n  };\n})();\n//# sourceMappingURL=image-bitmap-data-url-worker-IJpC7g_b.js.map\n',
-      vn = "undefined" !== typeof self && self.Blob && new Blob([Cn], {
+    const uG = '(function() {\n  "use strict";\n  var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n  var lookup = typeof Uint8Array === "undefined" ? [] : new Uint8Array(256);\n  for (var i = 0; i < chars.length; i++) {\n    lookup[chars.charCodeAt(i)] = i;\n  }\n  var encode = function(arraybuffer) {\n    var bytes = new Uint8Array(arraybuffer), i2, len = bytes.length, base64 = "";\n    for (i2 = 0; i2 < len; i2 += 3) {\n      base64 += chars[bytes[i2] >> 2];\n      base64 += chars[(bytes[i2] & 3) << 4 | bytes[i2 + 1] >> 4];\n      base64 += chars[(bytes[i2 + 1] & 15) << 2 | bytes[i2 + 2] >> 6];\n      base64 += chars[bytes[i2 + 2] & 63];\n    }\n    if (len % 3 === 2) {\n      base64 = base64.substring(0, base64.length - 1) + "=";\n    } else if (len % 3 === 1) {\n      base64 = base64.substring(0, base64.length - 2) + "==";\n    }\n    return base64;\n  };\n  const lastBlobMap = /* @__PURE__ */ new Map();\n  const transparentBlobMap = /* @__PURE__ */ new Map();\n  async function getTransparentBlobFor(width, height, dataURLOptions) {\n    const id = `${width}-${height}`;\n    if ("OffscreenCanvas" in globalThis) {\n      if (transparentBlobMap.has(id)) return transparentBlobMap.get(id);\n      const offscreen = new OffscreenCanvas(width, height);\n      offscreen.getContext("2d");\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      transparentBlobMap.set(id, base64);\n      return base64;\n    } else {\n      return "";\n    }\n  }\n  const worker = self;\n  worker.onmessage = async function(e) {\n    if ("OffscreenCanvas" in globalThis) {\n      const { id, bitmap, width, height, dataURLOptions } = e.data;\n      const transparentBase64 = getTransparentBlobFor(\n        width,\n        height,\n        dataURLOptions\n      );\n      const offscreen = new OffscreenCanvas(width, height);\n      const ctx = offscreen.getContext("2d");\n      ctx.drawImage(bitmap, 0, 0);\n      bitmap.close();\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const type = blob.type;\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      if (!lastBlobMap.has(id) && await transparentBase64 === base64) {\n        lastBlobMap.set(id, base64);\n        return worker.postMessage({ id });\n      }\n      if (lastBlobMap.get(id) === base64) return worker.postMessage({ id });\n      worker.postMessage({\n        id,\n        type,\n        base64,\n        width,\n        height\n      });\n      lastBlobMap.set(id, base64);\n    } else {\n      return worker.postMessage({ id: e.data.id });\n    }\n  };\n})();\n//# sourceMappingURL=image-bitmap-data-url-worker-IJpC7g_b.js.map\n',
+      gG = "undefined" !== typeof self && self.Blob && new Blob([uG], {
         type: "text/javascript;charset=utf-8"
       });
 
-    function sn(UU) {
-      let uU;
+    function eG(ss) {
+      let ds;
       try {
-        if (uU = vn && (self.URL || self.webkitURL).createObjectURL(vn), !uU) throw "";
-        const FU = new Worker(uU, {
-          name: null == UU ? void 0 : UU.name
+        if (ds = gG && (self.URL || self.webkitURL).createObjectURL(gG), !ds) throw "";
+        const xs = new Worker(ds, {
+          name: null == ss ? void 0 : ss.name
         });
-        return FU.addEventListener("error", (() => {
-          (self.URL || self.webkitURL).revokeObjectURL(uU)
-        })), FU
-      } catch (FU) {
-        return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(Cn), {
-          name: null == UU ? void 0 : UU.name
+        return xs.addEventListener("error", (() => {
+          (self.URL || self.webkitURL).revokeObjectURL(ds)
+        })), xs
+      } catch (xs) {
+        return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(uG), {
+          name: null == ss ? void 0 : ss.name
         })
       } finally {
-        uU && (self.URL || self.webkitURL).revokeObjectURL(uU)
+        ds && (self.URL || self.webkitURL).revokeObjectURL(ds)
       }
     }
-    class Gn {
-      constructor(UU) {
-        gU(this, "pendingCanvasMutations", new Map), gU(this, "rafStamps", {
+    class RG {
+      constructor(ss) {
+        Gs(this, "pendingCanvasMutations", new Map), Gs(this, "rafStamps", {
           latestId: 0,
           invokeId: null
-        }), gU(this, "mirror"), gU(this, "mutationCb"), gU(this, "resetObservers"), gU(this, "frozen", !1), gU(this, "locked", !1), gU(this, "processMutation", ((UU, uU) => {
-          !(this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId) && this.rafStamps.invokeId || (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(UU) || this.pendingCanvasMutations.set(UU, []), this.pendingCanvasMutations.get(UU).push(uU)
+        }), Gs(this, "mirror"), Gs(this, "mutationCb"), Gs(this, "resetObservers"), Gs(this, "frozen", !1), Gs(this, "locked", !1), Gs(this, "processMutation", ((ss, ds) => {
+          !(this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId) && this.rafStamps.invokeId || (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(ss) || this.pendingCanvasMutations.set(ss, []), this.pendingCanvasMutations.get(ss).push(ds)
         }));
         const {
-          sampling: uU = "all",
-          win: FU,
-          blockClass: tU,
-          blockSelector: aU,
-          recordCanvas: pU,
-          dataURLOptions: nU
-        } = UU;
-        this.mutationCb = UU.mutationCb, this.mirror = UU.mirror, pU && "all" === uU && this.initCanvasMutationObserver(FU, tU, aU), pU && "number" === typeof uU && this.initCanvasFPSObserver(uU, FU, tU, aU, {
-          dataURLOptions: nU
+          sampling: ds = "all",
+          win: xs,
+          blockClass: fs,
+          blockSelector: Bs,
+          recordCanvas: Ys,
+          dataURLOptions: Xs
+        } = ss;
+        this.mutationCb = ss.mutationCb, this.mirror = ss.mirror, Ys && "all" === ds && this.initCanvasMutationObserver(xs, fs, Bs), Ys && "number" === typeof ds && this.initCanvasFPSObserver(ds, xs, fs, Bs, {
+          dataURLOptions: Xs
         })
       }
       reset() {
@@ -8582,27 +8583,27 @@ export const modules = {
       unlock() {
         this.locked = !1
       }
-      initCanvasFPSObserver(UU, uU, FU, tU, aU) {
-        const gU = bn(uU, FU, tU, !0),
-          pU = new Map,
-          nU = new sn;
-        nU.onmessage = UU => {
+      initCanvasFPSObserver(ss, ds, xs, fs, Bs) {
+        const Gs = OG(ds, xs, fs, !0),
+          Ys = new Map,
+          Xs = new eG;
+        Xs.onmessage = ss => {
           const {
-            id: uU
-          } = UU.data;
-          if (pU.set(uU, !1), !("base64" in UU.data)) return;
+            id: ds
+          } = ss.data;
+          if (Ys.set(ds, !1), !("base64" in ss.data)) return;
           const {
-            base64: FU,
-            type: tU,
-            width: aU,
-            height: gU
-          } = UU.data;
+            base64: xs,
+            type: fs,
+            width: Bs,
+            height: Gs
+          } = ss.data;
           this.mutationCb({
-            id: uU,
-            type: jp["2D"],
+            id: ds,
+            type: AB["2D"],
             commands: [{
               property: "clearRect",
-              args: [0, 0, aU, gU]
+              args: [0, 0, Bs, Gs]
             }, {
               property: "drawImage",
               args: [{
@@ -8611,245 +8612,245 @@ export const modules = {
                   rr_type: "Blob",
                   data: [{
                     rr_type: "ArrayBuffer",
-                    base64: FU
+                    base64: xs
                   }],
-                  type: tU
+                  type: fs
                 }]
               }, 0, 0]
             }]
           })
         };
-        const NU = 1e3 / UU;
-        let dU, AU = 0;
-        const oU = UU => {
-          AU && UU - AU < NU || (AU = UU, (() => {
-            const UU = [];
-            return uU.document.querySelectorAll("canvas").forEach((uU => {
-              dp(uU, FU, tU, !0) || UU.push(uU)
-            })), UU
-          })().forEach((async UU => {
-            var uU;
-            const FU = this.mirror.getId(UU);
-            if (pU.get(FU)) return;
-            if (0 === UU.width || 0 === UU.height) return;
-            if (pU.set(FU, !0), ["webgl", "webgl2"].includes(UU.__context)) {
-              const FU = UU.getContext(UU.__context);
-              !1 === (null == (uU = null == FU ? void 0 : FU.getContextAttributes()) ? void 0 : uU.preserveDrawingBuffer) && FU.clear(FU.COLOR_BUFFER_BIT)
+        const rs = 1e3 / ss;
+        let Es, qs = 0;
+        const Ns = ss => {
+          qs && ss - qs < rs || (qs = ss, (() => {
+            const ss = [];
+            return ds.document.querySelectorAll("canvas").forEach((ds => {
+              NB(ds, xs, fs, !0) || ss.push(ds)
+            })), ss
+          })().forEach((async ss => {
+            var ds;
+            const xs = this.mirror.getId(ss);
+            if (Ys.get(xs)) return;
+            if (0 === ss.width || 0 === ss.height) return;
+            if (Ys.set(xs, !0), ["webgl", "webgl2"].includes(ss.__context)) {
+              const xs = ss.getContext(ss.__context);
+              !1 === (null == (ds = null == xs ? void 0 : xs.getContextAttributes()) ? void 0 : ds.preserveDrawingBuffer) && xs.clear(xs.COLOR_BUFFER_BIT)
             }
-            const tU = await createImageBitmap(UU);
-            nU.postMessage({
-              id: FU,
-              bitmap: tU,
-              width: UU.width,
-              height: UU.height,
-              dataURLOptions: aU.dataURLOptions
-            }, [tU])
-          }))), dU = requestAnimationFrame(oU)
+            const fs = await createImageBitmap(ss);
+            Xs.postMessage({
+              id: xs,
+              bitmap: fs,
+              width: ss.width,
+              height: ss.height,
+              dataURLOptions: Bs.dataURLOptions
+            }, [fs])
+          }))), Es = requestAnimationFrame(Ns)
         };
-        dU = requestAnimationFrame(oU), this.resetObservers = () => {
-          gU(), cancelAnimationFrame(dU)
+        Es = requestAnimationFrame(Ns), this.resetObservers = () => {
+          Gs(), cancelAnimationFrame(Es)
         }
       }
-      initCanvasMutationObserver(UU, uU, FU) {
+      initCanvasMutationObserver(ss, ds, xs) {
         this.startRAFTimestamping(), this.startPendingCanvasMutationFlusher();
-        const tU = bn(UU, uU, FU, !1),
-          aU = function(UU, uU, FU, tU) {
-            const aU = [],
-              gU = Object.getOwnPropertyNames(uU.CanvasRenderingContext2D.prototype);
-            for (const pU of gU) try {
-              if ("function" !== typeof uU.CanvasRenderingContext2D.prototype[pU]) continue;
-              const gU = Yg(uU.CanvasRenderingContext2D.prototype, pU, (function(aU) {
+        const fs = OG(ss, ds, xs, !1),
+          Bs = function(ss, ds, xs, fs) {
+            const Bs = [],
+              Gs = Object.getOwnPropertyNames(ds.CanvasRenderingContext2D.prototype);
+            for (const Ys of Gs) try {
+              if ("function" !== typeof ds.CanvasRenderingContext2D.prototype[Ys]) continue;
+              const Gs = dB(ds.CanvasRenderingContext2D.prototype, Ys, (function(Bs) {
                 return function() {
-                  for (var gU = arguments.length, nU = new Array(gU), NU = 0; NU < gU; NU++) nU[NU] = arguments[NU];
-                  return dp(this.canvas, FU, tU, !0) || setTimeout((() => {
-                    const FU = Ln(nU, uU, this);
-                    UU(this.canvas, {
-                      type: jp["2D"],
-                      property: pU,
-                      args: FU
+                  for (var Gs = arguments.length, Xs = new Array(Gs), rs = 0; rs < Gs; rs++) Xs[rs] = arguments[rs];
+                  return NB(this.canvas, xs, fs, !0) || setTimeout((() => {
+                    const xs = FG(Xs, ds, this);
+                    ss(this.canvas, {
+                      type: AB["2D"],
+                      property: Ys,
+                      args: xs
                     })
-                  }), 0), aU.apply(this, nU)
+                  }), 0), Bs.apply(this, Xs)
                 }
               }));
-              aU.push(gU)
+              Bs.push(Gs)
             } catch {
-              const FU = ap(uU.CanvasRenderingContext2D.prototype, pU, {
-                set(uU) {
-                  UU(this.canvas, {
-                    type: jp["2D"],
-                    property: pU,
-                    args: [uU],
+              const xs = YB(ds.CanvasRenderingContext2D.prototype, Ys, {
+                set(ds) {
+                  ss(this.canvas, {
+                    type: AB["2D"],
+                    property: Ys,
+                    args: [ds],
                     setter: !0
                   })
                 }
               });
-              aU.push(FU)
+              Bs.push(xs)
             }
             return () => {
-              aU.forEach((UU => UU()))
+              Bs.forEach((ss => ss()))
             }
-          }(this.processMutation.bind(this), UU, uU, FU),
-          gU = function(UU, uU, FU, tU) {
-            const aU = [];
-            return "undefined" !== typeof uU.WebGLRenderingContext && aU.push(...qn(uU.WebGLRenderingContext.prototype, jp.WebGL, UU, FU, tU, uU)), "undefined" !== typeof uU.WebGL2RenderingContext && aU.push(...qn(uU.WebGL2RenderingContext.prototype, jp.WebGL2, UU, FU, tU, uU)), () => {
-              aU.forEach((UU => UU()))
+          }(this.processMutation.bind(this), ss, ds, xs),
+          Gs = function(ss, ds, xs, fs) {
+            const Bs = [];
+            return "undefined" !== typeof ds.WebGLRenderingContext && Bs.push(...pG(ds.WebGLRenderingContext.prototype, AB.WebGL, ss, xs, fs, ds)), "undefined" !== typeof ds.WebGL2RenderingContext && Bs.push(...pG(ds.WebGL2RenderingContext.prototype, AB.WebGL2, ss, xs, fs, ds)), () => {
+              Bs.forEach((ss => ss()))
             }
-          }(this.processMutation.bind(this), UU, uU, FU);
+          }(this.processMutation.bind(this), ss, ds, xs);
         this.resetObservers = () => {
-          tU(), aU(), gU()
+          fs(), Bs(), Gs()
         }
       }
       startPendingCanvasMutationFlusher() {
         requestAnimationFrame((() => this.flushPendingCanvasMutations()))
       }
       startRAFTimestamping() {
-        const UU = uU => {
-          this.rafStamps.latestId = uU, requestAnimationFrame(UU)
+        const ss = ds => {
+          this.rafStamps.latestId = ds, requestAnimationFrame(ss)
         };
-        requestAnimationFrame(UU)
+        requestAnimationFrame(ss)
       }
       flushPendingCanvasMutations() {
-        this.pendingCanvasMutations.forEach(((UU, uU) => {
-          const FU = this.mirror.getId(uU);
-          this.flushPendingCanvasMutationFor(uU, FU)
+        this.pendingCanvasMutations.forEach(((ss, ds) => {
+          const xs = this.mirror.getId(ds);
+          this.flushPendingCanvasMutationFor(ds, xs)
         })), requestAnimationFrame((() => this.flushPendingCanvasMutations()))
       }
-      flushPendingCanvasMutationFor(UU, uU) {
+      flushPendingCanvasMutationFor(ss, ds) {
         if (this.frozen || this.locked) return;
-        const FU = this.pendingCanvasMutations.get(UU);
-        if (!FU || -1 === uU) return;
-        const tU = FU.map((UU => {
+        const xs = this.pendingCanvasMutations.get(ss);
+        if (!xs || -1 === ds) return;
+        const fs = xs.map((ss => {
             const {
-              type: uU,
-              ...FU
-            } = UU;
-            return FU
+              type: ds,
+              ...xs
+            } = ss;
+            return xs
           })),
           {
-            type: aU
-          } = FU[0];
+            type: Bs
+          } = xs[0];
         this.mutationCb({
-          id: uU,
-          type: aU,
-          commands: tU
-        }), this.pendingCanvasMutations.delete(UU)
+          id: ds,
+          type: Bs,
+          commands: fs
+        }), this.pendingCanvasMutations.delete(ss)
       }
     }
-    class Pn {
-      constructor(UU) {
-        gU(this, "trackedLinkElements", new WeakSet), gU(this, "mutationCb"), gU(this, "adoptedStyleSheetCb"), gU(this, "styleMirror", new Pp), this.mutationCb = UU.mutationCb, this.adoptedStyleSheetCb = UU.adoptedStyleSheetCb
+    class SG {
+      constructor(ss) {
+        Gs(this, "trackedLinkElements", new WeakSet), Gs(this, "mutationCb"), Gs(this, "adoptedStyleSheetCb"), Gs(this, "styleMirror", new WB), this.mutationCb = ss.mutationCb, this.adoptedStyleSheetCb = ss.adoptedStyleSheetCb
       }
-      attachLinkElement(UU, uU) {
-        "_cssText" in uU.attributes && this.mutationCb({
+      attachLinkElement(ss, ds) {
+        "_cssText" in ds.attributes && this.mutationCb({
           adds: [],
           removes: [],
           texts: [],
           attributes: [{
-            id: uU.id,
-            attributes: uU.attributes
+            id: ds.id,
+            attributes: ds.attributes
           }]
-        }), this.trackLinkElement(UU)
+        }), this.trackLinkElement(ss)
       }
-      trackLinkElement(UU) {
-        this.trackedLinkElements.has(UU) || (this.trackedLinkElements.add(UU), this.trackStylesheetInLinkElement(UU))
+      trackLinkElement(ss) {
+        this.trackedLinkElements.has(ss) || (this.trackedLinkElements.add(ss), this.trackStylesheetInLinkElement(ss))
       }
-      adoptStyleSheets(UU, uU) {
-        if (0 === UU.length) return;
-        const FU = {
-            id: uU,
+      adoptStyleSheets(ss, ds) {
+        if (0 === ss.length) return;
+        const xs = {
+            id: ds,
             styleIds: []
           },
-          tU = [];
-        for (const aU of UU) {
-          let UU;
-          this.styleMirror.has(aU) ? UU = this.styleMirror.getId(aU) : (UU = this.styleMirror.add(aU), tU.push({
-            styleId: UU,
-            rules: Array.from(aU.rules || CSSRule, ((UU, uU) => ({
-              rule: PU(UU, aU.href),
-              index: uU
+          fs = [];
+        for (const Bs of ss) {
+          let ss;
+          this.styleMirror.has(Bs) ? ss = this.styleMirror.getId(Bs) : (ss = this.styleMirror.add(Bs), fs.push({
+            styleId: ss,
+            rules: Array.from(Bs.rules || CSSRule, ((ss, ds) => ({
+              rule: Ss(ss, Bs.href),
+              index: ds
             })))
-          })), FU.styleIds.push(UU)
+          })), xs.styleIds.push(ss)
         }
-        tU.length > 0 && (FU.styles = tU), this.adoptedStyleSheetCb(FU)
+        fs.length > 0 && (xs.styles = fs), this.adoptedStyleSheetCb(xs)
       }
       reset() {
         this.styleMirror.reset(), this.trackedLinkElements = new WeakSet
       }
-      trackStylesheetInLinkElement(UU) {}
+      trackStylesheetInLinkElement(ss) {}
     }
-    class hn {
+    class bG {
       constructor() {
-        gU(this, "nodeMap", new WeakMap), gU(this, "active", !1)
+        Gs(this, "nodeMap", new WeakMap), Gs(this, "active", !1)
       }
-      inOtherBuffer(UU, uU) {
-        const FU = this.nodeMap.get(UU);
-        return FU && Array.from(FU).some((UU => UU !== uU))
+      inOtherBuffer(ss, ds) {
+        const xs = this.nodeMap.get(ss);
+        return xs && Array.from(xs).some((ss => ss !== ds))
       }
-      add(UU, uU) {
+      add(ss, ds) {
         this.active || (this.active = !0, requestAnimationFrame((() => {
           this.nodeMap = new WeakMap, this.active = !1
-        }))), this.nodeMap.set(UU, (this.nodeMap.get(UU) || new Set).add(uU))
+        }))), this.nodeMap.set(ss, (this.nodeMap.get(ss) || new Set).add(ds))
       }
       destroy() {}
     }
-    let En, yn, cn, zn = !1;
+    let WG, cG, HG, vG = !1;
     try {
-      if (2 !== Array.from([1], (UU => 2 * UU))[0]) {
-        const UU = document.createElement("iframe");
-        document.body.appendChild(UU), Array.from = (null == (tU = UU.contentWindow) ? void 0 : tU.Array.from) || Array.from, document.body.removeChild(UU)
+      if (2 !== Array.from([1], (ss => 2 * ss))[0]) {
+        const ss = document.createElement("iframe");
+        document.body.appendChild(ss), Array.from = (null == (fs = ss.contentWindow) ? void 0 : fs.Array.from) || Array.from, document.body.removeChild(ss)
       }
-    } catch (eN) {
-      console.debug("Unable to override Array.from", eN)
+    } catch (VY) {
+      console.debug("Unable to override Array.from", VY)
     }
-    const Jn = EU();
+    const UG = Ws();
 
-    function Sn() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+    function TG() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
       const {
-        emit: uU,
-        checkoutEveryNms: FU,
-        checkoutEveryNth: tU,
-        blockClass: aU = "rr-block",
-        blockSelector: gU = null,
-        ignoreClass: pU = "rr-ignore",
-        ignoreSelector: nU = null,
-        maskTextClass: NU = "rr-mask",
-        maskTextSelector: dU = null,
-        inlineStylesheet: AU = !0,
-        maskAllInputs: oU,
-        maskInputOptions: WU,
-        slimDOMOptions: KU,
-        maskInputFn: xU,
-        maskTextFn: LU,
-        hooks: eU,
-        packFn: bU,
-        sampling: qU = {},
-        dataURLOptions: CU = {},
-        mousemoveWait: vU,
-        recordDOM: iU = !0,
-        recordCanvas: sU = !1,
-        recordCrossOriginIframes: GU = !1,
-        recordAfter: PU = ("DOMContentLoaded" === UU.recordAfter ? UU.recordAfter : "load"),
-        userTriggeredOnInput: EU = !1,
-        collectFonts: yU = !1,
-        inlineImages: cU = !1,
-        plugins: zU,
-        keepIframeSrcFn: JU = () => !1,
-        ignoreCSSAttributes: SU = new Set([]),
-        errorHandler: ZU
-      } = UU;
-      fp = ZU;
-      const jU = !GU || window.parent === window;
-      let QU = !1;
-      if (!jU) try {
-        window.parent.document && (QU = !1)
-      } catch (mU) {
-        QU = !0
+        emit: ds,
+        checkoutEveryNms: xs,
+        checkoutEveryNth: fs,
+        blockClass: Bs = "rr-block",
+        blockSelector: Gs = null,
+        ignoreClass: Ys = "rr-ignore",
+        ignoreSelector: Xs = null,
+        maskTextClass: rs = "rr-mask",
+        maskTextSelector: Es = null,
+        inlineStylesheet: qs = !0,
+        maskAllInputs: Ns,
+        maskInputOptions: Ks,
+        slimDOMOptions: ws,
+        maskInputFn: Ls,
+        maskTextFn: Vs,
+        hooks: Fs,
+        packFn: is,
+        sampling: Os = {},
+        dataURLOptions: ps = {},
+        mousemoveWait: us,
+        recordDOM: gs = !0,
+        recordCanvas: es = !1,
+        recordCrossOriginIframes: Rs = !1,
+        recordAfter: Ss = ("DOMContentLoaded" === ss.recordAfter ? ss.recordAfter : "load"),
+        userTriggeredOnInput: Ws = !1,
+        collectFonts: cs = !1,
+        inlineImages: Hs = !1,
+        plugins: vs,
+        keepIframeSrcFn: Us = () => !1,
+        ignoreCSSAttributes: Ts = new Set([]),
+        errorHandler: ys
+      } = ss;
+      PB = ys;
+      const Zs = !Rs || window.parent === window;
+      let Cs = !1;
+      if (!Zs) try {
+        window.parent.document && (Cs = !1)
+      } catch (ts) {
+        Cs = !0
       }
-      if (jU && !uU) throw new Error("emit function is required");
-      if (!jU && !QU) return () => {};
-      void 0 !== vU && void 0 === qU.mousemove && (qU.mousemove = vU), Jn.reset();
-      const rU = !0 === oU ? {
+      if (Zs && !ds) throw new Error("emit function is required");
+      if (!Zs && !Cs) return () => {};
+      void 0 !== us && void 0 === Os.mousemove && (Os.mousemove = us), UG.reset();
+      const As = !0 === Ns ? {
           color: !0,
           date: !0,
           "datetime-local": !0,
@@ -8866,164 +8867,164 @@ export const modules = {
           textarea: !0,
           select: !0,
           password: !0
-        } : void 0 !== WU ? WU : {
+        } : void 0 !== Ks ? Ks : {
           password: !0
         },
-        IU = nu(KU);
-      let kU;
-      xp();
-      let BU = 0;
-      const MU = UU => {
-        for (const uU of zU || []) uU.eventProcessor && (UU = uU.eventProcessor(UU));
-        return bU && !QU && (UU = bU(UU)), UU
+        zs = Xj(ws);
+      let as;
+      FB();
+      let ls = 0;
+      const os = ss => {
+        for (const ds of vs || []) ds.eventProcessor && (ss = ds.eventProcessor(ss));
+        return is && !Cs && (ss = is(ss)), ss
       };
-      En = (UU, aU) => {
-        var gU;
-        const pU = UU;
-        if (pU.timestamp = wg(), !(null == (gU = Op[0]) ? void 0 : gU.isFrozen()) || pU.type === zp.FullSnapshot || pU.type === zp.IncrementalSnapshot && pU.data.source === Jp.Mutation || Op.forEach((UU => UU.unfreeze())), jU) null == uU || uU(MU(pU), aU);
-        else if (QU) {
-          const UU = {
+      WG = (ss, Bs) => {
+        var Gs;
+        const Ys = ss;
+        if (Ys.timestamp = jB(), !(null == (Gs = MB[0]) ? void 0 : Gs.isFrozen()) || Ys.type === TB.FullSnapshot || Ys.type === TB.IncrementalSnapshot && Ys.data.source === yB.Mutation || MB.forEach((ss => ss.unfreeze())), Zs) null == ds || ds(os(Ys), Bs);
+        else if (Cs) {
+          const ss = {
             type: "rrweb",
-            event: MU(pU),
+            event: os(Ys),
             origin: window.location.origin,
-            isCheckout: aU
+            isCheckout: Bs
           };
-          window.parent.postMessage(UU, "*")
+          window.parent.postMessage(ss, "*")
         }
-        if (pU.type === zp.FullSnapshot) kU = pU, BU = 0;
-        else if (pU.type === zp.IncrementalSnapshot) {
-          if (pU.data.source === Jp.Mutation && pU.data.isAttachIframe) return;
-          BU++;
-          const UU = tU && BU >= tU,
-            uU = FU && pU.timestamp - kU.timestamp > FU;
-          (UU || uU) && yn(!0)
+        if (Ys.type === TB.FullSnapshot) as = Ys, ls = 0;
+        else if (Ys.type === TB.IncrementalSnapshot) {
+          if (Ys.data.source === yB.Mutation && Ys.data.isAttachIframe) return;
+          ls++;
+          const ss = fs && ls >= fs,
+            ds = xs && Ys.timestamp - as.timestamp > xs;
+          (ss || ds) && cG(!0)
         }
       };
-      const XU = UU => {
-          En({
-            type: zp.IncrementalSnapshot,
+      const ms = ss => {
+          WG({
+            type: TB.IncrementalSnapshot,
             data: {
-              source: Jp.Mutation,
-              ...UU
+              source: yB.Mutation,
+              ...ss
             }
           })
         },
-        RU = UU => En({
-          type: zp.IncrementalSnapshot,
+        Is = ss => WG({
+          type: TB.IncrementalSnapshot,
           data: {
-            source: Jp.Scroll,
-            ...UU
+            source: yB.Scroll,
+            ...ss
           }
         }),
-        fU = UU => En({
-          type: zp.IncrementalSnapshot,
+        Qs = ss => WG({
+          type: TB.IncrementalSnapshot,
           data: {
-            source: Jp.CanvasMutation,
-            ...UU
+            source: yB.CanvasMutation,
+            ...ss
           }
         }),
-        lU = new Pn({
-          mutationCb: XU,
-          adoptedStyleSheetCb: UU => En({
-            type: zp.IncrementalSnapshot,
+        ks = new SG({
+          mutationCb: ms,
+          adoptedStyleSheetCb: ss => WG({
+            type: TB.IncrementalSnapshot,
             data: {
-              source: Jp.AdoptedStyleSheet,
-              ...UU
+              source: yB.AdoptedStyleSheet,
+              ...ss
             }
           })
         }),
-        OU = new pn({
-          mirror: Jn,
-          mutationCb: XU,
-          stylesheetManager: lU,
-          recordCrossOriginIframes: GU,
-          wrappedEmit: En
+        Ps = new rG({
+          mirror: UG,
+          mutationCb: ms,
+          stylesheetManager: ks,
+          recordCrossOriginIframes: Rs,
+          wrappedEmit: WG
         });
-      for (const hU of zU || []) hU.getMirror && hU.getMirror({
-        nodeMirror: Jn,
-        crossOriginIframeMirror: OU.crossOriginIframeMirror,
-        crossOriginIframeStyleMirror: OU.crossOriginIframeStyleMirror
+      for (const bs of vs || []) bs.getMirror && bs.getMirror({
+        nodeMirror: UG,
+        crossOriginIframeMirror: Ps.crossOriginIframeMirror,
+        crossOriginIframeStyleMirror: Ps.crossOriginIframeStyleMirror
       });
-      const TU = new hn;
-      cn = new Gn({
-        recordCanvas: sU,
-        mutationCb: fU,
+      const ns = new bG;
+      HG = new RG({
+        recordCanvas: es,
+        mutationCb: Qs,
         win: window,
-        blockClass: aU,
-        blockSelector: gU,
-        mirror: Jn,
-        sampling: qU.canvas,
-        dataURLOptions: CU
+        blockClass: Bs,
+        blockSelector: Gs,
+        mirror: UG,
+        sampling: Os.canvas,
+        dataURLOptions: ps
       });
-      const HU = new nn({
-        mutationCb: XU,
-        scrollCb: RU,
+      const Ms = new EG({
+        mutationCb: ms,
+        scrollCb: Is,
         bypassOptions: {
-          blockClass: aU,
-          blockSelector: gU,
-          maskTextClass: NU,
-          maskTextSelector: dU,
-          inlineStylesheet: AU,
-          maskInputOptions: rU,
-          dataURLOptions: CU,
-          maskTextFn: LU,
-          maskInputFn: xU,
-          recordCanvas: sU,
-          inlineImages: cU,
-          sampling: qU,
-          slimDOMOptions: IU,
-          iframeManager: OU,
-          stylesheetManager: lU,
-          canvasManager: cn,
-          keepIframeSrcFn: JU,
-          processedNodeManager: TU
+          blockClass: Bs,
+          blockSelector: Gs,
+          maskTextClass: rs,
+          maskTextSelector: Es,
+          inlineStylesheet: qs,
+          maskInputOptions: As,
+          dataURLOptions: ps,
+          maskTextFn: Vs,
+          maskInputFn: Ls,
+          recordCanvas: es,
+          inlineImages: Hs,
+          sampling: Os,
+          slimDOMOptions: zs,
+          iframeManager: Ps,
+          stylesheetManager: ks,
+          canvasManager: HG,
+          keepIframeSrcFn: Us,
+          processedNodeManager: ns
         },
-        mirror: Jn
+        mirror: UG
       });
-      yn = function() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (!iU) return;
-        En({
-          type: zp.Meta,
+      cG = function() {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (!gs) return;
+        WG({
+          type: TB.Meta,
           data: {
             href: window.location.href,
-            width: np(),
-            height: pp()
+            width: EB(),
+            height: rB()
           }
-        }, UU), lU.reset(), HU.init(), Op.forEach((UU => UU.lock()));
-        const uU = function(UU, uU) {
+        }, ss), ks.reset(), Ms.init(), MB.forEach((ss => ss.lock()));
+        const ds = function(ss, ds) {
           const {
-            mirror: FU = new hU,
-            blockClass: tU = "rr-block",
-            blockSelector: aU = null,
-            maskTextClass: gU = "rr-mask",
-            maskTextSelector: pU = null,
-            inlineStylesheet: nU = !0,
-            inlineImages: NU = !1,
-            recordCanvas: dU = !1,
-            maskAllInputs: AU = !1,
-            maskTextFn: oU,
-            maskInputFn: WU,
-            slimDOM: KU = !1,
-            dataURLOptions: xU,
-            preserveWhiteSpace: LU,
-            onSerialize: eU,
-            onIframeLoad: bU,
-            iframeLoadTimeout: qU,
-            onStylesheetLoad: CU,
-            stylesheetLoadTimeout: vU,
-            keepIframeSrcFn: iU = () => !1
-          } = uU;
-          return Nu(UU, {
-            doc: UU,
-            mirror: FU,
-            blockClass: tU,
-            blockSelector: aU,
-            maskTextClass: gU,
-            maskTextSelector: pU,
+            mirror: xs = new bs,
+            blockClass: fs = "rr-block",
+            blockSelector: Bs = null,
+            maskTextClass: Gs = "rr-mask",
+            maskTextSelector: Ys = null,
+            inlineStylesheet: Xs = !0,
+            inlineImages: rs = !1,
+            recordCanvas: Es = !1,
+            maskAllInputs: qs = !1,
+            maskTextFn: Ns,
+            maskInputFn: Ks,
+            slimDOM: ws = !1,
+            dataURLOptions: Ls,
+            preserveWhiteSpace: Vs,
+            onSerialize: Fs,
+            onIframeLoad: is,
+            iframeLoadTimeout: Os,
+            onStylesheetLoad: ps,
+            stylesheetLoadTimeout: us,
+            keepIframeSrcFn: gs = () => !1
+          } = ds;
+          return rj(ss, {
+            doc: ss,
+            mirror: xs,
+            blockClass: fs,
+            blockSelector: Bs,
+            maskTextClass: Gs,
+            maskTextSelector: Ys,
             skipChild: !1,
-            inlineStylesheet: nU,
-            maskInputOptions: !0 === AU ? {
+            inlineStylesheet: Xs,
+            maskInputOptions: !0 === qs ? {
               color: !0,
               date: !0,
               "datetime-local": !0,
@@ -9040,340 +9041,340 @@ export const modules = {
               textarea: !0,
               select: !0,
               password: !0
-            } : !1 === AU ? {
+            } : !1 === qs ? {
               password: !0
-            } : AU,
-            maskTextFn: oU,
-            maskInputFn: WU,
-            slimDOMOptions: nu(KU),
-            dataURLOptions: xU,
-            inlineImages: NU,
-            recordCanvas: dU,
-            preserveWhiteSpace: LU,
-            onSerialize: eU,
-            onIframeLoad: bU,
-            iframeLoadTimeout: qU,
-            onStylesheetLoad: CU,
-            stylesheetLoadTimeout: vU,
-            keepIframeSrcFn: iU,
+            } : qs,
+            maskTextFn: Ns,
+            maskInputFn: Ks,
+            slimDOMOptions: Xj(ws),
+            dataURLOptions: Ls,
+            inlineImages: rs,
+            recordCanvas: Es,
+            preserveWhiteSpace: Vs,
+            onSerialize: Fs,
+            onIframeLoad: is,
+            iframeLoadTimeout: Os,
+            onStylesheetLoad: ps,
+            stylesheetLoadTimeout: us,
+            keepIframeSrcFn: gs,
             newlyAddedElement: !1
           })
         }(document, {
-          mirror: Jn,
-          blockClass: aU,
-          blockSelector: gU,
-          maskTextClass: NU,
-          maskTextSelector: dU,
-          inlineStylesheet: AU,
-          maskAllInputs: rU,
-          maskTextFn: LU,
-          maskInputFn: xU,
-          slimDOM: IU,
-          dataURLOptions: CU,
-          recordCanvas: sU,
-          inlineImages: cU,
-          onSerialize: UU => {
-            bp(UU, Jn) && OU.addIframe(UU), qp(UU, Jn) && lU.trackLinkElement(UU), vp(UU) && HU.addShadowRoot(Vg.shadowRoot(UU), document)
+          mirror: UG,
+          blockClass: Bs,
+          blockSelector: Gs,
+          maskTextClass: rs,
+          maskTextSelector: Es,
+          inlineStylesheet: qs,
+          maskAllInputs: As,
+          maskTextFn: Vs,
+          maskInputFn: Ls,
+          slimDOM: zs,
+          dataURLOptions: ps,
+          recordCanvas: es,
+          inlineImages: Hs,
+          onSerialize: ss => {
+            pB(ss, UG) && Ps.addIframe(ss), uB(ss, UG) && ks.trackLinkElement(ss), eB(ss) && Ms.addShadowRoot(xB.shadowRoot(ss), document)
           },
-          onIframeLoad: (UU, uU) => {
-            OU.attachIframe(UU, uU), HU.observeAttachShadow(UU)
+          onIframeLoad: (ss, ds) => {
+            Ps.attachIframe(ss, ds), Ms.observeAttachShadow(ss)
           },
-          onStylesheetLoad: (UU, uU) => {
-            lU.attachLinkElement(UU, uU)
+          onStylesheetLoad: (ss, ds) => {
+            ks.attachLinkElement(ss, ds)
           },
-          keepIframeSrcFn: JU
+          keepIframeSrcFn: Us
         });
-        if (!uU) return console.warn("Failed to snapshot the document");
-        En({
-          type: zp.FullSnapshot,
+        if (!ds) return console.warn("Failed to snapshot the document");
+        WG({
+          type: TB.FullSnapshot,
           data: {
-            node: uU,
-            initialOffset: gp(window)
+            node: ds,
+            initialOffset: XB(window)
           }
-        }, UU), Op.forEach((UU => UU.unlock())), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && lU.adoptStyleSheets(document.adoptedStyleSheets, Jn.getId(document))
+        }, ss), MB.forEach((ss => ss.unlock())), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && ks.adoptStyleSheets(document.adoptedStyleSheets, UG.getId(document))
       };
       try {
-        const UU = [],
-          uU = UU => {
-            var uU;
-            return lp(Fn)({
-              mutationCb: XU,
-              mousemoveCb: (UU, uU) => En({
-                type: zp.IncrementalSnapshot,
+        const ss = [],
+          ds = ss => {
+            var ds;
+            return nB(BG)({
+              mutationCb: ms,
+              mousemoveCb: (ss, ds) => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: uU,
-                  positions: UU
+                  source: ds,
+                  positions: ss
                 }
               }),
-              mouseInteractionCb: UU => En({
-                type: zp.IncrementalSnapshot,
+              mouseInteractionCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: Jp.MouseInteraction,
-                  ...UU
+                  source: yB.MouseInteraction,
+                  ...ss
                 }
               }),
-              scrollCb: RU,
-              viewportResizeCb: UU => En({
-                type: zp.IncrementalSnapshot,
+              scrollCb: Is,
+              viewportResizeCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: Jp.ViewportResize,
-                  ...UU
+                  source: yB.ViewportResize,
+                  ...ss
                 }
               }),
-              inputCb: UU => En({
-                type: zp.IncrementalSnapshot,
+              inputCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: Jp.Input,
-                  ...UU
+                  source: yB.Input,
+                  ...ss
                 }
               }),
-              mediaInteractionCb: UU => En({
-                type: zp.IncrementalSnapshot,
+              mediaInteractionCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: Jp.MediaInteraction,
-                  ...UU
+                  source: yB.MediaInteraction,
+                  ...ss
                 }
               }),
-              styleSheetRuleCb: UU => En({
-                type: zp.IncrementalSnapshot,
+              styleSheetRuleCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: Jp.StyleSheetRule,
-                  ...UU
+                  source: yB.StyleSheetRule,
+                  ...ss
                 }
               }),
-              styleDeclarationCb: UU => En({
-                type: zp.IncrementalSnapshot,
+              styleDeclarationCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: Jp.StyleDeclaration,
-                  ...UU
+                  source: yB.StyleDeclaration,
+                  ...ss
                 }
               }),
-              canvasMutationCb: fU,
-              fontCb: UU => En({
-                type: zp.IncrementalSnapshot,
+              canvasMutationCb: Qs,
+              fontCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: Jp.Font,
-                  ...UU
+                  source: yB.Font,
+                  ...ss
                 }
               }),
-              selectionCb: UU => {
-                En({
-                  type: zp.IncrementalSnapshot,
+              selectionCb: ss => {
+                WG({
+                  type: TB.IncrementalSnapshot,
                   data: {
-                    source: Jp.Selection,
-                    ...UU
+                    source: yB.Selection,
+                    ...ss
                   }
                 })
               },
-              customElementCb: UU => {
-                En({
-                  type: zp.IncrementalSnapshot,
+              customElementCb: ss => {
+                WG({
+                  type: TB.IncrementalSnapshot,
                   data: {
-                    source: Jp.CustomElement,
-                    ...UU
+                    source: yB.CustomElement,
+                    ...ss
                   }
                 })
               },
-              blockClass: aU,
-              ignoreClass: pU,
-              ignoreSelector: nU,
-              maskTextClass: NU,
-              maskTextSelector: dU,
-              maskInputOptions: rU,
-              inlineStylesheet: AU,
-              sampling: qU,
-              recordDOM: iU,
-              recordCanvas: sU,
-              inlineImages: cU,
-              userTriggeredOnInput: EU,
-              collectFonts: yU,
-              doc: UU,
-              maskInputFn: xU,
-              maskTextFn: LU,
-              keepIframeSrcFn: JU,
-              blockSelector: gU,
-              slimDOMOptions: IU,
-              dataURLOptions: CU,
-              mirror: Jn,
-              iframeManager: OU,
-              stylesheetManager: lU,
-              shadowDomManager: HU,
-              processedNodeManager: TU,
-              canvasManager: cn,
-              ignoreCSSAttributes: SU,
-              plugins: (null == (uU = null == zU ? void 0 : zU.filter((UU => UU.observer))) ? void 0 : uU.map((UU => ({
-                observer: UU.observer,
-                options: UU.options,
-                callback: uU => En({
-                  type: zp.Plugin,
+              blockClass: Bs,
+              ignoreClass: Ys,
+              ignoreSelector: Xs,
+              maskTextClass: rs,
+              maskTextSelector: Es,
+              maskInputOptions: As,
+              inlineStylesheet: qs,
+              sampling: Os,
+              recordDOM: gs,
+              recordCanvas: es,
+              inlineImages: Hs,
+              userTriggeredOnInput: Ws,
+              collectFonts: cs,
+              doc: ss,
+              maskInputFn: Ls,
+              maskTextFn: Vs,
+              keepIframeSrcFn: Us,
+              blockSelector: Gs,
+              slimDOMOptions: zs,
+              dataURLOptions: ps,
+              mirror: UG,
+              iframeManager: Ps,
+              stylesheetManager: ks,
+              shadowDomManager: Ms,
+              processedNodeManager: ns,
+              canvasManager: HG,
+              ignoreCSSAttributes: Ts,
+              plugins: (null == (ds = null == vs ? void 0 : vs.filter((ss => ss.observer))) ? void 0 : ds.map((ss => ({
+                observer: ss.observer,
+                options: ss.options,
+                callback: ds => WG({
+                  type: TB.Plugin,
                   data: {
-                    plugin: UU.name,
-                    payload: uU
+                    plugin: ss.name,
+                    payload: ds
                   }
                 })
               })))) || []
-            }, eU)
+            }, Fs)
           };
-        OU.addLoadListener((FU => {
+        Ps.addLoadListener((xs => {
           try {
-            UU.push(uU(FU.contentDocument))
-          } catch (tU) {
-            console.warn(tU)
+            ss.push(ds(xs.contentDocument))
+          } catch (fs) {
+            console.warn(fs)
           }
         }));
-        const FU = () => {
-          yn(), UU.push(uU(document)), zn = !0
+        const xs = () => {
+          cG(), ss.push(ds(document)), vG = !0
         };
-        return ["interactive", "complete"].includes(document.readyState) ? FU() : (UU.push(Dg("DOMContentLoaded", (() => {
-          En({
-            type: zp.DomContentLoaded,
+        return ["interactive", "complete"].includes(document.readyState) ? xs() : (ss.push(fB("DOMContentLoaded", (() => {
+          WG({
+            type: TB.DomContentLoaded,
             data: {}
-          }), "DOMContentLoaded" === PU && FU()
-        }))), UU.push(Dg("load", (() => {
-          En({
-            type: zp.Load,
+          }), "DOMContentLoaded" === Ss && xs()
+        }))), ss.push(fB("load", (() => {
+          WG({
+            type: TB.Load,
             data: {}
-          }), "load" === PU && FU()
+          }), "load" === Ss && xs()
         }), window))), () => {
-          UU.forEach((UU => {
+          ss.forEach((ss => {
             try {
-              UU()
-            } catch (uU) {
-              String(uU).toLowerCase().includes("cross-origin") || console.warn(uU)
+              ss()
+            } catch (ds) {
+              String(ds).toLowerCase().includes("cross-origin") || console.warn(ds)
             }
-          })), TU.destroy(), zn = !1, fp = void 0
+          })), ns.destroy(), vG = !1, PB = void 0
         }
-      } catch (wU) {
-        console.warn(wU)
+      } catch (hs) {
+        console.warn(hs)
       }
     }
 
-    function Zn() {
-      let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window,
-        uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : document;
-      if ("scrollBehavior" in uU.documentElement.style && !0 !== UU.__forceSmoothScrollPolyfill__) return;
-      const FU = UU.HTMLElement || UU.Element,
-        tU = {
-          scroll: UU.scroll || UU.scrollTo,
-          scrollBy: UU.scrollBy,
-          elementScroll: FU.prototype.scroll || nU,
-          scrollIntoView: FU.prototype.scrollIntoView
+    function yG() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window,
+        ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : document;
+      if ("scrollBehavior" in ds.documentElement.style && !0 !== ss.__forceSmoothScrollPolyfill__) return;
+      const xs = ss.HTMLElement || ss.Element,
+        fs = {
+          scroll: ss.scroll || ss.scrollTo,
+          scrollBy: ss.scrollBy,
+          elementScroll: xs.prototype.scroll || Xs,
+          scrollIntoView: xs.prototype.scrollIntoView
         },
-        aU = UU.performance && UU.performance.now ? UU.performance.now.bind(UU.performance) : Date.now;
-      const gU = (pU = UU.navigator.userAgent, new RegExp(["MSIE ", "Trident/", "Edge/"].join("|")).test(pU) ? 1 : 0);
-      var pU;
+        Bs = ss.performance && ss.performance.now ? ss.performance.now.bind(ss.performance) : Date.now;
+      const Gs = (Ys = ss.navigator.userAgent, new RegExp(["MSIE ", "Trident/", "Edge/"].join("|")).test(Ys) ? 1 : 0);
+      var Ys;
 
-      function nU(UU, uU) {
-        this.scrollLeft = UU, this.scrollTop = uU
+      function Xs(ss, ds) {
+        this.scrollLeft = ss, this.scrollTop = ds
       }
 
-      function NU(UU) {
-        if (null === UU || "object" !== typeof UU || void 0 === UU.behavior || "auto" === UU.behavior || "instant" === UU.behavior) return !0;
-        if ("object" === typeof UU && "smooth" === UU.behavior) return !1;
-        throw new TypeError("behavior member of ScrollOptions " + UU.behavior + " is not a valid value for enumeration ScrollBehavior.")
+      function rs(ss) {
+        if (null === ss || "object" !== typeof ss || void 0 === ss.behavior || "auto" === ss.behavior || "instant" === ss.behavior) return !0;
+        if ("object" === typeof ss && "smooth" === ss.behavior) return !1;
+        throw new TypeError("behavior member of ScrollOptions " + ss.behavior + " is not a valid value for enumeration ScrollBehavior.")
       }
 
-      function dU(UU, uU) {
-        return "Y" === uU ? UU.clientHeight + gU < UU.scrollHeight : "X" === uU ? UU.clientWidth + gU < UU.scrollWidth : void 0
+      function Es(ss, ds) {
+        return "Y" === ds ? ss.clientHeight + Gs < ss.scrollHeight : "X" === ds ? ss.clientWidth + Gs < ss.scrollWidth : void 0
       }
 
-      function AU(uU, FU) {
-        const tU = UU.getComputedStyle(uU, null)["overflow" + FU];
-        return "auto" === tU || "scroll" === tU
+      function qs(ds, xs) {
+        const fs = ss.getComputedStyle(ds, null)["overflow" + xs];
+        return "auto" === fs || "scroll" === fs
       }
 
-      function oU(UU) {
-        const uU = dU(UU, "Y") && AU(UU, "Y"),
-          FU = dU(UU, "X") && AU(UU, "X");
-        return uU || FU
+      function Ns(ss) {
+        const ds = Es(ss, "Y") && qs(ss, "Y"),
+          xs = Es(ss, "X") && qs(ss, "X");
+        return ds || xs
       }
 
-      function WU(uU) {
-        let FU, tU, gU, pU = (aU() - uU.startTime) / 468;
-        var nU;
-        pU = pU > 1 ? 1 : pU, nU = pU, FU = .5 * (1 - Math.cos(Math.PI * nU)), tU = uU.startX + (uU.x - uU.startX) * FU, gU = uU.startY + (uU.y - uU.startY) * FU, uU.method.call(uU.scrollable, tU, gU), tU === uU.x && gU === uU.y || UU.requestAnimationFrame(WU.bind(UU, uU))
+      function Ks(ds) {
+        let xs, fs, Gs, Ys = (Bs() - ds.startTime) / 468;
+        var Xs;
+        Ys = Ys > 1 ? 1 : Ys, Xs = Ys, xs = .5 * (1 - Math.cos(Math.PI * Xs)), fs = ds.startX + (ds.x - ds.startX) * xs, Gs = ds.startY + (ds.y - ds.startY) * xs, ds.method.call(ds.scrollable, fs, Gs), fs === ds.x && Gs === ds.y || ss.requestAnimationFrame(Ks.bind(ss, ds))
       }
 
-      function KU(FU, gU, pU) {
-        let NU, dU, AU, oU;
-        const KU = aU();
-        FU === uU.body ? (NU = UU, dU = UU.scrollX || UU.pageXOffset, AU = UU.scrollY || UU.pageYOffset, oU = tU.scroll) : (NU = FU, dU = FU.scrollLeft, AU = FU.scrollTop, oU = nU), WU({
-          scrollable: NU,
-          method: oU,
-          startTime: KU,
-          startX: dU,
-          startY: AU,
-          x: gU,
-          y: pU
+      function ws(xs, Gs, Ys) {
+        let rs, Es, qs, Ns;
+        const ws = Bs();
+        xs === ds.body ? (rs = ss, Es = ss.scrollX || ss.pageXOffset, qs = ss.scrollY || ss.pageYOffset, Ns = fs.scroll) : (rs = xs, Es = xs.scrollLeft, qs = xs.scrollTop, Ns = Xs), Ks({
+          scrollable: rs,
+          method: Ns,
+          startTime: ws,
+          startX: Es,
+          startY: qs,
+          x: Gs,
+          y: Ys
         })
       }
-      UU.scroll = UU.scrollTo = function() {
-        void 0 !== arguments[0] && (!0 !== NU(arguments[0]) ? KU.call(UU, uU.body, void 0 !== arguments[0].left ? ~~arguments[0].left : UU.scrollX || UU.pageXOffset, void 0 !== arguments[0].top ? ~~arguments[0].top : UU.scrollY || UU.pageYOffset) : tU.scroll.call(UU, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : UU.scrollX || UU.pageXOffset, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : UU.scrollY || UU.pageYOffset))
-      }, UU.scrollBy = function() {
-        void 0 !== arguments[0] && (NU(arguments[0]) ? tU.scrollBy.call(UU, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : 0, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : 0) : KU.call(UU, uU.body, ~~arguments[0].left + (UU.scrollX || UU.pageXOffset), ~~arguments[0].top + (UU.scrollY || UU.pageYOffset)))
-      }, FU.prototype.scroll = FU.prototype.scrollTo = function() {
+      ss.scroll = ss.scrollTo = function() {
+        void 0 !== arguments[0] && (!0 !== rs(arguments[0]) ? ws.call(ss, ds.body, void 0 !== arguments[0].left ? ~~arguments[0].left : ss.scrollX || ss.pageXOffset, void 0 !== arguments[0].top ? ~~arguments[0].top : ss.scrollY || ss.pageYOffset) : fs.scroll.call(ss, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : ss.scrollX || ss.pageXOffset, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : ss.scrollY || ss.pageYOffset))
+      }, ss.scrollBy = function() {
+        void 0 !== arguments[0] && (rs(arguments[0]) ? fs.scrollBy.call(ss, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : 0, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : 0) : ws.call(ss, ds.body, ~~arguments[0].left + (ss.scrollX || ss.pageXOffset), ~~arguments[0].top + (ss.scrollY || ss.pageYOffset)))
+      }, xs.prototype.scroll = xs.prototype.scrollTo = function() {
         if (void 0 === arguments[0]) return;
-        if (!0 === NU(arguments[0])) {
+        if (!0 === rs(arguments[0])) {
           if ("number" === typeof arguments[0] && void 0 === arguments[1]) throw new SyntaxError("Value could not be converted");
-          return void tU.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left : "object" !== typeof arguments[0] ? ~~arguments[0] : this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top : void 0 !== arguments[1] ? ~~arguments[1] : this.scrollTop)
+          return void fs.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left : "object" !== typeof arguments[0] ? ~~arguments[0] : this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top : void 0 !== arguments[1] ? ~~arguments[1] : this.scrollTop)
         }
-        const UU = arguments[0].left,
-          uU = arguments[0].top;
-        KU.call(this, this, "undefined" === typeof UU ? this.scrollLeft : ~~UU, "undefined" === typeof uU ? this.scrollTop : ~~uU)
-      }, FU.prototype.scrollBy = function() {
-        void 0 !== arguments[0] && (!0 !== NU(arguments[0]) ? this.scroll({
+        const ss = arguments[0].left,
+          ds = arguments[0].top;
+        ws.call(this, this, "undefined" === typeof ss ? this.scrollLeft : ~~ss, "undefined" === typeof ds ? this.scrollTop : ~~ds)
+      }, xs.prototype.scrollBy = function() {
+        void 0 !== arguments[0] && (!0 !== rs(arguments[0]) ? this.scroll({
           left: ~~arguments[0].left + this.scrollLeft,
           top: ~~arguments[0].top + this.scrollTop,
           behavior: arguments[0].behavior
-        }) : tU.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left + this.scrollLeft : ~~arguments[0] + this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top + this.scrollTop : ~~arguments[1] + this.scrollTop))
-      }, FU.prototype.scrollIntoView = function() {
-        if (!0 === NU(arguments[0])) return void tU.scrollIntoView.call(this, void 0 === arguments[0] || arguments[0]);
-        const FU = function(UU) {
-            for (; UU !== uU.body && !1 === oU(UU);) UU = UU.parentNode || UU.host;
-            return UU
+        }) : fs.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left + this.scrollLeft : ~~arguments[0] + this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top + this.scrollTop : ~~arguments[1] + this.scrollTop))
+      }, xs.prototype.scrollIntoView = function() {
+        if (!0 === rs(arguments[0])) return void fs.scrollIntoView.call(this, void 0 === arguments[0] || arguments[0]);
+        const xs = function(ss) {
+            for (; ss !== ds.body && !1 === Ns(ss);) ss = ss.parentNode || ss.host;
+            return ss
           }(this),
-          aU = FU.getBoundingClientRect(),
-          gU = this.getBoundingClientRect();
-        FU !== uU.body ? (KU.call(this, FU, FU.scrollLeft + gU.left - aU.left, FU.scrollTop + gU.top - aU.top), "fixed" !== UU.getComputedStyle(FU).position && UU.scrollBy({
-          left: aU.left,
-          top: aU.top,
+          Bs = xs.getBoundingClientRect(),
+          Gs = this.getBoundingClientRect();
+        xs !== ds.body ? (ws.call(this, xs, xs.scrollLeft + Gs.left - Bs.left, xs.scrollTop + Gs.top - Bs.top), "fixed" !== ss.getComputedStyle(xs).position && ss.scrollBy({
+          left: Bs.left,
+          top: Bs.top,
           behavior: "smooth"
-        })) : UU.scrollBy({
-          left: gU.left,
-          top: gU.top,
+        })) : ss.scrollBy({
+          left: Gs.left,
+          top: Gs.top,
           behavior: "smooth"
         })
       }
     }
-    Sn.addCustomEvent = (UU, uU) => {
-      if (!zn) throw new Error("please add custom event after start recording");
-      En({
-        type: zp.Custom,
+    TG.addCustomEvent = (ss, ds) => {
+      if (!vG) throw new Error("please add custom event after start recording");
+      WG({
+        type: TB.Custom,
         data: {
-          tag: UU,
-          payload: uU
+          tag: ss,
+          payload: ds
         }
       })
-    }, Sn.freezePage = () => {
-      Op.forEach((UU => UU.freeze()))
-    }, Sn.takeFullSnapshot = UU => {
-      if (!zn) throw new Error("please take full snapshot after start recording");
-      yn(UU)
-    }, Sn.mirror = Jn;
-    class jn {
+    }, TG.freezePage = () => {
+      MB.forEach((ss => ss.freeze()))
+    }, TG.takeFullSnapshot = ss => {
+      if (!vG) throw new Error("please take full snapshot after start recording");
+      cG(ss)
+    }, TG.mirror = UG;
+    class ZG {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
-          uU = arguments.length > 1 ? arguments[1] : void 0;
-        gU(this, "timeOffset", 0), gU(this, "speed"), gU(this, "actions"), gU(this, "raf", null), gU(this, "lastTimestamp"), this.actions = UU, this.speed = uU.speed
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
+          ds = arguments.length > 1 ? arguments[1] : void 0;
+        Gs(this, "timeOffset", 0), Gs(this, "speed"), Gs(this, "actions"), Gs(this, "raf", null), Gs(this, "lastTimestamp"), this.actions = ss, this.speed = ds.speed
       }
-      addAction(UU) {
-        const uU = !0 === this.raf;
-        if (!this.actions.length || this.actions[this.actions.length - 1].delay <= UU.delay) this.actions.push(UU);
+      addAction(ss) {
+        const ds = !0 === this.raf;
+        if (!this.actions.length || this.actions[this.actions.length - 1].delay <= ss.delay) this.actions.push(ss);
         else {
-          const uU = this.findActionIndex(UU);
-          this.actions.splice(uU, 0, UU)
+          const ds = this.findActionIndex(ss);
+          this.actions.splice(ds, 0, ss)
         }
-        uU && (this.raf = requestAnimationFrame(this.rafCheck.bind(this)))
+        ds && (this.raf = requestAnimationFrame(this.rafCheck.bind(this)))
       }
       start() {
         this.timeOffset = 0, this.lastTimestamp = performance.now(), this.raf = requestAnimationFrame(this.rafCheck.bind(this))
@@ -9382,287 +9383,287 @@ export const modules = {
         !0 === this.raf && this.rafCheck()
       }
       rafCheck() {
-        const UU = performance.now();
-        for (this.timeOffset += (UU - this.lastTimestamp) * this.speed, this.lastTimestamp = UU; this.actions.length;) {
-          const UU = this.actions[0];
-          if (!(this.timeOffset >= UU.delay)) break;
-          this.actions.shift(), UU.doAction()
+        const ss = performance.now();
+        for (this.timeOffset += (ss - this.lastTimestamp) * this.speed, this.lastTimestamp = ss; this.actions.length;) {
+          const ss = this.actions[0];
+          if (!(this.timeOffset >= ss.delay)) break;
+          this.actions.shift(), ss.doAction()
         }
         this.actions.length > 0 ? this.raf = requestAnimationFrame(this.rafCheck.bind(this)) : this.raf = !0
       }
       clear() {
         this.raf && (!0 !== this.raf && cancelAnimationFrame(this.raf), this.raf = null), this.actions.length = 0
       }
-      setSpeed(UU) {
-        this.speed = UU
+      setSpeed(ss) {
+        this.speed = ss
       }
       isActive() {
         return null !== this.raf
       }
-      findActionIndex(UU) {
-        let uU = 0,
-          FU = this.actions.length - 1;
-        for (; uU <= FU;) {
-          const tU = Math.floor((uU + FU) / 2);
-          if (this.actions[tU].delay < UU.delay) uU = tU + 1;
+      findActionIndex(ss) {
+        let ds = 0,
+          xs = this.actions.length - 1;
+        for (; ds <= xs;) {
+          const fs = Math.floor((ds + xs) / 2);
+          if (this.actions[fs].delay < ss.delay) ds = fs + 1;
           else {
-            if (!(this.actions[tU].delay > UU.delay)) return tU + 1;
-            FU = tU - 1
+            if (!(this.actions[fs].delay > ss.delay)) return fs + 1;
+            xs = fs - 1
           }
         }
-        return uU
+        return ds
       }
     }
 
-    function Qn(UU, uU) {
-      if (UU.type === zp.IncrementalSnapshot && UU.data.source === Jp.MouseMove && UU.data.positions && UU.data.positions.length) {
-        const FU = UU.data.positions[0].timeOffset,
-          tU = UU.timestamp + FU;
-        return UU.delay = tU - uU, tU - uU
+    function CG(ss, ds) {
+      if (ss.type === TB.IncrementalSnapshot && ss.data.source === yB.MouseMove && ss.data.positions && ss.data.positions.length) {
+        const xs = ss.data.positions[0].timeOffset,
+          fs = ss.timestamp + xs;
+        return ss.delay = fs - ds, fs - ds
       }
-      return UU.delay = UU.timestamp - uU, UU.delay
+      return ss.delay = ss.timestamp - ds, ss.delay
     }
 
-    function rn(UU, uU) {
-      var FU = "function" == typeof Symbol && UU[Symbol.iterator];
-      if (!FU) return UU;
-      var tU, aU, gU = FU.call(UU),
-        pU = [];
+    function AG(ss, ds) {
+      var xs = "function" == typeof Symbol && ss[Symbol.iterator];
+      if (!xs) return ss;
+      var fs, Bs, Gs = xs.call(ss),
+        Ys = [];
       try {
         for (;
-          (void 0 === uU || uU-- > 0) && !(tU = gU.next()).done;) pU.push(tU.value)
-      } catch (nU) {
-        aU = {
-          error: nU
+          (void 0 === ds || ds-- > 0) && !(fs = Gs.next()).done;) Ys.push(fs.value)
+      } catch (Xs) {
+        Bs = {
+          error: Xs
         }
       } finally {
         try {
-          tU && !tU.done && (FU = gU.return) && FU.call(gU)
+          fs && !fs.done && (xs = Gs.return) && xs.call(Gs)
         } finally {
-          if (aU) throw aU.error
+          if (Bs) throw Bs.error
         }
       }
-      return pU
+      return Ys
     }
-    var In, kn;
-    (kn = In || (In = {}))[kn.NotStarted = 0] = "NotStarted", kn[kn.Running = 1] = "Running", kn[kn.Stopped = 2] = "Stopped";
-    var Bn = {
+    var zG, aG;
+    (aG = zG || (zG = {}))[aG.NotStarted = 0] = "NotStarted", aG[aG.Running = 1] = "Running", aG[aG.Stopped = 2] = "Stopped";
+    var lG = {
       type: "xstate.init"
     };
 
-    function Mn(UU) {
-      return void 0 === UU ? [] : [].concat(UU)
+    function oG(ss) {
+      return void 0 === ss ? [] : [].concat(ss)
     }
 
-    function Xn(UU) {
+    function mG(ss) {
       return {
         type: "xstate.assign",
-        assignment: UU
+        assignment: ss
       }
     }
 
-    function Rn(UU, uU) {
-      return "string" == typeof(UU = "string" == typeof UU && uU && uU[UU] ? uU[UU] : UU) ? {
-        type: UU
-      } : "function" == typeof UU ? {
-        type: UU.name,
-        exec: UU
-      } : UU
+    function IG(ss, ds) {
+      return "string" == typeof(ss = "string" == typeof ss && ds && ds[ss] ? ds[ss] : ss) ? {
+        type: ss
+      } : "function" == typeof ss ? {
+        type: ss.name,
+        exec: ss
+      } : ss
     }
 
-    function fn(UU) {
-      return function(uU) {
-        return UU === uU
+    function QG(ss) {
+      return function(ds) {
+        return ss === ds
       }
     }
 
-    function On(UU) {
-      return "string" == typeof UU ? {
-        type: UU
-      } : UU
+    function kG(ss) {
+      return "string" == typeof ss ? {
+        type: ss
+      } : ss
     }
 
-    function Tn(UU, uU) {
+    function PG(ss, ds) {
       return {
-        value: UU,
-        context: uU,
+        value: ss,
+        context: ds,
         actions: [],
         changed: !1,
-        matches: fn(UU)
+        matches: QG(ss)
       }
     }
 
-    function Hn(UU, uU, FU) {
-      var tU = uU,
-        aU = !1;
-      return [UU.filter((function(UU) {
-        if ("xstate.assign" === UU.type) {
-          aU = !0;
-          var uU = Object.assign({}, tU);
-          return "function" == typeof UU.assignment ? uU = UU.assignment(tU, FU) : Object.keys(UU.assignment).forEach((function(aU) {
-            uU[aU] = "function" == typeof UU.assignment[aU] ? UU.assignment[aU](tU, FU) : UU.assignment[aU]
-          })), tU = uU, !1
+    function nG(ss, ds, xs) {
+      var fs = ds,
+        Bs = !1;
+      return [ss.filter((function(ss) {
+        if ("xstate.assign" === ss.type) {
+          Bs = !0;
+          var ds = Object.assign({}, fs);
+          return "function" == typeof ss.assignment ? ds = ss.assignment(fs, xs) : Object.keys(ss.assignment).forEach((function(Bs) {
+            ds[Bs] = "function" == typeof ss.assignment[Bs] ? ss.assignment[Bs](fs, xs) : ss.assignment[Bs]
+          })), fs = ds, !1
         }
         return !0
-      })), tU, aU]
+      })), fs, Bs]
     }
 
-    function mn(UU, uU) {
-      void 0 === uU && (uU = {});
-      var FU = rn(Hn(Mn(UU.states[UU.initial].entry).map((function(UU) {
-          return Rn(UU, uU.actions)
-        })), UU.context, Bn), 2),
-        tU = FU[0],
-        aU = FU[1],
-        gU = {
-          config: UU,
-          _options: uU,
+    function MG(ss, ds) {
+      void 0 === ds && (ds = {});
+      var xs = AG(nG(oG(ss.states[ss.initial].entry).map((function(ss) {
+          return IG(ss, ds.actions)
+        })), ss.context, lG), 2),
+        fs = xs[0],
+        Bs = xs[1],
+        Gs = {
+          config: ss,
+          _options: ds,
           initialState: {
-            value: UU.initial,
-            actions: tU,
-            context: aU,
-            matches: fn(UU.initial)
+            value: ss.initial,
+            actions: fs,
+            context: Bs,
+            matches: QG(ss.initial)
           },
-          transition: function(uU, FU) {
-            var tU, aU, pU = "string" == typeof uU ? {
-                value: uU,
-                context: UU.context
-              } : uU,
-              nU = pU.value,
-              NU = pU.context,
-              dU = On(FU),
-              AU = UU.states[nU];
-            if (AU.on) {
-              var oU = Mn(AU.on[dU.type]);
+          transition: function(ds, xs) {
+            var fs, Bs, Ys = "string" == typeof ds ? {
+                value: ds,
+                context: ss.context
+              } : ds,
+              Xs = Ys.value,
+              rs = Ys.context,
+              Es = kG(xs),
+              qs = ss.states[Xs];
+            if (qs.on) {
+              var Ns = oG(qs.on[Es.type]);
               try {
-                for (var WU = function(UU) {
-                    var uU = "function" == typeof Symbol && Symbol.iterator,
-                      FU = uU && UU[uU],
-                      tU = 0;
-                    if (FU) return FU.call(UU);
-                    if (UU && "number" == typeof UU.length) return {
+                for (var Ks = function(ss) {
+                    var ds = "function" == typeof Symbol && Symbol.iterator,
+                      xs = ds && ss[ds],
+                      fs = 0;
+                    if (xs) return xs.call(ss);
+                    if (ss && "number" == typeof ss.length) return {
                       next: function() {
-                        return UU && tU >= UU.length && (UU = void 0), {
-                          value: UU && UU[tU++],
-                          done: !UU
+                        return ss && fs >= ss.length && (ss = void 0), {
+                          value: ss && ss[fs++],
+                          done: !ss
                         }
                       }
                     };
-                    throw new TypeError(uU ? "Object is not iterable." : "Symbol.iterator is not defined.")
-                  }(oU), KU = WU.next(); !KU.done; KU = WU.next()) {
-                  var xU = KU.value;
-                  if (void 0 === xU) return Tn(nU, NU);
-                  var LU = "string" == typeof xU ? {
-                      target: xU
-                    } : xU,
-                    eU = LU.target,
-                    bU = LU.actions,
-                    qU = void 0 === bU ? [] : bU,
-                    CU = LU.cond,
-                    vU = void 0 === CU ? function() {
+                    throw new TypeError(ds ? "Object is not iterable." : "Symbol.iterator is not defined.")
+                  }(Ns), ws = Ks.next(); !ws.done; ws = Ks.next()) {
+                  var Ls = ws.value;
+                  if (void 0 === Ls) return PG(Xs, rs);
+                  var Vs = "string" == typeof Ls ? {
+                      target: Ls
+                    } : Ls,
+                    Fs = Vs.target,
+                    is = Vs.actions,
+                    Os = void 0 === is ? [] : is,
+                    ps = Vs.cond,
+                    us = void 0 === ps ? function() {
                       return !0
-                    } : CU,
-                    iU = void 0 === eU,
-                    sU = null != eU ? eU : nU,
-                    GU = UU.states[sU];
-                  if (vU(NU, dU)) {
-                    var PU = rn(Hn((iU ? Mn(qU) : [].concat(AU.exit, qU, GU.entry).filter((function(UU) {
-                        return UU
-                      }))).map((function(UU) {
-                        return Rn(UU, gU._options.actions)
-                      })), NU, dU), 3),
-                      hU = PU[0],
-                      EU = PU[1],
-                      yU = PU[2],
-                      cU = null != eU ? eU : nU;
+                    } : ps,
+                    gs = void 0 === Fs,
+                    es = null != Fs ? Fs : Xs,
+                    Rs = ss.states[es];
+                  if (us(rs, Es)) {
+                    var Ss = AG(nG((gs ? oG(Os) : [].concat(qs.exit, Os, Rs.entry).filter((function(ss) {
+                        return ss
+                      }))).map((function(ss) {
+                        return IG(ss, Gs._options.actions)
+                      })), rs, Es), 3),
+                      bs = Ss[0],
+                      Ws = Ss[1],
+                      cs = Ss[2],
+                      Hs = null != Fs ? Fs : Xs;
                     return {
-                      value: cU,
-                      context: EU,
-                      actions: hU,
-                      changed: eU !== nU || hU.length > 0 || yU,
-                      matches: fn(cU)
+                      value: Hs,
+                      context: Ws,
+                      actions: bs,
+                      changed: Fs !== Xs || bs.length > 0 || cs,
+                      matches: QG(Hs)
                     }
                   }
                 }
-              } catch (kn) {
-                tU = {
-                  error: kn
+              } catch (aG) {
+                fs = {
+                  error: aG
                 }
               } finally {
                 try {
-                  KU && !KU.done && (aU = WU.return) && aU.call(WU)
+                  ws && !ws.done && (Bs = Ks.return) && Bs.call(Ks)
                 } finally {
-                  if (tU) throw tU.error
+                  if (fs) throw fs.error
                 }
               }
             }
-            return Tn(nU, NU)
+            return PG(Xs, rs)
           }
         };
-      return gU
+      return Gs
     }
-    var wn = function(UU, uU) {
-      return UU.actions.forEach((function(FU) {
-        var tU = FU.exec;
-        return tU && tU(UU.context, uU)
+    var tG = function(ss, ds) {
+      return ss.actions.forEach((function(xs) {
+        var fs = xs.exec;
+        return fs && fs(ss.context, ds)
       }))
     };
 
-    function Yn(UU) {
-      var uU = UU.initialState,
-        FU = In.NotStarted,
-        tU = new Set,
-        aU = {
-          _machine: UU,
-          send: function(aU) {
-            FU === In.Running && (uU = UU.transition(uU, aU), wn(uU, On(aU)), tU.forEach((function(UU) {
-              return UU(uU)
+    function hG(ss) {
+      var ds = ss.initialState,
+        xs = zG.NotStarted,
+        fs = new Set,
+        Bs = {
+          _machine: ss,
+          send: function(Bs) {
+            xs === zG.Running && (ds = ss.transition(ds, Bs), tG(ds, kG(Bs)), fs.forEach((function(ss) {
+              return ss(ds)
             })))
           },
-          subscribe: function(UU) {
-            return tU.add(UU), UU(uU), {
+          subscribe: function(ss) {
+            return fs.add(ss), ss(ds), {
               unsubscribe: function() {
-                return tU.delete(UU)
+                return fs.delete(ss)
               }
             }
           },
-          start: function(tU) {
-            if (tU) {
-              var gU = "object" == typeof tU ? tU : {
-                context: UU.config.context,
-                value: tU
+          start: function(fs) {
+            if (fs) {
+              var Gs = "object" == typeof fs ? fs : {
+                context: ss.config.context,
+                value: fs
               };
-              uU = {
-                value: gU.value,
+              ds = {
+                value: Gs.value,
                 actions: [],
-                context: gU.context,
-                matches: fn(gU.value)
+                context: Gs.context,
+                matches: QG(Gs.value)
               }
             }
-            return FU = In.Running, wn(uU, Bn), aU
+            return xs = zG.Running, tG(ds, lG), Bs
           },
           stop: function() {
-            return FU = In.Stopped, tU.clear(), aU
+            return xs = zG.Stopped, fs.clear(), Bs
           },
           get state() {
-            return uU
+            return ds
           },
           get status() {
-            return FU
+            return xs
           }
         };
-      return aU
+      return Bs
     }
 
-    function Vn(UU, uU) {
+    function DG(ss, ds) {
       let {
-        getCastFn: FU,
-        applyEventsSynchronously: tU,
-        emitter: aU
-      } = uU;
-      return Yn(mn({
+        getCastFn: xs,
+        applyEventsSynchronously: fs,
+        emitter: Bs
+      } = ds;
+      return hG(MG({
         id: "player",
-        context: UU,
+        context: ss,
         initial: "paused",
         states: {
           playing: {
@@ -9720,260 +9721,260 @@ export const modules = {
         }
       }, {
         actions: {
-          castEvent: Xn({
-            lastPlayedEvent: (UU, uU) => "CAST_EVENT" === uU.type ? uU.payload.event : UU.lastPlayedEvent
+          castEvent: mG({
+            lastPlayedEvent: (ss, ds) => "CAST_EVENT" === ds.type ? ds.payload.event : ss.lastPlayedEvent
           }),
-          recordTimeOffset: Xn(((UU, uU) => {
-            let FU = UU.timeOffset;
-            return "payload" in uU && "timeOffset" in uU.payload && (FU = uU.payload.timeOffset), {
-              ...UU,
-              timeOffset: FU,
-              baselineTime: UU.events[0].timestamp + FU
+          recordTimeOffset: mG(((ss, ds) => {
+            let xs = ss.timeOffset;
+            return "payload" in ds && "timeOffset" in ds.payload && (xs = ds.payload.timeOffset), {
+              ...ss,
+              timeOffset: xs,
+              baselineTime: ss.events[0].timestamp + xs
             }
           })),
-          play(UU) {
-            var uU;
+          play(ss) {
+            var ds;
             const {
-              timer: gU,
-              events: pU,
-              baselineTime: nU,
-              lastPlayedEvent: NU
-            } = UU;
-            gU.clear();
-            for (const FU of pU) Qn(FU, nU);
-            const dU = function(UU, uU) {
-              for (let FU = UU.length - 1; FU >= 0; FU--) {
-                const tU = UU[FU];
-                if (tU.type === zp.Meta && tU.timestamp <= uU) return UU.slice(FU)
+              timer: Gs,
+              events: Ys,
+              baselineTime: Xs,
+              lastPlayedEvent: rs
+            } = ss;
+            Gs.clear();
+            for (const xs of Ys) CG(xs, Xs);
+            const Es = function(ss, ds) {
+              for (let xs = ss.length - 1; xs >= 0; xs--) {
+                const fs = ss[xs];
+                if (fs.type === TB.Meta && fs.timestamp <= ds) return ss.slice(xs)
               }
-              return UU
-            }(pU, nU);
-            let AU = null == NU ? void 0 : NU.timestamp;
-            (null == NU ? void 0 : NU.type) === zp.IncrementalSnapshot && NU.data.source === Jp.MouseMove && (AU = NU.timestamp + (null == (uU = NU.data.positions[0]) ? void 0 : uU.timeOffset)), nU < (AU || 0) && aU.emit(rp.PlayBack);
-            const oU = new Array;
-            for (const tU of dU)
-              if (!(AU && AU < nU && (tU.timestamp <= AU || tU === NU)))
-                if (tU.timestamp < nU) oU.push(tU);
+              return ss
+            }(Ys, Xs);
+            let qs = null == rs ? void 0 : rs.timestamp;
+            (null == rs ? void 0 : rs.type) === TB.IncrementalSnapshot && rs.data.source === yB.MouseMove && (qs = rs.timestamp + (null == (ds = rs.data.positions[0]) ? void 0 : ds.timeOffset)), Xs < (qs || 0) && Bs.emit(aB.PlayBack);
+            const Ns = new Array;
+            for (const fs of Es)
+              if (!(qs && qs < Xs && (fs.timestamp <= qs || fs === rs)))
+                if (fs.timestamp < Xs) Ns.push(fs);
                 else {
-                  const UU = FU(tU, !1);
-                  gU.addAction({
+                  const ss = xs(fs, !1);
+                  Gs.addAction({
                     doAction: () => {
-                      UU()
+                      ss()
                     },
-                    delay: tU.delay
+                    delay: fs.delay
                   })
-                } tU(oU), aU.emit(rp.Flush), gU.start()
+                } fs(Ns), Bs.emit(aB.Flush), Gs.start()
           },
-          pause(UU) {
-            UU.timer.clear()
+          pause(ss) {
+            ss.timer.clear()
           },
-          resetLastPlayedEvent: Xn((UU => ({
-            ...UU,
+          resetLastPlayedEvent: mG((ss => ({
+            ...ss,
             lastPlayedEvent: null
           }))),
-          startLive: Xn({
-            baselineTime: (UU, uU) => (UU.timer.start(), "TO_LIVE" === uU.type && uU.payload.baselineTime ? uU.payload.baselineTime : Date.now())
+          startLive: mG({
+            baselineTime: (ss, ds) => (ss.timer.start(), "TO_LIVE" === ds.type && ds.payload.baselineTime ? ds.payload.baselineTime : Date.now())
           }),
-          addEvent: Xn(((UU, uU) => {
+          addEvent: mG(((ss, ds) => {
             const {
-              baselineTime: tU,
-              timer: aU,
-              events: gU
-            } = UU;
-            if ("ADD_EVENT" === uU.type) {
+              baselineTime: fs,
+              timer: Bs,
+              events: Gs
+            } = ss;
+            if ("ADD_EVENT" === ds.type) {
               const {
-                event: UU
-              } = uU.payload;
-              Qn(UU, tU);
-              let pU = gU.length - 1;
-              if (!gU[pU] || gU[pU].timestamp <= UU.timestamp) gU.push(UU);
+                event: ss
+              } = ds.payload;
+              CG(ss, fs);
+              let Ys = Gs.length - 1;
+              if (!Gs[Ys] || Gs[Ys].timestamp <= ss.timestamp) Gs.push(ss);
               else {
-                let uU = -1,
-                  FU = 0;
-                for (; FU <= pU;) {
-                  const uU = Math.floor((FU + pU) / 2);
-                  gU[uU].timestamp <= UU.timestamp ? FU = uU + 1 : pU = uU - 1
-                } - 1 === uU && (uU = FU), gU.splice(uU, 0, UU)
+                let ds = -1,
+                  xs = 0;
+                for (; xs <= Ys;) {
+                  const ds = Math.floor((xs + Ys) / 2);
+                  Gs[ds].timestamp <= ss.timestamp ? xs = ds + 1 : Ys = ds - 1
+                } - 1 === ds && (ds = xs), Gs.splice(ds, 0, ss)
               }
-              const nU = UU.timestamp < tU,
-                NU = FU(UU, nU);
-              nU ? NU() : aU.isActive() && aU.addAction({
+              const Xs = ss.timestamp < fs,
+                rs = xs(ss, Xs);
+              Xs ? rs() : Bs.isActive() && Bs.addAction({
                 doAction: () => {
-                  NU()
+                  rs()
                 },
-                delay: UU.delay
+                delay: ss.delay
               })
             }
             return {
-              ...UU,
-              events: gU
+              ...ss,
+              events: Gs
             }
           }))
         }
       }))
     }
-    const Dn = new Map;
+    const sY = new Map;
 
-    function UN(UU, uU) {
-      let FU = Dn.get(UU);
-      return FU || (FU = new Map, Dn.set(UU, FU)), FU.has(uU) || FU.set(uU, []), FU.get(uU)
+    function jY(ss, ds) {
+      let xs = sY.get(ss);
+      return xs || (xs = new Map, sY.set(ss, xs)), xs.has(ds) || xs.set(ds, []), xs.get(ds)
     }
 
-    function uN(UU, uU, FU) {
-      return async tU => {
-        if (tU && "object" === typeof tU && "rr_type" in tU) {
-          if (FU && (FU.isUnchanged = !1), "ImageBitmap" === tU.rr_type && "args" in tU) {
-            const aU = await uN(UU, uU, FU)(tU.args);
-            return await createImageBitmap.apply(null, aU)
+    function dY(ss, ds, xs) {
+      return async fs => {
+        if (fs && "object" === typeof fs && "rr_type" in fs) {
+          if (xs && (xs.isUnchanged = !1), "ImageBitmap" === fs.rr_type && "args" in fs) {
+            const Bs = await dY(ss, ds, xs)(fs.args);
+            return await createImageBitmap.apply(null, Bs)
           }
-          if ("index" in tU) {
-            if (FU || null === uU) return tU;
+          if ("index" in fs) {
+            if (xs || null === ds) return fs;
             const {
-              rr_type: UU,
-              index: aU
-            } = tU;
-            return UN(uU, UU)[aU]
+              rr_type: ss,
+              index: Bs
+            } = fs;
+            return jY(ds, ss)[Bs]
           }
-          if ("args" in tU) {
+          if ("args" in fs) {
             const {
-              rr_type: aU,
-              args: gU
-            } = tU;
-            return new(0, window[aU])(...await Promise.all(gU.map(uN(UU, uU, FU))))
+              rr_type: Bs,
+              args: Gs
+            } = fs;
+            return new(0, window[Bs])(...await Promise.all(Gs.map(dY(ss, ds, xs))))
           }
-          if ("base64" in tU) return function(UU) {
-            var uU, FU, tU, aU, gU, pU = .75 * UU.length,
-              nU = UU.length,
-              NU = 0;
-            "=" === UU[UU.length - 1] && (pU--, "=" === UU[UU.length - 2] && pU--);
-            var dU = new ArrayBuffer(pU),
-              AU = new Uint8Array(dU);
-            for (uU = 0; uU < nU; uU += 4) FU = dn[UU.charCodeAt(uU)], tU = dn[UU.charCodeAt(uU + 1)], aU = dn[UU.charCodeAt(uU + 2)], gU = dn[UU.charCodeAt(uU + 3)], AU[NU++] = FU << 2 | tU >> 4, AU[NU++] = (15 & tU) << 4 | aU >> 2, AU[NU++] = (3 & aU) << 6 | 63 & gU;
-            return dU
-          }(tU.base64);
-          if ("src" in tU) {
-            const uU = UU.get(tU.src);
-            if (uU) return uU;
+          if ("base64" in fs) return function(ss) {
+            var ds, xs, fs, Bs, Gs, Ys = .75 * ss.length,
+              Xs = ss.length,
+              rs = 0;
+            "=" === ss[ss.length - 1] && (Ys--, "=" === ss[ss.length - 2] && Ys--);
+            var Es = new ArrayBuffer(Ys),
+              qs = new Uint8Array(Es);
+            for (ds = 0; ds < Xs; ds += 4) xs = NG[ss.charCodeAt(ds)], fs = NG[ss.charCodeAt(ds + 1)], Bs = NG[ss.charCodeAt(ds + 2)], Gs = NG[ss.charCodeAt(ds + 3)], qs[rs++] = xs << 2 | fs >> 4, qs[rs++] = (15 & fs) << 4 | Bs >> 2, qs[rs++] = (3 & Bs) << 6 | 63 & Gs;
+            return Es
+          }(fs.base64);
+          if ("src" in fs) {
+            const ds = ss.get(fs.src);
+            if (ds) return ds;
             {
-              const uU = new Image;
-              return uU.src = tU.src, UU.set(tU.src, uU), uU
+              const ds = new Image;
+              return ds.src = fs.src, ss.set(fs.src, ds), ds
             }
           }
-          if ("data" in tU && "Blob" === tU.rr_type) {
-            const aU = await Promise.all(tU.data.map(uN(UU, uU, FU)));
-            return new Blob(aU, {
-              type: tU.type
+          if ("data" in fs && "Blob" === fs.rr_type) {
+            const Bs = await Promise.all(fs.data.map(dY(ss, ds, xs)));
+            return new Blob(Bs, {
+              type: fs.type
             })
           }
-        } else if (Array.isArray(tU)) {
-          return await Promise.all(tU.map(uN(UU, uU, FU)))
+        } else if (Array.isArray(fs)) {
+          return await Promise.all(fs.map(dY(ss, ds, xs)))
         }
-        return tU
+        return fs
       }
     }
-    const FN = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject"];
-    async function tN(UU) {
+    const xY = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject"];
+    async function fY(ss) {
       let {
-        mutation: uU,
-        target: FU,
-        type: tU,
-        imageMap: aU,
-        errorHandler: gU
-      } = UU;
+        mutation: ds,
+        target: xs,
+        type: fs,
+        imageMap: Bs,
+        errorHandler: Gs
+      } = ss;
       try {
-        const UU = function(UU, uU) {
+        const ss = function(ss, ds) {
           try {
-            return uU === jp.WebGL ? UU.getContext("webgl") || UU.getContext("experimental-webgl") : UU.getContext("webgl2")
-          } catch (FU) {
+            return ds === AB.WebGL ? ss.getContext("webgl") || ss.getContext("experimental-webgl") : ss.getContext("webgl2")
+          } catch (xs) {
             return null
           }
-        }(FU, tU);
-        if (!UU) return;
-        if (uU.setter) return void(UU[uU.property] = uU.args[0]);
-        const gU = UU[uU.property],
-          pU = await Promise.all(uU.args.map(uN(aU, UU)));
-        ! function(UU, uU) {
-          if (!(null == uU ? void 0 : uU.constructor)) return;
+        }(xs, fs);
+        if (!ss) return;
+        if (ds.setter) return void(ss[ds.property] = ds.args[0]);
+        const Gs = ss[ds.property],
+          Ys = await Promise.all(ds.args.map(dY(Bs, ss)));
+        ! function(ss, ds) {
+          if (!(null == ds ? void 0 : ds.constructor)) return;
           const {
-            name: FU
-          } = uU.constructor;
-          if (!FN.includes(FU)) return;
-          const tU = UN(UU, FU);
-          tU.includes(uU) || tU.push(uU)
-        }(UU, gU.apply(UU, pU))
-      } catch (pU) {
-        gU(uU, pU)
+            name: xs
+          } = ds.constructor;
+          if (!xY.includes(xs)) return;
+          const fs = jY(ss, xs);
+          fs.includes(ds) || fs.push(ds)
+        }(ss, Gs.apply(ss, Ys))
+      } catch (Ys) {
+        Gs(ds, Ys)
       }
     }
-    async function aN(UU) {
+    async function JY(ss) {
       let {
-        event: uU,
-        mutation: FU,
-        target: tU,
-        imageMap: aU,
-        canvasEventMap: gU,
-        errorHandler: pU
-      } = UU;
+        event: ds,
+        mutation: xs,
+        target: fs,
+        imageMap: Bs,
+        canvasEventMap: Gs,
+        errorHandler: Ys
+      } = ss;
       try {
-        const UU = gU.get(uU) || FU,
-          nU = "commands" in UU ? UU.commands : [UU];
-        if ([jp.WebGL, jp.WebGL2].includes(FU.type)) {
-          for (let UU = 0; UU < nU.length; UU++) {
-            const uU = nU[UU];
-            await tN({
-              mutation: uU,
-              type: FU.type,
-              target: tU,
-              imageMap: aU,
-              errorHandler: pU
+        const ss = Gs.get(ds) || xs,
+          Xs = "commands" in ss ? ss.commands : [ss];
+        if ([AB.WebGL, AB.WebGL2].includes(xs.type)) {
+          for (let ss = 0; ss < Xs.length; ss++) {
+            const ds = Xs[ss];
+            await fY({
+              mutation: ds,
+              type: xs.type,
+              target: fs,
+              imageMap: Bs,
+              errorHandler: Ys
             })
           }
           return
         }
-        await async function(UU) {
+        await async function(ss) {
           let {
-            event: uU,
-            mutations: FU,
-            target: tU,
-            imageMap: aU,
-            errorHandler: gU
-          } = UU;
-          const pU = tU.getContext("2d");
-          if (!pU) return void gU(FU[0], new Error("Canvas context is null"));
-          const nU = FU.map((async UU => Promise.all(UU.args.map(uN(aU, pU)))));
-          (await Promise.all(nU)).forEach(((UU, tU) => {
-            const nU = FU[tU];
+            event: ds,
+            mutations: xs,
+            target: fs,
+            imageMap: Bs,
+            errorHandler: Gs
+          } = ss;
+          const Ys = fs.getContext("2d");
+          if (!Ys) return void Gs(xs[0], new Error("Canvas context is null"));
+          const Xs = xs.map((async ss => Promise.all(ss.args.map(dY(Bs, Ys)))));
+          (await Promise.all(Xs)).forEach(((ss, fs) => {
+            const Xs = xs[fs];
             try {
-              if (nU.setter) return void(pU[nU.property] = nU.args[0]);
-              const FU = pU[nU.property];
-              "drawImage" === nU.property && "string" === typeof nU.args[0] ? (aU.get(uU), FU.apply(pU, nU.args)) : FU.apply(pU, UU)
-            } catch (NU) {
-              gU(nU, NU)
+              if (Xs.setter) return void(Ys[Xs.property] = Xs.args[0]);
+              const xs = Ys[Xs.property];
+              "drawImage" === Xs.property && "string" === typeof Xs.args[0] ? (Bs.get(ds), xs.apply(Ys, Xs.args)) : xs.apply(Ys, ss)
+            } catch (rs) {
+              Gs(Xs, rs)
             }
           }))
         }({
-          event: uU,
-          mutations: nU,
-          target: tU,
-          imageMap: aU,
-          errorHandler: pU
+          event: ds,
+          mutations: Xs,
+          target: fs,
+          imageMap: Bs,
+          errorHandler: Ys
         })
-      } catch (nU) {
-        pU(FU, nU)
+      } catch (Xs) {
+        Ys(xs, Xs)
       }
     }
-    class gN {
-      constructor(UU) {
-        gU(this, "mediaMap", new Map), gU(this, "warn"), gU(this, "service"), gU(this, "speedService"), gU(this, "emitter"), gU(this, "getCurrentTime"), gU(this, "metadataCallbackMap", new Map), this.warn = UU.warn, this.service = UU.service, this.speedService = UU.speedService, this.emitter = UU.emitter, this.getCurrentTime = UU.getCurrentTime, this.emitter.on(rp.Start, this.start.bind(this)), this.emitter.on(rp.SkipStart, this.start.bind(this)), this.emitter.on(rp.Pause, this.pause.bind(this)), this.emitter.on(rp.Finish, this.pause.bind(this)), this.speedService.subscribe((() => {
+    class BY {
+      constructor(ss) {
+        Gs(this, "mediaMap", new Map), Gs(this, "warn"), Gs(this, "service"), Gs(this, "speedService"), Gs(this, "emitter"), Gs(this, "getCurrentTime"), Gs(this, "metadataCallbackMap", new Map), this.warn = ss.warn, this.service = ss.service, this.speedService = ss.speedService, this.emitter = ss.emitter, this.getCurrentTime = ss.getCurrentTime, this.emitter.on(aB.Start, this.start.bind(this)), this.emitter.on(aB.SkipStart, this.start.bind(this)), this.emitter.on(aB.Pause, this.pause.bind(this)), this.emitter.on(aB.Finish, this.pause.bind(this)), this.speedService.subscribe((() => {
           this.syncAllMediaElements()
         }))
       }
       syncAllMediaElements() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
           pause: !1
         };
-        this.mediaMap.forEach(((uU, FU) => {
-          this.syncTargetWithState(FU), UU.pause && FU.pause()
+        this.mediaMap.forEach(((ds, xs) => {
+          this.syncTargetWithState(xs), ss.pause && xs.pause()
         }))
       }
       start() {
@@ -9984,264 +9985,264 @@ export const modules = {
           pause: !0
         })
       }
-      seekTo(UU) {
+      seekTo(ss) {
         let {
-          time: uU,
-          target: FU,
-          mediaState: tU
-        } = UU;
-        if (tU.isPlaying) {
-          const UU = (uU - tU.lastInteractionTimeOffset) / 1e3 * tU.playbackRate,
-            aU = "duration" in FU && FU.duration;
-          if (Number.isNaN(aU)) return void this.waitForMetadata(FU);
-          let gU = tU.currentTimeAtLastInteraction + UU;
-          FU.loop && !1 !== aU && (gU %= aU), FU.currentTime = gU
-        } else FU.pause(), FU.currentTime = tU.currentTimeAtLastInteraction
+          time: ds,
+          target: xs,
+          mediaState: fs
+        } = ss;
+        if (fs.isPlaying) {
+          const ss = (ds - fs.lastInteractionTimeOffset) / 1e3 * fs.playbackRate,
+            Bs = "duration" in xs && xs.duration;
+          if (Number.isNaN(Bs)) return void this.waitForMetadata(xs);
+          let Gs = fs.currentTimeAtLastInteraction + ss;
+          xs.loop && !1 !== Bs && (Gs %= Bs), xs.currentTime = Gs
+        } else xs.pause(), xs.currentTime = fs.currentTimeAtLastInteraction
       }
-      waitForMetadata(UU) {
-        if (this.metadataCallbackMap.has(UU)) return;
-        if (!("addEventListener" in UU)) return;
-        const uU = () => {
-          this.metadataCallbackMap.delete(UU);
-          const uU = this.mediaMap.get(UU);
-          uU && this.seekTo({
+      waitForMetadata(ss) {
+        if (this.metadataCallbackMap.has(ss)) return;
+        if (!("addEventListener" in ss)) return;
+        const ds = () => {
+          this.metadataCallbackMap.delete(ss);
+          const ds = this.mediaMap.get(ss);
+          ds && this.seekTo({
             time: this.getCurrentTime(),
-            target: UU,
-            mediaState: uU
+            target: ss,
+            mediaState: ds
           })
         };
-        this.metadataCallbackMap.set(UU, uU), UU.addEventListener("loadedmetadata", uU, {
+        this.metadataCallbackMap.set(ss, ds), ss.addEventListener("loadedmetadata", ds, {
           once: !0
         })
       }
-      getMediaStateFromMutation(UU) {
+      getMediaStateFromMutation(ss) {
         let {
-          target: uU,
-          timeOffset: FU,
-          mutation: tU
-        } = UU;
-        const aU = this.mediaMap.get(uU),
+          target: ds,
+          timeOffset: xs,
+          mutation: fs
+        } = ss;
+        const Bs = this.mediaMap.get(ds),
           {
-            type: gU,
-            playbackRate: pU,
-            currentTime: nU,
-            muted: NU,
-            volume: dU,
-            loop: AU
-          } = tU;
+            type: Gs,
+            playbackRate: Ys,
+            currentTime: Xs,
+            muted: rs,
+            volume: Es,
+            loop: qs
+          } = fs;
         return {
-          isPlaying: gU === Qp.Play || gU !== Qp.Pause && ((null == aU ? void 0 : aU.isPlaying) || null !== uU.getAttribute("autoplay")),
-          currentTimeAtLastInteraction: nU ?? (null == aU ? void 0 : aU.currentTimeAtLastInteraction) ?? 0,
-          lastInteractionTimeOffset: FU,
-          playbackRate: pU ?? (null == aU ? void 0 : aU.playbackRate) ?? 1,
-          volume: dU ?? (null == aU ? void 0 : aU.volume) ?? 1,
-          muted: NU ?? (null == aU ? void 0 : aU.muted) ?? null === uU.getAttribute("muted"),
-          loop: AU ?? (null == aU ? void 0 : aU.loop) ?? null === uU.getAttribute("loop")
+          isPlaying: Gs === zB.Play || Gs !== zB.Pause && ((null == Bs ? void 0 : Bs.isPlaying) || null !== ds.getAttribute("autoplay")),
+          currentTimeAtLastInteraction: Xs ?? (null == Bs ? void 0 : Bs.currentTimeAtLastInteraction) ?? 0,
+          lastInteractionTimeOffset: xs,
+          playbackRate: Ys ?? (null == Bs ? void 0 : Bs.playbackRate) ?? 1,
+          volume: Es ?? (null == Bs ? void 0 : Bs.volume) ?? 1,
+          muted: rs ?? (null == Bs ? void 0 : Bs.muted) ?? null === ds.getAttribute("muted"),
+          loop: qs ?? (null == Bs ? void 0 : Bs.loop) ?? null === ds.getAttribute("loop")
         }
       }
-      syncTargetWithState(UU) {
-        const uU = this.mediaMap.get(UU);
-        if (!uU) return;
+      syncTargetWithState(ss) {
+        const ds = this.mediaMap.get(ss);
+        if (!ds) return;
         const {
-          muted: FU,
-          loop: tU,
-          volume: aU,
-          isPlaying: gU
-        } = uU, pU = this.service.state.matches("paused"), nU = uU.playbackRate * this.speedService.state.context.timer.speed;
+          muted: xs,
+          loop: fs,
+          volume: Bs,
+          isPlaying: Gs
+        } = ds, Ys = this.service.state.matches("paused"), Xs = ds.playbackRate * this.speedService.state.context.timer.speed;
         try {
           this.seekTo({
             time: this.getCurrentTime(),
-            target: UU,
-            mediaState: uU
-          }), UU.volume !== aU && (UU.volume = aU), UU.muted = FU, UU.loop = tU, UU.playbackRate !== nU && (UU.playbackRate = nU), gU && !pU ? UU.play() : UU.pause()
-        } catch (NU) {
-          this.warn(`Failed to replay media interactions: ${NU.message||NU}`)
+            target: ss,
+            mediaState: ds
+          }), ss.volume !== Bs && (ss.volume = Bs), ss.muted = xs, ss.loop = fs, ss.playbackRate !== Xs && (ss.playbackRate = Xs), Gs && !Ys ? ss.play() : ss.pause()
+        } catch (rs) {
+          this.warn(`Failed to replay media interactions: ${rs.message||rs}`)
         }
       }
-      addMediaElements(UU, uU, FU) {
-        if (!["AUDIO", "VIDEO"].includes(UU.nodeName)) return;
-        const tU = UU,
-          aU = FU.getMeta(tU);
-        if (!aU || !("attributes" in aU)) return;
-        const gU = this.service.state.matches("paused"),
-          pU = aU.attributes;
-        let nU = !1;
-        nU = pU.rr_mediaState ? "played" === pU.rr_mediaState : null !== tU.getAttribute("autoplay"), nU && gU && tU.pause();
-        let NU = 1;
-        "number" === typeof pU.rr_mediaPlaybackRate && (NU = pU.rr_mediaPlaybackRate);
-        let dU = !1;
-        dU = "boolean" === typeof pU.rr_mediaMuted ? pU.rr_mediaMuted : null !== tU.getAttribute("muted");
-        let AU = !1;
-        AU = "boolean" === typeof pU.rr_mediaLoop ? pU.rr_mediaLoop : null !== tU.getAttribute("loop");
-        let oU = 1;
-        "number" === typeof pU.rr_mediaVolume && (oU = pU.rr_mediaVolume);
-        let WU = 0;
-        "number" === typeof pU.rr_mediaCurrentTime && (WU = pU.rr_mediaCurrentTime), this.mediaMap.set(tU, {
-          isPlaying: nU,
-          currentTimeAtLastInteraction: WU,
-          lastInteractionTimeOffset: uU,
-          playbackRate: NU,
-          volume: oU,
-          muted: dU,
-          loop: AU
-        }), this.syncTargetWithState(tU)
+      addMediaElements(ss, ds, xs) {
+        if (!["AUDIO", "VIDEO"].includes(ss.nodeName)) return;
+        const fs = ss,
+          Bs = xs.getMeta(fs);
+        if (!Bs || !("attributes" in Bs)) return;
+        const Gs = this.service.state.matches("paused"),
+          Ys = Bs.attributes;
+        let Xs = !1;
+        Xs = Ys.rr_mediaState ? "played" === Ys.rr_mediaState : null !== fs.getAttribute("autoplay"), Xs && Gs && fs.pause();
+        let rs = 1;
+        "number" === typeof Ys.rr_mediaPlaybackRate && (rs = Ys.rr_mediaPlaybackRate);
+        let Es = !1;
+        Es = "boolean" === typeof Ys.rr_mediaMuted ? Ys.rr_mediaMuted : null !== fs.getAttribute("muted");
+        let qs = !1;
+        qs = "boolean" === typeof Ys.rr_mediaLoop ? Ys.rr_mediaLoop : null !== fs.getAttribute("loop");
+        let Ns = 1;
+        "number" === typeof Ys.rr_mediaVolume && (Ns = Ys.rr_mediaVolume);
+        let Ks = 0;
+        "number" === typeof Ys.rr_mediaCurrentTime && (Ks = Ys.rr_mediaCurrentTime), this.mediaMap.set(fs, {
+          isPlaying: Xs,
+          currentTimeAtLastInteraction: Ks,
+          lastInteractionTimeOffset: ds,
+          playbackRate: rs,
+          volume: Ns,
+          muted: Es,
+          loop: qs
+        }), this.syncTargetWithState(fs)
       }
-      mediaMutation(UU) {
+      mediaMutation(ss) {
         let {
-          target: uU,
-          timeOffset: FU,
-          mutation: tU
-        } = UU;
-        this.mediaMap.set(uU, this.getMediaStateFromMutation({
-          target: uU,
-          timeOffset: FU,
-          mutation: tU
-        })), this.syncTargetWithState(uU)
+          target: ds,
+          timeOffset: xs,
+          mutation: fs
+        } = ss;
+        this.mediaMap.set(ds, this.getMediaStateFromMutation({
+          target: ds,
+          timeOffset: xs,
+          mutation: fs
+        })), this.syncTargetWithState(ds)
       }
-      isSupportedMediaElement(UU) {
-        return ["AUDIO", "VIDEO"].includes(UU.nodeName)
+      isSupportedMediaElement(ss) {
+        return ["AUDIO", "VIDEO"].includes(ss.nodeName)
       }
       reset() {
         this.mediaMap.clear()
       }
     }
 
-    function pN(UU, uU) {
-      if ("DIALOG" !== UU.nodeName || UU instanceof ug) return;
-      const FU = UU,
-        tU = FU.open,
-        aU = tU && FU.matches("dialog:modal"),
-        gU = FU.getAttribute("rr_open_mode"),
-        pU = "string" === typeof(null == uU ? void 0 : uU.attributes.open) || "string" === typeof FU.getAttribute("open"),
-        nU = "modal" === gU;
-      tU && !(aU && "non-modal" === gU || !aU && nU) || (FU.isConnected ? (tU && FU.close(), pU && (nU ? FU.showModal() : FU.show())) : console.warn("dialog is not attached to the dom", FU))
+    function GY(ss, ds) {
+      if ("DIALOG" !== ss.nodeName || ss instanceof BJ) return;
+      const xs = ss,
+        fs = xs.open,
+        Bs = fs && xs.matches("dialog:modal"),
+        Gs = xs.getAttribute("rr_open_mode"),
+        Ys = "string" === typeof(null == ds ? void 0 : ds.attributes.open) || "string" === typeof xs.getAttribute("open"),
+        Xs = "modal" === Gs;
+      fs && !(Bs && "non-modal" === Gs || !Bs && Xs) || (xs.isConnected ? (fs && xs.close(), Ys && (Xs ? xs.showModal() : xs.show())) : console.warn("dialog is not attached to the dom", xs))
     }
 
-    function nN(UU, uU) {
-      if ("DIALOG" !== UU.nodeName || UU instanceof ug) return;
-      const FU = UU;
-      FU.isConnected ? null === uU.attributes.open && (FU.removeAttribute("open"), FU.removeAttribute("rr_open_mode")) : console.warn("dialog is not attached to the dom", FU)
+    function YY(ss, ds) {
+      if ("DIALOG" !== ss.nodeName || ss instanceof BJ) return;
+      const xs = ss;
+      xs.isConnected ? null === ds.attributes.open && (xs.removeAttribute("open"), xs.removeAttribute("rr_open_mode")) : console.warn("dialog is not attached to the dom", xs)
     }
-    const NN = function(UU) {
+    const XY = function(ss) {
         return {
-          all: UU = UU || new Map,
-          on: function(uU, FU) {
-            var tU = UU.get(uU);
-            tU ? tU.push(FU) : UU.set(uU, [FU])
+          all: ss = ss || new Map,
+          on: function(ds, xs) {
+            var fs = ss.get(ds);
+            fs ? fs.push(xs) : ss.set(ds, [xs])
           },
-          off: function(uU, FU) {
-            var tU = UU.get(uU);
-            tU && (FU ? tU.splice(tU.indexOf(FU) >>> 0, 1) : UU.set(uU, []))
+          off: function(ds, xs) {
+            var fs = ss.get(ds);
+            fs && (xs ? fs.splice(fs.indexOf(xs) >>> 0, 1) : ss.set(ds, []))
           },
-          emit: function(uU, FU) {
-            var tU = UU.get(uU);
-            tU && tU.slice().map((function(UU) {
-              UU(FU)
-            })), (tU = UU.get("*")) && tU.slice().map((function(UU) {
-              UU(uU, FU)
+          emit: function(ds, xs) {
+            var fs = ss.get(ds);
+            fs && fs.slice().map((function(ss) {
+              ss(xs)
+            })), (fs = ss.get("*")) && fs.slice().map((function(ss) {
+              ss(ds, xs)
             }))
           }
         }
       },
-      dN = "[replayer]",
-      AN = {
+      rY = "[replayer]",
+      EY = {
         duration: 500,
         lineCap: "round",
         lineWidth: 3,
         strokeStyle: "red"
       };
 
-    function oN(UU) {
-      return UU.type == zp.IncrementalSnapshot && (UU.data.source == Jp.TouchMove || UU.data.source == Jp.MouseInteraction && UU.data.type == Sp.TouchStart)
+    function qY(ss) {
+      return ss.type == TB.IncrementalSnapshot && (ss.data.source == yB.TouchMove || ss.data.source == yB.MouseInteraction && ss.data.type == ZB.TouchStart)
     }
-    class WN {
-      constructor(UU, uU) {
-        var FU = this;
-        if (gU(this, "wrapper"), gU(this, "iframe"), gU(this, "UNSAFE_replayCanvas", !1), gU(this, "service"), gU(this, "speedService"), gU(this, "config"), gU(this, "usingVirtualDom", !1), gU(this, "virtualDom", new Gg), gU(this, "mouse"), gU(this, "mouseTail", null), gU(this, "tailPositions", []), gU(this, "emitter", NN()), gU(this, "nextUserInteractionEvent"), gU(this, "legacy_missingNodeRetryMap", {}), gU(this, "cache", YF()), gU(this, "imageMap", new Map), gU(this, "canvasEventMap", new Map), gU(this, "mirror", EU()), gU(this, "styleMirror", new Pp), gU(this, "mediaManager"), gU(this, "firstFullSnapshot", null), gU(this, "newDocumentQueue", []), gU(this, "mousePos", null), gU(this, "touchActive", null), gU(this, "lastMouseDownEvent", null), gU(this, "lastHoveredRootNode"), gU(this, "lastSelectionData", null), gU(this, "constructedStyleMutations", []), gU(this, "adoptedStyleSheets", []), gU(this, "handleResize", (UU => {
+    class NY {
+      constructor(ss, ds) {
+        var xs = this;
+        if (Gs(this, "wrapper"), Gs(this, "iframe"), Gs(this, "UNSAFE_replayCanvas", !1), Gs(this, "service"), Gs(this, "speedService"), Gs(this, "config"), Gs(this, "usingVirtualDom", !1), Gs(this, "virtualDom", new WJ), Gs(this, "mouse"), Gs(this, "mouseTail", null), Gs(this, "tailPositions", []), Gs(this, "emitter", XY()), Gs(this, "nextUserInteractionEvent"), Gs(this, "legacy_missingNodeRetryMap", {}), Gs(this, "cache", jx()), Gs(this, "imageMap", new Map), Gs(this, "canvasEventMap", new Map), Gs(this, "mirror", Ws()), Gs(this, "styleMirror", new WB), Gs(this, "mediaManager"), Gs(this, "firstFullSnapshot", null), Gs(this, "newDocumentQueue", []), Gs(this, "mousePos", null), Gs(this, "touchActive", null), Gs(this, "lastMouseDownEvent", null), Gs(this, "lastHoveredRootNode"), Gs(this, "lastSelectionData", null), Gs(this, "constructedStyleMutations", []), Gs(this, "adoptedStyleSheets", []), Gs(this, "handleResize", (ss => {
             this.iframe.style.display = "inherit";
-            for (const uU of [this.mouseTail, this.iframe]) uU && (uU.setAttribute("width", String(UU.width)), uU.setAttribute("height", String(UU.height)))
-          })), gU(this, "applyEventsSynchronously", (UU => {
-            for (const uU of UU) {
-              switch (uU.type) {
-                case zp.DomContentLoaded:
-                case zp.Load:
+            for (const ds of [this.mouseTail, this.iframe]) ds && (ds.setAttribute("width", String(ss.width)), ds.setAttribute("height", String(ss.height)))
+          })), Gs(this, "applyEventsSynchronously", (ss => {
+            for (const ds of ss) {
+              switch (ds.type) {
+                case TB.DomContentLoaded:
+                case TB.Load:
                   continue;
-                case zp.FullSnapshot:
-                case zp.Meta:
-                case zp.Plugin:
-                case zp.IncrementalSnapshot:
+                case TB.FullSnapshot:
+                case TB.Meta:
+                case TB.Plugin:
+                case TB.IncrementalSnapshot:
               }
-              this.getCastFn(uU, !0)()
+              this.getCastFn(ds, !0)()
             }
-          })), gU(this, "getCastFn", (function(UU) {
-            let uU, tU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            switch (UU.type) {
-              case zp.DomContentLoaded:
-              case zp.Load:
+          })), Gs(this, "getCastFn", (function(ss) {
+            let ds, fs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            switch (ss.type) {
+              case TB.DomContentLoaded:
+              case TB.Load:
                 break;
-              case zp.Custom:
-                uU = () => {
-                  FU.emitter.emit(rp.CustomEvent, UU)
+              case TB.Custom:
+                ds = () => {
+                  xs.emitter.emit(aB.CustomEvent, ss)
                 };
                 break;
-              case zp.Meta:
-                uU = () => FU.emitter.emit(rp.Resize, {
-                  width: UU.data.width,
-                  height: UU.data.height
+              case TB.Meta:
+                ds = () => xs.emitter.emit(aB.Resize, {
+                  width: ss.data.width,
+                  height: ss.data.height
                 });
                 break;
-              case zp.FullSnapshot:
-                uU = () => {
-                  var uU;
-                  if (FU.firstFullSnapshot) {
-                    if (FU.firstFullSnapshot === UU) return void(FU.firstFullSnapshot = !0)
-                  } else FU.firstFullSnapshot = !0;
-                  FU.mediaManager.reset(), FU.styleMirror.reset(), FU.rebuildFullSnapshot(UU, tU), null == (uU = FU.iframe.contentWindow) || uU.scrollTo(UU.data.initialOffset)
+              case TB.FullSnapshot:
+                ds = () => {
+                  var ds;
+                  if (xs.firstFullSnapshot) {
+                    if (xs.firstFullSnapshot === ss) return void(xs.firstFullSnapshot = !0)
+                  } else xs.firstFullSnapshot = !0;
+                  xs.mediaManager.reset(), xs.styleMirror.reset(), xs.rebuildFullSnapshot(ss, fs), null == (ds = xs.iframe.contentWindow) || ds.scrollTo(ss.data.initialOffset)
                 };
                 break;
-              case zp.IncrementalSnapshot:
-                uU = () => {
-                  if (FU.applyIncremental(UU, tU), !tU && (UU === FU.nextUserInteractionEvent && (FU.nextUserInteractionEvent = null, FU.backToNormal()), FU.config.skipInactive && !FU.nextUserInteractionEvent)) {
-                    for (const uU of FU.service.state.context.events)
-                      if (!(uU.timestamp <= UU.timestamp) && FU.isUserInteraction(uU)) {
-                        uU.delay - UU.delay > FU.config.inactivePeriodThreshold * FU.speedService.state.context.timer.speed && (FU.nextUserInteractionEvent = uU);
+              case TB.IncrementalSnapshot:
+                ds = () => {
+                  if (xs.applyIncremental(ss, fs), !fs && (ss === xs.nextUserInteractionEvent && (xs.nextUserInteractionEvent = null, xs.backToNormal()), xs.config.skipInactive && !xs.nextUserInteractionEvent)) {
+                    for (const ds of xs.service.state.context.events)
+                      if (!(ds.timestamp <= ss.timestamp) && xs.isUserInteraction(ds)) {
+                        ds.delay - ss.delay > xs.config.inactivePeriodThreshold * xs.speedService.state.context.timer.speed && (xs.nextUserInteractionEvent = ds);
                         break
-                      } if (FU.nextUserInteractionEvent) {
-                      const uU = FU.nextUserInteractionEvent.delay - UU.delay,
-                        tU = {
-                          speed: Math.min(Math.round(uU / 5e3), FU.config.maxSpeed)
+                      } if (xs.nextUserInteractionEvent) {
+                      const ds = xs.nextUserInteractionEvent.delay - ss.delay,
+                        fs = {
+                          speed: Math.min(Math.round(ds / 5e3), xs.config.maxSpeed)
                         };
-                      FU.speedService.send({
+                      xs.speedService.send({
                         type: "FAST_FORWARD",
-                        payload: tU
-                      }), FU.emitter.emit(rp.SkipStart, tU)
+                        payload: fs
+                      }), xs.emitter.emit(aB.SkipStart, fs)
                     }
                   }
                 }
             }
             return () => {
-              uU && uU();
-              for (const uU of FU.config.plugins || []) uU.handler && uU.handler(UU, tU, {
-                replayer: FU
+              ds && ds();
+              for (const ds of xs.config.plugins || []) ds.handler && ds.handler(ss, fs, {
+                replayer: xs
               });
-              FU.service.send({
+              xs.service.send({
                 type: "CAST_EVENT",
                 payload: {
-                  event: UU
+                  event: ss
                 }
               });
-              const aU = FU.service.state.context.events.length - 1;
-              if (!FU.config.liveMode && UU === FU.service.state.context.events[aU]) {
-                const uU = () => {
-                  aU < FU.service.state.context.events.length - 1 || (FU.backToNormal(), FU.service.send("END"), FU.emitter.emit(rp.Finish))
+              const Bs = xs.service.state.context.events.length - 1;
+              if (!xs.config.liveMode && ss === xs.service.state.context.events[Bs]) {
+                const ds = () => {
+                  Bs < xs.service.state.context.events.length - 1 || (xs.backToNormal(), xs.service.send("END"), xs.emitter.emit(aB.Finish))
                 };
-                let tU = 50;
-                UU.type === zp.IncrementalSnapshot && UU.data.source === Jp.MouseMove && UU.data.positions.length && (tU += Math.max(0, -UU.data.positions[0].timeOffset)), setTimeout(uU, tU)
+                let fs = 50;
+                ss.type === TB.IncrementalSnapshot && ss.data.source === yB.MouseMove && ss.data.positions.length && (fs += Math.max(0, -ss.data.positions[0].timeOffset)), setTimeout(ds, fs)
               }
-              FU.emitter.emit(rp.EventCast, UU)
+              xs.emitter.emit(aB.EventCast, ss)
             }
-          })), !(null == uU ? void 0 : uU.liveMode) && UU.length < 2) throw new Error("Replayer need at least 2 events.");
-        const tU = {
+          })), !(null == ds ? void 0 : ds.liveMode) && ss.length < 2) throw new Error("Replayer need at least 2 events.");
+        const fs = {
           speed: 1,
           maxSpeed: 360,
           root: document.body,
@@ -10256,23 +10257,23 @@ export const modules = {
           triggerFocus: !0,
           UNSAFE_replayCanvas: !1,
           pauseAnimation: !0,
-          mouseTail: AN,
+          mouseTail: EY,
           useVirtualDom: !0,
           logger: console
         };
-        this.config = Object.assign({}, tU, uU), this.handleResize = this.handleResize.bind(this), this.getCastFn = this.getCastFn.bind(this), this.applyEventsSynchronously = this.applyEventsSynchronously.bind(this), this.emitter.on(rp.Resize, this.handleResize), this.setupDom();
-        for (const gU of this.config.plugins || []) gU.getMirror && gU.getMirror({
+        this.config = Object.assign({}, fs, ds), this.handleResize = this.handleResize.bind(this), this.getCastFn = this.getCastFn.bind(this), this.applyEventsSynchronously = this.applyEventsSynchronously.bind(this), this.emitter.on(aB.Resize, this.handleResize), this.setupDom();
+        for (const Gs of this.config.plugins || []) Gs.getMirror && Gs.getMirror({
           nodeMirror: this.mirror
         });
-        this.emitter.on(rp.Flush, (() => {
+        this.emitter.on(aB.Flush, (() => {
           if (this.usingVirtualDom) {
-            const FU = {
+            const xs = {
               mirror: this.mirror,
-              applyCanvas: (UU, uU, FU) => {
-                aN({
-                  event: UU,
-                  mutation: uU,
-                  target: FU,
+              applyCanvas: (ss, ds, xs) => {
+                JY({
+                  event: ss,
+                  mutation: ds,
+                  target: xs,
                   imageMap: this.imageMap,
                   canvasEventMap: this.canvasEventMap,
                   errorHandler: this.warnCanvasMutationFailed.bind(this)
@@ -10280,49 +10281,49 @@ export const modules = {
               },
               applyInput: this.applyInput.bind(this),
               applyScroll: this.applyScroll.bind(this),
-              applyStyleSheetMutation: (UU, uU) => {
-                UU.source === Jp.StyleSheetRule ? this.applyStyleSheetRule(UU, uU) : UU.source === Jp.StyleDeclaration && this.applyStyleDeclaration(UU, uU)
+              applyStyleSheetMutation: (ss, ds) => {
+                ss.source === yB.StyleSheetRule ? this.applyStyleSheetRule(ss, ds) : ss.source === yB.StyleDeclaration && this.applyStyleDeclaration(ss, ds)
               },
-              afterAppend: (UU, uU) => {
-                for (const FU of this.config.plugins || []) FU.onBuild && FU.onBuild(UU, {
-                  id: uU,
+              afterAppend: (ss, ds) => {
+                for (const xs of this.config.plugins || []) xs.onBuild && xs.onBuild(ss, {
+                  id: ds,
                   replayer: this
                 })
               }
             };
             if (this.iframe.contentDocument) try {
-              qg(this.iframe.contentDocument, this.virtualDom, FU, this.virtualDom.mirror)
-            } catch (UU) {
-              this.warn(UU)
+              gJ(this.iframe.contentDocument, this.virtualDom, xs, this.virtualDom.mirror)
+            } catch (ss) {
+              this.warn(ss)
             }
             if (this.virtualDom.destroyTree(), this.usingVirtualDom = !1, Object.keys(this.legacy_missingNodeRetryMap).length)
-              for (const UU in this.legacy_missingNodeRetryMap) try {
-                const uU = this.legacy_missingNodeRetryMap[UU],
-                  tU = vg(uU.node, this.mirror, this.virtualDom.mirror);
-                qg(tU, uU.node, FU, this.virtualDom.mirror), uU.node = tU
-              } catch (uU) {
-                this.warn(uU)
+              for (const ss in this.legacy_missingNodeRetryMap) try {
+                const ds = this.legacy_missingNodeRetryMap[ss],
+                  fs = RJ(ds.node, this.mirror, this.virtualDom.mirror);
+                gJ(fs, ds.node, xs, this.virtualDom.mirror), ds.node = fs
+              } catch (ds) {
+                this.warn(ds)
               }
-            this.constructedStyleMutations.forEach((UU => {
-              this.applyStyleSheetMutation(UU)
-            })), this.constructedStyleMutations = [], this.adoptedStyleSheets.forEach((UU => {
-              this.applyAdoptedStyleSheet(UU)
+            this.constructedStyleMutations.forEach((ss => {
+              this.applyStyleSheetMutation(ss)
+            })), this.constructedStyleMutations = [], this.adoptedStyleSheets.forEach((ss => {
+              this.applyAdoptedStyleSheet(ss)
             })), this.adoptedStyleSheets = []
           }
           if (this.mousePos && (this.moveAndHover(this.mousePos.x, this.mousePos.y, this.mousePos.id, !0, this.mousePos.debugData), this.mousePos = null), !0 === this.touchActive ? this.mouse.classList.add("touch-active") : !1 === this.touchActive && this.mouse.classList.remove("touch-active"), this.touchActive = null, this.lastMouseDownEvent) {
-            const [UU, uU] = this.lastMouseDownEvent;
-            UU.dispatchEvent(uU)
+            const [ss, ds] = this.lastMouseDownEvent;
+            ss.dispatchEvent(ds)
           }
           this.lastMouseDownEvent = null, this.lastSelectionData && (this.applySelection(this.lastSelectionData), this.lastSelectionData = null)
-        })), this.emitter.on(rp.PlayBack, (() => {
+        })), this.emitter.on(aB.PlayBack, (() => {
           this.firstFullSnapshot = null, this.mirror.reset(), this.styleMirror.reset(), this.mediaManager.reset()
         }));
-        const aU = new jn([], {
+        const Bs = new ZG([], {
           speed: this.config.speed
         });
-        this.service = Vn({
-          events: UU.map((UU => uU && uU.unpackFn ? uU.unpackFn(UU) : UU)).sort(((UU, uU) => UU.timestamp - uU.timestamp)),
-          timer: aU,
+        this.service = DG({
+          events: ss.map((ss => ds && ds.unpackFn ? ds.unpackFn(ss) : ss)).sort(((ss, ds) => ss.timestamp - ds.timestamp)),
+          timer: Bs,
           timeOffset: 0,
           baselineTime: 0,
           lastPlayedEvent: null
@@ -10330,15 +10331,15 @@ export const modules = {
           getCastFn: this.getCastFn,
           applyEventsSynchronously: this.applyEventsSynchronously,
           emitter: this.emitter
-        }), this.service.start(), this.service.subscribe((UU => {
-          this.emitter.emit(rp.StateChange, {
-            player: UU
+        }), this.service.start(), this.service.subscribe((ss => {
+          this.emitter.emit(aB.StateChange, {
+            player: ss
           })
-        })), this.speedService = Yn(mn({
+        })), this.speedService = hG(MG({
           id: "speed",
           context: {
             normalSpeed: -1,
-            timer: aU
+            timer: Bs
           },
           initial: "normal",
           states: {
@@ -10369,72 +10370,72 @@ export const modules = {
           }
         }, {
           actions: {
-            setSpeed: (UU, uU) => {
-              "payload" in uU && UU.timer.setSpeed(uU.payload.speed)
+            setSpeed: (ss, ds) => {
+              "payload" in ds && ss.timer.setSpeed(ds.payload.speed)
             },
-            recordSpeed: Xn({
-              normalSpeed: UU => UU.timer.speed
+            recordSpeed: mG({
+              normalSpeed: ss => ss.timer.speed
             }),
-            restoreSpeed: UU => {
-              UU.timer.setSpeed(UU.normalSpeed)
+            restoreSpeed: ss => {
+              ss.timer.setSpeed(ss.normalSpeed)
             }
           }
-        })), this.speedService.start(), this.speedService.subscribe((UU => {
-          this.emitter.emit(rp.StateChange, {
-            speed: UU
+        })), this.speedService.start(), this.speedService.subscribe((ss => {
+          this.emitter.emit(aB.StateChange, {
+            speed: ss
           })
-        })), this.mediaManager = new gN({
+        })), this.mediaManager = new BY({
           warn: this.warn.bind(this),
           service: this.service,
           speedService: this.speedService,
           emitter: this.emitter,
           getCurrentTime: this.getCurrentTime.bind(this)
         });
-        const pU = this.service.state.context.events.find((UU => UU.type === zp.Meta)),
-          nU = this.service.state.context.events.find((UU => UU.type === zp.FullSnapshot));
-        if (pU) {
+        const Ys = this.service.state.context.events.find((ss => ss.type === TB.Meta)),
+          Xs = this.service.state.context.events.find((ss => ss.type === TB.FullSnapshot));
+        if (Ys) {
           const {
-            width: UU,
-            height: uU
-          } = pU.data;
+            width: ss,
+            height: ds
+          } = Ys.data;
           setTimeout((() => {
-            this.emitter.emit(rp.Resize, {
-              width: UU,
-              height: uU
+            this.emitter.emit(aB.Resize, {
+              width: ss,
+              height: ds
             })
           }), 0)
         }
-        nU && setTimeout((() => {
-          var UU;
-          this.firstFullSnapshot || (this.firstFullSnapshot = nU, this.rebuildFullSnapshot(nU), null == (UU = this.iframe.contentWindow) || UU.scrollTo(nU.data.initialOffset))
-        }), 1), this.service.state.context.events.find(oN) && this.mouse.classList.add("touch-device")
+        Xs && setTimeout((() => {
+          var ss;
+          this.firstFullSnapshot || (this.firstFullSnapshot = Xs, this.rebuildFullSnapshot(Xs), null == (ss = this.iframe.contentWindow) || ss.scrollTo(Xs.data.initialOffset))
+        }), 1), this.service.state.context.events.find(qY) && this.mouse.classList.add("touch-device")
       }
       get timer() {
         return this.service.state.context.timer
       }
-      on(UU, uU) {
-        return this.emitter.on(UU, uU), this
+      on(ss, ds) {
+        return this.emitter.on(ss, ds), this
       }
-      off(UU, uU) {
-        return this.emitter.off(UU, uU), this
+      off(ss, ds) {
+        return this.emitter.off(ss, ds), this
       }
-      setConfig(UU) {
-        Object.keys(UU).forEach((uU => {
-          UU[uU], this.config[uU] = UU[uU]
-        })), this.config.skipInactive || this.backToNormal(), "undefined" !== typeof UU.speed && this.speedService.send({
+      setConfig(ss) {
+        Object.keys(ss).forEach((ds => {
+          ss[ds], this.config[ds] = ss[ds]
+        })), this.config.skipInactive || this.backToNormal(), "undefined" !== typeof ss.speed && this.speedService.send({
           type: "SET_SPEED",
           payload: {
-            speed: UU.speed
+            speed: ss.speed
           }
-        }), "undefined" !== typeof UU.mouseTail && (!1 === UU.mouseTail ? this.mouseTail && (this.mouseTail.style.display = "none") : (this.mouseTail || (this.mouseTail = document.createElement("canvas"), this.mouseTail.width = Number.parseFloat(this.iframe.width), this.mouseTail.height = Number.parseFloat(this.iframe.height), this.mouseTail.classList.add("replayer-mouse-tail"), this.wrapper.insertBefore(this.mouseTail, this.iframe)), this.mouseTail.style.display = "inherit"))
+        }), "undefined" !== typeof ss.mouseTail && (!1 === ss.mouseTail ? this.mouseTail && (this.mouseTail.style.display = "none") : (this.mouseTail || (this.mouseTail = document.createElement("canvas"), this.mouseTail.width = Number.parseFloat(this.iframe.width), this.mouseTail.height = Number.parseFloat(this.iframe.height), this.mouseTail.classList.add("replayer-mouse-tail"), this.wrapper.insertBefore(this.mouseTail, this.iframe)), this.mouseTail.style.display = "inherit"))
       }
       getMetaData() {
-        const UU = this.service.state.context.events[0],
-          uU = this.service.state.context.events[this.service.state.context.events.length - 1];
+        const ss = this.service.state.context.events[0],
+          ds = this.service.state.context.events[this.service.state.context.events.length - 1];
         return {
-          startTime: UU.timestamp,
-          endTime: uU.timestamp,
-          totalTime: uU.timestamp - UU.timestamp
+          startTime: ss.timestamp,
+          endTime: ds.timestamp,
+          totalTime: ds.timestamp - ss.timestamp
         }
       }
       getCurrentTime() {
@@ -10442,55 +10443,55 @@ export const modules = {
       }
       getTimeOffset() {
         const {
-          baselineTime: UU,
-          events: uU
+          baselineTime: ss,
+          events: ds
         } = this.service.state.context;
-        return UU - uU[0].timestamp
+        return ss - ds[0].timestamp
       }
       getMirror() {
         return this.mirror
       }
       play() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        var uU, FU;
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        var ds, xs;
         this.service.state.matches("paused") || this.service.send({
           type: "PAUSE"
         }), this.service.send({
           type: "PLAY",
           payload: {
-            timeOffset: UU
+            timeOffset: ss
           }
-        }), null == (FU = null == (uU = this.iframe.contentDocument) ? void 0 : uU.getElementsByTagName("html")[0]) || FU.classList.remove("rrweb-paused"), this.emitter.emit(rp.Start)
+        }), null == (xs = null == (ds = this.iframe.contentDocument) ? void 0 : ds.getElementsByTagName("html")[0]) || xs.classList.remove("rrweb-paused"), this.emitter.emit(aB.Start)
       }
-      pause(UU) {
-        var uU, FU;
-        void 0 === UU && this.service.state.matches("playing") && this.service.send({
+      pause(ss) {
+        var ds, xs;
+        void 0 === ss && this.service.state.matches("playing") && this.service.send({
           type: "PAUSE"
-        }), "number" === typeof UU && (this.play(UU), this.service.send({
+        }), "number" === typeof ss && (this.play(ss), this.service.send({
           type: "PAUSE"
-        })), null == (FU = null == (uU = this.iframe.contentDocument) ? void 0 : uU.getElementsByTagName("html")[0]) || FU.classList.add("rrweb-paused"), this.emitter.emit(rp.Pause)
+        })), null == (xs = null == (ds = this.iframe.contentDocument) ? void 0 : ds.getElementsByTagName("html")[0]) || xs.classList.add("rrweb-paused"), this.emitter.emit(aB.Pause)
       }
       resume() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        this.warn("The 'resume' was deprecated in 1.0. Please use 'play' method which has the same interface."), this.play(UU), this.emitter.emit(rp.Resume)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        this.warn("The 'resume' was deprecated in 1.0. Please use 'play' method which has the same interface."), this.play(ss), this.emitter.emit(aB.Resume)
       }
       destroy() {
-        this.pause(), this.mirror.reset(), this.styleMirror.reset(), this.mediaManager.reset(), this.config.root.removeChild(this.wrapper), this.emitter.emit(rp.Destroy)
+        this.pause(), this.mirror.reset(), this.styleMirror.reset(), this.mediaManager.reset(), this.config.root.removeChild(this.wrapper), this.emitter.emit(aB.Destroy)
       }
-      startLive(UU) {
+      startLive(ss) {
         this.service.send({
           type: "TO_LIVE",
           payload: {
-            baselineTime: UU
+            baselineTime: ss
           }
         })
       }
-      addEvent(UU) {
-        const uU = this.config.unpackFn ? this.config.unpackFn(UU) : UU;
-        oN(uU) && this.mouse.classList.add("touch-device"), Promise.resolve().then((() => this.service.send({
+      addEvent(ss) {
+        const ds = this.config.unpackFn ? this.config.unpackFn(ss) : ss;
+        qY(ds) && this.mouse.classList.add("touch-device"), Promise.resolve().then((() => this.service.send({
           type: "ADD_EVENT",
           payload: {
-            event: uU
+            event: ds
           }
         })))
       }
@@ -10501,752 +10502,752 @@ export const modules = {
         this.iframe.setAttribute("scrolling", "no"), this.iframe.style.pointerEvents = "none"
       }
       resetCache() {
-        this.cache = YF()
+        this.cache = jx()
       }
       setupDom() {
-        this.wrapper = document.createElement("div"), this.wrapper.classList.add("replayer-wrapper"), this.config.root.appendChild(this.wrapper), this.mouse = document.createElement("div"), this.mouse.classList.add("replayer-mouse"), this.wrapper.appendChild(this.mouse), !1 !== this.config.mouseTail && (this.mouseTail = document.createElement("canvas"), this.mouseTail.classList.add("replayer-mouse-tail"), this.mouseTail.style.display = "inherit", this.wrapper.appendChild(this.mouseTail)), this.config.UNSAFE_replayCanvas ? (this.iframe = document.createElement("iframe"), this.iframe.setAttribute("sandbox", "allow-same-origin allow-scripts"), this.wrapper.appendChild(this.iframe), this.UNSAFE_replayCanvas = !0) : (this.iframe = function(UU) {
-          var uU;
-          if (!UU.root.isConnected) throw new Error(VF);
-          const FU = UU.root.ownerDocument.createElement("iframe");
-          for (const [aU, gU] of Object.entries(UU.iframeAttributes || {})) "sandbox" !== aU && FU.setAttribute(aU, gU);
-          FU.setAttribute("sandbox", "allow-same-origin"), UU.root.appendChild(FU);
-          const tU = FU.contentDocument;
-          if (!tU || !FU.contentWindow) throw null == (uU = FU.parentNode) || uU.removeChild(FU), new Error(VF);
-          return DF.add(tU), FU
+        this.wrapper = document.createElement("div"), this.wrapper.classList.add("replayer-wrapper"), this.config.root.appendChild(this.wrapper), this.mouse = document.createElement("div"), this.mouse.classList.add("replayer-mouse"), this.wrapper.appendChild(this.mouse), !1 !== this.config.mouseTail && (this.mouseTail = document.createElement("canvas"), this.mouseTail.classList.add("replayer-mouse-tail"), this.mouseTail.style.display = "inherit", this.wrapper.appendChild(this.mouseTail)), this.config.UNSAFE_replayCanvas ? (this.iframe = document.createElement("iframe"), this.iframe.setAttribute("sandbox", "allow-same-origin allow-scripts"), this.wrapper.appendChild(this.iframe), this.UNSAFE_replayCanvas = !0) : (this.iframe = function(ss) {
+          var ds;
+          if (!ss.root.isConnected) throw new Error(dx);
+          const xs = ss.root.ownerDocument.createElement("iframe");
+          for (const [Bs, Gs] of Object.entries(ss.iframeAttributes || {})) "sandbox" !== Bs && xs.setAttribute(Bs, Gs);
+          xs.setAttribute("sandbox", "allow-same-origin"), ss.root.appendChild(xs);
+          const fs = xs.contentDocument;
+          if (!fs || !xs.contentWindow) throw null == (ds = xs.parentNode) || ds.removeChild(xs), new Error(dx);
+          return xx.add(fs), xs
         }({
           root: this.wrapper
-        }), this.UNSAFE_replayCanvas = !1), this.iframe.style.display = "none", this.disableInteract(), this.iframe.contentWindow && this.iframe.contentDocument && (Zn(this.iframe.contentWindow, this.iframe.contentDocument), xp(this.iframe.contentWindow))
+        }), this.UNSAFE_replayCanvas = !1), this.iframe.style.display = "none", this.disableInteract(), this.iframe.contentWindow && this.iframe.contentDocument && (yG(this.iframe.contentWindow, this.iframe.contentDocument), FB(this.iframe.contentWindow))
       }
-      rebuildFullSnapshot(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      rebuildFullSnapshot(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
         if (!this.iframe.contentDocument) return this.warn("Looks like your replayer has been destroyed.");
         Object.keys(this.legacy_missingNodeRetryMap).length && this.warn("Found unresolved missing node map", this.legacy_missingNodeRetryMap), this.legacy_missingNodeRetryMap = {};
-        const FU = [],
-          tU = new Set,
-          aU = (uU, aU) => {
-            if ("DIALOG" === uU.nodeName && tU.add(uU), this.collectIframeAndAttachDocument(FU, uU), this.mediaManager.isSupportedMediaElement(uU)) {
+        const xs = [],
+          fs = new Set,
+          Bs = (ds, Bs) => {
+            if ("DIALOG" === ds.nodeName && fs.add(ds), this.collectIframeAndAttachDocument(xs, ds), this.mediaManager.isSupportedMediaElement(ds)) {
               const {
-                events: FU
+                events: xs
               } = this.service.state.context;
-              this.mediaManager.addMediaElements(uU, UU.timestamp - FU[0].timestamp, this.mirror)
+              this.mediaManager.addMediaElements(ds, ss.timestamp - xs[0].timestamp, this.mirror)
             }
-            for (const UU of this.config.plugins || []) UU.onBuild && UU.onBuild(uU, {
-              id: aU,
+            for (const ss of this.config.plugins || []) ss.onBuild && ss.onBuild(ds, {
+              id: Bs,
               replayer: this
             })
           };
-        this.usingVirtualDom && (this.virtualDom.destroyTree(), this.usingVirtualDom = !1), this.mirror.reset(), gt(UU.data.node, {
+        this.usingVirtualDom && (this.virtualDom.destroyTree(), this.usingVirtualDom = !1), this.mirror.reset(), Yx(ss.data.node, {
           doc: this.iframe.contentDocument,
-          afterAppend: aU,
+          afterAppend: Bs,
           cache: this.cache,
           mirror: this.mirror,
           UNSAFE_allowUnprotectedRebuild: this.UNSAFE_replayCanvas
-        }), aU(this.iframe.contentDocument, UU.data.node.id);
+        }), Bs(this.iframe.contentDocument, ss.data.node.id);
         for (const {
-            mutationInQueue: nU,
-            builtNode: NU
+            mutationInQueue: Xs,
+            builtNode: rs
           }
-          of FU) this.attachDocumentToIframe(nU, NU), this.newDocumentQueue = this.newDocumentQueue.filter((UU => UU !== nU));
+          of xs) this.attachDocumentToIframe(Xs, rs), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== Xs));
         const {
-          documentElement: gU,
-          head: pU
+          documentElement: Gs,
+          head: Ys
         } = this.iframe.contentDocument;
-        this.insertStyleRules(gU, pU), tU.forEach((UU => pN(UU))), this.service.state.matches("playing") || this.iframe.contentDocument.getElementsByTagName("html")[0].classList.add("rrweb-paused"), this.emitter.emit(rp.FullsnapshotRebuilded, UU), uU || this.waitForStylesheetLoad(), this.config.UNSAFE_replayCanvas && this.preloadAllImages()
+        this.insertStyleRules(Gs, Ys), fs.forEach((ss => GY(ss))), this.service.state.matches("playing") || this.iframe.contentDocument.getElementsByTagName("html")[0].classList.add("rrweb-paused"), this.emitter.emit(aB.FullsnapshotRebuilded, ss), ds || this.waitForStylesheetLoad(), this.config.UNSAFE_replayCanvas && this.preloadAllImages()
       }
-      insertStyleRules(UU, uU) {
-        var FU;
-        const tU = (aU = this.config.blockClass, [`.${aU} { background: currentColor }`, "noscript { display: none !important; }"]).concat(this.config.insertStyleRules);
-        var aU;
-        if (this.config.pauseAnimation && tU.push("html.rrweb-paused *, html.rrweb-paused *:before, html.rrweb-paused *:after { animation-play-state: paused !important; }"), tU.length)
+      insertStyleRules(ss, ds) {
+        var xs;
+        const fs = (Bs = this.config.blockClass, [`.${Bs} { background: currentColor }`, "noscript { display: none !important; }"]).concat(this.config.insertStyleRules);
+        var Bs;
+        if (this.config.pauseAnimation && fs.push("html.rrweb-paused *, html.rrweb-paused *:before, html.rrweb-paused *:after { animation-play-state: paused !important; }"), fs.length)
           if (this.usingVirtualDom) {
-            const FU = this.virtualDom.createElement("style");
-            this.virtualDom.mirror.add(FU, kg(FU, this.virtualDom.unserializedId)), UU.insertBefore(FU, uU), FU.rules.push({
-              source: Jp.StyleSheetRule,
-              adds: tU.map(((UU, uU) => ({
-                rule: UU,
-                index: uU
+            const xs = this.virtualDom.createElement("style");
+            this.virtualDom.mirror.add(xs, mJ(xs, this.virtualDom.unserializedId)), ss.insertBefore(xs, ds), xs.rules.push({
+              source: yB.StyleSheetRule,
+              adds: fs.map(((ss, ds) => ({
+                rule: ss,
+                index: ds
               })))
             })
           } else {
-            const aU = document.createElement("style");
-            UU.insertBefore(aU, uU);
-            for (let UU = 0; UU < tU.length; UU++) null == (FU = aU.sheet) || FU.insertRule(tU[UU], UU)
+            const Bs = document.createElement("style");
+            ss.insertBefore(Bs, ds);
+            for (let ss = 0; ss < fs.length; ss++) null == (xs = Bs.sheet) || xs.insertRule(fs[ss], ss)
           }
       }
-      attachDocumentToIframe(UU, uU) {
-        const FU = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror,
-          tU = [],
-          aU = new Set,
-          gU = (UU, gU) => {
-            "DIALOG" === UU.nodeName && aU.add(UU), this.collectIframeAndAttachDocument(tU, UU);
-            const pU = FU.getMeta(UU);
-            if ((null == pU ? void 0 : pU.type) === Ip.Element && "HTML" === (null == pU ? void 0 : pU.tagName.toUpperCase())) {
+      attachDocumentToIframe(ss, ds) {
+        const xs = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror,
+          fs = [],
+          Bs = new Set,
+          Gs = (ss, Gs) => {
+            "DIALOG" === ss.nodeName && Bs.add(ss), this.collectIframeAndAttachDocument(fs, ss);
+            const Ys = xs.getMeta(ss);
+            if ((null == Ys ? void 0 : Ys.type) === lB.Element && "HTML" === (null == Ys ? void 0 : Ys.tagName.toUpperCase())) {
               const {
-                documentElement: UU,
-                head: FU
-              } = uU.contentDocument;
-              this.insertStyleRules(UU, FU)
+                documentElement: ss,
+                head: xs
+              } = ds.contentDocument;
+              this.insertStyleRules(ss, xs)
             }
             if (!this.usingVirtualDom)
-              for (const uU of this.config.plugins || []) uU.onBuild && uU.onBuild(UU, {
-                id: gU,
+              for (const ds of this.config.plugins || []) ds.onBuild && ds.onBuild(ss, {
+                id: Gs,
                 replayer: this
               })
           };
-        tt(UU.node, {
-          doc: uU.contentDocument,
-          mirror: FU,
+        Gx(ss.node, {
+          doc: ds.contentDocument,
+          mirror: xs,
           hackCss: !0,
           skipChild: !1,
-          afterAppend: gU,
+          afterAppend: Gs,
           cache: this.cache
-        }), gU(uU.contentDocument, UU.node.id);
+        }), Gs(ds.contentDocument, ss.node.id);
         for (const {
-            mutationInQueue: pU,
-            builtNode: nU
+            mutationInQueue: Ys,
+            builtNode: Xs
           }
-          of tU) this.attachDocumentToIframe(pU, nU), this.newDocumentQueue = this.newDocumentQueue.filter((UU => UU !== pU));
-        aU.forEach((UU => pN(UU)))
+          of fs) this.attachDocumentToIframe(Ys, Xs), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== Ys));
+        Bs.forEach((ss => GY(ss)))
       }
-      collectIframeAndAttachDocument(UU, uU) {
-        if (bp(uU, this.mirror)) {
-          const FU = this.newDocumentQueue.find((UU => UU.parentId === this.mirror.getId(uU)));
-          FU && UU.push({
-            mutationInQueue: FU,
-            builtNode: uU
+      collectIframeAndAttachDocument(ss, ds) {
+        if (pB(ds, this.mirror)) {
+          const xs = this.newDocumentQueue.find((ss => ss.parentId === this.mirror.getId(ds)));
+          xs && ss.push({
+            mutationInQueue: xs,
+            builtNode: ds
           })
         }
       }
       waitForStylesheetLoad() {
-        var UU;
-        const uU = null == (UU = this.iframe.contentDocument) ? void 0 : UU.head;
-        if (uU) {
-          const UU = new Set;
-          let FU, tU = this.service.state;
-          const aU = () => {
-            tU = this.service.state
+        var ss;
+        const ds = null == (ss = this.iframe.contentDocument) ? void 0 : ss.head;
+        if (ds) {
+          const ss = new Set;
+          let xs, fs = this.service.state;
+          const Bs = () => {
+            fs = this.service.state
           };
-          this.emitter.on(rp.Start, aU), this.emitter.on(rp.Pause, aU);
-          const gU = () => {
-            this.emitter.off(rp.Start, aU), this.emitter.off(rp.Pause, aU)
+          this.emitter.on(aB.Start, Bs), this.emitter.on(aB.Pause, Bs);
+          const Gs = () => {
+            this.emitter.off(aB.Start, Bs), this.emitter.off(aB.Pause, Bs)
           };
-          uU.querySelectorAll('link[rel="stylesheet"]').forEach((uU => {
-            uU.sheet || (UU.add(uU), uU.addEventListener("load", (() => {
-              UU.delete(uU), 0 === UU.size && -1 !== FU && (tU.matches("playing") && this.play(this.getCurrentTime()), this.emitter.emit(rp.LoadStylesheetEnd), FU && clearTimeout(FU), gU())
+          ds.querySelectorAll('link[rel="stylesheet"]').forEach((ds => {
+            ds.sheet || (ss.add(ds), ds.addEventListener("load", (() => {
+              ss.delete(ds), 0 === ss.size && -1 !== xs && (fs.matches("playing") && this.play(this.getCurrentTime()), this.emitter.emit(aB.LoadStylesheetEnd), xs && clearTimeout(xs), Gs())
             })))
-          })), UU.size > 0 && (this.service.send({
+          })), ss.size > 0 && (this.service.send({
             type: "PAUSE"
-          }), this.emitter.emit(rp.LoadStylesheetStart), FU = setTimeout((() => {
-            tU.matches("playing") && this.play(this.getCurrentTime()), FU = -1, gU()
+          }), this.emitter.emit(aB.LoadStylesheetStart), xs = setTimeout((() => {
+            fs.matches("playing") && this.play(this.getCurrentTime()), xs = -1, Gs()
           }), this.config.loadTimeout))
         }
       }
       async preloadAllImages() {
-        const UU = [];
-        for (const uU of this.service.state.context.events)
-          if (uU.type === zp.IncrementalSnapshot && uU.data.source === Jp.CanvasMutation) {
-            UU.push(this.deserializeAndPreloadCanvasEvents(uU.data, uU));
-            ("commands" in uU.data ? uU.data.commands : [uU.data]).forEach((UU => {
-              this.preloadImages(UU, uU)
+        const ss = [];
+        for (const ds of this.service.state.context.events)
+          if (ds.type === TB.IncrementalSnapshot && ds.data.source === yB.CanvasMutation) {
+            ss.push(this.deserializeAndPreloadCanvasEvents(ds.data, ds));
+            ("commands" in ds.data ? ds.data.commands : [ds.data]).forEach((ss => {
+              this.preloadImages(ss, ds)
             }))
-          } return Promise.all(UU)
+          } return Promise.all(ss)
       }
-      preloadImages(UU, uU) {
-        if ("drawImage" === UU.property && "string" === typeof UU.args[0] && !this.imageMap.has(uU)) {
-          const UU = document.createElement("canvas"),
-            uU = UU.getContext("2d"),
-            FU = null == uU ? void 0 : uU.createImageData(UU.width, UU.height);
-          null == uU || uU.putImageData(FU, 0, 0)
+      preloadImages(ss, ds) {
+        if ("drawImage" === ss.property && "string" === typeof ss.args[0] && !this.imageMap.has(ds)) {
+          const ss = document.createElement("canvas"),
+            ds = ss.getContext("2d"),
+            xs = null == ds ? void 0 : ds.createImageData(ss.width, ss.height);
+          null == ds || ds.putImageData(xs, 0, 0)
         }
       }
-      async deserializeAndPreloadCanvasEvents(UU, uU) {
-        if (!this.canvasEventMap.has(uU)) {
-          const FU = {
+      async deserializeAndPreloadCanvasEvents(ss, ds) {
+        if (!this.canvasEventMap.has(ds)) {
+          const xs = {
             isUnchanged: !0
           };
-          if ("commands" in UU) {
-            const tU = await Promise.all(UU.commands.map((async UU => {
-              const uU = await Promise.all(UU.args.map(uN(this.imageMap, null, FU)));
+          if ("commands" in ss) {
+            const fs = await Promise.all(ss.commands.map((async ss => {
+              const ds = await Promise.all(ss.args.map(dY(this.imageMap, null, xs)));
               return {
-                ...UU,
-                args: uU
+                ...ss,
+                args: ds
               }
             })));
-            !1 === FU.isUnchanged && this.canvasEventMap.set(uU, {
-              ...UU,
-              commands: tU
+            !1 === xs.isUnchanged && this.canvasEventMap.set(ds, {
+              ...ss,
+              commands: fs
             })
           } else {
-            const tU = await Promise.all(UU.args.map(uN(this.imageMap, null, FU)));
-            !1 === FU.isUnchanged && this.canvasEventMap.set(uU, {
-              ...UU,
-              args: tU
+            const fs = await Promise.all(ss.args.map(dY(this.imageMap, null, xs)));
+            !1 === xs.isUnchanged && this.canvasEventMap.set(ds, {
+              ...ss,
+              args: fs
             })
           }
         }
       }
-      applyIncremental(UU, uU) {
-        var FU, tU, aU;
+      applyIncremental(ss, ds) {
+        var xs, fs, Bs;
         const {
-          data: gU
-        } = UU;
-        switch (gU.source) {
-          case Jp.Mutation:
+          data: Gs
+        } = ss;
+        switch (Gs.source) {
+          case yB.Mutation:
             try {
-              this.applyMutation(gU, uU)
-            } catch (pU) {
-              this.warn(`Exception in mutation ${pU.message||pU}`, gU)
+              this.applyMutation(Gs, ds)
+            } catch (Ys) {
+              this.warn(`Exception in mutation ${Ys.message||Ys}`, Gs)
             }
             break;
-          case Jp.Drag:
-          case Jp.TouchMove:
-          case Jp.MouseMove:
-            if (uU) {
-              const UU = gU.positions[gU.positions.length - 1];
+          case yB.Drag:
+          case yB.TouchMove:
+          case yB.MouseMove:
+            if (ds) {
+              const ss = Gs.positions[Gs.positions.length - 1];
               this.mousePos = {
-                x: UU.x,
-                y: UU.y,
-                id: UU.id,
-                debugData: gU
+                x: ss.x,
+                y: ss.y,
+                id: ss.id,
+                debugData: Gs
               }
-            } else gU.positions.forEach((FU => {
-              const tU = {
+            } else Gs.positions.forEach((xs => {
+              const fs = {
                 doAction: () => {
-                  this.moveAndHover(FU.x, FU.y, FU.id, uU, gU)
+                  this.moveAndHover(xs.x, xs.y, xs.id, ds, Gs)
                 },
-                delay: FU.timeOffset + UU.timestamp - this.service.state.context.baselineTime
+                delay: xs.timeOffset + ss.timestamp - this.service.state.context.baselineTime
               };
-              this.timer.addAction(tU)
+              this.timer.addAction(fs)
             })), this.timer.addAction({
               doAction() {},
-              delay: UU.delay - (null == (FU = gU.positions[0]) ? void 0 : FU.timeOffset)
+              delay: ss.delay - (null == (xs = Gs.positions[0]) ? void 0 : xs.timeOffset)
             });
             break;
-          case Jp.MouseInteraction: {
-            if (-1 === gU.id) break;
-            const UU = new Event(cU(Sp[gU.type])),
-              FU = this.mirror.rgU(gU.id);
-            if (!FU) return this.debugNodeNotFound(gU, gU.id);
-            this.emitter.emit(rp.MouseInteraction, {
-              type: gU.type,
-              target: FU
+          case yB.MouseInteraction: {
+            if (-1 === Gs.id) break;
+            const ss = new Event(Hs(ZB[Gs.type])),
+              xs = this.mirror.dGs(Gs.id);
+            if (!xs) return this.debugNodeNotFound(Gs, Gs.id);
+            this.emitter.emit(aB.MouseInteraction, {
+              type: Gs.type,
+              target: xs
             });
             const {
-              triggerFocus: tU
+              triggerFocus: fs
             } = this.config;
-            switch (gU.type) {
-              case Sp.Blur:
-                "blur" in FU && FU.blur();
+            switch (Gs.type) {
+              case ZB.Blur:
+                "blur" in xs && xs.blur();
                 break;
-              case Sp.Focus:
-                tU && FU.focus && FU.focus({
+              case ZB.Focus:
+                fs && xs.focus && xs.focus({
                   preventScroll: !0
                 });
                 break;
-              case Sp.Click:
-              case Sp.TouchStart:
-              case Sp.TouchEnd:
-              case Sp.MouseDown:
-              case Sp.MouseUp:
-                uU ? (gU.type === Sp.TouchStart ? this.touchActive = !0 : gU.type === Sp.TouchEnd && (this.touchActive = !1), gU.type === Sp.MouseDown ? this.lastMouseDownEvent = [FU, UU] : gU.type === Sp.MouseUp && (this.lastMouseDownEvent = null), this.mousePos = {
-                  x: gU.x || 0,
-                  y: gU.y || 0,
-                  id: gU.id,
-                  debugData: gU
-                }) : (gU.type === Sp.TouchStart && (this.tailPositions.length = 0), this.moveAndHover(gU.x || 0, gU.y || 0, gU.id, uU, gU), gU.type === Sp.Click ? (this.mouse.classList.remove("active"), this.mouse.offsetWidth, this.mouse.classList.add("active")) : gU.type === Sp.TouchStart ? (this.mouse.offsetWidth, this.mouse.classList.add("touch-active")) : gU.type === Sp.TouchEnd ? this.mouse.classList.remove("touch-active") : FU.dispatchEvent(UU));
+              case ZB.Click:
+              case ZB.TouchStart:
+              case ZB.TouchEnd:
+              case ZB.MouseDown:
+              case ZB.MouseUp:
+                ds ? (Gs.type === ZB.TouchStart ? this.touchActive = !0 : Gs.type === ZB.TouchEnd && (this.touchActive = !1), Gs.type === ZB.MouseDown ? this.lastMouseDownEvent = [xs, ss] : Gs.type === ZB.MouseUp && (this.lastMouseDownEvent = null), this.mousePos = {
+                  x: Gs.x || 0,
+                  y: Gs.y || 0,
+                  id: Gs.id,
+                  debugData: Gs
+                }) : (Gs.type === ZB.TouchStart && (this.tailPositions.length = 0), this.moveAndHover(Gs.x || 0, Gs.y || 0, Gs.id, ds, Gs), Gs.type === ZB.Click ? (this.mouse.classList.remove("active"), this.mouse.offsetWidth, this.mouse.classList.add("active")) : Gs.type === ZB.TouchStart ? (this.mouse.offsetWidth, this.mouse.classList.add("touch-active")) : Gs.type === ZB.TouchEnd ? this.mouse.classList.remove("touch-active") : xs.dispatchEvent(ss));
                 break;
-              case Sp.TouchCancel:
-                uU ? this.touchActive = !1 : this.mouse.classList.remove("touch-active");
+              case ZB.TouchCancel:
+                ds ? this.touchActive = !1 : this.mouse.classList.remove("touch-active");
                 break;
               default:
-                FU.dispatchEvent(UU)
+                xs.dispatchEvent(ss)
             }
             break
           }
-          case Jp.Scroll:
-            if (-1 === gU.id) break;
+          case yB.Scroll:
+            if (-1 === Gs.id) break;
             if (this.usingVirtualDom) {
-              const UU = this.virtualDom.mirror.rgU(gU.id);
-              if (!UU) return this.debugNodeNotFound(gU, gU.id);
-              UU.scrollData = gU;
+              const ss = this.virtualDom.mirror.dGs(Gs.id);
+              if (!ss) return this.debugNodeNotFound(Gs, Gs.id);
+              ss.scrollData = Gs;
               break
             }
-            this.applyScroll(gU, uU);
+            this.applyScroll(Gs, ds);
             break;
-          case Jp.ViewportResize:
-            this.emitter.emit(rp.Resize, {
-              width: gU.width,
-              height: gU.height
+          case yB.ViewportResize:
+            this.emitter.emit(aB.Resize, {
+              width: Gs.width,
+              height: Gs.height
             });
             break;
-          case Jp.Input:
-            if (-1 === gU.id) break;
+          case yB.Input:
+            if (-1 === Gs.id) break;
             if (this.usingVirtualDom) {
-              const UU = this.virtualDom.mirror.rgU(gU.id);
-              if (!UU) return this.debugNodeNotFound(gU, gU.id);
-              UU.inputData = gU;
+              const ss = this.virtualDom.mirror.dGs(Gs.id);
+              if (!ss) return this.debugNodeNotFound(Gs, Gs.id);
+              ss.inputData = Gs;
               break
             }
-            this.applyInput(gU);
+            this.applyInput(Gs);
             break;
-          case Jp.MediaInteraction: {
-            const uU = this.usingVirtualDom ? this.virtualDom.mirror.rgU(gU.id) : this.mirror.rgU(gU.id);
-            if (!uU) return this.debugNodeNotFound(gU, gU.id);
-            const FU = uU,
+          case yB.MediaInteraction: {
+            const ds = this.usingVirtualDom ? this.virtualDom.mirror.dGs(Gs.id) : this.mirror.dGs(Gs.id);
+            if (!ds) return this.debugNodeNotFound(Gs, Gs.id);
+            const xs = ds,
               {
-                events: tU
+                events: fs
               } = this.service.state.context;
             this.mediaManager.mediaMutation({
-              target: FU,
-              timeOffset: UU.timestamp - tU[0].timestamp,
-              mutation: gU
+              target: xs,
+              timeOffset: ss.timestamp - fs[0].timestamp,
+              mutation: Gs
             });
             break
           }
-          case Jp.StyleSheetRule:
-          case Jp.StyleDeclaration:
-            this.usingVirtualDom ? gU.styleId ? this.constructedStyleMutations.push(gU) : gU.id && (null == (tU = this.virtualDom.mirror.rgU(gU.id)) || tU.rules.push(gU)) : this.applyStyleSheetMutation(gU);
+          case yB.StyleSheetRule:
+          case yB.StyleDeclaration:
+            this.usingVirtualDom ? Gs.styleId ? this.constructedStyleMutations.push(Gs) : Gs.id && (null == (fs = this.virtualDom.mirror.dGs(Gs.id)) || fs.rules.push(Gs)) : this.applyStyleSheetMutation(Gs);
             break;
-          case Jp.CanvasMutation:
+          case yB.CanvasMutation:
             if (!this.config.UNSAFE_replayCanvas) return;
             if (this.usingVirtualDom) {
-              const uU = this.virtualDom.mirror.rgU(gU.id);
-              if (!uU) return this.debugNodeNotFound(gU, gU.id);
-              uU.canvasMutations.push({
-                event: UU,
-                mutation: gU
+              const ds = this.virtualDom.mirror.dGs(Gs.id);
+              if (!ds) return this.debugNodeNotFound(Gs, Gs.id);
+              ds.canvasMutations.push({
+                event: ss,
+                mutation: Gs
               })
             } else {
-              const uU = this.mirror.rgU(gU.id);
-              if (!uU) return this.debugNodeNotFound(gU, gU.id);
-              aN({
-                event: UU,
-                mutation: gU,
-                target: uU,
+              const ds = this.mirror.dGs(Gs.id);
+              if (!ds) return this.debugNodeNotFound(Gs, Gs.id);
+              JY({
+                event: ss,
+                mutation: Gs,
+                target: ds,
                 imageMap: this.imageMap,
                 canvasEventMap: this.canvasEventMap,
                 errorHandler: this.warnCanvasMutationFailed.bind(this)
               })
             }
             break;
-          case Jp.Font:
+          case yB.Font:
             try {
-              const UU = new FontFace(gU.family, gU.buffer ? new Uint8Array(JSON.parse(gU.fontSource)) : gU.fontSource, gU.descriptors);
-              null == (aU = this.iframe.contentDocument) || aU.fonts.add(UU)
-            } catch (pU) {
-              this.warn(pU)
+              const ss = new FontFace(Gs.family, Gs.buffer ? new Uint8Array(JSON.parse(Gs.fontSource)) : Gs.fontSource, Gs.descriptors);
+              null == (Bs = this.iframe.contentDocument) || Bs.fonts.add(ss)
+            } catch (Ys) {
+              this.warn(Ys)
             }
             break;
-          case Jp.Selection:
-            if (uU) {
-              this.lastSelectionData = gU;
+          case yB.Selection:
+            if (ds) {
+              this.lastSelectionData = Gs;
               break
             }
-            this.applySelection(gU);
+            this.applySelection(Gs);
             break;
-          case Jp.AdoptedStyleSheet:
-            this.usingVirtualDom ? this.adoptedStyleSheets.push(gU) : this.applyAdoptedStyleSheet(gU)
+          case yB.AdoptedStyleSheet:
+            this.usingVirtualDom ? this.adoptedStyleSheets.push(Gs) : this.applyAdoptedStyleSheet(Gs)
         }
       }
-      applyMutation(UU, uU) {
-        if (this.config.useVirtualDom && !this.usingVirtualDom && uU && (this.usingVirtualDom = !0, rg(this.iframe.contentDocument, this.mirror, this.virtualDom), Object.keys(this.legacy_missingNodeRetryMap).length))
-          for (const NU in this.legacy_missingNodeRetryMap) try {
-            const UU = this.legacy_missingNodeRetryMap[NU],
-              uU = Qg(UU.node, this.virtualDom, this.mirror);
-            uU && (UU.node = uU)
-          } catch (nU) {
-            this.warn(nU)
+      applyMutation(ss, ds) {
+        if (this.config.useVirtualDom && !this.usingVirtualDom && ds && (this.usingVirtualDom = !0, lJ(this.iframe.contentDocument, this.mirror, this.virtualDom), Object.keys(this.legacy_missingNodeRetryMap).length))
+          for (const rs in this.legacy_missingNodeRetryMap) try {
+            const ss = this.legacy_missingNodeRetryMap[rs],
+              ds = aJ(ss.node, this.virtualDom, this.mirror);
+            ds && (ss.node = ds)
+          } catch (Xs) {
+            this.warn(Xs)
           }
-        const FU = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror;
-        UU.removes = UU.removes.filter((uU => !!FU.rgU(uU.id) || (this.warnNodeNotFound(UU, uU.id), !1))), UU.removes.forEach((uU => {
-          var tU;
-          const aU = FU.rgU(uU.id);
-          if (!aU) return;
-          let gU = FU.rgU(uU.parentId);
-          if (!gU) return this.warnNodeNotFound(UU, uU.parentId);
-          if (uU.isShadow && vp(gU) && (gU = gU.shadowRoot), FU.removeNodeFromMap(aU), gU) try {
-            gU.removeChild(aU), this.usingVirtualDom && "#text" === aU.nodeName && "STYLE" === gU.nodeName && (null == (tU = gU.rules) ? void 0 : tU.length) > 0 && (gU.rules = [])
-          } catch (nU) {
-            if (!(nU instanceof DOMException)) throw nU;
-            this.warn("parent could not remove child in mutation", gU, aU, UU)
+        const xs = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror;
+        ss.removes = ss.removes.filter((ds => !!xs.dGs(ds.id) || (this.warnNodeNotFound(ss, ds.id), !1))), ss.removes.forEach((ds => {
+          var fs;
+          const Bs = xs.dGs(ds.id);
+          if (!Bs) return;
+          let Gs = xs.dGs(ds.parentId);
+          if (!Gs) return this.warnNodeNotFound(ss, ds.parentId);
+          if (ds.isShadow && eB(Gs) && (Gs = Gs.shadowRoot), xs.removeNodeFromMap(Bs), Gs) try {
+            Gs.removeChild(Bs), this.usingVirtualDom && "#text" === Bs.nodeName && "STYLE" === Gs.nodeName && (null == (fs = Gs.rules) ? void 0 : fs.length) > 0 && (Gs.rules = [])
+          } catch (Xs) {
+            if (!(Xs instanceof DOMException)) throw Xs;
+            this.warn("parent could not remove child in mutation", Gs, Bs, ss)
           }
         }));
-        const tU = {
+        const fs = {
             ...this.legacy_missingNodeRetryMap
           },
-          aU = [],
-          gU = UU => {
-            var uU, gU;
+          Bs = [],
+          Gs = ss => {
+            var ds, Gs;
             if (!this.iframe.contentDocument) return this.warn("Looks like your replayer has been destroyed.");
-            let pU = FU.rgU(UU.parentId);
-            if (!pU) return UU.node.type === Ip.Document ? this.newDocumentQueue.push(UU) : aU.push(UU);
-            UU.node.isShadow && (vp(pU) || pU.attachShadow({
+            let Ys = xs.dGs(ss.parentId);
+            if (!Ys) return ss.node.type === lB.Document ? this.newDocumentQueue.push(ss) : Bs.push(ss);
+            ss.node.isShadow && (eB(Ys) || Ys.attachShadow({
               mode: "open"
-            }), pU = pU.shadowRoot);
-            let nU = null,
-              NU = null;
-            if (UU.previousId && (nU = FU.rgU(UU.previousId)), UU.nextId && (NU = FU.rgU(UU.nextId)), (UU => {
-                let uU = null;
-                return UU.nextId && (uU = FU.rgU(UU.nextId)), null !== UU.nextId && void 0 !== UU.nextId && -1 !== UU.nextId && !uU
-              })(UU)) return aU.push(UU);
-            if (UU.node.rootId && !FU.rgU(UU.node.rootId)) return;
-            const dU = UU.node.rootId ? FU.rgU(UU.node.rootId) : this.usingVirtualDom ? this.virtualDom : this.iframe.contentDocument;
-            if (bp(pU, FU)) return void this.attachDocumentToIframe(UU, pU);
-            const AU = (UU, uU) => {
+            }), Ys = Ys.shadowRoot);
+            let Xs = null,
+              rs = null;
+            if (ss.previousId && (Xs = xs.dGs(ss.previousId)), ss.nextId && (rs = xs.dGs(ss.nextId)), (ss => {
+                let ds = null;
+                return ss.nextId && (ds = xs.dGs(ss.nextId)), null !== ss.nextId && void 0 !== ss.nextId && -1 !== ss.nextId && !ds
+              })(ss)) return Bs.push(ss);
+            if (ss.node.rootId && !xs.dGs(ss.node.rootId)) return;
+            const Es = ss.node.rootId ? xs.dGs(ss.node.rootId) : this.usingVirtualDom ? this.virtualDom : this.iframe.contentDocument;
+            if (pB(Ys, xs)) return void this.attachDocumentToIframe(ss, Ys);
+            const qs = (ss, ds) => {
                 if (!this.usingVirtualDom) {
-                  pN(UU);
-                  for (const FU of this.config.plugins || []) FU.onBuild && FU.onBuild(UU, {
-                    id: uU,
+                  GY(ss);
+                  for (const xs of this.config.plugins || []) xs.onBuild && xs.onBuild(ss, {
+                    id: ds,
                     replayer: this
                   })
                 }
               },
-              oU = tt(UU.node, {
-                doc: dU,
-                mirror: FU,
+              Ns = Gx(ss.node, {
+                doc: Es,
+                mirror: xs,
                 skipChild: !0,
                 hackCss: !0,
                 cache: this.cache,
-                afterAppend: AU
+                afterAppend: qs
               });
-            if (-1 === UU.previousId || -1 === UU.nextId) return void(tU[UU.node.id] = {
-              node: oU,
-              mutation: UU
+            if (-1 === ss.previousId || -1 === ss.nextId) return void(fs[ss.node.id] = {
+              node: Ns,
+              mutation: ss
             });
-            const WU = FU.getMeta(pU);
-            if (WU && WU.type === Ip.Element && UU.node.type === Ip.Text) {
-              const UU = Array.isArray(pU.childNodes) ? pU.childNodes : Array.from(pU.childNodes);
-              if ("textarea" === WU.tagName)
-                for (const uU of UU) uU.nodeType === pU.TEXT_NODE && pU.removeChild(uU);
-              else if ("style" === WU.tagName && 1 === UU.length)
-                for (const uU of UU) uU.nodeType !== pU.TEXT_NODE || FU.hasNode(uU) || (oU.textContent = uU.textContent, pU.removeChild(uU))
-            } else if ((null == WU ? void 0 : WU.type) === Ip.Document) {
-              const FU = pU;
-              UU.node.type === Ip.DocumentType && (null == (uU = FU.childNodes[0]) ? void 0 : uU.nodeType) === Node.DOCUMENT_TYPE_NODE && FU.removeChild(FU.childNodes[0]), "HTML" === oU.nodeName && FU.documentElement && FU.removeChild(FU.documentElement)
+            const Ks = xs.getMeta(Ys);
+            if (Ks && Ks.type === lB.Element && ss.node.type === lB.Text) {
+              const ss = Array.isArray(Ys.childNodes) ? Ys.childNodes : Array.from(Ys.childNodes);
+              if ("textarea" === Ks.tagName)
+                for (const ds of ss) ds.nodeType === Ys.TEXT_NODE && Ys.removeChild(ds);
+              else if ("style" === Ks.tagName && 1 === ss.length)
+                for (const ds of ss) ds.nodeType !== Ys.TEXT_NODE || xs.hasNode(ds) || (Ns.textContent = ds.textContent, Ys.removeChild(ds))
+            } else if ((null == Ks ? void 0 : Ks.type) === lB.Document) {
+              const xs = Ys;
+              ss.node.type === lB.DocumentType && (null == (ds = xs.childNodes[0]) ? void 0 : ds.nodeType) === Node.DOCUMENT_TYPE_NODE && xs.removeChild(xs.childNodes[0]), "HTML" === Ns.nodeName && xs.documentElement && xs.removeChild(xs.documentElement)
             }
-            if (nU && nU.nextSibling && nU.nextSibling.parentNode ? pU.insertBefore(oU, nU.nextSibling) : NU && NU.parentNode ? pU.contains(NU) ? pU.insertBefore(oU, NU) : pU.insertBefore(oU, null) : pU.appendChild(oU), AU(oU, UU.node.id), this.usingVirtualDom && "#text" === oU.nodeName && "STYLE" === pU.nodeName && (null == (gU = pU.rules) ? void 0 : gU.length) > 0 && (pU.rules = []), bp(oU, this.mirror)) {
-              const UU = this.mirror.getId(oU),
-                uU = this.newDocumentQueue.find((uU => uU.parentId === UU));
-              uU && (this.attachDocumentToIframe(uU, oU), this.newDocumentQueue = this.newDocumentQueue.filter((UU => UU !== uU)))
-            }(UU.previousId || UU.nextId) && this.legacy_resolveMissingNode(tU, pU, oU, UU)
+            if (Xs && Xs.nextSibling && Xs.nextSibling.parentNode ? Ys.insertBefore(Ns, Xs.nextSibling) : rs && rs.parentNode ? Ys.contains(rs) ? Ys.insertBefore(Ns, rs) : Ys.insertBefore(Ns, null) : Ys.appendChild(Ns), qs(Ns, ss.node.id), this.usingVirtualDom && "#text" === Ns.nodeName && "STYLE" === Ys.nodeName && (null == (Gs = Ys.rules) ? void 0 : Gs.length) > 0 && (Ys.rules = []), pB(Ns, this.mirror)) {
+              const ss = this.mirror.getId(Ns),
+                ds = this.newDocumentQueue.find((ds => ds.parentId === ss));
+              ds && (this.attachDocumentToIframe(ds, Ns), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== ds)))
+            }(ss.previousId || ss.nextId) && this.legacy_resolveMissingNode(fs, Ys, Ns, ss)
           };
-        UU.adds.forEach((UU => {
-          gU(UU)
+        ss.adds.forEach((ss => {
+          Gs(ss)
         }));
-        const pU = Date.now();
-        for (; aU.length;) {
-          const UU = Lp(aU);
-          if (aU.length = 0, Date.now() - pU > 500) {
-            this.warn("Timeout in the loop, please check the resolve tree data:", UU);
+        const Ys = Date.now();
+        for (; Bs.length;) {
+          const ss = iB(Bs);
+          if (Bs.length = 0, Date.now() - Ys > 500) {
+            this.warn("Timeout in the loop, please check the resolve tree data:", ss);
             break
           }
-          for (const uU of UU) {
-            FU.rgU(uU.value.parentId) ? ep(uU, (UU => {
-              gU(UU)
-            })) : this.debug("Drop resolve tree since there is no parent for the root node.", uU)
+          for (const ds of ss) {
+            xs.dGs(ds.value.parentId) ? OB(ds, (ss => {
+              Gs(ss)
+            })) : this.debug("Drop resolve tree since there is no parent for the root node.", ds)
           }
         }
-        Object.keys(tU).length && Object.assign(this.legacy_missingNodeRetryMap, tU), Gp(UU.texts).forEach((uU => {
-          var tU;
-          const aU = FU.rgU(uU.id);
-          if (!aU) {
-            if (UU.removes.find((UU => UU.id === uU.id))) return;
-            return this.warnNodeNotFound(UU, uU.id)
+        Object.keys(fs).length && Object.assign(this.legacy_missingNodeRetryMap, fs), bB(ss.texts).forEach((ds => {
+          var fs;
+          const Bs = xs.dGs(ds.id);
+          if (!Bs) {
+            if (ss.removes.find((ss => ss.id === ds.id))) return;
+            return this.warnNodeNotFound(ss, ds.id)
           }
-          const gU = aU.parentElement;
-          if (uU.value && gU && "STYLE" === gU.tagName ? aU.textContent = wF(uU.value, this.cache) : aU.textContent = uU.value, this.usingVirtualDom) {
-            const UU = aU.parentNode;
-            (null == (tU = null == UU ? void 0 : UU.rules) ? void 0 : tU.length) > 0 && (UU.rules = [])
+          const Gs = Bs.parentElement;
+          if (ds.value && Gs && "STYLE" === Gs.tagName ? Bs.textContent = sx(ds.value, this.cache) : Bs.textContent = ds.value, this.usingVirtualDom) {
+            const ss = Bs.parentNode;
+            (null == (fs = null == ss ? void 0 : ss.rules) ? void 0 : fs.length) > 0 && (ss.rules = [])
           }
-        })), UU.attributes.forEach((uU => {
-          var tU;
-          const aU = FU.rgU(uU.id);
-          if (!aU) {
-            if (UU.removes.find((UU => UU.id === uU.id))) return;
-            return this.warnNodeNotFound(UU, uU.id)
+        })), ss.attributes.forEach((ds => {
+          var fs;
+          const Bs = xs.dGs(ds.id);
+          if (!Bs) {
+            if (ss.removes.find((ss => ss.id === ds.id))) return;
+            return this.warnNodeNotFound(ss, ds.id)
           }
-          for (const UU in uU.attributes)
-            if ("string" === typeof UU) {
-              const pU = uU.attributes[UU];
-              if (null === pU) aU.removeAttribute(UU), "open" === UU && nN(aU, uU);
-              else if ("string" === typeof pU) try {
-                if ("_cssText" === UU && ("LINK" === aU.nodeName || "STYLE" === aU.nodeName)) try {
-                  const UU = FU.getMeta(aU),
-                    tU = tt({
-                      ...UU,
+          for (const ss in ds.attributes)
+            if ("string" === typeof ss) {
+              const Ys = ds.attributes[ss];
+              if (null === Ys) Bs.removeAttribute(ss), "open" === ss && YY(Bs, ds);
+              else if ("string" === typeof Ys) try {
+                if ("_cssText" === ss && ("LINK" === Bs.nodeName || "STYLE" === Bs.nodeName)) try {
+                  const ss = xs.getMeta(Bs),
+                    fs = Gx({
+                      ...ss,
                       attributes: {
-                        ...UU.attributes,
-                        ...uU.attributes
+                        ...ss.attributes,
+                        ...ds.attributes
                       }
                     }, {
-                      doc: aU.ownerDocument,
-                      mirror: FU,
+                      doc: Bs.ownerDocument,
+                      mirror: xs,
                       skipChild: !0,
                       hackCss: !0,
                       cache: this.cache
                     });
-                  Object.assign(UU.attributes, uU.attributes);
-                  const gU = aU.nextSibling,
-                    pU = aU.parentNode;
-                  if (tU && pU) {
-                    pU.removeChild(aU), pU.insertBefore(tU, gU), FU.replace(uU.id, tU);
+                  Object.assign(ss.attributes, ds.attributes);
+                  const Gs = Bs.nextSibling,
+                    Ys = Bs.parentNode;
+                  if (fs && Ys) {
+                    Ys.removeChild(Bs), Ys.insertBefore(fs, Gs), xs.replace(ds.id, fs);
                     break
                   }
-                } catch (gU) {}
-                if ("value" === UU && "TEXTAREA" === aU.nodeName) {
-                  const UU = aU;
-                  UU.childNodes.forEach((uU => UU.removeChild(uU)));
-                  const uU = null == (tU = aU.ownerDocument) ? void 0 : tU.createTextNode(pU);
-                  uU && UU.appendChild(uU)
-                } else aU.setAttribute(UU, pU);
-                "rr_open_mode" === UU && "DIALOG" === aU.nodeName && pN(aU, uU)
-              } catch (nU) {
-                this.warn("An error occurred may due to the checkout feature.", nU)
-              } else if ("style" === UU) {
-                const UU = pU,
-                  uU = aU;
-                for (const FU in UU)
-                  if (!1 === UU[FU]) uU.style.removeProperty(FU);
-                  else if (UU[FU] instanceof Array) {
-                  const tU = UU[FU];
-                  uU.style.setProperty(FU, tU[0], tU[1])
+                } catch (Gs) {}
+                if ("value" === ss && "TEXTAREA" === Bs.nodeName) {
+                  const ss = Bs;
+                  ss.childNodes.forEach((ds => ss.removeChild(ds)));
+                  const ds = null == (fs = Bs.ownerDocument) ? void 0 : fs.createTextNode(Ys);
+                  ds && ss.appendChild(ds)
+                } else Bs.setAttribute(ss, Ys);
+                "rr_open_mode" === ss && "DIALOG" === Bs.nodeName && GY(Bs, ds)
+              } catch (Xs) {
+                this.warn("An error occurred may due to the checkout feature.", Xs)
+              } else if ("style" === ss) {
+                const ss = Ys,
+                  ds = Bs;
+                for (const xs in ss)
+                  if (!1 === ss[xs]) ds.style.removeProperty(xs);
+                  else if (ss[xs] instanceof Array) {
+                  const fs = ss[xs];
+                  ds.style.setProperty(xs, fs[0], fs[1])
                 } else {
-                  const tU = UU[FU];
-                  uU.style.setProperty(FU, tU)
+                  const fs = ss[xs];
+                  ds.style.setProperty(xs, fs)
                 }
               }
             }
         }))
       }
-      applyScroll(UU, uU) {
-        var FU, tU;
-        const aU = this.mirror.rgU(UU.id);
-        if (!aU) return this.debugNodeNotFound(UU, UU.id);
-        const gU = this.mirror.getMeta(aU);
-        if (aU === this.iframe.contentDocument) null == (FU = this.iframe.contentWindow) || FU.scrollTo({
-          top: UU.y,
-          left: UU.x,
-          behavior: uU ? "auto" : "smooth"
+      applyScroll(ss, ds) {
+        var xs, fs;
+        const Bs = this.mirror.dGs(ss.id);
+        if (!Bs) return this.debugNodeNotFound(ss, ss.id);
+        const Gs = this.mirror.getMeta(Bs);
+        if (Bs === this.iframe.contentDocument) null == (xs = this.iframe.contentWindow) || xs.scrollTo({
+          top: ss.y,
+          left: ss.x,
+          behavior: ds ? "auto" : "smooth"
         });
-        else if ((null == gU ? void 0 : gU.type) === Ip.Document) null == (tU = aU.defaultView) || tU.scrollTo({
-          top: UU.y,
-          left: UU.x,
-          behavior: uU ? "auto" : "smooth"
+        else if ((null == Gs ? void 0 : Gs.type) === lB.Document) null == (fs = Bs.defaultView) || fs.scrollTo({
+          top: ss.y,
+          left: ss.x,
+          behavior: ds ? "auto" : "smooth"
         });
         else try {
-          aU.scrollTo({
-            top: UU.y,
-            left: UU.x,
-            behavior: uU ? "auto" : "smooth"
+          Bs.scrollTo({
+            top: ss.y,
+            left: ss.x,
+            behavior: ds ? "auto" : "smooth"
           })
-        } catch (pU) {}
+        } catch (Ys) {}
       }
-      applyInput(UU) {
-        const uU = this.mirror.rgU(UU.id);
-        if (!uU) return this.debugNodeNotFound(UU, UU.id);
+      applyInput(ss) {
+        const ds = this.mirror.dGs(ss.id);
+        if (!ds) return this.debugNodeNotFound(ss, ss.id);
         try {
-          uU.checked = UU.isChecked, uU.value = UU.text
-        } catch (FU) {}
+          ds.checked = ss.isChecked, ds.value = ss.text
+        } catch (xs) {}
       }
-      applySelection(UU) {
+      applySelection(ss) {
         try {
-          const uU = new Set,
-            FU = UU.Ie.map((UU => {
+          const ds = new Set,
+            xs = ss.pL.map((ss => {
               let {
-                start: FU,
-                startOffset: tU,
-                end: aU,
-                endOffset: gU
-              } = UU;
-              const pU = this.mirror.rgU(FU),
-                nU = this.mirror.rgU(aU);
-              if (!pU || !nU) return;
-              const NU = new Range;
-              NU.setStart(pU, tU), NU.setEnd(nU, gU);
-              const dU = pU.ownerDocument,
-                AU = null == dU ? void 0 : dU.getSelection();
-              return AU && uU.add(AU), {
-                range: NU,
-                selection: AU
+                start: xs,
+                startOffset: fs,
+                end: Bs,
+                endOffset: Gs
+              } = ss;
+              const Ys = this.mirror.dGs(xs),
+                Xs = this.mirror.dGs(Bs);
+              if (!Ys || !Xs) return;
+              const rs = new Range;
+              rs.setStart(Ys, fs), rs.setEnd(Xs, Gs);
+              const Es = Ys.ownerDocument,
+                qs = null == Es ? void 0 : Es.getSelection();
+              return qs && ds.add(qs), {
+                range: rs,
+                selection: qs
               }
             }));
-          uU.forEach((UU => UU.removeAllRanges())), FU.forEach((UU => {
-            var uU;
-            return UU && (null == (uU = UU.selection) ? void 0 : uU.addRange(UU.range))
+          ds.forEach((ss => ss.removeAllRanges())), xs.forEach((ss => {
+            var ds;
+            return ss && (null == (ds = ss.selection) ? void 0 : ds.addRange(ss.range))
           }))
-        } catch (uU) {}
+        } catch (ds) {}
       }
-      applyStyleSheetMutation(UU) {
-        var uU;
-        let FU = null;
-        UU.styleId ? FU = this.styleMirror.getStyle(UU.styleId) : UU.id && (FU = (null == (uU = this.mirror.rgU(UU.id)) ? void 0 : uU.sheet) || null), FU && (UU.source === Jp.StyleSheetRule ? this.applyStyleSheetRule(UU, FU) : UU.source === Jp.StyleDeclaration && this.applyStyleDeclaration(UU, FU))
+      applyStyleSheetMutation(ss) {
+        var ds;
+        let xs = null;
+        ss.styleId ? xs = this.styleMirror.getStyle(ss.styleId) : ss.id && (xs = (null == (ds = this.mirror.dGs(ss.id)) ? void 0 : ds.sheet) || null), xs && (ss.source === yB.StyleSheetRule ? this.applyStyleSheetRule(ss, xs) : ss.source === yB.StyleDeclaration && this.applyStyleDeclaration(ss, xs))
       }
-      applyStyleSheetRule(UU, uU) {
-        var FU, tU, aU, gU;
-        if (null == (FU = UU.adds) || FU.forEach((UU => {
+      applyStyleSheetRule(ss, ds) {
+        var xs, fs, Bs, Gs;
+        if (null == (xs = ss.adds) || xs.forEach((ss => {
             let {
-              rule: FU,
-              index: tU
-            } = UU;
+              rule: xs,
+              index: fs
+            } = ss;
             try {
-              if (Array.isArray(tU)) {
+              if (Array.isArray(fs)) {
                 const {
-                  positions: UU,
-                  index: aU
-                } = sp(tU), gU = ip(uU.cssRules, UU);
-                null == gU || gU.insertRule(FU, aU)
+                  positions: ss,
+                  index: Bs
+                } = SB(fs), Gs = RB(ds.cssRules, ss);
+                null == Gs || Gs.insertRule(xs, Bs)
               } else {
-                const UU = void 0 === tU ? void 0 : Math.min(tU, uU.cssRules.length);
-                null == uU || uU.insertRule(FU, UU)
+                const ss = void 0 === fs ? void 0 : Math.min(fs, ds.cssRules.length);
+                null == ds || ds.insertRule(xs, ss)
               }
-            } catch (aU) {}
-          })), null == (tU = UU.removes) || tU.forEach((UU => {
+            } catch (Bs) {}
+          })), null == (fs = ss.removes) || fs.forEach((ss => {
             let {
-              index: FU
-            } = UU;
+              index: xs
+            } = ss;
             try {
-              if (Array.isArray(FU)) {
+              if (Array.isArray(xs)) {
                 const {
-                  positions: UU,
-                  index: tU
-                } = sp(FU), aU = ip(uU.cssRules, UU);
-                null == aU || aU.deleteRule(tU || 0)
-              } else null == uU || uU.deleteRule(FU)
-            } catch (tU) {}
-          })), "string" === typeof UU.replace) try {
-          null == (aU = uU.replace) || aU.call(uU, UU.replace)
-        } catch (pU) {}
-        if ("string" === typeof UU.replaceSync) try {
-          null == (gU = uU.replaceSync) || gU.call(uU, UU.replaceSync)
-        } catch (pU) {}
+                  positions: ss,
+                  index: fs
+                } = SB(xs), Bs = RB(ds.cssRules, ss);
+                null == Bs || Bs.deleteRule(fs || 0)
+              } else null == ds || ds.deleteRule(xs)
+            } catch (fs) {}
+          })), "string" === typeof ss.replace) try {
+          null == (Bs = ds.replace) || Bs.call(ds, ss.replace)
+        } catch (Ys) {}
+        if ("string" === typeof ss.replaceSync) try {
+          null == (Gs = ds.replaceSync) || Gs.call(ds, ss.replaceSync)
+        } catch (Ys) {}
       }
-      applyStyleDeclaration(UU, uU) {
-        if (UU.set) {
-          const FU = ip(uU.rules, UU.index);
-          (null == FU ? void 0 : FU.style) && FU.style.setProperty(UU.set.property, UU.set.value, UU.set.priority)
+      applyStyleDeclaration(ss, ds) {
+        if (ss.set) {
+          const xs = RB(ds.rules, ss.index);
+          (null == xs ? void 0 : xs.style) && xs.style.setProperty(ss.set.property, ss.set.value, ss.set.priority)
         }
-        if (UU.remove) {
-          const FU = ip(uU.rules, UU.index);
-          (null == FU ? void 0 : FU.style) && FU.style.removeProperty(UU.remove.property)
+        if (ss.remove) {
+          const xs = RB(ds.rules, ss.index);
+          (null == xs ? void 0 : xs.style) && xs.style.removeProperty(ss.remove.property)
         }
       }
-      applyAdoptedStyleSheet(UU) {
-        var uU;
-        const FU = this.mirror.rgU(UU.id);
-        if (!FU) return;
-        null == (uU = UU.styles) || uU.forEach((UU => {
-          var uU;
-          let tU = null,
-            aU = null;
-          if (vp(FU) ? aU = (null == (uU = FU.ownerDocument) ? void 0 : uU.defaultView) || null : "#document" === FU.nodeName && (aU = FU.defaultView), aU) try {
-            tU = new aU.CSSStyleSheet, this.styleMirror.add(tU, UU.styleId), this.applyStyleSheetRule({
-              source: Jp.StyleSheetRule,
-              adds: UU.rules
-            }, tU)
-          } catch (gU) {}
+      applyAdoptedStyleSheet(ss) {
+        var ds;
+        const xs = this.mirror.dGs(ss.id);
+        if (!xs) return;
+        null == (ds = ss.styles) || ds.forEach((ss => {
+          var ds;
+          let fs = null,
+            Bs = null;
+          if (eB(xs) ? Bs = (null == (ds = xs.ownerDocument) ? void 0 : ds.defaultView) || null : "#document" === xs.nodeName && (Bs = xs.defaultView), Bs) try {
+            fs = new Bs.CSSStyleSheet, this.styleMirror.add(fs, ss.styleId), this.applyStyleSheetRule({
+              source: yB.StyleSheetRule,
+              adds: ss.rules
+            }, fs)
+          } catch (Gs) {}
         }));
-        let tU = 0;
-        const aU = (UU, uU) => {
-          const FU = uU.map((UU => this.styleMirror.getStyle(UU))).filter((UU => null !== UU));
-          vp(UU) ? UU.shadowRoot.adoptedStyleSheets = FU : "#document" === UU.nodeName && (UU.adoptedStyleSheets = FU), FU.length !== uU.length && tU < 10 && (setTimeout((() => aU(UU, uU)), 0 + 100 * tU), tU++)
+        let fs = 0;
+        const Bs = (ss, ds) => {
+          const xs = ds.map((ss => this.styleMirror.getStyle(ss))).filter((ss => null !== ss));
+          eB(ss) ? ss.shadowRoot.adoptedStyleSheets = xs : "#document" === ss.nodeName && (ss.adoptedStyleSheets = xs), xs.length !== ds.length && fs < 10 && (setTimeout((() => Bs(ss, ds)), 0 + 100 * fs), fs++)
         };
-        aU(FU, UU.styleIds)
+        Bs(xs, ss.styleIds)
       }
-      legacy_resolveMissingNode(UU, uU, FU, tU) {
+      legacy_resolveMissingNode(ss, ds, xs, fs) {
         const {
-          previousId: aU,
-          nextId: gU
-        } = tU, pU = aU && UU[aU], nU = gU && UU[gU];
-        if (pU) {
+          previousId: Bs,
+          nextId: Gs
+        } = fs, Ys = Bs && ss[Bs], Xs = Gs && ss[Gs];
+        if (Ys) {
           const {
-            node: tU,
-            mutation: aU
-          } = pU;
-          uU.insertBefore(tU, FU), delete UU[aU.node.id], delete this.legacy_missingNodeRetryMap[aU.node.id], (aU.previousId || aU.nextId) && this.legacy_resolveMissingNode(UU, uU, tU, aU)
+            node: fs,
+            mutation: Bs
+          } = Ys;
+          ds.insertBefore(fs, xs), delete ss[Bs.node.id], delete this.legacy_missingNodeRetryMap[Bs.node.id], (Bs.previousId || Bs.nextId) && this.legacy_resolveMissingNode(ss, ds, fs, Bs)
         }
-        if (nU) {
+        if (Xs) {
           const {
-            node: tU,
-            mutation: aU
-          } = nU;
-          uU.insertBefore(tU, FU.nextSibling), delete UU[aU.node.id], delete this.legacy_missingNodeRetryMap[aU.node.id], (aU.previousId || aU.nextId) && this.legacy_resolveMissingNode(UU, uU, tU, aU)
+            node: fs,
+            mutation: Bs
+          } = Xs;
+          ds.insertBefore(fs, xs.nextSibling), delete ss[Bs.node.id], delete this.legacy_missingNodeRetryMap[Bs.node.id], (Bs.previousId || Bs.nextId) && this.legacy_resolveMissingNode(ss, ds, fs, Bs)
         }
       }
-      moveAndHover(UU, uU, FU, tU, aU) {
-        const gU = this.mirror.rgU(FU);
-        if (!gU) return this.debugNodeNotFound(aU, FU);
-        const pU = Cp(gU, this.iframe),
-          nU = UU * pU.absoluteScale + pU.x,
-          NU = uU * pU.absoluteScale + pU.y;
-        this.mouse.style.left = `${nU}px`, this.mouse.style.top = `${NU}px`, tU || this.drawMouseTail({
-          x: nU,
-          y: NU
-        }), this.hoverElements(gU)
+      moveAndHover(ss, ds, xs, fs, Bs) {
+        const Gs = this.mirror.dGs(xs);
+        if (!Gs) return this.debugNodeNotFound(Bs, xs);
+        const Ys = gB(Gs, this.iframe),
+          Xs = ss * Ys.absoluteScale + Ys.x,
+          rs = ds * Ys.absoluteScale + Ys.y;
+        this.mouse.style.left = `${Xs}px`, this.mouse.style.top = `${rs}px`, fs || this.drawMouseTail({
+          x: Xs,
+          y: rs
+        }), this.hoverElements(Gs)
       }
-      drawMouseTail(UU) {
+      drawMouseTail(ss) {
         if (!this.mouseTail) return;
         const {
-          lineCap: uU,
-          lineWidth: FU,
-          strokeStyle: tU,
-          duration: aU
-        } = !0 === this.config.mouseTail ? AN : Object.assign({}, AN, this.config.mouseTail), gU = () => {
+          lineCap: ds,
+          lineWidth: xs,
+          strokeStyle: fs,
+          duration: Bs
+        } = !0 === this.config.mouseTail ? EY : Object.assign({}, EY, this.config.mouseTail), Gs = () => {
           if (!this.mouseTail) return;
-          const UU = this.mouseTail.getContext("2d");
-          UU && this.tailPositions.length && (UU.clearRect(0, 0, this.mouseTail.width, this.mouseTail.height), UU.beginPath(), UU.lineWidth = FU, UU.lineCap = uU, UU.strokeStyle = tU, UU.moveTo(this.tailPositions[0].x, this.tailPositions[0].y), this.tailPositions.forEach((uU => UU.lineTo(uU.x, uU.y))), UU.stroke())
+          const ss = this.mouseTail.getContext("2d");
+          ss && this.tailPositions.length && (ss.clearRect(0, 0, this.mouseTail.width, this.mouseTail.height), ss.beginPath(), ss.lineWidth = xs, ss.lineCap = ds, ss.strokeStyle = fs, ss.moveTo(this.tailPositions[0].x, this.tailPositions[0].y), this.tailPositions.forEach((ds => ss.lineTo(ds.x, ds.y))), ss.stroke())
         };
-        this.tailPositions.push(UU), gU(), setTimeout((() => {
-          this.tailPositions = this.tailPositions.filter((uU => uU !== UU)), gU()
-        }), aU / this.speedService.state.context.timer.speed)
+        this.tailPositions.push(ss), Gs(), setTimeout((() => {
+          this.tailPositions = this.tailPositions.filter((ds => ds !== ss)), Gs()
+        }), Bs / this.speedService.state.context.timer.speed)
       }
-      hoverElements(UU) {
-        var uU;
-        null == (uU = this.lastHoveredRootNode || this.iframe.contentDocument) || uU.querySelectorAll(".\\:hover").forEach((UU => {
-          UU.classList.remove(":hover")
-        })), this.lastHoveredRootNode = UU.getRootNode();
-        let FU = UU;
-        for (; FU;) FU.classList && FU.classList.add(":hover"), FU = FU.parentElement
+      hoverElements(ss) {
+        var ds;
+        null == (ds = this.lastHoveredRootNode || this.iframe.contentDocument) || ds.querySelectorAll(".\\:hover").forEach((ss => {
+          ss.classList.remove(":hover")
+        })), this.lastHoveredRootNode = ss.getRootNode();
+        let xs = ss;
+        for (; xs;) xs.classList && xs.classList.add(":hover"), xs = xs.parentElement
       }
-      isUserInteraction(UU) {
-        return UU.type === zp.IncrementalSnapshot && (UU.data.source > Jp.Mutation && UU.data.source <= Jp.Input)
+      isUserInteraction(ss) {
+        return ss.type === TB.IncrementalSnapshot && (ss.data.source > yB.Mutation && ss.data.source <= yB.Input)
       }
       backToNormal() {
         this.nextUserInteractionEvent = null, this.speedService.state.matches("normal") || (this.speedService.send({
           type: "BACK_TO_NORMAL"
-        }), this.emitter.emit(rp.SkipEnd, {
+        }), this.emitter.emit(aB.SkipEnd, {
           speed: this.speedService.state.context.normalSpeed
         }))
       }
-      warnNodeNotFound(UU, uU) {
-        this.warn(`Node with id '${uU}' not found. `, UU)
+      warnNodeNotFound(ss, ds) {
+        this.warn(`Node with id '${ds}' not found. `, ss)
       }
-      warnCanvasMutationFailed(UU, uU) {
-        this.warn("Has error on canvas update", uU, "canvas mutation:", UU)
+      warnCanvasMutationFailed(ss, ds) {
+        this.warn("Has error on canvas update", ds, "canvas mutation:", ss)
       }
-      debugNodeNotFound(UU, uU) {
-        this.debug(`Node with id '${uU}' not found. `, UU)
+      debugNodeNotFound(ss, ds) {
+        this.debug(`Node with id '${ds}' not found. `, ss)
       }
       warn() {
         if (this.config.showWarning) {
-          for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-          this.config.logger.warn(dN, ...uU)
+          for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+          this.config.logger.warn(rY, ...ds)
         }
       }
       debug() {
         if (this.config.showDebug) {
-          for (var UU = arguments.length, uU = new Array(UU), FU = 0; FU < UU; FU++) uU[FU] = arguments[FU];
-          this.config.logger.log(dN, ...uU)
+          for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+          this.config.logger.log(rY, ...ds)
         }
       }
     }
     const {
-      addCustomEvent: KN
-    } = Sn, {
-      freezePage: xN
-    } = Sn, {
-      takeFullSnapshot: LN
-    } = Sn
+      addCustomEvent: KY
+    } = TG, {
+      freezePage: wY
+    } = TG, {
+      takeFullSnapshot: LY
+    } = TG
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

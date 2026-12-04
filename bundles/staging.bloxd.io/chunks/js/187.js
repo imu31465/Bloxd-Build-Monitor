@@ -1,427 +1,427 @@
 export const id = 187;
 export const ids = [187, 250];
 export const modules = {
-  39525: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => eU,
-      d: () => KU,
-      f: () => LU
+  39363: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Fs,
+      h: () => ws,
+      j: () => Vs
     });
-    var tU = FU(1331),
-      aU = FU.n(tU),
-      gU = FU(39566),
-      pU = FU(39564),
-      nU = FU(39582),
-      NU = FU(1424),
-      dU = FU(39533),
-      AU = FU(39573),
-      oU = FU(1548);
+    var fs = xs(1311),
+      Bs = xs.n(fs),
+      Gs = xs(39395),
+      Ys = xs(39389),
+      Xs = xs(39407),
+      rs = xs(1418),
+      Es = xs(39366),
+      qs = xs(39398),
+      Ns = xs(1518);
 
-    function WU(UU) {
+    function Ks(ss) {
       let {
-        achievementKey: uU,
-        unlockedAt: FU
-      } = UU;
+        achievementKey: ds,
+        unlockedAt: xs
+      } = ss;
       const {
-        t: tU,
-        selectedLanguage: aU
-      } = (0, NU.C)(), nU = (0, gU.i)(uU), WU = pU.h.getDefinition(uU);
-      if (!nU || !WU) return null;
-      const KU = null === FU ? WU.title : `${WU.title}\n${tU("achievements:unlockedOn",{date:(0,AU.e)(aU.code,FU)})}`;
-      return (0, oU.jsx)("span", {
+        t: fs,
+        selectedLanguage: Bs
+      } = (0, rs.I)(), Xs = (0, Gs.k)(ds), Ks = Ys.f.getDefinition(ds);
+      if (!Xs || !Ks) return null;
+      const ws = null === xs ? Ks.title : `${Ks.title}\n${fs("achievements:unlockedOn",{date:(0,qs.b)(Bs.code,xs)})}`;
+      return (0, Ns.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: KU,
-        children: (0, oU.jsx)(dU.c, {
-          scope: nU.scope,
-          id: nU.name,
+        title: ws,
+        children: (0, Ns.jsx)(Es.d, {
+          scope: Xs.scope,
+          id: Xs.name,
           locked: !1
         })
       })
     }
 
-    function KU(UU) {
+    function ws(ss) {
       let {
-        unlock: uU
-      } = UU;
+        unlock: ds
+      } = ss;
       const {
-        t: FU
-      } = (0, NU.C)();
-      return null !== uU.achKey ? (0, oU.jsx)(WU, {
-        achievementKey: uU.achKey,
-        unlockedAt: uU.achUnlockedAt
-      }) : (0, oU.jsx)("span", {
+        t: xs
+      } = (0, rs.I)();
+      return null !== ds.achKey ? (0, Ns.jsx)(Ks, {
+        achievementKey: ds.achKey,
+        unlockedAt: ds.achUnlockedAt
+      }) : (0, Ns.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: FU("achievements:secretTitle"),
-        children: (0, oU.jsx)(xU, {
-          scope: uU.achScope
+        title: xs("achievements:secretTitle"),
+        children: (0, Ns.jsx)(Ls, {
+          scope: ds.achScope
         })
       })
     }
 
-    function xU(UU) {
+    function Ls(ss) {
       let {
-        scope: uU
-      } = UU;
-      return (0, oU.jsx)(dU.c, {
-        scope: uU,
+        scope: ds
+      } = ss;
+      return (0, Ns.jsx)(Es.d, {
+        scope: ds,
         id: "",
         locked: !1,
         hidden: !0
       })
     }
 
-    function LU(UU) {
-      return pU.h.getKnownKeys(UU)
+    function Vs(ss) {
+      return Ys.f.getKnownKeys(ss)
     }
 
-    function eU(UU) {
+    function Fs(ss) {
       let {
-        showcase: uU,
-        compact: FU = !1,
-        showsEmptySlots: tU = !1
-      } = UU;
-      const gU = LU(uU);
-      return (0, oU.jsx)("div", {
-        className: aU()("AchievementShowcaseBanner", {
-          Compact: FU
+        showcase: ds,
+        compact: xs = !1,
+        showsEmptySlots: fs = !1
+      } = ss;
+      const Gs = Vs(ds);
+      return (0, Ns.jsx)("div", {
+        className: Bs()("AchievementShowcaseBanner", {
+          Compact: xs
         }),
         children: Array.from({
-          length: tU ? nU.e : gU.length
-        }, ((UU, uU) => {
-          const tU = uU < gU.length ? gU[uU] : null,
-            nU = null === tU ? null : pU.h.getDefinition(tU);
-          return (0, oU.jsxs)("div", {
-            className: aU()("AchievementShowcaseSlot", {
-              Empty: null === nU
+          length: fs ? Xs.g : Gs.length
+        }, ((ss, ds) => {
+          const fs = ds < Gs.length ? Gs[ds] : null,
+            Xs = null === fs ? null : Ys.f.getDefinition(fs);
+          return (0, Ns.jsxs)("div", {
+            className: Bs()("AchievementShowcaseSlot", {
+              Empty: null === Xs
             }),
-            children: [null !== tU && (0, oU.jsx)(WU, {
-              achievementKey: tU,
+            children: [null !== fs && (0, Ns.jsx)(Ks, {
+              achievementKey: fs,
               unlockedAt: null
-            }), !FU && nU && (0, oU.jsx)("span", {
+            }), !xs && Xs && (0, Ns.jsx)("span", {
               className: "AchievementShowcaseSlotTitle",
-              children: nU.title
+              children: Xs.title
             })]
-          }, null !== tU && void 0 !== tU ? tU : `empty${uU}`)
+          }, null !== fs && void 0 !== fs ? fs : `empty${ds}`)
         }))
       })
     }
   },
-  54477: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      PlayerProfileAchievements: () => PU,
-      default: () => GU
+  54272: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      PlayerProfileAchievements: () => Ss,
+      default: () => Rs
     });
-    FU(39516);
-    var tU = FU(55),
-      aU = FU(39610),
-      gU = FU(1424),
-      pU = FU(44793),
-      nU = FU(44809),
-      NU = FU(44801),
-      dU = FU(1667),
-      AU = FU(44732),
-      oU = FU(44735),
-      WU = FU(39595),
-      KU = FU(1548);
+    xs(39358);
+    var fs = xs(66),
+      Bs = xs(39431),
+      Gs = xs(1418),
+      Ys = xs(44763),
+      Xs = xs(44773),
+      rs = xs(44765),
+      Es = xs(1636),
+      qs = xs(44677),
+      Ns = xs(44682),
+      Ks = xs(39424),
+      ws = xs(1518);
 
-    function xU(UU) {
+    function Ls(ss) {
       let {
-        player: uU,
-        own: FU
-      } = UU;
-      const tU = (0, WU.h)({
-        ...(0, WU.e)(uU),
+        player: ds,
+        own: xs
+      } = ss;
+      const fs = (0, Ks.i)({
+        ...(0, Ks.d)(ds),
         achAll: !0
       });
-      return (0, KU.jsx)(LU, {
-        name: uU.name,
-        state: tU,
-        own: FU
+      return (0, ws.jsx)(Vs, {
+        name: ds.name,
+        state: fs,
+        own: xs
       })
     }
 
-    function LU(UU) {
+    function Vs(ss) {
       let {
-        name: uU,
-        state: FU,
-        own: tU = null
-      } = UU;
+        name: ds,
+        state: xs,
+        own: fs = null
+      } = ss;
       const {
-        t: aU
-      } = (0, gU.C)(), nU = (0, AU.d)(), dU = "loaded" === FU.status ? FU.response : null, WU = (0, NU.e)(dU, tU), {
-        snapshot: xU
-      } = WU, LU = {
-        claims: WU.claims,
-        saveShowcase: WU.saveShowcase,
-        rarities: nU,
+        t: Bs
+      } = (0, Gs.I)(), Xs = (0, qs.c)(), Es = "loaded" === xs.status ? xs.response : null, Ks = (0, rs.g)(Es, fs), {
+        snapshot: Ls
+      } = Ks, Vs = {
+        claims: Ks.claims,
+        saveShowcase: Ks.saveShowcase,
+        rarities: Xs,
         friends: null
       };
-      return (0, KU.jsxs)("div", {
+      return (0, ws.jsxs)("div", {
         className: "PlayerAchievementsCabinet",
-        children: [(0, KU.jsxs)("div", {
+        children: [(0, ws.jsxs)("div", {
           className: "PlayerAchievementsCabinetHeader",
-          children: [(0, KU.jsx)("span", {
+          children: [(0, ws.jsx)("span", {
             className: "PlayerAchievementsCabinetTitle",
-            children: aU("achievements:playerAchievements", {
-              name: uU
+            children: Bs("achievements:playerAchievements", {
+              name: ds
             })
-          }), xU && (0, KU.jsx)(pU.e, {
-            level: xU.level
+          }), Ls && (0, ws.jsx)(Ys.d, {
+            level: Ls.level
           })]
-        }), "loading" === FU.status && (0, KU.jsx)("div", {
+        }), "loading" === xs.status && (0, ws.jsx)("div", {
           className: "PlayerAchievementsCabinetLoading"
-        }), ("failed" === FU.status || dU && !xU) && (0, KU.jsx)("div", {
+        }), ("failed" === xs.status || Es && !Ls) && (0, ws.jsx)("div", {
           className: "PlayerAchievementsCabinetNote",
-          children: aU("achievements:loadFailed")
-        }), xU && (0, KU.jsx)(oU.b, {
-          snapshot: xU,
-          context: LU
+          children: Bs("achievements:loadFailed")
+        }), Ls && (0, ws.jsx)(Ns.d, {
+          snapshot: Ls,
+          context: Vs
         })]
       })
     }
-    var eU = FU(44768),
-      bU = FU(39525),
-      qU = FU(39573),
-      CU = FU(39601),
-      vU = FU(1796),
-      iU = FU(44753);
+    var Fs = xs(44725),
+      is = xs(39363),
+      Os = xs(39398),
+      ps = xs(39426),
+      us = xs(1774),
+      gs = xs(44697);
 
-    function sU(UU) {
+    function es(ss) {
       let {
-        claim: uU,
-        onClaim: FU
-      } = UU;
+        claim: ds,
+        onClaim: xs
+      } = ss;
       const {
-        t: tU,
-        selectedLanguage: aU
-      } = (0, gU.C)(), pU = aU.code, nU = (0, iU.f)(uU.keys.join()), NU = uU.keys.length, dU = NU > 0, AU = (0, qU.E)(tU, pU, uU.xp);
-      let oU = null;
-      if (uU.inGames > 0) {
-        const UU = {
-          count: uU.inGames.toLocaleString(pU)
+        t: fs,
+        selectedLanguage: Bs
+      } = (0, Gs.I)(), Ys = Bs.code, Xs = (0, gs.f)(ds.keys.join()), rs = ds.keys.length, Es = rs > 0, qs = (0, Os.N)(fs, Ys, ds.xp);
+      let Ns = null;
+      if (ds.inGames > 0) {
+        const ss = {
+          count: ds.inGames.toLocaleString(Ys)
         };
-        oU = null === uU.inGameScope ? tU(dU ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", UU) : tU(dU ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
-          ...UU,
-          game: (0, qU.l)(tU, uU.inGameScope)
+        Ns = null === ds.inGameScope ? fs(Es ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", ss) : fs(Es ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
+          ...ss,
+          game: (0, Os.t)(fs, ds.inGameScope)
         })
       }
-      return (0, KU.jsxs)("div", {
+      return (0, ws.jsxs)("div", {
         className: "PlayerProfileAchievementsClaim",
-        children: [NU > 0 && (0, KU.jsx)(vU.r, {
+        children: [rs > 0 && (0, ws.jsx)(us.l, {
           className: "PlayerProfileAchievementsClaimButton",
-          disabled: nU.claiming,
+          disabled: Xs.claiming,
           onClick: () => {
-            nU.send((() => FU(uU.keys)))
+            Xs.send((() => xs(ds.keys)))
           },
-          children: [1 === NU ? tU("achievements:profileClaimOne") : tU("achievements:profileClaimMany", {
-            count: NU.toLocaleString(pU)
-          }), ...null === AU ? [] : [AU]].join(" \xb7 ")
-        }), nU.failed && (0, KU.jsx)("span", {
+          children: [1 === rs ? fs("achievements:profileClaimOne") : fs("achievements:profileClaimMany", {
+            count: rs.toLocaleString(Ys)
+          }), ...null === qs ? [] : [qs]].join(" \xb7 ")
+        }), Xs.failed && (0, ws.jsx)("span", {
           className: "PlayerProfileAchievementsNote",
-          children: tU("achievements:claimFailed")
-        }), null !== oU && (0, KU.jsx)("span", {
+          children: fs("achievements:claimFailed")
+        }), null !== Ns && (0, ws.jsx)("span", {
           className: "PlayerProfileAchievementsNote",
-          children: oU
+          children: Ns
         })]
       })
     }
 
-    function GU(UU) {
+    function Rs(ss) {
       let {
-        player: uU,
-        isOwnProfile: FU
-      } = UU;
-      const tU = (0, WU.h)((0, WU.e)(uU));
-      return (0, KU.jsx)(PU, {
-        state: tU,
-        isOwnProfile: FU,
-        onClaim: nU.e,
+        player: ds,
+        isOwnProfile: xs
+      } = ss;
+      const fs = (0, Ks.i)((0, Ks.d)(ds));
+      return (0, ws.jsx)(Ss, {
+        state: fs,
+        isOwnProfile: xs,
+        onClaim: Xs.b,
         onSeeAll: () => {
-          ! function(UU, uU) {
-            dU.NotificationProvider.showCustomPopup({
-              body: (0, KU.jsx)(xU, {
-                player: UU,
-                own: uU
+          ! function(ss, ds) {
+            Es.NotificationProvider.showCustomPopup({
+              body: (0, ws.jsx)(Ls, {
+                player: ss,
+                own: ds
               }),
               middleScreenPopupClassName: "PlayerAchievementsCabinetPopup"
             })
-          }(uU, FU ? NU.b : null)
+          }(ds, xs ? rs.d : null)
         }
       })
     }
 
-    function PU(UU) {
-      var uU;
+    function Ss(ss) {
+      var ds;
       let {
-        state: FU,
-        isOwnProfile: tU,
-        onClaim: aU,
-        onSeeAll: pU
-      } = UU;
+        state: xs,
+        isOwnProfile: fs,
+        onClaim: Bs,
+        onSeeAll: Ys
+      } = ss;
       const {
-        t: nU
-      } = (0, gU.C)(), NU = "loaded" === FU.status ? FU.response.achView : void 0;
-      if (null === NU || NU && !(0, CU.p)(NU, tU)) return null;
-      const dU = "loaded" === FU.status && tU ? FU.response.achOwnClaimable : null;
-      return (0, KU.jsxs)("section", {
+        t: Xs
+      } = (0, Gs.I)(), rs = "loaded" === xs.status ? xs.response.achView : void 0;
+      if (null === rs || rs && !(0, ps.o)(rs, fs)) return null;
+      const Es = "loaded" === xs.status && fs ? xs.response.achOwnClaimable : null;
+      return (0, ws.jsxs)("section", {
         className: "PlayerProfileAchievements",
-        children: [(0, KU.jsx)("h2", {
+        children: [(0, ws.jsx)("h2", {
           className: "PlayerProfileAchievementsTitle SmallTextBold",
-          children: nU("achievements:tab")
-        }), "loading" === FU.status && (0, KU.jsx)("div", {
+          children: Xs("achievements:tab")
+        }), "loading" === xs.status && (0, ws.jsx)("div", {
           className: "PlayerProfileAchievementsLoading"
-        }), "failed" === FU.status && (0, KU.jsx)("div", {
+        }), "failed" === xs.status && (0, ws.jsx)("div", {
           className: "PlayerProfileAchievementsNote",
-          children: nU("achievements:loadFailed")
-        }), NU && ((null !== (uU = NU.achXp) && void 0 !== uU ? uU : 0) > 0 || (0, CU.m)(NU) ? (0, KU.jsx)(hU, {
-          view: NU,
-          isOwnProfile: tU,
-          claim: dU && (0, CU.e)(dU),
-          onClaim: aU,
-          onSeeAll: pU
-        }) : (0, KU.jsx)("div", {
+          children: Xs("achievements:loadFailed")
+        }), rs && ((null !== (ds = rs.achXp) && void 0 !== ds ? ds : 0) > 0 || (0, ps.l)(rs) ? (0, ws.jsx)(bs, {
+          view: rs,
+          isOwnProfile: fs,
+          claim: Es && (0, ps.f)(Es),
+          onClaim: Bs,
+          onSeeAll: Ys
+        }) : (0, ws.jsx)("div", {
           className: "PlayerProfileAchievementsNote",
-          children: nU("achievements:noRecordYet")
+          children: Xs("achievements:noRecordYet")
         }))]
       })
     }
 
-    function hU(UU) {
-      var uU;
+    function bs(ss) {
+      var ds;
       let {
-        view: FU,
-        isOwnProfile: nU,
-        claim: NU,
-        onClaim: dU,
-        onSeeAll: AU
-      } = UU;
+        view: xs,
+        isOwnProfile: Xs,
+        claim: rs,
+        onClaim: Es,
+        onSeeAll: qs
+      } = ss;
       const {
-        t: oU,
-        selectedLanguage: WU
-      } = (0, gU.C)(), [xU, LU] = (0, tU.useState)(!1), vU = (0, bU.f)(FU.achShowcase), iU = (0, CU.k)(FU), GU = (0, CU.g)(iU.length), PU = (0, CU.d)(FU);
-      return (0, KU.jsxs)("div", {
+        t: Ns,
+        selectedLanguage: Ks
+      } = (0, Gs.I)(), [Ls, Vs] = (0, fs.useState)(!1), us = (0, is.j)(xs.achShowcase), gs = (0, ps.k)(xs), Rs = (0, ps.j)(gs.length), Ss = (0, ps.c)(xs);
+      return (0, ws.jsxs)("div", {
         className: "PlayerProfileAchievementsBody",
-        children: [aU.b && (0, KU.jsx)(pU.e, {
-          level: (0, aU.e)(null !== (uU = FU.achXp) && void 0 !== uU ? uU : 0),
-          totalXp: nU ? FU.achXp : void 0
-        }), NU && (0, KU.jsx)(sU, {
-          claim: NU,
-          onClaim: dU
-        }), (vU.length > 0 || nU) && (0, KU.jsxs)("div", {
+        children: [Bs.c && (0, ws.jsx)(Ys.d, {
+          level: (0, Bs.i)(null !== (ds = xs.achXp) && void 0 !== ds ? ds : 0),
+          totalXp: Xs ? xs.achXp : void 0
+        }), rs && (0, ws.jsx)(es, {
+          claim: rs,
+          onClaim: Es
+        }), (us.length > 0 || Xs) && (0, ws.jsxs)("div", {
           className: "PlayerProfileAchievementsPennant",
-          children: [(0, KU.jsx)(bU.b, {
-            showcase: vU,
-            showsEmptySlots: nU
-          }), nU && 0 === vU.length && (0, KU.jsx)("div", {
+          children: [(0, ws.jsx)(is.e, {
+            showcase: us,
+            showsEmptySlots: Xs
+          }), Xs && 0 === us.length && (0, ws.jsx)("div", {
             className: "PlayerProfileAchievementsNote",
-            children: oU("achievements:showcaseHint")
+            children: Ns("achievements:showcaseHint")
           })]
-        }), iU.length > 0 && (0, KU.jsx)("div", {
+        }), gs.length > 0 && (0, ws.jsx)("div", {
           className: "PlayerProfileAchievementsSets",
-          children: (xU ? iU : iU.slice(0, GU)).map((UU => (0, KU.jsxs)("div", {
+          children: (Ls ? gs : gs.slice(0, Rs)).map((ss => (0, ws.jsxs)("div", {
             className: "PlayerProfileAchievementsSet",
-            children: [(0, KU.jsx)("span", {
+            children: [(0, ws.jsx)("span", {
               className: "PlayerProfileAchievementsSetName",
-              children: (0, qU.l)(oU, UU.achScope)
-            }), (0, KU.jsx)(eU.c, {
-              value: UU.achUnlocked,
-              target: UU.achTotal,
+              children: (0, Os.t)(Ns, ss.achScope)
+            }), (0, ws.jsx)(Fs.d, {
+              value: ss.achUnlocked,
+              target: ss.achTotal,
               compact: !0
             })]
-          }, UU.achScope)))
-        }), GU < iU.length && (0, KU.jsx)("button", {
+          }, ss.achScope)))
+        }), Rs < gs.length && (0, ws.jsx)("button", {
           type: "button",
           className: "PlayerProfileAchievementsMore",
-          "aria-expanded": xU,
+          "aria-expanded": Ls,
           onClick: () => {
-            LU(!xU)
+            Vs(!Ls)
           },
-          children: xU ? oU("achievements:showLess") : oU("achievements:moreGames", {
-            count: (iU.length - GU).toLocaleString(WU.code)
+          children: Ls ? Ns("achievements:showLess") : Ns("achievements:moreGames", {
+            count: (gs.length - Rs).toLocaleString(Ks.code)
           })
-        }), PU.length > 0 && (0, KU.jsxs)("div", {
+        }), Ss.length > 0 && (0, ws.jsxs)("div", {
           className: "PlayerProfileAchievementsRecent",
-          children: [(0, KU.jsx)("span", {
+          children: [(0, ws.jsx)("span", {
             className: "PlayerProfileAchievementsRecentLabel SmallTextLight",
-            children: oU("achievements:latest")
-          }), PU.map(((UU, uU) => {
-            var FU;
-            return (0, KU.jsx)(bU.d, {
-              unlock: UU
-            }, null !== (FU = UU.achKey) && void 0 !== FU ? FU : `secret${uU}`)
+            children: Ns("achievements:latest")
+          }), Ss.map(((ss, ds) => {
+            var xs;
+            return (0, ws.jsx)(is.h, {
+              unlock: ss
+            }, null !== (xs = ss.achKey) && void 0 !== xs ? xs : `secret${ds}`)
           }))]
-        }), (0, KU.jsx)("button", {
+        }), (0, ws.jsx)("button", {
           type: "button",
           className: "PlayerProfileAchievementsSeeAll",
-          onClick: AU,
-          children: oU("achievements:seeAll")
+          onClick: qs,
+          children: Ns("achievements:seeAll")
         })]
       })
     }
   },
-  39601: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => WU,
-      e: () => NU,
-      g: () => oU,
-      k: () => dU,
-      m: () => pU,
-      p: () => nU
+  39426: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ks,
+      f: () => rs,
+      j: () => Ns,
+      k: () => Es,
+      l: () => Ys,
+      o: () => Xs
     });
-    var tU = FU(39564),
-      aU = FU(39540),
-      gU = FU(39566);
+    var fs = xs(39389),
+      Bs = xs(39369),
+      Gs = xs(39395);
 
-    function pU(UU) {
-      return UU.achRecent.length > 0 || UU.achSets.some((UU => UU.achUnlocked > 0))
+    function Ys(ss) {
+      return ss.achRecent.length > 0 || ss.achSets.some((ss => ss.achUnlocked > 0))
     }
 
-    function nU(UU, uU) {
-      var FU;
-      return uU || (null !== (FU = UU.achXp) && void 0 !== FU ? FU : 0) > 0 || pU(UU)
+    function Xs(ss, ds) {
+      var xs;
+      return ds || (null !== (xs = ss.achXp) && void 0 !== xs ? xs : 0) > 0 || Ys(ss)
     }
 
-    function NU(UU) {
-      let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tU.h;
-      const FU = [],
-        pU = [];
-      let nU = 0;
-      for (const tU of UU) {
-        const UU = uU.getDefinition(tU);
-        UU && (uU.isClaimableIn(tU, []) ? (FU.push(tU), nU += (0, aU.U)(UU)) : pU.push((0, gU.i)(tU).scope))
+    function rs(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fs.f;
+      const xs = [],
+        Ys = [];
+      let Xs = 0;
+      for (const fs of ss) {
+        const ss = ds.getDefinition(fs);
+        ss && (ds.isClaimableIn(fs, []) ? (xs.push(fs), Xs += (0, Bs.V)(ss)) : Ys.push((0, Gs.k)(fs).scope))
       }
-      if (0 === FU.length && 0 === pU.length) return null;
-      const NU = new Set(pU);
+      if (0 === xs.length && 0 === Ys.length) return null;
+      const rs = new Set(Ys);
       return {
-        keys: FU,
-        xp: nU,
-        inGames: pU.length,
-        inGameScope: 1 === NU.size ? [...NU][0] : null
+        keys: xs,
+        xp: Xs,
+        inGames: Ys.length,
+        inGameScope: 1 === rs.size ? [...rs][0] : null
       }
     }
 
-    function dU(UU) {
-      return UU.achSets.filter((UU => UU.achScope !== aU.ab && UU.achUnlocked > 0)).sort(((UU, uU) => uU.achUnlocked - UU.achUnlocked || uU.achUnlocked / uU.achTotal - UU.achUnlocked / UU.achTotal))
+    function Es(ss) {
+      return ss.achSets.filter((ss => ss.achScope !== Bs._ && ss.achUnlocked > 0)).sort(((ss, ds) => ds.achUnlocked - ss.achUnlocked || ds.achUnlocked / ds.achTotal - ss.achUnlocked / ss.achTotal))
     }
-    const AU = 4;
+    const qs = 4;
 
-    function oU(UU) {
-      return UU > AU + 1 ? AU : UU
+    function Ns(ss) {
+      return ss > qs + 1 ? qs : ss
     }
 
-    function WU(UU) {
-      return UU.achRecent.filter((uU => null === uU.achKey || !UU.achShowcase.includes(uU.achKey)))
+    function Ks(ss) {
+      return ss.achRecent.filter((ds => null === ds.achKey || !ss.achShowcase.includes(ds.achKey)))
     }
   },
-  10877: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => nU,
-      g: () => NU
+  10929: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Xs,
+      f: () => rs
     });
-    var tU = FU(22),
-      aU = FU(1646),
-      gU = FU(101);
-    const pU = {
+    var fs = xs(16),
+      Bs = xs(1621),
+      Gs = xs(117);
+    const Ys = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -469,36 +469,36 @@ export const modules = {
       }
     };
 
-    function nU() {
-      return (0, gU.isMobile)() && "function" === typeof navigator.vibrate
+    function Xs() {
+      return (0, Gs.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const NU = new class {
-      constructor(UU) {
-        this.deps = UU, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const rs = new class {
+      constructor(ss) {
+        this.deps = ss, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(UU, uU) {
-        var FU;
+      play(ss, ds) {
+        var xs;
         if (!this.deps.enabled()) return;
-        const tU = pU[UU],
-          aU = null !== uU && void 0 !== uU ? uU : tU.pattern;
-        if (null === aU) return void console.warn("No vibration pattern for", UU);
-        const gU = this.deps.now();
-        gU - this.lastAnyAt < 40 && tU.priority < this.playingPriority || gU - (null !== (FU = this.lastAt.get(UU)) && void 0 !== FU ? FU : -1 / 0) < tU.minGapMs || gU < this.playingUntil && tU.priority < this.playingPriority || (this.lastAt.set(UU, gU), this.lastAnyAt = gU, this.playingUntil = gU + aU.reduce(((UU, uU) => UU + uU), 0), this.playingPriority = tU.priority, this.deps.vibrate(aU))
+        const fs = Ys[ss],
+          Bs = null !== ds && void 0 !== ds ? ds : fs.pattern;
+        if (null === Bs) return void console.warn("No vibration pattern for", ss);
+        const Gs = this.deps.now();
+        Gs - this.lastAnyAt < 40 && fs.priority < this.playingPriority || Gs - (null !== (xs = this.lastAt.get(ss)) && void 0 !== xs ? xs : -1 / 0) < fs.minGapMs || Gs < this.playingUntil && fs.priority < this.playingPriority || (this.lastAt.set(ss, Gs), this.lastAnyAt = Gs, this.playingUntil = Gs + Bs.reduce(((ss, ds) => ss + ds), 0), this.playingPriority = fs.priority, this.deps.vibrate(Bs))
       }
     }({
-      vibrate: UU => {
-        navigator.vibrate([...UU])
+      vibrate: ss => {
+        navigator.vibrate([...ss])
       },
       now: () => performance.now(),
-      enabled: () => nU() && tU.d.get("isTouchScreen") && tU.d.get("clientEscMenuOptions").vibration && !(0, aU.g)()
+      enabled: () => Xs() && fs.c.get("isTouchScreen") && fs.c.get("clientEscMenuOptions").vibration && !(0, Bs.e)()
     })
   },
-  36838: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => tU
+  36778: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs
     });
-    const tU = 10
+    const fs = 10
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

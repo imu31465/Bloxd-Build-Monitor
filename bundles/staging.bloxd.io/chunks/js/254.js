@@ -1,63 +1,63 @@
 export const id = 254;
 export const ids = [254, 645];
 export const modules = {
-  56179: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      CharacterCustomisationUI: () => nu
+  55998: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      CharacterCustomisationUI: () => Xj
     });
-    var tU = FU(55),
-      aU = FU(3450),
-      gU = FU(5510),
-      pU = FU(5483),
-      nU = FU(1342),
-      NU = FU(1345),
-      dU = FU(1331),
-      AU = FU.n(dU),
-      oU = FU(1487),
-      WU = FU(703),
-      KU = FU(692),
-      xU = FU(1424),
-      LU = FU(3516),
-      eU = FU(1906),
-      bU = FU(4089),
-      qU = FU(36857),
-      CU = FU(3523),
-      vU = FU(5065),
-      iU = FU(2453),
-      sU = FU(1796),
-      GU = FU(3458),
-      PU = FU(3721),
-      hU = FU(22),
-      EU = FU(4166),
-      yU = FU(1849),
-      cU = FU(2305);
-    class zU {
+    var fs = xs(66),
+      Bs = xs(3426),
+      Gs = xs(5370),
+      Ys = xs(5351),
+      Xs = xs(1331),
+      rs = xs(1339),
+      Es = xs(1311),
+      qs = xs.n(Es),
+      Ns = xs(776),
+      Ks = xs(721),
+      ws = xs(705),
+      Ls = xs(1418),
+      Vs = xs(3499),
+      Fs = xs(1890),
+      is = xs(4029),
+      Os = xs(36802),
+      ps = xs(3505),
+      us = xs(4960),
+      gs = xs(2421),
+      es = xs(1774),
+      Rs = xs(3438),
+      Ss = xs(3698),
+      bs = xs(16),
+      Ws = xs(4098),
+      cs = xs(1831),
+      Hs = xs(2268);
+    class vs {
       constructor() {
         this.slots = new Map, this.before = new Map, this.accountId = null
       }
-      moveTo(UU) {
-        null !== UU && UU !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = UU)
+      moveTo(ss) {
+        null !== ss && ss !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = ss)
       }
-      isFor(UU) {
-        return null === this.accountId || this.accountId === UU
+      isFor(ss) {
+        return null === this.accountId || this.accountId === ss
       }
-      overlay(UU) {
-        let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
-        return UU.map(((UU, FU) => {
-          var tU, aU;
-          return null !== (tU = null !== (aU = this.slots.get(FU)) && void 0 !== aU ? aU : uU.get(FU)) && void 0 !== tU ? tU : UU
+      overlay(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
+        return ss.map(((ss, xs) => {
+          var fs, Bs;
+          return null !== (fs = null !== (Bs = this.slots.get(xs)) && void 0 !== Bs ? Bs : ds.get(xs)) && void 0 !== fs ? fs : ss
         }))
       }
     }
-    class JU extends EU.d {
+    class Us extends Ws.c {
       constructor() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new zU;
-        super("saved outfits", (async uU => {
-          const FU = UU.isFor(uU.whamm),
-            tU = new Map(UU.slots),
-            aU = await yU.e.getSavedOutfits(uU);
-          return FU ? UU.overlay(aU, tU) : aU
-        })), this.unsaved = UU, this.started = !1, this.sending = !1
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new vs;
+        super("saved outfits", (async ds => {
+          const xs = ss.isFor(ds.whamm),
+            fs = new Map(ss.slots),
+            Bs = await cs.b.getSavedOutfits(ds);
+          return xs ? ss.overlay(Bs, fs) : Bs
+        })), this.unsaved = ss, this.started = !1, this.sending = !1
       }
       ensureLoaded() {
         if (this.started) {
@@ -65,265 +65,265 @@ export const modules = {
         } else this.started = !0, this.watchAccount();
         this.refresh()
       }
-      save(UU, uU) {
-        var FU, tU;
-        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(UU)) || this.unsaved.before.set(UU, null !== (FU = null === (tU = this.getState().data) || void 0 === tU ? void 0 : tU[UU]) && void 0 !== FU ? FU : {});
-        this.unsaved.slots.set(UU, uU), this.update((FU => FU.map(((FU, tU) => tU === UU ? uU : FU)))), this.sending || this.sendUnsaved()
+      save(ss, ds) {
+        var xs, fs;
+        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(ss)) || this.unsaved.before.set(ss, null !== (xs = null === (fs = this.getState().data) || void 0 === fs ? void 0 : fs[ss]) && void 0 !== xs ? xs : {});
+        this.unsaved.slots.set(ss, ds), this.update((xs => xs.map(((xs, fs) => fs === ss ? ds : xs)))), this.sending || this.sendUnsaved()
       }
-      clear(UU) {
-        this.save(UU, {})
+      clear(ss) {
+        this.save(ss, {})
       }
       async sendUnsaved() {
         this.sending = !0;
-        let UU = !1;
+        let ss = !1;
         for (; this.unsaved.slots.size > 0;) {
-          const FU = new Map(this.unsaved.slots);
-          let tU = this.getState().accountId;
+          const xs = new Map(this.unsaved.slots);
+          let fs = this.getState().accountId;
           try {
-            const UU = await NU.userContextManager.getCurrentUserContext();
-            if (tU = UU.whamm, this.unsaved.moveTo(UU.whamm), 0 === this.unsaved.slots.size) {
+            const ss = await rs.userContextManager.getCurrentUserContext();
+            if (fs = ss.whamm, this.unsaved.moveTo(ss.whamm), 0 === this.unsaved.slots.size) {
               this.refresh();
               break
             }
             const {
-              accountId: uU,
-              data: aU
+              accountId: ds,
+              data: Bs
             } = this.getState();
-            let gU = aU;
-            uU === UU.whamm && null !== gU || (gU = this.unsaved.overlay(await yU.e.getSavedOutfits(UU)), this.refresh()), await yU.e.setSavedOutfits(UU, gU), this.unsaved.isFor(UU.whamm) && gU.forEach(((UU, uU) => {
-              const tU = this.unsaved.slots.get(uU);
-              void 0 === tU || tU === FU.get(uU) ? this.unsaved.before.delete(uU) : this.unsaved.before.set(uU, UU)
+            let Gs = Bs;
+            ds === ss.whamm && null !== Gs || (Gs = this.unsaved.overlay(await cs.b.getSavedOutfits(ss)), this.refresh()), await cs.b.setSavedOutfits(ss, Gs), this.unsaved.isFor(ss.whamm) && Gs.forEach(((ss, ds) => {
+              const fs = this.unsaved.slots.get(ds);
+              void 0 === fs || fs === xs.get(ds) ? this.unsaved.before.delete(ds) : this.unsaved.before.set(ds, ss)
             }))
-          } catch (uU) {
-            if (console.error("Failed to save outfits", uU), this.getState().accountId === tU && [...this.unsaved.slots].every((UU => {
-                let [uU, tU] = UU;
-                return FU.get(uU) === tU
+          } catch (ds) {
+            if (console.error("Failed to save outfits", ds), this.getState().accountId === fs && [...this.unsaved.slots].every((ss => {
+                let [ds, fs] = ss;
+                return xs.get(ds) === fs
               }))) {
-              const uU = [...FU.values()].every(qU.h);
-              cU.i.showMessage({
-                translationKey: uU ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
+              const ds = [...xs.values()].every(Os.m);
+              Hs.g.showMessage({
+                translationKey: ds ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
               });
-              const tU = new Map(this.unsaved.before);
-              this.unsaved.before.clear(), this.update((UU => UU.map(((UU, uU) => {
-                var FU;
-                return null !== (FU = tU.get(uU)) && void 0 !== FU ? FU : UU
-              })))), UU = !0
+              const fs = new Map(this.unsaved.before);
+              this.unsaved.before.clear(), this.update((ss => ss.map(((ss, ds) => {
+                var xs;
+                return null !== (xs = fs.get(ds)) && void 0 !== xs ? xs : ss
+              })))), ss = !0
             }
           }
-          for (const [UU, uU] of FU) this.unsaved.slots.get(UU) === uU && this.unsaved.slots.delete(UU)
+          for (const [ss, ds] of xs) this.unsaved.slots.get(ss) === ds && this.unsaved.slots.delete(ss)
         }
-        this.sending = !1, UU && this.refresh()
+        this.sending = !1, ss && this.refresh()
       }
     }
-    const SU = new JU;
-    var ZU = FU(56184),
-      jU = FU(1900),
-      QU = FU(3509),
-      rU = FU(4874),
-      IU = FU(5061),
-      kU = FU(3467),
-      BU = FU(1712);
-    FU(36805), FU(5067);
+    const Ts = new Us;
+    var ys = xs(56005),
+      Zs = xs(1886),
+      Cs = xs(3491),
+      As = xs(4754),
+      zs = xs(4952),
+      as = xs(3441),
+      ls = xs(1676);
+    xs(36740), xs(4965);
     Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI;
-    FU(5709);
-    var MU = FU(2497),
-      XU = FU(4461),
-      RU = FU(5071),
-      fU = FU(1679),
-      lU = FU(3763),
-      OU = FU(1667),
-      TU = FU(1548);
+    xs(5542);
+    var os = xs(2452),
+      ms = xs(4387),
+      Is = xs(4977),
+      Qs = xs(1646),
+      ks = xs(3745),
+      Ps = xs(1636),
+      ns = xs(1518);
 
-    function HU(UU) {
+    function Ms(ss) {
       let {
-        wornOutfit: uU,
-        onApply: FU,
-        onOverwrite: aU,
-        onDelete: gU
-      } = UU;
+        wornOutfit: ds,
+        onApply: xs,
+        onOverwrite: Bs,
+        onDelete: Gs
+      } = ss;
       const {
-        t: pU
-      } = (0, xU.C)(), {
-        accountId: NU,
-        data: dU
-      } = (0, EU.i)(SU, !1), {
-        userContext: oU
-      } = (0, nU.b)();
+        t: Ys
+      } = (0, Ls.I)(), {
+        accountId: rs,
+        data: Es
+      } = (0, Ws.j)(Ts, !1), {
+        userContext: Ns
+      } = (0, Xs.d)();
 
-      function WU(UU) {
-        var FU;
-        return (0, qU.c)(null !== (FU = SU.getState().data) && void 0 !== FU ? FU : [], uU, UU) ? (cU.i.showMessage({
+      function Ks(ss) {
+        var xs;
+        return (0, Os.d)(null !== (xs = Ts.getState().data) && void 0 !== xs ? xs : [], ds, ss) ? (Hs.g.showMessage({
           translationKey: "homePage:outfitAlreadySaved"
-        }), !1) : (SU.save(UU, uU), !0)
+        }), !1) : (Ts.save(ss, ds), !0)
       }
-      return (0, tU.useEffect)((() => {
-        SU.ensureLoaded()
-      }), []), null === dU || NU !== oU.whamm ? null : (0, TU.jsxs)("div", {
+      return (0, fs.useEffect)((() => {
+        Ts.ensureLoaded()
+      }), []), null === Es || rs !== Ns.whamm ? null : (0, ns.jsxs)("div", {
         className: "CosmeticPackGroup SavedOutfits",
-        children: [(0, TU.jsx)("div", {
+        children: [(0, ns.jsx)("div", {
           className: "CosmeticPackGroupLabel",
-          children: (0, TU.jsx)("span", {
+          children: (0, ns.jsx)("span", {
             className: "CosmeticPackGroupLabelName",
-            children: pU("homePage:myOutfits")
+            children: Ys("homePage:myOutfits")
           })
-        }), (0, TU.jsx)("div", {
+        }), (0, ns.jsx)("div", {
           className: "CharacterPresetsGrid SavedOutfitsGrid",
-          children: dU.map(((UU, tU) => {
-            const nU = (0, qU.h)(UU);
-            return (0, TU.jsxs)("div", {
-              className: AU()("SavedOutfitSlot", {
-                SavedOutfitSlotFilled: !nU
+          children: Es.map(((ss, fs) => {
+            const Xs = (0, Os.m)(ss);
+            return (0, ns.jsxs)("div", {
+              className: qs()("SavedOutfitSlot", {
+                SavedOutfitSlotFilled: !Xs
               }),
-              children: [(0, TU.jsxs)("div", {
-                ...(0, sU.ib)(),
-                role: nU ? "button" : "link",
+              children: [(0, ns.jsxs)("div", {
+                ...(0, es.ib)(),
+                role: Xs ? "button" : "link",
                 "data-pad-focusable": !0,
-                className: AU()("CharacterPresetCard SavedOutfitCard", {
-                  SavedOutfitCardEmpty: nU,
-                  CharacterPresetCardActive: !nU && (0, qU.f)(UU, uU)
+                className: qs()("CharacterPresetCard SavedOutfitCard", {
+                  SavedOutfitCardEmpty: Xs,
+                  CharacterPresetCardActive: !Xs && (0, Os.g)(ss, ds)
                 }),
                 onClick: () => {
-                  nU ? WU(tU) : FU(UU)
+                  Xs ? Ks(fs) : xs(ss)
                 },
-                children: [nU && (0, TU.jsxs)(TU.Fragment, {
-                  children: [(0, TU.jsx)(BU.c, {
+                children: [Xs && (0, ns.jsxs)(ns.Fragment, {
+                  children: [(0, ns.jsx)(ls.e, {
                     name: "plus"
-                  }), pU("homePage:saveOutfit")]
-                }), !nU && (0, TU.jsxs)(TU.Fragment, {
-                  children: [(0, TU.jsx)("div", {
+                  }), Ys("homePage:saveOutfit")]
+                }), !Xs && (0, ns.jsxs)(ns.Fragment, {
+                  children: [(0, ns.jsx)("div", {
                     className: "SavedOutfitCardPicture",
-                    children: (0, TU.jsx)(lU.d, {
-                      cosmetics: UU
+                    children: (0, ns.jsx)(ks.e, {
+                      cosmetics: ss
                     })
-                  }), (0, TU.jsx)(sU.bb, {
+                  }), (0, ns.jsx)(es.Z, {
                     padSecondaryLabelKey: "homePage:saveOutfit",
                     stopPropagation: !0,
                     onClick: () => {
-                      (0, qU.f)(uU, UU) || WU(tU) && aU(tU, UU)
+                      (0, Os.g)(ds, ss) || Ks(fs) && Bs(fs, ss)
                     },
-                    children: pU("general:save")
+                    children: Ys("general:save")
                   })]
                 })]
-              }), !nU && (0, TU.jsx)("button", {
+              }), !Xs && (0, ns.jsx)("button", {
                 type: "button",
                 className: "SavedOutfitDeleteButton",
                 "data-pad-destructive": !0,
-                "aria-label": pU("general:delete"),
-                title: pU("general:delete"),
+                "aria-label": Ys("general:delete"),
+                title: Ys("general:delete"),
                 onClick: () => {
-                  !async function(UU, uU) {
-                    const FU = await OU.NotificationProvider.showPromptPopup({
+                  !async function(ss, ds) {
+                    const xs = await Ps.NotificationProvider.showPromptPopup({
                         title: "homePage:deleteOutfitConfirm",
                         confirmText: "general:delete",
                         cancelText: "general:cancel",
                         destructive: !0
                       }).getResult(),
                       {
-                        accountId: tU,
-                        data: aU
-                      } = SU.getState();
-                    !0 === FU && tU === NU && null !== aU && (0, qU.g)(aU[UU], uU) && (SU.clear(UU), gU(UU))
-                  }(tU, UU)
+                        accountId: fs,
+                        data: Bs
+                      } = Ts.getState();
+                    !0 === xs && fs === rs && null !== Bs && (0, Os.j)(Bs[ss], ds) && (Ts.clear(ss), Gs(ss))
+                  }(fs, ss)
                 },
-                children: (0, TU.jsx)(BU.c, {
+                children: (0, ns.jsx)(ls.e, {
                   name: "trash-can"
                 })
               })]
-            }, tU)
+            }, fs)
           }))
         })]
       })
     }
-    var mU = FU(384),
-      wU = FU(1670);
+    var ts = xs(456),
+      hs = xs(1644);
 
-    function YU() {
-      (0, GU.p)({
+    function Ds() {
+      (0, Rs.q)({
         mode: "self",
         source: "characterCustomisation",
         openItem: "superRank"
       })
     }
 
-    function VU(UU) {
+    function sj(ss) {
       let {
-        hU: uU,
-        EU: FU,
-        missingRanks: tU,
-        playerRanks: aU,
-        canBuy: gU,
-        closePopup: pU
-      } = UU;
+        pj: ds,
+        uj: xs,
+        missingRanks: fs,
+        playerRanks: Bs,
+        canBuy: Gs,
+        closePopup: Ys
+      } = ss;
       const {
-        t: nU
-      } = (0, xU.C)(), NU = (0, PU.l)(Date.now()), dU = KU.n.find((UU => aU.includes(UU.rank))), AU = nU((void 0 === dU ? NU : (0, PU.j)(dU.id)).nameKey), {
-        title: oU,
-        subtitle: LU,
-        textOpts: eU,
-        soldRankUnlocks: bU
-      } = function(UU, uU, FU, tU) {
-        const aU = UU.find((UU => !(0, KU.i)(KU.n, UU)));
-        if (void 0 === aU) return {
-          title: FU.unlockWithKey,
+        t: Xs
+      } = (0, Ls.I)(), rs = (0, Ss.p)(Date.now()), Es = ws.k.find((ss => Bs.includes(ss.rank))), qs = Xs((void 0 === Es ? rs : (0, Ss.k)(Es.id)).nameKey), {
+        title: Ns,
+        subtitle: Vs,
+        textOpts: Fs,
+        soldRankUnlocks: is
+      } = function(ss, ds, xs, fs) {
+        const Bs = ss.find((ss => !(0, ws.e)(ws.k, ss)));
+        if (void 0 === Bs) return {
+          title: xs.unlockWithKey,
           soldRankUnlocks: !0
         };
-        if ("youtuber" === aU) return {
+        if ("youtuber" === Bs) return {
           title: "homePage:youtuberCape",
           subtitle: "homePage:youtuberCapeHow",
           textOpts: {
             subtitle: {
-              tierRank: tU
+              tierRank: fs
             }
           },
           soldRankUnlocks: !1
         };
-        const gU = {
-          rank: WU.k[aU].chatTag[0].str
+        const Gs = {
+          rank: Ks.m[Bs].chatTag[0].str
         };
         return {
           title: "homePage:creatorCape",
-          subtitle: uU.some(WU.v) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
+          subtitle: ds.some(Ks.v) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
           textOpts: {
-            title: gU,
+            title: Gs,
             subtitle: {
-              ...gU,
-              tierRank: tU
+              ...Gs,
+              tierRank: fs
             }
           },
           soldRankUnlocks: !1
         }
-      }(tU, aU, NU, AU), qU = gU && bU;
-      return (0, TU.jsx)(wU.j, {
+      }(fs, Bs, rs, qs), Os = Gs && is;
+      return (0, ns.jsx)(hs.h, {
         className: "RankLockedCosmeticPopup",
-        title: oU,
-        subtitle: LU,
-        textOpts: eU,
-        confirm: qU ? {
+        title: Ns,
+        subtitle: Vs,
+        textOpts: Fs,
+        confirm: Os ? {
           text: "general:getItNow",
           onClick: () => {
-            pU(), YU()
+            Ys(), Ds()
           }
         } : {
           text: "general:ok",
-          onClick: pU
+          onClick: Ys
         },
-        cancel: qU ? {
+        cancel: Os ? {
           text: "general:cancel",
-          onClick: pU
+          onClick: Ys
         } : void 0,
-        children: (0, TU.jsx)("div", {
+        children: (0, ns.jsx)("div", {
           className: "RankLockedCosmeticPicture",
-          children: (0, TU.jsx)(RU.d, {
-            hU: uU,
-            EU: FU
+          children: (0, ns.jsx)(Is.b, {
+            pj: ds,
+            uj: xs
           })
         })
       })
     }
-    var DU = FU(36846),
-      Uu = FU(36848),
-      uu = FU(3591);
-    const Fu = {
+    var jj = xs(36785),
+      dj = xs(36793),
+      xj = xs(3577);
+    const fj = {
       skin: "homePage:getTriedOnSkin",
       hat: "homePage:getTriedOnHat",
       head: "homePage:getTriedOnHead",
@@ -342,652 +342,652 @@ export const modules = {
       hands: "homePage:getTriedOnHands"
     };
 
-    function tu(UU) {
+    function Jj(ss) {
       let {
-        gets: uU
-      } = UU;
+        gets: ds
+      } = ss;
       const {
-        t: FU
-      } = (0, xU.C)();
-      return (0, TU.jsx)("div", {
+        t: xs
+      } = (0, Ls.I)();
+      return (0, ns.jsx)("div", {
         className: "CharCustomisationGetTriedOn",
-        children: uU.map((UU => {
+        children: ds.map((ss => {
           let {
-            kind: uU,
-            pack: tU
-          } = UU;
-          return (0, TU.jsxs)(sU.r, {
+            kind: ds,
+            pack: fs
+          } = ss;
+          return (0, ns.jsxs)(es.l, {
             className: "CharCustomisationGetPiece",
             onClick: () => {
-              (0, rU.h)(tU, "triedOnGet")
+              (0, As.h)(fs, "triedOnGet")
             },
-            children: [(0, TU.jsx)(BU.c, {
+            children: [(0, ns.jsx)(ls.e, {
               name: "store"
-            }), "characters" === uU ? FU("homePage:getPack", {
-              name: (0, uu.k)(tU)
-            }) : FU(Fu[uU])]
-          }, uU + tU)
+            }), "characters" === ds ? xs("homePage:getPack", {
+              name: (0, xj.g)(fs)
+            }) : xs(fj[ds])]
+          }, ds + fs)
         }))
       })
     }
-    var au = FU(36864);
+    var Bj = xs(36808);
 
-    function gu(UU) {
+    function Gj(ss) {
       let {
-        pack: uU,
-        ownedPacks: FU,
-        showStoreLink: tU = !1,
-        children: aU
-      } = UU;
+        pack: ds,
+        ownedPacks: xs,
+        showStoreLink: fs = !1,
+        children: Bs
+      } = ss;
       const {
-        t: gU
-      } = (0, xU.C)(), pU = jU.e[uU].purchasable && !FU.includes(uU) && jU.y.includes(uU), nU = rU.l[uU];
-      return (0, TU.jsxs)("div", {
-        className: AU()("CosmeticPackGroup", {
-          CosmeticPackGroupLocked: pU
+        t: Gs
+      } = (0, Ls.I)(), Ys = Zs.b[ds].purchasable && !xs.includes(ds) && Zs.m.includes(ds), Xs = As.l[ds];
+      return (0, ns.jsxs)("div", {
+        className: qs()("CosmeticPackGroup", {
+          CosmeticPackGroupLocked: Ys
         }),
-        children: [nU && (0, TU.jsx)(nU, {}), (0, TU.jsxs)("div", {
+        children: [Xs && (0, ns.jsx)(Xs, {}), (0, ns.jsxs)("div", {
           className: "CosmeticPackGroupLabel",
-          children: [(0, TU.jsx)("span", {
+          children: [(0, ns.jsx)("span", {
             className: "CosmeticPackGroupLabelName",
-            children: (0, uu.k)(uU)
-          }), (pU || tU) && (0, TU.jsxs)(sU.P, {
+            children: (0, xj.g)(ds)
+          }), (Ys || fs) && (0, ns.jsxs)(es.J, {
             onClick: () => {
-              pU ? (0, rU.h)(uU) : (0, GU.p)({
+              Ys ? (0, As.h)(ds) : (0, Rs.q)({
                 mode: "self",
                 source: "characterCustomisation"
               })
             },
-            children: [(0, TU.jsx)(BU.c, {
+            children: [(0, ns.jsx)(ls.e, {
               name: "store"
-            }), " ", gU("general:viewInShop")]
+            }), " ", Gs("general:viewInShop")]
           })]
-        }), pU && "bee" === uU && (0, TU.jsx)(rU.c, {}), aU]
+        }), Ys && "bee" === ds && (0, ns.jsx)(As.d, {}), Bs]
       })
     }
 
-    function pu(UU) {
+    function Yj(ss) {
       let {
-        equippedEmoteIds: uU,
-        ownedPacks: FU,
-        canBuy: tU,
-        onUpdateLoadout: aU,
-        onEmoteSelected: gU,
-        onEquipPreviewSkin: pU
-      } = UU;
+        equippedEmoteIds: ds,
+        ownedPacks: xs,
+        canBuy: fs,
+        onUpdateLoadout: Bs,
+        onEmoteSelected: Gs,
+        onEquipPreviewSkin: Ys
+      } = ss;
       const {
-        t: nU
-      } = (0, xU.C)(), NU = new Set(uU), dU = new Map, WU = Object.keys(LU.g.emote).sort(((UU, uU) => {
-        var FU, tU, aU, gU;
-        return (null !== (FU = null === (tU = (0, LU.i)("emote", UU)) || void 0 === tU ? void 0 : tU.clientIdx) && void 0 !== FU ? FU : 0) - (null !== (aU = null === (gU = (0, LU.i)("emote", uU)) || void 0 === gU ? void 0 : gU.clientIdx) && void 0 !== aU ? aU : 0)
-      })).filter((UU => {
-        const uU = (0, LU.l)("emote", UU),
-          aU = (0, QU.G)("emote", UU, FU);
-        return !(uU.purchasable && !aU && !tU) && (uU.clientSelectable || aU)
+        t: Xs
+      } = (0, Ls.I)(), rs = new Set(ds), Es = new Map, Ks = Object.keys(Vs.f.emote).sort(((ss, ds) => {
+        var xs, fs, Bs, Gs;
+        return (null !== (xs = null === (fs = (0, Vs.l)("emote", ss)) || void 0 === fs ? void 0 : fs.clientIdx) && void 0 !== xs ? xs : 0) - (null !== (Bs = null === (Gs = (0, Vs.l)("emote", ds)) || void 0 === Gs ? void 0 : Gs.clientIdx) && void 0 !== Bs ? Bs : 0)
+      })).filter((ss => {
+        const ds = (0, Vs.p)("emote", ss),
+          Bs = (0, Cs.J)("emote", ss, xs);
+        return !(ds.purchasable && !Bs && !fs) && (ds.clientSelectable || Bs)
       }));
-      for (const AU of WU) {
-        const UU = (0, LU.i)("emote", AU).cosmeticPack;
-        dU.has(UU) || dU.set(UU, []), dU.get(UU).push(AU)
+      for (const qs of Ks) {
+        const ss = (0, Vs.l)("emote", qs).cosmeticPack;
+        Es.has(ss) || Es.set(ss, []), Es.get(ss).push(qs)
       }
-      const KU = Array.from(dU.keys());
-      return (0, TU.jsxs)("div", {
+      const ws = Array.from(Es.keys());
+      return (0, ns.jsxs)("div", {
         className: "CharCustomisPartSelectorWrapper",
-        children: [!1, (0, TU.jsxs)("div", {
+        children: [!1, (0, ns.jsxs)("div", {
           className: "EmoteLoadoutSummary",
-          children: [(0, TU.jsx)("span", {
+          children: [(0, ns.jsx)("span", {
             className: "EmoteLoadoutSummaryText SmallTextBold",
-            children: nU("emotes:equippedCount", {
-              count: uU.length,
-              max: oU.k
+            children: Xs("emotes:equippedCount", {
+              count: ds.length,
+              max: Ns.m
             })
-          }), (0, TU.jsx)("span", {
+          }), (0, ns.jsx)("span", {
             className: "EmoteLoadoutSummaryHint SmallTextLight",
-            children: nU("emotes:loadoutHint")
+            children: Xs("emotes:loadoutHint")
           })]
-        }), KU.map((UU => {
-          const tU = dU.get(UU);
-          return (0, TU.jsx)(gu, {
-            pack: UU,
-            ownedPacks: FU,
-            children: (0, TU.jsx)("div", {
+        }), ws.map((ss => {
+          const fs = Es.get(ss);
+          return (0, ns.jsx)(Gj, {
+            pack: ss,
+            ownedPacks: xs,
+            children: (0, ns.jsx)("div", {
               className: "CosmeticPackGroupItems",
-              children: tU.map((UU => {
-                var tU;
-                const pU = uU.indexOf(UU),
-                  dU = -1 !== pU,
-                  WU = uU.length >= oU.k,
-                  KU = (0, Uu.i)("emote", UU, FU),
-                  xU = KU || !dU && WU,
-                  LU = (0, CU.g)(UU);
-                return (0, TU.jsxs)("div", {
-                  className: AU()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
-                    SelectedCharCustomPartWrapper: dU
+              children: fs.map((ss => {
+                var fs;
+                const Ys = ds.indexOf(ss),
+                  Es = -1 !== Ys,
+                  Ks = ds.length >= Ns.m,
+                  ws = (0, dj.k)("emote", ss, xs),
+                  Ls = ws || !Es && Ks,
+                  Vs = (0, ps.l)(ss);
+                return (0, ns.jsxs)("div", {
+                  className: qs()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
+                    SelectedCharCustomPartWrapper: Es
                   }),
                   onClick: () => {
-                    gU(UU)
+                    Gs(ss)
                   },
-                  children: [(0, TU.jsxs)("div", {
+                  children: [(0, ns.jsxs)("div", {
                     className: "CharCustomPart EmoteCustomPart",
-                    children: [(0, TU.jsx)("div", {
+                    children: [(0, ns.jsx)("div", {
                       className: "EmoteCustomPartIcon",
                       style: {
-                        backgroundImage: `url(${(0,XU.e)("emote",UU)})`
+                        backgroundImage: `url(${(0,ms.e)("emote",ss)})`
                       },
                       "aria-hidden": !0
-                    }), (0, TU.jsx)("span", {
+                    }), (0, ns.jsx)("span", {
                       className: "EmoteCustomPartLabel SmallTextBold",
-                      children: null !== (tU = null === LU || void 0 === LU ? void 0 : LU.displayName) && void 0 !== tU ? tU : UU
+                      children: null !== (fs = null === Vs || void 0 === Vs ? void 0 : Vs.displayName) && void 0 !== fs ? fs : ss
                     })]
-                  }), (0, TU.jsxs)("div", {
+                  }), (0, ns.jsxs)("div", {
                     className: "EmoteCustomPartToggleContainer",
-                    children: [dU && (0, TU.jsx)("span", {
+                    children: [Es && (0, ns.jsx)("span", {
                       className: "EmoteCustomPartSlotBadge",
-                      children: pU + 1
-                    }), KU && (0, TU.jsx)(BU.c, {
+                      children: Ys + 1
+                    }), ws && (0, ns.jsx)(ls.e, {
                       name: "lock",
                       className: "LockedCosmeticIcon"
-                    }), (0, TU.jsx)(fU.e, {
-                      tooltipInner: (0, TU.jsx)(TU.Fragment, {
-                        children: nU(dU ? "general:remove" : "general:add")
+                    }), (0, ns.jsx)(Qs.e, {
+                      tooltipInner: (0, ns.jsx)(ns.Fragment, {
+                        children: Xs(Es ? "general:remove" : "general:add")
                       }),
                       delayShow: 0,
                       delayHide: 0,
-                      children: (0, TU.jsx)("div", {
-                        className: AU()("EmoteCustomPartToggle", {
-                          EmoteCustomPartToggleDisabled: xU,
-                          EmoteCustomPartToggleEquipped: dU
+                      children: (0, ns.jsx)("div", {
+                        className: qs()("EmoteCustomPartToggle", {
+                          EmoteCustomPartToggleDisabled: Ls,
+                          EmoteCustomPartToggleEquipped: Es
                         }),
-                        onClick: FU => {
-                          FU.stopPropagation(), xU || function(UU) {
-                            NU.has(UU) ? aU(uU.filter((uU => uU !== UU))) : uU.length >= oU.k || aU([...uU, UU])
-                          }(UU)
+                        onClick: xs => {
+                          xs.stopPropagation(), Ls || function(ss) {
+                            rs.has(ss) ? Bs(ds.filter((ds => ds !== ss))) : ds.length >= Ns.m || Bs([...ds, ss])
+                          }(ss)
                         },
-                        children: (0, TU.jsx)(BU.c, {
-                          name: dU ? "minus" : "plus",
+                        children: (0, ns.jsx)(ls.e, {
+                          name: Es ? "minus" : "plus",
                           "aria-hidden": !0
                         })
                       })
                     })]
                   })]
-                }, UU)
+                }, ss)
               }))
             })
-          }, UU)
+          }, ss)
         }))]
       })
     }
-    const nu = (0, tU.memo)((function(UU) {
-      var uU, FU;
+    const Xj = (0, fs.memo)((function(ss) {
+      var ds, xs;
       let {
-        selectedTab: dU
-      } = UU;
-      const CU = "characters" === dU ? "skin" : dU,
+        selectedTab: Es
+      } = ss;
+      const ps = "characters" === Es ? "skin" : Es,
         {
-          t: GU
-        } = (0, xU.C)(),
+          t: Rs
+        } = (0, Ls.I)(),
         {
-          userContext: EU,
-          isUserContextUpdating: yU
-        } = (0, nU.b)(),
-        cU = (0, aU.d)(),
+          userContext: Ws,
+          isUserContextUpdating: cs
+        } = (0, Xs.d)(),
+        Hs = (0, Bs.b)(),
         {
-          gameState: zU
-        } = (0, hU.m)(["gameState"]),
-        [JU, rU] = (0, tU.useState)({}),
-        XU = (0, tU.useRef)(JU);
-      XU.current = JU;
-      const [fU, lU] = (0, tU.useState)({}), [wU, uu] = (0, tU.useState)(null), {
-        previewEmote: Fu,
-        triggerEmote: nu
-      } = (0, vU.c)(), Nu = (0, tU.useRef)(oU.r.reduce(((UU, uU) => (UU[uU] = (0, bU.e)(uU), UU)), {})), du = (0, tU.useRef)(!1), Au = (0, tU.useRef)(null), ou = (0, tU.useRef)(Fu);
-      ou.current = Fu;
-      const Wu = (0, tU.useRef)(null),
-        Ku = (0, tU.useRef)(null);
+          gameState: vs
+        } = (0, bs.o)(["gameState"]),
+        [Us, As] = (0, fs.useState)({}),
+        ms = (0, fs.useRef)(Us);
+      ms.current = Us;
+      const [Qs, ks] = (0, fs.useState)({}), [hs, xj] = (0, fs.useState)(null), {
+        previewEmote: fj,
+        triggerEmote: Xj
+      } = (0, us.d)(), rj = (0, fs.useRef)(Ns.v.reduce(((ss, ds) => (ss[ds] = (0, is.b)(ds), ss)), {})), Ej = (0, fs.useRef)(!1), qj = (0, fs.useRef)(null), Nj = (0, fs.useRef)(fj);
+      Nj.current = fj;
+      const Kj = (0, fs.useRef)(null),
+        wj = (0, fs.useRef)(null);
 
-      function xu() {
-        null !== Wu.current && (clearTimeout(Wu.current), Wu.current = null);
-        const UU = Ku.current;
-        null !== UU && (Ku.current = null, (0, DU.e)(EU, [
-          ["emote", UU]
+      function Lj() {
+        null !== Kj.current && (clearTimeout(Kj.current), Kj.current = null);
+        const ss = wj.current;
+        null !== ss && (wj.current = null, (0, jj.b)(Ws, [
+          ["emote", ss]
         ]))
       }
 
-      function Lu(UU, uU, FU) {
-        var tU, aU, gU;
-        Nu.current = {
-          ...Nu.current,
-          [UU]: uU
-        }, cU(), FU && ((0, DU.e)(EU, [
-          [UU, uU]
-        ]), uu(null));
-        const pU = (0, LU.i)(UU, uU);
-        if (null !== pU && void 0 !== pU && pU.colourGroup && null !== (tU = jU.e[pU.cosmeticPack].colourGroups) && void 0 !== tU && null !== (aU = tU[pU.colourGroup]) && void 0 !== aU && aU.showSwatchSelector) {
-          const FU = (0, LU.h)(uU);
-          FU && lU((uU => ({
-            ...uU,
-            [`${pU.cosmeticPack}_${UU}_${pU.colourGroup}`]: parseInt(FU[1])
+      function Vj(ss, ds, xs) {
+        var fs, Bs, Gs;
+        rj.current = {
+          ...rj.current,
+          [ss]: ds
+        }, Hs(), xs && ((0, jj.b)(Ws, [
+          [ss, ds]
+        ]), xj(null));
+        const Ys = (0, Vs.l)(ss, ds);
+        if (null !== Ys && void 0 !== Ys && Ys.colourGroup && null !== (fs = Zs.b[Ys.cosmeticPack].colourGroups) && void 0 !== fs && null !== (Bs = fs[Ys.colourGroup]) && void 0 !== Bs && Bs.showSwatchSelector) {
+          const xs = (0, Vs.h)(ds);
+          xs && ks((ds => ({
+            ...ds,
+            [`${Ys.cosmeticPack}_${ss}_${Ys.colourGroup}`]: parseInt(xs[1])
           })))
         }
-        null !== (gU = Au.current) && void 0 !== gU && gU.isReady() && Au.current.updateCosmetic(UU, uU)
+        null !== (Gs = qj.current) && void 0 !== Gs && Gs.isReady() && qj.current.updateCosmetic(ss, ds)
       }
 
-      function eu(UU) {
-        rU((uU => {
-          const FU = {
-            ...uU
+      function Fj(ss) {
+        As((ds => {
+          const xs = {
+            ...ds
           };
-          return delete FU[UU], FU
+          return delete xs[ss], xs
         }))
       }
 
-      function bu(UU, uU) {
+      function ij(ss, ds) {
         let {
-          undoable: FU
-        } = uU;
-        Object.keys(JU).length > 0 && rU({});
-        const tU = (0, Uu.e)(UU, Nu.current, qu, ((UU, uU) => (0, au.e)(Cu, UU, uU)));
-        FU ? tU.length > 0 && uu({
+          undoable: xs
+        } = ds;
+        Object.keys(Us).length > 0 && As({});
+        const fs = (0, dj.h)(ss, rj.current, Oj, ((ss, ds) => (0, Bj.j)(pj, ss, ds)));
+        xs ? fs.length > 0 && xj({
           kind: "worn",
-          outfit: (0, qU.j)(Nu.current)
-        }) : uu(null);
-        for (const [aU, gU] of tU) Lu(aU, gU, !1);
-        tU.length > 0 && (0, DU.e)(EU, tU)
-      }(0, iU.c)("cosmeticsUpdated", (UU => {
-        let uU = !1;
+          outfit: (0, Os.q)(rj.current)
+        }) : xj(null);
+        for (const [Bs, Gs] of fs) Vj(Bs, Gs, !1);
+        fs.length > 0 && (0, jj.b)(Ws, fs)
+      }(0, gs.d)("cosmeticsUpdated", (ss => {
+        let ds = !1;
         for (const {
-            local: FU,
-            hU: tU,
-            EU: aU
+            local: xs,
+            pj: fs,
+            uj: Bs
           }
-          of UU) {
-          if (!FU) return;
-          uU = !0, du.current || Lu(tU, aU, !1), cU()
+          of ss) {
+          if (!xs) return;
+          ds = !0, Ej.current || Vj(fs, Bs, !1), Hs()
         }
-        uU && (du.current = !0)
-      })), (0, tU.useEffect)((() => {
-        if (!yU) {
-          for (const [UU, uU] of Object.entries(EU.getPlayerCosmetics())) Lu(UU, uU, !1);
-          cU()
+        ds && (Ej.current = !0)
+      })), (0, fs.useEffect)((() => {
+        if (!cs) {
+          for (const [ss, ds] of Object.entries(Ws.getPlayerCosmetics())) Vj(ss, ds, !1);
+          Hs()
         }
-      }), [yU]), (0, tU.useEffect)((() => () => {
-        xu()
+      }), [cs]), (0, fs.useEffect)((() => () => {
+        Lj()
       }), []);
-      const qu = EU.getOwnedCosmeticPacks(),
-        Cu = (0, au.d)(EU.dailyDrop, qu),
-        vu = (0, MU.usePurchasesAllowed)(),
-        iu = EU.getPlayerRanks(),
-        su = EU === NU.NULL_USER_CONTEXT ? "" : EU.getPlayerName(),
-        Gu = null !== (uU = null !== (FU = JU.nameColour) && void 0 !== FU ? FU : EU.getPlayerCosmetics().nameColour) && void 0 !== uU ? uU : WU.b,
-        Pu = (0, tU.useMemo)((() => ({
-          name: su,
-          ranks: iu,
-          nameColour: Gu
-        })), [su, iu, Gu]),
-        hu = Object.keys(LU.g[CU]).filter((UU => {
-          const uU = (0, LU.l)(CU, UU),
-            FU = (0, QU.G)(CU, UU, qu);
-          return !(uU.purchasable && !FU && !vu) && (uU.clientSelectable || FU)
-        })).sort(((UU, uU) => {
-          var FU, tU, aU, gU;
-          return (null !== (FU = null === (tU = (0, LU.i)(CU, UU)) || void 0 === tU ? void 0 : tU.clientIdx) && void 0 !== FU ? FU : 0) - (null !== (aU = null === (gU = (0, LU.i)(CU, uU)) || void 0 === gU ? void 0 : gU.clientIdx) && void 0 !== aU ? aU : 0)
+      const Oj = Ws.getOwnedCosmeticPacks(),
+        pj = (0, Bj.f)(Ws.dailyDrop, Oj),
+        uj = (0, os.usePurchasesAllowed)(),
+        gj = Ws.getPlayerRanks(),
+        ej = Ws === rs.NULL_USER_CONTEXT ? "" : Ws.getPlayerName(),
+        Rj = null !== (ds = null !== (xs = Us.nameColour) && void 0 !== xs ? xs : Ws.getPlayerCosmetics().nameColour) && void 0 !== ds ? ds : Ks.d,
+        Sj = (0, fs.useMemo)((() => ({
+          name: ej,
+          ranks: gj,
+          nameColour: Rj
+        })), [ej, gj, Rj]),
+        bj = Object.keys(Vs.f[ps]).filter((ss => {
+          const ds = (0, Vs.p)(ps, ss),
+            xs = (0, Cs.J)(ps, ss, Oj);
+          return !(ds.purchasable && !xs && !uj) && (ds.clientSelectable || xs)
+        })).sort(((ss, ds) => {
+          var xs, fs, Bs, Gs;
+          return (null !== (xs = null === (fs = (0, Vs.l)(ps, ss)) || void 0 === fs ? void 0 : fs.clientIdx) && void 0 !== xs ? xs : 0) - (null !== (Bs = null === (Gs = (0, Vs.l)(ps, ds)) || void 0 === Gs ? void 0 : Gs.clientIdx) && void 0 !== Bs ? Bs : 0)
         })),
-        Eu = new Map;
-      for (const tU of hu) {
-        var yu;
-        const UU = null === (yu = (0, LU.i)(CU, tU)) || void 0 === yu ? void 0 : yu.cosmeticPack;
-        Eu.has(UU) || Eu.set(UU, []), Eu.get(UU).push(tU)
+        Wj = new Map;
+      for (const fs of bj) {
+        var cj;
+        const ss = null === (cj = (0, Vs.l)(ps, fs)) || void 0 === cj ? void 0 : cj.cosmeticPack;
+        Wj.has(ss) || Wj.set(ss, []), Wj.get(ss).push(fs)
       }
-      const cu = function(UU, uU) {
-          const FU = new Set,
-            tU = new Set;
-          for (const [aU, gU] of Object.entries(LU.g[UU])) {
-            if (void 0 === gU.colourGroup) continue;
-            const pU = `${gU.cosmeticPack}_${gU.colourGroup}`;
-            ((0, Uu.i)(UU, aU, uU) ? tU : FU).add(pU)
+      const Hj = function(ss, ds) {
+          const xs = new Set,
+            fs = new Set;
+          for (const [Bs, Gs] of Object.entries(Vs.f[ss])) {
+            if (void 0 === Gs.colourGroup) continue;
+            const Ys = `${Gs.cosmeticPack}_${Gs.colourGroup}`;
+            ((0, dj.k)(ss, Bs, ds) ? fs : xs).add(Ys)
           }
-          return new Set([...FU].filter((UU => tU.has(UU))))
-        }(CU, qu),
-        zu = new Map;
-      for (const [tU, aU] of Eu) {
-        const UU = [],
-          uU = new Map;
-        for (const tU of aU) {
-          var Ju, Su;
-          const FU = null !== (Ju = null === (Su = (0, LU.i)(CU, tU)) || void 0 === Su ? void 0 : Su.colourGroup) && void 0 !== Ju ? Ju : null;
-          uU.has(FU) || (uU.set(FU, []), UU.push(FU)), uU.get(FU).push(tU)
+          return new Set([...xs].filter((ss => fs.has(ss))))
+        }(ps, Oj),
+        vj = new Map;
+      for (const [fs, Bs] of Wj) {
+        const ss = [],
+          ds = new Map;
+        for (const fs of Bs) {
+          var Uj, Tj;
+          const xs = null !== (Uj = null === (Tj = (0, Vs.l)(ps, fs)) || void 0 === Tj ? void 0 : Tj.colourGroup) && void 0 !== Uj ? Uj : null;
+          ds.has(xs) || (ds.set(xs, []), ss.push(xs)), ds.get(xs).push(fs)
         }
-        const FU = UU.map((UU => {
-          var FU;
-          const aU = uU.get(UU),
-            gU = UU ? null === (FU = jU.e[tU].colourGroups) || void 0 === FU ? void 0 : FU[UU] : void 0,
-            pU = !0 === (null === gU || void 0 === gU ? void 0 : gU.showSwatchSelector) && !cu.has(`${tU}_${UU}`);
-          if (pU && gU) {
-            var nU;
-            const uU = null !== (nU = fU[`${tU}_${CU}_${UU}`]) && void 0 !== nU ? nU : (0, jU.m)(gU.colours);
+        const xs = ss.map((ss => {
+          var xs;
+          const Bs = ds.get(ss),
+            Gs = ss ? null === (xs = Zs.b[fs].colourGroups) || void 0 === xs ? void 0 : xs[ss] : void 0,
+            Ys = !0 === (null === Gs || void 0 === Gs ? void 0 : Gs.showSwatchSelector) && !Hj.has(`${fs}_${ss}`);
+          if (Ys && Gs) {
+            var Xs;
+            const ds = null !== (Xs = Qs[`${fs}_${ps}_${ss}`]) && void 0 !== Xs ? Xs : (0, Zs.e)(Gs.colours);
             return {
-              groupName: UU,
-              showSwatch: pU,
-              cosmetics: aU.filter((UU => {
-                const FU = (0, LU.h)(UU);
-                return !FU || uU.toString() === FU[1].toString()
+              groupName: ss,
+              showSwatch: Ys,
+              cosmetics: Bs.filter((ss => {
+                const xs = (0, Vs.h)(ss);
+                return !xs || ds.toString() === xs[1].toString()
               }))
             }
           }
           return {
-            groupName: UU,
-            cosmetics: aU,
-            showSwatch: pU
+            groupName: ss,
+            cosmetics: Bs,
+            showSwatch: Ys
           }
         }));
-        zu.set(tU, FU)
+        vj.set(fs, xs)
       }
-      const Zu = Array.from(Eu.keys()),
-        ju = new Map;
-      for (const [tU, aU] of Object.entries(eU.e)) {
-        const UU = jU.e[aU.cosmeticPack],
-          uU = (0, QU.D)(aU.cosmetics, qu) || (0, Uu.q)(aU.cosmetics, qu),
-          FU = void 0 !== (0, Uu.d)(tU);
-        (UU.clientSelectable || FU || uU) && ((!UU.purchasable && !FU || uU || vu) && (ju.has(aU.cosmeticPack) || ju.set(aU.cosmeticPack, []), ju.get(aU.cosmeticPack).push([tU, aU])))
+      const yj = Array.from(Wj.keys()),
+        Zj = new Map;
+      for (const [fs, Bs] of Object.entries(Fs.d)) {
+        const ss = Zs.b[Bs.cosmeticPack],
+          ds = (0, Cs.F)(Bs.cosmetics, Oj) || (0, dj.r)(Bs.cosmetics, Oj),
+          xs = void 0 !== (0, dj.e)(fs);
+        (ss.clientSelectable || xs || ds) && ((!ss.purchasable && !xs || ds || uj) && (Zj.has(Bs.cosmeticPack) || Zj.set(Bs.cosmeticPack, []), Zj.get(Bs.cosmeticPack).push([fs, Bs])))
       }
-      const Qu = Array.from(ju.keys()),
-        ru = vu ? (0, Uu.f)(dU, JU, qu) : [],
-        [Iu, ku] = (0, tU.useState)(!1);
+      const Cj = Array.from(Zj.keys()),
+        Aj = uj ? (0, dj.j)(Es, Us, Oj) : [],
+        [zj, aj] = (0, fs.useState)(!1);
 
-      function Bu(UU, uU) {
-        const FU = uU === Nu.current[UU],
-          tU = JU[UU] === uU,
-          aU = (0, Uu.i)(UU, uU, qu),
-          gU = !aU && (0, au.e)(Cu, UU, uU),
-          pU = aU || gU,
-          nU = pU || FU ? [] : function(UU, uU, FU) {
-            if ("cape" === UU) {
+      function lj(ss, ds) {
+        const xs = ds === rj.current[ss],
+          fs = Us[ss] === ds,
+          Bs = (0, dj.k)(ss, ds, Oj),
+          Gs = !Bs && (0, Bj.j)(pj, ss, ds),
+          Ys = Bs || Gs,
+          Xs = Ys || xs ? [] : function(ss, ds, xs) {
+            if ("cape" === ss) {
               const {
-                needsSuperRankPerks: UU,
-                rank: tU
-              } = WU.i[uU];
-              return [...UU && !(0, KU.b)(FU) ? [KU.p.rank] : [], ...void 0 === tU || FU.includes(tU) ? [] : [tU]]
+                needsSuperRankPerks: ss,
+                rank: fs
+              } = Ks.j[ds];
+              return [...ss && !(0, ws.b)(xs) ? [ws.o.rank] : [], ...void 0 === fs || xs.includes(fs) ? [] : [fs]]
             }
-            return "nameColour" !== UU || (0, mU._d)(FU, uU) ? [] : [KU.p.rank]
-          }(UU, uU, iu),
-          NU = 0 === nU.length;
-        return (0, TU.jsx)(au.b, {
-          locked: gU,
-          children: (0, TU.jsxs)("div", {
+            return "nameColour" !== ss || (0, ts.je)(xs, ds) ? [] : [ws.o.rank]
+          }(ss, ds, gj),
+          rs = 0 === Xs.length;
+        return (0, ns.jsx)(Bj.e, {
+          locked: Gs,
+          children: (0, ns.jsxs)("div", {
             "data-pad-focusable": !0,
-            className: AU()("CharCustomPartWrapper", {
-              SelectedCharCustomPartWrapper: FU && !tU,
-              TryingOnCharCustomPartWrapper: tU,
-              DisabledCharCustomPartWrapper: !NU,
-              CharCustomPartWrapperProfileEffect: "profileEffect" === UU
+            className: qs()("CharCustomPartWrapper", {
+              SelectedCharCustomPartWrapper: xs && !fs,
+              TryingOnCharCustomPartWrapper: fs,
+              DisabledCharCustomPartWrapper: !rs,
+              CharCustomPartWrapperProfileEffect: "profileEffect" === ss
             }),
             onClick: () => {
-              if (!NU) return FU = {
-                hU: UU,
-                EU: uU,
-                missingRanks: nU,
-                playerRanks: iu,
-                canBuy: vu
-              }, void OU.NotificationProvider.showCustomPopup({
-                body: UU => (0, TU.jsx)(VU, {
-                  ...FU,
-                  closePopup: UU
+              if (!rs) return xs = {
+                pj: ss,
+                uj: ds,
+                missingRanks: Xs,
+                playerRanks: gj,
+                canBuy: uj
+              }, void Ps.NotificationProvider.showCustomPopup({
+                body: ss => (0, ns.jsx)(sj, {
+                  ...xs,
+                  closePopup: ss
                 }),
                 disableExitButton: !0
               });
-              var FU;
-              if (pU) rU((FU => {
-                if (FU[UU] === uU) {
-                  const uU = {
-                    ...FU
+              var xs;
+              if (Ys) As((xs => {
+                if (xs[ss] === ds) {
+                  const ds = {
+                    ...xs
                   };
-                  return delete uU[UU], uU
+                  return delete ds[ss], ds
                 }
                 return {
-                  ...FU,
-                  [UU]: uU
+                  ...xs,
+                  [ss]: ds
                 }
               }));
               else {
-                var tU;
-                if (JU[UU] && eu(UU), uU === Nu.current[UU]) return;
-                null !== (tU = Au.current) && void 0 !== tU && tU.isReady() && Lu(UU, uU, !0)
+                var fs;
+                if (Us[ss] && Fj(ss), ds === rj.current[ss]) return;
+                null !== (fs = qj.current) && void 0 !== fs && fs.isReady() && Vj(ss, ds, !0)
               }
             },
-            children: ["profileEffect" === UU ? (0, TU.jsx)(IU.c, {
-              profileEffect: uU,
-              name: EU.getPlayerName(),
-              cosmetics: EU.getPlayerCosmetics()
-            }) : (0, TU.jsx)(RU.d, {
-              hU: UU,
-              EU: uU
-            }), pU && (0, TU.jsx)(BU.c, {
+            children: ["profileEffect" === ss ? (0, ns.jsx)(zs.e, {
+              profileEffect: ds,
+              name: Ws.getPlayerName(),
+              cosmetics: Ws.getPlayerCosmetics()
+            }) : (0, ns.jsx)(Is.b, {
+              pj: ss,
+              uj: ds
+            }), Ys && (0, ns.jsx)(ls.e, {
               name: "lock",
               className: "LockedCosmeticIcon"
             })]
           })
-        }, uU)
+        }, ds)
       }
-      return !Iu && (ru.length > 0 || null !== wU) && ku(!0), (0, TU.jsxs)("div", {
+      return !zj && (Aj.length > 0 || null !== hs) && aj(!0), (0, ns.jsxs)("div", {
         className: "CharCustomisationBody",
-        children: [("cape" === CU || "nameColour" === CU) && !(0, KU.b)(iu) && (0, TU.jsxs)("div", {
+        children: [("cape" === ps || "nameColour" === ps) && !(0, ws.b)(gj) && (0, ns.jsxs)("div", {
           className: "CharCustomisationBodyHeader",
-          children: [(0, TU.jsx)(PU.f, {}), GU((0, PU.l)(Date.now()).unlockWithKey), vu && (0, TU.jsx)(sU.r, {
+          children: [(0, ns.jsx)(Ss.i, {}), Rs((0, Ss.p)(Date.now()).unlockWithKey), uj && (0, ns.jsx)(es.l, {
             onClick: () => {
-              YU()
+              Ds()
             },
-            children: GU("general:getItNow")
+            children: Rs("general:getItNow")
           })]
-        }), (0, TU.jsxs)("div", {
+        }), (0, ns.jsxs)("div", {
           className: "CharCustomisationBodyInner",
-          children: ["characters" === dU && (0, TU.jsxs)("div", {
+          children: ["characters" === Es && (0, ns.jsxs)("div", {
             className: "CharCustomisPartSelectorWrapper",
-            children: [!1, (0, TU.jsx)(HU, {
-              wornOutfit: (0, qU.j)(Nu.current),
-              onApply: UU => {
-                bu(UU, {
+            children: [!1, (0, ns.jsx)(Ms, {
+              wornOutfit: (0, Os.q)(rj.current),
+              onApply: ss => {
+                ij(ss, {
                   undoable: !0
                 })
               },
-              onOverwrite: (UU, uU) => {
-                uu({
+              onOverwrite: (ss, ds) => {
+                xj({
                   kind: "slot",
-                  slot: UU,
-                  outfit: uU
+                  slot: ss,
+                  outfit: ds
                 })
               },
-              onDelete: UU => {
-                uu((uU => "slot" === (null === uU || void 0 === uU ? void 0 : uU.kind) && uU.slot === UU ? null : uU))
+              onDelete: ss => {
+                xj((ds => "slot" === (null === ds || void 0 === ds ? void 0 : ds.kind) && ds.slot === ss ? null : ds))
               }
-            }), Qu.map((UU => {
-              const uU = ju.get(UU);
-              return (0, TU.jsxs)(gu, {
-                pack: UU,
-                ownedPacks: qu,
-                showStoreLink: !jU.u.includes(UU) && uU.some((UU => {
-                  let [uU, {
-                    cosmetics: FU
-                  }] = UU;
-                  const tU = (0, Uu.d)(uU);
-                  return (0, Uu.k)(FU, qu) && void 0 !== tU && (0, Uu.m)(tU, qu)
+            }), Cj.map((ss => {
+              const ds = Zj.get(ss);
+              return (0, ns.jsxs)(Gj, {
+                pack: ss,
+                ownedPacks: Oj,
+                showStoreLink: !Zs.j.includes(ss) && ds.some((ss => {
+                  let [ds, {
+                    cosmetics: xs
+                  }] = ss;
+                  const fs = (0, dj.e)(ds);
+                  return (0, dj.l)(xs, Oj) && void 0 !== fs && (0, dj.o)(fs, Oj)
                 })),
-                children: [(0, TU.jsx)("div", {
+                children: [(0, ns.jsx)("div", {
                   className: "CharacterPresetsGrid",
-                  children: uU.map((UU => {
-                    let [uU, {
-                      cosmetics: FU
-                    }] = UU;
-                    const tU = (0, Uu.k)(FU, qu),
-                      aU = !tU && (0, au.h)(Cu, FU),
-                      gU = tU || aU,
-                      pU = (0, qU.f)(FU, JU),
-                      nU = !pU && (0, qU.f)(FU, Nu.current);
-                    return (0, TU.jsx)(au.b, {
-                      locked: aU,
-                      children: (0, TU.jsxs)("div", {
+                  children: ds.map((ss => {
+                    let [ds, {
+                      cosmetics: xs
+                    }] = ss;
+                    const fs = (0, dj.l)(xs, Oj),
+                      Bs = !fs && (0, Bj.k)(pj, xs),
+                      Gs = fs || Bs,
+                      Ys = (0, Os.g)(xs, Us),
+                      Xs = !Ys && (0, Os.g)(xs, rj.current);
+                    return (0, ns.jsx)(Bj.e, {
+                      locked: Bs,
+                      children: (0, ns.jsxs)("div", {
                         "data-pad-focusable": !0,
-                        className: AU()("CharacterPresetCard", {
-                          CharacterPresetCardActive: nU,
-                          CharacterPresetCardTryingOn: pU
+                        className: qs()("CharacterPresetCard", {
+                          CharacterPresetCardActive: Xs,
+                          CharacterPresetCardTryingOn: Ys
                         }),
                         onClick: () => {
-                          gU && !(0, Uu.q)(FU, qu) ? function(UU) {
-                            (0, qU.f)(UU, JU) ? rU({}): rU({
-                              ...UU
+                          Gs && !(0, dj.r)(xs, Oj) ? function(ss) {
+                            (0, Os.g)(ss, Us) ? As({}): As({
+                              ...ss
                             })
-                          }(FU) : bu(FU, {
+                          }(xs) : ij(xs, {
                             undoable: !0
                           })
                         },
-                        children: [(0, TU.jsx)("div", {
+                        children: [(0, ns.jsx)("div", {
                           className: "CharacterPresetCardPreview",
                           style: {
-                            backgroundImage: `url(${(0,kU.i)(uU)})`
+                            backgroundImage: `url(${(0,as.h)(ds)})`
                           }
-                        }), gU && (0, TU.jsx)(BU.c, {
+                        }), Gs && (0, ns.jsx)(ls.e, {
                           name: "lock",
                           className: "LockedCosmeticIcon"
                         })]
                       })
-                    }, uU)
+                    }, ds)
                   }))
-                }), uU.map((UU => {
-                  let [uU, {
-                    cosmetics: FU
-                  }] = UU;
-                  return (0, Uu.q)(FU, qu) && (0, TU.jsx)("div", {
+                }), ds.map((ss => {
+                  let [ds, {
+                    cosmetics: xs
+                  }] = ss;
+                  return (0, dj.r)(xs, Oj) && (0, ns.jsx)("div", {
                     className: "CosmeticPackGroupItems",
-                    children: (0, Uu.b)(FU).map((UU => {
-                      let [uU, FU] = UU;
-                      return Bu(uU, FU)
+                    children: (0, dj.b)(xs).map((ss => {
+                      let [ds, xs] = ss;
+                      return lj(ds, xs)
                     }))
-                  }, uU)
+                  }, ds)
                 }))]
-              }, UU)
+              }, ss)
             }))]
-          }), "emote" === dU && (0, TU.jsx)(pu, {
-            equippedEmoteIds: (0, bU.j)(Nu.current.emote),
-            ownedPacks: qu,
-            canBuy: vu,
-            onUpdateLoadout: UU => {
-              const uU = (0, bU.n)(UU);
-              var FU;
-              Nu.current = {
-                ...Nu.current,
-                emote: uU
-              }, EU.setPlayerCosmetics("emote", uU), cU(), FU = uU, Ku.current = FU, null !== Wu.current && clearTimeout(Wu.current), Wu.current = setTimeout(xu, 350)
+          }), "emote" === Es && (0, ns.jsx)(Yj, {
+            equippedEmoteIds: (0, is.e)(rj.current.emote),
+            ownedPacks: Oj,
+            canBuy: uj,
+            onUpdateLoadout: ss => {
+              const ds = (0, is.h)(ss);
+              var xs;
+              rj.current = {
+                ...rj.current,
+                emote: ds
+              }, Ws.setPlayerCosmetics("emote", ds), Hs(), xs = ds, wj.current = xs, null !== Kj.current && clearTimeout(Kj.current), Kj.current = setTimeout(Lj, 350)
             },
-            onEmoteSelected: nu,
+            onEmoteSelected: Xj,
             onEquipPreviewSkin: () => {
-              ! function(UU, uU) {
-                for (const FU of oU.r)(0, eU.i)(FU) && UU(FU, "skin" === FU ? "skin_preview" : `${FU}_none`, !1);
-                uU()
-              }(Lu, cU)
+              ! function(ss, ds) {
+                for (const xs of Ns.v)(0, Fs.f)(xs) && ss(xs, "skin" === xs ? "skin_preview" : `${xs}_none`, !1);
+                ds()
+              }(Vj, Hs)
             }
-          }), "characters" !== dU && "emote" !== dU && (0, TU.jsxs)("div", {
+          }), "characters" !== Es && "emote" !== Es && (0, ns.jsxs)("div", {
             className: "CharCustomisPartSelectorWrapper",
-            children: [!1, Zu.map((UU => {
-              const uU = zu.get(UU);
-              return (0, TU.jsx)(gu, {
-                pack: UU,
-                ownedPacks: qu,
-                children: uU.map((uU => {
-                  var FU;
+            children: [!1, yj.map((ss => {
+              const ds = vj.get(ss);
+              return (0, ns.jsx)(Gj, {
+                pack: ss,
+                ownedPacks: Oj,
+                children: ds.map((ds => {
+                  var xs;
                   let {
-                    groupName: tU,
-                    cosmetics: aU,
-                    showSwatch: gU
-                  } = uU;
-                  const pU = tU ? null === (FU = jU.e[UU].colourGroups) || void 0 === FU ? void 0 : FU[tU] : void 0,
-                    nU = `${UU}_${CU}_${tU}`;
-                  return (0, TU.jsxs)("div", {
+                    groupName: fs,
+                    cosmetics: Bs,
+                    showSwatch: Gs
+                  } = ds;
+                  const Ys = fs ? null === (xs = Zs.b[ss].colourGroups) || void 0 === xs ? void 0 : xs[fs] : void 0,
+                    Xs = `${ss}_${ps}_${fs}`;
+                  return (0, ns.jsxs)("div", {
                     className: "CosmeticPackGroupItems",
-                    children: [gU && pU && (0, TU.jsx)("div", {
+                    children: [Gs && Ys && (0, ns.jsx)("div", {
                       className: "CosmeticColorSwatchCell",
-                      children: [...pU.colours.map(((UU, uU) => ({
-                        color: UU,
-                        index: uU
-                      })))].sort(((UU, uU) => UU.color.order - uU.color.order)).map((uU => {
-                        var FU;
+                      children: [...Ys.colours.map(((ss, ds) => ({
+                        color: ss,
+                        index: ds
+                      })))].sort(((ss, ds) => ss.color.order - ds.color.order)).map((ds => {
+                        var xs;
                         let {
-                          color: aU,
-                          index: gU
-                        } = uU;
-                        return (0, TU.jsx)("div", {
-                          className: AU()("CosmeticColorOption", {
-                            CosmeticColorOptionSelected: (null !== (FU = fU[nU]) && void 0 !== FU ? FU : (0, jU.m)(pU.colours)) === gU
+                          color: Bs,
+                          index: Gs
+                        } = ds;
+                        return (0, ns.jsx)("div", {
+                          className: qs()("CosmeticColorOption", {
+                            CosmeticColorOptionSelected: (null !== (xs = Qs[Xs]) && void 0 !== xs ? xs : (0, Zs.e)(Ys.colours)) === Gs
                           }),
                           style: {
-                            backgroundColor: `rgb(${aU.rbg.join(",")})`
+                            backgroundColor: `rgb(${Bs.rbg.join(",")})`
                           },
                           onClick: () => {
-                            var uU;
-                            lU((UU => ({
-                              ...UU,
-                              [nU]: gU
+                            var ds;
+                            ks((ss => ({
+                              ...ss,
+                              [Xs]: Gs
                             })));
-                            const FU = JU[CU],
-                              aU = FU ? (0, LU.i)(CU, FU) : null,
-                              pU = (null === aU || void 0 === aU ? void 0 : aU.cosmeticPack) === UU,
-                              NU = pU ? FU : Nu.current[CU],
-                              dU = pU ? aU : (0, LU.i)(CU, NU);
-                            if ((null === dU || void 0 === dU ? void 0 : dU.cosmeticPack) !== UU) return;
-                            if ((null !== (uU = null === dU || void 0 === dU ? void 0 : dU.colourGroup) && void 0 !== uU ? uU : null) !== tU) return;
-                            const AU = (0, LU.h)(NU);
-                            if (AU) {
-                              const UU = `${CU}_${AU[0]}_${gU}`;
-                              (0, Uu.i)(CU, UU, qu) || (0, au.e)(Cu, CU, UU) ? rU((uU => ({
-                                ...uU,
-                                [CU]: UU
-                              }))): (pU && eu(CU), Lu(CU, UU, !0))
+                            const xs = Us[ps],
+                              Bs = xs ? (0, Vs.l)(ps, xs) : null,
+                              Ys = (null === Bs || void 0 === Bs ? void 0 : Bs.cosmeticPack) === ss,
+                              rs = Ys ? xs : rj.current[ps],
+                              Es = Ys ? Bs : (0, Vs.l)(ps, rs);
+                            if ((null === Es || void 0 === Es ? void 0 : Es.cosmeticPack) !== ss) return;
+                            if ((null !== (ds = null === Es || void 0 === Es ? void 0 : Es.colourGroup) && void 0 !== ds ? ds : null) !== fs) return;
+                            const qs = (0, Vs.h)(rs);
+                            if (qs) {
+                              const ss = `${ps}_${qs[0]}_${Gs}`;
+                              (0, dj.k)(ps, ss, Oj) || (0, Bj.j)(pj, ps, ss) ? As((ds => ({
+                                ...ds,
+                                [ps]: ss
+                              }))): (Ys && Fj(ps), Vj(ps, ss, !0))
                             }
                           }
-                        }, aU.rbg.join())
+                        }, Bs.rbg.join())
                       }))
-                    }), aU.map((UU => Bu(CU, UU)))]
-                  }, null !== tU && void 0 !== tU ? tU : "ungrouped")
+                    }), Bs.map((ss => lj(ps, ss)))]
+                  }, null !== fs && void 0 !== fs ? fs : "ungrouped")
                 }))
-              }, UU)
+              }, ss)
             }))]
-          }), (0, TU.jsxs)("div", {
+          }), (0, ns.jsxs)("div", {
             className: "CharCustomisationPreviewColumn",
-            children: [(0, TU.jsx)(ZU.CharacterPreview, {
-              ref: Au,
-              forcedCosmetics: JU,
-              hA: Fu.id,
-              emotePlaySeq: Fu.seq,
-              nametag: Pu,
+            children: [(0, ns.jsx)(ys.CharacterPreview, {
+              ref: qj,
+              forcedCosmetics: Us,
+              CY: fj.id,
+              emotePlaySeq: fj.seq,
+              nametag: Sj,
               onReady: () => {
-                for (const UU of oU.r) Lu(UU, Nu.current[UU], !1)
+                for (const ss of Ns.v) Vj(ss, rj.current[ss], !1)
               },
-              onDrawn: UU => {
-                var uU, FU;
-                const tU = null === (uU = Au.current) || void 0 === uU || null === (FU = uU.getDevTools()) || void 0 === FU ? void 0 : FU.canvas(),
-                  aU = (UU, uU) => 0 === Object.keys(XU.current).length && JSON.stringify(EU.getPlayerCosmetics()) === UU && ou.current.seq === uU.seq && null === ou.current.id,
-                  nU = JSON.stringify(EU.getPlayerCosmetics()),
-                  NU = ou.current;
-                if (!gU.q || !UU || void 0 === tU || !aU(nU, NU)) return;
-                const dU = (0, pU.d)(EU),
-                  AU = Au.current;
-                AU.setNametagShown(!1), (0, pU.b)(tU, dU, (() => aU(nU, NU))).catch((UU => {
-                  console.warn("[loading-character] couldn't keep your picture from Customise", UU)
+              onDrawn: ss => {
+                var ds, xs;
+                const fs = null === (ds = qj.current) || void 0 === ds || null === (xs = ds.getDevTools()) || void 0 === xs ? void 0 : xs.canvas(),
+                  Bs = (ss, ds) => 0 === Object.keys(ms.current).length && JSON.stringify(Ws.getPlayerCosmetics()) === ss && Nj.current.seq === ds.seq && null === Nj.current.id,
+                  Xs = JSON.stringify(Ws.getPlayerCosmetics()),
+                  rs = Nj.current;
+                if (!Gs.l || !ss || void 0 === fs || !Bs(Xs, rs)) return;
+                const Es = (0, Ys.h)(Ws),
+                  qs = qj.current;
+                qs.setNametagShown(!1), (0, Ys.d)(fs, Es, (() => Bs(Xs, rs))).catch((ss => {
+                  console.warn("[loading-character] couldn't keep your picture from Customise", ss)
                 })).finally((() => {
-                  AU.setNametagShown(!0)
+                  qs.setNametagShown(!0)
                 }))
               }
-            }), Iu && (0, TU.jsxs)("div", {
+            }), zj && (0, ns.jsxs)("div", {
               className: "CharCustomisationPreviewActions",
-              children: [ru.length > 0 && (0, TU.jsx)(tu, {
-                gets: ru
-              }), wU && (0, TU.jsxs)(sU.f, {
+              children: [Aj.length > 0 && (0, ns.jsx)(Jj, {
+                gets: Aj
+              }), hs && (0, ns.jsxs)(es.e, {
                 className: "CharCustomisationUndo",
                 onClick: () => {
-                  "worn" === wU.kind ? bu(wU.outfit, {
+                  "worn" === hs.kind ? ij(hs.outfit, {
                     undoable: !1
-                  }) : (SU.save(wU.slot, wU.outfit), uu(null))
+                  }) : (Ts.save(hs.slot, hs.outfit), xj(null))
                 },
-                children: [(0, TU.jsx)(BU.c, {
+                children: [(0, ns.jsx)(ls.e, {
                   name: "rotate-left"
-                }), GU("general:undo")]
+                }), Rs("general:undo")]
               })]
             })]
           })]
@@ -995,426 +995,449 @@ export const modules = {
       })
     }))
   },
-  56184: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      CharacterPreview: () => xU
+  56005: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      CharacterPreview: () => Fs
     });
-    var tU = FU(55),
-      aU = FU(4527),
-      gU = FU(1487),
-      pU = FU(4089),
-      nU = FU(36805),
-      NU = FU(4448),
-      dU = FU(5079),
-      AU = FU(1548);
-    let oU = null;
-    const WU = [],
-      KU = .6 * Math.PI,
-      xU = (0, tU.memo)((0, tU.forwardRef)((function(UU, uU) {
+    var fs = xs(66),
+      Bs = xs(4454),
+      Gs = xs(776),
+      Ys = xs(4029),
+      Xs = xs(36740),
+      rs = xs(4359),
+      Es = xs(4989),
+      qs = xs(1538),
+      Ns = xs(1518);
+
+    function Ks(ss, ds, xs) {
+      let {
+        framing: fs,
+        owner: Bs
+      } = xs;
+      try {
+        (0, qs.logClientErrorFromEveryPage)(ds, {
+          site: "characterPreview",
+          step: ss,
+          framing: fs,
+          owner: Bs,
+          client: Xs.j.client()
+        })
+      } catch (Gs) {
+        console.warn("Failed to log the character preview's failure", Gs)
+      }
+    }
+    let ws = null;
+    const Ls = [],
+      Vs = .6 * Math.PI,
+      Fs = (0, fs.memo)((0, fs.forwardRef)((function(ss, ds) {
         let {
-          onReady: FU,
-          onDrawn: xU,
-          onSetupFailed: LU,
-          owner: eU = "other",
-          framing: bU = "player",
-          forcedCosmetics: qU,
-          hA: CU,
-          emotePlaySeq: vU,
-          turntableFromYaw: iU = null,
-          nametag: sU
-        } = UU;
-        const GU = (0, tU.useRef)(null),
+          onReady: xs,
+          onDrawn: qs,
+          onSetupFailed: Fs,
+          owner: is = "other",
+          framing: Os = "player",
+          forcedCosmetics: ps,
+          CY: us,
+          emotePlaySeq: gs,
+          turntableFromYaw: es = null,
+          nametag: Rs
+        } = ss;
+        const Ss = (0, fs.useRef)(null),
           {
-            width: PU,
-            height: hU
-          } = (0, aU.b)(GU),
-          EU = (0, tU.useRef)({
-            width: PU,
-            height: hU
+            width: bs,
+            height: Ws
+          } = (0, Bs.b)(Ss),
+          cs = (0, fs.useRef)({
+            width: bs,
+            height: Ws
           });
-        EU.current = {
-          width: PU,
-          height: hU
+        cs.current = {
+          width: bs,
+          height: Ws
         };
-        const yU = (0, tU.useRef)(null),
-          cU = (0, tU.useRef)({}),
-          zU = (0, tU.useRef)({}),
-          [JU, SU] = (0, tU.useState)(!1),
-          ZU = (0, tU.useRef)(FU);
-        ZU.current = FU;
-        const jU = (0, tU.useRef)(xU);
-        jU.current = xU;
-        const QU = (0, tU.useRef)(LU);
-        QU.current = LU;
-        const rU = (0, tU.useRef)(null),
-          IU = (0, tU.useRef)(!1),
-          kU = (0, tU.useRef)(sU);
-        kU.current = sU;
-        const BU = (0, tU.useRef)(!0),
-          MU = (0, tU.useRef)(!1),
-          XU = (0, tU.useCallback)((() => {
-            const UU = yU.current;
-            if (!UU || !jU.current || IU.current || !MU.current) return;
-            const uU = {};
-            rU.current = uU, queueMicrotask((() => {
-              if (rU.current !== uU) return;
-              const FU = Promise.all(gU.r.map((uU => UU.untilDrawn(uU)))).then((() => !0), (UU => (console.error("Failed to draw the character preview", UU), !1))),
-                tU = new Promise((UU => {
+        const Hs = (0, fs.useRef)(null),
+          vs = (0, fs.useRef)({}),
+          Us = (0, fs.useRef)({}),
+          [Ts, ys] = (0, fs.useState)(!1),
+          Zs = (0, fs.useRef)(xs);
+        Zs.current = xs;
+        const Cs = (0, fs.useRef)(qs);
+        Cs.current = qs;
+        const As = (0, fs.useRef)(Fs);
+        As.current = Fs;
+        const zs = (0, fs.useRef)(null),
+          as = (0, fs.useRef)(!1),
+          ls = (0, fs.useRef)(Rs);
+        ls.current = Rs;
+        const os = (0, fs.useRef)(!0),
+          ms = (0, fs.useRef)(!1),
+          Is = (0, fs.useRef)({
+            framing: Os,
+            owner: is
+          }),
+          Qs = (0, fs.useCallback)((() => {
+            const ss = Hs.current;
+            if (!ss || !Cs.current || as.current || !ms.current) return;
+            const ds = {};
+            zs.current = ds, queueMicrotask((() => {
+              if (zs.current !== ds) return;
+              const xs = Promise.all(Gs.v.map((ds => ss.untilDrawn(ds)))).then((() => !0), (ds => (console.error("Failed to draw the character preview", ds), Hs.current === ss && ss.isReady() && Ks("draw", ds, Is.current), !1))),
+                fs = new Promise((ss => {
                   setTimeout((() => {
-                    UU(!1)
+                    ss(!1)
                   }), 1e4)
                 }));
-              Promise.race([FU, tU]).then((FU => {
-                const tU = jU.current;
-                yU.current === UU && rU.current === uU && !IU.current && tU && (IU.current = !0, tU(FU))
+              Promise.race([xs, fs]).then((xs => {
+                const fs = Cs.current;
+                Hs.current === ss && zs.current === ds && !as.current && fs && (as.current = !0, fs(xs))
               }))
             }))
           }), []);
-        return (0, tU.useImperativeHandle)(uU, (() => {
-          const UU = (UU, uU) => {
-            var FU;
-            (cU.current[UU] = uU, null !== qU && void 0 !== qU && qU[UU]) || (null === (FU = yU.current) || void 0 === FU || FU.setCosmetic(UU, uU), XU())
+        return (0, fs.useImperativeHandle)(ds, (() => {
+          const ss = (ss, ds) => {
+            var xs;
+            (vs.current[ss] = ds, null !== ps && void 0 !== ps && ps[ss]) || (null === (xs = Hs.current) || void 0 === xs || xs.setCosmetic(ss, ds), Qs())
           };
           return {
-            updateCosmetic: UU,
-            setAllCosmetics(uU) {
-              for (const tU of gU.r) {
-                var FU;
-                UU(tU, null !== (FU = uU[tU]) && void 0 !== FU ? FU : (0, pU.e)(tU))
+            updateCosmetic: ss,
+            setAllCosmetics(ds) {
+              for (const fs of Gs.v) {
+                var xs;
+                ss(fs, null !== (xs = ds[fs]) && void 0 !== xs ? xs : (0, Ys.b)(fs))
               }
             },
             isReady() {
-              var UU, uU;
-              return null !== (UU = null === (uU = yU.current) || void 0 === uU ? void 0 : uU.isReady()) && void 0 !== UU && UU
+              var ss, ds;
+              return null !== (ss = null === (ds = Hs.current) || void 0 === ds ? void 0 : ds.isReady()) && void 0 !== ss && ss
             },
             resetCamera() {
-              var UU;
-              null === (UU = yU.current) || void 0 === UU || UU.resetCamera()
+              var ss;
+              null === (ss = Hs.current) || void 0 === ss || ss.resetCamera()
             },
-            setOrbit(UU) {
-              var uU;
-              null === (uU = yU.current) || void 0 === uU || uU.setOrbit(UU)
+            setOrbit(ss) {
+              var ds;
+              null === (ds = Hs.current) || void 0 === ds || ds.setOrbit(ss)
             },
-            turnCamera(UU) {
-              var uU;
-              const FU = nU.c[bU];
-              null === (uU = yU.current) || void 0 === uU || uU.setOrbit({
-                ...FU,
-                yaw: FU.yaw + UU
+            turnCamera(ss) {
+              var ds;
+              const xs = Xs.b[Os];
+              null === (ds = Hs.current) || void 0 === ds || ds.setOrbit({
+                ...xs,
+                yaw: xs.yaw + ss
               })
             },
-            async ensureReadyForCapture(UU) {
-              var uU;
-              await (null === (uU = yU.current) || void 0 === uU ? void 0 : uU.untilDrawn(UU))
+            async ensureReadyForCapture(ss) {
+              var ds;
+              await (null === (ds = Hs.current) || void 0 === ds ? void 0 : ds.untilDrawn(ss))
             },
             getDevTools() {
-              var UU;
-              return null !== (UU = yU.current) && void 0 !== UU && UU.isReady() ? yU.current.dev : null
+              var ss;
+              return null !== (ss = Hs.current) && void 0 !== ss && ss.isReady() ? Hs.current.dev : null
             },
-            setNametagShown(UU) {
-              var uU, FU;
-              BU.current = UU, null === (uU = yU.current) || void 0 === uU || uU.setNametag(UU && null !== (FU = kU.current) && void 0 !== FU ? FU : null)
+            setNametagShown(ss) {
+              var ds, xs;
+              os.current = ss, null === (ds = Hs.current) || void 0 === ds || ds.setNametag(ss && null !== (xs = ls.current) && void 0 !== xs ? xs : null)
             }
           }
-        }), [qU, bU, XU]), (0, tU.useEffect)((() => {
-          const UU = NU.e.register(eU);
-          let uU = !0;
-          const FU = UU => {
-            const FU = yU.current,
-              tU = nU.i.openCharacter(GU.current, bU);
-            if (yU.current = tU, oU = tU, FU) {
-              FU.close();
+        }), [ps, Os, Qs]), (0, fs.useEffect)((() => {
+          const ss = rs.e.register(is);
+          let ds = !0;
+          const xs = ss => {
+            const xs = Hs.current,
+              fs = Xs.j.openCharacter(Ss.current, Os);
+            if (Hs.current = fs, ws = fs, xs) {
+              xs.close();
               const {
-                width: UU,
-                height: uU
-              } = EU.current;
-              UU > 0 && uU > 0 && tU.resize(UU, uU)
+                width: ss,
+                height: ds
+              } = cs.current;
+              ss > 0 && ds > 0 && fs.resize(ss, ds)
             }
-            zU.current = {}, SU(!1), tU.ready.then((() => {
-              if (uU && yU.current === tU)
-                if (SU(!0), UU) {
-                  tU.resetCamera();
-                  for (const UU of gU.r) {
-                    var FU;
-                    tU.setCosmetic(UU, null !== (FU = cU.current[UU]) && void 0 !== FU ? FU : (0, pU.e)(UU))
+            Us.current = {}, ys(!1), fs.ready.then((() => {
+              if (ds && Hs.current === fs)
+                if (ys(!0), ss) {
+                  fs.resetCamera();
+                  for (const ss of Gs.v) {
+                    var xs;
+                    fs.setCosmetic(ss, null !== (xs = vs.current[ss]) && void 0 !== xs ? xs : (0, Ys.b)(ss))
                   }
-                } else ZU.current()
-            })).catch((UU => {
-              var FU;
-              (console.error("Failed to set up the character preview", UU), uU && yU.current === tU) && (null === (FU = QU.current) || void 0 === FU || FU.call(QU))
+                } else Zs.current()
+            })).catch((ss => {
+              var xs;
+              (console.error("Failed to set up the character preview", ss), ds && Hs.current === fs) && (Ks("setup", ss, Is.current), null === (xs = As.current) || void 0 === xs || xs.call(As))
             }))
           };
-          FU(!1);
-          const tU = {
+          xs(!1);
+          const fs = {
             reopen: () => {
-              FU(!0)
+              xs(!0)
             }
           };
-          return WU.push(tU), () => {
-            uU = !1, UU();
-            const FU = yU.current;
-            oU === FU && (FU.resetCamera(), oU = null), FU.close(), yU.current = null;
-            const aU = WU.indexOf(tU);
-            if (WU.splice(aU, 1), aU === WU.length && aU > 0) {
-              const UU = WU[aU - 1];
+          return Ls.push(fs), () => {
+            ds = !1, ss();
+            const xs = Hs.current;
+            ws === xs && (xs.resetCamera(), ws = null), xs.close(), Hs.current = null;
+            const Bs = Ls.indexOf(fs);
+            if (Ls.splice(Bs, 1), Bs === Ls.length && Bs > 0) {
+              const ss = Ls[Bs - 1];
               queueMicrotask((() => {
-                WU.at(-1) === UU && null === oU && nU.i.sharesCharacter() && UU.reopen()
+                Ls.at(-1) === ss && null === ws && Xs.j.sharesCharacter() && ss.reopen()
               }))
             }
           }
-        }), []), (0, tU.useEffect)((() => {
-          PU <= 0 || hU <= 0 || yU.current.resize(PU, hU)
-        }), [PU, hU]), (0, tU.useEffect)((() => {
-          if (!JU) return;
-          const UU = zU.current;
-          for (const uU of gU.r) {
-            const FU = null === qU || void 0 === qU ? void 0 : qU[uU],
-              tU = UU[uU];
-            FU && FU !== tU ? yU.current.setCosmetic(uU, FU) : !FU && tU && cU.current[uU] && yU.current.setCosmetic(uU, cU.current[uU])
+        }), []), (0, fs.useEffect)((() => {
+          bs <= 0 || Ws <= 0 || Hs.current.resize(bs, Ws)
+        }), [bs, Ws]), (0, fs.useEffect)((() => {
+          if (!Ts) return;
+          const ss = Us.current;
+          for (const ds of Gs.v) {
+            const xs = null === ps || void 0 === ps ? void 0 : ps[ds],
+              fs = ss[ds];
+            xs && xs !== fs ? Hs.current.setCosmetic(ds, xs) : !xs && fs && vs.current[ds] && Hs.current.setCosmetic(ds, vs.current[ds])
           }
-          zU.current = {
-            ...qU
-          }, MU.current = !0, XU()
-        }), [qU, JU, XU]), (0, tU.useEffect)((() => {
-          JU && yU.current.playEmote(null !== CU && void 0 !== CU ? CU : null)
-        }), [CU, vU, JU]), (0, tU.useEffect)((() => {
-          JU && BU.current && yU.current.setNametag(null !== sU && void 0 !== sU ? sU : null)
-        }), [sU, JU]), (0, tU.useEffect)((() => {
-          if (!JU || null === iU) return;
-          const UU = yU.current,
+          Us.current = {
+            ...ps
+          }, ms.current = !0, Qs()
+        }), [ps, Ts, Qs]), (0, fs.useEffect)((() => {
+          Ts && Hs.current.playEmote(null !== us && void 0 !== us ? us : null)
+        }), [us, gs, Ts]), (0, fs.useEffect)((() => {
+          Ts && os.current && Hs.current.setNametag(null !== Rs && void 0 !== Rs ? Rs : null)
+        }), [Rs, Ts]), (0, fs.useEffect)((() => {
+          if (!Ts || null === es) return;
+          const ss = Hs.current,
             {
-              pitch: uU,
-              radius: FU
-            } = nU.c[bU];
-          if ((0, dU.e)()) return UU.setOrbit({
-            yaw: iU + KU,
-            pitch: uU,
-            radius: FU
+              pitch: ds,
+              radius: xs
+            } = Xs.b[Os];
+          if ((0, Es.c)()) return ss.setOrbit({
+            yaw: es + Vs,
+            pitch: ds,
+            radius: xs
           }), () => {
-            oU === UU && UU.resetCamera()
+            ws === ss && ss.resetCamera()
           };
-          const tU = performance.now();
-          let aU = 0;
-          const gU = pU => {
-            yU.current === UU && (UU.setOrbit({
-              yaw: iU + (pU - tU) / 6e3 * 2 * Math.PI,
-              pitch: uU,
-              radius: FU
-            }), aU = requestAnimationFrame(gU))
+          const fs = performance.now();
+          let Bs = 0;
+          const Gs = Ys => {
+            Hs.current === ss && (ss.setOrbit({
+              yaw: es + (Ys - fs) / 6e3 * 2 * Math.PI,
+              pitch: ds,
+              radius: xs
+            }), Bs = requestAnimationFrame(Gs))
           };
-          return aU = requestAnimationFrame(gU), () => {
-            cancelAnimationFrame(aU), oU === UU && UU.resetCamera()
+          return Bs = requestAnimationFrame(Gs), () => {
+            cancelAnimationFrame(Bs), ws === ss && ss.resetCamera()
           }
-        }), [JU, iU]), (0, AU.jsx)("div", {
+        }), [Ts, es]), (0, Ns.jsx)("div", {
           className: "CharCustomisationPreview",
-          ref: GU
+          ref: Ss
         })
       })))
   },
-  36864: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => WU,
-      d: () => dU,
-      e: () => AU,
-      h: () => oU
+  36808: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ks,
+      f: () => Es,
+      j: () => qs,
+      k: () => Ns
     });
-    var tU = FU(4080),
-      aU = FU(4086),
-      gU = FU(1679),
-      pU = FU(1424),
-      nU = FU(1342),
-      NU = FU(1548);
+    var fs = xs(4020),
+      Bs = xs(4024),
+      Gs = xs(1646),
+      Ys = xs(1418),
+      Xs = xs(1331),
+      rs = xs(1518);
 
-    function dU(UU, uU) {
-      return null === UU ? null : {
-        collected: new Set(UU.collected),
-        ownedPacks: uU
+    function Es(ss, ds) {
+      return null === ss ? null : {
+        collected: new Set(ss.collected),
+        ownedPacks: ds
       }
     }
 
-    function AU(UU, uU, FU) {
-      return null !== UU && !(0, tU.h)(aU.c, uU, FU, UU.collected, UU.ownedPacks)
+    function qs(ss, ds, xs) {
+      return null !== ss && !(0, fs.h)(Bs.d, ds, xs, ss.collected, ss.ownedPacks)
     }
 
-    function oU(UU, uU) {
-      return Object.entries(uU).some((uU => {
-        let [FU, tU] = uU;
-        return AU(UU, FU, tU)
+    function Ns(ss, ds) {
+      return Object.entries(ds).some((ds => {
+        let [xs, fs] = ds;
+        return qs(ss, xs, fs)
       }))
     }
 
-    function WU(UU) {
+    function Ks(ss) {
       let {
-        locked: uU,
-        children: FU
-      } = UU;
-      return uU ? (0, NU.jsx)(KU, {
-        children: FU
-      }) : FU
+        locked: ds,
+        children: xs
+      } = ss;
+      return ds ? (0, rs.jsx)(ws, {
+        children: xs
+      }) : xs
     }
 
-    function KU(UU) {
-      var uU;
+    function ws(ss) {
+      var ds;
       let {
-        children: FU
-      } = UU;
+        children: xs
+      } = ss;
       const {
-        t: tU
-      } = (0, pU.C)(), {
-        userContext: aU
-      } = (0, nU.b)(), dU = null !== (uU = aU.dailyDrop) && void 0 !== uU && uU.hidden ? tU("dailyDrop:lockedFromHidden") : tU("dailyDrop:lockedFrom");
-      return (0, NU.jsx)(gU.e, {
-        tooltipInner: (0, NU.jsx)(NU.Fragment, {
-          children: dU
+        t: fs
+      } = (0, Ys.I)(), {
+        userContext: Bs
+      } = (0, Xs.d)(), Es = null !== (ds = Bs.dailyDrop) && void 0 !== ds && ds.hidden ? fs("dailyDrop:lockedFromHidden") : fs("dailyDrop:lockedFrom");
+      return (0, rs.jsx)(Gs.e, {
+        tooltipInner: (0, rs.jsx)(rs.Fragment, {
+          children: Es
         }),
-        children: FU
+        children: xs
       })
     }
   },
-  36846: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => pU
+  36785: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ys
     });
-    var tU = FU(2400),
-      aU = FU(1849);
-    const gU = new class {
+    var fs = xs(2367),
+      Bs = xs(1831);
+    const Gs = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(UU, uU) {
-        UU !== this.userContext && this.sendHeld(), this.userContext = UU;
-        for (const [tU, aU] of uU) this.pending.set(tU, aU);
+      save(ss, ds) {
+        ss !== this.userContext && this.sendHeld(), this.userContext = ss;
+        for (const [fs, Bs] of ds) this.pending.set(fs, Bs);
         if (null !== this.timer) return;
-        const FU = this.lastSentAt + 1100 - Date.now();
-        FU <= 0 ? this.send(UU) : (this.timer = setTimeout((() => {
+        const xs = this.lastSentAt + 1100 - Date.now();
+        xs <= 0 ? this.send(ss) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), FU), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), xs), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(UU) {
-        const uU = Array.from(this.pending, (UU => {
-          let [uU, FU] = UU;
+      send(ss) {
+        const ds = Array.from(this.pending, (ss => {
+          let [ds, xs] = ss;
           return {
-            hU: uU,
-            EU: FU
+            pj: ds,
+            uj: xs
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), aU.e.updateCosmetics(UU, uU).catch((UU => {
-          console.error("Failed to update cosmetics", UU)
+        this.pending.clear(), this.lastSentAt = Date.now(), Bs.b.updateCosmetics(ss, ds).catch((ss => {
+          console.error("Failed to update cosmetics", ss)
         }))
       }
     };
 
-    function pU(UU, uU) {
-      for (const [FU, tU] of uU) UU.setPlayerCosmetics(FU, tU);
-      if (null === tU.gameBridge.latest("connectedGame").websocketUrl) gU.save(UU, uU);
+    function Ys(ss, ds) {
+      for (const [xs, fs] of ds) ss.setPlayerCosmetics(xs, fs);
+      if (null === fs.gameBridge.latest("connectedGame").websocketUrl) Gs.save(ss, ds);
       else
-        for (const [FU, aU] of uU) tU.gameBridge.send("updateMyCosmetic", {
-          hU: FU,
-          EU: aU
+        for (const [xs, Bs] of ds) fs.gameBridge.send("updateMyCosmetic", {
+          pj: xs,
+          uj: Bs
         })
     }
   },
-  36848: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => WU,
-      d: () => xU,
-      e: () => AU,
-      f: () => bU,
-      i: () => dU,
-      k: () => oU,
-      m: () => LU,
-      q: () => KU
+  36793: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ks,
+      e: () => Ls,
+      h: () => qs,
+      j: () => is,
+      k: () => Es,
+      l: () => Ns,
+      o: () => Vs,
+      r: () => ws
     });
-    var tU = FU(3509),
-      aU = FU(1900),
-      gU = FU(3516),
-      pU = FU(1906),
-      nU = FU(36857),
-      NU = FU(1487);
+    var fs = xs(3491),
+      Bs = xs(1886),
+      Gs = xs(3499),
+      Ys = xs(1890),
+      Xs = xs(36802),
+      rs = xs(776);
 
-    function dU(UU, uU, FU) {
-      return !(0, tU.x)(UU, uU) && !(0, tU.G)(UU, uU, FU)
+    function Es(ss, ds, xs) {
+      return !(0, fs.w)(ss, ds) && !(0, fs.J)(ss, ds, xs)
     }
 
-    function AU(UU, uU, FU, tU) {
-      return Object.entries(UU).filter((UU => {
-        let [aU, gU] = UU;
-        return uU[aU] !== gU && !dU(aU, gU, FU) && !tU(aU, gU)
+    function qs(ss, ds, xs, fs) {
+      return Object.entries(ss).filter((ss => {
+        let [Bs, Gs] = ss;
+        return ds[Bs] !== Gs && !Es(Bs, Gs, xs) && !fs(Bs, Gs)
       }))
     }
 
-    function oU(UU, uU) {
-      return !(0, tU.D)(UU, uU)
+    function Ns(ss, ds) {
+      return !(0, fs.F)(ss, ds)
     }
 
-    function WU(UU) {
-      return Object.entries(UU).filter((UU => {
-        let [uU, FU] = UU;
-        return !(0, tU.x)(uU, FU)
+    function Ks(ss) {
+      return Object.entries(ss).filter((ss => {
+        let [ds, xs] = ss;
+        return !(0, fs.w)(ds, xs)
       }))
     }
 
-    function KU(UU, uU) {
-      return oU(UU, uU) && WU(UU).some((UU => {
-        let [FU, aU] = UU;
-        return (0, tU.G)(FU, aU, uU)
+    function ws(ss, ds) {
+      return Ns(ss, ds) && Ks(ss).some((ss => {
+        let [xs, Bs] = ss;
+        return (0, fs.J)(xs, Bs, ds)
       }))
     }
 
-    function xU(UU) {
-      return aU.q.find((uU => (0, aU.i)(uU) === UU))
+    function Ls(ss) {
+      return Bs.h.find((ds => (0, Bs.d)(ds) === ss))
     }
 
-    function LU(UU, uU) {
-      return aU.y.includes(UU) && null === (0, tU.n)(UU, uU)
+    function Vs(ss, ds) {
+      return Bs.m.includes(ss) && null === (0, fs.n)(ss, ds)
     }
 
-    function eU(UU, uU, FU) {
-      var aU;
-      if (!dU(UU, uU, FU)) return null;
-      const pU = (0, gU.i)(UU, uU).cosmeticPack;
-      return LU(pU, FU) ? pU : null !== (aU = (0, tU.h)(UU, uU).find((UU => LU(UU, FU)))) && void 0 !== aU ? aU : null
+    function Fs(ss, ds, xs) {
+      var Bs;
+      if (!Es(ss, ds, xs)) return null;
+      const Ys = (0, Gs.l)(ss, ds).cosmeticPack;
+      return Vs(Ys, xs) ? Ys : null !== (Bs = (0, fs.f)(ss, ds).find((ss => Vs(ss, xs)))) && void 0 !== Bs ? Bs : null
     }
 
-    function bU(UU, uU, FU) {
-      const gU = function(UU, uU) {
-          for (const [aU, gU] of Object.entries(pU.e)) {
-            var FU;
-            if (!(0, nU.f)(gU.cosmetics, UU) || !oU(gU.cosmetics, uU)) continue;
-            const pU = null !== (FU = xU(aU)) && void 0 !== FU ? FU : gU.cosmeticPack;
-            if (Object.entries(gU.cosmetics).every((UU => {
-                let [FU, aU] = UU;
-                return !dU(FU, aU, uU) || (0, tU.d)(pU, FU, aU)
-              })) && LU(pU, uU)) return pU
+    function is(ss, ds, xs) {
+      const Gs = function(ss, ds) {
+          for (const [Bs, Gs] of Object.entries(Ys.d)) {
+            var xs;
+            if (!(0, Xs.g)(Gs.cosmetics, ss) || !Ns(Gs.cosmetics, ds)) continue;
+            const Ys = null !== (xs = Ls(Bs)) && void 0 !== xs ? xs : Gs.cosmeticPack;
+            if (Object.entries(Gs.cosmetics).every((ss => {
+                let [xs, Bs] = ss;
+                return !Es(xs, Bs, ds) || (0, fs.b)(Ys, xs, Bs)
+              })) && Vs(Ys, ds)) return Ys
           }
           return null
-        }(uU, FU),
-        AU = null === gU ? [] : [{
+        }(ds, xs),
+        qs = null === Gs ? [] : [{
           kind: "characters",
-          pack: gU
+          pack: Gs
         }],
-        WU = "characters" === UU ? NU.r : [UU, ...NU.r.filter((uU => uU !== UU))];
-      for (const pU of WU) {
-        const UU = uU[pU];
-        if (void 0 === UU || null !== gU && (0, tU.d)(gU, pU, UU)) continue;
-        const nU = eU(pU, UU, FU);
-        if (null === nU) continue;
-        const NU = void 0 === (0, aU.i)(nU) ? -1 : AU.findIndex((UU => UU.pack === nU)); - 1 === NU ? AU.push({
-          kind: pU,
-          pack: nU
-        }) : AU[NU] = {
+        Ks = "characters" === ss ? rs.v : [ss, ...rs.v.filter((ds => ds !== ss))];
+      for (const Ys of Ks) {
+        const ss = ds[Ys];
+        if (void 0 === ss || null !== Gs && (0, fs.b)(Gs, Ys, ss)) continue;
+        const Xs = Fs(Ys, ss, xs);
+        if (null === Xs) continue;
+        const rs = void 0 === (0, Bs.d)(Xs) ? -1 : qs.findIndex((ss => ss.pack === Xs)); - 1 === rs ? qs.push({
+          kind: Ys,
+          pack: Xs
+        }) : qs[rs] = {
           kind: "characters",
-          pack: nU
+          pack: Xs
         }
       }
-      return AU
+      return qs
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,92 +1,92 @@
 export const id = 140;
 export const ids = [140];
 export const modules = {
-  39997: (UU, uU, FU) => {
-    function tU(UU, uU, FU, tU) {
-      return !(FU && !UU.aimable) && (!uU || UU.gun && "head" !== tU)
+  39850: (ss, ds, xs) => {
+    function fs(ss, ds, xs, fs) {
+      return !(xs && !ss.aimable) && (!ds || ss.gun && "head" !== fs)
     }
 
-    function aU(UU) {
-      return Math.max(.1 * UU, 1)
+    function Bs(ss) {
+      return Math.max(.1 * ss, 1)
     }
 
-    function gU(UU, uU) {
-      return !UU && uU
+    function Gs(ss, ds) {
+      return !ss && ds
     }
-    FU.d(uU, {
-      e: () => gU,
-      i: () => aU,
-      m: () => tU
+    xs.d(ds, {
+      b: () => Gs,
+      f: () => Bs,
+      i: () => fs
     })
   },
-  40004: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => nU,
-      d: () => pU
+  39857: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Xs,
+      f: () => Ys
     });
-    let tU = null;
-    const aU = {
+    let fs = null;
+    const Bs = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      gU = {
-        crosshairAccuracy: UU => {
-          const uU = aU.crosshairAccuracy.at(-1);
-          uU ? uU.hook(UU) : tU = UU
+      Gs = {
+        crosshairAccuracy: ss => {
+          const ds = Bs.crosshairAccuracy.at(-1);
+          ds ? ds.hook(ss) : fs = ss
         },
-        turnDamageIndicators: UU => {
-          var uU;
-          null === (uU = aU.turnDamageIndicators.at(-1)) || void 0 === uU || uU.hook(UU)
+        turnDamageIndicators: ss => {
+          var ds;
+          null === (ds = Bs.turnDamageIndicators.at(-1)) || void 0 === ds || ds.hook(ss)
         },
-        turnSoundCues: UU => {
-          var uU;
-          null === (uU = aU.turnSoundCues.at(-1)) || void 0 === uU || uU.hook(UU)
+        turnSoundCues: ss => {
+          var ds;
+          null === (ds = Bs.turnSoundCues.at(-1)) || void 0 === ds || ds.hook(ss)
         }
       };
 
-    function pU(UU, uU) {
-      const FU = {
-          hook: uU
+    function Ys(ss, ds) {
+      const xs = {
+          hook: ds
         },
-        pU = aU[UU];
-      if (pU.push(FU), "crosshairAccuracy" === UU && null !== tU) {
-        const UU = tU;
-        tU = null, gU.crosshairAccuracy(UU)
+        Ys = Bs[ss];
+      if (Ys.push(xs), "crosshairAccuracy" === ss && null !== fs) {
+        const ss = fs;
+        fs = null, Gs.crosshairAccuracy(ss)
       }
       return () => {
-        const UU = pU.indexOf(FU); - 1 !== UU && pU.splice(UU, 1)
+        const ss = Ys.indexOf(xs); - 1 !== ss && Ys.splice(ss, 1)
       }
     }
 
-    function nU() {
-      return gU
+    function Xs() {
+      return Gs
     }
   },
-  36680: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => gU,
-      f: () => aU
+  36595: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Gs,
+      e: () => Bs
     });
-    var tU = FU(22);
+    var fs = xs(16);
 
-    function aU(UU, uU) {
-      return UU && !uU
+    function Bs(ss, ds) {
+      return ss && !ds
     }
 
-    function gU() {
-      return aU(tU.d.get("isTouchScreen"), tU.d.get("clientEscMenuOptions").touchActionButtons)
+    function Gs() {
+      return Bs(fs.c.get("isTouchScreen"), fs.c.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  41137: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => oU,
-      f: () => pU
+  41050: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ns,
+      c: () => Ys
     });
-    var tU = FU(11335),
-      aU = FU(11314),
-      gU = FU(384);
-    const pU = {
+    var fs = xs(11372),
+      Bs = xs(11351),
+      Gs = xs(456);
+    const Ys = {
       "Maple Door": {
         positions: [{
           block: "Maple Door",
@@ -3025,52 +3025,52 @@ export const modules = {
           z: 0
         }]
       },
-      ...nU("White"),
-      ...nU("Orange"),
-      ...nU("Magenta"),
-      ...nU("Light Blue"),
-      ...nU("Yellow"),
-      ...nU("Lime"),
-      ...nU("Pink"),
-      ...nU("Gray"),
-      ...nU("Light Gray"),
-      ...nU("Cyan"),
-      ...nU("Purple"),
-      ...nU("Blue"),
-      ...nU("Brown"),
-      ...nU("Green"),
-      ...nU("Red"),
-      ...nU("Black"),
-      ...nU("Draugr"),
-      ...nU("Skull"),
-      ...nU("Rainbow"),
-      ...NU("Sheep"),
-      ...NU("Cow"),
-      ...NU("Pig"),
-      ...NU("Horse"),
-      ...NU("Camel"),
-      ...NU("Wolf"),
-      ...NU("Deer"),
-      ...NU("Wildcat"),
-      ...dU("Radar"),
-      ...dU("Inactive Radar"),
-      ...dU("Active Radar"),
-      ...AU("Magenta"),
-      ...AU("Light Gray"),
-      ...AU("Red"),
-      ...AU("White"),
-      ...AU("Orange"),
-      ...AU("Light Blue"),
-      ...AU("Yellow"),
-      ...AU("Lime"),
-      ...AU("Pink"),
-      ...AU("Gray"),
-      ...AU("Cyan"),
-      ...AU("Purple"),
-      ...AU("Blue"),
-      ...AU("Brown"),
-      ...AU("Green"),
-      ...AU("Black"),
+      ...Xs("White"),
+      ...Xs("Orange"),
+      ...Xs("Magenta"),
+      ...Xs("Light Blue"),
+      ...Xs("Yellow"),
+      ...Xs("Lime"),
+      ...Xs("Pink"),
+      ...Xs("Gray"),
+      ...Xs("Light Gray"),
+      ...Xs("Cyan"),
+      ...Xs("Purple"),
+      ...Xs("Blue"),
+      ...Xs("Brown"),
+      ...Xs("Green"),
+      ...Xs("Red"),
+      ...Xs("Black"),
+      ...Xs("Draugr"),
+      ...Xs("Skull"),
+      ...Xs("Rainbow"),
+      ...rs("Sheep"),
+      ...rs("Cow"),
+      ...rs("Pig"),
+      ...rs("Horse"),
+      ...rs("Camel"),
+      ...rs("Wolf"),
+      ...rs("Deer"),
+      ...rs("Wildcat"),
+      ...Es("Radar"),
+      ...Es("Inactive Radar"),
+      ...Es("Active Radar"),
+      ...qs("Magenta"),
+      ...qs("Light Gray"),
+      ...qs("Red"),
+      ...qs("White"),
+      ...qs("Orange"),
+      ...qs("Light Blue"),
+      ...qs("Yellow"),
+      ...qs("Lime"),
+      ...qs("Pink"),
+      ...qs("Gray"),
+      ...qs("Cyan"),
+      ...qs("Purple"),
+      ...qs("Blue"),
+      ...qs("Brown"),
+      ...qs("Green"),
+      ...qs("Black"),
       "Auto Miner": {
         positions: [{
           block: "Auto Miner",
@@ -3184,11 +3184,11 @@ export const modules = {
         }]
       },
       ... function() {
-        const UU = "Lunite Auto Miner";
+        const ss = "Lunite Auto Miner";
         return {
-          [UU]: {
+          [ss]: {
             positions: [{
-              block: UU,
+              block: ss,
               x: 0,
               y: 0,
               z: 0
@@ -3214,9 +3214,9 @@ export const modules = {
               z: -2
             }]
           },
-          [`${UU}|meta|rot2`]: {
+          [`${ss}|meta|rot2`]: {
             positions: [{
-              block: `${UU}|meta|rot2`,
+              block: `${ss}|meta|rot2`,
               x: 0,
               y: 0,
               z: 0
@@ -3242,9 +3242,9 @@ export const modules = {
               z: 0
             }]
           },
-          [`${UU}|meta|rot3`]: {
+          [`${ss}|meta|rot3`]: {
             positions: [{
-              block: `${UU}|meta|rot3`,
+              block: `${ss}|meta|rot3`,
               x: 0,
               y: 0,
               z: 0
@@ -3270,9 +3270,9 @@ export const modules = {
               z: 2
             }]
           },
-          [`${UU}|meta|rot4`]: {
+          [`${ss}|meta|rot4`]: {
             positions: [{
-              block: `${UU}|meta|rot4`,
+              block: `${ss}|meta|rot4`,
               x: 0,
               y: 0,
               z: 0
@@ -3301,74 +3301,74 @@ export const modules = {
         }
       }(),
       ... function() {
-        const UU = {
-            1: UU => ({
+        const ss = {
+            1: ss => ({
               x: 0,
-              z: UU
+              z: ss
             }),
-            2: UU => ({
-              x: UU,
+            2: ss => ({
+              x: ss,
               z: 0
             }),
-            3: UU => ({
+            3: ss => ({
               x: 0,
-              z: -UU
+              z: -ss
             }),
-            4: UU => ({
-              x: -UU,
+            4: ss => ({
+              x: -ss,
               z: 0
             })
           },
-          uU = {};
-        for (let FU = 1; FU <= 4; FU++) {
-          const aU = 1 === FU ? "" : `|meta|rot${FU}`;
-          uU[`${tU.d[0].block}${aU}`] = {
-            positions: tU.d.map((uU => {
+          ds = {};
+        for (let xs = 1; xs <= 4; xs++) {
+          const Bs = 1 === xs ? "" : `|meta|rot${xs}`;
+          ds[`${fs.b[0].block}${Bs}`] = {
+            positions: fs.b.map((ds => {
               let {
-                block: tU,
-                y: gU,
-                z: pU
-              } = uU;
+                block: fs,
+                y: Gs,
+                z: Ys
+              } = ds;
               return {
-                block: `${tU}${aU}`,
-                y: gU,
-                ...UU[FU](pU)
+                block: `${fs}${Bs}`,
+                y: Gs,
+                ...ss[xs](Ys)
               }
             }))
           }
         }
-        return uU
+        return ds
       }(),
       ... function() {
-        const UU = {};
-        for (let uU = 1; uU <= tU.n; uU++) {
-          const FU = (0, tU.mc)(uU),
-            aU = tU.r[uU - 1],
-            gU = [{
-              block: FU,
+        const ss = {};
+        for (let ds = 1; ds <= fs.o; ds++) {
+          const xs = (0, fs.kc)(ds),
+            Bs = fs.s[ds - 1],
+            Gs = [{
+              block: xs,
               x: 0,
               y: 0,
               z: 0
             }];
-          for (const UU of tU.h)
-            for (let uU = 1; uU <= aU; uU++) {
-              if ("southwest" === UU && 1 === uU) continue;
+          for (const ss of fs.i)
+            for (let ds = 1; ds <= Bs; ds++) {
+              if ("southwest" === ss && 1 === ds) continue;
               const {
-                x: FU,
-                z: aU
-              } = tU.j[UU];
-              gU.push({
-                block: (0, tU.jc)(UU, uU),
-                x: FU,
-                y: uU - 1,
-                z: aU
+                x: xs,
+                z: Bs
+              } = fs.m[ss];
+              Gs.push({
+                block: (0, fs.hc)(ss, ds),
+                x: xs,
+                y: ds - 1,
+                z: Bs
               })
             }
-          UU[FU] = {
-            positions: gU
+          ss[xs] = {
+            positions: Gs
           }
         }
-        return UU
+        return ss
       }(),
       "Solar Panel": {
         positions: [{
@@ -3482,159 +3482,159 @@ export const modules = {
       }
     };
 
-    function nU(UU) {
+    function Xs(ss) {
       return {
-        [`${UU} Banner`]: {
+        [`${ss} Banner`]: {
           positions: [{
-            block: `${UU} Banner`,
+            block: `${ss} Banner`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${UU} Banner Flag|meta|rot1|bot`,
+            block: `_${ss} Banner Flag|meta|rot1|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${UU} Banner|meta|rot2|bot`]: {
+        [`${ss} Banner|meta|rot2|bot`]: {
           positions: [{
-            block: `${UU} Banner|meta|rot2|bot`,
+            block: `${ss} Banner|meta|rot2|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${UU} Banner Flag|meta|rot2|bot`,
+            block: `_${ss} Banner Flag|meta|rot2|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${UU} Banner|meta|rot3|bot`]: {
+        [`${ss} Banner|meta|rot3|bot`]: {
           positions: [{
-            block: `${UU} Banner|meta|rot3|bot`,
+            block: `${ss} Banner|meta|rot3|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${UU} Banner Flag|meta|rot3|bot`,
+            block: `_${ss} Banner Flag|meta|rot3|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${UU} Banner|meta|rot4|bot`]: {
+        [`${ss} Banner|meta|rot4|bot`]: {
           positions: [{
-            block: `${UU} Banner|meta|rot4|bot`,
+            block: `${ss} Banner|meta|rot4|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${UU} Banner Flag|meta|rot4|bot`,
+            block: `_${ss} Banner Flag|meta|rot4|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${UU} Banner|meta|rot1|side`]: {
+        [`${ss} Banner|meta|rot1|side`]: {
           positions: [{
-            block: `${UU} Banner|meta|rot1|side`,
+            block: `${ss} Banner|meta|rot1|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${UU} Banner Flag|meta|rot1|side`,
+            block: `_${ss} Banner Flag|meta|rot1|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${UU} Banner|meta|rot2|side`]: {
+        [`${ss} Banner|meta|rot2|side`]: {
           positions: [{
-            block: `${UU} Banner|meta|rot2|side`,
+            block: `${ss} Banner|meta|rot2|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${UU} Banner Flag|meta|rot2|side`,
+            block: `_${ss} Banner Flag|meta|rot2|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${UU} Banner|meta|rot3|side`]: {
+        [`${ss} Banner|meta|rot3|side`]: {
           positions: [{
-            block: `${UU} Banner|meta|rot3|side`,
+            block: `${ss} Banner|meta|rot3|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${UU} Banner Flag|meta|rot3|side`,
+            block: `_${ss} Banner Flag|meta|rot3|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${UU} Banner|meta|rot4|side`]: {
+        [`${ss} Banner|meta|rot4|side`]: {
           positions: [{
-            block: `${UU} Banner|meta|rot4|side`,
+            block: `${ss} Banner|meta|rot4|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${UU} Banner Flag|meta|rot4|side`,
+            block: `_${ss} Banner Flag|meta|rot4|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${UU} Banner|meta|rot1|top`]: {
+        [`${ss} Banner|meta|rot1|top`]: {
           positions: [{
-            block: `${UU} Banner|meta|rot1|top`,
+            block: `${ss} Banner|meta|rot1|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${UU} Banner Flag`,
+            block: `_${ss} Banner Flag`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${UU} Banner|meta|rot2|top`]: {
+        [`${ss} Banner|meta|rot2|top`]: {
           positions: [{
-            block: `${UU} Banner|meta|rot2|top`,
+            block: `${ss} Banner|meta|rot2|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${UU} Banner Flag|meta|rot2|top`,
+            block: `_${ss} Banner Flag|meta|rot2|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${UU} Banner|meta|rot3|top`]: {
+        [`${ss} Banner|meta|rot3|top`]: {
           positions: [{
-            block: `${UU} Banner|meta|rot3|top`,
+            block: `${ss} Banner|meta|rot3|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${UU} Banner Flag|meta|rot3|top`,
+            block: `_${ss} Banner Flag|meta|rot3|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${UU} Banner|meta|rot4|top`]: {
+        [`${ss} Banner|meta|rot4|top`]: {
           positions: [{
-            block: `${UU} Banner|meta|rot4|top`,
+            block: `${ss} Banner|meta|rot4|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${UU} Banner Flag|meta|rot4|top`,
+            block: `_${ss} Banner Flag|meta|rot4|top`,
             x: 0,
             y: -1,
             z: 0
@@ -3643,96 +3643,96 @@ export const modules = {
       }
     }
 
-    function NU(UU) {
-      const uU = (0, gU.fc)(UU);
+    function rs(ss) {
+      const ds = (0, Gs.Cc)(ss);
       return {
-        [uU]: {
+        [ds]: {
           positions: [{
-            block: uU,
+            block: ds,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${uU} Top Left`,
+            block: `_${ds} Top Left`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${uU} Top Right`,
+            block: `_${ds} Top Right`,
             x: -1,
             y: 1,
             z: 0
           }, {
-            block: `_${uU} Bottom Right`,
+            block: `_${ds} Bottom Right`,
             x: -1,
             y: 0,
             z: 0
           }]
         },
-        [`${uU}|meta|rot2`]: {
+        [`${ds}|meta|rot2`]: {
           positions: [{
-            block: `${uU}|meta|rot2`,
+            block: `${ds}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${uU} Top Left|meta|rot2`,
+            block: `_${ds} Top Left|meta|rot2`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${uU} Top Right|meta|rot2`,
+            block: `_${ds} Top Right|meta|rot2`,
             x: 0,
             y: 1,
             z: 1
           }, {
-            block: `_${uU} Bottom Right|meta|rot2`,
+            block: `_${ds} Bottom Right|meta|rot2`,
             x: 0,
             y: 0,
             z: 1
           }]
         },
-        [`${uU}|meta|rot3`]: {
+        [`${ds}|meta|rot3`]: {
           positions: [{
-            block: `${uU}|meta|rot3`,
+            block: `${ds}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${uU} Top Left|meta|rot3`,
+            block: `_${ds} Top Left|meta|rot3`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${uU} Top Right|meta|rot3`,
+            block: `_${ds} Top Right|meta|rot3`,
             x: 1,
             y: 1,
             z: 0
           }, {
-            block: `_${uU} Bottom Right|meta|rot3`,
+            block: `_${ds} Bottom Right|meta|rot3`,
             x: 1,
             y: 0,
             z: 0
           }]
         },
-        [`${uU}|meta|rot4`]: {
+        [`${ds}|meta|rot4`]: {
           positions: [{
-            block: `${uU}|meta|rot4`,
+            block: `${ds}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${uU} Top Left|meta|rot4`,
+            block: `_${ds} Top Left|meta|rot4`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${uU} Top Right|meta|rot4`,
+            block: `_${ds} Top Right|meta|rot4`,
             x: 0,
             y: 1,
             z: -1
           }, {
-            block: `_${uU} Bottom Right|meta|rot4`,
+            block: `_${ds} Bottom Right|meta|rot4`,
             x: 0,
             y: 0,
             z: -1
@@ -3741,77 +3741,77 @@ export const modules = {
       }
     }
 
-    function dU(UU) {
-      const uU = `_${UU} Back`,
-        FU = `_${UU} Dish`;
+    function Es(ss) {
+      const ds = `_${ss} Back`,
+        xs = `_${ss} Dish`;
       return {
-        [UU]: {
+        [ss]: {
           positions: [{
-            block: UU,
+            block: ss,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: uU,
+            block: ds,
             x: 0,
             y: 0,
             z: -1
           }, {
-            block: FU,
+            block: xs,
             x: 0,
             y: 1,
             z: -1
           }]
         },
-        [`${UU}|meta|rot2`]: {
+        [`${ss}|meta|rot2`]: {
           positions: [{
-            block: `${UU}|meta|rot2`,
+            block: `${ss}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${uU}|meta|rot2`,
+            block: `${ds}|meta|rot2`,
             x: -1,
             y: 0,
             z: 0
           }, {
-            block: `${FU}|meta|rot2`,
+            block: `${xs}|meta|rot2`,
             x: -1,
             y: 1,
             z: 0
           }]
         },
-        [`${UU}|meta|rot3`]: {
+        [`${ss}|meta|rot3`]: {
           positions: [{
-            block: `${UU}|meta|rot3`,
+            block: `${ss}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${uU}|meta|rot3`,
+            block: `${ds}|meta|rot3`,
             x: 0,
             y: 0,
             z: 1
           }, {
-            block: `${FU}|meta|rot3`,
+            block: `${xs}|meta|rot3`,
             x: 0,
             y: 1,
             z: 1
           }]
         },
-        [`${UU}|meta|rot4`]: {
+        [`${ss}|meta|rot4`]: {
           positions: [{
-            block: `${UU}|meta|rot4`,
+            block: `${ss}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${uU}|meta|rot4`,
+            block: `${ds}|meta|rot4`,
             x: 1,
             y: 0,
             z: 0
           }, {
-            block: `${FU}|meta|rot4`,
+            block: `${xs}|meta|rot4`,
             x: 1,
             y: 1,
             z: 0
@@ -3820,22 +3820,22 @@ export const modules = {
       }
     }
 
-    function AU(UU) {
-      const uU = `Small ${UU} Pod`;
+    function qs(ss) {
+      const ds = `Small ${ss} Pod`;
       return {
-        [uU]: {
+        [ds]: {
           positions: [{
-            block: uU,
+            block: ds,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_Small ${UU} Pod Mid`,
+            block: `_Small ${ss} Pod Mid`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_Small ${UU} Pod Top`,
+            block: `_Small ${ss} Pod Top`,
             x: 0,
             y: 2,
             z: 0
@@ -3843,273 +3843,273 @@ export const modules = {
         }
       }
     }
-    for (const WU in pU) {
-      for (const UU of pU[WU].positions)
-        if (UU.id = aU.j[UU.block].id, WU === UU.block && (0 !== UU.x || 0 !== UU.y || 0 !== UU.z)) throw new Error(`Multiblock "${WU}" has main block "${UU.block}" at non-origin position (${UU.x}, ${UU.y}, ${UU.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      pU[aU.j[WU].id] = pU[WU]
+    for (const Ks in Ys) {
+      for (const ss of Ys[Ks].positions)
+        if (ss.id = Bs.f[ss.block].id, Ks === ss.block && (0 !== ss.x || 0 !== ss.y || 0 !== ss.z)) throw new Error(`Multiblock "${Ks}" has main block "${ss.block}" at non-origin position (${ss.x}, ${ss.y}, ${ss.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
+      Ys[Bs.f[Ks].id] = Ys[Ks]
     }
-    const oU = {};
-    for (const WU in pU)
+    const Ns = {};
+    for (const Ks in Ys)
       for (const {
-          block: UU,
-          x: uU,
-          y: FU,
-          z: tU
+          block: ss,
+          x: ds,
+          y: xs,
+          z: fs
         }
-        of pU[WU].positions) {
-        const gU = {
-          mainMultiblock: WU,
-          compX: uU,
-          compY: FU,
-          compZ: tU
+        of Ys[Ks].positions) {
+        const Gs = {
+          mainMultiblock: Ks,
+          compX: ds,
+          compY: xs,
+          compZ: fs
         };
-        oU[UU] = gU, oU[aU.j[UU].id] = gU
+        Ns[ss] = Gs, Ns[Bs.f[ss].id] = Gs
       }
   },
-  41559: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => NU,
-      f: () => nU
+  41469: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => rs,
+      h: () => Xs
     });
-    var tU = FU(11314),
-      aU = FU(11367),
-      gU = FU(11370);
-    const pU = aU.s.map((UU => {
+    var fs = xs(11351),
+      Bs = xs(11396),
+      Gs = xs(11401);
+    const Ys = Bs.s.map((ss => {
       let {
-        dx: uU,
-        dz: FU
-      } = UU;
-      return [uU, 0, FU]
+        dx: ds,
+        dz: xs
+      } = ss;
+      return [ds, 0, xs]
     }));
 
-    function nU(UU) {
-      const uU = tU.j[UU];
-      return !!uU && UU !== tU.e && !uU.model && !uU.ZK && !1 !== uU.solid && !uU.ke
+    function Xs(ss) {
+      const ds = fs.f[ss];
+      return !!ds && ss !== fs.c && !ds.model && !ds.UN && !1 !== ds.solid && !ds.uL
     }
-    class NU {
-      constructor(UU) {
-        this.model = UU, this.reshapeOffsets = [...pU, [0, -1, 0]]
+    class rs {
+      constructor(ss) {
+        this.model = ss, this.reshapeOffsets = [...Ys, [0, -1, 0]]
       }
-      handles(UU) {
-        const uU = tU.j[UU];
-        return (null === uU || void 0 === uU ? void 0 : uU.model) === this.model && void 0 !== uU.attachedTop
+      handles(ss) {
+        const ds = fs.f[ss];
+        return (null === ds || void 0 === ds ? void 0 : ds.model) === this.model && void 0 !== ds.attachedTop
       }
-      affects(UU) {
-        return this.handles(UU) || nU(UU) || (0, gU.y)(tU.j[UU])
+      affects(ss) {
+        return this.handles(ss) || Xs(ss) || (0, Gs.G)(fs.f[ss])
       }
-      shape(UU, uU, FU, pU, NU) {
-        let dU = this.handles(UU(uU, FU + 1, pU)) ? aU.i : 0;
-        return aU.s.forEach(((NU, AU) => {
+      shape(ss, ds, xs, Ys, rs) {
+        let Es = this.handles(ss(ds, xs + 1, Ys)) ? Bs.j : 0;
+        return Bs.s.forEach(((rs, qs) => {
           let {
-            dx: oU,
-            dz: WU
-          } = NU;
-          const KU = UU(uU + oU, FU, pU + WU);
-          (this.handles(KU) || nU(KU) || function(UU, uU) {
-            const FU = tU.j[UU];
-            return (0, gU.y)(FU) && (0, gU.r)(FU.meta.rot) === (0 !== aU.s[uU].dx)
-          }(KU, AU)) && (dU |= 1 << AU)
-        })), (0, tU.l)((0, aU.k)(tU.j[NU].meta.rootName, dU))
+            dx: Ns,
+            dz: Ks
+          } = rs;
+          const ws = ss(ds + Ns, xs, Ys + Ks);
+          (this.handles(ws) || Xs(ws) || function(ss, ds) {
+            const xs = fs.f[ss];
+            return (0, Gs.G)(xs) && (0, Gs.z)(xs.meta.rot) === (0 !== Bs.s[ds].dx)
+          }(ws, qs)) && (Es |= 1 << qs)
+        })), (0, fs.j)((0, Bs.m)(fs.f[rs].meta.rootName, Es))
       }
     }
   },
-  41342: (UU, uU, FU) => {
-    function tU(UU, uU) {
-      var FU;
-      uU || (uU = {});
-      const tU = null !== (FU = uU.customAttributes) && void 0 !== FU ? FU : {};
-      var aU, gU, pU;
-      "Gun" === (null === UU || void 0 === UU ? void 0 : UU.type) && (tU.shotsLeft = null !== (aU = null !== (gU = tU.shotsLeft) && void 0 !== gU ? gU : null === (pU = tU.gunStats) || void 0 === pU ? void 0 : pU.clipSize) && void 0 !== aU ? aU : UU.clipSize);
-      if (tU.enchantmentTier && (tU.enchantmentTier = tU.enchantmentTier.toString()), tU.enchantments)
-        for (const oU in tU.enchantments) {
-          const UU = tU.enchantments[oU];
-          if ("number" !== typeof UU) {
-            const uU = parseInt(UU);
-            isNaN(uU) || uU < 0 ? tU.enchantments[oU] = void 0 : tU.enchantments[oU] = uU > 1e9 ? 1e9 : uU
+  41246: (ss, ds, xs) => {
+    function fs(ss, ds) {
+      var xs;
+      ds || (ds = {});
+      const fs = null !== (xs = ds.customAttributes) && void 0 !== xs ? xs : {};
+      var Bs, Gs, Ys;
+      "Gun" === (null === ss || void 0 === ss ? void 0 : ss.type) && (fs.shotsLeft = null !== (Bs = null !== (Gs = fs.shotsLeft) && void 0 !== Gs ? Gs : null === (Ys = fs.gunStats) || void 0 === Ys ? void 0 : Ys.clipSize) && void 0 !== Bs ? Bs : ss.clipSize);
+      if (fs.enchantmentTier && (fs.enchantmentTier = fs.enchantmentTier.toString()), fs.enchantments)
+        for (const Ns in fs.enchantments) {
+          const ss = fs.enchantments[Ns];
+          if ("number" !== typeof ss) {
+            const ds = parseInt(ss);
+            isNaN(ds) || ds < 0 ? fs.enchantments[Ns] = void 0 : fs.enchantments[Ns] = ds > 1e9 ? 1e9 : ds
           }
         }
-      if (tU.enchantmentData)
-        for (const oU in tU.enchantmentData) {
-          const UU = tU.enchantmentData[oU];
-          if (!UU) continue;
-          if ("object" !== typeof UU) {
-            tU.enchantmentData[oU] = void 0;
+      if (fs.enchantmentData)
+        for (const Ns in fs.enchantmentData) {
+          const ss = fs.enchantmentData[Ns];
+          if (!ss) continue;
+          if ("object" !== typeof ss) {
+            fs.enchantmentData[Ns] = void 0;
             continue
           }
-          const uU = UU.icon,
-            FU = UU.description;
-          var nU, NU, dU, AU;
-          if ("string" !== typeof uU) tU.enchantmentData[oU].icon = null !== (nU = null === uU || void 0 === uU || null === (NU = uU.toString) || void 0 === NU ? void 0 : NU.call(uU)) && void 0 !== nU ? nU : void 0;
-          if ("string" !== typeof FU) tU.enchantmentData[oU].description = null !== (dU = null === FU || void 0 === FU || null === (AU = FU.toString) || void 0 === AU ? void 0 : AU.call(FU)) && void 0 !== dU ? dU : void 0
+          const ds = ss.icon,
+            xs = ss.description;
+          var Xs, rs, Es, qs;
+          if ("string" !== typeof ds) fs.enchantmentData[Ns].icon = null !== (Xs = null === ds || void 0 === ds || null === (rs = ds.toString) || void 0 === rs ? void 0 : rs.call(ds)) && void 0 !== Xs ? Xs : void 0;
+          if ("string" !== typeof xs) fs.enchantmentData[Ns].description = null !== (Es = null === xs || void 0 === xs || null === (qs = xs.toString) || void 0 === qs ? void 0 : qs.call(xs)) && void 0 !== Es ? Es : void 0
         }
-      return uU.customAttributes = tU, uU
+      return ds.customAttributes = fs, ds
     }
-    FU.d(uU, {
-      e: () => tU
+    xs.d(ds, {
+      d: () => fs
     })
   },
-  41555: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => GU,
-      g: () => bU,
-      j: () => NU,
-      k: () => oU,
-      m: () => PU
+  41465: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Rs,
+      e: () => is,
+      i: () => rs,
+      j: () => Ns,
+      m: () => Ss
     });
-    var tU = FU(11314),
-      aU = FU(11343),
-      gU = FU(41559);
-    const pU = (0, tU.l)("Noticeboard"),
-      nU = (0, tU.l)("Standing Noticeboard|meta|rot4|lrud");
+    var fs = xs(11351),
+      Bs = xs(11383),
+      Gs = xs(41469);
+    const Ys = (0, fs.j)("Noticeboard"),
+      Xs = (0, fs.j)("Standing Noticeboard|meta|rot4|lrud");
 
-    function NU(UU) {
-      return pU <= UU && UU <= nU
+    function rs(ss) {
+      return Ys <= ss && ss <= Xs
     }
-    const dU = new Uint8Array(nU - pU + 1);
-    for (let hU = pU; hU <= nU; hU++) dU[hU - pU] = (0, aU.o)(tU.j[hU].meta.metaStr);
-    const AU = 64,
-      oU = AU * AU,
-      [WU, KU, xU, LU] = [0, 1, 2, 3];
+    const Es = new Uint8Array(Xs - Ys + 1);
+    for (let bs = Ys; bs <= Xs; bs++) Es[bs - Ys] = (0, Bs.t)(fs.f[bs].meta.metaStr);
+    const qs = 64,
+      Ns = qs * qs,
+      [Ks, ws, Ls, Vs] = [0, 1, 2, 3];
 
-    function eU(UU) {
-      var uU, FU;
-      return "string" === typeof(null === UU || void 0 === UU || null === (uU = UU.persisted) || void 0 === uU || null === (FU = uU.shared) || void 0 === FU ? void 0 : FU.text)
-    }
-
-    function bU(UU) {
-      return eU(UU) && "" !== UU.persisted.shared.text.trim()
+    function Fs(ss) {
+      var ds, xs;
+      return "string" === typeof(null === ss || void 0 === ss || null === (ds = ss.persisted) || void 0 === ds || null === (xs = ds.shared) || void 0 === xs ? void 0 : xs.text)
     }
 
-    function qU(UU, uU) {
-      let [FU, , tU] = uU;
-      const [gU, , pU] = aU.t[UU][KU];
-      return FU * gU + tU * pU
+    function is(ss) {
+      return Fs(ss) && "" !== ss.persisted.shared.text.trim()
     }
 
-    function CU(UU, uU, FU) {
-      return FU[1] - uU[1] || qU(UU, uU) - qU(UU, FU)
+    function Os(ss, ds) {
+      let [xs, , fs] = ds;
+      const [Gs, , Ys] = Bs.A[ss][ws];
+      return xs * Gs + fs * Ys
     }
 
-    function vU(UU, uU, FU, gU, nU) {
-      var NU;
-      let AU = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : UU(uU[0], uU[1], uU[2]);
-      if (!(dU[AU - pU] & 1 << FU)) return null;
-      const [oU, WU, KU] = aU.t[nU][FU], xU = [uU[0] + oU, uU[1] + WU, uU[2] + KU], LU = UU(xU[0], xU[1], xU[2]), eU = null === (NU = tU.j[LU]) || void 0 === NU ? void 0 : NU.meta;
-      return (null === eU || void 0 === eU ? void 0 : eU.rootId) === gU && eU.rot === nU && dU[LU - pU] & 1 << (1 ^ FU) ? xU : null
+    function ps(ss, ds, xs) {
+      return xs[1] - ds[1] || Os(ss, ds) - Os(ss, xs)
     }
 
-    function iU(UU, uU, FU, gU) {
-      const pU = UU(uU, FU, gU);
-      if (!NU(pU)) return null;
+    function us(ss, ds, xs, Gs, Xs) {
+      var rs;
+      let qs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ss(ds[0], ds[1], ds[2]);
+      if (!(Es[qs - Ys] & 1 << xs)) return null;
+      const [Ns, Ks, ws] = Bs.A[Xs][xs], Ls = [ds[0] + Ns, ds[1] + Ks, ds[2] + ws], Vs = ss(Ls[0], Ls[1], Ls[2]), Fs = null === (rs = fs.f[Vs]) || void 0 === rs ? void 0 : rs.meta;
+      return (null === Fs || void 0 === Fs ? void 0 : Fs.rootId) === Gs && Fs.rot === Xs && Es[Vs - Ys] & 1 << (1 ^ xs) ? Ls : null
+    }
+
+    function gs(ss, ds, xs, Gs) {
+      const Ys = ss(ds, xs, Gs);
+      if (!rs(Ys)) return null;
       const {
-        rootId: nU,
-        rot: dU
-      } = tU.j[pU].meta, oU = (uU, FU) => {
-        let tU = uU,
-          aU = 1;
-        for (let gU = vU(UU, tU, FU, nU, dU); gU && aU < AU; gU = vU(UU, tU, FU, nU, dU)) tU = gU, aU++;
+        rootId: Xs,
+        rot: Es
+      } = fs.f[Ys].meta, Ns = (ds, xs) => {
+        let fs = ds,
+          Bs = 1;
+        for (let Gs = us(ss, fs, xs, Xs, Es); Gs && Bs < qs; Gs = us(ss, fs, xs, Xs, Es)) fs = Gs, Bs++;
         return {
-          end: tU,
-          cells: aU
+          end: fs,
+          cells: Bs
         }
-      }, eU = oU(oU([uU, FU, gU], WU).end, xU).end, bU = oU(eU, KU).cells, [qU, , CU] = aU.t[dU][KU];
-      let iU = 1;
-      UU: for (; iU < AU; iU++)
-        for (let uU = 0; uU < bU; uU++)
-          if (!vU(UU, [eU[0] + qU * uU, eU[1] - iU + 1, eU[2] + CU * uU], LU, nU, dU)) break UU;
+      }, Fs = Ns(Ns([ds, xs, Gs], Ks).end, Ls).end, is = Ns(Fs, ws).cells, [Os, , ps] = Bs.A[Es][ws];
+      let gs = 1;
+      ss: for (; gs < qs; gs++)
+        for (let ds = 0; ds < is; ds++)
+          if (!us(ss, [Fs[0] + Os * ds, Fs[1] - gs + 1, Fs[2] + ps * ds], Vs, Xs, Es)) break ss;
       return {
-        anchor: eU,
-        rootId: nU,
-        rot: dU,
-        width: bU,
-        height: iU
+        anchor: Fs,
+        rootId: Xs,
+        rot: Es,
+        width: is,
+        height: gs
       }
     }
 
-    function sU(UU, uU) {
-      for (const FU of function(UU) {
+    function es(ss, ds) {
+      for (const xs of function(ss) {
           let {
-            anchor: uU,
-            rot: FU,
-            width: tU,
-            height: gU
-          } = UU;
-          const [pU, , nU] = aU.t[FU][KU], NU = [];
-          for (let aU = 0; aU < gU; aU++)
-            for (let UU = 0; UU < tU; UU++) NU.push([uU[0] + pU * UU, uU[1] - aU, uU[2] + nU * UU]);
-          return NU
-        }(UU))
-        if (eU(uU(FU[0], FU[1], FU[2]))) return FU;
+            anchor: ds,
+            rot: xs,
+            width: fs,
+            height: Gs
+          } = ss;
+          const [Ys, , Xs] = Bs.A[xs][ws], rs = [];
+          for (let Bs = 0; Bs < Gs; Bs++)
+            for (let ss = 0; ss < fs; ss++) rs.push([ds[0] + Ys * ss, ds[1] - Bs, ds[2] + Xs * ss]);
+          return rs
+        }(ss))
+        if (Fs(ds(xs[0], xs[1], xs[2]))) return xs;
       return null
     }
 
-    function GU(UU, uU, FU, aU, gU) {
-      const pU = UU(FU, aU, gU);
-      if (!NU(pU)) return null;
+    function Rs(ss, ds, xs, Bs, Gs) {
+      const Ys = ss(xs, Bs, Gs);
+      if (!rs(Ys)) return null;
       const {
-        rootId: nU,
-        rot: dU
-      } = tU.j[pU].meta, AU = [
-        [FU, aU, gU]
-      ], WU = new Set([AU[0].join()]);
-      let KU = AU[0],
-        xU = null;
-      for (let tU = 0; tU < AU.length; tU++) {
-        const FU = AU[tU];
-        if (CU(dU, FU, KU) < 0 && (KU = FU), eU(uU(FU[0], FU[1], FU[2]))) {
-          const uU = iU(UU, FU[0], FU[1], FU[2]);
-          (!xU || CU(dU, uU.anchor, xU.anchor) < 0) && (xU = uU)
+        rootId: Xs,
+        rot: Es
+      } = fs.f[Ys].meta, qs = [
+        [xs, Bs, Gs]
+      ], Ks = new Set([qs[0].join()]);
+      let ws = qs[0],
+        Ls = null;
+      for (let fs = 0; fs < qs.length; fs++) {
+        const xs = qs[fs];
+        if (ps(Es, xs, ws) < 0 && (ws = xs), Fs(ds(xs[0], xs[1], xs[2]))) {
+          const ds = gs(ss, xs[0], xs[1], xs[2]);
+          (!Ls || ps(Es, ds.anchor, Ls.anchor) < 0) && (Ls = ds)
         }
-        for (let uU = 0; uU < 4 && AU.length < oU; uU++) {
-          const tU = vU(UU, FU, uU, nU, dU);
-          tU && !WU.has(tU.join()) && (WU.add(tU.join()), AU.push(tU))
+        for (let ds = 0; ds < 4 && qs.length < Ns; ds++) {
+          const fs = us(ss, xs, ds, Xs, Es);
+          fs && !Ks.has(fs.join()) && (Ks.add(fs.join()), qs.push(fs))
         }
       }
-      return xU ??= iU(UU, KU[0], KU[1], KU[2]), {
-        cells: AU,
-        topLeft: KU,
-        rect: xU,
-        textCell: sU(xU, uU)
+      return Ls ??= gs(ss, ws[0], ws[1], ws[2]), {
+        cells: qs,
+        topLeft: ws,
+        rect: Ls,
+        textCell: es(Ls, ds)
       }
     }
 
-    function PU(UU, uU, FU, pU, nU) {
-      if (null !== FU && NU(FU)) {
+    function Ss(ss, ds, xs, Ys, Xs) {
+      if (null !== xs && rs(xs)) {
         const {
-          rootName: UU,
-          rot: uU
-        } = tU.j[FU].meta;
-        if (aU.t[uU].some((UU => {
-            let [uU, FU, tU] = UU;
-            return uU === pU[0] && FU === pU[1] && tU === pU[2]
+          rootName: ss,
+          rot: ds
+        } = fs.f[xs].meta;
+        if (Bs.A[ds].some((ss => {
+            let [ds, xs, fs] = ss;
+            return ds === Ys[0] && xs === Ys[1] && fs === Ys[2]
           }))) return {
-          root: UU,
-          rot: uU
+          root: ss,
+          rot: ds
         }
       }
-      const [dU, AU] = aU.l[nU], oU = UU(uU[0] - dU, uU[1], uU[2] - AU);
+      const [Es, qs] = Bs.o[Xs], Ns = ss(ds[0] - Es, ds[1], ds[2] - qs);
       return {
-        root: (0, gU.f)(oU) ? aU.B : aU.x,
-        rot: nU
+        root: (0, Gs.h)(Ns) ? Bs.C : Bs.B,
+        rot: Xs
       }
     }
   },
-  40961: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => hU,
-      i: () => PU,
-      q: () => zU,
-      m: () => cU,
-      u: () => JU,
-      y: () => EU,
-      z: () => ZU,
-      D: () => SU
+  40864: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => bs,
+      e: () => Ss,
+      i: () => vs,
+      h: () => Hs,
+      m: () => Us,
+      o: () => Ws,
+      r: () => ys,
+      s: () => Ts
     });
-    var tU = FU(8141),
-      aU = FU(40967),
-      gU = FU(384);
-    const pU = {
-        YA: .25,
+    var fs = xs(8215),
+      Bs = xs(40871),
+      Gs = xs(456);
+    const Ys = {
+        BX: .25,
         fluidDrag: 2,
         fluidDragHorizontal: 0,
         fluidDragVertical: 2,
@@ -4119,7 +4119,7 @@ export const modules = {
         canRun: !1,
         jumpMultiplier: 0,
         canAutoStep: !1,
-        canAutoStepByBlock: Object.fromEntries(gU.Ac.map((UU => [UU, !0]))),
+        canAutoStepByBlock: Object.fromEntries(Gs.$c.map((ss => [ss, !0]))),
         pose: "sitting",
         effect: {
           name: "Boating",
@@ -4128,21 +4128,21 @@ export const modules = {
         speedMultiplier: .25,
         fluidSpeedMultiplier: 40,
         airSpeedMultiplier: 32,
-        speedMultiplierByBlock: Object.fromEntries(gU.Ac.map((UU => [UU, 40]))),
+        speedMultiplierByBlock: Object.fromEntries(Gs.$c.map((ss => [ss, 40]))),
         movementForceMultiplier: .03,
         maxPushDistance: 7.3,
         standingFriction: .4,
         disableFootstepSounds: !0
       },
-      nU = {
-        [tU.f.WOOD]: {},
-        [tU.f.OBSIDIAN]: {
+      Xs = {
+        [fs.h.WOOD]: {},
+        [fs.h.OBSIDIAN]: {
           effect: {
             name: "Boating",
             icon: "Obsidian Boating"
           }
         },
-        [tU.f.SPEED]: {
+        [fs.h.SPEED]: {
           fluidSpeedMultiplier: 60,
           airSpeedMultiplier: 56,
           movementForceMultiplier: .07,
@@ -4161,14 +4161,14 @@ export const modules = {
           }
         }
       },
-      NU = {
+      rs = {
         turnRate: 3,
         corneringSpeedDamping: .25,
         gripStrength: 10,
         gripInFluid: !1
       },
-      dU = {
-        YA: 2.5,
+      Es = {
+        BX: 2.5,
         fluidDrag: 1,
         fluidDragHorizontal: 1,
         fluidDragVertical: 0,
@@ -4191,15 +4191,15 @@ export const modules = {
         standingFriction: 2,
         disableFootstepSounds: !0,
         horizontalBounciness: .6,
-        steering: NU
+        steering: rs
       },
-      AU = {
-        ...NU,
+      qs = {
+        ...rs,
         gripStrength: 5,
         turnRate: 2.2
       },
-      oU = {
-        YA: 3,
+      Ns = {
+        BX: 3,
         gravityMultiplier: 4,
         jumpMultiplier: 3,
         speedMultiplier: 10,
@@ -4211,7 +4211,7 @@ export const modules = {
         },
         horizontalBounciness: .3,
         verticalBounciness: .4,
-        steering: AU,
+        steering: qs,
         minVerticalSpeedToBounce: 2,
         verticalImpactCameraShake: {
           minSpeed: 4,
@@ -4221,27 +4221,27 @@ export const modules = {
         }
       };
 
-    function WU(UU, uU) {
+    function Ks(ss, ds) {
       return {
-        ...oU,
-        speedMultiplier: uU,
+        ...Ns,
+        speedMultiplier: ds,
         fluidSpeedMultiplier: .02,
         effect: {
           name: "Driving",
-          icon: UU
+          icon: ss
         },
         horizontalBounciness: 0,
         steering: {
-          ...AU,
+          ...qs,
           turnRate: 1.65
         }
       }
     }
-    const KU = {
-      [tU.h.KART]: {},
-      [tU.h.OFF_ROADER]: oU,
-      [tU.h.CAR]: {
-        YA: 2.75,
+    const ws = {
+      [fs.j.KART]: {},
+      [fs.j.OFF_ROADER]: Ns,
+      [fs.j.CAR]: {
+        BX: 2.75,
         gravityMultiplier: 3.5,
         jumpMultiplier: 2.625,
         speedMultiplier: 11,
@@ -4253,7 +4253,7 @@ export const modules = {
         },
         horizontalBounciness: .45,
         steering: {
-          ...NU,
+          ...rs,
           gripStrength: 7.5,
           turnRate: 2.6
         },
@@ -4264,14 +4264,14 @@ export const modules = {
           maxIntensity: .25,
           durationMs: 250
         },
-        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((UU => [UU, .6])))
+        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((ss => [ss, .6])))
       },
-      [tU.h.GOLD_MINING_DRILL]: WU("Gold Mining Drill", 5),
-      [tU.h.IRON_MINING_DRILL]: WU("Iron Mining Drill", 4),
-      [tU.h.DIAMOND_MINING_DRILL]: WU("Diamond Mining Drill", 6),
-      [tU.h.MOONSTONE_MINING_DRILL]: WU("Moonstone Mining Drill", 7),
-      [tU.h.ARMORED_CAR]: {
-        YA: 4.5,
+      [fs.j.GOLD_MINING_DRILL]: Ks("Gold Mining Drill", 5),
+      [fs.j.IRON_MINING_DRILL]: Ks("Iron Mining Drill", 4),
+      [fs.j.DIAMOND_MINING_DRILL]: Ks("Diamond Mining Drill", 6),
+      [fs.j.MOONSTONE_MINING_DRILL]: Ks("Moonstone Mining Drill", 7),
+      [fs.j.ARMORED_CAR]: {
+        BX: 4.5,
         gravityMultiplier: 4,
         jumpMultiplier: 2.5,
         speedMultiplier: 9,
@@ -4285,7 +4285,7 @@ export const modules = {
         horizontalBounciness: .15,
         verticalBounciness: .15,
         steering: {
-          ...NU,
+          ...rs,
           gripStrength: 6,
           turnRate: 1.6,
           corneringSpeedDamping: .35
@@ -4300,10 +4300,10 @@ export const modules = {
       }
     };
 
-    function xU(UU) {
+    function Ls(ss) {
       return {
         model: "cameraDirection",
-        maxSpeed: UU,
+        maxSpeed: ss,
         minSpeed: .5,
         pitchAcceleration: .0125,
         friction: 0,
@@ -4312,7 +4312,7 @@ export const modules = {
         excessVelocityBleedPerTick: .5
       }
     }
-    const LU = {
+    const Vs = {
         gravityMultiplier: 0,
         width: .5,
         height: 1.4,
@@ -4324,30 +4324,30 @@ export const modules = {
           icon: "Gliding"
         },
         airborneMode: {
-          activeMovementType: tU.l.GLIDING,
+          activeMovementType: fs.l.GLIDING,
           durationMs: null,
           exitsVehicleOnEnd: !1
         },
-        airborneMovement: xU(13)
+        airborneMovement: Ls(13)
       },
-      eU = {
-        [tU.i.WOOD]: {},
-        [tU.i.IRON]: {
-          airborneMovement: xU(17)
+      Fs = {
+        [fs.k.WOOD]: {},
+        [fs.k.IRON]: {
+          airborneMovement: Ls(17)
         },
-        [tU.i.GOLD]: {
-          airborneMovement: xU(21)
+        [fs.k.GOLD]: {
+          airborneMovement: Ls(21)
         },
-        [tU.i.DIAMOND]: {
-          airborneMovement: xU(25)
+        [fs.k.DIAMOND]: {
+          airborneMovement: Ls(25)
         }
       },
-      bU = {
+      is = {
         gravityMultiplier: 0,
         upwardImpulseOnUse: 20,
-        ...CU("Red"),
+        ...ps("Red"),
         airborneMode: {
-          activeMovementType: tU.l.FLOATING,
+          activeMovementType: fs.l.FLOATING,
           durationMs: 16e3,
           exitsVehicleOnEnd: !0
         },
@@ -4360,163 +4360,163 @@ export const modules = {
           compensateGravity: !0
         }
       },
-      qU = {
-        [tU.d.YELLOW]: CU("Yellow"),
-        [tU.d.WHITE]: CU("White"),
-        [tU.d.RED]: CU("Red"),
-        [tU.d.PURPLE]: CU("Purple"),
-        [tU.d.PINK]: CU("Pink"),
-        [tU.d.ORANGE]: CU("Orange"),
-        [tU.d.MAGENTA]: CU("Magenta"),
-        [tU.d.LIME]: CU("Lime"),
-        [tU.d.LIGHT_GRAY]: CU("Light Gray"),
-        [tU.d.LIGHT_BLUE]: CU("Light Blue"),
-        [tU.d.GREEN]: CU("Green"),
-        [tU.d.GRAY]: CU("Gray"),
-        [tU.d.CYAN]: CU("Cyan"),
-        [tU.d.BROWN]: CU("Brown"),
-        [tU.d.BLUE]: CU("Blue"),
-        [tU.d.BLACK]: CU("Black")
+      Os = {
+        [fs.d.YELLOW]: ps("Yellow"),
+        [fs.d.WHITE]: ps("White"),
+        [fs.d.RED]: ps("Red"),
+        [fs.d.PURPLE]: ps("Purple"),
+        [fs.d.PINK]: ps("Pink"),
+        [fs.d.ORANGE]: ps("Orange"),
+        [fs.d.MAGENTA]: ps("Magenta"),
+        [fs.d.LIME]: ps("Lime"),
+        [fs.d.LIGHT_GRAY]: ps("Light Gray"),
+        [fs.d.LIGHT_BLUE]: ps("Light Blue"),
+        [fs.d.GREEN]: ps("Green"),
+        [fs.d.GRAY]: ps("Gray"),
+        [fs.d.CYAN]: ps("Cyan"),
+        [fs.d.BROWN]: ps("Brown"),
+        [fs.d.BLUE]: ps("Blue"),
+        [fs.d.BLACK]: ps("Black")
       };
 
-    function CU(UU) {
+    function ps(ss) {
       return {
         effect: {
           name: "Floating",
-          icon: `${UU} Balloon`,
+          icon: `${ss} Balloon`,
           duration: 16e3
         }
       }
     }
-    const vU = {
-      [tU.s.ROTATION_1]: {
+    const us = {
+      [fs.r.ROTATION_1]: {
         fixedHeading: 0
       },
-      [tU.s.ROTATION_2]: {
+      [fs.r.ROTATION_2]: {
         fixedHeading: Math.PI / 2
       },
-      [tU.s.ROTATION_3]: {
+      [fs.r.ROTATION_3]: {
         fixedHeading: Math.PI
       },
-      [tU.s.ROTATION_4]: {
+      [fs.r.ROTATION_4]: {
         fixedHeading: -Math.PI / 2
       }
     };
-    var iU = FU(11314),
-      sU = function(UU) {
-        return UU[UU.Unset = 0] = "Unset", UU[UU.Off = 1] = "Off", UU[UU.On = 2] = "On", UU
-      }(sU || {});
-    class GU {
-      constructor(UU, uU) {
+    var gs = xs(11351),
+      es = function(ss) {
+        return ss[ss.Unset = 0] = "Unset", ss[ss.Off = 1] = "Off", ss[ss.On = 2] = "On", ss
+      }(es || {});
+    class Rs {
+      constructor(ss, ds) {
         this.baseSettings = void 0, this.tierSettings = void 0, this.minSettings = void 0, this.maxSettings = void 0, this.baseBlockLookups = void 0, this.tierBlockLookups = void 0, this.baseSettings = {
-          ...aU.g,
-          ...UU
+          ...Bs.g,
+          ...ss
         };
-        const FU = {};
-        for (const aU in uU) {
-          const UU = Number(aU);
-          FU[UU] = {
+        const xs = {};
+        for (const Bs in ds) {
+          const ss = Number(Bs);
+          xs[ss] = {
             ...this.baseSettings,
-            ...uU[UU]
+            ...ds[ss]
           }
         }
         this.tierSettings = {
-          ...FU
+          ...xs
         };
-        const tU = {},
-          gU = {};
-        for (const aU in this.baseSettings) {
-          const UU = this.baseSettings[aU];
-          if ("number" !== typeof UU) continue;
-          let uU = UU,
-            FU = UU;
-          for (const tU in this.tierSettings) {
-            const UU = this.tierSettings[tU][aU];
-            "number" === typeof UU && (UU > FU && (FU = UU), UU < uU && (uU = UU))
+        const fs = {},
+          Gs = {};
+        for (const Bs in this.baseSettings) {
+          const ss = this.baseSettings[Bs];
+          if ("number" !== typeof ss) continue;
+          let ds = ss,
+            xs = ss;
+          for (const fs in this.tierSettings) {
+            const ss = this.tierSettings[fs][Bs];
+            "number" === typeof ss && (ss > xs && (xs = ss), ss < ds && (ds = ss))
           }
-          tU[aU] = uU, gU[aU] = FU
+          fs[Bs] = ds, Gs[Bs] = xs
         }
         this.minSettings = {
-          ...tU
+          ...fs
         }, this.maxSettings = {
-          ...gU
+          ...Gs
         };
-        const pU = this.buildTierLookups((UU => UU.speedMultiplierByBlock), PU),
-          nU = this.buildTierLookups((UU => UU.canAutoStepByBlock), hU);
+        const Ys = this.buildTierLookups((ss => ss.speedMultiplierByBlock), Ss),
+          Xs = this.buildTierLookups((ss => ss.canAutoStepByBlock), bs);
         this.baseBlockLookups = {
-          speedMultiplier: pU.base,
-          canAutoStep: nU.base
+          speedMultiplier: Ys.base,
+          canAutoStep: Xs.base
         };
-        const NU = {};
-        for (const aU in this.tierSettings) {
-          const UU = Number(aU);
-          NU[UU] = {
-            speedMultiplier: pU.tiers[UU],
-            canAutoStep: nU.tiers[UU]
+        const rs = {};
+        for (const Bs in this.tierSettings) {
+          const ss = Number(Bs);
+          rs[ss] = {
+            speedMultiplier: Ys.tiers[ss],
+            canAutoStep: Xs.tiers[ss]
           }
         }
-        this.tierBlockLookups = NU
+        this.tierBlockLookups = rs
       }
-      getAllSettingsForTier(UU) {
-        return null === UU ? this.baseSettings : this.tierSettings[UU]
+      getAllSettingsForTier(ss) {
+        return null === ss ? this.baseSettings : this.tierSettings[ss]
       }
-      getBlockLookupsForTier(UU) {
-        return null === UU ? this.baseBlockLookups : this.tierBlockLookups[UU]
+      getBlockLookupsForTier(ss) {
+        return null === ss ? this.baseBlockLookups : this.tierBlockLookups[ss]
       }
-      getMinSetting(UU) {
-        return this.minSettings[UU]
+      getMinSetting(ss) {
+        return this.minSettings[ss]
       }
-      getMaxSetting(UU) {
-        return this.maxSettings[UU]
+      getMaxSetting(ss) {
+        return this.maxSettings[ss]
       }
-      buildTierLookups(UU, uU) {
-        const FU = UU(this.baseSettings),
-          tU = uU(FU),
-          aU = {};
-        for (const gU in this.tierSettings) {
-          const pU = Number(gU),
-            nU = UU(this.tierSettings[pU]);
-          aU[pU] = nU === FU ? tU : uU(nU)
+      buildTierLookups(ss, ds) {
+        const xs = ss(this.baseSettings),
+          fs = ds(xs),
+          Bs = {};
+        for (const Gs in this.tierSettings) {
+          const Ys = Number(Gs),
+            Xs = ss(this.tierSettings[Ys]);
+          Bs[Ys] = Xs === xs ? fs : ds(Xs)
         }
         return {
-          base: tU,
-          tiers: aU
+          base: fs,
+          tiers: Bs
         }
       }
     }
 
-    function PU(UU) {
-      return (0, gU.Hc)(UU) ? null : (0, gU.$)(iU.o, (uU => {
-        var FU;
-        return null !== (FU = UU[(0, iU.h)(uU)]) && void 0 !== FU ? FU : 1
+    function Ss(ss) {
+      return (0, Gs.bd)(ss) ? null : (0, Gs.nb)(gs.k, (ds => {
+        var xs;
+        return null !== (xs = ss[(0, gs.d)(ds)]) && void 0 !== xs ? xs : 1
       }), Float64Array)
     }
 
-    function hU(UU) {
-      return (0, gU.Hc)(UU) ? null : (0, gU.$)(iU.o, (uU => {
-        const FU = UU[(0, iU.h)(uU)];
-        return void 0 === FU ? sU.Unset : FU ? sU.On : sU.Off
+    function bs(ss) {
+      return (0, Gs.bd)(ss) ? null : (0, Gs.nb)(gs.k, (ds => {
+        const xs = ss[(0, gs.d)(ds)];
+        return void 0 === xs ? es.Unset : xs ? es.On : es.Off
       }), Uint8Array)
     }
 
-    function EU(UU, uU, FU) {
-      if (UU) {
-        let FU = !1;
-        for (let tU = 0; tU < uU.length; tU++) {
-          const aU = UU[uU[tU]];
-          if (aU === sU.On) return !0;
-          aU === sU.Off && (FU = !0)
+    function Ws(ss, ds, xs) {
+      if (ss) {
+        let xs = !1;
+        for (let fs = 0; fs < ds.length; fs++) {
+          const Bs = ss[ds[fs]];
+          if (Bs === es.On) return !0;
+          Bs === es.Off && (xs = !0)
         }
-        if (FU) return !1
+        if (xs) return !1
       }
-      return FU
+      return xs
     }
-    const yU = {
-      [tU.o.DEFAULT]: new GU(aU.g, {}),
-      [tU.o.BOAT]: new GU(pU, nU),
-      [tU.o.GLIDER]: new GU(LU, eU),
-      [tU.o.BALLOON]: new GU(bU, qU),
-      [tU.o.SLEEPING]: new GU({
+    const cs = {
+      [fs.p.DEFAULT]: new Rs(Bs.g, {}),
+      [fs.p.BOAT]: new Rs(Ys, Xs),
+      [fs.p.GLIDER]: new Rs(Vs, Fs),
+      [fs.p.BALLOON]: new Rs(is, Os),
+      [fs.p.SLEEPING]: new Rs({
         canRun: !1,
         jumpMultiplier: 0,
         speedMultiplier: 0,
@@ -4527,9 +4527,9 @@ export const modules = {
         },
         movementForceMultiplier: 0,
         disableBaseMovement: !0
-      }, vU),
-      [tU.o.RIDING_MOB]: new GU({
-        YA: 1,
+      }, us),
+      [fs.p.RIDING_MOB]: new Rs({
+        BX: 1,
         fluidDrag: 4,
         gravityMultiplier: 6,
         canRun: !0,
@@ -4544,9 +4544,9 @@ export const modules = {
         speedMultiplier: 2.25,
         movementForceMultiplier: .9
       }, {}),
-      [tU.o.CAR]: new GU(dU, KU),
-      [tU.o.HOVERCRAFT]: new GU({
-        YA: .5,
+      [fs.p.CAR]: new Rs(Es, ws),
+      [fs.p.HOVERCRAFT]: new Rs({
+        BX: .5,
         fluidDrag: 2,
         fluidDragHorizontal: 0,
         fluidDragVertical: 2,
@@ -4570,67 +4570,63 @@ export const modules = {
       }, {})
     };
 
-    function cU(UU) {
-      return yU[UU]
+    function Hs(ss) {
+      return cs[ss]
     }
 
-    function zU(UU, uU) {
-      return yU[UU].getAllSettingsForTier(uU)
+    function vs(ss, ds) {
+      return cs[ss].getAllSettingsForTier(ds)
     }
 
-    function* JU() {
-      for (const UU in yU) {
-        const uU = Number(UU);
-        yield uU
+    function* Us() {
+      for (const ss in cs) {
+        const ds = Number(ss);
+        yield ds
       }
     }
 
-    function SU(UU, uU, FU) {
-      const tU = uU ? UU.fluidSpeedMultiplier : FU ? UU.landSpeedMultiplier : UU.airSpeedMultiplier;
-      return UU.speedMultiplier * tU
+    function Ts(ss, ds, xs) {
+      const fs = ds ? ss.fluidSpeedMultiplier : xs ? ss.landSpeedMultiplier : ss.airSpeedMultiplier;
+      return ss.speedMultiplier * fs
     }
 
-    function ZU(UU, uU, FU) {
-      return null !== UU.fixedHeading ? UU.fixedHeading : UU.steering ? uU : FU
+    function ys(ss, ds, xs) {
+      return null !== ss.fixedHeading ? ss.fixedHeading : ss.steering ? ds : xs
     }
   },
-  40976: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => pU
+  40875: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys
     });
-    var tU = FU(402),
-      aU = FU.n(tU),
-      gU = FU(2358);
-    let pU;
-    var nU, NU, dU, AU, oU, WU, KU, xU, LU;
-    const eU = [0, 1, 8, 255, "length", 211, "d", "e", "b", 202, "undefined", 2, 63, 6, "fromCodePoint", 7, 12, "push", "a", 66, "c", 9, 91, 5, 8191, 88, 13, 14, 4, !1, 3, 56, 92, "g", 33, 204, 46, 16, 224, !0, "_", 114, 160, "i", 163, 60, 38, 120, 127, 36, null, 128, 132, 133, 134, 129, 130, 131, 135, 136, 137, 124, 125, 126, 143, 144, 145, 146, 147, 20, 103, "Ge", 68, 213, 25, 217, 152, 198, "f", 10, 220, 26, 93, 159, 74, 19, void 0, 98, 1023, 158, 65536, 55296, 56320, 31, 15, 18, 208, 192, "h", 161, 172, 176, 110, 65, 240, 157, "on"];
+    var fs = xs(467),
+      Bs = xs.n(fs),
+      Gs = xs(2304);
+    let Ys;
+    var Xs, rs, Es, qs, Ns, Ks, ws, Ls, Vs;
+    const Fs = [221, 0, 1, 8, 3, 195, "i", 7, 5, 70, 4, 255, "length", "b", 2, 232, "a", "e", "undefined", void 0, "c", 153, 63, 6, "fromCodePoint", 12, "push", 196, 170, 95, 91, 8191, 88, 13, 14, 178, 142, "g", "f", 216, 104, 113, 114, 115, null, 119, 120, 121, 105, 106, 107, 108, 116, 117, 118, 127, 128, 109, 110, 111, 112, 47, "GL", 200, 129, !1, 139, 136, "h", 57, 44, 69, 157, 213, 53, 185, 10, 33554432, 67108864, 149, 29, "d", "on"];
 
-    function bU(...UU) {
-      return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = function(UU) {
-        var uU, FU, tU, aU, gU, pU, nU;
-        for (cU(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = eU[0], gU = eU[0], pU = -eU[1]), nU = eU[0]; nU < FU; nU++) {
-          var NU = 'xw7[%._y~j&At`eFv>DHcT8hu(r/@*{XBd!:f}Z+1gL"5Y;^OGU0q4,9E6ls3J$#KVmWN?Rn2|zMCk=aQp)]b<iSPIo'.indexOf(uU[nU]);
-          if (NU !== -eU[1])
-            if (pU < eU[0]) pU = NU;
+    function is(...ss) {
+      return ss[Fs[12]] = Fs[2], typeof Xs[ss[Fs[1]]] === Fs[18] ? Xs[ss[Fs[1]]] = function(...ss) {
+        for (Hs(ss[Fs[12]] = Fs[2], ss[Fs[5]] = 'QVNPrCZS[s3.?Y;yMD<]ba/7F%wp8{mlJnj0i(OI:H)qXA^W+_#Boxvu"T=d1ke$&U>L!5}|E,hc@9tRGgKf6*`24~z', ss[-Fs[0]] = "" + (ss[Fs[1]] || ""), ss[Fs[4]] = ss[-Fs[0]].length, ss[Fs[10]] = [], ss[Fs[8]] = Fs[1], ss[Fs[9]] = Fs[1], ss[Fs[7]] = -Fs[2]), ss[Fs[3]] = Fs[1]; ss[Fs[3]] < ss[Fs[4]]; ss[Fs[3]]++)
+          if (ss[Fs[6]] = ss[Fs[5]].indexOf(ss[-Fs[0]][ss[Fs[3]]]), ss[Fs[6]] !== -Fs[2])
+            if (ss[Fs[7]] < Fs[1]) ss[Fs[7]] = ss[Fs[6]];
             else {
-              cU(pU += NU * eU[22], aU |= pU << gU, gU += (pU & eU[24]) > eU[25] ? eU[26] : eU[27]);
+              Hs(ss[Fs[7]] += ss[Fs[6]] * Fs[30], ss[Fs[8]] |= ss[Fs[7]] << ss[Fs[9]], ss[Fs[9]] += (ss[Fs[7]] & Fs[31]) > Fs[32] ? Fs[33] : Fs[34]);
               do {
-                cU(tU.push(aU & eU[3]), aU >>= eU[2], gU -= eU[2])
-              } while (gU > eU[15]);
-              pU = -eU[1]
-            }
-        }
-        return pU > -eU[1] && tU.push((aU | pU << gU) & eU[3]), qU(tU)
-      }(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
+                Hs(ss[Fs[10]].push(ss[Fs[8]] & Fs[11]), ss[Fs[8]] >>= Fs[3], ss[Fs[9]] -= Fs[3])
+              } while (ss[Fs[9]] > Fs[7]);
+              ss[Fs[7]] = -Fs[2]
+            } return ss[Fs[7]] > -Fs[2] && ss[Fs[10]].push((ss[Fs[8]] | ss[Fs[7]] << ss[Fs[9]]) & Fs[11]), Os(ss[Fs[10]])
+      }(rs[ss[Fs[1]]]) : Xs[ss[Fs[1]]]
     }
 
-    function qU(...UU) {
-      return UU[eU[4]] = eU[1], typeof AU !== eU[10] && AU ? (new AU).decode(new oU(UU[eU[0]])) : typeof WU !== eU[10] && WU ? WU.from(UU[eU[0]]).toString("utf-8") : LU(UU[eU[0]])
+    function Os(ss) {
+      return typeof qs !== Fs[18] && qs ? (new qs).decode(new Ns(ss)) : typeof Ks !== Fs[18] && Ks ? Ks.from(ss).toString("utf-8") : Vs(ss)
     }
 
-    function CU() {}
-    cU(nU = {}, NU = ["h*@*D?)ixt8[^R/*v0?UK!/^Dj:u2]W{zetz_i,q[", "F#9@_aJ?Bt", 'sh&/S6H4"$.7:lZZ2EXjv9z{b6T?Ku9@+N_9n$0*ZH|:vn|X76?&}1Cq=D5', '"zh%!|@QF#x2`p<:PsR|l;QueFU:L`^1?LW.nfx', "PsW*/<CqiHJsWlk+91in_94gHK&2(Jy(", "6Y)kwb[M2cgCG3C+Gt2Gvn?*wFKR`3v+0t[", "6rbkS]!q.,QFus%{", "K>+jIsY6]Hnwe.", '3@h%H$?`fj4@/Z"r)OZ%=Oz_Q6lk&UVX~#B,Pn<<"VNmi(S*s$8jd|x', 'F1LMvf0HWKlEpOW}Fr<XJ2/*m3"m629!*N6_MzI68`n#!._}', "=ANrOR)z%", "Lr(_8C+:=scCUl7{tGx0(", 'rn)*2C1{qjq?iZmfk05yX^"6;m;$4Ow}DFG/WaizS`yNg%prbV,qb$x', "|ho0FfDlNjjNs[VuE>+q(", "Gr5&SC@~:jeJVugHIY9%c", ";>34|9%uzVO%k%", 'P|<XG}LKoe#E6%_"W@}9*1S<),>}1^[(L13k1NWhMcN:+7', "z$udL|N{#FZ&;`i!be}y$3Pz.H.^#log%#%9A]Ptv3Czw", "i|FqsR1QAsm|?umuoeU/F?s^xD3mk%", "aY{|%4_u&9M#5[j", "Yt+@/^}^(lTCdG/*PeJX9a8qkAKeQ[+Z<s>=PsU{e#Y|zp~DyD[", "gtw_M$e;JAK|@/~XfFV,;Q)u[t}CpGI@", "~tDBQz0*{s}OQ[", '$jr/>?*:3VCBOs2D[G+@&U${iK(V2F<8|E{@A?cq.,bzXr"(i!A*GR@7', ")Ru=Pdy(q,T?dO(h6V~d?fTg@s$s%]nZur,qSq}`PVMwFZO1Nx", "[G6~Fp+^2>H/nrnXpRW*+,Ui#F!V`2nDbc4y(", "UnF,ZQjHW3m|q%5HO0BMFzG`FT{ekujZx:#%)${f{D", "&;U*E39y|cFNI?=rpsZG_fvq+cxN(JT@0ts*4bky?`gC*G9gGV*q>", "16).PU|0vmVkjJ>/2hU/+GG<3$/>E][{6rtz(]T*$Ej/3[q!wG^j", "!t_y_?B{]6{2l)|+rhv,)]#^0Hf!7(ovU}]B]6TyEVn(a7", "G!S@40UDze:CA^nHbYX{s+<yesOC}Gb8^!N&;GcfGFzWh/]1", ")eXC,#3uV6=G;J81rjH2GN9g5E%`GvN><09j", "(*j0RpQ!dj", "}31/fsngmH*Xp2!>r,i@4+{DYmnG>fK{jGkq]=~~^43%5s3{*VC.", "!,?Xcn9h^~T!J%", "8*:B&6Btre", ',_NzSCN{6$i;E[fZ*"?XDCjwG3{C*}w}>t;XUMU;y`~Jf/F', "#XckkCEQ@$u", 'f6$GJ0[(a~1C*Ju::F|_dNs*D,*/AeD/7*G/z3"HGmxN{eC+:_+@&iWw[', "OV;qw;f{V6B2][U1%%X%@", '=@<Xkp*6sA}a[U=rqr"k#l#g=s4X/e8!<cbrE!3{XT%}f[', "FGMk/<,DyKQ8o?VfMh`ywb4:)66G1/gXwtkX6b}^,`T&7.", "fz({E25lY~!ulpi1;_Cr@", "KNU0u1bqU3EQEv:{P[u_O+l;[", "86M4{qTH5s>2x", '~G+C,4$;1VGQ9eVf"*R%%zliW6"m[r{uo|S%Df}:i`m4|O%uMLL0(', "{6(/O0rKY4sqxFO/x38@6k0h&VVk][9gaeSC,l4*?KleU(1re#F_y9hHwj", ')(f&ja+HW,Z&JO:(MN"k%ft;OFnQ1vgZT#a%2fGyV3VA$?PL6x', '!j;%Z|9`?K~{g%W(!"Kj%22uzV~jk2Nu(1LBzp,{ksaWuv;+', "$|jM4b4#y`", "Tt!0.9e;v3f?x", ":}]kzUH42l/", "EcC4y!$_~&=4U(5HFjZ9F]3NJ4Pzw", "jGBGd1a0BTx_E/%ZHta%,b#*_lP6w2ivP+:*bYx", 'Pe$Cr6Zu8`)Ak%_"V1YyB:o1]jcM?ugHn_0B"#zuL>;m#emhR,n,T1sM_', "YV.qfN/*{#mT2nk/^V+jyUx", "}h@zl27LD3RG#R2H%6y=GNs:cj`2[Rb8T_[", "V@NrgG]*7,r[lplf@*{ykU(gaEx2SsT/ZN[*#zGy>,A{7JkH1cNr^J%DJs9", '6e^|Y)}yw#<(p%jH~ni%w+@u/c``/7;H_"ujP=G:K#o8?uEL', ")cQ,Q6vi%,4%OF4gv,cX_aBfAe5", '50G_h=4:zsNQV3z(M_/2T<`wVDCGAr$u^"WB)6?*OF]Uo(Sgfhc&', "~#g0&6F4~`wN[nR(~N+j", "@1[**1!q,`A!%]dXuF%Ur,tKC$!X9l<1nA+qYMVhVtXV~/X>mOaG&icfLAY?w", '{,V03b>^!#V|~O@f3N*z"R.yQDGq]rc/;1Fqv6X*1cU', "mj#q3k@t03lG|O**J1[", "^j~=X=x", "a0z~aZ!{RlSHv]c!F1UBtz2{a4rl;}</J!;986Y#6Vqq[r#*@w", "1$^Gh6BuNK8_p%nu)c]k<?*4&s)~MZmu%65ka$Iw", "6$ey}1&fke/", "%3WU6byHK3/[~+ZZ%6CUja#:$F", "$cX@IZ=;%", "RV.Uh?CqksrO8.Gr,VR@R!6gj>HOX)[(}*9j0}mtrV,DU(V}*1Zy~3qz%", "a!XGLEA(N,9@x+$fH*xj", "Cc%U/Z4`m6_)YvB>5>dM*J}`#EYqlJ~Z{3G_0};;mj6k;(R}ZVQj2UIw", ".,}@P]BtR`7Jm`z+vnWUQZv~uV3eV%5Z{3;9!,x{Bmea,(@gtBkr_$x", "Onu|)6Q1,l!2NOw>d!04c$^Hmj_7&.", "vrW.,#E7C4BX0)#*ZrnqFp|M%", ".%)B=Ux", '#V4@*^cKp6q:Yv`++Vl0&6(pw6D`AU"+OjhduCti%', "m@U/9;k`DF$s5nW}:t?9od}ylA)EH7", "vD02_4&q&$HMR(?XRN~dr]yy5~4D:ZS*8,{GQpH^uc&_c/s*?x", "(rP|?OjwP>X!t^kHD0]*?9fl3eBe~/P8FGY9/", "NNNyx!@7@>ZycFIh&#?U9#n?mt}", "W[Rqm$m;M$p;IQgH,,7Mpdky>Dx=H7}{I>;%r6[p(>aFY%", ":_!B<]y4H67Jt/`+kcRXyz(4`soBz(4/U1Rny$mu9KRk*vW{y6K|eZx", "~nK_f,?h{#|%2/2r6nh_0M:`XD+&DpI@OjLMr", 'Z_s47irK&e}yc/9@;X"*bnwpvm&[YvA+,Yx{@<5Ks>6:Se7hc;DBy3E{aD', 'shujy$Xgb`;>5^5Zr"eCJ4[`L>~jb]`HL"[*|p{D}HX$k3Kf>6$qJ3&R=~', "JN{@l0`?v3Y9O[<:_:iy~CVgaFtNm)3f", ">nW4%49^Q6Jkne#>Gr@kkz8i_", "<YeCgQo!oe0Qh/NunV?9K+JMWjj{JOO/uV7", "<cEG8Zag.&T042E@/w", "zVW*y3Kt[tw_l(B>9!)0H=KDmF1C.fIh](]k)66w", "P[#j|OE7", "U1HB[2Gw>Dn;F)1Dvtn%XnK;X3lRf])@J[+j", "FB;@wf9wBF4Q>JBL:t<z8nK{vTYsv[", "T,n@}1,lD6WmCFt(m$Hk~i0yg$)U_J<@R>K|}J6`eF&jY2l*Nx", "Lhqz8Cjw#EyNdv#f,VRj5EdyscJs$({{X,Sqr1%Dm6xVw", "Ch/2e9Rz73Gs?fW>c#mB*^a6_", "1z7B44x", "c#&M%f0*%`", "mYRX!|E;+KK;.3S!iR4C,4P;9l8[]Z&rEeaqA?kg5V0#seILFj5z)Uhw", "#N9G~3T:%KT!V%.X7#=Xl;%~.", "g*ABqM~~b61[:e`rW|=XJ2~DeDIW@2w>]Vj2.z9*Vt&{K/%uc,w", "#h(MJ4<6:ti6!.W}J>U/x2NursV#@s]!N,v,Z|qN<`", "e}$C&i<w(lfmmG(:i>7M!J5Q_&Y>?u#*D#7", "ZV9|usFw", "hPu_R9gw", "3W*|*UwF", "+<#oahBY", "eKhpmF)l", "9?>d$k{5", 'Jx!"!Vj5', "`[=o+R0#", "m0ZXkpc7", "bUe:rF2L", "c1Sj", "C^ej+n=", "cUsv", "L6_X86Aw", '"nsD#,x', '_7AwU"4Q', ".7E18f4Q", "77Xw", "_7ZmNCcQ", 'o7^"4"5Q', "h*ZmIyVQ", "GM=m5", '_7Zm4"5Q', "h*Aw.k=Q", "c]B`Gf_Q", "khBGGycQ", ",/jGrm_Q", 'H/f"mv5Q', "1*mS3ZnQ", "|]E1ak5Q", 'GTf"#m!Y', "liiGJ", "F7Aw", "X7ZS~", "]M|GF", "1<[/AV?Q", "j#uDJ", "|]/G(WUQ", "GD/`Ffx", "|]/GJy$FH~", 'G#4m)yj~"R', "KL/`7S~vE", '!nZm%"+Q', "qTe_", "=mSl", "N^.2", "vQSl", "ku>LHN7%", "YUhb}", "st[2", "wWB_", "^#&`", "87=myv]Q", "A$oXS*]o", "Ybqw?l$Q", '.4,"vv4Q', "&D%`", "p]uD", "HM/GpZnQ", "jS%`", '.M%GC"=Q', "MTu(MkUQ", "rH5wkv5Q", "[n,^;kx", "2wzjqw?,", "nfkr&.7T", "(bH}pveT", "UXr:f#d", "t:_B|}RT", ":Q~O%$WT", "<;HZ>.AT", "<;<r:", "_t6w370/kF5Rsp}e;t4Ap)n", "zcPj6N)AkH_bU]?QB7tx|)&Rlw$/8:}", "4;aM,X#@o>`!%fP~q;cFfy(", "H:deFBI?u7w(P[L%OWch/ISYMjR9Dxp", "UP4dhAKu+b>k(]r}.{|G)K!w<jy[mg3", "b<vUz(74%9SFU^i?*HveUo54(b9", "/;zq}m|", 'x:*4vX",', "V/zh", "A{de_[:,", "M`dh", "(Y6!}usD", "V[%e0&`", "E/;@DP>,", "rOdeaUF,", "u`ch*8T", "L_9`A<[v", "Pc!4V", 'W/f"mv5Q', ".M%G&mOQ"]), cU(dU = function(...UU) {
-      cU(UU[eU[4]] = eU[0], UU[eU[8]] = [function() {
+    function ps() {}
+    Hs(Xs = {}, rs = ["4)svex5H!s!,2N", "3^&BDohh0T9$W=eD:+gZ}gkV1xtyyN5msr|8)k6?{<&_,1~{_Q", "bJaS(d[[R?x,<(>D~,^oMT20r", '`ZHp7|N)?dVp:|sl3r>[`A~D"Y#F+fp)B|JB)_BSk[;7)(pDk|W_Cx``ya', "+ZLx&iJF)d;Rpf<8a|FmSgb^.D1", "0ZNE4Wv<rs`/+pn)WeEsUI)oj]Alh_jDjspJGOX:iYUGp#+w*;t@wOa5$y", 'U7cJRT#<|bPYTr:OVJxlhOfS%D{+"p3', "hdXh`OUcF=0R~+T06,P9Y", "aB$rWK{cdd{Sh_p7P$Uvu^)?$<,V/(j<{!(8{", "&vtS:cJo).UVbp[%P1P", '07PE2tv:^yZjyOem`P<BA"(W4=BlfN', "3heSw*aWFU*#ViF):?gZ7tthVT1", "Q$2_z*O?NvZB!pLl7yv@x9wi1eK}=(]Hz)8{ye(Tk[$}xY~0HB[pJGON", "+BBJ?fG=Z=:,wk20j?%cH,vmXdTrE|jmIv9@SgXF{;>d!pY", "Z<mogo:^]TIeVMP<@Z[Z6dp5YaL,!r*/yJW,~@DxEU`}V", "+jlofd^<>Tg1Nk+:;ri{k6~HA[1rwgPD[^gZK@gT|Y0", "g+tr.5|BLTx%RNziv7alQ1DxTeQtEpem", ':b:_tuHVk<BlV6lD{{hBe1V0nv"}*F)]pjhB;emN,embcw(]', "pUqh&RON2&zh~%p7", "V$%cnkxc1[fJIwfHE!sJNxCY&1[=yO&<Jy<B8:|Y0?/lsinl|Q", '7h.E"1Q`YaQWOkz)hbWo/54?6YI0)_YpyV', "YyE,nt1<TU@V6P!mz;R,pdOGgsPj^Ysl:(lr", 'jsMm:"?ol1L9(Em{h!W@B9@:q[z%#_6/wwPJvx7W%Dt9"P[w', "%:auv}fHA<v@w_X]b<<E4nQ", ")hR,jkxSma>}r6o8oUkr", ')TohjGn]DyT9|yZF^b!x!hf0G$r!4+Qir!~Z&6>m~b.ZPKKj"eus<', '|(ku~d"^Gs)orpzMQ<r3&6R{|=R%Mdz//1HZ2A^:FDk"U1/8}!LxO_K`r', "$(IoeR&ZW[HFJd$7w:[vI!tj}&Zm5E$)[V", "RA$,*n7S.b3Ms1yp$dDmI!:i{>SUWOQ)%vQt4nn$Ad,Jlw<bS_el;", "`;khXGK^>183^_C%(Bhxv^ATHD19HY>l>A:B7OQ[;$O3J|b8LBmo%", "T|6|,5^:9e:o`%Gpr$N", "TU|,M@E^M>4VsMa8", "U+NC|g%HD>g$P#3", "){9ll|;}v&h}q;`:ZsLC/5gHR<}8qNyb,lr{`@IYX;H+2Na0UZtr1BQ", "H!3E#B75k.NtLPjlK;#E2nS]L&TG5r", ".|EvS`p5j?", "F7LxL^$7B?!>FdQ)r!P", "xT3BeIYS@;?!RO9]kv#B55v<IYwDxMYp$s|,uR>`P]@y)Y#j", "M$FsJd?^|=IPGpv8KUJZ)Giihdtg;g9]Jv%p^}*Rb&1Sp;win?gZnvcH#]1JV", "?h)puB)^k[?=8flDXU|,zO5S$[$}Ar", "a|x8GT>Z&<Z=[P(]q:Qv&R}^TDe.<kC%??^ls@D]f]6<5r", "K%{u*@wN3UO>0wCljPF,c+P5^<k9<N2/%|P", "xsDvGisHjv2{gEmi3rRs?", 'yTl@65<^.dPZ(+S<(vurD@{x<]!1lN{0N$t|eI`=$"5a@y+p8V', "<J1{jG}?=D{3Ui[lUe_BI${T#yu", 'WwS@v=GoGyt9or"0Lv*|uBwFG?Vt~5d{$,torjYSpD', 'osYu{WB{EbW_UEMbRB2ZC+=FM<1.AMa:h"/n~AQ', 'Jy,v6@@Zg$iF^(cI5!jB0k":PT"%}gZOZs4Z[eQ', "=dHEN+]S]s{py;B:=sjpO_AYR$kaMfIO|+2sQj1=>T&GP#DI7^3J;hgHm<#", "7bu_JGZ^k<e;*F;:_bG,{WHgxYYkX|k7:bjpPR$V", 'B:AlKgD0nT]5J+L%E"?ue6OmN1naRw)O0{wBwT{H>]', "*l.JRfK?0]B$>%UFZql8jt%0m<E8!yQD6l;@m|(Wr]O", 'uv(r2O:^;aqah%wHaUf#a5^mR"LG!E9IS!?l(k[}[=[sW}H%a|XS;TQ', 'P?d9ZefH;$K}`gc]9.2,tud5:buS>Yw0c!7vFW"^f1S7R;J)@A.EpOp{Z', ":vXuI*2DC", "n?q9|i}?|&gCV", '$PR_s+!^"ULx.;s', '/^UJ"K7HN$xa1PDw1s%p|jAYY<i@uP', "ITz{v6n5Axi+?I,]?<o{5xh:gs73|}4M>s:mYhZo!Tfh)=D:nyu_<g_V", "OZ1h.+?[O]e%t%e)`Q", '!!"s$RHV', ']T&v7tA08DPt8PBHS7c92dD0z.MB+p`:g"W,`5ZoR1vlW=MIys]{8oQ', "W|ZsXvQiR?J@Mp:O2Q", 'r1=xk+}?cdTJz5x0NvIv#ca{|YIS6WQFC1X{A"5T,UDc=K!FY_286#XF0?', "[!FB5RW]n1/YWNY", "O?3pbt>mTD?!gr", "$:78@fF^NsBF!dwiN1)BW_#&^[J@;O&)#Q", "ce6l%|g0M<.U4P", '?_^@BBYgcd7@$K%74[1hS1ho^x:uopPD"U@l1x%SP', "_UvS?`yHX;*y*rKIudN", '.^t@9us%e<}1*+JF<1tSKoiG+??U?f?bRD.EB"d*Nv,"*rpiPh;l6eQ', "/wE,X!hFZ", "O!hCGg6j+a}9s6O<9ems:$<N+sz9ME={L(rC~O1F_1Z!tNEO", "2Ux3jtmh|Y19XrHIA|d3", "!8Js)!+=A;T9KN*jN_(@`@bN", "?!yo;e4`{d)>y;mi<1[n/@A]H;{=N(w8desmdByV*&#,r+4/.Te8eRAV", 'Aj4Z?fGF,b(R|}]p#?19k1K^0T"Js1/8s0`8G#]{7Y', "^Ub9Wc]Wk<6#QpUm}B%p$jb&.DjR;O5FOBP", "}!/oaop{C];U.;`HpUrC;@+Nisko6WfjN>BJ=^|YIb?!KN", "^BHB.uO<_$7YiWQ7FV", ":ZI@V64:B]]cH%J{{!RZKA0]Z&;=)%WwY(GvERtZd.!}My4j;wQsN1*Sh;i", "Tex3N6WWZu`}p;rF0se8O,DW?DHSUEZF", "~UHBQR?o6Tj5Xp~{G};oehS]_?A@6y{DAjEv?@V%q.}VUrk)", 'sJ2s5uJmy1m3V+fHtduseIB$pD*i2}Ll$Uq9gnx0"=@.xMmD', ")!(@V1W]q.c.jk5%4bIsr^4:^>2}2|T0$(m8dxQ", "!Ato[`_0@ej5<k;", "zA#xehze5]|}of{{gZ5h65$Y_<~}n_fj{jd{AKB0CYerVM<8DsvS", ":!1x75RRgy/B.O%0&ZOS.O!=Q>ycdys", "(qUvR|VY$xyRk_[w4+[p}E_W0shJ)k~{n{(lE@f{H=:Gg1%Hj{}r", 'PT&_4f70Wx,"<k[w#UYSicB0W"]BK5^wosB9n*EmXa=G,1uH}Q', "3<_BP`z^pDDP`_*pb?$,Yi:<r]f<P#DbC_`8zTC$Wa", 'U,K[x$"Nj]mj9r8);sL[ikFola7R[|T76bb9yf)mv&5r`_:w/U"sN^Q', 'wb=BNe)<sbj@x%.I]$@x`5!=+$@{x1Nic"7,BBvmt<alZC', "6AjB6e${fT$>]w?]:vms", ",+/lA9,TQ$K{g+kDx?I_yiKGjvK.!f9pOT=xiGRBU1F", ">BOl9gbN", ";>Q.qcib", "xyOh", "NmQhj#1", "x>|X", "@jEs1}Q", "<ya3M@?N", "iyZu7|?N", "kka4", "mrKGD,f", "SkM9Q;o1", ">klmFm@1", "IUM9<cH1", "q{A9@", "SkM9Fm@1", "IUX4N+A1", "o~T_qPS1", "+ITqqco1", ",j#qh9S1", "BjPm9Y@1", "uU9]nMr1", "SkM9FmUbB&", "~CHqu,.&EA", "VF<yYY3^B&", "?~yuV+@1", "q*PmD9$6", "gssqe", "bkX4", "akM]&", "~{?qb", "u=ZjXHC1", "#D3Ge", "?~jqpw71", "qGj_bPf", "?~jqec0bB&", "qDF9zc#&m.", ":[j_k]&Yy", "?~jqecN1", "IUTq<m{6", "uU/q!+=1", "b*PmD9f", "lD/_", "HTWI", "P&rS", ".0WI", "1t(ze/T;", "yW}TJ", ";<*S", "qJ/L", "JkA9cY~1", "6t%4Cg01", "NF,mYYF1", "/G8_", "L~3G", "B{jqLMr1", "#]8_", "N{8q;mA1", "{*3p{+71", "hB@4+Y@1", "Zr,l!+f", "g4kMr!GA", "]?kQ", "WX2wR[_v", "`bFl!#wv", "%r9*q~e", ".8t%LSxA", "lDkM|50A", "Du{w<#yA", "6?dQ3[e", "2r<?gN!X", "Sdjz:", "wjPm9Y@1", "N{8q/9`1"]), Hs(Es = function(...ss) {
+      Hs(ss[Fs[12]] = Fs[1], ss[Fs[16]] = [function() {
         return globalThis
       }, function() {
         return global
@@ -4638,494 +4634,219 @@ export const modules = {
         return window
       }, function() {
         return new Function("return this")()
-      }], UU[-eU[5]] = eU[86], UU[eU[6]] = []);
+      }], ss[Fs[13]] = Fs[19], ss[Fs[14]] = []);
       try {
-        cU(UU[-eU[5]] = Object, UU[eU[6]][eU[17]]("".__proto__.constructor.name))
-      } catch (NU) {}
-      UU: for (UU[eU[7]] = eU[0]; UU[eU[7]] < UU[eU[8]][eU[4]]; UU[eU[7]]++) try {
-        for (UU[-eU[5]] = UU[eU[8]][UU[eU[7]]](), UU[eU[9]] = eU[0]; UU[eU[9]] < UU[eU[6]][eU[4]]; UU[eU[9]]++)
-          if (typeof UU[-eU[5]][UU[eU[6]][UU[eU[9]]]] === eU[10]) continue UU;
-        return UU[-eU[5]]
-      } catch (NU) {}
-      return UU[-eU[5]] || this
-    }() || {}, AU = dU.TextDecoder, oU = dU.Uint8Array, WU = dU.po, KU = dU.String || String, xU = dU.Array || Array, LU = function(...UU) {
-      return cU(UU[eU[4]] = eU[0], UU[eU[18]] = new xU(eU[51]), UU[eU[8]] = KU[eU[14]] || KU.fromCharCode, UU[eU[11]] = []),
-        function(uU) {
-          var FU, tU, aU, gU;
-          for (cU(tU = void 0, aU = uU[eU[4]], UU[eU[11]][eU[4]] = eU[0]), gU = eU[0]; gU < aU;) cU(tU = uU[gU++], tU <= eU[48] ? FU = tU : tU <= 223 ? FU = (tU & eU[93]) << eU[13] | uU[gU++] & eU[12] : tU <= 239 ? FU = (tU & eU[94]) << eU[16] | (uU[gU++] & eU[12]) << eU[13] | uU[gU++] & eU[12] : KU[eU[14]] ? FU = (tU & eU[15]) << eU[95] | (uU[gU++] & eU[12]) << eU[16] | (uU[gU++] & eU[12]) << eU[13] | uU[gU++] & eU[12] : (FU = eU[12], gU += eU[30]), UU[eU[11]][eU[17]](UU[eU[18]][FU] || (UU[eU[18]][FU] = UU[eU[8]](FU))));
-          return UU[eU[11]].join("")
+        Hs(ss[Fs[13]] = Object, ss[Fs[14]][Fs[26]]("".__proto__.constructor.name))
+      } catch (rs) {}
+      ss: for (ss[Fs[15]] = Fs[1]; ss[Fs[15]] < ss[Fs[16]][Fs[12]]; ss[Fs[15]]++) try {
+        for (ss[Fs[13]] = ss[Fs[16]][ss[Fs[15]]](), ss[Fs[17]] = Fs[1]; ss[Fs[17]] < ss[Fs[14]][Fs[12]]; ss[Fs[17]]++)
+          if (typeof ss[Fs[13]][ss[Fs[14]][ss[Fs[17]]]] === Fs[18]) continue ss;
+        return ss[Fs[13]]
+      } catch (rs) {}
+      return ss[Fs[13]] || this
+    }() || {}, qs = Es.TextDecoder, Ns = Es.Uint8Array, Ks = Es.qE, ws = Es.String || String, Ls = Es.Array || Array, Vs = function(...ss) {
+      return Hs(ss[Fs[12]] = Fs[1], ss[-Fs[27]] = new Ls(Fs[56]), ss[Fs[28]] = ws[Fs[24]] || ws.fromCharCode, ss[Fs[20]] = []),
+        function(...ds) {
+          for (Hs(ds[Fs[12]] = Fs[2], ds[Fs[16]] = Fs[19], ds[Fs[13]] = Fs[19], ds[Fs[20]] = ds[Fs[1]][Fs[12]], ss[Fs[20]][Fs[12]] = Fs[1]), ds[-Fs[21]] = Fs[1]; ds[-Fs[21]] < ds[Fs[20]];) Hs(ds[Fs[13]] = ds[Fs[1]][ds[-Fs[21]]++], ds[Fs[13]] <= Fs[55] ? ds[Fs[16]] = ds[Fs[13]] : ds[Fs[13]] <= 223 ? ds[Fs[16]] = (31 & ds[Fs[13]]) << Fs[23] | ds[Fs[1]][ds[-Fs[21]]++] & Fs[22] : ds[Fs[13]] <= 239 ? ds[Fs[16]] = (15 & ds[Fs[13]]) << Fs[25] | (ds[Fs[1]][ds[-Fs[21]]++] & Fs[22]) << Fs[23] | ds[Fs[1]][ds[-Fs[21]]++] & Fs[22] : ws[Fs[24]] ? ds[Fs[16]] = (ds[Fs[13]] & Fs[7]) << 18 | (ds[Fs[1]][ds[-Fs[21]]++] & Fs[22]) << Fs[25] | (ds[Fs[1]][ds[-Fs[21]]++] & Fs[22]) << Fs[23] | ds[Fs[1]][ds[-Fs[21]]++] & Fs[22] : (ds[Fs[16]] = Fs[22], ds[-Fs[21]] += Fs[4]), ss[Fs[20]][Fs[26]](ss[-Fs[27]][ds[Fs[16]]] || (ss[-Fs[27]][ds[Fs[16]]] = ss[Fs[28]](ds[Fs[16]]))));
+          return ss[Fs[20]].join("")
         }
-    }()), bU(106) + "M" in CU && function() {
-      function UU(...UU) {
-        for (cU(UU[eU[4]] = eU[1], UU[eU[18]] = ';FYRmDCdB#]tkjp~L.}xbK`=&@nicM:eGzWE7QZ"A0X3H<sw1VUo%8a)!vhu4^gSTr5IN26f/J$|[+O,_*P(9l>q?y{', UU[-eU[19]] = "" + (UU[eU[0]] || ""), UU[eU[20]] = UU[-eU[19]].length, UU[eU[28]] = [], UU[eU[23]] = eU[0], UU[eU[13]] = eU[0], UU[eU[15]] = -eU[1]), UU[-eU[15]] = eU[0]; UU[-eU[15]] < UU[eU[20]]; UU[-eU[15]]++)
-          if (UU[eU[21]] = UU[eU[18]].indexOf(UU[-eU[19]][UU[-eU[15]]]), UU[eU[21]] !== -eU[1])
-            if (UU[eU[15]] < eU[0]) UU[eU[15]] = UU[eU[21]];
-            else {
-              cU(UU[eU[15]] += UU[eU[21]] * eU[22], UU[eU[23]] |= UU[eU[15]] << UU[eU[13]], UU[eU[13]] += (UU[eU[15]] & eU[24]) > eU[25] ? eU[26] : eU[27]);
-              do {
-                cU(UU[eU[28]].push(UU[eU[23]] & eU[3]), UU[eU[23]] >>= eU[2], UU[eU[13]] -= eU[2])
-              } while (UU[eU[13]] > eU[15]);
-              UU[eU[15]] = -eU[1]
-            } return UU[eU[15]] > -eU[1] && UU[eU[28]].push((UU[eU[23]] | UU[eU[15]] << UU[eU[13]]) & eU[3]), qU(UU[eU[28]])
-      }
-
-      function uU(...uU) {
-        return uU[eU[4]] = eU[1], typeof nU[uU[eU[0]]] === eU[10] ? nU[uU[eU[0]]] = UU(NU[uU[eU[0]]]) : nU[uU[eU[0]]]
-      }
-
-      function FU(...UU) {
-        UU[eU[4]] = eU[1];
-        const uU = {};
-        for (let FU of UU[eU[0]].replace(/[^w]/g, "").toLowerCase()) uU[FU] = uU[FU] + eU[1] || eU[1];
-        return uU
-      }
-
-      function tU(...UU) {
-        UU[eU[4]] = eU[11];
-        const uU = buildCharMap(UU[eU[0]]),
-          FU = buildCharMap(UU[eU[1]]);
-        for (let tU in uU)
-          if (uU[tU] !== FU[tU]) return eU[29];
-        return Object.keys(uU).length !== Object.keys(FU).length ? eU[29] : eU[39]
-      }
-
-      function aU(...UU) {
-        UU[eU[4]] = eU[1];
-        return gU(UU[eU[0]]) !== 1 / 0
-      }
-
-      function gU(...UU) {
-        if (UU[eU[4]] = eU[1], !UU[eU[0]]) return -eU[1];
-        const uU = gU(UU[eU[0]].left),
-          FU = gU(UU[eU[0]].right),
-          tU = Math.abs(uU - FU);
-        if (uU === 1 / 0 || FU === 1 / 0 || tU > eU[1]) return 1 / 0;
-        return Math.max(uU, FU) + eU[1]
-      }
-      window[bU(107) + uU(108) + uU(109) + eU[40]] = {
-        buildCharacterMap: FU,
-        isAnagrams: tU,
-        isBalanced: aU,
-        getHeightBalanced: gU
-      }
-    }();
-    const vU = aU()[bU(eU[41])](),
-      iU = aU()[bU(eU[41])](),
-      sU = aU()[bU(eU[41])](),
-      GU = aU()[bU(eU[41])](),
-      PU = aU()[bU(eU[41])](),
-      hU = aU()[bU(eU[41])](),
-      EU = aU()[bU(eU[41])](),
-      yU = (...UU) => {
-        function uU(...UU) {
-          return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = function(...UU) {
-            for (cU(UU[eU[4]] = eU[1], UU[eU[1]] = '=fL".9idj^v%JxKEh?4Zqs/<GDpcwM+I:t2[@bl*T(XUa#Vr{>Ye0]oz$ONPR6~WC)u8F|&nB!1m7,}3gkHSA;5yQ_`', UU[eU[11]] = "" + (UU[eU[0]] || ""), UU[eU[30]] = UU[eU[11]].length, UU[eU[6]] = [], UU[eU[41]] = eU[0], UU[eU[44]] = eU[0], UU[eU[15]] = -eU[1]), UU[eU[42]] = eU[0]; UU[eU[42]] < UU[eU[30]]; UU[eU[42]]++)
-              if (UU[eU[43]] = UU[eU[1]].indexOf(UU[eU[11]][UU[eU[42]]]), UU[eU[43]] !== -eU[1])
-                if (UU[eU[15]] < eU[0]) UU[eU[15]] = UU[eU[43]];
+    }());
+    const us = Bs()[is(Fs[29])](),
+      gs = Bs()[is(Fs[29])](),
+      es = Bs()[is(Fs[29])](),
+      Rs = Bs()[is(Fs[29])](),
+      Ss = Bs()[is(Fs[29])](),
+      bs = Bs()[is(Fs[29])](),
+      Ws = Bs()[is(Fs[29])](),
+      cs = (...ss) => {
+        function ds(...ss) {
+          return ss[Fs[12]] = Fs[2], typeof Xs[ss[Fs[1]]] === Fs[18] ? Xs[ss[Fs[1]]] = function(ss) {
+            var ds, xs, fs, Bs, Gs, Ys, Xs;
+            for (Hs(ds = "" + (ss || ""), xs = ds.length, fs = [], Bs = Fs[1], Gs = Fs[1], Ys = -Fs[2]), Xs = Fs[1]; Xs < xs; Xs++) {
+              var rs = '1UbPFRsGhmXr5`)lC,z2*|=+9IBx!ejY.%i$t;{nET:>vA~q(4DQdV]Lg"wK@J<SN8oac?&#MuypHf06[}7O_/3kZW^'.indexOf(ds[Xs]);
+              if (rs !== -Fs[2])
+                if (Ys < Fs[1]) Ys = rs;
                 else {
-                  cU(UU[eU[15]] += UU[eU[43]] * eU[22], UU[eU[41]] |= UU[eU[15]] << UU[eU[44]], UU[eU[44]] += (UU[eU[15]] & eU[24]) > eU[25] ? eU[26] : eU[27]);
+                  Hs(Ys += rs * Fs[30], Bs |= Ys << Gs, Gs += (Ys & Fs[31]) > Fs[32] ? Fs[33] : Fs[34]);
                   do {
-                    cU(UU[eU[6]].push(UU[eU[41]] & eU[3]), UU[eU[41]] >>= eU[2], UU[eU[44]] -= eU[2])
-                  } while (UU[eU[44]] > eU[15]);
-                  UU[eU[15]] = -eU[1]
-                } return UU[eU[15]] > -eU[1] && UU[eU[6]].push((UU[eU[41]] | UU[eU[15]] << UU[eU[44]]) & eU[3]), qU(UU[eU[6]])
-          }(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
+                    Hs(fs.push(Bs & Fs[11]), Bs >>= Fs[3], Gs -= Fs[3])
+                  } while (Gs > Fs[7]);
+                  Ys = -Fs[2]
+                }
+            }
+            return Ys > -Fs[2] && fs.push((Bs | Ys << Gs) & Fs[11]), Os(fs)
+          }(rs[ss[Fs[1]]]) : Xs[ss[Fs[1]]]
         }
-        UU[eU[4]] = eU[30];
-        const FU = hU;
-        return aU()[uU(115) + uU(116)](FU, UU[eU[11]]), aU()[uU(117)](UU[eU[0]], FU, aU()[uU(118)](FU, UU[eU[1]]))
+        ss[Fs[12]] = Fs[4];
+        const xs = bs;
+        return Bs()[ds(96) + ds(97)](xs, ss[Fs[14]]), Bs()[ds(98)](ss[Fs[1]], xs, Bs()[ds(99)](xs, ss[Fs[2]]))
       };
 
-    function cU() {
-      cU = function() {}
+    function Hs() {
+      Hs = function() {}
     }
-    pU = (...UU) => {
-      function uU(...UU) {
-        return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = function(UU) {
-          var uU, FU, tU, aU, gU, pU, nU;
-          for (cU(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = eU[0], gU = eU[0], pU = -eU[1]), nU = eU[0]; nU < FU; nU++) {
-            var NU = 'xYQibXE:`Dw94Ko7UR_~=A)8OJ]j5NF^Gan|.Hcz*;PM3h?p$tV/+q<1{Tg&#0rLu2}BZW,fs(S!"my6kvl%>C@edI['.indexOf(uU[nU]);
-            if (NU !== -eU[1])
-              if (pU < eU[0]) pU = NU;
+    Ys = (...ss) => {
+      function ds(...ss) {
+        return ss[Fs[12]] = Fs[2], typeof Xs[ss[Fs[1]]] === Fs[18] ? Xs[ss[Fs[1]]] = function(...ss) {
+          for (Hs(ss[Fs[12]] = Fs[2], ss[Fs[16]] = 'f61stayW_G4}F:>k7.S&AXzJ`e~#@QblqVr?NBo2U!E{nICL0)Hj5%=uO*i/DRh[3v|TMw,PKp]$m9cd+Yg8(;^"x<Z', ss[Fs[13]] = "" + (ss[Fs[1]] || ""), ss[-Fs[36]] = ss[Fs[13]].length, ss[Fs[39]] = [], ss[Fs[8]] = Fs[1], ss[Fs[38]] = Fs[1], ss[Fs[37]] = -Fs[2]), ss[Fs[35]] = Fs[1]; ss[Fs[35]] < ss[-Fs[36]]; ss[Fs[35]]++)
+            if (ss[Fs[6]] = ss[Fs[16]].indexOf(ss[Fs[13]][ss[Fs[35]]]), ss[Fs[6]] !== -Fs[2])
+              if (ss[Fs[37]] < Fs[1]) ss[Fs[37]] = ss[Fs[6]];
               else {
-                cU(pU += NU * eU[22], aU |= pU << gU, gU += (pU & eU[24]) > eU[25] ? eU[26] : eU[27]);
+                Hs(ss[Fs[37]] += ss[Fs[6]] * Fs[30], ss[Fs[8]] |= ss[Fs[37]] << ss[Fs[38]], ss[Fs[38]] += (ss[Fs[37]] & Fs[31]) > Fs[32] ? Fs[33] : Fs[34]);
                 do {
-                  cU(tU.push(aU & eU[3]), aU >>= eU[2], gU -= eU[2])
-                } while (gU > eU[15]);
-                pU = -eU[1]
-              }
-          }
-          return pU > -eU[1] && tU.push((aU | pU << gU) & eU[3]), qU(tU)
-        }(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
+                  Hs(ss[Fs[39]].push(ss[Fs[8]] & Fs[11]), ss[Fs[8]] >>= Fs[3], ss[Fs[38]] -= Fs[3])
+                } while (ss[Fs[38]] > Fs[7]);
+                ss[Fs[37]] = -Fs[2]
+              } return ss[Fs[37]] > -Fs[2] && ss[Fs[39]].push((ss[Fs[8]] | ss[Fs[37]] << ss[Fs[38]]) & Fs[11]), Os(ss[Fs[39]])
+        }(rs[ss[Fs[1]]]) : Xs[ss[Fs[1]]]
       }
-      UU[eU[4]] = eU[2], bU(119) + "D" in CU && function(...UU) {
-        cU(UU[eU[4]] = eU[0], UU[-eU[46]] = function(uU, FU) {
-          var tU, aU = [];
-          return cU(tU = uU.length, uU.sort(((UU, uU) => UU - uU)), UU[eU[8]](aU, [], eU[0], tU, uU, FU)), aU
-        }, UU[eU[8]] = function(...uU) {
-          if (cU(uU[eU[4]] = eU[13], uU[eU[13]] = eU[50]), !(uU[eU[23]] < eU[0])) {
-            if (uU[eU[23]] === eU[0]) return uU[eU[0]].push(uU[eU[1]]);
-            for (uU[eU[45]] = uU[eU[11]]; uU[eU[45]] < uU[eU[30]] && !(uU[eU[28]][uU[eU[45]]] > uU[eU[23]]); uU[eU[45]]++) uU[eU[45]] > uU[eU[11]] && uU[eU[28]][uU[eU[45]]] === uU[eU[28]][uU[eU[45]] - eU[1]] || cU(uU[eU[13]] = Array.from(uU[eU[1]]), uU[eU[13]].push(uU[eU[28]][uU[eU[45]]]), UU[eU[8]](uU[eU[0]], uU[eU[13]], uU[eU[45]] + eU[1], uU[eU[30]], uU[eU[28]], uU[eU[23]] - uU[eU[28]][uU[eU[45]]]))
-          }
-        }, console.log(UU[-eU[46]]))
-      }();
-      const FU = UU[eU[0]][uU(eU[47])][uU(121) + uU(122) + uU(123)](UU[eU[1]]);
-      UU[-eU[49]] = UU[eU[0]][uU(eU[47])][uU(eU[61]) + uU(eU[62]) + uU(eU[63]) + uU(eU[48])](FU);
-      const tU = UU[-eU[49]] === eU[50] ? UU[eU[0]][uU(eU[47])][uU(eU[51]) + uU(eU[55]) + uU(eU[56]) + uU(eU[57])](UU[eU[1]], uU(eU[52]) + uU(eU[53]) + uU(eU[54]) + eU[7]) : UU[-eU[49]][uU(eU[52]) + uU(eU[53]) + uU(eU[54]) + eU[7]],
-        pU = UU[-eU[49]] === eU[50] ? UU[eU[0]][uU(eU[47])][uU(eU[51]) + uU(eU[55]) + uU(eU[56]) + uU(eU[57])](UU[eU[1]], uU(eU[58]) + uU(eU[59]) + uU(eU[60])) : UU[-eU[49]][uU(eU[58]) + uU(eU[59]) + uU(eU[60])];
-      cU(aU()[uU(138)](vU, eU[0], eU[0], UU[eU[23]]), aU().ye(vU, vU, aU()[uU(139)], UU[eU[30]].heading), aU()[uU(140)](EU, UU[eU[28]].Re), EU[eU[1]] = eU[0]);
-      const dU = UU[eU[11]][uU(141) + uU(142)]();
-      if (cU(UU[-eU[49]] = UU[eU[0]][uU(eU[47])][uU(eU[61]) + uU(eU[62]) + uU(eU[63]) + uU(eU[48])](FU), UU[eU[8]] = UU[-eU[49]] === eU[50] ? UU[eU[0]][uU(eU[47])][uU(eU[51]) + uU(eU[55]) + uU(eU[56]) + uU(eU[57])](UU[eU[1]], uU(eU[64]) + uU(eU[65])) : UU[-eU[49]][uU(eU[64]) + uU(eU[65])]), !dU && aU()[eU[71]](EU) && (UU[-eU[49]] === eU[50] ? UU[eU[0]][uU(eU[47])][uU(eU[51]) + uU(eU[55]) + uU(eU[56]) + uU(eU[57])](UU[eU[1]], uU(eU[66]) + uU(eU[67]) + uU(eU[68])) : UU[-eU[49]][uU(eU[66]) + uU(eU[67]) + uU(eU[68])])) {
-        function xU(UU) {
-          var uU, FU, tU, aU, gU, pU, nU;
-          for (cU(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = eU[0], gU = eU[0], pU = -eU[1]), nU = eU[0]; nU < FU; nU++) {
-            var NU = 'zsVntLXE_l2dWicmP*4kR.o=HDQNhwgq)%O&j!}6M(r^yp?vf,I#K[Z97J"eTU;:S8$1x@5~CG3BY/A<F`>|u+ab{0]'.indexOf(uU[nU]);
-            if (NU !== -eU[1])
-              if (pU < eU[0]) pU = NU;
+      ss[Fs[12]] = Fs[3];
+      const xs = ss[Fs[1]][is(100)][is(101) + is(102) + ds(103)](ss[Fs[2]]);
+      ss[Fs[3]] = ss[Fs[1]][ds(Fs[40])][ds(Fs[48]) + ds(Fs[49]) + ds(Fs[50]) + ds(Fs[51])](xs);
+      const fs = ss[Fs[3]] === Fs[44] ? ss[Fs[1]][ds(Fs[40])][ds(Fs[57]) + ds(Fs[58]) + ds(Fs[59]) + ds(Fs[60])](ss[Fs[2]], ds(Fs[41]) + ds(Fs[42]) + ds(Fs[43]) + Fs[17]) : ss[Fs[3]][ds(Fs[41]) + ds(Fs[42]) + ds(Fs[43]) + Fs[17]],
+        Ys = ss[Fs[3]] === Fs[44] ? ss[Fs[1]][ds(Fs[40])][ds(Fs[52]) + ds(Fs[53]) + ds(Fs[54])](ss[Fs[2]], ds(Fs[45]) + ds(Fs[46]) + ds(Fs[47])) : ss[Fs[3]][ds(Fs[45]) + ds(Fs[46]) + ds(Fs[47])];
+      Hs(Bs()[ds(122)](us, Fs[1], Fs[1], ss[Fs[8]]), Bs().NL(us, us, Bs()[ds(123)], ss[Fs[4]].heading), Bs()[ds(124)](Ws, ss[Fs[10]].RL), Ws[Fs[2]] = Fs[1]);
+      const Es = ss[Fs[14]][ds(125) + ds(126)]();
+      if (Hs(ss[Fs[3]] = ss[Fs[1]][ds(Fs[40])][ds(Fs[48]) + ds(Fs[49]) + ds(Fs[50]) + ds(Fs[51])](xs), ss[Fs[13]] = ss[Fs[3]] === Fs[44] ? ss[Fs[1]][ds(Fs[40])][ds(Fs[52]) + ds(Fs[53]) + ds(Fs[54])](ss[Fs[2]], ds(Fs[55]) + ds(Fs[56])) : ss[Fs[3]][ds(Fs[55]) + ds(Fs[56])]), !Es && Bs()[Fs[62]](Ws) && (ss[Fs[3]] === Fs[44] ? ss[Fs[1]][ds(Fs[40])][ds(Fs[57]) + ds(Fs[58]) + ds(Fs[59]) + ds(Fs[60])](ss[Fs[2]], ds(Fs[64]) + ds(130) + ds(131)) : ss[Fs[3]][ds(132) + ds(133) + ds(134) + ds(135)])) {
+        function Ls(...ss) {
+          for (Hs(ss[Fs[12]] = Fs[2], ss[Fs[16]] = '?;,]<)84LIS=JuOTCEU32r_Hkg0P{qn>sDbo^BG5@em&`v7.AF}tp*iz:a+l(M!#Wd9yYc[V1Q$/f%NxwXZ6h~Kj"R|', ss[Fs[14]] = "" + (ss[Fs[1]] || ""), ss[Fs[61]] = ss[Fs[14]].length, ss[Fs[10]] = [], ss[Fs[17]] = Fs[1], ss[Fs[23]] = Fs[1], ss[Fs[37]] = -Fs[2]), ss[Fs[3]] = Fs[1]; ss[Fs[3]] < ss[Fs[61]]; ss[Fs[3]]++)
+            if (ss[Fs[6]] = ss[Fs[16]].indexOf(ss[Fs[14]][ss[Fs[3]]]), ss[Fs[6]] !== -Fs[2])
+              if (ss[Fs[37]] < Fs[1]) ss[Fs[37]] = ss[Fs[6]];
               else {
-                cU(pU += NU * eU[22], aU |= pU << gU, gU += (pU & eU[24]) > eU[25] ? eU[26] : eU[27]);
+                Hs(ss[Fs[37]] += ss[Fs[6]] * Fs[30], ss[Fs[17]] |= ss[Fs[37]] << ss[Fs[23]], ss[Fs[23]] += (ss[Fs[37]] & Fs[31]) > Fs[32] ? Fs[33] : Fs[34]);
                 do {
-                  cU(tU.push(aU & eU[3]), aU >>= eU[2], gU -= eU[2])
-                } while (gU > eU[15]);
-                pU = -eU[1]
-              }
-          }
-          return pU > -eU[1] && tU.push((aU | pU << gU) & eU[3]), qU(tU)
+                  Hs(ss[Fs[10]].push(ss[Fs[17]] & Fs[11]), ss[Fs[17]] >>= Fs[3], ss[Fs[23]] -= Fs[3])
+                } while (ss[Fs[23]] > Fs[7]);
+                ss[Fs[37]] = -Fs[2]
+              } return ss[Fs[37]] > -Fs[2] && ss[Fs[10]].push((ss[Fs[17]] | ss[Fs[37]] << ss[Fs[23]]) & Fs[11]), Os(ss[Fs[10]])
         }
 
-        function LU(...UU) {
-          return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = xU(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
+        function Vs(...ss) {
+          return ss[Fs[12]] = Fs[2], typeof Xs[ss[Fs[1]]] === Fs[18] ? Xs[ss[Fs[1]]] = Ls(rs[ss[Fs[1]]]) : Xs[ss[Fs[1]]]
         }
-
-        function hU(...UU) {
-          cU(UU[eU[4]] = eU[0], UU[-eU[70]] = function(...uU) {
-            return cU(uU[eU[4]] = eU[1], uU[eU[1]] = []), (uU[eU[0]] === eU[1] || uU[eU[0]] >= eU[28]) && UU[-eU[61]](uU[eU[1]], [], uU[eU[0]], eU[0]), uU[eU[1]]
-          }, UU[-eU[61]] = function(...uU) {
-            for (uU[eU[4]] = eU[28], uU[eU[18]] = uU[eU[30]]; uU[eU[18]] < uU[eU[11]]; uU[eU[18]]++) {
-              if (uU[eU[1]].length !== uU[eU[18]]) return;
-              for (uU[eU[8]] = eU[0]; uU[eU[8]] < uU[eU[11]]; uU[eU[8]]++) UU[eU[20]](uU[eU[1]], [uU[eU[18]], uU[eU[8]]]) && (cU(uU[eU[1]].push([uU[eU[18]], uU[eU[8]]]), UU[-eU[61]](uU[eU[0]], uU[eU[1]], uU[eU[11]], uU[eU[18]] + eU[1])), uU[eU[1]].length === uU[eU[11]] && uU[eU[0]].push(UU[-eU[69]](uU[eU[1]])), uU[eU[1]].pop())
-            }
-          }, UU[-eU[69]] = function(UU) {
-            var uU, FU, tU = [];
-            for (uU = UU.length, FU = eU[0]; FU < uU; FU++) {
-              var aU;
-              for (tU[FU] = "", aU = eU[0]; aU < uU; aU++) tU[FU] += UU[FU][eU[1]] === aU ? "Q" : "."
-            }
-            return tU
-          }, UU[eU[20]] = function(...UU) {
-            for (cU(UU[eU[4]] = eU[11], UU[eU[11]] = UU[eU[0]].length), UU[eU[8]] = eU[0]; UU[eU[8]] < UU[eU[11]]; UU[eU[8]]++) {
-              if (UU[eU[0]][UU[eU[8]]][eU[0]] === UU[eU[1]][eU[0]] || UU[eU[0]][UU[eU[8]]][eU[1]] === UU[eU[1]][eU[1]]) return eU[29];
-              if (Math.abs((UU[eU[0]][UU[eU[8]]][eU[0]] - UU[eU[1]][eU[0]]) / (UU[eU[0]][UU[eU[8]]][eU[1]] - UU[eU[1]][eU[1]])) === eU[1]) return eU[29]
-            }
-            return eU[39]
-          }, console.log(UU[-eU[70]]))
-        }
-        uU(148) + "P" in CU && hU(), cU(yU(iU, vU, EU), yU(sU, EU, vU), aU()[LU(149)](GU, EU, sU));
-        const zU = aU()[LU(150)](EU),
-          JU = aU()[LU(151)](vU, EU) / UU[eU[23]] / zU,
-          SU = Math[LU(eU[76])](JU, eU[0]) + eU[1];
-        if (UU[eU[23]] * UU[eU[23]] < aU()[eU[71]](sU)) {
-          function ZU(UU) {
-            var uU, FU, tU, aU, gU, pU, nU;
-            for (cU(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = eU[0], gU = eU[0], pU = -eU[1]), nU = eU[0]; nU < FU; nU++) {
-              var NU = 'n%B9,h[D*SbR]7IU(.wXF:;Y>roG}Otd1Li_TE")s<x`/NZ6zJ|3p+ACam=@e0Vv{ucq^Pfj!g2Qk~Wl&KM#$458y?H'.indexOf(uU[nU]);
-              if (NU !== -eU[1])
-                if (pU < eU[0]) pU = NU;
+        Hs(cs(gs, us, Ws), cs(es, Ws, us), Bs()[ds(Fs[67])](Rs, Ws, es));
+        const bs = Bs()[Vs(137)](Ws),
+          vs = Bs()[Vs(138)](us, Ws) / ss[Fs[8]] / bs,
+          Us = Math[Vs(Fs[66])](vs, Fs[1]) + Fs[2];
+        if (ss[Fs[8]] * ss[Fs[8]] < Bs()[Fs[62]](es)) {
+          function Ts(...ss) {
+            for (Hs(ss[Fs[12]] = Fs[2], ss[Fs[2]] = 'd7UG/}z]`XTpofCW(a<:ljgyA?POJ4e&B2!S5=)n|#xwIL1QNk6hMrc+m,Y^iV>q"btF;sZ9D0R_E[K%*8v{$.u@~3H', ss[Fs[13]] = "" + (ss[Fs[1]] || ""), ss[Fs[20]] = ss[Fs[13]].length, ss[Fs[10]] = [], ss[Fs[17]] = Fs[1], ss[-Fs[63]] = Fs[1], ss[Fs[37]] = -Fs[2]), ss[Fs[28]] = Fs[1]; ss[Fs[28]] < ss[Fs[20]]; ss[Fs[28]]++)
+              if (ss[Fs[53]] = ss[Fs[2]].indexOf(ss[Fs[13]][ss[Fs[28]]]), ss[Fs[53]] !== -Fs[2])
+                if (ss[Fs[37]] < Fs[1]) ss[Fs[37]] = ss[Fs[53]];
                 else {
-                  cU(pU += NU * eU[22], aU |= pU << gU, gU += (pU & eU[24]) > eU[25] ? eU[26] : eU[27]);
+                  Hs(ss[Fs[37]] += ss[Fs[53]] * Fs[30], ss[Fs[17]] |= ss[Fs[37]] << ss[-Fs[63]], ss[-Fs[63]] += (ss[Fs[37]] & Fs[31]) > Fs[32] ? Fs[33] : Fs[34]);
                   do {
-                    cU(tU.push(aU & eU[3]), aU >>= eU[2], gU -= eU[2])
-                  } while (gU > eU[15]);
-                  pU = -eU[1]
-                }
-            }
-            return pU > -eU[1] && tU.push((aU | pU << gU) & eU[3]), qU(tU)
+                    Hs(ss[Fs[10]].push(ss[Fs[17]] & Fs[11]), ss[Fs[17]] >>= Fs[3], ss[-Fs[63]] -= Fs[3])
+                  } while (ss[-Fs[63]] > Fs[7]);
+                  ss[Fs[37]] = -Fs[2]
+                } return ss[Fs[37]] > -Fs[2] && ss[Fs[10]].push((ss[Fs[17]] | ss[Fs[37]] << ss[-Fs[63]]) & Fs[11]), Os(ss[Fs[10]])
           }
 
-          function jU(...UU) {
-            return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = ZU(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
+          function ys(...ss) {
+            return ss[Fs[12]] = Fs[2], typeof Xs[ss[Fs[1]]] === Fs[18] ? Xs[ss[Fs[1]]] = Ts(rs[ss[Fs[1]]]) : Xs[ss[Fs[1]]]
           }
 
-          function QU(...UU) {
-            cU(UU[eU[4]] = eU[0], UU[-eU[75]] = function(...UU) {
-              for (cU(UU[eU[4]] = eU[1], UU[-eU[73]] = UU[eU[0]].length, UU[-eU[74]] = [], UU[eU[20]] = eU[0]), UU[-eU[72]] = eU[0]; UU[-eU[72]] < UU[-eU[73]]; UU[-eU[72]]++) UU[-eU[74]].push(UU[-eU[72]] !== eU[0] && UU[eU[0]][UU[-eU[72]]] > UU[eU[0]][UU[-eU[72]] - eU[1]] ? UU[-eU[74]][UU[-eU[72]] - eU[1]] + eU[1] : eU[1]);
-              for (UU[eU[7]] = UU[-eU[73]] - eU[1]; UU[eU[7]] >= eU[0]; UU[eU[7]]--) UU[eU[7]] !== UU[-eU[73]] - eU[1] && UU[eU[0]][UU[eU[7]]] > UU[eU[0]][UU[eU[7]] + eU[1]] && (UU[-eU[74]][UU[eU[7]]] = Math.max(UU[-eU[74]][UU[eU[7]]], UU[-eU[74]][UU[eU[7]] + eU[1]] + eU[1])), UU[eU[20]] += UU[-eU[74]][UU[eU[7]]];
-              return UU[eU[20]]
-            }, console.log(UU[-eU[75]]))
+          function Zs(...ss) {
+            Hs(ss[Fs[12]] = Fs[1], ss[Fs[16]] = function(...ds) {
+              return Hs(ds[Fs[12]] = Fs[4], ds[-Fs[64]] = {}), ds[Fs[14]].length !== ds[Fs[1]].length + ds[Fs[2]].length ? Fs[65] : ss[Fs[13]](ds[Fs[1]], ds[Fs[2]], ds[Fs[14]], Fs[1], Fs[1], Fs[1], ds[-Fs[64]])
+            }, ss[Fs[13]] = function(...ds) {
+              return Hs(ds[Fs[12]] = Fs[7], ds[-Fs[52]] = Fs[65]), ds[Fs[8]] >= ds[Fs[14]].length || (ds[Fs[23]]["" + ds[Fs[4]] + ds[Fs[10]] + ds[Fs[8]]] !== Fs[19] ? ds[Fs[23]]["" + ds[Fs[4]] + ds[Fs[10]] + ds[Fs[8]]] : (ds[Fs[14]][ds[Fs[8]]] === ds[Fs[1]][ds[Fs[4]]] && ds[Fs[14]][ds[Fs[8]]] === ds[Fs[2]][ds[Fs[10]]] ? ds[-Fs[52]] = ss[Fs[13]](ds[Fs[1]], ds[Fs[2]], ds[Fs[14]], ds[Fs[4]] + Fs[2], ds[Fs[10]], ds[Fs[8]] + Fs[2], ds[Fs[23]]) || ss[Fs[13]](ds[Fs[1]], ds[Fs[2]], ds[Fs[14]], ds[Fs[4]], ds[Fs[10]] + Fs[2], ds[Fs[8]] + Fs[2], ds[Fs[23]]) : ds[Fs[14]][ds[Fs[8]]] === ds[Fs[1]][ds[Fs[4]]] ? ds[-Fs[52]] = ss[Fs[13]](ds[Fs[1]], ds[Fs[2]], ds[Fs[14]], ds[Fs[4]] + Fs[2], ds[Fs[10]], ds[Fs[8]] + Fs[2], ds[Fs[23]]) : ds[Fs[14]][ds[Fs[8]]] === ds[Fs[2]][ds[Fs[10]]] && (ds[-Fs[52]] = ss[Fs[13]](ds[Fs[1]], ds[Fs[2]], ds[Fs[14]], ds[Fs[4]], ds[Fs[10]] + Fs[2], ds[Fs[8]] + Fs[2], ds[Fs[23]])), ds[Fs[23]]["" + ds[Fs[4]] + ds[Fs[10]] + ds[Fs[8]]] = ds[-Fs[52]], ds[-Fs[52]]))
+            }, console.log(ss[Fs[16]]))
           }
-          jU(153) + "6" in CU && QU(), aU()[jU(154)](vU, vU, sU, SU)
+          Vs(140) + "C" in ps && Zs(), Bs()[ys(141)](us, us, es, Us)
         }
-        cU(UU[eU[8]] = (0, gU.y)(UU[eU[8]], 1, Math[LU(eU[76])](eU[1], Math[LU(155)](eU[0], -JU, eU[1] - zU / UU[eU[23]]))), aU()[LU(156)](vU, vU, GU))
+        Hs(ss[Fs[13]] = (0, Gs.A)(ss[Fs[13]], 1, Math[Vs(Fs[66])](Fs[2], Math[Vs(Fs[36])](Fs[1], -vs, Fs[2] - bs / ss[Fs[8]]))), Bs()[Vs(143)](us, us, Rs))
       }
-      const AU = PU;
-      if (cU(aU()[uU(eU[105])](AU, vU, EU), AU[eU[1]] = eU[0], UU[eU[79]] = aU()[uU(eU[89])](AU)), !dU) {
-        function rU(...UU) {
-          for (cU(UU[eU[4]] = eU[1], UU[eU[1]] = 'J=olZXThPLrHDAGqjOfF/m`nYtVk_s,ac(5d)"~e3.>gy+%@UNBM|{]7<!29uv*$0z?4pWiR1Kb;S&6}[w#xQC^E8I:', UU[eU[8]] = "" + (UU[eU[0]] || ""), UU[-eU[77]] = UU[eU[8]].length, UU[eU[28]] = [], UU[eU[7]] = eU[0], UU[eU[78]] = eU[0], UU[eU[15]] = -eU[1]), UU[eU[2]] = eU[0]; UU[eU[2]] < UU[-eU[77]]; UU[eU[2]]++)
-            if (UU[eU[43]] = UU[eU[1]].indexOf(UU[eU[8]][UU[eU[2]]]), UU[eU[43]] !== -eU[1])
-              if (UU[eU[15]] < eU[0]) UU[eU[15]] = UU[eU[43]];
+      const qs = Ss;
+      Hs(Bs()[ds(Fs[67])](qs, us, Ws), qs[Fs[2]] = Fs[1], ss[Fs[20]] = Bs()[ds(144)](qs)), Es || (ss[Fs[20]] *= ss[Fs[13]]);
+      const Ns = ss[Fs[23]][ds(145) + ds(146) + ds(147)],
+        Ks = Ns ? Math[ds(148)](Ns, ss[Fs[20]]) : ss[Fs[20]];
+      Bs()[ds(Fs[79]) + ds(150)](qs, qs);
+      const ws = ss[Fs[7]] !== Fs[44] && void 0 !== ss[Fs[7]] ? ss[Fs[7]] : ss[Fs[23]][ds(151) + ds(152) + ds(Fs[21]) + ds(154)];
+      if (Ks > Fs[1]) {
+        function Cs(...ss) {
+          for (Hs(ss[Fs[12]] = Fs[2], ss[Fs[16]] = 'eXAfBhw2Q?%)TtY8b=C(0ZjvI:DH+.3zMULcgmx1GF&4~*r7J!Ed#lyP"{|oup$]6`/qs_V[R,@9}5S^<KnkaNWOi>;', ss[Fs[14]] = "" + (ss[Fs[1]] || ""), ss[Fs[20]] = ss[Fs[14]].length, ss[Fs[10]] = [], ss[Fs[17]] = Fs[1], ss[Fs[38]] = Fs[1], ss[Fs[7]] = -Fs[2]), ss[Fs[68]] = Fs[1]; ss[Fs[68]] < ss[Fs[20]]; ss[Fs[68]]++)
+            if (ss[-Fs[69]] = ss[Fs[16]].indexOf(ss[Fs[14]][ss[Fs[68]]]), ss[-Fs[69]] !== -Fs[2])
+              if (ss[Fs[7]] < Fs[1]) ss[Fs[7]] = ss[-Fs[69]];
               else {
-                cU(UU[eU[15]] += UU[eU[43]] * eU[22], UU[eU[7]] |= UU[eU[15]] << UU[eU[78]], UU[eU[78]] += (UU[eU[15]] & eU[24]) > eU[25] ? eU[26] : eU[27]);
+                Hs(ss[Fs[7]] += ss[-Fs[69]] * Fs[30], ss[Fs[17]] |= ss[Fs[7]] << ss[Fs[38]], ss[Fs[38]] += (ss[Fs[7]] & Fs[31]) > Fs[32] ? Fs[33] : Fs[34]);
                 do {
-                  cU(UU[eU[28]].push(UU[eU[7]] & eU[3]), UU[eU[7]] >>= eU[2], UU[eU[78]] -= eU[2])
-                } while (UU[eU[78]] > eU[15]);
-                UU[eU[15]] = -eU[1]
-              } return UU[eU[15]] > -eU[1] && UU[eU[28]].push((UU[eU[7]] | UU[eU[15]] << UU[eU[78]]) & eU[3]), qU(UU[eU[28]])
+                  Hs(ss[Fs[10]].push(ss[Fs[17]] & Fs[11]), ss[Fs[17]] >>= Fs[3], ss[Fs[38]] -= Fs[3])
+                } while (ss[Fs[38]] > Fs[7]);
+                ss[Fs[7]] = -Fs[2]
+              } return ss[Fs[7]] > -Fs[2] && ss[Fs[10]].push((ss[Fs[17]] | ss[Fs[7]] << ss[Fs[38]]) & Fs[11]), Os(ss[Fs[10]])
         }
 
-        function IU(...UU) {
-          return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = rU(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
+        function As(ss) {
+          return typeof Xs[ss] === Fs[18] ? Xs[ss] = Cs(rs[ss]) : Xs[ss]
         }
-
-        function kU() {
-          var UU;
-
-          function uU() {}
-          cU(UU = function(...UU) {
-            for (cU(UU[eU[4]] = eU[11], UU[eU[11]] = eU[0], UU[eU[8]] = eU[0], UU[eU[28]] = new uU(eU[0]), UU[-eU[80]] = UU[eU[28]], UU[eU[13]] = UU[eU[0]], UU[eU[78]] = UU[eU[1]]); UU[eU[13]] !== eU[50] || UU[eU[78]] !== eU[50];) cU(UU[eU[8]] = (UU[eU[13]] ? UU[eU[13]].val : eU[0]) + (UU[eU[78]] ? UU[eU[78]].val : eU[0]) + UU[eU[11]], UU[eU[11]] = Math.floor(UU[eU[8]] / eU[79]), UU[-eU[80]].next = new uU(UU[eU[8]] % eU[79]), UU[-eU[80]] = UU[-eU[80]].next, UU[eU[13]] = UU[eU[13]] ? UU[eU[13]].next : eU[50], UU[eU[78]] = UU[eU[78]] ? UU[eU[78]].next : eU[50]);
-            return UU[eU[11]] && (UU[-eU[80]].next = new uU(UU[eU[11]])), UU[eU[28]].next
-          }, console.log(UU))
-        }
-        IU(eU[83]) in CU && kU(), UU[eU[79]] *= UU[eU[8]]
-      }
-      const oU = UU[eU[13]][uU(eU[42]) + uU(eU[99]) + uU(162)],
-        WU = oU ? Math[uU(eU[44])](oU, UU[eU[79]]) : UU[eU[79]];
-      aU()[uU(164) + uU(165)](AU, AU);
-      const KU = UU[eU[15]] !== eU[50] && void 0 !== UU[eU[15]] ? UU[eU[15]] : UU[eU[13]][uU(166) + uU(167) + uU(168) + uU(169)];
-      if (WU > eU[0]) {
-        function BU(...UU) {
-          for (cU(UU[eU[4]] = eU[1], UU[eU[1]] = 'Tv,=KjJLh`@|p;y/)H#SFt!G?VO3"E*4eqD1A%>^:~Z{nf_bo[7csr$+NmawWxkMuR(gQ}.8X6IzBUPC9Yld0<5&2]i', UU[eU[8]] = "" + (UU[eU[0]] || ""), UU[eU[30]] = UU[eU[8]].length, UU[eU[82]] = [], UU[-eU[49]] = eU[0], UU[eU[13]] = eU[0], UU[eU[33]] = -eU[1]), UU[-eU[81]] = eU[0]; UU[-eU[81]] < UU[eU[30]]; UU[-eU[81]]++)
-            if (UU[eU[21]] = UU[eU[1]].indexOf(UU[eU[8]][UU[-eU[81]]]), UU[eU[21]] !== -eU[1])
-              if (UU[eU[33]] < eU[0]) UU[eU[33]] = UU[eU[21]];
-              else {
-                cU(UU[eU[33]] += UU[eU[21]] * eU[22], UU[-eU[49]] |= UU[eU[33]] << UU[eU[13]], UU[eU[13]] += (UU[eU[33]] & eU[24]) > eU[25] ? eU[26] : eU[27]);
-                do {
-                  cU(UU[eU[82]].push(UU[-eU[49]] & eU[3]), UU[-eU[49]] >>= eU[2], UU[eU[13]] -= eU[2])
-                } while (UU[eU[13]] > eU[15]);
-                UU[eU[33]] = -eU[1]
-              } return UU[eU[33]] > -eU[1] && UU[eU[82]].push((UU[-eU[49]] | UU[eU[33]] << UU[eU[13]]) & eU[3]), qU(UU[eU[82]])
-        }
-
-        function MU(UU) {
-          return typeof nU[UU] === eU[10] ? nU[UU] = BU(NU[UU]) : nU[UU]
-        }
-
-        function XU() {
-          ! function(UU) {
-            var uU, FU, tU, aU;
-
-            function gU(...UU) {
-              for (cU(UU[eU[4]] = eU[1], UU[-eU[87]] = [], UU[eU[73]] = eU[0], UU[eU[20]] = UU[eU[0]].length, UU[eU[28]] = eU[86], UU[eU[23]] = eU[86]); UU[eU[73]] < UU[eU[20]];) cU(UU[eU[28]] = UU[eU[0]].charCodeAt(UU[eU[73]]++), UU[eU[28]] >= eU[91] && UU[eU[28]] <= 56319 && UU[eU[73]] < UU[eU[20]] ? (UU[eU[23]] = UU[eU[0]].charCodeAt(UU[eU[73]]++), (64512 & UU[eU[23]]) == eU[92] ? UU[-eU[87]].push(((UU[eU[28]] & eU[88]) << eU[79]) + (UU[eU[23]] & eU[88]) + eU[90]) : (UU[-eU[87]].push(UU[eU[28]]), UU[eU[73]]--)) : UU[-eU[87]].push(UU[eU[28]]));
-              return UU[-eU[87]]
-            }
-
-            function pU(UU) {
-              if (UU >= eU[91] && UU <= 57343) {
-                function uU(UU) {
-                  var uU, FU, tU, aU, gU, pU, nU;
-                  for (cU(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = eU[0], gU = eU[0], pU = -eU[1]), nU = eU[0]; nU < FU; nU++) {
-                    var NU = 'dQTnCI=aOyBje_FXWc9k/E.VK:*hoD#Ur];J`L^sR|qfxGz+7~5bHZA1i")83tlmSNwpMYg&v?><!}2u$4,{([0@%6P'.indexOf(uU[nU]);
-                    if (NU !== -eU[1])
-                      if (pU < eU[0]) pU = NU;
-                      else {
-                        cU(pU += NU * eU[22], aU |= pU << gU, gU += (pU & eU[24]) > eU[25] ? eU[26] : eU[27]);
-                        do {
-                          cU(tU.push(aU & eU[3]), aU >>= eU[2], gU -= eU[2])
-                        } while (gU > eU[15]);
-                        pU = -eU[1]
-                      }
-                  }
-                  return pU > -eU[1] && tU.push((aU | pU << gU) & eU[3]), qU(tU)
-                }
-
-                function FU(...UU) {
-                  return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = uU(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
-                }
-                throw Error(FU(171) + FU(eU[100]) + FU(173) + UU.toString(eU[37]).toUpperCase() + (FU(174) + FU(175) + FU(eU[101]) + FU(177)))
-              }
-            }
-
-            function dU(UU, FU) {
-              return uU(UU >> FU & eU[12] | eU[51])
-            }
-
-            function AU(UU) {
-              var FU;
-              return (4294967168 & UU) == eU[0] ? uU(UU) : (FU = "", (4294965248 & UU) == eU[0] ? FU = uU(UU >> eU[13] & eU[93] | eU[97]) : (4294901760 & UU) == eU[0] ? cU(pU(UU), FU = uU(UU >> eU[16] & eU[94] | eU[38]), FU += dU(UU, eU[13])) : (4292870144 & UU) == eU[0] && cU(FU = uU(UU >> eU[95] & eU[15] | eU[104]), FU += dU(UU, eU[16]), FU += dU(UU, eU[13])), FU += uU(UU & eU[12] | eU[51]))
-            }
-
-            function oU(...UU) {
-              if (UU[eU[4]] = eU[0], aU >= tU) {
-                function uU(...UU) {
-                  for (cU(UU[eU[4]] = eU[1], UU[eU[96]] = 'nrIGVFZ^HdXeg1uzf_Dh3a]l/,LJ8v4Awms}Pq.Ot#T!>*=B$;S+xYNjU`[M:poki5yc"b|9{C027Q~WR@K6)%?E<(&', UU[eU[11]] = "" + (UU[eU[0]] || ""), UU[eU[20]] = UU[eU[11]].length, UU[eU[28]] = [], UU[eU[23]] = eU[0], UU[eU[78]] = eU[0], UU[eU[33]] = -eU[1]), UU[eU[2]] = eU[0]; UU[eU[2]] < UU[eU[20]]; UU[eU[2]]++)
-                    if (UU[eU[21]] = UU[eU[96]].indexOf(UU[eU[11]][UU[eU[2]]]), UU[eU[21]] !== -eU[1])
-                      if (UU[eU[33]] < eU[0]) UU[eU[33]] = UU[eU[21]];
-                      else {
-                        cU(UU[eU[33]] += UU[eU[21]] * eU[22], UU[eU[23]] |= UU[eU[33]] << UU[eU[78]], UU[eU[78]] += (UU[eU[33]] & eU[24]) > eU[25] ? eU[26] : eU[27]);
-                        do {
-                          cU(UU[eU[28]].push(UU[eU[23]] & eU[3]), UU[eU[23]] >>= eU[2], UU[eU[78]] -= eU[2])
-                        } while (UU[eU[78]] > eU[15]);
-                        UU[eU[33]] = -eU[1]
-                      } return UU[eU[33]] > -eU[1] && UU[eU[28]].push((UU[eU[23]] | UU[eU[33]] << UU[eU[78]]) & eU[3]), qU(UU[eU[28]])
-                }
-
-                function gU(UU) {
-                  return typeof nU[UU] === eU[10] ? nU[UU] = uU(NU[UU]) : nU[UU]
-                }
-                throw Error(gU(178))
-              }
-              if (cU(UU[eU[18]] = FU[aU] & eU[3], aU++), (UU[eU[18]] & eU[97]) == eU[51]) return UU[eU[18]] & eU[12];
-              throw Error(function(...UU) {
-                return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = function(UU) {
-                  var uU, FU, tU, aU, gU, pU, nU;
-                  for (cU(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = eU[0], gU = eU[0], pU = -eU[1]), nU = eU[0]; nU < FU; nU++) {
-                    var NU = '.u~%vw!?x`#^}9{|yz@&601GAdBC5g<aj;8iOQr2cIMn=3eqX]Ht>["4LDY_7:Elk$b(JK,hsm)ZNpUF/RSPTWo+Vf*'.indexOf(uU[nU]);
-                    if (NU !== -eU[1])
-                      if (pU < eU[0]) pU = NU;
-                      else {
-                        cU(pU += NU * eU[22], aU |= pU << gU, gU += (pU & eU[24]) > eU[25] ? eU[26] : eU[27]);
-                        do {
-                          cU(tU.push(aU & eU[3]), aU >>= eU[2], gU -= eU[2])
-                        } while (gU > eU[15]);
-                        pU = -eU[1]
-                      }
-                  }
-                  return pU > -eU[1] && tU.push((aU | pU << gU) & eU[3]), qU(tU)
-                }(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
-              }(179))
-            }
-
-            function WU(...UU) {
-              if (UU[eU[4]] = eU[0], cU(UU[eU[8]] = eU[86], UU[eU[1]] = eU[86], UU[-eU[99]] = eU[86], UU[eU[30]] = eU[86], UU[eU[103]] = eU[86]), aU > tU) {
-                function uU(...UU) {
-                  for (cU(UU[eU[4]] = eU[1], UU[-eU[100]] = '($:^/>"zSu6~h]0vr4Y{,EVe@=25s|cFMJ%P)7A*;BU_x<tgpqj8OZC91mdNGfWoT`l[i}+.bn#HXL3w!QDayR?&IKk', UU[eU[8]] = "" + (UU[eU[0]] || ""), UU[eU[20]] = UU[eU[8]].length, UU[eU[28]] = [], UU[-eU[101]] = eU[0], UU[eU[78]] = eU[0], UU[eU[102]] = -eU[1]), UU[eU[98]] = eU[0]; UU[eU[98]] < UU[eU[20]]; UU[eU[98]]++)
-                    if (UU[eU[21]] = UU[-eU[100]].indexOf(UU[eU[8]][UU[eU[98]]]), UU[eU[21]] !== -eU[1])
-                      if (UU[eU[102]] < eU[0]) UU[eU[102]] = UU[eU[21]];
-                      else {
-                        cU(UU[eU[102]] += UU[eU[21]] * eU[22], UU[-eU[101]] |= UU[eU[102]] << UU[eU[78]], UU[eU[78]] += (UU[eU[102]] & eU[24]) > eU[25] ? eU[26] : eU[27]);
-                        do {
-                          cU(UU[eU[28]].push(UU[-eU[101]] & eU[3]), UU[-eU[101]] >>= eU[2], UU[eU[78]] -= eU[2])
-                        } while (UU[eU[78]] > eU[15]);
-                        UU[eU[102]] = -eU[1]
-                      } return UU[eU[102]] > -eU[1] && UU[eU[28]].push((UU[-eU[101]] | UU[eU[102]] << UU[eU[78]]) & eU[3]), qU(UU[eU[28]])
-                }
-
-                function gU(...UU) {
-                  return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = uU(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
-                }
-                throw Error(gU(180))
-              }
-              if (aU == tU) return eU[29];
-              if (cU(UU[eU[8]] = FU[aU] & eU[3], aU++), (UU[eU[8]] & eU[51]) == eU[0]) return UU[eU[8]];
-              if ((UU[eU[8]] & eU[38]) == eU[97]) {
-                if (cU(UU[eU[1]] = oU(), UU[eU[103]] = (UU[eU[8]] & eU[93]) << eU[13] | UU[eU[1]]), UU[eU[103]] >= eU[51]) return UU[eU[103]];
-                throw Error(MU(181))
-              }
-              if ((UU[eU[8]] & eU[104]) == eU[38]) {
-                if (cU(UU[eU[1]] = oU(), UU[-eU[99]] = oU(), UU[eU[103]] = (UU[eU[8]] & eU[94]) << eU[16] | UU[eU[1]] << eU[13] | UU[-eU[99]]), UU[eU[103]] >= 2048) return pU(UU[eU[103]]), UU[eU[103]];
-                {
-                  function dU(UU) {
-                    var uU, FU, tU, aU, gU, pU, nU;
-                    for (cU(uU = "" + (UU || ""), FU = uU.length, tU = [], aU = eU[0], gU = eU[0], pU = -eU[1]), nU = eU[0]; nU < FU; nU++) {
-                      var NU = 'p5FJVjfrGIZS3vq)*UL!hQ#xu~.$WEXTdMm/2}DePaN8c7^C@]b|n6`s0:O>{gB<+ykito_HYlKRA?(=[w"49;,z&1%'.indexOf(uU[nU]);
-                      if (NU !== -eU[1])
-                        if (pU < eU[0]) pU = NU;
-                        else {
-                          cU(pU += NU * eU[22], aU |= pU << gU, gU += (pU & eU[24]) > eU[25] ? eU[26] : eU[27]);
-                          do {
-                            cU(tU.push(aU & eU[3]), aU >>= eU[2], gU -= eU[2])
-                          } while (gU > eU[15]);
-                          pU = -eU[1]
-                        }
-                    }
-                    return pU > -eU[1] && tU.push((aU | pU << gU) & eU[3]), qU(tU)
-                  }
-
-                  function AU(...UU) {
-                    return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = dU(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
-                  }
-                  throw Error(AU(182))
-                }
-              }
-              if ((248 & UU[eU[8]]) == eU[104] && (cU(UU[eU[1]] = oU(), UU[-eU[99]] = oU(), UU[eU[30]] = oU(), UU[eU[103]] = (UU[eU[8]] & eU[15]) << eU[95] | UU[eU[1]] << eU[16] | UU[-eU[99]] << eU[13] | UU[eU[30]]), UU[eU[103]] >= eU[90] && UU[eU[103]] <= 1114111)) return UU[eU[103]];
-              throw Error(function(...UU) {
-                return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = function(...UU) {
-                  for (cU(UU[eU[4]] = eU[1], UU[eU[18]] = 'TPDBhKEjec`HaA{2+b3?zd>C4X,1Fqp&UOsN8@|g</MxLQkVY!9nmuS*=t6^f;5_%GlRiWZoJr7$(wy#:.}v][~)0I"', UU[eU[8]] = "" + (UU[eU[0]] || ""), UU[eU[30]] = UU[eU[8]].length, UU[eU[6]] = [], UU[eU[7]] = eU[0], UU[eU[78]] = eU[0], UU[eU[15]] = -eU[1]), UU[eU[98]] = eU[0]; UU[eU[98]] < UU[eU[30]]; UU[eU[98]]++)
-                    if (UU[eU[21]] = UU[eU[18]].indexOf(UU[eU[8]][UU[eU[98]]]), UU[eU[21]] !== -eU[1])
-                      if (UU[eU[15]] < eU[0]) UU[eU[15]] = UU[eU[21]];
-                      else {
-                        cU(UU[eU[15]] += UU[eU[21]] * eU[22], UU[eU[7]] |= UU[eU[15]] << UU[eU[78]], UU[eU[78]] += (UU[eU[15]] & eU[24]) > eU[25] ? eU[26] : eU[27]);
-                        do {
-                          cU(UU[eU[6]].push(UU[eU[7]] & eU[3]), UU[eU[7]] >>= eU[2], UU[eU[78]] -= eU[2])
-                        } while (UU[eU[78]] > eU[15]);
-                        UU[eU[15]] = -eU[1]
-                      } return UU[eU[15]] > -eU[1] && UU[eU[6]].push((UU[eU[7]] | UU[eU[15]] << UU[eU[78]]) & eU[3]), qU(UU[eU[6]])
-                }(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
-              }(183))
-            }
-            uU = String.fromCharCode, cU(FU = void 0, tU = void 0, aU = void 0), cU(UU.version = function(...UU) {
-              return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = function(...UU) {
-                for (cU(UU[eU[4]] = eU[1], UU[-eU[84]] = '|OEeHJUZoTMrNpbcaIDx7Cztd[Y~XKw_BmshFf^;$VG6,Q#14q!]SA20nLv:guk3&`?+*{>9R8ly<.P%}@=)W(/5ij"', UU[eU[8]] = "" + (UU[eU[0]] || ""), UU[eU[20]] = UU[eU[8]].length, UU[-eU[85]] = [], UU[eU[23]] = eU[0], UU[-eU[83]] = eU[0], UU[eU[33]] = -eU[1]), UU[eU[2]] = eU[0]; UU[eU[2]] < UU[eU[20]]; UU[eU[2]]++)
-                  if (UU[eU[21]] = UU[-eU[84]].indexOf(UU[eU[8]][UU[eU[2]]]), UU[eU[21]] !== -eU[1])
-                    if (UU[eU[33]] < eU[0]) UU[eU[33]] = UU[eU[21]];
-                    else {
-                      cU(UU[eU[33]] += UU[eU[21]] * eU[22], UU[eU[23]] |= UU[eU[33]] << UU[-eU[83]], UU[-eU[83]] += (UU[eU[33]] & eU[24]) > eU[25] ? eU[26] : eU[27]);
-                      do {
-                        cU(UU[-eU[85]].push(UU[eU[23]] & eU[3]), UU[eU[23]] >>= eU[2], UU[-eU[83]] -= eU[2])
-                      } while (UU[-eU[83]] > eU[15]);
-                      UU[eU[33]] = -eU[1]
-                    } return UU[eU[33]] > -eU[1] && UU[-eU[85]].push((UU[eU[23]] | UU[eU[33]] << UU[-eU[83]]) & eU[3]), qU(UU[-eU[85]])
-              }(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
-            }(184), UU.encode = function(...UU) {
-              for (cU(UU[eU[4]] = eU[1], UU[eU[18]] = gU(UU[eU[0]]), UU[eU[11]] = UU[eU[18]].length, UU[eU[30]] = -eU[1], UU[eU[6]] = eU[86], UU[eU[7]] = ""); ++UU[eU[30]] < UU[eU[11]];) cU(UU[eU[6]] = UU[eU[18]][UU[eU[30]]], UU[eU[7]] += AU(UU[eU[6]]));
-              return UU[eU[7]]
-            }, UU.decode = function(...UU) {
-              for (cU(UU[eU[4]] = eU[1], FU = gU(UU[eU[0]]), tU = FU.length, aU = eU[0], UU[eU[1]] = [], UU[eU[8]] = eU[86]);
-                (UU[eU[8]] = WU()) !== eU[29];) UU[eU[1]].push(UU[eU[8]]);
-              return function(...UU) {
-                for (cU(UU[eU[4]] = eU[1], UU[eU[1]] = UU[eU[0]].length, UU[eU[8]] = -eU[1], UU[eU[20]] = eU[86], UU[eU[89]] = ""); ++UU[eU[8]] < UU[eU[1]];) UU[eU[20]] = UU[eU[0]][UU[eU[8]]], UU[eU[20]] > 65535 && cU(UU[eU[20]] -= eU[90], UU[eU[89]] += uU(UU[eU[20]] >>> eU[79] & eU[88] | eU[91]), UU[eU[20]] = eU[92] | UU[eU[20]] & eU[88]), UU[eU[89]] += uU(UU[eU[20]]);
-                return UU[eU[89]]
-              }(UU[eU[1]])
-            })
-          }(typeof exports === MU(185) + MU(186) ? this.utf8 = {} : exports)
-        }
-        MU(170) in CU && XU();
-        let RU = UU[eU[11]][MU(187) + MU(188)] * KU;
-        if (!dU) {
-          function lU(...UU) {
-            for (cU(UU[eU[4]] = eU[1], UU[-eU[46]] = '`ODkWchCmdeSFoa9XNxKjEZ?w}Y3%L)B!U5(,[rI+bJ8R|Alt/;6P{s^*]#G2MVHq=@T>Q7ipf."n4ug0&y~$v<1_:z', UU[eU[8]] = "" + (UU[eU[0]] || ""), UU[eU[105]] = UU[eU[8]].length, UU[eU[28]] = [], UU[eU[23]] = eU[0], UU[eU[78]] = eU[0], UU[-eU[5]] = -eU[1]), UU[eU[2]] = eU[0]; UU[eU[2]] < UU[eU[105]]; UU[eU[2]]++)
-              if (UU[eU[43]] = UU[-eU[46]].indexOf(UU[eU[8]][UU[eU[2]]]), UU[eU[43]] !== -eU[1])
-                if (UU[-eU[5]] < eU[0]) UU[-eU[5]] = UU[eU[43]];
+        let zs = ss[Fs[14]][As(155) + As(156)] * ws;
+        if (!Es) {
+          function ls(...ss) {
+            for (Hs(ss[Fs[12]] = Fs[2], ss[Fs[71]] = 'e1v7]{/P@$*O_xLCj2Ah:3^Jm!bg95?ZlUB`sr48<S;&I.[tXN}Fz,wERy(HM>%+)TpW|YuQV0Knfi#kq~a6"d=DcGo', ss[Fs[14]] = "" + (ss[Fs[1]] || ""), ss[Fs[20]] = ss[Fs[14]].length, ss[Fs[10]] = [], ss[Fs[17]] = Fs[1], ss[-Fs[73]] = Fs[1], ss[Fs[72]] = -Fs[2]), ss[-Fs[70]] = Fs[1]; ss[-Fs[70]] < ss[Fs[20]]; ss[-Fs[70]]++)
+              if (ss[Fs[6]] = ss[Fs[71]].indexOf(ss[Fs[14]][ss[-Fs[70]]]), ss[Fs[6]] !== -Fs[2])
+                if (ss[Fs[72]] < Fs[1]) ss[Fs[72]] = ss[Fs[6]];
                 else {
-                  cU(UU[-eU[5]] += UU[eU[43]] * eU[22], UU[eU[23]] |= UU[-eU[5]] << UU[eU[78]], UU[eU[78]] += (UU[-eU[5]] & eU[24]) > eU[25] ? eU[26] : eU[27]);
+                  Hs(ss[Fs[72]] += ss[Fs[6]] * Fs[30], ss[Fs[17]] |= ss[Fs[72]] << ss[-Fs[73]], ss[-Fs[73]] += (ss[Fs[72]] & Fs[31]) > Fs[32] ? Fs[33] : Fs[34]);
                   do {
-                    cU(UU[eU[28]].push(UU[eU[23]] & eU[3]), UU[eU[23]] >>= eU[2], UU[eU[78]] -= eU[2])
-                  } while (UU[eU[78]] > eU[15]);
-                  UU[-eU[5]] = -eU[1]
-                } return UU[-eU[5]] > -eU[1] && UU[eU[28]].push((UU[eU[23]] | UU[-eU[5]] << UU[eU[78]]) & eU[3]), qU(UU[eU[28]])
+                    Hs(ss[Fs[10]].push(ss[Fs[17]] & Fs[11]), ss[Fs[17]] >>= Fs[3], ss[-Fs[73]] -= Fs[3])
+                  } while (ss[-Fs[73]] > Fs[7]);
+                  ss[Fs[72]] = -Fs[2]
+                } return ss[Fs[72]] > -Fs[2] && ss[Fs[10]].push((ss[Fs[17]] | ss[Fs[72]] << ss[-Fs[73]]) & Fs[11]), Os(ss[Fs[10]])
           }
 
-          function OU(...UU) {
-            return UU[eU[4]] = eU[1], typeof nU[UU[eU[0]]] === eU[10] ? nU[UU[eU[0]]] = lU(NU[UU[eU[0]]]) : nU[UU[eU[0]]]
+          function os(ss) {
+            return typeof Xs[ss] === Fs[18] ? Xs[ss] = ls(rs[ss]) : Xs[ss]
           }
-          RU *= UU[eU[11]][OU(189) + OU(190)]
+
+          function ms(...ss) {
+            function ds() {}
+            ss[Fs[12]] = Fs[1], Hs(ss[Fs[13]] = function(...ss) {
+              for (Hs(ss[Fs[12]] = Fs[14], ss[Fs[14]] = Fs[1], ss[Fs[4]] = Fs[1], ss[Fs[10]] = new ds(Fs[1]), ss[Fs[75]] = ss[Fs[10]], ss[Fs[17]] = ss[Fs[1]], ss[-Fs[74]] = ss[Fs[2]]); ss[Fs[17]] !== Fs[44] || ss[-Fs[74]] !== Fs[44];) Hs(ss[Fs[4]] = (ss[Fs[17]] ? ss[Fs[17]].val : Fs[1]) + (ss[-Fs[74]] ? ss[-Fs[74]].val : Fs[1]) + ss[Fs[14]], ss[Fs[14]] = Math.floor(ss[Fs[4]] / Fs[76]), ss[Fs[75]].next = new ds(ss[Fs[4]] % Fs[76]), ss[Fs[75]] = ss[Fs[75]].next, ss[Fs[17]] = ss[Fs[17]] ? ss[Fs[17]].next : Fs[44], ss[-Fs[74]] = ss[-Fs[74]] ? ss[-Fs[74]].next : Fs[44]);
+              return ss[Fs[14]] && (ss[Fs[75]].next = new ds(ss[Fs[14]])), ss[Fs[10]].next
+            }, console.log(ss[Fs[13]]))
+          }
+          os(Fs[72]) + Fs[20] in ps && ms(), zs *= ss[Fs[14]][os(158) + os(159)]
         }
-        let fU = UU[eU[11]][MU(191) + MU(eU[97]) + "ss"] * WU;
-        WU < .3 && (fU *= WU), RU > fU && (RU = fU), cU(aU()[MU(193)](AU, AU, RU), UU[eU[28]][MU(194) + MU(195)](AU))
+        let as = ss[Fs[14]][As(160) + As(161) + "ss"] * Ks;
+        if (Ks < .3) {
+          function Is(...ss) {
+            function ds(...ss) {
+              return ss[Fs[12]] = Fs[2], ss[Fs[1]][Fs[2]] * Fs[78] + (ss[Fs[1]][Fs[1]] < Fs[1] ? Fs[77] | ss[Fs[1]][Fs[1]] : ss[Fs[1]][Fs[1]])
+            }
+
+            function xs(...ss) {
+              switch (ss[Fs[12]] = Fs[2], ((ss[Fs[1]] & Fs[77]) !== Fs[1]) * Fs[2] + (ss[Fs[1]] < Fs[1]) * Fs[14]) {
+                case Fs[1]:
+                  return [ss[Fs[1]] % Fs[77], Math.trunc(ss[Fs[1]] / Fs[78])];
+                case Fs[2]:
+                  return [ss[Fs[1]] % Fs[77] - Fs[77], Math.trunc(ss[Fs[1]] / Fs[78]) + Fs[2]];
+                case Fs[14]:
+                  return [((ss[Fs[1]] + Fs[77]) % Fs[77] + Fs[77]) % Fs[77], Math.round(ss[Fs[1]] / Fs[78])];
+                case Fs[4]:
+                  return [ss[Fs[1]] % Fs[77], Math.trunc(ss[Fs[1]] / Fs[78])]
+              }
+            }
+            ss[Fs[12]] = Fs[1], Hs(ss[Fs[79]] = ds([Fs[14], Fs[10]]), ss[Fs[13]] = ds([Fs[2], Fs[14]]), ss[Fs[80]] = ss[Fs[79]] + ss[Fs[13]], ss[Fs[81]] = ss[Fs[80]] - ss[Fs[13]], ss[Fs[17]] = ss[Fs[81]] * Fs[14], ss[Fs[38]] = ss[Fs[17]] / Fs[14], console.log(xs(ss[Fs[80]])), console.log(xs(ss[Fs[81]])), console.log(xs(ss[Fs[17]])), console.log(xs(ss[Fs[38]])))
+          }
+          As(162) + "0" in ps && Is(), as *= Ks
+        }
+        zs > as && (zs = as), Hs(Bs()[As(163)](qs, qs, zs), ss[Fs[10]][As(164) + As(165)](qs))
       }
-      UU[eU[28]][uU(196) + eU[106]] = UU[eU[11]][uU(197) + uU(eU[53]) + eU[106]] * (dU ? tU : pU)
+      ss[Fs[10]][ds(166) + Fs[82]] = ss[Fs[14]][ds(167) + ds(Fs[42]) + Fs[82]] * (Es ? fs : Ys)
     }
   },
-  40967: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => NU,
-      g: () => nU
+  40871: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => rs,
+      g: () => Xs
     });
-    var tU = FU(40976),
-      aU = FU(2358);
-    const gU = 2,
-      pU = 1,
-      nU = {
-        YA: 1,
+    var fs = xs(40875),
+      Bs = xs(2304);
+    const Gs = 2,
+      Ys = 1,
+      Xs = {
+        BX: 1,
         fluidDrag: -1,
         fluidDragHorizontal: -1,
         fluidDragVertical: -1,
@@ -5164,49 +4885,49 @@ export const modules = {
         airborneFallSpeedLimit: null
       };
 
-    function NU(UU, uU, FU, nU, NU, dU, AU) {
-      if (NU.speed) return (0, tU.d)(uU, FU, nU, NU, dU, AU, UU), void(NU.ticksToReachMaxIdleFriction = gU);
-      const oU = nU.isOnGround(),
-        WU = uU.bloxd.getSyncedClientOptions(uU.bloxd.getPlayerReader(FU)),
-        KU = null === WU ? uU.bloxd.getClientPredictedOption(FU, "groundFrictionScale") : WU.groundFrictionScale,
-        xU = null === WU ? uU.bloxd.getClientPredictedOption(FU, "airFrictionScale") : WU.airFrictionScale,
-        LU = oU ? KU : xU,
-        eU = Math.max(pU, LU),
-        bU = NU.ticksToReachMaxIdleFriction / gU,
-        qU = (0, aU.y)(eU, LU, bU);
-      dU.friction = UU.standingFriction * ((null === WU ? uU.bloxd.getClientPredictedOption(FU, "airMomentumConservation") : WU.airMomentumConservation) ? qU : LU), NU.ticksToReachMaxIdleFriction > 0 && NU.ticksToReachMaxIdleFriction--
+    function rs(ss, ds, xs, Xs, rs, Es, qs) {
+      if (rs.speed) return (0, fs.d)(ds, xs, Xs, rs, Es, qs, ss), void(rs.ticksToReachMaxIdleFriction = Gs);
+      const Ns = Xs.isOnGround(),
+        Ks = ds.bloxd.getSyncedClientOptions(ds.bloxd.getPlayerReader(xs)),
+        ws = null === Ks ? ds.bloxd.getClientPredictedOption(xs, "groundFrictionScale") : Ks.groundFrictionScale,
+        Ls = null === Ks ? ds.bloxd.getClientPredictedOption(xs, "airFrictionScale") : Ks.airFrictionScale,
+        Vs = Ns ? ws : Ls,
+        Fs = Math.max(Ys, Vs),
+        is = rs.ticksToReachMaxIdleFriction / Gs,
+        Os = (0, Bs.A)(Fs, Vs, is);
+      Es.friction = ss.standingFriction * ((null === Ks ? ds.bloxd.getClientPredictedOption(xs, "airMomentumConservation") : Ks.airMomentumConservation) ? Os : Vs), rs.ticksToReachMaxIdleFriction > 0 && rs.ticksToReachMaxIdleFriction--
     }
   },
-  41553: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => CU,
-      h: () => sU,
-      i: () => hU,
-      l: () => EU,
-      n: () => eU,
-      q: () => KU,
-      r: () => LU,
-      t: () => yU,
-      u: () => cU,
-      x: () => xU
+  41462: (ss, ds, xs) => {
+    xs.d(ds, {
+      B: () => cs,
+      D: () => Hs,
+      G: () => Ls,
+      e: () => ps,
+      i: () => es,
+      l: () => bs,
+      o: () => Ws,
+      q: () => Fs,
+      u: () => ws,
+      x: () => Vs
     });
-    var tU = FU(8141),
-      aU = FU(40347),
-      gU = FU(11314),
-      pU = FU(40961);
-    const nU = (0, gU.l)("Water"),
-      NU = (0, gU.l)("Lava"),
-      dU = (0, gU.l)("Air"),
-      AU = {
+    var fs = xs(8215),
+      Bs = xs(40206),
+      Gs = xs(11351),
+      Ys = xs(40864);
+    const Xs = (0, Gs.j)("Water"),
+      rs = (0, Gs.j)("Lava"),
+      Es = (0, Gs.j)("Air"),
+      qs = {
         physicsState: {
-          type: tU.o.CAR,
-          tier: tU.h.KART
+          type: fs.p.CAR,
+          tier: fs.j.KART
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      oU = {
+      Ns = {
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null,
@@ -5216,12 +4937,12 @@ export const modules = {
         }]
       };
 
-    function WU(UU, uU, FU) {
+    function Ks(ss, ds, xs) {
       return {
-        meshItemName: `INTERNAL_MESH_${UU}`,
+        meshItemName: `INTERNAL_MESH_${ss}`,
         physicsState: {
-          type: tU.o.CAR,
-          tier: uU
+          type: fs.p.CAR,
+          tier: ds
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
@@ -5233,47 +4954,47 @@ export const modules = {
         settings: {
           effect: {
             name: "Driving",
-            icon: UU
+            icon: ss
           },
-          ...FU
+          ...xs
         }
       }
     }
-    const KU = {
+    const ws = {
         Boat: {
           meshItemName: "INTERNAL_MESH_Boat",
           physicsState: {
-            type: tU.o.BOAT,
-            tier: tU.f.WOOD
+            type: fs.p.BOAT,
+            tier: fs.h.WOOD
           },
-          validBlockIds: [nU, NU],
+          validBlockIds: [Xs, rs],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         "Obsidian Boat": {
           meshItemName: "INTERNAL_MESH_Obsidian Boat",
           physicsState: {
-            type: tU.o.BOAT,
-            tier: tU.f.OBSIDIAN
+            type: fs.p.BOAT,
+            tier: fs.h.OBSIDIAN
           },
-          validBlockIds: [nU, NU],
+          validBlockIds: [Xs, rs],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Speedboat: {
           meshItemName: "INTERNAL_MESH_Speedboat",
           physicsState: {
-            type: tU.o.BOAT,
-            tier: tU.f.SPEED
+            type: fs.p.BOAT,
+            tier: fs.h.SPEED
           },
-          validBlockIds: [nU],
+          validBlockIds: [Xs],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Hovercraft: {
           meshItemName: "INTERNAL_MESH_Hovercraft",
           physicsState: {
-            type: tU.o.HOVERCRAFT,
+            type: fs.p.HOVERCRAFT,
             tier: null
           },
           validBlockIds: "solidBlocksOrFluid",
@@ -5281,74 +5002,74 @@ export const modules = {
           placeSound: null
         },
         "Yellow Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Yellow Kart"
         },
         "White Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_White Kart"
         },
         "Red Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Red Kart"
         },
         "Purple Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Purple Kart"
         },
         "Pink Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Pink Kart"
         },
         "Orange Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Orange Kart"
         },
         "Magenta Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Magenta Kart"
         },
         "Lime Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Lime Kart"
         },
         "Light Gray Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Light Gray Kart"
         },
         "Light Blue Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Light Blue Kart"
         },
         "Green Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Green Kart"
         },
         "Gray Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Gray Kart"
         },
         "Cyan Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Cyan Kart"
         },
         "Brown Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Brown Kart"
         },
         "Blue Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Blue Kart"
         },
         "Black Kart": {
-          ...AU,
+          ...qs,
           meshItemName: "INTERNAL_MESH_Black Kart"
         },
         "Off Roader": {
           meshItemName: "INTERNAL_MESH_Off Roader",
           physicsState: {
-            type: tU.o.CAR,
-            tier: tU.h.OFF_ROADER
+            type: fs.p.CAR,
+            tier: fs.j.OFF_ROADER
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -5362,42 +5083,42 @@ export const modules = {
           }]
         },
         "Gold Mining Drill": {
-          ...oU,
+          ...Ns,
           meshItemName: "INTERNAL_MESH_Gold Mining Drill",
           physicsState: {
-            type: tU.o.CAR,
-            tier: tU.h.GOLD_MINING_DRILL
+            type: fs.p.CAR,
+            tier: fs.j.GOLD_MINING_DRILL
           }
         },
         "Iron Mining Drill": {
-          ...oU,
+          ...Ns,
           meshItemName: "INTERNAL_MESH_Iron Mining Drill",
           physicsState: {
-            type: tU.o.CAR,
-            tier: tU.h.IRON_MINING_DRILL
+            type: fs.p.CAR,
+            tier: fs.j.IRON_MINING_DRILL
           }
         },
         "Diamond Mining Drill": {
-          ...oU,
+          ...Ns,
           meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
           physicsState: {
-            type: tU.o.CAR,
-            tier: tU.h.DIAMOND_MINING_DRILL
+            type: fs.p.CAR,
+            tier: fs.j.DIAMOND_MINING_DRILL
           }
         },
         "Moonstone Mining Drill": {
-          ...oU,
+          ...Ns,
           meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
           physicsState: {
-            type: tU.o.CAR,
-            tier: tU.h.MOONSTONE_MINING_DRILL
+            type: fs.p.CAR,
+            tier: fs.j.MOONSTONE_MINING_DRILL
           }
         },
         "Armored Car": {
           meshItemName: "INTERNAL_MESH_Armored Car",
           physicsState: {
-            type: tU.o.CAR,
-            tier: tU.h.ARMORED_CAR
+            type: fs.p.CAR,
+            tier: fs.j.ARMORED_CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -5413,27 +5134,27 @@ export const modules = {
         "Light Blue Car": {
           meshItemName: "INTERNAL_MESH_Car",
           physicsState: {
-            type: tU.o.CAR,
-            tier: tU.h.CAR
+            type: fs.p.CAR,
+            tier: fs.j.CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
           placeSound: null
         },
-        "City Mini": WU("City Mini", tU.h.CAR),
-        "Muscle Car": WU("Muscle Car", tU.h.CAR),
-        "Police Car": WU("Police Car", tU.h.CAR),
-        "F1 Racer": WU("F1 Racer", tU.h.KART),
-        Truck: WU("Truck", tU.h.ARMORED_CAR),
-        "Monster Truck": WU("Monster Truck", tU.h.OFF_ROADER),
+        "City Mini": Ks("City Mini", fs.j.CAR),
+        "Muscle Car": Ks("Muscle Car", fs.j.CAR),
+        "Police Car": Ks("Police Car", fs.j.CAR),
+        "F1 Racer": Ks("F1 Racer", fs.j.KART),
+        Truck: Ks("Truck", fs.j.ARMORED_CAR),
+        "Monster Truck": Ks("Monster Truck", fs.j.OFF_ROADER),
         "Amphibious Buggy": {
-          ...WU("Amphibious Buggy", tU.h.OFF_ROADER, {
-            YA: .5,
+          ...Ks("Amphibious Buggy", fs.j.OFF_ROADER, {
+            BX: .5,
             fluidDragVertical: 2,
             fluidDragHorizontal: .5,
             fluidSpeedMultiplier: .6,
             steering: {
-              ...(0, pU.q)(tU.o.CAR, tU.h.OFF_ROADER).steering,
+              ...(0, Ys.i)(fs.p.CAR, fs.j.OFF_ROADER).steering,
               gripInFluid: !0
             }
           }),
@@ -5443,269 +5164,269 @@ export const modules = {
             height: 1.2
           }
         },
-        Motorcycle: WU("Motorcycle", tU.h.KART)
+        Motorcycle: Ks("Motorcycle", fs.j.KART)
       },
-      xU = Object.values(KU).map((UU => UU.meshItemName));
+      Ls = Object.values(ws).map((ss => ss.meshItemName));
 
-    function LU(UU) {
-      for (const uU of aU.d)
-        if (KU[uU].meshItemName === UU) return uU;
+    function Vs(ss) {
+      for (const ds of Bs.d)
+        if (ws[ds].meshItemName === ss) return ds;
       return null
     }
 
-    function eU(UU, uU) {
-      const FU = UU.validBlockIds;
-      if (Array.isArray(FU)) return FU.includes(uU);
-      if (uU === dU) return !1;
-      if ("solidBlocks" === FU) return !0 !== gU.j[uU].ZK;
-      if ("solidBlocksOrFluid" === FU) return !0;
-      throw new Error(`Unsupported validBlockIds for ${uU}: ${JSON.stringify(FU)}`)
+    function Fs(ss, ds) {
+      const xs = ss.validBlockIds;
+      if (Array.isArray(xs)) return xs.includes(ds);
+      if (ds === Es) return !1;
+      if ("solidBlocks" === xs) return !0 !== Gs.f[ds].UN;
+      if ("solidBlocksOrFluid" === xs) return !0;
+      throw new Error(`Unsupported validBlockIds for ${ds}: ${JSON.stringify(xs)}`)
     }
-    const bU = {
+    const is = {
         meshAttachment: {
           size: .12,
           offset: [0, 1.8, -.24],
           rotation: [0, 0, 0]
         }
       },
-      qU = {
+      Os = {
         "Yellow Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.YELLOW
+            type: fs.p.BALLOON,
+            tier: fs.d.YELLOW
           }
         },
         "White Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.WHITE
+            type: fs.p.BALLOON,
+            tier: fs.d.WHITE
           }
         },
         "Red Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.RED
+            type: fs.p.BALLOON,
+            tier: fs.d.RED
           }
         },
         "Purple Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.PURPLE
+            type: fs.p.BALLOON,
+            tier: fs.d.PURPLE
           }
         },
         "Pink Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.PINK
+            type: fs.p.BALLOON,
+            tier: fs.d.PINK
           }
         },
         "Orange Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.ORANGE
+            type: fs.p.BALLOON,
+            tier: fs.d.ORANGE
           }
         },
         "Magenta Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.MAGENTA
+            type: fs.p.BALLOON,
+            tier: fs.d.MAGENTA
           }
         },
         "Lime Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.LIME
+            type: fs.p.BALLOON,
+            tier: fs.d.LIME
           }
         },
         "Light Gray Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.LIGHT_GRAY
+            type: fs.p.BALLOON,
+            tier: fs.d.LIGHT_GRAY
           }
         },
         "Light Blue Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.LIGHT_BLUE
+            type: fs.p.BALLOON,
+            tier: fs.d.LIGHT_BLUE
           }
         },
         "Green Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.GREEN
+            type: fs.p.BALLOON,
+            tier: fs.d.GREEN
           }
         },
         "Gray Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.GRAY
+            type: fs.p.BALLOON,
+            tier: fs.d.GRAY
           }
         },
         "Cyan Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.CYAN
+            type: fs.p.BALLOON,
+            tier: fs.d.CYAN
           }
         },
         "Brown Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.BROWN
+            type: fs.p.BALLOON,
+            tier: fs.d.BROWN
           }
         },
         "Blue Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.BLUE
+            type: fs.p.BALLOON,
+            tier: fs.d.BLUE
           }
         },
         "Black Balloon": {
-          ...bU,
+          ...is,
           physicsState: {
-            type: tU.o.BALLOON,
-            tier: tU.d.BLACK
+            type: fs.p.BALLOON,
+            tier: fs.d.BLACK
           }
         }
       };
 
-    function CU(UU) {
-      var uU;
-      return null === UU || void 0 === UU ? null : null !== (uU = qU[UU]) && void 0 !== uU ? uU : null
+    function ps(ss) {
+      var ds;
+      return null === ss || void 0 === ss ? null : null !== (ds = Os[ss]) && void 0 !== ds ? ds : null
     }
-    const vU = {
+    const us = {
         meshAttachment: {
           size: 3,
           offset: [0, .72, .3],
           rotation: [-Math.PI / 2, Math.PI, Math.PI]
         }
       },
-      iU = {
+      gs = {
         "Wood Hang Glider": {
-          ...vU,
+          ...us,
           physicsState: {
-            type: tU.o.GLIDER,
-            tier: tU.i.WOOD
+            type: fs.p.GLIDER,
+            tier: fs.k.WOOD
           }
         },
         "Iron Hang Glider": {
-          ...vU,
+          ...us,
           physicsState: {
-            type: tU.o.GLIDER,
-            tier: tU.i.IRON
+            type: fs.p.GLIDER,
+            tier: fs.k.IRON
           }
         },
         "Gold Hang Glider": {
-          ...vU,
+          ...us,
           physicsState: {
-            type: tU.o.GLIDER,
-            tier: tU.i.GOLD
+            type: fs.p.GLIDER,
+            tier: fs.k.GOLD
           }
         },
         "Diamond Hang Glider": {
-          ...vU,
+          ...us,
           physicsState: {
-            type: tU.o.GLIDER,
-            tier: tU.i.DIAMOND
+            type: fs.p.GLIDER,
+            tier: fs.k.DIAMOND
           }
         }
       };
 
-    function sU(UU) {
-      var uU;
-      return null === UU || void 0 === UU ? null : null !== (uU = iU[UU]) && void 0 !== uU ? uU : null
+    function es(ss) {
+      var ds;
+      return null === ss || void 0 === ss ? null : null !== (ds = gs[ss]) && void 0 !== ds ? ds : null
     }
-    const GU = new Set(Object.values(qU).map((UU => UU.physicsState.type))),
-      PU = new Set(Object.values(iU).map((UU => UU.physicsState.type)));
+    const Rs = new Set(Object.values(Os).map((ss => ss.physicsState.type))),
+      Ss = new Set(Object.values(gs).map((ss => ss.physicsState.type)));
 
-    function hU(UU) {
-      return GU.has(UU)
-    }
-
-    function EU(UU) {
-      return PU.has(UU)
+    function bs(ss) {
+      return Rs.has(ss)
     }
 
-    function yU(UU) {
-      return UU === tU.o.DEFAULT || function(UU) {
-        return GU.has(UU) || PU.has(UU)
-      }(UU)
+    function Ws(ss) {
+      return Ss.has(ss)
     }
 
-    function cU(UU) {
-      return !yU(UU) && UU !== tU.o.SLEEPING
+    function cs(ss) {
+      return ss === fs.p.DEFAULT || function(ss) {
+        return Rs.has(ss) || Ss.has(ss)
+      }(ss)
+    }
+
+    function Hs(ss) {
+      return !cs(ss) && ss !== fs.p.SLEEPING
     }
   },
-  8141: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => pU,
-      f: () => aU,
-      h: () => NU,
-      i: () => gU,
-      l: () => dU,
-      o: () => tU,
-      s: () => nU
+  8215: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys,
+      h: () => Bs,
+      j: () => rs,
+      k: () => Gs,
+      l: () => Es,
+      p: () => fs,
+      r: () => Xs
     });
-    let tU = function(UU) {
-        return UU[UU.DEFAULT = 0] = "DEFAULT", UU[UU.BOAT = 1] = "BOAT", UU[UU.GLIDER = 2] = "GLIDER", UU[UU.BALLOON = 3] = "BALLOON", UU[UU.SLEEPING = 4] = "SLEEPING", UU[UU.RIDING_MOB = 5] = "RIDING_MOB", UU[UU.CAR = 6] = "CAR", UU[UU.HOVERCRAFT = 7] = "HOVERCRAFT", UU
+    let fs = function(ss) {
+        return ss[ss.DEFAULT = 0] = "DEFAULT", ss[ss.BOAT = 1] = "BOAT", ss[ss.GLIDER = 2] = "GLIDER", ss[ss.BALLOON = 3] = "BALLOON", ss[ss.SLEEPING = 4] = "SLEEPING", ss[ss.RIDING_MOB = 5] = "RIDING_MOB", ss[ss.CAR = 6] = "CAR", ss[ss.HOVERCRAFT = 7] = "HOVERCRAFT", ss
       }({}),
-      aU = function(UU) {
-        return UU[UU.WOOD = 0] = "WOOD", UU[UU.OBSIDIAN = 1] = "OBSIDIAN", UU[UU.SPEED = 2] = "SPEED", UU
+      Bs = function(ss) {
+        return ss[ss.WOOD = 0] = "WOOD", ss[ss.OBSIDIAN = 1] = "OBSIDIAN", ss[ss.SPEED = 2] = "SPEED", ss
       }({}),
-      gU = function(UU) {
-        return UU[UU.WOOD = 0] = "WOOD", UU[UU.IRON = 1] = "IRON", UU[UU.GOLD = 2] = "GOLD", UU[UU.DIAMOND = 3] = "DIAMOND", UU
+      Gs = function(ss) {
+        return ss[ss.WOOD = 0] = "WOOD", ss[ss.IRON = 1] = "IRON", ss[ss.GOLD = 2] = "GOLD", ss[ss.DIAMOND = 3] = "DIAMOND", ss
       }({}),
-      pU = function(UU) {
-        return UU[UU.YELLOW = 0] = "YELLOW", UU[UU.WHITE = 1] = "WHITE", UU[UU.RED = 2] = "RED", UU[UU.PURPLE = 3] = "PURPLE", UU[UU.PINK = 4] = "PINK", UU[UU.ORANGE = 5] = "ORANGE", UU[UU.MAGENTA = 6] = "MAGENTA", UU[UU.LIME = 7] = "LIME", UU[UU.LIGHT_GRAY = 8] = "LIGHT_GRAY", UU[UU.LIGHT_BLUE = 9] = "LIGHT_BLUE", UU[UU.GREEN = 10] = "GREEN", UU[UU.GRAY = 11] = "GRAY", UU[UU.CYAN = 12] = "CYAN", UU[UU.BROWN = 13] = "BROWN", UU[UU.BLUE = 14] = "BLUE", UU[UU.BLACK = 15] = "BLACK", UU
+      Ys = function(ss) {
+        return ss[ss.YELLOW = 0] = "YELLOW", ss[ss.WHITE = 1] = "WHITE", ss[ss.RED = 2] = "RED", ss[ss.PURPLE = 3] = "PURPLE", ss[ss.PINK = 4] = "PINK", ss[ss.ORANGE = 5] = "ORANGE", ss[ss.MAGENTA = 6] = "MAGENTA", ss[ss.LIME = 7] = "LIME", ss[ss.LIGHT_GRAY = 8] = "LIGHT_GRAY", ss[ss.LIGHT_BLUE = 9] = "LIGHT_BLUE", ss[ss.GREEN = 10] = "GREEN", ss[ss.GRAY = 11] = "GRAY", ss[ss.CYAN = 12] = "CYAN", ss[ss.BROWN = 13] = "BROWN", ss[ss.BLUE = 14] = "BLUE", ss[ss.BLACK = 15] = "BLACK", ss
       }({}),
-      nU = function(UU) {
-        return UU[UU.ROTATION_1 = 0] = "ROTATION_1", UU[UU.ROTATION_2 = 1] = "ROTATION_2", UU[UU.ROTATION_3 = 2] = "ROTATION_3", UU[UU.ROTATION_4 = 3] = "ROTATION_4", UU
+      Xs = function(ss) {
+        return ss[ss.ROTATION_1 = 0] = "ROTATION_1", ss[ss.ROTATION_2 = 1] = "ROTATION_2", ss[ss.ROTATION_3 = 2] = "ROTATION_3", ss[ss.ROTATION_4 = 3] = "ROTATION_4", ss
       }({}),
-      NU = function(UU) {
-        return UU[UU.KART = 0] = "KART", UU[UU.OFF_ROADER = 1] = "OFF_ROADER", UU[UU.CAR = 2] = "CAR", UU[UU.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", UU[UU.ARMORED_CAR = 4] = "ARMORED_CAR", UU[UU.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", UU[UU.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", UU[UU.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", UU
+      rs = function(ss) {
+        return ss[ss.KART = 0] = "KART", ss[ss.OFF_ROADER = 1] = "OFF_ROADER", ss[ss.CAR = 2] = "CAR", ss[ss.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ss[ss.ARMORED_CAR = 4] = "ARMORED_CAR", ss[ss.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ss[ss.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ss[ss.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ss
       }({});
-    tU.DEFAULT, tU.BOAT, aU.SPEED, tU.GLIDER, gU.DIAMOND, tU.BALLOON, pU.BLACK, tU.SLEEPING, nU.ROTATION_4, tU.RIDING_MOB, tU.CAR, NU.MOONSTONE_MINING_DRILL, tU.HOVERCRAFT;
-    let dU = function(UU) {
-      return UU[UU.NORMAL = 0] = "NORMAL", UU[UU.GLIDING = 1] = "GLIDING", UU[UU.FLOATING = 2] = "FLOATING", UU
+    fs.DEFAULT, fs.BOAT, Bs.SPEED, fs.GLIDER, Gs.DIAMOND, fs.BALLOON, Ys.BLACK, fs.SLEEPING, Xs.ROTATION_4, fs.RIDING_MOB, fs.CAR, rs.MOONSTONE_MINING_DRILL, fs.HOVERCRAFT;
+    let Es = function(ss) {
+      return ss[ss.NORMAL = 0] = "NORMAL", ss[ss.GLIDING = 1] = "GLIDING", ss[ss.FLOATING = 2] = "FLOATING", ss
     }({})
   },
-  41561: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => gU,
-      d: () => pU,
-      h: () => aU,
-      l: () => nU
+  41472: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      g: () => Ys,
+      k: () => Bs,
+      o: () => Xs
     });
-    var tU = FU(393);
-    const aU = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...FU(717).v.map((UU => `${UU} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...tU.j, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      gU = ["Obby RPG"];
+    var fs = xs(462);
+    const Bs = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...xs(735).v.map((ss => `${ss} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...fs.l, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
+      Gs = ["Obby RPG"];
 
-    function pU(UU) {
-      const uU = UU.indexOf("|");
-      return -1 === uU ? {
-        item: UU,
+    function Ys(ss) {
+      const ds = ss.indexOf("|");
+      return -1 === ds ? {
+        item: ss,
         clientPredictedThrower: null
       } : {
-        item: UU.slice(0, uU),
-        clientPredictedThrower: UU.slice(uU + 1)
+        item: ss.slice(0, ds),
+        clientPredictedThrower: ss.slice(ds + 1)
       }
     }
-    const nU = [...aU, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+    const Xs = [...Bs, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

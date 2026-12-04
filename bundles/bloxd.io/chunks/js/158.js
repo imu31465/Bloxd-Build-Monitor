@@ -1,785 +1,804 @@
 export const id = 158;
 export const ids = [158];
 export const modules = {
-  8287: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      loadPageShaderPackCompiler: () => xu
+  8393: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      loadPageShaderPackCompiler: () => Lj
     });
-    var tU = {};
-    FU.r(tU), FU.d(tU, {
-      YgU: () => aU,
-      Jm: () => gU,
-      default: () => OU,
-      VgU: () => pU,
-      DgU: () => nU,
-      initSync: () => lU,
-      Lo: () => NU,
-      UpU: () => dU,
-      upU: () => AU,
-      FpU: () => oU,
-      qJ: () => WU,
-      tpU: () => KU,
-      Rm: () => xU,
-      apU: () => LU
+    var fs = {};
+    xs.r(fs), xs.d(fs, {
+      wGs: () => Bs,
+      K4: () => Gs,
+      default: () => Ps,
+      LGs: () => Ys,
+      VGs: () => Xs,
+      initSync: () => ks,
+      QE: () => rs,
+      FGs: () => Es,
+      iGs: () => qs,
+      OGs: () => Ns,
+      WU: () => Ks,
+      pGs: () => ws,
+      O4: () => Ls,
+      uGs: () => Vs
     });
-    class aU {
-      static __wrap(UU) {
-        const uU = Object.create(aU.prototype);
-        return uU.__wbg_ptr = UU, bU.register(uU, uU.__wbg_ptr, uU), uU
+    class Bs {
+      static __wrap(ss) {
+        const ds = Object.create(Bs.prototype);
+        return ds.__wbg_ptr = ss, is.register(ds, ds.__wbg_ptr, ds), ds
       }
       __destroy_into_raw() {
-        const UU = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, bU.unregister(this), UU
+        const ss = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, is.unregister(this), ss
       }
       free() {
-        const UU = this.__destroy_into_raw();
-        XU.FDGy(UU, 0)
+        const ss = this.__destroy_into_raw();
+        ms.FQsY(ss, 0)
       }
-      get gpU() {
-        let UU, uU;
+      get gGs() {
+        let ss, ds;
         try {
-          const FU = XU.XOvV(this.__wbg_ptr);
-          return UU = FU[0], uU = FU[1], GU(FU[0], FU[1])
+          const xs = ms.MBe8(this.__wbg_ptr);
+          return ss = xs[0], ds = xs[1], Rs(xs[0], xs[1])
         } finally {
-          XU.dVN9(UU, uU, 1)
+          ms.APwW(ss, ds, 1)
         }
       }
       get features() {
-        const UU = XU.htdA(this.__wbg_ptr);
-        var uU = CU(UU[0], UU[1]);
-        return XU.dVN9(UU[0], 4 * UU[1], 4), uU
+        const ss = ms.FtdW(this.__wbg_ptr);
+        var ds = ps(ss[0], ss[1]);
+        return ms.APwW(ss[0], 4 * ss[1], 4), ds
       }
       get hooks() {
-        const UU = XU.gqp5(this.__wbg_ptr);
-        var uU = vU(UU[0], UU[1]).slice();
-        return XU.dVN9(UU[0], 1 * UU[1], 1), uU
+        const ss = ms.tF5x(this.__wbg_ptr);
+        var ds = us(ss[0], ss[1]).slice();
+        return ms.APwW(ss[0], 1 * ss[1], 1), ds
       }
-      mapValidationMessage(UU, uU, FU, tU, aU) {
-        let gU, pU;
+      mapValidationMessage(ss, ds, xs, fs, Bs) {
+        let Gs, Ys;
         try {
-          const dU = XU.MQdf(this.__wbg_ptr, UU, uU, FU, qU(tU), qU(aU));
-          var nU = dU[0],
-            NU = dU[1];
-          if (dU[3]) throw nU = 0, NU = 0, jU(dU[2]);
-          return gU = nU, pU = NU, GU(nU, NU)
+          const Es = ms.hNlD(this.__wbg_ptr, ss, ds, xs, Os(fs), Os(Bs));
+          var Xs = Es[0],
+            rs = Es[1];
+          if (Es[3]) throw Xs = 0, rs = 0, Zs(Es[2]);
+          return Gs = Xs, Ys = rs, Rs(Xs, rs)
         } finally {
-          XU.dVN9(gU, pU, 1)
+          ms.APwW(Gs, Ys, 1)
         }
       }
       get moduleCodes() {
-        const UU = XU.WF1T(this.__wbg_ptr);
-        var uU = CU(UU[0], UU[1]);
-        return XU.dVN9(UU[0], 4 * UU[1], 4), uU
+        const ss = ms.nl74(this.__wbg_ptr);
+        var ds = ps(ss[0], ss[1]);
+        return ms.APwW(ss[0], 4 * ss[1], 4), ds
       }
-      get ppU() {
-        let UU, uU;
+      get eGs() {
+        let ss, ds;
         try {
-          const FU = XU.AYPa(this.__wbg_ptr);
-          return UU = FU[0], uU = FU[1], GU(FU[0], FU[1])
+          const xs = ms.Fr91(this.__wbg_ptr);
+          return ss = xs[0], ds = xs[1], Rs(xs[0], xs[1])
         } finally {
-          XU.dVN9(UU, uU, 1)
+          ms.APwW(ss, ds, 1)
         }
       }
       get reads() {
-        const UU = XU.cSXH(this.__wbg_ptr);
-        var uU = CU(UU[0], UU[1]);
-        return XU.dVN9(UU[0], 4 * UU[1], 4), uU
+        const ss = ms.K8Rx(this.__wbg_ptr);
+        var ds = ps(ss[0], ss[1]);
+        return ms.APwW(ss[0], 4 * ss[1], 4), ds
       }
       get validationModuleCodes() {
-        const UU = XU.QMQK(this.__wbg_ptr);
-        var uU = CU(UU[0], UU[1]);
-        return XU.dVN9(UU[0], 4 * UU[1], 4), uU
+        const ss = ms.FsyJ(this.__wbg_ptr);
+        var ds = ps(ss[0], ss[1]);
+        return ms.APwW(ss[0], 4 * ss[1], 4), ds
       }
       get validationModuleKeys() {
-        const UU = XU.dPZU(this.__wbg_ptr);
-        var uU = vU(UU[0], UU[1]).slice();
-        return XU.dVN9(UU[0], 1 * UU[1], 1), uU
+        const ss = ms.ys8W(this.__wbg_ptr);
+        var ds = us(ss[0], ss[1]).slice();
+        return ms.APwW(ss[0], 1 * ss[1], 1), ds
       }
       get variantFlags() {
-        const UU = XU.inIk(this.__wbg_ptr);
-        var uU, FU, tU = (uU = UU[0], FU = UU[1], uU >>>= 0, (null !== PU && 0 !== PU.byteLength || (PU = new Uint16Array(XU.memory.buffer)), PU).subarray(uU / 2, uU / 2 + FU)).slice();
-        return XU.dVN9(UU[0], 2 * UU[1], 2), tU
+        const ss = ms.ybli(this.__wbg_ptr);
+        var ds, xs, fs = (ds = ss[0], xs = ss[1], ds >>>= 0, (null !== Ss && 0 !== Ss.byteLength || (Ss = new Uint16Array(ms.memory.buffer)), Ss).subarray(ds / 2, ds / 2 + xs)).slice();
+        return ms.APwW(ss[0], 2 * ss[1], 2), fs
+      }
+      get RGs() {
+        let ss, ds;
+        try {
+          const xs = ms.lQIX(this.__wbg_ptr);
+          return ss = xs[0], ds = xs[1], Rs(xs[0], xs[1])
+        } finally {
+          ms.APwW(ss, ds, 1)
+        }
       }
     }
 
-    function gU(UU, uU, FU, tU, gU, pU, nU) {
-      const NU = ZU(UU, XU.hOFs),
-        dU = RU,
-        AU = ZU(uU, XU.hOFs),
-        oU = RU,
-        WU = ZU(FU, XU.hOFs),
-        KU = RU,
-        xU = SU(tU, XU.hOFs),
-        LU = RU,
-        eU = ZU(gU, XU.hOFs),
-        bU = RU,
-        qU = ZU(pU, XU.hOFs),
-        CU = RU,
-        vU = ZU(nU, XU.hOFs),
-        iU = RU,
-        sU = XU.vFSp(NU, dU, AU, oU, WU, KU, xU, LU, eU, bU, qU, CU, vU, iU);
-      if (sU[2]) throw jU(sU[1]);
-      return aU.__wrap(sU[0])
+    function Gs(ss, ds, xs, fs, Gs, Ys, Xs) {
+      const rs = ys(ss, ms.bDHT),
+        Es = Is,
+        qs = ys(ds, ms.bDHT),
+        Ns = Is,
+        Ks = ys(xs, ms.bDHT),
+        ws = Is,
+        Ls = Ts(fs, ms.bDHT),
+        Vs = Is,
+        Fs = ys(Gs, ms.bDHT),
+        is = Is,
+        Os = ys(Ys, ms.bDHT),
+        ps = Is,
+        us = ys(Xs, ms.bDHT),
+        gs = Is,
+        es = ms.ER9m(rs, Es, qs, Ns, Ks, ws, Ls, Vs, Fs, is, Os, ps, us, gs);
+      if (es[2]) throw Zs(es[1]);
+      return Bs.__wrap(es[0])
     }
 
-    function pU() {
-      const UU = XU.zdUk();
-      var uU = CU(UU[0], UU[1]);
-      return XU.dVN9(UU[0], 4 * UU[1], 4), uU
+    function Ys() {
+      const ss = ms.Tg45();
+      var ds = ps(ss[0], ss[1]);
+      return ms.APwW(ss[0], 4 * ss[1], 4), ds
     }
 
-    function nU() {
-      const UU = XU.gIel();
-      var uU = CU(UU[0], UU[1]);
-      return XU.dVN9(UU[0], 4 * UU[1], 4), uU
+    function Xs() {
+      const ss = ms.IPLY();
+      var ds = ps(ss[0], ss[1]);
+      return ms.APwW(ss[0], 4 * ss[1], 4), ds
     }
 
-    function NU() {
-      XU.exSp()
+    function rs() {
+      ms.vunT()
     }
 
-    function dU(UU, uU, FU, tU, aU) {
-      let gU, pU;
+    function Es(ss, ds, xs, fs, Bs) {
+      let Gs, Ys;
       try {
-        const dU = ZU(UU, XU.hOFs),
-          AU = RU,
-          oU = SU(uU, XU.hOFs),
-          WU = RU,
-          KU = ZU(FU, XU.hOFs),
-          xU = RU,
-          LU = SU(tU, XU.hOFs),
-          eU = RU,
-          bU = function(UU, uU) {
-            const FU = uU(1 * UU.length, 1) >>> 0;
-            return yU().set(UU, FU / 1), RU = UU.length, FU
-          }(aU, XU.hOFs),
-          qU = RU,
-          CU = XU.nJkp(dU, AU, oU, WU, KU, xU, LU, eU, bU, qU);
-        var nU = CU[0],
-          NU = CU[1];
-        if (CU[3]) throw nU = 0, NU = 0, jU(CU[2]);
-        return gU = nU, pU = NU, GU(nU, NU)
+        const Es = ys(ss, ms.bDHT),
+          qs = Is,
+          Ns = Ts(ds, ms.bDHT),
+          Ks = Is,
+          ws = ys(xs, ms.bDHT),
+          Ls = Is,
+          Vs = Ts(fs, ms.bDHT),
+          Fs = Is,
+          is = function(ss, ds) {
+            const xs = ds(1 * ss.length, 1) >>> 0;
+            return cs().set(ss, xs / 1), Is = ss.length, xs
+          }(Bs, ms.bDHT),
+          Os = Is,
+          ps = ms.LBwM(Es, qs, Ns, Ks, ws, Ls, Vs, Fs, is, Os);
+        var Xs = ps[0],
+          rs = ps[1];
+        if (ps[3]) throw Xs = 0, rs = 0, Zs(ps[2]);
+        return Gs = Xs, Ys = rs, Rs(Xs, rs)
       } finally {
-        XU.dVN9(gU, pU, 1)
+        ms.APwW(Gs, Ys, 1)
       }
     }
 
-    function AU() {
-      let UU, uU;
+    function qs() {
+      let ss, ds;
       try {
-        const FU = XU.ZUqM();
-        return UU = FU[0], uU = FU[1], GU(FU[0], FU[1])
+        const xs = ms.u2Z0();
+        return ss = xs[0], ds = xs[1], Rs(xs[0], xs[1])
       } finally {
-        XU.dVN9(UU, uU, 1)
+        ms.APwW(ss, ds, 1)
       }
     }
 
-    function oU(UU) {
-      let uU, FU;
+    function Ns(ss) {
+      let ds, xs;
       try {
-        const gU = XU.RXyO(UU);
-        var tU = gU[0],
-          aU = gU[1];
-        if (gU[3]) throw tU = 0, aU = 0, jU(gU[2]);
-        return uU = tU, FU = aU, GU(tU, aU)
+        const Gs = ms.q9jr(ss);
+        var fs = Gs[0],
+          Bs = Gs[1];
+        if (Gs[3]) throw fs = 0, Bs = 0, Zs(Gs[2]);
+        return ds = fs, xs = Bs, Rs(fs, Bs)
       } finally {
-        XU.dVN9(uU, FU, 1)
+        ms.APwW(ds, xs, 1)
       }
     }
 
-    function WU() {
-      return XU.O3nK() >>> 0
+    function Ks() {
+      return ms.Hvfn() >>> 0
     }
 
-    function KU() {
-      let UU, uU;
+    function ws() {
+      let ss, ds;
       try {
-        const FU = XU.QCyo();
-        return UU = FU[0], uU = FU[1], GU(FU[0], FU[1])
+        const xs = ms.JqK5();
+        return ss = xs[0], ds = xs[1], Rs(xs[0], xs[1])
       } finally {
-        XU.dVN9(UU, uU, 1)
+        ms.APwW(ss, ds, 1)
       }
     }
 
-    function xU(UU, uU) {
-      let FU, tU;
+    function Ls(ss, ds) {
+      let xs, fs;
       try {
-        const pU = ZU(UU, XU.hOFs),
-          nU = RU,
-          NU = SU(uU, XU.hOFs),
-          dU = RU,
-          AU = XU.srTi(pU, nU, NU, dU);
-        var aU = AU[0],
-          gU = AU[1];
-        if (AU[3]) throw aU = 0, gU = 0, jU(AU[2]);
-        return FU = aU, tU = gU, GU(aU, gU)
+        const Ys = ys(ss, ms.bDHT),
+          Xs = Is,
+          rs = Ts(ds, ms.bDHT),
+          Es = Is,
+          qs = ms.CCW3(Ys, Xs, rs, Es);
+        var Bs = qs[0],
+          Gs = qs[1];
+        if (qs[3]) throw Bs = 0, Gs = 0, Zs(qs[2]);
+        return xs = Bs, fs = Gs, Rs(Bs, Gs)
       } finally {
-        XU.dVN9(FU, tU, 1)
+        ms.APwW(xs, fs, 1)
       }
     }
 
-    function LU(UU) {
-      let uU, FU;
+    function Vs(ss) {
+      let ds, xs;
       try {
-        const gU = XU.Lpie(qU(UU));
-        var tU = gU[0],
-          aU = gU[1];
-        if (gU[3]) throw tU = 0, aU = 0, jU(gU[2]);
-        return uU = tU, FU = aU, GU(tU, aU)
+        const Gs = ms.sSrQ(Os(ss));
+        var fs = Gs[0],
+          Bs = Gs[1];
+        if (Gs[3]) throw fs = 0, Bs = 0, Zs(Gs[2]);
+        return ds = fs, xs = Bs, Rs(fs, Bs)
       } finally {
-        XU.dVN9(uU, FU, 1)
+        ms.APwW(ds, xs, 1)
       }
     }
 
-    function eU() {
+    function Fs() {
       return {
         __proto__: null,
-        pN20: {
+        ipR4: {
           __proto__: null,
-          Swkh: function(UU, uU) {
-            return qU(Error(GU(UU, uU)))
+          Mmyh: function(ss, ds) {
+            return Os(Error(Rs(ss, ds)))
           },
-          amYk: function(UU) {
-            return null === cU(UU)
+          yeLr: function(ss) {
+            return null === Hs(ss)
           },
-          N0fw: function(UU) {
-            return "string" === typeof cU(UU)
+          dpII: function(ss) {
+            return "string" === typeof Hs(ss)
           },
-          jfTH: function(UU, uU) {
-            const FU = cU(uU),
-              tU = "string" === typeof FU ? FU : void 0;
-            var aU, gU = void 0 === (aU = tU) || null === aU ? 0 : function(UU, uU, FU) {
-                if (void 0 === FU) {
-                  const FU = kU.encode(UU),
-                    tU = uU(FU.length, 1) >>> 0;
-                  return yU().subarray(tU, tU + FU.length).set(FU), RU = FU.length, tU
+          YGGa: function(ss, ds) {
+            const xs = Hs(ds),
+              fs = "string" === typeof xs ? xs : void 0;
+            var Bs, Gs = void 0 === (Bs = fs) || null === Bs ? 0 : function(ss, ds, xs) {
+                if (void 0 === xs) {
+                  const xs = as.encode(ss),
+                    fs = ds(xs.length, 1) >>> 0;
+                  return cs().subarray(fs, fs + xs.length).set(xs), Is = xs.length, fs
                 }
-                let tU = UU.length,
-                  aU = uU(tU, 1) >>> 0;
-                const gU = yU();
-                let pU = 0;
-                for (; pU < tU; pU++) {
-                  const uU = UU.charCodeAt(pU);
-                  if (uU > 127) break;
-                  gU[aU + pU] = uU
+                let fs = ss.length,
+                  Bs = ds(fs, 1) >>> 0;
+                const Gs = cs();
+                let Ys = 0;
+                for (; Ys < fs; Ys++) {
+                  const ds = ss.charCodeAt(Ys);
+                  if (ds > 127) break;
+                  Gs[Bs + Ys] = ds
                 }
-                if (pU !== tU) {
-                  0 !== pU && (UU = UU.slice(pU)), aU = FU(aU, tU, tU = pU + 3 * UU.length, 1) >>> 0;
-                  const uU = yU().subarray(aU + pU, aU + tU);
-                  pU += kU.encodeInto(UU, uU).written, aU = FU(aU, tU, pU, 1) >>> 0
+                if (Ys !== fs) {
+                  0 !== Ys && (ss = ss.slice(Ys)), Bs = xs(Bs, fs, fs = Ys + 3 * ss.length, 1) >>> 0;
+                  const ds = cs().subarray(Bs + Ys, Bs + fs);
+                  Ys += as.encodeInto(ss, ds).written, Bs = xs(Bs, fs, Ys, 1) >>> 0
                 }
-                return RU = pU, aU
-              }(tU, XU.hOFs, XU.khGc),
-              pU = RU;
-            sU().setInt32(UU + 4, pU, !0), sU().setInt32(UU + 0, gU, !0)
+                return Is = Ys, Bs
+              }(fs, ms.bDHT, ms.iIkv),
+              Ys = Is;
+            es().setInt32(ss + 4, Ys, !0), es().setInt32(ss + 0, Gs, !0)
           },
-          NaO6: function(UU, uU) {
-            throw new Error(GU(UU, uU))
+          xiuB: function(ss, ds) {
+            throw new Error(Rs(ss, ds))
           },
-          sL62: function(UU, uU) {
-            return cU(UU).charCodeAt(uU >>> 0)
+          bYNU: function(ss, ds) {
+            return Hs(ss).charCodeAt(ds >>> 0)
           },
-          SrlU: function(UU, uU) {
-            console.error(GU(UU, uU))
+          xF4B: function(ss, ds) {
+            console.error(Rs(ss, ds))
           },
-          GOGt: function(UU) {
-            return cU(UU).length
+          Wxpt: function(ss) {
+            return Hs(ss).length
           },
-          Ob5g: function(UU, uU) {
-            return qU(GU(UU, uU))
+          OVgi: function(ss, ds) {
+            return Os(Rs(ss, ds))
           },
-          d4Mj: function(UU) {
-            jU(UU)
+          rPTt: function(ss) {
+            Zs(ss)
           }
         }
       }
     }
-    Symbol.dispose && (aU.prototype[Symbol.dispose] = aU.prototype.free);
-    const bU = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (Bs.prototype[Symbol.dispose] = Bs.prototype.free);
+    const is = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((UU => XU.FDGy(UU, 1)));
+    } : new FinalizationRegistry((ss => ms.FQsY(ss, 1)));
 
-    function qU(UU) {
-      JU === zU.length && zU.push(zU.length + 1);
-      const uU = JU;
-      return JU = zU[uU], zU[uU] = UU, uU
+    function Os(ss) {
+      Us === vs.length && vs.push(vs.length + 1);
+      const ds = Us;
+      return Us = vs[ds], vs[ds] = ss, ds
     }
 
-    function CU(UU, uU) {
-      UU >>>= 0;
-      const FU = sU(),
-        tU = [];
-      for (let aU = UU; aU < UU + 4 * uU; aU += 4) tU.push(jU(FU.getUint32(aU, !0)));
-      return tU
+    function ps(ss, ds) {
+      ss >>>= 0;
+      const xs = es(),
+        fs = [];
+      for (let Bs = ss; Bs < ss + 4 * ds; Bs += 4) fs.push(Zs(xs.getUint32(Bs, !0)));
+      return fs
     }
 
-    function vU(UU, uU) {
-      return UU >>>= 0, yU().subarray(UU / 1, UU / 1 + uU)
+    function us(ss, ds) {
+      return ss >>>= 0, cs().subarray(ss / 1, ss / 1 + ds)
     }
-    let iU = null;
+    let gs = null;
 
-    function sU() {
-      return null !== iU && iU.buffer === XU.memory.buffer || (iU = new DataView(XU.memory.buffer)), iU
+    function es() {
+      return null !== gs && gs.buffer === ms.memory.buffer || (gs = new DataView(ms.memory.buffer)), gs
     }
 
-    function GU(UU, uU) {
-      return function(UU, uU) {
-        IU += uU, IU >= rU && (QU = new TextDecoder("utf-8", {
+    function Rs(ss, ds) {
+      return function(ss, ds) {
+        zs += ds, zs >= As && (Cs = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), QU.decode(), IU = uU);
-        return QU.decode(yU().subarray(UU, UU + uU))
-      }(UU >>> 0, uU)
+        }), Cs.decode(), zs = ds);
+        return Cs.decode(cs().subarray(ss, ss + ds))
+      }(ss >>> 0, ds)
     }
-    let PU = null;
-    let hU = null;
-    let EU = null;
+    let Ss = null;
+    let bs = null;
+    let Ws = null;
 
-    function yU() {
-      return null !== EU && 0 !== EU.byteLength || (EU = new Uint8Array(XU.memory.buffer)), EU
-    }
-
-    function cU(UU) {
-      return zU[UU]
-    }
-    let zU = new Array(1024).fill(void 0);
-    zU.push(void 0, null, !0, !1);
-    let JU = zU.length;
-
-    function SU(UU, uU) {
-      const FU = uU(4 * UU.length, 4) >>> 0;
-      return (null !== hU && 0 !== hU.byteLength || (hU = new Uint32Array(XU.memory.buffer)), hU).set(UU, FU / 4), RU = UU.length, FU
+    function cs() {
+      return null !== Ws && 0 !== Ws.byteLength || (Ws = new Uint8Array(ms.memory.buffer)), Ws
     }
 
-    function ZU(UU, uU) {
-      const FU = uU(4 * UU.length, 4) >>> 0,
-        tU = sU();
-      for (let aU = 0; aU < UU.length; aU++) tU.setUint32(FU + 4 * aU, qU(UU[aU]), !0);
-      return RU = UU.length, FU
+    function Hs(ss) {
+      return vs[ss]
+    }
+    let vs = new Array(1024).fill(void 0);
+    vs.push(void 0, null, !0, !1);
+    let Us = vs.length;
+
+    function Ts(ss, ds) {
+      const xs = ds(4 * ss.length, 4) >>> 0;
+      return (null !== bs && 0 !== bs.byteLength || (bs = new Uint32Array(ms.memory.buffer)), bs).set(ss, xs / 4), Is = ss.length, xs
     }
 
-    function jU(UU) {
-      const uU = cU(UU);
-      return function(UU) {
-        UU < 1028 || (zU[UU] = JU, JU = UU)
-      }(UU), uU
+    function ys(ss, ds) {
+      const xs = ds(4 * ss.length, 4) >>> 0,
+        fs = es();
+      for (let Bs = 0; Bs < ss.length; Bs++) fs.setUint32(xs + 4 * Bs, Os(ss[Bs]), !0);
+      return Is = ss.length, xs
     }
-    let QU = new TextDecoder("utf-8", {
+
+    function Zs(ss) {
+      const ds = Hs(ss);
+      return function(ss) {
+        ss < 1028 || (vs[ss] = Us, Us = ss)
+      }(ss), ds
+    }
+    let Cs = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    QU.decode();
-    const rU = 2146435072;
-    let IU = 0;
-    const kU = new TextEncoder;
-    "encodeInto" in kU || (kU.encodeInto = function(UU, uU) {
-      const FU = kU.encode(UU);
-      return uU.set(FU), {
-        read: UU.length,
-        written: FU.length
+    Cs.decode();
+    const As = 2146435072;
+    let zs = 0;
+    const as = new TextEncoder;
+    "encodeInto" in as || (as.encodeInto = function(ss, ds) {
+      const xs = as.encode(ss);
+      return ds.set(xs), {
+        read: ss.length,
+        written: xs.length
       }
     });
-    let BU, MU, XU, RU = 0;
+    let ls, os, ms, Is = 0;
 
-    function fU(UU, uU) {
-      return MU = UU, XU = UU.exports, BU = uU, iU = null, PU = null, hU = null, EU = null, XU.YXCt(), XU
+    function Qs(ss, ds) {
+      return os = ss, ms = ss.exports, ls = ds, gs = null, Ss = null, bs = null, Ws = null, ms.A53y(), ms
     }
 
-    function lU(UU) {
-      if (void 0 !== XU) return XU;
-      void 0 !== UU && (Object.getPrototypeOf(UU) === Object.prototype ? ({
-        module: UU
-      } = UU) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const uU = eU();
-      UU instanceof WebAssembly.Module || (UU = new WebAssembly.Module(UU));
-      return fU(new WebAssembly.Instance(UU, uU), UU)
+    function ks(ss) {
+      if (void 0 !== ms) return ms;
+      void 0 !== ss && (Object.getPrototypeOf(ss) === Object.prototype ? ({
+        module: ss
+      } = ss) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const ds = Fs();
+      ss instanceof WebAssembly.Module || (ss = new WebAssembly.Module(ss));
+      return Qs(new WebAssembly.Instance(ss, ds), ss)
     }
-    async function OU(UU) {
-      if (void 0 !== XU) return XU;
-      void 0 !== UU && (Object.getPrototypeOf(UU) === Object.prototype ? ({
-        module_or_path: UU
-      } = UU) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const uU = eU();
-      ("string" === typeof UU || "function" === typeof Request && UU instanceof Request || "function" === typeof URL && UU instanceof URL) && (UU = fetch(UU));
+    async function Ps(ss) {
+      if (void 0 !== ms) return ms;
+      void 0 !== ss && (Object.getPrototypeOf(ss) === Object.prototype ? ({
+        module_or_path: ss
+      } = ss) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const ds = Fs();
+      ("string" === typeof ss || "function" === typeof Request && ss instanceof Request || "function" === typeof URL && ss instanceof URL) && (ss = fetch(ss));
       const {
-        instance: FU,
-        module: tU
-      } = await async function(UU, uU) {
-        if ("function" === typeof Response && UU instanceof Response) {
-          if (!UU.ok) throw new Error(`failed to fetch Wasm: ${UU.status} ${UU.statusText} fetching '${UU.url}'`);
+        instance: xs,
+        module: fs
+      } = await async function(ss, ds) {
+        if ("function" === typeof Response && ss instanceof Response) {
+          if (!ss.ok) throw new Error(`failed to fetch Wasm: ${ss.status} ${ss.statusText} fetching '${ss.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(UU, uU)
-          } catch (FU) {
-            if (! function(UU) {
-                switch (UU) {
+            return await WebAssembly.instantiateStreaming(ss, ds)
+          } catch (xs) {
+            if (! function(ss) {
+                switch (ss) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(UU.type) || "application/wasm" === UU.headers.get("Content-Type")) throw FU;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", FU)
+              }(ss.type) || "application/wasm" === ss.headers.get("Content-Type")) throw xs;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", xs)
           }
-          const tU = await UU.arrayBuffer();
-          return await WebAssembly.instantiate(tU, uU)
+          const fs = await ss.arrayBuffer();
+          return await WebAssembly.instantiate(fs, ds)
         } {
-          const FU = await WebAssembly.instantiate(UU, uU);
-          return FU instanceof WebAssembly.Instance ? {
-            instance: FU,
-            module: UU
-          } : FU
+          const xs = await WebAssembly.instantiate(ss, ds);
+          return xs instanceof WebAssembly.Instance ? {
+            instance: xs,
+            module: ss
+          } : xs
         }
-      }(await UU, uU);
-      return fU(FU, tU)
+      }(await ss, ds);
+      return Qs(xs, fs)
     }
-    var TU = FU(2869),
-      HU = FU(8294);
-    class mU extends Error {
+    var ns = xs(2827),
+      Ms = xs(8398);
+    class ts extends Error {
       stage;
-      constructor(UU, uU) {
-        super((0, TU.E)(UU, uU), {
-          cause: uU
-        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = UU
+      constructor(ss, ds) {
+        super((0, ns.F)(ss, ds), {
+          cause: ds
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = ss
       }
     }
-    let wU = null,
-      YU = null;
+    let hs = null,
+      Ds = null;
 
-    function VU() {
-      return wU ? Promise.resolve(wU) : (YU || (YU = async function() {
-        let UU;
+    function sj() {
+      return hs ? Promise.resolve(hs) : (Ds || (Ds = async function() {
+        let ss;
         try {
-          UU = await (0, TU.H)(new FU.U(FU(8299)), (0, HU.d)("bloxd_wasm_shader_pack"))
-        } catch (uU) {
-          throw new mU((0, TU.L)(uU), uU)
+          ss = await (0, ns.J)(new xs.U(xs(8404)), (0, Ms.e)("bloxd_wasm_shader_pack"))
+        } catch (ds) {
+          throw new ts((0, ns.N)(ds), ds)
         }
         try {
-          await OU({
-            module_or_path: UU
+          await Ps({
+            module_or_path: ss
           })
-        } catch (uU) {
-          throw new mU("instantiate", uU)
+        } catch (ds) {
+          throw new ts("instantiate", ds)
         }
-        return wU = tU, wU
-      }(), YU.then(void 0, (() => {
-        YU = null
-      }))), YU)
+        return hs = fs, hs
+      }(), Ds.then(void 0, (() => {
+        Ds = null
+      }))), Ds)
     }
-    var DU = FU(8308);
+    var jj = xs(8408);
 
-    function Uu(UU) {
-      let [uU, FU, tU, aU] = UU;
-      const gU = {
-        file: uU,
-        line: FU,
-        message: tU
+    function dj(ss) {
+      let [ds, xs, fs, Bs] = ss;
+      const Gs = {
+        file: ds,
+        line: xs,
+        message: fs
       };
-      return aU && (gU.variants = aU.map(DU.m)), gU
+      return Bs && (Gs.variants = Bs.map(jj.o)), Gs
     }
 
-    function uu(UU) {
-      return JSON.parse(UU).map(Uu)
+    function xj(ss) {
+      return JSON.parse(ss).map(dj)
     }
 
-    function Fu(UU, uU) {
-      if (!Number.isInteger(UU) || UU < 0 || UU > 4294967295) throw new Error(`${uU} ${UU} is not a whole number from 0 to 4294967295`);
-      return UU
+    function fj(ss, ds) {
+      if (!Number.isInteger(ss) || ss < 0 || ss > 4294967295) throw new Error(`${ds} ${ss} is not a whole number from 0 to 4294967295`);
+      return ss
     }
 
-    function tu(UU) {
-      return [UU.named.map((UU => UU.name)), Uint32Array.from(UU.named, (UU => Fu(UU.id, "Texture ID")))]
+    function Jj(ss) {
+      return [ss.named.map((ss => ss.name)), Uint32Array.from(ss.named, (ss => fj(ss.id, "Texture ID")))]
     }
-    const au = new WeakMap;
-    const gu = new WeakMap,
-      pu = new WeakSet;
+    const Bj = new WeakMap;
+    const Gj = new WeakMap,
+      Yj = new WeakSet;
 
-    function nu(UU, uU) {
-      if (pu.has(UU)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+    function Xj(ss, ds) {
+      if (Yj.has(ss)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
       try {
-        return uU()
-      } catch (FU) {
-        throw FU instanceof WebAssembly.RuntimeError && pu.add(UU), FU
+        return ds()
+      } catch (xs) {
+        throw xs instanceof WebAssembly.RuntimeError && Yj.add(ss), xs
       }
     }
 
-    function Nu(UU) {
-      let uU = gu.get(UU);
-      if (!uU) {
-        let FU, tU;
-        uU = {
-          Jm: (uU, FU) => nu(UU, (() => function(UU, uU, FU) {
-            const tU = UU.Jm(uU.map((UU => UU.path)), uU.map((UU => UU.source)), ...tu(FU), FU.aliases.map((UU => UU.name)), FU.aliases.map((UU => UU.texture)), FU.aliases.map((UU => UU.kind)));
-            let aU = !1;
+    function rj(ss) {
+      let ds = Gj.get(ss);
+      if (!ds) {
+        let xs, fs;
+        ds = {
+          K4: (ds, xs) => Xj(ss, (() => function(ss, ds, xs) {
+            const fs = ss.K4(ds.map((ss => ss.path)), ds.map((ss => ss.source)), ...Jj(xs), xs.aliases.map((ss => ss.name)), xs.aliases.map((ss => ss.texture)), xs.aliases.map((ss => ss.kind)));
+            let Bs = !1;
             try {
-              const UU = tU.validationModuleCodes,
-                uU = Array.from(tU.validationModuleKeys, ((uU, FU) => ({
-                  key: (0, DU.m)(uU),
-                  code: UU[FU]
+              const ss = fs.validationModuleCodes,
+                ds = Array.from(fs.validationModuleKeys, ((ds, xs) => ({
+                  key: (0, jj.o)(ds),
+                  code: ss[xs]
                 }))),
-                FU = {
-                  errors: uu(tU.gpU),
-                  offInStrict: uu(tU.ppU),
-                  variants: (0, DU.g)(tU),
-                  validationModules: uU,
-                  features: tU.features
+                xs = {
+                  errors: xj(fs.gGs),
+                  offInStrict: xj(fs.eGs),
+                  warnings: xj(fs.RGs),
+                  variants: (0, jj.h)(fs),
+                  validationModules: ds,
+                  features: fs.features
                 };
-              return uU.forEach(((UU, uU) => {
-                au.set(UU, {
-                  pack: tU,
-                  index: uU
+              return ds.forEach(((ss, ds) => {
+                Bj.set(ss, {
+                  pack: fs,
+                  index: ds
                 })
-              })), aU = uU.length > 0, FU
+              })), Bs = ds.length > 0, xs
             } finally {
-              aU || tU.free()
+              Bs || fs.free()
             }
-          }(UU, uU, FU))),
-          mapValidationMessage: (uU, FU) => {
-            const tU = au.get(uU);
-            if (!tU) throw new Error("mapValidationMessage takes a validation module this compiler made");
-            return Uu(JSON.parse(nu(UU, (() => tU.pack.mapValidationMessage(tU.index, FU.lineNum, FU.linePos, FU.message, FU.type)))))
+          }(ss, ds, xs))),
+          mapValidationMessage: (ds, xs) => {
+            const fs = Bj.get(ds);
+            if (!fs) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return dj(JSON.parse(Xj(ss, (() => fs.pack.mapValidationMessage(fs.index, xs.lineNum, xs.linePos, xs.message, xs.type)))))
           },
-          UpU: uU => nu(UU, (() => function(UU, uU) {
-            const FU = new Int32Array(uU.length),
-              tU = [];
-            return uU.forEach(((UU, uU) => {
-              FU[uU] = UU.variants ? UU.variants.length : -1;
-              for (const FU of UU.variants ?? []) tU.push((0, DU.j)(FU))
-            })), uu(UU.UpU(uU.map((UU => UU.file)), Uint32Array.from(uU, (UU => Fu(UU.line, "Diagnostic line"))), uU.map((UU => UU.message)), FU, Uint8Array.from(tU)))
-          }(UU, uU))),
-          Rm: uU => nu(UU, (() => UU.Rm(...tu(uU)))),
+          FGs: ds => Xj(ss, (() => function(ss, ds) {
+            const xs = new Int32Array(ds.length),
+              fs = [];
+            return ds.forEach(((ss, ds) => {
+              xs[ds] = ss.variants ? ss.variants.length : -1;
+              for (const xs of ss.variants ?? []) fs.push((0, jj.l)(xs))
+            })), xj(ss.FGs(ds.map((ss => ss.file)), Uint32Array.from(ds, (ss => fj(ss.line, "Diagnostic line"))), ds.map((ss => ss.message)), xs, Uint8Array.from(fs)))
+          }(ss, ds))),
+          O4: ds => Xj(ss, (() => ss.O4(...Jj(ds)))),
           get SHADER_PACK_HEADER_VERSION() {
-            return FU ??= nu(UU, (() => UU.tpU())), FU
+            return xs ??= Xj(ss, (() => ss.pGs())), xs
           },
           get DEFAULT_SHADER_PACK_FILES() {
-            return tU ??= nu(UU, (() => {
-              const uU = UU.DgU();
-              return UU.VgU().map(((UU, FU) => ({
-                path: UU,
-                source: uU[FU]
+            return fs ??= Xj(ss, (() => {
+              const ds = ss.VGs();
+              return ss.LGs().map(((ss, xs) => ({
+                path: ss,
+                source: ds[xs]
               })))
-            })), tU
+            })), fs
           },
-          apU: uU => nu(UU, (() => UU.apU(uU))),
-          resolveHeader: uU => nu(UU, (() => UU.FpU((0, DU.j)(uU)))),
-          upU: () => nu(UU, (() => UU.upU()))
-        }, gu.set(UU, uU)
+          uGs: ds => Xj(ss, (() => ss.uGs(ds))),
+          resolveHeader: ds => Xj(ss, (() => ss.OGs((0, jj.l)(ds)))),
+          iGs: () => Xj(ss, (() => ss.iGs()))
+        }, Gj.set(ss, ds)
       }
-      return uU
+      return ds
     }
-    var du = FU(5218),
-      Au = FU(349),
-      ou = FU(4628);
-    const Wu = "bloxdShaderPackWasmFailureReported";
-    let Ku = null;
+    var Ej = xs(5106),
+      qj = xs(970),
+      Nj = xs(4532);
+    const Kj = "bloxdShaderPackWasmFailureReported";
+    let wj = null;
 
-    function xu() {
-      return Ku ??= async function() {
-        if ("undefined" === typeof WebAssembly) return Lu("unsupported", "This browser has no WebAssembly"), null;
-        const UU = (0, ou.loadShaderPackTextures)().then((() => !0), (UU => (console.error("Could not load the shader pack textures, so shader packs can't run", UU), !1)));
+    function Lj() {
+      return wj ??= async function() {
+        if ("undefined" === typeof WebAssembly) return Vj("unsupported", "This browser has no WebAssembly"), null;
+        const ss = (0, Nj.loadShaderPackTextures)().then((() => !0), (ss => (console.error("Could not load the shader pack textures, so shader packs can't run", ss), !1)));
         try {
-          await (0, Au.n)();
-          const uU = await async function() {
-            let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : VU;
-            return Nu(await UU())
+          await (0, qj.i)();
+          const ds = await async function() {
+            let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : sj;
+            return rj(await ss())
           }();
-          return await UU ? uU : null
-        } catch (uU) {
-          const UU = uU instanceof Error ? uU.message : String(uU);
-          return Lu(du.e[uU instanceof mU ? uU.stage : "instantiate"], UU), null
+          return await ss ? ds : null
+        } catch (ds) {
+          const ss = ds instanceof Error ? ds.message : String(ds);
+          return Vj(Ej.d[ds instanceof ts ? ds.stage : "instantiate"], ss), null
         }
-      }(), Ku
+      }(), wj
     }
 
-    function Lu(UU, uU) {
-      (0, du.g)(Wu, `Shader pack wasm ${UU}, so shader packs can't run: ${uU}`, uU, `shader_pack_${UU}`)
+    function Vj(ss, ds) {
+      (0, Ej.i)(Kj, `Shader pack wasm ${ss}, so shader packs can't run: ${ds}`, ds, `shader_pack_${ss}`)
     }
   },
-  8299: (UU, uU, FU) => {
-    UU.exports = FU.p + "static/media/bloxd_wasm_shader_pack_bg.1553bef81efe83a71888.wasm"
+  8404: (ss, ds, xs) => {
+    ss.exports = xs.p + "static/media/bloxd_wasm_shader_pack_bg.a4bb1123802d42416faa.wasm"
   },
-  8294: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => pU
+  8398: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ys
     });
-    var tU = FU(2869);
-    const aU = {
-      bloxd_wasm: () => "9fecae377af2c2b8633e8da43c7cf23864faf9144a29442a83a71435f38b5ec7",
-      bloxd_wasm_client: () => "d499112d90ed84fe9ca31558fd368ab0c7a6db0a50b2ec8c42ebc0b47fc2b512",
-      bloxd_wasm_workers: () => "72570fd2798d13a91095acfb4709f2f2c6f799d9022c03bed64568f6b3fc790e",
-      bloxd_wasm_models: () => "c2f082b9c25f05b4eba8e92cb8f88b6c859167c98417fc24f960af4e259ed462",
-      bloxd_wasm_webgpu: () => "874e60c70299c4fd0f19ab3440b75ef1e80fd97bbaa15c05d17051c6bde8a31e",
-      bloxd_wasm_webgl: () => "d59b89598f16915d694e78b995bb039434eefaa93893a69e363370bd33d30209",
-      bloxd_wasm_webgl1: () => "1cc4d61233b0407afbaaba33b754233f1f62aaaac3e6731798585c8b0f79e5e8",
-      bloxd_wasm_replay: () => "9e780261a5bfd1cf5128ba1bcb96a72ba0b49dc0b5baaa0a54a67a79ac12a3a0",
-      bloxd_wasm_recorder: () => "03517a2cad7d090f8fa8a968f9d5a3bce84d4d6496c0f3dc2eee842a06edb6f2",
-      bloxd_wasm_anim: () => "741ebf25a7744fc5790c868eb1d1dca22619b6e52457524b5a4c91f02ed8d5e2",
-      bloxd_wasm_textures: () => "cf48663e5ea58ccd58550c5e0c7264358b59c2a1c7adfdde29a871a1d902b12b",
-      bloxd_wasm_shader_pack: () => "f80dfa56e18e6ed99dc2f27c8718ca4ad66cae91745b97f195c20311b5df41f9"
+    var fs = xs(2827);
+    const Bs = {
+      bloxd_wasm: () => "ff72ae8fd1cdcbd2caa05730b198e19344a4ac5b403382854b9fcf4f68e261a5",
+      bloxd_wasm_client: () => "ac52b13f2fb6055206a9d56eb54952af3041e2805329942c191a711269de27f5",
+      bloxd_wasm_workers: () => "1e74df8dea6509313528a81d6a757506c70d0abd45d53797750eb559c31c2803",
+      bloxd_wasm_models: () => "1cdcc314fea3b6104c4ef5264af3fc3a21a5b5c5f35cd147873ba1550ed8a3dd",
+      bloxd_wasm_webgpu: () => "de9c75def627ed138988b58de7c312b638f1ea6ec4812188e0443c82281165f8",
+      bloxd_wasm_webgl: () => "efce9d57f44617c128ac8becc309142e54d9cb2d460af74bc44371480634e96e",
+      bloxd_wasm_webgl1: () => "ecc4a601de096b3a038a3f7359292189e4d2ee754515119c1b703456d571f8a5",
+      bloxd_wasm_replay: () => "7fc32b1d4c73ae7da459e2229f1d6324be2a87787c1ee91e8c1783a65875d8d1",
+      bloxd_wasm_recorder: () => "148bb19f93a5fd912406914ada6a1ef13262e112d5a8df06c9a3162cd58fb532",
+      bloxd_wasm_anim: () => "a7b107aaf66717ab626eda1d76675aa23030ddaf6d0a9cde996214acb7f71dfc",
+      bloxd_wasm_textures: () => "c4c22644338e6929e5a9205332c582ea6d4cdd87aa0044a1d274a403faf71155",
+      bloxd_wasm_shader_pack: () => "70785df9ca362f41f9482f5074b91531bca91fb34bc7bbfed56ae27698a71e76"
     };
-    var gU = FU(6279);
+    var Gs = xs(6460);
 
-    function pU(UU) {
-      const uU = Object.prototype.hasOwnProperty.call(aU, UU) ? aU[UU]() : void 0;
-      if (void 0 !== uU) return {
-        sha256: uU,
-        onMismatch: gU.x
+    function Ys(ss) {
+      const ds = Object.prototype.hasOwnProperty.call(Bs, ss) ? Bs[ss]() : void 0;
+      if (void 0 !== ds) return {
+        sha256: ds,
+        onMismatch: Gs.w
       };
-      throw new tU.i(`${UU} has no release digest, so this build refuses it`)
+      throw new fs.h(`${ss} has no release digest, so this build refuses it`)
     }
   },
-  8308: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => yU,
-      g: () => cU,
-      j: () => PU,
-      m: () => GU
+  8408: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => cs,
+      h: () => Hs,
+      l: () => Ss,
+      o: () => Rs
     });
-    var tU = FU(8310);
-    const aU = 8,
-      gU = 3,
-      pU = 1,
-      nU = 2,
-      NU = 4,
-      dU = 8,
-      AU = 16,
-      oU = 32,
-      WU = 64,
-      KU = 128,
-      xU = 256,
-      LU = 512,
-      eU = 1024,
-      bU = 2048,
-      qU = 16384,
-      CU = 32768,
-      vU = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", tU.j, tU.i];
+    var fs = xs(8411);
+    const Bs = 8,
+      Gs = 3,
+      Ys = 1,
+      Xs = 2,
+      rs = 4,
+      Es = 8,
+      qs = 16,
+      Ns = 32,
+      Ks = 64,
+      ws = 128,
+      Ls = 256,
+      Vs = 512,
+      Fs = 1024,
+      is = 2048,
+      Os = 16384,
+      ps = 32768,
+      us = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", fs.k, fs.i];
 
-    function iU(UU) {
-      if (!UU) return 0;
-      const uU = vU.indexOf(UU);
-      if (uU <= 0) throw new Error(`"${UU}" is not a shader pack hook function`);
-      return uU
+    function gs(ss) {
+      if (!ss) return 0;
+      const ds = us.indexOf(ss);
+      if (ds <= 0) throw new Error(`"${ss}" is not a shader pack hook function`);
+      return ds
     }
 
-    function sU(UU) {
-      if (0 === UU) return null;
-      const uU = vU[UU];
-      if (void 0 === uU) throw new Error(`${UU} is not a shader pack hook function id`);
-      return uU
+    function es(ss) {
+      if (0 === ss) return null;
+      const ds = us[ss];
+      if (void 0 === ds) throw new Error(`${ss} is not a shader pack hook function id`);
+      return ds
     }
 
-    function GU(UU) {
-      const uU = tU.e.length;
+    function Rs(ss) {
+      const ds = fs.e.length;
       return {
-        strict: UU >= uU,
-        program: tU.e[UU % uU]
+        strict: ss >= ds,
+        program: fs.e[ss % ds]
       }
     }
 
-    function PU(UU) {
-      return Number(UU.strict) * tU.e.length + tU.e.indexOf(UU.program)
+    function Ss(ss) {
+      return Number(ss.strict) * fs.e.length + fs.e.indexOf(ss.program)
     }
 
-    function hU(UU) {
-      return "" === UU ? [] : UU.split(" ")
+    function bs(ss) {
+      return "" === ss ? [] : ss.split(" ")
     }
 
-    function EU(UU) {
-      if (null === UU) return 0;
-      if (UU === tU.j) return xU;
-      if (UU === tU.i) return LU;
-      throw new Error(`"${UU}" is not what bloxdSky calls`)
+    function Ws(ss) {
+      if (null === ss) return 0;
+      if (ss === fs.k) return Ls;
+      if (ss === fs.i) return Vs;
+      throw new Error(`"${ss}" is not what bloxdSky calls`)
     }
 
-    function yU(UU) {
-      const uU = {
-        variantFlags: new Uint16Array(aU),
-        hooks: new Uint8Array(aU * gU),
-        moduleCodes: Array(aU).fill(""),
-        reads: Array(2 * aU).fill("")
+    function cs(ss) {
+      const ds = {
+        variantFlags: new Uint16Array(Bs),
+        hooks: new Uint8Array(Bs * Gs),
+        moduleCodes: Array(Bs).fill(""),
+        reads: Array(2 * Bs).fill("")
       };
-      for (const FU of UU) {
-        const UU = PU(FU.key),
-          tU = (UU, uU) => null === FU.hooks.surface || FU.reads.fragment.includes(UU) ? 0 : uU;
-        uU.variantFlags[UU] = (FU.sceneDepth ? pU : 0) | (FU.movesVertices ? nU : 0) | (FU.sunShadow ? NU : 0) | (FU.airShadow ? dU : 0) | (FU.discards ? AU : 0) | tU("localPosition", oU) | tU("enchantSpeed", WU) | tU("enchantTier", KU) | EU(FU.sky) | (FU.noise ? eU : 0) | (FU.stars ? bU : 0) | (FU.texel ? qU : 0) | (FU.skyCells ? CU : 0), uU.hooks[UU * gU] = iU(FU.hooks.vertex), uU.hooks[UU * gU + 1] = iU(FU.hooks.surface), uU.hooks[UU * gU + 2] = iU(FU.hooks.light), uU.moduleCodes[UU] = FU.moduleCode, uU.reads[2 * UU] = FU.reads.vertex.join(" "), uU.reads[2 * UU + 1] = FU.reads.fragment.join(" ")
+      for (const xs of ss) {
+        const ss = Ss(xs.key),
+          fs = (ss, ds) => null === xs.hooks.surface || xs.reads.fragment.includes(ss) ? 0 : ds;
+        ds.variantFlags[ss] = (xs.sceneDepth ? Ys : 0) | (xs.movesVertices ? Xs : 0) | (xs.sunShadow ? rs : 0) | (xs.airShadow ? Es : 0) | (xs.discards ? qs : 0) | fs("localPosition", Ns) | fs("enchantSpeed", Ks) | fs("enchantTier", ws) | Ws(xs.sky) | (xs.noise ? Fs : 0) | (xs.stars ? is : 0) | (xs.texel ? Os : 0) | (xs.skyCells ? ps : 0), ds.hooks[ss * Gs] = gs(xs.hooks.vertex), ds.hooks[ss * Gs + 1] = gs(xs.hooks.surface), ds.hooks[ss * Gs + 2] = gs(xs.hooks.light), ds.moduleCodes[ss] = xs.moduleCode, ds.reads[2 * ss] = xs.reads.vertex.join(" "), ds.reads[2 * ss + 1] = xs.reads.fragment.join(" ")
       }
-      return uU
+      if (ss.some((ss => void 0 !== ss.retryModuleCode))) {
+        const xs = Array(Bs).fill("");
+        for (const ds of ss) xs[Ss(ds.key)] = ds.retryModuleCode ?? "";
+        ds.moduleCodes.push(...xs)
+      }
+      return ds
     }
 
-    function cU(UU) {
+    function Hs(ss) {
       const {
-        hooks: uU,
-        moduleCodes: FU,
-        reads: aU
-      } = UU;
-      return Array.from(UU.variantFlags, ((UU, oU) => {
-        const WU = oU * gU;
+        hooks: ds,
+        moduleCodes: xs,
+        reads: Ns
+      } = ss;
+      return Array.from(ss.variantFlags, ((ss, Ks) => {
+        const ws = Ks * Gs,
+          us = xs[Bs + Ks];
         return {
-          key: GU(oU),
+          key: Rs(Ks),
           hooks: {
-            vertex: sU(uU[WU]),
-            surface: sU(uU[WU + 1]),
-            light: sU(uU[WU + 2])
+            vertex: es(ds[ws]),
+            surface: es(ds[ws + 1]),
+            light: es(ds[ws + 2])
           },
-          moduleCode: FU[oU],
-          sceneDepth: 0 !== (UU & pU),
-          sunShadow: 0 !== (UU & NU),
-          airShadow: 0 !== (UU & dU),
-          movesVertices: 0 !== (UU & nU),
-          discards: 0 !== (UU & AU),
-          sky: 0 !== (UU & xU) ? tU.j : 0 !== (UU & LU) ? tU.i : null,
-          noise: 0 !== (UU & eU),
-          stars: 0 !== (UU & bU),
-          texel: 0 !== (UU & qU),
-          skyCells: 0 !== (UU & CU),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(FU[oU]),
+          moduleCode: xs[Ks],
+          sceneDepth: 0 !== (ss & Ys),
+          sunShadow: 0 !== (ss & rs),
+          airShadow: 0 !== (ss & Es),
+          movesVertices: 0 !== (ss & Xs),
+          discards: 0 !== (ss & qs),
+          sky: 0 !== (ss & Ls) ? fs.k : 0 !== (ss & Vs) ? fs.i : null,
+          noise: 0 !== (ss & Fs),
+          stars: 0 !== (ss & is),
+          texel: 0 !== (ss & Os),
+          skyCells: 0 !== (ss & ps),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(xs[Ks]),
           reads: {
-            vertex: hU(aU[2 * oU]),
-            fragment: hU(aU[2 * oU + 1])
-          }
+            vertex: bs(Ns[2 * Ks]),
+            fragment: bs(Ns[2 * Ks + 1])
+          },
+          ...us ? {
+            retryModuleCode: us
+          } : {}
         }
       }))
     }
   },
-  8310: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => tU,
-      f: () => gU,
-      i: () => pU,
-      j: () => aU,
-      n: () => dU,
-      q: () => AU,
-      t: () => nU,
-      w: () => NU
+  8411: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs,
+      h: () => Gs,
+      i: () => Ys,
+      k: () => Bs,
+      n: () => Es,
+      q: () => qs,
+      u: () => Xs,
+      x: () => rs
     });
-    const tU = ["terrain", "liquid", "model", "sky"],
-      aU = "bloxdSkyLight",
-      gU = "bloxdSky",
-      pU = "bloxdDefaultSkyLight";
+    const fs = ["terrain", "liquid", "model", "sky"],
+      Bs = "bloxdSkyLight",
+      Gs = "bloxdSky",
+      Ys = "bloxdDefaultSkyLight";
 
-    function nU() {
-      const UU = [];
-      for (const uU of [!1, !0])
-        for (const FU of tU) UU.push({
-          strict: uU,
-          program: FU
+    function Xs() {
+      const ss = [];
+      for (const ds of [!1, !0])
+        for (const xs of fs) ss.push({
+          strict: ds,
+          program: xs
         });
-      return UU
+      return ss
     }
 
-    function NU(UU) {
-      return `${UU.strict?"strict":"allow"}.${UU.program}`
+    function rs(ss) {
+      return `${ss.strict?"strict":"allow"}.${ss.program}`
     }
 
-    function dU(UU) {
-      return !UU.hooks.vertex && !UU.hooks.surface && !UU.hooks.light
+    function Es(ss) {
+      return !ss.hooks.vertex && !ss.hooks.surface && !ss.hooks.light
     }
 
-    function AU(UU, uU) {
-      return "off" !== uU && (null === UU || UU.some((UU => UU.key.strict === ("strict" === uU) && !dU(UU))))
+    function qs(ss, ds) {
+      return "off" !== ds && (null === ss || ss.some((ss => ss.key.strict === ("strict" === ds) && !Es(ss))))
     }
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

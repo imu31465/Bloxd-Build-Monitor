@@ -638,6 +638,21 @@
   z-index: 6
 }
 
+@media(orientation:portrait)and (max-width:600px) {
+  .MapVoteOverlay.Touch {
+    align-items: flex-start;
+    padding-inline: 4px;
+    z-index: 7
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MapVoteOverlay.Touch {
+    padding-inline: max(4px, env(safe-area-inset-left)) max(4px, env(safe-area-inset-right));
+    z-index: 7
+  }
+}
+
 .MapVoteStrip {
   --vote-width: min(72vw, max(280cqh, 40rem));
   background: rgba(38, 52, 93, .85);
@@ -791,21 +806,115 @@
   padding: .15em .4em .25em
 }
 
-@media(orientation:landscape)and (max-height:500px) {
+@media(orientation:portrait)and (max-width:600px) {
   .MapVoteStrip.Touch {
-    --vote-width: min(48rem, 38vw)
+    --vote-width: 100cqw;
+    font-size: clamp(12px, var(--vote-width)/26, 16px)
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: minmax(0, 1fr) auto auto
   }
 
   .MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
-    aspect-ratio: 7/2
+    align-self: stretch;
+    grid-column: 1/-1
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo {
+    display: contents
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo .MapVoteCardName {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    display: -webkit-box;
+    grid-column: 1/-1;
+    line-height: 1.2;
+    padding: .2em .4em 0;
+    white-space: normal
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo .MapVoteCardVotes {
+    grid-area: 3/2;
+    padding: 0 .4em .2em
   }
 
   .MapVoteStrip.Touch .MapVoteCard .MapVoteCardBar {
-    margin-bottom: .4em
+    align-self: center;
+    grid-area: 3/1;
+    margin: 0 0 .2em .4em
   }
 
   .MapVoteStrip.Touch .MapVoteCard .MapVoteCardFooter {
     display: none
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
+    aspect-ratio: 1
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MapVoteStrip.Touch {
+    --vote-width: 100cqw;
+    display: flex;
+    flex-direction: column;
+    font-size: clamp(11px, var(--vote-width)/40, 16px);
+    height: 100cqh;
+    min-height: min-content
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: minmax(0, 1fr) auto auto
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
+    align-self: stretch;
+    grid-column: 1/-1
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo {
+    display: contents
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo .MapVoteCardName {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    display: -webkit-box;
+    grid-column: 1/-1;
+    line-height: 1.2;
+    padding: .2em .4em 0;
+    white-space: normal
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardInfo .MapVoteCardVotes {
+    grid-area: 3/2;
+    padding: 0 .4em .2em
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardBar {
+    align-self: center;
+    grid-area: 3/1;
+    margin: 0 0 .2em .4em
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardFooter {
+    display: none
+  }
+
+  .MapVoteStrip.Touch .MapVoteCards {
+    flex: 1 1;
+    grid-template-rows: minmax(min-content, 1fr)
+  }
+
+  .MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
+    aspect-ratio: auto;
+    contain: size
   }
 
   .MapVoteStrip.Touch .MapVoteCards .ShopHyperOffer {
@@ -1171,12 +1280,6 @@
 
 .LobbyStatusContainer .LobbyStatus .LobbyStatusRow .BedwarsLobbyTeams .LobbyPad.BedwarsLobbyPad.Full:not(.Mine) {
   opacity: .55
-}
-
-@media(orientation:landscape)and (max-height:500px) {
-  .MapVoteStrip.BedwarsVoteStrip.Touch {
-    --vote-width: min(48rem, 42vw)
-  }
 }
 
 .MapVoteStrip.BedwarsVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardMutation {

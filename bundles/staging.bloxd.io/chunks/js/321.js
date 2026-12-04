@@ -1,174 +1,174 @@
 export const id = 321;
 export const ids = [321];
 export const modules = {
-  44027: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => WU
+  43974: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ks
     });
-    var tU = FU(43768),
-      aU = FU(43775),
-      gU = FU(40401),
-      pU = FU(40516),
-      nU = FU(43979),
-      NU = FU(43897),
-      dU = FU(40440),
-      AU = FU(43961),
-      oU = FU(43795);
-    let WU = (() => {
-      var UU, uU;
-      let FU, WU, KU, xU, LU, eU, bU, qU, CU, vU, iU, sU, GU, PU = nU.b,
-        hU = [],
-        EU = [],
-        yU = [],
-        cU = [],
-        zU = [],
-        JU = [],
-        SU = [],
-        ZU = [],
-        jU = [],
-        QU = [],
-        rU = [],
-        IU = [],
-        kU = [],
-        BU = [],
-        MU = [],
-        XU = [],
-        RU = [],
-        fU = [],
-        lU = [],
-        OU = [],
-        TU = [];
-      return UU = class extends PU {
+    var fs = xs(43720),
+      Bs = xs(43723),
+      Gs = xs(40273),
+      Ys = xs(40390),
+      Xs = xs(43930),
+      rs = xs(43853),
+      Es = xs(40317),
+      qs = xs(43916),
+      Ns = xs(43740);
+    let Ks = (() => {
+      var ss, ds;
+      let xs, Ks, ws, Ls, Vs, Fs, is, Os, ps, us, gs, es, Rs, Ss = Xs.e,
+        bs = [],
+        Ws = [],
+        cs = [],
+        Hs = [],
+        vs = [],
+        Us = [],
+        Ts = [],
+        ys = [],
+        Zs = [],
+        Cs = [],
+        As = [],
+        zs = [],
+        as = [],
+        ls = [],
+        os = [],
+        ms = [],
+        Is = [],
+        Qs = [],
+        ks = [],
+        Ps = [],
+        ns = [];
+      return ss = class extends Ss {
         get range() {
           return this._range
         }
-        set range(UU) {
-          this._range = UU, this._inverseSquaredRange = 1 / (this.range * this.range)
+        set range(ss) {
+          this._range = ss, this._inverseSquaredRange = 1 / (this.range * this.range)
         }
         get intensityMode() {
           return this._intensityMode
         }
-        set intensityMode(UU) {
-          this._intensityMode = UU, this._computePhotometricScale()
+        set intensityMode(ss) {
+          this._intensityMode = ss, this._computePhotometricScale()
         }
         get radius() {
           return this._radius
         }
-        set radius(UU) {
-          this._radius = UU, this._computePhotometricScale()
+        set radius(ss) {
+          this._radius = ss, this._computePhotometricScale()
         }
         get renderPriority() {
-          return (0, tU.c)(this, uU, "f")
+          return (0, fs.b)(this, ds, "f")
         }
-        set renderPriority(UU) {
-          (0, tU.g)(this, uU, UU, "f")
+        set renderPriority(ss) {
+          (0, fs.d)(this, ds, ss, "f")
         }
         get shadowEnabled() {
           return this._shadowEnabled
         }
-        set shadowEnabled(UU) {
-          this._shadowEnabled !== UU && (this._shadowEnabled = UU, this._markMeshesAsLightDirty())
+        set shadowEnabled(ss) {
+          this._shadowEnabled !== ss && (this._shadowEnabled = ss, this._markMeshesAsLightDirty())
         }
         get includedOnlyMeshes() {
           return this._includedOnlyMeshes
         }
-        set includedOnlyMeshes(UU) {
-          this._includedOnlyMeshes = UU, this._hookArrayForIncludedOnly(UU)
+        set includedOnlyMeshes(ss) {
+          this._includedOnlyMeshes = ss, this._hookArrayForIncludedOnly(ss)
         }
         get excludedMeshes() {
           return this._excludedMeshes
         }
-        set excludedMeshes(UU) {
-          this._excludedMeshes = UU, this._hookArrayForExcluded(UU)
+        set excludedMeshes(ss) {
+          this._excludedMeshes = ss, this._hookArrayForExcluded(ss)
         }
         get excludeWithLayerMask() {
           return this._excludeWithLayerMask
         }
-        set excludeWithLayerMask(UU) {
-          this._excludeWithLayerMask = UU, this._resyncMeshes()
+        set excludeWithLayerMask(ss) {
+          this._excludeWithLayerMask = ss, this._resyncMeshes()
         }
         get includeOnlyWithLayerMask() {
           return this._includeOnlyWithLayerMask
         }
-        set includeOnlyWithLayerMask(UU) {
-          this._includeOnlyWithLayerMask = UU, this._resyncMeshes()
+        set includeOnlyWithLayerMask(ss) {
+          this._includeOnlyWithLayerMask = ss, this._resyncMeshes()
         }
         get lightmapMode() {
           return this._lightmapMode
         }
-        set lightmapMode(UU) {
-          this._lightmapMode !== UU && (this._lightmapMode = UU, this._markMeshesAsLightDirty())
+        set lightmapMode(ss) {
+          this._lightmapMode !== ss && (this._lightmapMode = ss, this._markMeshesAsLightDirty())
         }
-        getViewMatrix(UU) {
+        getViewMatrix(ss) {
           return null
         }
-        getProjectionMatrix(UU, uU) {
+        getProjectionMatrix(ss, ds) {
           return null
         }
-        constructor(FU, aU, gU) {
-          super(FU, aU, !1), this.diffuse = ((0, tU.l)(this, hU), (0, tU.l)(this, EU, new pU.c(1, 1, 1))), this.specular = ((0, tU.l)(this, yU), (0, tU.l)(this, cU, new pU.c(1, 1, 1))), this.falloffType = ((0, tU.l)(this, zU), (0, tU.l)(this, JU, UU.FALLOFF_DEFAULT)), this.intensity = ((0, tU.l)(this, SU), (0, tU.l)(this, ZU, 1)), this._range = ((0, tU.l)(this, jU), Number.MAX_VALUE), this._inverseSquaredRange = 0, this._photometricScale = 1, this._intensityMode = UU.INTENSITYMODE_AUTOMATIC, this._radius = 1e-5, this._renderPriority = (0, tU.l)(this, QU, void 0), uU.set(this, ((0, tU.l)(this, rU), (0, tU.l)(this, IU, 0))), this._shadowEnabled = ((0, tU.l)(this, kU), (0, tU.l)(this, BU, !0)), this._includedOnlyMeshes = (0, tU.l)(this, MU), this._excludeWithLayerMask = (0, tU.l)(this, XU, 0), this._includeOnlyWithLayerMask = ((0, tU.l)(this, RU), (0, tU.l)(this, fU, 0)), this._lightmapMode = ((0, tU.l)(this, lU), (0, tU.l)(this, OU, 0)), this._shadowGenerators = ((0, tU.l)(this, TU), null), this._excludedMeshesIds = new Array, this._includedOnlyMeshesIds = new Array, this._currentViewDepth = 0, this._clusteredContainer = null, this._isLight = !0, gU || this.vY().addLight(this), this._uniformBuffer = new NU.b(this.vY().uL(), void 0, void 0, FU), this._buildUniformLayout(), this.includedOnlyMeshes = [], this.excludedMeshes = [], gU || this._resyncMeshes()
+        constructor(xs, Bs, Gs) {
+          super(xs, Bs, !1), this.diffuse = ((0, fs.l)(this, bs), (0, fs.l)(this, Ws, new Ys.c(1, 1, 1))), this.specular = ((0, fs.l)(this, cs), (0, fs.l)(this, Hs, new Ys.c(1, 1, 1))), this.falloffType = ((0, fs.l)(this, vs), (0, fs.l)(this, Us, ss.FALLOFF_DEFAULT)), this.intensity = ((0, fs.l)(this, Ts), (0, fs.l)(this, ys, 1)), this._range = ((0, fs.l)(this, Zs), Number.MAX_VALUE), this._inverseSquaredRange = 0, this._photometricScale = 1, this._intensityMode = ss.INTENSITYMODE_AUTOMATIC, this._radius = 1e-5, this._renderPriority = (0, fs.l)(this, Cs, void 0), ds.set(this, ((0, fs.l)(this, As), (0, fs.l)(this, zs, 0))), this._shadowEnabled = ((0, fs.l)(this, as), (0, fs.l)(this, ls, !0)), this._includedOnlyMeshes = (0, fs.l)(this, os), this._excludeWithLayerMask = (0, fs.l)(this, ms, 0), this._includeOnlyWithLayerMask = ((0, fs.l)(this, Is), (0, fs.l)(this, Qs, 0)), this._lightmapMode = ((0, fs.l)(this, ks), (0, fs.l)(this, Ps, 0)), this._shadowGenerators = ((0, fs.l)(this, ns), null), this._excludedMeshesIds = new Array, this._includedOnlyMeshesIds = new Array, this._currentViewDepth = 0, this._clusteredContainer = null, this._isLight = !0, Gs || this.x_().addLight(this), this._uniformBuffer = new rs.c(this.x_().IK(), void 0, void 0, xs), this._buildUniformLayout(), this.includedOnlyMeshes = [], this.excludedMeshes = [], Gs || this._resyncMeshes()
         }
-        transferTexturesToEffect(UU, uU) {
+        transferTexturesToEffect(ss, ds) {
           return this
         }
-        _bindLight(UU, uU, FU, tU) {
-          let aU = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-          const gU = UU.toString();
-          let nU = !1;
-          if (this._uniformBuffer.bindToEffect(FU, "Light" + gU), this._renderId !== uU.getRenderId() || this._lastUseSpecular !== tU || !this._uniformBuffer.useUbo) {
-            this._renderId = uU.getRenderId(), this._lastUseSpecular = tU;
-            const UU = this.getScaledIntensity();
-            this.transferToEffect(FU, gU), this.diffuse.scaleToRef(UU, pU.g.Color3[0]), this._uniformBuffer.updateColor4("vLightDiffuse", pU.g.Color3[0], this.range, gU), tU && (this.specular.scaleToRef(UU, pU.g.Color3[1]), this._uniformBuffer.updateColor4("vLightSpecular", pU.g.Color3[1], this.radius, gU)), nU = !0
+        _bindLight(ss, ds, xs, fs) {
+          let Bs = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+          const Gs = ss.toString();
+          let Xs = !1;
+          if (this._uniformBuffer.bindToEffect(xs, "Light" + Gs), this._renderId !== ds.getRenderId() || this._lastUseSpecular !== fs || !this._uniformBuffer.useUbo) {
+            this._renderId = ds.getRenderId(), this._lastUseSpecular = fs;
+            const ss = this.getScaledIntensity();
+            this.transferToEffect(xs, Gs), this.diffuse.scaleToRef(ss, Ys.k.Color3[0]), this._uniformBuffer.updateColor4("vLightDiffuse", Ys.k.Color3[0], this.range, Gs), fs && (this.specular.scaleToRef(ss, Ys.k.Color3[1]), this._uniformBuffer.updateColor4("vLightSpecular", Ys.k.Color3[1], this.radius, Gs)), Xs = !0
           }
-          if (this.transferTexturesToEffect(FU, gU), uU.shadowsEnabled && this.shadowEnabled && aU) {
-            const UU = this.getShadowGenerator(uU.activeCamera) ?? this.getShadowGenerator();
-            UU && (UU.bindShadowLight(gU, FU), nU = !0)
+          if (this.transferTexturesToEffect(xs, Gs), ds.shadowsEnabled && this.shadowEnabled && Bs) {
+            const ss = this.getShadowGenerator(ds.activeCamera) ?? this.getShadowGenerator();
+            ss && (ss.bindShadowLight(Gs, xs), Xs = !0)
           }
-          nU ? this._uniformBuffer.update() : this._uniformBuffer.bindUniformBuffer()
+          Xs ? this._uniformBuffer.update() : this._uniformBuffer.bindUniformBuffer()
         }
         getClassName() {
           return "Light"
         }
-        toString(UU) {
-          let uU = "Name: " + this.name;
-          if (uU += ", type: " + ["Point", "Directional", "Spot", "Hemispheric", "Clustered"][this.getTypeID()], this.animations)
-            for (let FU = 0; FU < this.animations.length; FU++) uU += ", animation[0]: " + this.animations[FU].toString(UU);
-          return uU
+        toString(ss) {
+          let ds = "Name: " + this.name;
+          if (ds += ", type: " + ["Point", "Directional", "Spot", "Hemispheric", "Clustered"][this.getTypeID()], this.animations)
+            for (let xs = 0; xs < this.animations.length; xs++) ds += ", animation[0]: " + this.animations[xs].toString(ss);
+          return ds
         }
         _syncParentEnabledState() {
-          super._syncParentEnabledState(), this.uZ() || this._resyncMeshes()
+          super._syncParentEnabledState(), this.vy() || this._resyncMeshes()
         }
-        QG(UU) {
-          super.QG(UU), this._resyncMeshes()
+        dW(ss) {
+          super.dW(ss), this._resyncMeshes()
         }
         getShadowGenerator() {
-          let UU = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-          return null === this._shadowGenerators ? null : this._shadowGenerators.get(UU) ?? null
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+          return null === this._shadowGenerators ? null : this._shadowGenerators.get(ss) ?? null
         }
         getShadowGenerators() {
           return this._shadowGenerators
         }
         getAbsolutePosition() {
-          return gU.p.Zero()
+          return Gs.o.Zero()
         }
-        canAffectMesh(UU) {
-          return !UU || !(this.includedOnlyMeshes && this.includedOnlyMeshes.length > 0 && -1 === this.includedOnlyMeshes.indexOf(UU)) && (!(this.excludedMeshes && this.excludedMeshes.length > 0 && -1 !== this.excludedMeshes.indexOf(UU)) && ((0 === this.includeOnlyWithLayerMask || 0 !== (this.includeOnlyWithLayerMask & UU.layerMask)) && !(0 !== this.excludeWithLayerMask && this.excludeWithLayerMask & UU.layerMask)))
+        canAffectMesh(ss) {
+          return !ss || !(this.includedOnlyMeshes && this.includedOnlyMeshes.length > 0 && -1 === this.includedOnlyMeshes.indexOf(ss)) && (!(this.excludedMeshes && this.excludedMeshes.length > 0 && -1 !== this.excludedMeshes.indexOf(ss)) && ((0 === this.includeOnlyWithLayerMask || 0 !== (this.includeOnlyWithLayerMask & ss.layerMask)) && !(0 !== this.excludeWithLayerMask && this.excludeWithLayerMask & ss.layerMask)))
         }
-        dispose(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        dispose(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
           if (this._shadowGenerators) {
-            const UU = this._shadowGenerators.values();
-            for (let uU = UU.next(); !0 !== uU.done; uU = UU.next()) {
-              uU.value.dispose()
+            const ss = this._shadowGenerators.values();
+            for (let ds = ss.next(); !0 !== ds.done; ds = ss.next()) {
+              ds.value.dispose()
             }
             this._shadowGenerators = null
           }
-          if (this.vY().stopAnimation(this), this._parentContainer) {
-            const UU = this._parentContainer.lights.indexOf(this);
-            UU > -1 && this._parentContainer.lights.splice(UU, 1), this._parentContainer = null
+          if (this.x_().stopAnimation(this), this._parentContainer) {
+            const ss = this._parentContainer.lights.indexOf(this);
+            ss > -1 && this._parentContainer.lights.splice(ss, 1), this._parentContainer = null
           }
-          for (const FU of this.vY().meshes) FU._removeLightSource(this, !0);
-          this._uniformBuffer.dispose(), this.vY().removeLight(this), super.dispose(UU, uU)
+          for (const xs of this.x_().meshes) xs._removeLightSource(this, !0);
+          this._uniformBuffer.dispose(), this.x_().removeLight(this), super.dispose(ss, ds)
         }
         getTypeID() {
           return 0
@@ -176,127 +176,127 @@ export const modules = {
         getScaledIntensity() {
           return this._photometricScale * this.intensity
         }
-        clone(uU) {
-          let FU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          const tU = UU.GetConstructorFromName(this.getTypeID(), uU, this.vY());
-          if (!tU) return null;
-          const aU = oU.b.Clone(tU, this);
-          return uU && (aU.name = uU), FU && (aU.parent = FU), aU.QG(this.isEnabled()), this.onClonedObservable.notifyObservers(aU), aU
+        clone(ds) {
+          let xs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          const fs = ss.GetConstructorFromName(this.getTypeID(), ds, this.x_());
+          if (!fs) return null;
+          const Bs = Ns.b.Clone(fs, this);
+          return ds && (Bs.name = ds), xs && (Bs.parent = xs), Bs.dW(this.isEnabled()), this.onClonedObservable.notifyObservers(Bs), Bs
         }
         serialize() {
-          const UU = oU.b.Serialize(this);
-          if (UU.uniqueId = this.uniqueId, UU.type = this.getTypeID(), this.parent && this.parent._serializeAsParent(UU), this.excludedMeshes.length > 0) {
-            UU.excludedMeshesIds = [];
-            for (const uU of this.excludedMeshes) UU.excludedMeshesIds.push(uU.id)
+          const ss = Ns.b.Serialize(this);
+          if (ss.uniqueId = this.uniqueId, ss.type = this.getTypeID(), this.parent && this.parent._serializeAsParent(ss), this.excludedMeshes.length > 0) {
+            ss.excludedMeshesIds = [];
+            for (const ds of this.excludedMeshes) ss.excludedMeshesIds.push(ds.id)
           }
           if (this.includedOnlyMeshes.length > 0) {
-            UU.includedOnlyMeshesIds = [];
-            for (const uU of this.includedOnlyMeshes) UU.includedOnlyMeshesIds.push(uU.id)
+            ss.includedOnlyMeshesIds = [];
+            for (const ds of this.includedOnlyMeshes) ss.includedOnlyMeshesIds.push(ds.id)
           }
-          return oU.b.AppendSerializedAnimations(this, UU), UU.Ie = this.serializeAnimationRanges(), UU.isEnabled = this.isEnabled(), UU
+          return Ns.b.AppendSerializedAnimations(this, ss), ss.pL = this.serializeAnimationRanges(), ss.isEnabled = this.isEnabled(), ss
         }
-        static GetConstructorFromName(UU, uU, FU) {
-          const tU = nU.b.Construct("Light_Type_" + UU, uU, FU);
-          return tU || null
+        static GetConstructorFromName(ss, ds, xs) {
+          const fs = Xs.e.Construct("Light_Type_" + ss, ds, xs);
+          return fs || null
         }
-        static Parse(uU, FU) {
-          let tU = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-          const aU = UU.GetConstructorFromName(uU.type, uU.name, FU);
-          if (!aU) return null;
-          const gU = oU.b.Parse(aU, uU, FU, tU);
-          if (uU.excludedMeshesIds && (gU._excludedMeshesIds = uU.excludedMeshesIds), uU.includedOnlyMeshesIds && (gU._includedOnlyMeshesIds = uU.includedOnlyMeshesIds), void 0 !== uU.parentId && (gU._waitingParentId = uU.parentId), void 0 !== uU.parentInstanceIndex && (gU._waitingParentInstanceIndex = uU.parentInstanceIndex), void 0 !== uU.falloffType && (gU.falloffType = uU.falloffType), void 0 !== uU.lightmapMode && (gU.lightmapMode = uU.lightmapMode), uU.animations) {
-            for (let UU = 0; UU < uU.animations.length; UU++) {
-              const FU = uU.animations[UU],
-                tU = (0, dU.c)("BABYLON.Animation");
-              tU && gU.animations.push(tU.Parse(FU))
+        static Parse(ds, xs) {
+          let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+          const Bs = ss.GetConstructorFromName(ds.type, ds.name, xs);
+          if (!Bs) return null;
+          const Gs = Ns.b.Parse(Bs, ds, xs, fs);
+          if (ds.excludedMeshesIds && (Gs._excludedMeshesIds = ds.excludedMeshesIds), ds.includedOnlyMeshesIds && (Gs._includedOnlyMeshesIds = ds.includedOnlyMeshesIds), void 0 !== ds.parentId && (Gs._waitingParentId = ds.parentId), void 0 !== ds.parentInstanceIndex && (Gs._waitingParentInstanceIndex = ds.parentInstanceIndex), void 0 !== ds.falloffType && (Gs.falloffType = ds.falloffType), void 0 !== ds.lightmapMode && (Gs.lightmapMode = ds.lightmapMode), ds.animations) {
+            for (let ss = 0; ss < ds.animations.length; ss++) {
+              const xs = ds.animations[ss],
+                fs = (0, Es.c)("BABYLON.Animation");
+              fs && Gs.animations.push(fs.Parse(xs))
             }
-            nU.b.ParseAnimationRanges(gU, uU, FU)
+            Xs.e.ParseAnimationRanges(Gs, ds, xs)
           }
-          return uU.autoAnimate && FU.beginAnimation(gU, uU.autoAnimateFrom, uU.autoAnimateTo, uU.autoAnimateLoop, uU.autoAnimateSpeed || 1), void 0 !== uU.isEnabled && gU.QG(uU.isEnabled), gU._onParsed(uU, FU, tU), gU
+          return ds.autoAnimate && xs.beginAnimation(Gs, ds.autoAnimateFrom, ds.autoAnimateTo, ds.autoAnimateLoop, ds.autoAnimateSpeed || 1), void 0 !== ds.isEnabled && Gs.dW(ds.isEnabled), Gs._onParsed(ds, xs, fs), Gs
         }
-        _onParsed(UU, uU) {}
-        _hookArrayForExcluded(UU) {
-          var uU = this;
-          const FU = UU.push;
-          UU.push = function() {
-            for (var tU = arguments.length, aU = new Array(tU), gU = 0; gU < tU; gU++) aU[gU] = arguments[gU];
-            const pU = FU.apply(UU, aU);
-            if (uU._clusteredContainer) return pU;
-            for (const UU of aU) UU._resyncLightSource(uU);
-            return pU
+        _onParsed(ss, ds) {}
+        _hookArrayForExcluded(ss) {
+          var ds = this;
+          const xs = ss.push;
+          ss.push = function() {
+            for (var fs = arguments.length, Bs = new Array(fs), Gs = 0; Gs < fs; Gs++) Bs[Gs] = arguments[Gs];
+            const Ys = xs.apply(ss, Bs);
+            if (ds._clusteredContainer) return Ys;
+            for (const ss of Bs) ss._resyncLightSource(ds);
+            return Ys
           };
-          const tU = UU.splice;
-          UU.splice = (uU, FU) => {
-            const aU = tU.call(UU, uU, FU ?? UU.length);
-            if (this._clusteredContainer) return aU;
-            for (const UU of aU) UU._resyncLightSource(this);
-            return aU
+          const fs = ss.splice;
+          ss.splice = (ds, xs) => {
+            const Bs = fs.call(ss, ds, xs ?? ss.length);
+            if (this._clusteredContainer) return Bs;
+            for (const ss of Bs) ss._resyncLightSource(this);
+            return Bs
           }, this._resyncMeshes()
         }
-        _hookArrayForIncludedOnly(UU) {
-          var uU = this;
-          const FU = UU.push;
-          UU.push = function() {
-            for (var tU = arguments.length, aU = new Array(tU), gU = 0; gU < tU; gU++) aU[gU] = arguments[gU];
-            const pU = FU.apply(UU, aU);
-            return uU._resyncMeshes(), pU
+        _hookArrayForIncludedOnly(ss) {
+          var ds = this;
+          const xs = ss.push;
+          ss.push = function() {
+            for (var fs = arguments.length, Bs = new Array(fs), Gs = 0; Gs < fs; Gs++) Bs[Gs] = arguments[Gs];
+            const Ys = xs.apply(ss, Bs);
+            return ds._resyncMeshes(), Ys
           };
-          const tU = UU.splice;
-          UU.splice = (uU, FU) => {
-            const aU = tU.call(UU, uU, FU ?? UU.length);
-            return this._resyncMeshes(), aU
+          const fs = ss.splice;
+          ss.splice = (ds, xs) => {
+            const Bs = fs.call(ss, ds, xs ?? ss.length);
+            return this._resyncMeshes(), Bs
           }, this._resyncMeshes()
         }
         _resyncMeshes() {
           if (!this._clusteredContainer)
-            for (const UU of this.vY().meshes) UU._resyncLightSource(this)
+            for (const ss of this.x_().meshes) ss._resyncLightSource(this)
         }
         _markMeshesAsLightDirty() {
-          for (const UU of this.vY().meshes) - 1 !== UU.lightSources.indexOf(this) && UU._markSubMeshesAsLightDirty()
+          for (const ss of this.x_().meshes) - 1 !== ss.lightSources.indexOf(this) && ss._markSubMeshesAsLightDirty()
         }
         _computePhotometricScale() {
-          this._photometricScale = this._getPhotometricScale(), this.vY().resetCachedMaterial()
+          this._photometricScale = this._getPhotometricScale(), this.x_().resetCachedMaterial()
         }
         _getPhotometricScale() {
-          let uU = 0;
-          const FU = this.getTypeID();
-          let tU = this.intensityMode;
-          switch (tU === UU.INTENSITYMODE_AUTOMATIC && (tU = FU === UU.LIGHTTYPEID_DIRECTIONALLIGHT ? UU.INTENSITYMODE_ILLUMINANCE : UU.INTENSITYMODE_LUMINOUSINTENSITY), FU) {
-            case UU.LIGHTTYPEID_POINTLIGHT:
-            case UU.LIGHTTYPEID_SPOTLIGHT:
-              switch (tU) {
-                case UU.INTENSITYMODE_LUMINOUSPOWER:
-                  uU = 1 / (4 * Math.PI);
+          let ds = 0;
+          const xs = this.getTypeID();
+          let fs = this.intensityMode;
+          switch (fs === ss.INTENSITYMODE_AUTOMATIC && (fs = xs === ss.LIGHTTYPEID_DIRECTIONALLIGHT ? ss.INTENSITYMODE_ILLUMINANCE : ss.INTENSITYMODE_LUMINOUSINTENSITY), xs) {
+            case ss.LIGHTTYPEID_POINTLIGHT:
+            case ss.LIGHTTYPEID_SPOTLIGHT:
+              switch (fs) {
+                case ss.INTENSITYMODE_LUMINOUSPOWER:
+                  ds = 1 / (4 * Math.PI);
                   break;
-                case UU.INTENSITYMODE_LUMINOUSINTENSITY:
-                  uU = 1;
+                case ss.INTENSITYMODE_LUMINOUSINTENSITY:
+                  ds = 1;
                   break;
-                case UU.INTENSITYMODE_LUMINANCE:
-                  uU = this.radius * this.radius
+                case ss.INTENSITYMODE_LUMINANCE:
+                  ds = this.radius * this.radius
               }
               break;
-            case UU.LIGHTTYPEID_DIRECTIONALLIGHT:
-              switch (tU) {
-                case UU.INTENSITYMODE_ILLUMINANCE:
-                  uU = 1;
+            case ss.LIGHTTYPEID_DIRECTIONALLIGHT:
+              switch (fs) {
+                case ss.INTENSITYMODE_ILLUMINANCE:
+                  ds = 1;
                   break;
-                case UU.INTENSITYMODE_LUMINANCE: {
-                  let UU = this.radius;
-                  UU = Math.max(UU, .001);
-                  uU = 2 * Math.PI * (1 - Math.cos(UU));
+                case ss.INTENSITYMODE_LUMINANCE: {
+                  let ss = this.radius;
+                  ss = Math.max(ss, .001);
+                  ds = 2 * Math.PI * (1 - Math.cos(ss));
                   break
                 }
               }
               break;
-            case UU.LIGHTTYPEID_HEMISPHERICLIGHT:
-            case UU.LIGHTTYPEID_RECT_AREALIGHT:
-              uU = 1
+            case ss.LIGHTTYPEID_HEMISPHERICLIGHT:
+            case ss.LIGHTTYPEID_RECT_AREALIGHT:
+              ds = 1
           }
-          return uU
+          return ds
         }
         _reorderLightsInScene() {
-          const UU = this.vY();
-          0 != this._renderPriority && (UU.requireLightSorting = !0), this.vY().sortLightsByPriority()
+          const ss = this.x_();
+          0 != this._renderPriority && (ss.requireLightSorting = !0), this.x_().sortLightsByPriority()
         }
         areLightTexturesReady() {
           return !0
@@ -304,215 +304,215 @@ export const modules = {
         _isReady() {
           return !0
         }
-      }, uU = new WeakMap, (() => {
-        const uU = "function" === typeof Symbol && Symbol.metadata ? Object.create(PU[Symbol.metadata] ?? null) : void 0;
-        FU = [(0, aU.m)()], WU = [(0, aU.m)()], KU = [(0, aU.K)()], xU = [(0, aU.K)()], LU = [(0, aU.K)()], eU = [(0, aU.K)()], bU = [(0, aU.K)()], qU = [(0, aU.K)()], CU = [(0, aU.e)("_reorderLightsInScene")], vU = [(0, aU.K)("shadowEnabled")], iU = [(0, aU.K)("excludeWithLayerMask")], sU = [(0, aU.K)("includeOnlyWithLayerMask")], GU = [(0, aU.K)("lightmapMode")], (0, tU.j)(UU, null, LU, {
+      }, ds = new WeakMap, (() => {
+        const ds = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ss[Symbol.metadata] ?? null) : void 0;
+        xs = [(0, Bs.p)()], Ks = [(0, Bs.p)()], ws = [(0, Bs.I)()], Ls = [(0, Bs.I)()], Vs = [(0, Bs.I)()], Fs = [(0, Bs.I)()], is = [(0, Bs.I)()], Os = [(0, Bs.I)()], ps = [(0, Bs.e)("_reorderLightsInScene")], us = [(0, Bs.I)("shadowEnabled")], gs = [(0, Bs.I)("excludeWithLayerMask")], es = [(0, Bs.I)("includeOnlyWithLayerMask")], Rs = [(0, Bs.I)("lightmapMode")], (0, fs.h)(ss, null, Vs, {
           kind: "getter",
           name: "range",
           static: !1,
           private: !1,
           access: {
-            has: UU => "range" in UU,
-            get: UU => UU.range
+            has: ss => "range" in ss,
+            get: ss => ss.range
           },
-          metadata: uU
-        }, null, hU), (0, tU.j)(UU, null, eU, {
+          metadata: ds
+        }, null, bs), (0, fs.h)(ss, null, Fs, {
           kind: "getter",
           name: "intensityMode",
           static: !1,
           private: !1,
           access: {
-            has: UU => "intensityMode" in UU,
-            get: UU => UU.intensityMode
+            has: ss => "intensityMode" in ss,
+            get: ss => ss.intensityMode
           },
-          metadata: uU
-        }, null, hU), (0, tU.j)(UU, null, bU, {
+          metadata: ds
+        }, null, bs), (0, fs.h)(ss, null, is, {
           kind: "getter",
           name: "radius",
           static: !1,
           private: !1,
           access: {
-            has: UU => "radius" in UU,
-            get: UU => UU.radius
+            has: ss => "radius" in ss,
+            get: ss => ss.radius
           },
-          metadata: uU
-        }, null, hU), (0, tU.j)(UU, null, CU, {
+          metadata: ds
+        }, null, bs), (0, fs.h)(ss, null, ps, {
           kind: "accessor",
           name: "renderPriority",
           static: !1,
           private: !1,
           access: {
-            has: UU => "renderPriority" in UU,
-            get: UU => UU.renderPriority,
-            set: (UU, uU) => {
-              UU.renderPriority = uU
+            has: ss => "renderPriority" in ss,
+            get: ss => ss.renderPriority,
+            set: (ss, ds) => {
+              ss.renderPriority = ds
             }
           },
-          metadata: uU
-        }, IU, kU), (0, tU.j)(null, null, FU, {
+          metadata: ds
+        }, zs, as), (0, fs.h)(null, null, xs, {
           kind: "field",
           name: "diffuse",
           static: !1,
           private: !1,
           access: {
-            has: UU => "diffuse" in UU,
-            get: UU => UU.diffuse,
-            set: (UU, uU) => {
-              UU.diffuse = uU
+            has: ss => "diffuse" in ss,
+            get: ss => ss.diffuse,
+            set: (ss, ds) => {
+              ss.diffuse = ds
             }
           },
-          metadata: uU
-        }, EU, yU), (0, tU.j)(null, null, WU, {
+          metadata: ds
+        }, Ws, cs), (0, fs.h)(null, null, Ks, {
           kind: "field",
           name: "specular",
           static: !1,
           private: !1,
           access: {
-            has: UU => "specular" in UU,
-            get: UU => UU.specular,
-            set: (UU, uU) => {
-              UU.specular = uU
+            has: ss => "specular" in ss,
+            get: ss => ss.specular,
+            set: (ss, ds) => {
+              ss.specular = ds
             }
           },
-          metadata: uU
-        }, cU, zU), (0, tU.j)(null, null, KU, {
+          metadata: ds
+        }, Hs, vs), (0, fs.h)(null, null, ws, {
           kind: "field",
           name: "falloffType",
           static: !1,
           private: !1,
           access: {
-            has: UU => "falloffType" in UU,
-            get: UU => UU.falloffType,
-            set: (UU, uU) => {
-              UU.falloffType = uU
+            has: ss => "falloffType" in ss,
+            get: ss => ss.falloffType,
+            set: (ss, ds) => {
+              ss.falloffType = ds
             }
           },
-          metadata: uU
-        }, JU, SU), (0, tU.j)(null, null, xU, {
+          metadata: ds
+        }, Us, Ts), (0, fs.h)(null, null, Ls, {
           kind: "field",
           name: "intensity",
           static: !1,
           private: !1,
           access: {
-            has: UU => "intensity" in UU,
-            get: UU => UU.intensity,
-            set: (UU, uU) => {
-              UU.intensity = uU
+            has: ss => "intensity" in ss,
+            get: ss => ss.intensity,
+            set: (ss, ds) => {
+              ss.intensity = ds
             }
           },
-          metadata: uU
-        }, ZU, jU), (0, tU.j)(null, null, qU, {
+          metadata: ds
+        }, ys, Zs), (0, fs.h)(null, null, Os, {
           kind: "field",
           name: "_renderPriority",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_renderPriority" in UU,
-            get: UU => UU._renderPriority,
-            set: (UU, uU) => {
-              UU._renderPriority = uU
+            has: ss => "_renderPriority" in ss,
+            get: ss => ss._renderPriority,
+            set: (ss, ds) => {
+              ss._renderPriority = ds
             }
           },
-          metadata: uU
-        }, QU, rU), (0, tU.j)(null, null, vU, {
+          metadata: ds
+        }, Cs, As), (0, fs.h)(null, null, us, {
           kind: "field",
           name: "_shadowEnabled",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_shadowEnabled" in UU,
-            get: UU => UU._shadowEnabled,
-            set: (UU, uU) => {
-              UU._shadowEnabled = uU
+            has: ss => "_shadowEnabled" in ss,
+            get: ss => ss._shadowEnabled,
+            set: (ss, ds) => {
+              ss._shadowEnabled = ds
             }
           },
-          metadata: uU
-        }, BU, MU), (0, tU.j)(null, null, iU, {
+          metadata: ds
+        }, ls, os), (0, fs.h)(null, null, gs, {
           kind: "field",
           name: "_excludeWithLayerMask",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_excludeWithLayerMask" in UU,
-            get: UU => UU._excludeWithLayerMask,
-            set: (UU, uU) => {
-              UU._excludeWithLayerMask = uU
+            has: ss => "_excludeWithLayerMask" in ss,
+            get: ss => ss._excludeWithLayerMask,
+            set: (ss, ds) => {
+              ss._excludeWithLayerMask = ds
             }
           },
-          metadata: uU
-        }, XU, RU), (0, tU.j)(null, null, sU, {
+          metadata: ds
+        }, ms, Is), (0, fs.h)(null, null, es, {
           kind: "field",
           name: "_includeOnlyWithLayerMask",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_includeOnlyWithLayerMask" in UU,
-            get: UU => UU._includeOnlyWithLayerMask,
-            set: (UU, uU) => {
-              UU._includeOnlyWithLayerMask = uU
+            has: ss => "_includeOnlyWithLayerMask" in ss,
+            get: ss => ss._includeOnlyWithLayerMask,
+            set: (ss, ds) => {
+              ss._includeOnlyWithLayerMask = ds
             }
           },
-          metadata: uU
-        }, fU, lU), (0, tU.j)(null, null, GU, {
+          metadata: ds
+        }, Qs, ks), (0, fs.h)(null, null, Rs, {
           kind: "field",
           name: "_lightmapMode",
           static: !1,
           private: !1,
           access: {
-            has: UU => "_lightmapMode" in UU,
-            get: UU => UU._lightmapMode,
-            set: (UU, uU) => {
-              UU._lightmapMode = uU
+            has: ss => "_lightmapMode" in ss,
+            get: ss => ss._lightmapMode,
+            set: (ss, ds) => {
+              ss._lightmapMode = ds
             }
           },
-          metadata: uU
-        }, OU, TU), uU && Object.defineProperty(UU, Symbol.metadata, {
+          metadata: ds
+        }, Ps, ns), ds && Object.defineProperty(ss, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: uU
+          value: ds
         })
-      })(), UU.FALLOFF_DEFAULT = AU.b.FALLOFF_DEFAULT, UU.FALLOFF_PHYSICAL = AU.b.FALLOFF_PHYSICAL, UU.FALLOFF_GLTF = AU.b.FALLOFF_GLTF, UU.FALLOFF_STANDARD = AU.b.FALLOFF_STANDARD, UU.LIGHTMAP_DEFAULT = AU.b.LIGHTMAP_DEFAULT, UU.LIGHTMAP_SPECULAR = AU.b.LIGHTMAP_SPECULAR, UU.LIGHTMAP_SHADOWSONLY = AU.b.LIGHTMAP_SHADOWSONLY, UU.INTENSITYMODE_AUTOMATIC = AU.b.INTENSITYMODE_AUTOMATIC, UU.INTENSITYMODE_LUMINOUSPOWER = AU.b.INTENSITYMODE_LUMINOUSPOWER, UU.INTENSITYMODE_LUMINOUSINTENSITY = AU.b.INTENSITYMODE_LUMINOUSINTENSITY, UU.INTENSITYMODE_ILLUMINANCE = AU.b.INTENSITYMODE_ILLUMINANCE, UU.INTENSITYMODE_LUMINANCE = AU.b.INTENSITYMODE_LUMINANCE, UU.LIGHTTYPEID_POINTLIGHT = AU.b.LIGHTTYPEID_POINTLIGHT, UU.LIGHTTYPEID_DIRECTIONALLIGHT = AU.b.LIGHTTYPEID_DIRECTIONALLIGHT, UU.LIGHTTYPEID_SPOTLIGHT = AU.b.LIGHTTYPEID_SPOTLIGHT, UU.LIGHTTYPEID_HEMISPHERICLIGHT = AU.b.LIGHTTYPEID_HEMISPHERICLIGHT, UU.LIGHTTYPEID_RECT_AREALIGHT = AU.b.LIGHTTYPEID_RECT_AREALIGHT, UU
+      })(), ss.FALLOFF_DEFAULT = qs.d.FALLOFF_DEFAULT, ss.FALLOFF_PHYSICAL = qs.d.FALLOFF_PHYSICAL, ss.FALLOFF_GLTF = qs.d.FALLOFF_GLTF, ss.FALLOFF_STANDARD = qs.d.FALLOFF_STANDARD, ss.LIGHTMAP_DEFAULT = qs.d.LIGHTMAP_DEFAULT, ss.LIGHTMAP_SPECULAR = qs.d.LIGHTMAP_SPECULAR, ss.LIGHTMAP_SHADOWSONLY = qs.d.LIGHTMAP_SHADOWSONLY, ss.INTENSITYMODE_AUTOMATIC = qs.d.INTENSITYMODE_AUTOMATIC, ss.INTENSITYMODE_LUMINOUSPOWER = qs.d.INTENSITYMODE_LUMINOUSPOWER, ss.INTENSITYMODE_LUMINOUSINTENSITY = qs.d.INTENSITYMODE_LUMINOUSINTENSITY, ss.INTENSITYMODE_ILLUMINANCE = qs.d.INTENSITYMODE_ILLUMINANCE, ss.INTENSITYMODE_LUMINANCE = qs.d.INTENSITYMODE_LUMINANCE, ss.LIGHTTYPEID_POINTLIGHT = qs.d.LIGHTTYPEID_POINTLIGHT, ss.LIGHTTYPEID_DIRECTIONALLIGHT = qs.d.LIGHTTYPEID_DIRECTIONALLIGHT, ss.LIGHTTYPEID_SPOTLIGHT = qs.d.LIGHTTYPEID_SPOTLIGHT, ss.LIGHTTYPEID_HEMISPHERICLIGHT = qs.d.LIGHTTYPEID_HEMISPHERICLIGHT, ss.LIGHTTYPEID_RECT_AREALIGHT = qs.d.LIGHTTYPEID_RECT_AREALIGHT, ss
     })()
   },
-  43979: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => oU
+  43930: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ns
     });
-    var tU = FU(43768),
-      aU = FU(40401),
-      gU = FU(43775),
-      pU = FU(40427),
-      nU = FU(40425),
-      NU = FU(43658),
-      dU = FU(43795);
-    class AU {
+    var fs = xs(43720),
+      Bs = xs(40273),
+      Gs = xs(43723),
+      Ys = xs(40298),
+      Xs = xs(40293),
+      rs = xs(43610),
+      Es = xs(43740);
+    class qs {
       constructor() {
-        this._doNotSerialize = !1, this._isDisposed = !1, this._sceneRootNodesIndex = -1, this._isEnabled = !0, this._isParentEnabled = !0, this._isReady = !0, this._onEnabledStateChangedObservable = new pU.c, this._onEffectiveEnabledStateChangedObservable = null, this._onClonedObservable = new pU.c, this._inheritVisibility = !1, this._isVisible = !0
+        this._doNotSerialize = !1, this._isDisposed = !1, this._sceneRootNodesIndex = -1, this._isEnabled = !0, this._isParentEnabled = !0, this._isReady = !0, this._onEnabledStateChangedObservable = new Ys.c, this._onEffectiveEnabledStateChangedObservable = null, this._onClonedObservable = new Ys.c, this._inheritVisibility = !1, this._isVisible = !0
       }
     }
-    let oU = (() => {
-      var UU;
-      let uU, FU, oU, WU, KU, xU = [],
-        LU = [],
-        eU = [],
-        bU = [],
-        qU = [],
-        CU = [],
-        vU = [],
-        iU = [],
-        sU = [],
-        GU = [];
-      return UU = class {
-        static AddNodeConstructor(UU, uU) {
-          this._NodeConstructors[UU] = uU
+    let Ns = (() => {
+      var ss;
+      let ds, xs, Ns, Ks, ws, Ls = [],
+        Vs = [],
+        Fs = [],
+        is = [],
+        Os = [],
+        ps = [],
+        us = [],
+        gs = [],
+        es = [],
+        Rs = [];
+      return ss = class {
+        static AddNodeConstructor(ss, ds) {
+          this._NodeConstructors[ss] = ds
         }
-        static Construct(UU, uU, FU, tU) {
-          const aU = this._NodeConstructors[UU];
-          return aU ? aU(uU, FU, tU) : null
+        static Construct(ss, ds, xs, fs) {
+          const Bs = this._NodeConstructors[ss];
+          return Bs ? Bs(ds, xs, fs) : null
         }
-        set accessibilityTag(UU) {
-          this._accessibilityTag = UU, this.onAccessibilityTagChangedObservable.notifyObservers(UU)
+        set accessibilityTag(ss) {
+          this._accessibilityTag = ss, this.onAccessibilityTagChangedObservable.notifyObservers(ss)
         }
         get accessibilityTag() {
           return this._accessibilityTag
@@ -520,19 +520,19 @@ export const modules = {
         get doNotSerialize() {
           return !!this._nodeDataStorage._doNotSerialize || !!this._parentNode && this._parentNode.doNotSerialize
         }
-        set doNotSerialize(UU) {
-          this._nodeDataStorage._doNotSerialize = UU
+        set doNotSerialize(ss) {
+          this._nodeDataStorage._doNotSerialize = ss
         }
-        uZ() {
+        vy() {
           return this._nodeDataStorage._isDisposed
         }
-        set parent(UU) {
-          if (this._parentNode === UU) return;
-          const uU = this._parentNode;
+        set parent(ss) {
+          if (this._parentNode === ss) return;
+          const ds = this._parentNode;
           if (this._parentNode && void 0 !== this._parentNode._children && null !== this._parentNode._children) {
-            const uU = this._parentNode._children.indexOf(this); - 1 !== uU && this._parentNode._children.splice(uU, 1), UU || this._nodeDataStorage._isDisposed || this._addToSceneRootNodes()
+            const ds = this._parentNode._children.indexOf(this); - 1 !== ds && this._parentNode._children.splice(ds, 1), ss || this._nodeDataStorage._isDisposed || this._addToSceneRootNodes()
           }
-          this._parentNode = UU, this._isDirty = !0, this._parentNode && (void 0 !== this._parentNode._children && null !== this._parentNode._children || (this._parentNode._children = new Array), this._parentNode._children.push(this), uU || this._removeFromSceneRootNodes()), this._syncParentEnabledState()
+          this._parentNode = ss, this._isDirty = !0, this._parentNode && (void 0 !== this._parentNode._children && null !== this._parentNode._children || (this._parentNode._children = new Array), this._parentNode._children.push(this), ds || this._removeFromSceneRootNodes()), this._syncParentEnabledState()
         }
         get parent() {
           return this._parentNode
@@ -540,77 +540,77 @@ export const modules = {
         get inheritVisibility() {
           return this._nodeDataStorage._inheritVisibility
         }
-        set inheritVisibility(UU) {
-          this._nodeDataStorage._inheritVisibility = UU
+        set inheritVisibility(ss) {
+          this._nodeDataStorage._inheritVisibility = ss
         }
         get isVisible() {
           return !(this.inheritVisibility && this._parentNode && !this._parentNode.isVisible) && this._nodeDataStorage._isVisible
         }
-        set isVisible(UU) {
-          this._nodeDataStorage._isVisible = UU
+        set isVisible(ss) {
+          this._nodeDataStorage._isVisible = ss
         }
-        _serializeAsParent(UU) {
-          UU.parentId = this.uniqueId
+        _serializeAsParent(ss) {
+          ss.parentId = this.uniqueId
         }
         _addToSceneRootNodes() {
           -1 === this._nodeDataStorage._sceneRootNodesIndex && (this._nodeDataStorage._sceneRootNodesIndex = this._scene.rootNodes.length, this._scene.rootNodes.push(this))
         }
         _removeFromSceneRootNodes() {
           if (-1 !== this._nodeDataStorage._sceneRootNodesIndex) {
-            const UU = this._scene.rootNodes,
-              uU = UU.length - 1;
-            UU[this._nodeDataStorage._sceneRootNodesIndex] = UU[uU], UU[this._nodeDataStorage._sceneRootNodesIndex]._nodeDataStorage._sceneRootNodesIndex = this._nodeDataStorage._sceneRootNodesIndex, this._scene.rootNodes.pop(), this._nodeDataStorage._sceneRootNodesIndex = -1
+            const ss = this._scene.rootNodes,
+              ds = ss.length - 1;
+            ss[this._nodeDataStorage._sceneRootNodesIndex] = ss[ds], ss[this._nodeDataStorage._sceneRootNodesIndex]._nodeDataStorage._sceneRootNodesIndex = this._nodeDataStorage._sceneRootNodesIndex, this._scene.rootNodes.pop(), this._nodeDataStorage._sceneRootNodesIndex = -1
           }
         }
         get animationPropertiesOverride() {
           return this._animationPropertiesOverride ? this._animationPropertiesOverride : this._scene.animationPropertiesOverride
         }
-        set animationPropertiesOverride(UU) {
-          this._animationPropertiesOverride = UU
+        set animationPropertiesOverride(ss) {
+          this._animationPropertiesOverride = ss
         }
         getClassName() {
           return "Node"
         }
-        set onDispose(UU) {
-          this._onDisposeObserver && this.EY.remove(this._onDisposeObserver), this._onDisposeObserver = this.EY.add(UU)
+        set onDispose(ss) {
+          this._onDisposeObserver && this.f_.remove(this._onDisposeObserver), this._onDisposeObserver = this.f_.add(ss)
         }
         get onEnabledStateChangedObservable() {
           return this._nodeDataStorage._onEnabledStateChangedObservable
         }
         get onEffectiveEnabledStateChangedObservable() {
-          var UU;
-          return (UU = this._nodeDataStorage)._onEffectiveEnabledStateChangedObservable ?? (UU._onEffectiveEnabledStateChangedObservable = new pU.c)
+          var ss;
+          return (ss = this._nodeDataStorage)._onEffectiveEnabledStateChangedObservable ?? (ss._onEffectiveEnabledStateChangedObservable = new Ys.c)
         }
         get onClonedObservable() {
           return this._nodeDataStorage._onClonedObservable
         }
-        constructor(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-            FU = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-          this._isDirty = !1, this._nodeDataStorage = new AU, this.name = (0, tU.l)(this, xU, void 0), this.id = ((0, tU.l)(this, LU), (0, tU.l)(this, eU, void 0)), this.uniqueId = ((0, tU.l)(this, bU), (0, tU.l)(this, qU, void 0)), this.state = ((0, tU.l)(this, CU), (0, tU.l)(this, vU, "")), this.metadata = ((0, tU.l)(this, iU), (0, tU.l)(this, sU, null)), this._internalMetadata = (0, tU.l)(this, GU), this.reservedDataStore = null, this._accessibilityTag = null, this.onAccessibilityTagChangedObservable = new pU.c, this._parentContainer = null, this.animations = [], this._ranges = {}, this.onReady = null, this._currentRenderId = -1, this._parentUpdateId = -1, this._childUpdateId = -1, this._waitingParentId = null, this._waitingParentInstanceIndex = null, this._waitingParsedUniqueId = null, this._cache = {}, this._parentNode = null, this._children = null, this._worldMatrix = aU.e.Identity(), this._worldMatrixDeterminant = 0, this._worldMatrixDeterminantIsDirty = !0, this._animationPropertiesOverride = null, this._isNode = !0, this.EY = new pU.c, this._onDisposeObserver = null, this._behaviors = new Array, this.name = UU, this.id = UU, this._scene = uU || nU.e.LastCreatedScene, this.uniqueId = this._scene.getUniqueId(), this._initCache(), FU && this._addToSceneRootNodes()
+        constructor(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+            xs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+          this._isDirty = !1, this._nodeDataStorage = new qs, this.name = (0, fs.l)(this, Ls, void 0), this.id = ((0, fs.l)(this, Vs), (0, fs.l)(this, Fs, void 0)), this.uniqueId = ((0, fs.l)(this, is), (0, fs.l)(this, Os, void 0)), this.state = ((0, fs.l)(this, ps), (0, fs.l)(this, us, "")), this.metadata = ((0, fs.l)(this, gs), (0, fs.l)(this, es, null)), this._internalMetadata = (0, fs.l)(this, Rs), this.reservedDataStore = null, this._accessibilityTag = null, this.onAccessibilityTagChangedObservable = new Ys.c, this._parentContainer = null, this.animations = [], this._ranges = {}, this.onReady = null, this._currentRenderId = -1, this._parentUpdateId = -1, this._childUpdateId = -1, this._waitingParentId = null, this._waitingParentInstanceIndex = null, this._waitingParsedUniqueId = null, this._cache = {}, this._parentNode = null, this._children = null, this._worldMatrix = Bs.d.Identity(), this._worldMatrixDeterminant = 0, this._worldMatrixDeterminantIsDirty = !0, this._animationPropertiesOverride = null, this._isNode = !0, this.f_ = new Ys.c, this._onDisposeObserver = null, this._behaviors = new Array, this.name = ss, this.id = ss, this._scene = ds || Xs.c.LastCreatedScene, this.uniqueId = this._scene.getUniqueId(), this._initCache(), xs && this._addToSceneRootNodes()
         }
-        vY() {
+        x_() {
           return this._scene
         }
-        uL() {
-          return this._scene.uL()
+        IK() {
+          return this._scene.IK()
         }
-        addBehavior(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          return -1 !== this._behaviors.indexOf(UU) || (UU.init(), this._scene.isLoading && !uU ? this._scene.onDataLoadedObservable.addOnce((() => {
-            this._behaviors.includes(UU) && UU.attach(this)
-          })) : UU.attach(this), this._behaviors.push(UU)), this
+        addBehavior(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          return -1 !== this._behaviors.indexOf(ss) || (ss.init(), this._scene.isLoading && !ds ? this._scene.onDataLoadedObservable.addOnce((() => {
+            this._behaviors.includes(ss) && ss.attach(this)
+          })) : ss.attach(this), this._behaviors.push(ss)), this
         }
-        removeBehavior(UU) {
-          const uU = this._behaviors.indexOf(UU);
-          return -1 === uU || (this._behaviors.splice(uU, 1), UU.detach()), this
+        removeBehavior(ss) {
+          const ds = this._behaviors.indexOf(ss);
+          return -1 === ds || (this._behaviors.splice(ds, 1), ss.detach()), this
         }
         get behaviors() {
           return this._behaviors
         }
-        getBehaviorByName(UU) {
-          for (const uU of this._behaviors)
-            if (uU.name === UU) return uU;
+        getBehaviorByName(ss) {
+          for (const ds of this._behaviors)
+            if (ds.name === ss) return ds;
           return null
         }
         getWorldMatrix() {
@@ -625,13 +625,13 @@ export const modules = {
         _initCache() {
           this._cache = {}
         }
-        updateCache(UU) {
-          !UU && this.isSynchronized() || this._updateCache()
+        updateCache(ss) {
+          !ss && this.isSynchronized() || this._updateCache()
         }
-        _getActionManagerForTrigger(UU) {
-          return this.parent ? this.parent._getActionManagerForTrigger(UU, !1) : null
+        _getActionManagerForTrigger(ss) {
+          return this.parent ? this.parent._getActionManagerForTrigger(ss, !1) : null
         }
-        _updateCache(UU) {}
+        _updateCache(ss) {}
         _isSynchronized() {
           return !0
         }
@@ -647,238 +647,238 @@ export const modules = {
         isReady() {
           return this._nodeDataStorage._isReady
         }
-        SaU(UU) {
+        MJs(ss) {
           return this._currentRenderId = Number.MAX_VALUE, this._isDirty = !0, this
         }
         isEnabled() {
           return !1 === (!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0]) ? this._nodeDataStorage._isEnabled : !!this._nodeDataStorage._isEnabled && this._nodeDataStorage._isParentEnabled
         }
         _hasEffectiveEnabledStateObservers() {
-          const UU = this._nodeDataStorage._onEffectiveEnabledStateChangedObservable;
-          return !!UU && UU.hasObservers()
+          const ss = this._nodeDataStorage._onEffectiveEnabledStateChangedObservable;
+          return !!ss && ss.hasObservers()
         }
         _syncParentEnabledState() {
-          const UU = this._hasEffectiveEnabledStateObservers(),
-            uU = UU ? this.isEnabled() : null;
+          const ss = this._hasEffectiveEnabledStateObservers(),
+            ds = ss ? this.isEnabled() : null;
           if (this._nodeDataStorage._isParentEnabled = !this._parentNode || this._parentNode.isEnabled(), this._children)
-            for (const FU of this._children) FU._syncParentEnabledState();
-          if (UU) {
-            const UU = this.isEnabled();
-            UU !== uU && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(UU)
+            for (const xs of this._children) xs._syncParentEnabledState();
+          if (ss) {
+            const ss = this.isEnabled();
+            ss !== ds && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(ss)
           }
         }
-        QG(UU) {
-          if (this._nodeDataStorage._isEnabled === UU) return;
-          const uU = this._hasEffectiveEnabledStateObservers(),
-            FU = uU ? this.isEnabled() : null;
-          if (this._nodeDataStorage._isEnabled = UU, this._syncParentEnabledState(), this._nodeDataStorage._onEnabledStateChangedObservable.notifyObservers(UU), uU) {
-            const UU = this.isEnabled();
-            UU !== FU && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(UU)
+        dW(ss) {
+          if (this._nodeDataStorage._isEnabled === ss) return;
+          const ds = this._hasEffectiveEnabledStateObservers(),
+            xs = ds ? this.isEnabled() : null;
+          if (this._nodeDataStorage._isEnabled = ss, this._syncParentEnabledState(), this._nodeDataStorage._onEnabledStateChangedObservable.notifyObservers(ss), ds) {
+            const ss = this.isEnabled();
+            ss !== xs && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(ss)
           }
         }
-        isDescendantOf(UU) {
-          return !!this.parent && (this.parent === UU || this.parent.isDescendantOf(UU))
+        isDescendantOf(ss) {
+          return !!this.parent && (this.parent === ss || this.parent.isDescendantOf(ss))
         }
-        _getDescendants(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-            FU = arguments.length > 2 ? arguments[2] : void 0;
+        _getDescendants(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+            xs = arguments.length > 2 ? arguments[2] : void 0;
           if (this._children)
-            for (let tU = 0; tU < this._children.length; tU++) {
-              const aU = this._children[tU];
-              FU && !FU(aU) || UU.push(aU), uU || aU._getDescendants(UU, !1, FU)
+            for (let fs = 0; fs < this._children.length; fs++) {
+              const Bs = this._children[fs];
+              xs && !xs(Bs) || ss.push(Bs), ds || Bs._getDescendants(ss, !1, xs)
             }
         }
-        getDescendants(UU, uU) {
-          const FU = [];
-          return this._getDescendants(FU, UU, uU), FU
+        getDescendants(ss, ds) {
+          const xs = [];
+          return this._getDescendants(xs, ss, ds), xs
         }
-        getChildMeshes(UU, uU) {
-          const FU = [];
-          return this._getDescendants(FU, UU, (UU => (!uU || uU(UU)) && void 0 !== UU.cullingStrategy)), FU
+        getChildMeshes(ss, ds) {
+          const xs = [];
+          return this._getDescendants(xs, ss, (ss => (!ds || ds(ss)) && void 0 !== ss.cullingStrategy)), xs
         }
-        getChildren(UU) {
-          let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          return this.getDescendants(uU, UU)
+        getChildren(ss) {
+          let ds = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          return this.getDescendants(ds, ss)
         }
-        _setReady(UU) {
-          UU !== this._nodeDataStorage._isReady && (UU ? (this.onReady && this.onReady(this), this._nodeDataStorage._isReady = !0) : this._nodeDataStorage._isReady = !1)
+        _setReady(ss) {
+          ss !== this._nodeDataStorage._isReady && (ss ? (this.onReady && this.onReady(this), this._nodeDataStorage._isReady = !0) : this._nodeDataStorage._isReady = !1)
         }
-        getAnimationByName(UU) {
-          for (let uU = 0; uU < this.animations.length; uU++) {
-            const FU = this.animations[uU];
-            if (FU.name === UU) return FU
+        getAnimationByName(ss) {
+          for (let ds = 0; ds < this.animations.length; ds++) {
+            const xs = this.animations[ds];
+            if (xs.name === ss) return xs
           }
           return null
         }
-        createAnimationRange(uU, FU, tU) {
-          if (!this._ranges[uU]) {
-            this._ranges[uU] = UU._AnimationRangeFactory(uU, FU, tU);
-            for (let UU = 0, aU = this.animations.length; UU < aU; UU++) this.animations[UU] && this.animations[UU].createRange(uU, FU, tU)
+        createAnimationRange(ds, xs, fs) {
+          if (!this._ranges[ds]) {
+            this._ranges[ds] = ss._AnimationRangeFactory(ds, xs, fs);
+            for (let ss = 0, Bs = this.animations.length; ss < Bs; ss++) this.animations[ss] && this.animations[ss].createRange(ds, xs, fs)
           }
         }
-        deleteAnimationRange(UU) {
-          let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          for (let FU = 0, tU = this.animations.length; FU < tU; FU++) this.animations[FU] && this.animations[FU].deleteRange(UU, uU);
-          this._ranges[UU] = null
+        deleteAnimationRange(ss) {
+          let ds = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          for (let xs = 0, fs = this.animations.length; xs < fs; xs++) this.animations[xs] && this.animations[xs].deleteRange(ss, ds);
+          this._ranges[ss] = null
         }
-        getAnimationRange(UU) {
-          return this._ranges[UU] || null
+        getAnimationRange(ss) {
+          return this._ranges[ss] || null
         }
-        clone(uU, FU, tU) {
-          const aU = dU.b.Clone((() => new UU(uU, this.vY())), this);
-          if (FU && (aU.parent = FU), !tU) {
-            const UU = this.getDescendants(!0);
-            for (let FU = 0; FU < UU.length; FU++) {
-              const tU = UU[FU];
-              tU.clone(uU + "." + tU.name, aU)
+        clone(ds, xs, fs) {
+          const Bs = Es.b.Clone((() => new ss(ds, this.x_())), this);
+          if (xs && (Bs.parent = xs), !fs) {
+            const ss = this.getDescendants(!0);
+            for (let xs = 0; xs < ss.length; xs++) {
+              const fs = ss[xs];
+              fs.clone(ds + "." + fs.name, Bs)
             }
           }
-          return aU
+          return Bs
         }
         getAnimationRanges() {
-          const UU = [];
-          let uU;
-          for (uU in this._ranges) UU.push(this._ranges[uU]);
-          return UU
+          const ss = [];
+          let ds;
+          for (ds in this._ranges) ss.push(this._ranges[ds]);
+          return ss
         }
-        beginAnimation(UU, uU, FU, tU) {
-          const aU = this.getAnimationRange(UU);
-          return aU ? this._scene.beginAnimation(this, aU.from, aU.to, uU, FU, tU) : null
+        beginAnimation(ss, ds, xs, fs) {
+          const Bs = this.getAnimationRange(ss);
+          return Bs ? this._scene.beginAnimation(this, Bs.from, Bs.to, ds, xs, fs) : null
         }
         serializeAnimationRanges() {
-          const UU = [];
-          for (const uU in this._ranges) {
-            const FU = this._ranges[uU];
-            if (!FU) continue;
-            const tU = {};
-            tU.name = uU, tU.from = FU.from, tU.to = FU.to, UU.push(tU)
+          const ss = [];
+          for (const ds in this._ranges) {
+            const xs = this._ranges[ds];
+            if (!xs) continue;
+            const fs = {};
+            fs.name = ds, fs.from = xs.from, fs.to = xs.to, ss.push(fs)
           }
-          return UU
+          return ss
         }
-        computeWorldMatrix(UU) {
-          return this._worldMatrix || (this._worldMatrix = aU.e.Identity()), this._worldMatrix
+        computeWorldMatrix(ss) {
+          return this._worldMatrix || (this._worldMatrix = Bs.d.Identity()), this._worldMatrix
         }
-        dispose(UU) {
-          let uU = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          if (this._nodeDataStorage._isDisposed = !0, !UU) {
-            const FU = this.getDescendants(!0);
-            for (const tU of FU) tU.dispose(UU, uU)
+        dispose(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          if (this._nodeDataStorage._isDisposed = !0, !ss) {
+            const xs = this.getDescendants(!0);
+            for (const fs of xs) fs.dispose(ss, ds)
           }
-          this.parent ? this.parent = null : this._removeFromSceneRootNodes(), this.EY.notifyObservers(this), this.EY.clear(), this.onEnabledStateChangedObservable.clear(), this._nodeDataStorage._onEffectiveEnabledStateChangedObservable?.clear(), this.onClonedObservable.clear();
-          for (const FU of this._behaviors) FU.detach();
+          this.parent ? this.parent = null : this._removeFromSceneRootNodes(), this.f_.notifyObservers(this), this.f_.clear(), this.onEnabledStateChangedObservable.clear(), this._nodeDataStorage._onEffectiveEnabledStateChangedObservable?.clear(), this.onClonedObservable.clear();
+          for (const xs of this._behaviors) xs.detach();
           this._behaviors.length = 0, this.metadata = null
         }
-        static ParseAnimationRanges(UU, uU, FU) {
-          if (uU.Ie)
-            for (let tU = 0; tU < uU.Ie.length; tU++) {
-              const FU = uU.Ie[tU];
-              UU.createAnimationRange(FU.name, FU.from, FU.to)
+        static ParseAnimationRanges(ss, ds, xs) {
+          if (ds.pL)
+            for (let fs = 0; fs < ds.pL.length; fs++) {
+              const xs = ds.pL[fs];
+              ss.createAnimationRange(xs.name, xs.from, xs.to)
             }
         }
         getHierarchyBoundingVectors() {
-          let UU, uU, FU = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-            tU = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          this.vY().incrementRenderId(), this.computeWorldMatrix(!0);
-          const gU = this;
-          if (gU.nD && gU.LJ) {
-            const FU = gU.nD();
-            UU = FU.boundingBox.minimumWorld.clone(), uU = FU.boundingBox.maximumWorld.clone()
-          } else UU = new aU.p(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), uU = new aU.p(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-          if (FU) {
-            const FU = this.getDescendants(!1);
-            for (const gU of FU) {
-              const FU = gU;
-              if (FU.computeWorldMatrix(!0), tU && !tU(FU)) continue;
-              if (!FU.nD || 0 === FU.getTotalVertices()) continue;
-              const pU = FU.nD().boundingBox,
-                nU = pU.minimumWorld,
-                NU = pU.maximumWorld;
-              aU.p.CheckExtends(nU, UU, uU), aU.p.CheckExtends(NU, UU, uU)
+          let ss, ds, xs = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+            fs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          this.x_().incrementRenderId(), this.computeWorldMatrix(!0);
+          const Gs = this;
+          if (Gs.A_ && Gs.KU) {
+            const xs = Gs.A_();
+            ss = xs.boundingBox.minimumWorld.clone(), ds = xs.boundingBox.maximumWorld.clone()
+          } else ss = new Bs.o(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), ds = new Bs.o(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
+          if (xs) {
+            const xs = this.getDescendants(!1);
+            for (const Gs of xs) {
+              const xs = Gs;
+              if (xs.computeWorldMatrix(!0), fs && !fs(xs)) continue;
+              if (!xs.A_ || 0 === xs.getTotalVertices()) continue;
+              const Ys = xs.A_().boundingBox,
+                Xs = Ys.minimumWorld,
+                rs = Ys.maximumWorld;
+              Bs.o.CheckExtends(Xs, ss, ds), Bs.o.CheckExtends(rs, ss, ds)
             }
           }
           return {
-            min: UU,
-            max: uU
+            min: ss,
+            max: ds
           }
         }
       }, (() => {
-        const aU = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        uU = [(0, gU.K)()], FU = [(0, gU.K)()], oU = [(0, gU.K)()], WU = [(0, gU.K)()], KU = [(0, gU.K)()], (0, tU.j)(null, null, uU, {
+        const Bs = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        ds = [(0, Gs.I)()], xs = [(0, Gs.I)()], Ns = [(0, Gs.I)()], Ks = [(0, Gs.I)()], ws = [(0, Gs.I)()], (0, fs.h)(null, null, ds, {
           kind: "field",
           name: "name",
           static: !1,
           private: !1,
           access: {
-            has: UU => "name" in UU,
-            get: UU => UU.name,
-            set: (UU, uU) => {
-              UU.name = uU
+            has: ss => "name" in ss,
+            get: ss => ss.name,
+            set: (ss, ds) => {
+              ss.name = ds
             }
           },
-          metadata: aU
-        }, xU, LU), (0, tU.j)(null, null, FU, {
+          metadata: Bs
+        }, Ls, Vs), (0, fs.h)(null, null, xs, {
           kind: "field",
           name: "id",
           static: !1,
           private: !1,
           access: {
-            has: UU => "id" in UU,
-            get: UU => UU.id,
-            set: (UU, uU) => {
-              UU.id = uU
+            has: ss => "id" in ss,
+            get: ss => ss.id,
+            set: (ss, ds) => {
+              ss.id = ds
             }
           },
-          metadata: aU
-        }, eU, bU), (0, tU.j)(null, null, oU, {
+          metadata: Bs
+        }, Fs, is), (0, fs.h)(null, null, Ns, {
           kind: "field",
           name: "uniqueId",
           static: !1,
           private: !1,
           access: {
-            has: UU => "uniqueId" in UU,
-            get: UU => UU.uniqueId,
-            set: (UU, uU) => {
-              UU.uniqueId = uU
+            has: ss => "uniqueId" in ss,
+            get: ss => ss.uniqueId,
+            set: (ss, ds) => {
+              ss.uniqueId = ds
             }
           },
-          metadata: aU
-        }, qU, CU), (0, tU.j)(null, null, WU, {
+          metadata: Bs
+        }, Os, ps), (0, fs.h)(null, null, Ks, {
           kind: "field",
           name: "state",
           static: !1,
           private: !1,
           access: {
-            has: UU => "state" in UU,
-            get: UU => UU.state,
-            set: (UU, uU) => {
-              UU.state = uU
+            has: ss => "state" in ss,
+            get: ss => ss.state,
+            set: (ss, ds) => {
+              ss.state = ds
             }
           },
-          metadata: aU
-        }, vU, iU), (0, tU.j)(null, null, KU, {
+          metadata: Bs
+        }, us, gs), (0, fs.h)(null, null, ws, {
           kind: "field",
           name: "metadata",
           static: !1,
           private: !1,
           access: {
-            has: UU => "metadata" in UU,
-            get: UU => UU.metadata,
-            set: (UU, uU) => {
-              UU.metadata = uU
+            has: ss => "metadata" in ss,
+            get: ss => ss.metadata,
+            set: (ss, ds) => {
+              ss.metadata = ds
             }
           },
-          metadata: aU
-        }, sU, GU), aU && Object.defineProperty(UU, Symbol.metadata, {
+          metadata: Bs
+        }, es, Rs), Bs && Object.defineProperty(ss, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: aU
+          value: Bs
         })
-      })(), UU._AnimationRangeFactory = (UU, uU, FU) => {
-        throw (0, NU.i)("AnimationRange")
-      }, UU._NodeConstructors = {}, UU
+      })(), ss._AnimationRangeFactory = (ss, ds, xs) => {
+        throw (0, rs.h)("AnimationRange")
+      }, ss._NodeConstructors = {}, ss
     })()
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

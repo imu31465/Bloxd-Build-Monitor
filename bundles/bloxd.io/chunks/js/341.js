@@ -1,632 +1,632 @@
 export const id = 341;
 export const ids = [341];
 export const modules = {
-  44872: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => CU,
-      e: () => ZU,
-      i: () => eU,
-      m: () => bU,
-      o: () => WU,
-      p: () => LU,
-      q: () => xU,
-      u: () => KU
+  44815: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => ps,
+      e: () => ys,
+      f: () => Fs,
+      j: () => is,
+      m: () => Ks,
+      p: () => Vs,
+      s: () => Ls,
+      w: () => ws
     });
-    var tU = FU(40401),
-      aU = FU(40516),
-      gU = FU(40429),
-      pU = FU(44875),
-      nU = FU(43979),
-      NU = FU(43787),
-      dU = FU(43813),
-      AU = FU(43795),
-      oU = FU(40440);
-    const WU = Object.freeze(new tU.h(0, 0, 0, 0)),
-      KU = Object.freeze(tU.p.Zero()),
-      xU = Object.freeze(tU.n.Zero()),
-      LU = Object.freeze(NU.c.Zero()),
-      eU = Object.freeze(aU.c.Black()),
-      bU = Object.freeze(new aU.e(0, 0, 0, 0)),
-      qU = {
+    var fs = xs(40273),
+      Bs = xs(40390),
+      Gs = xs(40301),
+      Ys = xs(44821),
+      Xs = xs(43930),
+      rs = xs(43732),
+      Es = xs(43769),
+      qs = xs(43740),
+      Ns = xs(40317);
+    const Ks = Object.freeze(new fs.f(0, 0, 0, 0)),
+      ws = Object.freeze(fs.o.Zero()),
+      Ls = Object.freeze(fs.m.Zero()),
+      Vs = Object.freeze(rs.c.Zero()),
+      Fs = Object.freeze(Bs.c.Black()),
+      is = Object.freeze(new Bs.d(0, 0, 0, 0)),
+      Os = {
         key: 0,
         repeatCount: 0,
-        rU: 2
+        gJ: 2
       };
-    class CU {
-      static _PrepareAnimation(UU, uU, FU, gU, pU, nU, dU, AU) {
-        let oU;
-        if (!isNaN(parseFloat(pU)) && isFinite(pU) ? oU = CU.ANIMATIONTYPE_FLOAT : pU instanceof tU.h ? oU = CU.ANIMATIONTYPE_QUATERNION : pU instanceof tU.p ? oU = CU.ANIMATIONTYPE_VECTOR3 : pU instanceof tU.n ? oU = CU.ANIMATIONTYPE_VECTOR2 : pU instanceof aU.c ? oU = CU.ANIMATIONTYPE_COLOR3 : pU instanceof aU.e ? oU = CU.ANIMATIONTYPE_COLOR4 : pU instanceof NU.c && (oU = CU.ANIMATIONTYPE_SIZE), void 0 == oU) return null;
-        const WU = new CU(UU, uU, FU, oU, dU),
-          KU = [{
+    class ps {
+      static _PrepareAnimation(ss, ds, xs, Gs, Ys, Xs, Es, qs) {
+        let Ns;
+        if (!isNaN(parseFloat(Ys)) && isFinite(Ys) ? Ns = ps.ANIMATIONTYPE_FLOAT : Ys instanceof fs.f ? Ns = ps.ANIMATIONTYPE_QUATERNION : Ys instanceof fs.o ? Ns = ps.ANIMATIONTYPE_VECTOR3 : Ys instanceof fs.m ? Ns = ps.ANIMATIONTYPE_VECTOR2 : Ys instanceof Bs.c ? Ns = ps.ANIMATIONTYPE_COLOR3 : Ys instanceof Bs.d ? Ns = ps.ANIMATIONTYPE_COLOR4 : Ys instanceof rs.c && (Ns = ps.ANIMATIONTYPE_SIZE), void 0 == Ns) return null;
+        const Ks = new ps(ss, ds, xs, Ns, Es),
+          ws = [{
             frame: 0,
-            value: pU
+            value: Ys
           }, {
-            frame: gU,
-            value: nU
+            frame: Gs,
+            value: Xs
           }];
-        return WU.setKeys(KU), void 0 !== AU && WU.setEasingFunction(AU), WU
+        return Ks.setKeys(ws), void 0 !== qs && Ks.setEasingFunction(qs), Ks
       }
       get runtimeAnimations() {
         return this._runtimeAnimations
       }
       get hasRunningRuntimeAnimations() {
-        for (const UU of this._runtimeAnimations)
-          if (!UU.isStopped()) return !0;
+        for (const ss of this._runtimeAnimations)
+          if (!ss.isStopped()) return !0;
         return !1
       }
-      constructor(UU, uU, FU, tU, aU, gU) {
-        this.name = UU, this.targetProperty = uU, this.framePerSecond = FU, this.dataType = tU, this.rU = aU, this.enableBlending = gU, this._easingFunction = null, this._runtimeAnimations = new Array, this._events = new Array, this.blendingSpeed = .01, this._ranges = {}, this._coreAnimation = null, this.targetPropertyPath = uU.split("."), this.dataType = tU, this.rU = void 0 === aU ? CU.ANIMATIONLOOPMODE_CYCLE : aU, this.uniqueId = CU._UniqueIdGenerator++
+      constructor(ss, ds, xs, fs, Bs, Gs) {
+        this.name = ss, this.targetProperty = ds, this.framePerSecond = xs, this.dataType = fs, this.gJ = Bs, this.enableBlending = Gs, this._easingFunction = null, this._runtimeAnimations = new Array, this._events = new Array, this.blendingSpeed = .01, this._ranges = {}, this._coreAnimation = null, this.targetPropertyPath = ds.split("."), this.dataType = fs, this.gJ = void 0 === Bs ? ps.ANIMATIONLOOPMODE_CYCLE : Bs, this.uniqueId = ps._UniqueIdGenerator++
       }
-      toString(UU) {
-        let uU = "Name: " + this.name + ", property: " + this.targetProperty;
-        if (uU += ", datatype: " + ["Float", "tL", "Quaternion", "Matrix", "Color3", "Vector2"][this.dataType], uU += ", nKeys: " + (this._keys ? this._keys.length : "none"), uU += ", nRanges: " + (this._ranges ? Object.keys(this._ranges).length : "none"), UU) {
-          uU += ", Ranges: {";
-          let UU = !0;
-          for (const FU in this._ranges) UU || (uU += ", "), UU = !1, uU += FU;
-          uU += "}"
+      toString(ss) {
+        let ds = "Name: " + this.name + ", property: " + this.targetProperty;
+        if (ds += ", datatype: " + ["Float", "kK", "Quaternion", "Matrix", "Color3", "Vector2"][this.dataType], ds += ", nKeys: " + (this._keys ? this._keys.length : "none"), ds += ", nRanges: " + (this._ranges ? Object.keys(this._ranges).length : "none"), ss) {
+          ds += ", Ranges: {";
+          let ss = !0;
+          for (const xs in this._ranges) ss || (ds += ", "), ss = !1, ds += xs;
+          ds += "}"
         }
-        return uU
+        return ds
       }
-      addEvent(UU) {
-        this._events.push(UU), this._events.sort(((UU, uU) => UU.frame - uU.frame))
+      addEvent(ss) {
+        this._events.push(ss), this._events.sort(((ss, ds) => ss.frame - ds.frame))
       }
-      removeEvents(UU) {
-        for (let uU = 0; uU < this._events.length; uU++) this._events[uU].frame === UU && (this._events.splice(uU, 1), uU--)
+      removeEvents(ss) {
+        for (let ds = 0; ds < this._events.length; ds++) this._events[ds].frame === ss && (this._events.splice(ds, 1), ds--)
       }
       getEvents() {
         return this._events
       }
-      createRange(UU, uU, FU) {
-        this._ranges[UU] || (this._ranges[UU] = new pU.d(UU, uU, FU))
+      createRange(ss, ds, xs) {
+        this._ranges[ss] || (this._ranges[ss] = new Ys.e(ss, ds, xs))
       }
-      deleteRange(UU) {
-        let uU = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const FU = this._ranges[UU];
-        if (FU) {
-          if (uU) {
-            const UU = FU.from,
-              uU = FU.to;
-            for (let FU = this._keys.length - 1; FU >= 0; FU--) this._keys[FU].frame >= UU && this._keys[FU].frame <= uU && this._keys.splice(FU, 1)
+      deleteRange(ss) {
+        let ds = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const xs = this._ranges[ss];
+        if (xs) {
+          if (ds) {
+            const ss = xs.from,
+              ds = xs.to;
+            for (let xs = this._keys.length - 1; xs >= 0; xs--) this._keys[xs].frame >= ss && this._keys[xs].frame <= ds && this._keys.splice(xs, 1)
           }
-          this._ranges[UU] = null
+          this._ranges[ss] = null
         }
       }
-      getRange(UU) {
-        return this._ranges[UU]
+      getRange(ss) {
+        return this._ranges[ss]
       }
       getKeys() {
         return this._keys
       }
       getHighestFrame() {
-        let UU = 0;
-        for (let uU = 0, FU = this._keys.length; uU < FU; uU++) UU < this._keys[uU].frame && (UU = this._keys[uU].frame);
-        return UU
+        let ss = 0;
+        for (let ds = 0, xs = this._keys.length; ds < xs; ds++) ss < this._keys[ds].frame && (ss = this._keys[ds].frame);
+        return ss
       }
       getEasingFunction() {
         return this._easingFunction
       }
-      setEasingFunction(UU) {
-        this._easingFunction = UU
+      setEasingFunction(ss) {
+        this._easingFunction = ss
       }
-      floatInterpolateFunction(UU, uU, FU) {
-        return (0, gU.Lerp)(UU, uU, FU)
+      floatInterpolateFunction(ss, ds, xs) {
+        return (0, Gs.Lerp)(ss, ds, xs)
       }
-      floatInterpolateFunctionWithTangents(UU, uU, FU, tU, aU) {
-        return (0, gU.Hermite)(UU, uU, FU, tU, aU)
+      floatInterpolateFunctionWithTangents(ss, ds, xs, fs, Bs) {
+        return (0, Gs.Hermite)(ss, ds, xs, fs, Bs)
       }
-      quaternionInterpolateFunction(UU, uU, FU) {
-        return tU.h.Slerp(UU, uU, FU)
+      quaternionInterpolateFunction(ss, ds, xs) {
+        return fs.f.Slerp(ss, ds, xs)
       }
-      quaternionInterpolateFunctionWithTangents(UU, uU, FU, aU, gU) {
-        return tU.h.Hermite(UU, uU, FU, aU, gU).normalize()
+      quaternionInterpolateFunctionWithTangents(ss, ds, xs, Bs, Gs) {
+        return fs.f.Hermite(ss, ds, xs, Bs, Gs).normalize()
       }
-      vector3InterpolateFunction(UU, uU, FU) {
-        return tU.p.Lerp(UU, uU, FU)
+      vector3InterpolateFunction(ss, ds, xs) {
+        return fs.o.Lerp(ss, ds, xs)
       }
-      vector3InterpolateFunctionWithTangents(UU, uU, FU, aU, gU) {
-        return tU.p.Hermite(UU, uU, FU, aU, gU)
+      vector3InterpolateFunctionWithTangents(ss, ds, xs, Bs, Gs) {
+        return fs.o.Hermite(ss, ds, xs, Bs, Gs)
       }
-      vector2InterpolateFunction(UU, uU, FU) {
-        return tU.n.Lerp(UU, uU, FU)
+      vector2InterpolateFunction(ss, ds, xs) {
+        return fs.m.Lerp(ss, ds, xs)
       }
-      vector2InterpolateFunctionWithTangents(UU, uU, FU, aU, gU) {
-        return tU.n.Hermite(UU, uU, FU, aU, gU)
+      vector2InterpolateFunctionWithTangents(ss, ds, xs, Bs, Gs) {
+        return fs.m.Hermite(ss, ds, xs, Bs, Gs)
       }
-      sizeInterpolateFunction(UU, uU, FU) {
-        return NU.c.Lerp(UU, uU, FU)
+      sizeInterpolateFunction(ss, ds, xs) {
+        return rs.c.Lerp(ss, ds, xs)
       }
-      color3InterpolateFunction(UU, uU, FU) {
-        return aU.c.Lerp(UU, uU, FU)
+      color3InterpolateFunction(ss, ds, xs) {
+        return Bs.c.Lerp(ss, ds, xs)
       }
-      color3InterpolateFunctionWithTangents(UU, uU, FU, tU, gU) {
-        return aU.c.Hermite(UU, uU, FU, tU, gU)
+      color3InterpolateFunctionWithTangents(ss, ds, xs, fs, Gs) {
+        return Bs.c.Hermite(ss, ds, xs, fs, Gs)
       }
-      color4InterpolateFunction(UU, uU, FU) {
-        return aU.e.Lerp(UU, uU, FU)
+      color4InterpolateFunction(ss, ds, xs) {
+        return Bs.d.Lerp(ss, ds, xs)
       }
-      color4InterpolateFunctionWithTangents(UU, uU, FU, tU, gU) {
-        return aU.e.Hermite(UU, uU, FU, tU, gU)
+      color4InterpolateFunctionWithTangents(ss, ds, xs, fs, Gs) {
+        return Bs.d.Hermite(ss, ds, xs, fs, Gs)
       }
-      _getKeyValue(UU) {
-        return "function" === typeof UU ? UU() : UU
+      _getKeyValue(ss) {
+        return "function" === typeof ss ? ss() : ss
       }
-      evaluate(UU) {
-        return qU.key = 0, this._interpolate(UU, qU)
+      evaluate(ss) {
+        return Os.key = 0, this._interpolate(ss, Os)
       }
-      _interpolate(UU, uU) {
-        let FU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (uU.rU === CU.ANIMATIONLOOPMODE_CONSTANT && uU.repeatCount > 0) return uU.highLimitValue.clone ? uU.highLimitValue.clone() : uU.highLimitValue;
-        const tU = this._keys;
-        let aU;
-        if (this._coreAnimation) aU = this._coreAnimation._key;
+      _interpolate(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (ds.gJ === ps.ANIMATIONLOOPMODE_CONSTANT && ds.repeatCount > 0) return ds.highLimitValue.clone ? ds.highLimitValue.clone() : ds.highLimitValue;
+        const fs = this._keys;
+        let Bs;
+        if (this._coreAnimation) Bs = this._coreAnimation._key;
         else {
-          const gU = tU.length;
-          for (aU = uU.key; aU >= 0 && UU < tU[aU].frame;) --aU;
-          for (; aU + 1 <= gU - 1 && UU >= tU[aU + 1].frame;) ++aU;
-          if (uU.key = aU, aU < 0) return FU ? void 0 : this._getKeyValue(tU[0].value);
-          if (aU + 1 > gU - 1) return FU ? void 0 : this._getKeyValue(tU[gU - 1].value);
-          this._key = aU
+          const Gs = fs.length;
+          for (Bs = ds.key; Bs >= 0 && ss < fs[Bs].frame;) --Bs;
+          for (; Bs + 1 <= Gs - 1 && ss >= fs[Bs + 1].frame;) ++Bs;
+          if (ds.key = Bs, Bs < 0) return xs ? void 0 : this._getKeyValue(fs[0].value);
+          if (Bs + 1 > Gs - 1) return xs ? void 0 : this._getKeyValue(fs[Gs - 1].value);
+          this._key = Bs
         }
-        const gU = tU[aU],
-          pU = tU[aU + 1];
-        if (FU && (UU === gU.frame || UU === pU.frame)) return;
-        const nU = this._getKeyValue(gU.value),
-          NU = this._getKeyValue(pU.value);
-        if (1 === gU.interpolation) return pU.frame > UU ? nU : NU;
-        const dU = void 0 !== gU.outTangent && void 0 !== pU.inTangent,
-          AU = pU.frame - gU.frame;
-        let oU = (UU - gU.frame) / AU;
-        const qU = gU.easingFunction || this.getEasingFunction();
-        switch (qU && (oU = qU.ease(oU)), this.dataType) {
-          case CU.ANIMATIONTYPE_FLOAT: {
-            const UU = dU ? this.floatInterpolateFunctionWithTangents(nU, gU.outTangent * AU, NU, pU.inTangent * AU, oU) : this.floatInterpolateFunction(nU, NU, oU);
-            switch (uU.rU) {
-              case CU.ANIMATIONLOOPMODE_CYCLE:
-              case CU.ANIMATIONLOOPMODE_CONSTANT:
-              case CU.ANIMATIONLOOPMODE_YOYO:
-                return UU;
-              case CU.ANIMATIONLOOPMODE_RELATIVE:
-              case CU.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return (uU.offsetValue ?? 0) * uU.repeatCount + UU
+        const Gs = fs[Bs],
+          Ys = fs[Bs + 1];
+        if (xs && (ss === Gs.frame || ss === Ys.frame)) return;
+        const Xs = this._getKeyValue(Gs.value),
+          rs = this._getKeyValue(Ys.value);
+        if (1 === Gs.interpolation) return Ys.frame > ss ? Xs : rs;
+        const Es = void 0 !== Gs.outTangent && void 0 !== Ys.inTangent,
+          qs = Ys.frame - Gs.frame;
+        let Ns = (ss - Gs.frame) / qs;
+        const Os = Gs.easingFunction || this.getEasingFunction();
+        switch (Os && (Ns = Os.ease(Ns)), this.dataType) {
+          case ps.ANIMATIONTYPE_FLOAT: {
+            const ss = Es ? this.floatInterpolateFunctionWithTangents(Xs, Gs.outTangent * qs, rs, Ys.inTangent * qs, Ns) : this.floatInterpolateFunction(Xs, rs, Ns);
+            switch (ds.gJ) {
+              case ps.ANIMATIONLOOPMODE_CYCLE:
+              case ps.ANIMATIONLOOPMODE_CONSTANT:
+              case ps.ANIMATIONLOOPMODE_YOYO:
+                return ss;
+              case ps.ANIMATIONLOOPMODE_RELATIVE:
+              case ps.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return (ds.offsetValue ?? 0) * ds.repeatCount + ss
             }
             break
           }
-          case CU.ANIMATIONTYPE_QUATERNION: {
-            const UU = dU ? this.quaternionInterpolateFunctionWithTangents(nU, gU.outTangent.scale(AU), NU, pU.inTangent.scale(AU), oU) : this.quaternionInterpolateFunction(nU, NU, oU);
-            switch (uU.rU) {
-              case CU.ANIMATIONLOOPMODE_CYCLE:
-              case CU.ANIMATIONLOOPMODE_CONSTANT:
-              case CU.ANIMATIONLOOPMODE_YOYO:
-                return UU;
-              case CU.ANIMATIONLOOPMODE_RELATIVE:
-              case CU.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return UU.addInPlace((uU.offsetValue || WU).scale(uU.repeatCount))
+          case ps.ANIMATIONTYPE_QUATERNION: {
+            const ss = Es ? this.quaternionInterpolateFunctionWithTangents(Xs, Gs.outTangent.scale(qs), rs, Ys.inTangent.scale(qs), Ns) : this.quaternionInterpolateFunction(Xs, rs, Ns);
+            switch (ds.gJ) {
+              case ps.ANIMATIONLOOPMODE_CYCLE:
+              case ps.ANIMATIONLOOPMODE_CONSTANT:
+              case ps.ANIMATIONLOOPMODE_YOYO:
+                return ss;
+              case ps.ANIMATIONLOOPMODE_RELATIVE:
+              case ps.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ss.addInPlace((ds.offsetValue || Ks).scale(ds.repeatCount))
             }
-            return UU
+            return ss
           }
-          case CU.ANIMATIONTYPE_VECTOR3: {
-            const UU = dU ? this.vector3InterpolateFunctionWithTangents(nU, gU.outTangent.scale(AU), NU, pU.inTangent.scale(AU), oU) : this.vector3InterpolateFunction(nU, NU, oU);
-            switch (uU.rU) {
-              case CU.ANIMATIONLOOPMODE_CYCLE:
-              case CU.ANIMATIONLOOPMODE_CONSTANT:
-              case CU.ANIMATIONLOOPMODE_YOYO:
-                return UU;
-              case CU.ANIMATIONLOOPMODE_RELATIVE:
-              case CU.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return UU.add((uU.offsetValue || KU).scale(uU.repeatCount))
-            }
-            break
-          }
-          case CU.ANIMATIONTYPE_VECTOR2: {
-            const UU = dU ? this.vector2InterpolateFunctionWithTangents(nU, gU.outTangent.scale(AU), NU, pU.inTangent.scale(AU), oU) : this.vector2InterpolateFunction(nU, NU, oU);
-            switch (uU.rU) {
-              case CU.ANIMATIONLOOPMODE_CYCLE:
-              case CU.ANIMATIONLOOPMODE_CONSTANT:
-              case CU.ANIMATIONLOOPMODE_YOYO:
-                return UU;
-              case CU.ANIMATIONLOOPMODE_RELATIVE:
-              case CU.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return UU.add((uU.offsetValue || xU).scale(uU.repeatCount))
+          case ps.ANIMATIONTYPE_VECTOR3: {
+            const ss = Es ? this.vector3InterpolateFunctionWithTangents(Xs, Gs.outTangent.scale(qs), rs, Ys.inTangent.scale(qs), Ns) : this.vector3InterpolateFunction(Xs, rs, Ns);
+            switch (ds.gJ) {
+              case ps.ANIMATIONLOOPMODE_CYCLE:
+              case ps.ANIMATIONLOOPMODE_CONSTANT:
+              case ps.ANIMATIONLOOPMODE_YOYO:
+                return ss;
+              case ps.ANIMATIONLOOPMODE_RELATIVE:
+              case ps.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ss.add((ds.offsetValue || ws).scale(ds.repeatCount))
             }
             break
           }
-          case CU.ANIMATIONTYPE_SIZE:
-            switch (uU.rU) {
-              case CU.ANIMATIONLOOPMODE_CYCLE:
-              case CU.ANIMATIONLOOPMODE_CONSTANT:
-              case CU.ANIMATIONLOOPMODE_YOYO:
-                return this.sizeInterpolateFunction(nU, NU, oU);
-              case CU.ANIMATIONLOOPMODE_RELATIVE:
-              case CU.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return this.sizeInterpolateFunction(nU, NU, oU).add((uU.offsetValue || LU).scale(uU.repeatCount))
+          case ps.ANIMATIONTYPE_VECTOR2: {
+            const ss = Es ? this.vector2InterpolateFunctionWithTangents(Xs, Gs.outTangent.scale(qs), rs, Ys.inTangent.scale(qs), Ns) : this.vector2InterpolateFunction(Xs, rs, Ns);
+            switch (ds.gJ) {
+              case ps.ANIMATIONLOOPMODE_CYCLE:
+              case ps.ANIMATIONLOOPMODE_CONSTANT:
+              case ps.ANIMATIONLOOPMODE_YOYO:
+                return ss;
+              case ps.ANIMATIONLOOPMODE_RELATIVE:
+              case ps.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ss.add((ds.offsetValue || Ls).scale(ds.repeatCount))
+            }
+            break
+          }
+          case ps.ANIMATIONTYPE_SIZE:
+            switch (ds.gJ) {
+              case ps.ANIMATIONLOOPMODE_CYCLE:
+              case ps.ANIMATIONLOOPMODE_CONSTANT:
+              case ps.ANIMATIONLOOPMODE_YOYO:
+                return this.sizeInterpolateFunction(Xs, rs, Ns);
+              case ps.ANIMATIONLOOPMODE_RELATIVE:
+              case ps.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return this.sizeInterpolateFunction(Xs, rs, Ns).add((ds.offsetValue || Vs).scale(ds.repeatCount))
             }
             break;
-          case CU.ANIMATIONTYPE_COLOR3: {
-            const UU = dU ? this.color3InterpolateFunctionWithTangents(nU, gU.outTangent.scale(AU), NU, pU.inTangent.scale(AU), oU) : this.color3InterpolateFunction(nU, NU, oU);
-            switch (uU.rU) {
-              case CU.ANIMATIONLOOPMODE_CYCLE:
-              case CU.ANIMATIONLOOPMODE_CONSTANT:
-              case CU.ANIMATIONLOOPMODE_YOYO:
-                return UU;
-              case CU.ANIMATIONLOOPMODE_RELATIVE:
-              case CU.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return UU.add((uU.offsetValue || eU).scale(uU.repeatCount))
+          case ps.ANIMATIONTYPE_COLOR3: {
+            const ss = Es ? this.color3InterpolateFunctionWithTangents(Xs, Gs.outTangent.scale(qs), rs, Ys.inTangent.scale(qs), Ns) : this.color3InterpolateFunction(Xs, rs, Ns);
+            switch (ds.gJ) {
+              case ps.ANIMATIONLOOPMODE_CYCLE:
+              case ps.ANIMATIONLOOPMODE_CONSTANT:
+              case ps.ANIMATIONLOOPMODE_YOYO:
+                return ss;
+              case ps.ANIMATIONLOOPMODE_RELATIVE:
+              case ps.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ss.add((ds.offsetValue || Fs).scale(ds.repeatCount))
             }
             break
           }
-          case CU.ANIMATIONTYPE_COLOR4: {
-            const UU = dU ? this.color4InterpolateFunctionWithTangents(nU, gU.outTangent.scale(AU), NU, pU.inTangent.scale(AU), oU) : this.color4InterpolateFunction(nU, NU, oU);
-            switch (uU.rU) {
-              case CU.ANIMATIONLOOPMODE_CYCLE:
-              case CU.ANIMATIONLOOPMODE_CONSTANT:
-              case CU.ANIMATIONLOOPMODE_YOYO:
-                return UU;
-              case CU.ANIMATIONLOOPMODE_RELATIVE:
-              case CU.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return UU.add((uU.offsetValue || bU).scale(uU.repeatCount))
+          case ps.ANIMATIONTYPE_COLOR4: {
+            const ss = Es ? this.color4InterpolateFunctionWithTangents(Xs, Gs.outTangent.scale(qs), rs, Ys.inTangent.scale(qs), Ns) : this.color4InterpolateFunction(Xs, rs, Ns);
+            switch (ds.gJ) {
+              case ps.ANIMATIONLOOPMODE_CYCLE:
+              case ps.ANIMATIONLOOPMODE_CONSTANT:
+              case ps.ANIMATIONLOOPMODE_YOYO:
+                return ss;
+              case ps.ANIMATIONLOOPMODE_RELATIVE:
+              case ps.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return ss.add((ds.offsetValue || is).scale(ds.repeatCount))
             }
             break
           }
-          case CU.ANIMATIONTYPE_MATRIX:
-            switch (uU.rU) {
-              case CU.ANIMATIONLOOPMODE_CYCLE:
-              case CU.ANIMATIONLOOPMODE_CONSTANT:
-              case CU.ANIMATIONLOOPMODE_YOYO:
-                return CU.AllowMatricesInterpolation ? this.matrixInterpolateFunction(nU, NU, oU, uU.workValue) : nU;
-              case CU.ANIMATIONLOOPMODE_RELATIVE:
-              case CU.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return nU
+          case ps.ANIMATIONTYPE_MATRIX:
+            switch (ds.gJ) {
+              case ps.ANIMATIONLOOPMODE_CYCLE:
+              case ps.ANIMATIONLOOPMODE_CONSTANT:
+              case ps.ANIMATIONLOOPMODE_YOYO:
+                return ps.AllowMatricesInterpolation ? this.matrixInterpolateFunction(Xs, rs, Ns, ds.workValue) : Xs;
+              case ps.ANIMATIONLOOPMODE_RELATIVE:
+              case ps.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return Xs
             }
         }
         return 0
       }
-      matrixInterpolateFunction(UU, uU, FU, aU) {
-        return CU.AllowMatrixDecomposeForInterpolation ? aU ? (tU.e.DecomposeLerpToRef(UU, uU, FU, aU), aU) : tU.e.DecomposeLerp(UU, uU, FU) : aU ? (tU.e.LerpToRef(UU, uU, FU, aU), aU) : tU.e.Lerp(UU, uU, FU)
+      matrixInterpolateFunction(ss, ds, xs, Bs) {
+        return ps.AllowMatrixDecomposeForInterpolation ? Bs ? (fs.d.DecomposeLerpToRef(ss, ds, xs, Bs), Bs) : fs.d.DecomposeLerp(ss, ds, xs) : Bs ? (fs.d.LerpToRef(ss, ds, xs, Bs), Bs) : fs.d.Lerp(ss, ds, xs)
       }
       clone() {
-        let UU = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const uU = new CU(this.name, this.targetPropertyPath.join("."), this.framePerSecond, this.dataType, this.rU);
-        if (uU.enableBlending = this.enableBlending, uU.blendingSpeed = this.blendingSpeed, this._keys && uU.setKeys(this._keys, !1, UU), this._ranges) {
-          uU._ranges = {};
-          for (const UU in this._ranges) {
-            const FU = this._ranges[UU];
-            FU && (uU._ranges[UU] = FU.clone())
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ds = new ps(this.name, this.targetPropertyPath.join("."), this.framePerSecond, this.dataType, this.gJ);
+        if (ds.enableBlending = this.enableBlending, ds.blendingSpeed = this.blendingSpeed, this._keys && ds.setKeys(this._keys, !1, ss), this._ranges) {
+          ds._ranges = {};
+          for (const ss in this._ranges) {
+            const xs = this._ranges[ss];
+            xs && (ds._ranges[ss] = xs.clone())
           }
         }
-        return uU
+        return ds
       }
-      setKeys(UU) {
-        let uU = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) this._keys = UU;
-        else if (this._keys = UU.slice(0), uU)
-          for (let FU = 0; FU < this._keys.length; FU++) {
-            const UU = this._keys[FU];
-            this._keys[FU] = {
-              frame: UU.frame,
-              value: UU.value.clone ? UU.value.clone() : UU.value,
-              inTangent: UU.inTangent && UU.inTangent.clone ? UU.inTangent.clone() : UU.inTangent,
-              outTangent: UU.outTangent && UU.outTangent.clone ? UU.outTangent.clone() : UU.outTangent,
-              interpolation: UU.interpolation,
-              lockedTangent: UU.lockedTangent,
-              easingFunction: UU.easingFunction
+      setKeys(ss) {
+        let ds = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) this._keys = ss;
+        else if (this._keys = ss.slice(0), ds)
+          for (let xs = 0; xs < this._keys.length; xs++) {
+            const ss = this._keys[xs];
+            this._keys[xs] = {
+              frame: ss.frame,
+              value: ss.value.clone ? ss.value.clone() : ss.value,
+              inTangent: ss.inTangent && ss.inTangent.clone ? ss.inTangent.clone() : ss.inTangent,
+              outTangent: ss.outTangent && ss.outTangent.clone ? ss.outTangent.clone() : ss.outTangent,
+              interpolation: ss.interpolation,
+              lockedTangent: ss.lockedTangent,
+              easingFunction: ss.easingFunction
             }
           }
       }
-      createKeyForFrame(UU) {
-        qU.key = 0;
-        const uU = this._interpolate(UU, qU, !0);
-        if (!uU) return this._keys[qU.key].frame === UU ? qU.key : qU.key + 1;
-        const FU = {
-          frame: UU,
-          value: uU.clone ? uU.clone() : uU
+      createKeyForFrame(ss) {
+        Os.key = 0;
+        const ds = this._interpolate(ss, Os, !0);
+        if (!ds) return this._keys[Os.key].frame === ss ? Os.key : Os.key + 1;
+        const xs = {
+          frame: ss,
+          value: ds.clone ? ds.clone() : ds
         };
-        return this._keys.splice(qU.key + 1, 0, FU), qU.key + 1
+        return this._keys.splice(Os.key + 1, 0, xs), Os.key + 1
       }
       serialize() {
-        const UU = {};
-        UU.name = this.name, UU.property = this.targetProperty, UU.framePerSecond = this.framePerSecond, UU.dataType = this.dataType, UU.loopBehavior = this.rU, UU.enableBlending = this.enableBlending, UU.blendingSpeed = this.blendingSpeed;
-        const uU = this.dataType;
-        UU.keys = [];
-        const FU = this.getKeys();
-        for (let tU = 0; tU < FU.length; tU++) {
-          const aU = FU[tU],
-            gU = {};
-          switch (gU.frame = aU.frame, uU) {
-            case CU.ANIMATIONTYPE_FLOAT:
-              gU.values = [aU.value], void 0 !== aU.inTangent && gU.values.push(aU.inTangent), void 0 !== aU.outTangent && (void 0 === aU.inTangent && gU.values.push(void 0), gU.values.push(aU.outTangent)), void 0 !== aU.interpolation && (void 0 === aU.inTangent && gU.values.push(void 0), void 0 === aU.outTangent && gU.values.push(void 0), gU.values.push(aU.interpolation));
+        const ss = {};
+        ss.name = this.name, ss.property = this.targetProperty, ss.framePerSecond = this.framePerSecond, ss.dataType = this.dataType, ss.loopBehavior = this.gJ, ss.enableBlending = this.enableBlending, ss.blendingSpeed = this.blendingSpeed;
+        const ds = this.dataType;
+        ss.keys = [];
+        const xs = this.getKeys();
+        for (let fs = 0; fs < xs.length; fs++) {
+          const Bs = xs[fs],
+            Gs = {};
+          switch (Gs.frame = Bs.frame, ds) {
+            case ps.ANIMATIONTYPE_FLOAT:
+              Gs.values = [Bs.value], void 0 !== Bs.inTangent && Gs.values.push(Bs.inTangent), void 0 !== Bs.outTangent && (void 0 === Bs.inTangent && Gs.values.push(void 0), Gs.values.push(Bs.outTangent)), void 0 !== Bs.interpolation && (void 0 === Bs.inTangent && Gs.values.push(void 0), void 0 === Bs.outTangent && Gs.values.push(void 0), Gs.values.push(Bs.interpolation));
               break;
-            case CU.ANIMATIONTYPE_QUATERNION:
-            case CU.ANIMATIONTYPE_MATRIX:
-            case CU.ANIMATIONTYPE_VECTOR3:
-            case CU.ANIMATIONTYPE_COLOR3:
-            case CU.ANIMATIONTYPE_COLOR4:
-              gU.values = aU.value.opU(), void 0 != aU.inTangent && gU.values.push(aU.inTangent.opU()), void 0 != aU.outTangent && (void 0 === aU.inTangent && gU.values.push(void 0), gU.values.push(aU.outTangent.opU())), void 0 !== aU.interpolation && (void 0 === aU.inTangent && gU.values.push(void 0), void 0 === aU.outTangent && gU.values.push(void 0), gU.values.push(aU.interpolation))
+            case ps.ANIMATIONTYPE_QUATERNION:
+            case ps.ANIMATIONTYPE_MATRIX:
+            case ps.ANIMATIONTYPE_VECTOR3:
+            case ps.ANIMATIONTYPE_COLOR3:
+            case ps.ANIMATIONTYPE_COLOR4:
+              Gs.values = Bs.value.cGs(), void 0 != Bs.inTangent && Gs.values.push(Bs.inTangent.cGs()), void 0 != Bs.outTangent && (void 0 === Bs.inTangent && Gs.values.push(void 0), Gs.values.push(Bs.outTangent.cGs())), void 0 !== Bs.interpolation && (void 0 === Bs.inTangent && Gs.values.push(void 0), void 0 === Bs.outTangent && Gs.values.push(void 0), Gs.values.push(Bs.interpolation))
           }
-          UU.keys.push(gU)
+          ss.keys.push(Gs)
         }
-        UU.Ie = [];
-        for (const tU in this._ranges) {
-          const uU = this._ranges[tU];
-          if (!uU) continue;
-          const FU = {};
-          FU.name = tU, FU.from = uU.from, FU.to = uU.to, UU.Ie.push(FU)
+        ss.pL = [];
+        for (const fs in this._ranges) {
+          const ds = this._ranges[fs];
+          if (!ds) continue;
+          const xs = {};
+          xs.name = fs, xs.from = ds.from, xs.to = ds.to, ss.pL.push(xs)
         }
-        return UU
+        return ss
       }
-      static _UniversalLerp(UU, uU, FU) {
-        const tU = UU.constructor;
-        return tU.Lerp ? tU.Lerp(UU, uU, FU) : tU.Slerp ? tU.Slerp(UU, uU, FU) : UU.toFixed ? UU * (1 - FU) + FU * uU : uU
+      static _UniversalLerp(ss, ds, xs) {
+        const fs = ss.constructor;
+        return fs.Lerp ? fs.Lerp(ss, ds, xs) : fs.Slerp ? fs.Slerp(ss, ds, xs) : ss.toFixed ? ss * (1 - xs) + xs * ds : ds
       }
     }
 
-    function vU(UU, uU, FU) {
-      let aU;
-      aU = "object" === typeof uU ? uU : {
-        referenceFrame: uU ?? 0,
-        range: FU,
+    function us(ss, ds, xs) {
+      let Bs;
+      Bs = "object" === typeof ds ? ds : {
+        referenceFrame: ds ?? 0,
+        range: xs,
         cloneOriginalAnimation: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
         clonedAnimationName: arguments.length > 4 ? arguments[4] : void 0
       };
-      let gU = UU;
-      aU.cloneOriginalAnimation && (gU = UU.clone(), gU.name = aU.clonedAnimationName || gU.name);
-      const pU = gU.getKeys();
-      if (!pU.length) return gU;
-      const nU = aU.referenceFrame && aU.referenceFrame >= 0 ? aU.referenceFrame : 0;
-      let NU = 0;
-      const dU = pU[0];
-      let AU = pU.length - 1;
-      const oU = pU[AU],
-        WU = {
-          referenceValue: dU.value,
-          referencePosition: tU.m.tL[0],
-          referenceQuaternion: tU.m.Quaternion[0],
-          referenceScaling: tU.m.tL[1],
-          keyPosition: tU.m.tL[2],
-          keyQuaternion: tU.m.Quaternion[1],
-          keyScaling: tU.m.tL[3]
+      let Gs = ss;
+      Bs.cloneOriginalAnimation && (Gs = ss.clone(), Gs.name = Bs.clonedAnimationName || Gs.name);
+      const Ys = Gs.getKeys();
+      if (!Ys.length) return Gs;
+      const Xs = Bs.referenceFrame && Bs.referenceFrame >= 0 ? Bs.referenceFrame : 0;
+      let rs = 0;
+      const Es = Ys[0];
+      let qs = Ys.length - 1;
+      const Ns = Ys[qs],
+        Ks = {
+          referenceValue: Es.value,
+          referencePosition: fs.k.kK[0],
+          referenceQuaternion: fs.k.Quaternion[0],
+          referenceScaling: fs.k.kK[1],
+          keyPosition: fs.k.kK[2],
+          keyQuaternion: fs.k.Quaternion[1],
+          keyScaling: fs.k.kK[3]
         };
-      let KU = dU.frame,
-        xU = oU.frame;
-      if (aU.range) {
-        const UU = gU.getRange(aU.range);
-        UU && (KU = UU.from, xU = UU.to)
-      } else KU = aU.fromFrame ?? KU, xU = aU.toFrame ?? xU;
-      KU !== dU.frame && (NU = gU.createKeyForFrame(KU)), xU !== oU.frame && (AU = gU.createKeyForFrame(xU));
-      const LU = gU.getKeys();
-      if (1 === LU.length) {
-        const UU = gU._getKeyValue(LU[0].value);
-        WU.referenceValue = UU.clone ? UU.clone() : UU
-      } else if (nU <= dU.frame) {
-        const UU = gU._getKeyValue(dU.value);
-        WU.referenceValue = UU.clone ? UU.clone() : UU
-      } else if (nU >= oU.frame) {
-        const UU = gU._getKeyValue(oU.value);
-        WU.referenceValue = UU.clone ? UU.clone() : UU
+      let ws = Es.frame,
+        Ls = Ns.frame;
+      if (Bs.range) {
+        const ss = Gs.getRange(Bs.range);
+        ss && (ws = ss.from, Ls = ss.to)
+      } else ws = Bs.fromFrame ?? ws, Ls = Bs.toFrame ?? Ls;
+      ws !== Es.frame && (rs = Gs.createKeyForFrame(ws)), Ls !== Ns.frame && (qs = Gs.createKeyForFrame(Ls));
+      const Vs = Gs.getKeys();
+      if (1 === Vs.length) {
+        const ss = Gs._getKeyValue(Vs[0].value);
+        Ks.referenceValue = ss.clone ? ss.clone() : ss
+      } else if (Xs <= Es.frame) {
+        const ss = Gs._getKeyValue(Es.value);
+        Ks.referenceValue = ss.clone ? ss.clone() : ss
+      } else if (Xs >= Ns.frame) {
+        const ss = Gs._getKeyValue(Ns.value);
+        Ks.referenceValue = ss.clone ? ss.clone() : ss
       } else {
-        qU.key = 0;
-        const UU = gU._interpolate(nU, qU);
-        WU.referenceValue = UU.clone ? UU.clone() : UU
+        Os.key = 0;
+        const ss = Gs._interpolate(Xs, Os);
+        Ks.referenceValue = ss.clone ? ss.clone() : ss
       }
-      gU.dataType === CU.ANIMATIONTYPE_QUATERNION ? WU.referenceValue.normalize().conjugateInPlace() : gU.dataType === CU.ANIMATIONTYPE_MATRIX && (WU.referenceValue.decompose(WU.referenceScaling, WU.referenceQuaternion, WU.referencePosition), WU.referenceQuaternion.normalize().conjugateInPlace());
-      let eU = Number.MAX_VALUE;
-      const bU = aU.clipKeys ? [] : null;
-      for (let qU = NU; qU <= AU; qU++) {
-        let UU = LU[qU];
-        if ((bU || aU.cloneOriginalAnimation) && (UU = {
-            frame: UU.frame,
-            value: UU.value.clone ? UU.value.clone() : UU.value,
-            inTangent: UU.inTangent,
-            outTangent: UU.outTangent,
-            interpolation: UU.interpolation,
-            lockedTangent: UU.lockedTangent,
-            easingFunction: UU.easingFunction
-          }, bU && (eU === Number.MAX_VALUE && (eU = UU.frame), UU.frame -= eU, bU.push(UU))), !qU || gU.dataType === CU.ANIMATIONTYPE_FLOAT || UU.value !== dU.value) switch (gU.dataType) {
-          case CU.ANIMATIONTYPE_MATRIX:
-            UU.value.decompose(WU.keyScaling, WU.keyQuaternion, WU.keyPosition), WU.keyPosition.ddU(WU.referencePosition), WU.keyScaling.divideInPlace(WU.referenceScaling), WU.referenceQuaternion.multiplyToRef(WU.keyQuaternion, WU.keyQuaternion), tU.e.ComposeToRef(WU.keyScaling, WU.keyQuaternion, WU.keyPosition, UU.value);
+      Gs.dataType === ps.ANIMATIONTYPE_QUATERNION ? Ks.referenceValue.normalize().conjugateInPlace() : Gs.dataType === ps.ANIMATIONTYPE_MATRIX && (Ks.referenceValue.decompose(Ks.referenceScaling, Ks.referenceQuaternion, Ks.referencePosition), Ks.referenceQuaternion.normalize().conjugateInPlace());
+      let Fs = Number.MAX_VALUE;
+      const is = Bs.clipKeys ? [] : null;
+      for (let Os = rs; Os <= qs; Os++) {
+        let ss = Vs[Os];
+        if ((is || Bs.cloneOriginalAnimation) && (ss = {
+            frame: ss.frame,
+            value: ss.value.clone ? ss.value.clone() : ss.value,
+            inTangent: ss.inTangent,
+            outTangent: ss.outTangent,
+            interpolation: ss.interpolation,
+            lockedTangent: ss.lockedTangent,
+            easingFunction: ss.easingFunction
+          }, is && (Fs === Number.MAX_VALUE && (Fs = ss.frame), ss.frame -= Fs, is.push(ss))), !Os || Gs.dataType === ps.ANIMATIONTYPE_FLOAT || ss.value !== Es.value) switch (Gs.dataType) {
+          case ps.ANIMATIONTYPE_MATRIX:
+            ss.value.decompose(Ks.keyScaling, Ks.keyQuaternion, Ks.keyPosition), Ks.keyPosition.yrs(Ks.referencePosition), Ks.keyScaling.divideInPlace(Ks.referenceScaling), Ks.referenceQuaternion.multiplyToRef(Ks.keyQuaternion, Ks.keyQuaternion), fs.d.ComposeToRef(Ks.keyScaling, Ks.keyQuaternion, Ks.keyPosition, ss.value);
             break;
-          case CU.ANIMATIONTYPE_QUATERNION:
-            WU.referenceValue.multiplyToRef(UU.value, UU.value);
+          case ps.ANIMATIONTYPE_QUATERNION:
+            Ks.referenceValue.multiplyToRef(ss.value, ss.value);
             break;
-          case CU.ANIMATIONTYPE_VECTOR2:
-          case CU.ANIMATIONTYPE_VECTOR3:
-          case CU.ANIMATIONTYPE_COLOR3:
-          case CU.ANIMATIONTYPE_COLOR4:
-            UU.value.subtractToRef(WU.referenceValue, UU.value);
+          case ps.ANIMATIONTYPE_VECTOR2:
+          case ps.ANIMATIONTYPE_VECTOR3:
+          case ps.ANIMATIONTYPE_COLOR3:
+          case ps.ANIMATIONTYPE_COLOR4:
+            ss.value.subtractToRef(Ks.referenceValue, ss.value);
             break;
-          case CU.ANIMATIONTYPE_SIZE:
-            UU.value.width -= WU.referenceValue.width, UU.value.height -= WU.referenceValue.height;
+          case ps.ANIMATIONTYPE_SIZE:
+            ss.value.width -= Ks.referenceValue.width, ss.value.height -= Ks.referenceValue.height;
             break;
           default:
-            UU.value -= WU.referenceValue
+            ss.value -= Ks.referenceValue
         }
       }
-      return bU && gU.setKeys(bU, !0), gU
+      return is && Gs.setKeys(is, !0), Gs
     }
 
-    function iU(UU, uU, FU, tU) {
-      const aU = new CU(UU + "Animation", UU, FU, uU, CU.ANIMATIONLOOPMODE_CONSTANT);
-      return aU.setEasingFunction(tU), aU
+    function gs(ss, ds, xs, fs) {
+      const Bs = new ps(ss + "Animation", ss, xs, ds, ps.ANIMATIONLOOPMODE_CONSTANT);
+      return Bs.setEasingFunction(fs), Bs
     }
 
-    function sU(UU, uU, FU, tU, aU, gU, pU, nU, NU, dU, AU) {
-      const oU = CU._PrepareAnimation(UU, FU, tU, aU, gU, pU, nU, NU);
-      return oU ? (uU.vY && (AU = uU.vY()), AU ? AU.beginDirectAnimation(uU, [oU], 0, aU, oU.rU !== CU.ANIMATIONLOOPMODE_CONSTANT, 1, dU) : null) : null
+    function es(ss, ds, xs, fs, Bs, Gs, Ys, Xs, rs, Es, qs) {
+      const Ns = ps._PrepareAnimation(ss, xs, fs, Bs, Gs, Ys, Xs, rs);
+      return Ns ? (ds.x_ && (qs = ds.x_()), qs ? qs.beginDirectAnimation(ds, [Ns], 0, Bs, Ns.gJ !== ps.ANIMATIONLOOPMODE_CONSTANT, 1, Es) : null) : null
     }
 
-    function GU(UU, uU, FU, tU, aU, gU, pU, nU, NU, dU, AU) {
-      const oU = CU._PrepareAnimation(UU, tU, aU, gU, pU, nU, NU, dU);
-      if (!oU) return null;
-      return uU.vY().beginDirectHierarchyAnimation(uU, FU, [oU], 0, gU, 1 === oU.rU, 1, AU)
+    function Rs(ss, ds, xs, fs, Bs, Gs, Ys, Xs, rs, Es, qs) {
+      const Ns = ps._PrepareAnimation(ss, fs, Bs, Gs, Ys, Xs, rs, Es);
+      if (!Ns) return null;
+      return ds.x_().beginDirectHierarchyAnimation(ds, xs, [Ns], 0, Gs, 1 === Ns.gJ, 1, qs)
     }
 
-    function PU(UU, uU, FU, tU, aU, gU, pU, nU, NU, dU) {
-      const AU = CU._PrepareAnimation(UU, FU, tU, aU, gU, pU, nU, NU);
-      return AU ? (uU.animations.push(AU), uU.vY().beginAnimation(uU, 0, aU, 1 === AU.rU, 1, dU)) : null
+    function Ss(ss, ds, xs, fs, Bs, Gs, Ys, Xs, rs, Es) {
+      const qs = ps._PrepareAnimation(ss, xs, fs, Bs, Gs, Ys, Xs, rs);
+      return qs ? (ds.animations.push(qs), ds.x_().beginAnimation(ds, 0, Bs, 1 === qs.gJ, 1, Es)) : null
     }
 
-    function hU(UU, uU, FU, tU, aU, gU, pU) {
-      let nU = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-        NU = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-        dU = arguments.length > 9 ? arguments[9] : void 0;
-      if (pU <= 0) return FU[UU] = uU, nU && nU(), null;
-      const AU = aU * (pU / 1e3);
-      gU.setKeys(dU ?? [{
+    function bs(ss, ds, xs, fs, Bs, Gs, Ys) {
+      let Xs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+        rs = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+        Es = arguments.length > 9 ? arguments[9] : void 0;
+      if (Ys <= 0) return xs[ss] = ds, Xs && Xs(), null;
+      const qs = Bs * (Ys / 1e3);
+      Gs.setKeys(Es ?? [{
         frame: 0,
-        value: FU[UU].clone ? FU[UU].clone() : FU[UU]
+        value: xs[ss].clone ? xs[ss].clone() : xs[ss]
       }, {
-        frame: AU,
-        value: uU
-      }]), FU.animations || (FU.animations = []), FU.animations.push(gU);
-      return tU.beginAnimation(FU, 0, AU, !1, 1, nU ?? void 0, void 0, NU)
+        frame: qs,
+        value: ds
+      }]), xs.animations || (xs.animations = []), xs.animations.push(Gs);
+      return fs.beginAnimation(xs, 0, qs, !1, 1, Xs ?? void 0, void 0, rs)
     }
 
-    function EU(UU, uU) {
-      AU.b.AppendSerializedAnimations(UU, uU)
+    function Ws(ss, ds) {
+      qs.b.AppendSerializedAnimations(ss, ds)
     }
 
-    function yU(UU) {
-      const uU = new CU(UU.name, UU.property, UU.framePerSecond, UU.dataType, UU.loopBehavior),
-        FU = UU.dataType,
-        gU = [];
-      let pU, nU;
-      for (UU.enableBlending && (uU.enableBlending = UU.enableBlending), UU.blendingSpeed && (uU.blendingSpeed = UU.blendingSpeed), nU = 0; nU < UU.keys.length; nU++) {
-        const uU = UU.keys[nU];
-        let NU, dU, AU;
-        switch (FU) {
-          case CU.ANIMATIONTYPE_FLOAT:
-            pU = uU.values[0], uU.values.length >= 2 && (NU = uU.values[1]), uU.values.length >= 3 && (dU = uU.values[2]), uU.values.length >= 4 && (AU = uU.values[3]);
+    function cs(ss) {
+      const ds = new ps(ss.name, ss.property, ss.framePerSecond, ss.dataType, ss.loopBehavior),
+        xs = ss.dataType,
+        Gs = [];
+      let Ys, Xs;
+      for (ss.enableBlending && (ds.enableBlending = ss.enableBlending), ss.blendingSpeed && (ds.blendingSpeed = ss.blendingSpeed), Xs = 0; Xs < ss.keys.length; Xs++) {
+        const ds = ss.keys[Xs];
+        let rs, Es, qs;
+        switch (xs) {
+          case ps.ANIMATIONTYPE_FLOAT:
+            Ys = ds.values[0], ds.values.length >= 2 && (rs = ds.values[1]), ds.values.length >= 3 && (Es = ds.values[2]), ds.values.length >= 4 && (qs = ds.values[3]);
             break;
-          case CU.ANIMATIONTYPE_QUATERNION:
-            if (pU = tU.h.FromArray(uU.values), uU.values.length >= 8) {
-              const UU = tU.h.FromArray(uU.values.slice(4, 8));
-              UU.equals(tU.h.Zero()) || (NU = UU)
+          case ps.ANIMATIONTYPE_QUATERNION:
+            if (Ys = fs.f.FromArray(ds.values), ds.values.length >= 8) {
+              const ss = fs.f.FromArray(ds.values.slice(4, 8));
+              ss.equals(fs.f.Zero()) || (rs = ss)
             }
-            if (uU.values.length >= 12) {
-              const UU = tU.h.FromArray(uU.values.slice(8, 12));
-              UU.equals(tU.h.Zero()) || (dU = UU)
+            if (ds.values.length >= 12) {
+              const ss = fs.f.FromArray(ds.values.slice(8, 12));
+              ss.equals(fs.f.Zero()) || (Es = ss)
             }
-            uU.values.length >= 13 && (AU = uU.values[12]);
+            ds.values.length >= 13 && (qs = ds.values[12]);
             break;
-          case CU.ANIMATIONTYPE_MATRIX:
-            pU = tU.e.FromArray(uU.values), uU.values.length >= 17 && (AU = uU.values[16]);
+          case ps.ANIMATIONTYPE_MATRIX:
+            Ys = fs.d.FromArray(ds.values), ds.values.length >= 17 && (qs = ds.values[16]);
             break;
-          case CU.ANIMATIONTYPE_COLOR3:
-            pU = aU.c.FromArray(uU.values), uU.values[3] && (NU = aU.c.FromArray(uU.values[3])), uU.values[4] && (dU = aU.c.FromArray(uU.values[4])), uU.values[5] && (AU = uU.values[5]);
+          case ps.ANIMATIONTYPE_COLOR3:
+            Ys = Bs.c.FromArray(ds.values), ds.values[3] && (rs = Bs.c.FromArray(ds.values[3])), ds.values[4] && (Es = Bs.c.FromArray(ds.values[4])), ds.values[5] && (qs = ds.values[5]);
             break;
-          case CU.ANIMATIONTYPE_COLOR4:
-            pU = aU.e.FromArray(uU.values), uU.values[4] && (NU = aU.e.FromArray(uU.values[4])), uU.values[5] && (dU = aU.e.FromArray(uU.values[5])), uU.values[6] && (AU = uU.values[6]);
+          case ps.ANIMATIONTYPE_COLOR4:
+            Ys = Bs.d.FromArray(ds.values), ds.values[4] && (rs = Bs.d.FromArray(ds.values[4])), ds.values[5] && (Es = Bs.d.FromArray(ds.values[5])), ds.values[6] && (qs = ds.values[6]);
             break;
-          case CU.ANIMATIONTYPE_VECTOR3:
+          case ps.ANIMATIONTYPE_VECTOR3:
           default:
-            pU = tU.p.FromArray(uU.values), uU.values[3] && (NU = tU.p.FromArray(uU.values[3])), uU.values[4] && (dU = tU.p.FromArray(uU.values[4])), uU.values[5] && (AU = uU.values[5])
+            Ys = fs.o.FromArray(ds.values), ds.values[3] && (rs = fs.o.FromArray(ds.values[3])), ds.values[4] && (Es = fs.o.FromArray(ds.values[4])), ds.values[5] && (qs = ds.values[5])
         }
-        const oU = {};
-        oU.frame = uU.frame, oU.value = pU, void 0 != NU && (oU.inTangent = NU), void 0 != dU && (oU.outTangent = dU), void 0 != AU && (oU.interpolation = AU), gU.push(oU)
+        const Ns = {};
+        Ns.frame = ds.frame, Ns.value = Ys, void 0 != rs && (Ns.inTangent = rs), void 0 != Es && (Ns.outTangent = Es), void 0 != qs && (Ns.interpolation = qs), Gs.push(Ns)
       }
-      if (uU.setKeys(gU), UU.Ie)
-        for (nU = 0; nU < UU.Ie.length; nU++) pU = UU.Ie[nU], uU.createRange(pU.name, pU.from, pU.to);
-      return uU
+      if (ds.setKeys(Gs), ss.pL)
+        for (Xs = 0; Xs < ss.pL.length; Xs++) Ys = ss.pL[Xs], ds.createRange(Ys.name, Ys.from, Ys.to);
+      return ds
     }
-    async function cU(UU, uU) {
-      return await new Promise(((FU, tU) => {
-        const aU = new dU.b;
-        aU.addEventListener("readystatechange", (() => {
-          if (4 == aU.readyState)
-            if (200 == aU.status) {
-              let uU = JSON.parse(aU.responseText);
-              if (uU.animations && (uU = uU.animations), uU.length) {
-                const UU = [];
-                for (const FU of uU) UU.push(yU(FU));
-                FU(UU)
+    async function Hs(ss, ds) {
+      return await new Promise(((xs, fs) => {
+        const Bs = new Es.e;
+        Bs.addEventListener("readystatechange", (() => {
+          if (4 == Bs.readyState)
+            if (200 == Bs.status) {
+              let ds = JSON.parse(Bs.responseText);
+              if (ds.animations && (ds = ds.animations), ds.length) {
+                const ss = [];
+                for (const xs of ds) ss.push(cs(xs));
+                xs(ss)
               } else {
-                const tU = yU(uU);
-                UU && (tU.name = UU), FU(tU)
+                const fs = cs(ds);
+                ss && (fs.name = ss), xs(fs)
               }
-            } else tU("Unable to load the animation")
-        })), aU.open("GET", uU), aU.send()
+            } else fs("Unable to load the animation")
+        })), Bs.open("GET", ds), Bs.send()
       }))
     }
-    async function zU(UU) {
-      const uU = this?.SnippetUrl ?? CU.SnippetUrl;
-      return await new Promise(((FU, tU) => {
-        const aU = new dU.b;
-        aU.addEventListener("readystatechange", (() => {
-          if (4 == aU.readyState)
-            if (200 == aU.status) {
-              const uU = JSON.parse(JSON.parse(aU.responseText).jsonPayload);
-              if (uU.animations) {
-                const tU = JSON.parse(uU.animations),
-                  aU = [];
-                for (const uU of tU.animations) {
-                  const FU = yU(uU);
-                  FU.snippetId = UU, aU.push(FU)
+    async function vs(ss) {
+      const ds = this?.SnippetUrl ?? ps.SnippetUrl;
+      return await new Promise(((xs, fs) => {
+        const Bs = new Es.e;
+        Bs.addEventListener("readystatechange", (() => {
+          if (4 == Bs.readyState)
+            if (200 == Bs.status) {
+              const ds = JSON.parse(JSON.parse(Bs.responseText).jsonPayload);
+              if (ds.animations) {
+                const fs = JSON.parse(ds.animations),
+                  Bs = [];
+                for (const ds of fs.animations) {
+                  const xs = cs(ds);
+                  xs.snippetId = ss, Bs.push(xs)
                 }
-                FU(aU)
+                xs(Bs)
               } else {
-                const tU = yU(JSON.parse(uU.animation));
-                tU.snippetId = UU, FU(tU)
+                const fs = cs(JSON.parse(ds.animation));
+                fs.snippetId = ss, xs(fs)
               }
-            } else tU("Unable to load the snippet " + UU)
-        })), aU.open("GET", uU + "/" + UU.replace(/#/g, "/")), aU.send()
+            } else fs("Unable to load the snippet " + ss)
+        })), Bs.open("GET", ds + "/" + ss.replace(/#/g, "/")), Bs.send()
       }))
     }
-    CU._UniqueIdGenerator = 0, CU.AllowMatricesInterpolation = !1, CU.AllowMatrixDecomposeForInterpolation = !0, CU.InheritOriginalValueFromActiveAnimations = !1, CU.SnippetUrl = "https://snippet.babylonjs.com", CU.ANIMATIONTYPE_FLOAT = 0, CU.ANIMATIONTYPE_VECTOR3 = 1, CU.ANIMATIONTYPE_QUATERNION = 2, CU.ANIMATIONTYPE_MATRIX = 3, CU.ANIMATIONTYPE_COLOR3 = 4, CU.ANIMATIONTYPE_COLOR4 = 7, CU.ANIMATIONTYPE_VECTOR2 = 5, CU.ANIMATIONTYPE_SIZE = 6, CU.ANIMATIONLOOPMODE_RELATIVE = 0, CU.ANIMATIONLOOPMODE_CYCLE = 1, CU.ANIMATIONLOOPMODE_CONSTANT = 2, CU.ANIMATIONLOOPMODE_YOYO = 4, CU.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT = 5;
-    const JU = zU;
-    let SU = !1;
+    ps._UniqueIdGenerator = 0, ps.AllowMatricesInterpolation = !1, ps.AllowMatrixDecomposeForInterpolation = !0, ps.InheritOriginalValueFromActiveAnimations = !1, ps.SnippetUrl = "https://snippet.babylonjs.com", ps.ANIMATIONTYPE_FLOAT = 0, ps.ANIMATIONTYPE_VECTOR3 = 1, ps.ANIMATIONTYPE_QUATERNION = 2, ps.ANIMATIONTYPE_MATRIX = 3, ps.ANIMATIONTYPE_COLOR3 = 4, ps.ANIMATIONTYPE_COLOR4 = 7, ps.ANIMATIONTYPE_VECTOR2 = 5, ps.ANIMATIONTYPE_SIZE = 6, ps.ANIMATIONLOOPMODE_RELATIVE = 0, ps.ANIMATIONLOOPMODE_CYCLE = 1, ps.ANIMATIONLOOPMODE_CONSTANT = 2, ps.ANIMATIONLOOPMODE_YOYO = 4, ps.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT = 5;
+    const Us = vs;
+    let Ts = !1;
 
-    function ZU() {
-      SU || (SU = !0, CU.Parse = yU, CU.ParseFromFileAsync = cU, CU.ParseFromSnippetAsync = zU, CU.CreateFromSnippetAsync = JU, CU.CreateAnimation = iU, CU.CreateAndStartAnimation = sU, CU.CreateAndStartHierarchyAnimation = GU, CU.CreateMergeAndStartAnimation = PU, CU.MakeAnimationAdditive = vU, CU.TransitionTo = hU, CU.AppendSerializedAnimations = EU, (0, oU.f)("BABYLON.Animation", CU), nU.b._AnimationRangeFactory = (UU, uU, FU) => new pU.d(UU, uU, FU))
+    function ys() {
+      Ts || (Ts = !0, ps.Parse = cs, ps.ParseFromFileAsync = Hs, ps.ParseFromSnippetAsync = vs, ps.CreateFromSnippetAsync = Us, ps.CreateAnimation = gs, ps.CreateAndStartAnimation = es, ps.CreateAndStartHierarchyAnimation = Rs, ps.CreateMergeAndStartAnimation = Ss, ps.MakeAnimationAdditive = us, ps.TransitionTo = bs, ps.AppendSerializedAnimations = Ws, (0, Ns.e)("BABYLON.Animation", ps), Xs.e._AnimationRangeFactory = (ss, ds, xs) => new Ys.e(ss, ds, xs))
     }
   },
-  44875: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => tU
+  44821: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs
     });
-    class tU {
-      constructor(UU, uU, FU) {
-        this.name = UU, this.from = uU, this.to = FU
+    class fs {
+      constructor(ss, ds, xs) {
+        this.name = ss, this.from = ds, this.to = xs
       }
       clone() {
-        return new tU(this.name, this.from, this.to)
+        return new fs(this.name, this.from, this.to)
       }
     }
   },
-  44914: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => tU.d,
-      h: () => tU.n
+  44897: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => fs.c,
+      f: () => fs.l
     });
-    var tU = FU(43903);
-    (0, tU.g)()
+    var fs = xs(43867);
+    (0, fs.d)()
   },
-  44895: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => tU.h
+  44870: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs.i
     });
-    var tU = FU(44262);
-    (0, tU.e)()
+    var fs = xs(44225);
+    (0, fs.e)()
   },
-  44883: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => tU.e
+  44842: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs.b
     });
-    var tU = FU(44247);
-    (0, tU.g)()
+    var fs = xs(44213);
+    (0, fs.e)()
   },
-  44921: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => tU.e
+  44904: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs.b
     });
-    var tU = FU(44183);
-    (0, tU.h)()
+    var fs = xs(44140);
+    (0, fs.d)()
   },
-  44877: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => tU.e
+  44827: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => fs.d
     });
-    var tU = FU(44219);
-    (0, tU.c)()
+    var fs = xs(44183);
+    (0, fs.c)()
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

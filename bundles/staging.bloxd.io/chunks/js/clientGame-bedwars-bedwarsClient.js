@@ -1,405 +1,407 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  39947: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => eU,
-      g: () => bU,
-      j: () => WU,
-      m: () => oU
+  39810: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Fs,
+      h: () => is,
+      j: () => Ks,
+      m: () => Ns
     });
-    var tU = FU(36733),
-      aU = FU(3919),
-      gU = FU(3925),
-      pU = FU(10709),
-      nU = FU(1789),
-      NU = FU(55),
-      dU = FU(76),
-      AU = FU(1548);
+    var fs = xs(36659),
+      Bs = xs(3872),
+      Gs = xs(3875),
+      Ys = xs(10785),
+      Xs = xs(1765),
+      rs = xs(66),
+      Es = xs(88),
+      qs = xs(1518);
 
-    function oU() {
-      var UU;
-      return (0, nU.h)(aU.h, (0, aU.B)()), (0, AU.jsx)(AU.Fragment, {
-        children: null === (UU = (0, aU.B)()) || void 0 === UU ? void 0 : UU.content
+    function Ns() {
+      var ss;
+      return (0, Xs.f)(Bs.i, (0, Bs.A)()), (0, qs.jsx)(qs.Fragment, {
+        children: null === (ss = (0, Bs.A)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function WU(UU) {
-      var uU;
+    function Ks(ss) {
+      var ds;
       let {
-        show: FU
-      } = UU;
-      (0, nU.h)(aU.h, (0, aU.B)());
-      const dU = null === (uU = (0, aU.B)()) || void 0 === uU ? void 0 : uU.menu;
-      return (0, NU.useEffect)((() => {
-        var UU;
-        FU || (null === dU || void 0 === dU || null === (UU = dU.onClose) || void 0 === UU || UU.call(dU), (0, gU.n)())
-      }), [FU, dU]), (0, NU.useEffect)((() => FU ? (0, pU.h)(gU.t, gU.f) : void 0), [FU]), (0, AU.jsx)(tU.e, {
-        showing: FU,
+        show: xs
+      } = ss;
+      (0, Xs.f)(Bs.i, (0, Bs.A)());
+      const Es = null === (ds = (0, Bs.A)()) || void 0 === ds ? void 0 : ds.menu;
+      return (0, rs.useEffect)((() => {
+        var ss;
+        xs || (null === Es || void 0 === Es || null === (ss = Es.onClose) || void 0 === ss || ss.call(Es), (0, Gs.r)())
+      }), [xs, Es]), (0, rs.useEffect)((() => xs ? (0, Ys.i)(Gs.A, Gs.f) : void 0), [xs]), (0, qs.jsx)(fs.e, {
+        showing: xs,
         globallyUniqueKey: "clientGameMenu",
-        children: null === dU || void 0 === dU ? void 0 : dU.content
+        children: null === Es || void 0 === Es ? void 0 : Es.content
       })
     }
-    const KU = new Map,
-      xU = new Set;
+    const ws = new Map,
+      Ls = new Set;
 
-    function LU(UU, uU) {
-      uU ? KU.set(UU, uU) : KU.delete(UU);
-      for (const FU of xU) FU()
+    function Vs(ss, ds) {
+      ds ? ws.set(ss, ds) : ws.delete(ss);
+      for (const xs of Ls) xs()
     }
 
-    function eU(UU) {
+    function Fs(ss) {
       let {
-        placement: uU = "bottom"
-      } = UU;
-      const FU = (0, NU.useRef)(null);
-      return (0, NU.useLayoutEffect)((() => {
-        const UU = FU.current;
-        return LU(uU, UU), () => {
-          KU.get(uU) === UU && LU(uU, null)
+        placement: ds = "bottom"
+      } = ss;
+      const xs = (0, rs.useRef)(null);
+      return (0, rs.useLayoutEffect)((() => {
+        const ss = xs.current;
+        return Vs(ds, ss), () => {
+          ws.get(ds) === ss && Vs(ds, null)
         }
-      }), [uU]), (0, AU.jsx)("div", {
-        ref: FU,
-        id: `clientGameHud-${uU}`,
+      }), [ds]), (0, qs.jsx)("div", {
+        ref: xs,
+        id: `clientGameHud-${ds}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function bU(UU) {
+    function is(ss) {
       let {
-        children: uU,
-        placement: FU = "bottom"
-      } = UU;
-      const [tU, aU] = (0, NU.useState)((() => {
-        var UU;
-        return null !== (UU = KU.get(FU)) && void 0 !== UU ? UU : null
+        children: ds,
+        placement: xs = "bottom"
+      } = ss;
+      const [fs, Bs] = (0, rs.useState)((() => {
+        var ss;
+        return null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null
       }));
-      return (0, NU.useEffect)((() => {
-        const UU = () => {
-          var UU;
-          aU(null !== (UU = KU.get(FU)) && void 0 !== UU ? UU : null)
+      return (0, rs.useEffect)((() => {
+        const ss = () => {
+          var ss;
+          Bs(null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null)
         };
-        return xU.add(UU), UU(), () => {
-          xU.delete(UU)
+        return Ls.add(ss), ss(), () => {
+          Ls.delete(ss)
         }
-      }), [FU]), tU ? (0, dU.createPortal)(uU, tU) : null
+      }), [xs]), fs ? (0, Es.createPortal)(ds, fs) : null
     }
   },
-  39954: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => GU,
-      c: () => bU,
-      d: () => iU
+  39815: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ss,
+      g: () => Os,
+      j: () => es
     });
-    const tU = !0;
-    var aU = FU(301),
-      gU = FU(1656),
-      pU = (FU(2430), FU(2400), FU(1614)),
-      nU = FU(1789),
-      NU = FU(3450),
-      dU = FU(3888);
-    const AU = "postMatchShownChanged";
-    let oU, WU = !1,
-      KU = 0,
-      xU = 0;
-    const LU = 3e4;
+    const fs = !0;
+    var Bs = xs(910),
+      Gs = xs(2771),
+      Ys = xs(1630),
+      Xs = (xs(2396), xs(2367), xs(1580)),
+      rs = xs(1765),
+      Es = xs(3426),
+      qs = xs(3847);
+    const Ns = "postMatchShownChanged";
+    let Ks, ws = !1,
+      Ls = 0,
+      Vs = 0;
+    const Fs = 3e4;
 
-    function eU(UU) {
-      const uU = ++KU;
-      return (0, pU.e)("post_match_screen_v1", {
-        maxAgeMs: UU
-      }).catch((UU => (console.warn("Couldn't read the post-match screen's live flag", UU), null))).then((UU => {
-        if (null !== UU && uU > xU) {
-          xU = uU;
-          const FU = oU !== UU;
-          oU = UU, FU && gU.d.ao(AU, !UU, !0)
+    function is(ss) {
+      const ds = ++Ls;
+      return (0, Xs.c)("post_match_screen_v1", {
+        maxAgeMs: ss
+      }).catch((ss => (console.warn("Couldn't read the post-match screen's live flag", ss), null))).then((ss => {
+        if (null !== ss && ds > Vs) {
+          Vs = ds;
+          const xs = Ks !== ss;
+          Ks = ss, xs && Ys.e.EE(Ns, !ss, !0)
         }
       }))
     }
 
-    function bU() {
-      tU && eU(null === qU ? LU : 0)
+    function Os() {
+      fs && is(null === ps ? Fs : 0)
     }
-    let qU = null;
+    let ps = null;
 
-    function CU(UU) {
-      var uU;
-      return (null === (uU = qU) || void 0 === uU ? void 0 : uU.matchKey) !== UU && (qU = {
-        matchKey: UU,
-        off: oU,
+    function us(ss) {
+      var ds;
+      return (null === (ds = ps) || void 0 === ds ? void 0 : ds.matchKey) !== ss && (ps = {
+        matchKey: ss,
+        off: Ks,
         noted: !1
-      }), qU
+      }), ps
     }
 
-    function vU(UU) {
-      if (WU) return !0;
-      if (!tU || "results" !== aU.d.post_match_screen_v1) return !1;
-      const uU = null === UU ? oU : CU(UU).off;
-      return void 0 === uU ? void 0 : !uU
+    function gs(ss) {
+      if (ws) return !0;
+      if (!fs || "results" !== Bs.d.post_match_screen_v1) return !1;
+      const ds = null === ss ? Ks : us(ss).off;
+      return void 0 === ds ? void 0 : !ds
     }
 
-    function iU() {
-      var UU, uU;
-      const FU = null !== (UU = null === (uU = (0, dU.i)("postMatchReport")) || void 0 === uU ? void 0 : uU.matchKey) && void 0 !== UU ? UU : null,
-        tU = (0, NU.d)();
-      return (0, nU.d)(AU, tU), vU(FU)
+    function es() {
+      var ss, ds;
+      const xs = null !== (ss = null === (ds = (0, qs.g)("postMatchReport")) || void 0 === ds ? void 0 : ds.matchKey) && void 0 !== ss ? ss : null,
+        fs = (0, Es.b)();
+      return (0, rs.e)(Ns, fs), gs(xs)
     }
 
-    function sU(UU) {
-      UU.off || (0, aU.r)("post_match_screen_v1")
+    function Rs(ss) {
+      ss.off || ((0, Bs.l)("post_match_screen_v1"), (0, Gs.i)("post_match_screen_v1", "post_match.reached"))
     }
 
-    function GU(UU) {
-      if (!tU) return;
-      const uU = CU(UU);
-      uU.noted || (uU.noted = !0, void 0 === uU.off ? eU(LU).then((() => {
-        var FU;
-        qU === uU && (uU.off = null !== (FU = oU) && void 0 !== FU && FU, sU(uU), gU.d.ao(AU, !0 === vU(UU), !0))
-      })).catch((UU => {
-        console.warn("Couldn't apply the post-match screen's live flag", UU)
-      })) : sU(uU))
+    function Ss(ss) {
+      if (!fs) return;
+      const ds = us(ss);
+      ds.noted || (ds.noted = !0, void 0 === ds.off ? is(Fs).then((() => {
+        var xs;
+        ps === ds && (ds.off = null !== (xs = Ks) && void 0 !== xs && xs, Rs(ds), Ys.e.EE(Ns, !0 === gs(ss), !0))
+      })).catch((ss => {
+        console.warn("Couldn't apply the post-match screen's live flag", ss)
+      })) : Rs(ds))
     }
   },
-  6513: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => WU
+  6705: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ks
     });
-    var tU = FU(1331),
-      aU = FU.n(tU),
-      gU = FU(1712),
-      pU = FU(1811),
-      nU = FU(5548),
-      NU = FU(147),
-      dU = FU(4473),
-      AU = FU(5575),
-      oU = FU(1548);
+    var fs = xs(1311),
+      Bs = xs.n(fs),
+      Gs = xs(1676),
+      Ys = xs(1787),
+      Xs = xs(5402),
+      rs = xs(803),
+      Es = xs(4400),
+      qs = xs(5422),
+      Ns = xs(1518);
 
-    function WU(UU) {
+    function Ks(ss) {
       let {
-        game: uU
-      } = UU;
-      const FU = (0, NU.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        tU = (0, dU.f)(uU, FU),
-        WU = (0, nU.g)(tU),
-        KU = void 0 !== WU.blurhash;
-      return (0, oU.jsxs)("div", {
+        game: ds
+      } = ss;
+      const xs = (0, rs.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        fs = (0, Es.e)(ds, xs),
+        Ks = (0, Xs.d)(fs),
+        ws = void 0 !== Ks.blurhash;
+      return (0, Ns.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [WU.isLoading && !KU && (0, oU.jsx)(pU.d, {
+        children: [Ks.isLoading && !ws && (0, Ns.jsx)(Ys.d, {
           loaderType: "Secondary"
-        }), !WU.failed && (null !== WU.src || KU) && (0, oU.jsx)("div", {
-          className: aU()("SchematicImage", AU.f, {
-            SchematicImageFadeIn: WU.fadeIn && !KU
+        }), !Ks.failed && (null !== Ks.src || ws) && (0, Ns.jsx)("div", {
+          className: Bs()("SchematicImage", qs.m, {
+            SchematicImageFadeIn: Ks.fadeIn && !ws
           }),
-          style: (0, AU.d)(WU),
-          children: (0, oU.jsx)(AU.c, {
-            image: WU
+          style: (0, qs.i)(Ks),
+          children: (0, Ns.jsx)(qs.e, {
+            image: Ks
           })
-        }), WU.failed && (0, oU.jsx)("div", {
+        }), Ks.failed && (0, Ns.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, oU.jsx)(gU.c, {
+          children: (0, Ns.jsx)(Gs.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6522: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => nU
+  6708: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Xs
     });
-    var tU = FU(55),
-      aU = FU(1331),
-      gU = FU.n(aU),
-      pU = FU(1548);
+    var fs = xs(66),
+      Bs = xs(1311),
+      Gs = xs.n(Bs),
+      Ys = xs(1518);
 
-    function nU(UU) {
+    function Xs(ss) {
       let {
-        columns: uU,
-        rows: FU,
-        getRowKey: aU,
-        renderRow: nU,
-        className: NU
-      } = UU;
-      return (0, pU.jsxs)("table", {
-        className: gU()("Table", NU),
-        children: [(0, pU.jsx)("thead", {
-          children: (0, pU.jsx)("tr", {
-            children: uU.map((UU => (0, pU.jsx)("th", {
-              children: UU.header
-            }, UU.key)))
+        columns: ds,
+        rows: xs,
+        getRowKey: Bs,
+        renderRow: Xs,
+        className: rs
+      } = ss;
+      return (0, Ys.jsxs)("table", {
+        className: Gs()("Table", rs),
+        children: [(0, Ys.jsx)("thead", {
+          children: (0, Ys.jsx)("tr", {
+            children: ds.map((ss => (0, Ys.jsx)("th", {
+              children: ss.header
+            }, ss.key)))
           })
-        }), (0, pU.jsx)("tbody", {
-          children: FU.map(((UU, uU) => (0, pU.jsx)(tU.Fragment, {
-            children: nU(UU, uU)
-          }, aU(UU))))
+        }), (0, Ys.jsx)("tbody", {
+          children: xs.map(((ss, ds) => (0, Ys.jsx)(fs.Fragment, {
+            children: Xs(ss, ds)
+          }, Bs(ss))))
         })]
       })
     }
   },
-  40037: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => gU
+  39876: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Gs
     });
-    var tU = FU(2453),
-      aU = FU(1789);
+    var fs = xs(2421),
+      Bs = xs(1765);
 
-    function gU(UU) {
-      (0, tU.c)("shotDamageToShow", UU), (0, aU.d)("yourAttackHit", UU), (0, aU.d)("localGunHitmarker", UU), (0, aU.d)("damagedByOtherPlayer", UU)
+    function Gs(ss) {
+      (0, fs.d)("shotDamageToShow", ss), (0, Bs.e)("yourAttackHit", ss), (0, Bs.e)("localGunHitmarker", ss), (0, Bs.e)("damagedByOtherPlayer", ss)
     }
   },
-  39982: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => pU,
-      g: () => aU,
-      j: () => gU
+  39838: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ys,
+      d: () => Bs,
+      f: () => Gs
     });
-    var tU = FU(55);
+    var fs = xs(66);
 
-    function aU(UU) {
-      return nU(UU, NU)
+    function Bs(ss) {
+      return Xs(ss, rs)
     }
 
-    function gU(UU) {
-      return nU(UU, dU)
+    function Gs(ss) {
+      return Xs(ss, Es)
     }
 
-    function pU(UU) {
-      return `${Math.floor(UU/60)}:${String(UU%60).padStart(2,"0")}`
+    function Ys(ss) {
+      return `${Math.floor(ss/60)}:${String(ss%60).padStart(2,"0")}`
     }
 
-    function nU(UU, uU) {
-      const [, FU] = (0, tU.useState)(null);
-      return (0, tU.useEffect)((() => {
-        if (0 === UU) return;
-        const tU = window.setInterval((() => {
-          const tU = uU(UU);
-          FU((uU => (null === uU || void 0 === uU ? void 0 : uU.endsAt) === UU && uU.value === tU ? uU : {
-            endsAt: UU,
-            value: tU
+    function Xs(ss, ds) {
+      const [, xs] = (0, fs.useState)(null);
+      return (0, fs.useEffect)((() => {
+        if (0 === ss) return;
+        const fs = window.setInterval((() => {
+          const fs = ds(ss);
+          xs((ds => (null === ds || void 0 === ds ? void 0 : ds.endsAt) === ss && ds.value === fs ? ds : {
+            endsAt: ss,
+            value: fs
           }))
         }), 250);
         return () => {
-          window.clearInterval(tU)
+          window.clearInterval(fs)
         }
-      }), [UU, uU]), uU(UU)
+      }), [ss, ds]), ds(ss)
     }
 
-    function NU(UU) {
-      return (UU - performance.now()) / 1e3
+    function rs(ss) {
+      return (ss - performance.now()) / 1e3
     }
 
-    function dU(UU) {
-      return Math.max(0, Math.ceil(NU(UU)))
+    function Es(ss) {
+      return Math.max(0, Math.ceil(rs(ss)))
     }
   },
-  39961: (UU, uU, FU) => {
-    FU.d(uU, {
-      e: () => NU
+  39821: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => rs
     });
-    var tU = FU(1663),
-      aU = FU(22),
-      gU = FU(2453),
-      pU = FU(1640),
-      nU = FU(1862);
+    var fs = xs(133),
+      Bs = xs(16),
+      Gs = xs(2421),
+      Ys = xs(1607),
+      Xs = xs(1852);
 
-    function NU() {
-      const UU = (0, nU.useNavigatePreserveSearch)(),
+    function rs() {
+      const ss = (0, Xs.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: uU
-        } = (0, gU.h)("connectedGame");
+          gameNameWithVariation: ds,
+          review: xs
+        } = (0, Gs.j)("connectedGame");
       return () => {
-        (0, pU.eb)((() => {
-          (0, aU.k)("inGameReplay"), UU((0, tU.c)(uU))
+        xs ? (0, Xs.navigateToHomePage)() : (0, Ys.ib)((() => {
+          (0, Bs.l)("inGameReplay"), ss((0, fs.c)(ds))
         }), "video_start")
       }
     }
   },
-  10709: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => gU,
-      h: () => aU
+  10785: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      i: () => Bs
     });
-    let tU = null;
-    const aU = function(UU) {
-        const uU = {
-          cycle: UU,
+    let fs = null;
+    const Bs = function(ss) {
+        const ds = {
+          cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return tU = uU, () => {
-          tU === uU && (tU = null)
+        return fs = ds, () => {
+          fs === ds && (fs = null)
         }
       },
-      gU = () => {
-        var UU;
-        return null !== (UU = tU) && void 0 !== UU && UU.canCycle() ? tU.cycle : null
+      Gs = () => {
+        var ss;
+        return null !== (ss = fs) && void 0 !== ss && ss.canCycle() ? fs.cycle : null
       }
   },
-  39864: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => AU,
-      g: () => gU,
-      i: () => WU,
-      j: () => nU,
-      k: () => NU,
-      n: () => KU,
-      r: () => dU
+  39711: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => qs,
+      d: () => Gs,
+      e: () => Ks,
+      f: () => Xs,
+      g: () => rs,
+      i: () => ws,
+      k: () => Es
     });
-    var tU = FU(25),
-      aU = FU(1646);
-    const gU = "clientGameKillfeedChanged";
-    let pU = null;
+    var fs = xs(19),
+      Bs = xs(1621);
+    const Gs = "clientGameKillfeedChanged";
+    let Ys = null;
 
-    function nU() {
-      return (0, aU.g)() ? null : pU
+    function Xs() {
+      return (0, Bs.e)() ? null : Ys
     }
 
-    function NU() {
-      tU.h.ao(gU)
+    function rs() {
+      fs.k.EE(Gs)
     }
 
-    function dU(UU) {
-      return pU = UU, NU(), () => {
-        pU === UU && (pU = null, NU())
+    function Es(ss) {
+      return Ys = ss, rs(), () => {
+        Ys === ss && (Ys = null, rs())
       }
     }
-    const AU = "clientGameHeldItemLabelChanged";
-    let oU = null;
+    const qs = "clientGameHeldItemLabelChanged";
+    let Ns = null;
 
-    function WU() {
-      return (0, aU.g)() ? null : oU
+    function Ks() {
+      return (0, Bs.e)() ? null : Ns
     }
 
-    function KU(UU) {
-      return oU = UU, tU.h.ao(AU), () => {
-        oU === UU && (oU = null, tU.h.ao(AU))
+    function ws(ss) {
+      return Ns = ss, fs.k.EE(qs), () => {
+        Ns === ss && (Ns = null, fs.k.EE(qs))
       }
     }
   },
-  40242: (UU, uU, FU) => {
-    function tU(UU) {
-      return UU.includes("Leaf Bed")
+  40110: (ss, ds, xs) => {
+    function fs(ss) {
+      return ss.includes("Leaf Bed")
     }
 
-    function aU(UU) {
-      return / Bed(?: Head)?(?:\||$)/.test(UU) && !tU(UU)
+    function Bs(ss) {
+      return / Bed(?: Head)?(?:\||$)/.test(ss) && !fs(ss)
     }
 
-    function gU(UU) {
-      return UU.includes(" Strongbed")
+    function Gs(ss) {
+      return ss.includes(" Strongbed")
     }
 
-    function pU(UU) {
-      return tU(UU) || aU(UU) || gU(UU)
+    function Ys(ss) {
+      return fs(ss) || Bs(ss) || Gs(ss)
     }
-    FU.d(uU, {
-      e: () => pU,
-      i: () => tU,
-      k: () => gU,
-      l: () => aU
+    xs.d(ds, {
+      c: () => Ys,
+      e: () => fs,
+      h: () => Gs,
+      k: () => Bs
     })
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

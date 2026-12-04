@@ -129,10 +129,22 @@
   color: #1dd06d
 }
 
+.AchievementCabinetView .AchievementCabinetShelf .AchievementCabinetShelfLabel .AchievementCabinetShelfEndsIn,
 .AchievementCabinetView .AchievementCabinetShelf .AchievementCabinetShelfLabel .AchievementCabinetShelfSecrets {
   color: #cfcfcf;
   font-size: .9rem;
   font-weight: 600
+}
+
+.AchievementCabinetView .AchievementCabinetShelf .AchievementCabinetLimitedTimeGroup {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem
+}
+
+.AchievementCabinetView .AchievementCabinetShelf .AchievementCabinetLimitedTimeGroup .AchievementCabinetLimitedTimeGame {
+  color: #cfcfcf;
+  font-size: .95rem
 }
 
 .AchievementCabinetView .AchievementCabinetShelf .AchievementCabinetShelfItems {
@@ -194,6 +206,10 @@
     display: flex
   }
 
+  .AchievementCabinetView .AchievementCabinetDetail .AchievementCabinetDetailHead {
+    padding-right: 2.5rem
+  }
+
   .AchievementCabinetView.SheetOpen .AchievementCabinetDetail {
     transform: none;
     visibility: visible
@@ -222,18 +238,20 @@
 
 .AchievementCabinetBadge {
   -webkit-touch-callout: none;
+  align-items: center;
   background: none;
   border: none;
   box-sizing: content-box;
   color: inherit;
   cursor: pointer;
   display: inline-flex;
+  flex-direction: column;
   font: inherit;
+  gap: .35em;
   letter-spacing: inherit;
   line-height: inherit;
   margin: 0;
   padding: 0;
-  position: relative;
   scroll-margin-top: .5rem;
   text-align: inherit;
   text-shadow: inherit;
@@ -256,6 +274,33 @@
   .AchievementCabinetBadge:active {
     transform: translateY(-.15rem)
   }
+}
+
+.AchievementCabinetBadge .AchievementCabinetBadgeTile {
+  display: inline-flex;
+  position: relative
+}
+
+.AchievementCabinetBadge .AchievementCabinetBadgeEndsIn {
+  background-color: #3c4b68;
+  border: 1px solid #1a1f2e;
+  color: #fff;
+  font-size: .65rem;
+  font-weight: 800;
+  left: .2rem;
+  line-height: 1.2;
+  padding: .05rem .25rem;
+  pointer-events: none;
+  position: absolute;
+  top: .2rem;
+  white-space: nowrap
+}
+
+.AchievementCabinetBadge .AchievementCabinetBadgeCaption {
+  color: #cfcfcf;
+  font-size: .6em;
+  line-height: 1.1;
+  white-space: nowrap
 }
 
 .AchievementCabinetBadge.Picked .AchievementIcon:after {

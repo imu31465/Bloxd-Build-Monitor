@@ -1,169 +1,169 @@
 export const id = 61;
 export const ids = [61];
 export const modules = {
-  57659: (UU, uU, FU) => {
-    FU.d(uU, {
-      startPlayerCountDebug: () => nU
+  57497: (ss, ds, xs) => {
+    xs.d(ds, {
+      startPlayerCountDebug: () => Xs
     });
-    var tU = FU(44658),
-      aU = FU(4437);
-    let gU = 0,
-      pU = !1;
+    var fs = xs(44615),
+      Bs = xs(4348);
+    let Gs = 0,
+      Ys = !1;
 
-    function nU() {
-      pU || (pU = !0, (0, tU.d)((UU => {
-        "reset" !== UU.kind || UU.resume || (gU = 0), NU()
-      })), NU())
+    function Xs() {
+      Ys || (Ys = !0, (0, fs.b)((ss => {
+        "reset" !== ss.kind || ss.resume || (Gs = 0), rs()
+      })), rs())
     }
 
-    function NU() {
-      const UU = tU.g.ids().length;
-      0 !== UU && UU !== gU && (gU = UU, (0, aU.l)("playercount", `players ${UU}`))
+    function rs() {
+      const ss = fs.d.ids().length;
+      0 !== ss && ss !== Gs && (Gs = ss, (0, Bs.k)("playercount", `players ${ss}`))
     }
   },
-  44658: (UU, uU, FU) => {
-    FU.d(uU, {
-      d: () => KU,
-      g: () => dU,
-      j: () => oU
+  44615: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => ws,
+      d: () => Es,
+      h: () => Ns
     });
-    var tU = FU(42374),
-      aU = FU(2406),
-      gU = FU(1567),
-      pU = FU(44406),
-      nU = FU(44411),
-      NU = FU(44438);
-    const dU = new tU.b;
-    let AU = {};
+    var fs = xs(42338),
+      Bs = xs(2371),
+      Gs = xs(1533),
+      Ys = xs(44367),
+      Xs = xs(44376),
+      rs = xs(44394);
+    const Es = new fs.b;
+    let qs = {};
 
-    function oU(UU) {
-      return AU[UU]
+    function Ns(ss) {
+      return qs[ss]
     }
-    const WU = new gU.d;
+    const Ks = new Gs.e;
 
-    function KU(UU) {
-      return WU.add(UU)
+    function ws(ss) {
+      return Ks.add(ss)
     }
 
-    function xU(UU) {
-      WU.callEach(UU, "a roster listener")
-    }(0, NU.m)(pU.R, (UU => {
-      const uU = (0, nU.f)(pU.R, UU);
-      if (void 0 === uU) return;
-      const FU = uU.Lt.some((UU => {
+    function Ls(ss) {
+      Ks.callEach(ss, "a roster listener")
+    }(0, rs.m)(Ys.X, (ss => {
+      const ds = (0, Xs.f)(Ys.X, ss);
+      if (void 0 === ds) return;
+      const xs = ds.XJ.some((ss => {
           let {
-            et: uU,
-            bt: FU
-          } = UU;
-          return null !== FU && dU.has(uU) && dU.getName(uU) !== FU
+            rJ: ds,
+            EJ: xs
+          } = ss;
+          return null !== xs && Es.has(ds) && Es.getName(ds) !== xs
         })),
         {
-          added: tU,
-          removed: gU,
-          settingChanges: NU
-        } = dU.apply(uU),
-        AU = new Set;
-      for (const aU of NU)
-        for (const UU in aU.settings) AU.add(UU);
-      const oU = FU || tU.length > 0 || gU.length > 0;
-      (oU || AU.has("hideNameSeed")) && function() {
-        const UU = new Map;
-        for (const uU of dU.ids()) {
-          const FU = dU.getName(uU),
-            tU = dU.getSetting(uU, "hideNameSeed");
-          void 0 !== FU && void 0 !== tU && null !== tU && UU.set(FU, tU)
+          added: fs,
+          removed: Gs,
+          settingChanges: rs
+        } = Es.apply(ds),
+        qs = new Set;
+      for (const Bs of rs)
+        for (const ss in Bs.settings) qs.add(ss);
+      const Ns = xs || fs.length > 0 || Gs.length > 0;
+      (Ns || qs.has("hideNameSeed")) && function() {
+        const ss = new Map;
+        for (const ds of Es.ids()) {
+          const xs = Es.getName(ds),
+            fs = Es.getSetting(ds, "hideNameSeed");
+          void 0 !== xs && void 0 !== fs && null !== fs && ss.set(xs, fs)
         }
-        aU.b.replaceAll(UU)
-      }(), xU({
+        Bs.e.replaceAll(ss)
+      }(), Ls({
         kind: "roster",
-        members: oU,
-        settings: AU
+        members: Ns,
+        settings: qs
       })
-    })), (0, NU.m)(pU.G, (UU => {
-      const uU = (0, nU.f)(pU.G, UU);
-      if (void 0 !== uU) {
+    })), (0, rs.m)(Ys.J, (ss => {
+      const ds = (0, Xs.f)(Ys.J, ss);
+      if (void 0 !== ds) {
         for (const {
-            PU: UU,
-            hU: FU,
-            EU: tU
+            Oj: ss,
+            pj: xs,
+            uj: fs
           }
-          of uU) AU[UU] = {
-          ...AU[UU],
-          [FU]: tU
+          of ds) qs[ss] = {
+          ...qs[ss],
+          [xs]: fs
         };
-        xU({
+        Ls({
           kind: "cosmetics",
-          updates: uU
+          updates: ds
         })
       }
-    })), (0, NU.h)((() => {
-      dU.clear(), AU = {}, aU.b.clear(), xU({
+    })), (0, rs.g)((() => {
+      Es.clear(), qs = {}, Bs.e.clear(), Ls({
         kind: "reset",
         resume: !1
       })
-    })), (0, NU.l)((() => {
-      dU.clear(), xU({
+    })), (0, rs.k)((() => {
+      Es.clear(), Ls({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  42374: (UU, uU, FU) => {
-    FU.d(uU, {
-      b: () => tU
+  42338: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => fs
     });
-    class tU {
+    class fs {
       constructor() {
         this.members = new Map
       }
-      apply(UU) {
-        const uU = {
+      apply(ss) {
+        const ds = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const tU of UU.Lt) {
-          let UU = this.members.get(tU.et);
-          if (UU || (UU = {
+        for (const fs of ss.XJ) {
+          let ss = this.members.get(fs.rJ);
+          if (ss || (ss = {
               name: null,
               settings: {}
-            }, this.members.set(tU.et, UU), uU.added.push(tU.et)), null !== tU.bt && (UU.name = tU.bt), null !== tU.Ct || tU.vt.length > 0) {
-            const FU = null === tU.Ct ? {} : JSON.parse(tU.Ct);
-            Object.assign(UU.settings, FU);
-            for (const uU of tU.vt) delete UU.settings[uU], FU[uU] = void 0;
-            uU.settingChanges.push({
-              playerId: tU.et,
-              settings: FU
+            }, this.members.set(fs.rJ, ss), ds.added.push(fs.rJ)), null !== fs.EJ && (ss.name = fs.EJ), null !== fs.qJ || fs.NJ.length > 0) {
+            const xs = null === fs.qJ ? {} : JSON.parse(fs.qJ);
+            Object.assign(ss.settings, xs);
+            for (const ds of fs.NJ) delete ss.settings[ds], xs[ds] = void 0;
+            ds.settingChanges.push({
+              playerId: fs.rJ,
+              settings: xs
             })
           }
         }
-        for (const tU of UU.st) {
-          const UU = this.members.get(tU);
-          var FU;
-          if (UU) this.members.delete(tU), uU.removed.push({
-            playerId: tU,
-            name: null !== (FU = UU.name) && void 0 !== FU ? FU : void 0
+        for (const fs of ss.KJ) {
+          const ss = this.members.get(fs);
+          var xs;
+          if (ss) this.members.delete(fs), ds.removed.push({
+            playerId: fs,
+            name: null !== (xs = ss.name) && void 0 !== xs ? xs : void 0
           })
         }
-        return uU
+        return ds
       }
-      has(UU) {
-        return this.members.has(UU)
+      has(ss) {
+        return this.members.has(ss)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(UU) {
-        var uU, FU;
-        return null !== (uU = null === (FU = this.members.get(UU)) || void 0 === FU ? void 0 : FU.name) && void 0 !== uU ? uU : void 0
+      getName(ss) {
+        var ds, xs;
+        return null !== (ds = null === (xs = this.members.get(ss)) || void 0 === xs ? void 0 : xs.name) && void 0 !== ds ? ds : void 0
       }
-      getSettings(UU) {
-        var uU;
-        return null === (uU = this.members.get(UU)) || void 0 === uU ? void 0 : uU.settings
+      getSettings(ss) {
+        var ds;
+        return null === (ds = this.members.get(ss)) || void 0 === ds ? void 0 : ds.settings
       }
-      getSetting(UU, uU) {
-        var FU;
-        return null === (FU = this.members.get(UU)) || void 0 === FU ? void 0 : FU.settings[uU]
+      getSetting(ss, ds) {
+        var xs;
+        return null === (xs = this.members.get(ss)) || void 0 === xs ? void 0 : xs.settings[ds]
       }
       clear() {
         this.members.clear()
@@ -172,4 +172,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);

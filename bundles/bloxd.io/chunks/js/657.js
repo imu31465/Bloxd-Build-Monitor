@@ -1,76 +1,76 @@
 export const id = 657;
 export const ids = [657];
 export const modules = {
-  56716: (UU, uU, FU) => {
-    FU.r(uU), FU.d(uU, {
-      installImageBitmapTextureLoader: () => dU
+  56540: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      installImageBitmapTextureLoader: () => Es
     });
-    var tU = FU(43654),
-      aU = FU(56723),
-      gU = FU(5196);
+    var fs = xs(43603),
+      Bs = xs(56547),
+      Gs = xs(5090);
 
-    function pU(UU, uU) {
-      if ("string" === typeof UU) {
-        const FU = (0, gU.k)(UU);
-        return FU ? new Blob([(0, gU.d)(FU.base64)], {
-          type: FU.mimeType || uU
+    function Ys(ss, ds) {
+      if ("string" === typeof ss) {
+        const xs = (0, Gs.k)(ss);
+        return xs ? new Blob([(0, Gs.d)(xs.base64)], {
+          type: xs.mimeType || ds
         }) : null
       }
-      return UU instanceof Blob ? UU : new Blob([UU], {
-        type: uU
+      return ss instanceof Blob ? ss : new Blob([ss], {
+        type: ds
       })
     }
-    const nU = function(UU, uU, FU, tU) {
-      let gU, nU = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-        NU = arguments.length > 5 ? arguments[5] : void 0,
-        dU = arguments.length > 6 ? arguments[6] : void 0;
+    const Xs = function(ss, ds, xs, fs) {
+      let Gs, Xs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+        rs = arguments.length > 5 ? arguments[5] : void 0,
+        Es = arguments.length > 6 ? arguments[6] : void 0;
       try {
-        gU = pU(UU, nU)
+        Gs = Ys(ss, Xs)
       } catch {
-        gU = null
+        Gs = null
       }
-      return gU ? (createImageBitmap(gU, {
+      return Gs ? (createImageBitmap(Gs, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none",
-        ...NU
-      }).then((UU => {
-        uU(UU)
+        ...rs
+      }).then((ss => {
+        ds(ss)
       }), (() => {
-        (0, aU.d)(UU, uU, FU, tU, nU, NU, dU)
-      })), null) : (0, aU.d)(UU, uU, FU, tU, nU, NU, dU)
+        (0, Bs.g)(ss, ds, xs, fs, Xs, rs, Es)
+      })), null) : (0, Bs.g)(ss, ds, xs, fs, Xs, rs, Es)
     };
-    let NU = "idle";
+    let rs = "idle";
 
-    function dU() {
-      "idle" === NU && "function" === typeof createImageBitmap && (NU = "pending", async function() {
-        const UU = document.createElement("canvas");
-        UU.width = 1, UU.height = 2;
-        const uU = UU.getContext("2d");
-        if (!uU) throw new Error("2d context unavailable");
-        uU.fillStyle = "#f00", uU.fillRect(0, 0, 1, 1), uU.fillStyle = "#0f0", uU.fillRect(0, 1, 1, 1);
-        const FU = pU(UU.toDataURL(), "");
-        if (!FU) throw new Error("toDataURL did not produce a base64 data URL");
-        const tU = await createImageBitmap(FU, {
+    function Es() {
+      "idle" === rs && "function" === typeof createImageBitmap && (rs = "pending", async function() {
+        const ss = document.createElement("canvas");
+        ss.width = 1, ss.height = 2;
+        const ds = ss.getContext("2d");
+        if (!ds) throw new Error("2d context unavailable");
+        ds.fillStyle = "#f00", ds.fillRect(0, 0, 1, 1), ds.fillStyle = "#0f0", ds.fillRect(0, 1, 1, 1);
+        const xs = Ys(ss.toDataURL(), "");
+        if (!xs) throw new Error("toDataURL did not produce a base64 data URL");
+        const fs = await createImageBitmap(xs, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
           imageOrientation: "flipY"
         });
-        uU.drawImage(tU, 0, 0);
-        const aU = uU.getImageData(0, 0, 1, 1).data;
-        return aU[1] > aU[0]
-      }().catch((() => (NU = "idle", !1))).then((UU => {
-        "pending" === NU && (NU = "concluded"), UU && (tU.c.loadImage = nU)
+        ds.drawImage(fs, 0, 0);
+        const Bs = ds.getImageData(0, 0, 1, 1).data;
+        return Bs[1] > Bs[0]
+      }().catch((() => (rs = "idle", !1))).then((ss => {
+        "pending" === rs && (rs = "concluded"), ss && (fs.d.loadImage = Xs)
       })))
     }
   },
-  56723: (UU, uU, FU) => {
-    FU.d(uU, {
-      c: () => tU.g,
-      d: () => tU.o
+  56547: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs.h,
+      g: () => fs.n
     });
-    var tU = FU(43811);
-    (0, tU.t)()
+    var fs = xs(43763);
+    (0, fs.s)()
   }
 };
 Object.freeze(modules);
-for (const UU in modules) Object.freeze(modules[UU]);
+for (const ss in modules) Object.freeze(modules[ss]);
