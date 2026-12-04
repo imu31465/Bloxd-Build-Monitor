@@ -1,87 +1,87 @@
 export const id = 38;
 export const ids = [38];
 export const modules = {
-  36188: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      clientHintsRead: () => YF,
-      debugDeviceLines: () => BF
+  36197: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      clientHintsRead: () => Bs,
+      debugDeviceLines: () => is
     });
-    var KF = IF(1032),
-      sF = IF(120),
-      AF = IF(810),
-      uF = IF(804),
-      iF = IF(1131),
-      bF = IF(1116);
-    const oF = new Set(["NT 10.0", "10", "10.15.7", "10.15"]);
+    var Ps = qs(1048),
+      as = qs(90),
+      Ys = qs(830),
+      bs = qs(821),
+      gs = qs(1137),
+      vs = qs(1125);
+    const Fs = new Set(["NT 10.0", "10", "10.15.7", "10.15"]);
 
-    function rF(FF) {
-      if ("ios" === FF.os) return function(FF) {
-        if (null !== FF.appIosVersion) return `${FF.appIosVersion} (the iOS app's)`;
-        const cF = (0, bF.d)(FF.userAgent);
-        if (null !== cF) return `${cF} (the in-app browser's iOS token)`;
+    function zs(ss) {
+      if ("ios" === ss.os) return function(ss) {
+        if (null !== ss.appIosVersion) return `${ss.appIosVersion} (the iOS app's)`;
+        const Ms = (0, vs.d)(ss.userAgent);
+        if (null !== Ms) return `${Ms} (the in-app browser's iOS token)`;
         const {
-          browser: IF,
-          os: KF
-        } = FF.agent;
-        if ("Safari" === IF.name && IF.version) return `${IF.version} (Safari's version, which follows iOS)`;
-        const sF = KF.version;
-        if ("iOS" !== KF.name || !sF) return "? (a desktop user agent)";
-        const [AF, uF = 0] = sF.split(".").map(Number);
-        return AF < 18 || 18 === AF && uF < 6 ? `${sF} (user agent)` : `? (the user agent says ${sF}, frozen from iOS 26)`
-      }(FF);
-      const cF = FF.hintsPlatformVersion;
-      if (cF) return "windows" === FF.os ? `${cF} (${function(FF){const cF=parseInt(FF,10);if(cF>=13)return"Windows 11";return cF>=1?"Windows 10":"Windows 8.1 or older"}(cF)}, client hints)` : `${cF} (client hints)`;
-      const IF = FF.agent.os.version;
-      return IF ? oF.has(IF) ? `${IF} (user agent, which may be frozen)` : `${IF} (user agent)` : "?"
+          browser: qs,
+          os: Ps
+        } = ss.agent;
+        if ("Safari" === qs.name && qs.version) return `${qs.version} (Safari's version, which follows iOS)`;
+        const as = Ps.version;
+        if ("iOS" !== Ps.name || !as) return "? (a desktop user agent)";
+        const [Ys, bs = 0] = as.split(".").map(Number);
+        return Ys < 18 || 18 === Ys && bs < 6 ? `${as} (user agent)` : `? (the user agent says ${as}, frozen from iOS 26)`
+      }(ss);
+      const Ms = ss.hintsPlatformVersion;
+      if (Ms) return "windows" === ss.os ? `${Ms} (${function(ss){const Ms=parseInt(ss,10);if(Ms>=13)return"Windows 11";return Ms>=1?"Windows 10":"Windows 8.1 or older"}(Ms)}, client hints)` : `${Ms} (client hints)`;
+      const qs = ss.agent.os.version;
+      return qs ? Fs.has(qs) ? `${qs} (user agent, which may be frozen)` : `${qs} (user agent)` : "?"
     }
 
-    function GF(FF) {
-      var cF;
-      const IF = (null !== (cF = FF.fullVersionList) && void 0 !== cF ? cF : []).filter((FF => {
+    function Xs(ss) {
+      var Ms;
+      const qs = (null !== (Ms = ss.fullVersionList) && void 0 !== Ms ? Ms : []).filter((ss => {
         let {
-          brand: cF
-        } = FF;
-        return !/not.a.brand/i.test(cF)
-      })).map((FF => {
+          brand: Ms
+        } = ss;
+        return !/not.a.brand/i.test(Ms)
+      })).map((ss => {
         let {
-          brand: cF,
-          version: IF
-        } = FF;
-        return `${cF} ${IF}`
+          brand: Ms,
+          version: qs
+        } = ss;
+        return `${Ms} ${qs}`
       }));
-      return `${FF.platform} ${FF.platformVersion||"?"}, ${IF.join(", ")||"?"}, ${FF.architecture||"?"} ${FF.bitness||"?"}-bit, model ${FF.model||"?"}, mobile ${FF.mobile}`
+      return `${ss.platform} ${ss.platformVersion||"?"}, ${qs.join(", ")||"?"}, ${ss.architecture||"?"} ${ss.bitness||"?"}-bit, model ${ss.model||"?"}, mobile ${ss.mobile}`
     }
-    let kF = "pending";
-    const QF = navigator.userAgentData;
-    void 0 === QF && (kF = "none (the browser has none)");
-    const YF = void 0 === QF ? Promise.resolve() : QF.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"]).then((FF => {
-      kF = FF
-    }), (FF => {
-      kF = `failed (${String(FF)})`
+    let ds = "pending";
+    const os = navigator.userAgentData;
+    void 0 === os && (ds = "none (the browser has none)");
+    const Bs = void 0 === os ? Promise.resolve() : os.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"]).then((ss => {
+      ds = ss
+    }), (ss => {
+      ds = `failed (${String(ss)})`
     }));
 
-    function zF() {
-      const FF = (0, uF.v)(),
-        cF = null !== FF && void 0 !== FF ? FF : (0, uF.l)(),
-        IF = (0, uF.j)();
-      return [cF ? `webgl ${cF.vendor} / ${cF.renderer} (${FF?"the renderer's context":"a probe"})` : "webgl ?", IF ? `webgpu adapter ${IF.vendor||"?"}/${IF.architecture||"?"}` : "webgpu adapter ?"].join("; ")
+    function Os() {
+      const ss = (0, bs.v)(),
+        Ms = null !== ss && void 0 !== ss ? ss : (0, bs.l)(),
+        qs = (0, bs.j)();
+      return [Ms ? `webgl ${Ms.vendor} / ${Ms.renderer} (${ss?"the renderer's context":"a probe"})` : "webgl ?", qs ? `webgpu adapter ${qs.vendor||"?"}/${qs.architecture||"?"}` : "webgpu adapter ?"].join("; ")
     }
 
-    function BF() {
-      var FF, cF, IF, uF, bF, oF;
-      const QF = (0, sF.getUserAgentDetails)(),
-        YF = (0, sF.getOperatingSystem)(),
-        BF = rF({
-          os: YF,
+    function is() {
+      var ss, Ms, qs, bs, vs, Fs;
+      const os = (0, as.getUserAgentDetails)(),
+        Bs = (0, as.getOperatingSystem)(),
+        is = zs({
+          os: Bs,
           userAgent: navigator.userAgent,
-          agent: QF,
-          appIosVersion: iF.f,
-          hintsPlatformVersion: "string" === typeof kF ? void 0 : kF.platformVersion
+          agent: os,
+          appIosVersion: gs.h,
+          hintsPlatformVersion: "string" === typeof ds ? void 0 : ds.platformVersion
         }),
-        JF = (0, KF.l)(navigator.platform, navigator.maxTouchPoints, AF.siteUsed, (0, sF.getWebGpuSupported)());
-      return [`os ${YF} ${BF}; user agent's ${null!==(FF=QF.os.name)&&void 0!==FF?FF:"?"} ${null!==(cF=QF.os.version)&&void 0!==cF?cF:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,sF.getPlatformType)()}`, `browser ${null!==(IF=QF.browser.name)&&void 0!==IF?IF:"?"} ${null!==(uF=QF.browser.version)&&void 0!==uF?uF:"?"}, engine ${null!==(bF=QF.engine.name)&&void 0!==bF?bF:"?"} ${null!==(oF=QF.engine.version)&&void 0!==oF?oF:"?"}`, `client hints ${"string"===typeof kF?kF:GF(kF)}`, `gpu ${zF()}`, `client ${KF.t.client} (${KF.t.reason})`, `surface site ${AF.siteUsed}, subsite ${AF.subsiteUsed}${AF.isIframed?", iframed":""}, capped surface ${null!==JF&&void 0!==JF?JF:"none"}`]
+        Ds = (0, Ps.p)(navigator.platform, navigator.maxTouchPoints, Ys.siteUsed, (0, as.getWebGpuSupported)());
+      return [`os ${Bs} ${is}; user agent's ${null!==(ss=os.os.name)&&void 0!==ss?ss:"?"} ${null!==(Ms=os.os.version)&&void 0!==Ms?Ms:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,as.getPlatformType)()}`, `browser ${null!==(qs=os.browser.name)&&void 0!==qs?qs:"?"} ${null!==(bs=os.browser.version)&&void 0!==bs?bs:"?"}, engine ${null!==(vs=os.engine.name)&&void 0!==vs?vs:"?"} ${null!==(Fs=os.engine.version)&&void 0!==Fs?Fs:"?"}`, `client hints ${"string"===typeof ds?ds:Xs(ds)}`, `gpu ${Os()}`, `client ${Ps.z.client} (${Ps.z.reason})`, `surface site ${Ys.siteUsed}, subsite ${Ys.subsiteUsed}${Ys.isIframed?", iframed":""}, capped surface ${null!==Ds&&void 0!==Ds?Ds:"none"}`]
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

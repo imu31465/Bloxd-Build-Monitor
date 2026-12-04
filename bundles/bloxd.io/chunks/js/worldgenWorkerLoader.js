@@ -1,28 +1,28 @@
 export const id = 91;
 export const ids = [91];
 export const modules = {
-  38945: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => sF
+  38880: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => as
     });
-    const KF = {
-      wait: function(FF) {
-        return new Promise((cF => {
-          setTimeout(cF, FF)
+    const Ps = {
+      wait: function(ss) {
+        return new Promise((Ms => {
+          setTimeout(Ms, ss)
         }))
       },
       stallMs: 2e4
     };
-    class sF {
-      constructor(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : KF;
-        this.url = FF, this.options = cF, this.timing = IF, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = FF
+    class as {
+      constructor(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ps;
+        this.url = ss, this.options = Ms, this.timing = qs, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ss
       }
       ready() {
         if (null === this.fetched) {
-          const FF = new AbortController;
-          this.fetchAbort = FF, this.fetched = this.fetchWithRetries(FF.signal).then((cF => (this.fetchAbort === FF && (this.fetchAbort = null), cF)))
+          const ss = new AbortController;
+          this.fetchAbort = ss, this.fetched = this.fetchWithRetries(ss.signal).then((Ms => (this.fetchAbort === ss && (this.fetchAbort = null), Ms)))
         }
         return this.fetched
       }
@@ -38,86 +38,86 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(FF) {
-        for (let cF = 0;; cF++) {
-          const IF = new URL(this.url);
-          if (cF > 0 && IF.searchParams.set("cache-bust", `${Date.now()}-${cF}`), await this.fetchWhole(IF, FF)) return this.scriptUrl = IF, !0;
-          if (cF >= 3 || FF.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** cF), FF.aborted) return !1
+      async fetchWithRetries(ss) {
+        for (let Ms = 0;; Ms++) {
+          const qs = new URL(this.url);
+          if (Ms > 0 && qs.searchParams.set("cache-bust", `${Date.now()}-${Ms}`), await this.fetchWhole(qs, ss)) return this.scriptUrl = qs, !0;
+          if (Ms >= 3 || ss.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** Ms), ss.aborted) return !1
         }
       }
-      async fetchWhole(FF, cF) {
-        const IF = new AbortController;
-        let KF;
-        const sF = () => {
-            clearTimeout(KF), KF = setTimeout((() => {
-              IF.abort()
+      async fetchWhole(ss, Ms) {
+        const qs = new AbortController;
+        let Ps;
+        const as = () => {
+            clearTimeout(Ps), Ps = setTimeout((() => {
+              qs.abort()
             }), this.timing.stallMs)
           },
-          AF = () => {
-            IF.abort()
+          Ys = () => {
+            qs.abort()
           };
-        cF.addEventListener("abort", AF, {
+        Ms.addEventListener("abort", Ys, {
           once: !0
-        }), sF();
+        }), as();
         try {
-          var uF;
-          const cF = await fetch(FF, {
-            signal: IF.signal
+          var bs;
+          const Ms = await fetch(ss, {
+            signal: qs.signal
           });
-          if (!cF.ok) return !1;
-          const KF = null === (uF = cF.body) || void 0 === uF ? void 0 : uF.getReader();
-          if (!KF) return !1;
+          if (!Ms.ok) return !1;
+          const Ps = null === (bs = Ms.body) || void 0 === bs ? void 0 : bs.getReader();
+          if (!Ps) return !1;
           for (;;) {
             const {
-              done: FF
-            } = await KF.read();
-            if (FF) return !0;
-            sF()
+              done: ss
+            } = await Ps.read();
+            if (ss) return !0;
+            as()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(KF), cF.removeEventListener("abort", AF)
+          clearTimeout(Ps), Ms.removeEventListener("abort", Ys)
         }
       }
     }
   },
-  57473: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      createWorldgenWorker: () => rF,
-      prefetchWorldgenWorker: () => iF,
-      stopWorldgenWorkerPrefetch: () => bF,
-      worldgenWorkerReady: () => uF,
-      worldgenWorkerScriptUrl: () => oF
+  57529: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      createWorldgenWorker: () => zs,
+      prefetchWorldgenWorker: () => gs,
+      stopWorldgenWorkerPrefetch: () => vs,
+      worldgenWorkerReady: () => bs,
+      worldgenWorkerScriptUrl: () => Fs
     });
-    const KF = new(IF(38945).b)(new URL(IF.p + IF.u(90), IF.b), {
+    const Ps = new(qs(38880).c)(new URL(qs.p + qs.u(90), qs.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let sF = !1,
-      AF = !1;
+    let as = !1,
+      Ys = !1;
 
-    function uF() {
-      return sF = !0, KF.ready()
+    function bs() {
+      return as = !0, Ps.ready()
     }
 
-    function iF() {
-      KF.ready()
+    function gs() {
+      Ps.ready()
     }
 
-    function bF() {
-      sF || AF || (AF = !0, KF.cancel())
+    function vs() {
+      as || Ys || (Ys = !0, Ps.cancel())
     }
 
-    function oF() {
-      return KF.href
+    function Fs() {
+      return Ps.href
     }
 
-    function rF() {
-      return KF.start()
+    function zs() {
+      return Ps.start()
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

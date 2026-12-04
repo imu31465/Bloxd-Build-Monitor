@@ -1,250 +1,250 @@
 export const id = 178;
 export const ids = [178];
 export const modules = {
-  9839: (FF, cF) => {
-    var IF = "trophy",
-      KF = [127942],
-      sF = "f091",
-      AF = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
-    cF.b = {
+  9728: (ss, Ms) => {
+    var qs = "trophy",
+      Ps = [127942],
+      as = "f091",
+      Ys = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
+    Ms.e = {
       prefix: "fas",
-      iconName: IF,
-      icon: [512, 512, KF, sF, AF]
-    }, cF.c = cF.b
+      iconName: qs,
+      icon: [512, 512, Ps, as, Ys]
+    }, Ms.f = Ms.e
   },
-  42798: (FF, cF, IF) => {
-    FF.exports = sF;
-    var KF = IF(462);
+  42863: (ss, Ms, qs) => {
+    ss.exports = as;
+    var Ps = qs(462);
 
-    function sF(FF, cF) {
-      if (!(this instanceof sF)) return new sF(FF, cF);
-      var IF = KF.create();
-      KF.add(IF, FF, cF), this.base = KF.min(KF.create(), FF, IF), this.vec = KF.clone(cF), this.max = KF.max(KF.create(), FF, IF), this.mag = KF.length(this.vec)
+    function as(ss, Ms) {
+      if (!(this instanceof as)) return new as(ss, Ms);
+      var qs = Ps.create();
+      Ps.add(qs, ss, Ms), this.base = Ps.min(Ps.create(), ss, qs), this.vec = Ps.clone(Ms), this.max = Ps.max(Ps.create(), ss, qs), this.mag = Ps.length(this.vec)
     }
-    var AF = sF.prototype;
-    AF.width = function() {
+    var Ys = as.prototype;
+    Ys.width = function() {
       return this.vec[0]
-    }, AF.height = function() {
+    }, Ys.height = function() {
       return this.vec[1]
-    }, AF.depth = function() {
+    }, Ys.depth = function() {
       return this.vec[2]
-    }, AF.x0 = function() {
+    }, Ys.x0 = function() {
       return this.base[0]
-    }, AF.y0 = function() {
+    }, Ys.y0 = function() {
       return this.base[1]
-    }, AF.z0 = function() {
+    }, Ys.z0 = function() {
       return this.base[2]
-    }, AF.x1 = function() {
+    }, Ys.x1 = function() {
       return this.max[0]
-    }, AF.y1 = function() {
+    }, Ys.y1 = function() {
       return this.max[1]
-    }, AF.z1 = function() {
+    }, Ys.z1 = function() {
       return this.max[2]
-    }, AF.translate = function(FF) {
-      return KF.add(this.max, this.max, FF), KF.add(this.base, this.base, FF), this
-    }, AF.setPosition = function(FF) {
-      return KF.add(this.max, FF, this.vec), KF.copy(this.base, FF), this
-    }, AF.expand = function(FF) {
-      var cF = KF.create(),
-        IF = KF.create();
-      return KF.max(cF, FF.max, this.max), KF.min(IF, FF.base, this.base), KF.subtract(cF, cF, IF), new sF(IF, cF)
-    }, AF.intersects = function(FF) {
-      return !(FF.base[0] > this.max[0]) && (!(FF.base[1] > this.max[1]) && (!(FF.base[2] > this.max[2]) && (!(FF.max[0] < this.base[0]) && (!(FF.max[1] < this.base[1]) && !(FF.max[2] < this.base[2])))))
-    }, AF.touches = function(FF) {
-      var cF = this.union(FF);
-      return null !== cF && (0 == cF.width() || 0 == cF.height() || 0 == cF.depth())
-    }, AF.union = function(FF) {
-      if (!this.intersects(FF)) return null;
-      var cF = Math.max(FF.base[0], this.base[0]),
-        IF = Math.max(FF.base[1], this.base[1]),
-        KF = Math.max(FF.base[2], this.base[2]);
-      return new sF([cF, IF, KF], [Math.min(FF.max[0], this.max[0]) - cF, Math.min(FF.max[1], this.max[1]) - IF, Math.min(FF.max[2], this.max[2]) - KF])
+    }, Ys.translate = function(ss) {
+      return Ps.add(this.max, this.max, ss), Ps.add(this.base, this.base, ss), this
+    }, Ys.setPosition = function(ss) {
+      return Ps.add(this.max, ss, this.vec), Ps.copy(this.base, ss), this
+    }, Ys.expand = function(ss) {
+      var Ms = Ps.create(),
+        qs = Ps.create();
+      return Ps.max(Ms, ss.max, this.max), Ps.min(qs, ss.base, this.base), Ps.subtract(Ms, Ms, qs), new as(qs, Ms)
+    }, Ys.intersects = function(ss) {
+      return !(ss.base[0] > this.max[0]) && (!(ss.base[1] > this.max[1]) && (!(ss.base[2] > this.max[2]) && (!(ss.max[0] < this.base[0]) && (!(ss.max[1] < this.base[1]) && !(ss.max[2] < this.base[2])))))
+    }, Ys.touches = function(ss) {
+      var Ms = this.union(ss);
+      return null !== Ms && (0 == Ms.width() || 0 == Ms.height() || 0 == Ms.depth())
+    }, Ys.union = function(ss) {
+      if (!this.intersects(ss)) return null;
+      var Ms = Math.max(ss.base[0], this.base[0]),
+        qs = Math.max(ss.base[1], this.base[1]),
+        Ps = Math.max(ss.base[2], this.base[2]);
+      return new as([Ms, qs, Ps], [Math.min(ss.max[0], this.max[0]) - Ms, Math.min(ss.max[1], this.max[1]) - qs, Math.min(ss.max[2], this.max[2]) - Ps])
     }
   },
-  42789: FF => {
-    FF.exports = function(FF, cF, IF, KF, sF, AF) {
-      var uF = +cF[0],
-        iF = +cF[1],
-        bF = +cF[2],
-        oF = +IF[0],
-        rF = +IF[1],
-        GF = +IF[2],
-        kF = Math.sqrt(oF * oF + rF * rF + GF * GF);
-      if (0 === kF) throw new Error("Can't raycast along a zero vector");
-      return function(FF, cF, IF, KF, sF, AF, uF, iF, bF, oF) {
-        for (var rF = 0, GF = Math.floor, kF = 0 | GF(cF), QF = 0 | GF(IF), YF = 0 | GF(KF), zF = sF > 0 ? 1 : -1, BF = AF > 0 ? 1 : -1, JF = uF > 0 ? 1 : -1, SF = Math.abs(1 / sF), VF = Math.abs(1 / AF), tF = Math.abs(1 / uF), RF = SF < 1 / 0 ? SF * (zF > 0 ? kF + 1 - cF : cF - kF) : 1 / 0, pF = VF < 1 / 0 ? VF * (BF > 0 ? QF + 1 - IF : IF - QF) : 1 / 0, fF = tF < 1 / 0 ? tF * (JF > 0 ? YF + 1 - KF : KF - YF) : 1 / 0, MF = -1; rF <= iF;) {
-          var eF = FF(kF, QF, YF);
-          if (eF) return bF && (bF[0] = cF + rF * sF, bF[1] = IF + rF * AF, bF[2] = KF + rF * uF), oF && (oF[0] = oF[1] = oF[2] = 0, 0 === MF && (oF[0] = -zF), 1 === MF && (oF[1] = -BF), 2 === MF && (oF[2] = -JF)), eF;
-          RF < pF ? RF < fF ? (kF += zF, rF = RF, RF += SF, MF = 0) : (YF += JF, rF = fF, fF += tF, MF = 2) : pF < fF ? (QF += BF, rF = pF, pF += VF, MF = 1) : (YF += JF, rF = fF, fF += tF, MF = 2)
+  42859: ss => {
+    ss.exports = function(ss, Ms, qs, Ps, as, Ys) {
+      var bs = +Ms[0],
+        gs = +Ms[1],
+        vs = +Ms[2],
+        Fs = +qs[0],
+        zs = +qs[1],
+        Xs = +qs[2],
+        ds = Math.sqrt(Fs * Fs + zs * zs + Xs * Xs);
+      if (0 === ds) throw new Error("Can't raycast along a zero vector");
+      return function(ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs) {
+        for (var zs = 0, Xs = Math.floor, ds = 0 | Xs(Ms), os = 0 | Xs(qs), Bs = 0 | Xs(Ps), Os = as > 0 ? 1 : -1, is = Ys > 0 ? 1 : -1, Ds = bs > 0 ? 1 : -1, ts = Math.abs(1 / as), Gs = Math.abs(1 / Ys), Zs = Math.abs(1 / bs), Us = ts < 1 / 0 ? ts * (Os > 0 ? ds + 1 - Ms : Ms - ds) : 1 / 0, Qs = Gs < 1 / 0 ? Gs * (is > 0 ? os + 1 - qs : qs - os) : 1 / 0, Ws = Zs < 1 / 0 ? Zs * (Ds > 0 ? Bs + 1 - Ps : Ps - Bs) : 1 / 0, Es = -1; zs <= gs;) {
+          var cs = ss(ds, os, Bs);
+          if (cs) return vs && (vs[0] = Ms + zs * as, vs[1] = qs + zs * Ys, vs[2] = Ps + zs * bs), Fs && (Fs[0] = Fs[1] = Fs[2] = 0, 0 === Es && (Fs[0] = -Os), 1 === Es && (Fs[1] = -is), 2 === Es && (Fs[2] = -Ds)), cs;
+          Us < Qs ? Us < Ws ? (ds += Os, zs = Us, Us += ts, Es = 0) : (Bs += Ds, zs = Ws, Ws += Zs, Es = 2) : Qs < Ws ? (os += is, zs = Qs, Qs += Gs, Es = 1) : (Bs += Ds, zs = Ws, Ws += Zs, Es = 2)
         }
-        return bF && (bF[0] = cF + rF * sF, bF[1] = IF + rF * AF, bF[2] = KF + rF * uF), oF && (oF[0] = oF[1] = oF[2] = 0), 0
-      }(FF, uF, iF, bF, oF /= kF, rF /= kF, GF /= kF, KF = "undefined" === typeof KF ? 64 : +KF, sF, AF)
+        return vs && (vs[0] = Ms + zs * as, vs[1] = qs + zs * Ys, vs[2] = Ps + zs * bs), Fs && (Fs[0] = Fs[1] = Fs[2] = 0), 0
+      }(ss, bs, gs, vs, Fs /= ds, zs /= ds, Xs /= ds, Ps = "undefined" === typeof Ps ? 64 : +Ps, as, Ys)
     }
   },
-  42127: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF,
-      f: () => AF
+  42208: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => gs,
+      f: () => Ys
     });
-    var KF = IF(3177);
-    let sF = null;
+    var Ps = qs(3220);
+    let as = null;
 
-    function AF(FF) {
-      return null !== sF && FF === sF
+    function Ys(ss) {
+      return null !== as && ss === as
     }
 
-    function uF() {
-      this.IFF = !1, this.stopPropagation = !1, this.KFF = !1, this.disabled = !1
+    function bs() {
+      this.vss = !1, this.stopPropagation = !1, this.Fss = !1, this.disabled = !1
     }
-    class iF {
-      constructor(FF, cF) {
+    class gs {
+      constructor(ss, Ms) {
         this.version = "0.7.0";
-        var IF = Object.assign({}, new uF, cF || {});
-        this.element = FF || document, this.IFF = !!IF.IFF, this.stopPropagation = !!IF.stopPropagation, this.KFF = !!IF.KFF, this.disabled = !!IF.disabled, this.filterEvents = (FF, cF) => !0, this.ignoreEvent = FF => !1, this.down = new KF.EventEmitter, this.up = new KF.EventEmitter, this.state = {}, this.sFF = {
+        var qs = Object.assign({}, new bs, Ms || {});
+        this.element = ss || document, this.vss = !!qs.vss, this.stopPropagation = !!qs.stopPropagation, this.Fss = !!qs.Fss, this.disabled = !!qs.disabled, this.filterEvents = (ss, Ms) => !0, this.ignoreEvent = ss => !1, this.down = new Ps.EventEmitter, this.up = new Ps.EventEmitter, this.state = {}, this.zss = {
           dx: 0,
           dy: 0,
-          AsF: 0,
-          usF: 0,
-          isF: 0
+          cas: 0,
+          Sas: 0,
+          Kas: 0
         }, this.pressCount = {}, this.releaseCount = {}, this._keyBindmap = {}, this._keyStates = {}, this._bindPressCount = {}, this._touches = {
           lastX: 0,
           lastY: 0,
           currID: null
-        }, "loading" !== document.readyState ? oF(this) : document.addEventListener("DOMContentLoaded", (FF => {
-          oF(this)
+        }, "loading" !== document.readyState ? Fs(this) : document.addEventListener("DOMContentLoaded", (ss => {
+          Fs(this)
         }), {
           once: !0
         })
       }
-      bind(FF) {
-        for (var cF = arguments.length, IF = new Array(cF > 1 ? cF - 1 : 0), KF = 1; KF < cF; KF++) IF[KF - 1] = arguments[KF];
-        IF.forEach((cF => {
-          var IF = this._keyBindmap[cF] || [];
-          IF.includes(FF) || (IF.push(FF), this._keyBindmap[cF] = IF)
-        })), this.state[FF] = !!this.state[FF], this.pressCount[FF] = this.pressCount[FF] || 0, this.releaseCount[FF] = this.releaseCount[FF] || 0
+      bind(ss) {
+        for (var Ms = arguments.length, qs = new Array(Ms > 1 ? Ms - 1 : 0), Ps = 1; Ps < Ms; Ps++) qs[Ps - 1] = arguments[Ps];
+        qs.forEach((Ms => {
+          var qs = this._keyBindmap[Ms] || [];
+          qs.includes(ss) || (qs.push(ss), this._keyBindmap[Ms] = qs)
+        })), this.state[ss] = !!this.state[ss], this.pressCount[ss] = this.pressCount[ss] || 0, this.releaseCount[ss] = this.releaseCount[ss] || 0
       }
-      unbind(FF) {
-        for (var cF in this._keyBindmap) {
-          var IF = this._keyBindmap[cF],
-            KF = IF.indexOf(FF);
-          KF > -1 && IF.splice(KF, 1)
+      unbind(ss) {
+        for (var Ms in this._keyBindmap) {
+          var qs = this._keyBindmap[Ms],
+            Ps = qs.indexOf(ss);
+          Ps > -1 && qs.splice(Ps, 1)
         }
       }
       getBindings() {
-        var FF = {};
-        for (var cF in this._keyBindmap) {
-          this._keyBindmap[cF].forEach((IF => {
-            FF[IF] = FF[IF] || [], FF[IF].push(cF)
+        var ss = {};
+        for (var Ms in this._keyBindmap) {
+          this._keyBindmap[Ms].forEach((qs => {
+            ss[qs] = ss[qs] || [], ss[qs].push(Ms)
           }))
         }
-        return FF
+        return ss
       }
-      mG() {
-        bF(this.sFF), bF(this.pressCount), bF(this.releaseCount)
+      iX() {
+        vs(this.zss), vs(this.pressCount), vs(this.releaseCount)
       }
     }
 
-    function bF(FF) {
-      for (var cF in FF) FF[cF] = 0
+    function vs(ss) {
+      for (var Ms in ss) ss[Ms] = 0
     }
 
-    function oF(FF) {
-      window.addEventListener("keydown", BF.bind(null, FF, !0), !1), window.addEventListener("keyup", BF.bind(null, FF, !1), !1);
-      var cF = {
+    function Fs(ss) {
+      window.addEventListener("keydown", is.bind(null, ss, !0), !1), window.addEventListener("keyup", is.bind(null, ss, !1), !1);
+      var Ms = {
         passive: !0
       };
-      FF.element.addEventListener("touchstart", QF.bind(void 0, FF), {
+      ss.element.addEventListener("touchstart", os.bind(void 0, ss), {
         passive: !1
-      }), FF.element.addEventListener("touchend", zF.bind(void 0, FF), cF), FF.element.addEventListener("mousedown", JF.bind(null, FF, !0), cF), window.document.addEventListener("mouseup", JF.bind(null, FF, !1), cF), FF.element.addEventListener("touchmove", SF.bind(null, FF), cF), FF.element.addEventListener("mousemove", SF.bind(null, FF), cF), window.PointerEvent, FF.element.addEventListener("wheel", VF.bind(null, FF), cF), FF.element.addEventListener("contextmenu", tF.bind(null, FF), !1), window.addEventListener("blur", fF.bind(null, FF), !1)
+      }), ss.element.addEventListener("touchend", Os.bind(void 0, ss), Ms), ss.element.addEventListener("mousedown", Ds.bind(null, ss, !0), Ms), window.document.addEventListener("mouseup", Ds.bind(null, ss, !1), Ms), ss.element.addEventListener("touchmove", ts.bind(null, ss), Ms), ss.element.addEventListener("mousemove", ts.bind(null, ss), Ms), window.PointerEvent, ss.element.addEventListener("wheel", Gs.bind(null, ss), Ms), ss.element.addEventListener("contextmenu", Zs.bind(null, ss), !1), window.addEventListener("blur", Ws.bind(null, ss), !1)
     }
-    var rF = 0,
-      GF = 0,
-      kF = null;
+    var zs = 0,
+      Xs = 0,
+      ds = null;
 
-    function QF(FF, cF) {
-      cF.preventDefault(), YF(cF)
+    function os(ss, Ms) {
+      Ms.preventDefault(), Bs(Ms)
     }
 
-    function YF(FF) {
-      let cF = !1;
-      for (let IF = 0; IF < FF.touches.length; ++IF)
-        if (FF.touches[IF].identifier === kF) {
-          cF = !0;
+    function Bs(ss) {
+      let Ms = !1;
+      for (let qs = 0; qs < ss.touches.length; ++qs)
+        if (ss.touches[qs].identifier === ds) {
+          Ms = !0;
           break
-        } if (!cF) {
-        const cF = FF.changedTouches[0];
-        rF = cF.clientX, GF = cF.clientY, kF = cF.identifier
+        } if (!Ms) {
+        const Ms = ss.changedTouches[0];
+        zs = Ms.clientX, Xs = Ms.clientY, ds = Ms.identifier
       }
     }
 
-    function zF(FF, cF) {
-      for (var IF = cF.changedTouches, KF = 0; KF < IF.length; ++KF) IF[KF].identifier === kF && (kF = null)
+    function Os(ss, Ms) {
+      for (var qs = Ms.changedTouches, Ps = 0; Ps < qs.length; ++Ps) qs[Ps].identifier === ds && (ds = null)
     }
 
-    function BF(FF, cF, IF) {
-      if (!FF.ignoreEvent(IF)) try {
-        MF(FF, IF), cF && IF.isTrusted && !IF.repeat && FF._keyStates[IF.code] && eF(FF, IF.code)
+    function is(ss, Ms, qs) {
+      if (!ss.ignoreEvent(qs)) try {
+        Es(ss, qs), Ms && qs.isTrusted && !qs.repeat && ss._keyStates[qs.code] && cs(ss, qs.code)
       } finally {
-        DF(IF.code, cF, FF, IF)
+        Ss(qs.code, Ms, ss, qs)
       }
     }
 
-    function JF(FF, cF, IF) {
-      if (!FF.ignoreEvent(IF)) try {
-        MF(FF, IF)
+    function Ds(ss, Ms, qs) {
+      if (!ss.ignoreEvent(qs)) try {
+        Es(ss, qs)
       } finally {
-        ! function(FF, cF, IF) {
-          if ("pointerId" in IF)
-            if (cF) {
-              if (null !== FF._touches.currID) return;
-              FF._touches.currID = IF.pointerId
+        ! function(ss, Ms, qs) {
+          if ("pointerId" in qs)
+            if (Ms) {
+              if (null !== ss._touches.currID) return;
+              ss._touches.currID = qs.pointerId
             } else {
-              if (FF._touches.currID !== IF.pointerId) return;
-              FF._touches.currID = null
-            } var KF = "button" in IF ? IF.button + 1 : 1;
-          DF("Mouse" + KF, cF, FF, IF)
-        }(FF, cF, IF)
+              if (ss._touches.currID !== qs.pointerId) return;
+              ss._touches.currID = null
+            } var Ps = "button" in qs ? qs.button + 1 : 1;
+          Ss("Mouse" + Ps, Ms, ss, qs)
+        }(ss, Ms, qs)
       }
     }
 
-    function SF(FF, cF) {
-      var IF = cF.movementX || cF.mozMovementX || 0,
-        KF = cF.movementY || cF.mozMovementY || 0;
-      if (cF.touches && 0 === (IF | KF)) {
-        var sF = function(FF) {
-          YF(FF);
-          for (let cF = 0; cF < FF.changedTouches.length; ++cF)
-            if (FF.changedTouches[cF].identifier == kF) {
-              const IF = FF.changedTouches[cF],
-                KF = [IF.clientX - rF, IF.clientY - GF];
-              return rF = IF.clientX, GF = IF.clientY, KF
-            } return console.error(`Did not find touch id ${kF}`), [0, 0]
-        }(cF);
-        IF = sF[0], KF = sF[1]
+    function ts(ss, Ms) {
+      var qs = Ms.movementX || Ms.mozMovementX || 0,
+        Ps = Ms.movementY || Ms.mozMovementY || 0;
+      if (Ms.touches && 0 === (qs | Ps)) {
+        var as = function(ss) {
+          Bs(ss);
+          for (let Ms = 0; Ms < ss.changedTouches.length; ++Ms)
+            if (ss.changedTouches[Ms].identifier == ds) {
+              const qs = ss.changedTouches[Ms],
+                Ps = [qs.clientX - zs, qs.clientY - Xs];
+              return zs = qs.clientX, Xs = qs.clientY, Ps
+            } return console.error(`Did not find touch id ${ds}`), [0, 0]
+        }(Ms);
+        qs = as[0], Ps = as[1]
       }
-      FF.sFF.dx += IF, FF.sFF.dy += KF
+      ss.zss.dx += qs, ss.zss.dy += Ps
     }
 
-    function VF(FF, cF) {
-      MF(FF, cF);
-      var IF = 1;
-      switch (cF.deltaMode) {
+    function Gs(ss, Ms) {
+      Es(ss, Ms);
+      var qs = 1;
+      switch (Ms.deltaMode) {
         case 0:
-          IF = 1;
+          qs = 1;
           break;
         case 1:
-          IF = 12;
+          qs = 12;
           break;
         case 2:
-          IF = FF.element.clientHeight || window.innerHeight
+          qs = ss.element.clientHeight || window.innerHeight
       }
-      FF.sFF.AsF += (cF.deltaX || 0) * IF, FF.sFF.usF += (cF.deltaY || 0) * IF, FF.sFF.isF += (cF.deltaZ || 0) * IF
+      ss.zss.cas += (Ms.deltaX || 0) * qs, ss.zss.Sas += (Ms.deltaY || 0) * qs, ss.zss.Kas += (Ms.deltaZ || 0) * qs
     }
 
-    function tF(FF, cF) {
-      if (!FF.KFF) return cF.preventDefault(), !1
+    function Zs(ss, Ms) {
+      if (!ss.Fss) return Ms.preventDefault(), !1
     }
-    var RF = {
+    var Us = {
       AltLeft: "altKey",
       AltRight: "altKey",
       ControlLeft: "ctrlKey",
@@ -255,331 +255,331 @@ export const modules = {
       MetaRight: "metaKey"
     };
 
-    function pF(FF, cF) {
-      return !!FF[RF[cF]] || ("AltRight" === cF || "ControlLeft" === cF) && "function" === typeof FF.getModifierState && !0 === FF.getModifierState("AltGraph")
+    function Qs(ss, Ms) {
+      return !!ss[Us[Ms]] || ("AltRight" === Ms || "ControlLeft" === Ms) && "function" === typeof ss.getModifierState && !0 === ss.getModifierState("AltGraph")
     }
 
-    function fF(FF, cF) {
-      for (var IF in FF._modifiersHeldThroughBlur = {}, RF) FF._keyStates[IF] && (FF._modifiersHeldThroughBlur[IF] = !0);
-      cF && cF.isTrusted && function() {
+    function Ws(ss, Ms) {
+      for (var qs in ss._modifiersHeldThroughBlur = {}, Us) ss._keyStates[qs] && (ss._modifiersHeldThroughBlur[qs] = !0);
+      Ms && Ms.isTrusted && function() {
         try {
           return window.self !== window.top
-        } catch (FF) {
+        } catch (ss) {
           return !0
         }
-      }() && (clearTimeout(FF._blurRelease), FF._blurRelease = setTimeout((function() {
+      }() && (clearTimeout(ss._blurRelease), ss._blurRelease = setTimeout((function() {
         if (!document.hasFocus())
-          for (var cF in FF._modifiersHeldThroughBlur = {}, FF._keyStates) FF._keyStates[cF] && !/^Mouse\d/.test(cF) && eF(FF, cF)
+          for (var Ms in ss._modifiersHeldThroughBlur = {}, ss._keyStates) ss._keyStates[Ms] && !/^Mouse\d/.test(Ms) && cs(ss, Ms)
       }), 0))
     }
 
-    function MF(FF, cF) {
-      var IF = FF._modifiersHeldThroughBlur;
-      if (IF && cF.isTrusted && document.hasFocus())
-        for (var KF in IF) delete IF[KF], FF._keyStates[KF] && KF !== cF.code && (pF(cF, KF) || eF(FF, KF))
+    function Es(ss, Ms) {
+      var qs = ss._modifiersHeldThroughBlur;
+      if (qs && Ms.isTrusted && document.hasFocus())
+        for (var Ps in qs) delete qs[Ps], ss._keyStates[Ps] && Ps !== Ms.code && (Qs(Ms, Ps) || cs(ss, Ps))
     }
 
-    function eF(FF, cF) {
-      const IF = {
-          code: cF,
+    function cs(ss, Ms) {
+      const qs = {
+          code: Ms,
           preventDefault: () => {},
           stopPropagation: () => {}
         },
-        KF = sF;
-      sF = IF;
+        Ps = as;
+      as = qs;
       try {
-        DF(cF, !1, FF, IF)
+        Ss(Ms, !1, ss, qs)
       } finally {
-        sF = KF
+        as = Ps
       }
     }
 
-    function DF(FF, cF, IF, KF) {
-      var sF = IF._keyBindmap[FF];
-      sF && (LF(IF._keyStates[FF], cF) && (IF._keyStates[FF] = cF, sF.forEach((FF => {
-        (!IF.filterEvents || IF.filterEvents(KF, FF)) && function(FF, cF, IF, KF) {
-          var sF = cF ? IF.pressCount : IF.releaseCount;
-          sF[FF] = (sF[FF] || 0) + 1;
-          var AF = IF._bindPressCount[FF] || 0;
-          (AF += cF ? 1 : -1) < 0 && (AF = 0);
-          IF._bindPressCount[FF] = AF;
-          var uF = IF.state[FF];
-          if (LF(uF, AF)) {
-            IF.state[FF] = AF > 0;
-            var iF = cF ? IF.down : IF.up;
-            IF.disabled || iF.emit(FF, KF)
+    function Ss(ss, Ms, qs, Ps) {
+      var as = qs._keyBindmap[ss];
+      as && (ps(qs._keyStates[ss], Ms) && (qs._keyStates[ss] = Ms, as.forEach((ss => {
+        (!qs.filterEvents || qs.filterEvents(Ps, ss)) && function(ss, Ms, qs, Ps) {
+          var as = Ms ? qs.pressCount : qs.releaseCount;
+          as[ss] = (as[ss] || 0) + 1;
+          var Ys = qs._bindPressCount[ss] || 0;
+          (Ys += Ms ? 1 : -1) < 0 && (Ys = 0);
+          qs._bindPressCount[ss] = Ys;
+          var bs = qs.state[ss];
+          if (ps(bs, Ys)) {
+            qs.state[ss] = Ys > 0;
+            var gs = Ms ? qs.down : qs.up;
+            qs.disabled || gs.emit(ss, Ps)
           }
-        }(FF, cF, IF, KF)
-      }))), "button" in KF || (IF.IFF && !KF.defaultPrevented && KF.preventDefault(), IF.stopPropagation && KF.stopPropagation()))
+        }(ss, Ms, qs, Ps)
+      }))), "button" in Ps || (qs.vss && !Ps.defaultPrevented && Ps.preventDefault(), qs.stopPropagation && Ps.stopPropagation()))
     }
 
-    function LF(FF, cF) {
-      return FF ? !cF : cF
+    function ps(ss, Ms) {
+      return ss ? !Ms : Ms
     }
   },
-  42781: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => KF
+  42848: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Ps
     });
-    class KF {
+    class Ps {
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
-        this.R7 = !1, this.N7 = !1, this.KJ = 30, this.Qv = 0, this.Y1 = 100, this.VJ = !1, this.fullscreen = !1, this.YV = function(FF) {}, this.E1 = function(FF, cF, IF) {}, this.jG = function() {}, this.GV = function() {}, this.I6 = function() {}, this.onFullscreenChanged = function() {}, this.onPointerLockError = function(FF) {}, this._data = new sF(cF),
-          function(FF) {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
+        this.f4 = !1, this.o9 = !1, this.uJ = 30, this.K8 = 0, this.J9 = 100, this.Fi = !1, this.fullscreen = !1, this.nG = function(ss) {}, this.W9 = function(ss, Ms, qs) {}, this.GX = function() {}, this.pG = function() {}, this.K9 = function() {}, this.onFullscreenChanged = function() {}, this.onPointerLockError = function(ss) {}, this._data = new as(Ms),
+          function(ss) {
             if ("loading" === document.readyState) {
-              var cF = () => {
-                document.removeEventListener("readystatechange", cF), FF()
+              var Ms = () => {
+                document.removeEventListener("readystatechange", Ms), ss()
               };
-              document.addEventListener("readystatechange", cF)
-            } else setTimeout(FF, 0)
+              document.addEventListener("readystatechange", Ms)
+            } else setTimeout(ss, 0)
           }((() => {
-            ! function(FF) {
-              var cF = FF._data,
-                IF = cF.nowObject.now();
-              cF.lastTickStarted = IF, cF.lastFrameStarted = IF, cF.lastRenderStarted = IF, cF.frameCB = () => function(FF) {
-                var cF = FF._data;
-                requestAnimationFrame(cF.frameCB), iF(FF);
-                var IF = cF.nowObject.now(),
-                  KF = IF - cF.lastFrameStarted;
-                if (cF.lastFrameStarted = IF, FF.Qv > 0) {
-                  cF.renderAccum += KF;
-                  var sF = 1e3 / FF.Qv;
-                  if (cF.renderAccum < sF) return;
-                  cF.renderAccum -= sF, cF.renderAccum > sF && (cF.renderAccum = sF)
+            ! function(ss) {
+              var Ms = ss._data,
+                qs = Ms.nowObject.now();
+              Ms.lastTickStarted = qs, Ms.lastFrameStarted = qs, Ms.lastRenderStarted = qs, Ms.frameCB = () => function(ss) {
+                var Ms = ss._data;
+                requestAnimationFrame(Ms.frameCB), gs(ss);
+                var qs = Ms.nowObject.now(),
+                  Ps = qs - Ms.lastFrameStarted;
+                if (Ms.lastFrameStarted = qs, ss.K8 > 0) {
+                  Ms.renderAccum += Ps;
+                  var as = 1e3 / ss.K8;
+                  if (Ms.renderAccum < as) return;
+                  Ms.renderAccum -= as, Ms.renderAccum > as && (Ms.renderAccum = as)
                 }
-                var AF = IF - cF.lastRenderStarted;
-                cF.lastRenderStarted = IF;
-                var uF = 1e3 / FF.KJ,
-                  bF = (IF - cF.lastTickStarted) / uF;
-                bF < 0 && (bF = 0);
-                FF.E1(AF, bF, uF), setTimeout(iF, 0, FF, !0)
-              }(FF), cF.intervalCB = () => iF(FF), requestAnimationFrame(cF.frameCB), cF.pollTime > 0 && (cF.intervalID = setInterval(cF.intervalCB, Math.max(cF.pollTime, 1e3 / FF.KJ / 2)))
+                var Ys = qs - Ms.lastRenderStarted;
+                Ms.lastRenderStarted = qs;
+                var bs = 1e3 / ss.uJ,
+                  vs = (qs - Ms.lastTickStarted) / bs;
+                vs < 0 && (vs = 0);
+                ss.W9(Ys, vs, bs), setTimeout(gs, 0, ss, !0)
+              }(ss), Ms.intervalCB = () => gs(ss), requestAnimationFrame(Ms.frameCB), Ms.pollTime > 0 && (Ms.intervalID = setInterval(Ms.intervalCB, Math.max(Ms.pollTime, 1e3 / ss.uJ / 2)))
             }(this),
-            function(FF, cF) {
-              if (!cF) return;
-              var IF = !1,
-                KF = !1,
-                sF = FF => {
-                  if (!!FF !== (IF = cF === document.pointerLockElement))
-                    if (FF) {
-                      var KF = cF.requestPointerLock();
-                      KF && KF.catch && KF.catch((FF => {}))
+            function(ss, Ms) {
+              if (!Ms) return;
+              var qs = !1,
+                Ps = !1,
+                as = ss => {
+                  if (!!ss !== (qs = Ms === document.pointerLockElement))
+                    if (ss) {
+                      var Ps = Ms.requestPointerLock();
+                      Ps && Ps.catch && Ps.catch((ss => {}))
                     } else document.exitPointerLock()
                 },
-                AF = FF => {
-                  !!FF !== (KF = cF === document.fullscreenElement) && (FF ? cF.requestFullscreen ? cF.requestFullscreen() : cF.webkitRequestFullscreen && cF.webkitRequestFullscreen() : document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen && document.webkitExitFullscreen())
+                Ys = ss => {
+                  !!ss !== (Ps = Ms === document.fullscreenElement) && (ss ? Ms.requestFullscreen ? Ms.requestFullscreen() : Ms.webkitRequestFullscreen && Ms.webkitRequestFullscreen() : document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen && document.webkitExitFullscreen())
                 };
-              document.addEventListener("pointerlockchange", (KF => {
-                IF = cF === document.pointerLockElement, FF.I6(IF)
-              })), document.addEventListener("fullscreenchange", (IF => {
-                KF = cF === document.fullscreenElement, FF.onFullscreenChanged(KF)
-              })), document.addEventListener("pointerlockerror", (KF => {
-                IF = cF === document.pointerLockElement, FF.onPointerLockError(KF)
-              })), Object.defineProperty(FF, "VJ", {
-                get: () => IF,
-                set: sF
-              }), Object.defineProperty(FF, "fullscreen", {
-                get: () => KF,
-                set: AF
-              }), cF.addEventListener("click", (cF => {
-                FF.R7 && sF(!0), FF.N7 && AF(!0)
+              document.addEventListener("pointerlockchange", (Ps => {
+                qs = Ms === document.pointerLockElement, ss.K9(qs)
+              })), document.addEventListener("fullscreenchange", (qs => {
+                Ps = Ms === document.fullscreenElement, ss.onFullscreenChanged(Ps)
+              })), document.addEventListener("pointerlockerror", (Ps => {
+                qs = Ms === document.pointerLockElement, ss.onPointerLockError(Ps)
+              })), Object.defineProperty(ss, "Fi", {
+                get: () => qs,
+                set: as
+              }), Object.defineProperty(ss, "fullscreen", {
+                get: () => Ps,
+                set: Ys
+              }), Ms.addEventListener("click", (Ms => {
+                ss.f4 && as(!0), ss.o9 && Ys(!0)
               }));
-              var uF = () => FF.GV();
+              var bs = () => ss.pG();
               if (window.ResizeObserver) {
-                new ResizeObserver(uF).observe(cF)
-              } else window.addEventListener("resize", uF)
-            }(this, FF), this.jG()
+                new ResizeObserver(bs).observe(Ms)
+              } else window.addEventListener("resize", bs)
+            }(this, ss), this.GX()
           }))
       }
     }
 
-    function sF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
-      this.nowObject = performance || Date, this.pollTime = FF, this.renderAccum = 0, this.lastTickStarted = 0, this.lastFrameStarted = 0, this.lastRenderStarted = 0, this.avgTickTime = 2, this.frameCB = null, this.intervalCB = null, this.intervalID = -1
+    function as() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
+      this.nowObject = performance || Date, this.pollTime = ss, this.renderAccum = 0, this.lastTickStarted = 0, this.lastFrameStarted = 0, this.lastRenderStarted = 0, this.avgTickTime = 2, this.frameCB = null, this.intervalCB = null, this.intervalID = -1
     }
-    var AF = 3,
-      uF = 20;
+    var Ys = 3,
+      bs = 20;
 
-    function iF(FF) {
-      for (var cF = FF._data, IF = 1e3 / FF.KJ, KF = cF.nowObject.now() + uF, sF = 0; cF.nowObject.now() >= cF.lastTickStarted + IF && cF.nowObject.now() < KF && ++sF <= AF;) FF.YV(IF), cF.lastTickStarted += IF;
-      var iF = 5 * (IF + 5),
-        bF = cF.nowObject.now();
-      if (bF - cF.lastTickStarted > iF)
-        for (; bF >= cF.lastTickStarted + IF;) cF.lastTickStarted += IF
+    function gs(ss) {
+      for (var Ms = ss._data, qs = 1e3 / ss.uJ, Ps = Ms.nowObject.now() + bs, as = 0; Ms.nowObject.now() >= Ms.lastTickStarted + qs && Ms.nowObject.now() < Ps && ++as <= Ys;) ss.nG(qs), Ms.lastTickStarted += qs;
+      var gs = 5 * (qs + 5),
+        vs = Ms.nowObject.now();
+      if (vs - Ms.lastTickStarted > gs)
+        for (; vs >= Ms.lastTickStarted + qs;) Ms.lastTickStarted += qs
     }
   },
-  42006: (FF, cF, IF) => {
-    function KF(FF, cF, IF, KF, sF) {
-      var AF = {};
-      return Object.keys(KF).forEach((function(FF) {
-        AF[FF] = KF[FF]
-      })), AF.enumerable = !!AF.enumerable, AF.configurable = !!AF.configurable, ("value" in AF || AF.initializer) && (AF.writable = !0), AF = IF.slice().reverse().reduce((function(IF, KF) {
-        return KF(FF, cF, IF) || IF
-      }), AF), sF && void 0 !== AF.initializer && (AF.value = AF.initializer ? AF.initializer.call(sF) : void 0, AF.initializer = void 0), void 0 === AF.initializer && (Object.defineProperty(FF, cF, AF), AF = null), AF
+  42088: (ss, Ms, qs) => {
+    function Ps(ss, Ms, qs, Ps, as) {
+      var Ys = {};
+      return Object.keys(Ps).forEach((function(ss) {
+        Ys[ss] = Ps[ss]
+      })), Ys.enumerable = !!Ys.enumerable, Ys.configurable = !!Ys.configurable, ("value" in Ys || Ys.initializer) && (Ys.writable = !0), Ys = qs.slice().reverse().reduce((function(qs, Ps) {
+        return Ps(ss, Ms, qs) || qs
+      }), Ys), as && void 0 !== Ys.initializer && (Ys.value = Ys.initializer ? Ys.initializer.call(as) : void 0, Ys.initializer = void 0), void 0 === Ys.initializer && (Object.defineProperty(ss, Ms, Ys), Ys = null), Ys
     }
-    IF.d(cF, {
-      e: () => KF
+    qs.d(Ms, {
+      e: () => Ps
     })
   },
-  42004: (FF, cF, IF) => {
-    function KF(FF, cF, IF, KF) {
-      IF && Object.defineProperty(FF, cF, {
-        enumerable: IF.enumerable,
-        configurable: IF.configurable,
-        writable: IF.writable,
-        value: IF.initializer ? IF.initializer.call(KF) : void 0
+  42080: (ss, Ms, qs) => {
+    function Ps(ss, Ms, qs, Ps) {
+      qs && Object.defineProperty(ss, Ms, {
+        enumerable: qs.enumerable,
+        configurable: qs.configurable,
+        writable: qs.writable,
+        value: qs.initializer ? qs.initializer.call(Ps) : void 0
       })
     }
-    IF.d(cF, {
-      b: () => KF
+    qs.d(Ms, {
+      e: () => Ps
     })
   },
-  41713: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => AF
+  41785: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ys
     });
-    var KF = IF(41720);
-    const sF = (FF, cF, IF) => FF ? FF.getClassName && "Mesh" === FF.getClassName() ? null : !FF.getClassName || "SubMesh" !== FF.getClassName() && "PhysicsBody" !== FF.getClassName() ? FF.clone ? FF.clone() : Array.isArray(FF) ? FF.slice() : IF && "object" === typeof FF ? {
-      ...FF
-    } : null : FF.clone(cF) : null;
-    class AF {
-      static DeepCopy(FF, cF, IF, AF) {
-        let uF = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const iF = function(FF) {
-          const cF = [];
+    var Ps = qs(41789);
+    const as = (ss, Ms, qs) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : qs && "object" === typeof ss ? {
+      ...ss
+    } : null : ss.clone(Ms) : null;
+    class Ys {
+      static DeepCopy(ss, Ms, qs, Ys) {
+        let bs = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const gs = function(ss) {
+          const Ms = [];
           do {
-            const IF = Object.getOwnPropertyNames(FF);
-            for (const FF of IF) - 1 === cF.indexOf(FF) && cF.push(FF)
-          } while (FF = Object.getPrototypeOf(FF));
-          return cF
-        }(FF);
-        for (const oF of iF) {
-          if ("_" === oF[0] && (!AF || -1 === AF.indexOf(oF))) continue;
-          if (oF.endsWith("Observable")) continue;
-          if (IF && -1 !== IF.indexOf(oF)) continue;
-          const iF = FF[oF],
-            rF = typeof iF;
-          if ("function" !== rF) try {
-            if ("object" === rF)
-              if (iF instanceof Uint8Array) cF[oF] = Uint8Array.from(iF);
-              else if (iF instanceof Array) {
-              if (cF[oF] = [], iF.length > 0)
-                if ("object" == typeof iF[0])
-                  for (let FF = 0; FF < iF.length; FF++) {
-                    const IF = sF(iF[FF], cF, uF); - 1 === cF[oF].indexOf(IF) && cF[oF].push(IF)
-                  } else cF[oF] = iF.slice(0)
-            } else cF[oF] = sF(iF, cF, uF);
-            else cF[oF] = iF
-          } catch (bF) {
-            KF.e.Warn(bF.message)
+            const qs = Object.getOwnPropertyNames(ss);
+            for (const ss of qs) - 1 === Ms.indexOf(ss) && Ms.push(ss)
+          } while (ss = Object.getPrototypeOf(ss));
+          return Ms
+        }(ss);
+        for (const Fs of gs) {
+          if ("_" === Fs[0] && (!Ys || -1 === Ys.indexOf(Fs))) continue;
+          if (Fs.endsWith("Observable")) continue;
+          if (qs && -1 !== qs.indexOf(Fs)) continue;
+          const gs = ss[Fs],
+            zs = typeof gs;
+          if ("function" !== zs) try {
+            if ("object" === zs)
+              if (gs instanceof Uint8Array) Ms[Fs] = Uint8Array.from(gs);
+              else if (gs instanceof Array) {
+              if (Ms[Fs] = [], gs.length > 0)
+                if ("object" == typeof gs[0])
+                  for (let ss = 0; ss < gs.length; ss++) {
+                    const qs = as(gs[ss], Ms, bs); - 1 === Ms[Fs].indexOf(qs) && Ms[Fs].push(qs)
+                  } else Ms[Fs] = gs.slice(0)
+            } else Ms[Fs] = as(gs, Ms, bs);
+            else Ms[Fs] = gs
+          } catch (vs) {
+            Ps.e.Warn(vs.message)
           }
         }
       }
     }
   },
-  41742: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => sF,
-      g: () => AF,
-      j: () => uF,
-      m: () => iF
+  41815: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => as,
+      f: () => Ys,
+      h: () => bs,
+      k: () => gs
     });
-    var KF = IF(40184);
-    class sF {
-      constructor(FF, cF, IF) {
-        this.gradient = FF, this.color1 = cF, this.color2 = IF
+    var Ps = qs(40196);
+    class as {
+      constructor(ss, Ms, qs) {
+        this.gradient = ss, this.color1 = Ms, this.color2 = qs
       }
-      getColorToRef(FF) {
-        this.color2 ? KF.e.LerpToRef(this.color1, this.color2, Math.random(), FF) : FF.vy(this.color1)
-      }
-    }
-    class AF {
-      constructor(FF, cF) {
-        this.gradient = FF, this.color = cF
+      getColorToRef(ss) {
+        this.color2 ? Ps.f.LerpToRef(this.color1, this.color2, Math.random(), ss) : ss.uL(this.color1)
       }
     }
-    class uF {
-      constructor(FF, cF, IF) {
-        this.gradient = FF, this.factor1 = cF, this.factor2 = IF
+    class Ys {
+      constructor(ss, Ms) {
+        this.gradient = ss, this.color = Ms
+      }
+    }
+    class bs {
+      constructor(ss, Ms, qs) {
+        this.gradient = ss, this.factor1 = Ms, this.factor2 = qs
       }
       getFactor() {
         return void 0 === this.factor2 || this.factor2 === this.factor1 ? this.factor1 : this.factor1 + (this.factor2 - this.factor1) * Math.random()
       }
     }
-    class iF {
-      static GetCurrentGradient(FF, cF, IF) {
-        if (cF[0].gradient > FF) return void IF(cF[0], cF[0], 1);
-        for (let sF = 0; sF < cF.length - 1; sF++) {
-          const KF = cF[sF],
-            AF = cF[sF + 1];
-          if (FF >= KF.gradient && FF <= AF.gradient) {
-            return void IF(KF, AF, (FF - KF.gradient) / (AF.gradient - KF.gradient))
+    class gs {
+      static GetCurrentGradient(ss, Ms, qs) {
+        if (Ms[0].gradient > ss) return void qs(Ms[0], Ms[0], 1);
+        for (let as = 0; as < Ms.length - 1; as++) {
+          const Ps = Ms[as],
+            Ys = Ms[as + 1];
+          if (ss >= Ps.gradient && ss <= Ys.gradient) {
+            return void qs(Ps, Ys, (ss - Ps.gradient) / (Ys.gradient - Ps.gradient))
           }
         }
-        const KF = cF.length - 1;
-        IF(cF[KF], cF[KF], 1)
+        const Ps = Ms.length - 1;
+        qs(Ms[Ps], Ms[Ps], 1)
       }
     }
   },
-  41720: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => KF
+  41789: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Ps
     });
-    class KF {
-      static _CheckLimit(FF, cF) {
-        let IF = KF._LogLimitOutputs[FF];
-        return IF ? IF.current++ : (IF = {
-          limit: cF,
+    class Ps {
+      static _CheckLimit(ss, Ms) {
+        let qs = Ps._LogLimitOutputs[ss];
+        return qs ? qs.current++ : (qs = {
+          limit: Ms,
           current: 1
-        }, KF._LogLimitOutputs[FF] = IF), IF.current <= IF.limit
+        }, Ps._LogLimitOutputs[ss] = qs), qs.current <= qs.limit
       }
-      static _GenerateLimitMessage(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const IF = KF._LogLimitOutputs[FF];
-        if (!IF || !KF.MessageLimitReached) return;
-        const sF = this._Levels[cF];
-        IF.current === IF.limit && KF[sF.name](KF.MessageLimitReached.replace(/%LIMIT%/g, "" + IF.limit).replace(/%TYPE%/g, sF.name ?? ""))
+      static _GenerateLimitMessage(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const qs = Ps._LogLimitOutputs[ss];
+        if (!qs || !Ps.MessageLimitReached) return;
+        const as = this._Levels[Ms];
+        qs.current === qs.limit && Ps[as.name](Ps.MessageLimitReached.replace(/%LIMIT%/g, "" + qs.limit).replace(/%TYPE%/g, as.name ?? ""))
       }
-      static _AddLogEntry(FF) {
-        KF._LogCache = FF + KF._LogCache, KF.OnNewCacheEntry && KF.OnNewCacheEntry(FF)
+      static _AddLogEntry(ss) {
+        Ps._LogCache = ss + Ps._LogCache, Ps.OnNewCacheEntry && Ps.OnNewCacheEntry(ss)
       }
-      static _FormatMessage(FF) {
-        const cF = FF => FF < 10 ? "0" + FF : "" + FF,
-          IF = new Date;
-        return "[" + cF(IF.getHours()) + ":" + cF(IF.getMinutes()) + ":" + cF(IF.getSeconds()) + "]: " + FF
+      static _FormatMessage(ss) {
+        const Ms = ss => ss < 10 ? "0" + ss : "" + ss,
+          qs = new Date;
+        return "[" + Ms(qs.getHours()) + ":" + Ms(qs.getMinutes()) + ":" + Ms(qs.getSeconds()) + "]: " + ss
       }
-      static _LogDisabled(FF, cF) {}
+      static _LogDisabled(ss, Ms) {}
       static _LogEnabled() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          cF = arguments.length > 1 ? arguments[1] : void 0,
-          IF = arguments.length > 2 ? arguments[2] : void 0;
-        const sF = Array.isArray(cF) ? cF[0] : cF;
-        if (void 0 !== IF && !KF._CheckLimit(sF, IF)) return;
-        const AF = KF._FormatMessage(sF),
-          uF = this._Levels[FF],
-          iF = Array.isArray(cF) ? cF.slice(1) : [];
-        uF.logFunc && uF.logFunc("BJS - " + AF, ...iF);
-        const bF = `<div style='color:${uF.color}'>${AF}</div><br>`;
-        KF._AddLogEntry(bF), KF._GenerateLimitMessage(sF, FF)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Ms = arguments.length > 1 ? arguments[1] : void 0,
+          qs = arguments.length > 2 ? arguments[2] : void 0;
+        const as = Array.isArray(Ms) ? Ms[0] : Ms;
+        if (void 0 !== qs && !Ps._CheckLimit(as, qs)) return;
+        const Ys = Ps._FormatMessage(as),
+          bs = this._Levels[ss],
+          gs = Array.isArray(Ms) ? Ms.slice(1) : [];
+        bs.logFunc && bs.logFunc("BJS - " + Ys, ...gs);
+        const vs = `<div style='color:${bs.color}'>${Ys}</div><br>`;
+        Ps._AddLogEntry(vs), Ps._GenerateLimitMessage(as, ss)
       }
       static get LogCache() {
-        return KF._LogCache
+        return Ps._LogCache
       }
       static ClearLogCache() {
-        KF._LogCache = "", KF._LogLimitOutputs = {}, KF.errorsCount = 0
+        Ps._LogCache = "", Ps._LogLimitOutputs = {}, Ps.errorsCount = 0
       }
-      static set LogLevels(FF) {
-        KF.Log = KF._LogDisabled, KF.Warn = KF._LogDisabled, KF.Error = KF._LogDisabled;
-        const cF = [KF.MessageLogLevel, KF.WarningLogLevel, KF.ErrorLogLevel];
-        for (const IF of cF)
-          if ((FF & IF) === IF) {
-            const FF = this._Levels[IF];
-            KF[FF.name] = KF._LogEnabled.bind(KF, IF)
+      static set LogLevels(ss) {
+        Ps.Log = Ps._LogDisabled, Ps.Warn = Ps._LogDisabled, Ps.Error = Ps._LogDisabled;
+        const Ms = [Ps.MessageLogLevel, Ps.WarningLogLevel, Ps.ErrorLogLevel];
+        for (const qs of Ms)
+          if ((ss & qs) === qs) {
+            const ss = this._Levels[qs];
+            Ps[ss.name] = Ps._LogEnabled.bind(Ps, qs)
           }
       }
     }
-    KF.NoneLogLevel = 0, KF.MessageLogLevel = 1, KF.WarningLogLevel = 2, KF.ErrorLogLevel = 4, KF.AllLogLevel = 7, KF.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", KF._LogCache = "", KF._LogLimitOutputs = {}, KF._Levels = [{}, {
+    Ps.NoneLogLevel = 0, Ps.MessageLogLevel = 1, Ps.WarningLogLevel = 2, Ps.ErrorLogLevel = 4, Ps.AllLogLevel = 7, Ps.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Ps._LogCache = "", Ps._LogLimitOutputs = {}, Ps._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -591,42 +591,42 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], KF.errorsCount = 0, KF.Log = KF._LogEnabled.bind(KF, KF.MessageLogLevel), KF.Warn = KF._LogEnabled.bind(KF, KF.WarningLogLevel), KF.Error = KF._LogEnabled.bind(KF, KF.ErrorLogLevel)
+    }], Ps.errorsCount = 0, Ps.Log = Ps._LogEnabled.bind(Ps, Ps.MessageLogLevel), Ps.Warn = Ps._LogEnabled.bind(Ps, Ps.WarningLogLevel), Ps.Error = Ps._LogEnabled.bind(Ps, Ps.ErrorLogLevel)
   },
-  41749: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF
+  41820: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => bs
     });
-    var KF = IF(40071),
-      sF = IF(40104),
-      AF = IF(41713);
-    class uF {
+    var Ps = qs(40067),
+      as = qs(40101),
+      Ys = qs(41785);
+    class bs {
       constructor() {
-        this.direction1 = new KF.o(0, 1, 0), this.direction2 = new KF.o(0, 1, 0), this.minEmitBox = new KF.o(-.5, -.5, -.5), this.maxEmitBox = new KF.o(.5, .5, .5)
+        this.direction1 = new Ps.l(0, 1, 0), this.direction2 = new Ps.l(0, 1, 0), this.minEmitBox = new Ps.l(-.5, -.5, -.5), this.maxEmitBox = new Ps.l(.5, .5, .5)
       }
-      startDirectionFunction(FF, cF, IF, AF) {
-        const uF = (0, sF.RandomRange)(this.direction1.x, this.direction2.x),
-          iF = (0, sF.RandomRange)(this.direction1.y, this.direction2.y),
-          bF = (0, sF.RandomRange)(this.direction1.z, this.direction2.z);
-        if (AF) return cF.x = uF, cF.y = iF, void(cF.z = bF);
-        KF.o.TransformNormalFromFloatsToRef(uF, iF, bF, FF, cF)
+      startDirectionFunction(ss, Ms, qs, Ys) {
+        const bs = (0, as.RandomRange)(this.direction1.x, this.direction2.x),
+          gs = (0, as.RandomRange)(this.direction1.y, this.direction2.y),
+          vs = (0, as.RandomRange)(this.direction1.z, this.direction2.z);
+        if (Ys) return Ms.x = bs, Ms.y = gs, void(Ms.z = vs);
+        Ps.l.TransformNormalFromFloatsToRef(bs, gs, vs, ss, Ms)
       }
-      startPositionFunction(FF, cF, IF, AF) {
-        const uF = (0, sF.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
-          iF = (0, sF.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
-          bF = (0, sF.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
-        if (AF) return cF.x = uF, cF.y = iF, void(cF.z = bF);
-        KF.o.TransformCoordinatesFromFloatsToRef(uF, iF, bF, FF, cF)
+      startPositionFunction(ss, Ms, qs, Ys) {
+        const bs = (0, as.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
+          gs = (0, as.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
+          vs = (0, as.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
+        if (Ys) return Ms.x = bs, Ms.y = gs, void(Ms.z = vs);
+        Ps.l.TransformCoordinatesFromFloatsToRef(bs, gs, vs, ss, Ms)
       }
       clone() {
-        const FF = new uF;
-        return AF.d.DeepCopy(this, FF), FF
+        const ss = new bs;
+        return Ys.d.DeepCopy(this, ss), ss
       }
-      applyToShader(FF) {
-        FF.setVector3("direction1", this.direction1), FF.setVector3("direction2", this.direction2), FF.setVector3("minEmitBox", this.minEmitBox), FF.setVector3("maxEmitBox", this.maxEmitBox)
+      applyToShader(ss) {
+        ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2), ss.setVector3("minEmitBox", this.minEmitBox), ss.setVector3("maxEmitBox", this.maxEmitBox)
       }
-      buildUniformLayout(FF) {
-        FF.addUniform("direction1", 3), FF.addUniform("direction2", 3), FF.addUniform("minEmitBox", 3), FF.addUniform("maxEmitBox", 3)
+      buildUniformLayout(ss) {
+        ss.addUniform("direction1", 3), ss.addUniform("direction2", 3), ss.addUniform("minEmitBox", 3), ss.addUniform("maxEmitBox", 3)
       }
       getEffectDefines() {
         return "#define BOXEMITTER"
@@ -635,54 +635,54 @@ export const modules = {
         return "BoxParticleEmitter"
       }
       serialize() {
-        const FF = {};
-        return FF.type = this.getClassName(), FF.direction1 = this.direction1.fuF(), FF.direction2 = this.direction2.fuF(), FF.minEmitBox = this.minEmitBox.fuF(), FF.maxEmitBox = this.maxEmitBox.fuF(), FF
+        const ss = {};
+        return ss.type = this.getClassName(), ss.direction1 = this.direction1.mbs(), ss.direction2 = this.direction2.mbs(), ss.minEmitBox = this.minEmitBox.mbs(), ss.maxEmitBox = this.maxEmitBox.mbs(), ss
       }
-      parse(FF) {
-        KF.o.FromArrayToRef(FF.direction1, 0, this.direction1), KF.o.FromArrayToRef(FF.direction2, 0, this.direction2), KF.o.FromArrayToRef(FF.minEmitBox, 0, this.minEmitBox), KF.o.FromArrayToRef(FF.maxEmitBox, 0, this.maxEmitBox)
+      parse(ss) {
+        Ps.l.FromArrayToRef(ss.direction1, 0, this.direction1), Ps.l.FromArrayToRef(ss.direction2, 0, this.direction2), Ps.l.FromArrayToRef(ss.minEmitBox, 0, this.minEmitBox), Ps.l.FromArrayToRef(ss.maxEmitBox, 0, this.maxEmitBox)
       }
     }
   },
-  41708: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF,
-      e: () => uF
+  41778: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => gs,
+      i: () => bs
     });
-    var KF = IF(40071),
-      sF = IF(40104),
-      AF = IF(41713);
-    class uF {
+    var Ps = qs(40067),
+      as = qs(40101),
+      Ys = qs(41785);
+    class bs {
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          sF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.radius = FF, this.height = cF, this.radiusRange = IF, this.directionRandomizer = sF, this._tempVector = KF.o.Zero()
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          as = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.radius = ss, this.height = Ms, this.radiusRange = qs, this.directionRandomizer = as, this._tempVector = Ps.l.Zero()
       }
-      startDirectionFunction(FF, cF, IF, AF, uF) {
-        IF.position.subtractToRef(FF.getTranslation(), this._tempVector), this._tempVector.normalize(), KF.o.TransformNormalToRef(this._tempVector, uF, this._tempVector);
-        const iF = (0, sF.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
-        let bF = Math.atan2(this._tempVector.x, this._tempVector.z);
-        bF += (0, sF.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = iF, this._tempVector.x = Math.sin(bF), this._tempVector.z = Math.cos(bF), this._tempVector.normalize(), AF ? cF.vy(this._tempVector) : KF.o.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, FF, cF)
+      startDirectionFunction(ss, Ms, qs, Ys, bs) {
+        qs.position.subtractToRef(ss.getTranslation(), this._tempVector), this._tempVector.normalize(), Ps.l.TransformNormalToRef(this._tempVector, bs, this._tempVector);
+        const gs = (0, as.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
+        let vs = Math.atan2(this._tempVector.x, this._tempVector.z);
+        vs += (0, as.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = gs, this._tempVector.x = Math.sin(vs), this._tempVector.z = Math.cos(vs), this._tempVector.normalize(), Ys ? Ms.uL(this._tempVector) : Ps.l.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, ss, Ms)
       }
-      startPositionFunction(FF, cF, IF, AF) {
-        const uF = (0, sF.RandomRange)(-this.height / 2, this.height / 2),
-          iF = (0, sF.RandomRange)(0, 2 * Math.PI),
-          bF = (0, sF.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
-          oF = Math.sqrt(bF) * this.radius,
-          rF = oF * Math.cos(iF),
-          GF = oF * Math.sin(iF);
-        AF ? cF.gIF(rF, uF, GF) : KF.o.TransformCoordinatesFromFloatsToRef(rF, uF, GF, FF, cF)
+      startPositionFunction(ss, Ms, qs, Ys) {
+        const bs = (0, as.RandomRange)(-this.height / 2, this.height / 2),
+          gs = (0, as.RandomRange)(0, 2 * Math.PI),
+          vs = (0, as.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
+          Fs = Math.sqrt(vs) * this.radius,
+          zs = Fs * Math.cos(gs),
+          Xs = Fs * Math.sin(gs);
+        Ys ? Ms.BPs(zs, bs, Xs) : Ps.l.TransformCoordinatesFromFloatsToRef(zs, bs, Xs, ss, Ms)
       }
       clone() {
-        const FF = new uF(this.radius, this.directionRandomizer);
-        return AF.d.DeepCopy(this, FF), FF
+        const ss = new bs(this.radius, this.directionRandomizer);
+        return Ys.d.DeepCopy(this, ss), ss
       }
-      applyToShader(FF) {
-        FF.setFloat("radius", this.radius), FF.setFloat("height", this.height), FF.setFloat("radiusRange", this.radiusRange), FF.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(ss) {
+        ss.setFloat("radius", this.radius), ss.setFloat("height", this.height), ss.setFloat("radiusRange", this.radiusRange), ss.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(FF) {
-        FF.addUniform("radius", 1), FF.addUniform("height", 1), FF.addUniform("radiusRange", 1), FF.addUniform("directionRandomizer", 1)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 1), ss.addUniform("height", 1), ss.addUniform("radiusRange", 1), ss.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER"
@@ -691,37 +691,37 @@ export const modules = {
         return "CylinderParticleEmitter"
       }
       serialize() {
-        const FF = {};
-        return FF.type = this.getClassName(), FF.radius = this.radius, FF.height = this.height, FF.radiusRange = this.radiusRange, FF.directionRandomizer = this.directionRandomizer, FF
+        const ss = {};
+        return ss.type = this.getClassName(), ss.radius = this.radius, ss.height = this.height, ss.radiusRange = this.radiusRange, ss.directionRandomizer = this.directionRandomizer, ss
       }
-      parse(FF) {
-        this.radius = FF.radius, this.height = FF.height, this.radiusRange = FF.radiusRange, this.directionRandomizer = FF.directionRandomizer
+      parse(ss) {
+        this.radius = ss.radius, this.height = ss.height, this.radiusRange = ss.radiusRange, this.directionRandomizer = ss.directionRandomizer
       }
     }
-    class iF extends uF {
+    class gs extends bs {
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          sF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new KF.o(0, 1, 0),
-          AF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new KF.o(0, 1, 0);
-        super(FF, cF, IF), this.direction1 = sF, this.direction2 = AF
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          as = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Ps.l(0, 1, 0),
+          Ys = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new Ps.l(0, 1, 0);
+        super(ss, Ms, qs), this.direction1 = as, this.direction2 = Ys
       }
-      startDirectionFunction(FF, cF, IF, AF) {
-        const uF = (0, sF.RandomRange)(this.direction1.x, this.direction2.x),
-          iF = (0, sF.RandomRange)(this.direction1.y, this.direction2.y),
-          bF = (0, sF.RandomRange)(this.direction1.z, this.direction2.z);
-        AF ? cF.gIF(uF, iF, bF) : KF.o.TransformNormalFromFloatsToRef(uF, iF, bF, FF, cF)
+      startDirectionFunction(ss, Ms, qs, Ys) {
+        const bs = (0, as.RandomRange)(this.direction1.x, this.direction2.x),
+          gs = (0, as.RandomRange)(this.direction1.y, this.direction2.y),
+          vs = (0, as.RandomRange)(this.direction1.z, this.direction2.z);
+        Ys ? Ms.BPs(bs, gs, vs) : Ps.l.TransformNormalFromFloatsToRef(bs, gs, vs, ss, Ms)
       }
       clone() {
-        const FF = new iF(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
-        return AF.d.DeepCopy(this, FF), FF
+        const ss = new gs(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
+        return Ys.d.DeepCopy(this, ss), ss
       }
-      applyToShader(FF) {
-        FF.setFloat("radius", this.radius), FF.setFloat("height", this.height), FF.setFloat("radiusRange", this.radiusRange), FF.setVector3("direction1", this.direction1), FF.setVector3("direction2", this.direction2)
+      applyToShader(ss) {
+        ss.setFloat("radius", this.radius), ss.setFloat("height", this.height), ss.setFloat("radiusRange", this.radiusRange), ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(FF) {
-        FF.addUniform("radius", 1), FF.addUniform("height", 1), FF.addUniform("radiusRange", 1), FF.addUniform("direction1", 3), FF.addUniform("direction2", 3)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 1), ss.addUniform("height", 1), ss.addUniform("radiusRange", 1), ss.addUniform("direction1", 3), ss.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER\n#define DIRECTEDCYLINDEREMITTER"
@@ -730,239 +730,239 @@ export const modules = {
         return "CylinderDirectedParticleEmitter"
       }
       serialize() {
-        const FF = super.serialize();
-        return FF.direction1 = this.direction1.fuF(), FF.direction2 = this.direction2.fuF(), FF
+        const ss = super.serialize();
+        return ss.direction1 = this.direction1.mbs(), ss.direction2 = this.direction2.mbs(), ss
       }
-      parse(FF) {
-        super.parse(FF), KF.o.FromArrayToRef(FF.direction1, 0, this.direction1), KF.o.FromArrayToRef(FF.direction2, 0, this.direction2)
+      parse(ss) {
+        super.parse(ss), Ps.l.FromArrayToRef(ss.direction1, 0, this.direction1), Ps.l.FromArrayToRef(ss.direction2, 0, this.direction2)
       }
     }
   },
-  41830: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => GF
+  41887: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Xs
     });
-    const KF = .5 * (Math.sqrt(3) - 1),
-      sF = (3 - Math.sqrt(3)) / 6,
-      AF = 1 / 3,
-      uF = 1 / 6,
-      iF = (Math.sqrt(5) - 1) / 4,
-      bF = (5 - Math.sqrt(5)) / 20,
-      oF = new Float32Array([1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1, 0, 1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, -1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1]),
-      rF = new Float32Array([0, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 1, 0, 1, 1, 1, 0, 1, -1, 1, 0, -1, 1, 1, 0, -1, -1, -1, 0, 1, 1, -1, 0, 1, -1, -1, 0, -1, 1, -1, 0, -1, -1, 1, 1, 0, 1, 1, 1, 0, -1, 1, -1, 0, 1, 1, -1, 0, -1, -1, 1, 0, 1, -1, 1, 0, -1, -1, -1, 0, 1, -1, -1, 0, -1, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 0]);
-    const GF = class {
+    const Ps = .5 * (Math.sqrt(3) - 1),
+      as = (3 - Math.sqrt(3)) / 6,
+      Ys = 1 / 3,
+      bs = 1 / 6,
+      gs = (Math.sqrt(5) - 1) / 4,
+      vs = (5 - Math.sqrt(5)) / 20,
+      Fs = new Float32Array([1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1, 0, 1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, -1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1]),
+      zs = new Float32Array([0, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 1, 0, 1, 1, 1, 0, 1, -1, 1, 0, -1, 1, 1, 0, -1, -1, -1, 0, 1, 1, -1, 0, 1, -1, -1, 0, -1, 1, -1, 0, -1, -1, 1, 1, 0, 1, 1, 1, 0, -1, 1, -1, 0, 1, 1, -1, 0, -1, -1, 1, 0, 1, -1, 1, 0, -1, -1, -1, 0, 1, -1, -1, 0, -1, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 0]);
+    const Xs = class {
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        const cF = "function" == typeof FF ? FF : function(FF) {
-          let cF = 0,
-            IF = 0,
-            KF = 0,
-            sF = 1;
-          const AF = function() {
-            let FF = 4022871197;
-            return function(cF) {
-              cF = cF.toString();
-              for (let IF = 0; IF < cF.length; IF++) {
-                FF += cF.charCodeAt(IF);
-                let KF = .02519603282416938 * FF;
-                FF = KF >>> 0, KF -= FF, KF *= FF, FF = KF >>> 0, KF -= FF, FF += 4294967296 * KF
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        const Ms = "function" == typeof ss ? ss : function(ss) {
+          let Ms = 0,
+            qs = 0,
+            Ps = 0,
+            as = 1;
+          const Ys = function() {
+            let ss = 4022871197;
+            return function(Ms) {
+              Ms = Ms.toString();
+              for (let qs = 0; qs < Ms.length; qs++) {
+                ss += Ms.charCodeAt(qs);
+                let Ps = .02519603282416938 * ss;
+                ss = Ps >>> 0, Ps -= ss, Ps *= ss, ss = Ps >>> 0, Ps -= ss, ss += 4294967296 * Ps
               }
-              return 2.3283064365386963e-10 * (FF >>> 0)
+              return 2.3283064365386963e-10 * (ss >>> 0)
             }
           }();
-          cF = AF(" "), IF = AF(" "), KF = AF(" "), cF -= AF(FF), cF < 0 && (cF += 1);
-          IF -= AF(FF), IF < 0 && (IF += 1);
-          KF -= AF(FF), KF < 0 && (KF += 1);
+          Ms = Ys(" "), qs = Ys(" "), Ps = Ys(" "), Ms -= Ys(ss), Ms < 0 && (Ms += 1);
+          qs -= Ys(ss), qs < 0 && (qs += 1);
+          Ps -= Ys(ss), Ps < 0 && (Ps += 1);
           return function() {
-            const FF = 2091639 * cF + 2.3283064365386963e-10 * sF;
-            return cF = IF, IF = KF, KF = FF - (sF = 0 | FF)
+            const ss = 2091639 * Ms + 2.3283064365386963e-10 * as;
+            return Ms = qs, qs = Ps, Ps = ss - (as = 0 | ss)
           }
-        }(FF);
-        this.p = function(FF) {
-          const cF = new Uint8Array(256);
-          for (let IF = 0; IF < 256; IF++) cF[IF] = IF;
-          for (let IF = 0; IF < 255; IF++) {
-            const KF = IF + ~~(FF() * (256 - IF)),
-              sF = cF[IF];
-            cF[IF] = cF[KF], cF[KF] = sF
+        }(ss);
+        this.p = function(ss) {
+          const Ms = new Uint8Array(256);
+          for (let qs = 0; qs < 256; qs++) Ms[qs] = qs;
+          for (let qs = 0; qs < 255; qs++) {
+            const Ps = qs + ~~(ss() * (256 - qs)),
+              as = Ms[qs];
+            Ms[qs] = Ms[Ps], Ms[Ps] = as
           }
-          return cF
-        }(cF), this.perm = new Uint8Array(512), this.permMod12 = new Uint8Array(512);
-        for (let IF = 0; IF < 512; IF++) this.perm[IF] = this.p[255 & IF], this.permMod12[IF] = this.perm[IF] % 12
+          return Ms
+        }(Ms), this.perm = new Uint8Array(512), this.permMod12 = new Uint8Array(512);
+        for (let qs = 0; qs < 512; qs++) this.perm[qs] = this.p[255 & qs], this.permMod12[qs] = this.perm[qs] % 12
       }
-      noise2D(FF, cF) {
-        const IF = this.permMod12,
-          AF = this.perm;
-        let uF = 0,
-          iF = 0,
-          bF = 0;
-        const rF = (FF + cF) * KF,
-          GF = Math.floor(FF + rF),
-          kF = Math.floor(cF + rF),
-          QF = (GF + kF) * sF,
-          YF = FF - (GF - QF),
-          zF = cF - (kF - QF);
-        let BF, JF;
-        YF > zF ? (BF = 1, JF = 0) : (BF = 0, JF = 1);
-        const SF = YF - BF + sF,
-          VF = zF - JF + sF,
-          tF = YF - 1 + 2 * sF,
-          RF = zF - 1 + 2 * sF,
-          pF = 255 & GF,
-          fF = 255 & kF;
-        let MF = .5 - YF * YF - zF * zF;
-        if (MF >= 0) {
-          const FF = 3 * IF[pF + AF[fF]];
-          MF *= MF, uF = MF * MF * (oF[FF] * YF + oF[FF + 1] * zF)
+      noise2D(ss, Ms) {
+        const qs = this.permMod12,
+          Ys = this.perm;
+        let bs = 0,
+          gs = 0,
+          vs = 0;
+        const zs = (ss + Ms) * Ps,
+          Xs = Math.floor(ss + zs),
+          ds = Math.floor(Ms + zs),
+          os = (Xs + ds) * as,
+          Bs = ss - (Xs - os),
+          Os = Ms - (ds - os);
+        let is, Ds;
+        Bs > Os ? (is = 1, Ds = 0) : (is = 0, Ds = 1);
+        const ts = Bs - is + as,
+          Gs = Os - Ds + as,
+          Zs = Bs - 1 + 2 * as,
+          Us = Os - 1 + 2 * as,
+          Qs = 255 & Xs,
+          Ws = 255 & ds;
+        let Es = .5 - Bs * Bs - Os * Os;
+        if (Es >= 0) {
+          const ss = 3 * qs[Qs + Ys[Ws]];
+          Es *= Es, bs = Es * Es * (Fs[ss] * Bs + Fs[ss + 1] * Os)
         }
-        let eF = .5 - SF * SF - VF * VF;
-        if (eF >= 0) {
-          const FF = 3 * IF[pF + BF + AF[fF + JF]];
-          eF *= eF, iF = eF * eF * (oF[FF] * SF + oF[FF + 1] * VF)
+        let cs = .5 - ts * ts - Gs * Gs;
+        if (cs >= 0) {
+          const ss = 3 * qs[Qs + is + Ys[Ws + Ds]];
+          cs *= cs, gs = cs * cs * (Fs[ss] * ts + Fs[ss + 1] * Gs)
         }
-        let DF = .5 - tF * tF - RF * RF;
-        if (DF >= 0) {
-          const FF = 3 * IF[pF + 1 + AF[fF + 1]];
-          DF *= DF, bF = DF * DF * (oF[FF] * tF + oF[FF + 1] * RF)
+        let Ss = .5 - Zs * Zs - Us * Us;
+        if (Ss >= 0) {
+          const ss = 3 * qs[Qs + 1 + Ys[Ws + 1]];
+          Ss *= Ss, vs = Ss * Ss * (Fs[ss] * Zs + Fs[ss + 1] * Us)
         }
-        return 70 * (uF + iF + bF)
+        return 70 * (bs + gs + vs)
       }
-      noise3D(FF, cF, IF) {
-        const KF = this.permMod12,
-          sF = this.perm;
-        let iF, bF, rF, GF;
-        const kF = (FF + cF + IF) * AF,
-          QF = Math.floor(FF + kF),
-          YF = Math.floor(cF + kF),
-          zF = Math.floor(IF + kF),
-          BF = (QF + YF + zF) * uF,
-          JF = FF - (QF - BF),
-          SF = cF - (YF - BF),
-          VF = IF - (zF - BF);
-        let tF, RF, pF, fF, MF, eF;
-        JF >= SF ? SF >= VF ? (tF = 1, RF = 0, pF = 0, fF = 1, MF = 1, eF = 0) : JF >= VF ? (tF = 1, RF = 0, pF = 0, fF = 1, MF = 0, eF = 1) : (tF = 0, RF = 0, pF = 1, fF = 1, MF = 0, eF = 1) : SF < VF ? (tF = 0, RF = 0, pF = 1, fF = 0, MF = 1, eF = 1) : JF < VF ? (tF = 0, RF = 1, pF = 0, fF = 0, MF = 1, eF = 1) : (tF = 0, RF = 1, pF = 0, fF = 1, MF = 1, eF = 0);
-        const DF = JF - tF + uF,
-          LF = SF - RF + uF,
-          CF = VF - pF + uF,
-          xF = JF - fF + 2 * uF,
-          aF = SF - MF + 2 * uF,
-          qF = VF - eF + 2 * uF,
-          PF = JF - 1 + .5,
-          TF = SF - 1 + .5,
-          dF = VF - 1 + .5,
-          XF = 255 & QF,
-          yF = 255 & YF,
-          lF = 255 & zF;
-        let HF = .6 - JF * JF - SF * SF - VF * VF;
-        if (HF < 0) iF = 0;
+      noise3D(ss, Ms, qs) {
+        const Ps = this.permMod12,
+          as = this.perm;
+        let gs, vs, zs, Xs;
+        const ds = (ss + Ms + qs) * Ys,
+          os = Math.floor(ss + ds),
+          Bs = Math.floor(Ms + ds),
+          Os = Math.floor(qs + ds),
+          is = (os + Bs + Os) * bs,
+          Ds = ss - (os - is),
+          ts = Ms - (Bs - is),
+          Gs = qs - (Os - is);
+        let Zs, Us, Qs, Ws, Es, cs;
+        Ds >= ts ? ts >= Gs ? (Zs = 1, Us = 0, Qs = 0, Ws = 1, Es = 1, cs = 0) : Ds >= Gs ? (Zs = 1, Us = 0, Qs = 0, Ws = 1, Es = 0, cs = 1) : (Zs = 0, Us = 0, Qs = 1, Ws = 1, Es = 0, cs = 1) : ts < Gs ? (Zs = 0, Us = 0, Qs = 1, Ws = 0, Es = 1, cs = 1) : Ds < Gs ? (Zs = 0, Us = 1, Qs = 0, Ws = 0, Es = 1, cs = 1) : (Zs = 0, Us = 1, Qs = 0, Ws = 1, Es = 1, cs = 0);
+        const Ss = Ds - Zs + bs,
+          ps = ts - Us + bs,
+          Hs = Gs - Qs + bs,
+          Ks = Ds - Ws + 2 * bs,
+          ns = ts - Es + 2 * bs,
+          Is = Gs - cs + 2 * bs,
+          ks = Ds - 1 + .5,
+          xs = ts - 1 + .5,
+          Ls = Gs - 1 + .5,
+          Ts = 255 & os,
+          ls = 255 & Bs,
+          As = 255 & Os;
+        let fs = .6 - Ds * Ds - ts * ts - Gs * Gs;
+        if (fs < 0) gs = 0;
         else {
-          const FF = 3 * KF[XF + sF[yF + sF[lF]]];
-          HF *= HF, iF = HF * HF * (oF[FF] * JF + oF[FF + 1] * SF + oF[FF + 2] * VF)
+          const ss = 3 * Ps[Ts + as[ls + as[As]]];
+          fs *= fs, gs = fs * fs * (Fs[ss] * Ds + Fs[ss + 1] * ts + Fs[ss + 2] * Gs)
         }
-        let OF = .6 - DF * DF - LF * LF - CF * CF;
-        if (OF < 0) bF = 0;
+        let Rs = .6 - Ss * Ss - ps * ps - Hs * Hs;
+        if (Rs < 0) vs = 0;
         else {
-          const FF = 3 * KF[XF + tF + sF[yF + RF + sF[lF + pF]]];
-          OF *= OF, bF = OF * OF * (oF[FF] * DF + oF[FF + 1] * LF + oF[FF + 2] * CF)
+          const ss = 3 * Ps[Ts + Zs + as[ls + Us + as[As + Qs]]];
+          Rs *= Rs, vs = Rs * Rs * (Fs[ss] * Ss + Fs[ss + 1] * ps + Fs[ss + 2] * Hs)
         }
-        let UF = .6 - xF * xF - aF * aF - qF * qF;
-        if (UF < 0) rF = 0;
+        let ys = .6 - Ks * Ks - ns * ns - Is * Is;
+        if (ys < 0) zs = 0;
         else {
-          const FF = 3 * KF[XF + fF + sF[yF + MF + sF[lF + eF]]];
-          UF *= UF, rF = UF * UF * (oF[FF] * xF + oF[FF + 1] * aF + oF[FF + 2] * qF)
+          const ss = 3 * Ps[Ts + Ws + as[ls + Es + as[As + cs]]];
+          ys *= ys, zs = ys * ys * (Fs[ss] * Ks + Fs[ss + 1] * ns + Fs[ss + 2] * Is)
         }
-        let hF = .6 - PF * PF - TF * TF - dF * dF;
-        if (hF < 0) GF = 0;
+        let Cs = .6 - ks * ks - xs * xs - Ls * Ls;
+        if (Cs < 0) Xs = 0;
         else {
-          const FF = 3 * KF[XF + 1 + sF[yF + 1 + sF[lF + 1]]];
-          hF *= hF, GF = hF * hF * (oF[FF] * PF + oF[FF + 1] * TF + oF[FF + 2] * dF)
+          const ss = 3 * Ps[Ts + 1 + as[ls + 1 + as[As + 1]]];
+          Cs *= Cs, Xs = Cs * Cs * (Fs[ss] * ks + Fs[ss + 1] * xs + Fs[ss + 2] * Ls)
         }
-        return 32 * (iF + bF + rF + GF)
+        return 32 * (gs + vs + zs + Xs)
       }
-      noise4D(FF, cF, IF, KF) {
-        const sF = this.perm;
-        let AF, uF, oF, GF, kF;
-        const QF = (FF + cF + IF + KF) * iF,
-          YF = Math.floor(FF + QF),
-          zF = Math.floor(cF + QF),
-          BF = Math.floor(IF + QF),
-          JF = Math.floor(KF + QF),
-          SF = (YF + zF + BF + JF) * bF,
-          VF = FF - (YF - SF),
-          tF = cF - (zF - SF),
-          RF = IF - (BF - SF),
-          pF = KF - (JF - SF);
-        let fF = 0,
-          MF = 0,
-          eF = 0,
-          DF = 0;
-        VF > tF ? fF++ : MF++, VF > RF ? fF++ : eF++, VF > pF ? fF++ : DF++, tF > RF ? MF++ : eF++, tF > pF ? MF++ : DF++, RF > pF ? eF++ : DF++;
-        const LF = fF >= 3 ? 1 : 0,
-          CF = MF >= 3 ? 1 : 0,
-          xF = eF >= 3 ? 1 : 0,
-          aF = DF >= 3 ? 1 : 0,
-          qF = fF >= 2 ? 1 : 0,
-          PF = MF >= 2 ? 1 : 0,
-          TF = eF >= 2 ? 1 : 0,
-          dF = DF >= 2 ? 1 : 0,
-          XF = fF >= 1 ? 1 : 0,
-          yF = MF >= 1 ? 1 : 0,
-          lF = eF >= 1 ? 1 : 0,
-          HF = DF >= 1 ? 1 : 0,
-          OF = VF - LF + bF,
-          UF = tF - CF + bF,
-          hF = RF - xF + bF,
-          mF = pF - aF + bF,
-          nF = VF - qF + 2 * bF,
-          ZF = tF - PF + 2 * bF,
-          jF = RF - TF + 2 * bF,
-          NF = pF - dF + 2 * bF,
-          wF = VF - XF + 3 * bF,
-          EF = tF - yF + 3 * bF,
-          gF = RF - lF + 3 * bF,
-          WF = pF - HF + 3 * bF,
-          vF = VF - 1 + 4 * bF,
-          Fc = tF - 1 + 4 * bF,
-          cc = RF - 1 + 4 * bF,
-          Ic = pF - 1 + 4 * bF,
-          Kc = 255 & YF,
-          sc = 255 & zF,
-          Ac = 255 & BF,
-          uc = 255 & JF;
-        let ic = .6 - VF * VF - tF * tF - RF * RF - pF * pF;
-        if (ic < 0) AF = 0;
+      noise4D(ss, Ms, qs, Ps) {
+        const as = this.perm;
+        let Ys, bs, Fs, Xs, ds;
+        const os = (ss + Ms + qs + Ps) * gs,
+          Bs = Math.floor(ss + os),
+          Os = Math.floor(Ms + os),
+          is = Math.floor(qs + os),
+          Ds = Math.floor(Ps + os),
+          ts = (Bs + Os + is + Ds) * vs,
+          Gs = ss - (Bs - ts),
+          Zs = Ms - (Os - ts),
+          Us = qs - (is - ts),
+          Qs = Ps - (Ds - ts);
+        let Ws = 0,
+          Es = 0,
+          cs = 0,
+          Ss = 0;
+        Gs > Zs ? Ws++ : Es++, Gs > Us ? Ws++ : cs++, Gs > Qs ? Ws++ : Ss++, Zs > Us ? Es++ : cs++, Zs > Qs ? Es++ : Ss++, Us > Qs ? cs++ : Ss++;
+        const ps = Ws >= 3 ? 1 : 0,
+          Hs = Es >= 3 ? 1 : 0,
+          Ks = cs >= 3 ? 1 : 0,
+          ns = Ss >= 3 ? 1 : 0,
+          Is = Ws >= 2 ? 1 : 0,
+          ks = Es >= 2 ? 1 : 0,
+          xs = cs >= 2 ? 1 : 0,
+          Ls = Ss >= 2 ? 1 : 0,
+          Ts = Ws >= 1 ? 1 : 0,
+          ls = Es >= 1 ? 1 : 0,
+          As = cs >= 1 ? 1 : 0,
+          fs = Ss >= 1 ? 1 : 0,
+          Rs = Gs - ps + vs,
+          ys = Zs - Hs + vs,
+          Cs = Us - Ks + vs,
+          es = Qs - ns + vs,
+          hs = Gs - Is + 2 * vs,
+          Ns = Zs - ks + 2 * vs,
+          us = Us - xs + 2 * vs,
+          Vs = Qs - Ls + 2 * vs,
+          ws = Gs - Ts + 3 * vs,
+          rs = Zs - ls + 3 * vs,
+          ms = Us - As + 3 * vs,
+          sM = Qs - fs + 3 * vs,
+          MM = Gs - 1 + 4 * vs,
+          qM = Zs - 1 + 4 * vs,
+          PM = Us - 1 + 4 * vs,
+          aM = Qs - 1 + 4 * vs,
+          YM = 255 & Bs,
+          bM = 255 & Os,
+          gM = 255 & is,
+          vM = 255 & Ds;
+        let FM = .6 - Gs * Gs - Zs * Zs - Us * Us - Qs * Qs;
+        if (FM < 0) Ys = 0;
         else {
-          const FF = sF[Kc + sF[sc + sF[Ac + sF[uc]]]] % 32 * 4;
-          ic *= ic, AF = ic * ic * (rF[FF] * VF + rF[FF + 1] * tF + rF[FF + 2] * RF + rF[FF + 3] * pF)
+          const ss = as[YM + as[bM + as[gM + as[vM]]]] % 32 * 4;
+          FM *= FM, Ys = FM * FM * (zs[ss] * Gs + zs[ss + 1] * Zs + zs[ss + 2] * Us + zs[ss + 3] * Qs)
         }
-        let bc = .6 - OF * OF - UF * UF - hF * hF - mF * mF;
-        if (bc < 0) uF = 0;
+        let zM = .6 - Rs * Rs - ys * ys - Cs * Cs - es * es;
+        if (zM < 0) bs = 0;
         else {
-          const FF = sF[Kc + LF + sF[sc + CF + sF[Ac + xF + sF[uc + aF]]]] % 32 * 4;
-          bc *= bc, uF = bc * bc * (rF[FF] * OF + rF[FF + 1] * UF + rF[FF + 2] * hF + rF[FF + 3] * mF)
+          const ss = as[YM + ps + as[bM + Hs + as[gM + Ks + as[vM + ns]]]] % 32 * 4;
+          zM *= zM, bs = zM * zM * (zs[ss] * Rs + zs[ss + 1] * ys + zs[ss + 2] * Cs + zs[ss + 3] * es)
         }
-        let oc = .6 - nF * nF - ZF * ZF - jF * jF - NF * NF;
-        if (oc < 0) oF = 0;
+        let XM = .6 - hs * hs - Ns * Ns - us * us - Vs * Vs;
+        if (XM < 0) Fs = 0;
         else {
-          const FF = sF[Kc + qF + sF[sc + PF + sF[Ac + TF + sF[uc + dF]]]] % 32 * 4;
-          oc *= oc, oF = oc * oc * (rF[FF] * nF + rF[FF + 1] * ZF + rF[FF + 2] * jF + rF[FF + 3] * NF)
+          const ss = as[YM + Is + as[bM + ks + as[gM + xs + as[vM + Ls]]]] % 32 * 4;
+          XM *= XM, Fs = XM * XM * (zs[ss] * hs + zs[ss + 1] * Ns + zs[ss + 2] * us + zs[ss + 3] * Vs)
         }
-        let rc = .6 - wF * wF - EF * EF - gF * gF - WF * WF;
-        if (rc < 0) GF = 0;
+        let dM = .6 - ws * ws - rs * rs - ms * ms - sM * sM;
+        if (dM < 0) Xs = 0;
         else {
-          const FF = sF[Kc + XF + sF[sc + yF + sF[Ac + lF + sF[uc + HF]]]] % 32 * 4;
-          rc *= rc, GF = rc * rc * (rF[FF] * wF + rF[FF + 1] * EF + rF[FF + 2] * gF + rF[FF + 3] * WF)
+          const ss = as[YM + Ts + as[bM + ls + as[gM + As + as[vM + fs]]]] % 32 * 4;
+          dM *= dM, Xs = dM * dM * (zs[ss] * ws + zs[ss + 1] * rs + zs[ss + 2] * ms + zs[ss + 3] * sM)
         }
-        let Gc = .6 - vF * vF - Fc * Fc - cc * cc - Ic * Ic;
-        if (Gc < 0) kF = 0;
+        let oM = .6 - MM * MM - qM * qM - PM * PM - aM * aM;
+        if (oM < 0) ds = 0;
         else {
-          const FF = sF[Kc + 1 + sF[sc + 1 + sF[Ac + 1 + sF[uc + 1]]]] % 32 * 4;
-          Gc *= Gc, kF = Gc * Gc * (rF[FF] * vF + rF[FF + 1] * Fc + rF[FF + 2] * cc + rF[FF + 3] * Ic)
+          const ss = as[YM + 1 + as[bM + 1 + as[gM + 1 + as[vM + 1]]]] % 32 * 4;
+          oM *= oM, ds = oM * oM * (zs[ss] * MM + zs[ss + 1] * qM + zs[ss + 2] * PM + zs[ss + 3] * aM)
         }
-        return 27 * (AF + uF + oF + GF + kF)
+        return 27 * (Ys + bs + Fs + Xs + ds)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

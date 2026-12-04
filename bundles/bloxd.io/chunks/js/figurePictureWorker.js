@@ -1,104 +1,104 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var FF = __webpack_require__.u,
-        cF = __webpack_require__.e,
-        IF = {},
-        KF = {};
-      __webpack_require__.u = function(cF) {
-        return FF(cF) + (IF.hasOwnProperty(cF) ? "?" + IF[cF] : "")
-      }, __webpack_require__.e = function(sF) {
-        return cF(sF).catch((function(cF) {
-          var AF = KF.hasOwnProperty(sF) ? KF[sF] : 4;
-          if (AF < 1) {
-            var uF = FF(sF);
-            if (cF.message = "Loading chunk " + sF + " failed after 4 retries.\n(" + uF + ")", cF.request = uF, IF[sF] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete KF[sF]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === cF.code) {
-              var iF = __webpack_require__.miniCssF(sF);
-              cF.message = cF.message.replace("Loading chunk", "Loading CSS chunk").replace(uF, iF), cF.request = iF, "function" === typeof reportError ? reportError(cF) : console.error(cF);
-              var bF = [];
-              return __webpack_require__.f.j(sF, bF), Promise.all(bF)
+      var ss = __webpack_require__.u,
+        Ms = __webpack_require__.e,
+        qs = {},
+        Ps = {};
+      __webpack_require__.u = function(Ms) {
+        return ss(Ms) + (qs.hasOwnProperty(Ms) ? "?" + qs[Ms] : "")
+      }, __webpack_require__.e = function(as) {
+        return Ms(as).catch((function(Ms) {
+          var Ys = Ps.hasOwnProperty(as) ? Ps[as] : 4;
+          if (Ys < 1) {
+            var bs = ss(as);
+            if (Ms.message = "Loading chunk " + as + " failed after 4 retries.\n(" + bs + ")", Ms.request = bs, qs[as] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Ps[as]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Ms.code) {
+              var gs = __webpack_require__.miniCssF(as);
+              Ms.message = Ms.message.replace("Loading chunk", "Loading CSS chunk").replace(bs, gs), Ms.request = gs, "function" === typeof reportError ? reportError(Ms) : console.error(Ms);
+              var vs = [];
+              return __webpack_require__.f.j(as, vs), Promise.all(vs)
             }
-            throw cF
+            throw Ms
           }
-          return new Promise((function(FF) {
-            var cF = 4 - AF + 1;
+          return new Promise((function(ss) {
+            var Ms = 4 - Ys + 1;
             setTimeout((function() {
-              var cF = "cache-bust=" + Date.now();
-              IF[sF] = cF, KF[sF] = AF - 1, FF(__webpack_require__.e(sF))
-            }), function(FF) {
-              return 500 * Math.pow(2, FF)
-            }(cF))
+              var Ms = "cache-bust=" + Date.now();
+              qs[as] = Ms, Ps[as] = Ys - 1, ss(__webpack_require__.e(as))
+            }), function(ss) {
+              return 500 * Math.pow(2, ss)
+            }(Ms))
           }))
         }))
       }
     }
   })();
-  const FF = {
-      draw(FF, cF, IF, KF) {
-        const sF = new OffscreenCanvas(IF, KF),
-          AF = sF.getContext("2d", {
+  const ss = {
+      draw(ss, Ms, qs, Ps) {
+        const as = new OffscreenCanvas(qs, Ps),
+          Ys = as.getContext("2d", {
             willReadFrequently: !0
           });
-        return AF ? (AF.drawImage(FF, cF.x, 0, cF.width, FF.height, 0, 0, IF, KF), {
-          pixels: AF.getImageData(0, 0, IF, KF).data,
+        return Ys ? (Ys.drawImage(ss, Ms.x, 0, Ms.width, ss.height, 0, 0, qs, Ps), {
+          pixels: Ys.getImageData(0, 0, qs, Ps).data,
           encode: async () => {
-            const FF = await sF.convertToBlob({
+            const ss = await as.convertToBlob({
               type: "image/webp",
               quality: .85
             });
-            return new Promise(((cF, IF) => {
-              const KF = new FileReader;
-              KF.onload = () => {
-                cF(KF.result)
-              }, KF.onerror = () => {
-                var FF;
-                IF(null !== (FF = KF.error) && void 0 !== FF ? FF : new Error("the picture did not encode"))
-              }, KF.readAsDataURL(FF)
+            return new Promise(((Ms, qs) => {
+              const Ps = new FileReader;
+              Ps.onload = () => {
+                Ms(Ps.result)
+              }, Ps.onerror = () => {
+                var ss;
+                qs(null !== (ss = Ps.error) && void 0 !== ss ? ss : new Error("the picture did not encode"))
+              }, Ps.readAsDataURL(ss)
             }))
           }
         }) : null
       }
     },
-    cF = globalThis.WorkerGlobalScope;
-  void 0 !== cF && globalThis instanceof cF && function(FF, cF) {
-    let IF = Promise.resolve();
-    FF.onmessage = KF => {
+    Ms = globalThis.WorkerGlobalScope;
+  void 0 !== Ms && globalThis instanceof Ms && function(ss, Ms) {
+    let qs = Promise.resolve();
+    ss.onmessage = Ps => {
       let {
-        data: sF
-      } = KF;
-      IF = IF.then((async () => {
+        data: as
+      } = Ps;
+      qs = qs.then((async () => {
         const {
-          id: IF,
-          bitmap: KF,
-          crop: AF,
-          width: uF,
-          height: iF
-        } = sF;
+          id: qs,
+          bitmap: Ps,
+          crop: Ys,
+          width: bs,
+          height: gs
+        } = as;
         try {
-          const sF = cF.draw(KF, AF, uF, iF),
-            bF = null !== sF && function(FF) {
-              for (let cF = 3; cF < FF.length; cF += 4)
-                if (0 !== FF[cF]) return !0;
+          const as = Ms.draw(Ps, Ys, bs, gs),
+            vs = null !== as && function(ss) {
+              for (let Ms = 3; Ms < ss.length; Ms += 4)
+                if (0 !== ss[Ms]) return !0;
               return !1
-            }(sF.pixels) ? await sF.encode() : null;
-          FF.postMessage({
+            }(as.pixels) ? await as.encode() : null;
+          ss.postMessage({
             type: "pictured",
-            id: IF,
-            url: bF
+            id: qs,
+            url: vs
           })
-        } catch (bF) {
-          FF.postMessage({
+        } catch (vs) {
+          ss.postMessage({
             type: "failed",
-            message: String(bF)
+            message: String(vs)
           })
         } finally {
-          KF.close()
+          Ps.close()
         }
       }))
-    }, FF.postMessage({
+    }, ss.postMessage({
       type: "started"
     })
-  }(globalThis, FF)
+  }(globalThis, ss)
 })();

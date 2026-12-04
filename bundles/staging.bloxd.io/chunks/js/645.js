@@ -1,66 +1,66 @@
 export const id = 645;
 export const ids = [645];
 export const modules = {
-  55933: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      default: () => wc
+  56075: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      default: () => rM
     });
-    var KF = IF(55938),
-      sF = IF(55982),
-      AF = IF(55988),
-      uF = IF(83),
-      iF = IF(103),
-      bF = IF(56013),
-      oF = IF(56022),
-      rF = IF(6470),
-      GF = IF(56027),
-      kF = IF(2249),
-      QF = IF(56033),
-      YF = IF(56054),
-      zF = IF.n(YF),
-      BF = IF(55997),
-      JF = IF(56004),
-      SF = IF(1722),
-      VF = IF(39845),
-      tF = IF(771),
-      RF = IF(3753),
-      pF = IF(38905),
-      fF = IF(1710),
-      MF = IF(741),
-      eF = IF(1434),
-      DF = IF(56104),
-      LF = IF(55946),
-      CF = IF(55955),
-      xF = IF(2300),
-      aF = IF(2811),
-      qF = IF(34),
-      PF = IF(1322);
-    const TF = 1e4,
-      dF = 250,
-      XF = 250;
-    var yF = IF(55967);
-    const lF = 50,
-      HF = 100;
-    const OF = 2e3,
-      UF = LF.C.define(),
-      hF = LF.C.define(),
-      mF = LF.C.define();
-    class nF extends CF.t {
-      constructor(FF, cF, IF) {
-        super(), this.colour = FF, this.playerName = cF, this.showName = IF
+    var Ps = qs(56078),
+      as = qs(56121),
+      Ys = qs(56126),
+      bs = qs(60),
+      gs = qs(74),
+      vs = qs(56140),
+      Fs = qs(56145),
+      zs = qs(6472),
+      Xs = qs(56149),
+      ds = qs(2334),
+      os = qs(56155),
+      Bs = qs(56172),
+      Os = qs.n(Bs),
+      is = qs(56131),
+      Ds = qs(56138),
+      ts = qs(1796),
+      Gs = qs(39804),
+      Zs = qs(789),
+      Us = qs(3813),
+      Qs = qs(38838),
+      Ws = qs(1777),
+      Es = qs(766),
+      cs = qs(1504),
+      Ss = qs(56223),
+      ps = qs(56083),
+      Hs = qs(56091),
+      Ks = qs(2375),
+      ns = qs(2875),
+      Is = qs(28),
+      ks = qs(1377);
+    const xs = 1e4,
+      Ls = 250,
+      Ts = 250;
+    var ls = qs(56106);
+    const As = 50,
+      fs = 100;
+    const Rs = 2e3,
+      ys = ps.M.define(),
+      Cs = ps.M.define(),
+      es = ps.M.define();
+    class hs extends Hs.p {
+      constructor(ss, Ms, qs) {
+        super(), this.colour = ss, this.playerName = Ms, this.showName = qs
       }
       toDOM() {
-        const FF = document.createElement("span");
-        FF.className = "cm-remote-cursor-wrapper", FF.style.borderLeftColor = this.colour;
-        const cF = document.createElement("span");
-        if (cF.className = "cm-remote-cursor", cF.style.borderLeftColor = this.colour, FF.appendChild(cF), this.showName) {
-          const cF = document.createElement("span");
-          cF.className = "cm-remote-cursor-name", cF.style.backgroundColor = this.colour, cF.textContent = this.playerName, FF.appendChild(cF)
+        const ss = document.createElement("span");
+        ss.className = "cm-remote-cursor-wrapper", ss.style.borderLeftColor = this.colour;
+        const Ms = document.createElement("span");
+        if (Ms.className = "cm-remote-cursor", Ms.style.borderLeftColor = this.colour, ss.appendChild(Ms), this.showName) {
+          const Ms = document.createElement("span");
+          Ms.className = "cm-remote-cursor-name", Ms.style.backgroundColor = this.colour, Ms.textContent = this.playerName, ss.appendChild(Ms)
         }
-        return FF
+        return ss
       }
-      eq(FF) {
-        return this.colour === FF.colour && this.playerName === FF.playerName && this.showName === FF.showName
+      eq(ss) {
+        return this.colour === ss.colour && this.playerName === ss.playerName && this.showName === ss.showName
       }
       get estimatedHeight() {
         return -1
@@ -70,270 +70,270 @@ export const modules = {
       }
     }
 
-    function ZF(FF, cF) {
-      const IF = [],
-        KF = [];
-      for (const [, uF] of FF) {
-        const FF = cF - uF.lastMoved < OF;
-        if (IF.push({
-            pos: uF.head,
-            decoration: CF.c.widget({
-              widget: new nF(uF.colour, uF.playerName, FF),
+    function Ns(ss, Ms) {
+      const qs = [],
+        Ps = [];
+      for (const [, bs] of ss) {
+        const ss = Ms - bs.lastMoved < Rs;
+        if (qs.push({
+            pos: bs.head,
+            decoration: Hs.e.widget({
+              widget: new hs(bs.colour, bs.playerName, ss),
               side: 1
             })
-          }), uF.anchor !== uF.head) {
-          const FF = Math.min(uF.anchor, uF.head),
-            cF = Math.max(uF.anchor, uF.head);
-          KF.push({
-            from: FF,
-            to: cF,
-            decoration: CF.c.mark({
+          }), bs.anchor !== bs.head) {
+          const ss = Math.min(bs.anchor, bs.head),
+            Ms = Math.max(bs.anchor, bs.head);
+          Ps.push({
+            from: ss,
+            to: Ms,
+            decoration: Hs.e.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${uF.colour}33`
+                style: `background-color: ${bs.colour}33`
               }
             })
           })
         }
       }
-      const sF = new LF.t,
-        AF = [];
-      for (const uF of IF) AF.push({
+      const as = new ps.B,
+        Ys = [];
+      for (const bs of qs) Ys.push({
         bias: 1,
-        deco: uF.decoration,
-        from: uF.pos,
-        to: uF.pos
+        deco: bs.decoration,
+        from: bs.pos,
+        to: bs.pos
       });
-      for (const uF of KF) AF.push({
+      for (const bs of Ps) Ys.push({
         bias: 0,
-        deco: uF.decoration,
-        from: uF.from,
-        to: uF.to
+        deco: bs.decoration,
+        from: bs.from,
+        to: bs.to
       });
-      AF.sort(((FF, cF) => FF.from - cF.from || FF.deco.startSide - cF.deco.startSide || FF.bias - cF.bias));
-      for (const uF of AF) sF.add(uF.from, uF.to, uF.deco);
-      return sF.finish()
+      Ys.sort(((ss, Ms) => ss.from - Ms.from || ss.deco.startSide - Ms.deco.startSide || ss.bias - Ms.bias));
+      for (const bs of Ys) as.add(bs.from, bs.to, bs.deco);
+      return as.finish()
     }
-    const jF = LF.D.define({
+    const us = ps.P.define({
       create: () => ({
         cursors: new Map,
-        dK: CF.c.none
+        AP: Hs.e.none
       }),
-      update(FF, cF) {
-        let IF = FF.cursors,
-          KF = !1;
-        if (cF.docChanged) {
-          const FF = new Map;
-          for (const [KF, sF] of IF) FF.set(KF, {
-            ...sF,
-            anchor: cF.changes.mapPos(sF.anchor, 1),
-            head: cF.changes.mapPos(sF.head, 1)
+      update(ss, Ms) {
+        let qs = ss.cursors,
+          Ps = !1;
+        if (Ms.docChanged) {
+          const ss = new Map;
+          for (const [Ps, as] of qs) ss.set(Ps, {
+            ...as,
+            anchor: Ms.changes.mapPos(as.anchor, 1),
+            head: Ms.changes.mapPos(as.head, 1)
           });
-          IF = FF, KF = !0
+          qs = ss, Ps = !0
         }
-        for (const sF of cF.effects)
-          if (sF.is(UF)) {
-            if (!Number.isInteger(sF.value.anchor) || !Number.isInteger(sF.value.head)) {
-              console.warn(`Code Editor: ignored player ${sF.value.playerId}'s cursor at ${sF.value.anchor}-${sF.value.head}`);
+        for (const as of Ms.effects)
+          if (as.is(ys)) {
+            if (!Number.isInteger(as.value.anchor) || !Number.isInteger(as.value.head)) {
+              console.warn(`Code Editor: ignored player ${as.value.playerId}'s cursor at ${as.value.anchor}-${as.value.head}`);
               continue
             }
-            const AF = cF.state.doc.length,
-              uF = {
-                ...sF.value,
-                anchor: Math.min(sF.value.anchor, AF),
-                head: Math.min(sF.value.head, AF)
+            const Ys = Ms.state.doc.length,
+              bs = {
+                ...as.value,
+                anchor: Math.min(as.value.anchor, Ys),
+                head: Math.min(as.value.head, Ys)
               };
-            IF === FF.cursors && (IF = new Map(IF)), IF.set(uF.playerId, uF), KF = !0
-          } else sF.is(hF) ? IF.has(sF.value) && (IF === FF.cursors && (IF = new Map(IF)), IF.delete(sF.value), KF = !0) : sF.is(mF) && (KF = !0);
-        return KF ? {
-          cursors: IF,
-          dK: ZF(IF, Date.now())
-        } : FF
+            qs === ss.cursors && (qs = new Map(qs)), qs.set(bs.playerId, bs), Ps = !0
+          } else as.is(Cs) ? qs.has(as.value) && (qs === ss.cursors && (qs = new Map(qs)), qs.delete(as.value), Ps = !0) : as.is(es) && (Ps = !0);
+        return Ps ? {
+          cursors: qs,
+          AP: Ns(qs, Date.now())
+        } : ss
       },
-      provide: FF => CF.j.dK.from(FF, (FF => FF.dK))
+      provide: ss => Hs.h.AP.from(ss, (ss => ss.AP))
     });
-    const NF = LF.C.define(),
-      wF = CF.c.mark({
+    const Vs = ps.M.define(),
+      ws = Hs.e.mark({
         class: "CodeInsertFlash"
       }),
-      EF = LF.D.define({
-        create: () => CF.c.none,
-        update(FF, cF) {
-          let IF = FF.map(cF.changes);
-          for (const KF of cF.effects) KF.is(NF) && (IF = KF.value ? CF.c.set(wF.range(KF.value.from, KF.value.to)) : CF.c.none);
-          return IF
+      rs = ps.P.define({
+        create: () => Hs.e.none,
+        update(ss, Ms) {
+          let qs = ss.map(Ms.changes);
+          for (const Ps of Ms.effects) Ps.is(Vs) && (qs = Ps.value ? Hs.e.set(ws.range(Ps.value.from, Ps.value.to)) : Hs.e.none);
+          return qs
         },
-        provide: FF => CF.j.dK.from(FF)
+        provide: ss => Hs.h.AP.from(ss)
       }),
-      gF = LF.D.define({
+      ms = ps.P.define({
         create: () => !1,
-        update: (FF, cF) => FF || void 0 !== cF.annotation(LF.L.userEvent) && !cF.annotation(LF.L.remote)
+        update: (ss, Ms) => ss || void 0 !== Ms.annotation(ps.X.userEvent) && !Ms.annotation(ps.X.remote)
       }),
-      WF = [EF, gF];
+      sM = [rs, ms];
 
-    function vF(FF) {
-      return FF.field(gF)
+    function MM(ss) {
+      return ss.field(ms)
     }
-    const Fc = 3e4;
+    const qM = 3e4;
 
-    function cc(FF, cF) {
-      const IF = (0, uF.useRef)(null);
-      (0, uF.useEffect)((() => {
-        var FF;
-        (null === (FF = IF.current) || void 0 === FF ? void 0 : FF.path) !== cF && (IF.current = null)
-      }), [cF]);
-      const KF = FF => {
-        var KF;
-        const sF = IF.current;
-        if (null === FF || void 0 === FF || !FF.dom.isConnected || !sF || sF.path !== cF) return;
-        IF.current = null;
+    function PM(ss, Ms) {
+      const qs = (0, bs.useRef)(null);
+      (0, bs.useEffect)((() => {
+        var ss;
+        (null === (ss = qs.current) || void 0 === ss ? void 0 : ss.path) !== Ms && (qs.current = null)
+      }), [Ms]);
+      const Ps = ss => {
+        var Ps;
+        const as = qs.current;
+        if (null === ss || void 0 === ss || !ss.dom.isConnected || !as || as.path !== Ms) return;
+        qs.current = null;
         const {
-          SG: uF
-        } = sF;
-        if (uF && null !== uF.text && performance.now() - uF.at < Fc) {
-          const cF = function(FF, cF) {
-            if (FF === cF) return null;
-            const IF = Math.min(FF.length, cF.length);
-            let KF = 0;
-            for (; KF < IF && FF[KF] === cF[KF];) KF++;
-            let sF = 0;
-            for (; sF < IF - KF && FF[FF.length - 1 - sF] === cF[cF.length - 1 - sF];) sF++;
+          uz: bs
+        } = as;
+        if (bs && null !== bs.text && performance.now() - bs.at < qM) {
+          const Ms = function(ss, Ms) {
+            if (ss === Ms) return null;
+            const qs = Math.min(ss.length, Ms.length);
+            let Ps = 0;
+            for (; Ps < qs && ss[Ps] === Ms[Ps];) Ps++;
+            let as = 0;
+            for (; as < qs - Ps && ss[ss.length - 1 - as] === Ms[Ms.length - 1 - as];) as++;
             return {
-              from: KF,
-              to: FF.length - sF,
-              insert: cF.slice(KF, cF.length - sF)
+              from: Ps,
+              to: ss.length - as,
+              insert: Ms.slice(Ps, Ms.length - as)
             }
-          }(FF.state.doc.toString(), uF.text);
-          null !== cF && FF.dispatch({
-            changes: cF,
-            userEvent: uF.placed ? "input" : void 0
+          }(ss.state.doc.toString(), bs.text);
+          null !== Ms && ss.dispatch({
+            changes: Ms,
+            userEvent: bs.placed ? "input" : void 0
           })
         }
         const {
-          doc: iF
-        } = FF.state, bF = iF.line(Math.min(Math.max(sF.line, 1), iF.lines)), oF = bF.from + Math.min(null !== (KF = sF.column) && void 0 !== KF ? KF : 0, bF.length);
-        FF.dispatch({
+          doc: gs
+        } = ss.state, vs = gs.line(Math.min(Math.max(as.line, 1), gs.lines)), Fs = vs.from + Math.min(null !== (Ps = as.column) && void 0 !== Ps ? Ps : 0, vs.length);
+        ss.dispatch({
           selection: {
-            anchor: oF
+            anchor: Fs
           },
-          effects: AF.b.scrollIntoView(oF, {
+          effects: Ys.e.scrollIntoView(Fs, {
             y: "center"
           }),
-          userEvent: null !== uF && void 0 !== uF && uF.placed ? "select" : void 0
-        }), !1 !== (null === uF || void 0 === uF ? void 0 : uF.focused) && FF.focus()
+          userEvent: null !== bs && void 0 !== bs && bs.placed ? "select" : void 0
+        }), !1 !== (null === bs || void 0 === bs ? void 0 : bs.focused) && ss.focus()
       };
-      return (0, fF.e)("CodeEditorGoToLine", (cF => {
-        IF.current = cF, KF(FF.current)
-      })), (0, fF.e)("CodeEditorKeepEdits", (() => {
-        const KF = FF.current;
-        if (null === KF || !KF.dom.isConnected || null === cF) return;
+      return (0, Ws.f)("CodeEditorGoToLine", (Ms => {
+        qs.current = Ms, Ps(ss.current)
+      })), (0, Ws.f)("CodeEditorKeepEdits", (() => {
+        const Ps = ss.current;
+        if (null === Ps || !Ps.dom.isConnected || null === Ms) return;
         const {
-          doc: sF,
-          selection: AF
-        } = KF.state, {
-          head: uF
-        } = AF.main, iF = sF.lineAt(uF), bF = {
-          text: (0, DF.h)(KF.state).length > 0 ? sF.toString() : null,
+          doc: as,
+          selection: Ys
+        } = Ps.state, {
+          head: bs
+        } = Ys.main, gs = as.lineAt(bs), vs = {
+          text: (0, Ss.j)(Ps.state).length > 0 ? as.toString() : null,
           at: performance.now(),
-          focused: KF.hasFocus,
-          placed: vF(KF.state)
+          focused: Ps.hasFocus,
+          placed: MM(Ps.state)
         };
-        IF.current = {
-          path: cF,
-          line: iF.number,
-          column: uF - iF.from,
-          SG: bF
+        qs.current = {
+          path: Ms,
+          line: gs.number,
+          column: bs - gs.from,
+          uz: vs
         }
-      })), FF => {
-        var sF;
-        const AF = IF.current;
-        !1 === (null === AF || void 0 === AF || null === (sF = AF.SG) || void 0 === sF ? void 0 : sF.focused) && AF.path === cF || FF.focus(), KF(FF)
+      })), ss => {
+        var as;
+        const Ys = qs.current;
+        !1 === (null === Ys || void 0 === Ys || null === (as = Ys.uz) || void 0 === as ? void 0 : as.focused) && Ys.path === Ms || ss.focus(), Ps(ss)
       }
     }
-    var Ic = IF(5626),
-      Kc = IF(1393);
+    var aM = qs(5649),
+      YM = qs(1467);
 
-    function sc(FF, cF) {
+    function bM(ss, Ms) {
       const {
-        t: IF
-      } = (0, Kc.F)();
-      (0, fF.e)("CodeEditorInsertText", (KF => {
+        t: qs
+      } = (0, YM.H)();
+      (0, Ws.f)("CodeEditorInsertText", (Ps => {
         let {
-          text: sF,
-          focus: AF
-        } = KF;
-        const uF = FF.current,
-          iF = null !== uF && void 0 !== uF && uF.dom.isConnected ? function(FF, cF) {
-            if (!vF(FF)) return null;
+          text: as,
+          focus: Ys
+        } = Ps;
+        const bs = ss.current,
+          gs = null !== bs && void 0 !== bs && bs.dom.isConnected ? function(ss, Ms) {
+            if (!MM(ss)) return null;
             const {
-              from: IF,
-              to: KF
-            } = FF.selection.main, sF = IF + cF.length;
+              from: qs,
+              to: Ps
+            } = ss.selection.main, as = qs + Ms.length;
             return {
               changes: {
-                from: IF,
-                to: KF,
-                insert: cF
+                from: qs,
+                to: Ps,
+                insert: Ms
               },
               selection: {
-                anchor: sF
+                anchor: as
               },
-              effects: [CF.j.scrollIntoView(sF, {
+              effects: [Hs.h.scrollIntoView(as, {
                 y: "center"
-              }), NF.of({
-                from: IF,
-                to: sF
+              }), Vs.of({
+                from: qs,
+                to: as
               })],
               userEvent: "input"
             }
-          }(uF.state, sF) : null;
-        null !== uF && null !== iF ? (uF.dispatch(iF), AF && uF.focus(), setTimeout((() => {
-          uF.dom.isConnected && uF.dispatch({
-            effects: NF.of(null)
+          }(bs.state, as) : null;
+        null !== bs && null !== gs ? (bs.dispatch(gs), Ys && bs.focus(), setTimeout((() => {
+          bs.dom.isConnected && bs.dispatch({
+            effects: Vs.of(null)
           })
-        }), 1500)) : (0, Ic.b)(sF).then((() => {
-          cF({
-            message: IF("codeEditorWorld:pickCopied", {
-              coords: sF
+        }), 1500)) : (0, aM.d)(as).then((() => {
+          Ms({
+            message: qs("codeEditorWorld:pickCopied", {
+              coords: as
             }),
             type: "success"
           })
-        }), (FF => {
-          console.error("Pick could not copy the coordinates", FF), cF({
-            message: IF("codeEditorWorld:pickPlaceCursor", {
-              coords: sF
+        }), (ss => {
+          console.error("Pick could not copy the coordinates", ss), Ms({
+            message: qs("codeEditorWorld:pickPlaceCursor", {
+              coords: as
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var Ac = IF(55974);
-    const uc = "#e45649",
-      ic = "#383a42",
-      bc = "#696c77",
-      oc = "#986801",
-      rc = "#e5e5e6",
-      Gc = "#fafafa",
-      kc = "#eaeaeb",
-      Qc = "#526fff",
-      Yc = CF.j.theme({
+    var gM = qs(56115);
+    const vM = "#e45649",
+      FM = "#383a42",
+      zM = "#696c77",
+      XM = "#986801",
+      dM = "#e5e5e6",
+      oM = "#fafafa",
+      BM = "#eaeaeb",
+      OM = "#526fff",
+      JM = Hs.h.theme({
         "&": {
-          color: ic,
-          backgroundColor: Gc
+          color: FM,
+          backgroundColor: oM
         },
         ".cm-content": {
-          caretColor: Qc
+          caretColor: OM
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: Qc
+          borderLeftColor: OM
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: ic
+          color: FM
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -358,12 +358,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: Gc,
-          color: bc,
+          backgroundColor: oM,
+          color: zM,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: rc
+          backgroundColor: dM
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -372,88 +372,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: kc
+          backgroundColor: BM
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: kc,
-          borderBottomColor: kc
+          borderTopColor: BM,
+          borderBottomColor: BM
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: rc,
-            color: ic
+            backgroundColor: dM,
+            color: FM
           }
         }
       }, {
         dark: !1
       }),
-      zc = yF.b.define([{
-        tag: Ac.h.keyword,
+      iM = ls.e.define([{
+        tag: gM.i.keyword,
         color: "#a626a4"
       }, {
-        tag: [Ac.h.name, Ac.h.deleted, Ac.h.character, Ac.h.propertyName, Ac.h.macroName],
-        color: uc
+        tag: [gM.i.name, gM.i.deleted, gM.i.character, gM.i.propertyName, gM.i.macroName],
+        color: vM
       }, {
-        tag: [Ac.h.function(Ac.h.variableName), Ac.h.labelName],
+        tag: [gM.i.function(gM.i.variableName), gM.i.labelName],
         color: "#4078f2"
       }, {
-        tag: [Ac.h.color, Ac.h.constant(Ac.h.name), Ac.h.standard(Ac.h.name)],
-        color: oc
+        tag: [gM.i.color, gM.i.constant(gM.i.name), gM.i.standard(gM.i.name)],
+        color: XM
       }, {
-        tag: [Ac.h.definition(Ac.h.name), Ac.h.separator],
-        color: ic
+        tag: [gM.i.definition(gM.i.name), gM.i.separator],
+        color: FM
       }, {
-        tag: [Ac.h.typeName, Ac.h.className, Ac.h.number, Ac.h.changed, Ac.h.annotation, Ac.h.modifier, Ac.h.self, Ac.h.namespace],
+        tag: [gM.i.typeName, gM.i.className, gM.i.number, gM.i.changed, gM.i.annotation, gM.i.modifier, gM.i.self, gM.i.namespace],
         color: "#c18401"
       }, {
-        tag: [Ac.h.operator, Ac.h.operatorKeyword, Ac.h.url, Ac.h.escape, Ac.h.regexp, Ac.h.link, Ac.h.special(Ac.h.string)],
+        tag: [gM.i.operator, gM.i.operatorKeyword, gM.i.url, gM.i.escape, gM.i.regexp, gM.i.link, gM.i.special(gM.i.string)],
         color: "#0184bc"
       }, {
-        tag: [Ac.h.meta, Ac.h.comment],
-        color: bc
+        tag: [gM.i.meta, gM.i.comment],
+        color: zM
       }, {
-        tag: Ac.h.strong,
+        tag: gM.i.strong,
         fontWeight: "bold"
       }, {
-        tag: Ac.h.emphasis,
+        tag: gM.i.emphasis,
         fontStyle: "italic"
       }, {
-        tag: Ac.h.strikethrough,
+        tag: gM.i.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: Ac.h.link,
-        color: bc,
+        tag: gM.i.link,
+        color: zM,
         textDecoration: "underline"
       }, {
-        tag: Ac.h.heading,
+        tag: gM.i.heading,
         fontWeight: "bold",
-        color: uc
+        color: vM
       }, {
-        tag: [Ac.h.atom, Ac.h.bool, Ac.h.special(Ac.h.variableName)],
-        color: oc
+        tag: [gM.i.atom, gM.i.bool, gM.i.special(gM.i.variableName)],
+        color: XM
       }, {
-        tag: [Ac.h.processingInstruction, Ac.h.string, Ac.h.inserted],
+        tag: [gM.i.processingInstruction, gM.i.string, gM.i.inserted],
         color: "#50a14f"
       }, {
-        tag: Ac.h.invalid,
+        tag: gM.i.invalid,
         color: "#000000"
       }]),
-      Bc = [Yc, (0, yF.ob)(zc)];
-    var Jc = IF(39909),
-      Sc = IF(56112);
-    const Vc = AF.j.define(),
-      tc = AF.l.define({
+      DM = [JM, (0, ls.kb)(iM)];
+    var tM = qs(39892),
+      GM = qs(56226);
+    const ZM = Ys.h.define(),
+      UM = Ys.k.define({
         create: () => !1,
-        update(FF, cF) {
-          for (const IF of cF.effects) IF.is(Vc) && (FF = IF.value);
-          return FF
+        update(ss, Ms) {
+          for (const qs of Ms.effects) qs.is(ZM) && (ss = qs.value);
+          return ss
         }
       }),
-      Rc = [{
+      QM = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -464,165 +464,165 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function pc(FF, cF) {
-      return [tc, AF.o.fromClass(class {
-        constructor(FF) {
-          this.view = FF, this.onDown = FF => {
-            const cF = FF.target instanceof Element && null !== FF.target.closest(".cm-tooltip");
-            0 !== FF.button || cF || this.view.state.field(tc) || this.view.dispatch({
-              effects: Vc.of(!0)
+    function WM(ss, Ms) {
+      return [UM, Ys.o.fromClass(class {
+        constructor(ss) {
+          this.view = ss, this.onDown = ss => {
+            const Ms = ss.target instanceof Element && null !== ss.target.closest(".cm-tooltip");
+            0 !== ss.button || Ms || this.view.state.field(UM) || this.view.dispatch({
+              effects: ZM.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(tc) && this.view.dispatch({
-              effects: Vc.of(!1)
+            this.view.state.field(UM) && this.view.dispatch({
+              effects: ZM.of(!1)
             })
-          }, FF.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, ss.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), AF.u.compute(["selection", tc], (IF => function(FF, cF, IF) {
-        const KF = FF.selection.main;
-        return KF.empty || FF.field(tc) || FF.sliceDoc(KF.from, KF.to).trim().length < 2 ? null : {
-          pos: KF.from,
+      }), Ys.w.compute(["selection", UM], (qs => function(ss, Ms, qs) {
+        const Ps = ss.selection.main;
+        return Ps.empty || ss.field(UM) || ss.sliceDoc(Ps.from, Ps.to).trim().length < 2 ? null : {
+          pos: Ps.from,
           above: !0,
-          create: FF => {
-            const KF = document.createElement("div");
-            KF.className = "CodeSelectionActions", KF.setAttribute("role", "toolbar"), KF.setAttribute("aria-label", "AI Helper: picked code");
+          create: ss => {
+            const Ps = document.createElement("div");
+            Ps.className = "CodeSelectionActions", Ps.setAttribute("role", "toolbar"), Ps.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: sF,
-                label: AF
+                action: as,
+                label: Ys
               }
-              of Rc) {
-              if (!IF && "explain" !== sF) continue;
-              const uF = document.createElement("button");
-              uF.type = "button", uF.textContent = AF, "change" !== sF && (uF.title = Sc.b, uF.dataset.asksAi = "true"), uF.addEventListener("mousedown", (FF => {
-                FF.preventDefault()
-              })), uF.addEventListener("click", (() => {
-                const IF = FF.state.selection.main;
-                if (IF.empty) return;
-                const KF = {
-                  action: sF,
-                  path: cF,
-                  fromLine: FF.state.doc.lineAt(IF.from).number,
-                  toLine: FF.state.doc.lineAt(IF.to > IF.from && FF.state.doc.lineAt(IF.to).from === IF.to ? IF.to - 1 : IF.to).number,
-                  text: FF.state.sliceDoc(IF.from, IF.to)
+              of QM) {
+              if (!qs && "explain" !== as) continue;
+              const bs = document.createElement("button");
+              bs.type = "button", bs.textContent = Ys, "change" !== as && (bs.title = GM.e, bs.dataset.asksAi = "true"), bs.addEventListener("mousedown", (ss => {
+                ss.preventDefault()
+              })), bs.addEventListener("click", (() => {
+                const qs = ss.state.selection.main;
+                if (qs.empty) return;
+                const Ps = {
+                  action: as,
+                  path: Ms,
+                  fromLine: ss.state.doc.lineAt(qs.from).number,
+                  toLine: ss.state.doc.lineAt(qs.to > qs.from && ss.state.doc.lineAt(qs.to).from === qs.to ? qs.to - 1 : qs.to).number,
+                  text: ss.state.sliceDoc(qs.from, qs.to)
                 };
-                qF.k.YG("WorldCodeAiSelection", KF), FF.dispatch({
+                Is.l.ez("WorldCodeAiSelection", Ps), ss.dispatch({
                   selection: {
-                    anchor: IF.to
+                    anchor: qs.to
                   }
                 })
-              })), KF.appendChild(uF)
+              })), Ps.appendChild(bs)
             }
             return {
-              dom: KF
+              dom: Ps
             }
           }
         }
-      }(IF, FF, cF)))]
+      }(qs, ss, Ms)))]
     }
 
-    function fc(FF, cF, IF) {
-      const KF = IF || "\n",
-        sF = FF.getSourceFile(cF);
-      (null === sF || void 0 === sF ? void 0 : sF.text) !== KF && (sF && FF.deleteFile(cF), FF.createFile(cF, KF))
+    function EM(ss, Ms, qs) {
+      const Ps = qs || "\n",
+        as = ss.getSourceFile(Ms);
+      (null === as || void 0 === as ? void 0 : as.text) !== Ps && (as && ss.deleteFile(Ms), ss.createFile(Ms, Ps))
     }
-    const Mc = new WeakMap;
+    const cM = new WeakMap;
 
-    function ec(FF, cF) {
-      let IF;
-      const KF = new Map;
-      return sF => {
-        var AF, uF, iF;
-        null === (AF = IF) || void 0 === AF || AF.disconnect(), IF = new Lc;
-        const bF = IF.whenVisible,
-          oF = FF.languageService.getCompletionsAtPosition(cF, sF.pos, {}),
-          rF = FF.getSourceFile(cF);
-        if (!oF) return {
-          from: sF.pos,
+    function SM(ss, Ms) {
+      let qs;
+      const Ps = new Map;
+      return as => {
+        var Ys, bs, gs;
+        null === (Ys = qs) || void 0 === Ys || Ys.disconnect(), qs = new HM;
+        const vs = qs.whenVisible,
+          Fs = ss.languageService.getCompletionsAtPosition(Ms, as.pos, {}),
+          zs = ss.getSourceFile(Ms);
+        if (!Fs) return {
+          from: as.pos,
           options: []
         };
-        let GF = null !== (uF = null === (iF = oF.optionalReplacementSpan) || void 0 === iF ? void 0 : iF.start) && void 0 !== uF ? uF : sF.pos;
-        if (!oF.optionalReplacementSpan) {
-          const FF = sF.state.doc.sliceString(0, sF.pos);
-          for (; GF > 0 && /[\w$]/.test(FF[GF - 1]);) GF--
+        let Xs = null !== (bs = null === (gs = Fs.optionalReplacementSpan) || void 0 === gs ? void 0 : gs.start) && void 0 !== bs ? bs : as.pos;
+        if (!Fs.optionalReplacementSpan) {
+          const ss = as.state.doc.sliceString(0, as.pos);
+          for (; Xs > 0 && /[\w$]/.test(ss[Xs - 1]);) Xs--
         }
-        const kF = oF.entries.filter((FF => FF.kind !== zF().ScriptElementKind.warning));
+        const ds = Fs.entries.filter((ss => ss.kind !== Os().ScriptElementKind.warning));
         return {
-          from: GF,
-          options: kF.map((IF => {
-            var AF, uF, iF, oF;
-            const kF = null !== (AF = null === (uF = IF.replacementSpan) || void 0 === uF ? void 0 : uF.start) && void 0 !== AF ? AF : GF,
-              QF = IF.replacementSpan ? IF.replacementSpan.start + IF.replacementSpan.length : sF.pos,
-              YF = null !== (iF = IF.insertText) && void 0 !== iF ? iF : IF.name;
-            let BF;
-            const JF = () => (BF || FF.getSourceFile(cF) !== rF || (BF = FF.languageService.getCompletionEntryDetails(cF, sF.pos, IF.name, {}, IF.source, {}, IF.data)), BF),
-              SF = {
-                label: IF.name,
+          from: Xs,
+          options: ds.map((qs => {
+            var Ys, bs, gs, Fs;
+            const ds = null !== (Ys = null === (bs = qs.replacementSpan) || void 0 === bs ? void 0 : bs.start) && void 0 !== Ys ? Ys : Xs,
+              os = qs.replacementSpan ? qs.replacementSpan.start + qs.replacementSpan.length : as.pos,
+              Bs = null !== (gs = qs.insertText) && void 0 !== gs ? gs : qs.name;
+            let is;
+            const Ds = () => (is || ss.getSourceFile(Ms) !== zs || (is = ss.languageService.getCompletionEntryDetails(Ms, as.pos, qs.name, {}, qs.source, {}, qs.data)), is),
+              ts = {
+                label: qs.name,
                 info: () => {
-                  var FF;
-                  const cF = zF().displayPartsToString(null === (FF = JF()) || void 0 === FF ? void 0 : FF.documentation);
-                  return cF ? document.createTextNode(cF) : null
+                  var ss;
+                  const Ms = Os().displayPartsToString(null === (ss = Ds()) || void 0 === ss ? void 0 : ss.documentation);
+                  return Ms ? document.createTextNode(Ms) : null
                 },
-                apply: FF => {
-                  FF.dispatch({
+                apply: ss => {
+                  ss.dispatch({
                     changes: {
-                      from: kF,
-                      to: QF,
-                      insert: YF
+                      from: ds,
+                      to: os,
+                      insert: Bs
                     },
                     selection: {
-                      anchor: kF + YF.length
+                      anchor: ds + Bs.length
                     }
                   })
                 }
               };
-            return Mc.set(SF, {
-              details: JF,
-              whenVisible: bF,
-              knownType: KF,
-              typeKey: `${IF.name}\0${null!==(oF=IF.source)&&void 0!==oF?oF:""}`
-            }), SF
+            return cM.set(ts, {
+              details: Ds,
+              whenVisible: vs,
+              knownType: Ps,
+              typeKey: `${qs.name}\0${null!==(Fs=qs.source)&&void 0!==Fs?Fs:""}`
+            }), ts
           }))
         }
       }
     }
-    const Dc = {
+    const pM = {
       position: 80,
-      render(FF) {
-        const cF = Mc.get(FF);
-        if (!cF) return null;
-        const IF = document.createElement("span");
-        return IF.className = "cm-completionDetail", IF.textContent = cF.knownType.get(cF.typeKey) || "\xa0", cF.whenVisible(IF, (() => {
-          const FF = cF.details();
-          if (FF) {
-            const KF = zF().displayPartsToString(FF.displayParts);
-            cF.knownType.set(cF.typeKey, KF), IF.textContent = KF || "\xa0"
+      render(ss) {
+        const Ms = cM.get(ss);
+        if (!Ms) return null;
+        const qs = document.createElement("span");
+        return qs.className = "cm-completionDetail", qs.textContent = Ms.knownType.get(Ms.typeKey) || "\xa0", Ms.whenVisible(qs, (() => {
+          const ss = Ms.details();
+          if (ss) {
+            const Ps = Os().displayPartsToString(ss.displayParts);
+            Ms.knownType.set(Ms.typeKey, Ps), qs.textContent = Ps || "\xa0"
           }
-        })), IF
+        })), qs
       }
     };
-    class Lc {
+    class HM {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((FF => {
-          for (const KF of FF) {
-            var cF, IF;
-            if (KF.isIntersecting) null === (cF = this.observer) || void 0 === cF || cF.unobserve(KF.target), null === (IF = this.callbacks.get(KF.target)) || void 0 === IF || IF()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((ss => {
+          for (const Ps of ss) {
+            var Ms, qs;
+            if (Ps.isIntersecting) null === (Ms = this.observer) || void 0 === Ms || Ms.unobserve(Ps.target), null === (qs = this.callbacks.get(Ps.target)) || void 0 === qs || qs()
           }
-        })), this.whenVisible = (FF, cF) => {
-          this.observer ? (this.callbacks.set(FF, cF), this.observer.observe(FF)) : cF()
+        })), this.whenVisible = (ss, Ms) => {
+          this.observer ? (this.callbacks.set(ss, Ms), this.observer.observe(ss)) : Ms()
         }
       }
       disconnect() {
-        var FF;
-        null === (FF = this.observer) || void 0 === FF || FF.disconnect()
+        var ss;
+        null === (ss = this.observer) || void 0 === ss || ss.disconnect()
       }
     }
-    var Cc = IF(1490);
-    const xc = new Set(["(", "{", "[", "<"]),
-      ac = new Set([")", "}", "]", ">"]),
-      qc = {
+    var KM = qs(1552);
+    const nM = new Set(["(", "{", "[", "<"]),
+      IM = new Set([")", "}", "]", ">"]),
+      kM = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -630,170 +630,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function Pc(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function xM(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function IF(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const KF = [];
-        for (const sF of FF) {
-          let FF;
-          FF = "punctuation" === sF.kind ? qc.text : "parameterName" === sF.kind ? qc.parameterName : cF, KF.push({
-            str: sF.text,
+      function qs(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const Ps = [];
+        for (const as of ss) {
+          let ss;
+          ss = "punctuation" === as.kind ? kM.text : "parameterName" === as.kind ? kM.parameterName : Ms, Ps.push({
+            str: as.text,
             style: {
-              color: FF,
-              opacity: IF ? .5 : void 0
+              color: ss,
+              opacity: qs ? .5 : void 0
             }
           })
         }
-        return KF
+        return Ps
       }
-      const KF = [];
-      if (KF.push(...IF(FF.prefixDisplayParts, qc.text)), FF.parameters.length > 0) {
-        KF.push("\n");
-        for (let sF = 0; sF < FF.parameters.length; sF++) {
-          const AF = FF.parameters[sF];
-          KF.push("\t"), KF.push(...IF(AF.displayParts, qc.parameter, null !== cF && sF !== cF)), KF.push("\n")
+      const Ps = [];
+      if (Ps.push(...qs(ss.prefixDisplayParts, kM.text)), ss.parameters.length > 0) {
+        Ps.push("\n");
+        for (let as = 0; as < ss.parameters.length; as++) {
+          const Ys = ss.parameters[as];
+          Ps.push("\t"), Ps.push(...qs(Ys.displayParts, kM.parameter, null !== Ms && as !== Ms)), Ps.push("\n")
         }
       }
-      return KF.push(...IF(FF.suffixDisplayParts, qc.suffix)), FF.documentation && (KF.push("\n\n"), KF.push(...IF(FF.documentation, qc.docs))), KF
+      return Ps.push(...qs(ss.suffixDisplayParts, kM.suffix)), ss.documentation && (Ps.push("\n\n"), Ps.push(...qs(ss.documentation, kM.docs))), Ps
     }
-    var Tc = function(FF) {
-      return FF[FF.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", FF[FF.DuplicateIdentifier = 2300] = "DuplicateIdentifier", FF
-    }(Tc || {});
-    const dc = new Set([Tc.DuplicateIdentifier]),
-      Xc = new Set([Tc.VariableDefinedElsewhere]),
-      yc = new Set([]),
-      lc = "/index.js";
+    var LM = function(ss) {
+      return ss[ss.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", ss[ss.DuplicateIdentifier = 2300] = "DuplicateIdentifier", ss
+    }(LM || {});
+    const TM = new Set([LM.DuplicateIdentifier]),
+      lM = new Set([LM.VariableDefinedElsewhere]),
+      AM = new Set([]),
+      fM = "/index.js";
 
-    function Hc(FF) {
-      return "/" + FF
-    }
-
-    function Oc(FF) {
-      return !!FF && ((0, RF.l)(FF) || (0, RF.k)(FF))
+    function RM(ss) {
+      return "/" + ss
     }
 
-    function Uc(FF, cF, IF) {
+    function yM(ss) {
+      return !!ss && ((0, Us.q)(ss) || (0, Us.o)(ss))
+    }
+
+    function CM(ss, Ms, qs) {
       return () => {
-        let KF = [...cF.languageService.getSemanticDiagnostics(IF), ...cF.languageService.getSyntacticDiagnostics(IF)];
-        return KF = KF.filter((FF => !(0, MF.y)(FF.start) && !(0, MF.y)(FF.length) && !dc.has(FF.code))), FF || (KF = KF.filter((FF => !Xc.has(FF.code)))), KF.map((FF => ({
-          from: FF.start,
-          to: FF.start + FF.length,
-          message: "string" === typeof FF.messageText ? FF.messageText : FF.messageText.messageText,
-          severity: yc.has(FF.code) ? "warning" : "error"
+        let Ps = [...Ms.languageService.getSemanticDiagnostics(qs), ...Ms.languageService.getSyntacticDiagnostics(qs)];
+        return Ps = Ps.filter((ss => !(0, Es.F)(ss.start) && !(0, Es.F)(ss.length) && !TM.has(ss.code))), ss || (Ps = Ps.filter((ss => !lM.has(ss.code)))), Ps.map((ss => ({
+          from: ss.start,
+          to: ss.start + ss.length,
+          message: "string" === typeof ss.messageText ? ss.messageText : ss.messageText.messageText,
+          severity: AM.has(ss.code) ? "warning" : "error"
         })))
       }
     }
 
-    function hc(FF) {
-      return cF => {
-        const IF = document.createElement("div");
-        IF.className = "CodeEditorTooltip";
-        let KF = !1;
+    function eM(ss) {
+      return Ms => {
+        const qs = document.createElement("div");
+        qs.className = "CodeEditorTooltip";
+        let Ps = !1;
         return queueMicrotask((() => {
-          KF || (iF.render((0, Cc.jsx)(kF.d, {
-            text: FF
-          }), IF), cF.requestMeasure())
+          Ps || (gs.render((0, KM.jsx)(ds.c, {
+            text: ss
+          }), qs), Ms.requestMeasure())
         })), {
-          dom: IF,
+          dom: qs,
           destroy() {
-            KF = !0, queueMicrotask((() => {
-              iF.unmountComponentAtNode(IF)
+            Ps = !0, queueMicrotask((() => {
+              gs.unmountComponentAtNode(qs)
             }))
           }
         }
       }
     }
 
-    function mc(FF, cF, IF) {
-      return KF => {
-        var sF;
-        if (!cF) return [];
-        const AF = null === (sF = KF.selection.xB[0]) || void 0 === sF ? void 0 : sF.head;
-        if (void 0 === AF) return [];
-        const uF = FF.languageService.getSignatureHelpItems(IF, AF, {});
-        if (!uF || !uF.items.length) return [];
-        const iF = uF.applicableSpan.start - uF.items[0].prefixDisplayParts.map((FF => FF.text)).join("").length,
-          bF = uF.applicableSpan.start,
-          oF = KF.doc.lineAt(AF),
-          rF = oF.from,
-          GF = Math.min(oF.to, AF);
-        let kF, QF;
-        return iF < rF ? (kF = rF, QF = GF) : (kF = iF, QF = bF), [{
-          pos: kF,
-          end: QF,
+    function hM(ss, Ms, qs) {
+      return Ps => {
+        var as;
+        if (!Ms) return [];
+        const Ys = null === (as = Ps.selection.GJ[0]) || void 0 === as ? void 0 : as.head;
+        if (void 0 === Ys) return [];
+        const bs = ss.languageService.getSignatureHelpItems(qs, Ys, {});
+        if (!bs || !bs.items.length) return [];
+        const gs = bs.applicableSpan.start - bs.items[0].prefixDisplayParts.map((ss => ss.text)).join("").length,
+          vs = bs.applicableSpan.start,
+          Fs = Ps.doc.lineAt(Ys),
+          zs = Fs.from,
+          Xs = Math.min(Fs.to, Ys);
+        let ds, os;
+        return gs < zs ? (ds = zs, os = Xs) : (ds = gs, os = vs), [{
+          pos: ds,
+          end: os,
           above: !1,
-          create: hc(Pc(uF.items[0], uF.argumentIndex))
+          create: eM(xM(bs.items[0], bs.argumentIndex))
         }]
       }
     }
 
-    function nc(FF, cF) {
-      return (IF, KF, sF) => {
-        const AF = FF.languageService.getQuickInfoAtPosition(cF, KF);
-        if (!AF) return [];
-        const uF = AF.textSpan.start,
-          iF = AF.textSpan.start + AF.textSpan.length;
-        if (KF < uF || KF >= iF) return [];
-        if (AF.kind === zF().ScriptElementKind.memberFunctionElement || AF.kind === zF().ScriptElementKind.variableElement && "declare" === AF.kindModifiers) {
-          const FF = AF.displayParts.findIndex((FF => "space" === FF.kind)); - 1 !== FF && (AF.displayParts = AF.displayParts.slice(FF));
-          const cF = {
+    function NM(ss, Ms) {
+      return (qs, Ps, as) => {
+        const Ys = ss.languageService.getQuickInfoAtPosition(Ms, Ps);
+        if (!Ys) return [];
+        const bs = Ys.textSpan.start,
+          gs = Ys.textSpan.start + Ys.textSpan.length;
+        if (Ps < bs || Ps >= gs) return [];
+        if (Ys.kind === Os().ScriptElementKind.memberFunctionElement || Ys.kind === Os().ScriptElementKind.variableElement && "declare" === Ys.kindModifiers) {
+          const ss = Ys.displayParts.findIndex((ss => "space" === ss.kind)); - 1 !== ss && (Ys.displayParts = Ys.displayParts.slice(ss));
+          const Ms = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            IF = AF.displayParts.findIndex((FF => "punctuation" === FF.kind && "(" === FF.text)); - 1 !== IF && (cF.prefixDisplayParts = AF.displayParts.slice(0, IF + 1), AF.displayParts = AF.displayParts.slice(IF + 1));
-          const KF = AF.displayParts.findLastIndex((FF => "punctuation" === FF.kind && ")" === FF.text)); - 1 !== KF && (cF.suffixDisplayParts = AF.displayParts.slice(KF), AF.displayParts = AF.displayParts.slice(0, KF));
-          let sF = 0,
-            bF = [];
-          for (const uF of AF.displayParts)
-            if (xc.has(uF.text) ? sF++ : ac.has(uF.text) && sF--, "lineBreak" !== uF.kind) {
-              if ("space" === uF.kind) {
-                if (0 === bF.length) continue;
-                bF.push({
+            qs = Ys.displayParts.findIndex((ss => "punctuation" === ss.kind && "(" === ss.text)); - 1 !== qs && (Ms.prefixDisplayParts = Ys.displayParts.slice(0, qs + 1), Ys.displayParts = Ys.displayParts.slice(qs + 1));
+          const Ps = Ys.displayParts.findLastIndex((ss => "punctuation" === ss.kind && ")" === ss.text)); - 1 !== Ps && (Ms.suffixDisplayParts = Ys.displayParts.slice(Ps), Ys.displayParts = Ys.displayParts.slice(0, Ps));
+          let as = 0,
+            vs = [];
+          for (const bs of Ys.displayParts)
+            if (nM.has(bs.text) ? as++ : IM.has(bs.text) && as--, "lineBreak" !== bs.kind) {
+              if ("space" === bs.kind) {
+                if (0 === vs.length) continue;
+                vs.push({
                   kind: "space",
                   text: " "
                 })
-              } else bF.push(uF);
-              0 === sF && "," === uF.text && (cF.parameters.push({
-                displayParts: bF
-              }), bF = [])
-            } return bF.length > 0 && cF.parameters.push({
-            displayParts: bF
-          }), cF.documentation = AF.documentation, [{
-            pos: uF,
-            end: iF,
+              } else vs.push(bs);
+              0 === as && "," === bs.text && (Ms.parameters.push({
+                displayParts: vs
+              }), vs = [])
+            } return vs.length > 0 && Ms.parameters.push({
+            displayParts: vs
+          }), Ms.documentation = Ys.documentation, [{
+            pos: bs,
+            end: gs,
             above: !0,
-            create: hc(Pc(cF))
+            create: eM(xM(Ms))
           }]
         }
-        const bF = [];
-        for (const FF of AF.displayParts) bF.push({
-          str: FF.text,
+        const vs = [];
+        for (const ss of Ys.displayParts) vs.push({
+          str: ss.text,
           style: {
-            color: qc.text
+            color: kM.text
           }
         });
-        if (AF.documentation) {
-          bF.push("\n\n");
-          for (const FF of AF.documentation) bF.push({
-            str: FF.text,
+        if (Ys.documentation) {
+          vs.push("\n\n");
+          for (const ss of Ys.documentation) vs.push({
+            str: ss.text,
             style: {
-              color: qc.docs
+              color: kM.docs
             }
           })
         }
         return [{
-          pos: uF,
-          end: iF,
+          pos: bs,
+          end: gs,
           above: !0,
-          create: hc(bF)
+          create: eM(vs)
         }]
       }
     }
-    const Zc = {
+    const uM = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -812,210 +812,210 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: zF().SemicolonPreference.Insert
+      semicolons: Os().SemicolonPreference.Insert
     };
-    const jc = AF.j.define(),
-      Nc = {
+    const VM = Ys.h.define(),
+      wM = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function wc(FF) {
+    function rM(ss) {
       let {
-        isLobbyCode: cF,
-        code: IF,
-        onChange: iF,
-        canEditCode: kF,
-        setTemporaryMessage: YF,
-        close: MF,
-        showTooltips: nF,
-        lightMode: ZF,
-        collabState: NF,
-        onRemoteDocChange: wF,
-        files: EF,
-        activePath: gF,
-        pluginName: vF,
-        pluginFile: Fc,
-        pluginSource: Ic,
-        setActiveDocReplacer: Kc,
-        showAiHints: Ac,
-        canAiChangeCode: uc = kF
-      } = FF;
-      const [ic, bc] = (0, uF.useState)(null), oc = null === NF || void 0 === NF ? void 0 : NF.version, rc = null === NF || void 0 === NF ? void 0 : NF.clientID, Gc = (0, uF.useRef)({
-        isLobbyCode: cF,
-        files: EF,
-        code: IF,
-        activePath: gF
-      }), kc = (0, uF.useRef)(wF);
-      kc.current = wF;
-      const Qc = (0, uF.useRef)(null),
-        Yc = (0, uF.useRef)(NF);
-      Yc.current = NF;
-      const zc = (0, uF.useRef)(null),
-        Sc = (0, uF.useRef)(null),
-        Vc = (0, uF.useRef)(null),
-        tc = (0, uF.useRef)(MF);
-      tc.current = MF;
-      const Rc = (0, uF.useRef)(IF);
-      Rc.current = IF;
-      const Mc = (0, uF.useRef)(Ic);
-      Mc.current = Ic;
-      const Lc = function(FF, cF, IF, KF) {
-        return IF ? `/plugin-preview/${IF}/${null!==KF&&void 0!==KF?KF:"index.ts"}` : FF ? Hc(null !== cF && void 0 !== cF ? cF : tF.j) : lc
-      }(cF, gF, vF, Fc);
-      (0, uF.useEffect)((() => {
+        isLobbyCode: Ms,
+        code: qs,
+        onChange: gs,
+        canEditCode: ds,
+        setTemporaryMessage: Bs,
+        close: Es,
+        showTooltips: hs,
+        lightMode: Ns,
+        collabState: Vs,
+        onRemoteDocChange: ws,
+        files: rs,
+        activePath: ms,
+        pluginName: MM,
+        pluginFile: qM,
+        pluginSource: aM,
+        setActiveDocReplacer: YM,
+        showAiHints: gM,
+        canAiChangeCode: vM = ds
+      } = ss;
+      const [FM, zM] = (0, bs.useState)(null), XM = null === Vs || void 0 === Vs ? void 0 : Vs.version, dM = null === Vs || void 0 === Vs ? void 0 : Vs.clientID, oM = (0, bs.useRef)({
+        isLobbyCode: Ms,
+        files: rs,
+        code: qs,
+        activePath: ms
+      }), BM = (0, bs.useRef)(ws);
+      BM.current = ws;
+      const OM = (0, bs.useRef)(null),
+        JM = (0, bs.useRef)(Vs);
+      JM.current = Vs;
+      const iM = (0, bs.useRef)(null),
+        GM = (0, bs.useRef)(null),
+        ZM = (0, bs.useRef)(null),
+        UM = (0, bs.useRef)(Es);
+      UM.current = Es;
+      const QM = (0, bs.useRef)(qs);
+      QM.current = qs;
+      const cM = (0, bs.useRef)(aM);
+      cM.current = aM;
+      const HM = function(ss, Ms, qs, Ps) {
+        return qs ? `/plugin-preview/${qs}/${null!==Ps&&void 0!==Ps?Ps:"index.ts"}` : ss ? RM(null !== Ms && void 0 !== Ms ? Ms : Zs.g) : fM
+      }(Ms, ms, MM, qM);
+      (0, bs.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: FF,
-            files: cF,
-            code: IF,
-            activePath: KF
-          } = Gc.current, sF = {
+            isLobbyCode: ss,
+            files: Ms,
+            code: qs,
+            activePath: Ps
+          } = oM.current, as = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: zF().ModuleKind.ESNext,
-            moduleResolution: zF().ModuleResolutionKind.Bundler,
-            target: zF().ScriptTarget.ES2015,
+            module: Os().ModuleKind.ESNext,
+            moduleResolution: Os().ModuleResolutionKind.Bundler,
+            target: Os().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(VF.g).map((FF => [FF.specifier, [FF.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(Gs.d).map((ss => [ss.specifier, [ss.typesVfsPath]])))
             }
-          }, AF = new Map, uF = [];
-          if (FF) {
-            const FF = null !== cF && void 0 !== cF ? cF : {
-              [tF.j]: IF || "\n"
+          }, Ys = new Map, bs = [];
+          if (ss) {
+            const ss = null !== Ms && void 0 !== Ms ? Ms : {
+              [Zs.g]: qs || "\n"
             };
-            for (const [cF, IF] of Object.entries(FF)) {
-              const FF = Hc(cF);
-              AF.set(FF, IF || "\n"), uF.push(FF)
+            for (const [Ms, qs] of Object.entries(ss)) {
+              const ss = RM(Ms);
+              Ys.set(ss, qs || "\n"), bs.push(ss)
             }
-            const sF = Hc(null !== KF && void 0 !== KF ? KF : tF.j);
-            AF.has(sF) ? AF.set(sF, IF || "\n") : (AF.set(sF, IF || "\n"), uF.push(sF)), AF.set("/node_modules/@bloxd/index.d.ts", rF.default), uF.push("/node_modules/@bloxd/index.d.ts");
-            for (const cF of Object.values(VF.g)) {
-              AF.set(cF.typesVfsPath, cF.types), uF.push(cF.typesVfsPath);
-              for (const [FF, IF] of Object.entries(cF.files)) {
-                const KF = `/plugin-preview/${cF.name}/${FF}`;
-                AF.set(KF, IF || "\n"), uF.push(KF)
+            const as = RM(null !== Ps && void 0 !== Ps ? Ps : Zs.g);
+            Ys.has(as) ? Ys.set(as, qs || "\n") : (Ys.set(as, qs || "\n"), bs.push(as)), Ys.set("/node_modules/@bloxd/index.d.ts", zs.default), bs.push("/node_modules/@bloxd/index.d.ts");
+            for (const Ms of Object.values(Gs.d)) {
+              Ys.set(Ms.typesVfsPath, Ms.types), bs.push(Ms.typesVfsPath);
+              for (const [ss, qs] of Object.entries(Ms.files)) {
+                const Ps = `/plugin-preview/${Ms.name}/${ss}`;
+                Ys.set(Ps, qs || "\n"), bs.push(Ps)
               }
             }
-          } else AF.set(lc, IF || "\n"), uF.push(lc);
-          AF.set("/globals.d.ts", FF ? oF.b : bF.b), AF.set("/lib.d.ts", GF.e), uF.push("/globals.d.ts", "/lib.d.ts");
-          const iF = QF.b(AF),
-            kF = QF.d(iF, uF, zF(), sF);
-          bc({
-            XG: kF,
-            fsMap: AF
+          } else Ys.set(fM, qs || "\n"), bs.push(fM);
+          Ys.set("/globals.d.ts", ss ? Fs.b : vs.c), Ys.set("/lib.d.ts", Xs.e), bs.push("/globals.d.ts", "/lib.d.ts");
+          const gs = os.d(Ys),
+            ds = os.e(gs, bs, Os(), as);
+          zM({
+            zX: ds,
+            fsMap: Ys
           })
         }()
-      }), []), (0, uF.useEffect)((() => {
-        var FF, KF;
-        if (!ic || !cF) return;
+      }), []), (0, bs.useEffect)((() => {
+        var ss, Ps;
+        if (!FM || !Ms) return;
         const {
-          XG: sF,
-          fsMap: AF
-        } = ic;
-        if (function(FF, cF, IF) {
-            const KF = new Set;
-            for (const [sF, AF] of Object.entries(IF)) {
-              const IF = Hc(sF);
-              KF.add(IF);
-              const uF = AF || "\n";
-              cF.get(IF) !== uF && (cF.set(IF, uF), fc(FF, IF, uF))
+          zX: as,
+          fsMap: Ys
+        } = FM;
+        if (function(ss, Ms, qs) {
+            const Ps = new Set;
+            for (const [as, Ys] of Object.entries(qs)) {
+              const qs = RM(as);
+              Ps.add(qs);
+              const bs = Ys || "\n";
+              Ms.get(qs) !== bs && (Ms.set(qs, bs), EM(ss, qs, bs))
             }
-            for (const sF of [...cF.keys()]) "/globals.d.ts" === sF || "/lib.d.ts" === sF || sF.startsWith("/node_modules/") || sF.startsWith("/plugin-preview/") || KF.has(sF) || (cF.delete(sF), FF.getSourceFile(sF) && FF.deleteFile(sF))
-          }(sF, AF, null !== EF && void 0 !== EF ? EF : {
-            [tF.j]: IF || "\n"
-          }), vF) return void fc(sF, Lc, Ic || "\n");
-        const uF = null !== (FF = null === (KF = Qc.current) || void 0 === KF ? void 0 : KF.state.doc.toString()) && void 0 !== FF ? FF : IF;
-        fc(sF, Lc, uF || "\n")
-      }), [EF, gF, ic, vF, Ic, Lc, IF, cF]), (0, uF.useEffect)((() => {
-        if (!ic) return;
+            for (const as of [...Ms.keys()]) "/globals.d.ts" === as || "/lib.d.ts" === as || as.startsWith("/node_modules/") || as.startsWith("/plugin-preview/") || Ps.has(as) || (Ms.delete(as), ss.getSourceFile(as) && ss.deleteFile(as))
+          }(as, Ys, null !== rs && void 0 !== rs ? rs : {
+            [Zs.g]: qs || "\n"
+          }), MM) return void EM(as, HM, aM || "\n");
+        const bs = null !== (ss = null === (Ps = OM.current) || void 0 === Ps ? void 0 : Ps.state.doc.toString()) && void 0 !== ss ? ss : qs;
+        EM(as, HM, bs || "\n")
+      }), [rs, ms, FM, MM, aM, HM, qs, Ms]), (0, bs.useEffect)((() => {
+        if (!FM) return;
         const {
-          XG: FF
-        } = ic;
-        fc(FF, Lc, (vF ? Ic : IF) || "\n")
-      }), [IF, vF, Ic, Lc, ic]), (0, uF.useEffect)((() => () => {
-        Sc.current && (Sc.current(), Sc.current = null)
-      }), []), (0, uF.useEffect)((() => (Kc(((FF, cF) => {
-        if (vF) return !1;
-        const IF = Qc.current,
-          KF = Yc.current,
-          sF = KF ? (0, RF.r)(KF.docKey) : null;
-        if (!IF || !KF || zc.current !== KF.clientID || FF !== sF) return !1;
-        const AF = IF.state.doc.toString();
-        return AF !== cF && IF.dispatch({
+          zX: ss
+        } = FM;
+        EM(ss, HM, (MM ? aM : qs) || "\n")
+      }), [qs, MM, aM, HM, FM]), (0, bs.useEffect)((() => () => {
+        GM.current && (GM.current(), GM.current = null)
+      }), []), (0, bs.useEffect)((() => (YM(((ss, Ms) => {
+        if (MM) return !1;
+        const qs = OM.current,
+          Ps = JM.current,
+          as = Ps ? (0, Us.y)(Ps.docKey) : null;
+        if (!qs || !Ps || iM.current !== Ps.clientID || ss !== as) return !1;
+        const Ys = qs.state.doc.toString();
+        return Ys !== Ms && qs.dispatch({
           changes: {
             from: 0,
-            to: AF.length,
-            insert: cF
+            to: Ys.length,
+            insert: Ms
           }
         }), !0
       })), () => {
-        Qc.current = null, zc.current = null, Kc(null)
-      })), [Kc, vF]);
-      const xc = cF ? vF ? null : null !== gF && void 0 !== gF ? gF : tF.j : Jc.d,
-        ac = cc(Qc, xc);
-      sc(Qc, YF), (0, fF.e)("FormatCode", (() => {
-        if (!ic || !Qc.current || vF) return;
+        OM.current = null, iM.current = null, YM(null)
+      })), [YM, MM]);
+      const nM = Ms ? MM ? null : null !== ms && void 0 !== ms ? ms : Zs.g : tM.e,
+        IM = PM(OM, nM);
+      bM(OM, Bs), (0, Ws.f)("FormatCode", (() => {
+        if (!FM || !OM.current || MM) return;
         const {
-          XG: FF,
-          fsMap: IF
-        } = ic, KF = FF.getSourceFile(Lc).getFullText();
-        let sF = 0;
-        if (cF && EF)
-          for (const [cF, iF] of Object.entries(EF)) cF !== (null !== gF && void 0 !== gF ? gF : tF.j) && (sF += iF.length);
-        const AF = function(FF, cF, IF, KF, sF) {
-          const AF = FF.languageService.getFormattingEditsForDocument(KF, Zc);
-          if (!AF.length) return eF.b.error("Code is already formatted.");
-          AF.sort(((FF, cF) => cF.span.start - FF.span.start));
-          let uF = FF.getSourceFile(KF).getFullText();
-          for (const iF of AF) uF = uF.slice(0, iF.span.start) + iF.ji + uF.slice(iF.span.start + iF.span.length);
-          return uF !== (IF ? (0, pF.k)(uF, sF) : (0, pF.h)(uF)) ? eF.b.error("Formatting the code will go beyond the character limit.") : eF.b.value(uF)
-        }(FF, 0, cF, Lc, sF);
-        if (AF.isError()) return void YF({
-          message: AF.asError().message,
+          zX: ss,
+          fsMap: qs
+        } = FM, Ps = ss.getSourceFile(HM).getFullText();
+        let as = 0;
+        if (Ms && rs)
+          for (const [Ms, gs] of Object.entries(rs)) Ms !== (null !== ms && void 0 !== ms ? ms : Zs.g) && (as += gs.length);
+        const Ys = function(ss, Ms, qs, Ps, as) {
+          const Ys = ss.languageService.getFormattingEditsForDocument(Ps, uM);
+          if (!Ys.length) return cs.b.error("Code is already formatted.");
+          Ys.sort(((ss, Ms) => Ms.span.start - ss.span.start));
+          let bs = ss.getSourceFile(Ps).getFullText();
+          for (const gs of Ys) bs = bs.slice(0, gs.span.start) + gs.lg + bs.slice(gs.span.start + gs.span.length);
+          return bs !== (qs ? (0, Qs.p)(bs, as) : (0, Qs.l)(bs)) ? cs.b.error("Formatting the code will go beyond the character limit.") : cs.b.value(bs)
+        }(ss, 0, Ms, HM, as);
+        if (Ys.isError()) return void Bs({
+          message: Ys.asError().message,
           type: "warning"
         });
-        const uF = AF.getValue();
-        uF && (Qc.current.dispatch({
+        const bs = Ys.getValue();
+        bs && (OM.current.dispatch({
           changes: {
             from: 0,
-            to: KF.length,
-            insert: uF
+            to: Ps.length,
+            insert: bs
           },
           selection: {
-            anchor: uF.length
+            anchor: bs.length
           }
-        }), fc(FF, Lc, uF), iF(uF))
+        }), EM(ss, HM, bs), gs(bs))
       }));
-      const qc = (0, uF.useMemo)((() => {
-        if (!ic) return [];
+      const kM = (0, bs.useMemo)((() => {
+        if (!FM) return [];
         const {
-          XG: FF,
-          fsMap: IF
-        } = ic;
-        ! function(FF, cF, IF, KF) {
-          if (FF.getSourceFile(IF)) return;
-          const sF = KF || "\n";
-          cF.set(IF, sF), FF.createFile(IF, sF)
-        }(FF, IF, Lc, (vF ? Mc.current : Rc.current) || "\n");
-        const uF = cF && Oc(vF ? null !== Fc && void 0 !== Fc ? Fc : "index.ts" : gF),
-          iF = [(0, sF.c)({
+          zX: ss,
+          fsMap: qs
+        } = FM;
+        ! function(ss, Ms, qs, Ps) {
+          if (ss.getSourceFile(qs)) return;
+          const as = Ps || "\n";
+          Ms.set(qs, as), ss.createFile(qs, as)
+        }(ss, qs, HM, (MM ? cM.current : QM.current) || "\n");
+        const bs = Ms && yM(MM ? null !== qM && void 0 !== qM ? qM : "index.ts" : ms),
+          gs = [(0, as.d)({
             jsx: !1,
-            typescript: uF
-          }), AF.f.highest(AF.b.domEventHandlers({
-            keydown: FF => "Escape" === FF.key ? (tc.current(), FF.stopPropagation(), !0) : (FF.stopPropagation(), !1)
-          })), (0, KF.e)({
-            override: [ec(FF, Lc)],
-            addToOptions: [Dc]
-          }), CF.r.fromClass(class {
-            constructor(FF) {
-              this.view = FF, this.timeout = null, this.scheduleParse()
+            typescript: bs
+          }), Ys.f.highest(Ys.e.domEventHandlers({
+            keydown: ss => "Escape" === ss.key ? (UM.current(), ss.stopPropagation(), !0) : (ss.stopPropagation(), !1)
+          })), (0, Ps.e)({
+            override: [SM(ss, HM)],
+            addToOptions: [pM]
+          }), Hs.n.fromClass(class {
+            constructor(ss) {
+              this.view = ss, this.timeout = null, this.scheduleParse()
             }
-            update(FF) {
-              (FF.docChanged || FF.viewportChanged) && this.scheduleParse()
+            update(ss) {
+              (ss.docChanged || ss.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1023,215 +1023,215 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const FF = this.view.viewport.to;
-                (0, yF.sb)(this.view.state, FF) || (0, yF.U)(this.view, FF, lF) || this.scheduleParse()
-              }), HF))
+                const ss = this.view.viewport.to;
+                (0, ls.nb)(this.view.state, ss) || (0, ls.Q)(this.view, ss, As) || this.scheduleParse()
+              }), fs))
             }
-          }), ...WF, AF.b.lineWrapping, AF.l.define({
-            create: mc(FF, nF, Lc),
-            update(cF, IF) {
-              const KF = IF.effects.some((FF => FF.is(jc)));
-              return IF.docChanged || IF.selection || KF ? (fc(FF, Lc, IF.state.doc.toString()), mc(FF, nF, Lc)(IF.state)) : cF
+          }), ...sM, Ys.e.lineWrapping, Ys.k.define({
+            create: hM(ss, hs, HM),
+            update(Ms, qs) {
+              const Ps = qs.effects.some((ss => ss.is(VM)));
+              return qs.docChanged || qs.selection || Ps ? (EM(ss, HM, qs.state.doc.toString()), hM(ss, hs, HM)(qs.state)) : Ms
             },
-            provide: FF => AF.u.computeN([FF], (cF => cF.field(FF)))
-          }), (0, AF.s)(nc(FF, Lc)), (0, JF.g)(Uc(cF, FF, Lc)), AF.o.fromClass(class {
-            constructor(FF) {
-              this.view = FF, this.searchPanel = null
+            provide: ss => Ys.w.computeN([ss], (Ms => Ms.field(ss)))
+          }), (0, Ys.u)(NM(ss, HM)), (0, Ds.f)(CM(Ms, ss, HM)), Ys.o.fromClass(class {
+            constructor(ss) {
+              this.view = ss, this.searchPanel = null
             }
-            update(FF) {
-              const cF = FF.view.dom.querySelector(".cm-search");
-              if (cF !== this.searchPanel) {
-                if (this.searchPanel = cF, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (FF => {
-                  "Escape" === FF.key && (0, BF.d)(this.view), FF.stopPropagation()
+            update(ss) {
+              const Ms = ss.view.dom.querySelector(".cm-search");
+              if (Ms !== this.searchPanel) {
+                if (this.searchPanel = Ms, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (ss => {
+                  "Escape" === ss.key && (0, is.b)(this.view), ss.stopPropagation()
                 }))
               }
             }
           })];
-        Ac && !vF && iF.push(pc(cF ? null !== gF && void 0 !== gF ? gF : tF.j : Jc.d, uc));
-        const bF = Yc.current;
-        if (bF && !vF) {
-          iF.push(... function(FF, cF, IF, KF, sF) {
-            let AF = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const uF = (0, RF.r)(IF),
-              iF = CF.r.fromClass(class {
-                constructor(FF) {
-                  this.view = FF, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = qF.k.subscribe("codeCollab", (FF => {
-                    FF.docKey === uF && FF.type === RF.e.Updates && (FF.updates ? this.applyUpdates(FF.updates) : this.pull())
+        gM && !MM && gs.push(WM(Ms ? null !== ms && void 0 !== ms ? ms : Zs.g : tM.e, vM));
+        const vs = JM.current;
+        if (vs && !MM) {
+          gs.push(... function(ss, Ms, qs, Ps, as) {
+            let Ys = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const bs = (0, Us.y)(qs),
+              gs = Hs.n.fromClass(class {
+                constructor(ss) {
+                  this.view = ss, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = Is.l.subscribe("codeCollab", (ss => {
+                    ss.docKey === bs && ss.type === Us.h.Updates && (ss.updates ? this.applyUpdates(ss.updates) : this.pull())
                   })), this.pull()
                 }
-                applyUpdates(FF) {
-                  const cF = JSON.parse(FF).map((FF => ({
-                    clientID: FF.clientID,
-                    changes: LF.ChangeSet.fromJSON(FF.changes)
+                applyUpdates(ss) {
+                  const Ms = JSON.parse(ss).map((ss => ({
+                    clientID: ss.clientID,
+                    changes: ps.ChangeSet.fromJSON(ss.changes)
                   })));
-                  cF.length > 0 && (this.view.dispatch((0, DF.f)(this.view.state, cF)), sF && sF(this.view.state.doc.toString())), this.clearPushState(), this.push()
+                  Ms.length > 0 && (this.view.dispatch((0, Ss.g)(this.view.state, Ms)), as && as(this.view.state.doc.toString())), this.clearPushState(), this.push()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(FF) {
-                  AF && (FF.docChanged && this.push(), this.sendCursor())
+                update(ss) {
+                  Ys && (ss.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const FF = (0, DF.h)(this.view.state);
-                  if (this.pushing || !FF.length) return;
-                  const cF = Date.now() - this.lastPushTime;
-                  if (cF < XF) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const ss = (0, Ss.j)(this.view.state);
+                  if (this.pushing || !ss.length) return;
+                  const Ms = Date.now() - this.lastPushTime;
+                  if (Ms < Ts) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), XF - cF)));
+                  }), Ts - Ms)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), TF);
-                  const IF = (0, DF.e)(this.view.state),
-                    sF = FF.map((FF => ({
-                      clientID: FF.clientID,
-                      changes: FF.changes.toJSON()
+                  }), xs);
+                  const qs = (0, Ss.f)(this.view.state),
+                    as = ss.map((ss => ({
+                      clientID: ss.clientID,
+                      changes: ss.changes.toJSON()
                     }))),
-                    AF = JSON.stringify(sF);
-                  AF.length <= RF.f ? xF.gameBridge.send("sendCodeCollab", {
-                    rA: RF.d.Push,
-                    GA: uF,
-                    kA: IF,
-                    zA: AF
-                  }) : (0, PF.postJsonWithMetricsCookiesAndJsonResponse)(`${KF.gsUrl}/code/collab-push`, aF.q["collab-push"].toBuffer({
-                    gameNameWithVariation: KF.gameNameWithVariation,
-                    lobbyName: KF.lobbyName,
-                    docKey: uF,
-                    version: IF,
-                    updates: AF
+                    Ys = JSON.stringify(as);
+                  Ys.length <= Us.j ? Ks.gameBridge.send("sendCodeCollab", {
+                    YY: Us.d.Push,
+                    bY: bs,
+                    gY: qs,
+                    zY: Ys
+                  }) : (0, ks.postJsonWithMetricsCookiesAndJsonResponse)(`${Ps.gsUrl}/code/collab-push`, ns.q["collab-push"].toBuffer({
+                    gameNameWithVariation: Ps.gameNameWithVariation,
+                    lobbyName: Ps.lobbyName,
+                    docKey: bs,
+                    version: qs,
+                    updates: Ys
                   }), {
                     retries: 0
-                  }).catch((FF => {
-                    console.error("[CodeCollab] HTTP push failed", FF)
+                  }).catch((ss => {
+                    console.error("[CodeCollab] HTTP push failed", ss)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const FF = (0, DF.e)(this.view.state);
-                  (0, PF.postJsonWithMetricsCookiesAndJsonResponse)(`${KF.gsUrl}/code/collab-pull`, aF.q["collab-pull"].toBuffer({
-                    gameNameWithVariation: KF.gameNameWithVariation,
-                    lobbyName: KF.lobbyName,
-                    docKey: uF,
-                    fromVersion: FF
+                  const ss = (0, Ss.f)(this.view.state);
+                  (0, ks.postJsonWithMetricsCookiesAndJsonResponse)(`${Ps.gsUrl}/code/collab-pull`, ns.q["collab-pull"].toBuffer({
+                    gameNameWithVariation: Ps.gameNameWithVariation,
+                    lobbyName: Ps.lobbyName,
+                    docKey: bs,
+                    fromVersion: ss
                   }), {
                     retries: 1
-                  }).then((FF => {
-                    this.destroyed || (FF.fullDoc ? qF.k.YG("codeCollabRejoin", {
-                      docKey: uF,
-                      doc: FF.fullDoc,
-                      version: FF.version
-                    }) : this.applyUpdates(FF.updates))
-                  })).catch((FF => {
-                    console.error("[CodeCollab] Pull failed", FF)
+                  }).then((ss => {
+                    this.destroyed || (ss.fullDoc ? Is.l.ez("codeCollabRejoin", {
+                      docKey: bs,
+                      doc: ss.fullDoc,
+                      version: ss.version
+                    }) : this.applyUpdates(ss.updates))
+                  })).catch((ss => {
+                    console.error("[CodeCollab] Pull failed", ss)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const FF = Date.now();
-                  if (FF - this.lastCursorSent < dF) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const ss = Date.now();
+                  if (ss - this.lastCursorSent < Ls) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), dF)));
-                  this.lastCursorSent = FF;
-                  const cF = this.view.state.selection.main;
-                  xF.gameBridge.send("sendCodeCollab", {
-                    rA: RF.d.Cursor,
-                    GA: uF,
-                    VA: cF.anchor,
-                    tA: cF.head
+                  }), Ls)));
+                  this.lastCursorSent = ss;
+                  const Ms = this.view.state.selection.main;
+                  Ks.gameBridge.send("sendCodeCollab", {
+                    YY: Us.d.Cursor,
+                    bY: bs,
+                    BY: Ms.anchor,
+                    OY: Ms.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, qF.k.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, Is.l.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, DF.c)({
-              startVersion: FF,
-              clientID: cF
-            }), iF]
-          }(oc, rc, bF.docKey, bF.httpConfig, (FF => {
-            var cF;
-            null === (cF = kc.current) || void 0 === cF || cF.call(kc, FF)
-          }), kF));
-          const FF = function(FF, cF) {
-            const IF = (0, RF.r)(FF);
+            return [(0, Ss.d)({
+              startVersion: ss,
+              clientID: Ms
+            }), gs]
+          }(XM, dM, vs.docKey, vs.httpConfig, (ss => {
+            var Ms;
+            null === (Ms = BM.current) || void 0 === Ms || Ms.call(BM, ss)
+          }), ds));
+          const ss = function(ss, Ms) {
+            const qs = (0, Us.y)(ss);
             return {
-              extensions: [jF],
-              connect(FF) {
-                if (cF) {
-                  const IF = cF.map((FF => UF.of({
-                    playerId: FF.playerId,
-                    playerName: FF.playerName,
-                    colour: FF.colour,
-                    anchor: FF.anchor,
-                    head: FF.head,
+              extensions: [us],
+              connect(ss) {
+                if (Ms) {
+                  const qs = Ms.map((ss => ys.of({
+                    playerId: ss.playerId,
+                    playerName: ss.playerName,
+                    colour: ss.colour,
+                    anchor: ss.anchor,
+                    head: ss.head,
                     lastMoved: Date.now()
                   })));
-                  IF.length > 0 && FF.dispatch({
-                    effects: IF
+                  qs.length > 0 && ss.dispatch({
+                    effects: qs
                   })
                 }
-                const KF = qF.k.subscribe("codeCollab", (cF => {
-                    if (cF.docKey === IF)
-                      if (cF.type === RF.e.RemoteCursor) FF.dispatch({
-                        effects: UF.of({
-                          playerId: cF.playerId,
-                          playerName: cF.playerName,
-                          colour: cF.colour,
-                          anchor: cF.anchor,
-                          head: cF.head,
+                const Ps = Is.l.subscribe("codeCollab", (Ms => {
+                    if (Ms.docKey === qs)
+                      if (Ms.type === Us.h.RemoteCursor) ss.dispatch({
+                        effects: ys.of({
+                          playerId: Ms.playerId,
+                          playerName: Ms.playerName,
+                          colour: Ms.colour,
+                          anchor: Ms.anchor,
+                          head: Ms.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (cF.type === RF.e.Presence) {
-                      const IF = JSON.parse(cF.peers),
-                        KF = new Set(IF.map((FF => FF.playerId))),
-                        sF = FF.state.field(jF),
-                        AF = [];
-                      for (const [FF] of sF.cursors) KF.has(FF) || AF.push(hF.of(FF));
-                      AF.length > 0 && FF.dispatch({
-                        effects: AF
+                      else if (Ms.type === Us.h.Presence) {
+                      const qs = JSON.parse(Ms.peers),
+                        Ps = new Set(qs.map((ss => ss.playerId))),
+                        as = ss.state.field(us),
+                        Ys = [];
+                      for (const [ss] of as.cursors) Ps.has(ss) || Ys.push(Cs.of(ss));
+                      Ys.length > 0 && ss.dispatch({
+                        effects: Ys
                       })
                     }
                   })),
-                  sF = setInterval((() => {
-                    FF.dom.isConnected ? FF.dispatch({
-                      effects: mF.of(Date.now())
-                    }) : clearInterval(sF)
-                  }), OF);
+                  as = setInterval((() => {
+                    ss.dom.isConnected ? ss.dispatch({
+                      effects: es.of(Date.now())
+                    }) : clearInterval(as)
+                  }), Rs);
                 return () => {
-                  qF.k.unsubscribe(KF), clearInterval(sF)
+                  Is.l.unsubscribe(Ps), clearInterval(as)
                 }
               }
             }
-          }(bF.docKey, bF.existingCursors);
-          iF.push(...FF.extensions), Vc.current = FF.connect
-        } else Vc.current = null;
-        return iF
-      }), [cF, ic, nF, oc, rc, Lc, gF, vF, Fc, kF, Ac, uc]);
-      if (!ic || !NF && !vF) return (0, Cc.jsx)("div", {
+          }(vs.docKey, vs.existingCursors);
+          gs.push(...ss.extensions), ZM.current = ss.connect
+        } else ZM.current = null;
+        return gs
+      }), [Ms, FM, hs, XM, dM, HM, ms, MM, qM, ds, gM, vM]);
+      if (!FM || !Vs && !MM) return (0, KM.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, Cc.jsx)(SF.b, {})
+        children: (0, KM.jsx)(ts.c, {})
       });
-      const Pc = vF ? `plugin-${vF}-${null!==Fc&&void 0!==Fc?Fc:"index.ts"}` : NF ? `collab-${NF.clientID}` : `local-${cF}`;
-      return (0, Cc.jsx)(AF.q, {
-        value: vF ? null !== Ic && void 0 !== Ic ? Ic : "" : IF,
-        onChange: iF,
-        extensions: qc,
+      const xM = MM ? `plugin-${MM}-${null!==qM&&void 0!==qM?qM:"index.ts"}` : Vs ? `collab-${Vs.clientID}` : `local-${Ms}`;
+      return (0, KM.jsx)(Ys.s, {
+        value: MM ? null !== aM && void 0 !== aM ? aM : "" : qs,
+        onChange: gs,
+        extensions: kM,
         className: "CodeEditorContent",
-        theme: ZF ? Bc : "dark",
-        editable: kF && !vF,
-        basicSetup: Nc,
-        onCreateEditor: FF => {
-          var cF;
-          Qc.current = FF, zc.current = null !== (cF = null === NF || void 0 === NF ? void 0 : NF.clientID) && void 0 !== cF ? cF : null, ac(FF), Sc.current && Sc.current(), Vc.current && (Sc.current = Vc.current(FF))
+        theme: Ns ? DM : "dark",
+        editable: ds && !MM,
+        basicSetup: wM,
+        onCreateEditor: ss => {
+          var Ms;
+          OM.current = ss, iM.current = null !== (Ms = null === Vs || void 0 === Vs ? void 0 : Vs.clientID) && void 0 !== Ms ? Ms : null, IM(ss), GM.current && GM.current(), ZM.current && (GM.current = ZM.current(ss))
         }
-      }, Pc)
+      }, xM)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

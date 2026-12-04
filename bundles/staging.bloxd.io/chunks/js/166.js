@@ -1,22 +1,22 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  8504: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      BloxdDiscordActivitySdk: () => fF
+  8422: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      BloxdDiscordActivitySdk: () => Ws
     });
-    var KF = IF(8506),
-      sF = IF(435),
-      AF = IF(741),
-      uF = IF(2029),
-      iF = IF(1582),
-      bF = IF(26),
-      oF = IF(1407),
-      rF = IF(144),
-      GF = IF(1393),
-      kF = IF(1442),
-      QF = IF(3671);
-    const YF = {
+    var Ps = qs(8424),
+      as = qs(429),
+      Ys = qs(766),
+      bs = qs(2114),
+      gs = qs(1654),
+      vs = qs(25),
+      Fs = qs(1484),
+      zs = qs(107),
+      Xs = qs(1467),
+      ds = qs(1511),
+      os = qs(3721);
+    const Bs = {
         Minigames: "Playing",
         Puzzle: "Solving",
         Escape: "Escaping",
@@ -48,299 +48,299 @@ export const modules = {
         Adventure: "Adventuring",
         Other: "Being mischievous"
       },
-      zF = {
+      Os = {
         goalRush: "Playing",
         heroesvbrainrots: "Battling",
         hideseek: "Playing",
         bingo: "Playing"
       };
-    async function BF() {
-      const FF = (0, iF.e)(),
+    async function is() {
+      const ss = (0, gs.e)(),
         {
-          verb: cF,
-          title: IF
-        } = await async function(FF) {
-          var cF;
-          const IF = "Playing";
-          if ((0, AF.y)(FF)) return {
-            verb: IF,
+          verb: Ms,
+          title: qs
+        } = await async function(ss) {
+          var Ms;
+          const qs = "Playing";
+          if ((0, Ys.F)(ss)) return {
+            verb: qs,
             title: "Bloxd"
           };
-          const KF = (0, rF.i)(FF);
-          var sF;
-          if (null !== KF) return {
-            verb: null !== (sF = zF[FF]) && void 0 !== sF ? sF : YF[KF.type],
-            title: await (0, GF.B)(kF.d.ENGLISH, KF.title)
+          const Ps = (0, zs.m)(ss);
+          var as;
+          if (null !== Ps) return {
+            verb: null !== (as = Os[ss]) && void 0 !== as ? as : Bs[Ps.type],
+            title: await (0, Xs.F)(ds.b.ENGLISH, Ps.title)
           };
-          const uF = await (0, QF.e)(FF);
+          const bs = await (0, os.e)(ss);
           return {
-            verb: null !== (cF = uF && YF[uF.gameCategory]) && void 0 !== cF ? cF : IF,
-            title: (null === uF || void 0 === uF ? void 0 : uF.name) || "a Custom World"
+            verb: null !== (Ms = bs && Bs[bs.gameCategory]) && void 0 !== Ms ? Ms : qs,
+            title: (null === bs || void 0 === bs ? void 0 : bs.name) || "a Custom World"
           }
-        }(FF.requestedGameNameWithVariation);
-      if ((0, iF.h)(FF)) return {
-        primary: `${cF} in a Discord World`
+        }(ss.requestedGameNameWithVariation);
+      if ((0, gs.j)(ss)) return {
+        primary: `${Ms} in a Discord World`
       };
-      const KF = `${cF} in ${IF}`;
-      return (0, AF.y)(FF.lobbyName) ? {
-        primary: KF
+      const Ps = `${Ms} in ${qs}`;
+      return (0, Ys.F)(ss.lobbyName) ? {
+        primary: Ps
       } : {
-        primary: KF,
-        secondary: `Lobby ${FF.lobbyName}`
+        primary: Ps,
+        secondary: `Lobby ${ss.lobbyName}`
       }
     }
-    var JF = IF(267);
-    class SF {
-      constructor(FF, cF, IF) {
-        this.fetchCount = FF, this.subscribeToCount = cF, this.onChange = IF, this.count = null
+    var Ds = qs(239);
+    class ts {
+      constructor(ss, Ms, qs) {
+        this.fetchCount = ss, this.subscribeToCount = Ms, this.onChange = qs, this.count = null
       }
       async start() {
-        this.subscribeToCount((FF => {
-          this.set(FF)
-        })).catch((FF => {
-          console.error("Failed to follow the Discord Activity's participants:", FF)
+        this.subscribeToCount((ss => {
+          this.set(ss)
+        })).catch((ss => {
+          console.error("Failed to follow the Discord Activity's participants:", ss)
         }));
         try {
-          const FF = await this.fetchCount();
-          null === this.count && (this.count = FF)
-        } catch (FF) {
-          console.error("Failed to get the Discord Activity's participants:", FF)
+          const ss = await this.fetchCount();
+          null === this.count && (this.count = ss)
+        } catch (ss) {
+          console.error("Failed to get the Discord Activity's participants:", ss)
         }
       }
       getCount() {
         return this.count
       }
-      set(FF) {
-        FF !== this.count && (this.count = FF, this.onChange())
+      set(ss) {
+        ss !== this.count && (this.count = ss, this.onChange())
       }
     }
-    var VF = IF(2164);
-    async function tF(FF, cF) {
+    var Gs = qs(2262);
+    async function Zs(ss, Ms) {
       try {
-        return await cF
-      } catch (IF) {
-        if ("object" === typeof IF && null !== IF && "message" in IF && "string" === typeof IF.message) throw new VF.d(FF, "code" in IF && "number" === typeof IF.code ? IF.code : null, IF.message);
-        throw new VF.d(FF, null, String(IF))
+        return await Ms
+      } catch (qs) {
+        if ("object" === typeof qs && null !== qs && "message" in qs && "string" === typeof qs.message) throw new Gs.c(ss, "code" in qs && "number" === typeof qs.code ? qs.code : null, qs.message);
+        throw new Gs.c(ss, null, String(qs))
       }
     }
-    var RF = function(FF) {
-        return FF.APPLICATION_COMMANDS = "applications.commands", FF.IDENTIFY = "identify", FF.GUILDS = "guilds", FF.READ_DM_CHANNELS = "dm_channels.read", FF.WRITE_ACTIVITIES = "rpc.activities.write", FF
-      }(RF || {}),
-      pF = function(FF) {
-        return FF[FF.PLAYING = 0] = "PLAYING", FF
-      }(pF || {});
-    class fF {
-      constructor(FF) {
-        this.discordSdk = FF, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0, this.authenticated = !1, this.presence = null, this.participants = new SF((async () => {
+    var Us = function(ss) {
+        return ss.APPLICATION_COMMANDS = "applications.commands", ss.IDENTIFY = "identify", ss.GUILDS = "guilds", ss.READ_DM_CHANNELS = "dm_channels.read", ss.WRITE_ACTIVITIES = "rpc.activities.write", ss
+      }(Us || {}),
+      Qs = function(ss) {
+        return ss[ss.PLAYING = 0] = "PLAYING", ss
+      }(Qs || {});
+    class Ws {
+      constructor(ss) {
+        this.discordSdk = ss, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0, this.authenticated = !1, this.presence = null, this.participants = new ts((async () => {
           const {
-            participants: FF
-          } = await tF("getActivityInstanceConnectedParticipants", this.discordSdk.commands.getActivityInstanceConnectedParticipants());
-          return FF.length
-        }), (FF => tF("subscribe", this.discordSdk.subscribe("ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE", (cF => {
+            participants: ss
+          } = await Zs("getActivityInstanceConnectedParticipants", this.discordSdk.commands.getActivityInstanceConnectedParticipants());
+          return ss.length
+        }), (ss => Zs("subscribe", this.discordSdk.subscribe("ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE", (Ms => {
           let {
-            participants: IF
-          } = cF;
-          FF(IF.length)
+            participants: qs
+          } = Ms;
+          ss(qs.length)
         })))), (() => {
           null !== this.presence && null !== this.presence.partyCap && this.sendPresence()
         }))
       }
       static async setup() {
-        console.log("Setting up Discord SDK with client id", oF.c.discordClientID);
-        const FF = new KF.b(oF.c.discordClientID, {
+        console.log("Setting up Discord SDK with client id", Fs.b.discordClientID);
+        const ss = new Ps.b(Fs.b.discordClientID, {
           disableConsoleLogOverride: !0
         });
-        let cF = !1;
+        let Ms = !1;
         setTimeout((() => {
-          cF || (console.warn("Discord SDK took too long to initialize"), (0, uF.reloadBloxd)())
-        }), 15e3), await FF.ready(), cF = !0;
-        const IF = new fF(FF);
-        return IF.isMobilePlatform() ? (IF.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
-          IF.applyDiscordSafeAreaNotch()
-        }))) : await IF.encourageHardwareAcceleration(), IF
+          Ms || (console.warn("Discord SDK took too long to initialize"), (0, bs.reloadBloxd)())
+        }), 15e3), await ss.ready(), Ms = !0;
+        const qs = new Ws(ss);
+        return qs.isMobilePlatform() ? (qs.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
+          qs.applyDiscordSafeAreaNotch()
+        }))) : await qs.encourageHardwareAcceleration(), qs
       }
       async encourageHardwareAcceleration() {
         try {
           const {
-            enabled: FF
-          } = await tF("encourageHardwareAcceleration", this.discordSdk.commands.encourageHardwareAcceleration());
-          FF || console.warn("Hardware acceleration not enabled in the Discord client")
-        } catch (FF) {
-          console.error("Failed to encourage hardware acceleration in the Discord client", FF)
+            enabled: ss
+          } = await Zs("encourageHardwareAcceleration", this.discordSdk.commands.encourageHardwareAcceleration());
+          ss || console.warn("Hardware acceleration not enabled in the Discord client")
+        } catch (ss) {
+          console.error("Failed to encourage hardware acceleration in the Discord client", ss)
         }
       }
-      async updateActivityDescription(FF) {
-        const cF = ++this.activityUpdateId,
+      async updateActivityDescription(ss) {
+        const Ms = ++this.activityUpdateId,
           {
-            primary: IF,
-            secondary: KF
-          } = "homePage" === FF ? {
+            primary: qs,
+            secondary: Ps
+          } = "homePage" === ss ? {
             primary: "Chilling in the Main Menu",
             secondary: void 0
-          } : await BF();
-        var sF, AF;
-        cF === this.activityUpdateId && (this.presence = {
-          details: IF,
-          state: KF,
-          partyCap: (sF = "homePage" === FF, AF = (0, iF.h)((0, iF.e)()), sF || AF ? JF.c : null)
+          } : await is();
+        var as, Ys;
+        Ms === this.activityUpdateId && (this.presence = {
+          details: qs,
+          state: Ps,
+          partyCap: (as = "homePage" === ss, Ys = (0, gs.j)((0, gs.e)()), as || Ys ? Ds.d : null)
         }, await this.sendPresence())
       }
       async sendPresence() {
         if (!this.authenticated || null === this.presence) return;
         const {
-          details: FF,
-          state: cF,
-          partyCap: IF
-        } = this.presence, KF = (sF = this.participants.getCount(), AF = IF, null === sF || null === AF ? null : [Math.min(sF, AF), AF]);
-        var sF, AF;
-        await tF("setActivity", this.discordSdk.commands.setActivity({
+          details: ss,
+          state: Ms,
+          partyCap: qs
+        } = this.presence, Ps = (as = this.participants.getCount(), Ys = qs, null === as || null === Ys ? null : [Math.min(as, Ys), Ys]);
+        var as, Ys;
+        await Zs("setActivity", this.discordSdk.commands.setActivity({
           activity: {
-            type: pF.PLAYING,
-            details: FF,
-            state: cF,
+            type: Qs.PLAYING,
+            details: ss,
+            state: Ms,
             assets: {
               large_image: "icon",
-              large_text: FF
+              large_text: ss
             },
             timestamps: {
               start: this.startTime
             },
-            party: null === KF ? void 0 : {
-              size: KF
+            party: null === Ps ? void 0 : {
+              size: Ps
             }
           }
-        })).catch((cF => {
-          console.error(`Failed to update Discord activity rich presence with description="${FF}":`, cF)
+        })).catch((Ms => {
+          console.error(`Failed to update Discord activity rich presence with description="${ss}":`, Ms)
         }))
       }
-      async invite(FF, cF) {
+      async invite(ss, Ms) {
         try {
-          return await tF("openInviteDialog", this.discordSdk.commands.openInviteDialog()), "dialog"
-        } catch (KF) {
-          console.log("Discord's invite dialog didn't open, so sharing a link instead:", KF)
+          return await Zs("openInviteDialog", this.discordSdk.commands.openInviteDialog()), "dialog"
+        } catch (Ps) {
+          console.log("Discord's invite dialog didn't open, so sharing a link instead:", Ps)
         }
         const {
-          success: IF
-        } = await tF("shareLink", this.discordSdk.commands.shareLink({
-          message: cF,
-          custom_id: null !== FF && void 0 !== FF ? FF : void 0
+          success: qs
+        } = await Zs("shareLink", this.discordSdk.commands.shareLink({
+          message: Ms,
+          custom_id: null !== ss && void 0 !== ss ? ss : void 0
         }));
-        return IF ? "share_link" : "share_link_closed"
+        return qs ? "share_link" : "share_link_closed"
       }
       getLaunchCustomId() {
         return this.discordSdk.customId
       }
       getCurrentChannelType() {
         const {
-          channelId: FF,
-          guildId: cF
+          channelId: ss,
+          guildId: Ms
         } = this.getCurrentChannelAndGuild();
-        return null !== cF ? sF.b.GUILD : null !== FF ? sF.b.DM : null
+        return null !== Ms ? as.e.GUILD : null !== ss ? as.e.DM : null
       }
       getRequiredScopeForCurrentChannel() {
-        const FF = this.getCurrentChannelType(),
-          cF = [RF.APPLICATION_COMMANDS, RF.IDENTIFY, RF.GUILDS, RF.WRITE_ACTIVITIES];
-        switch (FF) {
-          case sF.b.DM:
-          case sF.b.GUILD:
-            return [...cF];
+        const ss = this.getCurrentChannelType(),
+          Ms = [Us.APPLICATION_COMMANDS, Us.IDENTIFY, Us.GUILDS, Us.WRITE_ACTIVITIES];
+        switch (ss) {
+          case as.e.DM:
+          case as.e.GUILD:
+            return [...Ms];
           default:
-            throw new Error(`Unknown Discord channel type: ${FF}`)
+            throw new Error(`Unknown Discord channel type: ${ss}`)
         }
       }
       getCurrentChannelAndGuild() {
         const {
-          channelId: FF,
-          guildId: cF
+          channelId: ss,
+          guildId: Ms
         } = this.discordSdk;
         return {
-          channelId: null !== FF && void 0 !== FF ? FF : null,
-          guildId: null !== cF && void 0 !== cF ? cF : null
+          channelId: null !== ss && void 0 !== ss ? ss : null,
+          guildId: null !== Ms && void 0 !== Ms ? Ms : null
         }
       }
       async askDiscordUserForAuthorization() {
-        const FF = this.getRequiredScopeForCurrentChannel(),
+        const ss = this.getRequiredScopeForCurrentChannel(),
           {
-            code: cF
-          } = await tF("authorize", this.discordSdk.commands.authorize({
-            client_id: oF.c.discordClientID,
+            code: Ms
+          } = await Zs("authorize", this.discordSdk.commands.authorize({
+            client_id: Fs.b.discordClientID,
             response_type: "code",
             state: "",
             prompt: "none",
-            scope: FF
+            scope: ss
           }));
-        return cF
+        return Ms
       }
       getCachedAccessToken() {
         return this.cachedAccessToken
       }
-      setCachedAccessToken(FF) {
-        this.cachedAccessToken = FF
+      setCachedAccessToken(ss) {
+        this.cachedAccessToken = ss
       }
-      registerGuild(FF, cF) {
-        this.guildNameCache[FF] = cF
+      registerGuild(ss, Ms) {
+        this.guildNameCache[ss] = Ms
       }
-      async authenticate(FF) {
-        await tF("authenticate", this.discordSdk.commands.authenticate({
-          access_token: FF
+      async authenticate(ss) {
+        await Zs("authenticate", this.discordSdk.commands.authenticate({
+          access_token: ss
         })), this.authenticated || (this.authenticated = !0, this.participants.start().then((() => this.sendPresence())))
       }
       async getUserLocale() {
         try {
           const {
-            locale: FF
-          } = await tF("userSettingsGetLocale", this.discordSdk.commands.userSettingsGetLocale());
-          return FF
-        } catch (FF) {
-          return console.error("Failed to get user locale from Discord:", FF), null
+            locale: ss
+          } = await Zs("userSettingsGetLocale", this.discordSdk.commands.userSettingsGetLocale());
+          return ss
+        } catch (ss) {
+          return console.error("Failed to get user locale from Discord:", ss), null
         }
       }
-      async getChannelName(FF) {
-        return tF("getChannel", this.discordSdk.commands.getChannel({
-          channel_id: FF
-        })).then((FF => FF.name)).catch((() => "Your Current Discord Chat"))
+      async getChannelName(ss) {
+        return Zs("getChannel", this.discordSdk.commands.getChannel({
+          channel_id: ss
+        })).then((ss => ss.name)).catch((() => "Your Current Discord Chat"))
       }
-      async getDiscordContextFromChannelId(FF) {
-        const cF = await this.getChannelName(FF);
-        return sF.g.from({
-          type: sF.b.DM,
-          channelId: FF,
-          channelName: cF
+      async getDiscordContextFromChannelId(ss) {
+        const Ms = await this.getChannelName(ss);
+        return as.j.from({
+          type: as.e.DM,
+          channelId: ss,
+          channelName: Ms
         })
       }
-      getDiscordContextFromGuildId(FF) {
-        const cF = this.guildNameCache[FF];
-        return (0, AF.y)(cF) ? null : sF.d.from({
-          type: sF.b.GUILD,
-          guildId: FF,
-          guildName: cF
+      getDiscordContextFromGuildId(ss) {
+        const Ms = this.guildNameCache[ss];
+        return (0, Ys.F)(Ms) ? null : as.i.from({
+          type: as.e.GUILD,
+          guildId: ss,
+          guildName: Ms
         })
       }
       async getCurrentDiscordContext() {
         const {
-          channelId: FF,
-          guildId: cF
+          channelId: ss,
+          guildId: Ms
         } = this.getCurrentChannelAndGuild();
-        return null !== cF ? this.getDiscordContextFromGuildId(cF) : null !== FF ? this.getDiscordContextFromChannelId(FF) : null
+        return null !== Ms ? this.getDiscordContextFromGuildId(Ms) : null !== ss ? this.getDiscordContextFromChannelId(ss) : null
       }
-      exit(FF) {
-        console.log("Exiting Discord Activity:", FF), this.discordSdk.close(KF.d.CLOSE_NORMAL, FF)
+      exit(ss) {
+        console.log("Exiting Discord Activity:", ss), this.discordSdk.close(Ps.d.CLOSE_NORMAL, ss)
       }
       isMobilePlatform() {
-        return this.discordSdk.platform === KF.c.MOBILE
+        return this.discordSdk.platform === Ps.c.MOBILE
       }
       applyDiscordSafeAreaNotch() {
-        const FF = getComputedStyle(document.documentElement),
-          cF = (cF, IF) => {
-            const KF = parseFloat(FF.getPropertyValue(`--discord-safe-area-inset-${cF}`));
-            return isNaN(KF) || 0 === IF ? 0 : KF / IF * 100
+        const ss = getComputedStyle(document.documentElement),
+          Ms = (Ms, qs) => {
+            const Ps = parseFloat(ss.getPropertyValue(`--discord-safe-area-inset-${Ms}`));
+            return isNaN(Ps) || 0 === qs ? 0 : Ps / qs * 100
           };
-        bF.c.set({
+        vs.d.set({
           notchSize: {
-            top: cF("top", window.innerHeight),
-            right: Math.max(cF("right", window.innerWidth), 7),
+            top: Ms("top", window.innerHeight),
+            right: Math.max(Ms("right", window.innerWidth), 7),
             bottom: 0,
-            left: cF("left", window.innerWidth)
+            left: Ms("left", window.innerWidth)
           }
         })
       }
@@ -348,4 +348,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

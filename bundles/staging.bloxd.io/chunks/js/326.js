@@ -1,42 +1,42 @@
 export const id = 326;
 export const ids = [326];
 export const modules = {
-  43939: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      default: () => yI
+  44020: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      default: () => Aq
     });
-    var KF = IF(83),
-      sF = IF(1294),
-      AF = IF.n(sF);
-    const uF = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"],
-      iF = 3e3;
+    var Ps = qs(60),
+      as = qs(1345),
+      Ys = qs.n(as);
+    const bs = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"],
+      gs = 3e3;
 
-    function bF(FF) {
-      return FF.down && FF.inPlay && !FF.bound
+    function vs(ss) {
+      return ss.down && ss.inPlay && !ss.bound
     }
 
-    function oF(FF, cF) {
-      let IF = 0,
-        KF = FF.length;
-      for (; IF < KF;) {
-        const sF = IF + KF >> 1;
-        FF[sF].atMs <= cF ? IF = sF + 1 : KF = sF
+    function Fs(ss, Ms) {
+      let qs = 0,
+        Ps = ss.length;
+      for (; qs < Ps;) {
+        const as = qs + Ps >> 1;
+        ss[as].atMs <= Ms ? qs = as + 1 : Ps = as
       }
-      return IF - 1
+      return qs - 1
     }
 
-    function rF(FF) {
+    function zs(ss) {
       let {
-        code: cF,
-        unbound: IF
-      } = FF;
-      return `${cF}:${IF}`
+        code: Ms,
+        unbound: qs
+      } = ss;
+      return `${Ms}:${qs}`
     }
 
-    function GF(FF, cF) {
-      return cF[1] - FF[1] || (FF[0] < cF[0] ? -1 : 1)
+    function Xs(ss, Ms) {
+      return Ms[1] - ss[1] || (ss[0] < Ms[0] ? -1 : 1)
     }
-    const kF = {
+    const ds = {
       Mouse1: "Left click",
       Mouse2: "Middle click",
       Mouse3: "Right click",
@@ -71,370 +71,370 @@ export const modules = {
       Unidentified: "Another key"
     };
 
-    function QF(FF) {
-      var cF;
-      const IF = kF[FF];
-      if (void 0 !== IF) return IF;
-      const KF = null !== (cF = /^(?:Key|Digit)(.)$/.exec(FF)) && void 0 !== cF ? cF : /^Numpad(.+)$/.exec(FF);
-      return null !== KF ? FF.startsWith("Numpad") ? `Num ${KF[1]}` : KF[1] : FF
+    function os(ss) {
+      var Ms;
+      const qs = ds[ss];
+      if (void 0 !== qs) return qs;
+      const Ps = null !== (Ms = /^(?:Key|Digit)(.)$/.exec(ss)) && void 0 !== Ms ? Ms : /^Numpad(.+)$/.exec(ss);
+      return null !== Ps ? ss.startsWith("Numpad") ? `Num ${Ps[1]}` : Ps[1] : ss
     }
-    const YF = 250,
-      zF = 60;
-    var BF = IF(1490);
-    const JF = 6;
+    const Bs = 250,
+      Os = 60;
+    var is = qs(1552);
+    const Ds = 6;
 
-    function SF(FF) {
-      const cF = Math.max(0, Math.floor(FF / 1e3)),
-        IF = Math.floor(cF / 3600),
-        KF = Math.floor(cF % 3600 / 60),
-        sF = String(cF % 60).padStart(2, "0");
-      return IF > 0 ? `${IF}:${String(KF).padStart(2,"0")}:${sF}` : `${KF}:${sF}`
-    }
-
-    function VF(FF, cF) {
-      return getComputedStyle(FF).getPropertyValue(cF).trim()
+    function ts(ss) {
+      const Ms = Math.max(0, Math.floor(ss / 1e3)),
+        qs = Math.floor(Ms / 3600),
+        Ps = Math.floor(Ms % 3600 / 60),
+        as = String(Ms % 60).padStart(2, "0");
+      return qs > 0 ? `${qs}:${String(Ps).padStart(2,"0")}:${as}` : `${Ps}:${as}`
     }
 
-    function tF(FF, cF) {
-      switch (FF.kind) {
+    function Gs(ss, Ms) {
+      return getComputedStyle(ss).getPropertyValue(Ms).trim()
+    }
+
+    function Zs(ss, Ms) {
+      switch (ss.kind) {
         case "note":
-          return FF.label;
+          return ss.label;
         case "hidden":
-          return cF.tabHidden;
+          return Ms.tabHidden;
         default:
-          return cF[FF.kind]
+          return Ms[ss.kind]
       }
     }
 
-    function RF(FF) {
+    function Us(ss) {
       let {
-        draw: cF,
-        className: IF
-      } = FF;
-      const sF = (0, KF.useRef)(null);
-      return (0, KF.useEffect)((() => {
-        const FF = sF.current,
-          IF = FF.getContext("2d");
-        if (null === cF || null === IF) return;
+        draw: Ms,
+        className: qs
+      } = ss;
+      const as = (0, Ps.useRef)(null);
+      return (0, Ps.useEffect)((() => {
+        const ss = as.current,
+          qs = ss.getContext("2d");
+        if (null === Ms || null === qs) return;
         const {
-          clientWidth: KF,
-          clientHeight: AF
-        } = FF, uF = window.devicePixelRatio;
-        FF.width = Math.round(KF * uF), FF.height = Math.round(AF * uF), IF.setTransform(uF, 0, 0, uF, 0, 0), cF(IF, KF, AF, FF)
-      }), [cF]), (0, BF.jsx)("canvas", {
-        ref: sF,
-        className: IF
+          clientWidth: Ps,
+          clientHeight: Ys
+        } = ss, bs = window.devicePixelRatio;
+        ss.width = Math.round(Ps * bs), ss.height = Math.round(Ys * bs), qs.setTransform(bs, 0, 0, bs, 0, 0), Ms(qs, Ps, Ys, ss)
+      }), [Ms]), (0, is.jsx)("canvas", {
+        ref: as,
+        className: qs
       })
     }
 
-    function pF(FF) {
+    function Qs(ss) {
       let {
-        controller: cF,
-        frames: IF,
-        input: sF,
-        markers: AF,
-        inactiveRanges: uF,
-        videoGaps: oF,
-        labels: rF
-      } = FF;
+        controller: Ms,
+        frames: qs,
+        input: as,
+        markers: Ys,
+        inactiveRanges: bs,
+        videoGaps: Fs,
+        labels: zs
+      } = ss;
       const {
-        timeline: kF
-      } = cF, pF = (0, KF.useRef)(null), [fF, MF] = (0, KF.useState)(0), [eF, DF] = (0, KF.useState)(null), LF = (0, KF.useRef)(null), CF = Math.max(1, kF.durationMs);
-      ! function(FF, cF, IF) {
-        (0, KF.useEffect)((() => {
-          let KF = 0,
-            sF = NaN;
-          const AF = () => {
-            var uF;
-            KF = requestAnimationFrame(AF);
-            const iF = (null !== (uF = cF.current) && void 0 !== uF ? uF : FF.getPositionMs()) / Math.max(1, FF.timeline.durationMs) * 100;
-            iF !== sF && (sF = iF, IF.current.style.setProperty("--brv-position", `${iF}%`))
+        timeline: ds
+      } = Ms, Qs = (0, Ps.useRef)(null), [Ws, Es] = (0, Ps.useState)(0), [cs, Ss] = (0, Ps.useState)(null), ps = (0, Ps.useRef)(null), Hs = Math.max(1, ds.durationMs);
+      ! function(ss, Ms, qs) {
+        (0, Ps.useEffect)((() => {
+          let Ps = 0,
+            as = NaN;
+          const Ys = () => {
+            var bs;
+            Ps = requestAnimationFrame(Ys);
+            const gs = (null !== (bs = Ms.current) && void 0 !== bs ? bs : ss.getPositionMs()) / Math.max(1, ss.timeline.durationMs) * 100;
+            gs !== as && (as = gs, qs.current.style.setProperty("--brv-position", `${gs}%`))
           };
-          return AF(), () => {
-            cancelAnimationFrame(KF)
+          return Ys(), () => {
+            cancelAnimationFrame(Ps)
           }
-        }), [FF])
-      }(cF, LF, pF), (0, KF.useEffect)((() => {
-        const FF = pF.current,
-          cF = new ResizeObserver((() => {
-            MF(FF.clientWidth)
+        }), [ss])
+      }(Ms, ps, Qs), (0, Ps.useEffect)((() => {
+        const ss = Qs.current,
+          Ms = new ResizeObserver((() => {
+            Es(ss.clientWidth)
           }));
-        return cF.observe(FF), () => {
-          cF.disconnect()
+        return Ms.observe(ss), () => {
+          Ms.disconnect()
         }
       }), []);
-      const xF = (0, KF.useMemo)((() => 0 === fF ? null : function(FF, cF, IF) {
-          const KF = Math.max(1, Math.min(IF, Math.floor(cF.durationMs / YF))),
-            sF = cF.durationMs / KF,
-            AF = new Array(KF).fill(0);
-          for (const uF of FF) cF.contains(uF.atMs) && AF[Math.min(KF - 1, Math.floor(cF.toPosition(uF.atMs) / sF))]++;
+      const Ks = (0, Ps.useMemo)((() => 0 === Ws ? null : function(ss, Ms, qs) {
+          const Ps = Math.max(1, Math.min(qs, Math.floor(Ms.durationMs / Bs))),
+            as = Ms.durationMs / Ps,
+            Ys = new Array(Ps).fill(0);
+          for (const bs of ss) Ms.contains(bs.atMs) && Ys[Math.min(Ps - 1, Math.floor(Ms.toPosition(bs.atMs) / as))]++;
           return {
-            bucketMs: sF,
-            fps: AF.map((FF => 0 === FF ? null : 1e3 * FF / sF))
+            bucketMs: as,
+            fps: Ys.map((ss => 0 === ss ? null : 1e3 * ss / as))
           }
-        }(IF, kF, Math.round(fF))), [IF, kF, fF]),
-        aF = cF.lowFps,
-        qF = (0, KF.useMemo)((() => null === xF ? null : (FF, cF, IF, KF) => {
-          ! function(FF, cF, IF, KF, sF, AF) {
-            FF.clearRect(0, 0, IF, KF);
-            const uF = IF / cF.fps.length;
-            cF.fps.forEach(((cF, IF) => {
-              if (null === cF) return;
-              const iF = Math.max(1, Math.min(cF, zF) / zF * KF);
-              FF.fillStyle = cF < sF ? AF.lowFps : AF.fps, FF.fillRect(IF * uF, KF - iF, Math.max(1, uF), iF)
+        }(qs, ds, Math.round(Ws))), [qs, ds, Ws]),
+        ns = Ms.lowFps,
+        Is = (0, Ps.useMemo)((() => null === Ks ? null : (ss, Ms, qs, Ps) => {
+          ! function(ss, Ms, qs, Ps, as, Ys) {
+            ss.clearRect(0, 0, qs, Ps);
+            const bs = qs / Ms.fps.length;
+            Ms.fps.forEach(((Ms, qs) => {
+              if (null === Ms) return;
+              const gs = Math.max(1, Math.min(Ms, Os) / Os * Ps);
+              ss.fillStyle = Ms < as ? Ys.lowFps : Ys.fps, ss.fillRect(qs * bs, Ps - gs, Math.max(1, bs), gs)
             }))
-          }(FF, xF, cF, IF, aF, {
-            fps: VF(KF, "--brv-fps"),
-            lowFps: VF(KF, "--brv-low-fps")
+          }(ss, Ks, Ms, qs, ns, {
+            fps: Gs(Ps, "--brv-fps"),
+            lowFps: Gs(Ps, "--brv-low-fps")
           })
-        }), [xF, aF]),
-        PF = (0, KF.useMemo)((() => {
-          if (0 === fF || !sF.inputRecorded) return null;
-          const FF = function(FF, cF, IF) {
-            const KF = Math.max(1, cF.durationMs) / IF,
-              sF = new Array(IF).fill(0),
-              AF = new Array(IF).fill(0);
-            for (const uF of FF) {
-              if (!uF.down || !cF.contains(uF.atMs)) continue;
-              const FF = Math.min(IF - 1, Math.floor(cF.toPosition(uF.atMs) / KF));
-              sF[FF]++, bF(uF) && AF[FF]++
+        }), [Ks, ns]),
+        ks = (0, Ps.useMemo)((() => {
+          if (0 === Ws || !as.inputRecorded) return null;
+          const ss = function(ss, Ms, qs) {
+            const Ps = Math.max(1, Ms.durationMs) / qs,
+              as = new Array(qs).fill(0),
+              Ys = new Array(qs).fill(0);
+            for (const bs of ss) {
+              if (!bs.down || !Ms.contains(bs.atMs)) continue;
+              const ss = Math.min(qs - 1, Math.floor(Ms.toPosition(bs.atMs) / Ps));
+              as[ss]++, vs(bs) && Ys[ss]++
             }
             return {
-              presses: sF,
-              unbound: AF
+              presses: as,
+              unbound: Ys
             }
-          }(sF.keys, kF, Math.max(1, Math.round(fF)));
-          return (cF, IF, KF, sF) => {
-            ! function(FF, cF, IF, KF, sF) {
-              FF.clearRect(0, 0, IF, KF);
-              const AF = IF / cF.presses.length;
-              cF.presses.forEach(((IF, uF) => {
-                if (0 === IF) return;
-                const iF = cF.unbound[uF] > 0;
-                FF.globalAlpha = iF ? 1 : Math.min(1, .35 + .15 * IF), FF.fillStyle = iF ? sF.unbound : sF.presses, FF.fillRect(uF * AF, 0, Math.max(iF ? 2 : 1, AF), KF)
-              })), FF.globalAlpha = 1
-            }(cF, FF, IF, KF, {
-              presses: VF(sF, "--brv-key-press"),
-              unbound: VF(sF, "--brv-key-unbound")
+          }(as.keys, ds, Math.max(1, Math.round(Ws)));
+          return (Ms, qs, Ps, as) => {
+            ! function(ss, Ms, qs, Ps, as) {
+              ss.clearRect(0, 0, qs, Ps);
+              const Ys = qs / Ms.presses.length;
+              Ms.presses.forEach(((qs, bs) => {
+                if (0 === qs) return;
+                const gs = Ms.unbound[bs] > 0;
+                ss.globalAlpha = gs ? 1 : Math.min(1, .35 + .15 * qs), ss.fillStyle = gs ? as.unbound : as.presses, ss.fillRect(bs * Ys, 0, Math.max(gs ? 2 : 1, Ys), Ps)
+              })), ss.globalAlpha = 1
+            }(Ms, ss, qs, Ps, {
+              presses: Gs(as, "--brv-key-press"),
+              unbound: Gs(as, "--brv-key-unbound")
             })
           }
-        }), [sF, kF, fF]),
-        TF = (0, KF.useMemo)((() => function(FF) {
-          const cF = [];
-          for (const KF of FF) {
-            var IF;
-            if (!bF(KF)) continue;
-            let FF = cF.at(-1);
-            (void 0 === FF || KF.atMs - FF.endMs > iF) && (FF = {
-              startMs: KF.atMs,
-              endMs: KF.atMs,
+        }), [as, ds, Ws]),
+        xs = (0, Ps.useMemo)((() => function(ss) {
+          const Ms = [];
+          for (const Ps of ss) {
+            var qs;
+            if (!vs(Ps)) continue;
+            let ss = Ms.at(-1);
+            (void 0 === ss || Ps.atMs - ss.endMs > gs) && (ss = {
+              startMs: Ps.atMs,
+              endMs: Ps.atMs,
               counts: new Map
-            }, cF.push(FF)), FF.endMs = KF.atMs, FF.counts.set(KF.code, (null !== (IF = FF.counts.get(KF.code)) && void 0 !== IF ? IF : 0) + 1)
+            }, Ms.push(ss)), ss.endMs = Ps.atMs, ss.counts.set(Ps.code, (null !== (qs = ss.counts.get(Ps.code)) && void 0 !== qs ? qs : 0) + 1)
           }
-          return cF.map((FF => {
+          return Ms.map((ss => {
             let {
-              startMs: cF,
-              endMs: IF,
-              counts: KF
-            } = FF;
+              startMs: Ms,
+              endMs: qs,
+              counts: Ps
+            } = ss;
             return {
-              startMs: cF,
-              endMs: IF,
-              keys: [...KF].sort(GF)
+              startMs: Ms,
+              endMs: qs,
+              keys: [...Ps].sort(Xs)
             }
           }))
-        }(sF.keys.filter((FF => kF.contains(FF.atMs))))), [sF.keys, kF]),
-        dF = FF => kF.toPosition(FF) / CF * 100,
-        XF = FF => dF(FF) / 100 * fF,
-        yF = FF => {
-          const cF = pF.current.getBoundingClientRect();
+        }(as.keys.filter((ss => ds.contains(ss.atMs))))), [as.keys, ds]),
+        Ls = ss => ds.toPosition(ss) / Hs * 100,
+        Ts = ss => Ls(ss) / 100 * Ws,
+        ls = ss => {
+          const Ms = Qs.current.getBoundingClientRect();
           return {
-            px: FF - cF.left,
-            positionMs: Math.max(0, Math.min(cF.width, FF - cF.left)) / cF.width * CF
+            px: ss - Ms.left,
+            positionMs: Math.max(0, Math.min(Ms.width, ss - Ms.left)) / Ms.width * Hs
           }
         },
-        lF = null === eF || 0 === fF ? null : {
-          px: eF,
-          positionMs: Math.max(0, Math.min(fF, eF)) / fF * CF
+        As = null === cs || 0 === Ws ? null : {
+          px: cs,
+          positionMs: Math.max(0, Math.min(Ws, cs)) / Ws * Hs
         },
-        HF = null === lF || null === xF ? null : function(FF, cF) {
-          const IF = Math.max(0, Math.min(FF.fps.length - 1, Math.floor(cF / FF.bucketMs))),
-            KF = FF.fps[IF];
-          return null === KF ? null : Math.round(KF)
-        }(xF, lF.positionMs),
-        OF = null !== lF && oF.some((FF => lF.px >= XF(FF.startMs) && lF.px < XF(FF.endMs))),
-        UF = null === lF ? void 0 : AF.find((FF => {
-          var cF;
-          return lF.px >= XF(FF.atMs) - JF && lF.px <= XF(null !== (cF = FF.endMs) && void 0 !== cF ? cF : FF.atMs) + JF
+        fs = null === As || null === Ks ? null : function(ss, Ms) {
+          const qs = Math.max(0, Math.min(ss.fps.length - 1, Math.floor(Ms / ss.bucketMs))),
+            Ps = ss.fps[qs];
+          return null === Ps ? null : Math.round(Ps)
+        }(Ks, As.positionMs),
+        Rs = null !== As && Fs.some((ss => As.px >= Ts(ss.startMs) && As.px < Ts(ss.endMs))),
+        ys = null === As ? void 0 : Ys.find((ss => {
+          var Ms;
+          return As.px >= Ts(ss.atMs) - Ds && As.px <= Ts(null !== (Ms = ss.endMs) && void 0 !== Ms ? Ms : ss.atMs) + Ds
         })),
-        hF = null === lF ? void 0 : TF.find((FF => lF.px >= XF(FF.startMs) - JF && lF.px <= XF(FF.endMs) + JF));
-      return (0, BF.jsxs)("div", {
-        ref: pF,
-        className: sF.inputRecorded ? "brv-seekbar brv-seekbar-with-input" : "brv-seekbar",
-        onPointerDown: FF => {
-          FF.currentTarget.setPointerCapture(FF.pointerId);
-          const cF = yF(FF.clientX);
-          DF(cF.px), LF.current = cF.positionMs
+        Cs = null === As ? void 0 : xs.find((ss => As.px >= Ts(ss.startMs) - Ds && As.px <= Ts(ss.endMs) + Ds));
+      return (0, is.jsxs)("div", {
+        ref: Qs,
+        className: as.inputRecorded ? "brv-seekbar brv-seekbar-with-input" : "brv-seekbar",
+        onPointerDown: ss => {
+          ss.currentTarget.setPointerCapture(ss.pointerId);
+          const Ms = ls(ss.clientX);
+          Ss(Ms.px), ps.current = Ms.positionMs
         },
-        onPointerMove: FF => {
-          const cF = yF(FF.clientX);
-          DF(cF.px), null !== LF.current && (LF.current = cF.positionMs)
+        onPointerMove: ss => {
+          const Ms = ls(ss.clientX);
+          Ss(Ms.px), null !== ps.current && (ps.current = Ms.positionMs)
         },
-        onPointerUp: FF => {
-          null !== LF.current && (cF.seekToPosition(yF(FF.clientX).positionMs), LF.current = null)
+        onPointerUp: ss => {
+          null !== ps.current && (Ms.seekToPosition(ls(ss.clientX).positionMs), ps.current = null)
         },
         onPointerCancel: () => {
-          LF.current = null, DF(null)
+          ps.current = null, Ss(null)
         },
         onPointerLeave: () => {
-          DF(null)
+          Ss(null)
         },
-        children: [(0, BF.jsxs)("div", {
+        children: [(0, is.jsxs)("div", {
           className: "brv-seekbar-track",
-          children: [(0, BF.jsx)(RF, {
-            draw: qF,
+          children: [(0, is.jsx)(Us, {
+            draw: Is,
             className: "brv-seekbar-canvas"
-          }), uF.map((FF => {
-            const cF = dF(FF.startMs);
-            return (0, BF.jsx)("div", {
+          }), bs.map((ss => {
+            const Ms = Ls(ss.startMs);
+            return (0, is.jsx)("div", {
               className: "brv-seekbar-inactive",
               style: {
-                left: `${cF}%`,
-                width: dF(FF.endMs) - cF + "%"
+                left: `${Ms}%`,
+                width: Ls(ss.endMs) - Ms + "%"
               }
-            }, FF.startMs)
-          })), oF.map((FF => {
-            const cF = dF(FF.startMs);
-            return (0, BF.jsx)("div", {
+            }, ss.startMs)
+          })), Fs.map((ss => {
+            const Ms = Ls(ss.startMs);
+            return (0, is.jsx)("div", {
               className: "brv-seekbar-video-gap",
               style: {
-                left: `${cF}%`,
-                width: dF(FF.endMs) - cF + "%"
+                left: `${Ms}%`,
+                width: Ls(ss.endMs) - Ms + "%"
               }
-            }, FF.startMs)
-          })), (0, BF.jsx)("div", {
+            }, ss.startMs)
+          })), (0, is.jsx)("div", {
             className: "brv-seekbar-progress"
-          }), null !== lF && (0, BF.jsx)("div", {
+          }), null !== As && (0, is.jsx)("div", {
             className: "brv-seekbar-hover",
             style: {
-              left: lF.px
+              left: As.px
             }
           })]
-        }), sF.inputRecorded && (0, BF.jsx)(RF, {
-          draw: PF,
+        }), as.inputRecorded && (0, is.jsx)(Us, {
+          draw: ks,
           className: "brv-seekbar-input"
-        }), (0, BF.jsx)("div", {
+        }), (0, is.jsx)("div", {
           className: "brv-seekbar-markers",
-          children: AF.map(((FF, cF) => {
-            var IF;
-            const KF = dF(FF.atMs),
-              sF = void 0 !== FF.endMs;
-            return (0, BF.jsx)("div", {
-              className: `brv-marker brv-marker-${FF.kind}${sF?" brv-marker-range":""}`,
+          children: Ys.map(((ss, Ms) => {
+            var qs;
+            const Ps = Ls(ss.atMs),
+              as = void 0 !== ss.endMs;
+            return (0, is.jsx)("div", {
+              className: `brv-marker brv-marker-${ss.kind}${as?" brv-marker-range":""}`,
               style: {
-                left: `${KF}%`,
-                width: sF ? dF(null !== (IF = FF.endMs) && void 0 !== IF ? IF : FF.atMs) - KF + "%" : void 0
+                left: `${Ps}%`,
+                width: as ? Ls(null !== (qs = ss.endMs) && void 0 !== qs ? qs : ss.atMs) - Ps + "%" : void 0
               }
-            }, cF)
+            }, Ms)
           }))
-        }), (0, BF.jsx)("div", {
+        }), (0, is.jsx)("div", {
           className: "brv-seekbar-playhead"
-        }), null !== lF && (0, BF.jsxs)("div", {
+        }), null !== As && (0, is.jsxs)("div", {
           className: "brv-tooltip",
           style: {
-            left: lF.px
+            left: As.px
           },
-          children: [SF(lF.positionMs), null !== HF && ` \xb7 ${rF.fps(HF)}`, void 0 !== UF && ` \xb7 ${tF(UF,rF)}`, OF && ` \xb7 ${rF.videoGap}`, void 0 !== hF && ` \xb7 ${rF.unboundKeys((mF=hF.keys,mF.map((FF=>{let[cF,IF]=FF;return IF>1?`${QF(cF)} \xd7${IF}`:QF(cF)})).join(", ")))}`]
+          children: [ts(As.positionMs), null !== fs && ` \xb7 ${zs.fps(fs)}`, void 0 !== ys && ` \xb7 ${Zs(ys,zs)}`, Rs && ` \xb7 ${zs.videoGap}`, void 0 !== Cs && ` \xb7 ${zs.unboundKeys((es=Cs.keys,es.map((ss=>{let[Ms,qs]=ss;return qs>1?`${os(Ms)} \xd7${qs}`:os(Ms)})).join(", ")))}`]
         })]
       });
-      var mF
+      var es
     }
-    var fF = IF(6042),
-      MF = IF(1393),
-      eF = IF(5886),
-      DF = IF(1722),
-      LF = IF(1714),
-      CF = IF(1625),
-      xF = IF(8324),
-      aF = IF(6792),
-      qF = IF(6784);
-    const PF = [.5, 1, 2, 4, 8, 16];
-    var TF = IF(43945);
+    var Ws = qs(6048),
+      Es = qs(1467),
+      cs = qs(5900),
+      Ss = qs(1796),
+      ps = qs(1785),
+      Hs = qs(1713),
+      Ks = qs(8207),
+      ns = qs(6793),
+      Is = qs(6788);
+    const ks = [.5, 1, 2, 4, 8, 16];
+    var xs = qs(44027);
 
-    function dF(FF) {
-      const cF = FF.filter((FF => FF.endMs > FF.startMs)).sort(((FF, cF) => FF.startMs - cF.startMs)),
-        IF = [];
-      for (const KF of cF) {
-        const FF = IF.at(-1);
-        void 0 !== FF && KF.startMs <= FF.endMs ? FF.endMs = Math.max(FF.endMs, KF.endMs) : IF.push({
-          ...KF
+    function Ls(ss) {
+      const Ms = ss.filter((ss => ss.endMs > ss.startMs)).sort(((ss, Ms) => ss.startMs - Ms.startMs)),
+        qs = [];
+      for (const Ps of Ms) {
+        const ss = qs.at(-1);
+        void 0 !== ss && Ps.startMs <= ss.endMs ? ss.endMs = Math.max(ss.endMs, Ps.endMs) : qs.push({
+          ...Ps
         })
       }
-      return IF
+      return qs
     }
-    class XF {
-      constructor(FF) {
-        this.xB = void 0, this.durationMs = void 0, this.positionStarts = void 0, this.xB = dF(FF), this.positionStarts = [];
-        let cF = 0;
-        for (const IF of this.xB) this.positionStarts.push(cF), cF += IF.endMs - IF.startMs;
-        this.durationMs = cF
+    class Ts {
+      constructor(ss) {
+        this.GJ = void 0, this.durationMs = void 0, this.positionStarts = void 0, this.GJ = Ls(ss), this.positionStarts = [];
+        let Ms = 0;
+        for (const qs of this.GJ) this.positionStarts.push(Ms), Ms += qs.endMs - qs.startMs;
+        this.durationMs = Ms
       }
       get startMs() {
-        var FF, cF;
-        return null !== (FF = null === (cF = this.xB[0]) || void 0 === cF ? void 0 : cF.startMs) && void 0 !== FF ? FF : 0
+        var ss, Ms;
+        return null !== (ss = null === (Ms = this.GJ[0]) || void 0 === Ms ? void 0 : Ms.startMs) && void 0 !== ss ? ss : 0
       }
       get endMs() {
-        var FF, cF;
-        return null !== (FF = null === (cF = this.xB.at(-1)) || void 0 === cF ? void 0 : cF.endMs) && void 0 !== FF ? FF : 0
+        var ss, Ms;
+        return null !== (ss = null === (Ms = this.GJ.at(-1)) || void 0 === Ms ? void 0 : Ms.endMs) && void 0 !== ss ? ss : 0
       }
-      toPosition(FF) {
-        for (let cF = 0; cF < this.xB.length; cF++) {
-          const IF = this.xB[cF];
-          if (FF < IF.endMs) return this.positionStarts[cF] + Math.max(0, FF - IF.startMs)
+      toPosition(ss) {
+        for (let Ms = 0; Ms < this.GJ.length; Ms++) {
+          const qs = this.GJ[Ms];
+          if (ss < qs.endMs) return this.positionStarts[Ms] + Math.max(0, ss - qs.startMs)
         }
         return this.durationMs
       }
-      toTime(FF) {
-        const cF = Math.max(0, Math.min(this.durationMs, FF));
-        for (let IF = this.xB.length - 1; IF >= 0; IF--)
-          if (cF >= this.positionStarts[IF]) return this.xB[IF].startMs + (cF - this.positionStarts[IF]);
+      toTime(ss) {
+        const Ms = Math.max(0, Math.min(this.durationMs, ss));
+        for (let qs = this.GJ.length - 1; qs >= 0; qs--)
+          if (Ms >= this.positionStarts[qs]) return this.GJ[qs].startMs + (Ms - this.positionStarts[qs]);
         return this.startMs
       }
-      contains(FF) {
-        return this.xB.some((cF => FF >= cF.startMs && FF < cF.endMs))
+      contains(ss) {
+        return this.GJ.some((Ms => ss >= Ms.startMs && ss < Ms.endMs))
       }
-      nextPlayableTime(FF) {
-        for (const cF of this.xB) {
-          if (FF < cF.startMs) return cF.startMs;
-          if (FF < cF.endMs) return FF
+      nextPlayableTime(ss) {
+        for (const Ms of this.GJ) {
+          if (ss < Ms.startMs) return Ms.startMs;
+          if (ss < Ms.endMs) return ss
         }
         return null
       }
     }
 
-    function yF(FF) {
-      return [...FF].sort(((FF, cF) => FF.startMs - cF.startMs))
+    function ls(ss) {
+      return [...ss].sort(((ss, Ms) => ss.startMs - Ms.startMs))
     }
 
-    function lF(FF, cF) {
-      let IF = 1 / 0,
-        KF = -1 / 0;
-      const sF = FF => {
-        IF = Math.min(IF, FF), KF = Math.max(KF, FF)
+    function As(ss, Ms) {
+      let qs = 1 / 0,
+        Ps = -1 / 0;
+      const as = ss => {
+        qs = Math.min(qs, ss), Ps = Math.max(Ps, ss)
       };
-      for (const AF of [...FF.videoSegments, ...FF.telemetryChunks]) sF(AF.startMs), sF(AF.endMs);
-      for (const AF of FF.domEvents) sF(cF.toEpoch(AF.timestamp));
-      return IF < KF ? {
-        startMs: IF,
-        endMs: KF
+      for (const Ys of [...ss.videoSegments, ...ss.telemetryChunks]) as(Ys.startMs), as(Ys.endMs);
+      for (const Ys of ss.domEvents) as(Ms.toEpoch(Ys.timestamp));
+      return qs < Ps ? {
+        startMs: qs,
+        endMs: Ps
       } : {
         startMs: 0,
         endMs: 0
       }
     }
-    class HF {
-      constructor(FF, cF) {
-        this.wallNowMs = cF, this.anchorTimeMs = void 0, this.anchorWallMs = void 0, this.playingState = !1, this.speedState = 1, this.anchorTimeMs = FF, this.anchorWallMs = cF()
+    class fs {
+      constructor(ss, Ms) {
+        this.wallNowMs = Ms, this.anchorTimeMs = void 0, this.anchorWallMs = void 0, this.playingState = !1, this.speedState = 1, this.anchorTimeMs = ss, this.anchorWallMs = Ms()
       }
       get playing() {
         return this.playingState
@@ -445,8 +445,8 @@ export const modules = {
       timeMs() {
         return this.timeAtWall(this.wallNowMs())
       }
-      timeAtWall(FF) {
-        return this.playingState ? this.anchorTimeMs + (FF - this.anchorWallMs) * this.speedState : this.anchorTimeMs
+      timeAtWall(ss) {
+        return this.playingState ? this.anchorTimeMs + (ss - this.anchorWallMs) * this.speedState : this.anchorTimeMs
       }
       play() {
         this.reanchor(), this.playingState = !0
@@ -454,180 +454,180 @@ export const modules = {
       pause() {
         this.reanchor(), this.playingState = !1
       }
-      seek(FF) {
-        this.anchorTimeMs = FF, this.anchorWallMs = this.wallNowMs()
+      seek(ss) {
+        this.anchorTimeMs = ss, this.anchorWallMs = this.wallNowMs()
       }
-      setSpeed(FF) {
-        this.reanchor(), this.speedState = FF
+      setSpeed(ss) {
+        this.reanchor(), this.speedState = ss
       }
       reanchor() {
-        const FF = this.wallNowMs();
-        this.anchorTimeMs = this.timeAtWall(FF), this.anchorWallMs = FF
+        const ss = this.wallNowMs();
+        this.anchorTimeMs = this.timeAtWall(ss), this.anchorWallMs = ss
       }
     }
-    const OF = "bloxd-clock";
-    class UF {
-      constructor(FF) {
+    const Rs = "bloxd-clock";
+    class ys {
+      constructor(ss) {
         this.samples = void 0, this.samples = [];
-        for (const IF of FF) {
-          var cF;
-          const FF = IF.data;
-          IF.type === TF.d.Custom && (null === FF || void 0 === FF ? void 0 : FF.tag) === OF && "number" === typeof(null === (cF = FF.payload) || void 0 === cF ? void 0 : cF.epochMs) && this.samples.push({
-            domMs: IF.timestamp,
-            offsetMs: FF.payload.epochMs - IF.timestamp
+        for (const qs of ss) {
+          var Ms;
+          const ss = qs.data;
+          qs.type === xs.e.Custom && (null === ss || void 0 === ss ? void 0 : ss.tag) === Rs && "number" === typeof(null === (Ms = ss.payload) || void 0 === Ms ? void 0 : Ms.epochMs) && this.samples.push({
+            domMs: qs.timestamp,
+            offsetMs: ss.payload.epochMs - qs.timestamp
           })
         }
-        this.samples.sort(((FF, cF) => FF.domMs - cF.domMs))
+        this.samples.sort(((ss, Ms) => ss.domMs - Ms.domMs))
       }
-      toEpoch(FF) {
-        return FF + this.offsetAtDom(FF)
+      toEpoch(ss) {
+        return ss + this.offsetAtDom(ss)
       }
-      toDom(FF) {
-        return FF - this.offsetAtDom(FF)
+      toDom(ss) {
+        return ss - this.offsetAtDom(ss)
       }
-      offsetAtDom(FF) {
-        var cF, IF;
-        let KF = 0,
-          sF = this.samples.length - 1;
-        for (; KF < sF;) {
-          const cF = Math.ceil((KF + sF) / 2);
-          this.samples[cF].domMs <= FF ? KF = cF : sF = cF - 1
+      offsetAtDom(ss) {
+        var Ms, qs;
+        let Ps = 0,
+          as = this.samples.length - 1;
+        for (; Ps < as;) {
+          const Ms = Math.ceil((Ps + as) / 2);
+          this.samples[Ms].domMs <= ss ? Ps = Ms : as = Ms - 1
         }
-        return null !== (cF = null === (IF = this.samples[KF]) || void 0 === IF ? void 0 : IF.offsetMs) && void 0 !== cF ? cF : 0
+        return null !== (Ms = null === (qs = this.samples[Ps]) || void 0 === qs ? void 0 : qs.offsetMs) && void 0 !== Ms ? Ms : 0
       }
     }
-    const hF = new Set([TF.e.MouseMove, TF.e.MouseInteraction, TF.e.Scroll, TF.e.Input, TF.e.TouchMove, TF.e.Drag]),
-      mF = "bloxd-active",
-      nF = "player_death",
-      ZF = "error",
-      jF = {
+    const Cs = new Set([xs.i.MouseMove, xs.i.MouseInteraction, xs.i.Scroll, xs.i.Input, xs.i.TouchMove, xs.i.Drag]),
+      es = "bloxd-active",
+      hs = "player_death",
+      Ns = "error",
+      us = {
         $exception: "error",
-        [ZF]: "error",
+        [Ns]: "error",
         death: "death",
-        [nF]: "death"
+        [hs]: "death"
       };
 
-    function NF(FF, cF, IF) {
-      return function(FF, cF) {
-        const IF = [];
-        for (const KF of FF) {
-          let FF = KF.startMs;
-          for (const sF of cF) sF.endMs <= FF || sF.startMs >= KF.endMs || (sF.startMs > FF && IF.push({
-            startMs: FF,
-            endMs: sF.startMs
-          }), FF = Math.max(FF, sF.endMs));
-          FF < KF.endMs && IF.push({
-            startMs: FF,
-            endMs: KF.endMs
+    function Vs(ss, Ms, qs) {
+      return function(ss, Ms) {
+        const qs = [];
+        for (const Ps of ss) {
+          let ss = Ps.startMs;
+          for (const as of Ms) as.endMs <= ss || as.startMs >= Ps.endMs || (as.startMs > ss && qs.push({
+            startMs: ss,
+            endMs: as.startMs
+          }), ss = Math.max(ss, as.endMs));
+          ss < Ps.endMs && qs.push({
+            startMs: ss,
+            endMs: Ps.endMs
           })
         }
-        return IF
-      }(function(FF) {
-        const cF = [];
-        for (const IF of FF) {
-          const FF = cF.at(-1);
-          void 0 !== FF && IF.atMs - FF.endMs <= 5e3 ? FF.endMs = IF.atMs : cF.push({
-            startMs: IF.atMs,
-            endMs: IF.atMs
+        return qs
+      }(function(ss) {
+        const Ms = [];
+        for (const qs of ss) {
+          const ss = Ms.at(-1);
+          void 0 !== ss && qs.atMs - ss.endMs <= 5e3 ? ss.endMs = qs.atMs : Ms.push({
+            startMs: qs.atMs,
+            endMs: qs.atMs
           })
         }
-        return cF
-      }(FF), dF([...cF, ...IF])).filter((FF => FF.endMs - FF.startMs >= 1e3))
+        return Ms
+      }(ss), Ls([...Ms, ...qs])).filter((ss => ss.endMs - ss.startMs >= 1e3))
     }
 
-    function wF(FF) {
-      var cF, IF, KF;
-      return FF.type === TF.d.IncrementalSnapshot ? hF.has(null !== (IF = null === (KF = FF.data) || void 0 === KF ? void 0 : KF.source) && void 0 !== IF ? IF : -1) : FF.type === TF.d.Custom && (null === (cF = FF.data) || void 0 === cF ? void 0 : cF.tag) === mF
+    function ws(ss) {
+      var Ms, qs, Ps;
+      return ss.type === xs.e.IncrementalSnapshot ? Cs.has(null !== (qs = null === (Ps = ss.data) || void 0 === Ps ? void 0 : Ps.source) && void 0 !== qs ? qs : -1) : ss.type === xs.e.Custom && (null === (Ms = ss.data) || void 0 === Ms ? void 0 : Ms.tag) === es
     }
-    const EF = {
-        [TF.f.MouseDown]: "mouse",
-        [TF.f.TouchStart]: "touch"
+    const rs = {
+        [xs.m.MouseDown]: "mouse",
+        [xs.m.TouchStart]: "touch"
       },
-      gF = {
-        [TF.f.MouseUp]: "mouse",
-        [TF.f.TouchEnd]: "touch",
-        [TF.f.TouchCancel]: "touch"
+      ms = {
+        [xs.m.MouseUp]: "mouse",
+        [xs.m.TouchEnd]: "touch",
+        [xs.m.TouchCancel]: "touch"
       };
 
-    function WF(FF) {
-      var cF, IF;
-      const KF = FF.data;
-      if (FF.type !== TF.d.IncrementalSnapshot || (null === KF || void 0 === KF ? void 0 : KF.source) !== TF.e.MouseInteraction) return null;
-      const sF = EF[null !== (cF = KF.type) && void 0 !== cF ? cF : -1],
-        AF = null !== sF && void 0 !== sF ? sF : gF[null !== (IF = KF.type) && void 0 !== IF ? IF : -1];
-      return void 0 === AF ? null : {
-        kind: 1 === KF.pointerType ? "touch" : AF,
-        change: void 0 === sF ? -1 : 1
+    function sM(ss) {
+      var Ms, qs;
+      const Ps = ss.data;
+      if (ss.type !== xs.e.IncrementalSnapshot || (null === Ps || void 0 === Ps ? void 0 : Ps.source) !== xs.i.MouseInteraction) return null;
+      const as = rs[null !== (Ms = Ps.type) && void 0 !== Ms ? Ms : -1],
+        Ys = null !== as && void 0 !== as ? as : ms[null !== (qs = Ps.type) && void 0 !== qs ? qs : -1];
+      return void 0 === Ys ? null : {
+        kind: 1 === Ps.pointerType ? "touch" : Ys,
+        change: void 0 === as ? -1 : 1
       }
     }
 
-    function vF(FF) {
-      var cF;
-      return FF.type === TF.d.IncrementalSnapshot && (null === (cF = FF.data) || void 0 === cF ? void 0 : cF.source) === TF.e.Scroll
+    function MM(ss) {
+      var Ms;
+      return ss.type === xs.e.IncrementalSnapshot && (null === (Ms = ss.data) || void 0 === Ms ? void 0 : Ms.source) === xs.i.Scroll
     }
 
-    function Fc(FF, cF, IF) {
-      const KF = [],
-        sF = {},
-        AF = (FF, cF) => {
-          const IF = sF[FF];
-          void 0 !== IF && (KF.push({
-            startMs: IF.sinceMs,
-            endMs: Math.min(cF, IF.sinceMs + 6e4)
-          }), delete sF[FF])
+    function qM(ss, Ms, qs) {
+      const Ps = [],
+        as = {},
+        Ys = (ss, Ms) => {
+          const qs = as[ss];
+          void 0 !== qs && (Ps.push({
+            startMs: qs.sinceMs,
+            endMs: Math.min(Ms, qs.sinceMs + 6e4)
+          }), delete as[ss])
         };
-      let uF = 0;
-      const iF = FF => {
-        for (; uF < IF.length && IF[uF].startMs <= FF; uF++) AF("mouse", IF[uF].startMs), AF("touch", IF[uF].startMs)
+      let bs = 0;
+      const gs = ss => {
+        for (; bs < qs.length && qs[bs].startMs <= ss; bs++) Ys("mouse", qs[bs].startMs), Ys("touch", qs[bs].startMs)
       };
-      for (const bF of FF) {
-        const FF = cF.toEpoch(bF.timestamp);
-        iF(FF);
-        for (const cF of ["mouse", "touch"]) void 0 !== sF[cF] && FF - sF[cF].sinceMs > 6e4 && AF(cF, FF);
-        if (vF(bF)) AF("touch", FF);
+      for (const vs of ss) {
+        const ss = Ms.toEpoch(vs.timestamp);
+        gs(ss);
+        for (const Ms of ["mouse", "touch"]) void 0 !== as[Ms] && ss - as[Ms].sinceMs > 6e4 && Ys(Ms, ss);
+        if (MM(vs)) Ys("touch", ss);
         else {
-          const cF = WF(bF),
-            IF = null === cF ? void 0 : sF[cF.kind];
-          1 === (null === cF || void 0 === cF ? void 0 : cF.change) && void 0 === IF ? sF[cF.kind] = {
+          const Ms = sM(vs),
+            qs = null === Ms ? void 0 : as[Ms.kind];
+          1 === (null === Ms || void 0 === Ms ? void 0 : Ms.change) && void 0 === qs ? as[Ms.kind] = {
             count: 1,
-            sinceMs: FF
-          } : null !== cF && void 0 !== IF && (IF.count += cF.change, 0 === IF.count && AF(cF.kind, FF))
+            sinceMs: ss
+          } : null !== Ms && void 0 !== qs && (qs.count += Ms.change, 0 === qs.count && Ys(Ms.kind, ss))
         }
-        wF(bF) && KF.push({
-          startMs: FF,
-          endMs: FF
+        ws(vs) && Ps.push({
+          startMs: ss,
+          endMs: ss
         })
       }
-      return iF(1 / 0), AF("mouse", 1 / 0), AF("touch", 1 / 0), KF.sort(((FF, cF) => FF.startMs - cF.startMs))
+      return gs(1 / 0), Ys("mouse", 1 / 0), Ys("touch", 1 / 0), Ps.sort(((ss, Ms) => ss.startMs - Ms.startMs))
     }
 
-    function cc(FF, cF) {
-      const IF = [];
-      for (const uF of FF)
-        if (uF.type === TF.d.Custom) {
-          var KF;
-          const FF = null === (KF = uF.data) || void 0 === KF ? void 0 : KF.tag,
-            sF = void 0 === FF ? void 0 : jF[FF];
-          void 0 !== sF && IF.push({
-            kind: sF,
-            atMs: cF.toEpoch(uF.timestamp)
+    function PM(ss, Ms) {
+      const qs = [];
+      for (const bs of ss)
+        if (bs.type === xs.e.Custom) {
+          var Ps;
+          const ss = null === (Ps = bs.data) || void 0 === Ps ? void 0 : Ps.tag,
+            as = void 0 === ss ? void 0 : us[ss];
+          void 0 !== as && qs.push({
+            kind: as,
+            atMs: Ms.toEpoch(bs.timestamp)
           })
-        } else if (uF.type === TF.d.Plugin) {
-        var sF, AF;
-        const FF = uF.data;
-        "rrweb/console@1" !== (null === FF || void 0 === FF ? void 0 : FF.plugin) || "error" !== (null === (sF = FF.payload) || void 0 === sF ? void 0 : sF.level) && "assert" !== (null === (AF = FF.payload) || void 0 === AF ? void 0 : AF.level) || IF.push({
+        } else if (bs.type === xs.e.Plugin) {
+        var as, Ys;
+        const ss = bs.data;
+        "rrweb/console@1" !== (null === ss || void 0 === ss ? void 0 : ss.plugin) || "error" !== (null === (as = ss.payload) || void 0 === as ? void 0 : as.level) && "assert" !== (null === (Ys = ss.payload) || void 0 === Ys ? void 0 : Ys.level) || qs.push({
           kind: "error",
-          atMs: cF.toEpoch(uF.timestamp)
+          atMs: Ms.toEpoch(bs.timestamp)
         })
       }
-      return IF
+      return qs
     }
-    const Ic = 3e6;
-    class Kc {
-      constructor(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
-          KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ic;
-        this.fetchUrls = FF, this.onUrls = cF, this.wallNowMs = IF, this.refreshableAfterMs = KF, this.lastRefreshWallMs = -1 / 0, this.urlsFetchedAtWallMs = void 0, this.inFlight = !1, this.timer = null, this.destroyed = !1, this.urlsFetchedAtWallMs = IF()
+    const aM = 3e6;
+    class YM {
+      constructor(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
+          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : aM;
+        this.fetchUrls = ss, this.onUrls = Ms, this.wallNowMs = qs, this.refreshableAfterMs = Ps, this.lastRefreshWallMs = -1 / 0, this.urlsFetchedAtWallMs = void 0, this.inFlight = !1, this.timer = null, this.destroyed = !1, this.urlsFetchedAtWallMs = qs()
       }
       get refreshing() {
         return this.inFlight
@@ -635,91 +635,91 @@ export const modules = {
       request() {
         if (null === this.fetchUrls || this.destroyed || null !== this.timer || this.inFlight) return;
         if (this.wallNowMs() - this.urlsFetchedAtWallMs < this.refreshableAfterMs) return;
-        const FF = this.lastRefreshWallMs + 6e4 - this.wallNowMs();
-        FF > 0 ? this.timer = setTimeout((() => {
+        const ss = this.lastRefreshWallMs + 6e4 - this.wallNowMs();
+        ss > 0 ? this.timer = setTimeout((() => {
           this.timer = null, this.request()
-        }), FF) : this.start(this.fetchUrls)
+        }), ss) : this.start(this.fetchUrls)
       }
       destroy() {
         this.destroyed = !0, null !== this.timer && clearTimeout(this.timer)
       }
-      start(FF) {
+      start(ss) {
         this.inFlight = !0;
-        const cF = this.wallNowMs();
-        this.lastRefreshWallMs = cF;
-        let IF = !1;
-        FF().then((FF => {
-          this.destroyed || (this.urlsFetchedAtWallMs = cF, this.onUrls(FF))
-        })).catch((FF => {
-          console.error("Failed to refresh the replay's URLs.", FF), IF = !0
+        const Ms = this.wallNowMs();
+        this.lastRefreshWallMs = Ms;
+        let qs = !1;
+        ss().then((ss => {
+          this.destroyed || (this.urlsFetchedAtWallMs = Ms, this.onUrls(ss))
+        })).catch((ss => {
+          console.error("Failed to refresh the replay's URLs.", ss), qs = !0
         })).finally((() => {
-          this.inFlight = !1, IF && this.request()
+          this.inFlight = !1, qs && this.request()
         }))
       }
     }
-    class sc {
-      constructor(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
-          KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ic;
-        this.source = FF, this.description = cF, this.wallNowMs = IF, this.refreshableAfterMs = KF, this.entries = new Map, this.unavailable = new Set, this.inFlight = !1, this.failedFetches = 0, this.retryAtWallMs = -1 / 0, this.destroyed = !1
+    class bM {
+      constructor(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
+          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : aM;
+        this.source = ss, this.description = Ms, this.wallNowMs = qs, this.refreshableAfterMs = Ps, this.entries = new Map, this.unavailable = new Set, this.inFlight = !1, this.failedFetches = 0, this.retryAtWallMs = -1 / 0, this.destroyed = !1
       }
-      reset(FF) {
+      reset(ss) {
         this.entries.clear(), this.unavailable.clear(), this.failedFetches = 0, this.retryAtWallMs = -1 / 0;
-        const cF = this.wallNowMs();
-        for (const IF of FF) this.entries.set(IF.sequence, {
-          urls: IF,
-          fetchedAtWallMs: cF
+        const Ms = this.wallNowMs();
+        for (const qs of ss) this.entries.set(qs.sequence, {
+          urls: qs,
+          fetchedAtWallMs: Ms
         })
       }
-      get(FF) {
-        const cF = this.getFresh(FF);
-        return null !== cF ? cF : null === this.source || this.unavailable.has(FF) || this.failedFetches > 0 ? "failed" : "pending"
+      get(ss) {
+        const Ms = this.getFresh(ss);
+        return null !== Ms ? Ms : null === this.source || this.unavailable.has(ss) || this.failedFetches > 0 ? "failed" : "pending"
       }
-      needs(FF) {
-        return null === this.getFresh(FF) && !this.unavailable.has(FF)
+      needs(ss) {
+        return null === this.getFresh(ss) && !this.unavailable.has(ss)
       }
-      request(FF) {
+      request(ss) {
         if (null === this.source || this.inFlight || this.failedFetches >= 3 || this.wallNowMs() < this.retryAtWallMs) return;
-        const cF = FF.filter((FF => this.needs(FF)));
-        cF.length > 0 && this.fetch(this.source, cF.slice(0, this.source.maxSequences))
+        const Ms = ss.filter((ss => this.needs(ss)));
+        Ms.length > 0 && this.fetch(this.source, Ms.slice(0, this.source.maxSequences))
       }
       destroy() {
         this.destroyed = !0
       }
-      getFresh(FF) {
-        const cF = this.entries.get(FF);
-        return void 0 === cF ? null : null === this.source || this.wallNowMs() - cF.fetchedAtWallMs < this.refreshableAfterMs ? cF.urls : null
+      getFresh(ss) {
+        const Ms = this.entries.get(ss);
+        return void 0 === Ms ? null : null === this.source || this.wallNowMs() - Ms.fetchedAtWallMs < this.refreshableAfterMs ? Ms.urls : null
       }
-      fetch(FF, cF) {
+      fetch(ss, Ms) {
         this.inFlight = !0;
-        const IF = this.wallNowMs();
-        FF.load(cF).then((FF => {
+        const qs = this.wallNowMs();
+        ss.load(Ms).then((ss => {
           if (this.destroyed) return;
           this.failedFetches = 0;
-          const KF = new Set;
-          for (const cF of FF) this.entries.set(cF.sequence, {
-            urls: cF,
-            fetchedAtWallMs: IF
-          }), KF.add(cF.sequence);
-          for (const IF of cF) KF.has(IF) || (console.warn(`Replay sequence ${IF} has no ${this.description}.`), this.unavailable.add(IF))
-        })).catch((FF => {
-          console.error(`Failed to fetch the replay's ${this.description}.`, FF), this.failedFetches++, this.retryAtWallMs = this.wallNowMs() + 6e4
+          const Ps = new Set;
+          for (const Ms of ss) this.entries.set(Ms.sequence, {
+            urls: Ms,
+            fetchedAtWallMs: qs
+          }), Ps.add(Ms.sequence);
+          for (const qs of Ms) Ps.has(qs) || (console.warn(`Replay sequence ${qs} has no ${this.description}.`), this.unavailable.add(qs))
+        })).catch((ss => {
+          console.error(`Failed to fetch the replay's ${this.description}.`, ss), this.failedFetches++, this.retryAtWallMs = this.wallNowMs() + 6e4
         })).finally((() => {
           this.inFlight = !1
         }))
       }
     }
-    class Ac {
-      constructor(FF, cF, IF, KF) {
-        let sF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          AF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now,
-          uF = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : Ic;
-        this.load = cF, this.onLoaded = IF, this.onFailed = KF, this.chunks = void 0, this.urls = void 0, this.loading = 0, this.merged = uc([]), this.hidden = [], this.destroyed = !1, this.chunks = [...FF].sort(((FF, cF) => FF.startMs - cF.startMs)).map((FF => ({
-          chunk: FF,
+    class gM {
+      constructor(ss, Ms, qs, Ps) {
+        let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now,
+          bs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : aM;
+        this.load = Ms, this.onLoaded = qs, this.onFailed = Ps, this.chunks = void 0, this.urls = void 0, this.loading = 0, this.merged = vM([]), this.hidden = [], this.destroyed = !1, this.chunks = [...ss].sort(((ss, Ms) => ss.startMs - Ms.startMs)).map((ss => ({
+          chunk: ss,
           status: "idle",
           attempts: 0,
           telemetry: null
-        }))), this.urls = new sc(sF, "telemetry URLs", AF, uF), this.urls.reset(oc(FF))
+        }))), this.urls = new bM(as, "telemetry URLs", Ys, bs), this.urls.reset(XM(ss))
       }
       get telemetry() {
         return this.merged
@@ -728,149 +728,149 @@ export const modules = {
         return this.hidden
       }
       get loadedCount() {
-        return this.chunks.filter((FF => "loaded" === FF.status)).length
+        return this.chunks.filter((ss => "loaded" === ss.status)).length
       }
-      update(FF, cF, IF) {
+      update(ss, Ms, qs) {
         if (null === this.load || this.destroyed) return;
-        const KF = cF.toPosition(FF),
-          sF = cF.toTime(KF - 1e4),
-          AF = cF.toTime(KF + 6e4 * Math.max(1, IF)),
-          uF = cF.toTime(KF + 12e4 * Math.max(1, IF)),
-          iF = this.chunks.filter((FF => "idle" === FF.status && FF.chunk.endMs >= sF && FF.chunk.startMs <= uF)).sort(((cF, IF) => rc(FF, cF.chunk) - rc(FF, IF.chunk)));
-        this.urls.request(iF.flatMap((FF => {
-          var cF;
+        const Ps = Ms.toPosition(ss),
+          as = Ms.toTime(Ps - 1e4),
+          Ys = Ms.toTime(Ps + 6e4 * Math.max(1, qs)),
+          bs = Ms.toTime(Ps + 12e4 * Math.max(1, qs)),
+          gs = this.chunks.filter((ss => "idle" === ss.status && ss.chunk.endMs >= as && ss.chunk.startMs <= bs)).sort(((Ms, qs) => dM(ss, Ms.chunk) - dM(ss, qs.chunk)));
+        this.urls.request(gs.flatMap((ss => {
+          var Ms;
           let {
-            chunk: IF
-          } = FF;
-          return null !== (cF = IF.sequence) && void 0 !== cF ? cF : []
+            chunk: qs
+          } = ss;
+          return null !== (Ms = qs.sequence) && void 0 !== Ms ? Ms : []
         })));
-        for (const bF of iF) {
+        for (const vs of gs) {
           if (this.loading >= 3) return;
-          const FF = bF.chunk.startMs <= AF ? this.getUrl(bF.chunk) : null;
-          null !== FF && this.startLoad(bF, FF, this.load)
+          const ss = vs.chunk.startMs <= Ys ? this.getUrl(vs.chunk) : null;
+          null !== ss && this.startLoad(vs, ss, this.load)
         }
       }
-      replaceUrls(FF) {
-        this.urls.reset(oc(FF));
-        for (const cF of this.chunks) {
-          const IF = FF.find((FF => FF.startMs === cF.chunk.startMs && FF.endMs === cF.chunk.endMs));
-          void 0 !== IF && (cF.chunk = IF, "failed" === cF.status && (cF.status = "idle"))
+      replaceUrls(ss) {
+        this.urls.reset(XM(ss));
+        for (const Ms of this.chunks) {
+          const qs = ss.find((ss => ss.startMs === Ms.chunk.startMs && ss.endMs === Ms.chunk.endMs));
+          void 0 !== qs && (Ms.chunk = qs, "failed" === Ms.status && (Ms.status = "idle"))
         }
       }
       destroy() {
         this.destroyed = !0, this.urls.destroy()
       }
-      getUrl(FF) {
-        var cF;
-        if (void 0 === FF.sequence) return null !== (cF = FF.url) && void 0 !== cF ? cF : null;
-        const IF = this.urls.get(FF.sequence);
-        return "string" === typeof IF ? null : IF.url
+      getUrl(ss) {
+        var Ms;
+        if (void 0 === ss.sequence) return null !== (Ms = ss.url) && void 0 !== Ms ? Ms : null;
+        const qs = this.urls.get(ss.sequence);
+        return "string" === typeof qs ? null : qs.url
       }
-      startLoad(FF, cF, IF) {
-        FF.status = "loading", FF.attempts++, this.loading++, IF(cF).then((cF => {
-          this.destroyed || (FF.status = "loaded", FF.telemetry = cF, this.merge(), this.onLoaded())
-        })).catch((cF => {
-          this.destroyed || (console.error(`Failed to load replay telemetry for ${FF.chunk.startMs}-${FF.chunk.endMs}.`, cF), FF.status = FF.attempts < 2 ? "idle" : "failed", this.onFailed())
+      startLoad(ss, Ms, qs) {
+        ss.status = "loading", ss.attempts++, this.loading++, qs(Ms).then((Ms => {
+          this.destroyed || (ss.status = "loaded", ss.telemetry = Ms, this.merge(), this.onLoaded())
+        })).catch((Ms => {
+          this.destroyed || (console.error(`Failed to load replay telemetry for ${ss.chunk.startMs}-${ss.chunk.endMs}.`, Ms), ss.status = ss.attempts < 2 ? "idle" : "failed", this.onFailed())
         })).finally((() => {
           this.loading--
         }))
       }
       merge() {
-        const FF = function(FF) {
-          const cF = [];
-          let IF = !1;
-          for (const KF of FF) {
-            const FF = cF.at(-1);
-            if (null === KF.telemetry) {
-              IF = !1;
+        const ss = function(ss) {
+          const Ms = [];
+          let qs = !1;
+          for (const Ps of ss) {
+            const ss = Ms.at(-1);
+            if (null === Ps.telemetry) {
+              qs = !1;
               continue
             }
-            const sF = ic(KF.telemetry, KF.chunk);
-            void 0 !== FF && IF && KF.chunk.startMs <= FF.endMs + 1e3 ? (FF.telemetry.push(sF), FF.endMs = KF.chunk.endMs) : (cF.push({
-              telemetry: [sF],
-              endMs: KF.chunk.endMs
-            }), IF = !0)
+            const as = FM(Ps.telemetry, Ps.chunk);
+            void 0 !== ss && qs && Ps.chunk.startMs <= ss.endMs + 1e3 ? (ss.telemetry.push(as), ss.endMs = Ps.chunk.endMs) : (Ms.push({
+              telemetry: [as],
+              endMs: Ps.chunk.endMs
+            }), qs = !0)
           }
-          return cF.map((FF => ({
-            telemetry: bc(uc(FF.telemetry), FF.endMs),
-            endMs: FF.endMs
+          return Ms.map((ss => ({
+            telemetry: zM(vM(ss.telemetry), ss.endMs),
+            endMs: ss.endMs
           })))
         }(this.chunks);
-        this.merged = uc(FF.map((FF => FF.telemetry))), this.hidden = FF.flatMap((FF => function(FF, cF) {
-          const IF = [];
-          let KF = null;
+        this.merged = vM(ss.map((ss => ss.telemetry))), this.hidden = ss.flatMap((ss => function(ss, Ms) {
+          const qs = [];
+          let Ps = null;
           for (const {
-              atMs: sF,
-              event: AF
+              atMs: as,
+              event: Ys
             }
-            of FF.events) "hidden" === AF && null === KF ? KF = sF : "visible" === AF && null !== KF && (IF.push({
-            startMs: KF,
-            endMs: sF
-          }), KF = null);
-          return null !== KF && IF.push({
-            startMs: KF,
-            endMs: cF
-          }), dF(IF)
-        }(FF.telemetry, FF.endMs)))
+            of ss.events) "hidden" === Ys && null === Ps ? Ps = as : "visible" === Ys && null !== Ps && (qs.push({
+            startMs: Ps,
+            endMs: as
+          }), Ps = null);
+          return null !== Ps && qs.push({
+            startMs: Ps,
+            endMs: Ms
+          }), Ls(qs)
+        }(ss.telemetry, ss.endMs)))
       }
     }
 
-    function uc(FF) {
+    function vM(ss) {
       return {
-        inputRecorded: FF.some((FF => FF.keys.length > 0)),
-        frames: FF.flatMap((FF => FF.frames)),
-        states: FF.flatMap((FF => FF.states)),
-        events: FF.flatMap((FF => FF.events)),
-        actions: FF.flatMap((FF => FF.actions)),
-        keys: FF.flatMap((FF => FF.keys))
+        inputRecorded: ss.some((ss => ss.keys.length > 0)),
+        frames: ss.flatMap((ss => ss.frames)),
+        states: ss.flatMap((ss => ss.states)),
+        events: ss.flatMap((ss => ss.events)),
+        actions: ss.flatMap((ss => ss.actions)),
+        keys: ss.flatMap((ss => ss.keys))
       }
     }
 
-    function ic(FF, cF) {
+    function FM(ss, Ms) {
       const {
-        actions: IF
-      } = FF;
-      return !FF.inputRecorded || IF.length > 0 && IF[0].atMs <= cF.startMs + 1 ? FF : {
-        ...FF,
+        actions: qs
+      } = ss;
+      return !ss.inputRecorded || qs.length > 0 && qs[0].atMs <= Ms.startMs + 1 ? ss : {
+        ...ss,
         actions: [{
-          atMs: cF.startMs,
+          atMs: Ms.startMs,
           bits: 0
-        }, ...IF]
+        }, ...qs]
       }
     }
 
-    function bc(FF, cF) {
-      const IF = FF.actions.at(-1);
-      return void 0 === IF || 0 === IF.bits ? FF : {
-        ...FF,
-        actions: [...FF.actions, {
-          atMs: cF,
+    function zM(ss, Ms) {
+      const qs = ss.actions.at(-1);
+      return void 0 === qs || 0 === qs.bits ? ss : {
+        ...ss,
+        actions: [...ss.actions, {
+          atMs: Ms,
           bits: 0
         }]
       }
     }
 
-    function oc(FF) {
-      return FF.flatMap((FF => {
+    function XM(ss) {
+      return ss.flatMap((ss => {
         let {
-          sequence: cF,
-          url: IF
-        } = FF;
-        return void 0 === cF || void 0 === IF ? [] : [{
-          sequence: cF,
-          url: IF
+          sequence: Ms,
+          url: qs
+        } = ss;
+        return void 0 === Ms || void 0 === qs ? [] : [{
+          sequence: Ms,
+          url: qs
         }]
       }))
     }
 
-    function rc(FF, cF) {
-      return FF < cF.startMs ? cF.startMs - FF : FF > cF.endMs ? 2 * (FF - cF.endMs) : 0
+    function dM(ss, Ms) {
+      return ss < Ms.startMs ? Ms.startMs - ss : ss > Ms.endMs ? 2 * (ss - Ms.endMs) : 0
     }
-    class Gc {
-      constructor(FF, cF, IF, KF) {
-        this.data = FF, this.domClock = cF, this.timeline = IF, this.options = KF, this.telemetry = void 0, this.activity = null, this.markerList = [], this.inactiveRangeList = [], this.videoGapRanges = [], this.telemetry = new Ac(FF.telemetryChunks, KF.loadTelemetryChunk, (() => {
+    class oM {
+      constructor(ss, Ms, qs, Ps) {
+        this.data = ss, this.domClock = Ms, this.timeline = qs, this.options = Ps, this.telemetry = void 0, this.activity = null, this.markerList = [], this.inactiveRangeList = [], this.videoGapRanges = [], this.telemetry = new gM(ss.telemetryChunks, Ps.loadTelemetryChunk, (() => {
           this.rebuild()
-        }), KF.onTelemetryFailed, KF.telemetryUrls), this.rebuild()
+        }), Ps.onTelemetryFailed, Ps.telemetryUrls), this.rebuild()
       }
       get markers() {
         return this.markerList
@@ -890,263 +890,263 @@ export const modules = {
       get telemetryChunksLoaded() {
         return this.telemetry.loadedCount
       }
-      update(FF, cF) {
-        this.telemetry.update(FF, this.timeline, cF)
+      update(ss, Ms) {
+        this.telemetry.update(ss, this.timeline, Ms)
       }
-      replaceTelemetryUrls(FF) {
-        this.telemetry.replaceUrls(FF)
+      replaceTelemetryUrls(ss) {
+        this.telemetry.replaceUrls(ss)
       }
       destroy() {
         this.telemetry.destroy()
       }
-      isHiddenAt(FF) {
-        return this.telemetry.hiddenRanges.some(kc(FF))
+      isHiddenAt(ss) {
+        return this.telemetry.hiddenRanges.some(BM(ss))
       }
-      isVideoGapAt(FF) {
-        return this.videoGapRanges.some(kc(FF))
+      isVideoGapAt(ss) {
+        return this.videoGapRanges.some(BM(ss))
       }
       rebuild() {
-        const FF = this.telemetry.telemetry,
-          cF = this.telemetry.hiddenRanges;
-        var IF, KF;
-        this.videoGapRanges = NF(FF.frames, this.data.videoSegments, cF), null !== this.activity && (IF = this.activity.hidden, KF = cF, IF.length === KF.length && IF.every(((FF, cF) => FF.startMs === KF[cF].startMs && FF.endMs === KF[cF].endMs))) || (this.activity = {
-          hidden: cF,
-          xB: Fc(this.data.domEvents, this.domClock, cF)
-        }), this.inactiveRangeList = function(FF, cF, IF, KF) {
-          const sF = [...cF];
-          if (FF.length > 0) {
-            let cF = IF.startMs;
-            for (const AF of [...FF, {
-                startMs: IF.endMs,
-                endMs: IF.endMs
+        const ss = this.telemetry.telemetry,
+          Ms = this.telemetry.hiddenRanges;
+        var qs, Ps;
+        this.videoGapRanges = Vs(ss.frames, this.data.videoSegments, Ms), null !== this.activity && (qs = this.activity.hidden, Ps = Ms, qs.length === Ps.length && qs.every(((ss, Ms) => ss.startMs === Ps[Ms].startMs && ss.endMs === Ps[Ms].endMs))) || (this.activity = {
+          hidden: Ms,
+          GJ: qM(this.data.domEvents, this.domClock, Ms)
+        }), this.inactiveRangeList = function(ss, Ms, qs, Ps) {
+          const as = [...Ms];
+          if (ss.length > 0) {
+            let Ms = qs.startMs;
+            for (const Ys of [...ss, {
+                startMs: qs.endMs,
+                endMs: qs.endMs
               }]) {
-              const FF = AF.startMs - 1e3;
-              FF - cF >= KF && sF.push({
-                startMs: cF,
-                endMs: FF
-              }), cF = Math.max(cF, AF.endMs)
+              const ss = Ys.startMs - 1e3;
+              ss - Ms >= Ps && as.push({
+                startMs: Ms,
+                endMs: ss
+              }), Ms = Math.max(Ms, Ys.endMs)
             }
           }
-          return dF(sF).filter((FF => FF.endMs - FF.startMs >= KF))
-        }(this.activity.xB, cF, this.timeline, this.options.inactivityThresholdMs), this.markerList = function(FF) {
+          return Ls(as).filter((ss => ss.endMs - ss.startMs >= Ps))
+        }(this.activity.GJ, Ms, this.timeline, this.options.inactivityThresholdMs), this.markerList = function(ss) {
           const {
-            timeline: cF
-          } = FF;
-          return [...cc(FF.domEvents, FF.domClock), ...FF.telemetry.events.filter((FF => {
+            timeline: Ms
+          } = ss;
+          return [...PM(ss.domEvents, ss.domClock), ...ss.telemetry.events.filter((ss => {
             let {
-              event: cF
-            } = FF;
-            return "contextLost" === cF
-          })).map((FF => {
+              event: Ms
+            } = ss;
+            return "contextLost" === Ms
+          })).map((ss => {
             let {
-              atMs: cF
-            } = FF;
+              atMs: Ms
+            } = ss;
             return {
               kind: "graphicsCrash",
-              atMs: cF
+              atMs: Ms
             }
-          })), ...FF.hidden.map((FF => ({
+          })), ...ss.hidden.map((ss => ({
             kind: "hidden",
-            atMs: FF.startMs,
-            endMs: FF.endMs
-          }))), ...FF.extraMarkers].filter((FF => FF.atMs >= cF.startMs && FF.atMs <= cF.endMs && (cF.contains(FF.atMs) || cF.contains(FF.atMs - 1)))).sort(((FF, cF) => FF.atMs - cF.atMs))
+            atMs: ss.startMs,
+            endMs: ss.endMs
+          }))), ...ss.extraMarkers].filter((ss => ss.atMs >= Ms.startMs && ss.atMs <= Ms.endMs && (Ms.contains(ss.atMs) || Ms.contains(ss.atMs - 1)))).sort(((ss, Ms) => ss.atMs - Ms.atMs))
         }({
           domEvents: this.data.domEvents,
           domClock: this.domClock,
-          telemetry: FF,
+          telemetry: ss,
           extraMarkers: this.data.markers,
-          hidden: cF,
+          hidden: Ms,
           timeline: this.timeline
         })
       }
     }
 
-    function kc(FF) {
-      return cF => FF >= cF.startMs && FF < cF.endMs
+    function BM(ss) {
+      return Ms => ss >= Ms.startMs && ss < Ms.endMs
     }
-    class Qc {
+    class OM {
       constructor() {
         this.addedAt = new Map, this.settleQueued = !1, this.plugin = {
-          handler: (FF, cF, IF) => {
+          handler: (ss, Ms, qs) => {
             let {
-              replayer: KF
-            } = IF;
-            this.record(FF), cF && !this.settleQueued && (this.settleQueued = !0, queueMicrotask((() => {
-              this.settleQueued = !1, this.settle(KF)
+              replayer: Ps
+            } = qs;
+            this.record(ss), Ms && !this.settleQueued && (this.settleQueued = !0, queueMicrotask((() => {
+              this.settleQueued = !1, this.settle(Ps)
             })))
           }
         }
       }
-      settle(FF) {
-        const cF = FF.iframe.contentDocument;
-        if (null === cF || void 0 === cF || !cF.documentElement.classList.contains("rrweb-paused")) return;
-        const IF = FF.getMetaData().startTime + FF.getCurrentTime();
-        ! function(FF, cF, IF, KF) {
-          for (const sF of FF) {
-            const FF = sF.effect,
-              AF = IF.get(cF.getId(FF.target)),
-              uF = void 0 === AF ? 1 / 0 : KF - AF,
-              iF = Math.min(Math.max(uF, Number(sF.currentTime)), Number(FF.getComputedTiming().endTime));
-            Number.isFinite(iF) && (sF.currentTime = iF)
+      settle(ss) {
+        const Ms = ss.iframe.contentDocument;
+        if (null === Ms || void 0 === Ms || !Ms.documentElement.classList.contains("rrweb-paused")) return;
+        const qs = ss.getMetaData().startTime + ss.getCurrentTime();
+        ! function(ss, Ms, qs, Ps) {
+          for (const as of ss) {
+            const ss = as.effect,
+              Ys = qs.get(Ms.getId(ss.target)),
+              bs = void 0 === Ys ? 1 / 0 : Ps - Ys,
+              gs = Math.min(Math.max(bs, Number(as.currentTime)), Number(ss.getComputedTiming().endTime));
+            Number.isFinite(gs) && (as.currentTime = gs)
           }
-        }(cF.getAnimations(), FF.getMirror(), this.addedAt, IF)
+        }(Ms.getAnimations(), ss.getMirror(), this.addedAt, qs)
       }
-      record(FF) {
-        if (FF.type === TF.d.FullSnapshot) this.addedAt.clear();
-        else if (FF.type === TF.d.IncrementalSnapshot && FF.data.source === TF.e.Mutation) {
+      record(ss) {
+        if (ss.type === xs.e.FullSnapshot) this.addedAt.clear();
+        else if (ss.type === xs.e.IncrementalSnapshot && ss.data.source === xs.i.Mutation) {
           for (const {
-              id: cF
+              id: Ms
             }
-            of FF.data.removes) this.addedAt.delete(cF);
+            of ss.data.removes) this.addedAt.delete(Ms);
           for (const {
-              node: cF
+              node: Ms
             }
-            of FF.data.adds) this.addedAt.set(cF.id, FF.timestamp)
+            of ss.data.adds) this.addedAt.set(Ms.id, ss.timestamp)
         }
       }
     }
-    const Yc = new Set(["src", "href", "xlink:href", "poster", "data", "background", "lowsrc", "dynsrc", "manifest", "icon", "action", "formaction", "ping", "codebase", "archive", "longdesc", "rr_src", "rr_dataurl"]),
-      zc = new Set(["srcset", "imagesrcset"]),
-      Bc = new Set(["to", "from", "by", "values"]),
-      Jc = new Set(["srcdoc", "http-equiv", "attributionsrc"]),
-      Sc = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^"')\s]*))\s*\)|@import\s*(?:"([^"]*)"|'([^']*)')|"\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^"]*)"|'\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^']*)'/gi,
-      Vc = /url\(|@import|image-set|\\|["']\s*(?:[a-z][a-z\d+.-]*:|\/\/)/i,
-      tc = /\\(?:([\da-f]{1,6})\s?|(.))/gis,
-      Rc = /url\(|@import(?!\s*"")|\/\\|\\[/\\]/i,
-      pc = /^(?:[a-z][a-z\d+.-]*:|\/\/|\\\\)/i,
-      fc = /^data:image\/(?!svg)/i,
-      Mc = "about:invalid";
+    const JM = new Set(["src", "href", "xlink:href", "poster", "data", "background", "lowsrc", "dynsrc", "manifest", "icon", "action", "formaction", "ping", "codebase", "archive", "longdesc", "rr_src", "rr_dataurl"]),
+      iM = new Set(["srcset", "imagesrcset"]),
+      DM = new Set(["to", "from", "by", "values"]),
+      tM = new Set(["srcdoc", "http-equiv", "attributionsrc"]),
+      GM = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^"')\s]*))\s*\)|@import\s*(?:"([^"]*)"|'([^']*)')|"\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^"]*)"|'\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^']*)'/gi,
+      ZM = /url\(|@import|image-set|\\|["']\s*(?:[a-z][a-z\d+.-]*:|\/\/)/i,
+      UM = /\\(?:([\da-f]{1,6})\s?|(.))/gis,
+      QM = /url\(|@import(?!\s*"")|\/\\|\\[/\\]/i,
+      WM = /^(?:[a-z][a-z\d+.-]*:|\/\/|\\\\)/i,
+      EM = /^data:image\/(?!svg)/i,
+      cM = "about:invalid";
 
-    function ec(FF, cF) {
+    function SM(ss, Ms) {
       let {
-        hosts: IF
-      } = cF, KF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const sF = FF.trim();
-      if (/[\\\u0000-\u001f]/.test(sF)) return !1;
-      if (!pc.test(sF)) return !0;
-      let AF;
+        hosts: qs
+      } = Ms, Ps = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const as = ss.trim();
+      if (/[\\\u0000-\u001f]/.test(as)) return !1;
+      if (!WM.test(as)) return !0;
+      let Ys;
       try {
-        AF = new URL(sF.startsWith("//") ? `https:${sF}` : sF)
+        Ys = new URL(as.startsWith("//") ? `https:${as}` : as)
       } catch {
         return !1
       }
-      return "data:" === AF.protocol ? KF ? "text/css" !== sF.slice(5).split(/[,;]/)[0].trim().toLowerCase() : fc.test(sF) : "blob:" === AF.protocol || ("http:" === AF.protocol || "https:" === AF.protocol) && IF.some((FF => AF.hostname === FF || AF.hostname.endsWith(`.${FF}`)))
+      return "data:" === Ys.protocol ? Ps ? "text/css" !== as.slice(5).split(/[,;]/)[0].trim().toLowerCase() : EM.test(as) : "blob:" === Ys.protocol || ("http:" === Ys.protocol || "https:" === Ys.protocol) && qs.some((ss => Ys.hostname === ss || Ys.hostname.endsWith(`.${ss}`)))
     }
 
-    function Dc(FF, cF) {
-      return FF.replace(Sc, (function(FF) {
-        for (var IF = arguments.length, KF = new Array(IF > 1 ? IF - 1 : 0), sF = 1; sF < IF; sF++) KF[sF - 1] = arguments[sF];
-        if (ec(KF.slice(0, 7).find((FF => "string" === typeof FF)), cF, !0)) return FF;
-        const AF = FF.slice(0, 4).toLowerCase();
-        return "url(" === AF ? `url("${Mc}")` : "@imp" === AF ? `@import "${Mc}"` : `"${Mc}"`
+    function pM(ss, Ms) {
+      return ss.replace(GM, (function(ss) {
+        for (var qs = arguments.length, Ps = new Array(qs > 1 ? qs - 1 : 0), as = 1; as < qs; as++) Ps[as - 1] = arguments[as];
+        if (SM(Ps.slice(0, 7).find((ss => "string" === typeof ss)), Ms, !0)) return ss;
+        const Ys = ss.slice(0, 4).toLowerCase();
+        return "url(" === Ys ? `url("${cM}")` : "@imp" === Ys ? `@import "${cM}"` : `"${cM}"`
       }))
     }
 
-    function Lc(FF) {
-      return Rc.test(FF.replace(Sc, '""'))
+    function HM(ss) {
+      return QM.test(ss.replace(GM, '""'))
     }
 
-    function Cc(FF) {
-      let cF = "between";
-      for (let IF = 0; IF < FF.length; IF++) {
-        const KF = FF[IF];
-        if ("/" === KF && "*" === FF[IF + 1]) {
-          if (IF = FF.indexOf("*/", IF + 2), -1 === IF) return "open";
-          IF++, cF = "between"
-        } else if ('"' === KF || "'" === KF) {
-          for (IF++; IF < FF.length && FF[IF] !== KF && !/[\n\r\f]/.test(FF[IF]); IF++) "\\" === FF[IF] && IF++;
-          if (IF >= FF.length) return "open";
-          cF = "token"
-        } else "\\" === KF ? (IF++, cF = "token") : ";" === KF || "{" === KF || "}" === KF ? cF = "between" : /\s/.test(KF) || (cF = "token")
+    function KM(ss) {
+      let Ms = "between";
+      for (let qs = 0; qs < ss.length; qs++) {
+        const Ps = ss[qs];
+        if ("/" === Ps && "*" === ss[qs + 1]) {
+          if (qs = ss.indexOf("*/", qs + 2), -1 === qs) return "open";
+          qs++, Ms = "between"
+        } else if ('"' === Ps || "'" === Ps) {
+          for (qs++; qs < ss.length && ss[qs] !== Ps && !/[\n\r\f]/.test(ss[qs]); qs++) "\\" === ss[qs] && qs++;
+          if (qs >= ss.length) return "open";
+          Ms = "token"
+        } else "\\" === Ps ? (qs++, Ms = "token") : ";" === Ps || "{" === Ps || "}" === Ps ? Ms = "between" : /\s/.test(Ps) || (Ms = "token")
       }
-      return cF
+      return Ms
     }
 
-    function xc(FF, cF) {
-      const IF = Dc(FF, cF);
-      if (Lc(IF) || "open" === Cc(IF)) return "";
-      if (!IF.includes("\\")) return IF;
-      const KF = function(FF) {
-        return FF.replace(tc, ((FF, cF, IF) => void 0 !== cF ? String.fromCodePoint(Math.min(parseInt(cF, 16), 1114111)) : null !== IF && void 0 !== IF ? IF : ""))
-      }(IF);
-      return Dc(KF, cF) !== KF || Lc(KF) ? "" : IF
+    function nM(ss, Ms) {
+      const qs = pM(ss, Ms);
+      if (HM(qs) || "open" === KM(qs)) return "";
+      if (!qs.includes("\\")) return qs;
+      const Ps = function(ss) {
+        return ss.replace(UM, ((ss, Ms, qs) => void 0 !== Ms ? String.fromCodePoint(Math.min(parseInt(Ms, 16), 1114111)) : null !== qs && void 0 !== qs ? qs : ""))
+      }(qs);
+      return pM(Ps, Ms) !== Ps || HM(Ps) ? "" : qs
     }
 
-    function ac(FF, cF) {
-      const IF = Vc.test(FF) ? xc(FF, cF) : FF;
-      return IF.split("/* rr_split */").every((FF => "between" === Cc(FF))) ? IF : ""
+    function IM(ss, Ms) {
+      const qs = ZM.test(ss) ? nM(ss, Ms) : ss;
+      return qs.split("/* rr_split */").every((ss => "between" === KM(ss))) ? qs : ""
     }
 
-    function qc(FF, cF, IF) {
-      if ("string" === typeof cF) {
-        const KF = FF.toLowerCase();
-        if (Jc.has(KF)) return null;
-        if (zc.has(KF)) return function(FF, cF) {
-          return FF.split(",").every((FF => {
-            const IF = FF.trim().split(/\s+/)[0];
-            return void 0 === IF || "" === IF || ec(IF, cF)
+    function kM(ss, Ms, qs) {
+      if ("string" === typeof Ms) {
+        const Ps = ss.toLowerCase();
+        if (tM.has(Ps)) return null;
+        if (iM.has(Ps)) return function(ss, Ms) {
+          return ss.split(",").every((ss => {
+            const qs = ss.trim().split(/\s+/)[0];
+            return void 0 === qs || "" === qs || SM(qs, Ms)
           }))
-        }(cF, IF) ? cF : null;
-        if (Bc.has(KF)) {
-          return cF.split(";").every((FF => ec(FF, IF))) ? qc("", cF, IF) : null
+        }(Ms, qs) ? Ms : null;
+        if (DM.has(Ps)) {
+          return Ms.split(";").every((ss => SM(ss, qs))) ? kM("", Ms, qs) : null
         }
-        return Yc.has(KF) ? ec(cF, IF) ? cF : null : "_csstext" === KF ? ac(cF, IF) : Vc.test(cF) ? xc(cF, IF) : cF
+        return JM.has(Ps) ? SM(Ms, qs) ? Ms : null : "_csstext" === Ps ? IM(Ms, qs) : ZM.test(Ms) ? nM(Ms, qs) : Ms
       }
-      if (Array.isArray(cF)) return cF.map((FF => qc("", FF, IF)));
-      if (null !== cF && "object" === typeof cF) {
-        const KF = "style" === FF.toLowerCase(),
-          sF = {};
-        for (const [FF, uF] of Object.entries(cF)) sF[FF] = qc(KF ? "" : FF, uF, IF);
+      if (Array.isArray(Ms)) return Ms.map((ss => kM("", ss, qs)));
+      if (null !== Ms && "object" === typeof Ms) {
+        const Ps = "style" === ss.toLowerCase(),
+          as = {};
+        for (const [ss, bs] of Object.entries(Ms)) as[ss] = kM(Ps ? "" : ss, bs, qs);
         const {
-          id: AF
-        } = sF;
-        if ("number" === typeof AF && IF.styleTextIds.has(AF))
-          for (const FF of ["textContent", "value"]) {
-            const cF = sF[FF];
-            "string" === typeof cF && (sF[FF] = ac(cF, IF))
+          id: Ys
+        } = as;
+        if ("number" === typeof Ys && qs.styleTextIds.has(Ys))
+          for (const ss of ["textContent", "value"]) {
+            const Ms = as[ss];
+            "string" === typeof Ms && (as[ss] = IM(Ms, qs))
           }
-        return sF
+        return as
       }
-      return cF
+      return Ms
     }
 
-    function Pc(FF, cF) {
-      const IF = (FF, KF) => {
-        if (null === FF || "object" !== typeof FF) return;
-        const sF = FF;
-        if (cF(sF, KF), Array.isArray(sF.childNodes))
-          for (const cF of sF.childNodes) IF(cF, sF.id)
+    function xM(ss, Ms) {
+      const qs = (ss, Ps) => {
+        if (null === ss || "object" !== typeof ss) return;
+        const as = ss;
+        if (Ms(as, Ps), Array.isArray(as.childNodes))
+          for (const Ms of as.childNodes) qs(Ms, as.id)
       };
-      for (const KF of FF) {
-        const FF = KF.data;
-        if (KF.type === TF.d.FullSnapshot) IF(null === FF || void 0 === FF ? void 0 : FF.node, null);
-        else if (KF.type === TF.d.IncrementalSnapshot && Array.isArray(null === FF || void 0 === FF ? void 0 : FF.adds))
-          for (const cF of FF.adds) IF(null === cF || void 0 === cF ? void 0 : cF.node, null === cF || void 0 === cF ? void 0 : cF.parentId)
+      for (const Ps of ss) {
+        const ss = Ps.data;
+        if (Ps.type === xs.e.FullSnapshot) qs(null === ss || void 0 === ss ? void 0 : ss.node, null);
+        else if (Ps.type === xs.e.IncrementalSnapshot && Array.isArray(null === ss || void 0 === ss ? void 0 : ss.adds))
+          for (const Ms of ss.adds) qs(null === Ms || void 0 === Ms ? void 0 : Ms.node, null === Ms || void 0 === Ms ? void 0 : Ms.parentId)
       }
     }
 
-    function Tc(FF) {
-      const cF = new Set,
-        IF = [];
-      Pc(FF, ((FF, KF) => {
+    function LM(ss) {
+      const Ms = new Set,
+        qs = [];
+      xM(ss, ((ss, Ps) => {
         let {
-          id: sF,
-          tagName: AF
-        } = FF;
-        "number" === typeof sF && ("string" === typeof AF && "style" === AF.toLowerCase() && cF.add(sF), IF.push({
-          id: sF,
-          parentId: KF
+          id: as,
+          tagName: Ys
+        } = ss;
+        "number" === typeof as && ("string" === typeof Ys && "style" === Ys.toLowerCase() && Ms.add(as), qs.push({
+          id: as,
+          parentId: Ps
         }))
       }));
-      const KF = new Set;
+      const Ps = new Set;
       for (const {
-          id: sF,
-          parentId: AF
+          id: as,
+          parentId: Ys
         }
-        of IF) "number" === typeof AF && cF.has(AF) && KF.add(sF);
-      return KF
+        of qs) "number" === typeof Ys && Ms.has(Ys) && Ps.add(as);
+      return Ps
     }
-    const dc = {
+    const TM = {
         coarse: {
           pointer: "coarse",
           "any-pointer": "coarse",
@@ -1160,133 +1160,133 @@ export const modules = {
           "any-hover": "hover"
         }
       },
-      Xc = {
+      lM = {
         pointer: ["none", "coarse", "fine"],
         "any-pointer": ["none", "coarse", "fine"],
         hover: ["none", "hover"],
         "any-hover": ["none", "hover"]
       },
-      yc = "(min-width: 0px)",
-      lc = "(not (min-width: 0px))",
-      Hc = /@media\b[^{;]*/gi,
-      Oc = /\(\s*((?:any-)?(?:pointer|hover))\s*(?::\s*([a-z]+)\s*)?\)/gi,
-      Uc = /([{;]\s*)(mask-clip\s*:\s*([^;}]*\btext\b[^;}]*))/gi,
-      hc = new Set(["_cssText", "rule", "replace", "replaceSync"]);
+      AM = "(min-width: 0px)",
+      fM = "(not (min-width: 0px))",
+      RM = /@media\b[^{;]*/gi,
+      yM = /\(\s*((?:any-)?(?:pointer|hover))\s*(?::\s*([a-z]+)\s*)?\)/gi,
+      CM = /([{;]\s*)(mask-clip\s*:\s*([^;}]*\btext\b[^;}]*))/gi,
+      eM = new Set(["_cssText", "rule", "replace", "replaceSync"]);
 
-    function mc(FF) {
-      const cF = FF.attributes,
-        IF = null === cF || void 0 === cF ? void 0 : cF.rel,
-        KF = null === cF || void 0 === cF ? void 0 : cF.href;
-      return "link" === FF.tagName && "string" === typeof IF && IF.toLowerCase().split(/\s+/).includes("stylesheet") && "string" === typeof KF ? KF : null
+    function hM(ss) {
+      const Ms = ss.attributes,
+        qs = null === Ms || void 0 === Ms ? void 0 : Ms.rel,
+        Ps = null === Ms || void 0 === Ms ? void 0 : Ms.href;
+      return "link" === ss.tagName && "string" === typeof qs && qs.toLowerCase().split(/\s+/).includes("stylesheet") && "string" === typeof Ps ? Ps : null
     }
 
-    function nc(FF) {
-      const cF = new Map;
-      Pc(FF, (FF => {
-        const IF = mc(FF);
-        null !== IF && cF.set(FF.id, IF)
+    function NM(ss) {
+      const Ms = new Map;
+      xM(ss, (ss => {
+        const qs = hM(ss);
+        null !== qs && Ms.set(ss.id, qs)
       }));
-      const IF = new Map;
-      for (const sF of FF) {
-        const FF = sF.data;
-        if (sF.type === TF.d.IncrementalSnapshot && (null === FF || void 0 === FF ? void 0 : FF.source) === TF.e.Mutation)
-          for (const sF of null !== (KF = FF.attributes) && void 0 !== KF ? KF : []) {
-            var KF;
-            const FF = sF.attributes._cssText,
-              AF = cF.get(sF.id);
-            "string" !== typeof FF || void 0 === AF || IF.has(AF) || IF.set(AF, FF)
+      const qs = new Map;
+      for (const as of ss) {
+        const ss = as.data;
+        if (as.type === xs.e.IncrementalSnapshot && (null === ss || void 0 === ss ? void 0 : ss.source) === xs.i.Mutation)
+          for (const as of null !== (Ps = ss.attributes) && void 0 !== Ps ? Ps : []) {
+            var Ps;
+            const ss = as.attributes._cssText,
+              Ys = Ms.get(as.id);
+            "string" !== typeof ss || void 0 === Ys || qs.has(Ys) || qs.set(Ys, ss)
           }
       }
-      return IF
+      return qs
     }
 
-    function Zc(FF, cF, IF) {
-      var KF;
-      if ("string" === typeof FF) {
-        if (!cF) return FF;
-        const KF = function(FF) {
-          return FF.replace(Uc, "$1-webkit-mask-clip: $3; $2")
-        }(FF);
-        return null === IF.pointer ? KF : function(FF, cF) {
-          return FF.replace(Hc, (FF => FF.replace(Oc, ((FF, IF, KF) => {
-            const sF = IF.toLowerCase(),
-              AF = dc[cF][sF];
-            if (void 0 === KF) return "none" === AF ? lc : yc;
-            const uF = KF.toLowerCase();
-            return Xc[sF].includes(uF) ? uF === AF ? yc : lc : FF
+    function uM(ss, Ms, qs) {
+      var Ps;
+      if ("string" === typeof ss) {
+        if (!Ms) return ss;
+        const Ps = function(ss) {
+          return ss.replace(CM, "$1-webkit-mask-clip: $3; $2")
+        }(ss);
+        return null === qs.pointer ? Ps : function(ss, Ms) {
+          return ss.replace(RM, (ss => ss.replace(yM, ((ss, qs, Ps) => {
+            const as = qs.toLowerCase(),
+              Ys = TM[Ms][as];
+            if (void 0 === Ps) return "none" === Ys ? fM : AM;
+            const bs = Ps.toLowerCase();
+            return lM[as].includes(bs) ? bs === Ys ? AM : fM : ss
           }))))
-        }(KF, IF.pointer)
+        }(Ps, qs.pointer)
       }
-      if (Array.isArray(FF)) {
-        let cF = !1;
-        const KF = FF.map((FF => {
-          const KF = Zc(FF, !1, IF);
-          return cF ||= KF !== FF, KF
+      if (Array.isArray(ss)) {
+        let Ms = !1;
+        const Ps = ss.map((ss => {
+          const Ps = uM(ss, !1, qs);
+          return Ms ||= Ps !== ss, Ps
         }));
-        return cF ? KF : FF
+        return Ms ? Ps : ss
       }
-      if (null === FF || "object" !== typeof FF) return FF;
-      const sF = function(FF, cF) {
-          const IF = FF.attributes,
-            KF = mc(FF),
-            sF = null !== KF && void 0 === (null === IF || void 0 === IF ? void 0 : IF._cssText) ? cF.sheets.get(KF) : void 0;
-          return void 0 === sF ? FF : {
-            ...FF,
+      if (null === ss || "object" !== typeof ss) return ss;
+      const as = function(ss, Ms) {
+          const qs = ss.attributes,
+            Ps = hM(ss),
+            as = null !== Ps && void 0 === (null === qs || void 0 === qs ? void 0 : qs._cssText) ? Ms.sheets.get(Ps) : void 0;
+          return void 0 === as ? ss : {
+            ...ss,
             attributes: {
-              ...IF,
-              _cssText: sF
+              ...qs,
+              _cssText: as
             }
           }
-        }(FF, IF),
+        }(ss, qs),
         {
-          id: AF
-        } = sF,
-        uF = "number" === typeof AF && IF.styleTextIds.has(AF);
-      let iF = null;
-      for (const [bF, oF] of Object.entries(sF)) {
-        const FF = Zc(oF, hc.has(bF) || uF && ("textContent" === bF || "value" === bF), IF);
-        FF !== oF && (iF ??= {
-          ...sF
-        }, iF[bF] = FF)
+          id: Ys
+        } = as,
+        bs = "number" === typeof Ys && qs.styleTextIds.has(Ys);
+      let gs = null;
+      for (const [vs, Fs] of Object.entries(as)) {
+        const ss = uM(Fs, eM.has(vs) || bs && ("textContent" === vs || "value" === vs), qs);
+        ss !== Fs && (gs ??= {
+          ...as
+        }, gs[vs] = ss)
       }
-      return null !== (KF = iF) && void 0 !== KF ? KF : sF
+      return null !== (Ps = gs) && void 0 !== Ps ? Ps : as
     }
-    const jc = "brv-styles",
-      Nc = [".brv-video-layer { position: absolute !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }", ".brv-video-layer { overflow: hidden !important; pointer-events: none !important; background: none !important; transform: none !important; }", ".brv-video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-video { object-fit: fill !important; visibility: hidden !important; }", ".brv-video.brv-video-shown { visibility: visible !important; }", ".brv-still { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-still { object-fit: fill !important; visibility: hidden !important; max-width: none !important; }", ".brv-still.brv-still-shown { visibility: visible !important; }"],
-      wc = `\n.brv-player {\n\t--brv-bg: #22283b;\n\t--brv-panel: #2b3249;\n\t--brv-text: #f2f2f2;\n\t--brv-muted: #a4a4a4;\n\t--brv-accent: #ffb914;\n\t--brv-track: #3c4b68;\n\t--brv-fps: #1dd06d;\n\t--brv-low-fps: #e34f4f;\n\t--brv-inactive: rgba(164, 164, 164, 0.18);\n\t--brv-video-gap: rgba(10, 12, 20, 0.62);\n\t--brv-marker-error: #fc6464;\n\t--brv-marker-death: #6ec1ff;\n\t--brv-marker-note: #fcd373;\n\t--brv-key-press: #a4a4a4;\n\t--brv-key-unbound: #ff5a5a;\n\tdisplay: flex;\n\tflex-direction: column;\n\tmin-height: 0;\n\tbackground: var(--brv-bg);\n\tcolor: var(--brv-text);\n\tfont: inherit;\n\toutline: none;\n\tuser-select: none;\n}\n.brv-player:focus-visible { box-shadow: inset 0 0 0 2px var(--brv-accent); }\n.brv-player:fullscreen { width: 100%; height: 100%; }\n.brv-viewport { position: relative; flex: 1 1 auto; min-height: 12rem; overflow: hidden; background: #000; cursor: pointer; }\n.brv-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.brv-stage .replayer-wrapper { position: relative; }\n.brv-stage .replayer-wrapper > iframe { position: relative; z-index: 1; display: block; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }\n.brv-stage .replayer-mouse { position: absolute; z-index: 2; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain; transition: left 0.05s linear, top 0.05s linear; }\n.brv-stage .replayer-mouse.touch-device { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: none; border: 3px solid transparent; border-radius: 50%; }\n.brv-stage .replayer-mouse.touch-device.touch-active { border-color: color-mix(in srgb, var(--brv-accent) 90%, transparent); }\n.brv-stage .replayer-mouse-tail { position: absolute; pointer-events: none; }\n${Nc.join("\n")}\n.brv-video-layer { z-index: 0; }\n.brv-stage-video-only .brv-video-layer { inset: 0; }\n.brv-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; color: var(--brv-text); background: rgba(0, 0, 0, 0.55); pointer-events: none; }\n.brv-seekbar { position: relative; height: 2.75rem; margin: 0.5rem 0.75rem 0; cursor: pointer; touch-action: none; }\n.brv-seekbar-track { position: absolute; left: 0; right: 0; top: 0; height: 1.75rem; background: var(--brv-track); overflow: hidden; }\n.brv-seekbar-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; }\n.brv-seekbar-video-gap { position: absolute; top: 0; bottom: 0; background: var(--brv-video-gap); box-shadow: inset 0 -2px 0 var(--brv-muted); }\n.brv-seekbar-inactive { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, var(--brv-inactive) 0 4px, transparent 4px 8px); }\n.brv-seekbar-progress { position: absolute; left: 0; top: 0; bottom: 0; width: var(--brv-position, 0); background: color-mix(in srgb, var(--brv-accent) 18%, transparent); pointer-events: none; }\n.brv-seekbar-hover { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255, 255, 255, 0.6); pointer-events: none; }\n.brv-seekbar-playhead { position: absolute; left: var(--brv-position, 0); top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--brv-accent); pointer-events: none; }\n.brv-seekbar-markers { position: absolute; left: 0; right: 0; top: 1.75rem; height: 1rem; }\n.brv-seekbar-with-input { height: 3.25rem; }\n.brv-seekbar-input { position: absolute; left: 0; top: calc(1.75rem + 2px); width: 100%; height: 0.4rem; background: color-mix(in srgb, var(--brv-track) 55%, transparent); }\n.brv-seekbar-with-input .brv-seekbar-markers { top: calc(2.15rem + 4px); }\n.brv-input { position: absolute; right: 0.75rem; bottom: 0.75rem; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; pointer-events: none; font-size: 0.8rem; }\n.brv-input-slot { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }\n.brv-input-press { padding: 0.15rem 0.5rem; color: var(--brv-text); background: rgba(0, 0, 0, 0.7); white-space: nowrap; }\n.brv-input-press-unbound { background: color-mix(in srgb, var(--brv-key-unbound) 85%, black); font-weight: bold; }\n.brv-input-devices { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0.4rem; background: rgba(0, 0, 0, 0.7); }\n.brv-keys { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }\n.brv-keys-row { display: flex; gap: 0.2rem; }\n.brv-key { min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; color: var(--brv-muted); border: 1px solid var(--brv-muted); font-size: 0.7rem; }\n.brv-key-wide { min-width: 4.5rem; }\n.brv-key-held { color: #000; background: var(--brv-accent); border-color: var(--brv-accent); }\n.brv-mouse { position: relative; width: 2.4rem; height: 3.4rem; border: 1px solid var(--brv-muted); border-radius: 1.05rem 1.05rem 0.9rem 0.9rem; overflow: hidden; } /* round by design: the mouse's body */\n.brv-mouse-left, .brv-mouse-right { position: absolute; top: 0; width: 50%; height: 45%; box-sizing: border-box; border-bottom: 1px solid var(--brv-muted); }\n.brv-mouse-left { left: 0; border-right: 1px solid var(--brv-muted); }\n.brv-mouse-right { right: 0; }\n.brv-mouse-middle { position: absolute; left: calc(50% - 0.2rem); top: 0.35rem; z-index: 1; width: 0.4rem; height: 0.7rem; box-sizing: border-box; border: 1px solid var(--brv-muted); border-radius: 0.2rem; background: var(--brv-bg); } /* round by design: the scroll wheel */\n.brv-mouse .brv-key-held { background: var(--brv-accent); }\n.brv-marker { position: absolute; top: 2px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--brv-marker-note); }\n.brv-marker-range { margin-left: 0; height: 4px; top: 4px; min-width: 3px; }\n.brv-marker-error, .brv-marker-graphicsCrash { background: var(--brv-marker-error); }\n.brv-marker-death { background: var(--brv-marker-death); }\n.brv-marker-hidden { background: var(--brv-muted); }\n.brv-tooltip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); padding: 0.2rem 0.45rem; white-space: nowrap; font-size: 0.75rem; background: rgba(0, 0, 0, 0.85); pointer-events: none; z-index: 4; }\n.brv-chapters { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0.25rem 0.75rem 0; }\n.brv-chapter { padding: 0.15rem 0.5rem; font: inherit; font-size: 0.75rem; color: var(--brv-text); background: var(--brv-panel); border: 1px solid transparent; cursor: pointer; }\n.brv-chapter.brv-chapter-current { border-color: var(--brv-accent); }\n.brv-controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem 0.75rem; }\n.brv-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.55rem; font: inherit; font-size: 0.85rem; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-button:hover { filter: brightness(1.2); }\n.brv-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }\n.brv-time { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--brv-muted); margin-right: auto; }\n.brv-speed { height: 2.25rem; padding: 0 0.4rem; font: inherit; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-speed:hover { filter: brightness(1.2); }\n.brv-speed option { color: var(--brv-text); background: var(--brv-bg); }\n.brv-switch { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.25rem; padding: 0 0.6rem; font: inherit; font-size: 0.85rem; color: var(--brv-muted); background: transparent; border: 0; cursor: pointer; }\n.brv-switch:hover { color: var(--brv-text); }\n.brv-switch[aria-checked="true"] { color: var(--brv-text); }\n.brv-switch-track { position: relative; width: 1.9rem; height: 1.05rem; background: var(--brv-track); transition: background 0.15s; }\n.brv-switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.05rem - 4px); height: calc(1.05rem - 4px); background: var(--brv-text); transition: transform 0.15s; }\n.brv-switch[aria-checked="true"] .brv-switch-track { background: var(--brv-accent); }\n.brv-switch[aria-checked="true"] .brv-switch-track::after { transform: translateX(0.85rem); }\n.brv-player button:focus-visible, .brv-speed:focus-visible { outline: 2px solid var(--brv-accent); outline-offset: 1px; }\n`;
-    class Ec {
-      static create(FF, cF, IF, KF, sF, AF, uF, iF) {
-        if (!cF.some((FF => FF.type === TF.d.FullSnapshot))) return null;
-        const bF = function(FF, cF) {
-          const IF = {
-            sheets: nc(FF),
-            styleTextIds: Tc(FF),
-            pointer: cF
+    const VM = "brv-styles",
+      wM = [".brv-video-layer { position: absolute !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }", ".brv-video-layer { overflow: hidden !important; pointer-events: none !important; background: none !important; transform: none !important; }", ".brv-video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-video { object-fit: fill !important; visibility: hidden !important; }", ".brv-video.brv-video-shown { visibility: visible !important; }", ".brv-still { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-still { object-fit: fill !important; visibility: hidden !important; max-width: none !important; }", ".brv-still.brv-still-shown { visibility: visible !important; }"],
+      rM = `\n.brv-player {\n\t--brv-bg: #22283b;\n\t--brv-panel: #2b3249;\n\t--brv-text: #f2f2f2;\n\t--brv-muted: #a4a4a4;\n\t--brv-accent: #ffb914;\n\t--brv-track: #3c4b68;\n\t--brv-fps: #1dd06d;\n\t--brv-low-fps: #e34f4f;\n\t--brv-inactive: rgba(164, 164, 164, 0.18);\n\t--brv-video-gap: rgba(10, 12, 20, 0.62);\n\t--brv-marker-error: #fc6464;\n\t--brv-marker-death: #6ec1ff;\n\t--brv-marker-note: #fcd373;\n\t--brv-key-press: #a4a4a4;\n\t--brv-key-unbound: #ff5a5a;\n\tdisplay: flex;\n\tflex-direction: column;\n\tmin-height: 0;\n\tbackground: var(--brv-bg);\n\tcolor: var(--brv-text);\n\tfont: inherit;\n\toutline: none;\n\tuser-select: none;\n}\n.brv-player:focus-visible { box-shadow: inset 0 0 0 2px var(--brv-accent); }\n.brv-player:fullscreen { width: 100%; height: 100%; }\n.brv-viewport { position: relative; flex: 1 1 auto; min-height: 12rem; overflow: hidden; background: #000; cursor: pointer; }\n.brv-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.brv-stage .replayer-wrapper { position: relative; }\n.brv-stage .replayer-wrapper > iframe { position: relative; z-index: 1; display: block; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }\n.brv-stage .replayer-mouse { position: absolute; z-index: 2; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain; transition: left 0.05s linear, top 0.05s linear; }\n.brv-stage .replayer-mouse.touch-device { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: none; border: 3px solid transparent; border-radius: 50%; }\n.brv-stage .replayer-mouse.touch-device.touch-active { border-color: color-mix(in srgb, var(--brv-accent) 90%, transparent); }\n.brv-stage .replayer-mouse-tail { position: absolute; pointer-events: none; }\n${wM.join("\n")}\n.brv-video-layer { z-index: 0; }\n.brv-stage-video-only .brv-video-layer { inset: 0; }\n.brv-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; color: var(--brv-text); background: rgba(0, 0, 0, 0.55); pointer-events: none; }\n.brv-seekbar { position: relative; height: 2.75rem; margin: 0.5rem 0.75rem 0; cursor: pointer; touch-action: none; }\n.brv-seekbar-track { position: absolute; left: 0; right: 0; top: 0; height: 1.75rem; background: var(--brv-track); overflow: hidden; }\n.brv-seekbar-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; }\n.brv-seekbar-video-gap { position: absolute; top: 0; bottom: 0; background: var(--brv-video-gap); box-shadow: inset 0 -2px 0 var(--brv-muted); }\n.brv-seekbar-inactive { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, var(--brv-inactive) 0 4px, transparent 4px 8px); }\n.brv-seekbar-progress { position: absolute; left: 0; top: 0; bottom: 0; width: var(--brv-position, 0); background: color-mix(in srgb, var(--brv-accent) 18%, transparent); pointer-events: none; }\n.brv-seekbar-hover { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255, 255, 255, 0.6); pointer-events: none; }\n.brv-seekbar-playhead { position: absolute; left: var(--brv-position, 0); top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--brv-accent); pointer-events: none; }\n.brv-seekbar-markers { position: absolute; left: 0; right: 0; top: 1.75rem; height: 1rem; }\n.brv-seekbar-with-input { height: 3.25rem; }\n.brv-seekbar-input { position: absolute; left: 0; top: calc(1.75rem + 2px); width: 100%; height: 0.4rem; background: color-mix(in srgb, var(--brv-track) 55%, transparent); }\n.brv-seekbar-with-input .brv-seekbar-markers { top: calc(2.15rem + 4px); }\n.brv-input { position: absolute; right: 0.75rem; bottom: 0.75rem; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; pointer-events: none; font-size: 0.8rem; }\n.brv-input-slot { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }\n.brv-input-press { padding: 0.15rem 0.5rem; color: var(--brv-text); background: rgba(0, 0, 0, 0.7); white-space: nowrap; }\n.brv-input-press-unbound { background: color-mix(in srgb, var(--brv-key-unbound) 85%, black); font-weight: bold; }\n.brv-input-devices { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0.4rem; background: rgba(0, 0, 0, 0.7); }\n.brv-keys { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }\n.brv-keys-row { display: flex; gap: 0.2rem; }\n.brv-key { min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; color: var(--brv-muted); border: 1px solid var(--brv-muted); font-size: 0.7rem; }\n.brv-key-wide { min-width: 4.5rem; }\n.brv-key-held { color: #000; background: var(--brv-accent); border-color: var(--brv-accent); }\n.brv-mouse { position: relative; width: 2.4rem; height: 3.4rem; border: 1px solid var(--brv-muted); border-radius: 1.05rem 1.05rem 0.9rem 0.9rem; overflow: hidden; } /* round by design: the mouse's body */\n.brv-mouse-left, .brv-mouse-right { position: absolute; top: 0; width: 50%; height: 45%; box-sizing: border-box; border-bottom: 1px solid var(--brv-muted); }\n.brv-mouse-left { left: 0; border-right: 1px solid var(--brv-muted); }\n.brv-mouse-right { right: 0; }\n.brv-mouse-middle { position: absolute; left: calc(50% - 0.2rem); top: 0.35rem; z-index: 1; width: 0.4rem; height: 0.7rem; box-sizing: border-box; border: 1px solid var(--brv-muted); border-radius: 0.2rem; background: var(--brv-bg); } /* round by design: the scroll wheel */\n.brv-mouse .brv-key-held { background: var(--brv-accent); }\n.brv-marker { position: absolute; top: 2px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--brv-marker-note); }\n.brv-marker-range { margin-left: 0; height: 4px; top: 4px; min-width: 3px; }\n.brv-marker-error, .brv-marker-graphicsCrash { background: var(--brv-marker-error); }\n.brv-marker-death { background: var(--brv-marker-death); }\n.brv-marker-hidden { background: var(--brv-muted); }\n.brv-tooltip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); padding: 0.2rem 0.45rem; white-space: nowrap; font-size: 0.75rem; background: rgba(0, 0, 0, 0.85); pointer-events: none; z-index: 4; }\n.brv-chapters { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0.25rem 0.75rem 0; }\n.brv-chapter { padding: 0.15rem 0.5rem; font: inherit; font-size: 0.75rem; color: var(--brv-text); background: var(--brv-panel); border: 1px solid transparent; cursor: pointer; }\n.brv-chapter.brv-chapter-current { border-color: var(--brv-accent); }\n.brv-controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem 0.75rem; }\n.brv-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.55rem; font: inherit; font-size: 0.85rem; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-button:hover { filter: brightness(1.2); }\n.brv-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }\n.brv-time { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--brv-muted); margin-right: auto; }\n.brv-speed { height: 2.25rem; padding: 0 0.4rem; font: inherit; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-speed:hover { filter: brightness(1.2); }\n.brv-speed option { color: var(--brv-text); background: var(--brv-bg); }\n.brv-switch { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.25rem; padding: 0 0.6rem; font: inherit; font-size: 0.85rem; color: var(--brv-muted); background: transparent; border: 0; cursor: pointer; }\n.brv-switch:hover { color: var(--brv-text); }\n.brv-switch[aria-checked="true"] { color: var(--brv-text); }\n.brv-switch-track { position: relative; width: 1.9rem; height: 1.05rem; background: var(--brv-track); transition: background 0.15s; }\n.brv-switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.05rem - 4px); height: calc(1.05rem - 4px); background: var(--brv-text); transition: transform 0.15s; }\n.brv-switch[aria-checked="true"] .brv-switch-track { background: var(--brv-accent); }\n.brv-switch[aria-checked="true"] .brv-switch-track::after { transform: translateX(0.85rem); }\n.brv-player button:focus-visible, .brv-speed:focus-visible { outline: 2px solid var(--brv-accent); outline-offset: 1px; }\n`;
+    class jM {
+      static create(ss, Ms, qs, Ps, as, Ys, bs, gs) {
+        if (!Ms.some((ss => ss.type === xs.e.FullSnapshot))) return null;
+        const vs = function(ss, Ms) {
+          const qs = {
+            sheets: NM(ss),
+            styleTextIds: LM(ss),
+            pointer: Ms
           };
-          return FF.map((FF => {
-            if (FF.type !== TF.d.FullSnapshot && FF.type !== TF.d.IncrementalSnapshot) return FF;
-            const cF = Zc(FF.data, !1, IF);
-            return cF === FF.data ? FF : {
-              ...FF,
-              data: cF
+          return ss.map((ss => {
+            if (ss.type !== xs.e.FullSnapshot && ss.type !== xs.e.IncrementalSnapshot) return ss;
+            const Ms = uM(ss.data, !1, qs);
+            return Ms === ss.data ? ss : {
+              ...ss,
+              data: Ms
             }
           }))
-        }(function(FF, cF) {
-          const IF = {
-            hosts: cF,
-            styleTextIds: Tc(FF)
+        }(function(ss, Ms) {
+          const qs = {
+            hosts: Ms,
+            styleTextIds: LM(ss)
           };
-          return FF.map((FF => FF.type === TF.d.Meta ? FF : {
-            ...FF,
-            data: qc("data", FF.data, IF)
+          return ss.map((ss => ss.type === xs.e.Meta ? ss : {
+            ...ss,
+            data: kM("data", ss.data, qs)
           }))
-        }(cF, AF), IF);
-        return new Ec(FF, bF, KF, sF, uF, iF)
+        }(Ms, Ys), qs);
+        return new jM(ss, vs, Ps, as, bs, gs)
       }
-      constructor(FF, cF, IF, KF, sF, AF) {
-        var uF, iF, bF, oF;
-        this.domClock = IF, this.canvasSelectors = KF, this.videoLayer = sF, this.replayer = void 0, this.pausedAnimations = new Qc, this.firstDomMs = void 0, this.lastDomMs = void 0, this.lastCanvasRectMs = -1 / 0, this.lastDomCheckMs = -1 / 0, this.firstDomMs = null !== (uF = null === (iF = cF[0]) || void 0 === iF ? void 0 : iF.timestamp) && void 0 !== uF ? uF : 0, this.lastDomMs = null !== (bF = null === (oF = cF.at(-1)) || void 0 === oF ? void 0 : oF.timestamp) && void 0 !== bF ? bF : 0, this.replayer = new TF.j(cF, {
-          root: FF,
+      constructor(ss, Ms, qs, Ps, as, Ys) {
+        var bs, gs, vs, Fs;
+        this.domClock = qs, this.canvasSelectors = Ps, this.videoLayer = as, this.replayer = void 0, this.pausedAnimations = new OM, this.firstDomMs = void 0, this.lastDomMs = void 0, this.lastCanvasRectMs = -1 / 0, this.lastDomCheckMs = -1 / 0, this.firstDomMs = null !== (bs = null === (gs = Ms[0]) || void 0 === gs ? void 0 : gs.timestamp) && void 0 !== bs ? bs : 0, this.lastDomMs = null !== (vs = null === (Fs = Ms.at(-1)) || void 0 === Fs ? void 0 : Fs.timestamp) && void 0 !== vs ? vs : 0, this.replayer = new xs.o(Ms, {
+          root: ss,
           speed: 1,
           skipInactive: !1,
           mouseTail: !1,
@@ -1294,30 +1294,30 @@ export const modules = {
           triggerFocus: !1,
           pauseAnimation: !0,
           plugins: [this.pausedAnimations.plugin],
-          insertStyleRules: Nc
-        }), this.replayer.on("resize", (FF => {
+          insertStyleRules: wM
+        }), this.replayer.on("resize", (ss => {
           const {
-            width: cF,
-            height: IF
-          } = FF;
-          AF({
-            width: cF,
-            height: IF
+            width: Ms,
+            height: qs
+          } = ss;
+          Ys({
+            width: Ms,
+            height: qs
           })
         })), this.replayer.on("fullsnapshot-rebuilded", (() => {
           this.invalidateCanvasRect(), this.pausedAnimations.settle(this.replayer)
         }))
       }
-      sync(FF, cF) {
-        const IF = this.domOffsetAt(FF);
-        cF ? this.replayer.play(IF) : this.replayer.pause(IF), this.lastDomCheckMs = performance.now()
+      sync(ss, Ms) {
+        const qs = this.domOffsetAt(ss);
+        Ms ? this.replayer.play(qs) : this.replayer.pause(qs), this.lastDomCheckMs = performance.now()
       }
-      update(FF, cF, IF) {
-        IF - this.lastCanvasRectMs >= 250 && (this.lastCanvasRectMs = IF, this.placeVideoOverCanvas()), cF && IF - this.lastDomCheckMs >= 500 && (this.lastDomCheckMs = IF, this.checkDrift(FF))
+      update(ss, Ms, qs) {
+        qs - this.lastCanvasRectMs >= 250 && (this.lastCanvasRectMs = qs, this.placeVideoOverCanvas()), Ms && qs - this.lastDomCheckMs >= 500 && (this.lastDomCheckMs = qs, this.checkDrift(ss))
       }
-      setSpeed(FF) {
+      setSpeed(ss) {
         this.replayer.setConfig({
-          speed: FF
+          speed: ss
         })
       }
       invalidateCanvasRect() {
@@ -1326,283 +1326,283 @@ export const modules = {
       destroy() {
         this.replayer.destroy()
       }
-      domOffsetAt(FF) {
-        return Math.max(0, Math.min(this.lastDomMs + 1, this.domClock.toDom(FF)) - this.firstDomMs)
+      domOffsetAt(ss) {
+        return Math.max(0, Math.min(this.lastDomMs + 1, this.domClock.toDom(ss)) - this.firstDomMs)
       }
-      checkDrift(FF) {
-        const cF = this.domOffsetAt(FF);
-        cF >= this.lastDomMs - this.firstDomMs || Math.abs(this.replayer.getCurrentTime() - cF) > 400 && this.replayer.play(cF)
+      checkDrift(ss) {
+        const Ms = this.domOffsetAt(ss);
+        Ms >= this.lastDomMs - this.firstDomMs || Math.abs(this.replayer.getCurrentTime() - Ms) > 400 && this.replayer.play(Ms)
       }
       placeVideoOverCanvas() {
-        const FF = this.replayer.iframe.contentDocument,
-          cF = null === FF ? null : function(FF, cF) {
-            for (const IF of cF) {
-              const cF = FF.querySelector(IF);
-              if (null !== cF) return cF
+        const ss = this.replayer.iframe.contentDocument,
+          Ms = null === ss ? null : function(ss, Ms) {
+            for (const qs of Ms) {
+              const Ms = ss.querySelector(qs);
+              if (null !== Ms) return Ms
             }
             return null
-          }(FF, this.canvasSelectors),
-          IF = this.videoLayer.element;
-        null !== cF ? (IF.previousSibling !== cF && cF.after(IF), IF.style.display = "", IF.style.left = `${cF.offsetLeft}px`, IF.style.top = `${cF.offsetTop}px`, IF.style.width = `${cF.offsetWidth}px`, IF.style.height = `${cF.offsetHeight}px`) : IF.style.display = "none"
+          }(ss, this.canvasSelectors),
+          qs = this.videoLayer.element;
+        null !== Ms ? (qs.previousSibling !== Ms && Ms.after(qs), qs.style.display = "", qs.style.left = `${Ms.offsetLeft}px`, qs.style.top = `${Ms.offsetTop}px`, qs.style.width = `${Ms.offsetWidth}px`, qs.style.height = `${Ms.offsetHeight}px`) : qs.style.display = "none"
       }
     }
-    const gc = {
+    const mM = {
       width: 1280,
       height: 720
     };
-    class Wc {
-      constructor(FF, cF) {
-        this.root = FF, this.onViewportChanged = cF, this.element = void 0, this.viewport = null, this.resizeObserver = void 0, this.element = document.createElement("div"), this.element.className = "brv-stage", FF.appendChild(this.element), this.resizeObserver = new ResizeObserver((() => {
+    class sq {
+      constructor(ss, Ms) {
+        this.root = ss, this.onViewportChanged = Ms, this.element = void 0, this.viewport = null, this.resizeObserver = void 0, this.element = document.createElement("div"), this.element.className = "brv-stage", ss.appendChild(this.element), this.resizeObserver = new ResizeObserver((() => {
           this.fit()
-        })), this.resizeObserver.observe(FF)
+        })), this.resizeObserver.observe(ss)
       }
-      setViewport(FF) {
-        var cF;
-        null === FF || FF.width <= 0 || FF.height <= 0 || FF.width === (null === (cF = this.viewport) || void 0 === cF ? void 0 : cF.width) && FF.height === this.viewport.height || (this.viewport = FF, this.element.style.width = `${FF.width}px`, this.element.style.height = `${FF.height}px`, this.onViewportChanged(), this.fit())
+      setViewport(ss) {
+        var Ms;
+        null === ss || ss.width <= 0 || ss.height <= 0 || ss.width === (null === (Ms = this.viewport) || void 0 === Ms ? void 0 : Ms.width) && ss.height === this.viewport.height || (this.viewport = ss, this.element.style.width = `${ss.width}px`, this.element.style.height = `${ss.height}px`, this.onViewportChanged(), this.fit())
       }
       destroy() {
         this.resizeObserver.disconnect(), this.element.remove()
       }
       fit() {
-        var FF;
-        const cF = null !== (FF = this.viewport) && void 0 !== FF ? FF : gc,
-          IF = this.root.getBoundingClientRect(),
-          KF = Math.min(IF.width / cF.width, IF.height / cF.height),
-          sF = (IF.width - cF.width * KF) / 2,
-          AF = (IF.height - cF.height * KF) / 2;
-        this.element.style.transform = `translate(${sF}px, ${AF}px) scale(${KF})`
+        var ss;
+        const Ms = null !== (ss = this.viewport) && void 0 !== ss ? ss : mM,
+          qs = this.root.getBoundingClientRect(),
+          Ps = Math.min(qs.width / Ms.width, qs.height / Ms.height),
+          as = (qs.width - Ms.width * Ps) / 2,
+          Ys = (qs.height - Ms.height * Ps) / 2;
+        this.element.style.transform = `translate(${as}px, ${Ys}px) scale(${Ps})`
       }
     }
-    class vc {
-      constructor(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
-          IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ic;
-        this.urls = void 0, this.urls = new sc(FF, "video URLs", cF, IF)
+    class Mq {
+      constructor(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
+          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : aM;
+        this.urls = void 0, this.urls = new bM(ss, "video URLs", Ms, qs)
       }
-      reset(FF) {
-        this.urls.reset(FF.flatMap((FF => {
-          var cF;
-          return null !== (cF = function(FF) {
-            return "url" in FF ? null === FF.url ? null : {
-              sequence: FF.sequence,
-              url: FF.url
-            } : void 0 === FF.partUrls ? null : {
-              sequence: FF.sequence,
-              partUrls: FF.partUrls
+      reset(ss) {
+        this.urls.reset(ss.flatMap((ss => {
+          var Ms;
+          return null !== (Ms = function(ss) {
+            return "url" in ss ? null === ss.url ? null : {
+              sequence: ss.sequence,
+              url: ss.url
+            } : void 0 === ss.partUrls ? null : {
+              sequence: ss.sequence,
+              partUrls: ss.partUrls
             }
-          }(FF)) && void 0 !== cF ? cF : []
+          }(ss)) && void 0 !== Ms ? Ms : []
         })))
       }
-      get(FF) {
-        return this.urls.get(FF)
+      get(ss) {
+        return this.urls.get(ss)
       }
-      update(FF, cF, IF) {
-        this.urls.request(function(FF, cF, IF, KF) {
-          return FF.filter((FF => FF.endMs > cF && FF.startMs < cF + IF && KF(FF.sequence))).map((FF => FF.sequence))
-        }(FF, cF, 12e4 * Math.max(1, IF), (FF => this.urls.needs(FF))))
+      update(ss, Ms, qs) {
+        this.urls.request(function(ss, Ms, qs, Ps) {
+          return ss.filter((ss => ss.endMs > Ms && ss.startMs < Ms + qs && Ps(ss.sequence))).map((ss => ss.sequence))
+        }(ss, Ms, 12e4 * Math.max(1, qs), (ss => this.urls.needs(ss))))
       }
       destroy() {
         this.urls.destroy()
       }
     }
-    async function FI(FF, cF, IF) {
-      const KF = [];
-      let sF = FF.length,
-        AF = 0;
+    async function qq(ss, Ms, qs) {
+      const Ps = [];
+      let as = ss.length,
+        Ys = 0;
       return await Promise.all(Array.from({
-        length: Math.min(3, FF.length)
+        length: Math.min(3, ss.length)
       }, (() => (async () => {
-        for (; AF < sF;) {
-          const iF = AF++;
+        for (; Ys < as;) {
+          const gs = Ys++;
           try {
-            KF[iF] = await cF(FF[iF], IF)
-          } catch (uF) {
-            if (IF.aborted) throw uF;
-            console.warn(`Replay video part ${iF} failed to load; playing the parts before it.`, uF), sF = Math.min(sF, iF)
+            Ps[gs] = await Ms(ss[gs], qs)
+          } catch (bs) {
+            if (qs.aborted) throw bs;
+            console.warn(`Replay video part ${gs} failed to load; playing the parts before it.`, bs), as = Math.min(as, gs)
           }
         }
-      })()))), KF.slice(0, sF)
+      })()))), Ps.slice(0, as)
     }
 
-    function cI(FF) {
-      const cF = [];
-      let IF = 0;
-      for (const rF of FF) cF.push(IF), IF += rF.byteLength;
-      let KF = 0;
-      const sF = IF => {
-          for (; cF[KF] > IF;) KF--;
-          for (; KF + 1 < cF.length && cF[KF + 1] <= IF;) KF++;
-          return FF[KF][IF - cF[KF]]
+    function Pq(ss) {
+      const Ms = [];
+      let qs = 0;
+      for (const zs of ss) Ms.push(qs), qs += zs.byteLength;
+      let Ps = 0;
+      const as = qs => {
+          for (; Ms[Ps] > qs;) Ps--;
+          for (; Ps + 1 < Ms.length && Ms[Ps + 1] <= qs;) Ps++;
+          return ss[Ps][qs - Ms[Ps]]
         },
-        AF = FF => sF(FF) * 2 ** 24 + 65536 * sF(FF + 1) + 256 * sF(FF + 2) + sF(FF + 3);
-      let uF = 0,
-        iF = !1,
-        bF = !1,
-        oF = 0;
-      for (; uF + 8 <= IF;) {
-        const FF = String.fromCharCode(sF(uF + 4), sF(uF + 5), sF(uF + 6), sF(uF + 7));
-        let cF = AF(uF);
-        if (1 === cF) {
-          if (uF + 16 > IF) break;
-          cF = AF(uF + 8) * 2 ** 32 + AF(uF + 12)
-        } else 0 === cF && (cF = IF - uF);
-        if (cF < 8 || uF + cF > IF) break;
-        uF += cF, "moov" === FF ? iF = !0 : "moof" === FF ? bF = !0 : "mdat" === FF && bF ? (bF = !1, oF = uF) : !bF && oF > 0 && (oF = uF)
+        Ys = ss => as(ss) * 2 ** 24 + 65536 * as(ss + 1) + 256 * as(ss + 2) + as(ss + 3);
+      let bs = 0,
+        gs = !1,
+        vs = !1,
+        Fs = 0;
+      for (; bs + 8 <= qs;) {
+        const ss = String.fromCharCode(as(bs + 4), as(bs + 5), as(bs + 6), as(bs + 7));
+        let Ms = Ys(bs);
+        if (1 === Ms) {
+          if (bs + 16 > qs) break;
+          Ms = Ys(bs + 8) * 2 ** 32 + Ys(bs + 12)
+        } else 0 === Ms && (Ms = qs - bs);
+        if (Ms < 8 || bs + Ms > qs) break;
+        bs += Ms, "moov" === ss ? gs = !0 : "moof" === ss ? vs = !0 : "mdat" === ss && vs ? (vs = !1, Fs = bs) : !vs && Fs > 0 && (Fs = bs)
       }
-      return iF && oF > 0 ? oF : null
+      return gs && Fs > 0 ? Fs : null
     }
-    async function II(FF, cF) {
-      const IF = await fetch(FF, {
-        signal: cF
+    async function aq(ss, Ms) {
+      const qs = await fetch(ss, {
+        signal: Ms
       });
-      if (!IF.ok) throw new Error(`HTTP ${IF.status}`);
-      return IF.arrayBuffer()
+      if (!qs.ok) throw new Error(`HTTP ${qs.status}`);
+      return qs.arrayBuffer()
     }
-    class KI {
+    class Yq {
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : II,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-        this.fetchPart = FF, this.capacity = cF, this.blobs = new Map
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : aq,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+        this.fetchPart = ss, this.capacity = Ms, this.blobs = new Map
       }
-      get(FF, cF) {
-        const IF = sI(FF, cF),
-          KF = this.blobs.get(IF);
-        return void 0 === KF ? null : (this.remember(IF, KF), KF)
+      get(ss, Ms) {
+        const qs = bq(ss, Ms),
+          Ps = this.blobs.get(qs);
+        return void 0 === Ps ? null : (this.remember(qs, Ps), Ps)
       }
-      async load(FF, cF, IF) {
-        const KF = await FI(cF, this.fetchPart, IF),
-          sF = function(FF) {
-            const cF = FF.map((FF => new Uint8Array(FF))),
-              IF = cI(cF);
-            return null === IF ? null : new Blob(function(FF, cF) {
-              const IF = [];
-              let KF = cF;
-              for (const sF of FF) {
-                if (KF <= 0) break;
-                IF.push(sF.byteLength <= KF ? sF : sF.subarray(0, KF)), KF -= sF.byteLength
+      async load(ss, Ms, qs) {
+        const Ps = await qq(Ms, this.fetchPart, qs),
+          as = function(ss) {
+            const Ms = ss.map((ss => new Uint8Array(ss))),
+              qs = Pq(Ms);
+            return null === qs ? null : new Blob(function(ss, Ms) {
+              const qs = [];
+              let Ps = Ms;
+              for (const as of ss) {
+                if (Ps <= 0) break;
+                qs.push(as.byteLength <= Ps ? as : as.subarray(0, Ps)), Ps -= as.byteLength
               }
-              return IF
-            }(cF, IF), {
+              return qs
+            }(Ms, qs), {
               type: "video/mp4"
             })
-          }(KF);
-        return null !== sF && KF.length === cF.length && this.remember(sI(FF, cF.length), sF), sF
+          }(Ps);
+        return null !== as && Ps.length === Ms.length && this.remember(bq(ss, Ms.length), as), as
       }
-      remember(FF, cF) {
-        this.blobs.delete(FF), this.blobs.set(FF, cF), this.blobs.size > this.capacity && this.blobs.delete(this.blobs.keys().next().value)
+      remember(ss, Ms) {
+        this.blobs.delete(ss), this.blobs.set(ss, Ms), this.blobs.size > this.capacity && this.blobs.delete(this.blobs.keys().next().value)
       }
     }
 
-    function sI(FF, cF) {
-      return `${FF}/${cF}`
+    function bq(ss, Ms) {
+      return `${ss}/${Ms}`
     }
 
-    function AI(FF) {
-      const cF = function(FF) {
-        return FF.map(((cF, IF) => {
-          const KF = FF[IF + 1];
-          return void 0 === KF ? cF.endMs : Math.min(cF.endMs, KF.startMs)
+    function gq(ss) {
+      const Ms = function(ss) {
+        return ss.map(((Ms, qs) => {
+          const Ps = ss[qs + 1];
+          return void 0 === Ps ? Ms.endMs : Math.min(Ms.endMs, Ps.startMs)
         }))
-      }(FF);
-      return FF.map(((FF, IF) => ({
-        ...FF,
-        endMs: cF[IF]
-      }))).filter((FF => FF.endMs > FF.startMs))
+      }(ss);
+      return ss.map(((ss, qs) => ({
+        ...ss,
+        endMs: Ms[qs]
+      }))).filter((ss => ss.endMs > ss.startMs))
     }
 
-    function uI(FF, cF) {
-      let IF = 0,
-        KF = FF.length - 1;
-      for (; IF <= KF;) {
-        const sF = IF + KF >> 1,
-          AF = FF[sF];
-        if (cF < AF.startMs) KF = sF - 1;
+    function vq(ss, Ms) {
+      let qs = 0,
+        Ps = ss.length - 1;
+      for (; qs <= Ps;) {
+        const as = qs + Ps >> 1,
+          Ys = ss[as];
+        if (Ms < Ys.startMs) Ps = as - 1;
         else {
-          if (!(cF >= AF.endMs)) return AF;
-          IF = sF + 1
+          if (!(Ms >= Ys.endMs)) return Ys;
+          qs = as + 1
         }
       }
       return null
     }
 
-    function iI(FF, cF) {
-      return (cF - FF.startMs) / 1e3
+    function Fq(ss, Ms) {
+      return (Ms - ss.startMs) / 1e3
     }
 
-    function bI(FF) {
-      return Math.max(.4, .1 * FF)
+    function zq(ss) {
+      return Math.max(.4, .1 * ss)
     }
 
-    function oI(FF) {
-      return Math.max(.0625, Math.min(16, FF))
+    function Xq(ss) {
+      return Math.max(.0625, Math.min(16, ss))
     }
-    class rI {
-      constructor(FF, cF, IF, KF, sF, AF, uF) {
-        this.still = cF, this.clock = IF, this.frameDurationS = KF, this.wallNowMs = sF, this.onLoadFailed = uF, this.element = void 0, this.slots = new Map, this.shown = null, this.seekLatencyS = .15, this.lastSeekWallMs = -1 / 0, this.lastPresented = null, this.stats = {
+    class dq {
+      constructor(ss, Ms, qs, Ps, as, Ys, bs) {
+        this.still = Ms, this.clock = qs, this.frameDurationS = Ps, this.wallNowMs = as, this.onLoadFailed = bs, this.element = void 0, this.slots = new Map, this.shown = null, this.seekLatencyS = .15, this.lastSeekWallMs = -1 / 0, this.lastPresented = null, this.stats = {
           frames: 0,
           sumAbsDriftMs: 0,
           maxAbsDriftMs: 0,
           withinOneFrame: 0,
           seeks: 0
-        }, this.failed = new Set, this.segments = void 0, this.segmentUrls = void 0, this.blobs = new KI, this.stillImage = void 0, this.stillShown = !1, this.failedStillUrl = null, this.segments = AI(FF), this.segmentUrls = new vc(AF), this.segmentUrls.reset(this.segments), this.element = document.createElement("div"), this.element.className = "brv-video-layer", this.stillImage = document.createElement("img"), this.stillImage.className = "brv-still", this.stillImage.alt = "", this.stillImage.addEventListener("error", (() => {
+        }, this.failed = new Set, this.segments = void 0, this.segmentUrls = void 0, this.blobs = new Yq, this.stillImage = void 0, this.stillShown = !1, this.failedStillUrl = null, this.segments = gq(ss), this.segmentUrls = new Mq(Ys), this.segmentUrls.reset(this.segments), this.element = document.createElement("div"), this.element.className = "brv-video-layer", this.stillImage = document.createElement("img"), this.stillImage.className = "brv-still", this.stillImage.alt = "", this.stillImage.addEventListener("error", (() => {
           console.warn("Replay still failed to load."), this.failedStillUrl = this.stillImage.getAttribute("src"), this.stillImage.removeAttribute("src"), this.onLoadFailed()
         })), this.element.appendChild(this.stillImage)
       }
       get visible() {
         return null !== this.shown || this.stillShown
       }
-      getVideoSizeAt(FF) {
-        var cF, IF;
-        const KF = null !== (cF = null !== (IF = uI(this.segments, FF)) && void 0 !== IF ? IF : this.segments.find((cF => cF.startMs > FF))) && void 0 !== cF ? cF : this.segments.at(-1);
-        return void 0 === KF ? null : {
-          width: KF.width,
-          height: KF.height
+      getVideoSizeAt(ss) {
+        var Ms, qs;
+        const Ps = null !== (Ms = null !== (qs = vq(this.segments, ss)) && void 0 !== qs ? qs : this.segments.find((Ms => Ms.startMs > ss))) && void 0 !== Ms ? Ms : this.segments.at(-1);
+        return void 0 === Ps ? null : {
+          width: Ps.width,
+          height: Ps.height
         }
       }
-      failedAt(FF) {
-        const cF = uI(this.segments, FF);
-        return null !== cF && this.failed.has(cF.sequence)
+      failedAt(ss) {
+        const Ms = vq(this.segments, ss);
+        return null !== Ms && this.failed.has(Ms.sequence)
       }
-      replaceSegments(FF, cF) {
-        for (const IF of this.slots.values()) this.release(IF);
-        this.slots.clear(), this.failed.clear(), this.segments = AI(FF), this.segmentUrls.reset(this.segments), this.still = cF
+      replaceSegments(ss, Ms) {
+        for (const qs of this.slots.values()) this.release(qs);
+        this.slots.clear(), this.failed.clear(), this.segments = gq(ss), this.segmentUrls.reset(this.segments), this.still = Ms
       }
-      update(FF) {
-        var cF, IF;
-        this.segmentUrls.update(this.segments, FF, this.clock.speed);
-        const KF = uI(this.segments, FF),
-          sF = function(FF, cF) {
-            const IF = FF.find((FF => FF.startMs > cF));
-            return void 0 === IF ? null : IF.startMs - cF <= ("parts" in IF ? 15e3 : 8e3) ? IF : null
-          }(this.segments, FF);
-        this.evictExcept([KF, sF, null !== (cF = null === (IF = this.shown) || void 0 === IF ? void 0 : IF.segment) && void 0 !== cF ? cF : null]), null !== sF && this.getSlot(sF), this.showStill(null === KF ? function(FF, cF, IF) {
-          if (null === cF) return null;
-          const KF = FF.at(-1);
-          return void 0 === KF ? IF >= cF.atMs - 1e4 ? cF : null : IF >= KF.endMs && Math.abs(cF.atMs - KF.endMs) <= 1e4 ? cF : null
-        }(this.segments, this.still, FF) : null);
-        const AF = null === KF ? null : this.getSlot(KF);
-        if (null !== AF) {
-          this.sync(AF, iI(AF.segment, FF)), AF.video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && !AF.video.seeking && this.show(AF);
-          for (const FF of this.slots.values()) FF === AF || FF.video.paused || FF.video.pause()
+      update(ss) {
+        var Ms, qs;
+        this.segmentUrls.update(this.segments, ss, this.clock.speed);
+        const Ps = vq(this.segments, ss),
+          as = function(ss, Ms) {
+            const qs = ss.find((ss => ss.startMs > Ms));
+            return void 0 === qs ? null : qs.startMs - Ms <= ("parts" in qs ? 15e3 : 8e3) ? qs : null
+          }(this.segments, ss);
+        this.evictExcept([Ps, as, null !== (Ms = null === (qs = this.shown) || void 0 === qs ? void 0 : qs.segment) && void 0 !== Ms ? Ms : null]), null !== as && this.getSlot(as), this.showStill(null === Ps ? function(ss, Ms, qs) {
+          if (null === Ms) return null;
+          const Ps = ss.at(-1);
+          return void 0 === Ps ? qs >= Ms.atMs - 1e4 ? Ms : null : qs >= Ps.endMs && Math.abs(Ms.atMs - Ps.endMs) <= 1e4 ? Ms : null
+        }(this.segments, this.still, ss) : null);
+        const Ys = null === Ps ? null : this.getSlot(Ps);
+        if (null !== Ys) {
+          this.sync(Ys, Fq(Ys.segment, ss)), Ys.video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && !Ys.video.seeking && this.show(Ys);
+          for (const ss of this.slots.values()) ss === Ys || ss.video.paused || ss.video.pause()
         } else {
-          null === KF && this.show(null);
-          for (const FF of this.slots.values()) FF.video.pause()
+          null === Ps && this.show(null);
+          for (const ss of this.slots.values()) ss.video.pause()
         }
       }
       getSyncStats() {
         const {
-          frames: FF,
-          sumAbsDriftMs: cF,
-          maxAbsDriftMs: IF,
-          withinOneFrame: KF,
-          seeks: sF
+          frames: ss,
+          sumAbsDriftMs: Ms,
+          maxAbsDriftMs: qs,
+          withinOneFrame: Ps,
+          seeks: as
         } = this.stats;
         return {
-          frames: FF,
-          meanAbsDriftMs: 0 === FF ? 0 : cF / FF,
-          maxAbsDriftMs: IF,
-          withinOneFrame: 0 === FF ? 1 : KF / FF,
-          seeks: sF
+          frames: ss,
+          meanAbsDriftMs: 0 === ss ? 0 : Ms / ss,
+          maxAbsDriftMs: qs,
+          withinOneFrame: 0 === ss ? 1 : Ps / ss,
+          seeks: as
         }
       }
       resetSyncStats() {
@@ -1618,181 +1618,181 @@ export const modules = {
         this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null
       }
       destroy() {
-        for (const FF of this.slots.values()) this.release(FF);
+        for (const ss of this.slots.values()) this.release(ss);
         this.slots.clear(), this.segmentUrls.destroy(), this.element.remove()
       }
-      sync(FF, cF) {
+      sync(ss, Ms) {
         const {
-          video: IF
-        } = FF;
-        if (IF.seeking) return;
+          video: qs
+        } = ss;
+        if (qs.seeking) return;
         const {
-          playing: KF,
-          speed: sF
-        } = this.clock, AF = KF && sF < 16, uF = function(FF) {
+          playing: Ps,
+          speed: as
+        } = this.clock, Ys = Ps && as < 16, bs = function(ss) {
           let {
-            targetS: cF,
-            currentS: IF,
-            playing: KF,
-            speed: sF,
-            frameDurationS: AF
-          } = FF;
-          const uF = IF - cF;
-          if (!KF) return Math.abs(uF) > AF / 2 ? {
+            targetS: Ms,
+            currentS: qs,
+            playing: Ps,
+            speed: as,
+            frameDurationS: Ys
+          } = ss;
+          const bs = qs - Ms;
+          if (!Ps) return Math.abs(bs) > Ys / 2 ? {
             kind: "seek",
-            mediaTimeS: cF
+            mediaTimeS: Ms
           } : {
             kind: "none"
           };
-          if (Math.abs(uF) > bI(sF)) return {
+          if (Math.abs(bs) > zq(as)) return {
             kind: "seek",
-            mediaTimeS: cF
+            mediaTimeS: Ms
           };
-          if (Math.abs(uF) < AF / 4) return {
+          if (Math.abs(bs) < Ys / 4) return {
             kind: "rate",
-            playbackRate: oI(sF)
+            playbackRate: Xq(as)
           };
-          const iF = sF - uF / .5;
+          const gs = as - bs / .5;
           return {
             kind: "rate",
-            playbackRate: oI(Math.max(.5 * sF, Math.min(1.5 * sF, iF)))
+            playbackRate: Xq(Math.max(.5 * as, Math.min(1.5 * as, gs)))
           }
         }({
-          targetS: cF,
-          currentS: IF.currentTime,
-          playing: AF,
-          speed: sF,
+          targetS: Ms,
+          currentS: qs.currentTime,
+          playing: Ys,
+          speed: as,
           frameDurationS: this.frameDurationS
         });
-        if ("seek" === uF.kind) {
-          const cF = this.seekLatencyS * sF,
-            iF = KF ? AF ? Math.min(cF, bI(sF) / 2) : cF : 0;
-          FF.seekStartedWallMs = this.wallNowMs(), this.stats.seeks++, AF && (this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null), IF.currentTime = Math.max(0, uF.mediaTimeS + iF)
-        } else "rate" === uF.kind && Math.abs(IF.playbackRate - uF.playbackRate) > .001 && (IF.playbackRate = uF.playbackRate);
-        AF && IF.paused && IF.currentTime < IF.duration ? (IF.playbackRate = oI(sF), IF.play().catch((FF => {
-          console.warn("Replay video refused to play.", FF)
-        }))) : AF || IF.paused || IF.pause()
+        if ("seek" === bs.kind) {
+          const Ms = this.seekLatencyS * as,
+            gs = Ps ? Ys ? Math.min(Ms, zq(as) / 2) : Ms : 0;
+          ss.seekStartedWallMs = this.wallNowMs(), this.stats.seeks++, Ys && (this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null), qs.currentTime = Math.max(0, bs.mediaTimeS + gs)
+        } else "rate" === bs.kind && Math.abs(qs.playbackRate - bs.playbackRate) > .001 && (qs.playbackRate = bs.playbackRate);
+        Ys && qs.paused && qs.currentTime < qs.duration ? (qs.playbackRate = Xq(as), qs.play().catch((ss => {
+          console.warn("Replay video refused to play.", ss)
+        }))) : Ys || qs.paused || qs.pause()
       }
-      getSlot(FF) {
-        const cF = this.slots.get(FF.sequence);
-        if (void 0 !== cF) return cF;
-        const IF = "parts" in FF ? this.blobs.get(FF.sequence, FF.parts) : null,
-          KF = null === IF ? this.segmentUrls.get(FF.sequence) : null;
-        if ("pending" === KF) return null;
-        if ("failed" === KF) return this.failed.has(FF.sequence) || (console.error(`Replay video segment ${FF.sequence} has no URLs to load.`), this.markFailed(FF)), null;
-        const sF = document.createElement("video");
-        sF.className = "brv-video", sF.muted = !0, sF.playsInline = !0, sF.preload = "auto", sF.disablePictureInPicture = !0;
-        const AF = {
-          segment: FF,
-          video: sF,
+      getSlot(ss) {
+        const Ms = this.slots.get(ss.sequence);
+        if (void 0 !== Ms) return Ms;
+        const qs = "parts" in ss ? this.blobs.get(ss.sequence, ss.parts) : null,
+          Ps = null === qs ? this.segmentUrls.get(ss.sequence) : null;
+        if ("pending" === Ps) return null;
+        if ("failed" === Ps) return this.failed.has(ss.sequence) || (console.error(`Replay video segment ${ss.sequence} has no URLs to load.`), this.markFailed(ss)), null;
+        const as = document.createElement("video");
+        as.className = "brv-video", as.muted = !0, as.playsInline = !0, as.preload = "auto", as.disablePictureInPicture = !0;
+        const Ys = {
+          segment: ss,
+          video: as,
           seekStartedWallMs: null,
           objectUrl: null,
           abort: new AbortController
         };
-        return null !== IF ? this.playBlob(AF, IF) : null !== KF && ("url" in KF ? sF.src = KF.url : this.loadParts(AF, KF.partUrls)), sF.addEventListener("seeked", (() => {
-          if (null !== AF.seekStartedWallMs) {
-            const FF = (this.wallNowMs() - AF.seekStartedWallMs) / 1e3;
-            this.seekLatencyS = .7 * this.seekLatencyS + .3 * Math.min(1, FF), AF.seekStartedWallMs = null
+        return null !== qs ? this.playBlob(Ys, qs) : null !== Ps && ("url" in Ps ? as.src = Ps.url : this.loadParts(Ys, Ps.partUrls)), as.addEventListener("seeked", (() => {
+          if (null !== Ys.seekStartedWallMs) {
+            const ss = (this.wallNowMs() - Ys.seekStartedWallMs) / 1e3;
+            this.seekLatencyS = .7 * this.seekLatencyS + .3 * Math.min(1, ss), Ys.seekStartedWallMs = null
           }
-        })), sF.addEventListener("loadeddata", (() => {
-          this.slots.get(FF.sequence) === AF && this.failed.delete(FF.sequence)
-        })), sF.addEventListener("error", (() => {
-          this.slots.get(FF.sequence) === AF && (console.error(`Replay video segment ${FF.sequence} failed to load.`, sF.error), this.markFailed(FF))
-        })), this.watchFrames(AF), this.element.appendChild(sF), this.slots.set(FF.sequence, AF), AF
+        })), as.addEventListener("loadeddata", (() => {
+          this.slots.get(ss.sequence) === Ys && this.failed.delete(ss.sequence)
+        })), as.addEventListener("error", (() => {
+          this.slots.get(ss.sequence) === Ys && (console.error(`Replay video segment ${ss.sequence} failed to load.`, as.error), this.markFailed(ss))
+        })), this.watchFrames(Ys), this.element.appendChild(as), this.slots.set(ss.sequence, Ys), Ys
       }
-      loadParts(FF, cF) {
-        this.blobs.load(FF.segment.sequence, cF, FF.abort.signal).then((cF => {
-          if (this.slots.get(FF.segment.sequence) === FF) return null === cF ? (console.error(`Replay video segment ${FF.segment.sequence} has no playable parts.`), void this.markFailed(FF.segment)) : void this.playBlob(FF, cF)
-        }), (cF => {
-          this.slots.get(FF.segment.sequence) === FF && (console.error(`Replay video segment ${FF.segment.sequence} failed to load.`, cF), this.markFailed(FF.segment))
+      loadParts(ss, Ms) {
+        this.blobs.load(ss.segment.sequence, Ms, ss.abort.signal).then((Ms => {
+          if (this.slots.get(ss.segment.sequence) === ss) return null === Ms ? (console.error(`Replay video segment ${ss.segment.sequence} has no playable parts.`), void this.markFailed(ss.segment)) : void this.playBlob(ss, Ms)
+        }), (Ms => {
+          this.slots.get(ss.segment.sequence) === ss && (console.error(`Replay video segment ${ss.segment.sequence} failed to load.`, Ms), this.markFailed(ss.segment))
         }))
       }
-      playBlob(FF, cF) {
-        FF.objectUrl = URL.createObjectURL(cF), FF.video.src = FF.objectUrl
+      playBlob(ss, Ms) {
+        ss.objectUrl = URL.createObjectURL(Ms), ss.video.src = ss.objectUrl
       }
-      markFailed(FF) {
-        this.failed.add(FF.sequence), this.onLoadFailed()
+      markFailed(ss) {
+        this.failed.add(ss.sequence), this.onLoadFailed()
       }
-      showStill(FF) {
-        const cF = null !== FF && FF.url !== this.failedStillUrl ? FF : null;
-        null !== cF && this.stillImage.getAttribute("src") !== cF.url && (this.stillImage.src = cF.url);
-        const IF = null !== cF && this.stillImage.complete && this.stillImage.naturalWidth > 0;
-        IF !== this.stillShown && (this.stillImage.classList.toggle("brv-still-shown", IF), this.stillShown = IF)
+      showStill(ss) {
+        const Ms = null !== ss && ss.url !== this.failedStillUrl ? ss : null;
+        null !== Ms && this.stillImage.getAttribute("src") !== Ms.url && (this.stillImage.src = Ms.url);
+        const qs = null !== Ms && this.stillImage.complete && this.stillImage.naturalWidth > 0;
+        qs !== this.stillShown && (this.stillImage.classList.toggle("brv-still-shown", qs), this.stillShown = qs)
       }
-      show(FF) {
-        var cF;
-        this.shown !== FF && (null === (cF = this.shown) || void 0 === cF || cF.video.classList.remove("brv-video-shown"), null === FF || void 0 === FF || FF.video.classList.add("brv-video-shown"), this.shown = FF)
+      show(ss) {
+        var Ms;
+        this.shown !== ss && (null === (Ms = this.shown) || void 0 === Ms || Ms.video.classList.remove("brv-video-shown"), null === ss || void 0 === ss || ss.video.classList.add("brv-video-shown"), this.shown = ss)
       }
-      evictExcept(FF) {
-        for (const [cF, IF] of this.slots) FF.includes(IF.segment) || (this.release(IF), this.slots.delete(cF))
+      evictExcept(ss) {
+        for (const [Ms, qs] of this.slots) ss.includes(qs.segment) || (this.release(qs), this.slots.delete(Ms))
       }
-      release(FF) {
-        this.shown === FF && (this.shown = null), FF.abort.abort(), FF.video.pause(), FF.video.removeAttribute("src"), FF.video.load(), FF.video.remove(), null !== FF.objectUrl && URL.revokeObjectURL(FF.objectUrl)
+      release(ss) {
+        this.shown === ss && (this.shown = null), ss.abort.abort(), ss.video.pause(), ss.video.removeAttribute("src"), ss.video.load(), ss.video.remove(), null !== ss.objectUrl && URL.revokeObjectURL(ss.objectUrl)
       }
-      watchFrames(FF) {
+      watchFrames(ss) {
         const {
-          video: cF
-        } = FF;
-        if ("function" !== typeof cF.requestVideoFrameCallback) return;
-        const IF = (KF, sF) => {
-          if (!this.slots.has(FF.segment.sequence)) return;
-          const AF = cF.ownerDocument.defaultView,
-            uF = null === AF ? 0 : AF.performance.timeOrigin - performance.timeOrigin,
-            iF = iI(FF.segment, this.clock.timeAtWall(sF.expectedDisplayTime + uF)),
-            bF = this.lastPresented,
-            oF = this.wallNowMs() - this.lastSeekWallMs > 1e3;
-          if (null !== bF && bF.slot === FF && oF && this.clock.playing && sF.mediaTime > bF.mediaTimeS) {
-            const FF = Math.abs(function(FF, cF, IF) {
-              return IF < FF ? 1e3 * (IF - FF) : 1e3 * Math.max(0, IF - cF)
-            }(bF.mediaTimeS, sF.mediaTime, bF.clockMediaTimeS));
-            this.stats.frames++, this.stats.sumAbsDriftMs += FF, this.stats.maxAbsDriftMs = Math.max(this.stats.maxAbsDriftMs, FF), FF <= 1e3 * this.frameDurationS && this.stats.withinOneFrame++
+          video: Ms
+        } = ss;
+        if ("function" !== typeof Ms.requestVideoFrameCallback) return;
+        const qs = (Ps, as) => {
+          if (!this.slots.has(ss.segment.sequence)) return;
+          const Ys = Ms.ownerDocument.defaultView,
+            bs = null === Ys ? 0 : Ys.performance.timeOrigin - performance.timeOrigin,
+            gs = Fq(ss.segment, this.clock.timeAtWall(as.expectedDisplayTime + bs)),
+            vs = this.lastPresented,
+            Fs = this.wallNowMs() - this.lastSeekWallMs > 1e3;
+          if (null !== vs && vs.slot === ss && Fs && this.clock.playing && as.mediaTime > vs.mediaTimeS) {
+            const ss = Math.abs(function(ss, Ms, qs) {
+              return qs < ss ? 1e3 * (qs - ss) : 1e3 * Math.max(0, qs - Ms)
+            }(vs.mediaTimeS, as.mediaTime, vs.clockMediaTimeS));
+            this.stats.frames++, this.stats.sumAbsDriftMs += ss, this.stats.maxAbsDriftMs = Math.max(this.stats.maxAbsDriftMs, ss), ss <= 1e3 * this.frameDurationS && this.stats.withinOneFrame++
           }
           this.lastPresented = {
-            slot: FF,
-            mediaTimeS: sF.mediaTime,
-            clockMediaTimeS: iF
-          }, cF.requestVideoFrameCallback(IF)
+            slot: ss,
+            mediaTimeS: as.mediaTime,
+            clockMediaTimeS: gs
+          }, Ms.requestVideoFrameCallback(qs)
         };
-        cF.requestVideoFrameCallback(IF)
+        Ms.requestVideoFrameCallback(qs)
       }
     }
-    const GI = 1 / 30,
-      kI = ["#noa-canvas", "#noa-container"];
-    class QI {
-      constructor(FF, cF) {
-        var IF, KF, sF, AF, uF, iF, bF, oF;
-        let rF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.timeline = void 0, this.chapters = void 0, this.lowFps = void 0, this.stage = void 0, this.clock = void 0, this.annotations = void 0, this.videoLayer = void 0, this.domLayer = void 0, this.listeners = new Set, this.skipInactive = !0, this.ended = !1, this.frame = 0, this.lastState = null, this.urlRefresher = void 0, this.mG = () => {
-          this.frame = requestAnimationFrame(this.mG);
-          const FF = performance.now();
+    const oq = 1 / 30,
+      Bq = ["#noa-canvas", "#noa-container"];
+    class Oq {
+      constructor(ss, Ms) {
+        var qs, Ps, as, Ys, bs, gs, vs, Fs;
+        let zs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.timeline = void 0, this.chapters = void 0, this.lowFps = void 0, this.stage = void 0, this.clock = void 0, this.annotations = void 0, this.videoLayer = void 0, this.domLayer = void 0, this.listeners = new Set, this.skipInactive = !0, this.ended = !1, this.frame = 0, this.lastState = null, this.urlRefresher = void 0, this.iX = () => {
+          this.frame = requestAnimationFrame(this.iX);
+          const ss = performance.now();
           this.applySkips();
-          const cF = this.clock.timeMs();
-          this.annotations.update(cF, this.clock.speed), this.videoLayer.update(cF), null === this.domLayer ? this.stage.setViewport(this.videoLayer.getVideoSizeAt(cF)) : this.domLayer.update(cF, this.clock.playing, FF);
-          const IF = this.getState();
-          (null === this.lastState || function(FF, cF) {
-            return Object.keys(FF).some((IF => "positionMs" === IF ? Math.floor(FF.positionMs / 1e3) !== Math.floor(cF.positionMs / 1e3) : FF[IF] !== cF[IF]))
-          }(IF, this.lastState)) && this.emitState(IF)
+          const Ms = this.clock.timeMs();
+          this.annotations.update(Ms, this.clock.speed), this.videoLayer.update(Ms), null === this.domLayer ? this.stage.setViewport(this.videoLayer.getVideoSizeAt(Ms)) : this.domLayer.update(Ms, this.clock.playing, ss);
+          const qs = this.getState();
+          (null === this.lastState || function(ss, Ms) {
+            return Object.keys(ss).some((qs => "positionMs" === qs ? Math.floor(ss.positionMs / 1e3) !== Math.floor(Ms.positionMs / 1e3) : ss[qs] !== Ms[qs]))
+          }(qs, this.lastState)) && this.emitState(qs)
         };
-        const GF = () => performance.now();
-        this.lowFps = null !== (IF = rF.lowFps) && void 0 !== IF ? IF : 25;
-        const kF = new UF(cF.domEvents);
-        this.timeline = new XF(cF.windows.length > 0 ? cF.windows : [lF(cF, kF)]), this.chapters = [...cF.chapters].sort(((FF, cF) => FF.startMs - cF.startMs)), this.annotations = new Gc(cF, kF, this.timeline, {
-          inactivityThresholdMs: null !== (KF = rF.inactivityThresholdMs) && void 0 !== KF ? KF : 1e4,
-          loadTelemetryChunk: null !== (sF = rF.loadTelemetryChunk) && void 0 !== sF ? sF : null,
-          telemetryUrls: null !== (AF = rF.telemetryUrls) && void 0 !== AF ? AF : null,
+        const Xs = () => performance.now();
+        this.lowFps = null !== (qs = zs.lowFps) && void 0 !== qs ? qs : 25;
+        const ds = new ys(Ms.domEvents);
+        this.timeline = new Ts(Ms.windows.length > 0 ? Ms.windows : [As(Ms, ds)]), this.chapters = [...Ms.chapters].sort(((ss, Ms) => ss.startMs - Ms.startMs)), this.annotations = new oM(Ms, ds, this.timeline, {
+          inactivityThresholdMs: null !== (Ps = zs.inactivityThresholdMs) && void 0 !== Ps ? Ps : 1e4,
+          loadTelemetryChunk: null !== (as = zs.loadTelemetryChunk) && void 0 !== as ? as : null,
+          telemetryUrls: null !== (Ys = zs.telemetryUrls) && void 0 !== Ys ? Ys : null,
           onTelemetryFailed: () => {
             this.urlRefresher.request()
           }
-        }), this.urlRefresher = new Kc(null !== (uF = rF.refreshUrls) && void 0 !== uF ? uF : null, (FF => {
-          this.videoLayer.replaceSegments(yF(FF.videoSegments), FF.still), this.videoLayer.noteClockJump(), this.annotations.replaceTelemetryUrls(FF.telemetryChunks)
-        })), this.clock = new HF(this.timeline.startMs, GF), this.stage = new Wc(FF, (() => {
-          var FF;
-          null === (FF = this.domLayer) || void 0 === FF || FF.invalidateCanvasRect()
-        })), this.videoLayer = new rI(yF(cF.videoSegments), cF.still, this.clock, GI, GF, null !== (iF = rF.segmentUrls) && void 0 !== iF ? iF : null, (() => {
+        }), this.urlRefresher = new YM(null !== (bs = zs.refreshUrls) && void 0 !== bs ? bs : null, (ss => {
+          this.videoLayer.replaceSegments(ls(ss.videoSegments), ss.still), this.videoLayer.noteClockJump(), this.annotations.replaceTelemetryUrls(ss.telemetryChunks)
+        })), this.clock = new fs(this.timeline.startMs, Xs), this.stage = new sq(ss, (() => {
+          var ss;
+          null === (ss = this.domLayer) || void 0 === ss || ss.invalidateCanvasRect()
+        })), this.videoLayer = new dq(ls(Ms.videoSegments), Ms.still, this.clock, oq, Xs, null !== (gs = zs.segmentUrls) && void 0 !== gs ? gs : null, (() => {
           this.urlRefresher.request()
-        })), this.domLayer = Ec.create(this.stage.element, cF.domEvents, cF.recordedPointer, kF, null !== (bF = rF.canvasSelectors) && void 0 !== bF ? bF : kI, null !== (oF = rF.resourceHosts) && void 0 !== oF ? oF : [], this.videoLayer, (FF => {
-          this.stage.setViewport(FF)
-        })), null === this.domLayer && (this.stage.element.classList.add("brv-stage-video-only"), this.stage.element.appendChild(this.videoLayer.element)), this.syncDom(), this.mG()
+        })), this.domLayer = jM.create(this.stage.element, Ms.domEvents, Ms.recordedPointer, ds, null !== (vs = zs.canvasSelectors) && void 0 !== vs ? vs : Bq, null !== (Fs = zs.resourceHosts) && void 0 !== Fs ? Fs : [], this.videoLayer, (ss => {
+          this.stage.setViewport(ss)
+        })), null === this.domLayer && (this.stage.element.classList.add("brv-stage-video-only"), this.stage.element.appendChild(this.videoLayer.element)), this.syncDom(), this.iX()
       }
       get markers() {
         return this.annotations.markers
@@ -1809,21 +1809,21 @@ export const modules = {
       get input() {
         return this.annotations.input
       }
-      subscribe(FF) {
-        return this.listeners.add(FF), FF(this.getState()), () => {
-          this.listeners.delete(FF)
+      subscribe(ss) {
+        return this.listeners.add(ss), ss(this.getState()), () => {
+          this.listeners.delete(ss)
         }
       }
       getState() {
-        const FF = this.clock.timeMs();
+        const ss = this.clock.timeMs();
         return {
-          positionMs: this.timeline.toPosition(FF),
+          positionMs: this.timeline.toPosition(ss),
           durationMs: this.timeline.durationMs,
           playing: this.clock.playing,
           speed: this.clock.speed,
           skipInactive: this.skipInactive,
           ended: this.ended,
-          notice: this.getNotice(FF),
+          notice: this.getNotice(ss),
           telemetryChunksLoaded: this.annotations.telemetryChunksLoaded
         }
       }
@@ -1845,74 +1845,74 @@ export const modules = {
       togglePlay() {
         this.clock.playing ? this.pause() : this.play()
       }
-      seekToPosition(FF) {
-        this.seekToTime(this.timeline.toTime(FF))
+      seekToPosition(ss) {
+        this.seekToTime(this.timeline.toTime(ss))
       }
-      seekBy(FF) {
-        this.seekToPosition(this.timeline.toPosition(this.clock.timeMs()) + FF)
+      seekBy(ss) {
+        this.seekToPosition(this.timeline.toPosition(this.clock.timeMs()) + ss)
       }
-      stepFrame(FF) {
-        this.clock.pause(), this.seekBy(FF * GI * 1e3)
+      stepFrame(ss) {
+        this.clock.pause(), this.seekBy(ss * oq * 1e3)
       }
-      setSpeed(FF) {
-        var cF;
-        this.clock.setSpeed(FF), null === (cF = this.domLayer) || void 0 === cF || cF.setSpeed(FF), this.emit()
+      setSpeed(ss) {
+        var Ms;
+        this.clock.setSpeed(ss), null === (Ms = this.domLayer) || void 0 === Ms || Ms.setSpeed(ss), this.emit()
       }
-      setSkipInactive(FF) {
-        this.skipInactive = FF, this.emit()
+      setSkipInactive(ss) {
+        this.skipInactive = ss, this.emit()
       }
-      goToChapter(FF) {
-        const cF = this.clock.timeMs(),
-          IF = 1 === FF ? this.chapters.find((FF => FF.startMs > cF + 500)) : this.chapters.findLast((FF => FF.startMs < cF - 2e3));
-        void 0 !== IF && this.seekToTime(IF.startMs)
+      goToChapter(ss) {
+        const Ms = this.clock.timeMs(),
+          qs = 1 === ss ? this.chapters.find((ss => ss.startMs > Ms + 500)) : this.chapters.findLast((ss => ss.startMs < Ms - 2e3));
+        void 0 !== qs && this.seekToTime(qs.startMs)
       }
       destroy() {
-        var FF;
-        cancelAnimationFrame(this.frame), this.urlRefresher.destroy(), this.annotations.destroy(), null === (FF = this.domLayer) || void 0 === FF || FF.destroy(), this.videoLayer.destroy(), this.stage.destroy(), this.listeners.clear()
+        var ss;
+        cancelAnimationFrame(this.frame), this.urlRefresher.destroy(), this.annotations.destroy(), null === (ss = this.domLayer) || void 0 === ss || ss.destroy(), this.videoLayer.destroy(), this.stage.destroy(), this.listeners.clear()
       }
-      getNotice(FF) {
-        return this.annotations.isHiddenAt(FF) ? "tabHidden" : this.videoLayer.failedAt(FF) && !this.urlRefresher.refreshing ? "videoFailed" : null !== this.domLayer || this.videoLayer.visible ? this.annotations.isVideoGapAt(FF) ? "videoGap" : null : "nothingToShow"
+      getNotice(ss) {
+        return this.annotations.isHiddenAt(ss) ? "tabHidden" : this.videoLayer.failedAt(ss) && !this.urlRefresher.refreshing ? "videoFailed" : null !== this.domLayer || this.videoLayer.visible ? this.annotations.isVideoGapAt(ss) ? "videoGap" : null : "nothingToShow"
       }
       applySkips() {
-        var FF;
+        var ss;
         if (!this.clock.playing) return;
-        const cF = this.clock.timeMs(),
-          IF = this.timeline.nextPlayableTime(cF);
-        if (null === IF) return this.clock.pause(), this.clock.seek(this.timeline.endMs), this.ended = !0, this.syncDom(), void this.emit();
-        const KF = this.skipInactive ? this.annotations.inactiveRanges.find((FF => IF >= FF.startMs && IF < FF.endMs - 500)) : void 0,
-          sF = null !== (FF = null === KF || void 0 === KF ? void 0 : KF.endMs) && void 0 !== FF ? FF : IF;
-        sF !== cF && this.seekToTime(sF)
+        const Ms = this.clock.timeMs(),
+          qs = this.timeline.nextPlayableTime(Ms);
+        if (null === qs) return this.clock.pause(), this.clock.seek(this.timeline.endMs), this.ended = !0, this.syncDom(), void this.emit();
+        const Ps = this.skipInactive ? this.annotations.inactiveRanges.find((ss => qs >= ss.startMs && qs < ss.endMs - 500)) : void 0,
+          as = null !== (ss = null === Ps || void 0 === Ps ? void 0 : Ps.endMs) && void 0 !== ss ? ss : qs;
+        as !== Ms && this.seekToTime(as)
       }
-      seekToTime(FF) {
-        this.ended = !1, this.clock.seek(Math.max(this.timeline.startMs, Math.min(this.timeline.endMs, FF))), this.videoLayer.noteClockJump(), this.syncDom(), this.emit()
+      seekToTime(ss) {
+        this.ended = !1, this.clock.seek(Math.max(this.timeline.startMs, Math.min(this.timeline.endMs, ss))), this.videoLayer.noteClockJump(), this.syncDom(), this.emit()
       }
       syncDom() {
-        var FF;
-        null === (FF = this.domLayer) || void 0 === FF || FF.sync(this.clock.timeMs(), this.clock.playing)
+        var ss;
+        null === (ss = this.domLayer) || void 0 === ss || ss.sync(this.clock.timeMs(), this.clock.playing)
       }
       emit() {
         this.emitState(this.getState())
       }
-      emitState(FF) {
-        this.lastState = FF;
-        for (const cF of this.listeners) cF(FF)
+      emitState(ss) {
+        this.lastState = ss;
+        for (const Ms of this.listeners) Ms(ss)
       }
     }
-    const YI = 2500,
-      zI = 5;
+    const Jq = 2500,
+      iq = 5;
 
-    function BI(FF) {
+    function Dq(ss) {
       let {
-        label: cF,
-        nu: IF,
-        wide: KF = !1
-      } = FF;
-      return (0, BF.jsx)("span", {
-        className: `brv-key${IF?" brv-key-held":""}${KF?" brv-key-wide":""}`,
-        children: cF
+        label: Ms,
+        fb: qs,
+        wide: Ps = !1
+      } = ss;
+      return (0, is.jsx)("span", {
+        className: `brv-key${qs?" brv-key-held":""}${Ps?" brv-key-wide":""}`,
+        children: Ms
       })
     }
-    const JI = [{
+    const tq = [{
       action: "primary",
       className: "brv-mouse-left"
     }, {
@@ -1923,136 +1923,136 @@ export const modules = {
       className: "brv-mouse-right"
     }];
 
-    function SI(FF) {
-      const [cF, IF] = (0, KF.useState)({
+    function Gq(ss) {
+      const [Ms, qs] = (0, Ps.useState)({
         bits: 0,
         presses: []
       });
-      return (0, KF.useEffect)((() => {
-        let cF = 0,
-          KF = "";
-        const sF = () => {
-          cF = requestAnimationFrame(sF);
-          const AF = FF.timeline.toTime(FF.getPositionMs()),
+      return (0, Ps.useEffect)((() => {
+        let Ms = 0,
+          Ps = "";
+        const as = () => {
+          Ms = requestAnimationFrame(as);
+          const Ys = ss.timeline.toTime(ss.getPositionMs()),
             {
-              actions: uF,
-              keys: iF
-            } = FF.input,
-            kF = function(FF, cF) {
-              const IF = oF(FF, cF);
-              return IF < 0 ? 0 : FF[IF].bits
-            }(uF, AF),
-            QF = function(FF, cF, IF, KF) {
-              const sF = Math.floor(cF / IF) * IF,
-                AF = new Map;
-              for (let uF = oF(FF, sF + IF); uF >= 0 && FF[uF].atMs >= sF; uF--) {
-                const cF = FF[uF];
-                if (!cF.down || !cF.inPlay || cF.atMs === sF + IF) continue;
-                const KF = {
-                    code: cF.code,
-                    unbound: bF(cF)
+              actions: bs,
+              keys: gs
+            } = ss.input,
+            ds = function(ss, Ms) {
+              const qs = Fs(ss, Ms);
+              return qs < 0 ? 0 : ss[qs].bits
+            }(bs, Ys),
+            os = function(ss, Ms, qs, Ps) {
+              const as = Math.floor(Ms / qs) * qs,
+                Ys = new Map;
+              for (let bs = Fs(ss, as + qs); bs >= 0 && ss[bs].atMs >= as; bs--) {
+                const Ms = ss[bs];
+                if (!Ms.down || !Ms.inPlay || Ms.atMs === as + qs) continue;
+                const Ps = {
+                    code: Ms.code,
+                    unbound: vs(Ms)
                   },
-                  iF = rF(KF),
-                  oF = AF.get(iF);
-                void 0 === oF ? AF.set(iF, {
-                  key: KF,
+                  gs = zs(Ps),
+                  Fs = Ys.get(gs);
+                void 0 === Fs ? Ys.set(gs, {
+                  key: Ps,
                   presses: 1
-                }) : oF.presses++
+                }) : Fs.presses++
               }
-              return [...AF].sort(((FF, cF) => GF([FF[0], FF[1].presses], [cF[0], cF[1].presses]))).slice(0, KF).map((FF => {
+              return [...Ys].sort(((ss, Ms) => Xs([ss[0], ss[1].presses], [Ms[0], Ms[1].presses]))).slice(0, Ps).map((ss => {
                 let [, {
-                  key: cF
-                }] = FF;
-                return cF
+                  key: Ms
+                }] = ss;
+                return Ms
               }))
-            }(iF, AF, YI, zI),
-            YF = `${kF};${QF.map((FF=>rF(FF))).join(",")}`;
-          YF !== KF && (KF = YF, IF({
-            bits: kF,
-            presses: QF
+            }(gs, Ys, Jq, iq),
+            Bs = `${ds};${os.map((ss=>zs(ss))).join(",")}`;
+          Bs !== Ps && (Ps = Bs, qs({
+            bits: ds,
+            presses: os
           }))
         };
-        return sF(), () => {
-          cancelAnimationFrame(cF)
+        return as(), () => {
+          cancelAnimationFrame(Ms)
         }
-      }), [FF]), cF
+      }), [ss]), Ms
     }
 
-    function VI(FF) {
+    function Zq(ss) {
       let {
-        controller: cF,
-        labels: IF
-      } = FF;
+        controller: Ms,
+        labels: qs
+      } = ss;
       const {
-        bits: KF,
-        presses: sF
-      } = SI(cF), AF = FF => function(FF, cF) {
-        return 0 !== (FF & 1 << uF.indexOf(cF))
-      }(KF, FF);
-      return (0, BF.jsxs)("div", {
+        bits: Ps,
+        presses: as
+      } = Gq(Ms), Ys = ss => function(ss, Ms) {
+        return 0 !== (ss & 1 << bs.indexOf(Ms))
+      }(Ps, ss);
+      return (0, is.jsxs)("div", {
         className: "brv-input",
         "aria-hidden": !0,
-        children: [(0, BF.jsx)("div", {
+        children: [(0, is.jsx)("div", {
           className: "brv-input-slot",
-          children: sF.map((FF => {
-            const cF = QF(FF.code);
-            return (0, BF.jsx)("span", {
-              className: FF.unbound ? "brv-input-press brv-input-press-unbound" : "brv-input-press",
-              children: FF.unbound ? IF.unboundKey(cF) : cF
-            }, rF(FF))
+          children: as.map((ss => {
+            const Ms = os(ss.code);
+            return (0, is.jsx)("span", {
+              className: ss.unbound ? "brv-input-press brv-input-press-unbound" : "brv-input-press",
+              children: ss.unbound ? qs.unboundKey(Ms) : Ms
+            }, zs(ss))
           }))
-        }), (0, BF.jsxs)("div", {
+        }), (0, is.jsxs)("div", {
           className: "brv-input-devices",
-          children: [(0, BF.jsxs)("div", {
+          children: [(0, is.jsxs)("div", {
             className: "brv-keys",
-            children: [(0, BF.jsx)("div", {
+            children: [(0, is.jsx)("div", {
               className: "brv-keys-row",
-              children: (0, BF.jsx)(BI, {
+              children: (0, is.jsx)(Dq, {
                 label: "W",
-                nu: AF("forward")
+                fb: Ys("forward")
               })
-            }), (0, BF.jsxs)("div", {
+            }), (0, is.jsxs)("div", {
               className: "brv-keys-row",
-              children: [(0, BF.jsx)(BI, {
+              children: [(0, is.jsx)(Dq, {
                 label: "A",
-                nu: AF("left")
-              }), (0, BF.jsx)(BI, {
+                fb: Ys("left")
+              }), (0, is.jsx)(Dq, {
                 label: "S",
-                nu: AF("backward")
-              }), (0, BF.jsx)(BI, {
+                fb: Ys("backward")
+              }), (0, is.jsx)(Dq, {
                 label: "D",
-                nu: AF("right")
+                fb: Ys("right")
               })]
-            }), (0, BF.jsxs)("div", {
+            }), (0, is.jsxs)("div", {
               className: "brv-keys-row",
-              children: [(0, BF.jsx)(BI, {
+              children: [(0, is.jsx)(Dq, {
                 label: "Shift",
-                nu: AF("sprint")
-              }), (0, BF.jsx)(BI, {
+                fb: Ys("sprint")
+              }), (0, is.jsx)(Dq, {
                 label: "Ctrl",
-                nu: AF("crouch")
-              }), (0, BF.jsx)(BI, {
+                fb: Ys("crouch")
+              }), (0, is.jsx)(Dq, {
                 label: "Space",
-                nu: AF("jump"),
+                fb: Ys("jump"),
                 wide: !0
               })]
             })]
-          }), (0, BF.jsx)("div", {
+          }), (0, is.jsx)("div", {
             className: "brv-mouse",
-            children: JI.map((FF => {
+            children: tq.map((ss => {
               let {
-                action: cF,
-                className: IF
-              } = FF;
-              return (0, BF.jsx)("span", {
-                className: `${IF}${AF(cF)?" brv-key-held":""}`
-              }, cF)
+                action: Ms,
+                className: qs
+              } = ss;
+              return (0, is.jsx)("span", {
+                className: `${qs}${Ys(Ms)?" brv-key-held":""}`
+              }, Ms)
             }))
           })]
         })]
       })
     }
-    const tI = {
+    const Uq = {
       play: "Play (space)",
       pause: "Pause (space)",
       speed: "Playback speed",
@@ -2065,113 +2065,113 @@ export const modules = {
       error: "Error",
       graphicsCrash: "The game's graphics crashed",
       death: "Died",
-      fps: FF => `${FF} FPS`,
+      fps: ss => `${ss} FPS`,
       keys: "Keys",
-      unboundKey: FF => `${FF} does nothing here`,
-      unboundKeys: FF => `${FF} did nothing`
+      unboundKey: ss => `${ss} does nothing here`,
+      unboundKeys: ss => `${ss} did nothing`
     };
 
-    function RI(FF) {
+    function Qq(ss) {
       let {
-        path: cF
-      } = FF;
-      return (0, BF.jsx)("svg", {
+        path: Ms
+      } = ss;
+      return (0, is.jsx)("svg", {
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: (0, BF.jsx)("path", {
-          d: cF
+        children: (0, is.jsx)("path", {
+          d: Ms
         })
       })
     }
-    const pI = {
+    const Wq = {
       play: "M7 4v16l13-8z",
       pause: "M6 4h4v16H6zm8 0h4v16h-4z",
       fullscreen: "M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"
     };
 
-    function fI(FF) {
+    function Eq(ss) {
       let {
-        label: cF,
-        onClick: IF,
-        children: KF
-      } = FF;
-      return (0, BF.jsx)("button", {
+        label: Ms,
+        onClick: qs,
+        children: Ps
+      } = ss;
+      return (0, is.jsx)("button", {
         type: "button",
         className: "brv-button",
-        title: cF,
-        "aria-label": cF,
-        onClick: IF,
-        children: KF
+        title: Ms,
+        "aria-label": Ms,
+        onClick: qs,
+        children: Ps
       })
     }
 
-    function MI(FF) {
+    function cq(ss) {
       if (!document.fullscreenEnabled) return;
-      (document.fullscreenElement === FF ? document.exitFullscreen() : FF.requestFullscreen()).catch((FF => {
-        console.warn("Couldn't toggle fullscreen.", FF)
+      (document.fullscreenElement === ss ? document.exitFullscreen() : ss.requestFullscreen()).catch((ss => {
+        console.warn("Couldn't toggle fullscreen.", ss)
       }))
     }
 
-    function eI(FF) {
+    function Sq(ss) {
       let {
-        data: cF,
-        className: IF,
-        autoPlay: sF = !1,
-        options: AF,
-        labels: uF = tI,
-        onController: iF
-      } = FF;
-      const bF = (0, KF.useRef)(null),
-        oF = (0, KF.useRef)(null),
-        rF = (0, KF.useRef)(AF);
-      rF.current = AF;
-      const GF = (0, KF.useRef)(sF);
-      GF.current = sF;
-      const kF = (0, KF.useRef)(iF);
-      kF.current = iF;
-      const [QF, YF] = (0, KF.useState)(null), [zF, JF] = (0, KF.useState)(null), [VF, tF] = (0, KF.useState)(!0), RF = () => {
-        tF((FF => !FF))
+        data: Ms,
+        className: qs,
+        autoPlay: as = !1,
+        options: Ys,
+        labels: bs = Uq,
+        onController: gs
+      } = ss;
+      const vs = (0, Ps.useRef)(null),
+        Fs = (0, Ps.useRef)(null),
+        zs = (0, Ps.useRef)(Ys);
+      zs.current = Ys;
+      const Xs = (0, Ps.useRef)(as);
+      Xs.current = as;
+      const ds = (0, Ps.useRef)(gs);
+      ds.current = gs;
+      const [os, Bs] = (0, Ps.useState)(null), [Os, Ds] = (0, Ps.useState)(null), [Gs, Zs] = (0, Ps.useState)(!0), Us = () => {
+        Zs((ss => !ss))
       };
-      (0, KF.useEffect)((() => {
-        var FF;
-        ! function(FF) {
-          if (null !== FF.getElementById(jc)) return;
-          const cF = FF.createElement("style");
-          cF.id = jc, cF.textContent = wc, FF.head.appendChild(cF)
+      (0, Ps.useEffect)((() => {
+        var ss;
+        ! function(ss) {
+          if (null !== ss.getElementById(VM)) return;
+          const Ms = ss.createElement("style");
+          Ms.id = VM, Ms.textContent = rM, ss.head.appendChild(Ms)
         }(document);
-        const IF = new QI(bF.current, cF, rF.current),
-          KF = IF.subscribe(JF);
-        return YF(IF), null === (FF = kF.current) || void 0 === FF || FF.call(kF, IF), GF.current && IF.play(), oF.current.focus({
+        const qs = new Oq(vs.current, Ms, zs.current),
+          Ps = qs.subscribe(Ds);
+        return Bs(qs), null === (ss = ds.current) || void 0 === ss || ss.call(ds, qs), Xs.current && qs.play(), Fs.current.focus({
           preventScroll: !0
         }), () => {
-          var FF;
-          KF(), IF.destroy(), null === (FF = kF.current) || void 0 === FF || FF.call(kF, null)
+          var ss;
+          Ps(), qs.destroy(), null === (ss = ds.current) || void 0 === ss || ss.call(ds, null)
         }
-      }), [cF]);
-      const fF = null !== QF && QF.input.inputRecorded,
-        MF = null === QF || null === zF ? void 0 : QF.chapters.findLast((FF => QF.timeline.toPosition(FF.startMs) <= zF.positionMs));
-      return (0, BF.jsxs)("div", {
-        ref: oF,
-        className: void 0 === IF ? "brv-player" : `brv-player ${IF}`,
+      }), [Ms]);
+      const Ws = null !== os && os.input.inputRecorded,
+        Es = null === os || null === Os ? void 0 : os.chapters.findLast((ss => os.timeline.toPosition(ss.startMs) <= Os.positionMs));
+      return (0, is.jsxs)("div", {
+        ref: Fs,
+        className: void 0 === qs ? "brv-player" : `brv-player ${qs}`,
         tabIndex: 0,
-        onKeyDown: FF => {
-          if (FF.target instanceof HTMLSelectElement) return;
-          if (" " === FF.key && FF.target !== FF.currentTarget && FF.target instanceof HTMLButtonElement) return;
-          const cF = function(FF) {
+        onKeyDown: ss => {
+          if (ss.target instanceof HTMLSelectElement) return;
+          if (" " === ss.key && ss.target !== ss.currentTarget && ss.target instanceof HTMLButtonElement) return;
+          const Ms = function(ss) {
             let {
-              key: cF,
-              shiftKey: IF,
-              ctrlKey: KF,
-              metaKey: sF,
-              altKey: AF
-            } = FF;
-            if (KF || sF || AF) return null;
-            const uF = Number(cF) - 1;
-            if (/^[1-9]$/.test(cF) && uF < PF.length) return {
+              key: Ms,
+              shiftKey: qs,
+              ctrlKey: Ps,
+              metaKey: as,
+              altKey: Ys
+            } = ss;
+            if (Ps || as || Ys) return null;
+            const bs = Number(Ms) - 1;
+            if (/^[1-9]$/.test(Ms) && bs < ks.length) return {
               type: "setSpeed",
-              speed: PF[uF]
+              speed: ks[bs]
             };
-            switch (cF.toLowerCase()) {
+            switch (Ms.toLowerCase()) {
               case " ":
               case "k":
                 return {
@@ -2179,11 +2179,11 @@ export const modules = {
                 };
               case "arrowleft":
                 return {
-                  type: "seekBy", deltaMs: IF ? -1e3 : -5e3
+                  type: "seekBy", deltaMs: qs ? -1e3 : -5e3
                 };
               case "arrowright":
                 return {
-                  type: "seekBy", deltaMs: IF ? 1e3 : 5e3
+                  type: "seekBy", deltaMs: qs ? 1e3 : 5e3
                 };
               case "j":
                 return {
@@ -2203,7 +2203,7 @@ export const modules = {
                 };
               case "n":
                 return {
-                  type: "chapter", direction: IF ? -1 : 1
+                  type: "chapter", direction: qs ? -1 : 1
                 };
               case "s":
                 return {
@@ -2220,265 +2220,265 @@ export const modules = {
               default:
                 return null
             }
-          }(FF);
-          null !== cF && null !== QF && null !== zF && (FF.preventDefault(), function(FF, cF, IF, KF) {
-            switch (cF.type) {
+          }(ss);
+          null !== Ms && null !== os && null !== Os && (ss.preventDefault(), function(ss, Ms, qs, Ps) {
+            switch (Ms.type) {
               case "togglePlay":
-                FF.togglePlay();
+                ss.togglePlay();
                 break;
               case "seekBy":
-                FF.seekBy(cF.deltaMs);
+                ss.seekBy(Ms.deltaMs);
                 break;
               case "stepFrame":
-                FF.stepFrame(cF.direction);
+                ss.stepFrame(Ms.direction);
                 break;
               case "setSpeed":
-                FF.setSpeed(cF.speed);
+                ss.setSpeed(Ms.speed);
                 break;
               case "chapter":
-                FF.goToChapter(cF.direction);
+                ss.goToChapter(Ms.direction);
                 break;
               case "toggleSkipInactive":
-                FF.setSkipInactive(!IF.skipInactive);
+                ss.setSkipInactive(!qs.skipInactive);
                 break;
               case "toggleFullscreen":
-                MI(KF.root);
+                cq(Ps.root);
                 break;
               case "toggleKeys":
-                KF.toggleKeys()
+                Ps.toggleKeys()
             }
-          }(QF, cF, zF, {
-            root: FF.currentTarget,
-            toggleKeys: RF
+          }(os, Ms, Os, {
+            root: ss.currentTarget,
+            toggleKeys: Us
           }))
         },
-        children: [(0, BF.jsxs)("div", {
-          ref: bF,
+        children: [(0, is.jsxs)("div", {
+          ref: vs,
           className: "brv-viewport",
           onClick: () => {
-            null === QF || void 0 === QF || QF.togglePlay()
+            null === os || void 0 === os || os.togglePlay()
           },
-          children: [null !== zF && null !== zF.notice && (0, BF.jsx)("div", {
+          children: [null !== Os && null !== Os.notice && (0, is.jsx)("div", {
             className: "brv-overlay",
-            children: uF[zF.notice]
-          }), null !== QF && VF && fF && (0, BF.jsx)(VI, {
-            controller: QF,
-            labels: uF
+            children: bs[Os.notice]
+          }), null !== os && Gs && Ws && (0, is.jsx)(Zq, {
+            controller: os,
+            labels: bs
           })]
-        }), null !== QF && null !== zF && (0, BF.jsxs)(BF.Fragment, {
-          children: [(0, BF.jsx)(pF, {
-            controller: QF,
-            frames: QF.frames,
-            input: QF.input,
-            markers: QF.markers,
-            inactiveRanges: QF.inactiveRanges,
-            videoGaps: QF.videoGaps,
-            labels: uF
-          }), QF.chapters.length > 1 && (0, BF.jsx)("div", {
+        }), null !== os && null !== Os && (0, is.jsxs)(is.Fragment, {
+          children: [(0, is.jsx)(Qs, {
+            controller: os,
+            frames: os.frames,
+            input: os.input,
+            markers: os.markers,
+            inactiveRanges: os.inactiveRanges,
+            videoGaps: os.videoGaps,
+            labels: bs
+          }), os.chapters.length > 1 && (0, is.jsx)("div", {
             className: "brv-chapters",
-            children: QF.chapters.map((FF => (0, BF.jsxs)("button", {
+            children: os.chapters.map((ss => (0, is.jsxs)("button", {
               type: "button",
-              className: FF === MF ? "brv-chapter brv-chapter-current" : "brv-chapter",
+              className: ss === Es ? "brv-chapter brv-chapter-current" : "brv-chapter",
               onClick: () => {
-                QF.seekToPosition(QF.timeline.toPosition(FF.startMs))
+                os.seekToPosition(os.timeline.toPosition(ss.startMs))
               },
-              children: [FF.label, " \xb7 ", SF(FF.endMs - FF.startMs)]
-            }, FF.startMs)))
-          }), (0, BF.jsxs)("div", {
+              children: [ss.label, " \xb7 ", ts(ss.endMs - ss.startMs)]
+            }, ss.startMs)))
+          }), (0, is.jsxs)("div", {
             className: "brv-controls",
-            children: [(0, BF.jsx)(fI, {
-              label: zF.playing ? uF.pause : uF.play,
+            children: [(0, is.jsx)(Eq, {
+              label: Os.playing ? bs.pause : bs.play,
               onClick: () => {
-                QF.togglePlay()
+                os.togglePlay()
               },
-              children: (0, BF.jsx)(RI, {
-                path: zF.playing ? pI.pause : pI.play
+              children: (0, is.jsx)(Qq, {
+                path: Os.playing ? Wq.pause : Wq.play
               })
-            }), (0, BF.jsxs)("span", {
+            }), (0, is.jsxs)("span", {
               className: "brv-time",
-              children: [SF(zF.positionMs), " / ", SF(zF.durationMs)]
-            }), (0, BF.jsx)("select", {
+              children: [ts(Os.positionMs), " / ", ts(Os.durationMs)]
+            }), (0, is.jsx)("select", {
               className: "brv-speed",
-              value: zF.speed,
-              title: `${uF.speed} (1-${PF.length})`,
-              "aria-label": uF.speed,
-              onChange: FF => {
-                QF.setSpeed(Number(FF.target.value))
+              value: Os.speed,
+              title: `${bs.speed} (1-${ks.length})`,
+              "aria-label": bs.speed,
+              onChange: ss => {
+                os.setSpeed(Number(ss.target.value))
               },
-              children: PF.map((FF => (0, BF.jsxs)("option", {
-                value: FF,
-                children: [FF, "x"]
-              }, FF)))
-            }), (0, BF.jsxs)("button", {
+              children: ks.map((ss => (0, is.jsxs)("option", {
+                value: ss,
+                children: [ss, "x"]
+              }, ss)))
+            }), (0, is.jsxs)("button", {
               type: "button",
               role: "switch",
               className: "brv-switch",
-              "aria-checked": zF.skipInactive,
-              title: `${uF.skipInactive} (S)`,
+              "aria-checked": Os.skipInactive,
+              title: `${bs.skipInactive} (S)`,
               onClick: () => {
-                QF.setSkipInactive(!zF.skipInactive)
+                os.setSkipInactive(!Os.skipInactive)
               },
-              children: [(0, BF.jsx)("span", {
+              children: [(0, is.jsx)("span", {
                 className: "brv-switch-track",
                 "aria-hidden": !0
-              }), uF.skipInactive]
-            }), fF && (0, BF.jsxs)("button", {
+              }), bs.skipInactive]
+            }), Ws && (0, is.jsxs)("button", {
               type: "button",
               role: "switch",
               className: "brv-switch",
-              "aria-checked": VF,
-              title: `${uF.keys} (I)`,
-              onClick: RF,
-              children: [(0, BF.jsx)("span", {
+              "aria-checked": Gs,
+              title: `${bs.keys} (I)`,
+              onClick: Us,
+              children: [(0, is.jsx)("span", {
                 className: "brv-switch-track",
                 "aria-hidden": !0
-              }), uF.keys]
-            }), document.fullscreenEnabled && (0, BF.jsx)(fI, {
-              label: uF.fullscreen,
+              }), bs.keys]
+            }), document.fullscreenEnabled && (0, is.jsx)(Eq, {
+              label: bs.fullscreen,
               onClick: () => {
-                MI(oF.current)
+                cq(Fs.current)
               },
-              children: (0, BF.jsx)(RI, {
-                path: pI.fullscreen
+              children: (0, is.jsx)(Qq, {
+                path: Wq.fullscreen
               })
             })]
           })]
         })]
       })
     }
-    var DI = IF(6782);
-    const LI = ["bloxd.io", window.location.hostname];
+    var pq = qs(6781);
+    const Hq = ["bloxd.io", window.location.hostname];
 
-    function CI(FF) {
+    function Kq(ss) {
       let {
-        gameAnalyticsId: cF,
-        recordingId: IF,
-        userContext: sF,
-        autoPlay: AF
-      } = FF;
+        gameAnalyticsId: Ms,
+        recordingId: qs,
+        userContext: as,
+        autoPlay: Ys
+      } = ss;
       const {
-        t: uF
-      } = (0, MF.F)(), [iF, bF] = (0, KF.useState)({
+        t: bs
+      } = (0, Es.H)(), [gs, vs] = (0, Ps.useState)({
         status: "loading"
-      }), [oF, rF] = (0, KF.useState)(0), GF = (0, KF.useMemo)((() => function(FF) {
+      }), [Fs, zs] = (0, Ps.useState)(0), Xs = (0, Ps.useMemo)((() => function(ss) {
         return {
-          play: FF("studio:replayPlay"),
-          pause: FF("studio:replayPause"),
-          speed: FF("studio:replaySpeed"),
-          skipInactive: FF("studio:replaySkipIdle"),
-          fullscreen: FF("studio:replayFullscreen"),
-          tabHidden: FF("studio:replayTabHidden"),
-          videoFailed: FF("studio:replayVideoFailed"),
-          nothingToShow: FF("studio:replayNothingToShow"),
-          videoGap: FF("studio:replayVideoGap"),
-          error: FF("general:error"),
-          graphicsCrash: FF("studio:replayMarkerGraphicsCrash"),
-          death: FF("studio:replayMarkerDeath"),
-          fps: cF => FF("studio:replayFps", {
-            fps: cF
+          play: ss("studio:replayPlay"),
+          pause: ss("studio:replayPause"),
+          speed: ss("studio:replaySpeed"),
+          skipInactive: ss("studio:replaySkipIdle"),
+          fullscreen: ss("studio:replayFullscreen"),
+          tabHidden: ss("studio:replayTabHidden"),
+          videoFailed: ss("studio:replayVideoFailed"),
+          nothingToShow: ss("studio:replayNothingToShow"),
+          videoGap: ss("studio:replayVideoGap"),
+          error: ss("general:error"),
+          graphicsCrash: ss("studio:replayMarkerGraphicsCrash"),
+          death: ss("studio:replayMarkerDeath"),
+          fps: Ms => ss("studio:replayFps", {
+            fps: Ms
           }),
-          keys: FF("studio:replayKeys"),
-          unboundKey: cF => FF("studio:replayUnboundKey", {
-            key: cF
+          keys: ss("studio:replayKeys"),
+          unboundKey: Ms => ss("studio:replayUnboundKey", {
+            key: Ms
           }),
-          unboundKeys: cF => FF("studio:replayUnboundKeys", {
-            keys: cF
+          unboundKeys: Ms => ss("studio:replayUnboundKeys", {
+            keys: Ms
           })
         }
-      }(uF)), [uF]), kF = (0, KF.useMemo)((() => ({
-        resourceHosts: LI,
-        loadTelemetryChunk: xF.C,
-        refreshUrls: async () => (0, xF.t)(await DI.d.getReplay(sF, cF, IF)),
+      }(bs)), [bs]), ds = (0, Ps.useMemo)((() => ({
+        resourceHosts: Hq,
+        loadTelemetryChunk: Ks.y,
+        refreshUrls: async () => (0, Ks.s)(await pq.b.getReplay(as, Ms, qs)),
         segmentUrls: {
-          load: async FF => (await DI.d.getReplaySegmentUrls(sF, cF, IF, FF, [])).videoSegments,
-          maxSequences: qF.e
+          load: async ss => (await pq.b.getReplaySegmentUrls(as, Ms, qs, ss, [])).videoSegments,
+          maxSequences: Is.c
         },
         telemetryUrls: {
-          load: async FF => (await DI.d.getReplaySegmentUrls(sF, cF, IF, [], FF)).telemetrySegments,
-          maxSequences: qF.i
+          load: async ss => (await pq.b.getReplaySegmentUrls(as, Ms, qs, [], ss)).telemetrySegments,
+          maxSequences: Is.i
         }
-      })), [cF, IF]);
-      return (0, KF.useEffect)((() => {
-        let FF = !1;
-        return bF({
+      })), [Ms, qs]);
+      return (0, Ps.useEffect)((() => {
+        let ss = !1;
+        return vs({
           status: "loading"
-        }), (0, xF.F)({
-          getReplay: () => DI.d.getReplay(sF, cF, IF),
-          loadDomEvents: xF.y,
+        }), (0, Ks.B)({
+          getReplay: () => pq.b.getReplay(as, Ms, qs),
+          loadDomEvents: Ks.x,
           onPreparing: () => {
-            bF({
+            vs({
               status: "preparing"
             })
           },
-          wait: FF => new Promise((cF => {
-            setTimeout(cF, FF)
+          wait: ss => new Promise((Ms => {
+            setTimeout(Ms, ss)
           })),
-          isCancelled: () => FF
-        }).then((cF => {
-          if (!FF && null !== cF) {
-            const FF = (0, xF.w)(cF.replay, cF.domEvents, (FF => uF("studio:replayVisit", {
-              number: FF
+          isCancelled: () => ss
+        }).then((Ms => {
+          if (!ss && null !== Ms) {
+            const ss = (0, Ks.w)(Ms.replay, Ms.domEvents, (ss => bs("studio:replayVisit", {
+              number: ss
             })));
-            bF({
+            vs({
               status: "loaded",
-              value: FF
+              value: ss
             })
           }
-        })).catch((cF => {
-          console.error("Failed to load studio replay", cF), FF || bF({
+        })).catch((Ms => {
+          console.error("Failed to load studio replay", Ms), ss || vs({
             status: "error",
-            message: (0, xF.n)(cF, uF("studio:replayLoadFailed"))
+            message: (0, Ks.o)(Ms, bs("studio:replayLoadFailed"))
           })
         })), () => {
-          FF = !0
+          ss = !0
         }
-      }), [cF, IF, oF]), "loading" === iF.status ? (0, BF.jsx)("div", {
+      }), [Ms, qs, Fs]), "loading" === gs.status ? (0, is.jsx)("div", {
         className: "StudioReplaysMessage",
-        children: (0, BF.jsx)(DF.b, {})
-      }) : "preparing" === iF.status ? (0, BF.jsxs)("div", {
+        children: (0, is.jsx)(Ss.c, {})
+      }) : "preparing" === gs.status ? (0, is.jsxs)("div", {
         className: "StudioReplaysMessage",
-        children: [(0, BF.jsx)(DF.b, {}), uF("studio:replayPreparing")]
-      }) : "error" === iF.status ? (0, BF.jsxs)("div", {
+        children: [(0, is.jsx)(Ss.c, {}), bs("studio:replayPreparing")]
+      }) : "error" === gs.status ? (0, is.jsxs)("div", {
         className: "StudioReplaysMessage",
-        children: [iF.message, (0, BF.jsx)(LF.T, {
+        children: [gs.message, (0, is.jsx)(ps.P, {
           onClick: () => {
-            rF((FF => FF + 1))
+            zs((ss => ss + 1))
           },
-          children: uF("general:tryAgain")
+          children: bs("general:tryAgain")
         })]
-      }) : (0, BF.jsx)(eI, {
+      }) : (0, is.jsx)(Sq, {
         className: "StudioReplayPlayer",
-        data: iF.value,
-        labels: GF,
-        options: kF,
-        autoPlay: AF || oF > 0
+        data: gs.value,
+        labels: Xs,
+        options: ds,
+        autoPlay: Ys || Fs > 0
       })
     }
 
-    function xI(FF) {
+    function nq(ss) {
       let {
-        onPlay: cF
-      } = FF;
+        onPlay: Ms
+      } = ss;
       const {
-        t: IF
-      } = (0, MF.F)();
-      return (0, BF.jsx)("button", {
+        t: qs
+      } = (0, Es.H)();
+      return (0, is.jsx)("button", {
         type: "button",
         className: "StudioReplayPlaceholder",
-        "aria-label": IF("general:play"),
-        onClick: cF,
-        children: (0, BF.jsx)("span", {
+        "aria-label": qs("general:play"),
+        onClick: Ms,
+        children: (0, is.jsx)("span", {
           className: "StudioReplayPlaceholderPlay",
-          children: (0, BF.jsx)(CF.b, {
+          children: (0, is.jsx)(Hs.c, {
             name: "play"
           })
         })
       })
     }
-    const aI = xF.R.replay,
-      qI = xF.R.filters,
-      PI = xF.R.endedAt,
-      TI = {
+    const Iq = Ks.P.replay,
+      kq = Ks.P.filters,
+      xq = Ks.P.endedAt,
+      Lq = {
         newPlayers: "studio:replaysFilterNewPlayers",
         quickQuits: "studio:replaysFilterQuickQuits",
         neverMoved: "studio:replaysFilterNeverMoved",
@@ -2489,7 +2489,7 @@ export const modules = {
         chromebooks: "studio:replaysFilterChromebooks",
         errors: "studio:replaysFilterErrors"
       },
-      dI = {
+      Tq = {
         mobile: "studio:replayTagMobile",
         tablet: "studio:replayTagTablet",
         chromebook: "studio:replayTagChromebook",
@@ -2502,204 +2502,204 @@ export const modules = {
         error: "studio:replayTagError"
       };
 
-    function XI(FF) {
+    function lq(ss) {
       let {
-        item: cF,
-        selected: IF,
-        onSelect: KF
-      } = FF;
+        item: Ms,
+        selected: qs,
+        onSelect: Ps
+      } = ss;
       const {
-        t: sF
-      } = (0, MF.F)(), uF = (0, xF.p)(cF);
-      return (0, BF.jsxs)("button", {
+        t: as
+      } = (0, Es.H)(), bs = (0, Ks.r)(Ms);
+      return (0, is.jsxs)("button", {
         type: "button",
-        className: AF()("StudioReplayListItem", {
-          StudioReplayListItemSelected: IF
+        className: Ys()("StudioReplayListItem", {
+          StudioReplayListItemSelected: qs
         }),
-        onClick: KF,
-        children: [(0, BF.jsxs)("div", {
+        onClick: Ps,
+        children: [(0, is.jsxs)("div", {
           className: "StudioReplayListItemTop",
-          children: [(0, BF.jsx)("span", {
-            children: (0, xF.l)(cF.startedAtMs)
-          }), (0, BF.jsx)("span", {
+          children: [(0, is.jsx)("span", {
+            children: (0, Ks.k)(Ms.startedAtMs)
+          }), (0, is.jsx)("span", {
             className: "StudioReplayListItemDuration",
-            children: SF(cF.inGameDurationMs)
+            children: ts(Ms.inGameDurationMs)
           })]
-        }), uF.length > 0 && (0, BF.jsx)("div", {
+        }), bs.length > 0 && (0, is.jsx)("div", {
           className: "StudioReplayListItemTags",
-          children: uF.map((FF => (0, BF.jsx)("span", {
-            className: AF()("StudioReplayTag", `StudioReplayTag-${FF}`),
-            children: sF(dI[FF])
-          }, FF)))
+          children: bs.map((ss => (0, is.jsx)("span", {
+            className: Ys()("StudioReplayTag", `StudioReplayTag-${ss}`),
+            children: as(Tq[ss])
+          }, ss)))
         })]
       })
     }
 
-    function yI(FF) {
+    function Aq(ss) {
       let {
-        gameAnalyticsId: cF,
-        userContext: IF,
-        availability: KF
-      } = FF;
+        gameAnalyticsId: Ms,
+        userContext: qs,
+        availability: Ps
+      } = ss;
       const {
-        t: sF
-      } = (0, MF.F)();
-      return "on" === KF ? (0, BF.jsx)(lI, {
-        gameAnalyticsId: cF,
-        userContext: IF
-      }) : "failed" === KF ? (0, BF.jsxs)("div", {
+        t: as
+      } = (0, Es.H)();
+      return "on" === Ps ? (0, is.jsx)(fq, {
+        gameAnalyticsId: Ms,
+        userContext: qs
+      }) : "failed" === Ps ? (0, is.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, BF.jsx)(CF.b, {
+        children: [(0, is.jsx)(Hs.c, {
           name: "face-dizzy"
-        }), sF("studio:replaysStartFailed"), (0, BF.jsx)(LF.T, {
+        }), as("studio:replaysStartFailed"), (0, is.jsx)(ps.P, {
           onClick: () => {
-            fF.d.startNow()
+            Ws.e.startNow()
           },
-          children: sF("general:tryAgain")
+          children: as("general:tryAgain")
         })]
-      }) : (0, BF.jsx)("div", {
+      }) : (0, is.jsx)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: (0, BF.jsx)(DF.b, {})
+        children: (0, is.jsx)(Ss.c, {})
       })
     }
 
-    function lI(FF) {
-      var cF, IF;
+    function fq(ss) {
+      var Ms, qs;
       let {
-        gameAnalyticsId: sF,
-        userContext: uF
-      } = FF;
+        gameAnalyticsId: as,
+        userContext: bs
+      } = ss;
       const {
-        t: iF
-      } = (0, MF.F)(), bF = function(FF, cF) {
+        t: gs
+      } = (0, Es.H)(), vs = function(ss, Ms) {
         const {
-          t: IF
-        } = (0, MF.F)(), [sF, AF] = (0, KF.useState)({
+          t: qs
+        } = (0, Es.H)(), [as, Ys] = (0, Ps.useState)({
           status: "loading"
         });
-        return (0, KF.useEffect)((() => {
-          let KF = !1;
-          return AF({
+        return (0, Ps.useEffect)((() => {
+          let Ps = !1;
+          return Ys({
             status: "loading"
-          }), DI.d.listReplays(cF, FF).then((FF => {
-            KF || AF({
+          }), pq.b.listReplays(Ms, ss).then((ss => {
+            Ps || Ys({
               status: "loaded",
-              value: FF
+              value: ss
             })
-          })).catch((FF => {
-            console.error("Failed to list studio replays", FF), KF || AF({
+          })).catch((ss => {
+            console.error("Failed to list studio replays", ss), Ps || Ys({
               status: "error",
-              message: (0, xF.n)(FF, IF("studio:replaysLoadFailed"))
+              message: (0, Ks.o)(ss, qs("studio:replaysLoadFailed"))
             })
           })), () => {
-            KF = !0
+            Ps = !0
           }
-        }), [FF]), sF
-      }(sF, uF), [oF, rF] = (0, eF.o)(), GF = (0, xF.L)(oF.get(qI)), kF = (0, xF.K)(oF.get(PI)), QF = oF.get(aI), YF = "loaded" === bF.status ? (0, xF.c)(bF.value.recordings, GF, kF) : [], zF = "loaded" === bF.status ? (0, xF.V)(bF.value.recordings, YF, QF) : [], JF = null !== (cF = null !== QF && void 0 !== QF ? QF : null === (IF = zF[0]) || void 0 === IF ? void 0 : IF.recordingId) && void 0 !== cF ? cF : null, [SF, VF] = (0, KF.useState)(QF), [tF, RF] = (0, KF.useState)(!1), pF = (0, KF.useRef)(null), fF = (0, KF.useRef)(null !== QF), qF = (0, KF.useRef)(null);
+        }), [ss]), as
+      }(as, bs), [Fs, zs] = (0, cs.n)(), Xs = (0, Ks.J)(Fs.get(kq)), ds = (0, Ks.F)(Fs.get(xq)), os = Fs.get(Iq), Bs = "loaded" === vs.status ? (0, Ks.d)(vs.value.recordings, Xs, ds) : [], Os = "loaded" === vs.status ? (0, Ks.Q)(vs.value.recordings, Bs, os) : [], Ds = null !== (Ms = null !== os && void 0 !== os ? os : null === (qs = Os[0]) || void 0 === qs ? void 0 : qs.recordingId) && void 0 !== Ms ? Ms : null, [ts, Gs] = (0, Ps.useState)(os), [Zs, Us] = (0, Ps.useState)(!1), Qs = (0, Ps.useRef)(null), Ws = (0, Ps.useRef)(null !== os), Is = (0, Ps.useRef)(null);
 
-      function PF(FF) {
-        FF === SF && FF === JF || (qF.current = null, fF.current = !0, RF(!0), VF(FF), rF((cF => {
-          (0, eF.j)(cF, aI, FF)
+      function ks(ss) {
+        ss === ts && ss === Ds || (Is.current = null, Ws.current = !0, Us(!0), Gs(ss), zs((Ms => {
+          (0, cs.h)(Ms, Iq, ss)
         }), {
           push: !0
         }))
       }
 
-      function TF(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        JF !== SF && (qF.current = JF), rF((IF => {
-          (0, eF.j)(IF, aI, JF), (0, eF.j)(IF, qI, (0, xF.h)(FF)), cF && (0, eF.j)(IF, PI, null)
+      function xs(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        Ds !== ts && (Is.current = Ds), zs((qs => {
+          (0, cs.h)(qs, Iq, Ds), (0, cs.h)(qs, kq, (0, Ks.i)(ss)), Ms && (0, cs.h)(qs, xq, null)
         }))
       }
-      if ((0, KF.useEffect)((() => {
-          null !== QF && QF !== qF.current && VF(QF)
-        }), [QF]), (0, KF.useEffect)((() => {
-          fF.current && null !== pF.current && (fF.current = !1, pF.current.scrollIntoView({
+      if ((0, Ps.useEffect)((() => {
+          null !== os && os !== Is.current && Gs(os)
+        }), [os]), (0, Ps.useEffect)((() => {
+          Ws.current && null !== Qs.current && (Ws.current = !1, Qs.current.scrollIntoView({
             block: "nearest",
             behavior: "smooth"
           }))
-        }), [SF, bF.status]), "loading" === bF.status) return (0, BF.jsx)("div", {
+        }), [ts, vs.status]), "loading" === vs.status) return (0, is.jsx)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: (0, BF.jsx)(DF.b, {})
+        children: (0, is.jsx)(Ss.c, {})
       });
-      if ("error" === bF.status) return (0, BF.jsxs)("div", {
+      if ("error" === vs.status) return (0, is.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, BF.jsx)(CF.b, {
+        children: [(0, is.jsx)(Hs.c, {
           name: "face-dizzy"
-        }), bF.message]
+        }), vs.message]
       });
       const {
-        recordings: dF,
-        dailyQuota: XF
-      } = bF.value;
-      if (0 === dF.length) return (0, BF.jsxs)("div", {
+        recordings: Ls,
+        dailyQuota: Ts
+      } = vs.value;
+      if (0 === Ls.length) return (0, is.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, BF.jsx)(CF.b, {
+        children: [(0, is.jsx)(Hs.c, {
           name: "video"
-        }), iF(0 === XF ? "studio:replaysOff" : "studio:replaysEmpty")]
+        }), gs(0 === Ts ? "studio:replaysOff" : "studio:replaysEmpty")]
       });
-      const yF = xF.N.filter((FF => dF.some((cF => (0, xF.I)(cF, FF))))),
-        lF = JF !== SF;
-      return (0, BF.jsxs)("div", {
+      const ls = Ks.M.filter((ss => Ls.some((Ms => (0, Ks.D)(Ms, ss))))),
+        As = Ds !== ts;
+      return (0, is.jsxs)("div", {
         className: "StudioReplaysTab",
-        children: [(0, BF.jsxs)("div", {
+        children: [(0, is.jsxs)("div", {
           className: "StudioReplaysToolbar",
-          children: [null !== kF && (0, BF.jsxs)(LF.T, {
+          children: [null !== ds && (0, is.jsxs)(ps.P, {
             active: !0,
             onClick: () => {
-              TF(GF, !0)
+              xs(Xs, !0)
             },
-            children: [iF("studio:replaysFilterEndedAt", {
-              minutes: (0, aF.y)(kF.minute, kF.orLonger ? kF.minute : 1 / 0)
-            }), (0, BF.jsx)(CF.b, {
+            children: [gs("studio:replaysFilterEndedAt", {
+              minutes: (0, ns.u)(ds.minute, ds.orLonger ? ds.minute : 1 / 0)
+            }), (0, is.jsx)(Hs.c, {
               name: "xmark"
             })]
-          }), yF.map((FF => (0, BF.jsx)(LF.T, {
-            active: GF.includes(FF),
+          }), ls.map((ss => (0, is.jsx)(ps.P, {
+            active: Xs.includes(ss),
             onClick: () => {
-              ! function(FF) {
-                TF(GF.includes(FF) ? GF.filter((cF => cF !== FF)) : [...GF, FF])
-              }(FF)
+              ! function(ss) {
+                xs(Xs.includes(ss) ? Xs.filter((Ms => Ms !== ss)) : [...Xs, ss])
+              }(ss)
             },
-            children: iF(TI[FF])
-          }, FF))), XF > 0 && (0, BF.jsx)("span", {
+            children: gs(Lq[ss])
+          }, ss))), Ts > 0 && (0, is.jsx)("span", {
             className: "StudioReplaysQuota",
-            children: iF("studio:replaysQuota", {
-              count: XF
+            children: gs("studio:replaysQuota", {
+              count: Ts
             })
           })]
-        }), (0, BF.jsxs)("div", {
+        }), (0, is.jsxs)("div", {
           className: "StudioReplaysBody",
-          children: [(0, BF.jsxs)("div", {
+          children: [(0, is.jsxs)("div", {
             className: "StudioReplaysList",
-            children: [0 === YF.length && (0, BF.jsxs)("div", {
+            children: [0 === Bs.length && (0, is.jsxs)("div", {
               className: "StudioReplaysListEmpty",
-              children: [iF("studio:replaysNoMatch"), (0, BF.jsx)(LF.T, {
+              children: [gs("studio:replaysNoMatch"), (0, is.jsx)(ps.P, {
                 onClick: () => {
-                  TF([], !0)
+                  xs([], !0)
                 },
-                children: iF("studio:replaysClearFilters")
+                children: gs("studio:replaysClearFilters")
               })]
-            }), zF.map((FF => (0, BF.jsx)(XI, {
-              item: FF,
-              selected: FF.recordingId === JF,
+            }), Os.map((ss => (0, is.jsx)(lq, {
+              item: ss,
+              selected: ss.recordingId === Ds,
               onSelect: () => {
-                PF(FF.recordingId)
+                ks(ss.recordingId)
               }
-            }, FF.recordingId)))]
-          }), null !== JF && (0, BF.jsxs)("div", {
-            ref: pF,
-            className: AF()("StudioReplayViewer", {
-              StudioReplayViewerWaiting: lF
+            }, ss.recordingId)))]
+          }), null !== Ds && (0, is.jsxs)("div", {
+            ref: Qs,
+            className: Ys()("StudioReplayViewer", {
+              StudioReplayViewerWaiting: As
             }),
-            children: [!lF && (0, BF.jsx)(CI, {
-              gameAnalyticsId: sF,
-              recordingId: JF,
-              userContext: uF,
-              autoPlay: tF
-            }, JF), lF && (0, BF.jsx)(xI, {
+            children: [!As && (0, is.jsx)(Kq, {
+              gameAnalyticsId: as,
+              recordingId: Ds,
+              userContext: bs,
+              autoPlay: Zs
+            }, Ds), As && (0, is.jsx)(nq, {
               onPlay: () => {
-                PF(JF)
+                ks(Ds)
               }
             })]
           })]
@@ -2709,4 +2709,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

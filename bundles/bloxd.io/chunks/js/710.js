@@ -1,62 +1,62 @@
 export const id = 710;
 export const ids = [710];
 export const modules = {
-  67140: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      applyLightFoOffset: () => uF,
-      getFloatingOriginOffset: () => sF,
-      lightFoVersion: () => AF,
-      wrapRenderableForFO: () => iF
+  67390: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      applyLightFoOffset: () => bs,
+      getFloatingOriginOffset: () => as,
+      lightFoVersion: () => Ys,
+      wrapRenderableForFO: () => gs
     });
-    var KF = IF(56570);
+    var Ps = qs(56659);
 
-    function sF(FF) {
-      const cF = FF.camera;
-      if (!cF) return {
+    function as(ss) {
+      const Ms = ss.camera;
+      if (!Ms) return {
         x: 0,
         y: 0,
         z: 0
       };
-      const IF = cF.worldMatrix;
+      const qs = Ms.worldMatrix;
       return {
-        x: IF[12],
-        y: IF[13],
-        z: IF[14]
+        x: qs[12],
+        y: qs[13],
+        z: qs[14]
       }
     }
 
-    function AF(FF) {
-      return FF.camera ? FF.camera.worldMatrixVersion : 0
+    function Ys(ss) {
+      return ss.camera ? ss.camera.worldMatrixVersion : 0
     }
 
-    function uF(FF, cF) {
-      const IF = cF.camera?.worldMatrix;
-      if (!IF) return;
-      const sF = IF[12],
-        AF = IF[13],
-        uF = IF[14];
-      let iF = 0;
-      for (const bF of cF.lights) {
-        if (iF >= KF.c) break;
-        if (!bF._writeLightUbo) continue;
-        const cF = 4 + 16 * iF,
-          IF = FF[cF + 3];
-        if (0 === IF || 2 === IF) {
-          const IF = bF.worldMatrix;
-          FF[cF] = IF[12] - sF, FF[cF + 1] = IF[13] - AF, FF[cF + 2] = IF[14] - uF
+    function bs(ss, Ms) {
+      const qs = Ms.camera?.worldMatrix;
+      if (!qs) return;
+      const as = qs[12],
+        Ys = qs[13],
+        bs = qs[14];
+      let gs = 0;
+      for (const vs of Ms.lights) {
+        if (gs >= Ps.b) break;
+        if (!vs._writeLightUbo) continue;
+        const Ms = 4 + 16 * gs,
+          qs = ss[Ms + 3];
+        if (0 === qs || 2 === qs) {
+          const qs = vs.worldMatrix;
+          ss[Ms] = qs[12] - as, ss[Ms + 1] = qs[13] - Ys, ss[Ms + 2] = qs[14] - bs
         }
-        iF++
+        gs++
       }
     }
 
-    function iF(FF, cF, IF) {
-      let KF = -1;
+    function gs(ss, Ms, qs) {
+      let Ps = -1;
       return () => {
-        const sF = cF.camera ? cF.camera.worldMatrixVersion : -1;
-        sF !== KF && (IF(), KF = sF), FF()
+        const as = Ms.camera ? Ms.camera.worldMatrixVersion : -1;
+        as !== Ps && (qs(), Ps = as), ss()
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

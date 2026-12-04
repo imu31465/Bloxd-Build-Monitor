@@ -1,608 +1,608 @@
 export const id = 180;
 export const ids = [180];
 export const modules = {
-  10912: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => dF,
-      f: () => yF
+  10877: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ls,
+      f: () => ls
     });
-    var KF = IF(83),
-      sF = IF(34),
-      AF = IF(3874),
-      uF = IF(5187),
-      iF = IF(1307),
-      bF = IF(10919);
-    const oF = 6,
-      rF = 4,
-      GF = ["HudMove-inventory", "HudLocked-inventory"];
+    var Ps = qs(60),
+      as = qs(28),
+      Ys = qs(3933),
+      bs = qs(5226),
+      gs = qs(1359),
+      vs = qs(10883);
+    const Fs = 6,
+      zs = 4,
+      Xs = ["HudMove-inventory", "HudLocked-inventory"];
 
-    function kF(FF) {
+    function ds(ss) {
       let {
-        left: cF,
-        right: IF,
-        height: KF,
-        rowTop: sF,
-        besideBottom: AF,
-        obstacles: uF
-      } = FF;
-      const iF = uF.filter((FF => FF.left < IF + oF && FF.right > cF - oF));
-      let bF = AF;
-      for (let oF = 0; oF <= iF.length; oF++) {
-        const FF = iF.filter((FF => FF.top < bF + rF && FF.bottom > bF - KF - rF));
-        if (0 === FF.length) break;
-        bF = Math.min(...FF.map((FF => FF.top))) - rF
+        left: Ms,
+        right: qs,
+        height: Ps,
+        rowTop: as,
+        besideBottom: Ys,
+        obstacles: bs
+      } = ss;
+      const gs = bs.filter((ss => ss.left < qs + Fs && ss.right > Ms - Fs));
+      let vs = Ys;
+      for (let Fs = 0; Fs <= gs.length; Fs++) {
+        const ss = gs.filter((ss => ss.top < vs + zs && ss.bottom > vs - Ps - zs));
+        if (0 === ss.length) break;
+        vs = Math.min(...ss.map((ss => ss.top))) - zs
       }
-      return bF === AF ? null : Math.ceil(sF - bF)
+      return vs === Ys ? null : Math.ceil(as - vs)
     }
 
-    function QF(FF) {
+    function os(ss) {
       let {
-        start: cF,
-        end: IF,
-        width: KF,
-        zoneRight: sF
-      } = FF;
-      const AF = Math.max(0, Math.floor(IF - cF - KF));
-      return null === sF ? 0 : Math.min(AF, Math.max(0, Math.ceil(sF + oF - cF)))
+        start: Ms,
+        end: qs,
+        width: Ps,
+        zoneRight: as
+      } = ss;
+      const Ys = Math.max(0, Math.floor(qs - Ms - Ps));
+      return null === as ? 0 : Math.min(Ys, Math.max(0, Math.ceil(as + Fs - Ms)))
     }
 
-    function YF(FF) {
-      var cF;
-      const IF = FF.querySelector(".JoystickZone"),
-        KF = null === IF || void 0 === IF ? void 0 : IF.getBoundingClientRect();
-      if (!IF || !KF || 0 === KF.width) return null;
-      const sF = null === (cF = IF.parentElement) || void 0 === cF ? void 0 : cF.getBoundingClientRect();
-      return sF && sF.width > 0 ? Math.min(KF.right, sF.left + sF.width * zF) : KF.right
+    function Bs(ss) {
+      var Ms;
+      const qs = ss.querySelector(".JoystickZone"),
+        Ps = null === qs || void 0 === qs ? void 0 : qs.getBoundingClientRect();
+      if (!qs || !Ps || 0 === Ps.width) return null;
+      const as = null === (Ms = qs.parentElement) || void 0 === Ms ? void 0 : Ms.getBoundingClientRect();
+      return as && as.width > 0 ? Math.min(Ps.right, as.left + as.width * Os) : Ps.right
     }
-    const zF = .35;
+    const Os = .35;
 
-    function BF(FF) {
-      return Array.from(FF.children).filter((FF => !FF.classList.contains("HotBarRow")))
+    function is(ss) {
+      return Array.from(ss.children).filter((ss => !ss.classList.contains("HotBarRow")))
     }
 
-    function JF(FF) {
-      return function(FF) {
-        const cF = [],
-          IF = (FF, KF) => {
-            const sF = FF.getBoundingClientRect();
-            if (sF.width > 0 && sF.height > 0) cF.push(FF);
-            else if (KF < 2)
-              for (const cF of Array.from(FF.children)) IF(cF, KF + 1)
+    function Ds(ss) {
+      return function(ss) {
+        const Ms = [],
+          qs = (ss, Ps) => {
+            const as = ss.getBoundingClientRect();
+            if (as.width > 0 && as.height > 0) Ms.push(ss);
+            else if (Ps < 2)
+              for (const Ms of Array.from(ss.children)) qs(Ms, Ps + 1)
           };
-        for (const KF of FF) IF(KF, 0);
-        return cF
-      }(BF(FF).flatMap((FF => FF.classList.contains("AuraBarWrapper") ? [] : FF.classList.contains("BottomScreenStatBarList") ? Array.from(FF.children) : [FF]))).filter((FF => !FF.matches(SF)))
+        for (const Ps of ss) qs(Ps, 0);
+        return Ms
+      }(is(ss).flatMap((ss => ss.classList.contains("AuraBarWrapper") ? [] : ss.classList.contains("BottomScreenStatBarList") ? Array.from(ss.children) : [ss]))).filter((ss => !ss.matches(ts)))
     }
-    const SF = "[data-over-keys]",
-      VF = 8;
+    const ts = "[data-over-keys]",
+      Gs = 8;
 
-    function tF(FF, cF, IF) {
-      const KF = (FF.top + FF.bottom) / 2;
-      let sF = FF.bottom;
-      for (let uF = 0; uF <= cF.length; uF++) {
-        const IF = sF - (FF.bottom - FF.top),
-          AF = cF.filter((cF => cF.left < FF.right && cF.right > FF.left && cF.top < sF + VF && cF.bottom > IF));
-        if (0 === AF.length) break;
-        const uF = AF.reduce(((FF, cF) => cF.top < FF.top ? cF : FF));
-        if (uF.top < KF && uF.bottom < FF.bottom) return 0;
-        sF = uF.top - VF
+    function Zs(ss, Ms, qs) {
+      const Ps = (ss.top + ss.bottom) / 2;
+      let as = ss.bottom;
+      for (let bs = 0; bs <= Ms.length; bs++) {
+        const qs = as - (ss.bottom - ss.top),
+          Ys = Ms.filter((Ms => Ms.left < ss.right && Ms.right > ss.left && Ms.top < as + Gs && Ms.bottom > qs));
+        if (0 === Ys.length) break;
+        const bs = Ys.reduce(((ss, Ms) => Ms.top < ss.top ? Ms : ss));
+        if (bs.top < Ps && bs.bottom < ss.bottom) return 0;
+        as = bs.top - Gs
       }
-      const AF = Math.ceil(FF.bottom - sF);
-      return FF.top - AF < IF ? 0 : AF
+      const Ys = Math.ceil(ss.bottom - as);
+      return ss.top - Ys < qs ? 0 : Ys
     }
 
-    function RF(FF, cF) {
-      var IF;
-      const KF = null === (IF = FF.querySelector(":scope > .AuraBarWrapper")) || void 0 === IF ? void 0 : IF.getBoundingClientRect();
-      return (KF && KF.height > 0 ? KF.top : cF) - rF
+    function Us(ss, Ms) {
+      var qs;
+      const Ps = null === (qs = ss.querySelector(":scope > .AuraBarWrapper")) || void 0 === qs ? void 0 : qs.getBoundingClientRect();
+      return (Ps && Ps.height > 0 ? Ps.top : Ms) - zs
     }
-    const pF = ".BottomScreenMessage, [data-passing-over-row]";
+    const Qs = ".BottomScreenMessage, [data-passing-over-row]";
 
-    function fF(FF, cF, IF, KF, sF) {
-      const AF = FF => FF.map((FF => FF.getBoundingClientRect())),
-        uF = kF({
-          ...IF,
-          obstacles: AF(IF.obstacles.filter((FF => !FF.matches(pF))))
+    function Ws(ss, Ms, qs, Ps, as) {
+      const Ys = ss => ss.map((ss => ss.getBoundingClientRect())),
+        bs = ds({
+          ...qs,
+          obstacles: Ys(qs.obstacles.filter((ss => !ss.matches(Qs))))
         }),
-        iF = cF.ownerDocument.defaultView,
-        bF = `${null===iF||void 0===iF?void 0:iF.innerWidth}x${null===iF||void 0===iF?void 0:iF.innerHeight}:${KF}:${Math.round(IF.rowTop)}`,
-        oF = FF.get(cF),
-        rF = (null === oF || void 0 === oF ? void 0 : oF.at) === bF ? (GF = oF.rise, QF = uF, null === GF ? QF : null === QF ? GF : Math.max(GF, QF)) : uF;
-      var GF, QF;
-      const YF = kF({
-        ...IF,
-        besideBottom: null === rF ? IF.besideBottom : IF.rowTop - rF,
-        obstacles: AF(IF.obstacles)
+        gs = Ms.ownerDocument.defaultView,
+        vs = `${null===gs||void 0===gs?void 0:gs.innerWidth}x${null===gs||void 0===gs?void 0:gs.innerHeight}:${Ps}:${Math.round(qs.rowTop)}`,
+        Fs = ss.get(Ms),
+        zs = (null === Fs || void 0 === Fs ? void 0 : Fs.at) === vs ? (Xs = Fs.rise, os = bs, null === Xs ? os : null === os ? Xs : Math.max(Xs, os)) : bs;
+      var Xs, os;
+      const Bs = ds({
+        ...qs,
+        besideBottom: null === zs ? qs.besideBottom : qs.rowTop - zs,
+        obstacles: Ys(qs.obstacles)
       });
-      return sF && FF.set(cF, {
-        at: bF,
-        rise: rF
-      }), null !== YF && void 0 !== YF ? YF : rF
+      return as && ss.set(Ms, {
+        at: vs,
+        rise: zs
+      }), null !== Bs && void 0 !== Bs ? Bs : zs
     }
 
-    function MF(FF, cF, IF, KF) {
-      var sF;
-      return (null === cF || void 0 === cF ? void 0 : cF.shift) !== IF.shift && FF.style.setProperty(KF.shift, `${IF.shift}px`), (null === cF || void 0 === cF ? void 0 : cF.rise) !== IF.rise && function(FF, cF, IF, KF) {
-        FF.classList.toggle(cF, null !== KF), null === KF ? FF.style.removeProperty(IF) : FF.style.setProperty(IF, `${KF}px`)
-      }(FF, KF.riseClass, KF.rise, IF.rise), (null !== (sF = null === cF || void 0 === cF ? void 0 : cF.shift) && void 0 !== sF ? sF : 0) !== IF.shift
+    function Es(ss, Ms, qs, Ps) {
+      var as;
+      return (null === Ms || void 0 === Ms ? void 0 : Ms.shift) !== qs.shift && ss.style.setProperty(Ps.shift, `${qs.shift}px`), (null === Ms || void 0 === Ms ? void 0 : Ms.rise) !== qs.rise && function(ss, Ms, qs, Ps) {
+        ss.classList.toggle(Ms, null !== Ps), null === Ps ? ss.style.removeProperty(qs) : ss.style.setProperty(qs, `${Ps}px`)
+      }(ss, Ps.riseClass, Ps.rise, qs.rise), (null !== (as = null === Ms || void 0 === Ms ? void 0 : Ms.shift) && void 0 !== as ? as : 0) !== qs.shift
     }
-    const eF = new WeakMap,
-      DF = new WeakMap,
-      LF = new WeakMap,
-      CF = new WeakMap,
-      xF = "(orientation: portrait) and (max-width: 600px)";
+    const cs = new WeakMap,
+      Ss = new WeakMap,
+      ps = new WeakMap,
+      Hs = new WeakMap,
+      Ks = "(orientation: portrait) and (max-width: 600px)";
 
-    function aF(FF, cF) {
-      const IF = FF.getBoundingClientRect();
-      if (0 === IF.width) return null;
-      const KF = [IF, ...Array.from(FF.children).filter((FF => !(FF => cF.contains(FF.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(FF))).map((FF => FF.getBoundingClientRect())).filter((FF => FF.width > 0))];
+    function ns(ss, Ms) {
+      const qs = ss.getBoundingClientRect();
+      if (0 === qs.width) return null;
+      const Ps = [qs, ...Array.from(ss.children).filter((ss => !(ss => Ms.contains(ss.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(ss))).map((ss => ss.getBoundingClientRect())).filter((ss => ss.width > 0))];
       return {
-        left: Math.min(...KF.map((FF => FF.left))),
-        top: Math.min(...KF.map((FF => FF.top))),
-        right: Math.max(...KF.map((FF => FF.right))),
-        bottom: Math.max(...KF.map((FF => FF.bottom)))
+        left: Math.min(...Ps.map((ss => ss.left))),
+        top: Math.min(...Ps.map((ss => ss.top))),
+        right: Math.max(...Ps.map((ss => ss.right))),
+        bottom: Math.max(...Ps.map((ss => ss.bottom)))
       }
     }
 
-    function qF(FF) {
-      var cF, IF, KF;
-      const sF = FF.documentElement.classList;
-      if (!sF.contains("TouchHotbar") || !sF.contains("TouchHotbarKeysAbove") || GF.some((FF => sF.contains(FF))) || !1 !== (null === (cF = FF.defaultView) || void 0 === cF || null === (IF = cF.matchMedia) || void 0 === IF ? void 0 : IF.call(cF, xF).matches)) return !1;
-      const AF = FF.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        uF = null === AF || void 0 === AF ? void 0 : AF.closest(".BottomMiddleElements"),
-        iF = null === AF || void 0 === AF ? void 0 : AF.parentElement,
-        bF = null === iF || void 0 === iF ? void 0 : iF.querySelector(".HotBarGameItemsContainer");
-      if (!AF || !uF || !iF || !bF || uF.classList.contains("TouchInventoryOpen") || AF.querySelector("[data-pressing]")) return !1;
-      const oF = aF(AF, sF),
-        rF = LF.get(uF),
-        kF = {
+    function Is(ss) {
+      var Ms, qs, Ps;
+      const as = ss.documentElement.classList;
+      if (!as.contains("TouchHotbar") || !as.contains("TouchHotbarKeysAbove") || Xs.some((ss => as.contains(ss))) || !1 !== (null === (Ms = ss.defaultView) || void 0 === Ms || null === (qs = Ms.matchMedia) || void 0 === qs ? void 0 : qs.call(Ms, Ks).matches)) return !1;
+      const Ys = ss.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        bs = null === Ys || void 0 === Ys ? void 0 : Ys.closest(".BottomMiddleElements"),
+        gs = null === Ys || void 0 === Ys ? void 0 : Ys.parentElement,
+        vs = null === gs || void 0 === gs ? void 0 : gs.querySelector(".HotBarGameItemsContainer");
+      if (!Ys || !bs || !gs || !vs || bs.classList.contains("TouchInventoryOpen") || Ys.querySelector("[data-pressing]")) return !1;
+      const Fs = ns(Ys, as),
+        zs = ps.get(bs),
+        ds = {
           shift: 0,
           rise: null
         };
-      let zF = 0;
-      if (oF) {
-        var BF;
-        const cF = bF.getBoundingClientRect(),
-          IF = oF.right - oF.left,
-          KF = oF.bottom - oF.top;
-        kF.shift = QF({
-          start: cF.left,
-          end: cF.right,
-          width: IF,
-          zoneRight: YF(FF)
+      let Os = 0;
+      if (Fs) {
+        var is;
+        const Ms = vs.getBoundingClientRect(),
+          qs = Fs.right - Fs.left,
+          Ps = Fs.bottom - Fs.top;
+        ds.shift = os({
+          start: Ms.left,
+          end: Ms.right,
+          width: qs,
+          zoneRight: Bs(ss)
         });
-        const AF = iF.getBoundingClientRect().top,
-          GF = RF(uF, AF),
-          SF = JF(uF).filter((FF => !FF.classList.contains("BottomScreenMessage"))),
-          VF = (null !== (BF = null === rF || void 0 === rF ? void 0 : rF.shift) && void 0 !== BF ? BF : 0) === kF.shift,
-          tF = (FF, sF) => {
-            const iF = cF.left + sF;
-            return fF(FF, uF, {
-              left: iF,
-              right: iF + IF,
-              height: KF,
-              rowTop: AF,
-              besideBottom: GF,
-              obstacles: SF
-            }, `${Math.round(cF.left)}+${sF}:${Math.round(IF)}x${Math.round(KF)}`, VF)
+        const Ys = gs.getBoundingClientRect().top,
+          Xs = Us(bs, Ys),
+          ts = Ds(bs).filter((ss => !ss.classList.contains("BottomScreenMessage"))),
+          Gs = (null !== (is = null === zs || void 0 === zs ? void 0 : zs.shift) && void 0 !== is ? is : 0) === ds.shift,
+          Zs = (ss, as) => {
+            const gs = Ms.left + as;
+            return Ws(ss, bs, {
+              left: gs,
+              right: gs + qs,
+              height: Ps,
+              rowTop: Ys,
+              besideBottom: Xs,
+              obstacles: ts
+            }, `${Math.round(Ms.left)}+${as}:${Math.round(qs)}x${Math.round(Ps)}`, Gs)
           };
-        if (kF.rise = tF(eF, kF.shift), 0 !== kF.shift && (sF.contains("HudMove-shop") || sF.contains("HudMove-bag"))) {
-          const FF = FF => null === FF ? GF : AF - FF;
-          zF = Math.round(FF(tF(DF, 0)) - FF(kF.rise))
+        if (ds.rise = Zs(cs, ds.shift), 0 !== ds.shift && (as.contains("HudMove-shop") || as.contains("HudMove-bag"))) {
+          const ss = ss => null === ss ? Xs : Ys - ss;
+          Os = Math.round(ss(Zs(Ss, 0)) - ss(ds.rise))
         }
       }
-      return LF.set(uF, kF), (null !== (KF = CF.get(uF)) && void 0 !== KF ? KF : 0) !== zF && (0 === zF ? uF.style.removeProperty("--touch-keys-above-moved-drop") : uF.style.setProperty("--touch-keys-above-moved-drop", `${zF}px`), CF.set(uF, zF)), MF(uF, rF, kF, {
+      return ps.set(bs, ds), (null !== (Ps = Hs.get(bs)) && void 0 !== Ps ? Ps : 0) !== Os && (0 === Os ? bs.style.removeProperty("--touch-keys-above-moved-drop") : bs.style.setProperty("--touch-keys-above-moved-drop", `${Os}px`), Hs.set(bs, Os)), Es(bs, zs, ds, {
         shift: "--touch-keys-above-shift",
         riseClass: "KeysAboveUp",
         rise: "--touch-keys-above-rise"
       })
     }
-    const PF = new WeakMap,
-      TF = new WeakMap;
+    const ks = new WeakMap,
+      xs = new WeakMap;
 
-    function dF(FF) {
-      XF(FF) && XF(FF),
-        function(FF) {
-          qF(FF) && qF(FF)
-        }(FF),
-        function(FF) {
-          const cF = FF.querySelector(".BottomMiddleElements"),
-            IF = cF ? Array.from(cF.querySelectorAll(SF)) : [];
-          if (0 === IF.length || FF.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-          const KF = Array.from(FF.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(bF.b).filter((FF => null !== FF));
-          for (const sF of IF) {
-            const FF = sF.getBoundingClientRect(),
-              cF = parseFloat(sF.style.getPropertyValue("--over-keys-lift")) || 0,
-              IF = FF.width > 0 ? tF({
-                left: FF.left,
-                top: FF.top + cF,
-                right: FF.right,
-                bottom: FF.bottom + cF
-              }, KF, 0) : 0;
-            IF !== cF && (0 === IF ? sF.style.removeProperty("--over-keys-lift") : sF.style.setProperty("--over-keys-lift", `${IF}px`))
+    function Ls(ss) {
+      Ts(ss) && Ts(ss),
+        function(ss) {
+          Is(ss) && Is(ss)
+        }(ss),
+        function(ss) {
+          const Ms = ss.querySelector(".BottomMiddleElements"),
+            qs = Ms ? Array.from(Ms.querySelectorAll(ts)) : [];
+          if (0 === qs.length || ss.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+          const Ps = Array.from(ss.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(vs.d).filter((ss => null !== ss));
+          for (const as of qs) {
+            const ss = as.getBoundingClientRect(),
+              Ms = parseFloat(as.style.getPropertyValue("--over-keys-lift")) || 0,
+              qs = ss.width > 0 ? Zs({
+                left: ss.left,
+                top: ss.top + Ms,
+                right: ss.right,
+                bottom: ss.bottom + Ms
+              }, Ps, 0) : 0;
+            qs !== Ms && (0 === qs ? as.style.removeProperty("--over-keys-lift") : as.style.setProperty("--over-keys-lift", `${qs}px`))
           }
-        }(FF)
+        }(ss)
     }
 
-    function XF(FF) {
-      var cF, IF, KF;
-      const sF = FF.documentElement.classList;
-      if (!sF.contains("TouchHotbar") || sF.contains("TouchHotbarKeysAbove") || GF.some((FF => sF.contains(FF))) || null === (cF = FF.defaultView) || void 0 === cF || null === (IF = cF.matchMedia) || void 0 === IF || !IF.call(cF, iF.c).matches) return !1;
-      const AF = FF.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        uF = null === AF || void 0 === AF ? void 0 : AF.parentElement,
-        bF = null === AF || void 0 === AF ? void 0 : AF.closest(".BottomMiddleElements"),
-        oF = null === bF || void 0 === bF ? void 0 : bF.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!AF || !uF || !bF || !oF || bF.classList.contains("TouchInventoryOpen")) return !1;
-      const rF = AF.getBoundingClientRect();
-      if (0 === rF.width) return !1;
-      const kF = oF.getBoundingClientRect(),
-        zF = uF.getBoundingClientRect().top,
-        BF = QF({
-          start: kF.left,
-          end: kF.right,
-          width: rF.width,
-          zoneRight: YF(FF)
+    function Ts(ss) {
+      var Ms, qs, Ps;
+      const as = ss.documentElement.classList;
+      if (!as.contains("TouchHotbar") || as.contains("TouchHotbarKeysAbove") || Xs.some((ss => as.contains(ss))) || null === (Ms = ss.defaultView) || void 0 === Ms || null === (qs = Ms.matchMedia) || void 0 === qs || !qs.call(Ms, gs.b).matches) return !1;
+      const Ys = ss.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        bs = null === Ys || void 0 === Ys ? void 0 : Ys.parentElement,
+        vs = null === Ys || void 0 === Ys ? void 0 : Ys.closest(".BottomMiddleElements"),
+        Fs = null === vs || void 0 === vs ? void 0 : vs.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!Ys || !bs || !vs || !Fs || vs.classList.contains("TouchInventoryOpen")) return !1;
+      const zs = Ys.getBoundingClientRect();
+      if (0 === zs.width) return !1;
+      const ds = Fs.getBoundingClientRect(),
+        Os = bs.getBoundingClientRect().top,
+        is = os({
+          start: ds.left,
+          end: ds.right,
+          width: zs.width,
+          zoneRight: Bs(ss)
         }),
-        SF = PF.get(bF),
-        VF = kF.left + BF,
-        tF = {
-          shift: BF,
-          rise: fF(TF, bF, {
-            left: VF,
-            right: VF + rF.width,
-            height: rF.height,
-            rowTop: zF,
-            besideBottom: RF(bF, zF),
-            obstacles: JF(bF)
-          }, `${BF}:${Math.round(rF.width)}`, (null !== (KF = null === SF || void 0 === SF ? void 0 : SF.shift) && void 0 !== KF ? KF : 0) === BF)
+        ts = ks.get(vs),
+        Gs = ds.left + is,
+        Zs = {
+          shift: is,
+          rise: Ws(xs, vs, {
+            left: Gs,
+            right: Gs + zs.width,
+            height: zs.height,
+            rowTop: Os,
+            besideBottom: Us(vs, Os),
+            obstacles: Ds(vs)
+          }, `${is}:${Math.round(zs.width)}`, (null !== (Ps = null === ts || void 0 === ts ? void 0 : ts.shift) && void 0 !== Ps ? Ps : 0) === is)
         };
-      return PF.set(bF, tF), MF(bF, SF, tF, {
+      return ks.set(vs, Zs), Es(vs, ts, Zs, {
         shift: "--touch-shop-above-shift",
         riseClass: "ShopAboveUp",
         rise: "--touch-shop-above-rise"
       })
     }
 
-    function yF(FF, cF, IF) {
-      (0, KF.useLayoutEffect)((() => {
-        var cF;
-        const KF = null === (cF = FF.current) || void 0 === cF ? void 0 : cF.closest(".BottomMiddleElements");
-        if (!KF || IF) return;
-        const iF = new ResizeObserver((() => {
-            GF(!1)
+    function ls(ss, Ms, qs) {
+      (0, Ps.useLayoutEffect)((() => {
+        var Ms;
+        const Ps = null === (Ms = ss.current) || void 0 === Ms ? void 0 : Ms.closest(".BottomMiddleElements");
+        if (!Ps || qs) return;
+        const gs = new ResizeObserver((() => {
+            Xs(!1)
           })),
-          bF = () => {
-            iF.disconnect();
-            const FF = document.querySelector(".JoystickZone");
-            for (const cF of [FF, KF, KF.querySelector(".HotBarGameItemsContainer"), ...JF(KF), ...KF.querySelectorAll(SF)]) cF && iF.observe(cF)
+          vs = () => {
+            gs.disconnect();
+            const ss = document.querySelector(".JoystickZone");
+            for (const Ms of [ss, Ps, Ps.querySelector(".HotBarGameItemsContainer"), ...Ds(Ps), ...Ps.querySelectorAll(ts)]) Ms && gs.observe(Ms)
           };
-        let oF = null,
-          rF = !1;
-        const GF = FF => {
-            rF ||= FF, oF ??= requestAnimationFrame((() => {
-              oF = null, rF && (rF = !1, bF()), dF(document)
+        let Fs = null,
+          zs = !1;
+        const Xs = ss => {
+            zs ||= ss, Fs ??= requestAnimationFrame((() => {
+              Fs = null, zs && (zs = !1, vs()), Ls(document)
             }))
           },
-          kF = new MutationObserver((() => {
-            GF(!0)
+          ds = new MutationObserver((() => {
+            Xs(!0)
           }));
-        kF.observe(KF, {
+        ds.observe(Ps, {
           childList: !0
         });
-        for (const FF of BF(KF)) kF.observe(FF, {
+        for (const ss of is(Ps)) ds.observe(ss, {
           childList: !0,
           subtree: !0
         });
-        dF(document), bF();
-        const QF = () => {
-            GF(!0)
+        Ls(document), vs();
+        const os = () => {
+            Xs(!0)
           },
-          YF = [(0, sF.o)(AF.e, QF), (0, sF.o)(uF.b, QF)],
-          zF = new MutationObserver((() => {
-            GF(!1)
+          Bs = [(0, as.o)(Ys.c, os), (0, as.o)(bs.c, os)],
+          Os = new MutationObserver((() => {
+            Xs(!1)
           }));
-        return FF.current && zF.observe(FF.current, {
+        return ss.current && Os.observe(ss.current, {
           attributes: !0,
           attributeFilter: ["data-pressing"],
           subtree: !0
         }), () => {
-          zF.disconnect(), null !== oF && cancelAnimationFrame(oF), iF.disconnect(), kF.disconnect();
-          for (const FF of YF) FF()
+          Os.disconnect(), null !== Fs && cancelAnimationFrame(Fs), gs.disconnect(), ds.disconnect();
+          for (const ss of Bs) ss()
         }
-      }), [FF, cF, IF])
+      }), [ss, Ms, qs])
     }
   },
-  10919: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => GF,
-      d: () => zF
+  10883: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Xs,
+      e: () => Os
     });
-    var KF = IF(83),
-      sF = IF(34),
-      AF = IF(10897),
-      uF = IF(3874),
-      iF = IF(10910),
-      bF = IF(10901),
-      oF = IF(5187);
+    var Ps = qs(60),
+      as = qs(28),
+      Ys = qs(10864),
+      bs = qs(3933),
+      gs = qs(10871),
+      vs = qs(10869),
+      Fs = qs(5226);
 
-    function rF(FF) {
-      const cF = FF.getBoundingClientRect();
-      return cF.width > 0 && cF.height > 0 ? (0, AF.i)(cF) : null
+    function zs(ss) {
+      const Ms = ss.getBoundingClientRect();
+      return Ms.width > 0 && Ms.height > 0 ? (0, Ys.k)(Ms) : null
     }
 
-    function GF(FF) {
-      if (FF.classList.contains("TouchInventoryKey") && FF.classList.contains("Hidden")) return null;
-      const cF = FF.ownerDocument.documentElement.classList,
-        IF = FF.classList.contains("ShopKey") ? "HudHide-shop" : FF.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== IF && (cF.contains(IF) || cF.contains("HudHide-inventory")) ? null : rF(FF)
+    function Xs(ss) {
+      if (ss.classList.contains("TouchInventoryKey") && ss.classList.contains("Hidden")) return null;
+      const Ms = ss.ownerDocument.documentElement.classList,
+        qs = ss.classList.contains("ShopKey") ? "HudHide-shop" : ss.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== qs && (Ms.contains(qs) || Ms.contains("HudHide-inventory")) ? null : zs(ss)
     }
 
-    function kF(FF) {
-      const cF = rF(FF),
-        IF = FF.firstElementChild;
-      if (null === cF) return null;
+    function ds(ss) {
+      const Ms = zs(ss),
+        qs = ss.firstElementChild;
+      if (null === Ms) return null;
       const {
-        x: KF,
-        y: sF
-      } = (0, AF.c)(cF), uF = IF.offsetWidth / 2, iF = IF.offsetHeight / 2;
+        x: Ps,
+        y: as
+      } = (0, Ys.e)(Ms), bs = qs.offsetWidth / 2, gs = qs.offsetHeight / 2;
       return {
-        left: KF - uF,
-        top: sF - iF,
-        right: KF + uF,
-        bottom: sF + iF
+        left: Ps - bs,
+        top: as - gs,
+        right: Ps + bs,
+        bottom: as + gs
       }
     }
-    const QF = `.TouchInventoryKey, .TouchSprintKey, ${uF.d}`;
+    const os = `.TouchInventoryKey, .TouchSprintKey, ${bs.b}`;
 
-    function YF(FF, cF) {
-      const IF = cF.map((cF => {
-        const IF = FF.ownerDocument.createElement("div");
-        return IF.className = `TouchSlotProbe TouchSlot${cF}`, {
-          slot: cF,
-          probe: IF
+    function Bs(ss, Ms) {
+      const qs = Ms.map((Ms => {
+        const qs = ss.ownerDocument.createElement("div");
+        return qs.className = `TouchSlotProbe TouchSlot${Ms}`, {
+          slot: Ms,
+          probe: qs
         }
       }));
-      FF.append(...IF.map((FF => {
+      ss.append(...qs.map((ss => {
         let {
-          probe: cF
-        } = FF;
-        return cF
+          probe: Ms
+        } = ss;
+        return Ms
       })));
       try {
-        const KF = IF.map((FF => {
+        const Ps = qs.map((ss => {
           let {
-            slot: cF,
-            probe: IF
-          } = FF;
+            slot: Ms,
+            probe: qs
+          } = ss;
           return {
-            slot: cF,
-            face: rF(IF)
+            slot: Ms,
+            face: zs(qs)
           }
         }));
-        if (KF.every((FF => {
+        if (Ps.every((ss => {
             let {
-              face: cF
-            } = FF;
-            return null === cF
+              face: Ms
+            } = ss;
+            return null === Ms
           }))) return null;
-        const sF = [...FF.querySelectorAll(":scope > .TouchKeyHit")].filter((FF => FF.classList.contains("BoostKey") || !cF.some((cF => FF.classList.contains(`TouchSlot${cF}`))))).map(kF),
-          uF = [...FF.ownerDocument.querySelectorAll(QF)].map(GF);
-        return function(FF, cF) {
-          const IF = [...cF],
-            KF = [],
-            sF = [];
+        const as = [...ss.querySelectorAll(":scope > .TouchKeyHit")].filter((ss => ss.classList.contains("BoostKey") || !Ms.some((Ms => ss.classList.contains(`TouchSlot${Ms}`))))).map(ds),
+          bs = [...ss.ownerDocument.querySelectorAll(os)].map(Xs);
+        return function(ss, Ms) {
+          const qs = [...Ms],
+            Ps = [],
+            as = [];
           for (const {
-              face: iF,
-              slot: oF
+              face: gs,
+              slot: Fs
             }
-            of FF) null !== iF && (IF.some((FF => (0, AF.m)(iF, FF, bF.d))) ? sF.push(oF) : (KF.push(oF), IF.push(iF)));
-          const uF = [...KF, ...sF];
-          return FF.map((FF => {
+            of ss) null !== gs && (qs.some((ss => (0, Ys.o)(gs, ss, vs.c))) ? as.push(Fs) : (Ps.push(Fs), qs.push(gs)));
+          const bs = [...Ps, ...as];
+          return ss.map((ss => {
             let {
-              slot: cF,
-              face: IF
-            } = FF;
-            return null === IF ? cF : uF.shift()
+              slot: Ms,
+              face: qs
+            } = ss;
+            return null === qs ? Ms : bs.shift()
           }))
-        }(KF, [...sF, ...uF].filter((FF => null !== FF)))
+        }(Ps, [...as, ...bs].filter((ss => null !== ss)))
       } finally {
         for (const {
-            probe: FF
+            probe: ss
           }
-          of IF) FF.remove()
+          of qs) ss.remove()
       }
     }
 
-    function zF(FF, cF) {
-      const [IF, AF] = (0, KF.useState)((() => (0, iF.k)(FF)));
-      return (0, KF.useLayoutEffect)((() => {
-        var IF;
-        const KF = cF.current;
-        if (!KF) return;
-        const bF = (0, iF.k)(FF),
-          rF = () => {
-            const FF = YF(KF, bF);
-            AF((cF => {
-              const IF = null !== FF && void 0 !== FF ? FF : cF.length === bF.length ? cF : bF;
-              return IF.join() === cF.join() ? cF : IF
+    function Os(ss, Ms) {
+      const [qs, Ys] = (0, Ps.useState)((() => (0, gs.k)(ss)));
+      return (0, Ps.useLayoutEffect)((() => {
+        var qs;
+        const Ps = Ms.current;
+        if (!Ps) return;
+        const vs = (0, gs.k)(ss),
+          zs = () => {
+            const ss = Bs(Ps, vs);
+            Ys((Ms => {
+              const qs = null !== ss && void 0 !== ss ? ss : Ms.length === vs.length ? Ms : vs;
+              return qs.join() === Ms.join() ? Ms : qs
             }))
           };
-        rF(), window.addEventListener("resize", rF);
-        const GF = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(rF);
-        null === GF || void 0 === GF || GF.observe(null !== (IF = KF.closest(".BottomRightElements")) && void 0 !== IF ? IF : KF);
-        const kF = [(0, sF.o)(uF.e, rF), (0, sF.o)(oF.b, rF), (0, sF.o)(uF.s, rF)];
+        zs(), window.addEventListener("resize", zs);
+        const Xs = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(zs);
+        null === Xs || void 0 === Xs || Xs.observe(null !== (qs = Ps.closest(".BottomRightElements")) && void 0 !== qs ? qs : Ps);
+        const ds = [(0, as.o)(bs.c, zs), (0, as.o)(Fs.c, zs), (0, as.o)(bs.r, zs)];
         return () => {
-          window.removeEventListener("resize", rF), null === GF || void 0 === GF || GF.disconnect();
-          for (const FF of kF) FF()
+          window.removeEventListener("resize", zs), null === Xs || void 0 === Xs || Xs.disconnect();
+          for (const ss of ds) ss()
         }
-      }), [FF, cF]), IF.length === (0, iF.k)(FF).length ? IF : (0, iF.k)(FF)
+      }), [ss, Ms]), qs.length === (0, gs.k)(ss).length ? qs : (0, gs.k)(ss)
     }
   },
-  10897: (FF, cF, IF) => {
-    IF.d(cF, {
-      A: () => kF,
-      C: () => oF,
-      G: () => YF,
-      J: () => AF,
-      c: () => sF,
-      e: () => iF,
-      i: () => KF,
-      k: () => zF,
-      m: () => QF,
-      n: () => rF,
-      p: () => uF,
-      s: () => BF,
-      u: () => GF,
-      x: () => bF
+  10864: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      C: () => Bs,
+      D: () => Ys,
+      e: () => as,
+      h: () => gs,
+      k: () => Ps,
+      n: () => Os,
+      o: () => os,
+      r: () => zs,
+      s: () => bs,
+      t: () => is,
+      v: () => Xs,
+      w: () => vs,
+      y: () => ds,
+      z: () => Fs
     });
-    const KF = FF => ({
-      left: FF.left,
-      top: FF.top,
-      right: FF.right,
-      bottom: FF.bottom
+    const Ps = ss => ({
+      left: ss.left,
+      top: ss.top,
+      right: ss.right,
+      bottom: ss.bottom
     });
 
-    function sF(FF) {
+    function as(ss) {
       return {
-        x: (FF.left + FF.right) / 2,
-        y: (FF.top + FF.bottom) / 2
+        x: (ss.left + ss.right) / 2,
+        y: (ss.top + ss.bottom) / 2
       }
     }
 
-    function AF(FF) {
-      return 0 === FF.length ? null : FF.reduce(((FF, cF) => ({
-        left: Math.min(FF.left, cF.left),
-        top: Math.min(FF.top, cF.top),
-        right: Math.max(FF.right, cF.right),
-        bottom: Math.max(FF.bottom, cF.bottom)
+    function Ys(ss) {
+      return 0 === ss.length ? null : ss.reduce(((ss, Ms) => ({
+        left: Math.min(ss.left, Ms.left),
+        top: Math.min(ss.top, Ms.top),
+        right: Math.max(ss.right, Ms.right),
+        bottom: Math.max(ss.bottom, Ms.bottom)
       })))
     }
 
-    function uF(FF, cF) {
-      const IF = Math.max(0, (cF - (FF.right - FF.left)) / 2),
-        KF = Math.max(0, (cF - (FF.bottom - FF.top)) / 2);
+    function bs(ss, Ms) {
+      const qs = Math.max(0, (Ms - (ss.right - ss.left)) / 2),
+        Ps = Math.max(0, (Ms - (ss.bottom - ss.top)) / 2);
       return {
-        left: FF.left - IF,
-        top: FF.top - KF,
-        right: FF.right + IF,
-        bottom: FF.bottom + KF
+        left: ss.left - qs,
+        top: ss.top - Ps,
+        right: ss.right + qs,
+        bottom: ss.bottom + Ps
       }
     }
 
-    function iF(FF, cF) {
-      return cF.x >= FF.left && cF.x <= FF.right && cF.y >= FF.top && cF.y <= FF.bottom
+    function gs(ss, Ms) {
+      return Ms.x >= ss.left && Ms.x <= ss.right && Ms.y >= ss.top && Ms.y <= ss.bottom
     }
 
-    function bF(FF, cF, IF) {
-      let KF = null,
-        AF = 1 / 0;
+    function vs(ss, Ms, qs) {
+      let Ps = null,
+        Ys = 1 / 0;
       for (const {
-          id: sF,
-          box: uF
+          id: as,
+          box: bs
         }
-        of cF) {
-        const cF = (uF.right - uF.left) * (uF.bottom - uF.top);
-        iF(uF, FF) && cF < AF && (AF = cF, KF = sF)
+        of Ms) {
+        const Ms = (bs.right - bs.left) * (bs.bottom - bs.top);
+        gs(bs, ss) && Ms < Ys && (Ys = Ms, Ps = as)
       }
-      if (null !== KF) return KF;
-      let bF = 1 / 0;
+      if (null !== Ps) return Ps;
+      let vs = 1 / 0;
       for (const {
-          id: oF,
-          box: rF
+          id: Fs,
+          box: zs
         }
-        of cF) {
-        if (!iF(uF(rF, IF), FF)) continue;
-        const cF = sF(rF),
-          AF = Math.hypot(FF.x - cF.x, FF.y - cF.y);
-        AF < bF && (bF = AF, KF = oF)
+        of Ms) {
+        if (!gs(bs(zs, qs), ss)) continue;
+        const Ms = as(zs),
+          Ys = Math.hypot(ss.x - Ms.x, ss.y - Ms.y);
+        Ys < vs && (vs = Ys, Ps = Fs)
       }
-      return KF
+      return Ps
     }
 
-    function oF(FF, cF, IF) {
+    function Fs(ss, Ms, qs) {
       return {
-        left: IF.left,
-        top: IF.top,
-        right: FF - IF.right,
-        bottom: cF - IF.bottom
+        left: qs.left,
+        top: qs.top,
+        right: ss - qs.right,
+        bottom: Ms - qs.bottom
       }
     }
 
-    function rF(FF, cF, IF, KF) {
-      const sF = (FF, cF, IF) => Math.max(Math.min(cF, 0), Math.min(Math.max(IF, 0), FF));
+    function zs(ss, Ms, qs, Ps) {
+      const as = (ss, Ms, qs) => Math.max(Math.min(Ms, 0), Math.min(Math.max(qs, 0), ss));
       return {
-        x: sF(cF, KF.left - FF.left, KF.right - FF.right),
-        y: sF(IF, KF.top - FF.top, KF.bottom - FF.bottom)
+        x: as(Ms, Ps.left - ss.left, Ps.right - ss.right),
+        y: as(qs, Ps.top - ss.top, Ps.bottom - ss.bottom)
       }
     }
 
-    function GF(FF, cF, IF, KF, sF) {
-      const AF = FF.dx * KF + cF,
-        uF = FF.dy * sF + IF,
-        iF = FF => Math.max(-1, Math.min(1, FF));
+    function Xs(ss, Ms, qs, Ps, as) {
+      const Ys = ss.dx * Ps + Ms,
+        bs = ss.dy * as + qs,
+        gs = ss => Math.max(-1, Math.min(1, ss));
       return {
-        dx: iF(AF / KF),
-        dy: iF(uF / sF)
+        dx: gs(Ys / Ps),
+        dy: gs(bs / as)
       }
     }
 
-    function kF(FF, cF, IF, KF) {
-      return cF <= 0 || IF <= 0 ? 1 : Math.max(.05, Math.min(1, FF / cF, KF / IF))
+    function ds(ss, Ms, qs, Ps) {
+      return Ms <= 0 || qs <= 0 ? 1 : Math.max(.05, Math.min(1, ss / Ms, Ps / qs))
     }
 
-    function QF(FF, cF, IF) {
-      return Math.min(FF.right, cF.right) - Math.max(FF.left, cF.left) > IF && Math.min(FF.bottom, cF.bottom) - Math.max(FF.top, cF.top) > IF
+    function os(ss, Ms, qs) {
+      return Math.min(ss.right, Ms.right) - Math.max(ss.left, Ms.left) > qs && Math.min(ss.bottom, Ms.bottom) - Math.max(ss.top, Ms.top) > qs
     }
 
-    function YF(FF, cF) {
-      const IF = (FF, cF, IF, KF) => cF - FF > KF - IF ? IF - FF > cF - KF ? KF - cF : IF - FF : FF < IF ? IF - FF : cF > KF ? KF - cF : 0;
+    function Bs(ss, Ms) {
+      const qs = (ss, Ms, qs, Ps) => Ms - ss > Ps - qs ? qs - ss > Ms - Ps ? Ps - Ms : qs - ss : ss < qs ? qs - ss : Ms > Ps ? Ps - Ms : 0;
       return {
-        x: IF(FF.left, FF.right, cF.left, cF.right),
-        y: IF(FF.top, FF.bottom, cF.top, cF.bottom)
+        x: qs(ss.left, ss.right, Ms.left, Ms.right),
+        y: qs(ss.top, ss.bottom, Ms.top, Ms.bottom)
       }
     }
 
-    function zF(FF, cF, IF) {
-      return QF(FF, {
+    function Os(ss, Ms, qs) {
+      return os(ss, {
         left: 0,
         top: 0,
-        right: cF,
-        bottom: IF
+        right: Ms,
+        bottom: qs
       }, 0)
     }
 
-    function BF(FF, cF) {
+    function is(ss, Ms) {
       let {
-        avoid: IF = null,
-        bounds: KF = null
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, sF = 0, AF = 1 / 0;
-      return FF.forEach(((FF, uF) => {
-        const iF = cF.filter((cF => QF(FF, cF, 0))).length,
-          bF = null !== KF && (FF.left < KF.left || FF.top < KF.top || FF.right > KF.right || FF.bottom > KF.bottom),
-          oF = iF + (IF && QF(FF, IF, 0) ? 1e3 : 0) + (bF ? 1e6 : 0);
-        oF < AF && (sF = uF, AF = oF)
-      })), sF
+        avoid: qs = null,
+        bounds: Ps = null
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, as = 0, Ys = 1 / 0;
+      return ss.forEach(((ss, bs) => {
+        const gs = Ms.filter((Ms => os(ss, Ms, 0))).length,
+          vs = null !== Ps && (ss.left < Ps.left || ss.top < Ps.top || ss.right > Ps.right || ss.bottom > Ps.bottom),
+          Fs = gs + (qs && os(ss, qs, 0) ? 1e3 : 0) + (vs ? 1e6 : 0);
+        Fs < Ys && (as = bs, Ys = Fs)
+      })), as
     }
   },
-  10890: (FF, cF, IF) => {
-    IF.d(cF, {
-      B: () => oF,
-      D: () => QF,
-      F: () => kF,
-      G: () => GF,
-      e: () => iF,
-      i: () => tF,
-      m: () => VF,
-      n: () => SF,
-      p: () => bF,
-      q: () => YF,
-      t: () => rF,
-      x: () => pF,
-      y: () => RF
+  10856: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => gs,
+      c: () => Zs,
+      d: () => Gs,
+      e: () => ts,
+      h: () => vs,
+      j: () => Bs,
+      k: () => zs,
+      m: () => Qs,
+      o: () => Us,
+      p: () => Fs,
+      t: () => os,
+      v: () => ds,
+      y: () => Xs
     });
-    var KF = IF(10897),
-      sF = IF(3816);
-    const AF = {
+    var Ps = qs(10864),
+      as = qs(3866);
+    const Ys = {
         sprint: "joystick",
         quickChat: "chat",
         jump: "cluster",
@@ -617,88 +617,88 @@ export const modules = {
         inventory: "hotbar",
         shop: "inventory",
         bag: "inventory",
-        ...Object.fromEntries(sF.H.map((FF => [FF, "menu"])))
+        ...Object.fromEntries(as.O.map((ss => [ss, "menu"])))
       },
-      uF = FF => sF.z.filter((cF => AF[cF] === FF)),
-      iF = new Set(uF("cluster")),
-      bF = new Set(uF("inventory")),
-      oF = FF => "inventory" === FF || bF.has(FF),
-      rF = FF => {
-        const cF = AF[FF];
-        return void 0 === cF ? [] : [cF, ...rF(cF)]
+      bs = ss => as.J.filter((Ms => Ys[Ms] === ss)),
+      gs = new Set(bs("cluster")),
+      vs = new Set(bs("inventory")),
+      Fs = ss => "inventory" === ss || vs.has(ss),
+      zs = ss => {
+        const Ms = Ys[ss];
+        return void 0 === Ms ? [] : [Ms, ...zs(Ms)]
       },
-      GF = FF => [FF, ...rF(FF)],
-      kF = (FF, cF, IF) => "shop" === FF && cF ? IF("inventory") ? ["inventory"] : IF("bag") ? [FF, "bag"] : [FF] : [FF],
-      QF = (FF, cF, IF, sF) => {
-        const AF = FF => {
-          const AF = cF[FF],
+      Xs = ss => [ss, ...zs(ss)],
+      ds = (ss, Ms, qs) => "shop" === ss && Ms ? qs("inventory") ? ["inventory"] : qs("bag") ? [ss, "bag"] : [ss] : [ss],
+      os = (ss, Ms, qs, as) => {
+        const Ys = ss => {
+          const Ys = Ms[ss],
             {
-              x: uF,
-              y: iF
-            } = AF && sF(FF) ? (0, KF.G)(AF, IF) : {
+              x: bs,
+              y: gs
+            } = Ys && as(ss) ? (0, Ps.C)(Ys, qs) : {
               x: 0,
               y: 0
             };
-          return AF && {
-            left: AF.left + uF,
-            top: AF.top + iF,
-            right: AF.right + uF,
-            bottom: AF.bottom + iF
+          return Ys && {
+            left: Ys.left + bs,
+            top: Ys.top + gs,
+            right: Ys.right + bs,
+            bottom: Ys.bottom + gs
           }
         };
-        return FF.flatMap((FF => {
-          const uF = cF[FF];
-          if ("inventory" !== FF || !uF || uF.right - uF.left <= IF.right - IF.left && uF.bottom - uF.top <= IF.bottom - IF.top) return [FF];
-          const [iF, bF] = [AF("shop"), AF("bag")];
-          return iF && bF && !(0, KF.m)(iF, bF, 0) ? ["shop", "bag"].filter(sF) : [FF]
+        return ss.flatMap((ss => {
+          const bs = Ms[ss];
+          if ("inventory" !== ss || !bs || bs.right - bs.left <= qs.right - qs.left && bs.bottom - bs.top <= qs.bottom - qs.top) return [ss];
+          const [gs, vs] = [Ys("shop"), Ys("bag")];
+          return gs && vs && !(0, Ps.o)(gs, vs, 0) ? ["shop", "bag"].filter(as) : [ss]
         }))
       },
-      YF = new Map([
-        ["cluster", iF],
-        ["inventory", bF]
+      Bs = new Map([
+        ["cluster", gs],
+        ["inventory", vs]
       ]),
-      zF = ["cluster"],
-      BF = [...zF, ...sF.z.filter((FF => !zF.includes(FF) && !AF[FF]))],
-      JF = FF => [FF, ...uF(FF).flatMap(JF)],
-      SF = BF.flatMap(JF).map((FF => ({
-        id: FF,
-        label: `hudLayout:${FF}`,
-        ...sF.x[FF],
-        parent: AF[FF]
+      Os = ["cluster"],
+      is = [...Os, ...as.J.filter((ss => !Os.includes(ss) && !Ys[ss]))],
+      Ds = ss => [ss, ...bs(ss).flatMap(Ds)],
+      ts = is.flatMap(Ds).map((ss => ({
+        id: ss,
+        label: `hudLayout:${ss}`,
+        ...as.H[ss],
+        parent: Ys[ss]
       }))),
-      VF = Object.fromEntries(SF.map((FF => [FF.id, FF]))),
-      tF = "data-hud-el";
+      Gs = Object.fromEntries(ts.map((ss => [ss.id, ss]))),
+      Zs = "data-hud-el";
 
-    function RF(FF, cF, IF, KF) {
-      const sF = IF(function(FF, cF) {
-          return "attack" !== FF || cF ? VF[FF].label : "hudLayout:attackContext"
-        }(FF, cF)),
-        AF = KF[FF];
-      return AF ? IF("hudLayout:slotWithKey", {
-        slot: sF,
-        key: AF
-      }) : sF
+    function Us(ss, Ms, qs, Ps) {
+      const as = qs(function(ss, Ms) {
+          return "attack" !== ss || Ms ? Gs[ss].label : "hudLayout:attackContext"
+        }(ss, Ms)),
+        Ys = Ps[ss];
+      return Ys ? qs("hudLayout:slotWithKey", {
+        slot: as,
+        key: Ys
+      }) : as
     }
 
-    function pF(FF, cF, IF, KF) {
-      return FF.map((FF => RF(FF, cF, IF, KF))).join(", ")
+    function Qs(ss, Ms, qs, Ps) {
+      return ss.map((ss => Us(ss, Ms, qs, Ps))).join(", ")
     }
   },
-  10910: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF,
-      f: () => AF,
-      j: () => sF,
-      k: () => uF,
-      n: () => kF,
-      p: () => oF,
-      r: () => GF,
-      u: () => rF,
-      v: () => bF
+  10871: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => gs,
+      f: () => Ys,
+      j: () => as,
+      k: () => bs,
+      o: () => ds,
+      p: () => Fs,
+      q: () => Xs,
+      t: () => zs,
+      u: () => vs
     });
-    var KF = IF(3816);
-    const sF = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      AF = {
+    var Ps = qs(3866);
+    const as = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      Ys = {
         J: "jump",
         C: "crouch",
         A: "attack",
@@ -710,156 +710,156 @@ export const modules = {
         D: "drop"
       };
 
-    function uF(FF) {
-      return FF ? ["X"] : ["P", "X"]
+    function bs(ss) {
+      return ss ? ["X"] : ["P", "X"]
     }
-    const iF = Object.freeze({
+    const gs = Object.freeze({
       faces: null,
       names: Object.freeze({}),
       shop: !0,
       bag: !0,
       sprint: !0,
       items: null,
-      rowIcons: KF.H,
+      rowIcons: Ps.O,
       pinnedIcons: Object.freeze({
         rightOfCamera: null,
         leftEnd: null
       })
     });
 
-    function bF(FF, cF, IF) {
-      const KF = FF.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!KF) return iF;
-      const AF = {},
-        uF = {};
-      for (const iF of sF) {
-        const FF = KF.querySelector(`.TouchSlot${iF} > .TouchKey`);
-        if (FF) {
-          var bF, oF;
-          AF[iF] = FF.cloneNode(!0);
-          const cF = (null !== (bF = null === (oF = FF.querySelector(".TouchKeyLabel")) || void 0 === oF ? void 0 : oF.textContent) && void 0 !== bF ? bF : "").split(/\s+/).filter((FF => !/[\d\xd7]/.test(FF))).join(" ");
-          cF && (uF[iF] = cF)
+    function vs(ss, Ms, qs) {
+      const Ps = ss.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!Ps) return gs;
+      const Ys = {},
+        bs = {};
+      for (const gs of as) {
+        const ss = Ps.querySelector(`.TouchSlot${gs} > .TouchKey`);
+        if (ss) {
+          var vs, Fs;
+          Ys[gs] = ss.cloneNode(!0);
+          const Ms = (null !== (vs = null === (Fs = ss.querySelector(".TouchKeyLabel")) || void 0 === Fs ? void 0 : Fs.textContent) && void 0 !== vs ? vs : "").split(/\s+/).filter((ss => !/[\d\xd7]/.test(ss))).join(" ");
+          Ms && (bs[gs] = Ms)
         }
       }
-      const rF = cF => {
-          const IF = FF.querySelector(`.InGameUi ${cF}`);
-          return null !== IF && !IF.classList.contains("Hidden")
+      const zs = Ms => {
+          const qs = ss.querySelector(`.InGameUi ${Ms}`);
+          return null !== qs && !qs.classList.contains("Hidden")
         },
-        GF = [...FF.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((FF => FF.cloneNode(!0)));
+        Xs = [...ss.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((ss => ss.cloneNode(!0)));
       return {
-        faces: Object.keys(AF).length > 0 ? AF : null,
-        names: uF,
-        shop: rF(".TouchInventoryKey.ShopKey"),
-        bag: rF(".TouchInventoryKey.BagKey"),
-        sprint: rF(".TouchSprintHit"),
-        items: GF.length > 0 ? GF : null,
-        rowIcons: cF,
-        pinnedIcons: IF
+        faces: Object.keys(Ys).length > 0 ? Ys : null,
+        names: bs,
+        shop: zs(".TouchInventoryKey.ShopKey"),
+        bag: zs(".TouchInventoryKey.BagKey"),
+        sprint: zs(".TouchSprintHit"),
+        items: Xs.length > 0 ? Xs : null,
+        rowIcons: Ms,
+        pinnedIcons: qs
       }
     }
 
-    function oF(FF, cF) {
+    function Fs(ss, Ms) {
       const {
-        faces: IF
-      } = FF;
-      return null === IF || sF.some((FF => AF[FF] === cF && void 0 !== IF[FF]))
+        faces: qs
+      } = ss;
+      return null === qs || as.some((ss => Ys[ss] === Ms && void 0 !== qs[ss]))
     }
 
-    function rF(FF, cF) {
-      const IF = {};
-      for (const KF of [...uF(cF), "G"]) {
-        const cF = FF.names[KF];
-        cF && (IF[AF[KF]] = cF)
+    function zs(ss, Ms) {
+      const qs = {};
+      for (const Ps of [...bs(Ms), "G"]) {
+        const Ms = ss.names[Ps];
+        Ms && (qs[Ys[Ps]] = Ms)
       }
-      return IF
+      return qs
     }
 
-    function GF(FF, cF) {
+    function Xs(ss, Ms) {
       const {
-        faces: IF
-      } = FF;
-      if (null === IF) return [];
-      const KF = new Set(Object.keys(IF).map((FF => AF[FF])));
-      return uF(cF).filter((FF => !KF.has(AF[FF])))
+        faces: qs
+      } = ss;
+      if (null === qs) return [];
+      const Ps = new Set(Object.keys(qs).map((ss => Ys[ss])));
+      return bs(Ms).filter((ss => !Ps.has(Ys[ss])))
     }
 
-    function kF(FF, cF) {
-      FF.replaceChildren(...[...cF.childNodes].map((FF => FF.cloneNode(!0))))
+    function ds(ss, Ms) {
+      ss.replaceChildren(...[...Ms.childNodes].map((ss => ss.cloneNode(!0))))
     }
   },
-  10901: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF,
-      h: () => rF
+  10869: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => gs,
+      e: () => zs
     });
-    var KF = IF(10897),
-      sF = IF(10890),
-      AF = IF(3816),
-      uF = IF(3866);
-    const iF = 2,
-      bF = new Set(["effects"]),
-      oF = (FF, cF, IF) => {
-        const KF = (0, sF.t)(cF).includes(FF) ? FF : (0, sF.t)(FF).includes(cF) ? cF : null;
-        if (null === KF || "joystick" === KF || "chat" === KF) return !1;
-        const iF = KF === FF ? cF : FF;
-        if ("menu" === KF) return (0, uF.t)(iF, IF.hudElements[iF]);
-        if ("hotbar" !== KF || !(0, sF.B)(iF)) return !0;
-        if ((0, AF.O)(IF.hudElements[iF]) || (0, AF.O)(IF.hudElements.inventory)) return !1;
-        return !(IF.hudLocked.includes(iF) || IF.hudLocked.includes("inventory")) || (0, AF.M)(IF.hudElements.hotbar)
+    var Ps = qs(10864),
+      as = qs(10856),
+      Ys = qs(3866),
+      bs = qs(3921);
+    const gs = 2,
+      vs = new Set(["effects"]),
+      Fs = (ss, Ms, qs) => {
+        const Ps = (0, as.k)(Ms).includes(ss) ? ss : (0, as.k)(ss).includes(Ms) ? Ms : null;
+        if (null === Ps || "joystick" === Ps || "chat" === Ps) return !1;
+        const gs = Ps === ss ? Ms : ss;
+        if ("menu" === Ps) return (0, bs.B)(gs, qs.hudElements[gs]);
+        if ("hotbar" !== Ps || !(0, as.p)(gs)) return !0;
+        if ((0, Ys.Y)(qs.hudElements[gs]) || (0, Ys.Y)(qs.hudElements.inventory)) return !1;
+        return !(qs.hudLocked.includes(gs) || qs.hudLocked.includes("inventory")) || (0, Ys.U)(qs.hudElements.hotbar)
       };
 
-    function rF(FF, cF, IF, rF) {
-      const GF = FF => (0, sF.G)(FF).some((FF => (0, AF.u)(IF.hudElements, FF) || (0, uF.q)(FF, IF, rF)));
-      if (GF(FF) || bF.has(FF)) return [];
-      const kF = FF => {
-          var cF, KF;
-          return "bag" === FF && 1 !== (null !== (cF = null === (KF = IF.hudElements.shop) || void 0 === KF ? void 0 : KF[2]) && void 0 !== cF ? cF : 1) || (0, sF.G)(FF).some((FF => void 0 !== IF.hudElements[FF]))
+    function zs(ss, Ms, qs, zs) {
+      const Xs = ss => (0, as.y)(ss).some((ss => (0, Ys.D)(qs.hudElements, ss) || (0, bs.y)(ss, qs, zs)));
+      if (Xs(ss) || vs.has(ss)) return [];
+      const ds = ss => {
+          var Ms, Ps;
+          return "bag" === ss && 1 !== (null !== (Ms = null === (Ps = qs.hudElements.shop) || void 0 === Ps ? void 0 : Ps[2]) && void 0 !== Ms ? Ms : 1) || (0, as.y)(ss).some((ss => void 0 !== qs.hudElements[ss]))
         },
-        QF = sF.q.get(FF),
-        YF = cF.filter((cF => {
+        os = as.j.get(ss),
+        Bs = Ms.filter((Ms => {
           let {
-            id: IF
-          } = cF;
-          return QF ? QF.has(IF) && !GF(IF) : IF === FF
+            id: qs
+          } = Ms;
+          return os ? os.has(qs) && !Xs(qs) : qs === ss
         })),
-        zF = new Set;
-      for (const sF of cF) sF.id === FF || null !== QF && void 0 !== QF && QF.has(sF.id) || zF.has(sF.id) || GF(sF.id) || bF.has(sF.id) || YF.some((FF => {
+        Os = new Set;
+      for (const as of Ms) as.id === ss || null !== os && void 0 !== os && os.has(as.id) || Os.has(as.id) || Xs(as.id) || vs.has(as.id) || Bs.some((ss => {
         let {
-          id: cF,
-          box: AF
-        } = FF;
-        return !oF(cF, sF.id, IF) && (kF(cF) || kF(sF.id)) && (0, KF.m)(AF, sF.box, iF)
-      })) && zF.add(sF.id);
-      return [...zF]
+          id: Ms,
+          box: Ys
+        } = ss;
+        return !Fs(Ms, as.id, qs) && (ds(Ms) || ds(as.id)) && (0, Ps.o)(Ys, as.box, gs)
+      })) && Os.add(as.id);
+      return [...Os]
     }
   },
-  10665: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => sF,
-      f: () => KF
+  10609: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => as,
+      h: () => Ps
     });
-    const KF = "controllerOpenKeyboard",
-      sF = "controllerKeyboardVisible"
+    const Ps = "controllerOpenKeyboard",
+      as = "controllerKeyboardVisible"
   },
-  10781: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => JF,
-      e: () => RF,
-      h: () => tF,
-      j: () => VF,
-      n: () => pF,
-      q: () => fF
+  10738: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Ds,
+      h: () => Us,
+      l: () => Zs,
+      m: () => Gs,
+      n: () => Qs,
+      r: () => Ws
     });
-    var KF = IF(450),
-      sF = IF(83),
-      AF = IF(1710),
-      uF = IF(1393),
-      iF = IF(34),
-      bF = IF(49),
-      oF = IF(10772);
-    const rF = "quickChatPhrases",
-      GF = "quickChatCustomPhrasesChanged",
-      kF = {
+    var Ps = qs(450),
+      as = qs(60),
+      Ys = qs(1777),
+      bs = qs(1467),
+      gs = qs(28),
+      vs = qs(36),
+      Fs = qs(10731);
+    const zs = "quickChatPhrases",
+      Xs = "quickChatCustomPhrasesChanged",
+      ds = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -869,106 +869,106 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      QF = FF => {
-        if ("string" !== typeof FF) return null;
-        const cF = FF.trim().slice(0, KF.wd).trim();
-        return "" === cF || cF.startsWith("/") ? null : cF
+      os = ss => {
+        if ("string" !== typeof ss) return null;
+        const Ms = ss.trim().slice(0, Ps.yd).trim();
+        return "" === Ms || Ms.startsWith("/") ? null : Ms
       },
-      YF = FF => {
-        const cF = {};
-        if (!Array.isArray(FF)) return cF;
-        for (const IF of FF) {
-          if (!Array.isArray(IF)) continue;
-          const FF = oF.d.find((FF => kF[FF] === IF[0])),
-            KF = QF(IF[1]);
-          void 0 !== FF && null !== KF && (cF[FF] = KF)
+      Bs = ss => {
+        const Ms = {};
+        if (!Array.isArray(ss)) return Ms;
+        for (const qs of ss) {
+          if (!Array.isArray(qs)) continue;
+          const ss = Fs.f.find((ss => ds[ss] === qs[0])),
+            Ps = os(qs[1]);
+          void 0 !== ss && null !== Ps && (Ms[ss] = Ps)
         }
-        return cF
+        return Ms
       };
-    let zF = YF(bF.g.getItem(rF));
-    const BF = () => {
-      zF = YF(bF.g.getItem(rF))
+    let Os = Bs(vs.h.getItem(zs));
+    const is = () => {
+      Os = Bs(vs.h.getItem(zs))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (FF => {
-      FF.key !== bF.g.userKeyToStorageKey(rF) && null !== FF.key || (BF(), iF.k.YG(GF, zF))
+    "undefined" !== typeof window && window.addEventListener("storage", (ss => {
+      ss.key !== vs.h.userKeyToStorageKey(zs) && null !== ss.key || (is(), gs.l.ez(Xs, Os))
     }));
-    const JF = () => zF,
-      SF = FF => {
-        zF = FF;
-        const cF = (FF => oF.d.flatMap((cF => {
-          const IF = FF[cF];
-          return void 0 === IF ? [] : [
-            [kF[cF], IF]
+    const Ds = () => Os,
+      ts = ss => {
+        Os = ss;
+        const Ms = (ss => Fs.f.flatMap((Ms => {
+          const qs = ss[Ms];
+          return void 0 === qs ? [] : [
+            [ds[Ms], qs]
           ]
-        })))(FF);
-        0 === cF.length ? bF.g.removeItem(rF) : bF.g.setItem(rF, cF), iF.k.YG(GF, FF)
+        })))(ss);
+        0 === Ms.length ? vs.h.removeItem(zs) : vs.h.setItem(zs, Ms), gs.l.ez(Xs, ss)
       },
-      VF = (FF, cF, IF) => {
-        const KF = QF(cF),
-          sF = {
-            ...zF
+      Gs = (ss, Ms, qs) => {
+        const Ps = os(Ms),
+          as = {
+            ...Os
           };
-        null === KF || KF === IF ? delete sF[FF] : sF[FF] = KF, sF[FF] !== zF[FF] && SF(sF)
+        null === Ps || Ps === qs ? delete as[ss] : as[ss] = Ps, as[ss] !== Os[ss] && ts(as)
       },
-      tF = FF => {
-        if (void 0 !== zF[FF]) {
-          const cF = {
-            ...zF
+      Zs = ss => {
+        if (void 0 !== Os[ss]) {
+          const Ms = {
+            ...Os
           };
-          delete cF[FF], SF(cF)
+          delete Ms[ss], ts(Ms)
         }
       },
-      RF = () => {
-        Object.keys(zF).length > 0 && SF({})
+      Us = () => {
+        Object.keys(Os).length > 0 && ts({})
       },
-      pF = () => (0, AF.g)(GF, zF),
-      fF = () => {
+      Qs = () => (0, Ys.i)(Xs, Os),
+      Ws = () => {
         const {
-          t: FF
-        } = (0, uF.F)(), cF = pF();
-        return (0, sF.useMemo)((() => oF.d.map((IF => {
-          var KF;
-          return null !== (KF = cF[IF]) && void 0 !== KF ? KF : FF(IF)
-        }))), [FF, cF])
+          t: ss
+        } = (0, bs.H)(), Ms = Qs();
+        return (0, as.useMemo)((() => Fs.f.map((qs => {
+          var Ps;
+          return null !== (Ps = Ms[qs]) && void 0 !== Ps ? Ps : ss(qs)
+        }))), [ss, Ms])
       }
   },
-  10772: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => AF,
-      d: () => KF,
-      h: () => sF
+  10731: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Ys,
+      f: () => Ps,
+      i: () => as
     });
-    const KF = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const sF = new class {
+    const Ps = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const as = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(FF) {
-          return !(FF - this.lastSendMs < 2e3) && (this.lastSendMs = FF, !0)
+        claim(ss) {
+          return !(ss - this.lastSendMs < 2e3) && (this.lastSendMs = ss, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      AF = (FF, cF, IF) => {
-        if (!FF.startsWith("/")) return [];
-        const KF = [];
-        for (let sF = cF.length - 1; sF >= 0 && KF.length < IF; sF--) {
-          const IF = cF[sF].trim();
-          IF.startsWith(FF) && IF !== FF && !KF.includes(IF) && KF.push(IF)
+      Ys = (ss, Ms, qs) => {
+        if (!ss.startsWith("/")) return [];
+        const Ps = [];
+        for (let as = Ms.length - 1; as >= 0 && Ps.length < qs; as--) {
+          const qs = Ms[as].trim();
+          qs.startsWith(ss) && qs !== ss && !Ps.includes(qs) && Ps.push(qs)
         }
-        return KF
+        return Ps
       }
   },
-  10880: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF,
-      h: () => bF
+  10842: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => gs,
+      c: () => vs
     });
-    var KF = IF(26),
-      sF = IF(1582),
-      AF = IF(120);
-    const uF = {
+    var Ps = qs(25),
+      as = qs(1654),
+      Ys = qs(90);
+    const bs = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -1016,84 +1016,84 @@ export const modules = {
       }
     };
 
-    function iF() {
-      return (0, AF.isMobile)() && "function" === typeof navigator.vibrate
+    function gs() {
+      return (0, Ys.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const bF = new class {
-      constructor(FF) {
-        this.deps = FF, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const vs = new class {
+      constructor(ss) {
+        this.deps = ss, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(FF, cF) {
-        var IF;
+      play(ss, Ms) {
+        var qs;
         if (!this.deps.enabled()) return;
-        const KF = uF[FF],
-          sF = null !== cF && void 0 !== cF ? cF : KF.pattern;
-        if (null === sF) return void console.warn("No vibration pattern for", FF);
-        const AF = this.deps.now();
-        AF - this.lastAnyAt < 40 && KF.priority < this.playingPriority || AF - (null !== (IF = this.lastAt.get(FF)) && void 0 !== IF ? IF : -1 / 0) < KF.minGapMs || AF < this.playingUntil && KF.priority < this.playingPriority || (this.lastAt.set(FF, AF), this.lastAnyAt = AF, this.playingUntil = AF + sF.reduce(((FF, cF) => FF + cF), 0), this.playingPriority = KF.priority, this.deps.vibrate(sF))
+        const Ps = bs[ss],
+          as = null !== Ms && void 0 !== Ms ? Ms : Ps.pattern;
+        if (null === as) return void console.warn("No vibration pattern for", ss);
+        const Ys = this.deps.now();
+        Ys - this.lastAnyAt < 40 && Ps.priority < this.playingPriority || Ys - (null !== (qs = this.lastAt.get(ss)) && void 0 !== qs ? qs : -1 / 0) < Ps.minGapMs || Ys < this.playingUntil && Ps.priority < this.playingPriority || (this.lastAt.set(ss, Ys), this.lastAnyAt = Ys, this.playingUntil = Ys + as.reduce(((ss, Ms) => ss + Ms), 0), this.playingPriority = Ps.priority, this.deps.vibrate(as))
       }
     }({
-      vibrate: FF => {
-        navigator.vibrate([...FF])
+      vibrate: ss => {
+        navigator.vibrate([...ss])
       },
       now: () => performance.now(),
-      enabled: () => iF() && KF.c.get("isTouchScreen") && KF.c.get("clientEscMenuOptions").vibration && !(0, sF.f)()
+      enabled: () => gs() && Ps.d.get("isTouchScreen") && Ps.d.get("clientEscMenuOptions").vibration && !(0, as.h)()
     })
   },
-  10878: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => sF,
-      e: () => uF,
-      i: () => iF,
-      j: () => bF
+  10833: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => as,
+      f: () => bs,
+      h: () => gs,
+      j: () => vs
     });
-    var KF = IF(34);
-    const sF = "touchSprintChanged";
-    let AF = !0;
+    var Ps = qs(28);
+    const as = "touchSprintChanged";
+    let Ys = !0;
 
-    function uF() {
-      return AF
+    function bs() {
+      return Ys
     }
 
-    function iF(FF) {
-      FF !== AF && (AF = FF, KF.k.YG(sF, FF))
+    function gs(ss) {
+      ss !== Ys && (Ys = ss, Ps.l.ez(as, ss))
     }
 
-    function bF(FF, cF) {
-      return null !== FF && null !== cF && FF > cF
+    function vs(ss, Ms) {
+      return null !== ss && null !== Ms && ss > Ms
     }
   },
-  10763: (FF, cF, IF) => {
-    function KF(FF, cF) {
-      return !FF.hidden && (cF || !FF.isRewardedAd)
+  10728: (ss, Ms, qs) => {
+    function Ps(ss, Ms) {
+      return !ss.hidden && (Ms || !ss.isRewardedAd)
     }
 
-    function sF(FF) {
-      return "object" === typeof FF ? FF.option : FF
+    function as(ss) {
+      return "object" === typeof ss ? ss.option : ss
     }
 
-    function AF(FF, cF) {
-      var IF;
-      if ("dropdown" === (null === (IF = FF.userInput) || void 0 === IF ? void 0 : IF.type) && "object" === typeof FF.userInput.dropdownOptions[0]) {
-        for (const IF of FF.userInput.dropdownOptions)
-          if (sF(IF) === cF) return "object" === typeof IF ? IF.cost : FF.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", FF, "input:", cF)
+    function Ys(ss, Ms) {
+      var qs;
+      if ("dropdown" === (null === (qs = ss.userInput) || void 0 === qs ? void 0 : qs.type) && "object" === typeof ss.userInput.dropdownOptions[0]) {
+        for (const qs of ss.userInput.dropdownOptions)
+          if (as(qs) === Ms) return "object" === typeof qs ? qs.cost : ss.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", ss, "input:", Ms)
       }
-      return FF.cost
+      return ss.cost
     }
 
-    function uF(FF, cF, IF) {
-      var KF;
-      const sF = null !== (KF = IF.excludedPlayers) && void 0 !== KF ? KF : [cF];
-      return FF.filter((FF => !sF.includes(FF)))
+    function bs(ss, Ms, qs) {
+      var Ps;
+      const as = null !== (Ps = qs.excludedPlayers) && void 0 !== Ps ? Ps : [Ms];
+      return ss.filter((ss => !as.includes(ss)))
     }
-    IF.d(cF, {
-      c: () => AF,
-      d: () => sF,
-      h: () => uF,
-      k: () => KF
+    qs.d(Ms, {
+      e: () => Ys,
+      h: () => as,
+      j: () => bs,
+      l: () => Ps
     })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

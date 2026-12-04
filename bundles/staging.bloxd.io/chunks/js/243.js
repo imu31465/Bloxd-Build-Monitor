@@ -1,286 +1,286 @@
 export const id = 243;
 export const ids = [243];
 export const modules = {
-  42420: (FF, cF, IF) => {
-    var KF = {
-      "./breach-zero-uncaught.webp": 42429,
-      "./breach-zero.webp": 42433,
-      "./brood-father-uncaught.webp": 42438,
-      "./brood-father.webp": 42441,
-      "./carousel-uncaught.webp": 42444,
-      "./carousel.webp": 42451,
-      "./deadlock-uncaught.webp": 42455,
-      "./deadlock.webp": 42463,
-      "./doom-warlord-uncaught.webp": 42471,
-      "./doom-warlord.webp": 42475,
-      "./frost-revenant-uncaught.webp": 42478,
-      "./frost-revenant.webp": 42487,
-      "./hollow-choir-uncaught.webp": 42492,
-      "./hollow-choir.webp": 42501,
-      "./magma-warden-uncaught.webp": 42507,
-      "./magma-warden.webp": 42509,
-      "./patient-zero-uncaught.webp": 42514,
-      "./patient-zero.webp": 42517,
-      "./siege-engine-uncaught.webp": 42524,
-      "./siege-engine.webp": 42526,
-      "./warp-stalker-uncaught.webp": 42528,
-      "./warp-stalker.webp": 42534
+  42508: (ss, Ms, qs) => {
+    var Ps = {
+      "./breach-zero-uncaught.webp": 42514,
+      "./breach-zero.webp": 42522,
+      "./brood-father-uncaught.webp": 42530,
+      "./brood-father.webp": 42534,
+      "./carousel-uncaught.webp": 42536,
+      "./carousel.webp": 42538,
+      "./deadlock-uncaught.webp": 42544,
+      "./deadlock.webp": 42546,
+      "./doom-warlord-uncaught.webp": 42553,
+      "./doom-warlord.webp": 42558,
+      "./frost-revenant-uncaught.webp": 42563,
+      "./frost-revenant.webp": 42568,
+      "./hollow-choir-uncaught.webp": 42570,
+      "./hollow-choir.webp": 42575,
+      "./magma-warden-uncaught.webp": 42580,
+      "./magma-warden.webp": 42585,
+      "./patient-zero-uncaught.webp": 42590,
+      "./patient-zero.webp": 42599,
+      "./siege-engine-uncaught.webp": 42608,
+      "./siege-engine.webp": 42610,
+      "./warp-stalker-uncaught.webp": 42612,
+      "./warp-stalker.webp": 42616
     };
 
-    function sF(FF) {
-      var cF = AF(FF);
-      return IF(cF)
+    function as(ss) {
+      var Ms = Ys(ss);
+      return qs(Ms)
     }
 
-    function AF(FF) {
-      if (!IF.o(KF, FF)) {
-        var cF = new Error("Cannot find module '" + FF + "'");
-        throw cF.code = "MODULE_NOT_FOUND", cF
+    function Ys(ss) {
+      if (!qs.o(Ps, ss)) {
+        var Ms = new Error("Cannot find module '" + ss + "'");
+        throw Ms.code = "MODULE_NOT_FOUND", Ms
       }
-      return KF[FF]
+      return Ps[ss]
     }
-    sF.keys = function() {
-      return Object.keys(KF)
-    }, sF.resolve = AF, FF.exports = sF, sF.id = 42420
+    as.keys = function() {
+      return Object.keys(Ps)
+    }, as.resolve = Ys, ss.exports = as, as.id = 42508
   },
-  36503: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => uF
+  36476: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => bs
     });
-    var KF = IF(1294),
-      sF = IF.n(KF),
-      AF = IF(1490);
+    var Ps = qs(1345),
+      as = qs.n(Ps),
+      Ys = qs(1552);
 
-    function uF(FF) {
+    function bs(ss) {
       let {
-        owned: cF,
-        total: IF
-      } = FF;
-      return IF <= 1 ? null : (0, AF.jsx)("span", {
+        owned: Ms,
+        total: qs
+      } = ss;
+      return qs <= 1 ? null : (0, Ys.jsx)("span", {
         className: "TierPips",
         children: Array.from({
-          length: IF
-        }, ((FF, IF) => (0, AF.jsx)("span", {
-          className: sF()("TierPip", {
-            Filled: IF < cF
+          length: qs
+        }, ((ss, qs) => (0, Ys.jsx)("span", {
+          className: as()("TierPip", {
+            Filled: qs < Ms
           })
-        }, IF)))
+        }, qs)))
       })
     }
   },
-  42414: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      default: () => rI
+  42504: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      default: () => dq
     });
-    var KF = IF(83);
-    var sF = IF(26),
-      AF = IF(2438),
-      uF = IF(34),
-      iF = IF(3793),
-      bF = IF(1294),
-      oF = IF.n(bF),
-      rF = IF(1710),
-      GF = IF(1393),
-      kF = IF(5858),
-      QF = IF(1725),
-      YF = IF(1714),
-      zF = IF(2441),
-      BF = IF(1600),
-      JF = IF(2249),
-      SF = IF(2361),
-      VF = IF(147);
-    const tF = IF(42420),
-      RF = Object.fromEntries(tF.keys().map((FF => [FF.replace(/^\.\/(.*)\.webp$/, "$1"), tF(FF)]))),
-      pF = new Set;
+    var Ps = qs(60);
+    var as = qs(25),
+      Ys = qs(2495),
+      bs = qs(28),
+      gs = qs(3841),
+      vs = qs(1345),
+      Fs = qs.n(vs),
+      zs = qs(1777),
+      Xs = qs(1467),
+      ds = qs(5876),
+      os = qs(1800),
+      Bs = qs(1785),
+      Os = qs(2500),
+      is = qs(1679),
+      Ds = qs(2334),
+      ts = qs(2431),
+      Gs = qs(110);
+    const Zs = qs(42508),
+      Us = Object.fromEntries(Zs.keys().map((ss => [ss.replace(/^\.\/(.*)\.webp$/, "$1"), Zs(ss)]))),
+      Qs = new Set;
 
-    function fF(FF, cF) {
-      const IF = cF ? FF : `${FF}-uncaught`,
-        KF = (0, VF.d)(RF, IF);
-      return void 0 !== KF || pF.has(IF) || (pF.add(IF), console.warn(`Containment Breach has no mugshot ${IF}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), KF
+    function Ws(ss, Ms) {
+      const qs = Ms ? ss : `${ss}-uncaught`,
+        Ps = (0, Gs.b)(Us, qs);
+      return void 0 !== Ps || Qs.has(qs) || (Qs.add(qs), console.warn(`Containment Breach has no mugshot ${qs}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), Ps
     }
-    var MF = IF(1490);
-    const eF = "containmentBreach",
-      DF = "Gold Coin";
+    var Es = qs(1552);
+    const cs = "containmentBreach",
+      Ss = "Gold Coin";
 
-    function LF(FF) {
+    function ps(ss) {
       let {
-        open: cF,
-        onDismiss: IF,
-        title: KF,
-        className: sF,
-        decor: AF,
-        headerExtra: uF,
-        status: iF,
-        statusRefused: bF = !1,
-        children: rF
-      } = FF;
-      const GF = `${sF}Title`;
-      return (0, MF.jsx)(kF.c, {
-        show: cF,
-        close: IF,
+        open: Ms,
+        onDismiss: qs,
+        title: Ps,
+        className: as,
+        decor: Ys,
+        headerExtra: bs,
+        status: gs,
+        statusRefused: vs = !1,
+        children: zs
+      } = ss;
+      const Xs = `${as}Title`;
+      return (0, Es.jsx)(ds.b, {
+        show: Ms,
+        close: qs,
         togglePointerLock: !1,
         className: "ContainmentBoardOverlay",
-        children: (0, MF.jsxs)("section", {
-          className: oF()("ContainmentBoardPanel", sF),
+        children: (0, Es.jsxs)("section", {
+          className: Fs()("ContainmentBoardPanel", as),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": GF,
-          children: [AF && (0, MF.jsx)("div", {
+          "aria-labelledby": Xs,
+          children: [Ys && (0, Es.jsx)("div", {
             className: "BoardDecor",
             "aria-hidden": "true",
-            children: AF
-          }), (0, MF.jsxs)("header", {
+            children: Ys
+          }), (0, Es.jsxs)("header", {
             className: "BoardHeader",
-            children: [(0, MF.jsx)("h2", {
-              id: GF,
+            children: [(0, Es.jsx)("h2", {
+              id: Xs,
               className: "VisuallyHidden",
-              children: KF
-            }), uF, (0, MF.jsx)(YF.j, {
-              onClick: IF
+              children: Ps
+            }), bs, (0, Es.jsx)(Bs.f, {
+              onClick: qs
             })]
-          }), (0, MF.jsx)("div", {
+          }), (0, Es.jsx)("div", {
             className: "BoardBody",
-            children: rF
-          }), void 0 !== iF && (0, MF.jsx)("footer", {
-            className: oF()("BoardStatus", {
-              Refused: bF
+            children: zs
+          }), void 0 !== gs && (0, Es.jsx)("footer", {
+            className: Fs()("BoardStatus", {
+              Refused: vs
             }),
-            children: iF
+            children: gs
           })]
         })
       })
     }
 
-    function CF(FF) {
+    function Hs(ss) {
       let {
-        itemName: cF
-      } = FF;
-      return (0, MF.jsx)(zF.c, {
-        itemName: cF,
+        itemName: Ms
+      } = ss;
+      return (0, Es.jsx)(Os.b, {
+        itemName: Ms,
         amount: 0
       })
     }
 
-    function xF(FF) {
+    function Ks(ss) {
       let {
-        anomalyId: cF,
-        caught: IF
-      } = FF;
-      const sF = (0, KF.useRef)(null);
-      return (0, QF.e)(sF, !IF), (0, MF.jsx)("span", {
-        ref: sF,
-        className: oF()("BoardMugshot", {
-          Uncaught: !IF
+        anomalyId: Ms,
+        caught: qs
+      } = ss;
+      const as = (0, Ps.useRef)(null);
+      return (0, os.b)(as, !qs), (0, Es.jsx)("span", {
+        ref: as,
+        className: Fs()("BoardMugshot", {
+          Uncaught: !qs
         }),
-        children: (0, MF.jsx)("img", {
-          src: fF(cF, IF),
+        children: (0, Es.jsx)("img", {
+          src: Ws(Ms, qs),
           alt: "",
           draggable: !1
         })
       })
     }
 
-    function aF(FF) {
+    function ns(ss) {
       let {
-        itemName: cF,
-        amount: IF,
-        nu: KF,
-        inTile: sF = !1
-      } = FF;
-      return (0, MF.jsx)(BF.h, {
+        itemName: Ms,
+        amount: qs,
+        fb: Ps,
+        inTile: as = !1
+      } = ss;
+      return (0, Es.jsx)(is.f, {
         delayShow: 200,
-        hoverOnly: sF,
+        hoverOnly: as,
         placement: "top",
         tooltipClassName: "BoardChipTooltipBox",
-        tooltipInner: (0, MF.jsx)(PF, {
-          itemName: cF,
-          amount: IF,
-          nu: KF
+        tooltipInner: (0, Es.jsx)(ks, {
+          itemName: Ms,
+          amount: qs,
+          fb: Ps
         }),
-        children: (0, MF.jsxs)("span", {
-          className: oF()("BoardChip", {
-            Short: void 0 !== KF && KF < IF
+        children: (0, Es.jsxs)("span", {
+          className: Fs()("BoardChip", {
+            Short: void 0 !== Ps && Ps < qs
           }),
-          children: [(0, MF.jsx)("span", {
+          children: [(0, Es.jsx)("span", {
             className: "BoardChipIcon",
-            children: (0, MF.jsx)(CF, {
-              itemName: cF
+            children: (0, Es.jsx)(Hs, {
+              itemName: Ms
             })
-          }), IF.toLocaleString()]
+          }), qs.toLocaleString()]
         })
       })
     }
-    const qF = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
+    const Is = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
 
-    function PF(FF) {
-      var cF;
+    function ks(ss) {
+      var Ms;
       let {
-        itemName: IF,
-        amount: KF,
-        nu: sF
-      } = FF;
+        itemName: qs,
+        amount: Ps,
+        fb: as
+      } = ss;
       const {
-        t: AF
-      } = (0, GF.F)(), uF = (0, SF.d)("itemInfo", (FF => FF[IF])), {
-        lore: iF,
-        droppedBy: bF
-      } = function(FF) {
-        if ("string" !== typeof FF) return {
-          lore: FF,
+        t: Ys
+      } = (0, Xs.H)(), bs = (0, ts.f)("itemInfo", (ss => ss[qs])), {
+        lore: gs,
+        droppedBy: vs
+      } = function(ss) {
+        if ("string" !== typeof ss) return {
+          lore: ss,
           droppedBy: null
         };
-        const cF = qF.exec(FF);
-        return null === cF ? {
-          lore: FF,
+        const Ms = Is.exec(ss);
+        return null === Ms ? {
+          lore: ss,
           droppedBy: null
         } : {
-          lore: "" === cF[1] ? void 0 : cF[1],
-          droppedBy: cF[2]
+          lore: "" === Ms[1] ? void 0 : Ms[1],
+          droppedBy: Ms[2]
         }
-      }(null === uF || void 0 === uF ? void 0 : uF.description);
-      return (0, MF.jsxs)("div", {
+      }(null === bs || void 0 === bs ? void 0 : bs.description);
+      return (0, Es.jsxs)("div", {
         className: "BoardChipTooltip",
-        children: [(0, MF.jsxs)("div", {
+        children: [(0, Es.jsxs)("div", {
           className: "BoardChipTooltipHeader",
-          children: [(0, MF.jsx)("span", {
+          children: [(0, Es.jsx)("span", {
             className: "BoardChipTooltipIcon",
-            children: (0, MF.jsx)(CF, {
-              itemName: IF
+            children: (0, Es.jsx)(Hs, {
+              itemName: qs
             })
-          }), (0, MF.jsx)(JF.d, {
-            text: null !== (cF = null === uF || void 0 === uF ? void 0 : uF.displayName) && void 0 !== cF ? cF : IF,
+          }), (0, Es.jsx)(Ds.c, {
+            text: null !== (Ms = null === bs || void 0 === bs ? void 0 : bs.displayName) && void 0 !== Ms ? Ms : qs,
             className: "BoardChipTooltipName"
           })]
-        }), (void 0 !== iF || null !== bF) && (0, MF.jsxs)("div", {
+        }), (void 0 !== gs || null !== vs) && (0, Es.jsxs)("div", {
           className: "BoardChipTooltipBody",
-          children: [void 0 !== iF && (0, MF.jsx)(JF.d, {
-            text: iF,
+          children: [void 0 !== gs && (0, Es.jsx)(Ds.c, {
+            text: gs,
             className: "BoardChipTooltipDescription"
-          }), null !== bF && (0, MF.jsxs)("span", {
+          }), null !== vs && (0, Es.jsxs)("span", {
             className: "BoardChipTooltipSource",
-            children: [(0, MF.jsx)("span", {
+            children: [(0, Es.jsx)("span", {
               className: "BoardChipTooltipLabel",
-              children: AF(`${eF}:chipDroppedBy`)
-            }), bF]
+              children: Ys(`${cs}:chipDroppedBy`)
+            }), vs]
           })]
-        }), void 0 !== sF && (0, MF.jsxs)("div", {
-          className: oF()("BoardChipTooltipHeld", {
-            Short: sF < KF
+        }), void 0 !== as && (0, Es.jsxs)("div", {
+          className: Fs()("BoardChipTooltipHeld", {
+            Short: as < Ps
           }),
-          children: [(0, MF.jsx)("span", {
+          children: [(0, Es.jsx)("span", {
             className: "BoardChipTooltipLabel",
-            children: AF(`${eF}:chipYouHave`)
-          }), (0, MF.jsxs)("span", {
+            children: Ys(`${cs}:chipYouHave`)
+          }), (0, Es.jsxs)("span", {
             className: "BoardChipTooltipCount",
-            children: [(0, MF.jsx)("span", {
+            children: [(0, Es.jsx)("span", {
               className: "BoardChipTooltipHeldAmount",
-              children: sF.toLocaleString()
-            }), ` / ${KF.toLocaleString()}`]
-          }), (0, MF.jsx)("span", {
+              children: as.toLocaleString()
+            }), ` / ${Ps.toLocaleString()}`]
+          }), (0, Es.jsx)("span", {
             className: "BoardChipTooltipMeter",
-            children: (0, MF.jsx)("span", {
+            children: (0, Es.jsx)("span", {
               style: {
-                width: (KF > 0 ? 100 * Math.min(1, sF / KF) : 100) + "%"
+                width: (Ps > 0 ? 100 * Math.min(1, as / Ps) : 100) + "%"
               }
             })
           })]
@@ -288,81 +288,81 @@ export const modules = {
       })
     }
 
-    function TF(FF) {
+    function xs(ss) {
       let {
-        icon: cF,
-        name: IF,
-        selected: KF,
-        locked: sF,
-        className: AF,
-        buttonRef: uF,
-        onSelect: iF,
-        children: bF
-      } = FF;
-      return (0, MF.jsxs)("button", {
-        ref: uF,
+        icon: Ms,
+        name: qs,
+        selected: Ps,
+        locked: as,
+        className: Ys,
+        buttonRef: bs,
+        onSelect: gs,
+        children: vs
+      } = ss;
+      return (0, Es.jsxs)("button", {
+        ref: bs,
         type: "button",
-        className: oF()("BoardTile", AF, {
-          Selected: KF,
-          Locked: sF
+        className: Fs()("BoardTile", Ys, {
+          Selected: Ps,
+          Locked: as
         }),
-        onClick: iF,
-        children: [(0, MF.jsx)("span", {
+        onClick: gs,
+        children: [(0, Es.jsx)("span", {
           className: "BoardTileIcon",
-          children: cF
-        }), (0, MF.jsx)("span", {
+          children: Ms
+        }), (0, Es.jsx)("span", {
           className: "BoardTileName",
-          children: IF
-        }), bF]
+          children: qs
+        }), vs]
       })
     }
 
-    function dF(FF) {
+    function Ls(ss) {
       let {
-        icon: cF,
-        name: IF,
-        children: KF
-      } = FF;
-      return (0, MF.jsxs)("header", {
+        icon: Ms,
+        name: qs,
+        children: Ps
+      } = ss;
+      return (0, Es.jsxs)("header", {
         className: "BoardDetailHeader",
-        children: [(0, MF.jsx)("span", {
+        children: [(0, Es.jsx)("span", {
           className: "BoardDetailIcon",
-          children: cF
-        }), (0, MF.jsxs)("div", {
+          children: Ms
+        }), (0, Es.jsxs)("div", {
           className: "BoardDetailHeading",
-          children: [(0, MF.jsx)("h3", {
-            children: IF
-          }), (0, MF.jsx)("span", {
+          children: [(0, Es.jsx)("h3", {
+            children: qs
+          }), (0, Es.jsx)("span", {
             className: "BoardDetailStatus",
-            children: KF
+            children: Ps
           })]
         })]
       })
     }
 
-    function XF(FF) {
+    function Ts(ss) {
       let {
-        coins: cF,
-        children: IF
-      } = FF;
-      return (0, MF.jsxs)("div", {
+        coins: Ms,
+        children: qs
+      } = ss;
+      return (0, Es.jsxs)("div", {
         className: "BoardWallet",
-        children: [(0, MF.jsx)(aF, {
-          itemName: DF,
-          amount: cF
-        }), IF]
+        children: [(0, Es.jsx)(ns, {
+          itemName: Ss,
+          amount: Ms
+        }), qs]
       })
     }
-    var yF = IF(41556);
-    const lF = "containmentCodexView";
-    class HF extends yF.c {
+    var ls = qs(41592);
+    const As = "containmentCodexView";
+    class fs extends ls.b {
       constructor() {
-        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = FF => {
-          this.selectedId = FF, this.emit()
+        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = ss => {
+          this.selectedId = ss, this.emit()
         }
       }
-      OG(FF) {
-        this.entries = FF.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
+      BX(ss) {
+        this.entries = ss.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
       }
       buildSnapshot() {
         return {
@@ -372,55 +372,55 @@ export const modules = {
         }
       }
     }
-    const OF = {
-        codexAnyDifficulty: `${eF}:codexNeedsAny`,
-        codexNormalOnly: `${eF}:codexNeedsNormal`,
-        codexHardOnly: `${eF}:codexNeedsHard`
+    const Rs = {
+        codexAnyDifficulty: `${cs}:codexNeedsAny`,
+        codexNormalOnly: `${cs}:codexNeedsNormal`,
+        codexHardOnly: `${cs}:codexNeedsHard`
       },
-      UF = {
+      ys = {
         codexContained: "Contained",
         codexEncountered: "Sighted",
         codexUnidentified: "Unknown"
       },
-      hF = {
-        codexContained: `${eF}:codexContainedBadge`,
-        codexEncountered: `${eF}:codexEncounteredBadge`,
-        codexUnidentified: `${eF}:codexUnidentifiedBadge`
+      Cs = {
+        codexContained: `${cs}:codexContainedBadge`,
+        codexEncountered: `${cs}:codexEncounteredBadge`,
+        codexUnidentified: `${cs}:codexUnidentifiedBadge`
       },
-      mF = ["94%", "81%", "88%", "46%", "72%"];
+      es = ["94%", "81%", "88%", "46%", "72%"];
 
-    function nF(FF) {
+    function hs(ss) {
       let {
-        entry: cF
-      } = FF;
+        entry: Ms
+      } = ss;
       const {
-        t: IF
-      } = (0, GF.F)();
-      return (0, MF.jsx)("span", {
-        className: oF()("BoardBadge", UF[cF.codexEntryState]),
-        children: IF(hF[cF.codexEntryState])
+        t: qs
+      } = (0, Xs.H)();
+      return (0, Es.jsx)("span", {
+        className: Fs()("BoardBadge", ys[Ms.codexEntryState]),
+        children: qs(Cs[Ms.codexEntryState])
       })
     }
 
-    function ZF(FF) {
+    function Ns(ss) {
       const {
-        t: cF
-      } = (0, GF.F)();
-      return "codexUnidentified" === FF.codexEntryState ? cF(`${eF}:codexUnidentifiedName`) : FF.codexEntryName
+        t: Ms
+      } = (0, Xs.H)();
+      return "codexUnidentified" === ss.codexEntryState ? Ms(`${cs}:codexUnidentifiedName`) : ss.codexEntryName
     }
 
-    function jF(FF) {
+    function us(ss) {
       let {
-        entry: cF
-      } = FF;
-      return "codexUnidentified" === cF.codexEntryState ? (0, MF.jsx)(CF, {
+        entry: Ms
+      } = ss;
+      return "codexUnidentified" === Ms.codexEntryState ? (0, Es.jsx)(Hs, {
         itemName: "Book"
-      }) : (0, MF.jsxs)("span", {
+      }) : (0, Es.jsxs)("span", {
         className: "CodexPhoto",
-        children: [(0, MF.jsx)(xF, {
-          anomalyId: cF.codexEntryId,
-          caught: "codexContained" === cF.codexEntryState
-        }), (0, MF.jsx)("img", {
+        children: [(0, Es.jsx)(Ks, {
+          anomalyId: Ms.codexEntryId,
+          caught: "codexContained" === Ms.codexEntryState
+        }), (0, Es.jsx)("img", {
           className: "CodexPaperclip",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
           alt: "",
@@ -429,27 +429,27 @@ export const modules = {
       })
     }
 
-    function NF(FF) {
+    function Vs(ss) {
       let {
-        entry: cF,
-        selected: IF,
-        onSelect: KF
-      } = FF;
-      const sF = "codexUnidentified" === cF.codexEntryState;
-      return (0, MF.jsxs)(TF, {
-        icon: (0, MF.jsx)(jF, {
-          entry: cF
+        entry: Ms,
+        selected: qs,
+        onSelect: Ps
+      } = ss;
+      const as = "codexUnidentified" === Ms.codexEntryState;
+      return (0, Es.jsxs)(xs, {
+        icon: (0, Es.jsx)(us, {
+          entry: Ms
         }),
-        name: ZF(cF),
-        selected: IF,
-        locked: sF,
-        className: oF()("CodexFolder", UF[cF.codexEntryState]),
+        name: Ns(Ms),
+        selected: qs,
+        locked: as,
+        className: Fs()("CodexFolder", ys[Ms.codexEntryState]),
         onSelect: () => {
-          KF(cF.codexEntryId)
+          Ps(Ms.codexEntryId)
         },
-        children: [!sF && (0, MF.jsx)(nF, {
-          entry: cF
-        }), sF && (0, MF.jsx)("img", {
+        children: [!as && (0, Es.jsx)(hs, {
+          entry: Ms
+        }), as && (0, Es.jsx)("img", {
           className: "CodexSeal",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
           alt: "",
@@ -458,179 +458,179 @@ export const modules = {
       })
     }
 
-    function wF(FF) {
+    function ws(ss) {
       let {
-        count: cF
-      } = FF;
-      const IF = [];
-      for (let KF = Math.min(cF, 25); KF > 0; KF -= 5) IF.push(Math.min(KF, 5));
-      return (0, MF.jsx)("span", {
+        count: Ms
+      } = ss;
+      const qs = [];
+      for (let Ps = Math.min(Ms, 25); Ps > 0; Ps -= 5) qs.push(Math.min(Ps, 5));
+      return (0, Es.jsx)("span", {
         className: "CodexTallyMarks",
         "aria-hidden": "true",
-        children: IF.map(((FF, cF) => (0, MF.jsx)("span", {
-          className: oF()("CodexTallyGroup", {
-            Gate: 5 === FF
+        children: qs.map(((ss, Ms) => (0, Es.jsx)("span", {
+          className: Fs()("CodexTallyGroup", {
+            Gate: 5 === ss
           }),
           children: Array.from({
-            length: Math.min(FF, 4)
-          }, ((FF, cF) => (0, MF.jsx)("span", {
+            length: Math.min(ss, 4)
+          }, ((ss, Ms) => (0, Es.jsx)("span", {
             className: "CodexTallyMark"
-          }, cF)))
-        }, cF)))
+          }, Ms)))
+        }, Ms)))
       })
     }
 
-    function EF(FF) {
+    function rs(ss) {
       let {
-        contained: cF,
-        total: IF
-      } = FF;
+        contained: Ms,
+        total: qs
+      } = ss;
       const {
-        t: KF
-      } = (0, GF.F)();
-      return (0, MF.jsxs)("div", {
+        t: Ps
+      } = (0, Xs.H)();
+      return (0, Es.jsxs)("div", {
         className: "CodexProgress",
-        children: [KF(`${eF}:codexProgress`, {
-          contained: String(cF),
-          total: String(IF)
-        }), (0, MF.jsx)("span", {
+        children: [Ps(`${cs}:codexProgress`, {
+          contained: String(Ms),
+          total: String(qs)
+        }), (0, Es.jsx)("span", {
           className: "CodexProgressMeter",
-          children: (0, MF.jsx)("span", {
+          children: (0, Es.jsx)("span", {
             style: {
-              width: cF / IF * 100 + "%"
+              width: Ms / qs * 100 + "%"
             }
           })
         })]
       })
     }
 
-    function gF(FF) {
+    function ms(ss) {
       let {
-        entry: cF,
-        fileNumber: IF
-      } = FF;
+        entry: Ms,
+        fileNumber: qs
+      } = ss;
       const {
-        t: KF
-      } = (0, GF.F)(), sF = "codexContained" === cF.codexEntryState;
-      return (0, MF.jsx)("section", {
+        t: Ps
+      } = (0, Xs.H)(), as = "codexContained" === Ms.codexEntryState;
+      return (0, Es.jsx)("section", {
         className: "BoardDetail",
-        children: (0, MF.jsxs)("article", {
-          className: oF()("CodexDossier", UF[cF.codexEntryState]),
-          children: [(0, MF.jsx)("span", {
+        children: (0, Es.jsxs)("article", {
+          className: Fs()("CodexDossier", ys[Ms.codexEntryState]),
+          children: [(0, Es.jsx)("span", {
             className: "CodexFileNumber",
-            children: KF(`${eF}:codexFileNumber`, {
-              number: String(IF).padStart(3, "0")
+            children: Ps(`${cs}:codexFileNumber`, {
+              number: String(qs).padStart(3, "0")
             })
-          }), (0, MF.jsx)(dF, {
-            icon: (0, MF.jsx)(jF, {
-              entry: cF
+          }), (0, Es.jsx)(Ls, {
+            icon: (0, Es.jsx)(us, {
+              entry: Ms
             }),
-            name: ZF(cF),
-            children: (0, MF.jsx)(nF, {
-              entry: cF
+            name: Ns(Ms),
+            children: (0, Es.jsx)(hs, {
+              entry: Ms
             })
-          }), sF && (0, MF.jsxs)(MF.Fragment, {
-            children: [(0, MF.jsx)("p", {
+          }), as && (0, Es.jsxs)(Es.Fragment, {
+            children: [(0, Es.jsx)("p", {
               className: "BoardDescription",
-              children: cF.codexEntryLore
-            }), (0, MF.jsxs)("p", {
+              children: Ms.codexEntryLore
+            }), (0, Es.jsxs)("p", {
               className: "CodexTally",
-              children: [KF(`${eF}:codexContainments`, {
-                count: String(cF.codexEntryContainedCount)
-              }), (0, MF.jsx)(wF, {
-                count: cF.codexEntryContainedCount
+              children: [Ps(`${cs}:codexContainments`, {
+                count: String(Ms.codexEntryContainedCount)
+              }), (0, Es.jsx)(ws, {
+                count: Ms.codexEntryContainedCount
               })]
-            }), (0, MF.jsx)("span", {
+            }), (0, Es.jsx)("span", {
               className: "CodexClosedStamp",
               "aria-hidden": "true",
-              children: KF(`${eF}:codexContainedBadge`)
+              children: Ps(`${cs}:codexContainedBadge`)
             })]
-          }), !sF && (0, MF.jsxs)(MF.Fragment, {
-            children: [(0, MF.jsxs)("div", {
+          }), !as && (0, Es.jsxs)(Es.Fragment, {
+            children: [(0, Es.jsxs)("div", {
               className: "CodexRedaction",
-              children: [mF.map((FF => (0, MF.jsx)("span", {
+              children: [es.map((ss => (0, Es.jsx)("span", {
                 className: "CodexRedactedLine",
                 style: {
-                  width: FF
+                  width: ss
                 }
-              }, FF))), (0, MF.jsx)("p", {
+              }, ss))), (0, Es.jsx)("p", {
                 className: "CodexRedacted",
-                children: KF(`${eF}:codexRedacted`)
+                children: Ps(`${cs}:codexRedacted`)
               })]
-            }), "" !== cF.codexEntryHint && (0, MF.jsxs)("aside", {
+            }), "" !== Ms.codexEntryHint && (0, Es.jsxs)("aside", {
               className: "CodexNote",
-              children: [(0, MF.jsx)("h4", {
-                children: KF(`${eF}:codexHintLabel`)
-              }), (0, MF.jsx)("p", {
-                children: cF.codexEntryHint
+              children: [(0, Es.jsx)("h4", {
+                children: Ps(`${cs}:codexHintLabel`)
+              }), (0, Es.jsx)("p", {
+                children: Ms.codexEntryHint
               })]
-            }), (0, MF.jsx)("p", {
+            }), (0, Es.jsx)("p", {
               className: "CodexClearance",
-              children: KF(OF[cF.codexEntryDifficulty])
+              children: Ps(Rs[Ms.codexEntryDifficulty])
             })]
           })]
         })
       })
     }
 
-    function WF(FF) {
+    function sM(ss) {
       let {
-        controller: cF
-      } = FF;
-      const IF = (0, rF.g)(lF, cF.getSnapshot()),
+        controller: Ms
+      } = ss;
+      const qs = (0, zs.i)(As, Ms.getSnapshot()),
         {
-          t: KF
-        } = (0, GF.F)();
-      if (0 === IF.entries.length) return null;
-      const sF = IF.entries.find((FF => FF.codexEntryId === IF.selectedId)),
-        AF = IF.entries.filter((FF => "codexContained" === FF.codexEntryState)).length,
-        uF = IF.entries.map((FF => FF.codexEntryId)).sort().indexOf(sF.codexEntryId) + 1;
-      return (0, MF.jsxs)(LF, {
-        open: IF.open,
-        onDismiss: cF.dismiss,
-        title: KF(`${eF}:codexTitle`),
+          t: Ps
+        } = (0, Xs.H)();
+      if (0 === qs.entries.length) return null;
+      const as = qs.entries.find((ss => ss.codexEntryId === qs.selectedId)),
+        Ys = qs.entries.filter((ss => "codexContained" === ss.codexEntryState)).length,
+        bs = qs.entries.map((ss => ss.codexEntryId)).sort().indexOf(as.codexEntryId) + 1;
+      return (0, Es.jsxs)(ps, {
+        open: qs.open,
+        onDismiss: Ms.dismiss,
+        title: Ps(`${cs}:codexTitle`),
         className: "ContainmentCodexPanel",
-        headerExtra: (0, MF.jsx)(EF, {
-          contained: AF,
-          total: IF.entries.length
+        headerExtra: (0, Es.jsx)(rs, {
+          contained: Ys,
+          total: qs.entries.length
         }),
-        children: [(0, MF.jsx)("div", {
+        children: [(0, Es.jsx)("div", {
           className: "BoardTiles",
-          children: IF.entries.map((FF => (0, MF.jsx)(NF, {
-            entry: FF,
-            selected: FF === sF,
-            onSelect: cF.select
-          }, FF.codexEntryId)))
-        }), (0, MF.jsx)(gF, {
-          entry: sF,
-          fileNumber: uF
+          children: qs.entries.map((ss => (0, Es.jsx)(Vs, {
+            entry: ss,
+            selected: ss === as,
+            onSelect: Ms.select
+          }, ss.codexEntryId)))
+        }), (0, Es.jsx)(ms, {
+          entry: as,
+          fileNumber: bs
         })]
       })
     }
-    var vF = IF(450),
-      Fc = IF(36503);
-    class cc extends yF.c {
-      constructor(FF, cF, IF, KF, sF, AF) {
-        super(FF, cF, IF), this.requests = KF, this.toRequest = sF, this.predict = AF, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = FF => {
-          this.selectedId = FF, this.emit()
-        }, this.act = (FF, cF) => {
-          if (!this.open || null === this.board || !this.requests.send(this.toRequest(FF, cF), this.rollBack)) return;
-          const IF = this.predict(this.board, FF, cF);
-          null !== IF && (this.board = IF.board, this.notice = IF.notice, this.emit())
+    var MM = qs(450),
+      qM = qs(36476);
+    class PM extends ls.b {
+      constructor(ss, Ms, qs, Ps, as, Ys) {
+        super(ss, Ms, qs), this.requests = Ps, this.toRequest = as, this.predict = Ys, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = ss => {
+          this.selectedId = ss, this.emit()
+        }, this.act = (ss, Ms) => {
+          if (!this.open || null === this.board || !this.requests.send(this.toRequest(ss, Ms), this.rollBack)) return;
+          const qs = this.predict(this.board, ss, Ms);
+          null !== qs && (this.board = qs.board, this.notice = qs.notice, this.emit())
         }, this.rollBack = () => {
           this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
-        }, this.unsubscribeRequests = KF.subscribe((() => {
+        }, this.unsubscribeRequests = Ps.subscribe((() => {
           this.emit()
         }))
       }
-      OG(FF) {
-        const cF = this.messageOpens(FF);
-        if (cF && this.open) return this.board === this.confirmed && (this.board = FF), this.confirmed = FF, void this.emit();
-        this.board = FF, this.confirmed = FF;
-        const IF = this.requests.settle();
-        if (cF) return this.notice = null, this.selectedId = this.openingSelection(FF), void this.show();
-        const KF = this.messageNotice(FF);
-        (null !== KF || IF) && (this.notice = KF), this.emit()
+      BX(ss) {
+        const Ms = this.messageOpens(ss);
+        if (Ms && this.open) return this.board === this.confirmed && (this.board = ss), this.confirmed = ss, void this.emit();
+        this.board = ss, this.confirmed = ss;
+        const qs = this.requests.settle();
+        if (Ms) return this.notice = null, this.selectedId = this.openingSelection(ss), void this.show();
+        const Ps = this.messageNotice(ss);
+        (null !== Ps || qs) && (this.notice = Ps), this.emit()
       }
       dispose() {
         this.unsubscribeRequests(), super.dispose()
@@ -640,159 +640,159 @@ export const modules = {
       }
     }
 
-    function Ic(FF, cF) {
-      return FF.loadoutCoins >= cF.loadoutCostCoins && cF.loadoutCostParts.every((cF => function(FF, cF) {
-        return Kc(FF, cF).loadoutHeldPartAmount
-      }(FF, cF.loadoutPartCurrency) >= cF.loadoutPartAmount))
+    function aM(ss, Ms) {
+      return ss.loadoutCoins >= Ms.loadoutCostCoins && Ms.loadoutCostParts.every((Ms => function(ss, Ms) {
+        return YM(ss, Ms).loadoutHeldPartAmount
+      }(ss, Ms.loadoutPartCurrency) >= Ms.loadoutPartAmount))
     }
 
-    function Kc(FF, cF) {
-      return FF.loadoutHeldParts.find((FF => FF.loadoutHeldPartCurrency === cF))
+    function YM(ss, Ms) {
+      return ss.loadoutHeldParts.find((ss => ss.loadoutHeldPartCurrency === Ms))
     }
 
-    function sc(FF, cF) {
-      return FF.loadoutSlots.find((FF => FF.loadoutSlotKind === cF))
+    function bM(ss, Ms) {
+      return ss.loadoutSlots.find((ss => ss.loadoutSlotKind === Ms))
     }
 
-    function Ac(FF) {
-      return FF.loadoutPerks.filter((FF => FF.loadoutPerkEquipped)).length >= FF.loadoutMaxPerks
+    function gM(ss) {
+      return ss.loadoutPerks.filter((ss => ss.loadoutPerkEquipped)).length >= ss.loadoutMaxPerks
     }
 
-    function uc(FF, cF, IF) {
-      for (const sF of FF.loadoutSlots) {
-        const KF = sF.loadoutSlotOptions.find((FF => FF.loadoutOptionId === IF));
-        if (KF) return "loadoutArmour" === sF.loadoutSlotKind ? bc(FF, sF, KF, cF) : ic(FF, sF, KF, cF)
+    function vM(ss, Ms, qs) {
+      for (const as of ss.loadoutSlots) {
+        const Ps = as.loadoutSlotOptions.find((ss => ss.loadoutOptionId === qs));
+        if (Ps) return "loadoutArmour" === as.loadoutSlotKind ? zM(ss, as, Ps, Ms) : FM(ss, as, Ps, Ms)
       }
-      const KF = FF.loadoutPerks.find((FF => FF.loadoutPerkId === IF));
-      return KF ? function(FF, cF, IF) {
-        const KF = cF.loadoutPerkOwned,
-          sF = cF.loadoutPerkEquipped,
-          AF = cF.loadoutPerkName,
-          uF = Ac(FF);
-        if ("loadoutUnlock" === IF) {
-          if (KF || !Ic(FF, cF.loadoutPerkCost)) return null;
-          const IF = {
-            ...cF,
+      const Ps = ss.loadoutPerks.find((ss => ss.loadoutPerkId === qs));
+      return Ps ? function(ss, Ms, qs) {
+        const Ps = Ms.loadoutPerkOwned,
+          as = Ms.loadoutPerkEquipped,
+          Ys = Ms.loadoutPerkName,
+          bs = gM(ss);
+        if ("loadoutUnlock" === qs) {
+          if (Ps || !aM(ss, Ms.loadoutPerkCost)) return null;
+          const qs = {
+            ...Ms,
             loadoutPerkOwned: !0,
-            loadoutPerkEquipped: !uF
+            loadoutPerkEquipped: !bs
           };
           return {
-            board: rc(Gc(FF, cF.loadoutPerkCost), IF),
-            notice: kc(uF ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", AF)
+            board: dM(oM(ss, Ms.loadoutPerkCost), qs),
+            notice: BM(bs ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", Ys)
           }
         }
-        if ("loadoutUpgrade" === IF || !KF || "loadoutEquip" === IF === sF || !sF && uF) return null;
+        if ("loadoutUpgrade" === qs || !Ps || "loadoutEquip" === qs === as || !as && bs) return null;
         return {
-          board: rc(FF, {
-            ...cF,
-            loadoutPerkEquipped: !sF
+          board: dM(ss, {
+            ...Ms,
+            loadoutPerkEquipped: !as
           }),
-          notice: kc(sF ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", AF)
+          notice: BM(as ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", Ys)
         }
-      }(FF, KF, cF) : null
+      }(ss, Ps, Ms) : null
     }
 
-    function ic(FF, cF, IF, KF) {
-      const sF = IF.loadoutOptionOwnedTier,
-        AF = IF.loadoutOptionName;
-      if ("loadoutEquip" === KF) return 0 === sF ? null : {
-        board: oc(FF, cF, IF.loadoutOptionId, null),
-        notice: kc("loadoutNoticeEquipped", AF)
+    function FM(ss, Ms, qs, Ps) {
+      const as = qs.loadoutOptionOwnedTier,
+        Ys = qs.loadoutOptionName;
+      if ("loadoutEquip" === Ps) return 0 === as ? null : {
+        board: XM(ss, Ms, qs.loadoutOptionId, null),
+        notice: BM("loadoutNoticeEquipped", Ys)
       };
-      const uF = "loadoutUnlock" === KF;
-      if (uF && 0 !== sF || "loadoutUpgrade" === KF && (0 === sF || sF >= IF.loadoutOptionTiers.length) || "loadoutUnequip" === KF) return null;
-      const iF = IF.loadoutOptionTiers[sF].loadoutTierCost;
-      if (!Ic(FF, iF)) return null;
-      const bF = {
-          ...IF,
-          loadoutOptionOwnedTier: sF + 1
+      const bs = "loadoutUnlock" === Ps;
+      if (bs && 0 !== as || "loadoutUpgrade" === Ps && (0 === as || as >= qs.loadoutOptionTiers.length) || "loadoutUnequip" === Ps) return null;
+      const gs = qs.loadoutOptionTiers[as].loadoutTierCost;
+      if (!aM(ss, gs)) return null;
+      const vs = {
+          ...qs,
+          loadoutOptionOwnedTier: as + 1
         },
-        oF = uF ? IF.loadoutOptionId : cF.loadoutSlotEquippedId;
+        Fs = bs ? qs.loadoutOptionId : Ms.loadoutSlotEquippedId;
       return {
-        board: oc(Gc(FF, iF), cF, oF, bF),
-        notice: uF ? kc("loadoutNoticeUnlocked", AF) : kc("loadoutNoticeUpgraded", AF, sF + 1)
+        board: XM(oM(ss, gs), Ms, Fs, vs),
+        notice: bs ? BM("loadoutNoticeUnlocked", Ys) : BM("loadoutNoticeUpgraded", Ys, as + 1)
       }
     }
 
-    function bc(FF, cF, IF, KF) {
-      const sF = IF.loadoutOptionOwnedTier > 0,
-        AF = IF.loadoutOptionName;
-      if ("loadoutEquip" === KF && sF) return {
-        board: oc(FF, cF, IF.loadoutOptionId, null),
-        notice: kc("loadoutNoticeEquipped", AF)
+    function zM(ss, Ms, qs, Ps) {
+      const as = qs.loadoutOptionOwnedTier > 0,
+        Ys = qs.loadoutOptionName;
+      if ("loadoutEquip" === Ps && as) return {
+        board: XM(ss, Ms, qs.loadoutOptionId, null),
+        notice: BM("loadoutNoticeEquipped", Ys)
       };
-      const uF = IF.loadoutOptionTiers[0].loadoutTierCost;
-      return "loadoutUnlock" !== KF || sF || !Ic(FF, uF) ? null : {
-        board: oc(Gc(FF, uF), cF, IF.loadoutOptionId, {
-          ...IF,
+      const bs = qs.loadoutOptionTiers[0].loadoutTierCost;
+      return "loadoutUnlock" !== Ps || as || !aM(ss, bs) ? null : {
+        board: XM(oM(ss, bs), Ms, qs.loadoutOptionId, {
+          ...qs,
           loadoutOptionOwnedTier: 1
         }),
-        notice: kc("loadoutNoticeUnlocked", AF)
+        notice: BM("loadoutNoticeUnlocked", Ys)
       }
     }
 
-    function oc(FF, cF, IF, KF) {
-      const sF = {
-        ...cF,
-        loadoutSlotEquippedId: IF,
-        loadoutSlotOptions: cF.loadoutSlotOptions.map((FF => null !== KF && FF.loadoutOptionId === KF.loadoutOptionId ? KF : FF))
+    function XM(ss, Ms, qs, Ps) {
+      const as = {
+        ...Ms,
+        loadoutSlotEquippedId: qs,
+        loadoutSlotOptions: Ms.loadoutSlotOptions.map((ss => null !== Ps && ss.loadoutOptionId === Ps.loadoutOptionId ? Ps : ss))
       };
       return {
-        ...FF,
-        loadoutSlots: FF.loadoutSlots.map((FF => FF === cF ? sF : FF))
+        ...ss,
+        loadoutSlots: ss.loadoutSlots.map((ss => ss === Ms ? as : ss))
       }
     }
 
-    function rc(FF, cF) {
+    function dM(ss, Ms) {
       return {
-        ...FF,
-        loadoutPerks: FF.loadoutPerks.map((FF => FF.loadoutPerkId === cF.loadoutPerkId ? cF : FF))
+        ...ss,
+        loadoutPerks: ss.loadoutPerks.map((ss => ss.loadoutPerkId === Ms.loadoutPerkId ? Ms : ss))
       }
     }
 
-    function Gc(FF, cF) {
+    function oM(ss, Ms) {
       return {
-        ...FF,
-        loadoutCoins: FF.loadoutCoins - cF.loadoutCostCoins,
-        loadoutHeldParts: FF.loadoutHeldParts.map((FF => {
-          const IF = cF.loadoutCostParts.find((cF => cF.loadoutPartCurrency === FF.loadoutHeldPartCurrency));
-          return IF ? {
-            ...FF,
-            loadoutHeldPartAmount: FF.loadoutHeldPartAmount - IF.loadoutPartAmount
-          } : FF
+        ...ss,
+        loadoutCoins: ss.loadoutCoins - Ms.loadoutCostCoins,
+        loadoutHeldParts: ss.loadoutHeldParts.map((ss => {
+          const qs = Ms.loadoutCostParts.find((Ms => Ms.loadoutPartCurrency === ss.loadoutHeldPartCurrency));
+          return qs ? {
+            ...ss,
+            loadoutHeldPartAmount: ss.loadoutHeldPartAmount - qs.loadoutPartAmount
+          } : ss
         }))
       }
     }
 
-    function kc(FF, cF) {
+    function BM(ss, Ms) {
       return {
-        loadoutNoticeKey: FF,
+        loadoutNoticeKey: ss,
         loadoutNoticeRefused: !1,
-        loadoutNoticeName: cF,
+        loadoutNoticeName: Ms,
         loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
       }
     }
-    const Qc = "containmentLoadoutView";
-    class Yc extends cc {
-      constructor(FF, cF, IF, KF) {
-        super(FF, cF, IF, KF, ((FF, cF) => ({
+    const OM = "containmentLoadoutView";
+    class JM extends PM {
+      constructor(ss, Ms, qs, Ps) {
+        super(ss, Ms, qs, Ps, ((ss, Ms) => ({
           messageType: "containmentLoadoutAction",
           data: {
-            loadoutAction: FF,
-            loadoutOptionId: cF
+            loadoutAction: ss,
+            loadoutOptionId: Ms
           }
-        })), uc), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = FF => {
-          this.slot = FF, this.selectedId = zc(this.board, FF), this.emit()
+        })), vM), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = ss => {
+          this.slot = ss, this.selectedId = iM(this.board, ss), this.emit()
         }
       }
-      messageOpens(FF) {
-        return FF.loadoutMessageOpens
+      messageOpens(ss) {
+        return ss.loadoutMessageOpens
       }
-      messageNotice(FF) {
-        return FF.loadoutNotice
+      messageNotice(ss) {
+        return ss.loadoutNotice
       }
-      openingSelection(FF) {
-        return zc(FF, this.slot)
+      openingSelection(ss) {
+        return iM(ss, this.slot)
       }
       buildSnapshot() {
         return {
@@ -806,754 +806,754 @@ export const modules = {
       }
     }
 
-    function zc(FF, cF) {
-      if ("loadoutPerks" === cF) {
-        var IF;
-        const cF = FF.loadoutPerks;
-        return (null !== (IF = cF.find((FF => FF.loadoutPerkEquipped))) && void 0 !== IF ? IF : cF[0]).loadoutPerkId
+    function iM(ss, Ms) {
+      if ("loadoutPerks" === Ms) {
+        var qs;
+        const Ms = ss.loadoutPerks;
+        return (null !== (qs = Ms.find((ss => ss.loadoutPerkEquipped))) && void 0 !== qs ? qs : Ms[0]).loadoutPerkId
       }
-      return sc(FF, cF).loadoutSlotEquippedId
+      return bM(ss, Ms).loadoutSlotEquippedId
     }
-    const Bc = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
-    var Jc = IF(39891),
-      Sc = IF(1473);
-    const Vc = {
-        loadoutPrimary: `${eF}:loadoutSlotPrimary`,
-        loadoutSecondary: `${eF}:loadoutSlotSecondary`,
-        loadoutOffensive: `${eF}:loadoutSlotOffensive`,
-        loadoutSelfHelp: `${eF}:loadoutSlotSelfHelp`,
-        loadoutArmour: `${eF}:loadoutSlotArmour`,
-        loadoutPerks: `${eF}:loadoutSlotPerks`
+    const DM = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
+    var tM = qs(39869),
+      GM = qs(1534);
+    const ZM = {
+        loadoutPrimary: `${cs}:loadoutSlotPrimary`,
+        loadoutSecondary: `${cs}:loadoutSlotSecondary`,
+        loadoutOffensive: `${cs}:loadoutSlotOffensive`,
+        loadoutSelfHelp: `${cs}:loadoutSlotSelfHelp`,
+        loadoutArmour: `${cs}:loadoutSlotArmour`,
+        loadoutPerks: `${cs}:loadoutSlotPerks`
       },
-      tc = {
+      UM = {
         section: "right",
-        qQ: "bottom",
+        Jo: "bottom",
         act: "top"
       },
-      Rc = (0, KF.createContext)({
+      QM = (0, Ps.createContext)({
         step: null,
         targetRef: () => {}
       });
 
-    function pc() {
+    function WM() {
       const {
-        step: FF,
-        targetRef: cF
-      } = (0, KF.useContext)(Rc);
-      return (IF, KF) => (null === FF || void 0 === FF ? void 0 : FF.kind) === IF && FF.id === KF ? cF : void 0
+        step: ss,
+        targetRef: Ms
+      } = (0, Ps.useContext)(QM);
+      return (qs, Ps) => (null === ss || void 0 === ss ? void 0 : ss.kind) === qs && ss.id === Ps ? Ms : void 0
     }
 
-    function fc(FF, cF) {
-      const IF = cF.loadoutTargetId;
-      if ("loadoutPerks" === cF.loadoutTargetSection) {
-        const cF = FF.loadoutPerks.find((FF => FF.loadoutPerkId === IF));
+    function EM(ss, Ms) {
+      const qs = Ms.loadoutTargetId;
+      if ("loadoutPerks" === Ms.loadoutTargetSection) {
+        const Ms = ss.loadoutPerks.find((ss => ss.loadoutPerkId === qs));
         return {
-          name: cF.loadoutPerkName,
-          owned: cF.loadoutPerkOwned,
-          equipped: cF.loadoutPerkEquipped
+          name: Ms.loadoutPerkName,
+          owned: Ms.loadoutPerkOwned,
+          equipped: Ms.loadoutPerkEquipped
         }
       }
-      const KF = sc(FF, cF.loadoutTargetSection),
-        sF = KF.loadoutSlotOptions.find((FF => FF.loadoutOptionId === IF));
+      const Ps = bM(ss, Ms.loadoutTargetSection),
+        as = Ps.loadoutSlotOptions.find((ss => ss.loadoutOptionId === qs));
       return {
-        name: sF.loadoutOptionName,
-        owned: sF.loadoutOptionOwnedTier > 0,
-        equipped: KF.loadoutSlotEquippedId === IF
+        name: as.loadoutOptionName,
+        owned: as.loadoutOptionOwnedTier > 0,
+        equipped: Ps.loadoutSlotEquippedId === qs
       }
     }
 
-    function Mc(FF, cF, IF, KF) {
-      const [sF, AF] = FF(`${eF}:${cF}`, {
-        [IF]: "\x01"
+    function cM(ss, Ms, qs, Ps) {
+      const [as, Ys] = ss(`${cs}:${Ms}`, {
+        [qs]: "\x01"
       }).split("\x01");
-      return (0, MF.jsxs)(MF.Fragment, {
-        children: [sF, (0, MF.jsx)("span", {
+      return (0, Es.jsxs)(Es.Fragment, {
+        children: [as, (0, Es.jsx)("span", {
           className: "LoadoutWalkthroughName",
-          children: KF
-        }), AF]
+          children: Ps
+        }), Ys]
       })
     }
 
-    function ec(FF) {
+    function SM(ss) {
       let {
-        view: cF,
-        onDismiss: IF,
-        children: sF
-      } = FF;
+        view: Ms,
+        onDismiss: qs,
+        children: as
+      } = ss;
       const {
-        t: AF
-      } = (0, GF.F)(), uF = cF.loadout, iF = cF.open ? uF.loadoutWalkthrough.map((FF => ({
-        target: FF,
-        info: fc(uF, FF)
-      }))).find((FF => {
+        t: Ys
+      } = (0, Xs.H)(), bs = Ms.loadout, gs = Ms.open ? bs.loadoutWalkthrough.map((ss => ({
+        target: ss,
+        info: EM(bs, ss)
+      }))).find((ss => {
         let {
-          info: cF
-        } = FF;
-        return !cF.equipped
+          info: Ms
+        } = ss;
+        return !Ms.equipped
       })) : void 0;
-      let bF = null,
-        oF = null;
-      if (void 0 !== iF) {
+      let vs = null,
+        Fs = null;
+      if (void 0 !== gs) {
         const {
-          target: FF,
-          info: IF
-        } = iF;
-        cF.slot !== FF.loadoutTargetSection ? (bF = {
+          target: ss,
+          info: qs
+        } = gs;
+        Ms.slot !== ss.loadoutTargetSection ? (vs = {
           kind: "section",
-          id: FF.loadoutTargetSection
-        }, oF = Mc(AF, "loadoutWalkthroughSection", "section", AF(Vc[FF.loadoutTargetSection]))) : cF.selectedId !== FF.loadoutTargetId ? (bF = {
-          kind: "qQ",
-          id: FF.loadoutTargetId
-        }, oF = Mc(AF, "loadoutWalkthroughPick", "name", IF.name)) : (bF = {
+          id: ss.loadoutTargetSection
+        }, Fs = cM(Ys, "loadoutWalkthroughSection", "section", Ys(ZM[ss.loadoutTargetSection]))) : Ms.selectedId !== ss.loadoutTargetId ? (vs = {
+          kind: "Jo",
+          id: ss.loadoutTargetId
+        }, Fs = cM(Ys, "loadoutWalkthroughPick", "name", qs.name)) : (vs = {
           kind: "act",
-          id: FF.loadoutTargetId
-        }, oF = Mc(AF, IF.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", IF.name))
+          id: ss.loadoutTargetId
+        }, Fs = cM(Ys, qs.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", qs.name))
       }
-      const rF = null === bF ? null : function(FF) {
-          return `${FF.kind}:${FF.id}`
-        }(bF),
-        [kF, QF] = (0, KF.useState)(null),
-        YF = (0, KF.useCallback)((FF => {
-          QF((cF => null !== FF ? {
-            key: rF,
-            node: FF
-          } : (null === cF || void 0 === cF ? void 0 : cF.key) === rF ? null : cF))
-        }), [rF]),
-        zF = null !== rF && (null === kF || void 0 === kF ? void 0 : kF.key) === rF ? kF.node : null;
-      return (0, MF.jsxs)(Rc.Provider, {
+      const zs = null === vs ? null : function(ss) {
+          return `${ss.kind}:${ss.id}`
+        }(vs),
+        [ds, os] = (0, Ps.useState)(null),
+        Bs = (0, Ps.useCallback)((ss => {
+          os((Ms => null !== ss ? {
+            key: zs,
+            node: ss
+          } : (null === Ms || void 0 === Ms ? void 0 : Ms.key) === zs ? null : Ms))
+        }), [zs]),
+        Os = null !== zs && (null === ds || void 0 === ds ? void 0 : ds.key) === zs ? ds.node : null;
+      return (0, Es.jsxs)(QM.Provider, {
         value: {
-          step: bF,
-          targetRef: YF
+          step: vs,
+          targetRef: Bs
         },
-        children: [sF, null !== bF && null !== zF && (0, MF.jsx)(Dc, {
-          target: zF,
-          placement: tc[bF.kind],
-          onDismiss: IF,
-          children: oF
-        }, rF)]
+        children: [as, null !== vs && null !== Os && (0, Es.jsx)(pM, {
+          target: Os,
+          placement: UM[vs.kind],
+          onDismiss: qs,
+          children: Fs
+        }, zs)]
       })
     }
 
-    function Dc(FF) {
+    function pM(ss) {
       let {
-        target: cF,
-        placement: IF,
-        onDismiss: sF,
-        children: AF
-      } = FF;
+        target: Ms,
+        placement: qs,
+        onDismiss: as,
+        children: Ys
+      } = ss;
       const {
-        t: uF
-      } = (0, GF.F)(), iF = (0, KF.useRef)(cF);
-      return iF.current = cF, (0, Sc.u)("popup", iF, sF), (0, MF.jsxs)(Jc.e, {
-        target: cF,
-        placement: IF,
+        t: bs
+      } = (0, Xs.H)(), gs = (0, Ps.useRef)(Ms);
+      return gs.current = Ms, (0, GM.r)("popup", gs, as), (0, Es.jsxs)(tM.f, {
+        target: Ms,
+        placement: qs,
         className: "LoadoutWalkthroughStep",
         spotlightMargin: 10,
-        children: [(0, MF.jsxs)("div", {
+        children: [(0, Es.jsxs)("div", {
           className: "LoadoutWalkthroughHeader",
-          children: [(0, MF.jsx)("img", {
+          children: [(0, Es.jsx)("img", {
             className: "LoadoutWalkthroughPortrait",
-            src: Bc,
+            src: DM,
             alt: "",
             draggable: !1
-          }), (0, MF.jsx)("span", {
+          }), (0, Es.jsx)("span", {
             className: "LoadoutWalkthroughSpeaker",
-            children: uF(`${eF}:operatorName`)
-          }), (0, MF.jsx)(YF.j, {
-            onClick: sF,
-            ariaLabel: uF(`${eF}:loadoutWalkthroughClose`),
+            children: bs(`${cs}:operatorName`)
+          }), (0, Es.jsx)(Bs.f, {
+            onClick: as,
+            ariaLabel: bs(`${cs}:loadoutWalkthroughClose`),
             padIgnore: !0
           })]
-        }), (0, MF.jsx)("p", {
+        }), (0, Es.jsx)("p", {
           className: "LoadoutWalkthroughText",
-          children: AF
+          children: Ys
         })]
       })
     }
-    const Lc = new Set(["loadoutStatReload", "loadoutStatResupply"]);
+    const HM = new Set(["loadoutStatReload", "loadoutStatResupply"]);
 
-    function Cc(FF) {
+    function KM(ss) {
       let {
-        cost: cF,
-        loadout: IF
-      } = FF;
+        cost: Ms,
+        loadout: qs
+      } = ss;
       const {
-        t: KF
-      } = (0, GF.F)();
-      return cF.loadoutCostCoins <= 0 && 0 === cF.loadoutCostParts.length ? (0, MF.jsx)("span", {
+        t: Ps
+      } = (0, Xs.H)();
+      return Ms.loadoutCostCoins <= 0 && 0 === Ms.loadoutCostParts.length ? (0, Es.jsx)("span", {
         className: "LoadoutCost",
-        children: KF(`${eF}:loadoutFree`)
-      }) : (0, MF.jsxs)("span", {
+        children: Ps(`${cs}:loadoutFree`)
+      }) : (0, Es.jsxs)("span", {
         className: "LoadoutCost",
-        children: [cF.loadoutCostCoins > 0 && (0, MF.jsx)(aF, {
-          itemName: DF,
-          amount: cF.loadoutCostCoins,
-          nu: IF.loadoutCoins
-        }), cF.loadoutCostParts.map((FF => {
-          const cF = Kc(IF, FF.loadoutPartCurrency);
-          return (0, MF.jsx)(aF, {
-            itemName: cF.loadoutHeldPartItem,
-            amount: FF.loadoutPartAmount,
-            nu: cF.loadoutHeldPartAmount
-          }, FF.loadoutPartCurrency)
+        children: [Ms.loadoutCostCoins > 0 && (0, Es.jsx)(ns, {
+          itemName: Ss,
+          amount: Ms.loadoutCostCoins,
+          fb: qs.loadoutCoins
+        }), Ms.loadoutCostParts.map((ss => {
+          const Ms = YM(qs, ss.loadoutPartCurrency);
+          return (0, Es.jsx)(ns, {
+            itemName: Ms.loadoutHeldPartItem,
+            amount: ss.loadoutPartAmount,
+            fb: Ms.loadoutHeldPartAmount
+          }, ss.loadoutPartCurrency)
         }))]
       })
     }
-    const xc = {
-      loadoutStatFireRate: `${eF}:loadoutUnitPerMinute`,
-      loadoutStatReload: `${eF}:loadoutUnitSeconds`,
-      loadoutStatResupply: `${eF}:loadoutUnitSeconds`
+    const nM = {
+      loadoutStatFireRate: `${cs}:loadoutUnitPerMinute`,
+      loadoutStatReload: `${cs}:loadoutUnitSeconds`,
+      loadoutStatResupply: `${cs}:loadoutUnitSeconds`
     };
 
-    function ac(FF) {
-      return "loadoutStatPotency" === FF.loadoutStatKind ? (0, vF.R)(FF.loadoutStatValue) : String(FF.loadoutStatValue)
+    function IM(ss) {
+      return "loadoutStatPotency" === ss.loadoutStatKind ? (0, MM.R)(ss.loadoutStatValue) : String(ss.loadoutStatValue)
     }
 
-    function qc(FF) {
-      var cF;
+    function kM(ss) {
+      var Ms;
       let {
-        option: IF
-      } = FF;
+        option: qs
+      } = ss;
       const {
-        t: KF
-      } = (0, GF.F)(), sF = IF.loadoutOptionTiers, AF = null === (cF = sF[0]) || void 0 === cF ? void 0 : cF.loadoutTierStats.map((FF => FF.loadoutStatKind));
-      if (!AF || 0 === AF.length) return null;
-      const uF = IF.loadoutOptionOwnedTier,
-        iF = (FF, cF) => {
-          var IF;
-          return null === (IF = sF[FF]) || void 0 === IF ? void 0 : IF.loadoutTierStats.find((FF => FF.loadoutStatKind === cF))
+        t: Ps
+      } = (0, Xs.H)(), as = qs.loadoutOptionTiers, Ys = null === (Ms = as[0]) || void 0 === Ms ? void 0 : Ms.loadoutTierStats.map((ss => ss.loadoutStatKind));
+      if (!Ys || 0 === Ys.length) return null;
+      const bs = qs.loadoutOptionOwnedTier,
+        gs = (ss, Ms) => {
+          var qs;
+          return null === (qs = as[ss]) || void 0 === qs ? void 0 : qs.loadoutTierStats.find((ss => ss.loadoutStatKind === Ms))
         };
-      return (0, MF.jsxs)("table", {
+      return (0, Es.jsxs)("table", {
         className: "LoadoutTierTable",
-        children: [(0, MF.jsx)("thead", {
-          children: (0, MF.jsxs)("tr", {
-            children: [(0, MF.jsx)("th", {}), sF.map(((FF, cF) => (0, MF.jsx)("th", {
-              className: oF()({
-                Current: cF + 1 === uF,
-                Next: cF === uF
+        children: [(0, Es.jsx)("thead", {
+          children: (0, Es.jsxs)("tr", {
+            children: [(0, Es.jsx)("th", {}), as.map(((ss, Ms) => (0, Es.jsx)("th", {
+              className: Fs()({
+                Current: Ms + 1 === bs,
+                Next: Ms === bs
               }),
-              children: KF(`${eF}:loadoutTier`, {
-                tier: (0, vF.R)(cF + 1)
+              children: Ps(`${cs}:loadoutTier`, {
+                tier: (0, MM.R)(Ms + 1)
               })
-            }, cF)))]
+            }, Ms)))]
           })
-        }), (0, MF.jsx)("tbody", {
-          children: AF.map((FF => {
-            const cF = xc[FF];
-            return (0, MF.jsxs)("tr", {
-              children: [(0, MF.jsxs)("th", {
+        }), (0, Es.jsx)("tbody", {
+          children: Ys.map((ss => {
+            const Ms = nM[ss];
+            return (0, Es.jsxs)("tr", {
+              children: [(0, Es.jsxs)("th", {
                 scope: "row",
-                children: [KF(`${eF}:${FF}`), cF && (0, MF.jsx)("span", {
+                children: [Ps(`${cs}:${ss}`), Ms && (0, Es.jsx)("span", {
                   className: "LoadoutStatUnit",
-                  children: KF(cF)
+                  children: Ps(Ms)
                 })]
-              }), sF.map(((cF, IF) => {
-                const KF = iF(IF, FF),
-                  sF = IF > 0 ? iF(IF - 1, FF) : void 0,
-                  AF = KF && sF ? KF.loadoutStatValue - sF.loadoutStatValue : 0,
-                  bF = Lc.has(FF) ? AF < 0 : AF > 0,
-                  rF = IF === uF;
-                return (0, MF.jsxs)("td", {
-                  className: oF()({
-                    Current: IF + 1 === uF,
-                    Next: rF,
-                    Gain: bF,
-                    Owned: IF < uF
+              }), as.map(((Ms, qs) => {
+                const Ps = gs(qs, ss),
+                  as = qs > 0 ? gs(qs - 1, ss) : void 0,
+                  Ys = Ps && as ? Ps.loadoutStatValue - as.loadoutStatValue : 0,
+                  vs = HM.has(ss) ? Ys < 0 : Ys > 0,
+                  zs = qs === bs;
+                return (0, Es.jsxs)("td", {
+                  className: Fs()({
+                    Current: qs + 1 === bs,
+                    Next: zs,
+                    Gain: vs,
+                    Owned: qs < bs
                   }),
-                  children: [rF && bF && (0, MF.jsx)("span", {
+                  children: [zs && vs && (0, Es.jsx)("span", {
                     className: "LoadoutGainArrow",
                     "aria-hidden": "true",
-                    children: AF < 0 ? "\u25bc" : "\u25b2"
-                  }), KF ? ac(KF) : "-"]
-                }, IF)
+                    children: Ys < 0 ? "\u25bc" : "\u25b2"
+                  }), Ps ? IM(Ps) : "-"]
+                }, qs)
               }))]
-            }, FF)
+            }, ss)
           }))
         })]
       })
     }
 
-    function Pc(FF) {
+    function xM(ss) {
       let {
-        view: cF,
-        controller: IF,
-        slot: KF,
-        option: sF
-      } = FF;
+        view: Ms,
+        controller: qs,
+        slot: Ps,
+        option: as
+      } = ss;
       const {
-        t: AF
-      } = (0, GF.F)(), uF = cF.loadout, iF = sF.loadoutOptionOwnedTier, bF = sF.loadoutOptionTiers.length, oF = KF.loadoutSlotEquippedId === sF.loadoutOptionId, rF = iF < bF ? sF.loadoutOptionTiers[iF].loadoutTierCost : null, kF = null !== rF && Ic(uF, rF), QF = sF.loadoutOptionId, zF = pc();
-      return (0, MF.jsxs)(MF.Fragment, {
-        children: [(0, MF.jsx)(dc, {
-          icon: sF.loadoutOptionIcon,
-          name: sF.loadoutOptionName,
-          status: 0 === iF ? AF(`${eF}:loadoutLocked`) : bF > 1 ? AF(`${eF}:loadoutTier`, {
-            tier: (0, vF.R)(iF)
+        t: Ys
+      } = (0, Xs.H)(), bs = Ms.loadout, gs = as.loadoutOptionOwnedTier, vs = as.loadoutOptionTiers.length, Fs = Ps.loadoutSlotEquippedId === as.loadoutOptionId, zs = gs < vs ? as.loadoutOptionTiers[gs].loadoutTierCost : null, ds = null !== zs && aM(bs, zs), os = as.loadoutOptionId, Os = WM();
+      return (0, Es.jsxs)(Es.Fragment, {
+        children: [(0, Es.jsx)(TM, {
+          icon: as.loadoutOptionIcon,
+          name: as.loadoutOptionName,
+          status: 0 === gs ? Ys(`${cs}:loadoutLocked`) : vs > 1 ? Ys(`${cs}:loadoutTier`, {
+            tier: (0, MM.R)(gs)
           }) : null,
-          locked: 0 === iF,
-          equipped: oF
-        }), (0, MF.jsx)("p", {
+          locked: 0 === gs,
+          equipped: Fs
+        }), (0, Es.jsx)("p", {
           className: "BoardDescription",
-          children: sF.loadoutOptionDescription
-        }), (0, MF.jsx)(qc, {
-          option: sF
-        }), (0, MF.jsxs)("div", {
-          ref: zF("act", QF),
+          children: as.loadoutOptionDescription
+        }), (0, Es.jsx)(kM, {
+          option: as
+        }), (0, Es.jsxs)("div", {
+          ref: Os("act", os),
           className: "BoardActions",
-          children: [null !== rF && (0, MF.jsxs)("div", {
+          children: [null !== zs && (0, Es.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, MF.jsx)(Cc, {
-              cost: rF,
-              loadout: uF
-            }), (0, MF.jsx)(YF.m, {
-              disabled: !kF || cF.pending,
+            children: [(0, Es.jsx)(KM, {
+              cost: zs,
+              loadout: bs
+            }), (0, Es.jsx)(Bs.j, {
+              disabled: !ds || Ms.pending,
               onClick: () => {
-                IF.act(0 === iF ? "loadoutUnlock" : "loadoutUpgrade", QF)
+                qs.act(0 === gs ? "loadoutUnlock" : "loadoutUpgrade", os)
               },
-              children: 0 === iF ? AF(`${eF}:loadoutUnlock`) : AF(`${eF}:loadoutUpgrade`, {
-                tier: (0, vF.R)(iF + 1)
+              children: 0 === gs ? Ys(`${cs}:loadoutUnlock`) : Ys(`${cs}:loadoutUpgrade`, {
+                tier: (0, MM.R)(gs + 1)
               })
             })]
-          }), null === rF && bF > 1 && (0, MF.jsx)("span", {
+          }), null === zs && vs > 1 && (0, Es.jsx)("span", {
             className: "BoardHint",
-            children: AF(`${eF}:loadoutMaxed`)
-          }), iF > 0 && !oF && (0, MF.jsx)(YF.e, {
-            disabled: cF.pending,
+            children: Ys(`${cs}:loadoutMaxed`)
+          }), gs > 0 && !Fs && (0, Es.jsx)(Bs.c, {
+            disabled: Ms.pending,
             onClick: () => {
-              IF.act("loadoutEquip", QF)
+              qs.act("loadoutEquip", os)
             },
-            children: AF(`${eF}:loadoutEquip`)
+            children: Ys(`${cs}:loadoutEquip`)
           })]
         })]
       })
     }
 
-    function Tc(FF) {
+    function LM(ss) {
       let {
-        view: cF,
-        controller: IF,
-        perk: KF
-      } = FF;
+        view: Ms,
+        controller: qs,
+        perk: Ps
+      } = ss;
       const {
-        t: sF
-      } = (0, GF.F)(), AF = cF.loadout, uF = Ac(AF), iF = KF.loadoutPerkId, bF = pc();
-      return (0, MF.jsxs)(MF.Fragment, {
-        children: [(0, MF.jsx)(dc, {
-          icon: KF.loadoutPerkIcon,
-          name: KF.loadoutPerkName,
-          status: KF.loadoutPerkOwned ? null : sF(`${eF}:loadoutLocked`),
-          locked: !KF.loadoutPerkOwned,
-          equipped: KF.loadoutPerkEquipped
-        }), (0, MF.jsx)("p", {
+        t: as
+      } = (0, Xs.H)(), Ys = Ms.loadout, bs = gM(Ys), gs = Ps.loadoutPerkId, vs = WM();
+      return (0, Es.jsxs)(Es.Fragment, {
+        children: [(0, Es.jsx)(TM, {
+          icon: Ps.loadoutPerkIcon,
+          name: Ps.loadoutPerkName,
+          status: Ps.loadoutPerkOwned ? null : as(`${cs}:loadoutLocked`),
+          locked: !Ps.loadoutPerkOwned,
+          equipped: Ps.loadoutPerkEquipped
+        }), (0, Es.jsx)("p", {
           className: "BoardDescription",
-          children: KF.loadoutPerkDescription
-        }), (0, MF.jsxs)("div", {
-          ref: bF("act", iF),
+          children: Ps.loadoutPerkDescription
+        }), (0, Es.jsxs)("div", {
+          ref: vs("act", gs),
           className: "BoardActions",
-          children: [!KF.loadoutPerkOwned && (0, MF.jsxs)("div", {
+          children: [!Ps.loadoutPerkOwned && (0, Es.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, MF.jsx)(Cc, {
-              cost: KF.loadoutPerkCost,
-              loadout: AF
-            }), (0, MF.jsx)(YF.m, {
-              disabled: !Ic(AF, KF.loadoutPerkCost) || cF.pending,
+            children: [(0, Es.jsx)(KM, {
+              cost: Ps.loadoutPerkCost,
+              loadout: Ys
+            }), (0, Es.jsx)(Bs.j, {
+              disabled: !aM(Ys, Ps.loadoutPerkCost) || Ms.pending,
               onClick: () => {
-                IF.act("loadoutUnlock", iF)
+                qs.act("loadoutUnlock", gs)
               },
-              children: sF(`${eF}:loadoutUnlock`)
+              children: as(`${cs}:loadoutUnlock`)
             })]
-          }), KF.loadoutPerkOwned && !KF.loadoutPerkEquipped && (0, MF.jsx)(YF.e, {
-            disabled: uF || cF.pending,
+          }), Ps.loadoutPerkOwned && !Ps.loadoutPerkEquipped && (0, Es.jsx)(Bs.c, {
+            disabled: bs || Ms.pending,
             onClick: () => {
-              IF.act("loadoutEquip", iF)
+              qs.act("loadoutEquip", gs)
             },
-            children: sF(`${eF}:loadoutEquip`)
-          }), KF.loadoutPerkOwned && !KF.loadoutPerkEquipped && uF && (0, MF.jsx)("span", {
+            children: as(`${cs}:loadoutEquip`)
+          }), Ps.loadoutPerkOwned && !Ps.loadoutPerkEquipped && bs && (0, Es.jsx)("span", {
             className: "BoardHint",
-            children: sF(`${eF}:loadoutSocketsFullHint`)
-          }), KF.loadoutPerkEquipped && (0, MF.jsx)(YF.T, {
-            disabled: cF.pending,
+            children: as(`${cs}:loadoutSocketsFullHint`)
+          }), Ps.loadoutPerkEquipped && (0, Es.jsx)(Bs.P, {
+            disabled: Ms.pending,
             onClick: () => {
-              IF.act("loadoutUnequip", iF)
+              qs.act("loadoutUnequip", gs)
             },
-            children: sF(`${eF}:loadoutUnequip`)
+            children: as(`${cs}:loadoutUnequip`)
           })]
         })]
       })
     }
 
-    function dc(FF) {
+    function TM(ss) {
       let {
-        icon: cF,
-        name: IF,
-        status: KF,
-        locked: sF,
-        equipped: AF
-      } = FF;
+        icon: Ms,
+        name: qs,
+        status: Ps,
+        locked: as,
+        equipped: Ys
+      } = ss;
       const {
-        t: uF
-      } = (0, GF.F)();
-      return (0, MF.jsxs)(dF, {
-        icon: (0, MF.jsx)(CF, {
-          itemName: cF
+        t: bs
+      } = (0, Xs.H)();
+      return (0, Es.jsxs)(Ls, {
+        icon: (0, Es.jsx)(Hs, {
+          itemName: Ms
         }),
-        name: IF,
-        children: [null !== KF && (0, MF.jsx)("span", {
-          className: oF()("LoadoutStatusText", {
-            Locked: sF
+        name: qs,
+        children: [null !== Ps && (0, Es.jsx)("span", {
+          className: Fs()("LoadoutStatusText", {
+            Locked: as
           }),
-          children: KF
-        }), AF && (0, MF.jsx)("span", {
+          children: Ps
+        }), Ys && (0, Es.jsx)("span", {
           className: "BoardBadge",
-          children: uF(`${eF}:loadoutEquippedBadge`)
+          children: bs(`${cs}:loadoutEquippedBadge`)
         })]
       })
     }
 
-    function Xc(FF) {
+    function lM(ss) {
       let {
-        view: cF,
-        controller: IF
-      } = FF;
-      const KF = cF.loadout;
-      if ("loadoutPerks" === cF.slot) {
-        const FF = KF.loadoutPerks.find((FF => FF.loadoutPerkId === cF.selectedId));
-        return (0, MF.jsx)("section", {
+        view: Ms,
+        controller: qs
+      } = ss;
+      const Ps = Ms.loadout;
+      if ("loadoutPerks" === Ms.slot) {
+        const ss = Ps.loadoutPerks.find((ss => ss.loadoutPerkId === Ms.selectedId));
+        return (0, Es.jsx)("section", {
           className: "BoardDetail",
-          children: FF && (0, MF.jsx)(Tc, {
-            view: cF,
-            controller: IF,
-            perk: FF
+          children: ss && (0, Es.jsx)(LM, {
+            view: Ms,
+            controller: qs,
+            perk: ss
           })
         })
       }
-      const sF = sc(KF, cF.slot),
-        AF = sF.loadoutSlotOptions.find((FF => FF.loadoutOptionId === cF.selectedId));
-      return (0, MF.jsx)("section", {
+      const as = bM(Ps, Ms.slot),
+        Ys = as.loadoutSlotOptions.find((ss => ss.loadoutOptionId === Ms.selectedId));
+      return (0, Es.jsx)("section", {
         className: "BoardDetail",
-        children: AF && (0, MF.jsx)(Pc, {
-          view: cF,
-          controller: IF,
-          slot: sF,
-          option: AF
+        children: Ys && (0, Es.jsx)(xM, {
+          view: Ms,
+          controller: qs,
+          slot: as,
+          option: Ys
         })
       })
     }
 
-    function yc(FF) {
+    function AM(ss) {
       let {
-        view: cF,
-        controller: IF
-      } = FF;
+        view: Ms,
+        controller: qs
+      } = ss;
       const {
-        t: KF
-      } = (0, GF.F)(), sF = cF.loadout, AF = pc();
-      return (0, MF.jsxs)("nav", {
+        t: Ps
+      } = (0, Xs.H)(), as = Ms.loadout, Ys = WM();
+      return (0, Es.jsxs)("nav", {
         className: "LoadoutKit",
-        "aria-label": KF(`${eF}:loadoutKit`),
-        children: [sF.loadoutSlots.map((FF => {
-          const sF = FF.loadoutSlotOptions.find((cF => cF.loadoutOptionId === FF.loadoutSlotEquippedId));
-          return (0, MF.jsxs)("button", {
-            ref: AF("section", FF.loadoutSlotKind),
+        "aria-label": Ps(`${cs}:loadoutKit`),
+        children: [as.loadoutSlots.map((ss => {
+          const as = ss.loadoutSlotOptions.find((Ms => Ms.loadoutOptionId === ss.loadoutSlotEquippedId));
+          return (0, Es.jsxs)("button", {
+            ref: Ys("section", ss.loadoutSlotKind),
             type: "button",
-            className: oF()("LoadoutKitSlot", {
-              Selected: cF.slot === FF.loadoutSlotKind
+            className: Fs()("LoadoutKitSlot", {
+              Selected: Ms.slot === ss.loadoutSlotKind
             }),
             onClick: () => {
-              IF.selectSlot(FF.loadoutSlotKind)
+              qs.selectSlot(ss.loadoutSlotKind)
             },
-            children: [(0, MF.jsx)("span", {
+            children: [(0, Es.jsx)("span", {
               className: "LoadoutKitIcon",
-              children: sF && (0, MF.jsx)(CF, {
-                itemName: sF.loadoutOptionIcon
+              children: as && (0, Es.jsx)(Hs, {
+                itemName: as.loadoutOptionIcon
               })
-            }), (0, MF.jsxs)("span", {
+            }), (0, Es.jsxs)("span", {
               className: "LoadoutKitText",
-              children: [(0, MF.jsxs)("span", {
+              children: [(0, Es.jsxs)("span", {
                 className: "LoadoutKitTop",
-                children: [(0, MF.jsx)("span", {
+                children: [(0, Es.jsx)("span", {
                   className: "LoadoutKitLabel",
-                  children: KF(Vc[FF.loadoutSlotKind])
-                }), sF && (0, MF.jsx)(Fc.e, {
-                  owned: sF.loadoutOptionOwnedTier,
-                  total: sF.loadoutOptionTiers.length
+                  children: Ps(ZM[ss.loadoutSlotKind])
+                }), as && (0, Es.jsx)(qM.b, {
+                  owned: as.loadoutOptionOwnedTier,
+                  total: as.loadoutOptionTiers.length
                 })]
-              }), (0, MF.jsx)("span", {
+              }), (0, Es.jsx)("span", {
                 className: "LoadoutKitName",
-                children: null === sF || void 0 === sF ? void 0 : sF.loadoutOptionName
+                children: null === as || void 0 === as ? void 0 : as.loadoutOptionName
               })]
             })]
-          }, FF.loadoutSlotKind)
-        })), (0, MF.jsx)(lc, {
-          view: cF,
-          controller: IF
+          }, ss.loadoutSlotKind)
+        })), (0, Es.jsx)(fM, {
+          view: Ms,
+          controller: qs
         })]
       })
     }
 
-    function lc(FF) {
+    function fM(ss) {
       let {
-        view: cF,
-        controller: IF
-      } = FF;
+        view: Ms,
+        controller: qs
+      } = ss;
       const {
-        t: KF
-      } = (0, GF.F)(), sF = cF.loadout, AF = sF.loadoutPerks.filter((FF => FF.loadoutPerkEquipped)), uF = pc();
-      return (0, MF.jsxs)("button", {
-        ref: uF("section", "loadoutPerks"),
+        t: Ps
+      } = (0, Xs.H)(), as = Ms.loadout, Ys = as.loadoutPerks.filter((ss => ss.loadoutPerkEquipped)), bs = WM();
+      return (0, Es.jsxs)("button", {
+        ref: bs("section", "loadoutPerks"),
         type: "button",
-        className: oF()("LoadoutKitSlot", "LoadoutPerks", {
-          Selected: "loadoutPerks" === cF.slot
+        className: Fs()("LoadoutKitSlot", "LoadoutPerks", {
+          Selected: "loadoutPerks" === Ms.slot
         }),
         onClick: () => {
-          IF.selectSlot("loadoutPerks")
+          qs.selectSlot("loadoutPerks")
         },
-        children: [(0, MF.jsxs)("span", {
+        children: [(0, Es.jsxs)("span", {
           className: "LoadoutKitTop",
-          children: [(0, MF.jsx)("span", {
+          children: [(0, Es.jsx)("span", {
             className: "LoadoutKitLabel",
-            children: KF(Vc.loadoutPerks)
-          }), (0, MF.jsx)("span", {
+            children: Ps(ZM.loadoutPerks)
+          }), (0, Es.jsx)("span", {
             className: "LoadoutPerkCount",
-            children: KF(`${eF}:loadoutPerkCount`, {
-              equipped: String(AF.length),
-              max: String(sF.loadoutMaxPerks)
+            children: Ps(`${cs}:loadoutPerkCount`, {
+              equipped: String(Ys.length),
+              max: String(as.loadoutMaxPerks)
             })
           })]
-        }), (0, MF.jsx)("span", {
+        }), (0, Es.jsx)("span", {
           className: "LoadoutSockets",
           children: Array.from({
-            length: sF.loadoutMaxPerks
-          }, ((FF, cF) => {
-            const IF = AF[cF];
-            return (0, MF.jsxs)("span", {
-              className: oF()("LoadoutSocket", {
-                Filled: IF,
-                Empty: !IF
+            length: as.loadoutMaxPerks
+          }, ((ss, Ms) => {
+            const qs = Ys[Ms];
+            return (0, Es.jsxs)("span", {
+              className: Fs()("LoadoutSocket", {
+                Filled: qs,
+                Empty: !qs
               }),
-              children: [(0, MF.jsx)("span", {
+              children: [(0, Es.jsx)("span", {
                 className: "LoadoutSocketWell",
-                children: IF && (0, MF.jsx)(CF, {
-                  itemName: IF.loadoutPerkIcon
+                children: qs && (0, Es.jsx)(Hs, {
+                  itemName: qs.loadoutPerkIcon
                 })
-              }), (0, MF.jsx)("span", {
+              }), (0, Es.jsx)("span", {
                 className: "LoadoutSocketName",
-                children: IF ? IF.loadoutPerkName : KF(`${eF}:loadoutPerkSocketEmpty`)
+                children: qs ? qs.loadoutPerkName : Ps(`${cs}:loadoutPerkSocketEmpty`)
               })]
-            }, cF)
+            }, Ms)
           }))
         })]
       })
     }
 
-    function Hc(FF) {
+    function RM(ss) {
       let {
-        icon: cF,
-        name: IF,
-        selected: KF,
-        equipped: sF,
-        locked: AF,
-        ownedTier: uF,
-        tiers: iF,
-        buttonRef: bF,
-        onSelect: oF
-      } = FF;
+        icon: Ms,
+        name: qs,
+        selected: Ps,
+        equipped: as,
+        locked: Ys,
+        ownedTier: bs,
+        tiers: gs,
+        buttonRef: vs,
+        onSelect: Fs
+      } = ss;
       const {
-        t: rF
-      } = (0, GF.F)();
-      return (0, MF.jsxs)(TF, {
-        icon: (0, MF.jsx)(CF, {
-          itemName: cF
+        t: zs
+      } = (0, Xs.H)();
+      return (0, Es.jsxs)(xs, {
+        icon: (0, Es.jsx)(Hs, {
+          itemName: Ms
         }),
-        name: IF,
-        selected: KF,
-        locked: AF,
-        buttonRef: bF,
-        onSelect: oF,
-        children: [sF && (0, MF.jsx)("span", {
+        name: qs,
+        selected: Ps,
+        locked: Ys,
+        buttonRef: vs,
+        onSelect: Fs,
+        children: [as && (0, Es.jsx)("span", {
           className: "BoardBadge",
-          children: rF(`${eF}:loadoutEquippedBadge`)
-        }), AF && (0, MF.jsx)("span", {
+          children: zs(`${cs}:loadoutEquippedBadge`)
+        }), Ys && (0, Es.jsx)("span", {
           className: "BoardBadge Muted",
-          children: rF(`${eF}:loadoutLocked`)
-        }), !AF && (0, MF.jsx)(Fc.e, {
-          owned: uF,
-          total: iF
+          children: zs(`${cs}:loadoutLocked`)
+        }), !Ys && (0, Es.jsx)(qM.b, {
+          owned: bs,
+          total: gs
         })]
       })
     }
 
-    function Oc(FF) {
+    function yM(ss) {
       let {
-        view: cF,
-        controller: IF
-      } = FF;
-      const KF = cF.loadout,
-        sF = pc();
-      if ("loadoutPerks" === cF.slot) return (0, MF.jsx)("div", {
+        view: Ms,
+        controller: qs
+      } = ss;
+      const Ps = Ms.loadout,
+        as = WM();
+      if ("loadoutPerks" === Ms.slot) return (0, Es.jsx)("div", {
         className: "BoardTiles",
-        children: KF.loadoutPerks.map((FF => (0, MF.jsx)(Hc, {
-          icon: FF.loadoutPerkIcon,
-          name: FF.loadoutPerkName,
-          selected: cF.selectedId === FF.loadoutPerkId,
-          equipped: FF.loadoutPerkEquipped,
-          locked: !FF.loadoutPerkOwned,
+        children: Ps.loadoutPerks.map((ss => (0, Es.jsx)(RM, {
+          icon: ss.loadoutPerkIcon,
+          name: ss.loadoutPerkName,
+          selected: Ms.selectedId === ss.loadoutPerkId,
+          equipped: ss.loadoutPerkEquipped,
+          locked: !ss.loadoutPerkOwned,
           ownedTier: 0,
           tiers: 0,
-          buttonRef: sF("qQ", FF.loadoutPerkId),
+          buttonRef: as("Jo", ss.loadoutPerkId),
           onSelect: () => {
-            IF.select(FF.loadoutPerkId)
+            qs.select(ss.loadoutPerkId)
           }
-        }, FF.loadoutPerkId)))
+        }, ss.loadoutPerkId)))
       });
-      const AF = sc(KF, cF.slot);
-      return (0, MF.jsx)("div", {
+      const Ys = bM(Ps, Ms.slot);
+      return (0, Es.jsx)("div", {
         className: "BoardTiles",
-        children: AF.loadoutSlotOptions.map((FF => (0, MF.jsx)(Hc, {
-          icon: FF.loadoutOptionIcon,
-          name: FF.loadoutOptionName,
-          selected: cF.selectedId === FF.loadoutOptionId,
-          equipped: AF.loadoutSlotEquippedId === FF.loadoutOptionId,
-          locked: 0 === FF.loadoutOptionOwnedTier,
-          ownedTier: FF.loadoutOptionOwnedTier,
-          tiers: FF.loadoutOptionTiers.length,
-          buttonRef: sF("qQ", FF.loadoutOptionId),
+        children: Ys.loadoutSlotOptions.map((ss => (0, Es.jsx)(RM, {
+          icon: ss.loadoutOptionIcon,
+          name: ss.loadoutOptionName,
+          selected: Ms.selectedId === ss.loadoutOptionId,
+          equipped: Ys.loadoutSlotEquippedId === ss.loadoutOptionId,
+          locked: 0 === ss.loadoutOptionOwnedTier,
+          ownedTier: ss.loadoutOptionOwnedTier,
+          tiers: ss.loadoutOptionTiers.length,
+          buttonRef: as("Jo", ss.loadoutOptionId),
           onSelect: () => {
-            IF.select(FF.loadoutOptionId)
+            qs.select(ss.loadoutOptionId)
           }
-        }, FF.loadoutOptionId)))
+        }, ss.loadoutOptionId)))
       })
     }
 
-    function Uc(FF) {
+    function CM(ss) {
       let {
-        loadout: cF
-      } = FF;
-      return (0, MF.jsx)(XF, {
-        coins: cF.loadoutCoins,
-        children: cF.loadoutHeldParts.filter((FF => FF.loadoutHeldPartAmount > 0)).map((FF => (0, MF.jsx)(aF, {
-          itemName: FF.loadoutHeldPartItem,
-          amount: FF.loadoutHeldPartAmount
-        }, FF.loadoutHeldPartCurrency)))
+        loadout: Ms
+      } = ss;
+      return (0, Es.jsx)(Ts, {
+        coins: Ms.loadoutCoins,
+        children: Ms.loadoutHeldParts.filter((ss => ss.loadoutHeldPartAmount > 0)).map((ss => (0, Es.jsx)(ns, {
+          itemName: ss.loadoutHeldPartItem,
+          amount: ss.loadoutHeldPartAmount
+        }, ss.loadoutHeldPartCurrency)))
       })
     }
 
-    function hc(FF) {
+    function eM(ss) {
       let {
-        controller: cF
-      } = FF;
-      const IF = (0, rF.g)(Qc, cF.getSnapshot()),
+        controller: Ms
+      } = ss;
+      const qs = (0, zs.i)(OM, Ms.getSnapshot()),
         {
-          t: KF
-        } = (0, GF.F)();
-      if (null === IF.loadout) return null;
-      const sF = IF.notice;
-      return (0, MF.jsx)(ec, {
-        view: IF,
-        onDismiss: cF.dismiss,
-        children: (0, MF.jsxs)(LF, {
-          open: IF.open,
-          onDismiss: cF.dismiss,
-          title: KF(`${eF}:loadoutTitle`),
+          t: Ps
+        } = (0, Xs.H)();
+      if (null === qs.loadout) return null;
+      const as = qs.notice;
+      return (0, Es.jsx)(SM, {
+        view: qs,
+        onDismiss: Ms.dismiss,
+        children: (0, Es.jsxs)(ps, {
+          open: qs.open,
+          onDismiss: Ms.dismiss,
+          title: Ps(`${cs}:loadoutTitle`),
           className: "ContainmentLoadoutPanel",
-          headerExtra: (0, MF.jsx)(Uc, {
-            loadout: IF.loadout
+          headerExtra: (0, Es.jsx)(CM, {
+            loadout: qs.loadout
           }),
-          statusRefused: null === sF || void 0 === sF ? void 0 : sF.loadoutNoticeRefused,
-          status: (0, MF.jsxs)(MF.Fragment, {
-            children: [(0, MF.jsx)("span", {
+          statusRefused: null === as || void 0 === as ? void 0 : as.loadoutNoticeRefused,
+          status: (0, Es.jsxs)(Es.Fragment, {
+            children: [(0, Es.jsx)("span", {
               className: "LoadoutRadioBadge",
-              children: KF(`${eF}:loadoutRadioBadge`)
-            }), null !== sF && KF(`${eF}:${sF.loadoutNoticeKey}`, {
-              name: sF.loadoutNoticeName,
-              tier: (0, vF.R)(sF.loadoutNoticeTier),
-              max: String(IF.loadout.loadoutMaxPerks)
+              children: Ps(`${cs}:loadoutRadioBadge`)
+            }), null !== as && Ps(`${cs}:${as.loadoutNoticeKey}`, {
+              name: as.loadoutNoticeName,
+              tier: (0, MM.R)(as.loadoutNoticeTier),
+              max: String(qs.loadout.loadoutMaxPerks)
             })]
           }),
-          children: [(0, MF.jsx)(yc, {
-            view: IF,
-            controller: cF
-          }), (0, MF.jsx)(Oc, {
-            view: IF,
-            controller: cF
-          }), (0, MF.jsx)(Xc, {
-            view: IF,
-            controller: cF
+          children: [(0, Es.jsx)(AM, {
+            view: qs,
+            controller: Ms
+          }), (0, Es.jsx)(yM, {
+            view: qs,
+            controller: Ms
+          }), (0, Es.jsx)(lM, {
+            view: qs,
+            controller: Ms
           })]
         })
       })
     }
 
-    function mc(FF, cF, IF) {
-      const KF = FF.locatorEntries.find((FF => FF.locatorEntryId === IF));
-      if (!KF) return null;
-      const sF = KF.locatorEntryName;
-      if ("locatorDisarm" === cF) return KF.locatorEntryArmed ? {
-        board: nc(FF, null),
-        notice: Zc("locatorNoticeDisarmed", sF)
+    function hM(ss, Ms, qs) {
+      const Ps = ss.locatorEntries.find((ss => ss.locatorEntryId === qs));
+      if (!Ps) return null;
+      const as = Ps.locatorEntryName;
+      if ("locatorDisarm" === Ms) return Ps.locatorEntryArmed ? {
+        board: NM(ss, null),
+        notice: uM("locatorNoticeDisarmed", as)
       } : null;
-      if ("locatorArm" === cF) return KF.locatorEntryOwned && !KF.locatorEntryArmed ? {
-        board: nc(FF, IF),
-        notice: Zc("locatorNoticeArmed", sF)
+      if ("locatorArm" === Ms) return Ps.locatorEntryOwned && !Ps.locatorEntryArmed ? {
+        board: NM(ss, qs),
+        notice: uM("locatorNoticeArmed", as)
       } : null;
-      if (KF.locatorEntryOwned || FF.locatorCoins < KF.locatorEntryPrice) return null;
-      const AF = nc({
-        ...FF,
-        locatorCoins: FF.locatorCoins - KF.locatorEntryPrice
-      }, IF);
+      if (Ps.locatorEntryOwned || ss.locatorCoins < Ps.locatorEntryPrice) return null;
+      const Ys = NM({
+        ...ss,
+        locatorCoins: ss.locatorCoins - Ps.locatorEntryPrice
+      }, qs);
       return {
         board: {
-          ...AF,
-          locatorEntries: AF.locatorEntries.map((FF => FF.locatorEntryId === IF ? {
-            ...FF,
+          ...Ys,
+          locatorEntries: Ys.locatorEntries.map((ss => ss.locatorEntryId === qs ? {
+            ...ss,
             locatorEntryOwned: !0
-          } : FF))
+          } : ss))
         },
-        notice: Zc("locatorNoticeBought", sF)
+        notice: uM("locatorNoticeBought", as)
       }
     }
 
-    function nc(FF, cF) {
+    function NM(ss, Ms) {
       return {
-        ...FF,
-        locatorEntries: FF.locatorEntries.map((FF => {
-          const IF = FF.locatorEntryId === cF;
-          return FF.locatorEntryArmed === IF ? FF : {
-            ...FF,
-            locatorEntryArmed: IF
+        ...ss,
+        locatorEntries: ss.locatorEntries.map((ss => {
+          const qs = ss.locatorEntryId === Ms;
+          return ss.locatorEntryArmed === qs ? ss : {
+            ...ss,
+            locatorEntryArmed: qs
           }
         }))
       }
     }
 
-    function Zc(FF, cF) {
+    function uM(ss, Ms) {
       return {
-        locatorNoticeKey: FF,
+        locatorNoticeKey: ss,
         locatorNoticeRefused: !1,
-        locatorNoticeName: cF
+        locatorNoticeName: Ms
       }
     }
-    const jc = "containmentLocatorView";
-    class Nc extends cc {
-      constructor(FF, cF, IF, KF) {
-        super(FF, cF, IF, KF, ((FF, cF) => ({
+    const VM = "containmentLocatorView";
+    class wM extends PM {
+      constructor(ss, Ms, qs, Ps) {
+        super(ss, Ms, qs, Ps, ((ss, Ms) => ({
           messageType: "containmentLocatorAction",
           data: {
-            locatorAction: FF,
-            locatorAnomalyId: cF
+            locatorAction: ss,
+            locatorAnomalyId: Ms
           }
-        })), mc), this.snapshot = this.buildSnapshot()
+        })), hM), this.snapshot = this.buildSnapshot()
       }
-      messageOpens(FF) {
-        return FF.locatorMessageOpens
+      messageOpens(ss) {
+        return ss.locatorMessageOpens
       }
-      messageNotice(FF) {
-        return FF.locatorNotice
+      messageNotice(ss) {
+        return ss.locatorNotice
       }
-      openingSelection(FF) {
-        var cF;
-        const IF = FF.locatorEntries;
-        return (null !== (cF = IF.find((FF => FF.locatorEntryArmed))) && void 0 !== cF ? cF : IF[0]).locatorEntryId
+      openingSelection(ss) {
+        var Ms;
+        const qs = ss.locatorEntries;
+        return (null !== (Ms = qs.find((ss => ss.locatorEntryArmed))) && void 0 !== Ms ? Ms : qs[0]).locatorEntryId
       }
       buildSnapshot() {
         return {
@@ -1565,397 +1565,397 @@ export const modules = {
         }
       }
     }
-    const wc = {
-        locatorContained: `${eF}:locatorFlavourContained`,
-        locatorEncountered: `${eF}:locatorFlavourEncountered`,
-        locatorUnseen: `${eF}:locatorFlavourUnseen`
+    const rM = {
+        locatorContained: `${cs}:locatorFlavourContained`,
+        locatorEncountered: `${cs}:locatorFlavourEncountered`,
+        locatorUnseen: `${cs}:locatorFlavourUnseen`
       },
-      Ec = {
+      jM = {
         codexAnyDifficulty: null,
-        codexNormalOnly: `${eF}:locatorAttunedNormal`,
-        codexHardOnly: `${eF}:locatorAttunedHard`
+        codexNormalOnly: `${cs}:locatorAttunedNormal`,
+        codexHardOnly: `${cs}:locatorAttunedHard`
       };
 
-    function gc() {
-      return (0, MF.jsx)(MF.Fragment, {
+    function mM() {
+      return (0, Es.jsx)(Es.Fragment, {
         children: Array.from({
           length: 5
-        }, ((FF, cF) => (0, MF.jsx)("span", {
+        }, ((ss, Ms) => (0, Es.jsx)("span", {
           className: "LocatorFly",
-          children: (0, MF.jsx)("img", {
+          children: (0, Es.jsx)("img", {
             src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
             alt: "",
             draggable: !1
           })
-        }, cF)))
+        }, Ms)))
       })
     }
 
-    function Wc(FF) {
+    function sq(ss) {
       let {
-        entry: cF
-      } = FF;
+        entry: Ms
+      } = ss;
       const {
-        t: IF
-      } = (0, GF.F)();
-      return cF.locatorEntryArmed ? (0, MF.jsx)("span", {
+        t: qs
+      } = (0, Xs.H)();
+      return Ms.locatorEntryArmed ? (0, Es.jsx)("span", {
         className: "BoardBadge Armed",
-        children: IF(`${eF}:locatorArmedBadge`)
-      }) : cF.locatorEntryOwned ? (0, MF.jsx)("span", {
+        children: qs(`${cs}:locatorArmedBadge`)
+      }) : Ms.locatorEntryOwned ? (0, Es.jsx)("span", {
         className: "BoardBadge",
-        children: IF(`${eF}:locatorOwnedBadge`)
+        children: qs(`${cs}:locatorOwnedBadge`)
       }) : null
     }
 
-    function vc(FF) {
+    function Mq(ss) {
       let {
-        entry: cF,
-        coins: IF,
-        inTile: KF = !1
-      } = FF;
-      return (0, MF.jsx)(aF, {
-        itemName: DF,
-        amount: cF.locatorEntryPrice,
-        nu: IF,
-        inTile: KF
+        entry: Ms,
+        coins: qs,
+        inTile: Ps = !1
+      } = ss;
+      return (0, Es.jsx)(ns, {
+        itemName: Ss,
+        amount: Ms.locatorEntryPrice,
+        fb: qs,
+        inTile: Ps
       })
     }
 
-    function FI(FF) {
+    function qq(ss) {
       let {
-        view: cF,
-        controller: IF,
-        entry: KF
-      } = FF;
+        view: Ms,
+        controller: qs,
+        entry: Ps
+      } = ss;
       const {
-        t: sF
-      } = (0, GF.F)(), AF = KF.locatorEntryId, uF = cF.locators.locatorEntries.find((FF => FF.locatorEntryArmed && FF !== KF));
-      return (0, MF.jsxs)("div", {
+        t: as
+      } = (0, Xs.H)(), Ys = Ps.locatorEntryId, bs = Ms.locators.locatorEntries.find((ss => ss.locatorEntryArmed && ss !== Ps));
+      return (0, Es.jsxs)("div", {
         className: "BoardActions",
-        children: [KF.locatorEntryArmed && (0, MF.jsx)(YF.T, {
-          disabled: cF.pending,
+        children: [Ps.locatorEntryArmed && (0, Es.jsx)(Bs.P, {
+          disabled: Ms.pending,
           onClick: () => {
-            IF.act("locatorDisarm", AF)
+            qs.act("locatorDisarm", Ys)
           },
-          children: sF(`${eF}:locatorDisarm`)
-        }), KF.locatorEntryOwned && !KF.locatorEntryArmed && (0, MF.jsx)(YF.e, {
-          disabled: cF.pending,
+          children: as(`${cs}:locatorDisarm`)
+        }), Ps.locatorEntryOwned && !Ps.locatorEntryArmed && (0, Es.jsx)(Bs.c, {
+          disabled: Ms.pending,
           onClick: () => {
-            IF.act("locatorArm", AF)
+            qs.act("locatorArm", Ys)
           },
-          children: sF(`${eF}:locatorArm`)
-        }), !KF.locatorEntryOwned && (0, MF.jsxs)("div", {
+          children: as(`${cs}:locatorArm`)
+        }), !Ps.locatorEntryOwned && (0, Es.jsxs)("div", {
           className: "LocatorBuy",
-          children: [(0, MF.jsx)(vc, {
-            entry: KF,
-            coins: cF.locators.locatorCoins
-          }), (0, MF.jsx)(YF.m, {
-            disabled: cF.locators.locatorCoins < KF.locatorEntryPrice || cF.pending,
+          children: [(0, Es.jsx)(Mq, {
+            entry: Ps,
+            coins: Ms.locators.locatorCoins
+          }), (0, Es.jsx)(Bs.j, {
+            disabled: Ms.locators.locatorCoins < Ps.locatorEntryPrice || Ms.pending,
             onClick: () => {
-              IF.act("locatorBuy", AF)
+              qs.act("locatorBuy", Ys)
             },
-            children: sF(`${eF}:locatorBuy`)
+            children: as(`${cs}:locatorBuy`)
           })]
-        }), uF && !KF.locatorEntryArmed && (0, MF.jsx)("span", {
+        }), bs && !Ps.locatorEntryArmed && (0, Es.jsx)("span", {
           className: "BoardHint",
-          children: sF(`${eF}:locatorReplacesHint`, {
-            name: uF.locatorEntryName
+          children: as(`${cs}:locatorReplacesHint`, {
+            name: bs.locatorEntryName
           })
         })]
       })
     }
 
-    function cI(FF) {
+    function Pq(ss) {
       let {
-        entry: cF
-      } = FF;
-      return "locatorUnseen" === cF.locatorEntryStanding ? (0, MF.jsx)(CF, {
+        entry: Ms
+      } = ss;
+      return "locatorUnseen" === Ms.locatorEntryStanding ? (0, Es.jsx)(Hs, {
         itemName: "Compass"
-      }) : (0, MF.jsx)(xF, {
-        anomalyId: cF.locatorEntryId,
-        caught: "locatorContained" === cF.locatorEntryStanding
+      }) : (0, Es.jsx)(Ks, {
+        anomalyId: Ms.locatorEntryId,
+        caught: "locatorContained" === Ms.locatorEntryStanding
       })
     }
 
-    function II(FF) {
+    function aq(ss) {
       let {
-        view: cF,
-        controller: IF,
-        entry: KF
-      } = FF;
+        view: Ms,
+        controller: qs,
+        entry: Ps
+      } = ss;
       const {
-        t: sF
-      } = (0, GF.F)(), AF = Ec[KF.locatorEntryDifficulty];
-      return (0, MF.jsxs)("section", {
+        t: as
+      } = (0, Xs.H)(), Ys = jM[Ps.locatorEntryDifficulty];
+      return (0, Es.jsxs)("section", {
         className: "BoardDetail",
-        children: [(0, MF.jsxs)("div", {
-          className: oF()("LocatorLabel", {
-            Armed: KF.locatorEntryArmed
+        children: [(0, Es.jsxs)("div", {
+          className: Fs()("LocatorLabel", {
+            Armed: Ps.locatorEntryArmed
           }),
-          children: [(0, MF.jsx)(dF, {
-            icon: (0, MF.jsx)(cI, {
-              entry: KF
+          children: [(0, Es.jsx)(Ls, {
+            icon: (0, Es.jsx)(Pq, {
+              entry: Ps
             }),
-            name: sF(`${eF}:locatorName`, {
-              name: KF.locatorEntryName
+            name: as(`${cs}:locatorName`, {
+              name: Ps.locatorEntryName
             }),
-            children: (0, MF.jsx)(Wc, {
-              entry: KF
+            children: (0, Es.jsx)(sq, {
+              entry: Ps
             })
-          }), (0, MF.jsx)("p", {
+          }), (0, Es.jsx)("p", {
             className: "BoardDescription",
-            children: sF(KF.locatorEntryArmed ? `${eF}:locatorFlavourArmed` : wc[KF.locatorEntryStanding])
-          }), null !== AF && (0, MF.jsx)("p", {
+            children: as(Ps.locatorEntryArmed ? `${cs}:locatorFlavourArmed` : rM[Ps.locatorEntryStanding])
+          }), null !== Ys && (0, Es.jsx)("p", {
             className: "LocatorAttuned",
-            children: sF(AF)
-          }), (0, MF.jsx)("p", {
+            children: as(Ys)
+          }), (0, Es.jsx)("p", {
             className: "BoardDescription LocatorUsage",
-            children: sF(`${eF}:locatorUsage`)
+            children: as(`${cs}:locatorUsage`)
           })]
-        }), (0, MF.jsx)(FI, {
-          view: cF,
-          controller: IF,
-          entry: KF
+        }), (0, Es.jsx)(qq, {
+          view: Ms,
+          controller: qs,
+          entry: Ps
         })]
       })
     }
 
-    function KI(FF) {
+    function Yq(ss) {
       let {
-        controller: cF
-      } = FF;
-      const IF = (0, rF.g)(jc, cF.getSnapshot()),
+        controller: Ms
+      } = ss;
+      const qs = (0, zs.i)(VM, Ms.getSnapshot()),
         {
-          t: KF
-        } = (0, GF.F)(),
-        sF = IF.locators;
-      if (null === sF) return null;
-      const AF = sF.locatorEntries.find((FF => FF.locatorEntryId === IF.selectedId)),
-        uF = IF.notice;
-      return (0, MF.jsxs)(LF, {
-        open: IF.open,
-        onDismiss: cF.dismiss,
-        title: KF(`${eF}:locatorTitle`),
+          t: Ps
+        } = (0, Xs.H)(),
+        as = qs.locators;
+      if (null === as) return null;
+      const Ys = as.locatorEntries.find((ss => ss.locatorEntryId === qs.selectedId)),
+        bs = qs.notice;
+      return (0, Es.jsxs)(ps, {
+        open: qs.open,
+        onDismiss: Ms.dismiss,
+        title: Ps(`${cs}:locatorTitle`),
         className: "ContainmentLocatorPanel",
-        decor: (0, MF.jsx)(gc, {}),
-        headerExtra: (0, MF.jsx)(XF, {
-          coins: sF.locatorCoins
+        decor: (0, Es.jsx)(mM, {}),
+        headerExtra: (0, Es.jsx)(Ts, {
+          coins: as.locatorCoins
         }),
-        statusRefused: null === uF || void 0 === uF ? void 0 : uF.locatorNoticeRefused,
-        status: (0, MF.jsxs)(MF.Fragment, {
-          children: [(0, MF.jsx)("span", {
+        statusRefused: null === bs || void 0 === bs ? void 0 : bs.locatorNoticeRefused,
+        status: (0, Es.jsxs)(Es.Fragment, {
+          children: [(0, Es.jsx)("span", {
             className: "LocatorKeeperBadge",
-            children: KF(`${eF}:locatorKeeperName`)
-          }), null !== uF && KF(`${eF}:${uF.locatorNoticeKey}`, {
-            name: uF.locatorNoticeName
+            children: Ps(`${cs}:locatorKeeperName`)
+          }), null !== bs && Ps(`${cs}:${bs.locatorNoticeKey}`, {
+            name: bs.locatorNoticeName
           })]
         }),
-        children: [(0, MF.jsx)("div", {
+        children: [(0, Es.jsx)("div", {
           className: "BoardTiles",
-          children: sF.locatorEntries.map((FF => (0, MF.jsxs)(TF, {
-            icon: (0, MF.jsx)(cI, {
-              entry: FF
+          children: as.locatorEntries.map((ss => (0, Es.jsxs)(xs, {
+            icon: (0, Es.jsx)(Pq, {
+              entry: ss
             }),
-            name: FF.locatorEntryName,
-            selected: FF === AF,
+            name: ss.locatorEntryName,
+            selected: ss === Ys,
             locked: !1,
-            className: oF()("LocatorTag", {
-              Armed: FF.locatorEntryArmed
+            className: Fs()("LocatorTag", {
+              Armed: ss.locatorEntryArmed
             }),
             onSelect: () => {
-              cF.select(FF.locatorEntryId)
+              Ms.select(ss.locatorEntryId)
             },
-            children: [(0, MF.jsx)(Wc, {
-              entry: FF
-            }), !FF.locatorEntryOwned && (0, MF.jsx)(vc, {
-              entry: FF,
-              coins: sF.locatorCoins,
+            children: [(0, Es.jsx)(sq, {
+              entry: ss
+            }), !ss.locatorEntryOwned && (0, Es.jsx)(Mq, {
+              entry: ss,
+              coins: as.locatorCoins,
               inTile: !0
             })]
-          }, FF.locatorEntryId)))
-        }), (0, MF.jsx)(II, {
-          view: IF,
-          controller: cF,
-          entry: AF
+          }, ss.locatorEntryId)))
+        }), (0, Es.jsx)(aq, {
+          view: qs,
+          controller: Ms,
+          entry: Ys
         })]
       })
     }
 
-    function sI(FF) {
+    function bq(ss) {
       let {
-        loadout: cF,
-        codex: IF,
-        locator: KF
-      } = FF;
-      return (0, MF.jsxs)(MF.Fragment, {
-        children: [(0, MF.jsx)(hc, {
-          controller: cF
-        }), (0, MF.jsx)(WF, {
-          controller: IF
-        }), (0, MF.jsx)(KI, {
-          controller: KF
+        loadout: Ms,
+        codex: qs,
+        locator: Ps
+      } = ss;
+      return (0, Es.jsxs)(Es.Fragment, {
+        children: [(0, Es.jsx)(eM, {
+          controller: Ms
+        }), (0, Es.jsx)(sM, {
+          controller: qs
+        }), (0, Es.jsx)(Yq, {
+          controller: Ps
         })]
       })
     }
-    var AI = IF(41499);
-    class uI {
-      constructor(FF) {
-        this.sendMessageToServer = FF, this.replyTimer = null, this.listeners = new Set
+    var gq = qs(41539);
+    class vq {
+      constructor(ss) {
+        this.sendMessageToServer = ss, this.replyTimer = null, this.listeners = new Set
       }
       isPending() {
         return null !== this.replyTimer
       }
-      send(FF, cF) {
+      send(ss, Ms) {
         return !this.isPending() && (this.replyTimer = setTimeout((() => {
-          this.replyTimer = null, cF(), this.notify()
-        }), AI.c), this.sendMessageToServer(FF), this.notify(), !0)
+          this.replyTimer = null, Ms(), this.notify()
+        }), gq.b), this.sendMessageToServer(ss), this.notify(), !0)
       }
       settle() {
         return null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null, !0)
       }
-      subscribe(FF) {
-        return this.listeners.add(FF), () => {
-          this.listeners.delete(FF)
+      subscribe(ss) {
+        return this.listeners.add(ss), () => {
+          this.listeners.delete(ss)
         }
       }
       dispose() {
         this.settle(), this.listeners.clear()
       }
       notify() {
-        for (const FF of this.listeners) FF()
+        for (const ss of this.listeners) ss()
       }
     }
-    var iI = IF(41576);
-    const bI = new Map([
-      ["npc_general", Bc],
-      ["npc_tentacle_guy", iI]
+    var Fq = qs(41617);
+    const zq = new Map([
+      ["npc_general", DM],
+      ["npc_tentacle_guy", Fq]
     ]);
 
-    function oI(FF) {
-      const cF = bI.get(FF);
-      if (void 0 === cF) return null;
-      const IF = document.createElement("img");
-      return IF.src = cF, IF.alt = "", IF.draggable = !1, IF.style.imageRendering = "pixelated", IF
+    function Xq(ss) {
+      const Ms = zq.get(ss);
+      if (void 0 === Ms) return null;
+      const qs = document.createElement("img");
+      return qs.src = Ms, qs.alt = "", qs.draggable = !1, qs.style.imageRendering = "pixelated", qs
     }
-    const rI = function() {
-      let FF, cF = !1,
-        IF = null,
-        bF = null;
-      const oF = [],
-        rF = FF => {
-          for (const cF of oF) cF !== FF && cF.close();
-          (0, iF.N)()
+    const dq = function() {
+      let ss, Ms = !1,
+        qs = null,
+        vs = null;
+      const Fs = [],
+        zs = ss => {
+          for (const Ms of Fs) Ms !== ss && Ms.close();
+          (0, gs.A)()
         },
-        GF = FF => {
-          FF && (0, iF.p)()
+        Xs = ss => {
+          ss && (0, gs.o)()
         },
-        kF = new uI((cF => {
-          FF.sendMessageToServer(cF.messageType, cF.data)
+        ds = new vq((Ms => {
+          ss.sendMessageToServer(Ms.messageType, Ms.data)
         })),
-        QF = new Yc((FF => {
-          uF.k.YG(Qc, FF, !0)
-        }), rF, GF, kF),
-        YF = new HF((FF => {
-          uF.k.YG(lF, FF, !0)
-        }), rF, GF),
-        zF = new Nc((FF => {
-          uF.k.YG(jc, FF, !0)
-        }), rF, GF, kF);
-      oF.push(QF, YF, zF);
+        os = new JM((ss => {
+          bs.l.ez(OM, ss, !0)
+        }), zs, Xs, ds),
+        Bs = new fs((ss => {
+          bs.l.ez(As, ss, !0)
+        }), zs, Xs),
+        Os = new wM((ss => {
+          bs.l.ez(VM, ss, !0)
+        }), zs, Xs, ds);
+      Fs.push(os, Bs, Os);
       return {
-        onCreate: cF => {
-          FF = cF, IF = (0, iF.Y)(null, {
-            content: (0, KF.createElement)(sI, {
-              loadout: QF,
-              codex: YF,
-              locator: zF
+        onCreate: Ms => {
+          ss = Ms, qs = (0, gs.L)(null, {
+            content: (0, Ps.createElement)(bq, {
+              loadout: os,
+              codex: Bs,
+              locator: Os
             }),
             onClose: () => {
-              for (const FF of oF) FF.close()
+              for (const ss of Fs) ss.close()
             }
-          }), bF = (0, AF.h)(oI)
+          }), vs = (0, Ys.e)(Xq)
         },
-        onReceivedMessageFromServer: (FF, cF) => {
-          "containmentLoadout" === FF ? QF.OG(cF) : "containmentLoadoutClose" === FF ? QF.isOpen() && (QF.close(), (0, iF.m)()) : "containmentCodex" === FF ? YF.OG(cF) : "containmentLocator" === FF && zF.OG(cF)
+        onReceivedMessageFromServer: (ss, Ms) => {
+          "containmentLoadout" === ss ? os.BX(Ms) : "containmentLoadoutClose" === ss ? os.isOpen() && (os.close(), (0, gs.n)()) : "containmentCodex" === ss ? Bs.BX(Ms) : "containmentLocator" === ss && Os.BX(Ms)
         },
-        mG: () => {
-          cF || sF.c.get("loadingOverlayVisible") || (cF = !0, FF.sendMessageToServer("containmentEntered", null))
+        iX: () => {
+          Ms || as.d.get("loadingOverlayVisible") || (Ms = !0, ss.sendMessageToServer("containmentEntered", null))
         },
         onClose: () => {
-          var FF, cF;
-          null === (FF = IF) || void 0 === FF || FF(), IF = null, null === (cF = bF) || void 0 === cF || cF(), bF = null;
-          for (const IF of oF) IF.dispose();
-          kF.dispose()
+          var ss, Ms;
+          null === (ss = qs) || void 0 === ss || ss(), qs = null, null === (Ms = vs) || void 0 === Ms || Ms(), vs = null;
+          for (const qs of Fs) qs.dispose();
+          ds.dispose()
         }
       }
     }
   },
-  42429: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
+  42514: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
   },
-  42433: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
+  42522: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
   },
-  42438: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
+  42530: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
   },
-  42441: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/brood-father.e48391955a574c1155fa.webp"
+  42534: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/brood-father.e48391955a574c1155fa.webp"
   },
-  42444: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
+  42536: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
   },
-  42451: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
+  42538: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
   },
-  42455: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
+  42544: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
   },
-  42463: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
+  42546: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
   },
-  42471: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
+  42553: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
   },
-  42475: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
+  42558: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
   },
-  42478: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
+  42563: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
   },
-  42487: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
+  42568: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
   },
-  42492: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
+  42570: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
   },
-  42501: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
+  42575: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
   },
-  42507: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
+  42580: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
   },
-  42509: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
+  42585: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
   },
-  42514: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
+  42590: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
   },
-  42517: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
+  42599: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
   },
-  42524: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
+  42608: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
   },
-  42526: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
+  42610: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
   },
-  42528: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
+  42612: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
   },
-  42534: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
+  42616: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,15 +1,33 @@
 export const id = 230;
 export const ids = [230];
 export const modules = {
-  36178: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      getLatestPublishedUpdateLog: () => iF,
-      updateLogsData: () => uF
+  36185: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      getLatestPublishedUpdateLog: () => gs,
+      updateLogsData: () => bs
     });
-    var KF = IF(194),
-      sF = IF(440);
-    const AF = "\xa0\xa0\xa0\xa0",
-      uF = [{
+    var Ps = qs(164),
+      as = qs(436);
+    const Ys = "\xa0\xa0\xa0\xa0",
+      bs = [{
+        author: "Oliver",
+        date: new Date("2026-12-04T17:00:00Z"),
+        title: "\u27289 new characters in the Store!\u2728",
+        description: "Nine new characters have just landed in the Store!\n\n\ud83d\ude08 Infernal: a Mythic character with animated bat wings, glowing eyes and the Rising Embers aura\n\ud83e\udd95 Bubbles: a two-tone dino suit\n\u2744\ufe0f Yeti and C Snorkleson\n\u2b50 Edgar, Sable, Camilla, Ron and Robin",
+        image: "new_characters_december.jpg",
+        onClickImage: {
+          type: "openMenu",
+          menu: as.q.COSMETIC_SHOP
+        },
+        callToAction: {
+          color: "rainbow",
+          label: "Go to Store!",
+          action: {
+            type: "openMenu",
+            menu: as.q.COSMETIC_SHOP
+          }
+        }
+      }, {
         author: ["Oliver", "Harry", "AnxietreeDev"],
         date: new Date("2026-12-04T11:00:00Z"),
         title: "Gifting leaderboard \ud83c\udf81",
@@ -95,14 +113,14 @@ export const modules = {
         image: "CosmeticPacks.jpg",
         onClickImage: {
           type: "openMenu",
-          menu: sF.q.COSMETIC_SHOP
+          menu: as.q.COSMETIC_SHOP
         },
         callToAction: {
           color: "rainbow",
           label: "Go to Store!",
           action: {
             type: "openMenu",
-            menu: sF.q.COSMETIC_SHOP
+            menu: as.q.COSMETIC_SHOP
           }
         }
       }, {
@@ -169,7 +187,7 @@ export const modules = {
         }
       }, {
         author: "ellie",
-        date: KF.d,
+        date: Ps.c,
         title: "Skyblock: Wild Infernos! \ud83d\udd25",
         description: "A fire mage has vanished into the Wild Infernos, and Emberwatch Outpost needs your help!\n\n Climb the Tower of Doom, escape the Shuffling Crypt and earn the Magmaward, the only armour that survives the volcano. Finish Lorenzo's combat lessons in the Hub and he'll show you the way.",
         image: "skyblock_wild_infernos.jpg",
@@ -250,7 +268,7 @@ export const modules = {
         }
       }, {
         author: ["Dirty Flea Sack", "ellie", "Harry"],
-        date: KF.b,
+        date: Ps.b,
         title: "Skyblock: Cragrock Mines! \u26cf\ufe0f",
         description: "A meteor has struck Cragrock Mines, and the dwarves need your help!\n\n Ride a cannon over a lava lake, drive a gold-mining drill and earn the trust of the wary Elder Crag. Finish Ruby's mining lessons in the Hub and she'll show you the way.",
         image: "skyblock_cragrock_mines.jpg",
@@ -276,7 +294,7 @@ export const modules = {
           label: "Open Social",
           action: {
             type: "openMenu",
-            menu: sF.q.SOCIAL
+            menu: as.q.SOCIAL
           }
         },
         showPopupOnLoad: !1
@@ -944,7 +962,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: sF.q.COSMETIC_SHOP
+            menu: as.q.COSMETIC_SHOP
           }
         }
       }, {
@@ -958,7 +976,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: sF.q.COSMETIC_SHOP
+            menu: as.q.COSMETIC_SHOP
           }
         }
       }, {
@@ -1034,7 +1052,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: sF.q.COSMETIC_SHOP
+            menu: as.q.COSMETIC_SHOP
           }
         }
       }, {
@@ -1214,7 +1232,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: sF.q.COSMETIC_SHOP
+            menu: as.q.COSMETIC_SHOP
           }
         }
       }, {
@@ -1506,7 +1524,7 @@ export const modules = {
       }, {
         date: new Date("2026-01-28T14:00:00Z"),
         title: "1v1 Fights Update!",
-        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${AF}\u2022\tRANKS! What rank will you be?\n\t${AF}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${AF}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${AF}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${AF}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
+        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${Ys}\u2022\tRANKS! What rank will you be?\n\t${Ys}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${Ys}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${Ys}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${Ys}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
         image: "ranked_pvp.jpg",
         author: ["Slushie"],
         callToAction: {
@@ -1534,7 +1552,7 @@ export const modules = {
       }, {
         date: new Date("2026-01-22T14:00:00Z"),
         title: "Ranked PvP is here!",
-        description: `Ranked PvP is here!\n\t${AF}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${AF}\u2022\tPlay your placement games to get an MMR value!\n\t${AF}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
+        description: `Ranked PvP is here!\n\t${Ys}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${Ys}\u2022\tPlay your placement games to get an MMR value!\n\t${Ys}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
         image: "ranked_pvp.jpg",
         author: ["Slushie"],
         callToAction: {
@@ -1630,7 +1648,7 @@ export const modules = {
       }, {
         date: new Date("2025-12-16T11:15:00Z"),
         title: "One Block Cross-Lobby Islands & Portal Skins!",
-        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${AF}\u2022\tYou can now migrate your island to any lobby you want!\n\t${AF}\u2022\tYou can also freely switch between your different islands at any time.\n\t${AF}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${AF}\u2022\tYou can now change what your portal looks like.\n\t${AF}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
+        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${Ys}\u2022\tYou can now migrate your island to any lobby you want!\n\t${Ys}\u2022\tYou can also freely switch between your different islands at any time.\n\t${Ys}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${Ys}\u2022\tYou can now change what your portal looks like.\n\t${Ys}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
         image: "ob_portal_skins.jpg",
         author: ["Slushie", "jasninus"],
         callToAction: {
@@ -1862,7 +1880,7 @@ export const modules = {
           label: "Try it now",
           action: {
             type: "openMenu",
-            menu: sF.q.CUSTOMISATION
+            menu: as.q.CUSTOMISATION
           }
         }
       }, {
@@ -1882,7 +1900,7 @@ export const modules = {
           label: "Try it now",
           action: {
             type: "openMenu",
-            menu: sF.q.CUSTOMISATION
+            menu: as.q.CUSTOMISATION
           }
         }
       }, {
@@ -2850,13 +2868,13 @@ export const modules = {
         title: "Started Update Log"
       }];
 
-    function iF(FF) {
-      const cF = Date.now();
-      let IF = null;
-      for (const KF of uF) KF.date.getTime() > cF || FF && !FF(KF) || (!IF || KF.date.getTime() > IF.date.getTime()) && (IF = KF);
-      return IF
+    function gs(ss) {
+      const Ms = Date.now();
+      let qs = null;
+      for (const Ps of bs) Ps.date.getTime() > Ms || ss && !ss(Ps) || (!qs || Ps.date.getTime() > qs.date.getTime()) && (qs = Ps);
+      return qs
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

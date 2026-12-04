@@ -1,76 +1,76 @@
 export const id = 656;
 export const ids = [656];
 export const modules = {
-  56460: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      installImageBitmapTextureLoader: () => oF
+  56554: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      installImageBitmapTextureLoader: () => Fs
     });
-    var KF = IF(43343),
-      sF = IF(56463),
-      AF = IF(5021);
+    var Ps = qs(43404),
+      as = qs(56562),
+      Ys = qs(5046);
 
-    function uF(FF, cF) {
-      if ("string" === typeof FF) {
-        const IF = (0, AF.k)(FF);
-        return IF ? new Blob([(0, AF.d)(IF.base64)], {
-          type: IF.mimeType || cF
+    function bs(ss, Ms) {
+      if ("string" === typeof ss) {
+        const qs = (0, Ys.i)(ss);
+        return qs ? new Blob([(0, Ys.c)(qs.base64)], {
+          type: qs.mimeType || Ms
         }) : null
       }
-      return FF instanceof Blob ? FF : new Blob([FF], {
-        type: cF
+      return ss instanceof Blob ? ss : new Blob([ss], {
+        type: Ms
       })
     }
-    const iF = function(FF, cF, IF, KF) {
-      let AF, iF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-        bF = arguments.length > 5 ? arguments[5] : void 0,
-        oF = arguments.length > 6 ? arguments[6] : void 0;
+    const gs = function(ss, Ms, qs, Ps) {
+      let Ys, gs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+        vs = arguments.length > 5 ? arguments[5] : void 0,
+        Fs = arguments.length > 6 ? arguments[6] : void 0;
       try {
-        AF = uF(FF, iF)
+        Ys = bs(ss, gs)
       } catch {
-        AF = null
+        Ys = null
       }
-      return AF ? (createImageBitmap(AF, {
+      return Ys ? (createImageBitmap(Ys, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none",
-        ...bF
-      }).then((FF => {
-        cF(FF)
+        ...vs
+      }).then((ss => {
+        Ms(ss)
       }), (() => {
-        (0, sF.g)(FF, cF, IF, KF, iF, bF, oF)
-      })), null) : (0, sF.g)(FF, cF, IF, KF, iF, bF, oF)
+        (0, as.e)(ss, Ms, qs, Ps, gs, vs, Fs)
+      })), null) : (0, as.e)(ss, Ms, qs, Ps, gs, vs, Fs)
     };
-    let bF = "idle";
+    let vs = "idle";
 
-    function oF() {
-      "idle" === bF && "function" === typeof createImageBitmap && (bF = "pending", async function() {
-        const FF = document.createElement("canvas");
-        FF.width = 1, FF.height = 2;
-        const cF = FF.getContext("2d");
-        if (!cF) throw new Error("2d context unavailable");
-        cF.fillStyle = "#f00", cF.fillRect(0, 0, 1, 1), cF.fillStyle = "#0f0", cF.fillRect(0, 1, 1, 1);
-        const IF = uF(FF.toDataURL(), "");
-        if (!IF) throw new Error("toDataURL did not produce a base64 data URL");
-        const KF = await createImageBitmap(IF, {
+    function Fs() {
+      "idle" === vs && "function" === typeof createImageBitmap && (vs = "pending", async function() {
+        const ss = document.createElement("canvas");
+        ss.width = 1, ss.height = 2;
+        const Ms = ss.getContext("2d");
+        if (!Ms) throw new Error("2d context unavailable");
+        Ms.fillStyle = "#f00", Ms.fillRect(0, 0, 1, 1), Ms.fillStyle = "#0f0", Ms.fillRect(0, 1, 1, 1);
+        const qs = bs(ss.toDataURL(), "");
+        if (!qs) throw new Error("toDataURL did not produce a base64 data URL");
+        const Ps = await createImageBitmap(qs, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
           imageOrientation: "flipY"
         });
-        cF.drawImage(KF, 0, 0);
-        const sF = cF.getImageData(0, 0, 1, 1).data;
-        return sF[1] > sF[0]
-      }().catch((() => (bF = "idle", !1))).then((FF => {
-        "pending" === bF && (bF = "concluded"), FF && (KF.e.loadImage = iF)
+        Ms.drawImage(Ps, 0, 0);
+        const as = Ms.getImageData(0, 0, 1, 1).data;
+        return as[1] > as[0]
+      }().catch((() => (vs = "idle", !1))).then((ss => {
+        "pending" === vs && (vs = "concluded"), ss && (Ps.c.loadImage = gs)
       })))
     }
   },
-  56463: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => KF.h,
-      g: () => KF.o
+  56562: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ps.i,
+      e: () => Ps.p
     });
-    var KF = IF(43507);
-    (0, KF.w)()
+    var Ps = qs(43580);
+    (0, Ps.v)()
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,82 +1,82 @@
 export const id = 285;
 export const ids = [285];
 export const modules = {
-  43267: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      getBlockFaces: () => kF,
-      getIngameIconUrl: () => zF,
-      getItemIconUrl: () => YF,
-      getItemTextureUrl: () => QF,
-      getParticleTextureUrl: () => BF
+  43328: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      getBlockFaces: () => ds,
+      getIngameIconUrl: () => Os,
+      getItemIconUrl: () => Bs,
+      getItemTextureUrl: () => os,
+      getParticleTextureUrl: () => is
     });
-    var KF = IF(5791),
-      sF = IF(40013),
-      AF = IF(11277),
-      uF = IF(4973);
-    const iF = new Set,
-      bF = new Set;
-    let oF = null;
+    var Ps = qs(5807),
+      as = qs(40005),
+      Ys = qs(11277),
+      bs = qs(4996);
+    const gs = new Set,
+      vs = new Set;
+    let Fs = null;
 
-    function rF(FF) {
-      iF.has(FF) || (iF.add(FF), bF.add(FF), oF ??= setTimeout((() => {
-        console.warn(`Docs gallery: no default texture for ${bF.size} names`, [...bF]), bF.clear(), oF = null
+    function zs(ss) {
+      gs.has(ss) || (gs.add(ss), vs.add(ss), Fs ??= setTimeout((() => {
+        console.warn(`Docs gallery: no default texture for ${vs.size} names`, [...vs]), vs.clear(), Fs = null
       }), 1e3))
     }
 
-    function GF(FF, cF) {
+    function Xs(ss, Ms) {
       try {
-        return (0, AF.getDefaultTexture)(FF, cF).url
+        return (0, Ys.getDefaultTexture)(ss, Ms).url
       } catch {
-        return rF(FF), null
+        return zs(ss), null
       }
     }
 
-    function kF(FF) {
-      var cF, IF;
-      const AF = sF.m[FF];
-      if (!AF || AF.itemTexture || !AF.textureInfo) return null;
+    function ds(ss) {
+      var Ms, qs;
+      const Ys = as.p[ss];
+      if (!Ys || Ys.itemTexture || !Ys.textureInfo) return null;
       const {
-        textureInfo: iF,
-        texturePerSide: bF
-      } = AF, oF = FF => {
-        return "string" === typeof(cF = bF && Array.isArray(iF) ? iF[bF[FF]] : iF) ? GF(cF, uF.f.BLOCK) : cF && "object" === typeof cF && "animTextures" in cF ? GF((0, KF.m)(cF), uF.f.BLOCK) : null;
-        var cF
-      }, rF = oF(2);
-      return rF ? {
-        top: rF,
-        left: null !== (cF = oF(4)) && void 0 !== cF ? cF : rF,
-        right: null !== (IF = oF(0)) && void 0 !== IF ? IF : rF
+        textureInfo: gs,
+        texturePerSide: vs
+      } = Ys, Fs = ss => {
+        return "string" === typeof(Ms = vs && Array.isArray(gs) ? gs[vs[ss]] : gs) ? Xs(Ms, bs.j.BLOCK) : Ms && "object" === typeof Ms && "animTextures" in Ms ? Xs((0, Ps.i)(Ms), bs.j.BLOCK) : null;
+        var Ms
+      }, zs = Fs(2);
+      return zs ? {
+        top: zs,
+        left: null !== (Ms = Fs(4)) && void 0 !== Ms ? Ms : zs,
+        right: null !== (qs = Fs(0)) && void 0 !== qs ? qs : zs
       } : null
     }
 
-    function QF(FF) {
-      var cF;
-      const IF = sF.m[FF];
-      return GF(null !== (cF = null === IF || void 0 === IF ? void 0 : IF.itemTexture) && void 0 !== cF ? cF : "string" === typeof(null === IF || void 0 === IF ? void 0 : IF.textureInfo) ? IF.textureInfo : FF, uF.f.ITEM)
+    function os(ss) {
+      var Ms;
+      const qs = as.p[ss];
+      return Xs(null !== (Ms = null === qs || void 0 === qs ? void 0 : qs.itemTexture) && void 0 !== Ms ? Ms : "string" === typeof(null === qs || void 0 === qs ? void 0 : qs.textureInfo) ? qs.textureInfo : ss, bs.j.ITEM)
     }
 
-    function YF(FF) {
-      var cF, IF;
-      return sF.m[FF] ? null !== (cF = null === (IF = kF(FF)) || void 0 === IF ? void 0 : IF.top) && void 0 !== cF ? cF : QF(FF) : null
+    function Bs(ss) {
+      var Ms, qs;
+      return as.p[ss] ? null !== (Ms = null === (qs = ds(ss)) || void 0 === qs ? void 0 : qs.top) && void 0 !== Ms ? Ms : os(ss) : null
     }
 
-    function zF(FF) {
-      return GF(FF, uF.f.ICON)
+    function Os(ss) {
+      return Xs(ss, bs.j.ICON)
     }
 
-    function BF(FF) {
+    function is(ss) {
       try {
-        return IF(5090)(`./${FF}.png`)
+        return qs(5143)(`./${ss}.png`)
       } catch {
-        return rF(FF), null
+        return zs(ss), null
       }
     }
   },
-  40040: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => KF
+  40030: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Ps
     });
-    const KF = {
+    const Ps = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -238,4 +238,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

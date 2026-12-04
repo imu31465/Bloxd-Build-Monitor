@@ -1,227 +1,227 @@
 export const id = 30;
 export const ids = [30];
 export const modules = {
-  39651: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => BF,
-      i: () => SF,
-      m: () => QF,
-      p: () => tF,
-      q: () => kF,
-      s: () => VF,
-      t: () => JF
+  39585: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => is,
+      g: () => ts,
+      i: () => os,
+      k: () => Zs,
+      m: () => ds,
+      n: () => Gs,
+      q: () => Ds
     });
-    var KF = IF(36439),
-      sF = IF(3793),
-      AF = IF(3798),
-      uF = IF(10705),
-      iF = IF(1710),
-      bF = IF(39656),
-      oF = IF(83),
-      rF = IF(103),
-      GF = IF(1490);
+    var Ps = qs(36418),
+      as = qs(3841),
+      Ys = qs(3844),
+      bs = qs(10662),
+      gs = qs(1777),
+      vs = qs(39587),
+      Fs = qs(60),
+      zs = qs(74),
+      Xs = qs(1552);
 
-    function kF() {
-      var FF;
-      return (0, iF.g)(sF.f, (0, sF.J)()), (0, GF.jsx)(GF.Fragment, {
-        children: null === (FF = (0, sF.J)()) || void 0 === FF ? void 0 : FF.content
+    function ds() {
+      var ss;
+      return (0, gs.i)(as.g, (0, as.z)()), (0, Xs.jsx)(Xs.Fragment, {
+        children: null === (ss = (0, as.z)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function QF(FF) {
-      var cF;
+    function os(ss) {
+      var Ms;
       let {
-        show: IF
-      } = FF;
-      (0, iF.g)(sF.f, (0, sF.J)());
-      const bF = null === (cF = (0, sF.J)()) || void 0 === cF ? void 0 : cF.menu;
-      return (0, oF.useEffect)((() => {
-        var FF;
-        IF || (null === bF || void 0 === bF || null === (FF = bF.onClose) || void 0 === FF || FF.call(bF), (0, AF.p)())
-      }), [IF, bF]), (0, oF.useEffect)((() => IF ? (0, uF.g)(AF.x, AF.f) : void 0), [IF]), (0, GF.jsx)(KF.e, {
-        showing: IF,
+        show: qs
+      } = ss;
+      (0, gs.i)(as.g, (0, as.z)());
+      const vs = null === (Ms = (0, as.z)()) || void 0 === Ms ? void 0 : Ms.menu;
+      return (0, Fs.useEffect)((() => {
+        var ss;
+        qs || (null === vs || void 0 === vs || null === (ss = vs.onClose) || void 0 === ss || ss.call(vs), (0, Ys.o)())
+      }), [qs, vs]), (0, Fs.useEffect)((() => qs ? (0, bs.e)(Ys.x, Ys.c) : void 0), [qs]), (0, Xs.jsx)(Ps.b, {
+        showing: qs,
         globallyUniqueKey: "clientGameMenu",
-        children: null === bF || void 0 === bF ? void 0 : bF.content
+        children: null === vs || void 0 === vs ? void 0 : vs.content
       })
     }
-    const YF = new Map;
+    const Bs = new Map;
 
-    function zF(FF) {
-      let cF = YF.get(FF);
-      return cF || (cF = new bF.b, YF.set(FF, cF)), cF
+    function Os(ss) {
+      let Ms = Bs.get(ss);
+      return Ms || (Ms = new vs.c, Bs.set(ss, Ms)), Ms
     }
 
-    function BF(FF) {
+    function is(ss) {
       let {
-        placement: cF = "bottom"
-      } = FF;
-      const IF = (0, oF.useRef)(null);
-      return (0, oF.useLayoutEffect)((() => zF(cF).claim(IF.current)), [cF]), (0, GF.jsx)("div", {
-        ref: IF,
-        id: `clientGameHud-${cF}`,
+        placement: Ms = "bottom"
+      } = ss;
+      const qs = (0, Fs.useRef)(null);
+      return (0, Fs.useLayoutEffect)((() => Os(Ms).claim(qs.current)), [Ms]), (0, Xs.jsx)("div", {
+        ref: qs,
+        id: `clientGameHud-${Ms}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function JF(FF) {
-      return (0, bF.f)(zF(FF))
+    function Ds(ss) {
+      return (0, vs.e)(Os(ss))
     }
 
-    function SF(FF) {
+    function ts(ss) {
       let {
-        children: cF,
-        placement: IF = "bottom"
-      } = FF;
-      const KF = JF(IF);
-      return KF ? (0, rF.createPortal)(cF, KF) : null
+        children: Ms,
+        placement: qs = "bottom"
+      } = ss;
+      const Ps = Ds(qs);
+      return Ps ? (0, zs.createPortal)(Ms, Ps) : null
     }
-    const VF = new bF.b;
+    const Gs = new vs.c;
 
-    function tF() {
-      const FF = (0, bF.f)(VF);
-      return (0, GF.jsx)("div", {
+    function Zs() {
+      const ss = (0, vs.e)(Gs);
+      return (0, Xs.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === FF ? void 0 : {
-          "--top-hud-floor": `${FF}px`
+        style: null === ss ? void 0 : {
+          "--top-hud-floor": `${ss}px`
         },
-        children: (0, GF.jsx)(BF, {
+        children: (0, Xs.jsx)(is, {
           placement: "topCentre"
         })
       })
     }
   },
-  39529: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => CF,
-      e: () => eF,
-      h: () => DF,
-      j: () => fF,
-      k: () => MF
+  39488: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Hs,
+      e: () => cs,
+      i: () => Ss,
+      m: () => Ws,
+      p: () => Es
     });
-    var KF = IF(83),
-      sF = IF(1294),
-      AF = IF.n(sF),
-      uF = IF(4905),
-      iF = IF(440),
-      bF = IF(3761),
-      oF = IF(5247),
-      rF = IF(34),
-      GF = IF(2331),
-      kF = IF(49),
-      QF = IF(2361),
-      YF = IF(26),
-      zF = IF(2257),
-      BF = IF(1649),
-      JF = IF(10819),
-      SF = IF(2286),
-      VF = IF(1393),
-      tF = IF(39531),
-      RF = IF(1490);
-    const pF = 7e3;
+    var Ps = qs(60),
+      as = qs(1345),
+      Ys = qs.n(as),
+      bs = qs(4921),
+      gs = qs(436),
+      vs = qs(3819),
+      Fs = qs(5289),
+      zs = qs(28),
+      Xs = qs(2402),
+      ds = qs(36),
+      os = qs(2431),
+      Bs = qs(25),
+      Os = qs(2336),
+      is = qs(1740),
+      Ds = qs(10782),
+      ts = qs(2365),
+      Gs = qs(1467),
+      Zs = qs(39494),
+      Us = qs(1552);
+    const Qs = 7e3;
 
-    function fF() {
+    function Ws() {
       const {
-        loadingOverlayVisible: FF,
-        openInGameMenuName: cF,
-        openEverythingMenuName: IF
-      } = (0, YF.n)(["loadingOverlayVisible", "openInGameMenuName", "openEverythingMenuName"]), KF = (0, oF.e)();
-      return FF || null !== cF || null !== IF || KF
+        loadingOverlayVisible: ss,
+        openInGameMenuName: Ms,
+        openEverythingMenuName: qs
+      } = (0, Bs.p)(["loadingOverlayVisible", "openInGameMenuName", "openEverythingMenuName"]), Ps = (0, Fs.e)();
+      return ss || null !== Ms || null !== qs || Ps
     }
 
-    function MF(FF, cF, IF) {
-      const sF = (0, KF.useRef)(IF);
-      sF.current = IF;
-      const AF = (0, KF.useRef)({
-        card: FF,
+    function Es(ss, Ms, qs) {
+      const as = (0, Ps.useRef)(qs);
+      as.current = qs;
+      const Ys = (0, Ps.useRef)({
+        card: ss,
         ms: 0
       });
-      (0, KF.useEffect)((() => {
-        if (cF || null === FF) return;
-        AF.current.card !== FF && (AF.current = {
-          card: FF,
+      (0, Ps.useEffect)((() => {
+        if (Ms || null === ss) return;
+        Ys.current.card !== ss && (Ys.current = {
+          card: ss,
           ms: 0
         });
-        const IF = AF.current,
-          KF = performance.now(),
-          uF = setTimeout((() => {
-            sF.current()
-          }), pF - IF.ms);
+        const qs = Ys.current,
+          Ps = performance.now(),
+          bs = setTimeout((() => {
+            as.current()
+          }), Qs - qs.ms);
         return () => {
-          clearTimeout(uF), IF.ms += performance.now() - KF
+          clearTimeout(bs), qs.ms += performance.now() - Ps
         }
-      }), [cF, FF])
+      }), [Ms, ss])
     }
-    const eF = (0, KF.memo)((function() {
+    const cs = (0, Ps.memo)((function() {
       const {
-        isTouchScreen: FF
-      } = (0, YF.n)(["isTouchScreen"]), cF = (0, BF.u)();
-      (0, uF.e)();
-      const IF = (0, bF.e)("showBasicMovementControls"),
-        [sF, oF] = (0, KF.useState)("movement"),
-        GF = "movement" === sF,
-        QF = cF && !1 !== IF;
-      (0, KF.useEffect)((() => {
-        "padActions" !== sF || QF || oF("done")
-      }), [sF, QF]);
-      const zF = fF();
-      MF("done" === sF ? null : sF, zF, (() => {
-        oF("movement" === sF && (0, BF.h)() ? "padActions" : "done")
+        isTouchScreen: ss
+      } = (0, Bs.p)(["isTouchScreen"]), Ms = (0, is.B)();
+      (0, bs.d)();
+      const qs = (0, vs.i)("showBasicMovementControls"),
+        [as, Fs] = (0, Ps.useState)("movement"),
+        Xs = "movement" === as,
+        os = Ms && !1 !== qs;
+      (0, Ps.useEffect)((() => {
+        "padActions" !== as || os || Fs("done")
+      }), [as, os]);
+      const Os = Ws();
+      Es("done" === as ? null : as, Os, (() => {
+        Fs("movement" === as && (0, is.n)() ? "padActions" : "done")
       }));
-      const JF = kF.g.getItem(iF.Ub) > 2,
-        SF = (!FF || cF) && GF && !1 !== IF,
-        VF = "padActions" === sF && QF,
-        pF = (0, KF.useRef)(null);
-      (0, tF.f)(!JF && !zF && SF, pF), (0, tF.f)(!JF && !zF && VF);
-      const eF = !JF && SF;
-      return (0, KF.useEffect)((() => {
-        eF && !zF && rF.k.YG("controlsTutorialShown", "movement")
-      }), [eF, zF]), JF ? (0, RF.jsx)(xF, {
+      const Ds = ds.h.getItem(gs.Sb) > 2,
+        ts = (!ss || Ms) && Xs && !1 !== qs,
+        Gs = "padActions" === as && os,
+        Qs = (0, Ps.useRef)(null);
+      (0, Zs.f)(!Ds && !Os && ts, Qs), (0, Zs.f)(!Ds && !Os && Gs);
+      const cs = !Ds && ts;
+      return (0, Ps.useEffect)((() => {
+        cs && !Os && zs.l.ez("controlsTutorialShown", "movement")
+      }), [cs, Os]), Ds ? (0, Us.jsx)(Ks, {
         showingMovementControls: !1
-      }) : (0, RF.jsxs)(RF.Fragment, {
-        children: [SF ? (0, RF.jsxs)("div", {
-          ref: pF,
-          className: AF()("ControlsTutorialDiv", {
-            Covered: zF
+      }) : (0, Us.jsxs)(Us.Fragment, {
+        children: [ts ? (0, Us.jsxs)("div", {
+          ref: Qs,
+          className: Ys()("ControlsTutorialDiv", {
+            Covered: Os
           }),
-          children: [(0, RF.jsx)(DF, {}), (0, RF.jsx)(CF, {
+          children: [(0, Us.jsx)(Ss, {}), (0, Us.jsx)(Hs, {
             header: "Sprint",
             noaAction: "sprint"
-          }), (0, RF.jsx)(CF, {
+          }), (0, Us.jsx)(Hs, {
             header: "Jump",
             noaAction: "jump"
           })]
-        }) : null, VF && (0, RF.jsx)(LF, {
-          covered: zF
-        }), (0, RF.jsx)(xF, {
-          showingMovementControls: "done" !== sF
+        }) : null, Gs && (0, Us.jsx)(ps, {
+          covered: Os
+        }), (0, Us.jsx)(Ks, {
+          showingMovementControls: "done" !== as
         })]
       })
     }));
 
-    function DF() {
-      const FF = (0, BF.u)();
-      return (0, RF.jsxs)("div", {
+    function Ss() {
+      const ss = (0, is.B)();
+      return (0, Us.jsxs)("div", {
         className: "KeyControlDiv",
-        children: [(0, RF.jsx)("div", {
+        children: [(0, Us.jsx)("div", {
           className: "KeyHeader",
           children: "Move"
-        }), FF && (0, RF.jsx)(zF.d, {
+        }), ss && (0, Us.jsx)(Os.e, {
           noaAction: "forward"
-        }), !FF && (0, RF.jsxs)(RF.Fragment, {
-          children: [(0, RF.jsx)("div", {
+        }), !ss && (0, Us.jsxs)(Us.Fragment, {
+          children: [(0, Us.jsx)("div", {
             className: "WasdKeysTopRow",
-            children: (0, RF.jsx)(zF.d, {
+            children: (0, Us.jsx)(Os.e, {
               noaAction: "forward"
             })
-          }), (0, RF.jsxs)("div", {
+          }), (0, Us.jsxs)("div", {
             className: "WasdKeysBottomRow",
-            children: [(0, RF.jsx)(zF.d, {
+            children: [(0, Us.jsx)(Os.e, {
               noaAction: "left"
-            }), (0, RF.jsx)(zF.d, {
+            }), (0, Us.jsx)(Os.e, {
               noaAction: "backward"
-            }), (0, RF.jsx)(zF.d, {
+            }), (0, Us.jsx)(Os.e, {
               noaAction: "right"
             })]
           })]
@@ -229,124 +229,124 @@ export const modules = {
       })
     }
 
-    function LF(FF) {
+    function ps(ss) {
       let {
-        covered: cF
-      } = FF;
+        covered: Ms
+      } = ss;
       const {
-        t: IF
-      } = (0, VF.F)(), KF = (0, bF.e)("useInventory");
-      return (0, RF.jsxs)("div", {
-        className: AF()("ControlsTutorialDiv", {
-          Covered: cF
+        t: qs
+      } = (0, Gs.H)(), Ps = (0, vs.i)("useInventory");
+      return (0, Us.jsxs)("div", {
+        className: Ys()("ControlsTutorialDiv", {
+          Covered: Ms
         }),
-        children: [(0, RF.jsx)(CF, {
-          header: IF("controller:tutorialMine"),
+        children: [(0, Us.jsx)(Hs, {
+          header: qs("controller:tutorialMine"),
           noaAction: "primary-fire"
-        }), (0, RF.jsx)(CF, {
-          header: IF("controller:tutorialPlace"),
+        }), (0, Us.jsx)(Hs, {
+          header: qs("controller:tutorialPlace"),
           noaAction: "alt-fire"
-        }), !1 !== KF && (0, RF.jsx)(CF, {
-          header: IF("controller:tutorialInventory"),
+        }), !1 !== Ps && (0, Us.jsx)(Hs, {
+          header: qs("controller:tutorialInventory"),
           noaAction: "OpenInventory"
-        }), (0, RF.jsx)(CF, {
-          header: IF("controller:tutorialPause"),
+        }), (0, Us.jsx)(Hs, {
+          header: qs("controller:tutorialPause"),
           noaAction: "OpenSettings"
         })]
       })
     }
 
-    function CF(FF) {
+    function Hs(ss) {
       let {
-        header: cF,
-        noaAction: IF
-      } = FF;
-      return (0, RF.jsxs)("div", {
+        header: Ms,
+        noaAction: qs
+      } = ss;
+      return (0, Us.jsxs)("div", {
         className: "KeyControlDiv",
-        children: [(0, RF.jsx)("div", {
+        children: [(0, Us.jsx)("div", {
           className: "KeyHeader",
-          children: cF
-        }), (0, RF.jsx)(zF.d, {
-          noaAction: IF
+          children: Ms
+        }), (0, Us.jsx)(Os.e, {
+          noaAction: qs
         })]
       })
     }
 
-    function xF(FF) {
+    function Ks(ss) {
       let {
-        showingMovementControls: cF
-      } = FF;
+        showingMovementControls: Ms
+      } = ss;
       const {
-        isTouchScreen: IF
-      } = (0, YF.n)(["isTouchScreen"]), sF = (0, BF.u)(), AF = (0, SF.e)("OpenShop"), [uF, iF] = (0, KF.useState)(!1), oF = `SeenShopControls|${(0,QF.d)("connectedGame",(FF=>FF.gameNameWithVariation))}`, zF = () => (!(0, BF.h)() || null !== (0, JF.d)("OpenShop")) && !kF.g.getItem(oF) && GF.b.get("shopInfo") && !cF, VF = () => (iF(!0), kF.g.setItem(oF, !0), (0, BF.h)() || rF.k.YG("showShopTouchTutorial"), setTimeout((() => {
-        iF(!1)
+        isTouchScreen: qs
+      } = (0, Bs.p)(["isTouchScreen"]), as = (0, is.B)(), Ys = (0, ts.e)("OpenShop"), [bs, gs] = (0, Ps.useState)(!1), Fs = `SeenShopControls|${(0,os.f)("connectedGame",(ss=>ss.gameNameWithVariation))}`, Os = () => (!(0, is.n)() || null !== (0, Ds.c)("OpenShop")) && !ds.h.getItem(Fs) && Xs.d.get("shopInfo") && !Ms, Gs = () => (gs(!0), ds.h.setItem(Fs, !0), (0, is.n)() || zs.l.ez("showShopTouchTutorial"), setTimeout((() => {
+        gs(!1)
       }), 7e3));
-      (0, KF.useEffect)((() => {
-        let FF;
-        const cF = rF.k.subscribe("showShopTutorial", (() => {
-          zF() && (FF = VF())
+      (0, Ps.useEffect)((() => {
+        let ss;
+        const Ms = zs.l.subscribe("showShopTutorial", (() => {
+          Os() && (ss = Gs())
         }));
         return () => {
-          clearTimeout(FF), rF.k.unsubscribe(cF)
+          clearTimeout(ss), zs.l.unsubscribe(Ms)
         }
-      }), [cF]);
-      const tF = (0, KF.useRef)();
-      return (0, bF.d)("currencyAmounts", (FF => {
-        if (zF()) {
-          let IF = !1;
-          const KF = GF.b.get("shopInfo");
-          for (const sF in KF) {
-            for (const AF in KF[sF].items) {
-              var cF;
-              const uF = KF[sF].items[AF];
-              if (void 0 !== uF.currency && FF[uF.currency] && uF.cost <= FF[uF.currency].amount && (null === (cF = uF.hidden) || void 0 === cF || !cF)) {
-                IF = !0;
+      }), [Ms]);
+      const Zs = (0, Ps.useRef)();
+      return (0, vs.h)("currencyAmounts", (ss => {
+        if (Os()) {
+          let qs = !1;
+          const Ps = Xs.d.get("shopInfo");
+          for (const as in Ps) {
+            for (const Ys in Ps[as].items) {
+              var Ms;
+              const bs = Ps[as].items[Ys];
+              if (void 0 !== bs.currency && ss[bs.currency] && bs.cost <= ss[bs.currency].amount && (null === (Ms = bs.hidden) || void 0 === Ms || !Ms)) {
+                qs = !0;
                 break
               }
             }
-            if (IF) break
+            if (qs) break
           }
-          IF && (tF.current = VF())
+          qs && (Zs.current = Gs())
         }
-      })), (0, KF.useEffect)((() => () => {
-        clearTimeout(tF.current)
-      }), [cF]), !uF || sF && !AF ? null : (0, RF.jsx)("div", {
+      })), (0, Ps.useEffect)((() => () => {
+        clearTimeout(Zs.current)
+      }), [Ms]), !bs || as && !Ys ? null : (0, Us.jsx)("div", {
         className: "ControlsTutorialDiv",
-        children: IF && !sF ? null : (0, RF.jsx)(CF, {
+        children: qs && !as ? null : (0, Us.jsx)(Hs, {
           header: "Shop",
           noaAction: "OpenShop"
         })
       })
     }
   },
-  39637: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => zF,
-      i: () => YF,
-      m: () => VF,
-      o: () => JF,
-      q: () => SF,
-      s: () => BF,
-      u: () => QF
+  39575: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => Os,
+      f: () => Bs,
+      j: () => Gs,
+      k: () => Ds,
+      o: () => ts,
+      p: () => is,
+      s: () => os
     });
-    var KF = IF(83),
-      sF = IF(1294),
-      AF = IF.n(sF),
-      uF = IF(39632),
-      iF = IF(34),
-      bF = IF(3740),
-      oF = IF(1731),
-      rF = IF(5187),
-      GF = IF(39645),
-      kF = IF(1490);
+    var Ps = qs(60),
+      as = qs(1345),
+      Ys = qs.n(as),
+      bs = qs(39567),
+      gs = qs(28),
+      vs = qs(3793),
+      Fs = qs(1808),
+      zs = qs(5226),
+      Xs = qs(39581),
+      ds = qs(1552);
 
-    function QF(FF, cF) {
-      const IF = (0, KF.useRef)(null);
-      return (0, KF.useLayoutEffect)((() => (uF.g.set(FF, IF.current, cF), () => {
-        uF.g.set(FF, null)
-      })), [FF, cF]), IF
+    function os(ss, Ms) {
+      const qs = (0, Ps.useRef)(null);
+      return (0, Ps.useLayoutEffect)((() => (bs.h.set(ss, qs.current, Ms), () => {
+        bs.h.set(ss, null)
+      })), [ss, Ms]), qs
     }
-    const YF = {
+    const Bs = {
         Crouch: "C",
         Jump: "J",
         Use: "U",
@@ -357,604 +357,604 @@ export const modules = {
         Zoom: "Z",
         Drop: "D"
       },
-      zF = (0, KF.forwardRef)((function(FF, cF) {
+      Os = (0, Ps.forwardRef)((function(ss, Ms) {
         let {
-          slot: IF,
-          canvasZone: sF = !1,
-          lit: uF = !1,
-          label: bF,
-          className: oF,
-          children: GF,
-          ...QF
-        } = FF;
-        return (0, KF.useEffect)((() => (iF.k.YG(rF.b), () => {
-          iF.k.YG(rF.b)
-        })), []), (0, kF.jsx)("div", {
-          ref: cF,
-          className: AF()("TouchKeyHit", `TouchSlot${IF}`, oF, {
-            CanvasZone: sF
+          slot: qs,
+          canvasZone: as = !1,
+          lit: bs = !1,
+          label: vs,
+          className: Fs,
+          children: Xs,
+          ...os
+        } = ss;
+        return (0, Ps.useEffect)((() => (gs.l.ez(zs.c), () => {
+          gs.l.ez(zs.c)
+        })), []), (0, ds.jsx)("div", {
+          ref: Ms,
+          className: Ys()("TouchKeyHit", `TouchSlot${qs}`, Fs, {
+            CanvasZone: as
           }),
-          ...QF,
-          children: (0, kF.jsxs)("div", {
-            className: AF()("TouchKey", {
-              Lit: uF,
-              Labelled: void 0 !== bF
+          ...os,
+          children: (0, ds.jsxs)("div", {
+            className: Ys()("TouchKey", {
+              Lit: bs,
+              Labelled: void 0 !== vs
             }),
-            children: [GF, void 0 !== bF && (0, kF.jsx)("span", {
+            children: [Xs, void 0 !== vs && (0, ds.jsx)("span", {
               className: "TouchKeyLabel",
-              children: bF
+              children: vs
             })]
           })
         })
       }));
 
-    function BF(FF, cF) {
-      (0, KF.useEffect)((() => () => {
-        cF.current && (cF.current = !1, (0, bF.E)(FF, !1, {
+    function is(ss, Ms) {
+      (0, Ps.useEffect)((() => () => {
+        Ms.current && (Ms.current = !1, (0, vs.B)(ss, !1, {
           isTrusted: !0,
           timeStamp: performance.now()
         }))
       }), [])
     }
 
-    function JF(FF) {
-      const cF = cF => IF => {
-        (0, oF.h)(IF.currentTarget, cF), FF(cF, IF.nativeEvent)
+    function Ds(ss) {
+      const Ms = Ms => qs => {
+        (0, Fs.j)(qs.currentTarget, Ms), ss(Ms, qs.nativeEvent)
       };
       return {
-        onPointerDown: cF(!0),
-        onPointerUp: cF(!1),
-        onPointerCancel: cF(!1)
+        onPointerDown: Ms(!0),
+        onPointerUp: Ms(!1),
+        onPointerCancel: Ms(!1)
       }
     }
 
-    function SF(FF, cF) {
-      const IF = (0, KF.useRef)(!1);
-      BF(FF, IF);
-      const sF = (0, KF.useRef)(null),
-        AF = (cF, KF) => {
-          cF && IF.current && (0, bF.E)(FF, !1, KF), IF.current = cF, (0, bF.E)(FF, cF, KF)
+    function ts(ss, Ms) {
+      const qs = (0, Ps.useRef)(!1);
+      is(ss, qs);
+      const as = (0, Ps.useRef)(null),
+        Ys = (Ms, Ps) => {
+          Ms && qs.current && (0, vs.B)(ss, !1, Ps), qs.current = Ms, (0, vs.B)(ss, Ms, Ps)
         },
-        uF = () => {
-          IF.current && (sF.current && (0, oF.h)(sF.current, !1), AF(!1, {
+        bs = () => {
+          qs.current && (as.current && (0, Fs.j)(as.current, !1), Ys(!1, {
             isTrusted: !0,
             timeStamp: performance.now()
           }))
         };
-      (0, KF.useEffect)((() => {
-        cF || uF()
-      }), [cF]);
-      const iF = (0, GF.b)(uF, {
+      (0, Ps.useEffect)((() => {
+        Ms || bs()
+      }), [Ms]);
+      const gs = (0, Xs.b)(bs, {
         pressesOnPointerDown: !0
       });
       return {
-        keyRef: sF,
+        keyRef: as,
         handlers: {
-          ...iF,
-          ...JF(AF)
+          ...gs,
+          ...Ds(Ys)
         }
       }
     }
 
-    function VF(FF, cF) {
-      return FF.filter((FF => null !== FF)).slice(0, cF.length).map(((FF, IF) => {
-        const sF = cF[IF];
-        return (0, kF.jsx)(KF.Fragment, {
-          children: FF.render(sF)
-        }, `${FF.id}:${sF}`)
+    function Gs(ss, Ms) {
+      return ss.filter((ss => null !== ss)).slice(0, Ms.length).map(((ss, qs) => {
+        const as = Ms[qs];
+        return (0, ds.jsx)(Ps.Fragment, {
+          children: ss.render(as)
+        }, `${ss.id}:${as}`)
       }))
     }
   },
-  36439: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => AF
+  36418: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Ys
     });
-    var KF = IF(5867),
-      sF = IF(5869);
+    var Ps = qs(5879),
+      as = qs(5881);
 
-    function AF(FF) {
+    function Ys(ss) {
       let {
-        children: cF,
-        showing: IF,
-        globallyUniqueKey: AF,
-        alwaysMountChildren: uF = !1,
-        doGameplayStartStopOnShow: iF = !0,
-        keepsMovement: bF = !1
-      } = FF;
-      return (0, sF.e)(!0, IF, AF, bF), (0, KF.d)(iF, IF), IF || uF ? cF : null
+        children: Ms,
+        showing: qs,
+        globallyUniqueKey: Ys,
+        alwaysMountChildren: bs = !1,
+        doGameplayStartStopOnShow: gs = !0,
+        keepsMovement: vs = !1
+      } = ss;
+      return (0, as.c)(!0, qs, Ys, vs), (0, Ps.d)(gs, qs), qs || bs ? Ms : null
     }
   },
-  39531: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => bF,
-      f: () => iF,
-      h: () => oF
+  39494: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => vs,
+      f: () => gs,
+      j: () => Fs
     });
-    var KF = IF(83);
-    const sF = new Set,
-      AF = new Set;
+    var Ps = qs(60);
+    const as = new Set,
+      Ys = new Set;
 
-    function uF() {
-      for (const FF of AF) FF()
+    function bs() {
+      for (const ss of Ys) ss()
     }
 
-    function iF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      (0, KF.useEffect)((() => FF ? function() {
-        const FF = {
+    function gs(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      (0, Ps.useEffect)((() => ss ? function() {
+        const ss = {
           element: arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null
         };
-        return sF.add(FF), uF(), () => {
-          sF.delete(FF) && uF()
+        return as.add(ss), bs(), () => {
+          as.delete(ss) && bs()
         }
-      }(cF) : void 0), [FF, cF]), (0, KF.useEffect)((() => {
-        FF && uF()
-      }), [FF, IF])
+      }(Ms) : void 0), [ss, Ms]), (0, Ps.useEffect)((() => {
+        ss && bs()
+      }), [ss, qs])
     }
 
-    function bF() {
-      const FF = [];
+    function vs() {
+      const ss = [];
       for (const {
-          element: IF
+          element: qs
         }
-        of sF) {
-        var cF;
-        if (null === IF) return {
+        of as) {
+        var Ms;
+        if (null === qs) return {
           anywhere: !0,
           boxes: []
         };
-        const KF = null === (cF = IF.current) || void 0 === cF ? void 0 : cF.getBoundingClientRect();
-        KF && KF.width > 0 && FF.push(KF)
+        const Ps = null === (Ms = qs.current) || void 0 === Ms ? void 0 : Ms.getBoundingClientRect();
+        Ps && Ps.width > 0 && ss.push(Ps)
       }
       return {
         anywhere: !1,
-        boxes: FF
+        boxes: ss
       }
     }
 
-    function oF(FF) {
-      return AF.add(FF), () => {
-        AF.delete(FF)
+    function Fs(ss) {
+      return Ys.add(ss), () => {
+        Ys.delete(ss)
       }
     }
   },
-  39645: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => uF
+  39581: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => bs
     });
-    var KF = IF(83);
-    const sF = new Set;
+    var Ps = qs(60);
+    const as = new Set;
 
-    function AF(FF) {
-      const cF = new Set(Array.from(FF.touches, (FF => FF.identifier)));
-      for (const IF of sF) {
-        for (const FF of IF.ids) cF.has(FF) || IF.ids.delete(FF);
-        if (0 === IF.ids.size) {
-          sF.delete(IF);
-          IF.pressesOnPointerDown && "touchstart" === FF.type && Array.from(FF.changedTouches).some((FF => FF.target instanceof Node && IF.element.contains(FF.target))) || IF.release()
+    function Ys(ss) {
+      const Ms = new Set(Array.from(ss.touches, (ss => ss.identifier)));
+      for (const qs of as) {
+        for (const ss of qs.ids) Ms.has(ss) || qs.ids.delete(ss);
+        if (0 === qs.ids.size) {
+          as.delete(qs);
+          qs.pressesOnPointerDown && "touchstart" === ss.type && Array.from(ss.changedTouches).some((ss => ss.target instanceof Node && qs.element.contains(ss.target))) || qs.release()
         }
       }
     }
     if ("undefined" !== typeof window)
-      for (const iF of ["touchstart", "touchmove"]) window.addEventListener(iF, AF, {
+      for (const gs of ["touchstart", "touchmove"]) window.addEventListener(gs, Ys, {
         capture: !0,
         passive: !0
       });
 
-    function uF(FF) {
+    function bs(ss) {
       let {
-        pressesOnPointerDown: cF = !1
+        pressesOnPointerDown: Ms = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const IF = (0, KF.useRef)(FF);
-      IF.current = FF;
-      const AF = (0, KF.useRef)({
+      const qs = (0, Ps.useRef)(ss);
+      qs.current = ss;
+      const Ys = (0, Ps.useRef)({
         ids: new Set,
         element: null,
-        pressesOnPointerDown: cF,
+        pressesOnPointerDown: Ms,
         release: () => {
-          IF.current()
+          qs.current()
         }
       });
-      (0, KF.useEffect)((() => {
-        const FF = AF.current;
+      (0, Ps.useEffect)((() => {
+        const ss = Ys.current;
         return () => {
-          sF.delete(FF), FF.ids.clear()
+          as.delete(ss), ss.ids.clear()
         }
       }), []);
-      const uF = FF => {
-        const cF = AF.current;
-        for (const IF of Array.from(FF.changedTouches)) cF.ids.delete(IF.identifier);
-        0 === cF.ids.size && sF.delete(cF)
+      const bs = ss => {
+        const Ms = Ys.current;
+        for (const qs of Array.from(ss.changedTouches)) Ms.ids.delete(qs.identifier);
+        0 === Ms.ids.size && as.delete(Ms)
       };
       return {
-        onTouchStart: FF => {
-          const cF = AF.current;
-          cF.element = FF.currentTarget;
-          for (const IF of Array.from(FF.changedTouches)) IF.target instanceof Node && FF.currentTarget.contains(IF.target) && cF.ids.add(IF.identifier);
-          cF.ids.size > 0 && sF.add(cF)
+        onTouchStart: ss => {
+          const Ms = Ys.current;
+          Ms.element = ss.currentTarget;
+          for (const qs of Array.from(ss.changedTouches)) qs.target instanceof Node && ss.currentTarget.contains(qs.target) && Ms.ids.add(qs.identifier);
+          Ms.ids.size > 0 && as.add(Ms)
         },
-        onTouchEnd: uF,
-        onTouchCancel: uF
+        onTouchEnd: bs,
+        onTouchCancel: bs
       }
     }
   },
-  36654: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF,
-      h: () => bF,
-      l: () => oF,
-      n: () => rF,
-      r: () => zF
+  36604: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => gs,
+      e: () => vs,
+      g: () => Fs,
+      k: () => zs,
+      o: () => Os
     });
-    var KF = IF(83),
-      sF = IF(4905),
-      AF = IF(3874),
-      uF = IF(34);
-    const iF = 8,
-      bF = "InGameHeaderContainer",
-      oF = "TopRightElements";
+    var Ps = qs(60),
+      as = qs(4921),
+      Ys = qs(3933),
+      bs = qs(28);
+    const gs = 8,
+      vs = "InGameHeaderContainer",
+      Fs = "TopRightElements";
 
-    function rF(FF) {
-      const [cF] = (0, sF.e)(), [IF, AF] = (0, KF.useState)(!1);
-      return (0, KF.useLayoutEffect)((() => {
-        if (!FF) return;
-        const cF = document.querySelector(`.${bF}`),
-          IF = document.querySelector(`.${oF}`),
-          KF = () => {
-            const KF = FF.getBoundingClientRect(),
-              sF = cF ? cF.getBoundingClientRect().right : 0,
-              uF = IF ? IF.getBoundingClientRect().left : window.innerWidth,
-              bF = KF.left < sF + iF,
-              oF = KF.right > uF - iF;
-            AF(bF || oF)
+    function zs(ss) {
+      const [Ms] = (0, as.d)(), [qs, Ys] = (0, Ps.useState)(!1);
+      return (0, Ps.useLayoutEffect)((() => {
+        if (!ss) return;
+        const Ms = document.querySelector(`.${vs}`),
+          qs = document.querySelector(`.${Fs}`),
+          Ps = () => {
+            const Ps = ss.getBoundingClientRect(),
+              as = Ms ? Ms.getBoundingClientRect().right : 0,
+              bs = qs ? qs.getBoundingClientRect().left : window.innerWidth,
+              vs = Ps.left < as + gs,
+              Fs = Ps.right > bs - gs;
+            Ys(vs || Fs)
           };
-        KF();
-        const sF = new ResizeObserver(KF);
-        return sF.observe(FF), cF && sF.observe(cF), IF && sF.observe(IF), () => {
-          sF.disconnect()
+        Ps();
+        const as = new ResizeObserver(Ps);
+        return as.observe(ss), Ms && as.observe(Ms), qs && as.observe(qs), () => {
+          as.disconnect()
         }
-      }), [FF, cF]), IF
+      }), [ss, Ms]), qs
     }
-    const GF = `.InGameUi .${bF}`,
-      kF = [GF, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      QF = 1e3,
-      YF = {
+    const Xs = `.InGameUi .${vs}`,
+      ds = [Xs, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      os = 1e3,
+      Bs = {
         top: null,
         bottom: null
       };
 
-    function zF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF,
-        IF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [sF, bF] = (0, KF.useState)(YF), oF = (0, KF.useRef)(null);
-      return (0, KF.useLayoutEffect)((() => {
-        if (!FF) return;
-        const KF = new ResizeObserver((() => {
-          YF()
+    function Os(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
+        qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [as, vs] = (0, Ps.useState)(Bs), Fs = (0, Ps.useRef)(null);
+      return (0, Ps.useLayoutEffect)((() => {
+        if (!ss) return;
+        const Ps = new ResizeObserver((() => {
+          Bs()
         }));
-        KF.observe(FF), cF && cF !== FF && KF.observe(cF);
-        let sF = [];
+        Ps.observe(ss), Ms && Ms !== ss && Ps.observe(Ms);
+        let as = [];
 
-        function rF(FF, cF) {
-          bF((IF => IF.top === FF && IF.bottom === cF ? IF : {
-            top: FF,
-            bottom: cF
+        function zs(ss, Ms) {
+          vs((qs => qs.top === ss && qs.bottom === Ms ? qs : {
+            top: ss,
+            bottom: Ms
           }))
         }
 
-        function YF() {
-          var AF, uF, bF;
-          const oF = FF.getBoundingClientRect(),
-            QF = Math.ceil(oF.bottom),
-            YF = function() {
-              const FF = kF.map((FF => document.querySelector(FF))).filter((FF => null !== FF));
-              for (const cF of FF) sF.includes(cF) || KF.observe(cF);
-              for (const cF of sF) FF.includes(cF) || KF.unobserve(cF);
-              return sF = FF, FF
+        function Bs() {
+          var Ys, bs, vs;
+          const Fs = ss.getBoundingClientRect(),
+            os = Math.ceil(Fs.bottom),
+            Bs = function() {
+              const ss = ds.map((ss => document.querySelector(ss))).filter((ss => null !== ss));
+              for (const Ms of ss) as.includes(Ms) || Ps.observe(Ms);
+              for (const Ms of as) ss.includes(Ms) || Ps.unobserve(Ms);
+              return as = ss, ss
             }(),
-            zF = YF.filter((FF => {
-              const cF = FF.getBoundingClientRect();
-              return cF.width > 0 && cF.height > 0 && oF.left < cF.right + iF && oF.right > cF.left - iF
+            Os = Bs.filter((ss => {
+              const Ms = ss.getBoundingClientRect();
+              return Ms.width > 0 && Ms.height > 0 && Fs.left < Ms.right + gs && Fs.right > Ms.left - gs
             }));
-          if (0 === zF.length && !IF) return void rF(null, QF);
-          const BF = YF.find((FF => FF.matches(GF))),
-            JF = Math.max(null !== (AF = null === BF || void 0 === BF ? void 0 : BF.getBoundingClientRect().bottom) && void 0 !== AF ? AF : 0, ...zF.map((FF => FF.getBoundingClientRect().bottom))),
-            SF = null !== (uF = null === cF || void 0 === cF || null === (bF = cF.offsetParent) || void 0 === bF ? void 0 : bF.getBoundingClientRect().top) && void 0 !== uF ? uF : 0;
-          rF(Math.ceil(JF + iF / 2) - Math.round(SF), QF)
+          if (0 === Os.length && !qs) return void zs(null, os);
+          const is = Bs.find((ss => ss.matches(Xs))),
+            Ds = Math.max(null !== (Ys = null === is || void 0 === is ? void 0 : is.getBoundingClientRect().bottom) && void 0 !== Ys ? Ys : 0, ...Os.map((ss => ss.getBoundingClientRect().bottom))),
+            ts = null !== (bs = null === Ms || void 0 === Ms || null === (vs = Ms.offsetParent) || void 0 === vs ? void 0 : vs.getBoundingClientRect().top) && void 0 !== bs ? bs : 0;
+          zs(Math.ceil(Ds + gs / 2) - Math.round(ts), os)
         }
-        oF.current = YF;
-        const zF = setInterval(YF, QF);
-        YF(), window.addEventListener("resize", YF);
-        const BF = (0, uF.o)(AF.e, YF);
+        Fs.current = Bs;
+        const Os = setInterval(Bs, os);
+        Bs(), window.addEventListener("resize", Bs);
+        const is = (0, bs.o)(Ys.c, Bs);
         return () => {
-          oF.current = null, KF.disconnect(), clearInterval(zF), window.removeEventListener("resize", YF), BF()
+          Fs.current = null, Ps.disconnect(), clearInterval(Os), window.removeEventListener("resize", Bs), is()
         }
-      }), [FF, cF, IF]), (0, KF.useLayoutEffect)((() => {
-        var FF;
-        null === (FF = oF.current) || void 0 === FF || FF.call(oF)
-      }), [sF.top]), sF
+      }), [ss, Ms, qs]), (0, Ps.useLayoutEffect)((() => {
+        var ss;
+        null === (ss = Fs.current) || void 0 === ss || ss.call(Fs)
+      }), [as.top]), as
     }
   },
-  39684: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF,
-      e: () => sF,
-      f: () => AF
+  39622: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => bs,
+      h: () => as,
+      l: () => Ys
     });
-    var KF = IF(83);
+    var Ps = qs(60);
 
-    function sF(FF) {
-      return iF(FF, bF)
+    function as(ss) {
+      return gs(ss, vs)
     }
 
-    function AF(FF) {
-      return iF(FF, oF)
+    function Ys(ss) {
+      return gs(ss, Fs)
     }
 
-    function uF(FF) {
-      return `${Math.floor(FF/60)}:${String(FF%60).padStart(2,"0")}`
+    function bs(ss) {
+      return `${Math.floor(ss/60)}:${String(ss%60).padStart(2,"0")}`
     }
 
-    function iF(FF, cF) {
-      const [, IF] = (0, KF.useState)(null);
-      return (0, KF.useEffect)((() => {
-        if (0 === FF) return;
-        const KF = window.setInterval((() => {
-          const KF = cF(FF);
-          IF((cF => (null === cF || void 0 === cF ? void 0 : cF.endsAt) === FF && cF.value === KF ? cF : {
-            endsAt: FF,
-            value: KF
+    function gs(ss, Ms) {
+      const [, qs] = (0, Ps.useState)(null);
+      return (0, Ps.useEffect)((() => {
+        if (0 === ss) return;
+        const Ps = window.setInterval((() => {
+          const Ps = Ms(ss);
+          qs((Ms => (null === Ms || void 0 === Ms ? void 0 : Ms.endsAt) === ss && Ms.value === Ps ? Ms : {
+            endsAt: ss,
+            value: Ps
           }))
         }), 250);
         return () => {
-          window.clearInterval(KF)
+          window.clearInterval(Ps)
         }
-      }), [FF, cF]), cF(FF)
+      }), [ss, Ms]), Ms(ss)
     }
 
-    function bF(FF) {
-      return (FF - performance.now()) / 1e3
+    function vs(ss) {
+      return (ss - performance.now()) / 1e3
     }
 
-    function oF(FF) {
-      return Math.max(0, Math.ceil(bF(FF)))
+    function Fs(ss) {
+      return Math.max(0, Math.ceil(vs(ss)))
     }
   },
-  10819: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF,
-      f: () => oF,
-      h: () => GF,
-      k: () => rF,
-      m: () => bF,
-      o: () => QF
+  10782: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => gs,
+      g: () => Fs,
+      j: () => Xs,
+      l: () => zs,
+      n: () => vs,
+      o: () => os
     });
-    var KF = IF(34),
-      sF = IF(2293),
-      AF = IF(1661),
-      uF = IF(1649);
-    const iF = FF => {
-        var cF, IF;
-        return (0, uF.h)() && null !== (cF = null === (IF = (0, AF.g)()) || void 0 === IF ? void 0 : IF.getGlyphForNoaAction(FF)) && void 0 !== cF ? cF : null
+    var Ps = qs(28),
+      as = qs(2372),
+      Ys = qs(1755),
+      bs = qs(1740);
+    const gs = ss => {
+        var Ms, qs;
+        return (0, bs.n)() && null !== (Ms = null === (qs = (0, Ys.f)()) || void 0 === qs ? void 0 : qs.getGlyphForNoaAction(ss)) && void 0 !== Ms ? Ms : null
       },
-      bF = "controllerGlyph:",
-      oF = FF => {
-        var cF, IF;
-        return null !== (cF = null === (IF = (0, AF.g)()) || void 0 === IF ? void 0 : IF.getPadGlyphIconName(FF)) && void 0 !== cF ? cF : `${bF}xbox/${FF}`
+      vs = "controllerGlyph:",
+      Fs = ss => {
+        var Ms, qs;
+        return null !== (Ms = null === (qs = (0, Ys.f)()) || void 0 === qs ? void 0 : qs.getPadGlyphIconName(ss)) && void 0 !== Ms ? Ms : `${vs}xbox/${ss}`
       },
-      rF = FF => FF.startsWith(bF),
-      GF = FF => {
-        var cF, IF;
-        return rF(FF) && null !== (cF = null === (IF = (0, AF.g)()) || void 0 === IF ? void 0 : IF.getPadGlyphIconUrl(FF)) && void 0 !== cF ? cF : null
+      zs = ss => ss.startsWith(vs),
+      Xs = ss => {
+        var Ms, qs;
+        return zs(ss) && null !== (Ms = null === (qs = (0, Ys.f)()) || void 0 === qs ? void 0 : qs.getPadGlyphIconUrl(ss)) && void 0 !== Ms ? Ms : null
       },
-      kF = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", uF.c, sF.e, sF.d],
-      QF = FF => {
-        const cF = kF.map((cF => KF.k.subscribe(cF, FF)));
+      ds = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", bs.e, as.f, as.c],
+      os = ss => {
+        const Ms = ds.map((Ms => Ps.l.subscribe(Ms, ss)));
         return () => {
-          for (const FF of cF) KF.k.unsubscribe(FF)
+          for (const ss of Ms) Ps.l.unsubscribe(ss)
         }
       }
   },
-  10705: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => AF,
-      g: () => sF
+  10662: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => Ys,
+      e: () => as
     });
-    let KF = null;
-    const sF = function(FF) {
-        const cF = {
-          cycle: FF,
+    let Ps = null;
+    const as = function(ss) {
+        const Ms = {
+          cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return KF = cF, () => {
-          KF === cF && (KF = null)
+        return Ps = Ms, () => {
+          Ps === Ms && (Ps = null)
         }
       },
-      AF = () => {
-        var FF;
-        return null !== (FF = KF) && void 0 !== FF && FF.canCycle() ? KF.cycle : null
+      Ys = () => {
+        var ss;
+        return null !== (ss = Ps) && void 0 !== ss && ss.canCycle() ? Ps.cycle : null
       }
   },
-  41549: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => AF,
-      h: () => sF
+  41589: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Ys,
+      f: () => as
     });
-    var KF = IF(450);
-    const sF = (0, KF.Qb)([0, 0, -1]),
-      AF = [{
+    var Ps = qs(450);
+    const as = (0, Ps.Wb)([0, 0, -1]),
+      Ys = [{
         name: "S",
-        bearing: (0, KF.Qb)([0, 0, 1])
+        bearing: (0, Ps.Wb)([0, 0, 1])
       }, {
         name: "E",
-        bearing: (0, KF.Qb)([-1, 0, 0])
+        bearing: (0, Ps.Wb)([-1, 0, 0])
       }, {
         name: "N",
-        bearing: sF
+        bearing: as
       }, {
         name: "W",
-        bearing: (0, KF.Qb)([1, 0, 0])
+        bearing: (0, Ps.Wb)([1, 0, 0])
       }]
   },
-  41546: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => sF,
-      e: () => AF
+  41581: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => as,
+      d: () => Ys
     });
-    var KF = IF(41549);
+    var Ps = qs(41589);
 
-    function sF(FF, cF, IF) {
-      return [100 * (IF.mapMaxX - FF) / (IF.mapMaxX - IF.mapMinX), 100 * (cF - IF.mapMinZ) / (IF.mapMaxZ - IF.mapMinZ)]
+    function as(ss, Ms, qs) {
+      return [100 * (qs.mapMaxX - ss) / (qs.mapMaxX - qs.mapMinX), 100 * (Ms - qs.mapMinZ) / (qs.mapMaxZ - qs.mapMinZ)]
     }
 
-    function AF(FF, cF, IF, AF) {
-      const [uF, iF] = sF(FF, cF, AF), bF = KF.h - IF;
+    function Ys(ss, Ms, qs, Ys) {
+      const [bs, gs] = as(ss, Ms, Ys), vs = Ps.f - qs;
       return {
-        rotation: bF,
-        transform: `rotate(${bF}rad) translate(-${uF}%, -${iF}%)`
+        rotation: vs,
+        transform: `rotate(${vs}rad) translate(-${bs}%, -${gs}%)`
       }
     }
   },
-  42176: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => KF,
-      e: () => AF
+  42266: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Ps,
+      c: () => Ys
     });
-    const KF = 1 / .6,
-      sF = {
+    const Ps = 1 / .6,
+      as = {
         kind: "smokePuff"
       };
-    class AF {
-      constructor(FF, cF, IF) {
-        this.style = FF, this.capacity = cF, this.half = IF, this.particles = null, this.lastFrame = -1
+    class Ys {
+      constructor(ss, Ms, qs) {
+        this.style = ss, this.capacity = Ms, this.half = qs, this.particles = null, this.lastFrame = -1
       }
-      emit(FF, cF, IF) {
-        let AF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        return IF !== this.lastFrame && (this.lastFrame = IF, this.particles || (this.particles = FF.createParticles(function(FF, cF) {
+      emit(ss, Ms, qs) {
+        let Ys = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        return qs !== this.lastFrame && (this.lastFrame = qs, this.particles || (this.particles = ss.createParticles(function(ss, Ms) {
           const [
-            [IF, AF, uF],
-            [iF, bF, oF]
-          ] = FF.colours;
+            [qs, Ys, bs],
+            [gs, vs, Fs]
+          ] = ss.colours;
           return {
-            texture: FF.soft ? sF : "square_particle",
-            capacity: cF,
-            minLifeTime: FF.life[0] / KF,
-            maxLifeTime: FF.life[1] / KF,
-            minEmitPower: FF.power[0] * KF,
-            maxEmitPower: FF.power[1] * KF,
-            minSize: FF.size[0],
-            maxSize: FF.size[1],
+            texture: ss.soft ? as : "square_particle",
+            capacity: Ms,
+            minLifeTime: ss.life[0] / Ps,
+            maxLifeTime: ss.life[1] / Ps,
+            minEmitPower: ss.power[0] * Ps,
+            maxEmitPower: ss.power[1] * Ps,
+            minSize: ss.size[0],
+            maxSize: ss.size[1],
             emitRate: 0,
-            gravity: [0, FF.lift * KF * KF, 0],
-            dir1: [-FF.spread, 1, -FF.spread],
-            dir2: [FF.spread, 1, FF.spread],
+            gravity: [0, ss.lift * Ps * Ps, 0],
+            dir1: [-ss.spread, 1, -ss.spread],
+            dir2: [ss.spread, 1, ss.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [IF, AF, uF, FF.alpha],
-              maxColor: [iF, bF, oF, FF.alpha]
+              minColor: [qs, Ys, bs, ss.alpha],
+              maxColor: [gs, vs, Fs, ss.alpha]
             }, {
               timeFraction: 1,
-              minColor: [IF, AF, uF, 0],
-              maxColor: [iF, bF, oF, 0]
+              minColor: [qs, Ys, bs, 0],
+              maxColor: [gs, vs, Fs, 0]
             }],
-            blendMode: FF.blendMode
+            blendMode: ss.blendMode
           }
         }(this.style, this.capacity), {
-          pos: cF,
+          pos: Ms,
           half: this.half
-        })), this.particles.moveTo(cF, this.half), this.particles.emit(AF), !0)
+        })), this.particles.moveTo(Ms, this.half), this.particles.emit(Ys), !0)
       }
       dispose() {
-        var FF;
-        null === (FF = this.particles) || void 0 === FF || FF.stop(), this.particles = null
+        var ss;
+        null === (ss = this.particles) || void 0 === ss || ss.stop(), this.particles = null
       }
     }
   },
-  42619: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => sF
+  42702: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => as
     });
-    var KF = IF(120);
-    class sF {
-      constructor(FF, cF) {
-        this.api = FF, this.style = cF, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, KF.isMobile)() ? cF.touch : cF.desktop;
+    var Ps = qs(90);
+    class as {
+      constructor(ss, Ms) {
+        this.api = ss, this.style = Ms, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, Ps.isMobile)() ? Ms.touch : Ms.desktop;
         const {
-          half: IF,
-          low: sF,
-          high: AF
-        } = cF.box;
-        this.boxHalfExtents = [IF, (AF - sF) / 2, IF]
+          half: qs,
+          low: as,
+          high: Ys
+        } = Ms.box;
+        this.boxHalfExtents = [qs, (Ys - as) / 2, qs]
       }
-      onAfterRender(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const IF = performance.now(),
-          KF = 0 === this.lastMs ? 0 : Math.min(IF - this.lastMs, 250) / 1e3;
-        this.lastMs = IF;
+      onAfterRender(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const qs = performance.now(),
+          Ps = 0 === this.lastMs ? 0 : Math.min(qs - this.lastMs, 250) / 1e3;
+        this.lastMs = qs;
         const {
-          half: sF,
-          low: AF,
-          high: uF
-        } = this.style.box, iF = Math.hypot(FF[0] - this.last[0], FF[1] - this.last[1], FF[2] - this.last[2]) > sF;
-        if (this.last[0] = FF[0], this.last[1] = FF[1], this.last[2] = FF[2], iF && this.dispose(), (iF || IF >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = IF + 250, this.roofed = this.hasRoof(FF)), !this.api.particlesEnabled()) return void this.dispose();
-        const bF = this.tier.perS * cF;
-        if (this.roofed || bF <= 0) return void(this.budget = 0);
-        const oF = this.at;
-        let rF;
-        oF[0] = FF[0], oF[1] = FF[1] + (AF + uF) / 2, oF[2] = FF[2], this.system ? (this.budget = Math.min(this.budget + bF * KF, bF / 4), rF = Math.floor(this.budget), this.budget -= rF) : (this.system = this.api.createParticles({
+          half: as,
+          low: Ys,
+          high: bs
+        } = this.style.box, gs = Math.hypot(ss[0] - this.last[0], ss[1] - this.last[1], ss[2] - this.last[2]) > as;
+        if (this.last[0] = ss[0], this.last[1] = ss[1], this.last[2] = ss[2], gs && this.dispose(), (gs || qs >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = qs + 250, this.roofed = this.hasRoof(ss)), !this.api.particlesEnabled()) return void this.dispose();
+        const vs = this.tier.perS * Ms;
+        if (this.roofed || vs <= 0) return void(this.budget = 0);
+        const Fs = this.at;
+        let zs;
+        Fs[0] = ss[0], Fs[1] = ss[1] + (Ys + bs) / 2, Fs[2] = ss[2], this.system ? (this.budget = Math.min(this.budget + vs * Ps, vs / 4), zs = Math.floor(this.budget), this.budget -= zs) : (this.system = this.api.createParticles({
           ...this.style.particles,
           capacity: this.tier.capacity,
           emitRate: 0
         }, {
-          pos: oF,
+          pos: Fs,
           half: this.boxHalfExtents
-        }), rF = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), rF > 0 && (this.system.moveTo(oF, this.boxHalfExtents), this.system.emit(rF))
+        }), zs = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), zs > 0 && (this.system.moveTo(Fs, this.boxHalfExtents), this.system.emit(zs))
       }
       isRoofed() {
         return this.roofed
       }
       dispose() {
-        var FF;
-        null === (FF = this.system) || void 0 === FF || FF.dispose(), this.system = null
+        var ss;
+        null === (ss = this.system) || void 0 === ss || ss.dispose(), this.system = null
       }
-      hasRoof(FF) {
-        let [cF, IF, KF] = FF;
-        const sF = Math.floor(cF),
-          AF = Math.floor(KF);
-        let uF = 0;
-        for (let iF = Math.floor(IF) + 1; iF <= Math.floor(IF) + this.style.box.high; iF++)
-          if (uF = this.api.isSolidToPlayerBlockId(this.api.getBlockId(sF, iF, AF)) ? uF + 1 : 0, uF >= this.style.roofThickness) return !0;
+      hasRoof(ss) {
+        let [Ms, qs, Ps] = ss;
+        const as = Math.floor(Ms),
+          Ys = Math.floor(Ps);
+        let bs = 0;
+        for (let gs = Math.floor(qs) + 1; gs <= Math.floor(qs) + this.style.box.high; gs++)
+          if (bs = this.api.isSolidToPlayerBlockId(this.api.getBlockId(as, gs, Ys)) ? bs + 1 : 0, bs >= this.style.roofThickness) return !0;
         return !1
       }
     }
   },
-  42626: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => GF,
-      g: () => bF
+  42708: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Xs,
+      h: () => vs
     });
-    var KF = IF(3339),
-      sF = IF(42176);
+    var Ps = qs(3373),
+      as = qs(42266);
 
-    function AF(FF, cF, IF, KF) {
-      let [sF, AF, uF] = FF;
+    function Ys(ss, Ms, qs, Ps) {
+      let [as, Ys, bs] = ss;
       return [{
         timeFraction: 0,
-        minColor: [sF, AF, uF, 0]
+        minColor: [as, Ys, bs, 0]
       }, {
-        timeFraction: IF,
-        minColor: [sF, AF, uF, cF]
+        timeFraction: qs,
+        minColor: [as, Ys, bs, Ms]
       }, {
-        timeFraction: KF,
-        minColor: [sF, AF, uF, cF]
+        timeFraction: Ps,
+        minColor: [as, Ys, bs, Ms]
       }, {
         timeFraction: 1,
-        minColor: [sF, AF, uF, 0]
+        minColor: [as, Ys, bs, 0]
       }]
     }
-    const uF = [8, 12],
-      iF = .3,
-      bF = {
+    const bs = [8, 12],
+      gs = .3,
+      vs = {
         box: {
           half: 20,
           low: -2,
@@ -972,24 +972,24 @@ export const modules = {
           texture: {
             kind: "smokePuff"
           },
-          minLifeTime: uF[0] / sF.d,
-          maxLifeTime: uF[1] / sF.d,
-          minEmitPower: 1.1 * sF.d * .8,
-          maxEmitPower: 1.1 * sF.d * 1.2,
+          minLifeTime: bs[0] / as.b,
+          maxLifeTime: bs[1] / as.b,
+          minEmitPower: 1.1 * as.b * .8,
+          maxEmitPower: 1.1 * as.b * 1.2,
           minSize: .05,
           maxSize: .13,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [iF, -1, iF],
-          colorGradients: AF([245, 250, 255], .9, .12, .85),
-          blendMode: KF.g.Standard
+          dir2: [gs, -1, gs],
+          colorGradients: Ys([245, 250, 255], .9, .12, .85),
+          blendMode: Ps.c.Standard
         },
         prefill: !0,
         roofThickness: 4
       },
-      oF = [.9, 1.2],
-      rF = [.04, .1],
-      GF = {
+      Fs = [.9, 1.2],
+      zs = [.04, .1],
+      Xs = {
         box: {
           half: 16,
           low: -2,
@@ -1005,78 +1005,78 @@ export const modules = {
         },
         particles: {
           texture: "square_particle",
-          minLifeTime: oF[0] / sF.d,
-          maxLifeTime: oF[1] / sF.d,
-          minEmitPower: 14 * sF.d * .9,
-          maxEmitPower: 14 * sF.d * 1.1,
+          minLifeTime: Fs[0] / as.b,
+          maxLifeTime: Fs[1] / as.b,
+          minEmitPower: 14 * as.b * .9,
+          maxEmitPower: 14 * as.b * 1.1,
           minSize: .04,
           maxSize: .07,
           gravity: [0, 0, 0],
-          dir1: [rF[0], -1, rF[0]],
-          dir2: [rF[1], -1, rF[1]],
-          colorGradients: AF([190, 210, 235], .6, .08, .9),
-          blendMode: KF.g.Standard
+          dir1: [zs[0], -1, zs[0]],
+          dir2: [zs[1], -1, zs[1]],
+          colorGradients: Ys([190, 210, 235], .6, .08, .9),
+          blendMode: Ps.c.Standard
         },
         prefill: !1,
         roofThickness: 1
       }
   },
-  39656: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => sF,
-      f: () => AF
+  39587: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => as,
+      e: () => Ys
     });
-    var KF = IF(83);
-    class sF {
+    var Ps = qs(60);
+    class as {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(FF) {
-        if (FF !== this.value) {
-          this.value = FF;
-          for (const FF of this.listeners) FF()
+      set(ss) {
+        if (ss !== this.value) {
+          this.value = ss;
+          for (const ss of this.listeners) ss()
         }
       }
-      claim(FF) {
-        return this.set(FF), () => {
-          this.value === FF && this.set(null)
+      claim(ss) {
+        return this.set(ss), () => {
+          this.value === ss && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(FF) {
-        return this.listeners.add(FF), () => {
-          this.listeners.delete(FF)
+      subscribe(ss) {
+        return this.listeners.add(ss), () => {
+          this.listeners.delete(ss)
         }
       }
     }
 
-    function AF(FF) {
-      const [cF, IF] = (0, KF.useState)((() => FF.get()));
-      return (0, KF.useEffect)((() => (IF(FF.get()), FF.subscribe((() => {
-        IF(FF.get())
-      })))), [FF]), cF
+    function Ys(ss) {
+      const [Ms, qs] = (0, Ps.useState)((() => ss.get()));
+      return (0, Ps.useEffect)((() => (qs(ss.get()), ss.subscribe((() => {
+        qs(ss.get())
+      })))), [ss]), Ms
     }
   },
-  39632: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => rF,
-      f: () => kF,
-      g: () => JF,
-      i: () => oF
+  39567: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => zs,
+      d: () => ds,
+      h: () => Ds,
+      l: () => Fs
     });
-    var KF = IF(26),
-      sF = IF(3736),
-      AF = IF(3740),
-      uF = IF(3742),
-      iF = IF(3874),
-      bF = IF(34);
+    var Ps = qs(25),
+      as = qs(3785),
+      Ys = qs(3793),
+      bs = qs(3802),
+      gs = qs(3933),
+      vs = qs(28);
 
-    function oF(FF, cF) {
-      return (!(0, uF.e)() || 0 === FF && 0 === cF) && (0, AF.B)(sF.h.Joystick, 0, FF, cF, 0)
+    function Fs(ss, Ms) {
+      return (!(0, bs.b)() || 0 === ss && 0 === Ms) && (0, Ys.z)(as.f.Joystick, 0, ss, Ms, 0)
     }
-    const rF = {
+    const zs = {
       Action1: 1,
       Action2: 2,
       Action3: 3,
@@ -1086,109 +1086,109 @@ export const modules = {
       Boost: 7
     };
 
-    function GF(FF) {
-      return FF.classList.contains("TouchKeyHit") && QF() ? null : FF.firstElementChild
+    function Xs(ss) {
+      return ss.classList.contains("TouchKeyHit") && os() ? null : ss.firstElementChild
     }
 
-    function kF(FF) {
-      return FF.classList.contains("TouchKeyHit") && !FF.classList.contains("CanvasZone") ? {
-        whole: !QF(),
+    function ds(ss) {
+      return ss.classList.contains("TouchKeyHit") && !ss.classList.contains("CanvasZone") ? {
+        whole: !os(),
         keyBox: null
       } : {
         whole: !1,
-        keyBox: YF(GF(FF))
+        keyBox: Bs(Xs(ss))
       }
     }
 
-    function QF() {
-      return document.documentElement.classList.contains(iF.k)
+    function os() {
+      return document.documentElement.classList.contains(gs.i)
     }
 
-    function YF(FF) {
-      return !(FF instanceof HTMLElement) || FF.offsetWidth <= 0 || FF.offsetHeight <= 0 ? null : {
-        width: FF.offsetWidth,
-        height: FF.offsetHeight
+    function Bs(ss) {
+      return !(ss instanceof HTMLElement) || ss.offsetWidth <= 0 || ss.offsetHeight <= 0 ? null : {
+        width: ss.offsetWidth,
+        height: ss.offsetHeight
       }
     }
 
-    function zF(FF, cF) {
-      const IF = FF => Math.min(65535, Math.round(4 * FF));
-      return (IF(FF) | IF(cF) << 16) >>> 0
+    function Os(ss, Ms) {
+      const qs = ss => Math.min(65535, Math.round(4 * ss));
+      return (qs(ss) | qs(Ms) << 16) >>> 0
     }
 
-    function BF(FF) {
+    function is(ss) {
       return {
-        x: FF.left + FF.width / 2,
-        y: FF.top + FF.height / 2,
-        radius: Math.min(FF.width, FF.height) / 2
+        x: ss.left + ss.width / 2,
+        y: ss.top + ss.height / 2,
+        radius: Math.min(ss.width, ss.height) / 2
       }
     }
-    const JF = new class {
-      constructor(FF) {
-        this.write = FF, this.elements = new Map, this.canvasLeft = 0, this.canvasTop = 0
+    const Ds = new class {
+      constructor(ss) {
+        this.write = ss, this.elements = new Map, this.canvasLeft = 0, this.canvasTop = 0
       }
-      set(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        cF ? this.elements.set(FF, {
-          element: cF,
-          hidden: IF
-        }) : this.elements.delete(FF), this.measureOne(FF)
+      set(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        Ms ? this.elements.set(ss, {
+          element: Ms,
+          hidden: qs
+        }) : this.elements.delete(ss), this.measureOne(ss)
       }
       measure() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
           left: this.canvasLeft,
           top: this.canvasTop
         };
-        this.canvasLeft = FF.left, this.canvasTop = FF.top;
-        for (const cF of this.elements.keys()) this.measureOne(cF)
+        this.canvasLeft = ss.left, this.canvasTop = ss.top;
+        for (const Ms of this.elements.keys()) this.measureOne(Ms)
       }
-      hitZone(FF, cF) {
-        let IF = null,
-          KF = 1;
-        for (const sF of this.elements.keys()) {
-          const AF = this.shown(sF);
-          if (!AF) continue;
+      hitZone(ss, Ms) {
+        let qs = null,
+          Ps = 1;
+        for (const as of this.elements.keys()) {
+          const Ys = this.shown(as);
+          if (!Ys) continue;
           const {
-            rect: uF,
-            element: iF
-          } = AF, bF = BF(uF), oF = Math.max(0, uF.width / 2 - bF.radius), rF = Math.max(0, uF.height / 2 - bF.radius), kF = Math.max(0, Math.abs(FF - bF.x) - oF), QF = Math.max(0, Math.abs(cF - bF.y) - rF), zF = iF.firstElementChild;
-          let JF = Math.hypot(kF, QF) / bF.radius;
-          const SF = YF(GF(iF));
-          SF && (JF = Math.min(JF, Math.max(2 * Math.abs(FF - bF.x) / SF.width, 2 * Math.abs(cF - bF.y) / SF.height))), JF < KF && (IF = {
-            code: sF,
-            element: iF,
-            key: zF,
-            ...bF
-          }, KF = JF)
+            rect: bs,
+            element: gs
+          } = Ys, vs = is(bs), Fs = Math.max(0, bs.width / 2 - vs.radius), zs = Math.max(0, bs.height / 2 - vs.radius), ds = Math.max(0, Math.abs(ss - vs.x) - Fs), os = Math.max(0, Math.abs(Ms - vs.y) - zs), Os = gs.firstElementChild;
+          let Ds = Math.hypot(ds, os) / vs.radius;
+          const ts = Bs(Xs(gs));
+          ts && (Ds = Math.min(Ds, Math.max(2 * Math.abs(ss - vs.x) / ts.width, 2 * Math.abs(Ms - vs.y) / ts.height))), Ds < Ps && (qs = {
+            code: as,
+            element: gs,
+            key: Os,
+            ...vs
+          }, Ps = Ds)
         }
-        return IF
+        return qs
       }
-      measureOne(FF) {
-        const cF = this.shown(FF);
-        if (!cF) return void this.write(sF.h.TouchZone, FF, 0, 0, 0);
+      measureOne(ss) {
+        const Ms = this.shown(ss);
+        if (!Ms) return void this.write(as.f.TouchZone, ss, 0, 0, 0);
         const {
-          rect: IF,
-          element: KF
-        } = cF, AF = BF(IF);
-        this.write(sF.h.TouchZone, FF, AF.x - this.canvasLeft, AF.y - this.canvasTop, zF(IF.width, IF.height));
-        const uF = YF(GF(KF));
-        this.write(sF.h.TouchZone, 256 | FF, 0, 0, uF ? zF(uF.width, uF.height) : 0)
+          rect: qs,
+          element: Ps
+        } = Ms, Ys = is(qs);
+        this.write(as.f.TouchZone, ss, Ys.x - this.canvasLeft, Ys.y - this.canvasTop, Os(qs.width, qs.height));
+        const bs = Bs(Xs(Ps));
+        this.write(as.f.TouchZone, 256 | ss, 0, 0, bs ? Os(bs.width, bs.height) : 0)
       }
-      shown(FF) {
-        const cF = this.elements.get(FF),
-          IF = KF.c.get("worldPanelHud");
-        if (!cF || cF.hidden || "none" === IF) return null;
-        const sF = cF.element.getBoundingClientRect();
-        return sF.width <= 0 || sF.height <= 0 ? null : {
-          rect: sF,
-          element: cF.element
+      shown(ss) {
+        const Ms = this.elements.get(ss),
+          qs = Ps.d.get("worldPanelHud");
+        if (!Ms || Ms.hidden || "none" === qs) return null;
+        const as = Ms.element.getBoundingClientRect();
+        return as.width <= 0 || as.height <= 0 ? null : {
+          rect: as,
+          element: Ms.element
         }
       }
-    }(AF.B);
-    (0, bF.o)(iF.e, (() => {
-      JF.measure()
+    }(Ys.z);
+    (0, vs.o)(gs.c, (() => {
+      Ds.measure()
     }))
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

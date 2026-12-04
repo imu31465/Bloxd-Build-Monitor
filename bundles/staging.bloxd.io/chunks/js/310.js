@@ -1,78 +1,78 @@
 export const id = 310;
 export const ids = [310];
 export const modules = {
-  43275: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      playDocsSound: () => bF
+  43334: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      playDocsSound: () => vs
     });
-    var KF = IF(6568),
-      sF = IF(39344),
-      AF = IF(1400),
-      uF = IF(39346);
-    const iF = new Map;
+    var Ps = qs(6575),
+      as = qs(39251),
+      Ys = qs(1480),
+      bs = qs(39255);
+    const gs = new Map;
 
-    function bF(FF, cF, IF, bF, oF) {
-      let rF, GF = 0;
-      if (cF) rF = new KF.Howl({
-        src: [`${AF.clientSideServerUrls.staticUrl}/sounds/music/${FF}.mp3`],
+    function vs(ss, Ms, qs, vs, Fs) {
+      let zs, Xs = 0;
+      if (Ms) zs = new Ps.Howl({
+        src: [`${Ys.clientSideServerUrls.staticUrl}/sounds/music/${ss}.mp3`],
         html5: !0,
-        volume: IF
+        volume: qs
       });
       else {
-        const cF = (0, sF.t)(FF);
-        GF = cF.ms / 1e3, rF = iF.get(FF), rF || (rF = new KF.Howl({
-          src: [...cF.src],
+        const Ms = (0, as.r)(ss);
+        Xs = Ms.ms / 1e3, zs = gs.get(ss), zs || (zs = new Ps.Howl({
+          src: [...Ms.src],
           volume: 1
-        }), iF.set(FF, rF))
+        }), gs.set(ss, zs))
       }
-      const kF = cF ? rF.play() : rF.play(uF.d);
-      rF.volume(IF, kF), bF > 0 && rF.seek(bF, kF);
-      const QF = () => {
-        const FF = rF.duration();
-        return cF || FF > 0 ? FF : GF
+      const ds = Ms ? zs.play() : zs.play(bs.e);
+      zs.volume(qs, ds), vs > 0 && zs.seek(vs, ds);
+      const os = () => {
+        const ss = zs.duration();
+        return Ms || ss > 0 ? ss : Xs
       };
-      let YF = !1;
-      const zF = FF => {
-          YF || (YF = !0, rF.off("play", BF, kF), rF.off("end", JF, kF), rF.off("loaderror", VF), rF.off("playerror", SF, kF), cF && rF.unload(), oF.onEnd(FF))
+      let Bs = !1;
+      const Os = ss => {
+          Bs || (Bs = !0, zs.off("play", is, ds), zs.off("end", Ds, ds), zs.off("loaderror", Gs), zs.off("playerror", ts, ds), Ms && zs.unload(), Fs.onEnd(ss))
         },
-        BF = () => {
-          oF.onPlay(QF())
+        is = () => {
+          Fs.onPlay(os())
         },
-        JF = () => {
-          zF(!1)
+        Ds = () => {
+          Os(!1)
         },
-        SF = (cF, IF) => {
-          console.error(`Could not play docs sound ${FF}`, IF), zF(!0)
+        ts = (Ms, qs) => {
+          console.error(`Could not play docs sound ${ss}`, qs), Os(!0)
         },
-        VF = (IF, KF) => {
-          cF || iF.get(FF) !== rF || (iF.delete(FF), rF.unload()), SF(IF, KF)
+        Gs = (qs, Ps) => {
+          Ms || gs.get(ss) !== zs || (gs.delete(ss), zs.unload()), ts(qs, Ps)
         };
-      return rF.on("play", BF, kF), rF.once("end", JF, kF), rF.once("loaderror", VF), rF.once("playerror", SF, kF), {
+      return zs.on("play", is, ds), zs.once("end", Ds, ds), zs.once("loaderror", Gs), zs.once("playerror", ts, ds), {
         pause: () => {
-          rF.pause(kF)
+          zs.pause(ds)
         },
         resume: () => {
-          rF.play(kF)
+          zs.play(ds)
         },
-        seek: FF => {
-          const cF = QF(),
-            IF = Math.max(FF, 0);
-          rF.seek(cF > 0 ? Math.min(IF, cF) : IF, kF)
+        seek: ss => {
+          const Ms = os(),
+            qs = Math.max(ss, 0);
+          zs.seek(Ms > 0 ? Math.min(qs, Ms) : qs, ds)
         },
-        VV: () => {
-          const FF = rF.seek(kF);
-          return "number" === typeof FF ? Math.max(0, FF) : 0
+        wG: () => {
+          const ss = zs.seek(ds);
+          return "number" === typeof ss ? Math.max(0, ss) : 0
         },
-        getDuration: QF,
-        setVolume: FF => {
-          rF.volume(FF, kF)
+        getDuration: os,
+        setVolume: ss => {
+          zs.volume(ss, ds)
         },
         stop: () => {
-          YF || (rF.stop(kF), zF(!1))
+          Bs || (zs.stop(ds), Os(!1))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

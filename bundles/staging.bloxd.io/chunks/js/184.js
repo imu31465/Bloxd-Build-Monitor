@@ -1,674 +1,674 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  10819: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF,
-      f: () => oF,
-      h: () => GF,
-      k: () => rF,
-      m: () => bF,
-      o: () => QF
+  10782: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => gs,
+      g: () => Fs,
+      j: () => Xs,
+      l: () => zs,
+      n: () => vs,
+      o: () => os
     });
-    var KF = IF(34),
-      sF = IF(2293),
-      AF = IF(1661),
-      uF = IF(1649);
-    const iF = FF => {
-        var cF, IF;
-        return (0, uF.h)() && null !== (cF = null === (IF = (0, AF.g)()) || void 0 === IF ? void 0 : IF.getGlyphForNoaAction(FF)) && void 0 !== cF ? cF : null
+    var Ps = qs(28),
+      as = qs(2372),
+      Ys = qs(1755),
+      bs = qs(1740);
+    const gs = ss => {
+        var Ms, qs;
+        return (0, bs.n)() && null !== (Ms = null === (qs = (0, Ys.f)()) || void 0 === qs ? void 0 : qs.getGlyphForNoaAction(ss)) && void 0 !== Ms ? Ms : null
       },
-      bF = "controllerGlyph:",
-      oF = FF => {
-        var cF, IF;
-        return null !== (cF = null === (IF = (0, AF.g)()) || void 0 === IF ? void 0 : IF.getPadGlyphIconName(FF)) && void 0 !== cF ? cF : `${bF}xbox/${FF}`
+      vs = "controllerGlyph:",
+      Fs = ss => {
+        var Ms, qs;
+        return null !== (Ms = null === (qs = (0, Ys.f)()) || void 0 === qs ? void 0 : qs.getPadGlyphIconName(ss)) && void 0 !== Ms ? Ms : `${vs}xbox/${ss}`
       },
-      rF = FF => FF.startsWith(bF),
-      GF = FF => {
-        var cF, IF;
-        return rF(FF) && null !== (cF = null === (IF = (0, AF.g)()) || void 0 === IF ? void 0 : IF.getPadGlyphIconUrl(FF)) && void 0 !== cF ? cF : null
+      zs = ss => ss.startsWith(vs),
+      Xs = ss => {
+        var Ms, qs;
+        return zs(ss) && null !== (Ms = null === (qs = (0, Ys.f)()) || void 0 === qs ? void 0 : qs.getPadGlyphIconUrl(ss)) && void 0 !== Ms ? Ms : null
       },
-      kF = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", uF.c, sF.e, sF.d],
-      QF = FF => {
-        const cF = kF.map((cF => KF.k.subscribe(cF, FF)));
+      ds = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", bs.e, as.f, as.c],
+      os = ss => {
+        const Ms = ds.map((Ms => Ps.l.subscribe(Ms, ss)));
         return () => {
-          for (const FF of cF) KF.k.unsubscribe(FF)
+          for (const ss of Ms) Ps.l.unsubscribe(ss)
         }
       }
   },
-  44481: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => QF,
-      d: () => oF,
-      g: () => GF,
-      j: () => rF,
-      m: () => kF
+  44594: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => os,
+      f: () => Fs,
+      j: () => Xs,
+      m: () => zs,
+      n: () => ds
     });
-    var KF = IF(432),
-      sF = IF(3444),
-      AF = IF(40149),
-      uF = IF(40524);
-    class iF {
-      constructor(FF, cF) {
-        this.pose = FF, this.nodes = void 0, this.nodes = FF.boneNames.map((FF => cF.get(FF)))
+    var Ps = qs(422),
+      as = qs(3482),
+      Ys = qs(40156),
+      bs = qs(40537);
+    class gs {
+      constructor(ss, Ms) {
+        this.pose = ss, this.nodes = void 0, this.nodes = ss.boneNames.map((ss => Ms.get(ss)))
       }
-      write(FF) {
-        this.pose.pose(FF), (0, uF.o)(this.pose, this.nodes)
+      write(ss) {
+        this.pose.pose(ss), (0, bs.p)(this.pose, this.nodes)
       }
     }
 
-    function bF(FF) {
-      FF.unfreezeWorldMatrix();
-      for (const cF of FF.getChildren()) bF(cF)
+    function vs(ss) {
+      ss.unfreezeWorldMatrix();
+      for (const Ms of ss.getChildren()) vs(Ms)
     }
-    async function oF(FF, cF, IF, KF) {
+    async function Fs(ss, Ms, qs, Ps) {
       let {
-        keepTransforms: sF,
-        backFaceCulling: uF
-      } = KF;
-      const iF = await (0, AF.n)(cF, FF),
-        oF = (0, AF.h)(null !== IF && void 0 !== IF ? IF : cF, FF, void 0, uF);
-      (0, AF.r)(iF, oF, {
-        keepTransforms: sF,
-        backFaceCulling: uF,
-        onProcessedMesh: cF => {
-          FF.tuF(cF, !1), cF.isVisible = !1
+        keepTransforms: as,
+        backFaceCulling: bs
+      } = Ps;
+      const gs = await (0, Ys.i)(Ms, ss),
+        Fs = (0, Ys.e)(null !== qs && void 0 !== qs ? qs : Ms, ss, void 0, bs);
+      (0, Ys.m)(gs, Fs, {
+        keepTransforms: as,
+        backFaceCulling: bs,
+        onProcessedMesh: Ms => {
+          ss.Vbs(Ms, !1), Ms.isVisible = !1
         }
       });
-      for (const AF of iF.rootNodes) bF(AF);
-      return iF
+      for (const Ys of gs.rootNodes) vs(Ys);
+      return gs
     }
 
-    function rF(FF, cF) {
-      for (const IF of [FF, ...FF.getChildMeshes()]) "isVisible" in IF && (IF.isVisible = cF)
+    function zs(ss, Ms) {
+      for (const qs of [ss, ...ss.getChildMeshes()]) "isVisible" in qs && (qs.isVisible = Ms)
     }
 
-    function GF(FF) {
-      const cF = new Map;
-      for (const IF of FF.getNodes()) cF.set(IF.name, IF);
-      return cF
+    function Xs(ss) {
+      const Ms = new Map;
+      for (const qs of ss.getNodes()) Ms.set(qs.name, qs);
+      return Ms
     }
 
-    function kF(FF, cF, IF, KF) {
-      rF(FF, !0), (0, AF.y)(FF, cF.overlayColour), IF.attachTransformNode(FF, KF, IF.getNamedNode(KF, cF.destNode))
+    function ds(ss, Ms, qs, Ps) {
+      zs(ss, !0), (0, Ys.q)(ss, Ms.overlayColour), qs.attachTransformNode(ss, Ps, qs.getNamedNode(Ps, Ms.destNode))
     }
-    class QF {
-      constructor(FF, cF, IF) {
-        this.bB = FF, this.thinInstMgr = cF, this.Xw = IF, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
+    class os {
+      constructor(ss, Ms, qs) {
+        this.mO = ss, this.thinInstMgr = Ms, this.mN = qs, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
       }
-      loadModel(FF, cF, IF) {
-        const KF = (0, AF.k)(FF, cF);
-        return KF in this.modelCache || (this.modelCache[KF] = (async () => {
+      loadModel(ss, Ms, qs) {
+        const Ps = (0, Ys.f)(ss, Ms);
+        return Ps in this.modelCache || (this.modelCache[Ps] = (async () => {
           try {
-            const KF = GF(await oF(this.bB, FF, cF, {
-                keepTransforms: void 0 !== IF,
+            const Ps = Xs(await Fs(this.mO, ss, Ms, {
+                keepTransforms: void 0 !== qs,
                 backFaceCulling: !1
               })),
-              sF = void 0 === IF ? null : (0, uF.k)(IF, (FF => {
-                const cF = KF.get(FF);
-                return cF ? (0, uF.i)(cF) : null
+              as = void 0 === qs ? null : (0, bs.k)(qs, (ss => {
+                const Ms = Ps.get(ss);
+                return Ms ? (0, bs.h)(Ms) : null
               }));
             return {
-              nodesByName: KF,
-              bones: null === sF ? null : new iF(sF, KF)
+              nodesByName: Ps,
+              bones: null === as ? null : new gs(as, Ps)
             }
-          } catch (sF) {
-            throw delete this.modelCache[KF], console.error(`Failed to load preview attachment ${KF}:`, sF), sF
+          } catch (as) {
+            throw delete this.modelCache[Ps], console.error(`Failed to load preview attachment ${Ps}:`, as), as
           }
-        })()), this.modelCache[KF]
+        })()), this.modelCache[Ps]
       }
-      async update(FF, cF) {
-        var IF;
+      async update(ss, Ms) {
+        var qs;
         const {
-          thinInstMgr: AF,
-          Xw: uF
+          thinInstMgr: Ys,
+          mN: bs
         } = this;
-        this.cosmeticNames[FF] = cF;
-        const iF = this.attachmentsByType[FF];
-        if (iF)
+        this.cosmeticNames[ss] = Ms;
+        const gs = this.attachmentsByType[ss];
+        if (gs)
           for (const {
-              mesh: sF,
-              destNode: oF,
-              bones: GF
+              mesh: as,
+              destNode: Fs,
+              bones: Xs
             }
-            of iF) {
-            null !== GF && (0, KF.ib)(this.shownBones, GF), rF(sF, !1);
-            const FF = AF.getNamedNode(uF, oF);
-            AF.detachTransformNodeIfFound(sF, uF, FF)
+            of gs) {
+            null !== Xs && (0, Ps.rb)(this.shownBones, Xs), zs(as, !1);
+            const ss = Ys.getNamedNode(bs, Fs);
+            Ys.detachTransformNodeIfFound(as, bs, ss)
           }
-        this.attachmentsByType[FF] = [];
-        const bF = (0, sF.j)(FF, cF);
-        if (null !== bF && void 0 !== bF && null !== (IF = bF.attachments) && void 0 !== IF && IF.length)
-          for (const KF of bF.attachments) {
-            let IF;
+        this.attachmentsByType[ss] = [];
+        const vs = (0, as.k)(ss, Ms);
+        if (null !== vs && void 0 !== vs && null !== (qs = vs.attachments) && void 0 !== qs && qs.length)
+          for (const Ps of vs.attachments) {
+            let qs;
             try {
-              IF = await this.loadModel(KF.modelGlb, KF.texture, KF.animation)
+              qs = await this.loadModel(Ps.modelGlb, Ps.texture, Ps.animation)
             } catch {
               continue
             }
-            if (this.cosmeticNames[FF] !== cF) return;
-            const sF = IF.nodesByName.get(KF.modelNode);
-            sF ? (kF(sF, KF, AF, uF), this.attachmentsByType[FF].push({
-              mesh: sF,
-              destNode: KF.destNode,
-              bones: IF.bones
-            }), null !== IF.bones && this.shownBones.push(IF.bones)) : console.error(`Preview attachment node ${KF.modelNode} not found in ${KF.modelGlb}`)
+            if (this.cosmeticNames[ss] !== Ms) return;
+            const as = qs.nodesByName.get(Ps.modelNode);
+            as ? (ds(as, Ps, Ys, bs), this.attachmentsByType[ss].push({
+              mesh: as,
+              destNode: Ps.destNode,
+              bones: qs.bones
+            }), null !== qs.bones && this.shownBones.push(qs.bones)) : console.error(`Preview attachment node ${Ps.modelNode} not found in ${Ps.modelGlb}`)
           }
       }
-      writePoses(FF) {
-        for (const cF of this.shownBones) cF.write(FF)
+      writePoses(ss) {
+        for (const Ms of this.shownBones) Ms.write(ss)
       }
     }
   },
-  44559: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      openCharacterPreview: () => ec
+  44660: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      openCharacterPreview: () => SM
     });
-    var KF = IF(41082),
-      sF = IF(2707),
-      AF = IF(718),
-      uF = IF(40133),
-      iF = IF(3450),
-      bF = IF(40123),
-      oF = IF(43286),
-      rF = IF(43543),
-      GF = IF(44453),
-      kF = IF(40068),
-      QF = IF(43705),
-      YF = IF(40175),
-      zF = IF(43718),
-      BF = IF(44508),
-      JF = IF(40065),
-      SF = IF(44481),
-      VF = IF(44479),
-      tF = IF(40253),
-      RF = IF(41776),
-      pF = IF(40278),
-      fF = IF(42180),
-      MF = IF(42191),
-      eF = IF(42152),
-      DF = IF(4970),
-      LF = IF(40524);
-    const CF = [0, 1, 0];
-    class xF {
-      constructor(FF) {
-        this.node = FF, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const cF of FF.getChildTransformNodes()) this.nodesByName.set(cF.name, cF), this.rests.set(cF.name, (0, LF.i)(cF))
+    var Ps = qs(41149),
+      as = qs(2779),
+      Ys = qs(747),
+      bs = qs(40142),
+      gs = qs(3485),
+      vs = qs(40131),
+      Fs = qs(43349),
+      zs = qs(43624),
+      Xs = qs(44564),
+      ds = qs(40063),
+      os = qs(43774),
+      Bs = qs(40192),
+      Os = qs(43793),
+      is = qs(44622),
+      Ds = qs(40060),
+      ts = qs(44594),
+      Gs = qs(44585),
+      Zs = qs(40260),
+      Us = qs(41832),
+      Qs = qs(40284),
+      Ws = qs(42272),
+      Es = qs(42279),
+      cs = qs(42240),
+      Ss = qs(4989),
+      ps = qs(40537);
+    const Hs = [0, 1, 0];
+    class Ks {
+      constructor(ss) {
+        this.node = ss, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const Ms of ss.getChildTransformNodes()) this.nodesByName.set(Ms.name, Ms), this.rests.set(Ms.name, (0, ps.h)(Ms))
       }
-      play(FF, cF) {
-        const IF = this.clip(FF);
-        IF && (IF.pose.pose(cF), (0, LF.o)(IF.pose, IF.nodes))
+      play(ss, Ms) {
+        const qs = this.clip(ss);
+        qs && (qs.pose.pose(Ms), (0, ps.p)(qs.pose, qs.nodes))
       }
-      clip(FF) {
-        let cF = this.clips.get(FF);
-        if (void 0 === cF) {
-          const IF = (0, LF.k)(FF, (FF => {
-            var cF;
-            return null !== (cF = this.rests.get(FF)) && void 0 !== cF ? cF : null
+      clip(ss) {
+        let Ms = this.clips.get(ss);
+        if (void 0 === Ms) {
+          const qs = (0, ps.k)(ss, (ss => {
+            var Ms;
+            return null !== (Ms = this.rests.get(ss)) && void 0 !== Ms ? Ms : null
           }));
-          cF = IF && {
-            pose: IF,
-            nodes: IF.boneNames.map((FF => this.nodesByName.get(FF)))
-          }, this.clips.set(FF, cF)
+          Ms = qs && {
+            pose: qs,
+            nodes: qs.boneNames.map((ss => this.nodesByName.get(ss)))
+          }, this.clips.set(ss, Ms)
         }
-        return cF
+        return Ms
       }
     }
 
-    function aF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new kF.vY(FF[0] * cF, FF[1] * cF, FF[2] * cF)
+    function ns(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new ds.uB(ss[0] * Ms, ss[1] * Ms, ss[2] * Ms)
     }
-    class qF {
-      constructor(FF, cF) {
-        this.bB = FF, this.scale = cF, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class Is {
+      constructor(ss, Ms) {
+        this.mO = ss, this.scale = Ms, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(FF) {
-        var cF;
-        this.petName = FF, null === (cF = this.shownPet) || void 0 === cF || cF.node.pR(!1), this.shownPet = null;
-        const IF = (0, pF.e)(FF);
-        if (!IF) return;
-        let KF;
+      async setPet(ss) {
+        var Ms;
+        this.petName = ss, null === (Ms = this.shownPet) || void 0 === Ms || Ms.node.WU(!1), this.shownPet = null;
+        const qs = (0, Qs.f)(ss);
+        if (!qs) return;
+        let Ps;
         try {
-          KF = await this.petNode(IF.model)
+          Ps = await this.petNode(qs.model)
         } catch {
           return
         }
-        this.petName === FF && (KF.node.pR(!0), this.shownPet = KF)
+        this.petName === ss && (Ps.node.WU(!0), this.shownPet = Ps)
       }
-      setAura(FF) {
-        const cF = (0, pF.d)(FF);
-        return FF === this.auraName && cF === this.auraTuning || (this.auraName = FF, this.auraTuning = cF, this.auraDrawn = this.showAura(FF, cF)), this.auraDrawn
+      setAura(ss) {
+        const Ms = (0, Qs.e)(ss);
+        return ss === this.auraName && Ms === this.auraTuning || (this.auraName = ss, this.auraTuning = Ms, this.auraDrawn = this.showAura(ss, Ms)), this.auraDrawn
       }
-      async showAura(FF, cF) {
-        var IF, KF, sF;
-        const AF = ++this.auraSeq;
-        if (null === (IF = this.aura) || void 0 === IF || IF.dispose(!1), this.aura = null, !cF) return;
-        const uF = await (0, RF.i)().catch((cF => (console.error(`Couldn't load the preview's particles for ${FF}:`, cF), null)));
-        if (!uF || AF !== this.auraSeq) return;
+      async showAura(ss, Ms) {
+        var qs, Ps, as;
+        const Ys = ++this.auraSeq;
+        if (null === (qs = this.aura) || void 0 === qs || qs.dispose(!1), this.aura = null, !Ms) return;
+        const bs = await (0, Us.i)().catch((Ms => (console.error(`Couldn't load the preview's particles for ${ss}:`, Ms), null)));
+        if (!bs || Ys !== this.auraSeq) return;
         const {
-          scale: iF
+          scale: gs
         } = this, {
-          opts: bF,
-          half: oF
-        } = (0, MF.d)(cF), rF = uF(this.bB, `aura|${FF}`, bF.capacity), GF = this.particleTexture(cF.particles.texture);
-        rF.texture = GF, (0, eF.c)(rF, {
-          ...bF,
-          minSize: bF.minSize * iF,
-          maxSize: bF.maxSize * iF,
-          minEmitPower: bF.minEmitPower * iF,
-          maxEmitPower: bF.maxEmitPower * iF,
-          gravity: bF.gravity && [bF.gravity[0] * iF, bF.gravity[1] * iF, bF.gravity[2] * iF]
-        }), rF.emitRate = bF.emitRate, rF.createBoxEmitter(aF(null !== (KF = bF.dir1) && void 0 !== KF ? KF : CF), aF(null !== (sF = bF.dir2) && void 0 !== sF ? sF : CF), aF(oF, -iF), aF(oF, iF));
-        const [QF, YF, zF] = cF.offset;
-        rF.emitter = new kF.vY(QF * iF, (YF - 1) * iF, zF * iF), rF.start(), this.aura = rF;
-        const BF = GF.mirror;
-        BF.isReady() || BF.loadingError || await new Promise((cF => {
-          BF.onLoadObservable.addOnce((() => {
-            cF()
-          })), BF.getInternalTexture().onErrorObservable.addOnce((IF => {
+          opts: vs,
+          half: Fs
+        } = (0, Es.e)(Ms), zs = bs(this.mO, `aura|${ss}`, vs.capacity), Xs = this.particleTexture(Ms.particles.texture);
+        zs.texture = Xs, (0, cs.e)(zs, {
+          ...vs,
+          minSize: vs.minSize * gs,
+          maxSize: vs.maxSize * gs,
+          minEmitPower: vs.minEmitPower * gs,
+          maxEmitPower: vs.maxEmitPower * gs,
+          gravity: vs.gravity && [vs.gravity[0] * gs, vs.gravity[1] * gs, vs.gravity[2] * gs]
+        }), zs.emitRate = vs.emitRate, zs.createBoxEmitter(ns(null !== (Ps = vs.dir1) && void 0 !== Ps ? Ps : Hs), ns(null !== (as = vs.dir2) && void 0 !== as ? as : Hs), ns(Fs, -gs), ns(Fs, gs));
+        const [os, Bs, Os] = Ms.offset;
+        zs.emitter = new ds.uB(os * gs, (Bs - 1) * gs, Os * gs), zs.start(), this.aura = zs;
+        const is = Xs.mirror;
+        is.isReady() || is.loadingError || await new Promise((Ms => {
+          is.onLoadObservable.addOnce((() => {
+            Ms()
+          })), is.getInternalTexture().onErrorObservable.addOnce((qs => {
             let {
-              message: KF
-            } = IF;
-            console.error(`Preview aura ${FF}'s texture failed to load: ${KF}`), cF()
+              message: Ps
+            } = qs;
+            console.error(`Preview aura ${ss}'s texture failed to load: ${Ps}`), Ms()
           }))
         }))
       }
-      writePose(FF) {
-        var cF;
+      writePose(ss) {
+        var Ms;
         if (!this.shownPet) return;
-        const IF = (0, pF.e)(this.petName),
+        const qs = (0, Qs.f)(this.petName),
           {
-            scale: KF
+            scale: Ps
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, IF);
-        const [sF, AF, uF] = IF.followOffset, {
-          node: iF
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, qs);
+        const [as, Ys, bs] = qs.followOffset, {
+          node: gs
         } = this.shownPet;
-        iF.position.set(sF * KF, (AF + (0, fF.l)(IF, FF) - 1) * KF, uF * KF), iF.rotation.y = IF.yawOffset, iF.HG.RIF(IF.scale * KF), null !== (cF = IF.clips) && void 0 !== cF && cF.fly && this.shownPet.play(IF.clips.fly, FF)
+        gs.position.set(as * Ps, (Ys + (0, Ws.h)(qs, ss) - 1) * Ps, bs * Ps), gs.rotation.y = qs.yawOffset, gs.oX.lqs(qs.scale * Ps), null !== (Ms = qs.clips) && void 0 !== Ms && Ms.fly && this.shownPet.play(qs.clips.fly, ss)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(FF, cF) {
-        var IF, KF, sF;
+      writeIsolatedPose(ss, Ms) {
+        var qs, Ps, as;
         const {
-          node: AF
-        } = FF;
-        AF.position.RIF(0), AF.rotation.y = cF.yawOffset, AF.HG.RIF(1);
-        const uF = null !== (IF = null === (KF = cF.clips) || void 0 === KF ? void 0 : KF.perch) && void 0 !== IF ? IF : null === (sF = cF.clips) || void 0 === sF ? void 0 : sF.fly;
-        uF && FF.play(uF, 0);
+          node: Ys
+        } = ss;
+        Ys.position.lqs(0), Ys.rotation.y = Ms.yawOffset, Ys.oX.lqs(1);
+        const bs = null !== (qs = null === (Ps = Ms.clips) || void 0 === Ps ? void 0 : Ps.perch) && void 0 !== qs ? qs : null === (as = Ms.clips) || void 0 === as ? void 0 : as.fly;
+        bs && ss.play(bs, 0);
         const {
-          min: iF,
-          max: bF
-        } = AF.getHierarchyBoundingVectors(!0), oF = 2 * this.scale / (bF.y - iF.y);
-        AF.HG.RIF(oF), AF.position.set(-(iF.x + bF.x) / 2 * oF, -(iF.y + bF.y) / 2 * oF, -(iF.z + bF.z) / 2 * oF)
+          min: gs,
+          max: vs
+        } = Ys.getHierarchyBoundingVectors(!0), Fs = 2 * this.scale / (vs.y - gs.y);
+        Ys.oX.lqs(Fs), Ys.position.set(-(gs.x + vs.x) / 2 * Fs, -(gs.y + vs.y) / 2 * Fs, -(gs.z + vs.z) / 2 * Fs)
       }
-      petNode(FF) {
-        let cF = this.petNodes.get(FF);
-        return cF || (cF = (0, SF.d)(this.bB, FF, void 0, {
+      petNode(ss) {
+        let Ms = this.petNodes.get(ss);
+        return Ms || (Ms = (0, ts.f)(this.mO, ss, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((cF => {
-          const IF = new VF.d(`pet|${FF}`, this.bB);
-          IF.pR(!1);
-          for (const FF of cF.rootNodes) FF.parent = IF, (0, SF.j)(FF, !0);
-          return new xF(IF)
-        }), (cF => {
-          throw this.petNodes.delete(FF), console.error(`Failed to load preview pet ${FF}:`, cF), cF
-        })), this.petNodes.set(FF, cF)), cF
+        }).then((Ms => {
+          const qs = new Gs.d(`pet|${ss}`, this.mO);
+          qs.WU(!1);
+          for (const ss of Ms.rootNodes) ss.parent = qs, (0, ts.m)(ss, !0);
+          return new Ks(qs)
+        }), (Ms => {
+          throw this.petNodes.delete(ss), console.error(`Failed to load preview pet ${ss}:`, Ms), Ms
+        })), this.petNodes.set(ss, Ms)), Ms
       }
-      particleTexture(FF) {
-        let cF = this.particleTextures.get(FF);
-        return cF || (cF = (0, tF.u)(this.bB, (0, DF.f)(FF)), this.particleTextures.set(FF, cF)), cF
+      particleTexture(ss) {
+        let Ms = this.particleTextures.get(ss);
+        return Ms || (Ms = (0, Zs.w)(this.mO, (0, Ss.c)(ss)), this.particleTextures.set(ss, Ms)), Ms
       }
     }
-    var PF = IF(43865),
-      TF = IF(43880),
-      dF = IF(43894);
+    var ks = qs(43943),
+      xs = qs(43956),
+      Ls = qs(43967);
 
-    function XF(FF) {
-      const cF = [],
-        IF = [],
-        KF = [],
-        sF = [],
-        AF = void 0 !== FF.width ? FF.width : void 0 !== FF.size ? FF.size : 1,
-        uF = void 0 !== FF.height ? FF.height : void 0 !== FF.size ? FF.size : 1,
-        iF = 0 === FF.sideOrientation ? 0 : FF.sideOrientation || TF.d.DEFAULTSIDE,
-        bF = AF / 2,
-        oF = uF / 2;
-      IF.push(-bF, -oF, 0), KF.push(0, 0, -1), sF.push(0, dF.e ? 1 : 0), IF.push(bF, -oF, 0), KF.push(0, 0, -1), sF.push(1, dF.e ? 1 : 0), IF.push(bF, oF, 0), KF.push(0, 0, -1), sF.push(1, dF.e ? 0 : 1), IF.push(-bF, oF, 0), KF.push(0, 0, -1), sF.push(0, dF.e ? 0 : 1), cF.push(0), cF.push(1), cF.push(2), cF.push(0), cF.push(2), cF.push(3), TF.d._ComputeSides(iF, IF, cF, KF, sF, FF.frontUVs, FF.backUVs);
-      const rF = new TF.d;
-      return rF.indices = cF, rF.positions = IF, rF.normals = KF, rF.uvs = sF, rF
+    function Ts(ss) {
+      const Ms = [],
+        qs = [],
+        Ps = [],
+        as = [],
+        Ys = void 0 !== ss.width ? ss.width : void 0 !== ss.size ? ss.size : 1,
+        bs = void 0 !== ss.height ? ss.height : void 0 !== ss.size ? ss.size : 1,
+        gs = 0 === ss.sideOrientation ? 0 : ss.sideOrientation || xs.e.DEFAULTSIDE,
+        vs = Ys / 2,
+        Fs = bs / 2;
+      qs.push(-vs, -Fs, 0), Ps.push(0, 0, -1), as.push(0, Ls.b ? 1 : 0), qs.push(vs, -Fs, 0), Ps.push(0, 0, -1), as.push(1, Ls.b ? 1 : 0), qs.push(vs, Fs, 0), Ps.push(0, 0, -1), as.push(1, Ls.b ? 0 : 1), qs.push(-vs, Fs, 0), Ps.push(0, 0, -1), as.push(0, Ls.b ? 0 : 1), Ms.push(0), Ms.push(1), Ms.push(2), Ms.push(0), Ms.push(2), Ms.push(3), xs.e._ComputeSides(gs, qs, Ms, Ps, as, ss.frontUVs, ss.backUVs);
+      const zs = new xs.e;
+      return zs.indices = Ms, zs.positions = qs, zs.normals = Ps, zs.uvs = as, zs
     }
 
-    function yF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const KF = new PF.b(FF, IF);
-      cF.sideOrientation = PF.b._GetDefaultSideOrientation(cF.sideOrientation), KF._originalBuilderSideOrientation = cF.sideOrientation;
-      return XF(cF).applyToMesh(KF, cF.updatable), cF.sourcePlane && (KF.translate(cF.sourcePlane.normal, -cF.sourcePlane.d), KF.setDirection(cF.sourcePlane.normal.scale(-1))), KF
+    function ls(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Ps = new ks.b(ss, qs);
+      Ms.sideOrientation = ks.b._GetDefaultSideOrientation(Ms.sideOrientation), Ps._originalBuilderSideOrientation = Ms.sideOrientation;
+      return Ts(Ms).applyToMesh(Ps, Ms.updatable), Ms.sourcePlane && (Ps.translate(Ms.sourcePlane.normal, -Ms.sourcePlane.d), Ps.setDirection(Ms.sourcePlane.normal.scale(-1))), Ps
     }
-    let lF = !1;
-    lF || (lF = !0, TF.d.CreatePlane = XF, PF.b.CreatePlane = (FF, cF, IF, KF, sF) => yF(FF, {
-      size: cF,
-      width: cF,
-      height: cF,
-      sideOrientation: sF,
-      updatable: KF
-    }, IF));
-    var HF = IF(44553),
-      OF = IF(44536),
-      UF = IF(38813),
-      hF = IF(38834),
-      mF = IF(38910),
-      nF = IF(41900),
-      ZF = IF(41909),
-      jF = IF(41903);
-    class NF {
-      constructor(FF, cF) {
-        this.scale = cF, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new HF.b("previewNametag", this.canvas, FF, !1, BF.b.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const IF = new zF.StandardMaterial("previewNametag", FF);
-        IF.diffuseTexture = this.texture, IF.useAlphaFromDiffuseTexture = !0, IF.emissiveColor = YF.Color3.White(), IF.disableLighting = !0, this.plane = yF("previewNametag", {
+    let As = !1;
+    As || (As = !0, xs.e.CreatePlane = Ts, ks.b.CreatePlane = (ss, Ms, qs, Ps, as) => ls(ss, {
+      size: Ms,
+      width: Ms,
+      height: Ms,
+      sideOrientation: as,
+      updatable: Ps
+    }, qs));
+    var fs = qs(44655),
+      Rs = qs(44644),
+      ys = qs(38749),
+      Cs = qs(38774),
+      es = qs(38841),
+      hs = qs(41961),
+      Ns = qs(41983),
+      us = qs(41964);
+    class Vs {
+      constructor(ss, Ms) {
+        this.scale = Ms, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new fs.c("previewNametag", this.canvas, ss, !1, is.e.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const qs = new Os.StandardMaterial("previewNametag", ss);
+        qs.diffuseTexture = this.texture, qs.useAlphaFromDiffuseTexture = !0, qs.emissiveColor = Bs.Color3.White(), qs.disableLighting = !0, this.plane = ls("previewNametag", {
           size: 1
-        }, FF), this.plane.material = IF, this.plane.billboardMode = OF.e.BILLBOARDMODE_ALL, this.plane.renderingGroupId = jF.d, this.plane.rB = !1, this.plane.pR(!1)
+        }, ss), this.plane.material = qs, this.plane.billboardMode = Rs.e.BILLBOARDMODE_ALL, this.plane.renderingGroupId = us.d, this.plane.MJ = !1, this.plane.WU(!1)
       }
-      set(FF) {
-        var cF;
-        if (FF !== this.shown) {
-          if (this.shown = FF, null === (cF = this.stopRedrawing) || void 0 === cF || cF.call(this), this.stopRedrawing = null, null === FF || void 0 === FF || !FF.name) return this.heightPx = 0, void this.plane.pR(!1);
-          mF.f.untilLoadedFor(FF.name).then((() => {
-            this.shown === FF && (this.draw(FF), this.stopRedrawing = (0, mF.d)((() => {
-              this.draw(FF)
+      set(ss) {
+        var Ms;
+        if (ss !== this.shown) {
+          if (this.shown = ss, null === (Ms = this.stopRedrawing) || void 0 === Ms || Ms.call(this), this.stopRedrawing = null, null === ss || void 0 === ss || !ss.name) return this.heightPx = 0, void this.plane.WU(!1);
+          es.l.untilLoadedFor(ss.name).then((() => {
+            this.shown === ss && (this.draw(ss), this.stopRedrawing = (0, es.h)((() => {
+              this.draw(ss)
             })))
           }))
         }
       }
-      update(FF, cF) {
+      update(ss, Ms) {
         if (0 === this.heightPx) return;
-        const IF = -this.scale,
-          KF = ZF.b + cF,
-          sF = KF * this.scale + IF,
-          AF = FF.position,
-          uF = Math.hypot(AF.x, AF.y - sF, AF.z) / this.scale,
-          iF = 2 * uF * Math.tan(FF.fov / 2) * FF.gY().getAspectRatio(FF),
-          bF = Math.min((0, ZF.e)(uF), .9 * iF / (nF.b.TEXT_PLANE_RATIO * this.widthPx)),
-          oF = bF * nF.b.TEXT_PLANE_RATIO * this.heightPx;
-        this.plane.position.set(0, IF + (KF + .5 * oF - .05) * this.scale, 0);
-        const rF = bF * nF.b.TEXT_PLANE_RATIO * this.scale;
-        this.plane.HG.set(rF * this.widthPx, rF * this.heightPx, 1)
+        const qs = -this.scale,
+          Ps = Ns.c + Ms,
+          as = Ps * this.scale + qs,
+          Ys = ss.position,
+          bs = Math.hypot(Ys.x, Ys.y - as, Ys.z) / this.scale,
+          gs = 2 * bs * Math.tan(ss.fov / 2) * ss.hB().getAspectRatio(ss),
+          vs = Math.min((0, Ns.f)(bs), .9 * gs / (hs.c.TEXT_PLANE_RATIO * this.widthPx)),
+          Fs = vs * hs.c.TEXT_PLANE_RATIO * this.heightPx;
+        this.plane.position.set(0, qs + (Ps + .5 * Fs - .05) * this.scale, 0);
+        const zs = vs * hs.c.TEXT_PLANE_RATIO * this.scale;
+        this.plane.oX.set(zs * this.widthPx, zs * this.heightPx, 1)
       }
-      draw(FF) {
-        const cF = (0, UF.e)(this.canvas),
-          IF = (0, hF.e)({
-            name: FF.name,
-            ranks: FF.ranks,
-            colour: FF.nameColour,
+      draw(ss) {
+        const Ms = (0, ys.c)(this.canvas),
+          qs = (0, Cs.d)({
+            name: ss.name,
+            ranks: ss.ranks,
+            colour: ss.nameColour,
             mesh: !0
-          }, cF, mF.o);
-        if (null === IF) return this.heightPx = 0, void this.plane.pR(!1);
-        this.texture.scaleTo(Math.ceil(2 * IF.width), Math.ceil(2 * IF.height)), cF.scale(2, 2), IF.draw(cF), this.texture.update(), this.widthPx = IF.width, this.heightPx = IF.height, this.plane.pR(!0)
+          }, Ms, es.r);
+        if (null === qs) return this.heightPx = 0, void this.plane.WU(!1);
+        this.texture.scaleTo(Math.ceil(2 * qs.width), Math.ceil(2 * qs.height)), Ms.scale(2, 2), qs.draw(Ms), this.texture.update(), this.widthPx = qs.width, this.heightPx = qs.height, this.plane.WU(!0)
       }
     }
-    var wF = IF(147),
-      EF = IF(42186);
-    const gF = ZF.b - .05;
-    class WF {
-      constructor(FF, cF, IF) {
-        this.camera = FF, this.scale = cF, this.pitch = IF, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
+    var ws = qs(110),
+      rs = qs(42275);
+    const ms = Ns.c - .05;
+    class sM {
+      constructor(ss, Ms, qs) {
+        this.camera = ss, this.scale = Ms, this.pitch = qs, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
       }
       get rise() {
         return this.nametagRise
       }
-      wear(FF, cF) {
-        this.worn.set(FF, cF), this.raise()
+      wear(ss, Ms) {
+        this.worn.set(ss, Ms), this.raise()
       }
-      setFits(FF) {
-        this.fits = FF, this.raise()
+      setFits(ss) {
+        this.fits = ss, this.raise()
       }
-      orbit(FF) {
-        this.raiseTo(0), FF(), this.raise()
+      orbit(ss) {
+        this.raiseTo(0), ss(), this.raise()
       }
       raise() {
-        let FF = 0;
-        for (const [IF, KF] of this.worn) {
-          var cF;
-          FF = Math.max(FF, null !== (cF = (0, wF.d)(EF.b[IF], KF)) && void 0 !== cF ? cF : 0)
+        let ss = 0;
+        for (const [qs, Ps] of this.worn) {
+          var Ms;
+          ss = Math.max(ss, null !== (Ms = (0, ws.b)(rs.d[qs], Ps)) && void 0 !== Ms ? Ms : 0)
         }
-        this.nametagRise = this.fits ? Math.max(0, FF / 64 + .1 - gF) : 0, this.raiseTo(this.nametagRise * this.scale)
+        this.nametagRise = this.fits ? Math.max(0, ss / 64 + .1 - ms) : 0, this.raiseTo(this.nametagRise * this.scale)
       }
-      raiseTo(FF) {
+      raiseTo(ss) {
         const {
-          fov: cF
-        } = this.camera, IF = this.pitch, KF = FF => Math.cos(IF) + Math.sin(IF) * Math.tan(IF - Math.PI / 2 + FF), sF = (FF - this.applied) / (KF(cF / 2) - KF(-cF / 2));
-        this.camera.radius += sF, this.camera.target.y -= sF * KF(-cF / 2), this.applied = FF
+          fov: Ms
+        } = this.camera, qs = this.pitch, Ps = ss => Math.cos(qs) + Math.sin(qs) * Math.tan(qs - Math.PI / 2 + ss), as = (ss - this.applied) / (Ps(Ms / 2) - Ps(-Ms / 2));
+        this.camera.radius += as, this.camera.target.y -= as * Ps(-Ms / 2), this.applied = ss
       }
     }
-    var vF = IF(40141),
-      Fc = (IF(44488), IF(43935), IF(44491), IF(36538)),
-      cc = IF(38800),
-      Ic = IF(44566);
-    let Kc, sc, Ac, uc, ic, bc, oc, rc, Gc, kc, Qc, Yc, zc;
-    const Bc = 8.33,
-      Jc = document.createElement("canvas");
-    async function Sc() {
-      await new Promise((FF => {
+    var MM = qs(40150),
+      qM = (qs(44601), qs(44018), qs(44606), qs(36505)),
+      PM = qs(38730),
+      aM = qs(44663);
+    let YM, bM, gM, vM, FM, zM, XM, dM, oM, BM, OM, JM, iM;
+    const DM = 8.33,
+      tM = document.createElement("canvas");
+    async function GM() {
+      await new Promise((ss => {
         setTimeout((() => {
-          FF()
+          ss()
         }), 100)
       }))
     }
-    Jc.classList.add("CharCustomisationPreviewCanvas");
-    const Vc = {};
+    tM.classList.add("CharCustomisationPreviewCanvas");
+    const ZM = {};
 
-    function tc(FF, cF) {
-      if (!uc) return;
-      const uF = (0, sF.h)();
-      if (uF.DH(!1), KF.b.Player.meshApi.updatePlayerCosmetic(uF.lN, oc, FF, cF, !0), Yc.wear(FF, cF), "cape" === FF)
-        if (cF === AF.i) ic.pR(!1);
+    function UM(ss, Ms) {
+      if (!vM) return;
+      const bs = (0, as.h)();
+      if (bs.eT(!1), Ps.c.Player.meshApi.updatePlayerCosmetic(bs.iN, XM, ss, Ms, !0), JM.wear(ss, Ms), "cape" === ss)
+        if (Ms === Ys.g) FM.WU(!1);
         else {
-          ic.pR(!0);
-          ic.material.diffuseTexture = new BF.b(IF(41843)(`./cape_${cF}.png`), ic.vN(), {
+          FM.WU(!0);
+          FM.material.diffuseTexture = new is.e(qs(41898)(`./cape_${Ms}.png`), FM.kN(), {
             invertY: !1,
-            samplingMode: BF.b.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: is.e.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "pet" === FF ? Vc.pet = kc.setPet(cF) : "aura" === FF ? Vc.aura = kc.setAura(cF) : Vc[FF] = Gc.update(FF, cF)
+      "pet" === ss ? ZM.pet = BM.setPet(Ms) : "aura" === ss ? ZM.aura = BM.setAura(Ms) : ZM[ss] = oM.update(ss, Ms)
     }
 
-    function Rc(FF, cF) {
-      const [IF, KF] = (0, cc.g)(FF, cF, window.devicePixelRatio);
-      Kc.setSize(Math.max(IF, Math.floor(FF)), Math.max(KF, Math.floor(cF)))
+    function QM(ss, Ms) {
+      const [qs, Ps] = (0, PM.h)(ss, Ms, window.devicePixelRatio);
+      YM.setSize(Math.max(qs, Math.floor(ss)), Math.max(Ps, Math.floor(Ms)))
     }
-    let pc = 0;
-    class fc {
-      constructor(FF, cF) {
-        var IF;
-        this.framing = cF, this.ready = zc, this.dev = {
-          canvas: () => Jc,
-          captureFrame: FF => (0, Ic.e)((() => this.closed ? null : Jc), (FF => {
-            const cF = Ac.onAfterRenderObservable.addOnce(FF);
+    let WM = 0;
+    class EM {
+      constructor(ss, Ms) {
+        var qs;
+        this.framing = Ms, this.ready = iM, this.dev = {
+          canvas: () => tM,
+          captureFrame: ss => (0, aM.e)((() => this.closed ? null : tM), (ss => {
+            const Ms = gM.onAfterRenderObservable.addOnce(ss);
             return () => {
-              Ac.onAfterRenderObservable.remove(cF)
+              gM.onAfterRenderObservable.remove(Ms)
             }
-          }), FF),
-          isolateHead(FF) {
-            const cF = bc.getNodeNames(oc);
-            for (let IF = 0; IF < cF.length; IF++) "HeadMesh" !== cF[IF] && "__root__" !== cF[IF] && "TorsoNode" !== cF[IF] && bc.setNodeEnabled(oc, IF, !1);
-            if (FF) {
-              const FF = bc.getNamedNode(oc, "HeadMesh");
-              bc.setNodeDisableColorWrite(oc, FF, !0, (FF => {
-                const cF = new zF.StandardMaterial(`${FF.name}_depthOnly`, FF.vN());
-                return cF.disableColorWrite = !0, cF
+          }), ss),
+          isolateHead(ss) {
+            const Ms = zM.getNodeNames(XM);
+            for (let qs = 0; qs < Ms.length; qs++) "HeadMesh" !== Ms[qs] && "__root__" !== Ms[qs] && "TorsoNode" !== Ms[qs] && zM.setNodeEnabled(XM, qs, !1);
+            if (ss) {
+              const ss = zM.getNamedNode(XM, "HeadMesh");
+              zM.setNodeDisableColorWrite(XM, ss, !0, (ss => {
+                const Ms = new Os.StandardMaterial(`${ss.name}_depthOnly`, ss.kN());
+                return Ms.disableColorWrite = !0, Ms
               }))
             }
-            bc.setPosition(oc, 0, -12, 0), Qc.set(null), tc("pet", "pet_none"), tc("aura", "aura_none")
+            zM.setPosition(XM, 0, -12, 0), OM.set(null), UM("pet", "pet_none"), UM("aura", "aura_none")
           },
-          fitOutfit: FF => {
-            Yc.setFits(FF && "player" === this.framing)
+          fitOutfit: ss => {
+            JM.setFits(ss && "player" === this.framing)
           },
           isolatePet() {
-            const FF = bc.getNodeNames(oc).length;
-            for (let cF = 0; cF < FF; cF++) bc.setNodeEnabled(oc, cF, !1);
-            ic.pR(!1), tc("aura", "aura_none"), Qc.set(null), kc.isolatePet()
+            const ss = zM.getNodeNames(XM).length;
+            for (let Ms = 0; Ms < ss; Ms++) zM.setNodeEnabled(XM, Ms, !1);
+            FM.WU(!1), UM("aura", "aura_none"), OM.set(null), BM.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (IF = Qc) || void 0 === IF || IF.set(null);
-        const KF = FF.getBoundingClientRect();
-        Rc(KF.width, KF.height), pc++, Kc.stopRenderLoop(), Kc.runRenderLoop((() => {
-          var FF, cF, IF, KF;
-          null === (FF = rc) || void 0 === FF || FF.render(Kc.getDeltaTime());
-          const sF = performance.now() / 1e3;
-          null === (cF = Gc) || void 0 === cF || cF.writePoses(sF), null === (IF = kc) || void 0 === IF || IF.writePose(sF), null === (KF = Qc) || void 0 === KF || KF.update(sc, Yc.rise), Ac.render()
+        }, this.closed = !1, this.resetCamera(), null === (qs = OM) || void 0 === qs || qs.set(null);
+        const Ps = ss.getBoundingClientRect();
+        QM(Ps.width, Ps.height), WM++, YM.stopRenderLoop(), YM.runRenderLoop((() => {
+          var ss, Ms, qs, Ps;
+          null === (ss = dM) || void 0 === ss || ss.render(YM.getDeltaTime());
+          const as = performance.now() / 1e3;
+          null === (Ms = oM) || void 0 === Ms || Ms.writePoses(as), null === (qs = BM) || void 0 === qs || qs.writePose(as), null === (Ps = OM) || void 0 === Ps || Ps.update(bM, JM.rise), gM.render()
         }))
       }
       isReady() {
-        return !!uc
+        return !!vM
       }
-      setCosmetic(FF, cF) {
-        tc(FF, cF)
+      setCosmetic(ss, Ms) {
+        UM(ss, Ms)
       }
-      setNametag(FF) {
-        var cF;
-        null === (cF = Qc) || void 0 === cF || cF.set(FF)
+      setNametag(ss) {
+        var Ms;
+        null === (Ms = OM) || void 0 === Ms || Ms.set(ss)
       }
-      playEmote(FF) {
-        if (!rc) return;
-        if (!FF) return void rc.stopAnimation(bF.e.Emote);
-        const cF = (0, uF.d)((0, iF.g)(FF).animation);
-        rc.startAnimation(cF, bF.e.Emote, 0, iF.c)
+      playEmote(ss) {
+        if (!dM) return;
+        if (!ss) return void dM.stopAnimation(vs.d.Emote);
+        const Ms = (0, bs.c)((0, gs.d)(ss).animation);
+        dM.startAnimation(Ms, vs.d.Emote, 0, gs.b)
       }
-      async untilDrawn(FF) {
-        if (await Sc(), "cape" === FF && ic) {
-          const FF = ic.material,
-            cF = null === FF || void 0 === FF ? void 0 : FF.diffuseTexture;
-          cF && !cF.isReady() && (await new Promise((FF => {
-            cF.onLoadObservable.addOnce((() => {
-              FF()
+      async untilDrawn(ss) {
+        if (await GM(), "cape" === ss && FM) {
+          const ss = FM.material,
+            Ms = null === ss || void 0 === ss ? void 0 : ss.diffuseTexture;
+          Ms && !Ms.isReady() && (await new Promise((ss => {
+            Ms.onLoadObservable.addOnce((() => {
+              ss()
             }))
-          })), await Sc())
+          })), await GM())
         }
-        Vc[FF] && (await Vc[FF], await Sc()), await Ac.whenReadyAsync(), await new Promise((FF => {
-          Ac.onAfterRenderObservable.addOnce((() => {
-            FF()
+        ZM[ss] && (await ZM[ss], await GM()), await gM.whenReadyAsync(), await new Promise((ss => {
+          gM.onAfterRenderObservable.addOnce((() => {
+            ss()
           }))
         }))
       }
-      setOrbit(FF) {
-        Mc(FF)
+      setOrbit(ss) {
+        cM(ss)
       }
       resetCamera() {
-        sc.inertialAlphaOffset = 0, sc.inertialBetaOffset = 0, sc.inertialRadiusOffset = 0, Yc.setFits("player" === this.framing), Mc(Fc.e[this.framing])
+        bM.inertialAlphaOffset = 0, bM.inertialBetaOffset = 0, bM.inertialRadiusOffset = 0, JM.setFits("player" === this.framing), cM(qM.c[this.framing])
       }
-      resize(FF, cF) {
-        Rc(FF, cF)
+      resize(ss, Ms) {
+        QM(ss, Ms)
       }
       close() {
-        var FF;
-        this.closed || (this.closed = !0, pc--, 0 === pc && (Kc.stopRenderLoop(), null === (FF = Qc) || void 0 === FF || FF.set(null)))
+        var ss;
+        this.closed || (this.closed = !0, WM--, 0 === WM && (YM.stopRenderLoop(), null === (ss = OM) || void 0 === ss || ss.set(null)))
       }
     }
 
-    function Mc(FF) {
+    function cM(ss) {
       let {
-        yaw: cF,
-        pitch: IF,
-        radius: KF,
-        target: sF
-      } = FF;
-      Yc.orbit((() => {
-        sc.alpha = cF, sc.beta = IF, KF && (sc.radius = KF), sF && sc.target.set(sF[0], sF[1], sF[2])
+        yaw: Ms,
+        pitch: qs,
+        radius: Ps,
+        target: as
+      } = ss;
+      JM.orbit((() => {
+        bM.alpha = Ms, bM.beta = qs, Ps && (bM.radius = Ps), as && bM.target.set(as[0], as[1], as[2])
       }))
     }
 
-    function ec(FF, cF) {
-      return FF.appendChild(Jc), Kc || function() {
-        Kc = new oF.d(Jc, !0, {
+    function SM(ss, Ms) {
+      return ss.appendChild(tM), YM || function() {
+        YM = new Fs.b(tM, !0, {
           preserveDrawingBuffer: !0
         });
-        const FF = (0, sF.h)();
-        Kc.RuF = FF.UG.engine.RuF, Ac = new rF.c(Kc), Ac.clearColor = new YF.c(0, 0, 0, 0), Ac.ambientColor = new YF.Color3(1, 1, 1), sc = new GF.c("JJ", 0, 0, 1, kF.vY.Zero(), Ac), sc.attachControl(Jc, !0), sc.panningSensibility = 0, Yc = new WF(sc, Bc, Fc.e.player.pitch), zc = (0, KF.t)("Player", Ac, !0).then((cF => {
-          uc = cF.meshApi, ic = cF.capeMesh, bc = FF.UG.Jw, oc = (0, KF.k)("Player", Bc, !0, !0), bc.setPosition(oc, 0, -Bc, 0);
-          const IF = bc.getNamedNode(oc, "BodyMesh");
-          bc.attachTransformNode(ic, oc, IF), bc.set(oc, "aOpacity", 1), bc.zW(oc, "aOpacity", 1), Gc = new SF.b(Ac, bc, oc), kc = new qF(Ac, Bc), Qc = new NF(Ac, Bc), rc = new JF.AnimatorState, rc.Nk = FF, rc.thinInstMgr = bc, rc.Xw = oc, rc.PAF = bc.NAF(oc, 0), rc.modelLifeformType = "Player", rc.nodeNameAliases = (0, vF.e)("Player").nodeNameAliases;
-          const sF = ic.iW().boundingBox;
-          ic.position.y = ((24 - sF.maximum.y + sF.minimum.y) / 2 - 1 / 32) / Bc, ic.position.z = -1 / Bc, ic.rotationQuaternion = null;
-          const AF = Math.PI / 18,
-            uF = sF.maximum.y / Bc;
-          ic.rotation.x = AF;
-          const iF = Math.cos(AF),
-            bF = Math.sin(AF);
-          ic.position.y += uF * (1 - iF) + 0 * bF, ic.position.z -= uF * bF + 0 * (1 - iF);
-          const oF = new zF.StandardMaterial("capeMaterial", ic.vN());
-          ic.material = oF;
-          const rF = new YF.Color3(1, 1, 1);
-          oF.diffuseColor = new YF.Color3, oF.specularColor = new YF.Color3, oF.emissiveColor = new YF.Color3, oF.ambientColor = new YF.Color3, rF.scaleToRef(.43, oF.diffuseColor), rF.scaleToRef(1.75, oF.ambientColor), oF.freeze();
-          const GF = new QF.d("light", new kF.vY(-.1, 1, -.3), Ac);
-          GF.diffuse = new YF.Color3(1, 1, 1), GF.specular = new YF.Color3(1, 1, 1), GF.groundColor = new YF.Color3(.5, .5, .5)
+        const ss = (0, as.h)();
+        YM.wbs = ss.OX.engine.wbs, gM = new zs.e(YM), gM.clearColor = new Bs.c(0, 0, 0, 0), gM.ambientColor = new Bs.Color3(1, 1, 1), bM = new Xs.c("gi", 0, 0, 1, ds.uB.Zero(), gM), bM.attachControl(tM, !0), bM.panningSensibility = 0, JM = new sM(bM, DM, qM.c.player.pitch), iM = (0, Ps.t)("Player", gM, !0).then((Ms => {
+          vM = Ms.meshApi, FM = Ms.capeMesh, zM = ss.OX.hN, XM = (0, Ps.l)("Player", DM, !0, !0), zM.setPosition(XM, 0, -DM, 0);
+          const qs = zM.getNamedNode(XM, "BodyMesh");
+          zM.attachTransformNode(FM, XM, qs), zM.set(XM, "aOpacity", 1), zM.Jm(XM, "aOpacity", 1), oM = new ts.e(gM, zM, XM), BM = new Is(gM, DM), OM = new Vs(gM, DM), dM = new Ds.AnimatorState, dM.Wd = ss, dM.thinInstMgr = zM, dM.mN = XM, dM.Pbs = zM.Gbs(XM, 0), dM.modelLifeformType = "Player", dM.nodeNameAliases = (0, MM.c)("Player").nodeNameAliases;
+          const as = FM.mw().boundingBox;
+          FM.position.y = ((24 - as.maximum.y + as.minimum.y) / 2 - 1 / 32) / DM, FM.position.z = -1 / DM, FM.rotationQuaternion = null;
+          const Ys = Math.PI / 18,
+            bs = as.maximum.y / DM;
+          FM.rotation.x = Ys;
+          const gs = Math.cos(Ys),
+            vs = Math.sin(Ys);
+          FM.position.y += bs * (1 - gs) + 0 * vs, FM.position.z -= bs * vs + 0 * (1 - gs);
+          const Fs = new Os.StandardMaterial("capeMaterial", FM.kN());
+          FM.material = Fs;
+          const zs = new Bs.Color3(1, 1, 1);
+          Fs.diffuseColor = new Bs.Color3, Fs.specularColor = new Bs.Color3, Fs.emissiveColor = new Bs.Color3, Fs.ambientColor = new Bs.Color3, zs.scaleToRef(.43, Fs.diffuseColor), zs.scaleToRef(1.75, Fs.ambientColor), Fs.freeze();
+          const Xs = new os.c("light", new ds.uB(-.1, 1, -.3), gM);
+          Xs.diffuse = new Bs.Color3(1, 1, 1), Xs.specular = new Bs.Color3(1, 1, 1), Xs.groundColor = new Bs.Color3(.5, .5, .5)
         }))
-      }(), new fc(FF, cF)
+      }(), new EM(ss, Ms)
     }
   },
-  44491: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      CapeMaterialPlugin: () => tF,
-      HueTintMaterialPlugin: () => RF,
-      LifeformMaterialPlugin: () => pF,
-      OverlayMaterialPlugin: () => fF
+  44606: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      CapeMaterialPlugin: () => Zs,
+      HueTintMaterialPlugin: () => Us,
+      LifeformMaterialPlugin: () => Qs,
+      OverlayMaterialPlugin: () => Ws
     });
-    var KF = IF(44494),
-      sF = IF(40990);
-    class AF extends((0, KF.h)(sF.b)) {}(0, KF.i)(sF.b, AF);
-    var uF = IF(40321);
-    class iF extends((0, KF.h)(uF.h)) {}(0, KF.i)(uF.h, iF);
-    var bF = IF(40833);
-    class oF extends((0, KF.h)(bF.i)) {}(0, KF.i)(bF.i, oF);
-    var rF = IF(40341),
-      GF = IF(43718),
-      kF = IF(40337);
-    class QF extends((0, KF.h)(kF.e)) {
-      constructor(FF, cF, IF) {
-        super(FF, cF, IF), (0, rF.l)(FF)
+    var Ps = qs(44612),
+      as = qs(41048);
+    class Ys extends((0, Ps.e)(as.b)) {}(0, Ps.h)(as.b, Ys);
+    var bs = qs(40318);
+    class gs extends((0, Ps.e)(bs.i)) {}(0, Ps.h)(bs.i, gs);
+    var vs = qs(40888);
+    class Fs extends((0, Ps.e)(vs.c)) {}(0, Ps.h)(vs.c, Fs);
+    var zs = qs(40341),
+      Xs = qs(43793),
+      ds = qs(40335);
+    class os extends((0, Ps.e)(ds.i)) {
+      constructor(ss, Ms, qs) {
+        super(ss, Ms, qs), (0, zs.h)(ss)
       }
-      dispose(FF) {
-        (0, rF.p)(this._material), super.dispose(FF)
+      dispose(ss) {
+        (0, zs.i)(this._material), super.dispose(ss)
       }
-    }(0, KF.i)(kF.e, QF), (0, kF.h)({
-      disableUnusedSpecularTerm: KF.d,
-      isLightingDisabled: FF => FF instanceof GF.StandardMaterial && FF.disableLighting
+    }(0, Ps.h)(ds.i, os), (0, ds.k)({
+      disableUnusedSpecularTerm: Ps.c,
+      isLightingDisabled: ss => ss instanceof Xs.StandardMaterial && ss.disableLighting
     });
-    var YF = IF(41728);
-    class zF extends((0, KF.h)(YF.f)) {}(0, KF.i)(YF.f, zF);
-    var BF = IF(41839),
-      JF = IF(40188),
-      SF = IF(41114),
-      VF = IF(40333);
-    class tF extends((0, KF.h)(BF.d)) {}(0, KF.i)(BF.d, tF);
-    class RF extends((0, KF.h)(JF.c)) {}(0, KF.i)(JF.c, RF);
-    class pF extends((0, KF.h)(SF.n)) {}(0, KF.i)(SF.n, pF);
-    class fF extends((0, KF.h)(VF.d)) {}(0, KF.i)(VF.d, fF)
+    var Bs = qs(41795);
+    class Os extends((0, Ps.e)(Bs.g)) {}(0, Ps.h)(Bs.g, Os);
+    var is = qs(41895),
+      Ds = qs(40202),
+      ts = qs(41174),
+      Gs = qs(40333);
+    class Zs extends((0, Ps.e)(is.b)) {}(0, Ps.h)(is.b, Zs);
+    class Us extends((0, Ps.e)(Ds.e)) {}(0, Ps.h)(Ds.e, Us);
+    class Qs extends((0, Ps.e)(ts.k)) {}(0, Ps.h)(ts.k, Qs);
+    class Ws extends((0, Ps.e)(Gs.e)) {}(0, Ps.h)(Gs.e, Ws)
   },
-  36367: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => AF
+  36346: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ys
     });
-    var KF = IF(1516);
+    var Ps = qs(1578);
 
-    function sF() {
-      var FF, cF;
-      return null !== (FF = null === (cF = screen.orientation) || void 0 === cF ? void 0 : cF.type) && void 0 !== FF ? FF : innerWidth > innerHeight ? "landscape" : "portrait"
+    function as() {
+      var ss, Ms;
+      return null !== (ss = null === (Ms = screen.orientation) || void 0 === Ms ? void 0 : Ms.type) && void 0 !== ss ? ss : innerWidth > innerHeight ? "landscape" : "portrait"
     }
-    const AF = new class {
+    const Ys = new class {
       constructor() {
         this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
           document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
         }
       }
       isHeld() {
-        return this.holding && sF() !== this.heldOrientation && (this.holding = !1), this.holding
+        return this.holding && as() !== this.heldOrientation && (this.holding = !1), this.holding
       }
       hold() {
-        this.heldOrientation = sF(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, KF.nz)(new Error("Game view size held for 60 s"))
+        this.heldOrientation = as(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, Ps.xO)(new Error("Game view size held for 60 s"))
         }), 6e4)
       }
       release() {
@@ -676,248 +676,248 @@ export const modules = {
           if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
           else {
             this.holding = !1;
-            for (const FF of this.resizers) FF()
+            for (const ss of this.resizers) ss()
           }
         }), 1e3)
       }
-      heldSizer(FF) {
-        let cF = !1;
+      heldSizer(ss) {
+        let Ms = !1;
         return () => {
-          if (cF && this.isHeld()) return null;
-          const IF = FF();
-          return cF ||= null !== IF, IF
+          if (Ms && this.isHeld()) return null;
+          const qs = ss();
+          return Ms ||= null !== qs, qs
         }
       }
-      onRelease(FF) {
-        return this.resizers.add(FF), () => {
-          this.resizers.delete(FF)
+      onRelease(ss) {
+        return this.resizers.add(ss), () => {
+          this.resizers.delete(ss)
         }
       }
     }
   },
-  38813: (FF, cF, IF) => {
-    function KF(FF, cF, IF) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(FF, cF).getContext("2d", IF);
-      const KF = document.createElement("canvas");
-      return KF.width = FF, KF.height = cF, KF.getContext("2d", IF)
+  38749: (ss, Ms, qs) => {
+    function Ps(ss, Ms, qs) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ss, Ms).getContext("2d", qs);
+      const Ps = document.createElement("canvas");
+      return Ps.width = ss, Ps.height = Ms, Ps.getContext("2d", qs)
     }
 
-    function sF(FF, cF) {
-      return FF.getContext("2d", cF)
+    function as(ss, Ms) {
+      return ss.getContext("2d", Ms)
     }
-    IF.d(cF, {
-      e: () => sF,
-      g: () => KF
+    qs.d(Ms, {
+      c: () => as,
+      d: () => Ps
     })
   },
-  44566: (FF, cF, IF) => {
-    function KF(FF, cF, IF) {
-      return new Promise((KF => {
-        const sF = setTimeout((() => {
-            AF(), KF(null)
-          }), IF),
-          AF = cF((() => {
-            clearTimeout(sF);
-            const cF = FF();
-            KF(null === cF ? null : function(FF) {
-              if (0 === FF.width || 0 === FF.height) return null;
-              const cF = document.createElement("canvas");
-              cF.width = FF.width, cF.height = FF.height;
-              const IF = cF.getContext("2d");
-              return IF ? (IF.drawImage(FF, 0, 0), cF) : null
-            }(cF))
+  44663: (ss, Ms, qs) => {
+    function Ps(ss, Ms, qs) {
+      return new Promise((Ps => {
+        const as = setTimeout((() => {
+            Ys(), Ps(null)
+          }), qs),
+          Ys = Ms((() => {
+            clearTimeout(as);
+            const Ms = ss();
+            Ps(null === Ms ? null : function(ss) {
+              if (0 === ss.width || 0 === ss.height) return null;
+              const Ms = document.createElement("canvas");
+              Ms.width = ss.width, Ms.height = ss.height;
+              const qs = Ms.getContext("2d");
+              return qs ? (qs.drawImage(ss, 0, 0), Ms) : null
+            }(Ms))
           }))
       }))
     }
-    IF.d(cF, {
-      e: () => KF
+    qs.d(Ms, {
+      e: () => Ps
     })
   },
-  38800: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => KF,
-      g: () => AF
+  38730: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Ps,
+      h: () => Ys
     });
-    const KF = 4e5,
-      sF = 2;
+    const Ps = 4e5,
+      as = 2;
 
-    function AF(FF, cF, IF) {
-      let [AF, uF] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [FF, cF], iF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : KF, bF = Math.min(Number.isFinite(IF) && IF > 0 ? IF : 1, sF);
-      const oF = Math.max(0, AF, FF) * Math.max(0, uF, cF) * bF * bF;
-      return oF > iF && (bF *= Math.sqrt(iF / oF)), [Math.max(1, Math.floor(Math.max(0, FF) * bF)), Math.max(1, Math.floor(Math.max(0, cF) * bF))]
+    function Ys(ss, Ms, qs) {
+      let [Ys, bs] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ss, Ms], gs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Ps, vs = Math.min(Number.isFinite(qs) && qs > 0 ? qs : 1, as);
+      const Fs = Math.max(0, Ys, ss) * Math.max(0, bs, Ms) * vs * vs;
+      return Fs > gs && (vs *= Math.sqrt(gs / Fs)), [Math.max(1, Math.floor(Math.max(0, ss) * vs)), Math.max(1, Math.floor(Math.max(0, Ms) * vs))]
     }
   },
-  10878: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => sF,
-      e: () => uF,
-      i: () => iF,
-      j: () => bF
+  10833: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => as,
+      f: () => bs,
+      h: () => gs,
+      j: () => vs
     });
-    var KF = IF(34);
-    const sF = "touchSprintChanged";
-    let AF = !0;
+    var Ps = qs(28);
+    const as = "touchSprintChanged";
+    let Ys = !0;
 
-    function uF() {
-      return AF
+    function bs() {
+      return Ys
     }
 
-    function iF(FF) {
-      FF !== AF && (AF = FF, KF.k.YG(sF, FF))
+    function gs(ss) {
+      ss !== Ys && (Ys = ss, Ps.l.ez(as, ss))
     }
 
-    function bF(FF, cF) {
-      return null !== FF && null !== cF && FF > cF
+    function vs(ss, Ms) {
+      return null !== ss && null !== Ms && ss > Ms
     }
   },
-  38917: (FF, cF, IF) => {
-    function KF() {
-      return IF(38920)
+  38852: (ss, Ms, qs) => {
+    function Ps() {
+      return qs(38854)
     }
 
-    function sF() {
-      return IF(38928)
+    function as() {
+      return qs(38859)
     }
 
-    function AF(FF) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(FF)
+    function Ys(ss) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(ss)
     }
-    IF.d(cF, {
-      b: () => AF,
-      c: () => KF,
-      g: () => sF
+    qs.d(Ms, {
+      b: () => Ys,
+      d: () => Ps,
+      f: () => as
     })
   },
-  44494: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => hF,
-      h: () => VF,
-      i: () => EF
+  44612: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => Cs,
+      e: () => Gs,
+      h: () => rs
     });
-    var KF = IF(43718),
-      sF = IF(44499),
-      AF = IF(44553),
-      uF = IF(44508),
-      iF = IF(40813),
-      bF = IF(40816),
-      oF = IF(40821),
-      rF = IF(40825),
-      GF = IF(40298),
-      kF = IF(40249),
-      QF = IF(40253),
-      YF = IF(44512),
-      zF = IF(40220),
-      BF = IF(40239),
-      JF = IF(40205);
+    var Ps = qs(43793),
+      as = qs(44620),
+      Ys = qs(44655),
+      bs = qs(44622),
+      gs = qs(40862),
+      vs = qs(40868),
+      Fs = qs(40877),
+      zs = qs(40880),
+      Xs = qs(40296),
+      ds = qs(40253),
+      os = qs(40260),
+      Bs = qs(44628),
+      Os = qs(40229),
+      is = qs(40248),
+      Ds = qs(40215);
 
-    function SF(FF, cF) {
-      return Object.assign((function(FF, IF, KF, sF) {
-        return cF(this.featureState, FF, IF, KF, sF)
+    function ts(ss, Ms) {
+      return Object.assign((function(ss, qs, Ps, as) {
+        return Ms(this.featureState, ss, qs, Ps, as)
       }), {
-        fG: FF
+        jz: ss
       })
     }
 
-    function VF(FF) {
-      const cF = class extends YF.c {
-          constructor(cF, IF) {
-            const KF = (0, BF.gb)(cF),
-              sF = KF && (0, BF.C)(KF, FF.name);
-            for (var AF = arguments.length, uF = new Array(AF > 2 ? AF - 2 : 0), iF = 2; iF < AF; iF++) uF[iF - 2] = arguments[iF];
-            super(cF, FF.name, FF.priority, sF ? sF.defines : FF.defines(...uF), !1), this.featureState = void 0, this.featureState = IF, this._pluginManager._addPlugin(this), this._enable(!0), (0, BF.D)(this._material, FF, this.featureState, this._pluginDefineNames)
+    function Gs(ss) {
+      const Ms = class extends Bs.b {
+          constructor(Ms, qs) {
+            const Ps = (0, is.eb)(Ms),
+              as = Ps && (0, is.x)(Ps, ss.name);
+            for (var Ys = arguments.length, bs = new Array(Ys > 2 ? Ys - 2 : 0), gs = 2; gs < Ys; gs++) bs[gs - 2] = arguments[gs];
+            super(Ms, ss.name, ss.priority, as ? as.defines : ss.defines(...bs), !1), this.featureState = void 0, this.featureState = qs, this._pluginManager._addPlugin(this), this._enable(!0), (0, is.y)(this._material, ss, this.featureState, this._pluginDefineNames)
           }
           getClassName() {
-            return FF.className
+            return ss.className
           }
-          isCompatible(FF) {
-            return FF === JF.e.GLSL || FF === JF.e.WGSL
+          isCompatible(ss) {
+            return ss === Ds.e.GLSL || ss === Ds.e.WGSL
           }
         },
-        IF = (0, zF.j)(FF);
-      for (const [KF, sF] of Object.entries(zF.e)) {
-        const AF = FF[KF];
-        if (AF) {
-          const FF = IF[KF];
-          Object.defineProperty(cF.prototype, sF, {
-            value: SF(AF, FF),
+        qs = (0, Os.f)(ss);
+      for (const [Ps, as] of Object.entries(Os.b)) {
+        const Ys = ss[Ps];
+        if (Ys) {
+          const ss = qs[Ps];
+          Object.defineProperty(Ms.prototype, as, {
+            value: ts(Ys, ss),
             writable: !0,
             configurable: !0
           })
         }
       }
-      return cF
+      return Ms
     }
-    class tF extends(VF(iF.c)) {}
-    var RF = IF(43286),
-      pF = IF(44520),
-      fF = IF(44522);
+    class Zs extends(Gs(gs.b)) {}
+    var Us = qs(43349),
+      Qs = qs(44631),
+      Ws = qs(44635);
 
-    function MF(FF, cF, IF) {
-      return (0, fF.h)(IF, cF.urls, (() => async function(FF, cF, IF) {
+    function Es(ss, Ms, qs) {
+      return (0, Ws.h)(qs, Ms.urls, (() => async function(ss, Ms, qs) {
         const {
-          width: KF
-        } = FF[0].getSize(), sF = FF.map(((FF, IF) => {
-          var sF;
-          const AF = Math.round(FF.getSize().height / KF),
-            uF = null === cF || void 0 === cF ? void 0 : cF[IF];
+          width: Ps
+        } = ss[0].getSize(), as = ss.map(((ss, qs) => {
+          var as;
+          const Ys = Math.round(ss.getSize().height / Ps),
+            bs = null === Ms || void 0 === Ms ? void 0 : Ms[qs];
           return {
-            pixels: uF && uF.byteLength === KF * KF * AF * 4 ? uF : null !== (sF = eF.get(FF.getInternalTexture())) && void 0 !== sF ? sF : FF._readPixelsSync(),
-            layers: AF
+            pixels: bs && bs.byteLength === Ps * Ps * Ys * 4 ? bs : null !== (as = cs.get(ss.getInternalTexture())) && void 0 !== as ? as : ss._readPixelsSync(),
+            layers: Ys
           }
-        })), AF = Math.min(IF.gY().getCaps().texture2DArrayMaxLayerCount, 256), iF = (0, fF.e)(sF, KF, AF).map((FF => {
+        })), Ys = Math.min(qs.hB().getCaps().texture2DArrayMaxLayerCount, 256), gs = (0, Ws.d)(as, Ps, Ys).map((ss => {
           let {
-            pixels: cF,
-            layers: sF
-          } = FF;
+            pixels: Ms,
+            layers: as
+          } = ss;
           return {
-            atlas: new pF.e(cF, KF, KF, sF, RF.d.TEXTUREFORMAT_RGBA, IF, !0, !1, uF.b.NEAREST_NEAREST_MIPLINEAR),
-            layers: sF
+            atlas: new Qs.e(Ms, Ps, Ps, as, Us.b.TEXTUREFORMAT_RGBA, qs, !0, !1, bs.e.NEAREST_NEAREST_MIPLINEAR),
+            layers: as
           }
         }));
-        return FF.forEach(((FF, cF) => {
-          const KF = FF.getInternalTexture();
-          eF.has(KF) || (! function(FF, cF) {
-            const IF = cF.createRawTexture(new Uint8Array(4), 1, 1, RF.d.TEXTUREFORMAT_RGBA, !1, !1, uF.b.NEAREST_SAMPLINGMODE);
-            FF._hardwareTexture.release(), cF.unbindAllTextures(), IF._swapAndDie(FF, !1)
-          }(KF, IF.gY()), eF.set(KF, sF[cF].pixels))
-        })), iF
-      }(FF, cF.pixels, IF)))
+        return ss.forEach(((ss, Ms) => {
+          const Ps = ss.getInternalTexture();
+          cs.has(Ps) || (! function(ss, Ms) {
+            const qs = Ms.createRawTexture(new Uint8Array(4), 1, 1, Us.b.TEXTUREFORMAT_RGBA, !1, !1, bs.e.NEAREST_SAMPLINGMODE);
+            ss._hardwareTexture.release(), Ms.unbindAllTextures(), qs._swapAndDie(ss, !1)
+          }(Ps, qs.hB()), cs.set(Ps, as[Ms].pixels))
+        })), gs
+      }(ss, Ms.pixels, qs)))
     }
-    const eF = new WeakMap;
-    var DF = IF(40827);
-    class LF extends(VF(bF.h)) {
-      constructor(FF, cF) {
-        super(FF, cF), this.loaded = new Set, this.mirrors = void 0, this.mirrors = cF.textures.map((FF => FF.mirror)), cF.useWebGL2 && !cF.imagesPerAtlas.length && cF.textureAtlases.splice(0, cF.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((FF, cF) => {
-          FF.onLoadObservable.add((FF => {
-            this.setTextureArrayData(FF, cF).catch((FF => {
-              console.error(`Failed to build the texture arrays, at atlas ${cF}`, FF)
+    const cs = new WeakMap;
+    var Ss = qs(40883);
+    class ps extends(Gs(vs.l)) {
+      constructor(ss, Ms) {
+        super(ss, Ms), this.loaded = new Set, this.mirrors = void 0, this.mirrors = Ms.textures.map((ss => ss.mirror)), Ms.useWebGL2 && !Ms.imagesPerAtlas.length && Ms.textureAtlases.splice(0, Ms.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((ss, Ms) => {
+          ss.onLoadObservable.add((ss => {
+            this.setTextureArrayData(ss, Ms).catch((ss => {
+              console.error(`Failed to build the texture arrays, at atlas ${Ms}`, ss)
             }))
           }))
-        })), (0, DF.h)(cF, FF.shaderLanguage)
+        })), (0, Ss.l)(Ms, ss.shaderLanguage)
       }
-      async setTextureArrayData(FF, cF) {
-        const IF = this.featureState,
+      async setTextureArrayData(ss, Ms) {
+        const qs = this.featureState,
           {
-            width: KF,
-            height: sF
-          } = FF.getSize(),
-          AF = this._material.shaderLanguage;
-        if (!IF.useWebGL2) return void(0, DF.f)(this._material, IF, cF, KF, Math.round(sF / KF), AF);
-        if (this.loaded.add(cF), this.loaded.size < this.mirrors.length) return;
-        const uF = await MF(this.mirrors, IF.sources, this._material.vN());
-        (0, DF.b)(this._material, IF, uF, KF, AF)
+            width: Ps,
+            height: as
+          } = ss.getSize(),
+          Ys = this._material.shaderLanguage;
+        if (!qs.useWebGL2) return void(0, Ss.g)(this._material, qs, Ms, Ps, Math.round(as / Ps), Ys);
+        if (this.loaded.add(Ms), this.loaded.size < this.mirrors.length) return;
+        const bs = await Es(this.mirrors, qs.sources, this._material.kN());
+        (0, Ss.d)(this._material, qs, bs, Ps, Ys)
       }
     }
-    var CF = IF(44528),
-      xF = IF(43773),
-      aF = IF(40068),
-      qF = IF(44536),
-      PF = IF(43880),
-      TF = IF(43762),
-      dF = IF(44479),
-      XF = IF(40491),
-      yF = IF(44545);
-    class lF extends CF.c {
+    var Hs = qs(44641),
+      Ks = qs(43846),
+      ns = qs(40063),
+      Is = qs(44644),
+      ks = qs(43956),
+      xs = qs(43834),
+      Ls = qs(44585),
+      Ts = qs(40509),
+      ls = qs(44650);
+    class As extends Hs.e {
       getData() {
         return null
       }
@@ -926,375 +926,375 @@ export const modules = {
         super._rebuild()
       }
     }
-    const HF = {
-      Mesh: qF.e,
-      TransformNode: dF.d,
-      zG: CF.c,
-      VertexBuffer: CF.f,
-      BoundingInfo: xF.d,
-      vY: aF.vY,
-      ArenaBuffer: lF,
-      SubMesh: TF.e,
-      VertexData: PF.d,
-      MirroredGeometry: yF.e,
-      meshFromArrays: yF.f,
-      plainMeshFromArrays: yF.j
+    const fs = {
+      Mesh: Is.e,
+      TransformNode: Ls.d,
+      hz: Hs.e,
+      VertexBuffer: Hs.i,
+      BoundingInfo: Ks.d,
+      uB: ns.uB,
+      ArenaBuffer: As,
+      SubMesh: xs.c,
+      VertexData: ks.e,
+      MirroredGeometry: ls.d,
+      meshFromArrays: ls.f,
+      plainMeshFromArrays: ls.h
     };
-    (0, XF.f)(HF);
-    var OF = IF(40341);
-    class UF extends(VF(rF.i)) {
-      constructor(FF, cF) {
-        if (super(FF, cF), FF instanceof KF.StandardMaterial && cF.dirLightCount > 0) {
-          const cF = FF,
-            IF = cF._blockDirtyMechanism;
-          cF._blockDirtyMechanism = !0, FF.disableLighting = !0, cF._blockDirtyMechanism = IF;
-          const KF = (0, BF.gb)(FF);
-          KF && (KF.disableLighting = !0, (0, BF.fb)(KF))
-        }(0, OF.l)(FF)
+    (0, Ts.h)(fs);
+    var Rs = qs(40341);
+    class ys extends(Gs(zs.i)) {
+      constructor(ss, Ms) {
+        if (super(ss, Ms), ss instanceof Ps.StandardMaterial && Ms.dirLightCount > 0) {
+          const Ms = ss,
+            qs = Ms._blockDirtyMechanism;
+          Ms._blockDirtyMechanism = !0, ss.disableLighting = !0, Ms._blockDirtyMechanism = qs;
+          const Ps = (0, is.eb)(ss);
+          Ps && (Ps.disableLighting = !0, (0, is.bb)(Ps))
+        }(0, Rs.h)(ss)
       }
-      dispose(FF) {
-        (0, OF.p)(this._material), super.dispose(FF)
+      dispose(ss) {
+        (0, Rs.i)(this._material), super.dispose(ss)
       }
     }
 
-    function hF(FF, cF) {
-      if (!(cF instanceof KF.StandardMaterial) || cF.specularTexture) return;
+    function Cs(ss, Ms) {
+      if (!(Ms instanceof Ps.StandardMaterial) || Ms.specularTexture) return;
       const {
-        r: IF,
-        g: sF,
-        b: AF
-      } = cF.specularColor;
-      0 === IF && 0 === sF && 0 === AF && (FF.SPECULARTERM = !1)
-    }(0, rF.f)({
-      disableUnusedSpecularTerm: hF
+        r: qs,
+        g: as,
+        b: Ys
+      } = Ms.specularColor;
+      0 === qs && 0 === as && 0 === Ys && (ss.SPECULARTERM = !1)
+    }(0, zs.f)({
+      disableUnusedSpecularTerm: Cs
     });
-    var mF = IF(40261),
-      nF = IF(40503);
-    const ZF = new RegExp(`^#define ${oF.d}\\s*$`, "m");
-    class jF extends(VF(oF.j)) {
-      constructor(FF, cF) {
-        super(FF, cF), this.lY = !1, cF.ditherOnlyWhileFading && (nF.d.add(FF), this.prewarmDitherTwins(FF))
+    var es = qs(40267),
+      hs = qs(40519);
+    const Ns = new RegExp(`^#define ${Fs.b}\\s*$`, "m");
+    class us extends(Gs(Fs.i)) {
+      constructor(ss, Ms) {
+        super(ss, Ms), this.kB = !1, Ms.ditherOnlyWhileFading && (hs.c.add(ss), this.prewarmDitherTwins(ss))
       }
-      prewarmDitherTwins(FF) {
-        const cF = new WeakSet;
-        FF.onEffectCreatedObservable.add((IF => {
+      prewarmDitherTwins(ss) {
+        const Ms = new WeakSet;
+        ss.onEffectCreatedObservable.add((qs => {
           let {
-            effect: KF,
-            subMesh: sF
-          } = IF;
-          if (this.featureState.prewarmingDither || cF.has(KF)) return;
-          cF.add(KF);
-          const AF = null === sF || void 0 === sF ? void 0 : sF.getMesh();
-          AF && !ZF.test(KF.defines) && FF.vN().onAfterRenderObservable.addOnce((() => {
-            this.prewarmDither(AF) || cF.delete(KF)
+            effect: Ps,
+            subMesh: as
+          } = qs;
+          if (this.featureState.prewarmingDither || Ms.has(Ps)) return;
+          Ms.add(Ps);
+          const Ys = null === as || void 0 === as ? void 0 : as.getMesh();
+          Ys && !Ns.test(Ps.defines) && ss.kN().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(Ys) || Ms.delete(Ps)
           }))
         }))
       }
-      prewarmDither(FF) {
-        if (this.lY || FF.Ix()) return !1;
-        const cF = new TF.e(0, 0, 0, 0, 0, FF, void 0, !1, !1);
+      prewarmDither(ss) {
+        if (this.kB || ss.WK()) return !1;
+        const Ms = new xs.c(0, 0, 0, 0, 0, ss, void 0, !1, !1);
         this.featureState.prewarmingDither = !0;
         try {
-          this._material.isReadyForSubMesh(FF, cF)
+          this._material.isReadyForSubMesh(ss, Ms)
         } finally {
           this.featureState.prewarmingDither = !1
         }
-        return null !== cF.effect
+        return null !== Ms.effect
       }
-      dispose(FF) {
-        this.lY = !0, super.dispose(FF)
+      dispose(ss) {
+        this.kB = !0, super.dispose(ss)
       }
     }
-    class NF extends(VF(GF.e)) {}
-    const wF = new Map;
+    class Vs extends(Gs(Xs.d)) {}
+    const ws = new Map;
 
-    function EF(FF, cF) {
-      wF.set(FF, cF)
+    function rs(ss, Ms) {
+      ws.set(ss, Ms)
     }
-    EF(iF.c, tF), EF(bF.h, LF), EF(oF.j, jF), EF(rF.i, UF), EF(GF.e, NF), (0, kF.e)({
-      create: (FF, cF) => {
-        const IF = new KF.StandardMaterial(FF.name, cF);
-        return (0, mF.v)(FF, IF), IF.detailMap._pluginDefineNames
+    rs(gs.b, Zs), rs(vs.l, ps), rs(Fs.i, us), rs(zs.i, ys), rs(Xs.d, Vs), (0, ds.c)({
+      create: (ss, Ms) => {
+        const qs = new Ps.StandardMaterial(ss.name, Ms);
+        return (0, es.s)(ss, qs), qs.detailMap._pluginDefineNames
       },
-      write: (FF, cF, IF) => {
-        (0, mF.Y)(FF.mirror, cF, IF)
+      write: (ss, Ms, qs) => {
+        (0, es.P)(ss.mirror, Ms, qs)
       },
-      addFeature: (FF, cF, IF) => {
-        const KF = wF.get(cF.feature);
-        if (!KF) throw new Error(`${cF.feature.name} has no plugin class (registerPluginClass)`);
-        new KF(FF.mirror, cF.state, ...IF)
+      addFeature: (ss, Ms, qs) => {
+        const Ps = ws.get(Ms.feature);
+        if (!Ps) throw new Error(`${Ms.feature.name} has no plugin class (registerPluginClass)`);
+        new Ps(ss.mirror, Ms.state, ...qs)
       },
-      texture: (FF, cF, IF) => {
+      texture: (ss, Ms, qs) => {
         let {
-          url: KF,
-          noMipmap: sF,
-          invertY: AF,
-          samplingMode: iF,
-          data: bF,
-          sets: oF
-        } = IF;
-        if (!bF) {
-          const IF = new uF.b(KF, cF, sF, AF, iF);
-          return Object.assign(IF, oF), void(0, QF.J)(FF, IF)
+          url: Ps,
+          noMipmap: as,
+          invertY: Ys,
+          samplingMode: gs,
+          data: vs,
+          sets: Fs
+        } = qs;
+        if (!vs) {
+          const qs = new bs.e(Ps, Ms, as, Ys, gs);
+          return Object.assign(qs, Fs), void(0, os.K)(ss, qs)
         }
-        const rF = {},
-          GF = new Promise(((FF, cF) => {
-            rF.onLoad = FF, rF.onError = (FF, IF) => {
-              cF(new Error(`${bF.context}: ${(null===IF||void 0===IF?void 0:IF.message)||FF||"Failed to load texture"}`))
+        const zs = {},
+          Xs = new Promise(((ss, Ms) => {
+            zs.onLoad = ss, zs.onError = (ss, qs) => {
+              Ms(new Error(`${vs.context}: ${(null===qs||void 0===qs?void 0:qs.message)||ss||"Failed to load texture"}`))
             }
           })),
           {
-            mimeType: kF,
-            bytes: YF,
-            label: zF
-          } = bF,
-          BF = {
-            noMipmap: sF,
+            mimeType: ds,
+            bytes: Bs,
+            label: Os
+          } = vs,
+          is = {
+            noMipmap: as,
             invertY: !1,
-            samplingMode: iF,
-            ...rF,
-            mimeType: kF,
+            samplingMode: gs,
+            ...zs,
+            mimeType: ds,
             loaderOptions: void 0,
             useSRGBBuffer: !1
           },
-          JF = new uF.b(null, cF, BF);
-        mF.y.set(JF, GF), Object.assign(JF, oF), JF.updateURL(KF, YF);
-        const SF = JF.getInternalTexture();
-        SF && (SF.label = zF), FF.uvSet = JF.coordinatesIndex, FF.matrix.set((0, mF.S)(JF)), (0, QF.J)(FF, JF)
+          Ds = new bs.e(null, Ms, is);
+        es.u.set(Ds, Xs), Object.assign(Ds, Fs), Ds.updateURL(Ps, Bs);
+        const ts = Ds.getInternalTexture();
+        ts && (ts.label = Os), ss.uvSet = Ds.coordinatesIndex, ss.matrix.set((0, es.M)(Ds)), (0, os.K)(ss, Ds)
       },
-      cube: (FF, cF, IF) => {
+      cube: (ss, Ms, qs) => {
         let {
-          rootUrl: KF,
-          files: AF,
-          noMipmap: iF,
-          luminance: bF
-        } = IF;
+          rootUrl: Ps,
+          files: Ys,
+          noMipmap: gs,
+          luminance: vs
+        } = qs;
         const {
-          samplingMode: oF
-        } = FF.sampler, rF = oF === (0, QF.C)(iF) ? null : () => {
-          (0, mF.R)(GF, oF)
-        }, GF = new sF.e(KF, cF, null, iF, AF, rF, null, (0, QF.A)(bF));
-        GF.coordinatesMode = uF.b.SKYBOX_MODE, (0, QF.J)(FF, GF)
+          samplingMode: Fs
+        } = ss.sampler, zs = Fs === (0, os.B)(gs) ? null : () => {
+          (0, es.K)(Xs, Fs)
+        }, Xs = new as.e(Ps, Ms, null, gs, Ys, zs, null, (0, os.A)(vs));
+        Xs.coordinatesMode = bs.e.SKYBOX_MODE, (0, os.K)(ss, Xs)
       },
-      canvas: (FF, cF, IF) => {
+      canvas: (ss, Ms, qs) => {
         let {
-          width: KF,
-          height: sF,
-          mipmaps: iF,
-          samplingMode: bF,
-          hasAlpha: oF = !1,
-          wrap: rF = uF.b.CLAMP_ADDRESSMODE
-        } = IF;
-        const GF = new AF.b(cF, {
-          width: KF,
-          height: sF
-        }, FF, iF, bF);
-        GF.hasAlpha = oF, GF.wrapU = rF, GF.wrapV = rF;
-        const kF = (0, mF.G)(GF);
-        return (0, mF.I)(kF, GF), kF
+          width: Ps,
+          height: as,
+          mipmaps: gs,
+          samplingMode: vs,
+          hasAlpha: Fs = !1,
+          wrap: zs = bs.e.CLAMP_ADDRESSMODE
+        } = qs;
+        const Xs = new Ys.c(Ms, {
+          width: Ps,
+          height: as
+        }, ss, gs, vs);
+        Xs.hasAlpha = Fs, Xs.wrapU = zs, Xs.wrapV = zs;
+        const ds = (0, es.z)(Xs);
+        return (0, es.A)(ds, Xs), ds
       }
     })
   },
-  44545: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => rF,
-      f: () => GF,
-      j: () => kF
+  44650: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => zs,
+      f: () => Xs,
+      h: () => ds
     });
-    var KF = IF(44528),
-      sF = IF(43527),
-      AF = IF(43773),
-      uF = IF(43884),
-      iF = IF(44536),
-      bF = IF(43880),
-      oF = IF(40381);
-    class rF extends uF.d {
+    var Ps = qs(44641),
+      as = qs(43604),
+      Ys = qs(43846),
+      bs = qs(43961),
+      gs = qs(44644),
+      vs = qs(43956),
+      Fs = qs(40394);
+    class zs extends bs.e {
       constructor() {
-        super(...arguments), this.model = null, this.onGeometryUpdated = (FF, cF) => {
-          this.releaseUnlessInstanced(cF)
+        super(...arguments), this.model = null, this.onGeometryUpdated = (ss, Ms) => {
+          this.releaseUnlessInstanced(Ms)
         }, this.onLinked = null
       }
-      link(FF) {
-        var cF;
-        (0, oF.k)(FF), this.model = FF, null === (cF = this.onLinked) || void 0 === cF || cF.call(this, FF)
+      link(ss) {
+        var Ms;
+        (0, Fs.f)(ss), this.model = ss, null === (Ms = this.onLinked) || void 0 === Ms || Ms.call(this, ss)
       }
       relink() {
         this.release();
-        const FF = [];
-        for (const sF of Object.values(this._vertexBuffers))
-          if (!sF.getIsInstanced()) {
+        const ss = [];
+        for (const as of Object.values(this._vertexBuffers))
+          if (!as.getIsInstanced()) {
             const {
-              byteOffset: cF,
-              byteStride: IF,
-              type: KF,
-              normalized: AF
-            } = sF;
-            FF.push({
-              kind: sF.getKind(),
-              data: sF.getData(),
-              offset: cF,
-              stride: IF,
-              components: sF.getSize(),
-              glType: KF,
-              isNormalized: AF
+              byteOffset: Ms,
+              byteStride: qs,
+              type: Ps,
+              normalized: Ys
+            } = as;
+            ss.push({
+              kind: as.getKind(),
+              data: as.getData(),
+              offset: Ms,
+              stride: qs,
+              components: as.getSize(),
+              glType: Ps,
+              isNormalized: Ys
             })
-          } const cF = this._indices.length ? this._indices : null,
+          } const Ms = this._indices.length ? this._indices : null,
           {
-            minimum: IF,
-            maximum: KF
+            minimum: qs,
+            maximum: Ps
           } = this.extend;
-        this.link(new oF.d(FF, cF, this.getTotalVertices(), new Float64Array(IF.fuF()), new Float64Array(KF.fuF())))
+        this.link(new Fs.c(ss, Ms, this.getTotalVertices(), new Float64Array(qs.mbs()), new Float64Array(Ps.mbs())))
       }
-      copy(FF) {
-        if (!this.model) return super.copy(FF);
-        const cF = new rF(FF, this.vN()),
-          IF = this.MuF(void 0, !0);
-        IF && cF.setIndices(IF);
-        let uF = !1;
-        for (const AF in this._vertexBuffers) {
-          const FF = this._vertexBuffers[AF],
-            IF = FF.getData();
-          if (!IF) continue;
-          const iF = FF.getSize(),
+      copy(ss) {
+        if (!this.model) return super.copy(ss);
+        const Ms = new zs(ss, this.kN()),
+          qs = this.Mgs(void 0, !0);
+        qs && Ms.setIndices(qs);
+        let bs = !1;
+        for (const Ys in this._vertexBuffers) {
+          const ss = this._vertexBuffers[Ys],
+            qs = ss.getData();
+          if (!qs) continue;
+          const gs = ss.getSize(),
             {
-              type: bF,
-              byteOffset: oF,
-              byteStride: rF,
-              normalized: GF
-            } = FF;
-          uF ||= FF.isUpdatable();
-          const kF = FF.getIsInstanced() ? (IF instanceof Array ? 4 * IF.length : IF.byteLength) / rF : this.getTotalVertices(),
-            QF = (0, sF.o)(IF, iF, bF, oF, rF, kF, !0),
-            YF = {
-              updatable: FF.isUpdatable(),
-              stride: iF,
-              type: bF,
-              normalized: GF,
+              type: vs,
+              byteOffset: Fs,
+              byteStride: zs,
+              normalized: Xs
+            } = ss;
+          bs ||= ss.isUpdatable();
+          const ds = ss.getIsInstanced() ? (qs instanceof Array ? 4 * qs.length : qs.byteLength) / zs : this.getTotalVertices(),
+            os = (0, as.r)(qs, gs, vs, Fs, zs, ds, !0),
+            Bs = {
+              updatable: ss.isUpdatable(),
+              stride: gs,
+              type: vs,
+              normalized: Xs,
               takeBufferOwnership: !0,
-              instanced: FF.getIsInstanced()
+              instanced: ss.getIsInstanced()
             };
-          cF.setVerticesBuffer(new KF.f(this.gY(), QF, AF, YF), kF)
+          Ms.setVerticesBuffer(new Ps.i(this.hB(), os, Ys, Bs), ds)
         }
-        return cF._updatable = uF, cF._boundingInfo = new AF.d(this.extend.minimum, this.extend.maximum), cF.relink(), cF
+        return Ms._updatable = bs, Ms._boundingInfo = new Ys.d(this.extend.minimum, this.extend.maximum), Ms.relink(), Ms
       }
-      static mergeMeshes(FF, cF, IF, KF, sF, AF) {
-        const bF = FF[0].vN(),
-          oF = new iF.e(FF[0].name + "_merged", bF),
-          GF = new rF(uF.d.RandomId(), bF, void 0, !1, oF);
+      static mergeMeshes(ss, Ms, qs, Ps, as, Ys) {
+        const vs = ss[0].kN(),
+          Fs = new gs.e(ss[0].name + "_merged", vs),
+          Xs = new zs(bs.e.RandomId(), vs, void 0, !1, Fs);
         try {
-          if (!iF.e.MergeMeshes(FF, cF, IF, oF, sF, AF)) return oF.dispose(), null
-        } catch (kF) {
-          throw oF.dispose(), kF
+          if (!gs.e.MergeMeshes(ss, Ms, qs, Fs, as, Ys)) return Fs.dispose(), null
+        } catch (ds) {
+          throw Fs.dispose(), ds
         }
-        return GF.relink(), oF
+        return Xs.relink(), Fs
       }
-      removeVerticesData(FF) {
-        this.releaseUnlessInstanced(FF), super.removeVerticesData(FF)
+      removeVerticesData(ss) {
+        this.releaseUnlessInstanced(ss), super.removeVerticesData(ss)
       }
       dispose() {
         this.release(), super.dispose()
       }
-      releaseUnlessInstanced(FF) {
-        var cF;
-        FF && null !== (cF = this.getVertexBuffer(FF)) && void 0 !== cF && cF.getIsInstanced() || this.release()
+      releaseUnlessInstanced(ss) {
+        var Ms;
+        ss && null !== (Ms = this.getVertexBuffer(ss)) && void 0 !== Ms && Ms.getIsInstanced() || this.release()
       }
       release() {
-        this.model && ((0, oF.q)(this.model), this.model = null)
+        this.model && ((0, Fs.p)(this.model), this.model = null)
       }
     }
 
-    function GF(FF, cF, IF) {
-      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new iF.e(FF, IF);
-      const sF = (0, oF.i)(cF),
+    function Xs(ss, Ms, qs) {
+      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new gs.e(ss, qs);
+      const as = (0, Fs.e)(Ms),
         {
-          positions: AF,
-          normals: GF,
-          uvs: kF,
-          indices: QF,
-          named: YF = {}
-        } = cF,
-        zF = new bF.d;
-      zF.positions = AF, zF.normals = null !== GF && void 0 !== GF ? GF : null, zF.uvs = null !== kF && void 0 !== kF ? kF : null, zF.indices = QF;
-      const BF = new rF(uF.d.RandomId(), IF, zF, !1, KF);
+          positions: Ys,
+          normals: Xs,
+          uvs: ds,
+          indices: os,
+          named: Bs = {}
+        } = Ms,
+        Os = new vs.e;
+      Os.positions = Ys, Os.normals = null !== Xs && void 0 !== Xs ? Xs : null, Os.uvs = null !== ds && void 0 !== ds ? ds : null, Os.indices = os;
+      const is = new zs(bs.e.RandomId(), qs, Os, !1, Ps);
       for (const {
-          kind: uF,
-          components: iF
+          kind: bs,
+          components: gs
         }
-        of sF.vertexAttributes) uF in YF && KF.setVerticesData(uF, YF[uF], !1, iF);
-      return BF.link(sF), KF
+        of as.vertexAttributes) bs in Bs && Ps.setVerticesData(bs, Bs[bs], !1, gs);
+      return is.link(as), Ps
     }
 
-    function kF(FF, cF, IF) {
-      let KF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const sF = new iF.e(FF, IF),
+    function ds(ss, Ms, qs) {
+      let Ps = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const as = new gs.e(ss, qs),
         {
-          positions: AF,
-          normals: uF,
-          uvs: oF,
-          indices: rF
-        } = cF;
-      return Object.assign(new bF.d, {
-        positions: AF,
-        normals: uF,
-        uvs: oF,
-        indices: rF
-      }).applyToMesh(sF, KF), sF
+          positions: Ys,
+          normals: bs,
+          uvs: Fs,
+          indices: zs
+        } = Ms;
+      return Object.assign(new vs.e, {
+        positions: Ys,
+        normals: bs,
+        uvs: Fs,
+        indices: zs
+      }).applyToMesh(as, Ps), as
     }
   },
-  44522: (FF, cF, IF) => {
-    function KF(FF, cF, IF) {
-      const KF = cF * cF * 4,
-        sF = FF[0].layers,
-        AF = sF * (FF.length - 1) + FF[FF.length - 1].layers,
-        uF = new Uint8Array(AF * KF);
-      FF.forEach(((cF, IF) => {
-        const AF = IF + 1 < FF.length ? Math.min(cF.layers, sF) : cF.layers;
-        uF.set(new Uint8Array(cF.pixels.buffer, cF.pixels.byteOffset, AF * KF), IF * sF * KF)
+  44635: (ss, Ms, qs) => {
+    function Ps(ss, Ms, qs) {
+      const Ps = Ms * Ms * 4,
+        as = ss[0].layers,
+        Ys = as * (ss.length - 1) + ss[ss.length - 1].layers,
+        bs = new Uint8Array(Ys * Ps);
+      ss.forEach(((Ms, qs) => {
+        const Ys = qs + 1 < ss.length ? Math.min(Ms.layers, as) : Ms.layers;
+        bs.set(new Uint8Array(Ms.pixels.buffer, Ms.pixels.byteOffset, Ys * Ps), qs * as * Ps)
       }));
-      const iF = Math.max(1, Math.min(AF, IF || AF));
-      if (iF === AF) return [{
-        pixels: uF,
-        layers: AF
+      const gs = Math.max(1, Math.min(Ys, qs || Ys));
+      if (gs === Ys) return [{
+        pixels: bs,
+        layers: Ys
       }];
-      const bF = [];
-      for (let oF = 0; oF < AF; oF += iF) {
-        const FF = Math.min(AF, oF + iF);
-        bF.push({
-          pixels: uF.slice(oF * KF, FF * KF),
-          layers: FF - oF
+      const vs = [];
+      for (let Fs = 0; Fs < Ys; Fs += gs) {
+        const ss = Math.min(Ys, Fs + gs);
+        vs.push({
+          pixels: bs.slice(Fs * Ps, ss * Ps),
+          layers: ss - Fs
         })
       }
-      return bF
+      return vs
     }
-    IF.d(cF, {
-      e: () => KF,
-      h: () => AF
+    qs.d(Ms, {
+      d: () => Ps,
+      h: () => Ys
     });
-    const sF = new WeakMap;
+    const as = new WeakMap;
 
-    function AF(FF, cF, IF) {
-      var KF, AF;
-      const uF = null !== (KF = sF.get(FF)) && void 0 !== KF ? KF : new Map;
-      sF.set(FF, uF);
-      const iF = null !== (AF = uF.get(cF[0])) && void 0 !== AF ? AF : [];
-      uF.set(cF[0], iF);
-      const bF = iF.find((FF => FF.urls.length === cF.length && FF.urls.every(((FF, IF) => FF === cF[IF]))));
-      if (bF) return bF.built;
-      const oF = {
-        urls: [...cF],
-        built: IF()
+    function Ys(ss, Ms, qs) {
+      var Ps, Ys;
+      const bs = null !== (Ps = as.get(ss)) && void 0 !== Ps ? Ps : new Map;
+      as.set(ss, bs);
+      const gs = null !== (Ys = bs.get(Ms[0])) && void 0 !== Ys ? Ys : [];
+      bs.set(Ms[0], gs);
+      const vs = gs.find((ss => ss.urls.length === Ms.length && ss.urls.every(((ss, qs) => ss === Ms[qs]))));
+      if (vs) return vs.built;
+      const Fs = {
+        urls: [...Ms],
+        built: qs()
       };
-      return iF.push(oF), oF.built.catch((() => {
-        iF.splice(iF.indexOf(oF), 1)
-      })), oF.built
+      return gs.push(Fs), Fs.built.catch((() => {
+        gs.splice(gs.indexOf(Fs), 1)
+      })), Fs.built
     }
   },
-  38920: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  38854: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  38928: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  38859: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

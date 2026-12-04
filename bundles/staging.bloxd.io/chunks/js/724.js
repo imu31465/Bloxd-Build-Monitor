@@ -1,19 +1,19 @@
 export const id = 724;
 export const ids = [724];
 export const modules = {
-  67263: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      passPixelShader: () => uF
+  67478: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      passPixelShader: () => bs
     });
-    var KF = IF(43316);
-    const sF = "passPixelShader",
-      AF = "varying vec2 vUV;uniform sampler2D textureSampler;\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=texture2D(textureSampler,vUV);}";
-    KF.e.ShadersStore[sF] || (KF.e.ShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
+    var Ps = qs(43379);
+    const as = "passPixelShader",
+      Ys = "varying vec2 vUV;uniform sampler2D textureSampler;\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=texture2D(textureSampler,vUV);}";
+    Ps.e.ShadersStore[as] || (Ps.e.ShadersStore[as] = Ys);
+    const bs = {
+      name: as,
+      shader: Ys
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

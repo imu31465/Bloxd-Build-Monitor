@@ -1,167 +1,167 @@
 export const id = 255;
 export const ids = [255];
 export const modules = {
-  36639: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => iF,
-      f: () => AF,
-      g: () => sF
+  36589: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => gs,
+      i: () => Ys,
+      m: () => as
     });
-    let KF = "/";
+    let Ps = "/";
 
-    function sF(FF) {
-      KF = FF
+    function as(ss) {
+      Ps = ss
     }
 
-    function AF() {
-      return KF
+    function Ys() {
+      return Ps
     }
-    let uF = !1;
-    async function iF(FF, cF) {
-      if (!uF) {
-        uF = !0;
+    let bs = !1;
+    async function gs(ss, Ms) {
+      if (!bs) {
+        bs = !0;
         try {
           const [{
-            reloadBloxd: KF
+            reloadBloxd: Ps
           }, {
-            NotificationProvider: sF
-          }] = await Promise.all([Promise.resolve().then((() => IF(2029))), Promise.resolve().then((() => IF(1590)))]);
-          if (!FF || !0 === await sF.showPromptPopup({
+            NotificationProvider: as
+          }] = await Promise.all([Promise.resolve().then((() => qs(2114))), Promise.resolve().then((() => qs(1666)))]);
+          if (!ss || !0 === await as.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void KF(cF)
-        } catch (KF) {
-          console.error("Leaving the replay failed", KF)
+            }).getResult()) return void Ps(Ms)
+        } catch (Ps) {
+          console.error("Leaving the replay failed", Ps)
         }
-        uF = !1
+        bs = !1
       }
     }
   },
-  44192: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => rF,
-      i: () => uF,
-      k: () => bF,
-      l: () => AF,
-      o: () => iF,
-      s: () => oF
+  44271: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => zs,
+      g: () => bs,
+      j: () => vs,
+      m: () => Ys,
+      o: () => gs,
+      p: () => Fs
     });
-    let KF = null,
-      sF = null;
+    let Ps = null,
+      as = null;
 
-    function AF(FF, cF) {
-      return KF = FF, sF = null, iF(cF), () => {
-        KF === FF && (KF = null, sF = null)
+    function Ys(ss, Ms) {
+      return Ps = ss, as = null, gs(Ms), () => {
+        Ps === ss && (Ps = null, as = null)
       }
     }
 
-    function uF() {
-      return null === sF ? null : {
-        ...sF
+    function bs() {
+      return null === as ? null : {
+        ...as
       }
     }
 
-    function iF(FF) {
-      var cF;
-      null !== (cF = KF) && void 0 !== cF && cF(FF) && (sF = {
-        ...FF
+    function gs(ss) {
+      var Ms;
+      null !== (Ms = Ps) && void 0 !== Ms && Ms(ss) && (as = {
+        ...ss
       })
     }
 
-    function bF() {
-      return "undefined" === typeof location ? null : function(FF) {
-        const cF = new URLSearchParams(FF).get("renderDistanceMax");
-        if (null === cF || !/^\d{1,2}$/.test(cF)) return null;
-        const IF = Number(cF);
-        return IF >= 1 && IF <= 64 ? IF : null
+    function vs() {
+      return "undefined" === typeof location ? null : function(ss) {
+        const Ms = new URLSearchParams(ss).get("renderDistanceMax");
+        if (null === Ms || !/^\d{1,2}$/.test(Ms)) return null;
+        const qs = Number(Ms);
+        return qs >= 1 && qs <= 64 ? qs : null
       }(location.search)
     }
 
-    function oF(FF, cF) {
-      return null === cF ? FF : {
-        horizontal: Math.min(FF.horizontal, cF),
-        vertical: FF.vertical
+    function Fs(ss, Ms) {
+      return null === Ms ? ss : {
+        horizontal: Math.min(ss.horizontal, Ms),
+        vertical: ss.vertical
       }
     }
 
-    function rF(FF, cF) {
-      return null === cF ? FF : oF(null !== FF && void 0 !== FF ? FF : {
+    function zs(ss, Ms) {
+      return null === Ms ? ss : Fs(null !== ss && void 0 !== ss ? ss : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, cF)
+      }, Ms)
     }
   },
-  44198: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => sF,
-      f: () => AF
+  44284: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => as,
+      g: () => Ys
     });
-    let KF = null;
+    let Ps = null;
 
-    function sF(FF, cF) {
-      KF = {
-        conn: FF,
-        reason: cF
+    function as(ss, Ms) {
+      Ps = {
+        conn: ss,
+        reason: Ms
       }
     }
 
-    function AF(FF) {
-      var cF;
-      const IF = (null === (cF = KF) || void 0 === cF ? void 0 : cF.conn) === FF ? KF.reason : null;
-      return KF = null, IF
+    function Ys(ss) {
+      var Ms;
+      const qs = (null === (Ms = Ps) || void 0 === Ms ? void 0 : Ms.conn) === ss ? Ps.reason : null;
+      return Ps = null, qs
     }
   },
-  38913: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => rF,
-      h: () => bF,
-      i: () => iF,
-      j: () => oF
+  38846: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => zs,
+      f: () => vs,
+      h: () => gs,
+      i: () => Fs
     });
-    var KF = IF(2313);
-    let sF = null,
-      AF = 0;
-    const uF = new Set;
+    var Ps = qs(2389);
+    let as = null,
+      Ys = 0;
+    const bs = new Set;
 
-    function iF() {
-      return sF
+    function gs() {
+      return as
     }
 
-    function bF() {
-      return AF
+    function vs() {
+      return Ys
     }
 
-    function oF(FF) {
-      sF = FF, AF++, (0, KF.b)();
-      for (const cF of uF) cF()
+    function Fs(ss) {
+      as = ss, Ys++, (0, Ps.c)();
+      for (const Ms of bs) Ms()
     }
 
-    function rF(FF) {
-      uF.add(FF)
+    function zs(ss) {
+      bs.add(ss)
     }
   },
-  44237: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => AF,
-      e: () => sF
+  44326: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Ys,
+      g: () => as
     });
-    let KF = {
+    let Ps = {
       fire: () => {},
       close: () => {}
     };
 
-    function sF(FF) {
-      KF = FF
+    function as(ss) {
+      Ps = ss
     }
 
-    function AF() {
-      return KF
+    function Ys() {
+      return Ps
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

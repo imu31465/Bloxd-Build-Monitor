@@ -1,30 +1,30 @@
 export const id = 74;
 export const ids = [74];
 export const modules = {
-  57465: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      startPageTexturePackFeed: () => uF
+  57524: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      startPageTexturePackFeed: () => bs
     });
-    var KF = IF(1400),
-      sF = IF(49),
-      AF = IF(57458);
+    var Ps = qs(1480),
+      as = qs(36),
+      Ys = qs(57517);
 
-    function uF(FF, cF) {
-      const IF = new AF.c({
-        store: sF.e,
-        warn: FF,
-        oneShot: cF,
-        fetchLatest: async FF => {
-          const cF = await fetch(`${KF.clientSideServerUrls.texturePackUrl}/${FF}.json`, {
+    function bs(ss, Ms) {
+      const qs = new Ys.c({
+        store: as.f,
+        warn: ss,
+        oneShot: Ms,
+        fetchLatest: async ss => {
+          const Ms = await fetch(`${Ps.clientSideServerUrls.texturePackUrl}/${ss}.json`, {
             cache: "reload"
           });
-          if (!cF.ok) throw new Error(`fetching texture pack ${FF} answered HTTP ${cF.status}`);
-          return await cF.json()
+          if (!Ms.ok) throw new Error(`fetching texture pack ${ss} answered HTTP ${Ms.status}`);
+          return await Ms.json()
         }
       });
-      return (0, AF.f)(IF), IF
+      return (0, Ys.d)(qs), qs
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

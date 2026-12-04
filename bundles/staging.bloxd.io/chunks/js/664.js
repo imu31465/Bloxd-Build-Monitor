@@ -1,176 +1,176 @@
 export const id = 664;
 export const ids = [664];
 export const modules = {
-  56667: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      _HDRTextureLoader: () => rF
+  56760: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      _HDRTextureLoader: () => zs
     });
-    var KF = IF(40071);
-    class sF {
-      static ConvertPanoramaToCubemap(FF, cF, IF, KF) {
-        let sF, AF = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          uF = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-        if (!FF) throw "ConvertPanoramaToCubemap: input cannot be null";
-        if (FF.length != cF * IF * 3) {
-          if (FF.length != cF * IF * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
-          sF = 4
-        } else sF = 3;
+    var Ps = qs(40067);
+    class as {
+      static ConvertPanoramaToCubemap(ss, Ms, qs, Ps) {
+        let as, Ys = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          bs = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!ss) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (ss.length != Ms * qs * 3) {
+          if (ss.length != Ms * qs * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          as = 4
+        } else as = 3;
         return {
-          front: this.CreateCubemapTexture(KF, this.FACE_FRONT, FF, cF, IF, AF, uF, sF),
-          back: this.CreateCubemapTexture(KF, this.FACE_BACK, FF, cF, IF, AF, uF, sF),
-          left: this.CreateCubemapTexture(KF, this.FACE_LEFT, FF, cF, IF, AF, uF, sF),
-          right: this.CreateCubemapTexture(KF, this.FACE_RIGHT, FF, cF, IF, AF, uF, sF),
-          up: this.CreateCubemapTexture(KF, this.FACE_UP, FF, cF, IF, AF, uF, sF),
-          down: this.CreateCubemapTexture(KF, this.FACE_DOWN, FF, cF, IF, AF, uF, sF),
-          size: KF,
+          front: this.CreateCubemapTexture(Ps, this.FACE_FRONT, ss, Ms, qs, Ys, bs, as),
+          back: this.CreateCubemapTexture(Ps, this.FACE_BACK, ss, Ms, qs, Ys, bs, as),
+          left: this.CreateCubemapTexture(Ps, this.FACE_LEFT, ss, Ms, qs, Ys, bs, as),
+          right: this.CreateCubemapTexture(Ps, this.FACE_RIGHT, ss, Ms, qs, Ys, bs, as),
+          up: this.CreateCubemapTexture(Ps, this.FACE_UP, ss, Ms, qs, Ys, bs, as),
+          down: this.CreateCubemapTexture(Ps, this.FACE_DOWN, ss, Ms, qs, Ys, bs, as),
+          size: Ps,
           type: 1,
           format: 4,
           gammaSpace: !1
         }
       }
-      static CreateCubemapTexture(FF, cF, IF, KF, sF, AF, uF, iF) {
-        const bF = new ArrayBuffer(FF * FF * 4 * 3),
-          oF = new Float32Array(bF),
-          rF = AF ? Math.max(1, Math.round(KF / 4 / FF)) : 1,
-          GF = 1 / rF,
-          kF = GF * GF,
-          QF = cF[1].subtract(cF[0]).scale(GF / FF),
-          YF = cF[3].subtract(cF[2]).scale(GF / FF),
-          zF = 1 / FF;
-        let BF = 0;
-        for (let JF = 0; JF < FF; JF++)
-          for (let AF = 0; AF < rF; AF++) {
-            let AF = cF[0],
-              bF = cF[2];
-            for (let cF = 0; cF < FF; cF++)
-              for (let GF = 0; GF < rF; GF++) {
-                const rF = bF.subtract(AF).scale(BF).add(AF);
-                rF.normalize();
-                const GF = this.CalcProjectionSpherical(rF, IF, KF, sF, iF, uF);
-                oF[JF * FF * 3 + 3 * cF + 0] += GF.r * kF, oF[JF * FF * 3 + 3 * cF + 1] += GF.g * kF, oF[JF * FF * 3 + 3 * cF + 2] += GF.b * kF, AF = AF.add(QF), bF = bF.add(YF)
+      static CreateCubemapTexture(ss, Ms, qs, Ps, as, Ys, bs, gs) {
+        const vs = new ArrayBuffer(ss * ss * 4 * 3),
+          Fs = new Float32Array(vs),
+          zs = Ys ? Math.max(1, Math.round(Ps / 4 / ss)) : 1,
+          Xs = 1 / zs,
+          ds = Xs * Xs,
+          os = Ms[1].subtract(Ms[0]).scale(Xs / ss),
+          Bs = Ms[3].subtract(Ms[2]).scale(Xs / ss),
+          Os = 1 / ss;
+        let is = 0;
+        for (let Ds = 0; Ds < ss; Ds++)
+          for (let Ys = 0; Ys < zs; Ys++) {
+            let Ys = Ms[0],
+              vs = Ms[2];
+            for (let Ms = 0; Ms < ss; Ms++)
+              for (let Xs = 0; Xs < zs; Xs++) {
+                const zs = vs.subtract(Ys).scale(is).add(Ys);
+                zs.normalize();
+                const Xs = this.CalcProjectionSpherical(zs, qs, Ps, as, gs, bs);
+                Fs[Ds * ss * 3 + 3 * Ms + 0] += Xs.r * ds, Fs[Ds * ss * 3 + 3 * Ms + 1] += Xs.g * ds, Fs[Ds * ss * 3 + 3 * Ms + 2] += Xs.b * ds, Ys = Ys.add(os), vs = vs.add(Bs)
               }
-            BF += zF * GF
+            is += Os * Xs
           }
-        return oF
+        return Fs
       }
-      static CalcProjectionSpherical(FF, cF, IF, KF, sF, AF) {
-        let uF = Math.atan2(FF.z, FF.x);
-        const iF = Math.acos(FF.y);
-        for (; uF < -Math.PI;) uF += 2 * Math.PI;
-        for (; uF > Math.PI;) uF -= 2 * Math.PI;
-        let bF = uF / Math.PI;
-        const oF = iF / Math.PI;
-        bF = .5 * bF + .5;
-        let rF = Math.round(bF * IF);
-        rF < 0 ? rF = 0 : rF >= IF && (rF = IF - 1);
-        let GF = Math.round(oF * KF);
-        GF < 0 ? GF = 0 : GF >= KF && (GF = KF - 1);
-        const kF = AF ? KF - GF - 1 : GF;
+      static CalcProjectionSpherical(ss, Ms, qs, Ps, as, Ys) {
+        let bs = Math.atan2(ss.z, ss.x);
+        const gs = Math.acos(ss.y);
+        for (; bs < -Math.PI;) bs += 2 * Math.PI;
+        for (; bs > Math.PI;) bs -= 2 * Math.PI;
+        let vs = bs / Math.PI;
+        const Fs = gs / Math.PI;
+        vs = .5 * vs + .5;
+        let zs = Math.round(vs * qs);
+        zs < 0 ? zs = 0 : zs >= qs && (zs = qs - 1);
+        let Xs = Math.round(Fs * Ps);
+        Xs < 0 ? Xs = 0 : Xs >= Ps && (Xs = Ps - 1);
+        const ds = Ys ? Ps - Xs - 1 : Xs;
         return {
-          r: cF[kF * IF * sF + rF * sF + 0],
-          g: cF[kF * IF * sF + rF * sF + 1],
-          b: cF[kF * IF * sF + rF * sF + 2]
+          r: Ms[ds * qs * as + zs * as + 0],
+          g: Ms[ds * qs * as + zs * as + 1],
+          b: Ms[ds * qs * as + zs * as + 2]
         }
       }
     }
 
-    function AF(FF, cF, IF, KF, sF, AF) {
-      sF > 0 ? (sF = function(FF, cF) {
-        return cF > 1023 ? FF * Math.pow(2, 1023) * Math.pow(2, cF - 1023) : cF < -1074 ? FF * Math.pow(2, -1074) * Math.pow(2, cF + 1074) : FF * Math.pow(2, cF)
-      }(1, sF - 136), FF[AF + 0] = cF * sF, FF[AF + 1] = IF * sF, FF[AF + 2] = KF * sF) : (FF[AF + 0] = 0, FF[AF + 1] = 0, FF[AF + 2] = 0)
+    function Ys(ss, Ms, qs, Ps, as, Ys) {
+      as > 0 ? (as = function(ss, Ms) {
+        return Ms > 1023 ? ss * Math.pow(2, 1023) * Math.pow(2, Ms - 1023) : Ms < -1074 ? ss * Math.pow(2, -1074) * Math.pow(2, Ms + 1074) : ss * Math.pow(2, Ms)
+      }(1, as - 136), ss[Ys + 0] = Ms * as, ss[Ys + 1] = qs * as, ss[Ys + 2] = Ps * as) : (ss[Ys + 0] = 0, ss[Ys + 1] = 0, ss[Ys + 2] = 0)
     }
 
-    function uF(FF, cF) {
-      let IF, KF = "";
-      for (let sF = cF; sF < FF.length - cF && (IF = String.fromCharCode(FF[sF]), "\n" != IF); sF++) KF += IF;
-      return KF
+    function bs(ss, Ms) {
+      let qs, Ps = "";
+      for (let as = Ms; as < ss.length - Ms && (qs = String.fromCharCode(ss[as]), "\n" != qs); as++) Ps += qs;
+      return Ps
     }
 
-    function iF(FF) {
-      let cF = uF(FF, 0);
-      if ("#" != cF[0] || "?" != cF[1]) throw "Bad HDR Format.";
-      let IF = !1,
-        KF = !1,
-        sF = 0;
+    function gs(ss) {
+      let Ms = bs(ss, 0);
+      if ("#" != Ms[0] || "?" != Ms[1]) throw "Bad HDR Format.";
+      let qs = !1,
+        Ps = !1,
+        as = 0;
       do {
-        sF += cF.length + 1, cF = uF(FF, sF), "FORMAT=32-bit_rle_rgbe" == cF ? KF = !0 : 0 == cF.length && (IF = !0)
-      } while (!IF);
-      if (!KF) throw "HDR Bad header format, unsupported FORMAT";
-      sF += cF.length + 1, cF = uF(FF, sF);
-      const AF = /^-Y (.*) \+X (.*)$/g.exec(cF);
-      if (!AF || AF.length < 3) throw "HDR Bad header format, no size";
-      const iF = parseInt(AF[2]),
-        bF = parseInt(AF[1]);
-      if (iF < 8 || iF > 32767) throw "HDR Bad header format, unsupported size";
-      return sF += cF.length + 1, {
-        height: bF,
-        width: iF,
-        dataPosition: sF
+        as += Ms.length + 1, Ms = bs(ss, as), "FORMAT=32-bit_rle_rgbe" == Ms ? Ps = !0 : 0 == Ms.length && (qs = !0)
+      } while (!qs);
+      if (!Ps) throw "HDR Bad header format, unsupported FORMAT";
+      as += Ms.length + 1, Ms = bs(ss, as);
+      const Ys = /^-Y (.*) \+X (.*)$/g.exec(Ms);
+      if (!Ys || Ys.length < 3) throw "HDR Bad header format, no size";
+      const gs = parseInt(Ys[2]),
+        vs = parseInt(Ys[1]);
+      if (gs < 8 || gs > 32767) throw "HDR Bad header format, unsupported size";
+      return as += Ms.length + 1, {
+        height: vs,
+        width: gs,
+        dataPosition: as
       }
     }
 
-    function bF(FF, cF) {
-      return function(FF, cF) {
-        let IF = cF.height;
-        const KF = cF.width;
-        let sF, uF, iF, bF, rF, GF, kF, QF, YF = cF.dataPosition;
-        const zF = new ArrayBuffer(4 * KF),
-          BF = new Uint8Array(zF),
-          JF = new ArrayBuffer(cF.width * cF.height * 4 * 3),
-          SF = new Float32Array(JF);
-        for (; IF > 0;) {
-          if (sF = FF[YF++], uF = FF[YF++], iF = FF[YF++], bF = FF[YF++], 2 != sF || 2 != uF || 128 & iF || cF.width < 8 || cF.width > 32767) return oF(FF, cF);
-          if ((iF << 8 | bF) != KF) throw "HDR Bad header format, wrong scan line width";
-          for (GF = 0, QF = 0; QF < 4; QF++)
-            for (kF = (QF + 1) * KF; GF < kF;)
-              if (sF = FF[YF++], uF = FF[YF++], sF > 128) {
-                if (rF = sF - 128, 0 == rF || rF > kF - GF) throw "HDR Bad Format, bad scanline data (run)";
-                for (; rF-- > 0;) BF[GF++] = uF
+    function vs(ss, Ms) {
+      return function(ss, Ms) {
+        let qs = Ms.height;
+        const Ps = Ms.width;
+        let as, bs, gs, vs, zs, Xs, ds, os, Bs = Ms.dataPosition;
+        const Os = new ArrayBuffer(4 * Ps),
+          is = new Uint8Array(Os),
+          Ds = new ArrayBuffer(Ms.width * Ms.height * 4 * 3),
+          ts = new Float32Array(Ds);
+        for (; qs > 0;) {
+          if (as = ss[Bs++], bs = ss[Bs++], gs = ss[Bs++], vs = ss[Bs++], 2 != as || 2 != bs || 128 & gs || Ms.width < 8 || Ms.width > 32767) return Fs(ss, Ms);
+          if ((gs << 8 | vs) != Ps) throw "HDR Bad header format, wrong scan line width";
+          for (Xs = 0, os = 0; os < 4; os++)
+            for (ds = (os + 1) * Ps; Xs < ds;)
+              if (as = ss[Bs++], bs = ss[Bs++], as > 128) {
+                if (zs = as - 128, 0 == zs || zs > ds - Xs) throw "HDR Bad Format, bad scanline data (run)";
+                for (; zs-- > 0;) is[Xs++] = bs
               } else {
-                if (rF = sF, 0 == rF || rF > kF - GF) throw "HDR Bad Format, bad scanline data (non-run)";
-                if (BF[GF++] = uF, --rF > 0)
-                  for (let cF = 0; cF < rF; cF++) BF[GF++] = FF[YF++]
-              } for (QF = 0; QF < KF; QF++) sF = BF[QF], uF = BF[QF + KF], iF = BF[QF + 2 * KF], bF = BF[QF + 3 * KF], AF(SF, sF, uF, iF, bF, (cF.height - IF) * KF * 3 + 3 * QF);
-          IF--
+                if (zs = as, 0 == zs || zs > ds - Xs) throw "HDR Bad Format, bad scanline data (non-run)";
+                if (is[Xs++] = bs, --zs > 0)
+                  for (let Ms = 0; Ms < zs; Ms++) is[Xs++] = ss[Bs++]
+              } for (os = 0; os < Ps; os++) as = is[os], bs = is[os + Ps], gs = is[os + 2 * Ps], vs = is[os + 3 * Ps], Ys(ts, as, bs, gs, vs, (Ms.height - qs) * Ps * 3 + 3 * os);
+          qs--
         }
-        return SF
-      }(FF, cF)
+        return ts
+      }(ss, Ms)
     }
 
-    function oF(FF, cF) {
-      let IF = cF.height;
-      const KF = cF.width;
-      let sF, uF, iF, bF, oF, rF = cF.dataPosition;
-      const GF = new ArrayBuffer(cF.width * cF.height * 4 * 3),
-        kF = new Float32Array(GF);
-      for (; IF > 0;) {
-        for (oF = 0; oF < cF.width; oF++) sF = FF[rF++], uF = FF[rF++], iF = FF[rF++], bF = FF[rF++], AF(kF, sF, uF, iF, bF, (cF.height - IF) * KF * 3 + 3 * oF);
-        IF--
+    function Fs(ss, Ms) {
+      let qs = Ms.height;
+      const Ps = Ms.width;
+      let as, bs, gs, vs, Fs, zs = Ms.dataPosition;
+      const Xs = new ArrayBuffer(Ms.width * Ms.height * 4 * 3),
+        ds = new Float32Array(Xs);
+      for (; qs > 0;) {
+        for (Fs = 0; Fs < Ms.width; Fs++) as = ss[zs++], bs = ss[zs++], gs = ss[zs++], vs = ss[zs++], Ys(ds, as, bs, gs, vs, (Ms.height - qs) * Ps * 3 + 3 * Fs);
+        qs--
       }
-      return kF
+      return ds
     }
-    sF.FACE_LEFT = [new KF.o(-1, -1, -1), new KF.o(1, -1, -1), new KF.o(-1, 1, -1), new KF.o(1, 1, -1)], sF.FACE_RIGHT = [new KF.o(1, -1, 1), new KF.o(-1, -1, 1), new KF.o(1, 1, 1), new KF.o(-1, 1, 1)], sF.FACE_FRONT = [new KF.o(1, -1, -1), new KF.o(1, -1, 1), new KF.o(1, 1, -1), new KF.o(1, 1, 1)], sF.FACE_BACK = [new KF.o(-1, -1, 1), new KF.o(-1, -1, -1), new KF.o(-1, 1, 1), new KF.o(-1, 1, -1)], sF.FACE_DOWN = [new KF.o(1, 1, -1), new KF.o(1, 1, 1), new KF.o(-1, 1, -1), new KF.o(-1, 1, 1)], sF.FACE_UP = [new KF.o(-1, -1, -1), new KF.o(-1, -1, 1), new KF.o(1, -1, -1), new KF.o(1, -1, 1)];
-    class rF {
+    as.FACE_LEFT = [new Ps.l(-1, -1, -1), new Ps.l(1, -1, -1), new Ps.l(-1, 1, -1), new Ps.l(1, 1, -1)], as.FACE_RIGHT = [new Ps.l(1, -1, 1), new Ps.l(-1, -1, 1), new Ps.l(1, 1, 1), new Ps.l(-1, 1, 1)], as.FACE_FRONT = [new Ps.l(1, -1, -1), new Ps.l(1, -1, 1), new Ps.l(1, 1, -1), new Ps.l(1, 1, 1)], as.FACE_BACK = [new Ps.l(-1, -1, 1), new Ps.l(-1, -1, -1), new Ps.l(-1, 1, 1), new Ps.l(-1, 1, -1)], as.FACE_DOWN = [new Ps.l(1, 1, -1), new Ps.l(1, 1, 1), new Ps.l(-1, 1, -1), new Ps.l(-1, 1, 1)], as.FACE_UP = [new Ps.l(-1, -1, -1), new Ps.l(-1, -1, 1), new Ps.l(1, -1, -1), new Ps.l(1, -1, 1)];
+    class zs {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".hdr not supported in Cube."
       }
-      loadData(FF, cF, IF) {
-        const KF = new Uint8Array(FF.buffer, FF.byteOffset, FF.byteLength),
-          sF = iF(KF),
-          AF = bF(KF, sF),
-          uF = sF.width * sF.height,
-          oF = new Float32Array(4 * uF);
-        for (let iF = 0; iF < uF; iF += 1) oF[4 * iF] = AF[3 * iF], oF[4 * iF + 1] = AF[3 * iF + 1], oF[4 * iF + 2] = AF[3 * iF + 2], oF[4 * iF + 3] = 1;
-        IF(sF.width, sF.height, cF.generateMipMaps, !1, (() => {
-          const FF = cF.gY();
-          cF.type = 1, cF.format = 5, cF._gammaSpace = !1, FF._uploadDataToTextureDirectly(cF, oF)
+      loadData(ss, Ms, qs) {
+        const Ps = new Uint8Array(ss.buffer, ss.byteOffset, ss.byteLength),
+          as = gs(Ps),
+          Ys = vs(Ps, as),
+          bs = as.width * as.height,
+          Fs = new Float32Array(4 * bs);
+        for (let gs = 0; gs < bs; gs += 1) Fs[4 * gs] = Ys[3 * gs], Fs[4 * gs + 1] = Ys[3 * gs + 1], Fs[4 * gs + 2] = Ys[3 * gs + 2], Fs[4 * gs + 3] = 1;
+        qs(as.width, as.height, Ms.generateMipMaps, !1, (() => {
+          const ss = Ms.hB();
+          Ms.type = 1, Ms.format = 5, Ms._gammaSpace = !1, ss._uploadDataToTextureDirectly(Ms, Fs)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

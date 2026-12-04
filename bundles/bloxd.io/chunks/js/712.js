@@ -1,28 +1,28 @@
 export const id = 712;
 export const ids = [712];
 export const modules = {
-  67147: (FF, cF, IF) => {
-    function KF(FF) {
-      return FF.features.has("timestamp-query")
+  67401: (ss, Ms, qs) => {
+    function Ps(ss) {
+      return ss.features.has("timestamp-query")
     }
 
-    function sF(FF) {
-      return KF(FF) ? {
-        device: FF,
-        markerPipeline: FF.createComputePipeline({
+    function as(ss) {
+      return Ps(ss) ? {
+        device: ss,
+        markerPipeline: ss.createComputePipeline({
           layout: "auto",
           compute: {
-            module: FF.createShaderModule({
+            module: ss.createShaderModule({
               code: "@compute @workgroup_size(1) fn main() {}"
             }),
             entryPoint: "main"
           }
         }),
-        querySet: FF.createQuerySet({
+        querySet: ss.createQuerySet({
           type: "timestamp",
           count: 2
         }),
-        resolveBuf: FF.createBuffer({
+        resolveBuf: ss.createBuffer({
           size: 16,
           usage: GPUBufferUsage.QUERY_RESOLVE | GPUBufferUsage.COPY_SRC
         }),
@@ -32,57 +32,57 @@ export const modules = {
       } : null
     }
 
-    function AF(FF, cF) {
-      const IF = cF.beginComputePass({
+    function Ys(ss, Ms) {
+      const qs = Ms.beginComputePass({
         timestampWrites: {
-          querySet: FF.querySet,
+          querySet: ss.querySet,
           beginningOfPassWriteIndex: 0
         }
       });
-      IF.setPipeline(FF.markerPipeline), IF.dispatchWorkgroups(1), IF.end()
+      qs.setPipeline(ss.markerPipeline), qs.dispatchWorkgroups(1), qs.end()
     }
 
-    function uF(FF, cF) {
-      const IF = cF.beginComputePass({
+    function bs(ss, Ms) {
+      const qs = Ms.beginComputePass({
         timestampWrites: {
-          querySet: FF.querySet,
+          querySet: ss.querySet,
           endOfPassWriteIndex: 1
         }
       });
-      IF.setPipeline(FF.markerPipeline), IF.dispatchWorkgroups(1), IF.end()
+      qs.setPipeline(ss.markerPipeline), qs.dispatchWorkgroups(1), qs.end()
     }
 
-    function iF(FF) {
-      if (FF.inFlight > 3) return;
-      const cF = FF.device,
-        IF = FF.pool.pop() ?? cF.createBuffer({
+    function gs(ss) {
+      if (ss.inFlight > 3) return;
+      const Ms = ss.device,
+        qs = ss.pool.pop() ?? Ms.createBuffer({
           size: 16,
           usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ
         }),
-        KF = cF.createCommandEncoder();
-      KF.resolveQuerySet(FF.querySet, 0, 2, FF.resolveBuf, 0), KF.copyBufferToBuffer(FF.resolveBuf, 0, IF, 0, 16), cF.queue.submit([KF.finish()]), FF.inFlight++, IF.mapAsync(GPUMapMode.READ).then((() => {
-        const cF = new BigInt64Array(IF.getMappedRange()),
-          KF = Number(cF[1] - cF[0]) / 1e6;
-        KF >= 0 && KF < 5e3 && (FF.lastMs = FF.lastMs > 0 ? .8 * FF.lastMs + .2 * KF : KF), IF.unmap(), FF.pool.push(IF), FF.inFlight--
+        Ps = Ms.createCommandEncoder();
+      Ps.resolveQuerySet(ss.querySet, 0, 2, ss.resolveBuf, 0), Ps.copyBufferToBuffer(ss.resolveBuf, 0, qs, 0, 16), Ms.queue.submit([Ps.finish()]), ss.inFlight++, qs.mapAsync(GPUMapMode.READ).then((() => {
+        const Ms = new BigInt64Array(qs.getMappedRange()),
+          Ps = Number(Ms[1] - Ms[0]) / 1e6;
+        Ps >= 0 && Ps < 5e3 && (ss.lastMs = ss.lastMs > 0 ? .8 * ss.lastMs + .2 * Ps : Ps), qs.unmap(), ss.pool.push(qs), ss.inFlight--
       }), (() => {
-        FF.inFlight--
+        ss.inFlight--
       }))
     }
 
-    function bF(FF) {
-      FF.querySet.destroy(), FF.resolveBuf.destroy();
-      for (const cF of FF.pool) cF.destroy();
-      FF.pool.length = 0
+    function vs(ss) {
+      ss.querySet.destroy(), ss.resolveBuf.destroy();
+      for (const Ms of ss.pool) Ms.destroy();
+      ss.pool.length = 0
     }
-    IF.r(cF), IF.d(cF, {
-      createGpuFrameTimer: () => sF,
-      destroyGpuFrameTimer: () => bF,
-      gpuFrameTimerBegin: () => AF,
-      gpuFrameTimerEnd: () => uF,
-      gpuFrameTimerResolve: () => iF,
-      gpuTimingSupportedFor: () => KF
+    qs.r(Ms), qs.d(Ms, {
+      createGpuFrameTimer: () => as,
+      destroyGpuFrameTimer: () => vs,
+      gpuFrameTimerBegin: () => Ys,
+      gpuFrameTimerEnd: () => bs,
+      gpuFrameTimerResolve: () => gs,
+      gpuTimingSupportedFor: () => Ps
     })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,127 +1,127 @@
 export const id = 288;
 export const ids = [288, 294, 298];
 export const modules = {
-  43700: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF,
-      f: () => iF
+  43766: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => bs,
+      f: () => gs
     });
-    var KF = IF(41720),
-      sF = IF(43481),
-      AF = IF(43672),
-      uF = {};
-    class iF {
-      constructor(FF) {
-        this.attachedToElement = !1, this.attached = {}, this.camera = FF, this.checkInputs = () => {}
+    var Ps = qs(41789),
+      as = qs(43552),
+      Ys = qs(43751),
+      bs = {};
+    class gs {
+      constructor(ss) {
+        this.attachedToElement = !1, this.attached = {}, this.camera = ss, this.checkInputs = () => {}
       }
-      add(FF) {
-        const cF = FF.getSimpleName();
-        this.attached[cF] ? KF.e.Warn("camera input of type " + cF + " already exists on camera") : (this.attached[cF] = FF, FF.camera = this.camera, FF.checkInputs && (this.checkInputs = this._addCheckInputs(FF.checkInputs.bind(FF))), this.attachedToElement && FF.attachControl(this.noPreventDefault))
+      add(ss) {
+        const Ms = ss.getSimpleName();
+        this.attached[Ms] ? Ps.e.Warn("camera input of type " + Ms + " already exists on camera") : (this.attached[Ms] = ss, ss.camera = this.camera, ss.checkInputs && (this.checkInputs = this._addCheckInputs(ss.checkInputs.bind(ss))), this.attachedToElement && ss.attachControl(this.noPreventDefault))
       }
-      remove(FF) {
-        for (const cF in this.attached) {
-          const IF = this.attached[cF];
-          if (IF === FF) return IF.detachControl(), IF.camera = null, delete this.attached[cF], void this.rebuildInputCheck()
+      remove(ss) {
+        for (const Ms in this.attached) {
+          const qs = this.attached[Ms];
+          if (qs === ss) return qs.detachControl(), qs.camera = null, delete this.attached[Ms], void this.rebuildInputCheck()
         }
       }
-      removeByType(FF) {
-        for (const cF in this.attached) {
-          const IF = this.attached[cF];
-          IF.getClassName() === FF && (IF.detachControl(), IF.camera = null, delete this.attached[cF], this.rebuildInputCheck())
+      removeByType(ss) {
+        for (const Ms in this.attached) {
+          const qs = this.attached[Ms];
+          qs.getClassName() === ss && (qs.detachControl(), qs.camera = null, delete this.attached[Ms], this.rebuildInputCheck())
         }
       }
-      _addCheckInputs(FF) {
-        const cF = this.checkInputs;
+      _addCheckInputs(ss) {
+        const Ms = this.checkInputs;
         return () => {
-          cF(), FF()
+          Ms(), ss()
         }
       }
-      attachInput(FF) {
-        this.attachedToElement && FF.attachControl(this.noPreventDefault)
+      attachInput(ss) {
+        this.attachedToElement && ss.attachControl(this.noPreventDefault)
       }
       attachElement() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (!this.attachedToElement) {
-          FF = !AF.d.ForceAttachControlToAlwaysPreventDefault && FF, this.attachedToElement = !0, this.noPreventDefault = FF;
-          for (const cF in this.attached) this.attached[cF].attachControl(FF)
+          ss = !Ys.b.ForceAttachControlToAlwaysPreventDefault && ss, this.attachedToElement = !0, this.noPreventDefault = ss;
+          for (const Ms in this.attached) this.attached[Ms].attachControl(ss)
         }
       }
       detachElement() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        for (const cF in this.attached) this.attached[cF].detachControl(), FF && (this.attached[cF].camera = null);
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        for (const Ms in this.attached) this.attached[Ms].detachControl(), ss && (this.attached[Ms].camera = null);
         this.attachedToElement = !1
       }
       rebuildInputCheck() {
         this.checkInputs = () => {};
-        for (const FF in this.attached) {
-          const cF = this.attached[FF];
-          cF.checkInputs && (this.checkInputs = this._addCheckInputs(cF.checkInputs.bind(cF)))
+        for (const ss in this.attached) {
+          const Ms = this.attached[ss];
+          Ms.checkInputs && (this.checkInputs = this._addCheckInputs(Ms.checkInputs.bind(Ms)))
         }
       }
       clear() {
         this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
       }
-      serialize(FF) {
-        const cF = {};
-        for (const IF in this.attached) {
-          const FF = this.attached[IF],
-            KF = sF.b.Serialize(FF);
-          cF[FF.getClassName()] = KF
+      serialize(ss) {
+        const Ms = {};
+        for (const qs in this.attached) {
+          const ss = this.attached[qs],
+            Ps = as.e.Serialize(ss);
+          Ms[ss.getClassName()] = Ps
         }
-        FF.inputsmgr = cF
+        ss.inputsmgr = Ms
       }
-      parse(FF) {
-        const cF = FF.inputsmgr;
-        if (cF) {
+      parse(ss) {
+        const Ms = ss.inputsmgr;
+        if (Ms) {
           this.clear();
-          for (const FF in cF) {
-            const IF = uF[FF];
-            if (IF) {
-              const KF = cF[FF],
-                AF = sF.b.Parse((() => new IF), KF, null);
-              this.add(AF)
+          for (const ss in Ms) {
+            const qs = bs[ss];
+            if (qs) {
+              const Ps = Ms[ss],
+                Ys = as.e.Parse((() => new qs), Ps, null);
+              this.add(Ys)
             }
           }
         } else
-          for (const IF in this.attached) {
-            const cF = uF[this.attached[IF].getClassName()];
-            if (cF) {
-              const KF = sF.b.Parse((() => new cF), FF, null);
-              this.remove(this.attached[IF]), this.add(KF)
+          for (const qs in this.attached) {
+            const Ms = bs[this.attached[qs].getClassName()];
+            if (Ms) {
+              const Ps = as.e.Parse((() => new Ms), ss, null);
+              this.remove(this.attached[qs]), this.add(Ps)
             }
           }
       }
     }
   },
-  43705: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => KF.e
+  43774: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => Ps.c
     });
-    var KF = IF(43708);
-    (0, KF.g)()
+    var Ps = qs(43782);
+    (0, Ps.f)()
   },
-  43708: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => rF,
-      g: () => kF
+  43782: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => zs,
+      f: () => ds
     });
-    var KF = IF(43459),
-      sF = IF(43467),
-      AF = IF(40071),
-      uF = IF(40184),
-      iF = IF(43715),
-      bF = IF(43675),
-      oF = IF(40111);
-    let rF = (() => {
-        var FF;
-        let cF, IF, bF = iF.c,
-          oF = [],
-          rF = [],
-          GF = [],
-          kF = [];
-        return FF = class extends bF {
-          constructor(FF, cF, IF, sF) {
-            super(FF, IF, sF), this.groundColor = (0, KF.h)(this, oF, new uF.d(0, 0, 0)), this.direction = ((0, KF.h)(this, rF), (0, KF.h)(this, GF, void 0)), (0, KF.h)(this, kF), this.direction = cF || AF.o.Up()
+    var Ps = qs(43529),
+      as = qs(43533),
+      Ys = qs(40067),
+      bs = qs(40196),
+      gs = qs(43785),
+      vs = qs(43753),
+      Fs = qs(40115);
+    let zs = (() => {
+        var ss;
+        let Ms, qs, vs = gs.e,
+          Fs = [],
+          zs = [],
+          Xs = [],
+          ds = [];
+        return ss = class extends vs {
+          constructor(ss, Ms, qs, as) {
+            super(ss, qs, as), this.groundColor = (0, Ps.m)(this, Fs, new bs.c(0, 0, 0)), this.direction = ((0, Ps.m)(this, zs), (0, Ps.m)(this, Xs, void 0)), (0, Ps.m)(this, ds), this.direction = Ms || Ys.l.Up()
           }
           _buildUniformLayout() {
             this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
@@ -129,499 +129,499 @@ export const modules = {
           getClassName() {
             return "HemisphericLight"
           }
-          setDirectionToTarget(FF) {
-            return this.direction = AF.o.Normalize(FF.subtract(AF.o.Zero())), this.direction
+          setDirectionToTarget(ss) {
+            return this.direction = Ys.l.Normalize(ss.subtract(Ys.l.Zero())), this.direction
           }
           getShadowGenerator() {
             return null
           }
-          transferToEffect(FF, cF) {
-            const IF = AF.o.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", IF.x, IF.y, IF.z, 0, cF), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), cF), this
+          transferToEffect(ss, Ms) {
+            const qs = Ys.l.Normalize(this.direction);
+            return this._uniformBuffer.updateFloat4("vLightData", qs.x, qs.y, qs.z, 0, Ms), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), Ms), this
           }
-          transferToNodeMaterialEffect(FF, cF) {
-            const IF = AF.o.Normalize(this.direction);
-            return FF.setFloat3(cF, IF.x, IF.y, IF.z), this
+          transferToNodeMaterialEffect(ss, Ms) {
+            const qs = Ys.l.Normalize(this.direction);
+            return ss.setFloat3(Ms, qs.x, qs.y, qs.z), this
           }
           computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = AF.e.Identity()), this._worldMatrix
+            return this._worldMatrix || (this._worldMatrix = Ys.c.Identity()), this._worldMatrix
           }
           getTypeID() {
-            return iF.c.LIGHTTYPEID_HEMISPHERICLIGHT
+            return gs.e.LIGHTTYPEID_HEMISPHERICLIGHT
           }
-          prepareLightSpecificDefines(FF, cF) {
-            FF["HEMILIGHT" + cF] = !0
+          prepareLightSpecificDefines(ss, Ms) {
+            ss["HEMILIGHT" + Ms] = !0
           }
         }, (() => {
-          const AF = "function" === typeof Symbol && Symbol.metadata ? Object.create(bF[Symbol.metadata] ?? null) : void 0;
-          cF = [(0, sF.k)()], IF = [(0, sF.I)()], (0, KF.f)(null, null, cF, {
+          const Ys = "function" === typeof Symbol && Symbol.metadata ? Object.create(vs[Symbol.metadata] ?? null) : void 0;
+          Ms = [(0, as.o)()], qs = [(0, as.L)()], (0, Ps.i)(null, null, Ms, {
             kind: "field",
             name: "groundColor",
             static: !1,
             private: !1,
             access: {
-              has: FF => "groundColor" in FF,
-              get: FF => FF.groundColor,
-              set: (FF, cF) => {
-                FF.groundColor = cF
+              has: ss => "groundColor" in ss,
+              get: ss => ss.groundColor,
+              set: (ss, Ms) => {
+                ss.groundColor = Ms
               }
             },
-            metadata: AF
-          }, oF, rF), (0, KF.f)(null, null, IF, {
+            metadata: Ys
+          }, Fs, zs), (0, Ps.i)(null, null, qs, {
             kind: "field",
             name: "direction",
             static: !1,
             private: !1,
             access: {
-              has: FF => "direction" in FF,
-              get: FF => FF.direction,
-              set: (FF, cF) => {
-                FF.direction = cF
+              has: ss => "direction" in ss,
+              get: ss => ss.direction,
+              set: (ss, Ms) => {
+                ss.direction = Ms
               }
             },
-            metadata: AF
-          }, GF, kF), AF && Object.defineProperty(FF, Symbol.metadata, {
+            metadata: Ys
+          }, Xs, ds), Ys && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: AF
+            value: Ys
           })
-        })(), FF
+        })(), ss
       })(),
-      GF = !1;
+      Xs = !1;
 
-    function kF() {
-      GF || (GF = !0, bF.c.AddNodeConstructor("Light_Type_3", ((FF, cF) => () => new rF(FF, AF.o.Zero(), cF))), (0, oF.i)("BABYLON.HemisphericLight", rF))
+    function ds() {
+      Xs || (Xs = !0, vs.c.AddNodeConstructor("Light_Type_3", ((ss, Ms) => () => new zs(ss, Ys.l.Zero(), Ms))), (0, Fs.e)("BABYLON.HemisphericLight", zs))
     }
   },
-  40175: (FF, cF, IF) => {
-    IF.d(cF, {
-      Color3: () => KF.d,
-      c: () => KF.e
+  40192: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      Color3: () => Ps.c,
+      c: () => Ps.f
     });
-    var KF = IF(40184);
-    (0, KF.h)()
+    var Ps = qs(40196);
+    (0, Ps.j)()
   },
-  40754: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => sF
+  40801: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => as
     });
-    var KF = IF(40762);
-    class sF {
-      static GetPlanes(FF) {
-        const cF = [];
-        for (let IF = 0; IF < 6; IF++) cF.push(new KF.d(0, 0, 0, 0));
-        return sF.GetPlanesToRef(FF, cF), cF
+    var Ps = qs(40809);
+    class as {
+      static GetPlanes(ss) {
+        const Ms = [];
+        for (let qs = 0; qs < 6; qs++) Ms.push(new Ps.b(0, 0, 0, 0));
+        return as.GetPlanesToRef(ss, Ms), Ms
       }
-      static GetNearPlaneToRef(FF, cF) {
-        const IF = FF.m;
-        cF.normal.x = IF[3] + IF[2], cF.normal.y = IF[7] + IF[6], cF.normal.z = IF[11] + IF[10], cF.d = IF[15] + IF[14], cF.normalize()
+      static GetNearPlaneToRef(ss, Ms) {
+        const qs = ss.m;
+        Ms.normal.x = qs[3] + qs[2], Ms.normal.y = qs[7] + qs[6], Ms.normal.z = qs[11] + qs[10], Ms.d = qs[15] + qs[14], Ms.normalize()
       }
-      static GetFarPlaneToRef(FF, cF) {
-        const IF = FF.m;
-        cF.normal.x = IF[3] - IF[2], cF.normal.y = IF[7] - IF[6], cF.normal.z = IF[11] - IF[10], cF.d = IF[15] - IF[14], cF.normalize()
+      static GetFarPlaneToRef(ss, Ms) {
+        const qs = ss.m;
+        Ms.normal.x = qs[3] - qs[2], Ms.normal.y = qs[7] - qs[6], Ms.normal.z = qs[11] - qs[10], Ms.d = qs[15] - qs[14], Ms.normalize()
       }
-      static GetLeftPlaneToRef(FF, cF) {
-        const IF = FF.m;
-        cF.normal.x = IF[3] + IF[0], cF.normal.y = IF[7] + IF[4], cF.normal.z = IF[11] + IF[8], cF.d = IF[15] + IF[12], cF.normalize()
+      static GetLeftPlaneToRef(ss, Ms) {
+        const qs = ss.m;
+        Ms.normal.x = qs[3] + qs[0], Ms.normal.y = qs[7] + qs[4], Ms.normal.z = qs[11] + qs[8], Ms.d = qs[15] + qs[12], Ms.normalize()
       }
-      static GetRightPlaneToRef(FF, cF) {
-        const IF = FF.m;
-        cF.normal.x = IF[3] - IF[0], cF.normal.y = IF[7] - IF[4], cF.normal.z = IF[11] - IF[8], cF.d = IF[15] - IF[12], cF.normalize()
+      static GetRightPlaneToRef(ss, Ms) {
+        const qs = ss.m;
+        Ms.normal.x = qs[3] - qs[0], Ms.normal.y = qs[7] - qs[4], Ms.normal.z = qs[11] - qs[8], Ms.d = qs[15] - qs[12], Ms.normalize()
       }
-      static GetTopPlaneToRef(FF, cF) {
-        const IF = FF.m;
-        cF.normal.x = IF[3] - IF[1], cF.normal.y = IF[7] - IF[5], cF.normal.z = IF[11] - IF[9], cF.d = IF[15] - IF[13], cF.normalize()
+      static GetTopPlaneToRef(ss, Ms) {
+        const qs = ss.m;
+        Ms.normal.x = qs[3] - qs[1], Ms.normal.y = qs[7] - qs[5], Ms.normal.z = qs[11] - qs[9], Ms.d = qs[15] - qs[13], Ms.normalize()
       }
-      static GetBottomPlaneToRef(FF, cF) {
-        const IF = FF.m;
-        cF.normal.x = IF[3] + IF[1], cF.normal.y = IF[7] + IF[5], cF.normal.z = IF[11] + IF[9], cF.d = IF[15] + IF[13], cF.normalize()
+      static GetBottomPlaneToRef(ss, Ms) {
+        const qs = ss.m;
+        Ms.normal.x = qs[3] + qs[1], Ms.normal.y = qs[7] + qs[5], Ms.normal.z = qs[11] + qs[9], Ms.d = qs[15] + qs[13], Ms.normalize()
       }
-      static GetPlanesToRef(FF, cF) {
-        sF.GetNearPlaneToRef(FF, cF[0]), sF.GetFarPlaneToRef(FF, cF[1]), sF.GetLeftPlaneToRef(FF, cF[2]), sF.GetRightPlaneToRef(FF, cF[3]), sF.GetTopPlaneToRef(FF, cF[4]), sF.GetBottomPlaneToRef(FF, cF[5])
+      static GetPlanesToRef(ss, Ms) {
+        as.GetNearPlaneToRef(ss, Ms[0]), as.GetFarPlaneToRef(ss, Ms[1]), as.GetLeftPlaneToRef(ss, Ms[2]), as.GetRightPlaneToRef(ss, Ms[3]), as.GetTopPlaneToRef(ss, Ms[4]), as.GetBottomPlaneToRef(ss, Ms[5])
       }
-      static IsPointInFrustum(FF, cF) {
-        for (let IF = 0; IF < 6; IF++)
-          if (cF[IF].dotCoordinate(FF) < 0) return !1;
+      static IsPointInFrustum(ss, Ms) {
+        for (let qs = 0; qs < 6; qs++)
+          if (Ms[qs].dotCoordinate(ss) < 0) return !1;
         return !0
       }
     }
   },
-  40762: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => sF
+  40809: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => as
     });
-    var KF = IF(40071);
-    class sF {
-      constructor(FF, cF, IF, sF) {
-        this.normal = new KF.o(FF, cF, IF), this.d = sF
+    var Ps = qs(40067);
+    class as {
+      constructor(ss, Ms, qs, as) {
+        this.normal = new Ps.l(ss, Ms, qs), this.d = as
       }
-      fuF() {
+      mbs() {
         return [this.normal.x, this.normal.y, this.normal.z, this.d]
       }
       clone() {
-        return new sF(this.normal.x, this.normal.y, this.normal.z, this.d)
+        return new as(this.normal.x, this.normal.y, this.normal.z, this.d)
       }
       getClassName() {
         return "Plane"
       }
       getHashCode() {
-        let FF = this.normal.getHashCode();
-        return FF = 397 * FF ^ this.d, FF
+        let ss = this.normal.getHashCode();
+        return ss = 397 * ss ^ this.d, ss
       }
       normalize() {
-        const FF = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let cF = 0;
-        return 0 !== FF && (cF = 1 / FF), this.normal.x *= cF, this.normal.y *= cF, this.normal.z *= cF, this.d *= cF, this
+        const ss = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let Ms = 0;
+        return 0 !== ss && (Ms = 1 / ss), this.normal.x *= Ms, this.normal.y *= Ms, this.normal.z *= Ms, this.d *= Ms, this
       }
-      transform(FF) {
-        const cF = sF._TmpMatrix;
-        FF.invertToRef(cF);
-        const IF = cF.m,
-          KF = this.normal.x,
-          AF = this.normal.y,
-          uF = this.normal.z,
-          iF = this.d,
-          bF = KF * IF[0] + AF * IF[1] + uF * IF[2] + iF * IF[3],
-          oF = KF * IF[4] + AF * IF[5] + uF * IF[6] + iF * IF[7],
-          rF = KF * IF[8] + AF * IF[9] + uF * IF[10] + iF * IF[11],
-          GF = KF * IF[12] + AF * IF[13] + uF * IF[14] + iF * IF[15];
-        return new sF(bF, oF, rF, GF)
+      transform(ss) {
+        const Ms = as._TmpMatrix;
+        ss.invertToRef(Ms);
+        const qs = Ms.m,
+          Ps = this.normal.x,
+          Ys = this.normal.y,
+          bs = this.normal.z,
+          gs = this.d,
+          vs = Ps * qs[0] + Ys * qs[1] + bs * qs[2] + gs * qs[3],
+          Fs = Ps * qs[4] + Ys * qs[5] + bs * qs[6] + gs * qs[7],
+          zs = Ps * qs[8] + Ys * qs[9] + bs * qs[10] + gs * qs[11],
+          Xs = Ps * qs[12] + Ys * qs[13] + bs * qs[14] + gs * qs[15];
+        return new as(vs, Fs, zs, Xs)
       }
-      dotCoordinate(FF) {
-        return this.normal.x * FF.x + this.normal.y * FF.y + this.normal.z * FF.z + this.d
+      dotCoordinate(ss) {
+        return this.normal.x * ss.x + this.normal.y * ss.y + this.normal.z * ss.z + this.d
       }
-      copyFromPoints(FF, cF, IF) {
-        const KF = cF.x - FF.x,
-          sF = cF.y - FF.y,
-          AF = cF.z - FF.z,
-          uF = IF.x - FF.x,
-          iF = IF.y - FF.y,
-          bF = IF.z - FF.z,
-          oF = sF * bF - AF * iF,
-          rF = AF * uF - KF * bF,
-          GF = KF * iF - sF * uF,
-          kF = Math.sqrt(oF * oF + rF * rF + GF * GF);
-        let QF;
-        return QF = 0 !== kF ? 1 / kF : 0, this.normal.x = oF * QF, this.normal.y = rF * QF, this.normal.z = GF * QF, this.d = -(this.normal.x * FF.x + this.normal.y * FF.y + this.normal.z * FF.z), this
+      copyFromPoints(ss, Ms, qs) {
+        const Ps = Ms.x - ss.x,
+          as = Ms.y - ss.y,
+          Ys = Ms.z - ss.z,
+          bs = qs.x - ss.x,
+          gs = qs.y - ss.y,
+          vs = qs.z - ss.z,
+          Fs = as * vs - Ys * gs,
+          zs = Ys * bs - Ps * vs,
+          Xs = Ps * gs - as * bs,
+          ds = Math.sqrt(Fs * Fs + zs * zs + Xs * Xs);
+        let os;
+        return os = 0 !== ds ? 1 / ds : 0, this.normal.x = Fs * os, this.normal.y = zs * os, this.normal.z = Xs * os, this.d = -(this.normal.x * ss.x + this.normal.y * ss.y + this.normal.z * ss.z), this
       }
-      isFrontFacingTo(FF, cF) {
-        return KF.o.Dot(this.normal, FF) <= cF
+      isFrontFacingTo(ss, Ms) {
+        return Ps.l.Dot(this.normal, ss) <= Ms
       }
-      signedDistanceTo(FF) {
-        return KF.o.Dot(FF, this.normal) + this.d
+      signedDistanceTo(ss) {
+        return Ps.l.Dot(ss, this.normal) + this.d
       }
-      static FromArray(FF) {
-        return new sF(FF[0], FF[1], FF[2], FF[3])
+      static FromArray(ss) {
+        return new as(ss[0], ss[1], ss[2], ss[3])
       }
-      static FromPoints(FF, cF, IF) {
-        const KF = new sF(0, 0, 0, 0);
-        return KF.copyFromPoints(FF, cF, IF), KF
+      static FromPoints(ss, Ms, qs) {
+        const Ps = new as(0, 0, 0, 0);
+        return Ps.copyFromPoints(ss, Ms, qs), Ps
       }
-      static FromPositionAndNormal(FF, cF) {
-        const IF = new sF(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(FF, cF, IF)
+      static FromPositionAndNormal(ss, Ms) {
+        const qs = new as(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(ss, Ms, qs)
       }
-      static FromPositionAndNormalToRef(FF, cF, IF) {
-        return IF.normal.vy(cF), IF.normal.normalize(), IF.d = -FF.dot(IF.normal), IF
+      static FromPositionAndNormalToRef(ss, Ms, qs) {
+        return qs.normal.uL(Ms), qs.normal.normalize(), qs.d = -ss.dot(qs.normal), qs
       }
-      static SignedDistanceToPlaneFromPositionAndNormal(FF, cF, IF) {
-        const sF = -(cF.x * FF.x + cF.y * FF.y + cF.z * FF.z);
-        return KF.o.Dot(IF, cF) + sF
+      static SignedDistanceToPlaneFromPositionAndNormal(ss, Ms, qs) {
+        const as = -(Ms.x * ss.x + Ms.y * ss.y + Ms.z * ss.z);
+        return Ps.l.Dot(qs, Ms) + as
       }
     }
-    sF._TmpMatrix = KF.e.Identity()
+    as._TmpMatrix = Ps.c.Identity()
   },
-  40068: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      Matrix: () => KF.e,
-      Quaternion: () => KF.h,
-      RegisterMathVector: () => KF.i,
-      TmpVectors: () => KF.l,
-      Vector2: () => KF.n,
-      vY: () => KF.o,
-      Vector4: () => KF.r
+  40063: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      Matrix: () => Ps.c,
+      Quaternion: () => Ps.f,
+      RegisterMathVector: () => Ps.g,
+      TmpVectors: () => Ps.i,
+      Vector2: () => Ps.k,
+      uB: () => Ps.l,
+      Vector4: () => Ps.o
     });
-    var KF = IF(40071);
-    (0, KF.i)()
+    var Ps = qs(40067);
+    (0, Ps.g)()
   },
-  41073: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => KF
+  41144: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => Ps
     });
-    class KF {
-      constructor(FF, cF, IF, KF) {
-        this.x = FF, this.y = cF, this.width = IF, this.height = KF
+    class Ps {
+      constructor(ss, Ms, qs, Ps) {
+        this.x = ss, this.y = Ms, this.width = qs, this.height = Ps
       }
-      toGlobal(FF, cF) {
-        return new KF(this.x * FF, this.y * cF, this.width * FF, this.height * cF)
+      toGlobal(ss, Ms) {
+        return new Ps(this.x * ss, this.y * Ms, this.width * ss, this.height * Ms)
       }
-      toGlobalToRef(FF, cF, IF) {
-        return IF.x = this.x * FF, IF.y = this.y * cF, IF.width = this.width * FF, IF.height = this.height * cF, this
+      toGlobalToRef(ss, Ms, qs) {
+        return qs.x = this.x * ss, qs.y = this.y * Ms, qs.width = this.width * ss, qs.height = this.height * Ms, this
       }
       clone() {
-        return new KF(this.x, this.y, this.width, this.height)
+        return new Ps(this.x, this.y, this.width, this.height)
       }
     }
   },
-  43860: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => oF
+  43941: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Fs
     });
-    var KF = IF(40071),
-      sF = IF(40184),
-      AF = IF(43865),
-      uF = IF(43880),
-      iF = IF(43894);
+    var Ps = qs(40067),
+      as = qs(40196),
+      Ys = qs(43943),
+      bs = qs(43956),
+      gs = qs(43967);
 
-    function bF(FF) {
-      let cF = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
-      const IF = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
-        AF = [],
-        bF = FF.width || FF.size || 1,
-        oF = FF.height || FF.size || 1,
-        rF = FF.depth || FF.size || 1,
-        GF = FF.wrap || !1;
-      let kF = void 0 === FF.topBaseAt ? 1 : FF.topBaseAt,
-        QF = void 0 === FF.bottomBaseAt ? 0 : FF.bottomBaseAt;
-      kF = (kF + 4) % 4, QF = (QF + 4) % 4;
-      let YF = [2, 0, 3, 1][kF],
-        zF = [2, 0, 1, 3][QF],
-        BF = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
-      if (GF) {
-        cF = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], BF = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
-        let FF = [
+    function vs(ss) {
+      let Ms = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
+      const qs = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
+        Ys = [],
+        vs = ss.width || ss.size || 1,
+        Fs = ss.height || ss.size || 1,
+        zs = ss.depth || ss.size || 1,
+        Xs = ss.wrap || !1;
+      let ds = void 0 === ss.topBaseAt ? 1 : ss.topBaseAt,
+        os = void 0 === ss.bottomBaseAt ? 0 : ss.bottomBaseAt;
+      ds = (ds + 4) % 4, os = (os + 4) % 4;
+      let Bs = [2, 0, 3, 1][ds],
+        Os = [2, 0, 1, 3][os],
+        is = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
+      if (Xs) {
+        Ms = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], is = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
+        let ss = [
             [1, 1, 1],
             [-1, 1, 1],
             [-1, 1, -1],
             [1, 1, -1]
           ],
-          IF = [
+          qs = [
             [-1, -1, 1],
             [1, -1, 1],
             [1, -1, -1],
             [-1, -1, -1]
           ];
-        const KF = [17, 18, 19, 16],
-          sF = [22, 23, 20, 21];
-        for (; YF > 0;) FF.unshift(FF.pop()), KF.unshift(KF.pop()), YF--;
-        for (; zF > 0;) IF.unshift(IF.pop()), sF.unshift(sF.pop()), zF--;
-        FF = FF.flat(), IF = IF.flat(), BF = BF.concat(FF).concat(IF), cF.push(KF[0], KF[2], KF[3], KF[0], KF[1], KF[2]), cF.push(sF[0], sF[2], sF[3], sF[0], sF[1], sF[2])
+        const Ps = [17, 18, 19, 16],
+          as = [22, 23, 20, 21];
+        for (; Bs > 0;) ss.unshift(ss.pop()), Ps.unshift(Ps.pop()), Bs--;
+        for (; Os > 0;) qs.unshift(qs.pop()), as.unshift(as.pop()), Os--;
+        ss = ss.flat(), qs = qs.flat(), is = is.concat(ss).concat(qs), Ms.push(Ps[0], Ps[2], Ps[3], Ps[0], Ps[1], Ps[2]), Ms.push(as[0], as[2], as[3], as[0], as[1], as[2])
       }
-      const JF = [bF / 2, oF / 2, rF / 2],
-        SF = BF.reduce(((FF, cF, IF) => FF.concat(cF * JF[IF % 3])), []),
-        VF = 0 === FF.sideOrientation ? 0 : FF.sideOrientation || uF.d.DEFAULTSIDE,
-        tF = FF.faceUV || new Array(6),
-        RF = FF.faceColors,
-        pF = [];
-      for (let uF = 0; uF < 6; uF++) void 0 === tF[uF] && (tF[uF] = new KF.r(0, 0, 1, 1)), RF && void 0 === RF[uF] && (RF[uF] = new sF.e(1, 1, 1, 1));
-      for (let KF = 0; KF < 6; KF++)
-        if (AF.push(tF[KF].z, iF.e ? 1 - tF[KF].w : tF[KF].w), AF.push(tF[KF].x, iF.e ? 1 - tF[KF].w : tF[KF].w), AF.push(tF[KF].x, iF.e ? 1 - tF[KF].y : tF[KF].y), AF.push(tF[KF].z, iF.e ? 1 - tF[KF].y : tF[KF].y), RF)
-          for (let FF = 0; FF < 4; FF++) pF.push(RF[KF].r, RF[KF].g, RF[KF].b, RF[KF].a);
-      uF.d._ComputeSides(VF, SF, cF, IF, AF, FF.frontUVs, FF.backUVs);
-      const fF = new uF.d;
-      if (fF.indices = cF, fF.positions = SF, fF.normals = IF, fF.uvs = AF, RF) {
-        const FF = VF === uF.d.DOUBLESIDE ? pF.concat(pF) : pF;
-        fF.colors = FF
+      const Ds = [vs / 2, Fs / 2, zs / 2],
+        ts = is.reduce(((ss, Ms, qs) => ss.concat(Ms * Ds[qs % 3])), []),
+        Gs = 0 === ss.sideOrientation ? 0 : ss.sideOrientation || bs.e.DEFAULTSIDE,
+        Zs = ss.faceUV || new Array(6),
+        Us = ss.faceColors,
+        Qs = [];
+      for (let bs = 0; bs < 6; bs++) void 0 === Zs[bs] && (Zs[bs] = new Ps.o(0, 0, 1, 1)), Us && void 0 === Us[bs] && (Us[bs] = new as.f(1, 1, 1, 1));
+      for (let Ps = 0; Ps < 6; Ps++)
+        if (Ys.push(Zs[Ps].z, gs.b ? 1 - Zs[Ps].w : Zs[Ps].w), Ys.push(Zs[Ps].x, gs.b ? 1 - Zs[Ps].w : Zs[Ps].w), Ys.push(Zs[Ps].x, gs.b ? 1 - Zs[Ps].y : Zs[Ps].y), Ys.push(Zs[Ps].z, gs.b ? 1 - Zs[Ps].y : Zs[Ps].y), Us)
+          for (let ss = 0; ss < 4; ss++) Qs.push(Us[Ps].r, Us[Ps].g, Us[Ps].b, Us[Ps].a);
+      bs.e._ComputeSides(Gs, ts, Ms, qs, Ys, ss.frontUVs, ss.backUVs);
+      const Ws = new bs.e;
+      if (Ws.indices = Ms, Ws.positions = ts, Ws.normals = qs, Ws.uvs = Ys, Us) {
+        const ss = Gs === bs.e.DOUBLESIDE ? Qs.concat(Qs) : Qs;
+        Ws.colors = ss
       }
-      return fF
+      return Ws
     }
 
-    function oF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const KF = new AF.b(FF, IF);
-      cF.sideOrientation = AF.b._GetDefaultSideOrientation(cF.sideOrientation), KF._originalBuilderSideOrientation = cF.sideOrientation;
-      return bF(cF).applyToMesh(KF, cF.updatable), KF
+    function Fs(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Ps = new Ys.b(ss, qs);
+      Ms.sideOrientation = Ys.b._GetDefaultSideOrientation(Ms.sideOrientation), Ps._originalBuilderSideOrientation = Ms.sideOrientation;
+      return vs(Ms).applyToMesh(Ps, Ms.updatable), Ps
     }
-    let rF = !1;
-    rF || (rF = !0, uF.d.CreateBox = bF, AF.b.CreateBox = function(FF, cF) {
-      return oF(FF, {
-        size: cF,
+    let zs = !1;
+    zs || (zs = !0, bs.e.CreateBox = vs, Ys.b.CreateBox = function(ss, Ms) {
+      return Fs(ss, {
+        size: Ms,
         sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
         updatable: arguments.length > 3 ? arguments[3] : void 0
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     })
   },
-  43912: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => GF
+  43982: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Xs
     });
-    var KF = IF(40071),
-      sF = IF(43865),
-      AF = IF(43880),
-      uF = IF(43914),
-      iF = IF(43592),
-      bF = IF(41720);
+    var Ps = qs(40067),
+      as = qs(43943),
+      Ys = qs(43956),
+      bs = qs(43991),
+      gs = qs(43680),
+      vs = qs(41789);
 
-    function oF(FF) {
-      const cF = [],
-        IF = [],
-        KF = FF.lines,
-        sF = FF.colors,
-        uF = [];
-      let iF = 0;
-      for (let AF = 0; AF < KF.length; AF++) {
-        const FF = KF[AF];
-        for (let KF = 0; KF < FF.length; KF++) {
+    function Fs(ss) {
+      const Ms = [],
+        qs = [],
+        Ps = ss.lines,
+        as = ss.colors,
+        bs = [];
+      let gs = 0;
+      for (let Ys = 0; Ys < Ps.length; Ys++) {
+        const ss = Ps[Ys];
+        for (let Ps = 0; Ps < ss.length; Ps++) {
           const {
-            x: bF,
-            y: oF,
-            z: rF
-          } = FF[KF];
-          if (IF.push(bF, oF, rF), sF) {
-            const FF = sF[AF],
+            x: vs,
+            y: Fs,
+            z: zs
+          } = ss[Ps];
+          if (qs.push(vs, Fs, zs), as) {
+            const ss = as[Ys],
               {
-                r: cF,
-                g: IF,
-                b: iF,
-                a: bF
-              } = FF[KF];
-            uF.push(cF, IF, iF, bF)
+                r: Ms,
+                g: qs,
+                b: gs,
+                a: vs
+              } = ss[Ps];
+            bs.push(Ms, qs, gs, vs)
           }
-          KF > 0 && (cF.push(iF - 1), cF.push(iF)), iF++
+          Ps > 0 && (Ms.push(gs - 1), Ms.push(gs)), gs++
         }
       }
-      const bF = new AF.d;
-      return bF.indices = cF, bF.positions = IF, sF && (bF.colors = uF), bF
+      const vs = new Ys.e;
+      return vs.indices = Ms, vs.positions = qs, as && (vs.colors = bs), vs
     }
 
-    function rF(FF) {
-      const cF = FF.dashSize || 3,
-        IF = FF.gapSize || 1,
-        sF = FF.dashNb || 200,
-        uF = FF.points,
-        iF = [],
-        bF = [],
-        oF = KF.o.Zero();
-      let rF, GF, kF, QF = 0,
-        YF = 0;
-      for (kF = 0; kF < uF.length - 1; kF++) uF[kF + 1].subtractToRef(uF[kF], oF), QF += oF.length();
-      const zF = QF / sF,
-        BF = cF * zF / (cF + IF);
-      for (kF = 0; kF < uF.length - 1; kF++) {
-        uF[kF + 1].subtractToRef(uF[kF], oF), rF = Math.floor(oF.length() / zF), oF.normalize();
-        for (let FF = 0; FF < rF; FF++) GF = zF * FF, iF.push(uF[kF].x + GF * oF.x, uF[kF].y + GF * oF.y, uF[kF].z + GF * oF.z), iF.push(uF[kF].x + (GF + BF) * oF.x, uF[kF].y + (GF + BF) * oF.y, uF[kF].z + (GF + BF) * oF.z), bF.push(YF, YF + 1), YF += 2
+    function zs(ss) {
+      const Ms = ss.dashSize || 3,
+        qs = ss.gapSize || 1,
+        as = ss.dashNb || 200,
+        bs = ss.points,
+        gs = [],
+        vs = [],
+        Fs = Ps.l.Zero();
+      let zs, Xs, ds, os = 0,
+        Bs = 0;
+      for (ds = 0; ds < bs.length - 1; ds++) bs[ds + 1].subtractToRef(bs[ds], Fs), os += Fs.length();
+      const Os = os / as,
+        is = Ms * Os / (Ms + qs);
+      for (ds = 0; ds < bs.length - 1; ds++) {
+        bs[ds + 1].subtractToRef(bs[ds], Fs), zs = Math.floor(Fs.length() / Os), Fs.normalize();
+        for (let ss = 0; ss < zs; ss++) Xs = Os * ss, gs.push(bs[ds].x + Xs * Fs.x, bs[ds].y + Xs * Fs.y, bs[ds].z + Xs * Fs.z), gs.push(bs[ds].x + (Xs + is) * Fs.x, bs[ds].y + (Xs + is) * Fs.y, bs[ds].z + (Xs + is) * Fs.z), vs.push(Bs, Bs + 1), Bs += 2
       }
-      const JF = new AF.d;
-      return JF.positions = iF, JF.indices = bF, JF
+      const Ds = new Ys.e;
+      return Ds.positions = gs, Ds.indices = vs, Ds
     }
 
-    function GF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const KF = cF.instance,
-        sF = cF.lines,
-        AF = cF.colors;
-      if (KF) {
-        const FF = KF.getVerticesData(iF.o.PositionKind);
-        let cF, IF;
-        AF && (cF = KF.getVerticesData(iF.o.ColorKind));
-        let uF = 0,
-          bF = 0;
-        for (let KF = 0; KF < sF.length; KF++) {
-          const iF = sF[KF];
-          for (let sF = 0; sF < iF.length; sF++) FF[uF] = iF[sF].x, FF[uF + 1] = iF[sF].y, FF[uF + 2] = iF[sF].z, AF && cF && (IF = AF[KF], cF[bF] = IF[sF].r, cF[bF + 1] = IF[sF].g, cF[bF + 2] = IF[sF].b, cF[bF + 3] = IF[sF].a, bF += 4), uF += 3
+    function Xs(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Ps = Ms.instance,
+        as = Ms.lines,
+        Ys = Ms.colors;
+      if (Ps) {
+        const ss = Ps.getVerticesData(gs.g.PositionKind);
+        let Ms, qs;
+        Ys && (Ms = Ps.getVerticesData(gs.g.ColorKind));
+        let bs = 0,
+          vs = 0;
+        for (let Ps = 0; Ps < as.length; Ps++) {
+          const gs = as[Ps];
+          for (let as = 0; as < gs.length; as++) ss[bs] = gs[as].x, ss[bs + 1] = gs[as].y, ss[bs + 2] = gs[as].z, Ys && Ms && (qs = Ys[Ps], Ms[vs] = qs[as].r, Ms[vs + 1] = qs[as].g, Ms[vs + 2] = qs[as].b, Ms[vs + 3] = qs[as].a, vs += 4), bs += 3
         }
-        return KF.updateVerticesData(iF.o.PositionKind, FF, !1, !1), AF && cF && KF.updateVerticesData(iF.o.ColorKind, cF, !1, !1), KF.refreshBoundingInfo(), KF
+        return Ps.updateVerticesData(gs.g.PositionKind, ss, !1, !1), Ys && Ms && Ps.updateVerticesData(gs.g.ColorKind, Ms, !1, !1), Ps.refreshBoundingInfo(), Ps
       }
-      const bF = !!AF,
-        rF = new uF.b(FF, IF, null, void 0, void 0, bF, cF.useVertexAlpha, cF.material);
-      return oF(cF).applyToMesh(rF, cF.updatable), rF
+      const vs = !!Ys,
+        zs = new bs.d(ss, qs, null, void 0, void 0, vs, Ms.useVertexAlpha, Ms.material);
+      return Fs(Ms).applyToMesh(zs, Ms.updatable), zs
     }
 
-    function kF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const KF = cF.colors ? [cF.colors] : null;
-      return GF(FF, {
-        lines: [cF.points],
-        updatable: cF.updatable,
-        instance: cF.instance,
-        colors: KF,
-        useVertexAlpha: cF.useVertexAlpha,
-        material: cF.material
-      }, IF)
+    function ds(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Ps = Ms.colors ? [Ms.colors] : null;
+      return Xs(ss, {
+        lines: [Ms.points],
+        updatable: Ms.updatable,
+        instance: Ms.instance,
+        colors: Ps,
+        useVertexAlpha: Ms.useVertexAlpha,
+        material: Ms.material
+      }, qs)
     }
 
-    function QF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const AF = cF.points,
-        iF = cF.instance,
-        oF = cF.gapSize || 1,
-        GF = cF.dashSize || 3;
-      if (iF) {
-        const FF = FF => {
-          const cF = KF.o.Zero(),
-            IF = FF.length / 6;
-          let sF, uF, bF, oF, rF = 0,
-            GF = 0;
-          for (bF = 0; bF < AF.length - 1; bF++) AF[bF + 1].subtractToRef(AF[bF], cF), rF += cF.length();
-          const kF = rF / IF,
-            QF = iF._creationDataStorage.dashSize,
-            YF = QF * kF / (QF + iF._creationDataStorage.gapSize);
-          for (bF = 0; bF < AF.length - 1; bF++)
-            for (AF[bF + 1].subtractToRef(AF[bF], cF), sF = Math.floor(cF.length() / kF), cF.normalize(), oF = 0; oF < sF && GF < FF.length;) uF = kF * oF, FF[GF] = AF[bF].x + uF * cF.x, FF[GF + 1] = AF[bF].y + uF * cF.y, FF[GF + 2] = AF[bF].z + uF * cF.z, FF[GF + 3] = AF[bF].x + (uF + YF) * cF.x, FF[GF + 4] = AF[bF].y + (uF + YF) * cF.y, FF[GF + 5] = AF[bF].z + (uF + YF) * cF.z, GF += 6, oF++;
-          for (; GF < FF.length;) FF[GF] = AF[bF].x, FF[GF + 1] = AF[bF].y, FF[GF + 2] = AF[bF].z, GF += 3
+    function os(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Ys = Ms.points,
+        gs = Ms.instance,
+        Fs = Ms.gapSize || 1,
+        Xs = Ms.dashSize || 3;
+      if (gs) {
+        const ss = ss => {
+          const Ms = Ps.l.Zero(),
+            qs = ss.length / 6;
+          let as, bs, vs, Fs, zs = 0,
+            Xs = 0;
+          for (vs = 0; vs < Ys.length - 1; vs++) Ys[vs + 1].subtractToRef(Ys[vs], Ms), zs += Ms.length();
+          const ds = zs / qs,
+            os = gs._creationDataStorage.dashSize,
+            Bs = os * ds / (os + gs._creationDataStorage.gapSize);
+          for (vs = 0; vs < Ys.length - 1; vs++)
+            for (Ys[vs + 1].subtractToRef(Ys[vs], Ms), as = Math.floor(Ms.length() / ds), Ms.normalize(), Fs = 0; Fs < as && Xs < ss.length;) bs = ds * Fs, ss[Xs] = Ys[vs].x + bs * Ms.x, ss[Xs + 1] = Ys[vs].y + bs * Ms.y, ss[Xs + 2] = Ys[vs].z + bs * Ms.z, ss[Xs + 3] = Ys[vs].x + (bs + Bs) * Ms.x, ss[Xs + 4] = Ys[vs].y + (bs + Bs) * Ms.y, ss[Xs + 5] = Ys[vs].z + (bs + Bs) * Ms.z, Xs += 6, Fs++;
+          for (; Xs < ss.length;) ss[Xs] = Ys[vs].x, ss[Xs + 1] = Ys[vs].y, ss[Xs + 2] = Ys[vs].z, Xs += 3
         };
-        return (cF.dashNb || cF.dashSize || cF.gapSize || cF.useVertexAlpha || cF.material) && bF.e.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), iF.updateMeshPositions(FF, !1), iF
+        return (Ms.dashNb || Ms.dashSize || Ms.gapSize || Ms.useVertexAlpha || Ms.material) && vs.e.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), gs.updateMeshPositions(ss, !1), gs
       }
-      const kF = new uF.b(FF, IF, null, void 0, void 0, void 0, cF.useVertexAlpha, cF.material);
-      return rF(cF).applyToMesh(kF, cF.updatable), kF._creationDataStorage = new sF.g, kF._creationDataStorage.dashSize = GF, kF._creationDataStorage.gapSize = oF, kF
+      const ds = new bs.d(ss, qs, null, void 0, void 0, void 0, Ms.useVertexAlpha, Ms.material);
+      return zs(Ms).applyToMesh(ds, Ms.updatable), ds._creationDataStorage = new as.i, ds._creationDataStorage.dashSize = Xs, ds._creationDataStorage.gapSize = Fs, ds
     }
-    let YF = !1;
-    YF || (YF = !0, AF.d.CreateLineSystem = oF, AF.d.CreateDashedLines = rF, sF.b.CreateLines = function(FF, cF) {
-      return kF(FF, {
-        points: cF,
+    let Bs = !1;
+    Bs || (Bs = !0, Ys.e.CreateLineSystem = Fs, Ys.e.CreateDashedLines = zs, as.b.CreateLines = function(ss, Ms) {
+      return ds(ss, {
+        points: Ms,
         updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
         instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }, sF.b.CreateDashedLines = function(FF, cF, IF, KF, sF) {
-      return QF(FF, {
-        points: cF,
-        dashSize: IF,
-        gapSize: KF,
-        dashNb: sF,
+    }, as.b.CreateDashedLines = function(ss, Ms, qs, Ps, as) {
+      return os(ss, {
+        points: Ms,
+        dashSize: qs,
+        gapSize: Ps,
+        dashNb: as,
         updatable: arguments.length > 6 ? arguments[6] : void 0,
         instance: arguments.length > 7 ? arguments[7] : void 0
       }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
     })
   },
-  43914: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => kF,
-      c: () => zF
+  43991: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => ds,
+      e: () => Os
     });
-    var KF, sF, AF = IF(40184),
-      uF = IF(43592),
-      iF = IF(43865),
-      bF = IF(43922),
-      oF = IF(43757),
-      rF = IF(43926),
-      GF = IF(43351);
-    class kF extends iF.b {
-      _isShaderMaterial(FF) {
-        return !!FF && "ShaderMaterial" === FF.getClassName()
+    var Ps, as, Ys = qs(40196),
+      bs = qs(43680),
+      gs = qs(43943),
+      vs = qs(44e3),
+      Fs = qs(43825),
+      zs = qs(44009),
+      Xs = qs(43408);
+    class ds extends gs.b {
+      _isShaderMaterial(ss) {
+        return !!ss && "ShaderMaterial" === ss.getClassName()
       }
-      constructor(FF) {
-        let cF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          KF = arguments.length > 5 ? arguments[5] : void 0,
-          sF = arguments.length > 6 ? arguments[6] : void 0,
-          iF = arguments.length > 7 ? arguments[7] : void 0;
-        super(FF, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, cF, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = KF, this.useVertexAlpha = sF, this.color = new AF.d(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, cF && (this.color = cF.color.clone(), this.alpha = cF.alpha, this.useVertexColor = cF.useVertexColor, this.useVertexAlpha = cF.useVertexAlpha), this.intersectionThreshold = .1;
-        const bF = {
-          attributes: [uF.o.PositionKind],
+      constructor(ss) {
+        let Ms = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          Ps = arguments.length > 5 ? arguments[5] : void 0,
+          as = arguments.length > 6 ? arguments[6] : void 0,
+          gs = arguments.length > 7 ? arguments[7] : void 0;
+        super(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, Ms, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = Ps, this.useVertexAlpha = as, this.color = new Ys.c(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, Ms && (this.color = Ms.color.clone(), this.alpha = Ms.alpha, this.useVertexColor = Ms.useVertexColor, this.useVertexAlpha = Ms.useVertexAlpha), this.intersectionThreshold = .1;
+        const vs = {
+          attributes: [bs.g.PositionKind],
           uniforms: ["world", "viewProjection"],
           needAlphaBlending: !0,
           defines: [],
           useClipPlane: null,
           shaderLanguage: 0
         };
-        if (this.useVertexAlpha ? bF.defines.push("#define VERTEXALPHA") : bF.needAlphaBlending = !1, this.useVertexColor ? (bF.defines.push("#define VERTEXCOLOR"), bF.attributes.push(uF.o.ColorKind)) : (bF.uniforms.push("color"), this._color4 = new AF.e), iF) this.material = iF;
+        if (this.useVertexAlpha ? vs.defines.push("#define VERTEXALPHA") : vs.needAlphaBlending = !1, this.useVertexColor ? (vs.defines.push("#define VERTEXCOLOR"), vs.attributes.push(bs.g.ColorKind)) : (vs.uniforms.push("color"), this._color4 = new Ys.f), gs) this.material = gs;
         else {
-          this.vN().gY().isWebGPU && !kF.ForceGLSL && (this._shaderLanguage = 1), bF.shaderLanguage = this._shaderLanguage, bF.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([IF.e(696).then((() => IF(57394))), IF.e(702).then((() => IF(57400)))]) : await Promise.all([IF.e(678).then((() => IF(57408))), IF.e(684).then((() => IF(57414)))])
+          this.kN().hB().isWebGPU && !ds.ForceGLSL && (this._shaderLanguage = 1), vs.shaderLanguage = this._shaderLanguage, vs.extraInitializationsAsync = async () => {
+            1 === this._shaderLanguage ? await Promise.all([qs.e(696).then((() => qs(57436))), qs.e(702).then((() => qs(57443)))]) : await Promise.all([qs.e(678).then((() => qs(57447))), qs.e(684).then((() => qs(57455)))])
           };
-          const FF = new rF.o("colorShader", this.vN(), "color", bF, !1);
-          FF.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(FF)
+          const ss = new zs.q("colorShader", this.kN(), "color", vs, !1);
+          ss.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(ss)
         }
       }
       getClassName() {
@@ -630,193 +630,193 @@ export const modules = {
       get material() {
         return this._internalAbstractMeshDataInfo._material
       }
-      set material(FF) {
-        const cF = this.material;
-        if (cF === FF) return;
-        const IF = cF && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(FF), IF && cF?.dispose()
+      set material(ss) {
+        const Ms = this.material;
+        if (Ms === ss) return;
+        const qs = Ms && this._ownsMaterial;
+        this._ownsMaterial = !1, this._setInternalMaterial(ss), qs && Ms?.dispose()
       }
-      _setInternalMaterial(FF) {
-        this._setMaterial(FF), this.material && (this.material.fillMode = oF.c.LineListDrawMode, this.material.disableLighting = !0)
+      _setInternalMaterial(ss) {
+        this._setMaterial(ss), this.material && (this.material.fillMode = Fs.b.LineListDrawMode, this.material.disableLighting = !0)
       }
       get checkCollisions() {
         return !1
       }
-      set checkCollisions(FF) {}
-      _bind(FF, cF) {
+      set checkCollisions(ss) {}
+      _bind(ss, Ms) {
         if (!this._geometry) return this;
-        const IF = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(cF, IF) : this._geometry._bind(cF, IF, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+        const qs = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
+        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(Ms, qs) : this._geometry._bind(Ms, qs, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
           const {
-            r: FF,
-            g: cF,
-            b: IF
+            r: ss,
+            g: Ms,
+            b: qs
           } = this.color;
-          this._color4.set(FF, cF, IF, this.alpha), this.material.setColor4("color", this._color4)
+          this._color4.set(ss, Ms, qs, this.alpha), this.material.setColor4("color", this._color4)
         }
         return this
       }
-      _draw(FF, cF, IF) {
+      _draw(ss, Ms, qs) {
         if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const KF = this.vN().gY();
-        return this._unIndexed ? KF.drawArraysType(oF.c.LineListDrawMode, FF.verticesStart, FF.verticesCount, IF) : KF.drawElementsType(oF.c.LineListDrawMode, FF.indexStart, FF.indexCount, IF), this
+        const Ps = this.kN().hB();
+        return this._unIndexed ? Ps.drawArraysType(Fs.b.LineListDrawMode, ss.verticesStart, ss.verticesCount, qs) : Ps.drawElementsType(Fs.b.LineListDrawMode, ss.indexStart, ss.indexCount, qs), this
       }
-      dispose(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || cF) && this.material?.dispose(!1, !1, !0), super.dispose(FF)
+      dispose(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || Ms) && this.material?.dispose(!1, !1, !0), super.dispose(ss)
       }
-      clone(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          IF = arguments.length > 2 ? arguments[2] : void 0;
-        if (cF && void 0 === cF._addToSceneRootNodes) {
-          const IF = cF;
-          return IF.source = this, new kF(FF, this.vN(), IF.parent, IF.source, IF.doNotCloneChildren)
+      clone(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          qs = arguments.length > 2 ? arguments[2] : void 0;
+        if (Ms && void 0 === Ms._addToSceneRootNodes) {
+          const qs = Ms;
+          return qs.source = this, new ds(ss, this.kN(), qs.parent, qs.source, qs.doNotCloneChildren)
         }
-        return new kF(FF, this.vN(), cF, this, IF)
+        return new ds(ss, this.kN(), Ms, this, qs)
       }
-      createInstance(FF) {
-        const cF = new QF(FF, this);
-        if (this.cW) {
-          cF.cW = {};
-          for (const FF in this.cW) cF.cW[FF] = this.cW[FF]
+      createInstance(ss) {
+        const Ms = new os(ss, this);
+        if (this.Gw) {
+          Ms.Gw = {};
+          for (const ss in this.Gw) Ms.Gw[ss] = this.Gw[ss]
         }
-        return cF
+        return Ms
       }
-      serialize(FF) {
-        super.serialize(FF), FF.color = this.color.fuF(), FF.alpha = this.alpha
+      serialize(ss) {
+        super.serialize(ss), ss.color = this.color.mbs(), ss.alpha = this.alpha
       }
-      static Parse(FF, cF) {
-        const IF = new kF(FF.name, cF);
-        return IF.color = AF.d.FromArray(FF.color), IF.alpha = FF.alpha, IF
+      static Parse(ss, Ms) {
+        const qs = new ds(ss.name, Ms);
+        return qs.color = Ys.c.FromArray(ss.color), qs.alpha = ss.alpha, qs
       }
     }
-    kF.ForceGLSL = !1;
-    class QF extends bF.b {
-      constructor(FF, cF) {
-        super(FF, cF), this.intersectionThreshold = cF.intersectionThreshold
+    ds.ForceGLSL = !1;
+    class os extends vs.c {
+      constructor(ss, Ms) {
+        super(ss, Ms), this.intersectionThreshold = Ms.intersectionThreshold
       }
       getClassName() {
         return "InstancedLinesMesh"
       }
     }
-    let YF = !1;
+    let Bs = !1;
 
-    function zF() {
-      YF || (YF = !0, iF.b._LinesMeshParser = (FF, cF) => kF.Parse(FF, cF))
-    }(KF = kF.prototype).enableEdgesRendering ?? (KF.enableEdgesRendering = (0, GF.h)("LinesMesh", "enableEdgesRendering")), (sF = QF.prototype).enableEdgesRendering ?? (sF.enableEdgesRendering = (0, GF.h)("InstancedLinesMesh", "enableEdgesRendering"))
+    function Os() {
+      Bs || (Bs = !0, gs.b._LinesMeshParser = (ss, Ms) => ds.Parse(ss, Ms))
+    }(Ps = ds.prototype).enableEdgesRendering ?? (Ps.enableEdgesRendering = (0, Xs.k)("LinesMesh", "enableEdgesRendering")), (as = os.prototype).enableEdgesRendering ?? (as.enableEdgesRendering = (0, Xs.k)("InstancedLinesMesh", "enableEdgesRendering"))
   },
-  41713: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => AF
+  41785: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ys
     });
-    var KF = IF(41720);
-    const sF = (FF, cF, IF) => FF ? FF.getClassName && "Mesh" === FF.getClassName() ? null : !FF.getClassName || "SubMesh" !== FF.getClassName() && "PhysicsBody" !== FF.getClassName() ? FF.clone ? FF.clone() : Array.isArray(FF) ? FF.slice() : IF && "object" === typeof FF ? {
-      ...FF
-    } : null : FF.clone(cF) : null;
-    class AF {
-      static DeepCopy(FF, cF, IF, AF) {
-        let uF = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const iF = function(FF) {
-          const cF = [];
+    var Ps = qs(41789);
+    const as = (ss, Ms, qs) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : qs && "object" === typeof ss ? {
+      ...ss
+    } : null : ss.clone(Ms) : null;
+    class Ys {
+      static DeepCopy(ss, Ms, qs, Ys) {
+        let bs = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const gs = function(ss) {
+          const Ms = [];
           do {
-            const IF = Object.getOwnPropertyNames(FF);
-            for (const FF of IF) - 1 === cF.indexOf(FF) && cF.push(FF)
-          } while (FF = Object.getPrototypeOf(FF));
-          return cF
-        }(FF);
-        for (const oF of iF) {
-          if ("_" === oF[0] && (!AF || -1 === AF.indexOf(oF))) continue;
-          if (oF.endsWith("Observable")) continue;
-          if (IF && -1 !== IF.indexOf(oF)) continue;
-          const iF = FF[oF],
-            rF = typeof iF;
-          if ("function" !== rF) try {
-            if ("object" === rF)
-              if (iF instanceof Uint8Array) cF[oF] = Uint8Array.from(iF);
-              else if (iF instanceof Array) {
-              if (cF[oF] = [], iF.length > 0)
-                if ("object" == typeof iF[0])
-                  for (let FF = 0; FF < iF.length; FF++) {
-                    const IF = sF(iF[FF], cF, uF); - 1 === cF[oF].indexOf(IF) && cF[oF].push(IF)
-                  } else cF[oF] = iF.slice(0)
-            } else cF[oF] = sF(iF, cF, uF);
-            else cF[oF] = iF
-          } catch (bF) {
-            KF.e.Warn(bF.message)
+            const qs = Object.getOwnPropertyNames(ss);
+            for (const ss of qs) - 1 === Ms.indexOf(ss) && Ms.push(ss)
+          } while (ss = Object.getPrototypeOf(ss));
+          return Ms
+        }(ss);
+        for (const Fs of gs) {
+          if ("_" === Fs[0] && (!Ys || -1 === Ys.indexOf(Fs))) continue;
+          if (Fs.endsWith("Observable")) continue;
+          if (qs && -1 !== qs.indexOf(Fs)) continue;
+          const gs = ss[Fs],
+            zs = typeof gs;
+          if ("function" !== zs) try {
+            if ("object" === zs)
+              if (gs instanceof Uint8Array) Ms[Fs] = Uint8Array.from(gs);
+              else if (gs instanceof Array) {
+              if (Ms[Fs] = [], gs.length > 0)
+                if ("object" == typeof gs[0])
+                  for (let ss = 0; ss < gs.length; ss++) {
+                    const qs = as(gs[ss], Ms, bs); - 1 === Ms[Fs].indexOf(qs) && Ms[Fs].push(qs)
+                  } else Ms[Fs] = gs.slice(0)
+            } else Ms[Fs] = as(gs, Ms, bs);
+            else Ms[Fs] = gs
+          } catch (vs) {
+            Ps.e.Warn(vs.message)
           }
         }
       }
     }
   },
-  40896: (FF, cF, IF) => {
-    function KF() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (FF => {
-        const cF = 16 * Math.random() | 0;
-        return ("x" === FF ? cF : 3 & cF | 8).toString(16)
+  40945: (ss, Ms, qs) => {
+    function Ps() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ss => {
+        const Ms = 16 * Math.random() | 0;
+        return ("x" === ss ? Ms : 3 & Ms | 8).toString(16)
       }))
     }
-    IF.d(cF, {
-      c: () => KF
+    qs.d(Ms, {
+      b: () => Ps
     })
   },
-  41720: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => KF
+  41789: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Ps
     });
-    class KF {
-      static _CheckLimit(FF, cF) {
-        let IF = KF._LogLimitOutputs[FF];
-        return IF ? IF.current++ : (IF = {
-          limit: cF,
+    class Ps {
+      static _CheckLimit(ss, Ms) {
+        let qs = Ps._LogLimitOutputs[ss];
+        return qs ? qs.current++ : (qs = {
+          limit: Ms,
           current: 1
-        }, KF._LogLimitOutputs[FF] = IF), IF.current <= IF.limit
+        }, Ps._LogLimitOutputs[ss] = qs), qs.current <= qs.limit
       }
-      static _GenerateLimitMessage(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const IF = KF._LogLimitOutputs[FF];
-        if (!IF || !KF.MessageLimitReached) return;
-        const sF = this._Levels[cF];
-        IF.current === IF.limit && KF[sF.name](KF.MessageLimitReached.replace(/%LIMIT%/g, "" + IF.limit).replace(/%TYPE%/g, sF.name ?? ""))
+      static _GenerateLimitMessage(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const qs = Ps._LogLimitOutputs[ss];
+        if (!qs || !Ps.MessageLimitReached) return;
+        const as = this._Levels[Ms];
+        qs.current === qs.limit && Ps[as.name](Ps.MessageLimitReached.replace(/%LIMIT%/g, "" + qs.limit).replace(/%TYPE%/g, as.name ?? ""))
       }
-      static _AddLogEntry(FF) {
-        KF._LogCache = FF + KF._LogCache, KF.OnNewCacheEntry && KF.OnNewCacheEntry(FF)
+      static _AddLogEntry(ss) {
+        Ps._LogCache = ss + Ps._LogCache, Ps.OnNewCacheEntry && Ps.OnNewCacheEntry(ss)
       }
-      static _FormatMessage(FF) {
-        const cF = FF => FF < 10 ? "0" + FF : "" + FF,
-          IF = new Date;
-        return "[" + cF(IF.getHours()) + ":" + cF(IF.getMinutes()) + ":" + cF(IF.getSeconds()) + "]: " + FF
+      static _FormatMessage(ss) {
+        const Ms = ss => ss < 10 ? "0" + ss : "" + ss,
+          qs = new Date;
+        return "[" + Ms(qs.getHours()) + ":" + Ms(qs.getMinutes()) + ":" + Ms(qs.getSeconds()) + "]: " + ss
       }
-      static _LogDisabled(FF, cF) {}
+      static _LogDisabled(ss, Ms) {}
       static _LogEnabled() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          cF = arguments.length > 1 ? arguments[1] : void 0,
-          IF = arguments.length > 2 ? arguments[2] : void 0;
-        const sF = Array.isArray(cF) ? cF[0] : cF;
-        if (void 0 !== IF && !KF._CheckLimit(sF, IF)) return;
-        const AF = KF._FormatMessage(sF),
-          uF = this._Levels[FF],
-          iF = Array.isArray(cF) ? cF.slice(1) : [];
-        uF.logFunc && uF.logFunc("BJS - " + AF, ...iF);
-        const bF = `<div style='color:${uF.color}'>${AF}</div><br>`;
-        KF._AddLogEntry(bF), KF._GenerateLimitMessage(sF, FF)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Ms = arguments.length > 1 ? arguments[1] : void 0,
+          qs = arguments.length > 2 ? arguments[2] : void 0;
+        const as = Array.isArray(Ms) ? Ms[0] : Ms;
+        if (void 0 !== qs && !Ps._CheckLimit(as, qs)) return;
+        const Ys = Ps._FormatMessage(as),
+          bs = this._Levels[ss],
+          gs = Array.isArray(Ms) ? Ms.slice(1) : [];
+        bs.logFunc && bs.logFunc("BJS - " + Ys, ...gs);
+        const vs = `<div style='color:${bs.color}'>${Ys}</div><br>`;
+        Ps._AddLogEntry(vs), Ps._GenerateLimitMessage(as, ss)
       }
       static get LogCache() {
-        return KF._LogCache
+        return Ps._LogCache
       }
       static ClearLogCache() {
-        KF._LogCache = "", KF._LogLimitOutputs = {}, KF.errorsCount = 0
+        Ps._LogCache = "", Ps._LogLimitOutputs = {}, Ps.errorsCount = 0
       }
-      static set LogLevels(FF) {
-        KF.Log = KF._LogDisabled, KF.Warn = KF._LogDisabled, KF.Error = KF._LogDisabled;
-        const cF = [KF.MessageLogLevel, KF.WarningLogLevel, KF.ErrorLogLevel];
-        for (const IF of cF)
-          if ((FF & IF) === IF) {
-            const FF = this._Levels[IF];
-            KF[FF.name] = KF._LogEnabled.bind(KF, IF)
+      static set LogLevels(ss) {
+        Ps.Log = Ps._LogDisabled, Ps.Warn = Ps._LogDisabled, Ps.Error = Ps._LogDisabled;
+        const Ms = [Ps.MessageLogLevel, Ps.WarningLogLevel, Ps.ErrorLogLevel];
+        for (const qs of Ms)
+          if ((ss & qs) === qs) {
+            const ss = this._Levels[qs];
+            Ps[ss.name] = Ps._LogEnabled.bind(Ps, qs)
           }
       }
     }
-    KF.NoneLogLevel = 0, KF.MessageLogLevel = 1, KF.WarningLogLevel = 2, KF.ErrorLogLevel = 4, KF.AllLogLevel = 7, KF.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", KF._LogCache = "", KF._LogLimitOutputs = {}, KF._Levels = [{}, {
+    Ps.NoneLogLevel = 0, Ps.MessageLogLevel = 1, Ps.WarningLogLevel = 2, Ps.ErrorLogLevel = 4, Ps.AllLogLevel = 7, Ps.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Ps._LogCache = "", Ps._LogLimitOutputs = {}, Ps._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -828,15 +828,15 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], KF.errorsCount = 0, KF.Log = KF._LogEnabled.bind(KF, KF.MessageLogLevel), KF.Warn = KF._LogEnabled.bind(KF, KF.WarningLogLevel), KF.Error = KF._LogEnabled.bind(KF, KF.ErrorLogLevel)
+    }], Ps.errorsCount = 0, Ps.Log = Ps._LogEnabled.bind(Ps, Ps.MessageLogLevel), Ps.Warn = Ps._LogEnabled.bind(Ps, Ps.WarningLogLevel), Ps.Error = Ps._LogEnabled.bind(Ps, Ps.ErrorLogLevel)
   },
-  43543: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => KF.g
+  43624: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Ps.g
     });
-    var KF = IF(43549);
-    (0, KF.c)()
+    var Ps = qs(43633);
+    (0, Ps.c)()
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

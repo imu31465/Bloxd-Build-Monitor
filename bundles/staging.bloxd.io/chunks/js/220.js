@@ -1,146 +1,146 @@
 export const id = 220;
 export const ids = [220, 221];
 export const modules = {
-  11247: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      openRankBenefitPopup: () => HF
+  11245: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      openRankBenefitPopup: () => fs
     });
-    var KF = IF(1294),
-      sF = IF.n(KF),
-      AF = IF(83),
-      uF = IF(3633),
-      iF = IF(4763),
-      bF = IF(709),
-      oF = IF(1829),
-      rF = IF(1745),
-      GF = IF(2387),
-      kF = IF(4826),
-      QF = IF(1496),
-      YF = IF(1393),
-      zF = IF(1590),
-      BF = IF(4029),
-      JF = IF(1598),
-      SF = IF(4718),
-      VF = IF(3722),
-      tF = IF(1714),
-      RF = IF(1316),
-      pF = IF(11253),
-      fF = IF(2381),
-      MF = IF(2460),
-      eF = IF(3365),
-      DF = IF(4849),
-      LF = IF(4860),
-      CF = IF(11273),
-      xF = IF(2331),
-      aF = IF(4227);
-    let qF = null;
-    var PF = IF(1490);
-    let TF = null;
-    const dF = 4,
-      XF = "rankBenefitBuy";
-    let yF = !1;
+    var Ps = qs(1345),
+      as = qs.n(Ps),
+      Ys = qs(60),
+      bs = qs(3693),
+      gs = qs(4781),
+      vs = qs(740),
+      Fs = qs(1909),
+      zs = qs(1814),
+      Xs = qs(2461),
+      ds = qs(4853),
+      os = qs(1567),
+      Bs = qs(1467),
+      Os = qs(1666),
+      is = qs(4068),
+      Ds = qs(1673),
+      ts = qs(4724),
+      Gs = qs(3769),
+      Zs = qs(1785),
+      Us = qs(1368),
+      Qs = qs(11248),
+      Ws = qs(2453),
+      Es = qs(2522),
+      cs = qs(3396),
+      Ss = qs(4882),
+      ps = qs(4891),
+      Hs = qs(11268),
+      Ks = qs(2402),
+      ns = qs(4251);
+    let Is = null;
+    var ks = qs(1552);
+    let xs = null;
+    const Ls = 4,
+      Ts = "rankBenefitBuy";
+    let ls = !1;
 
-    function lF(FF) {
-      var cF, IF;
+    function As(ss) {
+      var Ms, qs;
       let {
-        popup: KF,
-        closePopup: CF
-      } = FF;
+        popup: Ps,
+        closePopup: Hs
+      } = ss;
       const {
-        t: xF
-      } = (0, YF.F)(), {
-        userContext: aF
-      } = (0, RF.e)(), qF = (0, fF.e)(), TF = aF.getPlayerRanks().includes(bF.f.rank), lF = (0, AF.useRef)(TF), [HF, OF] = (0, AF.useState)(GF.subscriptionsSold), UF = qF && (0, GF.subscriptionsSold)() && HF, hF = null !== (cF = KF.noteKey) && void 0 !== cF ? cF : qF ? function(FF) {
-        return "homes" !== FF.benefit ? null : "rankBenefit:homeLockedTitle" === FF.titleKey ? "rankBenefit:homeLockedHint" : FF.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
-      }(KF) : null, mF = qF && (0, oF.e)(bF.f.id, Date.now()), nF = `rankBenefitPopup:${KF.benefit}`, ZF = qF ? UF || !mF ? "cancel" : "content" : "confirm";
-      return (0, AF.useEffect)((() => {
-        TF && !lF.current && CF(), lF.current = TF
-      }), [TF, CF]), (0, PF.jsxs)(JF.f, {
+        t: Ks
+      } = (0, Bs.H)(), {
+        userContext: ns
+      } = (0, Us.b)(), Is = (0, Ws.g)(), xs = ns.getPlayerRanks().includes(vs.e.rank), As = (0, Ys.useRef)(xs), [fs, Rs] = (0, Ys.useState)(Xs.subscriptionsSold), ys = Is && (0, Xs.subscriptionsSold)() && fs, Cs = null !== (Ms = Ps.noteKey) && void 0 !== Ms ? Ms : Is ? function(ss) {
+        return "homes" !== ss.benefit ? null : "rankBenefit:homeLockedTitle" === ss.titleKey ? "rankBenefit:homeLockedHint" : ss.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
+      }(Ps) : null, es = Is && (0, Fs.d)(vs.e.id, Date.now()), hs = `rankBenefitPopup:${Ps.benefit}`, Ns = Is ? ys || !es ? "cancel" : "content" : "confirm";
+      return (0, Ys.useEffect)((() => {
+        xs && !As.current && Hs(), As.current = xs
+      }), [xs, Hs]), (0, ks.jsxs)(Ds.i, {
         className: "RankBenefitPopup",
-        title: KF.titleKey,
-        subtitle: qF ? KF.textKey : null !== (IF = KF.textKeyNoPurchase) && void 0 !== IF ? IF : KF.textKey,
+        title: Ps.titleKey,
+        subtitle: Is ? Ps.textKey : null !== (qs = Ps.textKeyNoPurchase) && void 0 !== qs ? qs : Ps.textKey,
         textOpts: {
-          title: KF.params,
-          subtitle: KF.params
+          title: Ps.params,
+          subtitle: Ps.params
         },
-        confirm: qF ? void 0 : {
+        confirm: Is ? void 0 : {
           text: "general:ok",
-          onClick: CF
+          onClick: Hs
         },
-        padStartsOn: ZF,
-        cancel: qF ? {
+        padStartsOn: Ns,
+        cancel: Is ? {
           text: "rankBenefit:notNow",
-          onClick: CF
+          onClick: Hs
         } : void 0,
-        footer: qF && (0, PF.jsx)("button", {
+        footer: Is && (0, ks.jsx)("button", {
           type: "button",
           className: "RankBenefitPopupAllBenefits",
           onClick: () => {
-            CF(), (0, eF.q)(KF.benefit, "rankBenefitPopup")
+            Hs(), (0, cs.p)(Ps.benefit, "rankBenefitPopup")
           },
-          children: xF("rankBenefit:seeAllBenefits")
+          children: Ks("rankBenefit:seeAllBenefits")
         }),
-        children: [(0, PF.jsx)(MF.e, {
+        children: [(0, ks.jsx)(Es.b, {
           className: "RankBenefitPopupLogo"
-        }), KF.details && (0, PF.jsx)("ul", {
-          className: sF()("RankBenefitPopupDetails", {
-            RankBenefitPopupDetailsColumns: KF.details.length > dF
+        }), Ps.details && (0, ks.jsx)("ul", {
+          className: as()("RankBenefitPopupDetails", {
+            RankBenefitPopupDetailsColumns: Ps.details.length > Ls
           }),
-          children: KF.details.map((FF => (0, PF.jsx)("li", {
-            children: FF
-          }, FF)))
-        }), hF && (0, PF.jsx)("p", {
+          children: Ps.details.map((ss => (0, ks.jsx)("li", {
+            children: ss
+          }, ss)))
+        }), Cs && (0, ks.jsx)("p", {
           className: "RankBenefitPopupNote",
-          children: xF(hF, KF.params)
-        }), qF && (0, PF.jsxs)("div", {
+          children: Ks(Cs, Ps.params)
+        }), Is && (0, ks.jsxs)("div", {
           className: "RankBenefitPopupSubscribe",
-          children: [(0, PF.jsx)(pF.c, {
-            onOfferedChange: OF,
-            labelKey: KF.lapsed ? "rankBenefit:resubscribe" : "payments:subscribeContinue",
+          children: [(0, ks.jsx)(Qs.d, {
+            onOfferedChange: Rs,
+            labelKey: Ps.lapsed ? "rankBenefit:resubscribe" : "payments:subscribeContinue",
             gold: !0,
-            source: nF
-          }), mF && (0, PF.jsx)("div", {
+            source: hs
+          }), es && (0, ks.jsx)("div", {
             className: "StoreCta RankBenefitPopupBuy",
-            children: (0, PF.jsxs)(tF.h, {
-              padDefaultFocus: "content" === ZF,
+            children: (0, ks.jsxs)(Zs.d, {
+              padDefaultFocus: "content" === Ns,
               touchPressOn: "pointerup",
               analyticsClick: {
                 id: "store.buy",
                 value: "superRank"
               },
               onClick: function() {
-                yF ? CF() : ((0, QF.s)(XF), CF(), async function(FF, cF) {
-                  yF = !0;
+                ls ? Hs() : ((0, os.x)(Ts), Hs(), async function(ss, Ms) {
+                  ls = !0;
                   try {
-                    const IF = uF.m.id,
-                      KF = await (0, SF.e)(IF, null, FF, cF);
-                    if (!KF) return;
-                    const sF = await BF.premiumCurrencyWalletStore.purchase(IF, null, KF, cF);
-                    if (null !== sF) return sF === iF.e.rankTierNotSold && (0, DF.e)(IF), void zF.NotificationProvider.showAlertPopup({
-                      title: sF,
+                    const qs = bs.j.id,
+                      Ps = await (0, ts.c)(qs, null, ss, Ms);
+                    if (!Ps) return;
+                    const as = await is.premiumCurrencyWalletStore.purchase(qs, null, Ps, Ms);
+                    if (null !== as) return as === gs.c.rankTierNotSold && (0, Ss.e)(qs), void Os.NotificationProvider.showAlertPopup({
+                      title: as,
                       confirmText: "general:ok",
                       unlockPointerKey: "rankBenefitBuyFailed"
                     });
-                    (0, rF.reportAnalyticsClick)({
+                    (0, zs.reportAnalyticsClick)({
                       id: "store.purchase_done",
                       value: "self:superRank"
-                    }), (0, LF.c)(IF)
+                    }), (0, ps.c)(qs)
                   } finally {
-                    yF = !1, (0, QF.r)(XF)
+                    ls = !1, (0, os.u)(Ts)
                   }
-                }(((FF, cF) => {
-                  (0, eF.q)(KF.benefit, "rankBenefitPopup"), (0, kF.h)(FF, cF)
-                }), nF))
+                }(((ss, Ms) => {
+                  (0, cs.p)(Ps.benefit, "rankBenefitPopup"), (0, ds.c)(ss, Ms)
+                }), hs))
               },
-              children: [(0, PF.jsx)("span", {
+              children: [(0, ks.jsx)("span", {
                 className: "StoreCtaLabel",
-                children: xF("store:buyDays", {
-                  days: uF.m.product.days
+                children: Ks("store:buyDays", {
+                  days: bs.j.product.days
                 })
-              }), (0, PF.jsxs)("span", {
+              }), (0, ks.jsxs)("span", {
                 className: "StoreCtaPrice",
-                children: ["\xb7", (0, PF.jsx)(VF.e, {
-                  amount: uF.m.price
+                children: ["\xb7", (0, ks.jsx)(Gs.e, {
+                  amount: bs.j.price
                 })]
               })]
             })
@@ -149,109 +149,109 @@ export const modules = {
       })
     }
 
-    function HF(FF) {
-      const cF = function(FF, cF, IF) {
-        return null !== cF || FF.onlyWhereSold && !IF() ? void 0 !== FF.limitLine && cF !== FF.benefit ? {
+    function fs(ss) {
+      const Ms = function(ss, Ms, qs) {
+        return null !== Ms || ss.onlyWhereSold && !qs() ? void 0 !== ss.limitLine && Ms !== ss.benefit ? {
           kind: "line",
-          line: FF.limitLine
+          line: ss.limitLine
         } : {
           kind: "drop"
         } : {
           kind: "open"
         }
-      }(FF, TF, fF.d);
-      if ("open" !== cF.kind) return void("line" === cF.kind && function(FF) {
-        var cF;
-        aF.e.addMessage({
-          content: [FF]
+      }(ss, xs, Ws.d);
+      if ("open" !== Ms.kind) return void("line" === Ms.kind && function(ss) {
+        var Ms;
+        ns.b.addMessage({
+          content: [ss]
         });
-        const IF = null !== (cF = xF.b.get("middleTextLower")) && void 0 !== cF ? cF : "";
-        let KF = IF;
-        null !== qF && (clearTimeout(qF.timer), IF === qF.line && (KF = qF.replaced)), xF.b.apply({
-          middleTextLower: FF
+        const qs = null !== (Ms = Ks.d.get("middleTextLower")) && void 0 !== Ms ? Ms : "";
+        let Ps = qs;
+        null !== Is && (clearTimeout(Is.timer), qs === Is.line && (Ps = Is.replaced)), Ks.d.apply({
+          middleTextLower: ss
         });
-        const sF = setTimeout((() => {
-          qF = null, xF.b.get("middleTextLower") === FF && xF.b.apply({
-            middleTextLower: KF
+        const as = setTimeout((() => {
+          Is = null, Ks.d.get("middleTextLower") === ss && Ks.d.apply({
+            middleTextLower: Ps
           })
-        }), CF.i);
-        qF = {
-          line: FF,
-          replaced: KF,
-          timer: sF
+        }), Hs.h);
+        Is = {
+          line: ss,
+          replaced: Ps,
+          timer: as
         }
-      }(cF.line));
-      TF = FF.benefit, (0, rF.reportAnalyticsClick)({
+      }(Ms.line));
+      xs = ss.benefit, (0, zs.reportAnalyticsClick)({
         id: "rank_benefit.shown",
-        value: FF.benefit
+        value: ss.benefit
       });
-      zF.NotificationProvider.showCustomPopup({
-        body: cF => (0, PF.jsx)(lF, {
-          popup: FF,
-          closePopup: cF
+      Os.NotificationProvider.showCustomPopup({
+        body: Ms => (0, ks.jsx)(As, {
+          popup: ss,
+          closePopup: Ms
         }),
         unlockPointerKey: "rankBenefitPopup"
       }).getResult().finally((() => {
-        TF = null
+        xs = null
       }))
     }
   },
-  11273: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => bF,
-      i: () => uF,
-      j: () => KF
+  11268: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => vs,
+      h: () => bs,
+      i: () => Ps
     });
-    const KF = "Plugin|RankBenefits|Popup",
-      sF = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      AF = 32,
-      uF = 4e3,
-      iF = 200;
+    const Ps = "Plugin|RankBenefits|Popup",
+      as = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      Ys = 32,
+      bs = 4e3,
+      gs = 200;
 
-    function bF(FF) {
-      if ("object" !== typeof FF || null === FF) return null;
+    function vs(ss) {
+      if ("object" !== typeof ss || null === ss) return null;
       const {
-        benefit: cF,
-        titleKey: IF,
-        textKey: KF,
-        params: uF,
-        lapsed: bF,
-        textKeyNoPurchase: oF,
-        details: rF,
-        noteKey: GF,
-        onlyWhereSold: kF,
-        limitLine: QF
-      } = FF;
-      if (YF = cF, !sF.includes(YF) || "string" !== typeof IF || "string" !== typeof KF || "boolean" !== typeof bF) return null;
-      var YF;
-      const zF = {};
-      if ("object" === typeof uF && null !== uF)
-        for (const [sF, AF] of Object.entries(uF)) "string" !== typeof AF && "number" !== typeof AF || (zF[sF] = AF);
-      const BF = Array.isArray(rF) ? rF.filter((FF => "string" === typeof FF)).slice(0, AF) : [];
+        benefit: Ms,
+        titleKey: qs,
+        textKey: Ps,
+        params: bs,
+        lapsed: vs,
+        textKeyNoPurchase: Fs,
+        details: zs,
+        noteKey: Xs,
+        onlyWhereSold: ds,
+        limitLine: os
+      } = ss;
+      if (Bs = Ms, !as.includes(Bs) || "string" !== typeof qs || "string" !== typeof Ps || "boolean" !== typeof vs) return null;
+      var Bs;
+      const Os = {};
+      if ("object" === typeof bs && null !== bs)
+        for (const [as, Ys] of Object.entries(bs)) "string" !== typeof Ys && "number" !== typeof Ys || (Os[as] = Ys);
+      const is = Array.isArray(zs) ? zs.filter((ss => "string" === typeof ss)).slice(0, Ys) : [];
       return {
-        benefit: cF,
-        titleKey: IF,
-        textKey: KF,
-        params: zF,
-        lapsed: bF,
-        ..."string" === typeof oF ? {
-          textKeyNoPurchase: oF
+        benefit: Ms,
+        titleKey: qs,
+        textKey: Ps,
+        params: Os,
+        lapsed: vs,
+        ..."string" === typeof Fs ? {
+          textKeyNoPurchase: Fs
         } : {},
-        ...BF.length > 0 ? {
-          details: BF
+        ...is.length > 0 ? {
+          details: is
         } : {},
-        ..."string" === typeof GF ? {
-          noteKey: GF
+        ..."string" === typeof Xs ? {
+          noteKey: Xs
         } : {},
-        ...!0 === kF ? {
-          onlyWhereSold: kF
+        ...!0 === ds ? {
+          onlyWhereSold: ds
         } : {},
-        ..."string" === typeof QF && "" !== QF ? {
-          limitLine: QF.slice(0, iF)
+        ..."string" === typeof os && "" !== os ? {
+          limitLine: os.slice(0, gs)
         } : {}
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

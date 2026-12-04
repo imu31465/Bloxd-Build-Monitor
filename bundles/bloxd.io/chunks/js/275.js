@@ -1,142 +1,142 @@
 export const id = 275;
 export const ids = [275];
 export const modules = {
-  39213: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      default: () => MF
+  39111: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      default: () => Es
     });
-    var KF = IF(1294),
-      sF = IF.n(KF),
-      AF = IF(1786),
-      uF = IF(1292),
-      iF = IF(144),
-      bF = IF(1393),
-      oF = IF(1714),
-      rF = IF(1775),
-      GF = IF(5370),
-      kF = IF(1625),
-      QF = IF(5296),
-      YF = IF(4008),
-      zF = IF(1490);
-    const BF = 2;
+    var Ps = qs(1345),
+      as = qs.n(Ps),
+      Ys = qs(1867),
+      bs = qs(1339),
+      gs = qs(107),
+      vs = qs(1467),
+      Fs = qs(1785),
+      zs = qs(1855),
+      Xs = qs(5408),
+      ds = qs(1713),
+      os = qs(5344),
+      Bs = qs(4061),
+      Os = qs(1552);
+    const is = 2;
 
-    function JF(FF) {
-      return "firstPartyGame" === FF.type ? {
+    function Ds(ss) {
+      return "firstPartyGame" === ss.type ? {
         type: "game",
-        gameNameWithVariation: FF.gameNameWithVariation
+        gameNameWithVariation: ss.gameNameWithVariation
       } : {
         type: "preview",
-        preview: FF.preview
+        preview: ss.preview
       }
     }
 
-    function SF(FF) {
+    function ts(ss) {
       let {
-        game: cF,
-        disabled: IF,
-        showPlaceholder: KF
-      } = FF;
-      return null !== cF ? (0, zF.jsx)(QF.f, {
-        source: JF(cF),
+        game: Ms,
+        disabled: qs,
+        showPlaceholder: Ps
+      } = ss;
+      return null !== Ms ? (0, Os.jsx)(os.f, {
+        source: Ds(Ms),
         gameWidth: "100%",
         useLongRatio: !0,
-        disabled: IF,
+        disabled: qs,
         entrySource: "customGamePlace"
-      }) : KF ? (0, zF.jsx)(QF.e, {
+      }) : Ps ? (0, Os.jsx)(os.e, {
         gameWidth: "100%",
         useLongRatio: !0
       }) : null
     }
 
-    function VF(FF) {
-      var cF;
+    function Gs(ss) {
+      var Ms;
       let {
-        category: IF,
-        title: KF,
-        tintColour: sF,
-        layout: AF,
-        gameCount: uF,
-        games: iF,
-        landscape: bF = !1
-      } = FF;
+        category: qs,
+        title: Ps,
+        tintColour: as,
+        layout: Ys,
+        gameCount: bs,
+        games: gs,
+        landscape: vs = !1
+      } = ss;
       const {
-        followsLeader: oF
-      } = (0, YF.g)(), GF = null !== (cF = null === iF || void 0 === iF ? void 0 : iF.slice(0, uF)) && void 0 !== cF ? cF : [], QF = {
-        "--custom-game-place-tint": sF
-      }, JF = AF.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)", VF = AF.bigTiles ? 1 : BF;
-      return (0, zF.jsxs)("div", {
+        followsLeader: Fs
+      } = (0, Bs.i)(), Xs = null !== (Ms = null === gs || void 0 === gs ? void 0 : gs.slice(0, bs)) && void 0 !== Ms ? Ms : [], os = {
+        "--custom-game-place-tint": as
+      }, Ds = Ys.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)", Gs = Ys.bigTiles ? 1 : is;
+      return (0, Os.jsxs)("div", {
         className: "CustomGamePlacePanel AnimFadeIn",
-        style: QF,
-        children: [(0, zF.jsx)("h2", {
+        style: os,
+        children: [(0, Os.jsx)("h2", {
           className: "CustomGamePlacePanelHeading",
-          children: (0, zF.jsxs)(rF.LinkPreserveSearch, {
-            to: `/custom-games/${encodeURIComponent(IF)}`,
+          children: (0, Os.jsxs)(zs.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(qs)}`,
             className: "CustomGamePlacePanelTitle SmallTextBold",
-            children: [(0, zF.jsx)("span", {
-              children: KF
-            }), (0, zF.jsx)(kF.b, {
+            children: [(0, Os.jsx)("span", {
+              children: Ps
+            }), (0, Os.jsx)(ds.c, {
               name: "arrow-up"
             })]
           })
-        }), (0, zF.jsx)("div", {
+        }), (0, Os.jsx)("div", {
           className: "CustomGamePlacePanelGames",
           style: {
-            gridTemplateColumns: `repeat(${bF?AF.columnCount:VF}, ${bF?JF:"minmax(0, 1fr)"})`,
-            rowGap: bF && AF.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
+            gridTemplateColumns: `repeat(${vs?Ys.columnCount:Gs}, ${vs?Ds:"minmax(0, 1fr)"})`,
+            rowGap: vs && Ys.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
           },
           children: Array.from({
-            length: uF
-          }, ((FF, cF) => {
-            var IF;
-            return (0, zF.jsx)(SF, {
-              game: null !== (IF = GF[cF]) && void 0 !== IF ? IF : null,
-              disabled: oF,
-              showPlaceholder: !iF
-            }, cF)
+            length: bs
+          }, ((ss, Ms) => {
+            var qs;
+            return (0, Os.jsx)(ts, {
+              game: null !== (qs = Xs[Ms]) && void 0 !== qs ? qs : null,
+              disabled: Fs,
+              showPlaceholder: !gs
+            }, Ms)
           }))
         })]
       })
     }
-    const tF = {
-      parkourPlace: FF => (0, zF.jsxs)("div", {
+    const Zs = {
+      parkourPlace: ss => (0, Os.jsxs)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
-        children: [(0, zF.jsxs)("div", {
+        children: [(0, Os.jsxs)("div", {
           className: "CustomGamePlaceUpper",
-          children: [(0, zF.jsxs)("div", {
+          children: [(0, Os.jsxs)("div", {
             className: "CustomGamePlaceMain",
-            children: [(0, zF.jsxs)("div", {
+            children: [(0, Os.jsxs)("div", {
               className: "CustomGamePlaceRow",
-              children: [FF(0), FF(2)]
-            }), FF(1)]
-          }), FF(4)]
-        }), (0, zF.jsxs)("div", {
+              children: [ss(0), ss(2)]
+            }), ss(1)]
+          }), ss(4)]
+        }), (0, Os.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [FF(3), FF(5)]
+          children: [ss(3), ss(5)]
         })]
       }),
-      holidayPlace: FF => (0, zF.jsx)("div", {
+      holidayPlace: ss => (0, Os.jsx)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
-        children: (0, zF.jsxs)("div", {
+        children: (0, Os.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [FF(0), FF(1)]
+          children: [ss(0), ss(1)]
         })
       })
     };
 
-    function RF(FF) {
+    function Us(ss) {
       let {
-        place: cF,
-        categories: IF
-      } = FF;
-      return tF[cF]((FF => {
-        const cF = IF[FF];
-        return (0, zF.jsx)(VF, {
-          ...cF,
+        place: Ms,
+        categories: qs
+      } = ss;
+      return Zs[Ms]((ss => {
+        const Ms = qs[ss];
+        return (0, Os.jsx)(Gs, {
+          ...Ms,
           landscape: !0
-        }, cF.id)
+        }, Ms.id)
       }))
     }
-    const pF = {
+    const Qs = {
       parkourPlace: [{
         columnCount: 2
       }, {
@@ -157,64 +157,64 @@ export const modules = {
         columnCount: 5
       }]
     };
-    var fF = IF(1307);
+    var Ws = qs(1359);
 
-    function MF() {
-      var FF;
+    function Es() {
+      var ss;
       const {
-        t: cF
-      } = (0, bF.F)(), IF = (0, AF.E)(), KF = (0, fF.k)(), kF = (0, GF.c)({
+        t: Ms
+      } = (0, vs.H)(), qs = (0, Ys.G)(), Ps = (0, Ws.j)(), ds = (0, Xs.d)({
         refresh: !0
-      }), QF = IF.customGamePlace;
-      if (!(0, uF.l)(QF)) return (0, zF.jsx)(rF.NavigatePreserveSearch, {
+      }), os = qs.customGamePlace;
+      if (!(0, bs.k)(os)) return (0, Os.jsx)(zs.NavigatePreserveSearch, {
         to: "/"
       });
-      const YF = iF.d[QF],
-        BF = uF.d[QF],
-        JF = null !== (FF = null === kF || void 0 === kF ? void 0 : kF[QF]) && void 0 !== FF ? FF : null,
-        SF = pF[QF],
-        tF = BF.map(((FF, IF) => {
-          var KF;
+      const Bs = gs.c[os],
+        is = bs.b[os],
+        Ds = null !== (ss = null === ds || void 0 === ds ? void 0 : ds[os]) && void 0 !== ss ? ss : null,
+        ts = Qs[os],
+        Zs = is.map(((ss, qs) => {
+          var Ps;
           return {
-            id: FF.id,
-            category: FF.category,
-            title: cF(FF.displayTranslationKey),
-            tintColour: FF.tintColour,
-            layout: SF[IF],
-            gameCount: FF.maxGames,
-            games: null !== (KF = null === JF || void 0 === JF ? void 0 : JF[FF.id]) && void 0 !== KF ? KF : null
+            id: ss.id,
+            category: ss.category,
+            title: Ms(ss.displayTranslationKey),
+            tintColour: ss.tintColour,
+            layout: ts[qs],
+            gameCount: ss.maxGames,
+            games: null !== (Ps = null === Ds || void 0 === Ds ? void 0 : Ds[ss.id]) && void 0 !== Ps ? Ps : null
           }
         }));
-      return (0, zF.jsxs)("div", {
-        className: sF()("CustomGamePlaceContainer", "AnimFadeIn", {
-          HolidayPlace: "holidayPlace" === QF
+      return (0, Os.jsxs)("div", {
+        className: as()("CustomGamePlaceContainer", "AnimFadeIn", {
+          HolidayPlace: "holidayPlace" === os
         }),
-        children: [(0, zF.jsx)("div", {
+        children: [(0, Os.jsx)("div", {
           className: "BackgroundImage",
           style: {
-            backgroundImage: `url(/textures/games/${QF}/${YF.largePicture}.png)`
+            backgroundImage: `url(/textures/games/${os}/${Bs.largePicture}.png)`
           }
-        }), (0, zF.jsx)("h1", {
+        }), (0, Os.jsx)("h1", {
           className: "VisuallyHidden",
-          children: cF(YF.title)
-        }), (0, zF.jsx)("div", {
+          children: Ms(Bs.title)
+        }), (0, Os.jsx)("div", {
           className: "CustomGamePlaceHeaderContainer",
-          children: (0, zF.jsx)(oF.d, {
-            onClick: () => (0, rF.navigatePreserveSearch)("/"),
-            children: cF("homePage:backToGames")
+          children: (0, Os.jsx)(Fs.b, {
+            onClick: () => (0, zs.navigatePreserveSearch)("/"),
+            children: Ms("homePage:backToGames")
           })
-        }), !KF && (0, zF.jsx)(RF, {
-          place: QF,
-          categories: tF
-        }), KF && (0, zF.jsx)("div", {
-          className: sF()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
-          children: tF.map((FF => (0, zF.jsx)(VF, {
-            ...FF
-          }, FF.id)))
+        }), !Ps && (0, Os.jsx)(Us, {
+          place: os,
+          categories: Zs
+        }), Ps && (0, Os.jsx)("div", {
+          className: as()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: Zs.map((ss => (0, Os.jsx)(Gs, {
+            ...ss
+          }, ss.id)))
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

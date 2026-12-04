@@ -1,193 +1,193 @@
 export const id = 118;
 export const ids = [118];
 export const modules = {
-  53847: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      CLASSIC_MAX_PLAYERS: () => PF.c,
-      DOCS_AGENT_PART_CHARS: () => lc.b,
-      DOCS_LLMS_FULL_TXT_PATH: () => lc.d,
-      DOCS_LLMS_TXT_PATH: () => lc.g,
-      DOCS_LLMS_TXT_URL: () => lc.i,
-      ROOT_LLMS_TXT_PATH: () => lc.m,
-      allGamemodeSettings: () => KF.d,
-      arcadeModeStaticConfig: () => zF.b,
-      arenaStaticConfig: () => uc,
-      backroomsStaticConfig: () => Ac.d,
-      battleBoxStaticConfig: () => rc,
-      bedwarsStaticConfig: () => xF.d,
-      bloxdAggregatorConfig: () => iF.c,
-      bloxdPreprodAggregatorConfig: () => bF.e,
-      bloxdStagingAggregatorConfig: () => oF.c,
-      bridgeBattleStaticConfig: () => OF.d,
-      captureTheFlagStaticConfig: () => zc,
-      carDashStaticConfig: () => jF.b,
-      classicStaticConfig: () => PF.e,
-      clutchStaticConfig: () => EF.b,
-      conquerorStaticConfig: () => Yc,
-      containmentBreachStaticConfig: () => Ic.b,
-      cookingStaticConfig: () => mF.e,
-      coolMathGamesAggregatorConfig: () => rF.c,
-      coreDefendersStaticConfig: () => cc.b,
-      crazyGamesNinetyNineNightsBundle: () => GF.e,
-      ctfStaticConfig: () => Qc,
-      customGameSettings: () => KF.f,
-      customGamesListingHeading: () => Xc.d,
-      customGamesListingPath: () => Xc.g,
-      defusalStaticConfig: () => kc,
-      docsPageHtmlPath: () => lc.p,
-      docsPageMarkdownPath: () => lc.r,
-      docsPagePartPath: () => lc.t,
-      docsPageTitles: () => Lc.e,
-      docsSitePageMarkdownPath: () => lc.x,
-      dodgeBowStaticConfig: () => oc,
-      doodleStaticConfig: () => LF.d,
-      dressUpStaticConfig: () => gF.b,
-      eatToGrowStaticConfig: () => sc.c,
-      escapeHtml: () => Lc.g,
-      eviltowerStaticConfig: () => SF.e,
-      exampleStaticConfig: () => BF.e,
-      extractionStaticConfig: () => nF.c,
-      firstPartyStudioGames: () => AF.e,
-      fishingStaticConfig: () => YF.d,
-      gameImageVariantHeights: () => ec.e,
-      gameImageVariantsEncoding: () => Mc.e,
-      getAllAggregatorGameNames: () => uF.d,
-      getConfiguredGameImagePaths: () => Dc.b,
-      getCustomGameFromPath: () => Lc.k,
-      getCustomGameListingPage: () => Xc.h,
-      getCustomGamePagePath: () => Lc.n,
-      getCustomGamePageRedirectPath: () => Lc.p,
-      getCustomGameSchematicIdFromPath: () => Lc.t,
-      getCustomGameThumbnailCandidates: () => Rc.c,
-      getCustomGameThumbnailUrls: () => Rc.f,
-      getCustomGameUrlIdFromPath: () => Lc.x,
-      getFirstPartyStudioGameName: () => AF.i,
-      getGameCanonicalUrl: () => Lc.z,
-      getGameImageBlurhash: () => pc.c,
-      getGameImagePath: () => Dc.d,
-      getGameImageVariantPath: () => ec.l,
-      getGameImageVariantSource: () => fc.e,
-      getGameImageVariants: () => fc.f,
-      getGamePage: () => Lc.F,
-      getGamePageContentHeadings: () => Cc.f,
-      getGamePagePath: () => Lc.D,
-      getGamePageRedirectPath: () => Lc.E,
-      getGameSeoMetadata: () => Lc.H,
-      getGameTileImagePaths: () => fc.j,
-      getIndexedCustomGameListingPaths: () => Xc.l,
-      getIndexedGamePages: () => Lc.J,
-      getJsonLdScriptText: () => Lc.N,
-      getPathGamePageContentGame: () => Lc.O,
-      getPathSeoMetadata: () => Lc.P,
-      getPlayableGame: () => sF.b,
-      getPlayerSeoMetadata: () => Lc.Q,
-      getSeoMetaTagAttributes: () => Lc.T,
-      getShaderPackPolicy: () => KF.h,
-      getShaderPackSeoMetadata: () => Lc.X,
-      getStaticGameConfig: () => KF.i,
-      getStaticPageSeoMetadata: () => Lc._,
-      getUndescribedPageSeoMetadata: () => Lc.cb,
-      goalRushStaticConfig: () => vF.d,
-      goldrushStaticConfig: () => ic,
-      greenvilleStaticConfig: () => CF.b,
-      heroesvbrainrotsStaticConfig: () => Fc.e,
-      hideseekStaticConfig: () => qF.b,
-      infectionStaticConfig: () => TF.b,
-      isGameIndexed: () => Lc.fb,
-      knockoutStaticConfig: () => wF.d,
-      lastStandStaticConfig: () => lF.d,
-      loadGamePageContent: () => Cc.g,
-      luckyBattlegroundsStaticConfig: () => DF.e,
-      luckyTowersStaticConfig: () => eF.e,
-      murderMysteryStaticConfig: () => aF.e,
-      naturalDisasterStaticConfig: () => XF.b,
-      ninetyNineNightsStaticConfig: () => yF.e,
-      normaliseFirstPartyGameNames: () => AF.l,
-      oneBlockStaticConfig: () => VF.b,
-      paintballStaticConfig: () => dF.c,
-      parkourStaticConfig: () => kF.b,
-      petSimulatorStaticConfig: () => Gc,
-      piratesStaticConfig: () => fF.c,
-      plotsStaticConfig: () => pF.b,
-      prisonStaticConfig: () => tc,
-      pvpCivStaticConfig: () => Kc.b,
-      racingStaticConfig: () => Vc,
-      rankedStaticConfig: () => UF.d,
-      readDocsPageMarkdownPath: () => lc.A,
-      renderGamePageContentHtml: () => dc,
-      renderSeoMetaTags: () => Lc.ib,
-      rocketParkourStaticConfig: () => HF.d,
-      rocketSpleefStaticConfig: () => MF.d,
-      seoSiteOrigin: () => yc.e,
-      shootingStaticConfig: () => QF.e,
-      simonSaysStaticConfig: () => NF.c,
-      skyIslandsStaticConfig: () => WF.d,
-      skyblockStaticConfig: () => tF.e,
-      skywarsStaticConfig: () => RF.e,
-      snowballFortsStaticConfig: () => ZF.b,
-      survivalRoyaleStaticConfig: () => Bc,
-      testGymStaticConfig: () => JF.d,
-      thePitStaticConfig: () => Sc,
-      tsunamiStaticConfig: () => hF.e,
-      uchStaticConfig: () => Jc,
-      wallsStaticConfig: () => bc
+  53989: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      CLASSIC_MAX_PLAYERS: () => ks.d,
+      DOCS_AGENT_PART_CHARS: () => fM.c,
+      DOCS_LLMS_FULL_TXT_PATH: () => fM.d,
+      DOCS_LLMS_TXT_PATH: () => fM.e,
+      DOCS_LLMS_TXT_URL: () => fM.g,
+      ROOT_LLMS_TXT_PATH: () => fM.i,
+      allGamemodeSettings: () => Ps.c,
+      arcadeModeStaticConfig: () => Os.d,
+      arenaStaticConfig: () => vM,
+      backroomsStaticConfig: () => gM.d,
+      battleBoxStaticConfig: () => dM,
+      bedwarsStaticConfig: () => Ks.b,
+      bloxdAggregatorConfig: () => gs.b,
+      bloxdPreprodAggregatorConfig: () => vs.b,
+      bloxdStagingAggregatorConfig: () => Fs.c,
+      bridgeBattleStaticConfig: () => Rs.d,
+      captureTheFlagStaticConfig: () => iM,
+      carDashStaticConfig: () => us.d,
+      classicStaticConfig: () => ks.h,
+      clutchStaticConfig: () => rs.c,
+      conquerorStaticConfig: () => JM,
+      containmentBreachStaticConfig: () => aM.e,
+      cookingStaticConfig: () => es.c,
+      coolMathGamesAggregatorConfig: () => zs.e,
+      coreDefendersStaticConfig: () => PM.c,
+      crazyGamesNinetyNineNightsBundle: () => Xs.d,
+      ctfStaticConfig: () => OM,
+      customGameSettings: () => Ps.e,
+      customGamesListingHeading: () => lM.e,
+      customGamesListingPath: () => lM.i,
+      defusalStaticConfig: () => BM,
+      docsPageHtmlPath: () => fM.k,
+      docsPageMarkdownPath: () => fM.l,
+      docsPagePartPath: () => fM.m,
+      docsPageTitles: () => HM.d,
+      docsSitePageMarkdownPath: () => fM.q,
+      dodgeBowStaticConfig: () => XM,
+      doodleStaticConfig: () => ps.b,
+      dressUpStaticConfig: () => ms.d,
+      eatToGrowStaticConfig: () => bM.d,
+      escapeHtml: () => HM.e,
+      eviltowerStaticConfig: () => ts.c,
+      exampleStaticConfig: () => is.b,
+      extractionStaticConfig: () => hs.d,
+      firstPartyStudioGames: () => Ys.d,
+      fishingStaticConfig: () => Bs.c,
+      gameImageVariantHeights: () => SM.e,
+      gameImageVariantsEncoding: () => cM.d,
+      getAllAggregatorGameNames: () => bs.e,
+      getConfiguredGameImagePaths: () => pM.c,
+      getCustomGameFromPath: () => HM.f,
+      getCustomGameListingPage: () => lM.j,
+      getCustomGamePagePath: () => HM.h,
+      getCustomGamePageRedirectPath: () => HM.i,
+      getCustomGameSchematicIdFromPath: () => HM.m,
+      getCustomGameThumbnailCandidates: () => QM.e,
+      getCustomGameThumbnailUrls: () => QM.i,
+      getCustomGameUrlIdFromPath: () => HM.o,
+      getFirstPartyStudioGameName: () => Ys.g,
+      getGameCanonicalUrl: () => HM.r,
+      getGameImageBlurhash: () => WM.d,
+      getGameImagePath: () => pM.f,
+      getGameImageVariantPath: () => SM.n,
+      getGameImageVariantSource: () => EM.b,
+      getGameImageVariants: () => EM.c,
+      getGamePage: () => HM.y,
+      getGamePageContentHeadings: () => KM.d,
+      getGamePagePath: () => HM.u,
+      getGamePageRedirectPath: () => HM.x,
+      getGameSeoMetadata: () => HM.C,
+      getGameTileImagePaths: () => EM.e,
+      getIndexedCustomGameListingPaths: () => lM.m,
+      getIndexedGamePages: () => HM.G,
+      getJsonLdScriptText: () => HM.H,
+      getPathGamePageContentGame: () => HM.J,
+      getPathSeoMetadata: () => HM.K,
+      getPlayableGame: () => as.c,
+      getPlayerSeoMetadata: () => HM.N,
+      getSeoMetaTagAttributes: () => HM.Q,
+      getShaderPackPolicy: () => Ps.i,
+      getShaderPackSeoMetadata: () => HM.R,
+      getStaticGameConfig: () => Ps.m,
+      getStaticPageSeoMetadata: () => HM.V,
+      getUndescribedPageSeoMetadata: () => HM.W,
+      goalRushStaticConfig: () => MM.c,
+      goldrushStaticConfig: () => FM,
+      greenvilleStaticConfig: () => Hs.c,
+      heroesvbrainrotsStaticConfig: () => qM.d,
+      hideseekStaticConfig: () => Is.d,
+      infectionStaticConfig: () => xs.d,
+      isGameIndexed: () => HM._,
+      knockoutStaticConfig: () => ws.e,
+      lastStandStaticConfig: () => As.b,
+      loadGamePageContent: () => KM.e,
+      luckyBattlegroundsStaticConfig: () => Ss.c,
+      luckyTowersStaticConfig: () => cs.e,
+      murderMysteryStaticConfig: () => ns.e,
+      naturalDisasterStaticConfig: () => Ts.b,
+      ninetyNineNightsStaticConfig: () => ls.d,
+      normaliseFirstPartyGameNames: () => Ys.h,
+      oneBlockStaticConfig: () => Gs.e,
+      paintballStaticConfig: () => Ls.b,
+      parkourStaticConfig: () => ds.b,
+      petSimulatorStaticConfig: () => oM,
+      piratesStaticConfig: () => Ws.c,
+      plotsStaticConfig: () => Qs.c,
+      prisonStaticConfig: () => UM,
+      pvpCivStaticConfig: () => YM.e,
+      racingStaticConfig: () => ZM,
+      rankedStaticConfig: () => ys.d,
+      readDocsPageMarkdownPath: () => fM.s,
+      renderGamePageContentHtml: () => TM,
+      renderSeoMetaTags: () => HM.cb,
+      rocketParkourStaticConfig: () => fs.c,
+      rocketSpleefStaticConfig: () => Es.e,
+      seoSiteOrigin: () => AM.b,
+      shootingStaticConfig: () => os.e,
+      simonSaysStaticConfig: () => Vs.c,
+      skyIslandsStaticConfig: () => sM.b,
+      skyblockStaticConfig: () => Zs.c,
+      skywarsStaticConfig: () => Us.b,
+      snowballFortsStaticConfig: () => Ns.c,
+      survivalRoyaleStaticConfig: () => DM,
+      testGymStaticConfig: () => Ds.b,
+      thePitStaticConfig: () => GM,
+      tsunamiStaticConfig: () => Cs.d,
+      uchStaticConfig: () => tM,
+      wallsStaticConfig: () => zM
     });
-    var KF = IF(144),
-      sF = IF(39503),
-      AF = IF(1274),
-      uF = IF(1288),
-      iF = IF(1272),
-      bF = IF(1263),
-      oF = IF(1269),
-      rF = IF(1260),
-      GF = IF(1253),
-      kF = IF(153),
-      QF = IF(173),
-      YF = IF(155),
-      zF = IF(159),
-      BF = IF(162),
-      JF = IF(165),
-      SF = IF(175),
-      VF = IF(179),
-      tF = IF(188),
-      RF = IF(201),
-      pF = IF(206),
-      fF = IF(208),
-      MF = IF(213),
-      eF = IF(222),
-      DF = IF(228),
-      LF = IF(237),
-      CF = IF(245),
-      xF = IF(248),
-      aF = IF(255),
-      qF = IF(263),
-      PF = IF(267),
-      TF = IF(271),
-      dF = IF(275),
-      XF = IF(282),
-      yF = IF(285),
-      lF = IF(288),
-      HF = IF(292),
-      OF = IF(298),
-      UF = IF(302),
-      hF = IF(307),
-      mF = IF(311),
-      nF = IF(319),
-      ZF = IF(323),
-      jF = IF(332),
-      NF = IF(337),
-      wF = IF(340),
-      EF = IF(345),
-      gF = IF(348),
-      WF = IF(352),
-      vF = IF(359),
-      Fc = IF(366),
-      cc = IF(373),
-      Ic = IF(377),
-      Kc = IF(380),
-      sc = IF(384),
-      Ac = IF(393);
-    const uc = {
+    var Ps = qs(107),
+      as = qs(39457),
+      Ys = qs(1318),
+      bs = qs(1337),
+      gs = qs(1310),
+      vs = qs(1297),
+      Fs = qs(1303),
+      zs = qs(1292),
+      Xs = qs(1284),
+      ds = qs(117),
+      os = qs(139),
+      Bs = qs(121),
+      Os = qs(123),
+      is = qs(127),
+      Ds = qs(132),
+      ts = qs(141),
+      Gs = qs(146),
+      Zs = qs(155),
+      Us = qs(170),
+      Qs = qs(174),
+      Ws = qs(181),
+      Es = qs(188),
+      cs = qs(194),
+      Ss = qs(200),
+      ps = qs(207),
+      Hs = qs(214),
+      Ks = qs(222),
+      ns = qs(226),
+      Is = qs(235),
+      ks = qs(239),
+      xs = qs(242),
+      Ls = qs(244),
+      Ts = qs(252),
+      ls = qs(257),
+      As = qs(260),
+      fs = qs(262),
+      Rs = qs(271),
+      ys = qs(280),
+      Cs = qs(285),
+      es = qs(290),
+      hs = qs(293),
+      Ns = qs(300),
+      us = qs(305),
+      Vs = qs(313),
+      ws = qs(315),
+      rs = qs(320),
+      ms = qs(329),
+      sM = qs(333),
+      MM = qs(338),
+      qM = qs(346),
+      PM = qs(353),
+      aM = qs(361),
+      YM = qs(366),
+      bM = qs(375),
+      gM = qs(382);
+    const vM = {
         type: "Arena",
         title: "Battle Arena",
         description: "Fight for glory in a 2v2v2v2v2v2v2v2 arena!",
@@ -200,7 +200,7 @@ export const modules = {
         additionalMetaTags: [],
         gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
       },
-      ic = {
+      FM = {
         type: "Arena",
         title: "Goldrush",
         description: "Who is the best miner?\nMine gold and deposit it at your spawn, but beware of others killing you",
@@ -214,7 +214,7 @@ export const modules = {
         additionalMetaTags: [],
         gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
       },
-      bc = {
+      zM = {
         type: "Arena",
         title: "Walls",
         description: "Prepare with your team before the walls comes down and you need to fight to the death!",
@@ -225,7 +225,7 @@ export const modules = {
         additionalMetaTags: [],
         gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
       },
-      oc = {
+      XM = {
         type: "Arena",
         title: "Dodge Bow",
         description: "Runners use speed and cover to survive until the timer ends. Hunters use bows, trying to eliminate all runners before time runs out.",
@@ -244,7 +244,7 @@ export const modules = {
         },
         gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
       },
-      rc = {
+      dM = {
         type: "Arena",
         title: "BattleBox",
         description: "Battle other teams in rounds!",
@@ -264,7 +264,7 @@ export const modules = {
         additionalMetaTags: [],
         gameMonId: ""
       },
-      Gc = {
+      oM = {
         type: "Simulator",
         title: "game:petSim",
         description: "game:petSimDescription",
@@ -278,7 +278,7 @@ export const modules = {
         additionalMetaTags: [],
         gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
       },
-      kc = {
+      BM = {
         type: "Shooting",
         title: "Defusal",
         description: "Defuse or detonate the spike!",
@@ -289,7 +289,7 @@ export const modules = {
         additionalMetaTags: [],
         gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
       },
-      Qc = {
+      OM = {
         type: "Arena",
         title: "Capture the Flag",
         description: "Classic 'Capture the Flag' with kits.",
@@ -299,7 +299,7 @@ export const modules = {
         useRejoinLastLobbyButton: !1,
         additionalMetaTags: []
       },
-      Yc = {
+      JM = {
         type: "Arena",
         title: "Conqueror",
         description: "Make tactical choices to conquer your enemies!",
@@ -318,7 +318,7 @@ export const modules = {
         },
         gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
       },
-      zc = {
+      iM = {
         type: "Arena",
         title: "Capture the Flag",
         description: "Capture the flag to win! It's that simple!",
@@ -331,7 +331,7 @@ export const modules = {
         useRejoinLastLobbyButton: !1,
         additionalMetaTags: []
       },
-      Bc = {
+      DM = {
         type: "Survival",
         title: "Survival Royale",
         description: "Fortnite but way better ofc ;)",
@@ -342,7 +342,7 @@ export const modules = {
         additionalMetaTags: [],
         gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
       },
-      Jc = {
+      tM = {
         type: "Parkour",
         title: "Parkour Builder",
         description: "Race through a parkour map with a twist - each round, you get to add a new block to the course!",
@@ -359,7 +359,7 @@ export const modules = {
         additionalMetaTags: [],
         gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
       },
-      Sc = {
+      GM = {
         type: "Arena",
         title: "The Pit",
         description: "Jump in the pit, beat everyone else!",
@@ -370,7 +370,7 @@ export const modules = {
         additionalMetaTags: [],
         gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
       },
-      Vc = {
+      ZM = {
         type: "Racing",
         title: "Rush Racing",
         description: "Compete against other players in a fast-paced racing game!",
@@ -383,7 +383,7 @@ export const modules = {
         additionalMetaTags: [],
         gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
       },
-      tc = {
+      UM = {
         title: "Prison",
         type: "Roleplay",
         description: "Survive in maximum security prison!",
@@ -402,120 +402,120 @@ export const modules = {
         },
         gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
       };
-    var Rc = IF(1844),
-      pc = IF(1861),
-      fc = IF(5321),
-      Mc = IF(5330),
-      ec = IF(1853),
-      Dc = IF(4341),
-      Lc = IF(1807),
-      Cc = IF(1865);
+    var QM = qs(1921),
+      WM = qs(1937),
+      EM = qs(5360),
+      cM = qs(5369),
+      SM = qs(1930),
+      pM = qs(4369),
+      HM = qs(1888),
+      KM = qs(1951);
 
-    function xc(FF, cF, IF) {
-      return `<${FF}><h2>${(0,Lc.g)(cF)}</h2>${IF}</${FF}>`
+    function nM(ss, Ms, qs) {
+      return `<${ss}><h2>${(0,HM.e)(Ms)}</h2>${qs}</${ss}>`
     }
 
-    function ac(FF) {
-      return FF.map((FF => `<p>${(0,Lc.g)(FF)}</p>`)).join("")
+    function IM(ss) {
+      return ss.map((ss => `<p>${(0,HM.e)(ss)}</p>`)).join("")
     }
 
-    function qc(FF) {
-      return `<ul>${FF.map((FF=>`<li>${FF}</li>`)).join("")}</ul>`
+    function kM(ss) {
+      return `<ul>${ss.map((ss=>`<li>${ss}</li>`)).join("")}</ul>`
     }
 
-    function Pc(FF) {
-      return qc(FF.map(Lc.g))
+    function xM(ss) {
+      return kM(ss.map(HM.e))
     }
 
-    function Tc(FF, cF) {
-      return qc(FF.similarGames.map((FF => {
-        var IF, sF;
-        const AF = null !== (IF = null === (sF = Cc.b[FF]) || void 0 === sF ? void 0 : sF.name) && void 0 !== IF ? IF : cF(KF.d[FF].title);
-        return `<a href="${(0,Lc.g)((0,Lc.D)(FF))}">${(0,Lc.g)(AF)}</a>`
+    function LM(ss, Ms) {
+      return kM(ss.similarGames.map((ss => {
+        var qs, as;
+        const Ys = null !== (qs = null === (as = KM.b[ss]) || void 0 === as ? void 0 : as.name) && void 0 !== qs ? qs : Ms(Ps.c[ss].title);
+        return `<a href="${(0,HM.e)((0,HM.u)(ss))}">${(0,HM.e)(Ys)}</a>`
       })))
     }
-    async function dc(FF, cF) {
-      const IF = (0, Lc.F)(FF);
-      if (!IF) return null;
-      const KF = await (0, Cc.g)(IF),
-        sF = (0, Cc.f)(KF),
-        AF = KF.faq.map((FF => {
+    async function TM(ss, Ms) {
+      const qs = (0, HM.y)(ss);
+      if (!qs) return null;
+      const Ps = await (0, KM.e)(qs),
+        as = (0, KM.d)(Ps),
+        Ys = Ps.faq.map((ss => {
           let {
-            question: cF,
-            answer: IF
-          } = FF;
-          return `<h3>${(0,Lc.g)(cF)}</h3><p>${(0,Lc.g)(IF)}</p>`
+            question: Ms,
+            answer: qs
+          } = ss;
+          return `<h3>${(0,HM.e)(Ms)}</h3><p>${(0,HM.e)(qs)}</p>`
         })).join("");
-      return `<main style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"><article>${[`<header><h1>${(0,Lc.g)(KF.name)}</h1><p>${(0,Lc.g)(KF.description)}</p></header>`,xc("section",sF.whatIs,ac(KF.whatIs)),xc("section",sF.howToPlay,ac(KF.howToPlay)),xc("section",sF.features,Pc(KF.features)),xc("aside",sF.tips,Pc(KF.tips)),xc("section",sF.faq,AF),xc("nav",sF.similarGames,Tc(KF,cF))].join("")}</article></main>`
+      return `<main style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"><article>${[`<header><h1>${(0,HM.e)(Ps.name)}</h1><p>${(0,HM.e)(Ps.description)}</p></header>`,nM("section",as.whatIs,IM(Ps.whatIs)),nM("section",as.howToPlay,IM(Ps.howToPlay)),nM("section",as.features,xM(Ps.features)),nM("aside",as.tips,xM(Ps.tips)),nM("section",as.faq,Ys),nM("nav",as.similarGames,LM(Ps,Ms))].join("")}</article></main>`
     }
-    var Xc = IF(1863),
-      yc = IF(776),
-      lc = IF(6529)
+    var lM = qs(1944),
+      AM = qs(791),
+      fM = qs(6546)
   },
-  6529: (FF, cF, IF) => {
-    IF.d(cF, {
-      A: () => QF,
-      b: () => sF,
-      d: () => bF,
-      g: () => AF,
-      i: () => uF,
-      m: () => iF,
-      p: () => BF,
-      r: () => rF,
-      t: () => GF,
-      x: () => zF
+  6546: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => as,
+      d: () => vs,
+      e: () => Ys,
+      g: () => bs,
+      i: () => gs,
+      k: () => is,
+      l: () => zs,
+      m: () => Xs,
+      q: () => Os,
+      s: () => os
     });
-    var KF = IF(776);
-    const sF = 24e3,
-      AF = "/docs/llms.txt",
-      uF = `${KF.e}${AF}`,
-      iF = "/llms.txt",
-      bF = "/docs/llms-full.txt";
+    var Ps = qs(791);
+    const as = 24e3,
+      Ys = "/docs/llms.txt",
+      bs = `${Ps.b}${Ys}`,
+      gs = "/llms.txt",
+      vs = "/docs/llms-full.txt";
 
-    function oF(FF) {
-      return FF || "index"
+    function Fs(ss) {
+      return ss || "index"
     }
 
-    function rF(FF) {
-      return `/docs/${oF(FF)}.md`
+    function zs(ss) {
+      return `/docs/${Fs(ss)}.md`
     }
 
-    function GF(FF, cF) {
-      return `/docs/${oF(FF)}/${cF+1}.md`
+    function Xs(ss, Ms) {
+      return `/docs/${Fs(ss)}/${Ms+1}.md`
     }
-    const kF = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
+    const ds = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
 
-    function QF(FF) {
-      const cF = kF.exec(FF);
-      return null === cF ? null : {
-        name: cF[1],
-        part: void 0 === cF[2] ? null : Number(cF[2])
+    function os(ss) {
+      const Ms = ds.exec(ss);
+      return null === Ms ? null : {
+        name: Ms[1],
+        part: void 0 === Ms[2] ? null : Number(Ms[2])
       }
     }
-    const YF = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
+    const Bs = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
 
-    function zF(FF) {
-      const cF = YF.exec(FF);
-      if (null === cF) return null;
-      const [, IF = "", KF] = cF;
-      return void 0 === KF ? rF(IF) : GF(IF, Number(KF) - 1)
+    function Os(ss) {
+      const Ms = Bs.exec(ss);
+      if (null === Ms) return null;
+      const [, qs = "", Ps] = Ms;
+      return void 0 === Ps ? zs(qs) : Xs(qs, Number(Ps) - 1)
     }
 
-    function BF(FF) {
-      return `/docsHtml/${oF(FF)}.html`
+    function is(ss) {
+      return `/docsHtml/${Fs(ss)}.html`
     }
   },
-  39503: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => sF
+  39457: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => as
     });
-    var KF = IF(144);
+    var Ps = qs(107);
 
-    function sF(FF) {
-      var cF, IF;
-      return null !== (cF = null === (IF = (0, KF.i)(FF)) || void 0 === IF ? void 0 : IF.defaultListedVariation) && void 0 !== cF ? cF : FF
+    function as(ss) {
+      var Ms, qs;
+      return null !== (Ms = null === (qs = (0, Ps.m)(ss)) || void 0 === qs ? void 0 : qs.defaultListedVariation) && void 0 !== Ms ? Ms : ss
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

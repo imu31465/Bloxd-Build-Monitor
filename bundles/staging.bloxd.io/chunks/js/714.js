@@ -1,79 +1,79 @@
 export const id = 714;
 export const ids = [714];
 export const modules = {
-  67162: (FF, cF, IF) => {
-    IF.d(cF, {
-      createShadowTask: () => AF
+  67410: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      createShadowTask: () => Ys
     });
-    var KF = null;
+    var Ps = null;
 
-    function sF(FF) {
-      return KF?.get(FF)
+    function as(ss) {
+      return Ps?.get(ss)
     }
 
-    function AF(FF, cF) {
-      const IF = new Set;
+    function Ys(ss, Ms) {
+      const qs = new Set;
       0;
-      const KF = {
-        name: "ZG",
-        engine: FF,
-        bB: cF,
+      const Ps = {
+        name: "tX",
+        engine: ss,
+        mO: Ms,
         _passes: [],
         async _preload() {
-          const FF = [];
-          for (const IF of cF.lights) {
-            const cF = IF.shadowGenerator,
-              KF = cF ? sF(cF) : null;
-            cF?._preloadShadowTask && KF && FF.push(uF(cF, KF))
+          const ss = [];
+          for (const qs of Ms.lights) {
+            const Ms = qs.shadowGenerator,
+              Ps = Ms ? as(Ms) : null;
+            Ms?._preloadShadowTask && Ps && ss.push(bs(Ms, Ps))
           }
-          await Promise.all(FF)
+          await Promise.all(ss)
         },
         record() {
-          KF._passes.length = 0;
-          for (const KF of cF.lights) {
-            const AF = KF.shadowGenerator,
-              uF = AF ? sF(AF) : null;
-            if (AF?._ensureShadowTaskState && uF && !AF._preloadPending) {
-              IF.add(AF);
-              const KF = AF._ensureShadowTaskState(FF, cF, uF),
-                sF = cF._renderableVersion;
-              KF._task.record(), KF._recordedVersion = sF
+          Ps._passes.length = 0;
+          for (const Ps of Ms.lights) {
+            const Ys = Ps.shadowGenerator,
+              bs = Ys ? as(Ys) : null;
+            if (Ys?._ensureShadowTaskState && bs && !Ys._preloadPending) {
+              qs.add(Ys);
+              const Ps = Ys._ensureShadowTaskState(ss, Ms, bs),
+                as = Ms._renderableVersion;
+              Ps._task.record(), Ps._recordedVersion = as
             }
           }
         },
         execute() {
-          let KF = 0;
-          for (const AF of cF.lights) {
-            const uF = AF.shadowGenerator,
-              iF = uF ? sF(uF) : null;
-            if (uF?._ensureShadowTaskState && uF._renderShadowMap && iF && !uF._preloadPending) {
-              IF.add(uF);
-              const sF = uF._shadowTaskState ?? null,
-                AF = uF._ensureShadowTaskState(FF, cF, iF);
-              if (AF !== sF || AF._recordedVersion !== cF._renderableVersion) {
-                const FF = cF._renderableVersion;
-                AF._task.record(), AF._recordedVersion = FF
+          let Ps = 0;
+          for (const Ys of Ms.lights) {
+            const bs = Ys.shadowGenerator,
+              gs = bs ? as(bs) : null;
+            if (bs?._ensureShadowTaskState && bs._renderShadowMap && gs && !bs._preloadPending) {
+              qs.add(bs);
+              const as = bs._shadowTaskState ?? null,
+                Ys = bs._ensureShadowTaskState(ss, Ms, gs);
+              if (Ys !== as || Ys._recordedVersion !== Ms._renderableVersion) {
+                const ss = Ms._renderableVersion;
+                Ys._task.record(), Ys._recordedVersion = ss
               }
-              KF += uF._renderShadowMap(FF, AF)
+              Ps += bs._renderShadowMap(ss, Ys)
             }
           }
-          return KF
+          return Ps
         },
         dispose() {
-          KF._passes.length = 0;
-          for (const FF of IF) {
-            const cF = FF._shadowTaskState;
-            cF && (cF._task.dispose(), FF._shadowTaskState = void 0)
+          Ps._passes.length = 0;
+          for (const ss of qs) {
+            const Ms = ss._shadowTaskState;
+            Ms && (Ms._task.dispose(), ss._shadowTaskState = void 0)
           }
-          IF.clear()
+          qs.clear()
         }
       };
-      return KF
+      return Ps
     }
-    async function uF(FF, cF) {
-      FF._preloadPending = cF, await (FF._preloadShadowTask?.(cF)), FF._preloadPending === cF && (FF._preloadPending = void 0)
+    async function bs(ss, Ms) {
+      ss._preloadPending = Ms, await (ss._preloadShadowTask?.(Ms)), ss._preloadPending === Ms && (ss._preloadPending = void 0)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,29 +1,29 @@
 export const id = 713;
 export const ids = [713];
 export const modules = {
-  67156: (FF, cF, IF) => {
-    function KF(FF, cF) {
-      for (const IF of FF._frameGraph._tasks)
-        if (IF?._config && IF._colorAttachment && (IF._config.rt === cF.scRT || IF._config.rst === cF.scRT)) return IF
+  67405: (ss, Ms, qs) => {
+    function Ps(ss, Ms) {
+      for (const qs of ss._frameGraph._tasks)
+        if (qs?._config && qs._colorAttachment && (qs._config.rt === Ms.scRT || qs._config.rst === Ms.scRT)) return qs
     }
 
-    function sF(FF, cF) {
-      const IF = FF._renderingContexts[FF._renderingContexts.length - 1];
-      if (!IF?._frameGraph) return;
-      const sF = KF(cF, FF);
-      if (!sF) return;
-      if (1 === FF.msaaSamples) return void(sF._config.clr = !1);
-      const AF = sF.enabled;
-      sF._config.clr = !0, sF.enabled = !1, cF._beforeRender.unshift((() => {
-        const cF = KF(IF, FF),
-          uF = cF?._config.rst === FF.scRT && cF._config.rt._colorView;
-        sF.enabled = !!uF && AF, sF._config.clr = !uF, uF && (sF._colorAttachment.view = uF)
+    function as(ss, Ms) {
+      const qs = ss._renderingContexts[ss._renderingContexts.length - 1];
+      if (!qs?._frameGraph) return;
+      const as = Ps(Ms, ss);
+      if (!as) return;
+      if (1 === ss.msaaSamples) return void(as._config.clr = !1);
+      const Ys = as.enabled;
+      as._config.clr = !0, as.enabled = !1, Ms._beforeRender.unshift((() => {
+        const Ms = Ps(qs, ss),
+          bs = Ms?._config.rst === ss.scRT && Ms._config.rt._colorView;
+        as.enabled = !!bs && Ys, as._config.clr = !bs, bs && (as._colorAttachment.view = bs)
       }))
     }
-    IF.r(cF), IF.d(cF, {
-      configureSwapchainOverlayScene: () => sF
+    qs.r(Ms), qs.d(Ms, {
+      configureSwapchainOverlayScene: () => as
     })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

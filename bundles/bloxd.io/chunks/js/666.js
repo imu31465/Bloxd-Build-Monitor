@@ -1,176 +1,176 @@
 export const id = 666;
 export const ids = [666];
 export const modules = {
-  56682: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      _TGATextureLoader: () => iF
+  56782: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      _TGATextureLoader: () => gs
     });
-    var KF = IF(41720);
+    var Ps = qs(41789);
 
-    function sF(FF) {
-      let cF = 0;
+    function as(ss) {
+      let Ms = 0;
       return {
-        id_length: FF[cF++],
-        colormap_type: FF[cF++],
-        image_type: FF[cF++],
-        colormap_index: FF[cF++] | FF[cF++] << 8,
-        colormap_length: FF[cF++] | FF[cF++] << 8,
-        colormap_size: FF[cF++],
-        origin: [FF[cF++] | FF[cF++] << 8, FF[cF++] | FF[cF++] << 8],
-        width: FF[cF++] | FF[cF++] << 8,
-        height: FF[cF++] | FF[cF++] << 8,
-        pixel_size: FF[cF++],
-        flags: FF[17]
+        id_length: ss[Ms++],
+        colormap_type: ss[Ms++],
+        image_type: ss[Ms++],
+        colormap_index: ss[Ms++] | ss[Ms++] << 8,
+        colormap_length: ss[Ms++] | ss[Ms++] << 8,
+        colormap_size: ss[Ms++],
+        origin: [ss[Ms++] | ss[Ms++] << 8, ss[Ms++] | ss[Ms++] << 8],
+        width: ss[Ms++] | ss[Ms++] << 8,
+        height: ss[Ms++] | ss[Ms++] << 8,
+        pixel_size: ss[Ms++],
+        flags: ss[17]
       }
     }
 
-    function AF(FF, cF) {
-      if (cF.length < 19) return void KF.e.Error("Unable to load TGA file - Not enough data to contain header");
-      let IF = 18;
-      const AF = sF(cF);
-      if (AF.id_length + IF > cF.length) return void KF.e.Error("Unable to load TGA file - Not enough data");
-      IF += AF.id_length;
-      let iF, bF = !1,
-        oF = !1,
-        rF = !1;
-      switch (AF.image_type) {
+    function Ys(ss, Ms) {
+      if (Ms.length < 19) return void Ps.e.Error("Unable to load TGA file - Not enough data to contain header");
+      let qs = 18;
+      const Ys = as(Ms);
+      if (Ys.id_length + qs > Ms.length) return void Ps.e.Error("Unable to load TGA file - Not enough data");
+      qs += Ys.id_length;
+      let gs, vs = !1,
+        Fs = !1,
+        zs = !1;
+      switch (Ys.image_type) {
         case 9:
-          bF = !0;
+          vs = !0;
         case 1:
-          oF = !0;
+          Fs = !0;
           break;
         case 10:
-          bF = !0;
+          vs = !0;
         case 2:
           break;
         case 11:
-          bF = !0;
+          vs = !0;
         case 3:
-          rF = !0
+          zs = !0
       }
-      const GF = AF.pixel_size >> 3,
-        kF = AF.width * AF.height * GF;
-      let QF, YF, zF, BF, JF, SF, VF;
-      if (oF && (QF = cF.subarray(IF, IF += AF.colormap_length * (AF.colormap_size >> 3))), bF) {
-        let FF, KF, sF;
-        iF = new Uint8Array(kF);
-        let AF = 0;
-        const uF = new Uint8Array(GF);
-        for (; IF < kF && AF < kF;)
-          if (FF = cF[IF++], KF = 1 + (127 & FF), 128 & FF) {
-            for (sF = 0; sF < GF; ++sF) uF[sF] = cF[IF++];
-            for (sF = 0; sF < KF; ++sF) iF.set(uF, AF + sF * GF);
-            AF += GF * KF
+      const Xs = Ys.pixel_size >> 3,
+        ds = Ys.width * Ys.height * Xs;
+      let os, Bs, Os, is, Ds, ts, Gs;
+      if (Fs && (os = Ms.subarray(qs, qs += Ys.colormap_length * (Ys.colormap_size >> 3))), vs) {
+        let ss, Ps, as;
+        gs = new Uint8Array(ds);
+        let Ys = 0;
+        const bs = new Uint8Array(Xs);
+        for (; qs < ds && Ys < ds;)
+          if (ss = Ms[qs++], Ps = 1 + (127 & ss), 128 & ss) {
+            for (as = 0; as < Xs; ++as) bs[as] = Ms[qs++];
+            for (as = 0; as < Ps; ++as) gs.set(bs, Ys + as * Xs);
+            Ys += Xs * Ps
           } else {
-            for (KF *= GF, sF = 0; sF < KF; ++sF) iF[AF + sF] = cF[IF++];
-            AF += KF
+            for (Ps *= Xs, as = 0; as < Ps; ++as) gs[Ys + as] = Ms[qs++];
+            Ys += Ps
           }
-      } else iF = cF.subarray(IF, IF + (oF ? AF.width * AF.height : kF));
-      switch ((48 & AF.flags) >> 4) {
+      } else gs = Ms.subarray(qs, qs + (Fs ? Ys.width * Ys.height : ds));
+      switch ((48 & Ys.flags) >> 4) {
         default:
         case 2:
-          YF = 0, BF = 1, VF = AF.width, zF = 0, JF = 1, SF = AF.height;
+          Bs = 0, is = 1, Gs = Ys.width, Os = 0, Ds = 1, ts = Ys.height;
           break;
         case 0:
-          YF = 0, BF = 1, VF = AF.width, zF = AF.height - 1, JF = -1, SF = -1;
+          Bs = 0, is = 1, Gs = Ys.width, Os = Ys.height - 1, Ds = -1, ts = -1;
           break;
         case 3:
-          YF = AF.width - 1, BF = -1, VF = -1, zF = 0, JF = 1, SF = AF.height;
+          Bs = Ys.width - 1, is = -1, Gs = -1, Os = 0, Ds = 1, ts = Ys.height;
           break;
         case 1:
-          YF = AF.width - 1, BF = -1, VF = -1, zF = AF.height - 1, JF = -1, SF = -1
+          Bs = Ys.width - 1, is = -1, Gs = -1, Os = Ys.height - 1, Ds = -1, ts = -1
       }
-      const tF = "_getImageData" + (rF ? "Grey" : "") + AF.pixel_size + "bits",
-        RF = uF[tF](AF, QF, iF, zF, JF, SF, YF, BF, VF);
-      FF.gY()._uploadDataToTextureDirectly(FF, RF)
+      const Zs = "_getImageData" + (zs ? "Grey" : "") + Ys.pixel_size + "bits",
+        Us = bs[Zs](Ys, os, gs, Os, Ds, ts, Bs, is, Gs);
+      ss.hB()._uploadDataToTextureDirectly(ss, Us)
     }
-    const uF = {
-      GetTGAHeader: sF,
-      UploadContent: AF,
-      _getImageData8bits: function(FF, cF, IF, KF, sF, AF, uF, iF, bF) {
-        const oF = IF,
-          rF = cF,
-          GF = FF.width,
-          kF = FF.height;
-        let QF, YF, zF, BF = 0;
-        const JF = new Uint8Array(GF * kF * 4);
-        for (zF = KF; zF !== AF; zF += sF)
-          for (YF = uF; YF !== bF; YF += iF, BF++) QF = oF[BF], JF[4 * (YF + GF * zF) + 3] = 255, JF[4 * (YF + GF * zF) + 2] = rF[3 * QF + 0], JF[4 * (YF + GF * zF) + 1] = rF[3 * QF + 1], JF[4 * (YF + GF * zF) + 0] = rF[3 * QF + 2];
-        return JF
+    const bs = {
+      GetTGAHeader: as,
+      UploadContent: Ys,
+      _getImageData8bits: function(ss, Ms, qs, Ps, as, Ys, bs, gs, vs) {
+        const Fs = qs,
+          zs = Ms,
+          Xs = ss.width,
+          ds = ss.height;
+        let os, Bs, Os, is = 0;
+        const Ds = new Uint8Array(Xs * ds * 4);
+        for (Os = Ps; Os !== Ys; Os += as)
+          for (Bs = bs; Bs !== vs; Bs += gs, is++) os = Fs[is], Ds[4 * (Bs + Xs * Os) + 3] = 255, Ds[4 * (Bs + Xs * Os) + 2] = zs[3 * os + 0], Ds[4 * (Bs + Xs * Os) + 1] = zs[3 * os + 1], Ds[4 * (Bs + Xs * Os) + 0] = zs[3 * os + 2];
+        return Ds
       },
-      _getImageData16bits: function(FF, cF, IF, KF, sF, AF, uF, iF, bF) {
-        const oF = IF,
-          rF = FF.width,
-          GF = FF.height;
-        let kF, QF, YF, zF = 0;
-        const BF = new Uint8Array(rF * GF * 4);
-        for (YF = KF; YF !== AF; YF += sF)
-          for (QF = uF; QF !== bF; QF += iF, zF += 2) {
-            kF = oF[zF + 0] + (oF[zF + 1] << 8);
-            const FF = 255 * ((31744 & kF) >> 10) / 31 | 0,
-              cF = 255 * ((992 & kF) >> 5) / 31 | 0,
-              IF = 255 * (31 & kF) / 31 | 0;
-            BF[4 * (QF + rF * YF) + 0] = FF, BF[4 * (QF + rF * YF) + 1] = cF, BF[4 * (QF + rF * YF) + 2] = IF, BF[4 * (QF + rF * YF) + 3] = 32768 & kF ? 0 : 255
+      _getImageData16bits: function(ss, Ms, qs, Ps, as, Ys, bs, gs, vs) {
+        const Fs = qs,
+          zs = ss.width,
+          Xs = ss.height;
+        let ds, os, Bs, Os = 0;
+        const is = new Uint8Array(zs * Xs * 4);
+        for (Bs = Ps; Bs !== Ys; Bs += as)
+          for (os = bs; os !== vs; os += gs, Os += 2) {
+            ds = Fs[Os + 0] + (Fs[Os + 1] << 8);
+            const ss = 255 * ((31744 & ds) >> 10) / 31 | 0,
+              Ms = 255 * ((992 & ds) >> 5) / 31 | 0,
+              qs = 255 * (31 & ds) / 31 | 0;
+            is[4 * (os + zs * Bs) + 0] = ss, is[4 * (os + zs * Bs) + 1] = Ms, is[4 * (os + zs * Bs) + 2] = qs, is[4 * (os + zs * Bs) + 3] = 32768 & ds ? 0 : 255
           }
-        return BF
+        return is
       },
-      _getImageData24bits: function(FF, cF, IF, KF, sF, AF, uF, iF, bF) {
-        const oF = IF,
-          rF = FF.width,
-          GF = FF.height;
-        let kF, QF, YF = 0;
-        const zF = new Uint8Array(rF * GF * 4);
-        for (QF = KF; QF !== AF; QF += sF)
-          for (kF = uF; kF !== bF; kF += iF, YF += 3) zF[4 * (kF + rF * QF) + 3] = 255, zF[4 * (kF + rF * QF) + 2] = oF[YF + 0], zF[4 * (kF + rF * QF) + 1] = oF[YF + 1], zF[4 * (kF + rF * QF) + 0] = oF[YF + 2];
-        return zF
+      _getImageData24bits: function(ss, Ms, qs, Ps, as, Ys, bs, gs, vs) {
+        const Fs = qs,
+          zs = ss.width,
+          Xs = ss.height;
+        let ds, os, Bs = 0;
+        const Os = new Uint8Array(zs * Xs * 4);
+        for (os = Ps; os !== Ys; os += as)
+          for (ds = bs; ds !== vs; ds += gs, Bs += 3) Os[4 * (ds + zs * os) + 3] = 255, Os[4 * (ds + zs * os) + 2] = Fs[Bs + 0], Os[4 * (ds + zs * os) + 1] = Fs[Bs + 1], Os[4 * (ds + zs * os) + 0] = Fs[Bs + 2];
+        return Os
       },
-      _getImageData32bits: function(FF, cF, IF, KF, sF, AF, uF, iF, bF) {
-        const oF = IF,
-          rF = FF.width,
-          GF = FF.height;
-        let kF, QF, YF = 0;
-        const zF = new Uint8Array(rF * GF * 4);
-        for (QF = KF; QF !== AF; QF += sF)
-          for (kF = uF; kF !== bF; kF += iF, YF += 4) zF[4 * (kF + rF * QF) + 2] = oF[YF + 0], zF[4 * (kF + rF * QF) + 1] = oF[YF + 1], zF[4 * (kF + rF * QF) + 0] = oF[YF + 2], zF[4 * (kF + rF * QF) + 3] = oF[YF + 3];
-        return zF
+      _getImageData32bits: function(ss, Ms, qs, Ps, as, Ys, bs, gs, vs) {
+        const Fs = qs,
+          zs = ss.width,
+          Xs = ss.height;
+        let ds, os, Bs = 0;
+        const Os = new Uint8Array(zs * Xs * 4);
+        for (os = Ps; os !== Ys; os += as)
+          for (ds = bs; ds !== vs; ds += gs, Bs += 4) Os[4 * (ds + zs * os) + 2] = Fs[Bs + 0], Os[4 * (ds + zs * os) + 1] = Fs[Bs + 1], Os[4 * (ds + zs * os) + 0] = Fs[Bs + 2], Os[4 * (ds + zs * os) + 3] = Fs[Bs + 3];
+        return Os
       },
-      _getImageDataGrey8bits: function(FF, cF, IF, KF, sF, AF, uF, iF, bF) {
-        const oF = IF,
-          rF = FF.width,
-          GF = FF.height;
-        let kF, QF, YF, zF = 0;
-        const BF = new Uint8Array(rF * GF * 4);
-        for (YF = KF; YF !== AF; YF += sF)
-          for (QF = uF; QF !== bF; QF += iF, zF++) kF = oF[zF], BF[4 * (QF + rF * YF) + 0] = kF, BF[4 * (QF + rF * YF) + 1] = kF, BF[4 * (QF + rF * YF) + 2] = kF, BF[4 * (QF + rF * YF) + 3] = 255;
-        return BF
+      _getImageDataGrey8bits: function(ss, Ms, qs, Ps, as, Ys, bs, gs, vs) {
+        const Fs = qs,
+          zs = ss.width,
+          Xs = ss.height;
+        let ds, os, Bs, Os = 0;
+        const is = new Uint8Array(zs * Xs * 4);
+        for (Bs = Ps; Bs !== Ys; Bs += as)
+          for (os = bs; os !== vs; os += gs, Os++) ds = Fs[Os], is[4 * (os + zs * Bs) + 0] = ds, is[4 * (os + zs * Bs) + 1] = ds, is[4 * (os + zs * Bs) + 2] = ds, is[4 * (os + zs * Bs) + 3] = 255;
+        return is
       },
-      _getImageDataGrey16bits: function(FF, cF, IF, KF, sF, AF, uF, iF, bF) {
-        const oF = IF,
-          rF = FF.width,
-          GF = FF.height;
-        let kF, QF, YF = 0;
-        const zF = new Uint8Array(rF * GF * 4);
-        for (QF = KF; QF !== AF; QF += sF)
-          for (kF = uF; kF !== bF; kF += iF, YF += 2) zF[4 * (kF + rF * QF) + 0] = oF[YF + 0], zF[4 * (kF + rF * QF) + 1] = oF[YF + 0], zF[4 * (kF + rF * QF) + 2] = oF[YF + 0], zF[4 * (kF + rF * QF) + 3] = oF[YF + 1];
-        return zF
+      _getImageDataGrey16bits: function(ss, Ms, qs, Ps, as, Ys, bs, gs, vs) {
+        const Fs = qs,
+          zs = ss.width,
+          Xs = ss.height;
+        let ds, os, Bs = 0;
+        const Os = new Uint8Array(zs * Xs * 4);
+        for (os = Ps; os !== Ys; os += as)
+          for (ds = bs; ds !== vs; ds += gs, Bs += 2) Os[4 * (ds + zs * os) + 0] = Fs[Bs + 0], Os[4 * (ds + zs * os) + 1] = Fs[Bs + 0], Os[4 * (ds + zs * os) + 2] = Fs[Bs + 0], Os[4 * (ds + zs * os) + 3] = Fs[Bs + 1];
+        return Os
       }
     };
-    class iF {
+    class gs {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".env not supported in Cube."
       }
-      loadData(FF, cF, IF) {
-        const KF = new Uint8Array(FF.buffer, FF.byteOffset, FF.byteLength),
-          uF = sF(KF);
-        IF(uF.width, uF.height, cF.generateMipMaps, !1, (() => {
-          AF(cF, KF)
+      loadData(ss, Ms, qs) {
+        const Ps = new Uint8Array(ss.buffer, ss.byteOffset, ss.byteLength),
+          bs = as(Ps);
+        qs(bs.width, bs.height, Ms.generateMipMaps, !1, (() => {
+          Ys(Ms, Ps)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

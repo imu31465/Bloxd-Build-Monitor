@@ -1,430 +1,430 @@
 export const id = 336;
 export const ids = [336];
 export const modules = {
-  44303: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => AF,
-      d: () => uF,
-      g: () => sF
+  44405: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ys,
+      g: () => bs,
+      k: () => as
     });
-    var KF = IF(39293);
+    var Ps = qs(39195);
 
-    function sF(FF) {
-      const cF = new Map;
-      for (const KF of FF) {
-        var IF;
-        if (KF) cF.set(KF.currency, (null !== (IF = cF.get(KF.currency)) && void 0 !== IF ? IF : 0) + KF.amount)
+    function as(ss) {
+      const Ms = new Map;
+      for (const Ps of ss) {
+        var qs;
+        if (Ps) Ms.set(Ps.currency, (null !== (qs = Ms.get(Ps.currency)) && void 0 !== qs ? qs : 0) + Ps.amount)
       }
-      return [...cF].map((FF => {
-        let [cF, IF] = FF;
+      return [...Ms].map((ss => {
+        let [Ms, qs] = ss;
         return {
-          currency: cF,
-          amount: IF
+          currency: Ms,
+          amount: qs
         }
       }))
     }
 
-    function AF(FF) {
-      let cF = 0;
-      for (const IF of FF.achClaims) cF += IF.achXp;
+    function Ys(ss) {
+      let Ms = 0;
+      for (const qs of ss.achClaims) Ms += qs.achXp;
       return {
-        keys: FF.achClaims.map((FF => {
+        keys: ss.achClaims.map((ss => {
           let {
-            achKey: cF
-          } = FF;
-          return cF
+            achKey: Ms
+          } = ss;
+          return Ms
         })),
-        xp: cF,
-        rewards: sF(FF.achClaims.map((FF => {
+        xp: Ms,
+        rewards: as(ss.achClaims.map((ss => {
           let {
-            achReward: cF
-          } = FF;
-          return cF && {
-            currency: cF.achCurrency,
-            amount: cF.achAmount
+            achReward: Ms
+          } = ss;
+          return Ms && {
+            currency: Ms.achCurrency,
+            amount: Ms.achAmount
           }
         }))),
-        newLevel: KF.e ? FF.achNewLevel : null
+        newLevel: Ps.e ? ss.achNewLevel : null
       }
     }
 
-    function uF(FF, cF) {
-      const IF = [FF.newLevel, cF.newLevel].filter((FF => null !== FF));
+    function bs(ss, Ms) {
+      const qs = [ss.newLevel, Ms.newLevel].filter((ss => null !== ss));
       return {
-        keys: [...FF.keys, ...cF.keys],
-        xp: FF.xp + cF.xp,
-        rewards: sF([...FF.rewards, ...cF.rewards]),
-        newLevel: 0 === IF.length ? null : Math.max(...IF)
+        keys: [...ss.keys, ...Ms.keys],
+        xp: ss.xp + Ms.xp,
+        rewards: as([...ss.rewards, ...Ms.rewards]),
+        newLevel: 0 === qs.length ? null : Math.max(...qs)
       }
     }
   },
-  44305: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => YF
+  44408: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Bs
     });
-    var KF = IF(39251),
-      sF = IF(39241),
-      AF = IF(39247),
-      uF = IF(39266),
-      iF = IF(44314),
-      bF = IF(36578),
-      oF = IF(39293),
-      rF = IF(44321),
-      GF = IF(39269);
-    class kF {
-      constructor(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
-          KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, iF.d)(cF, "all");
-        this.record = FF, this.DG = cF, this.isScopeUnlockable = IF, this.releaseNow = KF
+    var Ps = qs(39154),
+      as = qs(39141),
+      Ys = qs(39149),
+      bs = qs(39172),
+      gs = qs(44416),
+      vs = qs(36531),
+      Fs = qs(39195),
+      zs = qs(44433),
+      Xs = qs(39181);
+    class ds {
+      constructor(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, gs.e)(Ms, "all");
+        this.record = ss, this.MX = Ms, this.isScopeUnlockable = qs, this.releaseNow = Ps
       }
       get release() {
         return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
       }
-      isUnlocked(FF) {
-        return Object.hasOwn(this.record.unlocks, FF)
+      isUnlocked(ss) {
+        return Object.hasOwn(this.record.unlocks, ss)
       }
-      isClaimed(FF) {
-        return Object.hasOwn(this.record.claims, FF)
+      isClaimed(ss) {
+        return Object.hasOwn(this.record.claims, ss)
       }
-      isClaimable(FF) {
-        return this.isUnlocked(FF) && !this.isClaimed(FF) && null !== this.DG.getDefinition(FF) && this.release.isKeyShown(FF)
+      isClaimable(ss) {
+        return this.isUnlocked(ss) && !this.isClaimed(ss) && null !== this.MX.getDefinition(ss) && this.release.isKeyShown(ss)
       }
       getClaimableKeys() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        return Object.keys(this.record.unlocks).filter((cF => {
-          var IF;
-          return this.isClaimable(cF) && (null === FF || (null === (IF = (0, KF.l)(cF)) || void 0 === IF ? void 0 : IF.scope) === FF)
-        })).sort(((FF, cF) => this.record.unlocks[FF] - this.record.unlocks[cF]))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((Ms => {
+          var qs;
+          return this.isClaimable(Ms) && (null === ss || (null === (qs = (0, Ps.k)(Ms)) || void 0 === qs ? void 0 : qs.scope) === ss)
+        })).sort(((ss, Ms) => this.record.unlocks[ss] - this.record.unlocks[Ms]))
       }
-      getCounter(FF, cF) {
-        var IF;
-        return FF === sF.ab && sF.C.includes(cF) ? this.getDerivedCounters()[cF] : null !== (IF = this.record.counters[(0, KF.d)(FF, cF)]) && void 0 !== IF ? IF : 0
+      getCounter(ss, Ms) {
+        var qs;
+        return ss === as.V && as.w.includes(Ms) ? this.getDerivedCounters()[Ms] : null !== (qs = this.record.counters[(0, Ps.h)(ss, Ms)]) && void 0 !== qs ? qs : 0
       }
       getDerivedCounters() {
         const {
-          shown: FF
+          shown: ss
         } = this.release;
-        let cF = 0;
-        for (const KF in this.record.unlocks) !KF.startsWith(`${sF.ab}/`) && FF.getDefinition(KF) && cF++;
-        const IF = FF.sets.filter((cF => cF !== FF.globalSet && this.isSetMastered(cF))).length;
+        let Ms = 0;
+        for (const Ps in this.record.unlocks) !Ps.startsWith(`${as.V}/`) && ss.getDefinition(Ps) && Ms++;
+        const qs = ss.sets.filter((Ms => Ms !== ss.globalSet && this.isSetMastered(Ms))).length;
         return {
           modes_played: this.record.modesPlayed.length,
-          achievements_unlocked: cF,
+          achievements_unlocked: Ms,
           achievement_xp: this.getAchievementXp(),
-          games_mastered: IF
+          games_mastered: qs
         }
       }
       getShownDerivedCounters() {
-        const FF = this.getDerivedCounters(),
-          cF = {};
-        for (const IF of sF.C) {
-          const AF = (0, KF.d)(sF.ab, IF);
-          this.release.isCounterShown(AF) && (cF[AF] = FF[IF])
+        const ss = this.getDerivedCounters(),
+          Ms = {};
+        for (const qs of as.w) {
+          const Ys = (0, Ps.h)(as.V, qs);
+          this.release.isCounterShown(Ys) && (Ms[Ys] = ss[qs])
         }
-        return cF
+        return Ms
       }
       getAchievementXp() {
-        let FF = 0;
-        for (const cF in this.record.claims) {
-          const IF = this.DG.getDefinition(cF);
-          IF && this.isUnlocked(cF) && (FF += (0, sF.Z)(IF))
+        let ss = 0;
+        for (const Ms in this.record.claims) {
+          const qs = this.MX.getDefinition(Ms);
+          qs && this.isUnlocked(Ms) && (ss += (0, as.P)(qs))
         }
-        return FF
+        return ss
       }
       getPlayXp() {
-        var FF;
-        return Math.floor(null !== (FF = this.record.counters[KF.b]) && void 0 !== FF ? FF : 0) * bF.b
+        var ss;
+        return Math.floor(null !== (ss = this.record.counters[Ps.e]) && void 0 !== ss ? ss : 0) * vs.d
       }
       getXp() {
         return this.getPlayXp() + this.getAchievementXp()
       }
       getLevel() {
-        return (0, oF.l)(this.getXp())
+        return (0, Fs.j)(this.getXp())
       }
-      isSetMastered(FF) {
-        const cF = (0, sF._)(FF);
-        return (0, sF._)(FF, Number.POSITIVE_INFINITY).length > 0 && cF.length > 0 && cF.every((cF => this.isUnlocked((0, KF.d)(FF.scope, cF))))
+      isSetMastered(ss) {
+        const Ms = (0, as.T)(ss);
+        return (0, as.T)(ss, Number.POSITIVE_INFINITY).length > 0 && Ms.length > 0 && Ms.every((Ms => this.isUnlocked((0, Ps.h)(ss.scope, Ms))))
       }
-      applyIncrement(FF, cF, IF, KF) {
-        const sF = this.addToSum(FF, cF, IF);
-        return sF ? this.unlockReachedTargets(sF, cF, KF) : []
+      applyIncrement(ss, Ms, qs, Ps) {
+        const as = this.addToSum(ss, Ms, qs);
+        return as ? this.unlockReachedTargets(as, Ms, Ps) : []
       }
-      unlockCounterTargets(FF, cF, IF) {
-        const KF = this.getStoredCounterSet(FF, cF, "sum");
-        return KF ? this.unlockReachedTargets(KF, cF, IF) : []
+      unlockCounterTargets(ss, Ms, qs) {
+        const Ps = this.getStoredCounterSet(ss, Ms, "sum");
+        return Ps ? this.unlockReachedTargets(Ps, Ms, qs) : []
       }
-      applyMax(FF, cF, IF, KF) {
-        return this.raiseCounter(this.getStoredCounterSet(FF, cF, "max"), FF, cF, IF, KF)
+      applyMax(ss, Ms, qs, Ps) {
+        return this.raiseCounter(this.getStoredCounterSet(ss, Ms, "max"), ss, Ms, qs, Ps)
       }
-      seedCounter(FF, cF, IF, KF) {
-        var sF;
-        return this.raiseCounter(null !== (sF = this.getStoredCounterSet(FF, cF, "sum")) && void 0 !== sF ? sF : this.getStoredCounterSet(FF, cF, "max"), FF, cF, IF, KF)
+      seedCounter(ss, Ms, qs, Ps) {
+        var as;
+        return this.raiseCounter(null !== (as = this.getStoredCounterSet(ss, Ms, "sum")) && void 0 !== as ? as : this.getStoredCounterSet(ss, Ms, "max"), ss, Ms, qs, Ps)
       }
-      raiseCounter(FF, cF, IF, sF, AF) {
-        var uF;
-        if (!FF || !(Number.isSafeInteger(sF) && sF >= 0)) return console.warn(`Ignored achievement counter ${cF}/${IF} raised to ${sF}`), [];
-        const iF = (0, KF.d)(cF, IF);
-        return sF <= (null !== (uF = this.record.counters[iF]) && void 0 !== uF ? uF : 0) ? [] : (this.record.counters[iF] = sF, this.unlockReachedTargets(FF, IF, AF))
+      raiseCounter(ss, Ms, qs, as, Ys) {
+        var bs;
+        if (!ss || !(Number.isSafeInteger(as) && as >= 0)) return console.warn(`Ignored achievement counter ${Ms}/${qs} raised to ${as}`), [];
+        const gs = (0, Ps.h)(Ms, qs);
+        return as <= (null !== (bs = this.record.counters[gs]) && void 0 !== bs ? bs : 0) ? [] : (this.record.counters[gs] = as, this.unlockReachedTargets(ss, qs, Ys))
       }
-      unlock(FF, cF, IF) {
-        return this.unlockWithoutMeta(FF, cF, IF) ? [(0, KF.d)(FF, cF), ...this.evaluateDerivedUnlocks(IF)] : []
+      unlock(ss, Ms, qs) {
+        return this.unlockWithoutMeta(ss, Ms, qs) ? [(0, Ps.h)(ss, Ms), ...this.evaluateDerivedUnlocks(qs)] : []
       }
-      unlockWithoutMeta(FF, cF, IF) {
-        const AF = (0, KF.d)(FF, cF),
-          uF = this.DG.getDefinition(AF);
-        return !uF || uF.progress || (0, sF.cb)(uF, 1e3 * IF) ? (console.warn(`Ignored direct unlock of achievement ${AF}`), !1) : !(this.isUnlocked(AF) || !this.isScopeUnlockable(FF)) && (this.record.unlocks[AF] = IF, !0)
+      unlockWithoutMeta(ss, Ms, qs) {
+        const Ys = (0, Ps.h)(ss, Ms),
+          bs = this.MX.getDefinition(Ys);
+        return !bs || bs.progress || (0, as.X)(bs, 1e3 * qs) ? (console.warn(`Ignored direct unlock of achievement ${Ys}`), !1) : !(this.isUnlocked(Ys) || !this.isScopeUnlockable(ss)) && (this.record.unlocks[Ys] = qs, !0)
       }
       takeUnannouncedOutOfGame() {
         const {
-          announcedOutOfGame: FF
-        } = this.record, cF = GF.b.filter((cF => this.isUnlocked(cF) && !FF.includes(cF)));
-        return this.record.announcedOutOfGame = (0, uF.q)([...FF, ...cF]), cF
+          announcedOutOfGame: ss
+        } = this.record, Ms = Xs.e.filter((Ms => this.isUnlocked(Ms) && !ss.includes(Ms)));
+        return this.record.announcedOutOfGame = (0, bs.q)([...ss, ...Ms]), Ms
       }
-      markModePlayed(FF, cF) {
-        const IF = this.DG.getModeKey(FF);
-        return !this.record.modesPlayed.includes(IF) && this.record.modesPlayed.length < uF.e && this.record.modesPlayed.push(IF), this.evaluateDerivedUnlocks(cF)
+      markModePlayed(ss, Ms) {
+        const qs = this.MX.getModeKey(ss);
+        return !this.record.modesPlayed.includes(qs) && this.record.modesPlayed.length < bs.e && this.record.modesPlayed.push(qs), this.evaluateDerivedUnlocks(Ms)
       }
-      evaluateDerivedUnlocks(FF) {
-        const cF = this.release.shown.globalSet,
-          IF = [];
-        let KF;
+      evaluateDerivedUnlocks(ss) {
+        const Ms = this.release.shown.globalSet,
+          qs = [];
+        let Ps;
         do {
-          KF = IF.length;
-          const AF = this.getDerivedCounters();
-          for (const KF of sF.C) Object.hasOwn(cF.counters, KF) && IF.push(...this.unlockTargetsAt(cF, KF, AF[KF], FF))
-        } while (IF.length > KF);
-        return IF
+          Ps = qs.length;
+          const Ys = this.getDerivedCounters();
+          for (const Ps of as.w) Object.hasOwn(Ms.counters, Ps) && qs.push(...this.unlockTargetsAt(Ms, Ps, Ys[Ps], ss))
+        } while (qs.length > Ps);
+        return qs
       }
-      getUnlockSteps(FF) {
-        return FF.map((FF => {
-          const cF = this.DG.getDefinition(FF);
+      getUnlockSteps(ss) {
+        return ss.map((ss => {
+          const Ms = this.MX.getDefinition(ss);
           return {
-            key: FF,
-            unlockedAt: this.record.unlocks[FF],
-            xp: cF ? (0, sF.Z)(cF) : 0
+            key: ss,
+            unlockedAt: this.record.unlocks[ss],
+            xp: Ms ? (0, as.P)(Ms) : 0
           }
         }))
       }
-      claimWithoutMeta(FF, cF) {
-        const IF = (0, KF.l)(FF);
-        return !!(IF && this.isClaimable(FF) && this.isScopeUnlockable(IF.scope)) && (this.record.claims[FF] = cF, !0)
+      claimWithoutMeta(ss, Ms) {
+        const qs = (0, Ps.k)(ss);
+        return !!(qs && this.isClaimable(ss) && this.isScopeUnlockable(qs.scope)) && (this.record.claims[ss] = Ms, !0)
       }
-      getClaimSteps(FF) {
-        const cF = FF.map((FF => {
-          const cF = this.DG.getDefinition(FF);
-          return cF ? (0, sF.Z)(cF) : 0
+      getClaimSteps(ss) {
+        const Ms = ss.map((ss => {
+          const Ms = this.MX.getDefinition(ss);
+          return Ms ? (0, as.P)(Ms) : 0
         }));
-        let IF = this.getXp();
-        for (const sF of cF) IF -= sF;
-        let KF = (0, oF.l)(IF).level;
-        return FF.map(((FF, sF) => {
-          IF += cF[sF];
-          const AF = (0, oF.l)(IF).level,
-            uF = {
-              key: FF,
-              xp: cF[sF],
-              newLevel: AF > KF ? AF : null
+        let qs = this.getXp();
+        for (const as of Ms) qs -= as;
+        let Ps = (0, Fs.j)(qs).level;
+        return ss.map(((ss, as) => {
+          qs += Ms[as];
+          const Ys = (0, Fs.j)(qs).level,
+            bs = {
+              key: ss,
+              xp: Ms[as],
+              newLevel: Ys > Ps ? Ys : null
             };
-          return KF = AF, uF
+          return Ps = Ys, bs
         }))
       }
-      setShowcase(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const IF = FF.length <= uF.g && new Set(FF).size === FF.length && FF.every((FF => this.isUnlocked(FF) && null !== this.DG.getDefinition(FF) && this.release.isKeyShown(FF)));
-        return IF && (this.record.showcase = [...FF], this.record.showcaseChosenAt = Math.max(cF, this.record.showcaseChosenAt + 1)), IF
+      setShowcase(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const qs = ss.length <= bs.i && new Set(ss).size === ss.length && ss.every((ss => this.isUnlocked(ss) && null !== this.MX.getDefinition(ss) && this.release.isKeyShown(ss)));
+        return qs && (this.record.showcase = [...ss], this.record.showcaseChosenAt = Math.max(Ms, this.record.showcaseChosenAt + 1)), qs
       }
-      unlockStoredTargets(FF, cF) {
-        const IF = this.DG.getAchievementSet(FF);
-        return IF ? Object.keys(IF.counters).flatMap((FF => "derived" === (0, sF.I)(IF, FF) ? [] : this.unlockReachedTargets(IF, FF, cF))) : []
+      unlockStoredTargets(ss, Ms) {
+        const qs = this.MX.getAchievementSet(ss);
+        return qs ? Object.keys(qs.counters).flatMap((ss => "derived" === (0, as.B)(qs, ss) ? [] : this.unlockReachedTargets(qs, ss, Ms))) : []
       }
-      getStoredCounterSet(FF, cF, IF) {
-        const KF = this.DG.getAchievementSet(FF);
-        return KF && Object.hasOwn(KF.counters, cF) && (0, sF.I)(KF, cF) === IF ? KF : null
+      getStoredCounterSet(ss, Ms, qs) {
+        const Ps = this.MX.getAchievementSet(ss);
+        return Ps && Object.hasOwn(Ps.counters, Ms) && (0, as.B)(Ps, Ms) === qs ? Ps : null
       }
-      addToSum(FF, cF, IF) {
-        var sF;
-        const AF = this.getStoredCounterSet(FF, cF, "sum");
-        if (!AF || !(Number.isSafeInteger(IF) && IF > 0)) return console.warn(`Ignored achievement increment of ${FF}/${cF} by ${IF}`), null;
-        const uF = (0, KF.d)(FF, cF);
-        return this.record.counters[uF] = (null !== (sF = this.record.counters[uF]) && void 0 !== sF ? sF : 0) + IF, AF
+      addToSum(ss, Ms, qs) {
+        var as;
+        const Ys = this.getStoredCounterSet(ss, Ms, "sum");
+        if (!Ys || !(Number.isSafeInteger(qs) && qs > 0)) return console.warn(`Ignored achievement increment of ${ss}/${Ms} by ${qs}`), null;
+        const bs = (0, Ps.h)(ss, Ms);
+        return this.record.counters[bs] = (null !== (as = this.record.counters[bs]) && void 0 !== as ? as : 0) + qs, Ys
       }
-      unlockReachedTargets(FF, cF, IF) {
-        const sF = this.unlockTargetsAt(FF, cF, this.record.counters[(0, KF.d)(FF.scope, cF)], IF);
-        return sF.length > 0 ? [...sF, ...this.evaluateDerivedUnlocks(IF)] : []
+      unlockReachedTargets(ss, Ms, qs) {
+        const as = this.unlockTargetsAt(ss, Ms, this.record.counters[(0, Ps.h)(ss.scope, Ms)], qs);
+        return as.length > 0 ? [...as, ...this.evaluateDerivedUnlocks(qs)] : []
       }
-      unlockTargetsAt(FF, cF, IF, AF) {
-        const uF = [];
-        if (!this.isScopeUnlockable(FF.scope)) return uF;
-        for (const iF of (0, sF.M)(FF, cF)) {
-          const cF = (0, KF.d)(FF.scope, iF),
-            bF = FF.achievements[iF];
-          !(0, sF.cb)(bF, 1e3 * AF) && !this.isUnlocked(cF) && IF >= bF.progress.target && (this.record.unlocks[cF] = AF, this.record.showcase = (0, rF.e)(this.DG, cF, this.record.showcase), uF.push(cF))
+      unlockTargetsAt(ss, Ms, qs, Ys) {
+        const bs = [];
+        if (!this.isScopeUnlockable(ss.scope)) return bs;
+        for (const gs of (0, as.E)(ss, Ms)) {
+          const Ms = (0, Ps.h)(ss.scope, gs),
+            vs = ss.achievements[gs];
+          !(0, as.X)(vs, 1e3 * Ys) && !this.isUnlocked(Ms) && qs >= vs.progress.target && (this.record.unlocks[Ms] = Ys, this.record.showcase = (0, zs.b)(this.MX, Ms, this.record.showcase), bs.push(Ms))
         }
-        return uF
+        return bs
       }
     }
-    const QF = (0, KF.d)(sF.ab, "modes_played");
+    const os = (0, Ps.h)(as.V, "modes_played");
 
-    function YF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AF.e;
-      const IF = {
-          ...(0, uF.k)(),
+    function Bs(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ys.g;
+      const qs = {
+          ...(0, bs.l)(),
           unlocks: {
-            ...FF.unlocks
+            ...ss.unlocks
           },
           claims: {
-            ...FF.claims
+            ...ss.claims
           },
           counters: {
-            ...FF.counters
+            ...ss.counters
           }
         },
-        KF = (0, iF.d)(cF, FF.releasedScopes),
-        sF = new kF(IF, cF, void 0, KF),
-        bF = {
-          ...FF.counters
+        Ps = (0, gs.e)(Ms, ss.releasedScopes),
+        as = new ds(qs, Ms, void 0, Ps),
+        vs = {
+          ...ss.counters
         };
-      for (const [AF, uF] of Object.entries(sF.getShownDerivedCounters())) AF !== QF && (bF[AF] = uF);
-      const oF = sF.getClaimableKeys();
+      for (const [Ys, bs] of Object.entries(as.getShownDerivedCounters())) Ys !== os && (vs[Ys] = bs);
+      const Fs = as.getClaimableKeys();
       return {
-        hasRecord: FF.hasRecord,
-        releasedScopes: FF.releasedScopes,
-        shown: KF.shown,
-        scopes: [...FF.scopes],
-        rewardScopes: [...FF.rewardScopes],
-        unlocks: FF.unlocks,
-        claims: FF.claims,
-        counters: bF,
-        xp: sF.getXp(),
-        level: sF.getLevel(),
-        unclaimed: oF,
-        claimable: oF.filter((IF => cF.isClaimableIn(IF, FF.rewardScopes))),
-        showcase: KF.shown.getKnownKeys(FF.showcase),
-        creatorGames: FF.creatorGames,
-        creatorSet: FF.creatorSet,
-        companions: FF.companions,
-        ...!0 === FF.hidden && {
+        hasRecord: ss.hasRecord,
+        releasedScopes: ss.releasedScopes,
+        shown: Ps.shown,
+        scopes: [...ss.scopes],
+        rewardScopes: [...ss.rewardScopes],
+        unlocks: ss.unlocks,
+        claims: ss.claims,
+        counters: vs,
+        xp: as.getXp(),
+        level: as.getLevel(),
+        unclaimed: Fs,
+        claimable: Fs.filter((qs => Ms.isClaimableIn(qs, ss.rewardScopes))),
+        showcase: Ps.shown.getKnownKeys(ss.showcase),
+        creatorGames: ss.creatorGames,
+        creatorSet: ss.creatorSet,
+        companions: ss.companions,
+        ...!0 === ss.hidden && {
           hidden: !0
         }
       }
     }
   },
-  44299: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      AchievementClientState: () => JF,
-      achievementClientState: () => tF
+  44400: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      AchievementClientState: () => Ds,
+      achievementClientState: () => Zs
     });
-    var KF = IF(147),
-      sF = IF(34),
-      AF = IF(39247),
-      uF = IF(39840),
-      iF = IF(39266),
-      bF = IF(39251),
-      oF = IF(44321),
-      rF = IF(44316),
-      GF = IF(44303),
-      kF = IF(44305),
-      QF = IF(2300),
-      YF = IF(1582),
-      zF = IF(1587);
-    class BF {
+    var Ps = qs(110),
+      as = qs(28),
+      Ys = qs(39149),
+      bs = qs(39797),
+      gs = qs(39172),
+      vs = qs(39154),
+      Fs = qs(44433),
+      zs = qs(44425),
+      Xs = qs(44405),
+      ds = qs(44408),
+      os = qs(2375),
+      Bs = qs(1654),
+      Os = qs(1662);
+    class is {
       constructor() {
-        this.listeners = new Set, this.nu = []
+        this.listeners = new Set, this.fb = []
       }
-      subscribe(FF) {
-        return this.listeners.add(FF), this.nu.length > 0 && queueMicrotask((() => {
-          const FF = this.nu;
-          this.nu = [];
-          for (const cF of FF) this.tell(cF)
+      subscribe(ss) {
+        return this.listeners.add(ss), this.fb.length > 0 && queueMicrotask((() => {
+          const ss = this.fb;
+          this.fb = [];
+          for (const Ms of ss) this.tell(Ms)
         })), () => {
-          this.listeners.delete(FF)
+          this.listeners.delete(ss)
         }
       }
-      emit(FF) {
-        0 === this.listeners.size ? this.nu.push(FF) : this.tell(FF)
+      emit(ss) {
+        0 === this.listeners.size ? this.fb.push(ss) : this.tell(ss)
       }
       dropHeld() {
-        this.nu = []
+        this.fb = []
       }
-      tell(FF) {
-        for (const cF of this.listeners) cF(FF)
+      tell(ss) {
+        for (const Ms of this.listeners) Ms(ss)
       }
     }
-    class JF {
-      constructor(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AF.e;
-        this.sender = FF, this.DG = cF, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new BF, this.backfills = new BF, this.claimed = new BF, this.announced = new Set, this.snapshot = this.buildSnapshot(SF())
+    class Ds {
+      constructor(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ys.g;
+        this.sender = ss, this.MX = Ms, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new is, this.backfills = new is, this.claimed = new is, this.announced = new Set, this.snapshot = this.buildSnapshot(ts())
       }
       getSnapshot() {
         return this.snapshot
       }
-      subscribe(FF) {
-        return this.listeners.add(FF), () => {
-          this.listeners.delete(FF)
+      subscribe(ss) {
+        return this.listeners.add(ss), () => {
+          this.listeners.delete(ss)
         }
       }
-      onUnlock(FF) {
-        return this.unlocks.subscribe(FF)
+      onUnlock(ss) {
+        return this.unlocks.subscribe(ss)
       }
-      onBackfill(FF) {
-        return this.backfills.subscribe(FF)
+      onBackfill(ss) {
+        return this.backfills.subscribe(ss)
       }
-      onClaimed(FF) {
-        return this.claimed.subscribe(FF)
+      onClaimed(ss) {
+        return this.claimed.subscribe(ss)
       }
-      setRequestSender(FF) {
-        const cF = this.sender;
-        return this.sender = FF, cF
+      setRequestSender(ss) {
+        const Ms = this.sender;
+        return this.sender = ss, Ms
       }
-      applyServerMessage(FF) {
-        const cF = (0, uF.f)(FF);
-        cF && this.apply(cF)
+      applyServerMessage(ss) {
+        const Ms = (0, bs.h)(ss);
+        Ms && this.apply(Ms)
       }
-      setShowcase(FF) {
-        return FF.length <= iF.g && new Set(FF).size === FF.length && FF.every((FF => Object.hasOwn(this.snapshot.unlocks, FF) && null !== this.snapshot.shown.getDefinition(FF))) && this.sendShown({
+      setShowcase(ss) {
+        return ss.length <= gs.i && new Set(ss).size === ss.length && ss.every((ss => Object.hasOwn(this.snapshot.unlocks, ss) && null !== this.snapshot.shown.getDefinition(ss))) && this.sendShown({
           achKind: "setShowcase",
-          achKeys: [...FF]
+          achKeys: [...ss]
         }, {
           ...this.snapshot,
-          showcase: [...FF]
+          showcase: [...ss]
         })
       }
-      claim(FF) {
-        const cF = [...new Set(FF)].filter((FF => this.snapshot.claimable.includes(FF)));
-        let IF = !1;
-        for (let KF = 0; KF < cF.length; KF += uF.b) {
-          const FF = cF.slice(KF, KF + uF.b);
+      claim(ss) {
+        const Ms = [...new Set(ss)].filter((ss => this.snapshot.claimable.includes(ss)));
+        let qs = !1;
+        for (let Ps = 0; Ps < Ms.length; Ps += bs.c) {
+          const ss = Ms.slice(Ps, Ps + bs.c);
           if (!this.sendShown({
               achKind: "claim",
-              achKeys: FF
-            }, this.withClaimed(FF))) break;
-          IF = !0
+              achKeys: ss
+            }, this.withClaimed(ss))) break;
+          qs = !0
         }
-        return IF
+        return qs
       }
-      claimAll(FF) {
-        const cF = this.snapshot.claimable.filter((cF => {
-          var IF;
-          return null === FF || (null === (IF = (0, bF.l)(cF)) || void 0 === IF ? void 0 : IF.scope) === FF
+      claimAll(ss) {
+        const Ms = this.snapshot.claimable.filter((Ms => {
+          var qs;
+          return null === ss || (null === (qs = (0, vs.k)(Ms)) || void 0 === qs ? void 0 : qs.scope) === ss
         }));
-        return cF.length > 0 && this.sendShown({
+        return Ms.length > 0 && this.sendShown({
           achKind: "claimAll",
-          achScope: FF
-        }, this.withClaimed(cF))
+          achScope: ss
+        }, this.withClaimed(Ms))
       }
-      sendShown(FF, cF) {
-        const IF = this.snapshot;
-        return this.snapshot = cF, this.notify(), !!this.sender.send(FF) || (this.snapshot === cF && (this.snapshot = IF, this.notify()), !1)
+      sendShown(ss, Ms) {
+        const qs = this.snapshot;
+        return this.snapshot = Ms, this.notify(), !!this.sender.send(ss) || (this.snapshot === Ms && (this.snapshot = qs, this.notify()), !1)
       }
-      apply(FF) {
-        switch (FF.achKind) {
+      apply(ss) {
+        switch (ss.achKind) {
           case "snapshot":
-            return void this.applySnapshot(FF);
+            return void this.applySnapshot(ss);
           case "unlock":
-            return void this.applyUnlock(FF);
+            return void this.applyUnlock(ss);
           case "claimed": {
-            const cF = (0, GF.c)(FF);
-            return this.markClaimed(cF.keys), this.claimed.emit(cF), void sF.k.YG("achievementsClaimed")
+            const Ms = (0, Xs.d)(ss);
+            return this.markClaimed(Ms.keys), this.claimed.emit(Ms), void as.l.ez("achievementsClaimed")
           }
           case "progress":
             return this.snapshot = this.buildSnapshot({
@@ -432,185 +432,185 @@ export const modules = {
               hasRecord: !0,
               counters: {
                 ...this.snapshot.counters,
-                ...FF.achCounters
+                ...ss.achCounters
               }
             }), void this.notify();
           case "seeded":
-            for (const cF of FF.achKeys) this.announced.add(cF);
+            for (const Ms of ss.achKeys) this.announced.add(Ms);
             return void this.backfills.emit({
-              scope: FF.achScope,
-              keys: FF.achKeys
+              scope: ss.achScope,
+              keys: ss.achKeys
             });
           case "levelUp":
             return;
           case "ui":
-            return void this.applyShown(FF.achShown)
+            return void this.applyShown(ss.achShown)
         }
       }
-      applyShown(FF) {
-        const cF = !FF;
-        if (cF !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
-          if (this.announced.clear(), cF)
-            for (const FF of [this.unlocks, this.backfills, this.claimed]) FF.dropHeld();
+      applyShown(ss) {
+        const Ms = !ss;
+        if (Ms !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), Ms)
+            for (const ss of [this.unlocks, this.backfills, this.claimed]) ss.dropHeld();
           this.snapshot = this.buildSnapshot({
-            ...SF(),
-            ...cF ? {
+            ...ts(),
+            ...Ms ? {
               hidden: !0
             } : {}
           }), this.notify()
         }
       }
-      applySnapshot(FF) {
-        var cF;
-        const IF = FF.achCreatorSet;
-        for (const KF of this.announced) Object.hasOwn(FF.achUnlocks, KF) || this.announced.delete(KF);
+      applySnapshot(ss) {
+        var Ms;
+        const qs = ss.achCreatorSet;
+        for (const Ps of this.announced) Object.hasOwn(ss.achUnlocks, Ps) || this.announced.delete(Ps);
         this.snapshot = this.buildSnapshot({
           hasRecord: !0,
-          releasedScopes: null !== (cF = FF.achReleasedScopes) && void 0 !== cF ? cF : [],
-          scopes: FF.achScopes,
-          rewardScopes: FF.achRewardScopes,
-          unlocks: VF(FF.achUnlocks),
-          claims: VF(FF.achClaims),
-          counters: VF(FF.achCounters),
-          companions: VF(FF.achCompanions),
-          showcase: FF.achShowcase,
-          creatorGames: FF.achCreatorGames.map((FF => {
+          releasedScopes: null !== (Ms = ss.achReleasedScopes) && void 0 !== Ms ? Ms : [],
+          scopes: ss.achScopes,
+          rewardScopes: ss.achRewardScopes,
+          unlocks: Gs(ss.achUnlocks),
+          claims: Gs(ss.achClaims),
+          counters: Gs(ss.achCounters),
+          companions: Gs(ss.achCompanions),
+          showcase: ss.achShowcase,
+          creatorGames: ss.achCreatorGames.map((ss => {
             let {
-              achScope: cF,
-              achGameName: IF,
-              achPlayedAt: KF
-            } = FF;
+              achScope: Ms,
+              achGameName: qs,
+              achPlayedAt: Ps
+            } = ss;
             return {
-              scope: cF,
-              name: IF,
-              playedAt: KF
+              scope: Ms,
+              name: qs,
+              playedAt: Ps
             }
           })),
-          creatorSet: IF && {
+          creatorSet: qs && {
             game: {
-              scope: IF.achScope,
-              name: IF.achGameName
+              scope: qs.achScope,
+              name: qs.achGameName
             },
-            achievements: IF.achAchievements.map((FF => {
+            achievements: qs.achAchievements.map((ss => {
               let {
-                achId: cF,
-                achTitle: IF,
-                achDescription: KF,
-                achTarget: sF
-              } = FF;
+                achId: Ms,
+                achTitle: qs,
+                achDescription: Ps,
+                achTarget: as
+              } = ss;
               return {
-                id: cF,
-                title: IF,
-                description: KF,
-                ...null === sF ? {} : {
-                  target: sF
+                id: Ms,
+                title: qs,
+                description: Ps,
+                ...null === as ? {} : {
+                  target: as
                 }
               }
             }))
           }
         }), this.notify()
       }
-      applyUnlock(FF) {
+      applyUnlock(ss) {
         const {
-          achKey: cF
-        } = FF;
-        if (this.announced.has(cF)) return;
-        this.announced.add(cF);
-        const IF = {
+          achKey: Ms
+        } = ss;
+        if (this.announced.has(Ms)) return;
+        this.announced.add(Ms);
+        const qs = {
             ...this.snapshot.unlocks,
-            [cF]: FF.achUnlockedAt
+            [Ms]: ss.achUnlockedAt
           },
-          KF = (0, oF.e)(this.DG, cF, this.snapshot.showcase),
-          sF = this.withCreatorGameFirst(cF, FF.achUnlockedAt),
-          AF = FF.achWith,
-          uF = null === AF ? this.snapshot.companions : {
+          Ps = (0, Fs.b)(this.MX, Ms, this.snapshot.showcase),
+          as = this.withCreatorGameFirst(Ms, ss.achUnlockedAt),
+          Ys = ss.achWith,
+          bs = null === Ys ? this.snapshot.companions : {
             ...this.snapshot.companions,
-            [cF]: AF
+            [Ms]: Ys
           };
         this.snapshot = this.buildSnapshot({
           ...this.snapshot,
           hasRecord: !0,
-          unlocks: IF,
-          showcase: KF,
-          creatorGames: sF,
-          companions: uF
+          unlocks: qs,
+          showcase: Ps,
+          creatorGames: as,
+          companions: bs
         }), this.notify(), this.unlocks.emit({
-          key: cF,
-          unlockedAt: FF.achUnlockedAt,
-          companion: AF
+          key: Ms,
+          unlockedAt: ss.achUnlockedAt,
+          companion: Ys
         })
       }
-      markClaimed(FF) {
-        const cF = this.withClaimed(FF);
-        cF !== this.snapshot && (this.snapshot = cF, this.notify())
+      markClaimed(ss) {
+        const Ms = this.withClaimed(ss);
+        Ms !== this.snapshot && (this.snapshot = Ms, this.notify())
       }
-      withClaimed(FF) {
-        const cF = FF.filter((FF => !Object.hasOwn(this.snapshot.claims, FF)));
-        if (0 === cF.length) return this.snapshot;
-        const IF = Math.floor(Date.now() / 1e3),
-          KF = VF(this.snapshot.claims);
-        for (const sF of cF) KF[sF] = IF;
+      withClaimed(ss) {
+        const Ms = ss.filter((ss => !Object.hasOwn(this.snapshot.claims, ss)));
+        if (0 === Ms.length) return this.snapshot;
+        const qs = Math.floor(Date.now() / 1e3),
+          Ps = Gs(this.snapshot.claims);
+        for (const as of Ms) Ps[as] = qs;
         return this.buildSnapshot({
           ...this.snapshot,
-          claims: KF
+          claims: Ps
         })
       }
-      withCreatorGameFirst(FF, cF) {
-        var IF;
+      withCreatorGameFirst(ss, Ms) {
+        var qs;
         const {
-          creatorGames: KF,
-          creatorSet: sF
-        } = this.snapshot, AF = null === (IF = (0, bF.l)(FF)) || void 0 === IF ? void 0 : IF.scope;
-        if (!sF || AF !== sF.game.scope) return KF;
-        const uF = KF.filter((FF => FF.scope !== AF));
+          creatorGames: Ps,
+          creatorSet: as
+        } = this.snapshot, Ys = null === (qs = (0, vs.k)(ss)) || void 0 === qs ? void 0 : qs.scope;
+        if (!as || Ys !== as.game.scope) return Ps;
+        const bs = Ps.filter((ss => ss.scope !== Ys));
         return [{
-          scope: AF,
-          name: sF.game.name,
-          playedAt: cF
-        }, ...uF].slice(0, iF.m)
+          scope: Ys,
+          name: as.game.name,
+          playedAt: Ms
+        }, ...bs].slice(0, gs.o)
       }
-      buildSnapshot(FF) {
-        return (0, kF.b)(FF, this.DG)
+      buildSnapshot(ss) {
+        return (0, ds.d)(ss, this.MX)
       }
       notify() {
-        for (const FF of this.listeners) FF()
+        for (const ss of this.listeners) ss()
       }
     }
 
-    function SF() {
+    function ts() {
       return {
         hasRecord: !1,
-        releasedScopes: rF.e.releasedSets,
+        releasedScopes: zs.b.releasedSets,
         scopes: [],
         rewardScopes: [],
-        unlocks: (0, KF.i)(),
-        claims: (0, KF.i)(),
-        counters: (0, KF.i)(),
+        unlocks: (0, Ps.i)(),
+        claims: (0, Ps.i)(),
+        counters: (0, Ps.i)(),
         showcase: [],
         creatorGames: [],
         creatorSet: null,
-        companions: (0, KF.i)()
+        companions: (0, Ps.i)()
       }
     }
 
-    function VF(FF) {
-      const cF = (0, KF.i)();
-      for (const IF in FF) cF[IF] = FF[IF];
-      return cF
+    function Gs(ss) {
+      const Ms = (0, Ps.i)();
+      for (const qs in ss) Ms[qs] = ss[qs];
+      return Ms
     }
-    const tF = new JF(new class {
+    const Zs = new Ds(new class {
       constructor() {
-        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, zF.e.subscribe("connectedGameChanged", (() => {
-          (0, YF.e)().websocketUrl !== this.queuedFor && this.dropQueued()
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, Os.c.subscribe("connectedGameChanged", (() => {
+          (0, Bs.e)().websocketUrl !== this.queuedFor && this.dropQueued()
         }))
       }
-      send(FF) {
-        if (null === (0, YF.e)().websocketUrl) return !1;
-        0 === this.queued.length && (this.queuedFor = (0, YF.e)().websocketUrl), this.queued.push(FF);
+      send(ss) {
+        if (null === (0, Bs.e)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, Bs.e)().websocketUrl), this.queued.push(ss);
         try {
           this.flush()
-        } catch (cF) {
-          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", cF), !1
+        } catch (Ms) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", Ms), !1
         }
         return !0
       }
@@ -618,177 +618,177 @@ export const modules = {
         this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
       flush() {
-        const FF = Date.now();
-        for (; this.sentAtMs.length > 0 && FF - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        const ss = Date.now();
+        for (; this.sentAtMs.length > 0 && ss - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
         for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
-          const cF = this.queued.shift();
-          QF.gameBridge.send("achievementRequest", cF), this.sentAtMs.push(FF)
+          const Ms = this.queued.shift();
+          os.gameBridge.send("achievementRequest", Ms), this.sentAtMs.push(ss)
         }
         this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
           this.timer = null;
           try {
             this.flush()
-          } catch (FF) {
-            this.dropQueued(), console.warn("Dropped achievement requests", FF)
+          } catch (ss) {
+            this.dropQueued(), console.warn("Dropped achievement requests", ss)
           }
-        }), this.sentAtMs[0] + 1e4 - FF))
+        }), this.sentAtMs[0] + 1e4 - ss))
       }
     })
   },
-  44316: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => rF,
-      i: () => bF,
-      m: () => oF
+  44425: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => zs,
+      c: () => vs,
+      g: () => Fs
     });
-    var KF = IF(39253),
-      sF = IF(3895),
-      AF = IF(39251),
-      uF = IF(39241);
+    var Ps = qs(39160),
+      as = qs(3968),
+      Ys = qs(39154),
+      bs = qs(39141);
 
-    function iF(FF) {
-      return (0, sF.d)() || KF.e.includes(FF)
+    function gs(ss) {
+      return (0, as.e)() || Ps.h.includes(ss)
     }
 
-    function bF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      return (0, sF.d)() || (0, KF.c)(FF, cF, IF)
+    function vs(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, as.e)() || (0, Ps.e)(ss, Ms, qs)
     }
 
-    function oF(FF, cF) {
-      return cF === uF.ab || (0, AF.h)(cF) || ("all" === FF || FF.includes(cF)) && iF(cF)
+    function Fs(ss, Ms) {
+      return Ms === bs.V || (0, Ys.j)(Ms) || ("all" === ss || ss.includes(Ms)) && gs(Ms)
     }
-    const rF = {
+    const zs = {
       writes: !0,
       ui: !0,
       disabledScopes: [],
-      releasedSets: (0, sF.d)() ? "all" : [],
+      releasedSets: (0, as.e)() ? "all" : [],
       reason: "",
       by: "",
       changedAtMs: 0
     };
-    new Set(Object.keys(rF)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+    new Set(Object.keys(zs)), new Set(["rewards", "unreleasedSets", "playXpRates"])
   },
-  44314: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => zF
+  44416: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Os
     });
-    var KF = IF(147),
-      sF = IF(44316),
-      AF = IF(39251),
-      uF = IF(39247),
-      iF = IF(39241);
+    var Ps = qs(110),
+      as = qs(44425),
+      Ys = qs(39154),
+      bs = qs(39149),
+      gs = qs(39141);
 
-    function bF(FF) {
-      return (0, iF._)(FF, Number.POSITIVE_INFINITY)
+    function vs(ss) {
+      return (0, gs.T)(ss, Number.POSITIVE_INFINITY)
     }
 
-    function oF(FF) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bF(FF)).reduce(((cF, IF) => cF + (0, iF.Z)(FF.achievements[IF])), 0)
+    function Fs(ss) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vs(ss)).reduce(((Ms, qs) => Ms + (0, gs.P)(ss.achievements[qs])), 0)
     }
 
-    function rF(FF, cF, IF) {
-      return bF(FF).filter((KF => {
-        const sF = FF.achievements[KF].progress;
-        return (null === sF || void 0 === sF ? void 0 : sF.counter) === cF && sF.target > IF
+    function zs(ss, Ms, qs) {
+      return vs(ss).filter((Ps => {
+        const as = ss.achievements[Ps].progress;
+        return (null === as || void 0 === as ? void 0 : as.counter) === Ms && as.target > qs
       }))
     }
 
-    function GF(FF) {
-      const cF = cF => (0, sF.i)(FF.scope, cF),
-        IF = cF => (0, sF.i)(FF.scope, cF, "counter");
-      return Object.keys(FF.achievements).every(cF) && Object.keys(FF.counters).every(IF) ? FF : {
-        ...FF,
-        achievements: (0, KF.k)(FF.achievements, cF),
-        counters: (0, KF.k)(FF.counters, IF)
+    function Xs(ss) {
+      const Ms = Ms => (0, as.c)(ss.scope, Ms),
+        qs = Ms => (0, as.c)(ss.scope, Ms, "counter");
+      return Object.keys(ss.achievements).every(Ms) && Object.keys(ss.counters).every(qs) ? ss : {
+        ...ss,
+        achievements: (0, Ps.j)(ss.achievements, Ms),
+        counters: (0, Ps.j)(ss.counters, qs)
       }
     }
-    class kF {
-      constructor(FF, cF) {
-        this.shown = void 0, this.scopes = void 0, this.isScopeShown = FF => (0, AF.h)(FF) || null !== this.shown.getAchievementSet(FF), this.isKeyShown = FF => {
-          var cF;
-          const IF = null === (cF = (0, AF.l)(FF)) || void 0 === cF ? void 0 : cF.scope;
-          return void 0 !== IF && ((0, AF.h)(IF) || null !== this.shown.getDefinition(FF))
-        }, this.isCounterShown = FF => {
-          const cF = (0, AF.l)(FF);
-          if (!cF) return !1;
-          if ((0, AF.h)(cF.scope)) return !0;
-          const IF = this.shown.getAchievementSet(cF.scope);
-          return null !== IF && Object.hasOwn(IF.counters, cF.name)
+    class ds {
+      constructor(ss, Ms) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = ss => (0, Ys.j)(ss) || null !== this.shown.getAchievementSet(ss), this.isKeyShown = ss => {
+          var Ms;
+          const qs = null === (Ms = (0, Ys.k)(ss)) || void 0 === Ms ? void 0 : Ms.scope;
+          return void 0 !== qs && ((0, Ys.j)(qs) || null !== this.shown.getDefinition(ss))
+        }, this.isCounterShown = ss => {
+          const Ms = (0, Ys.k)(ss);
+          if (!Ms) return !1;
+          if ((0, Ys.j)(Ms.scope)) return !0;
+          const qs = this.shown.getAchievementSet(Ms.scope);
+          return null !== qs && Object.hasOwn(qs.counters, Ms.name)
         };
-        const IF = FF.sets.filter((IF => IF !== FF.globalSet && (0, sF.m)(cF, IF.scope))).map(GF),
-          KF = function(FF, cF) {
-            const IF = cF.reduce(((FF, cF) => FF + bF(cF).length), 0),
-              KF = cF.filter((FF => bF(FF).length > 0)).length,
-              sF = [...rF(FF, "achievements_unlocked", IF), ...rF(FF, "games_mastered", KF)],
-              AF = bF(FF).flatMap((cF => {
-                const IF = FF.achievements[cF].progress;
-                return "achievement_xp" === (null === IF || void 0 === IF ? void 0 : IF.counter) ? [{
-                  id: cF,
-                  target: IF.target
+        const qs = ss.sets.filter((qs => qs !== ss.globalSet && (0, as.g)(Ms, qs.scope))).map(Xs),
+          Ps = function(ss, Ms) {
+            const qs = Ms.reduce(((ss, Ms) => ss + vs(Ms).length), 0),
+              Ps = Ms.filter((ss => vs(ss).length > 0)).length,
+              as = [...zs(ss, "achievements_unlocked", qs), ...zs(ss, "games_mastered", Ps)],
+              Ys = vs(ss).flatMap((Ms => {
+                const qs = ss.achievements[Ms].progress;
+                return "achievement_xp" === (null === qs || void 0 === qs ? void 0 : qs.counter) ? [{
+                  id: Ms,
+                  target: qs.target
                 }] : []
-              })).sort(((FF, cF) => FF.target - cF.target)),
-              uF = bF(FF).filter((FF => !sF.includes(FF) && !AF.some((cF => cF.id === FF))));
-            let GF = oF(FF, uF) + cF.reduce(((FF, cF) => FF + oF(cF)), 0),
-              kF = 0;
-            for (; kF < AF.length && AF[kF].target <= GF;) GF += (0, iF.Z)(FF.achievements[AF[kF].id]), kF++;
-            if (sF.push(...AF.slice(kF).map((FF => FF.id))), 0 === sF.length) return FF;
-            const QF = {
-              ...FF.achievements
+              })).sort(((ss, Ms) => ss.target - Ms.target)),
+              bs = vs(ss).filter((ss => !as.includes(ss) && !Ys.some((Ms => Ms.id === ss))));
+            let Xs = Fs(ss, bs) + Ms.reduce(((ss, Ms) => ss + Fs(Ms)), 0),
+              ds = 0;
+            for (; ds < Ys.length && Ys[ds].target <= Xs;) Xs += (0, gs.P)(ss.achievements[Ys[ds].id]), ds++;
+            if (as.push(...Ys.slice(ds).map((ss => ss.id))), 0 === as.length) return ss;
+            const os = {
+              ...ss.achievements
             };
-            for (const iF of sF) delete QF[iF];
+            for (const gs of as) delete os[gs];
             return {
-              ...FF,
-              achievements: QF
+              ...ss,
+              achievements: os
             }
-          }(GF(FF.globalSet), IF),
-          kF = [KF, ...IF],
-          QF = kF.length === FF.sets.length && kF.every((cF => FF.sets.includes(cF)));
-        this.shown = QF ? FF : new uF.b(kF), this.scopes = kF.map((FF => {
+          }(Xs(ss.globalSet), qs),
+          ds = [Ps, ...qs],
+          os = ds.length === ss.sets.length && ds.every((Ms => ss.sets.includes(Ms)));
+        this.shown = os ? ss : new bs.e(ds), this.scopes = ds.map((ss => {
           let {
-            scope: cF
-          } = FF;
-          return cF
+            scope: Ms
+          } = ss;
+          return Ms
         }))
       }
     }
-    const QF = new WeakMap,
-      YF = 16;
+    const os = new WeakMap,
+      Bs = 16;
 
-    function zF(FF, cF) {
-      const IF = "all" === cF ? "*" : [...cF].sort().join(",");
-      let KF = QF.get(FF);
-      KF || (KF = new Map, QF.set(FF, KF));
-      let sF = KF.get(IF);
-      return sF || (KF.size >= YF && KF.clear(), sF = new kF(FF, cF), KF.set(IF, sF)), sF
+    function Os(ss, Ms) {
+      const qs = "all" === Ms ? "*" : [...Ms].sort().join(",");
+      let Ps = os.get(ss);
+      Ps || (Ps = new Map, os.set(ss, Ps));
+      let as = Ps.get(qs);
+      return as || (Ps.size >= Bs && Ps.clear(), as = new ds(ss, Ms), Ps.set(qs, as)), as
     }
   },
-  44321: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF
+  44433: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => gs
     });
-    var KF = IF(39251),
-      sF = IF(39241);
+    var Ps = qs(39154),
+      as = qs(39141);
 
-    function AF(FF, cF) {
-      var IF, AF;
-      const uF = (0, KF.l)(cF),
-        iF = uF && FF.getAchievementSet(uF.scope),
-        bF = null === (IF = FF.getDefinition(cF)) || void 0 === IF || null === (AF = IF.progress) || void 0 === AF ? void 0 : AF.counter;
-      return iF && void 0 !== bF ? (0, sF.S)(iF, bF).map((FF => (0, KF.d)(iF.scope, FF))) : []
+    function Ys(ss, Ms) {
+      var qs, Ys;
+      const bs = (0, Ps.k)(Ms),
+        gs = bs && ss.getAchievementSet(bs.scope),
+        vs = null === (qs = ss.getDefinition(Ms)) || void 0 === qs || null === (Ys = qs.progress) || void 0 === Ys ? void 0 : Ys.counter;
+      return gs && void 0 !== vs ? (0, as.K)(gs, vs).map((ss => (0, Ps.h)(gs.scope, ss))) : []
     }
 
-    function uF(FF, cF, IF) {
-      const KF = FF.indexOf(cF);
-      return KF >= 0 && KF < FF.indexOf(IF) ? IF : cF
+    function bs(ss, Ms, qs) {
+      const Ps = ss.indexOf(Ms);
+      return Ps >= 0 && Ps < ss.indexOf(qs) ? qs : Ms
     }
 
-    function iF(FF, cF, IF) {
-      const KF = AF(FF, cF),
-        sF = IF.map((FF => uF(KF, FF, cF)));
-      return [...new Set(sF)]
+    function gs(ss, Ms, qs) {
+      const Ps = Ys(ss, Ms),
+        as = qs.map((ss => bs(Ps, ss, Ms)));
+      return [...new Set(as)]
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

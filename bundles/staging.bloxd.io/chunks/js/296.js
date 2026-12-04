@@ -1,608 +1,608 @@
 export const id = 296;
 export const ids = [296];
 export const modules = {
-  44424: (FF, cF, IF) => {
-    IF.d(cF, {
-      noaDevTools: () => GF
+  44539: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      noaDevTools: () => Xs
     });
-    var KF = IF(40450),
-      sF = IF(40434),
-      AF = IF(2707),
-      uF = IF(2029),
-      iF = IF(44229);
+    var Ps = qs(40477),
+      as = qs(40456),
+      Ys = qs(2779),
+      bs = qs(2114),
+      gs = qs(44322);
 
-    function bF(FF) {
+    function vs(ss) {
       const {
-        UG: cF
-      } = FF, IF = cF.engine, KF = {
-        width: IF.getRenderWidth(),
-        height: IF.getRenderHeight()
+        OX: Ms
+      } = ss, qs = Ms.engine, Ps = {
+        width: qs.getRenderWidth(),
+        height: qs.getRenderHeight()
       };
       return {
-        canvas: IF.getRenderingCanvas(),
-        maxTextureSize: IF.getCaps().maxTextureSize,
-        yG: () => !FF.hG,
-        resize: (FF, cF) => {
-          IF.setSize(FF, cF)
+        canvas: qs.getRenderingCanvas(),
+        maxTextureSize: qs.getCaps().maxTextureSize,
+        XX: () => !ss.JX,
+        resize: (ss, Ms) => {
+          qs.setSize(ss, Ms)
         },
         restoreSize: () => {
-          IF.setSize(KF.width, KF.height), cF.resize()
+          qs.setSize(Ps.width, Ps.height), Ms.resize()
         },
-        onFrameDrawn: IF => {
-          const KF = () => {
-            cF.YL && IF()
+        onFrameDrawn: qs => {
+          const Ps = () => {
+            Ms.Qp && qs()
           };
-          return FF.on("afterRender", KF), () => {
-            FF.off("afterRender", KF)
+          return ss.on("afterRender", Ps), () => {
+            ss.off("afterRender", Ps)
           }
         }
       }
     }
-    var oF = IF(36289);
+    var Fs = qs(36286);
 
-    function rF(FF, cF) {
+    function zs(ss, Ms) {
       let {
-        width: oF,
-        height: rF,
-        colouring: GF
-      } = cF;
-      const kF = "normals" === GF,
-        QF = "depth" === GF;
-      return new Promise((cF => {
+        width: Fs,
+        height: zs,
+        colouring: Xs
+      } = Ms;
+      const ds = "normals" === Xs,
+        os = "depth" === Xs;
+      return new Promise((Ms => {
         try {
-          const YF = (0, AF.h)();
-          if (YF.UG.tz) return "screenshot" !== FF || null !== GF ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void cF()) : void(0, iF.g)(bF(YF), oF, rF).finally(cF);
-          const zF = YF.UG.engine,
-            BF = YF.UG.vN(),
-            JF = oF,
-            SF = rF;
-          Promise.all([Promise.all([IF.e(315), IF.e(316), IF.e(292)]).then((() => IF(67016))), Promise.all([IF.e(291), IF.e(290), IF.e(315), IF.e(316), IF.e(313), IF.e(317), IF.e(320), IF.e(663), IF.e(297)]).then((() => IF(67020))), Promise.all([IF.e(291), IF.e(290), IF.e(315), IF.e(316), IF.e(313), IF.e(323), IF.e(317), IF.e(325), IF.e(299)]).then((() => IF(67028))), IF.e(704).then((() => IF(67032))), Promise.all([IF.e(290), IF.e(286)]).then((() => IF(40068))), IF.e(314).then((() => IF(67034))), IF.e(295).then((() => IF(67043)))]).then((AF => {
+          const Bs = (0, Ys.h)();
+          if (Bs.OX.dO) return "screenshot" !== ss || null !== Xs ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void Ms()) : void(0, gs.f)(vs(Bs), Fs, zs).finally(Ms);
+          const Os = Bs.OX.engine,
+            is = Bs.OX.kN(),
+            Ds = Fs,
+            ts = zs;
+          Promise.all([Promise.all([qs.e(315), qs.e(316), qs.e(292)]).then((() => qs(67260))), Promise.all([qs.e(291), qs.e(290), qs.e(315), qs.e(316), qs.e(313), qs.e(317), qs.e(320), qs.e(663), qs.e(297)]).then((() => qs(67264))), Promise.all([qs.e(291), qs.e(290), qs.e(315), qs.e(316), qs.e(313), qs.e(323), qs.e(317), qs.e(325), qs.e(299)]).then((() => qs(67273))), qs.e(704).then((() => qs(67276))), Promise.all([qs.e(290), qs.e(286)]).then((() => qs(40063))), qs.e(314).then((() => qs(67280))), qs.e(295).then((() => qs(67285)))]).then((Ys => {
             const {
-              CreateScreenshotUsingRenderTarget: iF
-            } = AF[1], {
-              ShaderMaterial: bF
-            } = AF[2], {
-              ShaderLanguage: oF
-            } = AF[3], {
-              vY: rF
-            } = AF[4], {
-              registerDevtoolsShader: GF
-            } = AF[6], YF = oF.GLSL, VF = new Map, tF = BF.meshes.filter((FF => FF.material));
-            let RF = !1,
-              pF = null;
+              CreateScreenshotUsingRenderTarget: gs
+            } = Ys[1], {
+              ShaderMaterial: vs
+            } = Ys[2], {
+              ShaderLanguage: Fs
+            } = Ys[3], {
+              uB: zs
+            } = Ys[4], {
+              registerDevtoolsShader: Xs
+            } = Ys[6], Bs = Fs.GLSL, Gs = new Map, Zs = is.meshes.filter((ss => ss.material));
+            let Us = !1,
+              Qs = null;
 
-            function fF() {
-              var FF;
-              RF && (RF = !1, (0, KF.h)(BF.meshes, !1)), null === (FF = pF) || void 0 === FF || FF(), pF = null, tF.forEach((FF => {
-                const cF = VF.get(FF);
-                cF && (FF.material = cF)
+            function Ws() {
+              var ss;
+              Us && (Us = !1, (0, Ps.g)(is.meshes, !1)), null === (ss = Qs) || void 0 === ss || ss(), Qs = null, Zs.forEach((ss => {
+                const Ms = Gs.get(ss);
+                Ms && (ss.material = Ms)
               }))
             }
-            if (kF) {
-              const FF = [],
-                cF = [];
-              tF.forEach((IF => {
-                const KF = IF.name.toLowerCase(),
-                  sF = IF.iW().boundingBox.center,
-                  AF = BF.activeCamera.position.subtract(sF).length();
-                KF.includes("sky") || KF.includes("background") || KF.includes("environment") || AF > 1e3 ? cF.push(IF) : FF.push(IF)
-              })), GF("devtoolsNormal", YF);
-              const IF = new bF("normalMaterial", BF, "devtoolsNormal", {
+            if (ds) {
+              const ss = [],
+                Ms = [];
+              Zs.forEach((qs => {
+                const Ps = qs.name.toLowerCase(),
+                  as = qs.mw().boundingBox.center,
+                  Ys = is.activeCamera.position.subtract(as).length();
+                Ps.includes("sky") || Ps.includes("background") || Ps.includes("environment") || Ys > 1e3 ? Ms.push(qs) : ss.push(qs)
+              })), Xs("devtoolsNormal", Bs);
+              const qs = new vs("normalMaterial", is, "devtoolsNormal", {
                 attributes: ["position", "normal"],
                 uniforms: ["worldViewProjection", "world"],
-                shaderLanguage: YF
+                shaderLanguage: Bs
               });
-              GF("devtoolsWhite", YF);
-              const KF = new bF("whiteMaterial", BF, "devtoolsWhite", {
+              Xs("devtoolsWhite", Bs);
+              const Ps = new vs("whiteMaterial", is, "devtoolsWhite", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection"],
-                shaderLanguage: YF
+                shaderLanguage: Bs
               });
-              FF.forEach((FF => {
-                VF.set(FF, FF.material), FF.material = IF
-              })), cF.forEach((FF => {
-                VF.set(FF, FF.material), FF.material = KF
+              ss.forEach((ss => {
+                Gs.set(ss, ss.material), ss.material = qs
+              })), Ms.forEach((ss => {
+                Gs.set(ss, ss.material), ss.material = Ps
               }))
-            } else if (QF) {
-              GF("devtoolsDepth", YF);
-              const FF = BF.activeCamera.position;
-              let cF = 0,
-                IF = 1 / 0;
-              tF.forEach((KF => {
-                const sF = KF.name.toLowerCase();
-                if (sF.includes("sky") || sF.includes("background") || sF.includes("environment")) return;
-                const AF = KF.iW().boundingBox.center,
-                  uF = rF.TransformCoordinates(AF, KF.getWorldMatrix()),
-                  iF = FF.subtract(uF).length();
-                iF > 1e3 || (cF = Math.max(cF, iF), IF = Math.min(IF, iF))
+            } else if (os) {
+              Xs("devtoolsDepth", Bs);
+              const ss = is.activeCamera.position;
+              let Ms = 0,
+                qs = 1 / 0;
+              Zs.forEach((Ps => {
+                const as = Ps.name.toLowerCase();
+                if (as.includes("sky") || as.includes("background") || as.includes("environment")) return;
+                const Ys = Ps.mw().boundingBox.center,
+                  bs = zs.TransformCoordinates(Ys, Ps.getWorldMatrix()),
+                  gs = ss.subtract(bs).length();
+                gs > 1e3 || (Ms = Math.max(Ms, gs), qs = Math.min(qs, gs))
               }));
-              const KF = cF - IF;
-              cF += .1 * KF, IF = Math.max(0, IF - .1 * KF), console.log(`Depth range: min=${IF.toFixed(2)}, max=${cF.toFixed(2)}, range=${KF.toFixed(2)}`), KF < 1 && (cF = IF + 10);
-              const sF = new bF("depthMaterial", BF, "devtoolsDepth", {
+              const Ps = Ms - qs;
+              Ms += .1 * Ps, qs = Math.max(0, qs - .1 * Ps), console.log(`Depth range: min=${qs.toFixed(2)}, max=${Ms.toFixed(2)}, range=${Ps.toFixed(2)}`), Ps < 1 && (Ms = qs + 10);
+              const as = new vs("depthMaterial", is, "devtoolsDepth", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection", "world", "cameraPosition", "maxDepth", "minDepth"],
-                shaderLanguage: YF
+                shaderLanguage: Bs
               });
-              sF.setVector3("cameraPosition", FF), sF.setFloat("maxDepth", cF), sF.setFloat("minDepth", IF), tF.forEach((FF => {
-                VF.set(FF, FF.material), FF.material = sF
+              as.setVector3("cameraPosition", ss), as.setFloat("maxDepth", Ms), as.setFloat("minDepth", qs), Zs.forEach((ss => {
+                Gs.set(ss, ss.material), ss.material = as
               }))
             }
-            if ((0, KF.h)(BF.meshes, !0), RF = !0, "glb" === FF && (pF = (0, sF.c)(BF.meshes)), "screenshot" === FF) {
-              let FF = `bloxd-screenshot-${JF}x${SF}-${Date.now()}.png`;
-              kF ? FF = `bloxd-screenshot-normals-${JF}x${SF}-${Date.now()}.png` : QF && (FF = `bloxd-screenshot-depth-${JF}x${SF}-${Date.now()}.png`), iF(zF, BF.activeCamera, {
-                width: JF,
-                height: SF
-              }, (function(IF) {
-                fF(), fetch(IF).then((function(FF) {
-                  return FF.blob()
-                })).then((function(IF) {
-                  (0, uF.downloadBlob)(IF, FF), cF()
-                })).catch((function(FF) {
-                  console.error("Error processing screenshot:", FF), cF()
+            if ((0, Ps.g)(is.meshes, !0), Us = !0, "glb" === ss && (Qs = (0, as.d)(is.meshes)), "screenshot" === ss) {
+              let ss = `bloxd-screenshot-${Ds}x${ts}-${Date.now()}.png`;
+              ds ? ss = `bloxd-screenshot-normals-${Ds}x${ts}-${Date.now()}.png` : os && (ss = `bloxd-screenshot-depth-${Ds}x${ts}-${Date.now()}.png`), gs(Os, is.activeCamera, {
+                width: Ds,
+                height: ts
+              }, (function(qs) {
+                Ws(), fetch(qs).then((function(ss) {
+                  return ss.blob()
+                })).then((function(qs) {
+                  (0, bs.downloadBlob)(qs, ss), Ms()
+                })).catch((function(ss) {
+                  console.error("Error processing screenshot:", ss), Ms()
                 }))
               }), "image/png", void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, (function() {
-                console.error("Screenshot timed out"), fF(), cF()
+                console.error("Screenshot timed out"), Ws(), Ms()
               }))
             } else {
-              let FF = "bB";
-              kF ? FF = "scene-normals" : QF && (FF = "scene-depth"), kF || QF ? setTimeout((() => {
+              let ss = "mO";
+              ds ? ss = "scene-normals" : os && (ss = "scene-depth"), ds || os ? setTimeout((() => {
                 (async function() {
                   const {
-                    StandardMaterial: FF
-                  } = await Promise.all([IF.e(291), IF.e(290), IF.e(315), IF.e(316), IF.e(313), IF.e(323), IF.e(322), IF.e(298)]).then((() => IF(43718))), {
-                    Color3: cF
-                  } = await Promise.all([IF.e(291), IF.e(294)]).then((() => IF(40175))), KF = [], sF = [];
-                  if (tF.forEach((FF => {
-                      const cF = FF.name.toLowerCase(),
-                        IF = FF.iW().boundingBox.center,
-                        AF = BF.activeCamera.position.subtract(IF).length();
-                      cF.includes("sky") || cF.includes("background") || cF.includes("environment") || AF > 1e3 ? sF.push(FF) : KF.push(FF)
-                    })), kF) KF.forEach(((IF, KF) => {
-                    const sF = IF.getVerticesData("normal");
-                    if (sF) {
-                      const AF = [];
-                      for (let FF = 0; FF < sF.length; FF += 3) {
-                        const cF = Math.abs(sF[FF]),
-                          IF = Math.abs(sF[FF + 1]),
-                          KF = Math.abs(sF[FF + 2]);
-                        AF.push(cF, IF, KF, 1)
+                    StandardMaterial: ss
+                  } = await Promise.all([qs.e(291), qs.e(290), qs.e(315), qs.e(316), qs.e(313), qs.e(323), qs.e(322), qs.e(298)]).then((() => qs(43793))), {
+                    Color3: Ms
+                  } = await Promise.all([qs.e(291), qs.e(294)]).then((() => qs(40192))), Ps = [], as = [];
+                  if (Zs.forEach((ss => {
+                      const Ms = ss.name.toLowerCase(),
+                        qs = ss.mw().boundingBox.center,
+                        Ys = is.activeCamera.position.subtract(qs).length();
+                      Ms.includes("sky") || Ms.includes("background") || Ms.includes("environment") || Ys > 1e3 ? as.push(ss) : Ps.push(ss)
+                    })), ds) Ps.forEach(((qs, Ps) => {
+                    const as = qs.getVerticesData("normal");
+                    if (as) {
+                      const Ys = [];
+                      for (let ss = 0; ss < as.length; ss += 3) {
+                        const Ms = Math.abs(as[ss]),
+                          qs = Math.abs(as[ss + 1]),
+                          Ps = Math.abs(as[ss + 2]);
+                        Ys.push(Ms, qs, Ps, 1)
                       }
-                      IF.setVerticesData("color", AF);
-                      const uF = new FF(`vertexColorMat_${KF}`, BF);
-                      uF.disableLighting = !0, uF.emissiveColor = new cF(1, 1, 1), uF.specularColor = new cF(0, 0, 0), IF.material = uF
+                      qs.setVerticesData("color", Ys);
+                      const bs = new ss(`vertexColorMat_${Ps}`, is);
+                      bs.disableLighting = !0, bs.emissiveColor = new Ms(1, 1, 1), bs.specularColor = new Ms(0, 0, 0), qs.material = bs
                     }
-                  })), sF.forEach(((IF, KF) => {
-                    const sF = IF.getVerticesData("position");
-                    if (sF) {
-                      const AF = [],
-                        uF = sF.length / 3;
-                      for (let FF = 0; FF < uF; FF++) AF.push(1, 1, 1, 1);
-                      IF.setVerticesData("color", AF);
-                      const iF = new FF(`whiteMat_${KF}`, BF);
-                      iF.disableLighting = !0, iF.emissiveColor = new cF(1, 1, 1), iF.specularColor = new cF(0, 0, 0), IF.material = iF
+                  })), as.forEach(((qs, Ps) => {
+                    const as = qs.getVerticesData("position");
+                    if (as) {
+                      const Ys = [],
+                        bs = as.length / 3;
+                      for (let ss = 0; ss < bs; ss++) Ys.push(1, 1, 1, 1);
+                      qs.setVerticesData("color", Ys);
+                      const gs = new ss(`whiteMat_${Ps}`, is);
+                      gs.disableLighting = !0, gs.emissiveColor = new Ms(1, 1, 1), gs.specularColor = new Ms(0, 0, 0), qs.material = gs
                     }
                   }));
-                  else if (QF) {
-                    const IF = BF.activeCamera.position;
-                    let sF = 0,
-                      AF = 1 / 0;
-                    KF.forEach((FF => {
-                      const cF = FF.iW().boundingBox.center,
-                        KF = rF.TransformCoordinates(cF, FF.getWorldMatrix()),
-                        uF = IF.subtract(KF).length();
-                      sF = Math.max(sF, uF), AF = Math.min(AF, uF)
+                  else if (os) {
+                    const qs = is.activeCamera.position;
+                    let as = 0,
+                      Ys = 1 / 0;
+                    Ps.forEach((ss => {
+                      const Ms = ss.mw().boundingBox.center,
+                        Ps = zs.TransformCoordinates(Ms, ss.getWorldMatrix()),
+                        bs = qs.subtract(Ps).length();
+                      as = Math.max(as, bs), Ys = Math.min(Ys, bs)
                     }));
-                    const uF = sF - AF;
-                    sF += .1 * uF, AF = Math.max(0, AF - .1 * uF), uF < 1 && (sF = AF + 10), tF.forEach(((KF, uF) => {
-                      const iF = KF.name.toLowerCase(),
-                        bF = KF.iW().boundingBox.center,
-                        oF = rF.TransformCoordinates(bF, KF.getWorldMatrix()),
-                        GF = IF.subtract(oF).length();
-                      if (!(iF.includes("sky") || iF.includes("background") || iF.includes("environment") || GF > 1e3)) {
-                        const IF = 1 - Math.min(Math.max((GF - AF) / (sF - AF), 0), 1),
-                          iF = new FF(`depthMat_${uF}`, BF);
-                        iF.diffuseColor = new cF(IF, IF, IF), iF.specularColor = new cF(0, 0, 0), KF.material = iF
+                    const bs = as - Ys;
+                    as += .1 * bs, Ys = Math.max(0, Ys - .1 * bs), bs < 1 && (as = Ys + 10), Zs.forEach(((Ps, bs) => {
+                      const gs = Ps.name.toLowerCase(),
+                        vs = Ps.mw().boundingBox.center,
+                        Fs = zs.TransformCoordinates(vs, Ps.getWorldMatrix()),
+                        Xs = qs.subtract(Fs).length();
+                      if (!(gs.includes("sky") || gs.includes("background") || gs.includes("environment") || Xs > 1e3)) {
+                        const qs = 1 - Math.min(Math.max((Xs - Ys) / (as - Ys), 0), 1),
+                          gs = new ss(`depthMat_${bs}`, is);
+                        gs.diffuseColor = new Ms(qs, qs, qs), gs.specularColor = new Ms(0, 0, 0), Ps.material = gs
                       }
                     }))
                   }
-                })().then((() => Promise.all([IF.e(291), IF.e(290), IF.e(315), IF.e(316), IF.e(313), IF.e(323), IF.e(317), IF.e(322), IF.e(320), IF.e(312), IF.e(325), IF.e(340), IF.e(663), IF.e(303), IF.e(324), IF.e(289)]).then((() => IF(67046))))).then((cF => cF.GLTF2Export.GLBAsync(BF, FF))).then((FF => {
-                  fF(), FF.downloadFiles(), cF()
-                })).catch((FF => {
-                  console.error("Error exporting GLB:", FF), fF(), cF()
+                })().then((() => Promise.all([qs.e(291), qs.e(290), qs.e(315), qs.e(316), qs.e(313), qs.e(323), qs.e(317), qs.e(322), qs.e(320), qs.e(312), qs.e(325), qs.e(340), qs.e(663), qs.e(303), qs.e(324), qs.e(289)]).then((() => qs(67292))))).then((Ms => Ms.GLTF2Export.GLBAsync(is, ss))).then((ss => {
+                  Ws(), ss.downloadFiles(), Ms()
+                })).catch((ss => {
+                  console.error("Error exporting GLB:", ss), Ws(), Ms()
                 }))
-              }), 100) : Promise.all([IF.e(291), IF.e(290), IF.e(315), IF.e(316), IF.e(313), IF.e(323), IF.e(317), IF.e(322), IF.e(320), IF.e(312), IF.e(325), IF.e(340), IF.e(663), IF.e(303), IF.e(324), IF.e(289)]).then((() => IF(67046))).then((IF => {
-                IF.GLTF2Export.GLBAsync(BF, FF).then((FF => {
-                  fF(), FF.downloadFiles(), cF()
-                })).catch((FF => {
-                  console.error("Error exporting GLB:", FF), fF(), cF()
+              }), 100) : Promise.all([qs.e(291), qs.e(290), qs.e(315), qs.e(316), qs.e(313), qs.e(323), qs.e(317), qs.e(322), qs.e(320), qs.e(312), qs.e(325), qs.e(340), qs.e(663), qs.e(303), qs.e(324), qs.e(289)]).then((() => qs(67292))).then((qs => {
+                qs.GLTF2Export.GLBAsync(is, ss).then((ss => {
+                  Ws(), ss.downloadFiles(), Ms()
+                })).catch((ss => {
+                  console.error("Error exporting GLB:", ss), Ws(), Ms()
                 }))
-              })).catch((FF => {
-                console.error("Error importing serializers:", FF), fF(), cF()
+              })).catch((ss => {
+                console.error("Error importing serializers:", ss), Ws(), Ms()
               }))
             }
-          })).catch((FF => {
-            console.error("Error downloading the scene:", FF), cF()
+          })).catch((ss => {
+            console.error("Error downloading the scene:", ss), Ms()
           }))
-        } catch (YF) {
-          console.error("Error taking screenshot:", YF), cF()
+        } catch (Bs) {
+          console.error("Error taking screenshot:", Bs), Ms()
         }
       }))
     }
-    const GF = new class {
+    const Xs = new class {
       constructor() {
-        this.tools = oF.ALL_DEV_TOOLS
+        this.tools = Fs.ALL_DEV_TOOLS
       }
-      downloadScene(FF, cF) {
-        return rF(FF, cF)
+      downloadScene(ss, Ms) {
+        return zs(ss, Ms)
       }
-      async setAmbientLightIntensity(FF) {
+      async setAmbientLightIntensity(ss) {
         const {
-          Color3: cF
-        } = await Promise.all([IF.e(291), IF.e(294)]).then((() => IF(40175)));
-        (0, AF.h)().UG.vN().ambientColor = cF.FromArray([FF, FF, FF])
+          Color3: Ms
+        } = await Promise.all([qs.e(291), qs.e(294)]).then((() => qs(40192)));
+        (0, Ys.h)().OX.kN().ambientColor = Ms.FromArray([ss, ss, ss])
       }
-      capturePhoto(FF, cF, IF) {
-        return function(FF, cF, IF, KF) {
-          return (0, iF.e)(bF(FF), cF, IF, KF)
-        }((0, AF.h)(), FF, cF, IF)
+      capturePhoto(ss, Ms, qs) {
+        return function(ss, Ms, qs, Ps) {
+          return (0, gs.d)(vs(ss), Ms, qs, Ps)
+        }((0, Ys.h)(), ss, Ms, qs)
       }
       snapshotNextFrame() {
-        return (0, iF.i)(bF((0, AF.h)()))
+        return (0, gs.h)(vs((0, Ys.h)()))
       }
     }
   },
-  44229: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF,
-      g: () => oF,
-      i: () => bF
+  44322: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => gs,
+      f: () => Fs,
+      h: () => vs
     });
-    var KF = IF(2044);
-    const sF = 33177600,
-      AF = 3e4;
-    let uF = !1;
+    var Ps = qs(2126);
+    const as = 33177600,
+      Ys = 3e4;
+    let bs = !1;
 
-    function iF(FF, cF, IF) {
-      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    function gs(ss, Ms, qs) {
+      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        scale: iF = 1,
-        type: bF = "image/png",
-        quality: oF
-      } = KF;
-      return FF.yG() ? uF ? Promise.reject(new Error("A screenshot is already being taken")) : (uF = !0, new Promise(((KF, rF) => {
-        let GF, kF = 2,
-          QF = null;
-        const YF = () => {
-          var cF;
-          uF = !1, null === (cF = QF) || void 0 === cF || cF(), clearTimeout(GF);
+        scale: gs = 1,
+        type: vs = "image/png",
+        quality: Fs
+      } = Ps;
+      return ss.XX() ? bs ? Promise.reject(new Error("A screenshot is already being taken")) : (bs = !0, new Promise(((Ps, zs) => {
+        let Xs, ds = 2,
+          os = null;
+        const Bs = () => {
+          var Ms;
+          bs = !1, null === (Ms = os) || void 0 === Ms || Ms(), clearTimeout(Xs);
           try {
-            FF.restoreSize()
-          } catch (IF) {
-            console.error("A screenshot couldn't size the canvas back", IF)
+            ss.restoreSize()
+          } catch (qs) {
+            console.error("A screenshot couldn't size the canvas back", qs)
           }
         };
-        GF = setTimeout((() => {
-          YF(), rF(new Error("No frame was drawn to capture"))
-        }), AF);
+        Xs = setTimeout((() => {
+          Bs(), zs(new Error("No frame was drawn to capture"))
+        }), Ys);
         try {
-          const KF = function(FF, cF, IF) {
-            const KF = Math.max(1, FF),
-              AF = Math.max(1, cF),
-              uF = Math.min(1, IF / Math.max(KF, AF), Math.sqrt(sF / (KF * AF)));
+          const Ps = function(ss, Ms, qs) {
+            const Ps = Math.max(1, ss),
+              Ys = Math.max(1, Ms),
+              bs = Math.min(1, qs / Math.max(Ps, Ys), Math.sqrt(as / (Ps * Ys)));
             return {
-              width: Math.max(1, Math.floor(KF * uF)),
-              height: Math.max(1, Math.floor(AF * uF))
+              width: Math.max(1, Math.floor(Ps * bs)),
+              height: Math.max(1, Math.floor(Ys * bs))
             }
-          }(cF, IF, FF.maxTextureSize);
-          FF.resize(KF.width, KF.height, iF * KF.width / Math.max(1, cF))
-        } catch (zF) {
-          return YF(), void rF(zF)
+          }(Ms, qs, ss.maxTextureSize);
+          ss.resize(Ps.width, Ps.height, gs * Ps.width / Math.max(1, Ms))
+        } catch (Os) {
+          return Bs(), void zs(Os)
         }
-        QF = FF.onFrameDrawn((() => {
-          if (kF--, kF > 0) return;
+        os = ss.onFrameDrawn((() => {
+          if (ds--, ds > 0) return;
           const {
-            canvas: cF
-          } = FF, IF = {
-            width: cF.width,
-            height: cF.height
+            canvas: Ms
+          } = ss, qs = {
+            width: Ms.width,
+            height: Ms.height
           };
           try {
-            "toBlob" in cF ? cF.toBlob((FF => {
-              FF ? KF({
-                blob: FF,
-                ...IF
-              }) : rF(new Error("The canvas gave no image"))
-            }), bF, oF) : cF.convertToBlob({
-              type: bF,
-              quality: oF
-            }).then((FF => {
-              KF({
-                blob: FF,
-                ...IF
+            "toBlob" in Ms ? Ms.toBlob((ss => {
+              ss ? Ps({
+                blob: ss,
+                ...qs
+              }) : zs(new Error("The canvas gave no image"))
+            }), vs, Fs) : Ms.convertToBlob({
+              type: vs,
+              quality: Fs
+            }).then((ss => {
+              Ps({
+                blob: ss,
+                ...qs
               })
-            }), rF)
-          } catch (zF) {
-            rF(zF)
+            }), zs)
+          } catch (Os) {
+            zs(Os)
           } finally {
-            YF()
+            Bs()
           }
         }))
       }))) : Promise.reject(new Error("Screenshots need a game to be running"))
     }
 
-    function bF(FF) {
-      return FF.yG() ? new Promise(((cF, IF) => {
-        let KF;
-        const sF = FF.onFrameDrawn((() => {
-          sF(), clearTimeout(KF), createImageBitmap(FF.canvas).then(cF, IF)
+    function vs(ss) {
+      return ss.XX() ? new Promise(((Ms, qs) => {
+        let Ps;
+        const as = ss.onFrameDrawn((() => {
+          as(), clearTimeout(Ps), createImageBitmap(ss.canvas).then(Ms, qs)
         }));
-        KF = setTimeout((() => {
-          sF(), IF(new Error("No frame was drawn to take"))
-        }), AF)
+        Ps = setTimeout((() => {
+          as(), qs(new Error("No frame was drawn to take"))
+        }), Ys)
       })) : Promise.reject(new Error("No game is drawing"))
     }
-    async function oF(FF, cF, IF) {
+    async function Fs(ss, Ms, qs) {
       try {
-        const sF = await iF(FF, cF, IF);
-        (0, KF.d)(sF.blob, `bloxd-screenshot-${sF.width}x${sF.height}-${Date.now()}.png`)
-      } catch (sF) {
-        console.error("Error taking screenshot:", sF)
+        const as = await gs(ss, Ms, qs);
+        (0, Ps.d)(as.blob, `bloxd-screenshot-${as.width}x${as.height}-${Date.now()}.png`)
+      } catch (as) {
+        console.error("Error taking screenshot:", as)
       }
     }
   },
-  40450: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => oF,
-      h: () => iF,
-      j: () => uF
+  40477: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => Fs,
+      g: () => gs,
+      k: () => bs
     });
-    var KF = IF(40443),
-      sF = IF(40456);
-    let AF = 0;
+    var Ps = qs(40470),
+      as = qs(40479);
+    let Ys = 0;
 
-    function uF(FF, cF) {
-      const IF = FF;
-      IF._noaFaceGroups = null !== cF && void 0 !== cF ? cF : null, IF._noaFaceEpoch = -1, IF._noaFaceMask = -1, IF._noaFaceCount = -1, IF._noaFaceMaterial = null;
-      const KF = FF.dL;
-      KF && 1 === KF.length && (KF[0].indexStart = 0, KF[0].indexCount = FF.getTotalIndices())
+    function bs(ss, Ms) {
+      const qs = ss;
+      qs._noaFaceGroups = null !== Ms && void 0 !== Ms ? Ms : null, qs._noaFaceEpoch = -1, qs._noaFaceMask = -1, qs._noaFaceCount = -1, qs._noaFaceMaterial = null;
+      const Ps = ss.iH;
+      Ps && 1 === Ps.length && (Ps[0].indexStart = 0, Ps[0].indexCount = ss.getTotalIndices())
     }
 
-    function iF(FF, cF) {
-      if (cF) {
-        AF++;
-        for (const cF of FF) {
-          const FF = cF._noaFaceGroups;
-          FF && uF(cF, FF)
+    function gs(ss, Ms) {
+      if (Ms) {
+        Ys++;
+        for (const Ms of ss) {
+          const ss = Ms._noaFaceGroups;
+          ss && bs(Ms, ss)
         }
-      } else AF = Math.max(0, AF - 1)
+      } else Ys = Math.max(0, Ys - 1)
     }
 
-    function bF(FF, cF, IF) {
-      let sF = -1,
-        AF = 0;
-      for (let uF = 0; uF < KF.e; uF++) {
-        const IF = FF[uF],
-          iF = FF[uF + 1];
-        iF > IF && cF & 1 << KF.c[uF] && (sF < 0 && (sF = IF), AF = iF)
+    function vs(ss, Ms, qs) {
+      let as = -1,
+        Ys = 0;
+      for (let bs = 0; bs < Ps.f; bs++) {
+        const qs = ss[bs],
+          gs = ss[bs + 1];
+        gs > qs && Ms & 1 << Ps.c[bs] && (as < 0 && (as = qs), Ys = gs)
       }
-      return sF < 0 ? (IF[0] = 0, IF[1] = 0, 0) : (IF[0] = sF, IF[1] = AF - sF, AF - sF)
+      return as < 0 ? (qs[0] = 0, qs[1] = 0, 0) : (qs[0] = as, qs[1] = Ys - as, Ys - as)
     }
-    class oF {
-      constructor(FF, cF) {
-        this.qG = FF, this.engine = cF, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
+    class Fs {
+      constructor(ss, Ms) {
+        this.bX = ss, this.engine = Ms, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
       }
-      apply(FF, cF) {
-        if (!cF) return;
-        const IF = cF.getProjectionMatrix().m,
-          uF = 0 === AF && 0 === IF[15],
-          iF = cF.globalPosition,
+      apply(ss, Ms) {
+        if (!Ms) return;
+        const qs = Ms.getProjectionMatrix().m,
+          bs = 0 === Ys && 0 === qs[15],
+          gs = Ms.globalPosition,
           {
-            engine: oF
+            engine: Fs
           } = this,
-          rF = uF ? (0, sF.c)(IF, oF.getRenderWidth(), oF.getRenderHeight()) : 0;
-        iF.x === this.eyeX && iF.y === this.eyeY && iF.z === this.eyeZ && rF === this.focalPx && uF === this.culling || (this.epoch++, this.eyeX = iF.x, this.eyeY = iF.y, this.eyeZ = iF.z, this.focalPx = rF, this.culling = uF);
+          zs = bs ? (0, as.d)(qs, Fs.getRenderWidth(), Fs.getRenderHeight()) : 0;
+        gs.x === this.eyeX && gs.y === this.eyeY && gs.z === this.eyeZ && zs === this.focalPx && bs === this.culling || (this.epoch++, this.eyeX = gs.x, this.eyeY = gs.y, this.eyeZ = gs.z, this.focalPx = zs, this.culling = bs);
         const {
-          epoch: GF,
-          range: kF
-        } = this, QF = this.qG / 2, YF = QF * Math.sqrt(3), zF = FF.data, BF = FF.length;
-        let JF = 0;
-        for (let AF = 0; AF < BF; AF++) {
-          const FF = zF[AF],
-            cF = FF._noaFaceGroups;
-          if (cF && (FF._noaFaceEpoch !== GF || FF._noaFaceMaterial !== FF.material)) {
-            FF._noaFaceEpoch = GF, FF._noaFaceMaterial = FF.material;
-            const IF = FF.dL,
-              AF = IF && 1 === IF.length ? IF[0] : null;
-            let oF = -1;
-            if (uF && AF && (0, KF.n)(FF.material)) {
-              const IF = FF.position,
-                KF = iF.x - IF.x,
-                AF = iF.y - IF.y,
-                uF = iF.z - IF.z,
-                bF = KF - QF,
-                GF = AF - QF,
-                kF = uF - QF,
-                zF = Math.sqrt(bF * bF + GF * GF + kF * kF) + YF;
-              oF = (0, sF.f)(cF, KF, AF, uF, (0, sF.d)(zF, rF))
+          epoch: Xs,
+          range: ds
+        } = this, os = this.bX / 2, Bs = os * Math.sqrt(3), Os = ss.data, is = ss.length;
+        let Ds = 0;
+        for (let Ys = 0; Ys < is; Ys++) {
+          const ss = Os[Ys],
+            Ms = ss._noaFaceGroups;
+          if (Ms && (ss._noaFaceEpoch !== Xs || ss._noaFaceMaterial !== ss.material)) {
+            ss._noaFaceEpoch = Xs, ss._noaFaceMaterial = ss.material;
+            const qs = ss.iH,
+              Ys = qs && 1 === qs.length ? qs[0] : null;
+            let Fs = -1;
+            if (bs && Ys && (0, Ps.v)(ss.material)) {
+              const qs = ss.position,
+                Ps = gs.x - qs.x,
+                Ys = gs.y - qs.y,
+                bs = gs.z - qs.z,
+                vs = Ps - os,
+                Xs = Ys - os,
+                ds = bs - os,
+                Os = Math.sqrt(vs * vs + Xs * Xs + ds * ds) + Bs;
+              Fs = (0, as.g)(Ms, Ps, Ys, bs, (0, as.e)(Os, zs))
             }
-            if (AF && oF !== FF._noaFaceMask) {
-              FF._noaFaceMask = oF;
-              let IF = 0,
-                sF = cF[KF.e]; - 1 !== oF && (sF = bF(cF, oF, kF), IF = kF[0]), FF._noaFaceCount = sF, AF.indexStart = 6 * IF, AF.indexCount = 6 * sF, AF.setBoundingInfo(FF.iW())
+            if (Ys && Fs !== ss._noaFaceMask) {
+              ss._noaFaceMask = Fs;
+              let qs = 0,
+                as = Ms[Ps.f]; - 1 !== Fs && (as = vs(Ms, Fs, ds), qs = ds[0]), ss._noaFaceCount = as, Ys.indexStart = 6 * qs, Ys.indexCount = 6 * as, Ys.setBoundingInfo(ss.mw())
             }
           }
-          cF && 0 === FF._noaFaceCount || (zF[JF++] = FF)
+          Ms && 0 === ss._noaFaceCount || (Os[Ds++] = ss)
         }
-        FF.length = JF
+        ss.length = Ds
       }
     }
   },
-  40434: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => bF,
-      d: () => iF
+  40456: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => vs,
+      f: () => gs
     });
-    const KF = new WeakSet;
-    let sF = 0;
-    const AF = new Set;
+    const Ps = new WeakSet;
+    let as = 0;
+    const Ys = new Set;
 
-    function uF(FF, cF) {
-      FF._data = cF
+    function bs(ss, Ms) {
+      ss._data = Ms
     }
 
-    function iF(FF) {
-      var cF, IF;
-      (null !== (cF = null === (IF = FF.getBuffer()) || void 0 === IF ? void 0 : IF.capacity) && void 0 !== cF ? cF : 0) > 0 && (KF.add(FF), 0 === sF ? uF(FF, null) : AF.add(FF))
+    function gs(ss) {
+      var Ms, qs;
+      (null !== (Ms = null === (qs = ss.getBuffer()) || void 0 === qs ? void 0 : qs.capacity) && void 0 !== Ms ? Ms : 0) > 0 && (Ps.add(ss), 0 === as ? bs(ss, null) : Ys.add(ss))
     }
 
-    function bF(FF) {
-      sF++;
-      for (const IF of function(FF) {
-          const cF = new Set;
-          for (const sF of FF) {
-            const FF = sF.geometry;
-            for (const sF of Object.values(null !== (IF = null === FF || void 0 === FF ? void 0 : FF.getVertexBuffers()) && void 0 !== IF ? IF : {})) {
-              var IF;
-              const FF = sF.getWrapperBuffer();
-              KF.has(FF) && cF.add(FF)
+    function vs(ss) {
+      as++;
+      for (const qs of function(ss) {
+          const Ms = new Set;
+          for (const as of ss) {
+            const ss = as.geometry;
+            for (const as of Object.values(null !== (qs = null === ss || void 0 === ss ? void 0 : ss.getVertexBuffers()) && void 0 !== qs ? qs : {})) {
+              var qs;
+              const ss = as.getWrapperBuffer();
+              Ps.has(ss) && Ms.add(ss)
             }
           }
-          return cF
-        }(FF)) IF.getData() || oF(IF), AF.add(IF);
-      let cF = !0;
+          return Ms
+        }(ss)) qs.getData() || Fs(qs), Ys.add(qs);
+      let Ms = !0;
       return () => {
-        if (cF && (cF = !1, sF--, 0 === sF)) {
-          for (const FF of AF) uF(FF, null);
-          AF.clear()
+        if (Ms && (Ms = !1, as--, 0 === as)) {
+          for (const ss of Ys) bs(ss, null);
+          Ys.clear()
         }
       }
     }
 
-    function oF(FF) {
-      const cF = FF.getBuffer();
-      if (!cF || !(cF.capacity > 0)) return;
-      const IF = FF._engine,
-        KF = new Uint8Array(cF.capacity);
-      IF.bindArrayBuffer(cF), IF._gl.getBufferSubData(IF._gl.ARRAY_BUFFER, 0, KF), IF._resetVertexBufferBinding(), uF(FF, KF)
+    function Fs(ss) {
+      const Ms = ss.getBuffer();
+      if (!Ms || !(Ms.capacity > 0)) return;
+      const qs = ss._engine,
+        Ps = new Uint8Array(Ms.capacity);
+      qs.bindArrayBuffer(Ms), qs._gl.getBufferSubData(qs._gl.ARRAY_BUFFER, 0, Ps), qs._resetVertexBufferBinding(), bs(ss, Ps)
     }
   },
-  40443: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => uF,
-      e: () => AF,
-      g: () => bF,
-      k: () => KF,
-      l: () => iF,
-      m: () => sF,
-      n: () => oF
+  40470: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => bs,
+      f: () => Ys,
+      h: () => vs,
+      k: () => Ps,
+      n: () => gs,
+      r: () => as,
+      v: () => Fs
     });
-    const KF = 6,
-      sF = [0, 2, 4, 1, 3, 5, 0, 2],
-      AF = 6,
-      uF = [1, 0, 3, 2, 5, 4];
-    for (let rF = AF; rF < sF.length; rF++)
-      if (sF[rF] !== sF[rF - AF]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
-    const iF = sF.length + 1,
-      bF = (() => {
-        const FF = [];
-        for (let cF = 0; cF < AF; cF++) FF[sF[cF]] = cF;
-        return FF
+    const Ps = 6,
+      as = [0, 2, 4, 1, 3, 5, 0, 2],
+      Ys = 6,
+      bs = [1, 0, 3, 2, 5, 4];
+    for (let zs = Ys; zs < as.length; zs++)
+      if (as[zs] !== as[zs - Ys]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
+    const gs = as.length + 1,
+      vs = (() => {
+        const ss = [];
+        for (let Ms = 0; Ms < Ys; Ms++) ss[as[Ms]] = Ms;
+        return ss
       })();
 
-    function oF(FF) {
-      return !!FF && FF.backFaceCulling && (0 === FF.transparencyMode || 1 === FF.transparencyMode)
+    function Fs(ss) {
+      return !!ss && ss.backFaceCulling && (0 === ss.transparencyMode || 1 === ss.transparencyMode)
     }
   },
-  40456: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => iF,
-      d: () => bF,
-      e: () => rF,
-      f: () => oF,
-      h: () => YF
+  40479: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => gs,
+      e: () => vs,
+      f: () => zs,
+      g: () => Fs,
+      j: () => Bs
     });
-    var KF = IF(40443);
-    const sF = 1 / 16,
-      AF = 1 / 64,
-      uF = 2048;
-    KF.k;
+    var Ps = qs(40470);
+    const as = 1 / 16,
+      Ys = 1 / 64,
+      bs = 2048;
+    Ps.k;
 
-    function iF(FF, cF, IF) {
-      return Math.min(Math.abs(FF[0] * cF), Math.abs(FF[5] * IF)) / 2
+    function gs(ss, Ms, qs) {
+      return Math.min(Math.abs(ss[0] * Ms), Math.abs(ss[5] * qs)) / 2
     }
 
-    function bF(FF, cF) {
-      return sF + AF * FF * FF / cF
+    function vs(ss, Ms) {
+      return as + Ys * ss * ss / Ms
     }
 
-    function oF(FF, cF, IF, sF, AF) {
-      const uF = KF.l;
-      return rF(FF[uF], FF[uF + 1], FF[uF + 2], FF[uF + 3], FF[uF + 4], FF[uF + 5], cF, IF, sF, AF)
+    function Fs(ss, Ms, qs, as, Ys) {
+      const bs = Ps.n;
+      return zs(ss[bs], ss[bs + 1], ss[bs + 2], ss[bs + 3], ss[bs + 4], ss[bs + 5], Ms, qs, as, Ys)
     }
 
-    function rF(FF, cF, IF, KF, sF, AF, uF, iF, bF, oF) {
-      return (uF <= FF - oF ? 0 : 1) | (uF >= cF + oF ? 0 : 2) | (iF <= IF - oF ? 0 : 4) | (iF >= KF + oF ? 0 : 8) | (bF <= sF - oF ? 0 : 16) | (bF >= AF + oF ? 0 : 32)
+    function zs(ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs) {
+      return (bs <= ss - Fs ? 0 : 1) | (bs >= Ms + Fs ? 0 : 2) | (gs <= qs - Fs ? 0 : 4) | (gs >= Ps + Fs ? 0 : 8) | (vs <= as - Fs ? 0 : 16) | (vs >= Ys + Fs ? 0 : 32)
     }
-    const GF = (() => {
-        const FF = [];
-        for (let cF = 0; cF < KF.m.length; cF++) {
-          let IF = 0;
-          for (let sF = cF + 1; sF <= KF.m.length; sF++) {
-            const AF = 1 << KF.m[sF - 1];
-            if (IF & AF) break;
-            IF |= AF, FF.push({
-              start: cF,
-              end: sF,
-              Ds: IF
+    const Xs = (() => {
+        const ss = [];
+        for (let Ms = 0; Ms < Ps.r.length; Ms++) {
+          let qs = 0;
+          for (let as = Ms + 1; as <= Ps.r.length; as++) {
+            const Ys = 1 << Ps.r[as - 1];
+            if (qs & Ys) break;
+            qs |= Ys, ss.push({
+              start: Ms,
+              end: as,
+              Ea: qs
             })
           }
         }
-        return FF
+        return ss
       })(),
-      kF = [];
+      ds = [];
 
-    function QF(FF, cF) {
-      const IF = KF.g[cF];
-      return FF[IF + 1] - FF[IF]
+    function os(ss, Ms) {
+      const qs = Ps.h[Ms];
+      return ss[qs + 1] - ss[qs]
     }
 
-    function YF(FF, cF, IF) {
-      let sF = 0;
-      for (let uF = 0; uF < KF.k; uF++) QF(FF, uF) > 0 && (sF |= 1 << uF);
-      if (0 === (cF &= sF)) return 0;
-      if (cF === sF) return IF[0] = 0, IF[1] = FF[KF.e], 1;
-      let AF = null,
-        iF = 1 / 0;
-      for (const oF of function(FF) {
-          let cF = kF[FF];
-          if (cF) return cF;
-          const IF = new Map,
-            KF = (FF, cF) => {
-              const KF = 4 * FF + cF.length / 2;
-              IF.has(KF) || IF.set(KF, {
-                Ds: FF,
-                windows: cF
+    function Bs(ss, Ms, qs) {
+      let as = 0;
+      for (let bs = 0; bs < Ps.k; bs++) os(ss, bs) > 0 && (as |= 1 << bs);
+      if (0 === (Ms &= as)) return 0;
+      if (Ms === as) return qs[0] = 0, qs[1] = ss[Ps.f], 1;
+      let Ys = null,
+        gs = 1 / 0;
+      for (const Fs of function(ss) {
+          let Ms = ds[ss];
+          if (Ms) return Ms;
+          const qs = new Map,
+            Ps = (ss, Ms) => {
+              const Ps = 4 * ss + Ms.length / 2;
+              qs.has(Ps) || qs.set(Ps, {
+                Ea: ss,
+                windows: Ms
               })
             };
-          for (const AF of GF)
-            if ((AF.Ds & FF) === FF && KF(AF.Ds, [AF.start, AF.end]), 0 !== (AF.Ds & FF))
-              for (const cF of GF) cF.start < AF.end || 0 !== (AF.Ds & cF.Ds) || 0 === (cF.Ds & FF) || ((AF.Ds | cF.Ds) & FF) !== FF || KF(AF.Ds | cF.Ds, [AF.start, AF.end, cF.start, cF.end]);
-          const sF = [...IF.values()];
-          return cF = sF.filter((FF => !sF.some((cF => cF !== FF && (cF.Ds & FF.Ds) === cF.Ds && cF.windows.length <= FF.windows.length)))), kF[FF] = cF, cF
-        }(cF)) {
-        let IF = (oF.windows.length / 2 - 1) * uF;
-        const bF = oF.Ds & ~cF & sF;
-        for (let cF = 0; cF < KF.k; cF++) bF & 1 << cF && (IF += QF(FF, cF));
-        IF < iF && (AF = oF, iF = IF)
+          for (const Ys of Xs)
+            if ((Ys.Ea & ss) === ss && Ps(Ys.Ea, [Ys.start, Ys.end]), 0 !== (Ys.Ea & ss))
+              for (const Ms of Xs) Ms.start < Ys.end || 0 !== (Ys.Ea & Ms.Ea) || 0 === (Ms.Ea & ss) || ((Ys.Ea | Ms.Ea) & ss) !== ss || Ps(Ys.Ea | Ms.Ea, [Ys.start, Ys.end, Ms.start, Ms.end]);
+          const as = [...qs.values()];
+          return Ms = as.filter((ss => !as.some((Ms => Ms !== ss && (Ms.Ea & ss.Ea) === Ms.Ea && Ms.windows.length <= ss.windows.length)))), ds[ss] = Ms, Ms
+        }(Ms)) {
+        let qs = (Fs.windows.length / 2 - 1) * bs;
+        const vs = Fs.Ea & ~Ms & as;
+        for (let Ms = 0; Ms < Ps.k; Ms++) vs & 1 << Ms && (qs += os(ss, Ms));
+        qs < gs && (Ys = Fs, gs = qs)
       }
-      const bF = AF.windows;
-      for (let KF = 0; KF < bF.length; KF += 2) {
-        const cF = FF[bF[KF]];
-        IF[KF] = cF, IF[KF + 1] = FF[bF[KF + 1]] - cF
+      const vs = Ys.windows;
+      for (let Ps = 0; Ps < vs.length; Ps += 2) {
+        const Ms = ss[vs[Ps]];
+        qs[Ps] = Ms, qs[Ps + 1] = ss[vs[Ps + 1]] - Ms
       }
-      return bF.length / 2
+      return vs.length / 2
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

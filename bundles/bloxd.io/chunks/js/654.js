@@ -1,34 +1,34 @@
 export const id = 654;
 export const ids = [654];
 export const modules = {
-  56321: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      openSeasonPassRewardsCreditedPopup: () => uF
+  56417: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      openSeasonPassRewardsCreditedPopup: () => bs
     });
-    var KF = IF(1590),
-      sF = IF(1598),
-      AF = IF(1490);
+    var Ps = qs(1666),
+      as = qs(1673),
+      Ys = qs(1552);
 
-    function uF(FF) {
-      KF.NotificationProvider.showCustomPopup({
-        body: cF => (0, AF.jsx)(sF.f, {
+    function bs(ss) {
+      Ps.NotificationProvider.showCustomPopup({
+        body: Ms => (0, Ys.jsx)(as.i, {
           className: "SeasonPassRewardsCreditedPopup",
           title: "seasonPass:rewardsCreditedTitle",
           subtitle: "seasonPass:rewardsCreditedText",
           confirm: {
             text: "general:ok",
-            onClick: cF
+            onClick: Ms
           },
-          children: (0, AF.jsx)("ul", {
+          children: (0, Ys.jsx)("ul", {
             className: "SeasonPassRewardsCreditedList",
-            children: FF.map((FF => {
+            children: ss.map((ss => {
               let {
-                name: cF,
-                amount: IF
-              } = FF;
-              return (0, AF.jsx)("li", {
-                children: `+${IF.toLocaleString()} ${cF}`
-              }, cF)
+                name: Ms,
+                amount: qs
+              } = ss;
+              return (0, Ys.jsx)("li", {
+                children: `+${qs.toLocaleString()} ${Ms}`
+              }, Ms)
             }))
           })
         }),
@@ -38,4 +38,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

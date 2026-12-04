@@ -1,84 +1,84 @@
 export const id = 235;
 export const ids = [235, 236];
 export const modules = {
-  36228: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      reportJsMainStall: () => iF,
-      resetJsMainStallReport: () => bF
+  36235: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      reportJsMainStall: () => gs,
+      resetJsMainStallReport: () => vs
     });
-    var KF = IF(36235),
-      sF = IF(2065),
-      AF = IF(36243);
-    let uF = !1;
+    var Ps = qs(36240),
+      as = qs(2168),
+      Ys = qs(36248);
+    let bs = !1;
 
-    function iF(FF, cF, IF, iF) {
-      uF || (uF = !0, (0, sF.reportClientError)("wasm_load", (0, AF.e)(FF, cF, IF, iF, (0, AF.g)()), "JS-mainStall", !0, KF.CAPPED_COUNTS_VISIT_CAP))
+    function gs(ss, Ms, qs, gs) {
+      bs || (bs = !0, (0, as.reportClientError)("wasm_load", (0, Ys.c)(ss, Ms, qs, gs, (0, Ys.f)()), "JS-mainStall", !0, Ps.CAPPED_COUNTS_VISIT_CAP))
     }
 
-    function bF() {
-      uF = !1
+    function vs() {
+      bs = !1
     }
   },
-  36243: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF,
-      g: () => uF
+  36248: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => gs,
+      f: () => bs
     });
-    var KF = IF(922),
-      sF = IF(804),
-      AF = IF(36251);
+    var Ps = qs(951),
+      as = qs(821),
+      Ys = qs(36251);
 
-    function uF() {
-      var FF, cF, IF;
-      return null !== (FF = (0, KF.l)(null !== (cF = null === (IF = (0, sF.l)()) || void 0 === IF ? void 0 : IF.renderer) && void 0 !== cF ? cF : null, (0, sF.j)())) && void 0 !== FF ? FF : "unknown"
+    function bs() {
+      var ss, Ms, qs;
+      return null !== (ss = (0, Ps.j)(null !== (Ms = null === (qs = (0, as.l)()) || void 0 === qs ? void 0 : qs.renderer) && void 0 !== Ms ? Ms : null, (0, as.j)())) && void 0 !== ss ? ss : "unknown"
     }
 
-    function iF(FF, cF, IF, KF, sF) {
-      const uF = null === cF ? "untimed" : `${Math.round(cF)} ms`;
-      return `frames stalled, ${IF}, gpu ${(0,AF.d)(sF)}, blocking ${uF}, drawn ${Math.round(FF)} ms apart, timers ${KF.timers}, timer gap ${Math.round(KF.longestGapMs)} ms`
+    function gs(ss, Ms, qs, Ps, as) {
+      const bs = null === Ms ? "untimed" : `${Math.round(Ms)} ms`;
+      return `frames stalled, ${qs}, gpu ${(0,Ys.b)(as)}, blocking ${bs}, drawn ${Math.round(ss)} ms apart, timers ${Ps.timers}, timer gap ${Math.round(Ps.longestGapMs)} ms`
     }
   },
-  36235: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      CAPPED_COUNTS_VISIT_CAP: () => AF,
-      reportCappedWasmFailure: () => bF,
-      reportUncappedWasmFailure: () => iF,
-      reportWasmCrash: () => sF,
-      reportWasmFailure: () => uF
+  36240: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      CAPPED_COUNTS_VISIT_CAP: () => Ys,
+      reportCappedWasmFailure: () => vs,
+      reportUncappedWasmFailure: () => gs,
+      reportWasmCrash: () => as,
+      reportWasmFailure: () => bs
     });
-    var KF = IF(2065);
+    var Ps = qs(2168);
 
-    function sF(FF) {
-      (0, KF.reportClientError)("wasm_load", FF.message, FF.code)
+    function as(ss) {
+      (0, Ps.reportClientError)("wasm_load", ss.message, ss.code)
     }
-    const AF = KF.MAX_ERRORS_PER_VISIT - 4;
+    const Ys = Ps.MAX_ERRORS_PER_VISIT - 4;
 
-    function uF(FF, cF, IF, sF) {
-      (0, KF.reportClientError)(FF, cF, IF, !1, KF.MAX_ERRORS_PER_VISIT, {
-        context: sF
+    function bs(ss, Ms, qs, as) {
+      (0, Ps.reportClientError)(ss, Ms, qs, !1, Ps.MAX_ERRORS_PER_VISIT, {
+        context: as
       })
     }
 
-    function iF(FF, cF, IF, sF) {
-      (0, KF.reportClientError)(FF, cF, IF, !1, 1 / 0, {
-        context: sF
+    function gs(ss, Ms, qs, as) {
+      (0, Ps.reportClientError)(ss, Ms, qs, !1, 1 / 0, {
+        context: as
       })
     }
 
-    function bF(FF, cF, IF, sF) {
-      (0, KF.reportClientError)(FF, cF, IF, !1, AF, {
-        context: sF
+    function vs(ss, Ms, qs, as) {
+      (0, Ps.reportClientError)(ss, Ms, qs, !1, Ys, {
+        context: as
       })
     }
   },
-  36251: (FF, cF, IF) => {
-    function KF(FF) {
-      return String(FF).replace(/\d/g, (FF => String.fromCharCode(97 + Number(FF))))
+  36251: (ss, Ms, qs) => {
+    function Ps(ss) {
+      return String(ss).replace(/\d/g, (ss => String.fromCharCode(97 + Number(ss))))
     }
-    IF.d(cF, {
-      d: () => KF
+    qs.d(Ms, {
+      b: () => Ps
     })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

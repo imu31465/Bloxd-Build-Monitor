@@ -1,74 +1,74 @@
 export const id = 188;
 export const ids = [188];
 export const modules = {
-  42089: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => AF,
-      d: () => uF
+  42175: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ys,
+      g: () => bs
     });
-    var KF = IF(34);
-    let sF = !1;
+    var Ps = qs(28);
+    let as = !1;
 
-    function AF() {
-      return sF
+    function Ys() {
+      return as
     }
 
-    function uF(FF) {
-      sF !== FF && (sF = FF, KF.k.YG("replayViewer|videoExportChanged"))
+    function bs(ss) {
+      as !== ss && (as = ss, Ps.l.ez("replayViewer|videoExportChanged"))
     }
   },
-  39309: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => rF,
-      h: () => iF,
-      i: () => oF,
-      l: () => bF,
-      m: () => VF
+  39214: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => zs,
+      g: () => gs,
+      i: () => Fs,
+      l: () => vs,
+      p: () => Gs
     });
-    var KF = IF(750),
-      sF = IF(2044),
-      AF = IF(6512);
-    class uF {
-      constructor(FF, cF) {
-        this.width = FF, this.capacity = cF, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(FF * cF)
+    var Ps = qs(774),
+      as = qs(2126),
+      Ys = qs(6512);
+    class bs {
+      constructor(ss, Ms) {
+        this.width = ss, this.capacity = Ms, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(ss * Ms)
       }
-      push(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const IF = this.data,
-          KF = this.next * this.width;
-        for (let sF = 0; sF < this.width; sF++) IF[KF + sF] = FF[cF + sF];
+      push(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const qs = this.data,
+          Ps = this.next * this.width;
+        for (let as = 0; as < this.width; as++) qs[Ps + as] = ss[Ms + as];
         this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
       }
       rows() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const IF = [],
-          KF = (this.next - this.size + this.capacity) % this.capacity;
-        for (let sF = 0; sF < this.size; sF++) {
-          const AF = (KF + sF) % this.capacity * this.width;
-          this.data[AF + FF] >= cF && IF.push(Array.from(this.data.subarray(AF, AF + this.width)))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const qs = [],
+          Ps = (this.next - this.size + this.capacity) % this.capacity;
+        for (let as = 0; as < this.size; as++) {
+          const Ys = (Ps + as) % this.capacity * this.width;
+          this.data[Ys + ss] >= Ms && qs.push(Array.from(this.data.subarray(Ys, Ys + this.width)))
         }
-        return IF
+        return qs
       }
       lines() {
-        return this.rows().map((FF => FF.join(",")))
+        return this.rows().map((ss => ss.join(",")))
       }
     }
-    const iF = 16,
-      bF = {
+    const gs = 16,
+      vs = {
         idle: 0,
-        SG: 1,
-        kN: 2,
-        zN: 3,
-        dB: 4
+        uz: 1,
+        mC: 2,
+        vN: 3,
+        EJ: 4
       },
-      oF = {
+      Fs = {
         none: 0,
         skipped: 1,
         paced: 2,
         drawn: 3
       },
-      rF = {
+      zs = {
         lockGained: 1,
         lockLost: 2,
         lockError: 3,
@@ -82,91 +82,91 @@ export const modules = {
         stepsLost: 11,
         cameraSetsLost: 12
       },
-      GF = 12e3,
-      kF = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
-      QF = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      YF = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      zF = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      BF = ["nowMs", "change", "count"];
+      Xs = 12e3,
+      ds = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      os = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      Bs = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      Os = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      is = ["nowMs", "change", "count"];
 
-    function JF(FF) {
-      return "js" === FF ? rF.jsClient : rF.wasmClient
+    function Ds(ss) {
+      return "js" === ss ? zs.jsClient : zs.wasmClient
     }
-    class SF {
+    class ts {
       constructor() {
-        this.steps = new uF(iF, GF), this.events = new uF(QF.length, GF), this.frames = new uF(YF.length, GF), this.cameraSets = new uF(AF.g, 256), this.changes = new uF(BF.length, 256)
+        this.steps = new bs(gs, Xs), this.events = new bs(os.length, Xs), this.frames = new bs(Bs.length, Xs), this.cameraSets = new bs(Ys.f, 256), this.changes = new bs(is.length, 256)
       }
     }
-    const VF = new class {
+    const Gs = new class {
       constructor() {
-        this.rings = null, this.sample = new Float64Array(QF.length), this.startedClient = null, this.startedAtMs = 0
+        this.rings = null, this.sample = new Float64Array(os.length), this.startedClient = null, this.startedAtMs = 0
       }
       get client() {
         return this.startedClient
       }
-      start(FF, cF) {
-        this.startedClient = FF, this.startedAtMs = performance.now(), null !== this.rings ? this.change(JF(FF)) : cF && this.allocate()
+      start(ss, Ms) {
+        this.startedClient = ss, this.startedAtMs = performance.now(), null !== this.rings ? this.change(Ds(ss)) : Ms && this.allocate()
       }
       lockGained() {
-        this.allocate(), this.change(rF.lockGained)
+        this.allocate(), this.change(zs.lockGained)
       }
       allocate() {
-        null === this.rings && (this.rings = new SF, null !== this.startedClient && this.changeAt(this.startedAtMs, JF(this.startedClient), 1))
+        null === this.rings && (this.rings = new ts, null !== this.startedClient && this.changeAt(this.startedAtMs, Ds(this.startedClient), 1))
       }
-      step(FF, cF) {
-        var IF;
-        FF[cF + 6] !== bF.dB && (null === (IF = this.rings) || void 0 === IF || IF.steps.push(FF, cF))
+      step(ss, Ms) {
+        var qs;
+        ss[Ms + 6] !== vs.EJ && (null === (qs = this.rings) || void 0 === qs || qs.steps.push(ss, Ms))
       }
-      cameraSet(FF, cF) {
-        var IF;
-        null === (IF = this.rings) || void 0 === IF || IF.cameraSets.push(FF, cF)
+      cameraSet(ss, Ms) {
+        var qs;
+        null === (qs = this.rings) || void 0 === qs || qs.cameraSets.push(ss, Ms)
       }
-      mouseMove(FF, cF) {
-        const IF = this.rings;
-        if (null === IF) return;
-        const KF = this.sample;
-        KF[0] = FF.timeStamp, KF[1] = performance.now(), KF[2] = FF.movementX, KF[3] = FF.movementY, KF[4] = cF ? 1 : 0, IF.events.push(KF)
+      mouseMove(ss, Ms) {
+        const qs = this.rings;
+        if (null === qs) return;
+        const Ps = this.sample;
+        Ps[0] = ss.timeStamp, Ps[1] = performance.now(), Ps[2] = ss.movementX, Ps[3] = ss.movementY, Ps[4] = Ms ? 1 : 0, qs.events.push(Ps)
       }
-      frame(FF, cF, IF, KF) {
-        const sF = this.rings;
-        if (null === sF || KF === oF.none) return;
-        const AF = this.sample;
-        AF[0] = performance.now(), AF[1] = FF, AF[2] = cF, AF[3] = IF, AF[4] = KF, sF.frames.push(AF)
+      frame(ss, Ms, qs, Ps) {
+        const as = this.rings;
+        if (null === as || Ps === Fs.none) return;
+        const Ys = this.sample;
+        Ys[0] = performance.now(), Ys[1] = ss, Ys[2] = Ms, Ys[3] = qs, Ys[4] = Ps, as.frames.push(Ys)
       }
-      change(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), FF, cF)
+      change(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), ss, Ms)
       }
-      changeAt(FF, cF, IF) {
-        const KF = this.rings;
-        if (null === KF) return;
-        const sF = this.sample;
-        sF[0] = FF, sF[1] = cF, sF[2] = IF, KF.changes.push(sF)
+      changeAt(ss, Ms, qs) {
+        const Ps = this.rings;
+        if (null === Ps) return;
+        const as = this.sample;
+        as[0] = ss, as[1] = Ms, as[2] = qs, Ps.changes.push(as)
       }
       dumpText() {
-        var FF, cF;
-        const IF = this.rings;
-        return [`look records (${this.startedClient}): ${kF.join(",")}`, ...null !== (FF = null === IF || void 0 === IF ? void 0 : IF.steps.lines()) && void 0 !== FF ? FF : [], `mousemove events: ${QF.join(",")}`, ...null !== (cF = null === IF || void 0 === IF ? void 0 : IF.events.lines()) && void 0 !== cF ? cF : []].join("\n")
+        var ss, Ms;
+        const qs = this.rings;
+        return [`look records (${this.startedClient}): ${ds.join(",")}`, ...null !== (ss = null === qs || void 0 === qs ? void 0 : qs.steps.lines()) && void 0 !== ss ? ss : [], `mousemove events: ${os.join(",")}`, ...null !== (Ms = null === qs || void 0 === qs ? void 0 : qs.events.lines()) && void 0 !== Ms ? Ms : []].join("\n")
       }
-      toJson(FF, cF) {
-        var IF;
-        const sF = FF - 6e4,
-          AF = this.rings,
-          uF = function(FF, cF) {
-            var IF;
-            let KF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const AF = null !== (IF = null === FF || void 0 === FF ? void 0 : FF.rows(KF, sF)) && void 0 !== IF ? IF : [];
+      toJson(ss, Ms) {
+        var qs;
+        const as = ss - 6e4,
+          Ys = this.rings,
+          bs = function(ss, Ms) {
+            var qs;
+            let Ps = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const Ys = null !== (qs = null === ss || void 0 === ss ? void 0 : ss.rows(Ps, as)) && void 0 !== qs ? qs : [];
             return {
-              columns: cF,
-              fromMs: 0 === AF.length ? null : AF[0][KF],
-              rows: AF
+              columns: Ms,
+              fromMs: 0 === Ys.length ? null : Ys[0][Ps],
+              rows: Ys
             }
           };
         return {
-          version: KF.e,
-          client: null !== (IF = this.startedClient) && void 0 !== IF ? IF : "not started",
+          version: Ps.b,
+          client: null !== (qs = this.startedClient) && void 0 !== qs ? qs : "not started",
           savedAt: (new Date).toISOString(),
-          savedAtMs: FF,
+          savedAtMs: ss,
           keptMs: 6e4,
           page: window.location.href,
           userAgent: navigator.userAgent,
@@ -175,66 +175,66 @@ export const modules = {
             width: window.screen.width,
             height: window.screen.height
           },
-          VJ: null !== document.pointerLockElement,
+          Fi: null !== document.pointerLockElement,
           visibility: document.visibilityState,
-          ...cF,
-          outcomes: bF,
-          frameKinds: oF,
-          changes: rF,
-          lookSteps: uF(null === AF || void 0 === AF ? void 0 : AF.steps, kF),
-          mouseMoves: uF(null === AF || void 0 === AF ? void 0 : AF.events, QF, 1),
-          frames: uF(null === AF || void 0 === AF ? void 0 : AF.frames, YF),
-          cameraSets: uF(null === AF || void 0 === AF ? void 0 : AF.cameraSets, zF),
-          pageChanges: uF(null === AF || void 0 === AF ? void 0 : AF.changes, BF)
+          ...Ms,
+          outcomes: vs,
+          frameKinds: Fs,
+          changes: zs,
+          lookSteps: bs(null === Ys || void 0 === Ys ? void 0 : Ys.steps, ds),
+          mouseMoves: bs(null === Ys || void 0 === Ys ? void 0 : Ys.events, os, 1),
+          frames: bs(null === Ys || void 0 === Ys ? void 0 : Ys.frames, Bs),
+          cameraSets: bs(null === Ys || void 0 === Ys ? void 0 : Ys.cameraSets, Os),
+          pageChanges: bs(null === Ys || void 0 === Ys ? void 0 : Ys.changes, is)
         }
       }
-      save(FF) {
-        const cF = JSON.stringify(this.toJson(performance.now(), FF));
-        (0, sF.d)(new Blob([cF], {
+      save(ss) {
+        const Ms = JSON.stringify(this.toJson(performance.now(), ss));
+        (0, as.d)(new Blob([Ms], {
           type: "application/json"
         }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
   },
-  39302: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      LOOK_DEBUG_HEADER: () => rF,
-      endLookDebugTake: () => JF,
-      noteLookDroppedCopy: () => SF,
-      saveLookCapture: () => VF,
-      startLookDebug: () => BF
+  39210: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      LOOK_DEBUG_HEADER: () => zs,
+      endLookDebugTake: () => Ds,
+      noteLookDroppedCopy: () => ts,
+      saveLookCapture: () => Gs,
+      startLookDebug: () => is
     });
-    var KF = IF(6512),
-      sF = IF(4290),
-      AF = IF(2240);
-    const uF = new Map(Object.entries(KF.l).map((FF => {
-      let [cF, IF] = FF;
-      return [IF, cF]
+    var Ps = qs(6512),
+      as = qs(4321),
+      Ys = qs(2326);
+    const bs = new Map(Object.entries(Ps.j).map((ss => {
+      let [Ms, qs] = ss;
+      return [qs, Ms]
     })));
 
-    function iF(FF) {
-      return (0, AF.C)(FF).toFixed(1)
+    function gs(ss) {
+      return (0, Ys.C)(ss).toFixed(1)
     }
 
-    function bF(FF, cF) {
-      return `camera set by ${uF.get(FF[cF+1])}: heading ${`${iF(FF[cF+2])} -> ${iF(FF[cF+4])}`} deg, pitch ${`${iF(FF[cF+3])} -> ${iF(FF[cF+5])}`} deg, at ${FF[cF].toFixed(1)} ms`
+    function vs(ss, Ms) {
+      return `camera set by ${bs.get(ss[Ms+1])}: heading ${`${gs(ss[Ms+2])} -> ${gs(ss[Ms+4])}`} deg, pitch ${`${gs(ss[Ms+3])} -> ${gs(ss[Ms+5])}`} deg, at ${ss[Ms].toFixed(1)} ms`
     }
-    var oF = IF(39309);
-    const rF = 2;
+    var Fs = qs(39214);
+    const zs = 2;
 
-    function GF(FF) {
-      return Number.isFinite(FF) ? String(Math.round(10 * FF) / 10) : String(FF)
+    function Xs(ss) {
+      return Number.isFinite(ss) ? String(Math.round(10 * ss) / 10) : String(ss)
     }
 
-    function kF(FF) {
-      return Number.isFinite(FF) ? FF.toFixed(1) : String(FF)
+    function ds(ss) {
+      return Number.isFinite(ss) ? ss.toFixed(1) : String(ss)
     }
-    class QF {
+    class os {
       constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.kN = 0, this.pastLimit = 0, this.lockSkips = 0, this.dB = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+        this.frames = 0, this.looked = 0, this.idle = 0, this.mC = 0, this.pastLimit = 0, this.lockSkips = 0, this.EJ = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
       }
       moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.kN > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.mC > 0 || this.dropped > 0 || this.cameraSets > 0
       }
       unlooked() {
         return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
@@ -243,190 +243,190 @@ export const modules = {
         return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
       }
       hasEvent() {
-        return this.kN > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.mC > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
       }
     }
-    class YF {
+    class Bs {
       constructor() {
-        var FF = this;
-        this.topicOn = (0, sF.o)("look"), this.remote = (0, sF.r)(), this.tally = new QF, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(cF) {
-          let IF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (oF.m.step(cF, IF), !FF.topicOn) return;
-          const KF = cF[IF],
-            sF = cF[IF + 1],
-            AF = cF[IF + 2],
-            uF = cF[IF + 3],
-            iF = cF[IF + 4],
-            bF = cF[IF + 5],
-            rF = cF[IF + 6],
-            QF = cF[IF + 7],
-            YF = cF[IF + 8],
-            zF = cF[IF + 9],
-            BF = FF.tally;
-          switch (BF.frames++, BF.menuFrames += cF[IF + 10], BF.frozenFrames += cF[IF + 11], BF.locklessFrames += cF[IF + 12], BF.unpointedDrops += cF[IF + 13], BF.menuDrops += cF[IF + 14], BF.frozenDrops += cF[IF + 15], rF) {
-            case oF.l.idle:
-              return void BF.idle++;
-            case oF.l.dB:
-              return void BF.dB++;
-            case oF.l.zN:
-              return BF.lockSkips++, void(0 === AF && 0 === uF || FF.outlier(`lock skip dropped raw (${GF(AF)}, ${GF(uF)}) at ${kF(KF)} ms`))
+        var ss = this;
+        this.topicOn = (0, as.r)("look"), this.remote = (0, as.v)(), this.tally = new os, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(Ms) {
+          let qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (Fs.p.step(Ms, qs), !ss.topicOn) return;
+          const Ps = Ms[qs],
+            as = Ms[qs + 1],
+            Ys = Ms[qs + 2],
+            bs = Ms[qs + 3],
+            gs = Ms[qs + 4],
+            vs = Ms[qs + 5],
+            zs = Ms[qs + 6],
+            os = Ms[qs + 7],
+            Bs = Ms[qs + 8],
+            Os = Ms[qs + 9],
+            is = ss.tally;
+          switch (is.frames++, is.menuFrames += Ms[qs + 10], is.frozenFrames += Ms[qs + 11], is.locklessFrames += Ms[qs + 12], is.unpointedDrops += Ms[qs + 13], is.menuDrops += Ms[qs + 14], is.frozenDrops += Ms[qs + 15], zs) {
+            case Fs.l.idle:
+              return void is.idle++;
+            case Fs.l.EJ:
+              return void is.EJ++;
+            case Fs.l.vN:
+              return is.lockSkips++, void(0 === Ys && 0 === bs || ss.outlier(`lock skip dropped raw (${Xs(Ys)}, ${Xs(bs)}) at ${ds(Ps)} ms`))
           }
-          BF.looked++, Number.isFinite(sF) && (BF.dtMin = Math.min(BF.dtMin, sF), BF.dtMax = Math.max(BF.dtMax, sF), BF.dtSum += sF, sF > 0 && (BF.peakRate = Math.max(BF.peakRate, Math.hypot(iF, bF) / sF))), BF.raw[0] += AF, BF.raw[1] += uF, 0 === AF && 0 === uF || BF.rawFrames++, BF.turned[0] += iF, BF.turned[1] += bF;
-          const JF = Math.abs(AF) > zF || Math.abs(uF) > zF,
-            SF = `raw (${GF(AF)}, ${GF(uF)}) over ${kF(sF)} ms, limit ${GF(zF)}, filter v (${QF.toFixed(3)}, ${YF.toFixed(3)}) px/ms, at ${kF(KF)} ms`;
-          rF === oF.l.kN ? (BF.kN++, FF.outlier(`spike put right: ${SF} -> turned (${GF(iF)}, ${GF(bF)})`)) : JF ? (BF.pastLimit++, FF.outlier(`kept past limit: ${SF}`)) : sF > 50 && (BF.longFrames++, FF.remote || FF.outlier(`long frame: ${SF}, turned in full`))
-        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = FF => {
-          this.pointerType = FF.pointerType, this.pointerMoved = "pointermove" === FF.type
-        }, this.onMouseMove = FF => {
-          var cF;
-          const IF = null !== document.pointerLockElement;
-          if (oF.m.mouseMove(FF, IF), !this.topicOn) return;
-          const KF = this.tally,
+          is.looked++, Number.isFinite(as) && (is.dtMin = Math.min(is.dtMin, as), is.dtMax = Math.max(is.dtMax, as), is.dtSum += as, as > 0 && (is.peakRate = Math.max(is.peakRate, Math.hypot(gs, vs) / as))), is.raw[0] += Ys, is.raw[1] += bs, 0 === Ys && 0 === bs || is.rawFrames++, is.turned[0] += gs, is.turned[1] += vs;
+          const Ds = Math.abs(Ys) > Os || Math.abs(bs) > Os,
+            ts = `raw (${Xs(Ys)}, ${Xs(bs)}) over ${ds(as)} ms, limit ${Xs(Os)}, filter v (${os.toFixed(3)}, ${Bs.toFixed(3)}) px/ms, at ${ds(Ps)} ms`;
+          zs === Fs.l.mC ? (is.mC++, ss.outlier(`spike put right: ${ts} -> turned (${Xs(gs)}, ${Xs(vs)})`)) : Ds ? (is.pastLimit++, ss.outlier(`kept past limit: ${ts}`)) : as > 50 && (is.longFrames++, ss.remote || ss.outlier(`long frame: ${ts}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = ss => {
+          this.pointerType = ss.pointerType, this.pointerMoved = "pointermove" === ss.type
+        }, this.onMouseMove = ss => {
+          var Ms;
+          const qs = null !== document.pointerLockElement;
+          if (Fs.p.mouseMove(ss, qs), !this.topicOn) return;
+          const Ps = this.tally,
             {
-              movementX: sF,
-              movementY: AF
-            } = FF;
-          KF.events++, KF.pointers.set(this.pointerType, (null !== (cF = KF.pointers.get(this.pointerType)) && void 0 !== cF ? cF : 0) + 1);
-          const uF = Math.max(Math.abs(sF), Math.abs(AF));
-          KF.eventMax = Math.max(KF.eventMax, uF), uF > 0 && ("touch" !== this.pointerType || this.pointerMoved) && KF.pointerMoves++, uF >= 200 && (KF.bigEvents++, this.eventOutlier(`big mousemove (${sF}, ${AF}) at ${kF(FF.timeStamp)} ms, lock ${IF?"nu":"free"}`))
+              movementX: as,
+              movementY: Ys
+            } = ss;
+          Ps.events++, Ps.pointers.set(this.pointerType, (null !== (Ms = Ps.pointers.get(this.pointerType)) && void 0 !== Ms ? Ms : 0) + 1);
+          const bs = Math.max(Math.abs(as), Math.abs(Ys));
+          Ps.eventMax = Math.max(Ps.eventMax, bs), bs > 0 && ("touch" !== this.pointerType || this.pointerMoved) && Ps.pointerMoves++, bs >= 200 && (Ps.bigEvents++, this.eventOutlier(`big mousemove (${as}, ${Ys}) at ${ds(ss.timeStamp)} ms, lock ${qs?"fb":"free"}`))
         }, this.onLockChange = () => {
-          const FF = document.pointerLockElement;
-          FF ? oF.m.lockGained() : oF.m.change(oF.e.lockLost), this.topicOn && (0, sF.i)("look", `pointer lock ${FF?`gained (${FF.tagName.toLowerCase()})`:"lost"} at ${kF(performance.now())} ms`)
+          const ss = document.pointerLockElement;
+          ss ? Fs.p.lockGained() : Fs.p.change(Fs.d.lockLost), this.topicOn && (0, as.k)("look", `pointer lock ${ss?`gained (${ss.tagName.toLowerCase()})`:"lost"} at ${ds(performance.now())} ms`)
         }, this.onLockError = () => {
-          oF.m.change(oF.e.lockError), this.topicOn && (0, sF.i)("look", `pointer lock request failed at ${kF(performance.now())} ms`)
+          Fs.p.change(Fs.d.lockError), this.topicOn && (0, as.k)("look", `pointer lock request failed at ${ds(performance.now())} ms`)
         }, this.onVisibility = () => {
-          oF.m.change("hidden" === document.visibilityState ? oF.e.hidden : oF.e.visible), this.topicOn && (0, sF.i)("look", `page ${document.visibilityState} at ${kF(performance.now())} ms`)
+          Fs.p.change("hidden" === document.visibilityState ? Fs.d.hidden : Fs.d.visible), this.topicOn && (0, as.k)("look", `page ${document.visibilityState} at ${ds(performance.now())} ms`)
         }, this.onFocus = () => {
-          oF.m.change(oF.e.focus)
+          Fs.p.change(Fs.d.focus)
         }, this.onBlur = () => {
-          oF.m.change(oF.e.blur)
+          Fs.p.change(Fs.d.blur)
         }, this.flush = () => {
           if (this.takeRecords(), !this.topicOn) return;
-          const FF = this.tally;
-          if (this.tally = new QF, !FF.moved()) return;
-          if (this.remote && !FF.hasEvent()) {
-            const cF = performance.now();
-            if (!FF.unlooked() || cF - this.unlookedAtMs < 1e4) return;
-            this.unlookedAtMs = cF
+          const ss = this.tally;
+          if (this.tally = new os, !ss.moved()) return;
+          if (this.remote && !ss.hasEvent()) {
+            const Ms = performance.now();
+            if (!ss.unlooked() || Ms - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = Ms
           }
-          const cF = FF.looked > 0 ? FF.dtSum / FF.looked : NaN,
-            IF = [`${FF.frames} frames (${FF.looked} looked, ${FF.idle} idle${"wasm"===oF.m.client?`, ${FF.dB} carried`:""})`, `dt avg ${kF(cF)} min ${kF(FF.dtMin)} max ${kF(FF.dtMax)}, ${FF.longFrames} long`, `${FF.events} mousemoves (max ${GF(FF.eventMax)} px, ${FF.bigEvents} big)`, `raw (${GF(FF.raw[0])}, ${GF(FF.raw[1])}) turned (${GF(FF.turned[0])}, ${GF(FF.turned[1])})`, `peak ${FF.peakRate.toFixed(2)} px/ms`, `put right ${FF.kN}, past limit ${FF.pastLimit}, lock skips ${FF.lockSkips}`, "lock " + (document.pointerLockElement ? "nu" : "free")];
-          FF.dropped > 0 && IF.push(`${FF.dropped} doubled spike copies dropped`), FF.cameraSets > 0 && IF.push(`${FF.cameraSets} camera sets`), FF.cameraSetsLost > 0 && IF.push(`${FF.cameraSetsLost} camera set records lost`), FF.lost > 0 && IF.push(`${FF.lost} records lost`), FF.suppressed > 0 && IF.push(`${FF.suppressed} outlier lines not shown`), (0, sF.i)("look", `1s: ${IF.join("; ")}`);
-          const KF = [];
-          FF.events > 0 && KF.push(`moves by pointer: ${Array.from(FF.pointers,(FF=>{let[cF,IF]=FF;return`${cF} ${IF}`})).join(", ")}`), "wasm" === oF.m.client && KF.push(`menu ${FF.menuFrames}, frozen ${FF.frozenFrames}, lockless ${FF.locklessFrames} frames`, `moves dropped: unpointed ${FF.unpointedDrops}, menu ${FF.menuDrops}, frozen ${FF.frozenDrops}`), KF.length > 0 && (!this.remote || FF.inputWorthLogging()) && (0, sF.i)("look", `1s input: ${KF.join("; ")}`)
+          const Ms = ss.looked > 0 ? ss.dtSum / ss.looked : NaN,
+            qs = [`${ss.frames} frames (${ss.looked} looked, ${ss.idle} idle${"wasm"===Fs.p.client?`, ${ss.EJ} carried`:""})`, `dt avg ${ds(Ms)} min ${ds(ss.dtMin)} max ${ds(ss.dtMax)}, ${ss.longFrames} long`, `${ss.events} mousemoves (max ${Xs(ss.eventMax)} px, ${ss.bigEvents} big)`, `raw (${Xs(ss.raw[0])}, ${Xs(ss.raw[1])}) turned (${Xs(ss.turned[0])}, ${Xs(ss.turned[1])})`, `peak ${ss.peakRate.toFixed(2)} px/ms`, `put right ${ss.mC}, past limit ${ss.pastLimit}, lock skips ${ss.lockSkips}`, "lock " + (document.pointerLockElement ? "fb" : "free")];
+          ss.dropped > 0 && qs.push(`${ss.dropped} doubled spike copies dropped`), ss.cameraSets > 0 && qs.push(`${ss.cameraSets} camera sets`), ss.cameraSetsLost > 0 && qs.push(`${ss.cameraSetsLost} camera set records lost`), ss.lost > 0 && qs.push(`${ss.lost} records lost`), ss.suppressed > 0 && qs.push(`${ss.suppressed} outlier lines not shown`), (0, as.k)("look", `1s: ${qs.join("; ")}`);
+          const Ps = [];
+          ss.events > 0 && Ps.push(`moves by pointer: ${Array.from(ss.pointers,(ss=>{let[Ms,qs]=ss;return`${Ms} ${qs}`})).join(", ")}`), "wasm" === Fs.p.client && Ps.push(`menu ${ss.menuFrames}, frozen ${ss.frozenFrames}, lockless ${ss.locklessFrames} frames`, `moves dropped: unpointed ${ss.unpointedDrops}, menu ${ss.menuDrops}, frozen ${ss.frozenDrops}`), Ps.length > 0 && (!this.remote || ss.inputWorthLogging()) && (0, as.k)("look", `1s input: ${Ps.join("; ")}`)
         }
       }
-      start(FF, cF) {
-        if (oF.m.start(FF, null !== document.pointerLockElement), this.takes = cF, this.topicOn) {
+      start(ss, Ms) {
+        if (Fs.p.start(ss, null !== document.pointerLockElement), this.takes = Ms, this.topicOn) {
           const {
-            screen: cF
+            screen: Ms
           } = window;
-          (0, sF.i)("look", `start: ${FF} client, dpr ${window.devicePixelRatio}, screen ${cF.width}x${cF.height}, pointer lock ${document.pointerLockElement?"nu":"free"}`)
+          (0, as.k)("look", `start: ${ss} client, dpr ${window.devicePixelRatio}, screen ${Ms.width}x${Ms.height}, pointer lock ${document.pointerLockElement?"fb":"free"}`)
         }
         if (!this.started) {
           if (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
               capture: !0,
               passive: !0
             }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
-            for (const FF of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(FF, this.onPointer, {
+            for (const ss of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(ss, this.onPointer, {
               capture: !0,
               passive: !0
             });
-          this.topicOn && !this.remote && (0, sF.f)("look", (() => oF.m.dumpText()))
+          this.topicOn && !this.remote && (0, as.h)("look", (() => Fs.p.dumpText()))
         }
       }
-      outlier(FF) {
-        const cF = this.tally;
-        cF.outliers >= 20 ? cF.suppressed++ : (cF.outliers++, (0, sF.i)("look", FF))
+      outlier(ss) {
+        const Ms = this.tally;
+        Ms.outliers >= 20 ? Ms.suppressed++ : (Ms.outliers++, (0, as.k)("look", ss))
       }
-      eventOutlier(FF) {
-        const cF = this.tally;
-        cF.eventLines >= 10 ? cF.suppressed++ : (cF.eventLines++, (0, sF.i)("look", FF))
+      eventOutlier(ss) {
+        const Ms = this.tally;
+        Ms.eventLines >= 10 ? Ms.suppressed++ : (Ms.eventLines++, (0, as.k)("look", ss))
       }
       takeRecords() {
         if (null === this.takes) return;
-        const FF = this.takes.look();
-        if (FF.length >= rF) {
-          this.counted(oF.e.stepsLost, FF[0]), this.counted(oF.e.droppedCopies, FF[1]);
-          for (let cF = rF; cF + oF.h <= FF.length; cF += oF.h) this.record(FF, cF)
+        const ss = this.takes.look();
+        if (ss.length >= zs) {
+          this.counted(Fs.d.stepsLost, ss[0]), this.counted(Fs.d.droppedCopies, ss[1]);
+          for (let Ms = zs; Ms + Fs.g <= ss.length; Ms += Fs.g) this.record(ss, Ms)
         }
-        const cF = this.takes.cameraSets();
-        if (cF.length >= KF.e) {
-          this.counted(oF.e.cameraSetsLost, cF[0]);
-          for (let FF = KF.e; FF + KF.g <= cF.length; FF += KF.g) oF.m.cameraSet(cF, FF), this.topicOn && (this.tally.cameraSets++, this.outlier(bF(cF, FF)))
+        const Ms = this.takes.cameraSets();
+        if (Ms.length >= Ps.e) {
+          this.counted(Fs.d.cameraSetsLost, Ms[0]);
+          for (let ss = Ps.e; ss + Ps.f <= Ms.length; ss += Ps.f) Fs.p.cameraSet(Ms, ss), this.topicOn && (this.tally.cameraSets++, this.outlier(vs(Ms, ss)))
         }
       }
       droppedCopy() {
-        this.counted(oF.e.droppedCopies, 1)
+        this.counted(Fs.d.droppedCopies, 1)
       }
-      counted(FF, cF) {
-        if (0 === cF) return;
-        if (oF.m.change(FF, cF), !this.topicOn) return;
-        const IF = this.tally;
-        FF === oF.e.droppedCopies ? IF.dropped += cF : FF === oF.e.stepsLost ? IF.lost += cF : IF.cameraSetsLost += cF
+      counted(ss, Ms) {
+        if (0 === Ms) return;
+        if (Fs.p.change(ss, Ms), !this.topicOn) return;
+        const qs = this.tally;
+        ss === Fs.d.droppedCopies ? qs.dropped += Ms : ss === Fs.d.stepsLost ? qs.lost += Ms : qs.cameraSetsLost += Ms
       }
       endTake() {
         this.takeRecords(), this.takes = null
       }
     }
-    let zF = null;
+    let Os = null;
 
-    function BF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return zF ??= new YF, zF.start(FF, cF), zF.record
+    function is(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return Os ??= new Bs, Os.start(ss, Ms), Os.record
     }
 
-    function JF() {
-      var FF;
-      null === (FF = zF) || void 0 === FF || FF.endTake()
+    function Ds() {
+      var ss;
+      null === (ss = Os) || void 0 === ss || ss.endTake()
     }
 
-    function SF() {
-      var FF;
-      null === (FF = zF) || void 0 === FF || FF.droppedCopy()
+    function ts() {
+      var ss;
+      null === (ss = Os) || void 0 === ss || ss.droppedCopy()
     }
-    async function VF(FF) {
-      var cF;
-      null === (cF = zF) || void 0 === cF || cF.takeRecords();
+    async function Gs(ss) {
+      var Ms;
+      null === (Ms = Os) || void 0 === Ms || Ms.takeRecords();
       const {
-        clientHintsRead: KF,
-        debugDeviceLines: sF
-      } = await IF.e(38).then((() => IF(36188)));
-      await KF, oF.m.save({
-        ...FF,
-        device: sF()
+        clientHintsRead: Ps,
+        debugDeviceLines: as
+      } = await qs.e(38).then((() => qs(36197)));
+      await Ps, Fs.p.save({
+        ...ss,
+        device: as()
       })
     }
   },
-  42064: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF
+  42146: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => gs
     });
-    var KF = IF(34),
-      sF = IF(1496),
-      AF = IF(2795);
-    const uF = "Reconnecting";
-    class iF {
-      constructor(FF) {
-        this.hooks = FF, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
+    var Ps = qs(28),
+      as = qs(1567),
+      Ys = qs(2861);
+    const bs = "Reconnecting";
+    class gs {
+      constructor(ss) {
+        this.hooks = ss, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
           "visible" === document.visibilityState && this.controller.retryNow()
-        }, this.onPageHide = FF => {
-          FF.persisted || this.leave()
-        }, this.controller = new AF.i((cF => FF.reconnect(cF)), {
-          isSessionLive: () => !this.ended && FF.isLive(),
-          onPhaseChanged: FF => {
-            this.onPhaseChanged(FF)
+        }, this.onPageHide = ss => {
+          ss.persisted || this.leave()
+        }, this.controller = new Ys.j((Ms => ss.reconnect(Ms)), {
+          isSessionLive: () => !this.ended && ss.isLive(),
+          onPhaseChanged: ss => {
+            this.onPhaseChanged(ss)
           },
-          onReconnected: cF => {
-            FF.onReconnected(cF)
+          onReconnected: Ms => {
+            ss.onReconnected(Ms)
           },
-          onGaveUp: cF => {
-            !this.ended && FF.isLive() && FF.onGaveUp(this.sessionBased, cF)
+          onGaveUp: Ms => {
+            !this.ended && ss.isLive() && ss.onGaveUp(this.sessionBased, Ms)
           }
         })
       }
-      onInitialInfo(FF, cF) {
-        this.graceMs = FF, this.sessionBased = cF
+      onInitialInfo(ss, Ms) {
+        this.graceMs = ss, this.sessionBased = Ms
       }
       canHoldSeat() {
         return this.graceMs > 0 && !this.ended
@@ -434,8 +434,8 @@ export const modules = {
       isResuming() {
         return "connected" !== this.controller.phase
       }
-      onConnectionLost(FF) {
-        this.ended || this.controller.onConnectionLost(FF, this.graceMs)
+      onConnectionLost(ss) {
+        this.ended || this.controller.onConnectionLost(ss, this.graceMs)
       }
       onResuming() {
         this.ended || this.controller.onResuming()
@@ -444,42 +444,42 @@ export const modules = {
         this.controller.stop()
       }
       leave() {
-        const FF = this.isResuming() && !this.controller.awaitingResumeOnRoom,
-          cF = this.controller.heldToken;
-        this.end(), FF && "" !== cF && this.hooks.releaseSeat(cF)
+        const ss = this.isResuming() && !this.controller.awaitingResumeOnRoom,
+          Ms = this.controller.heldToken;
+        this.end(), ss && "" !== Ms && this.hooks.releaseSeat(Ms)
       }
       end() {
         this.ended = !0, this.controller.stop()
       }
-      onPhaseChanged(FF) {
-        const cF = (0, AF.s)(FF);
-        cF !== this.stopped && (this.stopped = cF, this.hooks.freeze(cF));
-        const IF = "frozen" === FF || "resuming" === FF && this.frozen;
-        IF && !this.frozen ? (0, sF.s)(uF, {
+      onPhaseChanged(ss) {
+        const Ms = (0, Ys.v)(ss);
+        Ms !== this.stopped && (this.stopped = Ms, this.hooks.freeze(Ms));
+        const qs = "frozen" === ss || "resuming" === ss && this.frozen;
+        qs && !this.frozen ? (0, as.x)(bs, {
           overridesPause: !0
-        }) : !IF && this.frozen && (0, sF.r)(uF), this.frozen = IF, this.setListening("connected" !== FF), KF.k.YG(AF.r, IF ? "frozen" : FF)
+        }) : !qs && this.frozen && (0, as.u)(bs), this.frozen = qs, this.setListening("connected" !== ss), Ps.l.ez(Ys.t, qs ? "frozen" : ss)
       }
-      setListening(FF) {
-        FF !== this.listening && (this.listening = FF, FF ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
+      setListening(ss) {
+        ss !== this.listening && (this.listening = ss, ss ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
       }
     }
   },
-  42069: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => sF
+  42149: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => as
     });
-    var KF = IF(40689);
-    class sF {
-      constructor(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.onSilent = FF, this.now = cF, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
-          var FF;
-          const cF = this.now(),
-            IF = cF - this.lastCheckAt <= 2e3;
-          this.lastCheckAt = cF;
-          const sF = "visible" === document.visibilityState;
-          !sF || IF && this.wasVisible || (this.resumedAt = cF), this.wasVisible = sF, sF && null !== (FF = KF.b.serverSilenceExcused) && void 0 !== FF && FF.call(KF.b) ? this.lastHeardAt = cF : sF && cF - this.lastHeardAt > 12e3 && cF - this.resumedAt > 2e3 && this.onSilent()
-        }, this.lastHeardAt = cF(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
+    var Ps = qs(40741);
+    class as {
+      constructor(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.onSilent = ss, this.now = Ms, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
+          var ss;
+          const Ms = this.now(),
+            qs = Ms - this.lastCheckAt <= 2e3;
+          this.lastCheckAt = Ms;
+          const as = "visible" === document.visibilityState;
+          !as || qs && this.wasVisible || (this.resumedAt = Ms), this.wasVisible = as, as && null !== (ss = Ps.e.serverSilenceExcused) && void 0 !== ss && ss.call(Ps.e) ? this.lastHeardAt = Ms : as && Ms - this.lastHeardAt > 12e3 && Ms - this.resumedAt > 2e3 && this.onSilent()
+        }, this.lastHeardAt = Ms(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
       }
       heard() {
         this.lastHeardAt = this.now()
@@ -489,334 +489,334 @@ export const modules = {
       }
     }
   },
-  42079: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => kF,
-      g: () => QF
+  42158: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => ds,
+      g: () => os
     });
-    var KF = IF(2004),
-      sF = IF(879),
-      AF = IF(1967),
-      uF = IF(2119),
-      iF = IF(1400),
-      bF = IF(810),
-      oF = IF(1322);
-    async function rF(FF, cF) {
+    var Ps = qs(2083),
+      as = qs(902),
+      Ys = qs(2059),
+      bs = qs(2212),
+      gs = qs(1480),
+      vs = qs(830),
+      Fs = qs(1377);
+    async function zs(ss, Ms) {
       const {
-        "3PSIDMCPP": IF
-      } = await (0, oF.postJsonWithMetricsCookiesAndJsonResponse)(`${iF.clientSideServerUrls.indexUrl}/index/app-attestation`, cF, {
+        "3PSIDMCPP": qs
+      } = await (0, Fs.postJsonWithMetricsCookiesAndJsonResponse)(`${gs.clientSideServerUrls.indexUrl}/index/app-attestation`, Ms, {
         retries: 0
-      }, FF.getMetricsCookies());
-      FF.setAppAttestedAuthJwt(IF)
+      }, ss.getMetricsCookies());
+      ss.setAppAttestedAuthJwt(qs)
     }
-    async function GF(FF) {
-      if ("mobileAndroid" === bF.siteUsed && await async function(FF) {
+    async function Xs(ss) {
+      if ("mobileAndroid" === vs.siteUsed && await async function(ss) {
           try {
-            return await rF(FF, {
-              trafficCode: await FF.getTrafficCode()
+            return await zs(ss, {
+              trafficCode: await ss.getTrafficCode()
             }), !0
-          } catch (cF) {
-            return console.log("The traffic code didn't attest the app; asking it for a token:", cF), !1
+          } catch (Ms) {
+            return console.log("The traffic code didn't attest the app; asking it for a token:", Ms), !1
           }
-        }(FF)) return !0;
+        }(ss)) return !0;
       try {
         const {
-          token: cF
-        } = await (0, uF.e)();
-        return await rF(FF, {
-          appCheckToken: cF
+          token: Ms
+        } = await (0, bs.c)();
+        return await zs(ss, {
+          appCheckToken: Ms
         }), !0
-      } catch (cF) {
-        return cF instanceof KF.d && "failed" === cF.code ? (console.warn("The app couldn't get an App Check token:", cF), FF.markAppAttestationTried()) : console.error("Failed to attest the app:", cF), !1
+      } catch (Ms) {
+        return Ms instanceof Ps.d && "failed" === Ms.code ? (console.warn("The app couldn't get an App Check token:", Ms), ss.markAppAttestationTried()) : console.error("Failed to attest the app:", Ms), !1
       }
     }
-    async function kF(FF, cF) {
-      return function(FF) {
-        return "object" === typeof FF && null !== FF && FF.code === sF.c.VpnIp.code
-      }(cF) && function(FF) {
-        return AF.appBridge.supports("appCheck") && FF.isLoggedIn() && !FF.hasTriedAppAttestation()
-      }(FF) && await GF(FF)
+    async function ds(ss, Ms) {
+      return function(ss) {
+        return "object" === typeof ss && null !== ss && ss.code === as.b.VpnIp.code
+      }(Ms) && function(ss) {
+        return Ys.appBridge.supports("appCheck") && ss.isLoggedIn() && !ss.hasTriedAppAttestation()
+      }(ss) && await Xs(ss)
     }
-    async function QF(FF, cF) {
+    async function os(ss, Ms) {
       try {
-        return await cF()
-      } catch (IF) {
-        if (!await kF(FF, IF)) throw IF
+        return await Ms()
+      } catch (qs) {
+        if (!await ds(ss, qs)) throw qs
       }
-      return cF()
+      return Ms()
     }
   },
-  42074: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => kF,
-      d: () => rF
+  42156: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => ds,
+      f: () => zs
     });
-    var KF = IF(879),
-      sF = IF(2140),
-      AF = IF(1413),
-      uF = IF(10942);
-    const iF = [250, 500, 1e3, 2e3, 1250],
-      bF = 406;
+    var Ps = qs(902),
+      as = qs(2243),
+      Ys = qs(1492),
+      bs = qs(10910);
+    const gs = [250, 500, 1e3, 2e3, 1250],
+      vs = 406;
 
-    function oF(FF) {
-      if ("object" !== typeof FF || null === FF) return !1;
+    function Fs(ss) {
+      if ("object" !== typeof ss || null === ss) return !1;
       const {
-        code: cF,
-        message: IF
-      } = FF, sF = KF.c.duplicateLobbyNameError;
-      return (cF === sF.code || cF === bF) && (IF === sF.text || IF === sF.text + KF.m)
+        code: Ms,
+        message: qs
+      } = ss, as = Ps.b.duplicateLobbyNameError;
+      return (Ms === as.code || Ms === vs) && (qs === as.text || qs === as.text + Ps.m)
     }
-    async function rF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : sF.e;
-      for (let sF = 0;; sF++) {
-        let uF;
-        (0, AF.y)(cF);
+    async function zs(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : as.e;
+      for (let as = 0;; as++) {
+        let bs;
+        (0, Ys.r)(Ms);
         try {
-          return await FF()
-        } catch (KF) {
-          if (uF = iF[sF], void 0 === uF || !oF(KF)) throw KF
+          return await ss()
+        } catch (Ps) {
+          if (bs = gs[as], void 0 === bs || !Fs(Ps)) throw Ps
         }
-        await IF(uF, cF)
+        await qs(bs, Ms)
       }
     }
-    const GF = new Set([KF.c.duplicateLobbyNameError.code, KF.c.lobbyCantBeCreated.code, KF.c.roomDisposedEarlyError.code, KF.c.roomDisposedLateError.code, KF.c.serverRoomLimitReached.code]);
+    const Xs = new Set([Ps.b.duplicateLobbyNameError.code, Ps.b.lobbyCantBeCreated.code, Ps.b.roomDisposedEarlyError.code, Ps.b.roomDisposedLateError.code, Ps.b.serverRoomLimitReached.code]);
 
-    function kF(FF) {
-      if (oF(FF)) return !0;
-      const cF = (0, uF.i)(FF);
-      return "number" === typeof cF && GF.has(cF)
+    function ds(ss) {
+      if (Fs(ss)) return !0;
+      const Ms = (0, bs.f)(ss);
+      return "number" === typeof Ms && Xs.has(Ms)
     }
   },
-  10940: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => oF,
-      d: () => bF
+  10905: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Fs,
+      h: () => vs
     });
-    var KF = IF(450);
+    var Ps = qs(450);
 
-    function sF(FF) {
-      if (!FF.startsWith("{")) return FF;
-      let cF;
+    function as(ss) {
+      if (!ss.startsWith("{")) return ss;
+      let Ms;
       try {
-        cF = JSON.parse(FF)
+        Ms = JSON.parse(ss)
       } catch {
-        return FF
+        return ss
       }
-      return function(FF) {
-        if (null === (0, KF.cf)(FF)) return !1;
+      return function(ss) {
+        if (null === (0, Ps._e)(ss)) return !1;
         const {
-          params: cF
-        } = FF;
-        return void 0 === cF || "object" === typeof cF && null !== cF && Object.values(cF).every((FF => "string" === typeof FF))
-      }(cF) ? cF : FF
+          params: Ms
+        } = ss;
+        return void 0 === Ms || "object" === typeof Ms && null !== Ms && Object.values(Ms).every((ss => "string" === typeof ss))
+      }(Ms) ? Ms : ss
     }
-    var AF = IF(1393),
-      uF = IF(1442);
+    var Ys = qs(1467),
+      bs = qs(1511);
 
-    function iF(FF) {
-      return (0, AF.x)(uF.h.get().getCurrentLanguageCode(), FF.translationKey, FF.params)
-    }
-
-    function bF(FF) {
-      const cF = sF(FF);
-      return "string" === typeof cF ? cF : iF(cF)
+    function gs(ss) {
+      return (0, Ys.B)(bs.f.get().getCurrentLanguageCode(), ss.translationKey, ss.params)
     }
 
-    function oF(FF) {
-      const cF = sF(FF);
-      return "string" === typeof cF ? cF : iF({
+    function vs(ss) {
+      const Ms = as(ss);
+      return "string" === typeof Ms ? Ms : gs(Ms)
+    }
+
+    function Fs(ss) {
+      const Ms = as(ss);
+      return "string" === typeof Ms ? Ms : gs({
         translationKey: "moderation:kicked",
         params: {
-          reason: iF(cF)
+          reason: gs(Ms)
         }
       })
     }
   },
-  39494: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => kF,
-      f: () => rF,
-      j: () => QF,
-      k: () => GF
+  39448: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => ds,
+      e: () => zs,
+      h: () => os,
+      l: () => Xs
     });
-    var KF = IF(450),
-      sF = IF(1046),
-      AF = IF(1056),
-      uF = IF(49);
-    const iF = {
+    var Ps = qs(450),
+      as = qs(1065),
+      Ys = qs(1075),
+      bs = qs(36);
+    const gs = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      bF = "playSessionGameNameWithVariation",
-      oF = "wasMatchmakePlayer";
+      vs = "playSessionGameNameWithVariation",
+      Fs = "wasMatchmakePlayer";
 
-    function rF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF.i;
-      (0, AF.e)(FF, iF)
+    function zs() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l;
+      (0, Ys.j)(ss, gs)
     }
 
-    function GF() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF.i).setItem(oF, !0)
+    function Xs() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l).setItem(Fs, !0)
     }
 
-    function kF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF.i;
-      return (0, AF.c)(FF, iF)
+    function ds() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l;
+      return (0, Ys.b)(ss, gs)
     }
 
-    function QF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uF.i;
-      const IF = (0, AF.c)(cF, iF),
-        rF = function(FF) {
-          const cF = FF.getItem(bF);
-          return "string" !== typeof cF ? null : cF
-        }(cF),
-        GF = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF.i).getItem(oF)
-        }(cF);
-      let kF;
-      return kF = null !== IF && null !== rF && (0, AF.d)(cF, iF) && function(FF, cF, IF) {
-          const sF = (0, KF.hc)(FF),
-            AF = (0, KF.hc)(cF),
-            uF = (0, KF.bc)(FF),
-            iF = (0, KF.bc)(cF);
-          return !(sF !== AF || !IF) || sF === AF && uF === iF
-        }(rF, FF, GF) ? IF : (0, sF.e)(), (0, AF.i)(cF, iF, kF), cF.setItem(bF, FF),
+    function os(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bs.l;
+      const qs = (0, Ys.b)(Ms, gs),
+        zs = function(ss) {
+          const Ms = ss.getItem(vs);
+          return "string" !== typeof Ms ? null : Ms
+        }(Ms),
+        Xs = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l).getItem(Fs)
+        }(Ms);
+      let ds;
+      return ds = null !== qs && null !== zs && (0, Ys.f)(Ms, gs) && function(ss, Ms, qs) {
+          const as = (0, Ps.mc)(ss),
+            Ys = (0, Ps.mc)(Ms),
+            bs = (0, Ps.hc)(ss),
+            gs = (0, Ps.hc)(Ms);
+          return !(as !== Ys || !qs) || as === Ys && bs === gs
+        }(zs, ss, Xs) ? qs : (0, as.f)(), (0, Ys.n)(Ms, gs, ds), Ms.setItem(vs, ss),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF.i).removeItem(oF)
-        }(cF), kF
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l).removeItem(Fs)
+        }(Ms), ds
     }
   },
-  39487: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => fF,
-      g: () => MF
+  39439: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => Ws,
+      e: () => Es
     });
-    var KF = IF(759),
-      sF = IF(147),
-      AF = IF(1001),
-      uF = IF(750),
-      iF = IF(3316),
-      bF = IF(450),
-      oF = IF(766),
-      rF = IF(1032),
-      GF = IF(1066),
-      kF = IF(5848),
-      QF = IF(120),
-      YF = IF(810),
-      zF = IF(2029),
-      BF = IF(785),
-      JF = IF(39494),
-      SF = IF(49),
-      VF = IF(1048),
-      tF = IF(1008),
-      RF = IF(38993),
-      pF = IF(1582);
+    var Ps = qs(782),
+      as = qs(110),
+      Ys = qs(1018),
+      bs = qs(774),
+      gs = qs(3353),
+      vs = qs(450),
+      Fs = qs(785),
+      zs = qs(1048),
+      Xs = qs(1087),
+      ds = qs(5872),
+      os = qs(90),
+      Bs = qs(830),
+      Os = qs(2114),
+      is = qs(800),
+      Ds = qs(39448),
+      ts = qs(36),
+      Gs = qs(1072),
+      Zs = qs(1027),
+      Us = qs(38915),
+      Qs = qs(1654);
 
-    function fF() {
-      var FF, cF;
-      return [...null !== (FF = navigator.languages) && void 0 !== FF ? FF : [null !== (cF = navigator.language) && void 0 !== cF ? cF : "none"], "en-gb"]
+    function Ws() {
+      var ss, Ms;
+      return [...null !== (ss = navigator.languages) && void 0 !== ss ? ss : [null !== (Ms = navigator.language) && void 0 !== Ms ? Ms : "none"], "en-gb"]
     }
 
-    function MF(FF, cF, IF, MF, eF) {
-      const DF = (0, KF.l)(cF) ? (0, KF.q)(cF) : null,
-        LF = FF.isLoggedIn() && void 0 !== (0, sF.d)(AF.o, YF.siteUsed) ? (0, tF.f)() : null,
+    function Es(ss, Ms, qs, Es, cs) {
+      const Ss = (0, Ps.o)(Ms) ? (0, Ps.u)(Ms) : null,
+        ps = ss.isLoggedIn() && void 0 !== (0, as.b)(Ys.s, Bs.siteUsed) ? (0, Zs.f)() : null,
         {
-          review: CF
-        } = (0, pF.e)(),
-        xF = {
-          cookies: (0, zF.getAllCookiesForGameNameWithVariation)(cF),
-          isMobile: (0, QF.isMobile)(),
-          isUsingCustomGameTexturePack: null !== DF && eF(DF),
+          review: Hs
+        } = (0, Qs.e)(),
+        Ks = {
+          cookies: (0, Os.getAllCookiesForGameNameWithVariation)(Ms),
+          isMobile: (0, os.isMobile)(),
+          isUsingCustomGameTexturePack: null !== Ss && cs(Ss),
           generalCookies: {
-            joinDiscord: !!SF.g.getItem("DiscordPressed"),
-            newGo: kF.c,
-            ...FF.getMetricsCookies(),
-            trafficCode: MF,
-            compliance: QF.compliance
+            joinDiscord: !!ts.h.getItem("DiscordPressed"),
+            newGo: ds.b,
+            ...ss.getMetricsCookies(),
+            trafficCode: Es,
+            compliance: os.compliance
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, QF.getBrowserName)(),
-            version: (0, QF.getBrowserVersion)(),
+            name: (0, os.getBrowserName)(),
+            version: (0, os.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, QF.getPlatformType)(),
-            deviceType: (0, BF.d)()
+            platformType: (0, os.getPlatformType)(),
+            deviceType: (0, is.c)()
           },
-          isLoggedIn: FF.isLoggedIn(),
-          lobbyName: IF,
-          languages: fF(),
-          version: uF.e,
-          siteUsed: YF.siteUsed,
-          subsiteUsed: YF.subsiteUsed,
-          playSessionId: (0, JF.j)(cF),
-          visitSessionId: (0, VF.getVisitSessionId)(),
-          clientReason: rF.t.reason,
-          budgetBasis: (0, RF.h)(),
-          utcOffsetMinutes: (0, iF.g)(),
-          ...null !== GF.p && {
-            diagClaim: GF.p.claimId
+          isLoggedIn: ss.isLoggedIn(),
+          lobbyName: qs,
+          languages: Ws(),
+          version: bs.b,
+          siteUsed: Bs.siteUsed,
+          subsiteUsed: Bs.subsiteUsed,
+          playSessionId: (0, Ds.h)(Ms),
+          visitSessionId: (0, Gs.getVisitSessionId)(),
+          clientReason: zs.z.reason,
+          budgetBasis: (0, Us.e)(),
+          utcOffsetMinutes: (0, gs.d)(),
+          ...null !== Xs.m && {
+            diagClaim: Xs.m.claimId
           },
-          ...null !== LF && {
-            webGpuLoss: LF
+          ...null !== ps && {
+            webGpuLoss: ps
           },
-          ...null !== CF && {
-            review: CF
+          ...null !== Hs && {
+            review: Hs
           }
         };
-      return null !== DF && (0, bF.Yc)(DF) ? (xF.lobbyName = (0, KF.j)(DF, (0, KF.m)(cF), IF), {
-        roomName: `classic_${oF.c}`,
-        joinOptions: xF
+      return null !== Ss && (0, vs.cd)(Ss) ? (Ks.lobbyName = (0, Ps.m)(Ss, (0, Ps.q)(Ms), qs), {
+        roomName: `classic_${Fs.d}`,
+        joinOptions: Ks
       }) : {
-        roomName: cF,
-        joinOptions: xF
+        roomName: Ms,
+        joinOptions: Ks
       }
     }
   },
-  42084: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => QF,
-      h: () => kF
+  42170: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => os,
+      h: () => ds
     });
-    const KF = "ue:",
-      sF = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
-      AF = "[A-Za-z0-9]{1,24}",
-      uF = 15,
-      iF = new RegExp(`^${AF}$`);
-    new RegExp(`^${KF}(${[...sF,"other"].join("|")}):(?:n|k(${AF})|b(0|[1-9][0-9]?)):([01])([01])$`);
+    const Ps = "ue:",
+      as = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
+      Ys = "[A-Za-z0-9]{1,24}",
+      bs = 15,
+      gs = new RegExp(`^${Ys}$`);
+    new RegExp(`^${Ps}(${[...as,"other"].join("|")}):(?:n|k(${Ys})|b(0|[1-9][0-9]?)):([01])([01])$`);
 
-    function bF(FF, cF, IF, AF, bF) {
-      const oF = "string" === typeof FF && sF.includes(FF) ? FF : "other";
-      let rF = "n";
-      return "string" === typeof cF ? rF = iF.test(cF) ? `k${cF}` : "n" : "number" === typeof IF && Number.isInteger(IF) && IF >= 0 && IF <= uF && (rF = `b${IF}`), `${KF}${oF}:${rF}:${AF?1:0}${bF?1:0}`
+    function vs(ss, Ms, qs, Ys, vs) {
+      const Fs = "string" === typeof ss && as.includes(ss) ? ss : "other";
+      let zs = "n";
+      return "string" === typeof Ms ? zs = gs.test(Ms) ? `k${Ms}` : "n" : "number" === typeof qs && Number.isInteger(qs) && qs >= 0 && qs <= bs && (zs = `b${qs}`), `${Ps}${Fs}:${zs}:${Ys?1:0}${vs?1:0}`
     }
-    var oF = IF(1945),
-      rF = IF(2032);
-    let GF = null;
+    var Fs = qs(2036),
+      zs = qs(2117);
+    let Xs = null;
 
-    function kF(FF) {
-      const cF = FF instanceof Element && FF !== document.body && FF !== document.documentElement && !(0, oF.s)(FF) && !FF.closest("#root");
+    function ds(ss) {
+      const Ms = ss instanceof Element && ss !== document.body && ss !== document.documentElement && !(0, Fs.s)(ss) && !ss.closest("#root");
       return {
-        editable: (0, rF.c)(FF),
-        outsideView: cF
+        editable: (0, zs.e)(ss),
+        outsideView: Ms
       }
     }
 
-    function QF(FF) {
-      return GF ??= function(FF) {
+    function os(ss) {
+      return Xs ??= function(ss) {
         try {
           const {
-            editable: cF,
-            outsideView: IF
-          } = kF(FF.target), KF = FF;
-          return bF(FF.type, KF.code, KF.button, cF, IF)
+            editable: Ms,
+            outsideView: qs
+          } = ds(ss.target), Ps = ss;
+          return vs(ss.type, Ps.code, Ps.button, Ms, qs)
         } catch {
-          return bF(null, null, null, !1, !1)
+          return vs(null, null, null, !1, !1)
         }
-      }(FF), GF
+      }(ss), Xs
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

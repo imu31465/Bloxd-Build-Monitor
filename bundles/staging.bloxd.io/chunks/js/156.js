@@ -1,492 +1,492 @@
 export const id = 156;
 export const ids = [156, 157, 162];
 export const modules = {
-  8456: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      SHADER_PACK_PRESETS: () => iF,
-      isShaderPackPreset: () => bF,
-      loadShaderPackPreset: () => oF,
-      toStoredPreset: () => rF,
-      turnOffFailedPreset: () => kF,
-      withCurrentPreset: () => GF
+  8360: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      SHADER_PACK_PRESETS: () => gs,
+      isShaderPackPreset: () => vs,
+      loadShaderPackPreset: () => Fs,
+      toStoredPreset: () => zs,
+      turnOffFailedPreset: () => ds,
+      withCurrentPreset: () => Xs
     });
-    var KF = IF(8413),
-      sF = IF(8463),
-      AF = IF(4461),
-      uF = IF(1062);
-    const iF = ["low", "high", "ultra"];
+    var Ps = qs(8325),
+      as = qs(8366),
+      Ys = qs(4481),
+      bs = qs(1079);
+    const gs = ["low", "high", "ultra"];
 
-    function bF(FF) {
-      return iF.includes(FF)
+    function vs(ss) {
+      return gs.includes(ss)
     }
-    async function oF(FF) {
+    async function Fs(ss) {
       const {
-        PRESET_SOURCES: cF
-      } = await IF.e(233).then((() => IF(36201)));
-      return (0, KF.f)(cF[FF])
+        PRESET_SOURCES: Ms
+      } = await qs.e(233).then((() => qs(36212)));
+      return (0, Ps.d)(Ms[ss])
     }
 
-    function rF(FF, cF, IF) {
+    function zs(ss, Ms, qs) {
       return {
-        ...(0, sF.toStoredShaderPack)(FF, cF),
-        preset: IF
+        ...(0, as.toStoredShaderPack)(ss, Ms),
+        preset: qs
       }
     }
-    async function GF(FF, cF) {
-      var IF;
-      if (!bF(FF.preset)) return FF;
-      let KF;
+    async function Xs(ss, Ms) {
+      var qs;
+      if (!vs(ss.preset)) return ss;
+      let Ps;
       try {
-        KF = rF(await oF(FF.preset), null, FF.preset)
-      } catch (GF) {
-        return console.error(`Failed to load shader pack preset ${FF.preset}`, GF), FF
+        Ps = zs(await Fs(ss.preset), null, ss.preset)
+      } catch (Xs) {
+        return console.error(`Failed to load shader pack preset ${ss.preset}`, Xs), ss
       }
-      const AF = null === (IF = FF.validation) || void 0 === IF ? void 0 : IF.failedInGame,
-        iF = void 0 !== AF && (!0 === AF || AF.clientBuild !== (0, uF.g)());
-      return QF(FF, KF) && !iF ? FF : await (0, sF.replaceShaderPack)(FF, KF, cF) ? KF : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), FF)
+      const Ys = null === (qs = ss.validation) || void 0 === qs ? void 0 : qs.failedInGame,
+        gs = void 0 !== Ys && (!0 === Ys || Ys.clientBuild !== (0, bs.f)());
+      return os(ss, Ps) && !gs ? ss : await (0, as.replaceShaderPack)(ss, Ps, Ms) ? Ps : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), ss)
     }
-    async function kF(FF) {
-      var cF;
-      const IF = await (0, AF.i)(!0);
-      bF(FF.preset) && (null === IF || void 0 === IF ? void 0 : IF.preset) === FF.preset && !0 === (null === (cF = IF.validation) || void 0 === cF ? void 0 : cF.ok) && QF(IF, FF) && await (0, sF.replaceShaderPack)(IF, {
-        ...IF,
+    async function ds(ss) {
+      var Ms;
+      const qs = await (0, Ys.c)(!0);
+      vs(ss.preset) && (null === qs || void 0 === qs ? void 0 : qs.preset) === ss.preset && !0 === (null === (Ms = qs.validation) || void 0 === Ms ? void 0 : Ms.ok) && os(qs, ss) && await (0, as.replaceShaderPack)(qs, {
+        ...qs,
         validation: {
-          ...IF.validation,
+          ...qs.validation,
           ok: !1,
           failedInGame: {
-            clientBuild: (0, uF.g)()
+            clientBuild: (0, bs.f)()
           }
         }
       }, null)
     }
 
-    function QF(FF, cF) {
-      const IF = Object.keys(FF.files);
-      return JSON.stringify(FF.manifest) === JSON.stringify(cF.manifest) && IF.length === Object.keys(cF.files).length && IF.every((IF => Object.hasOwn(cF.files, IF) && FF.files[IF] === cF.files[IF]))
+    function os(ss, Ms) {
+      const qs = Object.keys(ss.files);
+      return JSON.stringify(ss.manifest) === JSON.stringify(Ms.manifest) && qs.length === Object.keys(Ms.files).length && qs.every((qs => Object.hasOwn(Ms.files, qs) && ss.files[qs] === Ms.files[qs]))
     }
   },
-  8413: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => oF,
-      f: () => rF
+  8325: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Fs,
+      d: () => zs
     });
-    var KF = IF(4446),
-      sF = IF(4443),
-      AF = IF(4980);
-    const uF = 33554432,
-      iF = 1024,
-      bF = 65536;
-    async function oF(FF) {
-      const cF = (0, AF.q)(FF);
-      if (cF) {
-        if (cF.size > uF) throw new AF.e("shaderPack:loadZipTooBig", {
-          megabytes: String(uF / 1048576)
+    var Ps = qs(4472),
+      as = qs(4464),
+      Ys = qs(5003);
+    const bs = 33554432,
+      gs = 1024,
+      vs = 65536;
+    async function Fs(ss) {
+      const Ms = (0, Ys.p)(ss);
+      if (Ms) {
+        if (Ms.size > bs) throw new Ys.d("shaderPack:loadZipTooBig", {
+          megabytes: String(bs / 1048576)
         });
-        return async function(FF) {
-          return GF((0, AF.j)(FF, iF).map((cF => ({
-            path: cF.path,
-            read: IF => (0, AF.n)(FF, cF, IF)
+        return async function(ss) {
+          return Xs((0, Ys.i)(ss, gs).map((Ms => ({
+            path: Ms.path,
+            read: qs => (0, Ys.o)(ss, Ms, qs)
           }))))
-        }(new Uint8Array(await cF.arrayBuffer()))
+        }(new Uint8Array(await Ms.arrayBuffer()))
       }
-      return GF(FF.map((FF => ({
-        path: (0, AF.l)(FF),
-        read: cF => async function(FF, cF) {
-          return FF.size > cF ? null : new Uint8Array(await FF.arrayBuffer())
-        }(FF, cF)
+      return Xs(ss.map((ss => ({
+        path: (0, Ys.l)(ss),
+        read: Ms => async function(ss, Ms) {
+          return ss.size > Ms ? null : new Uint8Array(await ss.arrayBuffer())
+        }(ss, Ms)
       }))))
     }
-    async function rF(FF) {
-      return GF(Object.keys(FF).map((cF => {
-        const IF = (new TextEncoder).encode(FF[cF]);
+    async function zs(ss) {
+      return Xs(Object.keys(ss).map((Ms => {
+        const qs = (new TextEncoder).encode(ss[Ms]);
         return {
-          path: cF,
-          read: async FF => IF.byteLength > FF ? null : IF
+          path: Ms,
+          read: async ss => qs.byteLength > ss ? null : qs
         }
       })))
     }
-    async function GF(FF) {
-      const cF = function(FF) {
-          const cF = FF.length > 0 ? FF[0].path.indexOf("/") : -1;
-          if (-1 === cF) return FF;
-          const IF = FF[0].path.slice(0, cF + 1);
-          if (!FF.every((FF => FF.path.startsWith(IF)))) return FF;
-          return FF.map((FF => ({
-            ...FF,
-            path: FF.path.slice(IF.length)
+    async function Xs(ss) {
+      const Ms = function(ss) {
+          const Ms = ss.length > 0 ? ss[0].path.indexOf("/") : -1;
+          if (-1 === Ms) return ss;
+          const qs = ss[0].path.slice(0, Ms + 1);
+          if (!ss.every((ss => ss.path.startsWith(qs)))) return ss;
+          return ss.map((ss => ({
+            ...ss,
+            path: ss.path.slice(qs.length)
           })))
-        }(FF.filter((FF => !(0, AF.f)(FF.path)))),
-        IF = cF.filter((FF => "pack.json" === FF.path.toLowerCase()));
-      if (0 === IF.length) throw new AF.e("shaderPack:loadNoManifest");
-      if (IF.length > 1) throw new AF.e("shaderPack:loadDuplicateManifest");
-      const uF = IF[0],
-        iF = await uF.read(bF);
-      if (null === iF) throw new AF.e("shaderPack:loadManifestTooBig", {
-        kilobytes: String(bF / 1024)
+        }(ss.filter((ss => !(0, Ys.g)(ss.path)))),
+        qs = Ms.filter((ss => "pack.json" === ss.path.toLowerCase()));
+      if (0 === qs.length) throw new Ys.d("shaderPack:loadNoManifest");
+      if (qs.length > 1) throw new Ys.d("shaderPack:loadDuplicateManifest");
+      const bs = qs[0],
+        gs = await bs.read(vs);
+      if (null === gs) throw new Ys.d("shaderPack:loadManifestTooBig", {
+        kilobytes: String(vs / 1024)
       });
-      const oF = function(FF) {
-          let cF;
+      const Fs = function(ss) {
+          let Ms;
           try {
-            cF = JSON.parse(FF)
-          } catch (oF) {
-            throw new AF.e("shaderPack:loadManifestNotJson", {
-              error: oF.message
+            Ms = JSON.parse(ss)
+          } catch (Fs) {
+            throw new Ys.d("shaderPack:loadManifestNotJson", {
+              error: Fs.message
             }, {
-              cause: oF
+              cause: Fs
             })
           }
-          if ("object" !== typeof cF || null === cF || Array.isArray(cF)) throw new AF.e("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof Ms || null === Ms || Array.isArray(Ms)) throw new Ys.d("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: IF,
-            name: KF,
-            author: uF,
-            description: iF,
-            keepCircleShadows: bF
-          } = cF;
-          if (void 0 === IF) throw new AF.e("shaderPack:loadNoApiVersion", {
-            version: String(sF.e)
+            apiVersion: qs,
+            name: Ps,
+            author: bs,
+            description: gs,
+            keepCircleShadows: vs
+          } = Ms;
+          if (void 0 === qs) throw new Ys.d("shaderPack:loadNoApiVersion", {
+            version: String(as.e)
           });
-          if (!(0, sF.i)(IF)) throw new AF.e("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(IF),
-            version: String(sF.e)
+          if (!(0, as.g)(qs)) throw new Ys.d("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(qs),
+            version: String(as.e)
           });
-          if ("string" !== typeof KF || "" === KF.trim()) throw new AF.e("shaderPack:loadNoName");
-          if (void 0 !== uF && null !== uF && "string" !== typeof uF) throw new AF.e("shaderPack:loadAuthorNotString");
-          if (void 0 !== iF && null !== iF && "string" !== typeof iF) throw new AF.e("shaderPack:loadDescriptionNotString");
-          if (void 0 !== bF && "boolean" !== typeof bF) throw new AF.e("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof Ps || "" === Ps.trim()) throw new Ys.d("shaderPack:loadNoName");
+          if (void 0 !== bs && null !== bs && "string" !== typeof bs) throw new Ys.d("shaderPack:loadAuthorNotString");
+          if (void 0 !== gs && null !== gs && "string" !== typeof gs) throw new Ys.d("shaderPack:loadDescriptionNotString");
+          if (void 0 !== vs && "boolean" !== typeof vs) throw new Ys.d("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: IF,
-            name: KF,
-            author: "string" === typeof uF ? uF : null,
-            description: "string" === typeof iF && "" !== iF.trim() ? iF : null,
-            keepCircleShadows: !0 === bF
+            apiVersion: qs,
+            name: Ps,
+            author: "string" === typeof bs ? bs : null,
+            description: "string" === typeof gs && "" !== gs.trim() ? gs : null,
+            keepCircleShadows: !0 === vs
           }
-        }(kF(iF, uF.path)),
-        rF = cF.filter((FF => FF.path.toLowerCase().endsWith(".wgsl"))).sort(((FF, cF) => (0, KF.n)(FF.path, cF.path)));
-      if (0 === rF.length) throw new AF.e("shaderPack:loadNoWgsl");
-      if (rF.length > KF.e) throw new AF.e("shaderPack:loadTooManyWgsl", {
-        count: String(KF.e)
+        }(ds(gs, bs.path)),
+        zs = Ms.filter((ss => ss.path.toLowerCase().endsWith(".wgsl"))).sort(((ss, Ms) => (0, Ps.l)(ss.path, Ms.path)));
+      if (0 === zs.length) throw new Ys.d("shaderPack:loadNoWgsl");
+      if (zs.length > Ps.c) throw new Ys.d("shaderPack:loadTooManyWgsl", {
+        count: String(Ps.c)
       });
-      const GF = rF.find(((FF, cF) => cF > 0 && FF.path === rF[cF - 1].path));
-      if (GF) throw new AF.e("shaderPack:loadDuplicatePath", {
-        path: GF.path
+      const Xs = zs.find(((ss, Ms) => Ms > 0 && ss.path === zs[Ms - 1].path));
+      if (Xs) throw new Ys.d("shaderPack:loadDuplicatePath", {
+        path: Xs.path
       });
-      const QF = [];
-      let YF = KF.i;
-      for (const sF of rF) {
-        const FF = await sF.read(YF);
-        if (null === FF) throw new AF.e("shaderPack:loadSourceTooBig", {
-          kilobytes: String(KF.i / 1024)
+      const os = [];
+      let Bs = Ps.d;
+      for (const as of zs) {
+        const ss = await as.read(Bs);
+        if (null === ss) throw new Ys.d("shaderPack:loadSourceTooBig", {
+          kilobytes: String(Ps.d / 1024)
         });
-        YF -= FF.byteLength, QF.push({
-          path: sF.path,
-          source: kF(FF, sF.path)
+        Bs -= ss.byteLength, os.push({
+          path: as.path,
+          source: ds(ss, as.path)
         })
       }
       return {
-        manifest: oF,
-        files: QF
+        manifest: Fs,
+        files: os
       }
     }
 
-    function kF(FF, cF) {
+    function ds(ss, Ms) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(FF)
-      } catch (IF) {
-        throw new AF.e("shaderPack:loadNotUtf8", {
-          path: cF
+        }).decode(ss)
+      } catch (qs) {
+        throw new Ys.d("shaderPack:loadNotUtf8", {
+          path: Ms
         }, {
-          cause: IF
+          cause: qs
         })
       }
     }
   },
-  8463: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      forgetOwnShaderPack: () => tF,
-      forgetShaderPackActiveHint: () => PF,
-      isOtherApiVersion: () => CF,
-      isShaderPackActive: () => DF,
-      loadOwnShaderPack: () => VF,
-      pageShaderPackValidationVersion: () => xF,
-      reconcileStoredShaderPackHint: () => qF,
-      removeShaderPack: () => eF,
-      replaceShaderPack: () => pF,
-      restoreOwnShaderPack: () => SF,
-      saveShaderPack: () => BF,
-      saveShaderPackIfNone: () => RF,
-      shaderPackNeedsCheck: () => aF,
-      storedPackOutcome: () => LF,
-      storedShaderPackFiles: () => QF,
-      switchShaderPack: () => JF,
-      toStoredShaderPack: () => kF
+  8366: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      forgetOwnShaderPack: () => Zs,
+      forgetShaderPackActiveHint: () => ks,
+      isOtherApiVersion: () => Hs,
+      isShaderPackActive: () => Ss,
+      loadOwnShaderPack: () => Gs,
+      pageShaderPackValidationVersion: () => Ks,
+      reconcileStoredShaderPackHint: () => Is,
+      removeShaderPack: () => cs,
+      replaceShaderPack: () => Qs,
+      restoreOwnShaderPack: () => ts,
+      saveShaderPack: () => is,
+      saveShaderPackIfNone: () => Us,
+      shaderPackNeedsCheck: () => ns,
+      storedPackOutcome: () => ps,
+      storedShaderPackFiles: () => os,
+      switchShaderPack: () => Ds,
+      toStoredShaderPack: () => ds
     });
-    var KF = IF(4446),
-      sF = IF(4443),
-      AF = IF(49),
-      uF = IF(1138),
-      iF = IF(4470),
-      bF = IF(4461),
-      oF = IF(4476);
-    const rF = "shaderPackOwn";
-    let GF = null;
+    var Ps = qs(4472),
+      as = qs(4464),
+      Ys = qs(36),
+      bs = qs(1148),
+      gs = qs(4490),
+      vs = qs(4481),
+      Fs = qs(4495);
+    const zs = "shaderPackOwn";
+    let Xs = null;
 
-    function kF(FF, cF, IF) {
+    function ds(ss, Ms, qs) {
       return {
-        manifest: FF.manifest,
-        files: (0, KF.u)(FF.files),
-        validation: cF,
-        ...IF && {
-          listing: IF
+        manifest: ss.manifest,
+        files: (0, Ps.z)(ss.files),
+        validation: Ms,
+        ...qs && {
+          listing: qs
         }
       }
     }
 
-    function QF(FF) {
-      return Object.keys(FF.files).map((cF => ({
-        path: cF,
-        source: FF.files[cF]
+    function os(ss) {
+      return Object.keys(ss.files).map((Ms => ({
+        path: Ms,
+        source: ss.files[Ms]
       })))
     }
-    let YF = Promise.resolve();
+    let Bs = Promise.resolve();
 
-    function zF(FF) {
-      const cF = YF.then(FF);
-      return YF = cF.catch((() => {})), cF
+    function Os(ss) {
+      const Ms = Bs.then(ss);
+      return Bs = Ms.catch((() => {})), Ms
     }
 
-    function BF(FF, cF) {
-      return zF((async () => {
-        const IF = await fF(FF, cF);
-        return IF && void 0 === FF.preset && await AF.e.removeItem(rF), IF
+    function is(ss, Ms) {
+      return Os((async () => {
+        const qs = await Ws(ss, Ms);
+        return qs && void 0 === ss.preset && await Ys.f.removeItem(zs), qs
       }))
     }
 
-    function JF(FF, cF) {
-      return zF((async () => {
-        const IF = await (0, bF.i)(!0);
-        return !(null !== IF && void 0 === IF.preset && !await AF.e.setItem(rF, IF)) && (null === FF ? (await MF(), !0) : fF(FF, cF))
+    function Ds(ss, Ms) {
+      return Os((async () => {
+        const qs = await (0, vs.c)(!0);
+        return !(null !== qs && void 0 === qs.preset && !await Ys.f.setItem(zs, qs)) && (null === ss ? (await Es(), !0) : Ws(ss, Ms))
       }))
     }
 
-    function SF(FF) {
-      return zF((async () => {
-        var cF;
-        const IF = null !== (cF = await AF.e.getItem(rF)) && void 0 !== cF ? cF : null;
-        return null !== IF && await fF(IF, FF) ? (await AF.e.removeItem(rF), IF) : null
+    function ts(ss) {
+      return Os((async () => {
+        var Ms;
+        const qs = null !== (Ms = await Ys.f.getItem(zs)) && void 0 !== Ms ? Ms : null;
+        return null !== qs && await Ws(qs, ss) ? (await Ys.f.removeItem(zs), qs) : null
       }))
     }
-    async function VF() {
-      var FF;
-      return null !== (FF = await AF.e.getItem(rF)) && void 0 !== FF ? FF : null
+    async function Gs() {
+      var ss;
+      return null !== (ss = await Ys.f.getItem(zs)) && void 0 !== ss ? ss : null
     }
 
-    function tF() {
-      return zF((async () => {
-        await AF.e.removeItem(rF)
+    function Zs() {
+      return Os((async () => {
+        await Ys.f.removeItem(zs)
       }))
     }
 
-    function RF(FF, cF) {
-      return zF((async () => null === await (0, bF.i)(!0) && fF(FF, cF)))
+    function Us(ss, Ms) {
+      return Os((async () => null === await (0, vs.c)(!0) && Ws(ss, Ms)))
     }
 
-    function pF(FF, cF, IF) {
-      return zF((async () => JSON.stringify(await (0, bF.i)()) === JSON.stringify(FF) && (null === cF ? (await MF(), !0) : fF(cF, IF))))
+    function Qs(ss, Ms, qs) {
+      return Os((async () => JSON.stringify(await (0, vs.c)()) === JSON.stringify(ss) && (null === Ms ? (await Es(), !0) : Ws(Ms, qs))))
     }
-    async function fF(FF, cF) {
-      const IF = await AF.e.setItem(bF.e, FF);
-      return IF && TF(FF, cF), IF
+    async function Ws(ss, Ms) {
+      const qs = await Ys.f.setItem(vs.b, ss);
+      return qs && xs(ss, Ms), qs
     }
-    async function MF() {
-      await AF.e.removeItem(bF.e), AF.g.removeItem(uF.b)
-    }
-
-    function eF() {
-      return zF(MF)
+    async function Es() {
+      await Ys.f.removeItem(vs.b), Ys.h.removeItem(bs.c)
     }
 
-    function DF(FF, cF) {
-      return "active" === LF(FF, cF).kind
+    function cs() {
+      return Os(Es)
     }
 
-    function LF(FF, cF) {
-      var IF;
-      if (null === FF) return {
+    function Ss(ss, Ms) {
+      return "active" === ps(ss, Ms).kind
+    }
+
+    function ps(ss, Ms) {
+      var qs;
+      if (null === ss) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (CF(FF)) return {
+      if (Hs(ss)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (IF = FF.validation) || void 0 === IF ? void 0 : IF.ok) && (FF.validation.failedInGame || !FF.validation.fromRecheck)) return {
+      if (!1 === (null === (qs = ss.validation) || void 0 === qs ? void 0 : qs.ok) && (ss.validation.failedInGame || !ss.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === cF) return {
+      if (null === Ms) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const KF = aF(FF, cF);
-      return !KF && FF.validation.ok ? {
+      const Ps = ns(ss, Ms);
+      return !Ps && ss.validation.ok ? {
         kind: "active"
-      } : void 0 !== FF.preset ? {
+      } : void 0 !== ss.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: KF ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: Ps ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function CF(FF) {
-      return !(0, sF.i)(FF.manifest.apiVersion)
+    function Hs(ss) {
+      return !(0, as.g)(ss.manifest.apiVersion)
     }
 
-    function xF(FF) {
-      return GF ??= FF.HZ((0, oF.shaderPackTextures)()), GF
+    function Ks(ss) {
+      return Xs ??= ss.nC((0, Fs.shaderPackTextures)()), Xs
     }
 
-    function aF(FF, cF) {
-      var IF;
-      return (null === (IF = FF.validation) || void 0 === IF ? void 0 : IF.headerVersion) !== xF(cF)
+    function ns(ss, Ms) {
+      var qs;
+      return (null === (qs = ss.validation) || void 0 === qs ? void 0 : qs.headerVersion) !== Ks(Ms)
     }
 
-    function qF(FF) {
-      return zF((async () => {
-        TF(await (0, bF.i)(!0), FF)
+    function Is(ss) {
+      return Os((async () => {
+        xs(await (0, vs.c)(!0), ss)
       }))
     }
 
-    function PF() {
-      return zF((async () => {
-        AF.g.removeItem(uF.b)
+    function ks() {
+      return Os((async () => {
+        Ys.h.removeItem(bs.c)
       }))
     }
 
-    function TF(FF, cF) {
-      null !== FF && DF(FF, cF) && !(0, iF.shaderPackPresetTestStopsForcing)(FF) ? AF.g.setItem(uF.b, !0) : AF.g.removeItem(uF.b)
+    function xs(ss, Ms) {
+      null !== ss && Ss(ss, Ms) && !(0, gs.shaderPackPresetTestStopsForcing)(ss) ? Ys.h.setItem(bs.c, !0) : Ys.h.removeItem(bs.c)
     }
   },
-  8449: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => rF,
-      h: () => QF,
-      i: () => GF
+  8355: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => zs,
+      c: () => os,
+      g: () => Xs
     });
-    var KF = IF(8456),
-      sF = IF(8463),
-      AF = IF(4476),
-      uF = IF(4695),
-      iF = IF(789);
-    const bF = 100,
-      oF = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var Ps = qs(8360),
+      as = qs(8366),
+      Ys = qs(4495),
+      bs = qs(4700),
+      gs = qs(808);
+    const vs = 100,
+      Fs = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function rF(FF) {
-      var cF;
-      const IF = null !== (cF = FF.warnings) && void 0 !== cF ? cF : [],
-        KF = FF.errors.length > 0 && 0 === FF.moreErrors && FF.errors.every((FF => null !== FF.file && oF.some((cF => FF.message.includes(cF))) && IF.some((cF => cF.file === FF.file && cF.line === FF.line))));
-      return KF ? {
-        forWarnings: KF,
-        errors: IF,
+    function zs(ss) {
+      var Ms;
+      const qs = null !== (Ms = ss.warnings) && void 0 !== Ms ? Ms : [],
+        Ps = ss.errors.length > 0 && 0 === ss.moreErrors && ss.errors.every((ss => null !== ss.file && Fs.some((Ms => ss.message.includes(Ms))) && qs.some((Ms => Ms.file === ss.file && Ms.line === ss.line))));
+      return Ps ? {
+        forWarnings: Ps,
+        errors: qs,
         warnings: []
       } : {
-        forWarnings: KF,
-        errors: FF.errors,
-        warnings: IF
+        forWarnings: Ps,
+        errors: ss.errors,
+        warnings: qs
       }
     }
 
-    function GF(FF, cF, IF) {
-      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : YF();
-      return kF(FF, FF.bZ(cF, (0, AF.shaderPackTextures)()), IF, KF)
+    function Xs(ss, Ms, qs) {
+      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Bs();
+      return ds(ss, ss.WC(Ms, (0, Ys.shaderPackTextures)()), qs, Ps)
     }
-    async function kF(FF, cF, IF, KF) {
-      if (cF.errors.length > 0) return zF(FF, cF.errors, cF);
-      const sF = await async function(FF) {
+    async function ds(ss, Ms, qs, Ps) {
+      if (Ms.errors.length > 0) return Os(ss, Ms.errors, Ms);
+      const as = await async function(ss) {
         try {
-          return FF ? await (0, iF.D)(FF) : null
-        } catch (cF) {
-          return console.error("Couldn't get a WebGPU adapter to validate the shader pack.", cF), null
+          return ss ? await (0, gs.G)(ss) : null
+        } catch (Ms) {
+          return console.error("Couldn't get a WebGPU adapter to validate the shader pack.", Ms), null
         }
-      }(KF);
-      if (!sF) return null;
-      if (IF && "blink" === (0, uF.b)()) return zF(FF, [], cF);
-      const AF = await async function(FF) {
+      }(Ps);
+      if (!as) return null;
+      if (qs && "blink" === (0, bs.b)()) return Os(ss, [], Ms);
+      const Ys = await async function(ss) {
         try {
-          return await FF.requestDevice()
-        } catch (cF) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", cF), null
+          return await ss.requestDevice()
+        } catch (Ms) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Ms), null
         }
-      }(sF);
-      if (!AF) return null;
-      let bF = !1;
-      AF.lost.then((() => {
-        bF = !0
+      }(as);
+      if (!Ys) return null;
+      let vs = !1;
+      Ys.lost.then((() => {
+        vs = !0
       }));
       try {
-        const IF = await Promise.all(cF.validationModules.map((cF => async function(FF, cF, IF) {
-          cF.pushErrorScope("validation");
-          const KF = cF.createShaderModule({
-              code: IF.code
+        const qs = await Promise.all(Ms.validationModules.map((Ms => async function(ss, Ms, qs) {
+          Ms.pushErrorScope("validation");
+          const Ps = Ms.createShaderModule({
+              code: qs.code
             }),
-            sF = cF.popErrorScope(),
+            as = Ms.popErrorScope(),
             {
-              messages: AF
-            } = await KF.getCompilationInfo(),
-            uF = AF.filter((FF => "error" === FF.type)).map((cF => FF.mapValidationMessage(IF, cF))),
-            iF = await sF;
-          iF && 0 === uF.length && uF.push({
+              messages: Ys
+            } = await Ps.getCompilationInfo(),
+            bs = Ys.filter((ss => "error" === ss.type)).map((Ms => ss.mapValidationMessage(qs, Ms))),
+            gs = await as;
+          gs && 0 === bs.length && bs.push({
             file: null,
             line: 0,
-            message: iF.message,
-            variants: [IF.key]
+            message: gs.message,
+            variants: [qs.key]
           });
-          return uF
-        }(FF, AF, cF))));
-        return bF ? null : zF(FF, FF.kuF(IF.flat()), cF)
-      } catch (oF) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", oF), null
+          return bs
+        }(ss, Ys, Ms))));
+        return vs ? null : Os(ss, ss.Abs(qs.flat()), Ms)
+      } catch (Fs) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", Fs), null
       } finally {
-        AF.destroy()
+        Ys.destroy()
       }
     }
-    async function QF(FF, cF) {
-      var IF, uF;
-      let iF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => cF.bZ((0, sF.storedShaderPackFiles)(FF), (0, AF.shaderPackTextures)());
-      if (!(0, sF.shaderPackNeedsCheck)(FF, cF) || (0, sF.isOtherApiVersion)(FF) || null !== (IF = FF.validation) && void 0 !== IF && IF.failedInGame) return FF;
-      const bF = await kF(cF, iF(), (0, KF.isShaderPackPreset)(FF.preset), YF());
-      if (!bF) return FF;
-      const oF = !1 === (null === (uF = FF.validation) || void 0 === uF ? void 0 : uF.ok) && !FF.validation.fromRecheck,
-        rF = {
-          ...FF,
-          validation: oF ? bF : {
-            ...bF,
+    async function os(ss, Ms) {
+      var qs, bs;
+      let gs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Ms.WC((0, as.storedShaderPackFiles)(ss), (0, Ys.shaderPackTextures)());
+      if (!(0, as.shaderPackNeedsCheck)(ss, Ms) || (0, as.isOtherApiVersion)(ss) || null !== (qs = ss.validation) && void 0 !== qs && qs.failedInGame) return ss;
+      const vs = await ds(Ms, gs(), (0, Ps.isShaderPackPreset)(ss.preset), Bs());
+      if (!vs) return ss;
+      const Fs = !1 === (null === (bs = ss.validation) || void 0 === bs ? void 0 : bs.ok) && !ss.validation.fromRecheck,
+        zs = {
+          ...ss,
+          validation: Fs ? vs : {
+            ...vs,
             fromRecheck: !0
           }
         };
-      return await (0, sF.replaceShaderPack)(FF, rF, cF) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), rF
+      return await (0, as.replaceShaderPack)(ss, zs, Ms) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), zs
     }
 
-    function YF() {
-      var FF;
-      return null !== (FF = navigator.gpu) && void 0 !== FF ? FF : null
+    function Bs() {
+      var ss;
+      return null !== (ss = navigator.gpu) && void 0 !== ss ? ss : null
     }
 
-    function zF(FF, cF, IF) {
+    function Os(ss, Ms, qs) {
       return {
-        headerVersion: (0, sF.pageShaderPackValidationVersion)(FF),
-        ok: 0 === cF.length,
-        errors: cF.slice(0, bF),
-        moreErrors: Math.max(0, cF.length - bF),
-        offInStrict: IF.offInStrict,
-        warnings: IF.warnings
+        headerVersion: (0, as.pageShaderPackValidationVersion)(ss),
+        ok: 0 === Ms.length,
+        errors: Ms.slice(0, vs),
+        moreErrors: Math.max(0, Ms.length - vs),
+        offInStrict: qs.offInStrict,
+        warnings: qs.warnings
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

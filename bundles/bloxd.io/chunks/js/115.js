@@ -1,378 +1,378 @@
 export const id = 115;
 export const ids = [115];
 export const modules = {
-  44e3: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      startWasmPadGameplay: () => HF
+  44074: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      startWasmPadGameplay: () => fs
     });
-    IF(44002);
-    var KF = IF(44006),
-      sF = IF(44022),
-      AF = IF(2331),
-      uF = IF(44027),
-      iF = IF(6512),
-      bF = IF(6495),
-      oF = IF(44031),
-      rF = IF(39086),
-      GF = IF(6523),
-      kF = IF(44096),
-      QF = IF(3740),
-      YF = IF(10844),
-      zF = IF(44010),
-      BF = IF(10826),
-      JF = IF(42118);
-    const SF = FF => {
-        const cF = GF.e.indexOf(FF);
-        if (cF < 0) throw new Error(`No core action "${FF}"`);
-        return cF
+    qs(44079);
+    var Ps = qs(44084),
+      as = qs(44109),
+      Ys = qs(2402),
+      bs = qs(44116),
+      gs = qs(6512),
+      vs = qs(6501),
+      Fs = qs(44125),
+      zs = qs(38999),
+      Xs = qs(6529),
+      ds = qs(44187),
+      os = qs(3793),
+      Bs = qs(10808),
+      Os = qs(44092),
+      is = qs(10790),
+      Ds = qs(42199);
+    const ts = ss => {
+        const Ms = Xs.c.indexOf(ss);
+        if (Ms < 0) throw new Error(`No core action "${ss}"`);
+        return Ms
       },
-      VF = SF("primary-fire"),
-      tF = SF("alt-fire"),
-      RF = SF("mid-fire"),
-      pF = SF("jump"),
-      fF = SF("ReloadGun"),
-      MF = SF("SwapCameraZoom"),
-      eF = SF("Zoom"),
-      DF = SF("TouchAction1"),
-      LF = {
-        SpecialAction1: SF("SpecialAction1"),
-        SpecialAction2: SF("SpecialAction2")
+      Gs = ts("primary-fire"),
+      Zs = ts("alt-fire"),
+      Us = ts("mid-fire"),
+      Qs = ts("jump"),
+      Ws = ts("ReloadGun"),
+      Es = ts("SwapCameraZoom"),
+      cs = ts("Zoom"),
+      Ss = ts("TouchAction1"),
+      ps = {
+        SpecialAction1: ts("SpecialAction1"),
+        SpecialAction2: ts("SpecialAction2")
       },
-      CF = (FF, cF) => {
-        (0, QF.x)(iF.P.PadAction, FF, 0, 0, (0, QF.v)(cF, performance.now()))
+      Hs = (ss, Ms) => {
+        (0, os.w)(gs.H.PadAction, ss, 0, 0, (0, os.t)(Ms, performance.now()))
       },
-      xF = FF => {
-        CF(FF, uF.yd.Down)
+      Ks = ss => {
+        Hs(ss, bs.ld.Down)
       },
-      aF = FF => {
-        CF(FF, 0)
+      ns = ss => {
+        Hs(ss, 0)
       },
-      qF = FF => {
-        xF(FF), aF(FF)
+      Is = ss => {
+        Ks(ss), ns(ss)
       },
-      PF = () => {
-        const FF = (0, rF.k)();
-        return null !== FF && void 0 !== FF && FF.isCoreRunning ? FF : null
+      ks = () => {
+        const ss = (0, zs.k)();
+        return null !== ss && void 0 !== ss && ss.isCoreRunning ? ss : null
       },
-      TF = FF => uF.C.playerFlags(FF.api.apiView, 0),
-      dF = FF => null !== FF && uF.C.targetBlockId(FF.api.apiView, 0) !== uF.gd,
-      XF = () => {
-        const FF = (0, YF.b)(),
-          cF = new zF.e;
-        let IF = !1;
-        const KF = (FF, cF) => {
-            (0, QF.x)(iF.P.PadLook, uF.Cd.Rate, FF, cF, 0)
+      xs = ss => bs.u.playerFlags(ss.api.apiView, 0),
+      Ls = ss => null !== ss && bs.u.targetBlockId(ss.api.apiView, 0) !== bs.Qc,
+      Ts = () => {
+        const ss = (0, Bs.e)(),
+          Ms = new Os.d;
+        let qs = !1;
+        const Ps = (ss, Ms) => {
+            (0, os.w)(gs.H.PadLook, bs.ud.Rate, ss, Ms, 0)
           },
-          sF = () => {
-            IF = !1, cF.reset(), KF(0, 0)
+          as = () => {
+            qs = !1, Ms.reset(), Ps(0, 0)
           };
         return {
-          update: (sF, AF, bF) => {
-            IF || (FF.discardPending(), IF = !0);
-            const oF = (0, zF.o)(cF, sF, AF, bF, performance.now());
-            KF(oF.yawRadPerSec, oF.pitchRadPerSec);
-            const rF = FF.drainLookDelta();
-            0 === rF.Jm && 0 === rF.Rm || (0, QF.x)(iF.P.PadLook, uF.Cd.Gyro, rF.Jm, rF.Rm, 0)
+          update: (as, Ys, vs) => {
+            qs || (ss.discardPending(), qs = !0);
+            const Fs = (0, Os.t)(Ms, as, Ys, vs, performance.now());
+            Ps(Fs.yawRadPerSec, Fs.pitchRadPerSec);
+            const zs = ss.drainLookDelta();
+            0 === zs.Sy && 0 === zs.Iy || (0, os.w)(gs.H.PadLook, bs.ud.Gyro, zs.Sy, zs.Iy, 0)
           },
-          release: sF,
-          uninstall: sF
+          release: as,
+          uninstall: as
         }
       },
-      yF = () => {
-        const FF = PF();
-        return null !== FF && 0 !== (TF(FF) & uF.Jd.PadSneakToggled)
+      ls = () => {
+        const ss = ks();
+        return null !== ss && 0 !== (xs(ss) & bs.zd.PadSneakToggled)
       },
-      lF = () => {
-        const FF = (FF => {
-          const cF = FF => function() {
-            return (0, kF.c)(), FF(...arguments)
+      As = () => {
+        const ss = (ss => {
+          const Ms = ss => function() {
+            return (0, ds.b)(), ss(...arguments)
           };
           return {
-            primaryFireDown: cF((FF => (CF(VF, uF.yd.Down | (FF ? uF.yd.Repeat : 0)), 0))),
-            primaryFireUp: cF((() => {
-              aF(VF)
+            primaryFireDown: Ms((ss => (Hs(Gs, bs.ld.Down | (ss ? bs.ld.Repeat : 0)), 0))),
+            primaryFireUp: Ms((() => {
+              ns(Gs)
             })),
-            altFireDown: cF((() => (xF(tF), 0))),
-            altFireUp: cF((() => {
-              aF(tF)
+            altFireDown: Ms((() => (Ks(Zs), 0))),
+            altFireUp: Ms((() => {
+              ns(Zs)
             })),
-            jumpDown: cF((() => {
-              qF(pF)
+            jumpDown: Ms((() => {
+              Is(Qs)
             })),
-            specialActionDown: cF((FF => {
-              xF(LF[FF])
+            specialActionDown: Ms((ss => {
+              Ks(ps[ss])
             })),
-            specialActionUp: cF((FF => {
-              aF(LF[FF])
+            specialActionUp: Ms((ss => {
+              ns(ps[ss])
             })),
-            reloadGun: cF((() => {
-              qF(fF)
+            reloadGun: Ms((() => {
+              Is(Ws)
             })),
-            dropItem: cF((FF => {
-              CF(uF.Ad.Drop, uF.yd.Down | (FF ? uF.yd.Stack : 0))
+            dropItem: Ms((ss => {
+              Hs(bs.pd.Drop, bs.ld.Down | (ss ? bs.ld.Stack : 0))
             })),
-            swapCameraZoom: cF((() => {
-              qF(MF)
+            swapCameraZoom: Ms((() => {
+              Is(Es)
             })),
-            zoom: cF((FF => {
-              FF ? xF(eF) : aF(eF)
+            zoom: Ms((ss => {
+              ss ? Ks(cs) : ns(cs)
             })),
-            pickBlock: cF((() => (qF(RF), dF(FF()))))
+            pickBlock: Ms((() => (Is(Us), Ls(ss()))))
           }
-        })(PF);
-        let cF = !1,
-          IF = null;
-        const KF = () => {
-          var FF;
-          null === (FF = IF) || void 0 === FF || FF(), IF = null
+        })(ks);
+        let Ms = !1,
+          qs = null;
+        const Ps = () => {
+          var ss;
+          null === (ss = qs) || void 0 === ss || ss(), qs = null
         };
         return {
-          bodies: () => FF,
-          look: XF(),
-          move: (FF, IF) => {
-            var sF;
-            KF();
+          bodies: () => ss,
+          look: Ts(),
+          move: (ss, qs) => {
+            var as;
+            Ps();
             const {
-              bits: AF,
-              flips: iF
-            } = (FF => {
-              if (null === FF) return {
-                bits: uF.Bd.Peek,
+              bits: Ys,
+              flips: gs
+            } = (ss => {
+              if (null === ss) return {
+                bits: bs.rd.Peek,
                 flips: 0
               };
-              const cF = FF.sneakHeld ? uF.Bd.SneakHeld : 0;
-              return "hold" === FF.mode ? {
-                bits: cF | uF.Bd.SneakHoldMode,
-                flips: FF.sneakTogglePressed ? 1 : 0
+              const Ms = ss.sneakHeld ? bs.rd.SneakHeld : 0;
+              return "hold" === ss.mode ? {
+                bits: Ms | bs.rd.SneakHoldMode,
+                flips: ss.sneakTogglePressed ? 1 : 0
               } : {
-                bits: cF,
-                flips: FF.sneakPressed || FF.sneakTogglePressed ? 1 : 0
+                bits: Ms,
+                flips: ss.sneakPressed || ss.sneakTogglePressed ? 1 : 0
               }
-            })(IF);
-            null !== (sF = PF()) && void 0 !== sF && sF.padMove(FF.x, FF.y, FF.magnitude, FF.headingOffset, (FF => uF.Bd.Active | (FF.jumpHeld ? uF.Bd.JumpHeld : 0) | (FF.jumpPressed ? uF.Bd.JumpPressed : 0) | (FF.running ? uF.Bd.Running : 0) | (FF.sprintHeld ? uF.Bd.SprintHeld : 0))(FF) | AF, iF) && (cF = !0), (0, BF.f)(yF())
+            })(qs);
+            null !== (as = ks()) && void 0 !== as && as.padMove(ss.x, ss.y, ss.magnitude, ss.headingOffset, (ss => bs.rd.Active | (ss.jumpHeld ? bs.rd.JumpHeld : 0) | (ss.jumpPressed ? bs.rd.JumpPressed : 0) | (ss.running ? bs.rd.Running : 0) | (ss.sprintHeld ? bs.rd.SprintHeld : 0))(ss) | Ys, gs) && (Ms = !0), (0, is.e)(ls())
           },
           stopMoving: () => {
-            var FF;
-            cF && (cF = !(null !== (FF = PF()) && void 0 !== FF && FF.padMove(0, 0, 0, 0, 0, 0)), KF(), IF = (0, bF.x)((() => {
-              KF(), (0, BF.f)(yF())
+            var ss;
+            Ms && (Ms = !(null !== (ss = ks()) && void 0 !== ss && ss.padMove(0, 0, 0, 0, 0, 0)), Ps(), qs = (0, vs.D)((() => {
+              Ps(), (0, is.e)(ls())
             })))
           },
-          uninstall: KF,
-          deviceChanged: FF => {
-            var IF;
-            "touch" === FF ? ((0, BF.f)(!1), null !== (IF = PF()) && void 0 !== IF && IF.padMove(0, 0, 0, 0, uF.Bd.EndToggle, 0) && (cF = !1)) : "gamepad" === FF && (0, BF.f)(yF())
+          uninstall: Ps,
+          deviceChanged: ss => {
+            var qs;
+            "touch" === ss ? ((0, is.e)(!1), null !== (qs = ks()) && void 0 !== qs && qs.padMove(0, 0, 0, 0, bs.rd.EndToggle, 0) && (Ms = !1)) : "gamepad" === ss && (0, is.e)(ls())
           },
-          hasPlayer: () => null !== PF(),
+          hasPlayer: () => null !== ks(),
           isPlayerDead: () => {
-            var FF;
-            return !1 === (null === (FF = PF()) || void 0 === FF ? void 0 : FF.localPlayerAlive())
+            var ss;
+            return !1 === (null === (ss = ks()) || void 0 === ss ? void 0 : ss.localPlayerAlive())
           },
           isReplayMode: () => {
-            const FF = PF();
-            return null !== FF && 0 !== (TF(FF) & uF.Jd.Replay)
+            const ss = ks();
+            return null !== ss && 0 !== (xs(ss) & bs.zd.Replay)
           },
           isFreeCameraOn: () => {
-            const FF = PF();
-            return null !== FF && 0 !== (TF(FF) & uF.Jd.FreeCam)
+            const ss = ks();
+            return null !== ss && 0 !== (xs(ss) & bs.zd.FreeCam)
           },
-          targetsBlock: () => dF(PF()),
+          targetsBlock: () => Ls(ks()),
           selectedSlotEmpty: () => {
-            var FF;
-            return !(null !== (FF = PF()) && void 0 !== FF && FF.items.nu())
+            var ss;
+            return !(null !== (ss = ks()) && void 0 !== ss && ss.items.fb())
           },
-          pickBlockAllowed: () => !!AF.b.get("creative") && !!AF.b.get("canPickBlocks"),
-          zoomAllowed: () => !!AF.b.get("canUseZoomKey"),
-          scrollHotbar: FF => {
-            CF(uF.Ad.Hotbar, uF.yd.Down | (FF > 0 ? uF.yd.Next : 0))
+          pickBlockAllowed: () => !!Ys.d.get("creative") && !!Ys.d.get("canPickBlocks"),
+          zoomAllowed: () => !!Ys.d.get("canUseZoomKey"),
+          scrollHotbar: ss => {
+            Hs(bs.pd.Hotbar, bs.ld.Down | (ss > 0 ? bs.ld.Next : 0))
           },
-          hasFullInventory: oF.k,
-          hasLobbyTab: () => (0, JF.b)({
-            lobbyLeaderboardInfo: AF.b.get("lobbyLeaderboardInfo"),
-            lobbyManage: AF.b.get("lobbyManage")
+          hasFullInventory: Fs.i,
+          hasLobbyTab: () => (0, Ds.b)({
+            lobbyLeaderboardInfo: Ys.d.get("lobbyLeaderboardInfo"),
+            lobbyManage: Ys.d.get("lobbyManage")
           }),
           contextActionInputs: () => {
-            var FF, cF, IF, KF;
-            const sF = PF();
+            var ss, Ms, qs, Ps;
+            const as = ks();
             return {
-              holdingGun: !1 !== (null === sF || void 0 === sF ? void 0 : sF.localPlayerAlive()) && "Gun" === (null === sF || void 0 === sF || null === (FF = sF.items.nu()) || void 0 === FF || null === (cF = FF.typeObj) || void 0 === cF ? void 0 : cF.type),
-              customButtons: null !== (IF = AF.b.get("customButtons")) && void 0 !== IF ? IF : null,
-              touchscreenActionButton: null !== (KF = AF.b.get("touchscreenActionButton")) && void 0 !== KF ? KF : null
+              holdingGun: !1 !== (null === as || void 0 === as ? void 0 : as.localPlayerAlive()) && "Gun" === (null === as || void 0 === as || null === (ss = as.items.fb()) || void 0 === ss || null === (Ms = ss.typeObj) || void 0 === Ms ? void 0 : Ms.type),
+              customButtons: null !== (qs = Ys.d.get("customButtons")) && void 0 !== qs ? qs : null,
+              touchscreenActionButton: null !== (Ps = Ys.d.get("touchscreenActionButton")) && void 0 !== Ps ? Ps : null
             }
           },
-          pressTouchButton: FF => {
-            FF ? xF(DF) : aF(DF)
+          pressTouchButton: ss => {
+            ss ? Ks(Ss) : ns(Ss)
           }
         }
       },
-      HF = () => {
-        const FF = (0, sF.e)(lF()),
-          cF = (0, KF.c)(),
-          IF = null;
+      fs = () => {
+        const ss = (0, as.b)(As()),
+          Ms = (0, Ps.b)(),
+          qs = null;
         return () => {
-          FF(), cF(), null === IF || void 0 === IF || IF()
+          ss(), Ms(), null === qs || void 0 === qs || qs()
         }
       }
   },
-  6495: (FF, cF, IF) => {
-    IF.d(cF, {
-      B: () => LF,
-      C: () => CF,
-      F: () => SF,
-      H: () => uF,
-      L: () => iF,
-      P: () => eF,
-      b: () => MF,
-      d: () => tF,
-      h: () => aF,
-      i: () => xF,
-      m: () => JF,
-      o: () => pF,
-      r: () => VF,
-      t: () => RF,
-      x: () => DF
+  6501: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      D: () => Ss,
+      G: () => ps,
+      I: () => Hs,
+      K: () => ts,
+      N: () => bs,
+      Q: () => gs,
+      T: () => cs,
+      c: () => Es,
+      e: () => Zs,
+      i: () => ns,
+      l: () => Ks,
+      p: () => Ds,
+      s: () => Qs,
+      v: () => Gs,
+      z: () => Us
     });
-    var KF = IF(6499);
-    const sF = {
+    var Ps = qs(6504);
+    const as = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let AF = sF;
+    let Ys = as;
 
-    function uF(FF) {
-      AF = null !== FF && void 0 !== FF ? FF : sF
+    function bs(ss) {
+      Ys = null !== ss && void 0 !== ss ? ss : as
     }
 
-    function iF() {
-      return AF
+    function gs() {
+      return Ys
     }
-    const bF = new Set,
-      oF = new Set;
-    let rF = -1;
-    const GF = new Set,
-      kF = new Set;
-    let QF = 0,
-      YF = 0;
-    const zF = new Set,
-      BF = new Set;
+    const vs = new Set,
+      Fs = new Set;
+    let zs = -1;
+    const Xs = new Set,
+      ds = new Set;
+    let os = 0,
+      Bs = 0;
+    const Os = new Set,
+      is = new Set;
 
-    function JF(FF) {
-      return bF.add(FF), () => {
-        bF.delete(FF)
+    function Ds(ss) {
+      return vs.add(ss), () => {
+        vs.delete(ss)
       }
     }
 
-    function SF(FF, cF) {
-      for (const KF of bF) try {
-        KF(FF)
-      } catch (IF) {
-        cF(IF)
+    function ts(ss, Ms) {
+      for (const Ps of vs) try {
+        Ps(ss)
+      } catch (qs) {
+        Ms(qs)
       }
     }
 
-    function VF(FF) {
-      return oF.add(FF), () => {
-        oF.delete(FF)
+    function Gs(ss) {
+      return Fs.add(ss), () => {
+        Fs.delete(ss)
       }
     }
 
-    function tF(FF, cF) {
-      const IF = rF < 0 ? 0 : FF - rF;
-      rF = FF;
-      for (const sF of oF) try {
-        sF(IF)
-      } catch (KF) {
-        cF(KF)
+    function Zs(ss, Ms) {
+      const qs = zs < 0 ? 0 : ss - zs;
+      zs = ss;
+      for (const as of Fs) try {
+        as(qs)
+      } catch (Ps) {
+        Ms(Ps)
       }
     }
 
-    function RF(FF) {
-      return GF.add(FF), () => {
-        GF.delete(FF)
+    function Us(ss) {
+      return Xs.add(ss), () => {
+        Xs.delete(ss)
       }
     }
 
-    function pF(FF) {
-      return kF.add(FF), () => {
-        kF.delete(FF)
+    function Qs(ss) {
+      return ds.add(ss), () => {
+        ds.delete(ss)
       }
     }
-    let fF = 0;
+    let Ws = 0;
 
-    function MF(FF) {
-      fF += FF
+    function Es(ss) {
+      Ws += ss
     }
 
-    function eF() {
-      const FF = fF;
-      return fF = 0, FF
+    function cs() {
+      const ss = Ws;
+      return Ws = 0, ss
     }
 
-    function DF(FF) {
-      return zF.add(FF), () => {
-        zF.delete(FF)
-      }
-    }
-
-    function LF(FF) {
-      return BF.add(FF), () => {
-        BF.delete(FF)
+    function Ss(ss) {
+      return Os.add(ss), () => {
+        Os.delete(ss)
       }
     }
 
-    function CF() {
-      QF = 0, YF = 0, rF = -1
+    function ps(ss) {
+      return is.add(ss), () => {
+        is.delete(ss)
+      }
     }
 
-    function xF(FF, cF) {
-      if ("paced" === FF) return YF += cF, null;
-      if ("drawn" !== FF && "skipped" !== FF) return null;
-      const IF = cF + YF;
-      return YF = 0, IF
+    function Hs() {
+      os = 0, Bs = 0, zs = -1
     }
 
-    function aF(FF, cF, IF, sF) {
-      const AF = (0, KF.g)(cF),
-        uF = FF > 0 ? performance.now() : 0;
-      for (let KF = 0; KF < FF; KF++)
-        for (const FF of zF) try {
-          FF()
-        } catch (iF) {
-          sF(iF)
+    function Ks(ss, Ms) {
+      if ("paced" === ss) return Bs += Ms, null;
+      if ("drawn" !== ss && "skipped" !== ss) return null;
+      const qs = Ms + Bs;
+      return Bs = 0, qs
+    }
+
+    function ns(ss, Ms, qs, as) {
+      const Ys = (0, Ps.k)(Ms),
+        bs = ss > 0 ? performance.now() : 0;
+      for (let Ps = 0; Ps < ss; Ps++)
+        for (const ss of Os) try {
+          ss()
+        } catch (gs) {
+          as(gs)
         }
-      if (FF > 0 && MF(performance.now() - uF), null !== IF) {
-        for (const FF of GF) try {
-          FF(IF)
-        } catch (iF) {
-          sF(iF)
+      if (ss > 0 && Es(performance.now() - bs), null !== qs) {
+        for (const ss of Xs) try {
+          ss(qs)
+        } catch (gs) {
+          as(gs)
         }
-        QF += IF
+        os += qs
       }
-      if ("drawn" === cF) {
-        const FF = QF;
-        QF = 0;
-        for (const cF of kF) try {
-          cF(FF)
-        } catch (iF) {
-          sF(iF)
+      if ("drawn" === Ms) {
+        const ss = os;
+        os = 0;
+        for (const Ms of ds) try {
+          Ms(ss)
+        } catch (gs) {
+          as(gs)
         }
       }
-      for (const KF of BF) try {
-        KF(FF, AF)
-      } catch (iF) {
-        sF(iF)
+      for (const Ps of is) try {
+        Ps(ss, Ys)
+      } catch (gs) {
+        as(gs)
       }
     }
   },
-  6523: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => sF,
-      g: () => AF,
-      h: () => uF,
-      j: () => KF,
-      k: () => iF
+  6529: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => as,
+      f: () => Ys,
+      j: () => bs,
+      k: () => Ps,
+      l: () => gs
     });
-    const KF = {
+    const Ps = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -570,8 +570,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      sF = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      AF = {
+      as = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      Ys = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -634,7 +634,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      uF = {
+      bs = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -642,153 +642,153 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      iF = [16]
+      gs = [16]
   },
-  44096: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => uF,
-      f: () => AF,
-      j: () => sF
+  44187: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => bs,
+      f: () => Ys,
+      j: () => as
     });
-    let KF = null;
+    let Ps = null;
 
-    function sF(FF) {
-      KF = FF
+    function as(ss) {
+      Ps = ss
     }
 
-    function AF(FF) {
-      KF === FF && (KF = null)
+    function Ys(ss) {
+      Ps === ss && (Ps = null)
     }
 
-    function uF() {
-      var FF;
-      null === (FF = KF) || void 0 === FF || FF()
+    function bs() {
+      var ss;
+      null === (ss = Ps) || void 0 === ss || ss()
     }
   },
-  6526: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF,
-      e: () => uF,
-      i: () => oF
+  6537: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => gs,
+      d: () => bs,
+      e: () => Fs
     });
-    var KF = IF(3736),
-      sF = IF(3740);
-    const AF = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+    var Ps = qs(3785),
+      as = qs(3793);
+    const Ys = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function uF(FF) {
-      return FF instanceof HTMLElement && (!!(FF.isContentEditable || FF instanceof HTMLTextAreaElement || FF instanceof HTMLSelectElement) || FF instanceof HTMLInputElement && !AF.has(FF.type))
+    function bs(ss) {
+      return ss instanceof HTMLElement && (!!(ss.isContentEditable || ss instanceof HTMLTextAreaElement || ss instanceof HTMLSelectElement) || ss instanceof HTMLInputElement && !Ys.has(ss.type))
     }
 
-    function iF(FF) {
-      let cF = null;
-      const IF = IF => {
-          const sF = uF(IF);
-          sF !== cF && (cF = sF, FF(KF.h.UiCapture, KF.x.Keyboard, 0, 0, sF ? KF.x.Keyboard : 0))
+    function gs(ss) {
+      let Ms = null;
+      const qs = qs => {
+          const as = bs(qs);
+          as !== Ms && (Ms = as, ss(Ps.f.UiCapture, Ps.t.Keyboard, 0, 0, as ? Ps.t.Keyboard : 0))
         },
-        sF = FF => {
-          IF(FF.target)
+        as = ss => {
+          qs(ss.target)
         },
-        AF = FF => {
-          IF(FF.relatedTarget)
+        Ys = ss => {
+          qs(ss.relatedTarget)
         },
-        iF = () => {
-          IF(document.activeElement)
+        gs = () => {
+          qs(document.activeElement)
         },
-        bF = {
+        vs = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", sF, bF), document.addEventListener("focusout", AF, bF), document.addEventListener("keydown", iF, bF), IF(document.activeElement), () => {
-        document.removeEventListener("focusin", sF, bF), document.removeEventListener("focusout", AF, bF), document.removeEventListener("keydown", iF, bF)
+      return document.addEventListener("focusin", as, vs), document.addEventListener("focusout", Ys, vs), document.addEventListener("keydown", gs, vs), qs(document.activeElement), () => {
+        document.removeEventListener("focusin", as, vs), document.removeEventListener("focusout", Ys, vs), document.removeEventListener("keydown", gs, vs)
       }
     }
-    const bF = new Map;
+    const vs = new Map;
 
-    function oF(FF, cF) {
-      var IF;
-      let KF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      bF.set(KF, (null !== (IF = bF.get(KF)) && void 0 !== IF ? IF : 0) & ~FF | cF & FF);
-      let AF = 0;
-      for (const sF of bF.values()) AF |= sF;
-      return (0, sF.I)(FF, AF & FF)
+    function Fs(ss, Ms) {
+      var qs;
+      let Ps = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      vs.set(Ps, (null !== (qs = vs.get(Ps)) && void 0 !== qs ? qs : 0) & ~ss | Ms & ss);
+      let Ys = 0;
+      for (const as of vs.values()) Ys |= as;
+      return (0, as.F)(ss, Ys & ss)
     }
   },
-  39930: (FF, cF, IF) => {
-    function KF(FF) {
-      return FF.includes("Leaf Bed")
+  39919: (ss, Ms, qs) => {
+    function Ps(ss) {
+      return ss.includes("Leaf Bed")
     }
 
-    function sF(FF) {
-      return / Bed(?: Head)?(?:\||$)/.test(FF) && !KF(FF)
+    function as(ss) {
+      return / Bed(?: Head)?(?:\||$)/.test(ss) && !Ps(ss)
     }
 
-    function AF(FF) {
-      return FF.includes(" Strongbed")
+    function Ys(ss) {
+      return ss.includes(" Strongbed")
     }
 
-    function uF(FF) {
-      return KF(FF) || sF(FF) || AF(FF)
+    function bs(ss) {
+      return Ps(ss) || as(ss) || Ys(ss)
     }
-    IF.d(cF, {
-      b: () => uF,
-      c: () => KF,
-      e: () => AF,
-      f: () => sF
+    qs.d(Ms, {
+      c: () => bs,
+      e: () => Ps,
+      g: () => Ys,
+      k: () => as
     })
   },
-  39926: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => oF
+  39914: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Fs
     });
-    var KF = IF(39930),
-      sF = IF(11284);
-    const AF = [],
-      uF = [],
-      iF = [],
-      bF = [];
-    for (const rF of Object.keys(sF.n))(0, KF.c)(rF) ? AF.push(rF) : (0, KF.f)(rF) && uF.push(rF), (0, KF.e)(rF) && iF.push(rF), (rF.includes(" Bed Head") || rF.includes(" Strongbed Head")) && bF.push(rF);
-    const oF = {
-      leafBeds: AF,
-      woolBeds: uF,
-      strongBeds: iF,
-      beds: [...AF, ...uF, ...iF],
-      bedHeads: bF,
+    var Ps = qs(39919),
+      as = qs(11282);
+    const Ys = [],
+      bs = [],
+      gs = [],
+      vs = [];
+    for (const zs of Object.keys(as.q))(0, Ps.e)(zs) ? Ys.push(zs) : (0, Ps.k)(zs) && bs.push(zs), (0, Ps.g)(zs) && gs.push(zs), (zs.includes(" Bed Head") || zs.includes(" Strongbed Head")) && vs.push(zs);
+    const Fs = {
+      leafBeds: Ys,
+      woolBeds: bs,
+      strongBeds: gs,
+      beds: [...Ys, ...bs, ...gs],
+      bedHeads: vs,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  8275: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF,
-      g: () => sF,
-      k: () => bF,
-      l: () => AF,
-      m: () => oF,
-      n: () => KF,
-      p: () => iF
+  8162: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => bs,
+      g: () => as,
+      i: () => vs,
+      l: () => Ys,
+      m: () => Fs,
+      q: () => Ps,
+      t: () => gs
     });
-    let KF = function(FF) {
-        return FF[FF.DEFAULT = 0] = "DEFAULT", FF[FF.BOAT = 1] = "BOAT", FF[FF.GLIDER = 2] = "GLIDER", FF[FF.BALLOON = 3] = "BALLOON", FF[FF.SLEEPING = 4] = "SLEEPING", FF[FF.RIDING_MOB = 5] = "RIDING_MOB", FF[FF.CAR = 6] = "CAR", FF[FF.HOVERCRAFT = 7] = "HOVERCRAFT", FF
+    let Ps = function(ss) {
+        return ss[ss.DEFAULT = 0] = "DEFAULT", ss[ss.BOAT = 1] = "BOAT", ss[ss.GLIDER = 2] = "GLIDER", ss[ss.BALLOON = 3] = "BALLOON", ss[ss.SLEEPING = 4] = "SLEEPING", ss[ss.RIDING_MOB = 5] = "RIDING_MOB", ss[ss.CAR = 6] = "CAR", ss[ss.HOVERCRAFT = 7] = "HOVERCRAFT", ss
       }({}),
-      sF = function(FF) {
-        return FF[FF.WOOD = 0] = "WOOD", FF[FF.OBSIDIAN = 1] = "OBSIDIAN", FF[FF.SPEED = 2] = "SPEED", FF
+      as = function(ss) {
+        return ss[ss.WOOD = 0] = "WOOD", ss[ss.OBSIDIAN = 1] = "OBSIDIAN", ss[ss.SPEED = 2] = "SPEED", ss
       }({}),
-      AF = function(FF) {
-        return FF[FF.WOOD = 0] = "WOOD", FF[FF.IRON = 1] = "IRON", FF[FF.GOLD = 2] = "GOLD", FF[FF.DIAMOND = 3] = "DIAMOND", FF
+      Ys = function(ss) {
+        return ss[ss.WOOD = 0] = "WOOD", ss[ss.IRON = 1] = "IRON", ss[ss.GOLD = 2] = "GOLD", ss[ss.DIAMOND = 3] = "DIAMOND", ss
       }({}),
-      uF = function(FF) {
-        return FF[FF.YELLOW = 0] = "YELLOW", FF[FF.WHITE = 1] = "WHITE", FF[FF.RED = 2] = "RED", FF[FF.PURPLE = 3] = "PURPLE", FF[FF.PINK = 4] = "PINK", FF[FF.ORANGE = 5] = "ORANGE", FF[FF.MAGENTA = 6] = "MAGENTA", FF[FF.LIME = 7] = "LIME", FF[FF.LIGHT_GRAY = 8] = "LIGHT_GRAY", FF[FF.LIGHT_BLUE = 9] = "LIGHT_BLUE", FF[FF.GREEN = 10] = "GREEN", FF[FF.GRAY = 11] = "GRAY", FF[FF.CYAN = 12] = "CYAN", FF[FF.BROWN = 13] = "BROWN", FF[FF.BLUE = 14] = "BLUE", FF[FF.BLACK = 15] = "BLACK", FF
+      bs = function(ss) {
+        return ss[ss.YELLOW = 0] = "YELLOW", ss[ss.WHITE = 1] = "WHITE", ss[ss.RED = 2] = "RED", ss[ss.PURPLE = 3] = "PURPLE", ss[ss.PINK = 4] = "PINK", ss[ss.ORANGE = 5] = "ORANGE", ss[ss.MAGENTA = 6] = "MAGENTA", ss[ss.LIME = 7] = "LIME", ss[ss.LIGHT_GRAY = 8] = "LIGHT_GRAY", ss[ss.LIGHT_BLUE = 9] = "LIGHT_BLUE", ss[ss.GREEN = 10] = "GREEN", ss[ss.GRAY = 11] = "GRAY", ss[ss.CYAN = 12] = "CYAN", ss[ss.BROWN = 13] = "BROWN", ss[ss.BLUE = 14] = "BLUE", ss[ss.BLACK = 15] = "BLACK", ss
       }({}),
-      iF = function(FF) {
-        return FF[FF.ROTATION_1 = 0] = "ROTATION_1", FF[FF.ROTATION_2 = 1] = "ROTATION_2", FF[FF.ROTATION_3 = 2] = "ROTATION_3", FF[FF.ROTATION_4 = 3] = "ROTATION_4", FF
+      gs = function(ss) {
+        return ss[ss.ROTATION_1 = 0] = "ROTATION_1", ss[ss.ROTATION_2 = 1] = "ROTATION_2", ss[ss.ROTATION_3 = 2] = "ROTATION_3", ss[ss.ROTATION_4 = 3] = "ROTATION_4", ss
       }({}),
-      bF = function(FF) {
-        return FF[FF.KART = 0] = "KART", FF[FF.OFF_ROADER = 1] = "OFF_ROADER", FF[FF.CAR = 2] = "CAR", FF[FF.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", FF[FF.ARMORED_CAR = 4] = "ARMORED_CAR", FF[FF.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", FF[FF.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", FF[FF.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", FF
+      vs = function(ss) {
+        return ss[ss.KART = 0] = "KART", ss[ss.OFF_ROADER = 1] = "OFF_ROADER", ss[ss.CAR = 2] = "CAR", ss[ss.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ss[ss.ARMORED_CAR = 4] = "ARMORED_CAR", ss[ss.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ss[ss.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ss[ss.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ss
       }({});
-    KF.DEFAULT, KF.BOAT, sF.SPEED, KF.GLIDER, AF.DIAMOND, KF.BALLOON, uF.BLACK, KF.SLEEPING, iF.ROTATION_4, KF.RIDING_MOB, KF.CAR, bF.MOONSTONE_MINING_DRILL, KF.HOVERCRAFT;
-    let oF = function(FF) {
-      return FF[FF.NORMAL = 0] = "NORMAL", FF[FF.GLIDING = 1] = "GLIDING", FF[FF.FLOATING = 2] = "FLOATING", FF
+    Ps.DEFAULT, Ps.BOAT, as.SPEED, Ps.GLIDER, Ys.DIAMOND, Ps.BALLOON, bs.BLACK, Ps.SLEEPING, gs.ROTATION_4, Ps.RIDING_MOB, Ps.CAR, vs.MOONSTONE_MINING_DRILL, Ps.HOVERCRAFT;
+    let Fs = function(ss) {
+      return ss[ss.NORMAL = 0] = "NORMAL", ss[ss.GLIDING = 1] = "GLIDING", ss[ss.FLOATING = 2] = "FLOATING", ss
     }({})
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,380 +1,380 @@
 export const id = 283;
 export const ids = [283];
 export const modules = {
-  44441: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      LobbyManageView: () => Vc
+  44550: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      LobbyManageView: () => ZM
     });
-    var KF = IF(83),
-      sF = IF(1745),
-      AF = IF(39989),
-      uF = IF(3778),
-      iF = IF(3785),
-      bF = IF(3761),
-      oF = IF(39587);
+    var Ps = qs(60),
+      as = qs(1814),
+      Ys = qs(39980),
+      bs = qs(3834),
+      gs = qs(3837),
+      vs = qs(3819),
+      Fs = qs(39534);
 
-    function rF() {
-      const [FF, cF] = (0, KF.useState)(new Map);
+    function zs() {
+      const [ss, Ms] = (0, Ps.useState)(new Map);
       return {
-        get: cF => FF.get(cF),
-        hold: (0, KF.useCallback)(((FF, IF, KF) => {
-          cF((cF => new Map(cF).set(FF, IF))), KF.then((() => {
-            cF((cF => {
-              const IF = new Map(cF);
-              return IF.delete(FF), IF
+        get: Ms => ss.get(Ms),
+        hold: (0, Ps.useCallback)(((ss, qs, Ps) => {
+          Ms((Ms => new Map(Ms).set(ss, qs))), Ps.then((() => {
+            Ms((Ms => {
+              const qs = new Map(Ms);
+              return qs.delete(ss), qs
             }))
           }))
         }), [])
       }
     }
-    var GF = IF(1294),
-      kF = IF.n(GF),
-      QF = IF(1393),
-      YF = IF(1625),
-      zF = IF(1722),
-      BF = IF(4130),
-      JF = IF(4794),
-      SF = IF(5212);
-    var VF = IF(2361),
-      tF = IF(1714),
-      RF = IF(39594),
-      pF = IF(4121),
-      fF = IF(4235),
-      MF = IF(39774),
-      eF = IF(4942),
-      DF = IF(450);
+    var Xs = qs(1345),
+      ds = qs.n(Xs),
+      os = qs(1467),
+      Bs = qs(1713),
+      Os = qs(1796),
+      is = qs(4171),
+      Ds = qs(4808),
+      ts = qs(5257);
+    var Gs = qs(2431),
+      Zs = qs(1785),
+      Us = qs(39537),
+      Qs = qs(4157),
+      Ws = qs(4261),
+      Es = qs(39717),
+      cs = qs(4947),
+      Ss = qs(450);
 
-    function LF(FF, cF, IF) {
-      return cF.map((cF => {
-        if ("string" === typeof cF) return cF;
-        const KF = "str" in cF ? cF.str : cF;
-        return "string" === typeof KF ? KF : "entityName" in KF ? KF.entityName : "translationKey" in KF ? FF(KF.translationKey, (0, QF.q)(KF.params, IF)) : ""
+    function ps(ss, Ms, qs) {
+      return Ms.map((Ms => {
+        if ("string" === typeof Ms) return Ms;
+        const Ps = "str" in Ms ? Ms.str : Ms;
+        return "string" === typeof Ps ? Ps : "entityName" in Ps ? Ps.entityName : "translationKey" in Ps ? ss(Ps.translationKey, (0, os.t)(Ps.params, qs)) : ""
       })).join("")
     }
 
-    function CF(FF, cF, IF, KF, sF) {
-      return sF - KF < 6e4 ? FF(`${IF}JustNow`) : FF(IF, {
-        time: (0, DF.pb)((0, QF.n)(cF, IF), KF, sF)
+    function Hs(ss, Ms, qs, Ps, as) {
+      return as - Ps < 6e4 ? ss(`${qs}JustNow`) : ss(qs, {
+        time: (0, Ss.jb)((0, os.p)(Ms, qs), Ps, as)
       })
     }
-    var xF = IF(2249),
-      aF = IF(1955),
-      qF = IF(1490);
+    var Ks = qs(2334),
+      ns = qs(2052),
+      Is = qs(1552);
 
-    function PF(FF) {
+    function ks(ss) {
       let {
-        status: cF
-      } = FF;
-      return (0, qF.jsx)("span", {
-        className: kF()("LobbyManageStatus", {
-          LobbyManageStatusRefused: !cF.ok
+        status: Ms
+      } = ss;
+      return (0, Is.jsx)("span", {
+        className: ds()("LobbyManageStatus", {
+          LobbyManageStatusRefused: !Ms.ok
         }),
-        children: (0, qF.jsx)(xF.d, {
-          text: cF.text
+        children: (0, Is.jsx)(Ks.c, {
+          text: Ms.text
         })
       })
     }
 
-    function TF(FF) {
+    function xs(ss) {
       let {
-        names: cF,
-        cap: IF,
-        filterFrom: sF,
-        moreLabel: AF,
-        reveal: uF = null,
-        renderRow: iF
-      } = FF;
+        names: Ms,
+        cap: qs,
+        filterFrom: as,
+        moreLabel: Ys,
+        reveal: bs = null,
+        renderRow: gs
+      } = ss;
       const {
-        t: bF
-      } = (0, QF.F)(), [oF, rF] = (0, KF.useState)(!1), [GF, kF] = (0, KF.useState)(""), zF = oF || null !== uF && cF.indexOf(uF) >= IF, JF = (zF || cF.length <= IF) && null !== sF && cF.length > sF, SF = GF.trim().toLowerCase();
-      let VF = zF ? cF : cF.slice(0, IF);
-      return JF && "" !== SF && (VF = VF.filter((FF => FF.toLowerCase().includes(SF)))), (0, qF.jsxs)(qF.Fragment, {
-        children: [JF && (0, qF.jsx)(aF.b, {
+        t: vs
+      } = (0, os.H)(), [Fs, zs] = (0, Ps.useState)(!1), [Xs, ds] = (0, Ps.useState)(""), Os = Fs || null !== bs && Ms.indexOf(bs) >= qs, Ds = (Os || Ms.length <= qs) && null !== as && Ms.length > as, ts = Xs.trim().toLowerCase();
+      let Gs = Os ? Ms : Ms.slice(0, qs);
+      return Ds && "" !== ts && (Gs = Gs.filter((ss => ss.toLowerCase().includes(ts)))), (0, Is.jsxs)(Is.Fragment, {
+        children: [Ds && (0, Is.jsx)(ns.e, {
           className: "LobbyManageFilter",
-          placeholderText: bF("lobbyManage:findName"),
-          ariaLabel: bF("lobbyManage:findName"),
-          onValueChange: FF => {
-            kF(FF)
+          placeholderText: vs("lobbyManage:findName"),
+          ariaLabel: vs("lobbyManage:findName"),
+          onValueChange: ss => {
+            ds(ss)
           }
-        }), VF.length > 0 && (0, qF.jsx)("div", {
+        }), Gs.length > 0 && (0, Is.jsx)("div", {
           className: "PlayerRows",
-          children: VF.map(((FF, cF) => iF(FF, VF.length - cF)))
-        }), !zF && cF.length > IF && (0, qF.jsx)("div", {
+          children: Gs.map(((ss, Ms) => gs(ss, Gs.length - Ms)))
+        }), !Os && Ms.length > qs && (0, Is.jsx)("div", {
           className: "LobbyManageMore",
-          children: (0, qF.jsx)(BF.c, {
-            label: (0, qF.jsxs)(qF.Fragment, {
-              children: [AF, " ", (0, qF.jsx)(YF.b, {
+          children: (0, Is.jsx)(is.e, {
+            label: (0, Is.jsxs)(Is.Fragment, {
+              children: [Ys, " ", (0, Is.jsx)(Bs.c, {
                 name: "angle-down"
               })]
             }),
             onClick: () => {
-              rF(!0)
+              zs(!0)
             }
           })
         })]
       })
     }
 
-    function dF(FF) {
+    function Ls(ss) {
       let {
-        value: cF,
-        placeholder: IF,
-        ariaLabel: sF,
-        maxLength: AF,
-        wide: uF = !1,
-        onSave: iF
-      } = FF;
-      const bF = (0, KF.useRef)(null),
-        [oF, rF] = (0, KF.useState)(0),
-        GF = (0, KF.useRef)(!0),
-        QF = (0, KF.useRef)(null),
-        YF = (0, KF.useRef)({
-          value: cF,
-          onSave: iF
+        value: Ms,
+        placeholder: qs,
+        ariaLabel: as,
+        maxLength: Ys,
+        wide: bs = !1,
+        onSave: gs
+      } = ss;
+      const vs = (0, Ps.useRef)(null),
+        [Fs, zs] = (0, Ps.useState)(0),
+        Xs = (0, Ps.useRef)(!0),
+        os = (0, Ps.useRef)(null),
+        Bs = (0, Ps.useRef)({
+          value: Ms,
+          onSave: gs
         });
-      YF.current = {
-        value: cF,
-        onSave: iF
+      Bs.current = {
+        value: Ms,
+        onSave: gs
       };
-      const zF = () => {
-        const FF = QF.current;
-        QF.current = null, null !== FF && FF !== YF.current.value && YF.current.onSave(FF).then((() => {
-          GF.current && rF((FF => FF + 1))
+      const Os = () => {
+        const ss = os.current;
+        os.current = null, null !== ss && ss !== Bs.current.value && Bs.current.onSave(ss).then((() => {
+          Xs.current && zs((ss => ss + 1))
         }))
       };
-      return (0, KF.useEffect)((() => {
-        null === QF.current && bF.current && (bF.current.value = cF)
-      }), [cF, oF]), (0, KF.useEffect)((() => () => {
-        GF.current = !1, zF()
-      }), []), (0, qF.jsx)("div", {
-        className: kF()("LobbyManageRuleInput", {
-          LobbyManageRuleInputWide: uF
+      return (0, Ps.useEffect)((() => {
+        null === os.current && vs.current && (vs.current.value = Ms)
+      }), [Ms, Fs]), (0, Ps.useEffect)((() => () => {
+        Xs.current = !1, Os()
+      }), []), (0, Is.jsx)("div", {
+        className: ds()("LobbyManageRuleInput", {
+          LobbyManageRuleInputWide: bs
         }),
-        onBlur: zF,
-        children: (0, qF.jsx)(aF.b, {
-          domRef: bF,
-          defaultValue: cF,
-          placeholderText: IF,
-          ariaLabel: sF,
-          maxLength: AF,
-          onValueChange: FF => {
-            QF.current = FF
+        onBlur: Os,
+        children: (0, Is.jsx)(ns.e, {
+          domRef: vs,
+          defaultValue: Ms,
+          placeholderText: qs,
+          ariaLabel: as,
+          maxLength: Ys,
+          onValueChange: ss => {
+            os.current = ss
           },
-          onEnter: zF
+          onEnter: Os
         })
       })
     }
-    const XF = ["mod", "coOwner"],
-      yF = {
+    const Ts = ["mod", "coOwner"],
+      ls = {
         coOwner: "lobbyManage:roleCanCoOwner",
         mod: "lobbyManage:roleCanMod",
         coder: "lobbyManage:roleCanCoder",
         builder: "lobbyManage:roleCanBuilder"
       };
 
-    function lF(FF) {
-      var cF, IF, AF;
+    function As(ss) {
+      var Ms, qs, Ys;
       let {
-        name: uF,
-        place: iF,
-        openedIn: bF,
-        isYou: oF,
-        manage: GF,
-        hiddenNames: kF,
-        zIndex: zF
-      } = FF;
+        name: bs,
+        place: gs,
+        openedIn: vs,
+        isYou: Fs,
+        manage: Xs,
+        hiddenNames: ds,
+        zIndex: Os
+      } = ss;
       const {
-        t: BF,
-        selectedLanguage: JF
-      } = (0, QF.F)(), [SF, VF] = (0, KF.useState)(null), {
-        state: DF
-      } = GF, xF = `player:${uF}`, aF = (0, RF.j)(iF, null !== DF.gamemodes), TF = GF.statusOf(xF), dF = GF.isPending(xF), lF = rF(), HF = Date.now(), OF = FF => {
-        var cF, IF;
-        return null !== (cF = null === (IF = (FF => DF.roles.find((cF => cF.role === FF)))(FF)) || void 0 === IF ? void 0 : IF.label) && void 0 !== cF ? cF : FF
-      }, UF = FF => {
-        const cF = yF[FF];
-        return void 0 === cF ? void 0 : BF(cF)
-      }, hF = "here" === iF.section || "away" === iF.section ? iF.player : null, mF = null !== (cF = lF.get("role")) && void 0 !== cF ? cF : null === hF || void 0 === hF ? void 0 : hF.role, nF = "here" === iF.section ? iF.player.id : null, {
-        playerSocialPreview: ZF,
-        isFriend: jF
-      } = null === nF ? {
-        playerSocialPreview: (0, MF.f)(uF, null),
+        t: is,
+        selectedLanguage: Ds
+      } = (0, os.H)(), [ts, Gs] = (0, Ps.useState)(null), {
+        state: Ss
+      } = Xs, Ks = `player:${bs}`, ns = (0, Us.h)(gs, null !== Ss.gamemodes), xs = Xs.statusOf(Ks), Ls = Xs.isPending(Ks), As = zs(), fs = Date.now(), Rs = ss => {
+        var Ms, qs;
+        return null !== (Ms = null === (qs = (ss => Ss.roles.find((Ms => Ms.role === ss)))(ss)) || void 0 === qs ? void 0 : qs.label) && void 0 !== Ms ? Ms : ss
+      }, ys = ss => {
+        const Ms = ls[ss];
+        return void 0 === Ms ? void 0 : is(Ms)
+      }, Cs = "here" === gs.section || "away" === gs.section ? gs.player : null, es = null !== (Ms = As.get("role")) && void 0 !== Ms ? Ms : null === Cs || void 0 === Cs ? void 0 : Cs.role, hs = "here" === gs.section ? gs.player.id : null, {
+        playerSocialPreview: Ns,
+        isFriend: us
+      } = null === hs ? {
+        playerSocialPreview: (0, Es.e)(bs, null),
         isFriend: !1
-      } : (0, fF.g)(nF, uF), NF = function() {
-        GF.send(...arguments)
-      }, wF = (FF, cF) => {
-        lF.hold("role", FF, GF.send({
+      } : (0, Ws.h)(hs, bs), Vs = function() {
+        Xs.send(...arguments)
+      }, ws = (ss, Ms) => {
+        As.hold("role", ss, Xs.send({
           type: "setRole",
-          name: uF,
-          role: FF
-        }, xF, cF))
+          name: bs,
+          role: ss
+        }, Ks, Ms))
       };
-      let EF = null;
-      if ("ban" === (null === SF || void 0 === SF ? void 0 : SF.kind)) EF = BF("lobbyManageEntry:banConfirm", {
-        playerName: uF
+      let rs = null;
+      if ("ban" === (null === ts || void 0 === ts ? void 0 : ts.kind)) rs = is("lobbyManageEntry:banConfirm", {
+        playerName: bs
       });
-      else if ("role" === (null === SF || void 0 === SF ? void 0 : SF.kind)) {
-        var gF;
-        EF = `${BF("lobbyManage:roleConfirm",{playerName:uF,role:OF(SF.role)})} ${null!==(gF=UF(SF.role))&&void 0!==gF?gF:""}`
-      } else if (TF) EF = (0, qF.jsx)(PF, {
-        status: TF
+      else if ("role" === (null === ts || void 0 === ts ? void 0 : ts.kind)) {
+        var ms;
+        rs = `${is("lobbyManage:roleConfirm",{playerName:bs,role:Rs(ts.role)})} ${null!==(ms=ys(ts.role))&&void 0!==ms?ms:""}`
+      } else if (xs) rs = (0, Is.jsx)(ks, {
+        status: xs
       });
-      else if (oF) EF = BF("lobbyManage:you");
-      else if ("here" === iF.section) "none" === iF.player.role && HF - iF.player.at < 6e5 && (EF = CF(BF, JF.code, "lobbyManage:joinedAgo", iF.player.at, HF));
-      else if ("away" === iF.section) {
-        if (iF.player.at > 0) {
-          const FF = "kicked" === iF.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
-          EF = CF(BF, JF.code, FF, iF.player.at, HF)
+      else if (Fs) rs = is("lobbyManage:you");
+      else if ("here" === gs.section) "none" === gs.player.role && fs - gs.player.at < 6e5 && (rs = Hs(is, Ds.code, "lobbyManage:joinedAgo", gs.player.at, fs));
+      else if ("away" === gs.section) {
+        if (gs.player.at > 0) {
+          const ss = "kicked" === gs.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
+          rs = Hs(is, Ds.code, ss, gs.player.at, fs)
         }
-      } else "banned" === iF.section ? null !== iF.bannedAt && (EF = CF(BF, JF.code, "lobbyManage:bannedAgo", iF.bannedAt, HF)) : "banned" === bF && (EF = BF("lobbyManageEntry:unbanned"));
-      return (0, qF.jsx)("div", {
+      } else "banned" === gs.section ? null !== gs.bannedAt && (rs = Hs(is, Ds.code, "lobbyManage:bannedAgo", gs.bannedAt, fs)) : "banned" === vs && (rs = is("lobbyManageEntry:unbanned"));
+      return (0, Is.jsx)("div", {
         className: "LobbyManagePlayerRow",
-        "data-lobby-manage-row": uF,
-        children: (0, qF.jsxs)(pF.g, {
-          playerSocialPreview: ZF,
-          isFriend: jF,
-          status: EF,
-          opensProfileCard: !oF && (0, fF.i)(!0, uF, kF),
-          zIndex: zF,
-          children: [null !== SF && (0, qF.jsxs)("div", {
+        "data-lobby-manage-row": bs,
+        children: (0, Is.jsxs)(Qs.e, {
+          playerSocialPreview: Ns,
+          isFriend: us,
+          status: rs,
+          opensProfileCard: !Fs && (0, Ws.i)(!0, bs, ds),
+          zIndex: Os,
+          children: [null !== ts && (0, Is.jsxs)("div", {
             className: "LobbyManageButtons",
-            children: ["ban" === SF.kind && (0, qF.jsxs)(tF.J, {
+            children: ["ban" === ts.kind && (0, Is.jsxs)(Zs.J, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.ban",
                 value: "row"
               },
               onClick: () => {
-                VF(null), NF({
+                Gs(null), Vs({
                   type: "ban",
-                  name: uF
-                }, xF)
+                  name: bs
+                }, Ks)
               },
-              children: [(0, qF.jsx)(YF.b, {
+              children: [(0, Is.jsx)(Bs.c, {
                 name: "gavel"
-              }), (0, qF.jsx)("span", {
+              }), (0, Is.jsx)("span", {
                 className: "LobbyManageButtonLabel",
-                children: BF("lobbyManageEntry:ban")
+                children: is("lobbyManageEntry:ban")
               })]
-            }), "role" === SF.kind && (0, qF.jsx)(tF.e, {
+            }), "role" === ts.kind && (0, Is.jsx)(Zs.c, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.set_role",
-                value: SF.role
+                value: ts.role
               },
               onClick: () => {
-                VF(null), wF(SF.role)
+                Gs(null), ws(ts.role)
               },
-              children: BF("lobbyManage:makeRole", {
-                role: OF(SF.role)
+              children: is("lobbyManage:makeRole", {
+                role: Rs(ts.role)
               })
-            }), (0, qF.jsx)(tF.h, {
+            }), (0, Is.jsx)(Zs.d, {
               className: "LobbyManageIconButton SmallTextLight",
               onClick: () => {
-                VF(null)
+                Gs(null)
               },
-              children: BF("general:cancel")
+              children: is("general:cancel")
             })]
-          }), null === SF && (0, qF.jsxs)(qF.Fragment, {
-            children: [(0, qF.jsxs)("div", {
+          }), null === ts && (0, Is.jsxs)(Is.Fragment, {
+            children: [(0, Is.jsxs)("div", {
               className: "LobbyManageChoices",
-              children: [aF.gamemode && null !== hF && (0, qF.jsx)(eF.e, {
-                options: (null !== (IF = DF.gamemodes) && void 0 !== IF ? IF : []).map((FF => ({
-                  value: FF.value,
-                  label: LF(BF, FF.label, kF)
+              children: [ns.gamemode && null !== Cs && (0, Is.jsx)(cs.d, {
+                options: (null !== (qs = Ss.gamemodes) && void 0 !== qs ? qs : []).map((ss => ({
+                  value: ss.value,
+                  label: ps(is, ss.label, ds)
                 }))),
-                value: null !== (AF = lF.get("gamemode")) && void 0 !== AF ? AF : hF.gamemode,
-                disabled: dF,
+                value: null !== (Ys = As.get("gamemode")) && void 0 !== Ys ? Ys : Cs.gamemode,
+                disabled: Ls,
                 revealOnOpen: !0,
-                onChange: FF => {
-                  (0, sF.reportAnalyticsClick)({
+                onChange: ss => {
+                  (0, as.reportAnalyticsClick)({
                     id: "lobby_manage.set_gamemode",
-                    value: FF.value
-                  }), lF.hold("gamemode", FF.value, GF.send({
+                    value: ss.value
+                  }), As.hold("gamemode", ss.value, Xs.send({
                     type: "setGamemode",
-                    name: uF,
-                    gamemode: FF.value
-                  }, xF))
+                    name: bs,
+                    gamemode: ss.value
+                  }, Ks))
                 }
-              }), aF.roles.length > 0 && null !== hF && (0, qF.jsx)(eF.e, {
-                options: [...DF.roles].reverse().filter((FF => aF.roles.includes(FF.role))).map((FF => ({
-                  value: FF.role,
-                  label: FF.label
+              }), ns.roles.length > 0 && null !== Cs && (0, Is.jsx)(cs.d, {
+                options: [...Ss.roles].reverse().filter((ss => ns.roles.includes(ss.role))).map((ss => ({
+                  value: ss.role,
+                  label: ss.label
                 }))),
-                value: "none" === mF ? void 0 : mF,
-                placeholder: BF("lobbyManageEntry:giveRole"),
-                disabled: dF,
+                value: "none" === es ? void 0 : es,
+                placeholder: is("lobbyManageEntry:giveRole"),
+                disabled: Ls,
                 revealOnOpen: !0,
-                onChange: FF => {
-                  var cF;
-                  (cF = FF.value) !== (null === hF || void 0 === hF ? void 0 : hF.role) && (XF.includes(cF) ? VF({
+                onChange: ss => {
+                  var Ms;
+                  (Ms = ss.value) !== (null === Cs || void 0 === Cs ? void 0 : Cs.role) && (Ts.includes(Ms) ? Gs({
                     kind: "role",
-                    role: cF
-                  }) : ((0, sF.reportAnalyticsClick)({
+                    role: Ms
+                  }) : ((0, as.reportAnalyticsClick)({
                     id: "lobby_manage.set_role",
-                    value: cF
-                  }), wF(cF, UF(cF))))
+                    value: Ms
+                  }), ws(Ms, ys(Ms))))
                 }
-              }), null !== aF.fixedRole && (0, qF.jsx)("div", {
+              }), null !== ns.fixedRole && (0, Is.jsx)("div", {
                 className: "LobbyManageChoiceFixed",
-                children: OF(aF.fixedRole)
+                children: Rs(ns.fixedRole)
               })]
-            }), (0, qF.jsxs)("div", {
+            }), (0, Is.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [aF.kick && (0, qF.jsxs)(tF.h, {
+              children: [ns.kick && (0, Is.jsxs)(Zs.d, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${BF("lobbyManageEntry:kick")} ${uF}`,
-                disabled: dF,
+                ariaLabel: `${is("lobbyManageEntry:kick")} ${bs}`,
+                disabled: Ls,
                 analyticsClick: {
                   id: "lobby_manage.kick",
                   value: "row"
                 },
                 onClick: () => {
-                  NF({
+                  Vs({
                     type: "kick",
-                    name: uF
-                  }, xF)
+                    name: bs
+                  }, Ks)
                 },
-                children: [(0, qF.jsx)(YF.b, {
+                children: [(0, Is.jsx)(Bs.c, {
                   name: "person-falling-burst"
-                }), (0, qF.jsx)("span", {
+                }), (0, Is.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: BF("lobbyManageEntry:kick")
+                  children: is("lobbyManageEntry:kick")
                 })]
-              }), aF.ban && (0, qF.jsxs)(tF.M, {
+              }), ns.ban && (0, Is.jsxs)(Zs.L, {
                 className: "LobbyManageOutlineButton SmallTextLight",
-                ariaLabel: `${BF("lobbyManageEntry:ban")} ${uF}`,
-                disabled: dF,
+                ariaLabel: `${is("lobbyManageEntry:ban")} ${bs}`,
+                disabled: Ls,
                 padDestructive: !0,
                 onClick: () => {
-                  VF({
+                  Gs({
                     kind: "ban"
                   })
                 },
-                children: [(0, qF.jsx)(YF.b, {
+                children: [(0, Is.jsx)(Bs.c, {
                   name: "gavel"
-                }), (0, qF.jsx)("span", {
+                }), (0, Is.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: BF("lobbyManageEntry:ban")
+                  children: is("lobbyManageEntry:ban")
                 })]
-              }), aF.unban && (0, qF.jsxs)(tF.h, {
+              }), ns.unban && (0, Is.jsxs)(Zs.d, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${BF("lobbyManageEntry:unban")} ${uF}`,
-                disabled: dF,
+                ariaLabel: `${is("lobbyManageEntry:unban")} ${bs}`,
+                disabled: Ls,
                 analyticsClick: {
                   id: "lobby_manage.unban"
                 },
                 onClick: () => {
-                  NF({
+                  Vs({
                     type: "unban",
-                    name: uF
-                  }, xF)
+                    name: bs
+                  }, Ks)
                 },
-                children: [(0, qF.jsx)(YF.b, {
+                children: [(0, Is.jsx)(Bs.c, {
                   name: "user-unlock"
-                }), (0, qF.jsx)("span", {
+                }), (0, Is.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: BF("lobbyManageEntry:unban")
+                  children: is("lobbyManageEntry:unban")
                 })]
               })]
             })]
@@ -383,771 +383,771 @@ export const modules = {
       })
     }
 
-    function HF(FF) {
-      var cF, IF, sF, AF;
+    function fs(ss) {
+      var Ms, qs, as, Ys;
       let {
-        manage: uF,
-        focusRequest: iF,
-        onFocused: bF
-      } = FF;
+        manage: bs,
+        focusRequest: gs,
+        onFocused: vs
+      } = ss;
       const {
-        t: oF
-      } = (0, QF.F)(), rF = (0, VF.h)("players"), GF = (0, VF.h)("hiddenPlayerNames"), kF = (0, KF.useRef)(null), {
-        state: zF
-      } = uF, JF = null === rF.localId ? null : null !== (cF = null === (IF = rF.byId[rF.localId]) || void 0 === IF ? void 0 : IF.name) && void 0 !== cF ? cF : null, [SF] = (0, KF.useState)((() => (0, RF.s)(zF, JF))), pF = (0, RF.o)(SF, zF, JF), [fF, MF] = (0, KF.useState)(!1), eF = (0, RF.h)(zF, JF), DF = uF.statusOf("kickAll");
-      (0, KF.useEffect)((() => {
-        var FF, cF;
-        if (null === iF) return;
-        const IF = null === (FF = kF.current) || void 0 === FF ? void 0 : FF.querySelector(`[data-lobby-manage-row="${CSS.escape(iF.name)}"]`);
-        null === IF || void 0 === IF || IF.scrollIntoView({
+        t: Fs
+      } = (0, os.H)(), zs = (0, Gs.h)("players"), Xs = (0, Gs.h)("hiddenPlayerNames"), ds = (0, Ps.useRef)(null), {
+        state: Os
+      } = bs, Ds = null === zs.localId ? null : null !== (Ms = null === (qs = zs.byId[zs.localId]) || void 0 === qs ? void 0 : qs.name) && void 0 !== Ms ? Ms : null, [ts] = (0, Ps.useState)((() => (0, Us.r)(Os, Ds))), Qs = (0, Us.m)(ts, Os, Ds), [Ws, Es] = (0, Ps.useState)(!1), cs = (0, Us.d)(Os, Ds), Ss = bs.statusOf("kickAll");
+      (0, Ps.useEffect)((() => {
+        var ss, Ms;
+        if (null === gs) return;
+        const qs = null === (ss = ds.current) || void 0 === ss ? void 0 : ss.querySelector(`[data-lobby-manage-row="${CSS.escape(gs.name)}"]`);
+        null === qs || void 0 === qs || qs.scrollIntoView({
           block: "center"
-        }), null === IF || void 0 === IF || null === (cF = IF.querySelector(".ProfilePreview")) || void 0 === cF || cF.focus({
+        }), null === qs || void 0 === qs || null === (Ms = qs.querySelector(".ProfilePreview")) || void 0 === Ms || Ms.focus({
           preventScroll: !0
-        }), bF(iF.seq)
-      }), [null === iF || void 0 === iF ? void 0 : iF.seq]);
-      const LF = FF => (cF, IF) => (0, qF.jsx)(lF, {
-        name: cF,
-        place: (0, RF.e)(zF, cF),
-        openedIn: FF,
-        isYou: cF === JF,
-        manage: uF,
-        hiddenNames: GF,
-        zIndex: IF
-      }, cF);
-      return (0, qF.jsxs)("div", {
-        ref: kF,
+        }), vs(gs.seq)
+      }), [null === gs || void 0 === gs ? void 0 : gs.seq]);
+      const ps = ss => (Ms, qs) => (0, Is.jsx)(As, {
+        name: Ms,
+        place: (0, Us.c)(Os, Ms),
+        openedIn: ss,
+        isYou: Ms === Ds,
+        manage: bs,
+        hiddenNames: Xs,
+        zIndex: qs
+      }, Ms);
+      return (0, Is.jsxs)("div", {
+        ref: ds,
         className: "LobbyManagePage LobbyManagePlayers",
-        children: [pF.here.length > 0 && (0, qF.jsxs)("div", {
+        children: [Qs.here.length > 0 && (0, Is.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, qF.jsxs)("div", {
+          children: [(0, Is.jsxs)("div", {
             className: "LobbyManageBoxHeading",
-            children: [(0, qF.jsx)(BF.c, {
-              label: oF("lobbyManage:here"),
-              meta: zF.here.length
-            }), eF >= RF.p && !fF && (0, qF.jsxs)(tF.M, {
+            children: [(0, Is.jsx)(is.e, {
+              label: Fs("lobbyManage:here"),
+              meta: Os.here.length
+            }), cs >= Us.p && !Ws && (0, Is.jsxs)(Zs.L, {
               className: "LobbyManageTitleAction SmallTextLight",
               padDestructive: !0,
-              disabled: uF.isPending("kickAll"),
+              disabled: bs.isPending("kickAll"),
               onClick: () => {
-                MF(!0)
+                Es(!0)
               },
-              children: [(0, qF.jsx)(YF.b, {
+              children: [(0, Is.jsx)(Bs.c, {
                 name: "person-falling-burst"
-              }), " ", oF("lobbyManage:kickAll")]
+              }), " ", Fs("lobbyManage:kickAll")]
             })]
-          }), fF && eF >= RF.p && (0, qF.jsxs)("div", {
+          }), Ws && cs >= Us.p && (0, Is.jsxs)("div", {
             className: "LobbyManageConfirm",
-            children: [(0, qF.jsx)("span", {
+            children: [(0, Is.jsx)("span", {
               className: "LobbyManageConfirmText",
-              children: oF("lobbyManage:kickAllConfirm", {
-                count: eF
+              children: Fs("lobbyManage:kickAllConfirm", {
+                count: cs
               })
-            }), (0, qF.jsxs)("div", {
+            }), (0, Is.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [(0, qF.jsx)(tF.J, {
+              children: [(0, Is.jsx)(Zs.J, {
                 className: "LobbyManageIconButton SmallTextLight",
                 analyticsClick: {
                   id: "lobby_manage.kick_all"
                 },
                 onClick: () => {
-                  MF(!1), uF.send({
+                  Es(!1), bs.send({
                     type: "kickAll"
                   }, "kickAll")
                 },
-                children: oF("lobbyManage:kickAll")
-              }), (0, qF.jsx)(tF.h, {
+                children: Fs("lobbyManage:kickAll")
+              }), (0, Is.jsx)(Zs.d, {
                 className: "LobbyManageIconButton SmallTextLight",
                 onClick: () => {
-                  MF(!1)
+                  Es(!1)
                 },
-                children: oF("general:cancel")
+                children: Fs("general:cancel")
               })]
             })]
-          }), DF && (0, qF.jsx)("div", {
+          }), Ss && (0, Is.jsx)("div", {
             className: "LobbyManageBoxStatus",
-            children: (0, qF.jsx)(PF, {
-              status: DF
+            children: (0, Is.jsx)(ks, {
+              status: Ss
             })
-          }), (0, qF.jsx)(TF, {
-            names: pF.here,
-            cap: pF.here.length,
+          }), (0, Is.jsx)(xs, {
+            names: Qs.here,
+            cap: Qs.here.length,
             filterFrom: 20,
             moreLabel: "",
-            renderRow: LF("here")
+            renderRow: ps("here")
           })]
-        }), pF.away.length > 0 && (0, qF.jsxs)("div", {
+        }), Qs.away.length > 0 && (0, Is.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, qF.jsx)(BF.c, {
-            label: oF("lobbyManage:notHere"),
-            meta: pF.away.length
-          }), (0, qF.jsx)(TF, {
-            names: pF.away,
+          children: [(0, Is.jsx)(is.e, {
+            label: Fs("lobbyManage:notHere"),
+            meta: Qs.away.length
+          }), (0, Is.jsx)(xs, {
+            names: Qs.away,
             cap: 5,
             filterFrom: null,
-            moreLabel: oF("lobbyManage:allCount", {
-              count: pF.away.length
+            moreLabel: Fs("lobbyManage:allCount", {
+              count: Qs.away.length
             }),
-            reveal: null !== (sF = null === iF || void 0 === iF ? void 0 : iF.name) && void 0 !== sF ? sF : null,
-            renderRow: LF("away")
+            reveal: null !== (as = null === gs || void 0 === gs ? void 0 : gs.name) && void 0 !== as ? as : null,
+            renderRow: ps("away")
           })]
-        }), pF.banned.length > 0 && (0, qF.jsxs)("div", {
+        }), Qs.banned.length > 0 && (0, Is.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, qF.jsx)(BF.c, {
-            label: oF("lobbyManage:banned"),
-            meta: pF.banned.length
-          }), (0, qF.jsx)(TF, {
-            names: pF.banned,
+          children: [(0, Is.jsx)(is.e, {
+            label: Fs("lobbyManage:banned"),
+            meta: Qs.banned.length
+          }), (0, Is.jsx)(xs, {
+            names: Qs.banned,
             cap: 5,
             filterFrom: 20,
-            moreLabel: oF("lobbyManage:allCount", {
-              count: pF.banned.length
+            moreLabel: Fs("lobbyManage:allCount", {
+              count: Qs.banned.length
             }),
-            reveal: null !== (AF = null === iF || void 0 === iF ? void 0 : iF.name) && void 0 !== AF ? AF : null,
-            renderRow: LF("banned")
+            reveal: null !== (Ys = null === gs || void 0 === gs ? void 0 : gs.name) && void 0 !== Ys ? Ys : null,
+            renderRow: ps("banned")
           })]
         })]
       })
     }
-    var OF = IF(5949),
-      UF = IF(1910),
-      hF = IF(39748),
-      mF = IF(39765),
-      nF = IF(39760),
-      ZF = IF(39751),
-      jF = IF(39789),
-      NF = IF(39780),
-      wF = IF(39782);
+    var Rs = qs(5949),
+      ys = qs(1991),
+      Cs = qs(39698),
+      es = qs(39710),
+      hs = qs(39708),
+      Ns = qs(39703),
+      us = qs(39743),
+      Vs = qs(39726),
+      ws = qs(39734);
 
-    function EF(FF) {
-      const cF = new Set;
-      for (const IF of FF) cF.add(IF.toLowerCase());
-      return cF
+    function rs(ss) {
+      const Ms = new Set;
+      for (const qs of ss) Ms.add(qs.toLowerCase());
+      return Ms
     }
 
-    function gF(FF) {
-      var cF, IF;
+    function ms(ss) {
+      var Ms, qs;
       let {
-        state: sF,
-        lobbyName: AF,
-        listed: uF,
-        isListed: iF,
-        YV: bF,
-        PD: oF,
-        statusOf: rF
-      } = FF;
+        state: as,
+        lobbyName: Ys,
+        listed: bs,
+        isListed: gs,
+        nG: vs,
+        WE: Fs,
+        statusOf: zs
+      } = ss;
       const {
-        t: GF,
-        selectedLanguage: kF
-      } = (0, QF.F)(), YF = (0, UF.o)(), zF = (0, VF.h)("players"), JF = null === zF.localId ? null : null !== (cF = null === (IF = zF.byId[zF.localId]) || void 0 === IF ? void 0 : IF.name) && void 0 !== cF ? cF : null, SF = (0, KF.useMemo)((() => (0, ZF.h)(YF.friends, AF, sF.here.map((FF => FF.name)))), [YF.friends, AF, sF.here]), tF = new Map(SF.map((FF => [FF.friend.name.toLowerCase(), FF]))), RF = function(FF) {
+        t: Xs,
+        selectedLanguage: ds
+      } = (0, os.H)(), Bs = (0, ys.o)(), Os = (0, Gs.h)("players"), Ds = null === Os.localId ? null : null !== (Ms = null === (qs = Os.byId[Os.localId]) || void 0 === qs ? void 0 : qs.name) && void 0 !== Ms ? Ms : null, ts = (0, Ps.useMemo)((() => (0, Ns.g)(Bs.friends, Ys, as.here.map((ss => ss.name)))), [Bs.friends, Ys, as.here]), Zs = new Map(ts.map((ss => [ss.friend.name.toLowerCase(), ss]))), Us = function(ss) {
         let {
-          refused: cF,
-          listed: IF,
-          here: KF,
-          friends: sF,
-          excluded: AF
-        } = FF;
-        const uF = EF(AF),
-          iF = FF => FF.filter((FF => {
-            const cF = FF.toLowerCase();
-            return !uF.has(cF) && (uF.add(cF), !0)
+          refused: Ms,
+          listed: qs,
+          here: Ps,
+          friends: as,
+          excluded: Ys
+        } = ss;
+        const bs = rs(Ys),
+          gs = ss => ss.filter((ss => {
+            const Ms = ss.toLowerCase();
+            return !bs.has(Ms) && (bs.add(Ms), !0)
           }));
         return {
           added: [],
-          refused: iF(cF),
-          listed: iF(IF),
-          suggested: iF([...KF, ...sF])
+          refused: gs(Ms),
+          listed: gs(qs),
+          suggested: gs([...Ps, ...as])
         }
       }({
-        refused: sF.refused.map((FF => FF.name)),
-        listed: uF,
-        here: sF.here.map((FF => FF.name)),
-        friends: SF.flatMap((FF => "here" === FF.place ? [] : [FF.friend.name])),
-        excluded: [...null === JF ? [] : [JF], ...[...sF.here, ...sF.away].flatMap((FF => "none" === FF.role || (0, ZF.j)(uF, FF.name) ? [] : [FF.name]))]
-      }), [pF] = (0, KF.useState)(RF), [eF, DF] = (0, KF.useState)([]), LF = function(FF, cF, IF) {
-        const KF = EF(IF),
-          sF = EF([...IF, ...FF.refused, ...FF.listed, ...FF.suggested]),
-          AF = IF => [...FF[IF].filter((FF => !KF.has(FF.toLowerCase()))), ...cF[IF].filter((FF => {
-            const cF = FF.toLowerCase();
-            return !sF.has(cF) && (sF.add(cF), !0)
+        refused: as.refused.map((ss => ss.name)),
+        listed: bs,
+        here: as.here.map((ss => ss.name)),
+        friends: ts.flatMap((ss => "here" === ss.place ? [] : [ss.friend.name])),
+        excluded: [...null === Ds ? [] : [Ds], ...[...as.here, ...as.away].flatMap((ss => "none" === ss.role || (0, Ns.h)(bs, ss.name) ? [] : [ss.name]))]
+      }), [Qs] = (0, Ps.useState)(Us), [cs, Ss] = (0, Ps.useState)([]), ps = function(ss, Ms, qs) {
+        const Ps = rs(qs),
+          as = rs([...qs, ...ss.refused, ...ss.listed, ...ss.suggested]),
+          Ys = qs => [...ss[qs].filter((ss => !Ps.has(ss.toLowerCase()))), ...Ms[qs].filter((ss => {
+            const Ms = ss.toLowerCase();
+            return !as.has(Ms) && (as.add(Ms), !0)
           }))];
         return {
-          added: [...IF],
-          refused: AF("refused"),
-          listed: AF("listed"),
-          suggested: AF("suggested")
+          added: [...qs],
+          refused: Ys("refused"),
+          listed: Ys("listed"),
+          suggested: Ys("suggested")
         }
-      }(pF, RF, eF), xF = (FF, cF) => {
-        var IF, KF;
-        const AF = FF.toLowerCase(),
-          uF = tF.get(AF),
-          oF = sF.here.find((FF => FF.name.toLowerCase() === AF)),
-          QF = sF.refused.find((FF => FF.name.toLowerCase() === AF)),
-          YF = null !== (IF = null === rF || void 0 === rF ? void 0 : rF(FF)) && void 0 !== IF ? IF : null;
-        let zF = null;
-        YF ? zF = (0, qF.jsx)(PF, {
-          status: YF
-        }) : QF ? zF = CF(GF, kF.code, "lobbyManage:triedToJoinAgo", QF.at, Date.now()) : uF && oF ? zF = GF("lobbyManage:friendHere") : uF ? zF = "online" === uF.place ? GF("lobbyManage:friendOnline") : GF("lobbyManage:friend") : oF && (zF = GF("lobbyManage:hereStatus"));
-        let BF = null !== (KF = null === uF || void 0 === uF ? void 0 : uF.friend) && void 0 !== KF ? KF : (0, MF.f)(FF, null);
-        return !uF && null !== oF && void 0 !== oF && oF.id && (BF = (0, fF.g)(oF.id, oF.name).playerSocialPreview), (0, qF.jsx)(NF.e, {
-          playerSocialPreview: BF,
-          isFriend: void 0 !== uF,
+      }(Qs, Us, cs), Ks = (ss, Ms) => {
+        var qs, Ps;
+        const Ys = ss.toLowerCase(),
+          bs = Zs.get(Ys),
+          Fs = as.here.find((ss => ss.name.toLowerCase() === Ys)),
+          os = as.refused.find((ss => ss.name.toLowerCase() === Ys)),
+          Bs = null !== (qs = null === zs || void 0 === zs ? void 0 : zs(ss)) && void 0 !== qs ? qs : null;
+        let Os = null;
+        Bs ? Os = (0, Is.jsx)(ks, {
+          status: Bs
+        }) : os ? Os = Hs(Xs, ds.code, "lobbyManage:triedToJoinAgo", os.at, Date.now()) : bs && Fs ? Os = Xs("lobbyManage:friendHere") : bs ? Os = "online" === bs.place ? Xs("lobbyManage:friendOnline") : Xs("lobbyManage:friend") : Fs && (Os = Xs("lobbyManage:hereStatus"));
+        let is = null !== (Ps = null === bs || void 0 === bs ? void 0 : bs.friend) && void 0 !== Ps ? Ps : (0, Es.e)(ss, null);
+        return !bs && null !== Fs && void 0 !== Fs && Fs.id && (is = (0, Ws.h)(Fs.id, Fs.name).playerSocialPreview), (0, Is.jsx)(Vs.d, {
+          playerSocialPreview: is,
+          isFriend: void 0 !== bs,
           hideFriendBadge: !0,
-          status: zF,
-          zIndex: cF,
-          mG: {
-            on: iF(FF),
-            onChange: cF => {
-              bF(FF, cF)
+          status: Os,
+          zIndex: Ms,
+          iX: {
+            on: gs(ss),
+            onChange: Ms => {
+              vs(ss, Ms)
             }
           }
-        }, AF)
-      }, aF = [...LF.added, ...LF.refused];
-      return (0, qF.jsxs)("div", {
+        }, Ys)
+      }, ns = [...ps.added, ...ps.refused];
+      return (0, Is.jsxs)("div", {
         className: "LobbyManageBox",
-        children: [(0, qF.jsx)(BF.c, {
-          label: GF("worldSocial:whitelist"),
-          meta: uF.length
-        }), (0, qF.jsx)(wF.e, {
-          label: GF("lobbyManage:add"),
+        children: [(0, Is.jsx)(is.e, {
+          label: Xs("worldSocial:whitelist"),
+          meta: bs.length
+        }), (0, Is.jsx)(ws.c, {
+          label: Xs("lobbyManage:add"),
           icon: "user-check",
-          placeholder: GF("socialBar:enterPlayerName"),
-          onSubmit: async FF => {
-            const cF = await oF(FF);
-            return cF.ok && DF((cF => [FF, ...cF])), cF
+          placeholder: Xs("socialBar:enterPlayerName"),
+          onSubmit: async ss => {
+            const Ms = await Fs(ss);
+            return Ms.ok && Ss((Ms => [ss, ...Ms])), Ms
           }
-        }), aF.length > 0 && (0, qF.jsx)("div", {
+        }), ns.length > 0 && (0, Is.jsx)("div", {
           className: "PlayerRows",
-          children: aF.map(((FF, cF) => xF(FF, aF.length - cF)))
-        }), (0, qF.jsx)(TF, {
-          names: LF.listed,
+          children: ns.map(((ss, Ms) => Ks(ss, ns.length - Ms)))
+        }), (0, Is.jsx)(xs, {
+          names: ps.listed,
           cap: 8,
           filterFrom: 8,
-          moreLabel: GF("lobbyManage:allOnWhitelist", {
-            count: LF.listed.length
+          moreLabel: Xs("lobbyManage:allOnWhitelist", {
+            count: ps.listed.length
           }),
-          renderRow: xF
-        }), (0, qF.jsx)(TF, {
-          names: LF.suggested,
+          renderRow: Ks
+        }), (0, Is.jsx)(xs, {
+          names: ps.suggested,
           cap: 8,
           filterFrom: null,
-          moreLabel: GF("lobbyManage:allCount", {
-            count: LF.suggested.length
+          moreLabel: Xs("lobbyManage:allCount", {
+            count: ps.suggested.length
           }),
-          renderRow: xF
+          renderRow: Ks
         })]
       })
     }
 
-    function WF(FF) {
+    function sM(ss) {
       let {
-        manage: cF,
-        listing: IF
-      } = FF;
+        manage: Ms,
+        listing: qs
+      } = ss;
       const {
-        t: KF
-      } = (0, QF.F)(), AF = (FF, IF) => ((0, sF.reportAnalyticsClick)({
+        t: Ps
+      } = (0, os.H)(), Ys = (ss, qs) => ((0, as.reportAnalyticsClick)({
         id: "lobby_manage.set_listing",
-        value: FF
-      }), cF.send({
+        value: ss
+      }), Ms.send({
         type: "setListing",
-        field: FF,
-        value: IF
-      }, `listing:${FF}`)), uF = FF => {
-        const IF = cF.statusOf(`listing:${FF}`);
-        return IF && !IF.ok && (0, qF.jsx)("div", {
+        field: ss,
+        value: qs
+      }, `listing:${ss}`)), bs = ss => {
+        const qs = Ms.statusOf(`listing:${ss}`);
+        return qs && !qs.ok && (0, Is.jsx)("div", {
           className: "LobbyManageFieldError",
-          children: (0, qF.jsx)(PF, {
-            status: IF
+          children: (0, Is.jsx)(ks, {
+            status: qs
           })
         })
       };
-      return (0, qF.jsxs)("div", {
+      return (0, Is.jsxs)("div", {
         className: "LobbyManageBox LobbyManageListing",
-        children: [(0, qF.jsx)(BF.c, {
-          label: KF("lobbyManage:inWorldsList")
-        }), (0, qF.jsxs)("div", {
+        children: [(0, Is.jsx)(is.e, {
+          label: Ps("lobbyManage:inWorldsList")
+        }), (0, Is.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, qF.jsx)("div", {
+          children: [(0, Is.jsx)("div", {
             className: "SliderText",
-            children: KF("lobbyManage:description")
-          }), (0, qF.jsx)(dF, {
-            value: IF.description,
-            ariaLabel: KF("lobbyManage:description"),
+            children: Ps("lobbyManage:description")
+          }), (0, Is.jsx)(Ls, {
+            value: qs.description,
+            ariaLabel: Ps("lobbyManage:description"),
             wide: !0,
-            onSave: FF => AF("description", FF)
+            onSave: ss => Ys("description", ss)
           })]
-        }), uF("description"), (0, qF.jsxs)("div", {
+        }), bs("description"), (0, Is.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, qF.jsx)("div", {
+          children: [(0, Is.jsx)("div", {
             className: "SliderText",
-            children: KF("lobbyManage:emojis")
-          }), (0, qF.jsx)(dF, {
-            value: IF.emojis,
-            ariaLabel: KF("lobbyManage:emojis"),
-            onSave: FF => AF("emojis", FF)
+            children: Ps("lobbyManage:emojis")
+          }), (0, Is.jsx)(Ls, {
+            value: qs.emojis,
+            ariaLabel: Ps("lobbyManage:emojis"),
+            onSave: ss => Ys("emojis", ss)
           })]
-        }), uF("emojis"), (0, qF.jsxs)("div", {
+        }), bs("emojis"), (0, Is.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, qF.jsx)("div", {
+          children: [(0, Is.jsx)("div", {
             className: "SliderText",
-            children: KF("lobbyManage:colour")
-          }), (0, qF.jsx)(vF, {
-            value: IF.colour,
-            ariaLabel: KF("lobbyManage:colour"),
-            onSave: FF => {
-              AF("colour", FF)
+            children: Ps("lobbyManage:colour")
+          }), (0, Is.jsx)(MM, {
+            value: qs.colour,
+            ariaLabel: Ps("lobbyManage:colour"),
+            onSave: ss => {
+              Ys("colour", ss)
             }
           })]
-        }), uF("colour")]
+        }), bs("colour")]
       })
     }
 
-    function vF(FF) {
+    function MM(ss) {
       let {
-        value: cF,
-        ariaLabel: IF,
-        onSave: sF
-      } = FF;
-      const AF = (0, KF.useRef)(null),
-        uF = (0, KF.useRef)({
-          value: cF,
-          onSave: sF
+        value: Ms,
+        ariaLabel: qs,
+        onSave: as
+      } = ss;
+      const Ys = (0, Ps.useRef)(null),
+        bs = (0, Ps.useRef)({
+          value: Ms,
+          onSave: as
         });
-      uF.current = {
-        value: cF,
-        onSave: sF
+      bs.current = {
+        value: Ms,
+        onSave: as
       };
-      const iF = (0, KF.useRef)(null),
-        bF = (0, KF.useRef)(!1),
-        oF = FF => {
-          bF.current && FF.value !== uF.current.value && FF.value !== iF.current && (iF.current = FF.value, uF.current.onSave(FF.value))
+      const gs = (0, Ps.useRef)(null),
+        vs = (0, Ps.useRef)(!1),
+        Fs = ss => {
+          vs.current && ss.value !== bs.current.value && ss.value !== gs.current && (gs.current = ss.value, bs.current.onSave(ss.value))
         };
-      return (0, KF.useEffect)((() => {
-        AF.current && document.activeElement !== AF.current && (AF.current.value = cF)
-      }), [cF]), (0, KF.useEffect)((() => {
-        const FF = AF.current,
-          cF = () => {
-            oF(FF)
+      return (0, Ps.useEffect)((() => {
+        Ys.current && document.activeElement !== Ys.current && (Ys.current.value = Ms)
+      }), [Ms]), (0, Ps.useEffect)((() => {
+        const ss = Ys.current,
+          Ms = () => {
+            Fs(ss)
           };
-        return FF.addEventListener("change", cF), () => {
-          FF.removeEventListener("change", cF), oF(FF)
+        return ss.addEventListener("change", Ms), () => {
+          ss.removeEventListener("change", Ms), Fs(ss)
         }
-      }), []), (0, qF.jsx)("input", {
-        ref: AF,
+      }), []), (0, Is.jsx)("input", {
+        ref: Ys,
         type: "color",
         className: "LobbyManageColour",
-        defaultValue: cF,
-        "aria-label": IF,
+        defaultValue: Ms,
+        "aria-label": qs,
         onInput: () => {
-          bF.current = !0
+          vs.current = !0
         },
-        onBlur: FF => {
-          oF(FF.currentTarget)
+        onBlur: ss => {
+          Fs(ss.currentTarget)
         }
       })
     }
 
-    function Fc(FF) {
+    function qM(ss) {
       let {
-        manage: cF
-      } = FF;
+        manage: Ms
+      } = ss;
       const {
-        lobbyName: IF,
-        shownLobbyName: KF
-      } = (0, VF.h)("connectedGame");
-      return cF.state.you.canSetVisibility && null !== IF ? (0, qF.jsx)(Ic, {
-        manage: cF,
-        lobbyName: IF,
-        worldCode: null !== KF && void 0 !== KF ? KF : IF
-      }, IF) : (0, qF.jsx)(Kc, {
-        manage: cF,
-        lobbyName: null !== IF && void 0 !== IF ? IF : ""
+        lobbyName: qs,
+        shownLobbyName: Ps
+      } = (0, Gs.h)("connectedGame");
+      return Ms.state.you.canSetVisibility && null !== qs ? (0, Is.jsx)(aM, {
+        manage: Ms,
+        lobbyName: qs,
+        worldCode: null !== Ps && void 0 !== Ps ? Ps : qs
+      }, qs) : (0, Is.jsx)(YM, {
+        manage: Ms,
+        lobbyName: null !== qs && void 0 !== qs ? qs : ""
       })
     }
 
-    function cc(FF) {
-      return FF.map((FF => FF.toLowerCase())).sort().join(",")
+    function PM(ss) {
+      return ss.map((ss => ss.toLowerCase())).sort().join(",")
     }
 
-    function Ic(FF) {
-      var cF;
+    function aM(ss) {
+      var Ms;
       let {
-        manage: IF,
-        lobbyName: AF,
-        worldCode: uF
-      } = FF;
+        manage: qs,
+        lobbyName: Ys,
+        worldCode: bs
+      } = ss;
       const {
-        t: iF
-      } = (0, QF.F)(), {
-        settings: bF,
-        loading: oF,
-        change: rF,
-        retry: GF,
-        refresh: kF
-      } = (0, hF.j)(AF), YF = (0, UF.o)(), {
-        state: JF
-      } = IF, SF = (0, KF.useRef)(bF);
-      SF.current = bF;
-      const VF = cc(null !== (cF = JF.whitelist) && void 0 !== cF ? cF : []),
-        RF = null !== JF.whitelist;
-      (0, KF.useEffect)((() => {
-        const FF = SF.current;
-        null !== FF && (FF.visibility !== JF.visibility || RF && cc(FF.whitelist) !== VF) && kF()
-      }), [JF.visibility, VF, RF, kF]);
-      const pF = async (FF, cF) => {
-        let IF = null;
-        return await rF(FF, cF, {
+        t: gs
+      } = (0, os.H)(), {
+        settings: vs,
+        loading: Fs,
+        change: zs,
+        retry: Xs,
+        refresh: ds
+      } = (0, Cs.i)(Ys), Bs = (0, ys.o)(), {
+        state: Ds
+      } = qs, ts = (0, Ps.useRef)(vs);
+      ts.current = vs;
+      const Gs = PM(null !== (Ms = Ds.whitelist) && void 0 !== Ms ? Ms : []),
+        Us = null !== Ds.whitelist;
+      (0, Ps.useEffect)((() => {
+        const ss = ts.current;
+        null !== ss && (ss.visibility !== Ds.visibility || Us && PM(ss.whitelist) !== Gs) && ds()
+      }), [Ds.visibility, Gs, Us, ds]);
+      const Qs = async (ss, Ms) => {
+        let qs = null;
+        return await zs(ss, Ms, {
           quiet: !0,
-          onAnswer: FF => {
-            IF = FF
+          onAnswer: ss => {
+            qs = ss
           }
-        }), IF
-      }, fF = (FF, cF) => {
-        null !== cF && "error" in cF && IF.showStatus(FF, {
+        }), qs
+      }, Ws = (ss, Ms) => {
+        null !== Ms && "error" in Ms && qs.showStatus(ss, {
           ok: !1,
-          text: [iF(cF.error)]
+          text: [gs(Ms.error)]
         })
-      }, MF = async FF => {
-        if (null === bF || FF === bF.visibility) return;
-        (0, sF.reportAnalyticsClick)({
+      }, Es = async ss => {
+        if (null === vs || ss === vs.visibility) return;
+        (0, as.reportAnalyticsClick)({
           id: "lobby_manage.set_mode",
-          value: FF
+          value: ss
         });
-        const cF = "whitelist" === FF ? (0, ZF.f)((0, ZF.h)(YF.friends, AF, JF.here.map((FF => FF.name))), (0, jF.e)(AF), bF.whitelist) : [],
-          IF = await pF({
-            setVisibility: FF
-          }, (cF => ({
-            ...cF,
-            visibility: FF
+        const Ms = "whitelist" === ss ? (0, Ns.f)((0, Ns.g)(Bs.friends, Ys, Ds.here.map((ss => ss.name))), (0, us.d)(Ys), vs.whitelist) : [],
+          qs = await Qs({
+            setVisibility: ss
+          }, (Ms => ({
+            ...Ms,
+            visibility: ss
           })));
-        fF("mode", IF), null === IF || "error" in IF || await (async FF => {
-          for (const cF of (0, ZF.m)(FF, OF.H))
-            if (!await rF({
-                whitelistAdd: cF
-              }, (FF => (0, ZF.q)(FF, cF, !0)))) return !1;
+        Ws("mode", qs), null === qs || "error" in qs || await (async ss => {
+          for (const Ms of (0, Ns.j)(ss, Rs.y))
+            if (!await zs({
+                whitelistAdd: Ms
+              }, (ss => (0, Ns.m)(ss, Ms, !0)))) return !1;
           return !0
-        })(cF)
-      }, eF = (0, KF.useMemo)((() => {
-        var FF;
-        if (null === bF) return [];
-        const cF = null !== (FF = JF.whitelist) && void 0 !== FF ? FF : [];
-        return [...cF.filter((FF => (0, ZF.j)(bF.whitelist, FF))), ...bF.whitelist.filter((FF => !(0, ZF.j)(cF, FF)))]
-      }), [bF, JF.whitelist]), DF = IF.statusOf("mode");
-      return (0, qF.jsxs)("div", {
+        })(Ms)
+      }, cs = (0, Ps.useMemo)((() => {
+        var ss;
+        if (null === vs) return [];
+        const Ms = null !== (ss = Ds.whitelist) && void 0 !== ss ? ss : [];
+        return [...Ms.filter((ss => (0, Ns.h)(vs.whitelist, ss))), ...vs.whitelist.filter((ss => !(0, Ns.h)(Ms, ss)))]
+      }), [vs, Ds.whitelist]), Ss = qs.statusOf("mode");
+      return (0, Is.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, qF.jsxs)("div", {
+        children: [(0, Is.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, qF.jsx)(BF.c, {
-            label: iF("worldSocial:whoCanJoin")
-          }), null === bF && oF && (0, qF.jsx)("div", {
+          children: [(0, Is.jsx)(is.e, {
+            label: gs("worldSocial:whoCanJoin")
+          }), null === vs && Fs && (0, Is.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, qF.jsx)(zF.b, {})
-          }), null === bF && !oF && (0, qF.jsx)(tF.h, {
+            children: (0, Is.jsx)(Os.c, {})
+          }), null === vs && !Fs && (0, Is.jsx)(Zs.d, {
             className: "SmallTextLight",
-            onClick: GF,
-            children: iF("worldSocial:loadFailed")
-          }), null !== bF && (0, qF.jsx)(mF.b, {
-            visibility: bF.visibility,
-            onPick: FF => {
-              MF(FF)
+            onClick: Xs,
+            children: gs("worldSocial:loadFailed")
+          }), null !== vs && (0, Is.jsx)(es.b, {
+            visibility: vs.visibility,
+            onPick: ss => {
+              Es(ss)
             }
-          }), DF && (0, qF.jsx)("div", {
+          }), Ss && (0, Is.jsx)("div", {
             className: "LobbyManageFieldError",
-            children: (0, qF.jsx)(PF, {
-              status: DF
+            children: (0, Is.jsx)(ks, {
+              status: Ss
             })
-          }), null !== bF && "private" !== bF.visibility && (0, qF.jsx)(nF.d, {
-            worldCode: uF,
+          }), null !== vs && "private" !== vs.visibility && (0, Is.jsx)(hs.b, {
+            worldCode: bs,
             message: null,
             discordInvite: !1
           })]
-        }), "whitelist" === (null === bF || void 0 === bF ? void 0 : bF.visibility) && (0, qF.jsx)(gF, {
-          state: JF,
-          lobbyName: AF,
-          listed: eF,
-          isListed: FF => (0, ZF.j)(bF.whitelist, FF),
-          YV: (FF, cF) => {
-            (0, sF.reportAnalyticsClick)(cF ? {
+        }), "whitelist" === (null === vs || void 0 === vs ? void 0 : vs.visibility) && (0, Is.jsx)(ms, {
+          state: Ds,
+          lobbyName: Ys,
+          listed: cs,
+          isListed: ss => (0, Ns.h)(vs.whitelist, ss),
+          nG: (ss, Ms) => {
+            (0, as.reportAnalyticsClick)(Ms ? {
               id: "lobby_manage.whitelist_add",
-              value: "mG"
+              value: "iX"
             } : {
               id: "lobby_manage.whitelist_remove"
-            }), pF(cF ? {
-              whitelistAdd: [FF]
+            }), Qs(Ms ? {
+              whitelistAdd: [ss]
             } : {
-              whitelistRemove: FF
-            }, (IF => (0, ZF.q)(IF, [FF], cF))).then((cF => {
-              fF(`whitelist:${FF.toLowerCase()}`, cF)
+              whitelistRemove: ss
+            }, (qs => (0, Ns.m)(qs, [ss], Ms))).then((Ms => {
+              Ws(`whitelist:${ss.toLowerCase()}`, Ms)
             }))
           },
-          PD: async FF => {
-            (0, sF.reportAnalyticsClick)({
+          WE: async ss => {
+            (0, as.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const cF = await pF({
-              whitelistAdd: [FF]
-            }, (cF => (0, ZF.q)(cF, [FF], !0)));
-            return null === cF ? {
+            const Ms = await Qs({
+              whitelistAdd: [ss]
+            }, (Ms => (0, Ns.m)(Ms, [ss], !0)));
+            return null === Ms ? {
               ok: !1,
-              error: iF("worldSocial:changeFailed")
-            } : "error" in cF ? {
+              error: gs("worldSocial:changeFailed")
+            } : "error" in Ms ? {
               ok: !1,
-              error: iF(cF.error)
-            } : (0, ZF.j)(cF.notFound, FF) ? {
+              error: gs(Ms.error)
+            } : (0, Ns.h)(Ms.notFound, ss) ? {
               ok: !1,
-              error: iF("lobbyManage:noPlayerCalled", {
-                playerName: FF
+              error: gs("lobbyManage:noPlayerCalled", {
+                playerName: ss
               })
             } : {
               ok: !0
             }
           },
-          statusOf: FF => IF.statusOf(`whitelist:${FF.toLowerCase()}`)
-        }), "public" === (null === bF || void 0 === bF ? void 0 : bF.visibility) && null !== JF.listing && (0, qF.jsx)(WF, {
-          manage: IF,
-          listing: JF.listing
+          statusOf: ss => qs.statusOf(`whitelist:${ss.toLowerCase()}`)
+        }), "public" === (null === vs || void 0 === vs ? void 0 : vs.visibility) && null !== Ds.listing && (0, Is.jsx)(sM, {
+          manage: qs,
+          listing: Ds.listing
         })]
       })
     }
 
-    function Kc(FF) {
-      var cF;
+    function YM(ss) {
+      var Ms;
       let {
-        manage: IF,
-        lobbyName: KF
-      } = FF;
+        manage: qs,
+        lobbyName: Ps
+      } = ss;
       const {
-        t: AF
-      } = (0, QF.F)(), {
-        state: uF
-      } = IF, iF = rF(), bF = null !== (cF = uF.whitelist) && void 0 !== cF ? cF : [];
-      return (0, qF.jsxs)("div", {
+        t: Ys
+      } = (0, os.H)(), {
+        state: bs
+      } = qs, gs = zs(), vs = null !== (Ms = bs.whitelist) && void 0 !== Ms ? Ms : [];
+      return (0, Is.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, qF.jsxs)("div", {
+        children: [(0, Is.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, qF.jsx)(BF.c, {
-            label: AF("worldSocial:whoCanJoin")
-          }), (0, qF.jsx)("div", {
+          children: [(0, Is.jsx)(is.e, {
+            label: Ys("worldSocial:whoCanJoin")
+          }), (0, Is.jsx)("div", {
             className: "LobbyManageModeText",
-            children: AF(`worldSocial:${uF.visibility}`)
+            children: Ys(`worldSocial:${bs.visibility}`)
           })]
-        }), "whitelist" === uF.visibility && uF.you.canEditWhitelist && (0, qF.jsx)(gF, {
-          state: uF,
-          lobbyName: KF,
-          listed: bF,
-          isListed: FF => {
-            var cF;
-            return null !== (cF = iF.get(FF.toLowerCase())) && void 0 !== cF ? cF : (0, ZF.j)(bF, FF)
+        }), "whitelist" === bs.visibility && bs.you.canEditWhitelist && (0, Is.jsx)(ms, {
+          state: bs,
+          lobbyName: Ps,
+          listed: vs,
+          isListed: ss => {
+            var Ms;
+            return null !== (Ms = gs.get(ss.toLowerCase())) && void 0 !== Ms ? Ms : (0, Ns.h)(vs, ss)
           },
-          YV: (FF, cF) => {
-            (0, sF.reportAnalyticsClick)(cF ? {
+          nG: (ss, Ms) => {
+            (0, as.reportAnalyticsClick)(Ms ? {
               id: "lobby_manage.whitelist_add",
-              value: "mG"
+              value: "iX"
             } : {
               id: "lobby_manage.whitelist_remove"
             });
-            const KF = FF.toLowerCase();
-            iF.hold(KF, cF, IF.send(cF ? {
+            const Ps = ss.toLowerCase();
+            gs.hold(Ps, Ms, qs.send(Ms ? {
               type: "whitelistAdd",
-              names: [FF]
+              names: [ss]
             } : {
               type: "whitelistRemove",
-              name: FF
-            }, `whitelist:${KF}`))
+              name: ss
+            }, `whitelist:${Ps}`))
           },
-          PD: async FF => {
-            (0, sF.reportAnalyticsClick)({
+          WE: async ss => {
+            (0, as.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const cF = await IF.send({
+            const Ms = await qs.send({
               type: "whitelistAdd",
-              names: [FF]
+              names: [ss]
             }, "whitelist-field");
-            return cF.ok ? {
+            return Ms.ok ? {
               ok: !0
             } : {
               ok: !1,
-              error: (0, qF.jsx)(xF.d, {
-                text: cF.message
+              error: (0, Is.jsx)(Ks.c, {
+                text: Ms.message
               })
             }
           },
-          statusOf: FF => IF.statusOf(`whitelist:${FF.toLowerCase()}`)
-        }), "public" === uF.visibility && null !== uF.listing && (0, qF.jsx)(WF, {
-          manage: IF,
-          listing: uF.listing
+          statusOf: ss => qs.statusOf(`whitelist:${ss.toLowerCase()}`)
+        }), "public" === bs.visibility && null !== bs.listing && (0, Is.jsx)(sM, {
+          manage: qs,
+          listing: bs.listing
         })]
       })
     }
-    var sc = IF(6714),
-      Ac = IF(1600);
-    const uc = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
-    const ic = (0, KF.memo)((function(FF) {
-      var cF;
+    var bM = qs(6707),
+      gM = qs(1679);
+    const vM = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
+    const FM = (0, Ps.memo)((function(ss) {
+      var Ms;
       let {
-        rule: IF,
-        value: KF,
-        status: sF,
-        pending: AF,
-        hiddenNames: uF,
-        wq: iF,
-        onAction: bF
-      } = FF;
+        rule: qs,
+        value: Ps,
+        status: as,
+        pending: Ys,
+        hiddenNames: bs,
+        Fk: gs,
+        onAction: vs
+      } = ss;
       const {
-        t: oF
-      } = (0, QF.F)(), rF = FF => iF(IF, FF), GF = (FF, cF) => {
-        bF(IF, FF, cF)
-      }, kF = LF(oF, IF.label, uF), YF = IF.info ? LF(oF, IF.info, uF) : void 0, zF = IF.placeholder ? LF(oF, IF.placeholder, uF) : void 0, BF = (null !== (cF = IF.options) && void 0 !== cF ? cF : []).map((FF => ({
-        value: FF.value,
-        label: LF(oF, FF.label, uF)
-      }))), JF = Math.max(0, ...BF.map((FF => function(FF) {
-        let cF = 0;
-        for (const IF of FF) cF += uc.test(IF) ? 2 : 1;
-        return cF
-      }(FF.label)))), SF = sF && (0, qF.jsx)("div", {
+        t: Fs
+      } = (0, os.H)(), zs = ss => gs(qs, ss), Xs = (ss, Ms) => {
+        vs(qs, ss, Ms)
+      }, ds = ps(Fs, qs.label, bs), Bs = qs.info ? ps(Fs, qs.info, bs) : void 0, Os = qs.placeholder ? ps(Fs, qs.placeholder, bs) : void 0, is = (null !== (Ms = qs.options) && void 0 !== Ms ? Ms : []).map((ss => ({
+        value: ss.value,
+        label: ps(Fs, ss.label, bs)
+      }))), Ds = Math.max(0, ...is.map((ss => function(ss) {
+        let Ms = 0;
+        for (const qs of ss) Ms += vM.test(qs) ? 2 : 1;
+        return Ms
+      }(ss.label)))), ts = as && (0, Is.jsx)("div", {
         className: "LobbyManageRuleStatus",
-        children: (0, qF.jsx)(PF, {
-          status: sF
+        children: (0, Is.jsx)(ks, {
+          status: as
         })
-      }), VF = (0, qF.jsxs)("div", {
+      }), Gs = (0, Is.jsxs)("div", {
         className: "SliderText",
-        children: [kF, void 0 !== YF && (0, qF.jsx)(Ac.d, {
+        children: [ds, void 0 !== Bs && (0, Is.jsx)(gM.c, {
           className: "SettingsTextInputCircleInfo",
-          hoverInfo: YF
+          hoverInfo: Bs
         })]
       });
-      return "toggle" === IF.kind ? (0, qF.jsxs)(qF.Fragment, {
-        children: [(0, qF.jsx)(sc.c, {
-          label: kF,
-          checked: !0 === KF,
-          circleInfoText: YF,
-          disabled: AF,
-          onClick: rF
-        }), SF]
-      }) : "choice" === IF.kind && BF.length <= 3 ? (0, qF.jsxs)(qF.Fragment, {
-        children: [(0, qF.jsx)(sc.g, {
-          label: kF,
-          options: BF,
-          value: String(KF),
-          circleInfoText: YF,
-          onChange: rF
-        }), SF]
-      }) : (0, qF.jsxs)("div", {
+      return "toggle" === qs.kind ? (0, Is.jsxs)(Is.Fragment, {
+        children: [(0, Is.jsx)(bM.b, {
+          label: ds,
+          checked: !0 === Ps,
+          circleInfoText: Bs,
+          disabled: Ys,
+          onClick: zs
+        }), ts]
+      }) : "choice" === qs.kind && is.length <= 3 ? (0, Is.jsxs)(Is.Fragment, {
+        children: [(0, Is.jsx)(bM.c, {
+          label: ds,
+          options: is,
+          value: String(Ps),
+          circleInfoText: Bs,
+          onChange: zs
+        }), ts]
+      }) : (0, Is.jsxs)("div", {
         className: "SettingBox LobbyManageRuleRow",
-        children: [VF, "choice" === IF.kind && (0, qF.jsx)("span", {
+        children: [Gs, "choice" === qs.kind && (0, Is.jsx)("span", {
           className: "LobbyManageRuleChoice",
           style: {
-            "--lobby-choice-chars": JF
+            "--lobby-choice-chars": Ds
           },
-          children: (0, qF.jsx)(eF.e, {
-            options: BF,
-            value: String(KF),
-            disabled: AF,
+          children: (0, Is.jsx)(cs.d, {
+            options: is,
+            value: String(Ps),
+            disabled: Ys,
             revealOnOpen: !0,
-            onChange: FF => {
-              rF(FF.value)
+            onChange: ss => {
+              zs(ss.value)
             }
           })
-        }), ("number" === IF.kind || "text" === IF.kind) && (0, qF.jsx)(dF, {
-          value: null === KF ? "" : String(KF),
-          placeholder: zF,
-          ariaLabel: kF,
-          onSave: FF => {
-            const cF = FF.trim(),
-              KF = Number(cF);
-            return rF("number" === IF.kind && "" !== cF && Number.isFinite(KF) ? KF : cF)
+        }), ("number" === qs.kind || "text" === qs.kind) && (0, Is.jsx)(Ls, {
+          value: null === Ps ? "" : String(Ps),
+          placeholder: Os,
+          ariaLabel: ds,
+          onSave: ss => {
+            const Ms = ss.trim(),
+              Ps = Number(Ms);
+            return zs("number" === qs.kind && "" !== Ms && Number.isFinite(Ps) ? Ps : Ms)
           }
-        }), "action" === IF.kind && (0, qF.jsxs)("div", {
+        }), "action" === qs.kind && (0, Is.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [BF.length > 3 && (0, qF.jsx)(eF.e, {
-            options: BF,
+          children: [is.length > 3 && (0, Is.jsx)(cs.d, {
+            options: is,
             value: {
               value: "",
-              label: null !== zF && void 0 !== zF ? zF : kF
+              label: null !== Os && void 0 !== Os ? Os : ds
             },
-            disabled: AF,
+            disabled: Ys,
             revealOnOpen: !0,
-            onChange: FF => {
-              GF(FF.value)
+            onChange: ss => {
+              Xs(ss.value)
             }
-          }), BF.length > 0 && BF.length <= 3 && BF.map((FF => (0, qF.jsx)(tF.h, {
+          }), is.length > 0 && is.length <= 3 && is.map((ss => (0, Is.jsx)(Zs.d, {
             className: "SmallTextLight",
-            disabled: AF,
+            disabled: Ys,
             onClick: () => {
-              GF(FF.value)
+              Xs(ss.value)
             },
-            children: FF.label
-          }, FF.value))), 0 === BF.length && (0, qF.jsx)(tF.h, {
+            children: ss.label
+          }, ss.value))), 0 === is.length && (0, Is.jsx)(Zs.d, {
             className: "SmallTextLight",
-            disabled: AF,
+            disabled: Ys,
             onClick: () => {
-              GF()
+              Xs()
             },
-            children: null !== zF && void 0 !== zF ? zF : kF
+            children: null !== Os && void 0 !== Os ? Os : ds
           })]
-        }), "names" === IF.kind && (0, qF.jsx)(bc, {
-          names: Array.isArray(KF) ? KF : [],
-          pending: AF,
-          onAction: GF
-        }), SF]
+        }), "names" === qs.kind && (0, Is.jsx)(zM, {
+          names: Array.isArray(Ps) ? Ps : [],
+          pending: Ys,
+          onAction: Xs
+        }), ts]
       })
     }));
 
-    function bc(FF) {
+    function zM(ss) {
       let {
-        names: cF,
-        pending: IF,
-        onAction: sF
-      } = FF;
+        names: Ms,
+        pending: qs,
+        onAction: as
+      } = ss;
       const {
-        t: AF
-      } = (0, QF.F)(), uF = (0, KF.useRef)(null), [iF, bF] = (0, KF.useState)(""), oF = () => {
-        const FF = iF.trim();
-        "" !== FF && (sF(FF, "add"), uF.current && (uF.current.value = ""), bF(""))
+        t: Ys
+      } = (0, os.H)(), bs = (0, Ps.useRef)(null), [gs, vs] = (0, Ps.useState)(""), Fs = () => {
+        const ss = gs.trim();
+        "" !== ss && (as(ss, "add"), bs.current && (bs.current.value = ""), vs(""))
       };
-      return (0, qF.jsxs)("div", {
+      return (0, Is.jsxs)("div", {
         className: "LobbyManageNames",
-        children: [cF.map((FF => (0, qF.jsxs)("div", {
+        children: [Ms.map((ss => (0, Is.jsxs)("div", {
           className: "LobbyManageName",
-          children: [(0, qF.jsx)("span", {
+          children: [(0, Is.jsx)("span", {
             className: "LobbyManageNameText",
-            children: FF
-          }), (0, qF.jsx)(tF.h, {
+            children: ss
+          }), (0, Is.jsx)(Zs.d, {
             className: "LobbyManageIconButton SmallTextLight",
-            ariaLabel: AF("lobbyManage:removeName", {
-              name: FF
+            ariaLabel: Ys("lobbyManage:removeName", {
+              name: ss
             }),
-            disabled: IF,
+            disabled: qs,
             onClick: () => {
-              sF(FF, "remove")
+              as(ss, "remove")
             },
-            children: (0, qF.jsx)(YF.b, {
+            children: (0, Is.jsx)(Bs.c, {
               name: "xmark"
             })
           })]
-        }, FF))), (0, qF.jsxs)("div", {
+        }, ss))), (0, Is.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [(0, qF.jsx)(aF.b, {
-            domRef: uF,
-            placeholderText: AF("lobbyManage:namePlaceholder"),
-            ariaLabel: AF("lobbyManage:namePlaceholder"),
+          children: [(0, Is.jsx)(ns.e, {
+            domRef: bs,
+            placeholderText: Ys("lobbyManage:namePlaceholder"),
+            ariaLabel: Ys("lobbyManage:namePlaceholder"),
             maxLength: 32,
-            onValueChange: FF => {
-              bF(FF)
+            onValueChange: ss => {
+              vs(ss)
             },
-            onEnter: oF
-          }), (0, qF.jsx)(tF.h, {
+            onEnter: Fs
+          }), (0, Is.jsx)(Zs.d, {
             className: "SmallTextLight",
-            disabled: IF || "" === iF.trim(),
-            onClick: oF,
-            children: AF("lobbyManage:addHere")
+            disabled: qs || "" === gs.trim(),
+            onClick: Fs,
+            children: Ys("lobbyManage:addHere")
           })]
         })]
       })
     }
-    const oc = [{
+    const XM = [{
       group: "gameplay",
       title: "lobbyManage:gameplay"
     }, {
@@ -1155,125 +1155,125 @@ export const modules = {
       title: "lobbyManage:world"
     }];
 
-    function rc(FF, cF) {
-      return oc.map((IF => {
+    function dM(ss, Ms) {
+      return XM.map((qs => {
         let {
-          group: KF,
-          title: sF
-        } = IF;
-        const AF = FF.filter((FF => FF.group === KF && void 0 === FF.parent)).map((IF => {
-          const KF = !0 === cF(IF) ? FF.filter((FF => FF.parent === IF.key)) : [];
+          group: Ps,
+          title: as
+        } = qs;
+        const Ys = ss.filter((ss => ss.group === Ps && void 0 === ss.parent)).map((qs => {
+          const Ps = !0 === Ms(qs) ? ss.filter((ss => ss.parent === qs.key)) : [];
           return {
-            rule: IF,
-            children: KF
+            rule: qs,
+            children: Ps
           }
         }));
         return {
-          group: KF,
-          title: sF,
-          items: AF
+          group: Ps,
+          title: as,
+          items: Ys
         }
       }))
     }
 
-    function Gc(FF) {
-      return FF.flatMap((FF => {
+    function oM(ss) {
+      return ss.flatMap((ss => {
         let {
-          items: cF
-        } = FF;
-        return cF.flatMap((FF => {
+          items: Ms
+        } = ss;
+        return Ms.flatMap((ss => {
           let {
-            rule: cF,
-            children: IF
-          } = FF;
-          return [cF, ...IF]
+            rule: Ms,
+            children: qs
+          } = ss;
+          return [Ms, ...qs]
         }))
       }))
     }
 
-    function kc(FF) {
+    function BM(ss) {
       let {
-        manage: cF,
-        rowsShown: IF
-      } = FF;
+        manage: Ms,
+        rowsShown: qs
+      } = ss;
       const {
-        t: AF
-      } = (0, QF.F)(), uF = (0, VF.h)("hiddenPlayerNames"), {
-        rules: iF
-      } = cF.state, bF = rF(), oF = FF => {
-        const cF = bF.get(FF.key);
-        return void 0 === cF ? FF.value : cF
-      }, GF = rc(iF, oF), [kF] = (0, KF.useState)((() => Gc(GF).map((FF => FF.key)))), YF = IF === 1 / 0 ? null : new Set(kF.slice(0, IF)), zF = FF => null === YF || YF.has(FF.key), {
-        hold: JF
-      } = bF, SF = (0, KF.useCallback)(((FF, IF) => {
-        (0, sF.reportAnalyticsClick)({
+        t: Ys
+      } = (0, os.H)(), bs = (0, Gs.h)("hiddenPlayerNames"), {
+        rules: gs
+      } = Ms.state, vs = zs(), Fs = ss => {
+        const Ms = vs.get(ss.key);
+        return void 0 === Ms ? ss.value : Ms
+      }, Xs = dM(gs, Fs), [ds] = (0, Ps.useState)((() => oM(Xs).map((ss => ss.key)))), Bs = qs === 1 / 0 ? null : new Set(ds.slice(0, qs)), Os = ss => null === Bs || Bs.has(ss.key), {
+        hold: Ds
+      } = vs, ts = (0, Ps.useCallback)(((ss, qs) => {
+        (0, as.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: FF.key
+          value: ss.key
         });
-        const KF = cF.send({
+        const Ps = Ms.send({
           type: "setRule",
-          key: FF.key,
-          value: IF
-        }, `rule:${FF.key}`);
-        return JF(FF.key, IF, KF), KF
-      }), [cF, JF]), tF = (0, KF.useCallback)(((FF, IF, KF) => {
-        (0, sF.reportAnalyticsClick)({
+          key: ss.key,
+          value: qs
+        }, `rule:${ss.key}`);
+        return Ds(ss.key, qs, Ps), Ps
+      }), [Ms, Ds]), Zs = (0, Ps.useCallback)(((ss, qs, Ps) => {
+        (0, as.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: FF.key
-        }), cF.send({
+          value: ss.key
+        }), Ms.send({
           type: "ruleAction",
-          key: FF.key,
-          ...void 0 === IF ? {} : {
-            arg: IF
+          key: ss.key,
+          ...void 0 === qs ? {} : {
+            arg: qs
           },
-          ...void 0 === KF ? {} : {
-            op: KF
+          ...void 0 === Ps ? {} : {
+            op: Ps
           }
-        }, `rule:${FF.key}`, void 0 === KF ? AF("lobbyManage:setJustNow") : void 0)
-      }), [cF, AF]), RF = FF => {
-        const IF = `rule:${FF.key}`;
-        return (0, qF.jsx)(ic, {
-          rule: FF,
-          value: oF(FF),
-          status: cF.statusOf(IF),
-          pending: cF.isPending(IF),
-          hiddenNames: uF,
-          wq: SF,
-          onAction: tF
-        }, FF.key)
+        }, `rule:${ss.key}`, void 0 === Ps ? Ys("lobbyManage:setJustNow") : void 0)
+      }), [Ms, Ys]), Us = ss => {
+        const qs = `rule:${ss.key}`;
+        return (0, Is.jsx)(FM, {
+          rule: ss,
+          value: Fs(ss),
+          status: Ms.statusOf(qs),
+          pending: Ms.isPending(qs),
+          hiddenNames: bs,
+          Fk: ts,
+          onAction: Zs
+        }, ss.key)
       };
-      return (0, qF.jsx)("div", {
+      return (0, Is.jsx)("div", {
         className: "LobbyManagePage LobbyManageRules",
-        children: GF.map((FF => {
+        children: Xs.map((ss => {
           let {
-            group: cF,
-            title: IF,
-            items: sF
-          } = FF;
-          const uF = sF.filter((FF => {
+            group: Ms,
+            title: qs,
+            items: as
+          } = ss;
+          const bs = as.filter((ss => {
             let {
-              rule: cF
-            } = FF;
-            return zF(cF)
+              rule: Ms
+            } = ss;
+            return Os(Ms)
           }));
-          return 0 === uF.length ? null : (0, qF.jsxs)(KF.Fragment, {
-            children: [(0, qF.jsx)(BF.c, {
-              label: AF(IF)
-            }), uF.map((FF => {
+          return 0 === bs.length ? null : (0, Is.jsxs)(Ps.Fragment, {
+            children: [(0, Is.jsx)(is.e, {
+              label: Ys(qs)
+            }), bs.map((ss => {
               let {
-                rule: cF,
-                children: IF
-              } = FF;
-              return 0 === IF.length ? RF(cF) : (0, qF.jsxs)("div", {
+                rule: Ms,
+                children: qs
+              } = ss;
+              return 0 === qs.length ? Us(Ms) : (0, Is.jsxs)("div", {
                 className: "SettingBoxGroup",
-                children: [RF(cF), IF.filter(zF).map(RF)]
-              }, cF.key)
+                children: [Us(Ms), qs.filter(Os).map(Us)]
+              }, Ms.key)
             }))]
-          }, cF)
+          }, Ms)
         }))
       })
     }
-    const Qc = {
+    const OM = {
         players: {
           icon: "user-group",
           title: "lobbyManage:players"
@@ -1291,427 +1291,427 @@ export const modules = {
           title: "lobbyManage:leaderboard"
         }
       },
-      Yc = 5,
-      zc = (0, KF.memo)((function(FF) {
+      JM = 5,
+      iM = (0, Ps.memo)((function(ss) {
         let {
-          page: cF,
-          manage: IF,
-          leaderboard: sF,
-          focusRequest: AF,
-          onFocused: uF,
-          ruleRowsShown: iF
-        } = FF;
-        return "leaderboard" === cF ? (0, qF.jsx)(KF.Suspense, {
-          fallback: (0, qF.jsx)("div", {
+          page: Ms,
+          manage: qs,
+          leaderboard: as,
+          focusRequest: Ys,
+          onFocused: bs,
+          ruleRowsShown: gs
+        } = ss;
+        return "leaderboard" === Ms ? (0, Is.jsx)(Ps.Suspense, {
+          fallback: (0, Is.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, qF.jsx)(zF.b, {})
+            children: (0, Is.jsx)(Os.c, {})
           }),
-          children: sF
-        }) : "joining" === cF ? (0, qF.jsx)(Fc, {
-          manage: IF
-        }) : "rules" === cF ? (0, qF.jsx)(kc, {
-          manage: IF,
-          rowsShown: iF
-        }) : (0, qF.jsx)(HF, {
-          manage: IF,
-          focusRequest: AF,
-          onFocused: uF
+          children: as
+        }) : "joining" === Ms ? (0, Is.jsx)(qM, {
+          manage: qs
+        }) : "rules" === Ms ? (0, Is.jsx)(BM, {
+          manage: qs,
+          rowsShown: gs
+        }) : (0, Is.jsx)(fs, {
+          manage: qs,
+          focusRequest: Ys,
+          onFocused: bs
         })
       }));
 
-    function Bc(FF) {
+    function DM(ss) {
       let {
-        page: cF
-      } = FF;
+        page: Ms
+      } = ss;
       const {
-        t: IF
-      } = (0, QF.F)(), KF = Qc[cF];
-      return (0, qF.jsxs)(qF.Fragment, {
-        children: [(0, qF.jsx)(YF.b, {
-          name: KF.icon
-        }), " ", (0, qF.jsx)("span", {
+        t: qs
+      } = (0, os.H)(), Ps = OM[Ms];
+      return (0, Is.jsxs)(Is.Fragment, {
+        children: [(0, Is.jsx)(Bs.c, {
+          name: Ps.icon
+        }), " ", (0, Is.jsx)("span", {
           className: "LobbyManagePageTitle",
-          children: IF(KF.title)
+          children: qs(Ps.title)
         })]
       })
     }
 
-    function Jc(FF) {
-      var cF;
+    function tM(ss) {
+      var Ms;
       const {
-        t: IF
-      } = (0, QF.F)(), {
-        pages: AF,
-        landing: uF
-      } = FF, bF = (0, KF.useRef)(null), oF = (0, KF.useRef)(null), rF = (0, KF.useRef)(null), GF = (0, KF.useRef)(new Map), [YF, zF] = (0, KF.useState)(null), VF = (0, KF.useRef)(YF), tF = (0, KF.useRef)(0), [RF, pF] = (0, KF.useState)(AF[0]), fF = null !== YF && void 0 !== YF ? YF : AF.includes(RF) ? RF : AF[0], [MF] = (0, KF.useState)(null !== (cF = null === uF || void 0 === uF ? void 0 : uF.page) && void 0 !== cF ? cF : null), eF = null !== MF && AF.includes(MF) ? [MF, ...AF.filter((FF => FF !== MF))] : AF, [DF] = (0, KF.useState)((() => {
-        const cF = Gc(rc(FF.manage.state.rules, (FF => FF.value)));
-        return Math.max(1, Math.ceil(cF.length / Yc))
-      })), LF = eF.flatMap((FF => "rules" === FF ? Array(DF).fill(FF) : [FF])), CF = function(FF, cF) {
-        const [IF, sF] = (0, KF.useState)(FF), AF = IF >= cF;
-        return AF && IF !== 1 / 0 && sF(1 / 0), (0, KF.useLayoutEffect)((() => {
-          if (AF) return;
-          let FF = !0;
-          return (0, SF.g)().then((() => {
-            FF && sF((FF => FF + 1))
+        t: qs
+      } = (0, os.H)(), {
+        pages: Ys,
+        landing: bs
+      } = ss, vs = (0, Ps.useRef)(null), Fs = (0, Ps.useRef)(null), zs = (0, Ps.useRef)(null), Xs = (0, Ps.useRef)(new Map), [Bs, Os] = (0, Ps.useState)(null), Gs = (0, Ps.useRef)(Bs), Zs = (0, Ps.useRef)(0), [Us, Qs] = (0, Ps.useState)(Ys[0]), Ws = null !== Bs && void 0 !== Bs ? Bs : Ys.includes(Us) ? Us : Ys[0], [Es] = (0, Ps.useState)(null !== (Ms = null === bs || void 0 === bs ? void 0 : bs.page) && void 0 !== Ms ? Ms : null), cs = null !== Es && Ys.includes(Es) ? [Es, ...Ys.filter((ss => ss !== Es))] : Ys, [Ss] = (0, Ps.useState)((() => {
+        const Ms = oM(dM(ss.manage.state.rules, (ss => ss.value)));
+        return Math.max(1, Math.ceil(Ms.length / JM))
+      })), ps = cs.flatMap((ss => "rules" === ss ? Array(Ss).fill(ss) : [ss])), Hs = function(ss, Ms) {
+        const [qs, as] = (0, Ps.useState)(ss), Ys = qs >= Ms;
+        return Ys && qs !== 1 / 0 && as(1 / 0), (0, Ps.useLayoutEffect)((() => {
+          if (Ys) return;
+          let ss = !0;
+          return (0, ts.f)().then((() => {
+            ss && as((ss => ss + 1))
           })), () => {
-            FF = !1
+            ss = !1
           }
-        }), [IF, AF]), AF ? 1 / 0 : IF
-      }(1, LF.length), xF = LF.slice(0, CF), aF = new Set(xF), PF = CF < LF.length, TF = PF ? xF.filter((FF => "rules" === FF)).length * Yc : 1 / 0, dF = (0, KF.useRef)(FF.focusRequest);
-      dF.current = FF.focusRequest;
-      const XF = FF => {
-          VF.current = FF, zF(FF)
+        }), [qs, Ys]), Ys ? 1 / 0 : qs
+      }(1, ps.length), Ks = ps.slice(0, Hs), ns = new Set(Ks), ks = Hs < ps.length, xs = ks ? Ks.filter((ss => "rules" === ss)).length * JM : 1 / 0, Ls = (0, Ps.useRef)(ss.focusRequest);
+      Ls.current = ss.focusRequest;
+      const Ts = ss => {
+          Gs.current = ss, Os(ss)
         },
-        yF = () => {
-          var FF, cF;
-          bF.current.style.scrollPaddingTop = `${null!==(FF=null===(cF=rF.current)||void 0===cF?void 0:cF.offsetHeight)&&void 0!==FF?FF:0}px`
+        ls = () => {
+          var ss, Ms;
+          vs.current.style.scrollPaddingTop = `${null!==(ss=null===(Ms=zs.current)||void 0===Ms?void 0:Ms.offsetHeight)&&void 0!==ss?ss:0}px`
         },
-        lF = FF => {
-          const cF = bF.current,
-            IF = GF.current.get(FF);
-          if (void 0 === IF) return;
-          const KF = document.activeElement,
-            sF = dF.current,
-            AF = null === sF ? null : IF.querySelector(`[data-lobby-manage-row="${CSS.escape(sF.name)}"]`);
-          yF(), KF instanceof HTMLElement && null !== AF && void 0 !== AF && AF.contains(KF) ? KF.scrollIntoView({
+        As = ss => {
+          const Ms = vs.current,
+            qs = Xs.current.get(ss);
+          if (void 0 === qs) return;
+          const Ps = document.activeElement,
+            as = Ls.current,
+            Ys = null === as ? null : qs.querySelector(`[data-lobby-manage-row="${CSS.escape(as.name)}"]`);
+          ls(), Ps instanceof HTMLElement && null !== Ys && void 0 !== Ys && Ys.contains(Ps) ? Ps.scrollIntoView({
             block: "center"
-          }) : null === IF.previousElementSibling ? cF.scrollTop = 0 : IF.scrollIntoView({
+          }) : null === qs.previousElementSibling ? Ms.scrollTop = 0 : qs.scrollIntoView({
             block: "start"
-          }), tF.current = cF.scrollTop
+          }), Zs.current = Ms.scrollTop
         },
-        HF = FF => {
-          (0, sF.reportAnalyticsClick)({
+        fs = ss => {
+          (0, as.reportAnalyticsClick)({
             id: "lobby_manage.page",
-            value: FF
-          }), XF(FF), lF(FF)
+            value: ss
+          }), Ts(ss), As(ss)
         },
-        OF = () => {
-          var FF, cF;
-          const IF = bF.current,
-            KF = IF.getBoundingClientRect().top + (null !== (FF = null === (cF = rF.current) || void 0 === cF ? void 0 : cF.offsetHeight) && void 0 !== FF ? FF : 0),
-            sF = AF.map((FF => {
-              var cF, IF;
-              return (null !== (cF = null === (IF = GF.current.get(FF)) || void 0 === IF ? void 0 : IF.getBoundingClientRect().top) && void 0 !== cF ? cF : 1 / 0) - KF
+        Rs = () => {
+          var ss, Ms;
+          const qs = vs.current,
+            Ps = qs.getBoundingClientRect().top + (null !== (ss = null === (Ms = zs.current) || void 0 === Ms ? void 0 : Ms.offsetHeight) && void 0 !== ss ? ss : 0),
+            as = Ys.map((ss => {
+              var Ms, qs;
+              return (null !== (Ms = null === (qs = Xs.current.get(ss)) || void 0 === qs ? void 0 : qs.getBoundingClientRect().top) && void 0 !== Ms ? Ms : 1 / 0) - Ps
             })),
-            uF = !PF && IF.scrollTop + IF.clientHeight >= IF.scrollHeight - 1;
-          pF(AF[(0, iF.i)(sF, uF)])
+            bs = !ks && qs.scrollTop + qs.clientHeight >= qs.scrollHeight - 1;
+          Qs(Ys[(0, gs.i)(as, bs)])
         },
-        UF = () => {
-          null !== VF.current && (XF(null), OF())
+        ys = () => {
+          null !== Gs.current && (Ts(null), Rs())
         };
-      (0, KF.useLayoutEffect)((() => {
-        null !== uF && AF.includes(uF.page) && HF(uF.page)
-      }), [null === uF || void 0 === uF ? void 0 : uF.seq]), (0, KF.useLayoutEffect)((() => {
-        null === VF.current || AF.includes(VF.current) || UF()
+      (0, Ps.useLayoutEffect)((() => {
+        null !== bs && Ys.includes(bs.page) && fs(bs.page)
+      }), [null === bs || void 0 === bs ? void 0 : bs.seq]), (0, Ps.useLayoutEffect)((() => {
+        null === Gs.current || Ys.includes(Gs.current) || ys()
       }));
       const {
-        onFocused: hF
-      } = FF, mF = (0, KF.useCallback)((FF => {
-        null !== VF.current && lF(VF.current), hF(FF)
-      }), [hF]);
-      (0, KF.useLayoutEffect)((() => {
-        const FF = VF.current;
-        null !== FF && (!PF || AF.indexOf(LF[CF - 1]) < AF.indexOf(FF)) && lF(FF)
-      }), [CF]), (0, KF.useEffect)((() => {
-        const FF = new ResizeObserver((() => {
-          null !== VF.current ? lF(VF.current) : yF()
+        onFocused: Cs
+      } = ss, es = (0, Ps.useCallback)((ss => {
+        null !== Gs.current && As(Gs.current), Cs(ss)
+      }), [Cs]);
+      (0, Ps.useLayoutEffect)((() => {
+        const ss = Gs.current;
+        null !== ss && (!ks || Ys.indexOf(ps[Hs - 1]) < Ys.indexOf(ss)) && As(ss)
+      }), [Hs]), (0, Ps.useEffect)((() => {
+        const ss = new ResizeObserver((() => {
+          null !== Gs.current ? As(Gs.current) : ls()
         }));
-        return FF.observe(bF.current), FF.observe(oF.current), () => {
-          FF.disconnect()
+        return ss.observe(vs.current), ss.observe(Fs.current), () => {
+          ss.disconnect()
         }
-      }), []), (0, KF.useLayoutEffect)((() => {
-        const FF = rF.current,
-          cF = null === FF || void 0 === FF ? void 0 : FF.querySelector(".SegmentedToggleOptionSelected");
-        cF && (FF.scrollLeft = Math.min(cF.offsetLeft, Math.max(FF.scrollLeft, cF.offsetLeft + cF.offsetWidth - FF.clientWidth)))
-      }), [fF]);
-      return (0, qF.jsxs)("div", {
-        ref: bF,
+      }), []), (0, Ps.useLayoutEffect)((() => {
+        const ss = zs.current,
+          Ms = null === ss || void 0 === ss ? void 0 : ss.querySelector(".SegmentedToggleOptionSelected");
+        Ms && (ss.scrollLeft = Math.min(Ms.offsetLeft, Math.max(ss.scrollLeft, Ms.offsetLeft + Ms.offsetWidth - ss.clientWidth)))
+      }), [Ws]);
+      return (0, Is.jsxs)("div", {
+        ref: vs,
         className: "MenuBody LobbyManageBody",
         onScroll: () => {
-          null === VF.current ? OF() : Math.abs(bF.current.scrollTop - tF.current) > 1 && UF()
+          null === Gs.current ? Rs() : Math.abs(vs.current.scrollTop - Zs.current) > 1 && ys()
         },
-        onClick: FF => {
-          var cF;
-          null !== (cF = rF.current) && void 0 !== cF && cF.contains(FF.target) || UF()
+        onClick: ss => {
+          var Ms;
+          null !== (Ms = zs.current) && void 0 !== Ms && Ms.contains(ss.target) || ys()
         },
-        onFocus: FF => {
-          var cF;
-          const IF = null === VF.current ? null : GF.current.get(VF.current);
-          !IF || IF.contains(FF.target) || null !== (cF = rF.current) && void 0 !== cF && cF.contains(FF.target) || UF()
+        onFocus: ss => {
+          var Ms;
+          const qs = null === Gs.current ? null : Xs.current.get(Gs.current);
+          !qs || qs.contains(ss.target) || null !== (Ms = zs.current) && void 0 !== Ms && Ms.contains(ss.target) || ys()
         },
-        children: [AF.length > 1 && (0, qF.jsx)("div", {
-          ref: rF,
+        children: [Ys.length > 1 && (0, Is.jsx)("div", {
+          ref: zs,
           className: "LobbyManageChips",
-          children: (0, qF.jsx)(JF.e, {
-            options: AF.map((FF => ({
-              value: FF,
-              label: (0, qF.jsx)(Bc, {
-                page: FF
+          children: (0, Is.jsx)(Ds.c, {
+            options: Ys.map((ss => ({
+              value: ss,
+              label: (0, Is.jsx)(DM, {
+                page: ss
               }),
-              ariaLabel: IF(Qc[FF].title)
+              ariaLabel: qs(OM[ss].title)
             }))),
-            value: fF,
+            value: Ws,
             padTabs: "2",
-            ariaLabel: IF("lobbyManageEntry:manageLobby"),
+            ariaLabel: qs("lobbyManageEntry:manageLobby"),
             reselectable: !0,
-            onChange: HF
+            onChange: fs
           })
-        }), (0, qF.jsx)("div", {
-          ref: oF,
-          className: kF()("LobbyManageInner", {
-            Staging: PF
+        }), (0, Is.jsx)("div", {
+          ref: Fs,
+          className: ds()("LobbyManageInner", {
+            Staging: ks
           }),
-          children: AF.filter((FF => aF.has(FF))).map((cF => {
-            const IF = cF === YF;
-            return (0, qF.jsxs)("section", {
-              ref: FF => {
-                FF ? GF.current.set(cF, FF) : GF.current.delete(cF)
+          children: Ys.filter((ss => ns.has(ss))).map((Ms => {
+            const qs = Ms === Bs;
+            return (0, Is.jsxs)("section", {
+              ref: ss => {
+                ss ? Xs.current.set(Ms, ss) : Xs.current.delete(Ms)
               },
               className: "LobbyManageSection",
-              "data-pad-initial-area": IF || void 0,
-              children: [AF.length > 1 && (0, qF.jsx)("div", {
+              "data-pad-initial-area": qs || void 0,
+              children: [Ys.length > 1 && (0, Is.jsx)("div", {
                 className: "LobbyManageSectionHeading",
-                "data-pad-focusable": IF || void 0,
-                "data-pad-unavailable": IF || void 0,
-                children: (0, qF.jsx)(BF.c, {
-                  label: (0, qF.jsx)(Bc, {
-                    page: cF
+                "data-pad-focusable": qs || void 0,
+                "data-pad-unavailable": qs || void 0,
+                children: (0, Is.jsx)(is.e, {
+                  label: (0, Is.jsx)(DM, {
+                    page: Ms
                   })
                 })
-              }), (0, qF.jsx)(zc, {
-                page: cF,
-                manage: FF.manage,
-                leaderboard: FF.leaderboard,
-                focusRequest: FF.focusRequest,
-                onFocused: mF,
-                ruleRowsShown: "rules" === cF ? TF : 1 / 0
+              }), (0, Is.jsx)(iM, {
+                page: Ms,
+                manage: ss.manage,
+                leaderboard: ss.leaderboard,
+                focusRequest: ss.focusRequest,
+                onFocused: es,
+                ruleRowsShown: "rules" === Ms ? xs : 1 / 0
               })]
-            }, cF)
+            }, Ms)
           }))
         })]
       })
     }
 
-    function Sc(FF) {
-      return void 0 === (null === FF || void 0 === FF ? void 0 : FF.page) ? null : {
-        page: FF.page,
-        seq: FF.seq
+    function GM(ss) {
+      return void 0 === (null === ss || void 0 === ss ? void 0 : ss.page) ? null : {
+        page: ss.page,
+        seq: ss.seq
       }
     }
 
-    function Vc(FF) {
+    function ZM(ss) {
       let {
-        leaderboard: cF
-      } = FF;
-      const IF = function() {
-          const FF = (0, bF.e)("lobbyManage"),
-            [cF, IF] = (0, KF.useReducer)((FF => FF + 1), 0),
-            [sF] = (0, KF.useState)((() => new oF.e(IF)));
-          return (0, KF.useEffect)((() => {
-            const FF = sF.nextDeadline();
-            if (null === FF) return;
-            const cF = setTimeout((() => {
-              sF.expire(Date.now()), IF()
-            }), Math.max(0, FF - Date.now()));
+        leaderboard: Ms
+      } = ss;
+      const qs = function() {
+          const ss = (0, vs.i)("lobbyManage"),
+            [Ms, qs] = (0, Ps.useReducer)((ss => ss + 1), 0),
+            [as] = (0, Ps.useState)((() => new Fs.d(qs)));
+          return (0, Ps.useEffect)((() => {
+            const ss = as.nextDeadline();
+            if (null === ss) return;
+            const Ms = setTimeout((() => {
+              as.expire(Date.now()), qs()
+            }), Math.max(0, ss - Date.now()));
             return () => {
-              clearTimeout(cF)
+              clearTimeout(Ms)
             }
-          })), (0, KF.useMemo)((() => null === FF ? null : {
-            state: FF,
-            send: (FF, cF, KF) => {
-              const AF = sF.send(FF, cF, null !== KF && void 0 !== KF ? KF : null);
-              return IF(), AF
+          })), (0, Ps.useMemo)((() => null === ss ? null : {
+            state: ss,
+            send: (ss, Ms, Ps) => {
+              const Ys = as.send(ss, Ms, null !== Ps && void 0 !== Ps ? Ps : null);
+              return qs(), Ys
             },
-            statusOf: FF => sF.statusOf(FF, Date.now()),
-            showStatus: (FF, cF) => {
-              sF.show(FF, cF)
+            statusOf: ss => as.statusOf(ss, Date.now()),
+            showStatus: (ss, Ms) => {
+              as.show(ss, Ms)
             },
-            isPending: FF => sF.isPending(FF)
-          }), [FF, cF, sF])
+            isPending: ss => as.isPending(ss)
+          }), [ss, Ms, as])
         }(),
-        rF = (0, iF.k)((0, AF.b)()),
-        GF = (0, uF.k)(),
-        [kF, QF] = (0, KF.useState)((() => Sc(GF))),
-        [YF, zF] = (0, KF.useState)(null);
-      return (0, KF.useEffect)((() => {
-        null === GF && (0, sF.reportAnalyticsClick)({
+        zs = (0, gs.m)((0, Ys.b)()),
+        Xs = (0, bs.f)(),
+        [ds, os] = (0, Ps.useState)((() => GM(Xs))),
+        [Bs, Os] = (0, Ps.useState)(null);
+      return (0, Ps.useEffect)((() => {
+        null === Xs && (0, as.reportAnalyticsClick)({
           id: "lobby_manage.open",
           value: "menu_tab"
         })
-      }), []), (0, KF.useEffect)((() => {
-        null !== GF && (QF((FF => (null === FF || void 0 === FF ? void 0 : FF.seq) === GF.seq ? FF : Sc(GF))), void 0 !== GF.focusName && "players" === GF.page ? zF({
-          name: GF.focusName,
-          seq: GF.seq
-        }) : (0, uF.h)(GF.seq))
-      }), [null === GF || void 0 === GF ? void 0 : GF.seq]), null === IF ? null : (0, qF.jsx)("div", {
+      }), []), (0, Ps.useEffect)((() => {
+        null !== Xs && (os((ss => (null === ss || void 0 === ss ? void 0 : ss.seq) === Xs.seq ? ss : GM(Xs))), void 0 !== Xs.focusName && "players" === Xs.page ? Os({
+          name: Xs.focusName,
+          seq: Xs.seq
+        }) : (0, bs.e)(Xs.seq))
+      }), [null === Xs || void 0 === Xs ? void 0 : Xs.seq]), null === qs ? null : (0, Is.jsx)("div", {
         className: "LobbyManage Menu",
-        children: (0, qF.jsx)(Jc, {
-          pages: (0, iF.g)(IF.state, rF),
-          manage: IF,
-          leaderboard: cF,
-          focusRequest: YF,
-          onFocused: uF.h,
-          landing: kF
+        children: (0, Is.jsx)(tM, {
+          pages: (0, gs.e)(qs.state, zs),
+          manage: qs,
+          leaderboard: Ms,
+          focusRequest: Bs,
+          onFocused: bs.e,
+          landing: ds
         })
       })
     }
   },
-  39587: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => rF,
-      g: () => bF
+  39534: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => zs,
+      g: () => vs
     });
-    var KF = IF(1745),
-      sF = IF(2331),
-      AF = IF(2300);
-    const uF = 1e4;
-    let iF = 0;
+    var Ps = qs(1814),
+      as = qs(2402),
+      Ys = qs(2375);
+    const bs = 1e4;
+    let gs = 0;
 
-    function bF(FF) {
-      const cF = ++iF;
-      return new Promise((IF => {
-        const iF = cF => {
-            bF(), clearTimeout(oF), !1 === (null === cF || void 0 === cF ? void 0 : cF.ok) && (0, KF.reportAnalyticsClick)({
+    function vs(ss) {
+      const Ms = ++gs;
+      return new Promise((qs => {
+        const gs = Ms => {
+            vs(), clearTimeout(Fs), !1 === (null === Ms || void 0 === Ms ? void 0 : Ms.ok) && (0, Ps.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: FF.type
-            }), IF(cF)
+              value: ss.type
+            }), qs(Ms)
           },
-          bF = sF.b.subscribe("lobbyManage", (FF => {
-            const IF = function(FF, cF) {
-              var IF;
-              return null !== (IF = null === FF || void 0 === FF ? void 0 : FF.results.find((FF => FF.requestId === cF))) && void 0 !== IF ? IF : null
-            }(FF, cF);
-            null !== IF && iF(IF)
+          vs = as.d.subscribe("lobbyManage", (ss => {
+            const qs = function(ss, Ms) {
+              var qs;
+              return null !== (qs = null === ss || void 0 === ss ? void 0 : ss.results.find((ss => ss.requestId === Ms))) && void 0 !== qs ? qs : null
+            }(ss, Ms);
+            null !== qs && gs(qs)
           })),
-          oF = setTimeout((() => {
-            iF(null)
-          }), uF);
-        AF.gameBridge.send("lobbyManage", {
-          ...FF,
-          requestId: cF
+          Fs = setTimeout((() => {
+            gs(null)
+          }), bs);
+        Ys.gameBridge.send("lobbyManage", {
+          ...ss,
+          requestId: Ms
         })
       }))
     }
-    const oF = [{
+    const Fs = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class rF {
-      constructor(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bF;
-        this.onChange = FF, this.sendAction = cF, this.pending = new Map, this.statuses = new Map
+    class zs {
+      constructor(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vs;
+        this.onChange = ss, this.sendAction = Ms, this.pending = new Map, this.statuses = new Map
       }
-      send(FF, cF, IF) {
-        var KF;
-        return this.statuses.delete(cF), this.pending.set(cF, (null !== (KF = this.pending.get(cF)) && void 0 !== KF ? KF : 0) + 1), this.sendAction(FF).then((FF => {
-          var KF;
-          const sF = null !== FF && void 0 !== FF ? FF : {
+      send(ss, Ms, qs) {
+        var Ps;
+        return this.statuses.delete(Ms), this.pending.set(Ms, (null !== (Ps = this.pending.get(Ms)) && void 0 !== Ps ? Ps : 0) + 1), this.sendAction(ss).then((ss => {
+          var Ps;
+          const as = null !== ss && void 0 !== ss ? ss : {
               requestId: -1,
               ok: !1,
-              message: oF
+              message: Fs
             },
-            AF = (null !== (KF = this.pending.get(cF)) && void 0 !== KF ? KF : 1) - 1;
-          AF > 0 ? this.pending.set(cF, AF) : this.pending.delete(cF);
-          const uF = !sF.ok || sF.message.length > 0 ? sF.message : null === IF ? null : [IF];
-          return null !== uF && this.statuses.set(cF, {
-            ok: sF.ok,
-            text: uF,
+            Ys = (null !== (Ps = this.pending.get(Ms)) && void 0 !== Ps ? Ps : 1) - 1;
+          Ys > 0 ? this.pending.set(Ms, Ys) : this.pending.delete(Ms);
+          const bs = !as.ok || as.message.length > 0 ? as.message : null === qs ? null : [qs];
+          return null !== bs && this.statuses.set(Ms, {
+            ok: as.ok,
+            text: bs,
             until: Date.now() + 4e3
-          }), this.onChange(), sF
+          }), this.onChange(), as
         }))
       }
-      show(FF, cF) {
-        this.statuses.set(FF, {
-          ...cF,
+      show(ss, Ms) {
+        this.statuses.set(ss, {
+          ...Ms,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(FF) {
-        for (const [cF, IF] of this.statuses) IF.until <= FF && this.statuses.delete(cF)
+      expire(ss) {
+        for (const [Ms, qs] of this.statuses) qs.until <= ss && this.statuses.delete(Ms)
       }
       nextDeadline() {
-        let FF = null;
-        for (const IF of this.statuses.values()) {
-          var cF;
-          FF = Math.min(null !== (cF = FF) && void 0 !== cF ? cF : 1 / 0, IF.until)
+        let ss = null;
+        for (const qs of this.statuses.values()) {
+          var Ms;
+          ss = Math.min(null !== (Ms = ss) && void 0 !== Ms ? Ms : 1 / 0, qs.until)
         }
-        return FF
+        return ss
       }
-      statusOf(FF, cF) {
-        const IF = this.statuses.get(FF);
-        return !IF || IF.until <= cF ? null : {
-          ok: IF.ok,
-          text: IF.text
+      statusOf(ss, Ms) {
+        const qs = this.statuses.get(ss);
+        return !qs || qs.until <= Ms ? null : {
+          ok: qs.ok,
+          text: qs.text
         }
       }
-      isPending(FF) {
-        return this.pending.has(FF)
+      isPending(ss) {
+        return this.pending.has(ss)
       }
     }
   },
-  39594: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF,
-      h: () => GF,
-      j: () => rF,
-      k: () => oF,
-      o: () => uF,
-      p: () => KF,
-      s: () => AF
+  39537: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => gs,
+      d: () => Xs,
+      h: () => zs,
+      i: () => Fs,
+      m: () => bs,
+      p: () => Ps,
+      r: () => Ys
     });
-    const KF = 2;
+    const Ps = 2;
 
-    function sF(FF, cF, IF) {
-      const KF = FF.filter((FF => FF.name !== cF)),
-        sF = KF.filter((FF => "none" === FF.role)).sort(((FF, cF) => cF.at - FF.at)),
-        AF = KF.filter((FF => "none" !== FF.role)).sort(((FF, cF) => IF.indexOf(FF.role) - IF.indexOf(cF.role) || cF.at - FF.at));
-      return [...FF.some((FF => FF.name === cF)) && null !== cF ? [cF] : [], ...[...sF, ...AF].map((FF => FF.name))]
+    function as(ss, Ms, qs) {
+      const Ps = ss.filter((ss => ss.name !== Ms)),
+        as = Ps.filter((ss => "none" === ss.role)).sort(((ss, Ms) => Ms.at - ss.at)),
+        Ys = Ps.filter((ss => "none" !== ss.role)).sort(((ss, Ms) => qs.indexOf(ss.role) - qs.indexOf(Ms.role) || Ms.at - ss.at));
+      return [...ss.some((ss => ss.name === Ms)) && null !== Ms ? [Ms] : [], ...[...as, ...Ys].map((ss => ss.name))]
     }
 
-    function AF(FF, cF) {
-      const IF = FF.banned.map((FF => FF.name)),
-        KF = new Set(IF);
+    function Ys(ss, Ms) {
+      const qs = ss.banned.map((ss => ss.name)),
+        Ps = new Set(qs);
       return {
-        here: sF(FF.here, cF, FF.roles.map((FF => FF.role))),
-        away: FF.away.filter((FF => !KF.has(FF.name))).map((FF => FF.name)),
-        banned: IF
+        here: as(ss.here, Ms, ss.roles.map((ss => ss.role))),
+        away: ss.away.filter((ss => !Ps.has(ss.name))).map((ss => ss.name)),
+        banned: qs
       }
     }
 
-    function uF(FF, cF, IF) {
-      const KF = new Set([...FF.here, ...FF.away, ...FF.banned]),
-        sF = AF(cF, IF),
-        uF = cF => {
-          const IF = sF[cF].filter((FF => !KF.has(FF)));
-          for (const FF of IF) KF.add(FF);
-          return [...FF[cF], ...IF]
+    function bs(ss, Ms, qs) {
+      const Ps = new Set([...ss.here, ...ss.away, ...ss.banned]),
+        as = Ys(Ms, qs),
+        bs = Ms => {
+          const qs = as[Ms].filter((ss => !Ps.has(ss)));
+          for (const ss of qs) Ps.add(ss);
+          return [...ss[Ms], ...qs]
         };
       return {
-        here: uF("here"),
-        away: uF("away"),
-        banned: uF("banned")
+        here: bs("here"),
+        away: bs("away"),
+        banned: bs("banned")
       }
     }
 
-    function iF(FF, cF) {
-      const IF = FF.here.find((FF => FF.name === cF));
-      if (IF) return {
+    function gs(ss, Ms) {
+      const qs = ss.here.find((ss => ss.name === Ms));
+      if (qs) return {
         section: "here",
-        player: IF
+        player: qs
       };
-      const KF = FF.banned.find((FF => FF.name === cF));
-      if (KF) return {
+      const Ps = ss.banned.find((ss => ss.name === Ms));
+      if (Ps) return {
         section: "banned",
-        bannedAt: KF.at
+        bannedAt: Ps.at
       };
-      const sF = FF.away.find((FF => FF.name === cF));
-      return sF ? {
+      const as = ss.away.find((ss => ss.name === Ms));
+      return as ? {
         section: "away",
-        player: sF
+        player: as
       } : {
         section: "gone"
       }
     }
-    const bF = {
+    const vs = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -1720,221 +1720,221 @@ export const modules = {
       unban: !1
     };
 
-    function oF(FF) {
-      const cF = FF.can.roles.filter((cF => "none" !== cF || "none" !== FF.role));
-      return cF.some((cF => cF !== FF.role)) ? cF : []
+    function Fs(ss) {
+      const Ms = ss.can.roles.filter((Ms => "none" !== Ms || "none" !== ss.role));
+      return Ms.some((Ms => Ms !== ss.role)) ? Ms : []
     }
 
-    function rF(FF, cF) {
-      if ("banned" === FF.section) return {
-        ...bF,
+    function zs(ss, Ms) {
+      if ("banned" === ss.section) return {
+        ...vs,
         unban: !0
       };
-      if ("gone" === FF.section) return bF;
+      if ("gone" === ss.section) return vs;
       const {
-        player: IF
-      } = FF, KF = "here" === FF.section, sF = oF(IF), AF = KF && cF && null !== IF.gamemode && IF.can.gamemode;
+        player: qs
+      } = ss, Ps = "here" === ss.section, as = Fs(qs), Ys = Ps && Ms && null !== qs.gamemode && qs.can.gamemode;
       return {
-        gamemode: AF,
-        roles: sF,
-        fixedRole: 0 !== sF.length || "none" === IF.role && !AF ? null : IF.role,
-        kick: KF && IF.can.kick,
-        ban: IF.can.ban,
+        gamemode: Ys,
+        roles: as,
+        fixedRole: 0 !== as.length || "none" === qs.role && !Ys ? null : qs.role,
+        kick: Ps && qs.can.kick,
+        ban: qs.can.ban,
         unban: !1
       }
     }
 
-    function GF(FF, cF) {
-      return FF.here.filter((FF => FF.name !== cF && "none" === FF.role && FF.can.kick)).length
+    function Xs(ss, Ms) {
+      return ss.here.filter((ss => ss.name !== Ms && "none" === ss.role && ss.can.kick)).length
     }
   },
-  39782: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => GF
+  39734: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => Xs
     });
-    var KF = IF(83),
-      sF = IF(1294),
-      AF = IF.n(sF),
-      uF = IF(1955),
-      iF = IF(1714),
-      bF = IF(1722),
-      oF = IF(1625),
-      rF = IF(1490);
+    var Ps = qs(60),
+      as = qs(1345),
+      Ys = qs.n(as),
+      bs = qs(2052),
+      gs = qs(1785),
+      vs = qs(1796),
+      Fs = qs(1713),
+      zs = qs(1552);
 
-    function GF(FF) {
+    function Xs(ss) {
       let {
-        label: cF,
-        icon: IF,
-        placeholder: sF,
-        onSubmit: GF
-      } = FF;
-      const kF = (0, KF.useRef)(null),
-        [QF, YF] = (0, KF.useState)(""),
-        [zF, BF] = (0, KF.useState)("Enter"),
-        [JF, SF] = (0, KF.useState)(null);
-      (0, KF.useEffect)((() => {
-        if ("Success" !== zF && "Error" !== zF) return;
-        const FF = setTimeout((() => {
-          "Success" === zF && kF.current && (kF.current.value = "", YF("")), BF("Enter")
-        }), "Success" === zF ? 1e3 : 4e3);
+        label: Ms,
+        icon: qs,
+        placeholder: as,
+        onSubmit: Xs
+      } = ss;
+      const ds = (0, Ps.useRef)(null),
+        [os, Bs] = (0, Ps.useState)(""),
+        [Os, is] = (0, Ps.useState)("Enter"),
+        [Ds, ts] = (0, Ps.useState)(null);
+      (0, Ps.useEffect)((() => {
+        if ("Success" !== Os && "Error" !== Os) return;
+        const ss = setTimeout((() => {
+          "Success" === Os && ds.current && (ds.current.value = "", Bs("")), is("Enter")
+        }), "Success" === Os ? 1e3 : 4e3);
         return () => {
-          clearTimeout(FF)
+          clearTimeout(ss)
         }
-      }), [zF]);
-      const VF = () => {
-        const FF = QF.trim();
-        "" !== FF && "Enter" === zF && (BF("Loading"), GF(FF).then((FF => {
-          kF.current && ("error" in FF ? null === FF.error ? BF("Enter") : (SF(FF.error), BF("Error")) : BF("Success"))
+      }), [Os]);
+      const Gs = () => {
+        const ss = os.trim();
+        "" !== ss && "Enter" === Os && (is("Loading"), Xs(ss).then((ss => {
+          ds.current && ("error" in ss ? null === ss.error ? is("Enter") : (ts(ss.error), is("Error")) : is("Success"))
         })))
       };
-      return (0, rF.jsxs)("div", {
+      return (0, zs.jsxs)("div", {
         className: "PlayerNameField",
-        onKeyDown: FF => {
-          FF.target === kF.current && "Escape" !== FF.key && FF.stopPropagation()
+        onKeyDown: ss => {
+          ss.target === ds.current && "Escape" !== ss.key && ss.stopPropagation()
         },
-        children: [(0, rF.jsxs)("div", {
-          className: AF()("AddFriendBodyOverlay", `AddFriendBodyOverlay${zF}`),
-          children: ["Loading" === zF && (0, rF.jsx)(bF.b, {}), "Success" === zF && (0, rF.jsx)(oF.b, {
+        children: [(0, zs.jsxs)("div", {
+          className: Ys()("AddFriendBodyOverlay", `AddFriendBodyOverlay${Os}`),
+          children: ["Loading" === Os && (0, zs.jsx)(vs.c, {}), "Success" === Os && (0, zs.jsx)(Fs.c, {
             name: "check"
-          }), "Error" === zF && JF]
-        }), (0, rF.jsxs)("div", {
+          }), "Error" === Os && Ds]
+        }), (0, zs.jsxs)("div", {
           className: "PlayerSearch",
-          children: [(0, rF.jsx)(uF.b, {
+          children: [(0, zs.jsx)(bs.e, {
             className: "PlayerSearchInput",
-            domRef: kF,
+            domRef: ds,
             maxLength: 32,
-            placeholderText: sF,
-            ariaLabel: sF,
+            placeholderText: as,
+            ariaLabel: as,
             stopPropagation: !1,
-            onValueChange: FF => {
-              YF(FF)
+            onValueChange: ss => {
+              Bs(ss)
             },
-            onEnter: VF
-          }), (0, rF.jsxs)(iF.e, {
+            onEnter: Gs
+          }), (0, zs.jsxs)(gs.c, {
             className: "PlayerSearchInputButton SmallTextLight",
-            disabled: "Enter" !== zF || "" === QF.trim(),
-            onClick: VF,
-            children: [(0, rF.jsx)(oF.b, {
-              name: IF
-            }), " ", cF]
+            disabled: "Enter" !== Os || "" === os.trim(),
+            onClick: Gs,
+            children: [(0, zs.jsx)(Fs.c, {
+              name: qs
+            }), " ", Ms]
           })]
         })]
       })
     }
   },
-  39765: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => GF
+  39710: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Xs
     });
-    var KF = IF(83),
-      sF = IF(1294),
-      AF = IF.n(sF),
-      uF = IF(1393),
-      iF = IF(1625),
-      bF = IF(1490);
-    const oF = {
+    var Ps = qs(60),
+      as = qs(1345),
+      Ys = qs.n(as),
+      bs = qs(1467),
+      gs = qs(1713),
+      vs = qs(1552);
+    const Fs = {
         unlisted: "link",
         public: "globe",
         whitelist: "user-check",
         private: "lock"
       },
-      rF = ["unlisted", "public", "whitelist", "private"];
+      zs = ["unlisted", "public", "whitelist", "private"];
 
-    function GF(FF) {
+    function Xs(ss) {
       let {
-        visibility: cF,
-        onPick: IF
-      } = FF;
+        visibility: Ms,
+        onPick: qs
+      } = ss;
       const {
-        t: sF
-      } = (0, uF.F)(), GF = (0, KF.useRef)([]);
-      return (0, bF.jsx)("div", {
+        t: as
+      } = (0, bs.H)(), Xs = (0, Ps.useRef)([]);
+      return (0, vs.jsx)("div", {
         className: "WorldSocialTiles",
         role: "group",
-        "aria-label": sF("worldSocial:whoCanJoin"),
-        children: rF.map(((FF, KF) => {
-          const uF = FF === cF;
-          return (0, bF.jsxs)("button", {
-            ref: FF => {
-              GF.current[KF] = FF
+        "aria-label": as("worldSocial:whoCanJoin"),
+        children: zs.map(((ss, Ps) => {
+          const bs = ss === Ms;
+          return (0, vs.jsxs)("button", {
+            ref: ss => {
+              Xs.current[Ps] = ss
             },
             type: "button",
-            className: AF()("WorldSocialTile", {
-              WorldSocialTileSelected: uF
+            className: Ys()("WorldSocialTile", {
+              WorldSocialTileSelected: bs
             }),
-            "aria-pressed": uF,
-            tabIndex: uF ? 0 : -1,
-            onKeyDown: FF => {
-              ((FF, cF) => {
-                const IF = "ArrowRight" === FF.key || "ArrowDown" === FF.key ? 1 : "ArrowLeft" === FF.key || "ArrowUp" === FF.key ? -1 : 0;
-                var KF;
-                0 !== IF && (FF.preventDefault(), null === (KF = GF.current[(cF + IF + rF.length) % rF.length]) || void 0 === KF || KF.focus())
-              })(FF, KF)
+            "aria-pressed": bs,
+            tabIndex: bs ? 0 : -1,
+            onKeyDown: ss => {
+              ((ss, Ms) => {
+                const qs = "ArrowRight" === ss.key || "ArrowDown" === ss.key ? 1 : "ArrowLeft" === ss.key || "ArrowUp" === ss.key ? -1 : 0;
+                var Ps;
+                0 !== qs && (ss.preventDefault(), null === (Ps = Xs.current[(Ms + qs + zs.length) % zs.length]) || void 0 === Ps || Ps.focus())
+              })(ss, Ps)
             },
             onClick: () => {
-              IF(FF)
+              qs(ss)
             },
-            children: [(0, bF.jsx)("span", {
+            children: [(0, vs.jsx)("span", {
               className: "WorldSocialTileIcon",
-              children: (0, bF.jsx)(iF.b, {
-                name: oF[FF]
+              children: (0, vs.jsx)(gs.c, {
+                name: Fs[ss]
               })
-            }), (0, bF.jsxs)("span", {
+            }), (0, vs.jsxs)("span", {
               className: "WorldSocialTileText",
-              children: [(0, bF.jsx)("span", {
+              children: [(0, vs.jsx)("span", {
                 className: "WorldSocialTileTitle",
-                children: sF(`worldSocial:${FF}`)
-              }), (0, bF.jsx)("span", {
+                children: as(`worldSocial:${ss}`)
+              }), (0, vs.jsx)("span", {
                 className: "WorldSocialTileDescription",
-                children: sF(`worldSocial:${FF}Description`)
+                children: as(`worldSocial:${ss}Description`)
               })]
             })]
-          }, FF)
+          }, ss)
         }))
       })
     }
   },
-  39780: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF
+  39726: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => gs
     });
-    var KF = IF(1393),
-      sF = IF(4121),
-      AF = IF(5628),
-      uF = IF(1490);
+    var Ps = qs(1467),
+      as = qs(4157),
+      Ys = qs(5654),
+      bs = qs(1552);
 
-    function iF(FF) {
+    function gs(ss) {
       let {
-        mG: cF,
-        children: IF,
-        ...iF
-      } = FF;
+        iX: Ms,
+        children: qs,
+        ...gs
+      } = ss;
       const {
-        t: bF
-      } = (0, KF.F)();
-      return (0, uF.jsx)("div", {
+        t: vs
+      } = (0, Ps.H)();
+      return (0, bs.jsx)("div", {
         className: "WhitelistTickRow",
         onClick: () => {
-          cF.onChange(!cF.on)
+          Ms.onChange(!Ms.on)
         },
-        children: (0, uF.jsx)(sF.g, {
-          ...iF,
+        children: (0, bs.jsx)(as.e, {
+          ...gs,
           opensProfileCard: !1,
-          children: (0, uF.jsxs)("div", {
+          children: (0, bs.jsxs)("div", {
             className: "WhitelistTickRowActions",
-            onClick: FF => {
-              FF.stopPropagation()
+            onClick: ss => {
+              ss.stopPropagation()
             },
-            children: [IF, (0, uF.jsx)("label", {
+            children: [qs, (0, bs.jsx)("label", {
               className: "WhitelistTickRowTick",
-              children: (0, uF.jsx)(AF.c, {
-                checked: cF.on,
+              children: (0, bs.jsx)(Ys.e, {
+                checked: Ms.on,
                 disabled: !1,
-                ariaLabel: bF("worldSocial:letJoin", {
-                  playerName: iF.playerSocialPreview.name
+                ariaLabel: vs("worldSocial:letJoin", {
+                  playerName: gs.playerSocialPreview.name
                 }),
-                onChange: FF => {
-                  cF.onChange(FF.target.checked)
+                onChange: ss => {
+                  Ms.onChange(ss.target.checked)
                 }
               })
             })]
@@ -1943,403 +1943,403 @@ export const modules = {
       })
     }
   },
-  39760: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => zF
+  39708: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Os
     });
-    var KF = IF(83),
-      sF = IF(1393),
-      AF = IF(2196),
-      uF = IF(120),
-      iF = IF(26),
-      bF = IF(1745),
-      oF = IF(4160),
-      rF = IF(5562),
-      GF = IF(36318),
-      kF = IF(1714),
-      QF = IF(1625),
-      YF = IF(1490);
+    var Ps = qs(60),
+      as = qs(1467),
+      Ys = qs(2297),
+      bs = qs(90),
+      gs = qs(25),
+      vs = qs(1814),
+      Fs = qs(4198),
+      zs = qs(5587),
+      Xs = qs(36313),
+      ds = qs(1785),
+      os = qs(1713),
+      Bs = qs(1552);
 
-    function zF(FF) {
+    function Os(ss) {
       let {
-        worldCode: cF,
-        message: IF,
-        discordInvite: zF
-      } = FF;
+        worldCode: Ms,
+        message: qs,
+        discordInvite: Os
+      } = ss;
       const {
-        t: BF
-      } = (0, sF.F)(), {
-        isTouchScreen: JF
-      } = (0, iF.n)(["isTouchScreen"]), SF = uF.featureFlags.canUseInviteLinks, VF = (0, GF.j)(SF && null === IF), [tF, RF] = (0, oF.j)(), pF = (0, KF.useRef)(null);
-      if (null !== IF) return (0, YF.jsxs)("div", {
+        t: is
+      } = (0, as.H)(), {
+        isTouchScreen: Ds
+      } = (0, gs.p)(["isTouchScreen"]), ts = bs.featureFlags.canUseInviteLinks, Gs = (0, Xs.l)(ts && null === qs), [Zs, Us] = (0, Fs.h)(), Qs = (0, Ps.useRef)(null);
+      if (null !== qs) return (0, Bs.jsxs)("div", {
         className: "WorldSocialLinkRow WorldSocialLinkRowMessage",
-        children: [(0, YF.jsx)(QF.b, {
+        children: [(0, Bs.jsx)(os.c, {
           name: "lock"
-        }), (0, YF.jsx)("span", {
-          children: IF
+        }), (0, Bs.jsx)("span", {
+          children: qs
         })]
       });
-      const fF = SF ? VF : cF,
-        MF = JF && SF && (0, oF.c)();
-      return (0, YF.jsxs)("div", {
+      const Ws = ts ? Gs : Ms,
+        Es = Ds && ts && (0, Fs.c)();
+      return (0, Bs.jsxs)("div", {
         className: "WorldSocialLinkRow",
-        children: [!SF && (0, YF.jsx)("span", {
+        children: [!ts && (0, Bs.jsx)("span", {
           className: "WorldSocialCodeLabel",
-          children: BF("worldSocial:worldCode")
-        }), (0, YF.jsx)("input", {
-          ref: pF,
+          children: is("worldSocial:worldCode")
+        }), (0, Bs.jsx)("input", {
+          ref: Qs,
           className: "WorldSocialLink",
           readOnly: !0,
-          value: null !== fF && void 0 !== fF ? fF : "",
-          "aria-label": BF(SF ? "worldSocial:worldLink" : "worldSocial:worldCode"),
-          onFocus: FF => {
-            FF.currentTarget.select()
+          value: null !== Ws && void 0 !== Ws ? Ws : "",
+          "aria-label": is(ts ? "worldSocial:worldLink" : "worldSocial:worldCode"),
+          onFocus: ss => {
+            ss.currentTarget.select()
           }
-        }), (0, YF.jsxs)(kF.e, {
+        }), (0, Bs.jsxs)(ds.c, {
           className: "WorldSocialCopy",
-          disabled: null === fF,
+          disabled: null === Ws,
           onClick: () => {
-            null !== fF && (0, oF.g)(fF, {
-              useShareSheet: MF,
-              onOutcome: FF => {
-                if ((0, bF.reportAnalyticsClick)({
+            null !== Ws && (0, Fs.g)(Ws, {
+              useShareSheet: Es,
+              onOutcome: ss => {
+                if ((0, vs.reportAnalyticsClick)({
                     id: "world_social.copy_link",
-                    value: "copied" !== FF || SF ? FF : "code"
-                  }), "copied" === FF) RF();
-                else if ("failed" === FF) {
-                  var cF;
-                  null === (cF = pF.current) || void 0 === cF || cF.focus(), AF.j.showMessage({
+                    value: "copied" !== ss || ts ? ss : "code"
+                  }), "copied" === ss) Us();
+                else if ("failed" === ss) {
+                  var Ms;
+                  null === (Ms = Qs.current) || void 0 === Ms || Ms.focus(), Ys.i.showMessage({
                     translationKey: "partyBar:copyFailed"
                   })
                 }
               }
             })
           },
-          children: [(0, YF.jsx)(QF.b, {
-            name: tF ? "check" : MF ? "up-from-bracket" : "copy"
-          }), " ", BF(tF ? "general:copied" : MF ? "worldSocial:share" : "general:copy")]
-        }), zF && (0, YF.jsxs)(kF.e, {
+          children: [(0, Bs.jsx)(os.c, {
+            name: Zs ? "check" : Es ? "up-from-bracket" : "copy"
+          }), " ", is(Zs ? "general:copied" : Es ? "worldSocial:share" : "general:copy")]
+        }), Os && (0, Bs.jsxs)(ds.c, {
           className: "WorldSocialCopy",
-          onClick: rF.openDiscordInvite,
-          children: [(0, YF.jsx)(QF.b, {
+          onClick: zs.openDiscordInvite,
+          children: [(0, Bs.jsx)(os.c, {
             name: "user-plus"
-          }), " ", BF("general:invite")]
+          }), " ", is("general:invite")]
         })]
       })
     }
   },
-  39774: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => QF,
-      d: () => kF,
-      f: () => GF
+  39717: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => os,
+      c: () => ds,
+      e: () => Xs
     });
-    var KF = IF(718),
-      sF = IF(1393),
-      AF = IF(1910),
-      uF = IF(4121),
-      iF = IF(4070),
-      bF = IF(1714),
-      oF = IF(39780),
-      rF = IF(1490);
+    var Ps = qs(747),
+      as = qs(1467),
+      Ys = qs(1991),
+      bs = qs(4157),
+      gs = qs(4109),
+      vs = qs(1785),
+      Fs = qs(39726),
+      zs = qs(1552);
 
-    function GF(FF, cF) {
-      var IF;
+    function Xs(ss, Ms) {
+      var qs;
       return {
         isError: !1,
-        name: FF,
+        name: ss,
         ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
-        cosmetics: null !== cF && void 0 !== cF ? cF : {},
-        nameColour: null !== (IF = null === cF || void 0 === cF ? void 0 : cF.nameColour) && void 0 !== IF ? IF : KF.e,
+        cosmetics: null !== Ms && void 0 !== Ms ? Ms : {},
+        nameColour: null !== (qs = null === Ms || void 0 === Ms ? void 0 : Ms.nameColour) && void 0 !== qs ? qs : Ps.c,
         location: {
           status: "offline"
         }
       }
     }
 
-    function kF(FF) {
+    function ds(ss) {
       let {
-        player: cF,
-        isFriend: IF = !1,
-        status: KF,
-        showLocation: bF = void 0 === KF,
-        mG: GF,
-        onSendFriendRequest: kF,
-        actions: QF,
-        zIndex: YF
-      } = FF;
+        player: Ms,
+        isFriend: qs = !1,
+        status: Ps,
+        showLocation: vs = void 0 === Ps,
+        iX: Xs,
+        onSendFriendRequest: ds,
+        actions: os,
+        zIndex: Bs
+      } = ss;
       const {
-        t: zF
-      } = (0, sF.F)();
-      let BF = KF;
-      null !== GF && void 0 !== GF && GF.on && (BF = (0, rF.jsxs)(rF.Fragment, {
-        children: [null !== KF && void 0 !== KF ? KF : (0, rF.jsx)(iF.b, {
-          socialPreview: cF
-        }), (0, rF.jsxs)("span", {
+        t: Os
+      } = (0, as.H)();
+      let is = Ps;
+      null !== Xs && void 0 !== Xs && Xs.on && (is = (0, zs.jsxs)(zs.Fragment, {
+        children: [null !== Ps && void 0 !== Ps ? Ps : (0, zs.jsx)(gs.c, {
+          socialPreview: Ms
+        }), (0, zs.jsxs)("span", {
           className: "WorldSocialCanJoin",
-          children: [" \xb7 ", zF("worldSocial:canJoin")]
+          children: [" \xb7 ", Os("worldSocial:canJoin")]
         })]
       }));
-      const JF = {
-        playerSocialPreview: cF,
-        isFriend: IF,
+      const Ds = {
+        playerSocialPreview: Ms,
+        isFriend: qs,
         hideFriendBadge: !0,
-        onFriendRemoved: IF ? FF => {
-          AF.e.removeFriendFromState(FF)
+        onFriendRemoved: qs ? ss => {
+          Ys.e.removeFriendFromState(ss)
         } : void 0,
-        status: BF,
-        showLocation: bF,
-        onSendFriendRequest: kF,
-        zIndex: YF
+        status: is,
+        showLocation: vs,
+        onSendFriendRequest: ds,
+        zIndex: Bs
       };
-      return GF ? (0, rF.jsx)(oF.e, {
-        ...JF,
-        mG: GF,
-        children: QF
-      }) : (0, rF.jsx)(uF.g, {
-        ...JF,
+      return Xs ? (0, zs.jsx)(Fs.d, {
+        ...Ds,
+        iX: Xs,
+        children: os
+      }) : (0, zs.jsx)(bs.e, {
+        ...Ds,
         opensProfileCard: !1,
-        children: QF || void 0
+        children: os || void 0
       })
     }
 
-    function QF(FF) {
+    function os(ss) {
       let {
-        row: cF,
-        mG: IF,
-        canInvite: KF,
-        invited: AF,
-        onInvite: uF,
-        zIndex: iF
-      } = FF;
+        row: Ms,
+        iX: qs,
+        canInvite: Ps,
+        invited: Ys,
+        onInvite: bs,
+        zIndex: gs
+      } = ss;
       const {
-        t: oF
-      } = (0, sF.F)(), GF = "online" === cF.place ? bF.e : bF.h;
-      return (0, rF.jsx)(kF, {
-        player: cF.friend,
+        t: Fs
+      } = (0, as.H)(), Xs = "online" === Ms.place ? vs.c : vs.d;
+      return (0, zs.jsx)(ds, {
+        player: Ms.friend,
         isFriend: !0,
-        status: "here" === cF.place ? oF("worldSocial:inThisWorld") : void 0,
+        status: "here" === Ms.place ? Fs("worldSocial:inThisWorld") : void 0,
         showLocation: !0,
-        mG: IF,
-        zIndex: iF,
-        actions: KF && (0, rF.jsx)(GF, {
+        iX: qs,
+        zIndex: gs,
+        actions: Ps && (0, zs.jsx)(Xs, {
           className: "WorldSocialInvite SmallTextLight",
-          disabled: AF,
-          onClick: uF,
-          ariaLabel: `${oF("worldSocial:invite")} ${cF.friend.name}`,
-          children: oF(AF ? "worldSocial:invited" : "worldSocial:invite")
+          disabled: Ys,
+          onClick: bs,
+          ariaLabel: `${Fs("worldSocial:invite")} ${Ms.friend.name}`,
+          children: Fs(Ys ? "worldSocial:invited" : "worldSocial:invite")
         })
       })
     }
   },
-  39748: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => bF,
-      i: () => uF,
-      j: () => oF
+  39698: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => vs,
+      h: () => bs,
+      i: () => Fs
     });
-    var KF = IF(83),
-      sF = IF(5910),
-      AF = IF(2196);
+    var Ps = qs(60),
+      as = qs(5916),
+      Ys = qs(2297);
 
-    function uF(FF) {
-      const cF = {
-        lobbyName: FF,
+    function bs(ss) {
+      const Ms = {
+        lobbyName: ss,
         answer: null,
-        response: sF.e.getSocialSettings(FF)
+        response: as.b.getSocialSettings(ss)
       };
-      return cF.response.then((FF => {
-        cF.answer = FF
-      })), cF
+      return Ms.response.then((ss => {
+        Ms.answer = ss
+      })), Ms
     }
-    const iF = new Map;
+    const gs = new Map;
 
-    function bF(FF) {
-      iF.set(FF.lobbyName, FF)
+    function vs(ss) {
+      gs.set(ss.lobbyName, ss)
     }
 
-    function oF(FF) {
-      const [cF] = (0, KF.useState)((() => function(FF) {
-        var cF;
-        const IF = null !== (cF = iF.get(FF)) && void 0 !== cF ? cF : null;
-        return null !== IF && void 0 !== IF && IF.answer && "error" in IF.answer ? null : IF
-      }(FF))), [IF, uF] = (0, KF.useState)((() => null !== cF && void 0 !== cF && cF.answer && "settings" in cF.answer ? cF.answer.settings : null)), [bF, oF] = (0, KF.useState)(!0), [rF, GF] = (0, KF.useState)(null !== IF), kF = (0, KF.useRef)(IF);
-      kF.current = IF;
-      const QF = (0, KF.useRef)(0),
-        YF = (0, KF.useRef)(0),
-        zF = (0, KF.useRef)(!1),
-        BF = (0, KF.useRef)(!0),
-        JF = (0, KF.useCallback)((async cF => {
-          const IF = ++QF.current,
-            KF = await (null !== cF && void 0 !== cF ? cF : sF.e.getSocialSettings(FF));
-          BF.current && IF === QF.current && (GF(!0), oF(!1), "error" in KF || uF(KF.settings))
-        }), [FF]),
-        SF = (0, KF.useCallback)((() => {
-          oF(!0), JF()
-        }), [JF]),
-        VF = (0, KF.useCallback)((() => {
-          YF.current > 0 ? zF.current = !0 : JF()
-        }), [JF]);
-      (0, KF.useEffect)((() => (BF.current = !0, iF.delete(FF), oF(!0), JF(null === cF || void 0 === cF ? void 0 : cF.response), () => {
-        BF.current = !1
-      })), [JF, FF, cF]);
-      const tF = FF => {
-        QF.current++, oF(!1), kF.current = FF, uF(FF)
+    function Fs(ss) {
+      const [Ms] = (0, Ps.useState)((() => function(ss) {
+        var Ms;
+        const qs = null !== (Ms = gs.get(ss)) && void 0 !== Ms ? Ms : null;
+        return null !== qs && void 0 !== qs && qs.answer && "error" in qs.answer ? null : qs
+      }(ss))), [qs, bs] = (0, Ps.useState)((() => null !== Ms && void 0 !== Ms && Ms.answer && "settings" in Ms.answer ? Ms.answer.settings : null)), [vs, Fs] = (0, Ps.useState)(!0), [zs, Xs] = (0, Ps.useState)(null !== qs), ds = (0, Ps.useRef)(qs);
+      ds.current = qs;
+      const os = (0, Ps.useRef)(0),
+        Bs = (0, Ps.useRef)(0),
+        Os = (0, Ps.useRef)(!1),
+        is = (0, Ps.useRef)(!0),
+        Ds = (0, Ps.useCallback)((async Ms => {
+          const qs = ++os.current,
+            Ps = await (null !== Ms && void 0 !== Ms ? Ms : as.b.getSocialSettings(ss));
+          is.current && qs === os.current && (Xs(!0), Fs(!1), "error" in Ps || bs(Ps.settings))
+        }), [ss]),
+        ts = (0, Ps.useCallback)((() => {
+          Fs(!0), Ds()
+        }), [Ds]),
+        Gs = (0, Ps.useCallback)((() => {
+          Bs.current > 0 ? Os.current = !0 : Ds()
+        }), [Ds]);
+      (0, Ps.useEffect)((() => (is.current = !0, gs.delete(ss), Fs(!0), Ds(null === Ms || void 0 === Ms ? void 0 : Ms.response), () => {
+        is.current = !1
+      })), [Ds, ss, Ms]);
+      const Zs = ss => {
+        os.current++, Fs(!1), ds.current = ss, bs(ss)
       };
       return {
-        settings: IF,
-        loading: bF,
-        answered: rF,
-        retry: SF,
-        refresh: VF,
-        change: async function(cF, IF) {
+        settings: qs,
+        loading: vs,
+        answered: zs,
+        retry: ts,
+        refresh: Gs,
+        change: async function(Ms, qs) {
           let {
-            quiet: KF = !1,
-            onAnswer: uF
+            quiet: Ps = !1,
+            onAnswer: bs
           } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-          const iF = kF.current;
-          if (null === iF) return !1;
-          tF(IF(iF)), YF.current > 0 && (zF.current = !0), YF.current++;
-          const bF = await sF.e.setSocialSettings(FF, cF);
-          YF.current--;
-          const oF = !("error" in bF);
-          if (!BF.current) return oF;
-          if (null === uF || void 0 === uF || uF(bF), KF);
-          else if ("error" in bF) AF.j.showMessage({
-            translationKey: bF.error
+          const gs = ds.current;
+          if (null === gs) return !1;
+          Zs(qs(gs)), Bs.current > 0 && (Os.current = !0), Bs.current++;
+          const vs = await as.b.setSocialSettings(ss, Ms);
+          Bs.current--;
+          const Fs = !("error" in vs);
+          if (!is.current) return Fs;
+          if (null === bs || void 0 === bs || bs(vs), Ps);
+          else if ("error" in vs) Ys.i.showMessage({
+            translationKey: vs.error
           });
           else
-            for (const FF of bF.notFound) AF.j.showMessage({
+            for (const ss of vs.notFound) Ys.i.showMessage({
               translationKey: "worldSocial:notFound",
               params: {
-                playerName: FF
+                playerName: ss
               }
             });
-          if (YF.current > 0) return oF;
-          const rF = zF.current;
-          return zF.current = !1, !rF && "settings" in bF ? tF(bF.settings) : (rF || tF(iF), JF()), oF
+          if (Bs.current > 0) return Fs;
+          const zs = Os.current;
+          return Os.current = !1, !zs && "settings" in vs ? Zs(vs.settings) : (zs || Zs(gs), Ds()), Fs
         }
       }
     }
   },
-  39789: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => uF,
-      f: () => AF
+  39743: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => bs,
+      g: () => Ys
     });
-    var KF = IF(727);
-    const sF = new Map;
+    var Ps = qs(753);
+    const as = new Map;
 
-    function AF(FF, cF) {
-      var IF;
-      const KF = null !== (IF = sF.get(FF)) && void 0 !== IF ? IF : new Map;
-      KF.set(cF, Date.now()), sF.set(FF, KF)
+    function Ys(ss, Ms) {
+      var qs;
+      const Ps = null !== (qs = as.get(ss)) && void 0 !== qs ? qs : new Map;
+      Ps.set(Ms, Date.now()), as.set(ss, Ps)
     }
 
-    function uF(FF) {
-      const cF = sF.get(FF);
-      if (!cF) return [];
-      const IF = Date.now();
-      for (const [sF, AF] of cF) IF - AF >= KF.o && cF.delete(sF);
-      return [...cF.keys()]
+    function bs(ss) {
+      const Ms = as.get(ss);
+      if (!Ms) return [];
+      const qs = Date.now();
+      for (const [as, Ys] of Ms) qs - Ys >= Ps.p && Ms.delete(as);
+      return [...Ms.keys()]
     }
   },
-  39751: (FF, cF, IF) => {
-    function KF(FF, cF) {
-      const IF = cF.toLowerCase();
-      for (const KF of FF)
-        if (KF.toLowerCase() === IF) return !0;
+  39703: (ss, Ms, qs) => {
+    function Ps(ss, Ms) {
+      const qs = Ms.toLowerCase();
+      for (const Ps of ss)
+        if (Ps.toLowerCase() === qs) return !0;
       return !1
     }
 
-    function sF(FF, cF, IF) {
-      const sF = [],
-        AF = [],
-        uF = [];
-      for (const iF of FF) !iF.isError && iF.name && ("inGame" === iF.location.status && iF.location.inLobbyName === cF || KF(IF, iF.name) ? AF.push({
-        friend: iF,
+    function as(ss, Ms, qs) {
+      const as = [],
+        Ys = [],
+        bs = [];
+      for (const gs of ss) !gs.isError && gs.name && ("inGame" === gs.location.status && gs.location.inLobbyName === Ms || Ps(qs, gs.name) ? Ys.push({
+        friend: gs,
         place: "here"
-      }) : "offline" === iF.location.status ? uF.push({
-        friend: iF,
+      }) : "offline" === gs.location.status ? bs.push({
+        friend: gs,
         place: "offline"
-      }) : sF.push({
-        friend: iF,
+      }) : as.push({
+        friend: gs,
         place: "online"
       }));
-      return [...sF, ...AF, ...uF]
+      return [...as, ...Ys, ...bs]
     }
 
-    function AF(FF, cF, IF) {
-      const sF = [],
-        AF = FF.flatMap((FF => "here" === FF.place ? [FF.friend.name] : []));
-      for (const uF of [...AF, ...cF]) KF(sF, uF) || KF(IF, uF) || sF.push(uF);
-      return sF
+    function Ys(ss, Ms, qs) {
+      const as = [],
+        Ys = ss.flatMap((ss => "here" === ss.place ? [ss.friend.name] : []));
+      for (const bs of [...Ys, ...Ms]) Ps(as, bs) || Ps(qs, bs) || as.push(bs);
+      return as
     }
 
-    function uF(FF, cF) {
-      return null === FF || void 0 === FF || !FF.canManage || KF(FF.whitelist, cF) ? "none" : "whitelist" === FF.visibility ? "required" : "quiet"
+    function bs(ss, Ms) {
+      return null === ss || void 0 === ss || !ss.canManage || Ps(ss.whitelist, Ms) ? "none" : "whitelist" === ss.visibility ? "required" : "quiet"
     }
 
-    function iF(FF) {
-      if (null === FF) return !0;
+    function gs(ss) {
+      if (null === ss) return !0;
       const {
-        visibility: cF
-      } = FF;
-      return "public" === cF || "unlisted" === cF || "whitelist" === cF && FF.canManage
+        visibility: Ms
+      } = ss;
+      return "public" === Ms || "unlisted" === Ms || "whitelist" === Ms && ss.canManage
     }
 
-    function bF(FF, cF, IF) {
-      if (IF) {
-        const IF = cF.filter((cF => !KF(FF.whitelist, cF)));
+    function vs(ss, Ms, qs) {
+      if (qs) {
+        const qs = Ms.filter((Ms => !Ps(ss.whitelist, Ms)));
         return {
-          ...FF,
-          whitelist: [...FF.whitelist, ...IF]
+          ...ss,
+          whitelist: [...ss.whitelist, ...qs]
         }
       }
       return {
-        ...FF,
-        whitelist: FF.whitelist.filter((FF => !KF(cF, FF)))
+        ...ss,
+        whitelist: ss.whitelist.filter((ss => !Ps(Ms, ss)))
       }
     }
 
-    function oF(FF, cF) {
-      const IF = [];
-      for (let KF = 0; KF < FF.length; KF += cF) IF.push(FF.slice(KF, KF + cF));
-      return IF
+    function Fs(ss, Ms) {
+      const qs = [];
+      for (let Ps = 0; Ps < ss.length; Ps += Ms) qs.push(ss.slice(Ps, Ps + Ms));
+      return qs
     }
-    IF.d(cF, {
-      d: () => iF,
-      f: () => AF,
-      h: () => sF,
-      j: () => KF,
-      m: () => oF,
-      n: () => uF,
-      q: () => bF
+    qs.d(Ms, {
+      e: () => gs,
+      f: () => Ys,
+      g: () => as,
+      h: () => Ps,
+      j: () => Fs,
+      l: () => bs,
+      m: () => vs
     })
   },
-  39989: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => AF
+  39980: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Ys
     });
-    var KF = IF(83),
-      sF = IF(3761);
+    var Ps = qs(60),
+      as = qs(3819);
 
-    function AF() {
-      const FF = (0, sF.e)("lobbyLeaderboardInfo");
-      return (0, KF.useMemo)((() => function(FF) {
-        if (null === FF) return null;
-        const cF = Object.entries(FF),
-          IF = cF.filter((FF => {
-            let [, cF] = FF;
-            return void 0 !== cF
+    function Ys() {
+      const ss = (0, as.i)("lobbyLeaderboardInfo");
+      return (0, Ps.useMemo)((() => function(ss) {
+        if (null === ss) return null;
+        const Ms = Object.entries(ss),
+          qs = Ms.filter((ss => {
+            let [, Ms] = ss;
+            return void 0 !== Ms
           }));
-        if (IF.length === cF.length) return FF;
-        const KF = Object.fromEntries(IF),
-          sF = Object.keys(FF).filter((FF => !Object.hasOwn(KF, FF)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${sF.join(", ")}`), KF
-      }(FF)), [FF])
+        if (qs.length === Ms.length) return ss;
+        const Ps = Object.fromEntries(qs),
+          as = Object.keys(ss).filter((ss => !Object.hasOwn(Ps, ss)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${as.join(", ")}`), Ps
+      }(ss)), [ss])
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

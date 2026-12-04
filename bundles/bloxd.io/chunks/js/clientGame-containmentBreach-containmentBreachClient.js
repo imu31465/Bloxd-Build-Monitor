@@ -1,286 +1,286 @@
 export const id = 17;
 export const ids = [17];
 export const modules = {
-  39891: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => MF,
-      e: () => pF,
-      g: () => fF,
-      i: () => YF
+  39869: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Es,
+      f: () => Qs,
+      g: () => Ws,
+      j: () => Bs
     });
-    var KF = IF(1294),
-      sF = IF.n(KF),
-      AF = IF(83),
-      uF = IF(103),
-      iF = IF(1602),
-      bF = IF(1714),
-      oF = IF(1600),
-      rF = IF(1473),
-      GF = IF(1393),
-      kF = IF(39894),
-      QF = IF(1490);
+    var Ps = qs(1345),
+      as = qs.n(Ps),
+      Ys = qs(60),
+      bs = qs(74),
+      gs = qs(1687),
+      vs = qs(1785),
+      Fs = qs(1679),
+      zs = qs(1534),
+      Xs = qs(1467),
+      ds = qs(39876),
+      os = qs(1552);
 
-    function YF(FF) {
-      const [cF, IF] = (0, AF.useState)((() => (0, kF.m)(FF)));
-      return (0, AF.useEffect)((() => (IF((0, kF.m)(FF)), (0, kF.L)((() => {
-        IF((0, kF.m)(FF))
-      })))), [FF]), cF
+    function Bs(ss) {
+      const [Ms, qs] = (0, Ys.useState)((() => (0, ds.o)(ss)));
+      return (0, Ys.useEffect)((() => (qs((0, ds.o)(ss)), (0, ds.L)((() => {
+        qs((0, ds.o)(ss))
+      })))), [ss]), Ms
     }
 
-    function zF(FF, cF) {
-      "function" === typeof FF ? FF(cF) : FF && (FF.current = cF)
+    function Os(ss, Ms) {
+      "function" === typeof ss ? ss(Ms) : ss && (ss.current = Ms)
     }
 
-    function BF(FF) {
+    function is(ss) {
       let {
-        tutorial: cF,
-        step: IF,
-        enabled: KF = !0
-      } = FF;
-      const sF = YF(cF);
-      return KF && sF === IF
+        tutorial: Ms,
+        step: qs,
+        enabled: Ps = !0
+      } = ss;
+      const as = Bs(Ms);
+      return Ps && as === qs
     }
 
-    function JF(FF, cF) {
-      const IF = (0, kF.p)(FF),
-        KF = IF.indexOf(cF);
-      return !IF.slice(KF + 1).some((cF => (0, kF.x)(FF, cF)))
+    function Ds(ss, Ms) {
+      const qs = (0, ds.s)(ss),
+        Ps = qs.indexOf(Ms);
+      return !qs.slice(Ps + 1).some((Ms => (0, ds.y)(ss, Ms)))
     }
 
-    function SF(FF, cF, IF, KF) {
+    function ts(ss, Ms, qs, Ps) {
       let {
-        tutorial: sF,
-        step: AF,
-        waitForClick: uF = !1,
-        onPrevious: iF
-      } = FF;
-      const bF = cF && (0, kF.u)(sF, AF),
-        oF = cF && !JF(sF, AF),
-        GF = uF ? KF : IF;
-      let QF = null;
-      bF ? QF = () => {
-        null === iF || void 0 === iF || iF(), (0, kF.t)(sF, AF)
-      } : oF && (QF = () => {
-        (0, kF.k)(sF)
-      }), (0, rF.u)("popup", null !== GF && void 0 !== GF ? GF : IF, QF, cF && null !== GF, null, bF ? void 0 : "controller:menusSkipTutorial")
+        tutorial: as,
+        step: Ys,
+        waitForClick: bs = !1,
+        onPrevious: gs
+      } = ss;
+      const vs = Ms && (0, ds.v)(as, Ys),
+        Fs = Ms && !Ds(as, Ys),
+        Xs = bs ? Ps : qs;
+      let os = null;
+      vs ? os = () => {
+        null === gs || void 0 === gs || gs(), (0, ds.u)(as, Ys)
+      } : Fs && (os = () => {
+        (0, ds.l)(as)
+      }), (0, zs.r)("popup", null !== Xs && void 0 !== Xs ? Xs : qs, os, Ms && null !== Xs, null, vs ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function VF(FF) {
+    function Gs(ss) {
       let {
-        tutorial: cF,
-        step: IF,
-        text: KF,
-        waitForClick: sF = !1,
-        onPrevious: AF
-      } = FF;
+        tutorial: Ms,
+        step: qs,
+        text: Ps,
+        waitForClick: as = !1,
+        onPrevious: Ys
+      } = ss;
       const {
-        t: uF
-      } = (0, GF.F)(), iF = JF(cF, IF);
-      return (0, QF.jsxs)(QF.Fragment, {
-        children: [(0, QF.jsx)("div", {
+        t: bs
+      } = (0, Xs.H)(), gs = Ds(Ms, qs);
+      return (0, os.jsxs)(os.Fragment, {
+        children: [(0, os.jsx)("div", {
           className: "TutorialStepText",
-          children: KF
-        }), (0, QF.jsxs)("div", {
+          children: Ps
+        }), (0, os.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, kF.u)(cF, IF) && (0, QF.jsx)(bF.h, {
+          children: [(0, ds.v)(Ms, qs) && (0, os.jsx)(vs.d, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === AF || void 0 === AF || AF(), (0, kF.t)(cF, IF)
+              null === Ys || void 0 === Ys || Ys(), (0, ds.u)(Ms, qs)
             },
-            children: uF("tutorial:back")
-          }), !sF && (0, QF.jsx)(bF.e, {
+            children: bs("tutorial:back")
+          }), !as && (0, os.jsx)(vs.c, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, kF.d)(IF)
+              (0, ds.d)(qs)
             },
             padDefaultFocus: !0,
-            children: uF(iF ? "tutorial:done" : "tutorial:next")
-          }), !iF && (0, QF.jsx)(bF.h, {
+            children: bs(gs ? "tutorial:done" : "tutorial:next")
+          }), !gs && (0, os.jsx)(vs.d, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, kF.k)(cF)
+              (0, ds.l)(Ms)
             },
-            children: uF("tutorial:skip")
+            children: bs("tutorial:skip")
           })]
         })]
       })
     }
-    const tF = 6;
+    const Zs = 6;
 
-    function RF(FF) {
+    function Us(ss) {
       let {
-        rect: cF,
-        margin: IF
-      } = FF;
-      const KF = Math.max(0, cF.top - IF),
-        sF = cF.bottom + IF,
-        AF = Math.max(0, cF.left - IF),
-        uF = cF.right + IF;
-      return (0, QF.jsxs)(QF.Fragment, {
-        children: [(0, QF.jsx)("div", {
+        rect: Ms,
+        margin: qs
+      } = ss;
+      const Ps = Math.max(0, Ms.top - qs),
+        as = Ms.bottom + qs,
+        Ys = Math.max(0, Ms.left - qs),
+        bs = Ms.right + qs;
+      return (0, os.jsxs)(os.Fragment, {
+        children: [(0, os.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: KF
+            height: Ps
           }
-        }), (0, QF.jsx)("div", {
+        }), (0, os.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: sF,
+            top: as,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, QF.jsx)("div", {
+        }), (0, os.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: KF,
+            top: Ps,
             left: 0,
-            width: AF,
-            height: sF - KF
+            width: Ys,
+            height: as - Ps
           }
-        }), (0, QF.jsx)("div", {
+        }), (0, os.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: KF,
-            left: uF,
+            top: Ps,
+            left: bs,
             right: 0,
-            height: sF - KF
+            height: as - Ps
           }
         })]
       })
     }
 
-    function pF(FF) {
+    function Qs(ss) {
       let {
-        target: cF,
-        placement: IF,
-        boxRef: KF,
-        className: bF,
-        spotlight: rF = !0,
-        spotlightMargin: GF = tF,
-        children: kF
-      } = FF;
+        target: Ms,
+        placement: qs,
+        boxRef: Ps,
+        className: vs,
+        spotlight: zs = !0,
+        spotlightMargin: Xs = Zs,
+        children: ds
+      } = ss;
       const {
-        getArrowProps: YF,
-        getTooltipProps: zF,
-        setTooltipRef: BF,
-        setTriggerRef: JF,
-        update: SF
-      } = (0, iF.d)({
-        placement: IF,
+        getArrowProps: Bs,
+        getTooltipProps: Os,
+        setTooltipRef: is,
+        setTriggerRef: Ds,
+        update: ts
+      } = (0, gs.d)({
+        placement: qs,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, GF]
+        offset: [0, Xs]
       });
-      (0, AF.useLayoutEffect)((() => {
-        JF(cF)
-      }), [cF, JF]);
-      const VF = function(FF, cF) {
-        const [IF, KF] = (0, AF.useState)(null);
-        return (0, AF.useEffect)((() => {
-          if (!cF || !FF) return void KF(null);
-          let IF = 0,
-            sF = null;
-          const AF = () => {
-            const cF = FF.getBoundingClientRect();
-            sF && cF.left === sF.left && cF.top === sF.top && cF.width === sF.width && cF.height === sF.height || (sF = cF, KF(cF)), IF = requestAnimationFrame(AF)
+      (0, Ys.useLayoutEffect)((() => {
+        Ds(Ms)
+      }), [Ms, Ds]);
+      const Gs = function(ss, Ms) {
+        const [qs, Ps] = (0, Ys.useState)(null);
+        return (0, Ys.useEffect)((() => {
+          if (!Ms || !ss) return void Ps(null);
+          let qs = 0,
+            as = null;
+          const Ys = () => {
+            const Ms = ss.getBoundingClientRect();
+            as && Ms.left === as.left && Ms.top === as.top && Ms.width === as.width && Ms.height === as.height || (as = Ms, Ps(Ms)), qs = requestAnimationFrame(Ys)
           };
-          return AF(), () => {
-            cancelAnimationFrame(IF)
+          return Ys(), () => {
+            cancelAnimationFrame(qs)
           }
-        }), [FF, cF]), IF
-      }(cF, rF);
-      (0, AF.useEffect)((() => {
-        null === SF || void 0 === SF || SF()
-      }), [VF, SF]), (0, AF.useEffect)((() => {
-        if (rF || !cF || !SF) return;
-        const FF = new ResizeObserver((() => {
-          SF()
+        }), [ss, Ms]), qs
+      }(Ms, zs);
+      (0, Ys.useEffect)((() => {
+        null === ts || void 0 === ts || ts()
+      }), [Gs, ts]), (0, Ys.useEffect)((() => {
+        if (zs || !Ms || !ts) return;
+        const ss = new ResizeObserver((() => {
+          ts()
         }));
-        return FF.observe(cF), cF.parentElement && FF.observe(cF.parentElement), () => {
-          FF.disconnect()
+        return ss.observe(Ms), Ms.parentElement && ss.observe(Ms.parentElement), () => {
+          ss.disconnect()
         }
-      }), [cF, rF, SF]), (0, AF.useEffect)((() => {
-        rF && (null === cF || void 0 === cF || cF.scrollIntoView({
+      }), [Ms, zs, ts]), (0, Ys.useEffect)((() => {
+        zs && (null === Ms || void 0 === Ms || Ms.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [cF, rF]);
-      const pF = (0, AF.useCallback)((FF => {
-        BF(FF), KF && (KF.current = FF)
-      }), [BF, KF]);
-      return (0, uF.createPortal)((0, QF.jsxs)(QF.Fragment, {
-        children: [VF && (0, QF.jsx)(RF, {
-          rect: VF,
-          margin: GF
-        }), (0, QF.jsxs)("div", {
-          ref: pF,
-          ...zF({
-            className: sF()("tooltip-container SmallTextLight TutorialStep", bF)
+      }), [Ms, zs]);
+      const Qs = (0, Ys.useCallback)((ss => {
+        is(ss), Ps && (Ps.current = ss)
+      }), [is, Ps]);
+      return (0, bs.createPortal)((0, os.jsxs)(os.Fragment, {
+        children: [Gs && (0, os.jsx)(Us, {
+          rect: Gs,
+          margin: Xs
+        }), (0, os.jsxs)("div", {
+          ref: Qs,
+          ...Os({
+            className: as()("tooltip-container SmallTextLight TutorialStep", vs)
           }),
-          children: [kF, (0, QF.jsx)("div", {
-            ...YF({
+          children: [ds, (0, os.jsx)("div", {
+            ...Bs({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, oF.k)())
+      }), (0, Fs.i)())
     }
-    const fF = (0, AF.forwardRef)((function(FF, cF) {
+    const Ws = (0, Ys.forwardRef)((function(ss, Ms) {
       let {
-        placement: IF = "right",
-        children: KF,
-        ...sF
-      } = FF;
-      const uF = BF(sF),
-        iF = (0, AF.useRef)(null),
-        bF = (0, AF.useRef)(null);
-      SF(sF, uF, iF, bF);
-      const [oF, rF] = (0, AF.useState)(null), GF = KF.ref, kF = (0, AF.useCallback)((FF => {
-        bF.current = FF, rF(FF), zF(cF, FF), zF(GF, FF)
-      }), [cF, GF]);
-      return (0, QF.jsxs)(QF.Fragment, {
-        children: [(0, AF.cloneElement)(KF, {
-          ref: kF
-        }), uF && (0, QF.jsx)(pF, {
-          target: oF,
-          placement: IF,
-          boxRef: iF,
-          children: (0, QF.jsx)(VF, {
-            ...sF
+        placement: qs = "right",
+        children: Ps,
+        ...as
+      } = ss;
+      const bs = is(as),
+        gs = (0, Ys.useRef)(null),
+        vs = (0, Ys.useRef)(null);
+      ts(as, bs, gs, vs);
+      const [Fs, zs] = (0, Ys.useState)(null), Xs = Ps.ref, ds = (0, Ys.useCallback)((ss => {
+        vs.current = ss, zs(ss), Os(Ms, ss), Os(Xs, ss)
+      }), [Ms, Xs]);
+      return (0, os.jsxs)(os.Fragment, {
+        children: [(0, Ys.cloneElement)(Ps, {
+          ref: ds
+        }), bs && (0, os.jsx)(Qs, {
+          target: Fs,
+          placement: qs,
+          boxRef: gs,
+          children: (0, os.jsx)(Gs, {
+            ...as
           })
         })]
       })
     }));
 
-    function MF(FF) {
-      const cF = BF(FF),
-        IF = (0, AF.useRef)(null);
-      return SF(FF, cF, IF, null), cF ? (0, uF.createPortal)((0, QF.jsx)("div", {
+    function Es(ss) {
+      const Ms = is(ss),
+        qs = (0, Ys.useRef)(null);
+      return ts(ss, Ms, qs, null), Ms ? (0, bs.createPortal)((0, os.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, QF.jsx)("div", {
-          ref: IF,
+        children: (0, os.jsx)("div", {
+          ref: qs,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, QF.jsx)(VF, {
-            ...FF
+          children: (0, os.jsx)(Gs, {
+            ...ss
           })
         })
-      }), (0, oF.k)()) : null
+      }), (0, Fs.i)()) : null
     }
   },
-  41556: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => KF
+  41592: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Ps
     });
-    class KF {
-      constructor(FF, cF, IF) {
-        this.YG = FF, this.beforeOpen = cF, this.afterClose = IF, this.open = !1, this.lY = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
-          this.isEnabled() && !this.lY && (this.open = !0, this.beforeOpen(this), this.emit())
+    class Ps {
+      constructor(ss, Ms, qs) {
+        this.ez = ss, this.beforeOpen = Ms, this.afterClose = qs, this.open = !1, this.kB = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
+          this.isEnabled() && !this.kB && (this.open = !0, this.beforeOpen(this), this.emit())
         }, this.close = () => {
           this.closePanel(!1)
         }, this.dismiss = () => {
@@ -293,187 +293,187 @@ export const modules = {
       showOrRefresh() {
         this.open ? this.emit() : this.show()
       }
-      closePanel(FF) {
-        this.open = !1, this.onClosed(), this.emit(), this.afterClose(FF)
+      closePanel(ss) {
+        this.open = !1, this.onClosed(), this.emit(), this.afterClose(ss)
       }
       onClosed() {}
       dispose() {
-        this.open = !1, this.emit(), this.lY = !0
+        this.open = !1, this.emit(), this.kB = !0
       }
       isEnabled() {
         return !0
       }
       emit() {
-        this.lY || (this.snapshot = this.buildSnapshot(), this.YG(this.snapshot))
+        this.kB || (this.snapshot = this.buildSnapshot(), this.ez(this.snapshot))
       }
     }
   },
-  39894: (FF, cF, IF) => {
-    IF.d(cF, {
-      B: () => XF,
-      F: () => yF,
-      I: () => TF,
-      L: () => lF,
-      c: () => bF,
-      d: () => CF,
-      h: () => iF,
-      k: () => PF,
-      m: () => DF,
-      p: () => pF,
-      t: () => qF,
-      u: () => aF,
-      x: () => eF,
-      y: () => dF
+  39876: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      B: () => Ts,
+      F: () => ls,
+      J: () => xs,
+      L: () => As,
+      b: () => vs,
+      d: () => Hs,
+      h: () => gs,
+      l: () => ks,
+      o: () => Ss,
+      s: () => Qs,
+      u: () => Is,
+      v: () => ns,
+      y: () => cs,
+      z: () => Ls
     });
-    var KF = IF(49);
-    const sF = {
+    var Ps = qs(36);
+    const as = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      AF = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      uF = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      iF = AF.filter((FF => "docsButton" !== FF)),
-      bF = uF.filter((FF => "aiHelperButton" !== FF)),
-      oF = "codeEditorTutorials",
-      rF = {
+      Ys = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      bs = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      gs = Ys.filter((ss => "docsButton" !== ss)),
+      vs = bs.filter((ss => "aiHelperButton" !== ss)),
+      Fs = "codeEditorTutorials",
+      zs = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      GF = {
+      Xs = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let kF = null,
-      QF = null;
-    const YF = new Set,
-      zF = new Set;
-    let BF = null;
-    const JF = new Set,
-      SF = new Set;
+    let ds = null,
+      os = null;
+    const Bs = new Set,
+      Os = new Set;
+    let is = null;
+    const Ds = new Set,
+      ts = new Set;
 
-    function VF() {
-      SF.forEach((FF => {
-        FF()
+    function Gs() {
+      ts.forEach((ss => {
+        ss()
       }))
     }
 
-    function tF() {
-      if (!kF) {
-        const FF = KF.g.getItem(oF);
-        kF = {
+    function Zs() {
+      if (!ds) {
+        const ss = Ps.h.getItem(Fs);
+        ds = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof FF && null !== FF ? FF : {}
+          ..."object" === typeof ss && null !== ss ? ss : {}
         }
       }
-      return kF
+      return ds
     }
 
-    function RF(FF) {
-      const cF = tF();
-      cF[FF] || (kF = {
-        ...cF,
-        [FF]: !0
-      }, KF.g.setItem(oF, kF))
+    function Us(ss) {
+      const Ms = Zs();
+      Ms[ss] || (ds = {
+        ...Ms,
+        [ss]: !0
+      }, Ps.h.setItem(Fs, ds))
     }
 
-    function pF(FF) {
-      return "docsOverview" === FF ? AF : "aiHelperOverview" === FF ? uF : QF ? sF[QF] : []
+    function Qs(ss) {
+      return "docsOverview" === ss ? Ys : "aiHelperOverview" === ss ? bs : os ? as[os] : []
     }
 
-    function fF(FF) {
-      return ("worldCodeButton" !== FF || !tF().worldCodeIntroShown) && !JF.has(FF)
+    function Ws(ss) {
+      return ("worldCodeButton" !== ss || !Zs().worldCodeIntroShown) && !Ds.has(ss)
     }
 
-    function MF(FF) {
-      var cF;
-      return (null === (cF = BF) || void 0 === cF ? void 0 : cF.name) === FF ? BF.stepsDone : YF
+    function Es(ss) {
+      var Ms;
+      return (null === (Ms = is) || void 0 === Ms ? void 0 : Ms.name) === ss ? is.stepsDone : Bs
     }
 
-    function eF(FF, cF) {
-      if (! function(FF) {
-          return BF ? BF.name === FF : "welcome" === FF
-        }(FF) || !fF(cF) || MF(FF).has(cF)) return !1;
-      if (BF) return !0;
-      const IF = rF[cF];
-      return IF ? !tF()[IF] || zF.has(cF) : !tF()[GF[FF]]
+    function cs(ss, Ms) {
+      if (! function(ss) {
+          return is ? is.name === ss : "welcome" === ss
+        }(ss) || !Ws(Ms) || Es(ss).has(Ms)) return !1;
+      if (is) return !0;
+      const qs = zs[Ms];
+      return qs ? !Zs()[qs] || Os.has(Ms) : !Zs()[Xs[ss]]
     }
 
-    function DF(FF) {
-      var cF;
-      return null !== (cF = pF(FF).find((cF => eF(FF, cF)))) && void 0 !== cF ? cF : null
+    function Ss(ss) {
+      var Ms;
+      return null !== (Ms = Qs(ss).find((Ms => cs(ss, Ms)))) && void 0 !== Ms ? Ms : null
     }
 
-    function LF(FF) {
-      var cF;
-      RF(GF[FF]), (null === (cF = BF) || void 0 === cF ? void 0 : cF.name) === FF && (BF = null)
+    function ps(ss) {
+      var Ms;
+      Us(Xs[ss]), (null === (Ms = is) || void 0 === Ms ? void 0 : Ms.name) === ss && (is = null)
     }
 
-    function CF(FF) {
-      const cF = (BF ? [BF.name] : ["welcome", "docsOverview"]).find((cF => DF(cF) === FF));
-      if (!cF) return;
-      MF(cF).add(FF);
-      const IF = rF[FF];
-      IF && (RF(IF), BF || zF.add(FF)), null === DF(cF) && LF(cF), VF()
+    function Hs(ss) {
+      const Ms = (is ? [is.name] : ["welcome", "docsOverview"]).find((Ms => Ss(Ms) === ss));
+      if (!Ms) return;
+      Es(Ms).add(ss);
+      const qs = zs[ss];
+      qs && (Us(qs), is || Os.add(ss)), null === Ss(Ms) && ps(Ms), Gs()
     }
 
-    function xF(FF, cF) {
-      const IF = pF(FF),
-        KF = MF(FF);
-      for (let sF = IF.indexOf(cF) - 1; sF >= 0; sF--)
-        if (KF.has(IF[sF]) && fF(IF[sF])) return IF[sF];
+    function Ks(ss, Ms) {
+      const qs = Qs(ss),
+        Ps = Es(ss);
+      for (let as = qs.indexOf(Ms) - 1; as >= 0; as--)
+        if (Ps.has(qs[as]) && Ws(qs[as])) return qs[as];
       return null
     }
 
-    function aF(FF, cF) {
-      return null !== xF(FF, cF)
+    function ns(ss, Ms) {
+      return null !== Ks(ss, Ms)
     }
 
-    function qF(FF, cF) {
-      const IF = xF(FF, cF);
-      IF && (MF(FF).delete(IF), VF())
+    function Is(ss, Ms) {
+      const qs = Ks(ss, Ms);
+      qs && (Es(ss).delete(qs), Gs())
     }
 
-    function PF(FF) {
-      LF(FF), "welcome" === FF && pF("welcome").forEach((FF => {
-        const cF = rF[FF];
-        cF && RF(cF)
-      })), VF()
+    function ks(ss) {
+      ps(ss), "welcome" === ss && Qs("welcome").forEach((ss => {
+        const Ms = zs[ss];
+        Ms && Us(Ms)
+      })), Gs()
     }
 
-    function TF(FF) {
-      BF = {
-        name: FF,
+    function xs(ss) {
+      is = {
+        name: ss,
         stepsDone: new Set
-      }, VF()
+      }, Gs()
     }
 
-    function dF() {
-      (BF || 0 !== YF.size || 0 !== zF.size) && (BF = null, YF.clear(), zF.clear(), VF())
+    function Ls() {
+      (is || 0 !== Bs.size || 0 !== Os.size) && (is = null, Bs.clear(), Os.clear(), Gs())
     }
 
-    function XF(FF, cF) {
-      const IF = cF ? FF : QF === FF ? null : QF;
-      IF !== QF && (QF = IF, VF())
+    function Ts(ss, Ms) {
+      const qs = Ms ? ss : os === ss ? null : os;
+      qs !== os && (os = qs, Gs())
     }
 
-    function yF(FF, cF) {
-      JF.has(FF) === cF && (cF ? JF.delete(FF) : JF.add(FF), VF())
+    function ls(ss, Ms) {
+      Ds.has(ss) === Ms && (Ms ? Ds.delete(ss) : Ds.add(ss), Gs())
     }
 
-    function lF(FF) {
-      return SF.add(FF), () => {
-        SF.delete(FF)
+    function As(ss) {
+      return ts.add(ss), () => {
+        ts.delete(ss)
       }
     }
   },
-  41576: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  41617: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

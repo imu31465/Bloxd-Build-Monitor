@@ -1,427 +1,427 @@
 export const id = 187;
 export const ids = [187, 250];
 export const modules = {
-  39232: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => BF,
-      h: () => QF,
-      i: () => zF
+  39130: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => is,
+      h: () => os,
+      k: () => Os
     });
-    var KF = IF(1294),
-      sF = IF.n(KF),
-      AF = IF(39251),
-      uF = IF(39247),
-      iF = IF(39266),
-      bF = IF(1393),
-      oF = IF(39237),
-      rF = IF(39262),
-      GF = IF(1490);
+    var Ps = qs(1345),
+      as = qs.n(Ps),
+      Ys = qs(39154),
+      bs = qs(39149),
+      gs = qs(39172),
+      vs = qs(1467),
+      Fs = qs(39136),
+      zs = qs(39166),
+      Xs = qs(1552);
 
-    function kF(FF) {
+    function ds(ss) {
       let {
-        achievementKey: cF,
-        unlockedAt: IF
-      } = FF;
+        achievementKey: Ms,
+        unlockedAt: qs
+      } = ss;
       const {
-        t: KF,
-        selectedLanguage: sF
-      } = (0, bF.F)(), iF = (0, AF.l)(cF), kF = uF.e.getDefinition(cF);
-      if (!iF || !kF) return null;
-      const QF = null === IF ? kF.title : `${kF.title}\n${KF("achievements:unlockedOn",{date:(0,rF.c)(sF.code,IF)})}`;
-      return (0, GF.jsx)("span", {
+        t: Ps,
+        selectedLanguage: as
+      } = (0, vs.H)(), gs = (0, Ys.k)(Ms), ds = bs.g.getDefinition(Ms);
+      if (!gs || !ds) return null;
+      const os = null === qs ? ds.title : `${ds.title}\n${Ps("achievements:unlockedOn",{date:(0,zs.b)(as.code,qs)})}`;
+      return (0, Xs.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: QF,
-        children: (0, GF.jsx)(oF.d, {
-          scope: iF.scope,
-          id: iF.name,
+        title: os,
+        children: (0, Xs.jsx)(Fs.b, {
+          scope: gs.scope,
+          id: gs.name,
           locked: !1
         })
       })
     }
 
-    function QF(FF) {
+    function os(ss) {
       let {
-        unlock: cF
-      } = FF;
+        unlock: Ms
+      } = ss;
       const {
-        t: IF
-      } = (0, bF.F)();
-      return null !== cF.achKey ? (0, GF.jsx)(kF, {
-        achievementKey: cF.achKey,
-        unlockedAt: cF.achUnlockedAt
-      }) : (0, GF.jsx)("span", {
+        t: qs
+      } = (0, vs.H)();
+      return null !== Ms.achKey ? (0, Xs.jsx)(ds, {
+        achievementKey: Ms.achKey,
+        unlockedAt: Ms.achUnlockedAt
+      }) : (0, Xs.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: IF("achievements:secretTitle"),
-        children: (0, GF.jsx)(YF, {
-          scope: cF.achScope
+        title: qs("achievements:secretTitle"),
+        children: (0, Xs.jsx)(Bs, {
+          scope: Ms.achScope
         })
       })
     }
 
-    function YF(FF) {
+    function Bs(ss) {
       let {
-        scope: cF
-      } = FF;
-      return (0, GF.jsx)(oF.d, {
-        scope: cF,
+        scope: Ms
+      } = ss;
+      return (0, Xs.jsx)(Fs.b, {
+        scope: Ms,
         id: "",
         locked: !1,
         hidden: !0
       })
     }
 
-    function zF(FF) {
-      return uF.e.getKnownKeys(FF)
+    function Os(ss) {
+      return bs.g.getKnownKeys(ss)
     }
 
-    function BF(FF) {
+    function is(ss) {
       let {
-        showcase: cF,
-        compact: IF = !1,
-        showsEmptySlots: KF = !1
-      } = FF;
-      const AF = zF(cF);
-      return (0, GF.jsx)("div", {
-        className: sF()("AchievementShowcaseBanner", {
-          Compact: IF
+        showcase: Ms,
+        compact: qs = !1,
+        showsEmptySlots: Ps = !1
+      } = ss;
+      const Ys = Os(Ms);
+      return (0, Xs.jsx)("div", {
+        className: as()("AchievementShowcaseBanner", {
+          Compact: qs
         }),
         children: Array.from({
-          length: KF ? iF.g : AF.length
-        }, ((FF, cF) => {
-          const KF = cF < AF.length ? AF[cF] : null,
-            iF = null === KF ? null : uF.e.getDefinition(KF);
-          return (0, GF.jsxs)("div", {
-            className: sF()("AchievementShowcaseSlot", {
-              Empty: null === iF
+          length: Ps ? gs.i : Ys.length
+        }, ((ss, Ms) => {
+          const Ps = Ms < Ys.length ? Ys[Ms] : null,
+            gs = null === Ps ? null : bs.g.getDefinition(Ps);
+          return (0, Xs.jsxs)("div", {
+            className: as()("AchievementShowcaseSlot", {
+              Empty: null === gs
             }),
-            children: [null !== KF && (0, GF.jsx)(kF, {
-              achievementKey: KF,
+            children: [null !== Ps && (0, Xs.jsx)(ds, {
+              achievementKey: Ps,
               unlockedAt: null
-            }), !IF && iF && (0, GF.jsx)("span", {
+            }), !qs && gs && (0, Xs.jsx)("span", {
               className: "AchievementShowcaseSlotTitle",
-              children: iF.title
+              children: gs.title
             })]
-          }, null !== KF && void 0 !== KF ? KF : `empty${cF}`)
+          }, null !== Ps && void 0 !== Ps ? Ps : `empty${Ms}`)
         }))
       })
     }
   },
-  54147: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      PlayerProfileAchievements: () => MF,
-      default: () => fF
+  54326: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      PlayerProfileAchievements: () => Es,
+      default: () => Ws
     });
-    IF(39227);
-    var KF = IF(83),
-      sF = IF(39293),
-      AF = IF(1393),
-      uF = IF(44396),
-      iF = IF(44405),
-      bF = IF(44400),
-      oF = IF(1590),
-      rF = IF(44323),
-      GF = IF(44331),
-      kF = IF(39278),
-      QF = IF(1490);
+    qs(39122);
+    var Ps = qs(60),
+      as = qs(39195),
+      Ys = qs(1467),
+      bs = qs(44517),
+      gs = qs(44525),
+      vs = qs(44519),
+      Fs = qs(1666),
+      zs = qs(44436),
+      Xs = qs(44440),
+      ds = qs(39184),
+      os = qs(1552);
 
-    function YF(FF) {
+    function Bs(ss) {
       let {
-        player: cF,
-        own: IF
-      } = FF;
-      const KF = (0, kF.k)({
-        ...(0, kF.e)(cF),
+        player: Ms,
+        own: qs
+      } = ss;
+      const Ps = (0, ds.g)({
+        ...(0, ds.b)(Ms),
         achAll: !0
       });
-      return (0, QF.jsx)(zF, {
-        name: cF.name,
-        state: KF,
-        own: IF
+      return (0, os.jsx)(Os, {
+        name: Ms.name,
+        state: Ps,
+        own: qs
       })
     }
 
-    function zF(FF) {
+    function Os(ss) {
       let {
-        name: cF,
-        state: IF,
-        own: KF = null
-      } = FF;
+        name: Ms,
+        state: qs,
+        own: Ps = null
+      } = ss;
       const {
-        t: sF
-      } = (0, AF.F)(), iF = (0, rF.e)(), oF = "loaded" === IF.status ? IF.response : null, kF = (0, bF.k)(oF, KF), {
-        snapshot: YF
-      } = kF, zF = {
-        claims: kF.claims,
-        saveShowcase: kF.saveShowcase,
-        rarities: iF,
+        t: as
+      } = (0, Ys.H)(), gs = (0, zs.e)(), Fs = "loaded" === qs.status ? qs.response : null, ds = (0, vs.f)(Fs, Ps), {
+        snapshot: Bs
+      } = ds, Os = {
+        claims: ds.claims,
+        saveShowcase: ds.saveShowcase,
+        rarities: gs,
         friends: null
       };
-      return (0, QF.jsxs)("div", {
+      return (0, os.jsxs)("div", {
         className: "PlayerAchievementsCabinet",
-        children: [(0, QF.jsxs)("div", {
+        children: [(0, os.jsxs)("div", {
           className: "PlayerAchievementsCabinetHeader",
-          children: [(0, QF.jsx)("span", {
+          children: [(0, os.jsx)("span", {
             className: "PlayerAchievementsCabinetTitle",
-            children: sF("achievements:playerAchievements", {
-              name: cF
+            children: as("achievements:playerAchievements", {
+              name: Ms
             })
-          }), YF && (0, QF.jsx)(uF.d, {
-            level: YF.level
+          }), Bs && (0, os.jsx)(bs.d, {
+            level: Bs.level
           })]
-        }), "loading" === IF.status && (0, QF.jsx)("div", {
+        }), "loading" === qs.status && (0, os.jsx)("div", {
           className: "PlayerAchievementsCabinetLoading"
-        }), ("failed" === IF.status || oF && !YF) && (0, QF.jsx)("div", {
+        }), ("failed" === qs.status || Fs && !Bs) && (0, os.jsx)("div", {
           className: "PlayerAchievementsCabinetNote",
-          children: sF("achievements:loadFailed")
-        }), YF && (0, QF.jsx)(GF.d, {
-          snapshot: YF,
-          context: zF
+          children: as("achievements:loadFailed")
+        }), Bs && (0, os.jsx)(Xs.d, {
+          snapshot: Bs,
+          context: Os
         })]
       })
     }
-    var BF = IF(44372),
-      JF = IF(39232),
-      SF = IF(39262),
-      VF = IF(39287),
-      tF = IF(1714),
-      RF = IF(44345);
+    var is = qs(44483),
+      Ds = qs(39130),
+      ts = qs(39166),
+      Gs = qs(39190),
+      Zs = qs(1785),
+      Us = qs(44459);
 
-    function pF(FF) {
+    function Qs(ss) {
       let {
-        claim: cF,
-        onClaim: IF
-      } = FF;
+        claim: Ms,
+        onClaim: qs
+      } = ss;
       const {
-        t: KF,
-        selectedLanguage: sF
-      } = (0, AF.F)(), uF = sF.code, iF = (0, RF.h)(cF.keys.join()), bF = cF.keys.length, oF = bF > 0, rF = (0, SF.H)(KF, uF, cF.xp);
-      let GF = null;
-      if (cF.inGames > 0) {
-        const FF = {
-          count: cF.inGames.toLocaleString(uF)
+        t: Ps,
+        selectedLanguage: as
+      } = (0, Ys.H)(), bs = as.code, gs = (0, Us.j)(Ms.keys.join()), vs = Ms.keys.length, Fs = vs > 0, zs = (0, ts.K)(Ps, bs, Ms.xp);
+      let Xs = null;
+      if (Ms.inGames > 0) {
+        const ss = {
+          count: Ms.inGames.toLocaleString(bs)
         };
-        GF = null === cF.inGameScope ? KF(oF ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", FF) : KF(oF ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
-          ...FF,
-          game: (0, SF.t)(KF, cF.inGameScope)
+        Xs = null === Ms.inGameScope ? Ps(Fs ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", ss) : Ps(Fs ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
+          ...ss,
+          game: (0, ts.u)(Ps, Ms.inGameScope)
         })
       }
-      return (0, QF.jsxs)("div", {
+      return (0, os.jsxs)("div", {
         className: "PlayerProfileAchievementsClaim",
-        children: [bF > 0 && (0, QF.jsx)(tF.m, {
+        children: [vs > 0 && (0, os.jsx)(Zs.j, {
           className: "PlayerProfileAchievementsClaimButton",
-          disabled: iF.claiming,
+          disabled: gs.claiming,
           onClick: () => {
-            iF.send((() => IF(cF.keys)))
+            gs.send((() => qs(Ms.keys)))
           },
-          children: [1 === bF ? KF("achievements:profileClaimOne") : KF("achievements:profileClaimMany", {
-            count: bF.toLocaleString(uF)
-          }), ...null === rF ? [] : [rF]].join(" \xb7 ")
-        }), iF.failed && (0, QF.jsx)("span", {
+          children: [1 === vs ? Ps("achievements:profileClaimOne") : Ps("achievements:profileClaimMany", {
+            count: vs.toLocaleString(bs)
+          }), ...null === zs ? [] : [zs]].join(" \xb7 ")
+        }), gs.failed && (0, os.jsx)("span", {
           className: "PlayerProfileAchievementsNote",
-          children: KF("achievements:claimFailed")
-        }), null !== GF && (0, QF.jsx)("span", {
+          children: Ps("achievements:claimFailed")
+        }), null !== Xs && (0, os.jsx)("span", {
           className: "PlayerProfileAchievementsNote",
-          children: GF
+          children: Xs
         })]
       })
     }
 
-    function fF(FF) {
+    function Ws(ss) {
       let {
-        player: cF,
-        isOwnProfile: IF
-      } = FF;
-      const KF = (0, kF.k)((0, kF.e)(cF));
-      return (0, QF.jsx)(MF, {
-        state: KF,
-        isOwnProfile: IF,
-        onClaim: iF.c,
+        player: Ms,
+        isOwnProfile: qs
+      } = ss;
+      const Ps = (0, ds.g)((0, ds.b)(Ms));
+      return (0, os.jsx)(Es, {
+        state: Ps,
+        isOwnProfile: qs,
+        onClaim: gs.b,
         onSeeAll: () => {
-          ! function(FF, cF) {
-            oF.NotificationProvider.showCustomPopup({
-              body: (0, QF.jsx)(YF, {
-                player: FF,
-                own: cF
+          ! function(ss, Ms) {
+            Fs.NotificationProvider.showCustomPopup({
+              body: (0, os.jsx)(Bs, {
+                player: ss,
+                own: Ms
               }),
               middleScreenPopupClassName: "PlayerAchievementsCabinetPopup"
             })
-          }(cF, IF ? bF.e : null)
+          }(Ms, qs ? vs.c : null)
         }
       })
     }
 
-    function MF(FF) {
-      var cF;
+    function Es(ss) {
+      var Ms;
       let {
-        state: IF,
-        isOwnProfile: KF,
-        onClaim: sF,
-        onSeeAll: uF
-      } = FF;
+        state: qs,
+        isOwnProfile: Ps,
+        onClaim: as,
+        onSeeAll: bs
+      } = ss;
       const {
-        t: iF
-      } = (0, AF.F)(), bF = "loaded" === IF.status ? IF.response.achView : void 0;
-      if (null === bF || bF && !(0, VF.p)(bF, KF)) return null;
-      const oF = "loaded" === IF.status && KF ? IF.response.achOwnClaimable : null;
-      return (0, QF.jsxs)("section", {
+        t: gs
+      } = (0, Ys.H)(), vs = "loaded" === qs.status ? qs.response.achView : void 0;
+      if (null === vs || vs && !(0, Gs.o)(vs, Ps)) return null;
+      const Fs = "loaded" === qs.status && Ps ? qs.response.achOwnClaimable : null;
+      return (0, os.jsxs)("section", {
         className: "PlayerProfileAchievements",
-        children: [(0, QF.jsx)("h2", {
+        children: [(0, os.jsx)("h2", {
           className: "PlayerProfileAchievementsTitle SmallTextBold",
-          children: iF("achievements:tab")
-        }), "loading" === IF.status && (0, QF.jsx)("div", {
+          children: gs("achievements:tab")
+        }), "loading" === qs.status && (0, os.jsx)("div", {
           className: "PlayerProfileAchievementsLoading"
-        }), "failed" === IF.status && (0, QF.jsx)("div", {
+        }), "failed" === qs.status && (0, os.jsx)("div", {
           className: "PlayerProfileAchievementsNote",
-          children: iF("achievements:loadFailed")
-        }), bF && ((null !== (cF = bF.achXp) && void 0 !== cF ? cF : 0) > 0 || (0, VF.o)(bF) ? (0, QF.jsx)(eF, {
-          view: bF,
-          isOwnProfile: KF,
-          claim: oF && (0, VF.h)(oF),
-          onClaim: sF,
-          onSeeAll: uF
-        }) : (0, QF.jsx)("div", {
+          children: gs("achievements:loadFailed")
+        }), vs && ((null !== (Ms = vs.achXp) && void 0 !== Ms ? Ms : 0) > 0 || (0, Gs.n)(vs) ? (0, os.jsx)(cs, {
+          view: vs,
+          isOwnProfile: Ps,
+          claim: Fs && (0, Gs.e)(Fs),
+          onClaim: as,
+          onSeeAll: bs
+        }) : (0, os.jsx)("div", {
           className: "PlayerProfileAchievementsNote",
-          children: iF("achievements:noRecordYet")
+          children: gs("achievements:noRecordYet")
         }))]
       })
     }
 
-    function eF(FF) {
-      var cF;
+    function cs(ss) {
+      var Ms;
       let {
-        view: IF,
-        isOwnProfile: iF,
-        claim: bF,
-        onClaim: oF,
-        onSeeAll: rF
-      } = FF;
+        view: qs,
+        isOwnProfile: gs,
+        claim: vs,
+        onClaim: Fs,
+        onSeeAll: zs
+      } = ss;
       const {
-        t: GF,
-        selectedLanguage: kF
-      } = (0, AF.F)(), [YF, zF] = (0, KF.useState)(!1), tF = (0, JF.i)(IF.achShowcase), RF = (0, VF.l)(IF), fF = (0, VF.k)(RF.length), MF = (0, VF.e)(IF);
-      return (0, QF.jsxs)("div", {
+        t: Xs,
+        selectedLanguage: ds
+      } = (0, Ys.H)(), [Bs, Os] = (0, Ps.useState)(!1), Zs = (0, Ds.k)(qs.achShowcase), Us = (0, Gs.j)(qs), Ws = (0, Gs.h)(Us.length), Es = (0, Gs.d)(qs);
+      return (0, os.jsxs)("div", {
         className: "PlayerProfileAchievementsBody",
-        children: [sF.e && (0, QF.jsx)(uF.d, {
-          level: (0, sF.l)(null !== (cF = IF.achXp) && void 0 !== cF ? cF : 0),
-          totalXp: iF ? IF.achXp : void 0
-        }), bF && (0, QF.jsx)(pF, {
-          claim: bF,
-          onClaim: oF
-        }), (tF.length > 0 || iF) && (0, QF.jsxs)("div", {
+        children: [as.e && (0, os.jsx)(bs.d, {
+          level: (0, as.j)(null !== (Ms = qs.achXp) && void 0 !== Ms ? Ms : 0),
+          totalXp: gs ? qs.achXp : void 0
+        }), vs && (0, os.jsx)(Qs, {
+          claim: vs,
+          onClaim: Fs
+        }), (Zs.length > 0 || gs) && (0, os.jsxs)("div", {
           className: "PlayerProfileAchievementsPennant",
-          children: [(0, QF.jsx)(JF.d, {
-            showcase: tF,
-            showsEmptySlots: iF
-          }), iF && 0 === tF.length && (0, QF.jsx)("div", {
+          children: [(0, os.jsx)(Ds.e, {
+            showcase: Zs,
+            showsEmptySlots: gs
+          }), gs && 0 === Zs.length && (0, os.jsx)("div", {
             className: "PlayerProfileAchievementsNote",
-            children: GF("achievements:showcaseHint")
+            children: Xs("achievements:showcaseHint")
           })]
-        }), RF.length > 0 && (0, QF.jsx)("div", {
+        }), Us.length > 0 && (0, os.jsx)("div", {
           className: "PlayerProfileAchievementsSets",
-          children: (YF ? RF : RF.slice(0, fF)).map((FF => (0, QF.jsxs)("div", {
+          children: (Bs ? Us : Us.slice(0, Ws)).map((ss => (0, os.jsxs)("div", {
             className: "PlayerProfileAchievementsSet",
-            children: [(0, QF.jsx)("span", {
+            children: [(0, os.jsx)("span", {
               className: "PlayerProfileAchievementsSetName",
-              children: (0, SF.t)(GF, FF.achScope)
-            }), (0, QF.jsx)(BF.b, {
-              value: FF.achUnlocked,
-              target: FF.achTotal,
+              children: (0, ts.u)(Xs, ss.achScope)
+            }), (0, os.jsx)(is.b, {
+              value: ss.achUnlocked,
+              target: ss.achTotal,
               compact: !0
             })]
-          }, FF.achScope)))
-        }), fF < RF.length && (0, QF.jsx)("button", {
+          }, ss.achScope)))
+        }), Ws < Us.length && (0, os.jsx)("button", {
           type: "button",
           className: "PlayerProfileAchievementsMore",
-          "aria-expanded": YF,
+          "aria-expanded": Bs,
           onClick: () => {
-            zF(!YF)
+            Os(!Bs)
           },
-          children: YF ? GF("achievements:showLess") : GF("achievements:moreGames", {
-            count: (RF.length - fF).toLocaleString(kF.code)
+          children: Bs ? Xs("achievements:showLess") : Xs("achievements:moreGames", {
+            count: (Us.length - Ws).toLocaleString(ds.code)
           })
-        }), MF.length > 0 && (0, QF.jsxs)("div", {
+        }), Es.length > 0 && (0, os.jsxs)("div", {
           className: "PlayerProfileAchievementsRecent",
-          children: [(0, QF.jsx)("span", {
+          children: [(0, os.jsx)("span", {
             className: "PlayerProfileAchievementsRecentLabel SmallTextLight",
-            children: GF("achievements:latest")
-          }), MF.map(((FF, cF) => {
-            var IF;
-            return (0, QF.jsx)(JF.h, {
-              unlock: FF
-            }, null !== (IF = FF.achKey) && void 0 !== IF ? IF : `secret${cF}`)
+            children: Xs("achievements:latest")
+          }), Es.map(((ss, Ms) => {
+            var qs;
+            return (0, os.jsx)(Ds.h, {
+              unlock: ss
+            }, null !== (qs = ss.achKey) && void 0 !== qs ? qs : `secret${Ms}`)
           }))]
-        }), (0, QF.jsx)("button", {
+        }), (0, os.jsx)("button", {
           type: "button",
           className: "PlayerProfileAchievementsSeeAll",
-          onClick: rF,
-          children: GF("achievements:seeAll")
+          onClick: zs,
+          children: Xs("achievements:seeAll")
         })]
       })
     }
   },
-  39287: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => kF,
-      h: () => bF,
-      k: () => GF,
-      l: () => oF,
-      o: () => uF,
-      p: () => iF
+  39190: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => ds,
+      e: () => vs,
+      h: () => Xs,
+      j: () => Fs,
+      n: () => bs,
+      o: () => gs
     });
-    var KF = IF(39247),
-      sF = IF(39241),
-      AF = IF(39251);
+    var Ps = qs(39149),
+      as = qs(39141),
+      Ys = qs(39154);
 
-    function uF(FF) {
-      return FF.achRecent.length > 0 || FF.achSets.some((FF => FF.achUnlocked > 0))
+    function bs(ss) {
+      return ss.achRecent.length > 0 || ss.achSets.some((ss => ss.achUnlocked > 0))
     }
 
-    function iF(FF, cF) {
-      var IF;
-      return cF || (null !== (IF = FF.achXp) && void 0 !== IF ? IF : 0) > 0 || uF(FF)
+    function gs(ss, Ms) {
+      var qs;
+      return Ms || (null !== (qs = ss.achXp) && void 0 !== qs ? qs : 0) > 0 || bs(ss)
     }
 
-    function bF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KF.e;
-      const IF = [],
-        uF = [];
-      let iF = 0;
-      for (const KF of FF) {
-        const FF = cF.getDefinition(KF);
-        FF && (cF.isClaimableIn(KF, []) ? (IF.push(KF), iF += (0, sF.Z)(FF)) : uF.push((0, AF.l)(KF).scope))
+    function vs(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ps.g;
+      const qs = [],
+        bs = [];
+      let gs = 0;
+      for (const Ps of ss) {
+        const ss = Ms.getDefinition(Ps);
+        ss && (Ms.isClaimableIn(Ps, []) ? (qs.push(Ps), gs += (0, as.P)(ss)) : bs.push((0, Ys.k)(Ps).scope))
       }
-      if (0 === IF.length && 0 === uF.length) return null;
-      const bF = new Set(uF);
+      if (0 === qs.length && 0 === bs.length) return null;
+      const vs = new Set(bs);
       return {
-        keys: IF,
-        xp: iF,
-        inGames: uF.length,
-        inGameScope: 1 === bF.size ? [...bF][0] : null
+        keys: qs,
+        xp: gs,
+        inGames: bs.length,
+        inGameScope: 1 === vs.size ? [...vs][0] : null
       }
     }
 
-    function oF(FF) {
-      return FF.achSets.filter((FF => FF.achScope !== sF.ab && FF.achUnlocked > 0)).sort(((FF, cF) => cF.achUnlocked - FF.achUnlocked || cF.achUnlocked / cF.achTotal - FF.achUnlocked / FF.achTotal))
+    function Fs(ss) {
+      return ss.achSets.filter((ss => ss.achScope !== as.V && ss.achUnlocked > 0)).sort(((ss, Ms) => Ms.achUnlocked - ss.achUnlocked || Ms.achUnlocked / Ms.achTotal - ss.achUnlocked / ss.achTotal))
     }
-    const rF = 4;
+    const zs = 4;
 
-    function GF(FF) {
-      return FF > rF + 1 ? rF : FF
+    function Xs(ss) {
+      return ss > zs + 1 ? zs : ss
     }
 
-    function kF(FF) {
-      return FF.achRecent.filter((cF => null === cF.achKey || !FF.achShowcase.includes(cF.achKey)))
+    function ds(ss) {
+      return ss.achRecent.filter((Ms => null === Ms.achKey || !ss.achShowcase.includes(Ms.achKey)))
     }
   },
-  10880: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF,
-      h: () => bF
+  10842: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => gs,
+      c: () => vs
     });
-    var KF = IF(26),
-      sF = IF(1582),
-      AF = IF(120);
-    const uF = {
+    var Ps = qs(25),
+      as = qs(1654),
+      Ys = qs(90);
+    const bs = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -469,36 +469,36 @@ export const modules = {
       }
     };
 
-    function iF() {
-      return (0, AF.isMobile)() && "function" === typeof navigator.vibrate
+    function gs() {
+      return (0, Ys.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const bF = new class {
-      constructor(FF) {
-        this.deps = FF, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const vs = new class {
+      constructor(ss) {
+        this.deps = ss, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(FF, cF) {
-        var IF;
+      play(ss, Ms) {
+        var qs;
         if (!this.deps.enabled()) return;
-        const KF = uF[FF],
-          sF = null !== cF && void 0 !== cF ? cF : KF.pattern;
-        if (null === sF) return void console.warn("No vibration pattern for", FF);
-        const AF = this.deps.now();
-        AF - this.lastAnyAt < 40 && KF.priority < this.playingPriority || AF - (null !== (IF = this.lastAt.get(FF)) && void 0 !== IF ? IF : -1 / 0) < KF.minGapMs || AF < this.playingUntil && KF.priority < this.playingPriority || (this.lastAt.set(FF, AF), this.lastAnyAt = AF, this.playingUntil = AF + sF.reduce(((FF, cF) => FF + cF), 0), this.playingPriority = KF.priority, this.deps.vibrate(sF))
+        const Ps = bs[ss],
+          as = null !== Ms && void 0 !== Ms ? Ms : Ps.pattern;
+        if (null === as) return void console.warn("No vibration pattern for", ss);
+        const Ys = this.deps.now();
+        Ys - this.lastAnyAt < 40 && Ps.priority < this.playingPriority || Ys - (null !== (qs = this.lastAt.get(ss)) && void 0 !== qs ? qs : -1 / 0) < Ps.minGapMs || Ys < this.playingUntil && Ps.priority < this.playingPriority || (this.lastAt.set(ss, Ys), this.lastAnyAt = Ys, this.playingUntil = Ys + as.reduce(((ss, Ms) => ss + Ms), 0), this.playingPriority = Ps.priority, this.deps.vibrate(as))
       }
     }({
-      vibrate: FF => {
-        navigator.vibrate([...FF])
+      vibrate: ss => {
+        navigator.vibrate([...ss])
       },
       now: () => performance.now(),
-      enabled: () => iF() && KF.c.get("isTouchScreen") && KF.c.get("clientEscMenuOptions").vibration && !(0, sF.f)()
+      enabled: () => gs() && Ps.d.get("isTouchScreen") && Ps.d.get("clientEscMenuOptions").vibration && !(0, as.h)()
     })
   },
-  36578: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => KF
+  36531: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ps
     });
-    const KF = 10
+    const Ps = 10
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

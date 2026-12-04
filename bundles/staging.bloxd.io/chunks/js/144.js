@@ -1,152 +1,152 @@
 export const id = 144;
 export const ids = [144];
 export const modules = {
-  39618: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => uF,
-      c: () => AF
+  39561: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => bs,
+      c: () => Ys
     });
-    var KF = IF(2029);
-    let sF = !1;
+    var Ps = qs(2114);
+    let as = !1;
 
-    function AF(FF) {
-      sF = FF
+    function Ys(ss) {
+      as = ss
     }
 
-    function uF() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return sF || (0, KF.isTextEntry)(FF)
-    }
-  },
-  10734: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => uF,
-      g: () => AF
-    });
-    var KF = IF(2276);
-    const sF = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      AF = FF => "string" === typeof FF.icon && "" !== FF.icon && "string" === typeof FF.keycode && sF.test(FF.keycode),
-      uF = FF => "Space" === FF ? "_" : KF.k[FF]
-  },
-  39515: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => sF,
-      f: () => AF
-    });
-    let KF = !1;
-
-    function sF() {
-      return KF
-    }
-
-    function AF(FF) {
-      return KF !== FF && (KF = FF, !0)
+    function bs() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return as || (0, Ps.isTextEntry)(ss)
     }
   },
-  42981: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => KF
+  10691: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => bs,
+      f: () => Ys
     });
-    class KF {
-      constructor(FF) {
-        this.events = FF, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+    var Ps = qs(2359);
+    const as = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      Ys = ss => "string" === typeof ss.icon && "" !== ss.icon && "string" === typeof ss.keycode && as.test(ss.keycode),
+      bs = ss => "Space" === ss ? "_" : Ps.g[ss]
+  },
+  39474: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => as,
+      f: () => Ys
+    });
+    let Ps = !1;
+
+    function as() {
+      return Ps
+    }
+
+    function Ys(ss) {
+      return Ps !== ss && (Ps = ss, !0)
+    }
+  },
+  43044: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ps
+    });
+    class Ps {
+      constructor(ss) {
+        this.events = ss, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
       }
-      addSample(FF, cF) {
-        if (null === FF) return this.recent.length = 0, void this.endEpisode(cF);
-        if (this.sampleSum += FF, this.sampleCount++, this.recent.push(FF), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, FF), this.episode.sum += FF, this.episode.count++), this.recent.length < 5) return;
-        const IF = function(FF) {
-          let cF = 0;
-          for (const IF of FF) cF += IF;
-          return cF / FF.length
+      addSample(ss, Ms) {
+        if (null === ss) return this.recent.length = 0, void this.endEpisode(Ms);
+        if (this.sampleSum += ss, this.sampleCount++, this.recent.push(ss), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, ss), this.episode.sum += ss, this.episode.count++), this.recent.length < 5) return;
+        const qs = function(ss) {
+          let Ms = 0;
+          for (const qs of ss) Ms += qs;
+          return Ms / ss.length
         }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? IF : Math.min(this.minWindowAvg, IF), null === this.episode && IF < 20 ? (this.episode = {
-          startedAtMs: cF - 5e3,
+        this.minWindowAvg = null === this.minWindowAvg ? qs : Math.min(this.minWindowAvg, qs), null === this.episode && qs < 20 ? (this.episode = {
+          startedAtMs: Ms - 5e3,
           minFps: Math.min(...this.recent),
-          sum: 5 * IF,
+          sum: 5 * qs,
           count: 5
-        }, this.events.onEpisodeStarted(IF)) : null !== this.episode && IF >= 25 && this.endEpisode(cF)
+        }, this.events.onEpisodeStarted(qs)) : null !== this.episode && qs >= 25 && this.endEpisode(Ms)
       }
-      endEpisode(FF) {
+      endEpisode(ss) {
         if (null === this.episode) return;
         const {
-          startedAtMs: cF,
-          minFps: IF,
-          sum: KF,
-          count: sF
+          startedAtMs: Ms,
+          minFps: qs,
+          sum: Ps,
+          count: as
         } = this.episode;
         this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: cF,
-          durationMs: FF - cF,
-          minFps: AF(IF),
-          avgFps: AF(KF / sF)
+          startedAtMs: Ms,
+          durationMs: ss - Ms,
+          minFps: Ys(qs),
+          avgFps: Ys(Ps / as)
         })
       }
       getTags() {
         return null === this.minWindowAvg ? null : {
-          fps_min_bucket: sF(this.minWindowAvg),
-          fps_avg_bucket: sF(this.sampleSum / this.sampleCount)
+          fps_min_bucket: as(this.minWindowAvg),
+          fps_avg_bucket: as(this.sampleSum / this.sampleCount)
         }
       }
     }
 
-    function sF(FF) {
-      return FF < 15 ? "<15" : FF < 30 ? "15-30" : FF < 50 ? "30-50" : "50+"
+    function as(ss) {
+      return ss < 15 ? "<15" : ss < 30 ? "15-30" : ss < 50 ? "30-50" : "50+"
     }
 
-    function AF(FF) {
-      return Math.round(10 * FF) / 10
+    function Ys(ss) {
+      return Math.round(10 * ss) / 10
     }
   },
-  42959: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => sF
+  43034: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => as
     });
-    var KF = IF(1524);
+    var Ps = qs(1585);
 
-    function sF(FF) {
-      if ("error" === FF.type) {
+    function as(ss) {
+      if ("error" === ss.type) {
         const {
-          error: cF,
-          filename: IF
-        } = FF;
-        return cF instanceof Error && (IF.startsWith(window.location.origin) || IF.startsWith("wasm://"))
+          error: Ms,
+          filename: qs
+        } = ss;
+        return Ms instanceof Error && (qs.startsWith(window.location.origin) || qs.startsWith("wasm://"))
       }
-      const cF = FF.reason;
-      if (cF instanceof Error) {
-        var IF;
-        const FF = `${cF.name}: ${cF.message}`;
-        return !(0, KF.q)(null !== (IF = cF.stack) && void 0 !== IF ? IF : "") && !(0, KF.l)(FF) && !(0, KF.m)(FF)
+      const Ms = ss.reason;
+      if (Ms instanceof Error) {
+        var qs;
+        const ss = `${Ms.name}: ${Ms.message}`;
+        return !(0, Ps.m)(null !== (qs = Ms.stack) && void 0 !== qs ? qs : "") && !(0, Ps.i)(ss) && !(0, Ps.l)(ss)
       }
-      return "string" === typeof cF && !(0, KF.l)(cF)
+      return "string" === typeof Ms && !(0, Ps.i)(Ms)
     }
   },
-  42965: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => LF
+  43036: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => ps
     });
-    var KF = IF(26),
-      sF = IF(2331),
-      AF = IF(39515),
-      uF = IF(34),
-      iF = IF(1905),
-      bF = IF(42677),
-      oF = IF(39618),
-      rF = IF(10734),
-      GF = IF(2266),
-      kF = IF(49),
-      QF = IF(42909),
-      YF = IF(2272),
-      zF = IF(8335),
-      BF = IF(4374);
-    const JF = [...Object.values(YF.k).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      SF = [
+    var Ps = qs(25),
+      as = qs(2402),
+      Ys = qs(39474),
+      bs = qs(28),
+      gs = qs(1985),
+      vs = qs(42757),
+      Fs = qs(39561),
+      zs = qs(10691),
+      Xs = qs(2348),
+      ds = qs(36),
+      os = qs(42985),
+      Bs = qs(2355),
+      Os = qs(8226),
+      is = qs(4394);
+    const Ds = [...Object.values(Bs.h).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      ts = [
         [1, "Mouse1"],
         [4, "Mouse2"],
         [2, "Mouse3"],
         [8, "Mouse4"],
         [16, "Mouse5"]
       ],
-      VF = {
+      Gs = {
         forward: "forward",
         backward: "backward",
         left: "left",
@@ -158,25 +158,25 @@ export const modules = {
         "alt-fire": "secondary",
         "mid-fire": "middle"
       };
-    class tF {
-      constructor(FF) {
-        this.source = FF, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.nu = new Uint8Array(zF.d.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.buttonsDownWhileTyping = 0, this.pointersDown = new Map, this.keyTable = null, FF.onBindingsChanged((() => {
+    class Zs {
+      constructor(ss) {
+        this.source = ss, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.fb = new Uint8Array(Os.c.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.buttonsDownWhileTyping = 0, this.pointersDown = new Map, this.keyTable = null, ss.onBindingsChanged((() => {
           this.keyTable = null
         }))
       }
-      onKey(FF) {
-        return pF(this.keyListeners, FF)
+      onKey(ss) {
+        return Qs(this.keyListeners, ss)
       }
-      onUnboundKey(FF) {
-        return this.onKey(((cF, IF, KF, sF, AF, uF) => {
-          IF && sF && !KF && FF(cF, uF)
+      onUnboundKey(ss) {
+        return this.onKey(((Ms, qs, Ps, as, Ys, bs) => {
+          qs && as && !Ps && ss(Ms, bs)
         }))
       }
-      onActions(FF) {
-        return pF(this.actionsListeners, FF)
+      onActions(ss) {
+        return Qs(this.actionsListeners, ss)
       }
-      onPointerLock(FF) {
-        return pF(this.pointerLockListeners, FF)
+      onPointerLock(ss) {
+        return Qs(this.pointerLockListeners, ss)
       }
       getActionBits() {
         return this.actionBits
@@ -186,246 +186,246 @@ export const modules = {
       }
       isHeld() {
         if (0 !== this.actionBits) return !0;
-        const FF = this.source.now();
-        for (const [cF, IF] of this.pointersDown) {
-          if (FF - IF < BF.l) return !0;
-          this.pointersDown.delete(cF)
+        const ss = this.source.now();
+        for (const [Ms, qs] of this.pointersDown) {
+          if (ss - qs < is.f) return !0;
+          this.pointersDown.delete(Ms)
         }
         return !1
       }
-      listen(FF, cF) {
-        this.typingTarget = cF.activeElement, this.typing = this.source.isTyping(cF.activeElement), this.pointerLocked = null !== cF.pointerLockElement;
-        const IF = {
+      listen(ss, Ms) {
+        this.typingTarget = Ms.activeElement, this.typing = this.source.isTyping(Ms.activeElement), this.pointerLocked = null !== Ms.pointerLockElement;
+        const qs = {
           capture: !0,
           passive: !0
         };
-        FF.addEventListener("keydown", (FF => {
-          this.updateTyping(RF(FF)), FF.isComposing || this.typing || this.keyDown(FF.code, FF.altKey || FF.ctrlKey || FF.metaKey)
-        }), IF), FF.addEventListener("keyup", (FF => {
-          this.typing || ("MetaLeft" === FF.code || "MetaRight" === FF.code ? this.releaseAll() : this.keyUp((0, zF.h)(FF.code)))
-        }), IF);
-        const KF = FF => {
-          "pointerdown" === FF.type ? this.pointersDown.set(FF.pointerId, this.source.now()) : "pointerup" === FF.type && this.pointersDown.delete(FF.pointerId), "mouse" === FF.pointerType && FF.isTrusted && (this.typing && this.updateTyping(this.typingTarget), this.setMouseButtons(FF.buttons, FF.altKey || FF.ctrlKey || FF.metaKey))
+        ss.addEventListener("keydown", (ss => {
+          this.updateTyping(Us(ss)), ss.isComposing || this.typing || this.keyDown(ss.code, ss.altKey || ss.ctrlKey || ss.metaKey)
+        }), qs), ss.addEventListener("keyup", (ss => {
+          this.typing || ("MetaLeft" === ss.code || "MetaRight" === ss.code ? this.releaseAll() : this.keyUp((0, Os.d)(ss.code)))
+        }), qs);
+        const Ps = ss => {
+          "pointerdown" === ss.type ? this.pointersDown.set(ss.pointerId, this.source.now()) : "pointerup" === ss.type && this.pointersDown.delete(ss.pointerId), "mouse" === ss.pointerType && ss.isTrusted && (this.typing && this.updateTyping(this.typingTarget), this.setMouseButtons(ss.buttons, ss.altKey || ss.ctrlKey || ss.metaKey))
         };
-        FF.addEventListener("pointerdown", KF, IF), FF.addEventListener("pointermove", KF, IF), FF.addEventListener("pointerup", KF, IF), FF.addEventListener("pointercancel", (FF => {
-          this.pointersDown.delete(FF.pointerId)
-        }), IF), FF.addEventListener("focusin", (FF => {
-          this.updateTyping(RF(FF))
-        }), IF), FF.addEventListener("focusout", (FF => {
-          this.updateTyping(FF.relatedTarget)
-        }), IF), FF.addEventListener("blur", (cF => {
-          cF.target === FF && this.releaseAll()
-        }), IF), cF.addEventListener("visibilitychange", (() => {
-          cF.hidden && this.releaseAll()
-        })), cF.addEventListener("pointerlockchange", (() => {
-          const FF = null !== cF.pointerLockElement;
-          if (FF !== this.pointerLocked) {
-            this.pointerLocked = FF;
-            const cF = this.source.now();
-            for (const IF of this.pointerLockListeners) IF(FF, cF)
+        ss.addEventListener("pointerdown", Ps, qs), ss.addEventListener("pointermove", Ps, qs), ss.addEventListener("pointerup", Ps, qs), ss.addEventListener("pointercancel", (ss => {
+          this.pointersDown.delete(ss.pointerId)
+        }), qs), ss.addEventListener("focusin", (ss => {
+          this.updateTyping(Us(ss))
+        }), qs), ss.addEventListener("focusout", (ss => {
+          this.updateTyping(ss.relatedTarget)
+        }), qs), ss.addEventListener("blur", (Ms => {
+          Ms.target === ss && this.releaseAll()
+        }), qs), Ms.addEventListener("visibilitychange", (() => {
+          Ms.hidden && this.releaseAll()
+        })), Ms.addEventListener("pointerlockchange", (() => {
+          const ss = null !== Ms.pointerLockElement;
+          if (ss !== this.pointerLocked) {
+            this.pointerLocked = ss;
+            const Ms = this.source.now();
+            for (const qs of this.pointerLockListeners) qs(ss, Ms)
           }
         }))
       }
-      keyDown(FF, cF) {
-        const IF = (0, zF.h)(FF);
-        if (0 !== this.nu[IF]) return;
-        const KF = this.source.isInPlay(),
-          sF = KF ? this.getKeyTable() : null,
-          AF = null === sF || cF || 1 === sF.bound[IF],
-          uF = null !== sF && 0 !== sF.actionBits[IF];
-        this.nu[IF] = 1 + (AF ? 1 : 0) + (KF ? 2 : 0) + (uF ? 4 : 0), this.heldCount++, this.emit(IF, !0, AF, KF, uF), uF && this.updateActionBits()
+      keyDown(ss, Ms) {
+        const qs = (0, Os.d)(ss);
+        if (0 !== this.fb[qs]) return;
+        const Ps = this.source.isInPlay(),
+          as = Ps ? this.getKeyTable() : null,
+          Ys = null === as || Ms || 1 === as.bound[qs],
+          bs = null !== as && 0 !== as.actionBits[qs];
+        this.fb[qs] = 1 + (Ys ? 1 : 0) + (Ps ? 2 : 0) + (bs ? 4 : 0), this.heldCount++, this.emit(qs, !0, Ys, Ps, bs), bs && this.updateActionBits()
       }
-      keyUp(FF) {
-        this.release(FF) && this.updateActionBits()
+      keyUp(ss) {
+        this.release(ss) && this.updateActionBits()
       }
-      setMouseButtons(FF, cF) {
-        const IF = this.typing ? 0 : this.buttonsDownWhileTyping & FF;
-        this.buttonsDownWhileTyping &= this.typing ? FF : 0;
-        const KF = FF ^ this.mouseButtons | IF;
-        if (0 !== KF) {
-          this.mouseButtons = FF;
-          for (const [IF, sF] of SF) 0 !== (KF & IF) && (0 === (FF & IF) ? this.keyUp((0, zF.h)(sF)) : this.typing ? this.buttonsDownWhileTyping |= IF : this.source.isInPlay() && this.keyDown(sF, cF))
+      setMouseButtons(ss, Ms) {
+        const qs = this.typing ? 0 : this.buttonsDownWhileTyping & ss;
+        this.buttonsDownWhileTyping &= this.typing ? ss : 0;
+        const Ps = ss ^ this.mouseButtons | qs;
+        if (0 !== Ps) {
+          this.mouseButtons = ss;
+          for (const [qs, as] of ts) 0 !== (Ps & qs) && (0 === (ss & qs) ? this.keyUp((0, Os.d)(as)) : this.typing ? this.buttonsDownWhileTyping |= qs : this.source.isInPlay() && this.keyDown(as, Ms))
         }
       }
       releaseAll() {
         this.pointersDown.clear();
-        let FF = !1;
-        for (let cF = 0; this.heldCount > 0 && cF < this.nu.length; cF++) FF = this.release(cF) || FF;
-        this.mouseButtons = 0, this.buttonsDownWhileTyping = 0, FF && this.updateActionBits()
+        let ss = !1;
+        for (let Ms = 0; this.heldCount > 0 && Ms < this.fb.length; Ms++) ss = this.release(Ms) || ss;
+        this.mouseButtons = 0, this.buttonsDownWhileTyping = 0, ss && this.updateActionBits()
       }
-      release(FF) {
-        const cF = this.nu[FF];
-        if (0 === cF) return !1;
-        this.nu[FF] = 0, this.heldCount--;
-        const IF = 0 !== (cF - 1 & 2);
-        return this.emit(FF, !1, 0 !== (cF - 1 & 1), IF, 0 !== (cF - 1 & 4)), IF
+      release(ss) {
+        const Ms = this.fb[ss];
+        if (0 === Ms) return !1;
+        this.fb[ss] = 0, this.heldCount--;
+        const qs = 0 !== (Ms - 1 & 2);
+        return this.emit(ss, !1, 0 !== (Ms - 1 & 1), qs, 0 !== (Ms - 1 & 4)), qs
       }
       updateActionBits() {
-        let FF = 0;
+        let ss = 0;
         if (this.heldCount > 0) {
-          const cF = this.getKeyTable().actionBits;
-          for (let IF = 0; IF < this.nu.length; IF++) {
-            const KF = this.nu[IF];
-            0 !== KF && 0 !== (KF - 1 & 2) && (FF |= cF[IF])
+          const Ms = this.getKeyTable().actionBits;
+          for (let qs = 0; qs < this.fb.length; qs++) {
+            const Ps = this.fb[qs];
+            0 !== Ps && 0 !== (Ps - 1 & 2) && (ss |= Ms[qs])
           }
         }
-        if (FF === this.actionBits) return;
-        this.actionBits = FF;
-        const cF = this.source.now();
-        for (const IF of this.actionsListeners) IF(FF, cF)
+        if (ss === this.actionBits) return;
+        this.actionBits = ss;
+        const Ms = this.source.now();
+        for (const qs of this.actionsListeners) qs(ss, Ms)
       }
       getKeyTable() {
-        return this.keyTable ??= function(FF, cF) {
-          const IF = new Uint8Array(zF.d.length),
-            KF = new Uint16Array(zF.d.length);
-          IF[0] = 1;
-          for (const sF of JF) IF[(0, zF.h)(sF)] = 1;
-          for (const [sF, AF] of Object.entries(FF)) {
-            if (cF.has(sF)) continue;
-            const FF = VF[sF],
-              uF = void 0 === FF ? 0 : (0, zF.n)(FF);
-            for (const cF of AF) {
-              const FF = (0, zF.h)(cF);
-              IF[FF] = 1, 0 !== FF && (KF[FF] |= uF)
+        return this.keyTable ??= function(ss, Ms) {
+          const qs = new Uint8Array(Os.c.length),
+            Ps = new Uint16Array(Os.c.length);
+          qs[0] = 1;
+          for (const as of Ds) qs[(0, Os.d)(as)] = 1;
+          for (const [as, Ys] of Object.entries(ss)) {
+            if (Ms.has(as)) continue;
+            const ss = Gs[as],
+              bs = void 0 === ss ? 0 : (0, Os.i)(ss);
+            for (const Ms of Ys) {
+              const ss = (0, Os.d)(Ms);
+              qs[ss] = 1, 0 !== ss && (Ps[ss] |= bs)
             }
           }
           return {
-            bound: IF,
-            actionBits: KF
+            bound: qs,
+            actionBits: Ps
           }
         }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
       }
-      updateTyping(FF) {
-        this.typingTarget = FF, this.setTyping(this.source.isTyping(FF))
+      updateTyping(ss) {
+        this.typingTarget = ss, this.setTyping(this.source.isTyping(ss))
       }
-      setTyping(FF) {
-        FF && !this.typing && (this.typing = !0, this.releaseAll()), this.typing = FF
+      setTyping(ss) {
+        ss && !this.typing && (this.typing = !0, this.releaseAll()), this.typing = ss
       }
-      emit(FF, cF, IF, KF, sF) {
-        const AF = zF.d[FF],
-          uF = this.source.now();
-        for (const iF of this.keyListeners) iF(AF, cF, IF, KF, sF, uF)
+      emit(ss, Ms, qs, Ps, as) {
+        const Ys = Os.c[ss],
+          bs = this.source.now();
+        for (const gs of this.keyListeners) gs(Ys, Ms, qs, Ps, as, bs)
       }
     }
 
-    function RF(FF) {
-      var cF;
-      return null !== (cF = FF.composedPath()[0]) && void 0 !== cF ? cF : FF.target
+    function Us(ss) {
+      var Ms;
+      return null !== (Ms = ss.composedPath()[0]) && void 0 !== Ms ? Ms : ss.target
     }
 
-    function pF(FF, cF) {
-      return FF.push(cF), () => {
-        const IF = FF.indexOf(cF); - 1 !== IF && FF.splice(IF, 1)
+    function Qs(ss, Ms) {
+      return ss.push(Ms), () => {
+        const qs = ss.indexOf(Ms); - 1 !== qs && ss.splice(qs, 1)
       }
     }
-    const fF = "replayInput",
-      MF = new Set([...GF.y, ...GF.k].filter((FF => "replayViewerOpen" !== FF && "toggleFreeCam" !== FF)));
-    let eF = null;
+    const Ws = "replayInput",
+      Es = new Set([...Xs.E, ...Xs.p].filter((ss => "replayViewerOpen" !== ss && "toggleFreeCam" !== ss)));
+    let cs = null;
 
-    function DF() {
-      var FF;
-      return (null !== (FF = sF.b.get("customButtons")) && void 0 !== FF ? FF : []).filter(rF.g).map((FF => FF.keycode))
+    function Ss() {
+      var ss;
+      return (null !== (ss = as.d.get("customButtons")) && void 0 !== ss ? ss : []).filter(zs.f).map((ss => ss.keycode))
     }
 
-    function LF() {
-      return null === eF && "0" !== String(kF.g.getItem(fF)) && (eF = new tF({
-        isInPlay: () => "inGame" === KF.c.get("gameState") && !(0, iF.n)() && !(0, AF.e)(),
-        isTyping: oF.b,
+    function ps() {
+      return null === cs && "0" !== String(ds.h.getItem(Ws)) && (cs = new Zs({
+        isInPlay: () => "inGame" === Ps.d.get("gameState") && !(0, gs.p)() && !(0, Ys.e)(),
+        isTyping: Fs.b,
         getBindings: () => ({
-          ...GF.u,
-          customButtons: DF(),
-          pageKeys: (0, bF.e)()
+          ...Xs.z,
+          customButtons: Ss(),
+          pageKeys: (0, vs.g)()
         }),
-        ignoredActions: MF,
-        onBindingsChanged: FF => {
-          uF.k.subscribe("customBindingsChanged", FF), sF.b.subscribe("customButtons", FF), sF.b.subscribeReset(FF), (0, bF.f)(FF)
+        ignoredActions: Es,
+        onBindingsChanged: ss => {
+          bs.l.subscribe("customBindingsChanged", ss), as.d.subscribe("customButtons", ss), as.d.subscribeReset(ss), (0, vs.j)(ss)
         },
-        now: QF.d
-      }), eF.listen(window, document)), eF
+        now: os.c
+      }), cs.listen(window, document)), cs
     }
   },
-  42677: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => uF,
-      e: () => iF,
-      f: () => bF
+  42757: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => bs,
+      g: () => gs,
+      j: () => vs
     });
-    const KF = new Map,
-      sF = [];
+    const Ps = new Map,
+      as = [];
 
-    function AF() {
-      for (const FF of sF) FF()
+    function Ys() {
+      for (const ss of as) ss()
     }
 
-    function uF(FF) {
-      var cF;
-      return KF.set(FF, (null !== (cF = KF.get(FF)) && void 0 !== cF ? cF : 0) + 1), AF(), () => {
-        const cF = KF.get(FF) - 1;
-        0 === cF ? KF.delete(FF) : KF.set(FF, cF), AF()
+    function bs(ss) {
+      var Ms;
+      return Ps.set(ss, (null !== (Ms = Ps.get(ss)) && void 0 !== Ms ? Ms : 0) + 1), Ys(), () => {
+        const Ms = Ps.get(ss) - 1;
+        0 === Ms ? Ps.delete(ss) : Ps.set(ss, Ms), Ys()
       }
     }
 
-    function iF() {
-      return [...KF.keys()]
+    function gs() {
+      return [...Ps.keys()]
     }
 
-    function bF(FF) {
-      sF.push(FF)
+    function vs(ss) {
+      as.push(ss)
     }
   },
-  8326: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => KF,
-      c: () => AF,
-      g: () => sF,
-      k: () => uF,
-      o: () => bF,
-      p: () => iF
+  8214: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ps,
+      g: () => Ys,
+      h: () => as,
+      j: () => bs,
+      l: () => vs,
+      m: () => gs
     });
-    const KF = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      sF = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      AF = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      uF = 3;
+    const Ps = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      as = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      Ys = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      bs = 3;
 
-    function iF(FF) {
-      return void 0 === FF ? -1 : sF.indexOf(FF)
+    function gs(ss) {
+      return void 0 === ss ? -1 : as.indexOf(ss)
     }
 
-    function bF(FF, cF) {
-      return iF(cF) > iF(FF) ? cF : FF
+    function vs(ss, Ms) {
+      return gs(Ms) > gs(ss) ? Ms : ss
     }
   },
-  8335: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => KF,
-      h: () => AF,
-      l: () => iF,
-      n: () => oF
+  8226: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => Ps,
+      d: () => Ys,
+      g: () => gs,
+      i: () => Fs
     });
-    const KF = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((FF => `Key${FF}`)), ...Array.from({
+    const Ps = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((ss => `Key${ss}`)), ...Array.from({
         length: 10
-      }, ((FF, cF) => `Digit${cF}`)), ...Array.from({
+      }, ((ss, Ms) => `Digit${Ms}`)), ...Array.from({
         length: 12
-      }, ((FF, cF) => `F${cF+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+      }, ((ss, Ms) => `F${Ms+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
         length: 10
-      }, ((FF, cF) => `Numpad${cF}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      sF = new Map(KF.map(((FF, cF) => [FF, cF])));
+      }, ((ss, Ms) => `Numpad${Ms}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      as = new Map(Ps.map(((ss, Ms) => [ss, Ms])));
 
-    function AF(FF) {
-      var cF;
-      return null !== (cF = sF.get(FF)) && void 0 !== cF ? cF : 0
+    function Ys(ss) {
+      var Ms;
+      return null !== (Ms = as.get(ss)) && void 0 !== Ms ? Ms : 0
     }
-    const uF = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+    const bs = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
 
-    function iF(FF) {
-      return /^Key[A-Z]$/.test(FF) ? "letter" : /^(Digit|Numpad)\d$/.test(FF) ? "digit" : uF.has(FF) ? "symbol" : null
+    function gs(ss) {
+      return /^Key[A-Z]$/.test(ss) ? "letter" : /^(Digit|Numpad)\d$/.test(ss) ? "digit" : bs.has(ss) ? "symbol" : null
     }
-    const bF = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+    const vs = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
 
-    function oF(FF) {
-      return 1 << bF.indexOf(FF)
+    function Fs(ss) {
+      return 1 << vs.indexOf(ss)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

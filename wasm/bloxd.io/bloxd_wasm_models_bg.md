@@ -1,14 +1,12 @@
 # WASM module: `bloxd_wasm_models_bg`
 
-> environment **bloxd.io** · build `tjvbl.ddc90569` · analyzed 2026-12-05T01:44:51+09:00
-> source: https://bloxd.io/static/media/bloxd_wasm_models_bg.08f5788639a4b0c63f70.wasm
-> 479,395 bytes (468.2 KB) · sha256 `ada32179b2873b03…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **bloxd.io** · build `03psyh.04fd175c` · analyzed 2026-12-05T02:36:47+09:00
+> source: https://bloxd.io/static/media/bloxd_wasm_models_bg.dfb4a83aa2684fcc77a8.wasm
+> 479,395 bytes (468.2 KB) · sha256 `05fca761815eedf6…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 479,353 → 479,395 bytes (+42)
-- data bytes 76,904 → 76,946
-- name-section module id `c4ab3828efafa396.893` → `da74d8530f1148ed.893` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- name-section module id `da74d8530f1148ed.893` → `44052c1d726ca7f3.893` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/22 names kept (identifier names are randomly assigned per build; compare signatures instead)
 
 ## Overview
@@ -23,7 +21,7 @@
 | Data segments / bytes | 195 / 76,946 |
 | Element segments / entries | 1 / 46 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `da74d8530f1148ed.893` |
+| name-section module id | `44052c1d726ca7f3.893` |
 | Sections | 12 |
 
 ## Sections
@@ -53,11 +51,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `lR77.vNpz` | func | `(i32) -> ()` |
-| 1 | `lR77.AUp8` | func | `(i32) -> ()` |
-| 2 | `lR77.ib2J` | func | `(i32 i32) -> ()` |
-| 3 | `lR77.N59c` | func | `(i32 i32) -> (i32)` |
-| 4 | `lR77.dzoE` | func | `(i32 i32) -> ()` |
+| 0 | `kBec.zAwt` | func | `(i32) -> ()` |
+| 1 | `kBec.vNbR` | func | `(i32) -> ()` |
+| 2 | `kBec.nXEl` | func | `(i32 i32) -> ()` |
+| 3 | `kBec.KhHp` | func | `(i32 i32) -> (i32)` |
+| 4 | `kBec.QX2L` | func | `(i32 i32) -> ()` |
 
 ## Exports
 
@@ -65,28 +63,28 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `VRRG` | func | 220 | `(i32) -> ()` |
-| `GUJq` | func | 290 | `(i32) -> (i32)` |
-| `OjV9` | func | 49 | `() -> (i32)` |
-| `Zu9L` | func | 252 | `(i32 i32 i32 i32) -> (i32 i32)` |
-| `wnoH` | global | 2 | `` |
-| `Dqvm` | func | 245 | `() -> ()` |
-| `yiiM` | func | 256 | `(i32 i32 i32) -> (i32 i32)` |
-| `aQoJ` | func | 291 | `(i32) -> ()` |
-| `aXU4` | func | 267 | `() -> (i32)` |
-| `ws2z` | func | 258 | `() -> (i32 i32)` |
-| `Y6M5` | func | 248 | `(i32 i32 i32 i32) -> (i32)` |
-| `ZSZJ` | global | 1 | `` |
-| `urYe` | func | 293 | `() -> (i32)` |
-| `b3w7` | func | 273 | `(i32 i32 i32) -> ()` |
-| `cNkX` | func | 213 | `(i32) -> (i32)` |
-| `h2Fr` | func | 93 | `() -> (i32)` |
-| `BuJD` | func | 137 | `(i32 i32) -> ()` |
-| `UJQw` | func | 245 | `() -> ()` |
-| `ne5f` | func | 152 | `() -> (i32)` |
+| `zEoQ` | func | 252 | `(i32 i32 i32 i32) -> (i32 i32)` |
+| `jf9d` | func | 273 | `(i32 i32 i32) -> ()` |
+| `HWsI` | func | 137 | `(i32 i32) -> ()` |
+| `XMKN` | func | 267 | `() -> (i32)` |
+| `d6lb` | func | 256 | `(i32 i32 i32) -> (i32 i32)` |
+| `ewdC` | func | 246 | `(i32 i32) -> (i32)` |
+| `q025` | func | 245 | `() -> ()` |
+| `OEaw` | func | 93 | `() -> (i32)` |
+| `skW9` | global | 1 | `` |
+| `eP2s` | func | 213 | `(i32) -> (i32)` |
+| `JbJk` | func | 293 | `() -> (i32)` |
+| `VKCB` | func | 258 | `() -> (i32 i32)` |
 | `memory` | memory | 0 | `` |
-| `fzA5` | func | 246 | `(i32 i32) -> (i32)` |
-| `bJOm` | func | 74 | `() -> (i32)` |
+| `m3Pc` | func | 74 | `() -> (i32)` |
+| `jvSR` | func | 245 | `() -> ()` |
+| `QagU` | func | 248 | `(i32 i32 i32 i32) -> (i32)` |
+| `tTay` | func | 49 | `() -> (i32)` |
+| `FY5N` | func | 152 | `() -> (i32)` |
+| `dOvI` | func | 291 | `(i32) -> ()` |
+| `XDOk` | global | 2 | `` |
+| `dvxb` | func | 220 | `(i32) -> ()` |
+| `NeC4` | func | 290 | `(i32) -> (i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 

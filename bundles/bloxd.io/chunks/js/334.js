@@ -1,121 +1,121 @@
 export const id = 334;
 export const ids = [334];
 export const modules = {
-  44058: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => bF,
-      f: () => iF,
-      i: () => uF
+  44156: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => vs,
+      f: () => gs,
+      g: () => bs
     });
-    var KF = IF(44060),
-      sF = IF(6506),
-      AF = IF(44067);
+    var Ps = qs(44160),
+      as = qs(6510),
+      Ys = qs(44162);
 
-    function uF(FF) {
-      return FF.payloadKind === sF.bc.Msgpack ? (0, KF.e)(FF.payload) : void 0
+    function bs(ss) {
+      return ss.payloadKind === as.Bc.Msgpack ? (0, Ps.e)(ss.payload) : void 0
     }
 
-    function iF(FF, cF) {
-      if (cF.payloadKind === sF.bc.Bytes || cF.payloadKind === sF.bc.MsgpackBin) return (0, AF.c)(FF, cF.payload)
+    function gs(ss, Ms) {
+      if (Ms.payloadKind === as.Bc.Bytes || Ms.payloadKind === as.Bc.MsgpackBin) return (0, Ys.e)(ss, Ms.payload)
     }
 
-    function bF(FF) {
-      return null !== FF && "object" === typeof FF
+    function vs(ss) {
+      return null !== ss && "object" === typeof ss
     }
   },
-  44073: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => GF,
-      g: () => kF,
-      h: () => QF,
-      l: () => rF,
-      o: () => BF
+  44171: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => Xs,
+      e: () => ds,
+      h: () => os,
+      j: () => zs,
+      n: () => is
     });
-    var KF = IF(6506),
-      sF = IF(39055);
-    const AF = new Map,
-      uF = new Set,
-      iF = new Set;
-    let bF = 0,
-      oF = 0;
+    var Ps = qs(6510),
+      as = qs(38966);
+    const Ys = new Map,
+      bs = new Set,
+      gs = new Set;
+    let vs = 0,
+      Fs = 0;
 
-    function rF(FF, cF) {
-      let IF = AF.get(FF);
-      return IF || (IF = new Set, AF.set(FF, IF)), IF.add(cF), () => {
-        IF.delete(cF)
+    function zs(ss, Ms) {
+      let qs = Ys.get(ss);
+      return qs || (qs = new Set, Ys.set(ss, qs)), qs.add(Ms), () => {
+        qs.delete(Ms)
       }
     }
 
-    function GF() {
-      return 0 !== bF
+    function Xs() {
+      return 0 !== vs
     }
 
-    function kF(FF) {
-      return uF.add(FF), () => {
-        uF.delete(FF)
+    function ds(ss) {
+      return bs.add(ss), () => {
+        bs.delete(ss)
       }
     }
 
-    function QF(FF) {
-      return iF.add(FF), () => {
-        iF.delete(FF)
+    function os(ss) {
+      return gs.add(ss), () => {
+        gs.delete(ss)
       }
     }
-    const YF = "A raw message listener threw";
+    const Bs = "A raw message listener threw";
 
-    function zF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uF;
-      for (const KF of cF) try {
-        KF()
-      } catch (IF) {
-        FF ? (0, sF.l)(IF, YF) : console.error(YF, IF)
+    function Os(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bs;
+      for (const Ps of Ms) try {
+        Ps()
+      } catch (qs) {
+        ss ? (0, as.i)(qs, Bs) : console.error(Bs, qs)
       }
     }
-    const BF = {
-      fire: function(FF) {
-        if ("connection" === FF.type) {
-          const cF = FF.phase === KF.E.Activated && FF.conn !== bF && FF.conn > oF,
-            IF = (FF.phase === KF.E.Left || FF.phase === KF.E.Closed) && FF.conn === bF;
-          return void(cF || IF ? (bF = cF ? FF.conn : 0, zF(!0)) : FF.phase === KF.E.Resumed && 0 !== bF && FF.conn > oF && (bF = FF.conn, zF(!0, iF)))
+    const is = {
+      fire: function(ss) {
+        if ("connection" === ss.type) {
+          const Ms = ss.phase === Ps.G.Activated && ss.conn !== vs && ss.conn > Fs,
+            qs = (ss.phase === Ps.G.Left || ss.phase === Ps.G.Closed) && ss.conn === vs;
+          return void(Ms || qs ? (vs = Ms ? ss.conn : 0, Os(!0)) : ss.phase === Ps.G.Resumed && 0 !== vs && ss.conn > Fs && (vs = ss.conn, Os(!0, gs)))
         }
-        const cF = AF.get(FF.FG);
-        if (cF && FF.conn === bF && 0 !== bF)
-          for (const KF of cF) try {
-            KF(FF)
-          } catch (IF) {
-            (0, sF.l)(IF, YF)
+        const Ms = Ys.get(ss.pz);
+        if (Ms && ss.conn === vs && 0 !== vs)
+          for (const Ps of Ms) try {
+            Ps(ss)
+          } catch (qs) {
+            (0, as.i)(qs, Bs)
           }
       },
-      close: function(FF) {
-        oF = Math.max(oF, FF, bF), 0 !== bF && (bF = 0, zF(!1))
+      close: function(ss) {
+        Fs = Math.max(Fs, ss, vs), 0 !== vs && (vs = 0, Os(!1))
       }
     }
   },
-  44060: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => sF,
-      g: () => rF
+  44160: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => as,
+      f: () => zs
     });
-    const KF = new TextDecoder;
+    const Ps = new TextDecoder;
 
-    function sF(FF) {
-      const cF = new AF(FF),
-        IF = cF.value();
-      if (cF.at !== FF.length) throw new Error(`msgpack: ${FF.length-cF.at} bytes after the value`);
-      return IF
+    function as(ss) {
+      const Ms = new Ys(ss),
+        qs = Ms.value();
+      if (Ms.at !== ss.length) throw new Error(`msgpack: ${ss.length-Ms.at} bytes after the value`);
+      return qs
     }
-    class AF {
-      constructor(FF) {
-        this.bytes = FF, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(FF.buffer, FF.byteOffset, FF.byteLength)
+    class Ys {
+      constructor(ss) {
+        this.bytes = ss, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ss.buffer, ss.byteOffset, ss.byteLength)
       }
       value() {
-        const FF = this.u8();
-        if (FF <= 127) return FF;
-        if (FF >= 224) return FF - 256;
-        if (FF >= 128 && FF <= 143) return this.map(15 & FF);
-        if (FF >= 144 && FF <= 159) return this.array(15 & FF);
-        if (FF >= 160 && FF <= 191) return this.str(31 & FF);
-        switch (FF) {
+        const ss = this.u8();
+        if (ss <= 127) return ss;
+        if (ss >= 224) return ss - 256;
+        if (ss >= 128 && ss <= 143) return this.map(15 & ss);
+        if (ss >= 144 && ss <= 159) return this.array(15 & ss);
+        if (ss >= 160 && ss <= 191) return this.str(31 & ss);
+        switch (ss) {
           case 192:
             return null;
           case 194:
@@ -179,13 +179,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${FF.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${ss.toString(16)} at ${this.at-1}`)
         }
       }
-      take(FF) {
-        const cF = this.at;
-        if (cF + FF > this.bytes.length) throw new Error(`msgpack: ${FF} bytes past the end at ${cF}`);
-        return this.at = cF + FF, cF
+      take(ss) {
+        const Ms = this.at;
+        if (Ms + ss > this.bytes.length) throw new Error(`msgpack: ${ss} bytes past the end at ${Ms}`);
+        return this.at = Ms + ss, Ms
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -196,931 +196,931 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(FF) {
-        const cF = this.take(8);
-        return FF ? this.view.getBigInt64(cF, !1) : this.view.getBigUint64(cF, !1)
+      int64(ss) {
+        const Ms = this.take(8);
+        return ss ? this.view.getBigInt64(Ms, !1) : this.view.getBigUint64(Ms, !1)
       }
-      str(FF) {
-        const cF = this.take(FF),
-          IF = this.bytes;
-        if (FF < 16) {
-          let sF = "";
-          for (let AF = cF; AF < cF + FF; AF++) {
-            const uF = IF[AF];
-            if (uF >= 128) return KF.decode(IF.subarray(cF, cF + FF));
-            sF += String.fromCharCode(uF)
+      str(ss) {
+        const Ms = this.take(ss),
+          qs = this.bytes;
+        if (ss < 16) {
+          let as = "";
+          for (let Ys = Ms; Ys < Ms + ss; Ys++) {
+            const bs = qs[Ys];
+            if (bs >= 128) return Ps.decode(qs.subarray(Ms, Ms + ss));
+            as += String.fromCharCode(bs)
           }
-          return sF
+          return as
         }
-        return KF.decode(IF.subarray(cF, cF + FF))
+        return Ps.decode(qs.subarray(Ms, Ms + ss))
       }
-      bin(FF) {
-        const cF = this.take(FF);
-        return this.bytes.subarray(cF, cF + FF)
+      bin(ss) {
+        const Ms = this.take(ss);
+        return this.bytes.subarray(Ms, Ms + ss)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(FF) {
+      array(ss) {
         this.enter();
-        const cF = [];
-        for (let IF = 0; IF < FF; IF++) cF.push(this.value());
-        return this.depth--, cF
+        const Ms = [];
+        for (let qs = 0; qs < ss; qs++) Ms.push(this.value());
+        return this.depth--, Ms
       }
-      map(FF) {
+      map(ss) {
         this.enter();
-        const cF = {};
-        for (let IF = 0; IF < FF; IF++) {
-          const FF = this.value(),
-            IF = this.value();
-          cF["__proto__" === FF ? "__proto_" : String(FF)] = IF
+        const Ms = {};
+        for (let qs = 0; qs < ss; qs++) {
+          const ss = this.value(),
+            qs = this.value();
+          Ms["__proto__" === ss ? "__proto_" : String(ss)] = qs
         }
-        return this.depth--, cF
+        return this.depth--, Ms
       }
-      ext(FF) {
-        const cF = this.view.getInt8(this.take(1)),
-          IF = this.take(FF);
-        if (0 !== cF) {
-          if (-1 === cF) {
-            if (1 === FF) return new Date(NaN);
-            if (4 === FF) return new Date(1e3 * this.view.getUint32(IF, !1));
-            if (8 === FF) {
-              const FF = this.view.getUint32(IF, !1),
-                cF = FF >>> 2,
-                KF = 4294967296 * (3 & FF) + this.view.getUint32(IF + 4, !1);
-              return new Date(1e3 * KF + cF / 1e6)
+      ext(ss) {
+        const Ms = this.view.getInt8(this.take(1)),
+          qs = this.take(ss);
+        if (0 !== Ms) {
+          if (-1 === Ms) {
+            if (1 === ss) return new Date(NaN);
+            if (4 === ss) return new Date(1e3 * this.view.getUint32(qs, !1));
+            if (8 === ss) {
+              const ss = this.view.getUint32(qs, !1),
+                Ms = ss >>> 2,
+                Ps = 4294967296 * (3 & ss) + this.view.getUint32(qs + 4, !1);
+              return new Date(1e3 * Ps + Ms / 1e6)
             }
-            if (12 === FF) {
-              const FF = this.view.getUint32(IF, !1),
-                cF = 4294967296 * this.view.getInt32(IF + 4, !1) + this.view.getUint32(IF + 8, !1);
-              return new Date(1e3 * cF + FF / 1e6)
+            if (12 === ss) {
+              const ss = this.view.getUint32(qs, !1),
+                Ms = 4294967296 * this.view.getInt32(qs + 4, !1) + this.view.getUint32(qs + 8, !1);
+              return new Date(1e3 * Ms + ss / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${cF} of ${FF} bytes`)
+          throw new Error(`msgpack: ext type ${Ms} of ${ss} bytes`)
         }
       }
     }
-    const uF = new TextEncoder,
-      iF = -(2n ** 63n),
-      bF = 2n ** 63n - 1n,
-      oF = 2n ** 64n - 1n;
+    const bs = new TextEncoder,
+      gs = -(2n ** 63n),
+      vs = 2n ** 63n - 1n,
+      Fs = 2n ** 64n - 1n;
 
-    function rF(FF) {
-      const cF = new GF;
-      return cF.value(FF, 0), cF.bytes()
+    function zs(ss) {
+      const Ms = new Xs;
+      return Ms.value(ss, 0), Ms.bytes()
     }
-    class GF {
+    class Xs {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(FF, cF) {
-        if (cF > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof FF) {
+      value(ss, Ms) {
+        if (Ms > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof ss) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(FF ? 195 : 194);
+            return void this.u8(ss ? 195 : 194);
           case "number":
-            return void this.number(FF);
+            return void this.number(ss);
           case "bigint":
-            return void this.bigint(FF);
+            return void this.bigint(ss);
           case "string":
-            return void this.string(FF);
+            return void this.string(ss);
           case "object":
-            if (null === FF) this.u8(192);
-            else if (FF instanceof Uint8Array) this.head(FF.length, 196, -1, 197, 198), this.room(FF.length), this.buf.set(FF, this.at), this.at += FF.length;
-            else if (Array.isArray(FF)) {
-              this.head(FF.length, 220, 144, 220, 221);
-              for (const IF of FF) this.value(IF, cF + 1)
+            if (null === ss) this.u8(192);
+            else if (ss instanceof Uint8Array) this.head(ss.length, 196, -1, 197, 198), this.room(ss.length), this.buf.set(ss, this.at), this.at += ss.length;
+            else if (Array.isArray(ss)) {
+              this.head(ss.length, 220, 144, 220, 221);
+              for (const qs of ss) this.value(qs, Ms + 1)
             } else {
-              var IF, KF;
-              if (Object.getPrototypeOf(FF) !== Object.prototype && null !== Object.getPrototypeOf(FF)) throw new Error(`msgpack: can't encode a ${null!==(IF=null===(KF=FF.constructor)||void 0===KF?void 0:KF.name)&&void 0!==IF?IF:"object"}`);
+              var qs, Ps;
+              if (Object.getPrototypeOf(ss) !== Object.prototype && null !== Object.getPrototypeOf(ss)) throw new Error(`msgpack: can't encode a ${null!==(qs=null===(Ps=ss.constructor)||void 0===Ps?void 0:Ps.name)&&void 0!==qs?qs:"object"}`);
               {
-                const IF = Object.keys(FF);
-                this.head(IF.length, 222, 128, 222, 223);
-                for (const KF of IF) this.string(KF), this.value(FF[KF], cF + 1)
+                const qs = Object.keys(ss);
+                this.head(qs.length, 222, 128, 222, 223);
+                for (const Ps of qs) this.string(Ps), this.value(ss[Ps], Ms + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof FF)
+            throw new Error("msgpack: can't encode a " + typeof ss)
         }
       }
-      number(FF) {
-        Number.isInteger(FF) && FF >= -2147483648 && FF <= 4294967295 ? FF >= 0 ? FF < 128 ? this.u8(FF) : FF < 256 ? (this.u8(204), this.u8(FF)) : FF < 65536 ? (this.u8(205), this.u16(FF)) : (this.u8(206), this.u32(FF)) : FF >= -32 ? this.u8(FF + 256) : FF >= -128 ? (this.u8(208), this.u8(FF + 256)) : FF >= -32768 ? (this.u8(209), this.u16(FF + 65536)) : (this.u8(210), this.u32(FF >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, FF, !1), this.at += 8)
+      number(ss) {
+        Number.isInteger(ss) && ss >= -2147483648 && ss <= 4294967295 ? ss >= 0 ? ss < 128 ? this.u8(ss) : ss < 256 ? (this.u8(204), this.u8(ss)) : ss < 65536 ? (this.u8(205), this.u16(ss)) : (this.u8(206), this.u32(ss)) : ss >= -32 ? this.u8(ss + 256) : ss >= -128 ? (this.u8(208), this.u8(ss + 256)) : ss >= -32768 ? (this.u8(209), this.u16(ss + 65536)) : (this.u8(210), this.u32(ss >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ss, !1), this.at += 8)
       }
-      bigint(FF) {
-        const cF = FF >= iF && FF <= bF;
-        if (!cF && (FF < 0n || FF > oF)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(cF ? 211 : 207), this.room(8), cF ? this.view.setBigInt64(this.at, FF, !1) : this.view.setBigUint64(this.at, FF, !1), this.at += 8
+      bigint(ss) {
+        const Ms = ss >= gs && ss <= vs;
+        if (!Ms && (ss < 0n || ss > Fs)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(Ms ? 211 : 207), this.room(8), Ms ? this.view.setBigInt64(this.at, ss, !1) : this.view.setBigUint64(this.at, ss, !1), this.at += 8
       }
-      string(FF) {
-        const cF = uF.encode(FF);
-        this.head(cF.length, 217, 160, 218, 219), this.room(cF.length), this.buf.set(cF, this.at), this.at += cF.length
+      string(ss) {
+        const Ms = bs.encode(ss);
+        this.head(Ms.length, 217, 160, 218, 219), this.room(Ms.length), this.buf.set(Ms, this.at), this.at += Ms.length
       }
-      head(FF, cF, IF, KF, sF) {
-        IF >= 0 && FF < (160 === IF ? 32 : 16) ? this.u8(IF | FF) : cF !== KF && FF < 256 ? (this.u8(cF), this.u8(FF)) : FF < 65536 ? (this.u8(KF), this.u16(FF)) : (this.u8(sF), this.u32(FF))
+      head(ss, Ms, qs, Ps, as) {
+        qs >= 0 && ss < (160 === qs ? 32 : 16) ? this.u8(qs | ss) : Ms !== Ps && ss < 256 ? (this.u8(Ms), this.u8(ss)) : ss < 65536 ? (this.u8(Ps), this.u16(ss)) : (this.u8(as), this.u32(ss))
       }
-      room(FF) {
-        if (this.at + FF <= this.buf.length) return;
-        let cF = 2 * this.buf.length;
-        for (; cF < this.at + FF;) cF *= 2;
-        const IF = new Uint8Array(cF);
-        IF.set(this.buf.subarray(0, this.at)), this.buf = IF, this.view = new DataView(IF.buffer)
+      room(ss) {
+        if (this.at + ss <= this.buf.length) return;
+        let Ms = 2 * this.buf.length;
+        for (; Ms < this.at + ss;) Ms *= 2;
+        const qs = new Uint8Array(Ms);
+        qs.set(this.buf.subarray(0, this.at)), this.buf = qs, this.view = new DataView(qs.buffer)
       }
-      u8(FF) {
-        this.room(1), this.buf[this.at++] = FF
+      u8(ss) {
+        this.room(1), this.buf[this.at++] = ss
       }
-      u16(FF) {
-        this.room(2), this.view.setUint16(this.at, FF, !1), this.at += 2
+      u16(ss) {
+        this.room(2), this.view.setUint16(this.at, ss, !1), this.at += 2
       }
-      u32(FF) {
-        this.room(4), this.view.setUint32(this.at, FF, !1), this.at += 4
+      u32(ss) {
+        this.room(4), this.view.setUint32(this.at, ss, !1), this.at += 4
       }
     }
   },
-  44067: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => uF
+  44162: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => bs
     });
-    var KF = IF(44055);
-    const sF = new TextDecoder("utf-8", {
+    var Ps = qs(44153);
+    const as = new TextDecoder("utf-8", {
       ignoreBOM: !0
     });
-    class AF {
-      constructor(FF) {
-        this.buf = FF, this.at = 0, this.view = null
+    class Ys {
+      constructor(ss) {
+        this.buf = ss, this.at = 0, this.view = null
       }
       bool() {
         return 0 !== this.u8()
       }
       long() {
-        let FF = this.u8(),
-          cF = 127 & FF,
-          IF = 128;
-        for (; 128 & FF;) {
-          if (IF > 2 ** 63) throw new RangeError("avro: varint too long");
-          FF = this.u8(), cF += (127 & FF) * IF, IF *= 128
+        let ss = this.u8(),
+          Ms = 127 & ss,
+          qs = 128;
+        for (; 128 & ss;) {
+          if (qs > 2 ** 63) throw new RangeError("avro: varint too long");
+          ss = this.u8(), Ms += (127 & ss) * qs, qs *= 128
         }
-        return cF % 2 === 1 ? -(cF + 1) / 2 : cF / 2
+        return Ms % 2 === 1 ? -(Ms + 1) / 2 : Ms / 2
       }
       float() {
-        const FF = this.take(4);
-        return this.floats().getFloat32(FF, !0)
+        const ss = this.take(4);
+        return this.floats().getFloat32(ss, !0)
       }
       double() {
-        const FF = this.take(8);
-        return this.floats().getFloat64(FF, !0)
+        const ss = this.take(8);
+        return this.floats().getFloat64(ss, !0)
       }
       str() {
-        const FF = this.size(),
-          cF = this.take(FF),
-          IF = cF + FF;
-        if (FF <= 32) {
-          let FF = "";
-          for (let KF = cF; KF < IF; KF++) {
-            const AF = this.buf[KF];
-            if (AF >= 128) return sF.decode(this.buf.subarray(cF, IF));
-            FF += String.fromCharCode(AF)
+        const ss = this.size(),
+          Ms = this.take(ss),
+          qs = Ms + ss;
+        if (ss <= 32) {
+          let ss = "";
+          for (let Ps = Ms; Ps < qs; Ps++) {
+            const Ys = this.buf[Ps];
+            if (Ys >= 128) return as.decode(this.buf.subarray(Ms, qs));
+            ss += String.fromCharCode(Ys)
           }
-          return FF
+          return ss
         }
-        return sF.decode(this.buf.subarray(cF, IF))
+        return as.decode(this.buf.subarray(Ms, qs))
       }
       bytes() {
         return this.fixed(this.size())
       }
-      fixed(FF) {
-        const cF = this.take(FF);
-        return this.buf.slice(cF, cF + FF)
+      fixed(ss) {
+        const Ms = this.take(ss);
+        return this.buf.slice(Ms, Ms + ss)
       }
-      index(FF) {
-        const cF = this.long();
-        if (!(cF >= 0 && cF < FF)) throw new RangeError(`avro: index ${cF} of ${FF}`);
-        return cF
+      index(ss) {
+        const Ms = this.long();
+        if (!(Ms >= 0 && Ms < ss)) throw new RangeError(`avro: index ${Ms} of ${ss}`);
+        return Ms
       }
-      pG(FF) {
-        const cF = [];
-        for (let IF = this.long(); 0 !== IF; IF = this.long()) {
-          IF = this.block(IF);
-          for (let KF = 0; KF < IF; KF++) cF.push(FF(this))
+      rz(ss) {
+        const Ms = [];
+        for (let qs = this.long(); 0 !== qs; qs = this.long()) {
+          qs = this.block(qs);
+          for (let Ps = 0; Ps < qs; Ps++) Ms.push(ss(this))
         }
-        return cF
+        return Ms
       }
-      map(FF) {
-        const cF = {};
-        for (let IF = this.long(); 0 !== IF; IF = this.long()) {
-          IF = this.block(IF);
-          for (let KF = 0; KF < IF; KF++) {
-            cF[this.str()] = FF(this)
+      map(ss) {
+        const Ms = {};
+        for (let qs = this.long(); 0 !== qs; qs = this.long()) {
+          qs = this.block(qs);
+          for (let Ps = 0; Ps < qs; Ps++) {
+            Ms[this.str()] = ss(this)
           }
         }
-        return cF
+        return Ms
       }
       end() {
         if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
       }
-      block(FF) {
-        let cF = FF;
-        if (cF < 0 && (cF = -cF, this.long()), cF > this.buf.length - this.at) throw new RangeError(`avro: block of ${cF} items in ${this.buf.length-this.at} bytes`);
-        return cF
+      block(ss) {
+        let Ms = ss;
+        if (Ms < 0 && (Ms = -Ms, this.long()), Ms > this.buf.length - this.at) throw new RangeError(`avro: block of ${Ms} items in ${this.buf.length-this.at} bytes`);
+        return Ms
       }
       floats() {
         return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
       }
       size() {
-        const FF = this.long();
-        if (FF < 0) throw new RangeError(`avro: length ${FF}`);
-        return FF
+        const ss = this.long();
+        if (ss < 0) throw new RangeError(`avro: length ${ss}`);
+        return ss
       }
       u8() {
-        const FF = this.buf[this.at];
-        if (void 0 === FF) throw new RangeError("avro: truncated");
-        return this.at++, FF
+        const ss = this.buf[this.at];
+        if (void 0 === ss) throw new RangeError("avro: truncated");
+        return this.at++, ss
       }
-      take(FF) {
-        const cF = this.at;
-        if (FF > this.buf.length - cF) throw new RangeError("avro: truncated");
-        return this.at = cF + FF, cF
+      take(ss) {
+        const Ms = this.at;
+        if (ss > this.buf.length - Ms) throw new RangeError("avro: truncated");
+        return this.at = Ms + ss, Ms
       }
     }
 
-    function uF(FF, cF) {
-      const IF = new AF(cF),
-        sF = (0, KF.gb)(FF, IF);
-      return IF.end(), sF
+    function bs(ss, Ms) {
+      const qs = new Ys(Ms),
+        as = (0, Ps.jb)(ss, qs);
+      return qs.end(), as
     }
   },
-  44055: (FF, cF, IF) => {
-    IF.d(cF, {
-      $: () => zF,
-      C: () => LF,
-      E: () => sF,
-      I: () => iF,
-      M: () => QF,
-      O: () => eF,
-      P: () => MF,
-      Q: () => pF,
-      R: () => rF,
-      S: () => GF,
-      U: () => DF,
-      Y: () => YF,
-      _: () => VF,
-      db: () => bF,
-      e: () => RF,
-      g: () => BF,
-      gb: () => CF,
-      i: () => JF,
-      j: () => SF,
-      m: () => fF,
-      o: () => KF,
-      p: () => AF,
-      q: () => tF,
-      u: () => kF,
-      w: () => oF,
-      z: () => uF
+  44153: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      $: () => Bs,
+      D: () => Fs,
+      F: () => bs,
+      G: () => ps,
+      I: () => as,
+      J: () => gs,
+      K: () => os,
+      O: () => cs,
+      R: () => Es,
+      U: () => Qs,
+      V: () => zs,
+      W: () => Xs,
+      Z: () => Ss,
+      db: () => Gs,
+      e: () => Us,
+      gb: () => Os,
+      h: () => is,
+      i: () => Ds,
+      ib: () => vs,
+      jb: () => Hs,
+      m: () => ts,
+      o: () => Ws,
+      r: () => Ps,
+      t: () => Ys,
+      x: () => Zs,
+      z: () => ds
     });
-    const KF = 2,
-      sF = 12,
-      AF = 27,
-      uF = 40,
-      iF = 52,
-      bF = 59,
-      oF = 63,
-      rF = 83,
-      GF = 84,
-      kF = 89,
-      QF = 91,
-      YF = 93,
-      zF = 94,
-      BF = 95,
-      JF = 97,
-      SF = 101,
-      VF = 102,
-      tF = 73,
-      RF = 16,
-      pF = 86,
-      fF = 60,
-      MF = 17,
-      eF = 56,
-      DF = 100,
-      LF = 81;
+    const Ps = 2,
+      as = 12,
+      Ys = 27,
+      bs = 40,
+      gs = 52,
+      vs = 59,
+      Fs = 63,
+      zs = 83,
+      Xs = 84,
+      ds = 89,
+      os = 91,
+      Bs = 93,
+      Os = 94,
+      is = 95,
+      Ds = 97,
+      ts = 101,
+      Gs = 102,
+      Zs = 73,
+      Us = 16,
+      Qs = 86,
+      Ws = 60,
+      Es = 17,
+      cs = 56,
+      Ss = 100,
+      ps = 81;
 
-    function CF(FF, cF) {
-      switch (FF) {
-        case KF:
-          return function(FF) {
+    function Hs(ss, Ms) {
+      switch (ss) {
+        case Ps:
+          return function(ss) {
             return {
-              pF: wF(FF),
-              eF: FF.float(),
-              DF: FF.long()
+              cs: ws(ss),
+              Hs: ss.float(),
+              Ks: ss.long()
             }
-          }(cF);
-        case sF:
-          return function(FF) {
+          }(Ms);
+        case as:
+          return function(ss) {
             return {
-              SF: TF(FF),
-              VF: TF(FF)
+              Us: xs(ss),
+              Qs: xs(ss)
             }
-          }(cF);
-        case AF:
-          return function(FF) {
+          }(Ms);
+        case Ys:
+          return function(ss) {
             return {
-              zc: FF.bool(),
-              Bc: TF(FF)
+              UM: ss.bool(),
+              QM: xs(ss)
             }
-          }(cF);
-        case uF:
-          return cF.str();
-        case iF:
-          return function(FF) {
+          }(Ms);
+        case bs:
+          return Ms.str();
+        case gs:
+          return function(ss) {
             return {
-              id: FF.long(),
-              oI: uc(FF)
+              id: ss.long(),
+              oq: vM(ss)
             }
-          }(cF);
-        case bF:
-          return function(FF) {
+          }(Ms);
+        case vs:
+          return function(ss) {
             return {
-              KI: TF(FF),
-              sI: bc(FF)
+              gq: xs(ss),
+              vq: zM(ss)
             }
-          }(cF);
-        case oF:
-          return cF.str();
-        case rF:
-        case GF:
-          return cF.long();
-        case kF:
-          return function(FF) {
+          }(Ms);
+        case Fs:
+          return Ms.str();
+        case zs:
+        case Xs:
+          return Ms.long();
+        case ds:
+          return function(ss) {
             return {
-              iA: FF.long(),
-              bA: FF.bool(),
-              oA: FF.float()
+              qY: ss.long(),
+              PY: ss.bool(),
+              aY: ss.float()
             }
-          }(cF);
-        case QF:
-          return cF.long();
-        case YF:
-          return function(FF) {
+          }(Ms);
+        case os:
+          return Ms.long();
+        case Bs:
+          return function(ss) {
             return {
-              Ss: FF.bool(),
-              Vs: Gc(FF)
+              Da: ss.bool(),
+              ta: oM(ss)
             }
-          }(cF);
-        case zF:
-          return function(FF) {
+          }(Ms);
+        case Os:
+          return function(ss) {
             return {
-              id: FF.str(),
-              position: rc(FF),
-              gc: kc(FF),
-              style: OF(FF),
-              vc: FF.bool()
+              id: ss.str(),
+              position: dM(ss),
+              Mq: BM(ss),
+              style: Rs(ss),
+              Pq: ss.bool()
             }
-          }(cF);
-        case BF:
-          return function(FF) {
+          }(Ms);
+        case is:
+          return function(ss) {
             return {
-              id: TF(FF)
+              id: xs(ss)
             }
-          }(cF);
-        case JF:
-          return function(FF) {
+          }(Ms);
+        case Ds:
+          return function(ss) {
             return {
-              rA: FF.long(),
-              GA: FF.str(),
-              kA: sc(FF),
-              QA: sc(FF),
-              YA: TF(FF),
-              zA: TF(FF),
-              BA: TF(FF),
-              JA: TF(FF),
-              SA: TF(FF),
-              VA: sc(FF),
-              tA: sc(FF),
-              RA: TF(FF),
-              pA: TF(FF),
-              MA: TF(FF)
+              YY: ss.long(),
+              bY: ss.str(),
+              gY: bM(ss),
+              vY: bM(ss),
+              FY: xs(ss),
+              zY: xs(ss),
+              XY: xs(ss),
+              dY: xs(ss),
+              oY: xs(ss),
+              BY: bM(ss),
+              OY: bM(ss),
+              JY: xs(ss),
+              iY: xs(ss),
+              DY: xs(ss)
             }
-          }(cF);
-        case SF:
-          return cF.str();
-        case VF:
-          return cF.long();
-        case tF:
-          return function(FF) {
+          }(Ms);
+        case ts:
+          return Ms.str();
+        case Gs:
+          return Ms.long();
+        case Zs:
+          return function(ss) {
             return {
-              Rs: FF.long(),
-              ps: FF.str(),
-              Ms: FF.float()
+              Ga: ss.long(),
+              Ua: ss.str(),
+              Qa: ss.float()
             }
-          }(cF);
-        case RF:
-          return function(FF) {
+          }(Ms);
+        case Us:
+          return function(ss) {
             return {
-              Mc: FF.bool(),
-              Dc: TF(FF),
-              Lc: FF.str(),
-              Cc: Yc(FF),
-              xc: Yc(FF),
-              qc: FF.bool(),
-              Pc: FF.long(),
-              Tc: zc(FF)
+              KM: ss.bool(),
+              nM: xs(ss),
+              IM: ss.str(),
+              kM: JM(ss),
+              xM: JM(ss),
+              LM: ss.bool(),
+              TM: ss.long(),
+              lM: iM(ss)
             }
-          }(cF);
-        case pF:
-          return function(FF) {
+          }(Ms);
+        case Qs:
+          return function(ss) {
             return {
-              Es: TF(FF)
+              ea: xs(ss)
             }
-          }(cF);
-        case fF:
-          return function(FF) {
+          }(Ms);
+        case Ws:
+          return function(ss) {
             return {
-              LF: FF.str(),
-              CF: FF.str(),
-              xF: Bc(FF),
-              eA: FF.str(),
-              DA: WF(FF),
-              LA: FF.float()
+              Is: ss.str(),
+              ks: ss.str(),
+              xs: DM(ss),
+              tY: ss.str(),
+              GY: sM(ss),
+              ZY: ss.float()
             }
-          }(cF);
-        case MF:
-          return function(FF) {
+          }(Ms);
+        case Es:
+          return function(ss) {
             return {
-              LF: FF.str(),
-              CF: FF.str(),
-              xF: Bc(FF)
+              Is: ss.str(),
+              ks: ss.str(),
+              xs: DM(ss)
             }
-          }(cF);
-        case eF:
-          return function(FF) {
-            return FF.pG(Jc)
-          }(cF);
-        case DF:
-          return function(FF) {
+          }(Ms);
+        case cs:
+          return function(ss) {
+            return ss.rz(tM)
+          }(Ms);
+        case Ss:
+          return function(ss) {
             return {
-              Jc: Vc(FF),
-              fc: mF(FF)
+              WM: ZM(ss),
+              HM: es(ss)
             }
-          }(cF);
-        case LF:
-          return function(FF) {
+          }(Ms);
+        case ps:
+          return function(ss) {
             return {
-              tK: FF.bool(),
-              RK: TF(FF),
-              pK: Rc(FF),
-              MK: yc(FF)
+              WP: ss.bool(),
+              EP: xs(ss),
+              cP: QM(ss),
+              pP: AM(ss)
             }
-          }(cF);
+          }(Ms);
         default:
-          throw new Error(`no reader for to-client message ${FF}`)
+          throw new Error(`no reader for to-client message ${ss}`)
       }
     }
 
-    function xF(FF) {
+    function Ks(ss) {
       return {
-        entityName: FF.str()
+        entityName: ss.str()
       }
     }
 
-    function aF(FF) {
-      const cF = FF.index(4);
-      return 0 === cF ? FF.str() : 1 === cF ? FF.long() : 2 === cF ? FF.bool() : xF(FF)
+    function ns(ss) {
+      const Ms = ss.index(4);
+      return 0 === Ms ? ss.str() : 1 === Ms ? ss.long() : 2 === Ms ? ss.bool() : Ks(ss)
     }
 
-    function qF(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
-        return FF.map(aF)
-      }(FF)
+    function Is(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
+        return ss.map(ns)
+      }(ss)
     }
 
-    function PF(FF) {
+    function ks(ss) {
       return {
-        translationKey: FF.str(),
-        params: qF(FF)
+        translationKey: ss.str(),
+        params: Is(ss)
       }
     }
 
-    function TF(FF) {
-      return 0 === FF.index(2) ? null : FF.str()
+    function xs(ss) {
+      return 0 === ss.index(2) ? null : ss.str()
     }
 
-    function dF(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function Ls(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
         return {
-          color: TF(FF),
-          colour: TF(FF),
-          fontSize: TF(FF)
+          color: xs(ss),
+          colour: xs(ss),
+          fontSize: xs(ss)
         }
-      }(FF)
+      }(ss)
     }
 
-    function XF(FF) {
+    function Ts(ss) {
       return {
-        icon: FF.str(),
-        style: dF(FF)
+        icon: ss.str(),
+        style: Ls(ss)
       }
     }
 
-    function yF(FF) {
-      const cF = FF.index(3);
-      return 0 === cF ? {
-        string: FF.str()
-      } : 1 === cF ? {
-        styledEntityName: xF(FF)
+    function ls(ss) {
+      const Ms = ss.index(3);
+      return 0 === Ms ? {
+        string: ss.str()
+      } : 1 === Ms ? {
+        styledEntityName: Ks(ss)
       } : {
-        styledTranslatedText: PF(FF)
+        styledTranslatedText: ks(ss)
       }
     }
 
-    function lF(FF) {
-      const cF = FF.index(3);
-      return 0 === cF ? null : 1 === cF ? FF.str() : FF.long()
+    function As(ss) {
+      const Ms = ss.index(3);
+      return 0 === Ms ? null : 1 === Ms ? ss.str() : ss.long()
     }
 
-    function HF(FF) {
-      return 0 === FF.index(2) ? null : FF.float()
+    function fs(ss) {
+      return 0 === ss.index(2) ? null : ss.float()
     }
 
-    function OF(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function Rs(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
         return {
-          color: TF(FF),
-          colour: TF(FF),
-          fontWeight: lF(FF),
-          fontStyle: TF(FF),
-          fontSize: TF(FF),
-          opacity: HF(FF)
+          color: xs(ss),
+          colour: xs(ss),
+          fontWeight: As(ss),
+          fontStyle: xs(ss),
+          fontSize: xs(ss),
+          opacity: fs(ss)
         }
-      }(FF)
+      }(ss)
     }
 
-    function UF(FF) {
+    function ys(ss) {
       return {
-        str: yF(FF),
-        style: OF(FF),
-        clickableUrl: TF(FF)
+        str: ls(ss),
+        style: Rs(ss),
+        clickableUrl: xs(ss)
       }
     }
 
-    function hF(FF) {
-      return FF.str()
+    function Cs(ss) {
+      return ss.str()
     }
 
-    function mF(FF) {
-      return FF.pG(hF)
+    function es(ss) {
+      return ss.rz(Cs)
     }
 
-    function nF(FF) {
-      return 0 === FF.index(2) ? null : mF(FF)
+    function hs(ss) {
+      return 0 === ss.index(2) ? null : es(ss)
     }
 
-    function ZF(FF) {
+    function Ns(ss) {
       return {
-        type: FF.str(),
-        progress: FF.float(),
-        width: TF(FF),
-        height: TF(FF),
-        colours: nF(FF),
-        backgroundColour: TF(FF)
+        type: ss.str(),
+        progress: ss.float(),
+        width: xs(ss),
+        height: xs(ss),
+        colours: hs(ss),
+        backgroundColour: xs(ss)
       }
     }
 
-    function jF(FF) {
+    function us(ss) {
       return {
-        type: FF.str(),
-        action: FF.str(),
-        style: OF(FF)
+        type: ss.str(),
+        action: ss.str(),
+        style: Rs(ss)
       }
     }
 
-    function NF(FF) {
-      const cF = FF.index(7);
-      return 0 === cF ? {
-        string: FF.str()
-      } : 1 === cF ? {
-        entityName: xF(FF)
-      } : 2 === cF ? {
-        translatedText: PF(FF)
-      } : 3 === cF ? {
-        styledIcon: XF(FF)
-      } : 4 === cF ? {
-        fF: UF(FF)
-      } : 5 === cF ? {
-        styledProgressBar: ZF(FF)
+    function Vs(ss) {
+      const Ms = ss.index(7);
+      return 0 === Ms ? {
+        string: ss.str()
+      } : 1 === Ms ? {
+        entityName: Ks(ss)
+      } : 2 === Ms ? {
+        translatedText: ks(ss)
+      } : 3 === Ms ? {
+        styledIcon: Ts(ss)
+      } : 4 === Ms ? {
+        Ss: ys(ss)
+      } : 5 === Ms ? {
+        styledProgressBar: Ns(ss)
       } : {
-        styledKeyBinding: jF(FF)
+        styledKeyBinding: us(ss)
       }
     }
 
-    function wF(FF) {
-      return FF.pG(NF)
+    function ws(ss) {
+      return ss.rz(Vs)
     }
-    const EF = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+    const rs = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
 
-    function gF(FF) {
-      return EF[FF.index(5)]
-    }
-
-    function WF(FF) {
-      return 0 === FF.index(2) ? null : FF.double()
+    function ms(ss) {
+      return rs[ss.index(5)]
     }
 
-    function vF(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function sM(ss) {
+      return 0 === ss.index(2) ? null : ss.double()
+    }
+
+    function MM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
         return {
-          QI: WF(FF),
-          YI: FF.double(),
-          zI: FF.double(),
-          BI: FF.bool(),
-          description: wF(FF),
-          JI: FF.str(),
-          scale: WF(FF),
-          rotation: WF(FF)
+          iq: sM(ss),
+          Dq: ss.double(),
+          tq: ss.double(),
+          Gq: ss.bool(),
+          description: ws(ss),
+          Zq: ss.str(),
+          scale: sM(ss),
+          rotation: sM(ss)
         }
-      }(FF)
+      }(ss)
     }
 
-    function Fc(FF) {
-      return 0 === FF.index(2) ? null : FF.bool()
+    function qM(ss) {
+      return 0 === ss.index(2) ? null : ss.bool()
     }
 
-    function cc(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function PM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
         return {
-          VI: FF.double(),
-          icon: FF.str(),
-          label: wF(FF),
-          tI: FF.bool(),
-          scale: WF(FF),
-          rotation: WF(FF),
-          RI: Fc(FF)
+          Qq: ss.double(),
+          icon: ss.str(),
+          label: ws(ss),
+          Wq: ss.bool(),
+          scale: sM(ss),
+          rotation: sM(ss),
+          Eq: qM(ss)
         }
-      }(FF)
+      }(ss)
     }
 
-    function Ic(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function aM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
         return {
-          QI: WF(FF),
-          fI: FF.double(),
-          MI: FF.double(),
-          eI: FF.double(),
-          gravity: FF.double(),
-          DI: FF.double(),
-          LI: FF.double(),
-          CI: FF.double(),
-          BI: FF.bool(),
-          description: wF(FF),
-          icon: TF(FF)
+          iq: sM(ss),
+          Sq: ss.double(),
+          Hq: ss.double(),
+          Kq: ss.double(),
+          gravity: ss.double(),
+          nq: ss.double(),
+          Iq: ss.double(),
+          kq: ss.double(),
+          Gq: ss.bool(),
+          description: ws(ss),
+          icon: xs(ss)
         }
-      }(FF)
+      }(ss)
     }
 
-    function Kc(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function YM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
         return {
-          speed: FF.double(),
-          aI: FF.double(),
-          label: wF(FF),
-          icon: TF(FF),
-          scale: WF(FF),
-          rotation: WF(FF)
+          speed: ss.double(),
+          Lq: ss.double(),
+          label: ws(ss),
+          icon: xs(ss),
+          scale: sM(ss),
+          rotation: sM(ss)
         }
-      }(FF)
+      }(ss)
     }
 
-    function sc(FF) {
-      return 0 === FF.index(2) ? null : FF.long()
+    function bM(ss) {
+      return 0 === ss.index(2) ? null : ss.long()
     }
 
-    function Ac(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function gM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
         return {
-          TI: FF.long(),
-          dI: FF.double(),
-          XI: FF.double(),
-          yI: sc(FF),
-          label: wF(FF),
-          icon: TF(FF)
+          lq: ss.long(),
+          Aq: ss.double(),
+          fq: ss.double(),
+          Rq: bM(ss),
+          label: ws(ss),
+          icon: xs(ss)
         }
-      }(FF)
+      }(ss)
     }
 
-    function uc(FF) {
+    function vM(ss) {
       return {
-        type: gF(FF),
-        progressBar: vF(FF),
-        timedClick: cc(FF),
-        gravityBar: Ic(FF),
-        precisionBar: Kc(FF),
-        rhythmClick: Ac(FF)
+        type: ms(ss),
+        progressBar: MM(ss),
+        timedClick: PM(ss),
+        gravityBar: aM(ss),
+        precisionBar: YM(ss),
+        rhythmClick: gM(ss)
       }
     }
-    const ic = ["playerGone", "rateLimited"];
+    const FM = ["playerGone", "rateLimited"];
 
-    function bc(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
-        return ic[FF.index(2)]
-      }(FF)
+    function zM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
+        return FM[ss.index(2)]
+      }(ss)
     }
 
-    function oc(FF) {
-      return FF.float()
+    function XM(ss) {
+      return ss.float()
     }
 
-    function rc(FF) {
-      return FF.pG(oc)
+    function dM(ss) {
+      return ss.rz(XM)
     }
 
-    function Gc(FF) {
-      return 0 === FF.index(2) ? null : rc(FF)
+    function oM(ss) {
+      return 0 === ss.index(2) ? null : dM(ss)
     }
 
-    function kc(FF) {
-      return 0 === FF.index(2) ? null : wF(FF)
+    function BM(ss) {
+      return 0 === ss.index(2) ? null : ws(ss)
     }
 
-    function Qc(FF) {
-      return FF.long()
+    function OM(ss) {
+      return ss.long()
     }
 
-    function Yc(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
-        return FF.pG(Qc)
-      }(FF)
+    function JM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
+        return ss.rz(OM)
+      }(ss)
     }
 
-    function zc(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function iM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
         return {
-          Ac: FF.str(),
-          kc: FF.long()
+          oM: ss.str(),
+          tM: ss.long()
         }
-      }(FF)
+      }(ss)
     }
 
-    function Bc(FF) {
-      const cF = FF.index(3);
-      return 0 === cF ? null : 1 === cF ? FF.str() : PF(FF)
+    function DM(ss) {
+      const Ms = ss.index(3);
+      return 0 === Ms ? null : 1 === Ms ? ss.str() : ks(ss)
     }
 
-    function Jc(FF) {
+    function tM(ss) {
       return {
-        lI: FF.str(),
-        HI: FF.str(),
-        OI: FF.str()
+        yq: ss.str(),
+        Cq: ss.str(),
+        eq: ss.str()
       }
     }
 
-    function Sc(FF) {
+    function GM(ss) {
       return {
-        Sc: FF.str(),
-        Vc: TF(FF),
-        tc: TF(FF),
-        Rc: mF(FF)
+        EM: ss.str(),
+        cM: xs(ss),
+        SM: xs(ss),
+        pM: es(ss)
       }
     }
 
-    function Vc(FF) {
-      return FF.pG(Sc)
+    function ZM(ss) {
+      return ss.rz(GM)
     }
 
-    function tc(FF) {
+    function UM(ss) {
       return {
-        fK: FF.str(),
-        x: FF.long(),
-        y: FF.long(),
-        z: FF.long()
+        SP: ss.str(),
+        x: ss.long(),
+        y: ss.long(),
+        z: ss.long()
       }
     }
 
-    function Rc(FF) {
-      return FF.pG(tc)
+    function QM(ss) {
+      return ss.rz(UM)
     }
 
-    function pc(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function WM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
         return {
-          jK: FF.float(),
-          NK: FF.long(),
-          wK: FF.long()
+          rP: ss.float(),
+          jP: ss.long(),
+          mP: ss.long()
         }
-      }(FF)
+      }(ss)
     }
 
-    function fc(FF) {
+    function EM(ss) {
       return {
-        blockName: FF.str(),
-        yK: FF.bool(),
-        lK: FF.bool(),
-        HK: FF.bool(),
-        UK: FF.float(),
-        hK: FF.float(),
-        mK: FF.long(),
-        nK: pc(FF)
+        blockName: ss.str(),
+        RP: ss.bool(),
+        yP: ss.bool(),
+        CP: ss.bool(),
+        eP: ss.float(),
+        hP: ss.float(),
+        NP: ss.long(),
+        uP: WM(ss)
       }
     }
 
-    function Mc(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
-        return FF.pG(fc)
-      }(FF)
+    function cM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
+        return ss.rz(EM)
+      }(ss)
     }
 
-    function ec(FF) {
+    function SM(ss) {
       return {
-        TK: FF.str(),
-        dK: Mc(FF)
+        lP: ss.str(),
+        AP: cM(ss)
       }
     }
 
-    function Dc(FF) {
+    function pM(ss) {
       return {
-        blockName: FF.str(),
-        frequency: FF.float()
+        blockName: ss.str(),
+        frequency: ss.float()
       }
     }
 
-    function Lc(FF) {
-      return FF.pG(Dc)
+    function HM(ss) {
+      return ss.rz(pM)
     }
 
-    function Cc(FF) {
+    function KM(ss) {
       return {
-        WK: FF.str(),
-        vK: FF.str(),
-        frequency: FF.float(),
-        Fs: Lc(FF)
+        qa: ss.str(),
+        Pa: ss.str(),
+        frequency: ss.float(),
+        aa: HM(ss)
       }
     }
 
-    function xc(FF) {
-      return FF.pG(Cc)
+    function nM(ss) {
+      return ss.rz(KM)
     }
 
-    function ac(FF) {
+    function IM(ss) {
       return {
-        blockName: FF.str(),
-        radius: FF.long(),
-        ss: FF.long(),
-        LK: FF.long(),
-        CK: FF.long(),
-        bs: FF.float()
+        blockName: ss.str(),
+        radius: ss.long(),
+        va: ss.long(),
+        nP: ss.long(),
+        IP: ss.long(),
+        Fa: ss.float()
       }
     }
 
-    function qc(FF) {
-      return FF.pG(ac)
+    function kM(ss) {
+      return ss.rz(IM)
     }
 
-    function Pc(FF) {
+    function xM(ss) {
       return {
-        LK: FF.long(),
-        CK: FF.long(),
-        xK: FF.long(),
-        aK: FF.bool(),
-        qK: ec(FF),
-        EK: xc(FF),
-        Is: qc(FF)
+        nP: ss.long(),
+        IP: ss.long(),
+        kP: ss.long(),
+        xP: ss.bool(),
+        LP: SM(ss),
+        sa: nM(ss),
+        ba: kM(ss)
       }
     }
 
-    function Tc(FF) {
-      return FF.pG(Pc)
+    function LM(ss) {
+      return ss.rz(xM)
     }
 
-    function dc(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function TM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
         return {
-          name: FF.str(),
-          ks: TF(FF)
+          name: ss.str(),
+          oa: xs(ss)
         }
-      }(FF)
+      }(ss)
     }
 
-    function Xc(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function lM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
         return {
-          terrain: dc(FF),
-          Qs: qc(FF)
+          terrain: TM(ss),
+          Ba: kM(ss)
         }
-      }(FF)
+      }(ss)
     }
 
-    function yc(FF) {
-      return 0 === FF.index(2) ? null : function(FF) {
+    function AM(ss) {
+      return 0 === ss.index(2) ? null : function(ss) {
         return {
-          layers: Tc(FF),
-          os: Xc(FF)
+          layers: LM(ss),
+          za: lM(ss)
         }
-      }(FF)
+      }(ss)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

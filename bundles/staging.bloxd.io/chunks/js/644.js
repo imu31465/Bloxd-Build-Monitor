@@ -1,245 +1,245 @@
 export const id = 644;
 export const ids = [644];
 export const modules = {
-  55878: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      CharacterPreview: () => BF
+  56019: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      CharacterPreview: () => is
     });
-    var KF = IF(83),
-      sF = IF(4390),
-      AF = IF(771),
-      uF = IF(3961),
-      iF = IF(36535),
-      bF = IF(4303),
-      oF = IF(4913),
-      rF = IF(1516),
-      GF = IF(1490);
+    var Ps = qs(60),
+      as = qs(4409),
+      Ys = qs(789),
+      bs = qs(4016),
+      gs = qs(36498),
+      vs = qs(4332),
+      Fs = qs(4925),
+      zs = qs(1578),
+      Xs = qs(1552);
 
-    function kF(FF, cF, IF) {
+    function ds(ss, Ms, qs) {
       let {
-        framing: KF,
-        owner: sF
-      } = IF;
+        framing: Ps,
+        owner: as
+      } = qs;
       try {
-        (0, rF.logClientErrorFromEveryPage)(cF, {
+        (0, zs.logClientErrorFromEveryPage)(Ms, {
           site: "characterPreview",
-          step: FF,
-          framing: KF,
-          owner: sF,
-          client: iF.i.client()
+          step: ss,
+          framing: Ps,
+          owner: as,
+          client: gs.h.client()
         })
-      } catch (AF) {
-        console.warn("Failed to log the character preview's failure", AF)
+      } catch (Ys) {
+        console.warn("Failed to log the character preview's failure", Ys)
       }
     }
-    let QF = null;
-    const YF = [],
-      zF = .6 * Math.PI,
-      BF = (0, KF.memo)((0, KF.forwardRef)((function(FF, cF) {
+    let os = null;
+    const Bs = [],
+      Os = .6 * Math.PI,
+      is = (0, Ps.memo)((0, Ps.forwardRef)((function(ss, Ms) {
         let {
-          onReady: IF,
-          onDrawn: rF,
-          onSetupFailed: BF,
-          owner: JF = "other",
-          framing: SF = "player",
-          forcedCosmetics: VF,
-          Mi: tF,
-          emotePlaySeq: RF,
-          turntableFromYaw: pF = null,
-          nametag: fF
-        } = FF;
-        const MF = (0, KF.useRef)(null),
+          onReady: qs,
+          onDrawn: zs,
+          onSetupFailed: is,
+          owner: Ds = "other",
+          framing: ts = "player",
+          forcedCosmetics: Gs,
+          ig: Zs,
+          emotePlaySeq: Us,
+          turntableFromYaw: Qs = null,
+          nametag: Ws
+        } = ss;
+        const Es = (0, Ps.useRef)(null),
           {
-            width: eF,
-            height: DF
-          } = (0, sF.b)(MF),
-          LF = (0, KF.useRef)({
-            width: eF,
-            height: DF
+            width: cs,
+            height: Ss
+          } = (0, as.d)(Es),
+          ps = (0, Ps.useRef)({
+            width: cs,
+            height: Ss
           });
-        LF.current = {
-          width: eF,
-          height: DF
+        ps.current = {
+          width: cs,
+          height: Ss
         };
-        const CF = (0, KF.useRef)(null),
-          xF = (0, KF.useRef)({}),
-          aF = (0, KF.useRef)({}),
-          [qF, PF] = (0, KF.useState)(!1),
-          TF = (0, KF.useRef)(IF);
-        TF.current = IF;
-        const dF = (0, KF.useRef)(rF);
-        dF.current = rF;
-        const XF = (0, KF.useRef)(BF);
-        XF.current = BF;
-        const yF = (0, KF.useRef)(null),
-          lF = (0, KF.useRef)(!1),
-          HF = (0, KF.useRef)(fF);
-        HF.current = fF;
-        const OF = (0, KF.useRef)(!0),
-          UF = (0, KF.useRef)(!1),
-          hF = (0, KF.useRef)({
-            framing: SF,
-            owner: JF
+        const Hs = (0, Ps.useRef)(null),
+          Ks = (0, Ps.useRef)({}),
+          ns = (0, Ps.useRef)({}),
+          [Is, ks] = (0, Ps.useState)(!1),
+          xs = (0, Ps.useRef)(qs);
+        xs.current = qs;
+        const Ls = (0, Ps.useRef)(zs);
+        Ls.current = zs;
+        const Ts = (0, Ps.useRef)(is);
+        Ts.current = is;
+        const ls = (0, Ps.useRef)(null),
+          As = (0, Ps.useRef)(!1),
+          fs = (0, Ps.useRef)(Ws);
+        fs.current = Ws;
+        const Rs = (0, Ps.useRef)(!0),
+          ys = (0, Ps.useRef)(!1),
+          Cs = (0, Ps.useRef)({
+            framing: ts,
+            owner: Ds
           }),
-          mF = (0, KF.useCallback)((() => {
-            const FF = CF.current;
-            if (!FF || !dF.current || lF.current || !UF.current) return;
-            const cF = {};
-            yF.current = cF, queueMicrotask((() => {
-              if (yF.current !== cF) return;
-              const IF = Promise.all(AF.w.map((cF => FF.untilDrawn(cF)))).then((() => !0), (cF => (console.error("Failed to draw the character preview", cF), CF.current === FF && FF.isReady() && kF("draw", cF, hF.current), !1))),
-                KF = new Promise((FF => {
+          es = (0, Ps.useCallback)((() => {
+            const ss = Hs.current;
+            if (!ss || !Ls.current || As.current || !ys.current) return;
+            const Ms = {};
+            ls.current = Ms, queueMicrotask((() => {
+              if (ls.current !== Ms) return;
+              const qs = Promise.all(Ys.t.map((Ms => ss.untilDrawn(Ms)))).then((() => !0), (Ms => (console.error("Failed to draw the character preview", Ms), Hs.current === ss && ss.isReady() && ds("draw", Ms, Cs.current), !1))),
+                Ps = new Promise((ss => {
                   setTimeout((() => {
-                    FF(!1)
+                    ss(!1)
                   }), 1e4)
                 }));
-              Promise.race([IF, KF]).then((IF => {
-                const KF = dF.current;
-                CF.current === FF && yF.current === cF && !lF.current && KF && (lF.current = !0, KF(IF))
+              Promise.race([qs, Ps]).then((qs => {
+                const Ps = Ls.current;
+                Hs.current === ss && ls.current === Ms && !As.current && Ps && (As.current = !0, Ps(qs))
               }))
             }))
           }), []);
-        return (0, KF.useImperativeHandle)(cF, (() => {
-          const FF = (FF, cF) => {
-            var IF;
-            (xF.current[FF] = cF, null !== VF && void 0 !== VF && VF[FF]) || (null === (IF = CF.current) || void 0 === IF || IF.setCosmetic(FF, cF), mF())
+        return (0, Ps.useImperativeHandle)(Ms, (() => {
+          const ss = (ss, Ms) => {
+            var qs;
+            (Ks.current[ss] = Ms, null !== Gs && void 0 !== Gs && Gs[ss]) || (null === (qs = Hs.current) || void 0 === qs || qs.setCosmetic(ss, Ms), es())
           };
           return {
-            updateCosmetic: FF,
-            setAllCosmetics(cF) {
-              for (const KF of AF.w) {
-                var IF;
-                FF(KF, null !== (IF = cF[KF]) && void 0 !== IF ? IF : (0, uF.d)(KF))
+            updateCosmetic: ss,
+            setAllCosmetics(Ms) {
+              for (const Ps of Ys.t) {
+                var qs;
+                ss(Ps, null !== (qs = Ms[Ps]) && void 0 !== qs ? qs : (0, bs.e)(Ps))
               }
             },
             isReady() {
-              var FF, cF;
-              return null !== (FF = null === (cF = CF.current) || void 0 === cF ? void 0 : cF.isReady()) && void 0 !== FF && FF
+              var ss, Ms;
+              return null !== (ss = null === (Ms = Hs.current) || void 0 === Ms ? void 0 : Ms.isReady()) && void 0 !== ss && ss
             },
             resetCamera() {
-              var FF;
-              null === (FF = CF.current) || void 0 === FF || FF.resetCamera()
+              var ss;
+              null === (ss = Hs.current) || void 0 === ss || ss.resetCamera()
             },
-            setOrbit(FF) {
-              var cF;
-              null === (cF = CF.current) || void 0 === cF || cF.setOrbit(FF)
+            setOrbit(ss) {
+              var Ms;
+              null === (Ms = Hs.current) || void 0 === Ms || Ms.setOrbit(ss)
             },
-            turnCamera(FF) {
-              var cF;
-              const IF = iF.e[SF];
-              null === (cF = CF.current) || void 0 === cF || cF.setOrbit({
-                ...IF,
-                yaw: IF.yaw + FF
+            turnCamera(ss) {
+              var Ms;
+              const qs = gs.c[ts];
+              null === (Ms = Hs.current) || void 0 === Ms || Ms.setOrbit({
+                ...qs,
+                yaw: qs.yaw + ss
               })
             },
-            async ensureReadyForCapture(FF) {
-              var cF;
-              await (null === (cF = CF.current) || void 0 === cF ? void 0 : cF.untilDrawn(FF))
+            async ensureReadyForCapture(ss) {
+              var Ms;
+              await (null === (Ms = Hs.current) || void 0 === Ms ? void 0 : Ms.untilDrawn(ss))
             },
             getDevTools() {
-              var FF;
-              return null !== (FF = CF.current) && void 0 !== FF && FF.isReady() ? CF.current.dev : null
+              var ss;
+              return null !== (ss = Hs.current) && void 0 !== ss && ss.isReady() ? Hs.current.dev : null
             },
-            setNametagShown(FF) {
-              var cF, IF;
-              OF.current = FF, null === (cF = CF.current) || void 0 === cF || cF.setNametag(FF && null !== (IF = HF.current) && void 0 !== IF ? IF : null)
+            setNametagShown(ss) {
+              var Ms, qs;
+              Rs.current = ss, null === (Ms = Hs.current) || void 0 === Ms || Ms.setNametag(ss && null !== (qs = fs.current) && void 0 !== qs ? qs : null)
             }
           }
-        }), [VF, SF, mF]), (0, KF.useEffect)((() => {
-          const FF = bF.b.register(JF);
-          let cF = !0;
-          const IF = FF => {
-            const IF = CF.current,
-              KF = iF.i.openCharacter(MF.current, SF);
-            if (CF.current = KF, QF = KF, IF) {
-              IF.close();
+        }), [Gs, ts, es]), (0, Ps.useEffect)((() => {
+          const ss = vs.c.register(Ds);
+          let Ms = !0;
+          const qs = ss => {
+            const qs = Hs.current,
+              Ps = gs.h.openCharacter(Es.current, ts);
+            if (Hs.current = Ps, os = Ps, qs) {
+              qs.close();
               const {
-                width: FF,
-                height: cF
-              } = LF.current;
-              FF > 0 && cF > 0 && KF.resize(FF, cF)
+                width: ss,
+                height: Ms
+              } = ps.current;
+              ss > 0 && Ms > 0 && Ps.resize(ss, Ms)
             }
-            aF.current = {}, PF(!1), KF.ready.then((() => {
-              if (cF && CF.current === KF)
-                if (PF(!0), FF) {
-                  KF.resetCamera();
-                  for (const FF of AF.w) {
-                    var IF;
-                    KF.setCosmetic(FF, null !== (IF = xF.current[FF]) && void 0 !== IF ? IF : (0, uF.d)(FF))
+            ns.current = {}, ks(!1), Ps.ready.then((() => {
+              if (Ms && Hs.current === Ps)
+                if (ks(!0), ss) {
+                  Ps.resetCamera();
+                  for (const ss of Ys.t) {
+                    var qs;
+                    Ps.setCosmetic(ss, null !== (qs = Ks.current[ss]) && void 0 !== qs ? qs : (0, bs.e)(ss))
                   }
-                } else TF.current()
-            })).catch((FF => {
-              var IF;
-              (console.error("Failed to set up the character preview", FF), cF && CF.current === KF) && (kF("setup", FF, hF.current), null === (IF = XF.current) || void 0 === IF || IF.call(XF))
+                } else xs.current()
+            })).catch((ss => {
+              var qs;
+              (console.error("Failed to set up the character preview", ss), Ms && Hs.current === Ps) && (ds("setup", ss, Cs.current), null === (qs = Ts.current) || void 0 === qs || qs.call(Ts))
             }))
           };
-          IF(!1);
-          const KF = {
+          qs(!1);
+          const Ps = {
             reopen: () => {
-              IF(!0)
+              qs(!0)
             }
           };
-          return YF.push(KF), () => {
-            cF = !1, FF();
-            const IF = CF.current;
-            QF === IF && (IF.resetCamera(), QF = null), IF.close(), CF.current = null;
-            const sF = YF.indexOf(KF);
-            if (YF.splice(sF, 1), sF === YF.length && sF > 0) {
-              const FF = YF[sF - 1];
+          return Bs.push(Ps), () => {
+            Ms = !1, ss();
+            const qs = Hs.current;
+            os === qs && (qs.resetCamera(), os = null), qs.close(), Hs.current = null;
+            const as = Bs.indexOf(Ps);
+            if (Bs.splice(as, 1), as === Bs.length && as > 0) {
+              const ss = Bs[as - 1];
               queueMicrotask((() => {
-                YF.at(-1) === FF && null === QF && iF.i.sharesCharacter() && FF.reopen()
+                Bs.at(-1) === ss && null === os && gs.h.sharesCharacter() && ss.reopen()
               }))
             }
           }
-        }), []), (0, KF.useEffect)((() => {
-          eF <= 0 || DF <= 0 || CF.current.resize(eF, DF)
-        }), [eF, DF]), (0, KF.useEffect)((() => {
-          if (!qF) return;
-          const FF = aF.current;
-          for (const cF of AF.w) {
-            const IF = null === VF || void 0 === VF ? void 0 : VF[cF],
-              KF = FF[cF];
-            IF && IF !== KF ? CF.current.setCosmetic(cF, IF) : !IF && KF && xF.current[cF] && CF.current.setCosmetic(cF, xF.current[cF])
+        }), []), (0, Ps.useEffect)((() => {
+          cs <= 0 || Ss <= 0 || Hs.current.resize(cs, Ss)
+        }), [cs, Ss]), (0, Ps.useEffect)((() => {
+          if (!Is) return;
+          const ss = ns.current;
+          for (const Ms of Ys.t) {
+            const qs = null === Gs || void 0 === Gs ? void 0 : Gs[Ms],
+              Ps = ss[Ms];
+            qs && qs !== Ps ? Hs.current.setCosmetic(Ms, qs) : !qs && Ps && Ks.current[Ms] && Hs.current.setCosmetic(Ms, Ks.current[Ms])
           }
-          aF.current = {
-            ...VF
-          }, UF.current = !0, mF()
-        }), [VF, qF, mF]), (0, KF.useEffect)((() => {
-          qF && CF.current.playEmote(null !== tF && void 0 !== tF ? tF : null)
-        }), [tF, RF, qF]), (0, KF.useEffect)((() => {
-          qF && OF.current && CF.current.setNametag(null !== fF && void 0 !== fF ? fF : null)
-        }), [fF, qF]), (0, KF.useEffect)((() => {
-          if (!qF || null === pF) return;
-          const FF = CF.current,
+          ns.current = {
+            ...Gs
+          }, ys.current = !0, es()
+        }), [Gs, Is, es]), (0, Ps.useEffect)((() => {
+          Is && Hs.current.playEmote(null !== Zs && void 0 !== Zs ? Zs : null)
+        }), [Zs, Us, Is]), (0, Ps.useEffect)((() => {
+          Is && Rs.current && Hs.current.setNametag(null !== Ws && void 0 !== Ws ? Ws : null)
+        }), [Ws, Is]), (0, Ps.useEffect)((() => {
+          if (!Is || null === Qs) return;
+          const ss = Hs.current,
             {
-              pitch: cF,
-              radius: IF
-            } = iF.e[SF];
-          if ((0, oF.b)()) return FF.setOrbit({
-            yaw: pF + zF,
-            pitch: cF,
-            radius: IF
+              pitch: Ms,
+              radius: qs
+            } = gs.c[ts];
+          if ((0, Fs.d)()) return ss.setOrbit({
+            yaw: Qs + Os,
+            pitch: Ms,
+            radius: qs
           }), () => {
-            QF === FF && FF.resetCamera()
+            os === ss && ss.resetCamera()
           };
-          const KF = performance.now();
-          let sF = 0;
-          const AF = uF => {
-            CF.current === FF && (FF.setOrbit({
-              yaw: pF + (uF - KF) / 6e3 * 2 * Math.PI,
-              pitch: cF,
-              radius: IF
-            }), sF = requestAnimationFrame(AF))
+          const Ps = performance.now();
+          let as = 0;
+          const Ys = bs => {
+            Hs.current === ss && (ss.setOrbit({
+              yaw: Qs + (bs - Ps) / 6e3 * 2 * Math.PI,
+              pitch: Ms,
+              radius: qs
+            }), as = requestAnimationFrame(Ys))
           };
-          return sF = requestAnimationFrame(AF), () => {
-            cancelAnimationFrame(sF), QF === FF && FF.resetCamera()
+          return as = requestAnimationFrame(Ys), () => {
+            cancelAnimationFrame(as), os === ss && ss.resetCamera()
           }
-        }), [qF, pF]), (0, GF.jsx)("div", {
+        }), [Is, Qs]), (0, Xs.jsx)("div", {
           className: "CharCustomisationPreview",
-          ref: MF
+          ref: Es
         })
       })))
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

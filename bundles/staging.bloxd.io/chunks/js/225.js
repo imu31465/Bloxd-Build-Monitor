@@ -1,36 +1,36 @@
 export const id = 225;
 export const ids = [225];
 export const modules = {
-  36220: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      FORMER_BLOCK_IMAGE_NAMES: () => KF.d,
-      textureAnimationData: () => sF.x,
-      textureNameToIndex: () => sF.y
+  36222: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      FORMER_BLOCK_IMAGE_NAMES: () => Ps.e,
+      textureAnimationData: () => as.v,
+      textureNameToIndex: () => as.x
     });
-    var KF = IF(36224),
-      sF = IF(11284)
+    var Ps = qs(36227),
+      as = qs(11282)
   },
-  11400: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => sF,
-      h: () => AF
+  11390: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => as,
+      g: () => Ys
     });
-    var KF = IF(11338);
-    const sF = "Air",
-      AF = Object.freeze(new KF.e(sF, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var Ps = qs(11331);
+    const as = "Air",
+      Ys = Object.freeze(new Ps.d(as, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  36224: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => KF,
-      g: () => sF
+  36227: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Ps,
+      i: () => as
     });
-    const KF = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((FF => [FF, `${FF}_block`])));
+    const Ps = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((ss => [ss, `${ss}_block`])));
 
-    function sF(FF) {
-      var cF;
-      return null !== (cF = KF.get(FF)) && void 0 !== cF ? cF : FF
+    function as(ss) {
+      var Ms;
+      return null !== (Ms = Ps.get(ss)) && void 0 !== Ms ? Ms : ss
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

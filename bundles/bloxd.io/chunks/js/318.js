@@ -1,148 +1,148 @@
 export const id = 318;
 export const ids = [318];
 export const modules = {
-  43700: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF,
-      f: () => iF
+  43766: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => bs,
+      f: () => gs
     });
-    var KF = IF(41720),
-      sF = IF(43481),
-      AF = IF(43672),
-      uF = {};
-    class iF {
-      constructor(FF) {
-        this.attachedToElement = !1, this.attached = {}, this.camera = FF, this.checkInputs = () => {}
+    var Ps = qs(41789),
+      as = qs(43552),
+      Ys = qs(43751),
+      bs = {};
+    class gs {
+      constructor(ss) {
+        this.attachedToElement = !1, this.attached = {}, this.camera = ss, this.checkInputs = () => {}
       }
-      add(FF) {
-        const cF = FF.getSimpleName();
-        this.attached[cF] ? KF.e.Warn("camera input of type " + cF + " already exists on camera") : (this.attached[cF] = FF, FF.camera = this.camera, FF.checkInputs && (this.checkInputs = this._addCheckInputs(FF.checkInputs.bind(FF))), this.attachedToElement && FF.attachControl(this.noPreventDefault))
+      add(ss) {
+        const Ms = ss.getSimpleName();
+        this.attached[Ms] ? Ps.e.Warn("camera input of type " + Ms + " already exists on camera") : (this.attached[Ms] = ss, ss.camera = this.camera, ss.checkInputs && (this.checkInputs = this._addCheckInputs(ss.checkInputs.bind(ss))), this.attachedToElement && ss.attachControl(this.noPreventDefault))
       }
-      remove(FF) {
-        for (const cF in this.attached) {
-          const IF = this.attached[cF];
-          if (IF === FF) return IF.detachControl(), IF.camera = null, delete this.attached[cF], void this.rebuildInputCheck()
+      remove(ss) {
+        for (const Ms in this.attached) {
+          const qs = this.attached[Ms];
+          if (qs === ss) return qs.detachControl(), qs.camera = null, delete this.attached[Ms], void this.rebuildInputCheck()
         }
       }
-      removeByType(FF) {
-        for (const cF in this.attached) {
-          const IF = this.attached[cF];
-          IF.getClassName() === FF && (IF.detachControl(), IF.camera = null, delete this.attached[cF], this.rebuildInputCheck())
+      removeByType(ss) {
+        for (const Ms in this.attached) {
+          const qs = this.attached[Ms];
+          qs.getClassName() === ss && (qs.detachControl(), qs.camera = null, delete this.attached[Ms], this.rebuildInputCheck())
         }
       }
-      _addCheckInputs(FF) {
-        const cF = this.checkInputs;
+      _addCheckInputs(ss) {
+        const Ms = this.checkInputs;
         return () => {
-          cF(), FF()
+          Ms(), ss()
         }
       }
-      attachInput(FF) {
-        this.attachedToElement && FF.attachControl(this.noPreventDefault)
+      attachInput(ss) {
+        this.attachedToElement && ss.attachControl(this.noPreventDefault)
       }
       attachElement() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (!this.attachedToElement) {
-          FF = !AF.d.ForceAttachControlToAlwaysPreventDefault && FF, this.attachedToElement = !0, this.noPreventDefault = FF;
-          for (const cF in this.attached) this.attached[cF].attachControl(FF)
+          ss = !Ys.b.ForceAttachControlToAlwaysPreventDefault && ss, this.attachedToElement = !0, this.noPreventDefault = ss;
+          for (const Ms in this.attached) this.attached[Ms].attachControl(ss)
         }
       }
       detachElement() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        for (const cF in this.attached) this.attached[cF].detachControl(), FF && (this.attached[cF].camera = null);
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        for (const Ms in this.attached) this.attached[Ms].detachControl(), ss && (this.attached[Ms].camera = null);
         this.attachedToElement = !1
       }
       rebuildInputCheck() {
         this.checkInputs = () => {};
-        for (const FF in this.attached) {
-          const cF = this.attached[FF];
-          cF.checkInputs && (this.checkInputs = this._addCheckInputs(cF.checkInputs.bind(cF)))
+        for (const ss in this.attached) {
+          const Ms = this.attached[ss];
+          Ms.checkInputs && (this.checkInputs = this._addCheckInputs(Ms.checkInputs.bind(Ms)))
         }
       }
       clear() {
         this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
       }
-      serialize(FF) {
-        const cF = {};
-        for (const IF in this.attached) {
-          const FF = this.attached[IF],
-            KF = sF.b.Serialize(FF);
-          cF[FF.getClassName()] = KF
+      serialize(ss) {
+        const Ms = {};
+        for (const qs in this.attached) {
+          const ss = this.attached[qs],
+            Ps = as.e.Serialize(ss);
+          Ms[ss.getClassName()] = Ps
         }
-        FF.inputsmgr = cF
+        ss.inputsmgr = Ms
       }
-      parse(FF) {
-        const cF = FF.inputsmgr;
-        if (cF) {
+      parse(ss) {
+        const Ms = ss.inputsmgr;
+        if (Ms) {
           this.clear();
-          for (const FF in cF) {
-            const IF = uF[FF];
-            if (IF) {
-              const KF = cF[FF],
-                AF = sF.b.Parse((() => new IF), KF, null);
-              this.add(AF)
+          for (const ss in Ms) {
+            const qs = bs[ss];
+            if (qs) {
+              const Ps = Ms[ss],
+                Ys = as.e.Parse((() => new qs), Ps, null);
+              this.add(Ys)
             }
           }
         } else
-          for (const IF in this.attached) {
-            const cF = uF[this.attached[IF].getClassName()];
-            if (cF) {
-              const KF = sF.b.Parse((() => new cF), FF, null);
-              this.remove(this.attached[IF]), this.add(KF)
+          for (const qs in this.attached) {
+            const Ms = bs[this.attached[qs].getClassName()];
+            if (Ms) {
+              const Ps = as.e.Parse((() => new Ms), ss, null);
+              this.remove(this.attached[qs]), this.add(Ps)
             }
           }
       }
     }
   },
-  44499: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => VF
+  44620: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Gs
     });
-    var KF = IF(43459),
-      sF = IF(43467),
-      AF = IF(43358),
-      uF = IF(40071),
-      iF = IF(43454),
-      bF = IF(43929),
-      oF = IF(40111),
-      rF = IF(40097),
-      GF = IF(43481),
-      kF = IF(43296),
-      QF = IF(41720),
-      YF = IF(43507),
-      zF = IF(40896),
-      BF = IF(43537);
-    var JF = IF(43364);
-    let SF = !1;
-    let VF = (() => {
-        var FF;
-        let cF, IF, oF, VF, tF, RF, pF, fF, MF, eF = iF.e,
-          DF = [],
-          LF = [],
-          CF = [],
-          xF = [],
-          aF = [],
-          qF = [],
-          PF = [],
-          TF = [],
-          dF = [],
-          XF = [],
-          yF = [],
-          lF = [],
-          HF = [],
-          OF = [],
-          UF = [];
-        return FF = class extends eF {
-          set boundingBoxSize(FF) {
-            if (this._boundingBoxSize && this._boundingBoxSize.equals(FF)) return;
-            this._boundingBoxSize = FF;
-            const cF = this.vN();
-            cF && cF.markAllMaterialsAsDirty(1)
+    var Ps = qs(43529),
+      as = qs(43533),
+      Ys = qs(43419),
+      bs = qs(40067),
+      gs = qs(43527),
+      vs = qs(44014),
+      Fs = qs(40115),
+      zs = qs(40093),
+      Xs = qs(43552),
+      ds = qs(43358),
+      os = qs(41789),
+      Bs = qs(43580),
+      Os = qs(40945),
+      is = qs(43619);
+    var Ds = qs(43425);
+    let ts = !1;
+    let Gs = (() => {
+        var ss;
+        let Ms, qs, Fs, Gs, Zs, Us, Qs, Ws, Es, cs = gs.d,
+          Ss = [],
+          ps = [],
+          Hs = [],
+          Ks = [],
+          ns = [],
+          Is = [],
+          ks = [],
+          xs = [],
+          Ls = [],
+          Ts = [],
+          ls = [],
+          As = [],
+          fs = [],
+          Rs = [],
+          ys = [];
+        return ss = class extends cs {
+          set boundingBoxSize(ss) {
+            if (this._boundingBoxSize && this._boundingBoxSize.equals(ss)) return;
+            this._boundingBoxSize = ss;
+            const Ms = this.kN();
+            Ms && Ms.markAllMaterialsAsDirty(1)
           }
           get boundingBoxSize() {
             return this._boundingBoxSize
           }
-          set rotationY(FF) {
-            this._rotationY = FF, this.setReflectionTextureMatrix(uF.e.RotationY(this._rotationY))
+          set rotationY(ss) {
+            this._rotationY = ss, this.setReflectionTextureMatrix(bs.c.RotationY(this._rotationY))
           }
           get rotationY() {
             return this._rotationY
@@ -153,362 +153,362 @@ export const modules = {
           get forcedExtension() {
             return this._forcedExtension
           }
-          constructor(FF, cF) {
-            let IF, sF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              AF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              iF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-              oF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              GF = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-              VF = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
-              tF = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-              RF = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-              pF = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
-              fF = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
-              MF = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
-              eF = arguments.length > 13 ? arguments[13] : void 0,
-              hF = arguments.length > 14 ? arguments[14] : void 0;
-            super(cF), this._delayedOnLoad = (0, KF.h)(this, DF), this.onLoadObservable = new rF.c, this.url = (0, KF.h)(this, LF, void 0), this.boundingBoxPosition = ((0, KF.h)(this, CF), (0, KF.h)(this, xF, uF.o.Zero())), this._boundingBoxSize = (0, KF.h)(this, aF), this._rotationY = 0, this._files = (0, KF.h)(this, qF, null), this._forcedExtension = ((0, KF.h)(this, PF), (0, KF.h)(this, TF, null)), this._extensions = ((0, KF.h)(this, dF), (0, KF.h)(this, XF, null)), this._textureMatrix = ((0, KF.h)(this, yF), (0, KF.h)(this, lF, void 0)), this._textureMatrixRefraction = ((0, KF.h)(this, HF), (0, KF.h)(this, OF, new uF.e)), this._format = (0, KF.h)(this, UF), this._buffer = null, SF || (SF = !0, JF.e.prototype._partialLoadFile = function(FF, cF, IF, KF) {
-              let sF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-              this._loadFile(FF, (FF => {
-                IF[cF] = FF, IF._internalCount++, 6 === IF._internalCount && KF(IF)
-              }), void 0, void 0, !0, ((FF, cF) => {
-                sF && FF && sF(FF.status + " " + FF.statusText, cF)
+          constructor(ss, Ms) {
+            let qs, as = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              Ys = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              gs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              Fs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              Xs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              Gs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
+              Zs = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              Us = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+              Qs = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+              Ws = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
+              Es = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
+              cs = arguments.length > 13 ? arguments[13] : void 0,
+              Cs = arguments.length > 14 ? arguments[14] : void 0;
+            super(Ms), this._delayedOnLoad = (0, Ps.m)(this, Ss), this.onLoadObservable = new zs.d, this.url = (0, Ps.m)(this, ps, void 0), this.boundingBoxPosition = ((0, Ps.m)(this, Hs), (0, Ps.m)(this, Ks, bs.l.Zero())), this._boundingBoxSize = (0, Ps.m)(this, ns), this._rotationY = 0, this._files = (0, Ps.m)(this, Is, null), this._forcedExtension = ((0, Ps.m)(this, ks), (0, Ps.m)(this, xs, null)), this._extensions = ((0, Ps.m)(this, Ls), (0, Ps.m)(this, Ts, null)), this._textureMatrix = ((0, Ps.m)(this, ls), (0, Ps.m)(this, As, void 0)), this._textureMatrixRefraction = ((0, Ps.m)(this, fs), (0, Ps.m)(this, Rs, new bs.c)), this._format = (0, Ps.m)(this, ys), this._buffer = null, ts || (ts = !0, Ds.d.prototype._partialLoadFile = function(ss, Ms, qs, Ps) {
+              let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+              this._loadFile(ss, (ss => {
+                qs[Ms] = ss, qs._internalCount++, 6 === qs._internalCount && Ps(qs)
+              }), void 0, void 0, !0, ((ss, Ms) => {
+                as && ss && as(ss.status + " " + ss.statusText, Ms)
               }))
-            }, JF.e.prototype._cascadeLoadFiles = function(FF, cF, IF) {
-              let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-              const sF = [];
-              sF._internalCount = 0;
-              for (let AF = 0; AF < 6; AF++) this._partialLoadFile(IF[AF], AF, sF, cF, KF)
-            }, JF.e.prototype._cascadeLoadImgs = function(FF, cF, IF, KF) {
-              let sF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-                AF = arguments.length > 5 ? arguments[5] : void 0;
-              const uF = [];
-              uF._internalCount = 0;
-              for (let iF = 0; iF < 6; iF++) this._partialLoadImg(KF[iF], iF, uF, FF, cF, IF, sF, AF)
-            }, JF.e.prototype._partialLoadImg = function(FF, cF, IF, KF, sF, AF) {
-              let uF = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-                iF = arguments.length > 7 ? arguments[7] : void 0;
-              const bF = (0, zF.c)();
-              (0, YF.o)(FF, (FF => {
-                IF[cF] = FF, IF._internalCount++, KF && KF.removePendingData(bF), 6 === IF._internalCount && AF && AF(sF, IF)
-              }), ((FF, cF) => {
-                KF && KF.removePendingData(bF), uF && uF(FF, cF)
-              }), KF ? KF.offlineProvider : null, iF), KF && KF.addPendingData(bF)
-            }, JF.e.prototype.createCubeTextureBase = function(FF, cF, IF, KF) {
-              let sF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-                AF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-                uF = arguments.length > 6 ? arguments[6] : void 0,
-                iF = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-                bF = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-                oF = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-                rF = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
-                GF = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
-                YF = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
-                zF = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
-                JF = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
-                SF = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
-              const VF = GF || new kF.e(this, 7);
-              VF.isCube = !0, VF.url = FF, VF.generateMipMaps = !KF, VF._lodGenerationScale = oF, VF._lodGenerationOffset = rF, VF._useSRGBBuffer = !!JF && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!KF), VF !== GF && (VF.label = FF.substring(0, 60)), this._doNotHandleContextLost || (VF._extension = iF, VF._files = IF, VF._buffer = SF);
-              const tF = FF;
-              this._transformTextureUrl && !GF && (FF = this._transformTextureUrl(FF));
-              const RF = iF ?? function(FF) {
-                  const cF = FF.split("?")[0],
-                    IF = cF.lastIndexOf(".");
-                  return IF > -1 ? cF.substring(IF).toLowerCase() : ""
-                }(FF),
-                pF = (0, BF.e)(RF),
-                fF = (FF, cF) => {
-                  VF.dispose(), AF ? AF(FF, cF) : FF && QF.e.Warn(FF)
+            }, Ds.d.prototype._cascadeLoadFiles = function(ss, Ms, qs) {
+              let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+              const as = [];
+              as._internalCount = 0;
+              for (let Ys = 0; Ys < 6; Ys++) this._partialLoadFile(qs[Ys], Ys, as, Ms, Ps)
+            }, Ds.d.prototype._cascadeLoadImgs = function(ss, Ms, qs, Ps) {
+              let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                Ys = arguments.length > 5 ? arguments[5] : void 0;
+              const bs = [];
+              bs._internalCount = 0;
+              for (let gs = 0; gs < 6; gs++) this._partialLoadImg(Ps[gs], gs, bs, ss, Ms, qs, as, Ys)
+            }, Ds.d.prototype._partialLoadImg = function(ss, Ms, qs, Ps, as, Ys) {
+              let bs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+                gs = arguments.length > 7 ? arguments[7] : void 0;
+              const vs = (0, Os.b)();
+              (0, Bs.p)(ss, (ss => {
+                qs[Ms] = ss, qs._internalCount++, Ps && Ps.removePendingData(vs), 6 === qs._internalCount && Ys && Ys(as, qs)
+              }), ((ss, Ms) => {
+                Ps && Ps.removePendingData(vs), bs && bs(ss, Ms)
+              }), Ps ? Ps.offlineProvider : null, gs), Ps && Ps.addPendingData(vs)
+            }, Ds.d.prototype.createCubeTextureBase = function(ss, Ms, qs, Ps) {
+              let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+                bs = arguments.length > 6 ? arguments[6] : void 0,
+                gs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+                vs = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+                Fs = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+                zs = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
+                Xs = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
+                Bs = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
+                Os = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
+                Ds = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
+                ts = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
+              const Gs = Xs || new ds.e(this, 7);
+              Gs.isCube = !0, Gs.url = ss, Gs.generateMipMaps = !Ps, Gs._lodGenerationScale = Fs, Gs._lodGenerationOffset = zs, Gs._useSRGBBuffer = !!Ds && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!Ps), Gs !== Xs && (Gs.label = ss.substring(0, 60)), this._doNotHandleContextLost || (Gs._extension = gs, Gs._files = qs, Gs._buffer = ts);
+              const Zs = ss;
+              this._transformTextureUrl && !Xs && (ss = this._transformTextureUrl(ss));
+              const Us = gs ?? function(ss) {
+                  const Ms = ss.split("?")[0],
+                    qs = Ms.lastIndexOf(".");
+                  return qs > -1 ? Ms.substring(qs).toLowerCase() : ""
+                }(ss),
+                Qs = (0, is.e)(Us),
+                Ws = (ss, Ms) => {
+                  Gs.dispose(), Ys ? Ys(ss, Ms) : ss && os.e.Warn(ss)
                 },
-                MF = (AF, GF) => {
-                  FF === tF ? AF && fF(AF.status + " " + AF.statusText, GF) : (QF.e.Warn(`Failed to load ${FF}, falling back to the ${tF}`), this.createCubeTextureBase(tF, cF, IF, !!KF, sF, fF, uF, iF, bF, oF, rF, VF, YF, zF, JF, SF))
+                Es = (Ys, Xs) => {
+                  ss === Zs ? Ys && Ws(Ys.status + " " + Ys.statusText, Xs) : (os.e.Warn(`Failed to load ${ss}, falling back to the ${Zs}`), this.createCubeTextureBase(Zs, Ms, qs, !!Ps, as, Ws, bs, gs, vs, Fs, zs, Gs, Bs, Os, Ds, ts))
                 };
-              if (pF) pF.then((KF => {
-                const AF = FF => {
-                  YF && YF(VF, FF), KF.loadCubeData(FF, VF, bF, sF, ((FF, cF) => {
-                    fF(FF, cF)
+              if (Qs) Qs.then((Ps => {
+                const Ys = ss => {
+                  Bs && Bs(Gs, ss), Ps.loadCubeData(ss, Gs, vs, as, ((ss, Ms) => {
+                    Ws(ss, Ms)
                   }))
                 };
-                SF ? AF(SF) : IF && 6 === IF.length ? KF.supportCascades ? this._cascadeLoadFiles(cF, (FF => AF(FF.map((FF => new Uint8Array(FF))))), IF, fF) : fF("Textures type does not support cascades.") : this._loadFile(FF, (FF => AF(new Uint8Array(FF))), void 0, cF ? cF.offlineProvider || null : void 0, !0, MF)
+                ts ? Ys(ts) : qs && 6 === qs.length ? Ps.supportCascades ? this._cascadeLoadFiles(Ms, (ss => Ys(ss.map((ss => new Uint8Array(ss))))), qs, Ws) : Ws("Textures type does not support cascades.") : this._loadFile(ss, (ss => Ys(new Uint8Array(ss))), void 0, Ms ? Ms.offlineProvider || null : void 0, !0, Es)
               }));
               else {
-                if (!IF || 0 === IF.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
-                this._cascadeLoadImgs(cF, VF, ((FF, cF) => {
-                  zF && zF(FF, cF)
-                }), IF, fF)
+                if (!qs || 0 === qs.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
+                this._cascadeLoadImgs(Ms, Gs, ((ss, Ms) => {
+                  Os && Os(ss, Ms)
+                }), qs, Ws)
               }
-              return this._internalTexturesCache.push(VF), VF
-            }), this.name = FF, this.url = FF, this._noMipmap = AF, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = uF.e.Identity(), this.coordinatesMode = bF.e.CUBIC_MODE;
-            let mF = null;
-            null === sF || Array.isArray(sF) ? (this._noMipmap = AF, this._format = VF, this._createPolynomials = pF, IF = sF, this._loaderOptions = eF, this._useSRGBBuffer = hF, this._lodScale = fF, this._lodOffset = MF) : (IF = sF.extensions ?? null, this._noMipmap = sF.noMipmap ?? !1, iF = sF.files ?? null, mF = sF.buffer ?? null, this._format = sF.format ?? 5, tF = sF.prefiltered ?? !1, RF = sF.forcedExtension ?? null, this._createPolynomials = sF.createPolynomials ?? !1, this._lodScale = sF.lodScale ?? .8, this._lodOffset = sF.lodOffset ?? 0, this._loaderOptions = sF.loaderOptions, this._useSRGBBuffer = sF.useSRGBBuffer, this._sphericalPolynomialTargetSize = sF.sphericalPolynomialTargetSize ?? 0, oF = sF.onLoad ?? null, GF = sF.onError ?? null), (FF || iF) && this.updateURL(FF, RF, oF, tF, GF, IF, this.vN()?.useDelayedTextureLoading, iF, mF)
+              return this._internalTexturesCache.push(Gs), Gs
+            }), this.name = ss, this.url = ss, this._noMipmap = Ys, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = bs.c.Identity(), this.coordinatesMode = vs.e.CUBIC_MODE;
+            let es = null;
+            null === as || Array.isArray(as) ? (this._noMipmap = Ys, this._format = Gs, this._createPolynomials = Qs, qs = as, this._loaderOptions = cs, this._useSRGBBuffer = Cs, this._lodScale = Ws, this._lodOffset = Es) : (qs = as.extensions ?? null, this._noMipmap = as.noMipmap ?? !1, gs = as.files ?? null, es = as.buffer ?? null, this._format = as.format ?? 5, Zs = as.prefiltered ?? !1, Us = as.forcedExtension ?? null, this._createPolynomials = as.createPolynomials ?? !1, this._lodScale = as.lodScale ?? .8, this._lodOffset = as.lodOffset ?? 0, this._loaderOptions = as.loaderOptions, this._useSRGBBuffer = as.useSRGBBuffer, this._sphericalPolynomialTargetSize = as.sphericalPolynomialTargetSize ?? 0, Fs = as.onLoad ?? null, Xs = as.onError ?? null), (ss || gs) && this.updateURL(ss, Us, Fs, Zs, Xs, qs, this.kN()?.useDelayedTextureLoading, gs, es)
           }
           getClassName() {
             return "CubeTexture"
           }
-          updateURL(FF) {
-            let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              KF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              sF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-              AF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              uF = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-              iF = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              bF = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
-            this.name && !this.name.startsWith("data:") || (this.name = FF), this.url = FF, cF && (this._forcedExtension = cF);
-            const oF = FF.lastIndexOf("."),
-              rF = cF || (oF > -1 ? FF.substring(oF).toLowerCase() : ""),
-              GF = 0 === rF.indexOf(".dds"),
-              kF = 0 === rF.indexOf(".env"),
-              QF = 0 === rF.indexOf(".basis");
-            if (kF ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = KF, KF && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), iF) this._files = iF;
-            else if (QF || kF || GF || AF || (AF = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, AF) {
-              for (let cF = 0; cF < AF.length; cF++) this._files.push(FF + AF[cF]);
-              this._extensions = AF
+          updateURL(ss) {
+            let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              Ps = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              bs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+              gs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              vs = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
+            this.name && !this.name.startsWith("data:") || (this.name = ss), this.url = ss, Ms && (this._forcedExtension = Ms);
+            const Fs = ss.lastIndexOf("."),
+              zs = Ms || (Fs > -1 ? ss.substring(Fs).toLowerCase() : ""),
+              Xs = 0 === zs.indexOf(".dds"),
+              ds = 0 === zs.indexOf(".env"),
+              os = 0 === zs.indexOf(".basis");
+            if (ds ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = Ps, Ps && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), gs) this._files = gs;
+            else if (os || ds || Xs || Ys || (Ys = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, Ys) {
+              for (let Ms = 0; Ms < Ys.length; Ms++) this._files.push(ss + Ys[Ms]);
+              this._extensions = Ys
             }
-            this._buffer = bF, uF ? (this.delayLoadState = 4, this._delayedOnLoad = IF, this._delayedOnError = sF) : this._loadTexture(IF, sF)
+            this._buffer = vs, bs ? (this.delayLoadState = 4, this._delayedOnLoad = qs, this._delayedOnError = as) : this._loadTexture(qs, as)
           }
-          delayLoad(FF) {
-            4 === this.delayLoadState && (FF && (this._forcedExtension = FF), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
+          delayLoad(ss) {
+            4 === this.delayLoadState && (ss && (this._forcedExtension = ss), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
           }
           getReflectionTextureMatrix() {
             return this._textureMatrix
           }
-          setReflectionTextureMatrix(FF) {
-            if (FF.updateFlag === this._textureMatrix.updateFlag) return;
-            if (FF.isIdentity() !== this._textureMatrix.isIdentity() && this.vN()?.markAllMaterialsAsDirty(1, (FF => -1 !== FF.getActiveTextures().indexOf(this))), this._textureMatrix = FF, !this.vN()?.useRightHandedSystem) return;
-            const cF = uF.l.vY[0],
-              IF = uF.l.Quaternion[0],
-              KF = uF.l.vY[1];
-            this._textureMatrix.decompose(cF, IF, KF), IF.z *= -1, IF.w *= -1, uF.e.ComposeToRef(cF, IF, KF, this._textureMatrixRefraction)
+          setReflectionTextureMatrix(ss) {
+            if (ss.updateFlag === this._textureMatrix.updateFlag) return;
+            if (ss.isIdentity() !== this._textureMatrix.isIdentity() && this.kN()?.markAllMaterialsAsDirty(1, (ss => -1 !== ss.getActiveTextures().indexOf(this))), this._textureMatrix = ss, !this.kN()?.useRightHandedSystem) return;
+            const Ms = bs.i.uB[0],
+              qs = bs.i.Quaternion[0],
+              Ps = bs.i.uB[1];
+            this._textureMatrix.decompose(Ms, qs, Ps), qs.z *= -1, qs.w *= -1, bs.c.ComposeToRef(Ms, qs, Ps, this._textureMatrixRefraction)
           }
           getRefractionTextureMatrix() {
-            return this.vN()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
+            return this.kN()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
           }
           _loadTexture() {
-            let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-              cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-            const IF = this.vN(),
-              KF = this._texture;
+            let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+              Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            const qs = this.kN(),
+              Ps = this._texture;
             this._texture = this._getFromCache(this.url, this._noMipmap, void 0, void 0, this._useSRGBBuffer, this.isCube);
-            const sF = () => {
-                this.onLoadObservable.notifyObservers(this), KF && (KF.dispose(), this.vN()?.markAllMaterialsAsDirty(1)), FF && FF()
+            const as = () => {
+                this.onLoadObservable.notifyObservers(this), Ps && (Ps.dispose(), this.kN()?.markAllMaterialsAsDirty(1)), ss && ss()
               },
-              uF = (FF, IF) => {
+              bs = (ss, qs) => {
                 this._loadingError = !0, this._errorObject = {
-                  message: FF,
-                  exception: IF
-                }, cF && cF(FF, IF), bF.e.OnTextureLoadErrorObservable.notifyObservers(this)
+                  message: ss,
+                  exception: qs
+                }, Ms && Ms(ss, qs), vs.e.OnTextureLoadErrorObservable.notifyObservers(this)
               };
-            this._texture ? this._texture.isReady ? AF.b.SetImmediate((() => sF())) : this._texture.onLoadedObservable.add((() => sF())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, IF, this._lodScale, this._lodOffset, FF, uF, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, IF, this._files, this._noMipmap, FF, uF, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
+            this._texture ? this._texture.isReady ? Ys.c.SetImmediate((() => as())) : this._texture.onLoadedObservable.add((() => as())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, qs, this._lodScale, this._lodOffset, ss, bs, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, qs, this._files, this._noMipmap, ss, bs, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
           }
           clone() {
-            let cF = 0;
-            const IF = this.irradianceTexture,
-              KF = GF.b.Clone((() => {
-                const IF = new FF(this.url, this.vN() || this._getEngine(), this._extensions, this._noMipmap, this._files);
-                return cF = IF.uniqueId, IF
+            let Ms = 0;
+            const qs = this.irradianceTexture,
+              Ps = Xs.e.Clone((() => {
+                const qs = new ss(this.url, this.kN() || this._getEngine(), this._extensions, this._noMipmap, this._files);
+                return Ms = qs.uniqueId, qs
               }), this);
-            return KF.uniqueId = cF, IF && !this.irradianceTexture && (this.irradianceTexture = IF), KF
+            return Ps.uniqueId = Ms, qs && !this.irradianceTexture && (this.irradianceTexture = qs), Ps
           }
         }, (() => {
-          const AF = "function" === typeof Symbol && Symbol.metadata ? Object.create(eF[Symbol.metadata] ?? null) : void 0;
-          cF = [(0, sF.K)()], IF = [(0, sF.I)()], oF = [(0, sF.I)()], VF = [(0, sF.K)("rotationY")], tF = [(0, sF.K)("files")], RF = [(0, sF.K)("forcedExtension")], pF = [(0, sF.K)("extensions")], fF = [(0, sF.r)("textureMatrix")], MF = [(0, sF.r)("textureMatrixRefraction")], (0, KF.f)(FF, null, oF, {
+          const Ys = "function" === typeof Symbol && Symbol.metadata ? Object.create(cs[Symbol.metadata] ?? null) : void 0;
+          Ms = [(0, as.M)()], qs = [(0, as.L)()], Fs = [(0, as.L)()], Gs = [(0, as.M)("rotationY")], Zs = [(0, as.M)("files")], Us = [(0, as.M)("forcedExtension")], Qs = [(0, as.M)("extensions")], Ws = [(0, as.y)("textureMatrix")], Es = [(0, as.y)("textureMatrixRefraction")], (0, Ps.i)(ss, null, Fs, {
             kind: "getter",
             name: "boundingBoxSize",
             static: !1,
             private: !1,
             access: {
-              has: FF => "boundingBoxSize" in FF,
-              get: FF => FF.boundingBoxSize
+              has: ss => "boundingBoxSize" in ss,
+              get: ss => ss.boundingBoxSize
             },
-            metadata: AF
-          }, null, DF), (0, KF.f)(FF, null, VF, {
+            metadata: Ys
+          }, null, Ss), (0, Ps.i)(ss, null, Gs, {
             kind: "setter",
             name: "rotationY",
             static: !1,
             private: !1,
             access: {
-              has: FF => "rotationY" in FF,
-              set: (FF, cF) => {
-                FF.rotationY = cF
+              has: ss => "rotationY" in ss,
+              set: (ss, Ms) => {
+                ss.rotationY = Ms
               }
             },
-            metadata: AF
-          }, null, DF), (0, KF.f)(null, null, cF, {
+            metadata: Ys
+          }, null, Ss), (0, Ps.i)(null, null, Ms, {
             kind: "field",
             name: "url",
             static: !1,
             private: !1,
             access: {
-              has: FF => "url" in FF,
-              get: FF => FF.url,
-              set: (FF, cF) => {
-                FF.url = cF
+              has: ss => "url" in ss,
+              get: ss => ss.url,
+              set: (ss, Ms) => {
+                ss.url = Ms
               }
             },
-            metadata: AF
-          }, LF, CF), (0, KF.f)(null, null, IF, {
+            metadata: Ys
+          }, ps, Hs), (0, Ps.i)(null, null, qs, {
             kind: "field",
             name: "boundingBoxPosition",
             static: !1,
             private: !1,
             access: {
-              has: FF => "boundingBoxPosition" in FF,
-              get: FF => FF.boundingBoxPosition,
-              set: (FF, cF) => {
-                FF.boundingBoxPosition = cF
+              has: ss => "boundingBoxPosition" in ss,
+              get: ss => ss.boundingBoxPosition,
+              set: (ss, Ms) => {
+                ss.boundingBoxPosition = Ms
               }
             },
-            metadata: AF
-          }, xF, aF), (0, KF.f)(null, null, tF, {
+            metadata: Ys
+          }, Ks, ns), (0, Ps.i)(null, null, Zs, {
             kind: "field",
             name: "_files",
             static: !1,
             private: !1,
             access: {
-              has: FF => "_files" in FF,
-              get: FF => FF._files,
-              set: (FF, cF) => {
-                FF._files = cF
+              has: ss => "_files" in ss,
+              get: ss => ss._files,
+              set: (ss, Ms) => {
+                ss._files = Ms
               }
             },
-            metadata: AF
-          }, qF, PF), (0, KF.f)(null, null, RF, {
+            metadata: Ys
+          }, Is, ks), (0, Ps.i)(null, null, Us, {
             kind: "field",
             name: "_forcedExtension",
             static: !1,
             private: !1,
             access: {
-              has: FF => "_forcedExtension" in FF,
-              get: FF => FF._forcedExtension,
-              set: (FF, cF) => {
-                FF._forcedExtension = cF
+              has: ss => "_forcedExtension" in ss,
+              get: ss => ss._forcedExtension,
+              set: (ss, Ms) => {
+                ss._forcedExtension = Ms
               }
             },
-            metadata: AF
-          }, TF, dF), (0, KF.f)(null, null, pF, {
+            metadata: Ys
+          }, xs, Ls), (0, Ps.i)(null, null, Qs, {
             kind: "field",
             name: "_extensions",
             static: !1,
             private: !1,
             access: {
-              has: FF => "_extensions" in FF,
-              get: FF => FF._extensions,
-              set: (FF, cF) => {
-                FF._extensions = cF
+              has: ss => "_extensions" in ss,
+              get: ss => ss._extensions,
+              set: (ss, Ms) => {
+                ss._extensions = Ms
               }
             },
-            metadata: AF
-          }, XF, yF), (0, KF.f)(null, null, fF, {
+            metadata: Ys
+          }, Ts, ls), (0, Ps.i)(null, null, Ws, {
             kind: "field",
             name: "_textureMatrix",
             static: !1,
             private: !1,
             access: {
-              has: FF => "_textureMatrix" in FF,
-              get: FF => FF._textureMatrix,
-              set: (FF, cF) => {
-                FF._textureMatrix = cF
+              has: ss => "_textureMatrix" in ss,
+              get: ss => ss._textureMatrix,
+              set: (ss, Ms) => {
+                ss._textureMatrix = Ms
               }
             },
-            metadata: AF
-          }, lF, HF), (0, KF.f)(null, null, MF, {
+            metadata: Ys
+          }, As, fs), (0, Ps.i)(null, null, Es, {
             kind: "field",
             name: "_textureMatrixRefraction",
             static: !1,
             private: !1,
             access: {
-              has: FF => "_textureMatrixRefraction" in FF,
-              get: FF => FF._textureMatrixRefraction,
-              set: (FF, cF) => {
-                FF._textureMatrixRefraction = cF
+              has: ss => "_textureMatrixRefraction" in ss,
+              get: ss => ss._textureMatrixRefraction,
+              set: (ss, Ms) => {
+                ss._textureMatrixRefraction = Ms
               }
             },
-            metadata: AF
-          }, OF, UF), AF && Object.defineProperty(FF, Symbol.metadata, {
+            metadata: Ys
+          }, Rs, ys), Ys && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: AF
+            value: Ys
           })
-        })(), FF
+        })(), ss
       })(),
-      tF = !1;
+      Zs = !1;
 
-    function RF(FF, cF, IF) {
-      let KF = "";
-      for (const sF of FF) KF += sF;
-      return new VF(KF, cF, null, IF, FF)
+    function Us(ss, Ms, qs) {
+      let Ps = "";
+      for (const as of ss) Ps += as;
+      return new Gs(Ps, Ms, null, qs, ss)
     }
 
-    function pF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-        KF = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-      const sF = cF.useDelayedTextureLoading;
-      cF.useDelayedTextureLoading = !1;
-      const AF = new VF(FF, cF, null, !1, null, null, null, void 0, !0, IF, KF);
-      return cF.useDelayedTextureLoading = sF, AF
+    function Qs(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+        Ps = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      const as = Ms.useDelayedTextureLoading;
+      Ms.useDelayedTextureLoading = !1;
+      const Ys = new Gs(ss, Ms, null, !1, null, null, null, void 0, !0, qs, Ps);
+      return Ms.useDelayedTextureLoading = as, Ys
     }
 
-    function fF(FF, cF, IF) {
-      const KF = GF.b.Parse((() => {
-        let KF = !1;
-        return FF.prefiltered && (KF = FF.prefiltered), new VF(IF + (FF.url ?? FF.name), cF, FF.extensions, !1, FF.files || null, null, null, void 0, KF, FF.forcedExtension)
-      }), FF, cF);
-      if (FF.boundingBoxPosition && (KF.boundingBoxPosition = uF.o.FromArray(FF.boundingBoxPosition)), FF.boundingBoxSize && (KF.boundingBoxSize = uF.o.FromArray(FF.boundingBoxSize)), FF.animations)
-        for (let sF = 0; sF < FF.animations.length; sF++) {
-          const cF = FF.animations[sF],
-            IF = (0, oF.e)("BABYLON.Animation");
-          IF && KF.animations.push(IF.Parse(cF))
+    function Ws(ss, Ms, qs) {
+      const Ps = Xs.e.Parse((() => {
+        let Ps = !1;
+        return ss.prefiltered && (Ps = ss.prefiltered), new Gs(qs + (ss.url ?? ss.name), Ms, ss.extensions, !1, ss.files || null, null, null, void 0, Ps, ss.forcedExtension)
+      }), ss, Ms);
+      if (ss.boundingBoxPosition && (Ps.boundingBoxPosition = bs.l.FromArray(ss.boundingBoxPosition)), ss.boundingBoxSize && (Ps.boundingBoxSize = bs.l.FromArray(ss.boundingBoxSize)), ss.animations)
+        for (let as = 0; as < ss.animations.length; as++) {
+          const Ms = ss.animations[as],
+            qs = (0, Fs.b)("BABYLON.Animation");
+          qs && Ps.animations.push(qs.Parse(Ms))
         }
-      return KF
+      return Ps
     }
-    tF || (tF = !0, VF.CreateFromImages = RF, VF.CreateFromPrefilteredData = pF, VF.Parse = fF, bF.e._CubeTextureParser = fF, (0, oF.i)("BABYLON.CubeTexture", VF))
+    Zs || (Zs = !0, Gs.CreateFromImages = Us, Gs.CreateFromPrefilteredData = Qs, Gs.Parse = Ws, vs.e._CubeTextureParser = Ws, (0, Fs.e)("BABYLON.CubeTexture", Gs))
   },
-  44553: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => oF
+  44655: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => Fs
     });
-    var KF = IF(41720),
-      sF = IF(43929),
-      AF = IF(43402),
-      uF = IF(43307),
-      iF = IF(43296);
-    let bF = !1;
-    class oF extends sF.e {
-      constructor(FF, cF, IF) {
-        let KF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          oF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
-          rF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
-          GF = arguments.length > 6 ? arguments[6] : void 0;
-        const kF = !IF || IF._isScene;
-        super(null, kF ? IF : IF?.bB, kF ? !KF : IF, GF, oF, void 0, void 0, void 0, void 0, rF), bF || (bF = !0, uF.ThinEngine.prototype.createDynamicTexture = function(FF, cF, IF, KF) {
-          const sF = new iF.e(this, 4);
-          return sF.baseWidth = FF, sF.baseHeight = cF, IF && (FF = this.needPOTTextures ? (0, AF.d)(FF, this._caps.maxTextureSize) : FF, cF = this.needPOTTextures ? (0, AF.d)(cF, this._caps.maxTextureSize) : cF), sF.width = FF, sF.height = cF, sF.isReady = !1, sF.generateMipMaps = IF, sF.samplingMode = KF, this.updateTextureSamplingMode(KF, sF), this._internalTexturesCache.push(sF), sF
-        }, uF.ThinEngine.prototype.updateDynamicTexture = function(FF, cF, IF) {
-          let KF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-            sF = arguments.length > 4 ? arguments[4] : void 0,
-            AF = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-          if (!FF) return;
-          const uF = this._gl,
-            iF = uF.TEXTURE_2D,
-            bF = this._bindTextureDirectly(iF, FF, !0, AF);
-          this._unpackFlipY(void 0 === IF ? FF.invertY : IF), KF && uF.pixelStorei(uF.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
-          const oF = this._getWebGLTextureType(FF.type),
-            rF = this._getInternalFormat(sF || FF.format),
-            GF = this._getRGBABufferInternalSizedFormat(FF.type, rF);
-          uF.texImage2D(iF, 0, GF, rF, oF, cF), FF.generateMipMaps && uF.generateMipmap(iF), bF || this._bindTextureDirectly(iF, null), KF && uF.pixelStorei(uF.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), sF && (FF.format = sF), FF._dynamicTextureSource = cF, FF._premulAlpha = KF, FF.invertY = IF || !1, FF.isReady = !0
-        }), this.name = FF, this.wrapU = sF.e.CLAMP_ADDRESSMODE, this.wrapV = sF.e.CLAMP_ADDRESSMODE, this._generateMipMaps = KF;
-        const QF = this._getEngine();
-        if (!QF) return;
-        if (cF.getContext) this._canvas = cF, this._ownCanvas = !1, this._texture = QF.createDynamicTexture(this._canvas.width, this._canvas.height, KF, oF);
+    var Ps = qs(41789),
+      as = qs(44014),
+      Ys = qs(43453),
+      bs = qs(43364),
+      gs = qs(43358);
+    let vs = !1;
+    class Fs extends as.e {
+      constructor(ss, Ms, qs) {
+        let Ps = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          Fs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
+          zs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
+          Xs = arguments.length > 6 ? arguments[6] : void 0;
+        const ds = !qs || qs._isScene;
+        super(null, ds ? qs : qs?.mO, ds ? !Ps : qs, Xs, Fs, void 0, void 0, void 0, void 0, zs), vs || (vs = !0, bs.ThinEngine.prototype.createDynamicTexture = function(ss, Ms, qs, Ps) {
+          const as = new gs.e(this, 4);
+          return as.baseWidth = ss, as.baseHeight = Ms, qs && (ss = this.needPOTTextures ? (0, Ys.e)(ss, this._caps.maxTextureSize) : ss, Ms = this.needPOTTextures ? (0, Ys.e)(Ms, this._caps.maxTextureSize) : Ms), as.width = ss, as.height = Ms, as.isReady = !1, as.generateMipMaps = qs, as.samplingMode = Ps, this.updateTextureSamplingMode(Ps, as), this._internalTexturesCache.push(as), as
+        }, bs.ThinEngine.prototype.updateDynamicTexture = function(ss, Ms, qs) {
+          let Ps = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+            as = arguments.length > 4 ? arguments[4] : void 0,
+            Ys = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+          if (!ss) return;
+          const bs = this._gl,
+            gs = bs.TEXTURE_2D,
+            vs = this._bindTextureDirectly(gs, ss, !0, Ys);
+          this._unpackFlipY(void 0 === qs ? ss.invertY : qs), Ps && bs.pixelStorei(bs.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
+          const Fs = this._getWebGLTextureType(ss.type),
+            zs = this._getInternalFormat(as || ss.format),
+            Xs = this._getRGBABufferInternalSizedFormat(ss.type, zs);
+          bs.texImage2D(gs, 0, Xs, zs, Fs, Ms), ss.generateMipMaps && bs.generateMipmap(gs), vs || this._bindTextureDirectly(gs, null), Ps && bs.pixelStorei(bs.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), as && (ss.format = as), ss._dynamicTextureSource = Ms, ss._premulAlpha = Ps, ss.invertY = qs || !1, ss.isReady = !0
+        }), this.name = ss, this.wrapU = as.e.CLAMP_ADDRESSMODE, this.wrapV = as.e.CLAMP_ADDRESSMODE, this._generateMipMaps = Ps;
+        const os = this._getEngine();
+        if (!os) return;
+        if (Ms.getContext) this._canvas = Ms, this._ownCanvas = !1, this._texture = os.createDynamicTexture(this._canvas.width, this._canvas.height, Ps, Fs);
         else {
-          this._canvas = QF.createCanvas(1, 1), this._ownCanvas = !0;
-          const FF = cF;
-          FF.width || 0 === FF.width ? this._texture = QF.createDynamicTexture(FF.width, FF.height, KF, oF) : this._texture = QF.createDynamicTexture(cF, cF, KF, oF)
+          this._canvas = os.createCanvas(1, 1), this._ownCanvas = !0;
+          const ss = Ms;
+          ss.width || 0 === ss.width ? this._texture = os.createDynamicTexture(ss.width, ss.height, Ps, Fs) : this._texture = os.createDynamicTexture(Ms, Ms, Ps, Fs)
         }
-        const YF = this.getSize();
-        this._canvas.width !== YF.width && (this._canvas.width = YF.width), this._canvas.height !== YF.height && (this._canvas.height = YF.height), this._context = this._canvas.getContext("2d")
+        const Bs = this.getSize();
+        this._canvas.width !== Bs.width && (this._canvas.width = Bs.width), this._canvas.height !== Bs.height && (this._canvas.height = Bs.height), this._context = this._canvas.getContext("2d")
       }
       getClassName() {
         return "DynamicTexture"
@@ -516,109 +516,109 @@ export const modules = {
       get canRescale() {
         return !0
       }
-      _recreate(FF) {
-        this._canvas.width = FF.width, this._canvas.height = FF.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(FF.width, FF.height, this._generateMipMaps, this.samplingMode)
+      _recreate(ss) {
+        this._canvas.width = ss.width, this._canvas.height = ss.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(ss.width, ss.height, this._generateMipMaps, this.samplingMode)
       }
-      scale(FF) {
-        const cF = this.getSize();
-        cF.width *= FF, cF.height *= FF, this._recreate(cF)
+      scale(ss) {
+        const Ms = this.getSize();
+        Ms.width *= ss, Ms.height *= ss, this._recreate(Ms)
       }
-      scaleTo(FF, cF) {
-        const IF = this.getSize();
-        IF.width = FF, IF.height = cF, this._recreate(IF)
+      scaleTo(ss, Ms) {
+        const qs = this.getSize();
+        qs.width = ss, qs.height = Ms, this._recreate(qs)
       }
       getContext() {
         return this._context
       }
-      clear(FF) {
-        const cF = this.getSize();
-        FF && (this._context.fillStyle = FF), this._context.clearRect(0, 0, cF.width, cF.height)
+      clear(ss) {
+        const Ms = this.getSize();
+        ss && (this._context.fillStyle = ss), this._context.clearRect(0, 0, Ms.width, Ms.height)
       }
-      update(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          IF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === FF || FF, cF, this._format || void 0, void 0, IF)
+      update(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === ss || ss, Ms, this._format || void 0, void 0, qs)
       }
-      drawText(FF, cF, IF, KF, sF, AF, uF) {
-        let iF = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
-        const bF = this.getSize();
-        if (AF && (this._context.fillStyle = AF, this._context.fillRect(0, 0, bF.width, bF.height)), this._context.font = KF, null === cF || void 0 === cF) {
-          const IF = this._context.measureText(FF);
-          cF = (bF.width - IF.width) / 2
+      drawText(ss, Ms, qs, Ps, as, Ys, bs) {
+        let gs = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
+        const vs = this.getSize();
+        if (Ys && (this._context.fillStyle = Ys, this._context.fillRect(0, 0, vs.width, vs.height)), this._context.font = Ps, null === Ms || void 0 === Ms) {
+          const qs = this._context.measureText(ss);
+          Ms = (vs.width - qs.width) / 2
         }
-        if (null === IF || void 0 === IF) {
-          const FF = parseInt(KF.replace(/\D/g, ""));
-          IF = bF.height / 2 + FF / 3.65
+        if (null === qs || void 0 === qs) {
+          const ss = parseInt(Ps.replace(/\D/g, ""));
+          qs = vs.height / 2 + ss / 3.65
         }
-        this._context.fillStyle = sF || "", this._context.fillText(FF, cF, IF), iF && this.update(uF)
+        this._context.fillStyle = as || "", this._context.fillText(ss, Ms, qs), gs && this.update(bs)
       }
       dispose() {
         super.dispose(), this._ownCanvas && this._canvas?.remove?.(), this._canvas = null, this._context = null
       }
       clone() {
-        const FF = this.vN();
-        if (!FF) return this;
-        const cF = this.getSize(),
-          IF = new oF(this.name, cF, FF, this._generateMipMaps);
-        return IF.hasAlpha = this.hasAlpha, IF.level = this.level, IF.wrapU = this.wrapU, IF.wrapV = this.wrapV, IF
+        const ss = this.kN();
+        if (!ss) return this;
+        const Ms = this.getSize(),
+          qs = new Fs(this.name, Ms, ss, this._generateMipMaps);
+        return qs.hasAlpha = this.hasAlpha, qs.level = this.level, qs.wrapU = this.wrapU, qs.wrapV = this.wrapV, qs
       }
       serialize() {
-        const FF = this.vN();
-        FF && !FF.isReady() && KF.e.Warn("The scene must be ready before serializing the dynamic texture");
-        const cF = super.serialize();
-        return oF._IsCanvasElement(this._canvas) && (cF.base64String = this._canvas.toDataURL()), cF.invertY = this._invertY, cF.samplingMode = this.samplingMode, cF
+        const ss = this.kN();
+        ss && !ss.isReady() && Ps.e.Warn("The scene must be ready before serializing the dynamic texture");
+        const Ms = super.serialize();
+        return Fs._IsCanvasElement(this._canvas) && (Ms.base64String = this._canvas.toDataURL()), Ms.invertY = this._invertY, Ms.samplingMode = this.samplingMode, Ms
       }
-      static _IsCanvasElement(FF) {
-        return void 0 !== FF.toDataURL
+      static _IsCanvasElement(ss) {
+        return void 0 !== ss.toDataURL
       }
       _rebuild() {
         this.update()
       }
     }
   },
-  44520: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => sF
+  44631: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => as
     });
-    var KF = IF(43929);
-    class sF extends KF.e {
+    var Ps = qs(44014);
+    class as extends Ps.e {
       get depth() {
         return this._depth
       }
-      constructor(FF, cF, IF, sF, AF, uF) {
-        let iF = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          bF = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-          oF = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : KF.e.TRILINEAR_SAMPLINGMODE,
-          rF = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-          GF = arguments.length > 10 ? arguments[10] : void 0,
-          kF = arguments.length > 11 ? arguments[11] : void 0;
-        super(null, uF, !iF, bF), this.format = AF, this._texture = uF.gY().createRawTexture2DArray(FF, cF, IF, sF, AF, iF, bF, oF, null, rF, GF ?? 0, kF), this._depth = sF, this.is2DArray = !0
+      constructor(ss, Ms, qs, as, Ys, bs) {
+        let gs = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          vs = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+          Fs = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : Ps.e.TRILINEAR_SAMPLINGMODE,
+          zs = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+          Xs = arguments.length > 10 ? arguments[10] : void 0,
+          ds = arguments.length > 11 ? arguments[11] : void 0;
+        super(null, bs, !gs, vs), this.format = Ys, this._texture = bs.hB().createRawTexture2DArray(ss, Ms, qs, as, Ys, gs, vs, Fs, null, zs, Xs ?? 0, ds), this._depth = as, this.is2DArray = !0
       }
-      update(FF) {
-        this.updateMipLevel(FF, 0)
+      update(ss) {
+        this.updateMipLevel(ss, 0)
       }
-      updateMipLevel(FF, cF) {
-        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, FF, this._texture.format, this._texture.invertY, null, this._texture.type, cF)
+      updateMipLevel(ss, Ms) {
+        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, ss, this._texture.format, this._texture.invertY, null, this._texture.type, Ms)
       }
-      static CreateRGBATexture(FF, cF, IF, KF, AF) {
-        return new sF(FF, cF, IF, KF, 5, AF, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
+      static CreateRGBATexture(ss, Ms, qs, Ps, Ys) {
+        return new as(ss, Ms, qs, Ps, 5, Ys, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
       }
     }
   },
-  44512: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => KF.b
+  44628: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Ps.e
     });
-    var KF = IF(43824);
-    (0, KF.d)()
+    var Ps = qs(43900);
+    (0, Ps.f)()
   },
-  43543: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => KF.g
+  43624: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Ps.g
     });
-    var KF = IF(43549);
-    (0, KF.c)()
+    var Ps = qs(43633);
+    (0, Ps.c)()
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

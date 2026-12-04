@@ -1,181 +1,181 @@
 export const id = 647;
 export const ids = [647];
 export const modules = {
-  55946: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => Sc,
-      d: () => qF,
-      ChangeSet: () => PF,
-      h: () => xc,
-      j: () => UF,
-      m: () => Tc,
-      n: () => nF,
-      p: () => aF,
-      q: () => sc,
-      w: () => Uc,
-      t: () => hc,
-      y: () => Xc,
-      C: () => Rc,
-      D: () => WF,
-      H: () => zF,
-      L: () => pc,
-      O: () => DF,
-      R: () => CF,
-      S: () => dc,
-      W: () => FI,
-      Y: () => eF,
-      _: () => cI,
-      ab: () => LF
+  56083: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => GM,
+      f: () => Is,
+      ChangeSet: () => ks,
+      i: () => nM,
+      k: () => ys,
+      o: () => LM,
+      q: () => hs,
+      u: () => ns,
+      x: () => bM,
+      F: () => CM,
+      B: () => eM,
+      J: () => lM,
+      M: () => QM,
+      P: () => sM,
+      T: () => Os,
+      X: () => WM,
+      Z: () => Ss,
+      $: () => Hs,
+      bb: () => TM,
+      eb: () => qq,
+      ib: () => cs,
+      lb: () => Pq,
+      mb: () => ps
     });
-    let KF = [],
-      sF = [];
+    let Ps = [],
+      as = [];
 
-    function AF(FF) {
-      if (FF < 768) return !1;
-      for (let cF = 0, IF = KF.length;;) {
-        let AF = cF + IF >> 1;
-        if (FF < KF[AF]) IF = AF;
+    function Ys(ss) {
+      if (ss < 768) return !1;
+      for (let Ms = 0, qs = Ps.length;;) {
+        let Ys = Ms + qs >> 1;
+        if (ss < Ps[Ys]) qs = Ys;
         else {
-          if (!(FF >= sF[AF])) return !0;
-          cF = AF + 1
+          if (!(ss >= as[Ys])) return !0;
+          Ms = Ys + 1
         }
-        if (cF == IF) return !1
+        if (Ms == qs) return !1
       }
     }
 
-    function uF(FF) {
-      return FF >= 127462 && FF <= 127487
+    function bs(ss) {
+      return ss >= 127462 && ss <= 127487
     }(() => {
-      let FF = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((FF => FF ? parseInt(FF, 36) : 1));
-      for (let cF = 0, IF = 0; cF < FF.length; cF++)(cF % 2 ? sF : KF).push(IF += FF[cF])
+      let ss = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((ss => ss ? parseInt(ss, 36) : 1));
+      for (let Ms = 0, qs = 0; Ms < ss.length; Ms++)(Ms % 2 ? as : Ps).push(qs += ss[Ms])
     })();
-    const iF = 8205;
+    const gs = 8205;
 
-    function bF(FF, cF) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? oF : rF)(FF, cF, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function vs(ss, Ms) {
+      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Fs : zs)(ss, Ms, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function oF(FF, cF, IF) {
-      if (cF == FF.length) return cF;
-      cF && kF(FF.charCodeAt(cF)) && QF(FF.charCodeAt(cF - 1)) && cF--;
-      let KF = GF(FF, cF);
-      for (cF += YF(KF); cF < FF.length;) {
-        let sF = GF(FF, cF);
-        if (KF == iF || sF == iF || IF && AF(sF)) cF += YF(sF), KF = sF;
+    function Fs(ss, Ms, qs) {
+      if (Ms == ss.length) return Ms;
+      Ms && ds(ss.charCodeAt(Ms)) && os(ss.charCodeAt(Ms - 1)) && Ms--;
+      let Ps = Xs(ss, Ms);
+      for (Ms += Bs(Ps); Ms < ss.length;) {
+        let as = Xs(ss, Ms);
+        if (Ps == gs || as == gs || qs && Ys(as)) Ms += Bs(as), Ps = as;
         else {
-          if (!uF(sF)) break;
+          if (!bs(as)) break;
           {
-            let IF = 0,
-              KF = cF - 2;
-            for (; KF >= 0 && uF(GF(FF, KF));) IF++, KF -= 2;
-            if (IF % 2 == 0) break;
-            cF += 2
+            let qs = 0,
+              Ps = Ms - 2;
+            for (; Ps >= 0 && bs(Xs(ss, Ps));) qs++, Ps -= 2;
+            if (qs % 2 == 0) break;
+            Ms += 2
           }
         }
       }
-      return cF
+      return Ms
     }
 
-    function rF(FF, cF, IF) {
-      for (; cF > 0;) {
-        let KF = oF(FF, cF - 2, IF);
-        if (KF < cF) return KF;
-        cF--
+    function zs(ss, Ms, qs) {
+      for (; Ms > 0;) {
+        let Ps = Fs(ss, Ms - 2, qs);
+        if (Ps < Ms) return Ps;
+        Ms--
       }
       return 0
     }
 
-    function GF(FF, cF) {
-      let IF = FF.charCodeAt(cF);
-      if (!QF(IF) || cF + 1 == FF.length) return IF;
-      let KF = FF.charCodeAt(cF + 1);
-      return kF(KF) ? KF - 56320 + (IF - 55296 << 10) + 65536 : IF
+    function Xs(ss, Ms) {
+      let qs = ss.charCodeAt(Ms);
+      if (!os(qs) || Ms + 1 == ss.length) return qs;
+      let Ps = ss.charCodeAt(Ms + 1);
+      return ds(Ps) ? Ps - 56320 + (qs - 55296 << 10) + 65536 : qs
     }
 
-    function kF(FF) {
-      return FF >= 56320 && FF < 57344
+    function ds(ss) {
+      return ss >= 56320 && ss < 57344
     }
 
-    function QF(FF) {
-      return FF >= 55296 && FF < 56320
+    function os(ss) {
+      return ss >= 55296 && ss < 56320
     }
 
-    function YF(FF) {
-      return FF < 65536 ? 1 : 2
+    function Bs(ss) {
+      return ss < 65536 ? 1 : 2
     }
-    class zF {
-      lineAt(FF) {
-        if (FF < 0 || FF > this.length) throw new RangeError(`Invalid position ${FF} in document of length ${this.length}`);
-        return this.lineInner(FF, !1, 1, 0)
+    class Os {
+      lineAt(ss) {
+        if (ss < 0 || ss > this.length) throw new RangeError(`Invalid position ${ss} in document of length ${this.length}`);
+        return this.lineInner(ss, !1, 1, 0)
       }
-      line(FF) {
-        if (FF < 1 || FF > this.lines) throw new RangeError(`Invalid line number ${FF} in ${this.lines}-line document`);
-        return this.lineInner(FF, !0, 1, 0)
+      line(ss) {
+        if (ss < 1 || ss > this.lines) throw new RangeError(`Invalid line number ${ss} in ${this.lines}-line document`);
+        return this.lineInner(ss, !0, 1, 0)
       }
-      replace(FF, cF, IF) {
-        [FF, cF] = MF(this, FF, cF);
-        let KF = [];
-        return this.decompose(0, FF, KF, 2), IF.length && IF.decompose(0, IF.length, KF, 3), this.decompose(cF, this.length, KF, 1), JF.from(KF, this.length - (cF - FF) + IF.length)
+      replace(ss, Ms, qs) {
+        [ss, Ms] = Es(this, ss, Ms);
+        let Ps = [];
+        return this.decompose(0, ss, Ps, 2), qs.length && qs.decompose(0, qs.length, Ps, 3), this.decompose(Ms, this.length, Ps, 1), Ds.from(Ps, this.length - (Ms - ss) + qs.length)
       }
-      append(FF) {
-        return this.replace(this.length, this.length, FF)
+      append(ss) {
+        return this.replace(this.length, this.length, ss)
       }
-      slice(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [FF, cF] = MF(this, FF, cF);
-        let IF = [];
-        return this.decompose(FF, cF, IF, 0), JF.from(IF, cF - FF)
+      slice(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        [ss, Ms] = Es(this, ss, Ms);
+        let qs = [];
+        return this.decompose(ss, Ms, qs, 0), Ds.from(qs, Ms - ss)
       }
-      eq(FF) {
-        if (FF == this) return !0;
-        if (FF.length != this.length || FF.lines != this.lines) return !1;
-        let cF = this.scanIdentical(FF, 1),
-          IF = this.length - this.scanIdentical(FF, -1),
-          KF = new tF(this),
-          sF = new tF(FF);
-        for (let AF = cF, uF = cF;;) {
-          if (KF.next(AF), sF.next(AF), AF = 0, KF.lineBreak != sF.lineBreak || KF.done != sF.done || KF.value != sF.value) return !1;
-          if (uF += KF.value.length, KF.done || uF >= IF) return !0
+      eq(ss) {
+        if (ss == this) return !0;
+        if (ss.length != this.length || ss.lines != this.lines) return !1;
+        let Ms = this.scanIdentical(ss, 1),
+          qs = this.length - this.scanIdentical(ss, -1),
+          Ps = new Zs(this),
+          as = new Zs(ss);
+        for (let Ys = Ms, bs = Ms;;) {
+          if (Ps.next(Ys), as.next(Ys), Ys = 0, Ps.lineBreak != as.lineBreak || Ps.done != as.done || Ps.value != as.value) return !1;
+          if (bs += Ps.value.length, Ps.done || bs >= qs) return !0
         }
       }
       iter() {
-        return new tF(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
+        return new Zs(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
       }
-      iterRange(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new RF(this, FF, cF)
+      iterRange(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        return new Us(this, ss, Ms)
       }
-      iterLines(FF, cF) {
-        let IF;
-        if (null == FF) IF = this.iter();
+      iterLines(ss, Ms) {
+        let qs;
+        if (null == ss) qs = this.iter();
         else {
-          null == cF && (cF = this.lines + 1);
-          let KF = this.line(FF).from;
-          IF = this.iterRange(KF, Math.max(KF, cF == this.lines + 1 ? this.length : cF <= 1 ? 0 : this.line(cF - 1).to))
+          null == Ms && (Ms = this.lines + 1);
+          let Ps = this.line(ss).from;
+          qs = this.iterRange(Ps, Math.max(Ps, Ms == this.lines + 1 ? this.length : Ms <= 1 ? 0 : this.line(Ms - 1).to))
         }
-        return new pF(IF)
+        return new Qs(qs)
       }
       toString() {
         return this.sliceString(0)
       }
       toJSON() {
-        let FF = [];
-        return this.flatten(FF), FF
+        let ss = [];
+        return this.flatten(ss), ss
       }
       constructor() {}
-      static of (FF) {
-        if (0 == FF.length) throw new RangeError("A document must have at least one line");
-        return 1 != FF.length || FF[0] ? FF.length <= 32 ? new BF(FF) : JF.from(BF.split(FF, [])) : zF.empty
+      static of (ss) {
+        if (0 == ss.length) throw new RangeError("A document must have at least one line");
+        return 1 != ss.length || ss[0] ? ss.length <= 32 ? new is(ss) : Ds.from(is.split(ss, [])) : Os.empty
       }
     }
-    class BF extends zF {
-      constructor(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(FF) {
-          let cF = -1;
-          for (let IF of FF) cF += IF.length + 1;
-          return cF
-        }(FF);
-        super(), this.text = FF, this.length = cF
+    class is extends Os {
+      constructor(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(ss) {
+          let Ms = -1;
+          for (let qs of ss) Ms += qs.length + 1;
+          return Ms
+        }(ss);
+        super(), this.text = ss, this.length = Ms
       }
       get lines() {
         return this.text.length
@@ -183,629 +183,629 @@ export const modules = {
       get children() {
         return null
       }
-      lineInner(FF, cF, IF, KF) {
-        for (let sF = 0;; sF++) {
-          let AF = this.text[sF],
-            uF = KF + AF.length;
-          if ((cF ? IF : uF) >= FF) return new fF(KF, uF, IF, AF);
-          KF = uF + 1, IF++
+      lineInner(ss, Ms, qs, Ps) {
+        for (let as = 0;; as++) {
+          let Ys = this.text[as],
+            bs = Ps + Ys.length;
+          if ((Ms ? qs : bs) >= ss) return new Ws(Ps, bs, qs, Ys);
+          Ps = bs + 1, qs++
         }
       }
-      decompose(FF, cF, IF, KF) {
-        let sF = FF <= 0 && cF >= this.length ? this : new BF(VF(this.text, FF, cF), Math.min(cF, this.length) - Math.max(0, FF));
-        if (1 & KF) {
-          let FF = IF.pop(),
-            cF = SF(sF.text, FF.text.slice(), 0, sF.length);
-          if (cF.length <= 32) IF.push(new BF(cF, FF.length + sF.length));
+      decompose(ss, Ms, qs, Ps) {
+        let as = ss <= 0 && Ms >= this.length ? this : new is(Gs(this.text, ss, Ms), Math.min(Ms, this.length) - Math.max(0, ss));
+        if (1 & Ps) {
+          let ss = qs.pop(),
+            Ms = ts(as.text, ss.text.slice(), 0, as.length);
+          if (Ms.length <= 32) qs.push(new is(Ms, ss.length + as.length));
           else {
-            let FF = cF.length >> 1;
-            IF.push(new BF(cF.slice(0, FF)), new BF(cF.slice(FF)))
+            let ss = Ms.length >> 1;
+            qs.push(new is(Ms.slice(0, ss)), new is(Ms.slice(ss)))
           }
-        } else IF.push(sF)
+        } else qs.push(as)
       }
-      replace(FF, cF, IF) {
-        if (!(IF instanceof BF)) return super.replace(FF, cF, IF);
-        [FF, cF] = MF(this, FF, cF);
-        let KF = SF(this.text, SF(IF.text, VF(this.text, 0, FF)), cF),
-          sF = this.length + IF.length - (cF - FF);
-        return KF.length <= 32 ? new BF(KF, sF) : JF.from(BF.split(KF, []), sF)
+      replace(ss, Ms, qs) {
+        if (!(qs instanceof is)) return super.replace(ss, Ms, qs);
+        [ss, Ms] = Es(this, ss, Ms);
+        let Ps = ts(this.text, ts(qs.text, Gs(this.text, 0, ss)), Ms),
+          as = this.length + qs.length - (Ms - ss);
+        return Ps.length <= 32 ? new is(Ps, as) : Ds.from(is.split(Ps, []), as)
       }
-      sliceString(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [FF, cF] = MF(this, FF, cF);
-        let KF = "";
-        for (let sF = 0, AF = 0; sF <= cF && AF < this.text.length; AF++) {
-          let uF = this.text[AF],
-            iF = sF + uF.length;
-          sF > FF && AF && (KF += IF), FF < iF && cF > sF && (KF += uF.slice(Math.max(0, FF - sF), cF - sF)), sF = iF + 1
+      sliceString(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [ss, Ms] = Es(this, ss, Ms);
+        let Ps = "";
+        for (let as = 0, Ys = 0; as <= Ms && Ys < this.text.length; Ys++) {
+          let bs = this.text[Ys],
+            gs = as + bs.length;
+          as > ss && Ys && (Ps += qs), ss < gs && Ms > as && (Ps += bs.slice(Math.max(0, ss - as), Ms - as)), as = gs + 1
         }
-        return KF
+        return Ps
       }
-      flatten(FF) {
-        for (let cF of this.text) FF.push(cF)
+      flatten(ss) {
+        for (let Ms of this.text) ss.push(Ms)
       }
       scanIdentical() {
         return 0
       }
-      static split(FF, cF) {
-        let IF = [],
-          KF = -1;
-        for (let sF of FF) IF.push(sF), KF += sF.length + 1, 32 == IF.length && (cF.push(new BF(IF, KF)), IF = [], KF = -1);
-        return KF > -1 && cF.push(new BF(IF, KF)), cF
+      static split(ss, Ms) {
+        let qs = [],
+          Ps = -1;
+        for (let as of ss) qs.push(as), Ps += as.length + 1, 32 == qs.length && (Ms.push(new is(qs, Ps)), qs = [], Ps = -1);
+        return Ps > -1 && Ms.push(new is(qs, Ps)), Ms
       }
     }
-    class JF extends zF {
-      constructor(FF, cF) {
-        super(), this.children = FF, this.length = cF, this.lines = 0;
-        for (let IF of FF) this.lines += IF.lines
+    class Ds extends Os {
+      constructor(ss, Ms) {
+        super(), this.children = ss, this.length = Ms, this.lines = 0;
+        for (let qs of ss) this.lines += qs.lines
       }
-      lineInner(FF, cF, IF, KF) {
-        for (let sF = 0;; sF++) {
-          let AF = this.children[sF],
-            uF = KF + AF.length,
-            iF = IF + AF.lines - 1;
-          if ((cF ? iF : uF) >= FF) return AF.lineInner(FF, cF, IF, KF);
-          KF = uF + 1, IF = iF + 1
+      lineInner(ss, Ms, qs, Ps) {
+        for (let as = 0;; as++) {
+          let Ys = this.children[as],
+            bs = Ps + Ys.length,
+            gs = qs + Ys.lines - 1;
+          if ((Ms ? gs : bs) >= ss) return Ys.lineInner(ss, Ms, qs, Ps);
+          Ps = bs + 1, qs = gs + 1
         }
       }
-      decompose(FF, cF, IF, KF) {
-        for (let sF = 0, AF = 0; AF <= cF && sF < this.children.length; sF++) {
-          let uF = this.children[sF],
-            iF = AF + uF.length;
-          if (FF <= iF && cF >= AF) {
-            let sF = KF & ((AF <= FF ? 1 : 0) | (iF >= cF ? 2 : 0));
-            AF >= FF && iF <= cF && !sF ? IF.push(uF) : uF.decompose(FF - AF, cF - AF, IF, sF)
+      decompose(ss, Ms, qs, Ps) {
+        for (let as = 0, Ys = 0; Ys <= Ms && as < this.children.length; as++) {
+          let bs = this.children[as],
+            gs = Ys + bs.length;
+          if (ss <= gs && Ms >= Ys) {
+            let as = Ps & ((Ys <= ss ? 1 : 0) | (gs >= Ms ? 2 : 0));
+            Ys >= ss && gs <= Ms && !as ? qs.push(bs) : bs.decompose(ss - Ys, Ms - Ys, qs, as)
           }
-          AF = iF + 1
+          Ys = gs + 1
         }
       }
-      replace(FF, cF, IF) {
-        if ([FF, cF] = MF(this, FF, cF), IF.lines < this.lines)
-          for (let KF = 0, sF = 0; KF < this.children.length; KF++) {
-            let AF = this.children[KF],
-              uF = sF + AF.length;
-            if (FF >= sF && cF <= uF) {
-              let iF = AF.replace(FF - sF, cF - sF, IF),
-                bF = this.lines - AF.lines + iF.lines;
-              if (iF.lines < bF >> 4 && iF.lines > bF >> 6) {
-                let sF = this.children.slice();
-                return sF[KF] = iF, new JF(sF, this.length - (cF - FF) + IF.length)
+      replace(ss, Ms, qs) {
+        if ([ss, Ms] = Es(this, ss, Ms), qs.lines < this.lines)
+          for (let Ps = 0, as = 0; Ps < this.children.length; Ps++) {
+            let Ys = this.children[Ps],
+              bs = as + Ys.length;
+            if (ss >= as && Ms <= bs) {
+              let gs = Ys.replace(ss - as, Ms - as, qs),
+                vs = this.lines - Ys.lines + gs.lines;
+              if (gs.lines < vs >> 4 && gs.lines > vs >> 6) {
+                let as = this.children.slice();
+                return as[Ps] = gs, new Ds(as, this.length - (Ms - ss) + qs.length)
               }
-              return super.replace(sF, uF, iF)
+              return super.replace(as, bs, gs)
             }
-            sF = uF + 1
+            as = bs + 1
           }
-        return super.replace(FF, cF, IF)
+        return super.replace(ss, Ms, qs)
       }
-      sliceString(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [FF, cF] = MF(this, FF, cF);
-        let KF = "";
-        for (let sF = 0, AF = 0; sF < this.children.length && AF <= cF; sF++) {
-          let uF = this.children[sF],
-            iF = AF + uF.length;
-          AF > FF && sF && (KF += IF), FF < iF && cF > AF && (KF += uF.sliceString(FF - AF, cF - AF, IF)), AF = iF + 1
+      sliceString(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [ss, Ms] = Es(this, ss, Ms);
+        let Ps = "";
+        for (let as = 0, Ys = 0; as < this.children.length && Ys <= Ms; as++) {
+          let bs = this.children[as],
+            gs = Ys + bs.length;
+          Ys > ss && as && (Ps += qs), ss < gs && Ms > Ys && (Ps += bs.sliceString(ss - Ys, Ms - Ys, qs)), Ys = gs + 1
         }
-        return KF
+        return Ps
       }
-      flatten(FF) {
-        for (let cF of this.children) cF.flatten(FF)
+      flatten(ss) {
+        for (let Ms of this.children) Ms.flatten(ss)
       }
-      scanIdentical(FF, cF) {
-        if (!(FF instanceof JF)) return 0;
-        let IF = 0,
-          [KF, sF, AF, uF] = cF > 0 ? [0, 0, this.children.length, FF.children.length] : [this.children.length - 1, FF.children.length - 1, -1, -1];
-        for (;; KF += cF, sF += cF) {
-          if (KF == AF || sF == uF) return IF;
-          let iF = this.children[KF],
-            bF = FF.children[sF];
-          if (iF != bF) return IF + iF.scanIdentical(bF, cF);
-          IF += iF.length + 1
+      scanIdentical(ss, Ms) {
+        if (!(ss instanceof Ds)) return 0;
+        let qs = 0,
+          [Ps, as, Ys, bs] = Ms > 0 ? [0, 0, this.children.length, ss.children.length] : [this.children.length - 1, ss.children.length - 1, -1, -1];
+        for (;; Ps += Ms, as += Ms) {
+          if (Ps == Ys || as == bs) return qs;
+          let gs = this.children[Ps],
+            vs = ss.children[as];
+          if (gs != vs) return qs + gs.scanIdentical(vs, Ms);
+          qs += gs.length + 1
         }
       }
-      static from(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF.reduce(((FF, cF) => FF + cF.length + 1), -1),
-          IF = 0;
-        for (let kF of FF) IF += kF.lines;
-        if (IF < 32) {
-          let IF = [];
-          for (let cF of FF) cF.flatten(IF);
-          return new BF(IF, cF)
+      static from(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss.reduce(((ss, Ms) => ss + Ms.length + 1), -1),
+          qs = 0;
+        for (let ds of ss) qs += ds.lines;
+        if (qs < 32) {
+          let qs = [];
+          for (let Ms of ss) Ms.flatten(qs);
+          return new is(qs, Ms)
         }
-        let KF = Math.max(32, IF >> 5),
-          sF = KF << 1,
-          AF = KF >> 1,
-          uF = [],
-          iF = 0,
-          bF = -1,
-          oF = [];
+        let Ps = Math.max(32, qs >> 5),
+          as = Ps << 1,
+          Ys = Ps >> 1,
+          bs = [],
+          gs = 0,
+          vs = -1,
+          Fs = [];
 
-        function rF(FF) {
-          let cF;
-          if (FF.lines > sF && FF instanceof JF)
-            for (let IF of FF.children) rF(IF);
-          else FF.lines > AF && (iF > AF || !iF) ? (GF(), uF.push(FF)) : FF instanceof BF && iF && (cF = oF[oF.length - 1]) instanceof BF && FF.lines + cF.lines <= 32 ? (iF += FF.lines, bF += FF.length + 1, oF[oF.length - 1] = new BF(cF.text.concat(FF.text), cF.length + 1 + FF.length)) : (iF + FF.lines > KF && GF(), iF += FF.lines, bF += FF.length + 1, oF.push(FF))
+        function zs(ss) {
+          let Ms;
+          if (ss.lines > as && ss instanceof Ds)
+            for (let qs of ss.children) zs(qs);
+          else ss.lines > Ys && (gs > Ys || !gs) ? (Xs(), bs.push(ss)) : ss instanceof is && gs && (Ms = Fs[Fs.length - 1]) instanceof is && ss.lines + Ms.lines <= 32 ? (gs += ss.lines, vs += ss.length + 1, Fs[Fs.length - 1] = new is(Ms.text.concat(ss.text), Ms.length + 1 + ss.length)) : (gs + ss.lines > Ps && Xs(), gs += ss.lines, vs += ss.length + 1, Fs.push(ss))
         }
 
-        function GF() {
-          0 != iF && (uF.push(1 == oF.length ? oF[0] : JF.from(oF, bF)), bF = -1, iF = oF.length = 0)
+        function Xs() {
+          0 != gs && (bs.push(1 == Fs.length ? Fs[0] : Ds.from(Fs, vs)), vs = -1, gs = Fs.length = 0)
         }
-        for (let kF of FF) rF(kF);
-        return GF(), 1 == uF.length ? uF[0] : new JF(uF, cF)
+        for (let ds of ss) zs(ds);
+        return Xs(), 1 == bs.length ? bs[0] : new Ds(bs, Ms)
       }
     }
 
-    function SF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let sF = 0, AF = 0, uF = !0; AF < FF.length && sF <= KF; AF++) {
-        let iF = FF[AF],
-          bF = sF + iF.length;
-        bF >= IF && (bF > KF && (iF = iF.slice(0, KF - sF)), sF < IF && (iF = iF.slice(IF - sF)), uF ? (cF[cF.length - 1] += iF, uF = !1) : cF.push(iF)), sF = bF + 1
+    function ts(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
+      for (let as = 0, Ys = 0, bs = !0; Ys < ss.length && as <= Ps; Ys++) {
+        let gs = ss[Ys],
+          vs = as + gs.length;
+        vs >= qs && (vs > Ps && (gs = gs.slice(0, Ps - as)), as < qs && (gs = gs.slice(qs - as)), bs ? (Ms[Ms.length - 1] += gs, bs = !1) : Ms.push(gs)), as = vs + 1
       }
-      return cF
+      return Ms
     }
 
-    function VF(FF, cF, IF) {
-      return SF(FF, [""], cF, IF)
+    function Gs(ss, Ms, qs) {
+      return ts(ss, [""], Ms, qs)
     }
-    zF.empty = new BF([""], 0);
-    class tF {
-      constructor(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = cF, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [FF], this.offsets = [cF > 0 ? 1 : (FF instanceof BF ? FF.text.length : FF.children.length) << 1]
+    Os.empty = new is([""], 0);
+    class Zs {
+      constructor(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.dir = Ms, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [ss], this.offsets = [Ms > 0 ? 1 : (ss instanceof is ? ss.text.length : ss.children.length) << 1]
       }
-      nextInner(FF, cF) {
+      nextInner(ss, Ms) {
         for (this.done = this.lineBreak = !1;;) {
-          let IF = this.nodes.length - 1,
-            KF = this.nodes[IF],
-            sF = this.offsets[IF],
-            AF = sF >> 1,
-            uF = KF instanceof BF ? KF.text.length : KF.children.length;
-          if (AF == (cF > 0 ? uF : 0)) {
-            if (0 == IF) return this.done = !0, this.value = "", this;
-            cF > 0 && this.offsets[IF - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & sF) == (cF > 0 ? 0 : 1)) {
-            if (this.offsets[IF] += cF, 0 == FF) return this.lineBreak = !0, this.value = "\n", this;
-            FF--
-          } else if (KF instanceof BF) {
-            let sF = KF.text[AF + (cF < 0 ? -1 : 0)];
-            if (this.offsets[IF] += cF, sF.length > Math.max(0, FF)) return this.value = 0 == FF ? sF : cF > 0 ? sF.slice(FF) : sF.slice(0, sF.length - FF), this;
-            FF -= sF.length
+          let qs = this.nodes.length - 1,
+            Ps = this.nodes[qs],
+            as = this.offsets[qs],
+            Ys = as >> 1,
+            bs = Ps instanceof is ? Ps.text.length : Ps.children.length;
+          if (Ys == (Ms > 0 ? bs : 0)) {
+            if (0 == qs) return this.done = !0, this.value = "", this;
+            Ms > 0 && this.offsets[qs - 1]++, this.nodes.pop(), this.offsets.pop()
+          } else if ((1 & as) == (Ms > 0 ? 0 : 1)) {
+            if (this.offsets[qs] += Ms, 0 == ss) return this.lineBreak = !0, this.value = "\n", this;
+            ss--
+          } else if (Ps instanceof is) {
+            let as = Ps.text[Ys + (Ms < 0 ? -1 : 0)];
+            if (this.offsets[qs] += Ms, as.length > Math.max(0, ss)) return this.value = 0 == ss ? as : Ms > 0 ? as.slice(ss) : as.slice(0, as.length - ss), this;
+            ss -= as.length
           } else {
-            let sF = KF.children[AF + (cF < 0 ? -1 : 0)];
-            FF > sF.length ? (FF -= sF.length, this.offsets[IF] += cF) : (cF < 0 && this.offsets[IF]--, this.nodes.push(sF), this.offsets.push(cF > 0 ? 1 : (sF instanceof BF ? sF.text.length : sF.children.length) << 1))
+            let as = Ps.children[Ys + (Ms < 0 ? -1 : 0)];
+            ss > as.length ? (ss -= as.length, this.offsets[qs] += Ms) : (Ms < 0 && this.offsets[qs]--, this.nodes.push(as), this.offsets.push(Ms > 0 ? 1 : (as instanceof is ? as.text.length : as.children.length) << 1))
           }
         }
       }
       next() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return FF < 0 && (this.nextInner(-FF, -this.dir), FF = this.value.length), this.nextInner(FF, this.dir)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ss < 0 && (this.nextInner(-ss, -this.dir), ss = this.value.length), this.nextInner(ss, this.dir)
       }
     }
-    class RF {
-      constructor(FF, cF, IF) {
-        this.value = "", this.done = !1, this.cursor = new tF(FF, cF > IF ? -1 : 1), this.pos = cF > IF ? FF.length : 0, this.from = Math.min(cF, IF), this.to = Math.max(cF, IF)
+    class Us {
+      constructor(ss, Ms, qs) {
+        this.value = "", this.done = !1, this.cursor = new Zs(ss, Ms > qs ? -1 : 1), this.pos = Ms > qs ? ss.length : 0, this.from = Math.min(Ms, qs), this.to = Math.max(Ms, qs)
       }
-      nextInner(FF, cF) {
-        if (cF < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        FF += Math.max(0, cF < 0 ? this.pos - this.to : this.from - this.pos);
-        let IF = cF < 0 ? this.pos - this.from : this.to - this.pos;
-        FF > IF && (FF = IF), IF -= FF;
+      nextInner(ss, Ms) {
+        if (Ms < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
+        ss += Math.max(0, Ms < 0 ? this.pos - this.to : this.from - this.pos);
+        let qs = Ms < 0 ? this.pos - this.from : this.to - this.pos;
+        ss > qs && (ss = qs), qs -= ss;
         let {
-          value: KF
-        } = this.cursor.next(FF);
-        return this.pos += (KF.length + FF) * cF, this.value = KF.length <= IF ? KF : cF < 0 ? KF.slice(KF.length - IF) : KF.slice(0, IF), this.done = !this.value, this
+          value: Ps
+        } = this.cursor.next(ss);
+        return this.pos += (Ps.length + ss) * Ms, this.value = Ps.length <= qs ? Ps : Ms < 0 ? Ps.slice(Ps.length - qs) : Ps.slice(0, qs), this.done = !this.value, this
       }
       next() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return FF < 0 ? FF = Math.max(FF, this.from - this.pos) : FF > 0 && (FF = Math.min(FF, this.to - this.pos)), this.nextInner(FF, this.cursor.dir)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ss < 0 ? ss = Math.max(ss, this.from - this.pos) : ss > 0 && (ss = Math.min(ss, this.to - this.pos)), this.nextInner(ss, this.cursor.dir)
       }
       get lineBreak() {
         return this.cursor.lineBreak && "" != this.value
       }
     }
-    class pF {
-      constructor(FF) {
-        this.inner = FF, this.afterBreak = !0, this.value = "", this.done = !1
+    class Qs {
+      constructor(ss) {
+        this.inner = ss, this.afterBreak = !0, this.value = "", this.done = !1
       }
       next() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
           {
-            done: cF,
-            lineBreak: IF,
-            value: KF
-          } = this.inner.next(FF);
-        return cF && this.afterBreak ? (this.value = "", this.afterBreak = !1) : cF ? (this.done = !0, this.value = "") : IF ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = KF, this.afterBreak = !1), this
+            done: Ms,
+            lineBreak: qs,
+            value: Ps
+          } = this.inner.next(ss);
+        return Ms && this.afterBreak ? (this.value = "", this.afterBreak = !1) : Ms ? (this.done = !0, this.value = "") : qs ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = Ps, this.afterBreak = !1), this
       }
       get lineBreak() {
         return !1
       }
     }
-    "undefined" != typeof Symbol && (zF.prototype[Symbol.iterator] = function() {
+    "undefined" != typeof Symbol && (Os.prototype[Symbol.iterator] = function() {
       return this.iter()
-    }, tF.prototype[Symbol.iterator] = RF.prototype[Symbol.iterator] = pF.prototype[Symbol.iterator] = function() {
+    }, Zs.prototype[Symbol.iterator] = Us.prototype[Symbol.iterator] = Qs.prototype[Symbol.iterator] = function() {
       return this
     });
-    class fF {
-      constructor(FF, cF, IF, KF) {
-        this.from = FF, this.to = cF, this.number = IF, this.text = KF
+    class Ws {
+      constructor(ss, Ms, qs, Ps) {
+        this.from = ss, this.to = Ms, this.number = qs, this.text = Ps
       }
       get length() {
         return this.to - this.from
       }
     }
 
-    function MF(FF, cF, IF) {
-      return [cF = Math.max(0, Math.min(FF.length, cF)), Math.max(cF, Math.min(FF.length, IF))]
+    function Es(ss, Ms, qs) {
+      return [Ms = Math.max(0, Math.min(ss.length, Ms)), Math.max(Ms, Math.min(ss.length, qs))]
     }
 
-    function eF(FF, cF) {
-      return bF(FF, cF, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function cs(ss, Ms) {
+      return vs(ss, Ms, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function DF(FF, cF) {
-      let IF = FF.charCodeAt(cF);
-      if (!((KF = IF) >= 55296 && KF < 56320) || cF + 1 == FF.length) return IF;
-      var KF;
-      let sF = FF.charCodeAt(cF + 1);
-      return function(FF) {
-        return FF >= 56320 && FF < 57344
-      }(sF) ? sF - 56320 + (IF - 55296 << 10) + 65536 : IF
+    function Ss(ss, Ms) {
+      let qs = ss.charCodeAt(Ms);
+      if (!((Ps = qs) >= 55296 && Ps < 56320) || Ms + 1 == ss.length) return qs;
+      var Ps;
+      let as = ss.charCodeAt(Ms + 1);
+      return function(ss) {
+        return ss >= 56320 && ss < 57344
+      }(as) ? as - 56320 + (qs - 55296 << 10) + 65536 : qs
     }
 
-    function LF(FF) {
-      return FF <= 65535 ? String.fromCharCode(FF) : (FF -= 65536, String.fromCharCode(55296 + (FF >> 10), 56320 + (1023 & FF)))
+    function ps(ss) {
+      return ss <= 65535 ? String.fromCharCode(ss) : (ss -= 65536, String.fromCharCode(55296 + (ss >> 10), 56320 + (1023 & ss)))
     }
 
-    function CF(FF) {
-      return FF < 65536 ? 1 : 2
+    function Hs(ss) {
+      return ss < 65536 ? 1 : 2
     }
-    const xF = /\r\n?|\n/;
-    var aF = function(FF) {
-      return FF[FF.Simple = 0] = "Simple", FF[FF.TrackDel = 1] = "TrackDel", FF[FF.TrackBefore = 2] = "TrackBefore", FF[FF.TrackAfter = 3] = "TrackAfter", FF
-    }(aF || (aF = {}));
-    class qF {
-      constructor(FF) {
-        this.sections = FF
+    const Ks = /\r\n?|\n/;
+    var ns = function(ss) {
+      return ss[ss.Simple = 0] = "Simple", ss[ss.TrackDel = 1] = "TrackDel", ss[ss.TrackBefore = 2] = "TrackBefore", ss[ss.TrackAfter = 3] = "TrackAfter", ss
+    }(ns || (ns = {}));
+    class Is {
+      constructor(ss) {
+        this.sections = ss
       }
       get length() {
-        let FF = 0;
-        for (let cF = 0; cF < this.sections.length; cF += 2) FF += this.sections[cF];
-        return FF
+        let ss = 0;
+        for (let Ms = 0; Ms < this.sections.length; Ms += 2) ss += this.sections[Ms];
+        return ss
       }
       get newLength() {
-        let FF = 0;
-        for (let cF = 0; cF < this.sections.length; cF += 2) {
-          let IF = this.sections[cF + 1];
-          FF += IF < 0 ? this.sections[cF] : IF
+        let ss = 0;
+        for (let Ms = 0; Ms < this.sections.length; Ms += 2) {
+          let qs = this.sections[Ms + 1];
+          ss += qs < 0 ? this.sections[Ms] : qs
         }
-        return FF
+        return ss
       }
       get empty() {
         return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
       }
-      iterGaps(FF) {
-        for (let cF = 0, IF = 0, KF = 0; cF < this.sections.length;) {
-          let sF = this.sections[cF++],
-            AF = this.sections[cF++];
-          AF < 0 ? (FF(IF, KF, sF), KF += sF) : KF += AF, IF += sF
+      iterGaps(ss) {
+        for (let Ms = 0, qs = 0, Ps = 0; Ms < this.sections.length;) {
+          let as = this.sections[Ms++],
+            Ys = this.sections[Ms++];
+          Ys < 0 ? (ss(qs, Ps, as), Ps += as) : Ps += Ys, qs += as
         }
       }
-      iterChangedRanges(FF) {
-        XF(this, FF, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChangedRanges(ss) {
+        Ts(this, ss, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get invertedDesc() {
-        let FF = [];
-        for (let cF = 0; cF < this.sections.length;) {
-          let IF = this.sections[cF++],
-            KF = this.sections[cF++];
-          KF < 0 ? FF.push(IF, KF) : FF.push(KF, IF)
+        let ss = [];
+        for (let Ms = 0; Ms < this.sections.length;) {
+          let qs = this.sections[Ms++],
+            Ps = this.sections[Ms++];
+          Ps < 0 ? ss.push(qs, Ps) : ss.push(Ps, qs)
         }
-        return new qF(FF)
+        return new Is(ss)
       }
-      composeDesc(FF) {
-        return this.empty ? FF : FF.empty ? this : lF(this, FF)
+      composeDesc(ss) {
+        return this.empty ? ss : ss.empty ? this : As(this, ss)
       }
-      mapDesc(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return FF.empty ? this : yF(this, FF, cF)
+      mapDesc(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return ss.empty ? this : ls(this, ss, Ms)
       }
-      mapPos(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : aF.Simple,
-          KF = 0,
-          sF = 0;
-        for (let AF = 0; AF < this.sections.length;) {
-          let uF = this.sections[AF++],
-            iF = this.sections[AF++],
-            bF = KF + uF;
-          if (iF < 0) {
-            if (bF > FF) return sF + (FF - KF);
-            sF += uF
+      mapPos(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ns.Simple,
+          Ps = 0,
+          as = 0;
+        for (let Ys = 0; Ys < this.sections.length;) {
+          let bs = this.sections[Ys++],
+            gs = this.sections[Ys++],
+            vs = Ps + bs;
+          if (gs < 0) {
+            if (vs > ss) return as + (ss - Ps);
+            as += bs
           } else {
-            if (IF != aF.Simple && bF >= FF && (IF == aF.TrackDel && KF < FF && bF > FF || IF == aF.TrackBefore && KF < FF || IF == aF.TrackAfter && bF > FF)) return null;
-            if (bF > FF || bF == FF && cF < 0 && !uF) return FF == KF || cF < 0 ? sF : sF + iF;
-            sF += iF
+            if (qs != ns.Simple && vs >= ss && (qs == ns.TrackDel && Ps < ss && vs > ss || qs == ns.TrackBefore && Ps < ss || qs == ns.TrackAfter && vs > ss)) return null;
+            if (vs > ss || vs == ss && Ms < 0 && !bs) return ss == Ps || Ms < 0 ? as : as + gs;
+            as += gs
           }
-          KF = bF
+          Ps = vs
         }
-        if (FF > KF) throw new RangeError(`Position ${FF} is out of range for changeset of length ${KF}`);
-        return sF
+        if (ss > Ps) throw new RangeError(`Position ${ss} is out of range for changeset of length ${Ps}`);
+        return as
       }
-      touchesRange(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF;
-        for (let IF = 0, KF = 0; IF < this.sections.length && KF <= cF;) {
-          let sF = KF + this.sections[IF++];
-          if (this.sections[IF++] >= 0 && KF <= cF && sF >= FF) return !(KF < FF && sF > cF) || "cover";
-          KF = sF
+      touchesRange(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss;
+        for (let qs = 0, Ps = 0; qs < this.sections.length && Ps <= Ms;) {
+          let as = Ps + this.sections[qs++];
+          if (this.sections[qs++] >= 0 && Ps <= Ms && as >= ss) return !(Ps < ss && as > Ms) || "cover";
+          Ps = as
         }
         return !1
       }
       toString() {
-        let FF = "";
-        for (let cF = 0; cF < this.sections.length;) {
-          let IF = this.sections[cF++],
-            KF = this.sections[cF++];
-          FF += (FF ? " " : "") + IF + (KF >= 0 ? ":" + KF : "")
+        let ss = "";
+        for (let Ms = 0; Ms < this.sections.length;) {
+          let qs = this.sections[Ms++],
+            Ps = this.sections[Ms++];
+          ss += (ss ? " " : "") + qs + (Ps >= 0 ? ":" + Ps : "")
         }
-        return FF
+        return ss
       }
       toJSON() {
         return this.sections
       }
-      static fromJSON(FF) {
-        if (!Array.isArray(FF) || FF.length % 2 || FF.some((FF => "number" != typeof FF))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new qF(FF)
+      static fromJSON(ss) {
+        if (!Array.isArray(ss) || ss.length % 2 || ss.some((ss => "number" != typeof ss))) throw new RangeError("Invalid JSON representation of ChangeDesc");
+        return new Is(ss)
       }
-      static create(FF) {
-        return new qF(FF)
+      static create(ss) {
+        return new Is(ss)
       }
     }
-    class PF extends qF {
-      constructor(FF, cF) {
-        super(FF), this.inserted = cF
+    class ks extends Is {
+      constructor(ss, Ms) {
+        super(ss), this.inserted = Ms
       }
-      apply(FF) {
-        if (this.length != FF.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return XF(this, ((cF, IF, KF, sF, AF) => FF = FF.replace(KF, KF + (IF - cF), AF)), !1), FF
+      apply(ss) {
+        if (this.length != ss.length) throw new RangeError("Applying change set to a document with the wrong length");
+        return Ts(this, ((Ms, qs, Ps, as, Ys) => ss = ss.replace(Ps, Ps + (qs - Ms), Ys)), !1), ss
       }
-      mapDesc(FF) {
-        return yF(this, FF, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
+      mapDesc(ss) {
+        return ls(this, ss, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
       }
-      invert(FF) {
-        let cF = this.sections.slice(),
-          IF = [];
-        for (let KF = 0, sF = 0; KF < cF.length; KF += 2) {
-          let AF = cF[KF],
-            uF = cF[KF + 1];
-          if (uF >= 0) {
-            cF[KF] = uF, cF[KF + 1] = AF;
-            let iF = KF >> 1;
-            for (; IF.length < iF;) IF.push(zF.empty);
-            IF.push(AF ? FF.slice(sF, sF + AF) : zF.empty)
+      invert(ss) {
+        let Ms = this.sections.slice(),
+          qs = [];
+        for (let Ps = 0, as = 0; Ps < Ms.length; Ps += 2) {
+          let Ys = Ms[Ps],
+            bs = Ms[Ps + 1];
+          if (bs >= 0) {
+            Ms[Ps] = bs, Ms[Ps + 1] = Ys;
+            let gs = Ps >> 1;
+            for (; qs.length < gs;) qs.push(Os.empty);
+            qs.push(Ys ? ss.slice(as, as + Ys) : Os.empty)
           }
-          sF += AF
+          as += Ys
         }
-        return new PF(cF, IF)
+        return new ks(Ms, qs)
       }
-      compose(FF) {
-        return this.empty ? FF : FF.empty ? this : lF(this, FF, !0)
+      compose(ss) {
+        return this.empty ? ss : ss.empty ? this : As(this, ss, !0)
       }
-      map(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return FF.empty ? this : yF(this, FF, cF, !0)
+      map(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return ss.empty ? this : ls(this, ss, Ms, !0)
       }
-      iterChanges(FF) {
-        XF(this, FF, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChanges(ss) {
+        Ts(this, ss, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get desc() {
-        return qF.create(this.sections)
+        return Is.create(this.sections)
       }
-      filter(FF) {
-        let cF = [],
-          IF = [],
-          KF = [],
-          sF = new HF(this);
-        FF: for (let AF = 0, uF = 0;;) {
-          let iF = AF == FF.length ? 1e9 : FF[AF++];
-          for (; uF < iF || uF == iF && 0 == sF.len;) {
-            if (sF.done) break FF;
-            let FF = Math.min(sF.len, iF - uF);
-            TF(KF, FF, -1);
-            let AF = -1 == sF.ins ? -1 : 0 == sF.off ? sF.ins : 0;
-            TF(cF, FF, AF), AF > 0 && dF(IF, cF, sF.text), sF.forward(FF), uF += FF
+      filter(ss) {
+        let Ms = [],
+          qs = [],
+          Ps = [],
+          as = new fs(this);
+        ss: for (let Ys = 0, bs = 0;;) {
+          let gs = Ys == ss.length ? 1e9 : ss[Ys++];
+          for (; bs < gs || bs == gs && 0 == as.len;) {
+            if (as.done) break ss;
+            let ss = Math.min(as.len, gs - bs);
+            xs(Ps, ss, -1);
+            let Ys = -1 == as.ins ? -1 : 0 == as.off ? as.ins : 0;
+            xs(Ms, ss, Ys), Ys > 0 && Ls(qs, Ms, as.text), as.forward(ss), bs += ss
           }
-          let bF = FF[AF++];
-          for (; uF < bF;) {
-            if (sF.done) break FF;
-            let FF = Math.min(sF.len, bF - uF);
-            TF(cF, FF, -1), TF(KF, FF, -1 == sF.ins ? -1 : 0 == sF.off ? sF.ins : 0), sF.forward(FF), uF += FF
+          let vs = ss[Ys++];
+          for (; bs < vs;) {
+            if (as.done) break ss;
+            let ss = Math.min(as.len, vs - bs);
+            xs(Ms, ss, -1), xs(Ps, ss, -1 == as.ins ? -1 : 0 == as.off ? as.ins : 0), as.forward(ss), bs += ss
           }
         }
         return {
-          changes: new PF(cF, IF),
-          filtered: qF.create(KF)
+          changes: new ks(Ms, qs),
+          filtered: Is.create(Ps)
         }
       }
       toJSON() {
-        let FF = [];
-        for (let cF = 0; cF < this.sections.length; cF += 2) {
-          let IF = this.sections[cF],
-            KF = this.sections[cF + 1];
-          KF < 0 ? FF.push(IF) : 0 == KF ? FF.push([IF]) : FF.push([IF].concat(this.inserted[cF >> 1].toJSON()))
+        let ss = [];
+        for (let Ms = 0; Ms < this.sections.length; Ms += 2) {
+          let qs = this.sections[Ms],
+            Ps = this.sections[Ms + 1];
+          Ps < 0 ? ss.push(qs) : 0 == Ps ? ss.push([qs]) : ss.push([qs].concat(this.inserted[Ms >> 1].toJSON()))
         }
-        return FF
+        return ss
       }
-      static of (FF, cF, IF) {
-        let KF = [],
-          sF = [],
-          AF = 0,
-          uF = null;
+      static of (ss, Ms, qs) {
+        let Ps = [],
+          as = [],
+          Ys = 0,
+          bs = null;
 
-        function iF() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !KF.length) return;
-          AF < cF && TF(KF, cF - AF, -1);
-          let FF = new PF(KF, sF);
-          uF = uF ? uF.compose(FF.map(uF)) : FF, KF = [], sF = [], AF = 0
+        function gs() {
+          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !Ps.length) return;
+          Ys < Ms && xs(Ps, Ms - Ys, -1);
+          let ss = new ks(Ps, as);
+          bs = bs ? bs.compose(ss.map(bs)) : ss, Ps = [], as = [], Ys = 0
         }
-        return function FF(bF) {
-          if (Array.isArray(bF))
-            for (let cF of bF) FF(cF);
-          else if (bF instanceof PF) {
-            if (bF.length != cF) throw new RangeError(`Mismatched change set length (got ${bF.length}, expected ${cF})`);
-            iF(), uF = uF ? uF.compose(bF.map(uF)) : bF
+        return function ss(vs) {
+          if (Array.isArray(vs))
+            for (let Ms of vs) ss(Ms);
+          else if (vs instanceof ks) {
+            if (vs.length != Ms) throw new RangeError(`Mismatched change set length (got ${vs.length}, expected ${Ms})`);
+            gs(), bs = bs ? bs.compose(vs.map(bs)) : vs
           } else {
             let {
-              from: FF,
-              to: uF = FF,
-              insert: oF
-            } = bF;
-            if (FF > uF || FF < 0 || uF > cF) throw new RangeError(`Invalid change range ${FF} to ${uF} (in doc of length ${cF})`);
-            let rF = oF ? "string" == typeof oF ? zF.of(oF.split(IF || xF)) : oF : zF.empty,
-              GF = rF.length;
-            if (FF == uF && 0 == GF) return;
-            FF < AF && iF(), FF > AF && TF(KF, FF - AF, -1), TF(KF, uF - FF, GF), dF(sF, KF, rF), AF = uF
+              from: ss,
+              to: bs = ss,
+              insert: Fs
+            } = vs;
+            if (ss > bs || ss < 0 || bs > Ms) throw new RangeError(`Invalid change range ${ss} to ${bs} (in doc of length ${Ms})`);
+            let zs = Fs ? "string" == typeof Fs ? Os.of(Fs.split(qs || Ks)) : Fs : Os.empty,
+              Xs = zs.length;
+            if (ss == bs && 0 == Xs) return;
+            ss < Ys && gs(), ss > Ys && xs(Ps, ss - Ys, -1), xs(Ps, bs - ss, Xs), Ls(as, Ps, zs), Ys = bs
           }
-        }(FF), iF(!uF), uF
+        }(ss), gs(!bs), bs
       }
-      static empty(FF) {
-        return new PF(FF ? [FF, -1] : [], [])
+      static empty(ss) {
+        return new ks(ss ? [ss, -1] : [], [])
       }
-      static fromJSON(FF) {
-        if (!Array.isArray(FF)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let cF = [],
-          IF = [];
-        for (let KF = 0; KF < FF.length; KF++) {
-          let sF = FF[KF];
-          if ("number" == typeof sF) cF.push(sF, -1);
+      static fromJSON(ss) {
+        if (!Array.isArray(ss)) throw new RangeError("Invalid JSON representation of ChangeSet");
+        let Ms = [],
+          qs = [];
+        for (let Ps = 0; Ps < ss.length; Ps++) {
+          let as = ss[Ps];
+          if ("number" == typeof as) Ms.push(as, -1);
           else {
-            if (!Array.isArray(sF) || "number" != typeof sF[0] || sF.some(((FF, cF) => cF && "string" != typeof FF))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == sF.length) cF.push(sF[0], 0);
+            if (!Array.isArray(as) || "number" != typeof as[0] || as.some(((ss, Ms) => Ms && "string" != typeof ss))) throw new RangeError("Invalid JSON representation of ChangeSet");
+            if (1 == as.length) Ms.push(as[0], 0);
             else {
-              for (; IF.length < KF;) IF.push(zF.empty);
-              IF[KF] = zF.of(sF.slice(1)), cF.push(sF[0], IF[KF].length)
+              for (; qs.length < Ps;) qs.push(Os.empty);
+              qs[Ps] = Os.of(as.slice(1)), Ms.push(as[0], qs[Ps].length)
             }
           }
         }
-        return new PF(cF, IF)
+        return new ks(Ms, qs)
       }
-      static createSet(FF, cF) {
-        return new PF(FF, cF)
+      static createSet(ss, Ms) {
+        return new ks(ss, Ms)
       }
     }
 
-    function TF(FF, cF, IF) {
-      let KF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == cF && IF <= 0) return;
-      let sF = FF.length - 2;
-      sF >= 0 && IF <= 0 && IF == FF[sF + 1] ? FF[sF] += cF : sF >= 0 && 0 == cF && 0 == FF[sF] ? FF[sF + 1] += IF : KF ? (FF[sF] += cF, FF[sF + 1] += IF) : FF.push(cF, IF)
+    function xs(ss, Ms, qs) {
+      let Ps = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (0 == Ms && qs <= 0) return;
+      let as = ss.length - 2;
+      as >= 0 && qs <= 0 && qs == ss[as + 1] ? ss[as] += Ms : as >= 0 && 0 == Ms && 0 == ss[as] ? ss[as + 1] += qs : Ps ? (ss[as] += Ms, ss[as + 1] += qs) : ss.push(Ms, qs)
     }
 
-    function dF(FF, cF, IF) {
-      if (0 == IF.length) return;
-      let KF = cF.length - 2 >> 1;
-      if (KF < FF.length) FF[FF.length - 1] = FF[FF.length - 1].append(IF);
+    function Ls(ss, Ms, qs) {
+      if (0 == qs.length) return;
+      let Ps = Ms.length - 2 >> 1;
+      if (Ps < ss.length) ss[ss.length - 1] = ss[ss.length - 1].append(qs);
       else {
-        for (; FF.length < KF;) FF.push(zF.empty);
-        FF.push(IF)
+        for (; ss.length < Ps;) ss.push(Os.empty);
+        ss.push(qs)
       }
     }
 
-    function XF(FF, cF, IF) {
-      let KF = FF.inserted;
-      for (let sF = 0, AF = 0, uF = 0; uF < FF.sections.length;) {
-        let iF = FF.sections[uF++],
-          bF = FF.sections[uF++];
-        if (bF < 0) sF += iF, AF += iF;
+    function Ts(ss, Ms, qs) {
+      let Ps = ss.inserted;
+      for (let as = 0, Ys = 0, bs = 0; bs < ss.sections.length;) {
+        let gs = ss.sections[bs++],
+          vs = ss.sections[bs++];
+        if (vs < 0) as += gs, Ys += gs;
         else {
-          let oF = sF,
-            rF = AF,
-            GF = zF.empty;
-          for (; oF += iF, rF += bF, bF && KF && (GF = GF.append(KF[uF - 2 >> 1])), !(IF || uF == FF.sections.length || FF.sections[uF + 1] < 0);) iF = FF.sections[uF++], bF = FF.sections[uF++];
-          cF(sF, oF, AF, rF, GF), sF = oF, AF = rF
+          let Fs = as,
+            zs = Ys,
+            Xs = Os.empty;
+          for (; Fs += gs, zs += vs, vs && Ps && (Xs = Xs.append(Ps[bs - 2 >> 1])), !(qs || bs == ss.sections.length || ss.sections[bs + 1] < 0);) gs = ss.sections[bs++], vs = ss.sections[bs++];
+          Ms(as, Fs, Ys, zs, Xs), as = Fs, Ys = zs
         }
       }
     }
 
-    function yF(FF, cF, IF) {
-      let KF = [],
-        sF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        AF = new HF(FF),
-        uF = new HF(cF),
-        iF = 0;
-      for (let bF = -1;;) {
-        if (++iF > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (AF.done && uF.len || uF.done && AF.len) throw new Error("Mismatched change set lengths");
-        if (-1 == AF.ins && -1 == uF.ins) {
-          let FF = Math.min(AF.len, uF.len);
-          TF(KF, FF, -1), AF.forward(FF), uF.forward(FF)
-        } else if (uF.ins >= 0 && (AF.ins < 0 || bF == AF.i || 0 == AF.off && (uF.len < AF.len || uF.len == AF.len && !IF))) {
-          let FF = uF.len;
-          for (TF(KF, uF.ins, -1); FF;) {
-            if (++iF > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let cF = Math.min(AF.len, FF);
-            AF.ins >= 0 && bF < AF.i && AF.len <= cF && (TF(KF, 0, AF.ins), sF && dF(sF, KF, AF.text), bF = AF.i), AF.forward(cF), FF -= cF
+    function ls(ss, Ms, qs) {
+      let Ps = [],
+        as = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
+        Ys = new fs(ss),
+        bs = new fs(Ms),
+        gs = 0;
+      for (let vs = -1;;) {
+        if (++gs > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
+        if (Ys.done && bs.len || bs.done && Ys.len) throw new Error("Mismatched change set lengths");
+        if (-1 == Ys.ins && -1 == bs.ins) {
+          let ss = Math.min(Ys.len, bs.len);
+          xs(Ps, ss, -1), Ys.forward(ss), bs.forward(ss)
+        } else if (bs.ins >= 0 && (Ys.ins < 0 || vs == Ys.i || 0 == Ys.off && (bs.len < Ys.len || bs.len == Ys.len && !qs))) {
+          let ss = bs.len;
+          for (xs(Ps, bs.ins, -1); ss;) {
+            if (++gs > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
+            let Ms = Math.min(Ys.len, ss);
+            Ys.ins >= 0 && vs < Ys.i && Ys.len <= Ms && (xs(Ps, 0, Ys.ins), as && Ls(as, Ps, Ys.text), vs = Ys.i), Ys.forward(Ms), ss -= Ms
           }
-          uF.next()
+          bs.next()
         } else {
-          if (!(AF.ins >= 0)) {
-            if (AF.done && uF.done) return sF ? PF.createSet(KF, sF) : qF.create(KF);
+          if (!(Ys.ins >= 0)) {
+            if (Ys.done && bs.done) return as ? ks.createSet(Ps, as) : Is.create(Ps);
             throw new Error("Mismatched change set lengths")
           } {
-            let FF = 0,
-              cF = AF.len;
-            for (; cF;) {
-              if (++iF > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == uF.ins) {
-                let IF = Math.min(cF, uF.len);
-                FF += IF, cF -= IF, uF.forward(IF)
+            let ss = 0,
+              Ms = Ys.len;
+            for (; Ms;) {
+              if (++gs > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
+              if (-1 == bs.ins) {
+                let qs = Math.min(Ms, bs.len);
+                ss += qs, Ms -= qs, bs.forward(qs)
               } else {
-                if (!(0 == uF.ins && uF.len < cF)) break;
-                cF -= uF.len, uF.next()
+                if (!(0 == bs.ins && bs.len < Ms)) break;
+                Ms -= bs.len, bs.next()
               }
             }
-            TF(KF, FF, bF < AF.i ? AF.ins : 0), sF && bF < AF.i && dF(sF, KF, AF.text), bF = AF.i, AF.forward(AF.len - cF)
+            xs(Ps, ss, vs < Ys.i ? Ys.ins : 0), as && vs < Ys.i && Ls(as, Ps, Ys.text), vs = Ys.i, Ys.forward(Ys.len - Ms)
           }
         }
       }
     }
 
-    function lF(FF, cF) {
-      let IF = [],
-        KF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        sF = new HF(FF),
-        AF = new HF(cF),
-        uF = 0;
-      for (let iF = !1;;) {
-        if (++uF > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (sF.done && AF.done) return KF ? PF.createSet(IF, KF) : qF.create(IF);
-        if (0 == sF.ins) TF(IF, sF.len, 0, iF), sF.next();
-        else if (0 != AF.len || AF.done) {
-          if (sF.done || AF.done) throw new Error("Mismatched change set lengths");
+    function As(ss, Ms) {
+      let qs = [],
+        Ps = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
+        as = new fs(ss),
+        Ys = new fs(Ms),
+        bs = 0;
+      for (let gs = !1;;) {
+        if (++bs > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
+        if (as.done && Ys.done) return Ps ? ks.createSet(qs, Ps) : Is.create(qs);
+        if (0 == as.ins) xs(qs, as.len, 0, gs), as.next();
+        else if (0 != Ys.len || Ys.done) {
+          if (as.done || Ys.done) throw new Error("Mismatched change set lengths");
           {
-            let FF = Math.min(sF.len2, AF.len),
-              cF = IF.length;
-            if (-1 == sF.ins) {
-              let cF = -1 == AF.ins ? -1 : AF.off ? 0 : AF.ins;
-              TF(IF, FF, cF, iF), KF && cF && dF(KF, IF, AF.text)
-            } else - 1 == AF.ins ? (TF(IF, sF.off ? 0 : sF.len, FF, iF), KF && dF(KF, IF, sF.textBit(FF))) : (TF(IF, sF.off ? 0 : sF.len, AF.off ? 0 : AF.ins, iF), KF && !AF.off && dF(KF, IF, AF.text));
-            iF = (sF.ins > FF || AF.ins >= 0 && AF.len > FF) && (iF || IF.length > cF), sF.forward2(FF), AF.forward(FF)
+            let ss = Math.min(as.len2, Ys.len),
+              Ms = qs.length;
+            if (-1 == as.ins) {
+              let Ms = -1 == Ys.ins ? -1 : Ys.off ? 0 : Ys.ins;
+              xs(qs, ss, Ms, gs), Ps && Ms && Ls(Ps, qs, Ys.text)
+            } else - 1 == Ys.ins ? (xs(qs, as.off ? 0 : as.len, ss, gs), Ps && Ls(Ps, qs, as.textBit(ss))) : (xs(qs, as.off ? 0 : as.len, Ys.off ? 0 : Ys.ins, gs), Ps && !Ys.off && Ls(Ps, qs, Ys.text));
+            gs = (as.ins > ss || Ys.ins >= 0 && Ys.len > ss) && (gs || qs.length > Ms), as.forward2(ss), Ys.forward(ss)
           }
-        } else TF(IF, 0, AF.ins, iF), KF && dF(KF, IF, AF.text), AF.next()
+        } else xs(qs, 0, Ys.ins, gs), Ps && Ls(Ps, qs, Ys.text), Ys.next()
       }
     }
-    class HF {
-      constructor(FF) {
-        this.set = FF, this.i = 0, this.next()
+    class fs {
+      constructor(ss) {
+        this.set = ss, this.i = 0, this.next()
       }
       next() {
         let {
-          sections: FF
+          sections: ss
         } = this.set;
-        this.i < FF.length ? (this.len = FF[this.i++], this.ins = FF[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
+        this.i < ss.length ? (this.len = ss[this.i++], this.ins = ss[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
       }
       get done() {
         return -2 == this.ins
@@ -815,26 +815,26 @@ export const modules = {
       }
       get text() {
         let {
-          inserted: FF
-        } = this.set, cF = this.i - 2 >> 1;
-        return cF >= FF.length ? zF.empty : FF[cF]
+          inserted: ss
+        } = this.set, Ms = this.i - 2 >> 1;
+        return Ms >= ss.length ? Os.empty : ss[Ms]
       }
-      textBit(FF) {
+      textBit(ss) {
         let {
-          inserted: cF
-        } = this.set, IF = this.i - 2 >> 1;
-        return IF >= cF.length && !FF ? zF.empty : cF[IF].slice(this.off, null == FF ? void 0 : this.off + FF)
+          inserted: Ms
+        } = this.set, qs = this.i - 2 >> 1;
+        return qs >= Ms.length && !ss ? Os.empty : Ms[qs].slice(this.off, null == ss ? void 0 : this.off + ss)
       }
-      forward(FF) {
-        FF == this.len ? this.next() : (this.len -= FF, this.off += FF)
+      forward(ss) {
+        ss == this.len ? this.next() : (this.len -= ss, this.off += ss)
       }
-      forward2(FF) {
-        -1 == this.ins ? this.forward(FF) : FF == this.ins ? this.next() : (this.ins -= FF, this.off += FF)
+      forward2(ss) {
+        -1 == this.ins ? this.forward(ss) : ss == this.ins ? this.next() : (this.ins -= ss, this.off += ss)
       }
     }
-    class OF {
-      constructor(FF, cF, IF) {
-        this.from = FF, this.to = cF, this.flags = IF
+    class Rs {
+      constructor(ss, Ms, qs) {
+        this.from = ss, this.to = Ms, this.flags = qs
       }
       get anchor() {
         return 32 & this.flags ? this.to : this.from
@@ -849,27 +849,27 @@ export const modules = {
         return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
       }
       get bidiLevel() {
-        let FF = 7 & this.flags;
-        return 7 == FF ? null : FF
+        let ss = 7 & this.flags;
+        return 7 == ss ? null : ss
       }
       get goalColumn() {
-        let FF = this.flags >> 6;
-        return 16777215 == FF ? void 0 : FF
+        let ss = this.flags >> 6;
+        return 16777215 == ss ? void 0 : ss
       }
-      map(FF) {
-        let cF, IF, KF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? cF = IF = FF.mapPos(this.from, KF) : (cF = FF.mapPos(this.from, 1), IF = FF.mapPos(this.to, -1)), cF == this.from && IF == this.to ? this : new OF(cF, IF, this.flags)
+      map(ss) {
+        let Ms, qs, Ps = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return this.empty ? Ms = qs = ss.mapPos(this.from, Ps) : (Ms = ss.mapPos(this.from, 1), qs = ss.mapPos(this.to, -1)), Ms == this.from && qs == this.to ? this : new Rs(Ms, qs, this.flags)
       }
-      extend(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF,
-          IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (FF <= this.anchor && cF >= this.anchor) return UF.range(FF, cF, void 0, void 0, IF);
-        let KF = Math.abs(FF - this.anchor) > Math.abs(cF - this.anchor) ? FF : cF;
-        return UF.range(this.anchor, KF, void 0, void 0, IF)
+      extend(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
+          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (ss <= this.anchor && Ms >= this.anchor) return ys.range(ss, Ms, void 0, void 0, qs);
+        let Ps = Math.abs(ss - this.anchor) > Math.abs(Ms - this.anchor) ? ss : Ms;
+        return ys.range(this.anchor, Ps, void 0, void 0, qs)
       }
-      eq(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == FF.anchor && this.head == FF.head && this.goalColumn == FF.goalColumn && (!cF || !this.empty || this.assoc == FF.assoc)
+      eq(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.anchor == ss.anchor && this.head == ss.head && this.goalColumn == ss.goalColumn && (!Ms || !this.empty || this.assoc == ss.assoc)
       }
       toJSON() {
         return {
@@ -877,447 +877,447 @@ export const modules = {
           head: this.head
         }
       }
-      static fromJSON(FF) {
-        if (!FF || "number" != typeof FF.anchor || "number" != typeof FF.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return UF.range(FF.anchor, FF.head)
+      static fromJSON(ss) {
+        if (!ss || "number" != typeof ss.anchor || "number" != typeof ss.head) throw new RangeError("Invalid JSON representation for SelectionRange");
+        return ys.range(ss.anchor, ss.head)
       }
-      static create(FF, cF, IF) {
-        return new OF(FF, cF, IF)
+      static create(ss, Ms, qs) {
+        return new Rs(ss, Ms, qs)
       }
     }
-    class UF {
-      constructor(FF, cF) {
-        this.xB = FF, this.mainIndex = cF
+    class ys {
+      constructor(ss, Ms) {
+        this.GJ = ss, this.mainIndex = Ms
       }
-      map(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return FF.empty ? this : UF.create(this.xB.map((IF => IF.map(FF, cF))), this.mainIndex)
+      map(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return ss.empty ? this : ys.create(this.GJ.map((qs => qs.map(ss, Ms))), this.mainIndex)
       }
-      eq(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.xB.length != FF.xB.length || this.mainIndex != FF.mainIndex) return !1;
-        for (let IF = 0; IF < this.xB.length; IF++)
-          if (!this.xB[IF].eq(FF.xB[IF], cF)) return !1;
+      eq(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.GJ.length != ss.GJ.length || this.mainIndex != ss.mainIndex) return !1;
+        for (let qs = 0; qs < this.GJ.length; qs++)
+          if (!this.GJ[qs].eq(ss.GJ[qs], Ms)) return !1;
         return !0
       }
       get main() {
-        return this.xB[this.mainIndex]
+        return this.GJ[this.mainIndex]
       }
       asSingle() {
-        return 1 == this.xB.length ? this : new UF([this.main], 0)
+        return 1 == this.GJ.length ? this : new ys([this.main], 0)
       }
-      addRange(FF) {
-        let cF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return UF.create([FF].concat(this.xB), cF ? 0 : this.mainIndex + 1)
+      addRange(ss) {
+        let Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return ys.create([ss].concat(this.GJ), Ms ? 0 : this.mainIndex + 1)
       }
-      replaceRange(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          IF = this.xB.slice();
-        return IF[cF] = FF, UF.create(IF, this.mainIndex)
+      replaceRange(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
+          qs = this.GJ.slice();
+        return qs[Ms] = ss, ys.create(qs, this.mainIndex)
       }
       toJSON() {
         return {
-          xB: this.xB.map((FF => FF.toJSON())),
+          GJ: this.GJ.map((ss => ss.toJSON())),
           main: this.mainIndex
         }
       }
-      static fromJSON(FF) {
-        if (!FF || !Array.isArray(FF.xB) || "number" != typeof FF.main || FF.main >= FF.xB.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new UF(FF.xB.map((FF => OF.fromJSON(FF))), FF.main)
+      static fromJSON(ss) {
+        if (!ss || !Array.isArray(ss.GJ) || "number" != typeof ss.main || ss.main >= ss.GJ.length) throw new RangeError("Invalid JSON representation for EditorSelection");
+        return new ys(ss.GJ.map((ss => Rs.fromJSON(ss))), ss.main)
       }
-      static single(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF;
-        return new UF([UF.range(FF, cF)], 0)
+      static single(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss;
+        return new ys([ys.range(ss, Ms)], 0)
       }
-      static create(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == FF.length) throw new RangeError("A selection needs at least one range");
-        for (let IF = 0, KF = 0; KF < FF.length; KF++) {
-          let sF = FF[KF];
-          if (sF.empty ? sF.from <= IF : sF.from < IF) return UF.normalized(FF.slice(), cF);
-          IF = sF.to
+      static create(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (0 == ss.length) throw new RangeError("A selection needs at least one range");
+        for (let qs = 0, Ps = 0; Ps < ss.length; Ps++) {
+          let as = ss[Ps];
+          if (as.empty ? as.from <= qs : as.from < qs) return ys.normalized(ss.slice(), Ms);
+          qs = as.to
         }
-        return new UF(FF, cF)
+        return new ys(ss, Ms)
       }
-      static cursor(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          IF = arguments.length > 2 ? arguments[2] : void 0,
-          KF = arguments.length > 3 ? arguments[3] : void 0;
-        return OF.create(FF, FF, (0 == cF ? 0 : cF < 0 ? 8 : 16) | (null == IF ? 7 : Math.min(6, IF)) | (null !== KF && void 0 !== KF ? KF : 16777215) << 6)
+      static cursor(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          qs = arguments.length > 2 ? arguments[2] : void 0,
+          Ps = arguments.length > 3 ? arguments[3] : void 0;
+        return Rs.create(ss, ss, (0 == Ms ? 0 : Ms < 0 ? 8 : 16) | (null == qs ? 7 : Math.min(6, qs)) | (null !== Ps && void 0 !== Ps ? Ps : 16777215) << 6)
       }
-      static range(FF, cF, IF, KF, sF) {
-        let AF = (null !== IF && void 0 !== IF ? IF : 16777215) << 6 | (null == KF ? 7 : Math.min(6, KF));
-        return sF || FF == cF || (sF = cF < FF ? 1 : -1), cF < FF ? OF.create(cF, FF, 48 | AF) : OF.create(FF, cF, (sF ? sF < 0 ? 8 : 16 : 0) | AF)
+      static range(ss, Ms, qs, Ps, as) {
+        let Ys = (null !== qs && void 0 !== qs ? qs : 16777215) << 6 | (null == Ps ? 7 : Math.min(6, Ps));
+        return as || ss == Ms || (as = Ms < ss ? 1 : -1), Ms < ss ? Rs.create(Ms, ss, 48 | Ys) : Rs.create(ss, Ms, (as ? as < 0 ? 8 : 16 : 0) | Ys)
       }
-      static normalized(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          IF = FF[cF];
-        FF.sort(((FF, cF) => FF.from - cF.from)), cF = FF.indexOf(IF);
-        for (let KF = 1; KF < FF.length; KF++) {
-          let IF = FF[KF],
-            sF = FF[KF - 1];
-          if (IF.empty ? IF.from <= sF.to : IF.from < sF.to) {
-            let AF = sF.from,
-              uF = Math.max(IF.to, sF.to);
-            KF <= cF && cF--, FF.splice(--KF, 2, IF.anchor > IF.head ? UF.range(uF, AF) : UF.range(AF, uF))
+      static normalized(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          qs = ss[Ms];
+        ss.sort(((ss, Ms) => ss.from - Ms.from)), Ms = ss.indexOf(qs);
+        for (let Ps = 1; Ps < ss.length; Ps++) {
+          let qs = ss[Ps],
+            as = ss[Ps - 1];
+          if (qs.empty ? qs.from <= as.to : qs.from < as.to) {
+            let Ys = as.from,
+              bs = Math.max(qs.to, as.to);
+            Ps <= Ms && Ms--, ss.splice(--Ps, 2, qs.anchor > qs.head ? ys.range(bs, Ys) : ys.range(Ys, bs))
           }
         }
-        return new UF(FF, cF)
+        return new ys(ss, Ms)
       }
     }
 
-    function hF(FF, cF) {
-      for (let IF of FF.xB)
-        if (IF.to > cF) throw new RangeError("Selection points outside of document")
+    function Cs(ss, Ms) {
+      for (let qs of ss.GJ)
+        if (qs.to > Ms) throw new RangeError("Selection points outside of document")
     }
-    let mF = 0;
-    class nF {
-      constructor(FF, cF, IF, KF, sF) {
-        this.combine = FF, this.compareInput = cF, this.compare = IF, this.isStatic = KF, this.id = mF++, this.default = FF([]), this.extensions = "function" == typeof sF ? sF(this) : sF
+    let es = 0;
+    class hs {
+      constructor(ss, Ms, qs, Ps, as) {
+        this.combine = ss, this.compareInput = Ms, this.compare = qs, this.isStatic = Ps, this.id = es++, this.default = ss([]), this.extensions = "function" == typeof as ? as(this) : as
       }
       get reader() {
         return this
       }
       static define() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new nF(FF.combine || (FF => FF), FF.compareInput || ((FF, cF) => FF === cF), FF.compare || (FF.combine ? (FF, cF) => FF === cF : ZF), !!FF.static, FF.enables)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        return new hs(ss.combine || (ss => ss), ss.compareInput || ((ss, Ms) => ss === Ms), ss.compare || (ss.combine ? (ss, Ms) => ss === Ms : Ns), !!ss.static, ss.enables)
       }
-      of(FF) {
-        return new jF([], this, 0, FF)
+      of(ss) {
+        return new us([], this, 0, ss)
       }
-      compute(FF, cF) {
+      compute(ss, Ms) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new jF(FF, this, 1, cF)
+        return new us(ss, this, 1, Ms)
       }
-      computeN(FF, cF) {
+      computeN(ss, Ms) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new jF(FF, this, 2, cF)
+        return new us(ss, this, 2, Ms)
       }
-      from(FF, cF) {
-        return cF || (cF = FF => FF), this.compute([FF], (IF => cF(IF.field(FF))))
+      from(ss, Ms) {
+        return Ms || (Ms = ss => ss), this.compute([ss], (qs => Ms(qs.field(ss))))
       }
     }
 
-    function ZF(FF, cF) {
-      return FF == cF || FF.length == cF.length && FF.every(((FF, IF) => FF === cF[IF]))
+    function Ns(ss, Ms) {
+      return ss == Ms || ss.length == Ms.length && ss.every(((ss, qs) => ss === Ms[qs]))
     }
-    class jF {
-      constructor(FF, cF, IF, KF) {
-        this.dependencies = FF, this.facet = cF, this.type = IF, this.value = KF, this.id = mF++
+    class us {
+      constructor(ss, Ms, qs, Ps) {
+        this.dependencies = ss, this.facet = Ms, this.type = qs, this.value = Ps, this.id = es++
       }
-      dynamicSlot(FF) {
-        var cF;
-        let IF = this.value,
-          KF = this.facet.compareInput,
-          sF = this.id,
-          AF = FF[sF] >> 1,
-          uF = 2 == this.type,
-          iF = !1,
-          bF = !1,
-          oF = [];
-        for (let rF of this.dependencies) "doc" == rF ? iF = !0 : "selection" == rF ? bF = !0 : 0 == (1 & (null !== (cF = FF[rF.id]) && void 0 !== cF ? cF : 1)) && oF.push(FF[rF.id]);
+      dynamicSlot(ss) {
+        var Ms;
+        let qs = this.value,
+          Ps = this.facet.compareInput,
+          as = this.id,
+          Ys = ss[as] >> 1,
+          bs = 2 == this.type,
+          gs = !1,
+          vs = !1,
+          Fs = [];
+        for (let zs of this.dependencies) "doc" == zs ? gs = !0 : "selection" == zs ? vs = !0 : 0 == (1 & (null !== (Ms = ss[zs.id]) && void 0 !== Ms ? Ms : 1)) && Fs.push(ss[zs.id]);
         return {
-          create: FF => (FF.values[AF] = IF(FF), 1),
-          update(FF, cF) {
-            if (iF && cF.docChanged || bF && (cF.docChanged || cF.selection) || wF(FF, oF)) {
-              let cF = IF(FF);
-              if (uF ? !NF(cF, FF.values[AF], KF) : !KF(cF, FF.values[AF])) return FF.values[AF] = cF, 1
+          create: ss => (ss.values[Ys] = qs(ss), 1),
+          update(ss, Ms) {
+            if (gs && Ms.docChanged || vs && (Ms.docChanged || Ms.selection) || ws(ss, Fs)) {
+              let Ms = qs(ss);
+              if (bs ? !Vs(Ms, ss.values[Ys], Ps) : !Ps(Ms, ss.values[Ys])) return ss.values[Ys] = Ms, 1
             }
             return 0
           },
-          reconfigure: (FF, cF) => {
-            let iF, bF = cF.config.address[sF];
-            if (null != bF) {
-              let sF = rc(cF, bF);
-              if (this.dependencies.every((IF => IF instanceof nF ? cF.facet(IF) === FF.facet(IF) : !(IF instanceof WF) || cF.field(IF, !1) == FF.field(IF, !1))) || (uF ? NF(iF = IF(FF), sF, KF) : KF(iF = IF(FF), sF))) return FF.values[AF] = sF, 0
-            } else iF = IF(FF);
-            return FF.values[AF] = iF, 1
+          reconfigure: (ss, Ms) => {
+            let gs, vs = Ms.config.address[as];
+            if (null != vs) {
+              let as = dM(Ms, vs);
+              if (this.dependencies.every((qs => qs instanceof hs ? Ms.facet(qs) === ss.facet(qs) : !(qs instanceof sM) || Ms.field(qs, !1) == ss.field(qs, !1))) || (bs ? Vs(gs = qs(ss), as, Ps) : Ps(gs = qs(ss), as))) return ss.values[Ys] = as, 0
+            } else gs = qs(ss);
+            return ss.values[Ys] = gs, 1
           }
         }
       }
     }
 
-    function NF(FF, cF, IF) {
-      if (FF.length != cF.length) return !1;
-      for (let KF = 0; KF < FF.length; KF++)
-        if (!IF(FF[KF], cF[KF])) return !1;
+    function Vs(ss, Ms, qs) {
+      if (ss.length != Ms.length) return !1;
+      for (let Ps = 0; Ps < ss.length; Ps++)
+        if (!qs(ss[Ps], Ms[Ps])) return !1;
       return !0
     }
 
-    function wF(FF, cF) {
-      let IF = !1;
-      for (let KF of cF) 1 & oc(FF, KF) && (IF = !0);
-      return IF
+    function ws(ss, Ms) {
+      let qs = !1;
+      for (let Ps of Ms) 1 & XM(ss, Ps) && (qs = !0);
+      return qs
     }
 
-    function EF(FF, cF, IF) {
-      let KF = IF.map((cF => FF[cF.id])),
-        sF = IF.map((FF => FF.type)),
-        AF = KF.filter((FF => !(1 & FF))),
-        uF = FF[cF.id] >> 1;
+    function rs(ss, Ms, qs) {
+      let Ps = qs.map((Ms => ss[Ms.id])),
+        as = qs.map((ss => ss.type)),
+        Ys = Ps.filter((ss => !(1 & ss))),
+        bs = ss[Ms.id] >> 1;
 
-      function iF(FF) {
-        let IF = [];
-        for (let cF = 0; cF < KF.length; cF++) {
-          let AF = rc(FF, KF[cF]);
-          if (2 == sF[cF])
-            for (let FF of AF) IF.push(FF);
-          else IF.push(AF)
+      function gs(ss) {
+        let qs = [];
+        for (let Ms = 0; Ms < Ps.length; Ms++) {
+          let Ys = dM(ss, Ps[Ms]);
+          if (2 == as[Ms])
+            for (let ss of Ys) qs.push(ss);
+          else qs.push(Ys)
         }
-        return cF.combine(IF)
+        return Ms.combine(qs)
       }
       return {
-        create(FF) {
-          for (let cF of KF) oc(FF, cF);
-          return FF.values[uF] = iF(FF), 1
+        create(ss) {
+          for (let Ms of Ps) XM(ss, Ms);
+          return ss.values[bs] = gs(ss), 1
         },
-        update(FF, IF) {
-          if (!wF(FF, AF)) return 0;
-          let KF = iF(FF);
-          return cF.compare(KF, FF.values[uF]) ? 0 : (FF.values[uF] = KF, 1)
+        update(ss, qs) {
+          if (!ws(ss, Ys)) return 0;
+          let Ps = gs(ss);
+          return Ms.compare(Ps, ss.values[bs]) ? 0 : (ss.values[bs] = Ps, 1)
         },
-        reconfigure(FF, sF) {
-          let AF = wF(FF, KF),
-            bF = sF.config.facets[cF.id],
-            oF = sF.facet(cF);
-          if (bF && !AF && ZF(IF, bF)) return FF.values[uF] = oF, 0;
-          let rF = iF(FF);
-          return cF.compare(rF, oF) ? (FF.values[uF] = oF, 0) : (FF.values[uF] = rF, 1)
+        reconfigure(ss, as) {
+          let Ys = ws(ss, Ps),
+            vs = as.config.facets[Ms.id],
+            Fs = as.facet(Ms);
+          if (vs && !Ys && Ns(qs, vs)) return ss.values[bs] = Fs, 0;
+          let zs = gs(ss);
+          return Ms.compare(zs, Fs) ? (ss.values[bs] = Fs, 0) : (ss.values[bs] = zs, 1)
         }
       }
     }
-    const gF = nF.define({
+    const ms = hs.define({
       static: !0
     });
-    class WF {
-      constructor(FF, cF, IF, KF, sF) {
-        this.id = FF, this.createF = cF, this.updateF = IF, this.compareF = KF, this.spec = sF, this.provides = void 0
+    class sM {
+      constructor(ss, Ms, qs, Ps, as) {
+        this.id = ss, this.createF = Ms, this.updateF = qs, this.compareF = Ps, this.spec = as, this.provides = void 0
       }
-      static define(FF) {
-        let cF = new WF(mF++, FF.create, FF.update, FF.compare || ((FF, cF) => FF === cF), FF);
-        return FF.provide && (cF.provides = FF.provide(cF)), cF
+      static define(ss) {
+        let Ms = new sM(es++, ss.create, ss.update, ss.compare || ((ss, Ms) => ss === Ms), ss);
+        return ss.provide && (Ms.provides = ss.provide(Ms)), Ms
       }
-      create(FF) {
-        let cF = FF.facet(gF).find((FF => FF.field == this));
-        return ((null === cF || void 0 === cF ? void 0 : cF.create) || this.createF)(FF)
+      create(ss) {
+        let Ms = ss.facet(ms).find((ss => ss.field == this));
+        return ((null === Ms || void 0 === Ms ? void 0 : Ms.create) || this.createF)(ss)
       }
-      slot(FF) {
-        let cF = FF[this.id] >> 1;
+      slot(ss) {
+        let Ms = ss[this.id] >> 1;
         return {
-          create: FF => (FF.values[cF] = this.create(FF), 1),
-          update: (FF, IF) => {
-            let KF = FF.values[cF],
-              sF = this.updateF(KF, IF);
-            return this.compareF(KF, sF) ? 0 : (FF.values[cF] = sF, 1)
+          create: ss => (ss.values[Ms] = this.create(ss), 1),
+          update: (ss, qs) => {
+            let Ps = ss.values[Ms],
+              as = this.updateF(Ps, qs);
+            return this.compareF(Ps, as) ? 0 : (ss.values[Ms] = as, 1)
           },
-          reconfigure: (FF, IF) => {
-            let KF, sF = FF.facet(gF),
-              AF = IF.facet(gF);
-            return (KF = sF.find((FF => FF.field == this))) && KF != AF.find((FF => FF.field == this)) ? (FF.values[cF] = KF.create(FF), 1) : null != IF.config.address[this.id] ? (FF.values[cF] = IF.field(this), 0) : (FF.values[cF] = this.create(FF), 1)
+          reconfigure: (ss, qs) => {
+            let Ps, as = ss.facet(ms),
+              Ys = qs.facet(ms);
+            return (Ps = as.find((ss => ss.field == this))) && Ps != Ys.find((ss => ss.field == this)) ? (ss.values[Ms] = Ps.create(ss), 1) : null != qs.config.address[this.id] ? (ss.values[Ms] = qs.field(this), 0) : (ss.values[Ms] = this.create(ss), 1)
           }
         }
       }
-      init(FF) {
-        return [this, gF.of({
+      init(ss) {
+        return [this, ms.of({
           field: this,
-          create: FF
+          create: ss
         })]
       }
       get extension() {
         return this
       }
     }
-    const vF = 4,
-      Fc = 3,
-      cc = 2,
-      Ic = 1;
+    const MM = 4,
+      qM = 3,
+      PM = 2,
+      aM = 1;
 
-    function Kc(FF) {
-      return cF => new Ac(cF, FF)
+    function YM(ss) {
+      return Ms => new gM(Ms, ss)
     }
-    const sc = {
-      highest: Kc(0),
-      high: Kc(Ic),
-      default: Kc(cc),
-      low: Kc(Fc),
-      lowest: Kc(vF)
+    const bM = {
+      highest: YM(0),
+      high: YM(aM),
+      default: YM(PM),
+      low: YM(qM),
+      lowest: YM(MM)
     };
-    class Ac {
-      constructor(FF, cF) {
-        this.inner = FF, this.prec = cF
+    class gM {
+      constructor(ss, Ms) {
+        this.inner = ss, this.prec = Ms
       }
     }
-    class uc {
-      of(FF) {
-        return new ic(this, FF)
+    class vM {
+      of(ss) {
+        return new FM(this, ss)
       }
-      reconfigure(FF) {
-        return uc.reconfigure.of({
+      reconfigure(ss) {
+        return vM.reconfigure.of({
           compartment: this,
-          extension: FF
+          extension: ss
         })
       }
-      get(FF) {
-        return FF.config.compartments.get(this)
+      get(ss) {
+        return ss.config.compartments.get(this)
       }
     }
-    class ic {
-      constructor(FF, cF) {
-        this.compartment = FF, this.inner = cF
+    class FM {
+      constructor(ss, Ms) {
+        this.compartment = ss, this.inner = Ms
       }
     }
-    class bc {
-      constructor(FF, cF, IF, KF, sF, AF) {
-        for (this.base = FF, this.compartments = cF, this.dynamicSlots = IF, this.address = KF, this.staticValues = sF, this.facets = AF, this.statusTemplate = []; this.statusTemplate.length < IF.length;) this.statusTemplate.push(0)
+    class zM {
+      constructor(ss, Ms, qs, Ps, as, Ys) {
+        for (this.base = ss, this.compartments = Ms, this.dynamicSlots = qs, this.address = Ps, this.staticValues = as, this.facets = Ys, this.statusTemplate = []; this.statusTemplate.length < qs.length;) this.statusTemplate.push(0)
       }
-      staticFacet(FF) {
-        let cF = this.address[FF.id];
-        return null == cF ? FF.default : this.staticValues[cF >> 1]
+      staticFacet(ss) {
+        let Ms = this.address[ss.id];
+        return null == Ms ? ss.default : this.staticValues[Ms >> 1]
       }
-      static resolve(FF, cF, IF) {
-        let KF = [],
-          sF = Object.create(null),
-          AF = new Map;
-        for (let GF of function(FF, cF, IF) {
-            let KF = [
+      static resolve(ss, Ms, qs) {
+        let Ps = [],
+          as = Object.create(null),
+          Ys = new Map;
+        for (let Xs of function(ss, Ms, qs) {
+            let Ps = [
                 [],
                 [],
                 [],
                 [],
                 []
               ],
-              sF = new Map;
+              as = new Map;
 
-            function AF(FF, uF) {
-              let iF = sF.get(FF);
-              if (null != iF) {
-                if (iF <= uF) return;
-                let cF = KF[iF].indexOf(FF);
-                cF > -1 && KF[iF].splice(cF, 1), FF instanceof ic && IF.delete(FF.compartment)
+            function Ys(ss, bs) {
+              let gs = as.get(ss);
+              if (null != gs) {
+                if (gs <= bs) return;
+                let Ms = Ps[gs].indexOf(ss);
+                Ms > -1 && Ps[gs].splice(Ms, 1), ss instanceof FM && qs.delete(ss.compartment)
               }
-              if (sF.set(FF, uF), Array.isArray(FF))
-                for (let cF of FF) AF(cF, uF);
-              else if (FF instanceof ic) {
-                if (IF.has(FF.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let KF = cF.get(FF.compartment) || FF.inner;
-                IF.set(FF.compartment, KF), AF(KF, uF)
-              } else if (FF instanceof Ac) AF(FF.inner, FF.prec);
-              else if (FF instanceof WF) KF[uF].push(FF), FF.provides && AF(FF.provides, uF);
-              else if (FF instanceof jF) KF[uF].push(FF), FF.facet.extensions && AF(FF.facet.extensions, cc);
+              if (as.set(ss, bs), Array.isArray(ss))
+                for (let Ms of ss) Ys(Ms, bs);
+              else if (ss instanceof FM) {
+                if (qs.has(ss.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
+                let Ps = Ms.get(ss.compartment) || ss.inner;
+                qs.set(ss.compartment, Ps), Ys(Ps, bs)
+              } else if (ss instanceof gM) Ys(ss.inner, ss.prec);
+              else if (ss instanceof sM) Ps[bs].push(ss), ss.provides && Ys(ss.provides, bs);
+              else if (ss instanceof us) Ps[bs].push(ss), ss.facet.extensions && Ys(ss.facet.extensions, PM);
               else {
-                let cF = FF.extension;
-                if (!cF) throw new Error(`Unrecognized extension value in extension set (${FF}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                AF(cF, uF)
+                let Ms = ss.extension;
+                if (!Ms) throw new Error(`Unrecognized extension value in extension set (${ss}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
+                Ys(Ms, bs)
               }
             }
-            return AF(FF, cc), KF.reduce(((FF, cF) => FF.concat(cF)))
-          }(FF, cF, AF)) GF instanceof WF ? KF.push(GF) : (sF[GF.facet.id] || (sF[GF.facet.id] = [])).push(GF);
-        let uF = Object.create(null),
-          iF = [],
-          bF = [];
-        for (let GF of KF) uF[GF.id] = bF.length << 1, bF.push((FF => GF.slot(FF)));
-        let oF = null === IF || void 0 === IF ? void 0 : IF.config.facets;
-        for (let GF in sF) {
-          let FF = sF[GF],
-            cF = FF[0].facet,
-            KF = oF && oF[GF] || [];
-          if (FF.every((FF => 0 == FF.type)))
-            if (uF[cF.id] = iF.length << 1 | 1, ZF(KF, FF)) iF.push(IF.facet(cF));
+            return Ys(ss, PM), Ps.reduce(((ss, Ms) => ss.concat(Ms)))
+          }(ss, Ms, Ys)) Xs instanceof sM ? Ps.push(Xs) : (as[Xs.facet.id] || (as[Xs.facet.id] = [])).push(Xs);
+        let bs = Object.create(null),
+          gs = [],
+          vs = [];
+        for (let Xs of Ps) bs[Xs.id] = vs.length << 1, vs.push((ss => Xs.slot(ss)));
+        let Fs = null === qs || void 0 === qs ? void 0 : qs.config.facets;
+        for (let Xs in as) {
+          let ss = as[Xs],
+            Ms = ss[0].facet,
+            Ps = Fs && Fs[Xs] || [];
+          if (ss.every((ss => 0 == ss.type)))
+            if (bs[Ms.id] = gs.length << 1 | 1, Ns(Ps, ss)) gs.push(qs.facet(Ms));
             else {
-              let KF = cF.combine(FF.map((FF => FF.value)));
-              iF.push(IF && cF.compare(KF, IF.facet(cF)) ? IF.facet(cF) : KF)
+              let Ps = Ms.combine(ss.map((ss => ss.value)));
+              gs.push(qs && Ms.compare(Ps, qs.facet(Ms)) ? qs.facet(Ms) : Ps)
             }
           else {
-            for (let cF of FF) 0 == cF.type ? (uF[cF.id] = iF.length << 1 | 1, iF.push(cF.value)) : (uF[cF.id] = bF.length << 1, bF.push((FF => cF.dynamicSlot(FF))));
-            uF[cF.id] = bF.length << 1, bF.push((IF => EF(IF, cF, FF)))
+            for (let Ms of ss) 0 == Ms.type ? (bs[Ms.id] = gs.length << 1 | 1, gs.push(Ms.value)) : (bs[Ms.id] = vs.length << 1, vs.push((ss => Ms.dynamicSlot(ss))));
+            bs[Ms.id] = vs.length << 1, vs.push((qs => rs(qs, Ms, ss)))
           }
         }
-        let rF = bF.map((FF => FF(uF)));
-        return new bc(FF, AF, rF, uF, iF, sF)
+        let zs = vs.map((ss => ss(bs)));
+        return new zM(ss, Ys, zs, bs, gs, as)
       }
     }
 
-    function oc(FF, cF) {
-      if (1 & cF) return 2;
-      let IF = cF >> 1,
-        KF = FF.status[IF];
-      if (4 == KF) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & KF) return KF;
-      FF.status[IF] = 4;
-      let sF = FF.computeSlot(FF, FF.config.dynamicSlots[IF]);
-      return FF.status[IF] = 2 | sF
+    function XM(ss, Ms) {
+      if (1 & Ms) return 2;
+      let qs = Ms >> 1,
+        Ps = ss.status[qs];
+      if (4 == Ps) throw new Error("Cyclic dependency between fields and/or facets");
+      if (2 & Ps) return Ps;
+      ss.status[qs] = 4;
+      let as = ss.computeSlot(ss, ss.config.dynamicSlots[qs]);
+      return ss.status[qs] = 2 | as
     }
 
-    function rc(FF, cF) {
-      return 1 & cF ? FF.config.staticValues[cF >> 1] : FF.values[cF >> 1]
+    function dM(ss, Ms) {
+      return 1 & Ms ? ss.config.staticValues[Ms >> 1] : ss.values[Ms >> 1]
     }
-    const Gc = nF.define(),
-      kc = nF.define({
-        combine: FF => FF.some((FF => FF)),
+    const oM = hs.define(),
+      BM = hs.define({
+        combine: ss => ss.some((ss => ss)),
         static: !0
       }),
-      Qc = nF.define({
-        combine: FF => FF.length ? FF[0] : void 0,
+      OM = hs.define({
+        combine: ss => ss.length ? ss[0] : void 0,
         static: !0
       }),
-      Yc = nF.define(),
-      zc = nF.define(),
-      Bc = nF.define(),
-      Jc = nF.define({
-        combine: FF => !!FF.length && FF[0]
+      JM = hs.define(),
+      iM = hs.define(),
+      DM = hs.define(),
+      tM = hs.define({
+        combine: ss => !!ss.length && ss[0]
       });
-    class Sc {
-      constructor(FF, cF) {
-        this.type = FF, this.value = cF
+    class GM {
+      constructor(ss, Ms) {
+        this.type = ss, this.value = Ms
       }
       static define() {
-        return new Vc
+        return new ZM
       }
     }
-    class Vc {
-      of(FF) {
-        return new Sc(this, FF)
+    class ZM {
+      of(ss) {
+        return new GM(this, ss)
       }
     }
-    class tc {
-      constructor(FF) {
-        this.map = FF
+    class UM {
+      constructor(ss) {
+        this.map = ss
       }
-      of(FF) {
-        return new Rc(this, FF)
+      of(ss) {
+        return new QM(this, ss)
       }
     }
-    class Rc {
-      constructor(FF, cF) {
-        this.type = FF, this.value = cF
+    class QM {
+      constructor(ss, Ms) {
+        this.type = ss, this.value = Ms
       }
-      map(FF) {
-        let cF = this.type.map(this.value, FF);
-        return void 0 === cF ? void 0 : cF == this.value ? this : new Rc(this.type, cF)
+      map(ss) {
+        let Ms = this.type.map(this.value, ss);
+        return void 0 === Ms ? void 0 : Ms == this.value ? this : new QM(this.type, Ms)
       }
-      is(FF) {
-        return this.type == FF
+      is(ss) {
+        return this.type == ss
       }
       static define() {
-        return new tc((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (FF => FF))
+        return new UM((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (ss => ss))
       }
-      static mapEffects(FF, cF) {
-        if (!FF.length) return FF;
-        let IF = [];
-        for (let KF of FF) {
-          let FF = KF.map(cF);
-          FF && IF.push(FF)
+      static mapEffects(ss, Ms) {
+        if (!ss.length) return ss;
+        let qs = [];
+        for (let Ps of ss) {
+          let ss = Ps.map(Ms);
+          ss && qs.push(ss)
         }
-        return IF
+        return qs
       }
     }
-    Rc.reconfigure = Rc.define(), Rc.appendConfig = Rc.define();
-    class pc {
-      constructor(FF, cF, IF, KF, sF, AF) {
-        this.startState = FF, this.changes = cF, this.selection = IF, this.effects = KF, this.annotations = sF, this.scrollIntoView = AF, this._doc = null, this._state = null, IF && hF(IF, cF.newLength), sF.some((FF => FF.type == pc.time)) || (this.annotations = sF.concat(pc.time.of(Date.now())))
+    QM.reconfigure = QM.define(), QM.appendConfig = QM.define();
+    class WM {
+      constructor(ss, Ms, qs, Ps, as, Ys) {
+        this.startState = ss, this.changes = Ms, this.selection = qs, this.effects = Ps, this.annotations = as, this.scrollIntoView = Ys, this._doc = null, this._state = null, qs && Cs(qs, Ms.newLength), as.some((ss => ss.type == WM.time)) || (this.annotations = as.concat(WM.time.of(Date.now())))
       }
-      static create(FF, cF, IF, KF, sF, AF) {
-        return new pc(FF, cF, IF, KF, sF, AF)
+      static create(ss, Ms, qs, Ps, as, Ys) {
+        return new WM(ss, Ms, qs, Ps, as, Ys)
       }
       get newDoc() {
         return this._doc || (this._doc = this.changes.apply(this.startState.doc))
@@ -1328,9 +1328,9 @@ export const modules = {
       get state() {
         return this._state || this.startState.applyTransaction(this), this._state
       }
-      annotation(FF) {
-        for (let cF of this.annotations)
-          if (cF.type == FF) return cF.value
+      annotation(ss) {
+        for (let Ms of this.annotations)
+          if (Ms.type == ss) return Ms.value
       }
       get docChanged() {
         return !this.changes.empty
@@ -1338,584 +1338,584 @@ export const modules = {
       get reconfigured() {
         return this.startState.config != this.state.config
       }
-      isUserEvent(FF) {
-        let cF = this.annotation(pc.userEvent);
-        return !(!cF || !(cF == FF || cF.length > FF.length && cF.slice(0, FF.length) == FF && "." == cF[FF.length]))
+      isUserEvent(ss) {
+        let Ms = this.annotation(WM.userEvent);
+        return !(!Ms || !(Ms == ss || Ms.length > ss.length && Ms.slice(0, ss.length) == ss && "." == Ms[ss.length]))
       }
     }
 
-    function fc(FF, cF) {
-      let IF = [];
-      for (let KF = 0, sF = 0;;) {
-        let AF, uF;
-        if (KF < FF.length && (sF == cF.length || cF[sF] >= FF[KF])) AF = FF[KF++], uF = FF[KF++];
+    function EM(ss, Ms) {
+      let qs = [];
+      for (let Ps = 0, as = 0;;) {
+        let Ys, bs;
+        if (Ps < ss.length && (as == Ms.length || Ms[as] >= ss[Ps])) Ys = ss[Ps++], bs = ss[Ps++];
         else {
-          if (!(sF < cF.length)) return IF;
-          AF = cF[sF++], uF = cF[sF++]
-        }!IF.length || IF[IF.length - 1] < AF ? IF.push(AF, uF) : IF[IF.length - 1] < uF && (IF[IF.length - 1] = uF)
+          if (!(as < Ms.length)) return qs;
+          Ys = Ms[as++], bs = Ms[as++]
+        }!qs.length || qs[qs.length - 1] < Ys ? qs.push(Ys, bs) : qs[qs.length - 1] < bs && (qs[qs.length - 1] = bs)
       }
     }
 
-    function Mc(FF, cF, IF) {
-      var KF;
-      let sF, AF, uF;
-      return IF ? (sF = cF.changes, AF = PF.empty(cF.changes.length), uF = FF.changes.compose(cF.changes)) : (sF = cF.changes.map(FF.changes), AF = FF.changes.mapDesc(cF.changes, !0), uF = FF.changes.compose(sF)), {
-        changes: uF,
-        selection: cF.selection ? cF.selection.map(AF) : null === (KF = FF.selection) || void 0 === KF ? void 0 : KF.map(sF),
-        effects: Rc.mapEffects(FF.effects, sF).concat(Rc.mapEffects(cF.effects, AF)),
-        annotations: FF.annotations.length ? FF.annotations.concat(cF.annotations) : cF.annotations,
-        scrollIntoView: FF.scrollIntoView || cF.scrollIntoView
+    function cM(ss, Ms, qs) {
+      var Ps;
+      let as, Ys, bs;
+      return qs ? (as = Ms.changes, Ys = ks.empty(Ms.changes.length), bs = ss.changes.compose(Ms.changes)) : (as = Ms.changes.map(ss.changes), Ys = ss.changes.mapDesc(Ms.changes, !0), bs = ss.changes.compose(as)), {
+        changes: bs,
+        selection: Ms.selection ? Ms.selection.map(Ys) : null === (Ps = ss.selection) || void 0 === Ps ? void 0 : Ps.map(as),
+        effects: QM.mapEffects(ss.effects, as).concat(QM.mapEffects(Ms.effects, Ys)),
+        annotations: ss.annotations.length ? ss.annotations.concat(Ms.annotations) : Ms.annotations,
+        scrollIntoView: ss.scrollIntoView || Ms.scrollIntoView
       }
     }
 
-    function ec(FF, cF, IF) {
-      let KF = cF.selection,
-        sF = Cc(cF.annotations);
-      return cF.userEvent && (sF = sF.concat(pc.userEvent.of(cF.userEvent))), {
-        changes: cF.changes instanceof PF ? cF.changes : PF.of(cF.changes || [], IF, FF.facet(Qc)),
-        selection: KF && (KF instanceof UF ? KF : UF.single(KF.anchor, KF.head)),
-        effects: Cc(cF.effects),
-        annotations: sF,
-        scrollIntoView: !!cF.scrollIntoView
+    function SM(ss, Ms, qs) {
+      let Ps = Ms.selection,
+        as = KM(Ms.annotations);
+      return Ms.userEvent && (as = as.concat(WM.userEvent.of(Ms.userEvent))), {
+        changes: Ms.changes instanceof ks ? Ms.changes : ks.of(Ms.changes || [], qs, ss.facet(OM)),
+        selection: Ps && (Ps instanceof ys ? Ps : ys.single(Ps.anchor, Ps.head)),
+        effects: KM(Ms.effects),
+        annotations: as,
+        scrollIntoView: !!Ms.scrollIntoView
       }
     }
 
-    function Dc(FF, cF, IF) {
-      let KF = ec(FF, cF.length ? cF[0] : {}, FF.doc.length);
-      cF.length && !1 === cF[0].filter && (IF = !1);
-      for (let AF = 1; AF < cF.length; AF++) {
-        !1 === cF[AF].filter && (IF = !1);
-        let sF = !!cF[AF].sequential;
-        KF = Mc(KF, ec(FF, cF[AF], sF ? KF.changes.newLength : FF.doc.length), sF)
+    function pM(ss, Ms, qs) {
+      let Ps = SM(ss, Ms.length ? Ms[0] : {}, ss.doc.length);
+      Ms.length && !1 === Ms[0].filter && (qs = !1);
+      for (let Ys = 1; Ys < Ms.length; Ys++) {
+        !1 === Ms[Ys].filter && (qs = !1);
+        let as = !!Ms[Ys].sequential;
+        Ps = cM(Ps, SM(ss, Ms[Ys], as ? Ps.changes.newLength : ss.doc.length), as)
       }
-      let sF = pc.create(FF, KF.changes, KF.selection, KF.effects, KF.annotations, KF.scrollIntoView);
-      return function(FF) {
-        let cF = FF.startState,
-          IF = cF.facet(Bc),
-          KF = FF;
-        for (let sF = IF.length - 1; sF >= 0; sF--) {
-          let AF = IF[sF](FF);
-          AF && Object.keys(AF).length && (KF = Mc(KF, ec(cF, AF, FF.changes.newLength), !0))
+      let as = WM.create(ss, Ps.changes, Ps.selection, Ps.effects, Ps.annotations, Ps.scrollIntoView);
+      return function(ss) {
+        let Ms = ss.startState,
+          qs = Ms.facet(DM),
+          Ps = ss;
+        for (let as = qs.length - 1; as >= 0; as--) {
+          let Ys = qs[as](ss);
+          Ys && Object.keys(Ys).length && (Ps = cM(Ps, SM(Ms, Ys, ss.changes.newLength), !0))
         }
-        return KF == FF ? FF : pc.create(cF, FF.changes, FF.selection, KF.effects, KF.annotations, KF.scrollIntoView)
-      }(IF ? function(FF) {
-        let cF = FF.startState,
-          IF = !0;
-        for (let sF of cF.facet(Yc)) {
-          let cF = sF(FF);
-          if (!1 === cF) {
-            IF = !1;
+        return Ps == ss ? ss : WM.create(Ms, ss.changes, ss.selection, Ps.effects, Ps.annotations, Ps.scrollIntoView)
+      }(qs ? function(ss) {
+        let Ms = ss.startState,
+          qs = !0;
+        for (let as of Ms.facet(JM)) {
+          let Ms = as(ss);
+          if (!1 === Ms) {
+            qs = !1;
             break
           }
-          Array.isArray(cF) && (IF = !0 === IF ? cF : fc(IF, cF))
+          Array.isArray(Ms) && (qs = !0 === qs ? Ms : EM(qs, Ms))
         }
-        if (!0 !== IF) {
-          let KF, sF;
-          if (!1 === IF) sF = FF.changes.invertedDesc, KF = PF.empty(cF.doc.length);
+        if (!0 !== qs) {
+          let Ps, as;
+          if (!1 === qs) as = ss.changes.invertedDesc, Ps = ks.empty(Ms.doc.length);
           else {
-            let cF = FF.changes.filter(IF);
-            KF = cF.changes, sF = cF.filtered.mapDesc(cF.changes).invertedDesc
+            let Ms = ss.changes.filter(qs);
+            Ps = Ms.changes, as = Ms.filtered.mapDesc(Ms.changes).invertedDesc
           }
-          FF = pc.create(cF, KF, FF.selection && FF.selection.map(sF), Rc.mapEffects(FF.effects, sF), FF.annotations, FF.scrollIntoView)
+          ss = WM.create(Ms, Ps, ss.selection && ss.selection.map(as), QM.mapEffects(ss.effects, as), ss.annotations, ss.scrollIntoView)
         }
-        let KF = cF.facet(zc);
-        for (let sF = KF.length - 1; sF >= 0; sF--) {
-          let IF = KF[sF](FF);
-          FF = IF instanceof pc ? IF : Array.isArray(IF) && 1 == IF.length && IF[0] instanceof pc ? IF[0] : Dc(cF, Cc(IF), !1)
+        let Ps = Ms.facet(iM);
+        for (let as = Ps.length - 1; as >= 0; as--) {
+          let qs = Ps[as](ss);
+          ss = qs instanceof WM ? qs : Array.isArray(qs) && 1 == qs.length && qs[0] instanceof WM ? qs[0] : pM(Ms, KM(qs), !1)
         }
-        return FF
-      }(sF) : sF)
+        return ss
+      }(as) : as)
     }
-    pc.time = Sc.define(), pc.userEvent = Sc.define(), pc.addToHistory = Sc.define(), pc.remote = Sc.define();
-    const Lc = [];
+    WM.time = GM.define(), WM.userEvent = GM.define(), WM.addToHistory = GM.define(), WM.remote = GM.define();
+    const HM = [];
 
-    function Cc(FF) {
-      return null == FF ? Lc : Array.isArray(FF) ? FF : [FF]
+    function KM(ss) {
+      return null == ss ? HM : Array.isArray(ss) ? ss : [ss]
     }
-    var xc = function(FF) {
-      return FF[FF.Word = 0] = "Word", FF[FF.Space = 1] = "Space", FF[FF.Other = 2] = "Other", FF
-    }(xc || (xc = {}));
-    const ac = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let qc;
+    var nM = function(ss) {
+      return ss[ss.Word = 0] = "Word", ss[ss.Space = 1] = "Space", ss[ss.Other = 2] = "Other", ss
+    }(nM || (nM = {}));
+    const IM = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
+    let kM;
     try {
-      qc = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (II) {}
+      kM = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
+    } catch (aq) {}
 
-    function Pc(FF) {
-      return cF => {
-        if (!/\S/.test(cF)) return xc.Space;
-        if (function(FF) {
-            if (qc) return qc.test(FF);
-            for (let cF = 0; cF < FF.length; cF++) {
-              let IF = FF[cF];
-              if (/\w/.test(IF) || IF > "\x80" && (IF.toUpperCase() != IF.toLowerCase() || ac.test(IF))) return !0
+    function xM(ss) {
+      return Ms => {
+        if (!/\S/.test(Ms)) return nM.Space;
+        if (function(ss) {
+            if (kM) return kM.test(ss);
+            for (let Ms = 0; Ms < ss.length; Ms++) {
+              let qs = ss[Ms];
+              if (/\w/.test(qs) || qs > "\x80" && (qs.toUpperCase() != qs.toLowerCase() || IM.test(qs))) return !0
             }
             return !1
-          }(cF)) return xc.Word;
-        for (let IF = 0; IF < FF.length; IF++)
-          if (cF.indexOf(FF[IF]) > -1) return xc.Word;
-        return xc.Other
+          }(Ms)) return nM.Word;
+        for (let qs = 0; qs < ss.length; qs++)
+          if (Ms.indexOf(ss[qs]) > -1) return nM.Word;
+        return nM.Other
       }
     }
-    class Tc {
-      constructor(FF, cF, IF, KF, sF, AF) {
-        this.config = FF, this.doc = cF, this.selection = IF, this.values = KF, this.status = FF.statusTemplate.slice(), this.computeSlot = sF, AF && (AF._state = this);
-        for (let uF = 0; uF < this.config.dynamicSlots.length; uF++) oc(this, uF << 1);
+    class LM {
+      constructor(ss, Ms, qs, Ps, as, Ys) {
+        this.config = ss, this.doc = Ms, this.selection = qs, this.values = Ps, this.status = ss.statusTemplate.slice(), this.computeSlot = as, Ys && (Ys._state = this);
+        for (let bs = 0; bs < this.config.dynamicSlots.length; bs++) XM(this, bs << 1);
         this.computeSlot = null
       }
-      field(FF) {
-        let cF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          IF = this.config.address[FF.id];
-        if (null != IF) return oc(this, IF), rc(this, IF);
-        if (cF) throw new RangeError("Field is not present in this state")
+      field(ss) {
+        let Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          qs = this.config.address[ss.id];
+        if (null != qs) return XM(this, qs), dM(this, qs);
+        if (Ms) throw new RangeError("Field is not present in this state")
       }
       update() {
-        for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-        return Dc(this, cF, !0)
+        for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+        return pM(this, Ms, !0)
       }
-      applyTransaction(FF) {
-        let cF, IF = this.config,
+      applyTransaction(ss) {
+        let Ms, qs = this.config,
           {
-            base: KF,
-            compartments: sF
-          } = IF;
-        for (let uF of FF.effects) uF.is(uc.reconfigure) ? (IF && (sF = new Map, IF.compartments.forEach(((FF, cF) => sF.set(cF, FF))), IF = null), sF.set(uF.value.compartment, uF.value.extension)) : uF.is(Rc.reconfigure) ? (IF = null, KF = uF.value) : uF.is(Rc.appendConfig) && (IF = null, KF = Cc(KF).concat(uF.value));
-        if (IF) cF = FF.startState.values.slice();
+            base: Ps,
+            compartments: as
+          } = qs;
+        for (let bs of ss.effects) bs.is(vM.reconfigure) ? (qs && (as = new Map, qs.compartments.forEach(((ss, Ms) => as.set(Ms, ss))), qs = null), as.set(bs.value.compartment, bs.value.extension)) : bs.is(QM.reconfigure) ? (qs = null, Ps = bs.value) : bs.is(QM.appendConfig) && (qs = null, Ps = KM(Ps).concat(bs.value));
+        if (qs) Ms = ss.startState.values.slice();
         else {
-          IF = bc.resolve(KF, sF, this), cF = new Tc(IF, this.doc, this.selection, IF.dynamicSlots.map((() => null)), ((FF, cF) => cF.reconfigure(FF, this)), null).values
+          qs = zM.resolve(Ps, as, this), Ms = new LM(qs, this.doc, this.selection, qs.dynamicSlots.map((() => null)), ((ss, Ms) => Ms.reconfigure(ss, this)), null).values
         }
-        let AF = FF.startState.facet(kc) ? FF.newSelection : FF.newSelection.asSingle();
-        new Tc(IF, FF.newDoc, AF, cF, ((cF, IF) => IF.update(cF, FF)), FF)
+        let Ys = ss.startState.facet(BM) ? ss.newSelection : ss.newSelection.asSingle();
+        new LM(qs, ss.newDoc, Ys, Ms, ((Ms, qs) => qs.update(Ms, ss)), ss)
       }
-      replaceSelection(FF) {
-        return "string" == typeof FF && (FF = this.toText(FF)), this.changeByRange((cF => ({
+      replaceSelection(ss) {
+        return "string" == typeof ss && (ss = this.toText(ss)), this.changeByRange((Ms => ({
           changes: {
-            from: cF.from,
-            to: cF.to,
-            insert: FF
+            from: Ms.from,
+            to: Ms.to,
+            insert: ss
           },
-          range: UF.cursor(cF.from + FF.length)
+          range: ys.cursor(Ms.from + ss.length)
         })))
       }
-      changeByRange(FF) {
-        let cF = this.selection,
-          IF = FF(cF.xB[0]),
-          KF = this.changes(IF.changes),
-          sF = [IF.range],
-          AF = Cc(IF.effects);
-        for (let uF = 1; uF < cF.xB.length; uF++) {
-          let IF = FF(cF.xB[uF]),
-            iF = this.changes(IF.changes),
-            bF = iF.map(KF);
-          for (let FF = 0; FF < uF; FF++) sF[FF] = sF[FF].map(bF);
-          let oF = KF.mapDesc(iF, !0);
-          sF.push(IF.range.map(oF)), KF = KF.compose(bF), AF = Rc.mapEffects(AF, bF).concat(Rc.mapEffects(Cc(IF.effects), oF))
+      changeByRange(ss) {
+        let Ms = this.selection,
+          qs = ss(Ms.GJ[0]),
+          Ps = this.changes(qs.changes),
+          as = [qs.range],
+          Ys = KM(qs.effects);
+        for (let bs = 1; bs < Ms.GJ.length; bs++) {
+          let qs = ss(Ms.GJ[bs]),
+            gs = this.changes(qs.changes),
+            vs = gs.map(Ps);
+          for (let ss = 0; ss < bs; ss++) as[ss] = as[ss].map(vs);
+          let Fs = Ps.mapDesc(gs, !0);
+          as.push(qs.range.map(Fs)), Ps = Ps.compose(vs), Ys = QM.mapEffects(Ys, vs).concat(QM.mapEffects(KM(qs.effects), Fs))
         }
         return {
-          changes: KF,
-          selection: UF.create(sF, cF.mainIndex),
-          effects: AF
+          changes: Ps,
+          selection: ys.create(as, Ms.mainIndex),
+          effects: Ys
         }
       }
       changes() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return FF instanceof PF ? FF : PF.of(FF, this.doc.length, this.facet(Tc.lineSeparator))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return ss instanceof ks ? ss : ks.of(ss, this.doc.length, this.facet(LM.lineSeparator))
       }
-      toText(FF) {
-        return zF.of(FF.split(this.facet(Tc.lineSeparator) || xF))
+      toText(ss) {
+        return Os.of(ss.split(this.facet(LM.lineSeparator) || Ks))
       }
       sliceDoc() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(FF, cF, this.lineBreak)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
+        return this.doc.sliceString(ss, Ms, this.lineBreak)
       }
-      facet(FF) {
-        let cF = this.config.address[FF.id];
-        return null == cF ? FF.default : (oc(this, cF), rc(this, cF))
+      facet(ss) {
+        let Ms = this.config.address[ss.id];
+        return null == Ms ? ss.default : (XM(this, Ms), dM(this, Ms))
       }
-      toJSON(FF) {
-        let cF = {
+      toJSON(ss) {
+        let Ms = {
           doc: this.sliceDoc(),
           selection: this.selection.toJSON()
         };
-        if (FF)
-          for (let IF in FF) {
-            let KF = FF[IF];
-            KF instanceof WF && null != this.config.address[KF.id] && (cF[IF] = KF.spec.toJSON(this.field(FF[IF]), this))
+        if (ss)
+          for (let qs in ss) {
+            let Ps = ss[qs];
+            Ps instanceof sM && null != this.config.address[Ps.id] && (Ms[qs] = Ps.spec.toJSON(this.field(ss[qs]), this))
           }
-        return cF
+        return Ms
       }
-      static fromJSON(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          IF = arguments.length > 2 ? arguments[2] : void 0;
-        if (!FF || "string" != typeof FF.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let KF = [];
-        if (IF)
-          for (let sF in IF)
-            if (Object.prototype.hasOwnProperty.call(FF, sF)) {
-              let cF = IF[sF],
-                AF = FF[sF];
-              KF.push(cF.init((FF => cF.spec.fromJSON(AF, FF))))
-            } return Tc.create({
-          doc: FF.doc,
-          selection: UF.fromJSON(FF.selection),
-          extensions: cF.extensions ? KF.concat([cF.extensions]) : KF
+      static fromJSON(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          qs = arguments.length > 2 ? arguments[2] : void 0;
+        if (!ss || "string" != typeof ss.doc) throw new RangeError("Invalid JSON representation for EditorState");
+        let Ps = [];
+        if (qs)
+          for (let as in qs)
+            if (Object.prototype.hasOwnProperty.call(ss, as)) {
+              let Ms = qs[as],
+                Ys = ss[as];
+              Ps.push(Ms.init((ss => Ms.spec.fromJSON(Ys, ss))))
+            } return LM.create({
+          doc: ss.doc,
+          selection: ys.fromJSON(ss.selection),
+          extensions: Ms.extensions ? Ps.concat([Ms.extensions]) : Ps
         })
       }
       static create() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          cF = bc.resolve(FF.extensions || [], new Map),
-          IF = FF.doc instanceof zF ? FF.doc : zF.of((FF.doc || "").split(cF.staticFacet(Tc.lineSeparator) || xF)),
-          KF = FF.selection ? FF.selection instanceof UF ? FF.selection : UF.single(FF.selection.anchor, FF.selection.head) : UF.single(0);
-        return hF(KF, IF.length), cF.staticFacet(kc) || (KF = KF.asSingle()), new Tc(cF, IF, KF, cF.dynamicSlots.map((() => null)), ((FF, cF) => cF.create(FF)), null)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          Ms = zM.resolve(ss.extensions || [], new Map),
+          qs = ss.doc instanceof Os ? ss.doc : Os.of((ss.doc || "").split(Ms.staticFacet(LM.lineSeparator) || Ks)),
+          Ps = ss.selection ? ss.selection instanceof ys ? ss.selection : ys.single(ss.selection.anchor, ss.selection.head) : ys.single(0);
+        return Cs(Ps, qs.length), Ms.staticFacet(BM) || (Ps = Ps.asSingle()), new LM(Ms, qs, Ps, Ms.dynamicSlots.map((() => null)), ((ss, Ms) => Ms.create(ss)), null)
       }
       get tabSize() {
-        return this.facet(Tc.tabSize)
+        return this.facet(LM.tabSize)
       }
       get lineBreak() {
-        return this.facet(Tc.lineSeparator) || "\n"
+        return this.facet(LM.lineSeparator) || "\n"
       }
       get readOnly() {
-        return this.facet(Jc)
+        return this.facet(tM)
       }
-      phrase(FF) {
-        for (var cF = arguments.length, IF = new Array(cF > 1 ? cF - 1 : 0), KF = 1; KF < cF; KF++) IF[KF - 1] = arguments[KF];
-        for (let sF of this.facet(Tc.phrases))
-          if (Object.prototype.hasOwnProperty.call(sF, FF)) {
-            FF = sF[FF];
+      phrase(ss) {
+        for (var Ms = arguments.length, qs = new Array(Ms > 1 ? Ms - 1 : 0), Ps = 1; Ps < Ms; Ps++) qs[Ps - 1] = arguments[Ps];
+        for (let as of this.facet(LM.phrases))
+          if (Object.prototype.hasOwnProperty.call(as, ss)) {
+            ss = as[ss];
             break
-          } return IF.length && (FF = FF.replace(/\$(\$|\d*)/g, ((FF, cF) => {
-          if ("$" == cF) return "$";
-          let KF = +(cF || 1);
-          return !KF || KF > IF.length ? FF : IF[KF - 1]
-        }))), FF
+          } return qs.length && (ss = ss.replace(/\$(\$|\d*)/g, ((ss, Ms) => {
+          if ("$" == Ms) return "$";
+          let Ps = +(Ms || 1);
+          return !Ps || Ps > qs.length ? ss : qs[Ps - 1]
+        }))), ss
       }
-      languageDataAt(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          KF = [];
-        for (let sF of this.facet(Gc))
-          for (let AF of sF(this, cF, IF)) Object.prototype.hasOwnProperty.call(AF, FF) && KF.push(AF[FF]);
-        return KF
+      languageDataAt(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          Ps = [];
+        for (let as of this.facet(oM))
+          for (let Ys of as(this, Ms, qs)) Object.prototype.hasOwnProperty.call(Ys, ss) && Ps.push(Ys[ss]);
+        return Ps
       }
-      charCategorizer(FF) {
-        let cF = this.languageDataAt("wordChars", FF);
-        return Pc(cF.length ? cF[0] : "")
+      charCategorizer(ss) {
+        let Ms = this.languageDataAt("wordChars", ss);
+        return xM(Ms.length ? Ms[0] : "")
       }
-      wordAt(FF) {
+      wordAt(ss) {
         let {
-          text: cF,
-          from: IF,
-          length: KF
-        } = this.doc.lineAt(FF), sF = this.charCategorizer(FF), AF = FF - IF, uF = FF - IF;
-        for (; AF > 0;) {
-          let FF = eF(cF, AF, !1);
-          if (sF(cF.slice(FF, AF)) != xc.Word) break;
-          AF = FF
+          text: Ms,
+          from: qs,
+          length: Ps
+        } = this.doc.lineAt(ss), as = this.charCategorizer(ss), Ys = ss - qs, bs = ss - qs;
+        for (; Ys > 0;) {
+          let ss = cs(Ms, Ys, !1);
+          if (as(Ms.slice(ss, Ys)) != nM.Word) break;
+          Ys = ss
         }
-        for (; uF < KF;) {
-          let FF = eF(cF, uF);
-          if (sF(cF.slice(uF, FF)) != xc.Word) break;
-          uF = FF
+        for (; bs < Ps;) {
+          let ss = cs(Ms, bs);
+          if (as(Ms.slice(bs, ss)) != nM.Word) break;
+          bs = ss
         }
-        return AF == uF ? null : UF.range(AF + IF, uF + IF)
+        return Ys == bs ? null : ys.range(Ys + qs, bs + qs)
       }
     }
 
-    function dc(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        KF = {};
-      for (let sF of FF)
-        for (let FF of Object.keys(sF)) {
-          let cF = sF[FF],
-            AF = KF[FF];
-          if (void 0 === AF) KF[FF] = cF;
-          else if (AF === cF || void 0 === cF);
+    function TM(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        Ps = {};
+      for (let as of ss)
+        for (let ss of Object.keys(as)) {
+          let Ms = as[ss],
+            Ys = Ps[ss];
+          if (void 0 === Ys) Ps[ss] = Ms;
+          else if (Ys === Ms || void 0 === Ms);
           else {
-            if (!Object.hasOwnProperty.call(IF, FF)) throw new Error("Config merge conflict for field " + FF);
-            KF[FF] = IF[FF](AF, cF)
+            if (!Object.hasOwnProperty.call(qs, ss)) throw new Error("Config merge conflict for field " + ss);
+            Ps[ss] = qs[ss](Ys, Ms)
           }
         }
-      for (let sF in cF) void 0 === KF[sF] && (KF[sF] = cF[sF]);
-      return KF
+      for (let as in Ms) void 0 === Ps[as] && (Ps[as] = Ms[as]);
+      return Ps
     }
-    Tc.allowMultipleSelections = kc, Tc.tabSize = nF.define({
-      combine: FF => FF.length ? FF[0] : 4
-    }), Tc.lineSeparator = Qc, Tc.readOnly = Jc, Tc.phrases = nF.define({
-      compare(FF, cF) {
-        let IF = Object.keys(FF),
-          KF = Object.keys(cF);
-        return IF.length == KF.length && IF.every((IF => FF[IF] == cF[IF]))
+    LM.allowMultipleSelections = BM, LM.tabSize = hs.define({
+      combine: ss => ss.length ? ss[0] : 4
+    }), LM.lineSeparator = OM, LM.readOnly = tM, LM.phrases = hs.define({
+      compare(ss, Ms) {
+        let qs = Object.keys(ss),
+          Ps = Object.keys(Ms);
+        return qs.length == Ps.length && qs.every((qs => ss[qs] == Ms[qs]))
       }
-    }), Tc.languageData = Gc, Tc.changeFilter = Yc, Tc.transactionFilter = zc, Tc.transactionExtender = Bc, uc.reconfigure = Rc.define();
-    class Xc {
-      eq(FF) {
-        return this == FF
+    }), LM.languageData = oM, LM.changeFilter = JM, LM.transactionFilter = iM, LM.transactionExtender = DM, vM.reconfigure = QM.define();
+    class lM {
+      eq(ss) {
+        return this == ss
       }
-      range(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF;
-        return lc.create(FF, cF, this)
-      }
-    }
-
-    function yc(FF, cF) {
-      return FF == cF || FF.constructor == cF.constructor && FF.eq(cF)
-    }
-    Xc.prototype.startSide = Xc.prototype.endSide = 0, Xc.prototype.point = !1, Xc.prototype.mapMode = aF.TrackDel;
-    class lc {
-      constructor(FF, cF, IF) {
-        this.from = FF, this.to = cF, this.value = IF
-      }
-      static create(FF, cF, IF) {
-        return new lc(FF, cF, IF)
+      range(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss;
+        return fM.create(ss, Ms, this)
       }
     }
 
-    function Hc(FF, cF) {
-      return FF.from - cF.from || FF.value.startSide - cF.value.startSide
+    function AM(ss, Ms) {
+      return ss == Ms || ss.constructor == Ms.constructor && ss.eq(Ms)
     }
-    class Oc {
-      constructor(FF, cF, IF, KF) {
-        this.from = FF, this.to = cF, this.value = IF, this.uoF = KF
+    lM.prototype.startSide = lM.prototype.endSide = 0, lM.prototype.point = !1, lM.prototype.mapMode = ns.TrackDel;
+    class fM {
+      constructor(ss, Ms, qs) {
+        this.from = ss, this.to = Ms, this.value = qs
+      }
+      static create(ss, Ms, qs) {
+        return new fM(ss, Ms, qs)
+      }
+    }
+
+    function RM(ss, Ms) {
+      return ss.from - Ms.from || ss.value.startSide - Ms.value.startSide
+    }
+    class yM {
+      constructor(ss, Ms, qs, Ps) {
+        this.from = ss, this.to = Ms, this.value = qs, this.RFs = Ps
       }
       get length() {
         return this.to[this.to.length - 1]
       }
-      findIndex(FF, cF, IF) {
-        let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          sF = IF ? this.to : this.from;
-        for (let AF = KF, uF = sF.length;;) {
-          if (AF == uF) return AF;
-          let KF = AF + uF >> 1,
-            iF = sF[KF] - FF || (IF ? this.value[KF].endSide : this.value[KF].startSide) - cF;
-          if (KF == AF) return iF >= 0 ? AF : uF;
-          iF >= 0 ? uF = KF : AF = KF + 1
+      findIndex(ss, Ms, qs) {
+        let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          as = qs ? this.to : this.from;
+        for (let Ys = Ps, bs = as.length;;) {
+          if (Ys == bs) return Ys;
+          let Ps = Ys + bs >> 1,
+            gs = as[Ps] - ss || (qs ? this.value[Ps].endSide : this.value[Ps].startSide) - Ms;
+          if (Ps == Ys) return gs >= 0 ? Ys : bs;
+          gs >= 0 ? bs = Ps : Ys = Ps + 1
         }
       }
-      between(FF, cF, IF, KF) {
-        for (let sF = this.findIndex(cF, -1e9, !0), AF = this.findIndex(IF, 1e9, !1, sF); sF < AF; sF++)
-          if (!1 === KF(this.from[sF] + FF, this.to[sF] + FF, this.value[sF])) return !1
+      between(ss, Ms, qs, Ps) {
+        for (let as = this.findIndex(Ms, -1e9, !0), Ys = this.findIndex(qs, 1e9, !1, as); as < Ys; as++)
+          if (!1 === Ps(this.from[as] + ss, this.to[as] + ss, this.value[as])) return !1
       }
-      map(FF, cF) {
-        let IF = [],
-          KF = [],
-          sF = [],
-          AF = -1,
-          uF = -1;
-        for (let iF = 0; iF < this.value.length; iF++) {
-          let bF, oF, rF = this.value[iF],
-            GF = this.from[iF] + FF,
-            kF = this.to[iF] + FF;
-          if (GF == kF) {
-            let FF = cF.mapPos(GF, rF.startSide, rF.mapMode);
-            if (null == FF) continue;
-            if (bF = oF = FF, rF.startSide != rF.endSide && (oF = cF.mapPos(GF, rF.endSide), oF < bF)) continue
-          } else if (bF = cF.mapPos(GF, rF.startSide), oF = cF.mapPos(kF, rF.endSide), bF > oF || bF == oF && rF.startSide > 0 && rF.endSide <= 0) continue;
-          (oF - bF || rF.endSide - rF.startSide) < 0 || (AF < 0 && (AF = bF), rF.point && (uF = Math.max(uF, oF - bF)), IF.push(rF), KF.push(bF - AF), sF.push(oF - AF))
+      map(ss, Ms) {
+        let qs = [],
+          Ps = [],
+          as = [],
+          Ys = -1,
+          bs = -1;
+        for (let gs = 0; gs < this.value.length; gs++) {
+          let vs, Fs, zs = this.value[gs],
+            Xs = this.from[gs] + ss,
+            ds = this.to[gs] + ss;
+          if (Xs == ds) {
+            let ss = Ms.mapPos(Xs, zs.startSide, zs.mapMode);
+            if (null == ss) continue;
+            if (vs = Fs = ss, zs.startSide != zs.endSide && (Fs = Ms.mapPos(Xs, zs.endSide), Fs < vs)) continue
+          } else if (vs = Ms.mapPos(Xs, zs.startSide), Fs = Ms.mapPos(ds, zs.endSide), vs > Fs || vs == Fs && zs.startSide > 0 && zs.endSide <= 0) continue;
+          (Fs - vs || zs.endSide - zs.startSide) < 0 || (Ys < 0 && (Ys = vs), zs.point && (bs = Math.max(bs, Fs - vs)), qs.push(zs), Ps.push(vs - Ys), as.push(Fs - Ys))
         }
         return {
-          mapped: IF.length ? new Oc(KF, sF, IF, uF) : null,
-          pos: AF
+          mapped: qs.length ? new yM(Ps, as, qs, bs) : null,
+          pos: Ys
         }
       }
     }
-    class Uc {
-      constructor(FF, cF, IF, KF) {
-        this.chunkPos = FF, this.chunk = cF, this.nextLayer = IF, this.uoF = KF
+    class CM {
+      constructor(ss, Ms, qs, Ps) {
+        this.chunkPos = ss, this.chunk = Ms, this.nextLayer = qs, this.RFs = Ps
       }
-      static create(FF, cF, IF, KF) {
-        return new Uc(FF, cF, IF, KF)
+      static create(ss, Ms, qs, Ps) {
+        return new CM(ss, Ms, qs, Ps)
       }
       get length() {
-        let FF = this.chunk.length - 1;
-        return FF < 0 ? 0 : Math.max(this.chunkEnd(FF), this.nextLayer.length)
+        let ss = this.chunk.length - 1;
+        return ss < 0 ? 0 : Math.max(this.chunkEnd(ss), this.nextLayer.length)
       }
       get size() {
-        if (this.dG) return 0;
-        let FF = this.nextLayer.size;
-        for (let cF of this.chunk) FF += cF.value.length;
-        return FF
+        if (this.FX) return 0;
+        let ss = this.nextLayer.size;
+        for (let Ms of this.chunk) ss += Ms.value.length;
+        return ss
       }
-      chunkEnd(FF) {
-        return this.chunkPos[FF] + this.chunk[FF].length
+      chunkEnd(ss) {
+        return this.chunkPos[ss] + this.chunk[ss].length
       }
-      update(FF) {
+      update(ss) {
         let {
-          add: cF = [],
-          sort: IF = !1,
-          filterFrom: KF = 0,
-          filterTo: sF = this.length
-        } = FF, AF = FF.filter;
-        if (0 == cF.length && !AF) return this;
-        if (IF && (cF = cF.slice().sort(Hc)), this.dG) return cF.length ? Uc.of(cF) : this;
-        let uF = new nc(this, null, -1).goto(0),
-          iF = 0,
-          bF = [],
-          oF = new hc;
-        for (; uF.value || iF < cF.length;)
-          if (iF < cF.length && (uF.from - cF[iF].from || uF.startSide - cF[iF].value.startSide) >= 0) {
-            let FF = cF[iF++];
-            oF.addInner(FF.from, FF.to, FF.value) || bF.push(FF)
-          } else 1 == uF.rangeIndex && uF.chunkIndex < this.chunk.length && (iF == cF.length || this.chunkEnd(uF.chunkIndex) < cF[iF].from) && (!AF || KF > this.chunkEnd(uF.chunkIndex) || sF < this.chunkPos[uF.chunkIndex]) && oF.addChunk(this.chunkPos[uF.chunkIndex], this.chunk[uF.chunkIndex]) ? uF.nextChunk() : ((!AF || KF > uF.to || sF < uF.from || AF(uF.from, uF.to, uF.value)) && (oF.addInner(uF.from, uF.to, uF.value) || bF.push(lc.create(uF.from, uF.to, uF.value))), uF.next());
-        return oF.finishInner(this.nextLayer.dG && !bF.length ? Uc.empty : this.nextLayer.update({
-          add: bF,
-          filter: AF,
-          filterFrom: KF,
-          filterTo: sF
+          add: Ms = [],
+          sort: qs = !1,
+          filterFrom: Ps = 0,
+          filterTo: as = this.length
+        } = ss, Ys = ss.filter;
+        if (0 == Ms.length && !Ys) return this;
+        if (qs && (Ms = Ms.slice().sort(RM)), this.FX) return Ms.length ? CM.of(Ms) : this;
+        let bs = new NM(this, null, -1).goto(0),
+          gs = 0,
+          vs = [],
+          Fs = new eM;
+        for (; bs.value || gs < Ms.length;)
+          if (gs < Ms.length && (bs.from - Ms[gs].from || bs.startSide - Ms[gs].value.startSide) >= 0) {
+            let ss = Ms[gs++];
+            Fs.addInner(ss.from, ss.to, ss.value) || vs.push(ss)
+          } else 1 == bs.rangeIndex && bs.chunkIndex < this.chunk.length && (gs == Ms.length || this.chunkEnd(bs.chunkIndex) < Ms[gs].from) && (!Ys || Ps > this.chunkEnd(bs.chunkIndex) || as < this.chunkPos[bs.chunkIndex]) && Fs.addChunk(this.chunkPos[bs.chunkIndex], this.chunk[bs.chunkIndex]) ? bs.nextChunk() : ((!Ys || Ps > bs.to || as < bs.from || Ys(bs.from, bs.to, bs.value)) && (Fs.addInner(bs.from, bs.to, bs.value) || vs.push(fM.create(bs.from, bs.to, bs.value))), bs.next());
+        return Fs.finishInner(this.nextLayer.FX && !vs.length ? CM.empty : this.nextLayer.update({
+          add: vs,
+          filter: Ys,
+          filterFrom: Ps,
+          filterTo: as
         }))
       }
-      map(FF) {
-        if (FF.empty || this.dG) return this;
-        let cF = [],
-          IF = [],
-          KF = -1;
-        for (let AF = 0; AF < this.chunk.length; AF++) {
-          let sF = this.chunkPos[AF],
-            uF = this.chunk[AF],
-            iF = FF.touchesRange(sF, sF + uF.length);
-          if (!1 === iF) KF = Math.max(KF, uF.uoF), cF.push(uF), IF.push(FF.mapPos(sF));
-          else if (!0 === iF) {
+      map(ss) {
+        if (ss.empty || this.FX) return this;
+        let Ms = [],
+          qs = [],
+          Ps = -1;
+        for (let Ys = 0; Ys < this.chunk.length; Ys++) {
+          let as = this.chunkPos[Ys],
+            bs = this.chunk[Ys],
+            gs = ss.touchesRange(as, as + bs.length);
+          if (!1 === gs) Ps = Math.max(Ps, bs.RFs), Ms.push(bs), qs.push(ss.mapPos(as));
+          else if (!0 === gs) {
             let {
-              mapped: AF,
-              pos: iF
-            } = uF.map(sF, FF);
-            AF && (KF = Math.max(KF, AF.uoF), cF.push(AF), IF.push(iF))
+              mapped: Ys,
+              pos: gs
+            } = bs.map(as, ss);
+            Ys && (Ps = Math.max(Ps, Ys.RFs), Ms.push(Ys), qs.push(gs))
           }
         }
-        let sF = this.nextLayer.map(FF);
-        return 0 == cF.length ? sF : new Uc(IF, cF, sF || Uc.empty, KF)
+        let as = this.nextLayer.map(ss);
+        return 0 == Ms.length ? as : new CM(qs, Ms, as || CM.empty, Ps)
       }
-      between(FF, cF, IF) {
-        if (!this.dG) {
-          for (let KF = 0; KF < this.chunk.length; KF++) {
-            let sF = this.chunkPos[KF],
-              AF = this.chunk[KF];
-            if (cF >= sF && FF <= sF + AF.length && !1 === AF.between(sF, FF - sF, cF - sF, IF)) return
+      between(ss, Ms, qs) {
+        if (!this.FX) {
+          for (let Ps = 0; Ps < this.chunk.length; Ps++) {
+            let as = this.chunkPos[Ps],
+              Ys = this.chunk[Ps];
+            if (Ms >= as && ss <= as + Ys.length && !1 === Ys.between(as, ss - as, Ms - as, qs)) return
           }
-          this.nextLayer.between(FF, cF, IF)
+          this.nextLayer.between(ss, Ms, qs)
         }
       }
       iter() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return Zc.from([this]).goto(FF)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return uM.from([this]).goto(ss)
       }
-      get dG() {
+      get FX() {
         return this.nextLayer == this
       }
-      static iter(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return Zc.from(FF).goto(cF)
+      static iter(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return uM.from(ss).goto(Ms)
       }
-      static compare(FF, cF, IF, KF) {
-        let sF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          AF = FF.filter((FF => FF.uoF > 0 || !FF.dG && FF.uoF >= sF)),
-          uF = cF.filter((FF => FF.uoF > 0 || !FF.dG && FF.uoF >= sF)),
-          iF = mc(AF, uF, IF),
-          bF = new Nc(AF, iF, sF),
-          oF = new Nc(uF, iF, sF);
-        IF.iterGaps(((FF, cF, IF) => wc(bF, FF, oF, cF, IF, KF))), IF.empty && 0 == IF.length && wc(bF, 0, oF, 0, 0, KF)
+      static compare(ss, Ms, qs, Ps) {
+        let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          Ys = ss.filter((ss => ss.RFs > 0 || !ss.FX && ss.RFs >= as)),
+          bs = Ms.filter((ss => ss.RFs > 0 || !ss.FX && ss.RFs >= as)),
+          gs = hM(Ys, bs, qs),
+          vs = new wM(Ys, gs, as),
+          Fs = new wM(bs, gs, as);
+        qs.iterGaps(((ss, Ms, qs) => rM(vs, ss, Fs, Ms, qs, Ps))), qs.empty && 0 == qs.length && rM(vs, 0, Fs, 0, 0, Ps)
       }
-      static eq(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          KF = arguments.length > 3 ? arguments[3] : void 0;
-        null == KF && (KF = 999999999);
-        let sF = FF.filter((FF => !FF.dG && cF.indexOf(FF) < 0)),
-          AF = cF.filter((cF => !cF.dG && FF.indexOf(cF) < 0));
-        if (sF.length != AF.length) return !1;
-        if (!sF.length) return !0;
-        let uF = mc(sF, AF),
-          iF = new Nc(sF, uF, 0).goto(IF),
-          bF = new Nc(AF, uF, 0).goto(IF);
+      static eq(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          Ps = arguments.length > 3 ? arguments[3] : void 0;
+        null == Ps && (Ps = 999999999);
+        let as = ss.filter((ss => !ss.FX && Ms.indexOf(ss) < 0)),
+          Ys = Ms.filter((Ms => !Ms.FX && ss.indexOf(Ms) < 0));
+        if (as.length != Ys.length) return !1;
+        if (!as.length) return !0;
+        let bs = hM(as, Ys),
+          gs = new wM(as, bs, 0).goto(qs),
+          vs = new wM(Ys, bs, 0).goto(qs);
         for (;;) {
-          if (iF.to != bF.to || !Ec(iF.active, bF.active) || iF.point && (!bF.point || !yc(iF.point, bF.point))) return !1;
-          if (iF.to > KF) return !0;
-          iF.next(), bF.next()
+          if (gs.to != vs.to || !jM(gs.active, vs.active) || gs.point && (!vs.point || !AM(gs.point, vs.point))) return !1;
+          if (gs.to > Ps) return !0;
+          gs.next(), vs.next()
         }
       }
-      static spans(FF, cF, IF, KF) {
-        let sF = new Nc(FF, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(cF),
-          AF = cF,
-          uF = sF.openStart;
+      static spans(ss, Ms, qs, Ps) {
+        let as = new wM(ss, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(Ms),
+          Ys = Ms,
+          bs = as.openStart;
         for (;;) {
-          let FF = Math.min(sF.to, IF);
-          if (sF.point) {
-            let IF = sF.activeForPoint(sF.to),
-              iF = sF.pointFrom < cF ? IF.length + 1 : sF.point.startSide < 0 ? IF.length : Math.min(IF.length, uF);
-            KF.point(AF, FF, sF.point, IF, iF, sF.pointRank), uF = Math.min(sF.openEnd(FF), IF.length)
-          } else FF > AF && (KF.span(AF, FF, sF.active, uF), uF = sF.openEnd(FF));
-          if (sF.to > IF) return uF + (sF.point && sF.to > IF ? 1 : 0);
-          AF = sF.to, sF.next()
+          let ss = Math.min(as.to, qs);
+          if (as.point) {
+            let qs = as.activeForPoint(as.to),
+              gs = as.pointFrom < Ms ? qs.length + 1 : as.point.startSide < 0 ? qs.length : Math.min(qs.length, bs);
+            Ps.point(Ys, ss, as.point, qs, gs, as.pointRank), bs = Math.min(as.openEnd(ss), qs.length)
+          } else ss > Ys && (Ps.span(Ys, ss, as.active, bs), bs = as.openEnd(ss));
+          if (as.to > qs) return bs + (as.point && as.to > qs ? 1 : 0);
+          Ys = as.to, as.next()
         }
       }
-      static of (FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          IF = new hc;
-        for (let KF of FF instanceof lc ? [FF] : cF ? function(FF) {
-            if (FF.length > 1)
-              for (let cF = FF[0], IF = 1; IF < FF.length; IF++) {
-                let KF = FF[IF];
-                if (Hc(cF, KF) > 0) return FF.slice().sort(Hc);
-                cF = KF
+      static of (ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          qs = new eM;
+        for (let Ps of ss instanceof fM ? [ss] : Ms ? function(ss) {
+            if (ss.length > 1)
+              for (let Ms = ss[0], qs = 1; qs < ss.length; qs++) {
+                let Ps = ss[qs];
+                if (RM(Ms, Ps) > 0) return ss.slice().sort(RM);
+                Ms = Ps
               }
-            return FF
-          }(FF) : FF) IF.add(KF.from, KF.to, KF.value);
-        return IF.finish()
+            return ss
+          }(ss) : ss) qs.add(Ps.from, Ps.to, Ps.value);
+        return qs.finish()
       }
-      static join(FF) {
-        if (!FF.length) return Uc.empty;
-        let cF = FF[FF.length - 1];
-        for (let IF = FF.length - 2; IF >= 0; IF--)
-          for (let KF = FF[IF]; KF != Uc.empty; KF = KF.nextLayer) cF = new Uc(KF.chunkPos, KF.chunk, cF, Math.max(KF.uoF, cF.uoF));
-        return cF
+      static join(ss) {
+        if (!ss.length) return CM.empty;
+        let Ms = ss[ss.length - 1];
+        for (let qs = ss.length - 2; qs >= 0; qs--)
+          for (let Ps = ss[qs]; Ps != CM.empty; Ps = Ps.nextLayer) Ms = new CM(Ps.chunkPos, Ps.chunk, Ms, Math.max(Ps.RFs, Ms.RFs));
+        return Ms
       }
     }
-    Uc.empty = new Uc([], [], null, -1), Uc.empty.nextLayer = Uc.empty;
-    class hc {
-      finishChunk(FF) {
-        this.chunks.push(new Oc(this.from, this.to, this.value, this.uoF)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.uoF), this.uoF = -1, FF && (this.from = [], this.to = [], this.value = [])
+    CM.empty = new CM([], [], null, -1), CM.empty.nextLayer = CM.empty;
+    class eM {
+      finishChunk(ss) {
+        this.chunks.push(new yM(this.from, this.to, this.value, this.RFs)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.RFs), this.RFs = -1, ss && (this.from = [], this.to = [], this.value = [])
       }
       constructor() {
-        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.uoF = -1, this.setMaxPoint = -1, this.nextLayer = null
+        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.RFs = -1, this.setMaxPoint = -1, this.nextLayer = null
       }
-      add(FF, cF, IF) {
-        this.addInner(FF, cF, IF) || (this.nextLayer || (this.nextLayer = new hc)).add(FF, cF, IF)
+      add(ss, Ms, qs) {
+        this.addInner(ss, Ms, qs) || (this.nextLayer || (this.nextLayer = new eM)).add(ss, Ms, qs)
       }
-      addInner(FF, cF, IF) {
-        let KF = FF - this.lastTo || IF.startSide - this.last.endSide;
-        if (KF <= 0 && (FF - this.lastFrom || IF.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(KF < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = FF), this.from.push(FF - this.chunkStart), this.to.push(cF - this.chunkStart), this.last = IF, this.lastFrom = FF, this.lastTo = cF, this.value.push(IF), IF.point && (this.uoF = Math.max(this.uoF, cF - FF)), !0)
+      addInner(ss, Ms, qs) {
+        let Ps = ss - this.lastTo || qs.startSide - this.last.endSide;
+        if (Ps <= 0 && (ss - this.lastFrom || qs.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
+        return !(Ps < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = ss), this.from.push(ss - this.chunkStart), this.to.push(Ms - this.chunkStart), this.last = qs, this.lastFrom = ss, this.lastTo = Ms, this.value.push(qs), qs.point && (this.RFs = Math.max(this.RFs, Ms - ss)), !0)
       }
-      addChunk(FF, cF) {
-        if ((FF - this.lastTo || cF.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, cF.uoF), this.chunks.push(cF), this.chunkPos.push(FF);
-        let IF = cF.value.length - 1;
-        return this.last = cF.value[IF], this.lastFrom = cF.from[IF] + FF, this.lastTo = cF.to[IF] + FF, !0
+      addChunk(ss, Ms) {
+        if ((ss - this.lastTo || Ms.value[0].startSide - this.last.endSide) < 0) return !1;
+        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, Ms.RFs), this.chunks.push(Ms), this.chunkPos.push(ss);
+        let qs = Ms.value.length - 1;
+        return this.last = Ms.value[qs], this.lastFrom = Ms.from[qs] + ss, this.lastTo = Ms.to[qs] + ss, !0
       }
       finish() {
-        return this.finishInner(Uc.empty)
+        return this.finishInner(CM.empty)
       }
-      finishInner(FF) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return FF;
-        let cF = Uc.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(FF) : FF, this.setMaxPoint);
-        return this.from = null, cF
+      finishInner(ss) {
+        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return ss;
+        let Ms = CM.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(ss) : ss, this.setMaxPoint);
+        return this.from = null, Ms
       }
     }
 
-    function mc(FF, cF, IF) {
-      let KF = new Map;
-      for (let AF of FF)
-        for (let FF = 0; FF < AF.chunk.length; FF++) AF.chunk[FF].uoF <= 0 && KF.set(AF.chunk[FF], AF.chunkPos[FF]);
-      let sF = new Set;
-      for (let AF of cF)
-        for (let FF = 0; FF < AF.chunk.length; FF++) {
-          let cF = KF.get(AF.chunk[FF]);
-          null == cF || (IF ? IF.mapPos(cF) : cF) != AF.chunkPos[FF] || (null === IF || void 0 === IF ? void 0 : IF.touchesRange(cF, cF + AF.chunk[FF].length)) || sF.add(AF.chunk[FF])
+    function hM(ss, Ms, qs) {
+      let Ps = new Map;
+      for (let Ys of ss)
+        for (let ss = 0; ss < Ys.chunk.length; ss++) Ys.chunk[ss].RFs <= 0 && Ps.set(Ys.chunk[ss], Ys.chunkPos[ss]);
+      let as = new Set;
+      for (let Ys of Ms)
+        for (let ss = 0; ss < Ys.chunk.length; ss++) {
+          let Ms = Ps.get(Ys.chunk[ss]);
+          null == Ms || (qs ? qs.mapPos(Ms) : Ms) != Ys.chunkPos[ss] || (null === qs || void 0 === qs ? void 0 : qs.touchesRange(Ms, Ms + Ys.chunk[ss].length)) || as.add(Ys.chunk[ss])
         }
-      return sF
+      return as
     }
-    class nc {
-      constructor(FF, cF, IF) {
-        let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = FF, this.skip = cF, this.ioF = IF, this.rank = KF
+    class NM {
+      constructor(ss, Ms, qs) {
+        let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.layer = ss, this.skip = Ms, this.yFs = qs, this.rank = Ps
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
@@ -1923,24 +1923,24 @@ export const modules = {
       get endSide() {
         return this.value ? this.value.endSide : 0
       }
-      goto(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(FF, cF, !1), this
+      goto(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(ss, Ms, !1), this
       }
-      gotoInner(FF, cF, IF) {
+      gotoInner(ss, Ms, qs) {
         for (; this.chunkIndex < this.layer.chunk.length;) {
-          let cF = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(cF) || this.layer.chunkEnd(this.chunkIndex) < FF || cF.uoF < this.ioF)) break;
-          this.chunkIndex++, IF = !1
+          let Ms = this.layer.chunk[this.chunkIndex];
+          if (!(this.skip && this.skip.has(Ms) || this.layer.chunkEnd(this.chunkIndex) < ss || Ms.RFs < this.yFs)) break;
+          this.chunkIndex++, qs = !1
         }
         if (this.chunkIndex < this.layer.chunk.length) {
-          let KF = this.layer.chunk[this.chunkIndex].findIndex(FF - this.layer.chunkPos[this.chunkIndex], cF, !0);
-          (!IF || this.rangeIndex < KF) && this.setRangeIndex(KF)
+          let Ps = this.layer.chunk[this.chunkIndex].findIndex(ss - this.layer.chunkPos[this.chunkIndex], Ms, !0);
+          (!qs || this.rangeIndex < Ps) && this.setRangeIndex(Ps)
         }
         this.next()
       }
-      forward(FF, cF) {
-        (this.to - FF || this.endSide - cF) < 0 && this.gotoInner(FF, cF, !0)
+      forward(ss, Ms) {
+        (this.to - ss || this.endSide - Ms) < 0 && this.gotoInner(ss, Ms, !0)
       }
       next() {
         for (;;) {
@@ -1948,203 +1948,203 @@ export const modules = {
             this.from = this.to = 1e9, this.value = null;
             break
           } {
-            let FF = this.layer.chunkPos[this.chunkIndex],
-              cF = this.layer.chunk[this.chunkIndex],
-              IF = FF + cF.from[this.rangeIndex];
-            if (this.from = IF, this.to = FF + cF.to[this.rangeIndex], this.value = cF.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.ioF < 0 || this.value.point && this.to - this.from >= this.ioF) break
+            let ss = this.layer.chunkPos[this.chunkIndex],
+              Ms = this.layer.chunk[this.chunkIndex],
+              qs = ss + Ms.from[this.rangeIndex];
+            if (this.from = qs, this.to = ss + Ms.to[this.rangeIndex], this.value = Ms.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.yFs < 0 || this.value.point && this.to - this.from >= this.yFs) break
           }
         }
       }
-      setRangeIndex(FF) {
-        if (FF == this.layer.chunk[this.chunkIndex].value.length) {
+      setRangeIndex(ss) {
+        if (ss == this.layer.chunk[this.chunkIndex].value.length) {
           if (this.chunkIndex++, this.skip)
             for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
           this.rangeIndex = 0
-        } else this.rangeIndex = FF
+        } else this.rangeIndex = ss
       }
       nextChunk() {
         this.chunkIndex++, this.rangeIndex = 0, this.next()
       }
-      compare(FF) {
-        return this.from - FF.from || this.startSide - FF.startSide || this.rank - FF.rank || this.to - FF.to || this.endSide - FF.endSide
+      compare(ss) {
+        return this.from - ss.from || this.startSide - ss.startSide || this.rank - ss.rank || this.to - ss.to || this.endSide - ss.endSide
       }
     }
-    class Zc {
-      constructor(FF) {
-        this.heap = FF
+    class uM {
+      constructor(ss) {
+        this.heap = ss
       }
-      static from(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          KF = [];
-        for (let sF = 0; sF < FF.length; sF++)
-          for (let AF = FF[sF]; !AF.dG; AF = AF.nextLayer) AF.uoF >= IF && KF.push(new nc(AF, cF, IF, sF));
-        return 1 == KF.length ? KF[0] : new Zc(KF)
+      static from(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          Ps = [];
+        for (let as = 0; as < ss.length; as++)
+          for (let Ys = ss[as]; !Ys.FX; Ys = Ys.nextLayer) Ys.RFs >= qs && Ps.push(new NM(Ys, Ms, qs, as));
+        return 1 == Ps.length ? Ps[0] : new uM(Ps)
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
       }
-      goto(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let IF of this.heap) IF.goto(FF, cF);
-        for (let IF = this.heap.length >> 1; IF >= 0; IF--) jc(this.heap, IF);
+      goto(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        for (let qs of this.heap) qs.goto(ss, Ms);
+        for (let qs = this.heap.length >> 1; qs >= 0; qs--) VM(this.heap, qs);
         return this.next(), this
       }
-      forward(FF, cF) {
-        for (let IF of this.heap) IF.forward(FF, cF);
-        for (let IF = this.heap.length >> 1; IF >= 0; IF--) jc(this.heap, IF);
-        (this.to - FF || this.value.endSide - cF) < 0 && this.next()
+      forward(ss, Ms) {
+        for (let qs of this.heap) qs.forward(ss, Ms);
+        for (let qs = this.heap.length >> 1; qs >= 0; qs--) VM(this.heap, qs);
+        (this.to - ss || this.value.endSide - Ms) < 0 && this.next()
       }
       next() {
         if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
         else {
-          let FF = this.heap[0];
-          this.from = FF.from, this.to = FF.to, this.value = FF.value, this.rank = FF.rank, FF.value && FF.next(), jc(this.heap, 0)
+          let ss = this.heap[0];
+          this.from = ss.from, this.to = ss.to, this.value = ss.value, this.rank = ss.rank, ss.value && ss.next(), VM(this.heap, 0)
         }
       }
     }
 
-    function jc(FF, cF) {
-      for (let IF = FF[cF];;) {
-        let KF = 1 + (cF << 1);
-        if (KF >= FF.length) break;
-        let sF = FF[KF];
-        if (KF + 1 < FF.length && sF.compare(FF[KF + 1]) >= 0 && (sF = FF[KF + 1], KF++), IF.compare(sF) < 0) break;
-        FF[KF] = IF, FF[cF] = sF, cF = KF
+    function VM(ss, Ms) {
+      for (let qs = ss[Ms];;) {
+        let Ps = 1 + (Ms << 1);
+        if (Ps >= ss.length) break;
+        let as = ss[Ps];
+        if (Ps + 1 < ss.length && as.compare(ss[Ps + 1]) >= 0 && (as = ss[Ps + 1], Ps++), qs.compare(as) < 0) break;
+        ss[Ps] = qs, ss[Ms] = as, Ms = Ps
       }
     }
-    class Nc {
-      constructor(FF, cF, IF) {
-        this.ioF = IF, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = Zc.from(FF, cF, IF)
+    class wM {
+      constructor(ss, Ms, qs) {
+        this.yFs = qs, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = uM.from(ss, Ms, qs)
       }
-      goto(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(FF, cF), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = FF, this.endSide = cF, this.openStart = -1, this.next(), this
+      goto(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.cursor.goto(ss, Ms), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = ss, this.endSide = Ms, this.openStart = -1, this.next(), this
       }
-      forward(FF, cF) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - FF || this.active[this.minActive].endSide - cF) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(FF, cF)
+      forward(ss, Ms) {
+        for (; this.minActive > -1 && (this.activeTo[this.minActive] - ss || this.active[this.minActive].endSide - Ms) < 0;) this.removeActive(this.minActive);
+        this.cursor.forward(ss, Ms)
       }
-      removeActive(FF) {
-        gc(this.active, FF), gc(this.activeTo, FF), gc(this.activeRank, FF), this.minActive = vc(this.active, this.activeTo)
+      removeActive(ss) {
+        mM(this.active, ss), mM(this.activeTo, ss), mM(this.activeRank, ss), this.minActive = Mq(this.active, this.activeTo)
       }
-      addActive(FF) {
-        let cF = 0,
+      addActive(ss) {
+        let Ms = 0,
           {
-            value: IF,
-            to: KF,
-            rank: sF
+            value: qs,
+            to: Ps,
+            rank: as
           } = this.cursor;
-        for (; cF < this.activeRank.length && (sF - this.activeRank[cF] || KF - this.activeTo[cF]) > 0;) cF++;
-        Wc(this.active, cF, IF), Wc(this.activeTo, cF, KF), Wc(this.activeRank, cF, sF), FF && Wc(FF, cF, this.cursor.from), this.minActive = vc(this.active, this.activeTo)
+        for (; Ms < this.activeRank.length && (as - this.activeRank[Ms] || Ps - this.activeTo[Ms]) > 0;) Ms++;
+        sq(this.active, Ms, qs), sq(this.activeTo, Ms, Ps), sq(this.activeRank, Ms, as), ss && sq(ss, Ms, this.cursor.from), this.minActive = Mq(this.active, this.activeTo)
       }
       next() {
-        let FF = this.to,
-          cF = this.point;
+        let ss = this.to,
+          Ms = this.point;
         this.point = null;
-        let IF = this.openStart < 0 ? [] : null;
+        let qs = this.openStart < 0 ? [] : null;
         for (;;) {
-          let KF = this.minActive;
-          if (KF > -1 && (this.activeTo[KF] - this.cursor.from || this.active[KF].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[KF] > FF) {
-              this.to = this.activeTo[KF], this.endSide = this.active[KF].endSide;
+          let Ps = this.minActive;
+          if (Ps > -1 && (this.activeTo[Ps] - this.cursor.from || this.active[Ps].endSide - this.cursor.startSide) < 0) {
+            if (this.activeTo[Ps] > ss) {
+              this.to = this.activeTo[Ps], this.endSide = this.active[Ps].endSide;
               break
             }
-            this.removeActive(KF), IF && gc(IF, KF)
+            this.removeActive(Ps), qs && mM(qs, Ps)
           } else {
             if (!this.cursor.value) {
               this.to = this.endSide = 1e9;
               break
             }
-            if (this.cursor.from > FF) {
+            if (this.cursor.from > ss) {
               this.to = this.cursor.from, this.endSide = this.cursor.startSide;
               break
             } {
-              let FF = this.cursor.value;
-              if (FF.point) {
-                if (!(cF && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = FF, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = FF.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
+              let ss = this.cursor.value;
+              if (ss.point) {
+                if (!(Ms && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
+                  this.point = ss, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = ss.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
                   break
                 }
                 this.cursor.next()
-              } else this.addActive(IF), this.cursor.next()
+              } else this.addActive(qs), this.cursor.next()
             }
           }
         }
-        if (IF) {
+        if (qs) {
           this.openStart = 0;
-          for (let cF = IF.length - 1; cF >= 0 && IF[cF] < FF; cF--) this.openStart++
+          for (let Ms = qs.length - 1; Ms >= 0 && qs[Ms] < ss; Ms--) this.openStart++
         }
       }
-      activeForPoint(FF) {
+      activeForPoint(ss) {
         if (!this.active.length) return this.active;
-        let cF = [];
-        for (let IF = this.active.length - 1; IF >= 0 && !(this.activeRank[IF] < this.pointRank); IF--)(this.activeTo[IF] > FF || this.activeTo[IF] == FF && this.active[IF].endSide >= this.point.endSide) && cF.push(this.active[IF]);
-        return cF.reverse()
+        let Ms = [];
+        for (let qs = this.active.length - 1; qs >= 0 && !(this.activeRank[qs] < this.pointRank); qs--)(this.activeTo[qs] > ss || this.activeTo[qs] == ss && this.active[qs].endSide >= this.point.endSide) && Ms.push(this.active[qs]);
+        return Ms.reverse()
       }
-      openEnd(FF) {
-        let cF = 0;
-        for (let IF = this.activeTo.length - 1; IF >= 0 && this.activeTo[IF] > FF; IF--) cF++;
-        return cF
-      }
-    }
-
-    function wc(FF, cF, IF, KF, sF, AF) {
-      FF.goto(cF), IF.goto(KF);
-      let uF = KF + sF,
-        iF = KF,
-        bF = KF - cF,
-        oF = !!AF.boundChange;
-      for (let rF = !1;;) {
-        let cF = FF.to + bF - IF.to,
-          KF = cF || FF.endSide - IF.endSide,
-          sF = KF < 0 ? FF.to + bF : IF.to,
-          GF = Math.min(sF, uF);
-        if (FF.point || IF.point ? (FF.point && IF.point && yc(FF.point, IF.point) && Ec(FF.activeForPoint(FF.to), IF.activeForPoint(IF.to)) || AF.comparePoint(iF, GF, FF.point, IF.point), rF = !1) : (rF && AF.boundChange(iF), GF > iF && !Ec(FF.active, IF.active) && AF.compareRange(iF, GF, FF.active, IF.active), oF && GF < uF && (cF || FF.openEnd(sF) != IF.openEnd(sF)) && (rF = !0)), sF > uF) break;
-        iF = sF, KF <= 0 && FF.next(), KF >= 0 && IF.next()
+      openEnd(ss) {
+        let Ms = 0;
+        for (let qs = this.activeTo.length - 1; qs >= 0 && this.activeTo[qs] > ss; qs--) Ms++;
+        return Ms
       }
     }
 
-    function Ec(FF, cF) {
-      if (FF.length != cF.length) return !1;
-      for (let IF = 0; IF < FF.length; IF++)
-        if (FF[IF] != cF[IF] && !yc(FF[IF], cF[IF])) return !1;
+    function rM(ss, Ms, qs, Ps, as, Ys) {
+      ss.goto(Ms), qs.goto(Ps);
+      let bs = Ps + as,
+        gs = Ps,
+        vs = Ps - Ms,
+        Fs = !!Ys.boundChange;
+      for (let zs = !1;;) {
+        let Ms = ss.to + vs - qs.to,
+          Ps = Ms || ss.endSide - qs.endSide,
+          as = Ps < 0 ? ss.to + vs : qs.to,
+          Xs = Math.min(as, bs);
+        if (ss.point || qs.point ? (ss.point && qs.point && AM(ss.point, qs.point) && jM(ss.activeForPoint(ss.to), qs.activeForPoint(qs.to)) || Ys.comparePoint(gs, Xs, ss.point, qs.point), zs = !1) : (zs && Ys.boundChange(gs), Xs > gs && !jM(ss.active, qs.active) && Ys.compareRange(gs, Xs, ss.active, qs.active), Fs && Xs < bs && (Ms || ss.openEnd(as) != qs.openEnd(as)) && (zs = !0)), as > bs) break;
+        gs = as, Ps <= 0 && ss.next(), Ps >= 0 && qs.next()
+      }
+    }
+
+    function jM(ss, Ms) {
+      if (ss.length != Ms.length) return !1;
+      for (let qs = 0; qs < ss.length; qs++)
+        if (ss[qs] != Ms[qs] && !AM(ss[qs], Ms[qs])) return !1;
       return !0
     }
 
-    function gc(FF, cF) {
-      for (let IF = cF, KF = FF.length - 1; IF < KF; IF++) FF[IF] = FF[IF + 1];
-      FF.pop()
+    function mM(ss, Ms) {
+      for (let qs = Ms, Ps = ss.length - 1; qs < Ps; qs++) ss[qs] = ss[qs + 1];
+      ss.pop()
     }
 
-    function Wc(FF, cF, IF) {
-      for (let KF = FF.length - 1; KF >= cF; KF--) FF[KF + 1] = FF[KF];
-      FF[cF] = IF
+    function sq(ss, Ms, qs) {
+      for (let Ps = ss.length - 1; Ps >= Ms; Ps--) ss[Ps + 1] = ss[Ps];
+      ss[Ms] = qs
     }
 
-    function vc(FF, cF) {
-      let IF = -1,
-        KF = 1e9;
-      for (let sF = 0; sF < cF.length; sF++)(cF[sF] - KF || FF[sF].endSide - FF[IF].endSide) < 0 && (IF = sF, KF = cF[sF]);
-      return IF
+    function Mq(ss, Ms) {
+      let qs = -1,
+        Ps = 1e9;
+      for (let as = 0; as < Ms.length; as++)(Ms[as] - Ps || ss[as].endSide - ss[qs].endSide) < 0 && (qs = as, Ps = Ms[as]);
+      return qs
     }
 
-    function FI(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : FF.length,
-        KF = 0;
-      for (let sF = 0; sF < IF && sF < FF.length;) 9 == FF.charCodeAt(sF) ? (KF += cF - KF % cF, sF++) : (KF++, sF = eF(FF, sF));
-      return KF
+    function qq(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ss.length,
+        Ps = 0;
+      for (let as = 0; as < qs && as < ss.length;) 9 == ss.charCodeAt(as) ? (Ps += Ms - Ps % Ms, as++) : (Ps++, as = cs(ss, as));
+      return Ps
     }
 
-    function cI(FF, cF, IF, KF) {
-      for (let sF = 0, AF = 0;;) {
-        if (AF >= cF) return sF;
-        if (sF == FF.length) break;
-        AF += 9 == FF.charCodeAt(sF) ? IF - AF % IF : 1, sF = eF(FF, sF)
+    function Pq(ss, Ms, qs, Ps) {
+      for (let as = 0, Ys = 0;;) {
+        if (Ys >= Ms) return as;
+        if (as == ss.length) break;
+        Ys += 9 == ss.charCodeAt(as) ? qs - Ys % qs : 1, as = cs(ss, as)
       }
-      return !0 === KF ? -1 : FF.length
+      return !0 === Ps ? -1 : ss.length
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

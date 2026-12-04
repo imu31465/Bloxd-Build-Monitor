@@ -1,44 +1,44 @@
-/*! For license information please see tjvbl.139.ee671a85.chunk.js.LICENSE.txt */
+/*! For license information please see 03psyh.139.328045a0.chunk.js.LICENSE.txt */
 export const id = 139;
 export const ids = [139];
 export const modules = {
-  8244: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      Graph: () => OF,
-      debug: () => xI,
-      default: () => qI,
-      graphlib: () => AF,
-      layout: () => QI,
-      util: () => aI,
-      version: () => Ac
+  8131: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      Graph: () => Rs,
+      debug: () => nq,
+      default: () => kq,
+      graphlib: () => Ys,
+      layout: () => Oq,
+      util: () => Iq,
+      version: () => gM
     });
-    var KF = Object.defineProperty,
-      sF = (FF, cF, IF) => ((FF, cF, IF) => cF in FF ? KF(FF, cF, {
+    var Ps = Object.defineProperty,
+      as = (ss, Ms, qs) => ((ss, Ms, qs) => Ms in ss ? Ps(ss, Ms, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: IF
-      }) : FF[cF] = IF)(FF, "symbol" != typeof cF ? cF + "" : cF, IF),
-      AF = {};
-    ((FF, cF) => {
-      for (var IF in cF) KF(FF, IF, {
-        get: cF[IF],
+        value: qs
+      }) : ss[Ms] = qs)(ss, "symbol" != typeof Ms ? Ms + "" : Ms, qs),
+      Ys = {};
+    ((ss, Ms) => {
+      for (var qs in Ms) Ps(ss, qs, {
+        get: Ms[qs],
         enumerable: !0
       })
-    })(AF, {
-      Graph: () => OF,
-      alg: () => JF
+    })(Ys, {
+      Graph: () => Rs,
+      alg: () => Ds
     });
-    var uF = Object.defineProperty,
-      iF = (FF, cF) => {
-        for (var IF in cF) uF(FF, IF, {
-          get: cF[IF],
+    var bs = Object.defineProperty,
+      gs = (ss, Ms) => {
+        for (var qs in Ms) bs(ss, qs, {
+          get: Ms[qs],
           enumerable: !0
         })
       },
-      bF = class {
-        constructor(FF) {
-          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, FF && (this._isDirected = !("directed" in FF) || FF.directed, this._isMultigraph = "multigraph" in FF && FF.multigraph, this._isCompound = "compound" in FF && FF.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
+      vs = class {
+        constructor(ss) {
+          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, ss && (this._isDirected = !("directed" in ss) || ss.directed, this._isMultigraph = "multigraph" in ss && ss.multigraph, this._isCompound = "compound" in ss && ss.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
         }
         isDirected() {
           return this._isDirected
@@ -49,14 +49,14 @@ export const modules = {
         isCompound() {
           return this._isCompound
         }
-        setGraph(FF) {
-          return this._label = FF, this
+        setGraph(ss) {
+          return this._label = ss, this
         }
         graph() {
           return this._label
         }
-        setDefaultNodeLabel(FF) {
-          return this._defaultNodeLabelFn = "function" != typeof FF ? () => FF : FF, this
+        setDefaultNodeLabel(ss) {
+          return this._defaultNodeLabelFn = "function" != typeof ss ? () => ss : ss, this
         }
         nodeCount() {
           return this._nodeCount
@@ -65,105 +65,105 @@ export const modules = {
           return Object.keys(this._nodes)
         }
         sources() {
-          return this.nodes().filter((FF => 0 === Object.keys(this._in[FF]).length))
+          return this.nodes().filter((ss => 0 === Object.keys(this._in[ss]).length))
         }
         sinks() {
-          return this.nodes().filter((FF => 0 === Object.keys(this._out[FF]).length))
+          return this.nodes().filter((ss => 0 === Object.keys(this._out[ss]).length))
         }
-        setNodes(FF, cF) {
-          return FF.forEach((FF => {
-            void 0 !== cF ? this.setNode(FF, cF) : this.setNode(FF)
+        setNodes(ss, Ms) {
+          return ss.forEach((ss => {
+            void 0 !== Ms ? this.setNode(ss, Ms) : this.setNode(ss)
           })), this
         }
-        setNode(FF, cF) {
-          return FF in this._nodes ? (arguments.length > 1 && (this._nodes[FF] = cF), this) : (this._nodes[FF] = arguments.length > 1 ? cF : this._defaultNodeLabelFn(FF), this._isCompound && (this._parent[FF] = "\0", this._children[FF] = {}, this._children["\0"][FF] = !0), this._in[FF] = {}, this._preds[FF] = {}, this._out[FF] = {}, this._sucs[FF] = {}, ++this._nodeCount, this)
+        setNode(ss, Ms) {
+          return ss in this._nodes ? (arguments.length > 1 && (this._nodes[ss] = Ms), this) : (this._nodes[ss] = arguments.length > 1 ? Ms : this._defaultNodeLabelFn(ss), this._isCompound && (this._parent[ss] = "\0", this._children[ss] = {}, this._children["\0"][ss] = !0), this._in[ss] = {}, this._preds[ss] = {}, this._out[ss] = {}, this._sucs[ss] = {}, ++this._nodeCount, this)
         }
-        node(FF) {
-          return this._nodes[FF]
+        node(ss) {
+          return this._nodes[ss]
         }
-        hasNode(FF) {
-          return FF in this._nodes
+        hasNode(ss) {
+          return ss in this._nodes
         }
-        removeNode(FF) {
-          if (FF in this._nodes) {
-            let cF = FF => this.removeEdge(this._edgeObjs[FF]);
-            delete this._nodes[FF], this._isCompound && (this._removeFromParentsChildList(FF), delete this._parent[FF], this.children(FF).forEach((FF => {
-              this.setParent(FF)
-            })), delete this._children[FF]), Object.keys(this._in[FF]).forEach(cF), delete this._in[FF], delete this._preds[FF], Object.keys(this._out[FF]).forEach(cF), delete this._out[FF], delete this._sucs[FF], --this._nodeCount
+        removeNode(ss) {
+          if (ss in this._nodes) {
+            let Ms = ss => this.removeEdge(this._edgeObjs[ss]);
+            delete this._nodes[ss], this._isCompound && (this._removeFromParentsChildList(ss), delete this._parent[ss], this.children(ss).forEach((ss => {
+              this.setParent(ss)
+            })), delete this._children[ss]), Object.keys(this._in[ss]).forEach(Ms), delete this._in[ss], delete this._preds[ss], Object.keys(this._out[ss]).forEach(Ms), delete this._out[ss], delete this._sucs[ss], --this._nodeCount
           }
           return this
         }
-        setParent(FF, cF) {
+        setParent(ss, Ms) {
           if (!this._isCompound) throw new Error("Cannot set parent in a non-compound graph");
-          if (void 0 === cF) cF = "\0";
+          if (void 0 === Ms) Ms = "\0";
           else {
-            for (let IF = cF += ""; void 0 !== IF; IF = this.parent(IF))
-              if (IF === FF) throw new Error("Setting " + cF + " as parent of " + FF + " would create a cycle");
-            this.setNode(cF)
+            for (let qs = Ms += ""; void 0 !== qs; qs = this.parent(qs))
+              if (qs === ss) throw new Error("Setting " + Ms + " as parent of " + ss + " would create a cycle");
+            this.setNode(Ms)
           }
-          return this.setNode(FF), this._removeFromParentsChildList(FF), this._parent[FF] = cF, this._children[cF][FF] = !0, this
+          return this.setNode(ss), this._removeFromParentsChildList(ss), this._parent[ss] = Ms, this._children[Ms][ss] = !0, this
         }
-        parent(FF) {
+        parent(ss) {
           if (this._isCompound) {
-            let cF = this._parent[FF];
-            if ("\0" !== cF) return cF
+            let Ms = this._parent[ss];
+            if ("\0" !== Ms) return Ms
           }
         }
         children() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
           if (this._isCompound) {
-            let cF = this._children[FF];
-            if (cF) return Object.keys(cF)
+            let Ms = this._children[ss];
+            if (Ms) return Object.keys(Ms)
           } else {
-            if ("\0" === FF) return this.nodes();
-            if (this.hasNode(FF)) return []
+            if ("\0" === ss) return this.nodes();
+            if (this.hasNode(ss)) return []
           }
           return []
         }
-        predecessors(FF) {
-          let cF = this._preds[FF];
-          if (cF) return Object.keys(cF)
+        predecessors(ss) {
+          let Ms = this._preds[ss];
+          if (Ms) return Object.keys(Ms)
         }
-        successors(FF) {
-          let cF = this._sucs[FF];
-          if (cF) return Object.keys(cF)
+        successors(ss) {
+          let Ms = this._sucs[ss];
+          if (Ms) return Object.keys(Ms)
         }
-        neighbors(FF) {
-          let cF = this.predecessors(FF);
-          if (cF) {
-            let IF = new Set(cF),
-              KF = this.successors(FF);
-            if (KF)
-              for (let FF of KF) IF.add(FF);
-            return Array.from(IF.values())
+        neighbors(ss) {
+          let Ms = this.predecessors(ss);
+          if (Ms) {
+            let qs = new Set(Ms),
+              Ps = this.successors(ss);
+            if (Ps)
+              for (let ss of Ps) qs.add(ss);
+            return Array.from(qs.values())
           }
         }
-        isLeaf(FF) {
-          var cF;
-          let IF;
-          return IF = this.isDirected() ? this.successors(FF) : this.neighbors(FF), 0 === (null != (cF = null == IF ? void 0 : IF.length) ? cF : 0)
+        isLeaf(ss) {
+          var Ms;
+          let qs;
+          return qs = this.isDirected() ? this.successors(ss) : this.neighbors(ss), 0 === (null != (Ms = null == qs ? void 0 : qs.length) ? Ms : 0)
         }
-        filterNodes(FF) {
-          let cF = new this.constructor({
+        filterNodes(ss) {
+          let Ms = new this.constructor({
             directed: this._isDirected,
             multigraph: this._isMultigraph,
             compound: this._isCompound
           });
-          cF.setGraph(this.graph()), Object.entries(this._nodes).forEach((IF => {
-            let [KF, sF] = IF;
-            FF(KF) && cF.setNode(KF, sF)
-          })), Object.values(this._edgeObjs).forEach((FF => {
-            cF.hasNode(FF.v) && cF.hasNode(FF.w) && cF.setEdge(FF, this.edge(FF))
+          Ms.setGraph(this.graph()), Object.entries(this._nodes).forEach((qs => {
+            let [Ps, as] = qs;
+            ss(Ps) && Ms.setNode(Ps, as)
+          })), Object.values(this._edgeObjs).forEach((ss => {
+            Ms.hasNode(ss.v) && Ms.hasNode(ss.w) && Ms.setEdge(ss, this.edge(ss))
           }));
-          let IF = {},
-            KF = FF => {
-              let sF = this.parent(FF);
-              return !sF || cF.hasNode(sF) ? (IF[FF] = sF, sF) : sF in IF ? IF[sF] : KF(sF)
+          let qs = {},
+            Ps = ss => {
+              let as = this.parent(ss);
+              return !as || Ms.hasNode(as) ? (qs[ss] = as, as) : as in qs ? qs[as] : Ps(as)
             };
-          return this._isCompound && cF.nodes().forEach((FF => cF.setParent(FF, KF(FF)))), cF
+          return this._isCompound && Ms.nodes().forEach((ss => Ms.setParent(ss, Ps(ss)))), Ms
         }
-        setDefaultEdgeLabel(FF) {
-          return this._defaultEdgeLabelFn = "function" != typeof FF ? () => FF : FF, this
+        setDefaultEdgeLabel(ss) {
+          return this._defaultEdgeLabelFn = "function" != typeof ss ? () => ss : ss, this
         }
         edgeCount() {
           return this._edgeCount
@@ -171,226 +171,226 @@ export const modules = {
         edges() {
           return Object.values(this._edgeObjs)
         }
-        setPath(FF, cF) {
-          return FF.reduce(((FF, IF) => (void 0 !== cF ? this.setEdge(FF, IF, cF) : this.setEdge(FF, IF), IF))), this
+        setPath(ss, Ms) {
+          return ss.reduce(((ss, qs) => (void 0 !== Ms ? this.setEdge(ss, qs, Ms) : this.setEdge(ss, qs), qs))), this
         }
-        setEdge(FF, cF, IF, KF) {
-          let sF, AF, uF, iF, bF = !1;
-          "object" == typeof FF && null !== FF && "v" in FF ? (sF = FF.v, AF = FF.w, uF = FF.name, 2 === arguments.length && (iF = cF, bF = !0)) : (sF = FF, AF = cF, uF = KF, arguments.length > 2 && (iF = IF, bF = !0)), sF = "" + sF, AF = "" + AF, void 0 !== uF && (uF = "" + uF);
-          let rF = GF(this._isDirected, sF, AF, uF);
-          if (rF in this._edgeLabels) return bF && (this._edgeLabels[rF] = iF), this;
-          if (void 0 !== uF && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
-          this.setNode(sF), this.setNode(AF), this._edgeLabels[rF] = bF ? iF : this._defaultEdgeLabelFn(sF, AF, uF);
-          let kF = function(FF, cF, IF, KF) {
-            let sF = "" + cF,
-              AF = "" + IF;
-            if (!FF && sF > AF) {
-              let FF = sF;
-              sF = AF, AF = FF
+        setEdge(ss, Ms, qs, Ps) {
+          let as, Ys, bs, gs, vs = !1;
+          "object" == typeof ss && null !== ss && "v" in ss ? (as = ss.v, Ys = ss.w, bs = ss.name, 2 === arguments.length && (gs = Ms, vs = !0)) : (as = ss, Ys = Ms, bs = Ps, arguments.length > 2 && (gs = qs, vs = !0)), as = "" + as, Ys = "" + Ys, void 0 !== bs && (bs = "" + bs);
+          let zs = Xs(this._isDirected, as, Ys, bs);
+          if (zs in this._edgeLabels) return vs && (this._edgeLabels[zs] = gs), this;
+          if (void 0 !== bs && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
+          this.setNode(as), this.setNode(Ys), this._edgeLabels[zs] = vs ? gs : this._defaultEdgeLabelFn(as, Ys, bs);
+          let ds = function(ss, Ms, qs, Ps) {
+            let as = "" + Ms,
+              Ys = "" + qs;
+            if (!ss && as > Ys) {
+              let ss = as;
+              as = Ys, Ys = ss
             }
-            let uF = {
-              v: sF,
-              w: AF
+            let bs = {
+              v: as,
+              w: Ys
             };
-            return KF && (uF.name = KF), uF
-          }(this._isDirected, sF, AF, uF);
-          return sF = kF.v, AF = kF.w, Object.freeze(kF), this._edgeObjs[rF] = kF, oF(this._preds[AF], sF), oF(this._sucs[sF], AF), this._in[AF][rF] = kF, this._out[sF][rF] = kF, this._edgeCount++, this
+            return Ps && (bs.name = Ps), bs
+          }(this._isDirected, as, Ys, bs);
+          return as = ds.v, Ys = ds.w, Object.freeze(ds), this._edgeObjs[zs] = ds, Fs(this._preds[Ys], as), Fs(this._sucs[as], Ys), this._in[Ys][zs] = ds, this._out[as][zs] = ds, this._edgeCount++, this
         }
-        edge(FF, cF, IF) {
-          let KF = 1 === arguments.length ? kF(this._isDirected, FF) : GF(this._isDirected, FF, cF, IF);
-          return this._edgeLabels[KF]
+        edge(ss, Ms, qs) {
+          let Ps = 1 === arguments.length ? ds(this._isDirected, ss) : Xs(this._isDirected, ss, Ms, qs);
+          return this._edgeLabels[Ps]
         }
-        edgeAsObj(FF, cF, IF) {
-          let KF = 1 === arguments.length ? this.edge(FF) : this.edge(FF, cF, IF);
-          return "object" != typeof KF || null === KF ? {
-            label: KF
-          } : KF
+        edgeAsObj(ss, Ms, qs) {
+          let Ps = 1 === arguments.length ? this.edge(ss) : this.edge(ss, Ms, qs);
+          return "object" != typeof Ps || null === Ps ? {
+            label: Ps
+          } : Ps
         }
-        hasEdge(FF, cF, IF) {
-          return (1 === arguments.length ? kF(this._isDirected, FF) : GF(this._isDirected, FF, cF, IF)) in this._edgeLabels
+        hasEdge(ss, Ms, qs) {
+          return (1 === arguments.length ? ds(this._isDirected, ss) : Xs(this._isDirected, ss, Ms, qs)) in this._edgeLabels
         }
-        removeEdge(FF, cF, IF) {
-          let KF = 1 === arguments.length ? kF(this._isDirected, FF) : GF(this._isDirected, FF, cF, IF),
-            sF = this._edgeObjs[KF];
-          if (sF) {
-            let FF = sF.v,
-              cF = sF.w;
-            delete this._edgeLabels[KF], delete this._edgeObjs[KF], rF(this._preds[cF], FF), rF(this._sucs[FF], cF), delete this._in[cF][KF], delete this._out[FF][KF], this._edgeCount--
+        removeEdge(ss, Ms, qs) {
+          let Ps = 1 === arguments.length ? ds(this._isDirected, ss) : Xs(this._isDirected, ss, Ms, qs),
+            as = this._edgeObjs[Ps];
+          if (as) {
+            let ss = as.v,
+              Ms = as.w;
+            delete this._edgeLabels[Ps], delete this._edgeObjs[Ps], zs(this._preds[Ms], ss), zs(this._sucs[ss], Ms), delete this._in[Ms][Ps], delete this._out[ss][Ps], this._edgeCount--
           }
           return this
         }
-        inEdges(FF, cF) {
-          return this.isDirected() ? this.filterEdges(this._in[FF], FF, cF) : this.nodeEdges(FF, cF)
+        inEdges(ss, Ms) {
+          return this.isDirected() ? this.filterEdges(this._in[ss], ss, Ms) : this.nodeEdges(ss, Ms)
         }
-        outEdges(FF, cF) {
-          return this.isDirected() ? this.filterEdges(this._out[FF], FF, cF) : this.nodeEdges(FF, cF)
+        outEdges(ss, Ms) {
+          return this.isDirected() ? this.filterEdges(this._out[ss], ss, Ms) : this.nodeEdges(ss, Ms)
         }
-        nodeEdges(FF, cF) {
-          if (FF in this._nodes) return this.filterEdges({
-            ...this._in[FF],
-            ...this._out[FF]
-          }, FF, cF)
+        nodeEdges(ss, Ms) {
+          if (ss in this._nodes) return this.filterEdges({
+            ...this._in[ss],
+            ...this._out[ss]
+          }, ss, Ms)
         }
-        _removeFromParentsChildList(FF) {
-          delete this._children[this._parent[FF]][FF]
+        _removeFromParentsChildList(ss) {
+          delete this._children[this._parent[ss]][ss]
         }
-        filterEdges(FF, cF, IF) {
-          if (!FF) return;
-          let KF = Object.values(FF);
-          return IF ? KF.filter((FF => FF.v === cF && FF.w === IF || FF.v === IF && FF.w === cF)) : KF
+        filterEdges(ss, Ms, qs) {
+          if (!ss) return;
+          let Ps = Object.values(ss);
+          return qs ? Ps.filter((ss => ss.v === Ms && ss.w === qs || ss.v === qs && ss.w === Ms)) : Ps
         }
       };
 
-    function oF(FF, cF) {
-      FF[cF] ? FF[cF]++ : FF[cF] = 1
+    function Fs(ss, Ms) {
+      ss[Ms] ? ss[Ms]++ : ss[Ms] = 1
     }
 
-    function rF(FF, cF) {
-      void 0 !== FF[cF] && !--FF[cF] && delete FF[cF]
+    function zs(ss, Ms) {
+      void 0 !== ss[Ms] && !--ss[Ms] && delete ss[Ms]
     }
 
-    function GF(FF, cF, IF, KF) {
-      let sF = "" + cF,
-        AF = "" + IF;
-      if (!FF && sF > AF) {
-        let FF = sF;
-        sF = AF, AF = FF
+    function Xs(ss, Ms, qs, Ps) {
+      let as = "" + Ms,
+        Ys = "" + qs;
+      if (!ss && as > Ys) {
+        let ss = as;
+        as = Ys, Ys = ss
       }
-      return sF + "\x01" + AF + "\x01" + (void 0 === KF ? "\0" : KF)
+      return as + "\x01" + Ys + "\x01" + (void 0 === Ps ? "\0" : Ps)
     }
 
-    function kF(FF, cF) {
-      return GF(FF, cF.v, cF.w, cF.name)
+    function ds(ss, Ms) {
+      return Xs(ss, Ms.v, Ms.w, Ms.name)
     }
 
-    function QF(FF) {
-      let cF = {
+    function os(ss) {
+      let Ms = {
           options: {
-            directed: FF.isDirected(),
-            multigraph: FF.isMultigraph(),
-            compound: FF.isCompound()
+            directed: ss.isDirected(),
+            multigraph: ss.isMultigraph(),
+            compound: ss.isCompound()
           },
-          nodes: YF(FF),
-          edges: zF(FF)
+          nodes: Bs(ss),
+          edges: Os(ss)
         },
-        IF = FF.graph();
-      return void 0 !== IF && (cF.value = structuredClone(IF)), cF
+        qs = ss.graph();
+      return void 0 !== qs && (Ms.value = structuredClone(qs)), Ms
     }
 
-    function YF(FF) {
-      return FF.nodes().map((cF => {
-        let IF = FF.node(cF),
-          KF = FF.parent(cF),
-          sF = {
-            v: cF
+    function Bs(ss) {
+      return ss.nodes().map((Ms => {
+        let qs = ss.node(Ms),
+          Ps = ss.parent(Ms),
+          as = {
+            v: Ms
           };
-        return void 0 !== IF && (sF.value = IF), void 0 !== KF && (sF.parent = KF), sF
+        return void 0 !== qs && (as.value = qs), void 0 !== Ps && (as.parent = Ps), as
       }))
     }
 
-    function zF(FF) {
-      return FF.edges().map((cF => {
-        let IF = FF.edge(cF),
-          KF = {
-            v: cF.v,
-            w: cF.w
+    function Os(ss) {
+      return ss.edges().map((Ms => {
+        let qs = ss.edge(Ms),
+          Ps = {
+            v: Ms.v,
+            w: Ms.w
           };
-        return void 0 !== cF.name && (KF.name = cF.name), void 0 !== IF && (KF.value = IF), KF
+        return void 0 !== Ms.name && (Ps.name = Ms.name), void 0 !== qs && (Ps.value = qs), Ps
       }))
     }
 
-    function BF(FF) {
-      let cF = new bF(FF.options);
-      return void 0 !== FF.value && cF.setGraph(FF.value), FF.nodes.forEach((FF => {
-        cF.setNode(FF.v, FF.value), FF.parent && cF.setParent(FF.v, FF.parent)
-      })), FF.edges.forEach((FF => {
-        cF.setEdge({
-          v: FF.v,
-          w: FF.w,
-          name: FF.name
-        }, FF.value)
-      })), cF
+    function is(ss) {
+      let Ms = new vs(ss.options);
+      return void 0 !== ss.value && Ms.setGraph(ss.value), ss.nodes.forEach((ss => {
+        Ms.setNode(ss.v, ss.value), ss.parent && Ms.setParent(ss.v, ss.parent)
+      })), ss.edges.forEach((ss => {
+        Ms.setEdge({
+          v: ss.v,
+          w: ss.w,
+          name: ss.name
+        }, ss.value)
+      })), Ms
     }
-    iF({}, {
-      read: () => BF,
-      write: () => QF
+    gs({}, {
+      read: () => is,
+      write: () => os
     });
-    var JF = {};
-    iF(JF, {
-      CycleException: () => xF,
-      bellmanFord: () => VF,
-      components: () => tF,
-      dijkstra: () => fF,
-      dijkstraAll: () => MF,
-      findCycles: () => DF,
-      floydWarshall: () => CF,
-      isAcyclic: () => qF,
-      postorder: () => XF,
-      preorder: () => yF,
-      prim: () => lF,
-      shortestPaths: () => HF,
-      tarjan: () => eF,
-      topsort: () => aF
+    var Ds = {};
+    gs(Ds, {
+      CycleException: () => Ks,
+      bellmanFord: () => Gs,
+      components: () => Zs,
+      dijkstra: () => Ws,
+      dijkstraAll: () => Es,
+      findCycles: () => Ss,
+      floydWarshall: () => Hs,
+      isAcyclic: () => Is,
+      postorder: () => Ts,
+      preorder: () => ls,
+      prim: () => As,
+      shortestPaths: () => fs,
+      tarjan: () => cs,
+      topsort: () => ns
     });
-    var SF = () => 1;
+    var ts = () => 1;
 
-    function VF(FF, cF, IF, KF) {
-      return function(FF, cF, IF, KF) {
-        let sF, AF = {},
-          uF = 0,
-          iF = FF.nodes(),
-          bF = function(FF) {
-            let cF = AF[FF.v],
-              KF = AF[FF.w];
-            if (!cF || !KF) return;
-            let uF = IF(FF);
-            cF.distance + uF < KF.distance && (AF[FF.w] = {
-              distance: cF.distance + uF,
-              predecessor: FF.v
-            }, sF = !0)
+    function Gs(ss, Ms, qs, Ps) {
+      return function(ss, Ms, qs, Ps) {
+        let as, Ys = {},
+          bs = 0,
+          gs = ss.nodes(),
+          vs = function(ss) {
+            let Ms = Ys[ss.v],
+              Ps = Ys[ss.w];
+            if (!Ms || !Ps) return;
+            let bs = qs(ss);
+            Ms.distance + bs < Ps.distance && (Ys[ss.w] = {
+              distance: Ms.distance + bs,
+              predecessor: ss.v
+            }, as = !0)
           },
-          oF = function() {
-            iF.forEach((function(FF) {
-              KF(FF).forEach((function(cF) {
-                let IF = cF.v === FF ? cF.v : cF.w,
-                  KF = IF === cF.v ? cF.w : cF.v;
-                bF({
-                  v: IF,
-                  w: KF
+          Fs = function() {
+            gs.forEach((function(ss) {
+              Ps(ss).forEach((function(Ms) {
+                let qs = Ms.v === ss ? Ms.v : Ms.w,
+                  Ps = qs === Ms.v ? Ms.w : Ms.v;
+                vs({
+                  v: qs,
+                  w: Ps
                 })
               }))
             }))
           };
-        iF.forEach((function(FF) {
-          let IF = FF === cF ? 0 : Number.POSITIVE_INFINITY;
-          AF[FF] = {
-            distance: IF,
+        gs.forEach((function(ss) {
+          let qs = ss === Ms ? 0 : Number.POSITIVE_INFINITY;
+          Ys[ss] = {
+            distance: qs,
             predecessor: ""
           }
         }));
-        let rF = iF.length;
-        for (let GF = 1; GF < rF && (sF = !1, uF++, oF(), sF); GF++);
-        if (uF === rF - 1 && (sF = !1, oF(), sF)) throw new Error("The graph contains a negative weight cycle");
-        return AF
-      }(FF, String(cF), IF || SF, KF || function(cF) {
-        var IF;
-        return null != (IF = FF.outEdges(cF)) ? IF : []
+        let zs = gs.length;
+        for (let Xs = 1; Xs < zs && (as = !1, bs++, Fs(), as); Xs++);
+        if (bs === zs - 1 && (as = !1, Fs(), as)) throw new Error("The graph contains a negative weight cycle");
+        return Ys
+      }(ss, String(Ms), qs || ts, Ps || function(Ms) {
+        var qs;
+        return null != (qs = ss.outEdges(Ms)) ? qs : []
       })
     }
 
-    function tF(FF) {
-      let cF, IF = {},
-        KF = [];
+    function Zs(ss) {
+      let Ms, qs = {},
+        Ps = [];
 
-      function sF(KF) {
-        var AF, uF;
-        KF in IF || (IF[KF] = !0, cF.push(KF), null == (AF = FF.successors(KF)) || AF.forEach(sF), null == (uF = FF.predecessors(KF)) || uF.forEach(sF))
+      function as(Ps) {
+        var Ys, bs;
+        Ps in qs || (qs[Ps] = !0, Ms.push(Ps), null == (Ys = ss.successors(Ps)) || Ys.forEach(as), null == (bs = ss.predecessors(Ps)) || bs.forEach(as))
       }
-      return FF.nodes().forEach((function(FF) {
-        cF = [], sF(FF), cF.length && KF.push(cF)
-      })), KF
+      return ss.nodes().forEach((function(ss) {
+        Ms = [], as(ss), Ms.length && Ps.push(Ms)
+      })), Ps
     }
-    var RF = class {
+    var Us = class {
         constructor() {
           this._arr = [], this._keyIndices = {}
         }
@@ -398,1915 +398,1915 @@ export const modules = {
           return this._arr.length
         }
         keys() {
-          return this._arr.map((FF => FF.key))
+          return this._arr.map((ss => ss.key))
         }
-        has(FF) {
-          return FF in this._keyIndices
+        has(ss) {
+          return ss in this._keyIndices
         }
-        priority(FF) {
-          let cF = this._keyIndices[FF];
-          if (void 0 !== cF) return this._arr[cF].priority
+        priority(ss) {
+          let Ms = this._keyIndices[ss];
+          if (void 0 !== Ms) return this._arr[Ms].priority
         }
         min() {
           if (0 === this.size()) throw new Error("Queue underflow");
           return this._arr[0].key
         }
-        add(FF, cF) {
-          let IF = this._keyIndices,
-            KF = String(FF);
-          if (!(KF in IF)) {
-            let FF = this._arr,
-              sF = FF.length;
-            return IF[KF] = sF, FF.push({
-              key: KF,
-              priority: cF
-            }), this._decrease(sF), !0
+        add(ss, Ms) {
+          let qs = this._keyIndices,
+            Ps = String(ss);
+          if (!(Ps in qs)) {
+            let ss = this._arr,
+              as = ss.length;
+            return qs[Ps] = as, ss.push({
+              key: Ps,
+              priority: Ms
+            }), this._decrease(as), !0
           }
           return !1
         }
         removeMin() {
           if (0 === this.size()) throw new Error("Queue underflow");
           this._swap(0, this._arr.length - 1);
-          let FF = this._arr.pop();
-          return delete this._keyIndices[FF.key], this._heapify(0), FF.key
+          let ss = this._arr.pop();
+          return delete this._keyIndices[ss.key], this._heapify(0), ss.key
         }
-        decrease(FF, cF) {
-          let IF = this._keyIndices[FF];
-          if (void 0 === IF) throw new Error(`Key not found: ${FF}`);
-          let KF = this._arr[IF].priority;
-          if (cF > KF) throw new Error(`New priority is greater than current priority. Key: ${FF} Old: ${KF} New: ${cF}`);
-          this._arr[IF].priority = cF, this._decrease(IF)
+        decrease(ss, Ms) {
+          let qs = this._keyIndices[ss];
+          if (void 0 === qs) throw new Error(`Key not found: ${ss}`);
+          let Ps = this._arr[qs].priority;
+          if (Ms > Ps) throw new Error(`New priority is greater than current priority. Key: ${ss} Old: ${Ps} New: ${Ms}`);
+          this._arr[qs].priority = Ms, this._decrease(qs)
         }
-        _heapify(FF) {
-          let cF = this._arr,
-            IF = 2 * FF,
-            KF = IF + 1,
-            sF = FF;
-          IF < cF.length && (sF = cF[IF].priority < cF[sF].priority ? IF : sF, KF < cF.length && (sF = cF[KF].priority < cF[sF].priority ? KF : sF), sF !== FF && (this._swap(FF, sF), this._heapify(sF)))
+        _heapify(ss) {
+          let Ms = this._arr,
+            qs = 2 * ss,
+            Ps = qs + 1,
+            as = ss;
+          qs < Ms.length && (as = Ms[qs].priority < Ms[as].priority ? qs : as, Ps < Ms.length && (as = Ms[Ps].priority < Ms[as].priority ? Ps : as), as !== ss && (this._swap(ss, as), this._heapify(as)))
         }
-        _decrease(FF) {
-          let cF, IF = this._arr,
-            KF = IF[FF].priority;
-          for (; 0 !== FF && (cF = FF >> 1, !(IF[cF].priority < KF));) this._swap(FF, cF), FF = cF
+        _decrease(ss) {
+          let Ms, qs = this._arr,
+            Ps = qs[ss].priority;
+          for (; 0 !== ss && (Ms = ss >> 1, !(qs[Ms].priority < Ps));) this._swap(ss, Ms), ss = Ms
         }
-        _swap(FF, cF) {
-          let IF = this._arr,
-            KF = this._keyIndices,
-            sF = IF[FF],
-            AF = IF[cF];
-          IF[FF] = AF, IF[cF] = sF, KF[AF.key] = FF, KF[sF.key] = cF
+        _swap(ss, Ms) {
+          let qs = this._arr,
+            Ps = this._keyIndices,
+            as = qs[ss],
+            Ys = qs[Ms];
+          qs[ss] = Ys, qs[Ms] = as, Ps[Ys.key] = ss, Ps[as.key] = Ms
         }
       },
-      pF = () => 1;
+      Qs = () => 1;
 
-    function fF(FF, cF, IF, KF) {
-      return function(FF, cF, IF, KF) {
-        let sF, AF, uF = {},
-          iF = new RF,
-          bF = function(FF) {
-            let cF = FF.v !== sF ? FF.v : FF.w,
-              KF = uF[cF];
-            if (!KF) return;
-            let bF = IF(FF),
-              oF = AF.distance + bF;
-            if (bF < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + FF + " Weight: " + bF);
-            oF < KF.distance && (KF.distance = oF, KF.predecessor = sF, iF.decrease(cF, oF))
+    function Ws(ss, Ms, qs, Ps) {
+      return function(ss, Ms, qs, Ps) {
+        let as, Ys, bs = {},
+          gs = new Us,
+          vs = function(ss) {
+            let Ms = ss.v !== as ? ss.v : ss.w,
+              Ps = bs[Ms];
+            if (!Ps) return;
+            let vs = qs(ss),
+              Fs = Ys.distance + vs;
+            if (vs < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + ss + " Weight: " + vs);
+            Fs < Ps.distance && (Ps.distance = Fs, Ps.predecessor = as, gs.decrease(Ms, Fs))
           };
-        for (FF.nodes().forEach((function(FF) {
-            let IF = FF === cF ? 0 : Number.POSITIVE_INFINITY;
-            uF[FF] = {
-              distance: IF,
+        for (ss.nodes().forEach((function(ss) {
+            let qs = ss === Ms ? 0 : Number.POSITIVE_INFINITY;
+            bs[ss] = {
+              distance: qs,
               predecessor: ""
-            }, iF.add(FF, IF)
-          })); iF.size() > 0;) {
-          sF = iF.removeMin();
-          let FF = uF[sF];
-          if (!FF || FF.distance === Number.POSITIVE_INFINITY) break;
-          AF = FF, KF(sF).forEach(bF)
+            }, gs.add(ss, qs)
+          })); gs.size() > 0;) {
+          as = gs.removeMin();
+          let ss = bs[as];
+          if (!ss || ss.distance === Number.POSITIVE_INFINITY) break;
+          Ys = ss, Ps(as).forEach(vs)
         }
-        return uF
-      }(FF, String(cF), IF || pF, KF || function(cF) {
-        var IF;
-        return null != (IF = FF.outEdges(cF)) ? IF : []
+        return bs
+      }(ss, String(Ms), qs || Qs, Ps || function(Ms) {
+        var qs;
+        return null != (qs = ss.outEdges(Ms)) ? qs : []
       })
     }
 
-    function MF(FF, cF, IF) {
-      return FF.nodes().reduce((function(KF, sF) {
-        return KF[sF] = fF(FF, sF, cF, IF), KF
+    function Es(ss, Ms, qs) {
+      return ss.nodes().reduce((function(Ps, as) {
+        return Ps[as] = Ws(ss, as, Ms, qs), Ps
       }), {})
     }
 
-    function eF(FF) {
-      let cF = 0,
-        IF = [],
-        KF = {},
-        sF = [];
+    function cs(ss) {
+      let Ms = 0,
+        qs = [],
+        Ps = {},
+        as = [];
 
-      function AF(uF) {
-        var iF;
-        let bF = KF[uF] = {
+      function Ys(bs) {
+        var gs;
+        let vs = Ps[bs] = {
           onStack: !0,
-          lowlink: cF,
-          index: cF++
+          lowlink: Ms,
+          index: Ms++
         };
-        if (IF.push(uF), null == (iF = FF.successors(uF)) || iF.forEach((function(FF) {
-            if (FF in KF) {
-              let cF = KF[FF];
-              null != cF && cF.onStack && (bF.lowlink = Math.min(bF.lowlink, cF.index))
+        if (qs.push(bs), null == (gs = ss.successors(bs)) || gs.forEach((function(ss) {
+            if (ss in Ps) {
+              let Ms = Ps[ss];
+              null != Ms && Ms.onStack && (vs.lowlink = Math.min(vs.lowlink, Ms.index))
             } else {
-              AF(FF);
-              let cF = KF[FF];
-              cF && (bF.lowlink = Math.min(bF.lowlink, cF.lowlink))
+              Ys(ss);
+              let Ms = Ps[ss];
+              Ms && (vs.lowlink = Math.min(vs.lowlink, Ms.lowlink))
             }
-          })), bF.lowlink === bF.index) {
-          let FF, cF = [];
+          })), vs.lowlink === vs.index) {
+          let ss, Ms = [];
           do {
-            FF = IF.pop();
-            let sF = KF[FF];
-            sF && (sF.onStack = !1), cF.push(FF)
-          } while (uF !== FF);
-          sF.push(cF)
+            ss = qs.pop();
+            let as = Ps[ss];
+            as && (as.onStack = !1), Ms.push(ss)
+          } while (bs !== ss);
+          as.push(Ms)
         }
       }
-      return FF.nodes().forEach((function(FF) {
-        FF in KF || AF(FF)
-      })), sF
+      return ss.nodes().forEach((function(ss) {
+        ss in Ps || Ys(ss)
+      })), as
     }
 
-    function DF(FF) {
-      return eF(FF).filter((function(cF) {
-        var IF;
-        let KF = cF[0];
-        return !!KF && (cF.length > 1 || 1 === cF.length && (null != (IF = FF.outEdges(KF, KF)) ? IF : []).length > 0)
+    function Ss(ss) {
+      return cs(ss).filter((function(Ms) {
+        var qs;
+        let Ps = Ms[0];
+        return !!Ps && (Ms.length > 1 || 1 === Ms.length && (null != (qs = ss.outEdges(Ps, Ps)) ? qs : []).length > 0)
       }))
     }
-    var LF = () => 1;
+    var ps = () => 1;
 
-    function CF(FF, cF, IF) {
-      return function(FF, cF, IF) {
-        let KF = {},
-          sF = FF.nodes();
-        return sF.forEach((function(FF) {
-          let AF = {};
-          KF[FF] = AF, AF[FF] = {
+    function Hs(ss, Ms, qs) {
+      return function(ss, Ms, qs) {
+        let Ps = {},
+          as = ss.nodes();
+        return as.forEach((function(ss) {
+          let Ys = {};
+          Ps[ss] = Ys, Ys[ss] = {
             distance: 0,
             predecessor: ""
-          }, sF.forEach((function(cF) {
-            FF !== cF && (AF[cF] = {
+          }, as.forEach((function(Ms) {
+            ss !== Ms && (Ys[Ms] = {
               distance: Number.POSITIVE_INFINITY,
               predecessor: ""
             })
-          })), IF(FF).forEach((function(IF) {
-            let KF = IF.v === FF ? IF.w : IF.v,
-              sF = cF(IF);
-            AF[KF] = {
-              distance: sF,
-              predecessor: FF
+          })), qs(ss).forEach((function(qs) {
+            let Ps = qs.v === ss ? qs.w : qs.v,
+              as = Ms(qs);
+            Ys[Ps] = {
+              distance: as,
+              predecessor: ss
             }
           }))
-        })), sF.forEach((function(FF) {
-          let cF = KF[FF];
-          cF && sF.forEach((function(IF) {
-            let AF = KF[IF];
-            AF && sF.forEach((function(IF) {
-              let KF = AF[FF],
-                sF = cF[IF],
-                uF = AF[IF];
-              if (KF && sF && uF) {
-                let FF = KF.distance + sF.distance;
-                FF < uF.distance && (uF.distance = FF, uF.predecessor = sF.predecessor)
+        })), as.forEach((function(ss) {
+          let Ms = Ps[ss];
+          Ms && as.forEach((function(qs) {
+            let Ys = Ps[qs];
+            Ys && as.forEach((function(qs) {
+              let Ps = Ys[ss],
+                as = Ms[qs],
+                bs = Ys[qs];
+              if (Ps && as && bs) {
+                let ss = Ps.distance + as.distance;
+                ss < bs.distance && (bs.distance = ss, bs.predecessor = as.predecessor)
               }
             }))
           }))
-        })), KF
-      }(FF, cF || LF, IF || function(cF) {
-        var IF;
-        return null != (IF = FF.outEdges(cF)) ? IF : []
+        })), Ps
+      }(ss, Ms || ps, qs || function(Ms) {
+        var qs;
+        return null != (qs = ss.outEdges(Ms)) ? qs : []
       })
     }
-    var xF = class extends Error {
-      constructor(FF) {
-        super(FF), this.name = "CycleException"
+    var Ks = class extends Error {
+      constructor(ss) {
+        super(ss), this.name = "CycleException"
       }
     };
 
-    function aF(FF) {
-      let cF = {},
-        IF = {},
-        KF = [];
-      if (FF.sinks().forEach((function sF(AF) {
-          var uF;
-          if (AF in IF) throw new xF;
-          AF in cF || (IF[AF] = !0, cF[AF] = !0, null == (uF = FF.predecessors(AF)) || uF.forEach(sF), delete IF[AF], KF.push(AF))
-        })), Object.keys(cF).length !== FF.nodeCount()) throw new xF;
-      return KF
+    function ns(ss) {
+      let Ms = {},
+        qs = {},
+        Ps = [];
+      if (ss.sinks().forEach((function as(Ys) {
+          var bs;
+          if (Ys in qs) throw new Ks;
+          Ys in Ms || (qs[Ys] = !0, Ms[Ys] = !0, null == (bs = ss.predecessors(Ys)) || bs.forEach(as), delete qs[Ys], Ps.push(Ys))
+        })), Object.keys(Ms).length !== ss.nodeCount()) throw new Ks;
+      return Ps
     }
 
-    function qF(FF) {
+    function Is(ss) {
       try {
-        aF(FF)
-      } catch (cF) {
-        if (cF instanceof xF) return !1;
-        throw cF
+        ns(ss)
+      } catch (Ms) {
+        if (Ms instanceof Ks) return !1;
+        throw Ms
       }
       return !0
     }
 
-    function PF(FF, cF, IF, KF, sF) {
-      Array.isArray(cF) || (cF = [cF]);
-      let AF = cF => {
-          var IF;
-          return null != (IF = FF.isDirected() ? FF.successors(cF) : FF.neighbors(cF)) ? IF : []
+    function ks(ss, Ms, qs, Ps, as) {
+      Array.isArray(Ms) || (Ms = [Ms]);
+      let Ys = Ms => {
+          var qs;
+          return null != (qs = ss.isDirected() ? ss.successors(Ms) : ss.neighbors(Ms)) ? qs : []
         },
-        uF = {};
-      return cF.forEach((function(cF) {
-        if (!FF.hasNode(cF)) throw new Error("Graph does not have node: " + cF);
-        sF = TF(FF, cF, "post" === IF, uF, AF, KF, sF)
-      })), sF
+        bs = {};
+      return Ms.forEach((function(Ms) {
+        if (!ss.hasNode(Ms)) throw new Error("Graph does not have node: " + Ms);
+        as = xs(ss, Ms, "post" === qs, bs, Ys, Ps, as)
+      })), as
     }
 
-    function TF(FF, cF, IF, KF, sF, AF, uF) {
-      return cF in KF || (KF[cF] = !0, IF || (uF = AF(uF, cF)), sF(cF).forEach((function(cF) {
-        uF = TF(FF, cF, IF, KF, sF, AF, uF)
-      })), IF && (uF = AF(uF, cF))), uF
+    function xs(ss, Ms, qs, Ps, as, Ys, bs) {
+      return Ms in Ps || (Ps[Ms] = !0, qs || (bs = Ys(bs, Ms)), as(Ms).forEach((function(Ms) {
+        bs = xs(ss, Ms, qs, Ps, as, Ys, bs)
+      })), qs && (bs = Ys(bs, Ms))), bs
     }
 
-    function dF(FF, cF, IF) {
-      return PF(FF, cF, IF, (function(FF, cF) {
-        return FF.push(cF), FF
+    function Ls(ss, Ms, qs) {
+      return ks(ss, Ms, qs, (function(ss, Ms) {
+        return ss.push(Ms), ss
       }), [])
     }
 
-    function XF(FF, cF) {
-      return dF(FF, cF, "post")
+    function Ts(ss, Ms) {
+      return Ls(ss, Ms, "post")
     }
 
-    function yF(FF, cF) {
-      return dF(FF, cF, "pre")
+    function ls(ss, Ms) {
+      return Ls(ss, Ms, "pre")
     }
 
-    function lF(FF, cF) {
-      var IF;
-      let KF, sF = new bF,
-        AF = {},
-        uF = new RF;
+    function As(ss, Ms) {
+      var qs;
+      let Ps, as = new vs,
+        Ys = {},
+        bs = new Us;
 
-      function iF(FF) {
-        let IF = FF.v === KF ? FF.w : FF.v,
-          sF = uF.priority(IF);
-        if (void 0 !== sF) {
-          let iF = cF(FF);
-          iF < sF && (AF[IF] = KF, uF.decrease(IF, iF))
+      function gs(ss) {
+        let qs = ss.v === Ps ? ss.w : ss.v,
+          as = bs.priority(qs);
+        if (void 0 !== as) {
+          let gs = Ms(ss);
+          gs < as && (Ys[qs] = Ps, bs.decrease(qs, gs))
         }
       }
-      if (0 === FF.nodeCount()) return sF;
-      FF.nodes().forEach((function(FF) {
-        uF.add(FF, Number.POSITIVE_INFINITY), sF.setNode(FF)
+      if (0 === ss.nodeCount()) return as;
+      ss.nodes().forEach((function(ss) {
+        bs.add(ss, Number.POSITIVE_INFINITY), as.setNode(ss)
       }));
-      let oF = FF.nodes()[0];
-      void 0 !== oF && uF.decrease(oF, 0);
-      let rF = !1;
-      for (; uF.size() > 0;) {
-        if (KF = uF.removeMin(), KF in AF) sF.setEdge(KF, AF[KF]);
+      let Fs = ss.nodes()[0];
+      void 0 !== Fs && bs.decrease(Fs, 0);
+      let zs = !1;
+      for (; bs.size() > 0;) {
+        if (Ps = bs.removeMin(), Ps in Ys) as.setEdge(Ps, Ys[Ps]);
         else {
-          if (rF) throw new Error("Input graph is not connected: " + FF);
-          rF = !0
+          if (zs) throw new Error("Input graph is not connected: " + ss);
+          zs = !0
         }
-        null == (IF = FF.nodeEdges(KF)) || IF.forEach(iF)
+        null == (qs = ss.nodeEdges(Ps)) || qs.forEach(gs)
       }
-      return sF
+      return as
     }
 
-    function HF(FF, cF, IF, KF) {
-      return function(FF, cF, IF, KF) {
-        if (void 0 === IF) return fF(FF, cF, IF, KF);
-        let sF = !1,
-          AF = FF.nodes();
-        for (let uF = 0; uF < AF.length; uF++) {
-          let iF = AF[uF];
-          if (void 0 === iF) continue;
-          let bF = KF(iF);
-          for (let FF = 0; FF < bF.length; FF++) {
-            let cF = bF[FF];
-            if (!cF) continue;
-            let KF = cF.v === iF ? cF.v : cF.w;
-            IF({
-              v: KF,
-              w: KF === cF.v ? cF.w : cF.v
-            }) < 0 && (sF = !0)
+    function fs(ss, Ms, qs, Ps) {
+      return function(ss, Ms, qs, Ps) {
+        if (void 0 === qs) return Ws(ss, Ms, qs, Ps);
+        let as = !1,
+          Ys = ss.nodes();
+        for (let bs = 0; bs < Ys.length; bs++) {
+          let gs = Ys[bs];
+          if (void 0 === gs) continue;
+          let vs = Ps(gs);
+          for (let ss = 0; ss < vs.length; ss++) {
+            let Ms = vs[ss];
+            if (!Ms) continue;
+            let Ps = Ms.v === gs ? Ms.v : Ms.w;
+            qs({
+              v: Ps,
+              w: Ps === Ms.v ? Ms.w : Ms.v
+            }) < 0 && (as = !0)
           }
-          if (sF) return VF(FF, cF, IF, KF)
+          if (as) return Gs(ss, Ms, qs, Ps)
         }
-        return fF(FF, cF, IF, KF)
-      }(FF, cF, IF, null != KF ? KF : cF => {
-        var IF;
-        return null != (IF = FF.outEdges(cF)) ? IF : []
+        return Ws(ss, Ms, qs, Ps)
+      }(ss, Ms, qs, null != Ps ? Ps : Ms => {
+        var qs;
+        return null != (qs = ss.outEdges(Ms)) ? qs : []
       })
     }
-    var OF = bF;
+    var Rs = vs;
 
-    function UF(FF, cF, IF, KF) {
-      let sF = KF;
-      for (; FF.hasNode(sF);) sF = vF(KF);
-      return IF.dummy = cF, FF.setNode(sF, IF), sF
+    function ys(ss, Ms, qs, Ps) {
+      let as = Ps;
+      for (; ss.hasNode(as);) as = MM(Ps);
+      return qs.dummy = Ms, ss.setNode(as, qs), as
     }
 
-    function hF(FF) {
-      let cF = new OF({
-        multigraph: FF.isMultigraph()
-      }).setGraph(FF.graph());
-      return FF.nodes().forEach((IF => {
-        FF.children(IF).length || cF.setNode(IF, FF.node(IF))
-      })), FF.edges().forEach((IF => {
-        cF.setEdge(IF, FF.edge(IF))
-      })), cF
+    function Cs(ss) {
+      let Ms = new Rs({
+        multigraph: ss.isMultigraph()
+      }).setGraph(ss.graph());
+      return ss.nodes().forEach((qs => {
+        ss.children(qs).length || Ms.setNode(qs, ss.node(qs))
+      })), ss.edges().forEach((qs => {
+        Ms.setEdge(qs, ss.edge(qs))
+      })), Ms
     }
 
-    function mF(FF, cF) {
-      let IF, KF, sF = FF.x,
-        AF = FF.y,
-        uF = cF.x - sF,
-        iF = cF.y - AF,
-        bF = FF.width / 2,
-        oF = FF.height / 2;
-      if (!uF && !iF) throw new Error("Not possible to find intersection inside of the rectangle");
-      return Math.abs(iF) * bF > Math.abs(uF) * oF ? (iF < 0 && (oF = -oF), IF = oF * uF / iF, KF = oF) : (uF < 0 && (bF = -bF), IF = bF, KF = bF * iF / uF), {
-        x: sF + IF,
-        y: AF + KF
+    function es(ss, Ms) {
+      let qs, Ps, as = ss.x,
+        Ys = ss.y,
+        bs = Ms.x - as,
+        gs = Ms.y - Ys,
+        vs = ss.width / 2,
+        Fs = ss.height / 2;
+      if (!bs && !gs) throw new Error("Not possible to find intersection inside of the rectangle");
+      return Math.abs(gs) * vs > Math.abs(bs) * Fs ? (gs < 0 && (Fs = -Fs), qs = Fs * bs / gs, Ps = Fs) : (bs < 0 && (vs = -vs), qs = vs, Ps = vs * gs / bs), {
+        x: as + qs,
+        y: Ys + Ps
       }
     }
 
-    function nF(FF) {
-      let cF = Fc(wF(FF) + 1).map((() => []));
-      return FF.nodes().forEach((IF => {
-        let KF = FF.node(IF),
-          sF = KF.rank;
-        void 0 !== sF && (cF[sF] || (cF[sF] = []), cF[sF][KF.order] = IF)
-      })), cF
+    function hs(ss) {
+      let Ms = qM(ws(ss) + 1).map((() => []));
+      return ss.nodes().forEach((qs => {
+        let Ps = ss.node(qs),
+          as = Ps.rank;
+        void 0 !== as && (Ms[as] || (Ms[as] = []), Ms[as][Ps.order] = qs)
+      })), Ms
     }
 
-    function ZF(FF, cF, IF, KF) {
-      let sF = {
+    function Ns(ss, Ms, qs, Ps) {
+      let as = {
         width: 0,
         height: 0
       };
-      return arguments.length >= 4 && (sF.rank = IF, sF.order = KF), UF(FF, "border", sF, cF)
+      return arguments.length >= 4 && (as.rank = qs, as.order = Ps), ys(ss, "border", as, Ms)
     }
-    var jF = 65535;
+    var us = 65535;
 
-    function NF(FF, cF) {
-      if (cF.length > jF) {
-        let IF = function(FF) {
-          let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : jF,
-            IF = [];
-          for (let KF = 0; KF < FF.length; KF += cF) {
-            let sF = FF.slice(KF, KF + cF);
-            IF.push(sF)
+    function Vs(ss, Ms) {
+      if (Ms.length > us) {
+        let qs = function(ss) {
+          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : us,
+            qs = [];
+          for (let Ps = 0; Ps < ss.length; Ps += Ms) {
+            let as = ss.slice(Ps, Ps + Ms);
+            qs.push(as)
           }
-          return IF
-        }(cF);
-        return FF(...IF.map((cF => FF(...cF))))
+          return qs
+        }(Ms);
+        return ss(...qs.map((Ms => ss(...Ms))))
       }
-      return FF(...cF)
+      return ss(...Ms)
     }
 
-    function wF(FF) {
-      let cF = FF.nodes().map((cF => {
-        let IF = FF.node(cF).rank;
-        return void 0 === IF ? Number.MIN_VALUE : IF
+    function ws(ss) {
+      let Ms = ss.nodes().map((Ms => {
+        let qs = ss.node(Ms).rank;
+        return void 0 === qs ? Number.MIN_VALUE : qs
       }));
-      return NF(Math.max, cF)
+      return Vs(Math.max, Ms)
     }
 
-    function EF(FF, cF) {
-      let IF = Date.now();
+    function rs(ss, Ms) {
+      let qs = Date.now();
       try {
-        return cF()
+        return Ms()
       } finally {
-        console.log(FF + " time: " + (Date.now() - IF) + "ms")
+        console.log(ss + " time: " + (Date.now() - qs) + "ms")
       }
     }
 
-    function gF(FF, cF) {
-      return cF()
+    function ms(ss, Ms) {
+      return Ms()
     }
-    var WF = 0;
+    var sM = 0;
 
-    function vF(FF) {
-      return FF + "" + ++WF
-    }
-
-    function Fc(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      null == cF && (cF = FF, FF = 0);
-      let KF = FF => FF < cF;
-      IF < 0 && (KF = FF => cF < FF);
-      let sF = [];
-      for (let AF = FF; KF(AF); AF += IF) sF.push(AF);
-      return sF
+    function MM(ss) {
+      return ss + "" + ++sM
     }
 
-    function cc(FF, cF) {
-      let IF = {};
-      for (let KF of cF) void 0 !== FF[KF] && (IF[KF] = FF[KF]);
-      return IF
+    function qM(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      null == Ms && (Ms = ss, ss = 0);
+      let Ps = ss => ss < Ms;
+      qs < 0 && (Ps = ss => Ms < ss);
+      let as = [];
+      for (let Ys = ss; Ps(Ys); Ys += qs) as.push(Ys);
+      return as
     }
 
-    function Ic(FF, cF) {
-      let IF;
-      return IF = "string" == typeof cF ? FF => FF[cF] : cF, Object.entries(FF).reduce(((FF, cF) => {
-        let [KF, sF] = cF;
-        return FF[KF] = IF(sF, KF), FF
+    function PM(ss, Ms) {
+      let qs = {};
+      for (let Ps of Ms) void 0 !== ss[Ps] && (qs[Ps] = ss[Ps]);
+      return qs
+    }
+
+    function aM(ss, Ms) {
+      let qs;
+      return qs = "string" == typeof Ms ? ss => ss[Ms] : Ms, Object.entries(ss).reduce(((ss, Ms) => {
+        let [Ps, as] = Ms;
+        return ss[Ps] = qs(as, Ps), ss
       }), {})
     }
-    var Kc = "\0";
+    var YM = "\0";
 
-    function sc(FF, cF, IF) {
-      var KF, sF, AF, uF, iF, bF;
-      if (!(FF && cF && IF && "edge" === cF.dummy && "edge" === IF.dummy && cF.edgeObj && IF.edgeObj && FF[cF.edgeObj.v] && FF[IF.edgeObj.v] && FF[cF.edgeObj.w] && FF[IF.edgeObj.w])) return 0;
-      let oF = !0;
-      cF.edgeObj.w === IF.edgeObj.w && (oF = !1);
-      let rF = oF ? null != (sF = null == (KF = FF[cF.edgeObj.v]) ? void 0 : KF.rank) ? sF : NaN : null != (uF = null == (AF = FF[cF.edgeObj.w]) ? void 0 : AF.rank) ? uF : NaN,
-        GF = Object.entries(FF).find((FF => {
-          var IF, KF;
-          return (null == (IF = FF[1].edgeObj) ? void 0 : IF.v) === cF.edgeObj.v && (null == (KF = FF[1].edgeObj) ? void 0 : KF.w) === cF.edgeObj.w && FF[1].rank === rF
+    function bM(ss, Ms, qs) {
+      var Ps, as, Ys, bs, gs, vs;
+      if (!(ss && Ms && qs && "edge" === Ms.dummy && "edge" === qs.dummy && Ms.edgeObj && qs.edgeObj && ss[Ms.edgeObj.v] && ss[qs.edgeObj.v] && ss[Ms.edgeObj.w] && ss[qs.edgeObj.w])) return 0;
+      let Fs = !0;
+      Ms.edgeObj.w === qs.edgeObj.w && (Fs = !1);
+      let zs = Fs ? null != (as = null == (Ps = ss[Ms.edgeObj.v]) ? void 0 : Ps.rank) ? as : NaN : null != (bs = null == (Ys = ss[Ms.edgeObj.w]) ? void 0 : Ys.rank) ? bs : NaN,
+        Xs = Object.entries(ss).find((ss => {
+          var qs, Ps;
+          return (null == (qs = ss[1].edgeObj) ? void 0 : qs.v) === Ms.edgeObj.v && (null == (Ps = ss[1].edgeObj) ? void 0 : Ps.w) === Ms.edgeObj.w && ss[1].rank === zs
         })),
-        kF = Object.entries(FF).find((FF => {
-          var cF, KF;
-          return (null == (cF = FF[1].edgeObj) ? void 0 : cF.v) === IF.edgeObj.v && (null == (KF = FF[1].edgeObj) ? void 0 : KF.w) === IF.edgeObj.w && FF[1].rank === rF
+        ds = Object.entries(ss).find((ss => {
+          var Ms, Ps;
+          return (null == (Ms = ss[1].edgeObj) ? void 0 : Ms.v) === qs.edgeObj.v && (null == (Ps = ss[1].edgeObj) ? void 0 : Ps.w) === qs.edgeObj.w && ss[1].rank === zs
         }));
-      if (!GF || !kF) return 0;
-      let QF = null != (iF = GF[1].order) ? iF : NaN,
-        YF = null != (bF = kF[1].order) ? bF : NaN;
-      return isNaN(QF - YF) ? 0 : QF - YF
+      if (!Xs || !ds) return 0;
+      let os = null != (gs = Xs[1].order) ? gs : NaN,
+        Bs = null != (vs = ds[1].order) ? vs : NaN;
+      return isNaN(os - Bs) ? 0 : os - Bs
     }
-    var Ac = "3.1.1";
+    var gM = "3.1.1";
 
-    function uc(FF) {
-      FF._prev._next = FF._next, FF._next._prev = FF._prev, delete FF._next, delete FF._prev
+    function vM(ss) {
+      ss._prev._next = ss._next, ss._next._prev = ss._prev, delete ss._next, delete ss._prev
     }
 
-    function ic(FF, cF) {
-      if ("_next" !== FF && "_prev" !== FF) return cF
+    function FM(ss, Ms) {
+      if ("_next" !== ss && "_prev" !== ss) return Ms
     }
-    var bc = class {
+    var zM = class {
         constructor() {
-          sF(this, "_sentinel");
-          let FF = {};
-          FF._next = FF._prev = FF, this._sentinel = FF
+          as(this, "_sentinel");
+          let ss = {};
+          ss._next = ss._prev = ss, this._sentinel = ss
         }
         dequeue() {
-          let FF = this._sentinel,
-            cF = FF._prev;
-          if (cF !== FF) return uc(cF), cF
+          let ss = this._sentinel,
+            Ms = ss._prev;
+          if (Ms !== ss) return vM(Ms), Ms
         }
-        enqueue(FF) {
-          let cF = this._sentinel;
-          FF._prev && FF._next && uc(FF), FF._next = cF._next, cF._next._prev = FF, cF._next = FF, FF._prev = cF
+        enqueue(ss) {
+          let Ms = this._sentinel;
+          ss._prev && ss._next && vM(ss), ss._next = Ms._next, Ms._next._prev = ss, Ms._next = ss, ss._prev = Ms
         }
         toString() {
-          let FF = [],
-            cF = this._sentinel,
-            IF = cF._prev;
-          for (; IF !== cF;) FF.push(JSON.stringify(IF, ic)), IF = IF._prev;
-          return "[" + FF.join(", ") + "]"
+          let ss = [],
+            Ms = this._sentinel,
+            qs = Ms._prev;
+          for (; qs !== Ms;) ss.push(JSON.stringify(qs, FM)), qs = qs._prev;
+          return "[" + ss.join(", ") + "]"
         }
       },
-      oc = () => 1;
+      XM = () => 1;
 
-    function rc(FF, cF) {
-      if (FF.nodeCount() <= 1) return [];
-      let IF = function(FF, cF) {
-        let IF = new OF,
-          KF = 0,
-          sF = 0;
-        FF.nodes().forEach((FF => {
-          IF.setNode(FF, {
-            v: FF,
+    function dM(ss, Ms) {
+      if (ss.nodeCount() <= 1) return [];
+      let qs = function(ss, Ms) {
+        let qs = new Rs,
+          Ps = 0,
+          as = 0;
+        ss.nodes().forEach((ss => {
+          qs.setNode(ss, {
+            v: ss,
             in: 0,
             out: 0
           })
-        })), FF.edges().forEach((FF => {
-          let AF = IF.edge(FF.v, FF.w) || 0,
-            uF = cF(FF),
-            iF = AF + uF;
-          IF.setEdge(FF.v, FF.w, iF);
-          let bF = IF.node(FF.v),
-            oF = IF.node(FF.w);
-          sF = Math.max(sF, bF.out += uF), KF = Math.max(KF, oF.in += uF)
+        })), ss.edges().forEach((ss => {
+          let Ys = qs.edge(ss.v, ss.w) || 0,
+            bs = Ms(ss),
+            gs = Ys + bs;
+          qs.setEdge(ss.v, ss.w, gs);
+          let vs = qs.node(ss.v),
+            Fs = qs.node(ss.w);
+          as = Math.max(as, vs.out += bs), Ps = Math.max(Ps, Fs.in += bs)
         }));
-        let AF = function(FF) {
-            let cF = [];
-            for (let IF = 0; IF < FF; IF++) cF.push(IF);
-            return cF
-          }(sF + KF + 3).map((() => new bc)),
-          uF = KF + 1;
-        return IF.nodes().forEach((FF => {
-          kc(AF, uF, IF.node(FF))
+        let Ys = function(ss) {
+            let Ms = [];
+            for (let qs = 0; qs < ss; qs++) Ms.push(qs);
+            return Ms
+          }(as + Ps + 3).map((() => new zM)),
+          bs = Ps + 1;
+        return qs.nodes().forEach((ss => {
+          BM(Ys, bs, qs.node(ss))
         })), {
-          graph: IF,
-          buckets: AF,
-          zeroIdx: uF
+          graph: qs,
+          buckets: Ys,
+          zeroIdx: bs
         }
-      }(FF, cF || oc);
-      return function(FF, cF, IF) {
-        var KF;
-        let sF, AF = [],
-          uF = cF[cF.length - 1],
-          iF = cF[0];
-        for (; FF.nodeCount();) {
-          for (; sF = iF.dequeue();) Gc(FF, cF, IF, sF);
-          for (; sF = uF.dequeue();) Gc(FF, cF, IF, sF);
-          if (FF.nodeCount())
-            for (let uF = cF.length - 2; uF > 0; --uF)
-              if (sF = null == (KF = cF[uF]) ? void 0 : KF.dequeue(), sF) {
-                AF = AF.concat(Gc(FF, cF, IF, sF, !0) || []);
+      }(ss, Ms || XM);
+      return function(ss, Ms, qs) {
+        var Ps;
+        let as, Ys = [],
+          bs = Ms[Ms.length - 1],
+          gs = Ms[0];
+        for (; ss.nodeCount();) {
+          for (; as = gs.dequeue();) oM(ss, Ms, qs, as);
+          for (; as = bs.dequeue();) oM(ss, Ms, qs, as);
+          if (ss.nodeCount())
+            for (let bs = Ms.length - 2; bs > 0; --bs)
+              if (as = null == (Ps = Ms[bs]) ? void 0 : Ps.dequeue(), as) {
+                Ys = Ys.concat(oM(ss, Ms, qs, as, !0) || []);
                 break
               }
         }
-        return AF
-      }(IF.graph, IF.buckets, IF.zeroIdx).flatMap((cF => FF.outEdges(cF.v, cF.w) || []))
+        return Ys
+      }(qs.graph, qs.buckets, qs.zeroIdx).flatMap((Ms => ss.outEdges(Ms.v, Ms.w) || []))
     }
 
-    function Gc(FF, cF, IF, KF, sF) {
-      let AF = [],
-        uF = sF ? AF : void 0;
-      return (FF.inEdges(KF.v) || []).forEach((KF => {
-        let uF = FF.edge(KF),
-          iF = FF.node(KF.v);
-        sF && AF.push({
-          v: KF.v,
-          w: KF.w
-        }), iF.out -= uF, kc(cF, IF, iF)
-      })), (FF.outEdges(KF.v) || []).forEach((KF => {
-        let sF = FF.edge(KF),
-          AF = KF.w,
-          uF = FF.node(AF);
-        uF.in -= sF, kc(cF, IF, uF)
-      })), FF.removeNode(KF.v), uF
+    function oM(ss, Ms, qs, Ps, as) {
+      let Ys = [],
+        bs = as ? Ys : void 0;
+      return (ss.inEdges(Ps.v) || []).forEach((Ps => {
+        let bs = ss.edge(Ps),
+          gs = ss.node(Ps.v);
+        as && Ys.push({
+          v: Ps.v,
+          w: Ps.w
+        }), gs.out -= bs, BM(Ms, qs, gs)
+      })), (ss.outEdges(Ps.v) || []).forEach((Ps => {
+        let as = ss.edge(Ps),
+          Ys = Ps.w,
+          bs = ss.node(Ys);
+        bs.in -= as, BM(Ms, qs, bs)
+      })), ss.removeNode(Ps.v), bs
     }
 
-    function kc(FF, cF, IF) {
-      var KF, sF, AF;
-      IF.out ? IF.in ? null == (AF = FF[IF.out - IF.in + cF]) || AF.enqueue(IF) : null == (sF = FF[FF.length - 1]) || sF.enqueue(IF) : null == (KF = FF[0]) || KF.enqueue(IF)
+    function BM(ss, Ms, qs) {
+      var Ps, as, Ys;
+      qs.out ? qs.in ? null == (Ys = ss[qs.out - qs.in + Ms]) || Ys.enqueue(qs) : null == (as = ss[ss.length - 1]) || as.enqueue(qs) : null == (Ps = ss[0]) || Ps.enqueue(qs)
     }
 
-    function Qc(FF, cF) {
-      var IF;
-      ("greedy" === FF.graph().acyclicer ? rc(FF, (IF = FF, FF => IF.edge(FF).weight)) : function(FF, cF) {
-        let IF = [],
-          KF = {},
-          sF = {};
+    function OM(ss, Ms) {
+      var qs;
+      ("greedy" === ss.graph().acyclicer ? dM(ss, (qs = ss, ss => qs.edge(ss).weight)) : function(ss, Ms) {
+        let qs = [],
+          Ps = {},
+          as = {};
 
-        function AF(cF) {
-          Object.hasOwn(sF, cF) || (sF[cF] = !0, KF[cF] = !0, FF.outEdges(cF).forEach((FF => {
-            Object.hasOwn(KF, FF.w) ? IF.push(FF) : AF(FF.w)
-          })), delete KF[cF])
+        function Ys(Ms) {
+          Object.hasOwn(as, Ms) || (as[Ms] = !0, Ps[Ms] = !0, ss.outEdges(Ms).forEach((ss => {
+            Object.hasOwn(Ps, ss.w) ? qs.push(ss) : Ys(ss.w)
+          })), delete Ps[Ms])
         }
 
-        function uF(AF) {
-          var iF;
-          Object.hasOwn(sF, AF) || (sF[AF] = !0, KF[AF] = !0, null == (iF = FF.outEdges(AF)) || iF.forEach((sF => {
-            var iF, bF;
-            Object.hasOwn(KF, sF.w) || (null == (iF = cF.node(AF)) ? void 0 : iF.rank) > (null == (bF = cF.node(sF.w)) ? void 0 : bF.rank) && function(FF, cF, IF) {
-              let KF = new Set;
+        function bs(Ys) {
+          var gs;
+          Object.hasOwn(as, Ys) || (as[Ys] = !0, Ps[Ys] = !0, null == (gs = ss.outEdges(Ys)) || gs.forEach((as => {
+            var gs, vs;
+            Object.hasOwn(Ps, as.w) || (null == (gs = Ms.node(Ys)) ? void 0 : gs.rank) > (null == (vs = Ms.node(as.w)) ? void 0 : vs.rank) && function(ss, Ms, qs) {
+              let Ps = new Set;
 
-              function sF(cF) {
-                var AF;
-                if (FF.sources().includes(cF)) return !0;
-                KF.add(cF);
-                for (let uF of null != (AF = FF.inEdges(cF)) ? AF : [])
-                  if ((uF.v !== IF.v || uF.w !== IF.w) && !KF.has(uF.v) && sF(uF.v)) return !0;
+              function as(Ms) {
+                var Ys;
+                if (ss.sources().includes(Ms)) return !0;
+                Ps.add(Ms);
+                for (let bs of null != (Ys = ss.inEdges(Ms)) ? Ys : [])
+                  if ((bs.v !== qs.v || bs.w !== qs.w) && !Ps.has(bs.v) && as(bs.v)) return !0;
                 return !1
               }
-              return sF(cF)
-            }(FF, sF.w, sF) ? IF.push(sF) : uF(sF.w)
-          })), delete KF[AF])
+              return as(Ms)
+            }(ss, as.w, as) ? qs.push(as) : bs(as.w)
+          })), delete Ps[Ys])
         }
-        let iF = AF;
-        return cF && "function" == typeof cF.node && (iF = uF), FF.sources().forEach(iF), FF.nodes().forEach(iF), IF
-      }(FF, null != cF ? cF : null)).forEach((cF => {
-        let IF = FF.edge(cF);
-        FF.removeEdge(cF), IF.forwardName = cF.name, IF.reversed = !0, FF.setEdge(cF.w, cF.v, IF, vF("rev"))
+        let gs = Ys;
+        return Ms && "function" == typeof Ms.node && (gs = bs), ss.sources().forEach(gs), ss.nodes().forEach(gs), qs
+      }(ss, null != Ms ? Ms : null)).forEach((Ms => {
+        let qs = ss.edge(Ms);
+        ss.removeEdge(Ms), qs.forwardName = Ms.name, qs.reversed = !0, ss.setEdge(Ms.w, Ms.v, qs, MM("rev"))
       }))
     }
 
-    function Yc(FF) {
-      FF.graph().dummyChains = [], FF.edges().forEach((cF => function(FF, cF) {
-        let IF, KF, sF, AF = cF.v,
-          uF = FF.node(AF).rank,
-          iF = cF.w,
-          bF = FF.node(iF).rank,
-          oF = cF.name,
-          rF = FF.edge(cF),
-          GF = rF.labelRank;
-        if (bF === uF + 1) return;
-        for (FF.removeEdge(cF), sF = 0, ++uF; uF < bF; ++sF, ++uF) rF.points = [], KF = {
+    function JM(ss) {
+      ss.graph().dummyChains = [], ss.edges().forEach((Ms => function(ss, Ms) {
+        let qs, Ps, as, Ys = Ms.v,
+          bs = ss.node(Ys).rank,
+          gs = Ms.w,
+          vs = ss.node(gs).rank,
+          Fs = Ms.name,
+          zs = ss.edge(Ms),
+          Xs = zs.labelRank;
+        if (vs === bs + 1) return;
+        for (ss.removeEdge(Ms), as = 0, ++bs; bs < vs; ++as, ++bs) zs.points = [], Ps = {
           width: 0,
           height: 0,
-          edgeLabel: rF,
-          edgeObj: cF,
-          rank: uF
-        }, IF = UF(FF, "edge", KF, "_d"), uF === GF && (KF.width = rF.width, KF.height = rF.height, KF.dummy = "edge-label", KF.labelpos = rF.labelpos), FF.setEdge(AF, IF, {
-          weight: rF.weight
-        }, oF), 0 === sF && FF.graph().dummyChains.push(IF), AF = IF;
-        FF.setEdge(AF, iF, {
-          weight: rF.weight
-        }, oF)
-      }(FF, cF)))
+          edgeLabel: zs,
+          edgeObj: Ms,
+          rank: bs
+        }, qs = ys(ss, "edge", Ps, "_d"), bs === Xs && (Ps.width = zs.width, Ps.height = zs.height, Ps.dummy = "edge-label", Ps.labelpos = zs.labelpos), ss.setEdge(Ys, qs, {
+          weight: zs.weight
+        }, Fs), 0 === as && ss.graph().dummyChains.push(qs), Ys = qs;
+        ss.setEdge(Ys, gs, {
+          weight: zs.weight
+        }, Fs)
+      }(ss, Ms)))
     }
 
-    function zc(FF) {
-      let cF = {};
-      FF.sources().forEach((function IF(KF) {
-        let sF = FF.node(KF);
-        if (Object.hasOwn(cF, KF)) return sF.rank;
-        cF[KF] = !0;
-        let AF = FF.outEdges(KF),
-          uF = AF ? AF.map((cF => null == cF ? Number.POSITIVE_INFINITY : IF(cF.w) - FF.edge(cF).minlen)) : [],
-          iF = NF(Math.min, uF);
-        return iF === Number.POSITIVE_INFINITY && (iF = 0), sF.rank = iF
+    function iM(ss) {
+      let Ms = {};
+      ss.sources().forEach((function qs(Ps) {
+        let as = ss.node(Ps);
+        if (Object.hasOwn(Ms, Ps)) return as.rank;
+        Ms[Ps] = !0;
+        let Ys = ss.outEdges(Ps),
+          bs = Ys ? Ys.map((Ms => null == Ms ? Number.POSITIVE_INFINITY : qs(Ms.w) - ss.edge(Ms).minlen)) : [],
+          gs = Vs(Math.min, bs);
+        return gs === Number.POSITIVE_INFINITY && (gs = 0), as.rank = gs
       }))
     }
 
-    function Bc(FF, cF) {
-      return FF.node(cF.w).rank - FF.node(cF.v).rank - FF.edge(cF).minlen
+    function DM(ss, Ms) {
+      return ss.node(Ms.w).rank - ss.node(Ms.v).rank - ss.edge(Ms).minlen
     }
-    var Jc = function(FF) {
-      let cF = new OF({
+    var tM = function(ss) {
+      let Ms = new Rs({
           directed: !1
         }),
-        IF = FF.nodes();
-      if (0 === IF.length) throw new Error("Graph must have at least one node");
-      let KF, sF, AF = IF[0],
-        uF = FF.nodeCount();
-      for (cF.setNode(AF, {}); Sc(cF, FF) < uF && (KF = Vc(cF, FF), KF);) sF = cF.hasNode(KF.v) ? Bc(FF, KF) : -Bc(FF, KF), tc(cF, FF, sF);
-      return cF
+        qs = ss.nodes();
+      if (0 === qs.length) throw new Error("Graph must have at least one node");
+      let Ps, as, Ys = qs[0],
+        bs = ss.nodeCount();
+      for (Ms.setNode(Ys, {}); GM(Ms, ss) < bs && (Ps = ZM(Ms, ss), Ps);) as = Ms.hasNode(Ps.v) ? DM(ss, Ps) : -DM(ss, Ps), UM(Ms, ss, as);
+      return Ms
     };
 
-    function Sc(FF, cF) {
-      return FF.nodes().forEach((function IF(KF) {
-        let sF = cF.nodeEdges(KF);
-        sF && sF.forEach((sF => {
-          let AF = sF.v,
-            uF = KF === AF ? sF.w : AF;
-          !FF.hasNode(uF) && !Bc(cF, sF) && (FF.setNode(uF, {}), FF.setEdge(KF, uF, {}), IF(uF))
+    function GM(ss, Ms) {
+      return ss.nodes().forEach((function qs(Ps) {
+        let as = Ms.nodeEdges(Ps);
+        as && as.forEach((as => {
+          let Ys = as.v,
+            bs = Ps === Ys ? as.w : Ys;
+          !ss.hasNode(bs) && !DM(Ms, as) && (ss.setNode(bs, {}), ss.setEdge(Ps, bs, {}), qs(bs))
         }))
-      })), FF.nodeCount()
+      })), ss.nodeCount()
     }
 
-    function Vc(FF, cF) {
-      return cF.edges().reduce(((IF, KF) => {
-        let sF = Number.POSITIVE_INFINITY;
-        return FF.hasNode(KF.v) !== FF.hasNode(KF.w) && (sF = Bc(cF, KF)), sF < IF[0] ? [sF, KF] : IF
+    function ZM(ss, Ms) {
+      return Ms.edges().reduce(((qs, Ps) => {
+        let as = Number.POSITIVE_INFINITY;
+        return ss.hasNode(Ps.v) !== ss.hasNode(Ps.w) && (as = DM(Ms, Ps)), as < qs[0] ? [as, Ps] : qs
       }), [Number.POSITIVE_INFINITY, null])[1]
     }
 
-    function tc(FF, cF, IF) {
-      FF.nodes().forEach((FF => cF.node(FF).rank += IF))
+    function UM(ss, Ms, qs) {
+      ss.nodes().forEach((ss => Ms.node(ss).rank += qs))
     }
     var {
-      preorder: Rc,
-      postorder: pc
-    } = JF, fc = Mc;
+      preorder: QM,
+      postorder: WM
+    } = Ds, EM = cM;
 
-    function Mc(FF) {
-      FF = function(FF) {
-        let cF = (new OF).setGraph(FF.graph());
-        return FF.nodes().forEach((IF => cF.setNode(IF, FF.node(IF)))), FF.edges().forEach((IF => {
-          let KF = cF.edge(IF.v, IF.w) || {
+    function cM(ss) {
+      ss = function(ss) {
+        let Ms = (new Rs).setGraph(ss.graph());
+        return ss.nodes().forEach((qs => Ms.setNode(qs, ss.node(qs)))), ss.edges().forEach((qs => {
+          let Ps = Ms.edge(qs.v, qs.w) || {
               weight: 0,
               minlen: 1
             },
-            sF = FF.edge(IF);
-          cF.setEdge(IF.v, IF.w, {
-            weight: KF.weight + sF.weight,
-            minlen: Math.max(KF.minlen, sF.minlen)
+            as = ss.edge(qs);
+          Ms.setEdge(qs.v, qs.w, {
+            weight: Ps.weight + as.weight,
+            minlen: Math.max(Ps.minlen, as.minlen)
           })
-        })), cF
-      }(FF), zc(FF);
-      let cF, IF, KF = Jc(FF);
-      for (Lc(KF), ec(KF, FF); cF = xc(KF);) IF = ac(KF, FF, cF), qc(KF, FF, cF, IF)
+        })), Ms
+      }(ss), iM(ss);
+      let Ms, qs, Ps = tM(ss);
+      for (HM(Ps), SM(Ps, ss); Ms = nM(Ps);) qs = IM(Ps, ss, Ms), kM(Ps, ss, Ms, qs)
     }
 
-    function ec(FF, cF) {
-      let IF = pc(FF, FF.nodes());
-      IF = IF.slice(0, IF.length - 1), IF.forEach((IF => function(FF, cF, IF) {
-        let KF = FF.node(IF).parent,
-          sF = FF.edge(IF, KF);
-        sF.cutvalue = Dc(FF, cF, IF)
-      }(FF, cF, IF)))
+    function SM(ss, Ms) {
+      let qs = WM(ss, ss.nodes());
+      qs = qs.slice(0, qs.length - 1), qs.forEach((qs => function(ss, Ms, qs) {
+        let Ps = ss.node(qs).parent,
+          as = ss.edge(qs, Ps);
+        as.cutvalue = pM(ss, Ms, qs)
+      }(ss, Ms, qs)))
     }
 
-    function Dc(FF, cF, IF) {
-      let KF = FF.node(IF).parent,
-        sF = !0,
-        AF = cF.edge(IF, KF),
-        uF = 0;
-      AF || (sF = !1, AF = cF.edge(KF, IF)), uF = AF.weight;
-      let iF = cF.nodeEdges(IF);
-      return iF && iF.forEach((AF => {
-        let iF = AF.v === IF,
-          bF = iF ? AF.w : AF.v;
-        if (bF !== KF) {
-          let KF = iF === sF,
-            oF = cF.edge(AF).weight;
-          if (uF += KF ? oF : -oF, function(FF, cF, IF) {
-              return FF.hasEdge(cF, IF)
-            }(FF, IF, bF)) {
-            let cF = FF.edge(IF, bF).cutvalue;
-            uF += KF ? -cF : cF
+    function pM(ss, Ms, qs) {
+      let Ps = ss.node(qs).parent,
+        as = !0,
+        Ys = Ms.edge(qs, Ps),
+        bs = 0;
+      Ys || (as = !1, Ys = Ms.edge(Ps, qs)), bs = Ys.weight;
+      let gs = Ms.nodeEdges(qs);
+      return gs && gs.forEach((Ys => {
+        let gs = Ys.v === qs,
+          vs = gs ? Ys.w : Ys.v;
+        if (vs !== Ps) {
+          let Ps = gs === as,
+            Fs = Ms.edge(Ys).weight;
+          if (bs += Ps ? Fs : -Fs, function(ss, Ms, qs) {
+              return ss.hasEdge(Ms, qs)
+            }(ss, qs, vs)) {
+            let Ms = ss.edge(qs, vs).cutvalue;
+            bs += Ps ? -Ms : Ms
           }
         }
-      })), uF
+      })), bs
     }
 
-    function Lc(FF, cF) {
-      arguments.length < 2 && (cF = FF.nodes()[0]), Cc(FF, {}, 1, cF)
+    function HM(ss, Ms) {
+      arguments.length < 2 && (Ms = ss.nodes()[0]), KM(ss, {}, 1, Ms)
     }
 
-    function Cc(FF, cF, IF, KF, sF) {
-      let AF = IF,
-        uF = FF.node(KF);
-      cF[KF] = !0;
-      let iF = FF.neighbors(KF);
-      return iF && iF.forEach((sF => {
-        Object.hasOwn(cF, sF) || (IF = Cc(FF, cF, IF, sF, KF))
-      })), uF.low = AF, uF.lim = IF++, sF ? uF.parent = sF : delete uF.parent, IF
+    function KM(ss, Ms, qs, Ps, as) {
+      let Ys = qs,
+        bs = ss.node(Ps);
+      Ms[Ps] = !0;
+      let gs = ss.neighbors(Ps);
+      return gs && gs.forEach((as => {
+        Object.hasOwn(Ms, as) || (qs = KM(ss, Ms, qs, as, Ps))
+      })), bs.low = Ys, bs.lim = qs++, as ? bs.parent = as : delete bs.parent, qs
     }
 
-    function xc(FF) {
-      return FF.edges().find((cF => FF.edge(cF).cutvalue < 0))
+    function nM(ss) {
+      return ss.edges().find((Ms => ss.edge(Ms).cutvalue < 0))
     }
 
-    function ac(FF, cF, IF) {
-      let KF = IF.v,
-        sF = IF.w;
-      cF.hasEdge(KF, sF) || (KF = IF.w, sF = IF.v);
-      let AF = FF.node(KF),
-        uF = FF.node(sF),
-        iF = AF,
-        bF = !1;
-      return AF.lim > uF.lim && (iF = uF, bF = !0), cF.edges().filter((cF => bF === Pc(FF, FF.node(cF.v), iF) && bF !== Pc(FF, FF.node(cF.w), iF))).reduce(((FF, IF) => Bc(cF, IF) < Bc(cF, FF) ? IF : FF))
+    function IM(ss, Ms, qs) {
+      let Ps = qs.v,
+        as = qs.w;
+      Ms.hasEdge(Ps, as) || (Ps = qs.w, as = qs.v);
+      let Ys = ss.node(Ps),
+        bs = ss.node(as),
+        gs = Ys,
+        vs = !1;
+      return Ys.lim > bs.lim && (gs = bs, vs = !0), Ms.edges().filter((Ms => vs === xM(ss, ss.node(Ms.v), gs) && vs !== xM(ss, ss.node(Ms.w), gs))).reduce(((ss, qs) => DM(Ms, qs) < DM(Ms, ss) ? qs : ss))
     }
 
-    function qc(FF, cF, IF, KF) {
-      let sF = IF.v,
-        AF = IF.w;
-      FF.removeEdge(sF, AF), FF.setEdge(KF.v, KF.w, {}), Lc(FF), ec(FF, cF),
-        function(FF, cF) {
-          let IF = FF.nodes().find((cF => !FF.node(cF).parent));
-          if (!IF) return;
-          let KF = Rc(FF, [IF]);
-          KF = KF.slice(1), KF.forEach((IF => {
-            let KF = FF.node(IF).parent,
-              sF = cF.edge(IF, KF),
-              AF = !1;
-            sF || (sF = cF.edge(KF, IF), AF = !0), cF.node(IF).rank = cF.node(KF).rank + (AF ? sF.minlen : -sF.minlen)
+    function kM(ss, Ms, qs, Ps) {
+      let as = qs.v,
+        Ys = qs.w;
+      ss.removeEdge(as, Ys), ss.setEdge(Ps.v, Ps.w, {}), HM(ss), SM(ss, Ms),
+        function(ss, Ms) {
+          let qs = ss.nodes().find((Ms => !ss.node(Ms).parent));
+          if (!qs) return;
+          let Ps = QM(ss, [qs]);
+          Ps = Ps.slice(1), Ps.forEach((qs => {
+            let Ps = ss.node(qs).parent,
+              as = Ms.edge(qs, Ps),
+              Ys = !1;
+            as || (as = Ms.edge(Ps, qs), Ys = !0), Ms.node(qs).rank = Ms.node(Ps).rank + (Ys ? as.minlen : -as.minlen)
           }))
-        }(FF, cF)
+        }(ss, Ms)
     }
 
-    function Pc(FF, cF, IF) {
-      return IF.low <= cF.lim && cF.lim <= IF.lim
+    function xM(ss, Ms, qs) {
+      return qs.low <= Ms.lim && Ms.lim <= qs.lim
     }
-    Mc.initLowLimValues = Lc, Mc.initCutValues = ec, Mc.calcCutValue = Dc, Mc.leaveEdge = xc, Mc.enterEdge = ac, Mc.exchangeEdges = qc;
-    var Tc = function(FF) {
-      let cF = FF.graph().ranker;
-      if ("function" == typeof cF) return cF(FF);
-      switch (cF) {
+    cM.initLowLimValues = HM, cM.initCutValues = SM, cM.calcCutValue = pM, cM.leaveEdge = nM, cM.enterEdge = IM, cM.exchangeEdges = kM;
+    var LM = function(ss) {
+      let Ms = ss.graph().ranker;
+      if ("function" == typeof Ms) return Ms(ss);
+      switch (Ms) {
         case "network-simplex":
         default:
-          Xc(FF);
+          lM(ss);
           break;
         case "tight-tree":
-          ! function(FF) {
-            zc(FF), Jc(FF)
-          }(FF);
+          ! function(ss) {
+            iM(ss), tM(ss)
+          }(ss);
           break;
         case "longest-path":
-          dc(FF);
+          TM(ss);
         case "none":
       }
     };
-    var dc = zc;
+    var TM = iM;
 
-    function Xc(FF) {
-      fc(FF)
+    function lM(ss) {
+      EM(ss)
     }
-    var yc = function(FF) {
-      let cF = function(FF) {
-          let cF = {},
-            IF = 0;
+    var AM = function(ss) {
+      let Ms = function(ss) {
+          let Ms = {},
+            qs = 0;
 
-          function KF(sF) {
-            let AF = IF;
-            FF.children(sF).forEach(KF), cF[sF] = {
-              low: AF,
-              lim: IF++
+          function Ps(as) {
+            let Ys = qs;
+            ss.children(as).forEach(Ps), Ms[as] = {
+              low: Ys,
+              lim: qs++
             }
           }
-          return FF.children(Kc).forEach(KF), cF
-        }(FF),
-        IF = FF.graph();
-      if (!Array.isArray(IF.dummyChains)) return;
-      IF.dummyChains.forEach((IF => {
-        let KF = FF.node(IF),
-          sF = KF.edgeObj,
-          AF = function(FF, cF, IF, KF) {
-            let sF, AF = [],
-              uF = [],
-              iF = Math.min(cF[IF].low, cF[KF].low),
-              bF = Math.max(cF[IF].lim, cF[KF].lim);
-            sF = IF;
+          return ss.children(YM).forEach(Ps), Ms
+        }(ss),
+        qs = ss.graph();
+      if (!Array.isArray(qs.dummyChains)) return;
+      qs.dummyChains.forEach((qs => {
+        let Ps = ss.node(qs),
+          as = Ps.edgeObj,
+          Ys = function(ss, Ms, qs, Ps) {
+            let as, Ys = [],
+              bs = [],
+              gs = Math.min(Ms[qs].low, Ms[Ps].low),
+              vs = Math.max(Ms[qs].lim, Ms[Ps].lim);
+            as = qs;
             do {
-              sF = FF.parent(sF), AF.push(sF)
-            } while (sF && (cF[sF].low > iF || bF > cF[sF].lim));
-            let oF = sF,
-              rF = KF;
+              as = ss.parent(as), Ys.push(as)
+            } while (as && (Ms[as].low > gs || vs > Ms[as].lim));
+            let Fs = as,
+              zs = Ps;
             for (;
-              (rF = FF.parent(rF)) !== oF;) uF.push(rF);
+              (zs = ss.parent(zs)) !== Fs;) bs.push(zs);
             return {
-              path: AF.concat(uF.reverse()),
-              lca: oF
+              path: Ys.concat(bs.reverse()),
+              lca: Fs
             }
-          }(FF, cF, sF.v, sF.w),
-          uF = AF.path,
-          iF = AF.lca,
-          bF = 0,
-          oF = uF[bF],
-          rF = !0;
-        for (; IF !== sF.w;) {
-          if (KF = FF.node(IF), rF) {
+          }(ss, Ms, as.v, as.w),
+          bs = Ys.path,
+          gs = Ys.lca,
+          vs = 0,
+          Fs = bs[vs],
+          zs = !0;
+        for (; qs !== as.w;) {
+          if (Ps = ss.node(qs), zs) {
             for (;
-              (oF = uF[bF]) !== iF && FF.node(oF).maxRank < KF.rank;) bF++;
-            oF === iF && (rF = !1)
+              (Fs = bs[vs]) !== gs && ss.node(Fs).maxRank < Ps.rank;) vs++;
+            Fs === gs && (zs = !1)
           }
-          if (!rF) {
-            for (; bF < uF.length - 1 && FF.node(uF[bF + 1]).minRank <= KF.rank;) bF++;
-            oF = uF[bF]
+          if (!zs) {
+            for (; vs < bs.length - 1 && ss.node(bs[vs + 1]).minRank <= Ps.rank;) vs++;
+            Fs = bs[vs]
           }
-          void 0 !== oF && FF.setParent(IF, oF), IF = FF.successors(IF)[0]
+          void 0 !== Fs && ss.setParent(qs, Fs), qs = ss.successors(qs)[0]
         }
       }))
     };
 
-    function lc(FF) {
-      let cF = UF(FF, "root", {}, "_root"),
-        IF = function(FF) {
-          let cF = {};
+    function fM(ss) {
+      let Ms = ys(ss, "root", {}, "_root"),
+        qs = function(ss) {
+          let Ms = {};
 
-          function IF(KF, sF) {
-            let AF = FF.children(KF);
-            AF && AF.length && AF.forEach((FF => IF(FF, sF + 1))), cF[KF] = sF
+          function qs(Ps, as) {
+            let Ys = ss.children(Ps);
+            Ys && Ys.length && Ys.forEach((ss => qs(ss, as + 1))), Ms[Ps] = as
           }
-          return FF.children(Kc).forEach((FF => IF(FF, 1))), cF
-        }(FF),
-        KF = Object.values(IF),
-        sF = NF(Math.max, KF) - 1,
-        AF = 2 * sF + 1;
-      FF.graph().nestingRoot = cF, FF.edges().forEach((cF => FF.edge(cF).minlen *= AF));
-      let uF = function(FF) {
-        return FF.edges().reduce(((cF, IF) => cF + FF.edge(IF).weight), 0)
-      }(FF) + 1;
-      FF.children(Kc).forEach((KF => {
-        Hc(FF, cF, AF, uF, sF, IF, KF)
-      })), FF.graph().nodeRankFactor = AF
+          return ss.children(YM).forEach((ss => qs(ss, 1))), Ms
+        }(ss),
+        Ps = Object.values(qs),
+        as = Vs(Math.max, Ps) - 1,
+        Ys = 2 * as + 1;
+      ss.graph().nestingRoot = Ms, ss.edges().forEach((Ms => ss.edge(Ms).minlen *= Ys));
+      let bs = function(ss) {
+        return ss.edges().reduce(((Ms, qs) => Ms + ss.edge(qs).weight), 0)
+      }(ss) + 1;
+      ss.children(YM).forEach((Ps => {
+        RM(ss, Ms, Ys, bs, as, qs, Ps)
+      })), ss.graph().nodeRankFactor = Ys
     }
 
-    function Hc(FF, cF, IF, KF, sF, AF, uF) {
-      var iF;
-      let bF = FF.children(uF);
-      if (!bF.length) return void(uF !== cF && FF.setEdge(cF, uF, {
+    function RM(ss, Ms, qs, Ps, as, Ys, bs) {
+      var gs;
+      let vs = ss.children(bs);
+      if (!vs.length) return void(bs !== Ms && ss.setEdge(Ms, bs, {
         weight: 0,
-        minlen: IF
+        minlen: qs
       }));
-      let oF = ZF(FF, "_bt"),
-        rF = ZF(FF, "_bb"),
-        GF = FF.node(uF);
-      FF.setParent(oF, uF), GF.borderTop = oF, FF.setParent(rF, uF), GF.borderBottom = rF, bF.forEach((iF => {
-        var bF;
-        Hc(FF, cF, IF, KF, sF, AF, iF);
-        let GF = FF.node(iF),
-          kF = GF.borderTop ? GF.borderTop : iF,
-          QF = GF.borderBottom ? GF.borderBottom : iF,
-          YF = GF.borderTop ? KF : 2 * KF,
-          zF = kF !== QF ? 1 : sF - (null != (bF = AF[uF]) ? bF : 0) + 1;
-        FF.setEdge(oF, kF, {
-          weight: YF,
-          minlen: zF,
+      let Fs = Ns(ss, "_bt"),
+        zs = Ns(ss, "_bb"),
+        Xs = ss.node(bs);
+      ss.setParent(Fs, bs), Xs.borderTop = Fs, ss.setParent(zs, bs), Xs.borderBottom = zs, vs.forEach((gs => {
+        var vs;
+        RM(ss, Ms, qs, Ps, as, Ys, gs);
+        let Xs = ss.node(gs),
+          ds = Xs.borderTop ? Xs.borderTop : gs,
+          os = Xs.borderBottom ? Xs.borderBottom : gs,
+          Bs = Xs.borderTop ? Ps : 2 * Ps,
+          Os = ds !== os ? 1 : as - (null != (vs = Ys[bs]) ? vs : 0) + 1;
+        ss.setEdge(Fs, ds, {
+          weight: Bs,
+          minlen: Os,
           nestingEdge: !0
-        }), FF.setEdge(QF, rF, {
-          weight: YF,
-          minlen: zF,
+        }), ss.setEdge(os, zs, {
+          weight: Bs,
+          minlen: Os,
           nestingEdge: !0
         })
-      })), FF.parent(uF) || FF.setEdge(cF, oF, {
+      })), ss.parent(bs) || ss.setEdge(Ms, Fs, {
         weight: 0,
-        minlen: sF + (null != (iF = AF[uF]) ? iF : 0)
+        minlen: as + (null != (gs = Ys[bs]) ? gs : 0)
       })
     }
-    var Oc = function(FF) {
-      FF.children(Kc).forEach((function cF(IF) {
-        let KF = FF.children(IF),
-          sF = FF.node(IF);
-        if (KF.length && KF.forEach(cF), sF && Object.hasOwn(sF, "minRank")) {
-          sF.borderLeft = [], sF.borderRight = [];
-          for (let cF = sF.minRank, KF = sF.maxRank + 1; cF < KF; ++cF) Uc(FF, "borderLeft", "_bl", IF, sF, cF), Uc(FF, "borderRight", "_br", IF, sF, cF)
+    var yM = function(ss) {
+      ss.children(YM).forEach((function Ms(qs) {
+        let Ps = ss.children(qs),
+          as = ss.node(qs);
+        if (Ps.length && Ps.forEach(Ms), as && Object.hasOwn(as, "minRank")) {
+          as.borderLeft = [], as.borderRight = [];
+          for (let Ms = as.minRank, Ps = as.maxRank + 1; Ms < Ps; ++Ms) CM(ss, "borderLeft", "_bl", qs, as, Ms), CM(ss, "borderRight", "_br", qs, as, Ms)
         }
       }))
     };
 
-    function Uc(FF, cF, IF, KF, sF, AF) {
-      let uF = {
+    function CM(ss, Ms, qs, Ps, as, Ys) {
+      let bs = {
           width: 0,
           height: 0,
-          rank: AF,
-          borderType: cF
+          rank: Ys,
+          borderType: Ms
         },
-        iF = sF[cF][AF - 1],
-        bF = UF(FF, "border", uF, IF);
-      sF[cF][AF] = bF, FF.setParent(bF, KF), iF && FF.setEdge(iF, bF, {
+        gs = as[Ms][Ys - 1],
+        vs = ys(ss, "border", bs, qs);
+      as[Ms][Ys] = vs, ss.setParent(vs, Ps), gs && ss.setEdge(gs, vs, {
         weight: 1
       })
     }
 
-    function hc(FF) {
-      var cF;
-      let IF = null == (cF = FF.graph().rankdir) ? void 0 : cF.toLowerCase();
-      ("bt" === IF || "rl" === IF) && function(FF) {
-        FF.nodes().forEach((cF => Zc(FF.node(cF)))), FF.edges().forEach((cF => {
-          var IF;
-          let KF = FF.edge(cF);
-          null == (IF = KF.points) || IF.forEach(Zc), Object.hasOwn(KF, "y") && Zc(KF)
+    function eM(ss) {
+      var Ms;
+      let qs = null == (Ms = ss.graph().rankdir) ? void 0 : Ms.toLowerCase();
+      ("bt" === qs || "rl" === qs) && function(ss) {
+        ss.nodes().forEach((Ms => uM(ss.node(Ms)))), ss.edges().forEach((Ms => {
+          var qs;
+          let Ps = ss.edge(Ms);
+          null == (qs = Ps.points) || qs.forEach(uM), Object.hasOwn(Ps, "y") && uM(Ps)
         }))
-      }(FF), ("lr" === IF || "rl" === IF) && (function(FF) {
-        FF.nodes().forEach((cF => jc(FF.node(cF)))), FF.edges().forEach((cF => {
-          var IF;
-          let KF = FF.edge(cF);
-          null == (IF = KF.points) || IF.forEach(jc), Object.hasOwn(KF, "x") && jc(KF)
+      }(ss), ("lr" === qs || "rl" === qs) && (function(ss) {
+        ss.nodes().forEach((Ms => VM(ss.node(Ms)))), ss.edges().forEach((Ms => {
+          var qs;
+          let Ps = ss.edge(Ms);
+          null == (qs = Ps.points) || qs.forEach(VM), Object.hasOwn(Ps, "x") && VM(Ps)
         }))
-      }(FF), mc(FF))
+      }(ss), hM(ss))
     }
 
-    function mc(FF) {
-      FF.nodes().forEach((cF => nc(FF.node(cF)))), FF.edges().forEach((cF => nc(FF.edge(cF))))
+    function hM(ss) {
+      ss.nodes().forEach((Ms => NM(ss.node(Ms)))), ss.edges().forEach((Ms => NM(ss.edge(Ms))))
     }
 
-    function nc(FF) {
-      let cF = FF.width;
-      FF.width = FF.height, FF.height = cF
+    function NM(ss) {
+      let Ms = ss.width;
+      ss.width = ss.height, ss.height = Ms
     }
 
-    function Zc(FF) {
-      FF.y = -FF.y
+    function uM(ss) {
+      ss.y = -ss.y
     }
 
-    function jc(FF) {
-      let cF = FF.x;
-      FF.x = FF.y, FF.y = cF
+    function VM(ss) {
+      let Ms = ss.x;
+      ss.x = ss.y, ss.y = Ms
     }
 
-    function Nc(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        IF = {},
-        KF = FF.nodes().filter((cF => !FF.children(cF).length)),
-        sF = KF.map((cF => FF.node(cF).rank)),
-        AF = Fc(NF(Math.max, sF) + 1).map((() => []));
-      return KF.sort(((cF, IF) => FF.node(cF).rank - FF.node(IF).rank)).forEach((function KF(sF) {
-        if (IF[sF]) return;
-        IF[sF] = !0;
-        let uF = FF.node(sF);
-        AF[uF.rank].push(sF);
-        let iF = FF.successors(sF);
-        iF && [...iF].sort(((IF, KF) => function(IF, KF) {
-          let sF = FF.node(IF),
-            AF = FF.node(KF);
-          return sc(cF, sF, AF)
-        }(IF, KF))).forEach(KF)
-      })), AF
+    function wM(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        qs = {},
+        Ps = ss.nodes().filter((Ms => !ss.children(Ms).length)),
+        as = Ps.map((Ms => ss.node(Ms).rank)),
+        Ys = qM(Vs(Math.max, as) + 1).map((() => []));
+      return Ps.sort(((Ms, qs) => ss.node(Ms).rank - ss.node(qs).rank)).forEach((function Ps(as) {
+        if (qs[as]) return;
+        qs[as] = !0;
+        let bs = ss.node(as);
+        Ys[bs.rank].push(as);
+        let gs = ss.successors(as);
+        gs && [...gs].sort(((qs, Ps) => function(qs, Ps) {
+          let as = ss.node(qs),
+            Ys = ss.node(Ps);
+          return bM(Ms, as, Ys)
+        }(qs, Ps))).forEach(Ps)
+      })), Ys
     }
 
-    function wc(FF, cF) {
-      let IF = 0;
-      for (let KF = 1; KF < cF.length; ++KF) IF += Ec(FF, cF[KF - 1], cF[KF]);
-      return IF
+    function rM(ss, Ms) {
+      let qs = 0;
+      for (let Ps = 1; Ps < Ms.length; ++Ps) qs += jM(ss, Ms[Ps - 1], Ms[Ps]);
+      return qs
     }
 
-    function Ec(FF, cF, IF) {
-      let KF = function(FF, cF) {
-          return FF.reduce(((FF, IF, KF) => (FF[IF] = cF[KF], FF)), {})
-        }(IF, IF.map(((FF, cF) => cF))),
-        sF = cF.flatMap((cF => {
-          let IF = FF.outEdges(cF);
-          return IF ? IF.map((cF => ({
-            pos: KF[cF.w],
-            weight: FF.edge(cF).weight
-          }))).sort(((FF, cF) => FF.pos - cF.pos)) : []
+    function jM(ss, Ms, qs) {
+      let Ps = function(ss, Ms) {
+          return ss.reduce(((ss, qs, Ps) => (ss[qs] = Ms[Ps], ss)), {})
+        }(qs, qs.map(((ss, Ms) => Ms))),
+        as = Ms.flatMap((Ms => {
+          let qs = ss.outEdges(Ms);
+          return qs ? qs.map((Ms => ({
+            pos: Ps[Ms.w],
+            weight: ss.edge(Ms).weight
+          }))).sort(((ss, Ms) => ss.pos - Ms.pos)) : []
         })),
-        AF = 1;
-      for (; AF < IF.length;) AF <<= 1;
-      let uF = 2 * AF - 1;
-      AF -= 1;
-      let iF = new Array(uF).fill(0),
-        bF = 0;
-      return sF.forEach((FF => {
-        let cF = FF.pos + AF;
-        iF[cF] += FF.weight;
-        let IF = 0;
-        for (; cF > 0;) cF % 2 && (IF += iF[cF + 1]), cF = cF - 1 >> 1, iF[cF] += FF.weight;
-        bF += FF.weight * IF
-      })), bF
+        Ys = 1;
+      for (; Ys < qs.length;) Ys <<= 1;
+      let bs = 2 * Ys - 1;
+      Ys -= 1;
+      let gs = new Array(bs).fill(0),
+        vs = 0;
+      return as.forEach((ss => {
+        let Ms = ss.pos + Ys;
+        gs[Ms] += ss.weight;
+        let qs = 0;
+        for (; Ms > 0;) Ms % 2 && (qs += gs[Ms + 1]), Ms = Ms - 1 >> 1, gs[Ms] += ss.weight;
+        vs += ss.weight * qs
+      })), vs
     }
 
-    function gc(FF, cF) {
-      let IF = {};
-      return FF.forEach(((FF, cF) => {
-          let KF = {
+    function mM(ss, Ms) {
+      let qs = {};
+      return ss.forEach(((ss, Ms) => {
+          let Ps = {
             indegree: 0,
             in: [],
             out: [],
-            vs: [FF.v],
-            i: cF
+            vs: [ss.v],
+            i: Ms
           };
-          void 0 !== FF.barycenter && (KF.barycenter = FF.barycenter, KF.weight = FF.weight), IF[FF.v] = KF
-        })), cF.edges().forEach((FF => {
-          let cF = IF[FF.v],
-            KF = IF[FF.w];
-          void 0 !== cF && void 0 !== KF && (KF.indegree++, cF.out.push(KF))
+          void 0 !== ss.barycenter && (Ps.barycenter = ss.barycenter, Ps.weight = ss.weight), qs[ss.v] = Ps
+        })), Ms.edges().forEach((ss => {
+          let Ms = qs[ss.v],
+            Ps = qs[ss.w];
+          void 0 !== Ms && void 0 !== Ps && (Ps.indegree++, Ms.out.push(Ps))
         })),
-        function(FF) {
-          let cF = [];
+        function(ss) {
+          let Ms = [];
 
-          function IF(FF) {
-            return cF => {
-              cF.merged || (void 0 === cF.barycenter || void 0 === FF.barycenter || cF.barycenter >= FF.barycenter) && function(FF, cF) {
-                let IF = 0,
-                  KF = 0;
-                FF.weight && (IF += FF.barycenter * FF.weight, KF += FF.weight), cF.weight && (IF += cF.barycenter * cF.weight, KF += cF.weight), FF.vs = cF.vs.concat(FF.vs), FF.barycenter = IF / KF, FF.weight = KF, FF.i = Math.min(cF.i, FF.i), cF.merged = !0
-              }(FF, cF)
+          function qs(ss) {
+            return Ms => {
+              Ms.merged || (void 0 === Ms.barycenter || void 0 === ss.barycenter || Ms.barycenter >= ss.barycenter) && function(ss, Ms) {
+                let qs = 0,
+                  Ps = 0;
+                ss.weight && (qs += ss.barycenter * ss.weight, Ps += ss.weight), Ms.weight && (qs += Ms.barycenter * Ms.weight, Ps += Ms.weight), ss.vs = Ms.vs.concat(ss.vs), ss.barycenter = qs / Ps, ss.weight = Ps, ss.i = Math.min(Ms.i, ss.i), Ms.merged = !0
+              }(ss, Ms)
             }
           }
 
-          function KF(cF) {
-            return IF => {
-              IF.in.push(cF), 0 === --IF.indegree && FF.push(IF)
+          function Ps(Ms) {
+            return qs => {
+              qs.in.push(Ms), 0 === --qs.indegree && ss.push(qs)
             }
           }
-          for (; FF.length;) {
-            let sF = FF.pop();
-            cF.push(sF), sF.in.reverse().forEach(IF(sF)), sF.out.forEach(KF(sF))
+          for (; ss.length;) {
+            let as = ss.pop();
+            Ms.push(as), as.in.reverse().forEach(qs(as)), as.out.forEach(Ps(as))
           }
-          return cF.filter((FF => !FF.merged)).map((FF => cc(FF, ["vs", "i", "barycenter", "weight"])))
-        }(Object.values(IF).filter((FF => !FF.indegree)))
+          return Ms.filter((ss => !ss.merged)).map((ss => PM(ss, ["vs", "i", "barycenter", "weight"])))
+        }(Object.values(qs).filter((ss => !ss.indegree)))
     }
 
-    function Wc(FF, cF, IF, KF, sF) {
-      let AF = {},
-        uF = null,
-        iF = null,
-        bF = sF;
-      "boolean" == typeof cF ? (bF = cF, AF = {}) : cF && (AF = cF, uF = null != IF ? IF : null, iF = null != KF ? KF : null);
-      let oF = function(FF, cF) {
-          let IF = {
+    function sq(ss, Ms, qs, Ps, as) {
+      let Ys = {},
+        bs = null,
+        gs = null,
+        vs = as;
+      "boolean" == typeof Ms ? (vs = Ms, Ys = {}) : Ms && (Ys = Ms, bs = null != qs ? qs : null, gs = null != Ps ? Ps : null);
+      let Fs = function(ss, Ms) {
+          let qs = {
             lhs: [],
             rhs: []
           };
-          return FF.forEach((FF => {
-            cF(FF) ? IF.lhs.push(FF) : IF.rhs.push(FF)
-          })), IF
-        }(FF, (FF => Object.hasOwn(FF, "barycenter"))),
-        rF = oF.lhs,
-        GF = oF.rhs.sort(((FF, cF) => cF.i - FF.i)),
-        kF = [],
-        QF = 0,
-        YF = 0,
-        zF = 0;
-      rF.sort(function(FF, cF, IF) {
-        return (KF, sF) => {
-          if (KF.barycenter < sF.barycenter) return -1;
-          if (KF.barycenter > sF.barycenter) return 1;
-          if (FF && ("string" == typeof KF.vs[0] || "string" == typeof sF.vs[0])) {
-            let IF = FF.node(KF.vs[0]),
-              AF = FF.node(sF.vs[0]),
-              uF = sc(cF, IF, AF);
-            if (0 !== uF) return uF
+          return ss.forEach((ss => {
+            Ms(ss) ? qs.lhs.push(ss) : qs.rhs.push(ss)
+          })), qs
+        }(ss, (ss => Object.hasOwn(ss, "barycenter"))),
+        zs = Fs.lhs,
+        Xs = Fs.rhs.sort(((ss, Ms) => Ms.i - ss.i)),
+        ds = [],
+        os = 0,
+        Bs = 0,
+        Os = 0;
+      zs.sort(function(ss, Ms, qs) {
+        return (Ps, as) => {
+          if (Ps.barycenter < as.barycenter) return -1;
+          if (Ps.barycenter > as.barycenter) return 1;
+          if (ss && ("string" == typeof Ps.vs[0] || "string" == typeof as.vs[0])) {
+            let qs = ss.node(Ps.vs[0]),
+              Ys = ss.node(as.vs[0]),
+              bs = bM(Ms, qs, Ys);
+            if (0 !== bs) return bs
           }
-          return IF ? sF.i - KF.i : KF.i - sF.i
+          return qs ? as.i - Ps.i : Ps.i - as.i
         }
-      }(iF, uF, !!bF));
-      for (let [JF, SF] of Object.entries(AF)) {
-        let FF = rF.findIndex((FF => FF.vs[0] === JF));
-        rF.splice(FF + 1, 0, SF)
+      }(gs, bs, !!vs));
+      for (let [Ds, ts] of Object.entries(Ys)) {
+        let ss = zs.findIndex((ss => ss.vs[0] === Ds));
+        zs.splice(ss + 1, 0, ts)
       }
-      zF = vc(kF, GF, zF), rF.forEach((FF => {
-        zF += FF.vs.length, kF.push(FF.vs), QF += FF.barycenter * FF.weight, YF += FF.weight, zF = vc(kF, GF, zF)
+      Os = Mq(ds, Xs, Os), zs.forEach((ss => {
+        Os += ss.vs.length, ds.push(ss.vs), os += ss.barycenter * ss.weight, Bs += ss.weight, Os = Mq(ds, Xs, Os)
       }));
-      let BF = {
-        vs: kF.flat(1)
+      let is = {
+        vs: ds.flat(1)
       };
-      return YF && (BF.barycenter = QF / YF, BF.weight = YF), BF
+      return Bs && (is.barycenter = os / Bs, is.weight = Bs), is
     }
 
-    function vc(FF, cF, IF) {
-      let KF;
-      for (; cF.length && (KF = cF[cF.length - 1]).i <= IF;) cF.pop(), FF.push(KF.vs), IF++;
-      return IF
+    function Mq(ss, Ms, qs) {
+      let Ps;
+      for (; Ms.length && (Ps = Ms[Ms.length - 1]).i <= qs;) Ms.pop(), ss.push(Ps.vs), qs++;
+      return qs
     }
 
-    function FI(FF, cF, IF, KF, sF) {
-      var AF, uF, iF, bF, oF, rF, GF, kF, QF, YF, zF;
-      let BF = null,
-        JF = sF;
-      "boolean" == typeof KF ? (JF = KF, BF = null) : void 0 !== KF && (BF = KF);
-      let SF = FF.children(cF),
-        VF = FF.node(cF),
-        tF = VF ? VF.borderLeft : void 0,
-        RF = VF ? VF.borderRight : void 0,
-        pF = {};
-      tF && (SF = SF.filter((FF => FF !== tF && FF !== RF)));
-      let fF = function(FF) {
-        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((cF => {
-          let IF = FF.inEdges(cF);
-          if (!IF || !IF.length) return {
-            v: cF
+    function qq(ss, Ms, qs, Ps, as) {
+      var Ys, bs, gs, vs, Fs, zs, Xs, ds, os, Bs, Os;
+      let is = null,
+        Ds = as;
+      "boolean" == typeof Ps ? (Ds = Ps, is = null) : void 0 !== Ps && (is = Ps);
+      let ts = ss.children(Ms),
+        Gs = ss.node(Ms),
+        Zs = Gs ? Gs.borderLeft : void 0,
+        Us = Gs ? Gs.borderRight : void 0,
+        Qs = {};
+      Zs && (ts = ts.filter((ss => ss !== Zs && ss !== Us)));
+      let Ws = function(ss) {
+        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((Ms => {
+          let qs = ss.inEdges(Ms);
+          if (!qs || !qs.length) return {
+            v: Ms
           };
           {
-            let KF = IF.reduce(((cF, IF) => {
-              let KF = FF.edge(IF),
-                sF = FF.node(IF.v);
+            let Ps = qs.reduce(((Ms, qs) => {
+              let Ps = ss.edge(qs),
+                as = ss.node(qs.v);
               return {
-                sum: cF.sum + KF.weight * sF.order,
-                weight: cF.weight + KF.weight
+                sum: Ms.sum + Ps.weight * as.order,
+                weight: Ms.weight + Ps.weight
               }
             }), {
               sum: 0,
               weight: 0
             });
             return {
-              v: cF,
-              barycenter: KF.sum / KF.weight,
-              weight: KF.weight
+              v: Ms,
+              barycenter: Ps.sum / Ps.weight,
+              weight: Ps.weight
             }
           }
         }))
-      }(FF, SF);
-      fF.forEach((cF => {
-        if (FF.children(cF.v).length) {
+      }(ss, ts);
+      Ws.forEach((Ms => {
+        if (ss.children(Ms.v).length) {
           let {
-            result: KF
-          } = FI(FF, cF.v, IF, BF, JF);
-          pF[cF.v] = KF, Object.hasOwn(KF, "barycenter") && function(FF, cF) {
-            void 0 !== FF.barycenter ? (FF.barycenter = (FF.barycenter * FF.weight + cF.barycenter * cF.weight) / (FF.weight + cF.weight), FF.weight += cF.weight) : (FF.barycenter = cF.barycenter, FF.weight = cF.weight)
-          }(cF, KF)
+            result: Ps
+          } = qq(ss, Ms.v, qs, is, Ds);
+          Qs[Ms.v] = Ps, Object.hasOwn(Ps, "barycenter") && function(ss, Ms) {
+            void 0 !== ss.barycenter ? (ss.barycenter = (ss.barycenter * ss.weight + Ms.barycenter * Ms.weight) / (ss.weight + Ms.weight), ss.weight += Ms.weight) : (ss.barycenter = Ms.barycenter, ss.weight = Ms.weight)
+          }(Ms, Ps)
         }
       }));
-      let MF = gc(fF, IF);
-      ! function(FF, cF) {
-        FF.forEach((FF => {
-          FF.vs = FF.vs.flatMap((FF => cF[FF] ? cF[FF].vs : FF))
+      let Es = mM(Ws, qs);
+      ! function(ss, Ms) {
+        ss.forEach((ss => {
+          ss.vs = ss.vs.flatMap((ss => Ms[ss] ? Ms[ss].vs : ss))
         }))
-      }(MF, pF);
-      let eF = {},
-        DF = !1;
-      for (let CF = 0; CF < MF.length; CF++)
-        for (let cF = CF + 1; cF < MF.length; cF++)
-          if (MF[CF] && MF[cF] && null != (AF = MF[CF]) && AF.barycenter && null != (uF = MF[cF]) && uF.barycenter && (null == (iF = MF[CF]) ? void 0 : iF.barycenter) === MF[cF].barycenter) {
-            let IF = null != (oF = null == (bF = MF[CF]) ? void 0 : bF.vs[0]) ? oF : "",
-              KF = null != (GF = null == (rF = MF[cF]) ? void 0 : rF.vs[0]) ? GF : "",
-              sF = FF.node(IF),
-              AF = FF.node(KF);
-            if ("edge" === sF.dummy && "edge" === AF.dummy && (null == (kF = sF.edgeObj) ? void 0 : kF.v) === (null == (QF = AF.edgeObj) ? void 0 : QF.v) && (null == (YF = sF.edgeObj) ? void 0 : YF.w) === (null == (zF = AF.edgeObj) ? void 0 : zF.w)) {
-              if (sF.edgeLabel.reversed) {
-                eF[KF] = MF[CF], MF.splice(CF, 1), CF--;
+      }(Es, Qs);
+      let cs = {},
+        Ss = !1;
+      for (let Hs = 0; Hs < Es.length; Hs++)
+        for (let Ms = Hs + 1; Ms < Es.length; Ms++)
+          if (Es[Hs] && Es[Ms] && null != (Ys = Es[Hs]) && Ys.barycenter && null != (bs = Es[Ms]) && bs.barycenter && (null == (gs = Es[Hs]) ? void 0 : gs.barycenter) === Es[Ms].barycenter) {
+            let qs = null != (Fs = null == (vs = Es[Hs]) ? void 0 : vs.vs[0]) ? Fs : "",
+              Ps = null != (Xs = null == (zs = Es[Ms]) ? void 0 : zs.vs[0]) ? Xs : "",
+              as = ss.node(qs),
+              Ys = ss.node(Ps);
+            if ("edge" === as.dummy && "edge" === Ys.dummy && (null == (ds = as.edgeObj) ? void 0 : ds.v) === (null == (os = Ys.edgeObj) ? void 0 : os.v) && (null == (Bs = as.edgeObj) ? void 0 : Bs.w) === (null == (Os = Ys.edgeObj) ? void 0 : Os.w)) {
+              if (as.edgeLabel.reversed) {
+                cs[Ps] = Es[Hs], Es.splice(Hs, 1), Hs--;
                 break
               }
-              eF[IF] = MF[cF], MF.splice(cF, 1), cF--
-            } else DF = !0
-          } let LF = Wc(MF, eF, BF, FF, JF);
-      if (tF && RF) {
-        LF.vs = [tF, LF.vs, RF].flat(1);
-        let cF = FF.predecessors(tF);
-        if (cF && cF.length) {
-          let IF = FF.node(cF[0]),
-            KF = FF.predecessors(RF),
-            sF = FF.node(KF[0]);
-          Object.hasOwn(LF, "barycenter") || (LF.barycenter = 0, LF.weight = 0), LF.barycenter = (LF.barycenter * LF.weight + IF.order + sF.order) / (LF.weight + 2), LF.weight += 2
+              cs[qs] = Es[Ms], Es.splice(Ms, 1), Ms--
+            } else Ss = !0
+          } let ps = sq(Es, cs, is, ss, Ds);
+      if (Zs && Us) {
+        ps.vs = [Zs, ps.vs, Us].flat(1);
+        let Ms = ss.predecessors(Zs);
+        if (Ms && Ms.length) {
+          let qs = ss.node(Ms[0]),
+            Ps = ss.predecessors(Us),
+            as = ss.node(Ps[0]);
+          Object.hasOwn(ps, "barycenter") || (ps.barycenter = 0, ps.weight = 0), ps.barycenter = (ps.barycenter * ps.weight + qs.order + as.order) / (ps.weight + 2), ps.weight += 2
         }
       }
-      return Object.defineProperty(LF, "result", {
-        value: LF,
+      return Object.defineProperty(ps, "result", {
+        value: ps,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), Object.defineProperty(LF, "usedBias", {
-        value: DF,
+      }), Object.defineProperty(ps, "usedBias", {
+        value: Ss,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), LF
+      }), ps
     }
 
-    function cI(FF, cF, IF, KF) {
-      KF || (KF = FF.nodes());
-      let sF = function(FF) {
-          let cF;
-          for (; FF.hasNode(cF = vF("_root")););
-          return cF
-        }(FF),
-        AF = new OF({
+    function Pq(ss, Ms, qs, Ps) {
+      Ps || (Ps = ss.nodes());
+      let as = function(ss) {
+          let Ms;
+          for (; ss.hasNode(Ms = MM("_root")););
+          return Ms
+        }(ss),
+        Ys = new Rs({
           compound: !0
         }).setGraph({
-          root: sF
-        }).setDefaultNodeLabel((cF => FF.node(cF)));
-      return KF.forEach((KF => {
-        let uF = FF.node(KF),
-          iF = FF.parent(KF);
-        if (uF.rank === cF || uF.minRank <= cF && cF <= uF.maxRank) {
-          AF.setNode(KF), AF.setParent(KF, iF || sF);
-          let bF = FF[IF](KF);
-          bF && bF.forEach((cF => {
-            let IF = cF.v === KF ? cF.w : cF.v,
-              sF = AF.edge(IF, KF),
-              uF = void 0 !== sF ? sF.weight : 0;
-            AF.setEdge(IF, KF, {
-              weight: FF.edge(cF).weight + uF
+          root: as
+        }).setDefaultNodeLabel((Ms => ss.node(Ms)));
+      return Ps.forEach((Ps => {
+        let bs = ss.node(Ps),
+          gs = ss.parent(Ps);
+        if (bs.rank === Ms || bs.minRank <= Ms && Ms <= bs.maxRank) {
+          Ys.setNode(Ps), Ys.setParent(Ps, gs || as);
+          let vs = ss[qs](Ps);
+          vs && vs.forEach((Ms => {
+            let qs = Ms.v === Ps ? Ms.w : Ms.v,
+              as = Ys.edge(qs, Ps),
+              bs = void 0 !== as ? as.weight : 0;
+            Ys.setEdge(qs, Ps, {
+              weight: ss.edge(Ms).weight + bs
             })
-          })), Object.hasOwn(uF, "minRank") && AF.setNode(KF, {
-            borderLeft: uF.borderLeft[cF],
-            borderRight: uF.borderRight[cF]
+          })), Object.hasOwn(bs, "minRank") && Ys.setNode(Ps, {
+            borderLeft: bs.borderLeft[Ms],
+            borderRight: bs.borderRight[Ms]
           })
         }
-      })), AF
+      })), Ys
     }
 
-    function II(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      if ("function" == typeof cF.customOrder) return void cF.customOrder(FF, II);
-      let KF = wF(FF),
-        sF = KI(FF, Fc(1, KF + 1), "inEdges"),
-        AF = KI(FF, Fc(KF - 1, -1, -1), "outEdges"),
-        uF = Nc(FF, IF);
-      if (AI(FF, uF), cF.disableOptimalOrderHeuristic) return;
-      let iF, bF = Number.POSITIVE_INFINITY,
-        oF = cF.constraints || [];
-      for (let rF = 0, GF = 0; GF < 4; ++rF, ++GF) {
-        sI(rF % 2 ? sF : AF, rF % 4 >= 2, oF, IF), uF = nF(FF);
-        let cF = wc(FF, uF);
-        cF < bF ? (GF = 0, iF = Object.assign({}, uF), bF = cF) : cF === bF && (iF = structuredClone(uF))
+    function aq(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      if ("function" == typeof Ms.customOrder) return void Ms.customOrder(ss, aq);
+      let Ps = ws(ss),
+        as = Yq(ss, qM(1, Ps + 1), "inEdges"),
+        Ys = Yq(ss, qM(Ps - 1, -1, -1), "outEdges"),
+        bs = wM(ss, qs);
+      if (gq(ss, bs), Ms.disableOptimalOrderHeuristic) return;
+      let gs, vs = Number.POSITIVE_INFINITY,
+        Fs = Ms.constraints || [];
+      for (let zs = 0, Xs = 0; Xs < 4; ++zs, ++Xs) {
+        bq(zs % 2 ? as : Ys, zs % 4 >= 2, Fs, qs), bs = hs(ss);
+        let Ms = rM(ss, bs);
+        Ms < vs ? (Xs = 0, gs = Object.assign({}, bs), vs = Ms) : Ms === vs && (gs = structuredClone(bs))
       }
-      AI(FF, iF)
+      gq(ss, gs)
     }
 
-    function KI(FF, cF, IF) {
-      let KF = new Map,
-        sF = (FF, cF) => {
-          KF.has(FF) || KF.set(FF, []), KF.get(FF).push(cF)
+    function Yq(ss, Ms, qs) {
+      let Ps = new Map,
+        as = (ss, Ms) => {
+          Ps.has(ss) || Ps.set(ss, []), Ps.get(ss).push(Ms)
         };
-      for (let AF of FF.nodes()) {
-        let cF = FF.node(AF);
-        if ("number" == typeof cF.rank && sF(cF.rank, AF), "number" == typeof cF.minRank && "number" == typeof cF.maxRank)
-          for (let FF = cF.minRank; FF <= cF.maxRank; FF++) FF !== cF.rank && sF(FF, AF)
+      for (let Ys of ss.nodes()) {
+        let Ms = ss.node(Ys);
+        if ("number" == typeof Ms.rank && as(Ms.rank, Ys), "number" == typeof Ms.minRank && "number" == typeof Ms.maxRank)
+          for (let ss = Ms.minRank; ss <= Ms.maxRank; ss++) ss !== Ms.rank && as(ss, Ys)
       }
-      return cF.map((function(cF) {
-        return cI(FF, cF, IF, KF.get(cF) || [])
+      return Ms.map((function(Ms) {
+        return Pq(ss, Ms, qs, Ps.get(Ms) || [])
       }))
     }
 
-    function sI(FF, cF, IF, KF) {
-      let sF = !0,
-        AF = new OF;
-      FF.forEach((function(FF) {
-        IF.forEach((FF => AF.setEdge(FF.left, FF.right)));
-        let uF = FF.graph().root,
+    function bq(ss, Ms, qs, Ps) {
+      let as = !0,
+        Ys = new Rs;
+      ss.forEach((function(ss) {
+        qs.forEach((ss => Ys.setEdge(ss.left, ss.right)));
+        let bs = ss.graph().root,
           {
-            result: iF,
-            usedBias: bF
-          } = FI(FF, uF, AF, KF, sF);
-        cF && bF && (sF = !sF), iF.vs.forEach(((cF, IF) => FF.node(cF).order = IF)),
-          function(FF, cF, IF) {
-            let KF, sF = {};
-            IF.forEach((IF => {
-              let AF, uF, iF = FF.parent(IF);
-              for (; iF;) {
-                if (AF = FF.parent(iF), AF ? (uF = sF[AF], sF[AF] = iF) : (uF = KF, KF = iF), uF && uF !== iF) return void cF.setEdge(uF, iF);
-                iF = AF
+            result: gs,
+            usedBias: vs
+          } = qq(ss, bs, Ys, Ps, as);
+        Ms && vs && (as = !as), gs.vs.forEach(((Ms, qs) => ss.node(Ms).order = qs)),
+          function(ss, Ms, qs) {
+            let Ps, as = {};
+            qs.forEach((qs => {
+              let Ys, bs, gs = ss.parent(qs);
+              for (; gs;) {
+                if (Ys = ss.parent(gs), Ys ? (bs = as[Ys], as[Ys] = gs) : (bs = Ps, Ps = gs), bs && bs !== gs) return void Ms.setEdge(bs, gs);
+                gs = Ys
               }
             }))
-          }(FF, AF, iF.vs)
+          }(ss, Ys, gs.vs)
       }))
     }
 
-    function AI(FF, cF) {
-      Object.values(cF).forEach((cF => cF.forEach(((cF, IF) => FF.node(cF).order = IF))))
+    function gq(ss, Ms) {
+      Object.values(Ms).forEach((Ms => Ms.forEach(((Ms, qs) => ss.node(Ms).order = qs))))
     }
 
-    function uI(FF, cF, IF) {
-      if (cF > IF) {
-        let FF = cF;
-        cF = IF, IF = FF
+    function vq(ss, Ms, qs) {
+      if (Ms > qs) {
+        let ss = Ms;
+        Ms = qs, qs = ss
       }
-      let KF = FF[cF];
-      KF || (FF[cF] = KF = {}), KF[IF] = !0
+      let Ps = ss[Ms];
+      Ps || (ss[Ms] = Ps = {}), Ps[qs] = !0
     }
 
-    function iI(FF, cF, IF) {
-      if (cF > IF) {
-        let FF = cF;
-        cF = IF, IF = FF
+    function Fq(ss, Ms, qs) {
+      if (Ms > qs) {
+        let ss = Ms;
+        Ms = qs, qs = ss
       }
-      let KF = FF[cF];
-      return void 0 !== KF && Object.hasOwn(KF, IF)
+      let Ps = ss[Ms];
+      return void 0 !== Ps && Object.hasOwn(Ps, qs)
     }
 
-    function bI(FF, cF, IF, KF) {
-      let sF = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        AF = {},
-        uF = function(FF, cF, IF, KF) {
-          let sF = new OF,
-            AF = FF.graph(),
-            uF = function(FF, cF, IF) {
-              return (KF, sF, AF) => {
-                let uF, iF = KF.node(sF),
-                  bF = KF.node(AF),
-                  oF = 0;
-                if (oF += iF.width / 2, Object.hasOwn(iF, "labelpos")) switch (iF.labelpos.toLowerCase()) {
+    function zq(ss, Ms, qs, Ps) {
+      let as = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        Ys = {},
+        bs = function(ss, Ms, qs, Ps) {
+          let as = new Rs,
+            Ys = ss.graph(),
+            bs = function(ss, Ms, qs) {
+              return (Ps, as, Ys) => {
+                let bs, gs = Ps.node(as),
+                  vs = Ps.node(Ys),
+                  Fs = 0;
+                if (Fs += gs.width / 2, Object.hasOwn(gs, "labelpos")) switch (gs.labelpos.toLowerCase()) {
                   case "l":
-                    uF = -iF.width / 2;
+                    bs = -gs.width / 2;
                     break;
                   case "r":
-                    uF = iF.width / 2
+                    bs = gs.width / 2
                 }
-                if (uF && (oF += IF ? uF : -uF), uF = void 0, oF += (iF.dummy ? cF : FF) / 2, oF += (bF.dummy ? cF : FF) / 2, oF += bF.width / 2, Object.hasOwn(bF, "labelpos")) switch (bF.labelpos.toLowerCase()) {
+                if (bs && (Fs += qs ? bs : -bs), bs = void 0, Fs += (gs.dummy ? Ms : ss) / 2, Fs += (vs.dummy ? Ms : ss) / 2, Fs += vs.width / 2, Object.hasOwn(vs, "labelpos")) switch (vs.labelpos.toLowerCase()) {
                   case "l":
-                    uF = bF.width / 2;
+                    bs = vs.width / 2;
                     break;
                   case "r":
-                    uF = -bF.width / 2
+                    bs = -vs.width / 2
                 }
-                return uF && (oF += IF ? uF : -uF), oF
+                return bs && (Fs += qs ? bs : -bs), Fs
               }
-            }(AF.nodesep, AF.edgesep, KF);
-          return cF.forEach((cF => {
-            let KF;
-            cF.forEach((cF => {
-              let AF = IF[cF];
-              if (void 0 !== AF) {
-                if (sF.setNode(AF), void 0 !== KF) {
-                  let iF = IF[KF];
-                  if (void 0 !== iF) {
-                    let IF = sF.edge(iF, AF);
-                    sF.setEdge(iF, AF, Math.max(uF(FF, cF, KF), IF || 0))
+            }(Ys.nodesep, Ys.edgesep, Ps);
+          return Ms.forEach((Ms => {
+            let Ps;
+            Ms.forEach((Ms => {
+              let Ys = qs[Ms];
+              if (void 0 !== Ys) {
+                if (as.setNode(Ys), void 0 !== Ps) {
+                  let gs = qs[Ps];
+                  if (void 0 !== gs) {
+                    let qs = as.edge(gs, Ys);
+                    as.setEdge(gs, Ys, Math.max(bs(ss, Ms, Ps), qs || 0))
                   }
                 }
-                KF = cF
+                Ps = Ms
               }
             }))
-          })), sF
-        }(FF, cF, IF, sF),
-        iF = sF ? "borderLeft" : "borderRight";
+          })), as
+        }(ss, Ms, qs, as),
+        gs = as ? "borderLeft" : "borderRight";
 
-      function bF(FF, cF) {
-        let IF = uF.nodes().slice(),
-          KF = {},
-          sF = IF.pop();
-        for (; sF;) {
-          if (KF[sF]) FF(sF);
+      function vs(ss, Ms) {
+        let qs = bs.nodes().slice(),
+          Ps = {},
+          as = qs.pop();
+        for (; as;) {
+          if (Ps[as]) ss(as);
           else {
-            KF[sF] = !0, IF.push(sF);
-            for (let FF of cF(sF)) IF.push(FF)
+            Ps[as] = !0, qs.push(as);
+            for (let ss of Ms(as)) qs.push(ss)
           }
-          sF = IF.pop()
+          as = qs.pop()
         }
       }
-      return bF((function(FF) {
-        let cF = uF.inEdges(FF);
-        AF[FF] = cF ? cF.reduce(((FF, cF) => {
-          var IF;
-          let KF = null != (IF = AF[cF.v]) ? IF : 0,
-            sF = uF.edge(cF);
-          return Math.max(FF, KF + (void 0 !== sF ? sF : 0))
+      return vs((function(ss) {
+        let Ms = bs.inEdges(ss);
+        Ys[ss] = Ms ? Ms.reduce(((ss, Ms) => {
+          var qs;
+          let Ps = null != (qs = Ys[Ms.v]) ? qs : 0,
+            as = bs.edge(Ms);
+          return Math.max(ss, Ps + (void 0 !== as ? as : 0))
         }), 0) : 0
-      }), (function(FF) {
-        return uF.predecessors(FF) || []
-      })), bF((function(cF) {
-        let IF = uF.outEdges(cF),
-          KF = Number.POSITIVE_INFINITY;
-        IF && (KF = IF.reduce(((FF, cF) => {
-          let IF = AF[cF.w],
-            KF = uF.edge(cF);
-          return Math.min(FF, (void 0 !== IF ? IF : 0) - (void 0 !== KF ? KF : 0))
+      }), (function(ss) {
+        return bs.predecessors(ss) || []
+      })), vs((function(Ms) {
+        let qs = bs.outEdges(Ms),
+          Ps = Number.POSITIVE_INFINITY;
+        qs && (Ps = qs.reduce(((ss, Ms) => {
+          let qs = Ys[Ms.w],
+            Ps = bs.edge(Ms);
+          return Math.min(ss, (void 0 !== qs ? qs : 0) - (void 0 !== Ps ? Ps : 0))
         }), Number.POSITIVE_INFINITY));
-        let sF = FF.node(cF);
-        KF !== Number.POSITIVE_INFINITY && sF.borderType !== iF && (AF[cF] = Math.max(void 0 !== AF[cF] ? AF[cF] : 0, KF))
-      }), (function(FF) {
-        return uF.successors(FF) || []
-      })), Object.keys(KF).forEach((FF => {
-        var cF;
-        let KF = IF[FF];
-        void 0 !== KF && (AF[FF] = null != (cF = AF[KF]) ? cF : 0)
-      })), AF
+        let as = ss.node(Ms);
+        Ps !== Number.POSITIVE_INFINITY && as.borderType !== gs && (Ys[Ms] = Math.max(void 0 !== Ys[Ms] ? Ys[Ms] : 0, Ps))
+      }), (function(ss) {
+        return bs.successors(ss) || []
+      })), Object.keys(Ps).forEach((ss => {
+        var Ms;
+        let Ps = qs[ss];
+        void 0 !== Ps && (Ys[ss] = null != (Ms = Ys[Ps]) ? Ms : 0)
+      })), Ys
     }
 
-    function oI(FF, cF) {
-      let IF, KF = nF(FF),
-        sF = Object.assign(function(FF, cF) {
-          let IF = {};
-          return cF.length && cF.reduce((function(cF, KF) {
-            let sF = 0,
-              AF = 0,
-              uF = cF.length,
-              iF = KF[KF.length - 1];
-            return KF.forEach(((cF, bF) => {
-              let oF = function(FF, cF) {
-                  if (FF.node(cF).dummy) {
-                    let IF = FF.predecessors(cF);
-                    if (IF) return IF.find((cF => FF.node(cF).dummy))
+    function Xq(ss, Ms) {
+      let qs, Ps = hs(ss),
+        as = Object.assign(function(ss, Ms) {
+          let qs = {};
+          return Ms.length && Ms.reduce((function(Ms, Ps) {
+            let as = 0,
+              Ys = 0,
+              bs = Ms.length,
+              gs = Ps[Ps.length - 1];
+            return Ps.forEach(((Ms, vs) => {
+              let Fs = function(ss, Ms) {
+                  if (ss.node(Ms).dummy) {
+                    let qs = ss.predecessors(Ms);
+                    if (qs) return qs.find((Ms => ss.node(Ms).dummy))
                   }
-                }(FF, cF),
-                rF = oF ? FF.node(oF).order : uF;
-              (oF || cF === iF) && (KF.slice(AF, bF + 1).forEach((cF => {
-                let KF = FF.predecessors(cF);
-                KF && KF.forEach((KF => {
-                  let AF = FF.node(KF),
-                    uF = AF.order;
-                  (uF < sF || rF < uF) && (!AF.dummy || !FF.node(cF).dummy) && uI(IF, KF, cF)
+                }(ss, Ms),
+                zs = Fs ? ss.node(Fs).order : bs;
+              (Fs || Ms === gs) && (Ps.slice(Ys, vs + 1).forEach((Ms => {
+                let Ps = ss.predecessors(Ms);
+                Ps && Ps.forEach((Ps => {
+                  let Ys = ss.node(Ps),
+                    bs = Ys.order;
+                  (bs < as || zs < bs) && (!Ys.dummy || !ss.node(Ms).dummy) && vq(qs, Ps, Ms)
                 }))
-              })), AF = bF + 1, sF = rF)
-            })), KF
-          })), IF
-        }(FF, KF), function(FF, cF) {
-          let IF = {};
+              })), Ys = vs + 1, as = zs)
+            })), Ps
+          })), qs
+        }(ss, Ps), function(ss, Ms) {
+          let qs = {};
 
-          function KF(cF, KF, sF, AF, uF) {
-            Fc(KF, sF).forEach((KF => {
-              let sF = cF[KF];
-              if (void 0 !== sF && FF.node(sF).dummy) {
-                let cF = FF.predecessors(sF);
-                cF && cF.forEach((cF => {
-                  if (void 0 === cF) return;
-                  let KF = FF.node(cF);
-                  KF.dummy && (KF.order < AF || KF.order > uF) && uI(IF, cF, sF)
+          function Ps(Ms, Ps, as, Ys, bs) {
+            qM(Ps, as).forEach((Ps => {
+              let as = Ms[Ps];
+              if (void 0 !== as && ss.node(as).dummy) {
+                let Ms = ss.predecessors(as);
+                Ms && Ms.forEach((Ms => {
+                  if (void 0 === Ms) return;
+                  let Ps = ss.node(Ms);
+                  Ps.dummy && (Ps.order < Ys || Ps.order > bs) && vq(qs, Ms, as)
                 }))
               }
             }))
           }
-          return cF.length && cF.reduce((function(cF, IF) {
-            let sF = -1,
-              AF = -1,
-              uF = 0;
-            return IF.forEach(((iF, bF) => {
-              if ("border" === FF.node(iF).dummy) {
-                let cF = FF.predecessors(iF);
-                if (cF && cF.length) {
-                  let iF = cF[0];
-                  if (void 0 === iF) return;
-                  AF = FF.node(iF).order, KF(IF, uF, bF, sF, AF), uF = bF, sF = AF
+          return Ms.length && Ms.reduce((function(Ms, qs) {
+            let as = -1,
+              Ys = -1,
+              bs = 0;
+            return qs.forEach(((gs, vs) => {
+              if ("border" === ss.node(gs).dummy) {
+                let Ms = ss.predecessors(gs);
+                if (Ms && Ms.length) {
+                  let gs = Ms[0];
+                  if (void 0 === gs) return;
+                  Ys = ss.node(gs).order, Ps(qs, bs, vs, as, Ys), bs = vs, as = Ys
                 }
               }
-              KF(IF, uF, IF.length, AF, cF.length)
-            })), IF
-          })), IF
-        }(FF, KF)),
-        AF = {};
-      ["u", "d"].forEach((uF => {
-        IF = "u" === uF ? KF : Object.values(KF).reverse(), ["l", "r"].forEach((KF => {
-          "r" === KF && (IF = IF.map((FF => Object.values(FF).reverse())));
-          let iF = function(FF, cF, IF, KF, sF) {
-              let AF = {},
-                uF = {},
-                iF = {};
-              return cF.forEach((FF => {
-                FF.forEach(((FF, cF) => {
-                  AF[FF] = FF, uF[FF] = FF, iF[FF] = cF
+              Ps(qs, bs, qs.length, Ys, Ms.length)
+            })), qs
+          })), qs
+        }(ss, Ps)),
+        Ys = {};
+      ["u", "d"].forEach((bs => {
+        qs = "u" === bs ? Ps : Object.values(Ps).reverse(), ["l", "r"].forEach((Ps => {
+          "r" === Ps && (qs = qs.map((ss => Object.values(ss).reverse())));
+          let gs = function(ss, Ms, qs, Ps, as) {
+              let Ys = {},
+                bs = {},
+                gs = {};
+              return Ms.forEach((ss => {
+                ss.forEach(((ss, Ms) => {
+                  Ys[ss] = ss, bs[ss] = ss, gs[ss] = Ms
                 }))
-              })), cF.forEach((cF => {
-                let bF = -1,
-                  oF = -1,
-                  rF = !1,
-                  GF = cF,
-                  kF = cF.findIndex((cF => (null == sF ? void 0 : sF.includes(cF)) || rI(cF, FF, sF)));
-                kF > 0 && (GF = [cF[kF], ...cF.slice(0, kF), ...cF.slice(kF + 1)], rF = !0), GF.forEach((cF => {
-                  var GF;
-                  let kF = KF(cF);
-                  if (kF && kF.length) {
-                    null != sF && sF.includes(cF) && (kF = kF.filter((cF => rI(cF, FF, sF))));
-                    let KF = kF.sort(((FF, cF) => {
-                        let IF = iF[FF],
-                          KF = iF[cF];
-                        return (void 0 !== IF ? IF : 0) - (void 0 !== KF ? KF : 0)
+              })), Ms.forEach((Ms => {
+                let vs = -1,
+                  Fs = -1,
+                  zs = !1,
+                  Xs = Ms,
+                  ds = Ms.findIndex((Ms => (null == as ? void 0 : as.includes(Ms)) || dq(Ms, ss, as)));
+                ds > 0 && (Xs = [Ms[ds], ...Ms.slice(0, ds), ...Ms.slice(ds + 1)], zs = !0), Xs.forEach((Ms => {
+                  var Xs;
+                  let ds = Ps(Ms);
+                  if (ds && ds.length) {
+                    null != as && as.includes(Ms) && (ds = ds.filter((Ms => dq(Ms, ss, as))));
+                    let Ps = ds.sort(((ss, Ms) => {
+                        let qs = gs[ss],
+                          Ps = gs[Ms];
+                        return (void 0 !== qs ? qs : 0) - (void 0 !== Ps ? Ps : 0)
                       })),
-                      QF = (KF.length - 1) / 2;
-                    for (let FF = Math.floor(QF), sF = Math.ceil(QF); FF <= sF; ++FF) {
-                      let sF = KF[FF];
-                      if (void 0 === sF) continue;
-                      let kF = iF[sF];
-                      if (void 0 !== kF && uF[cF] === cF && bF < kF && iF[sF] !== oF && !iI(IF, cF, sF)) {
-                        let FF = AF[sF];
-                        void 0 !== FF && (uF[sF] = cF, uF[cF] = AF[cF] = FF, bF = kF, rF && (bF = -1, oF = null != (GF = iF[sF]) ? GF : -1, rF = !1))
+                      os = (Ps.length - 1) / 2;
+                    for (let ss = Math.floor(os), as = Math.ceil(os); ss <= as; ++ss) {
+                      let as = Ps[ss];
+                      if (void 0 === as) continue;
+                      let ds = gs[as];
+                      if (void 0 !== ds && bs[Ms] === Ms && vs < ds && gs[as] !== Fs && !Fq(qs, Ms, as)) {
+                        let ss = Ys[as];
+                        void 0 !== ss && (bs[as] = Ms, bs[Ms] = Ys[Ms] = ss, vs = ds, zs && (vs = -1, Fs = null != (Xs = gs[as]) ? Xs : -1, zs = !1))
                       }
                     }
                   }
                 }))
               })), {
-                root: AF,
-                align: uF
+                root: Ys,
+                align: bs
               }
-            }(FF, IF, sF, (cF => ("u" === uF ? FF.predecessors(cF) : FF.successors(cF)) || []), cF),
-            bF = bI(FF, IF, iF.root, iF.align, "r" === KF);
-          "r" === KF && (bF = Ic(bF, (FF => -FF))), AF[uF + KF] = bF
+            }(ss, qs, as, (Ms => ("u" === bs ? ss.predecessors(Ms) : ss.successors(Ms)) || []), Ms),
+            vs = zq(ss, qs, gs.root, gs.align, "r" === Ps);
+          "r" === Ps && (vs = aM(vs, (ss => -ss))), Ys[bs + Ps] = vs
         }))
       }));
-      let uF = function(FF, cF) {
-        return Object.values(cF).reduce(((cF, IF) => {
-          let KF = Number.NEGATIVE_INFINITY,
-            sF = Number.POSITIVE_INFINITY;
-          Object.entries(IF).forEach((cF => {
-            let [IF, AF] = cF, uF = function(FF, cF) {
-              return FF.node(cF).width
-            }(FF, IF) / 2;
-            KF = Math.max(AF + uF, KF), sF = Math.min(AF - uF, sF)
+      let bs = function(ss, Ms) {
+        return Object.values(Ms).reduce(((Ms, qs) => {
+          let Ps = Number.NEGATIVE_INFINITY,
+            as = Number.POSITIVE_INFINITY;
+          Object.entries(qs).forEach((Ms => {
+            let [qs, Ys] = Ms, bs = function(ss, Ms) {
+              return ss.node(Ms).width
+            }(ss, qs) / 2;
+            Ps = Math.max(Ys + bs, Ps), as = Math.min(Ys - bs, as)
           }));
-          let AF = KF - sF;
-          return AF < cF[0] && (cF = [AF, IF]), cF
+          let Ys = Ps - as;
+          return Ys < Ms[0] && (Ms = [Ys, qs]), Ms
         }), [Number.POSITIVE_INFINITY, null])[1]
-      }(FF, AF);
-      return function(FF, cF) {
-          let IF = Object.values(cF),
-            KF = NF(Math.min, IF),
-            sF = NF(Math.max, IF);
-          ["u", "d"].forEach((IF => {
-            ["l", "r"].forEach((AF => {
-              let uF = IF + AF,
-                iF = FF[uF];
-              if (!iF || iF === cF) return;
-              let bF = Object.values(iF),
-                oF = KF - NF(Math.min, bF);
-              "l" !== AF && (oF = sF - NF(Math.max, bF)), oF && (FF[uF] = Ic(iF, (FF => FF + oF)))
+      }(ss, Ys);
+      return function(ss, Ms) {
+          let qs = Object.values(Ms),
+            Ps = Vs(Math.min, qs),
+            as = Vs(Math.max, qs);
+          ["u", "d"].forEach((qs => {
+            ["l", "r"].forEach((Ys => {
+              let bs = qs + Ys,
+                gs = ss[bs];
+              if (!gs || gs === Ms) return;
+              let vs = Object.values(gs),
+                Fs = Ps - Vs(Math.min, vs);
+              "l" !== Ys && (Fs = as - Vs(Math.max, vs)), Fs && (ss[bs] = aM(gs, (ss => ss + Fs)))
             }))
           }))
-        }(AF, uF),
-        function(FF) {
-          let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
-            IF = FF.ul;
-          return IF ? Ic(IF, ((IF, KF) => {
-            var sF, AF;
-            if (cF) {
-              let IF = cF.toLowerCase(),
-                sF = FF[IF];
-              if (sF && void 0 !== sF[KF]) return sF[KF]
+        }(Ys, bs),
+        function(ss) {
+          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
+            qs = ss.ul;
+          return qs ? aM(qs, ((qs, Ps) => {
+            var as, Ys;
+            if (Ms) {
+              let qs = Ms.toLowerCase(),
+                as = ss[qs];
+              if (as && void 0 !== as[Ps]) return as[Ps]
             }
-            let uF = Object.values(FF).map((FF => {
-              let cF = FF[KF];
-              return void 0 !== cF ? cF : 0
-            })).sort(((FF, cF) => FF - cF));
-            return ((null != (sF = uF[1]) ? sF : 0) + (null != (AF = uF[2]) ? AF : 0)) / 2
+            let bs = Object.values(ss).map((ss => {
+              let Ms = ss[Ps];
+              return void 0 !== Ms ? Ms : 0
+            })).sort(((ss, Ms) => ss - Ms));
+            return ((null != (as = bs[1]) ? as : 0) + (null != (Ys = bs[2]) ? Ys : 0)) / 2
           })) : {}
-        }(AF, FF.graph().align)
+        }(Ys, ss.graph().align)
     }
 
-    function rI(FF, cF, IF) {
-      var KF;
-      if (!IF) return !1;
-      let sF = null == (KF = cF.node(FF)) ? void 0 : KF.edgeObj;
-      if (!sF || cF.node(FF).edgeLabel.reversed) return !1;
-      let AF = IF.indexOf(null == sF ? void 0 : sF.v),
-        uF = IF.indexOf(null == sF ? void 0 : sF.w);
-      return -1 !== AF && -1 !== uF && AF === (uF + 1) % IF.length || AF === (uF - 1) % IF.length
+    function dq(ss, Ms, qs) {
+      var Ps;
+      if (!qs) return !1;
+      let as = null == (Ps = Ms.node(ss)) ? void 0 : Ps.edgeObj;
+      if (!as || Ms.node(ss).edgeLabel.reversed) return !1;
+      let Ys = qs.indexOf(null == as ? void 0 : as.v),
+        bs = qs.indexOf(null == as ? void 0 : as.w);
+      return -1 !== Ys && -1 !== bs && Ys === (bs + 1) % qs.length || Ys === (bs - 1) % qs.length
     }
 
-    function GI(FF, cF) {
-      (function(FF) {
-        let cF = nF(FF),
-          IF = FF.graph(),
-          KF = IF.ranksep,
-          sF = IF.rankalign,
-          AF = 0;
-        cF.forEach((cF => {
-          let IF = cF.reduce(((cF, IF) => {
-            var KF;
-            let sF = null != (KF = FF.node(IF).height) ? KF : 0;
-            return cF > sF ? cF : sF
+    function oq(ss, Ms) {
+      (function(ss) {
+        let Ms = hs(ss),
+          qs = ss.graph(),
+          Ps = qs.ranksep,
+          as = qs.rankalign,
+          Ys = 0;
+        Ms.forEach((Ms => {
+          let qs = Ms.reduce(((Ms, qs) => {
+            var Ps;
+            let as = null != (Ps = ss.node(qs).height) ? Ps : 0;
+            return Ms > as ? Ms : as
           }), 0);
-          cF.forEach((cF => {
-            let KF = FF.node(cF);
-            KF.y = "top" === sF ? AF + KF.height / 2 : "bottom" === sF ? AF + IF - KF.height / 2 : AF + IF / 2
-          })), AF += IF + KF
+          Ms.forEach((Ms => {
+            let Ps = ss.node(Ms);
+            Ps.y = "top" === as ? Ys + Ps.height / 2 : "bottom" === as ? Ys + qs - Ps.height / 2 : Ys + qs / 2
+          })), Ys += qs + Ps
         }))
-      })(FF = hF(FF)), Object.entries(oI(FF, cF)).forEach((cF => {
-        let [IF, KF] = cF;
-        return FF.node(IF).x = KF
+      })(ss = Cs(ss)), Object.entries(Xq(ss, Ms)).forEach((Ms => {
+        let [qs, Ps] = Ms;
+        return ss.node(qs).x = Ps
       }))
     }
-    var kI = new WeakMap;
+    var Bq = new WeakMap;
 
-    function QI(FF) {
-      return zI(FF, gF, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), FF
+    function Oq(ss) {
+      return iq(ss, ms, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), ss
     }
 
-    function YI(FF, cF, IF) {
-      let KF = cF;
-      for (; void 0 !== KF;) {
-        let cF = FF.parent(KF);
-        if (cF === IF) return KF;
-        KF = cF
+    function Jq(ss, Ms, qs) {
+      let Ps = Ms;
+      for (; void 0 !== Ps;) {
+        let Ms = ss.parent(Ps);
+        if (Ms === qs) return Ps;
+        Ps = Ms
       }
     }
 
-    function zI(FF, cF, IF) {
-      var KF;
-      let sF = FF.nodes().filter((cF => FF.children(cF).length)),
-        AF = {};
-      sF.forEach((KF => {
-        let sF = FF.node(KF);
-        if (sF && sF.rankdir) {
-          let uF = new OF({
+    function iq(ss, Ms, qs) {
+      var Ps;
+      let as = ss.nodes().filter((Ms => ss.children(Ms).length)),
+        Ys = {};
+      as.forEach((Ps => {
+        let as = ss.node(Ps);
+        if (as && as.rankdir) {
+          let bs = new Rs({
             multigraph: !0,
             compound: !0
           });
-          uF.setGraph({
-            rankdir: sF.rankdir
+          bs.setGraph({
+            rankdir: as.rankdir
           });
-          let iF = FF.children(KF);
-          iF.forEach((cF => {
-            let IF = {
-              ...FF.node(cF)
+          let gs = ss.children(Ps);
+          gs.forEach((Ms => {
+            let qs = {
+              ...ss.node(Ms)
             };
-            uF.setNode(cF, IF);
-            let sF = FF.parent(cF);
-            sF && sF !== KF && iF.includes(sF) && uF.setParent(cF, sF)
+            bs.setNode(Ms, qs);
+            let as = ss.parent(Ms);
+            as && as !== Ps && gs.includes(as) && bs.setParent(Ms, as)
           }));
-          let bF = new Set;
-          FF.edges().forEach((cF => {
-            let IF = YI(FF, cF.v, KF),
-              sF = YI(FF, cF.w, KF);
-            if (IF && sF && IF !== sF) {
-              let KF = `${IF}\0${sF}`;
-              bF.has(KF) || (bF.add(KF), uF.setEdge(IF, sF, {
-                ...FF.edge(cF)
+          let vs = new Set;
+          ss.edges().forEach((Ms => {
+            let qs = Jq(ss, Ms.v, Ps),
+              as = Jq(ss, Ms.w, Ps);
+            if (qs && as && qs !== as) {
+              let Ps = `${qs}\0${as}`;
+              vs.has(Ps) || (vs.add(Ps), bs.setEdge(qs, as, {
+                ...ss.edge(Ms)
               }))
             }
-          })), zI(uF, cF, IF);
-          let oF = DI(uF);
-          BI(oF, cF, IF, null), JI(uF, oF);
-          let rF = 1 / 0,
-            GF = 1 / 0,
-            kF = -1 / 0,
-            QF = -1 / 0;
-          uF.nodes().forEach((FF => {
-            if (FF === KF) return;
-            let cF = uF.node(FF);
-            cF && "number" == typeof cF.x && "number" == typeof cF.y && "number" == typeof cF.width && "number" == typeof cF.height && (rF = Math.min(rF, cF.x - cF.width / 2), kF = Math.max(kF, cF.x + cF.width / 2), GF = Math.min(GF, cF.y - cF.height / 2), QF = Math.max(QF, cF.y + cF.height / 2))
-          })), (!isFinite(rF) || !isFinite(GF) || !isFinite(kF) || !isFinite(QF)) && (rF = GF = 0, kF = QF = 0);
-          let YF = kF - rF,
-            zF = QF - GF;
-          AF[KF] = {
-            minX: rF,
-            LK: GF,
-            maxX: kF,
-            CK: QF,
-            width: YF,
-            height: zF,
-            offsetX: rF,
-            offsetY: GF
-          }, sF._dagreClusterSubgraph = uF
+          })), iq(bs, Ms, qs);
+          let Fs = pq(bs);
+          Dq(Fs, Ms, qs, null), tq(bs, Fs);
+          let zs = 1 / 0,
+            Xs = 1 / 0,
+            ds = -1 / 0,
+            os = -1 / 0;
+          bs.nodes().forEach((ss => {
+            if (ss === Ps) return;
+            let Ms = bs.node(ss);
+            Ms && "number" == typeof Ms.x && "number" == typeof Ms.y && "number" == typeof Ms.width && "number" == typeof Ms.height && (zs = Math.min(zs, Ms.x - Ms.width / 2), ds = Math.max(ds, Ms.x + Ms.width / 2), Xs = Math.min(Xs, Ms.y - Ms.height / 2), os = Math.max(os, Ms.y + Ms.height / 2))
+          })), (!isFinite(zs) || !isFinite(Xs) || !isFinite(ds) || !isFinite(os)) && (zs = Xs = 0, ds = os = 0);
+          let Bs = ds - zs,
+            Os = os - Xs;
+          Ys[Ps] = {
+            minX: zs,
+            nP: Xs,
+            maxX: ds,
+            IP: os,
+            width: Bs,
+            height: Os,
+            offsetX: zs,
+            offsetY: Xs
+          }, as._dagreClusterSubgraph = bs
         }
       }));
-      let uF = [],
-        iF = new Map;
-      sF.forEach((cF => {
-        let IF = FF.node(cF);
-        IF && IF.rankdir && AF[cF] && iF.set(cF, (FF.children(cF) || []).filter((FF => FF !== cF)))
+      let bs = [],
+        gs = new Map;
+      as.forEach((Ms => {
+        let qs = ss.node(Ms);
+        qs && qs.rankdir && Ys[Ms] && gs.set(Ms, (ss.children(Ms) || []).filter((ss => ss !== Ms)))
       }));
-      let bF = new Set([...iF.values()].flat()),
-        oF = new Map;
-      iF.forEach(((cF, IF) => {
-        bF.has(IF) || oF.set(IF, (cF => {
-          let IF = [],
-            KF = (FF.children(cF) || []).filter((FF => FF !== cF));
-          for (; KF.length > 0;) {
-            let cF = KF.shift();
-            IF.push(cF), (FF.children(cF) || []).filter((FF => FF !== cF)).forEach((FF => KF.push(FF)))
+      let vs = new Set([...gs.values()].flat()),
+        Fs = new Map;
+      gs.forEach(((Ms, qs) => {
+        vs.has(qs) || Fs.set(qs, (Ms => {
+          let qs = [],
+            Ps = (ss.children(Ms) || []).filter((ss => ss !== Ms));
+          for (; Ps.length > 0;) {
+            let Ms = Ps.shift();
+            qs.push(Ms), (ss.children(Ms) || []).filter((ss => ss !== Ms)).forEach((ss => Ps.push(ss)))
           }
-          return IF
-        })(IF))
+          return qs
+        })(qs))
       }));
-      let rF = new Set([...oF.values()].flat()),
-        GF = FF => {
-          for (let [cF, IF] of oF)
-            if (IF.includes(FF)) return cF;
-          return FF
+      let zs = new Set([...Fs.values()].flat()),
+        Xs = ss => {
+          for (let [Ms, qs] of Fs)
+            if (qs.includes(ss)) return Ms;
+          return ss
         },
-        kF = [];
-      FF.edges().forEach((cF => {
-        (rF.has(cF.v) || rF.has(cF.w)) && kF.push({
-          edge: cF,
-          label: FF.edge(cF)
+        ds = [];
+      ss.edges().forEach((Ms => {
+        (zs.has(Ms.v) || zs.has(Ms.w)) && ds.push({
+          edge: Ms,
+          label: ss.edge(Ms)
         })
       }));
-      let QF = new Map;
-      rF.forEach((cF => {
-        let IF = FF.parent(cF);
-        QF.set(cF, "string" == typeof IF ? IF : void 0)
-      })), oF.forEach(((cF, IF) => {
-        let KF = FF.node(IF),
-          sF = [];
-        cF.forEach((cF => {
-          let IF = FF.node(cF);
-          IF && (sF.push({
-            id: cF,
-            node: IF,
-            parent: QF.get(cF)
-          }), FF.removeNode(cF))
+      let os = new Map;
+      zs.forEach((Ms => {
+        let qs = ss.parent(Ms);
+        os.set(Ms, "string" == typeof qs ? qs : void 0)
+      })), Fs.forEach(((Ms, qs) => {
+        let Ps = ss.node(qs),
+          as = [];
+        Ms.forEach((Ms => {
+          let qs = ss.node(Ms);
+          qs && (as.push({
+            id: Ms,
+            node: qs,
+            parent: os.get(Ms)
+          }), ss.removeNode(Ms))
         }));
-        let iF = kF.filter((FF => {
+        let gs = ds.filter((ss => {
             let {
-              edge: IF
-            } = FF;
-            return cF.includes(IF.v) || cF.includes(IF.w)
+              edge: qs
+            } = ss;
+            return Ms.includes(qs.v) || Ms.includes(qs.w)
           })),
-          bF = AF[IF];
-        KF && (uF.push({
-          clusterId: IF,
-          subgraph: KF._dagreClusterSubgraph,
-          bounds: bF,
-          children: cF,
-          removedNodes: sF,
-          removedEdges: iF
-        }), KF.width = bF.width, KF.height = bF.height)
+          vs = Ys[qs];
+        Ps && (bs.push({
+          clusterId: qs,
+          subgraph: Ps._dagreClusterSubgraph,
+          bounds: vs,
+          children: Ms,
+          removedNodes: as,
+          removedEdges: gs
+        }), Ps.width = vs.width, Ps.height = vs.height)
       }));
-      let YF = new Set;
-      kF.forEach((cF => {
+      let Bs = new Set;
+      ds.forEach((Ms => {
         let {
-          edge: IF,
-          label: KF
-        } = cF, sF = GF(IF.v), AF = GF(IF.w);
-        if (sF !== AF && FF.hasNode(sF) && FF.hasNode(AF)) {
-          let cF = `${sF}\0${AF}`;
-          YF.has(cF) || (YF.add(cF), FF.setEdge(sF, AF, {
-            ...KF,
+          edge: qs,
+          label: Ps
+        } = Ms, as = Xs(qs.v), Ys = Xs(qs.w);
+        if (as !== Ys && ss.hasNode(as) && ss.hasNode(Ys)) {
+          let Ms = `${as}\0${Ys}`;
+          Bs.has(Ms) || (Bs.add(Ms), ss.setEdge(as, Ys, {
+            ...Ps,
             width: 0,
             height: 0
           }))
         }
       }));
-      let zF = DI(FF),
-        BF = BI(zF, cF, IF, null != (KF = kI.get(FF)) ? KF : null);
-      kI.set(FF, BF), JI(FF, zF), YF.forEach((cF => {
-        let IF = cF.indexOf("\0"),
-          KF = cF.slice(0, IF),
-          sF = cF.slice(IF + 1);
-        FF.hasEdge(KF, sF) && FF.removeEdge(KF, sF)
-      })), uF.forEach((cF => {
+      let Os = pq(ss),
+        is = Dq(Os, Ms, qs, null != (Ps = Bq.get(ss)) ? Ps : null);
+      Bq.set(ss, is), tq(ss, Os), Bs.forEach((Ms => {
+        let qs = Ms.indexOf("\0"),
+          Ps = Ms.slice(0, qs),
+          as = Ms.slice(qs + 1);
+        ss.hasEdge(Ps, as) && ss.removeEdge(Ps, as)
+      })), bs.forEach((Ms => {
         let {
-          clusterId: IF,
-          subgraph: KF,
-          bounds: sF,
-          removedNodes: AF,
-          removedEdges: uF
-        } = cF;
-        var iF, bF;
-        let oF = FF.node(IF),
-          rF = null != (iF = null == oF ? void 0 : oF.x) ? iF : 0,
-          GF = null != (bF = null == oF ? void 0 : oF.y) ? bF : 0,
-          kF = (sF.minX + sF.maxX) / 2,
-          QF = (sF.LK + sF.CK) / 2;
-        AF.forEach((cF => {
+          clusterId: qs,
+          subgraph: Ps,
+          bounds: as,
+          removedNodes: Ys,
+          removedEdges: bs
+        } = Ms;
+        var gs, vs;
+        let Fs = ss.node(qs),
+          zs = null != (gs = null == Fs ? void 0 : Fs.x) ? gs : 0,
+          Xs = null != (vs = null == Fs ? void 0 : Fs.y) ? vs : 0,
+          ds = (as.minX + as.maxX) / 2,
+          os = (as.nP + as.IP) / 2;
+        Ys.forEach((Ms => {
           let {
-            id: IF,
-            node: KF,
-            parent: sF
-          } = cF;
-          FF.setNode(IF, KF), void 0 !== sF && FF.setParent(IF, sF)
-        })), uF.forEach((cF => {
+            id: qs,
+            node: Ps,
+            parent: as
+          } = Ms;
+          ss.setNode(qs, Ps), void 0 !== as && ss.setParent(qs, as)
+        })), bs.forEach((Ms => {
           let {
-            edge: IF,
-            label: KF
-          } = cF;
-          FF.setEdge(IF, KF)
-        })), KF.nodes().forEach((cF => {
-          if (cF === IF) return;
-          let sF = KF.node(cF),
-            AF = FF.node(cF);
-          AF && sF && "number" == typeof sF.x && "number" == typeof sF.y && (AF.x = rF + (sF.x - kF), AF.y = GF + (sF.y - QF))
-        })), delete oF._dagreClusterSubgraph
-      })), sF.forEach((cF => {
-        var IF, KF;
-        let sF = FF.node(cF),
-          uF = AF[cF];
-        if (sF && sF.rankdir && sF._dagreClusterSubgraph && uF) {
-          let AF = sF._dagreClusterSubgraph,
-            iF = null != (IF = sF.x) ? IF : 0,
-            bF = null != (KF = sF.y) ? KF : 0,
-            oF = (uF.minX + uF.maxX) / 2,
-            rF = (uF.LK + uF.CK) / 2;
-          AF.nodes().forEach((IF => {
-            if (IF === cF) return;
-            let KF = AF.node(IF),
-              sF = FF.node(IF);
-            if (sF && KF && "number" == typeof KF.x && "number" == typeof KF.y) {
-              let FF = KF.x - oF,
-                cF = KF.y - rF;
-              sF.x = iF + FF, sF.y = bF + cF
+            edge: qs,
+            label: Ps
+          } = Ms;
+          ss.setEdge(qs, Ps)
+        })), Ps.nodes().forEach((Ms => {
+          if (Ms === qs) return;
+          let as = Ps.node(Ms),
+            Ys = ss.node(Ms);
+          Ys && as && "number" == typeof as.x && "number" == typeof as.y && (Ys.x = zs + (as.x - ds), Ys.y = Xs + (as.y - os))
+        })), delete Fs._dagreClusterSubgraph
+      })), as.forEach((Ms => {
+        var qs, Ps;
+        let as = ss.node(Ms),
+          bs = Ys[Ms];
+        if (as && as.rankdir && as._dagreClusterSubgraph && bs) {
+          let Ys = as._dagreClusterSubgraph,
+            gs = null != (qs = as.x) ? qs : 0,
+            vs = null != (Ps = as.y) ? Ps : 0,
+            Fs = (bs.minX + bs.maxX) / 2,
+            zs = (bs.nP + bs.IP) / 2;
+          Ys.nodes().forEach((qs => {
+            if (qs === Ms) return;
+            let Ps = Ys.node(qs),
+              as = ss.node(qs);
+            if (as && Ps && "number" == typeof Ps.x && "number" == typeof Ps.y) {
+              let ss = Ps.x - Fs,
+                Ms = Ps.y - zs;
+              as.x = gs + ss, as.y = vs + Ms
             }
-          })), delete sF._dagreClusterSubgraph
+          })), delete as._dagreClusterSubgraph
         }
       }))
     }
 
-    function BI(FF, cF, IF) {
-      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      var sF, AF;
-      let uF = !1 !== (null == IF ? void 0 : IF.useDynamic),
-        iF = uF && null != (sF = null == KF ? void 0 : KF.graph) ? sF : null,
-        bF = uF && null != (AF = null == KF ? void 0 : KF.rawNodes) ? AF : null;
-      cF("    makeSpaceForEdgeLabels", (() => function(FF) {
-        let cF = FF.graph();
-        cF.ranksep /= 2, FF.edges().forEach((IF => {
-          var KF;
-          let sF = FF.edge(IF);
-          sF.minlen *= 2, "c" !== (null != (KF = sF.labelpos) ? KF : "r").toLowerCase() && ("TB" === cF.rankdir || "BT" === cF.rankdir ? sF.width += sF.labeloffset : sF.height += sF.labeloffset)
+    function Dq(ss, Ms, qs) {
+      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      var as, Ys;
+      let bs = !1 !== (null == qs ? void 0 : qs.useDynamic),
+        gs = bs && null != (as = null == Ps ? void 0 : Ps.graph) ? as : null,
+        vs = bs && null != (Ys = null == Ps ? void 0 : Ps.rawNodes) ? Ys : null;
+      Ms("    makeSpaceForEdgeLabels", (() => function(ss) {
+        let Ms = ss.graph();
+        Ms.ranksep /= 2, ss.edges().forEach((qs => {
+          var Ps;
+          let as = ss.edge(qs);
+          as.minlen *= 2, "c" !== (null != (Ps = as.labelpos) ? Ps : "r").toLowerCase() && ("TB" === Ms.rankdir || "BT" === Ms.rankdir ? as.width += as.labeloffset : as.height += as.labeloffset)
         }))
-      }(FF))), cF("    removeSelfEdges", (() => function(FF) {
-        FF.edges().forEach((cF => {
-          if (cF.v === cF.w) {
-            let IF = FF.node(cF.v);
-            IF.selfEdges || (IF.selfEdges = []), IF.selfEdges.push({
-              e: cF,
-              label: FF.edge(cF)
-            }), FF.removeEdge(cF)
+      }(ss))), Ms("    removeSelfEdges", (() => function(ss) {
+        ss.edges().forEach((Ms => {
+          if (Ms.v === Ms.w) {
+            let qs = ss.node(Ms.v);
+            qs.selfEdges || (qs.selfEdges = []), qs.selfEdges.push({
+              e: Ms,
+              label: ss.edge(Ms)
+            }), ss.removeEdge(Ms)
           }
         }))
-      }(FF))), cF("    acyclic", (() => Qc(FF, iF))), cF("    nestingGraph.run", (() => lc(FF))), cF("    rank", (() => Tc(hF(FF)))), cF("    injectEdgeLabelProxies", (() => function(FF) {
-        FF.edges().forEach((cF => {
-          let IF = FF.edge(cF);
-          if (IF.width && IF.height) {
-            let IF = FF.node(cF.v),
-              KF = {
-                rank: (FF.node(cF.w).rank - IF.rank) / 2 + IF.rank,
-                e: cF
+      }(ss))), Ms("    acyclic", (() => OM(ss, gs))), Ms("    nestingGraph.run", (() => fM(ss))), Ms("    rank", (() => LM(Cs(ss)))), Ms("    injectEdgeLabelProxies", (() => function(ss) {
+        ss.edges().forEach((Ms => {
+          let qs = ss.edge(Ms);
+          if (qs.width && qs.height) {
+            let qs = ss.node(Ms.v),
+              Ps = {
+                rank: (ss.node(Ms.w).rank - qs.rank) / 2 + qs.rank,
+                e: Ms
               };
-            UF(FF, "edge-proxy", KF, "_ep")
+            ys(ss, "edge-proxy", Ps, "_ep")
           }
         }))
-      }(FF))), cF("    removeEmptyRanks", (() => function(FF) {
-        let cF = FF.nodes().map((cF => FF.node(cF).rank)).filter((FF => void 0 !== FF)),
-          IF = NF(Math.min, cF),
-          KF = [];
-        FF.nodes().forEach((cF => {
-          let sF = FF.node(cF).rank - IF;
-          KF[sF] || (KF[sF] = []), KF[sF].push(cF)
+      }(ss))), Ms("    removeEmptyRanks", (() => function(ss) {
+        let Ms = ss.nodes().map((Ms => ss.node(Ms).rank)).filter((ss => void 0 !== ss)),
+          qs = Vs(Math.min, Ms),
+          Ps = [];
+        ss.nodes().forEach((Ms => {
+          let as = ss.node(Ms).rank - qs;
+          Ps[as] || (Ps[as] = []), Ps[as].push(Ms)
         }));
-        let sF = 0,
-          AF = FF.graph().nodeRankFactor;
-        Array.from(KF).forEach(((cF, IF) => {
-          void 0 === cF && IF % AF !== 0 ? --sF : void 0 !== cF && sF && cF.forEach((cF => FF.node(cF).rank += sF))
+        let as = 0,
+          Ys = ss.graph().nodeRankFactor;
+        Array.from(Ps).forEach(((Ms, qs) => {
+          void 0 === Ms && qs % Ys !== 0 ? --as : void 0 !== Ms && as && Ms.forEach((Ms => ss.node(Ms).rank += as))
         }))
-      }(FF))), cF("    nestingGraph.cleanup", (() => function(FF) {
-        let cF = FF.graph();
-        FF.removeNode(cF.nestingRoot), delete cF.nestingRoot, FF.edges().forEach((cF => {
-          FF.edge(cF).nestingEdge && FF.removeEdge(cF)
+      }(ss))), Ms("    nestingGraph.cleanup", (() => function(ss) {
+        let Ms = ss.graph();
+        ss.removeNode(Ms.nestingRoot), delete Ms.nestingRoot, ss.edges().forEach((Ms => {
+          ss.edge(Ms).nestingEdge && ss.removeEdge(Ms)
         }))
-      }(FF))), cF("    normalizeRanks", (() => function(FF) {
-        let cF = FF.nodes().map((cF => {
-            let IF = FF.node(cF).rank;
-            return void 0 === IF ? Number.MAX_VALUE : IF
+      }(ss))), Ms("    normalizeRanks", (() => function(ss) {
+        let Ms = ss.nodes().map((Ms => {
+            let qs = ss.node(Ms).rank;
+            return void 0 === qs ? Number.MAX_VALUE : qs
           })),
-          IF = NF(Math.min, cF);
-        FF.nodes().forEach((cF => {
-          let KF = FF.node(cF);
-          Object.hasOwn(KF, "rank") && (KF.rank -= IF)
+          qs = Vs(Math.min, Ms);
+        ss.nodes().forEach((Ms => {
+          let Ps = ss.node(Ms);
+          Object.hasOwn(Ps, "rank") && (Ps.rank -= qs)
         }))
-      }(FF))), cF("    assignRankMinMax", (() => function(FF) {
-        let cF = 0;
-        FF.nodes().forEach((IF => {
-          let KF = FF.node(IF);
-          KF.borderTop && (KF.minRank = FF.node(KF.borderTop).rank, KF.maxRank = FF.node(KF.borderBottom).rank, cF = Math.max(cF, KF.maxRank))
-        })), FF.graph().maxRank = cF
-      }(FF))), cF("    removeEdgeLabelProxies", (() => function(FF) {
-        FF.nodes().forEach((cF => {
-          let IF = FF.node(cF);
-          if ("edge-proxy" === IF.dummy) {
-            let KF = IF;
-            FF.edge(KF.e).labelRank = IF.rank, FF.removeNode(cF)
+      }(ss))), Ms("    assignRankMinMax", (() => function(ss) {
+        let Ms = 0;
+        ss.nodes().forEach((qs => {
+          let Ps = ss.node(qs);
+          Ps.borderTop && (Ps.minRank = ss.node(Ps.borderTop).rank, Ps.maxRank = ss.node(Ps.borderBottom).rank, Ms = Math.max(Ms, Ps.maxRank))
+        })), ss.graph().maxRank = Ms
+      }(ss))), Ms("    removeEdgeLabelProxies", (() => function(ss) {
+        ss.nodes().forEach((Ms => {
+          let qs = ss.node(Ms);
+          if ("edge-proxy" === qs.dummy) {
+            let Ps = qs;
+            ss.edge(Ps.e).labelRank = qs.rank, ss.removeNode(Ms)
           }
         }))
-      }(FF))), cF("    normalize.run", (() => Yc(FF))), cF("    parentDummyChains", (() => yc(FF))), cF("    addBorderSegments", (() => Oc(FF))), cF("    order", (() => II(FF, IF, bF))), cF("    insertSelfEdges", (() => function(FF) {
-        nF(FF).forEach((cF => {
-          let IF = 0;
-          cF.forEach(((cF, KF) => {
-            let sF = FF.node(cF);
-            "number" != typeof sF.rank && (sF.rank = 0), sF.order = KF + IF, (sF.selfEdges || []).forEach((cF => {
-              UF(FF, "selfedge", {
-                width: cF.label.width,
-                height: cF.label.height,
-                rank: sF.rank,
-                order: KF + ++IF,
-                e: cF.e,
-                edgeLabel: cF.label
-              }, "_se"), (!Array.isArray(cF.label.points) || 7 !== cF.label.points.length) && (cF.label.points = [{
+      }(ss))), Ms("    normalize.run", (() => JM(ss))), Ms("    parentDummyChains", (() => AM(ss))), Ms("    addBorderSegments", (() => yM(ss))), Ms("    order", (() => aq(ss, qs, vs))), Ms("    insertSelfEdges", (() => function(ss) {
+        hs(ss).forEach((Ms => {
+          let qs = 0;
+          Ms.forEach(((Ms, Ps) => {
+            let as = ss.node(Ms);
+            "number" != typeof as.rank && (as.rank = 0), as.order = Ps + qs, (as.selfEdges || []).forEach((Ms => {
+              ys(ss, "selfedge", {
+                width: Ms.label.width,
+                height: Ms.label.height,
+                rank: as.rank,
+                order: Ps + ++qs,
+                e: Ms.e,
+                edgeLabel: Ms.label
+              }, "_se"), (!Array.isArray(Ms.label.points) || 7 !== Ms.label.points.length) && (Ms.label.points = [{
                 x: 0,
                 y: -10
               }, {
@@ -2328,199 +2328,199 @@ export const modules = {
                 x: 0,
                 y: 0
               }])
-            })), delete sF.selfEdges
+            })), delete as.selfEdges
           }))
         }))
-      }(FF))), cF("    adjustCoordinateSystem", (() => function(FF) {
-        var cF;
-        let IF = null == (cF = FF.graph().rankdir) ? void 0 : cF.toLowerCase();
-        ("lr" === IF || "rl" === IF) && mc(FF)
-      }(FF))), cF("    position", (() => GI(FF, IF.corePath))), cF("    positionSelfEdges", (() => function(FF) {
-        FF.nodes().forEach((cF => {
-          let IF = FF.node(cF),
-            KF = FF => "number" == typeof FF && isFinite(FF);
-          if ("selfedge" === IF.dummy) {
-            let sF = IF,
-              AF = FF.node(sF.e.v),
-              uF = KF(null == AF ? void 0 : AF.x) ? AF.x : 0,
-              iF = KF(null == AF ? void 0 : AF.y) ? AF.y : 0,
-              bF = KF(null == AF ? void 0 : AF.width) ? AF.width : 0,
-              oF = KF(null == AF ? void 0 : AF.height) ? AF.height : 0,
-              rF = KF(IF.x) ? IF.x : uF,
-              GF = KF(IF.y) ? IF.y : iF,
-              kF = bF / 2,
-              QF = oF / 2;
-            sF.edgeLabel.points = [{
-              x: rF + kF,
-              y: GF - QF
+      }(ss))), Ms("    adjustCoordinateSystem", (() => function(ss) {
+        var Ms;
+        let qs = null == (Ms = ss.graph().rankdir) ? void 0 : Ms.toLowerCase();
+        ("lr" === qs || "rl" === qs) && hM(ss)
+      }(ss))), Ms("    position", (() => oq(ss, qs.corePath))), Ms("    positionSelfEdges", (() => function(ss) {
+        ss.nodes().forEach((Ms => {
+          let qs = ss.node(Ms),
+            Ps = ss => "number" == typeof ss && isFinite(ss);
+          if ("selfedge" === qs.dummy) {
+            let as = qs,
+              Ys = ss.node(as.e.v),
+              bs = Ps(null == Ys ? void 0 : Ys.x) ? Ys.x : 0,
+              gs = Ps(null == Ys ? void 0 : Ys.y) ? Ys.y : 0,
+              vs = Ps(null == Ys ? void 0 : Ys.width) ? Ys.width : 0,
+              Fs = Ps(null == Ys ? void 0 : Ys.height) ? Ys.height : 0,
+              zs = Ps(qs.x) ? qs.x : bs,
+              Xs = Ps(qs.y) ? qs.y : gs,
+              ds = vs / 2,
+              os = Fs / 2;
+            as.edgeLabel.points = [{
+              x: zs + ds,
+              y: Xs - os
             }, {
-              x: rF + kF,
-              y: GF - QF
+              x: zs + ds,
+              y: Xs - os
             }, {
-              x: rF,
-              y: GF
+              x: zs,
+              y: Xs
             }, {
-              x: rF - kF,
-              y: GF + QF
+              x: zs - ds,
+              y: Xs + os
             }, {
-              x: rF - kF,
-              y: GF + QF
+              x: zs - ds,
+              y: Xs + os
             }, {
-              x: rF,
-              y: GF
+              x: zs,
+              y: Xs
             }, {
-              x: rF,
-              y: GF
-            }], sF.edgeLabel.x = rF, sF.edgeLabel.y = GF, FF.setEdge(sF.e, sF.edgeLabel), FF.removeNode(cF)
-          } else IF && Array.isArray(IF.selfEdges) && IF.selfEdges.forEach((FF => {
-            if (!Array.isArray(FF.label.points) || 7 !== FF.label.points.length) {
-              let cF = KF(IF.x) ? IF.x : 0,
-                sF = KF(IF.y) ? IF.y : 0,
-                AF = (KF(IF.width) ? IF.width : 0) / 2,
-                uF = (KF(IF.height) ? IF.height : 0) / 2;
-              FF.label.points = [{
-                x: cF + AF,
-                y: sF - uF
+              x: zs,
+              y: Xs
+            }], as.edgeLabel.x = zs, as.edgeLabel.y = Xs, ss.setEdge(as.e, as.edgeLabel), ss.removeNode(Ms)
+          } else qs && Array.isArray(qs.selfEdges) && qs.selfEdges.forEach((ss => {
+            if (!Array.isArray(ss.label.points) || 7 !== ss.label.points.length) {
+              let Ms = Ps(qs.x) ? qs.x : 0,
+                as = Ps(qs.y) ? qs.y : 0,
+                Ys = (Ps(qs.width) ? qs.width : 0) / 2,
+                bs = (Ps(qs.height) ? qs.height : 0) / 2;
+              ss.label.points = [{
+                x: Ms + Ys,
+                y: as - bs
               }, {
-                x: cF + AF,
-                y: sF - uF
+                x: Ms + Ys,
+                y: as - bs
               }, {
-                x: cF,
-                y: sF
+                x: Ms,
+                y: as
               }, {
-                x: cF - AF,
-                y: sF + uF
+                x: Ms - Ys,
+                y: as + bs
               }, {
-                x: cF - AF,
-                y: sF + uF
+                x: Ms - Ys,
+                y: as + bs
               }, {
-                x: cF,
-                y: sF
+                x: Ms,
+                y: as
               }, {
-                x: cF,
-                y: sF
+                x: Ms,
+                y: as
               }]
             }
           }))
         }))
-      }(FF)));
-      let oF = JSON.parse(JSON.stringify(FF._nodes));
-      return cF("    removeBorderNodes", (() => function(FF) {
-        FF.nodes().forEach((cF => {
-          if (FF.children(cF).length) {
-            let IF = FF.node(cF),
-              KF = FF.node(IF.borderTop),
-              sF = FF.node(IF.borderBottom),
-              AF = FF.node(IF.borderLeft[IF.borderLeft.length - 1]),
-              uF = FF.node(IF.borderRight[IF.borderRight.length - 1]);
-            IF.width = Math.abs(uF.x - AF.x), IF.height = Math.abs(sF.y - KF.y), IF.x = AF.x + IF.width / 2, IF.y = KF.y + IF.height / 2
+      }(ss)));
+      let Fs = JSON.parse(JSON.stringify(ss._nodes));
+      return Ms("    removeBorderNodes", (() => function(ss) {
+        ss.nodes().forEach((Ms => {
+          if (ss.children(Ms).length) {
+            let qs = ss.node(Ms),
+              Ps = ss.node(qs.borderTop),
+              as = ss.node(qs.borderBottom),
+              Ys = ss.node(qs.borderLeft[qs.borderLeft.length - 1]),
+              bs = ss.node(qs.borderRight[qs.borderRight.length - 1]);
+            qs.width = Math.abs(bs.x - Ys.x), qs.height = Math.abs(as.y - Ps.y), qs.x = Ys.x + qs.width / 2, qs.y = Ps.y + qs.height / 2
           }
-        })), FF.nodes().forEach((cF => {
-          "border" === FF.node(cF).dummy && FF.removeNode(cF)
+        })), ss.nodes().forEach((Ms => {
+          "border" === ss.node(Ms).dummy && ss.removeNode(Ms)
         }))
-      }(FF))), cF("    normalize.undo", (() => function(FF) {
-        FF.graph().dummyChains.forEach((cF => {
-          let IF, KF = FF.node(cF),
-            sF = KF.edgeLabel;
-          for (FF.setEdge(KF.edgeObj, sF); KF.dummy;) IF = FF.successors(cF)[0], FF.removeNode(cF), sF.points.push({
-            x: KF.x,
-            y: KF.y
-          }), "edge-label" === KF.dummy && (sF.x = KF.x, sF.y = KF.y, sF.width = KF.width, sF.height = KF.height), cF = IF, KF = FF.node(cF)
+      }(ss))), Ms("    normalize.undo", (() => function(ss) {
+        ss.graph().dummyChains.forEach((Ms => {
+          let qs, Ps = ss.node(Ms),
+            as = Ps.edgeLabel;
+          for (ss.setEdge(Ps.edgeObj, as); Ps.dummy;) qs = ss.successors(Ms)[0], ss.removeNode(Ms), as.points.push({
+            x: Ps.x,
+            y: Ps.y
+          }), "edge-label" === Ps.dummy && (as.x = Ps.x, as.y = Ps.y, as.width = Ps.width, as.height = Ps.height), Ms = qs, Ps = ss.node(Ms)
         }))
-      }(FF))), cF("    fixupEdgeLabelCoords", (() => function(FF) {
-        FF.edges().forEach((cF => {
-          let IF = FF.edge(cF);
-          if (Object.hasOwn(IF, "x")) switch (("l" === IF.labelpos || "r" === IF.labelpos) && (IF.width -= IF.labeloffset), IF.labelpos) {
+      }(ss))), Ms("    fixupEdgeLabelCoords", (() => function(ss) {
+        ss.edges().forEach((Ms => {
+          let qs = ss.edge(Ms);
+          if (Object.hasOwn(qs, "x")) switch (("l" === qs.labelpos || "r" === qs.labelpos) && (qs.width -= qs.labeloffset), qs.labelpos) {
             case "l":
-              IF.x -= IF.width / 2 + IF.labeloffset;
+              qs.x -= qs.width / 2 + qs.labeloffset;
               break;
             case "r":
-              IF.x += IF.width / 2 + IF.labeloffset
+              qs.x += qs.width / 2 + qs.labeloffset
           }
         }))
-      }(FF))), cF("    undoCoordinateSystem", (() => hc(FF))), cF("    translateGraph", (() => function(FF) {
-        let cF = Number.POSITIVE_INFINITY,
-          IF = 0,
-          KF = Number.POSITIVE_INFINITY,
-          sF = 0,
-          AF = FF.graph(),
-          uF = AF.marginx || 0,
-          iF = AF.marginy || 0;
+      }(ss))), Ms("    undoCoordinateSystem", (() => eM(ss))), Ms("    translateGraph", (() => function(ss) {
+        let Ms = Number.POSITIVE_INFINITY,
+          qs = 0,
+          Ps = Number.POSITIVE_INFINITY,
+          as = 0,
+          Ys = ss.graph(),
+          bs = Ys.marginx || 0,
+          gs = Ys.marginy || 0;
 
-        function bF(FF) {
-          let AF = FF.x,
-            uF = FF.y,
-            iF = FF.width,
-            bF = FF.height;
-          cF = Math.min(cF, AF - iF / 2), IF = Math.max(IF, AF + iF / 2), KF = Math.min(KF, uF - bF / 2), sF = Math.max(sF, uF + bF / 2)
+        function vs(ss) {
+          let Ys = ss.x,
+            bs = ss.y,
+            gs = ss.width,
+            vs = ss.height;
+          Ms = Math.min(Ms, Ys - gs / 2), qs = Math.max(qs, Ys + gs / 2), Ps = Math.min(Ps, bs - vs / 2), as = Math.max(as, bs + vs / 2)
         }
-        FF.nodes().forEach((cF => bF(FF.node(cF)))), FF.edges().forEach((cF => {
-          let IF = FF.edge(cF);
-          Object.hasOwn(IF, "x") && bF(IF)
-        })), cF -= uF, KF -= iF, FF.nodes().forEach((IF => {
-          let sF = FF.node(IF);
-          sF.x -= cF, sF.y -= KF
-        })), FF.edges().forEach((IF => {
-          let sF = FF.edge(IF);
-          sF.points.forEach((FF => {
-            FF.x -= cF, FF.y -= KF
-          })), Object.hasOwn(sF, "x") && (sF.x -= cF), Object.hasOwn(sF, "y") && (sF.y -= KF)
-        })), AF.width = IF - cF + uF, AF.height = sF - KF + iF
-      }(FF))), cF("    assignNodeIntersects", (() => function(FF) {
-        FF.edges().forEach((cF => {
-          if (cF.v === cF.w) return;
-          let IF, KF, sF = FF.edge(cF),
-            AF = FF.node(cF.v),
-            uF = FF.node(cF.w);
-          sF.points ? (IF = sF.points[0], KF = sF.points[sF.points.length - 1]) : (sF.points = [], IF = uF, KF = AF), sF.points.unshift(mF(AF, IF)), sF.points.push(mF(uF, KF))
+        ss.nodes().forEach((Ms => vs(ss.node(Ms)))), ss.edges().forEach((Ms => {
+          let qs = ss.edge(Ms);
+          Object.hasOwn(qs, "x") && vs(qs)
+        })), Ms -= bs, Ps -= gs, ss.nodes().forEach((qs => {
+          let as = ss.node(qs);
+          as.x -= Ms, as.y -= Ps
+        })), ss.edges().forEach((qs => {
+          let as = ss.edge(qs);
+          as.points.forEach((ss => {
+            ss.x -= Ms, ss.y -= Ps
+          })), Object.hasOwn(as, "x") && (as.x -= Ms), Object.hasOwn(as, "y") && (as.y -= Ps)
+        })), Ys.width = qs - Ms + bs, Ys.height = as - Ps + gs
+      }(ss))), Ms("    assignNodeIntersects", (() => function(ss) {
+        ss.edges().forEach((Ms => {
+          if (Ms.v === Ms.w) return;
+          let qs, Ps, as = ss.edge(Ms),
+            Ys = ss.node(Ms.v),
+            bs = ss.node(Ms.w);
+          as.points ? (qs = as.points[0], Ps = as.points[as.points.length - 1]) : (as.points = [], qs = bs, Ps = Ys), as.points.unshift(es(Ys, qs)), as.points.push(es(bs, Ps))
         }))
-      }(FF))), cF("    reversePoints", (() => function(FF) {
-        FF.edges().forEach((cF => {
-          let IF = FF.edge(cF);
-          IF.reversed && IF.points.reverse()
+      }(ss))), Ms("    reversePoints", (() => function(ss) {
+        ss.edges().forEach((Ms => {
+          let qs = ss.edge(Ms);
+          qs.reversed && qs.points.reverse()
         }))
-      }(FF))), cF("    acyclic.undo", (() => function(FF) {
-        FF.edges().forEach((cF => {
-          let IF = FF.edge(cF);
-          if (IF.reversed) {
-            FF.removeEdge(cF);
-            let KF = IF.forwardName;
-            delete IF.reversed, delete IF.forwardName, FF.setEdge(cF.w, cF.v, IF, KF)
+      }(ss))), Ms("    acyclic.undo", (() => function(ss) {
+        ss.edges().forEach((Ms => {
+          let qs = ss.edge(Ms);
+          if (qs.reversed) {
+            ss.removeEdge(Ms);
+            let Ps = qs.forwardName;
+            delete qs.reversed, delete qs.forwardName, ss.setEdge(Ms.w, Ms.v, qs, Ps)
           }
         }))
-      }(FF))), {
-        graph: FF,
-        rawNodes: oF
+      }(ss))), {
+        graph: ss,
+        rawNodes: Fs
       }
     }
 
-    function JI(FF, cF) {
-      FF.nodes().forEach((IF => {
-        let KF = FF.node(IF),
-          sF = cF.node(IF);
-        KF && (KF.x = sF.x, KF.y = sF.y, KF.order = sF.order, KF.rank = sF.rank, cF.children(IF).length && (KF.width = sF.width, KF.height = sF.height))
-      })), FF.edges().forEach((IF => {
-        let KF = FF.edge(IF),
-          sF = cF.edge(IF);
-        KF.points = sF.points, Object.hasOwn(sF, "x") && (KF.x = sF.x, KF.y = sF.y)
-      })), FF.graph().width = cF.graph().width, FF.graph().height = cF.graph().height
+    function tq(ss, Ms) {
+      ss.nodes().forEach((qs => {
+        let Ps = ss.node(qs),
+          as = Ms.node(qs);
+        Ps && (Ps.x = as.x, Ps.y = as.y, Ps.order = as.order, Ps.rank = as.rank, Ms.children(qs).length && (Ps.width = as.width, Ps.height = as.height))
+      })), ss.edges().forEach((qs => {
+        let Ps = ss.edge(qs),
+          as = Ms.edge(qs);
+        Ps.points = as.points, Object.hasOwn(as, "x") && (Ps.x = as.x, Ps.y = as.y)
+      })), ss.graph().width = Ms.graph().width, ss.graph().height = Ms.graph().height
     }
-    var SI = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
-      VI = {
+    var Gq = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
+      Zq = {
         ranksep: 50,
         edgesep: 20,
         nodesep: 50,
         rankdir: "TB",
         rankalign: "center"
       },
-      tI = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
-      RI = ["width", "height", "rank"],
-      pI = {
+      Uq = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
+      Qq = ["width", "height", "rank"],
+      Wq = {
         width: 0,
         height: 0
       },
-      fI = ["minlen", "weight", "width", "height", "labeloffset"],
-      MI = {
+      Eq = ["minlen", "weight", "width", "height", "labeloffset"],
+      cq = {
         minlen: 1,
         weight: 1,
         width: 0,
@@ -2528,73 +2528,73 @@ export const modules = {
         labeloffset: 10,
         labelpos: "r"
       },
-      eI = ["labelpos"];
+      Sq = ["labelpos"];
 
-    function DI(FF) {
-      let cF = new OF({
+    function pq(ss) {
+      let Ms = new Rs({
           multigraph: !0,
           compound: !0
         }),
-        IF = CI(FF.graph());
-      return cF.setGraph(Object.assign({}, VI, LI(IF, SI), cc(IF, tI))), FF.nodes().forEach((IF => {
-        let KF = LI(CI(FF.node(IF)), RI);
-        Object.keys(pI).forEach((FF => {
-          void 0 === KF[FF] && (KF[FF] = pI[FF])
-        })), cF.setNode(IF, KF);
-        let sF = FF.parent(IF);
-        void 0 !== sF && cF.setParent(IF, sF)
-      })), FF.edges().forEach((IF => {
-        let KF = CI(FF.edge(IF));
-        cF.setEdge(IF, Object.assign({}, MI, LI(KF, fI), cc(KF, eI)))
-      })), cF
+        qs = Kq(ss.graph());
+      return Ms.setGraph(Object.assign({}, Zq, Hq(qs, Gq), PM(qs, Uq))), ss.nodes().forEach((qs => {
+        let Ps = Hq(Kq(ss.node(qs)), Qq);
+        Object.keys(Wq).forEach((ss => {
+          void 0 === Ps[ss] && (Ps[ss] = Wq[ss])
+        })), Ms.setNode(qs, Ps);
+        let as = ss.parent(qs);
+        void 0 !== as && Ms.setParent(qs, as)
+      })), ss.edges().forEach((qs => {
+        let Ps = Kq(ss.edge(qs));
+        Ms.setEdge(qs, Object.assign({}, cq, Hq(Ps, Eq), PM(Ps, Sq)))
+      })), Ms
     }
 
-    function LI(FF, cF) {
-      return Ic(cc(FF, cF), Number)
+    function Hq(ss, Ms) {
+      return aM(PM(ss, Ms), Number)
     }
 
-    function CI(FF) {
-      let cF = {};
-      return FF && Object.entries(FF).forEach((FF => {
-        let [IF, KF] = FF;
-        "string" == typeof IF && (IF = IF.toLowerCase()), cF[IF] = KF
-      })), cF
+    function Kq(ss) {
+      let Ms = {};
+      return ss && Object.entries(ss).forEach((ss => {
+        let [qs, Ps] = ss;
+        "string" == typeof qs && (qs = qs.toLowerCase()), Ms[qs] = Ps
+      })), Ms
     }
 
-    function xI(FF) {
-      let cF = nF(FF),
-        IF = new OF({
+    function nq(ss) {
+      let Ms = hs(ss),
+        qs = new Rs({
           compound: !0,
           multigraph: !0
         }).setGraph({});
-      return FF.nodes().forEach((cF => {
-        IF.setNode(cF, {
-          label: cF
-        }), IF.setParent(cF, "layer" + FF.node(cF).rank)
-      })), FF.edges().forEach((FF => IF.setEdge(FF.v, FF.w, {}, FF.name))), cF.forEach(((FF, cF) => {
-        let KF = "layer" + cF;
-        IF.setNode(KF, {
+      return ss.nodes().forEach((Ms => {
+        qs.setNode(Ms, {
+          label: Ms
+        }), qs.setParent(Ms, "layer" + ss.node(Ms).rank)
+      })), ss.edges().forEach((ss => qs.setEdge(ss.v, ss.w, {}, ss.name))), Ms.forEach(((ss, Ms) => {
+        let Ps = "layer" + Ms;
+        qs.setNode(Ps, {
           rank: "same"
-        }), FF.reduce(((FF, cF) => (IF.setEdge(FF, cF, {
+        }), ss.reduce(((ss, Ms) => (qs.setEdge(ss, Ms, {
           style: "invis"
-        }), cF)))
-      })), IF
+        }), Ms)))
+      })), qs
     }
-    var aI = {
-        time: EF,
-        notime: gF
+    var Iq = {
+        time: rs,
+        notime: ms
       },
-      qI = {
-        graphlib: AF,
-        version: Ac,
-        layout: QI,
-        debug: xI,
+      kq = {
+        graphlib: Ys,
+        version: gM,
+        layout: Oq,
+        debug: nq,
         util: {
-          time: EF,
-          notime: gF
+          time: rs,
+          notime: ms
         }
       }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

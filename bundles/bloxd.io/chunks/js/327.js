@@ -1,157 +1,157 @@
-/*! For license information please see tjvbl.327.d48d05d0.chunk.js.LICENSE.txt */
+/*! For license information please see 03psyh.327.58ffe437.chunk.js.LICENSE.txt */
 export const id = 327;
 export const ids = [327];
 export const modules = {
-  43945: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => xu,
-      e: () => au,
-      f: () => qu,
-      j: () => Gb
+  44027: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Hb,
+      i: () => Kb,
+      m: () => nb,
+      o: () => Fv
     });
-    var KF, sF = Object.defineProperty,
-      AF = (FF, cF, IF) => ((FF, cF, IF) => cF in FF ? sF(FF, cF, {
+    var Ps, as = Object.defineProperty,
+      Ys = (ss, Ms, qs) => ((ss, Ms, qs) => Ms in ss ? as(ss, Ms, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: IF
-      }) : FF[cF] = IF)(FF, "symbol" !== typeof cF ? cF + "" : cF, IF),
-      uF = Object.defineProperty,
-      iF = (FF, cF, IF) => ((FF, cF, IF) => cF in FF ? uF(FF, cF, {
+        value: qs
+      }) : ss[Ms] = qs)(ss, "symbol" !== typeof Ms ? Ms + "" : Ms, qs),
+      bs = Object.defineProperty,
+      gs = (ss, Ms, qs) => ((ss, Ms, qs) => Ms in ss ? bs(ss, Ms, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: IF
-      }) : FF[cF] = IF)(FF, "symbol" !== typeof cF ? cF + "" : cF, IF),
-      bF = (FF => (FF[FF.Document = 0] = "Document", FF[FF.DocumentType = 1] = "DocumentType", FF[FF.Element = 2] = "Element", FF[FF.Text = 3] = "Text", FF[FF.CDATA = 4] = "CDATA", FF[FF.Comment = 5] = "Comment", FF))(bF || {});
-    const oF = {
+        value: qs
+      }) : ss[Ms] = qs)(ss, "symbol" !== typeof Ms ? Ms + "" : Ms, qs),
+      vs = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(vs || {});
+    const Fs = {
         Node: ["childNodes", "parentNode", "parentElement", "textContent", "ownerDocument", "firstChild", "lastChild", "nextSibling", "previousSibling"],
         ShadowRoot: ["host", "styleSheets"],
         Element: ["shadowRoot", "querySelector", "querySelectorAll"],
         MutationObserver: []
       },
-      rF = {
+      zs = {
         Node: ["contains", "getRootNode"],
         ShadowRoot: ["getSelection"],
         Element: [],
         MutationObserver: ["constructor"]
       },
-      GF = {},
-      kF = {};
+      Xs = {},
+      ds = {};
 
-    function QF(FF) {
-      if (GF[FF]) return GF[FF];
-      const cF = globalThis[FF],
-        IF = cF.prototype,
-        KF = FF in oF ? oF[FF] : void 0,
-        sF = Boolean(KF && KF.every((FF => {
-          var cF, KF;
-          return Boolean(null == (KF = null == (cF = Object.getOwnPropertyDescriptor(IF, FF)) ? void 0 : cF.get) ? void 0 : KF.toString().includes("[native code]"))
+    function os(ss) {
+      if (Xs[ss]) return Xs[ss];
+      const Ms = globalThis[ss],
+        qs = Ms.prototype,
+        Ps = ss in Fs ? Fs[ss] : void 0,
+        as = Boolean(Ps && Ps.every((ss => {
+          var Ms, Ps;
+          return Boolean(null == (Ps = null == (Ms = Object.getOwnPropertyDescriptor(qs, ss)) ? void 0 : Ms.get) ? void 0 : Ps.toString().includes("[native code]"))
         }))),
-        AF = FF in rF ? rF[FF] : void 0,
-        uF = Boolean(AF && AF.every((FF => {
-          var cF;
-          return "function" === typeof IF[FF] && (null == (cF = IF[FF]) ? void 0 : cF.toString().includes("[native code]"))
+        Ys = ss in zs ? zs[ss] : void 0,
+        bs = Boolean(Ys && Ys.every((ss => {
+          var Ms;
+          return "function" === typeof qs[ss] && (null == (Ms = qs[ss]) ? void 0 : Ms.toString().includes("[native code]"))
         })));
-      if (sF && uF && !globalThis.Zone) return GF[FF] = cF.prototype, cF.prototype;
+      if (as && bs && !globalThis.Zone) return Xs[ss] = Ms.prototype, Ms.prototype;
       try {
-        const KF = document.createElement("iframe");
-        KF.style.display = "none", document.body.appendChild(KF);
-        const sF = KF.contentWindow;
-        if (!sF) return cF.prototype;
-        const AF = sF[FF].prototype;
-        if (!AF) return KF.remove(), IF;
-        const uF = navigator.userAgent;
-        return uF.includes("Safari") && !uF.includes("Chrome") ? (KF.classList.add("rr-block"), KF.setAttribute("__rrwebUntaintedMutationObserver", ""), kF[FF] = () => KF.remove()) : KF.remove(), GF[FF] = AF
+        const Ps = document.createElement("iframe");
+        Ps.style.display = "none", document.body.appendChild(Ps);
+        const as = Ps.contentWindow;
+        if (!as) return Ms.prototype;
+        const Ys = as[ss].prototype;
+        if (!Ys) return Ps.remove(), qs;
+        const bs = navigator.userAgent;
+        return bs.includes("Safari") && !bs.includes("Chrome") ? (Ps.classList.add("rr-block"), Ps.setAttribute("__rrwebUntaintedMutationObserver", ""), ds[ss] = () => Ps.remove()) : Ps.remove(), Xs[ss] = Ys
       } catch {
-        return IF
+        return qs
       }
     }
-    const YF = {};
+    const Bs = {};
 
-    function zF(FF, cF, IF) {
-      var KF, sF;
-      const AF = null == (KF = YF[FF]) ? void 0 : KF[IF];
-      if (AF) return AF.call(cF);
-      const uF = QF(FF),
-        iF = null == (sF = Object.getOwnPropertyDescriptor(uF, IF)) ? void 0 : sF.get;
-      return iF ? ((YF[FF] || (YF[FF] = {}))[IF] = iF, iF.call(cF)) : cF[IF]
+    function Os(ss, Ms, qs) {
+      var Ps, as;
+      const Ys = null == (Ps = Bs[ss]) ? void 0 : Ps[qs];
+      if (Ys) return Ys.call(Ms);
+      const bs = os(ss),
+        gs = null == (as = Object.getOwnPropertyDescriptor(bs, qs)) ? void 0 : as.get;
+      return gs ? ((Bs[ss] || (Bs[ss] = {}))[qs] = gs, gs.call(Ms)) : Ms[qs]
     }
-    const BF = {};
+    const is = {};
 
-    function JF(FF, cF, IF) {
-      const KF = `${FF}.${String(IF)}`;
-      if (BF[KF]) return BF[KF].bind(cF);
-      const sF = QF(FF)[IF];
-      return "function" !== typeof sF ? cF[IF] : (BF[KF] = sF, sF.bind(cF))
+    function Ds(ss, Ms, qs) {
+      const Ps = `${ss}.${String(qs)}`;
+      if (is[Ps]) return is[Ps].bind(Ms);
+      const as = os(ss)[qs];
+      return "function" !== typeof as ? Ms[qs] : (is[Ps] = as, as.bind(Ms))
     }
-    let SF = Date.now;
-    /[1-9][0-9]{12}/.test(Date.now().toString()) || (SF = () => (new Date).getTime());
-    const VF = {
-      ownerDocument: function(FF) {
-        return zF("Node", FF, "ownerDocument")
+    let ts = Date.now;
+    /[1-9][0-9]{12}/.test(Date.now().toString()) || (ts = () => (new Date).getTime());
+    const Gs = {
+      ownerDocument: function(ss) {
+        return Os("Node", ss, "ownerDocument")
       },
-      childNodes: function(FF) {
-        return zF("Node", FF, "childNodes")
+      childNodes: function(ss) {
+        return Os("Node", ss, "childNodes")
       },
-      parentNode: function(FF) {
-        return zF("Node", FF, "parentNode")
+      parentNode: function(ss) {
+        return Os("Node", ss, "parentNode")
       },
-      parentElement: function(FF) {
-        return zF("Node", FF, "parentElement")
+      parentElement: function(ss) {
+        return Os("Node", ss, "parentElement")
       },
-      textContent: function(FF) {
-        return zF("Node", FF, "textContent")
+      textContent: function(ss) {
+        return Os("Node", ss, "textContent")
       },
-      firstChild: function(FF) {
-        return zF("Node", FF, "firstChild")
+      firstChild: function(ss) {
+        return Os("Node", ss, "firstChild")
       },
-      lastChild: function(FF) {
-        return zF("Node", FF, "lastChild")
+      lastChild: function(ss) {
+        return Os("Node", ss, "lastChild")
       },
-      nextSibling: function(FF) {
-        return zF("Node", FF, "nextSibling")
+      nextSibling: function(ss) {
+        return Os("Node", ss, "nextSibling")
       },
-      previousSibling: function(FF) {
-        return zF("Node", FF, "previousSibling")
+      previousSibling: function(ss) {
+        return Os("Node", ss, "previousSibling")
       },
-      contains: function(FF, cF) {
-        return JF("Node", FF, "contains")(cF)
+      contains: function(ss, Ms) {
+        return Ds("Node", ss, "contains")(Ms)
       },
-      getRootNode: function(FF) {
-        return JF("Node", FF, "getRootNode")()
+      getRootNode: function(ss) {
+        return Ds("Node", ss, "getRootNode")()
       },
-      host: function(FF) {
-        return FF && "host" in FF ? zF("ShadowRoot", FF, "host") : null
+      host: function(ss) {
+        return ss && "host" in ss ? Os("ShadowRoot", ss, "host") : null
       },
-      styleSheets: function(FF) {
-        return FF.styleSheets
+      styleSheets: function(ss) {
+        return ss.styleSheets
       },
-      shadowRoot: function(FF) {
-        return FF && "shadowRoot" in FF ? zF("Element", FF, "shadowRoot") : null
+      shadowRoot: function(ss) {
+        return ss && "shadowRoot" in ss ? Os("Element", ss, "shadowRoot") : null
       },
-      querySelector: function(FF, cF) {
-        return zF("Element", FF, "querySelector")(cF)
+      querySelector: function(ss, Ms) {
+        return Os("Element", ss, "querySelector")(Ms)
       },
-      querySelectorAll: function(FF, cF) {
-        return zF("Element", FF, "querySelectorAll")(cF)
+      querySelectorAll: function(ss, Ms) {
+        return Os("Element", ss, "querySelectorAll")(Ms)
       },
-      nowTimestamp: SF,
+      nowTimestamp: ts,
       mutationObserverCtor: function() {
-        return [QF("MutationObserver").constructor, kF.MutationObserver ?? (() => {})]
+        return [os("MutationObserver").constructor, ds.MutationObserver ?? (() => {})]
       },
-      patch: function(FF, cF, IF) {
+      patch: function(ss, Ms, qs) {
         try {
-          if (!(cF in FF)) return () => {};
-          const KF = FF[cF],
-            sF = IF(KF);
-          return "function" === typeof sF && (sF.prototype = sF.prototype || {}, Object.defineProperties(sF, {
+          if (!(Ms in ss)) return () => {};
+          const Ps = ss[Ms],
+            as = qs(Ps);
+          return "function" === typeof as && (as.prototype = as.prototype || {}, Object.defineProperties(as, {
             __rrweb_original__: {
               enumerable: !1,
-              value: KF
+              value: Ps
             }
-          })), FF[cF] = sF, () => {
-            FF[cF] = KF
+          })), ss[Ms] = as, () => {
+            ss[Ms] = Ps
           }
         } catch {
           return () => {}
@@ -159,548 +159,548 @@ export const modules = {
       }
     };
 
-    function tF(FF) {
-      return FF.nodeType === FF.ELEMENT_NODE
+    function Zs(ss) {
+      return ss.nodeType === ss.ELEMENT_NODE
     }
 
-    function RF(FF) {
-      const cF = FF && "host" in FF && "mode" in FF && VF.host(FF) || null;
-      return Boolean(cF && "shadowRoot" in cF && VF.shadowRoot(cF) === FF)
+    function Us(ss) {
+      const Ms = ss && "host" in ss && "mode" in ss && Gs.host(ss) || null;
+      return Boolean(Ms && "shadowRoot" in Ms && Gs.shadowRoot(Ms) === ss)
     }
 
-    function pF(FF) {
-      return "[object ShadowRoot]" === Object.prototype.toString.call(FF)
+    function Qs(ss) {
+      return "[object ShadowRoot]" === Object.prototype.toString.call(ss)
     }
 
-    function fF(FF) {
+    function Ws(ss) {
       try {
-        const IF = FF.rules || FF.cssRules;
-        if (!IF) return null;
-        let KF = FF.href;
-        !KF && FF.ownerNode && (KF = FF.ownerNode.baseURI);
-        const sF = Array.from(IF, (FF => MF(FF, KF))).join("");
-        return (cF = sF).includes(" background-clip: text;") && !cF.includes(" -webkit-background-clip: text;") && (cF = cF.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), cF
-      } catch (IF) {
+        const qs = ss.rules || ss.cssRules;
+        if (!qs) return null;
+        let Ps = ss.href;
+        !Ps && ss.ownerNode && (Ps = ss.ownerNode.baseURI);
+        const as = Array.from(qs, (ss => Es(ss, Ps))).join("");
+        return (Ms = as).includes(" background-clip: text;") && !Ms.includes(" -webkit-background-clip: text;") && (Ms = Ms.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), Ms
+      } catch (qs) {
         return null
       }
-      var cF
+      var Ms
     }
 
-    function MF(FF, cF) {
-      if (function(FF) {
-          return "styleSheet" in FF
-        }(FF)) {
-        let cF;
+    function Es(ss, Ms) {
+      if (function(ss) {
+          return "styleSheet" in ss
+        }(ss)) {
+        let Ms;
         try {
-          cF = fF(FF.styleSheet) || function(FF) {
+          Ms = Ws(ss.styleSheet) || function(ss) {
             const {
-              cssText: cF
-            } = FF;
-            if (cF.split('"').length < 3) return cF;
-            const IF = ["@import", `url(${JSON.stringify(FF.href)})`];
-            return "" === FF.layerName ? IF.push("layer") : FF.layerName && IF.push(`layer(${FF.layerName})`), FF.supportsText && IF.push(`supports(${FF.supportsText})`), FF.media.length && IF.push(FF.media.mediaText), IF.join(" ") + ";"
-          }(FF)
-        } catch (IF) {
-          cF = FF.cssText
+              cssText: Ms
+            } = ss;
+            if (Ms.split('"').length < 3) return Ms;
+            const qs = ["@import", `url(${JSON.stringify(ss.href)})`];
+            return "" === ss.layerName ? qs.push("layer") : ss.layerName && qs.push(`layer(${ss.layerName})`), ss.supportsText && qs.push(`supports(${ss.supportsText})`), ss.media.length && qs.push(ss.media.mediaText), qs.join(" ") + ";"
+          }(ss)
+        } catch (qs) {
+          Ms = ss.cssText
         }
-        return FF.styleSheet.href ? yF(cF, FF.styleSheet.href) : cF
+        return ss.styleSheet.href ? ls(Ms, ss.styleSheet.href) : Ms
       } {
-        let IF = FF.cssText;
-        return function(FF) {
-          return "selectorText" in FF
-        }(FF) && FF.selectorText.includes(":") && (IF = function(FF) {
-          const cF = /(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm;
-          return FF.replace(cF, "$1\\$2")
-        }(IF)), cF ? yF(IF, cF) : IF
+        let qs = ss.cssText;
+        return function(ss) {
+          return "selectorText" in ss
+        }(ss) && ss.selectorText.includes(":") && (qs = function(ss) {
+          const Ms = /(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm;
+          return ss.replace(Ms, "$1\\$2")
+        }(qs)), Ms ? ls(qs, Ms) : qs
       }
     }
-    class eF {
+    class cs {
       constructor() {
-        iF(this, "idNodeMap", new Map), iF(this, "nodeMetaMap", new WeakMap)
+        gs(this, "idNodeMap", new Map), gs(this, "nodeMetaMap", new WeakMap)
       }
-      getId(FF) {
-        var cF;
-        if (!FF) return -1;
-        return (null == (cF = this.getMeta(FF)) ? void 0 : cF.id) ?? -1
+      getId(ss) {
+        var Ms;
+        if (!ss) return -1;
+        return (null == (Ms = this.getMeta(ss)) ? void 0 : Ms.id) ?? -1
       }
-      NAF(FF) {
-        return this.idNodeMap.get(FF) || null
+      Gbs(ss) {
+        return this.idNodeMap.get(ss) || null
       }
       getIds() {
         return Array.from(this.idNodeMap.keys())
       }
-      getMeta(FF) {
-        return this.nodeMetaMap.get(FF) || null
+      getMeta(ss) {
+        return this.nodeMetaMap.get(ss) || null
       }
-      removeNodeFromMap(FF) {
-        const cF = this.getId(FF);
-        this.idNodeMap.delete(cF), FF.childNodes && FF.childNodes.forEach((FF => this.removeNodeFromMap(FF)))
+      removeNodeFromMap(ss) {
+        const Ms = this.getId(ss);
+        this.idNodeMap.delete(Ms), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
       }
-      has(FF) {
-        return this.idNodeMap.has(FF)
+      has(ss) {
+        return this.idNodeMap.has(ss)
       }
-      hasNode(FF) {
-        return this.nodeMetaMap.has(FF)
+      hasNode(ss) {
+        return this.nodeMetaMap.has(ss)
       }
-      add(FF, cF) {
-        const IF = cF.id;
-        this.idNodeMap.set(IF, FF), this.nodeMetaMap.set(FF, cF)
+      add(ss, Ms) {
+        const qs = Ms.id;
+        this.idNodeMap.set(qs, ss), this.nodeMetaMap.set(ss, Ms)
       }
-      replace(FF, cF) {
-        const IF = this.NAF(FF);
-        if (IF) {
-          const FF = this.nodeMetaMap.get(IF);
-          FF && this.nodeMetaMap.set(cF, FF)
+      replace(ss, Ms) {
+        const qs = this.Gbs(ss);
+        if (qs) {
+          const ss = this.nodeMetaMap.get(qs);
+          ss && this.nodeMetaMap.set(Ms, ss)
         }
-        this.idNodeMap.set(FF, cF)
+        this.idNodeMap.set(ss, Ms)
       }
       reset() {
         this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
       }
     }
 
-    function DF() {
-      return new eF
+    function Ss() {
+      return new cs
     }
 
-    function LF(FF) {
+    function ps(ss) {
       let {
-        element: cF,
-        maskInputOptions: IF,
-        tagName: KF,
-        type: sF,
-        value: AF,
-        maskInputFn: uF
-      } = FF, iF = AF || "";
-      const bF = sF && CF(sF);
-      return (IF[KF.toLowerCase()] || bF && IF[bF]) && (iF = uF ? uF(iF, cF) : "*".repeat(iF.length)), iF
+        element: Ms,
+        maskInputOptions: qs,
+        tagName: Ps,
+        type: as,
+        value: Ys,
+        maskInputFn: bs
+      } = ss, gs = Ys || "";
+      const vs = as && Hs(as);
+      return (qs[Ps.toLowerCase()] || vs && qs[vs]) && (gs = bs ? bs(gs, Ms) : "*".repeat(gs.length)), gs
     }
 
-    function CF(FF) {
-      return FF.toLowerCase()
+    function Hs(ss) {
+      return ss.toLowerCase()
     }
-    const xF = "__rrweb_original__";
+    const Ks = "__rrweb_original__";
 
-    function aF(FF) {
-      const cF = FF.type;
-      return FF.hasAttribute("data-rr-is-password") ? "password" : cF ? CF(cF) : null
+    function ns(ss) {
+      const Ms = ss.type;
+      return ss.hasAttribute("data-rr-is-password") ? "password" : Ms ? Hs(Ms) : null
     }
 
-    function qF(FF, cF) {
-      let IF;
+    function Is(ss, Ms) {
+      let qs;
       try {
-        IF = new URL(FF, cF ?? window.location.href)
-      } catch (sF) {
+        qs = new URL(ss, Ms ?? window.location.href)
+      } catch (as) {
         return null
       }
-      const KF = IF.pathname.match(/\.([0-9a-z]+)(?:$)/i);
-      return (null == KF ? void 0 : KF[1]) ?? null
+      const Ps = qs.pathname.match(/\.([0-9a-z]+)(?:$)/i);
+      return (null == Ps ? void 0 : Ps[1]) ?? null
     }
-    const PF = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
-      TF = /^(?:[a-z+]+:)?\/\//i,
-      dF = /^www\..*/i,
-      XF = /^(data:)([^,]*),(.*)/i;
+    const ks = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
+      xs = /^(?:[a-z+]+:)?\/\//i,
+      Ls = /^www\..*/i,
+      Ts = /^(data:)([^,]*),(.*)/i;
 
-    function yF(FF, cF) {
-      return (FF || "").replace(PF, ((FF, IF, KF, sF, AF, uF) => {
-        const iF = KF || AF || uF,
-          bF = IF || sF || "";
-        if (!iF) return FF;
-        if (TF.test(iF) || dF.test(iF)) return `url(${bF}${iF}${bF})`;
-        if (XF.test(iF)) return `url(${bF}${iF}${bF})`;
-        if ("/" === iF[0]) return `url(${bF}${function(FF){let cF="";return cF=FF.indexOf("//")>-1?FF.split("/").slice(0,3).join("/"):FF.split("/")[0],cF=cF.split("?")[0],cF}(cF)+iF}${bF})`;
-        const oF = iF.split("#")[0],
-          rF = iF.substring(oF.length),
-          GF = cF.split("#")[0].split("/"),
-          kF = oF.split("/");
-        GF.pop();
-        for (const cF of kF) "." !== cF && (".." === cF ? GF.pop() : GF.push(cF));
-        return `url(${bF}${GF.join("/")}${rF}${bF})`
+    function ls(ss, Ms) {
+      return (ss || "").replace(ks, ((ss, qs, Ps, as, Ys, bs) => {
+        const gs = Ps || Ys || bs,
+          vs = qs || as || "";
+        if (!gs) return ss;
+        if (xs.test(gs) || Ls.test(gs)) return `url(${vs}${gs}${vs})`;
+        if (Ts.test(gs)) return `url(${vs}${gs}${vs})`;
+        if ("/" === gs[0]) return `url(${vs}${function(ss){let Ms="";return Ms=ss.indexOf("//")>-1?ss.split("/").slice(0,3).join("/"):ss.split("/")[0],Ms=Ms.split("?")[0],Ms}(Ms)+gs}${vs})`;
+        const Fs = gs.split("#")[0],
+          zs = gs.substring(Fs.length),
+          Xs = Ms.split("#")[0].split("/"),
+          ds = Fs.split("/");
+        Xs.pop();
+        for (const Ms of ds) "." !== Ms && (".." === Ms ? Xs.pop() : Xs.push(Ms));
+        return `url(${vs}${Xs.join("/")}${zs}${vs})`
       }))
     }
-    const lF = "(?:/\\*[^*]*\\*/)|[\\s;]",
-      HF = new RegExp(`${lF}|\\b(0)px?`, "g"),
-      OF = new RegExp(lF, "g");
+    const As = "(?:/\\*[^*]*\\*/)|[\\s;]",
+      fs = new RegExp(`${As}|\\b(0)px?`, "g"),
+      Rs = new RegExp(As, "g");
 
-    function UF(FF) {
-      return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? FF.replace(OF, "") : FF.replace(HF, "$1")
+    function ys(ss) {
+      return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? ss.replace(Rs, "") : ss.replace(fs, "$1")
     }
 
-    function hF(FF, cF) {
-      return function(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const KF = Array.from(cF.childNodes),
-          sF = [];
-        let AF = 0;
-        if (KF.length > 1 && FF && "string" === typeof FF) {
-          let cF = UF(FF, IF);
-          const uF = cF.length / FF.length;
-          for (let iF = 1; iF < KF.length; iF++)
-            if (KF[iF].textContent && "string" === typeof KF[iF].textContent) {
-              const bF = UF(KF[iF].textContent, IF),
-                oF = 100;
-              let rF = 3;
-              for (; rF < bF.length && (bF[rF].match(/[a-zA-Z0-9]/) || -1 !== bF.indexOf(bF.substring(0, rF), 1)); rF++);
-              for (; rF < bF.length; rF++) {
-                let GF = bF.substring(0, rF),
-                  kF = cF.split(GF),
-                  QF = -1;
-                if (2 === kF.length) QF = kF[0].length;
-                else if (kF.length > 2 && "" === kF[0] && "" !== KF[iF - 1].textContent) QF = cF.indexOf(GF, 1);
-                else if (1 === kF.length) {
-                  if (GF = GF.substring(0, GF.length - 1), kF = cF.split(GF), kF.length <= 1) return sF.push(FF), sF;
-                  rF = oF + 1
-                } else rF === bF.length - 1 && (QF = cF.indexOf(GF));
-                if (kF.length >= 2 && rF > oF) {
-                  const FF = KF[iF - 1].textContent;
-                  if (FF && "string" === typeof FF) {
-                    const IF = UF(FF).length;
-                    QF = cF.indexOf(GF, IF)
-                  } - 1 === QF && (QF = kF[0].length)
+    function Cs(ss, Ms) {
+      return function(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const Ps = Array.from(Ms.childNodes),
+          as = [];
+        let Ys = 0;
+        if (Ps.length > 1 && ss && "string" === typeof ss) {
+          let Ms = ys(ss, qs);
+          const bs = Ms.length / ss.length;
+          for (let gs = 1; gs < Ps.length; gs++)
+            if (Ps[gs].textContent && "string" === typeof Ps[gs].textContent) {
+              const vs = ys(Ps[gs].textContent, qs),
+                Fs = 100;
+              let zs = 3;
+              for (; zs < vs.length && (vs[zs].match(/[a-zA-Z0-9]/) || -1 !== vs.indexOf(vs.substring(0, zs), 1)); zs++);
+              for (; zs < vs.length; zs++) {
+                let Xs = vs.substring(0, zs),
+                  ds = Ms.split(Xs),
+                  os = -1;
+                if (2 === ds.length) os = ds[0].length;
+                else if (ds.length > 2 && "" === ds[0] && "" !== Ps[gs - 1].textContent) os = Ms.indexOf(Xs, 1);
+                else if (1 === ds.length) {
+                  if (Xs = Xs.substring(0, Xs.length - 1), ds = Ms.split(Xs), ds.length <= 1) return as.push(ss), as;
+                  zs = Fs + 1
+                } else zs === vs.length - 1 && (os = Ms.indexOf(Xs));
+                if (ds.length >= 2 && zs > Fs) {
+                  const ss = Ps[gs - 1].textContent;
+                  if (ss && "string" === typeof ss) {
+                    const qs = ys(ss).length;
+                    os = Ms.indexOf(Xs, qs)
+                  } - 1 === os && (os = ds[0].length)
                 }
-                if (-1 !== QF) {
-                  let iF = Math.floor(QF / uF);
-                  for (; iF > 0 && iF < FF.length;) {
-                    if (AF += 1, AF > 50 * KF.length) return sF.push(FF), sF;
-                    const bF = UF(FF.substring(0, iF), IF);
-                    if (bF.length === QF) {
-                      sF.push(FF.substring(0, iF)), FF = FF.substring(iF), cF = cF.substring(QF);
+                if (-1 !== os) {
+                  let gs = Math.floor(os / bs);
+                  for (; gs > 0 && gs < ss.length;) {
+                    if (Ys += 1, Ys > 50 * Ps.length) return as.push(ss), as;
+                    const vs = ys(ss.substring(0, gs), qs);
+                    if (vs.length === os) {
+                      as.push(ss.substring(0, gs)), ss = ss.substring(gs), Ms = Ms.substring(os);
                       break
                     }
-                    bF.length < QF ? iF += Math.max(1, Math.floor((QF - bF.length) / uF)) : iF -= Math.max(1, Math.floor((bF.length - QF) * uF))
+                    vs.length < os ? gs += Math.max(1, Math.floor((os - vs.length) / bs)) : gs -= Math.max(1, Math.floor((vs.length - os) * bs))
                   }
                   break
                 }
               }
             }
         }
-        return sF.push(FF), sF
-      }(FF, cF).join("/* rr_split */")
+        return as.push(ss), as
+      }(ss, Ms).join("/* rr_split */")
     }
-    let mF = 1;
-    const nF = new RegExp("[^a-z0-9-_:]");
+    let es = 1;
+    const hs = new RegExp("[^a-z0-9-_:]");
 
-    function ZF() {
-      return mF++
+    function Ns() {
+      return es++
     }
-    let jF, NF;
-    const wF = /^[^ \t\n\r\u000c]+/,
-      EF = /^[, \t\n\r\u000c]+/;
-    const gF = new WeakMap;
+    let us, Vs;
+    const ws = /^[^ \t\n\r\u000c]+/,
+      rs = /^[, \t\n\r\u000c]+/;
+    const ms = new WeakMap;
 
-    function WF(FF, cF) {
-      return cF && "" !== cF.trim() ? Fc(FF, cF) : cF
-    }
-
-    function vF(FF) {
-      return Boolean("svg" === FF.tagName || FF.ownerSVGElement)
+    function sM(ss, Ms) {
+      return Ms && "" !== Ms.trim() ? qM(ss, Ms) : Ms
     }
 
-    function Fc(FF, cF) {
-      let IF = gF.get(FF);
-      if (IF || (IF = FF.createElement("a"), gF.set(FF, IF)), cF) {
-        if (cF.startsWith("blob:") || cF.startsWith("data:")) return cF
-      } else cF = "";
-      return IF.setAttribute("href", cF), IF.href
+    function MM(ss) {
+      return Boolean("svg" === ss.tagName || ss.ownerSVGElement)
     }
 
-    function cc(FF, cF, IF, KF) {
-      return KF ? "src" === IF || "href" === IF && ("use" !== cF || "#" !== KF[0]) || "xlink:href" === IF && "#" !== KF[0] || "background" === IF && ["table", "td", "th"].includes(cF) ? WF(FF, KF) : "srcset" === IF ? function(FF, cF) {
-        if ("" === cF.trim()) return cF;
-        let IF = 0;
+    function qM(ss, Ms) {
+      let qs = ms.get(ss);
+      if (qs || (qs = ss.createElement("a"), ms.set(ss, qs)), Ms) {
+        if (Ms.startsWith("blob:") || Ms.startsWith("data:")) return Ms
+      } else Ms = "";
+      return qs.setAttribute("href", Ms), qs.href
+    }
 
-        function KF(FF) {
-          let KF;
-          const sF = FF.exec(cF.substring(IF));
-          return sF ? (KF = sF[0], IF += KF.length, KF) : ""
+    function PM(ss, Ms, qs, Ps) {
+      return Ps ? "src" === qs || "href" === qs && ("use" !== Ms || "#" !== Ps[0]) || "xlink:href" === qs && "#" !== Ps[0] || "background" === qs && ["table", "td", "th"].includes(Ms) ? sM(ss, Ps) : "srcset" === qs ? function(ss, Ms) {
+        if ("" === Ms.trim()) return Ms;
+        let qs = 0;
+
+        function Ps(ss) {
+          let Ps;
+          const as = ss.exec(Ms.substring(qs));
+          return as ? (Ps = as[0], qs += Ps.length, Ps) : ""
         }
-        const sF = [];
-        for (; KF(EF), !(IF >= cF.length);) {
-          let AF = KF(wF);
-          if ("," === AF.slice(-1)) AF = WF(FF, AF.substring(0, AF.length - 1)), sF.push(AF);
+        const as = [];
+        for (; Ps(rs), !(qs >= Ms.length);) {
+          let Ys = Ps(ws);
+          if ("," === Ys.slice(-1)) Ys = sM(ss, Ys.substring(0, Ys.length - 1)), as.push(Ys);
           else {
-            let KF = "";
-            AF = WF(FF, AF);
-            let uF = !1;
+            let Ps = "";
+            Ys = sM(ss, Ys);
+            let bs = !1;
             for (;;) {
-              const FF = cF.charAt(IF);
-              if ("" === FF) {
-                sF.push((AF + KF).trim());
+              const ss = Ms.charAt(qs);
+              if ("" === ss) {
+                as.push((Ys + Ps).trim());
                 break
               }
-              if (uF) ")" === FF && (uF = !1);
+              if (bs) ")" === ss && (bs = !1);
               else {
-                if ("," === FF) {
-                  IF += 1, sF.push((AF + KF).trim());
+                if ("," === ss) {
+                  qs += 1, as.push((Ys + Ps).trim());
                   break
                 }
-                "(" === FF && (uF = !0)
+                "(" === ss && (bs = !0)
               }
-              KF += FF, IF += 1
+              Ps += ss, qs += 1
             }
           }
         }
-        return sF.join(", ")
-      }(FF, KF) : "style" === IF ? yF(KF, Fc(FF)) : "object" === cF && "data" === IF ? WF(FF, KF) : KF : KF
+        return as.join(", ")
+      }(ss, Ps) : "style" === qs ? ls(Ps, qM(ss)) : "object" === Ms && "data" === qs ? sM(ss, Ps) : Ps : Ps
     }
 
-    function Ic(FF, cF, IF) {
-      return ["video", "audio"].includes(FF) && "autoplay" === CF(cF)
+    function aM(ss, Ms, qs) {
+      return ["video", "audio"].includes(ss) && "autoplay" === Hs(Ms)
     }
 
-    function Kc(FF, cF, IF) {
-      if (!FF) return !1;
-      if (FF.nodeType !== FF.ELEMENT_NODE) return !!IF && Kc(VF.parentNode(FF), cF, IF);
-      for (let KF = FF.classList.length; KF--;) {
-        const IF = FF.classList[KF];
-        if (cF.test(IF)) return !0
+    function YM(ss, Ms, qs) {
+      if (!ss) return !1;
+      if (ss.nodeType !== ss.ELEMENT_NODE) return !!qs && YM(Gs.parentNode(ss), Ms, qs);
+      for (let Ps = ss.classList.length; Ps--;) {
+        const qs = ss.classList[Ps];
+        if (Ms.test(qs)) return !0
       }
-      return !!IF && Kc(VF.parentNode(FF), cF, IF)
+      return !!qs && YM(Gs.parentNode(ss), Ms, qs)
     }
 
-    function sc(FF, cF, IF, KF) {
-      let sF;
-      if (tF(FF)) {
-        if (sF = FF, !VF.childNodes(sF).length) return !1
+    function bM(ss, Ms, qs, Ps) {
+      let as;
+      if (Zs(ss)) {
+        if (as = ss, !Gs.childNodes(as).length) return !1
       } else {
-        if (null === VF.parentElement(FF)) return !1;
-        sF = VF.parentElement(FF)
+        if (null === Gs.parentElement(ss)) return !1;
+        as = Gs.parentElement(ss)
       }
       try {
-        if ("string" === typeof cF) {
-          if (KF) {
-            if (sF.closest(`.${cF}`)) return !0
-          } else if (sF.classList.contains(cF)) return !0
-        } else if (Kc(sF, cF, KF)) return !0;
-        if (IF)
-          if (KF) {
-            if (sF.closest(IF)) return !0
-          } else if (sF.matches(IF)) return !0
-      } catch (AF) {}
+        if ("string" === typeof Ms) {
+          if (Ps) {
+            if (as.closest(`.${Ms}`)) return !0
+          } else if (as.classList.contains(Ms)) return !0
+        } else if (YM(as, Ms, Ps)) return !0;
+        if (qs)
+          if (Ps) {
+            if (as.closest(qs)) return !0
+          } else if (as.matches(qs)) return !0
+      } catch (Ys) {}
       return !1
     }
 
-    function Ac(FF, cF) {
+    function gM(ss, Ms) {
       const {
-        doc: IF,
-        mirror: KF,
-        blockClass: sF,
-        blockSelector: AF,
-        needsMask: uF,
-        inlineStylesheet: iF,
-        maskInputOptions: oF = {},
-        maskTextFn: rF,
-        maskInputFn: GF,
-        dataURLOptions: kF = {},
-        inlineImages: QF,
-        recordCanvas: YF,
-        keepIframeSrcFn: zF,
-        newlyAddedElement: BF = !1,
-        cssCaptured: JF = !1
-      } = cF, SF = function(FF, cF) {
-        if (!cF.hasNode(FF)) return;
-        const IF = cF.getId(FF);
-        return 1 === IF ? void 0 : IF
-      }(IF, KF);
-      switch (FF.nodeType) {
-        case FF.DOCUMENT_NODE:
-          return "CSS1Compat" !== FF.compatMode ? {
-            type: bF.Document,
+        doc: qs,
+        mirror: Ps,
+        blockClass: as,
+        blockSelector: Ys,
+        needsMask: bs,
+        inlineStylesheet: gs,
+        maskInputOptions: Fs = {},
+        maskTextFn: zs,
+        maskInputFn: Xs,
+        dataURLOptions: ds = {},
+        inlineImages: os,
+        recordCanvas: Bs,
+        keepIframeSrcFn: Os,
+        newlyAddedElement: is = !1,
+        cssCaptured: Ds = !1
+      } = Ms, ts = function(ss, Ms) {
+        if (!Ms.hasNode(ss)) return;
+        const qs = Ms.getId(ss);
+        return 1 === qs ? void 0 : qs
+      }(qs, Ps);
+      switch (ss.nodeType) {
+        case ss.DOCUMENT_NODE:
+          return "CSS1Compat" !== ss.compatMode ? {
+            type: vs.Document,
             childNodes: [],
-            compatMode: FF.compatMode
+            compatMode: ss.compatMode
           } : {
-            type: bF.Document,
+            type: vs.Document,
             childNodes: []
           };
-        case FF.DOCUMENT_TYPE_NODE:
+        case ss.DOCUMENT_TYPE_NODE:
           return {
-            type: bF.DocumentType, name: FF.name, publicId: FF.publicId, systemId: FF.systemId, rootId: SF
+            type: vs.DocumentType, name: ss.name, publicId: ss.publicId, systemId: ss.systemId, rootId: ts
           };
-        case FF.ELEMENT_NODE:
-          return function(FF, cF) {
+        case ss.ELEMENT_NODE:
+          return function(ss, Ms) {
             const {
-              doc: IF,
-              blockClass: KF,
-              blockSelector: sF,
-              inlineStylesheet: AF,
-              maskInputOptions: uF = {},
-              maskInputFn: iF,
-              dataURLOptions: oF = {},
-              inlineImages: rF,
-              recordCanvas: GF,
-              keepIframeSrcFn: kF,
-              newlyAddedElement: QF = !1,
-              rootId: YF
-            } = cF, zF = function(FF, cF, IF) {
+              doc: qs,
+              blockClass: Ps,
+              blockSelector: as,
+              inlineStylesheet: Ys,
+              maskInputOptions: bs = {},
+              maskInputFn: gs,
+              dataURLOptions: Fs = {},
+              inlineImages: zs,
+              recordCanvas: Xs,
+              keepIframeSrcFn: ds,
+              newlyAddedElement: os = !1,
+              rootId: Bs
+            } = Ms, Os = function(ss, Ms, qs) {
               try {
-                if ("string" === typeof cF) {
-                  if (FF.classList.contains(cF)) return !0
+                if ("string" === typeof Ms) {
+                  if (ss.classList.contains(Ms)) return !0
                 } else
-                  for (let IF = FF.classList.length; IF--;) {
-                    const KF = FF.classList[IF];
-                    if (cF.test(KF)) return !0
+                  for (let qs = ss.classList.length; qs--;) {
+                    const Ps = ss.classList[qs];
+                    if (Ms.test(Ps)) return !0
                   }
-                if (IF) return FF.matches(IF)
-              } catch (KF) {}
+                if (qs) return ss.matches(qs)
+              } catch (Ps) {}
               return !1
-            }(FF, KF, sF), BF = function(FF) {
-              if (FF instanceof HTMLFormElement) return "form";
-              const cF = CF(FF.tagName);
-              return nF.test(cF) ? "div" : cF
-            }(FF);
-            let JF = {};
-            const SF = FF.attributes.length;
-            for (let bF = 0; bF < SF; bF++) {
-              const cF = FF.attributes[bF];
-              Ic(BF, cF.name, cF.value) || (JF[cF.name] = cc(IF, BF, CF(cF.name), cF.value))
+            }(ss, Ps, as), is = function(ss) {
+              if (ss instanceof HTMLFormElement) return "form";
+              const Ms = Hs(ss.tagName);
+              return hs.test(Ms) ? "div" : Ms
+            }(ss);
+            let Ds = {};
+            const ts = ss.attributes.length;
+            for (let vs = 0; vs < ts; vs++) {
+              const Ms = ss.attributes[vs];
+              aM(is, Ms.name, Ms.value) || (Ds[Ms.name] = PM(qs, is, Hs(Ms.name), Ms.value))
             }
-            if ("link" === BF && AF) {
-              const cF = Array.from(IF.styleSheets).find((cF => cF.href === FF.href));
-              let KF = null;
-              cF && (KF = fF(cF)), KF && (delete JF.rel, delete JF.href, JF._cssText = KF)
+            if ("link" === is && Ys) {
+              const Ms = Array.from(qs.styleSheets).find((Ms => Ms.href === ss.href));
+              let Ps = null;
+              Ms && (Ps = Ws(Ms)), Ps && (delete Ds.rel, delete Ds.href, Ds._cssText = Ps)
             }
-            if ("style" === BF && FF.sheet) {
-              let cF = fF(FF.sheet);
-              cF && (FF.childNodes.length > 1 && (cF = hF(cF, FF)), JF._cssText = cF)
+            if ("style" === is && ss.sheet) {
+              let Ms = Ws(ss.sheet);
+              Ms && (ss.childNodes.length > 1 && (Ms = Cs(Ms, ss)), Ds._cssText = Ms)
             }
-            if (["input", "textarea", "select"].includes(BF)) {
-              const cF = FF.value,
-                IF = FF.checked;
-              "radio" !== JF.type && "checkbox" !== JF.type && "submit" !== JF.type && "button" !== JF.type && cF ? JF.value = LF({
-                element: FF,
-                type: aF(FF),
-                tagName: BF,
-                value: cF,
-                maskInputOptions: uF,
-                maskInputFn: iF
-              }) : IF && (JF.checked = IF)
+            if (["input", "textarea", "select"].includes(is)) {
+              const Ms = ss.value,
+                qs = ss.checked;
+              "radio" !== Ds.type && "checkbox" !== Ds.type && "submit" !== Ds.type && "button" !== Ds.type && Ms ? Ds.value = ps({
+                element: ss,
+                type: ns(ss),
+                tagName: is,
+                value: Ms,
+                maskInputOptions: bs,
+                maskInputFn: gs
+              }) : qs && (Ds.checked = qs)
             }
-            "option" === BF && (FF.selected && !uF.select ? JF.selected = !0 : delete JF.selected);
-            "dialog" === BF && FF.open && (JF.rr_open_mode = FF.matches("dialog:modal") ? "modal" : "non-modal");
-            if ("canvas" === BF && GF)
-              if ("2d" === FF.__context)(function(FF) {
-                const cF = FF.getContext("2d");
-                if (!cF) return !0;
-                for (let IF = 0; IF < FF.width; IF += 50)
-                  for (let KF = 0; KF < FF.height; KF += 50) {
-                    const sF = cF.getImageData,
-                      AF = xF in sF ? sF[xF] : sF;
-                    if (new Uint32Array(AF.call(cF, IF, KF, Math.min(50, FF.width - IF), Math.min(50, FF.height - KF)).data.buffer).some((FF => 0 !== FF))) return !1
+            "option" === is && (ss.selected && !bs.select ? Ds.selected = !0 : delete Ds.selected);
+            "dialog" === is && ss.open && (Ds.rr_open_mode = ss.matches("dialog:modal") ? "modal" : "non-modal");
+            if ("canvas" === is && Xs)
+              if ("2d" === ss.__context)(function(ss) {
+                const Ms = ss.getContext("2d");
+                if (!Ms) return !0;
+                for (let qs = 0; qs < ss.width; qs += 50)
+                  for (let Ps = 0; Ps < ss.height; Ps += 50) {
+                    const as = Ms.getImageData,
+                      Ys = Ks in as ? as[Ks] : as;
+                    if (new Uint32Array(Ys.call(Ms, qs, Ps, Math.min(50, ss.width - qs), Math.min(50, ss.height - Ps)).data.buffer).some((ss => 0 !== ss))) return !1
                   }
                 return !0
-              })(FF) || (JF.rr_dataURL = FF.toDataURL(oF.type, oF.quality));
-              else if (!("__context" in FF)) {
-              const cF = FF.toDataURL(oF.type, oF.quality),
-                KF = IF.createElement("canvas");
-              KF.width = FF.width, KF.height = FF.height;
-              cF !== KF.toDataURL(oF.type, oF.quality) && (JF.rr_dataURL = cF)
+              })(ss) || (Ds.rr_dataURL = ss.toDataURL(Fs.type, Fs.quality));
+              else if (!("__context" in ss)) {
+              const Ms = ss.toDataURL(Fs.type, Fs.quality),
+                Ps = qs.createElement("canvas");
+              Ps.width = ss.width, Ps.height = ss.height;
+              Ms !== Ps.toDataURL(Fs.type, Fs.quality) && (Ds.rr_dataURL = Ms)
             }
-            if ("img" === BF && rF) {
-              jF || (jF = IF.createElement("canvas"), NF = jF.getContext("2d"));
-              const cF = FF,
-                KF = cF.currentSrc || cF.getAttribute("src") || "<unknown-src>",
-                sF = cF.crossOrigin,
-                AF = () => {
-                  cF.removeEventListener("load", AF);
+            if ("img" === is && zs) {
+              us || (us = qs.createElement("canvas"), Vs = us.getContext("2d"));
+              const Ms = ss,
+                Ps = Ms.currentSrc || Ms.getAttribute("src") || "<unknown-src>",
+                as = Ms.crossOrigin,
+                Ys = () => {
+                  Ms.removeEventListener("load", Ys);
                   try {
-                    jF.width = cF.naturalWidth, jF.height = cF.naturalHeight, NF.drawImage(cF, 0, 0), JF.rr_dataURL = jF.toDataURL(oF.type, oF.quality)
-                  } catch (FF) {
-                    if ("anonymous" !== cF.crossOrigin) return cF.crossOrigin = "anonymous", void(cF.complete && 0 !== cF.naturalWidth ? AF() : cF.addEventListener("load", AF));
-                    console.warn(`Cannot inline img src=${KF}! Error: ${FF}`)
+                    us.width = Ms.naturalWidth, us.height = Ms.naturalHeight, Vs.drawImage(Ms, 0, 0), Ds.rr_dataURL = us.toDataURL(Fs.type, Fs.quality)
+                  } catch (ss) {
+                    if ("anonymous" !== Ms.crossOrigin) return Ms.crossOrigin = "anonymous", void(Ms.complete && 0 !== Ms.naturalWidth ? Ys() : Ms.addEventListener("load", Ys));
+                    console.warn(`Cannot inline img src=${Ps}! Error: ${ss}`)
                   }
-                  "anonymous" === cF.crossOrigin && (sF ? JF.crossOrigin = sF : cF.removeAttribute("crossorigin"))
+                  "anonymous" === Ms.crossOrigin && (as ? Ds.crossOrigin = as : Ms.removeAttribute("crossorigin"))
                 };
-              cF.complete && 0 !== cF.naturalWidth ? AF() : cF.addEventListener("load", AF)
+              Ms.complete && 0 !== Ms.naturalWidth ? Ys() : Ms.addEventListener("load", Ys)
             }
-            if (["audio", "video"].includes(BF)) {
-              const cF = JF;
-              cF.rr_mediaState = FF.paused ? "paused" : "played", cF.rr_mediaCurrentTime = FF.currentTime, cF.rr_mediaPlaybackRate = FF.playbackRate, cF.rr_mediaMuted = FF.muted, cF.rr_mediaLoop = FF.loop, cF.rr_mediaVolume = FF.volume
+            if (["audio", "video"].includes(is)) {
+              const Ms = Ds;
+              Ms.rr_mediaState = ss.paused ? "paused" : "played", Ms.rr_mediaCurrentTime = ss.currentTime, Ms.rr_mediaPlaybackRate = ss.playbackRate, Ms.rr_mediaMuted = ss.muted, Ms.rr_mediaLoop = ss.loop, Ms.rr_mediaVolume = ss.volume
             }
-            QF || (FF.scrollLeft && (JF.rr_scrollLeft = FF.scrollLeft), FF.scrollTop && (JF.rr_scrollTop = FF.scrollTop));
-            if (zF) {
+            os || (ss.scrollLeft && (Ds.rr_scrollLeft = ss.scrollLeft), ss.scrollTop && (Ds.rr_scrollTop = ss.scrollTop));
+            if (Os) {
               const {
-                width: cF,
-                height: IF
-              } = FF.getBoundingClientRect();
-              JF = {
-                class: JF.class,
-                rr_width: `${cF}px`,
-                rr_height: `${IF}px`
+                width: Ms,
+                height: qs
+              } = ss.getBoundingClientRect();
+              Ds = {
+                class: Ds.class,
+                rr_width: `${Ms}px`,
+                rr_height: `${qs}px`
               }
             }
-            "iframe" !== BF || kF(JF.src) || (FF.contentDocument || (JF.rr_src = JF.src), delete JF.src);
-            let VF;
+            "iframe" !== is || ds(Ds.src) || (ss.contentDocument || (Ds.rr_src = Ds.src), delete Ds.src);
+            let Gs;
             try {
-              customElements.get(BF) && (VF = !0)
-            } catch (tF) {}
+              customElements.get(is) && (Gs = !0)
+            } catch (Zs) {}
             return {
-              type: bF.Element,
-              tagName: BF,
-              attributes: JF,
+              type: vs.Element,
+              tagName: is,
+              attributes: Ds,
               childNodes: [],
-              isSVG: vF(FF) || void 0,
-              needBlock: zF,
-              rootId: YF,
-              isCustom: VF
+              isSVG: MM(ss) || void 0,
+              needBlock: Os,
+              rootId: Bs,
+              isCustom: Gs
             }
-          }(FF, {
-            doc: IF,
-            blockClass: sF,
-            blockSelector: AF,
-            inlineStylesheet: iF,
-            maskInputOptions: oF,
-            maskInputFn: GF,
-            dataURLOptions: kF,
-            inlineImages: QF,
-            recordCanvas: YF,
-            keepIframeSrcFn: zF,
-            newlyAddedElement: BF,
-            rootId: SF
+          }(ss, {
+            doc: qs,
+            blockClass: as,
+            blockSelector: Ys,
+            inlineStylesheet: gs,
+            maskInputOptions: Fs,
+            maskInputFn: Xs,
+            dataURLOptions: ds,
+            inlineImages: os,
+            recordCanvas: Bs,
+            keepIframeSrcFn: Os,
+            newlyAddedElement: is,
+            rootId: ts
           });
-        case FF.TEXT_NODE:
-          return function(FF, cF) {
+        case ss.TEXT_NODE:
+          return function(ss, Ms) {
             const {
-              needsMask: IF,
-              maskTextFn: KF,
-              rootId: sF,
-              cssCaptured: AF
-            } = cF, uF = VF.parentNode(FF), iF = uF && uF.tagName;
-            let oF = "";
-            const rF = "STYLE" === iF || void 0,
-              GF = "SCRIPT" === iF || void 0;
-            GF ? oF = "SCRIPT_PLACEHOLDER" : AF || (oF = VF.textContent(FF), rF && oF && (oF = yF(oF, Fc(cF.doc))));
-            !rF && !GF && oF && IF && (oF = KF ? KF(oF, VF.parentElement(FF)) : oF.replace(/[\S]/g, "*"));
+              needsMask: qs,
+              maskTextFn: Ps,
+              rootId: as,
+              cssCaptured: Ys
+            } = Ms, bs = Gs.parentNode(ss), gs = bs && bs.tagName;
+            let Fs = "";
+            const zs = "STYLE" === gs || void 0,
+              Xs = "SCRIPT" === gs || void 0;
+            Xs ? Fs = "SCRIPT_PLACEHOLDER" : Ys || (Fs = Gs.textContent(ss), zs && Fs && (Fs = ls(Fs, qM(Ms.doc))));
+            !zs && !Xs && Fs && qs && (Fs = Ps ? Ps(Fs, Gs.parentElement(ss)) : Fs.replace(/[\S]/g, "*"));
             return {
-              type: bF.Text,
-              textContent: oF || "",
-              rootId: sF
+              type: vs.Text,
+              textContent: Fs || "",
+              rootId: as
             }
-          }(FF, {
-            doc: IF,
-            needsMask: uF,
-            maskTextFn: rF,
-            rootId: SF,
-            cssCaptured: JF
+          }(ss, {
+            doc: qs,
+            needsMask: bs,
+            maskTextFn: zs,
+            rootId: ts,
+            cssCaptured: Ds
           });
-        case FF.CDATA_SECTION_NODE:
+        case ss.CDATA_SECTION_NODE:
           return {
-            type: bF.CDATA, textContent: "", rootId: SF
+            type: vs.CDATA, textContent: "", rootId: ts
           };
-        case FF.COMMENT_NODE:
+        case ss.COMMENT_NODE:
           return {
-            type: bF.Comment, textContent: VF.textContent(FF) || "", rootId: SF
+            type: vs.Comment, textContent: Gs.textContent(ss) || "", rootId: ts
           };
         default:
           return !1
       }
     }
 
-    function uc(FF) {
-      return void 0 === FF || null === FF ? "" : FF.toLowerCase()
+    function vM(ss) {
+      return void 0 === ss || null === ss ? "" : ss.toLowerCase()
     }
 
-    function ic(FF) {
-      return !0 === FF || "all" === FF ? {
+    function FM(ss) {
+      return !0 === ss || "all" === ss ? {
         script: !0,
         comment: !0,
         headFavicon: !0,
@@ -709,383 +709,383 @@ export const modules = {
         headMetaRobots: !0,
         headMetaHttpEquiv: !0,
         headMetaVerification: !0,
-        headMetaAuthorship: "all" === FF,
-        headMetaDescKeywords: "all" === FF,
-        headTitleMutations: "all" === FF
-      } : FF || {}
+        headMetaAuthorship: "all" === ss,
+        headMetaDescKeywords: "all" === ss,
+        headTitleMutations: "all" === ss
+      } : ss || {}
     }
 
-    function bc(FF, cF) {
+    function zM(ss, Ms) {
       const {
-        doc: IF,
-        mirror: KF,
-        blockClass: sF,
-        blockSelector: AF,
-        maskTextClass: uF,
-        maskTextSelector: iF,
-        skipChild: oF = !1,
-        inlineStylesheet: rF = !0,
-        maskInputOptions: GF = {},
-        maskTextFn: kF,
-        maskInputFn: QF,
-        slimDOMOptions: YF,
-        dataURLOptions: zF = {},
-        inlineImages: BF = !1,
-        recordCanvas: JF = !1,
-        onSerialize: SF,
-        onIframeLoad: fF,
-        iframeLoadTimeout: MF = 5e3,
-        onStylesheetLoad: eF,
-        stylesheetLoadTimeout: DF = 5e3,
-        keepIframeSrcFn: LF = () => !1,
-        newlyAddedElement: CF = !1,
-        cssCaptured: xF = !1
-      } = cF;
+        doc: qs,
+        mirror: Ps,
+        blockClass: as,
+        blockSelector: Ys,
+        maskTextClass: bs,
+        maskTextSelector: gs,
+        skipChild: Fs = !1,
+        inlineStylesheet: zs = !0,
+        maskInputOptions: Xs = {},
+        maskTextFn: ds,
+        maskInputFn: os,
+        slimDOMOptions: Bs,
+        dataURLOptions: Os = {},
+        inlineImages: is = !1,
+        recordCanvas: Ds = !1,
+        onSerialize: ts,
+        onIframeLoad: Ws,
+        iframeLoadTimeout: Es = 5e3,
+        onStylesheetLoad: cs,
+        stylesheetLoadTimeout: Ss = 5e3,
+        keepIframeSrcFn: ps = () => !1,
+        newlyAddedElement: Hs = !1,
+        cssCaptured: Ks = !1
+      } = Ms;
       let {
-        needsMask: aF
-      } = cF, {
-        preserveWhiteSpace: PF = !0
-      } = cF;
-      if (!aF) {
-        aF = sc(FF, uF, iF, void 0 === aF)
+        needsMask: ns
+      } = Ms, {
+        preserveWhiteSpace: ks = !0
+      } = Ms;
+      if (!ns) {
+        ns = bM(ss, bs, gs, void 0 === ns)
       }
-      const TF = Ac(FF, {
-        doc: IF,
-        mirror: KF,
-        blockClass: sF,
-        blockSelector: AF,
-        needsMask: aF,
-        inlineStylesheet: rF,
-        maskInputOptions: GF,
-        maskTextFn: kF,
-        maskInputFn: QF,
-        dataURLOptions: zF,
-        inlineImages: BF,
-        recordCanvas: JF,
-        keepIframeSrcFn: LF,
-        newlyAddedElement: CF,
-        cssCaptured: xF
+      const xs = gM(ss, {
+        doc: qs,
+        mirror: Ps,
+        blockClass: as,
+        blockSelector: Ys,
+        needsMask: ns,
+        inlineStylesheet: zs,
+        maskInputOptions: Xs,
+        maskTextFn: ds,
+        maskInputFn: os,
+        dataURLOptions: Os,
+        inlineImages: is,
+        recordCanvas: Ds,
+        keepIframeSrcFn: ps,
+        newlyAddedElement: Hs,
+        cssCaptured: Ks
       });
-      if (!TF) return console.warn(FF, "not serialized"), null;
-      let dF;
-      dF = KF.hasNode(FF) ? KF.getId(FF) : function(FF, cF) {
-        if (cF.comment && FF.type === bF.Comment) return !0;
-        if (FF.type === bF.Element) {
-          if (cF.script && ("script" === FF.tagName || "link" === FF.tagName && ("preload" === FF.attributes.rel && "script" === FF.attributes.as || "modulepreload" === FF.attributes.rel) || "link" === FF.tagName && "prefetch" === FF.attributes.rel && "string" === typeof FF.attributes.href && "js" === qF(FF.attributes.href))) return !0;
-          if (cF.headFavicon && ("link" === FF.tagName && "shortcut icon" === FF.attributes.rel || "meta" === FF.tagName && (uc(FF.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === uc(FF.attributes.name) || "icon" === uc(FF.attributes.rel) || "apple-touch-icon" === uc(FF.attributes.rel) || "shortcut icon" === uc(FF.attributes.rel)))) return !0;
-          if ("meta" === FF.tagName) {
-            if (cF.headMetaDescKeywords && uc(FF.attributes.name).match(/^description|keywords$/)) return !0;
-            if (cF.headMetaSocial && (uc(FF.attributes.property).match(/^(og|twitter|fb):/) || uc(FF.attributes.name).match(/^(og|twitter):/) || "pinterest" === uc(FF.attributes.name))) return !0;
-            if (cF.headMetaRobots && ("robots" === uc(FF.attributes.name) || "googlebot" === uc(FF.attributes.name) || "bingbot" === uc(FF.attributes.name))) return !0;
-            if (cF.headMetaHttpEquiv && void 0 !== FF.attributes["http-equiv"]) return !0;
-            if (cF.headMetaAuthorship && ("author" === uc(FF.attributes.name) || "generator" === uc(FF.attributes.name) || "framework" === uc(FF.attributes.name) || "publisher" === uc(FF.attributes.name) || "progid" === uc(FF.attributes.name) || uc(FF.attributes.property).match(/^article:/) || uc(FF.attributes.property).match(/^product:/))) return !0;
-            if (cF.headMetaVerification && ("google-site-verification" === uc(FF.attributes.name) || "yandex-verification" === uc(FF.attributes.name) || "csrf-token" === uc(FF.attributes.name) || "p:domain_verify" === uc(FF.attributes.name) || "verify-v1" === uc(FF.attributes.name) || "verification" === uc(FF.attributes.name) || "shopify-checkout-api-token" === uc(FF.attributes.name))) return !0
+      if (!xs) return console.warn(ss, "not serialized"), null;
+      let Ls;
+      Ls = Ps.hasNode(ss) ? Ps.getId(ss) : function(ss, Ms) {
+        if (Ms.comment && ss.type === vs.Comment) return !0;
+        if (ss.type === vs.Element) {
+          if (Ms.script && ("script" === ss.tagName || "link" === ss.tagName && ("preload" === ss.attributes.rel && "script" === ss.attributes.as || "modulepreload" === ss.attributes.rel) || "link" === ss.tagName && "prefetch" === ss.attributes.rel && "string" === typeof ss.attributes.href && "js" === Is(ss.attributes.href))) return !0;
+          if (Ms.headFavicon && ("link" === ss.tagName && "shortcut icon" === ss.attributes.rel || "meta" === ss.tagName && (vM(ss.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === vM(ss.attributes.name) || "icon" === vM(ss.attributes.rel) || "apple-touch-icon" === vM(ss.attributes.rel) || "shortcut icon" === vM(ss.attributes.rel)))) return !0;
+          if ("meta" === ss.tagName) {
+            if (Ms.headMetaDescKeywords && vM(ss.attributes.name).match(/^description|keywords$/)) return !0;
+            if (Ms.headMetaSocial && (vM(ss.attributes.property).match(/^(og|twitter|fb):/) || vM(ss.attributes.name).match(/^(og|twitter):/) || "pinterest" === vM(ss.attributes.name))) return !0;
+            if (Ms.headMetaRobots && ("robots" === vM(ss.attributes.name) || "googlebot" === vM(ss.attributes.name) || "bingbot" === vM(ss.attributes.name))) return !0;
+            if (Ms.headMetaHttpEquiv && void 0 !== ss.attributes["http-equiv"]) return !0;
+            if (Ms.headMetaAuthorship && ("author" === vM(ss.attributes.name) || "generator" === vM(ss.attributes.name) || "framework" === vM(ss.attributes.name) || "publisher" === vM(ss.attributes.name) || "progid" === vM(ss.attributes.name) || vM(ss.attributes.property).match(/^article:/) || vM(ss.attributes.property).match(/^product:/))) return !0;
+            if (Ms.headMetaVerification && ("google-site-verification" === vM(ss.attributes.name) || "yandex-verification" === vM(ss.attributes.name) || "csrf-token" === vM(ss.attributes.name) || "p:domain_verify" === vM(ss.attributes.name) || "verify-v1" === vM(ss.attributes.name) || "verification" === vM(ss.attributes.name) || "shopify-checkout-api-token" === vM(ss.attributes.name))) return !0
           }
         }
         return !1
-      }(TF, YF) || !PF && TF.type === bF.Text && !TF.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : ZF();
-      const XF = Object.assign(TF, {
-        id: dF
+      }(xs, Bs) || !ks && xs.type === vs.Text && !xs.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : Ns();
+      const Ts = Object.assign(xs, {
+        id: Ls
       });
-      if (KF.add(FF, XF), -2 === dF) return null;
-      SF && SF(FF);
-      let yF = !oF;
-      if (XF.type === bF.Element) {
-        yF = yF && !XF.needBlock, delete XF.needBlock;
-        const cF = VF.shadowRoot(FF);
-        cF && pF(cF) && (XF.isShadowHost = !0)
+      if (Ps.add(ss, Ts), -2 === Ls) return null;
+      ts && ts(ss);
+      let ls = !Fs;
+      if (Ts.type === vs.Element) {
+        ls = ls && !Ts.needBlock, delete Ts.needBlock;
+        const Ms = Gs.shadowRoot(ss);
+        Ms && Qs(Ms) && (Ts.isShadowHost = !0)
       }
-      if ((XF.type === bF.Document || XF.type === bF.Element) && yF) {
-        YF.headWhitespace && XF.type === bF.Element && "head" === XF.tagName && (PF = !1);
-        const cF = {
-          doc: IF,
-          mirror: KF,
-          blockClass: sF,
-          blockSelector: AF,
-          needsMask: aF,
-          maskTextClass: uF,
-          maskTextSelector: iF,
-          skipChild: oF,
-          inlineStylesheet: rF,
-          maskInputOptions: GF,
-          maskTextFn: kF,
-          maskInputFn: QF,
-          slimDOMOptions: YF,
-          dataURLOptions: zF,
-          inlineImages: BF,
-          recordCanvas: JF,
-          preserveWhiteSpace: PF,
-          onSerialize: SF,
-          onIframeLoad: fF,
-          iframeLoadTimeout: MF,
-          onStylesheetLoad: eF,
-          stylesheetLoadTimeout: DF,
-          keepIframeSrcFn: LF,
+      if ((Ts.type === vs.Document || Ts.type === vs.Element) && ls) {
+        Bs.headWhitespace && Ts.type === vs.Element && "head" === Ts.tagName && (ks = !1);
+        const Ms = {
+          doc: qs,
+          mirror: Ps,
+          blockClass: as,
+          blockSelector: Ys,
+          needsMask: ns,
+          maskTextClass: bs,
+          maskTextSelector: gs,
+          skipChild: Fs,
+          inlineStylesheet: zs,
+          maskInputOptions: Xs,
+          maskTextFn: ds,
+          maskInputFn: os,
+          slimDOMOptions: Bs,
+          dataURLOptions: Os,
+          inlineImages: is,
+          recordCanvas: Ds,
+          preserveWhiteSpace: ks,
+          onSerialize: ts,
+          onIframeLoad: Ws,
+          iframeLoadTimeout: Es,
+          onStylesheetLoad: cs,
+          stylesheetLoadTimeout: Ss,
+          keepIframeSrcFn: ps,
           cssCaptured: !1
         };
-        if (XF.type === bF.Element && "textarea" === XF.tagName && void 0 !== XF.attributes.value);
+        if (Ts.type === vs.Element && "textarea" === Ts.tagName && void 0 !== Ts.attributes.value);
         else {
-          XF.type === bF.Element && void 0 !== XF.attributes._cssText && "string" === typeof XF.attributes._cssText && (cF.cssCaptured = !0);
-          for (const IF of Array.from(VF.childNodes(FF))) {
-            const FF = bc(IF, cF);
-            FF && XF.childNodes.push(FF)
+          Ts.type === vs.Element && void 0 !== Ts.attributes._cssText && "string" === typeof Ts.attributes._cssText && (Ms.cssCaptured = !0);
+          for (const qs of Array.from(Gs.childNodes(ss))) {
+            const ss = zM(qs, Ms);
+            ss && Ts.childNodes.push(ss)
           }
         }
-        let RF = null;
-        if (tF(FF) && (RF = VF.shadowRoot(FF)))
-          for (const FF of Array.from(VF.childNodes(RF))) {
-            const IF = bc(FF, cF);
-            IF && (pF(RF) && (IF.isShadow = !0), XF.childNodes.push(IF))
+        let Us = null;
+        if (Zs(ss) && (Us = Gs.shadowRoot(ss)))
+          for (const ss of Array.from(Gs.childNodes(Us))) {
+            const qs = zM(ss, Ms);
+            qs && (Qs(Us) && (qs.isShadow = !0), Ts.childNodes.push(qs))
           }
       }
-      const lF = VF.parentNode(FF);
-      return lF && RF(lF) && pF(lF) && (XF.isShadow = !0), XF.type === bF.Element && "iframe" === XF.tagName && function(FF, cF, IF) {
-        const KF = FF.contentWindow;
-        if (!KF) return;
-        let sF, AF = !1;
+      const As = Gs.parentNode(ss);
+      return As && Us(As) && Qs(As) && (Ts.isShadow = !0), Ts.type === vs.Element && "iframe" === Ts.tagName && function(ss, Ms, qs) {
+        const Ps = ss.contentWindow;
+        if (!Ps) return;
+        let as, Ys = !1;
         try {
-          sF = KF.document.readyState
-        } catch (iF) {
+          as = Ps.document.readyState
+        } catch (gs) {
           return
         }
-        if ("complete" !== sF) {
-          const KF = setTimeout((() => {
-            AF || (cF(), AF = !0)
-          }), IF);
-          return void FF.addEventListener("load", (() => {
-            clearTimeout(KF), AF = !0, cF()
+        if ("complete" !== as) {
+          const Ps = setTimeout((() => {
+            Ys || (Ms(), Ys = !0)
+          }), qs);
+          return void ss.addEventListener("load", (() => {
+            clearTimeout(Ps), Ys = !0, Ms()
           }))
         }
-        const uF = "about:blank";
-        if (KF.location.href !== uF || FF.src === uF || "" === FF.src) return setTimeout(cF, 0), FF.addEventListener("load", cF);
-        FF.addEventListener("load", cF)
-      }(FF, (() => {
-        const cF = FF.contentDocument;
-        if (cF && fF) {
-          const IF = bc(cF, {
-            doc: cF,
-            mirror: KF,
-            blockClass: sF,
-            blockSelector: AF,
-            needsMask: aF,
-            maskTextClass: uF,
-            maskTextSelector: iF,
+        const bs = "about:blank";
+        if (Ps.location.href !== bs || ss.src === bs || "" === ss.src) return setTimeout(Ms, 0), ss.addEventListener("load", Ms);
+        ss.addEventListener("load", Ms)
+      }(ss, (() => {
+        const Ms = ss.contentDocument;
+        if (Ms && Ws) {
+          const qs = zM(Ms, {
+            doc: Ms,
+            mirror: Ps,
+            blockClass: as,
+            blockSelector: Ys,
+            needsMask: ns,
+            maskTextClass: bs,
+            maskTextSelector: gs,
             skipChild: !1,
-            inlineStylesheet: rF,
-            maskInputOptions: GF,
-            maskTextFn: kF,
-            maskInputFn: QF,
-            slimDOMOptions: YF,
-            dataURLOptions: zF,
-            inlineImages: BF,
-            recordCanvas: JF,
-            preserveWhiteSpace: PF,
-            onSerialize: SF,
-            onIframeLoad: fF,
-            iframeLoadTimeout: MF,
-            onStylesheetLoad: eF,
-            stylesheetLoadTimeout: DF,
-            keepIframeSrcFn: LF
+            inlineStylesheet: zs,
+            maskInputOptions: Xs,
+            maskTextFn: ds,
+            maskInputFn: os,
+            slimDOMOptions: Bs,
+            dataURLOptions: Os,
+            inlineImages: is,
+            recordCanvas: Ds,
+            preserveWhiteSpace: ks,
+            onSerialize: ts,
+            onIframeLoad: Ws,
+            iframeLoadTimeout: Es,
+            onStylesheetLoad: cs,
+            stylesheetLoadTimeout: Ss,
+            keepIframeSrcFn: ps
           });
-          IF && fF(FF, IF)
+          qs && Ws(ss, qs)
         }
-      }), MF), XF.type === bF.Element && "link" === XF.tagName && "string" === typeof XF.attributes.rel && ("stylesheet" === XF.attributes.rel || "preload" === XF.attributes.rel && "string" === typeof XF.attributes.href && "css" === qF(XF.attributes.href)) && function(FF, cF, IF) {
-        let KF, sF = !1;
+      }), Es), Ts.type === vs.Element && "link" === Ts.tagName && "string" === typeof Ts.attributes.rel && ("stylesheet" === Ts.attributes.rel || "preload" === Ts.attributes.rel && "string" === typeof Ts.attributes.href && "css" === Is(Ts.attributes.href)) && function(ss, Ms, qs) {
+        let Ps, as = !1;
         try {
-          KF = FF.sheet
-        } catch (uF) {
+          Ps = ss.sheet
+        } catch (bs) {
           return
         }
-        if (KF) return;
-        const AF = setTimeout((() => {
-          sF || (cF(), sF = !0)
-        }), IF);
-        FF.addEventListener("load", (() => {
-          clearTimeout(AF), sF = !0, cF()
+        if (Ps) return;
+        const Ys = setTimeout((() => {
+          as || (Ms(), as = !0)
+        }), qs);
+        ss.addEventListener("load", (() => {
+          clearTimeout(Ys), as = !0, Ms()
         }))
-      }(FF, (() => {
-        if (eF) {
-          const cF = bc(FF, {
-            doc: IF,
-            mirror: KF,
-            blockClass: sF,
-            blockSelector: AF,
-            needsMask: aF,
-            maskTextClass: uF,
-            maskTextSelector: iF,
+      }(ss, (() => {
+        if (cs) {
+          const Ms = zM(ss, {
+            doc: qs,
+            mirror: Ps,
+            blockClass: as,
+            blockSelector: Ys,
+            needsMask: ns,
+            maskTextClass: bs,
+            maskTextSelector: gs,
             skipChild: !1,
-            inlineStylesheet: rF,
-            maskInputOptions: GF,
-            maskTextFn: kF,
-            maskInputFn: QF,
-            slimDOMOptions: YF,
-            dataURLOptions: zF,
-            inlineImages: BF,
-            recordCanvas: JF,
-            preserveWhiteSpace: PF,
-            onSerialize: SF,
-            onIframeLoad: fF,
-            iframeLoadTimeout: MF,
-            onStylesheetLoad: eF,
-            stylesheetLoadTimeout: DF,
-            keepIframeSrcFn: LF
+            inlineStylesheet: zs,
+            maskInputOptions: Xs,
+            maskTextFn: ds,
+            maskInputFn: os,
+            slimDOMOptions: Bs,
+            dataURLOptions: Os,
+            inlineImages: is,
+            recordCanvas: Ds,
+            preserveWhiteSpace: ks,
+            onSerialize: ts,
+            onIframeLoad: Ws,
+            iframeLoadTimeout: Es,
+            onStylesheetLoad: cs,
+            stylesheetLoadTimeout: Ss,
+            keepIframeSrcFn: ps
           });
-          cF && eF(FF, cF)
+          Ms && cs(ss, Ms)
         }
-      }), DF), XF
+      }), Ss), Ts
     }
-    const oc = new RegExp(/(max|min)-device-(width|height)/.source, "g"),
-      rc = {
+    const XM = new RegExp(/(max|min)-device-(width|height)/.source, "g"),
+      dM = {
         postcssPlugin: "postcss-custom-selectors",
         prepare: () => ({
           postcssPlugin: "postcss-custom-selectors",
-          AtRule: function(FF) {
-            FF.params.match(oc) && (FF.params = FF.params.replace(oc, "$1-$2"))
+          AtRule: function(ss) {
+            ss.params.match(XM) && (ss.params = ss.params.replace(XM, "$1-$2"))
           }
         })
       },
-      Gc = {
+      oM = {
         postcssPlugin: "postcss-hover-classes",
         prepare: function() {
-          const FF = [];
+          const ss = [];
           return {
-            Rule: function(cF) {
-              -1 === FF.indexOf(cF) && (FF.push(cF), cF.selectors.forEach((function(FF) {
-                FF.includes(":hover") && (cF.selector += ",\n" + FF.replace(/:hover/g, ".\\:hover"))
+            Rule: function(Ms) {
+              -1 === ss.indexOf(Ms) && (ss.push(Ms), Ms.selectors.forEach((function(ss) {
+                ss.includes(":hover") && (Ms.selector += ",\n" + ss.replace(/:hover/g, ".\\:hover"))
               })))
             }
           }
         }
       };
 
-    function kc(FF) {
-      return FF && FF.__esModule && Object.prototype.hasOwnProperty.call(FF, "default") ? FF.default : FF
+    function BM(ss) {
+      return ss && ss.__esModule && Object.prototype.hasOwnProperty.call(ss, "default") ? ss.default : ss
     }
 
-    function Qc(FF) {
-      if (FF.__esModule) return FF;
-      var cF = FF.default;
-      if ("function" == typeof cF) {
-        var IF = function FF() {
-          return this instanceof FF ? Reflect.construct(cF, arguments, this.constructor) : cF.apply(this, arguments)
+    function OM(ss) {
+      if (ss.__esModule) return ss;
+      var Ms = ss.default;
+      if ("function" == typeof Ms) {
+        var qs = function ss() {
+          return this instanceof ss ? Reflect.construct(Ms, arguments, this.constructor) : Ms.apply(this, arguments)
         };
-        IF.prototype = cF.prototype
-      } else IF = {};
-      return Object.defineProperty(IF, "__esModule", {
+        qs.prototype = Ms.prototype
+      } else qs = {};
+      return Object.defineProperty(qs, "__esModule", {
         value: !0
-      }), Object.keys(FF).forEach((function(cF) {
-        var KF = Object.getOwnPropertyDescriptor(FF, cF);
-        Object.defineProperty(IF, cF, KF.get ? KF : {
+      }), Object.keys(ss).forEach((function(Ms) {
+        var Ps = Object.getOwnPropertyDescriptor(ss, Ms);
+        Object.defineProperty(qs, Ms, Ps.get ? Ps : {
           enumerable: !0,
           get: function() {
-            return FF[cF]
+            return ss[Ms]
           }
         })
-      })), IF
+      })), qs
     }
-    var Yc, zc = {
+    var JM, iM = {
       exports: {}
     };
 
-    function Bc() {
-      if (Yc) return zc.exports;
-      Yc = 1;
-      var FF = String,
-        cF = function() {
+    function DM() {
+      if (JM) return iM.exports;
+      JM = 1;
+      var ss = String,
+        Ms = function() {
           return {
             isColorSupported: !1,
-            reset: FF,
-            bold: FF,
-            dim: FF,
-            italic: FF,
-            underline: FF,
-            inverse: FF,
-            hidden: FF,
-            strikethrough: FF,
-            black: FF,
-            red: FF,
-            green: FF,
-            yellow: FF,
-            blue: FF,
-            magenta: FF,
-            cyan: FF,
-            white: FF,
-            gray: FF,
-            bgBlack: FF,
-            bgRed: FF,
-            bgGreen: FF,
-            bgYellow: FF,
-            bgBlue: FF,
-            bgMagenta: FF,
-            bgCyan: FF,
-            bgWhite: FF
+            reset: ss,
+            bold: ss,
+            dim: ss,
+            italic: ss,
+            underline: ss,
+            inverse: ss,
+            hidden: ss,
+            strikethrough: ss,
+            black: ss,
+            red: ss,
+            green: ss,
+            yellow: ss,
+            blue: ss,
+            magenta: ss,
+            cyan: ss,
+            white: ss,
+            gray: ss,
+            bgBlack: ss,
+            bgRed: ss,
+            bgGreen: ss,
+            bgYellow: ss,
+            bgBlue: ss,
+            bgMagenta: ss,
+            bgCyan: ss,
+            bgWhite: ss
           }
         };
-      return zc.exports = cF(), zc.exports.createColors = cF, zc.exports
+      return iM.exports = Ms(), iM.exports.createColors = Ms, iM.exports
     }
-    const Jc = Qc(Object.freeze(Object.defineProperty({
+    const tM = OM(Object.freeze(Object.defineProperty({
       __proto__: null,
       default: {}
     }, Symbol.toStringTag, {
       value: "Module"
     })));
-    var Sc, Vc;
+    var GM, ZM;
 
-    function tc() {
-      if (Vc) return Sc;
-      Vc = 1;
-      let FF = Bc(),
-        cF = Jc;
-      class IF extends Error {
-        constructor(FF, cF, KF, sF, AF, uF) {
-          super(FF), this.name = "CssSyntaxError", this.reason = FF, AF && (this.file = AF), sF && (this.source = sF), uF && (this.plugin = uF), "undefined" !== typeof cF && "undefined" !== typeof KF && ("number" === typeof cF ? (this.line = cF, this.column = KF) : (this.line = cF.line, this.column = cF.column, this.endLine = KF.line, this.endColumn = KF.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, IF)
+    function UM() {
+      if (ZM) return GM;
+      ZM = 1;
+      let ss = DM(),
+        Ms = tM;
+      class qs extends Error {
+        constructor(ss, Ms, Ps, as, Ys, bs) {
+          super(ss), this.name = "CssSyntaxError", this.reason = ss, Ys && (this.file = Ys), as && (this.source = as), bs && (this.plugin = bs), "undefined" !== typeof Ms && "undefined" !== typeof Ps && ("number" === typeof Ms ? (this.line = Ms, this.column = Ps) : (this.line = Ms.line, this.column = Ms.column, this.endLine = Ps.line, this.endColumn = Ps.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, qs)
         }
         setMessage() {
           this.message = this.plugin ? this.plugin + ": " : "", this.message += this.file ? this.file : "<css input>", "undefined" !== typeof this.line && (this.message += ":" + this.line + ":" + this.column), this.message += ": " + this.reason
         }
-        showSourceCode(IF) {
+        showSourceCode(qs) {
           if (!this.source) return "";
-          let KF = this.source;
-          null == IF && (IF = FF.isColorSupported), cF && IF && (KF = cF(KF));
-          let sF, AF, uF = KF.split(/\r?\n/),
-            iF = Math.max(this.line - 3, 0),
-            bF = Math.min(this.line + 2, uF.length),
-            oF = String(bF).length;
-          if (IF) {
+          let Ps = this.source;
+          null == qs && (qs = ss.isColorSupported), Ms && qs && (Ps = Ms(Ps));
+          let as, Ys, bs = Ps.split(/\r?\n/),
+            gs = Math.max(this.line - 3, 0),
+            vs = Math.min(this.line + 2, bs.length),
+            Fs = String(vs).length;
+          if (qs) {
             let {
-              bold: cF,
-              gray: IF,
-              red: KF
-            } = FF.createColors(!0);
-            sF = FF => cF(KF(FF)), AF = FF => IF(FF)
-          } else sF = AF = FF => FF;
-          return uF.slice(iF, bF).map(((FF, cF) => {
-            let IF = iF + 1 + cF,
-              KF = " " + (" " + IF).slice(-oF) + " | ";
-            if (IF === this.line) {
-              let cF = AF(KF.replace(/\d/g, " ")) + FF.slice(0, this.column - 1).replace(/[^\t]/g, " ");
-              return sF(">") + AF(KF) + FF + "\n " + cF + sF("^")
+              bold: Ms,
+              gray: qs,
+              red: Ps
+            } = ss.createColors(!0);
+            as = ss => Ms(Ps(ss)), Ys = ss => qs(ss)
+          } else as = Ys = ss => ss;
+          return bs.slice(gs, vs).map(((ss, Ms) => {
+            let qs = gs + 1 + Ms,
+              Ps = " " + (" " + qs).slice(-Fs) + " | ";
+            if (qs === this.line) {
+              let Ms = Ys(Ps.replace(/\d/g, " ")) + ss.slice(0, this.column - 1).replace(/[^\t]/g, " ");
+              return as(">") + Ys(Ps) + ss + "\n " + Ms + as("^")
             }
-            return " " + AF(KF) + FF
+            return " " + Ys(Ps) + ss
           })).join("\n")
         }
         toString() {
-          let FF = this.showSourceCode();
-          return FF && (FF = "\n\n" + FF + "\n"), this.name + ": " + this.message + FF
+          let ss = this.showSourceCode();
+          return ss && (ss = "\n\n" + ss + "\n"), this.name + ": " + this.message + ss
         }
       }
-      return Sc = IF, IF.default = IF, Sc
+      return GM = qs, qs.default = qs, GM
     }
-    var Rc, pc, fc, Mc, ec, Dc, Lc, Cc, xc, ac, qc, Pc, Tc, dc, Xc, yc, lc, Hc, Oc, Uc, hc, mc, nc, Zc, jc, Nc, wc, Ec, gc, Wc, vc, FI, cI, II, KI, sI, AI, uI, iI, bI, oI, rI, GI, kI, QI, YI, zI, BI, JI, SI, VI, tI, RI, pI = {};
+    var QM, WM, EM, cM, SM, pM, HM, KM, nM, IM, kM, xM, LM, TM, lM, AM, fM, RM, yM, CM, eM, hM, NM, uM, VM, wM, rM, jM, mM, sq, Mq, qq, Pq, aq, Yq, bq, gq, vq, Fq, zq, Xq, dq, oq, Bq, Oq, Jq, iq, Dq, tq, Gq, Zq, Uq, Qq, Wq = {};
 
-    function fI() {
-      return Rc || (Rc = 1, pI.isClean = Symbol("isClean"), pI.my = Symbol("my")), pI
+    function Eq() {
+      return QM || (QM = 1, Wq.isClean = Symbol("isClean"), Wq.my = Symbol("my")), Wq
     }
 
-    function MI() {
-      if (fc) return pc;
-      fc = 1;
-      const FF = {
+    function cq() {
+      if (EM) return WM;
+      EM = 1;
+      const ss = {
         after: "\n",
         beforeClose: "\n",
         beforeComment: "\n",
@@ -1099,708 +1099,708 @@ export const modules = {
         indent: "    ",
         semicolon: !1
       };
-      class cF {
-        constructor(FF) {
-          this.builder = FF
+      class Ms {
+        constructor(ss) {
+          this.builder = ss
         }
-        atrule(FF, cF) {
-          let IF = "@" + FF.name,
-            KF = FF.params ? this.rawValue(FF, "params") : "";
-          if ("undefined" !== typeof FF.raws.afterName ? IF += FF.raws.afterName : KF && (IF += " "), FF.nodes) this.block(FF, IF + KF);
+        atrule(ss, Ms) {
+          let qs = "@" + ss.name,
+            Ps = ss.params ? this.rawValue(ss, "params") : "";
+          if ("undefined" !== typeof ss.raws.afterName ? qs += ss.raws.afterName : Ps && (qs += " "), ss.nodes) this.block(ss, qs + Ps);
           else {
-            let sF = (FF.raws.between || "") + (cF ? ";" : "");
-            this.builder(IF + KF + sF, FF)
+            let as = (ss.raws.between || "") + (Ms ? ";" : "");
+            this.builder(qs + Ps + as, ss)
           }
         }
-        beforeAfter(FF, cF) {
-          let IF;
-          IF = "decl" === FF.type ? this.raw(FF, null, "beforeDecl") : "comment" === FF.type ? this.raw(FF, null, "beforeComment") : "before" === cF ? this.raw(FF, null, "beforeRule") : this.raw(FF, null, "beforeClose");
-          let KF = FF.parent,
-            sF = 0;
-          for (; KF && "root" !== KF.type;) sF += 1, KF = KF.parent;
-          if (IF.includes("\n")) {
-            let cF = this.raw(FF, null, "indent");
-            if (cF.length)
-              for (let FF = 0; FF < sF; FF++) IF += cF
+        beforeAfter(ss, Ms) {
+          let qs;
+          qs = "decl" === ss.type ? this.raw(ss, null, "beforeDecl") : "comment" === ss.type ? this.raw(ss, null, "beforeComment") : "before" === Ms ? this.raw(ss, null, "beforeRule") : this.raw(ss, null, "beforeClose");
+          let Ps = ss.parent,
+            as = 0;
+          for (; Ps && "root" !== Ps.type;) as += 1, Ps = Ps.parent;
+          if (qs.includes("\n")) {
+            let Ms = this.raw(ss, null, "indent");
+            if (Ms.length)
+              for (let ss = 0; ss < as; ss++) qs += Ms
           }
-          return IF
+          return qs
         }
-        block(FF, cF) {
-          let IF, KF = this.raw(FF, "between", "beforeOpen");
-          this.builder(cF + KF + "{", FF, "start"), FF.nodes && FF.nodes.length ? (this.body(FF), IF = this.raw(FF, "after")) : IF = this.raw(FF, "after", "emptyBody"), IF && this.builder(IF), this.builder("}", FF, "end")
+        block(ss, Ms) {
+          let qs, Ps = this.raw(ss, "between", "beforeOpen");
+          this.builder(Ms + Ps + "{", ss, "start"), ss.nodes && ss.nodes.length ? (this.body(ss), qs = this.raw(ss, "after")) : qs = this.raw(ss, "after", "emptyBody"), qs && this.builder(qs), this.builder("}", ss, "end")
         }
-        body(FF) {
-          let cF = FF.nodes.length - 1;
-          for (; cF > 0 && "comment" === FF.nodes[cF].type;) cF -= 1;
-          let IF = this.raw(FF, "semicolon");
-          for (let KF = 0; KF < FF.nodes.length; KF++) {
-            let sF = FF.nodes[KF],
-              AF = this.raw(sF, "before");
-            AF && this.builder(AF), this.stringify(sF, cF !== KF || IF)
+        body(ss) {
+          let Ms = ss.nodes.length - 1;
+          for (; Ms > 0 && "comment" === ss.nodes[Ms].type;) Ms -= 1;
+          let qs = this.raw(ss, "semicolon");
+          for (let Ps = 0; Ps < ss.nodes.length; Ps++) {
+            let as = ss.nodes[Ps],
+              Ys = this.raw(as, "before");
+            Ys && this.builder(Ys), this.stringify(as, Ms !== Ps || qs)
           }
         }
-        comment(FF) {
-          let cF = this.raw(FF, "left", "commentLeft"),
-            IF = this.raw(FF, "right", "commentRight");
-          this.builder("/*" + cF + FF.text + IF + "*/", FF)
+        comment(ss) {
+          let Ms = this.raw(ss, "left", "commentLeft"),
+            qs = this.raw(ss, "right", "commentRight");
+          this.builder("/*" + Ms + ss.text + qs + "*/", ss)
         }
-        decl(FF, cF) {
-          let IF = this.raw(FF, "between", "colon"),
-            KF = FF.prop + IF + this.rawValue(FF, "value");
-          FF.important && (KF += FF.raws.important || " !important"), cF && (KF += ";"), this.builder(KF, FF)
+        decl(ss, Ms) {
+          let qs = this.raw(ss, "between", "colon"),
+            Ps = ss.prop + qs + this.rawValue(ss, "value");
+          ss.important && (Ps += ss.raws.important || " !important"), Ms && (Ps += ";"), this.builder(Ps, ss)
         }
-        document(FF) {
-          this.body(FF)
+        document(ss) {
+          this.body(ss)
         }
-        raw(cF, IF, KF) {
-          let sF;
-          if (KF || (KF = IF), IF && (sF = cF.raws[IF], "undefined" !== typeof sF)) return sF;
-          let AF = cF.parent;
-          if ("before" === KF) {
-            if (!AF || "root" === AF.type && AF.first === cF) return "";
-            if (AF && "document" === AF.type) return ""
+        raw(Ms, qs, Ps) {
+          let as;
+          if (Ps || (Ps = qs), qs && (as = Ms.raws[qs], "undefined" !== typeof as)) return as;
+          let Ys = Ms.parent;
+          if ("before" === Ps) {
+            if (!Ys || "root" === Ys.type && Ys.first === Ms) return "";
+            if (Ys && "document" === Ys.type) return ""
           }
-          if (!AF) return FF[KF];
-          let uF = cF.root();
-          if (uF.rawCache || (uF.rawCache = {}), "undefined" !== typeof uF.rawCache[KF]) return uF.rawCache[KF];
-          if ("before" === KF || "after" === KF) return this.beforeAfter(cF, KF);
+          if (!Ys) return ss[Ps];
+          let bs = Ms.root();
+          if (bs.rawCache || (bs.rawCache = {}), "undefined" !== typeof bs.rawCache[Ps]) return bs.rawCache[Ps];
+          if ("before" === Ps || "after" === Ps) return this.beforeAfter(Ms, Ps);
           {
-            let FF = "raw" + ((iF = KF)[0].toUpperCase() + iF.slice(1));
-            this[FF] ? sF = this[FF](uF, cF) : uF.walk((FF => {
-              if (sF = FF.raws[IF], "undefined" !== typeof sF) return !1
+            let ss = "raw" + ((gs = Ps)[0].toUpperCase() + gs.slice(1));
+            this[ss] ? as = this[ss](bs, Ms) : bs.walk((ss => {
+              if (as = ss.raws[qs], "undefined" !== typeof as) return !1
             }))
           }
-          var iF;
-          return "undefined" === typeof sF && (sF = FF[KF]), uF.rawCache[KF] = sF, sF
+          var gs;
+          return "undefined" === typeof as && (as = ss[Ps]), bs.rawCache[Ps] = as, as
         }
-        rawBeforeClose(FF) {
-          let cF;
-          return FF.walk((FF => {
-            if (FF.nodes && FF.nodes.length > 0 && "undefined" !== typeof FF.raws.after) return cF = FF.raws.after, cF.includes("\n") && (cF = cF.replace(/[^\n]+$/, "")), !1
-          })), cF && (cF = cF.replace(/\S/g, "")), cF
+        rawBeforeClose(ss) {
+          let Ms;
+          return ss.walk((ss => {
+            if (ss.nodes && ss.nodes.length > 0 && "undefined" !== typeof ss.raws.after) return Ms = ss.raws.after, Ms.includes("\n") && (Ms = Ms.replace(/[^\n]+$/, "")), !1
+          })), Ms && (Ms = Ms.replace(/\S/g, "")), Ms
         }
-        rawBeforeComment(FF, cF) {
-          let IF;
-          return FF.walkComments((FF => {
-            if ("undefined" !== typeof FF.raws.before) return IF = FF.raws.before, IF.includes("\n") && (IF = IF.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof IF ? IF = this.raw(cF, null, "beforeDecl") : IF && (IF = IF.replace(/\S/g, "")), IF
+        rawBeforeComment(ss, Ms) {
+          let qs;
+          return ss.walkComments((ss => {
+            if ("undefined" !== typeof ss.raws.before) return qs = ss.raws.before, qs.includes("\n") && (qs = qs.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof qs ? qs = this.raw(Ms, null, "beforeDecl") : qs && (qs = qs.replace(/\S/g, "")), qs
         }
-        rawBeforeDecl(FF, cF) {
-          let IF;
-          return FF.walkDecls((FF => {
-            if ("undefined" !== typeof FF.raws.before) return IF = FF.raws.before, IF.includes("\n") && (IF = IF.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof IF ? IF = this.raw(cF, null, "beforeRule") : IF && (IF = IF.replace(/\S/g, "")), IF
+        rawBeforeDecl(ss, Ms) {
+          let qs;
+          return ss.walkDecls((ss => {
+            if ("undefined" !== typeof ss.raws.before) return qs = ss.raws.before, qs.includes("\n") && (qs = qs.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof qs ? qs = this.raw(Ms, null, "beforeRule") : qs && (qs = qs.replace(/\S/g, "")), qs
         }
-        rawBeforeOpen(FF) {
-          let cF;
-          return FF.walk((FF => {
-            if ("decl" !== FF.type && (cF = FF.raws.between, "undefined" !== typeof cF)) return !1
-          })), cF
+        rawBeforeOpen(ss) {
+          let Ms;
+          return ss.walk((ss => {
+            if ("decl" !== ss.type && (Ms = ss.raws.between, "undefined" !== typeof Ms)) return !1
+          })), Ms
         }
-        rawBeforeRule(FF) {
-          let cF;
-          return FF.walk((IF => {
-            if (IF.nodes && (IF.parent !== FF || FF.first !== IF) && "undefined" !== typeof IF.raws.before) return cF = IF.raws.before, cF.includes("\n") && (cF = cF.replace(/[^\n]+$/, "")), !1
-          })), cF && (cF = cF.replace(/\S/g, "")), cF
+        rawBeforeRule(ss) {
+          let Ms;
+          return ss.walk((qs => {
+            if (qs.nodes && (qs.parent !== ss || ss.first !== qs) && "undefined" !== typeof qs.raws.before) return Ms = qs.raws.before, Ms.includes("\n") && (Ms = Ms.replace(/[^\n]+$/, "")), !1
+          })), Ms && (Ms = Ms.replace(/\S/g, "")), Ms
         }
-        rawColon(FF) {
-          let cF;
-          return FF.walkDecls((FF => {
-            if ("undefined" !== typeof FF.raws.between) return cF = FF.raws.between.replace(/[^\s:]/g, ""), !1
-          })), cF
+        rawColon(ss) {
+          let Ms;
+          return ss.walkDecls((ss => {
+            if ("undefined" !== typeof ss.raws.between) return Ms = ss.raws.between.replace(/[^\s:]/g, ""), !1
+          })), Ms
         }
-        rawEmptyBody(FF) {
-          let cF;
-          return FF.walk((FF => {
-            if (FF.nodes && 0 === FF.nodes.length && (cF = FF.raws.after, "undefined" !== typeof cF)) return !1
-          })), cF
+        rawEmptyBody(ss) {
+          let Ms;
+          return ss.walk((ss => {
+            if (ss.nodes && 0 === ss.nodes.length && (Ms = ss.raws.after, "undefined" !== typeof Ms)) return !1
+          })), Ms
         }
-        rawIndent(FF) {
-          if (FF.raws.indent) return FF.raws.indent;
-          let cF;
-          return FF.walk((IF => {
-            let KF = IF.parent;
-            if (KF && KF !== FF && KF.parent && KF.parent === FF && "undefined" !== typeof IF.raws.before) {
-              let FF = IF.raws.before.split("\n");
-              return cF = FF[FF.length - 1], cF = cF.replace(/\S/g, ""), !1
+        rawIndent(ss) {
+          if (ss.raws.indent) return ss.raws.indent;
+          let Ms;
+          return ss.walk((qs => {
+            let Ps = qs.parent;
+            if (Ps && Ps !== ss && Ps.parent && Ps.parent === ss && "undefined" !== typeof qs.raws.before) {
+              let ss = qs.raws.before.split("\n");
+              return Ms = ss[ss.length - 1], Ms = Ms.replace(/\S/g, ""), !1
             }
-          })), cF
+          })), Ms
         }
-        rawSemicolon(FF) {
-          let cF;
-          return FF.walk((FF => {
-            if (FF.nodes && FF.nodes.length && "decl" === FF.last.type && (cF = FF.raws.semicolon, "undefined" !== typeof cF)) return !1
-          })), cF
+        rawSemicolon(ss) {
+          let Ms;
+          return ss.walk((ss => {
+            if (ss.nodes && ss.nodes.length && "decl" === ss.last.type && (Ms = ss.raws.semicolon, "undefined" !== typeof Ms)) return !1
+          })), Ms
         }
-        rawValue(FF, cF) {
-          let IF = FF[cF],
-            KF = FF.raws[cF];
-          return KF && KF.value === IF ? KF.raw : IF
+        rawValue(ss, Ms) {
+          let qs = ss[Ms],
+            Ps = ss.raws[Ms];
+          return Ps && Ps.value === qs ? Ps.raw : qs
         }
-        root(FF) {
-          this.body(FF), FF.raws.after && this.builder(FF.raws.after)
+        root(ss) {
+          this.body(ss), ss.raws.after && this.builder(ss.raws.after)
         }
-        rule(FF) {
-          this.block(FF, this.rawValue(FF, "selector")), FF.raws.ownSemicolon && this.builder(FF.raws.ownSemicolon, FF, "end")
+        rule(ss) {
+          this.block(ss, this.rawValue(ss, "selector")), ss.raws.ownSemicolon && this.builder(ss.raws.ownSemicolon, ss, "end")
         }
-        stringify(FF, cF) {
-          if (!this[FF.type]) throw new Error("Unknown AST node type " + FF.type + ". Maybe you need to change PostCSS stringifier.");
-          this[FF.type](FF, cF)
+        stringify(ss, Ms) {
+          if (!this[ss.type]) throw new Error("Unknown AST node type " + ss.type + ". Maybe you need to change PostCSS stringifier.");
+          this[ss.type](ss, Ms)
         }
       }
-      return pc = cF, cF.default = cF, pc
+      return WM = Ms, Ms.default = Ms, WM
     }
 
-    function eI() {
-      if (ec) return Mc;
-      ec = 1;
-      let FF = MI();
+    function Sq() {
+      if (SM) return cM;
+      SM = 1;
+      let ss = cq();
 
-      function cF(cF, IF) {
-        new FF(IF).stringify(cF)
+      function Ms(Ms, qs) {
+        new ss(qs).stringify(Ms)
       }
-      return Mc = cF, cF.default = cF, Mc
+      return cM = Ms, Ms.default = Ms, cM
     }
 
-    function DI() {
-      if (Lc) return Dc;
-      Lc = 1;
+    function pq() {
+      if (HM) return pM;
+      HM = 1;
       let {
-        isClean: FF,
-        my: cF
-      } = fI(), IF = tc(), KF = MI(), sF = eI();
+        isClean: ss,
+        my: Ms
+      } = Eq(), qs = UM(), Ps = cq(), as = Sq();
 
-      function AF(FF, cF) {
-        let IF = new FF.constructor;
-        for (let KF in FF) {
-          if (!Object.prototype.hasOwnProperty.call(FF, KF)) continue;
-          if ("proxyCache" === KF) continue;
-          let sF = FF[KF],
-            uF = typeof sF;
-          "parent" === KF && "object" === uF ? cF && (IF[KF] = cF) : "source" === KF ? IF[KF] = sF : Array.isArray(sF) ? IF[KF] = sF.map((FF => AF(FF, IF))) : ("object" === uF && null !== sF && (sF = AF(sF)), IF[KF] = sF)
+      function Ys(ss, Ms) {
+        let qs = new ss.constructor;
+        for (let Ps in ss) {
+          if (!Object.prototype.hasOwnProperty.call(ss, Ps)) continue;
+          if ("proxyCache" === Ps) continue;
+          let as = ss[Ps],
+            bs = typeof as;
+          "parent" === Ps && "object" === bs ? Ms && (qs[Ps] = Ms) : "source" === Ps ? qs[Ps] = as : Array.isArray(as) ? qs[Ps] = as.map((ss => Ys(ss, qs))) : ("object" === bs && null !== as && (as = Ys(as)), qs[Ps] = as)
         }
-        return IF
+        return qs
       }
-      class uF {
+      class bs {
         constructor() {
-          let IF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          this.raws = {}, this[FF] = !1, this[cF] = !0;
-          for (let FF in IF)
-            if ("nodes" === FF) {
+          let qs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          this.raws = {}, this[ss] = !1, this[Ms] = !0;
+          for (let ss in qs)
+            if ("nodes" === ss) {
               this.nodes = [];
-              for (let cF of IF[FF]) "function" === typeof cF.clone ? this.append(cF.clone()) : this.append(cF)
-            } else this[FF] = IF[FF]
+              for (let Ms of qs[ss]) "function" === typeof Ms.clone ? this.append(Ms.clone()) : this.append(Ms)
+            } else this[ss] = qs[ss]
         }
-        addToError(FF) {
-          if (FF.postcssNode = this, FF.stack && this.source && /\n\s{4}at /.test(FF.stack)) {
-            let cF = this.source;
-            FF.stack = FF.stack.replace(/\n\s{4}at /, `$&${cF.input.from}:${cF.start.line}:${cF.start.column}$&`)
+        addToError(ss) {
+          if (ss.postcssNode = this, ss.stack && this.source && /\n\s{4}at /.test(ss.stack)) {
+            let Ms = this.source;
+            ss.stack = ss.stack.replace(/\n\s{4}at /, `$&${Ms.input.from}:${Ms.start.line}:${Ms.start.column}$&`)
           }
-          return FF
+          return ss
         }
-        after(FF) {
-          return this.parent.insertAfter(this, FF), this
+        after(ss) {
+          return this.parent.insertAfter(this, ss), this
         }
         assign() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          for (let cF in FF) this[cF] = FF[cF];
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          for (let Ms in ss) this[Ms] = ss[Ms];
           return this
         }
-        before(FF) {
-          return this.parent.insertBefore(this, FF), this
+        before(ss) {
+          return this.parent.insertBefore(this, ss), this
         }
-        cleanRaws(FF) {
-          delete this.raws.before, delete this.raws.after, FF || delete this.raws.between
+        cleanRaws(ss) {
+          delete this.raws.before, delete this.raws.after, ss || delete this.raws.between
         }
         clone() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            cF = AF(this);
-          for (let IF in FF) cF[IF] = FF[IF];
-          return cF
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            Ms = Ys(this);
+          for (let qs in ss) Ms[qs] = ss[qs];
+          return Ms
         }
         cloneAfter() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            cF = this.clone(FF);
-          return this.parent.insertAfter(this, cF), cF
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            Ms = this.clone(ss);
+          return this.parent.insertAfter(this, Ms), Ms
         }
         cloneBefore() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            cF = this.clone(FF);
-          return this.parent.insertBefore(this, cF), cF
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            Ms = this.clone(ss);
+          return this.parent.insertBefore(this, Ms), Ms
         }
-        error(FF) {
-          let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        error(ss) {
+          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
           if (this.source) {
             let {
-              end: IF,
-              start: KF
-            } = this.rangeBy(cF);
-            return this.source.input.error(FF, {
-              column: KF.column,
-              line: KF.line
+              end: qs,
+              start: Ps
+            } = this.rangeBy(Ms);
+            return this.source.input.error(ss, {
+              column: Ps.column,
+              line: Ps.line
             }, {
-              column: IF.column,
-              line: IF.line
-            }, cF)
+              column: qs.column,
+              line: qs.line
+            }, Ms)
           }
-          return new IF(FF)
+          return new qs(ss)
         }
         getProxyProcessor() {
           return {
-            get: (FF, cF) => "proxyOf" === cF ? FF : "root" === cF ? () => FF.root().toProxy() : FF[cF],
-            set: (FF, cF, IF) => (FF[cF] === IF || (FF[cF] = IF, "prop" !== cF && "value" !== cF && "name" !== cF && "params" !== cF && "important" !== cF && "text" !== cF || FF.markDirty()), !0)
+            get: (ss, Ms) => "proxyOf" === Ms ? ss : "root" === Ms ? () => ss.root().toProxy() : ss[Ms],
+            set: (ss, Ms, qs) => (ss[Ms] === qs || (ss[Ms] = qs, "prop" !== Ms && "value" !== Ms && "name" !== Ms && "params" !== Ms && "important" !== Ms && "text" !== Ms || ss.markDirty()), !0)
           }
         }
         markDirty() {
-          if (this[FF]) {
-            this[FF] = !1;
-            let cF = this;
-            for (; cF = cF.parent;) cF[FF] = !1
+          if (this[ss]) {
+            this[ss] = !1;
+            let Ms = this;
+            for (; Ms = Ms.parent;) Ms[ss] = !1
           }
         }
         next() {
           if (!this.parent) return;
-          let FF = this.parent.index(this);
-          return this.parent.nodes[FF + 1]
+          let ss = this.parent.index(this);
+          return this.parent.nodes[ss + 1]
         }
-        positionBy(FF, cF) {
-          let IF = this.source.start;
-          if (FF.index) IF = this.positionInside(FF.index, cF);
-          else if (FF.word) {
-            let KF = (cF = this.toString()).indexOf(FF.word); - 1 !== KF && (IF = this.positionInside(KF, cF))
+        positionBy(ss, Ms) {
+          let qs = this.source.start;
+          if (ss.index) qs = this.positionInside(ss.index, Ms);
+          else if (ss.word) {
+            let Ps = (Ms = this.toString()).indexOf(ss.word); - 1 !== Ps && (qs = this.positionInside(Ps, Ms))
           }
-          return IF
+          return qs
         }
-        positionInside(FF, cF) {
-          let IF = cF || this.toString(),
-            KF = this.source.start.column,
-            sF = this.source.start.line;
-          for (let AF = 0; AF < FF; AF++) "\n" === IF[AF] ? (KF = 1, sF += 1) : KF += 1;
+        positionInside(ss, Ms) {
+          let qs = Ms || this.toString(),
+            Ps = this.source.start.column,
+            as = this.source.start.line;
+          for (let Ys = 0; Ys < ss; Ys++) "\n" === qs[Ys] ? (Ps = 1, as += 1) : Ps += 1;
           return {
-            column: KF,
-            line: sF
+            column: Ps,
+            line: as
           }
         }
         prev() {
           if (!this.parent) return;
-          let FF = this.parent.index(this);
-          return this.parent.nodes[FF - 1]
+          let ss = this.parent.index(this);
+          return this.parent.nodes[ss - 1]
         }
-        rangeBy(FF) {
-          let cF = {
+        rangeBy(ss) {
+          let Ms = {
               column: this.source.start.column,
               line: this.source.start.line
             },
-            IF = this.source.end ? {
+            qs = this.source.end ? {
               column: this.source.end.column + 1,
               line: this.source.end.line
             } : {
-              column: cF.column + 1,
-              line: cF.line
+              column: Ms.column + 1,
+              line: Ms.line
             };
-          if (FF.word) {
-            let KF = this.toString(),
-              sF = KF.indexOf(FF.word); - 1 !== sF && (cF = this.positionInside(sF, KF), IF = this.positionInside(sF + FF.word.length, KF))
-          } else FF.start ? cF = {
-            column: FF.start.column,
-            line: FF.start.line
-          } : FF.index && (cF = this.positionInside(FF.index)), FF.end ? IF = {
-            column: FF.end.column,
-            line: FF.end.line
-          } : "number" === typeof FF.endIndex ? IF = this.positionInside(FF.endIndex) : FF.index && (IF = this.positionInside(FF.index + 1));
-          return (IF.line < cF.line || IF.line === cF.line && IF.column <= cF.column) && (IF = {
-            column: cF.column + 1,
-            line: cF.line
+          if (ss.word) {
+            let Ps = this.toString(),
+              as = Ps.indexOf(ss.word); - 1 !== as && (Ms = this.positionInside(as, Ps), qs = this.positionInside(as + ss.word.length, Ps))
+          } else ss.start ? Ms = {
+            column: ss.start.column,
+            line: ss.start.line
+          } : ss.index && (Ms = this.positionInside(ss.index)), ss.end ? qs = {
+            column: ss.end.column,
+            line: ss.end.line
+          } : "number" === typeof ss.endIndex ? qs = this.positionInside(ss.endIndex) : ss.index && (qs = this.positionInside(ss.index + 1));
+          return (qs.line < Ms.line || qs.line === Ms.line && qs.column <= Ms.column) && (qs = {
+            column: Ms.column + 1,
+            line: Ms.line
           }), {
-            end: IF,
-            start: cF
+            end: qs,
+            start: Ms
           }
         }
-        raw(FF, cF) {
-          return (new KF).raw(this, FF, cF)
+        raw(ss, Ms) {
+          return (new Ps).raw(this, ss, Ms)
         }
         remove() {
           return this.parent && this.parent.removeChild(this), this.parent = void 0, this
         }
         replaceWith() {
           if (this.parent) {
-            let KF = this,
-              sF = !1;
-            for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-            for (let FF of cF) FF === this ? sF = !0 : sF ? (this.parent.insertAfter(KF, FF), KF = FF) : this.parent.insertBefore(KF, FF);
-            sF || this.remove()
+            let Ps = this,
+              as = !1;
+            for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+            for (let ss of Ms) ss === this ? as = !0 : as ? (this.parent.insertAfter(Ps, ss), Ps = ss) : this.parent.insertBefore(Ps, ss);
+            as || this.remove()
           }
           return this
         }
         root() {
-          let FF = this;
-          for (; FF.parent && "document" !== FF.parent.type;) FF = FF.parent;
-          return FF
+          let ss = this;
+          for (; ss.parent && "document" !== ss.parent.type;) ss = ss.parent;
+          return ss
         }
-        toJSON(FF, cF) {
-          let IF = {},
-            KF = null == cF;
-          cF = cF || new Map;
-          let sF = 0;
-          for (let AF in this) {
-            if (!Object.prototype.hasOwnProperty.call(this, AF)) continue;
-            if ("parent" === AF || "proxyCache" === AF) continue;
-            let FF = this[AF];
-            if (Array.isArray(FF)) IF[AF] = FF.map((FF => "object" === typeof FF && FF.toJSON ? FF.toJSON(null, cF) : FF));
-            else if ("object" === typeof FF && FF.toJSON) IF[AF] = FF.toJSON(null, cF);
-            else if ("source" === AF) {
-              let KF = cF.get(FF.input);
-              null == KF && (KF = sF, cF.set(FF.input, sF), sF++), IF[AF] = {
-                end: FF.end,
-                inputId: KF,
-                start: FF.start
+        toJSON(ss, Ms) {
+          let qs = {},
+            Ps = null == Ms;
+          Ms = Ms || new Map;
+          let as = 0;
+          for (let Ys in this) {
+            if (!Object.prototype.hasOwnProperty.call(this, Ys)) continue;
+            if ("parent" === Ys || "proxyCache" === Ys) continue;
+            let ss = this[Ys];
+            if (Array.isArray(ss)) qs[Ys] = ss.map((ss => "object" === typeof ss && ss.toJSON ? ss.toJSON(null, Ms) : ss));
+            else if ("object" === typeof ss && ss.toJSON) qs[Ys] = ss.toJSON(null, Ms);
+            else if ("source" === Ys) {
+              let Ps = Ms.get(ss.input);
+              null == Ps && (Ps = as, Ms.set(ss.input, as), as++), qs[Ys] = {
+                end: ss.end,
+                inputId: Ps,
+                start: ss.start
               }
-            } else IF[AF] = FF
+            } else qs[Ys] = ss
           }
-          return KF && (IF.inputs = [...cF.keys()].map((FF => FF.toJSON()))), IF
+          return Ps && (qs.inputs = [...Ms.keys()].map((ss => ss.toJSON()))), qs
         }
         toProxy() {
           return this.proxyCache || (this.proxyCache = new Proxy(this, this.getProxyProcessor())), this.proxyCache
         }
         toString() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : sF;
-          FF.stringify && (FF = FF.stringify);
-          let cF = "";
-          return FF(this, (FF => {
-            cF += FF
-          })), cF
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : as;
+          ss.stringify && (ss = ss.stringify);
+          let Ms = "";
+          return ss(this, (ss => {
+            Ms += ss
+          })), Ms
         }
-        warn(FF, cF, IF) {
-          let KF = {
+        warn(ss, Ms, qs) {
+          let Ps = {
             node: this
           };
-          for (let sF in IF) KF[sF] = IF[sF];
-          return FF.warn(cF, KF)
+          for (let as in qs) Ps[as] = qs[as];
+          return ss.warn(Ms, Ps)
         }
         get proxyOf() {
           return this
         }
       }
-      return Dc = uF, uF.default = uF, Dc
+      return pM = bs, bs.default = bs, pM
     }
 
-    function LI() {
-      if (xc) return Cc;
-      xc = 1;
-      let FF = DI();
-      class cF extends FF {
-        constructor(FF) {
-          FF && "undefined" !== typeof FF.value && "string" !== typeof FF.value && (FF = {
-            ...FF,
-            value: String(FF.value)
-          }), super(FF), this.type = "decl"
+    function Hq() {
+      if (nM) return KM;
+      nM = 1;
+      let ss = pq();
+      class Ms extends ss {
+        constructor(ss) {
+          ss && "undefined" !== typeof ss.value && "string" !== typeof ss.value && (ss = {
+            ...ss,
+            value: String(ss.value)
+          }), super(ss), this.type = "decl"
         }
         get variable() {
           return this.prop.startsWith("--") || "$" === this.prop[0]
         }
       }
-      return Cc = cF, cF.default = cF, Cc
+      return KM = Ms, Ms.default = Ms, KM
     }
 
-    function CI() {
-      if (qc) return ac;
-      qc = 1;
-      return ac = {
+    function Kq() {
+      if (kM) return IM;
+      kM = 1;
+      return IM = {
         nanoid: function() {
-          let FF = "",
-            cF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
-          for (; cF--;) FF += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
-          return FF
+          let ss = "",
+            Ms = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
+          for (; Ms--;) ss += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
+          return ss
         },
-        customAlphabet: function(FF) {
-          let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
+        customAlphabet: function(ss) {
+          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
           return function() {
-            let IF = "",
-              KF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cF;
-            for (; KF--;) IF += FF[Math.random() * FF.length | 0];
-            return IF
+            let qs = "",
+              Ps = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ms;
+            for (; Ps--;) qs += ss[Math.random() * ss.length | 0];
+            return qs
           }
         }
-      }, ac
+      }, IM
     }
 
-    function xI() {
-      if (Tc) return Pc;
-      Tc = 1;
+    function nq() {
+      if (LM) return xM;
+      LM = 1;
       let {
-        SourceMapConsumer: FF,
-        SourceMapGenerator: cF
-      } = Jc, {
-        existsSync: IF,
-        readFileSync: KF
-      } = Jc, {
-        dirname: sF,
-        join: AF
-      } = Jc;
-      class uF {
-        constructor(FF, cF) {
-          if (!1 === cF.map) return;
-          this.loadAnnotation(FF), this.inline = this.startWith(this.annotation, "data:");
-          let IF = cF.map ? cF.map.prev : void 0,
-            KF = this.loadMap(cF.from, IF);
-          !this.mapFile && cF.from && (this.mapFile = cF.from), this.mapFile && (this.root = sF(this.mapFile)), KF && (this.text = KF)
+        SourceMapConsumer: ss,
+        SourceMapGenerator: Ms
+      } = tM, {
+        existsSync: qs,
+        readFileSync: Ps
+      } = tM, {
+        dirname: as,
+        join: Ys
+      } = tM;
+      class bs {
+        constructor(ss, Ms) {
+          if (!1 === Ms.map) return;
+          this.loadAnnotation(ss), this.inline = this.startWith(this.annotation, "data:");
+          let qs = Ms.map ? Ms.map.prev : void 0,
+            Ps = this.loadMap(Ms.from, qs);
+          !this.mapFile && Ms.from && (this.mapFile = Ms.from), this.mapFile && (this.root = as(this.mapFile)), Ps && (this.text = Ps)
         }
         consumer() {
-          return this.consumerCache || (this.consumerCache = new FF(this.text)), this.consumerCache
+          return this.consumerCache || (this.consumerCache = new ss(this.text)), this.consumerCache
         }
-        decodeInline(FF) {
-          if (/^data:application\/json;charset=utf-?8,/.test(FF) || /^data:application\/json,/.test(FF)) return decodeURIComponent(FF.substr(RegExp.lastMatch.length));
-          if (/^data:application\/json;charset=utf-?8;base64,/.test(FF) || /^data:application\/json;base64,/.test(FF)) return cF = FF.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(cF, "base64").toString() : window.atob(cF);
-          var cF;
-          let IF = FF.match(/data:application\/json;([^,]+),/)[1];
-          throw new Error("Unsupported source map encoding " + IF)
+        decodeInline(ss) {
+          if (/^data:application\/json;charset=utf-?8,/.test(ss) || /^data:application\/json,/.test(ss)) return decodeURIComponent(ss.substr(RegExp.lastMatch.length));
+          if (/^data:application\/json;charset=utf-?8;base64,/.test(ss) || /^data:application\/json;base64,/.test(ss)) return Ms = ss.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(Ms, "base64").toString() : window.atob(Ms);
+          var Ms;
+          let qs = ss.match(/data:application\/json;([^,]+),/)[1];
+          throw new Error("Unsupported source map encoding " + qs)
         }
-        getAnnotationURL(FF) {
-          return FF.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
+        getAnnotationURL(ss) {
+          return ss.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
         }
-        isMap(FF) {
-          return "object" === typeof FF && ("string" === typeof FF.mappings || "string" === typeof FF._mappings || Array.isArray(FF.sections))
+        isMap(ss) {
+          return "object" === typeof ss && ("string" === typeof ss.mappings || "string" === typeof ss._mappings || Array.isArray(ss.sections))
         }
-        loadAnnotation(FF) {
-          let cF = FF.match(/\/\*\s*# sourceMappingURL=/gm);
-          if (!cF) return;
-          let IF = FF.lastIndexOf(cF.pop()),
-            KF = FF.indexOf("*/", IF);
-          IF > -1 && KF > -1 && (this.annotation = this.getAnnotationURL(FF.substring(IF, KF)))
+        loadAnnotation(ss) {
+          let Ms = ss.match(/\/\*\s*# sourceMappingURL=/gm);
+          if (!Ms) return;
+          let qs = ss.lastIndexOf(Ms.pop()),
+            Ps = ss.indexOf("*/", qs);
+          qs > -1 && Ps > -1 && (this.annotation = this.getAnnotationURL(ss.substring(qs, Ps)))
         }
-        loadFile(FF) {
-          if (this.root = sF(FF), IF(FF)) return this.mapFile = FF, KF(FF, "utf-8").toString().trim()
+        loadFile(ss) {
+          if (this.root = as(ss), qs(ss)) return this.mapFile = ss, Ps(ss, "utf-8").toString().trim()
         }
-        loadMap(IF, KF) {
-          if (!1 === KF) return !1;
-          if (KF) {
-            if ("string" === typeof KF) return KF;
-            if ("function" !== typeof KF) {
-              if (KF instanceof FF) return cF.fromSourceMap(KF).toString();
-              if (KF instanceof cF) return KF.toString();
-              if (this.isMap(KF)) return JSON.stringify(KF);
-              throw new Error("Unsupported previous source map format: " + KF.toString())
+        loadMap(qs, Ps) {
+          if (!1 === Ps) return !1;
+          if (Ps) {
+            if ("string" === typeof Ps) return Ps;
+            if ("function" !== typeof Ps) {
+              if (Ps instanceof ss) return Ms.fromSourceMap(Ps).toString();
+              if (Ps instanceof Ms) return Ps.toString();
+              if (this.isMap(Ps)) return JSON.stringify(Ps);
+              throw new Error("Unsupported previous source map format: " + Ps.toString())
             } {
-              let FF = KF(IF);
-              if (FF) {
-                let cF = this.loadFile(FF);
-                if (!cF) throw new Error("Unable to load previous source map: " + FF.toString());
-                return cF
+              let ss = Ps(qs);
+              if (ss) {
+                let Ms = this.loadFile(ss);
+                if (!Ms) throw new Error("Unable to load previous source map: " + ss.toString());
+                return Ms
               }
             }
           } else {
             if (this.inline) return this.decodeInline(this.annotation);
             if (this.annotation) {
-              let FF = this.annotation;
-              return IF && (FF = AF(sF(IF), FF)), this.loadFile(FF)
+              let ss = this.annotation;
+              return qs && (ss = Ys(as(qs), ss)), this.loadFile(ss)
             }
           }
         }
-        startWith(FF, cF) {
-          return !!FF && FF.substr(0, cF.length) === cF
+        startWith(ss, Ms) {
+          return !!ss && ss.substr(0, Ms.length) === Ms
         }
         withContent() {
           return !!(this.consumer().sourcesContent && this.consumer().sourcesContent.length > 0)
         }
       }
-      return Pc = uF, uF.default = uF, Pc
+      return xM = bs, bs.default = bs, xM
     }
 
-    function aI() {
-      if (Xc) return dc;
-      Xc = 1;
+    function Iq() {
+      if (lM) return TM;
+      lM = 1;
       let {
-        SourceMapConsumer: FF,
-        SourceMapGenerator: cF
-      } = Jc, {
-        fileURLToPath: IF,
-        pathToFileURL: KF
-      } = Jc, {
-        isAbsolute: sF,
-        resolve: AF
-      } = Jc, {
-        nanoid: uF
-      } = CI(), iF = Jc, bF = tc(), oF = xI(), rF = Symbol("fromOffsetCache"), GF = Boolean(FF && cF), kF = Boolean(AF && sF);
-      class QF {
-        constructor(FF) {
-          let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (null === FF || "undefined" === typeof FF || "object" === typeof FF && !FF.toString) throw new Error(`PostCSS received ${FF} instead of CSS string`);
-          if (this.css = FF.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, cF.from && (!kF || /^\w+:\/\//.test(cF.from) || sF(cF.from) ? this.file = cF.from : this.file = AF(cF.from)), kF && GF) {
-            let FF = new oF(this.css, cF);
-            if (FF.text) {
-              this.map = FF;
-              let cF = FF.consumer().file;
-              !this.file && cF && (this.file = this.mapResolve(cF))
+        SourceMapConsumer: ss,
+        SourceMapGenerator: Ms
+      } = tM, {
+        fileURLToPath: qs,
+        pathToFileURL: Ps
+      } = tM, {
+        isAbsolute: as,
+        resolve: Ys
+      } = tM, {
+        nanoid: bs
+      } = Kq(), gs = tM, vs = UM(), Fs = nq(), zs = Symbol("fromOffsetCache"), Xs = Boolean(ss && Ms), ds = Boolean(Ys && as);
+      class os {
+        constructor(ss) {
+          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (null === ss || "undefined" === typeof ss || "object" === typeof ss && !ss.toString) throw new Error(`PostCSS received ${ss} instead of CSS string`);
+          if (this.css = ss.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, Ms.from && (!ds || /^\w+:\/\//.test(Ms.from) || as(Ms.from) ? this.file = Ms.from : this.file = Ys(Ms.from)), ds && Xs) {
+            let ss = new Fs(this.css, Ms);
+            if (ss.text) {
+              this.map = ss;
+              let Ms = ss.consumer().file;
+              !this.file && Ms && (this.file = this.mapResolve(Ms))
             }
           }
-          this.file || (this.id = "<input css " + uF(6) + ">"), this.map && (this.map.file = this.from)
+          this.file || (this.id = "<input css " + bs(6) + ">"), this.map && (this.map.file = this.from)
         }
-        error(FF, cF, IF) {
-          let sF, AF, uF, iF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-          if (cF && "object" === typeof cF) {
-            let FF = cF,
-              KF = IF;
-            if ("number" === typeof FF.offset) {
-              let KF = this.fromOffset(FF.offset);
-              cF = KF.line, IF = KF.col
-            } else cF = FF.line, IF = FF.column;
-            if ("number" === typeof KF.offset) {
-              let FF = this.fromOffset(KF.offset);
-              AF = FF.line, uF = FF.col
-            } else AF = KF.line, uF = KF.column
-          } else if (!IF) {
-            let FF = this.fromOffset(cF);
-            cF = FF.line, IF = FF.col
+        error(ss, Ms, qs) {
+          let as, Ys, bs, gs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+          if (Ms && "object" === typeof Ms) {
+            let ss = Ms,
+              Ps = qs;
+            if ("number" === typeof ss.offset) {
+              let Ps = this.fromOffset(ss.offset);
+              Ms = Ps.line, qs = Ps.col
+            } else Ms = ss.line, qs = ss.column;
+            if ("number" === typeof Ps.offset) {
+              let ss = this.fromOffset(Ps.offset);
+              Ys = ss.line, bs = ss.col
+            } else Ys = Ps.line, bs = Ps.column
+          } else if (!qs) {
+            let ss = this.fromOffset(Ms);
+            Ms = ss.line, qs = ss.col
           }
-          let oF = this.origin(cF, IF, AF, uF);
-          return sF = oF ? new bF(FF, void 0 === oF.endLine ? oF.line : {
-            column: oF.column,
-            line: oF.line
-          }, void 0 === oF.endLine ? oF.column : {
-            column: oF.endColumn,
-            line: oF.endLine
-          }, oF.source, oF.file, iF.plugin) : new bF(FF, void 0 === AF ? cF : {
-            column: IF,
-            line: cF
-          }, void 0 === AF ? IF : {
-            column: uF,
-            line: AF
-          }, this.css, this.file, iF.plugin), sF.input = {
-            column: IF,
-            endColumn: uF,
-            endLine: AF,
-            line: cF,
+          let Fs = this.origin(Ms, qs, Ys, bs);
+          return as = Fs ? new vs(ss, void 0 === Fs.endLine ? Fs.line : {
+            column: Fs.column,
+            line: Fs.line
+          }, void 0 === Fs.endLine ? Fs.column : {
+            column: Fs.endColumn,
+            line: Fs.endLine
+          }, Fs.source, Fs.file, gs.plugin) : new vs(ss, void 0 === Ys ? Ms : {
+            column: qs,
+            line: Ms
+          }, void 0 === Ys ? qs : {
+            column: bs,
+            line: Ys
+          }, this.css, this.file, gs.plugin), as.input = {
+            column: qs,
+            endColumn: bs,
+            endLine: Ys,
+            line: Ms,
             source: this.css
-          }, this.file && (KF && (sF.input.url = KF(this.file).toString()), sF.input.file = this.file), sF
+          }, this.file && (Ps && (as.input.url = Ps(this.file).toString()), as.input.file = this.file), as
         }
-        fromOffset(FF) {
-          let cF, IF;
-          if (this[rF]) IF = this[rF];
+        fromOffset(ss) {
+          let Ms, qs;
+          if (this[zs]) qs = this[zs];
           else {
-            let FF = this.css.split("\n");
-            IF = new Array(FF.length);
-            let cF = 0;
-            for (let KF = 0, sF = FF.length; KF < sF; KF++) IF[KF] = cF, cF += FF[KF].length + 1;
-            this[rF] = IF
+            let ss = this.css.split("\n");
+            qs = new Array(ss.length);
+            let Ms = 0;
+            for (let Ps = 0, as = ss.length; Ps < as; Ps++) qs[Ps] = Ms, Ms += ss[Ps].length + 1;
+            this[zs] = qs
           }
-          cF = IF[IF.length - 1];
-          let KF = 0;
-          if (FF >= cF) KF = IF.length - 1;
+          Ms = qs[qs.length - 1];
+          let Ps = 0;
+          if (ss >= Ms) Ps = qs.length - 1;
           else {
-            let cF, sF = IF.length - 2;
-            for (; KF < sF;)
-              if (cF = KF + (sF - KF >> 1), FF < IF[cF]) sF = cF - 1;
+            let Ms, as = qs.length - 2;
+            for (; Ps < as;)
+              if (Ms = Ps + (as - Ps >> 1), ss < qs[Ms]) as = Ms - 1;
               else {
-                if (!(FF >= IF[cF + 1])) {
-                  KF = cF;
+                if (!(ss >= qs[Ms + 1])) {
+                  Ps = Ms;
                   break
                 }
-                KF = cF + 1
+                Ps = Ms + 1
               }
           }
           return {
-            col: FF - IF[KF] + 1,
-            line: KF + 1
+            col: ss - qs[Ps] + 1,
+            line: Ps + 1
           }
         }
-        mapResolve(FF) {
-          return /^\w+:\/\//.test(FF) ? FF : AF(this.map.consumer().sourceRoot || this.map.root || ".", FF)
+        mapResolve(ss) {
+          return /^\w+:\/\//.test(ss) ? ss : Ys(this.map.consumer().sourceRoot || this.map.root || ".", ss)
         }
-        origin(FF, cF, AF, uF) {
+        origin(ss, Ms, Ys, bs) {
           if (!this.map) return !1;
-          let iF, bF, oF = this.map.consumer(),
-            rF = oF.originalPositionFor({
-              column: cF,
-              line: FF
+          let gs, vs, Fs = this.map.consumer(),
+            zs = Fs.originalPositionFor({
+              column: Ms,
+              line: ss
             });
-          if (!rF.source) return !1;
-          "number" === typeof AF && (iF = oF.originalPositionFor({
-            column: uF,
-            line: AF
-          })), bF = sF(rF.source) ? KF(rF.source) : new URL(rF.source, this.map.consumer().sourceRoot || KF(this.map.mapFile));
-          let GF = {
-            column: rF.column,
-            endColumn: iF && iF.column,
-            endLine: iF && iF.line,
-            line: rF.line,
-            url: bF.toString()
+          if (!zs.source) return !1;
+          "number" === typeof Ys && (gs = Fs.originalPositionFor({
+            column: bs,
+            line: Ys
+          })), vs = as(zs.source) ? Ps(zs.source) : new URL(zs.source, this.map.consumer().sourceRoot || Ps(this.map.mapFile));
+          let Xs = {
+            column: zs.column,
+            endColumn: gs && gs.column,
+            endLine: gs && gs.line,
+            line: zs.line,
+            url: vs.toString()
           };
-          if ("file:" === bF.protocol) {
-            if (!IF) throw new Error("file: protocol is not available in this PostCSS build");
-            GF.file = IF(bF)
+          if ("file:" === vs.protocol) {
+            if (!qs) throw new Error("file: protocol is not available in this PostCSS build");
+            Xs.file = qs(vs)
           }
-          let kF = oF.sourceContentFor(rF.source);
-          return kF && (GF.source = kF), GF
+          let ds = Fs.sourceContentFor(zs.source);
+          return ds && (Xs.source = ds), Xs
         }
         toJSON() {
-          let FF = {};
-          for (let cF of ["hasBOM", "css", "file", "id"]) null != this[cF] && (FF[cF] = this[cF]);
-          return this.map && (FF.map = {
+          let ss = {};
+          for (let Ms of ["hasBOM", "css", "file", "id"]) null != this[Ms] && (ss[Ms] = this[Ms]);
+          return this.map && (ss.map = {
             ...this.map
-          }, FF.map.consumerCache && (FF.map.consumerCache = void 0)), FF
+          }, ss.map.consumerCache && (ss.map.consumerCache = void 0)), ss
         }
         get from() {
           return this.file || this.id
         }
       }
-      return dc = QF, QF.default = QF, iF && iF.registerInput && iF.registerInput(QF), dc
+      return TM = os, os.default = os, gs && gs.registerInput && gs.registerInput(os), TM
     }
 
-    function qI() {
-      if (lc) return yc;
-      lc = 1;
+    function kq() {
+      if (fM) return AM;
+      fM = 1;
       let {
-        SourceMapConsumer: FF,
-        SourceMapGenerator: cF
-      } = Jc, {
-        dirname: IF,
-        relative: KF,
-        resolve: sF,
-        sep: AF
-      } = Jc, {
-        pathToFileURL: uF
-      } = Jc, iF = aI(), bF = Boolean(FF && cF), oF = Boolean(IF && sF && KF && AF);
-      return yc = class {
-        constructor(FF, cF, IF, KF) {
-          this.stringify = FF, this.mapOpts = IF.map || {}, this.root = cF, this.opts = IF, this.css = KF, this.originalCSS = KF, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
+        SourceMapConsumer: ss,
+        SourceMapGenerator: Ms
+      } = tM, {
+        dirname: qs,
+        relative: Ps,
+        resolve: as,
+        sep: Ys
+      } = tM, {
+        pathToFileURL: bs
+      } = tM, gs = Iq(), vs = Boolean(ss && Ms), Fs = Boolean(qs && as && Ps && Ys);
+      return AM = class {
+        constructor(ss, Ms, qs, Ps) {
+          this.stringify = ss, this.mapOpts = qs.map || {}, this.root = Ms, this.opts = qs, this.css = Ps, this.originalCSS = Ps, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
         }
         addAnnotation() {
-          let FF;
-          FF = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
-          let cF = "\n";
-          this.css.includes("\r\n") && (cF = "\r\n"), this.css += cF + "/*# sourceMappingURL=" + FF + " */"
+          let ss;
+          ss = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
+          let Ms = "\n";
+          this.css.includes("\r\n") && (Ms = "\r\n"), this.css += Ms + "/*# sourceMappingURL=" + ss + " */"
         }
         applyPrevMaps() {
-          for (let cF of this.previous()) {
-            let KF, sF = this.toUrl(this.path(cF.file)),
-              AF = cF.root || IF(cF.file);
-            !1 === this.mapOpts.sourcesContent ? (KF = new FF(cF.text), KF.sourcesContent && (KF.sourcesContent = null)) : KF = cF.consumer(), this.map.applySourceMap(KF, sF, this.toUrl(this.path(AF)))
+          for (let Ms of this.previous()) {
+            let Ps, as = this.toUrl(this.path(Ms.file)),
+              Ys = Ms.root || qs(Ms.file);
+            !1 === this.mapOpts.sourcesContent ? (Ps = new ss(Ms.text), Ps.sourcesContent && (Ps.sourcesContent = null)) : Ps = Ms.consumer(), this.map.applySourceMap(Ps, as, this.toUrl(this.path(Ys)))
           }
         }
         clearAnnotation() {
           if (!1 !== this.mapOpts.annotation)
             if (this.root) {
-              let FF;
-              for (let cF = this.root.nodes.length - 1; cF >= 0; cF--) FF = this.root.nodes[cF], "comment" === FF.type && 0 === FF.text.indexOf("# sourceMappingURL=") && this.root.removeChild(cF)
+              let ss;
+              for (let Ms = this.root.nodes.length - 1; Ms >= 0; Ms--) ss = this.root.nodes[Ms], "comment" === ss.type && 0 === ss.text.indexOf("# sourceMappingURL=") && this.root.removeChild(Ms)
             } else this.css && (this.css = this.css.replace(/\n*?\/\*#[\S\s]*?\*\/$/gm, ""))
         }
         generate() {
-          if (this.clearAnnotation(), oF && bF && this.isMap()) return this.generateMap();
+          if (this.clearAnnotation(), Fs && vs && this.isMap()) return this.generateMap();
           {
-            let FF = "";
-            return this.stringify(this.root, (cF => {
-              FF += cF
-            })), [FF]
+            let ss = "";
+            return this.stringify(this.root, (Ms => {
+              ss += Ms
+            })), [ss]
           }
         }
         generateMap() {
           if (this.root) this.generateString();
           else if (1 === this.previous().length) {
-            let FF = this.previous()[0].consumer();
-            FF.file = this.outputFile(), this.map = cF.fromSourceMap(FF, {
+            let ss = this.previous()[0].consumer();
+            ss.file = this.outputFile(), this.map = Ms.fromSourceMap(ss, {
               ignoreInvalidMapping: !0
             })
-          } else this.map = new cF({
+          } else this.map = new Ms({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           }), this.map.addMapping({
@@ -1817,14 +1817,14 @@ export const modules = {
           return this.isSourcesContent() && this.setSourcesContent(), this.root && this.previous().length > 0 && this.applyPrevMaps(), this.isAnnotation() && this.addAnnotation(), this.isInline() ? [this.css] : [this.css, this.map]
         }
         generateString() {
-          this.css = "", this.map = new cF({
+          this.css = "", this.map = new Ms({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           });
-          let FF, IF, KF = 1,
-            sF = 1,
-            AF = "<no source>",
-            uF = {
+          let ss, qs, Ps = 1,
+            as = 1,
+            Ys = "<no source>",
+            bs = {
               generated: {
                 column: 0,
                 line: 0
@@ -1835,281 +1835,281 @@ export const modules = {
               },
               source: ""
             };
-          this.stringify(this.root, ((cF, iF, bF) => {
-            if (this.css += cF, iF && "end" !== bF && (uF.generated.line = KF, uF.generated.column = sF - 1, iF.source && iF.source.start ? (uF.source = this.sourcePath(iF), uF.original.line = iF.source.start.line, uF.original.column = iF.source.start.column - 1, this.map.addMapping(uF)) : (uF.source = AF, uF.original.line = 1, uF.original.column = 0, this.map.addMapping(uF))), FF = cF.match(/\n/g), FF ? (KF += FF.length, IF = cF.lastIndexOf("\n"), sF = cF.length - IF) : sF += cF.length, iF && "start" !== bF) {
-              let FF = iF.parent || {
+          this.stringify(this.root, ((Ms, gs, vs) => {
+            if (this.css += Ms, gs && "end" !== vs && (bs.generated.line = Ps, bs.generated.column = as - 1, gs.source && gs.source.start ? (bs.source = this.sourcePath(gs), bs.original.line = gs.source.start.line, bs.original.column = gs.source.start.column - 1, this.map.addMapping(bs)) : (bs.source = Ys, bs.original.line = 1, bs.original.column = 0, this.map.addMapping(bs))), ss = Ms.match(/\n/g), ss ? (Ps += ss.length, qs = Ms.lastIndexOf("\n"), as = Ms.length - qs) : as += Ms.length, gs && "start" !== vs) {
+              let ss = gs.parent || {
                 raws: {}
               };
-              ("decl" === iF.type || "atrule" === iF.type && !iF.nodes) && iF === FF.last && !FF.raws.semicolon || (iF.source && iF.source.end ? (uF.source = this.sourcePath(iF), uF.original.line = iF.source.end.line, uF.original.column = iF.source.end.column - 1, uF.generated.line = KF, uF.generated.column = sF - 2, this.map.addMapping(uF)) : (uF.source = AF, uF.original.line = 1, uF.original.column = 0, uF.generated.line = KF, uF.generated.column = sF - 1, this.map.addMapping(uF)))
+              ("decl" === gs.type || "atrule" === gs.type && !gs.nodes) && gs === ss.last && !ss.raws.semicolon || (gs.source && gs.source.end ? (bs.source = this.sourcePath(gs), bs.original.line = gs.source.end.line, bs.original.column = gs.source.end.column - 1, bs.generated.line = Ps, bs.generated.column = as - 2, this.map.addMapping(bs)) : (bs.source = Ys, bs.original.line = 1, bs.original.column = 0, bs.generated.line = Ps, bs.generated.column = as - 1, this.map.addMapping(bs)))
             }
           }))
         }
         isAnnotation() {
-          return !!this.isInline() || ("undefined" !== typeof this.mapOpts.annotation ? this.mapOpts.annotation : !this.previous().length || this.previous().some((FF => FF.annotation)))
+          return !!this.isInline() || ("undefined" !== typeof this.mapOpts.annotation ? this.mapOpts.annotation : !this.previous().length || this.previous().some((ss => ss.annotation)))
         }
         isInline() {
           if ("undefined" !== typeof this.mapOpts.inline) return this.mapOpts.inline;
-          let FF = this.mapOpts.annotation;
-          return ("undefined" === typeof FF || !0 === FF) && (!this.previous().length || this.previous().some((FF => FF.inline)))
+          let ss = this.mapOpts.annotation;
+          return ("undefined" === typeof ss || !0 === ss) && (!this.previous().length || this.previous().some((ss => ss.inline)))
         }
         isMap() {
           return "undefined" !== typeof this.opts.map ? !!this.opts.map : this.previous().length > 0
         }
         isSourcesContent() {
-          return "undefined" !== typeof this.mapOpts.sourcesContent ? this.mapOpts.sourcesContent : !this.previous().length || this.previous().some((FF => FF.withContent()))
+          return "undefined" !== typeof this.mapOpts.sourcesContent ? this.mapOpts.sourcesContent : !this.previous().length || this.previous().some((ss => ss.withContent()))
         }
         outputFile() {
           return this.opts.to ? this.path(this.opts.to) : this.opts.from ? this.path(this.opts.from) : "to.css"
         }
-        path(FF) {
-          if (this.mapOpts.absolute) return FF;
-          if (60 === FF.charCodeAt(0)) return FF;
-          if (/^\w+:\/\//.test(FF)) return FF;
-          let cF = this.memoizedPaths.get(FF);
-          if (cF) return cF;
-          let AF = this.opts.to ? IF(this.opts.to) : ".";
-          "string" === typeof this.mapOpts.annotation && (AF = IF(sF(AF, this.mapOpts.annotation)));
-          let uF = KF(AF, FF);
-          return this.memoizedPaths.set(FF, uF), uF
+        path(ss) {
+          if (this.mapOpts.absolute) return ss;
+          if (60 === ss.charCodeAt(0)) return ss;
+          if (/^\w+:\/\//.test(ss)) return ss;
+          let Ms = this.memoizedPaths.get(ss);
+          if (Ms) return Ms;
+          let Ys = this.opts.to ? qs(this.opts.to) : ".";
+          "string" === typeof this.mapOpts.annotation && (Ys = qs(as(Ys, this.mapOpts.annotation)));
+          let bs = Ps(Ys, ss);
+          return this.memoizedPaths.set(ss, bs), bs
         }
         previous() {
           if (!this.previousMaps)
-            if (this.previousMaps = [], this.root) this.root.walk((FF => {
-              if (FF.source && FF.source.input.map) {
-                let cF = FF.source.input.map;
-                this.previousMaps.includes(cF) || this.previousMaps.push(cF)
+            if (this.previousMaps = [], this.root) this.root.walk((ss => {
+              if (ss.source && ss.source.input.map) {
+                let Ms = ss.source.input.map;
+                this.previousMaps.includes(Ms) || this.previousMaps.push(Ms)
               }
             }));
             else {
-              let FF = new iF(this.originalCSS, this.opts);
-              FF.map && this.previousMaps.push(FF.map)
+              let ss = new gs(this.originalCSS, this.opts);
+              ss.map && this.previousMaps.push(ss.map)
             } return this.previousMaps
         }
         setSourcesContent() {
-          let FF = {};
-          if (this.root) this.root.walk((cF => {
-            if (cF.source) {
-              let IF = cF.source.input.from;
-              if (IF && !FF[IF]) {
-                FF[IF] = !0;
-                let KF = this.usesFileUrls ? this.toFileUrl(IF) : this.toUrl(this.path(IF));
-                this.map.setSourceContent(KF, cF.source.input.css)
+          let ss = {};
+          if (this.root) this.root.walk((Ms => {
+            if (Ms.source) {
+              let qs = Ms.source.input.from;
+              if (qs && !ss[qs]) {
+                ss[qs] = !0;
+                let Ps = this.usesFileUrls ? this.toFileUrl(qs) : this.toUrl(this.path(qs));
+                this.map.setSourceContent(Ps, Ms.source.input.css)
               }
             }
           }));
           else if (this.css) {
-            let FF = this.opts.from ? this.toUrl(this.path(this.opts.from)) : "<no source>";
-            this.map.setSourceContent(FF, this.css)
+            let ss = this.opts.from ? this.toUrl(this.path(this.opts.from)) : "<no source>";
+            this.map.setSourceContent(ss, this.css)
           }
         }
-        sourcePath(FF) {
-          return this.mapOpts.from ? this.toUrl(this.mapOpts.from) : this.usesFileUrls ? this.toFileUrl(FF.source.input.from) : this.toUrl(this.path(FF.source.input.from))
+        sourcePath(ss) {
+          return this.mapOpts.from ? this.toUrl(this.mapOpts.from) : this.usesFileUrls ? this.toFileUrl(ss.source.input.from) : this.toUrl(this.path(ss.source.input.from))
         }
-        toBase64(FF) {
-          return Buffer ? Buffer.from(FF).toString("base64") : window.btoa(unescape(encodeURIComponent(FF)))
+        toBase64(ss) {
+          return Buffer ? Buffer.from(ss).toString("base64") : window.btoa(unescape(encodeURIComponent(ss)))
         }
-        toFileUrl(FF) {
-          let cF = this.memoizedFileURLs.get(FF);
-          if (cF) return cF;
-          if (uF) {
-            let cF = uF(FF).toString();
-            return this.memoizedFileURLs.set(FF, cF), cF
+        toFileUrl(ss) {
+          let Ms = this.memoizedFileURLs.get(ss);
+          if (Ms) return Ms;
+          if (bs) {
+            let Ms = bs(ss).toString();
+            return this.memoizedFileURLs.set(ss, Ms), Ms
           }
           throw new Error("`map.absolute` option is not available in this PostCSS build")
         }
-        toUrl(FF) {
-          let cF = this.memoizedURLs.get(FF);
-          if (cF) return cF;
-          "\\" === AF && (FF = FF.replace(/\\/g, "/"));
-          let IF = encodeURI(FF).replace(/[#?]/g, encodeURIComponent);
-          return this.memoizedURLs.set(FF, IF), IF
+        toUrl(ss) {
+          let Ms = this.memoizedURLs.get(ss);
+          if (Ms) return Ms;
+          "\\" === Ys && (ss = ss.replace(/\\/g, "/"));
+          let qs = encodeURI(ss).replace(/[#?]/g, encodeURIComponent);
+          return this.memoizedURLs.set(ss, qs), qs
         }
       }
     }
 
-    function PI() {
-      if (Oc) return Hc;
-      Oc = 1;
-      let FF = DI();
-      class cF extends FF {
-        constructor(FF) {
-          super(FF), this.type = "comment"
+    function xq() {
+      if (yM) return RM;
+      yM = 1;
+      let ss = pq();
+      class Ms extends ss {
+        constructor(ss) {
+          super(ss), this.type = "comment"
         }
       }
-      return Hc = cF, cF.default = cF, Hc
+      return RM = Ms, Ms.default = Ms, RM
     }
 
-    function TI() {
-      if (hc) return Uc;
-      hc = 1;
-      let FF, cF, IF, KF, {
-          isClean: sF,
-          my: AF
-        } = fI(),
-        uF = LI(),
-        iF = PI(),
-        bF = DI();
+    function Lq() {
+      if (eM) return CM;
+      eM = 1;
+      let ss, Ms, qs, Ps, {
+          isClean: as,
+          my: Ys
+        } = Eq(),
+        bs = Hq(),
+        gs = xq(),
+        vs = pq();
 
-      function oF(FF) {
-        return FF.map((FF => (FF.nodes && (FF.nodes = oF(FF.nodes)), delete FF.source, FF)))
+      function Fs(ss) {
+        return ss.map((ss => (ss.nodes && (ss.nodes = Fs(ss.nodes)), delete ss.source, ss)))
       }
 
-      function rF(FF) {
-        if (FF[sF] = !1, FF.proxyOf.nodes)
-          for (let cF of FF.proxyOf.nodes) rF(cF)
+      function zs(ss) {
+        if (ss[as] = !1, ss.proxyOf.nodes)
+          for (let Ms of ss.proxyOf.nodes) zs(Ms)
       }
-      class GF extends bF {
+      class Xs extends vs {
         append() {
-          for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-          for (let KF of cF) {
-            let FF = this.normalize(KF, this.last);
-            for (let cF of FF) this.proxyOf.nodes.push(cF)
+          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+          for (let Ps of Ms) {
+            let ss = this.normalize(Ps, this.last);
+            for (let Ms of ss) this.proxyOf.nodes.push(Ms)
           }
           return this.markDirty(), this
         }
-        cleanRaws(FF) {
-          if (super.cleanRaws(FF), this.nodes)
-            for (let cF of this.nodes) cF.cleanRaws(FF)
+        cleanRaws(ss) {
+          if (super.cleanRaws(ss), this.nodes)
+            for (let Ms of this.nodes) Ms.cleanRaws(ss)
         }
-        each(FF) {
+        each(ss) {
           if (!this.proxyOf.nodes) return;
-          let cF, IF, KF = this.getIterator();
-          for (; this.indexes[KF] < this.proxyOf.nodes.length && (cF = this.indexes[KF], IF = FF(this.proxyOf.nodes[cF], cF), !1 !== IF);) this.indexes[KF] += 1;
-          return delete this.indexes[KF], IF
+          let Ms, qs, Ps = this.getIterator();
+          for (; this.indexes[Ps] < this.proxyOf.nodes.length && (Ms = this.indexes[Ps], qs = ss(this.proxyOf.nodes[Ms], Ms), !1 !== qs);) this.indexes[Ps] += 1;
+          return delete this.indexes[Ps], qs
         }
-        every(FF) {
-          return this.nodes.every(FF)
+        every(ss) {
+          return this.nodes.every(ss)
         }
         getIterator() {
           this.lastEach || (this.lastEach = 0), this.indexes || (this.indexes = {}), this.lastEach += 1;
-          let FF = this.lastEach;
-          return this.indexes[FF] = 0, FF
+          let ss = this.lastEach;
+          return this.indexes[ss] = 0, ss
         }
         getProxyProcessor() {
           return {
-            get: (FF, cF) => "proxyOf" === cF ? FF : FF[cF] ? "each" === cF || "string" === typeof cF && cF.startsWith("walk") ? function() {
-              for (var IF = arguments.length, KF = new Array(IF), sF = 0; sF < IF; sF++) KF[sF] = arguments[sF];
-              return FF[cF](...KF.map((FF => "function" === typeof FF ? (cF, IF) => FF(cF.toProxy(), IF) : FF)))
-            } : "every" === cF || "some" === cF ? IF => FF[cF]((function(FF) {
-              for (var cF = arguments.length, KF = new Array(cF > 1 ? cF - 1 : 0), sF = 1; sF < cF; sF++) KF[sF - 1] = arguments[sF];
-              return IF(FF.toProxy(), ...KF)
-            })) : "root" === cF ? () => FF.root().toProxy() : "nodes" === cF ? FF.nodes.map((FF => FF.toProxy())) : "first" === cF || "last" === cF ? FF[cF].toProxy() : FF[cF] : FF[cF],
-            set: (FF, cF, IF) => (FF[cF] === IF || (FF[cF] = IF, "name" !== cF && "params" !== cF && "selector" !== cF || FF.markDirty()), !0)
+            get: (ss, Ms) => "proxyOf" === Ms ? ss : ss[Ms] ? "each" === Ms || "string" === typeof Ms && Ms.startsWith("walk") ? function() {
+              for (var qs = arguments.length, Ps = new Array(qs), as = 0; as < qs; as++) Ps[as] = arguments[as];
+              return ss[Ms](...Ps.map((ss => "function" === typeof ss ? (Ms, qs) => ss(Ms.toProxy(), qs) : ss)))
+            } : "every" === Ms || "some" === Ms ? qs => ss[Ms]((function(ss) {
+              for (var Ms = arguments.length, Ps = new Array(Ms > 1 ? Ms - 1 : 0), as = 1; as < Ms; as++) Ps[as - 1] = arguments[as];
+              return qs(ss.toProxy(), ...Ps)
+            })) : "root" === Ms ? () => ss.root().toProxy() : "nodes" === Ms ? ss.nodes.map((ss => ss.toProxy())) : "first" === Ms || "last" === Ms ? ss[Ms].toProxy() : ss[Ms] : ss[Ms],
+            set: (ss, Ms, qs) => (ss[Ms] === qs || (ss[Ms] = qs, "name" !== Ms && "params" !== Ms && "selector" !== Ms || ss.markDirty()), !0)
           }
         }
-        index(FF) {
-          return "number" === typeof FF ? FF : (FF.proxyOf && (FF = FF.proxyOf), this.proxyOf.nodes.indexOf(FF))
+        index(ss) {
+          return "number" === typeof ss ? ss : (ss.proxyOf && (ss = ss.proxyOf), this.proxyOf.nodes.indexOf(ss))
         }
-        insertAfter(FF, cF) {
-          let IF, KF = this.index(FF),
-            sF = this.normalize(cF, this.proxyOf.nodes[KF]).reverse();
-          KF = this.index(FF);
-          for (let AF of sF) this.proxyOf.nodes.splice(KF + 1, 0, AF);
-          for (let AF in this.indexes) IF = this.indexes[AF], KF < IF && (this.indexes[AF] = IF + sF.length);
+        insertAfter(ss, Ms) {
+          let qs, Ps = this.index(ss),
+            as = this.normalize(Ms, this.proxyOf.nodes[Ps]).reverse();
+          Ps = this.index(ss);
+          for (let Ys of as) this.proxyOf.nodes.splice(Ps + 1, 0, Ys);
+          for (let Ys in this.indexes) qs = this.indexes[Ys], Ps < qs && (this.indexes[Ys] = qs + as.length);
           return this.markDirty(), this
         }
-        insertBefore(FF, cF) {
-          let IF, KF = this.index(FF),
-            sF = 0 === KF && "prepend",
-            AF = this.normalize(cF, this.proxyOf.nodes[KF], sF).reverse();
-          KF = this.index(FF);
-          for (let uF of AF) this.proxyOf.nodes.splice(KF, 0, uF);
-          for (let uF in this.indexes) IF = this.indexes[uF], KF <= IF && (this.indexes[uF] = IF + AF.length);
+        insertBefore(ss, Ms) {
+          let qs, Ps = this.index(ss),
+            as = 0 === Ps && "prepend",
+            Ys = this.normalize(Ms, this.proxyOf.nodes[Ps], as).reverse();
+          Ps = this.index(ss);
+          for (let bs of Ys) this.proxyOf.nodes.splice(Ps, 0, bs);
+          for (let bs in this.indexes) qs = this.indexes[bs], Ps <= qs && (this.indexes[bs] = qs + Ys.length);
           return this.markDirty(), this
         }
-        normalize(KF, bF) {
-          if ("string" === typeof KF) KF = oF(FF(KF).nodes);
-          else if ("undefined" === typeof KF) KF = [];
-          else if (Array.isArray(KF)) {
-            KF = KF.slice(0);
-            for (let FF of KF) FF.parent && FF.parent.removeChild(FF, "ignore")
-          } else if ("root" === KF.type && "document" !== this.type) {
-            KF = KF.nodes.slice(0);
-            for (let FF of KF) FF.parent && FF.parent.removeChild(FF, "ignore")
-          } else if (KF.type) KF = [KF];
-          else if (KF.prop) {
-            if ("undefined" === typeof KF.value) throw new Error("Value field is missed in node creation");
-            "string" !== typeof KF.value && (KF.value = String(KF.value)), KF = [new uF(KF)]
-          } else if (KF.selector) KF = [new cF(KF)];
-          else if (KF.name) KF = [new IF(KF)];
+        normalize(Ps, vs) {
+          if ("string" === typeof Ps) Ps = Fs(ss(Ps).nodes);
+          else if ("undefined" === typeof Ps) Ps = [];
+          else if (Array.isArray(Ps)) {
+            Ps = Ps.slice(0);
+            for (let ss of Ps) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if ("root" === Ps.type && "document" !== this.type) {
+            Ps = Ps.nodes.slice(0);
+            for (let ss of Ps) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if (Ps.type) Ps = [Ps];
+          else if (Ps.prop) {
+            if ("undefined" === typeof Ps.value) throw new Error("Value field is missed in node creation");
+            "string" !== typeof Ps.value && (Ps.value = String(Ps.value)), Ps = [new bs(Ps)]
+          } else if (Ps.selector) Ps = [new Ms(Ps)];
+          else if (Ps.name) Ps = [new qs(Ps)];
           else {
-            if (!KF.text) throw new Error("Unknown node type in node creation");
-            KF = [new iF(KF)]
+            if (!Ps.text) throw new Error("Unknown node type in node creation");
+            Ps = [new gs(Ps)]
           }
-          return KF.map((FF => (FF[AF] || GF.rebuild(FF), (FF = FF.proxyOf).parent && FF.parent.removeChild(FF), FF[sF] && rF(FF), "undefined" === typeof FF.raws.before && bF && "undefined" !== typeof bF.raws.before && (FF.raws.before = bF.raws.before.replace(/\S/g, "")), FF.parent = this.proxyOf, FF)))
+          return Ps.map((ss => (ss[Ys] || Xs.rebuild(ss), (ss = ss.proxyOf).parent && ss.parent.removeChild(ss), ss[as] && zs(ss), "undefined" === typeof ss.raws.before && vs && "undefined" !== typeof vs.raws.before && (ss.raws.before = vs.raws.before.replace(/\S/g, "")), ss.parent = this.proxyOf, ss)))
         }
         prepend() {
-          for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-          cF = cF.reverse();
-          for (let KF of cF) {
-            let FF = this.normalize(KF, this.first, "prepend").reverse();
-            for (let cF of FF) this.proxyOf.nodes.unshift(cF);
-            for (let cF in this.indexes) this.indexes[cF] = this.indexes[cF] + FF.length
+          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+          Ms = Ms.reverse();
+          for (let Ps of Ms) {
+            let ss = this.normalize(Ps, this.first, "prepend").reverse();
+            for (let Ms of ss) this.proxyOf.nodes.unshift(Ms);
+            for (let Ms in this.indexes) this.indexes[Ms] = this.indexes[Ms] + ss.length
           }
           return this.markDirty(), this
         }
-        push(FF) {
-          return FF.parent = this, this.proxyOf.nodes.push(FF), this
+        push(ss) {
+          return ss.parent = this, this.proxyOf.nodes.push(ss), this
         }
         removeAll() {
-          for (let FF of this.proxyOf.nodes) FF.parent = void 0;
+          for (let ss of this.proxyOf.nodes) ss.parent = void 0;
           return this.proxyOf.nodes = [], this.markDirty(), this
         }
-        removeChild(FF) {
-          let cF;
-          FF = this.index(FF), this.proxyOf.nodes[FF].parent = void 0, this.proxyOf.nodes.splice(FF, 1);
-          for (let IF in this.indexes) cF = this.indexes[IF], cF >= FF && (this.indexes[IF] = cF - 1);
+        removeChild(ss) {
+          let Ms;
+          ss = this.index(ss), this.proxyOf.nodes[ss].parent = void 0, this.proxyOf.nodes.splice(ss, 1);
+          for (let qs in this.indexes) Ms = this.indexes[qs], Ms >= ss && (this.indexes[qs] = Ms - 1);
           return this.markDirty(), this
         }
-        replaceValues(FF, cF, IF) {
-          return IF || (IF = cF, cF = {}), this.walkDecls((KF => {
-            cF.props && !cF.props.includes(KF.prop) || cF.fast && !KF.value.includes(cF.fast) || (KF.value = KF.value.replace(FF, IF))
+        replaceValues(ss, Ms, qs) {
+          return qs || (qs = Ms, Ms = {}), this.walkDecls((Ps => {
+            Ms.props && !Ms.props.includes(Ps.prop) || Ms.fast && !Ps.value.includes(Ms.fast) || (Ps.value = Ps.value.replace(ss, qs))
           })), this.markDirty(), this
         }
-        some(FF) {
-          return this.nodes.some(FF)
+        some(ss) {
+          return this.nodes.some(ss)
         }
-        walk(FF) {
-          return this.each(((cF, IF) => {
-            let KF;
+        walk(ss) {
+          return this.each(((Ms, qs) => {
+            let Ps;
             try {
-              KF = FF(cF, IF)
-            } catch (sF) {
-              throw cF.addToError(sF)
+              Ps = ss(Ms, qs)
+            } catch (as) {
+              throw Ms.addToError(as)
             }
-            return !1 !== KF && cF.walk && (KF = cF.walk(FF)), KF
+            return !1 !== Ps && Ms.walk && (Ps = Ms.walk(ss)), Ps
           }))
         }
-        walkAtRules(FF, cF) {
-          return cF ? FF instanceof RegExp ? this.walk(((IF, KF) => {
-            if ("atrule" === IF.type && FF.test(IF.name)) return cF(IF, KF)
-          })) : this.walk(((IF, KF) => {
-            if ("atrule" === IF.type && IF.name === FF) return cF(IF, KF)
-          })) : (cF = FF, this.walk(((FF, IF) => {
-            if ("atrule" === FF.type) return cF(FF, IF)
+        walkAtRules(ss, Ms) {
+          return Ms ? ss instanceof RegExp ? this.walk(((qs, Ps) => {
+            if ("atrule" === qs.type && ss.test(qs.name)) return Ms(qs, Ps)
+          })) : this.walk(((qs, Ps) => {
+            if ("atrule" === qs.type && qs.name === ss) return Ms(qs, Ps)
+          })) : (Ms = ss, this.walk(((ss, qs) => {
+            if ("atrule" === ss.type) return Ms(ss, qs)
           })))
         }
-        walkComments(FF) {
-          return this.walk(((cF, IF) => {
-            if ("comment" === cF.type) return FF(cF, IF)
+        walkComments(ss) {
+          return this.walk(((Ms, qs) => {
+            if ("comment" === Ms.type) return ss(Ms, qs)
           }))
         }
-        walkDecls(FF, cF) {
-          return cF ? FF instanceof RegExp ? this.walk(((IF, KF) => {
-            if ("decl" === IF.type && FF.test(IF.prop)) return cF(IF, KF)
-          })) : this.walk(((IF, KF) => {
-            if ("decl" === IF.type && IF.prop === FF) return cF(IF, KF)
-          })) : (cF = FF, this.walk(((FF, IF) => {
-            if ("decl" === FF.type) return cF(FF, IF)
+        walkDecls(ss, Ms) {
+          return Ms ? ss instanceof RegExp ? this.walk(((qs, Ps) => {
+            if ("decl" === qs.type && ss.test(qs.prop)) return Ms(qs, Ps)
+          })) : this.walk(((qs, Ps) => {
+            if ("decl" === qs.type && qs.prop === ss) return Ms(qs, Ps)
+          })) : (Ms = ss, this.walk(((ss, qs) => {
+            if ("decl" === ss.type) return Ms(ss, qs)
           })))
         }
-        walkRules(FF, cF) {
-          return cF ? FF instanceof RegExp ? this.walk(((IF, KF) => {
-            if ("rule" === IF.type && FF.test(IF.selector)) return cF(IF, KF)
-          })) : this.walk(((IF, KF) => {
-            if ("rule" === IF.type && IF.selector === FF) return cF(IF, KF)
-          })) : (cF = FF, this.walk(((FF, IF) => {
-            if ("rule" === FF.type) return cF(FF, IF)
+        walkRules(ss, Ms) {
+          return Ms ? ss instanceof RegExp ? this.walk(((qs, Ps) => {
+            if ("rule" === qs.type && ss.test(qs.selector)) return Ms(qs, Ps)
+          })) : this.walk(((qs, Ps) => {
+            if ("rule" === qs.type && qs.selector === ss) return Ms(qs, Ps)
+          })) : (Ms = ss, this.walk(((ss, qs) => {
+            if ("rule" === ss.type) return Ms(ss, qs)
           })))
         }
         get first() {
@@ -2119,64 +2119,64 @@ export const modules = {
           if (this.proxyOf.nodes) return this.proxyOf.nodes[this.proxyOf.nodes.length - 1]
         }
       }
-      return GF.registerParse = cF => {
-        FF = cF
-      }, GF.registerRule = FF => {
-        cF = FF
-      }, GF.registerAtRule = FF => {
-        IF = FF
-      }, GF.registerRoot = FF => {
-        KF = FF
-      }, Uc = GF, GF.default = GF, GF.rebuild = FF => {
-        "atrule" === FF.type ? Object.setPrototypeOf(FF, IF.prototype) : "rule" === FF.type ? Object.setPrototypeOf(FF, cF.prototype) : "decl" === FF.type ? Object.setPrototypeOf(FF, uF.prototype) : "comment" === FF.type ? Object.setPrototypeOf(FF, iF.prototype) : "root" === FF.type && Object.setPrototypeOf(FF, KF.prototype), FF[AF] = !0, FF.nodes && FF.nodes.forEach((FF => {
-          GF.rebuild(FF)
+      return Xs.registerParse = Ms => {
+        ss = Ms
+      }, Xs.registerRule = ss => {
+        Ms = ss
+      }, Xs.registerAtRule = ss => {
+        qs = ss
+      }, Xs.registerRoot = ss => {
+        Ps = ss
+      }, CM = Xs, Xs.default = Xs, Xs.rebuild = ss => {
+        "atrule" === ss.type ? Object.setPrototypeOf(ss, qs.prototype) : "rule" === ss.type ? Object.setPrototypeOf(ss, Ms.prototype) : "decl" === ss.type ? Object.setPrototypeOf(ss, bs.prototype) : "comment" === ss.type ? Object.setPrototypeOf(ss, gs.prototype) : "root" === ss.type && Object.setPrototypeOf(ss, Ps.prototype), ss[Ys] = !0, ss.nodes && ss.nodes.forEach((ss => {
+          Xs.rebuild(ss)
         }))
-      }, Uc
+      }, CM
     }
 
-    function dI() {
-      if (nc) return mc;
-      nc = 1;
-      let FF, cF, IF = TI();
-      class KF extends IF {
-        constructor(FF) {
+    function Tq() {
+      if (NM) return hM;
+      NM = 1;
+      let ss, Ms, qs = Lq();
+      class Ps extends qs {
+        constructor(ss) {
           super({
             type: "document",
-            ...FF
+            ...ss
           }), this.nodes || (this.nodes = [])
         }
         toResult() {
-          let IF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new FF(new cF, this, IF).stringify()
+          let qs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new Ms, this, qs).stringify()
         }
       }
-      return KF.registerLazyResult = cF => {
-        FF = cF
-      }, KF.registerProcessor = FF => {
-        cF = FF
-      }, mc = KF, KF.default = KF, mc
+      return Ps.registerLazyResult = Ms => {
+        ss = Ms
+      }, Ps.registerProcessor = ss => {
+        Ms = ss
+      }, hM = Ps, Ps.default = Ps, hM
     }
 
-    function XI() {
-      if (jc) return Zc;
-      jc = 1;
-      let FF = {};
-      return Zc = function(cF) {
-        FF[cF] || (FF[cF] = !0, "undefined" !== typeof console && console.warn && console.warn(cF))
+    function lq() {
+      if (VM) return uM;
+      VM = 1;
+      let ss = {};
+      return uM = function(Ms) {
+        ss[Ms] || (ss[Ms] = !0, "undefined" !== typeof console && console.warn && console.warn(Ms))
       }
     }
 
-    function yI() {
-      if (wc) return Nc;
-      wc = 1;
-      class FF {
-        constructor(FF) {
-          let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (this.type = "warning", this.text = FF, cF.node && cF.node.source) {
-            let FF = cF.node.rangeBy(cF);
-            this.line = FF.start.line, this.column = FF.start.column, this.endLine = FF.end.line, this.endColumn = FF.end.column
+    function Aq() {
+      if (rM) return wM;
+      rM = 1;
+      class ss {
+        constructor(ss) {
+          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (this.type = "warning", this.text = ss, Ms.node && Ms.node.source) {
+            let ss = Ms.node.rangeBy(Ms);
+            this.line = ss.start.line, this.column = ss.start.column, this.endLine = ss.end.line, this.endColumn = ss.end.column
           }
-          for (let IF in cF) this[IF] = cF[IF]
+          for (let qs in Ms) this[qs] = Ms[qs]
         }
         toString() {
           return this.node ? this.node.error(this.text, {
@@ -2186,43 +2186,43 @@ export const modules = {
           }).message : this.plugin ? this.plugin + ": " + this.text : this.text
         }
       }
-      return Nc = FF, FF.default = FF, Nc
+      return wM = ss, ss.default = ss, wM
     }
 
-    function lI() {
-      if (gc) return Ec;
-      gc = 1;
-      let FF = yI();
-      class cF {
-        constructor(FF, cF, IF) {
-          this.processor = FF, this.messages = [], this.root = cF, this.opts = IF, this.css = void 0, this.map = void 0
+    function fq() {
+      if (mM) return jM;
+      mM = 1;
+      let ss = Aq();
+      class Ms {
+        constructor(ss, Ms, qs) {
+          this.processor = ss, this.messages = [], this.root = Ms, this.opts = qs, this.css = void 0, this.map = void 0
         }
         toString() {
           return this.css
         }
-        warn(cF) {
-          let IF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          IF.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (IF.plugin = this.lastPlugin.postcssPlugin);
-          let KF = new FF(cF, IF);
-          return this.messages.push(KF), KF
+        warn(Ms) {
+          let qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          qs.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (qs.plugin = this.lastPlugin.postcssPlugin);
+          let Ps = new ss(Ms, qs);
+          return this.messages.push(Ps), Ps
         }
         warnings() {
-          return this.messages.filter((FF => "warning" === FF.type))
+          return this.messages.filter((ss => "warning" === ss.type))
         }
         get content() {
           return this.css
         }
       }
-      return Ec = cF, cF.default = cF, Ec
+      return jM = Ms, Ms.default = Ms, jM
     }
 
-    function HI() {
-      if (cI) return FI;
-      cI = 1;
-      let FF = TI();
-      class cF extends FF {
-        constructor(FF) {
-          super(FF), this.type = "atrule"
+    function Rq() {
+      if (Pq) return qq;
+      Pq = 1;
+      let ss = Lq();
+      class Ms extends ss {
+        constructor(ss) {
+          super(ss), this.type = "atrule"
         }
         append() {
           return this.proxyOf.nodes || (this.nodes = []), super.append(...arguments)
@@ -2231,224 +2231,224 @@ export const modules = {
           return this.proxyOf.nodes || (this.nodes = []), super.prepend(...arguments)
         }
       }
-      return FI = cF, cF.default = cF, FF.registerAtRule(cF), FI
+      return qq = Ms, Ms.default = Ms, ss.registerAtRule(Ms), qq
     }
 
-    function OI() {
-      if (KI) return II;
-      KI = 1;
-      let FF, cF, IF = TI();
-      class KF extends IF {
-        constructor(FF) {
-          super(FF), this.type = "root", this.nodes || (this.nodes = [])
+    function yq() {
+      if (Yq) return aq;
+      Yq = 1;
+      let ss, Ms, qs = Lq();
+      class Ps extends qs {
+        constructor(ss) {
+          super(ss), this.type = "root", this.nodes || (this.nodes = [])
         }
-        normalize(FF, cF, IF) {
-          let KF = super.normalize(FF);
-          if (cF)
-            if ("prepend" === IF) this.nodes.length > 1 ? cF.raws.before = this.nodes[1].raws.before : delete cF.raws.before;
-            else if (this.first !== cF)
-            for (let sF of KF) sF.raws.before = cF.raws.before;
-          return KF
+        normalize(ss, Ms, qs) {
+          let Ps = super.normalize(ss);
+          if (Ms)
+            if ("prepend" === qs) this.nodes.length > 1 ? Ms.raws.before = this.nodes[1].raws.before : delete Ms.raws.before;
+            else if (this.first !== Ms)
+            for (let as of Ps) as.raws.before = Ms.raws.before;
+          return Ps
         }
-        removeChild(FF, cF) {
-          let IF = this.index(FF);
-          return !cF && 0 === IF && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[IF].raws.before), super.removeChild(FF)
+        removeChild(ss, Ms) {
+          let qs = this.index(ss);
+          return !Ms && 0 === qs && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[qs].raws.before), super.removeChild(ss)
         }
         toResult() {
-          let IF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new FF(new cF, this, IF).stringify()
+          let qs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new Ms, this, qs).stringify()
         }
       }
-      return KF.registerLazyResult = cF => {
-        FF = cF
-      }, KF.registerProcessor = FF => {
-        cF = FF
-      }, II = KF, KF.default = KF, IF.registerRoot(KF), II
+      return Ps.registerLazyResult = Ms => {
+        ss = Ms
+      }, Ps.registerProcessor = ss => {
+        Ms = ss
+      }, aq = Ps, Ps.default = Ps, qs.registerRoot(Ps), aq
     }
 
-    function UI() {
-      if (AI) return sI;
-      AI = 1;
-      let FF = {
-        comma: cF => FF.split(cF, [","], !0),
-        space: cF => FF.split(cF, [" ", "\n", "\t"]),
-        split(FF, cF, IF) {
-          let KF = [],
-            sF = "",
-            AF = !1,
-            uF = 0,
-            iF = !1,
-            bF = "",
-            oF = !1;
-          for (let rF of FF) oF ? oF = !1 : "\\" === rF ? oF = !0 : iF ? rF === bF && (iF = !1) : '"' === rF || "'" === rF ? (iF = !0, bF = rF) : "(" === rF ? uF += 1 : ")" === rF ? uF > 0 && (uF -= 1) : 0 === uF && cF.includes(rF) && (AF = !0), AF ? ("" !== sF && KF.push(sF.trim()), sF = "", AF = !1) : sF += rF;
-          return (IF || "" !== sF) && KF.push(sF.trim()), KF
+    function Cq() {
+      if (gq) return bq;
+      gq = 1;
+      let ss = {
+        comma: Ms => ss.split(Ms, [","], !0),
+        space: Ms => ss.split(Ms, [" ", "\n", "\t"]),
+        split(ss, Ms, qs) {
+          let Ps = [],
+            as = "",
+            Ys = !1,
+            bs = 0,
+            gs = !1,
+            vs = "",
+            Fs = !1;
+          for (let zs of ss) Fs ? Fs = !1 : "\\" === zs ? Fs = !0 : gs ? zs === vs && (gs = !1) : '"' === zs || "'" === zs ? (gs = !0, vs = zs) : "(" === zs ? bs += 1 : ")" === zs ? bs > 0 && (bs -= 1) : 0 === bs && Ms.includes(zs) && (Ys = !0), Ys ? ("" !== as && Ps.push(as.trim()), as = "", Ys = !1) : as += zs;
+          return (qs || "" !== as) && Ps.push(as.trim()), Ps
         }
       };
-      return sI = FF, FF.default = FF, sI
+      return bq = ss, ss.default = ss, bq
     }
 
-    function hI() {
-      if (iI) return uI;
-      iI = 1;
-      let FF = TI(),
-        cF = UI();
-      class IF extends FF {
-        constructor(FF) {
-          super(FF), this.type = "rule", this.nodes || (this.nodes = [])
+    function eq() {
+      if (Fq) return vq;
+      Fq = 1;
+      let ss = Lq(),
+        Ms = Cq();
+      class qs extends ss {
+        constructor(ss) {
+          super(ss), this.type = "rule", this.nodes || (this.nodes = [])
         }
         get selectors() {
-          return cF.comma(this.selector)
+          return Ms.comma(this.selector)
         }
-        set selectors(FF) {
-          let cF = this.selector ? this.selector.match(/,\s*/) : null,
-            IF = cF ? cF[0] : "," + this.raw("between", "beforeOpen");
-          this.selector = FF.join(IF)
+        set selectors(ss) {
+          let Ms = this.selector ? this.selector.match(/,\s*/) : null,
+            qs = Ms ? Ms[0] : "," + this.raw("between", "beforeOpen");
+          this.selector = ss.join(qs)
         }
       }
-      return uI = IF, IF.default = IF, FF.registerRule(IF), uI
+      return vq = qs, qs.default = qs, ss.registerRule(qs), vq
     }
 
-    function mI() {
-      if (oI) return bI;
-      oI = 1;
-      let FF = LI(),
-        cF = function() {
-          if (vc) return Wc;
-          vc = 1;
-          const FF = "'".charCodeAt(0),
-            cF = '"'.charCodeAt(0),
-            IF = "\\".charCodeAt(0),
-            KF = "/".charCodeAt(0),
-            sF = "\n".charCodeAt(0),
-            AF = " ".charCodeAt(0),
-            uF = "\f".charCodeAt(0),
-            iF = "\t".charCodeAt(0),
-            bF = "\r".charCodeAt(0),
-            oF = "[".charCodeAt(0),
-            rF = "]".charCodeAt(0),
-            GF = "(".charCodeAt(0),
-            kF = ")".charCodeAt(0),
-            QF = "{".charCodeAt(0),
-            YF = "}".charCodeAt(0),
-            zF = ";".charCodeAt(0),
-            BF = "*".charCodeAt(0),
-            JF = ":".charCodeAt(0),
-            SF = "@".charCodeAt(0),
-            VF = /[\t\n\f\r "#'()/;[\\\]{}]/g,
-            tF = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
-            RF = /.[\r\n"'(/\\]/,
-            pF = /[\da-f]/i;
-          return Wc = function(fF) {
-            let MF, eF, DF, LF, CF, xF, aF, qF, PF, TF, dF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-              XF = fF.css.valueOf(),
-              yF = dF.ignoreErrors,
-              lF = XF.length,
-              HF = 0,
-              OF = [],
-              UF = [];
+    function hq() {
+      if (Xq) return zq;
+      Xq = 1;
+      let ss = Hq(),
+        Ms = function() {
+          if (Mq) return sq;
+          Mq = 1;
+          const ss = "'".charCodeAt(0),
+            Ms = '"'.charCodeAt(0),
+            qs = "\\".charCodeAt(0),
+            Ps = "/".charCodeAt(0),
+            as = "\n".charCodeAt(0),
+            Ys = " ".charCodeAt(0),
+            bs = "\f".charCodeAt(0),
+            gs = "\t".charCodeAt(0),
+            vs = "\r".charCodeAt(0),
+            Fs = "[".charCodeAt(0),
+            zs = "]".charCodeAt(0),
+            Xs = "(".charCodeAt(0),
+            ds = ")".charCodeAt(0),
+            os = "{".charCodeAt(0),
+            Bs = "}".charCodeAt(0),
+            Os = ";".charCodeAt(0),
+            is = "*".charCodeAt(0),
+            Ds = ":".charCodeAt(0),
+            ts = "@".charCodeAt(0),
+            Gs = /[\t\n\f\r "#'()/;[\\\]{}]/g,
+            Zs = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
+            Us = /.[\r\n"'(/\\]/,
+            Qs = /[\da-f]/i;
+          return sq = function(Ws) {
+            let Es, cs, Ss, ps, Hs, Ks, ns, Is, ks, xs, Ls = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+              Ts = Ws.css.valueOf(),
+              ls = Ls.ignoreErrors,
+              As = Ts.length,
+              fs = 0,
+              Rs = [],
+              ys = [];
 
-            function hF(FF) {
-              throw fF.error("Unclosed " + FF, HF)
+            function Cs(ss) {
+              throw Ws.error("Unclosed " + ss, fs)
             }
             return {
-              back: function(FF) {
-                UF.push(FF)
+              back: function(ss) {
+                ys.push(ss)
               },
               endOfFile: function() {
-                return 0 === UF.length && HF >= lF
+                return 0 === ys.length && fs >= As
               },
-              nextToken: function(fF) {
-                if (UF.length) return UF.pop();
-                if (HF >= lF) return;
-                let dF = !!fF && fF.ignoreUnclosed;
-                switch (MF = XF.charCodeAt(HF), MF) {
-                  case sF:
-                  case AF:
-                  case iF:
-                  case bF:
-                  case uF:
-                    eF = HF;
+              nextToken: function(Ws) {
+                if (ys.length) return ys.pop();
+                if (fs >= As) return;
+                let Ls = !!Ws && Ws.ignoreUnclosed;
+                switch (Es = Ts.charCodeAt(fs), Es) {
+                  case as:
+                  case Ys:
+                  case gs:
+                  case vs:
+                  case bs:
+                    cs = fs;
                     do {
-                      eF += 1, MF = XF.charCodeAt(eF)
-                    } while (MF === AF || MF === sF || MF === iF || MF === bF || MF === uF);
-                    TF = ["space", XF.slice(HF, eF)], HF = eF - 1;
+                      cs += 1, Es = Ts.charCodeAt(cs)
+                    } while (Es === Ys || Es === as || Es === gs || Es === vs || Es === bs);
+                    xs = ["space", Ts.slice(fs, cs)], fs = cs - 1;
                     break;
-                  case oF:
-                  case rF:
-                  case QF:
-                  case YF:
-                  case JF:
-                  case zF:
-                  case kF: {
-                    let FF = String.fromCharCode(MF);
-                    TF = [FF, FF, HF];
+                  case Fs:
+                  case zs:
+                  case os:
+                  case Bs:
+                  case Ds:
+                  case Os:
+                  case ds: {
+                    let ss = String.fromCharCode(Es);
+                    xs = [ss, ss, fs];
                     break
                   }
-                  case GF:
-                    if (qF = OF.length ? OF.pop()[1] : "", PF = XF.charCodeAt(HF + 1), "url" === qF && PF !== FF && PF !== cF && PF !== AF && PF !== sF && PF !== iF && PF !== uF && PF !== bF) {
-                      eF = HF;
+                  case Xs:
+                    if (Is = Rs.length ? Rs.pop()[1] : "", ks = Ts.charCodeAt(fs + 1), "url" === Is && ks !== ss && ks !== Ms && ks !== Ys && ks !== as && ks !== gs && ks !== bs && ks !== vs) {
+                      cs = fs;
                       do {
-                        if (xF = !1, eF = XF.indexOf(")", eF + 1), -1 === eF) {
-                          if (yF || dF) {
-                            eF = HF;
+                        if (Ks = !1, cs = Ts.indexOf(")", cs + 1), -1 === cs) {
+                          if (ls || Ls) {
+                            cs = fs;
                             break
                           }
-                          hF("bracket")
+                          Cs("bracket")
                         }
-                        for (aF = eF; XF.charCodeAt(aF - 1) === IF;) aF -= 1, xF = !xF
-                      } while (xF);
-                      TF = ["brackets", XF.slice(HF, eF + 1), HF, eF], HF = eF
-                    } else eF = XF.indexOf(")", HF + 1), LF = XF.slice(HF, eF + 1), -1 === eF || RF.test(LF) ? TF = ["(", "(", HF] : (TF = ["brackets", LF, HF, eF], HF = eF);
+                        for (ns = cs; Ts.charCodeAt(ns - 1) === qs;) ns -= 1, Ks = !Ks
+                      } while (Ks);
+                      xs = ["brackets", Ts.slice(fs, cs + 1), fs, cs], fs = cs
+                    } else cs = Ts.indexOf(")", fs + 1), ps = Ts.slice(fs, cs + 1), -1 === cs || Us.test(ps) ? xs = ["(", "(", fs] : (xs = ["brackets", ps, fs, cs], fs = cs);
                     break;
-                  case FF:
-                  case cF:
-                    DF = MF === FF ? "'" : '"', eF = HF;
+                  case ss:
+                  case Ms:
+                    Ss = Es === ss ? "'" : '"', cs = fs;
                     do {
-                      if (xF = !1, eF = XF.indexOf(DF, eF + 1), -1 === eF) {
-                        if (yF || dF) {
-                          eF = HF + 1;
+                      if (Ks = !1, cs = Ts.indexOf(Ss, cs + 1), -1 === cs) {
+                        if (ls || Ls) {
+                          cs = fs + 1;
                           break
                         }
-                        hF("string")
+                        Cs("string")
                       }
-                      for (aF = eF; XF.charCodeAt(aF - 1) === IF;) aF -= 1, xF = !xF
-                    } while (xF);
-                    TF = ["string", XF.slice(HF, eF + 1), HF, eF], HF = eF;
+                      for (ns = cs; Ts.charCodeAt(ns - 1) === qs;) ns -= 1, Ks = !Ks
+                    } while (Ks);
+                    xs = ["string", Ts.slice(fs, cs + 1), fs, cs], fs = cs;
                     break;
-                  case SF:
-                    VF.lastIndex = HF + 1, VF.test(XF), eF = 0 === VF.lastIndex ? XF.length - 1 : VF.lastIndex - 2, TF = ["at-word", XF.slice(HF, eF + 1), HF, eF], HF = eF;
+                  case ts:
+                    Gs.lastIndex = fs + 1, Gs.test(Ts), cs = 0 === Gs.lastIndex ? Ts.length - 1 : Gs.lastIndex - 2, xs = ["at-word", Ts.slice(fs, cs + 1), fs, cs], fs = cs;
                     break;
-                  case IF:
-                    for (eF = HF, CF = !0; XF.charCodeAt(eF + 1) === IF;) eF += 1, CF = !CF;
-                    if (MF = XF.charCodeAt(eF + 1), CF && MF !== KF && MF !== AF && MF !== sF && MF !== iF && MF !== bF && MF !== uF && (eF += 1, pF.test(XF.charAt(eF)))) {
-                      for (; pF.test(XF.charAt(eF + 1));) eF += 1;
-                      XF.charCodeAt(eF + 1) === AF && (eF += 1)
+                  case qs:
+                    for (cs = fs, Hs = !0; Ts.charCodeAt(cs + 1) === qs;) cs += 1, Hs = !Hs;
+                    if (Es = Ts.charCodeAt(cs + 1), Hs && Es !== Ps && Es !== Ys && Es !== as && Es !== gs && Es !== vs && Es !== bs && (cs += 1, Qs.test(Ts.charAt(cs)))) {
+                      for (; Qs.test(Ts.charAt(cs + 1));) cs += 1;
+                      Ts.charCodeAt(cs + 1) === Ys && (cs += 1)
                     }
-                    TF = ["word", XF.slice(HF, eF + 1), HF, eF], HF = eF;
+                    xs = ["word", Ts.slice(fs, cs + 1), fs, cs], fs = cs;
                     break;
                   default:
-                    MF === KF && XF.charCodeAt(HF + 1) === BF ? (eF = XF.indexOf("*/", HF + 2) + 1, 0 === eF && (yF || dF ? eF = XF.length : hF("comment")), TF = ["comment", XF.slice(HF, eF + 1), HF, eF], HF = eF) : (tF.lastIndex = HF + 1, tF.test(XF), eF = 0 === tF.lastIndex ? XF.length - 1 : tF.lastIndex - 2, TF = ["word", XF.slice(HF, eF + 1), HF, eF], OF.push(TF), HF = eF)
+                    Es === Ps && Ts.charCodeAt(fs + 1) === is ? (cs = Ts.indexOf("*/", fs + 2) + 1, 0 === cs && (ls || Ls ? cs = Ts.length : Cs("comment")), xs = ["comment", Ts.slice(fs, cs + 1), fs, cs], fs = cs) : (Zs.lastIndex = fs + 1, Zs.test(Ts), cs = 0 === Zs.lastIndex ? Ts.length - 1 : Zs.lastIndex - 2, xs = ["word", Ts.slice(fs, cs + 1), fs, cs], Rs.push(xs), fs = cs)
                 }
-                return HF++, TF
+                return fs++, xs
               },
               position: function() {
-                return HF
+                return fs
               }
             }
-          }, Wc
+          }, sq
         }(),
-        IF = PI(),
-        KF = HI(),
-        sF = OI(),
-        AF = hI();
-      const uF = {
+        qs = xq(),
+        Ps = Rq(),
+        as = yq(),
+        Ys = eq();
+      const bs = {
         empty: !0,
         space: !0
       };
-      return bI = class {
-        constructor(FF) {
-          this.input = FF, this.root = new sF, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
-            input: FF,
+      return zq = class {
+        constructor(ss) {
+          this.input = ss, this.root = new as, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
+            input: ss,
             start: {
               column: 1,
               line: 1,
@@ -2456,321 +2456,321 @@ export const modules = {
             }
           }
         }
-        atrule(FF) {
-          let cF, IF, sF, AF = new KF;
-          AF.name = FF[1].slice(1), "" === AF.name && this.unnamedAtrule(AF, FF), this.init(AF, FF[2]);
-          let uF = !1,
-            iF = !1,
-            bF = [],
-            oF = [];
+        atrule(ss) {
+          let Ms, qs, as, Ys = new Ps;
+          Ys.name = ss[1].slice(1), "" === Ys.name && this.unnamedAtrule(Ys, ss), this.init(Ys, ss[2]);
+          let bs = !1,
+            gs = !1,
+            vs = [],
+            Fs = [];
           for (; !this.tokenizer.endOfFile();) {
-            if (cF = (FF = this.tokenizer.nextToken())[0], "(" === cF || "[" === cF ? oF.push("(" === cF ? ")" : "]") : "{" === cF && oF.length > 0 ? oF.push("}") : cF === oF[oF.length - 1] && oF.pop(), 0 === oF.length) {
-              if (";" === cF) {
-                AF.source.end = this.VV(FF[2]), AF.source.end.offset++, this.semicolon = !0;
+            if (Ms = (ss = this.tokenizer.nextToken())[0], "(" === Ms || "[" === Ms ? Fs.push("(" === Ms ? ")" : "]") : "{" === Ms && Fs.length > 0 ? Fs.push("}") : Ms === Fs[Fs.length - 1] && Fs.pop(), 0 === Fs.length) {
+              if (";" === Ms) {
+                Ys.source.end = this.wG(ss[2]), Ys.source.end.offset++, this.semicolon = !0;
                 break
               }
-              if ("{" === cF) {
-                iF = !0;
+              if ("{" === Ms) {
+                gs = !0;
                 break
               }
-              if ("}" === cF) {
-                if (bF.length > 0) {
-                  for (sF = bF.length - 1, IF = bF[sF]; IF && "space" === IF[0];) IF = bF[--sF];
-                  IF && (AF.source.end = this.VV(IF[3] || IF[2]), AF.source.end.offset++)
+              if ("}" === Ms) {
+                if (vs.length > 0) {
+                  for (as = vs.length - 1, qs = vs[as]; qs && "space" === qs[0];) qs = vs[--as];
+                  qs && (Ys.source.end = this.wG(qs[3] || qs[2]), Ys.source.end.offset++)
                 }
-                this.end(FF);
+                this.end(ss);
                 break
               }
-              bF.push(FF)
-            } else bF.push(FF);
+              vs.push(ss)
+            } else vs.push(ss);
             if (this.tokenizer.endOfFile()) {
-              uF = !0;
+              bs = !0;
               break
             }
           }
-          AF.raws.between = this.spacesAndCommentsFromEnd(bF), bF.length ? (AF.raws.afterName = this.spacesAndCommentsFromStart(bF), this.raw(AF, "params", bF), uF && (FF = bF[bF.length - 1], AF.source.end = this.VV(FF[3] || FF[2]), AF.source.end.offset++, this.spaces = AF.raws.between, AF.raws.between = "")) : (AF.raws.afterName = "", AF.params = ""), iF && (AF.nodes = [], this.current = AF)
+          Ys.raws.between = this.spacesAndCommentsFromEnd(vs), vs.length ? (Ys.raws.afterName = this.spacesAndCommentsFromStart(vs), this.raw(Ys, "params", vs), bs && (ss = vs[vs.length - 1], Ys.source.end = this.wG(ss[3] || ss[2]), Ys.source.end.offset++, this.spaces = Ys.raws.between, Ys.raws.between = "")) : (Ys.raws.afterName = "", Ys.params = ""), gs && (Ys.nodes = [], this.current = Ys)
         }
-        checkMissedSemicolon(FF) {
-          let cF = this.colon(FF);
-          if (!1 === cF) return;
-          let IF, KF = 0;
-          for (let sF = cF - 1; sF >= 0 && (IF = FF[sF], "space" === IF[0] || (KF += 1, 2 !== KF)); sF--);
-          throw this.input.error("Missed semicolon", "word" === IF[0] ? IF[3] + 1 : IF[2])
+        checkMissedSemicolon(ss) {
+          let Ms = this.colon(ss);
+          if (!1 === Ms) return;
+          let qs, Ps = 0;
+          for (let as = Ms - 1; as >= 0 && (qs = ss[as], "space" === qs[0] || (Ps += 1, 2 !== Ps)); as--);
+          throw this.input.error("Missed semicolon", "word" === qs[0] ? qs[3] + 1 : qs[2])
         }
-        colon(FF) {
-          let cF, IF, KF, sF = 0;
-          for (let [AF, uF] of FF.entries()) {
-            if (cF = uF, IF = cF[0], "(" === IF && (sF += 1), ")" === IF && (sF -= 1), 0 === sF && ":" === IF) {
-              if (KF) {
-                if ("word" === KF[0] && "progid" === KF[1]) continue;
-                return AF
+        colon(ss) {
+          let Ms, qs, Ps, as = 0;
+          for (let [Ys, bs] of ss.entries()) {
+            if (Ms = bs, qs = Ms[0], "(" === qs && (as += 1), ")" === qs && (as -= 1), 0 === as && ":" === qs) {
+              if (Ps) {
+                if ("word" === Ps[0] && "progid" === Ps[1]) continue;
+                return Ys
               }
-              this.doubleColon(cF)
+              this.doubleColon(Ms)
             }
-            KF = cF
+            Ps = Ms
           }
           return !1
         }
-        comment(FF) {
-          let cF = new IF;
-          this.init(cF, FF[2]), cF.source.end = this.VV(FF[3] || FF[2]), cF.source.end.offset++;
-          let KF = FF[1].slice(2, -2);
-          if (/^\s*$/.test(KF)) cF.text = "", cF.raws.left = KF, cF.raws.right = "";
+        comment(ss) {
+          let Ms = new qs;
+          this.init(Ms, ss[2]), Ms.source.end = this.wG(ss[3] || ss[2]), Ms.source.end.offset++;
+          let Ps = ss[1].slice(2, -2);
+          if (/^\s*$/.test(Ps)) Ms.text = "", Ms.raws.left = Ps, Ms.raws.right = "";
           else {
-            let FF = KF.match(/^(\s*)([^]*\S)(\s*)$/);
-            cF.text = FF[2], cF.raws.left = FF[1], cF.raws.right = FF[3]
+            let ss = Ps.match(/^(\s*)([^]*\S)(\s*)$/);
+            Ms.text = ss[2], Ms.raws.left = ss[1], Ms.raws.right = ss[3]
           }
         }
         createTokenizer() {
-          this.tokenizer = cF(this.input)
+          this.tokenizer = Ms(this.input)
         }
-        decl(cF, IF) {
-          let KF = new FF;
-          this.init(KF, cF[0][2]);
-          let sF, AF = cF[cF.length - 1];
-          for (";" === AF[0] && (this.semicolon = !0, cF.pop()), KF.source.end = this.VV(AF[3] || AF[2] || function(FF) {
-              for (let cF = FF.length - 1; cF >= 0; cF--) {
-                let IF = FF[cF],
-                  KF = IF[3] || IF[2];
-                if (KF) return KF
+        decl(Ms, qs) {
+          let Ps = new ss;
+          this.init(Ps, Ms[0][2]);
+          let as, Ys = Ms[Ms.length - 1];
+          for (";" === Ys[0] && (this.semicolon = !0, Ms.pop()), Ps.source.end = this.wG(Ys[3] || Ys[2] || function(ss) {
+              for (let Ms = ss.length - 1; Ms >= 0; Ms--) {
+                let qs = ss[Ms],
+                  Ps = qs[3] || qs[2];
+                if (Ps) return Ps
               }
-            }(cF)), KF.source.end.offset++;
-            "word" !== cF[0][0];) 1 === cF.length && this.unknownWord(cF), KF.raws.before += cF.shift()[1];
-          for (KF.source.start = this.VV(cF[0][2]), KF.prop = ""; cF.length;) {
-            let FF = cF[0][0];
-            if (":" === FF || "space" === FF || "comment" === FF) break;
-            KF.prop += cF.shift()[1]
+            }(Ms)), Ps.source.end.offset++;
+            "word" !== Ms[0][0];) 1 === Ms.length && this.unknownWord(Ms), Ps.raws.before += Ms.shift()[1];
+          for (Ps.source.start = this.wG(Ms[0][2]), Ps.prop = ""; Ms.length;) {
+            let ss = Ms[0][0];
+            if (":" === ss || "space" === ss || "comment" === ss) break;
+            Ps.prop += Ms.shift()[1]
           }
-          for (KF.raws.between = ""; cF.length;) {
-            if (sF = cF.shift(), ":" === sF[0]) {
-              KF.raws.between += sF[1];
+          for (Ps.raws.between = ""; Ms.length;) {
+            if (as = Ms.shift(), ":" === as[0]) {
+              Ps.raws.between += as[1];
               break
             }
-            "word" === sF[0] && /\w/.test(sF[1]) && this.unknownWord([sF]), KF.raws.between += sF[1]
+            "word" === as[0] && /\w/.test(as[1]) && this.unknownWord([as]), Ps.raws.between += as[1]
           }
-          "_" !== KF.prop[0] && "*" !== KF.prop[0] || (KF.raws.before += KF.prop[0], KF.prop = KF.prop.slice(1));
-          let uF, iF = [];
-          for (; cF.length && (uF = cF[0][0], "space" === uF || "comment" === uF);) iF.push(cF.shift());
-          this.precheckMissedSemicolon(cF);
-          for (let FF = cF.length - 1; FF >= 0; FF--) {
-            if (sF = cF[FF], "!important" === sF[1].toLowerCase()) {
-              KF.important = !0;
-              let IF = this.stringFrom(cF, FF);
-              IF = this.spacesFromEnd(cF) + IF, " !important" !== IF && (KF.raws.important = IF);
+          "_" !== Ps.prop[0] && "*" !== Ps.prop[0] || (Ps.raws.before += Ps.prop[0], Ps.prop = Ps.prop.slice(1));
+          let bs, gs = [];
+          for (; Ms.length && (bs = Ms[0][0], "space" === bs || "comment" === bs);) gs.push(Ms.shift());
+          this.precheckMissedSemicolon(Ms);
+          for (let ss = Ms.length - 1; ss >= 0; ss--) {
+            if (as = Ms[ss], "!important" === as[1].toLowerCase()) {
+              Ps.important = !0;
+              let qs = this.stringFrom(Ms, ss);
+              qs = this.spacesFromEnd(Ms) + qs, " !important" !== qs && (Ps.raws.important = qs);
               break
             }
-            if ("important" === sF[1].toLowerCase()) {
-              let IF = cF.slice(0),
-                sF = "";
-              for (let cF = FF; cF > 0; cF--) {
-                let FF = IF[cF][0];
-                if (0 === sF.trim().indexOf("!") && "space" !== FF) break;
-                sF = IF.pop()[1] + sF
+            if ("important" === as[1].toLowerCase()) {
+              let qs = Ms.slice(0),
+                as = "";
+              for (let Ms = ss; Ms > 0; Ms--) {
+                let ss = qs[Ms][0];
+                if (0 === as.trim().indexOf("!") && "space" !== ss) break;
+                as = qs.pop()[1] + as
               }
-              0 === sF.trim().indexOf("!") && (KF.important = !0, KF.raws.important = sF, cF = IF)
+              0 === as.trim().indexOf("!") && (Ps.important = !0, Ps.raws.important = as, Ms = qs)
             }
-            if ("space" !== sF[0] && "comment" !== sF[0]) break
+            if ("space" !== as[0] && "comment" !== as[0]) break
           }
-          cF.some((FF => "space" !== FF[0] && "comment" !== FF[0])) && (KF.raws.between += iF.map((FF => FF[1])).join(""), iF = []), this.raw(KF, "value", iF.concat(cF), IF), KF.value.includes(":") && !IF && this.checkMissedSemicolon(cF)
+          Ms.some((ss => "space" !== ss[0] && "comment" !== ss[0])) && (Ps.raws.between += gs.map((ss => ss[1])).join(""), gs = []), this.raw(Ps, "value", gs.concat(Ms), qs), Ps.value.includes(":") && !qs && this.checkMissedSemicolon(Ms)
         }
-        doubleColon(FF) {
+        doubleColon(ss) {
           throw this.input.error("Double colon", {
-            offset: FF[2]
+            offset: ss[2]
           }, {
-            offset: FF[2] + FF[1].length
+            offset: ss[2] + ss[1].length
           })
         }
-        emptyRule(FF) {
-          let cF = new AF;
-          this.init(cF, FF[2]), cF.selector = "", cF.raws.between = "", this.current = cF
+        emptyRule(ss) {
+          let Ms = new Ys;
+          this.init(Ms, ss[2]), Ms.selector = "", Ms.raws.between = "", this.current = Ms
         }
-        end(FF) {
-          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.VV(FF[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(FF)
+        end(ss) {
+          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.wG(ss[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(ss)
         }
         endFile() {
-          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.VV(this.tokenizer.position())
+          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.wG(this.tokenizer.position())
         }
-        freeSemicolon(FF) {
-          if (this.spaces += FF[1], this.current.nodes) {
-            let FF = this.current.nodes[this.current.nodes.length - 1];
-            FF && "rule" === FF.type && !FF.raws.ownSemicolon && (FF.raws.ownSemicolon = this.spaces, this.spaces = "")
+        freeSemicolon(ss) {
+          if (this.spaces += ss[1], this.current.nodes) {
+            let ss = this.current.nodes[this.current.nodes.length - 1];
+            ss && "rule" === ss.type && !ss.raws.ownSemicolon && (ss.raws.ownSemicolon = this.spaces, this.spaces = "")
           }
         }
-        VV(FF) {
-          let cF = this.input.fromOffset(FF);
+        wG(ss) {
+          let Ms = this.input.fromOffset(ss);
           return {
-            column: cF.col,
-            line: cF.line,
-            offset: FF
+            column: Ms.col,
+            line: Ms.line,
+            offset: ss
           }
         }
-        init(FF, cF) {
-          this.current.push(FF), FF.source = {
+        init(ss, Ms) {
+          this.current.push(ss), ss.source = {
             input: this.input,
-            start: this.VV(cF)
-          }, FF.raws.before = this.spaces, this.spaces = "", "comment" !== FF.type && (this.semicolon = !1)
+            start: this.wG(Ms)
+          }, ss.raws.before = this.spaces, this.spaces = "", "comment" !== ss.type && (this.semicolon = !1)
         }
-        other(FF) {
-          let cF = !1,
-            IF = null,
-            KF = !1,
-            sF = null,
-            AF = [],
-            uF = FF[1].startsWith("--"),
-            iF = [],
-            bF = FF;
-          for (; bF;) {
-            if (IF = bF[0], iF.push(bF), "(" === IF || "[" === IF) sF || (sF = bF), AF.push("(" === IF ? ")" : "]");
-            else if (uF && KF && "{" === IF) sF || (sF = bF), AF.push("}");
-            else if (0 === AF.length) {
-              if (";" === IF) {
-                if (KF) return void this.decl(iF, uF);
+        other(ss) {
+          let Ms = !1,
+            qs = null,
+            Ps = !1,
+            as = null,
+            Ys = [],
+            bs = ss[1].startsWith("--"),
+            gs = [],
+            vs = ss;
+          for (; vs;) {
+            if (qs = vs[0], gs.push(vs), "(" === qs || "[" === qs) as || (as = vs), Ys.push("(" === qs ? ")" : "]");
+            else if (bs && Ps && "{" === qs) as || (as = vs), Ys.push("}");
+            else if (0 === Ys.length) {
+              if (";" === qs) {
+                if (Ps) return void this.decl(gs, bs);
                 break
               }
-              if ("{" === IF) return void this.rule(iF);
-              if ("}" === IF) {
-                this.tokenizer.back(iF.pop()), cF = !0;
+              if ("{" === qs) return void this.rule(gs);
+              if ("}" === qs) {
+                this.tokenizer.back(gs.pop()), Ms = !0;
                 break
               }
-              ":" === IF && (KF = !0)
-            } else IF === AF[AF.length - 1] && (AF.pop(), 0 === AF.length && (sF = null));
-            bF = this.tokenizer.nextToken()
+              ":" === qs && (Ps = !0)
+            } else qs === Ys[Ys.length - 1] && (Ys.pop(), 0 === Ys.length && (as = null));
+            vs = this.tokenizer.nextToken()
           }
-          if (this.tokenizer.endOfFile() && (cF = !0), AF.length > 0 && this.unclosedBracket(sF), cF && KF) {
-            if (!uF)
-              for (; iF.length && (bF = iF[iF.length - 1][0], "space" === bF || "comment" === bF);) this.tokenizer.back(iF.pop());
-            this.decl(iF, uF)
-          } else this.unknownWord(iF)
+          if (this.tokenizer.endOfFile() && (Ms = !0), Ys.length > 0 && this.unclosedBracket(as), Ms && Ps) {
+            if (!bs)
+              for (; gs.length && (vs = gs[gs.length - 1][0], "space" === vs || "comment" === vs);) this.tokenizer.back(gs.pop());
+            this.decl(gs, bs)
+          } else this.unknownWord(gs)
         }
         parse() {
-          let FF;
-          for (; !this.tokenizer.endOfFile();) switch (FF = this.tokenizer.nextToken(), FF[0]) {
+          let ss;
+          for (; !this.tokenizer.endOfFile();) switch (ss = this.tokenizer.nextToken(), ss[0]) {
             case "space":
-              this.spaces += FF[1];
+              this.spaces += ss[1];
               break;
             case ";":
-              this.freeSemicolon(FF);
+              this.freeSemicolon(ss);
               break;
             case "}":
-              this.end(FF);
+              this.end(ss);
               break;
             case "comment":
-              this.comment(FF);
+              this.comment(ss);
               break;
             case "at-word":
-              this.atrule(FF);
+              this.atrule(ss);
               break;
             case "{":
-              this.emptyRule(FF);
+              this.emptyRule(ss);
               break;
             default:
-              this.other(FF)
+              this.other(ss)
           }
           this.endFile()
         }
         precheckMissedSemicolon() {}
-        raw(FF, cF, IF, KF) {
-          let sF, AF, iF, bF, oF = IF.length,
-            rF = "",
-            GF = !0;
-          for (let kF = 0; kF < oF; kF += 1) sF = IF[kF], AF = sF[0], "space" !== AF || kF !== oF - 1 || KF ? "comment" === AF ? (bF = IF[kF - 1] ? IF[kF - 1][0] : "empty", iF = IF[kF + 1] ? IF[kF + 1][0] : "empty", uF[bF] || uF[iF] || "," === rF.slice(-1) ? GF = !1 : rF += sF[1]) : rF += sF[1] : GF = !1;
-          if (!GF) {
-            let KF = IF.reduce(((FF, cF) => FF + cF[1]), "");
-            FF.raws[cF] = {
-              raw: KF,
-              value: rF
+        raw(ss, Ms, qs, Ps) {
+          let as, Ys, gs, vs, Fs = qs.length,
+            zs = "",
+            Xs = !0;
+          for (let ds = 0; ds < Fs; ds += 1) as = qs[ds], Ys = as[0], "space" !== Ys || ds !== Fs - 1 || Ps ? "comment" === Ys ? (vs = qs[ds - 1] ? qs[ds - 1][0] : "empty", gs = qs[ds + 1] ? qs[ds + 1][0] : "empty", bs[vs] || bs[gs] || "," === zs.slice(-1) ? Xs = !1 : zs += as[1]) : zs += as[1] : Xs = !1;
+          if (!Xs) {
+            let Ps = qs.reduce(((ss, Ms) => ss + Ms[1]), "");
+            ss.raws[Ms] = {
+              raw: Ps,
+              value: zs
             }
           }
-          FF[cF] = rF
+          ss[Ms] = zs
         }
-        rule(FF) {
-          FF.pop();
-          let cF = new AF;
-          this.init(cF, FF[0][2]), cF.raws.between = this.spacesAndCommentsFromEnd(FF), this.raw(cF, "selector", FF), this.current = cF
+        rule(ss) {
+          ss.pop();
+          let Ms = new Ys;
+          this.init(Ms, ss[0][2]), Ms.raws.between = this.spacesAndCommentsFromEnd(ss), this.raw(Ms, "selector", ss), this.current = Ms
         }
-        spacesAndCommentsFromEnd(FF) {
-          let cF, IF = "";
-          for (; FF.length && (cF = FF[FF.length - 1][0], "space" === cF || "comment" === cF);) IF = FF.pop()[1] + IF;
-          return IF
+        spacesAndCommentsFromEnd(ss) {
+          let Ms, qs = "";
+          for (; ss.length && (Ms = ss[ss.length - 1][0], "space" === Ms || "comment" === Ms);) qs = ss.pop()[1] + qs;
+          return qs
         }
-        spacesAndCommentsFromStart(FF) {
-          let cF, IF = "";
-          for (; FF.length && (cF = FF[0][0], "space" === cF || "comment" === cF);) IF += FF.shift()[1];
-          return IF
+        spacesAndCommentsFromStart(ss) {
+          let Ms, qs = "";
+          for (; ss.length && (Ms = ss[0][0], "space" === Ms || "comment" === Ms);) qs += ss.shift()[1];
+          return qs
         }
-        spacesFromEnd(FF) {
-          let cF, IF = "";
-          for (; FF.length && (cF = FF[FF.length - 1][0], "space" === cF);) IF = FF.pop()[1] + IF;
-          return IF
+        spacesFromEnd(ss) {
+          let Ms, qs = "";
+          for (; ss.length && (Ms = ss[ss.length - 1][0], "space" === Ms);) qs = ss.pop()[1] + qs;
+          return qs
         }
-        stringFrom(FF, cF) {
-          let IF = "";
-          for (let KF = cF; KF < FF.length; KF++) IF += FF[KF][1];
-          return FF.splice(cF, FF.length - cF), IF
+        stringFrom(ss, Ms) {
+          let qs = "";
+          for (let Ps = Ms; Ps < ss.length; Ps++) qs += ss[Ps][1];
+          return ss.splice(Ms, ss.length - Ms), qs
         }
         unclosedBlock() {
-          let FF = this.current.source.start;
-          throw this.input.error("Unclosed block", FF.line, FF.column)
+          let ss = this.current.source.start;
+          throw this.input.error("Unclosed block", ss.line, ss.column)
         }
-        unclosedBracket(FF) {
+        unclosedBracket(ss) {
           throw this.input.error("Unclosed bracket", {
-            offset: FF[2]
+            offset: ss[2]
           }, {
-            offset: FF[2] + 1
+            offset: ss[2] + 1
           })
         }
-        unexpectedClose(FF) {
+        unexpectedClose(ss) {
           throw this.input.error("Unexpected }", {
-            offset: FF[2]
+            offset: ss[2]
           }, {
-            offset: FF[2] + 1
+            offset: ss[2] + 1
           })
         }
-        unknownWord(FF) {
+        unknownWord(ss) {
           throw this.input.error("Unknown word", {
-            offset: FF[0][2]
+            offset: ss[0][2]
           }, {
-            offset: FF[0][2] + FF[0][1].length
+            offset: ss[0][2] + ss[0][1].length
           })
         }
-        unnamedAtrule(FF, cF) {
+        unnamedAtrule(ss, Ms) {
           throw this.input.error("At-rule without name", {
-            offset: cF[2]
+            offset: Ms[2]
           }, {
-            offset: cF[2] + cF[1].length
+            offset: Ms[2] + Ms[1].length
           })
         }
       }
     }
 
-    function nI() {
-      if (GI) return rI;
-      GI = 1;
-      let FF = TI(),
-        cF = mI(),
-        IF = aI();
+    function Nq() {
+      if (oq) return dq;
+      oq = 1;
+      let ss = Lq(),
+        Ms = hq(),
+        qs = Iq();
 
-      function KF(FF, KF) {
-        let sF = new IF(FF, KF),
-          AF = new cF(sF);
+      function Ps(ss, Ps) {
+        let as = new qs(ss, Ps),
+          Ys = new Ms(as);
         try {
-          AF.parse()
-        } catch (uF) {
-          throw uF
+          Ys.parse()
+        } catch (bs) {
+          throw bs
         }
-        return AF.root
+        return Ys.root
       }
-      return rI = KF, KF.default = KF, FF.registerParse(KF), rI
+      return dq = Ps, Ps.default = Ps, ss.registerParse(Ps), dq
     }
 
-    function ZI() {
-      if (QI) return kI;
-      QI = 1;
+    function uq() {
+      if (Oq) return Bq;
+      Oq = 1;
       let {
-        isClean: FF,
-        my: cF
-      } = fI(), IF = qI(), KF = eI(), sF = TI(), AF = dI(), uF = (XI(), lI()), iF = nI(), bF = OI();
-      const oF = {
+        isClean: ss,
+        my: Ms
+      } = Eq(), qs = kq(), Ps = Sq(), as = Lq(), Ys = Tq(), bs = (lq(), fq()), gs = Nq(), vs = yq();
+      const Fs = {
           atrule: "AtRule",
           comment: "Comment",
           decl: "Declaration",
@@ -2778,7 +2778,7 @@ export const modules = {
           root: "Root",
           rule: "Rule"
         },
-        rF = {
+        zs = {
           AtRule: !0,
           AtRuleExit: !0,
           Comment: !0,
@@ -2796,240 +2796,240 @@ export const modules = {
           Rule: !0,
           RuleExit: !0
         },
-        GF = {
+        Xs = {
           Once: !0,
           postcssPlugin: !0,
           prepare: !0
         };
 
-      function kF(FF) {
-        return "object" === typeof FF && "function" === typeof FF.then
+      function ds(ss) {
+        return "object" === typeof ss && "function" === typeof ss.then
       }
 
-      function QF(FF) {
-        let cF = !1,
-          IF = oF[FF.type];
-        return "decl" === FF.type ? cF = FF.prop.toLowerCase() : "atrule" === FF.type && (cF = FF.name.toLowerCase()), cF && FF.append ? [IF, IF + "-" + cF, 0, IF + "Exit", IF + "Exit-" + cF] : cF ? [IF, IF + "-" + cF, IF + "Exit", IF + "Exit-" + cF] : FF.append ? [IF, 0, IF + "Exit"] : [IF, IF + "Exit"]
+      function os(ss) {
+        let Ms = !1,
+          qs = Fs[ss.type];
+        return "decl" === ss.type ? Ms = ss.prop.toLowerCase() : "atrule" === ss.type && (Ms = ss.name.toLowerCase()), Ms && ss.append ? [qs, qs + "-" + Ms, 0, qs + "Exit", qs + "Exit-" + Ms] : Ms ? [qs, qs + "-" + Ms, qs + "Exit", qs + "Exit-" + Ms] : ss.append ? [qs, 0, qs + "Exit"] : [qs, qs + "Exit"]
       }
 
-      function YF(FF) {
-        let cF;
-        return cF = "document" === FF.type ? ["Document", 0, "DocumentExit"] : "root" === FF.type ? ["Root", 0, "RootExit"] : QF(FF), {
+      function Bs(ss) {
+        let Ms;
+        return Ms = "document" === ss.type ? ["Document", 0, "DocumentExit"] : "root" === ss.type ? ["Root", 0, "RootExit"] : os(ss), {
           eventIndex: 0,
-          events: cF,
+          events: Ms,
           iterator: 0,
-          node: FF,
+          node: ss,
           visitorIndex: 0,
           visitors: []
         }
       }
 
-      function zF(cF) {
-        return cF[FF] = !1, cF.nodes && cF.nodes.forEach((FF => zF(FF))), cF
+      function Os(Ms) {
+        return Ms[ss] = !1, Ms.nodes && Ms.nodes.forEach((ss => Os(ss))), Ms
       }
-      let BF = {};
-      class JF {
-        constructor(FF, IF, KF) {
-          let AF;
-          if (this.stringified = !1, this.processed = !1, "object" !== typeof IF || null === IF || "root" !== IF.type && "document" !== IF.type)
-            if (IF instanceof JF || IF instanceof uF) AF = zF(IF.root), IF.map && ("undefined" === typeof KF.map && (KF.map = {}), KF.map.inline || (KF.map.inline = !1), KF.map.prev = IF.map);
+      let is = {};
+      class Ds {
+        constructor(ss, qs, Ps) {
+          let Ys;
+          if (this.stringified = !1, this.processed = !1, "object" !== typeof qs || null === qs || "root" !== qs.type && "document" !== qs.type)
+            if (qs instanceof Ds || qs instanceof bs) Ys = Os(qs.root), qs.map && ("undefined" === typeof Ps.map && (Ps.map = {}), Ps.map.inline || (Ps.map.inline = !1), Ps.map.prev = qs.map);
             else {
-              let FF = iF;
-              KF.syntax && (FF = KF.syntax.parse), KF.parser && (FF = KF.parser), FF.parse && (FF = FF.parse);
+              let ss = gs;
+              Ps.syntax && (ss = Ps.syntax.parse), Ps.parser && (ss = Ps.parser), ss.parse && (ss = ss.parse);
               try {
-                AF = FF(IF, KF)
-              } catch (bF) {
-                this.processed = !0, this.error = bF
+                Ys = ss(qs, Ps)
+              } catch (vs) {
+                this.processed = !0, this.error = vs
               }
-              AF && !AF[cF] && sF.rebuild(AF)
+              Ys && !Ys[Ms] && as.rebuild(Ys)
             }
-          else AF = zF(IF);
-          this.result = new uF(FF, AF, KF), this.helpers = {
-            ...BF,
-            postcss: BF,
+          else Ys = Os(qs);
+          this.result = new bs(ss, Ys, Ps), this.helpers = {
+            ...is,
+            postcss: is,
             result: this.result
-          }, this.plugins = this.processor.plugins.map((FF => "object" === typeof FF && FF.prepare ? {
-            ...FF,
-            ...FF.prepare(this.result)
-          } : FF))
+          }, this.plugins = this.processor.plugins.map((ss => "object" === typeof ss && ss.prepare ? {
+            ...ss,
+            ...ss.prepare(this.result)
+          } : ss))
         }
         async () {
           return this.error ? Promise.reject(this.error) : this.processed ? Promise.resolve(this.result) : (this.processing || (this.processing = this.runAsync()), this.processing)
-        } catch (FF) {
-          return this.async().catch(FF)
-        } finally(FF) {
-          return this.async().then(FF, FF)
+        } catch (ss) {
+          return this.async().catch(ss)
+        } finally(ss) {
+          return this.async().then(ss, ss)
         }
         getAsyncError() {
           throw new Error("Use process(css).then(cb) to work with async plugins")
         }
-        handleError(FF, cF) {
-          let IF = this.result.lastPlugin;
+        handleError(ss, Ms) {
+          let qs = this.result.lastPlugin;
           try {
-            cF && cF.addToError(FF), this.error = FF, "CssSyntaxError" !== FF.name || FF.plugin ? IF.postcssVersion : (FF.plugin = IF.postcssPlugin, FF.setMessage())
-          } catch (KF) {
-            console && console.error && console.error(KF)
+            Ms && Ms.addToError(ss), this.error = ss, "CssSyntaxError" !== ss.name || ss.plugin ? qs.postcssVersion : (ss.plugin = qs.postcssPlugin, ss.setMessage())
+          } catch (Ps) {
+            console && console.error && console.error(Ps)
           }
-          return FF
+          return ss
         }
         prepareVisitors() {
           this.listeners = {};
-          let FF = (FF, cF, IF) => {
-            this.listeners[cF] || (this.listeners[cF] = []), this.listeners[cF].push([FF, IF])
+          let ss = (ss, Ms, qs) => {
+            this.listeners[Ms] || (this.listeners[Ms] = []), this.listeners[Ms].push([ss, qs])
           };
-          for (let cF of this.plugins)
-            if ("object" === typeof cF)
-              for (let IF in cF) {
-                if (!rF[IF] && /^[A-Z]/.test(IF)) throw new Error(`Unknown event ${IF} in ${cF.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
-                if (!GF[IF])
-                  if ("object" === typeof cF[IF])
-                    for (let KF in cF[IF]) FF(cF, "*" === KF ? IF : IF + "-" + KF.toLowerCase(), cF[IF][KF]);
-                  else "function" === typeof cF[IF] && FF(cF, IF, cF[IF])
+          for (let Ms of this.plugins)
+            if ("object" === typeof Ms)
+              for (let qs in Ms) {
+                if (!zs[qs] && /^[A-Z]/.test(qs)) throw new Error(`Unknown event ${qs} in ${Ms.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
+                if (!Xs[qs])
+                  if ("object" === typeof Ms[qs])
+                    for (let Ps in Ms[qs]) ss(Ms, "*" === Ps ? qs : qs + "-" + Ps.toLowerCase(), Ms[qs][Ps]);
+                  else "function" === typeof Ms[qs] && ss(Ms, qs, Ms[qs])
               }
           this.hasListener = Object.keys(this.listeners).length > 0
         }
         async runAsync() {
           this.plugin = 0;
-          for (let FF = 0; FF < this.plugins.length; FF++) {
-            let IF = this.plugins[FF],
-              KF = this.runOnRoot(IF);
-            if (kF(KF)) try {
-              await KF
-            } catch (cF) {
-              throw this.handleError(cF)
+          for (let ss = 0; ss < this.plugins.length; ss++) {
+            let qs = this.plugins[ss],
+              Ps = this.runOnRoot(qs);
+            if (ds(Ps)) try {
+              await Ps
+            } catch (Ms) {
+              throw this.handleError(Ms)
             }
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let cF = this.result.root;
-            for (; !cF[FF];) {
-              cF[FF] = !0;
-              let KF = [YF(cF)];
-              for (; KF.length > 0;) {
-                let FF = this.visitTick(KF);
-                if (kF(FF)) try {
-                  await FF
-                } catch (IF) {
-                  let FF = KF[KF.length - 1].node;
-                  throw this.handleError(IF, FF)
+            let Ms = this.result.root;
+            for (; !Ms[ss];) {
+              Ms[ss] = !0;
+              let Ps = [Bs(Ms)];
+              for (; Ps.length > 0;) {
+                let ss = this.visitTick(Ps);
+                if (ds(ss)) try {
+                  await ss
+                } catch (qs) {
+                  let ss = Ps[Ps.length - 1].node;
+                  throw this.handleError(qs, ss)
                 }
               }
             }
             if (this.listeners.OnceExit)
-              for (let [FF, KF] of this.listeners.OnceExit) {
-                this.result.lastPlugin = FF;
+              for (let [ss, Ps] of this.listeners.OnceExit) {
+                this.result.lastPlugin = ss;
                 try {
-                  if ("document" === cF.type) {
-                    let FF = cF.nodes.map((FF => KF(FF, this.helpers)));
-                    await Promise.all(FF)
-                  } else await KF(cF, this.helpers)
-                } catch (IF) {
-                  throw this.handleError(IF)
+                  if ("document" === Ms.type) {
+                    let ss = Ms.nodes.map((ss => Ps(ss, this.helpers)));
+                    await Promise.all(ss)
+                  } else await Ps(Ms, this.helpers)
+                } catch (qs) {
+                  throw this.handleError(qs)
                 }
               }
           }
           return this.processed = !0, this.stringify()
         }
-        runOnRoot(FF) {
-          this.result.lastPlugin = FF;
+        runOnRoot(ss) {
+          this.result.lastPlugin = ss;
           try {
-            if ("object" === typeof FF && FF.Once) {
+            if ("object" === typeof ss && ss.Once) {
               if ("document" === this.result.root.type) {
-                let cF = this.result.root.nodes.map((cF => FF.Once(cF, this.helpers)));
-                return kF(cF[0]) ? Promise.all(cF) : cF
+                let Ms = this.result.root.nodes.map((Ms => ss.Once(Ms, this.helpers)));
+                return ds(Ms[0]) ? Promise.all(Ms) : Ms
               }
-              return FF.Once(this.result.root, this.helpers)
+              return ss.Once(this.result.root, this.helpers)
             }
-            if ("function" === typeof FF) return FF(this.result.root, this.result)
-          } catch (cF) {
-            throw this.handleError(cF)
+            if ("function" === typeof ss) return ss(this.result.root, this.result)
+          } catch (Ms) {
+            throw this.handleError(Ms)
           }
         }
         stringify() {
           if (this.error) throw this.error;
           if (this.stringified) return this.result;
           this.stringified = !0, this.sync();
-          let FF = this.result.opts,
-            cF = KF;
-          FF.syntax && (cF = FF.syntax.stringify), FF.stringifier && (cF = FF.stringifier), cF.stringify && (cF = cF.stringify);
-          let sF = new IF(cF, this.result.root, this.result.opts).generate();
-          return this.result.css = sF[0], this.result.map = sF[1], this.result
+          let ss = this.result.opts,
+            Ms = Ps;
+          ss.syntax && (Ms = ss.syntax.stringify), ss.stringifier && (Ms = ss.stringifier), Ms.stringify && (Ms = Ms.stringify);
+          let as = new qs(Ms, this.result.root, this.result.opts).generate();
+          return this.result.css = as[0], this.result.map = as[1], this.result
         }
         sync() {
           if (this.error) throw this.error;
           if (this.processed) return this.result;
           if (this.processed = !0, this.processing) throw this.getAsyncError();
-          for (let FF of this.plugins) {
-            if (kF(this.runOnRoot(FF))) throw this.getAsyncError()
+          for (let ss of this.plugins) {
+            if (ds(this.runOnRoot(ss))) throw this.getAsyncError()
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let cF = this.result.root;
-            for (; !cF[FF];) cF[FF] = !0, this.walkSync(cF);
+            let Ms = this.result.root;
+            for (; !Ms[ss];) Ms[ss] = !0, this.walkSync(Ms);
             if (this.listeners.OnceExit)
-              if ("document" === cF.type)
-                for (let FF of cF.nodes) this.visitSync(this.listeners.OnceExit, FF);
-              else this.visitSync(this.listeners.OnceExit, cF)
+              if ("document" === Ms.type)
+                for (let ss of Ms.nodes) this.visitSync(this.listeners.OnceExit, ss);
+              else this.visitSync(this.listeners.OnceExit, Ms)
           }
           return this.result
         }
-        then(FF, cF) {
-          return this.async().then(FF, cF)
+        then(ss, Ms) {
+          return this.async().then(ss, Ms)
         }
         toString() {
           return this.css
         }
-        visitSync(FF, cF) {
-          for (let [KF, sF] of FF) {
-            let FF;
-            this.result.lastPlugin = KF;
+        visitSync(ss, Ms) {
+          for (let [Ps, as] of ss) {
+            let ss;
+            this.result.lastPlugin = Ps;
             try {
-              FF = sF(cF, this.helpers)
-            } catch (IF) {
-              throw this.handleError(IF, cF.proxyOf)
+              ss = as(Ms, this.helpers)
+            } catch (qs) {
+              throw this.handleError(qs, Ms.proxyOf)
             }
-            if ("root" !== cF.type && "document" !== cF.type && !cF.parent) return !0;
-            if (kF(FF)) throw this.getAsyncError()
+            if ("root" !== Ms.type && "document" !== Ms.type && !Ms.parent) return !0;
+            if (ds(ss)) throw this.getAsyncError()
           }
         }
-        visitTick(cF) {
-          let IF = cF[cF.length - 1],
+        visitTick(Ms) {
+          let qs = Ms[Ms.length - 1],
             {
-              node: KF,
-              visitors: sF
-            } = IF;
-          if ("root" !== KF.type && "document" !== KF.type && !KF.parent) return void cF.pop();
-          if (sF.length > 0 && IF.visitorIndex < sF.length) {
-            let [FF, cF] = sF[IF.visitorIndex];
-            IF.visitorIndex += 1, IF.visitorIndex === sF.length && (IF.visitors = [], IF.visitorIndex = 0), this.result.lastPlugin = FF;
+              node: Ps,
+              visitors: as
+            } = qs;
+          if ("root" !== Ps.type && "document" !== Ps.type && !Ps.parent) return void Ms.pop();
+          if (as.length > 0 && qs.visitorIndex < as.length) {
+            let [ss, Ms] = as[qs.visitorIndex];
+            qs.visitorIndex += 1, qs.visitorIndex === as.length && (qs.visitors = [], qs.visitorIndex = 0), this.result.lastPlugin = ss;
             try {
-              return cF(KF.toProxy(), this.helpers)
-            } catch (uF) {
-              throw this.handleError(uF, KF)
+              return Ms(Ps.toProxy(), this.helpers)
+            } catch (bs) {
+              throw this.handleError(bs, Ps)
             }
           }
-          if (0 !== IF.iterator) {
-            let sF, AF = IF.iterator;
-            for (; sF = KF.nodes[KF.indexes[AF]];)
-              if (KF.indexes[AF] += 1, !sF[FF]) return sF[FF] = !0, void cF.push(YF(sF));
-            IF.iterator = 0, delete KF.indexes[AF]
+          if (0 !== qs.iterator) {
+            let as, Ys = qs.iterator;
+            for (; as = Ps.nodes[Ps.indexes[Ys]];)
+              if (Ps.indexes[Ys] += 1, !as[ss]) return as[ss] = !0, void Ms.push(Bs(as));
+            qs.iterator = 0, delete Ps.indexes[Ys]
           }
-          let AF = IF.events;
-          for (; IF.eventIndex < AF.length;) {
-            let cF = AF[IF.eventIndex];
-            if (IF.eventIndex += 1, 0 === cF) return void(KF.nodes && KF.nodes.length && (KF[FF] = !0, IF.iterator = KF.getIterator()));
-            if (this.listeners[cF]) return void(IF.visitors = this.listeners[cF])
+          let Ys = qs.events;
+          for (; qs.eventIndex < Ys.length;) {
+            let Ms = Ys[qs.eventIndex];
+            if (qs.eventIndex += 1, 0 === Ms) return void(Ps.nodes && Ps.nodes.length && (Ps[ss] = !0, qs.iterator = Ps.getIterator()));
+            if (this.listeners[Ms]) return void(qs.visitors = this.listeners[Ms])
           }
-          cF.pop()
+          Ms.pop()
         }
-        walkSync(cF) {
-          cF[FF] = !0;
-          let IF = QF(cF);
-          for (let KF of IF)
-            if (0 === KF) cF.nodes && cF.each((cF => {
-              cF[FF] || this.walkSync(cF)
+        walkSync(Ms) {
+          Ms[ss] = !0;
+          let qs = os(Ms);
+          for (let Ps of qs)
+            if (0 === Ps) Ms.nodes && Ms.each((Ms => {
+              Ms[ss] || this.walkSync(Ms)
             }));
             else {
-              let FF = this.listeners[KF];
-              if (FF && this.visitSync(FF, cF.toProxy())) return
+              let ss = this.listeners[Ps];
+              if (ss && this.visitSync(ss, Ms.toProxy())) return
             }
         }
         warnings() {
@@ -3060,50 +3060,50 @@ export const modules = {
           return "LazyResult"
         }
       }
-      return JF.registerPostcss = FF => {
-        BF = FF
-      }, kI = JF, JF.default = JF, bF.registerLazyResult(JF), AF.registerLazyResult(JF), kI
+      return Ds.registerPostcss = ss => {
+        is = ss
+      }, Bq = Ds, Ds.default = Ds, vs.registerLazyResult(Ds), Ys.registerLazyResult(Ds), Bq
     }
 
-    function jI() {
-      if (JI) return BI;
-      JI = 1;
-      let FF = function() {
-          if (zI) return YI;
-          zI = 1;
-          let FF = qI(),
-            cF = eI(),
-            IF = (XI(), nI());
-          const KF = lI();
-          class sF {
-            constructor(IF, sF, AF) {
-              let uF;
-              sF = sF.toString(), this.stringified = !1, this._processor = IF, this._css = sF, this._opts = AF, this._map = void 0;
-              let iF = cF;
-              this.result = new KF(this._processor, uF, this._opts), this.result.css = sF;
-              let bF = this;
+    function Vq() {
+      if (tq) return Dq;
+      tq = 1;
+      let ss = function() {
+          if (iq) return Jq;
+          iq = 1;
+          let ss = kq(),
+            Ms = Sq(),
+            qs = (lq(), Nq());
+          const Ps = fq();
+          class as {
+            constructor(qs, as, Ys) {
+              let bs;
+              as = as.toString(), this.stringified = !1, this._processor = qs, this._css = as, this._opts = Ys, this._map = void 0;
+              let gs = Ms;
+              this.result = new Ps(this._processor, bs, this._opts), this.result.css = as;
+              let vs = this;
               Object.defineProperty(this.result, "root", {
-                get: () => bF.root
+                get: () => vs.root
               });
-              let oF = new FF(iF, uF, this._opts, sF);
-              if (oF.isMap()) {
-                let [FF, cF] = oF.generate();
-                FF && (this.result.css = FF), cF && (this.result.map = cF)
-              } else oF.clearAnnotation(), this.result.css = oF.css
+              let Fs = new ss(gs, bs, this._opts, as);
+              if (Fs.isMap()) {
+                let [ss, Ms] = Fs.generate();
+                ss && (this.result.css = ss), Ms && (this.result.map = Ms)
+              } else Fs.clearAnnotation(), this.result.css = Fs.css
             }
             async () {
               return this.error ? Promise.reject(this.error) : Promise.resolve(this.result)
-            } catch (FF) {
-              return this.async().catch(FF)
-            } finally(FF) {
-              return this.async().then(FF, FF)
+            } catch (ss) {
+              return this.async().catch(ss)
+            } finally(ss) {
+              return this.async().then(ss, ss)
             }
             sync() {
               if (this.error) throw this.error;
               return this.result
             }
-            then(FF, cF) {
-              return this.async().then(FF, cF)
+            then(ss, Ms) {
+              return this.async().then(ss, Ms)
             }
             toString() {
               return this._css
@@ -3131,126 +3131,126 @@ export const modules = {
             }
             get root() {
               if (this._root) return this._root;
-              let FF, cF = IF;
+              let ss, Ms = qs;
               try {
-                FF = cF(this._css, this._opts)
-              } catch (KF) {
-                this.error = KF
+                ss = Ms(this._css, this._opts)
+              } catch (Ps) {
+                this.error = Ps
               }
               if (this.error) throw this.error;
-              return this._root = FF, FF
+              return this._root = ss, ss
             }
             get[Symbol.toStringTag]() {
               return "NoWorkResult"
             }
           }
-          return YI = sF, sF.default = sF, YI
+          return Jq = as, as.default = as, Jq
         }(),
-        cF = ZI(),
-        IF = dI(),
-        KF = OI();
-      class sF {
+        Ms = uq(),
+        qs = Tq(),
+        Ps = yq();
+      class as {
         constructor() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-          this.version = "8.4.38", this.plugins = this.normalize(FF)
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+          this.version = "8.4.38", this.plugins = this.normalize(ss)
         }
-        normalize(FF) {
-          let cF = [];
-          for (let IF of FF)
-            if (!0 === IF.postcss ? IF = IF() : IF.postcss && (IF = IF.postcss), "object" === typeof IF && Array.isArray(IF.plugins)) cF = cF.concat(IF.plugins);
-            else if ("object" === typeof IF && IF.postcssPlugin) cF.push(IF);
-          else if ("function" === typeof IF) cF.push(IF);
+        normalize(ss) {
+          let Ms = [];
+          for (let qs of ss)
+            if (!0 === qs.postcss ? qs = qs() : qs.postcss && (qs = qs.postcss), "object" === typeof qs && Array.isArray(qs.plugins)) Ms = Ms.concat(qs.plugins);
+            else if ("object" === typeof qs && qs.postcssPlugin) Ms.push(qs);
+          else if ("function" === typeof qs) Ms.push(qs);
           else {
-            if ("object" !== typeof IF || !IF.parse && !IF.stringify) throw new Error(IF + " is not a PostCSS plugin")
+            if ("object" !== typeof qs || !qs.parse && !qs.stringify) throw new Error(qs + " is not a PostCSS plugin")
           }
-          return cF
+          return Ms
         }
-        process(IF) {
-          let KF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return this.plugins.length || KF.parser || KF.stringifier || KF.syntax ? new cF(this, IF, KF) : new FF(this, IF, KF)
+        process(qs) {
+          let Ps = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return this.plugins.length || Ps.parser || Ps.stringifier || Ps.syntax ? new Ms(this, qs, Ps) : new ss(this, qs, Ps)
         }
-        use(FF) {
-          return this.plugins = this.plugins.concat(this.normalize([FF])), this
+        use(ss) {
+          return this.plugins = this.plugins.concat(this.normalize([ss])), this
         }
       }
-      return BI = sF, sF.default = sF, KF.registerProcessor(sF), IF.registerProcessor(sF), BI
+      return Dq = as, as.default = as, Ps.registerProcessor(as), qs.registerProcessor(as), Dq
     }
-    const NI = kc(function() {
-      if (RI) return tI;
-      RI = 1;
-      let FF = tc(),
-        cF = LI(),
-        IF = ZI(),
-        KF = TI(),
-        sF = jI(),
-        AF = eI(),
-        uF = function() {
-          if (VI) return SI;
-          VI = 1;
-          let FF = LI(),
-            cF = xI(),
-            IF = PI(),
-            KF = HI(),
-            sF = aI(),
-            AF = OI(),
-            uF = hI();
+    const wq = BM(function() {
+      if (Qq) return Uq;
+      Qq = 1;
+      let ss = UM(),
+        Ms = Hq(),
+        qs = uq(),
+        Ps = Lq(),
+        as = Vq(),
+        Ys = Sq(),
+        bs = function() {
+          if (Zq) return Gq;
+          Zq = 1;
+          let ss = Hq(),
+            Ms = nq(),
+            qs = xq(),
+            Ps = Rq(),
+            as = Iq(),
+            Ys = yq(),
+            bs = eq();
 
-          function iF(bF, oF) {
-            if (Array.isArray(bF)) return bF.map((FF => iF(FF)));
+          function gs(vs, Fs) {
+            if (Array.isArray(vs)) return vs.map((ss => gs(ss)));
             let {
-              inputs: rF,
-              ...GF
-            } = bF;
-            if (rF) {
-              oF = [];
-              for (let FF of rF) {
-                let IF = {
-                  ...FF,
-                  __proto__: sF.prototype
+              inputs: zs,
+              ...Xs
+            } = vs;
+            if (zs) {
+              Fs = [];
+              for (let ss of zs) {
+                let qs = {
+                  ...ss,
+                  __proto__: as.prototype
                 };
-                IF.map && (IF.map = {
-                  ...IF.map,
-                  __proto__: cF.prototype
-                }), oF.push(IF)
+                qs.map && (qs.map = {
+                  ...qs.map,
+                  __proto__: Ms.prototype
+                }), Fs.push(qs)
               }
             }
-            if (GF.nodes && (GF.nodes = bF.nodes.map((FF => iF(FF, oF)))), GF.source) {
+            if (Xs.nodes && (Xs.nodes = vs.nodes.map((ss => gs(ss, Fs)))), Xs.source) {
               let {
-                inputId: FF,
-                ...cF
-              } = GF.source;
-              GF.source = cF, null != FF && (GF.source.input = oF[FF])
+                inputId: ss,
+                ...Ms
+              } = Xs.source;
+              Xs.source = Ms, null != ss && (Xs.source.input = Fs[ss])
             }
-            if ("root" === GF.type) return new AF(GF);
-            if ("decl" === GF.type) return new FF(GF);
-            if ("rule" === GF.type) return new uF(GF);
-            if ("comment" === GF.type) return new IF(GF);
-            if ("atrule" === GF.type) return new KF(GF);
-            throw new Error("Unknown node type: " + bF.type)
+            if ("root" === Xs.type) return new Ys(Xs);
+            if ("decl" === Xs.type) return new ss(Xs);
+            if ("rule" === Xs.type) return new bs(Xs);
+            if ("comment" === Xs.type) return new qs(Xs);
+            if ("atrule" === Xs.type) return new Ps(Xs);
+            throw new Error("Unknown node type: " + vs.type)
           }
-          return SI = iF, iF.default = iF, SI
+          return Gq = gs, gs.default = gs, Gq
         }(),
-        iF = dI(),
-        bF = yI(),
-        oF = PI(),
-        rF = HI(),
-        GF = lI(),
-        kF = aI(),
-        QF = nI(),
-        YF = UI(),
-        zF = hI(),
-        BF = OI(),
-        JF = DI();
+        gs = Tq(),
+        vs = Aq(),
+        Fs = xq(),
+        zs = Rq(),
+        Xs = fq(),
+        ds = Iq(),
+        os = Nq(),
+        Bs = Cq(),
+        Os = eq(),
+        is = yq(),
+        Ds = pq();
 
-      function SF() {
-        for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-        return 1 === cF.length && Array.isArray(cF[0]) && (cF = cF[0]), new sF(cF)
+      function ts() {
+        for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+        return 1 === Ms.length && Array.isArray(Ms[0]) && (Ms = Ms[0]), new as(Ms)
       }
-      return SF.plugin = function(FF, cF) {
-        let IF, KF = !1;
+      return ts.plugin = function(ss, Ms) {
+        let qs, Ps = !1;
 
-        function AF() {
-          console && console.warn && !KF && (KF = !0, console.warn(FF + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
+        function Ys() {
+          console && console.warn && !Ps && (Ps = !0, console.warn(ss + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
             NODE_ENV: "production",
             PUBLIC_URL: "",
             WDS_SOCKET_HOST: void 0,
@@ -3266,19 +3266,19 @@ export const modules = {
             WDS_SOCKET_PORT: void 0,
             FAST_REFRESH: !0,
             REACT_APP_DEV_URLS: "false"
-          }.LANG.startsWith("cn") && console.warn(FF + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
-          let IF = cF(...arguments);
-          return IF.postcssPlugin = FF, IF.postcssVersion = (new sF).version, IF
+          }.LANG.startsWith("cn") && console.warn(ss + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
+          let qs = Ms(...arguments);
+          return qs.postcssPlugin = ss, qs.postcssVersion = (new as).version, qs
         }
-        return Object.defineProperty(AF, "postcss", {
-          get: () => (IF || (IF = AF()), IF)
-        }), AF.process = function(FF, cF, IF) {
-          return SF([AF(IF)]).process(FF, cF)
-        }, AF
-      }, SF.stringify = AF, SF.parse = QF, SF.fromJSON = uF, SF.list = YF, SF.comment = FF => new oF(FF), SF.atRule = FF => new rF(FF), SF.decl = FF => new cF(FF), SF.rule = FF => new zF(FF), SF.root = FF => new BF(FF), SF.document = FF => new iF(FF), SF.CssSyntaxError = FF, SF.Declaration = cF, SF.pW = KF, SF.Processor = sF, SF.Document = iF, SF.Comment = oF, SF.Warning = bF, SF.AtRule = rF, SF.Result = GF, SF.Input = kF, SF.Rule = zF, SF.Root = BF, SF.Node = JF, IF.registerPostcss(SF), tI = SF, SF.default = SF, tI
+        return Object.defineProperty(Ys, "postcss", {
+          get: () => (qs || (qs = Ys()), qs)
+        }), Ys.process = function(ss, Ms, qs) {
+          return ts([Ys(qs)]).process(ss, Ms)
+        }, Ys
+      }, ts.stringify = Ys, ts.parse = os, ts.fromJSON = bs, ts.list = Bs, ts.comment = ss => new Fs(ss), ts.atRule = ss => new zs(ss), ts.decl = ss => new Ms(ss), ts.rule = ss => new Os(ss), ts.root = ss => new is(ss), ts.document = ss => new gs(ss), ts.CssSyntaxError = ss, ts.Declaration = Ms, ts.Wm = Ps, ts.Processor = as, ts.Document = gs, ts.Comment = Fs, ts.Warning = vs, ts.AtRule = zs, ts.Result = Xs, ts.Input = ds, ts.Rule = Os, ts.Root = is, ts.Node = Ds, qs.registerPostcss(ts), Uq = ts, ts.default = ts, Uq
     }());
-    NI.stringify, NI.fromJSON, NI.plugin, NI.parse, NI.list, NI.document, NI.comment, NI.atRule, NI.rule, NI.decl, NI.root, NI.CssSyntaxError, NI.Declaration, NI.pW, NI.Processor, NI.Document, NI.Comment, NI.Warning, NI.AtRule, NI.Result, NI.Input, NI.Rule, NI.Root, NI.Node;
-    const wI = {
+    wq.stringify, wq.fromJSON, wq.plugin, wq.parse, wq.list, wq.document, wq.comment, wq.atRule, wq.rule, wq.decl, wq.root, wq.CssSyntaxError, wq.Declaration, wq.Wm, wq.Processor, wq.Document, wq.Comment, wq.Warning, wq.AtRule, wq.Result, wq.Input, wq.Rule, wq.Root, wq.Node;
+    const rq = {
       script: "noscript",
       altglyph: "altGlyph",
       altglyphdef: "altGlyphDef",
@@ -3318,435 +3318,435 @@ export const modules = {
       radialgradient: "radialGradient"
     };
 
-    function EI(FF, cF) {
-      const IF = null == cF ? void 0 : cF.stylesWithHoverClass.get(FF);
-      if (IF) return IF;
-      let KF = FF;
+    function jq(ss, Ms) {
+      const qs = null == Ms ? void 0 : Ms.stylesWithHoverClass.get(ss);
+      if (qs) return qs;
+      let Ps = ss;
       try {
-        KF = NI([rc, Gc]).process(FF).css
-      } catch (sF) {
-        console.warn("Failed to adapt css for replay", sF)
+        Ps = wq([dM, oM]).process(ss).css
+      } catch (as) {
+        console.warn("Failed to adapt css for replay", as)
       }
-      return null == cF || cF.stylesWithHoverClass.set(FF, KF), KF
+      return null == Ms || Ms.stylesWithHoverClass.set(ss, Ps), Ps
     }
 
-    function gI() {
+    function mq() {
       return {
         stylesWithHoverClass: new Map
       }
     }
-    const WI = "rrweb-snapshot.createSandboxedIframe() requires root to be connected to a document before creating a sandboxed iframe.",
-      vI = new WeakSet;
+    const sP = "rrweb-snapshot.createSandboxedIframe() requires root to be connected to a document before creating a sandboxed iframe.",
+      MP = new WeakSet;
 
-    function FK(FF) {
-      if (FF.UNSAFE_allowUnprotectedRebuild) return;
-      const cF = FF.doc.defaultView;
-      if (cF && (!vI.has(FF.doc) || ! function(FF) {
-          if (!FF || "IFRAME" !== FF.tagName) return !1;
-          if (!("sandbox" in FF)) return !1;
-          const cF = Array.from(FF.sandbox);
-          return 1 === cF.length && "allow-same-origin" === cF[0]
-        }(cF.frameElement))) throw new Error("rrweb-snapshot.rebuild() cannot rebuild into an unprotected browser document. Use rebuildIntoSandboxedIframe() or set UNSAFE_allowUnprotectedRebuild: true only when you accept the script-execution risk.")
+    function qP(ss) {
+      if (ss.UNSAFE_allowUnprotectedRebuild) return;
+      const Ms = ss.doc.defaultView;
+      if (Ms && (!MP.has(ss.doc) || ! function(ss) {
+          if (!ss || "IFRAME" !== ss.tagName) return !1;
+          if (!("sandbox" in ss)) return !1;
+          const Ms = Array.from(ss.sandbox);
+          return 1 === Ms.length && "allow-same-origin" === Ms[0]
+        }(Ms.frameElement))) throw new Error("rrweb-snapshot.rebuild() cannot rebuild into an unprotected browser document. Use rebuildIntoSandboxedIframe() or set UNSAFE_allowUnprotectedRebuild: true only when you accept the script-execution risk.")
     }
 
-    function cK(FF, cF, IF, KF) {
+    function PP(ss, Ms, qs, Ps) {
       const {
-        doc: sF,
-        hackCss: AF,
-        cache: uF
-      } = KF;
-      FF.childNodes.length ? function(FF, cF, IF, KF) {
-        const sF = [];
-        for (const rF of FF.childNodes) rF.type === bF.Text && sF.push(rF);
-        const AF = cF.split("/* rr_split */");
-        for (; AF.length > 1 && AF.length > sF.length;) AF.splice(-2, 2, AF.slice(-2).join(""));
-        let uF = "";
-        IF && (uF = EI(AF.join(""), KF));
-        let iF = 0,
-          oF = -1;
-        for (let bF = 0; bF < sF.length && bF !== AF.length; bF++) {
-          const FF = sF[bF];
-          let cF = AF[bF];
-          const KF = bF < AF.length - 1 ? AF[bF + 1] : null;
-          if (IF && KF) {
-            let FF = iF,
-              IF = KF.length;
-            IF = Math.min(IF, 30);
-            let sF = !1;
-            for (; IF > 2; IF--) {
-              const cF = KF.substring(0, IF),
-                AF = uF.substring(iF).indexOf(cF);
-              if (sF = -1 !== AF, sF) {
-                FF += AF;
+        doc: as,
+        hackCss: Ys,
+        cache: bs
+      } = Ps;
+      ss.childNodes.length ? function(ss, Ms, qs, Ps) {
+        const as = [];
+        for (const zs of ss.childNodes) zs.type === vs.Text && as.push(zs);
+        const Ys = Ms.split("/* rr_split */");
+        for (; Ys.length > 1 && Ys.length > as.length;) Ys.splice(-2, 2, Ys.slice(-2).join(""));
+        let bs = "";
+        qs && (bs = jq(Ys.join(""), Ps));
+        let gs = 0,
+          Fs = -1;
+        for (let vs = 0; vs < as.length && vs !== Ys.length; vs++) {
+          const ss = as[vs];
+          let Ms = Ys[vs];
+          const Ps = vs < Ys.length - 1 ? Ys[vs + 1] : null;
+          if (qs && Ps) {
+            let ss = gs,
+              qs = Ps.length;
+            qs = Math.min(qs, 30);
+            let as = !1;
+            for (; qs > 2; qs--) {
+              const Ms = Ps.substring(0, qs),
+                Ys = bs.substring(gs).indexOf(Ms);
+              if (as = -1 !== Ys, as) {
+                ss += Ys;
                 break
               }
             }
-            sF || (FF += cF.length), cF = uF.substring(iF, FF), iF = FF
-          } else IF && (cF = uF.substring(iF)); - 1 !== oF && (cF = cF.substring(oF)), KF && (-1 !== oF || cF.endsWith("0p") && KF.startsWith("x")) && (oF = KF.indexOf("}"), -1 !== oF && (oF += 1, cF += KF.substring(0, oF))), FF.textContent = cF
+            as || (ss += Ms.length), Ms = bs.substring(gs, ss), gs = ss
+          } else qs && (Ms = bs.substring(gs)); - 1 !== Fs && (Ms = Ms.substring(Fs)), Ps && (-1 !== Fs || Ms.endsWith("0p") && Ps.startsWith("x")) && (Fs = Ps.indexOf("}"), -1 !== Fs && (Fs += 1, Ms += Ps.substring(0, Fs))), ss.textContent = Ms
         }
-      }(FF, IF, AF, uF) : (AF && (IF = EI(IF, uF)), cF.appendChild(sF.createTextNode(IF)))
+      }(ss, qs, Ys, bs) : (Ys && (qs = jq(qs, bs)), Ms.appendChild(as.createTextNode(qs)))
     }
 
-    function IK(FF, cF) {
-      var IF;
+    function aP(ss, Ms) {
+      var qs;
       const {
-        doc: KF,
-        hackCss: sF,
-        cache: AF
-      } = cF;
-      switch (FF.type) {
-        case bF.Document:
-          return KF.implementation.createDocument(null, "", null);
-        case bF.DocumentType:
-          return KF.implementation.createDocumentType(FF.name || "html", FF.publicId, FF.systemId);
-        case bF.Element: {
-          const sF = function(FF) {
-            let cF = wI[FF.tagName] ? wI[FF.tagName] : FF.tagName;
-            return "link" === cF && FF.attributes._cssText && (cF = "style"), cF
-          }(FF);
-          let AF;
-          FF.isSVG ? AF = KF.createElementNS("http://www.w3.org/2000/svg", sF) : (FF.isCustom && (null == (IF = KF.defaultView) ? void 0 : IF.customElements) && !KF.defaultView.customElements.get(FF.tagName) && KF.defaultView.customElements.define(FF.tagName, class extends KF.defaultView.HTMLElement {}), AF = KF.createElement(sF));
-          const iF = {};
-          for (const IF in FF.attributes) {
-            if (!Object.prototype.hasOwnProperty.call(FF.attributes, IF)) continue;
-            let bF = FF.attributes[IF];
-            if (("option" !== sF || "selected" !== IF || !1 !== bF) && null !== bF)
-              if (!0 === bF && (bF = ""), IF.startsWith("rr_")) iF[IF] = bF;
+        doc: Ps,
+        hackCss: as,
+        cache: Ys
+      } = Ms;
+      switch (ss.type) {
+        case vs.Document:
+          return Ps.implementation.createDocument(null, "", null);
+        case vs.DocumentType:
+          return Ps.implementation.createDocumentType(ss.name || "html", ss.publicId, ss.systemId);
+        case vs.Element: {
+          const as = function(ss) {
+            let Ms = rq[ss.tagName] ? rq[ss.tagName] : ss.tagName;
+            return "link" === Ms && ss.attributes._cssText && (Ms = "style"), Ms
+          }(ss);
+          let Ys;
+          ss.isSVG ? Ys = Ps.createElementNS("http://www.w3.org/2000/svg", as) : (ss.isCustom && (null == (qs = Ps.defaultView) ? void 0 : qs.customElements) && !Ps.defaultView.customElements.get(ss.tagName) && Ps.defaultView.customElements.define(ss.tagName, class extends Ps.defaultView.HTMLElement {}), Ys = Ps.createElement(as));
+          const gs = {};
+          for (const qs in ss.attributes) {
+            if (!Object.prototype.hasOwnProperty.call(ss.attributes, qs)) continue;
+            let vs = ss.attributes[qs];
+            if (("option" !== as || "selected" !== qs || !1 !== vs) && null !== vs)
+              if (!0 === vs && (vs = ""), qs.startsWith("rr_")) gs[qs] = vs;
               else {
-                if ("string" !== typeof bF);
+                if ("string" !== typeof vs);
                 else {
-                  if ("style" === sF && "_cssText" === IF) {
-                    cK(FF, AF, bF, cF);
+                  if ("style" === as && "_cssText" === qs) {
+                    PP(ss, Ys, vs, Ms);
                     continue
                   }
-                  if ("textarea" === sF && "value" === IF) {
-                    AF.appendChild(KF.createTextNode(bF)), FF.childNodes = [];
+                  if ("textarea" === as && "value" === qs) {
+                    Ys.appendChild(Ps.createTextNode(vs)), ss.childNodes = [];
                     continue
                   }
                 }
                 try {
-                  if (FF.isSVG && "xlink:href" === IF) AF.setAttributeNS("http://www.w3.org/1999/xlink", IF, bF.toString());
-                  else if ("onload" === IF || "onclick" === IF || "onmouse" === IF.substring(0, 7)) AF.setAttribute("_" + IF, bF.toString());
+                  if (ss.isSVG && "xlink:href" === qs) Ys.setAttributeNS("http://www.w3.org/1999/xlink", qs, vs.toString());
+                  else if ("onload" === qs || "onclick" === qs || "onmouse" === qs.substring(0, 7)) Ys.setAttribute("_" + qs, vs.toString());
                   else {
-                    if ("meta" === sF && "Content-Security-Policy" === FF.attributes["http-equiv"] && "content" === IF) {
-                      AF.setAttribute("csp-content", bF.toString());
+                    if ("meta" === as && "Content-Security-Policy" === ss.attributes["http-equiv"] && "content" === qs) {
+                      Ys.setAttribute("csp-content", vs.toString());
                       continue
                     }
-                    "link" === sF && ("preload" === FF.attributes.rel && "script" === FF.attributes.as || "modulepreload" === FF.attributes.rel) || "link" === sF && "prefetch" === FF.attributes.rel && "string" === typeof FF.attributes.href && "js" === qF(FF.attributes.href) || ("img" === sF && FF.attributes.srcset && FF.attributes.rr_dataURL ? AF.setAttribute("rrweb-original-srcset", FF.attributes.srcset) : AF.setAttribute(IF, bF.toString()))
+                    "link" === as && ("preload" === ss.attributes.rel && "script" === ss.attributes.as || "modulepreload" === ss.attributes.rel) || "link" === as && "prefetch" === ss.attributes.rel && "string" === typeof ss.attributes.href && "js" === Is(ss.attributes.href) || ("img" === as && ss.attributes.srcset && ss.attributes.rr_dataURL ? Ys.setAttribute("rrweb-original-srcset", ss.attributes.srcset) : Ys.setAttribute(qs, vs.toString()))
                   }
-                } catch (uF) {}
+                } catch (bs) {}
               }
           }
-          for (const cF in iF) {
-            const IF = iF[cF];
-            if ("canvas" === sF && "rr_dataURL" === cF) {
-              const FF = KF.createElement("img");
-              FF.onload = () => {
-                const cF = AF.getContext("2d");
-                cF && cF.drawImage(FF, 0, 0, FF.width, FF.height)
-              }, FF.src = IF.toString(), AF.RRNodeType && (AF.rr_dataURL = IF.toString())
-            } else if ("img" === sF && "rr_dataURL" === cF) {
-              const cF = AF;
-              cF.currentSrc.startsWith("data:") || (cF.setAttribute("rrweb-original-src", FF.attributes.src), cF.src = IF.toString())
+          for (const Ms in gs) {
+            const qs = gs[Ms];
+            if ("canvas" === as && "rr_dataURL" === Ms) {
+              const ss = Ps.createElement("img");
+              ss.onload = () => {
+                const Ms = Ys.getContext("2d");
+                Ms && Ms.drawImage(ss, 0, 0, ss.width, ss.height)
+              }, ss.src = qs.toString(), Ys.RRNodeType && (Ys.rr_dataURL = qs.toString())
+            } else if ("img" === as && "rr_dataURL" === Ms) {
+              const Ms = Ys;
+              Ms.currentSrc.startsWith("data:") || (Ms.setAttribute("rrweb-original-src", ss.attributes.src), Ms.src = qs.toString())
             }
-            if ("rr_width" === cF) AF.style.setProperty("width", IF.toString());
-            else if ("rr_height" === cF) AF.style.setProperty("height", IF.toString());
-            else if ("rr_mediaCurrentTime" === cF && "number" === typeof IF) AF.currentTime = IF;
-            else if ("rr_mediaState" === cF) switch (IF) {
+            if ("rr_width" === Ms) Ys.style.setProperty("width", qs.toString());
+            else if ("rr_height" === Ms) Ys.style.setProperty("height", qs.toString());
+            else if ("rr_mediaCurrentTime" === Ms && "number" === typeof qs) Ys.currentTime = qs;
+            else if ("rr_mediaState" === Ms) switch (qs) {
               case "played":
-                AF.play().catch((FF => console.warn("media playback error", FF)));
+                Ys.play().catch((ss => console.warn("media playback error", ss)));
                 break;
               case "paused":
-                AF.pause()
-            } else "rr_mediaPlaybackRate" === cF && "number" === typeof IF ? AF.playbackRate = IF : "rr_mediaMuted" === cF && "boolean" === typeof IF ? AF.muted = IF : "rr_mediaLoop" === cF && "boolean" === typeof IF ? AF.loop = IF : "rr_mediaVolume" === cF && "number" === typeof IF ? AF.volume = IF : "rr_open_mode" === cF && AF.setAttribute("rr_open_mode", IF)
+                Ys.pause()
+            } else "rr_mediaPlaybackRate" === Ms && "number" === typeof qs ? Ys.playbackRate = qs : "rr_mediaMuted" === Ms && "boolean" === typeof qs ? Ys.muted = qs : "rr_mediaLoop" === Ms && "boolean" === typeof qs ? Ys.loop = qs : "rr_mediaVolume" === Ms && "number" === typeof qs ? Ys.volume = qs : "rr_open_mode" === Ms && Ys.setAttribute("rr_open_mode", qs)
           }
-          if (FF.isShadowHost)
-            if (AF.shadowRoot)
-              for (; AF.shadowRoot.firstChild;) AF.shadowRoot.removeChild(AF.shadowRoot.firstChild);
-            else AF.attachShadow({
+          if (ss.isShadowHost)
+            if (Ys.shadowRoot)
+              for (; Ys.shadowRoot.firstChild;) Ys.shadowRoot.removeChild(Ys.shadowRoot.firstChild);
+            else Ys.attachShadow({
               mode: "open"
             });
-          return "input" !== sF && "textarea" !== sF || AF.setAttribute("autocomplete", "off"), AF
+          return "input" !== as && "textarea" !== as || Ys.setAttribute("autocomplete", "off"), Ys
         }
-        case bF.Text:
-          return FF.isStyle && sF ? KF.createTextNode(EI(FF.textContent, AF)) : KF.createTextNode(FF.textContent);
-        case bF.CDATA:
-          return KF.createCDATASection(FF.textContent);
-        case bF.Comment:
-          return KF.createComment(FF.textContent);
+        case vs.Text:
+          return ss.isStyle && as ? Ps.createTextNode(jq(ss.textContent, Ys)) : Ps.createTextNode(ss.textContent);
+        case vs.CDATA:
+          return Ps.createCDATASection(ss.textContent);
+        case vs.Comment:
+          return Ps.createComment(ss.textContent);
         default:
           return null
       }
     }
 
-    function KK(FF, cF) {
+    function YP(ss, Ms) {
       const {
-        doc: IF,
-        mirror: KF,
-        skipChild: sF = !1,
-        hackCss: AF = !0,
-        afterAppend: uF,
-        cache: iF
-      } = cF;
-      if (KF.has(FF.id)) {
-        const cF = KF.NAF(FF.id),
-          IF = KF.getMeta(cF);
-        if (rF = FF, (oF = IF) && rF && oF.type === rF.type && (oF.type === bF.Document ? oF.compatMode === rF.compatMode : oF.type === bF.DocumentType ? oF.name === rF.name && oF.publicId === rF.publicId && oF.systemId === rF.systemId : oF.type === bF.Comment || oF.type === bF.Text || oF.type === bF.CDATA ? oF.textContent === rF.textContent : oF.type === bF.Element && oF.tagName === rF.tagName && JSON.stringify(oF.attributes) === JSON.stringify(rF.attributes) && oF.isSVG === rF.isSVG && oF.needBlock === rF.needBlock)) return KF.NAF(FF.id)
+        doc: qs,
+        mirror: Ps,
+        skipChild: as = !1,
+        hackCss: Ys = !0,
+        afterAppend: bs,
+        cache: gs
+      } = Ms;
+      if (Ps.has(ss.id)) {
+        const Ms = Ps.Gbs(ss.id),
+          qs = Ps.getMeta(Ms);
+        if (zs = ss, (Fs = qs) && zs && Fs.type === zs.type && (Fs.type === vs.Document ? Fs.compatMode === zs.compatMode : Fs.type === vs.DocumentType ? Fs.name === zs.name && Fs.publicId === zs.publicId && Fs.systemId === zs.systemId : Fs.type === vs.Comment || Fs.type === vs.Text || Fs.type === vs.CDATA ? Fs.textContent === zs.textContent : Fs.type === vs.Element && Fs.tagName === zs.tagName && JSON.stringify(Fs.attributes) === JSON.stringify(zs.attributes) && Fs.isSVG === zs.isSVG && Fs.needBlock === zs.needBlock)) return Ps.Gbs(ss.id)
       }
-      var oF, rF;
-      let GF = IK(FF, {
-        doc: IF,
-        hackCss: AF,
-        cache: iF
+      var Fs, zs;
+      let Xs = aP(ss, {
+        doc: qs,
+        hackCss: Ys,
+        cache: gs
       });
-      if (!GF) return null;
-      if (FF.rootId && KF.NAF(FF.rootId) !== IF && KF.replace(FF.rootId, IF), FF.type === bF.Document && (IF.close(), IF.open(), "BackCompat" === FF.compatMode && FF.childNodes && FF.childNodes[0].type !== bF.DocumentType && (FF.childNodes[0].type === bF.Element && "xmlns" in FF.childNodes[0].attributes && "http://www.w3.org/1999/xhtml" === FF.childNodes[0].attributes.xmlns ? IF.write('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">') : IF.write('<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">')), GF = IF), KF.add(GF, FF), (FF.type === bF.Document || FF.type === bF.Element) && !sF)
-        for (const kF of FF.childNodes) {
-          const cF = KK(kF, {
-            doc: IF,
-            mirror: KF,
+      if (!Xs) return null;
+      if (ss.rootId && Ps.Gbs(ss.rootId) !== qs && Ps.replace(ss.rootId, qs), ss.type === vs.Document && (qs.close(), qs.open(), "BackCompat" === ss.compatMode && ss.childNodes && ss.childNodes[0].type !== vs.DocumentType && (ss.childNodes[0].type === vs.Element && "xmlns" in ss.childNodes[0].attributes && "http://www.w3.org/1999/xhtml" === ss.childNodes[0].attributes.xmlns ? qs.write('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">') : qs.write('<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">')), Xs = qs), Ps.add(Xs, ss), (ss.type === vs.Document || ss.type === vs.Element) && !as)
+        for (const ds of ss.childNodes) {
+          const Ms = YP(ds, {
+            doc: qs,
+            mirror: Ps,
             skipChild: !1,
-            hackCss: AF,
-            afterAppend: uF,
-            cache: iF
+            hackCss: Ys,
+            afterAppend: bs,
+            cache: gs
           });
-          if (cF) {
-            if (kF.isShadow && tF(GF) && GF.shadowRoot) GF.shadowRoot.appendChild(cF);
-            else if (FF.type === bF.Document && kF.type == bF.Element) {
-              const FF = cF;
-              let IF = null;
-              FF.childNodes.forEach((FF => {
-                "BODY" === FF.nodeName && (IF = FF)
-              })), IF ? (FF.removeChild(IF), GF.appendChild(cF), FF.appendChild(IF)) : GF.appendChild(cF)
-            } else GF.appendChild(cF);
-            uF && uF(cF, kF.id)
-          } else console.warn("Failed to rebuild", kF)
+          if (Ms) {
+            if (ds.isShadow && Zs(Xs) && Xs.shadowRoot) Xs.shadowRoot.appendChild(Ms);
+            else if (ss.type === vs.Document && ds.type == vs.Element) {
+              const ss = Ms;
+              let qs = null;
+              ss.childNodes.forEach((ss => {
+                "BODY" === ss.nodeName && (qs = ss)
+              })), qs ? (ss.removeChild(qs), Xs.appendChild(Ms), ss.appendChild(qs)) : Xs.appendChild(Ms)
+            } else Xs.appendChild(Ms);
+            bs && bs(Ms, ds.id)
+          } else console.warn("Failed to rebuild", ds)
         }
-      return GF
+      return Xs
     }
 
-    function sK(FF, cF) {
-      FK(cF);
+    function bP(ss, Ms) {
+      qP(Ms);
       const {
-        doc: IF,
-        onVisit: KF,
-        hackCss: sF = !0,
-        afterAppend: AF,
-        cache: uF,
-        mirror: iF = new eF
-      } = cF, oF = KK(FF, {
-        doc: IF,
-        mirror: iF,
+        doc: qs,
+        onVisit: Ps,
+        hackCss: as = !0,
+        afterAppend: Ys,
+        cache: bs,
+        mirror: gs = new cs
+      } = Ms, Fs = YP(ss, {
+        doc: qs,
+        mirror: gs,
         skipChild: !1,
-        hackCss: sF,
-        afterAppend: AF,
-        cache: uF
+        hackCss: as,
+        afterAppend: Ys,
+        cache: bs
       });
-      return function(FF, cF) {
-        for (const KF of FF.getIds()) FF.has(KF) && (IF = FF.NAF(KF), cF(IF));
-        var IF
-      }(iF, (FF => {
-        KF && KF(FF),
-          function(FF, cF) {
-            const IF = cF.getMeta(FF);
-            if ((null == IF ? void 0 : IF.type) !== bF.Element) return;
-            const KF = FF;
-            for (const sF in IF.attributes) {
-              if (!Object.prototype.hasOwnProperty.call(IF.attributes, sF) || !sF.startsWith("rr_")) continue;
-              const FF = IF.attributes[sF];
-              "rr_scrollLeft" === sF && (KF.scrollLeft = FF), "rr_scrollTop" === sF && (KF.scrollTop = FF)
+      return function(ss, Ms) {
+        for (const Ps of ss.getIds()) ss.has(Ps) && (qs = ss.Gbs(Ps), Ms(qs));
+        var qs
+      }(gs, (ss => {
+        Ps && Ps(ss),
+          function(ss, Ms) {
+            const qs = Ms.getMeta(ss);
+            if ((null == qs ? void 0 : qs.type) !== vs.Element) return;
+            const Ps = ss;
+            for (const as in qs.attributes) {
+              if (!Object.prototype.hasOwnProperty.call(qs.attributes, as) || !as.startsWith("rr_")) continue;
+              const ss = qs.attributes[as];
+              "rr_scrollLeft" === as && (Ps.scrollLeft = ss), "rr_scrollTop" === as && (Ps.scrollTop = ss)
             }
-          }(FF, iF)
-      })), oF
+          }(ss, gs)
+      })), Fs
     }
-    var AK = Object.defineProperty,
-      uK = (FF, cF, IF) => ((FF, cF, IF) => cF in FF ? AK(FF, cF, {
+    var gP = Object.defineProperty,
+      vP = (ss, Ms, qs) => ((ss, Ms, qs) => Ms in ss ? gP(ss, Ms, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: IF
-      }) : FF[cF] = IF)(FF, "symbol" !== typeof cF ? cF + "" : cF, IF),
-      iK = Object.defineProperty,
-      bK = (FF, cF, IF) => ((FF, cF, IF) => cF in FF ? iK(FF, cF, {
+        value: qs
+      }) : ss[Ms] = qs)(ss, "symbol" !== typeof Ms ? Ms + "" : Ms, qs),
+      FP = Object.defineProperty,
+      zP = (ss, Ms, qs) => ((ss, Ms, qs) => Ms in ss ? FP(ss, Ms, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: IF
-      }) : FF[cF] = IF)(FF, "symbol" !== typeof cF ? cF + "" : cF, IF);
+        value: qs
+      }) : ss[Ms] = qs)(ss, "symbol" !== typeof Ms ? Ms + "" : Ms, qs);
     Date.now().toString();
-    let oK = class {
+    let XP = class {
       constructor() {
-        bK(this, "idNodeMap", new Map), bK(this, "nodeMetaMap", new WeakMap)
+        zP(this, "idNodeMap", new Map), zP(this, "nodeMetaMap", new WeakMap)
       }
-      getId(FF) {
-        var cF;
-        if (!FF) return -1;
-        return (null == (cF = this.getMeta(FF)) ? void 0 : cF.id) ?? -1
+      getId(ss) {
+        var Ms;
+        if (!ss) return -1;
+        return (null == (Ms = this.getMeta(ss)) ? void 0 : Ms.id) ?? -1
       }
-      NAF(FF) {
-        return this.idNodeMap.get(FF) || null
+      Gbs(ss) {
+        return this.idNodeMap.get(ss) || null
       }
       getIds() {
         return Array.from(this.idNodeMap.keys())
       }
-      getMeta(FF) {
-        return this.nodeMetaMap.get(FF) || null
+      getMeta(ss) {
+        return this.nodeMetaMap.get(ss) || null
       }
-      removeNodeFromMap(FF) {
-        const cF = this.getId(FF);
-        this.idNodeMap.delete(cF), FF.childNodes && FF.childNodes.forEach((FF => this.removeNodeFromMap(FF)))
+      removeNodeFromMap(ss) {
+        const Ms = this.getId(ss);
+        this.idNodeMap.delete(Ms), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
       }
-      has(FF) {
-        return this.idNodeMap.has(FF)
+      has(ss) {
+        return this.idNodeMap.has(ss)
       }
-      hasNode(FF) {
-        return this.nodeMetaMap.has(FF)
+      hasNode(ss) {
+        return this.nodeMetaMap.has(ss)
       }
-      add(FF, cF) {
-        const IF = cF.id;
-        this.idNodeMap.set(IF, FF), this.nodeMetaMap.set(FF, cF)
+      add(ss, Ms) {
+        const qs = Ms.id;
+        this.idNodeMap.set(qs, ss), this.nodeMetaMap.set(ss, Ms)
       }
-      replace(FF, cF) {
-        const IF = this.NAF(FF);
-        if (IF) {
-          const FF = this.nodeMetaMap.get(IF);
-          FF && this.nodeMetaMap.set(cF, FF)
+      replace(ss, Ms) {
+        const qs = this.Gbs(ss);
+        if (qs) {
+          const ss = this.nodeMetaMap.get(qs);
+          ss && this.nodeMetaMap.set(Ms, ss)
         }
-        this.idNodeMap.set(FF, cF)
+        this.idNodeMap.set(ss, Ms)
       }
       reset() {
         this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
       }
     };
 
-    function rK(FF) {
-      return FF && FF.__esModule && Object.prototype.hasOwnProperty.call(FF, "default") ? FF.default : FF
+    function dP(ss) {
+      return ss && ss.__esModule && Object.prototype.hasOwnProperty.call(ss, "default") ? ss.default : ss
     }
 
-    function GK(FF) {
-      if (FF.__esModule) return FF;
-      var cF = FF.default;
-      if ("function" == typeof cF) {
-        var IF = function FF() {
-          return this instanceof FF ? Reflect.construct(cF, arguments, this.constructor) : cF.apply(this, arguments)
+    function oP(ss) {
+      if (ss.__esModule) return ss;
+      var Ms = ss.default;
+      if ("function" == typeof Ms) {
+        var qs = function ss() {
+          return this instanceof ss ? Reflect.construct(Ms, arguments, this.constructor) : Ms.apply(this, arguments)
         };
-        IF.prototype = cF.prototype
-      } else IF = {};
-      return Object.defineProperty(IF, "__esModule", {
+        qs.prototype = Ms.prototype
+      } else qs = {};
+      return Object.defineProperty(qs, "__esModule", {
         value: !0
-      }), Object.keys(FF).forEach((function(cF) {
-        var KF = Object.getOwnPropertyDescriptor(FF, cF);
-        Object.defineProperty(IF, cF, KF.get ? KF : {
+      }), Object.keys(ss).forEach((function(Ms) {
+        var Ps = Object.getOwnPropertyDescriptor(ss, Ms);
+        Object.defineProperty(qs, Ms, Ps.get ? Ps : {
           enumerable: !0,
           get: function() {
-            return FF[cF]
+            return ss[Ms]
           }
         })
-      })), IF
+      })), qs
     }
-    var kK, QK = {
+    var BP, OP = {
       exports: {}
     };
 
-    function YK() {
-      if (kK) return QK.exports;
-      kK = 1;
-      var FF = String,
-        cF = function() {
+    function JP() {
+      if (BP) return OP.exports;
+      BP = 1;
+      var ss = String,
+        Ms = function() {
           return {
             isColorSupported: !1,
-            reset: FF,
-            bold: FF,
-            dim: FF,
-            italic: FF,
-            underline: FF,
-            inverse: FF,
-            hidden: FF,
-            strikethrough: FF,
-            black: FF,
-            red: FF,
-            green: FF,
-            yellow: FF,
-            blue: FF,
-            magenta: FF,
-            cyan: FF,
-            white: FF,
-            gray: FF,
-            bgBlack: FF,
-            bgRed: FF,
-            bgGreen: FF,
-            bgYellow: FF,
-            bgBlue: FF,
-            bgMagenta: FF,
-            bgCyan: FF,
-            bgWhite: FF
+            reset: ss,
+            bold: ss,
+            dim: ss,
+            italic: ss,
+            underline: ss,
+            inverse: ss,
+            hidden: ss,
+            strikethrough: ss,
+            black: ss,
+            red: ss,
+            green: ss,
+            yellow: ss,
+            blue: ss,
+            magenta: ss,
+            cyan: ss,
+            white: ss,
+            gray: ss,
+            bgBlack: ss,
+            bgRed: ss,
+            bgGreen: ss,
+            bgYellow: ss,
+            bgBlue: ss,
+            bgMagenta: ss,
+            bgCyan: ss,
+            bgWhite: ss
           }
         };
-      return QK.exports = cF(), QK.exports.createColors = cF, QK.exports
+      return OP.exports = Ms(), OP.exports.createColors = Ms, OP.exports
     }
-    const zK = GK(Object.freeze(Object.defineProperty({
+    const iP = oP(Object.freeze(Object.defineProperty({
       __proto__: null,
       default: {}
     }, Symbol.toStringTag, {
       value: "Module"
     })));
-    var BK, JK;
+    var DP, tP;
 
-    function SK() {
-      if (JK) return BK;
-      JK = 1;
-      let FF = YK(),
-        cF = zK;
-      class IF extends Error {
-        constructor(FF, cF, KF, sF, AF, uF) {
-          super(FF), this.name = "CssSyntaxError", this.reason = FF, AF && (this.file = AF), sF && (this.source = sF), uF && (this.plugin = uF), "undefined" !== typeof cF && "undefined" !== typeof KF && ("number" === typeof cF ? (this.line = cF, this.column = KF) : (this.line = cF.line, this.column = cF.column, this.endLine = KF.line, this.endColumn = KF.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, IF)
+    function GP() {
+      if (tP) return DP;
+      tP = 1;
+      let ss = JP(),
+        Ms = iP;
+      class qs extends Error {
+        constructor(ss, Ms, Ps, as, Ys, bs) {
+          super(ss), this.name = "CssSyntaxError", this.reason = ss, Ys && (this.file = Ys), as && (this.source = as), bs && (this.plugin = bs), "undefined" !== typeof Ms && "undefined" !== typeof Ps && ("number" === typeof Ms ? (this.line = Ms, this.column = Ps) : (this.line = Ms.line, this.column = Ms.column, this.endLine = Ps.line, this.endColumn = Ps.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, qs)
         }
         setMessage() {
           this.message = this.plugin ? this.plugin + ": " : "", this.message += this.file ? this.file : "<css input>", "undefined" !== typeof this.line && (this.message += ":" + this.line + ":" + this.column), this.message += ": " + this.reason
         }
-        showSourceCode(IF) {
+        showSourceCode(qs) {
           if (!this.source) return "";
-          let KF = this.source;
-          null == IF && (IF = FF.isColorSupported), cF && IF && (KF = cF(KF));
-          let sF, AF, uF = KF.split(/\r?\n/),
-            iF = Math.max(this.line - 3, 0),
-            bF = Math.min(this.line + 2, uF.length),
-            oF = String(bF).length;
-          if (IF) {
+          let Ps = this.source;
+          null == qs && (qs = ss.isColorSupported), Ms && qs && (Ps = Ms(Ps));
+          let as, Ys, bs = Ps.split(/\r?\n/),
+            gs = Math.max(this.line - 3, 0),
+            vs = Math.min(this.line + 2, bs.length),
+            Fs = String(vs).length;
+          if (qs) {
             let {
-              bold: cF,
-              gray: IF,
-              red: KF
-            } = FF.createColors(!0);
-            sF = FF => cF(KF(FF)), AF = FF => IF(FF)
-          } else sF = AF = FF => FF;
-          return uF.slice(iF, bF).map(((FF, cF) => {
-            let IF = iF + 1 + cF,
-              KF = " " + (" " + IF).slice(-oF) + " | ";
-            if (IF === this.line) {
-              let cF = AF(KF.replace(/\d/g, " ")) + FF.slice(0, this.column - 1).replace(/[^\t]/g, " ");
-              return sF(">") + AF(KF) + FF + "\n " + cF + sF("^")
+              bold: Ms,
+              gray: qs,
+              red: Ps
+            } = ss.createColors(!0);
+            as = ss => Ms(Ps(ss)), Ys = ss => qs(ss)
+          } else as = Ys = ss => ss;
+          return bs.slice(gs, vs).map(((ss, Ms) => {
+            let qs = gs + 1 + Ms,
+              Ps = " " + (" " + qs).slice(-Fs) + " | ";
+            if (qs === this.line) {
+              let Ms = Ys(Ps.replace(/\d/g, " ")) + ss.slice(0, this.column - 1).replace(/[^\t]/g, " ");
+              return as(">") + Ys(Ps) + ss + "\n " + Ms + as("^")
             }
-            return " " + AF(KF) + FF
+            return " " + Ys(Ps) + ss
           })).join("\n")
         }
         toString() {
-          let FF = this.showSourceCode();
-          return FF && (FF = "\n\n" + FF + "\n"), this.name + ": " + this.message + FF
+          let ss = this.showSourceCode();
+          return ss && (ss = "\n\n" + ss + "\n"), this.name + ": " + this.message + ss
         }
       }
-      return BK = IF, IF.default = IF, BK
+      return DP = qs, qs.default = qs, DP
     }
-    var VK, tK, RK, pK, fK, MK, eK, DK, LK, CK, xK, aK, qK, PK, TK, dK, XK, yK, lK, HK, OK, UK, hK, mK, nK, ZK, jK, NK, wK, EK, gK, WK, vK, Fs, cs, Is, Ks, ss, As, us, is, bs, os, rs, Gs, ks, Qs, Ys, zs, Bs, Ss, Vs, ts, Rs = {};
+    var ZP, UP, QP, WP, EP, cP, SP, pP, HP, KP, nP, IP, kP, xP, LP, TP, lP, AP, fP, RP, yP, CP, eP, hP, NP, uP, VP, wP, rP, jP, mP, sa, Ma, qa, Pa, aa, Ya, ba, ga, va, Fa, za, Xa, da, oa, Ba, Oa, Ja, ia, Da, ta, Ga, Za, Ua = {};
 
-    function ps() {
-      return VK || (VK = 1, Rs.isClean = Symbol("isClean"), Rs.my = Symbol("my")), Rs
+    function Qa() {
+      return ZP || (ZP = 1, Ua.isClean = Symbol("isClean"), Ua.my = Symbol("my")), Ua
     }
 
-    function fs() {
-      if (RK) return tK;
-      RK = 1;
-      const FF = {
+    function Wa() {
+      if (QP) return UP;
+      QP = 1;
+      const ss = {
         after: "\n",
         beforeClose: "\n",
         beforeComment: "\n",
@@ -3760,708 +3760,708 @@ export const modules = {
         indent: "    ",
         semicolon: !1
       };
-      class cF {
-        constructor(FF) {
-          this.builder = FF
+      class Ms {
+        constructor(ss) {
+          this.builder = ss
         }
-        atrule(FF, cF) {
-          let IF = "@" + FF.name,
-            KF = FF.params ? this.rawValue(FF, "params") : "";
-          if ("undefined" !== typeof FF.raws.afterName ? IF += FF.raws.afterName : KF && (IF += " "), FF.nodes) this.block(FF, IF + KF);
+        atrule(ss, Ms) {
+          let qs = "@" + ss.name,
+            Ps = ss.params ? this.rawValue(ss, "params") : "";
+          if ("undefined" !== typeof ss.raws.afterName ? qs += ss.raws.afterName : Ps && (qs += " "), ss.nodes) this.block(ss, qs + Ps);
           else {
-            let sF = (FF.raws.between || "") + (cF ? ";" : "");
-            this.builder(IF + KF + sF, FF)
+            let as = (ss.raws.between || "") + (Ms ? ";" : "");
+            this.builder(qs + Ps + as, ss)
           }
         }
-        beforeAfter(FF, cF) {
-          let IF;
-          IF = "decl" === FF.type ? this.raw(FF, null, "beforeDecl") : "comment" === FF.type ? this.raw(FF, null, "beforeComment") : "before" === cF ? this.raw(FF, null, "beforeRule") : this.raw(FF, null, "beforeClose");
-          let KF = FF.parent,
-            sF = 0;
-          for (; KF && "root" !== KF.type;) sF += 1, KF = KF.parent;
-          if (IF.includes("\n")) {
-            let cF = this.raw(FF, null, "indent");
-            if (cF.length)
-              for (let FF = 0; FF < sF; FF++) IF += cF
+        beforeAfter(ss, Ms) {
+          let qs;
+          qs = "decl" === ss.type ? this.raw(ss, null, "beforeDecl") : "comment" === ss.type ? this.raw(ss, null, "beforeComment") : "before" === Ms ? this.raw(ss, null, "beforeRule") : this.raw(ss, null, "beforeClose");
+          let Ps = ss.parent,
+            as = 0;
+          for (; Ps && "root" !== Ps.type;) as += 1, Ps = Ps.parent;
+          if (qs.includes("\n")) {
+            let Ms = this.raw(ss, null, "indent");
+            if (Ms.length)
+              for (let ss = 0; ss < as; ss++) qs += Ms
           }
-          return IF
+          return qs
         }
-        block(FF, cF) {
-          let IF, KF = this.raw(FF, "between", "beforeOpen");
-          this.builder(cF + KF + "{", FF, "start"), FF.nodes && FF.nodes.length ? (this.body(FF), IF = this.raw(FF, "after")) : IF = this.raw(FF, "after", "emptyBody"), IF && this.builder(IF), this.builder("}", FF, "end")
+        block(ss, Ms) {
+          let qs, Ps = this.raw(ss, "between", "beforeOpen");
+          this.builder(Ms + Ps + "{", ss, "start"), ss.nodes && ss.nodes.length ? (this.body(ss), qs = this.raw(ss, "after")) : qs = this.raw(ss, "after", "emptyBody"), qs && this.builder(qs), this.builder("}", ss, "end")
         }
-        body(FF) {
-          let cF = FF.nodes.length - 1;
-          for (; cF > 0 && "comment" === FF.nodes[cF].type;) cF -= 1;
-          let IF = this.raw(FF, "semicolon");
-          for (let KF = 0; KF < FF.nodes.length; KF++) {
-            let sF = FF.nodes[KF],
-              AF = this.raw(sF, "before");
-            AF && this.builder(AF), this.stringify(sF, cF !== KF || IF)
+        body(ss) {
+          let Ms = ss.nodes.length - 1;
+          for (; Ms > 0 && "comment" === ss.nodes[Ms].type;) Ms -= 1;
+          let qs = this.raw(ss, "semicolon");
+          for (let Ps = 0; Ps < ss.nodes.length; Ps++) {
+            let as = ss.nodes[Ps],
+              Ys = this.raw(as, "before");
+            Ys && this.builder(Ys), this.stringify(as, Ms !== Ps || qs)
           }
         }
-        comment(FF) {
-          let cF = this.raw(FF, "left", "commentLeft"),
-            IF = this.raw(FF, "right", "commentRight");
-          this.builder("/*" + cF + FF.text + IF + "*/", FF)
+        comment(ss) {
+          let Ms = this.raw(ss, "left", "commentLeft"),
+            qs = this.raw(ss, "right", "commentRight");
+          this.builder("/*" + Ms + ss.text + qs + "*/", ss)
         }
-        decl(FF, cF) {
-          let IF = this.raw(FF, "between", "colon"),
-            KF = FF.prop + IF + this.rawValue(FF, "value");
-          FF.important && (KF += FF.raws.important || " !important"), cF && (KF += ";"), this.builder(KF, FF)
+        decl(ss, Ms) {
+          let qs = this.raw(ss, "between", "colon"),
+            Ps = ss.prop + qs + this.rawValue(ss, "value");
+          ss.important && (Ps += ss.raws.important || " !important"), Ms && (Ps += ";"), this.builder(Ps, ss)
         }
-        document(FF) {
-          this.body(FF)
+        document(ss) {
+          this.body(ss)
         }
-        raw(cF, IF, KF) {
-          let sF;
-          if (KF || (KF = IF), IF && (sF = cF.raws[IF], "undefined" !== typeof sF)) return sF;
-          let AF = cF.parent;
-          if ("before" === KF) {
-            if (!AF || "root" === AF.type && AF.first === cF) return "";
-            if (AF && "document" === AF.type) return ""
+        raw(Ms, qs, Ps) {
+          let as;
+          if (Ps || (Ps = qs), qs && (as = Ms.raws[qs], "undefined" !== typeof as)) return as;
+          let Ys = Ms.parent;
+          if ("before" === Ps) {
+            if (!Ys || "root" === Ys.type && Ys.first === Ms) return "";
+            if (Ys && "document" === Ys.type) return ""
           }
-          if (!AF) return FF[KF];
-          let uF = cF.root();
-          if (uF.rawCache || (uF.rawCache = {}), "undefined" !== typeof uF.rawCache[KF]) return uF.rawCache[KF];
-          if ("before" === KF || "after" === KF) return this.beforeAfter(cF, KF);
+          if (!Ys) return ss[Ps];
+          let bs = Ms.root();
+          if (bs.rawCache || (bs.rawCache = {}), "undefined" !== typeof bs.rawCache[Ps]) return bs.rawCache[Ps];
+          if ("before" === Ps || "after" === Ps) return this.beforeAfter(Ms, Ps);
           {
-            let FF = "raw" + ((iF = KF)[0].toUpperCase() + iF.slice(1));
-            this[FF] ? sF = this[FF](uF, cF) : uF.walk((FF => {
-              if (sF = FF.raws[IF], "undefined" !== typeof sF) return !1
+            let ss = "raw" + ((gs = Ps)[0].toUpperCase() + gs.slice(1));
+            this[ss] ? as = this[ss](bs, Ms) : bs.walk((ss => {
+              if (as = ss.raws[qs], "undefined" !== typeof as) return !1
             }))
           }
-          var iF;
-          return "undefined" === typeof sF && (sF = FF[KF]), uF.rawCache[KF] = sF, sF
+          var gs;
+          return "undefined" === typeof as && (as = ss[Ps]), bs.rawCache[Ps] = as, as
         }
-        rawBeforeClose(FF) {
-          let cF;
-          return FF.walk((FF => {
-            if (FF.nodes && FF.nodes.length > 0 && "undefined" !== typeof FF.raws.after) return cF = FF.raws.after, cF.includes("\n") && (cF = cF.replace(/[^\n]+$/, "")), !1
-          })), cF && (cF = cF.replace(/\S/g, "")), cF
+        rawBeforeClose(ss) {
+          let Ms;
+          return ss.walk((ss => {
+            if (ss.nodes && ss.nodes.length > 0 && "undefined" !== typeof ss.raws.after) return Ms = ss.raws.after, Ms.includes("\n") && (Ms = Ms.replace(/[^\n]+$/, "")), !1
+          })), Ms && (Ms = Ms.replace(/\S/g, "")), Ms
         }
-        rawBeforeComment(FF, cF) {
-          let IF;
-          return FF.walkComments((FF => {
-            if ("undefined" !== typeof FF.raws.before) return IF = FF.raws.before, IF.includes("\n") && (IF = IF.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof IF ? IF = this.raw(cF, null, "beforeDecl") : IF && (IF = IF.replace(/\S/g, "")), IF
+        rawBeforeComment(ss, Ms) {
+          let qs;
+          return ss.walkComments((ss => {
+            if ("undefined" !== typeof ss.raws.before) return qs = ss.raws.before, qs.includes("\n") && (qs = qs.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof qs ? qs = this.raw(Ms, null, "beforeDecl") : qs && (qs = qs.replace(/\S/g, "")), qs
         }
-        rawBeforeDecl(FF, cF) {
-          let IF;
-          return FF.walkDecls((FF => {
-            if ("undefined" !== typeof FF.raws.before) return IF = FF.raws.before, IF.includes("\n") && (IF = IF.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof IF ? IF = this.raw(cF, null, "beforeRule") : IF && (IF = IF.replace(/\S/g, "")), IF
+        rawBeforeDecl(ss, Ms) {
+          let qs;
+          return ss.walkDecls((ss => {
+            if ("undefined" !== typeof ss.raws.before) return qs = ss.raws.before, qs.includes("\n") && (qs = qs.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof qs ? qs = this.raw(Ms, null, "beforeRule") : qs && (qs = qs.replace(/\S/g, "")), qs
         }
-        rawBeforeOpen(FF) {
-          let cF;
-          return FF.walk((FF => {
-            if ("decl" !== FF.type && (cF = FF.raws.between, "undefined" !== typeof cF)) return !1
-          })), cF
+        rawBeforeOpen(ss) {
+          let Ms;
+          return ss.walk((ss => {
+            if ("decl" !== ss.type && (Ms = ss.raws.between, "undefined" !== typeof Ms)) return !1
+          })), Ms
         }
-        rawBeforeRule(FF) {
-          let cF;
-          return FF.walk((IF => {
-            if (IF.nodes && (IF.parent !== FF || FF.first !== IF) && "undefined" !== typeof IF.raws.before) return cF = IF.raws.before, cF.includes("\n") && (cF = cF.replace(/[^\n]+$/, "")), !1
-          })), cF && (cF = cF.replace(/\S/g, "")), cF
+        rawBeforeRule(ss) {
+          let Ms;
+          return ss.walk((qs => {
+            if (qs.nodes && (qs.parent !== ss || ss.first !== qs) && "undefined" !== typeof qs.raws.before) return Ms = qs.raws.before, Ms.includes("\n") && (Ms = Ms.replace(/[^\n]+$/, "")), !1
+          })), Ms && (Ms = Ms.replace(/\S/g, "")), Ms
         }
-        rawColon(FF) {
-          let cF;
-          return FF.walkDecls((FF => {
-            if ("undefined" !== typeof FF.raws.between) return cF = FF.raws.between.replace(/[^\s:]/g, ""), !1
-          })), cF
+        rawColon(ss) {
+          let Ms;
+          return ss.walkDecls((ss => {
+            if ("undefined" !== typeof ss.raws.between) return Ms = ss.raws.between.replace(/[^\s:]/g, ""), !1
+          })), Ms
         }
-        rawEmptyBody(FF) {
-          let cF;
-          return FF.walk((FF => {
-            if (FF.nodes && 0 === FF.nodes.length && (cF = FF.raws.after, "undefined" !== typeof cF)) return !1
-          })), cF
+        rawEmptyBody(ss) {
+          let Ms;
+          return ss.walk((ss => {
+            if (ss.nodes && 0 === ss.nodes.length && (Ms = ss.raws.after, "undefined" !== typeof Ms)) return !1
+          })), Ms
         }
-        rawIndent(FF) {
-          if (FF.raws.indent) return FF.raws.indent;
-          let cF;
-          return FF.walk((IF => {
-            let KF = IF.parent;
-            if (KF && KF !== FF && KF.parent && KF.parent === FF && "undefined" !== typeof IF.raws.before) {
-              let FF = IF.raws.before.split("\n");
-              return cF = FF[FF.length - 1], cF = cF.replace(/\S/g, ""), !1
+        rawIndent(ss) {
+          if (ss.raws.indent) return ss.raws.indent;
+          let Ms;
+          return ss.walk((qs => {
+            let Ps = qs.parent;
+            if (Ps && Ps !== ss && Ps.parent && Ps.parent === ss && "undefined" !== typeof qs.raws.before) {
+              let ss = qs.raws.before.split("\n");
+              return Ms = ss[ss.length - 1], Ms = Ms.replace(/\S/g, ""), !1
             }
-          })), cF
+          })), Ms
         }
-        rawSemicolon(FF) {
-          let cF;
-          return FF.walk((FF => {
-            if (FF.nodes && FF.nodes.length && "decl" === FF.last.type && (cF = FF.raws.semicolon, "undefined" !== typeof cF)) return !1
-          })), cF
+        rawSemicolon(ss) {
+          let Ms;
+          return ss.walk((ss => {
+            if (ss.nodes && ss.nodes.length && "decl" === ss.last.type && (Ms = ss.raws.semicolon, "undefined" !== typeof Ms)) return !1
+          })), Ms
         }
-        rawValue(FF, cF) {
-          let IF = FF[cF],
-            KF = FF.raws[cF];
-          return KF && KF.value === IF ? KF.raw : IF
+        rawValue(ss, Ms) {
+          let qs = ss[Ms],
+            Ps = ss.raws[Ms];
+          return Ps && Ps.value === qs ? Ps.raw : qs
         }
-        root(FF) {
-          this.body(FF), FF.raws.after && this.builder(FF.raws.after)
+        root(ss) {
+          this.body(ss), ss.raws.after && this.builder(ss.raws.after)
         }
-        rule(FF) {
-          this.block(FF, this.rawValue(FF, "selector")), FF.raws.ownSemicolon && this.builder(FF.raws.ownSemicolon, FF, "end")
+        rule(ss) {
+          this.block(ss, this.rawValue(ss, "selector")), ss.raws.ownSemicolon && this.builder(ss.raws.ownSemicolon, ss, "end")
         }
-        stringify(FF, cF) {
-          if (!this[FF.type]) throw new Error("Unknown AST node type " + FF.type + ". Maybe you need to change PostCSS stringifier.");
-          this[FF.type](FF, cF)
+        stringify(ss, Ms) {
+          if (!this[ss.type]) throw new Error("Unknown AST node type " + ss.type + ". Maybe you need to change PostCSS stringifier.");
+          this[ss.type](ss, Ms)
         }
       }
-      return tK = cF, cF.default = cF, tK
+      return UP = Ms, Ms.default = Ms, UP
     }
 
-    function Ms() {
-      if (fK) return pK;
-      fK = 1;
-      let FF = fs();
+    function Ea() {
+      if (EP) return WP;
+      EP = 1;
+      let ss = Wa();
 
-      function cF(cF, IF) {
-        new FF(IF).stringify(cF)
+      function Ms(Ms, qs) {
+        new ss(qs).stringify(Ms)
       }
-      return pK = cF, cF.default = cF, pK
+      return WP = Ms, Ms.default = Ms, WP
     }
 
-    function es() {
-      if (eK) return MK;
-      eK = 1;
+    function ca() {
+      if (SP) return cP;
+      SP = 1;
       let {
-        isClean: FF,
-        my: cF
-      } = ps(), IF = SK(), KF = fs(), sF = Ms();
+        isClean: ss,
+        my: Ms
+      } = Qa(), qs = GP(), Ps = Wa(), as = Ea();
 
-      function AF(FF, cF) {
-        let IF = new FF.constructor;
-        for (let KF in FF) {
-          if (!Object.prototype.hasOwnProperty.call(FF, KF)) continue;
-          if ("proxyCache" === KF) continue;
-          let sF = FF[KF],
-            uF = typeof sF;
-          "parent" === KF && "object" === uF ? cF && (IF[KF] = cF) : "source" === KF ? IF[KF] = sF : Array.isArray(sF) ? IF[KF] = sF.map((FF => AF(FF, IF))) : ("object" === uF && null !== sF && (sF = AF(sF)), IF[KF] = sF)
+      function Ys(ss, Ms) {
+        let qs = new ss.constructor;
+        for (let Ps in ss) {
+          if (!Object.prototype.hasOwnProperty.call(ss, Ps)) continue;
+          if ("proxyCache" === Ps) continue;
+          let as = ss[Ps],
+            bs = typeof as;
+          "parent" === Ps && "object" === bs ? Ms && (qs[Ps] = Ms) : "source" === Ps ? qs[Ps] = as : Array.isArray(as) ? qs[Ps] = as.map((ss => Ys(ss, qs))) : ("object" === bs && null !== as && (as = Ys(as)), qs[Ps] = as)
         }
-        return IF
+        return qs
       }
-      class uF {
+      class bs {
         constructor() {
-          let IF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          this.raws = {}, this[FF] = !1, this[cF] = !0;
-          for (let FF in IF)
-            if ("nodes" === FF) {
+          let qs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          this.raws = {}, this[ss] = !1, this[Ms] = !0;
+          for (let ss in qs)
+            if ("nodes" === ss) {
               this.nodes = [];
-              for (let cF of IF[FF]) "function" === typeof cF.clone ? this.append(cF.clone()) : this.append(cF)
-            } else this[FF] = IF[FF]
+              for (let Ms of qs[ss]) "function" === typeof Ms.clone ? this.append(Ms.clone()) : this.append(Ms)
+            } else this[ss] = qs[ss]
         }
-        addToError(FF) {
-          if (FF.postcssNode = this, FF.stack && this.source && /\n\s{4}at /.test(FF.stack)) {
-            let cF = this.source;
-            FF.stack = FF.stack.replace(/\n\s{4}at /, `$&${cF.input.from}:${cF.start.line}:${cF.start.column}$&`)
+        addToError(ss) {
+          if (ss.postcssNode = this, ss.stack && this.source && /\n\s{4}at /.test(ss.stack)) {
+            let Ms = this.source;
+            ss.stack = ss.stack.replace(/\n\s{4}at /, `$&${Ms.input.from}:${Ms.start.line}:${Ms.start.column}$&`)
           }
-          return FF
+          return ss
         }
-        after(FF) {
-          return this.parent.insertAfter(this, FF), this
+        after(ss) {
+          return this.parent.insertAfter(this, ss), this
         }
         assign() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          for (let cF in FF) this[cF] = FF[cF];
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          for (let Ms in ss) this[Ms] = ss[Ms];
           return this
         }
-        before(FF) {
-          return this.parent.insertBefore(this, FF), this
+        before(ss) {
+          return this.parent.insertBefore(this, ss), this
         }
-        cleanRaws(FF) {
-          delete this.raws.before, delete this.raws.after, FF || delete this.raws.between
+        cleanRaws(ss) {
+          delete this.raws.before, delete this.raws.after, ss || delete this.raws.between
         }
         clone() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            cF = AF(this);
-          for (let IF in FF) cF[IF] = FF[IF];
-          return cF
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            Ms = Ys(this);
+          for (let qs in ss) Ms[qs] = ss[qs];
+          return Ms
         }
         cloneAfter() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            cF = this.clone(FF);
-          return this.parent.insertAfter(this, cF), cF
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            Ms = this.clone(ss);
+          return this.parent.insertAfter(this, Ms), Ms
         }
         cloneBefore() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            cF = this.clone(FF);
-          return this.parent.insertBefore(this, cF), cF
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            Ms = this.clone(ss);
+          return this.parent.insertBefore(this, Ms), Ms
         }
-        error(FF) {
-          let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        error(ss) {
+          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
           if (this.source) {
             let {
-              end: IF,
-              start: KF
-            } = this.rangeBy(cF);
-            return this.source.input.error(FF, {
-              column: KF.column,
-              line: KF.line
+              end: qs,
+              start: Ps
+            } = this.rangeBy(Ms);
+            return this.source.input.error(ss, {
+              column: Ps.column,
+              line: Ps.line
             }, {
-              column: IF.column,
-              line: IF.line
-            }, cF)
+              column: qs.column,
+              line: qs.line
+            }, Ms)
           }
-          return new IF(FF)
+          return new qs(ss)
         }
         getProxyProcessor() {
           return {
-            get: (FF, cF) => "proxyOf" === cF ? FF : "root" === cF ? () => FF.root().toProxy() : FF[cF],
-            set: (FF, cF, IF) => (FF[cF] === IF || (FF[cF] = IF, "prop" !== cF && "value" !== cF && "name" !== cF && "params" !== cF && "important" !== cF && "text" !== cF || FF.markDirty()), !0)
+            get: (ss, Ms) => "proxyOf" === Ms ? ss : "root" === Ms ? () => ss.root().toProxy() : ss[Ms],
+            set: (ss, Ms, qs) => (ss[Ms] === qs || (ss[Ms] = qs, "prop" !== Ms && "value" !== Ms && "name" !== Ms && "params" !== Ms && "important" !== Ms && "text" !== Ms || ss.markDirty()), !0)
           }
         }
         markDirty() {
-          if (this[FF]) {
-            this[FF] = !1;
-            let cF = this;
-            for (; cF = cF.parent;) cF[FF] = !1
+          if (this[ss]) {
+            this[ss] = !1;
+            let Ms = this;
+            for (; Ms = Ms.parent;) Ms[ss] = !1
           }
         }
         next() {
           if (!this.parent) return;
-          let FF = this.parent.index(this);
-          return this.parent.nodes[FF + 1]
+          let ss = this.parent.index(this);
+          return this.parent.nodes[ss + 1]
         }
-        positionBy(FF, cF) {
-          let IF = this.source.start;
-          if (FF.index) IF = this.positionInside(FF.index, cF);
-          else if (FF.word) {
-            let KF = (cF = this.toString()).indexOf(FF.word); - 1 !== KF && (IF = this.positionInside(KF, cF))
+        positionBy(ss, Ms) {
+          let qs = this.source.start;
+          if (ss.index) qs = this.positionInside(ss.index, Ms);
+          else if (ss.word) {
+            let Ps = (Ms = this.toString()).indexOf(ss.word); - 1 !== Ps && (qs = this.positionInside(Ps, Ms))
           }
-          return IF
+          return qs
         }
-        positionInside(FF, cF) {
-          let IF = cF || this.toString(),
-            KF = this.source.start.column,
-            sF = this.source.start.line;
-          for (let AF = 0; AF < FF; AF++) "\n" === IF[AF] ? (KF = 1, sF += 1) : KF += 1;
+        positionInside(ss, Ms) {
+          let qs = Ms || this.toString(),
+            Ps = this.source.start.column,
+            as = this.source.start.line;
+          for (let Ys = 0; Ys < ss; Ys++) "\n" === qs[Ys] ? (Ps = 1, as += 1) : Ps += 1;
           return {
-            column: KF,
-            line: sF
+            column: Ps,
+            line: as
           }
         }
         prev() {
           if (!this.parent) return;
-          let FF = this.parent.index(this);
-          return this.parent.nodes[FF - 1]
+          let ss = this.parent.index(this);
+          return this.parent.nodes[ss - 1]
         }
-        rangeBy(FF) {
-          let cF = {
+        rangeBy(ss) {
+          let Ms = {
               column: this.source.start.column,
               line: this.source.start.line
             },
-            IF = this.source.end ? {
+            qs = this.source.end ? {
               column: this.source.end.column + 1,
               line: this.source.end.line
             } : {
-              column: cF.column + 1,
-              line: cF.line
+              column: Ms.column + 1,
+              line: Ms.line
             };
-          if (FF.word) {
-            let KF = this.toString(),
-              sF = KF.indexOf(FF.word); - 1 !== sF && (cF = this.positionInside(sF, KF), IF = this.positionInside(sF + FF.word.length, KF))
-          } else FF.start ? cF = {
-            column: FF.start.column,
-            line: FF.start.line
-          } : FF.index && (cF = this.positionInside(FF.index)), FF.end ? IF = {
-            column: FF.end.column,
-            line: FF.end.line
-          } : "number" === typeof FF.endIndex ? IF = this.positionInside(FF.endIndex) : FF.index && (IF = this.positionInside(FF.index + 1));
-          return (IF.line < cF.line || IF.line === cF.line && IF.column <= cF.column) && (IF = {
-            column: cF.column + 1,
-            line: cF.line
+          if (ss.word) {
+            let Ps = this.toString(),
+              as = Ps.indexOf(ss.word); - 1 !== as && (Ms = this.positionInside(as, Ps), qs = this.positionInside(as + ss.word.length, Ps))
+          } else ss.start ? Ms = {
+            column: ss.start.column,
+            line: ss.start.line
+          } : ss.index && (Ms = this.positionInside(ss.index)), ss.end ? qs = {
+            column: ss.end.column,
+            line: ss.end.line
+          } : "number" === typeof ss.endIndex ? qs = this.positionInside(ss.endIndex) : ss.index && (qs = this.positionInside(ss.index + 1));
+          return (qs.line < Ms.line || qs.line === Ms.line && qs.column <= Ms.column) && (qs = {
+            column: Ms.column + 1,
+            line: Ms.line
           }), {
-            end: IF,
-            start: cF
+            end: qs,
+            start: Ms
           }
         }
-        raw(FF, cF) {
-          return (new KF).raw(this, FF, cF)
+        raw(ss, Ms) {
+          return (new Ps).raw(this, ss, Ms)
         }
         remove() {
           return this.parent && this.parent.removeChild(this), this.parent = void 0, this
         }
         replaceWith() {
           if (this.parent) {
-            let KF = this,
-              sF = !1;
-            for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-            for (let FF of cF) FF === this ? sF = !0 : sF ? (this.parent.insertAfter(KF, FF), KF = FF) : this.parent.insertBefore(KF, FF);
-            sF || this.remove()
+            let Ps = this,
+              as = !1;
+            for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+            for (let ss of Ms) ss === this ? as = !0 : as ? (this.parent.insertAfter(Ps, ss), Ps = ss) : this.parent.insertBefore(Ps, ss);
+            as || this.remove()
           }
           return this
         }
         root() {
-          let FF = this;
-          for (; FF.parent && "document" !== FF.parent.type;) FF = FF.parent;
-          return FF
+          let ss = this;
+          for (; ss.parent && "document" !== ss.parent.type;) ss = ss.parent;
+          return ss
         }
-        toJSON(FF, cF) {
-          let IF = {},
-            KF = null == cF;
-          cF = cF || new Map;
-          let sF = 0;
-          for (let AF in this) {
-            if (!Object.prototype.hasOwnProperty.call(this, AF)) continue;
-            if ("parent" === AF || "proxyCache" === AF) continue;
-            let FF = this[AF];
-            if (Array.isArray(FF)) IF[AF] = FF.map((FF => "object" === typeof FF && FF.toJSON ? FF.toJSON(null, cF) : FF));
-            else if ("object" === typeof FF && FF.toJSON) IF[AF] = FF.toJSON(null, cF);
-            else if ("source" === AF) {
-              let KF = cF.get(FF.input);
-              null == KF && (KF = sF, cF.set(FF.input, sF), sF++), IF[AF] = {
-                end: FF.end,
-                inputId: KF,
-                start: FF.start
+        toJSON(ss, Ms) {
+          let qs = {},
+            Ps = null == Ms;
+          Ms = Ms || new Map;
+          let as = 0;
+          for (let Ys in this) {
+            if (!Object.prototype.hasOwnProperty.call(this, Ys)) continue;
+            if ("parent" === Ys || "proxyCache" === Ys) continue;
+            let ss = this[Ys];
+            if (Array.isArray(ss)) qs[Ys] = ss.map((ss => "object" === typeof ss && ss.toJSON ? ss.toJSON(null, Ms) : ss));
+            else if ("object" === typeof ss && ss.toJSON) qs[Ys] = ss.toJSON(null, Ms);
+            else if ("source" === Ys) {
+              let Ps = Ms.get(ss.input);
+              null == Ps && (Ps = as, Ms.set(ss.input, as), as++), qs[Ys] = {
+                end: ss.end,
+                inputId: Ps,
+                start: ss.start
               }
-            } else IF[AF] = FF
+            } else qs[Ys] = ss
           }
-          return KF && (IF.inputs = [...cF.keys()].map((FF => FF.toJSON()))), IF
+          return Ps && (qs.inputs = [...Ms.keys()].map((ss => ss.toJSON()))), qs
         }
         toProxy() {
           return this.proxyCache || (this.proxyCache = new Proxy(this, this.getProxyProcessor())), this.proxyCache
         }
         toString() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : sF;
-          FF.stringify && (FF = FF.stringify);
-          let cF = "";
-          return FF(this, (FF => {
-            cF += FF
-          })), cF
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : as;
+          ss.stringify && (ss = ss.stringify);
+          let Ms = "";
+          return ss(this, (ss => {
+            Ms += ss
+          })), Ms
         }
-        warn(FF, cF, IF) {
-          let KF = {
+        warn(ss, Ms, qs) {
+          let Ps = {
             node: this
           };
-          for (let sF in IF) KF[sF] = IF[sF];
-          return FF.warn(cF, KF)
+          for (let as in qs) Ps[as] = qs[as];
+          return ss.warn(Ms, Ps)
         }
         get proxyOf() {
           return this
         }
       }
-      return MK = uF, uF.default = uF, MK
+      return cP = bs, bs.default = bs, cP
     }
 
-    function Ds() {
-      if (LK) return DK;
-      LK = 1;
-      let FF = es();
-      class cF extends FF {
-        constructor(FF) {
-          FF && "undefined" !== typeof FF.value && "string" !== typeof FF.value && (FF = {
-            ...FF,
-            value: String(FF.value)
-          }), super(FF), this.type = "decl"
+    function Sa() {
+      if (HP) return pP;
+      HP = 1;
+      let ss = ca();
+      class Ms extends ss {
+        constructor(ss) {
+          ss && "undefined" !== typeof ss.value && "string" !== typeof ss.value && (ss = {
+            ...ss,
+            value: String(ss.value)
+          }), super(ss), this.type = "decl"
         }
         get variable() {
           return this.prop.startsWith("--") || "$" === this.prop[0]
         }
       }
-      return DK = cF, cF.default = cF, DK
+      return pP = Ms, Ms.default = Ms, pP
     }
 
-    function Ls() {
-      if (xK) return CK;
-      xK = 1;
-      return CK = {
+    function pa() {
+      if (nP) return KP;
+      nP = 1;
+      return KP = {
         nanoid: function() {
-          let FF = "",
-            cF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
-          for (; cF--;) FF += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
-          return FF
+          let ss = "",
+            Ms = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
+          for (; Ms--;) ss += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
+          return ss
         },
-        customAlphabet: function(FF) {
-          let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
+        customAlphabet: function(ss) {
+          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
           return function() {
-            let IF = "",
-              KF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cF;
-            for (; KF--;) IF += FF[Math.random() * FF.length | 0];
-            return IF
+            let qs = "",
+              Ps = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ms;
+            for (; Ps--;) qs += ss[Math.random() * ss.length | 0];
+            return qs
           }
         }
-      }, CK
+      }, KP
     }
 
-    function Cs() {
-      if (qK) return aK;
-      qK = 1;
+    function Ha() {
+      if (kP) return IP;
+      kP = 1;
       let {
-        SourceMapConsumer: FF,
-        SourceMapGenerator: cF
-      } = zK, {
-        existsSync: IF,
-        readFileSync: KF
-      } = zK, {
-        dirname: sF,
-        join: AF
-      } = zK;
-      class uF {
-        constructor(FF, cF) {
-          if (!1 === cF.map) return;
-          this.loadAnnotation(FF), this.inline = this.startWith(this.annotation, "data:");
-          let IF = cF.map ? cF.map.prev : void 0,
-            KF = this.loadMap(cF.from, IF);
-          !this.mapFile && cF.from && (this.mapFile = cF.from), this.mapFile && (this.root = sF(this.mapFile)), KF && (this.text = KF)
+        SourceMapConsumer: ss,
+        SourceMapGenerator: Ms
+      } = iP, {
+        existsSync: qs,
+        readFileSync: Ps
+      } = iP, {
+        dirname: as,
+        join: Ys
+      } = iP;
+      class bs {
+        constructor(ss, Ms) {
+          if (!1 === Ms.map) return;
+          this.loadAnnotation(ss), this.inline = this.startWith(this.annotation, "data:");
+          let qs = Ms.map ? Ms.map.prev : void 0,
+            Ps = this.loadMap(Ms.from, qs);
+          !this.mapFile && Ms.from && (this.mapFile = Ms.from), this.mapFile && (this.root = as(this.mapFile)), Ps && (this.text = Ps)
         }
         consumer() {
-          return this.consumerCache || (this.consumerCache = new FF(this.text)), this.consumerCache
+          return this.consumerCache || (this.consumerCache = new ss(this.text)), this.consumerCache
         }
-        decodeInline(FF) {
-          if (/^data:application\/json;charset=utf-?8,/.test(FF) || /^data:application\/json,/.test(FF)) return decodeURIComponent(FF.substr(RegExp.lastMatch.length));
-          if (/^data:application\/json;charset=utf-?8;base64,/.test(FF) || /^data:application\/json;base64,/.test(FF)) return cF = FF.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(cF, "base64").toString() : window.atob(cF);
-          var cF;
-          let IF = FF.match(/data:application\/json;([^,]+),/)[1];
-          throw new Error("Unsupported source map encoding " + IF)
+        decodeInline(ss) {
+          if (/^data:application\/json;charset=utf-?8,/.test(ss) || /^data:application\/json,/.test(ss)) return decodeURIComponent(ss.substr(RegExp.lastMatch.length));
+          if (/^data:application\/json;charset=utf-?8;base64,/.test(ss) || /^data:application\/json;base64,/.test(ss)) return Ms = ss.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(Ms, "base64").toString() : window.atob(Ms);
+          var Ms;
+          let qs = ss.match(/data:application\/json;([^,]+),/)[1];
+          throw new Error("Unsupported source map encoding " + qs)
         }
-        getAnnotationURL(FF) {
-          return FF.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
+        getAnnotationURL(ss) {
+          return ss.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
         }
-        isMap(FF) {
-          return "object" === typeof FF && ("string" === typeof FF.mappings || "string" === typeof FF._mappings || Array.isArray(FF.sections))
+        isMap(ss) {
+          return "object" === typeof ss && ("string" === typeof ss.mappings || "string" === typeof ss._mappings || Array.isArray(ss.sections))
         }
-        loadAnnotation(FF) {
-          let cF = FF.match(/\/\*\s*# sourceMappingURL=/gm);
-          if (!cF) return;
-          let IF = FF.lastIndexOf(cF.pop()),
-            KF = FF.indexOf("*/", IF);
-          IF > -1 && KF > -1 && (this.annotation = this.getAnnotationURL(FF.substring(IF, KF)))
+        loadAnnotation(ss) {
+          let Ms = ss.match(/\/\*\s*# sourceMappingURL=/gm);
+          if (!Ms) return;
+          let qs = ss.lastIndexOf(Ms.pop()),
+            Ps = ss.indexOf("*/", qs);
+          qs > -1 && Ps > -1 && (this.annotation = this.getAnnotationURL(ss.substring(qs, Ps)))
         }
-        loadFile(FF) {
-          if (this.root = sF(FF), IF(FF)) return this.mapFile = FF, KF(FF, "utf-8").toString().trim()
+        loadFile(ss) {
+          if (this.root = as(ss), qs(ss)) return this.mapFile = ss, Ps(ss, "utf-8").toString().trim()
         }
-        loadMap(IF, KF) {
-          if (!1 === KF) return !1;
-          if (KF) {
-            if ("string" === typeof KF) return KF;
-            if ("function" !== typeof KF) {
-              if (KF instanceof FF) return cF.fromSourceMap(KF).toString();
-              if (KF instanceof cF) return KF.toString();
-              if (this.isMap(KF)) return JSON.stringify(KF);
-              throw new Error("Unsupported previous source map format: " + KF.toString())
+        loadMap(qs, Ps) {
+          if (!1 === Ps) return !1;
+          if (Ps) {
+            if ("string" === typeof Ps) return Ps;
+            if ("function" !== typeof Ps) {
+              if (Ps instanceof ss) return Ms.fromSourceMap(Ps).toString();
+              if (Ps instanceof Ms) return Ps.toString();
+              if (this.isMap(Ps)) return JSON.stringify(Ps);
+              throw new Error("Unsupported previous source map format: " + Ps.toString())
             } {
-              let FF = KF(IF);
-              if (FF) {
-                let cF = this.loadFile(FF);
-                if (!cF) throw new Error("Unable to load previous source map: " + FF.toString());
-                return cF
+              let ss = Ps(qs);
+              if (ss) {
+                let Ms = this.loadFile(ss);
+                if (!Ms) throw new Error("Unable to load previous source map: " + ss.toString());
+                return Ms
               }
             }
           } else {
             if (this.inline) return this.decodeInline(this.annotation);
             if (this.annotation) {
-              let FF = this.annotation;
-              return IF && (FF = AF(sF(IF), FF)), this.loadFile(FF)
+              let ss = this.annotation;
+              return qs && (ss = Ys(as(qs), ss)), this.loadFile(ss)
             }
           }
         }
-        startWith(FF, cF) {
-          return !!FF && FF.substr(0, cF.length) === cF
+        startWith(ss, Ms) {
+          return !!ss && ss.substr(0, Ms.length) === Ms
         }
         withContent() {
           return !!(this.consumer().sourcesContent && this.consumer().sourcesContent.length > 0)
         }
       }
-      return aK = uF, uF.default = uF, aK
+      return IP = bs, bs.default = bs, IP
     }
 
-    function xs() {
-      if (TK) return PK;
-      TK = 1;
+    function Ka() {
+      if (LP) return xP;
+      LP = 1;
       let {
-        SourceMapConsumer: FF,
-        SourceMapGenerator: cF
-      } = zK, {
-        fileURLToPath: IF,
-        pathToFileURL: KF
-      } = zK, {
-        isAbsolute: sF,
-        resolve: AF
-      } = zK, {
-        nanoid: uF
-      } = Ls(), iF = zK, bF = SK(), oF = Cs(), rF = Symbol("fromOffsetCache"), GF = Boolean(FF && cF), kF = Boolean(AF && sF);
-      class QF {
-        constructor(FF) {
-          let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (null === FF || "undefined" === typeof FF || "object" === typeof FF && !FF.toString) throw new Error(`PostCSS received ${FF} instead of CSS string`);
-          if (this.css = FF.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, cF.from && (!kF || /^\w+:\/\//.test(cF.from) || sF(cF.from) ? this.file = cF.from : this.file = AF(cF.from)), kF && GF) {
-            let FF = new oF(this.css, cF);
-            if (FF.text) {
-              this.map = FF;
-              let cF = FF.consumer().file;
-              !this.file && cF && (this.file = this.mapResolve(cF))
+        SourceMapConsumer: ss,
+        SourceMapGenerator: Ms
+      } = iP, {
+        fileURLToPath: qs,
+        pathToFileURL: Ps
+      } = iP, {
+        isAbsolute: as,
+        resolve: Ys
+      } = iP, {
+        nanoid: bs
+      } = pa(), gs = iP, vs = GP(), Fs = Ha(), zs = Symbol("fromOffsetCache"), Xs = Boolean(ss && Ms), ds = Boolean(Ys && as);
+      class os {
+        constructor(ss) {
+          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (null === ss || "undefined" === typeof ss || "object" === typeof ss && !ss.toString) throw new Error(`PostCSS received ${ss} instead of CSS string`);
+          if (this.css = ss.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, Ms.from && (!ds || /^\w+:\/\//.test(Ms.from) || as(Ms.from) ? this.file = Ms.from : this.file = Ys(Ms.from)), ds && Xs) {
+            let ss = new Fs(this.css, Ms);
+            if (ss.text) {
+              this.map = ss;
+              let Ms = ss.consumer().file;
+              !this.file && Ms && (this.file = this.mapResolve(Ms))
             }
           }
-          this.file || (this.id = "<input css " + uF(6) + ">"), this.map && (this.map.file = this.from)
+          this.file || (this.id = "<input css " + bs(6) + ">"), this.map && (this.map.file = this.from)
         }
-        error(FF, cF, IF) {
-          let sF, AF, uF, iF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-          if (cF && "object" === typeof cF) {
-            let FF = cF,
-              KF = IF;
-            if ("number" === typeof FF.offset) {
-              let KF = this.fromOffset(FF.offset);
-              cF = KF.line, IF = KF.col
-            } else cF = FF.line, IF = FF.column;
-            if ("number" === typeof KF.offset) {
-              let FF = this.fromOffset(KF.offset);
-              AF = FF.line, uF = FF.col
-            } else AF = KF.line, uF = KF.column
-          } else if (!IF) {
-            let FF = this.fromOffset(cF);
-            cF = FF.line, IF = FF.col
+        error(ss, Ms, qs) {
+          let as, Ys, bs, gs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+          if (Ms && "object" === typeof Ms) {
+            let ss = Ms,
+              Ps = qs;
+            if ("number" === typeof ss.offset) {
+              let Ps = this.fromOffset(ss.offset);
+              Ms = Ps.line, qs = Ps.col
+            } else Ms = ss.line, qs = ss.column;
+            if ("number" === typeof Ps.offset) {
+              let ss = this.fromOffset(Ps.offset);
+              Ys = ss.line, bs = ss.col
+            } else Ys = Ps.line, bs = Ps.column
+          } else if (!qs) {
+            let ss = this.fromOffset(Ms);
+            Ms = ss.line, qs = ss.col
           }
-          let oF = this.origin(cF, IF, AF, uF);
-          return sF = oF ? new bF(FF, void 0 === oF.endLine ? oF.line : {
-            column: oF.column,
-            line: oF.line
-          }, void 0 === oF.endLine ? oF.column : {
-            column: oF.endColumn,
-            line: oF.endLine
-          }, oF.source, oF.file, iF.plugin) : new bF(FF, void 0 === AF ? cF : {
-            column: IF,
-            line: cF
-          }, void 0 === AF ? IF : {
-            column: uF,
-            line: AF
-          }, this.css, this.file, iF.plugin), sF.input = {
-            column: IF,
-            endColumn: uF,
-            endLine: AF,
-            line: cF,
+          let Fs = this.origin(Ms, qs, Ys, bs);
+          return as = Fs ? new vs(ss, void 0 === Fs.endLine ? Fs.line : {
+            column: Fs.column,
+            line: Fs.line
+          }, void 0 === Fs.endLine ? Fs.column : {
+            column: Fs.endColumn,
+            line: Fs.endLine
+          }, Fs.source, Fs.file, gs.plugin) : new vs(ss, void 0 === Ys ? Ms : {
+            column: qs,
+            line: Ms
+          }, void 0 === Ys ? qs : {
+            column: bs,
+            line: Ys
+          }, this.css, this.file, gs.plugin), as.input = {
+            column: qs,
+            endColumn: bs,
+            endLine: Ys,
+            line: Ms,
             source: this.css
-          }, this.file && (KF && (sF.input.url = KF(this.file).toString()), sF.input.file = this.file), sF
+          }, this.file && (Ps && (as.input.url = Ps(this.file).toString()), as.input.file = this.file), as
         }
-        fromOffset(FF) {
-          let cF, IF;
-          if (this[rF]) IF = this[rF];
+        fromOffset(ss) {
+          let Ms, qs;
+          if (this[zs]) qs = this[zs];
           else {
-            let FF = this.css.split("\n");
-            IF = new Array(FF.length);
-            let cF = 0;
-            for (let KF = 0, sF = FF.length; KF < sF; KF++) IF[KF] = cF, cF += FF[KF].length + 1;
-            this[rF] = IF
+            let ss = this.css.split("\n");
+            qs = new Array(ss.length);
+            let Ms = 0;
+            for (let Ps = 0, as = ss.length; Ps < as; Ps++) qs[Ps] = Ms, Ms += ss[Ps].length + 1;
+            this[zs] = qs
           }
-          cF = IF[IF.length - 1];
-          let KF = 0;
-          if (FF >= cF) KF = IF.length - 1;
+          Ms = qs[qs.length - 1];
+          let Ps = 0;
+          if (ss >= Ms) Ps = qs.length - 1;
           else {
-            let cF, sF = IF.length - 2;
-            for (; KF < sF;)
-              if (cF = KF + (sF - KF >> 1), FF < IF[cF]) sF = cF - 1;
+            let Ms, as = qs.length - 2;
+            for (; Ps < as;)
+              if (Ms = Ps + (as - Ps >> 1), ss < qs[Ms]) as = Ms - 1;
               else {
-                if (!(FF >= IF[cF + 1])) {
-                  KF = cF;
+                if (!(ss >= qs[Ms + 1])) {
+                  Ps = Ms;
                   break
                 }
-                KF = cF + 1
+                Ps = Ms + 1
               }
           }
           return {
-            col: FF - IF[KF] + 1,
-            line: KF + 1
+            col: ss - qs[Ps] + 1,
+            line: Ps + 1
           }
         }
-        mapResolve(FF) {
-          return /^\w+:\/\//.test(FF) ? FF : AF(this.map.consumer().sourceRoot || this.map.root || ".", FF)
+        mapResolve(ss) {
+          return /^\w+:\/\//.test(ss) ? ss : Ys(this.map.consumer().sourceRoot || this.map.root || ".", ss)
         }
-        origin(FF, cF, AF, uF) {
+        origin(ss, Ms, Ys, bs) {
           if (!this.map) return !1;
-          let iF, bF, oF = this.map.consumer(),
-            rF = oF.originalPositionFor({
-              column: cF,
-              line: FF
+          let gs, vs, Fs = this.map.consumer(),
+            zs = Fs.originalPositionFor({
+              column: Ms,
+              line: ss
             });
-          if (!rF.source) return !1;
-          "number" === typeof AF && (iF = oF.originalPositionFor({
-            column: uF,
-            line: AF
-          })), bF = sF(rF.source) ? KF(rF.source) : new URL(rF.source, this.map.consumer().sourceRoot || KF(this.map.mapFile));
-          let GF = {
-            column: rF.column,
-            endColumn: iF && iF.column,
-            endLine: iF && iF.line,
-            line: rF.line,
-            url: bF.toString()
+          if (!zs.source) return !1;
+          "number" === typeof Ys && (gs = Fs.originalPositionFor({
+            column: bs,
+            line: Ys
+          })), vs = as(zs.source) ? Ps(zs.source) : new URL(zs.source, this.map.consumer().sourceRoot || Ps(this.map.mapFile));
+          let Xs = {
+            column: zs.column,
+            endColumn: gs && gs.column,
+            endLine: gs && gs.line,
+            line: zs.line,
+            url: vs.toString()
           };
-          if ("file:" === bF.protocol) {
-            if (!IF) throw new Error("file: protocol is not available in this PostCSS build");
-            GF.file = IF(bF)
+          if ("file:" === vs.protocol) {
+            if (!qs) throw new Error("file: protocol is not available in this PostCSS build");
+            Xs.file = qs(vs)
           }
-          let kF = oF.sourceContentFor(rF.source);
-          return kF && (GF.source = kF), GF
+          let ds = Fs.sourceContentFor(zs.source);
+          return ds && (Xs.source = ds), Xs
         }
         toJSON() {
-          let FF = {};
-          for (let cF of ["hasBOM", "css", "file", "id"]) null != this[cF] && (FF[cF] = this[cF]);
-          return this.map && (FF.map = {
+          let ss = {};
+          for (let Ms of ["hasBOM", "css", "file", "id"]) null != this[Ms] && (ss[Ms] = this[Ms]);
+          return this.map && (ss.map = {
             ...this.map
-          }, FF.map.consumerCache && (FF.map.consumerCache = void 0)), FF
+          }, ss.map.consumerCache && (ss.map.consumerCache = void 0)), ss
         }
         get from() {
           return this.file || this.id
         }
       }
-      return PK = QF, QF.default = QF, iF && iF.registerInput && iF.registerInput(QF), PK
+      return xP = os, os.default = os, gs && gs.registerInput && gs.registerInput(os), xP
     }
 
-    function as() {
-      if (XK) return dK;
-      XK = 1;
+    function na() {
+      if (lP) return TP;
+      lP = 1;
       let {
-        SourceMapConsumer: FF,
-        SourceMapGenerator: cF
-      } = zK, {
-        dirname: IF,
-        relative: KF,
-        resolve: sF,
-        sep: AF
-      } = zK, {
-        pathToFileURL: uF
-      } = zK, iF = xs(), bF = Boolean(FF && cF), oF = Boolean(IF && sF && KF && AF);
-      return dK = class {
-        constructor(FF, cF, IF, KF) {
-          this.stringify = FF, this.mapOpts = IF.map || {}, this.root = cF, this.opts = IF, this.css = KF, this.originalCSS = KF, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
+        SourceMapConsumer: ss,
+        SourceMapGenerator: Ms
+      } = iP, {
+        dirname: qs,
+        relative: Ps,
+        resolve: as,
+        sep: Ys
+      } = iP, {
+        pathToFileURL: bs
+      } = iP, gs = Ka(), vs = Boolean(ss && Ms), Fs = Boolean(qs && as && Ps && Ys);
+      return TP = class {
+        constructor(ss, Ms, qs, Ps) {
+          this.stringify = ss, this.mapOpts = qs.map || {}, this.root = Ms, this.opts = qs, this.css = Ps, this.originalCSS = Ps, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
         }
         addAnnotation() {
-          let FF;
-          FF = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
-          let cF = "\n";
-          this.css.includes("\r\n") && (cF = "\r\n"), this.css += cF + "/*# sourceMappingURL=" + FF + " */"
+          let ss;
+          ss = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
+          let Ms = "\n";
+          this.css.includes("\r\n") && (Ms = "\r\n"), this.css += Ms + "/*# sourceMappingURL=" + ss + " */"
         }
         applyPrevMaps() {
-          for (let cF of this.previous()) {
-            let KF, sF = this.toUrl(this.path(cF.file)),
-              AF = cF.root || IF(cF.file);
-            !1 === this.mapOpts.sourcesContent ? (KF = new FF(cF.text), KF.sourcesContent && (KF.sourcesContent = null)) : KF = cF.consumer(), this.map.applySourceMap(KF, sF, this.toUrl(this.path(AF)))
+          for (let Ms of this.previous()) {
+            let Ps, as = this.toUrl(this.path(Ms.file)),
+              Ys = Ms.root || qs(Ms.file);
+            !1 === this.mapOpts.sourcesContent ? (Ps = new ss(Ms.text), Ps.sourcesContent && (Ps.sourcesContent = null)) : Ps = Ms.consumer(), this.map.applySourceMap(Ps, as, this.toUrl(this.path(Ys)))
           }
         }
         clearAnnotation() {
           if (!1 !== this.mapOpts.annotation)
             if (this.root) {
-              let FF;
-              for (let cF = this.root.nodes.length - 1; cF >= 0; cF--) FF = this.root.nodes[cF], "comment" === FF.type && 0 === FF.text.indexOf("# sourceMappingURL=") && this.root.removeChild(cF)
+              let ss;
+              for (let Ms = this.root.nodes.length - 1; Ms >= 0; Ms--) ss = this.root.nodes[Ms], "comment" === ss.type && 0 === ss.text.indexOf("# sourceMappingURL=") && this.root.removeChild(Ms)
             } else this.css && (this.css = this.css.replace(/\n*?\/\*#[\S\s]*?\*\/$/gm, ""))
         }
         generate() {
-          if (this.clearAnnotation(), oF && bF && this.isMap()) return this.generateMap();
+          if (this.clearAnnotation(), Fs && vs && this.isMap()) return this.generateMap();
           {
-            let FF = "";
-            return this.stringify(this.root, (cF => {
-              FF += cF
-            })), [FF]
+            let ss = "";
+            return this.stringify(this.root, (Ms => {
+              ss += Ms
+            })), [ss]
           }
         }
         generateMap() {
           if (this.root) this.generateString();
           else if (1 === this.previous().length) {
-            let FF = this.previous()[0].consumer();
-            FF.file = this.outputFile(), this.map = cF.fromSourceMap(FF, {
+            let ss = this.previous()[0].consumer();
+            ss.file = this.outputFile(), this.map = Ms.fromSourceMap(ss, {
               ignoreInvalidMapping: !0
             })
-          } else this.map = new cF({
+          } else this.map = new Ms({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           }), this.map.addMapping({
@@ -4478,14 +4478,14 @@ export const modules = {
           return this.isSourcesContent() && this.setSourcesContent(), this.root && this.previous().length > 0 && this.applyPrevMaps(), this.isAnnotation() && this.addAnnotation(), this.isInline() ? [this.css] : [this.css, this.map]
         }
         generateString() {
-          this.css = "", this.map = new cF({
+          this.css = "", this.map = new Ms({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           });
-          let FF, IF, KF = 1,
-            sF = 1,
-            AF = "<no source>",
-            uF = {
+          let ss, qs, Ps = 1,
+            as = 1,
+            Ys = "<no source>",
+            bs = {
               generated: {
                 column: 0,
                 line: 0
@@ -4496,281 +4496,281 @@ export const modules = {
               },
               source: ""
             };
-          this.stringify(this.root, ((cF, iF, bF) => {
-            if (this.css += cF, iF && "end" !== bF && (uF.generated.line = KF, uF.generated.column = sF - 1, iF.source && iF.source.start ? (uF.source = this.sourcePath(iF), uF.original.line = iF.source.start.line, uF.original.column = iF.source.start.column - 1, this.map.addMapping(uF)) : (uF.source = AF, uF.original.line = 1, uF.original.column = 0, this.map.addMapping(uF))), FF = cF.match(/\n/g), FF ? (KF += FF.length, IF = cF.lastIndexOf("\n"), sF = cF.length - IF) : sF += cF.length, iF && "start" !== bF) {
-              let FF = iF.parent || {
+          this.stringify(this.root, ((Ms, gs, vs) => {
+            if (this.css += Ms, gs && "end" !== vs && (bs.generated.line = Ps, bs.generated.column = as - 1, gs.source && gs.source.start ? (bs.source = this.sourcePath(gs), bs.original.line = gs.source.start.line, bs.original.column = gs.source.start.column - 1, this.map.addMapping(bs)) : (bs.source = Ys, bs.original.line = 1, bs.original.column = 0, this.map.addMapping(bs))), ss = Ms.match(/\n/g), ss ? (Ps += ss.length, qs = Ms.lastIndexOf("\n"), as = Ms.length - qs) : as += Ms.length, gs && "start" !== vs) {
+              let ss = gs.parent || {
                 raws: {}
               };
-              ("decl" === iF.type || "atrule" === iF.type && !iF.nodes) && iF === FF.last && !FF.raws.semicolon || (iF.source && iF.source.end ? (uF.source = this.sourcePath(iF), uF.original.line = iF.source.end.line, uF.original.column = iF.source.end.column - 1, uF.generated.line = KF, uF.generated.column = sF - 2, this.map.addMapping(uF)) : (uF.source = AF, uF.original.line = 1, uF.original.column = 0, uF.generated.line = KF, uF.generated.column = sF - 1, this.map.addMapping(uF)))
+              ("decl" === gs.type || "atrule" === gs.type && !gs.nodes) && gs === ss.last && !ss.raws.semicolon || (gs.source && gs.source.end ? (bs.source = this.sourcePath(gs), bs.original.line = gs.source.end.line, bs.original.column = gs.source.end.column - 1, bs.generated.line = Ps, bs.generated.column = as - 2, this.map.addMapping(bs)) : (bs.source = Ys, bs.original.line = 1, bs.original.column = 0, bs.generated.line = Ps, bs.generated.column = as - 1, this.map.addMapping(bs)))
             }
           }))
         }
         isAnnotation() {
-          return !!this.isInline() || ("undefined" !== typeof this.mapOpts.annotation ? this.mapOpts.annotation : !this.previous().length || this.previous().some((FF => FF.annotation)))
+          return !!this.isInline() || ("undefined" !== typeof this.mapOpts.annotation ? this.mapOpts.annotation : !this.previous().length || this.previous().some((ss => ss.annotation)))
         }
         isInline() {
           if ("undefined" !== typeof this.mapOpts.inline) return this.mapOpts.inline;
-          let FF = this.mapOpts.annotation;
-          return ("undefined" === typeof FF || !0 === FF) && (!this.previous().length || this.previous().some((FF => FF.inline)))
+          let ss = this.mapOpts.annotation;
+          return ("undefined" === typeof ss || !0 === ss) && (!this.previous().length || this.previous().some((ss => ss.inline)))
         }
         isMap() {
           return "undefined" !== typeof this.opts.map ? !!this.opts.map : this.previous().length > 0
         }
         isSourcesContent() {
-          return "undefined" !== typeof this.mapOpts.sourcesContent ? this.mapOpts.sourcesContent : !this.previous().length || this.previous().some((FF => FF.withContent()))
+          return "undefined" !== typeof this.mapOpts.sourcesContent ? this.mapOpts.sourcesContent : !this.previous().length || this.previous().some((ss => ss.withContent()))
         }
         outputFile() {
           return this.opts.to ? this.path(this.opts.to) : this.opts.from ? this.path(this.opts.from) : "to.css"
         }
-        path(FF) {
-          if (this.mapOpts.absolute) return FF;
-          if (60 === FF.charCodeAt(0)) return FF;
-          if (/^\w+:\/\//.test(FF)) return FF;
-          let cF = this.memoizedPaths.get(FF);
-          if (cF) return cF;
-          let AF = this.opts.to ? IF(this.opts.to) : ".";
-          "string" === typeof this.mapOpts.annotation && (AF = IF(sF(AF, this.mapOpts.annotation)));
-          let uF = KF(AF, FF);
-          return this.memoizedPaths.set(FF, uF), uF
+        path(ss) {
+          if (this.mapOpts.absolute) return ss;
+          if (60 === ss.charCodeAt(0)) return ss;
+          if (/^\w+:\/\//.test(ss)) return ss;
+          let Ms = this.memoizedPaths.get(ss);
+          if (Ms) return Ms;
+          let Ys = this.opts.to ? qs(this.opts.to) : ".";
+          "string" === typeof this.mapOpts.annotation && (Ys = qs(as(Ys, this.mapOpts.annotation)));
+          let bs = Ps(Ys, ss);
+          return this.memoizedPaths.set(ss, bs), bs
         }
         previous() {
           if (!this.previousMaps)
-            if (this.previousMaps = [], this.root) this.root.walk((FF => {
-              if (FF.source && FF.source.input.map) {
-                let cF = FF.source.input.map;
-                this.previousMaps.includes(cF) || this.previousMaps.push(cF)
+            if (this.previousMaps = [], this.root) this.root.walk((ss => {
+              if (ss.source && ss.source.input.map) {
+                let Ms = ss.source.input.map;
+                this.previousMaps.includes(Ms) || this.previousMaps.push(Ms)
               }
             }));
             else {
-              let FF = new iF(this.originalCSS, this.opts);
-              FF.map && this.previousMaps.push(FF.map)
+              let ss = new gs(this.originalCSS, this.opts);
+              ss.map && this.previousMaps.push(ss.map)
             } return this.previousMaps
         }
         setSourcesContent() {
-          let FF = {};
-          if (this.root) this.root.walk((cF => {
-            if (cF.source) {
-              let IF = cF.source.input.from;
-              if (IF && !FF[IF]) {
-                FF[IF] = !0;
-                let KF = this.usesFileUrls ? this.toFileUrl(IF) : this.toUrl(this.path(IF));
-                this.map.setSourceContent(KF, cF.source.input.css)
+          let ss = {};
+          if (this.root) this.root.walk((Ms => {
+            if (Ms.source) {
+              let qs = Ms.source.input.from;
+              if (qs && !ss[qs]) {
+                ss[qs] = !0;
+                let Ps = this.usesFileUrls ? this.toFileUrl(qs) : this.toUrl(this.path(qs));
+                this.map.setSourceContent(Ps, Ms.source.input.css)
               }
             }
           }));
           else if (this.css) {
-            let FF = this.opts.from ? this.toUrl(this.path(this.opts.from)) : "<no source>";
-            this.map.setSourceContent(FF, this.css)
+            let ss = this.opts.from ? this.toUrl(this.path(this.opts.from)) : "<no source>";
+            this.map.setSourceContent(ss, this.css)
           }
         }
-        sourcePath(FF) {
-          return this.mapOpts.from ? this.toUrl(this.mapOpts.from) : this.usesFileUrls ? this.toFileUrl(FF.source.input.from) : this.toUrl(this.path(FF.source.input.from))
+        sourcePath(ss) {
+          return this.mapOpts.from ? this.toUrl(this.mapOpts.from) : this.usesFileUrls ? this.toFileUrl(ss.source.input.from) : this.toUrl(this.path(ss.source.input.from))
         }
-        toBase64(FF) {
-          return Buffer ? Buffer.from(FF).toString("base64") : window.btoa(unescape(encodeURIComponent(FF)))
+        toBase64(ss) {
+          return Buffer ? Buffer.from(ss).toString("base64") : window.btoa(unescape(encodeURIComponent(ss)))
         }
-        toFileUrl(FF) {
-          let cF = this.memoizedFileURLs.get(FF);
-          if (cF) return cF;
-          if (uF) {
-            let cF = uF(FF).toString();
-            return this.memoizedFileURLs.set(FF, cF), cF
+        toFileUrl(ss) {
+          let Ms = this.memoizedFileURLs.get(ss);
+          if (Ms) return Ms;
+          if (bs) {
+            let Ms = bs(ss).toString();
+            return this.memoizedFileURLs.set(ss, Ms), Ms
           }
           throw new Error("`map.absolute` option is not available in this PostCSS build")
         }
-        toUrl(FF) {
-          let cF = this.memoizedURLs.get(FF);
-          if (cF) return cF;
-          "\\" === AF && (FF = FF.replace(/\\/g, "/"));
-          let IF = encodeURI(FF).replace(/[#?]/g, encodeURIComponent);
-          return this.memoizedURLs.set(FF, IF), IF
+        toUrl(ss) {
+          let Ms = this.memoizedURLs.get(ss);
+          if (Ms) return Ms;
+          "\\" === Ys && (ss = ss.replace(/\\/g, "/"));
+          let qs = encodeURI(ss).replace(/[#?]/g, encodeURIComponent);
+          return this.memoizedURLs.set(ss, qs), qs
         }
       }
     }
 
-    function qs() {
-      if (lK) return yK;
-      lK = 1;
-      let FF = es();
-      class cF extends FF {
-        constructor(FF) {
-          super(FF), this.type = "comment"
+    function Ia() {
+      if (fP) return AP;
+      fP = 1;
+      let ss = ca();
+      class Ms extends ss {
+        constructor(ss) {
+          super(ss), this.type = "comment"
         }
       }
-      return yK = cF, cF.default = cF, yK
+      return AP = Ms, Ms.default = Ms, AP
     }
 
-    function Ps() {
-      if (OK) return HK;
-      OK = 1;
-      let FF, cF, IF, KF, {
-          isClean: sF,
-          my: AF
-        } = ps(),
-        uF = Ds(),
-        iF = qs(),
-        bF = es();
+    function ka() {
+      if (yP) return RP;
+      yP = 1;
+      let ss, Ms, qs, Ps, {
+          isClean: as,
+          my: Ys
+        } = Qa(),
+        bs = Sa(),
+        gs = Ia(),
+        vs = ca();
 
-      function oF(FF) {
-        return FF.map((FF => (FF.nodes && (FF.nodes = oF(FF.nodes)), delete FF.source, FF)))
+      function Fs(ss) {
+        return ss.map((ss => (ss.nodes && (ss.nodes = Fs(ss.nodes)), delete ss.source, ss)))
       }
 
-      function rF(FF) {
-        if (FF[sF] = !1, FF.proxyOf.nodes)
-          for (let cF of FF.proxyOf.nodes) rF(cF)
+      function zs(ss) {
+        if (ss[as] = !1, ss.proxyOf.nodes)
+          for (let Ms of ss.proxyOf.nodes) zs(Ms)
       }
-      class GF extends bF {
+      class Xs extends vs {
         append() {
-          for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-          for (let KF of cF) {
-            let FF = this.normalize(KF, this.last);
-            for (let cF of FF) this.proxyOf.nodes.push(cF)
+          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+          for (let Ps of Ms) {
+            let ss = this.normalize(Ps, this.last);
+            for (let Ms of ss) this.proxyOf.nodes.push(Ms)
           }
           return this.markDirty(), this
         }
-        cleanRaws(FF) {
-          if (super.cleanRaws(FF), this.nodes)
-            for (let cF of this.nodes) cF.cleanRaws(FF)
+        cleanRaws(ss) {
+          if (super.cleanRaws(ss), this.nodes)
+            for (let Ms of this.nodes) Ms.cleanRaws(ss)
         }
-        each(FF) {
+        each(ss) {
           if (!this.proxyOf.nodes) return;
-          let cF, IF, KF = this.getIterator();
-          for (; this.indexes[KF] < this.proxyOf.nodes.length && (cF = this.indexes[KF], IF = FF(this.proxyOf.nodes[cF], cF), !1 !== IF);) this.indexes[KF] += 1;
-          return delete this.indexes[KF], IF
+          let Ms, qs, Ps = this.getIterator();
+          for (; this.indexes[Ps] < this.proxyOf.nodes.length && (Ms = this.indexes[Ps], qs = ss(this.proxyOf.nodes[Ms], Ms), !1 !== qs);) this.indexes[Ps] += 1;
+          return delete this.indexes[Ps], qs
         }
-        every(FF) {
-          return this.nodes.every(FF)
+        every(ss) {
+          return this.nodes.every(ss)
         }
         getIterator() {
           this.lastEach || (this.lastEach = 0), this.indexes || (this.indexes = {}), this.lastEach += 1;
-          let FF = this.lastEach;
-          return this.indexes[FF] = 0, FF
+          let ss = this.lastEach;
+          return this.indexes[ss] = 0, ss
         }
         getProxyProcessor() {
           return {
-            get: (FF, cF) => "proxyOf" === cF ? FF : FF[cF] ? "each" === cF || "string" === typeof cF && cF.startsWith("walk") ? function() {
-              for (var IF = arguments.length, KF = new Array(IF), sF = 0; sF < IF; sF++) KF[sF] = arguments[sF];
-              return FF[cF](...KF.map((FF => "function" === typeof FF ? (cF, IF) => FF(cF.toProxy(), IF) : FF)))
-            } : "every" === cF || "some" === cF ? IF => FF[cF]((function(FF) {
-              for (var cF = arguments.length, KF = new Array(cF > 1 ? cF - 1 : 0), sF = 1; sF < cF; sF++) KF[sF - 1] = arguments[sF];
-              return IF(FF.toProxy(), ...KF)
-            })) : "root" === cF ? () => FF.root().toProxy() : "nodes" === cF ? FF.nodes.map((FF => FF.toProxy())) : "first" === cF || "last" === cF ? FF[cF].toProxy() : FF[cF] : FF[cF],
-            set: (FF, cF, IF) => (FF[cF] === IF || (FF[cF] = IF, "name" !== cF && "params" !== cF && "selector" !== cF || FF.markDirty()), !0)
+            get: (ss, Ms) => "proxyOf" === Ms ? ss : ss[Ms] ? "each" === Ms || "string" === typeof Ms && Ms.startsWith("walk") ? function() {
+              for (var qs = arguments.length, Ps = new Array(qs), as = 0; as < qs; as++) Ps[as] = arguments[as];
+              return ss[Ms](...Ps.map((ss => "function" === typeof ss ? (Ms, qs) => ss(Ms.toProxy(), qs) : ss)))
+            } : "every" === Ms || "some" === Ms ? qs => ss[Ms]((function(ss) {
+              for (var Ms = arguments.length, Ps = new Array(Ms > 1 ? Ms - 1 : 0), as = 1; as < Ms; as++) Ps[as - 1] = arguments[as];
+              return qs(ss.toProxy(), ...Ps)
+            })) : "root" === Ms ? () => ss.root().toProxy() : "nodes" === Ms ? ss.nodes.map((ss => ss.toProxy())) : "first" === Ms || "last" === Ms ? ss[Ms].toProxy() : ss[Ms] : ss[Ms],
+            set: (ss, Ms, qs) => (ss[Ms] === qs || (ss[Ms] = qs, "name" !== Ms && "params" !== Ms && "selector" !== Ms || ss.markDirty()), !0)
           }
         }
-        index(FF) {
-          return "number" === typeof FF ? FF : (FF.proxyOf && (FF = FF.proxyOf), this.proxyOf.nodes.indexOf(FF))
+        index(ss) {
+          return "number" === typeof ss ? ss : (ss.proxyOf && (ss = ss.proxyOf), this.proxyOf.nodes.indexOf(ss))
         }
-        insertAfter(FF, cF) {
-          let IF, KF = this.index(FF),
-            sF = this.normalize(cF, this.proxyOf.nodes[KF]).reverse();
-          KF = this.index(FF);
-          for (let AF of sF) this.proxyOf.nodes.splice(KF + 1, 0, AF);
-          for (let AF in this.indexes) IF = this.indexes[AF], KF < IF && (this.indexes[AF] = IF + sF.length);
+        insertAfter(ss, Ms) {
+          let qs, Ps = this.index(ss),
+            as = this.normalize(Ms, this.proxyOf.nodes[Ps]).reverse();
+          Ps = this.index(ss);
+          for (let Ys of as) this.proxyOf.nodes.splice(Ps + 1, 0, Ys);
+          for (let Ys in this.indexes) qs = this.indexes[Ys], Ps < qs && (this.indexes[Ys] = qs + as.length);
           return this.markDirty(), this
         }
-        insertBefore(FF, cF) {
-          let IF, KF = this.index(FF),
-            sF = 0 === KF && "prepend",
-            AF = this.normalize(cF, this.proxyOf.nodes[KF], sF).reverse();
-          KF = this.index(FF);
-          for (let uF of AF) this.proxyOf.nodes.splice(KF, 0, uF);
-          for (let uF in this.indexes) IF = this.indexes[uF], KF <= IF && (this.indexes[uF] = IF + AF.length);
+        insertBefore(ss, Ms) {
+          let qs, Ps = this.index(ss),
+            as = 0 === Ps && "prepend",
+            Ys = this.normalize(Ms, this.proxyOf.nodes[Ps], as).reverse();
+          Ps = this.index(ss);
+          for (let bs of Ys) this.proxyOf.nodes.splice(Ps, 0, bs);
+          for (let bs in this.indexes) qs = this.indexes[bs], Ps <= qs && (this.indexes[bs] = qs + Ys.length);
           return this.markDirty(), this
         }
-        normalize(KF, bF) {
-          if ("string" === typeof KF) KF = oF(FF(KF).nodes);
-          else if ("undefined" === typeof KF) KF = [];
-          else if (Array.isArray(KF)) {
-            KF = KF.slice(0);
-            for (let FF of KF) FF.parent && FF.parent.removeChild(FF, "ignore")
-          } else if ("root" === KF.type && "document" !== this.type) {
-            KF = KF.nodes.slice(0);
-            for (let FF of KF) FF.parent && FF.parent.removeChild(FF, "ignore")
-          } else if (KF.type) KF = [KF];
-          else if (KF.prop) {
-            if ("undefined" === typeof KF.value) throw new Error("Value field is missed in node creation");
-            "string" !== typeof KF.value && (KF.value = String(KF.value)), KF = [new uF(KF)]
-          } else if (KF.selector) KF = [new cF(KF)];
-          else if (KF.name) KF = [new IF(KF)];
+        normalize(Ps, vs) {
+          if ("string" === typeof Ps) Ps = Fs(ss(Ps).nodes);
+          else if ("undefined" === typeof Ps) Ps = [];
+          else if (Array.isArray(Ps)) {
+            Ps = Ps.slice(0);
+            for (let ss of Ps) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if ("root" === Ps.type && "document" !== this.type) {
+            Ps = Ps.nodes.slice(0);
+            for (let ss of Ps) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if (Ps.type) Ps = [Ps];
+          else if (Ps.prop) {
+            if ("undefined" === typeof Ps.value) throw new Error("Value field is missed in node creation");
+            "string" !== typeof Ps.value && (Ps.value = String(Ps.value)), Ps = [new bs(Ps)]
+          } else if (Ps.selector) Ps = [new Ms(Ps)];
+          else if (Ps.name) Ps = [new qs(Ps)];
           else {
-            if (!KF.text) throw new Error("Unknown node type in node creation");
-            KF = [new iF(KF)]
+            if (!Ps.text) throw new Error("Unknown node type in node creation");
+            Ps = [new gs(Ps)]
           }
-          return KF.map((FF => (FF[AF] || GF.rebuild(FF), (FF = FF.proxyOf).parent && FF.parent.removeChild(FF), FF[sF] && rF(FF), "undefined" === typeof FF.raws.before && bF && "undefined" !== typeof bF.raws.before && (FF.raws.before = bF.raws.before.replace(/\S/g, "")), FF.parent = this.proxyOf, FF)))
+          return Ps.map((ss => (ss[Ys] || Xs.rebuild(ss), (ss = ss.proxyOf).parent && ss.parent.removeChild(ss), ss[as] && zs(ss), "undefined" === typeof ss.raws.before && vs && "undefined" !== typeof vs.raws.before && (ss.raws.before = vs.raws.before.replace(/\S/g, "")), ss.parent = this.proxyOf, ss)))
         }
         prepend() {
-          for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-          cF = cF.reverse();
-          for (let KF of cF) {
-            let FF = this.normalize(KF, this.first, "prepend").reverse();
-            for (let cF of FF) this.proxyOf.nodes.unshift(cF);
-            for (let cF in this.indexes) this.indexes[cF] = this.indexes[cF] + FF.length
+          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+          Ms = Ms.reverse();
+          for (let Ps of Ms) {
+            let ss = this.normalize(Ps, this.first, "prepend").reverse();
+            for (let Ms of ss) this.proxyOf.nodes.unshift(Ms);
+            for (let Ms in this.indexes) this.indexes[Ms] = this.indexes[Ms] + ss.length
           }
           return this.markDirty(), this
         }
-        push(FF) {
-          return FF.parent = this, this.proxyOf.nodes.push(FF), this
+        push(ss) {
+          return ss.parent = this, this.proxyOf.nodes.push(ss), this
         }
         removeAll() {
-          for (let FF of this.proxyOf.nodes) FF.parent = void 0;
+          for (let ss of this.proxyOf.nodes) ss.parent = void 0;
           return this.proxyOf.nodes = [], this.markDirty(), this
         }
-        removeChild(FF) {
-          let cF;
-          FF = this.index(FF), this.proxyOf.nodes[FF].parent = void 0, this.proxyOf.nodes.splice(FF, 1);
-          for (let IF in this.indexes) cF = this.indexes[IF], cF >= FF && (this.indexes[IF] = cF - 1);
+        removeChild(ss) {
+          let Ms;
+          ss = this.index(ss), this.proxyOf.nodes[ss].parent = void 0, this.proxyOf.nodes.splice(ss, 1);
+          for (let qs in this.indexes) Ms = this.indexes[qs], Ms >= ss && (this.indexes[qs] = Ms - 1);
           return this.markDirty(), this
         }
-        replaceValues(FF, cF, IF) {
-          return IF || (IF = cF, cF = {}), this.walkDecls((KF => {
-            cF.props && !cF.props.includes(KF.prop) || cF.fast && !KF.value.includes(cF.fast) || (KF.value = KF.value.replace(FF, IF))
+        replaceValues(ss, Ms, qs) {
+          return qs || (qs = Ms, Ms = {}), this.walkDecls((Ps => {
+            Ms.props && !Ms.props.includes(Ps.prop) || Ms.fast && !Ps.value.includes(Ms.fast) || (Ps.value = Ps.value.replace(ss, qs))
           })), this.markDirty(), this
         }
-        some(FF) {
-          return this.nodes.some(FF)
+        some(ss) {
+          return this.nodes.some(ss)
         }
-        walk(FF) {
-          return this.each(((cF, IF) => {
-            let KF;
+        walk(ss) {
+          return this.each(((Ms, qs) => {
+            let Ps;
             try {
-              KF = FF(cF, IF)
-            } catch (sF) {
-              throw cF.addToError(sF)
+              Ps = ss(Ms, qs)
+            } catch (as) {
+              throw Ms.addToError(as)
             }
-            return !1 !== KF && cF.walk && (KF = cF.walk(FF)), KF
+            return !1 !== Ps && Ms.walk && (Ps = Ms.walk(ss)), Ps
           }))
         }
-        walkAtRules(FF, cF) {
-          return cF ? FF instanceof RegExp ? this.walk(((IF, KF) => {
-            if ("atrule" === IF.type && FF.test(IF.name)) return cF(IF, KF)
-          })) : this.walk(((IF, KF) => {
-            if ("atrule" === IF.type && IF.name === FF) return cF(IF, KF)
-          })) : (cF = FF, this.walk(((FF, IF) => {
-            if ("atrule" === FF.type) return cF(FF, IF)
+        walkAtRules(ss, Ms) {
+          return Ms ? ss instanceof RegExp ? this.walk(((qs, Ps) => {
+            if ("atrule" === qs.type && ss.test(qs.name)) return Ms(qs, Ps)
+          })) : this.walk(((qs, Ps) => {
+            if ("atrule" === qs.type && qs.name === ss) return Ms(qs, Ps)
+          })) : (Ms = ss, this.walk(((ss, qs) => {
+            if ("atrule" === ss.type) return Ms(ss, qs)
           })))
         }
-        walkComments(FF) {
-          return this.walk(((cF, IF) => {
-            if ("comment" === cF.type) return FF(cF, IF)
+        walkComments(ss) {
+          return this.walk(((Ms, qs) => {
+            if ("comment" === Ms.type) return ss(Ms, qs)
           }))
         }
-        walkDecls(FF, cF) {
-          return cF ? FF instanceof RegExp ? this.walk(((IF, KF) => {
-            if ("decl" === IF.type && FF.test(IF.prop)) return cF(IF, KF)
-          })) : this.walk(((IF, KF) => {
-            if ("decl" === IF.type && IF.prop === FF) return cF(IF, KF)
-          })) : (cF = FF, this.walk(((FF, IF) => {
-            if ("decl" === FF.type) return cF(FF, IF)
+        walkDecls(ss, Ms) {
+          return Ms ? ss instanceof RegExp ? this.walk(((qs, Ps) => {
+            if ("decl" === qs.type && ss.test(qs.prop)) return Ms(qs, Ps)
+          })) : this.walk(((qs, Ps) => {
+            if ("decl" === qs.type && qs.prop === ss) return Ms(qs, Ps)
+          })) : (Ms = ss, this.walk(((ss, qs) => {
+            if ("decl" === ss.type) return Ms(ss, qs)
           })))
         }
-        walkRules(FF, cF) {
-          return cF ? FF instanceof RegExp ? this.walk(((IF, KF) => {
-            if ("rule" === IF.type && FF.test(IF.selector)) return cF(IF, KF)
-          })) : this.walk(((IF, KF) => {
-            if ("rule" === IF.type && IF.selector === FF) return cF(IF, KF)
-          })) : (cF = FF, this.walk(((FF, IF) => {
-            if ("rule" === FF.type) return cF(FF, IF)
+        walkRules(ss, Ms) {
+          return Ms ? ss instanceof RegExp ? this.walk(((qs, Ps) => {
+            if ("rule" === qs.type && ss.test(qs.selector)) return Ms(qs, Ps)
+          })) : this.walk(((qs, Ps) => {
+            if ("rule" === qs.type && qs.selector === ss) return Ms(qs, Ps)
+          })) : (Ms = ss, this.walk(((ss, qs) => {
+            if ("rule" === ss.type) return Ms(ss, qs)
           })))
         }
         get first() {
@@ -4780,64 +4780,64 @@ export const modules = {
           if (this.proxyOf.nodes) return this.proxyOf.nodes[this.proxyOf.nodes.length - 1]
         }
       }
-      return GF.registerParse = cF => {
-        FF = cF
-      }, GF.registerRule = FF => {
-        cF = FF
-      }, GF.registerAtRule = FF => {
-        IF = FF
-      }, GF.registerRoot = FF => {
-        KF = FF
-      }, HK = GF, GF.default = GF, GF.rebuild = FF => {
-        "atrule" === FF.type ? Object.setPrototypeOf(FF, IF.prototype) : "rule" === FF.type ? Object.setPrototypeOf(FF, cF.prototype) : "decl" === FF.type ? Object.setPrototypeOf(FF, uF.prototype) : "comment" === FF.type ? Object.setPrototypeOf(FF, iF.prototype) : "root" === FF.type && Object.setPrototypeOf(FF, KF.prototype), FF[AF] = !0, FF.nodes && FF.nodes.forEach((FF => {
-          GF.rebuild(FF)
+      return Xs.registerParse = Ms => {
+        ss = Ms
+      }, Xs.registerRule = ss => {
+        Ms = ss
+      }, Xs.registerAtRule = ss => {
+        qs = ss
+      }, Xs.registerRoot = ss => {
+        Ps = ss
+      }, RP = Xs, Xs.default = Xs, Xs.rebuild = ss => {
+        "atrule" === ss.type ? Object.setPrototypeOf(ss, qs.prototype) : "rule" === ss.type ? Object.setPrototypeOf(ss, Ms.prototype) : "decl" === ss.type ? Object.setPrototypeOf(ss, bs.prototype) : "comment" === ss.type ? Object.setPrototypeOf(ss, gs.prototype) : "root" === ss.type && Object.setPrototypeOf(ss, Ps.prototype), ss[Ys] = !0, ss.nodes && ss.nodes.forEach((ss => {
+          Xs.rebuild(ss)
         }))
-      }, HK
+      }, RP
     }
 
-    function Ts() {
-      if (hK) return UK;
-      hK = 1;
-      let FF, cF, IF = Ps();
-      class KF extends IF {
-        constructor(FF) {
+    function xa() {
+      if (eP) return CP;
+      eP = 1;
+      let ss, Ms, qs = ka();
+      class Ps extends qs {
+        constructor(ss) {
           super({
             type: "document",
-            ...FF
+            ...ss
           }), this.nodes || (this.nodes = [])
         }
         toResult() {
-          let IF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new FF(new cF, this, IF).stringify()
+          let qs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new Ms, this, qs).stringify()
         }
       }
-      return KF.registerLazyResult = cF => {
-        FF = cF
-      }, KF.registerProcessor = FF => {
-        cF = FF
-      }, UK = KF, KF.default = KF, UK
+      return Ps.registerLazyResult = Ms => {
+        ss = Ms
+      }, Ps.registerProcessor = ss => {
+        Ms = ss
+      }, CP = Ps, Ps.default = Ps, CP
     }
 
-    function ds() {
-      if (nK) return mK;
-      nK = 1;
-      let FF = {};
-      return mK = function(cF) {
-        FF[cF] || (FF[cF] = !0, "undefined" !== typeof console && console.warn && console.warn(cF))
+    function La() {
+      if (NP) return hP;
+      NP = 1;
+      let ss = {};
+      return hP = function(Ms) {
+        ss[Ms] || (ss[Ms] = !0, "undefined" !== typeof console && console.warn && console.warn(Ms))
       }
     }
 
-    function Xs() {
-      if (jK) return ZK;
-      jK = 1;
-      class FF {
-        constructor(FF) {
-          let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (this.type = "warning", this.text = FF, cF.node && cF.node.source) {
-            let FF = cF.node.rangeBy(cF);
-            this.line = FF.start.line, this.column = FF.start.column, this.endLine = FF.end.line, this.endColumn = FF.end.column
+    function Ta() {
+      if (VP) return uP;
+      VP = 1;
+      class ss {
+        constructor(ss) {
+          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (this.type = "warning", this.text = ss, Ms.node && Ms.node.source) {
+            let ss = Ms.node.rangeBy(Ms);
+            this.line = ss.start.line, this.column = ss.start.column, this.endLine = ss.end.line, this.endColumn = ss.end.column
           }
-          for (let IF in cF) this[IF] = cF[IF]
+          for (let qs in Ms) this[qs] = Ms[qs]
         }
         toString() {
           return this.node ? this.node.error(this.text, {
@@ -4847,43 +4847,43 @@ export const modules = {
           }).message : this.plugin ? this.plugin + ": " + this.text : this.text
         }
       }
-      return ZK = FF, FF.default = FF, ZK
+      return uP = ss, ss.default = ss, uP
     }
 
-    function ys() {
-      if (wK) return NK;
-      wK = 1;
-      let FF = Xs();
-      class cF {
-        constructor(FF, cF, IF) {
-          this.processor = FF, this.messages = [], this.root = cF, this.opts = IF, this.css = void 0, this.map = void 0
+    function la() {
+      if (rP) return wP;
+      rP = 1;
+      let ss = Ta();
+      class Ms {
+        constructor(ss, Ms, qs) {
+          this.processor = ss, this.messages = [], this.root = Ms, this.opts = qs, this.css = void 0, this.map = void 0
         }
         toString() {
           return this.css
         }
-        warn(cF) {
-          let IF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          IF.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (IF.plugin = this.lastPlugin.postcssPlugin);
-          let KF = new FF(cF, IF);
-          return this.messages.push(KF), KF
+        warn(Ms) {
+          let qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          qs.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (qs.plugin = this.lastPlugin.postcssPlugin);
+          let Ps = new ss(Ms, qs);
+          return this.messages.push(Ps), Ps
         }
         warnings() {
-          return this.messages.filter((FF => "warning" === FF.type))
+          return this.messages.filter((ss => "warning" === ss.type))
         }
         get content() {
           return this.css
         }
       }
-      return NK = cF, cF.default = cF, NK
+      return wP = Ms, Ms.default = Ms, wP
     }
 
-    function ls() {
-      if (vK) return WK;
-      vK = 1;
-      let FF = Ps();
-      class cF extends FF {
-        constructor(FF) {
-          super(FF), this.type = "atrule"
+    function Aa() {
+      if (Ma) return sa;
+      Ma = 1;
+      let ss = ka();
+      class Ms extends ss {
+        constructor(ss) {
+          super(ss), this.type = "atrule"
         }
         append() {
           return this.proxyOf.nodes || (this.nodes = []), super.append(...arguments)
@@ -4892,224 +4892,224 @@ export const modules = {
           return this.proxyOf.nodes || (this.nodes = []), super.prepend(...arguments)
         }
       }
-      return WK = cF, cF.default = cF, FF.registerAtRule(cF), WK
+      return sa = Ms, Ms.default = Ms, ss.registerAtRule(Ms), sa
     }
 
-    function Hs() {
-      if (cs) return Fs;
-      cs = 1;
-      let FF, cF, IF = Ps();
-      class KF extends IF {
-        constructor(FF) {
-          super(FF), this.type = "root", this.nodes || (this.nodes = [])
+    function fa() {
+      if (Pa) return qa;
+      Pa = 1;
+      let ss, Ms, qs = ka();
+      class Ps extends qs {
+        constructor(ss) {
+          super(ss), this.type = "root", this.nodes || (this.nodes = [])
         }
-        normalize(FF, cF, IF) {
-          let KF = super.normalize(FF);
-          if (cF)
-            if ("prepend" === IF) this.nodes.length > 1 ? cF.raws.before = this.nodes[1].raws.before : delete cF.raws.before;
-            else if (this.first !== cF)
-            for (let sF of KF) sF.raws.before = cF.raws.before;
-          return KF
+        normalize(ss, Ms, qs) {
+          let Ps = super.normalize(ss);
+          if (Ms)
+            if ("prepend" === qs) this.nodes.length > 1 ? Ms.raws.before = this.nodes[1].raws.before : delete Ms.raws.before;
+            else if (this.first !== Ms)
+            for (let as of Ps) as.raws.before = Ms.raws.before;
+          return Ps
         }
-        removeChild(FF, cF) {
-          let IF = this.index(FF);
-          return !cF && 0 === IF && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[IF].raws.before), super.removeChild(FF)
+        removeChild(ss, Ms) {
+          let qs = this.index(ss);
+          return !Ms && 0 === qs && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[qs].raws.before), super.removeChild(ss)
         }
         toResult() {
-          let IF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new FF(new cF, this, IF).stringify()
+          let qs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new Ms, this, qs).stringify()
         }
       }
-      return KF.registerLazyResult = cF => {
-        FF = cF
-      }, KF.registerProcessor = FF => {
-        cF = FF
-      }, Fs = KF, KF.default = KF, IF.registerRoot(KF), Fs
+      return Ps.registerLazyResult = Ms => {
+        ss = Ms
+      }, Ps.registerProcessor = ss => {
+        Ms = ss
+      }, qa = Ps, Ps.default = Ps, qs.registerRoot(Ps), qa
     }
 
-    function Os() {
-      if (Ks) return Is;
-      Ks = 1;
-      let FF = {
-        comma: cF => FF.split(cF, [","], !0),
-        space: cF => FF.split(cF, [" ", "\n", "\t"]),
-        split(FF, cF, IF) {
-          let KF = [],
-            sF = "",
-            AF = !1,
-            uF = 0,
-            iF = !1,
-            bF = "",
-            oF = !1;
-          for (let rF of FF) oF ? oF = !1 : "\\" === rF ? oF = !0 : iF ? rF === bF && (iF = !1) : '"' === rF || "'" === rF ? (iF = !0, bF = rF) : "(" === rF ? uF += 1 : ")" === rF ? uF > 0 && (uF -= 1) : 0 === uF && cF.includes(rF) && (AF = !0), AF ? ("" !== sF && KF.push(sF.trim()), sF = "", AF = !1) : sF += rF;
-          return (IF || "" !== sF) && KF.push(sF.trim()), KF
+    function Ra() {
+      if (Ya) return aa;
+      Ya = 1;
+      let ss = {
+        comma: Ms => ss.split(Ms, [","], !0),
+        space: Ms => ss.split(Ms, [" ", "\n", "\t"]),
+        split(ss, Ms, qs) {
+          let Ps = [],
+            as = "",
+            Ys = !1,
+            bs = 0,
+            gs = !1,
+            vs = "",
+            Fs = !1;
+          for (let zs of ss) Fs ? Fs = !1 : "\\" === zs ? Fs = !0 : gs ? zs === vs && (gs = !1) : '"' === zs || "'" === zs ? (gs = !0, vs = zs) : "(" === zs ? bs += 1 : ")" === zs ? bs > 0 && (bs -= 1) : 0 === bs && Ms.includes(zs) && (Ys = !0), Ys ? ("" !== as && Ps.push(as.trim()), as = "", Ys = !1) : as += zs;
+          return (qs || "" !== as) && Ps.push(as.trim()), Ps
         }
       };
-      return Is = FF, FF.default = FF, Is
+      return aa = ss, ss.default = ss, aa
     }
 
-    function Us() {
-      if (As) return ss;
-      As = 1;
-      let FF = Ps(),
-        cF = Os();
-      class IF extends FF {
-        constructor(FF) {
-          super(FF), this.type = "rule", this.nodes || (this.nodes = [])
+    function ya() {
+      if (ga) return ba;
+      ga = 1;
+      let ss = ka(),
+        Ms = Ra();
+      class qs extends ss {
+        constructor(ss) {
+          super(ss), this.type = "rule", this.nodes || (this.nodes = [])
         }
         get selectors() {
-          return cF.comma(this.selector)
+          return Ms.comma(this.selector)
         }
-        set selectors(FF) {
-          let cF = this.selector ? this.selector.match(/,\s*/) : null,
-            IF = cF ? cF[0] : "," + this.raw("between", "beforeOpen");
-          this.selector = FF.join(IF)
+        set selectors(ss) {
+          let Ms = this.selector ? this.selector.match(/,\s*/) : null,
+            qs = Ms ? Ms[0] : "," + this.raw("between", "beforeOpen");
+          this.selector = ss.join(qs)
         }
       }
-      return ss = IF, IF.default = IF, FF.registerRule(IF), ss
+      return ba = qs, qs.default = qs, ss.registerRule(qs), ba
     }
 
-    function hs() {
-      if (is) return us;
-      is = 1;
-      let FF = Ds(),
-        cF = function() {
-          if (gK) return EK;
-          gK = 1;
-          const FF = "'".charCodeAt(0),
-            cF = '"'.charCodeAt(0),
-            IF = "\\".charCodeAt(0),
-            KF = "/".charCodeAt(0),
-            sF = "\n".charCodeAt(0),
-            AF = " ".charCodeAt(0),
-            uF = "\f".charCodeAt(0),
-            iF = "\t".charCodeAt(0),
-            bF = "\r".charCodeAt(0),
-            oF = "[".charCodeAt(0),
-            rF = "]".charCodeAt(0),
-            GF = "(".charCodeAt(0),
-            kF = ")".charCodeAt(0),
-            QF = "{".charCodeAt(0),
-            YF = "}".charCodeAt(0),
-            zF = ";".charCodeAt(0),
-            BF = "*".charCodeAt(0),
-            JF = ":".charCodeAt(0),
-            SF = "@".charCodeAt(0),
-            VF = /[\t\n\f\r "#'()/;[\\\]{}]/g,
-            tF = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
-            RF = /.[\r\n"'(/\\]/,
-            pF = /[\da-f]/i;
-          return EK = function(fF) {
-            let MF, eF, DF, LF, CF, xF, aF, qF, PF, TF, dF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-              XF = fF.css.valueOf(),
-              yF = dF.ignoreErrors,
-              lF = XF.length,
-              HF = 0,
-              OF = [],
-              UF = [];
+    function Ca() {
+      if (Fa) return va;
+      Fa = 1;
+      let ss = Sa(),
+        Ms = function() {
+          if (mP) return jP;
+          mP = 1;
+          const ss = "'".charCodeAt(0),
+            Ms = '"'.charCodeAt(0),
+            qs = "\\".charCodeAt(0),
+            Ps = "/".charCodeAt(0),
+            as = "\n".charCodeAt(0),
+            Ys = " ".charCodeAt(0),
+            bs = "\f".charCodeAt(0),
+            gs = "\t".charCodeAt(0),
+            vs = "\r".charCodeAt(0),
+            Fs = "[".charCodeAt(0),
+            zs = "]".charCodeAt(0),
+            Xs = "(".charCodeAt(0),
+            ds = ")".charCodeAt(0),
+            os = "{".charCodeAt(0),
+            Bs = "}".charCodeAt(0),
+            Os = ";".charCodeAt(0),
+            is = "*".charCodeAt(0),
+            Ds = ":".charCodeAt(0),
+            ts = "@".charCodeAt(0),
+            Gs = /[\t\n\f\r "#'()/;[\\\]{}]/g,
+            Zs = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
+            Us = /.[\r\n"'(/\\]/,
+            Qs = /[\da-f]/i;
+          return jP = function(Ws) {
+            let Es, cs, Ss, ps, Hs, Ks, ns, Is, ks, xs, Ls = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+              Ts = Ws.css.valueOf(),
+              ls = Ls.ignoreErrors,
+              As = Ts.length,
+              fs = 0,
+              Rs = [],
+              ys = [];
 
-            function hF(FF) {
-              throw fF.error("Unclosed " + FF, HF)
+            function Cs(ss) {
+              throw Ws.error("Unclosed " + ss, fs)
             }
             return {
-              back: function(FF) {
-                UF.push(FF)
+              back: function(ss) {
+                ys.push(ss)
               },
               endOfFile: function() {
-                return 0 === UF.length && HF >= lF
+                return 0 === ys.length && fs >= As
               },
-              nextToken: function(fF) {
-                if (UF.length) return UF.pop();
-                if (HF >= lF) return;
-                let dF = !!fF && fF.ignoreUnclosed;
-                switch (MF = XF.charCodeAt(HF), MF) {
-                  case sF:
-                  case AF:
-                  case iF:
-                  case bF:
-                  case uF:
-                    eF = HF;
+              nextToken: function(Ws) {
+                if (ys.length) return ys.pop();
+                if (fs >= As) return;
+                let Ls = !!Ws && Ws.ignoreUnclosed;
+                switch (Es = Ts.charCodeAt(fs), Es) {
+                  case as:
+                  case Ys:
+                  case gs:
+                  case vs:
+                  case bs:
+                    cs = fs;
                     do {
-                      eF += 1, MF = XF.charCodeAt(eF)
-                    } while (MF === AF || MF === sF || MF === iF || MF === bF || MF === uF);
-                    TF = ["space", XF.slice(HF, eF)], HF = eF - 1;
+                      cs += 1, Es = Ts.charCodeAt(cs)
+                    } while (Es === Ys || Es === as || Es === gs || Es === vs || Es === bs);
+                    xs = ["space", Ts.slice(fs, cs)], fs = cs - 1;
                     break;
-                  case oF:
-                  case rF:
-                  case QF:
-                  case YF:
-                  case JF:
-                  case zF:
-                  case kF: {
-                    let FF = String.fromCharCode(MF);
-                    TF = [FF, FF, HF];
+                  case Fs:
+                  case zs:
+                  case os:
+                  case Bs:
+                  case Ds:
+                  case Os:
+                  case ds: {
+                    let ss = String.fromCharCode(Es);
+                    xs = [ss, ss, fs];
                     break
                   }
-                  case GF:
-                    if (qF = OF.length ? OF.pop()[1] : "", PF = XF.charCodeAt(HF + 1), "url" === qF && PF !== FF && PF !== cF && PF !== AF && PF !== sF && PF !== iF && PF !== uF && PF !== bF) {
-                      eF = HF;
+                  case Xs:
+                    if (Is = Rs.length ? Rs.pop()[1] : "", ks = Ts.charCodeAt(fs + 1), "url" === Is && ks !== ss && ks !== Ms && ks !== Ys && ks !== as && ks !== gs && ks !== bs && ks !== vs) {
+                      cs = fs;
                       do {
-                        if (xF = !1, eF = XF.indexOf(")", eF + 1), -1 === eF) {
-                          if (yF || dF) {
-                            eF = HF;
+                        if (Ks = !1, cs = Ts.indexOf(")", cs + 1), -1 === cs) {
+                          if (ls || Ls) {
+                            cs = fs;
                             break
                           }
-                          hF("bracket")
+                          Cs("bracket")
                         }
-                        for (aF = eF; XF.charCodeAt(aF - 1) === IF;) aF -= 1, xF = !xF
-                      } while (xF);
-                      TF = ["brackets", XF.slice(HF, eF + 1), HF, eF], HF = eF
-                    } else eF = XF.indexOf(")", HF + 1), LF = XF.slice(HF, eF + 1), -1 === eF || RF.test(LF) ? TF = ["(", "(", HF] : (TF = ["brackets", LF, HF, eF], HF = eF);
+                        for (ns = cs; Ts.charCodeAt(ns - 1) === qs;) ns -= 1, Ks = !Ks
+                      } while (Ks);
+                      xs = ["brackets", Ts.slice(fs, cs + 1), fs, cs], fs = cs
+                    } else cs = Ts.indexOf(")", fs + 1), ps = Ts.slice(fs, cs + 1), -1 === cs || Us.test(ps) ? xs = ["(", "(", fs] : (xs = ["brackets", ps, fs, cs], fs = cs);
                     break;
-                  case FF:
-                  case cF:
-                    DF = MF === FF ? "'" : '"', eF = HF;
+                  case ss:
+                  case Ms:
+                    Ss = Es === ss ? "'" : '"', cs = fs;
                     do {
-                      if (xF = !1, eF = XF.indexOf(DF, eF + 1), -1 === eF) {
-                        if (yF || dF) {
-                          eF = HF + 1;
+                      if (Ks = !1, cs = Ts.indexOf(Ss, cs + 1), -1 === cs) {
+                        if (ls || Ls) {
+                          cs = fs + 1;
                           break
                         }
-                        hF("string")
+                        Cs("string")
                       }
-                      for (aF = eF; XF.charCodeAt(aF - 1) === IF;) aF -= 1, xF = !xF
-                    } while (xF);
-                    TF = ["string", XF.slice(HF, eF + 1), HF, eF], HF = eF;
+                      for (ns = cs; Ts.charCodeAt(ns - 1) === qs;) ns -= 1, Ks = !Ks
+                    } while (Ks);
+                    xs = ["string", Ts.slice(fs, cs + 1), fs, cs], fs = cs;
                     break;
-                  case SF:
-                    VF.lastIndex = HF + 1, VF.test(XF), eF = 0 === VF.lastIndex ? XF.length - 1 : VF.lastIndex - 2, TF = ["at-word", XF.slice(HF, eF + 1), HF, eF], HF = eF;
+                  case ts:
+                    Gs.lastIndex = fs + 1, Gs.test(Ts), cs = 0 === Gs.lastIndex ? Ts.length - 1 : Gs.lastIndex - 2, xs = ["at-word", Ts.slice(fs, cs + 1), fs, cs], fs = cs;
                     break;
-                  case IF:
-                    for (eF = HF, CF = !0; XF.charCodeAt(eF + 1) === IF;) eF += 1, CF = !CF;
-                    if (MF = XF.charCodeAt(eF + 1), CF && MF !== KF && MF !== AF && MF !== sF && MF !== iF && MF !== bF && MF !== uF && (eF += 1, pF.test(XF.charAt(eF)))) {
-                      for (; pF.test(XF.charAt(eF + 1));) eF += 1;
-                      XF.charCodeAt(eF + 1) === AF && (eF += 1)
+                  case qs:
+                    for (cs = fs, Hs = !0; Ts.charCodeAt(cs + 1) === qs;) cs += 1, Hs = !Hs;
+                    if (Es = Ts.charCodeAt(cs + 1), Hs && Es !== Ps && Es !== Ys && Es !== as && Es !== gs && Es !== vs && Es !== bs && (cs += 1, Qs.test(Ts.charAt(cs)))) {
+                      for (; Qs.test(Ts.charAt(cs + 1));) cs += 1;
+                      Ts.charCodeAt(cs + 1) === Ys && (cs += 1)
                     }
-                    TF = ["word", XF.slice(HF, eF + 1), HF, eF], HF = eF;
+                    xs = ["word", Ts.slice(fs, cs + 1), fs, cs], fs = cs;
                     break;
                   default:
-                    MF === KF && XF.charCodeAt(HF + 1) === BF ? (eF = XF.indexOf("*/", HF + 2) + 1, 0 === eF && (yF || dF ? eF = XF.length : hF("comment")), TF = ["comment", XF.slice(HF, eF + 1), HF, eF], HF = eF) : (tF.lastIndex = HF + 1, tF.test(XF), eF = 0 === tF.lastIndex ? XF.length - 1 : tF.lastIndex - 2, TF = ["word", XF.slice(HF, eF + 1), HF, eF], OF.push(TF), HF = eF)
+                    Es === Ps && Ts.charCodeAt(fs + 1) === is ? (cs = Ts.indexOf("*/", fs + 2) + 1, 0 === cs && (ls || Ls ? cs = Ts.length : Cs("comment")), xs = ["comment", Ts.slice(fs, cs + 1), fs, cs], fs = cs) : (Zs.lastIndex = fs + 1, Zs.test(Ts), cs = 0 === Zs.lastIndex ? Ts.length - 1 : Zs.lastIndex - 2, xs = ["word", Ts.slice(fs, cs + 1), fs, cs], Rs.push(xs), fs = cs)
                 }
-                return HF++, TF
+                return fs++, xs
               },
               position: function() {
-                return HF
+                return fs
               }
             }
-          }, EK
+          }, jP
         }(),
-        IF = qs(),
-        KF = ls(),
-        sF = Hs(),
-        AF = Us();
-      const uF = {
+        qs = Ia(),
+        Ps = Aa(),
+        as = fa(),
+        Ys = ya();
+      const bs = {
         empty: !0,
         space: !0
       };
-      return us = class {
-        constructor(FF) {
-          this.input = FF, this.root = new sF, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
-            input: FF,
+      return va = class {
+        constructor(ss) {
+          this.input = ss, this.root = new as, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
+            input: ss,
             start: {
               column: 1,
               line: 1,
@@ -5117,321 +5117,321 @@ export const modules = {
             }
           }
         }
-        atrule(FF) {
-          let cF, IF, sF, AF = new KF;
-          AF.name = FF[1].slice(1), "" === AF.name && this.unnamedAtrule(AF, FF), this.init(AF, FF[2]);
-          let uF = !1,
-            iF = !1,
-            bF = [],
-            oF = [];
+        atrule(ss) {
+          let Ms, qs, as, Ys = new Ps;
+          Ys.name = ss[1].slice(1), "" === Ys.name && this.unnamedAtrule(Ys, ss), this.init(Ys, ss[2]);
+          let bs = !1,
+            gs = !1,
+            vs = [],
+            Fs = [];
           for (; !this.tokenizer.endOfFile();) {
-            if (cF = (FF = this.tokenizer.nextToken())[0], "(" === cF || "[" === cF ? oF.push("(" === cF ? ")" : "]") : "{" === cF && oF.length > 0 ? oF.push("}") : cF === oF[oF.length - 1] && oF.pop(), 0 === oF.length) {
-              if (";" === cF) {
-                AF.source.end = this.VV(FF[2]), AF.source.end.offset++, this.semicolon = !0;
+            if (Ms = (ss = this.tokenizer.nextToken())[0], "(" === Ms || "[" === Ms ? Fs.push("(" === Ms ? ")" : "]") : "{" === Ms && Fs.length > 0 ? Fs.push("}") : Ms === Fs[Fs.length - 1] && Fs.pop(), 0 === Fs.length) {
+              if (";" === Ms) {
+                Ys.source.end = this.wG(ss[2]), Ys.source.end.offset++, this.semicolon = !0;
                 break
               }
-              if ("{" === cF) {
-                iF = !0;
+              if ("{" === Ms) {
+                gs = !0;
                 break
               }
-              if ("}" === cF) {
-                if (bF.length > 0) {
-                  for (sF = bF.length - 1, IF = bF[sF]; IF && "space" === IF[0];) IF = bF[--sF];
-                  IF && (AF.source.end = this.VV(IF[3] || IF[2]), AF.source.end.offset++)
+              if ("}" === Ms) {
+                if (vs.length > 0) {
+                  for (as = vs.length - 1, qs = vs[as]; qs && "space" === qs[0];) qs = vs[--as];
+                  qs && (Ys.source.end = this.wG(qs[3] || qs[2]), Ys.source.end.offset++)
                 }
-                this.end(FF);
+                this.end(ss);
                 break
               }
-              bF.push(FF)
-            } else bF.push(FF);
+              vs.push(ss)
+            } else vs.push(ss);
             if (this.tokenizer.endOfFile()) {
-              uF = !0;
+              bs = !0;
               break
             }
           }
-          AF.raws.between = this.spacesAndCommentsFromEnd(bF), bF.length ? (AF.raws.afterName = this.spacesAndCommentsFromStart(bF), this.raw(AF, "params", bF), uF && (FF = bF[bF.length - 1], AF.source.end = this.VV(FF[3] || FF[2]), AF.source.end.offset++, this.spaces = AF.raws.between, AF.raws.between = "")) : (AF.raws.afterName = "", AF.params = ""), iF && (AF.nodes = [], this.current = AF)
+          Ys.raws.between = this.spacesAndCommentsFromEnd(vs), vs.length ? (Ys.raws.afterName = this.spacesAndCommentsFromStart(vs), this.raw(Ys, "params", vs), bs && (ss = vs[vs.length - 1], Ys.source.end = this.wG(ss[3] || ss[2]), Ys.source.end.offset++, this.spaces = Ys.raws.between, Ys.raws.between = "")) : (Ys.raws.afterName = "", Ys.params = ""), gs && (Ys.nodes = [], this.current = Ys)
         }
-        checkMissedSemicolon(FF) {
-          let cF = this.colon(FF);
-          if (!1 === cF) return;
-          let IF, KF = 0;
-          for (let sF = cF - 1; sF >= 0 && (IF = FF[sF], "space" === IF[0] || (KF += 1, 2 !== KF)); sF--);
-          throw this.input.error("Missed semicolon", "word" === IF[0] ? IF[3] + 1 : IF[2])
+        checkMissedSemicolon(ss) {
+          let Ms = this.colon(ss);
+          if (!1 === Ms) return;
+          let qs, Ps = 0;
+          for (let as = Ms - 1; as >= 0 && (qs = ss[as], "space" === qs[0] || (Ps += 1, 2 !== Ps)); as--);
+          throw this.input.error("Missed semicolon", "word" === qs[0] ? qs[3] + 1 : qs[2])
         }
-        colon(FF) {
-          let cF, IF, KF, sF = 0;
-          for (let [AF, uF] of FF.entries()) {
-            if (cF = uF, IF = cF[0], "(" === IF && (sF += 1), ")" === IF && (sF -= 1), 0 === sF && ":" === IF) {
-              if (KF) {
-                if ("word" === KF[0] && "progid" === KF[1]) continue;
-                return AF
+        colon(ss) {
+          let Ms, qs, Ps, as = 0;
+          for (let [Ys, bs] of ss.entries()) {
+            if (Ms = bs, qs = Ms[0], "(" === qs && (as += 1), ")" === qs && (as -= 1), 0 === as && ":" === qs) {
+              if (Ps) {
+                if ("word" === Ps[0] && "progid" === Ps[1]) continue;
+                return Ys
               }
-              this.doubleColon(cF)
+              this.doubleColon(Ms)
             }
-            KF = cF
+            Ps = Ms
           }
           return !1
         }
-        comment(FF) {
-          let cF = new IF;
-          this.init(cF, FF[2]), cF.source.end = this.VV(FF[3] || FF[2]), cF.source.end.offset++;
-          let KF = FF[1].slice(2, -2);
-          if (/^\s*$/.test(KF)) cF.text = "", cF.raws.left = KF, cF.raws.right = "";
+        comment(ss) {
+          let Ms = new qs;
+          this.init(Ms, ss[2]), Ms.source.end = this.wG(ss[3] || ss[2]), Ms.source.end.offset++;
+          let Ps = ss[1].slice(2, -2);
+          if (/^\s*$/.test(Ps)) Ms.text = "", Ms.raws.left = Ps, Ms.raws.right = "";
           else {
-            let FF = KF.match(/^(\s*)([^]*\S)(\s*)$/);
-            cF.text = FF[2], cF.raws.left = FF[1], cF.raws.right = FF[3]
+            let ss = Ps.match(/^(\s*)([^]*\S)(\s*)$/);
+            Ms.text = ss[2], Ms.raws.left = ss[1], Ms.raws.right = ss[3]
           }
         }
         createTokenizer() {
-          this.tokenizer = cF(this.input)
+          this.tokenizer = Ms(this.input)
         }
-        decl(cF, IF) {
-          let KF = new FF;
-          this.init(KF, cF[0][2]);
-          let sF, AF = cF[cF.length - 1];
-          for (";" === AF[0] && (this.semicolon = !0, cF.pop()), KF.source.end = this.VV(AF[3] || AF[2] || function(FF) {
-              for (let cF = FF.length - 1; cF >= 0; cF--) {
-                let IF = FF[cF],
-                  KF = IF[3] || IF[2];
-                if (KF) return KF
+        decl(Ms, qs) {
+          let Ps = new ss;
+          this.init(Ps, Ms[0][2]);
+          let as, Ys = Ms[Ms.length - 1];
+          for (";" === Ys[0] && (this.semicolon = !0, Ms.pop()), Ps.source.end = this.wG(Ys[3] || Ys[2] || function(ss) {
+              for (let Ms = ss.length - 1; Ms >= 0; Ms--) {
+                let qs = ss[Ms],
+                  Ps = qs[3] || qs[2];
+                if (Ps) return Ps
               }
-            }(cF)), KF.source.end.offset++;
-            "word" !== cF[0][0];) 1 === cF.length && this.unknownWord(cF), KF.raws.before += cF.shift()[1];
-          for (KF.source.start = this.VV(cF[0][2]), KF.prop = ""; cF.length;) {
-            let FF = cF[0][0];
-            if (":" === FF || "space" === FF || "comment" === FF) break;
-            KF.prop += cF.shift()[1]
+            }(Ms)), Ps.source.end.offset++;
+            "word" !== Ms[0][0];) 1 === Ms.length && this.unknownWord(Ms), Ps.raws.before += Ms.shift()[1];
+          for (Ps.source.start = this.wG(Ms[0][2]), Ps.prop = ""; Ms.length;) {
+            let ss = Ms[0][0];
+            if (":" === ss || "space" === ss || "comment" === ss) break;
+            Ps.prop += Ms.shift()[1]
           }
-          for (KF.raws.between = ""; cF.length;) {
-            if (sF = cF.shift(), ":" === sF[0]) {
-              KF.raws.between += sF[1];
+          for (Ps.raws.between = ""; Ms.length;) {
+            if (as = Ms.shift(), ":" === as[0]) {
+              Ps.raws.between += as[1];
               break
             }
-            "word" === sF[0] && /\w/.test(sF[1]) && this.unknownWord([sF]), KF.raws.between += sF[1]
+            "word" === as[0] && /\w/.test(as[1]) && this.unknownWord([as]), Ps.raws.between += as[1]
           }
-          "_" !== KF.prop[0] && "*" !== KF.prop[0] || (KF.raws.before += KF.prop[0], KF.prop = KF.prop.slice(1));
-          let uF, iF = [];
-          for (; cF.length && (uF = cF[0][0], "space" === uF || "comment" === uF);) iF.push(cF.shift());
-          this.precheckMissedSemicolon(cF);
-          for (let FF = cF.length - 1; FF >= 0; FF--) {
-            if (sF = cF[FF], "!important" === sF[1].toLowerCase()) {
-              KF.important = !0;
-              let IF = this.stringFrom(cF, FF);
-              IF = this.spacesFromEnd(cF) + IF, " !important" !== IF && (KF.raws.important = IF);
+          "_" !== Ps.prop[0] && "*" !== Ps.prop[0] || (Ps.raws.before += Ps.prop[0], Ps.prop = Ps.prop.slice(1));
+          let bs, gs = [];
+          for (; Ms.length && (bs = Ms[0][0], "space" === bs || "comment" === bs);) gs.push(Ms.shift());
+          this.precheckMissedSemicolon(Ms);
+          for (let ss = Ms.length - 1; ss >= 0; ss--) {
+            if (as = Ms[ss], "!important" === as[1].toLowerCase()) {
+              Ps.important = !0;
+              let qs = this.stringFrom(Ms, ss);
+              qs = this.spacesFromEnd(Ms) + qs, " !important" !== qs && (Ps.raws.important = qs);
               break
             }
-            if ("important" === sF[1].toLowerCase()) {
-              let IF = cF.slice(0),
-                sF = "";
-              for (let cF = FF; cF > 0; cF--) {
-                let FF = IF[cF][0];
-                if (0 === sF.trim().indexOf("!") && "space" !== FF) break;
-                sF = IF.pop()[1] + sF
+            if ("important" === as[1].toLowerCase()) {
+              let qs = Ms.slice(0),
+                as = "";
+              for (let Ms = ss; Ms > 0; Ms--) {
+                let ss = qs[Ms][0];
+                if (0 === as.trim().indexOf("!") && "space" !== ss) break;
+                as = qs.pop()[1] + as
               }
-              0 === sF.trim().indexOf("!") && (KF.important = !0, KF.raws.important = sF, cF = IF)
+              0 === as.trim().indexOf("!") && (Ps.important = !0, Ps.raws.important = as, Ms = qs)
             }
-            if ("space" !== sF[0] && "comment" !== sF[0]) break
+            if ("space" !== as[0] && "comment" !== as[0]) break
           }
-          cF.some((FF => "space" !== FF[0] && "comment" !== FF[0])) && (KF.raws.between += iF.map((FF => FF[1])).join(""), iF = []), this.raw(KF, "value", iF.concat(cF), IF), KF.value.includes(":") && !IF && this.checkMissedSemicolon(cF)
+          Ms.some((ss => "space" !== ss[0] && "comment" !== ss[0])) && (Ps.raws.between += gs.map((ss => ss[1])).join(""), gs = []), this.raw(Ps, "value", gs.concat(Ms), qs), Ps.value.includes(":") && !qs && this.checkMissedSemicolon(Ms)
         }
-        doubleColon(FF) {
+        doubleColon(ss) {
           throw this.input.error("Double colon", {
-            offset: FF[2]
+            offset: ss[2]
           }, {
-            offset: FF[2] + FF[1].length
+            offset: ss[2] + ss[1].length
           })
         }
-        emptyRule(FF) {
-          let cF = new AF;
-          this.init(cF, FF[2]), cF.selector = "", cF.raws.between = "", this.current = cF
+        emptyRule(ss) {
+          let Ms = new Ys;
+          this.init(Ms, ss[2]), Ms.selector = "", Ms.raws.between = "", this.current = Ms
         }
-        end(FF) {
-          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.VV(FF[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(FF)
+        end(ss) {
+          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.wG(ss[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(ss)
         }
         endFile() {
-          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.VV(this.tokenizer.position())
+          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.wG(this.tokenizer.position())
         }
-        freeSemicolon(FF) {
-          if (this.spaces += FF[1], this.current.nodes) {
-            let FF = this.current.nodes[this.current.nodes.length - 1];
-            FF && "rule" === FF.type && !FF.raws.ownSemicolon && (FF.raws.ownSemicolon = this.spaces, this.spaces = "")
+        freeSemicolon(ss) {
+          if (this.spaces += ss[1], this.current.nodes) {
+            let ss = this.current.nodes[this.current.nodes.length - 1];
+            ss && "rule" === ss.type && !ss.raws.ownSemicolon && (ss.raws.ownSemicolon = this.spaces, this.spaces = "")
           }
         }
-        VV(FF) {
-          let cF = this.input.fromOffset(FF);
+        wG(ss) {
+          let Ms = this.input.fromOffset(ss);
           return {
-            column: cF.col,
-            line: cF.line,
-            offset: FF
+            column: Ms.col,
+            line: Ms.line,
+            offset: ss
           }
         }
-        init(FF, cF) {
-          this.current.push(FF), FF.source = {
+        init(ss, Ms) {
+          this.current.push(ss), ss.source = {
             input: this.input,
-            start: this.VV(cF)
-          }, FF.raws.before = this.spaces, this.spaces = "", "comment" !== FF.type && (this.semicolon = !1)
+            start: this.wG(Ms)
+          }, ss.raws.before = this.spaces, this.spaces = "", "comment" !== ss.type && (this.semicolon = !1)
         }
-        other(FF) {
-          let cF = !1,
-            IF = null,
-            KF = !1,
-            sF = null,
-            AF = [],
-            uF = FF[1].startsWith("--"),
-            iF = [],
-            bF = FF;
-          for (; bF;) {
-            if (IF = bF[0], iF.push(bF), "(" === IF || "[" === IF) sF || (sF = bF), AF.push("(" === IF ? ")" : "]");
-            else if (uF && KF && "{" === IF) sF || (sF = bF), AF.push("}");
-            else if (0 === AF.length) {
-              if (";" === IF) {
-                if (KF) return void this.decl(iF, uF);
+        other(ss) {
+          let Ms = !1,
+            qs = null,
+            Ps = !1,
+            as = null,
+            Ys = [],
+            bs = ss[1].startsWith("--"),
+            gs = [],
+            vs = ss;
+          for (; vs;) {
+            if (qs = vs[0], gs.push(vs), "(" === qs || "[" === qs) as || (as = vs), Ys.push("(" === qs ? ")" : "]");
+            else if (bs && Ps && "{" === qs) as || (as = vs), Ys.push("}");
+            else if (0 === Ys.length) {
+              if (";" === qs) {
+                if (Ps) return void this.decl(gs, bs);
                 break
               }
-              if ("{" === IF) return void this.rule(iF);
-              if ("}" === IF) {
-                this.tokenizer.back(iF.pop()), cF = !0;
+              if ("{" === qs) return void this.rule(gs);
+              if ("}" === qs) {
+                this.tokenizer.back(gs.pop()), Ms = !0;
                 break
               }
-              ":" === IF && (KF = !0)
-            } else IF === AF[AF.length - 1] && (AF.pop(), 0 === AF.length && (sF = null));
-            bF = this.tokenizer.nextToken()
+              ":" === qs && (Ps = !0)
+            } else qs === Ys[Ys.length - 1] && (Ys.pop(), 0 === Ys.length && (as = null));
+            vs = this.tokenizer.nextToken()
           }
-          if (this.tokenizer.endOfFile() && (cF = !0), AF.length > 0 && this.unclosedBracket(sF), cF && KF) {
-            if (!uF)
-              for (; iF.length && (bF = iF[iF.length - 1][0], "space" === bF || "comment" === bF);) this.tokenizer.back(iF.pop());
-            this.decl(iF, uF)
-          } else this.unknownWord(iF)
+          if (this.tokenizer.endOfFile() && (Ms = !0), Ys.length > 0 && this.unclosedBracket(as), Ms && Ps) {
+            if (!bs)
+              for (; gs.length && (vs = gs[gs.length - 1][0], "space" === vs || "comment" === vs);) this.tokenizer.back(gs.pop());
+            this.decl(gs, bs)
+          } else this.unknownWord(gs)
         }
         parse() {
-          let FF;
-          for (; !this.tokenizer.endOfFile();) switch (FF = this.tokenizer.nextToken(), FF[0]) {
+          let ss;
+          for (; !this.tokenizer.endOfFile();) switch (ss = this.tokenizer.nextToken(), ss[0]) {
             case "space":
-              this.spaces += FF[1];
+              this.spaces += ss[1];
               break;
             case ";":
-              this.freeSemicolon(FF);
+              this.freeSemicolon(ss);
               break;
             case "}":
-              this.end(FF);
+              this.end(ss);
               break;
             case "comment":
-              this.comment(FF);
+              this.comment(ss);
               break;
             case "at-word":
-              this.atrule(FF);
+              this.atrule(ss);
               break;
             case "{":
-              this.emptyRule(FF);
+              this.emptyRule(ss);
               break;
             default:
-              this.other(FF)
+              this.other(ss)
           }
           this.endFile()
         }
         precheckMissedSemicolon() {}
-        raw(FF, cF, IF, KF) {
-          let sF, AF, iF, bF, oF = IF.length,
-            rF = "",
-            GF = !0;
-          for (let kF = 0; kF < oF; kF += 1) sF = IF[kF], AF = sF[0], "space" !== AF || kF !== oF - 1 || KF ? "comment" === AF ? (bF = IF[kF - 1] ? IF[kF - 1][0] : "empty", iF = IF[kF + 1] ? IF[kF + 1][0] : "empty", uF[bF] || uF[iF] || "," === rF.slice(-1) ? GF = !1 : rF += sF[1]) : rF += sF[1] : GF = !1;
-          if (!GF) {
-            let KF = IF.reduce(((FF, cF) => FF + cF[1]), "");
-            FF.raws[cF] = {
-              raw: KF,
-              value: rF
+        raw(ss, Ms, qs, Ps) {
+          let as, Ys, gs, vs, Fs = qs.length,
+            zs = "",
+            Xs = !0;
+          for (let ds = 0; ds < Fs; ds += 1) as = qs[ds], Ys = as[0], "space" !== Ys || ds !== Fs - 1 || Ps ? "comment" === Ys ? (vs = qs[ds - 1] ? qs[ds - 1][0] : "empty", gs = qs[ds + 1] ? qs[ds + 1][0] : "empty", bs[vs] || bs[gs] || "," === zs.slice(-1) ? Xs = !1 : zs += as[1]) : zs += as[1] : Xs = !1;
+          if (!Xs) {
+            let Ps = qs.reduce(((ss, Ms) => ss + Ms[1]), "");
+            ss.raws[Ms] = {
+              raw: Ps,
+              value: zs
             }
           }
-          FF[cF] = rF
+          ss[Ms] = zs
         }
-        rule(FF) {
-          FF.pop();
-          let cF = new AF;
-          this.init(cF, FF[0][2]), cF.raws.between = this.spacesAndCommentsFromEnd(FF), this.raw(cF, "selector", FF), this.current = cF
+        rule(ss) {
+          ss.pop();
+          let Ms = new Ys;
+          this.init(Ms, ss[0][2]), Ms.raws.between = this.spacesAndCommentsFromEnd(ss), this.raw(Ms, "selector", ss), this.current = Ms
         }
-        spacesAndCommentsFromEnd(FF) {
-          let cF, IF = "";
-          for (; FF.length && (cF = FF[FF.length - 1][0], "space" === cF || "comment" === cF);) IF = FF.pop()[1] + IF;
-          return IF
+        spacesAndCommentsFromEnd(ss) {
+          let Ms, qs = "";
+          for (; ss.length && (Ms = ss[ss.length - 1][0], "space" === Ms || "comment" === Ms);) qs = ss.pop()[1] + qs;
+          return qs
         }
-        spacesAndCommentsFromStart(FF) {
-          let cF, IF = "";
-          for (; FF.length && (cF = FF[0][0], "space" === cF || "comment" === cF);) IF += FF.shift()[1];
-          return IF
+        spacesAndCommentsFromStart(ss) {
+          let Ms, qs = "";
+          for (; ss.length && (Ms = ss[0][0], "space" === Ms || "comment" === Ms);) qs += ss.shift()[1];
+          return qs
         }
-        spacesFromEnd(FF) {
-          let cF, IF = "";
-          for (; FF.length && (cF = FF[FF.length - 1][0], "space" === cF);) IF = FF.pop()[1] + IF;
-          return IF
+        spacesFromEnd(ss) {
+          let Ms, qs = "";
+          for (; ss.length && (Ms = ss[ss.length - 1][0], "space" === Ms);) qs = ss.pop()[1] + qs;
+          return qs
         }
-        stringFrom(FF, cF) {
-          let IF = "";
-          for (let KF = cF; KF < FF.length; KF++) IF += FF[KF][1];
-          return FF.splice(cF, FF.length - cF), IF
+        stringFrom(ss, Ms) {
+          let qs = "";
+          for (let Ps = Ms; Ps < ss.length; Ps++) qs += ss[Ps][1];
+          return ss.splice(Ms, ss.length - Ms), qs
         }
         unclosedBlock() {
-          let FF = this.current.source.start;
-          throw this.input.error("Unclosed block", FF.line, FF.column)
+          let ss = this.current.source.start;
+          throw this.input.error("Unclosed block", ss.line, ss.column)
         }
-        unclosedBracket(FF) {
+        unclosedBracket(ss) {
           throw this.input.error("Unclosed bracket", {
-            offset: FF[2]
+            offset: ss[2]
           }, {
-            offset: FF[2] + 1
+            offset: ss[2] + 1
           })
         }
-        unexpectedClose(FF) {
+        unexpectedClose(ss) {
           throw this.input.error("Unexpected }", {
-            offset: FF[2]
+            offset: ss[2]
           }, {
-            offset: FF[2] + 1
+            offset: ss[2] + 1
           })
         }
-        unknownWord(FF) {
+        unknownWord(ss) {
           throw this.input.error("Unknown word", {
-            offset: FF[0][2]
+            offset: ss[0][2]
           }, {
-            offset: FF[0][2] + FF[0][1].length
+            offset: ss[0][2] + ss[0][1].length
           })
         }
-        unnamedAtrule(FF, cF) {
+        unnamedAtrule(ss, Ms) {
           throw this.input.error("At-rule without name", {
-            offset: cF[2]
+            offset: Ms[2]
           }, {
-            offset: cF[2] + cF[1].length
+            offset: Ms[2] + Ms[1].length
           })
         }
       }
     }
 
-    function ms() {
-      if (os) return bs;
-      os = 1;
-      let FF = Ps(),
-        cF = hs(),
-        IF = xs();
+    function ea() {
+      if (Xa) return za;
+      Xa = 1;
+      let ss = ka(),
+        Ms = Ca(),
+        qs = Ka();
 
-      function KF(FF, KF) {
-        let sF = new IF(FF, KF),
-          AF = new cF(sF);
+      function Ps(ss, Ps) {
+        let as = new qs(ss, Ps),
+          Ys = new Ms(as);
         try {
-          AF.parse()
-        } catch (uF) {
-          throw uF
+          Ys.parse()
+        } catch (bs) {
+          throw bs
         }
-        return AF.root
+        return Ys.root
       }
-      return bs = KF, KF.default = KF, FF.registerParse(KF), bs
+      return za = Ps, Ps.default = Ps, ss.registerParse(Ps), za
     }
 
-    function ns() {
-      if (Gs) return rs;
-      Gs = 1;
+    function ha() {
+      if (oa) return da;
+      oa = 1;
       let {
-        isClean: FF,
-        my: cF
-      } = ps(), IF = as(), KF = Ms(), sF = Ps(), AF = Ts(), uF = (ds(), ys()), iF = ms(), bF = Hs();
-      const oF = {
+        isClean: ss,
+        my: Ms
+      } = Qa(), qs = na(), Ps = Ea(), as = ka(), Ys = xa(), bs = (La(), la()), gs = ea(), vs = fa();
+      const Fs = {
           atrule: "AtRule",
           comment: "Comment",
           decl: "Declaration",
@@ -5439,7 +5439,7 @@ export const modules = {
           root: "Root",
           rule: "Rule"
         },
-        rF = {
+        zs = {
           AtRule: !0,
           AtRuleExit: !0,
           Comment: !0,
@@ -5457,240 +5457,240 @@ export const modules = {
           Rule: !0,
           RuleExit: !0
         },
-        GF = {
+        Xs = {
           Once: !0,
           postcssPlugin: !0,
           prepare: !0
         };
 
-      function kF(FF) {
-        return "object" === typeof FF && "function" === typeof FF.then
+      function ds(ss) {
+        return "object" === typeof ss && "function" === typeof ss.then
       }
 
-      function QF(FF) {
-        let cF = !1,
-          IF = oF[FF.type];
-        return "decl" === FF.type ? cF = FF.prop.toLowerCase() : "atrule" === FF.type && (cF = FF.name.toLowerCase()), cF && FF.append ? [IF, IF + "-" + cF, 0, IF + "Exit", IF + "Exit-" + cF] : cF ? [IF, IF + "-" + cF, IF + "Exit", IF + "Exit-" + cF] : FF.append ? [IF, 0, IF + "Exit"] : [IF, IF + "Exit"]
+      function os(ss) {
+        let Ms = !1,
+          qs = Fs[ss.type];
+        return "decl" === ss.type ? Ms = ss.prop.toLowerCase() : "atrule" === ss.type && (Ms = ss.name.toLowerCase()), Ms && ss.append ? [qs, qs + "-" + Ms, 0, qs + "Exit", qs + "Exit-" + Ms] : Ms ? [qs, qs + "-" + Ms, qs + "Exit", qs + "Exit-" + Ms] : ss.append ? [qs, 0, qs + "Exit"] : [qs, qs + "Exit"]
       }
 
-      function YF(FF) {
-        let cF;
-        return cF = "document" === FF.type ? ["Document", 0, "DocumentExit"] : "root" === FF.type ? ["Root", 0, "RootExit"] : QF(FF), {
+      function Bs(ss) {
+        let Ms;
+        return Ms = "document" === ss.type ? ["Document", 0, "DocumentExit"] : "root" === ss.type ? ["Root", 0, "RootExit"] : os(ss), {
           eventIndex: 0,
-          events: cF,
+          events: Ms,
           iterator: 0,
-          node: FF,
+          node: ss,
           visitorIndex: 0,
           visitors: []
         }
       }
 
-      function zF(cF) {
-        return cF[FF] = !1, cF.nodes && cF.nodes.forEach((FF => zF(FF))), cF
+      function Os(Ms) {
+        return Ms[ss] = !1, Ms.nodes && Ms.nodes.forEach((ss => Os(ss))), Ms
       }
-      let BF = {};
-      class JF {
-        constructor(FF, IF, KF) {
-          let AF;
-          if (this.stringified = !1, this.processed = !1, "object" !== typeof IF || null === IF || "root" !== IF.type && "document" !== IF.type)
-            if (IF instanceof JF || IF instanceof uF) AF = zF(IF.root), IF.map && ("undefined" === typeof KF.map && (KF.map = {}), KF.map.inline || (KF.map.inline = !1), KF.map.prev = IF.map);
+      let is = {};
+      class Ds {
+        constructor(ss, qs, Ps) {
+          let Ys;
+          if (this.stringified = !1, this.processed = !1, "object" !== typeof qs || null === qs || "root" !== qs.type && "document" !== qs.type)
+            if (qs instanceof Ds || qs instanceof bs) Ys = Os(qs.root), qs.map && ("undefined" === typeof Ps.map && (Ps.map = {}), Ps.map.inline || (Ps.map.inline = !1), Ps.map.prev = qs.map);
             else {
-              let FF = iF;
-              KF.syntax && (FF = KF.syntax.parse), KF.parser && (FF = KF.parser), FF.parse && (FF = FF.parse);
+              let ss = gs;
+              Ps.syntax && (ss = Ps.syntax.parse), Ps.parser && (ss = Ps.parser), ss.parse && (ss = ss.parse);
               try {
-                AF = FF(IF, KF)
-              } catch (bF) {
-                this.processed = !0, this.error = bF
+                Ys = ss(qs, Ps)
+              } catch (vs) {
+                this.processed = !0, this.error = vs
               }
-              AF && !AF[cF] && sF.rebuild(AF)
+              Ys && !Ys[Ms] && as.rebuild(Ys)
             }
-          else AF = zF(IF);
-          this.result = new uF(FF, AF, KF), this.helpers = {
-            ...BF,
-            postcss: BF,
+          else Ys = Os(qs);
+          this.result = new bs(ss, Ys, Ps), this.helpers = {
+            ...is,
+            postcss: is,
             result: this.result
-          }, this.plugins = this.processor.plugins.map((FF => "object" === typeof FF && FF.prepare ? {
-            ...FF,
-            ...FF.prepare(this.result)
-          } : FF))
+          }, this.plugins = this.processor.plugins.map((ss => "object" === typeof ss && ss.prepare ? {
+            ...ss,
+            ...ss.prepare(this.result)
+          } : ss))
         }
         async () {
           return this.error ? Promise.reject(this.error) : this.processed ? Promise.resolve(this.result) : (this.processing || (this.processing = this.runAsync()), this.processing)
-        } catch (FF) {
-          return this.async().catch(FF)
-        } finally(FF) {
-          return this.async().then(FF, FF)
+        } catch (ss) {
+          return this.async().catch(ss)
+        } finally(ss) {
+          return this.async().then(ss, ss)
         }
         getAsyncError() {
           throw new Error("Use process(css).then(cb) to work with async plugins")
         }
-        handleError(FF, cF) {
-          let IF = this.result.lastPlugin;
+        handleError(ss, Ms) {
+          let qs = this.result.lastPlugin;
           try {
-            cF && cF.addToError(FF), this.error = FF, "CssSyntaxError" !== FF.name || FF.plugin ? IF.postcssVersion : (FF.plugin = IF.postcssPlugin, FF.setMessage())
-          } catch (KF) {
-            console && console.error && console.error(KF)
+            Ms && Ms.addToError(ss), this.error = ss, "CssSyntaxError" !== ss.name || ss.plugin ? qs.postcssVersion : (ss.plugin = qs.postcssPlugin, ss.setMessage())
+          } catch (Ps) {
+            console && console.error && console.error(Ps)
           }
-          return FF
+          return ss
         }
         prepareVisitors() {
           this.listeners = {};
-          let FF = (FF, cF, IF) => {
-            this.listeners[cF] || (this.listeners[cF] = []), this.listeners[cF].push([FF, IF])
+          let ss = (ss, Ms, qs) => {
+            this.listeners[Ms] || (this.listeners[Ms] = []), this.listeners[Ms].push([ss, qs])
           };
-          for (let cF of this.plugins)
-            if ("object" === typeof cF)
-              for (let IF in cF) {
-                if (!rF[IF] && /^[A-Z]/.test(IF)) throw new Error(`Unknown event ${IF} in ${cF.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
-                if (!GF[IF])
-                  if ("object" === typeof cF[IF])
-                    for (let KF in cF[IF]) FF(cF, "*" === KF ? IF : IF + "-" + KF.toLowerCase(), cF[IF][KF]);
-                  else "function" === typeof cF[IF] && FF(cF, IF, cF[IF])
+          for (let Ms of this.plugins)
+            if ("object" === typeof Ms)
+              for (let qs in Ms) {
+                if (!zs[qs] && /^[A-Z]/.test(qs)) throw new Error(`Unknown event ${qs} in ${Ms.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
+                if (!Xs[qs])
+                  if ("object" === typeof Ms[qs])
+                    for (let Ps in Ms[qs]) ss(Ms, "*" === Ps ? qs : qs + "-" + Ps.toLowerCase(), Ms[qs][Ps]);
+                  else "function" === typeof Ms[qs] && ss(Ms, qs, Ms[qs])
               }
           this.hasListener = Object.keys(this.listeners).length > 0
         }
         async runAsync() {
           this.plugin = 0;
-          for (let FF = 0; FF < this.plugins.length; FF++) {
-            let IF = this.plugins[FF],
-              KF = this.runOnRoot(IF);
-            if (kF(KF)) try {
-              await KF
-            } catch (cF) {
-              throw this.handleError(cF)
+          for (let ss = 0; ss < this.plugins.length; ss++) {
+            let qs = this.plugins[ss],
+              Ps = this.runOnRoot(qs);
+            if (ds(Ps)) try {
+              await Ps
+            } catch (Ms) {
+              throw this.handleError(Ms)
             }
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let cF = this.result.root;
-            for (; !cF[FF];) {
-              cF[FF] = !0;
-              let KF = [YF(cF)];
-              for (; KF.length > 0;) {
-                let FF = this.visitTick(KF);
-                if (kF(FF)) try {
-                  await FF
-                } catch (IF) {
-                  let FF = KF[KF.length - 1].node;
-                  throw this.handleError(IF, FF)
+            let Ms = this.result.root;
+            for (; !Ms[ss];) {
+              Ms[ss] = !0;
+              let Ps = [Bs(Ms)];
+              for (; Ps.length > 0;) {
+                let ss = this.visitTick(Ps);
+                if (ds(ss)) try {
+                  await ss
+                } catch (qs) {
+                  let ss = Ps[Ps.length - 1].node;
+                  throw this.handleError(qs, ss)
                 }
               }
             }
             if (this.listeners.OnceExit)
-              for (let [FF, KF] of this.listeners.OnceExit) {
-                this.result.lastPlugin = FF;
+              for (let [ss, Ps] of this.listeners.OnceExit) {
+                this.result.lastPlugin = ss;
                 try {
-                  if ("document" === cF.type) {
-                    let FF = cF.nodes.map((FF => KF(FF, this.helpers)));
-                    await Promise.all(FF)
-                  } else await KF(cF, this.helpers)
-                } catch (IF) {
-                  throw this.handleError(IF)
+                  if ("document" === Ms.type) {
+                    let ss = Ms.nodes.map((ss => Ps(ss, this.helpers)));
+                    await Promise.all(ss)
+                  } else await Ps(Ms, this.helpers)
+                } catch (qs) {
+                  throw this.handleError(qs)
                 }
               }
           }
           return this.processed = !0, this.stringify()
         }
-        runOnRoot(FF) {
-          this.result.lastPlugin = FF;
+        runOnRoot(ss) {
+          this.result.lastPlugin = ss;
           try {
-            if ("object" === typeof FF && FF.Once) {
+            if ("object" === typeof ss && ss.Once) {
               if ("document" === this.result.root.type) {
-                let cF = this.result.root.nodes.map((cF => FF.Once(cF, this.helpers)));
-                return kF(cF[0]) ? Promise.all(cF) : cF
+                let Ms = this.result.root.nodes.map((Ms => ss.Once(Ms, this.helpers)));
+                return ds(Ms[0]) ? Promise.all(Ms) : Ms
               }
-              return FF.Once(this.result.root, this.helpers)
+              return ss.Once(this.result.root, this.helpers)
             }
-            if ("function" === typeof FF) return FF(this.result.root, this.result)
-          } catch (cF) {
-            throw this.handleError(cF)
+            if ("function" === typeof ss) return ss(this.result.root, this.result)
+          } catch (Ms) {
+            throw this.handleError(Ms)
           }
         }
         stringify() {
           if (this.error) throw this.error;
           if (this.stringified) return this.result;
           this.stringified = !0, this.sync();
-          let FF = this.result.opts,
-            cF = KF;
-          FF.syntax && (cF = FF.syntax.stringify), FF.stringifier && (cF = FF.stringifier), cF.stringify && (cF = cF.stringify);
-          let sF = new IF(cF, this.result.root, this.result.opts).generate();
-          return this.result.css = sF[0], this.result.map = sF[1], this.result
+          let ss = this.result.opts,
+            Ms = Ps;
+          ss.syntax && (Ms = ss.syntax.stringify), ss.stringifier && (Ms = ss.stringifier), Ms.stringify && (Ms = Ms.stringify);
+          let as = new qs(Ms, this.result.root, this.result.opts).generate();
+          return this.result.css = as[0], this.result.map = as[1], this.result
         }
         sync() {
           if (this.error) throw this.error;
           if (this.processed) return this.result;
           if (this.processed = !0, this.processing) throw this.getAsyncError();
-          for (let FF of this.plugins) {
-            if (kF(this.runOnRoot(FF))) throw this.getAsyncError()
+          for (let ss of this.plugins) {
+            if (ds(this.runOnRoot(ss))) throw this.getAsyncError()
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let cF = this.result.root;
-            for (; !cF[FF];) cF[FF] = !0, this.walkSync(cF);
+            let Ms = this.result.root;
+            for (; !Ms[ss];) Ms[ss] = !0, this.walkSync(Ms);
             if (this.listeners.OnceExit)
-              if ("document" === cF.type)
-                for (let FF of cF.nodes) this.visitSync(this.listeners.OnceExit, FF);
-              else this.visitSync(this.listeners.OnceExit, cF)
+              if ("document" === Ms.type)
+                for (let ss of Ms.nodes) this.visitSync(this.listeners.OnceExit, ss);
+              else this.visitSync(this.listeners.OnceExit, Ms)
           }
           return this.result
         }
-        then(FF, cF) {
-          return this.async().then(FF, cF)
+        then(ss, Ms) {
+          return this.async().then(ss, Ms)
         }
         toString() {
           return this.css
         }
-        visitSync(FF, cF) {
-          for (let [KF, sF] of FF) {
-            let FF;
-            this.result.lastPlugin = KF;
+        visitSync(ss, Ms) {
+          for (let [Ps, as] of ss) {
+            let ss;
+            this.result.lastPlugin = Ps;
             try {
-              FF = sF(cF, this.helpers)
-            } catch (IF) {
-              throw this.handleError(IF, cF.proxyOf)
+              ss = as(Ms, this.helpers)
+            } catch (qs) {
+              throw this.handleError(qs, Ms.proxyOf)
             }
-            if ("root" !== cF.type && "document" !== cF.type && !cF.parent) return !0;
-            if (kF(FF)) throw this.getAsyncError()
+            if ("root" !== Ms.type && "document" !== Ms.type && !Ms.parent) return !0;
+            if (ds(ss)) throw this.getAsyncError()
           }
         }
-        visitTick(cF) {
-          let IF = cF[cF.length - 1],
+        visitTick(Ms) {
+          let qs = Ms[Ms.length - 1],
             {
-              node: KF,
-              visitors: sF
-            } = IF;
-          if ("root" !== KF.type && "document" !== KF.type && !KF.parent) return void cF.pop();
-          if (sF.length > 0 && IF.visitorIndex < sF.length) {
-            let [FF, cF] = sF[IF.visitorIndex];
-            IF.visitorIndex += 1, IF.visitorIndex === sF.length && (IF.visitors = [], IF.visitorIndex = 0), this.result.lastPlugin = FF;
+              node: Ps,
+              visitors: as
+            } = qs;
+          if ("root" !== Ps.type && "document" !== Ps.type && !Ps.parent) return void Ms.pop();
+          if (as.length > 0 && qs.visitorIndex < as.length) {
+            let [ss, Ms] = as[qs.visitorIndex];
+            qs.visitorIndex += 1, qs.visitorIndex === as.length && (qs.visitors = [], qs.visitorIndex = 0), this.result.lastPlugin = ss;
             try {
-              return cF(KF.toProxy(), this.helpers)
-            } catch (uF) {
-              throw this.handleError(uF, KF)
+              return Ms(Ps.toProxy(), this.helpers)
+            } catch (bs) {
+              throw this.handleError(bs, Ps)
             }
           }
-          if (0 !== IF.iterator) {
-            let sF, AF = IF.iterator;
-            for (; sF = KF.nodes[KF.indexes[AF]];)
-              if (KF.indexes[AF] += 1, !sF[FF]) return sF[FF] = !0, void cF.push(YF(sF));
-            IF.iterator = 0, delete KF.indexes[AF]
+          if (0 !== qs.iterator) {
+            let as, Ys = qs.iterator;
+            for (; as = Ps.nodes[Ps.indexes[Ys]];)
+              if (Ps.indexes[Ys] += 1, !as[ss]) return as[ss] = !0, void Ms.push(Bs(as));
+            qs.iterator = 0, delete Ps.indexes[Ys]
           }
-          let AF = IF.events;
-          for (; IF.eventIndex < AF.length;) {
-            let cF = AF[IF.eventIndex];
-            if (IF.eventIndex += 1, 0 === cF) return void(KF.nodes && KF.nodes.length && (KF[FF] = !0, IF.iterator = KF.getIterator()));
-            if (this.listeners[cF]) return void(IF.visitors = this.listeners[cF])
+          let Ys = qs.events;
+          for (; qs.eventIndex < Ys.length;) {
+            let Ms = Ys[qs.eventIndex];
+            if (qs.eventIndex += 1, 0 === Ms) return void(Ps.nodes && Ps.nodes.length && (Ps[ss] = !0, qs.iterator = Ps.getIterator()));
+            if (this.listeners[Ms]) return void(qs.visitors = this.listeners[Ms])
           }
-          cF.pop()
+          Ms.pop()
         }
-        walkSync(cF) {
-          cF[FF] = !0;
-          let IF = QF(cF);
-          for (let KF of IF)
-            if (0 === KF) cF.nodes && cF.each((cF => {
-              cF[FF] || this.walkSync(cF)
+        walkSync(Ms) {
+          Ms[ss] = !0;
+          let qs = os(Ms);
+          for (let Ps of qs)
+            if (0 === Ps) Ms.nodes && Ms.each((Ms => {
+              Ms[ss] || this.walkSync(Ms)
             }));
             else {
-              let FF = this.listeners[KF];
-              if (FF && this.visitSync(FF, cF.toProxy())) return
+              let ss = this.listeners[Ps];
+              if (ss && this.visitSync(ss, Ms.toProxy())) return
             }
         }
         warnings() {
@@ -5721,50 +5721,50 @@ export const modules = {
           return "LazyResult"
         }
       }
-      return JF.registerPostcss = FF => {
-        BF = FF
-      }, rs = JF, JF.default = JF, bF.registerLazyResult(JF), AF.registerLazyResult(JF), rs
+      return Ds.registerPostcss = ss => {
+        is = ss
+      }, da = Ds, Ds.default = Ds, vs.registerLazyResult(Ds), Ys.registerLazyResult(Ds), da
     }
 
-    function Zs() {
-      if (zs) return Ys;
-      zs = 1;
-      let FF = function() {
-          if (Qs) return ks;
-          Qs = 1;
-          let FF = as(),
-            cF = Ms(),
-            IF = (ds(), ms());
-          const KF = ys();
-          class sF {
-            constructor(IF, sF, AF) {
-              let uF;
-              sF = sF.toString(), this.stringified = !1, this._processor = IF, this._css = sF, this._opts = AF, this._map = void 0;
-              let iF = cF;
-              this.result = new KF(this._processor, uF, this._opts), this.result.css = sF;
-              let bF = this;
+    function Na() {
+      if (ia) return Ja;
+      ia = 1;
+      let ss = function() {
+          if (Oa) return Ba;
+          Oa = 1;
+          let ss = na(),
+            Ms = Ea(),
+            qs = (La(), ea());
+          const Ps = la();
+          class as {
+            constructor(qs, as, Ys) {
+              let bs;
+              as = as.toString(), this.stringified = !1, this._processor = qs, this._css = as, this._opts = Ys, this._map = void 0;
+              let gs = Ms;
+              this.result = new Ps(this._processor, bs, this._opts), this.result.css = as;
+              let vs = this;
               Object.defineProperty(this.result, "root", {
-                get: () => bF.root
+                get: () => vs.root
               });
-              let oF = new FF(iF, uF, this._opts, sF);
-              if (oF.isMap()) {
-                let [FF, cF] = oF.generate();
-                FF && (this.result.css = FF), cF && (this.result.map = cF)
-              } else oF.clearAnnotation(), this.result.css = oF.css
+              let Fs = new ss(gs, bs, this._opts, as);
+              if (Fs.isMap()) {
+                let [ss, Ms] = Fs.generate();
+                ss && (this.result.css = ss), Ms && (this.result.map = Ms)
+              } else Fs.clearAnnotation(), this.result.css = Fs.css
             }
             async () {
               return this.error ? Promise.reject(this.error) : Promise.resolve(this.result)
-            } catch (FF) {
-              return this.async().catch(FF)
-            } finally(FF) {
-              return this.async().then(FF, FF)
+            } catch (ss) {
+              return this.async().catch(ss)
+            } finally(ss) {
+              return this.async().then(ss, ss)
             }
             sync() {
               if (this.error) throw this.error;
               return this.result
             }
-            then(FF, cF) {
-              return this.async().then(FF, cF)
+            then(ss, Ms) {
+              return this.async().then(ss, Ms)
             }
             toString() {
               return this._css
@@ -5792,126 +5792,126 @@ export const modules = {
             }
             get root() {
               if (this._root) return this._root;
-              let FF, cF = IF;
+              let ss, Ms = qs;
               try {
-                FF = cF(this._css, this._opts)
-              } catch (KF) {
-                this.error = KF
+                ss = Ms(this._css, this._opts)
+              } catch (Ps) {
+                this.error = Ps
               }
               if (this.error) throw this.error;
-              return this._root = FF, FF
+              return this._root = ss, ss
             }
             get[Symbol.toStringTag]() {
               return "NoWorkResult"
             }
           }
-          return ks = sF, sF.default = sF, ks
+          return Ba = as, as.default = as, Ba
         }(),
-        cF = ns(),
-        IF = Ts(),
-        KF = Hs();
-      class sF {
+        Ms = ha(),
+        qs = xa(),
+        Ps = fa();
+      class as {
         constructor() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-          this.version = "8.4.38", this.plugins = this.normalize(FF)
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+          this.version = "8.4.38", this.plugins = this.normalize(ss)
         }
-        normalize(FF) {
-          let cF = [];
-          for (let IF of FF)
-            if (!0 === IF.postcss ? IF = IF() : IF.postcss && (IF = IF.postcss), "object" === typeof IF && Array.isArray(IF.plugins)) cF = cF.concat(IF.plugins);
-            else if ("object" === typeof IF && IF.postcssPlugin) cF.push(IF);
-          else if ("function" === typeof IF) cF.push(IF);
+        normalize(ss) {
+          let Ms = [];
+          for (let qs of ss)
+            if (!0 === qs.postcss ? qs = qs() : qs.postcss && (qs = qs.postcss), "object" === typeof qs && Array.isArray(qs.plugins)) Ms = Ms.concat(qs.plugins);
+            else if ("object" === typeof qs && qs.postcssPlugin) Ms.push(qs);
+          else if ("function" === typeof qs) Ms.push(qs);
           else {
-            if ("object" !== typeof IF || !IF.parse && !IF.stringify) throw new Error(IF + " is not a PostCSS plugin")
+            if ("object" !== typeof qs || !qs.parse && !qs.stringify) throw new Error(qs + " is not a PostCSS plugin")
           }
-          return cF
+          return Ms
         }
-        process(IF) {
-          let KF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return this.plugins.length || KF.parser || KF.stringifier || KF.syntax ? new cF(this, IF, KF) : new FF(this, IF, KF)
+        process(qs) {
+          let Ps = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return this.plugins.length || Ps.parser || Ps.stringifier || Ps.syntax ? new Ms(this, qs, Ps) : new ss(this, qs, Ps)
         }
-        use(FF) {
-          return this.plugins = this.plugins.concat(this.normalize([FF])), this
+        use(ss) {
+          return this.plugins = this.plugins.concat(this.normalize([ss])), this
         }
       }
-      return Ys = sF, sF.default = sF, KF.registerProcessor(sF), IF.registerProcessor(sF), Ys
+      return Ja = as, as.default = as, Ps.registerProcessor(as), qs.registerProcessor(as), Ja
     }
-    const Ns = rK(function() {
-      if (ts) return Vs;
-      ts = 1;
-      let FF = SK(),
-        cF = Ds(),
-        IF = ns(),
-        KF = Ps(),
-        sF = Zs(),
-        AF = Ms(),
-        uF = function() {
-          if (Ss) return Bs;
-          Ss = 1;
-          let FF = Ds(),
-            cF = Cs(),
-            IF = qs(),
-            KF = ls(),
-            sF = xs(),
-            AF = Hs(),
-            uF = Us();
+    const ua = dP(function() {
+      if (Za) return Ga;
+      Za = 1;
+      let ss = GP(),
+        Ms = Sa(),
+        qs = ha(),
+        Ps = ka(),
+        as = Na(),
+        Ys = Ea(),
+        bs = function() {
+          if (ta) return Da;
+          ta = 1;
+          let ss = Sa(),
+            Ms = Ha(),
+            qs = Ia(),
+            Ps = Aa(),
+            as = Ka(),
+            Ys = fa(),
+            bs = ya();
 
-          function iF(bF, oF) {
-            if (Array.isArray(bF)) return bF.map((FF => iF(FF)));
+          function gs(vs, Fs) {
+            if (Array.isArray(vs)) return vs.map((ss => gs(ss)));
             let {
-              inputs: rF,
-              ...GF
-            } = bF;
-            if (rF) {
-              oF = [];
-              for (let FF of rF) {
-                let IF = {
-                  ...FF,
-                  __proto__: sF.prototype
+              inputs: zs,
+              ...Xs
+            } = vs;
+            if (zs) {
+              Fs = [];
+              for (let ss of zs) {
+                let qs = {
+                  ...ss,
+                  __proto__: as.prototype
                 };
-                IF.map && (IF.map = {
-                  ...IF.map,
-                  __proto__: cF.prototype
-                }), oF.push(IF)
+                qs.map && (qs.map = {
+                  ...qs.map,
+                  __proto__: Ms.prototype
+                }), Fs.push(qs)
               }
             }
-            if (GF.nodes && (GF.nodes = bF.nodes.map((FF => iF(FF, oF)))), GF.source) {
+            if (Xs.nodes && (Xs.nodes = vs.nodes.map((ss => gs(ss, Fs)))), Xs.source) {
               let {
-                inputId: FF,
-                ...cF
-              } = GF.source;
-              GF.source = cF, null != FF && (GF.source.input = oF[FF])
+                inputId: ss,
+                ...Ms
+              } = Xs.source;
+              Xs.source = Ms, null != ss && (Xs.source.input = Fs[ss])
             }
-            if ("root" === GF.type) return new AF(GF);
-            if ("decl" === GF.type) return new FF(GF);
-            if ("rule" === GF.type) return new uF(GF);
-            if ("comment" === GF.type) return new IF(GF);
-            if ("atrule" === GF.type) return new KF(GF);
-            throw new Error("Unknown node type: " + bF.type)
+            if ("root" === Xs.type) return new Ys(Xs);
+            if ("decl" === Xs.type) return new ss(Xs);
+            if ("rule" === Xs.type) return new bs(Xs);
+            if ("comment" === Xs.type) return new qs(Xs);
+            if ("atrule" === Xs.type) return new Ps(Xs);
+            throw new Error("Unknown node type: " + vs.type)
           }
-          return Bs = iF, iF.default = iF, Bs
+          return Da = gs, gs.default = gs, Da
         }(),
-        iF = Ts(),
-        bF = Xs(),
-        oF = qs(),
-        rF = ls(),
-        GF = ys(),
-        kF = xs(),
-        QF = ms(),
-        YF = Os(),
-        zF = Us(),
-        BF = Hs(),
-        JF = es();
+        gs = xa(),
+        vs = Ta(),
+        Fs = Ia(),
+        zs = Aa(),
+        Xs = la(),
+        ds = Ka(),
+        os = ea(),
+        Bs = Ra(),
+        Os = ya(),
+        is = fa(),
+        Ds = ca();
 
-      function SF() {
-        for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-        return 1 === cF.length && Array.isArray(cF[0]) && (cF = cF[0]), new sF(cF)
+      function ts() {
+        for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+        return 1 === Ms.length && Array.isArray(Ms[0]) && (Ms = Ms[0]), new as(Ms)
       }
-      return SF.plugin = function(FF, cF) {
-        let IF, KF = !1;
+      return ts.plugin = function(ss, Ms) {
+        let qs, Ps = !1;
 
-        function AF() {
-          console && console.warn && !KF && (KF = !0, console.warn(FF + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
+        function Ys() {
+          console && console.warn && !Ps && (Ps = !0, console.warn(ss + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
             NODE_ENV: "production",
             PUBLIC_URL: "",
             WDS_SOCKET_HOST: void 0,
@@ -5927,83 +5927,83 @@ export const modules = {
             WDS_SOCKET_PORT: void 0,
             FAST_REFRESH: !0,
             REACT_APP_DEV_URLS: "false"
-          }.LANG.startsWith("cn") && console.warn(FF + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
-          let IF = cF(...arguments);
-          return IF.postcssPlugin = FF, IF.postcssVersion = (new sF).version, IF
+          }.LANG.startsWith("cn") && console.warn(ss + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
+          let qs = Ms(...arguments);
+          return qs.postcssPlugin = ss, qs.postcssVersion = (new as).version, qs
         }
-        return Object.defineProperty(AF, "postcss", {
-          get: () => (IF || (IF = AF()), IF)
-        }), AF.process = function(FF, cF, IF) {
-          return SF([AF(IF)]).process(FF, cF)
-        }, AF
-      }, SF.stringify = AF, SF.parse = QF, SF.fromJSON = uF, SF.list = YF, SF.comment = FF => new oF(FF), SF.atRule = FF => new rF(FF), SF.decl = FF => new cF(FF), SF.rule = FF => new zF(FF), SF.root = FF => new BF(FF), SF.document = FF => new iF(FF), SF.CssSyntaxError = FF, SF.Declaration = cF, SF.pW = KF, SF.Processor = sF, SF.Document = iF, SF.Comment = oF, SF.Warning = bF, SF.AtRule = rF, SF.Result = GF, SF.Input = kF, SF.Rule = zF, SF.Root = BF, SF.Node = JF, IF.registerPostcss(SF), Vs = SF, SF.default = SF, Vs
+        return Object.defineProperty(Ys, "postcss", {
+          get: () => (qs || (qs = Ys()), qs)
+        }), Ys.process = function(ss, Ms, qs) {
+          return ts([Ys(qs)]).process(ss, Ms)
+        }, Ys
+      }, ts.stringify = Ys, ts.parse = os, ts.fromJSON = bs, ts.list = Bs, ts.comment = ss => new Fs(ss), ts.atRule = ss => new zs(ss), ts.decl = ss => new Ms(ss), ts.rule = ss => new Os(ss), ts.root = ss => new is(ss), ts.document = ss => new gs(ss), ts.CssSyntaxError = ss, ts.Declaration = Ms, ts.Wm = Ps, ts.Processor = as, ts.Document = gs, ts.Comment = Fs, ts.Warning = vs, ts.AtRule = zs, ts.Result = Xs, ts.Input = ds, ts.Rule = Os, ts.Root = is, ts.Node = Ds, qs.registerPostcss(ts), Ga = ts, ts.default = ts, Ga
     }());
-    Ns.stringify, Ns.fromJSON, Ns.plugin, Ns.parse, Ns.list, Ns.document, Ns.comment, Ns.atRule, Ns.rule, Ns.decl, Ns.root, Ns.CssSyntaxError, Ns.Declaration, Ns.pW, Ns.Processor, Ns.Document, Ns.Comment, Ns.Warning, Ns.AtRule, Ns.Result, Ns.Input, Ns.Rule, Ns.Root, Ns.Node;
-    var ws = (FF => (FF[FF.Document = 0] = "Document", FF[FF.DocumentType = 1] = "DocumentType", FF[FF.Element = 2] = "Element", FF[FF.Text = 3] = "Text", FF[FF.CDATA = 4] = "CDATA", FF[FF.Comment = 5] = "Comment", FF))(ws || {});
+    ua.stringify, ua.fromJSON, ua.plugin, ua.parse, ua.list, ua.document, ua.comment, ua.atRule, ua.rule, ua.decl, ua.root, ua.CssSyntaxError, ua.Declaration, ua.Wm, ua.Processor, ua.Document, ua.Comment, ua.Warning, ua.AtRule, ua.Result, ua.Input, ua.Rule, ua.Root, ua.Node;
+    var Va = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(Va || {});
 
-    function Es(FF) {
-      const cF = [];
-      for (const IF in FF) {
-        const KF = FF[IF];
-        if ("string" !== typeof KF) continue;
-        const sF = cA(IF);
-        cF.push(`${sF}: ${KF};`)
+    function wa(ss) {
+      const Ms = [];
+      for (const qs in ss) {
+        const Ps = ss[qs];
+        if ("string" !== typeof Ps) continue;
+        const as = MY(qs);
+        Ms.push(`${as}: ${Ps};`)
       }
-      return cF.join(" ")
+      return Ms.join(" ")
     }
-    const gs = /-([a-z])/g,
-      Ws = /^--[a-zA-Z0-9-]+$/,
-      vs = FF => Ws.test(FF) ? FF : FF.replace(gs, ((FF, cF) => cF ? cF.toUpperCase() : "")),
-      FA = /\B([A-Z])/g,
-      cA = FF => FF.replace(FA, "-$1").toLowerCase();
-    class IA {
+    const ra = /-([a-z])/g,
+      ja = /^--[a-zA-Z0-9-]+$/,
+      ma = ss => ja.test(ss) ? ss : ss.replace(ra, ((ss, Ms) => Ms ? Ms.toUpperCase() : "")),
+      sY = /\B([A-Z])/g,
+      MY = ss => ss.replace(sY, "-$1").toLowerCase();
+    class qY {
       constructor() {
-        uK(this, "parentElement", null), uK(this, "parentNode", null), uK(this, "ownerDocument"), uK(this, "firstChild", null), uK(this, "lastChild", null), uK(this, "previousSibling", null), uK(this, "nextSibling", null), uK(this, "ELEMENT_NODE", 1), uK(this, "TEXT_NODE", 3), uK(this, "nodeType"), uK(this, "nodeName"), uK(this, "RRNodeType")
+        vP(this, "parentElement", null), vP(this, "parentNode", null), vP(this, "ownerDocument"), vP(this, "firstChild", null), vP(this, "lastChild", null), vP(this, "previousSibling", null), vP(this, "nextSibling", null), vP(this, "ELEMENT_NODE", 1), vP(this, "TEXT_NODE", 3), vP(this, "nodeType"), vP(this, "nodeName"), vP(this, "RRNodeType")
       }
       get childNodes() {
-        const FF = [];
-        let cF = this.firstChild;
-        for (; cF;) FF.push(cF), cF = cF.nextSibling;
-        return FF
+        const ss = [];
+        let Ms = this.firstChild;
+        for (; Ms;) ss.push(Ms), Ms = Ms.nextSibling;
+        return ss
       }
-      contains(FF) {
-        if (!(FF instanceof IA)) return !1;
-        if (FF.ownerDocument !== this.ownerDocument) return !1;
-        if (FF === this) return !0;
-        for (; FF.parentNode;) {
-          if (FF.parentNode === this) return !0;
-          FF = FF.parentNode
+      contains(ss) {
+        if (!(ss instanceof qY)) return !1;
+        if (ss.ownerDocument !== this.ownerDocument) return !1;
+        if (ss === this) return !0;
+        for (; ss.parentNode;) {
+          if (ss.parentNode === this) return !0;
+          ss = ss.parentNode
         }
         return !1
       }
-      appendChild(FF) {
+      appendChild(ss) {
         throw new Error("RRDomException: Failed to execute 'appendChild' on 'RRNode': This RRNode type does not support this method.")
       }
-      insertBefore(FF, cF) {
+      insertBefore(ss, Ms) {
         throw new Error("RRDomException: Failed to execute 'insertBefore' on 'RRNode': This RRNode type does not support this method.")
       }
-      removeChild(FF) {
+      removeChild(ss) {
         throw new Error("RRDomException: Failed to execute 'removeChild' on 'RRNode': This RRNode type does not support this method.")
       }
       toString() {
         return "RRNode"
       }
     }
-    class KA extends IA {
+    class PY extends qY {
       constructor() {
-        for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-        super(cF), uK(this, "nodeType", 9), uK(this, "nodeName", "#document"), uK(this, "compatMode", "CSS1Compat"), uK(this, "RRNodeType", ws.Document), uK(this, "textContent", null), this.ownerDocument = this
+        for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+        super(Ms), vP(this, "nodeType", 9), vP(this, "nodeName", "#document"), vP(this, "compatMode", "CSS1Compat"), vP(this, "RRNodeType", Va.Document), vP(this, "textContent", null), this.ownerDocument = this
       }
       get documentElement() {
-        return this.childNodes.find((FF => FF.RRNodeType === ws.Element && "HTML" === FF.tagName)) || null
+        return this.childNodes.find((ss => ss.RRNodeType === Va.Element && "HTML" === ss.tagName)) || null
       }
       get body() {
-        var FF;
-        return (null == (FF = this.documentElement) ? void 0 : FF.childNodes.find((FF => FF.RRNodeType === ws.Element && "BODY" === FF.tagName))) || null
+        var ss;
+        return (null == (ss = this.documentElement) ? void 0 : ss.childNodes.find((ss => ss.RRNodeType === Va.Element && "BODY" === ss.tagName))) || null
       }
       get head() {
-        var FF;
-        return (null == (FF = this.documentElement) ? void 0 : FF.childNodes.find((FF => FF.RRNodeType === ws.Element && "HEAD" === FF.tagName))) || null
+        var ss;
+        return (null == (ss = this.documentElement) ? void 0 : ss.childNodes.find((ss => ss.RRNodeType === Va.Element && "HEAD" === ss.tagName))) || null
       }
       get implementation() {
         return this
@@ -6011,84 +6011,84 @@ export const modules = {
       get firstElementChild() {
         return this.documentElement
       }
-      appendChild(FF) {
-        const cF = FF.RRNodeType;
-        if ((cF === ws.Element || cF === ws.DocumentType) && this.childNodes.some((FF => FF.RRNodeType === cF))) throw new Error(`RRDomException: Failed to execute 'appendChild' on 'RRNode': Only one ${cF===ws.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
-        const IF = kA(this, FF);
-        return IF.parentElement = null, IF
+      appendChild(ss) {
+        const Ms = ss.RRNodeType;
+        if ((Ms === Va.Element || Ms === Va.DocumentType) && this.childNodes.some((ss => ss.RRNodeType === Ms))) throw new Error(`RRDomException: Failed to execute 'appendChild' on 'RRNode': Only one ${Ms===Va.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
+        const qs = dY(this, ss);
+        return qs.parentElement = null, qs
       }
-      insertBefore(FF, cF) {
-        const IF = FF.RRNodeType;
-        if ((IF === ws.Element || IF === ws.DocumentType) && this.childNodes.some((FF => FF.RRNodeType === IF))) throw new Error(`RRDomException: Failed to execute 'insertBefore' on 'RRNode': Only one ${IF===ws.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
-        const KF = QA(this, FF, cF);
-        return KF.parentElement = null, KF
+      insertBefore(ss, Ms) {
+        const qs = ss.RRNodeType;
+        if ((qs === Va.Element || qs === Va.DocumentType) && this.childNodes.some((ss => ss.RRNodeType === qs))) throw new Error(`RRDomException: Failed to execute 'insertBefore' on 'RRNode': Only one ${qs===Va.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
+        const Ps = oY(this, ss, Ms);
+        return Ps.parentElement = null, Ps
       }
-      removeChild(FF) {
-        return YA(this, FF)
+      removeChild(ss) {
+        return BY(this, ss)
       }
       open() {
         this.firstChild = null, this.lastChild = null
       }
       close() {}
-      write(FF) {
-        let cF;
-        if ('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">' === FF ? cF = "-//W3C//DTD XHTML 1.0 Transitional//EN" : '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">' === FF && (cF = "-//W3C//DTD HTML 4.0 Transitional//EN"), cF) {
-          const FF = this.createDocumentType("html", cF, "");
-          this.open(), this.appendChild(FF)
+      write(ss) {
+        let Ms;
+        if ('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">' === ss ? Ms = "-//W3C//DTD XHTML 1.0 Transitional//EN" : '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">' === ss && (Ms = "-//W3C//DTD HTML 4.0 Transitional//EN"), Ms) {
+          const ss = this.createDocumentType("html", Ms, "");
+          this.open(), this.appendChild(ss)
         }
       }
-      createDocument(FF, cF, IF) {
-        return new KA
+      createDocument(ss, Ms, qs) {
+        return new PY
       }
-      createDocumentType(FF, cF, IF) {
-        const KF = new sA(FF, cF, IF);
-        return KF.ownerDocument = this, KF
+      createDocumentType(ss, Ms, qs) {
+        const Ps = new aY(ss, Ms, qs);
+        return Ps.ownerDocument = this, Ps
       }
-      createElement(FF) {
-        const cF = new AA(FF);
-        return cF.ownerDocument = this, cF
+      createElement(ss) {
+        const Ms = new YY(ss);
+        return Ms.ownerDocument = this, Ms
       }
-      createElementNS(FF, cF) {
-        return this.createElement(cF)
+      createElementNS(ss, Ms) {
+        return this.createElement(Ms)
       }
-      createTextNode(FF) {
-        const cF = new bA(FF);
-        return cF.ownerDocument = this, cF
+      createTextNode(ss) {
+        const Ms = new vY(ss);
+        return Ms.ownerDocument = this, Ms
       }
-      createComment(FF) {
-        const cF = new oA(FF);
-        return cF.ownerDocument = this, cF
+      createComment(ss) {
+        const Ms = new FY(ss);
+        return Ms.ownerDocument = this, Ms
       }
-      createCDATASection(FF) {
-        const cF = new rA(FF);
-        return cF.ownerDocument = this, cF
+      createCDATASection(ss) {
+        const Ms = new zY(ss);
+        return Ms.ownerDocument = this, Ms
       }
       toString() {
         return "RRDocument"
       }
     }
-    class sA extends IA {
-      constructor(FF, cF, IF) {
-        super(), uK(this, "nodeType", 10), uK(this, "RRNodeType", ws.DocumentType), uK(this, "name"), uK(this, "publicId"), uK(this, "systemId"), uK(this, "textContent", null), this.name = FF, this.publicId = cF, this.systemId = IF, this.nodeName = FF
+    class aY extends qY {
+      constructor(ss, Ms, qs) {
+        super(), vP(this, "nodeType", 10), vP(this, "RRNodeType", Va.DocumentType), vP(this, "name"), vP(this, "publicId"), vP(this, "systemId"), vP(this, "textContent", null), this.name = ss, this.publicId = Ms, this.systemId = qs, this.nodeName = ss
       }
       toString() {
         return "RRDocumentType"
       }
     }
-    class AA extends IA {
-      constructor(FF) {
-        super(), uK(this, "nodeType", 1), uK(this, "RRNodeType", ws.Element), uK(this, "tagName"), uK(this, "attributes", {}), uK(this, "shadowRoot", null), uK(this, "scrollLeft"), uK(this, "scrollTop"), this.tagName = FF.toUpperCase(), this.nodeName = FF.toUpperCase()
+    class YY extends qY {
+      constructor(ss) {
+        super(), vP(this, "nodeType", 1), vP(this, "RRNodeType", Va.Element), vP(this, "tagName"), vP(this, "attributes", {}), vP(this, "shadowRoot", null), vP(this, "scrollLeft"), vP(this, "scrollTop"), this.tagName = ss.toUpperCase(), this.nodeName = ss.toUpperCase()
       }
       get textContent() {
-        let FF = "";
-        return this.childNodes.forEach((cF => FF += cF.textContent)), FF
+        let ss = "";
+        return this.childNodes.forEach((Ms => ss += Ms.textContent)), ss
       }
-      set textContent(FF) {
-        this.firstChild = null, this.lastChild = null, this.appendChild(this.ownerDocument.createTextNode(FF))
+      set textContent(ss) {
+        this.firstChild = null, this.lastChild = null, this.appendChild(this.ownerDocument.createTextNode(ss))
       }
       get classList() {
-        return new GA(this.attributes.class, (FF => {
-          this.attributes.class = FF
+        return new XY(this.attributes.class, (ss => {
+          this.attributes.class = ss
         }))
       }
       get id() {
@@ -6098,67 +6098,67 @@ export const modules = {
         return this.attributes.class || ""
       }
       get style() {
-        const FF = this.attributes.style ? function(FF) {
-            const cF = {},
-              IF = /:(.+)/;
-            return FF.replace(/\/\*.*?\*\//g, "").split(/;(?![^(]*\))/g).forEach((function(FF) {
-              if (FF) {
-                const KF = FF.split(IF);
-                KF.length > 1 && (cF[vs(KF[0].trim())] = KF[1].trim())
+        const ss = this.attributes.style ? function(ss) {
+            const Ms = {},
+              qs = /:(.+)/;
+            return ss.replace(/\/\*.*?\*\//g, "").split(/;(?![^(]*\))/g).forEach((function(ss) {
+              if (ss) {
+                const Ps = ss.split(qs);
+                Ps.length > 1 && (Ms[ma(Ps[0].trim())] = Ps[1].trim())
               }
-            })), cF
+            })), Ms
           }(this.attributes.style) : {},
-          cF = /\B([A-Z])/g;
-        return FF.setProperty = (IF, KF, sF) => {
-          if (cF.test(IF)) return;
-          const AF = vs(IF);
-          KF ? FF[AF] = KF : delete FF[AF], "important" === sF && (FF[AF] += " !important"), this.attributes.style = Es(FF)
-        }, FF.removeProperty = IF => {
-          if (cF.test(IF)) return "";
-          const KF = vs(IF),
-            sF = FF[KF] || "";
-          return delete FF[KF], this.attributes.style = Es(FF), sF
-        }, FF
+          Ms = /\B([A-Z])/g;
+        return ss.setProperty = (qs, Ps, as) => {
+          if (Ms.test(qs)) return;
+          const Ys = ma(qs);
+          Ps ? ss[Ys] = Ps : delete ss[Ys], "important" === as && (ss[Ys] += " !important"), this.attributes.style = wa(ss)
+        }, ss.removeProperty = qs => {
+          if (Ms.test(qs)) return "";
+          const Ps = ma(qs),
+            as = ss[Ps] || "";
+          return delete ss[Ps], this.attributes.style = wa(ss), as
+        }, ss
       }
-      getAttribute(FF) {
-        return void 0 === this.attributes[FF] ? null : this.attributes[FF]
+      getAttribute(ss) {
+        return void 0 === this.attributes[ss] ? null : this.attributes[ss]
       }
-      setAttribute(FF, cF) {
-        this.attributes[FF] = cF
+      setAttribute(ss, Ms) {
+        this.attributes[ss] = Ms
       }
-      setAttributeNS(FF, cF, IF) {
-        this.setAttribute(cF, IF)
+      setAttributeNS(ss, Ms, qs) {
+        this.setAttribute(Ms, qs)
       }
-      removeAttribute(FF) {
-        delete this.attributes[FF]
+      removeAttribute(ss) {
+        delete this.attributes[ss]
       }
-      appendChild(FF) {
-        return kA(this, FF)
+      appendChild(ss) {
+        return dY(this, ss)
       }
-      insertBefore(FF, cF) {
-        return QA(this, FF, cF)
+      insertBefore(ss, Ms) {
+        return oY(this, ss, Ms)
       }
-      removeChild(FF) {
-        return YA(this, FF)
+      removeChild(ss) {
+        return BY(this, ss)
       }
-      attachShadow(FF) {
-        const cF = this.ownerDocument.createElement("SHADOWROOT");
-        return this.shadowRoot = cF, cF
+      attachShadow(ss) {
+        const Ms = this.ownerDocument.createElement("SHADOWROOT");
+        return this.shadowRoot = Ms, Ms
       }
-      dispatchEvent(FF) {
+      dispatchEvent(ss) {
         return !0
       }
       toString() {
-        let FF = "";
-        for (const cF in this.attributes) FF += `${cF}="${this.attributes[cF]}" `;
-        return `${this.tagName} ${FF}`
+        let ss = "";
+        for (const Ms in this.attributes) ss += `${Ms}="${this.attributes[Ms]}" `;
+        return `${this.tagName} ${ss}`
       }
     }
-    class uA extends AA {
+    class bY extends YY {
       constructor() {
-        super(...arguments), uK(this, "currentTime"), uK(this, "volume"), uK(this, "paused"), uK(this, "muted"), uK(this, "playbackRate"), uK(this, "loop")
+        super(...arguments), vP(this, "currentTime"), vP(this, "volume"), vP(this, "paused"), vP(this, "muted"), vP(this, "playbackRate"), vP(this, "loop")
       }
-      attachShadow(FF) {
+      attachShadow(ss) {
         throw new Error("RRDomException: Failed to execute 'attachShadow' on 'RRElement': This RRElement does not support attachShadow")
       }
       play() {
@@ -6168,9 +6168,9 @@ export const modules = {
         this.paused = !0
       }
     }
-    class iA extends AA {
+    class gY extends YY {
       constructor() {
-        super(...arguments), uK(this, "tagName", "DIALOG"), uK(this, "nodeName", "DIALOG")
+        super(...arguments), vP(this, "tagName", "DIALOG"), vP(this, "nodeName", "DIALOG")
       }
       get isModal() {
         return "modal" === this.getAttribute("rr_open_mode")
@@ -6188,90 +6188,90 @@ export const modules = {
         this.setAttribute("open", ""), this.setAttribute("rr_open_mode", "modal")
       }
     }
-    class bA extends IA {
-      constructor(FF) {
-        super(), uK(this, "nodeType", 3), uK(this, "nodeName", "#text"), uK(this, "RRNodeType", ws.Text), uK(this, "data"), this.data = FF
+    class vY extends qY {
+      constructor(ss) {
+        super(), vP(this, "nodeType", 3), vP(this, "nodeName", "#text"), vP(this, "RRNodeType", Va.Text), vP(this, "data"), this.data = ss
       }
       get textContent() {
         return this.data
       }
-      set textContent(FF) {
-        this.data = FF
+      set textContent(ss) {
+        this.data = ss
       }
       toString() {
         return `RRText text=${JSON.stringify(this.data)}`
       }
     }
-    class oA extends IA {
-      constructor(FF) {
-        super(), uK(this, "nodeType", 8), uK(this, "nodeName", "#comment"), uK(this, "RRNodeType", ws.Comment), uK(this, "data"), this.data = FF
+    class FY extends qY {
+      constructor(ss) {
+        super(), vP(this, "nodeType", 8), vP(this, "nodeName", "#comment"), vP(this, "RRNodeType", Va.Comment), vP(this, "data"), this.data = ss
       }
       get textContent() {
         return this.data
       }
-      set textContent(FF) {
-        this.data = FF
+      set textContent(ss) {
+        this.data = ss
       }
       toString() {
         return `RRComment text=${JSON.stringify(this.data)}`
       }
     }
-    class rA extends IA {
-      constructor(FF) {
-        super(), uK(this, "nodeName", "#cdata-section"), uK(this, "nodeType", 4), uK(this, "RRNodeType", ws.CDATA), uK(this, "data"), this.data = FF
+    class zY extends qY {
+      constructor(ss) {
+        super(), vP(this, "nodeName", "#cdata-section"), vP(this, "nodeType", 4), vP(this, "RRNodeType", Va.CDATA), vP(this, "data"), this.data = ss
       }
       get textContent() {
         return this.data
       }
-      set textContent(FF) {
-        this.data = FF
+      set textContent(ss) {
+        this.data = ss
       }
       toString() {
         return `RRCDATASection data=${JSON.stringify(this.data)}`
       }
     }
-    class GA {
-      constructor(FF, cF) {
-        var IF = this;
-        if (uK(this, "onChange"), uK(this, "classes", []), uK(this, "add", (function() {
-            for (var FF = arguments.length, cF = new Array(FF), KF = 0; KF < FF; KF++) cF[KF] = arguments[KF];
-            for (const sF of cF) {
-              const FF = String(sF);
-              IF.classes.indexOf(FF) >= 0 || IF.classes.push(FF)
+    class XY {
+      constructor(ss, Ms) {
+        var qs = this;
+        if (vP(this, "onChange"), vP(this, "classes", []), vP(this, "add", (function() {
+            for (var ss = arguments.length, Ms = new Array(ss), Ps = 0; Ps < ss; Ps++) Ms[Ps] = arguments[Ps];
+            for (const as of Ms) {
+              const ss = String(as);
+              qs.classes.indexOf(ss) >= 0 || qs.classes.push(ss)
             }
-            IF.onChange && IF.onChange(IF.classes.join(" "))
-          })), uK(this, "remove", (function() {
-            for (var FF = arguments.length, cF = new Array(FF), KF = 0; KF < FF; KF++) cF[KF] = arguments[KF];
-            IF.classes = IF.classes.filter((FF => -1 === cF.indexOf(FF))), IF.onChange && IF.onChange(IF.classes.join(" "))
-          })), FF) {
-          const cF = FF.trim().split(/\s+/);
-          this.classes.push(...cF)
+            qs.onChange && qs.onChange(qs.classes.join(" "))
+          })), vP(this, "remove", (function() {
+            for (var ss = arguments.length, Ms = new Array(ss), Ps = 0; Ps < ss; Ps++) Ms[Ps] = arguments[Ps];
+            qs.classes = qs.classes.filter((ss => -1 === Ms.indexOf(ss))), qs.onChange && qs.onChange(qs.classes.join(" "))
+          })), ss) {
+          const Ms = ss.trim().split(/\s+/);
+          this.classes.push(...Ms)
         }
-        this.onChange = cF
+        this.onChange = Ms
       }
     }
 
-    function kA(FF, cF) {
-      return cF.parentNode && cF.parentNode.removeChild(cF), FF.lastChild ? (FF.lastChild.nextSibling = cF, cF.previousSibling = FF.lastChild) : (FF.firstChild = cF, cF.previousSibling = null), FF.lastChild = cF, cF.nextSibling = null, cF.parentNode = FF, cF.parentElement = FF, cF.ownerDocument = FF.ownerDocument, cF
+    function dY(ss, Ms) {
+      return Ms.parentNode && Ms.parentNode.removeChild(Ms), ss.lastChild ? (ss.lastChild.nextSibling = Ms, Ms.previousSibling = ss.lastChild) : (ss.firstChild = Ms, Ms.previousSibling = null), ss.lastChild = Ms, Ms.nextSibling = null, Ms.parentNode = ss, Ms.parentElement = ss, Ms.ownerDocument = ss.ownerDocument, Ms
     }
 
-    function QA(FF, cF, IF) {
-      if (!IF) return kA(FF, cF);
-      if (IF.parentNode !== FF) throw new Error("Failed to execute 'insertBefore' on 'RRNode': The RRNode before which the new node is to be inserted is not a child of this RRNode.");
-      return cF === IF || (cF.parentNode && cF.parentNode.removeChild(cF), cF.previousSibling = IF.previousSibling, IF.previousSibling = cF, cF.nextSibling = IF, cF.previousSibling ? cF.previousSibling.nextSibling = cF : FF.firstChild = cF, cF.parentElement = FF, cF.parentNode = FF, cF.ownerDocument = FF.ownerDocument), cF
+    function oY(ss, Ms, qs) {
+      if (!qs) return dY(ss, Ms);
+      if (qs.parentNode !== ss) throw new Error("Failed to execute 'insertBefore' on 'RRNode': The RRNode before which the new node is to be inserted is not a child of this RRNode.");
+      return Ms === qs || (Ms.parentNode && Ms.parentNode.removeChild(Ms), Ms.previousSibling = qs.previousSibling, qs.previousSibling = Ms, Ms.nextSibling = qs, Ms.previousSibling ? Ms.previousSibling.nextSibling = Ms : ss.firstChild = Ms, Ms.parentElement = ss, Ms.parentNode = ss, Ms.ownerDocument = ss.ownerDocument), Ms
     }
 
-    function YA(FF, cF) {
-      if (cF.parentNode !== FF) throw new Error("Failed to execute 'removeChild' on 'RRNode': The RRNode to be removed is not a child of this RRNode.");
-      return cF.previousSibling ? cF.previousSibling.nextSibling = cF.nextSibling : FF.firstChild = cF.nextSibling, cF.nextSibling ? cF.nextSibling.previousSibling = cF.previousSibling : FF.lastChild = cF.previousSibling, cF.previousSibling = null, cF.nextSibling = null, cF.parentElement = null, cF.parentNode = null, cF
+    function BY(ss, Ms) {
+      if (Ms.parentNode !== ss) throw new Error("Failed to execute 'removeChild' on 'RRNode': The RRNode to be removed is not a child of this RRNode.");
+      return Ms.previousSibling ? Ms.previousSibling.nextSibling = Ms.nextSibling : ss.firstChild = Ms.nextSibling, Ms.nextSibling ? Ms.nextSibling.previousSibling = Ms.previousSibling : ss.lastChild = Ms.previousSibling, Ms.previousSibling = null, Ms.nextSibling = null, Ms.parentElement = null, Ms.parentNode = null, Ms
     }
-    var zA = (FF => (FF[FF.PLACEHOLDER = 0] = "PLACEHOLDER", FF[FF.ELEMENT_NODE = 1] = "ELEMENT_NODE", FF[FF.ATTRIBUTE_NODE = 2] = "ATTRIBUTE_NODE", FF[FF.TEXT_NODE = 3] = "TEXT_NODE", FF[FF.CDATA_SECTION_NODE = 4] = "CDATA_SECTION_NODE", FF[FF.ENTITY_REFERENCE_NODE = 5] = "ENTITY_REFERENCE_NODE", FF[FF.ENTITY_NODE = 6] = "ENTITY_NODE", FF[FF.PROCESSING_INSTRUCTION_NODE = 7] = "PROCESSING_INSTRUCTION_NODE", FF[FF.COMMENT_NODE = 8] = "COMMENT_NODE", FF[FF.DOCUMENT_NODE = 9] = "DOCUMENT_NODE", FF[FF.DOCUMENT_TYPE_NODE = 10] = "DOCUMENT_TYPE_NODE", FF[FF.DOCUMENT_FRAGMENT_NODE = 11] = "DOCUMENT_FRAGMENT_NODE", FF))(zA || {});
-    const BA = {
+    var OY = (ss => (ss[ss.PLACEHOLDER = 0] = "PLACEHOLDER", ss[ss.ELEMENT_NODE = 1] = "ELEMENT_NODE", ss[ss.ATTRIBUTE_NODE = 2] = "ATTRIBUTE_NODE", ss[ss.TEXT_NODE = 3] = "TEXT_NODE", ss[ss.CDATA_SECTION_NODE = 4] = "CDATA_SECTION_NODE", ss[ss.ENTITY_REFERENCE_NODE = 5] = "ENTITY_REFERENCE_NODE", ss[ss.ENTITY_NODE = 6] = "ENTITY_NODE", ss[ss.PROCESSING_INSTRUCTION_NODE = 7] = "PROCESSING_INSTRUCTION_NODE", ss[ss.COMMENT_NODE = 8] = "COMMENT_NODE", ss[ss.DOCUMENT_NODE = 9] = "DOCUMENT_NODE", ss[ss.DOCUMENT_TYPE_NODE = 10] = "DOCUMENT_TYPE_NODE", ss[ss.DOCUMENT_FRAGMENT_NODE = 11] = "DOCUMENT_FRAGMENT_NODE", ss))(OY || {});
+    const JY = {
         svg: "http://www.w3.org/2000/svg",
         "xlink:href": "http://www.w3.org/1999/xlink",
         xmlns: "http://www.w3.org/2000/xmlns/"
       },
-      JA = {
+      iY = {
         altglyph: "altGlyph",
         altglyphdef: "altGlyphDef",
         altglyphitem: "altGlyphItem",
@@ -6309,314 +6309,314 @@ export const modules = {
         lineargradient: "linearGradient",
         radialgradient: "radialGradient"
       };
-    let SA = null;
+    let DY = null;
 
-    function VA(FF, cF, IF) {
-      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : cF.mirror || cF.ownerDocument.mirror;
-      FF = function(FF, cF, IF, KF) {
-          var sF;
-          IF.afterAppend && !SA && (SA = new WeakSet, setTimeout((() => {
-            SA = null
+    function tY(ss, Ms, qs) {
+      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ms.mirror || Ms.ownerDocument.mirror;
+      ss = function(ss, Ms, qs, Ps) {
+          var as;
+          qs.afterAppend && !DY && (DY = new WeakSet, setTimeout((() => {
+            DY = null
           }), 0));
-          if (!pA(FF, cF)) {
-            const AF = RA(cF, IF.mirror, KF);
-            null == (sF = FF.parentNode) || sF.replaceChild(AF, FF), FF = AF
+          if (!UY(ss, Ms)) {
+            const Ys = ZY(Ms, qs.mirror, Ps);
+            null == (as = ss.parentNode) || as.replaceChild(Ys, ss), ss = Ys
           }
-          switch (cF.RRNodeType) {
-            case ws.Document:
-              if (!fA(FF, cF, IF.mirror, KF)) {
-                const sF = KF.getMeta(cF);
-                sF && (IF.mirror.removeNodeFromMap(FF), FF.close(), FF.open(), IF.mirror.add(FF, sF), null == SA || SA.add(FF))
+          switch (Ms.RRNodeType) {
+            case Va.Document:
+              if (!QY(ss, Ms, qs.mirror, Ps)) {
+                const as = Ps.getMeta(Ms);
+                as && (qs.mirror.removeNodeFromMap(ss), ss.close(), ss.open(), qs.mirror.add(ss, as), null == DY || DY.add(ss))
               }
               break;
-            case ws.Element: {
-              const sF = FF,
-                AF = cF;
-              switch (AF.tagName) {
+            case Va.Element: {
+              const as = ss,
+                Ys = Ms;
+              switch (Ys.tagName) {
                 case "IFRAME": {
-                  const sF = FF.contentDocument;
-                  if (!sF) break;
-                  VA(sF, cF.contentDocument, IF, KF);
+                  const as = ss.contentDocument;
+                  if (!as) break;
+                  tY(as, Ms.contentDocument, qs, Ps);
                   break
                 }
               }
-              AF.shadowRoot && (sF.shadowRoot || sF.attachShadow({
+              Ys.shadowRoot && (as.shadowRoot || as.attachShadow({
                   mode: "open"
-                }), tA(sF.shadowRoot, AF.shadowRoot, IF, KF)),
-                function(FF, cF, IF) {
-                  const KF = FF.attributes,
-                    sF = cF.attributes;
-                  for (const uF in sF) {
-                    const KF = sF[uF],
-                      iF = IF.getMeta(cF);
-                    if ((null == iF ? void 0 : iF.isSVG) && BA[uF]) FF.setAttributeNS(BA[uF], uF, KF);
-                    else if ("CANVAS" === cF.tagName && "rr_dataURL" === uF) {
-                      const cF = document.createElement("img");
-                      cF.src = KF, cF.onload = () => {
-                        const IF = FF.getContext("2d");
-                        IF && IF.drawImage(cF, 0, 0, cF.width, cF.height)
+                }), GY(as.shadowRoot, Ys.shadowRoot, qs, Ps)),
+                function(ss, Ms, qs) {
+                  const Ps = ss.attributes,
+                    as = Ms.attributes;
+                  for (const bs in as) {
+                    const Ps = as[bs],
+                      gs = qs.getMeta(Ms);
+                    if ((null == gs ? void 0 : gs.isSVG) && JY[bs]) ss.setAttributeNS(JY[bs], bs, Ps);
+                    else if ("CANVAS" === Ms.tagName && "rr_dataURL" === bs) {
+                      const Ms = document.createElement("img");
+                      Ms.src = Ps, Ms.onload = () => {
+                        const qs = ss.getContext("2d");
+                        qs && qs.drawImage(Ms, 0, 0, Ms.width, Ms.height)
                       }
                     } else {
-                      if ("IFRAME" === cF.tagName && "srcdoc" === uF) continue;
+                      if ("IFRAME" === Ms.tagName && "srcdoc" === bs) continue;
                       try {
-                        FF.setAttribute(uF, KF)
-                      } catch (AF) {
-                        console.warn(AF)
+                        ss.setAttribute(bs, Ps)
+                      } catch (Ys) {
+                        console.warn(Ys)
                       }
                     }
                   }
                   for (const {
-                      name: uF
+                      name: bs
                     }
-                    of Array.from(KF)) uF in sF || FF.removeAttribute(uF);
-                  cF.scrollLeft && (FF.scrollLeft = cF.scrollLeft), cF.scrollTop && (FF.scrollTop = cF.scrollTop)
-                }(sF, AF, KF);
+                    of Array.from(Ps)) bs in as || ss.removeAttribute(bs);
+                  Ms.scrollLeft && (ss.scrollLeft = Ms.scrollLeft), Ms.scrollTop && (ss.scrollTop = Ms.scrollTop)
+                }(as, Ys, Ps);
               break
             }
           }
-          return FF
-        }(FF, cF, IF, KF), tA(FF, cF, IF, KF),
-        function(FF, cF, IF) {
-          var KF;
-          switch (cF.RRNodeType) {
-            case ws.Document: {
-              const FF = cF.scrollData;
-              FF && IF.applyScroll(FF, !0);
+          return ss
+        }(ss, Ms, qs, Ps), GY(ss, Ms, qs, Ps),
+        function(ss, Ms, qs) {
+          var Ps;
+          switch (Ms.RRNodeType) {
+            case Va.Document: {
+              const ss = Ms.scrollData;
+              ss && qs.applyScroll(ss, !0);
               break
             }
-            case ws.Element: {
-              const KF = FF,
-                AF = cF;
-              switch (AF.scrollData && IF.applyScroll(AF.scrollData, !0), AF.inputData && IF.applyInput(AF.inputData), AF.tagName) {
+            case Va.Element: {
+              const Ps = ss,
+                Ys = Ms;
+              switch (Ys.scrollData && qs.applyScroll(Ys.scrollData, !0), Ys.inputData && qs.applyInput(Ys.inputData), Ys.tagName) {
                 case "AUDIO":
                 case "VIDEO": {
-                  const cF = FF,
-                    IF = AF;
-                  void 0 !== IF.paused && (IF.paused ? cF.pause() : cF.play()), void 0 !== IF.muted && (cF.muted = IF.muted), void 0 !== IF.volume && (cF.volume = IF.volume), void 0 !== IF.currentTime && (cF.currentTime = IF.currentTime), void 0 !== IF.playbackRate && (cF.playbackRate = IF.playbackRate), void 0 !== IF.loop && (cF.loop = IF.loop);
+                  const Ms = ss,
+                    qs = Ys;
+                  void 0 !== qs.paused && (qs.paused ? Ms.pause() : Ms.play()), void 0 !== qs.muted && (Ms.muted = qs.muted), void 0 !== qs.volume && (Ms.volume = qs.volume), void 0 !== qs.currentTime && (Ms.currentTime = qs.currentTime), void 0 !== qs.playbackRate && (Ms.playbackRate = qs.playbackRate), void 0 !== qs.loop && (Ms.loop = qs.loop);
                   break
                 }
                 case "CANVAS": {
-                  const sF = cF;
-                  if (null !== sF.rr_dataURL) {
-                    const FF = document.createElement("img");
-                    FF.onload = () => {
-                      const cF = KF.getContext("2d");
-                      cF && cF.drawImage(FF, 0, 0, FF.width, FF.height)
-                    }, FF.src = sF.rr_dataURL
+                  const as = Ms;
+                  if (null !== as.rr_dataURL) {
+                    const ss = document.createElement("img");
+                    ss.onload = () => {
+                      const Ms = Ps.getContext("2d");
+                      Ms && Ms.drawImage(ss, 0, 0, ss.width, ss.height)
+                    }, ss.src = as.rr_dataURL
                   }
-                  sF.canvasMutations.forEach((cF => IF.applyCanvas(cF.event, cF.mutation, FF)));
+                  as.canvasMutations.forEach((Ms => qs.applyCanvas(Ms.event, Ms.mutation, ss)));
                   break
                 }
                 case "STYLE": {
-                  const FF = KF.sheet;
-                  FF && cF.rules.forEach((cF => IF.applyStyleSheetMutation(cF, FF)));
+                  const ss = Ps.sheet;
+                  ss && Ms.rules.forEach((Ms => qs.applyStyleSheetMutation(Ms, ss)));
                   break
                 }
                 case "DIALOG": {
-                  const FF = KF,
-                    cF = AF,
-                    IF = FF.open,
-                    uF = FF.matches("dialog:modal"),
-                    iF = cF.open,
-                    bF = cF.isModal,
-                    oF = uF !== bF,
-                    rF = IF !== iF;
-                  if ((oF || IF && rF) && FF.close(), iF && (rF || oF)) try {
-                    bF ? FF.showModal() : FF.show()
-                  } catch (sF) {
-                    console.warn(sF)
+                  const ss = Ps,
+                    Ms = Ys,
+                    qs = ss.open,
+                    bs = ss.matches("dialog:modal"),
+                    gs = Ms.open,
+                    vs = Ms.isModal,
+                    Fs = bs !== vs,
+                    zs = qs !== gs;
+                  if ((Fs || qs && zs) && ss.close(), gs && (zs || Fs)) try {
+                    vs ? ss.showModal() : ss.show()
+                  } catch (as) {
+                    console.warn(as)
                   }
                   break
                 }
               }
               break
             }
-            case ws.Text:
-            case ws.Comment:
-            case ws.CDATA:
-              FF.textContent !== cF.data && (FF.textContent = cF.data)
-          }(null == SA ? void 0 : SA.has(FF)) && (SA.delete(FF), null == (KF = IF.afterAppend) || KF.call(IF, FF, IF.mirror.getId(FF)))
-        }(FF, cF, IF)
+            case Va.Text:
+            case Va.Comment:
+            case Va.CDATA:
+              ss.textContent !== Ms.data && (ss.textContent = Ms.data)
+          }(null == DY ? void 0 : DY.has(ss)) && (DY.delete(ss), null == (Ps = qs.afterAppend) || Ps.call(qs, ss, qs.mirror.getId(ss)))
+        }(ss, Ms, qs)
     }
 
-    function tA(FF, cF, IF, KF) {
-      const sF = Array.from(FF.childNodes),
-        AF = cF.childNodes;
-      if (0 === sF.length && 0 === AF.length) return;
-      let uF, iF, bF = 0,
-        oF = sF.length - 1,
-        rF = 0,
-        GF = AF.length - 1,
-        kF = sF[bF],
-        QF = sF[oF],
-        YF = AF[rF],
-        zF = AF[GF];
-      for (; bF <= oF && rF <= GF;)
-        if (void 0 === kF) kF = sF[++bF];
-        else if (void 0 === QF) QF = sF[--oF];
-      else if (fA(kF, YF, IF.mirror, KF)) kF = sF[++bF], YF = AF[++rF];
-      else if (fA(QF, zF, IF.mirror, KF)) QF = sF[--oF], zF = AF[--GF];
-      else if (fA(kF, zF, IF.mirror, KF)) {
+    function GY(ss, Ms, qs, Ps) {
+      const as = Array.from(ss.childNodes),
+        Ys = Ms.childNodes;
+      if (0 === as.length && 0 === Ys.length) return;
+      let bs, gs, vs = 0,
+        Fs = as.length - 1,
+        zs = 0,
+        Xs = Ys.length - 1,
+        ds = as[vs],
+        os = as[Fs],
+        Bs = Ys[zs],
+        Os = Ys[Xs];
+      for (; vs <= Fs && zs <= Xs;)
+        if (void 0 === ds) ds = as[++vs];
+        else if (void 0 === os) os = as[--Fs];
+      else if (QY(ds, Bs, qs.mirror, Ps)) ds = as[++vs], Bs = Ys[++zs];
+      else if (QY(os, Os, qs.mirror, Ps)) os = as[--Fs], Os = Ys[--Xs];
+      else if (QY(ds, Os, qs.mirror, Ps)) {
         try {
-          FF.insertBefore(kF, QF.nextSibling)
-        } catch (SF) {
-          console.warn(SF)
+          ss.insertBefore(ds, os.nextSibling)
+        } catch (ts) {
+          console.warn(ts)
         }
-        kF = sF[++bF], zF = AF[--GF]
-      } else if (fA(QF, YF, IF.mirror, KF)) {
+        ds = as[++vs], Os = Ys[--Xs]
+      } else if (QY(os, Bs, qs.mirror, Ps)) {
         try {
-          FF.insertBefore(QF, kF)
-        } catch (SF) {
-          console.warn(SF)
+          ss.insertBefore(os, ds)
+        } catch (ts) {
+          console.warn(ts)
         }
-        QF = sF[--oF], YF = AF[++rF]
+        os = as[--Fs], Bs = Ys[++zs]
       } else {
-        if (!uF) {
-          uF = {};
-          for (let FF = bF; FF <= oF; FF++) {
-            const cF = sF[FF];
-            cF && IF.mirror.hasNode(cF) && (uF[IF.mirror.getId(cF)] = FF)
+        if (!bs) {
+          bs = {};
+          for (let ss = vs; ss <= Fs; ss++) {
+            const Ms = as[ss];
+            Ms && qs.mirror.hasNode(Ms) && (bs[qs.mirror.getId(Ms)] = ss)
           }
         }
-        iF = uF[KF.getId(YF)];
-        const cF = sF[iF];
-        if (void 0 !== iF && cF && fA(cF, YF, IF.mirror, KF)) {
+        gs = bs[Ps.getId(Bs)];
+        const Ms = as[gs];
+        if (void 0 !== gs && Ms && QY(Ms, Bs, qs.mirror, Ps)) {
           try {
-            FF.insertBefore(cF, kF)
-          } catch (SF) {
-            console.warn(SF)
+            ss.insertBefore(Ms, ds)
+          } catch (ts) {
+            console.warn(ts)
           }
-          sF[iF] = void 0
+          as[gs] = void 0
         } else {
-          const cF = RA(YF, IF.mirror, KF);
-          "#document" === FF.nodeName && kF && (cF.nodeType === cF.DOCUMENT_TYPE_NODE && kF.nodeType === kF.DOCUMENT_TYPE_NODE || cF.nodeType === cF.ELEMENT_NODE && kF.nodeType === kF.ELEMENT_NODE) && (FF.removeChild(kF), IF.mirror.removeNodeFromMap(kF), kF = sF[++bF]);
+          const Ms = ZY(Bs, qs.mirror, Ps);
+          "#document" === ss.nodeName && ds && (Ms.nodeType === Ms.DOCUMENT_TYPE_NODE && ds.nodeType === ds.DOCUMENT_TYPE_NODE || Ms.nodeType === Ms.ELEMENT_NODE && ds.nodeType === ds.ELEMENT_NODE) && (ss.removeChild(ds), qs.mirror.removeNodeFromMap(ds), ds = as[++vs]);
           try {
-            FF.insertBefore(cF, kF || null)
-          } catch (SF) {
-            console.warn(SF)
+            ss.insertBefore(Ms, ds || null)
+          } catch (ts) {
+            console.warn(ts)
           }
         }
-        YF = AF[++rF]
+        Bs = Ys[++zs]
       }
-      if (bF > oF) {
-        const cF = AF[GF + 1];
-        let sF = null;
-        for (cF && (sF = IF.mirror.NAF(KF.getId(cF))); rF <= GF; ++rF) {
-          const cF = RA(AF[rF], IF.mirror, KF);
+      if (vs > Fs) {
+        const Ms = Ys[Xs + 1];
+        let as = null;
+        for (Ms && (as = qs.mirror.Gbs(Ps.getId(Ms))); zs <= Xs; ++zs) {
+          const Ms = ZY(Ys[zs], qs.mirror, Ps);
           try {
-            FF.insertBefore(cF, sF)
-          } catch (SF) {
-            console.warn(SF)
+            ss.insertBefore(Ms, as)
+          } catch (ts) {
+            console.warn(ts)
           }
         }
-      } else if (rF > GF)
-        for (; bF <= oF; bF++) {
-          const cF = sF[bF];
-          if (cF && cF.parentNode === FF) try {
-            FF.removeChild(cF), IF.mirror.removeNodeFromMap(cF)
-          } catch (SF) {
-            console.warn(SF)
+      } else if (zs > Xs)
+        for (; vs <= Fs; vs++) {
+          const Ms = as[vs];
+          if (Ms && Ms.parentNode === ss) try {
+            ss.removeChild(Ms), qs.mirror.removeNodeFromMap(Ms)
+          } catch (ts) {
+            console.warn(ts)
           }
         }
-      let BF = FF.firstChild,
-        JF = cF.firstChild;
-      for (; null !== BF && null !== JF;) VA(BF, JF, IF, KF), BF = BF.nextSibling, JF = JF.nextSibling
+      let is = ss.firstChild,
+        Ds = Ms.firstChild;
+      for (; null !== is && null !== Ds;) tY(is, Ds, qs, Ps), is = is.nextSibling, Ds = Ds.nextSibling
     }
 
-    function RA(FF, cF, IF) {
-      const KF = IF.getId(FF),
-        sF = IF.getMeta(FF);
-      let AF = null;
-      if (KF > -1 && (AF = cF.NAF(KF)), null !== AF && pA(AF, FF)) return AF;
-      switch (FF.RRNodeType) {
-        case ws.Document:
-          AF = new Document;
+    function ZY(ss, Ms, qs) {
+      const Ps = qs.getId(ss),
+        as = qs.getMeta(ss);
+      let Ys = null;
+      if (Ps > -1 && (Ys = Ms.Gbs(Ps)), null !== Ys && UY(Ys, ss)) return Ys;
+      switch (ss.RRNodeType) {
+        case Va.Document:
+          Ys = new Document;
           break;
-        case ws.DocumentType:
-          AF = document.implementation.createDocumentType(FF.name, FF.publicId, FF.systemId);
+        case Va.DocumentType:
+          Ys = document.implementation.createDocumentType(ss.name, ss.publicId, ss.systemId);
           break;
-        case ws.Element: {
-          let cF = FF.tagName.toLowerCase();
-          cF = JA[cF] || cF, AF = sF && "isSVG" in sF && (null == sF ? void 0 : sF.isSVG) ? document.createElementNS(BA.svg, cF) : document.createElement(FF.tagName);
+        case Va.Element: {
+          let Ms = ss.tagName.toLowerCase();
+          Ms = iY[Ms] || Ms, Ys = as && "isSVG" in as && (null == as ? void 0 : as.isSVG) ? document.createElementNS(JY.svg, Ms) : document.createElement(ss.tagName);
           break
         }
-        case ws.Text:
-          AF = document.createTextNode(FF.data);
+        case Va.Text:
+          Ys = document.createTextNode(ss.data);
           break;
-        case ws.Comment:
-          AF = document.createComment(FF.data);
+        case Va.Comment:
+          Ys = document.createComment(ss.data);
           break;
-        case ws.CDATA:
-          AF = document.createCDATASection(FF.data)
+        case Va.CDATA:
+          Ys = document.createCDATASection(ss.data)
       }
-      sF && cF.add(AF, {
-        ...sF
+      as && Ms.add(Ys, {
+        ...as
       });
       try {
-        null == SA || SA.add(AF)
-      } catch (uF) {}
-      return AF
+        null == DY || DY.add(Ys)
+      } catch (bs) {}
+      return Ys
     }
 
-    function pA(FF, cF) {
-      return FF.nodeType === cF.nodeType && (FF.nodeType !== FF.ELEMENT_NODE || FF.tagName.toUpperCase() === cF.tagName)
+    function UY(ss, Ms) {
+      return ss.nodeType === Ms.nodeType && (ss.nodeType !== ss.ELEMENT_NODE || ss.tagName.toUpperCase() === Ms.tagName)
     }
 
-    function fA(FF, cF, IF, KF) {
-      const sF = IF.getId(FF),
-        AF = KF.getId(cF);
-      return -1 !== sF && sF === AF && pA(FF, cF)
+    function QY(ss, Ms, qs, Ps) {
+      const as = qs.getId(ss),
+        Ys = Ps.getId(Ms);
+      return -1 !== as && as === Ys && UY(ss, Ms)
     }
-    class MA extends KA {
-      constructor(FF) {
-        super(), uK(this, "UNSERIALIZED_STARTING_ID", -2), uK(this, "_unserializedId", this.UNSERIALIZED_STARTING_ID), uK(this, "mirror", new lA), uK(this, "scrollData", null), FF && (this.mirror = FF)
+    class WY extends PY {
+      constructor(ss) {
+        super(), vP(this, "UNSERIALIZED_STARTING_ID", -2), vP(this, "_unserializedId", this.UNSERIALIZED_STARTING_ID), vP(this, "mirror", new lY), vP(this, "scrollData", null), ss && (this.mirror = ss)
       }
       get unserializedId() {
         return this._unserializedId--
       }
-      createDocument(FF, cF, IF) {
-        return new MA
+      createDocument(ss, Ms, qs) {
+        return new WY
       }
-      createDocumentType(FF, cF, IF) {
-        const KF = new eA(FF, cF, IF);
-        return KF.ownerDocument = this, KF
+      createDocumentType(ss, Ms, qs) {
+        const Ps = new EY(ss, Ms, qs);
+        return Ps.ownerDocument = this, Ps
       }
-      createElement(FF) {
-        const cF = FF.toUpperCase();
-        let IF;
-        switch (cF) {
+      createElement(ss) {
+        const Ms = ss.toUpperCase();
+        let qs;
+        switch (Ms) {
           case "AUDIO":
           case "VIDEO":
-            IF = new LA(cF);
+            qs = new SY(Ms);
             break;
           case "IFRAME":
-            IF = new qA(cF, this.mirror);
+            qs = new nY(Ms, this.mirror);
             break;
           case "CANVAS":
-            IF = new xA(cF);
+            qs = new HY(Ms);
             break;
           case "STYLE":
-            IF = new aA(cF);
+            qs = new KY(Ms);
             break;
           case "DIALOG":
-            IF = new CA(cF);
+            qs = new pY(Ms);
             break;
           default:
-            IF = new DA(cF)
+            qs = new cY(Ms)
         }
-        return IF.ownerDocument = this, IF
+        return qs.ownerDocument = this, qs
       }
-      createComment(FF) {
-        const cF = new TA(FF);
-        return cF.ownerDocument = this, cF
+      createComment(ss) {
+        const Ms = new kY(ss);
+        return Ms.ownerDocument = this, Ms
       }
-      createCDATASection(FF) {
-        const cF = new dA(FF);
-        return cF.ownerDocument = this, cF
+      createCDATASection(ss) {
+        const Ms = new xY(ss);
+        return Ms.ownerDocument = this, Ms
       }
-      createTextNode(FF) {
-        const cF = new PA(FF);
-        return cF.ownerDocument = this, cF
+      createTextNode(ss) {
+        const Ms = new IY(ss);
+        return Ms.ownerDocument = this, Ms
       }
       destroyTree() {
         this.firstChild = null, this.lastChild = null, this.mirror.reset()
@@ -6625,538 +6625,538 @@ export const modules = {
         super.open(), this._unserializedId = this.UNSERIALIZED_STARTING_ID
       }
     }
-    const eA = sA;
-    class DA extends AA {
+    const EY = aY;
+    class cY extends YY {
       constructor() {
-        super(...arguments), uK(this, "inputData", null), uK(this, "scrollData", null)
+        super(...arguments), vP(this, "inputData", null), vP(this, "scrollData", null)
       }
     }
-    class LA extends uA {}
-    class CA extends iA {}
-    class xA extends DA {
+    class SY extends bY {}
+    class pY extends gY {}
+    class HY extends cY {
       constructor() {
-        super(...arguments), uK(this, "rr_dataURL", null), uK(this, "canvasMutations", [])
+        super(...arguments), vP(this, "rr_dataURL", null), vP(this, "canvasMutations", [])
       }
       getContext() {
         return null
       }
     }
-    class aA extends DA {
+    class KY extends cY {
       constructor() {
-        super(...arguments), uK(this, "rules", [])
+        super(...arguments), vP(this, "rules", [])
       }
     }
-    class qA extends DA {
-      constructor(FF, cF) {
-        super(FF), uK(this, "contentDocument", new MA), this.contentDocument.mirror = cF
+    class nY extends cY {
+      constructor(ss, Ms) {
+        super(ss), vP(this, "contentDocument", new WY), this.contentDocument.mirror = Ms
       }
     }
-    const PA = bA,
-      TA = oA,
-      dA = rA;
+    const IY = vY,
+      kY = FY,
+      xY = zY;
 
-    function XA(FF, cF, IF, KF) {
-      let sF;
-      switch (FF.nodeType) {
-        case zA.DOCUMENT_NODE:
-          KF && "IFRAME" === KF.nodeName ? sF = KF.contentDocument : (sF = cF, sF.compatMode = FF.compatMode);
+    function LY(ss, Ms, qs, Ps) {
+      let as;
+      switch (ss.nodeType) {
+        case OY.DOCUMENT_NODE:
+          Ps && "IFRAME" === Ps.nodeName ? as = Ps.contentDocument : (as = Ms, as.compatMode = ss.compatMode);
           break;
-        case zA.DOCUMENT_TYPE_NODE: {
-          const IF = FF;
-          sF = cF.createDocumentType(IF.name, IF.publicId, IF.systemId);
+        case OY.DOCUMENT_TYPE_NODE: {
+          const qs = ss;
+          as = Ms.createDocumentType(qs.name, qs.publicId, qs.systemId);
           break
         }
-        case zA.ELEMENT_NODE: {
-          const IF = FF,
-            KF = (AF = IF) instanceof HTMLFormElement ? "FORM" : AF.tagName.toUpperCase();
-          sF = cF.createElement(KF);
-          const uF = sF;
+        case OY.ELEMENT_NODE: {
+          const qs = ss,
+            Ps = (Ys = qs) instanceof HTMLFormElement ? "FORM" : Ys.tagName.toUpperCase();
+          as = Ms.createElement(Ps);
+          const bs = as;
           for (const {
-              name: FF,
-              value: cF
+              name: ss,
+              value: Ms
             }
-            of Array.from(IF.attributes)) uF.attributes[FF] = cF;
-          IF.scrollLeft && (uF.scrollLeft = IF.scrollLeft), IF.scrollTop && (uF.scrollTop = IF.scrollTop);
+            of Array.from(qs.attributes)) bs.attributes[ss] = Ms;
+          qs.scrollLeft && (bs.scrollLeft = qs.scrollLeft), qs.scrollTop && (bs.scrollTop = qs.scrollTop);
           break
         }
-        case zA.TEXT_NODE:
-          sF = cF.createTextNode(FF.textContent || "");
+        case OY.TEXT_NODE:
+          as = Ms.createTextNode(ss.textContent || "");
           break;
-        case zA.CDATA_SECTION_NODE:
-          sF = cF.createCDATASection(FF.data);
+        case OY.CDATA_SECTION_NODE:
+          as = Ms.createCDATASection(ss.data);
           break;
-        case zA.COMMENT_NODE:
-          sF = cF.createComment(FF.textContent || "");
+        case OY.COMMENT_NODE:
+          as = Ms.createComment(ss.textContent || "");
           break;
-        case zA.DOCUMENT_FRAGMENT_NODE:
-          sF = KF.attachShadow({
+        case OY.DOCUMENT_FRAGMENT_NODE:
+          as = Ps.attachShadow({
             mode: "open"
           });
           break;
         default:
           return null
       }
-      var AF;
-      let uF = IF.getMeta(FF);
-      return cF instanceof MA && (uF || (uF = HA(sF, cF.unserializedId), IF.add(FF, uF)), cF.mirror.add(sF, {
-        ...uF
-      })), sF
+      var Ys;
+      let bs = qs.getMeta(ss);
+      return Ms instanceof WY && (bs || (bs = AY(as, Ms.unserializedId), qs.add(ss, bs)), Ms.mirror.add(as, {
+        ...bs
+      })), as
     }
 
-    function yA(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new oK,
-        IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new MA;
-      return function FF(KF, sF) {
-        const AF = XA(KF, IF, cF, sF);
-        if (null !== AF)
-          if ("IFRAME" !== (null == sF ? void 0 : sF.nodeName) && KF.nodeType !== zA.DOCUMENT_FRAGMENT_NODE && (null == sF || sF.appendChild(AF), AF.parentNode = sF, AF.parentElement = sF), "IFRAME" === KF.nodeName) {
-            const cF = KF.contentDocument;
-            cF && FF(cF, AF)
-          } else KF.nodeType !== zA.DOCUMENT_NODE && KF.nodeType !== zA.ELEMENT_NODE && KF.nodeType !== zA.DOCUMENT_FRAGMENT_NODE || (KF.nodeType === zA.ELEMENT_NODE && KF.shadowRoot && FF(KF.shadowRoot, AF), KF.childNodes.forEach((cF => FF(cF, AF))))
-      }(FF, null), IF
+    function TY(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new XP,
+        qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new WY;
+      return function ss(Ps, as) {
+        const Ys = LY(Ps, qs, Ms, as);
+        if (null !== Ys)
+          if ("IFRAME" !== (null == as ? void 0 : as.nodeName) && Ps.nodeType !== OY.DOCUMENT_FRAGMENT_NODE && (null == as || as.appendChild(Ys), Ys.parentNode = as, Ys.parentElement = as), "IFRAME" === Ps.nodeName) {
+            const Ms = Ps.contentDocument;
+            Ms && ss(Ms, Ys)
+          } else Ps.nodeType !== OY.DOCUMENT_NODE && Ps.nodeType !== OY.ELEMENT_NODE && Ps.nodeType !== OY.DOCUMENT_FRAGMENT_NODE || (Ps.nodeType === OY.ELEMENT_NODE && Ps.shadowRoot && ss(Ps.shadowRoot, Ys), Ps.childNodes.forEach((Ms => ss(Ms, Ys))))
+      }(ss, null), qs
     }
-    class lA {
+    class lY {
       constructor() {
-        uK(this, "idNodeMap", new Map), uK(this, "nodeMetaMap", new WeakMap)
+        vP(this, "idNodeMap", new Map), vP(this, "nodeMetaMap", new WeakMap)
       }
-      getId(FF) {
-        var cF;
-        if (!FF) return -1;
-        return (null == (cF = this.getMeta(FF)) ? void 0 : cF.id) ?? -1
+      getId(ss) {
+        var Ms;
+        if (!ss) return -1;
+        return (null == (Ms = this.getMeta(ss)) ? void 0 : Ms.id) ?? -1
       }
-      NAF(FF) {
-        return this.idNodeMap.get(FF) || null
+      Gbs(ss) {
+        return this.idNodeMap.get(ss) || null
       }
       getIds() {
         return Array.from(this.idNodeMap.keys())
       }
-      getMeta(FF) {
-        return this.nodeMetaMap.get(FF) || null
+      getMeta(ss) {
+        return this.nodeMetaMap.get(ss) || null
       }
-      removeNodeFromMap(FF) {
-        const cF = this.getId(FF);
-        this.idNodeMap.delete(cF), FF.childNodes && FF.childNodes.forEach((FF => this.removeNodeFromMap(FF)))
+      removeNodeFromMap(ss) {
+        const Ms = this.getId(ss);
+        this.idNodeMap.delete(Ms), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
       }
-      has(FF) {
-        return this.idNodeMap.has(FF)
+      has(ss) {
+        return this.idNodeMap.has(ss)
       }
-      hasNode(FF) {
-        return this.nodeMetaMap.has(FF)
+      hasNode(ss) {
+        return this.nodeMetaMap.has(ss)
       }
-      add(FF, cF) {
-        const IF = cF.id;
-        this.idNodeMap.set(IF, FF), this.nodeMetaMap.set(FF, cF)
+      add(ss, Ms) {
+        const qs = Ms.id;
+        this.idNodeMap.set(qs, ss), this.nodeMetaMap.set(ss, Ms)
       }
-      replace(FF, cF) {
-        const IF = this.NAF(FF);
-        if (IF) {
-          const FF = this.nodeMetaMap.get(IF);
-          FF && this.nodeMetaMap.set(cF, FF)
+      replace(ss, Ms) {
+        const qs = this.Gbs(ss);
+        if (qs) {
+          const ss = this.nodeMetaMap.get(qs);
+          ss && this.nodeMetaMap.set(Ms, ss)
         }
-        this.idNodeMap.set(FF, cF)
+        this.idNodeMap.set(ss, Ms)
       }
       reset() {
         this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
       }
     }
 
-    function HA(FF, cF) {
-      switch (FF.RRNodeType) {
-        case ws.Document:
+    function AY(ss, Ms) {
+      switch (ss.RRNodeType) {
+        case Va.Document:
           return {
-            id: cF, type: FF.RRNodeType, childNodes: []
+            id: Ms, type: ss.RRNodeType, childNodes: []
           };
-        case ws.DocumentType: {
-          const IF = FF;
+        case Va.DocumentType: {
+          const qs = ss;
           return {
-            id: cF,
-            type: FF.RRNodeType,
-            name: IF.name,
-            publicId: IF.publicId,
-            systemId: IF.systemId
+            id: Ms,
+            type: ss.RRNodeType,
+            name: qs.name,
+            publicId: qs.publicId,
+            systemId: qs.systemId
           }
         }
-        case ws.Element:
+        case Va.Element:
           return {
-            id: cF, type: FF.RRNodeType, tagName: FF.tagName.toLowerCase(), attributes: {}, childNodes: []
+            id: Ms, type: ss.RRNodeType, tagName: ss.tagName.toLowerCase(), attributes: {}, childNodes: []
           };
-        case ws.Text:
-        case ws.Comment:
+        case Va.Text:
+        case Va.Comment:
           return {
-            id: cF, type: FF.RRNodeType, textContent: FF.textContent || ""
+            id: Ms, type: ss.RRNodeType, textContent: ss.textContent || ""
           };
-        case ws.CDATA:
+        case Va.CDATA:
           return {
-            id: cF, type: FF.RRNodeType, textContent: ""
+            id: Ms, type: ss.RRNodeType, textContent: ""
           }
       }
     }
-    const OA = {
+    const fY = {
         Node: ["childNodes", "parentNode", "parentElement", "textContent", "ownerDocument", "firstChild", "lastChild", "nextSibling", "previousSibling"],
         ShadowRoot: ["host", "styleSheets"],
         Element: ["shadowRoot", "querySelector", "querySelectorAll"],
         MutationObserver: []
       },
-      UA = {
+      RY = {
         Node: ["contains", "getRootNode"],
         ShadowRoot: ["getSelection"],
         Element: [],
         MutationObserver: ["constructor"]
       },
-      hA = {},
-      mA = {};
+      yY = {},
+      CY = {};
 
-    function nA(FF) {
-      if (hA[FF]) return hA[FF];
-      const cF = globalThis[FF],
-        IF = cF.prototype,
-        KF = FF in OA ? OA[FF] : void 0,
-        sF = Boolean(KF && KF.every((FF => {
-          var cF, KF;
-          return Boolean(null == (KF = null == (cF = Object.getOwnPropertyDescriptor(IF, FF)) ? void 0 : cF.get) ? void 0 : KF.toString().includes("[native code]"))
+    function eY(ss) {
+      if (yY[ss]) return yY[ss];
+      const Ms = globalThis[ss],
+        qs = Ms.prototype,
+        Ps = ss in fY ? fY[ss] : void 0,
+        as = Boolean(Ps && Ps.every((ss => {
+          var Ms, Ps;
+          return Boolean(null == (Ps = null == (Ms = Object.getOwnPropertyDescriptor(qs, ss)) ? void 0 : Ms.get) ? void 0 : Ps.toString().includes("[native code]"))
         }))),
-        AF = FF in UA ? UA[FF] : void 0,
-        uF = Boolean(AF && AF.every((FF => {
-          var cF;
-          return "function" === typeof IF[FF] && (null == (cF = IF[FF]) ? void 0 : cF.toString().includes("[native code]"))
+        Ys = ss in RY ? RY[ss] : void 0,
+        bs = Boolean(Ys && Ys.every((ss => {
+          var Ms;
+          return "function" === typeof qs[ss] && (null == (Ms = qs[ss]) ? void 0 : Ms.toString().includes("[native code]"))
         })));
-      if (sF && uF && !globalThis.Zone) return hA[FF] = cF.prototype, cF.prototype;
+      if (as && bs && !globalThis.Zone) return yY[ss] = Ms.prototype, Ms.prototype;
       try {
-        const KF = document.createElement("iframe");
-        KF.style.display = "none", document.body.appendChild(KF);
-        const sF = KF.contentWindow;
-        if (!sF) return cF.prototype;
-        const AF = sF[FF].prototype;
-        if (!AF) return KF.remove(), IF;
-        const uF = navigator.userAgent;
-        return uF.includes("Safari") && !uF.includes("Chrome") ? (KF.classList.add("rr-block"), KF.setAttribute("__rrwebUntaintedMutationObserver", ""), mA[FF] = () => KF.remove()) : KF.remove(), hA[FF] = AF
+        const Ps = document.createElement("iframe");
+        Ps.style.display = "none", document.body.appendChild(Ps);
+        const as = Ps.contentWindow;
+        if (!as) return Ms.prototype;
+        const Ys = as[ss].prototype;
+        if (!Ys) return Ps.remove(), qs;
+        const bs = navigator.userAgent;
+        return bs.includes("Safari") && !bs.includes("Chrome") ? (Ps.classList.add("rr-block"), Ps.setAttribute("__rrwebUntaintedMutationObserver", ""), CY[ss] = () => Ps.remove()) : Ps.remove(), yY[ss] = Ys
       } catch {
-        return IF
+        return qs
       }
     }
-    const ZA = {};
+    const hY = {};
 
-    function jA(FF, cF, IF) {
-      var KF, sF;
-      const AF = null == (KF = ZA[FF]) ? void 0 : KF[IF];
-      if (AF) return AF.call(cF);
-      const uF = nA(FF),
-        iF = null == (sF = Object.getOwnPropertyDescriptor(uF, IF)) ? void 0 : sF.get;
-      return iF ? ((ZA[FF] || (ZA[FF] = {}))[IF] = iF, iF.call(cF)) : cF[IF]
+    function NY(ss, Ms, qs) {
+      var Ps, as;
+      const Ys = null == (Ps = hY[ss]) ? void 0 : Ps[qs];
+      if (Ys) return Ys.call(Ms);
+      const bs = eY(ss),
+        gs = null == (as = Object.getOwnPropertyDescriptor(bs, qs)) ? void 0 : as.get;
+      return gs ? ((hY[ss] || (hY[ss] = {}))[qs] = gs, gs.call(Ms)) : Ms[qs]
     }
-    const NA = {};
+    const uY = {};
 
-    function wA(FF, cF, IF) {
-      const KF = `${FF}.${String(IF)}`;
-      if (NA[KF]) return NA[KF].bind(cF);
-      const sF = nA(FF)[IF];
-      return "function" !== typeof sF ? cF[IF] : (NA[KF] = sF, sF.bind(cF))
+    function VY(ss, Ms, qs) {
+      const Ps = `${ss}.${String(qs)}`;
+      if (uY[Ps]) return uY[Ps].bind(Ms);
+      const as = eY(ss)[qs];
+      return "function" !== typeof as ? Ms[qs] : (uY[Ps] = as, as.bind(Ms))
     }
 
-    function EA() {
-      return [nA("MutationObserver").constructor, mA.MutationObserver ?? (() => {})]
+    function wY() {
+      return [eY("MutationObserver").constructor, CY.MutationObserver ?? (() => {})]
     }
-    let gA = Date.now;
+    let rY = Date.now;
 
-    function WA(FF, cF, IF) {
+    function jY(ss, Ms, qs) {
       try {
-        if (!(cF in FF)) return () => {};
-        const KF = FF[cF],
-          sF = IF(KF);
-        return "function" === typeof sF && (sF.prototype = sF.prototype || {}, Object.defineProperties(sF, {
+        if (!(Ms in ss)) return () => {};
+        const Ps = ss[Ms],
+          as = qs(Ps);
+        return "function" === typeof as && (as.prototype = as.prototype || {}, Object.defineProperties(as, {
           __rrweb_original__: {
             enumerable: !1,
-            value: KF
+            value: Ps
           }
-        })), FF[cF] = sF, () => {
-          FF[cF] = KF
+        })), ss[Ms] = as, () => {
+          ss[Ms] = Ps
         }
       } catch {
         return () => {}
       }
     }
-    /[1-9][0-9]{12}/.test(Date.now().toString()) || (gA = () => (new Date).getTime());
-    const vA = {
-      ownerDocument: function(FF) {
-        return jA("Node", FF, "ownerDocument")
+    /[1-9][0-9]{12}/.test(Date.now().toString()) || (rY = () => (new Date).getTime());
+    const mY = {
+      ownerDocument: function(ss) {
+        return NY("Node", ss, "ownerDocument")
       },
-      childNodes: function(FF) {
-        return jA("Node", FF, "childNodes")
+      childNodes: function(ss) {
+        return NY("Node", ss, "childNodes")
       },
-      parentNode: function(FF) {
-        return jA("Node", FF, "parentNode")
+      parentNode: function(ss) {
+        return NY("Node", ss, "parentNode")
       },
-      parentElement: function(FF) {
-        return jA("Node", FF, "parentElement")
+      parentElement: function(ss) {
+        return NY("Node", ss, "parentElement")
       },
-      textContent: function(FF) {
-        return jA("Node", FF, "textContent")
+      textContent: function(ss) {
+        return NY("Node", ss, "textContent")
       },
-      firstChild: function(FF) {
-        return jA("Node", FF, "firstChild")
+      firstChild: function(ss) {
+        return NY("Node", ss, "firstChild")
       },
-      lastChild: function(FF) {
-        return jA("Node", FF, "lastChild")
+      lastChild: function(ss) {
+        return NY("Node", ss, "lastChild")
       },
-      nextSibling: function(FF) {
-        return jA("Node", FF, "nextSibling")
+      nextSibling: function(ss) {
+        return NY("Node", ss, "nextSibling")
       },
-      previousSibling: function(FF) {
-        return jA("Node", FF, "previousSibling")
+      previousSibling: function(ss) {
+        return NY("Node", ss, "previousSibling")
       },
-      contains: function(FF, cF) {
-        return wA("Node", FF, "contains")(cF)
+      contains: function(ss, Ms) {
+        return VY("Node", ss, "contains")(Ms)
       },
-      getRootNode: function(FF) {
-        return wA("Node", FF, "getRootNode")()
+      getRootNode: function(ss) {
+        return VY("Node", ss, "getRootNode")()
       },
-      host: function(FF) {
-        return FF && "host" in FF ? jA("ShadowRoot", FF, "host") : null
+      host: function(ss) {
+        return ss && "host" in ss ? NY("ShadowRoot", ss, "host") : null
       },
-      styleSheets: function(FF) {
-        return FF.styleSheets
+      styleSheets: function(ss) {
+        return ss.styleSheets
       },
-      shadowRoot: function(FF) {
-        return FF && "shadowRoot" in FF ? jA("Element", FF, "shadowRoot") : null
+      shadowRoot: function(ss) {
+        return ss && "shadowRoot" in ss ? NY("Element", ss, "shadowRoot") : null
       },
-      querySelector: function(FF, cF) {
-        return jA("Element", FF, "querySelector")(cF)
+      querySelector: function(ss, Ms) {
+        return NY("Element", ss, "querySelector")(Ms)
       },
-      querySelectorAll: function(FF, cF) {
-        return jA("Element", FF, "querySelectorAll")(cF)
+      querySelectorAll: function(ss, Ms) {
+        return NY("Element", ss, "querySelectorAll")(Ms)
       },
-      nowTimestamp: gA,
-      mutationObserverCtor: EA,
-      patch: WA
+      nowTimestamp: rY,
+      mutationObserverCtor: wY,
+      patch: jY
     };
 
-    function Fu(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
-      const KF = {
+    function sb(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
+      const Ps = {
         capture: !0,
         passive: !0
       };
-      return IF.addEventListener(FF, cF, KF), () => IF.removeEventListener(FF, cF, KF)
+      return qs.addEventListener(ss, Ms, Ps), () => qs.removeEventListener(ss, Ms, Ps)
     }
-    const cu = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.";
-    let Iu = {
+    const Mb = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.";
+    let qb = {
       map: {},
-      getId: () => (console.error(cu), -1),
-      NAF: () => (console.error(cu), null),
+      getId: () => (console.error(Mb), -1),
+      Gbs: () => (console.error(Mb), null),
       removeNodeFromMap() {
-        console.error(cu)
+        console.error(Mb)
       },
-      has: () => (console.error(cu), !1),
+      has: () => (console.error(Mb), !1),
       reset() {
-        console.error(cu)
+        console.error(Mb)
       }
     };
 
-    function Ku(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        KF = null,
-        sF = 0;
+    function Pb(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        Ps = null,
+        as = 0;
       return function() {
-        for (var AF = arguments.length, uF = new Array(AF), iF = 0; iF < AF; iF++) uF[iF] = arguments[iF];
-        const bF = Date.now();
-        sF || !1 !== IF.leading || (sF = bF);
-        const oF = cF - (bF - sF),
-          rF = this;
-        oF <= 0 || oF > cF ? (KF && (clearTimeout(KF), KF = null), sF = bF, FF.apply(rF, uF)) : KF || !1 === IF.trailing || (KF = setTimeout((() => {
-          sF = !1 === IF.leading ? 0 : Date.now(), KF = null, FF.apply(rF, uF)
-        }), oF))
+        for (var Ys = arguments.length, bs = new Array(Ys), gs = 0; gs < Ys; gs++) bs[gs] = arguments[gs];
+        const vs = Date.now();
+        as || !1 !== qs.leading || (as = vs);
+        const Fs = Ms - (vs - as),
+          zs = this;
+        Fs <= 0 || Fs > Ms ? (Ps && (clearTimeout(Ps), Ps = null), as = vs, ss.apply(zs, bs)) : Ps || !1 === qs.trailing || (Ps = setTimeout((() => {
+          as = !1 === qs.leading ? 0 : Date.now(), Ps = null, ss.apply(zs, bs)
+        }), Fs))
       }
     }
 
-    function su(FF, cF, IF, KF) {
-      let sF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
-      const AF = sF.Object.getOwnPropertyDescriptor(FF, cF);
-      return sF.Object.defineProperty(FF, cF, KF ? IF : {
-        set(FF) {
+    function ab(ss, Ms, qs, Ps) {
+      let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
+      const Ys = as.Object.getOwnPropertyDescriptor(ss, Ms);
+      return as.Object.defineProperty(ss, Ms, Ps ? qs : {
+        set(ss) {
           setTimeout((() => {
-            IF.set.call(this, FF)
-          }), 0), AF && AF.set && AF.set.call(this, FF)
+            qs.set.call(this, ss)
+          }), 0), Ys && Ys.set && Ys.set.call(this, ss)
         }
-      }), () => su(FF, cF, AF || {}, !0)
+      }), () => ab(ss, Ms, Ys || {}, !0)
     }
 
-    function Au(FF) {
-      var cF, IF, KF, sF;
-      const AF = FF.document;
+    function Yb(ss) {
+      var Ms, qs, Ps, as;
+      const Ys = ss.document;
       return {
-        left: AF.scrollingElement ? AF.scrollingElement.scrollLeft : void 0 !== FF.pageXOffset ? FF.pageXOffset : AF.documentElement.scrollLeft || (null == AF ? void 0 : AF.body) && (null == (cF = vA.parentElement(AF.body)) ? void 0 : cF.scrollLeft) || (null == (IF = null == AF ? void 0 : AF.body) ? void 0 : IF.scrollLeft) || 0,
-        top: AF.scrollingElement ? AF.scrollingElement.scrollTop : void 0 !== FF.pageYOffset ? FF.pageYOffset : (null == AF ? void 0 : AF.documentElement.scrollTop) || (null == AF ? void 0 : AF.body) && (null == (KF = vA.parentElement(AF.body)) ? void 0 : KF.scrollTop) || (null == (sF = null == AF ? void 0 : AF.body) ? void 0 : sF.scrollTop) || 0
+        left: Ys.scrollingElement ? Ys.scrollingElement.scrollLeft : void 0 !== ss.pageXOffset ? ss.pageXOffset : Ys.documentElement.scrollLeft || (null == Ys ? void 0 : Ys.body) && (null == (Ms = mY.parentElement(Ys.body)) ? void 0 : Ms.scrollLeft) || (null == (qs = null == Ys ? void 0 : Ys.body) ? void 0 : qs.scrollLeft) || 0,
+        top: Ys.scrollingElement ? Ys.scrollingElement.scrollTop : void 0 !== ss.pageYOffset ? ss.pageYOffset : (null == Ys ? void 0 : Ys.documentElement.scrollTop) || (null == Ys ? void 0 : Ys.body) && (null == (Ps = mY.parentElement(Ys.body)) ? void 0 : Ps.scrollTop) || (null == (as = null == Ys ? void 0 : Ys.body) ? void 0 : as.scrollTop) || 0
       }
     }
 
-    function uu() {
+    function bb() {
       return window.innerHeight || document.documentElement && document.documentElement.clientHeight || document.body && document.body.clientHeight
     }
 
-    function iu() {
+    function gb() {
       return window.innerWidth || document.documentElement && document.documentElement.clientWidth || document.body && document.body.clientWidth
     }
 
-    function bu(FF) {
-      if (!FF) return null;
-      return FF.nodeType === FF.ELEMENT_NODE ? FF : vA.parentElement(FF)
+    function vb(ss) {
+      if (!ss) return null;
+      return ss.nodeType === ss.ELEMENT_NODE ? ss : mY.parentElement(ss)
     }
 
-    function ou(FF, cF, IF, KF) {
-      if (!FF) return !1;
-      const sF = bu(FF);
-      if (!sF) return !1;
+    function Fb(ss, Ms, qs, Ps) {
+      if (!ss) return !1;
+      const as = vb(ss);
+      if (!as) return !1;
       try {
-        if ("string" === typeof cF) {
-          if (sF.classList.contains(cF)) return !0;
-          if (KF && null !== sF.closest("." + cF)) return !0
-        } else if (Kc(sF, cF, KF)) return !0
-      } catch (AF) {}
-      if (IF) {
-        if (sF.matches(IF)) return !0;
-        if (KF && null !== sF.closest(IF)) return !0
+        if ("string" === typeof Ms) {
+          if (as.classList.contains(Ms)) return !0;
+          if (Ps && null !== as.closest("." + Ms)) return !0
+        } else if (YM(as, Ms, Ps)) return !0
+      } catch (Ys) {}
+      if (qs) {
+        if (as.matches(qs)) return !0;
+        if (Ps && null !== as.closest(qs)) return !0
       }
       return !1
     }
 
-    function ru(FF, cF) {
-      return -1 !== cF.getId(FF)
+    function zb(ss, Ms) {
+      return -1 !== Ms.getId(ss)
     }
 
-    function Gu(FF, cF, IF) {
-      return !("TITLE" !== FF.tagName || !IF.headTitleMutations) || -2 === cF.getId(FF)
+    function Xb(ss, Ms, qs) {
+      return !("TITLE" !== ss.tagName || !qs.headTitleMutations) || -2 === Ms.getId(ss)
     }
 
-    function ku(FF, cF) {
-      if (RF(FF)) return !1;
-      const IF = cF.getId(FF);
-      if (!cF.has(IF)) return !0;
-      const KF = vA.parentNode(FF);
-      return (!KF || KF.nodeType !== FF.DOCUMENT_NODE) && (!KF || ku(KF, cF))
+    function db(ss, Ms) {
+      if (Us(ss)) return !1;
+      const qs = Ms.getId(ss);
+      if (!Ms.has(qs)) return !0;
+      const Ps = mY.parentNode(ss);
+      return (!Ps || Ps.nodeType !== ss.DOCUMENT_NODE) && (!Ps || db(Ps, Ms))
     }
 
-    function Qu(FF) {
-      return Boolean(FF.changedTouches)
+    function ob(ss) {
+      return Boolean(ss.changedTouches)
     }
 
-    function Yu() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      "NodeList" in FF && !FF.NodeList.prototype.forEach && (FF.NodeList.prototype.forEach = Array.prototype.forEach), "DOMTokenList" in FF && !FF.DOMTokenList.prototype.forEach && (FF.DOMTokenList.prototype.forEach = Array.prototype.forEach)
+    function Bb() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      "NodeList" in ss && !ss.NodeList.prototype.forEach && (ss.NodeList.prototype.forEach = Array.prototype.forEach), "DOMTokenList" in ss && !ss.DOMTokenList.prototype.forEach && (ss.DOMTokenList.prototype.forEach = Array.prototype.forEach)
     }
 
-    function zu(FF) {
-      const cF = {},
-        IF = (FF, IF) => {
-          const KF = {
-            value: FF,
-            parent: IF,
+    function Ob(ss) {
+      const Ms = {},
+        qs = (ss, qs) => {
+          const Ps = {
+            value: ss,
+            parent: qs,
             children: []
           };
-          return cF[FF.node.id] = KF, KF
+          return Ms[ss.node.id] = Ps, Ps
         },
-        KF = [];
-      for (const sF of FF) {
+        Ps = [];
+      for (const as of ss) {
         const {
-          nextId: FF,
-          parentId: AF
-        } = sF;
-        if (FF && FF in cF) {
-          const AF = cF[FF];
-          if (AF.parent) {
-            const FF = AF.parent.children.indexOf(AF);
-            AF.parent.children.splice(FF, 0, IF(sF, AF.parent))
+          nextId: ss,
+          parentId: Ys
+        } = as;
+        if (ss && ss in Ms) {
+          const Ys = Ms[ss];
+          if (Ys.parent) {
+            const ss = Ys.parent.children.indexOf(Ys);
+            Ys.parent.children.splice(ss, 0, qs(as, Ys.parent))
           } else {
-            const FF = KF.indexOf(AF);
-            KF.splice(FF, 0, IF(sF, null))
+            const ss = Ps.indexOf(Ys);
+            Ps.splice(ss, 0, qs(as, null))
           }
-        } else if (AF in cF) {
-          const FF = cF[AF];
-          FF.children.push(IF(sF, FF))
-        } else KF.push(IF(sF, null))
+        } else if (Ys in Ms) {
+          const ss = Ms[Ys];
+          ss.children.push(qs(as, ss))
+        } else Ps.push(qs(as, null))
       }
-      return KF
+      return Ps
     }
 
-    function Bu(FF, cF) {
-      cF(FF.value);
-      for (let IF = FF.children.length - 1; IF >= 0; IF--) Bu(FF.children[IF], cF)
+    function Jb(ss, Ms) {
+      Ms(ss.value);
+      for (let qs = ss.children.length - 1; qs >= 0; qs--) Jb(ss.children[qs], Ms)
     }
 
-    function Ju(FF, cF) {
-      return Boolean("IFRAME" === FF.nodeName && cF.getMeta(FF))
+    function ib(ss, Ms) {
+      return Boolean("IFRAME" === ss.nodeName && Ms.getMeta(ss))
     }
 
-    function Su(FF, cF) {
-      return Boolean("LINK" === FF.nodeName && FF.nodeType === FF.ELEMENT_NODE && FF.getAttribute && "stylesheet" === FF.getAttribute("rel") && cF.getMeta(FF))
+    function Db(ss, Ms) {
+      return Boolean("LINK" === ss.nodeName && ss.nodeType === ss.ELEMENT_NODE && ss.getAttribute && "stylesheet" === ss.getAttribute("rel") && Ms.getMeta(ss))
     }
 
-    function Vu(FF, cF) {
-      var IF, KF;
-      const sF = null == (KF = null == (IF = FF.ownerDocument) ? void 0 : IF.defaultView) ? void 0 : KF.frameElement;
-      if (!sF || sF === cF) return {
+    function tb(ss, Ms) {
+      var qs, Ps;
+      const as = null == (Ps = null == (qs = ss.ownerDocument) ? void 0 : qs.defaultView) ? void 0 : Ps.frameElement;
+      if (!as || as === Ms) return {
         x: 0,
         y: 0,
         relativeScale: 1,
         absoluteScale: 1
       };
-      const AF = sF.getBoundingClientRect(),
-        uF = Vu(sF, cF),
-        iF = AF.height / sF.clientHeight;
+      const Ys = as.getBoundingClientRect(),
+        bs = tb(as, Ms),
+        gs = Ys.height / as.clientHeight;
       return {
-        x: AF.x * uF.relativeScale + uF.x,
-        y: AF.y * uF.relativeScale + uF.y,
-        relativeScale: iF,
-        absoluteScale: uF.absoluteScale * iF
+        x: Ys.x * bs.relativeScale + bs.x,
+        y: Ys.y * bs.relativeScale + bs.y,
+        relativeScale: gs,
+        absoluteScale: bs.absoluteScale * gs
       }
     }
 
-    function tu(FF) {
-      return !!FF && (FF instanceof IA && "shadowRoot" in FF ? Boolean(FF.shadowRoot) : Boolean(vA.shadowRoot(FF)))
+    function Gb(ss) {
+      return !!ss && (ss instanceof qY && "shadowRoot" in ss ? Boolean(ss.shadowRoot) : Boolean(mY.shadowRoot(ss)))
     }
 
-    function Ru(FF, cF) {
-      const IF = null == FF ? void 0 : FF[cF[0]];
-      return IF ? 1 === cF.length ? IF : Ru(IF.cssRules, cF.slice(1)) : null
+    function Zb(ss, Ms) {
+      const qs = null == ss ? void 0 : ss[Ms[0]];
+      return qs ? 1 === Ms.length ? qs : Zb(qs.cssRules, Ms.slice(1)) : null
     }
 
-    function pu(FF) {
-      const cF = [...FF],
-        IF = cF.pop();
+    function Ub(ss) {
+      const Ms = [...ss],
+        qs = Ms.pop();
       return {
-        positions: cF,
-        index: IF
+        positions: Ms,
+        index: qs
       }
     }
 
-    function fu(FF) {
-      const cF = new Set,
-        IF = [];
-      for (let KF = FF.length; KF--;) {
-        const sF = FF[KF];
-        cF.has(sF.id) || (IF.push(sF), cF.add(sF.id))
+    function Qb(ss) {
+      const Ms = new Set,
+        qs = [];
+      for (let Ps = ss.length; Ps--;) {
+        const as = ss[Ps];
+        Ms.has(as.id) || (qs.push(as), Ms.add(as.id))
       }
-      return IF
+      return qs
     }
-    "undefined" !== typeof window && window.Proxy && window.Reflect && (Iu = new Proxy(Iu, {
-      get: (FF, cF, IF) => ("map" === cF && console.error(cu), Reflect.get(FF, cF, IF))
+    "undefined" !== typeof window && window.Proxy && window.Reflect && (qb = new Proxy(qb, {
+      get: (ss, Ms, qs) => ("map" === Ms && console.error(Mb), Reflect.get(ss, Ms, qs))
     }));
-    class Mu {
+    class Wb {
       constructor() {
-        AF(this, "id", 1), AF(this, "styleIDMap", new WeakMap), AF(this, "idStyleMap", new Map)
+        Ys(this, "id", 1), Ys(this, "styleIDMap", new WeakMap), Ys(this, "idStyleMap", new Map)
       }
-      getId(FF) {
-        return this.styleIDMap.get(FF) ?? -1
+      getId(ss) {
+        return this.styleIDMap.get(ss) ?? -1
       }
-      has(FF) {
-        return this.styleIDMap.has(FF)
+      has(ss) {
+        return this.styleIDMap.has(ss)
       }
-      add(FF, cF) {
-        if (this.has(FF)) return this.getId(FF);
-        let IF;
-        return IF = void 0 === cF ? this.id++ : cF, this.styleIDMap.set(FF, IF), this.idStyleMap.set(IF, FF), IF
+      add(ss, Ms) {
+        if (this.has(ss)) return this.getId(ss);
+        let qs;
+        return qs = void 0 === Ms ? this.id++ : Ms, this.styleIDMap.set(ss, qs), this.idStyleMap.set(qs, ss), qs
       }
-      getStyle(FF) {
-        return this.idStyleMap.get(FF) || null
+      getStyle(ss) {
+        return this.idStyleMap.get(ss) || null
       }
       reset() {
         this.styleIDMap = new WeakMap, this.idStyleMap = new Map, this.id = 1
@@ -7166,96 +7166,96 @@ export const modules = {
       }
     }
 
-    function eu(FF) {
-      var cF;
-      let IF = null;
-      return "getRootNode" in FF && (null == (cF = vA.getRootNode(FF)) ? void 0 : cF.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && vA.host(vA.getRootNode(FF)) && (IF = vA.host(vA.getRootNode(FF))), IF
+    function Eb(ss) {
+      var Ms;
+      let qs = null;
+      return "getRootNode" in ss && (null == (Ms = mY.getRootNode(ss)) ? void 0 : Ms.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && mY.host(mY.getRootNode(ss)) && (qs = mY.host(mY.getRootNode(ss))), qs
     }
 
-    function Du(FF) {
-      let cF, IF = FF;
-      for (; cF = eu(IF);) IF = cF;
-      return IF
+    function cb(ss) {
+      let Ms, qs = ss;
+      for (; Ms = Eb(qs);) qs = Ms;
+      return qs
     }
 
-    function Lu(FF) {
-      const cF = vA.ownerDocument(FF);
-      if (!cF) return !1;
-      const IF = Du(FF);
-      return vA.contains(cF, IF)
+    function Sb(ss) {
+      const Ms = mY.ownerDocument(ss);
+      if (!Ms) return !1;
+      const qs = cb(ss);
+      return mY.contains(Ms, qs)
     }
 
-    function Cu(FF) {
-      const cF = vA.ownerDocument(FF);
-      return !!cF && (vA.contains(cF, FF) || Lu(FF))
+    function pb(ss) {
+      const Ms = mY.ownerDocument(ss);
+      return !!Ms && (mY.contains(Ms, ss) || Sb(ss))
     }
     Symbol.toStringTag;
-    var xu = (FF => (FF[FF.DomContentLoaded = 0] = "DomContentLoaded", FF[FF.Load = 1] = "Load", FF[FF.FullSnapshot = 2] = "FullSnapshot", FF[FF.IncrementalSnapshot = 3] = "IncrementalSnapshot", FF[FF.Meta = 4] = "Meta", FF[FF.Custom = 5] = "Custom", FF[FF.Plugin = 6] = "Plugin", FF[FF.Asset = 7] = "Asset", FF))(xu || {}),
-      au = (FF => (FF[FF.Mutation = 0] = "Mutation", FF[FF.MouseMove = 1] = "MouseMove", FF[FF.MouseInteraction = 2] = "MouseInteraction", FF[FF.Scroll = 3] = "Scroll", FF[FF.ViewportResize = 4] = "ViewportResize", FF[FF.Input = 5] = "Input", FF[FF.TouchMove = 6] = "TouchMove", FF[FF.MediaInteraction = 7] = "MediaInteraction", FF[FF.StyleSheetRule = 8] = "StyleSheetRule", FF[FF.CanvasMutation = 9] = "CanvasMutation", FF[FF.Font = 10] = "Font", FF[FF.Log = 11] = "Log", FF[FF.Drag = 12] = "Drag", FF[FF.StyleDeclaration = 13] = "StyleDeclaration", FF[FF.Selection = 14] = "Selection", FF[FF.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", FF[FF.CustomElement = 16] = "CustomElement", FF))(au || {}),
-      qu = (FF => (FF[FF.MouseUp = 0] = "MouseUp", FF[FF.MouseDown = 1] = "MouseDown", FF[FF.Click = 2] = "Click", FF[FF.ContextMenu = 3] = "ContextMenu", FF[FF.DblClick = 4] = "DblClick", FF[FF.Focus = 5] = "Focus", FF[FF.Blur = 6] = "Blur", FF[FF.TouchStart = 7] = "TouchStart", FF[FF.TouchMove_Departed = 8] = "TouchMove_Departed", FF[FF.TouchEnd = 9] = "TouchEnd", FF[FF.TouchCancel = 10] = "TouchCancel", FF))(qu || {}),
-      Pu = (FF => (FF[FF.Mouse = 0] = "Mouse", FF[FF.Pen = 1] = "Pen", FF[FF.Touch = 2] = "Touch", FF))(Pu || {}),
-      Tu = (FF => (FF[FF["2D"] = 0] = "2D", FF[FF.WebGL = 1] = "WebGL", FF[FF.WebGL2 = 2] = "WebGL2", FF))(Tu || {}),
-      du = (FF => (FF[FF.Play = 0] = "Play", FF[FF.Pause = 1] = "Pause", FF[FF.Seeked = 2] = "Seeked", FF[FF.VolumeChange = 3] = "VolumeChange", FF[FF.RateChange = 4] = "RateChange", FF))(du || {}),
-      Xu = (FF => (FF.Start = "start", FF.Pause = "pause", FF.Resume = "resume", FF.Resize = "resize", FF.Finish = "finish", FF.FullsnapshotRebuilded = "fullsnapshot-rebuilded", FF.LoadStylesheetStart = "load-stylesheet-start", FF.LoadStylesheetEnd = "load-stylesheet-end", FF.SkipStart = "skip-start", FF.SkipEnd = "skip-end", FF.MouseInteraction = "mouse-interaction", FF.EventCast = "event-cast", FF.CustomEvent = "custom-event", FF.Flush = "flush", FF.StateChange = "state-change", FF.PlayBack = "play-back", FF.Destroy = "destroy", FF))(Xu || {}),
-      yu = (FF => (FF[FF.Document = 0] = "Document", FF[FF.DocumentType = 1] = "DocumentType", FF[FF.Element = 2] = "Element", FF[FF.Text = 3] = "Text", FF[FF.CDATA = 4] = "CDATA", FF[FF.Comment = 5] = "Comment", FF))(yu || {});
-    const lu = (FF, cF) => `${FF}@${cF}`;
-    class Hu {
+    var Hb = (ss => (ss[ss.DomContentLoaded = 0] = "DomContentLoaded", ss[ss.Load = 1] = "Load", ss[ss.FullSnapshot = 2] = "FullSnapshot", ss[ss.IncrementalSnapshot = 3] = "IncrementalSnapshot", ss[ss.Meta = 4] = "Meta", ss[ss.Custom = 5] = "Custom", ss[ss.Plugin = 6] = "Plugin", ss[ss.Asset = 7] = "Asset", ss))(Hb || {}),
+      Kb = (ss => (ss[ss.Mutation = 0] = "Mutation", ss[ss.MouseMove = 1] = "MouseMove", ss[ss.MouseInteraction = 2] = "MouseInteraction", ss[ss.Scroll = 3] = "Scroll", ss[ss.ViewportResize = 4] = "ViewportResize", ss[ss.Input = 5] = "Input", ss[ss.TouchMove = 6] = "TouchMove", ss[ss.MediaInteraction = 7] = "MediaInteraction", ss[ss.StyleSheetRule = 8] = "StyleSheetRule", ss[ss.CanvasMutation = 9] = "CanvasMutation", ss[ss.Font = 10] = "Font", ss[ss.Log = 11] = "Log", ss[ss.Drag = 12] = "Drag", ss[ss.StyleDeclaration = 13] = "StyleDeclaration", ss[ss.Selection = 14] = "Selection", ss[ss.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", ss[ss.CustomElement = 16] = "CustomElement", ss))(Kb || {}),
+      nb = (ss => (ss[ss.MouseUp = 0] = "MouseUp", ss[ss.MouseDown = 1] = "MouseDown", ss[ss.Click = 2] = "Click", ss[ss.ContextMenu = 3] = "ContextMenu", ss[ss.DblClick = 4] = "DblClick", ss[ss.Focus = 5] = "Focus", ss[ss.Blur = 6] = "Blur", ss[ss.TouchStart = 7] = "TouchStart", ss[ss.TouchMove_Departed = 8] = "TouchMove_Departed", ss[ss.TouchEnd = 9] = "TouchEnd", ss[ss.TouchCancel = 10] = "TouchCancel", ss))(nb || {}),
+      Ib = (ss => (ss[ss.Mouse = 0] = "Mouse", ss[ss.Pen = 1] = "Pen", ss[ss.Touch = 2] = "Touch", ss))(Ib || {}),
+      kb = (ss => (ss[ss["2D"] = 0] = "2D", ss[ss.WebGL = 1] = "WebGL", ss[ss.WebGL2 = 2] = "WebGL2", ss))(kb || {}),
+      xb = (ss => (ss[ss.Play = 0] = "Play", ss[ss.Pause = 1] = "Pause", ss[ss.Seeked = 2] = "Seeked", ss[ss.VolumeChange = 3] = "VolumeChange", ss[ss.RateChange = 4] = "RateChange", ss))(xb || {}),
+      Lb = (ss => (ss.Start = "start", ss.Pause = "pause", ss.Resume = "resume", ss.Resize = "resize", ss.Finish = "finish", ss.FullsnapshotRebuilded = "fullsnapshot-rebuilded", ss.LoadStylesheetStart = "load-stylesheet-start", ss.LoadStylesheetEnd = "load-stylesheet-end", ss.SkipStart = "skip-start", ss.SkipEnd = "skip-end", ss.MouseInteraction = "mouse-interaction", ss.EventCast = "event-cast", ss.CustomEvent = "custom-event", ss.Flush = "flush", ss.StateChange = "state-change", ss.PlayBack = "play-back", ss.Destroy = "destroy", ss))(Lb || {}),
+      Tb = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(Tb || {});
+    const lb = (ss, Ms) => `${ss}@${Ms}`;
+    class Ab {
       constructor() {
-        AF(this, "frozen", !1), AF(this, "locked", !1), AF(this, "texts", []), AF(this, "attributes", []), AF(this, "attributeMap", new WeakMap), AF(this, "removes", []), AF(this, "mapRemoves", []), AF(this, "movedMap", {}), AF(this, "addedSet", new Set), AF(this, "movedSet", new Set), AF(this, "droppedSet", new Set), AF(this, "removesSubTreeCache", new Set), AF(this, "mutationCb"), AF(this, "blockClass"), AF(this, "blockSelector"), AF(this, "maskTextClass"), AF(this, "maskTextSelector"), AF(this, "inlineStylesheet"), AF(this, "maskInputOptions"), AF(this, "maskTextFn"), AF(this, "maskInputFn"), AF(this, "keepIframeSrcFn"), AF(this, "recordCanvas"), AF(this, "inlineImages"), AF(this, "slimDOMOptions"), AF(this, "dataURLOptions"), AF(this, "doc"), AF(this, "mirror"), AF(this, "iframeManager"), AF(this, "stylesheetManager"), AF(this, "shadowDomManager"), AF(this, "canvasManager"), AF(this, "processedNodeManager"), AF(this, "unattachedDoc"), AF(this, "processMutations", (FF => {
-          FF.forEach(this.processMutation), this.emit()
-        })), AF(this, "emit", (() => {
+        Ys(this, "frozen", !1), Ys(this, "locked", !1), Ys(this, "texts", []), Ys(this, "attributes", []), Ys(this, "attributeMap", new WeakMap), Ys(this, "removes", []), Ys(this, "mapRemoves", []), Ys(this, "movedMap", {}), Ys(this, "addedSet", new Set), Ys(this, "movedSet", new Set), Ys(this, "droppedSet", new Set), Ys(this, "removesSubTreeCache", new Set), Ys(this, "mutationCb"), Ys(this, "blockClass"), Ys(this, "blockSelector"), Ys(this, "maskTextClass"), Ys(this, "maskTextSelector"), Ys(this, "inlineStylesheet"), Ys(this, "maskInputOptions"), Ys(this, "maskTextFn"), Ys(this, "maskInputFn"), Ys(this, "keepIframeSrcFn"), Ys(this, "recordCanvas"), Ys(this, "inlineImages"), Ys(this, "slimDOMOptions"), Ys(this, "dataURLOptions"), Ys(this, "doc"), Ys(this, "mirror"), Ys(this, "iframeManager"), Ys(this, "stylesheetManager"), Ys(this, "shadowDomManager"), Ys(this, "canvasManager"), Ys(this, "processedNodeManager"), Ys(this, "unattachedDoc"), Ys(this, "processMutations", (ss => {
+          ss.forEach(this.processMutation), this.emit()
+        })), Ys(this, "emit", (() => {
           if (this.frozen || this.locked) return;
-          const FF = [],
-            cF = new Set;
+          const ss = [],
+            Ms = new Set;
           for (; this.mapRemoves.length;) this.mirror.removeNodeFromMap(this.mapRemoves.shift());
-          for (const GF of this.movedSet) {
-            const FF = vA.parentNode(GF);
-            this.removesSubTreeCache.has(FF) && !this.movedSet.has(FF) || this.addedSet.add(GF)
+          for (const Xs of this.movedSet) {
+            const ss = mY.parentNode(Xs);
+            this.removesSubTreeCache.has(ss) && !this.movedSet.has(ss) || this.addedSet.add(Xs)
           }
-          let IF = null,
-            KF = null,
-            sF = -1,
-            AF = null,
-            uF = !1;
-          const iF = new Set,
-            bF = this.addedSet.values();
-          let oF = bF.next();
+          let qs = null,
+            Ps = null,
+            as = -1,
+            Ys = null,
+            bs = !1;
+          const gs = new Set,
+            vs = this.addedSet.values();
+          let Fs = vs.next();
           for (; this.addedSet.size;) {
-            if (null !== IF && this.addedSet.has(vA.previousSibling(IF))) AF = IF, IF = vA.previousSibling(IF);
+            if (null !== qs && this.addedSet.has(mY.previousSibling(qs))) Ys = qs, qs = mY.previousSibling(qs);
             else {
-              for (this.addedSet.has(oF.value) || (oF = bF.next()), IF = oF.value; KF = vA.parentNode(IF), this.addedSet.has(KF);) IF = KF;
-              if (iF.has(KF)) KF = null;
-              else if (KF) {
-                if (Cu(KF) ? (uF = Uu(this.droppedSet, KF) || this.removesSubTreeCache.has(KF), uF && Uu(this.movedSet, IF) && (uF = !1)) : uF = !0, this.addedSet.has(vA.lastChild(KF))) IF = vA.lastChild(KF), AF = null;
+              for (this.addedSet.has(Fs.value) || (Fs = vs.next()), qs = Fs.value; Ps = mY.parentNode(qs), this.addedSet.has(Ps);) qs = Ps;
+              if (gs.has(Ps)) Ps = null;
+              else if (Ps) {
+                if (pb(Ps) ? (bs = Rb(this.droppedSet, Ps) || this.removesSubTreeCache.has(Ps), bs && Rb(this.movedSet, qs) && (bs = !1)) : bs = !0, this.addedSet.has(mY.lastChild(Ps))) qs = mY.lastChild(Ps), Ys = null;
                 else
-                  for (; AF = vA.nextSibling(IF), this.addedSet.has(AF);) IF = AF;
-                if (sF = RF(KF) ? this.mirror.getId(eu(IF)) : this.mirror.getId(KF), -1 === sF && KF.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
-                  const FF = vA.host(KF);
-                  sF = this.mirror.getId(FF)
+                  for (; Ys = mY.nextSibling(qs), this.addedSet.has(Ys);) qs = Ys;
+                if (as = Us(Ps) ? this.mirror.getId(Eb(qs)) : this.mirror.getId(Ps), -1 === as && Ps.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
+                  const ss = mY.host(Ps);
+                  as = this.mirror.getId(ss)
                 }
               }
             }
-            if (this.addedSet.delete(IF), !KF || -1 === sF) {
-              iF.add(IF);
+            if (this.addedSet.delete(qs), !Ps || -1 === as) {
+              gs.add(qs);
               continue
             }
-            if (uF) {
-              this.droppedSet.add(IF);
+            if (bs) {
+              this.droppedSet.add(qs);
               continue
             }
-            let rF = !1;
-            if (IF.nodeType === Node.TEXT_NODE) {
-              const FF = KF.tagName;
-              if ("TEXTAREA" === FF) continue;
-              "STYLE" === FF && cF.has(sF) && (rF = !0)
+            let zs = !1;
+            if (qs.nodeType === Node.TEXT_NODE) {
+              const ss = Ps.tagName;
+              if ("TEXTAREA" === ss) continue;
+              "STYLE" === ss && Ms.has(as) && (zs = !0)
             }
-            let GF = AF ? this.mirror.getId(AF) : null;
-            for (; - 2 === GF;) AF = AF && vA.nextSibling(AF), GF = AF && this.mirror.getId(AF);
-            if (-1 === GF) {
-              console.warn("Couldn't record new node. Couldn't find mirror id for nextSibling:", AF), IF = null;
+            let Xs = Ys ? this.mirror.getId(Ys) : null;
+            for (; - 2 === Xs;) Ys = Ys && mY.nextSibling(Ys), Xs = Ys && this.mirror.getId(Ys);
+            if (-1 === Xs) {
+              console.warn("Couldn't record new node. Couldn't find mirror id for nextSibling:", Ys), qs = null;
               continue
             }
-            const kF = bc(IF, {
+            const ds = zM(qs, {
               doc: this.doc,
               mirror: this.mirror,
               blockClass: this.blockClass,
@@ -7272,158 +7272,158 @@ export const modules = {
               dataURLOptions: this.dataURLOptions,
               recordCanvas: this.recordCanvas,
               inlineImages: this.inlineImages,
-              onSerialize: FF => {
-                Ju(FF, this.mirror) && this.iframeManager.addIframe(FF), Su(FF, this.mirror) && this.stylesheetManager.trackLinkElement(FF), tu(IF) && this.shadowDomManager.addShadowRoot(vA.shadowRoot(IF), this.doc)
+              onSerialize: ss => {
+                ib(ss, this.mirror) && this.iframeManager.addIframe(ss), Db(ss, this.mirror) && this.stylesheetManager.trackLinkElement(ss), Gb(qs) && this.shadowDomManager.addShadowRoot(mY.shadowRoot(qs), this.doc)
               },
-              onIframeLoad: (FF, cF) => {
-                this.iframeManager.attachIframe(FF, cF), this.shadowDomManager.observeAttachShadow(FF)
+              onIframeLoad: (ss, Ms) => {
+                this.iframeManager.attachIframe(ss, Ms), this.shadowDomManager.observeAttachShadow(ss)
               },
-              onStylesheetLoad: (FF, cF) => {
-                this.stylesheetManager.attachLinkElement(FF, cF)
+              onStylesheetLoad: (ss, Ms) => {
+                this.stylesheetManager.attachLinkElement(ss, Ms)
               },
-              cssCaptured: rF
+              cssCaptured: zs
             });
-            kF && (FF.push({
-              parentId: sF,
-              nextId: GF,
-              node: kF
-            }), cF.add(kF.id))
+            ds && (ss.push({
+              parentId: as,
+              nextId: Xs,
+              node: ds
+            }), Ms.add(ds.id))
           }
-          const rF = {
-            texts: this.texts.map((FF => {
-              const cF = FF.node,
-                IF = vA.parentNode(cF);
-              return IF && "TEXTAREA" === IF.tagName && this.genTextAreaValueMutation(IF), {
-                id: this.mirror.getId(cF),
-                value: FF.value
+          const zs = {
+            texts: this.texts.map((ss => {
+              const Ms = ss.node,
+                qs = mY.parentNode(Ms);
+              return qs && "TEXTAREA" === qs.tagName && this.genTextAreaValueMutation(qs), {
+                id: this.mirror.getId(Ms),
+                value: ss.value
               }
-            })).filter((FF => !cF.has(FF.id))).filter((FF => this.mirror.has(FF.id))),
-            attributes: this.attributes.map((FF => {
+            })).filter((ss => !Ms.has(ss.id))).filter((ss => this.mirror.has(ss.id))),
+            attributes: this.attributes.map((ss => {
               const {
-                attributes: cF
-              } = FF;
-              if ("string" === typeof cF.style) {
-                const IF = JSON.stringify(FF.styleDiff),
-                  KF = JSON.stringify(FF._unchangedStyles);
-                IF.length < cF.style.length && (IF + KF).split("var(").length === cF.style.split("var(").length && (cF.style = FF.styleDiff)
+                attributes: Ms
+              } = ss;
+              if ("string" === typeof Ms.style) {
+                const qs = JSON.stringify(ss.styleDiff),
+                  Ps = JSON.stringify(ss._unchangedStyles);
+                qs.length < Ms.style.length && (qs + Ps).split("var(").length === Ms.style.split("var(").length && (Ms.style = ss.styleDiff)
               }
               return {
-                id: this.mirror.getId(FF.node),
-                attributes: cF
+                id: this.mirror.getId(ss.node),
+                attributes: Ms
               }
-            })).filter((FF => !cF.has(FF.id))).filter((FF => this.mirror.has(FF.id))),
+            })).filter((ss => !Ms.has(ss.id))).filter((ss => this.mirror.has(ss.id))),
             removes: this.removes,
-            adds: FF
+            adds: ss
           };
-          (rF.texts.length || rF.attributes.length || rF.removes.length || rF.adds.length) && (this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, this.mutationCb(rF))
-        })), AF(this, "genTextAreaValueMutation", (FF => {
-          let cF = this.attributeMap.get(FF);
-          cF || (cF = {
-            node: FF,
+          (zs.texts.length || zs.attributes.length || zs.removes.length || zs.adds.length) && (this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, this.mutationCb(zs))
+        })), Ys(this, "genTextAreaValueMutation", (ss => {
+          let Ms = this.attributeMap.get(ss);
+          Ms || (Ms = {
+            node: ss,
             attributes: {},
             styleDiff: {},
             _unchangedStyles: {}
-          }, this.attributes.push(cF), this.attributeMap.set(FF, cF));
-          const IF = Array.from(vA.childNodes(FF), (FF => vA.textContent(FF) || "")).join("");
-          cF.attributes.value = LF({
-            element: FF,
+          }, this.attributes.push(Ms), this.attributeMap.set(ss, Ms));
+          const qs = Array.from(mY.childNodes(ss), (ss => mY.textContent(ss) || "")).join("");
+          Ms.attributes.value = ps({
+            element: ss,
             maskInputOptions: this.maskInputOptions,
-            tagName: FF.tagName,
-            type: aF(FF),
-            value: IF,
+            tagName: ss.tagName,
+            type: ns(ss),
+            value: qs,
             maskInputFn: this.maskInputFn
           })
-        })), AF(this, "processMutation", (FF => {
-          if (!Gu(FF.target, this.mirror, this.slimDOMOptions)) switch (FF.type) {
+        })), Ys(this, "processMutation", (ss => {
+          if (!Xb(ss.target, this.mirror, this.slimDOMOptions)) switch (ss.type) {
             case "characterData": {
-              const cF = vA.textContent(FF.target);
-              ou(FF.target, this.blockClass, this.blockSelector, !1) || cF === FF.oldValue || this.texts.push({
-                value: sc(FF.target, this.maskTextClass, this.maskTextSelector, !0) && cF ? this.maskTextFn ? this.maskTextFn(cF, bu(FF.target)) : cF.replace(/[\S]/g, "*") : cF,
-                node: FF.target
+              const Ms = mY.textContent(ss.target);
+              Fb(ss.target, this.blockClass, this.blockSelector, !1) || Ms === ss.oldValue || this.texts.push({
+                value: bM(ss.target, this.maskTextClass, this.maskTextSelector, !0) && Ms ? this.maskTextFn ? this.maskTextFn(Ms, vb(ss.target)) : Ms.replace(/[\S]/g, "*") : Ms,
+                node: ss.target
               });
               break
             }
             case "attributes": {
-              const IF = FF.target,
-                KF = CF(IF.tagName);
-              let sF = FF.attributeName,
-                AF = FF.target.getAttribute(sF);
-              if ("value" === sF) {
-                const FF = aF(IF);
-                AF = LF({
-                  element: IF,
+              const qs = ss.target,
+                Ps = Hs(qs.tagName);
+              let as = ss.attributeName,
+                Ys = ss.target.getAttribute(as);
+              if ("value" === as) {
+                const ss = ns(qs);
+                Ys = ps({
+                  element: qs,
                   maskInputOptions: this.maskInputOptions,
-                  tagName: IF.tagName,
-                  type: FF,
-                  value: AF,
+                  tagName: qs.tagName,
+                  type: ss,
+                  value: Ys,
                   maskInputFn: this.maskInputFn
                 })
               }
-              if (ou(FF.target, this.blockClass, this.blockSelector, !1) || AF === FF.oldValue) return;
-              let uF = this.attributeMap.get(FF.target);
-              if ("iframe" === KF && "src" === sF && !this.keepIframeSrcFn(AF)) {
-                if (IF.contentDocument) return;
-                sF = "rr_src"
+              if (Fb(ss.target, this.blockClass, this.blockSelector, !1) || Ys === ss.oldValue) return;
+              let bs = this.attributeMap.get(ss.target);
+              if ("iframe" === Ps && "src" === as && !this.keepIframeSrcFn(Ys)) {
+                if (qs.contentDocument) return;
+                as = "rr_src"
               }
-              if (uF || (uF = {
-                  node: FF.target,
+              if (bs || (bs = {
+                  node: ss.target,
                   attributes: {},
                   styleDiff: {},
                   _unchangedStyles: {}
-                }, this.attributes.push(uF), this.attributeMap.set(FF.target, uF)), "type" === sF && "input" === KF && "password" === (FF.oldValue || "").toLowerCase() && IF.setAttribute("data-rr-is-password", "true"), !Ic(KF, sF))
-                if (uF.attributes[sF] = cc(this.doc, KF, CF(sF), AF), "style" === sF) {
+                }, this.attributes.push(bs), this.attributeMap.set(ss.target, bs)), "type" === as && "input" === Ps && "password" === (ss.oldValue || "").toLowerCase() && qs.setAttribute("data-rr-is-password", "true"), !aM(Ps, as))
+                if (bs.attributes[as] = PM(this.doc, Ps, Hs(as), Ys), "style" === as) {
                   if (!this.unattachedDoc) try {
                     this.unattachedDoc = document.implementation.createHTMLDocument()
-                  } catch (cF) {
+                  } catch (Ms) {
                     this.unattachedDoc = this.doc
                   }
-                  const KF = this.unattachedDoc.createElement("span");
-                  FF.oldValue && KF.setAttribute("style", FF.oldValue);
-                  for (const FF of Array.from(IF.style)) {
-                    const cF = IF.style.getPropertyValue(FF),
-                      sF = IF.style.getPropertyPriority(FF);
-                    cF !== KF.style.getPropertyValue(FF) || sF !== KF.style.getPropertyPriority(FF) ? uF.styleDiff[FF] = "" === sF ? cF : [cF, sF] : uF._unchangedStyles[FF] = [cF, sF]
+                  const Ps = this.unattachedDoc.createElement("span");
+                  ss.oldValue && Ps.setAttribute("style", ss.oldValue);
+                  for (const ss of Array.from(qs.style)) {
+                    const Ms = qs.style.getPropertyValue(ss),
+                      as = qs.style.getPropertyPriority(ss);
+                    Ms !== Ps.style.getPropertyValue(ss) || as !== Ps.style.getPropertyPriority(ss) ? bs.styleDiff[ss] = "" === as ? Ms : [Ms, as] : bs._unchangedStyles[ss] = [Ms, as]
                   }
-                  for (const FF of Array.from(KF.style)) "" === IF.style.getPropertyValue(FF) && (uF.styleDiff[FF] = !1)
-                } else "open" === sF && "DIALOG" === IF.tagName && (IF.matches("dialog:modal") ? uF.attributes.rr_open_mode = "modal" : uF.attributes.rr_open_mode = "non-modal");
+                  for (const ss of Array.from(Ps.style)) "" === qs.style.getPropertyValue(ss) && (bs.styleDiff[ss] = !1)
+                } else "open" === as && "DIALOG" === qs.tagName && (qs.matches("dialog:modal") ? bs.attributes.rr_open_mode = "modal" : bs.attributes.rr_open_mode = "non-modal");
               break
             }
             case "childList":
-              if (ou(FF.target, this.blockClass, this.blockSelector, !0)) return;
-              if ("TEXTAREA" === FF.target.tagName) return void this.genTextAreaValueMutation(FF.target);
-              FF.addedNodes.forEach((cF => this.genAdds(cF, FF.target))), FF.removedNodes.forEach((cF => {
-                const IF = this.mirror.getId(cF),
-                  KF = RF(FF.target) ? this.mirror.getId(vA.host(FF.target)) : this.mirror.getId(FF.target);
-                ou(FF.target, this.blockClass, this.blockSelector, !1) || Gu(cF, this.mirror, this.slimDOMOptions) || !ru(cF, this.mirror) || (this.addedSet.has(cF) ? (Ou(this.addedSet, cF), this.droppedSet.add(cF)) : this.addedSet.has(FF.target) && -1 === IF || ku(FF.target, this.mirror) || (this.movedSet.has(cF) && this.movedMap[lu(IF, KF)] ? Ou(this.movedSet, cF) : (this.removes.push({
-                  parentId: KF,
-                  id: IF,
-                  isShadow: !(!RF(FF.target) || !pF(FF.target)) || void 0
-                }), function(FF, cF) {
-                  const IF = [FF];
-                  for (; IF.length;) {
-                    const FF = IF.pop();
-                    cF.has(FF) || (cF.add(FF), vA.childNodes(FF).forEach((FF => IF.push(FF))))
+              if (Fb(ss.target, this.blockClass, this.blockSelector, !0)) return;
+              if ("TEXTAREA" === ss.target.tagName) return void this.genTextAreaValueMutation(ss.target);
+              ss.addedNodes.forEach((Ms => this.genAdds(Ms, ss.target))), ss.removedNodes.forEach((Ms => {
+                const qs = this.mirror.getId(Ms),
+                  Ps = Us(ss.target) ? this.mirror.getId(mY.host(ss.target)) : this.mirror.getId(ss.target);
+                Fb(ss.target, this.blockClass, this.blockSelector, !1) || Xb(Ms, this.mirror, this.slimDOMOptions) || !zb(Ms, this.mirror) || (this.addedSet.has(Ms) ? (fb(this.addedSet, Ms), this.droppedSet.add(Ms)) : this.addedSet.has(ss.target) && -1 === qs || db(ss.target, this.mirror) || (this.movedSet.has(Ms) && this.movedMap[lb(qs, Ps)] ? fb(this.movedSet, Ms) : (this.removes.push({
+                  parentId: Ps,
+                  id: qs,
+                  isShadow: !(!Us(ss.target) || !Qs(ss.target)) || void 0
+                }), function(ss, Ms) {
+                  const qs = [ss];
+                  for (; qs.length;) {
+                    const ss = qs.pop();
+                    Ms.has(ss) || (Ms.add(ss), mY.childNodes(ss).forEach((ss => qs.push(ss))))
                   }
-                }(cF, this.removesSubTreeCache))), this.mapRemoves.push(cF))
+                }(Ms, this.removesSubTreeCache))), this.mapRemoves.push(Ms))
               }))
           }
-        })), AF(this, "genAdds", ((FF, cF) => {
-          if (!this.processedNodeManager.inOtherBuffer(FF, this) && !this.addedSet.has(FF) && !this.movedSet.has(FF)) {
-            if (this.mirror.hasNode(FF)) {
-              if (Gu(FF, this.mirror, this.slimDOMOptions)) return;
-              this.movedSet.add(FF);
-              let IF = null;
-              cF && this.mirror.hasNode(cF) && (IF = this.mirror.getId(cF)), IF && -1 !== IF && (this.movedMap[lu(this.mirror.getId(FF), IF)] = !0)
-            } else this.addedSet.add(FF), this.droppedSet.delete(FF);
-            ou(FF, this.blockClass, this.blockSelector, !1) || (vA.childNodes(FF).forEach((FF => this.genAdds(FF))), tu(FF) && vA.childNodes(vA.shadowRoot(FF)).forEach((cF => {
-              this.processedNodeManager.add(cF, this), this.genAdds(cF, FF)
+        })), Ys(this, "genAdds", ((ss, Ms) => {
+          if (!this.processedNodeManager.inOtherBuffer(ss, this) && !this.addedSet.has(ss) && !this.movedSet.has(ss)) {
+            if (this.mirror.hasNode(ss)) {
+              if (Xb(ss, this.mirror, this.slimDOMOptions)) return;
+              this.movedSet.add(ss);
+              let qs = null;
+              Ms && this.mirror.hasNode(Ms) && (qs = this.mirror.getId(Ms)), qs && -1 !== qs && (this.movedMap[lb(this.mirror.getId(ss), qs)] = !0)
+            } else this.addedSet.add(ss), this.droppedSet.delete(ss);
+            Fb(ss, this.blockClass, this.blockSelector, !1) || (mY.childNodes(ss).forEach((ss => this.genAdds(ss))), Gb(ss) && mY.childNodes(mY.shadowRoot(ss)).forEach((Ms => {
+              this.processedNodeManager.add(Ms, this), this.genAdds(Ms, ss)
             })))
           }
         }))
       }
-      init(FF) {
-        ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "keepIframeSrcFn", "recordCanvas", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((cF => {
-          this[cF] = FF[cF]
+      init(ss) {
+        ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "keepIframeSrcFn", "recordCanvas", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((Ms => {
+          this[Ms] = ss[Ms]
         }))
       }
       freeze() {
@@ -7446,809 +7446,809 @@ export const modules = {
       }
     }
 
-    function Ou(FF, cF) {
-      FF.delete(cF), vA.childNodes(cF).forEach((cF => Ou(FF, cF)))
+    function fb(ss, Ms) {
+      ss.delete(Ms), mY.childNodes(Ms).forEach((Ms => fb(ss, Ms)))
     }
 
-    function Uu(FF, cF) {
-      return 0 !== FF.size && hu(FF, cF)
+    function Rb(ss, Ms) {
+      return 0 !== ss.size && yb(ss, Ms)
     }
 
-    function hu(FF, cF) {
-      if (FF.has(cF)) return !0;
-      const IF = vA.parentNode(cF);
-      return !!IF && hu(FF, IF)
+    function yb(ss, Ms) {
+      if (ss.has(Ms)) return !0;
+      const qs = mY.parentNode(Ms);
+      return !!qs && yb(ss, qs)
     }
-    let mu;
-    const nu = FF => {
-        if (!mu) return FF;
+    let Cb;
+    const eb = ss => {
+        if (!Cb) return ss;
         return function() {
           try {
-            return FF(...arguments)
-          } catch (cF) {
-            if (mu && !0 === mu(cF)) return;
-            throw cF
+            return ss(...arguments)
+          } catch (Ms) {
+            if (Cb && !0 === Cb(Ms)) return;
+            throw Ms
           }
         }
       },
-      Zu = [];
+      hb = [];
 
-    function ju(FF) {
+    function Nb(ss) {
       try {
-        if ("composedPath" in FF) {
-          const cF = FF.composedPath();
-          if (cF.length) return cF[0]
-        } else if ("path" in FF && FF.path.length) return FF.path[0]
+        if ("composedPath" in ss) {
+          const Ms = ss.composedPath();
+          if (Ms.length) return Ms[0]
+        } else if ("path" in ss && ss.path.length) return ss.path[0]
       } catch {}
-      return FF && FF.target
+      return ss && ss.target
     }
 
-    function Nu(FF, cF) {
-      const IF = new Hu;
-      Zu.push(IF), IF.init(FF);
-      const [KF, sF] = EA(), AF = new KF(nu(IF.processMutations.bind(IF)));
-      return AF.observe(cF, {
+    function ub(ss, Ms) {
+      const qs = new Ab;
+      hb.push(qs), qs.init(ss);
+      const [Ps, as] = wY(), Ys = new Ps(eb(qs.processMutations.bind(qs)));
+      return Ys.observe(Ms, {
         attributes: !0,
         attributeOldValue: !0,
         characterData: !0,
         characterDataOldValue: !0,
         childList: !0,
         subtree: !0
-      }), [AF, sF]
+      }), [Ys, as]
     }
 
-    function wu(FF) {
+    function Vb(ss) {
       let {
-        mouseInteractionCb: cF,
-        doc: IF,
-        mirror: KF,
-        blockClass: sF,
-        blockSelector: AF,
-        sampling: uF
-      } = FF;
-      if (!1 === uF.mouseInteraction) return () => {};
-      const iF = !0 === uF.mouseInteraction || void 0 === uF.mouseInteraction ? {} : uF.mouseInteraction,
-        bF = [];
-      let oF = null;
-      return Object.keys(qu).filter((FF => Number.isNaN(Number(FF)) && !FF.endsWith("_Departed") && !1 !== iF[FF])).forEach((FF => {
-        let uF = CF(FF);
-        const iF = (FF => IF => {
-          const uF = ju(IF);
-          if (ou(uF, sF, AF, !0)) return;
-          let iF = null,
-            bF = FF;
-          if ("pointerType" in IF) {
-            switch (IF.pointerType) {
+        mouseInteractionCb: Ms,
+        doc: qs,
+        mirror: Ps,
+        blockClass: as,
+        blockSelector: Ys,
+        sampling: bs
+      } = ss;
+      if (!1 === bs.mouseInteraction) return () => {};
+      const gs = !0 === bs.mouseInteraction || void 0 === bs.mouseInteraction ? {} : bs.mouseInteraction,
+        vs = [];
+      let Fs = null;
+      return Object.keys(nb).filter((ss => Number.isNaN(Number(ss)) && !ss.endsWith("_Departed") && !1 !== gs[ss])).forEach((ss => {
+        let bs = Hs(ss);
+        const gs = (ss => qs => {
+          const bs = Nb(qs);
+          if (Fb(bs, as, Ys, !0)) return;
+          let gs = null,
+            vs = ss;
+          if ("pointerType" in qs) {
+            switch (qs.pointerType) {
               case "mouse":
-                iF = Pu.Mouse;
+                gs = Ib.Mouse;
                 break;
               case "touch":
-                iF = Pu.Touch;
+                gs = Ib.Touch;
                 break;
               case "pen":
-                iF = Pu.Pen
+                gs = Ib.Pen
             }
-            iF === Pu.Touch ? qu[FF] === qu.MouseDown ? bF = "TouchStart" : qu[FF] === qu.MouseUp && (bF = "TouchEnd") : Pu.Pen
-          } else Qu(IF) && (iF = Pu.Touch);
-          null !== iF ? (oF = iF, (bF.startsWith("Touch") && iF === Pu.Touch || bF.startsWith("Mouse") && iF === Pu.Mouse) && (iF = null)) : qu[FF] === qu.Click && (iF = oF, oF = null);
-          const rF = Qu(IF) ? IF.changedTouches[0] : IF;
-          if (!rF) return;
-          const GF = KF.getId(uF),
+            gs === Ib.Touch ? nb[ss] === nb.MouseDown ? vs = "TouchStart" : nb[ss] === nb.MouseUp && (vs = "TouchEnd") : Ib.Pen
+          } else ob(qs) && (gs = Ib.Touch);
+          null !== gs ? (Fs = gs, (vs.startsWith("Touch") && gs === Ib.Touch || vs.startsWith("Mouse") && gs === Ib.Mouse) && (gs = null)) : nb[ss] === nb.Click && (gs = Fs, Fs = null);
+          const zs = ob(qs) ? qs.changedTouches[0] : qs;
+          if (!zs) return;
+          const Xs = Ps.getId(bs),
             {
-              clientX: kF,
-              clientY: QF
-            } = rF;
-          nu(cF)({
-            type: qu[bF],
-            id: GF,
-            x: kF,
-            y: QF,
-            ...null !== iF && {
-              pointerType: iF
+              clientX: ds,
+              clientY: os
+            } = zs;
+          eb(Ms)({
+            type: nb[vs],
+            id: Xs,
+            x: ds,
+            y: os,
+            ...null !== gs && {
+              pointerType: gs
             }
           })
-        })(FF);
-        if (window.PointerEvent) switch (qu[FF]) {
-          case qu.MouseDown:
-          case qu.MouseUp:
-            uF = uF.replace("mouse", "pointer");
+        })(ss);
+        if (window.PointerEvent) switch (nb[ss]) {
+          case nb.MouseDown:
+          case nb.MouseUp:
+            bs = bs.replace("mouse", "pointer");
             break;
-          case qu.TouchStart:
-          case qu.TouchEnd:
+          case nb.TouchStart:
+          case nb.TouchEnd:
             return
         }
-        bF.push(Fu(uF, iF, IF))
-      })), nu((() => {
-        bF.forEach((FF => FF()))
+        vs.push(sb(bs, gs, qs))
+      })), eb((() => {
+        vs.forEach((ss => ss()))
       }))
     }
 
-    function Eu(FF) {
+    function wb(ss) {
       let {
-        scrollCb: cF,
-        doc: IF,
-        mirror: KF,
-        blockClass: sF,
-        blockSelector: AF,
-        sampling: uF
-      } = FF;
-      const iF = nu(Ku(nu((FF => {
-        const uF = ju(FF);
-        if (!uF || ou(uF, sF, AF, !0)) return;
-        const iF = KF.getId(uF);
-        if (uF === IF && IF.defaultView) {
-          const FF = Au(IF.defaultView);
-          cF({
-            id: iF,
-            x: FF.left,
-            y: FF.top
+        scrollCb: Ms,
+        doc: qs,
+        mirror: Ps,
+        blockClass: as,
+        blockSelector: Ys,
+        sampling: bs
+      } = ss;
+      const gs = eb(Pb(eb((ss => {
+        const bs = Nb(ss);
+        if (!bs || Fb(bs, as, Ys, !0)) return;
+        const gs = Ps.getId(bs);
+        if (bs === qs && qs.defaultView) {
+          const ss = Yb(qs.defaultView);
+          Ms({
+            id: gs,
+            x: ss.left,
+            y: ss.top
           })
-        } else cF({
-          id: iF,
-          x: uF.scrollLeft,
-          y: uF.scrollTop
+        } else Ms({
+          id: gs,
+          x: bs.scrollLeft,
+          y: bs.scrollTop
         })
-      })), uF.scroll || 100));
-      return Fu("scroll", iF, IF)
+      })), bs.scroll || 100));
+      return sb("scroll", gs, qs)
     }
-    const gu = ["INPUT", "TEXTAREA", "SELECT"],
-      Wu = new WeakMap;
+    const rb = ["INPUT", "TEXTAREA", "SELECT"],
+      jb = new WeakMap;
 
-    function vu(FF) {
-      return function FF(cF, IF) {
-        if (Ki("CSSGroupingRule") && cF.parentRule instanceof CSSGroupingRule || Ki("CSSMediaRule") && cF.parentRule instanceof CSSMediaRule || Ki("CSSSupportsRule") && cF.parentRule instanceof CSSSupportsRule || Ki("CSSConditionRule") && cF.parentRule instanceof CSSConditionRule) {
-          const KF = Array.from(cF.parentRule.cssRules).indexOf(cF);
-          return IF.unshift(KF), FF(cF.parentRule, IF)
+    function mb(ss) {
+      return function ss(Ms, qs) {
+        if (Pg("CSSGroupingRule") && Ms.parentRule instanceof CSSGroupingRule || Pg("CSSMediaRule") && Ms.parentRule instanceof CSSMediaRule || Pg("CSSSupportsRule") && Ms.parentRule instanceof CSSSupportsRule || Pg("CSSConditionRule") && Ms.parentRule instanceof CSSConditionRule) {
+          const Ps = Array.from(Ms.parentRule.cssRules).indexOf(Ms);
+          return qs.unshift(Ps), ss(Ms.parentRule, qs)
         }
-        if (cF.parentStyleSheet) {
-          const FF = Array.from(cF.parentStyleSheet.cssRules).indexOf(cF);
-          IF.unshift(FF)
+        if (Ms.parentStyleSheet) {
+          const ss = Array.from(Ms.parentStyleSheet.cssRules).indexOf(Ms);
+          qs.unshift(ss)
         }
-        return IF
-      }(FF, [])
+        return qs
+      }(ss, [])
     }
 
-    function Fi(FF, cF, IF) {
-      let KF, sF;
-      return FF ? (FF.ownerNode ? KF = cF.getId(FF.ownerNode) : sF = IF.getId(FF), {
-        styleId: sF,
-        id: KF
+    function sg(ss, Ms, qs) {
+      let Ps, as;
+      return ss ? (ss.ownerNode ? Ps = Ms.getId(ss.ownerNode) : as = qs.getId(ss), {
+        styleId: as,
+        id: Ps
       }) : {}
     }
 
-    function ci(FF, cF) {
+    function Mg(ss, Ms) {
       let {
-        mirror: IF,
-        stylesheetManager: KF
-      } = FF;
-      var sF, AF, uF;
-      let iF = null;
-      iF = "#document" === cF.nodeName ? IF.getId(cF) : IF.getId(vA.host(cF));
-      const bF = "#document" === cF.nodeName ? null == (sF = cF.defaultView) ? void 0 : sF.Document : null == (uF = null == (AF = cF.ownerDocument) ? void 0 : AF.defaultView) ? void 0 : uF.ShadowRoot,
-        oF = (null == bF ? void 0 : bF.prototype) ? Object.getOwnPropertyDescriptor(null == bF ? void 0 : bF.prototype, "adoptedStyleSheets") : void 0;
-      return null !== iF && -1 !== iF && bF && oF ? (Object.defineProperty(cF, "adoptedStyleSheets", {
-        configurable: oF.configurable,
-        enumerable: oF.enumerable,
+        mirror: qs,
+        stylesheetManager: Ps
+      } = ss;
+      var as, Ys, bs;
+      let gs = null;
+      gs = "#document" === Ms.nodeName ? qs.getId(Ms) : qs.getId(mY.host(Ms));
+      const vs = "#document" === Ms.nodeName ? null == (as = Ms.defaultView) ? void 0 : as.Document : null == (bs = null == (Ys = Ms.ownerDocument) ? void 0 : Ys.defaultView) ? void 0 : bs.ShadowRoot,
+        Fs = (null == vs ? void 0 : vs.prototype) ? Object.getOwnPropertyDescriptor(null == vs ? void 0 : vs.prototype, "adoptedStyleSheets") : void 0;
+      return null !== gs && -1 !== gs && vs && Fs ? (Object.defineProperty(Ms, "adoptedStyleSheets", {
+        configurable: Fs.configurable,
+        enumerable: Fs.enumerable,
         get() {
-          var FF;
-          return null == (FF = oF.get) ? void 0 : FF.call(this)
+          var ss;
+          return null == (ss = Fs.get) ? void 0 : ss.call(this)
         },
-        set(FF) {
-          var cF;
-          const IF = null == (cF = oF.set) ? void 0 : cF.call(this, FF);
-          if (null !== iF && -1 !== iF) try {
-            KF.adoptStyleSheets(FF, iF)
-          } catch (sF) {}
-          return IF
+        set(ss) {
+          var Ms;
+          const qs = null == (Ms = Fs.set) ? void 0 : Ms.call(this, ss);
+          if (null !== gs && -1 !== gs) try {
+            Ps.adoptStyleSheets(ss, gs)
+          } catch (as) {}
+          return qs
         }
-      }), nu((() => {
-        Object.defineProperty(cF, "adoptedStyleSheets", {
-          configurable: oF.configurable,
-          enumerable: oF.enumerable,
-          get: oF.get,
-          set: oF.set
+      }), eb((() => {
+        Object.defineProperty(Ms, "adoptedStyleSheets", {
+          configurable: Fs.configurable,
+          enumerable: Fs.enumerable,
+          get: Fs.get,
+          set: Fs.set
         })
       }))) : () => {}
     }
 
-    function Ii(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const IF = FF.doc.defaultView;
-      if (!IF) return () => {};
-      let KF;
-      ! function(FF, cF) {
+    function qg(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const qs = ss.doc.defaultView;
+      if (!qs) return () => {};
+      let Ps;
+      ! function(ss, Ms) {
         const {
-          mutationCb: IF,
-          mousemoveCb: KF,
-          mouseInteractionCb: sF,
-          scrollCb: AF,
-          viewportResizeCb: uF,
-          inputCb: iF,
-          mediaInteractionCb: bF,
-          styleSheetRuleCb: oF,
-          styleDeclarationCb: rF,
-          canvasMutationCb: GF,
-          fontCb: kF,
-          selectionCb: QF,
-          customElementCb: YF
-        } = FF;
-        FF.mutationCb = function() {
-          cF.mutation && cF.mutation(...arguments), IF(...arguments)
-        }, FF.mousemoveCb = function() {
-          cF.mousemove && cF.mousemove(...arguments), KF(...arguments)
-        }, FF.mouseInteractionCb = function() {
-          cF.mouseInteraction && cF.mouseInteraction(...arguments), sF(...arguments)
-        }, FF.scrollCb = function() {
-          cF.scroll && cF.scroll(...arguments), AF(...arguments)
-        }, FF.viewportResizeCb = function() {
-          cF.viewportResize && cF.viewportResize(...arguments), uF(...arguments)
-        }, FF.inputCb = function() {
-          cF.input && cF.input(...arguments), iF(...arguments)
-        }, FF.mediaInteractionCb = function() {
-          cF.mediaInteaction && cF.mediaInteaction(...arguments), bF(...arguments)
-        }, FF.styleSheetRuleCb = function() {
-          cF.styleSheetRule && cF.styleSheetRule(...arguments), oF(...arguments)
-        }, FF.styleDeclarationCb = function() {
-          cF.styleDeclaration && cF.styleDeclaration(...arguments), rF(...arguments)
-        }, FF.canvasMutationCb = function() {
-          cF.canvasMutation && cF.canvasMutation(...arguments), GF(...arguments)
-        }, FF.fontCb = function() {
-          cF.font && cF.font(...arguments), kF(...arguments)
-        }, FF.selectionCb = function() {
-          cF.selection && cF.selection(...arguments), QF(...arguments)
-        }, FF.customElementCb = function() {
-          cF.customElement && cF.customElement(...arguments), YF(...arguments)
+          mutationCb: qs,
+          mousemoveCb: Ps,
+          mouseInteractionCb: as,
+          scrollCb: Ys,
+          viewportResizeCb: bs,
+          inputCb: gs,
+          mediaInteractionCb: vs,
+          styleSheetRuleCb: Fs,
+          styleDeclarationCb: zs,
+          canvasMutationCb: Xs,
+          fontCb: ds,
+          selectionCb: os,
+          customElementCb: Bs
+        } = ss;
+        ss.mutationCb = function() {
+          Ms.mutation && Ms.mutation(...arguments), qs(...arguments)
+        }, ss.mousemoveCb = function() {
+          Ms.mousemove && Ms.mousemove(...arguments), Ps(...arguments)
+        }, ss.mouseInteractionCb = function() {
+          Ms.mouseInteraction && Ms.mouseInteraction(...arguments), as(...arguments)
+        }, ss.scrollCb = function() {
+          Ms.scroll && Ms.scroll(...arguments), Ys(...arguments)
+        }, ss.viewportResizeCb = function() {
+          Ms.viewportResize && Ms.viewportResize(...arguments), bs(...arguments)
+        }, ss.inputCb = function() {
+          Ms.input && Ms.input(...arguments), gs(...arguments)
+        }, ss.mediaInteractionCb = function() {
+          Ms.mediaInteaction && Ms.mediaInteaction(...arguments), vs(...arguments)
+        }, ss.styleSheetRuleCb = function() {
+          Ms.styleSheetRule && Ms.styleSheetRule(...arguments), Fs(...arguments)
+        }, ss.styleDeclarationCb = function() {
+          Ms.styleDeclaration && Ms.styleDeclaration(...arguments), zs(...arguments)
+        }, ss.canvasMutationCb = function() {
+          Ms.canvasMutation && Ms.canvasMutation(...arguments), Xs(...arguments)
+        }, ss.fontCb = function() {
+          Ms.font && Ms.font(...arguments), ds(...arguments)
+        }, ss.selectionCb = function() {
+          Ms.selection && Ms.selection(...arguments), os(...arguments)
+        }, ss.customElementCb = function() {
+          Ms.customElement && Ms.customElement(...arguments), Bs(...arguments)
         }
-      }(FF, cF);
-      let sF = () => {};
-      FF.recordDOM && ([KF, sF] = Nu(FF, FF.doc));
-      const AF = function(FF) {
+      }(ss, Ms);
+      let as = () => {};
+      ss.recordDOM && ([Ps, as] = ub(ss, ss.doc));
+      const Ys = function(ss) {
           let {
-            mousemoveCb: cF,
-            sampling: IF,
-            doc: KF,
-            mirror: sF
-          } = FF;
-          if (!1 === IF.mousemove) return () => {};
-          const AF = "number" === typeof IF.mousemove ? IF.mousemove : 50,
-            uF = "number" === typeof IF.mousemoveCallback ? IF.mousemoveCallback : 500;
-          let iF, bF = [];
-          const oF = Ku(nu((FF => {
-              const IF = Date.now() - iF;
-              cF(bF.map((FF => (FF.timeOffset -= IF, FF))), FF), bF = [], iF = null
-            })), uF),
-            rF = nu(Ku(nu((FF => {
-              const cF = ju(FF),
+            mousemoveCb: Ms,
+            sampling: qs,
+            doc: Ps,
+            mirror: as
+          } = ss;
+          if (!1 === qs.mousemove) return () => {};
+          const Ys = "number" === typeof qs.mousemove ? qs.mousemove : 50,
+            bs = "number" === typeof qs.mousemoveCallback ? qs.mousemoveCallback : 500;
+          let gs, vs = [];
+          const Fs = Pb(eb((ss => {
+              const qs = Date.now() - gs;
+              Ms(vs.map((ss => (ss.timeOffset -= qs, ss))), ss), vs = [], gs = null
+            })), bs),
+            zs = eb(Pb(eb((ss => {
+              const Ms = Nb(ss),
                 {
-                  clientX: IF,
-                  clientY: KF
-                } = Qu(FF) ? FF.changedTouches[0] : FF;
-              iF || (iF = gA()), bF.push({
-                x: IF,
-                y: KF,
-                id: sF.getId(cF),
-                timeOffset: gA() - iF
-              }), oF("undefined" !== typeof DragEvent && FF instanceof DragEvent ? au.Drag : FF instanceof MouseEvent ? au.MouseMove : au.TouchMove)
-            })), AF, {
+                  clientX: qs,
+                  clientY: Ps
+                } = ob(ss) ? ss.changedTouches[0] : ss;
+              gs || (gs = rY()), vs.push({
+                x: qs,
+                y: Ps,
+                id: as.getId(Ms),
+                timeOffset: rY() - gs
+              }), Fs("undefined" !== typeof DragEvent && ss instanceof DragEvent ? Kb.Drag : ss instanceof MouseEvent ? Kb.MouseMove : Kb.TouchMove)
+            })), Ys, {
               trailing: !1
             })),
-            GF = [Fu("mousemove", rF, KF), Fu("touchmove", rF, KF), Fu("drag", rF, KF)];
-          return nu((() => {
-            GF.forEach((FF => FF()))
+            Xs = [sb("mousemove", zs, Ps), sb("touchmove", zs, Ps), sb("drag", zs, Ps)];
+          return eb((() => {
+            Xs.forEach((ss => ss()))
           }))
-        }(FF),
-        uF = wu(FF),
-        iF = Eu(FF),
-        bF = function(FF, cF) {
+        }(ss),
+        bs = Vb(ss),
+        gs = wb(ss),
+        vs = function(ss, Ms) {
           let {
-            viewportResizeCb: IF
-          } = FF, {
-            win: KF
-          } = cF, sF = -1, AF = -1;
-          return Fu("resize", nu(Ku(nu((() => {
-            const FF = uu(),
-              cF = iu();
-            sF === FF && AF === cF || (IF({
-              width: Number(cF),
-              height: Number(FF)
-            }), sF = FF, AF = cF)
-          })), 200)), KF)
-        }(FF, {
-          win: IF
+            viewportResizeCb: qs
+          } = ss, {
+            win: Ps
+          } = Ms, as = -1, Ys = -1;
+          return sb("resize", eb(Pb(eb((() => {
+            const ss = bb(),
+              Ms = gb();
+            as === ss && Ys === Ms || (qs({
+              width: Number(Ms),
+              height: Number(ss)
+            }), as = ss, Ys = Ms)
+          })), 200)), Ps)
+        }(ss, {
+          win: qs
         }),
-        oF = function(FF) {
+        Fs = function(ss) {
           let {
-            inputCb: cF,
-            doc: IF,
-            mirror: KF,
-            blockClass: sF,
-            blockSelector: AF,
-            ignoreClass: uF,
-            ignoreSelector: iF,
-            maskInputOptions: bF,
-            maskInputFn: oF,
-            sampling: rF,
-            userTriggeredOnInput: GF
-          } = FF;
+            inputCb: Ms,
+            doc: qs,
+            mirror: Ps,
+            blockClass: as,
+            blockSelector: Ys,
+            ignoreClass: bs,
+            ignoreSelector: gs,
+            maskInputOptions: vs,
+            maskInputFn: Fs,
+            sampling: zs,
+            userTriggeredOnInput: Xs
+          } = ss;
 
-          function kF(FF) {
-            let cF = ju(FF);
-            const KF = FF.isTrusted,
-              rF = cF && cF.tagName;
-            if (cF && "OPTION" === rF && (cF = vA.parentElement(cF)), !cF || !rF || gu.indexOf(rF) < 0 || ou(cF, sF, AF, !0)) return;
-            if (cF.classList.contains(uF) || iF && cF.matches(iF)) return;
-            let kF = cF.value,
-              YF = !1;
-            const zF = aF(cF) || "";
-            "radio" === zF || "checkbox" === zF ? YF = cF.checked : (bF[rF.toLowerCase()] || bF[zF]) && (kF = LF({
-              element: cF,
-              maskInputOptions: bF,
-              tagName: rF,
-              type: zF,
-              value: kF,
-              maskInputFn: oF
-            })), QF(cF, GF ? {
-              text: kF,
-              isChecked: YF,
-              userTriggered: KF
+          function ds(ss) {
+            let Ms = Nb(ss);
+            const Ps = ss.isTrusted,
+              zs = Ms && Ms.tagName;
+            if (Ms && "OPTION" === zs && (Ms = mY.parentElement(Ms)), !Ms || !zs || rb.indexOf(zs) < 0 || Fb(Ms, as, Ys, !0)) return;
+            if (Ms.classList.contains(bs) || gs && Ms.matches(gs)) return;
+            let ds = Ms.value,
+              Bs = !1;
+            const Os = ns(Ms) || "";
+            "radio" === Os || "checkbox" === Os ? Bs = Ms.checked : (vs[zs.toLowerCase()] || vs[Os]) && (ds = ps({
+              element: Ms,
+              maskInputOptions: vs,
+              tagName: zs,
+              type: Os,
+              value: ds,
+              maskInputFn: Fs
+            })), os(Ms, Xs ? {
+              text: ds,
+              isChecked: Bs,
+              userTriggered: Ps
             } : {
-              text: kF,
-              isChecked: YF
+              text: ds,
+              isChecked: Bs
             });
-            const BF = cF.name;
-            "radio" === zF && BF && YF && IF.querySelectorAll(`input[type="radio"][name="${BF}"]`).forEach((FF => {
-              if (FF !== cF) {
-                const cF = FF.value;
-                QF(FF, GF ? {
-                  text: cF,
-                  isChecked: !YF,
+            const is = Ms.name;
+            "radio" === Os && is && Bs && qs.querySelectorAll(`input[type="radio"][name="${is}"]`).forEach((ss => {
+              if (ss !== Ms) {
+                const Ms = ss.value;
+                os(ss, Xs ? {
+                  text: Ms,
+                  isChecked: !Bs,
                   userTriggered: !1
                 } : {
-                  text: cF,
-                  isChecked: !YF
+                  text: Ms,
+                  isChecked: !Bs
                 })
               }
             }))
           }
 
-          function QF(FF, IF) {
-            const sF = Wu.get(FF);
-            if (!sF || sF.text !== IF.text || sF.isChecked !== IF.isChecked) {
-              Wu.set(FF, IF);
-              const sF = KF.getId(FF);
-              nu(cF)({
-                ...IF,
-                id: sF
+          function os(ss, qs) {
+            const as = jb.get(ss);
+            if (!as || as.text !== qs.text || as.isChecked !== qs.isChecked) {
+              jb.set(ss, qs);
+              const as = Ps.getId(ss);
+              eb(Ms)({
+                ...qs,
+                id: as
               })
             }
           }
-          const YF = ("last" === rF.input ? ["change"] : ["input", "change"]).map((FF => Fu(FF, nu(kF), IF))),
-            zF = IF.defaultView;
-          if (!zF) return () => {
-            YF.forEach((FF => FF()))
+          const Bs = ("last" === zs.input ? ["change"] : ["input", "change"]).map((ss => sb(ss, eb(ds), qs))),
+            Os = qs.defaultView;
+          if (!Os) return () => {
+            Bs.forEach((ss => ss()))
           };
-          const BF = zF.Object.getOwnPropertyDescriptor(zF.HTMLInputElement.prototype, "value"),
-            JF = [
-              [zF.HTMLInputElement.prototype, "value"],
-              [zF.HTMLInputElement.prototype, "checked"],
-              [zF.HTMLSelectElement.prototype, "value"],
-              [zF.HTMLTextAreaElement.prototype, "value"],
-              [zF.HTMLSelectElement.prototype, "selectedIndex"],
-              [zF.HTMLOptionElement.prototype, "selected"]
+          const is = Os.Object.getOwnPropertyDescriptor(Os.HTMLInputElement.prototype, "value"),
+            Ds = [
+              [Os.HTMLInputElement.prototype, "value"],
+              [Os.HTMLInputElement.prototype, "checked"],
+              [Os.HTMLSelectElement.prototype, "value"],
+              [Os.HTMLTextAreaElement.prototype, "value"],
+              [Os.HTMLSelectElement.prototype, "selectedIndex"],
+              [Os.HTMLOptionElement.prototype, "selected"]
             ];
-          return BF && BF.set && YF.push(...JF.map((FF => su(FF[0], FF[1], {
+          return is && is.set && Bs.push(...Ds.map((ss => ab(ss[0], ss[1], {
             set() {
-              nu(kF)({
+              eb(ds)({
                 target: this,
                 isTrusted: !1
               })
             }
-          }, !1, zF)))), nu((() => {
-            YF.forEach((FF => FF()))
+          }, !1, Os)))), eb((() => {
+            Bs.forEach((ss => ss()))
           }))
-        }(FF),
-        rF = function(FF) {
+        }(ss),
+        zs = function(ss) {
           let {
-            mediaInteractionCb: cF,
-            blockClass: IF,
-            blockSelector: KF,
-            mirror: sF,
-            sampling: AF,
-            doc: uF
-          } = FF;
-          const iF = nu((FF => Ku(nu((AF => {
-              const uF = ju(AF);
-              if (!uF || ou(uF, IF, KF, !0)) return;
+            mediaInteractionCb: Ms,
+            blockClass: qs,
+            blockSelector: Ps,
+            mirror: as,
+            sampling: Ys,
+            doc: bs
+          } = ss;
+          const gs = eb((ss => Pb(eb((Ys => {
+              const bs = Nb(Ys);
+              if (!bs || Fb(bs, qs, Ps, !0)) return;
               const {
-                currentTime: iF,
-                volume: bF,
-                muted: oF,
-                playbackRate: rF,
-                loop: GF
-              } = uF;
-              cF({
-                type: FF,
-                id: sF.getId(uF),
-                currentTime: iF,
-                volume: bF,
-                muted: oF,
-                playbackRate: rF,
-                loop: GF
+                currentTime: gs,
+                volume: vs,
+                muted: Fs,
+                playbackRate: zs,
+                loop: Xs
+              } = bs;
+              Ms({
+                type: ss,
+                id: as.getId(bs),
+                currentTime: gs,
+                volume: vs,
+                muted: Fs,
+                playbackRate: zs,
+                loop: Xs
               })
-            })), AF.media || 500))),
-            bF = [Fu("play", iF(du.Play), uF), Fu("pause", iF(du.Pause), uF), Fu("seeked", iF(du.Seeked), uF), Fu("volumechange", iF(du.VolumeChange), uF), Fu("ratechange", iF(du.RateChange), uF)];
-          return nu((() => {
-            bF.forEach((FF => FF()))
+            })), Ys.media || 500))),
+            vs = [sb("play", gs(xb.Play), bs), sb("pause", gs(xb.Pause), bs), sb("seeked", gs(xb.Seeked), bs), sb("volumechange", gs(xb.VolumeChange), bs), sb("ratechange", gs(xb.RateChange), bs)];
+          return eb((() => {
+            vs.forEach((ss => ss()))
           }))
-        }(FF);
-      let GF = () => {},
-        kF = () => {},
-        QF = () => {},
-        YF = () => {};
-      FF.recordDOM && (GF = function(FF, cF) {
+        }(ss);
+      let Xs = () => {},
+        ds = () => {},
+        os = () => {},
+        Bs = () => {};
+      ss.recordDOM && (Xs = function(ss, Ms) {
         let {
-          styleSheetRuleCb: IF,
-          mirror: KF,
-          stylesheetManager: sF
-        } = FF, {
-          win: AF
-        } = cF;
-        if (!AF.CSSStyleSheet || !AF.CSSStyleSheet.prototype) return () => {};
-        const uF = AF.CSSStyleSheet.prototype.insertRule;
-        AF.CSSStyleSheet.prototype.insertRule = new Proxy(uF, {
-          apply: nu(((FF, cF, AF) => {
-            const [uF, iF] = AF, {
-              id: bF,
-              styleId: oF
-            } = Fi(cF, KF, sF.styleMirror);
-            return (bF && -1 !== bF || oF && -1 !== oF) && IF({
-              id: bF,
-              styleId: oF,
+          styleSheetRuleCb: qs,
+          mirror: Ps,
+          stylesheetManager: as
+        } = ss, {
+          win: Ys
+        } = Ms;
+        if (!Ys.CSSStyleSheet || !Ys.CSSStyleSheet.prototype) return () => {};
+        const bs = Ys.CSSStyleSheet.prototype.insertRule;
+        Ys.CSSStyleSheet.prototype.insertRule = new Proxy(bs, {
+          apply: eb(((ss, Ms, Ys) => {
+            const [bs, gs] = Ys, {
+              id: vs,
+              styleId: Fs
+            } = sg(Ms, Ps, as.styleMirror);
+            return (vs && -1 !== vs || Fs && -1 !== Fs) && qs({
+              id: vs,
+              styleId: Fs,
               adds: [{
-                rule: uF,
-                index: iF
+                rule: bs,
+                index: gs
               }]
-            }), FF.apply(cF, AF)
+            }), ss.apply(Ms, Ys)
           }))
-        }), AF.CSSStyleSheet.prototype.addRule = function(FF, cF) {
-          let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
-          const KF = `${FF} { ${cF} }`;
-          return AF.CSSStyleSheet.prototype.insertRule.apply(this, [KF, IF])
+        }), Ys.CSSStyleSheet.prototype.addRule = function(ss, Ms) {
+          let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
+          const Ps = `${ss} { ${Ms} }`;
+          return Ys.CSSStyleSheet.prototype.insertRule.apply(this, [Ps, qs])
         };
-        const iF = AF.CSSStyleSheet.prototype.deleteRule;
-        let bF, oF;
-        AF.CSSStyleSheet.prototype.deleteRule = new Proxy(iF, {
-          apply: nu(((FF, cF, AF) => {
-            const [uF] = AF, {
-              id: iF,
-              styleId: bF
-            } = Fi(cF, KF, sF.styleMirror);
-            return (iF && -1 !== iF || bF && -1 !== bF) && IF({
-              id: iF,
-              styleId: bF,
+        const gs = Ys.CSSStyleSheet.prototype.deleteRule;
+        let vs, Fs;
+        Ys.CSSStyleSheet.prototype.deleteRule = new Proxy(gs, {
+          apply: eb(((ss, Ms, Ys) => {
+            const [bs] = Ys, {
+              id: gs,
+              styleId: vs
+            } = sg(Ms, Ps, as.styleMirror);
+            return (gs && -1 !== gs || vs && -1 !== vs) && qs({
+              id: gs,
+              styleId: vs,
               removes: [{
-                index: uF
+                index: bs
               }]
-            }), FF.apply(cF, AF)
+            }), ss.apply(Ms, Ys)
           }))
-        }), AF.CSSStyleSheet.prototype.removeRule = function(FF) {
-          return AF.CSSStyleSheet.prototype.deleteRule.apply(this, [FF])
-        }, AF.CSSStyleSheet.prototype.replace && (bF = AF.CSSStyleSheet.prototype.replace, AF.CSSStyleSheet.prototype.replace = new Proxy(bF, {
-          apply: nu(((FF, cF, AF) => {
-            const [uF] = AF, {
-              id: iF,
-              styleId: bF
-            } = Fi(cF, KF, sF.styleMirror);
-            return (iF && -1 !== iF || bF && -1 !== bF) && IF({
-              id: iF,
-              styleId: bF,
-              replace: uF
-            }), FF.apply(cF, AF)
+        }), Ys.CSSStyleSheet.prototype.removeRule = function(ss) {
+          return Ys.CSSStyleSheet.prototype.deleteRule.apply(this, [ss])
+        }, Ys.CSSStyleSheet.prototype.replace && (vs = Ys.CSSStyleSheet.prototype.replace, Ys.CSSStyleSheet.prototype.replace = new Proxy(vs, {
+          apply: eb(((ss, Ms, Ys) => {
+            const [bs] = Ys, {
+              id: gs,
+              styleId: vs
+            } = sg(Ms, Ps, as.styleMirror);
+            return (gs && -1 !== gs || vs && -1 !== vs) && qs({
+              id: gs,
+              styleId: vs,
+              replace: bs
+            }), ss.apply(Ms, Ys)
           }))
-        })), AF.CSSStyleSheet.prototype.replaceSync && (oF = AF.CSSStyleSheet.prototype.replaceSync, AF.CSSStyleSheet.prototype.replaceSync = new Proxy(oF, {
-          apply: nu(((FF, cF, AF) => {
-            const [uF] = AF, {
-              id: iF,
-              styleId: bF
-            } = Fi(cF, KF, sF.styleMirror);
-            return (iF && -1 !== iF || bF && -1 !== bF) && IF({
-              id: iF,
-              styleId: bF,
-              replaceSync: uF
-            }), FF.apply(cF, AF)
+        })), Ys.CSSStyleSheet.prototype.replaceSync && (Fs = Ys.CSSStyleSheet.prototype.replaceSync, Ys.CSSStyleSheet.prototype.replaceSync = new Proxy(Fs, {
+          apply: eb(((ss, Ms, Ys) => {
+            const [bs] = Ys, {
+              id: gs,
+              styleId: vs
+            } = sg(Ms, Ps, as.styleMirror);
+            return (gs && -1 !== gs || vs && -1 !== vs) && qs({
+              id: gs,
+              styleId: vs,
+              replaceSync: bs
+            }), ss.apply(Ms, Ys)
           }))
         }));
-        const rF = {};
-        si("CSSGroupingRule") ? rF.CSSGroupingRule = AF.CSSGroupingRule : (si("CSSMediaRule") && (rF.CSSMediaRule = AF.CSSMediaRule), si("CSSConditionRule") && (rF.CSSConditionRule = AF.CSSConditionRule), si("CSSSupportsRule") && (rF.CSSSupportsRule = AF.CSSSupportsRule));
-        const GF = {};
-        return Object.entries(rF).forEach((FF => {
-          let [cF, AF] = FF;
-          GF[cF] = {
-            insertRule: AF.prototype.insertRule,
-            deleteRule: AF.prototype.deleteRule
-          }, AF.prototype.insertRule = new Proxy(GF[cF].insertRule, {
-            apply: nu(((FF, cF, AF) => {
-              const [uF, iF] = AF, {
-                id: bF,
-                styleId: oF
-              } = Fi(cF.parentStyleSheet, KF, sF.styleMirror);
-              return (bF && -1 !== bF || oF && -1 !== oF) && IF({
-                id: bF,
-                styleId: oF,
+        const zs = {};
+        ag("CSSGroupingRule") ? zs.CSSGroupingRule = Ys.CSSGroupingRule : (ag("CSSMediaRule") && (zs.CSSMediaRule = Ys.CSSMediaRule), ag("CSSConditionRule") && (zs.CSSConditionRule = Ys.CSSConditionRule), ag("CSSSupportsRule") && (zs.CSSSupportsRule = Ys.CSSSupportsRule));
+        const Xs = {};
+        return Object.entries(zs).forEach((ss => {
+          let [Ms, Ys] = ss;
+          Xs[Ms] = {
+            insertRule: Ys.prototype.insertRule,
+            deleteRule: Ys.prototype.deleteRule
+          }, Ys.prototype.insertRule = new Proxy(Xs[Ms].insertRule, {
+            apply: eb(((ss, Ms, Ys) => {
+              const [bs, gs] = Ys, {
+                id: vs,
+                styleId: Fs
+              } = sg(Ms.parentStyleSheet, Ps, as.styleMirror);
+              return (vs && -1 !== vs || Fs && -1 !== Fs) && qs({
+                id: vs,
+                styleId: Fs,
                 adds: [{
-                  rule: uF,
-                  index: [...vu(cF), iF || 0]
+                  rule: bs,
+                  index: [...mb(Ms), gs || 0]
                 }]
-              }), FF.apply(cF, AF)
+              }), ss.apply(Ms, Ys)
             }))
-          }), AF.prototype.deleteRule = new Proxy(GF[cF].deleteRule, {
-            apply: nu(((FF, cF, AF) => {
-              const [uF] = AF, {
-                id: iF,
-                styleId: bF
-              } = Fi(cF.parentStyleSheet, KF, sF.styleMirror);
-              return (iF && -1 !== iF || bF && -1 !== bF) && IF({
-                id: iF,
-                styleId: bF,
+          }), Ys.prototype.deleteRule = new Proxy(Xs[Ms].deleteRule, {
+            apply: eb(((ss, Ms, Ys) => {
+              const [bs] = Ys, {
+                id: gs,
+                styleId: vs
+              } = sg(Ms.parentStyleSheet, Ps, as.styleMirror);
+              return (gs && -1 !== gs || vs && -1 !== vs) && qs({
+                id: gs,
+                styleId: vs,
                 removes: [{
-                  index: [...vu(cF), uF]
+                  index: [...mb(Ms), bs]
                 }]
-              }), FF.apply(cF, AF)
+              }), ss.apply(Ms, Ys)
             }))
           })
-        })), nu((() => {
-          AF.CSSStyleSheet.prototype.insertRule = uF, AF.CSSStyleSheet.prototype.deleteRule = iF, bF && (AF.CSSStyleSheet.prototype.replace = bF), oF && (AF.CSSStyleSheet.prototype.replaceSync = oF), Object.entries(rF).forEach((FF => {
-            let [cF, IF] = FF;
-            IF.prototype.insertRule = GF[cF].insertRule, IF.prototype.deleteRule = GF[cF].deleteRule
+        })), eb((() => {
+          Ys.CSSStyleSheet.prototype.insertRule = bs, Ys.CSSStyleSheet.prototype.deleteRule = gs, vs && (Ys.CSSStyleSheet.prototype.replace = vs), Fs && (Ys.CSSStyleSheet.prototype.replaceSync = Fs), Object.entries(zs).forEach((ss => {
+            let [Ms, qs] = ss;
+            qs.prototype.insertRule = Xs[Ms].insertRule, qs.prototype.deleteRule = Xs[Ms].deleteRule
           }))
         }))
-      }(FF, {
-        win: IF
-      }), kF = ci(FF, FF.doc), QF = function(FF, cF) {
+      }(ss, {
+        win: qs
+      }), ds = Mg(ss, ss.doc), os = function(ss, Ms) {
         let {
-          styleDeclarationCb: IF,
-          mirror: KF,
-          ignoreCSSAttributes: sF,
-          stylesheetManager: AF
-        } = FF, {
-          win: uF
-        } = cF;
-        const iF = uF.CSSStyleDeclaration.prototype.setProperty;
-        uF.CSSStyleDeclaration.prototype.setProperty = new Proxy(iF, {
-          apply: nu(((FF, cF, uF) => {
-            var bF;
-            const [oF, rF, GF] = uF;
-            if (sF.has(oF)) return iF.apply(cF, [oF, rF, GF]);
+          styleDeclarationCb: qs,
+          mirror: Ps,
+          ignoreCSSAttributes: as,
+          stylesheetManager: Ys
+        } = ss, {
+          win: bs
+        } = Ms;
+        const gs = bs.CSSStyleDeclaration.prototype.setProperty;
+        bs.CSSStyleDeclaration.prototype.setProperty = new Proxy(gs, {
+          apply: eb(((ss, Ms, bs) => {
+            var vs;
+            const [Fs, zs, Xs] = bs;
+            if (as.has(Fs)) return gs.apply(Ms, [Fs, zs, Xs]);
             const {
-              id: kF,
-              styleId: QF
-            } = Fi(null == (bF = cF.parentRule) ? void 0 : bF.parentStyleSheet, KF, AF.styleMirror);
-            return (kF && -1 !== kF || QF && -1 !== QF) && IF({
-              id: kF,
-              styleId: QF,
+              id: ds,
+              styleId: os
+            } = sg(null == (vs = Ms.parentRule) ? void 0 : vs.parentStyleSheet, Ps, Ys.styleMirror);
+            return (ds && -1 !== ds || os && -1 !== os) && qs({
+              id: ds,
+              styleId: os,
               set: {
-                property: oF,
-                value: rF,
-                priority: GF
+                property: Fs,
+                value: zs,
+                priority: Xs
               },
-              index: vu(cF.parentRule)
-            }), FF.apply(cF, uF)
+              index: mb(Ms.parentRule)
+            }), ss.apply(Ms, bs)
           }))
         });
-        const bF = uF.CSSStyleDeclaration.prototype.removeProperty;
-        return uF.CSSStyleDeclaration.prototype.removeProperty = new Proxy(bF, {
-          apply: nu(((FF, cF, uF) => {
-            var iF;
-            const [oF] = uF;
-            if (sF.has(oF)) return bF.apply(cF, [oF]);
+        const vs = bs.CSSStyleDeclaration.prototype.removeProperty;
+        return bs.CSSStyleDeclaration.prototype.removeProperty = new Proxy(vs, {
+          apply: eb(((ss, Ms, bs) => {
+            var gs;
+            const [Fs] = bs;
+            if (as.has(Fs)) return vs.apply(Ms, [Fs]);
             const {
-              id: rF,
-              styleId: GF
-            } = Fi(null == (iF = cF.parentRule) ? void 0 : iF.parentStyleSheet, KF, AF.styleMirror);
-            return (rF && -1 !== rF || GF && -1 !== GF) && IF({
-              id: rF,
-              styleId: GF,
+              id: zs,
+              styleId: Xs
+            } = sg(null == (gs = Ms.parentRule) ? void 0 : gs.parentStyleSheet, Ps, Ys.styleMirror);
+            return (zs && -1 !== zs || Xs && -1 !== Xs) && qs({
+              id: zs,
+              styleId: Xs,
               remove: {
-                property: oF
+                property: Fs
               },
-              index: vu(cF.parentRule)
-            }), FF.apply(cF, uF)
+              index: mb(Ms.parentRule)
+            }), ss.apply(Ms, bs)
           }))
-        }), nu((() => {
-          uF.CSSStyleDeclaration.prototype.setProperty = iF, uF.CSSStyleDeclaration.prototype.removeProperty = bF
+        }), eb((() => {
+          bs.CSSStyleDeclaration.prototype.setProperty = gs, bs.CSSStyleDeclaration.prototype.removeProperty = vs
         }))
-      }(FF, {
-        win: IF
-      }), FF.collectFonts && (YF = function(FF) {
+      }(ss, {
+        win: qs
+      }), ss.collectFonts && (Bs = function(ss) {
         let {
-          fontCb: cF,
-          doc: IF
-        } = FF;
-        const KF = IF.defaultView;
-        if (!KF) return () => {};
-        const sF = [],
-          AF = new WeakMap,
-          uF = KF.FontFace;
-        KF.FontFace = function(FF, cF, IF) {
-          const KF = new uF(FF, cF, IF);
-          return AF.set(KF, {
-            family: FF,
-            buffer: "string" !== typeof cF,
-            descriptors: IF,
-            fontSource: "string" === typeof cF ? cF : JSON.stringify(Array.from(new Uint8Array(cF)))
-          }), KF
+          fontCb: Ms,
+          doc: qs
+        } = ss;
+        const Ps = qs.defaultView;
+        if (!Ps) return () => {};
+        const as = [],
+          Ys = new WeakMap,
+          bs = Ps.FontFace;
+        Ps.FontFace = function(ss, Ms, qs) {
+          const Ps = new bs(ss, Ms, qs);
+          return Ys.set(Ps, {
+            family: ss,
+            buffer: "string" !== typeof Ms,
+            descriptors: qs,
+            fontSource: "string" === typeof Ms ? Ms : JSON.stringify(Array.from(new Uint8Array(Ms)))
+          }), Ps
         };
-        const iF = WA(IF.fonts, "add", (function(FF) {
-          return function(IF) {
-            return setTimeout(nu((() => {
-              const FF = AF.get(IF);
-              FF && (cF(FF), AF.delete(IF))
-            })), 0), FF.apply(this, [IF])
+        const gs = jY(qs.fonts, "add", (function(ss) {
+          return function(qs) {
+            return setTimeout(eb((() => {
+              const ss = Ys.get(qs);
+              ss && (Ms(ss), Ys.delete(qs))
+            })), 0), ss.apply(this, [qs])
           }
         }));
-        return sF.push((() => {
-          KF.FontFace = uF
-        })), sF.push(iF), nu((() => {
-          sF.forEach((FF => FF()))
+        return as.push((() => {
+          Ps.FontFace = bs
+        })), as.push(gs), eb((() => {
+          as.forEach((ss => ss()))
         }))
-      }(FF)));
-      const zF = function(FF) {
+      }(ss)));
+      const Os = function(ss) {
           const {
-            doc: cF,
-            mirror: IF,
-            blockClass: KF,
-            blockSelector: sF,
-            selectionCb: AF
-          } = FF;
-          let uF = !0;
-          const iF = nu((() => {
-            const FF = cF.getSelection();
-            if (!FF || uF && (null == FF ? void 0 : FF.isCollapsed)) return;
-            uF = FF.isCollapsed || !1;
-            const iF = [],
-              bF = FF.rangeCount || 0;
-            for (let cF = 0; cF < bF; cF++) {
-              const AF = FF.getRangeAt(cF),
+            doc: Ms,
+            mirror: qs,
+            blockClass: Ps,
+            blockSelector: as,
+            selectionCb: Ys
+          } = ss;
+          let bs = !0;
+          const gs = eb((() => {
+            const ss = Ms.getSelection();
+            if (!ss || bs && (null == ss ? void 0 : ss.isCollapsed)) return;
+            bs = ss.isCollapsed || !1;
+            const gs = [],
+              vs = ss.rangeCount || 0;
+            for (let Ms = 0; Ms < vs; Ms++) {
+              const Ys = ss.getRangeAt(Ms),
                 {
-                  startContainer: uF,
-                  startOffset: bF,
-                  endContainer: oF,
-                  endOffset: rF
-                } = AF;
-              ou(uF, KF, sF, !0) || ou(oF, KF, sF, !0) || iF.push({
-                start: IF.getId(uF),
-                startOffset: bF,
-                end: IF.getId(oF),
-                endOffset: rF
+                  startContainer: bs,
+                  startOffset: vs,
+                  endContainer: Fs,
+                  endOffset: zs
+                } = Ys;
+              Fb(bs, Ps, as, !0) || Fb(Fs, Ps, as, !0) || gs.push({
+                start: qs.getId(bs),
+                startOffset: vs,
+                end: qs.getId(Fs),
+                endOffset: zs
               })
             }
-            AF({
-              xB: iF
+            Ys({
+              GJ: gs
             })
           }));
-          return iF(), Fu("selectionchange", iF)
-        }(FF),
-        BF = function(FF) {
+          return gs(), sb("selectionchange", gs)
+        }(ss),
+        is = function(ss) {
           let {
-            doc: cF,
-            customElementCb: IF
-          } = FF;
-          const KF = cF.defaultView;
-          return KF && KF.customElements ? WA(KF.customElements, "define", (function(FF) {
-            return function(cF, KF, sF) {
+            doc: Ms,
+            customElementCb: qs
+          } = ss;
+          const Ps = Ms.defaultView;
+          return Ps && Ps.customElements ? jY(Ps.customElements, "define", (function(ss) {
+            return function(Ms, Ps, as) {
               try {
-                IF({
+                qs({
                   define: {
-                    name: cF
+                    name: Ms
                   }
                 })
-              } catch (AF) {
-                console.warn(`Custom element callback failed for ${cF}`)
+              } catch (Ys) {
+                console.warn(`Custom element callback failed for ${Ms}`)
               }
-              return FF.apply(this, [cF, KF, sF])
+              return ss.apply(this, [Ms, Ps, as])
             }
           })) : () => {}
-        }(FF),
-        JF = [];
-      for (const SF of FF.plugins) JF.push(SF.observer(SF.callback, IF, SF.options));
-      return nu((() => {
-        Zu.forEach((FF => FF.reset())), null == KF || KF.disconnect(), sF(), AF(), uF(), iF(), bF(), oF(), rF(), GF(), kF(), QF(), YF(), zF(), BF(), JF.forEach((FF => FF()))
+        }(ss),
+        Ds = [];
+      for (const ts of ss.plugins) Ds.push(ts.observer(ts.callback, qs, ts.options));
+      return eb((() => {
+        hb.forEach((ss => ss.reset())), null == Ps || Ps.disconnect(), as(), Ys(), bs(), gs(), vs(), Fs(), zs(), Xs(), ds(), os(), Bs(), Os(), is(), Ds.forEach((ss => ss()))
       }))
     }
 
-    function Ki(FF) {
-      return "undefined" !== typeof window[FF]
+    function Pg(ss) {
+      return "undefined" !== typeof window[ss]
     }
 
-    function si(FF) {
-      return Boolean("undefined" !== typeof window[FF] && window[FF].prototype && "insertRule" in window[FF].prototype && "deleteRule" in window[FF].prototype)
+    function ag(ss) {
+      return Boolean("undefined" !== typeof window[ss] && window[ss].prototype && "insertRule" in window[ss].prototype && "deleteRule" in window[ss].prototype)
     }
-    class Ai {
-      constructor(FF) {
-        AF(this, "iframeIdToRemoteIdMap", new WeakMap), AF(this, "iframeRemoteIdToIdMap", new WeakMap), this.generateIdFn = FF
+    class Yg {
+      constructor(ss) {
+        Ys(this, "iframeIdToRemoteIdMap", new WeakMap), Ys(this, "iframeRemoteIdToIdMap", new WeakMap), this.generateIdFn = ss
       }
-      getId(FF, cF, IF, KF) {
-        const sF = IF || this.getIdToRemoteIdMap(FF),
-          AF = KF || this.getRemoteIdToIdMap(FF);
-        let uF = sF.get(cF);
-        return uF || (uF = this.generateIdFn(), sF.set(cF, uF), AF.set(uF, cF)), uF
+      getId(ss, Ms, qs, Ps) {
+        const as = qs || this.getIdToRemoteIdMap(ss),
+          Ys = Ps || this.getRemoteIdToIdMap(ss);
+        let bs = as.get(Ms);
+        return bs || (bs = this.generateIdFn(), as.set(Ms, bs), Ys.set(bs, Ms)), bs
       }
-      getIds(FF, cF) {
-        const IF = this.getIdToRemoteIdMap(FF),
-          KF = this.getRemoteIdToIdMap(FF);
-        return cF.map((cF => this.getId(FF, cF, IF, KF)))
+      getIds(ss, Ms) {
+        const qs = this.getIdToRemoteIdMap(ss),
+          Ps = this.getRemoteIdToIdMap(ss);
+        return Ms.map((Ms => this.getId(ss, Ms, qs, Ps)))
       }
-      getRemoteId(FF, cF, IF) {
-        const KF = IF || this.getRemoteIdToIdMap(FF);
-        if ("number" !== typeof cF) return cF;
-        const sF = KF.get(cF);
-        return sF || -1
+      getRemoteId(ss, Ms, qs) {
+        const Ps = qs || this.getRemoteIdToIdMap(ss);
+        if ("number" !== typeof Ms) return Ms;
+        const as = Ps.get(Ms);
+        return as || -1
       }
-      getRemoteIds(FF, cF) {
-        const IF = this.getRemoteIdToIdMap(FF);
-        return cF.map((cF => this.getRemoteId(FF, cF, IF)))
+      getRemoteIds(ss, Ms) {
+        const qs = this.getRemoteIdToIdMap(ss);
+        return Ms.map((Ms => this.getRemoteId(ss, Ms, qs)))
       }
-      reset(FF) {
-        if (!FF) return this.iframeIdToRemoteIdMap = new WeakMap, void(this.iframeRemoteIdToIdMap = new WeakMap);
-        this.iframeIdToRemoteIdMap.delete(FF), this.iframeRemoteIdToIdMap.delete(FF)
+      reset(ss) {
+        if (!ss) return this.iframeIdToRemoteIdMap = new WeakMap, void(this.iframeRemoteIdToIdMap = new WeakMap);
+        this.iframeIdToRemoteIdMap.delete(ss), this.iframeRemoteIdToIdMap.delete(ss)
       }
-      getIdToRemoteIdMap(FF) {
-        let cF = this.iframeIdToRemoteIdMap.get(FF);
-        return cF || (cF = new Map, this.iframeIdToRemoteIdMap.set(FF, cF)), cF
+      getIdToRemoteIdMap(ss) {
+        let Ms = this.iframeIdToRemoteIdMap.get(ss);
+        return Ms || (Ms = new Map, this.iframeIdToRemoteIdMap.set(ss, Ms)), Ms
       }
-      getRemoteIdToIdMap(FF) {
-        let cF = this.iframeRemoteIdToIdMap.get(FF);
-        return cF || (cF = new Map, this.iframeRemoteIdToIdMap.set(FF, cF)), cF
+      getRemoteIdToIdMap(ss) {
+        let Ms = this.iframeRemoteIdToIdMap.get(ss);
+        return Ms || (Ms = new Map, this.iframeRemoteIdToIdMap.set(ss, Ms)), Ms
       }
     }
-    class ui {
-      constructor(FF) {
-        AF(this, "iframes", new WeakMap), AF(this, "crossOriginIframeMap", new WeakMap), AF(this, "crossOriginIframeMirror", new Ai(ZF)), AF(this, "crossOriginIframeStyleMirror"), AF(this, "crossOriginIframeRootIdMap", new WeakMap), AF(this, "mirror"), AF(this, "mutationCb"), AF(this, "wrappedEmit"), AF(this, "loadListener"), AF(this, "stylesheetManager"), AF(this, "recordCrossOriginIframes"), this.mutationCb = FF.mutationCb, this.wrappedEmit = FF.wrappedEmit, this.stylesheetManager = FF.stylesheetManager, this.recordCrossOriginIframes = FF.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new Ai(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = FF.mirror, this.recordCrossOriginIframes && window.addEventListener("message", this.handleMessage.bind(this))
+    class bg {
+      constructor(ss) {
+        Ys(this, "iframes", new WeakMap), Ys(this, "crossOriginIframeMap", new WeakMap), Ys(this, "crossOriginIframeMirror", new Yg(Ns)), Ys(this, "crossOriginIframeStyleMirror"), Ys(this, "crossOriginIframeRootIdMap", new WeakMap), Ys(this, "mirror"), Ys(this, "mutationCb"), Ys(this, "wrappedEmit"), Ys(this, "loadListener"), Ys(this, "stylesheetManager"), Ys(this, "recordCrossOriginIframes"), this.mutationCb = ss.mutationCb, this.wrappedEmit = ss.wrappedEmit, this.stylesheetManager = ss.stylesheetManager, this.recordCrossOriginIframes = ss.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new Yg(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = ss.mirror, this.recordCrossOriginIframes && window.addEventListener("message", this.handleMessage.bind(this))
       }
-      addIframe(FF) {
-        this.iframes.set(FF, !0), FF.contentWindow && this.crossOriginIframeMap.set(FF.contentWindow, FF)
+      addIframe(ss) {
+        this.iframes.set(ss, !0), ss.contentWindow && this.crossOriginIframeMap.set(ss.contentWindow, ss)
       }
-      addLoadListener(FF) {
-        this.loadListener = FF
+      addLoadListener(ss) {
+        this.loadListener = ss
       }
-      attachIframe(FF, cF) {
-        var IF, KF;
+      attachIframe(ss, Ms) {
+        var qs, Ps;
         this.mutationCb({
           adds: [{
-            parentId: this.mirror.getId(FF),
+            parentId: this.mirror.getId(ss),
             nextId: null,
-            node: cF
+            node: Ms
           }],
           removes: [],
           texts: [],
           attributes: [],
           isAttachIframe: !0
-        }), this.recordCrossOriginIframes && (null == (IF = FF.contentWindow) || IF.addEventListener("message", this.handleMessage.bind(this))), null == (KF = this.loadListener) || KF.call(this, FF), FF.contentDocument && FF.contentDocument.adoptedStyleSheets && FF.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(FF.contentDocument.adoptedStyleSheets, this.mirror.getId(FF.contentDocument))
+        }), this.recordCrossOriginIframes && (null == (qs = ss.contentWindow) || qs.addEventListener("message", this.handleMessage.bind(this))), null == (Ps = this.loadListener) || Ps.call(this, ss), ss.contentDocument && ss.contentDocument.adoptedStyleSheets && ss.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(ss.contentDocument.adoptedStyleSheets, this.mirror.getId(ss.contentDocument))
       }
-      handleMessage(FF) {
-        const cF = FF;
-        if ("rrweb" !== cF.data.type || cF.origin !== cF.data.origin) return;
-        if (!FF.source) return;
-        const IF = this.crossOriginIframeMap.get(FF.source);
-        if (!IF) return;
-        const KF = this.transformCrossOriginEvent(IF, cF.data.event);
-        KF && this.wrappedEmit(KF, cF.data.isCheckout)
+      handleMessage(ss) {
+        const Ms = ss;
+        if ("rrweb" !== Ms.data.type || Ms.origin !== Ms.data.origin) return;
+        if (!ss.source) return;
+        const qs = this.crossOriginIframeMap.get(ss.source);
+        if (!qs) return;
+        const Ps = this.transformCrossOriginEvent(qs, Ms.data.event);
+        Ps && this.wrappedEmit(Ps, Ms.data.isCheckout)
       }
-      transformCrossOriginEvent(FF, cF) {
-        var IF;
-        switch (cF.type) {
-          case xu.FullSnapshot: {
-            this.crossOriginIframeMirror.reset(FF), this.crossOriginIframeStyleMirror.reset(FF), this.replaceIdOnNode(cF.data.node, FF);
-            const IF = cF.data.node.id;
-            return this.crossOriginIframeRootIdMap.set(FF, IF), this.patchRootIdOnNode(cF.data.node, IF), {
-              timestamp: cF.timestamp,
-              type: xu.IncrementalSnapshot,
+      transformCrossOriginEvent(ss, Ms) {
+        var qs;
+        switch (Ms.type) {
+          case Hb.FullSnapshot: {
+            this.crossOriginIframeMirror.reset(ss), this.crossOriginIframeStyleMirror.reset(ss), this.replaceIdOnNode(Ms.data.node, ss);
+            const qs = Ms.data.node.id;
+            return this.crossOriginIframeRootIdMap.set(ss, qs), this.patchRootIdOnNode(Ms.data.node, qs), {
+              timestamp: Ms.timestamp,
+              type: Hb.IncrementalSnapshot,
               data: {
-                source: au.Mutation,
+                source: Kb.Mutation,
                 adds: [{
-                  parentId: this.mirror.getId(FF),
+                  parentId: this.mirror.getId(ss),
                   nextId: null,
-                  node: cF.data.node
+                  node: Ms.data.node
                 }],
                 removes: [],
                 texts: [],
@@ -8257,315 +8257,315 @@ export const modules = {
               }
             }
           }
-          case xu.Meta:
-          case xu.Load:
-          case xu.DomContentLoaded:
+          case Hb.Meta:
+          case Hb.Load:
+          case Hb.DomContentLoaded:
             return !1;
-          case xu.Plugin:
-            return cF;
-          case xu.Custom:
-            return this.replaceIds(cF.data.payload, FF, ["id", "parentId", "previousId", "nextId"]), cF;
-          case xu.IncrementalSnapshot:
-            switch (cF.data.source) {
-              case au.Mutation:
-                return cF.data.adds.forEach((cF => {
-                  this.replaceIds(cF, FF, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(cF.node, FF);
-                  const IF = this.crossOriginIframeRootIdMap.get(FF);
-                  IF && this.patchRootIdOnNode(cF.node, IF)
-                })), cF.data.removes.forEach((cF => {
-                  this.replaceIds(cF, FF, ["parentId", "id"])
-                })), cF.data.attributes.forEach((cF => {
-                  this.replaceIds(cF, FF, ["id"])
-                })), cF.data.texts.forEach((cF => {
-                  this.replaceIds(cF, FF, ["id"])
-                })), cF;
-              case au.Drag:
-              case au.TouchMove:
-              case au.MouseMove:
-                return cF.data.positions.forEach((cF => {
-                  this.replaceIds(cF, FF, ["id"])
-                })), cF;
-              case au.ViewportResize:
+          case Hb.Plugin:
+            return Ms;
+          case Hb.Custom:
+            return this.replaceIds(Ms.data.payload, ss, ["id", "parentId", "previousId", "nextId"]), Ms;
+          case Hb.IncrementalSnapshot:
+            switch (Ms.data.source) {
+              case Kb.Mutation:
+                return Ms.data.adds.forEach((Ms => {
+                  this.replaceIds(Ms, ss, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(Ms.node, ss);
+                  const qs = this.crossOriginIframeRootIdMap.get(ss);
+                  qs && this.patchRootIdOnNode(Ms.node, qs)
+                })), Ms.data.removes.forEach((Ms => {
+                  this.replaceIds(Ms, ss, ["parentId", "id"])
+                })), Ms.data.attributes.forEach((Ms => {
+                  this.replaceIds(Ms, ss, ["id"])
+                })), Ms.data.texts.forEach((Ms => {
+                  this.replaceIds(Ms, ss, ["id"])
+                })), Ms;
+              case Kb.Drag:
+              case Kb.TouchMove:
+              case Kb.MouseMove:
+                return Ms.data.positions.forEach((Ms => {
+                  this.replaceIds(Ms, ss, ["id"])
+                })), Ms;
+              case Kb.ViewportResize:
                 return !1;
-              case au.MediaInteraction:
-              case au.MouseInteraction:
-              case au.Scroll:
-              case au.CanvasMutation:
-              case au.Input:
-                return this.replaceIds(cF.data, FF, ["id"]), cF;
-              case au.StyleSheetRule:
-              case au.StyleDeclaration:
-                return this.replaceIds(cF.data, FF, ["id"]), this.replaceStyleIds(cF.data, FF, ["styleId"]), cF;
-              case au.Font:
-                return cF;
-              case au.Selection:
-                return cF.data.xB.forEach((cF => {
-                  this.replaceIds(cF, FF, ["start", "end"])
-                })), cF;
-              case au.AdoptedStyleSheet:
-                return this.replaceIds(cF.data, FF, ["id"]), this.replaceStyleIds(cF.data, FF, ["styleIds"]), null == (IF = cF.data.styles) || IF.forEach((cF => {
-                  this.replaceStyleIds(cF, FF, ["styleId"])
-                })), cF
+              case Kb.MediaInteraction:
+              case Kb.MouseInteraction:
+              case Kb.Scroll:
+              case Kb.CanvasMutation:
+              case Kb.Input:
+                return this.replaceIds(Ms.data, ss, ["id"]), Ms;
+              case Kb.StyleSheetRule:
+              case Kb.StyleDeclaration:
+                return this.replaceIds(Ms.data, ss, ["id"]), this.replaceStyleIds(Ms.data, ss, ["styleId"]), Ms;
+              case Kb.Font:
+                return Ms;
+              case Kb.Selection:
+                return Ms.data.GJ.forEach((Ms => {
+                  this.replaceIds(Ms, ss, ["start", "end"])
+                })), Ms;
+              case Kb.AdoptedStyleSheet:
+                return this.replaceIds(Ms.data, ss, ["id"]), this.replaceStyleIds(Ms.data, ss, ["styleIds"]), null == (qs = Ms.data.styles) || qs.forEach((Ms => {
+                  this.replaceStyleIds(Ms, ss, ["styleId"])
+                })), Ms
             }
         }
         return !1
       }
-      replace(FF, cF, IF, KF) {
-        for (const sF of KF)(Array.isArray(cF[sF]) || "number" === typeof cF[sF]) && (Array.isArray(cF[sF]) ? cF[sF] = FF.getIds(IF, cF[sF]) : cF[sF] = FF.getId(IF, cF[sF]));
-        return cF
+      replace(ss, Ms, qs, Ps) {
+        for (const as of Ps)(Array.isArray(Ms[as]) || "number" === typeof Ms[as]) && (Array.isArray(Ms[as]) ? Ms[as] = ss.getIds(qs, Ms[as]) : Ms[as] = ss.getId(qs, Ms[as]));
+        return Ms
       }
-      replaceIds(FF, cF, IF) {
-        return this.replace(this.crossOriginIframeMirror, FF, cF, IF)
+      replaceIds(ss, Ms, qs) {
+        return this.replace(this.crossOriginIframeMirror, ss, Ms, qs)
       }
-      replaceStyleIds(FF, cF, IF) {
-        return this.replace(this.crossOriginIframeStyleMirror, FF, cF, IF)
+      replaceStyleIds(ss, Ms, qs) {
+        return this.replace(this.crossOriginIframeStyleMirror, ss, Ms, qs)
       }
-      replaceIdOnNode(FF, cF) {
-        this.replaceIds(FF, cF, ["id", "rootId"]), "childNodes" in FF && FF.childNodes.forEach((FF => {
-          this.replaceIdOnNode(FF, cF)
+      replaceIdOnNode(ss, Ms) {
+        this.replaceIds(ss, Ms, ["id", "rootId"]), "childNodes" in ss && ss.childNodes.forEach((ss => {
+          this.replaceIdOnNode(ss, Ms)
         }))
       }
-      patchRootIdOnNode(FF, cF) {
-        FF.type === yu.Document || FF.rootId || (FF.rootId = cF), "childNodes" in FF && FF.childNodes.forEach((FF => {
-          this.patchRootIdOnNode(FF, cF)
+      patchRootIdOnNode(ss, Ms) {
+        ss.type === Tb.Document || ss.rootId || (ss.rootId = Ms), "childNodes" in ss && ss.childNodes.forEach((ss => {
+          this.patchRootIdOnNode(ss, Ms)
         }))
       }
     }
-    class ii {
-      constructor(FF) {
-        AF(this, "shadowDoms", new WeakSet), AF(this, "mutationCb"), AF(this, "scrollCb"), AF(this, "bypassOptions"), AF(this, "mirror"), AF(this, "restoreHandlers", []), this.mutationCb = FF.mutationCb, this.scrollCb = FF.scrollCb, this.bypassOptions = FF.bypassOptions, this.mirror = FF.mirror, this.init()
+    class gg {
+      constructor(ss) {
+        Ys(this, "shadowDoms", new WeakSet), Ys(this, "mutationCb"), Ys(this, "scrollCb"), Ys(this, "bypassOptions"), Ys(this, "mirror"), Ys(this, "restoreHandlers", []), this.mutationCb = ss.mutationCb, this.scrollCb = ss.scrollCb, this.bypassOptions = ss.bypassOptions, this.mirror = ss.mirror, this.init()
       }
       init() {
         this.reset(), this.patchAttachShadow(Element, document)
       }
-      addShadowRoot(FF, cF) {
-        if (!pF(FF)) return;
-        if (this.shadowDoms.has(FF)) return;
-        this.shadowDoms.add(FF);
-        const [IF] = Nu({
+      addShadowRoot(ss, Ms) {
+        if (!Qs(ss)) return;
+        if (this.shadowDoms.has(ss)) return;
+        this.shadowDoms.add(ss);
+        const [qs] = ub({
           ...this.bypassOptions,
-          doc: cF,
+          doc: Ms,
           mutationCb: this.mutationCb,
           mirror: this.mirror,
           shadowDomManager: this
-        }, FF);
-        this.restoreHandlers.push((() => IF.disconnect())), this.restoreHandlers.push(Eu({
+        }, ss);
+        this.restoreHandlers.push((() => qs.disconnect())), this.restoreHandlers.push(wb({
           ...this.bypassOptions,
           scrollCb: this.scrollCb,
-          doc: FF,
+          doc: ss,
           mirror: this.mirror
         })), setTimeout((() => {
-          FF.adoptedStyleSheets && FF.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(FF.adoptedStyleSheets, this.mirror.getId(vA.host(FF))), this.restoreHandlers.push(ci({
+          ss.adoptedStyleSheets && ss.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(ss.adoptedStyleSheets, this.mirror.getId(mY.host(ss))), this.restoreHandlers.push(Mg({
             mirror: this.mirror,
             stylesheetManager: this.bypassOptions.stylesheetManager
-          }, FF))
+          }, ss))
         }), 0)
       }
-      observeAttachShadow(FF) {
-        FF.contentWindow && FF.contentDocument && this.patchAttachShadow(FF.contentWindow.Element, FF.contentDocument)
+      observeAttachShadow(ss) {
+        ss.contentWindow && ss.contentDocument && this.patchAttachShadow(ss.contentWindow.Element, ss.contentDocument)
       }
-      patchAttachShadow(FF, cF) {
-        const IF = this;
-        this.restoreHandlers.push(WA(FF.prototype, "attachShadow", (function(FF) {
-          return function(KF) {
-            const sF = FF.call(this, KF),
-              AF = vA.shadowRoot(this);
-            return AF && Cu(this) && IF.addShadowRoot(AF, cF), sF
+      patchAttachShadow(ss, Ms) {
+        const qs = this;
+        this.restoreHandlers.push(jY(ss.prototype, "attachShadow", (function(ss) {
+          return function(Ps) {
+            const as = ss.call(this, Ps),
+              Ys = mY.shadowRoot(this);
+            return Ys && pb(this) && qs.addShadowRoot(Ys, Ms), as
           }
         })))
       }
       reset() {
-        this.restoreHandlers.forEach((FF => {
+        this.restoreHandlers.forEach((ss => {
           try {
-            FF()
-          } catch (cF) {}
+            ss()
+          } catch (Ms) {}
         })), this.restoreHandlers = [], this.shadowDoms = new WeakSet
       }
     }
-    for (var bi = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", oi = "undefined" === typeof Uint8Array ? [] : new Uint8Array(256), ri = 0; ri < 64; ri++) oi[bi.charCodeAt(ri)] = ri;
-    const Gi = new Map;
-    const ki = (FF, cF, IF) => {
-      if (!FF || !zi(FF, cF) && "object" !== typeof FF) return;
-      const KF = function(FF, cF) {
-        let IF = Gi.get(FF);
-        return IF || (IF = new Map, Gi.set(FF, IF)), IF.has(cF) || IF.set(cF, []), IF.get(cF)
-      }(IF, FF.constructor.name);
-      let sF = KF.indexOf(FF);
-      return -1 === sF && (sF = KF.length, KF.push(FF)), sF
+    for (var vg = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", Fg = "undefined" === typeof Uint8Array ? [] : new Uint8Array(256), zg = 0; zg < 64; zg++) Fg[vg.charCodeAt(zg)] = zg;
+    const Xg = new Map;
+    const dg = (ss, Ms, qs) => {
+      if (!ss || !Og(ss, Ms) && "object" !== typeof ss) return;
+      const Ps = function(ss, Ms) {
+        let qs = Xg.get(ss);
+        return qs || (qs = new Map, Xg.set(ss, qs)), qs.has(Ms) || qs.set(Ms, []), qs.get(Ms)
+      }(qs, ss.constructor.name);
+      let as = Ps.indexOf(ss);
+      return -1 === as && (as = Ps.length, Ps.push(ss)), as
     };
 
-    function Qi(FF, cF, IF) {
-      if (FF instanceof Array) return FF.map((FF => Qi(FF, cF, IF)));
-      if (null === FF) return FF;
-      if (FF instanceof Float32Array || FF instanceof Float64Array || FF instanceof Int32Array || FF instanceof Uint32Array || FF instanceof Uint8Array || FF instanceof Uint16Array || FF instanceof Int16Array || FF instanceof Int8Array || FF instanceof Uint8ClampedArray) {
+    function og(ss, Ms, qs) {
+      if (ss instanceof Array) return ss.map((ss => og(ss, Ms, qs)));
+      if (null === ss) return ss;
+      if (ss instanceof Float32Array || ss instanceof Float64Array || ss instanceof Int32Array || ss instanceof Uint32Array || ss instanceof Uint8Array || ss instanceof Uint16Array || ss instanceof Int16Array || ss instanceof Int8Array || ss instanceof Uint8ClampedArray) {
         return {
-          rr_type: FF.constructor.name,
-          args: [Object.values(FF)]
+          rr_type: ss.constructor.name,
+          args: [Object.values(ss)]
         }
       }
-      if (FF instanceof ArrayBuffer) {
+      if (ss instanceof ArrayBuffer) {
         return {
-          rr_type: FF.constructor.name,
-          base64: function(FF) {
-            var cF, IF = new Uint8Array(FF),
-              KF = IF.length,
-              sF = "";
-            for (cF = 0; cF < KF; cF += 3) sF += bi[IF[cF] >> 2], sF += bi[(3 & IF[cF]) << 4 | IF[cF + 1] >> 4], sF += bi[(15 & IF[cF + 1]) << 2 | IF[cF + 2] >> 6], sF += bi[63 & IF[cF + 2]];
-            return KF % 3 === 2 ? sF = sF.substring(0, sF.length - 1) + "=" : KF % 3 === 1 && (sF = sF.substring(0, sF.length - 2) + "=="), sF
-          }(FF)
+          rr_type: ss.constructor.name,
+          base64: function(ss) {
+            var Ms, qs = new Uint8Array(ss),
+              Ps = qs.length,
+              as = "";
+            for (Ms = 0; Ms < Ps; Ms += 3) as += vg[qs[Ms] >> 2], as += vg[(3 & qs[Ms]) << 4 | qs[Ms + 1] >> 4], as += vg[(15 & qs[Ms + 1]) << 2 | qs[Ms + 2] >> 6], as += vg[63 & qs[Ms + 2]];
+            return Ps % 3 === 2 ? as = as.substring(0, as.length - 1) + "=" : Ps % 3 === 1 && (as = as.substring(0, as.length - 2) + "=="), as
+          }(ss)
         }
       }
-      if (FF instanceof DataView) {
+      if (ss instanceof DataView) {
         return {
-          rr_type: FF.constructor.name,
-          args: [Qi(FF.buffer, cF, IF), FF.byteOffset, FF.byteLength]
+          rr_type: ss.constructor.name,
+          args: [og(ss.buffer, Ms, qs), ss.byteOffset, ss.byteLength]
         }
       }
-      if (FF instanceof HTMLImageElement) {
-        const cF = FF.constructor.name,
+      if (ss instanceof HTMLImageElement) {
+        const Ms = ss.constructor.name,
           {
-            src: IF
-          } = FF;
+            src: qs
+          } = ss;
         return {
-          rr_type: cF,
-          src: IF
+          rr_type: Ms,
+          src: qs
         }
       }
-      if (FF instanceof HTMLCanvasElement) {
+      if (ss instanceof HTMLCanvasElement) {
         return {
           rr_type: "HTMLImageElement",
-          src: FF.toDataURL()
+          src: ss.toDataURL()
         }
       }
-      if (FF instanceof ImageData) {
+      if (ss instanceof ImageData) {
         return {
-          rr_type: FF.constructor.name,
-          args: [Qi(FF.data, cF, IF), FF.width, FF.height]
+          rr_type: ss.constructor.name,
+          args: [og(ss.data, Ms, qs), ss.width, ss.height]
         }
       }
-      if (zi(FF, cF) || "object" === typeof FF) {
+      if (Og(ss, Ms) || "object" === typeof ss) {
         return {
-          rr_type: FF.constructor.name,
-          index: ki(FF, cF, IF)
+          rr_type: ss.constructor.name,
+          index: dg(ss, Ms, qs)
         }
       }
-      return FF
+      return ss
     }
-    const Yi = (FF, cF, IF) => FF.map((FF => Qi(FF, cF, IF))),
-      zi = (FF, cF) => {
-        const IF = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((FF => "function" === typeof cF[FF]));
-        return Boolean(IF.find((IF => FF instanceof cF[IF])))
+    const Bg = (ss, Ms, qs) => ss.map((ss => og(ss, Ms, qs))),
+      Og = (ss, Ms) => {
+        const qs = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((ss => "function" === typeof Ms[ss]));
+        return Boolean(qs.find((qs => ss instanceof Ms[qs])))
       };
 
-    function Bi(FF, cF, IF, KF) {
-      const sF = [];
+    function Jg(ss, Ms, qs, Ps) {
+      const as = [];
       try {
-        const AF = WA(FF.HTMLCanvasElement.prototype, "getContext", (function(FF) {
-          return function(sF) {
-            for (var AF = arguments.length, uF = new Array(AF > 1 ? AF - 1 : 0), iF = 1; iF < AF; iF++) uF[iF - 1] = arguments[iF];
-            if (!ou(this, cF, IF, !0)) {
-              const FF = function(FF) {
-                return "experimental-webgl" === FF ? "webgl" : FF
-              }(sF);
-              if ("__context" in this || (this.__context = FF), KF && ["webgl", "webgl2"].includes(FF))
-                if (uF[0] && "object" === typeof uF[0]) {
-                  const FF = uF[0];
-                  FF.preserveDrawingBuffer || (FF.preserveDrawingBuffer = !0)
-                } else uF.splice(0, 1, {
+        const Ys = jY(ss.HTMLCanvasElement.prototype, "getContext", (function(ss) {
+          return function(as) {
+            for (var Ys = arguments.length, bs = new Array(Ys > 1 ? Ys - 1 : 0), gs = 1; gs < Ys; gs++) bs[gs - 1] = arguments[gs];
+            if (!Fb(this, Ms, qs, !0)) {
+              const ss = function(ss) {
+                return "experimental-webgl" === ss ? "webgl" : ss
+              }(as);
+              if ("__context" in this || (this.__context = ss), Ps && ["webgl", "webgl2"].includes(ss))
+                if (bs[0] && "object" === typeof bs[0]) {
+                  const ss = bs[0];
+                  ss.preserveDrawingBuffer || (ss.preserveDrawingBuffer = !0)
+                } else bs.splice(0, 1, {
                   preserveDrawingBuffer: !0
                 })
             }
-            return FF.apply(this, [sF, ...uF])
+            return ss.apply(this, [as, ...bs])
           }
         }));
-        sF.push(AF)
+        as.push(Ys)
       } catch {
         console.error("failed to patch HTMLCanvasElement.prototype.getContext")
       }
       return () => {
-        sF.forEach((FF => FF()))
+        as.forEach((ss => ss()))
       }
     }
 
-    function Ji(FF, cF, IF, KF, sF, AF) {
-      const uF = [],
-        iF = Object.getOwnPropertyNames(FF);
-      for (const bF of iF)
-        if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(bF)) try {
-          if ("function" !== typeof FF[bF]) continue;
-          const iF = WA(FF, bF, (function(FF) {
+    function ig(ss, Ms, qs, Ps, as, Ys) {
+      const bs = [],
+        gs = Object.getOwnPropertyNames(ss);
+      for (const vs of gs)
+        if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(vs)) try {
+          if ("function" !== typeof ss[vs]) continue;
+          const gs = jY(ss, vs, (function(ss) {
             return function() {
-              for (var uF = arguments.length, iF = new Array(uF), oF = 0; oF < uF; oF++) iF[oF] = arguments[oF];
-              const rF = FF.apply(this, iF);
-              if (ki(rF, AF, this), "tagName" in this.canvas && !ou(this.canvas, KF, sF, !0)) {
-                const FF = Yi(iF, AF, this),
-                  KF = {
-                    type: cF,
-                    property: bF,
-                    args: FF
+              for (var bs = arguments.length, gs = new Array(bs), Fs = 0; Fs < bs; Fs++) gs[Fs] = arguments[Fs];
+              const zs = ss.apply(this, gs);
+              if (dg(zs, Ys, this), "tagName" in this.canvas && !Fb(this.canvas, Ps, as, !0)) {
+                const ss = Bg(gs, Ys, this),
+                  Ps = {
+                    type: Ms,
+                    property: vs,
+                    args: ss
                   };
-                IF(this.canvas, KF)
+                qs(this.canvas, Ps)
               }
-              return rF
+              return zs
             }
           }));
-          uF.push(iF)
+          bs.push(gs)
         } catch {
-          const KF = su(FF, bF, {
-            set(FF) {
-              IF(this.canvas, {
-                type: cF,
-                property: bF,
-                args: [FF],
+          const Ps = ab(ss, vs, {
+            set(ss) {
+              qs(this.canvas, {
+                type: Ms,
+                property: vs,
+                args: [ss],
                 setter: !0
               })
             }
           });
-          uF.push(KF)
+          bs.push(Ps)
         }
-      return uF
+      return bs
     }
-    const Si = '(function() {\n  "use strict";\n  var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n  var lookup = typeof Uint8Array === "undefined" ? [] : new Uint8Array(256);\n  for (var i = 0; i < chars.length; i++) {\n    lookup[chars.charCodeAt(i)] = i;\n  }\n  var encode = function(arraybuffer) {\n    var bytes = new Uint8Array(arraybuffer), i2, len = bytes.length, base64 = "";\n    for (i2 = 0; i2 < len; i2 += 3) {\n      base64 += chars[bytes[i2] >> 2];\n      base64 += chars[(bytes[i2] & 3) << 4 | bytes[i2 + 1] >> 4];\n      base64 += chars[(bytes[i2 + 1] & 15) << 2 | bytes[i2 + 2] >> 6];\n      base64 += chars[bytes[i2 + 2] & 63];\n    }\n    if (len % 3 === 2) {\n      base64 = base64.substring(0, base64.length - 1) + "=";\n    } else if (len % 3 === 1) {\n      base64 = base64.substring(0, base64.length - 2) + "==";\n    }\n    return base64;\n  };\n  const lastBlobMap = /* @__PURE__ */ new Map();\n  const transparentBlobMap = /* @__PURE__ */ new Map();\n  async function getTransparentBlobFor(width, height, dataURLOptions) {\n    const id = `${width}-${height}`;\n    if ("OffscreenCanvas" in globalThis) {\n      if (transparentBlobMap.has(id)) return transparentBlobMap.get(id);\n      const offscreen = new OffscreenCanvas(width, height);\n      offscreen.getContext("2d");\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      transparentBlobMap.set(id, base64);\n      return base64;\n    } else {\n      return "";\n    }\n  }\n  const worker = self;\n  worker.onmessage = async function(e) {\n    if ("OffscreenCanvas" in globalThis) {\n      const { id, bitmap, width, height, dataURLOptions } = e.data;\n      const transparentBase64 = getTransparentBlobFor(\n        width,\n        height,\n        dataURLOptions\n      );\n      const offscreen = new OffscreenCanvas(width, height);\n      const ctx = offscreen.getContext("2d");\n      ctx.drawImage(bitmap, 0, 0);\n      bitmap.close();\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const type = blob.type;\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      if (!lastBlobMap.has(id) && await transparentBase64 === base64) {\n        lastBlobMap.set(id, base64);\n        return worker.postMessage({ id });\n      }\n      if (lastBlobMap.get(id) === base64) return worker.postMessage({ id });\n      worker.postMessage({\n        id,\n        type,\n        base64,\n        width,\n        height\n      });\n      lastBlobMap.set(id, base64);\n    } else {\n      return worker.postMessage({ id: e.data.id });\n    }\n  };\n})();\n//# sourceMappingURL=image-bitmap-data-url-worker-IJpC7g_b.js.map\n',
-      Vi = "undefined" !== typeof self && self.Blob && new Blob([Si], {
+    const Dg = '(function() {\n  "use strict";\n  var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n  var lookup = typeof Uint8Array === "undefined" ? [] : new Uint8Array(256);\n  for (var i = 0; i < chars.length; i++) {\n    lookup[chars.charCodeAt(i)] = i;\n  }\n  var encode = function(arraybuffer) {\n    var bytes = new Uint8Array(arraybuffer), i2, len = bytes.length, base64 = "";\n    for (i2 = 0; i2 < len; i2 += 3) {\n      base64 += chars[bytes[i2] >> 2];\n      base64 += chars[(bytes[i2] & 3) << 4 | bytes[i2 + 1] >> 4];\n      base64 += chars[(bytes[i2 + 1] & 15) << 2 | bytes[i2 + 2] >> 6];\n      base64 += chars[bytes[i2 + 2] & 63];\n    }\n    if (len % 3 === 2) {\n      base64 = base64.substring(0, base64.length - 1) + "=";\n    } else if (len % 3 === 1) {\n      base64 = base64.substring(0, base64.length - 2) + "==";\n    }\n    return base64;\n  };\n  const lastBlobMap = /* @__PURE__ */ new Map();\n  const transparentBlobMap = /* @__PURE__ */ new Map();\n  async function getTransparentBlobFor(width, height, dataURLOptions) {\n    const id = `${width}-${height}`;\n    if ("OffscreenCanvas" in globalThis) {\n      if (transparentBlobMap.has(id)) return transparentBlobMap.get(id);\n      const offscreen = new OffscreenCanvas(width, height);\n      offscreen.getContext("2d");\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      transparentBlobMap.set(id, base64);\n      return base64;\n    } else {\n      return "";\n    }\n  }\n  const worker = self;\n  worker.onmessage = async function(e) {\n    if ("OffscreenCanvas" in globalThis) {\n      const { id, bitmap, width, height, dataURLOptions } = e.data;\n      const transparentBase64 = getTransparentBlobFor(\n        width,\n        height,\n        dataURLOptions\n      );\n      const offscreen = new OffscreenCanvas(width, height);\n      const ctx = offscreen.getContext("2d");\n      ctx.drawImage(bitmap, 0, 0);\n      bitmap.close();\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const type = blob.type;\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      if (!lastBlobMap.has(id) && await transparentBase64 === base64) {\n        lastBlobMap.set(id, base64);\n        return worker.postMessage({ id });\n      }\n      if (lastBlobMap.get(id) === base64) return worker.postMessage({ id });\n      worker.postMessage({\n        id,\n        type,\n        base64,\n        width,\n        height\n      });\n      lastBlobMap.set(id, base64);\n    } else {\n      return worker.postMessage({ id: e.data.id });\n    }\n  };\n})();\n//# sourceMappingURL=image-bitmap-data-url-worker-IJpC7g_b.js.map\n',
+      tg = "undefined" !== typeof self && self.Blob && new Blob([Dg], {
         type: "text/javascript;charset=utf-8"
       });
 
-    function ti(FF) {
-      let cF;
+    function Gg(ss) {
+      let Ms;
       try {
-        if (cF = Vi && (self.URL || self.webkitURL).createObjectURL(Vi), !cF) throw "";
-        const IF = new Worker(cF, {
-          name: null == FF ? void 0 : FF.name
+        if (Ms = tg && (self.URL || self.webkitURL).createObjectURL(tg), !Ms) throw "";
+        const qs = new Worker(Ms, {
+          name: null == ss ? void 0 : ss.name
         });
-        return IF.addEventListener("error", (() => {
-          (self.URL || self.webkitURL).revokeObjectURL(cF)
-        })), IF
-      } catch (IF) {
-        return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(Si), {
-          name: null == FF ? void 0 : FF.name
+        return qs.addEventListener("error", (() => {
+          (self.URL || self.webkitURL).revokeObjectURL(Ms)
+        })), qs
+      } catch (qs) {
+        return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(Dg), {
+          name: null == ss ? void 0 : ss.name
         })
       } finally {
-        cF && (self.URL || self.webkitURL).revokeObjectURL(cF)
+        Ms && (self.URL || self.webkitURL).revokeObjectURL(Ms)
       }
     }
-    class Ri {
-      constructor(FF) {
-        AF(this, "pendingCanvasMutations", new Map), AF(this, "rafStamps", {
+    class Zg {
+      constructor(ss) {
+        Ys(this, "pendingCanvasMutations", new Map), Ys(this, "rafStamps", {
           latestId: 0,
           invokeId: null
-        }), AF(this, "mirror"), AF(this, "mutationCb"), AF(this, "resetObservers"), AF(this, "frozen", !1), AF(this, "locked", !1), AF(this, "processMutation", ((FF, cF) => {
-          !(this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId) && this.rafStamps.invokeId || (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(FF) || this.pendingCanvasMutations.set(FF, []), this.pendingCanvasMutations.get(FF).push(cF)
+        }), Ys(this, "mirror"), Ys(this, "mutationCb"), Ys(this, "resetObservers"), Ys(this, "frozen", !1), Ys(this, "locked", !1), Ys(this, "processMutation", ((ss, Ms) => {
+          !(this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId) && this.rafStamps.invokeId || (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(ss) || this.pendingCanvasMutations.set(ss, []), this.pendingCanvasMutations.get(ss).push(Ms)
         }));
         const {
-          sampling: cF = "all",
-          win: IF,
-          blockClass: KF,
-          blockSelector: sF,
-          recordCanvas: uF,
-          dataURLOptions: iF
-        } = FF;
-        this.mutationCb = FF.mutationCb, this.mirror = FF.mirror, uF && "all" === cF && this.initCanvasMutationObserver(IF, KF, sF), uF && "number" === typeof cF && this.initCanvasFPSObserver(cF, IF, KF, sF, {
-          dataURLOptions: iF
+          sampling: Ms = "all",
+          win: qs,
+          blockClass: Ps,
+          blockSelector: as,
+          recordCanvas: bs,
+          dataURLOptions: gs
+        } = ss;
+        this.mutationCb = ss.mutationCb, this.mirror = ss.mirror, bs && "all" === Ms && this.initCanvasMutationObserver(qs, Ps, as), bs && "number" === typeof Ms && this.initCanvasFPSObserver(Ms, qs, Ps, as, {
+          dataURLOptions: gs
         })
       }
       reset() {
@@ -8583,27 +8583,27 @@ export const modules = {
       unlock() {
         this.locked = !1
       }
-      initCanvasFPSObserver(FF, cF, IF, KF, sF) {
-        const AF = Bi(cF, IF, KF, !0),
-          uF = new Map,
-          iF = new ti;
-        iF.onmessage = FF => {
+      initCanvasFPSObserver(ss, Ms, qs, Ps, as) {
+        const Ys = Jg(Ms, qs, Ps, !0),
+          bs = new Map,
+          gs = new Gg;
+        gs.onmessage = ss => {
           const {
-            id: cF
-          } = FF.data;
-          if (uF.set(cF, !1), !("base64" in FF.data)) return;
+            id: Ms
+          } = ss.data;
+          if (bs.set(Ms, !1), !("base64" in ss.data)) return;
           const {
-            base64: IF,
-            type: KF,
-            width: sF,
-            height: AF
-          } = FF.data;
+            base64: qs,
+            type: Ps,
+            width: as,
+            height: Ys
+          } = ss.data;
           this.mutationCb({
-            id: cF,
-            type: Tu["2D"],
+            id: Ms,
+            type: kb["2D"],
             commands: [{
               property: "clearRect",
-              args: [0, 0, sF, AF]
+              args: [0, 0, as, Ys]
             }, {
               property: "drawImage",
               args: [{
@@ -8612,245 +8612,245 @@ export const modules = {
                   rr_type: "Blob",
                   data: [{
                     rr_type: "ArrayBuffer",
-                    base64: IF
+                    base64: qs
                   }],
-                  type: KF
+                  type: Ps
                 }]
               }, 0, 0]
             }]
           })
         };
-        const bF = 1e3 / FF;
-        let oF, rF = 0;
-        const GF = FF => {
-          rF && FF - rF < bF || (rF = FF, (() => {
-            const FF = [];
-            return cF.document.querySelectorAll("canvas").forEach((cF => {
-              ou(cF, IF, KF, !0) || FF.push(cF)
-            })), FF
-          })().forEach((async FF => {
-            var cF;
-            const IF = this.mirror.getId(FF);
-            if (uF.get(IF)) return;
-            if (0 === FF.width || 0 === FF.height) return;
-            if (uF.set(IF, !0), ["webgl", "webgl2"].includes(FF.__context)) {
-              const IF = FF.getContext(FF.__context);
-              !1 === (null == (cF = null == IF ? void 0 : IF.getContextAttributes()) ? void 0 : cF.preserveDrawingBuffer) && IF.clear(IF.COLOR_BUFFER_BIT)
+        const vs = 1e3 / ss;
+        let Fs, zs = 0;
+        const Xs = ss => {
+          zs && ss - zs < vs || (zs = ss, (() => {
+            const ss = [];
+            return Ms.document.querySelectorAll("canvas").forEach((Ms => {
+              Fb(Ms, qs, Ps, !0) || ss.push(Ms)
+            })), ss
+          })().forEach((async ss => {
+            var Ms;
+            const qs = this.mirror.getId(ss);
+            if (bs.get(qs)) return;
+            if (0 === ss.width || 0 === ss.height) return;
+            if (bs.set(qs, !0), ["webgl", "webgl2"].includes(ss.__context)) {
+              const qs = ss.getContext(ss.__context);
+              !1 === (null == (Ms = null == qs ? void 0 : qs.getContextAttributes()) ? void 0 : Ms.preserveDrawingBuffer) && qs.clear(qs.COLOR_BUFFER_BIT)
             }
-            const KF = await createImageBitmap(FF);
-            iF.postMessage({
-              id: IF,
-              bitmap: KF,
-              width: FF.width,
-              height: FF.height,
-              dataURLOptions: sF.dataURLOptions
-            }, [KF])
-          }))), oF = requestAnimationFrame(GF)
+            const Ps = await createImageBitmap(ss);
+            gs.postMessage({
+              id: qs,
+              bitmap: Ps,
+              width: ss.width,
+              height: ss.height,
+              dataURLOptions: as.dataURLOptions
+            }, [Ps])
+          }))), Fs = requestAnimationFrame(Xs)
         };
-        oF = requestAnimationFrame(GF), this.resetObservers = () => {
-          AF(), cancelAnimationFrame(oF)
+        Fs = requestAnimationFrame(Xs), this.resetObservers = () => {
+          Ys(), cancelAnimationFrame(Fs)
         }
       }
-      initCanvasMutationObserver(FF, cF, IF) {
+      initCanvasMutationObserver(ss, Ms, qs) {
         this.startRAFTimestamping(), this.startPendingCanvasMutationFlusher();
-        const KF = Bi(FF, cF, IF, !1),
-          sF = function(FF, cF, IF, KF) {
-            const sF = [],
-              AF = Object.getOwnPropertyNames(cF.CanvasRenderingContext2D.prototype);
-            for (const uF of AF) try {
-              if ("function" !== typeof cF.CanvasRenderingContext2D.prototype[uF]) continue;
-              const AF = WA(cF.CanvasRenderingContext2D.prototype, uF, (function(sF) {
+        const Ps = Jg(ss, Ms, qs, !1),
+          as = function(ss, Ms, qs, Ps) {
+            const as = [],
+              Ys = Object.getOwnPropertyNames(Ms.CanvasRenderingContext2D.prototype);
+            for (const bs of Ys) try {
+              if ("function" !== typeof Ms.CanvasRenderingContext2D.prototype[bs]) continue;
+              const Ys = jY(Ms.CanvasRenderingContext2D.prototype, bs, (function(as) {
                 return function() {
-                  for (var AF = arguments.length, iF = new Array(AF), bF = 0; bF < AF; bF++) iF[bF] = arguments[bF];
-                  return ou(this.canvas, IF, KF, !0) || setTimeout((() => {
-                    const IF = Yi(iF, cF, this);
-                    FF(this.canvas, {
-                      type: Tu["2D"],
-                      property: uF,
-                      args: IF
+                  for (var Ys = arguments.length, gs = new Array(Ys), vs = 0; vs < Ys; vs++) gs[vs] = arguments[vs];
+                  return Fb(this.canvas, qs, Ps, !0) || setTimeout((() => {
+                    const qs = Bg(gs, Ms, this);
+                    ss(this.canvas, {
+                      type: kb["2D"],
+                      property: bs,
+                      args: qs
                     })
-                  }), 0), sF.apply(this, iF)
+                  }), 0), as.apply(this, gs)
                 }
               }));
-              sF.push(AF)
+              as.push(Ys)
             } catch {
-              const IF = su(cF.CanvasRenderingContext2D.prototype, uF, {
-                set(cF) {
-                  FF(this.canvas, {
-                    type: Tu["2D"],
-                    property: uF,
-                    args: [cF],
+              const qs = ab(Ms.CanvasRenderingContext2D.prototype, bs, {
+                set(Ms) {
+                  ss(this.canvas, {
+                    type: kb["2D"],
+                    property: bs,
+                    args: [Ms],
                     setter: !0
                   })
                 }
               });
-              sF.push(IF)
+              as.push(qs)
             }
             return () => {
-              sF.forEach((FF => FF()))
+              as.forEach((ss => ss()))
             }
-          }(this.processMutation.bind(this), FF, cF, IF),
-          AF = function(FF, cF, IF, KF) {
-            const sF = [];
-            return "undefined" !== typeof cF.WebGLRenderingContext && sF.push(...Ji(cF.WebGLRenderingContext.prototype, Tu.WebGL, FF, IF, KF, cF)), "undefined" !== typeof cF.WebGL2RenderingContext && sF.push(...Ji(cF.WebGL2RenderingContext.prototype, Tu.WebGL2, FF, IF, KF, cF)), () => {
-              sF.forEach((FF => FF()))
+          }(this.processMutation.bind(this), ss, Ms, qs),
+          Ys = function(ss, Ms, qs, Ps) {
+            const as = [];
+            return "undefined" !== typeof Ms.WebGLRenderingContext && as.push(...ig(Ms.WebGLRenderingContext.prototype, kb.WebGL, ss, qs, Ps, Ms)), "undefined" !== typeof Ms.WebGL2RenderingContext && as.push(...ig(Ms.WebGL2RenderingContext.prototype, kb.WebGL2, ss, qs, Ps, Ms)), () => {
+              as.forEach((ss => ss()))
             }
-          }(this.processMutation.bind(this), FF, cF, IF);
+          }(this.processMutation.bind(this), ss, Ms, qs);
         this.resetObservers = () => {
-          KF(), sF(), AF()
+          Ps(), as(), Ys()
         }
       }
       startPendingCanvasMutationFlusher() {
         requestAnimationFrame((() => this.flushPendingCanvasMutations()))
       }
       startRAFTimestamping() {
-        const FF = cF => {
-          this.rafStamps.latestId = cF, requestAnimationFrame(FF)
+        const ss = Ms => {
+          this.rafStamps.latestId = Ms, requestAnimationFrame(ss)
         };
-        requestAnimationFrame(FF)
+        requestAnimationFrame(ss)
       }
       flushPendingCanvasMutations() {
-        this.pendingCanvasMutations.forEach(((FF, cF) => {
-          const IF = this.mirror.getId(cF);
-          this.flushPendingCanvasMutationFor(cF, IF)
+        this.pendingCanvasMutations.forEach(((ss, Ms) => {
+          const qs = this.mirror.getId(Ms);
+          this.flushPendingCanvasMutationFor(Ms, qs)
         })), requestAnimationFrame((() => this.flushPendingCanvasMutations()))
       }
-      flushPendingCanvasMutationFor(FF, cF) {
+      flushPendingCanvasMutationFor(ss, Ms) {
         if (this.frozen || this.locked) return;
-        const IF = this.pendingCanvasMutations.get(FF);
-        if (!IF || -1 === cF) return;
-        const KF = IF.map((FF => {
+        const qs = this.pendingCanvasMutations.get(ss);
+        if (!qs || -1 === Ms) return;
+        const Ps = qs.map((ss => {
             const {
-              type: cF,
-              ...IF
-            } = FF;
-            return IF
+              type: Ms,
+              ...qs
+            } = ss;
+            return qs
           })),
           {
-            type: sF
-          } = IF[0];
+            type: as
+          } = qs[0];
         this.mutationCb({
-          id: cF,
-          type: sF,
-          commands: KF
-        }), this.pendingCanvasMutations.delete(FF)
+          id: Ms,
+          type: as,
+          commands: Ps
+        }), this.pendingCanvasMutations.delete(ss)
       }
     }
-    class fi {
-      constructor(FF) {
-        AF(this, "trackedLinkElements", new WeakSet), AF(this, "mutationCb"), AF(this, "adoptedStyleSheetCb"), AF(this, "styleMirror", new Mu), this.mutationCb = FF.mutationCb, this.adoptedStyleSheetCb = FF.adoptedStyleSheetCb
+    class Ug {
+      constructor(ss) {
+        Ys(this, "trackedLinkElements", new WeakSet), Ys(this, "mutationCb"), Ys(this, "adoptedStyleSheetCb"), Ys(this, "styleMirror", new Wb), this.mutationCb = ss.mutationCb, this.adoptedStyleSheetCb = ss.adoptedStyleSheetCb
       }
-      attachLinkElement(FF, cF) {
-        "_cssText" in cF.attributes && this.mutationCb({
+      attachLinkElement(ss, Ms) {
+        "_cssText" in Ms.attributes && this.mutationCb({
           adds: [],
           removes: [],
           texts: [],
           attributes: [{
-            id: cF.id,
-            attributes: cF.attributes
+            id: Ms.id,
+            attributes: Ms.attributes
           }]
-        }), this.trackLinkElement(FF)
+        }), this.trackLinkElement(ss)
       }
-      trackLinkElement(FF) {
-        this.trackedLinkElements.has(FF) || (this.trackedLinkElements.add(FF), this.trackStylesheetInLinkElement(FF))
+      trackLinkElement(ss) {
+        this.trackedLinkElements.has(ss) || (this.trackedLinkElements.add(ss), this.trackStylesheetInLinkElement(ss))
       }
-      adoptStyleSheets(FF, cF) {
-        if (0 === FF.length) return;
-        const IF = {
-            id: cF,
+      adoptStyleSheets(ss, Ms) {
+        if (0 === ss.length) return;
+        const qs = {
+            id: Ms,
             styleIds: []
           },
-          KF = [];
-        for (const sF of FF) {
-          let FF;
-          this.styleMirror.has(sF) ? FF = this.styleMirror.getId(sF) : (FF = this.styleMirror.add(sF), KF.push({
-            styleId: FF,
-            rules: Array.from(sF.rules || CSSRule, ((FF, cF) => ({
-              rule: MF(FF, sF.href),
-              index: cF
+          Ps = [];
+        for (const as of ss) {
+          let ss;
+          this.styleMirror.has(as) ? ss = this.styleMirror.getId(as) : (ss = this.styleMirror.add(as), Ps.push({
+            styleId: ss,
+            rules: Array.from(as.rules || CSSRule, ((ss, Ms) => ({
+              rule: Es(ss, as.href),
+              index: Ms
             })))
-          })), IF.styleIds.push(FF)
+          })), qs.styleIds.push(ss)
         }
-        KF.length > 0 && (IF.styles = KF), this.adoptedStyleSheetCb(IF)
+        Ps.length > 0 && (qs.styles = Ps), this.adoptedStyleSheetCb(qs)
       }
       reset() {
         this.styleMirror.reset(), this.trackedLinkElements = new WeakSet
       }
-      trackStylesheetInLinkElement(FF) {}
+      trackStylesheetInLinkElement(ss) {}
     }
-    class Mi {
+    class Qg {
       constructor() {
-        AF(this, "nodeMap", new WeakMap), AF(this, "active", !1)
+        Ys(this, "nodeMap", new WeakMap), Ys(this, "active", !1)
       }
-      inOtherBuffer(FF, cF) {
-        const IF = this.nodeMap.get(FF);
-        return IF && Array.from(IF).some((FF => FF !== cF))
+      inOtherBuffer(ss, Ms) {
+        const qs = this.nodeMap.get(ss);
+        return qs && Array.from(qs).some((ss => ss !== Ms))
       }
-      add(FF, cF) {
+      add(ss, Ms) {
         this.active || (this.active = !0, requestAnimationFrame((() => {
           this.nodeMap = new WeakMap, this.active = !1
-        }))), this.nodeMap.set(FF, (this.nodeMap.get(FF) || new Set).add(cF))
+        }))), this.nodeMap.set(ss, (this.nodeMap.get(ss) || new Set).add(Ms))
       }
       destroy() {}
     }
-    let ei, Di, Li, Ci = !1;
+    let Wg, Eg, cg, Sg = !1;
     try {
-      if (2 !== Array.from([1], (FF => 2 * FF))[0]) {
-        const FF = document.createElement("iframe");
-        document.body.appendChild(FF), Array.from = (null == (KF = FF.contentWindow) ? void 0 : KF.Array.from) || Array.from, document.body.removeChild(FF)
+      if (2 !== Array.from([1], (ss => 2 * ss))[0]) {
+        const ss = document.createElement("iframe");
+        document.body.appendChild(ss), Array.from = (null == (Ps = ss.contentWindow) ? void 0 : Ps.Array.from) || Array.from, document.body.removeChild(ss)
       }
-    } catch (zb) {
-      console.debug("Unable to override Array.from", zb)
+    } catch (ov) {
+      console.debug("Unable to override Array.from", ov)
     }
-    const xi = DF();
+    const pg = Ss();
 
-    function ai() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+    function Hg() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
       const {
-        emit: cF,
-        checkoutEveryNms: IF,
-        checkoutEveryNth: KF,
-        blockClass: sF = "rr-block",
-        blockSelector: AF = null,
-        ignoreClass: uF = "rr-ignore",
-        ignoreSelector: iF = null,
-        maskTextClass: bF = "rr-mask",
-        maskTextSelector: oF = null,
-        inlineStylesheet: rF = !0,
-        maskAllInputs: GF,
-        maskInputOptions: kF,
-        slimDOMOptions: QF,
-        maskInputFn: YF,
-        maskTextFn: zF,
-        hooks: BF,
-        packFn: JF,
-        sampling: SF = {},
-        dataURLOptions: VF = {},
-        mousemoveWait: tF,
-        recordDOM: RF = !0,
-        recordCanvas: pF = !1,
-        recordCrossOriginIframes: fF = !1,
-        recordAfter: MF = ("DOMContentLoaded" === FF.recordAfter ? FF.recordAfter : "load"),
-        userTriggeredOnInput: DF = !1,
-        collectFonts: LF = !1,
-        inlineImages: CF = !1,
-        plugins: xF,
-        keepIframeSrcFn: aF = () => !1,
-        ignoreCSSAttributes: qF = new Set([]),
-        errorHandler: PF
-      } = FF;
-      mu = PF;
-      const TF = !fF || window.parent === window;
-      let dF = !1;
-      if (!TF) try {
-        window.parent.document && (dF = !1)
-      } catch (wF) {
-        dF = !0
+        emit: Ms,
+        checkoutEveryNms: qs,
+        checkoutEveryNth: Ps,
+        blockClass: as = "rr-block",
+        blockSelector: Ys = null,
+        ignoreClass: bs = "rr-ignore",
+        ignoreSelector: gs = null,
+        maskTextClass: vs = "rr-mask",
+        maskTextSelector: Fs = null,
+        inlineStylesheet: zs = !0,
+        maskAllInputs: Xs,
+        maskInputOptions: ds,
+        slimDOMOptions: os,
+        maskInputFn: Bs,
+        maskTextFn: Os,
+        hooks: is,
+        packFn: Ds,
+        sampling: ts = {},
+        dataURLOptions: Gs = {},
+        mousemoveWait: Zs,
+        recordDOM: Us = !0,
+        recordCanvas: Qs = !1,
+        recordCrossOriginIframes: Ws = !1,
+        recordAfter: Es = ("DOMContentLoaded" === ss.recordAfter ? ss.recordAfter : "load"),
+        userTriggeredOnInput: Ss = !1,
+        collectFonts: ps = !1,
+        inlineImages: Hs = !1,
+        plugins: Ks,
+        keepIframeSrcFn: ns = () => !1,
+        ignoreCSSAttributes: Is = new Set([]),
+        errorHandler: ks
+      } = ss;
+      Cb = ks;
+      const xs = !Ws || window.parent === window;
+      let Ls = !1;
+      if (!xs) try {
+        window.parent.document && (Ls = !1)
+      } catch (ws) {
+        Ls = !0
       }
-      if (TF && !cF) throw new Error("emit function is required");
-      if (!TF && !dF) return () => {};
-      void 0 !== tF && void 0 === SF.mousemove && (SF.mousemove = tF), xi.reset();
-      const XF = !0 === GF ? {
+      if (xs && !Ms) throw new Error("emit function is required");
+      if (!xs && !Ls) return () => {};
+      void 0 !== Zs && void 0 === ts.mousemove && (ts.mousemove = Zs), pg.reset();
+      const Ts = !0 === Xs ? {
           color: !0,
           date: !0,
           "datetime-local": !0,
@@ -8867,164 +8867,164 @@ export const modules = {
           textarea: !0,
           select: !0,
           password: !0
-        } : void 0 !== kF ? kF : {
+        } : void 0 !== ds ? ds : {
           password: !0
         },
-        yF = ic(QF);
-      let lF;
-      Yu();
-      let HF = 0;
-      const OF = FF => {
-        for (const cF of xF || []) cF.eventProcessor && (FF = cF.eventProcessor(FF));
-        return JF && !dF && (FF = JF(FF)), FF
+        ls = FM(os);
+      let As;
+      Bb();
+      let fs = 0;
+      const Rs = ss => {
+        for (const Ms of Ks || []) Ms.eventProcessor && (ss = Ms.eventProcessor(ss));
+        return Ds && !Ls && (ss = Ds(ss)), ss
       };
-      ei = (FF, sF) => {
-        var AF;
-        const uF = FF;
-        if (uF.timestamp = gA(), !(null == (AF = Zu[0]) ? void 0 : AF.isFrozen()) || uF.type === xu.FullSnapshot || uF.type === xu.IncrementalSnapshot && uF.data.source === au.Mutation || Zu.forEach((FF => FF.unfreeze())), TF) null == cF || cF(OF(uF), sF);
-        else if (dF) {
-          const FF = {
+      Wg = (ss, as) => {
+        var Ys;
+        const bs = ss;
+        if (bs.timestamp = rY(), !(null == (Ys = hb[0]) ? void 0 : Ys.isFrozen()) || bs.type === Hb.FullSnapshot || bs.type === Hb.IncrementalSnapshot && bs.data.source === Kb.Mutation || hb.forEach((ss => ss.unfreeze())), xs) null == Ms || Ms(Rs(bs), as);
+        else if (Ls) {
+          const ss = {
             type: "rrweb",
-            event: OF(uF),
+            event: Rs(bs),
             origin: window.location.origin,
-            isCheckout: sF
+            isCheckout: as
           };
-          window.parent.postMessage(FF, "*")
+          window.parent.postMessage(ss, "*")
         }
-        if (uF.type === xu.FullSnapshot) lF = uF, HF = 0;
-        else if (uF.type === xu.IncrementalSnapshot) {
-          if (uF.data.source === au.Mutation && uF.data.isAttachIframe) return;
-          HF++;
-          const FF = KF && HF >= KF,
-            cF = IF && uF.timestamp - lF.timestamp > IF;
-          (FF || cF) && Di(!0)
+        if (bs.type === Hb.FullSnapshot) As = bs, fs = 0;
+        else if (bs.type === Hb.IncrementalSnapshot) {
+          if (bs.data.source === Kb.Mutation && bs.data.isAttachIframe) return;
+          fs++;
+          const ss = Ps && fs >= Ps,
+            Ms = qs && bs.timestamp - As.timestamp > qs;
+          (ss || Ms) && Eg(!0)
         }
       };
-      const UF = FF => {
-          ei({
-            type: xu.IncrementalSnapshot,
+      const ys = ss => {
+          Wg({
+            type: Hb.IncrementalSnapshot,
             data: {
-              source: au.Mutation,
-              ...FF
+              source: Kb.Mutation,
+              ...ss
             }
           })
         },
-        hF = FF => ei({
-          type: xu.IncrementalSnapshot,
+        Cs = ss => Wg({
+          type: Hb.IncrementalSnapshot,
           data: {
-            source: au.Scroll,
-            ...FF
+            source: Kb.Scroll,
+            ...ss
           }
         }),
-        mF = FF => ei({
-          type: xu.IncrementalSnapshot,
+        es = ss => Wg({
+          type: Hb.IncrementalSnapshot,
           data: {
-            source: au.CanvasMutation,
-            ...FF
+            source: Kb.CanvasMutation,
+            ...ss
           }
         }),
-        nF = new fi({
-          mutationCb: UF,
-          adoptedStyleSheetCb: FF => ei({
-            type: xu.IncrementalSnapshot,
+        hs = new Ug({
+          mutationCb: ys,
+          adoptedStyleSheetCb: ss => Wg({
+            type: Hb.IncrementalSnapshot,
             data: {
-              source: au.AdoptedStyleSheet,
-              ...FF
+              source: Kb.AdoptedStyleSheet,
+              ...ss
             }
           })
         }),
-        ZF = new ui({
-          mirror: xi,
-          mutationCb: UF,
-          stylesheetManager: nF,
-          recordCrossOriginIframes: fF,
-          wrappedEmit: ei
+        Ns = new bg({
+          mirror: pg,
+          mutationCb: ys,
+          stylesheetManager: hs,
+          recordCrossOriginIframes: Ws,
+          wrappedEmit: Wg
         });
-      for (const eF of xF || []) eF.getMirror && eF.getMirror({
-        nodeMirror: xi,
-        crossOriginIframeMirror: ZF.crossOriginIframeMirror,
-        crossOriginIframeStyleMirror: ZF.crossOriginIframeStyleMirror
+      for (const cs of Ks || []) cs.getMirror && cs.getMirror({
+        nodeMirror: pg,
+        crossOriginIframeMirror: Ns.crossOriginIframeMirror,
+        crossOriginIframeStyleMirror: Ns.crossOriginIframeStyleMirror
       });
-      const jF = new Mi;
-      Li = new Ri({
-        recordCanvas: pF,
-        mutationCb: mF,
+      const us = new Qg;
+      cg = new Zg({
+        recordCanvas: Qs,
+        mutationCb: es,
         win: window,
-        blockClass: sF,
-        blockSelector: AF,
-        mirror: xi,
-        sampling: SF.canvas,
-        dataURLOptions: VF
+        blockClass: as,
+        blockSelector: Ys,
+        mirror: pg,
+        sampling: ts.canvas,
+        dataURLOptions: Gs
       });
-      const NF = new ii({
-        mutationCb: UF,
-        scrollCb: hF,
+      const Vs = new gg({
+        mutationCb: ys,
+        scrollCb: Cs,
         bypassOptions: {
-          blockClass: sF,
-          blockSelector: AF,
-          maskTextClass: bF,
-          maskTextSelector: oF,
-          inlineStylesheet: rF,
-          maskInputOptions: XF,
-          dataURLOptions: VF,
-          maskTextFn: zF,
-          maskInputFn: YF,
-          recordCanvas: pF,
-          inlineImages: CF,
-          sampling: SF,
-          slimDOMOptions: yF,
-          iframeManager: ZF,
-          stylesheetManager: nF,
-          canvasManager: Li,
-          keepIframeSrcFn: aF,
-          processedNodeManager: jF
+          blockClass: as,
+          blockSelector: Ys,
+          maskTextClass: vs,
+          maskTextSelector: Fs,
+          inlineStylesheet: zs,
+          maskInputOptions: Ts,
+          dataURLOptions: Gs,
+          maskTextFn: Os,
+          maskInputFn: Bs,
+          recordCanvas: Qs,
+          inlineImages: Hs,
+          sampling: ts,
+          slimDOMOptions: ls,
+          iframeManager: Ns,
+          stylesheetManager: hs,
+          canvasManager: cg,
+          keepIframeSrcFn: ns,
+          processedNodeManager: us
         },
-        mirror: xi
+        mirror: pg
       });
-      Di = function() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (!RF) return;
-        ei({
-          type: xu.Meta,
+      Eg = function() {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (!Us) return;
+        Wg({
+          type: Hb.Meta,
           data: {
             href: window.location.href,
-            width: iu(),
-            height: uu()
+            width: gb(),
+            height: bb()
           }
-        }, FF), nF.reset(), NF.init(), Zu.forEach((FF => FF.lock()));
-        const cF = function(FF, cF) {
+        }, ss), hs.reset(), Vs.init(), hb.forEach((ss => ss.lock()));
+        const Ms = function(ss, Ms) {
           const {
-            mirror: IF = new eF,
-            blockClass: KF = "rr-block",
-            blockSelector: sF = null,
-            maskTextClass: AF = "rr-mask",
-            maskTextSelector: uF = null,
-            inlineStylesheet: iF = !0,
-            inlineImages: bF = !1,
-            recordCanvas: oF = !1,
-            maskAllInputs: rF = !1,
-            maskTextFn: GF,
-            maskInputFn: kF,
-            slimDOM: QF = !1,
-            dataURLOptions: YF,
-            preserveWhiteSpace: zF,
-            onSerialize: BF,
-            onIframeLoad: JF,
-            iframeLoadTimeout: SF,
-            onStylesheetLoad: VF,
-            stylesheetLoadTimeout: tF,
-            keepIframeSrcFn: RF = () => !1
-          } = cF;
-          return bc(FF, {
-            doc: FF,
-            mirror: IF,
-            blockClass: KF,
-            blockSelector: sF,
-            maskTextClass: AF,
-            maskTextSelector: uF,
+            mirror: qs = new cs,
+            blockClass: Ps = "rr-block",
+            blockSelector: as = null,
+            maskTextClass: Ys = "rr-mask",
+            maskTextSelector: bs = null,
+            inlineStylesheet: gs = !0,
+            inlineImages: vs = !1,
+            recordCanvas: Fs = !1,
+            maskAllInputs: zs = !1,
+            maskTextFn: Xs,
+            maskInputFn: ds,
+            slimDOM: os = !1,
+            dataURLOptions: Bs,
+            preserveWhiteSpace: Os,
+            onSerialize: is,
+            onIframeLoad: Ds,
+            iframeLoadTimeout: ts,
+            onStylesheetLoad: Gs,
+            stylesheetLoadTimeout: Zs,
+            keepIframeSrcFn: Us = () => !1
+          } = Ms;
+          return zM(ss, {
+            doc: ss,
+            mirror: qs,
+            blockClass: Ps,
+            blockSelector: as,
+            maskTextClass: Ys,
+            maskTextSelector: bs,
             skipChild: !1,
-            inlineStylesheet: iF,
-            maskInputOptions: !0 === rF ? {
+            inlineStylesheet: gs,
+            maskInputOptions: !0 === zs ? {
               color: !0,
               date: !0,
               "datetime-local": !0,
@@ -9041,340 +9041,340 @@ export const modules = {
               textarea: !0,
               select: !0,
               password: !0
-            } : !1 === rF ? {
+            } : !1 === zs ? {
               password: !0
-            } : rF,
-            maskTextFn: GF,
-            maskInputFn: kF,
-            slimDOMOptions: ic(QF),
-            dataURLOptions: YF,
-            inlineImages: bF,
-            recordCanvas: oF,
-            preserveWhiteSpace: zF,
-            onSerialize: BF,
-            onIframeLoad: JF,
-            iframeLoadTimeout: SF,
-            onStylesheetLoad: VF,
-            stylesheetLoadTimeout: tF,
-            keepIframeSrcFn: RF,
+            } : zs,
+            maskTextFn: Xs,
+            maskInputFn: ds,
+            slimDOMOptions: FM(os),
+            dataURLOptions: Bs,
+            inlineImages: vs,
+            recordCanvas: Fs,
+            preserveWhiteSpace: Os,
+            onSerialize: is,
+            onIframeLoad: Ds,
+            iframeLoadTimeout: ts,
+            onStylesheetLoad: Gs,
+            stylesheetLoadTimeout: Zs,
+            keepIframeSrcFn: Us,
             newlyAddedElement: !1
           })
         }(document, {
-          mirror: xi,
-          blockClass: sF,
-          blockSelector: AF,
-          maskTextClass: bF,
-          maskTextSelector: oF,
-          inlineStylesheet: rF,
-          maskAllInputs: XF,
-          maskTextFn: zF,
-          maskInputFn: YF,
-          slimDOM: yF,
-          dataURLOptions: VF,
-          recordCanvas: pF,
-          inlineImages: CF,
-          onSerialize: FF => {
-            Ju(FF, xi) && ZF.addIframe(FF), Su(FF, xi) && nF.trackLinkElement(FF), tu(FF) && NF.addShadowRoot(vA.shadowRoot(FF), document)
+          mirror: pg,
+          blockClass: as,
+          blockSelector: Ys,
+          maskTextClass: vs,
+          maskTextSelector: Fs,
+          inlineStylesheet: zs,
+          maskAllInputs: Ts,
+          maskTextFn: Os,
+          maskInputFn: Bs,
+          slimDOM: ls,
+          dataURLOptions: Gs,
+          recordCanvas: Qs,
+          inlineImages: Hs,
+          onSerialize: ss => {
+            ib(ss, pg) && Ns.addIframe(ss), Db(ss, pg) && hs.trackLinkElement(ss), Gb(ss) && Vs.addShadowRoot(mY.shadowRoot(ss), document)
           },
-          onIframeLoad: (FF, cF) => {
-            ZF.attachIframe(FF, cF), NF.observeAttachShadow(FF)
+          onIframeLoad: (ss, Ms) => {
+            Ns.attachIframe(ss, Ms), Vs.observeAttachShadow(ss)
           },
-          onStylesheetLoad: (FF, cF) => {
-            nF.attachLinkElement(FF, cF)
+          onStylesheetLoad: (ss, Ms) => {
+            hs.attachLinkElement(ss, Ms)
           },
-          keepIframeSrcFn: aF
+          keepIframeSrcFn: ns
         });
-        if (!cF) return console.warn("Failed to snapshot the document");
-        ei({
-          type: xu.FullSnapshot,
+        if (!Ms) return console.warn("Failed to snapshot the document");
+        Wg({
+          type: Hb.FullSnapshot,
           data: {
-            node: cF,
-            initialOffset: Au(window)
+            node: Ms,
+            initialOffset: Yb(window)
           }
-        }, FF), Zu.forEach((FF => FF.unlock())), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && nF.adoptStyleSheets(document.adoptedStyleSheets, xi.getId(document))
+        }, ss), hb.forEach((ss => ss.unlock())), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && hs.adoptStyleSheets(document.adoptedStyleSheets, pg.getId(document))
       };
       try {
-        const FF = [],
-          cF = FF => {
-            var cF;
-            return nu(Ii)({
-              mutationCb: UF,
-              mousemoveCb: (FF, cF) => ei({
-                type: xu.IncrementalSnapshot,
+        const ss = [],
+          Ms = ss => {
+            var Ms;
+            return eb(qg)({
+              mutationCb: ys,
+              mousemoveCb: (ss, Ms) => Wg({
+                type: Hb.IncrementalSnapshot,
                 data: {
-                  source: cF,
-                  positions: FF
+                  source: Ms,
+                  positions: ss
                 }
               }),
-              mouseInteractionCb: FF => ei({
-                type: xu.IncrementalSnapshot,
+              mouseInteractionCb: ss => Wg({
+                type: Hb.IncrementalSnapshot,
                 data: {
-                  source: au.MouseInteraction,
-                  ...FF
+                  source: Kb.MouseInteraction,
+                  ...ss
                 }
               }),
-              scrollCb: hF,
-              viewportResizeCb: FF => ei({
-                type: xu.IncrementalSnapshot,
+              scrollCb: Cs,
+              viewportResizeCb: ss => Wg({
+                type: Hb.IncrementalSnapshot,
                 data: {
-                  source: au.ViewportResize,
-                  ...FF
+                  source: Kb.ViewportResize,
+                  ...ss
                 }
               }),
-              inputCb: FF => ei({
-                type: xu.IncrementalSnapshot,
+              inputCb: ss => Wg({
+                type: Hb.IncrementalSnapshot,
                 data: {
-                  source: au.Input,
-                  ...FF
+                  source: Kb.Input,
+                  ...ss
                 }
               }),
-              mediaInteractionCb: FF => ei({
-                type: xu.IncrementalSnapshot,
+              mediaInteractionCb: ss => Wg({
+                type: Hb.IncrementalSnapshot,
                 data: {
-                  source: au.MediaInteraction,
-                  ...FF
+                  source: Kb.MediaInteraction,
+                  ...ss
                 }
               }),
-              styleSheetRuleCb: FF => ei({
-                type: xu.IncrementalSnapshot,
+              styleSheetRuleCb: ss => Wg({
+                type: Hb.IncrementalSnapshot,
                 data: {
-                  source: au.StyleSheetRule,
-                  ...FF
+                  source: Kb.StyleSheetRule,
+                  ...ss
                 }
               }),
-              styleDeclarationCb: FF => ei({
-                type: xu.IncrementalSnapshot,
+              styleDeclarationCb: ss => Wg({
+                type: Hb.IncrementalSnapshot,
                 data: {
-                  source: au.StyleDeclaration,
-                  ...FF
+                  source: Kb.StyleDeclaration,
+                  ...ss
                 }
               }),
-              canvasMutationCb: mF,
-              fontCb: FF => ei({
-                type: xu.IncrementalSnapshot,
+              canvasMutationCb: es,
+              fontCb: ss => Wg({
+                type: Hb.IncrementalSnapshot,
                 data: {
-                  source: au.Font,
-                  ...FF
+                  source: Kb.Font,
+                  ...ss
                 }
               }),
-              selectionCb: FF => {
-                ei({
-                  type: xu.IncrementalSnapshot,
+              selectionCb: ss => {
+                Wg({
+                  type: Hb.IncrementalSnapshot,
                   data: {
-                    source: au.Selection,
-                    ...FF
+                    source: Kb.Selection,
+                    ...ss
                   }
                 })
               },
-              customElementCb: FF => {
-                ei({
-                  type: xu.IncrementalSnapshot,
+              customElementCb: ss => {
+                Wg({
+                  type: Hb.IncrementalSnapshot,
                   data: {
-                    source: au.CustomElement,
-                    ...FF
+                    source: Kb.CustomElement,
+                    ...ss
                   }
                 })
               },
-              blockClass: sF,
-              ignoreClass: uF,
-              ignoreSelector: iF,
-              maskTextClass: bF,
-              maskTextSelector: oF,
-              maskInputOptions: XF,
-              inlineStylesheet: rF,
-              sampling: SF,
-              recordDOM: RF,
-              recordCanvas: pF,
-              inlineImages: CF,
-              userTriggeredOnInput: DF,
-              collectFonts: LF,
-              doc: FF,
-              maskInputFn: YF,
-              maskTextFn: zF,
-              keepIframeSrcFn: aF,
-              blockSelector: AF,
-              slimDOMOptions: yF,
-              dataURLOptions: VF,
-              mirror: xi,
-              iframeManager: ZF,
-              stylesheetManager: nF,
-              shadowDomManager: NF,
-              processedNodeManager: jF,
-              canvasManager: Li,
-              ignoreCSSAttributes: qF,
-              plugins: (null == (cF = null == xF ? void 0 : xF.filter((FF => FF.observer))) ? void 0 : cF.map((FF => ({
-                observer: FF.observer,
-                options: FF.options,
-                callback: cF => ei({
-                  type: xu.Plugin,
+              blockClass: as,
+              ignoreClass: bs,
+              ignoreSelector: gs,
+              maskTextClass: vs,
+              maskTextSelector: Fs,
+              maskInputOptions: Ts,
+              inlineStylesheet: zs,
+              sampling: ts,
+              recordDOM: Us,
+              recordCanvas: Qs,
+              inlineImages: Hs,
+              userTriggeredOnInput: Ss,
+              collectFonts: ps,
+              doc: ss,
+              maskInputFn: Bs,
+              maskTextFn: Os,
+              keepIframeSrcFn: ns,
+              blockSelector: Ys,
+              slimDOMOptions: ls,
+              dataURLOptions: Gs,
+              mirror: pg,
+              iframeManager: Ns,
+              stylesheetManager: hs,
+              shadowDomManager: Vs,
+              processedNodeManager: us,
+              canvasManager: cg,
+              ignoreCSSAttributes: Is,
+              plugins: (null == (Ms = null == Ks ? void 0 : Ks.filter((ss => ss.observer))) ? void 0 : Ms.map((ss => ({
+                observer: ss.observer,
+                options: ss.options,
+                callback: Ms => Wg({
+                  type: Hb.Plugin,
                   data: {
-                    plugin: FF.name,
-                    payload: cF
+                    plugin: ss.name,
+                    payload: Ms
                   }
                 })
               })))) || []
-            }, BF)
+            }, is)
           };
-        ZF.addLoadListener((IF => {
+        Ns.addLoadListener((qs => {
           try {
-            FF.push(cF(IF.contentDocument))
-          } catch (KF) {
-            console.warn(KF)
+            ss.push(Ms(qs.contentDocument))
+          } catch (Ps) {
+            console.warn(Ps)
           }
         }));
-        const IF = () => {
-          Di(), FF.push(cF(document)), Ci = !0
+        const qs = () => {
+          Eg(), ss.push(Ms(document)), Sg = !0
         };
-        return ["interactive", "complete"].includes(document.readyState) ? IF() : (FF.push(Fu("DOMContentLoaded", (() => {
-          ei({
-            type: xu.DomContentLoaded,
+        return ["interactive", "complete"].includes(document.readyState) ? qs() : (ss.push(sb("DOMContentLoaded", (() => {
+          Wg({
+            type: Hb.DomContentLoaded,
             data: {}
-          }), "DOMContentLoaded" === MF && IF()
-        }))), FF.push(Fu("load", (() => {
-          ei({
-            type: xu.Load,
+          }), "DOMContentLoaded" === Es && qs()
+        }))), ss.push(sb("load", (() => {
+          Wg({
+            type: Hb.Load,
             data: {}
-          }), "load" === MF && IF()
+          }), "load" === Es && qs()
         }), window))), () => {
-          FF.forEach((FF => {
+          ss.forEach((ss => {
             try {
-              FF()
-            } catch (cF) {
-              String(cF).toLowerCase().includes("cross-origin") || console.warn(cF)
+              ss()
+            } catch (Ms) {
+              String(Ms).toLowerCase().includes("cross-origin") || console.warn(Ms)
             }
-          })), jF.destroy(), Ci = !1, mu = void 0
+          })), us.destroy(), Sg = !1, Cb = void 0
         }
-      } catch (EF) {
-        console.warn(EF)
+      } catch (rs) {
+        console.warn(rs)
       }
     }
 
-    function qi() {
-      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window,
-        cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : document;
-      if ("scrollBehavior" in cF.documentElement.style && !0 !== FF.__forceSmoothScrollPolyfill__) return;
-      const IF = FF.HTMLElement || FF.Element,
-        KF = {
-          scroll: FF.scroll || FF.scrollTo,
-          scrollBy: FF.scrollBy,
-          elementScroll: IF.prototype.scroll || iF,
-          scrollIntoView: IF.prototype.scrollIntoView
+    function Kg() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window,
+        Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : document;
+      if ("scrollBehavior" in Ms.documentElement.style && !0 !== ss.__forceSmoothScrollPolyfill__) return;
+      const qs = ss.HTMLElement || ss.Element,
+        Ps = {
+          scroll: ss.scroll || ss.scrollTo,
+          scrollBy: ss.scrollBy,
+          elementScroll: qs.prototype.scroll || gs,
+          scrollIntoView: qs.prototype.scrollIntoView
         },
-        sF = FF.performance && FF.performance.now ? FF.performance.now.bind(FF.performance) : Date.now;
-      const AF = (uF = FF.navigator.userAgent, new RegExp(["MSIE ", "Trident/", "Edge/"].join("|")).test(uF) ? 1 : 0);
-      var uF;
+        as = ss.performance && ss.performance.now ? ss.performance.now.bind(ss.performance) : Date.now;
+      const Ys = (bs = ss.navigator.userAgent, new RegExp(["MSIE ", "Trident/", "Edge/"].join("|")).test(bs) ? 1 : 0);
+      var bs;
 
-      function iF(FF, cF) {
-        this.scrollLeft = FF, this.scrollTop = cF
+      function gs(ss, Ms) {
+        this.scrollLeft = ss, this.scrollTop = Ms
       }
 
-      function bF(FF) {
-        if (null === FF || "object" !== typeof FF || void 0 === FF.behavior || "auto" === FF.behavior || "instant" === FF.behavior) return !0;
-        if ("object" === typeof FF && "smooth" === FF.behavior) return !1;
-        throw new TypeError("behavior member of ScrollOptions " + FF.behavior + " is not a valid value for enumeration ScrollBehavior.")
+      function vs(ss) {
+        if (null === ss || "object" !== typeof ss || void 0 === ss.behavior || "auto" === ss.behavior || "instant" === ss.behavior) return !0;
+        if ("object" === typeof ss && "smooth" === ss.behavior) return !1;
+        throw new TypeError("behavior member of ScrollOptions " + ss.behavior + " is not a valid value for enumeration ScrollBehavior.")
       }
 
-      function oF(FF, cF) {
-        return "Y" === cF ? FF.clientHeight + AF < FF.scrollHeight : "X" === cF ? FF.clientWidth + AF < FF.scrollWidth : void 0
+      function Fs(ss, Ms) {
+        return "Y" === Ms ? ss.clientHeight + Ys < ss.scrollHeight : "X" === Ms ? ss.clientWidth + Ys < ss.scrollWidth : void 0
       }
 
-      function rF(cF, IF) {
-        const KF = FF.getComputedStyle(cF, null)["overflow" + IF];
-        return "auto" === KF || "scroll" === KF
+      function zs(Ms, qs) {
+        const Ps = ss.getComputedStyle(Ms, null)["overflow" + qs];
+        return "auto" === Ps || "scroll" === Ps
       }
 
-      function GF(FF) {
-        const cF = oF(FF, "Y") && rF(FF, "Y"),
-          IF = oF(FF, "X") && rF(FF, "X");
-        return cF || IF
+      function Xs(ss) {
+        const Ms = Fs(ss, "Y") && zs(ss, "Y"),
+          qs = Fs(ss, "X") && zs(ss, "X");
+        return Ms || qs
       }
 
-      function kF(cF) {
-        let IF, KF, AF, uF = (sF() - cF.startTime) / 468;
-        var iF;
-        uF = uF > 1 ? 1 : uF, iF = uF, IF = .5 * (1 - Math.cos(Math.PI * iF)), KF = cF.startX + (cF.x - cF.startX) * IF, AF = cF.startY + (cF.y - cF.startY) * IF, cF.method.call(cF.scrollable, KF, AF), KF === cF.x && AF === cF.y || FF.requestAnimationFrame(kF.bind(FF, cF))
+      function ds(Ms) {
+        let qs, Ps, Ys, bs = (as() - Ms.startTime) / 468;
+        var gs;
+        bs = bs > 1 ? 1 : bs, gs = bs, qs = .5 * (1 - Math.cos(Math.PI * gs)), Ps = Ms.startX + (Ms.x - Ms.startX) * qs, Ys = Ms.startY + (Ms.y - Ms.startY) * qs, Ms.method.call(Ms.scrollable, Ps, Ys), Ps === Ms.x && Ys === Ms.y || ss.requestAnimationFrame(ds.bind(ss, Ms))
       }
 
-      function QF(IF, AF, uF) {
-        let bF, oF, rF, GF;
-        const QF = sF();
-        IF === cF.body ? (bF = FF, oF = FF.scrollX || FF.pageXOffset, rF = FF.scrollY || FF.pageYOffset, GF = KF.scroll) : (bF = IF, oF = IF.scrollLeft, rF = IF.scrollTop, GF = iF), kF({
-          scrollable: bF,
-          method: GF,
-          startTime: QF,
-          startX: oF,
-          startY: rF,
-          x: AF,
-          y: uF
+      function os(qs, Ys, bs) {
+        let vs, Fs, zs, Xs;
+        const os = as();
+        qs === Ms.body ? (vs = ss, Fs = ss.scrollX || ss.pageXOffset, zs = ss.scrollY || ss.pageYOffset, Xs = Ps.scroll) : (vs = qs, Fs = qs.scrollLeft, zs = qs.scrollTop, Xs = gs), ds({
+          scrollable: vs,
+          method: Xs,
+          startTime: os,
+          startX: Fs,
+          startY: zs,
+          x: Ys,
+          y: bs
         })
       }
-      FF.scroll = FF.scrollTo = function() {
-        void 0 !== arguments[0] && (!0 !== bF(arguments[0]) ? QF.call(FF, cF.body, void 0 !== arguments[0].left ? ~~arguments[0].left : FF.scrollX || FF.pageXOffset, void 0 !== arguments[0].top ? ~~arguments[0].top : FF.scrollY || FF.pageYOffset) : KF.scroll.call(FF, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : FF.scrollX || FF.pageXOffset, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : FF.scrollY || FF.pageYOffset))
-      }, FF.scrollBy = function() {
-        void 0 !== arguments[0] && (bF(arguments[0]) ? KF.scrollBy.call(FF, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : 0, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : 0) : QF.call(FF, cF.body, ~~arguments[0].left + (FF.scrollX || FF.pageXOffset), ~~arguments[0].top + (FF.scrollY || FF.pageYOffset)))
-      }, IF.prototype.scroll = IF.prototype.scrollTo = function() {
+      ss.scroll = ss.scrollTo = function() {
+        void 0 !== arguments[0] && (!0 !== vs(arguments[0]) ? os.call(ss, Ms.body, void 0 !== arguments[0].left ? ~~arguments[0].left : ss.scrollX || ss.pageXOffset, void 0 !== arguments[0].top ? ~~arguments[0].top : ss.scrollY || ss.pageYOffset) : Ps.scroll.call(ss, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : ss.scrollX || ss.pageXOffset, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : ss.scrollY || ss.pageYOffset))
+      }, ss.scrollBy = function() {
+        void 0 !== arguments[0] && (vs(arguments[0]) ? Ps.scrollBy.call(ss, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : 0, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : 0) : os.call(ss, Ms.body, ~~arguments[0].left + (ss.scrollX || ss.pageXOffset), ~~arguments[0].top + (ss.scrollY || ss.pageYOffset)))
+      }, qs.prototype.scroll = qs.prototype.scrollTo = function() {
         if (void 0 === arguments[0]) return;
-        if (!0 === bF(arguments[0])) {
+        if (!0 === vs(arguments[0])) {
           if ("number" === typeof arguments[0] && void 0 === arguments[1]) throw new SyntaxError("Value could not be converted");
-          return void KF.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left : "object" !== typeof arguments[0] ? ~~arguments[0] : this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top : void 0 !== arguments[1] ? ~~arguments[1] : this.scrollTop)
+          return void Ps.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left : "object" !== typeof arguments[0] ? ~~arguments[0] : this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top : void 0 !== arguments[1] ? ~~arguments[1] : this.scrollTop)
         }
-        const FF = arguments[0].left,
-          cF = arguments[0].top;
-        QF.call(this, this, "undefined" === typeof FF ? this.scrollLeft : ~~FF, "undefined" === typeof cF ? this.scrollTop : ~~cF)
-      }, IF.prototype.scrollBy = function() {
-        void 0 !== arguments[0] && (!0 !== bF(arguments[0]) ? this.scroll({
+        const ss = arguments[0].left,
+          Ms = arguments[0].top;
+        os.call(this, this, "undefined" === typeof ss ? this.scrollLeft : ~~ss, "undefined" === typeof Ms ? this.scrollTop : ~~Ms)
+      }, qs.prototype.scrollBy = function() {
+        void 0 !== arguments[0] && (!0 !== vs(arguments[0]) ? this.scroll({
           left: ~~arguments[0].left + this.scrollLeft,
           top: ~~arguments[0].top + this.scrollTop,
           behavior: arguments[0].behavior
-        }) : KF.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left + this.scrollLeft : ~~arguments[0] + this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top + this.scrollTop : ~~arguments[1] + this.scrollTop))
-      }, IF.prototype.scrollIntoView = function() {
-        if (!0 === bF(arguments[0])) return void KF.scrollIntoView.call(this, void 0 === arguments[0] || arguments[0]);
-        const IF = function(FF) {
-            for (; FF !== cF.body && !1 === GF(FF);) FF = FF.parentNode || FF.host;
-            return FF
+        }) : Ps.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left + this.scrollLeft : ~~arguments[0] + this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top + this.scrollTop : ~~arguments[1] + this.scrollTop))
+      }, qs.prototype.scrollIntoView = function() {
+        if (!0 === vs(arguments[0])) return void Ps.scrollIntoView.call(this, void 0 === arguments[0] || arguments[0]);
+        const qs = function(ss) {
+            for (; ss !== Ms.body && !1 === Xs(ss);) ss = ss.parentNode || ss.host;
+            return ss
           }(this),
-          sF = IF.getBoundingClientRect(),
-          AF = this.getBoundingClientRect();
-        IF !== cF.body ? (QF.call(this, IF, IF.scrollLeft + AF.left - sF.left, IF.scrollTop + AF.top - sF.top), "fixed" !== FF.getComputedStyle(IF).position && FF.scrollBy({
-          left: sF.left,
-          top: sF.top,
+          as = qs.getBoundingClientRect(),
+          Ys = this.getBoundingClientRect();
+        qs !== Ms.body ? (os.call(this, qs, qs.scrollLeft + Ys.left - as.left, qs.scrollTop + Ys.top - as.top), "fixed" !== ss.getComputedStyle(qs).position && ss.scrollBy({
+          left: as.left,
+          top: as.top,
           behavior: "smooth"
-        })) : FF.scrollBy({
-          left: AF.left,
-          top: AF.top,
+        })) : ss.scrollBy({
+          left: Ys.left,
+          top: Ys.top,
           behavior: "smooth"
         })
       }
     }
-    ai.addCustomEvent = (FF, cF) => {
-      if (!Ci) throw new Error("please add custom event after start recording");
-      ei({
-        type: xu.Custom,
+    Hg.addCustomEvent = (ss, Ms) => {
+      if (!Sg) throw new Error("please add custom event after start recording");
+      Wg({
+        type: Hb.Custom,
         data: {
-          tag: FF,
-          payload: cF
+          tag: ss,
+          payload: Ms
         }
       })
-    }, ai.freezePage = () => {
-      Zu.forEach((FF => FF.freeze()))
-    }, ai.takeFullSnapshot = FF => {
-      if (!Ci) throw new Error("please take full snapshot after start recording");
-      Di(FF)
-    }, ai.mirror = xi;
-    class Pi {
+    }, Hg.freezePage = () => {
+      hb.forEach((ss => ss.freeze()))
+    }, Hg.takeFullSnapshot = ss => {
+      if (!Sg) throw new Error("please take full snapshot after start recording");
+      Eg(ss)
+    }, Hg.mirror = pg;
+    class ng {
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
-          cF = arguments.length > 1 ? arguments[1] : void 0;
-        AF(this, "timeOffset", 0), AF(this, "speed"), AF(this, "actions"), AF(this, "raf", null), AF(this, "lastTimestamp"), this.actions = FF, this.speed = cF.speed
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
+          Ms = arguments.length > 1 ? arguments[1] : void 0;
+        Ys(this, "timeOffset", 0), Ys(this, "speed"), Ys(this, "actions"), Ys(this, "raf", null), Ys(this, "lastTimestamp"), this.actions = ss, this.speed = Ms.speed
       }
-      addAction(FF) {
-        const cF = !0 === this.raf;
-        if (!this.actions.length || this.actions[this.actions.length - 1].delay <= FF.delay) this.actions.push(FF);
+      addAction(ss) {
+        const Ms = !0 === this.raf;
+        if (!this.actions.length || this.actions[this.actions.length - 1].delay <= ss.delay) this.actions.push(ss);
         else {
-          const cF = this.findActionIndex(FF);
-          this.actions.splice(cF, 0, FF)
+          const Ms = this.findActionIndex(ss);
+          this.actions.splice(Ms, 0, ss)
         }
-        cF && (this.raf = requestAnimationFrame(this.rafCheck.bind(this)))
+        Ms && (this.raf = requestAnimationFrame(this.rafCheck.bind(this)))
       }
       start() {
         this.timeOffset = 0, this.lastTimestamp = performance.now(), this.raf = requestAnimationFrame(this.rafCheck.bind(this))
@@ -9383,287 +9383,287 @@ export const modules = {
         !0 === this.raf && this.rafCheck()
       }
       rafCheck() {
-        const FF = performance.now();
-        for (this.timeOffset += (FF - this.lastTimestamp) * this.speed, this.lastTimestamp = FF; this.actions.length;) {
-          const FF = this.actions[0];
-          if (!(this.timeOffset >= FF.delay)) break;
-          this.actions.shift(), FF.doAction()
+        const ss = performance.now();
+        for (this.timeOffset += (ss - this.lastTimestamp) * this.speed, this.lastTimestamp = ss; this.actions.length;) {
+          const ss = this.actions[0];
+          if (!(this.timeOffset >= ss.delay)) break;
+          this.actions.shift(), ss.doAction()
         }
         this.actions.length > 0 ? this.raf = requestAnimationFrame(this.rafCheck.bind(this)) : this.raf = !0
       }
       clear() {
         this.raf && (!0 !== this.raf && cancelAnimationFrame(this.raf), this.raf = null), this.actions.length = 0
       }
-      setSpeed(FF) {
-        this.speed = FF
+      setSpeed(ss) {
+        this.speed = ss
       }
       isActive() {
         return null !== this.raf
       }
-      findActionIndex(FF) {
-        let cF = 0,
-          IF = this.actions.length - 1;
-        for (; cF <= IF;) {
-          const KF = Math.floor((cF + IF) / 2);
-          if (this.actions[KF].delay < FF.delay) cF = KF + 1;
+      findActionIndex(ss) {
+        let Ms = 0,
+          qs = this.actions.length - 1;
+        for (; Ms <= qs;) {
+          const Ps = Math.floor((Ms + qs) / 2);
+          if (this.actions[Ps].delay < ss.delay) Ms = Ps + 1;
           else {
-            if (!(this.actions[KF].delay > FF.delay)) return KF + 1;
-            IF = KF - 1
+            if (!(this.actions[Ps].delay > ss.delay)) return Ps + 1;
+            qs = Ps - 1
           }
         }
-        return cF
+        return Ms
       }
     }
 
-    function Ti(FF, cF) {
-      if (FF.type === xu.IncrementalSnapshot && FF.data.source === au.MouseMove && FF.data.positions && FF.data.positions.length) {
-        const IF = FF.data.positions[0].timeOffset,
-          KF = FF.timestamp + IF;
-        return FF.delay = KF - cF, KF - cF
+    function Ig(ss, Ms) {
+      if (ss.type === Hb.IncrementalSnapshot && ss.data.source === Kb.MouseMove && ss.data.positions && ss.data.positions.length) {
+        const qs = ss.data.positions[0].timeOffset,
+          Ps = ss.timestamp + qs;
+        return ss.delay = Ps - Ms, Ps - Ms
       }
-      return FF.delay = FF.timestamp - cF, FF.delay
+      return ss.delay = ss.timestamp - Ms, ss.delay
     }
 
-    function di(FF, cF) {
-      var IF = "function" == typeof Symbol && FF[Symbol.iterator];
-      if (!IF) return FF;
-      var KF, sF, AF = IF.call(FF),
-        uF = [];
+    function kg(ss, Ms) {
+      var qs = "function" == typeof Symbol && ss[Symbol.iterator];
+      if (!qs) return ss;
+      var Ps, as, Ys = qs.call(ss),
+        bs = [];
       try {
         for (;
-          (void 0 === cF || cF-- > 0) && !(KF = AF.next()).done;) uF.push(KF.value)
-      } catch (iF) {
-        sF = {
-          error: iF
+          (void 0 === Ms || Ms-- > 0) && !(Ps = Ys.next()).done;) bs.push(Ps.value)
+      } catch (gs) {
+        as = {
+          error: gs
         }
       } finally {
         try {
-          KF && !KF.done && (IF = AF.return) && IF.call(AF)
+          Ps && !Ps.done && (qs = Ys.return) && qs.call(Ys)
         } finally {
-          if (sF) throw sF.error
+          if (as) throw as.error
         }
       }
-      return uF
+      return bs
     }
-    var Xi, yi;
-    (yi = Xi || (Xi = {}))[yi.NotStarted = 0] = "NotStarted", yi[yi.Running = 1] = "Running", yi[yi.Stopped = 2] = "Stopped";
-    var li = {
+    var xg, Lg;
+    (Lg = xg || (xg = {}))[Lg.NotStarted = 0] = "NotStarted", Lg[Lg.Running = 1] = "Running", Lg[Lg.Stopped = 2] = "Stopped";
+    var Tg = {
       type: "xstate.init"
     };
 
-    function Hi(FF) {
-      return void 0 === FF ? [] : [].concat(FF)
+    function lg(ss) {
+      return void 0 === ss ? [] : [].concat(ss)
     }
 
-    function Oi(FF) {
+    function Ag(ss) {
       return {
         type: "xstate.assign",
-        assignment: FF
+        assignment: ss
       }
     }
 
-    function Ui(FF, cF) {
-      return "string" == typeof(FF = "string" == typeof FF && cF && cF[FF] ? cF[FF] : FF) ? {
-        type: FF
-      } : "function" == typeof FF ? {
-        type: FF.name,
-        exec: FF
-      } : FF
+    function fg(ss, Ms) {
+      return "string" == typeof(ss = "string" == typeof ss && Ms && Ms[ss] ? Ms[ss] : ss) ? {
+        type: ss
+      } : "function" == typeof ss ? {
+        type: ss.name,
+        exec: ss
+      } : ss
     }
 
-    function mi(FF) {
-      return function(cF) {
-        return FF === cF
+    function Rg(ss) {
+      return function(Ms) {
+        return ss === Ms
       }
     }
 
-    function ni(FF) {
-      return "string" == typeof FF ? {
-        type: FF
-      } : FF
+    function yg(ss) {
+      return "string" == typeof ss ? {
+        type: ss
+      } : ss
     }
 
-    function Zi(FF, cF) {
+    function Cg(ss, Ms) {
       return {
-        value: FF,
-        context: cF,
+        value: ss,
+        context: Ms,
         actions: [],
         changed: !1,
-        matches: mi(FF)
+        matches: Rg(ss)
       }
     }
 
-    function ji(FF, cF, IF) {
-      var KF = cF,
-        sF = !1;
-      return [FF.filter((function(FF) {
-        if ("xstate.assign" === FF.type) {
-          sF = !0;
-          var cF = Object.assign({}, KF);
-          return "function" == typeof FF.assignment ? cF = FF.assignment(KF, IF) : Object.keys(FF.assignment).forEach((function(sF) {
-            cF[sF] = "function" == typeof FF.assignment[sF] ? FF.assignment[sF](KF, IF) : FF.assignment[sF]
-          })), KF = cF, !1
+    function eg(ss, Ms, qs) {
+      var Ps = Ms,
+        as = !1;
+      return [ss.filter((function(ss) {
+        if ("xstate.assign" === ss.type) {
+          as = !0;
+          var Ms = Object.assign({}, Ps);
+          return "function" == typeof ss.assignment ? Ms = ss.assignment(Ps, qs) : Object.keys(ss.assignment).forEach((function(as) {
+            Ms[as] = "function" == typeof ss.assignment[as] ? ss.assignment[as](Ps, qs) : ss.assignment[as]
+          })), Ps = Ms, !1
         }
         return !0
-      })), KF, sF]
+      })), Ps, as]
     }
 
-    function Ni(FF, cF) {
-      void 0 === cF && (cF = {});
-      var IF = di(ji(Hi(FF.states[FF.initial].entry).map((function(FF) {
-          return Ui(FF, cF.actions)
-        })), FF.context, li), 2),
-        KF = IF[0],
-        sF = IF[1],
-        AF = {
-          config: FF,
-          _options: cF,
+    function hg(ss, Ms) {
+      void 0 === Ms && (Ms = {});
+      var qs = kg(eg(lg(ss.states[ss.initial].entry).map((function(ss) {
+          return fg(ss, Ms.actions)
+        })), ss.context, Tg), 2),
+        Ps = qs[0],
+        as = qs[1],
+        Ys = {
+          config: ss,
+          _options: Ms,
           initialState: {
-            value: FF.initial,
-            actions: KF,
-            context: sF,
-            matches: mi(FF.initial)
+            value: ss.initial,
+            actions: Ps,
+            context: as,
+            matches: Rg(ss.initial)
           },
-          transition: function(cF, IF) {
-            var KF, sF, uF = "string" == typeof cF ? {
-                value: cF,
-                context: FF.context
-              } : cF,
-              iF = uF.value,
-              bF = uF.context,
-              oF = ni(IF),
-              rF = FF.states[iF];
-            if (rF.on) {
-              var GF = Hi(rF.on[oF.type]);
+          transition: function(Ms, qs) {
+            var Ps, as, bs = "string" == typeof Ms ? {
+                value: Ms,
+                context: ss.context
+              } : Ms,
+              gs = bs.value,
+              vs = bs.context,
+              Fs = yg(qs),
+              zs = ss.states[gs];
+            if (zs.on) {
+              var Xs = lg(zs.on[Fs.type]);
               try {
-                for (var kF = function(FF) {
-                    var cF = "function" == typeof Symbol && Symbol.iterator,
-                      IF = cF && FF[cF],
-                      KF = 0;
-                    if (IF) return IF.call(FF);
-                    if (FF && "number" == typeof FF.length) return {
+                for (var ds = function(ss) {
+                    var Ms = "function" == typeof Symbol && Symbol.iterator,
+                      qs = Ms && ss[Ms],
+                      Ps = 0;
+                    if (qs) return qs.call(ss);
+                    if (ss && "number" == typeof ss.length) return {
                       next: function() {
-                        return FF && KF >= FF.length && (FF = void 0), {
-                          value: FF && FF[KF++],
-                          done: !FF
+                        return ss && Ps >= ss.length && (ss = void 0), {
+                          value: ss && ss[Ps++],
+                          done: !ss
                         }
                       }
                     };
-                    throw new TypeError(cF ? "Object is not iterable." : "Symbol.iterator is not defined.")
-                  }(GF), QF = kF.next(); !QF.done; QF = kF.next()) {
-                  var YF = QF.value;
-                  if (void 0 === YF) return Zi(iF, bF);
-                  var zF = "string" == typeof YF ? {
-                      target: YF
-                    } : YF,
-                    BF = zF.target,
-                    JF = zF.actions,
-                    SF = void 0 === JF ? [] : JF,
-                    VF = zF.cond,
-                    tF = void 0 === VF ? function() {
+                    throw new TypeError(Ms ? "Object is not iterable." : "Symbol.iterator is not defined.")
+                  }(Xs), os = ds.next(); !os.done; os = ds.next()) {
+                  var Bs = os.value;
+                  if (void 0 === Bs) return Cg(gs, vs);
+                  var Os = "string" == typeof Bs ? {
+                      target: Bs
+                    } : Bs,
+                    is = Os.target,
+                    Ds = Os.actions,
+                    ts = void 0 === Ds ? [] : Ds,
+                    Gs = Os.cond,
+                    Zs = void 0 === Gs ? function() {
                       return !0
-                    } : VF,
-                    RF = void 0 === BF,
-                    pF = null != BF ? BF : iF,
-                    fF = FF.states[pF];
-                  if (tF(bF, oF)) {
-                    var MF = di(ji((RF ? Hi(SF) : [].concat(rF.exit, SF, fF.entry).filter((function(FF) {
-                        return FF
-                      }))).map((function(FF) {
-                        return Ui(FF, AF._options.actions)
-                      })), bF, oF), 3),
-                      eF = MF[0],
-                      DF = MF[1],
-                      LF = MF[2],
-                      CF = null != BF ? BF : iF;
+                    } : Gs,
+                    Us = void 0 === is,
+                    Qs = null != is ? is : gs,
+                    Ws = ss.states[Qs];
+                  if (Zs(vs, Fs)) {
+                    var Es = kg(eg((Us ? lg(ts) : [].concat(zs.exit, ts, Ws.entry).filter((function(ss) {
+                        return ss
+                      }))).map((function(ss) {
+                        return fg(ss, Ys._options.actions)
+                      })), vs, Fs), 3),
+                      cs = Es[0],
+                      Ss = Es[1],
+                      ps = Es[2],
+                      Hs = null != is ? is : gs;
                     return {
-                      value: CF,
-                      context: DF,
-                      actions: eF,
-                      changed: BF !== iF || eF.length > 0 || LF,
-                      matches: mi(CF)
+                      value: Hs,
+                      context: Ss,
+                      actions: cs,
+                      changed: is !== gs || cs.length > 0 || ps,
+                      matches: Rg(Hs)
                     }
                   }
                 }
-              } catch (yi) {
-                KF = {
-                  error: yi
+              } catch (Lg) {
+                Ps = {
+                  error: Lg
                 }
               } finally {
                 try {
-                  QF && !QF.done && (sF = kF.return) && sF.call(kF)
+                  os && !os.done && (as = ds.return) && as.call(ds)
                 } finally {
-                  if (KF) throw KF.error
+                  if (Ps) throw Ps.error
                 }
               }
             }
-            return Zi(iF, bF)
+            return Cg(gs, vs)
           }
         };
-      return AF
+      return Ys
     }
-    var wi = function(FF, cF) {
-      return FF.actions.forEach((function(IF) {
-        var KF = IF.exec;
-        return KF && KF(FF.context, cF)
+    var Ng = function(ss, Ms) {
+      return ss.actions.forEach((function(qs) {
+        var Ps = qs.exec;
+        return Ps && Ps(ss.context, Ms)
       }))
     };
 
-    function Ei(FF) {
-      var cF = FF.initialState,
-        IF = Xi.NotStarted,
-        KF = new Set,
-        sF = {
-          _machine: FF,
-          send: function(sF) {
-            IF === Xi.Running && (cF = FF.transition(cF, sF), wi(cF, ni(sF)), KF.forEach((function(FF) {
-              return FF(cF)
+    function ug(ss) {
+      var Ms = ss.initialState,
+        qs = xg.NotStarted,
+        Ps = new Set,
+        as = {
+          _machine: ss,
+          send: function(as) {
+            qs === xg.Running && (Ms = ss.transition(Ms, as), Ng(Ms, yg(as)), Ps.forEach((function(ss) {
+              return ss(Ms)
             })))
           },
-          subscribe: function(FF) {
-            return KF.add(FF), FF(cF), {
+          subscribe: function(ss) {
+            return Ps.add(ss), ss(Ms), {
               unsubscribe: function() {
-                return KF.delete(FF)
+                return Ps.delete(ss)
               }
             }
           },
-          start: function(KF) {
-            if (KF) {
-              var AF = "object" == typeof KF ? KF : {
-                context: FF.config.context,
-                value: KF
+          start: function(Ps) {
+            if (Ps) {
+              var Ys = "object" == typeof Ps ? Ps : {
+                context: ss.config.context,
+                value: Ps
               };
-              cF = {
-                value: AF.value,
+              Ms = {
+                value: Ys.value,
                 actions: [],
-                context: AF.context,
-                matches: mi(AF.value)
+                context: Ys.context,
+                matches: Rg(Ys.value)
               }
             }
-            return IF = Xi.Running, wi(cF, li), sF
+            return qs = xg.Running, Ng(Ms, Tg), as
           },
           stop: function() {
-            return IF = Xi.Stopped, KF.clear(), sF
+            return qs = xg.Stopped, Ps.clear(), as
           },
           get state() {
-            return cF
+            return Ms
           },
           get status() {
-            return IF
+            return qs
           }
         };
-      return sF
+      return as
     }
 
-    function gi(FF, cF) {
+    function Vg(ss, Ms) {
       let {
-        getCastFn: IF,
-        applyEventsSynchronously: KF,
-        emitter: sF
-      } = cF;
-      return Ei(Ni({
+        getCastFn: qs,
+        applyEventsSynchronously: Ps,
+        emitter: as
+      } = Ms;
+      return ug(hg({
         id: "player",
-        context: FF,
+        context: ss,
         initial: "paused",
         states: {
           playing: {
@@ -9721,260 +9721,260 @@ export const modules = {
         }
       }, {
         actions: {
-          castEvent: Oi({
-            lastPlayedEvent: (FF, cF) => "CAST_EVENT" === cF.type ? cF.payload.event : FF.lastPlayedEvent
+          castEvent: Ag({
+            lastPlayedEvent: (ss, Ms) => "CAST_EVENT" === Ms.type ? Ms.payload.event : ss.lastPlayedEvent
           }),
-          recordTimeOffset: Oi(((FF, cF) => {
-            let IF = FF.timeOffset;
-            return "payload" in cF && "timeOffset" in cF.payload && (IF = cF.payload.timeOffset), {
-              ...FF,
-              timeOffset: IF,
-              baselineTime: FF.events[0].timestamp + IF
+          recordTimeOffset: Ag(((ss, Ms) => {
+            let qs = ss.timeOffset;
+            return "payload" in Ms && "timeOffset" in Ms.payload && (qs = Ms.payload.timeOffset), {
+              ...ss,
+              timeOffset: qs,
+              baselineTime: ss.events[0].timestamp + qs
             }
           })),
-          play(FF) {
-            var cF;
+          play(ss) {
+            var Ms;
             const {
-              timer: AF,
-              events: uF,
-              baselineTime: iF,
-              lastPlayedEvent: bF
-            } = FF;
-            AF.clear();
-            for (const IF of uF) Ti(IF, iF);
-            const oF = function(FF, cF) {
-              for (let IF = FF.length - 1; IF >= 0; IF--) {
-                const KF = FF[IF];
-                if (KF.type === xu.Meta && KF.timestamp <= cF) return FF.slice(IF)
+              timer: Ys,
+              events: bs,
+              baselineTime: gs,
+              lastPlayedEvent: vs
+            } = ss;
+            Ys.clear();
+            for (const qs of bs) Ig(qs, gs);
+            const Fs = function(ss, Ms) {
+              for (let qs = ss.length - 1; qs >= 0; qs--) {
+                const Ps = ss[qs];
+                if (Ps.type === Hb.Meta && Ps.timestamp <= Ms) return ss.slice(qs)
               }
-              return FF
-            }(uF, iF);
-            let rF = null == bF ? void 0 : bF.timestamp;
-            (null == bF ? void 0 : bF.type) === xu.IncrementalSnapshot && bF.data.source === au.MouseMove && (rF = bF.timestamp + (null == (cF = bF.data.positions[0]) ? void 0 : cF.timeOffset)), iF < (rF || 0) && sF.emit(Xu.PlayBack);
-            const GF = new Array;
-            for (const KF of oF)
-              if (!(rF && rF < iF && (KF.timestamp <= rF || KF === bF)))
-                if (KF.timestamp < iF) GF.push(KF);
+              return ss
+            }(bs, gs);
+            let zs = null == vs ? void 0 : vs.timestamp;
+            (null == vs ? void 0 : vs.type) === Hb.IncrementalSnapshot && vs.data.source === Kb.MouseMove && (zs = vs.timestamp + (null == (Ms = vs.data.positions[0]) ? void 0 : Ms.timeOffset)), gs < (zs || 0) && as.emit(Lb.PlayBack);
+            const Xs = new Array;
+            for (const Ps of Fs)
+              if (!(zs && zs < gs && (Ps.timestamp <= zs || Ps === vs)))
+                if (Ps.timestamp < gs) Xs.push(Ps);
                 else {
-                  const FF = IF(KF, !1);
-                  AF.addAction({
+                  const ss = qs(Ps, !1);
+                  Ys.addAction({
                     doAction: () => {
-                      FF()
+                      ss()
                     },
-                    delay: KF.delay
+                    delay: Ps.delay
                   })
-                } KF(GF), sF.emit(Xu.Flush), AF.start()
+                } Ps(Xs), as.emit(Lb.Flush), Ys.start()
           },
-          pause(FF) {
-            FF.timer.clear()
+          pause(ss) {
+            ss.timer.clear()
           },
-          resetLastPlayedEvent: Oi((FF => ({
-            ...FF,
+          resetLastPlayedEvent: Ag((ss => ({
+            ...ss,
             lastPlayedEvent: null
           }))),
-          startLive: Oi({
-            baselineTime: (FF, cF) => (FF.timer.start(), "TO_LIVE" === cF.type && cF.payload.baselineTime ? cF.payload.baselineTime : Date.now())
+          startLive: Ag({
+            baselineTime: (ss, Ms) => (ss.timer.start(), "TO_LIVE" === Ms.type && Ms.payload.baselineTime ? Ms.payload.baselineTime : Date.now())
           }),
-          addEvent: Oi(((FF, cF) => {
+          addEvent: Ag(((ss, Ms) => {
             const {
-              baselineTime: KF,
-              timer: sF,
-              events: AF
-            } = FF;
-            if ("ADD_EVENT" === cF.type) {
+              baselineTime: Ps,
+              timer: as,
+              events: Ys
+            } = ss;
+            if ("ADD_EVENT" === Ms.type) {
               const {
-                event: FF
-              } = cF.payload;
-              Ti(FF, KF);
-              let uF = AF.length - 1;
-              if (!AF[uF] || AF[uF].timestamp <= FF.timestamp) AF.push(FF);
+                event: ss
+              } = Ms.payload;
+              Ig(ss, Ps);
+              let bs = Ys.length - 1;
+              if (!Ys[bs] || Ys[bs].timestamp <= ss.timestamp) Ys.push(ss);
               else {
-                let cF = -1,
-                  IF = 0;
-                for (; IF <= uF;) {
-                  const cF = Math.floor((IF + uF) / 2);
-                  AF[cF].timestamp <= FF.timestamp ? IF = cF + 1 : uF = cF - 1
-                } - 1 === cF && (cF = IF), AF.splice(cF, 0, FF)
+                let Ms = -1,
+                  qs = 0;
+                for (; qs <= bs;) {
+                  const Ms = Math.floor((qs + bs) / 2);
+                  Ys[Ms].timestamp <= ss.timestamp ? qs = Ms + 1 : bs = Ms - 1
+                } - 1 === Ms && (Ms = qs), Ys.splice(Ms, 0, ss)
               }
-              const iF = FF.timestamp < KF,
-                bF = IF(FF, iF);
-              iF ? bF() : sF.isActive() && sF.addAction({
+              const gs = ss.timestamp < Ps,
+                vs = qs(ss, gs);
+              gs ? vs() : as.isActive() && as.addAction({
                 doAction: () => {
-                  bF()
+                  vs()
                 },
-                delay: FF.delay
+                delay: ss.delay
               })
             }
             return {
-              ...FF,
-              events: AF
+              ...ss,
+              events: Ys
             }
           }))
         }
       }))
     }
-    const Wi = new Map;
+    const wg = new Map;
 
-    function vi(FF, cF) {
-      let IF = Wi.get(FF);
-      return IF || (IF = new Map, Wi.set(FF, IF)), IF.has(cF) || IF.set(cF, []), IF.get(cF)
+    function rg(ss, Ms) {
+      let qs = wg.get(ss);
+      return qs || (qs = new Map, wg.set(ss, qs)), qs.has(Ms) || qs.set(Ms, []), qs.get(Ms)
     }
 
-    function Fb(FF, cF, IF) {
-      return async KF => {
-        if (KF && "object" === typeof KF && "rr_type" in KF) {
-          if (IF && (IF.isUnchanged = !1), "ImageBitmap" === KF.rr_type && "args" in KF) {
-            const sF = await Fb(FF, cF, IF)(KF.args);
-            return await createImageBitmap.apply(null, sF)
+    function jg(ss, Ms, qs) {
+      return async Ps => {
+        if (Ps && "object" === typeof Ps && "rr_type" in Ps) {
+          if (qs && (qs.isUnchanged = !1), "ImageBitmap" === Ps.rr_type && "args" in Ps) {
+            const as = await jg(ss, Ms, qs)(Ps.args);
+            return await createImageBitmap.apply(null, as)
           }
-          if ("index" in KF) {
-            if (IF || null === cF) return KF;
+          if ("index" in Ps) {
+            if (qs || null === Ms) return Ps;
             const {
-              rr_type: FF,
-              index: sF
-            } = KF;
-            return vi(cF, FF)[sF]
+              rr_type: ss,
+              index: as
+            } = Ps;
+            return rg(Ms, ss)[as]
           }
-          if ("args" in KF) {
+          if ("args" in Ps) {
             const {
-              rr_type: sF,
-              args: AF
-            } = KF;
-            return new(0, window[sF])(...await Promise.all(AF.map(Fb(FF, cF, IF))))
+              rr_type: as,
+              args: Ys
+            } = Ps;
+            return new(0, window[as])(...await Promise.all(Ys.map(jg(ss, Ms, qs))))
           }
-          if ("base64" in KF) return function(FF) {
-            var cF, IF, KF, sF, AF, uF = .75 * FF.length,
-              iF = FF.length,
-              bF = 0;
-            "=" === FF[FF.length - 1] && (uF--, "=" === FF[FF.length - 2] && uF--);
-            var oF = new ArrayBuffer(uF),
-              rF = new Uint8Array(oF);
-            for (cF = 0; cF < iF; cF += 4) IF = oi[FF.charCodeAt(cF)], KF = oi[FF.charCodeAt(cF + 1)], sF = oi[FF.charCodeAt(cF + 2)], AF = oi[FF.charCodeAt(cF + 3)], rF[bF++] = IF << 2 | KF >> 4, rF[bF++] = (15 & KF) << 4 | sF >> 2, rF[bF++] = (3 & sF) << 6 | 63 & AF;
-            return oF
-          }(KF.base64);
-          if ("src" in KF) {
-            const cF = FF.get(KF.src);
-            if (cF) return cF;
+          if ("base64" in Ps) return function(ss) {
+            var Ms, qs, Ps, as, Ys, bs = .75 * ss.length,
+              gs = ss.length,
+              vs = 0;
+            "=" === ss[ss.length - 1] && (bs--, "=" === ss[ss.length - 2] && bs--);
+            var Fs = new ArrayBuffer(bs),
+              zs = new Uint8Array(Fs);
+            for (Ms = 0; Ms < gs; Ms += 4) qs = Fg[ss.charCodeAt(Ms)], Ps = Fg[ss.charCodeAt(Ms + 1)], as = Fg[ss.charCodeAt(Ms + 2)], Ys = Fg[ss.charCodeAt(Ms + 3)], zs[vs++] = qs << 2 | Ps >> 4, zs[vs++] = (15 & Ps) << 4 | as >> 2, zs[vs++] = (3 & as) << 6 | 63 & Ys;
+            return Fs
+          }(Ps.base64);
+          if ("src" in Ps) {
+            const Ms = ss.get(Ps.src);
+            if (Ms) return Ms;
             {
-              const cF = new Image;
-              return cF.src = KF.src, FF.set(KF.src, cF), cF
+              const Ms = new Image;
+              return Ms.src = Ps.src, ss.set(Ps.src, Ms), Ms
             }
           }
-          if ("data" in KF && "Blob" === KF.rr_type) {
-            const sF = await Promise.all(KF.data.map(Fb(FF, cF, IF)));
-            return new Blob(sF, {
-              type: KF.type
+          if ("data" in Ps && "Blob" === Ps.rr_type) {
+            const as = await Promise.all(Ps.data.map(jg(ss, Ms, qs)));
+            return new Blob(as, {
+              type: Ps.type
             })
           }
-        } else if (Array.isArray(KF)) {
-          return await Promise.all(KF.map(Fb(FF, cF, IF)))
+        } else if (Array.isArray(Ps)) {
+          return await Promise.all(Ps.map(jg(ss, Ms, qs)))
         }
-        return KF
+        return Ps
       }
     }
-    const cb = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject"];
-    async function Ib(FF) {
+    const mg = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject"];
+    async function sv(ss) {
       let {
-        mutation: cF,
-        target: IF,
-        type: KF,
-        imageMap: sF,
-        errorHandler: AF
-      } = FF;
+        mutation: Ms,
+        target: qs,
+        type: Ps,
+        imageMap: as,
+        errorHandler: Ys
+      } = ss;
       try {
-        const FF = function(FF, cF) {
+        const ss = function(ss, Ms) {
           try {
-            return cF === Tu.WebGL ? FF.getContext("webgl") || FF.getContext("experimental-webgl") : FF.getContext("webgl2")
-          } catch (IF) {
+            return Ms === kb.WebGL ? ss.getContext("webgl") || ss.getContext("experimental-webgl") : ss.getContext("webgl2")
+          } catch (qs) {
             return null
           }
-        }(IF, KF);
-        if (!FF) return;
-        if (cF.setter) return void(FF[cF.property] = cF.args[0]);
-        const AF = FF[cF.property],
-          uF = await Promise.all(cF.args.map(Fb(sF, FF)));
-        ! function(FF, cF) {
-          if (!(null == cF ? void 0 : cF.constructor)) return;
+        }(qs, Ps);
+        if (!ss) return;
+        if (Ms.setter) return void(ss[Ms.property] = Ms.args[0]);
+        const Ys = ss[Ms.property],
+          bs = await Promise.all(Ms.args.map(jg(as, ss)));
+        ! function(ss, Ms) {
+          if (!(null == Ms ? void 0 : Ms.constructor)) return;
           const {
-            name: IF
-          } = cF.constructor;
-          if (!cb.includes(IF)) return;
-          const KF = vi(FF, IF);
-          KF.includes(cF) || KF.push(cF)
-        }(FF, AF.apply(FF, uF))
-      } catch (uF) {
-        AF(cF, uF)
+            name: qs
+          } = Ms.constructor;
+          if (!mg.includes(qs)) return;
+          const Ps = rg(ss, qs);
+          Ps.includes(Ms) || Ps.push(Ms)
+        }(ss, Ys.apply(ss, bs))
+      } catch (bs) {
+        Ys(Ms, bs)
       }
     }
-    async function Kb(FF) {
+    async function Mv(ss) {
       let {
-        event: cF,
-        mutation: IF,
-        target: KF,
-        imageMap: sF,
-        canvasEventMap: AF,
-        errorHandler: uF
-      } = FF;
+        event: Ms,
+        mutation: qs,
+        target: Ps,
+        imageMap: as,
+        canvasEventMap: Ys,
+        errorHandler: bs
+      } = ss;
       try {
-        const FF = AF.get(cF) || IF,
-          iF = "commands" in FF ? FF.commands : [FF];
-        if ([Tu.WebGL, Tu.WebGL2].includes(IF.type)) {
-          for (let FF = 0; FF < iF.length; FF++) {
-            const cF = iF[FF];
-            await Ib({
-              mutation: cF,
-              type: IF.type,
-              target: KF,
-              imageMap: sF,
-              errorHandler: uF
+        const ss = Ys.get(Ms) || qs,
+          gs = "commands" in ss ? ss.commands : [ss];
+        if ([kb.WebGL, kb.WebGL2].includes(qs.type)) {
+          for (let ss = 0; ss < gs.length; ss++) {
+            const Ms = gs[ss];
+            await sv({
+              mutation: Ms,
+              type: qs.type,
+              target: Ps,
+              imageMap: as,
+              errorHandler: bs
             })
           }
           return
         }
-        await async function(FF) {
+        await async function(ss) {
           let {
-            event: cF,
-            mutations: IF,
-            target: KF,
-            imageMap: sF,
-            errorHandler: AF
-          } = FF;
-          const uF = KF.getContext("2d");
-          if (!uF) return void AF(IF[0], new Error("Canvas context is null"));
-          const iF = IF.map((async FF => Promise.all(FF.args.map(Fb(sF, uF)))));
-          (await Promise.all(iF)).forEach(((FF, KF) => {
-            const iF = IF[KF];
+            event: Ms,
+            mutations: qs,
+            target: Ps,
+            imageMap: as,
+            errorHandler: Ys
+          } = ss;
+          const bs = Ps.getContext("2d");
+          if (!bs) return void Ys(qs[0], new Error("Canvas context is null"));
+          const gs = qs.map((async ss => Promise.all(ss.args.map(jg(as, bs)))));
+          (await Promise.all(gs)).forEach(((ss, Ps) => {
+            const gs = qs[Ps];
             try {
-              if (iF.setter) return void(uF[iF.property] = iF.args[0]);
-              const IF = uF[iF.property];
-              "drawImage" === iF.property && "string" === typeof iF.args[0] ? (sF.get(cF), IF.apply(uF, iF.args)) : IF.apply(uF, FF)
-            } catch (bF) {
-              AF(iF, bF)
+              if (gs.setter) return void(bs[gs.property] = gs.args[0]);
+              const qs = bs[gs.property];
+              "drawImage" === gs.property && "string" === typeof gs.args[0] ? (as.get(Ms), qs.apply(bs, gs.args)) : qs.apply(bs, ss)
+            } catch (vs) {
+              Ys(gs, vs)
             }
           }))
         }({
-          event: cF,
-          mutations: iF,
-          target: KF,
-          imageMap: sF,
-          errorHandler: uF
+          event: Ms,
+          mutations: gs,
+          target: Ps,
+          imageMap: as,
+          errorHandler: bs
         })
-      } catch (iF) {
-        uF(IF, iF)
+      } catch (gs) {
+        bs(qs, gs)
       }
     }
-    class sb {
-      constructor(FF) {
-        AF(this, "mediaMap", new Map), AF(this, "warn"), AF(this, "service"), AF(this, "speedService"), AF(this, "emitter"), AF(this, "getCurrentTime"), AF(this, "metadataCallbackMap", new Map), this.warn = FF.warn, this.service = FF.service, this.speedService = FF.speedService, this.emitter = FF.emitter, this.getCurrentTime = FF.getCurrentTime, this.emitter.on(Xu.Start, this.start.bind(this)), this.emitter.on(Xu.SkipStart, this.start.bind(this)), this.emitter.on(Xu.Pause, this.pause.bind(this)), this.emitter.on(Xu.Finish, this.pause.bind(this)), this.speedService.subscribe((() => {
+    class qv {
+      constructor(ss) {
+        Ys(this, "mediaMap", new Map), Ys(this, "warn"), Ys(this, "service"), Ys(this, "speedService"), Ys(this, "emitter"), Ys(this, "getCurrentTime"), Ys(this, "metadataCallbackMap", new Map), this.warn = ss.warn, this.service = ss.service, this.speedService = ss.speedService, this.emitter = ss.emitter, this.getCurrentTime = ss.getCurrentTime, this.emitter.on(Lb.Start, this.start.bind(this)), this.emitter.on(Lb.SkipStart, this.start.bind(this)), this.emitter.on(Lb.Pause, this.pause.bind(this)), this.emitter.on(Lb.Finish, this.pause.bind(this)), this.speedService.subscribe((() => {
           this.syncAllMediaElements()
         }))
       }
       syncAllMediaElements() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
           pause: !1
         };
-        this.mediaMap.forEach(((cF, IF) => {
-          this.syncTargetWithState(IF), FF.pause && IF.pause()
+        this.mediaMap.forEach(((Ms, qs) => {
+          this.syncTargetWithState(qs), ss.pause && qs.pause()
         }))
       }
       start() {
@@ -9985,264 +9985,264 @@ export const modules = {
           pause: !0
         })
       }
-      seekTo(FF) {
+      seekTo(ss) {
         let {
-          time: cF,
-          target: IF,
-          mediaState: KF
-        } = FF;
-        if (KF.isPlaying) {
-          const FF = (cF - KF.lastInteractionTimeOffset) / 1e3 * KF.playbackRate,
-            sF = "duration" in IF && IF.duration;
-          if (Number.isNaN(sF)) return void this.waitForMetadata(IF);
-          let AF = KF.currentTimeAtLastInteraction + FF;
-          IF.loop && !1 !== sF && (AF %= sF), IF.currentTime = AF
-        } else IF.pause(), IF.currentTime = KF.currentTimeAtLastInteraction
+          time: Ms,
+          target: qs,
+          mediaState: Ps
+        } = ss;
+        if (Ps.isPlaying) {
+          const ss = (Ms - Ps.lastInteractionTimeOffset) / 1e3 * Ps.playbackRate,
+            as = "duration" in qs && qs.duration;
+          if (Number.isNaN(as)) return void this.waitForMetadata(qs);
+          let Ys = Ps.currentTimeAtLastInteraction + ss;
+          qs.loop && !1 !== as && (Ys %= as), qs.currentTime = Ys
+        } else qs.pause(), qs.currentTime = Ps.currentTimeAtLastInteraction
       }
-      waitForMetadata(FF) {
-        if (this.metadataCallbackMap.has(FF)) return;
-        if (!("addEventListener" in FF)) return;
-        const cF = () => {
-          this.metadataCallbackMap.delete(FF);
-          const cF = this.mediaMap.get(FF);
-          cF && this.seekTo({
+      waitForMetadata(ss) {
+        if (this.metadataCallbackMap.has(ss)) return;
+        if (!("addEventListener" in ss)) return;
+        const Ms = () => {
+          this.metadataCallbackMap.delete(ss);
+          const Ms = this.mediaMap.get(ss);
+          Ms && this.seekTo({
             time: this.getCurrentTime(),
-            target: FF,
-            mediaState: cF
+            target: ss,
+            mediaState: Ms
           })
         };
-        this.metadataCallbackMap.set(FF, cF), FF.addEventListener("loadedmetadata", cF, {
+        this.metadataCallbackMap.set(ss, Ms), ss.addEventListener("loadedmetadata", Ms, {
           once: !0
         })
       }
-      getMediaStateFromMutation(FF) {
+      getMediaStateFromMutation(ss) {
         let {
-          target: cF,
-          timeOffset: IF,
-          mutation: KF
-        } = FF;
-        const sF = this.mediaMap.get(cF),
+          target: Ms,
+          timeOffset: qs,
+          mutation: Ps
+        } = ss;
+        const as = this.mediaMap.get(Ms),
           {
-            type: AF,
-            playbackRate: uF,
-            currentTime: iF,
-            muted: bF,
-            volume: oF,
-            loop: rF
-          } = KF;
+            type: Ys,
+            playbackRate: bs,
+            currentTime: gs,
+            muted: vs,
+            volume: Fs,
+            loop: zs
+          } = Ps;
         return {
-          isPlaying: AF === du.Play || AF !== du.Pause && ((null == sF ? void 0 : sF.isPlaying) || null !== cF.getAttribute("autoplay")),
-          currentTimeAtLastInteraction: iF ?? (null == sF ? void 0 : sF.currentTimeAtLastInteraction) ?? 0,
-          lastInteractionTimeOffset: IF,
-          playbackRate: uF ?? (null == sF ? void 0 : sF.playbackRate) ?? 1,
-          volume: oF ?? (null == sF ? void 0 : sF.volume) ?? 1,
-          muted: bF ?? (null == sF ? void 0 : sF.muted) ?? null === cF.getAttribute("muted"),
-          loop: rF ?? (null == sF ? void 0 : sF.loop) ?? null === cF.getAttribute("loop")
+          isPlaying: Ys === xb.Play || Ys !== xb.Pause && ((null == as ? void 0 : as.isPlaying) || null !== Ms.getAttribute("autoplay")),
+          currentTimeAtLastInteraction: gs ?? (null == as ? void 0 : as.currentTimeAtLastInteraction) ?? 0,
+          lastInteractionTimeOffset: qs,
+          playbackRate: bs ?? (null == as ? void 0 : as.playbackRate) ?? 1,
+          volume: Fs ?? (null == as ? void 0 : as.volume) ?? 1,
+          muted: vs ?? (null == as ? void 0 : as.muted) ?? null === Ms.getAttribute("muted"),
+          loop: zs ?? (null == as ? void 0 : as.loop) ?? null === Ms.getAttribute("loop")
         }
       }
-      syncTargetWithState(FF) {
-        const cF = this.mediaMap.get(FF);
-        if (!cF) return;
+      syncTargetWithState(ss) {
+        const Ms = this.mediaMap.get(ss);
+        if (!Ms) return;
         const {
-          muted: IF,
-          loop: KF,
-          volume: sF,
-          isPlaying: AF
-        } = cF, uF = this.service.state.matches("paused"), iF = cF.playbackRate * this.speedService.state.context.timer.speed;
+          muted: qs,
+          loop: Ps,
+          volume: as,
+          isPlaying: Ys
+        } = Ms, bs = this.service.state.matches("paused"), gs = Ms.playbackRate * this.speedService.state.context.timer.speed;
         try {
           this.seekTo({
             time: this.getCurrentTime(),
-            target: FF,
-            mediaState: cF
-          }), FF.volume !== sF && (FF.volume = sF), FF.muted = IF, FF.loop = KF, FF.playbackRate !== iF && (FF.playbackRate = iF), AF && !uF ? FF.play() : FF.pause()
-        } catch (bF) {
-          this.warn(`Failed to replay media interactions: ${bF.message||bF}`)
+            target: ss,
+            mediaState: Ms
+          }), ss.volume !== as && (ss.volume = as), ss.muted = qs, ss.loop = Ps, ss.playbackRate !== gs && (ss.playbackRate = gs), Ys && !bs ? ss.play() : ss.pause()
+        } catch (vs) {
+          this.warn(`Failed to replay media interactions: ${vs.message||vs}`)
         }
       }
-      addMediaElements(FF, cF, IF) {
-        if (!["AUDIO", "VIDEO"].includes(FF.nodeName)) return;
-        const KF = FF,
-          sF = IF.getMeta(KF);
-        if (!sF || !("attributes" in sF)) return;
-        const AF = this.service.state.matches("paused"),
-          uF = sF.attributes;
-        let iF = !1;
-        iF = uF.rr_mediaState ? "played" === uF.rr_mediaState : null !== KF.getAttribute("autoplay"), iF && AF && KF.pause();
-        let bF = 1;
-        "number" === typeof uF.rr_mediaPlaybackRate && (bF = uF.rr_mediaPlaybackRate);
-        let oF = !1;
-        oF = "boolean" === typeof uF.rr_mediaMuted ? uF.rr_mediaMuted : null !== KF.getAttribute("muted");
-        let rF = !1;
-        rF = "boolean" === typeof uF.rr_mediaLoop ? uF.rr_mediaLoop : null !== KF.getAttribute("loop");
-        let GF = 1;
-        "number" === typeof uF.rr_mediaVolume && (GF = uF.rr_mediaVolume);
-        let kF = 0;
-        "number" === typeof uF.rr_mediaCurrentTime && (kF = uF.rr_mediaCurrentTime), this.mediaMap.set(KF, {
-          isPlaying: iF,
-          currentTimeAtLastInteraction: kF,
-          lastInteractionTimeOffset: cF,
-          playbackRate: bF,
-          volume: GF,
-          muted: oF,
-          loop: rF
-        }), this.syncTargetWithState(KF)
+      addMediaElements(ss, Ms, qs) {
+        if (!["AUDIO", "VIDEO"].includes(ss.nodeName)) return;
+        const Ps = ss,
+          as = qs.getMeta(Ps);
+        if (!as || !("attributes" in as)) return;
+        const Ys = this.service.state.matches("paused"),
+          bs = as.attributes;
+        let gs = !1;
+        gs = bs.rr_mediaState ? "played" === bs.rr_mediaState : null !== Ps.getAttribute("autoplay"), gs && Ys && Ps.pause();
+        let vs = 1;
+        "number" === typeof bs.rr_mediaPlaybackRate && (vs = bs.rr_mediaPlaybackRate);
+        let Fs = !1;
+        Fs = "boolean" === typeof bs.rr_mediaMuted ? bs.rr_mediaMuted : null !== Ps.getAttribute("muted");
+        let zs = !1;
+        zs = "boolean" === typeof bs.rr_mediaLoop ? bs.rr_mediaLoop : null !== Ps.getAttribute("loop");
+        let Xs = 1;
+        "number" === typeof bs.rr_mediaVolume && (Xs = bs.rr_mediaVolume);
+        let ds = 0;
+        "number" === typeof bs.rr_mediaCurrentTime && (ds = bs.rr_mediaCurrentTime), this.mediaMap.set(Ps, {
+          isPlaying: gs,
+          currentTimeAtLastInteraction: ds,
+          lastInteractionTimeOffset: Ms,
+          playbackRate: vs,
+          volume: Xs,
+          muted: Fs,
+          loop: zs
+        }), this.syncTargetWithState(Ps)
       }
-      mediaMutation(FF) {
+      mediaMutation(ss) {
         let {
-          target: cF,
-          timeOffset: IF,
-          mutation: KF
-        } = FF;
-        this.mediaMap.set(cF, this.getMediaStateFromMutation({
-          target: cF,
-          timeOffset: IF,
-          mutation: KF
-        })), this.syncTargetWithState(cF)
+          target: Ms,
+          timeOffset: qs,
+          mutation: Ps
+        } = ss;
+        this.mediaMap.set(Ms, this.getMediaStateFromMutation({
+          target: Ms,
+          timeOffset: qs,
+          mutation: Ps
+        })), this.syncTargetWithState(Ms)
       }
-      isSupportedMediaElement(FF) {
-        return ["AUDIO", "VIDEO"].includes(FF.nodeName)
+      isSupportedMediaElement(ss) {
+        return ["AUDIO", "VIDEO"].includes(ss.nodeName)
       }
       reset() {
         this.mediaMap.clear()
       }
     }
 
-    function Ab(FF, cF) {
-      if ("DIALOG" !== FF.nodeName || FF instanceof IA) return;
-      const IF = FF,
-        KF = IF.open,
-        sF = KF && IF.matches("dialog:modal"),
-        AF = IF.getAttribute("rr_open_mode"),
-        uF = "string" === typeof(null == cF ? void 0 : cF.attributes.open) || "string" === typeof IF.getAttribute("open"),
-        iF = "modal" === AF;
-      KF && !(sF && "non-modal" === AF || !sF && iF) || (IF.isConnected ? (KF && IF.close(), uF && (iF ? IF.showModal() : IF.show())) : console.warn("dialog is not attached to the dom", IF))
+    function Pv(ss, Ms) {
+      if ("DIALOG" !== ss.nodeName || ss instanceof qY) return;
+      const qs = ss,
+        Ps = qs.open,
+        as = Ps && qs.matches("dialog:modal"),
+        Ys = qs.getAttribute("rr_open_mode"),
+        bs = "string" === typeof(null == Ms ? void 0 : Ms.attributes.open) || "string" === typeof qs.getAttribute("open"),
+        gs = "modal" === Ys;
+      Ps && !(as && "non-modal" === Ys || !as && gs) || (qs.isConnected ? (Ps && qs.close(), bs && (gs ? qs.showModal() : qs.show())) : console.warn("dialog is not attached to the dom", qs))
     }
 
-    function ub(FF, cF) {
-      if ("DIALOG" !== FF.nodeName || FF instanceof IA) return;
-      const IF = FF;
-      IF.isConnected ? null === cF.attributes.open && (IF.removeAttribute("open"), IF.removeAttribute("rr_open_mode")) : console.warn("dialog is not attached to the dom", IF)
+    function av(ss, Ms) {
+      if ("DIALOG" !== ss.nodeName || ss instanceof qY) return;
+      const qs = ss;
+      qs.isConnected ? null === Ms.attributes.open && (qs.removeAttribute("open"), qs.removeAttribute("rr_open_mode")) : console.warn("dialog is not attached to the dom", qs)
     }
-    const ib = function(FF) {
+    const Yv = function(ss) {
         return {
-          all: FF = FF || new Map,
-          on: function(cF, IF) {
-            var KF = FF.get(cF);
-            KF ? KF.push(IF) : FF.set(cF, [IF])
+          all: ss = ss || new Map,
+          on: function(Ms, qs) {
+            var Ps = ss.get(Ms);
+            Ps ? Ps.push(qs) : ss.set(Ms, [qs])
           },
-          off: function(cF, IF) {
-            var KF = FF.get(cF);
-            KF && (IF ? KF.splice(KF.indexOf(IF) >>> 0, 1) : FF.set(cF, []))
+          off: function(Ms, qs) {
+            var Ps = ss.get(Ms);
+            Ps && (qs ? Ps.splice(Ps.indexOf(qs) >>> 0, 1) : ss.set(Ms, []))
           },
-          emit: function(cF, IF) {
-            var KF = FF.get(cF);
-            KF && KF.slice().map((function(FF) {
-              FF(IF)
-            })), (KF = FF.get("*")) && KF.slice().map((function(FF) {
-              FF(cF, IF)
+          emit: function(Ms, qs) {
+            var Ps = ss.get(Ms);
+            Ps && Ps.slice().map((function(ss) {
+              ss(qs)
+            })), (Ps = ss.get("*")) && Ps.slice().map((function(ss) {
+              ss(Ms, qs)
             }))
           }
         }
       },
-      bb = "[replayer]",
-      ob = {
+      bv = "[replayer]",
+      gv = {
         duration: 500,
         lineCap: "round",
         lineWidth: 3,
         strokeStyle: "red"
       };
 
-    function rb(FF) {
-      return FF.type == xu.IncrementalSnapshot && (FF.data.source == au.TouchMove || FF.data.source == au.MouseInteraction && FF.data.type == qu.TouchStart)
+    function vv(ss) {
+      return ss.type == Hb.IncrementalSnapshot && (ss.data.source == Kb.TouchMove || ss.data.source == Kb.MouseInteraction && ss.data.type == nb.TouchStart)
     }
-    class Gb {
-      constructor(FF, cF) {
-        var IF = this;
-        if (AF(this, "wrapper"), AF(this, "iframe"), AF(this, "UNSAFE_replayCanvas", !1), AF(this, "service"), AF(this, "speedService"), AF(this, "config"), AF(this, "usingVirtualDom", !1), AF(this, "virtualDom", new MA), AF(this, "mouse"), AF(this, "mouseTail", null), AF(this, "tailPositions", []), AF(this, "emitter", ib()), AF(this, "nextUserInteractionEvent"), AF(this, "legacy_missingNodeRetryMap", {}), AF(this, "cache", gI()), AF(this, "imageMap", new Map), AF(this, "canvasEventMap", new Map), AF(this, "mirror", DF()), AF(this, "styleMirror", new Mu), AF(this, "mediaManager"), AF(this, "firstFullSnapshot", null), AF(this, "newDocumentQueue", []), AF(this, "mousePos", null), AF(this, "touchActive", null), AF(this, "lastMouseDownEvent", null), AF(this, "lastHoveredRootNode"), AF(this, "lastSelectionData", null), AF(this, "constructedStyleMutations", []), AF(this, "adoptedStyleSheets", []), AF(this, "handleResize", (FF => {
+    class Fv {
+      constructor(ss, Ms) {
+        var qs = this;
+        if (Ys(this, "wrapper"), Ys(this, "iframe"), Ys(this, "UNSAFE_replayCanvas", !1), Ys(this, "service"), Ys(this, "speedService"), Ys(this, "config"), Ys(this, "usingVirtualDom", !1), Ys(this, "virtualDom", new WY), Ys(this, "mouse"), Ys(this, "mouseTail", null), Ys(this, "tailPositions", []), Ys(this, "emitter", Yv()), Ys(this, "nextUserInteractionEvent"), Ys(this, "legacy_missingNodeRetryMap", {}), Ys(this, "cache", mq()), Ys(this, "imageMap", new Map), Ys(this, "canvasEventMap", new Map), Ys(this, "mirror", Ss()), Ys(this, "styleMirror", new Wb), Ys(this, "mediaManager"), Ys(this, "firstFullSnapshot", null), Ys(this, "newDocumentQueue", []), Ys(this, "mousePos", null), Ys(this, "touchActive", null), Ys(this, "lastMouseDownEvent", null), Ys(this, "lastHoveredRootNode"), Ys(this, "lastSelectionData", null), Ys(this, "constructedStyleMutations", []), Ys(this, "adoptedStyleSheets", []), Ys(this, "handleResize", (ss => {
             this.iframe.style.display = "inherit";
-            for (const cF of [this.mouseTail, this.iframe]) cF && (cF.setAttribute("width", String(FF.width)), cF.setAttribute("height", String(FF.height)))
-          })), AF(this, "applyEventsSynchronously", (FF => {
-            for (const cF of FF) {
-              switch (cF.type) {
-                case xu.DomContentLoaded:
-                case xu.Load:
+            for (const Ms of [this.mouseTail, this.iframe]) Ms && (Ms.setAttribute("width", String(ss.width)), Ms.setAttribute("height", String(ss.height)))
+          })), Ys(this, "applyEventsSynchronously", (ss => {
+            for (const Ms of ss) {
+              switch (Ms.type) {
+                case Hb.DomContentLoaded:
+                case Hb.Load:
                   continue;
-                case xu.FullSnapshot:
-                case xu.Meta:
-                case xu.Plugin:
-                case xu.IncrementalSnapshot:
+                case Hb.FullSnapshot:
+                case Hb.Meta:
+                case Hb.Plugin:
+                case Hb.IncrementalSnapshot:
               }
-              this.getCastFn(cF, !0)()
+              this.getCastFn(Ms, !0)()
             }
-          })), AF(this, "getCastFn", (function(FF) {
-            let cF, KF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            switch (FF.type) {
-              case xu.DomContentLoaded:
-              case xu.Load:
+          })), Ys(this, "getCastFn", (function(ss) {
+            let Ms, Ps = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            switch (ss.type) {
+              case Hb.DomContentLoaded:
+              case Hb.Load:
                 break;
-              case xu.Custom:
-                cF = () => {
-                  IF.emitter.emit(Xu.CustomEvent, FF)
+              case Hb.Custom:
+                Ms = () => {
+                  qs.emitter.emit(Lb.CustomEvent, ss)
                 };
                 break;
-              case xu.Meta:
-                cF = () => IF.emitter.emit(Xu.Resize, {
-                  width: FF.data.width,
-                  height: FF.data.height
+              case Hb.Meta:
+                Ms = () => qs.emitter.emit(Lb.Resize, {
+                  width: ss.data.width,
+                  height: ss.data.height
                 });
                 break;
-              case xu.FullSnapshot:
-                cF = () => {
-                  var cF;
-                  if (IF.firstFullSnapshot) {
-                    if (IF.firstFullSnapshot === FF) return void(IF.firstFullSnapshot = !0)
-                  } else IF.firstFullSnapshot = !0;
-                  IF.mediaManager.reset(), IF.styleMirror.reset(), IF.rebuildFullSnapshot(FF, KF), null == (cF = IF.iframe.contentWindow) || cF.scrollTo(FF.data.initialOffset)
+              case Hb.FullSnapshot:
+                Ms = () => {
+                  var Ms;
+                  if (qs.firstFullSnapshot) {
+                    if (qs.firstFullSnapshot === ss) return void(qs.firstFullSnapshot = !0)
+                  } else qs.firstFullSnapshot = !0;
+                  qs.mediaManager.reset(), qs.styleMirror.reset(), qs.rebuildFullSnapshot(ss, Ps), null == (Ms = qs.iframe.contentWindow) || Ms.scrollTo(ss.data.initialOffset)
                 };
                 break;
-              case xu.IncrementalSnapshot:
-                cF = () => {
-                  if (IF.applyIncremental(FF, KF), !KF && (FF === IF.nextUserInteractionEvent && (IF.nextUserInteractionEvent = null, IF.backToNormal()), IF.config.skipInactive && !IF.nextUserInteractionEvent)) {
-                    for (const cF of IF.service.state.context.events)
-                      if (!(cF.timestamp <= FF.timestamp) && IF.isUserInteraction(cF)) {
-                        cF.delay - FF.delay > IF.config.inactivePeriodThreshold * IF.speedService.state.context.timer.speed && (IF.nextUserInteractionEvent = cF);
+              case Hb.IncrementalSnapshot:
+                Ms = () => {
+                  if (qs.applyIncremental(ss, Ps), !Ps && (ss === qs.nextUserInteractionEvent && (qs.nextUserInteractionEvent = null, qs.backToNormal()), qs.config.skipInactive && !qs.nextUserInteractionEvent)) {
+                    for (const Ms of qs.service.state.context.events)
+                      if (!(Ms.timestamp <= ss.timestamp) && qs.isUserInteraction(Ms)) {
+                        Ms.delay - ss.delay > qs.config.inactivePeriodThreshold * qs.speedService.state.context.timer.speed && (qs.nextUserInteractionEvent = Ms);
                         break
-                      } if (IF.nextUserInteractionEvent) {
-                      const cF = IF.nextUserInteractionEvent.delay - FF.delay,
-                        KF = {
-                          speed: Math.min(Math.round(cF / 5e3), IF.config.maxSpeed)
+                      } if (qs.nextUserInteractionEvent) {
+                      const Ms = qs.nextUserInteractionEvent.delay - ss.delay,
+                        Ps = {
+                          speed: Math.min(Math.round(Ms / 5e3), qs.config.maxSpeed)
                         };
-                      IF.speedService.send({
+                      qs.speedService.send({
                         type: "FAST_FORWARD",
-                        payload: KF
-                      }), IF.emitter.emit(Xu.SkipStart, KF)
+                        payload: Ps
+                      }), qs.emitter.emit(Lb.SkipStart, Ps)
                     }
                   }
                 }
             }
             return () => {
-              cF && cF();
-              for (const cF of IF.config.plugins || []) cF.handler && cF.handler(FF, KF, {
-                replayer: IF
+              Ms && Ms();
+              for (const Ms of qs.config.plugins || []) Ms.handler && Ms.handler(ss, Ps, {
+                replayer: qs
               });
-              IF.service.send({
+              qs.service.send({
                 type: "CAST_EVENT",
                 payload: {
-                  event: FF
+                  event: ss
                 }
               });
-              const sF = IF.service.state.context.events.length - 1;
-              if (!IF.config.liveMode && FF === IF.service.state.context.events[sF]) {
-                const cF = () => {
-                  sF < IF.service.state.context.events.length - 1 || (IF.backToNormal(), IF.service.send("END"), IF.emitter.emit(Xu.Finish))
+              const as = qs.service.state.context.events.length - 1;
+              if (!qs.config.liveMode && ss === qs.service.state.context.events[as]) {
+                const Ms = () => {
+                  as < qs.service.state.context.events.length - 1 || (qs.backToNormal(), qs.service.send("END"), qs.emitter.emit(Lb.Finish))
                 };
-                let KF = 50;
-                FF.type === xu.IncrementalSnapshot && FF.data.source === au.MouseMove && FF.data.positions.length && (KF += Math.max(0, -FF.data.positions[0].timeOffset)), setTimeout(cF, KF)
+                let Ps = 50;
+                ss.type === Hb.IncrementalSnapshot && ss.data.source === Kb.MouseMove && ss.data.positions.length && (Ps += Math.max(0, -ss.data.positions[0].timeOffset)), setTimeout(Ms, Ps)
               }
-              IF.emitter.emit(Xu.EventCast, FF)
+              qs.emitter.emit(Lb.EventCast, ss)
             }
-          })), !(null == cF ? void 0 : cF.liveMode) && FF.length < 2) throw new Error("Replayer need at least 2 events.");
-        const KF = {
+          })), !(null == Ms ? void 0 : Ms.liveMode) && ss.length < 2) throw new Error("Replayer need at least 2 events.");
+        const Ps = {
           speed: 1,
           maxSpeed: 360,
           root: document.body,
@@ -10257,23 +10257,23 @@ export const modules = {
           triggerFocus: !0,
           UNSAFE_replayCanvas: !1,
           pauseAnimation: !0,
-          mouseTail: ob,
+          mouseTail: gv,
           useVirtualDom: !0,
           logger: console
         };
-        this.config = Object.assign({}, KF, cF), this.handleResize = this.handleResize.bind(this), this.getCastFn = this.getCastFn.bind(this), this.applyEventsSynchronously = this.applyEventsSynchronously.bind(this), this.emitter.on(Xu.Resize, this.handleResize), this.setupDom();
-        for (const AF of this.config.plugins || []) AF.getMirror && AF.getMirror({
+        this.config = Object.assign({}, Ps, Ms), this.handleResize = this.handleResize.bind(this), this.getCastFn = this.getCastFn.bind(this), this.applyEventsSynchronously = this.applyEventsSynchronously.bind(this), this.emitter.on(Lb.Resize, this.handleResize), this.setupDom();
+        for (const Ys of this.config.plugins || []) Ys.getMirror && Ys.getMirror({
           nodeMirror: this.mirror
         });
-        this.emitter.on(Xu.Flush, (() => {
+        this.emitter.on(Lb.Flush, (() => {
           if (this.usingVirtualDom) {
-            const IF = {
+            const qs = {
               mirror: this.mirror,
-              applyCanvas: (FF, cF, IF) => {
-                Kb({
-                  event: FF,
-                  mutation: cF,
-                  target: IF,
+              applyCanvas: (ss, Ms, qs) => {
+                Mv({
+                  event: ss,
+                  mutation: Ms,
+                  target: qs,
                   imageMap: this.imageMap,
                   canvasEventMap: this.canvasEventMap,
                   errorHandler: this.warnCanvasMutationFailed.bind(this)
@@ -10281,49 +10281,49 @@ export const modules = {
               },
               applyInput: this.applyInput.bind(this),
               applyScroll: this.applyScroll.bind(this),
-              applyStyleSheetMutation: (FF, cF) => {
-                FF.source === au.StyleSheetRule ? this.applyStyleSheetRule(FF, cF) : FF.source === au.StyleDeclaration && this.applyStyleDeclaration(FF, cF)
+              applyStyleSheetMutation: (ss, Ms) => {
+                ss.source === Kb.StyleSheetRule ? this.applyStyleSheetRule(ss, Ms) : ss.source === Kb.StyleDeclaration && this.applyStyleDeclaration(ss, Ms)
               },
-              afterAppend: (FF, cF) => {
-                for (const IF of this.config.plugins || []) IF.onBuild && IF.onBuild(FF, {
-                  id: cF,
+              afterAppend: (ss, Ms) => {
+                for (const qs of this.config.plugins || []) qs.onBuild && qs.onBuild(ss, {
+                  id: Ms,
                   replayer: this
                 })
               }
             };
             if (this.iframe.contentDocument) try {
-              VA(this.iframe.contentDocument, this.virtualDom, IF, this.virtualDom.mirror)
-            } catch (FF) {
-              this.warn(FF)
+              tY(this.iframe.contentDocument, this.virtualDom, qs, this.virtualDom.mirror)
+            } catch (ss) {
+              this.warn(ss)
             }
             if (this.virtualDom.destroyTree(), this.usingVirtualDom = !1, Object.keys(this.legacy_missingNodeRetryMap).length)
-              for (const FF in this.legacy_missingNodeRetryMap) try {
-                const cF = this.legacy_missingNodeRetryMap[FF],
-                  KF = RA(cF.node, this.mirror, this.virtualDom.mirror);
-                VA(KF, cF.node, IF, this.virtualDom.mirror), cF.node = KF
-              } catch (cF) {
-                this.warn(cF)
+              for (const ss in this.legacy_missingNodeRetryMap) try {
+                const Ms = this.legacy_missingNodeRetryMap[ss],
+                  Ps = ZY(Ms.node, this.mirror, this.virtualDom.mirror);
+                tY(Ps, Ms.node, qs, this.virtualDom.mirror), Ms.node = Ps
+              } catch (Ms) {
+                this.warn(Ms)
               }
-            this.constructedStyleMutations.forEach((FF => {
-              this.applyStyleSheetMutation(FF)
-            })), this.constructedStyleMutations = [], this.adoptedStyleSheets.forEach((FF => {
-              this.applyAdoptedStyleSheet(FF)
+            this.constructedStyleMutations.forEach((ss => {
+              this.applyStyleSheetMutation(ss)
+            })), this.constructedStyleMutations = [], this.adoptedStyleSheets.forEach((ss => {
+              this.applyAdoptedStyleSheet(ss)
             })), this.adoptedStyleSheets = []
           }
           if (this.mousePos && (this.moveAndHover(this.mousePos.x, this.mousePos.y, this.mousePos.id, !0, this.mousePos.debugData), this.mousePos = null), !0 === this.touchActive ? this.mouse.classList.add("touch-active") : !1 === this.touchActive && this.mouse.classList.remove("touch-active"), this.touchActive = null, this.lastMouseDownEvent) {
-            const [FF, cF] = this.lastMouseDownEvent;
-            FF.dispatchEvent(cF)
+            const [ss, Ms] = this.lastMouseDownEvent;
+            ss.dispatchEvent(Ms)
           }
           this.lastMouseDownEvent = null, this.lastSelectionData && (this.applySelection(this.lastSelectionData), this.lastSelectionData = null)
-        })), this.emitter.on(Xu.PlayBack, (() => {
+        })), this.emitter.on(Lb.PlayBack, (() => {
           this.firstFullSnapshot = null, this.mirror.reset(), this.styleMirror.reset(), this.mediaManager.reset()
         }));
-        const sF = new Pi([], {
+        const as = new ng([], {
           speed: this.config.speed
         });
-        this.service = gi({
-          events: FF.map((FF => cF && cF.unpackFn ? cF.unpackFn(FF) : FF)).sort(((FF, cF) => FF.timestamp - cF.timestamp)),
-          timer: sF,
+        this.service = Vg({
+          events: ss.map((ss => Ms && Ms.unpackFn ? Ms.unpackFn(ss) : ss)).sort(((ss, Ms) => ss.timestamp - Ms.timestamp)),
+          timer: as,
           timeOffset: 0,
           baselineTime: 0,
           lastPlayedEvent: null
@@ -10331,15 +10331,15 @@ export const modules = {
           getCastFn: this.getCastFn,
           applyEventsSynchronously: this.applyEventsSynchronously,
           emitter: this.emitter
-        }), this.service.start(), this.service.subscribe((FF => {
-          this.emitter.emit(Xu.StateChange, {
-            player: FF
+        }), this.service.start(), this.service.subscribe((ss => {
+          this.emitter.emit(Lb.StateChange, {
+            player: ss
           })
-        })), this.speedService = Ei(Ni({
+        })), this.speedService = ug(hg({
           id: "speed",
           context: {
             normalSpeed: -1,
-            timer: sF
+            timer: as
           },
           initial: "normal",
           states: {
@@ -10370,72 +10370,72 @@ export const modules = {
           }
         }, {
           actions: {
-            setSpeed: (FF, cF) => {
-              "payload" in cF && FF.timer.setSpeed(cF.payload.speed)
+            setSpeed: (ss, Ms) => {
+              "payload" in Ms && ss.timer.setSpeed(Ms.payload.speed)
             },
-            recordSpeed: Oi({
-              normalSpeed: FF => FF.timer.speed
+            recordSpeed: Ag({
+              normalSpeed: ss => ss.timer.speed
             }),
-            restoreSpeed: FF => {
-              FF.timer.setSpeed(FF.normalSpeed)
+            restoreSpeed: ss => {
+              ss.timer.setSpeed(ss.normalSpeed)
             }
           }
-        })), this.speedService.start(), this.speedService.subscribe((FF => {
-          this.emitter.emit(Xu.StateChange, {
-            speed: FF
+        })), this.speedService.start(), this.speedService.subscribe((ss => {
+          this.emitter.emit(Lb.StateChange, {
+            speed: ss
           })
-        })), this.mediaManager = new sb({
+        })), this.mediaManager = new qv({
           warn: this.warn.bind(this),
           service: this.service,
           speedService: this.speedService,
           emitter: this.emitter,
           getCurrentTime: this.getCurrentTime.bind(this)
         });
-        const uF = this.service.state.context.events.find((FF => FF.type === xu.Meta)),
-          iF = this.service.state.context.events.find((FF => FF.type === xu.FullSnapshot));
-        if (uF) {
+        const bs = this.service.state.context.events.find((ss => ss.type === Hb.Meta)),
+          gs = this.service.state.context.events.find((ss => ss.type === Hb.FullSnapshot));
+        if (bs) {
           const {
-            width: FF,
-            height: cF
-          } = uF.data;
+            width: ss,
+            height: Ms
+          } = bs.data;
           setTimeout((() => {
-            this.emitter.emit(Xu.Resize, {
-              width: FF,
-              height: cF
+            this.emitter.emit(Lb.Resize, {
+              width: ss,
+              height: Ms
             })
           }), 0)
         }
-        iF && setTimeout((() => {
-          var FF;
-          this.firstFullSnapshot || (this.firstFullSnapshot = iF, this.rebuildFullSnapshot(iF), null == (FF = this.iframe.contentWindow) || FF.scrollTo(iF.data.initialOffset))
-        }), 1), this.service.state.context.events.find(rb) && this.mouse.classList.add("touch-device")
+        gs && setTimeout((() => {
+          var ss;
+          this.firstFullSnapshot || (this.firstFullSnapshot = gs, this.rebuildFullSnapshot(gs), null == (ss = this.iframe.contentWindow) || ss.scrollTo(gs.data.initialOffset))
+        }), 1), this.service.state.context.events.find(vv) && this.mouse.classList.add("touch-device")
       }
       get timer() {
         return this.service.state.context.timer
       }
-      on(FF, cF) {
-        return this.emitter.on(FF, cF), this
+      on(ss, Ms) {
+        return this.emitter.on(ss, Ms), this
       }
-      off(FF, cF) {
-        return this.emitter.off(FF, cF), this
+      off(ss, Ms) {
+        return this.emitter.off(ss, Ms), this
       }
-      setConfig(FF) {
-        Object.keys(FF).forEach((cF => {
-          FF[cF], this.config[cF] = FF[cF]
-        })), this.config.skipInactive || this.backToNormal(), "undefined" !== typeof FF.speed && this.speedService.send({
+      setConfig(ss) {
+        Object.keys(ss).forEach((Ms => {
+          ss[Ms], this.config[Ms] = ss[Ms]
+        })), this.config.skipInactive || this.backToNormal(), "undefined" !== typeof ss.speed && this.speedService.send({
           type: "SET_SPEED",
           payload: {
-            speed: FF.speed
+            speed: ss.speed
           }
-        }), "undefined" !== typeof FF.mouseTail && (!1 === FF.mouseTail ? this.mouseTail && (this.mouseTail.style.display = "none") : (this.mouseTail || (this.mouseTail = document.createElement("canvas"), this.mouseTail.width = Number.parseFloat(this.iframe.width), this.mouseTail.height = Number.parseFloat(this.iframe.height), this.mouseTail.classList.add("replayer-mouse-tail"), this.wrapper.insertBefore(this.mouseTail, this.iframe)), this.mouseTail.style.display = "inherit"))
+        }), "undefined" !== typeof ss.mouseTail && (!1 === ss.mouseTail ? this.mouseTail && (this.mouseTail.style.display = "none") : (this.mouseTail || (this.mouseTail = document.createElement("canvas"), this.mouseTail.width = Number.parseFloat(this.iframe.width), this.mouseTail.height = Number.parseFloat(this.iframe.height), this.mouseTail.classList.add("replayer-mouse-tail"), this.wrapper.insertBefore(this.mouseTail, this.iframe)), this.mouseTail.style.display = "inherit"))
       }
       getMetaData() {
-        const FF = this.service.state.context.events[0],
-          cF = this.service.state.context.events[this.service.state.context.events.length - 1];
+        const ss = this.service.state.context.events[0],
+          Ms = this.service.state.context.events[this.service.state.context.events.length - 1];
         return {
-          startTime: FF.timestamp,
-          endTime: cF.timestamp,
-          totalTime: cF.timestamp - FF.timestamp
+          startTime: ss.timestamp,
+          endTime: Ms.timestamp,
+          totalTime: Ms.timestamp - ss.timestamp
         }
       }
       getCurrentTime() {
@@ -10443,55 +10443,55 @@ export const modules = {
       }
       getTimeOffset() {
         const {
-          baselineTime: FF,
-          events: cF
+          baselineTime: ss,
+          events: Ms
         } = this.service.state.context;
-        return FF - cF[0].timestamp
+        return ss - Ms[0].timestamp
       }
       getMirror() {
         return this.mirror
       }
       play() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        var cF, IF;
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        var Ms, qs;
         this.service.state.matches("paused") || this.service.send({
           type: "PAUSE"
         }), this.service.send({
           type: "PLAY",
           payload: {
-            timeOffset: FF
+            timeOffset: ss
           }
-        }), null == (IF = null == (cF = this.iframe.contentDocument) ? void 0 : cF.getElementsByTagName("html")[0]) || IF.classList.remove("rrweb-paused"), this.emitter.emit(Xu.Start)
+        }), null == (qs = null == (Ms = this.iframe.contentDocument) ? void 0 : Ms.getElementsByTagName("html")[0]) || qs.classList.remove("rrweb-paused"), this.emitter.emit(Lb.Start)
       }
-      pause(FF) {
-        var cF, IF;
-        void 0 === FF && this.service.state.matches("playing") && this.service.send({
+      pause(ss) {
+        var Ms, qs;
+        void 0 === ss && this.service.state.matches("playing") && this.service.send({
           type: "PAUSE"
-        }), "number" === typeof FF && (this.play(FF), this.service.send({
+        }), "number" === typeof ss && (this.play(ss), this.service.send({
           type: "PAUSE"
-        })), null == (IF = null == (cF = this.iframe.contentDocument) ? void 0 : cF.getElementsByTagName("html")[0]) || IF.classList.add("rrweb-paused"), this.emitter.emit(Xu.Pause)
+        })), null == (qs = null == (Ms = this.iframe.contentDocument) ? void 0 : Ms.getElementsByTagName("html")[0]) || qs.classList.add("rrweb-paused"), this.emitter.emit(Lb.Pause)
       }
       resume() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        this.warn("The 'resume' was deprecated in 1.0. Please use 'play' method which has the same interface."), this.play(FF), this.emitter.emit(Xu.Resume)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        this.warn("The 'resume' was deprecated in 1.0. Please use 'play' method which has the same interface."), this.play(ss), this.emitter.emit(Lb.Resume)
       }
       destroy() {
-        this.pause(), this.mirror.reset(), this.styleMirror.reset(), this.mediaManager.reset(), this.config.root.removeChild(this.wrapper), this.emitter.emit(Xu.Destroy)
+        this.pause(), this.mirror.reset(), this.styleMirror.reset(), this.mediaManager.reset(), this.config.root.removeChild(this.wrapper), this.emitter.emit(Lb.Destroy)
       }
-      startLive(FF) {
+      startLive(ss) {
         this.service.send({
           type: "TO_LIVE",
           payload: {
-            baselineTime: FF
+            baselineTime: ss
           }
         })
       }
-      addEvent(FF) {
-        const cF = this.config.unpackFn ? this.config.unpackFn(FF) : FF;
-        rb(cF) && this.mouse.classList.add("touch-device"), Promise.resolve().then((() => this.service.send({
+      addEvent(ss) {
+        const Ms = this.config.unpackFn ? this.config.unpackFn(ss) : ss;
+        vv(Ms) && this.mouse.classList.add("touch-device"), Promise.resolve().then((() => this.service.send({
           type: "ADD_EVENT",
           payload: {
-            event: cF
+            event: Ms
           }
         })))
       }
@@ -10502,752 +10502,752 @@ export const modules = {
         this.iframe.setAttribute("scrolling", "no"), this.iframe.style.pointerEvents = "none"
       }
       resetCache() {
-        this.cache = gI()
+        this.cache = mq()
       }
       setupDom() {
-        this.wrapper = document.createElement("div"), this.wrapper.classList.add("replayer-wrapper"), this.config.root.appendChild(this.wrapper), this.mouse = document.createElement("div"), this.mouse.classList.add("replayer-mouse"), this.wrapper.appendChild(this.mouse), !1 !== this.config.mouseTail && (this.mouseTail = document.createElement("canvas"), this.mouseTail.classList.add("replayer-mouse-tail"), this.mouseTail.style.display = "inherit", this.wrapper.appendChild(this.mouseTail)), this.config.UNSAFE_replayCanvas ? (this.iframe = document.createElement("iframe"), this.iframe.setAttribute("sandbox", "allow-same-origin allow-scripts"), this.wrapper.appendChild(this.iframe), this.UNSAFE_replayCanvas = !0) : (this.iframe = function(FF) {
-          var cF;
-          if (!FF.root.isConnected) throw new Error(WI);
-          const IF = FF.root.ownerDocument.createElement("iframe");
-          for (const [sF, AF] of Object.entries(FF.iframeAttributes || {})) "sandbox" !== sF && IF.setAttribute(sF, AF);
-          IF.setAttribute("sandbox", "allow-same-origin"), FF.root.appendChild(IF);
-          const KF = IF.contentDocument;
-          if (!KF || !IF.contentWindow) throw null == (cF = IF.parentNode) || cF.removeChild(IF), new Error(WI);
-          return vI.add(KF), IF
+        this.wrapper = document.createElement("div"), this.wrapper.classList.add("replayer-wrapper"), this.config.root.appendChild(this.wrapper), this.mouse = document.createElement("div"), this.mouse.classList.add("replayer-mouse"), this.wrapper.appendChild(this.mouse), !1 !== this.config.mouseTail && (this.mouseTail = document.createElement("canvas"), this.mouseTail.classList.add("replayer-mouse-tail"), this.mouseTail.style.display = "inherit", this.wrapper.appendChild(this.mouseTail)), this.config.UNSAFE_replayCanvas ? (this.iframe = document.createElement("iframe"), this.iframe.setAttribute("sandbox", "allow-same-origin allow-scripts"), this.wrapper.appendChild(this.iframe), this.UNSAFE_replayCanvas = !0) : (this.iframe = function(ss) {
+          var Ms;
+          if (!ss.root.isConnected) throw new Error(sP);
+          const qs = ss.root.ownerDocument.createElement("iframe");
+          for (const [as, Ys] of Object.entries(ss.iframeAttributes || {})) "sandbox" !== as && qs.setAttribute(as, Ys);
+          qs.setAttribute("sandbox", "allow-same-origin"), ss.root.appendChild(qs);
+          const Ps = qs.contentDocument;
+          if (!Ps || !qs.contentWindow) throw null == (Ms = qs.parentNode) || Ms.removeChild(qs), new Error(sP);
+          return MP.add(Ps), qs
         }({
           root: this.wrapper
-        }), this.UNSAFE_replayCanvas = !1), this.iframe.style.display = "none", this.disableInteract(), this.iframe.contentWindow && this.iframe.contentDocument && (qi(this.iframe.contentWindow, this.iframe.contentDocument), Yu(this.iframe.contentWindow))
+        }), this.UNSAFE_replayCanvas = !1), this.iframe.style.display = "none", this.disableInteract(), this.iframe.contentWindow && this.iframe.contentDocument && (Kg(this.iframe.contentWindow, this.iframe.contentDocument), Bb(this.iframe.contentWindow))
       }
-      rebuildFullSnapshot(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      rebuildFullSnapshot(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
         if (!this.iframe.contentDocument) return this.warn("Looks like your replayer has been destroyed.");
         Object.keys(this.legacy_missingNodeRetryMap).length && this.warn("Found unresolved missing node map", this.legacy_missingNodeRetryMap), this.legacy_missingNodeRetryMap = {};
-        const IF = [],
-          KF = new Set,
-          sF = (cF, sF) => {
-            if ("DIALOG" === cF.nodeName && KF.add(cF), this.collectIframeAndAttachDocument(IF, cF), this.mediaManager.isSupportedMediaElement(cF)) {
+        const qs = [],
+          Ps = new Set,
+          as = (Ms, as) => {
+            if ("DIALOG" === Ms.nodeName && Ps.add(Ms), this.collectIframeAndAttachDocument(qs, Ms), this.mediaManager.isSupportedMediaElement(Ms)) {
               const {
-                events: IF
+                events: qs
               } = this.service.state.context;
-              this.mediaManager.addMediaElements(cF, FF.timestamp - IF[0].timestamp, this.mirror)
+              this.mediaManager.addMediaElements(Ms, ss.timestamp - qs[0].timestamp, this.mirror)
             }
-            for (const FF of this.config.plugins || []) FF.onBuild && FF.onBuild(cF, {
-              id: sF,
+            for (const ss of this.config.plugins || []) ss.onBuild && ss.onBuild(Ms, {
+              id: as,
               replayer: this
             })
           };
-        this.usingVirtualDom && (this.virtualDom.destroyTree(), this.usingVirtualDom = !1), this.mirror.reset(), sK(FF.data.node, {
+        this.usingVirtualDom && (this.virtualDom.destroyTree(), this.usingVirtualDom = !1), this.mirror.reset(), bP(ss.data.node, {
           doc: this.iframe.contentDocument,
-          afterAppend: sF,
+          afterAppend: as,
           cache: this.cache,
           mirror: this.mirror,
           UNSAFE_allowUnprotectedRebuild: this.UNSAFE_replayCanvas
-        }), sF(this.iframe.contentDocument, FF.data.node.id);
+        }), as(this.iframe.contentDocument, ss.data.node.id);
         for (const {
-            mutationInQueue: iF,
-            builtNode: bF
+            mutationInQueue: gs,
+            builtNode: vs
           }
-          of IF) this.attachDocumentToIframe(iF, bF), this.newDocumentQueue = this.newDocumentQueue.filter((FF => FF !== iF));
+          of qs) this.attachDocumentToIframe(gs, vs), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== gs));
         const {
-          documentElement: AF,
-          head: uF
+          documentElement: Ys,
+          head: bs
         } = this.iframe.contentDocument;
-        this.insertStyleRules(AF, uF), KF.forEach((FF => Ab(FF))), this.service.state.matches("playing") || this.iframe.contentDocument.getElementsByTagName("html")[0].classList.add("rrweb-paused"), this.emitter.emit(Xu.FullsnapshotRebuilded, FF), cF || this.waitForStylesheetLoad(), this.config.UNSAFE_replayCanvas && this.preloadAllImages()
+        this.insertStyleRules(Ys, bs), Ps.forEach((ss => Pv(ss))), this.service.state.matches("playing") || this.iframe.contentDocument.getElementsByTagName("html")[0].classList.add("rrweb-paused"), this.emitter.emit(Lb.FullsnapshotRebuilded, ss), Ms || this.waitForStylesheetLoad(), this.config.UNSAFE_replayCanvas && this.preloadAllImages()
       }
-      insertStyleRules(FF, cF) {
-        var IF;
-        const KF = (sF = this.config.blockClass, [`.${sF} { background: currentColor }`, "noscript { display: none !important; }"]).concat(this.config.insertStyleRules);
-        var sF;
-        if (this.config.pauseAnimation && KF.push("html.rrweb-paused *, html.rrweb-paused *:before, html.rrweb-paused *:after { animation-play-state: paused !important; }"), KF.length)
+      insertStyleRules(ss, Ms) {
+        var qs;
+        const Ps = (as = this.config.blockClass, [`.${as} { background: currentColor }`, "noscript { display: none !important; }"]).concat(this.config.insertStyleRules);
+        var as;
+        if (this.config.pauseAnimation && Ps.push("html.rrweb-paused *, html.rrweb-paused *:before, html.rrweb-paused *:after { animation-play-state: paused !important; }"), Ps.length)
           if (this.usingVirtualDom) {
-            const IF = this.virtualDom.createElement("style");
-            this.virtualDom.mirror.add(IF, HA(IF, this.virtualDom.unserializedId)), FF.insertBefore(IF, cF), IF.rules.push({
-              source: au.StyleSheetRule,
-              adds: KF.map(((FF, cF) => ({
-                rule: FF,
-                index: cF
+            const qs = this.virtualDom.createElement("style");
+            this.virtualDom.mirror.add(qs, AY(qs, this.virtualDom.unserializedId)), ss.insertBefore(qs, Ms), qs.rules.push({
+              source: Kb.StyleSheetRule,
+              adds: Ps.map(((ss, Ms) => ({
+                rule: ss,
+                index: Ms
               })))
             })
           } else {
-            const sF = document.createElement("style");
-            FF.insertBefore(sF, cF);
-            for (let FF = 0; FF < KF.length; FF++) null == (IF = sF.sheet) || IF.insertRule(KF[FF], FF)
+            const as = document.createElement("style");
+            ss.insertBefore(as, Ms);
+            for (let ss = 0; ss < Ps.length; ss++) null == (qs = as.sheet) || qs.insertRule(Ps[ss], ss)
           }
       }
-      attachDocumentToIframe(FF, cF) {
-        const IF = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror,
-          KF = [],
-          sF = new Set,
-          AF = (FF, AF) => {
-            "DIALOG" === FF.nodeName && sF.add(FF), this.collectIframeAndAttachDocument(KF, FF);
-            const uF = IF.getMeta(FF);
-            if ((null == uF ? void 0 : uF.type) === yu.Element && "HTML" === (null == uF ? void 0 : uF.tagName.toUpperCase())) {
+      attachDocumentToIframe(ss, Ms) {
+        const qs = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror,
+          Ps = [],
+          as = new Set,
+          Ys = (ss, Ys) => {
+            "DIALOG" === ss.nodeName && as.add(ss), this.collectIframeAndAttachDocument(Ps, ss);
+            const bs = qs.getMeta(ss);
+            if ((null == bs ? void 0 : bs.type) === Tb.Element && "HTML" === (null == bs ? void 0 : bs.tagName.toUpperCase())) {
               const {
-                documentElement: FF,
-                head: IF
-              } = cF.contentDocument;
-              this.insertStyleRules(FF, IF)
+                documentElement: ss,
+                head: qs
+              } = Ms.contentDocument;
+              this.insertStyleRules(ss, qs)
             }
             if (!this.usingVirtualDom)
-              for (const cF of this.config.plugins || []) cF.onBuild && cF.onBuild(FF, {
-                id: AF,
+              for (const Ms of this.config.plugins || []) Ms.onBuild && Ms.onBuild(ss, {
+                id: Ys,
                 replayer: this
               })
           };
-        KK(FF.node, {
-          doc: cF.contentDocument,
-          mirror: IF,
+        YP(ss.node, {
+          doc: Ms.contentDocument,
+          mirror: qs,
           hackCss: !0,
           skipChild: !1,
-          afterAppend: AF,
+          afterAppend: Ys,
           cache: this.cache
-        }), AF(cF.contentDocument, FF.node.id);
+        }), Ys(Ms.contentDocument, ss.node.id);
         for (const {
-            mutationInQueue: uF,
-            builtNode: iF
+            mutationInQueue: bs,
+            builtNode: gs
           }
-          of KF) this.attachDocumentToIframe(uF, iF), this.newDocumentQueue = this.newDocumentQueue.filter((FF => FF !== uF));
-        sF.forEach((FF => Ab(FF)))
+          of Ps) this.attachDocumentToIframe(bs, gs), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== bs));
+        as.forEach((ss => Pv(ss)))
       }
-      collectIframeAndAttachDocument(FF, cF) {
-        if (Ju(cF, this.mirror)) {
-          const IF = this.newDocumentQueue.find((FF => FF.parentId === this.mirror.getId(cF)));
-          IF && FF.push({
-            mutationInQueue: IF,
-            builtNode: cF
+      collectIframeAndAttachDocument(ss, Ms) {
+        if (ib(Ms, this.mirror)) {
+          const qs = this.newDocumentQueue.find((ss => ss.parentId === this.mirror.getId(Ms)));
+          qs && ss.push({
+            mutationInQueue: qs,
+            builtNode: Ms
           })
         }
       }
       waitForStylesheetLoad() {
-        var FF;
-        const cF = null == (FF = this.iframe.contentDocument) ? void 0 : FF.head;
-        if (cF) {
-          const FF = new Set;
-          let IF, KF = this.service.state;
-          const sF = () => {
-            KF = this.service.state
+        var ss;
+        const Ms = null == (ss = this.iframe.contentDocument) ? void 0 : ss.head;
+        if (Ms) {
+          const ss = new Set;
+          let qs, Ps = this.service.state;
+          const as = () => {
+            Ps = this.service.state
           };
-          this.emitter.on(Xu.Start, sF), this.emitter.on(Xu.Pause, sF);
-          const AF = () => {
-            this.emitter.off(Xu.Start, sF), this.emitter.off(Xu.Pause, sF)
+          this.emitter.on(Lb.Start, as), this.emitter.on(Lb.Pause, as);
+          const Ys = () => {
+            this.emitter.off(Lb.Start, as), this.emitter.off(Lb.Pause, as)
           };
-          cF.querySelectorAll('link[rel="stylesheet"]').forEach((cF => {
-            cF.sheet || (FF.add(cF), cF.addEventListener("load", (() => {
-              FF.delete(cF), 0 === FF.size && -1 !== IF && (KF.matches("playing") && this.play(this.getCurrentTime()), this.emitter.emit(Xu.LoadStylesheetEnd), IF && clearTimeout(IF), AF())
+          Ms.querySelectorAll('link[rel="stylesheet"]').forEach((Ms => {
+            Ms.sheet || (ss.add(Ms), Ms.addEventListener("load", (() => {
+              ss.delete(Ms), 0 === ss.size && -1 !== qs && (Ps.matches("playing") && this.play(this.getCurrentTime()), this.emitter.emit(Lb.LoadStylesheetEnd), qs && clearTimeout(qs), Ys())
             })))
-          })), FF.size > 0 && (this.service.send({
+          })), ss.size > 0 && (this.service.send({
             type: "PAUSE"
-          }), this.emitter.emit(Xu.LoadStylesheetStart), IF = setTimeout((() => {
-            KF.matches("playing") && this.play(this.getCurrentTime()), IF = -1, AF()
+          }), this.emitter.emit(Lb.LoadStylesheetStart), qs = setTimeout((() => {
+            Ps.matches("playing") && this.play(this.getCurrentTime()), qs = -1, Ys()
           }), this.config.loadTimeout))
         }
       }
       async preloadAllImages() {
-        const FF = [];
-        for (const cF of this.service.state.context.events)
-          if (cF.type === xu.IncrementalSnapshot && cF.data.source === au.CanvasMutation) {
-            FF.push(this.deserializeAndPreloadCanvasEvents(cF.data, cF));
-            ("commands" in cF.data ? cF.data.commands : [cF.data]).forEach((FF => {
-              this.preloadImages(FF, cF)
+        const ss = [];
+        for (const Ms of this.service.state.context.events)
+          if (Ms.type === Hb.IncrementalSnapshot && Ms.data.source === Kb.CanvasMutation) {
+            ss.push(this.deserializeAndPreloadCanvasEvents(Ms.data, Ms));
+            ("commands" in Ms.data ? Ms.data.commands : [Ms.data]).forEach((ss => {
+              this.preloadImages(ss, Ms)
             }))
-          } return Promise.all(FF)
+          } return Promise.all(ss)
       }
-      preloadImages(FF, cF) {
-        if ("drawImage" === FF.property && "string" === typeof FF.args[0] && !this.imageMap.has(cF)) {
-          const FF = document.createElement("canvas"),
-            cF = FF.getContext("2d"),
-            IF = null == cF ? void 0 : cF.createImageData(FF.width, FF.height);
-          null == cF || cF.putImageData(IF, 0, 0)
+      preloadImages(ss, Ms) {
+        if ("drawImage" === ss.property && "string" === typeof ss.args[0] && !this.imageMap.has(Ms)) {
+          const ss = document.createElement("canvas"),
+            Ms = ss.getContext("2d"),
+            qs = null == Ms ? void 0 : Ms.createImageData(ss.width, ss.height);
+          null == Ms || Ms.putImageData(qs, 0, 0)
         }
       }
-      async deserializeAndPreloadCanvasEvents(FF, cF) {
-        if (!this.canvasEventMap.has(cF)) {
-          const IF = {
+      async deserializeAndPreloadCanvasEvents(ss, Ms) {
+        if (!this.canvasEventMap.has(Ms)) {
+          const qs = {
             isUnchanged: !0
           };
-          if ("commands" in FF) {
-            const KF = await Promise.all(FF.commands.map((async FF => {
-              const cF = await Promise.all(FF.args.map(Fb(this.imageMap, null, IF)));
+          if ("commands" in ss) {
+            const Ps = await Promise.all(ss.commands.map((async ss => {
+              const Ms = await Promise.all(ss.args.map(jg(this.imageMap, null, qs)));
               return {
-                ...FF,
-                args: cF
+                ...ss,
+                args: Ms
               }
             })));
-            !1 === IF.isUnchanged && this.canvasEventMap.set(cF, {
-              ...FF,
-              commands: KF
+            !1 === qs.isUnchanged && this.canvasEventMap.set(Ms, {
+              ...ss,
+              commands: Ps
             })
           } else {
-            const KF = await Promise.all(FF.args.map(Fb(this.imageMap, null, IF)));
-            !1 === IF.isUnchanged && this.canvasEventMap.set(cF, {
-              ...FF,
-              args: KF
+            const Ps = await Promise.all(ss.args.map(jg(this.imageMap, null, qs)));
+            !1 === qs.isUnchanged && this.canvasEventMap.set(Ms, {
+              ...ss,
+              args: Ps
             })
           }
         }
       }
-      applyIncremental(FF, cF) {
-        var IF, KF, sF;
+      applyIncremental(ss, Ms) {
+        var qs, Ps, as;
         const {
-          data: AF
-        } = FF;
-        switch (AF.source) {
-          case au.Mutation:
+          data: Ys
+        } = ss;
+        switch (Ys.source) {
+          case Kb.Mutation:
             try {
-              this.applyMutation(AF, cF)
-            } catch (uF) {
-              this.warn(`Exception in mutation ${uF.message||uF}`, AF)
+              this.applyMutation(Ys, Ms)
+            } catch (bs) {
+              this.warn(`Exception in mutation ${bs.message||bs}`, Ys)
             }
             break;
-          case au.Drag:
-          case au.TouchMove:
-          case au.MouseMove:
-            if (cF) {
-              const FF = AF.positions[AF.positions.length - 1];
+          case Kb.Drag:
+          case Kb.TouchMove:
+          case Kb.MouseMove:
+            if (Ms) {
+              const ss = Ys.positions[Ys.positions.length - 1];
               this.mousePos = {
-                x: FF.x,
-                y: FF.y,
-                id: FF.id,
-                debugData: AF
+                x: ss.x,
+                y: ss.y,
+                id: ss.id,
+                debugData: Ys
               }
-            } else AF.positions.forEach((IF => {
-              const KF = {
+            } else Ys.positions.forEach((qs => {
+              const Ps = {
                 doAction: () => {
-                  this.moveAndHover(IF.x, IF.y, IF.id, cF, AF)
+                  this.moveAndHover(qs.x, qs.y, qs.id, Ms, Ys)
                 },
-                delay: IF.timeOffset + FF.timestamp - this.service.state.context.baselineTime
+                delay: qs.timeOffset + ss.timestamp - this.service.state.context.baselineTime
               };
-              this.timer.addAction(KF)
+              this.timer.addAction(Ps)
             })), this.timer.addAction({
               doAction() {},
-              delay: FF.delay - (null == (IF = AF.positions[0]) ? void 0 : IF.timeOffset)
+              delay: ss.delay - (null == (qs = Ys.positions[0]) ? void 0 : qs.timeOffset)
             });
             break;
-          case au.MouseInteraction: {
-            if (-1 === AF.id) break;
-            const FF = new Event(CF(qu[AF.type])),
-              IF = this.mirror.NAF(AF.id);
-            if (!IF) return this.debugNodeNotFound(AF, AF.id);
-            this.emitter.emit(Xu.MouseInteraction, {
-              type: AF.type,
-              target: IF
+          case Kb.MouseInteraction: {
+            if (-1 === Ys.id) break;
+            const ss = new Event(Hs(nb[Ys.type])),
+              qs = this.mirror.Gbs(Ys.id);
+            if (!qs) return this.debugNodeNotFound(Ys, Ys.id);
+            this.emitter.emit(Lb.MouseInteraction, {
+              type: Ys.type,
+              target: qs
             });
             const {
-              triggerFocus: KF
+              triggerFocus: Ps
             } = this.config;
-            switch (AF.type) {
-              case qu.Blur:
-                "blur" in IF && IF.blur();
+            switch (Ys.type) {
+              case nb.Blur:
+                "blur" in qs && qs.blur();
                 break;
-              case qu.Focus:
-                KF && IF.focus && IF.focus({
+              case nb.Focus:
+                Ps && qs.focus && qs.focus({
                   preventScroll: !0
                 });
                 break;
-              case qu.Click:
-              case qu.TouchStart:
-              case qu.TouchEnd:
-              case qu.MouseDown:
-              case qu.MouseUp:
-                cF ? (AF.type === qu.TouchStart ? this.touchActive = !0 : AF.type === qu.TouchEnd && (this.touchActive = !1), AF.type === qu.MouseDown ? this.lastMouseDownEvent = [IF, FF] : AF.type === qu.MouseUp && (this.lastMouseDownEvent = null), this.mousePos = {
-                  x: AF.x || 0,
-                  y: AF.y || 0,
-                  id: AF.id,
-                  debugData: AF
-                }) : (AF.type === qu.TouchStart && (this.tailPositions.length = 0), this.moveAndHover(AF.x || 0, AF.y || 0, AF.id, cF, AF), AF.type === qu.Click ? (this.mouse.classList.remove("active"), this.mouse.offsetWidth, this.mouse.classList.add("active")) : AF.type === qu.TouchStart ? (this.mouse.offsetWidth, this.mouse.classList.add("touch-active")) : AF.type === qu.TouchEnd ? this.mouse.classList.remove("touch-active") : IF.dispatchEvent(FF));
+              case nb.Click:
+              case nb.TouchStart:
+              case nb.TouchEnd:
+              case nb.MouseDown:
+              case nb.MouseUp:
+                Ms ? (Ys.type === nb.TouchStart ? this.touchActive = !0 : Ys.type === nb.TouchEnd && (this.touchActive = !1), Ys.type === nb.MouseDown ? this.lastMouseDownEvent = [qs, ss] : Ys.type === nb.MouseUp && (this.lastMouseDownEvent = null), this.mousePos = {
+                  x: Ys.x || 0,
+                  y: Ys.y || 0,
+                  id: Ys.id,
+                  debugData: Ys
+                }) : (Ys.type === nb.TouchStart && (this.tailPositions.length = 0), this.moveAndHover(Ys.x || 0, Ys.y || 0, Ys.id, Ms, Ys), Ys.type === nb.Click ? (this.mouse.classList.remove("active"), this.mouse.offsetWidth, this.mouse.classList.add("active")) : Ys.type === nb.TouchStart ? (this.mouse.offsetWidth, this.mouse.classList.add("touch-active")) : Ys.type === nb.TouchEnd ? this.mouse.classList.remove("touch-active") : qs.dispatchEvent(ss));
                 break;
-              case qu.TouchCancel:
-                cF ? this.touchActive = !1 : this.mouse.classList.remove("touch-active");
+              case nb.TouchCancel:
+                Ms ? this.touchActive = !1 : this.mouse.classList.remove("touch-active");
                 break;
               default:
-                IF.dispatchEvent(FF)
+                qs.dispatchEvent(ss)
             }
             break
           }
-          case au.Scroll:
-            if (-1 === AF.id) break;
+          case Kb.Scroll:
+            if (-1 === Ys.id) break;
             if (this.usingVirtualDom) {
-              const FF = this.virtualDom.mirror.NAF(AF.id);
-              if (!FF) return this.debugNodeNotFound(AF, AF.id);
-              FF.scrollData = AF;
+              const ss = this.virtualDom.mirror.Gbs(Ys.id);
+              if (!ss) return this.debugNodeNotFound(Ys, Ys.id);
+              ss.scrollData = Ys;
               break
             }
-            this.applyScroll(AF, cF);
+            this.applyScroll(Ys, Ms);
             break;
-          case au.ViewportResize:
-            this.emitter.emit(Xu.Resize, {
-              width: AF.width,
-              height: AF.height
+          case Kb.ViewportResize:
+            this.emitter.emit(Lb.Resize, {
+              width: Ys.width,
+              height: Ys.height
             });
             break;
-          case au.Input:
-            if (-1 === AF.id) break;
+          case Kb.Input:
+            if (-1 === Ys.id) break;
             if (this.usingVirtualDom) {
-              const FF = this.virtualDom.mirror.NAF(AF.id);
-              if (!FF) return this.debugNodeNotFound(AF, AF.id);
-              FF.inputData = AF;
+              const ss = this.virtualDom.mirror.Gbs(Ys.id);
+              if (!ss) return this.debugNodeNotFound(Ys, Ys.id);
+              ss.inputData = Ys;
               break
             }
-            this.applyInput(AF);
+            this.applyInput(Ys);
             break;
-          case au.MediaInteraction: {
-            const cF = this.usingVirtualDom ? this.virtualDom.mirror.NAF(AF.id) : this.mirror.NAF(AF.id);
-            if (!cF) return this.debugNodeNotFound(AF, AF.id);
-            const IF = cF,
+          case Kb.MediaInteraction: {
+            const Ms = this.usingVirtualDom ? this.virtualDom.mirror.Gbs(Ys.id) : this.mirror.Gbs(Ys.id);
+            if (!Ms) return this.debugNodeNotFound(Ys, Ys.id);
+            const qs = Ms,
               {
-                events: KF
+                events: Ps
               } = this.service.state.context;
             this.mediaManager.mediaMutation({
-              target: IF,
-              timeOffset: FF.timestamp - KF[0].timestamp,
-              mutation: AF
+              target: qs,
+              timeOffset: ss.timestamp - Ps[0].timestamp,
+              mutation: Ys
             });
             break
           }
-          case au.StyleSheetRule:
-          case au.StyleDeclaration:
-            this.usingVirtualDom ? AF.styleId ? this.constructedStyleMutations.push(AF) : AF.id && (null == (KF = this.virtualDom.mirror.NAF(AF.id)) || KF.rules.push(AF)) : this.applyStyleSheetMutation(AF);
+          case Kb.StyleSheetRule:
+          case Kb.StyleDeclaration:
+            this.usingVirtualDom ? Ys.styleId ? this.constructedStyleMutations.push(Ys) : Ys.id && (null == (Ps = this.virtualDom.mirror.Gbs(Ys.id)) || Ps.rules.push(Ys)) : this.applyStyleSheetMutation(Ys);
             break;
-          case au.CanvasMutation:
+          case Kb.CanvasMutation:
             if (!this.config.UNSAFE_replayCanvas) return;
             if (this.usingVirtualDom) {
-              const cF = this.virtualDom.mirror.NAF(AF.id);
-              if (!cF) return this.debugNodeNotFound(AF, AF.id);
-              cF.canvasMutations.push({
-                event: FF,
-                mutation: AF
+              const Ms = this.virtualDom.mirror.Gbs(Ys.id);
+              if (!Ms) return this.debugNodeNotFound(Ys, Ys.id);
+              Ms.canvasMutations.push({
+                event: ss,
+                mutation: Ys
               })
             } else {
-              const cF = this.mirror.NAF(AF.id);
-              if (!cF) return this.debugNodeNotFound(AF, AF.id);
-              Kb({
-                event: FF,
-                mutation: AF,
-                target: cF,
+              const Ms = this.mirror.Gbs(Ys.id);
+              if (!Ms) return this.debugNodeNotFound(Ys, Ys.id);
+              Mv({
+                event: ss,
+                mutation: Ys,
+                target: Ms,
                 imageMap: this.imageMap,
                 canvasEventMap: this.canvasEventMap,
                 errorHandler: this.warnCanvasMutationFailed.bind(this)
               })
             }
             break;
-          case au.Font:
+          case Kb.Font:
             try {
-              const FF = new FontFace(AF.family, AF.buffer ? new Uint8Array(JSON.parse(AF.fontSource)) : AF.fontSource, AF.descriptors);
-              null == (sF = this.iframe.contentDocument) || sF.fonts.add(FF)
-            } catch (uF) {
-              this.warn(uF)
+              const ss = new FontFace(Ys.family, Ys.buffer ? new Uint8Array(JSON.parse(Ys.fontSource)) : Ys.fontSource, Ys.descriptors);
+              null == (as = this.iframe.contentDocument) || as.fonts.add(ss)
+            } catch (bs) {
+              this.warn(bs)
             }
             break;
-          case au.Selection:
-            if (cF) {
-              this.lastSelectionData = AF;
+          case Kb.Selection:
+            if (Ms) {
+              this.lastSelectionData = Ys;
               break
             }
-            this.applySelection(AF);
+            this.applySelection(Ys);
             break;
-          case au.AdoptedStyleSheet:
-            this.usingVirtualDom ? this.adoptedStyleSheets.push(AF) : this.applyAdoptedStyleSheet(AF)
+          case Kb.AdoptedStyleSheet:
+            this.usingVirtualDom ? this.adoptedStyleSheets.push(Ys) : this.applyAdoptedStyleSheet(Ys)
         }
       }
-      applyMutation(FF, cF) {
-        if (this.config.useVirtualDom && !this.usingVirtualDom && cF && (this.usingVirtualDom = !0, yA(this.iframe.contentDocument, this.mirror, this.virtualDom), Object.keys(this.legacy_missingNodeRetryMap).length))
-          for (const bF in this.legacy_missingNodeRetryMap) try {
-            const FF = this.legacy_missingNodeRetryMap[bF],
-              cF = XA(FF.node, this.virtualDom, this.mirror);
-            cF && (FF.node = cF)
-          } catch (iF) {
-            this.warn(iF)
+      applyMutation(ss, Ms) {
+        if (this.config.useVirtualDom && !this.usingVirtualDom && Ms && (this.usingVirtualDom = !0, TY(this.iframe.contentDocument, this.mirror, this.virtualDom), Object.keys(this.legacy_missingNodeRetryMap).length))
+          for (const vs in this.legacy_missingNodeRetryMap) try {
+            const ss = this.legacy_missingNodeRetryMap[vs],
+              Ms = LY(ss.node, this.virtualDom, this.mirror);
+            Ms && (ss.node = Ms)
+          } catch (gs) {
+            this.warn(gs)
           }
-        const IF = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror;
-        FF.removes = FF.removes.filter((cF => !!IF.NAF(cF.id) || (this.warnNodeNotFound(FF, cF.id), !1))), FF.removes.forEach((cF => {
-          var KF;
-          const sF = IF.NAF(cF.id);
-          if (!sF) return;
-          let AF = IF.NAF(cF.parentId);
-          if (!AF) return this.warnNodeNotFound(FF, cF.parentId);
-          if (cF.isShadow && tu(AF) && (AF = AF.shadowRoot), IF.removeNodeFromMap(sF), AF) try {
-            AF.removeChild(sF), this.usingVirtualDom && "#text" === sF.nodeName && "STYLE" === AF.nodeName && (null == (KF = AF.rules) ? void 0 : KF.length) > 0 && (AF.rules = [])
-          } catch (iF) {
-            if (!(iF instanceof DOMException)) throw iF;
-            this.warn("parent could not remove child in mutation", AF, sF, FF)
+        const qs = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror;
+        ss.removes = ss.removes.filter((Ms => !!qs.Gbs(Ms.id) || (this.warnNodeNotFound(ss, Ms.id), !1))), ss.removes.forEach((Ms => {
+          var Ps;
+          const as = qs.Gbs(Ms.id);
+          if (!as) return;
+          let Ys = qs.Gbs(Ms.parentId);
+          if (!Ys) return this.warnNodeNotFound(ss, Ms.parentId);
+          if (Ms.isShadow && Gb(Ys) && (Ys = Ys.shadowRoot), qs.removeNodeFromMap(as), Ys) try {
+            Ys.removeChild(as), this.usingVirtualDom && "#text" === as.nodeName && "STYLE" === Ys.nodeName && (null == (Ps = Ys.rules) ? void 0 : Ps.length) > 0 && (Ys.rules = [])
+          } catch (gs) {
+            if (!(gs instanceof DOMException)) throw gs;
+            this.warn("parent could not remove child in mutation", Ys, as, ss)
           }
         }));
-        const KF = {
+        const Ps = {
             ...this.legacy_missingNodeRetryMap
           },
-          sF = [],
-          AF = FF => {
-            var cF, AF;
+          as = [],
+          Ys = ss => {
+            var Ms, Ys;
             if (!this.iframe.contentDocument) return this.warn("Looks like your replayer has been destroyed.");
-            let uF = IF.NAF(FF.parentId);
-            if (!uF) return FF.node.type === yu.Document ? this.newDocumentQueue.push(FF) : sF.push(FF);
-            FF.node.isShadow && (tu(uF) || uF.attachShadow({
+            let bs = qs.Gbs(ss.parentId);
+            if (!bs) return ss.node.type === Tb.Document ? this.newDocumentQueue.push(ss) : as.push(ss);
+            ss.node.isShadow && (Gb(bs) || bs.attachShadow({
               mode: "open"
-            }), uF = uF.shadowRoot);
-            let iF = null,
-              bF = null;
-            if (FF.previousId && (iF = IF.NAF(FF.previousId)), FF.nextId && (bF = IF.NAF(FF.nextId)), (FF => {
-                let cF = null;
-                return FF.nextId && (cF = IF.NAF(FF.nextId)), null !== FF.nextId && void 0 !== FF.nextId && -1 !== FF.nextId && !cF
-              })(FF)) return sF.push(FF);
-            if (FF.node.rootId && !IF.NAF(FF.node.rootId)) return;
-            const oF = FF.node.rootId ? IF.NAF(FF.node.rootId) : this.usingVirtualDom ? this.virtualDom : this.iframe.contentDocument;
-            if (Ju(uF, IF)) return void this.attachDocumentToIframe(FF, uF);
-            const rF = (FF, cF) => {
+            }), bs = bs.shadowRoot);
+            let gs = null,
+              vs = null;
+            if (ss.previousId && (gs = qs.Gbs(ss.previousId)), ss.nextId && (vs = qs.Gbs(ss.nextId)), (ss => {
+                let Ms = null;
+                return ss.nextId && (Ms = qs.Gbs(ss.nextId)), null !== ss.nextId && void 0 !== ss.nextId && -1 !== ss.nextId && !Ms
+              })(ss)) return as.push(ss);
+            if (ss.node.rootId && !qs.Gbs(ss.node.rootId)) return;
+            const Fs = ss.node.rootId ? qs.Gbs(ss.node.rootId) : this.usingVirtualDom ? this.virtualDom : this.iframe.contentDocument;
+            if (ib(bs, qs)) return void this.attachDocumentToIframe(ss, bs);
+            const zs = (ss, Ms) => {
                 if (!this.usingVirtualDom) {
-                  Ab(FF);
-                  for (const IF of this.config.plugins || []) IF.onBuild && IF.onBuild(FF, {
-                    id: cF,
+                  Pv(ss);
+                  for (const qs of this.config.plugins || []) qs.onBuild && qs.onBuild(ss, {
+                    id: Ms,
                     replayer: this
                   })
                 }
               },
-              GF = KK(FF.node, {
-                doc: oF,
-                mirror: IF,
+              Xs = YP(ss.node, {
+                doc: Fs,
+                mirror: qs,
                 skipChild: !0,
                 hackCss: !0,
                 cache: this.cache,
-                afterAppend: rF
+                afterAppend: zs
               });
-            if (-1 === FF.previousId || -1 === FF.nextId) return void(KF[FF.node.id] = {
-              node: GF,
-              mutation: FF
+            if (-1 === ss.previousId || -1 === ss.nextId) return void(Ps[ss.node.id] = {
+              node: Xs,
+              mutation: ss
             });
-            const kF = IF.getMeta(uF);
-            if (kF && kF.type === yu.Element && FF.node.type === yu.Text) {
-              const FF = Array.isArray(uF.childNodes) ? uF.childNodes : Array.from(uF.childNodes);
-              if ("textarea" === kF.tagName)
-                for (const cF of FF) cF.nodeType === uF.TEXT_NODE && uF.removeChild(cF);
-              else if ("style" === kF.tagName && 1 === FF.length)
-                for (const cF of FF) cF.nodeType !== uF.TEXT_NODE || IF.hasNode(cF) || (GF.textContent = cF.textContent, uF.removeChild(cF))
-            } else if ((null == kF ? void 0 : kF.type) === yu.Document) {
-              const IF = uF;
-              FF.node.type === yu.DocumentType && (null == (cF = IF.childNodes[0]) ? void 0 : cF.nodeType) === Node.DOCUMENT_TYPE_NODE && IF.removeChild(IF.childNodes[0]), "HTML" === GF.nodeName && IF.documentElement && IF.removeChild(IF.documentElement)
+            const ds = qs.getMeta(bs);
+            if (ds && ds.type === Tb.Element && ss.node.type === Tb.Text) {
+              const ss = Array.isArray(bs.childNodes) ? bs.childNodes : Array.from(bs.childNodes);
+              if ("textarea" === ds.tagName)
+                for (const Ms of ss) Ms.nodeType === bs.TEXT_NODE && bs.removeChild(Ms);
+              else if ("style" === ds.tagName && 1 === ss.length)
+                for (const Ms of ss) Ms.nodeType !== bs.TEXT_NODE || qs.hasNode(Ms) || (Xs.textContent = Ms.textContent, bs.removeChild(Ms))
+            } else if ((null == ds ? void 0 : ds.type) === Tb.Document) {
+              const qs = bs;
+              ss.node.type === Tb.DocumentType && (null == (Ms = qs.childNodes[0]) ? void 0 : Ms.nodeType) === Node.DOCUMENT_TYPE_NODE && qs.removeChild(qs.childNodes[0]), "HTML" === Xs.nodeName && qs.documentElement && qs.removeChild(qs.documentElement)
             }
-            if (iF && iF.nextSibling && iF.nextSibling.parentNode ? uF.insertBefore(GF, iF.nextSibling) : bF && bF.parentNode ? uF.contains(bF) ? uF.insertBefore(GF, bF) : uF.insertBefore(GF, null) : uF.appendChild(GF), rF(GF, FF.node.id), this.usingVirtualDom && "#text" === GF.nodeName && "STYLE" === uF.nodeName && (null == (AF = uF.rules) ? void 0 : AF.length) > 0 && (uF.rules = []), Ju(GF, this.mirror)) {
-              const FF = this.mirror.getId(GF),
-                cF = this.newDocumentQueue.find((cF => cF.parentId === FF));
-              cF && (this.attachDocumentToIframe(cF, GF), this.newDocumentQueue = this.newDocumentQueue.filter((FF => FF !== cF)))
-            }(FF.previousId || FF.nextId) && this.legacy_resolveMissingNode(KF, uF, GF, FF)
+            if (gs && gs.nextSibling && gs.nextSibling.parentNode ? bs.insertBefore(Xs, gs.nextSibling) : vs && vs.parentNode ? bs.contains(vs) ? bs.insertBefore(Xs, vs) : bs.insertBefore(Xs, null) : bs.appendChild(Xs), zs(Xs, ss.node.id), this.usingVirtualDom && "#text" === Xs.nodeName && "STYLE" === bs.nodeName && (null == (Ys = bs.rules) ? void 0 : Ys.length) > 0 && (bs.rules = []), ib(Xs, this.mirror)) {
+              const ss = this.mirror.getId(Xs),
+                Ms = this.newDocumentQueue.find((Ms => Ms.parentId === ss));
+              Ms && (this.attachDocumentToIframe(Ms, Xs), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== Ms)))
+            }(ss.previousId || ss.nextId) && this.legacy_resolveMissingNode(Ps, bs, Xs, ss)
           };
-        FF.adds.forEach((FF => {
-          AF(FF)
+        ss.adds.forEach((ss => {
+          Ys(ss)
         }));
-        const uF = Date.now();
-        for (; sF.length;) {
-          const FF = zu(sF);
-          if (sF.length = 0, Date.now() - uF > 500) {
-            this.warn("Timeout in the loop, please check the resolve tree data:", FF);
+        const bs = Date.now();
+        for (; as.length;) {
+          const ss = Ob(as);
+          if (as.length = 0, Date.now() - bs > 500) {
+            this.warn("Timeout in the loop, please check the resolve tree data:", ss);
             break
           }
-          for (const cF of FF) {
-            IF.NAF(cF.value.parentId) ? Bu(cF, (FF => {
-              AF(FF)
-            })) : this.debug("Drop resolve tree since there is no parent for the root node.", cF)
+          for (const Ms of ss) {
+            qs.Gbs(Ms.value.parentId) ? Jb(Ms, (ss => {
+              Ys(ss)
+            })) : this.debug("Drop resolve tree since there is no parent for the root node.", Ms)
           }
         }
-        Object.keys(KF).length && Object.assign(this.legacy_missingNodeRetryMap, KF), fu(FF.texts).forEach((cF => {
-          var KF;
-          const sF = IF.NAF(cF.id);
-          if (!sF) {
-            if (FF.removes.find((FF => FF.id === cF.id))) return;
-            return this.warnNodeNotFound(FF, cF.id)
+        Object.keys(Ps).length && Object.assign(this.legacy_missingNodeRetryMap, Ps), Qb(ss.texts).forEach((Ms => {
+          var Ps;
+          const as = qs.Gbs(Ms.id);
+          if (!as) {
+            if (ss.removes.find((ss => ss.id === Ms.id))) return;
+            return this.warnNodeNotFound(ss, Ms.id)
           }
-          const AF = sF.parentElement;
-          if (cF.value && AF && "STYLE" === AF.tagName ? sF.textContent = EI(cF.value, this.cache) : sF.textContent = cF.value, this.usingVirtualDom) {
-            const FF = sF.parentNode;
-            (null == (KF = null == FF ? void 0 : FF.rules) ? void 0 : KF.length) > 0 && (FF.rules = [])
+          const Ys = as.parentElement;
+          if (Ms.value && Ys && "STYLE" === Ys.tagName ? as.textContent = jq(Ms.value, this.cache) : as.textContent = Ms.value, this.usingVirtualDom) {
+            const ss = as.parentNode;
+            (null == (Ps = null == ss ? void 0 : ss.rules) ? void 0 : Ps.length) > 0 && (ss.rules = [])
           }
-        })), FF.attributes.forEach((cF => {
-          var KF;
-          const sF = IF.NAF(cF.id);
-          if (!sF) {
-            if (FF.removes.find((FF => FF.id === cF.id))) return;
-            return this.warnNodeNotFound(FF, cF.id)
+        })), ss.attributes.forEach((Ms => {
+          var Ps;
+          const as = qs.Gbs(Ms.id);
+          if (!as) {
+            if (ss.removes.find((ss => ss.id === Ms.id))) return;
+            return this.warnNodeNotFound(ss, Ms.id)
           }
-          for (const FF in cF.attributes)
-            if ("string" === typeof FF) {
-              const uF = cF.attributes[FF];
-              if (null === uF) sF.removeAttribute(FF), "open" === FF && ub(sF, cF);
-              else if ("string" === typeof uF) try {
-                if ("_cssText" === FF && ("LINK" === sF.nodeName || "STYLE" === sF.nodeName)) try {
-                  const FF = IF.getMeta(sF),
-                    KF = KK({
-                      ...FF,
+          for (const ss in Ms.attributes)
+            if ("string" === typeof ss) {
+              const bs = Ms.attributes[ss];
+              if (null === bs) as.removeAttribute(ss), "open" === ss && av(as, Ms);
+              else if ("string" === typeof bs) try {
+                if ("_cssText" === ss && ("LINK" === as.nodeName || "STYLE" === as.nodeName)) try {
+                  const ss = qs.getMeta(as),
+                    Ps = YP({
+                      ...ss,
                       attributes: {
-                        ...FF.attributes,
-                        ...cF.attributes
+                        ...ss.attributes,
+                        ...Ms.attributes
                       }
                     }, {
-                      doc: sF.ownerDocument,
-                      mirror: IF,
+                      doc: as.ownerDocument,
+                      mirror: qs,
                       skipChild: !0,
                       hackCss: !0,
                       cache: this.cache
                     });
-                  Object.assign(FF.attributes, cF.attributes);
-                  const AF = sF.nextSibling,
-                    uF = sF.parentNode;
-                  if (KF && uF) {
-                    uF.removeChild(sF), uF.insertBefore(KF, AF), IF.replace(cF.id, KF);
+                  Object.assign(ss.attributes, Ms.attributes);
+                  const Ys = as.nextSibling,
+                    bs = as.parentNode;
+                  if (Ps && bs) {
+                    bs.removeChild(as), bs.insertBefore(Ps, Ys), qs.replace(Ms.id, Ps);
                     break
                   }
-                } catch (AF) {}
-                if ("value" === FF && "TEXTAREA" === sF.nodeName) {
-                  const FF = sF;
-                  FF.childNodes.forEach((cF => FF.removeChild(cF)));
-                  const cF = null == (KF = sF.ownerDocument) ? void 0 : KF.createTextNode(uF);
-                  cF && FF.appendChild(cF)
-                } else sF.setAttribute(FF, uF);
-                "rr_open_mode" === FF && "DIALOG" === sF.nodeName && Ab(sF, cF)
-              } catch (iF) {
-                this.warn("An error occurred may due to the checkout feature.", iF)
-              } else if ("style" === FF) {
-                const FF = uF,
-                  cF = sF;
-                for (const IF in FF)
-                  if (!1 === FF[IF]) cF.style.removeProperty(IF);
-                  else if (FF[IF] instanceof Array) {
-                  const KF = FF[IF];
-                  cF.style.setProperty(IF, KF[0], KF[1])
+                } catch (Ys) {}
+                if ("value" === ss && "TEXTAREA" === as.nodeName) {
+                  const ss = as;
+                  ss.childNodes.forEach((Ms => ss.removeChild(Ms)));
+                  const Ms = null == (Ps = as.ownerDocument) ? void 0 : Ps.createTextNode(bs);
+                  Ms && ss.appendChild(Ms)
+                } else as.setAttribute(ss, bs);
+                "rr_open_mode" === ss && "DIALOG" === as.nodeName && Pv(as, Ms)
+              } catch (gs) {
+                this.warn("An error occurred may due to the checkout feature.", gs)
+              } else if ("style" === ss) {
+                const ss = bs,
+                  Ms = as;
+                for (const qs in ss)
+                  if (!1 === ss[qs]) Ms.style.removeProperty(qs);
+                  else if (ss[qs] instanceof Array) {
+                  const Ps = ss[qs];
+                  Ms.style.setProperty(qs, Ps[0], Ps[1])
                 } else {
-                  const KF = FF[IF];
-                  cF.style.setProperty(IF, KF)
+                  const Ps = ss[qs];
+                  Ms.style.setProperty(qs, Ps)
                 }
               }
             }
         }))
       }
-      applyScroll(FF, cF) {
-        var IF, KF;
-        const sF = this.mirror.NAF(FF.id);
-        if (!sF) return this.debugNodeNotFound(FF, FF.id);
-        const AF = this.mirror.getMeta(sF);
-        if (sF === this.iframe.contentDocument) null == (IF = this.iframe.contentWindow) || IF.scrollTo({
-          top: FF.y,
-          left: FF.x,
-          behavior: cF ? "auto" : "smooth"
+      applyScroll(ss, Ms) {
+        var qs, Ps;
+        const as = this.mirror.Gbs(ss.id);
+        if (!as) return this.debugNodeNotFound(ss, ss.id);
+        const Ys = this.mirror.getMeta(as);
+        if (as === this.iframe.contentDocument) null == (qs = this.iframe.contentWindow) || qs.scrollTo({
+          top: ss.y,
+          left: ss.x,
+          behavior: Ms ? "auto" : "smooth"
         });
-        else if ((null == AF ? void 0 : AF.type) === yu.Document) null == (KF = sF.defaultView) || KF.scrollTo({
-          top: FF.y,
-          left: FF.x,
-          behavior: cF ? "auto" : "smooth"
+        else if ((null == Ys ? void 0 : Ys.type) === Tb.Document) null == (Ps = as.defaultView) || Ps.scrollTo({
+          top: ss.y,
+          left: ss.x,
+          behavior: Ms ? "auto" : "smooth"
         });
         else try {
-          sF.scrollTo({
-            top: FF.y,
-            left: FF.x,
-            behavior: cF ? "auto" : "smooth"
+          as.scrollTo({
+            top: ss.y,
+            left: ss.x,
+            behavior: Ms ? "auto" : "smooth"
           })
-        } catch (uF) {}
+        } catch (bs) {}
       }
-      applyInput(FF) {
-        const cF = this.mirror.NAF(FF.id);
-        if (!cF) return this.debugNodeNotFound(FF, FF.id);
+      applyInput(ss) {
+        const Ms = this.mirror.Gbs(ss.id);
+        if (!Ms) return this.debugNodeNotFound(ss, ss.id);
         try {
-          cF.checked = FF.isChecked, cF.value = FF.text
-        } catch (IF) {}
+          Ms.checked = ss.isChecked, Ms.value = ss.text
+        } catch (qs) {}
       }
-      applySelection(FF) {
+      applySelection(ss) {
         try {
-          const cF = new Set,
-            IF = FF.xB.map((FF => {
+          const Ms = new Set,
+            qs = ss.GJ.map((ss => {
               let {
-                start: IF,
-                startOffset: KF,
-                end: sF,
-                endOffset: AF
-              } = FF;
-              const uF = this.mirror.NAF(IF),
-                iF = this.mirror.NAF(sF);
-              if (!uF || !iF) return;
-              const bF = new Range;
-              bF.setStart(uF, KF), bF.setEnd(iF, AF);
-              const oF = uF.ownerDocument,
-                rF = null == oF ? void 0 : oF.getSelection();
-              return rF && cF.add(rF), {
-                range: bF,
-                selection: rF
+                start: qs,
+                startOffset: Ps,
+                end: as,
+                endOffset: Ys
+              } = ss;
+              const bs = this.mirror.Gbs(qs),
+                gs = this.mirror.Gbs(as);
+              if (!bs || !gs) return;
+              const vs = new Range;
+              vs.setStart(bs, Ps), vs.setEnd(gs, Ys);
+              const Fs = bs.ownerDocument,
+                zs = null == Fs ? void 0 : Fs.getSelection();
+              return zs && Ms.add(zs), {
+                range: vs,
+                selection: zs
               }
             }));
-          cF.forEach((FF => FF.removeAllRanges())), IF.forEach((FF => {
-            var cF;
-            return FF && (null == (cF = FF.selection) ? void 0 : cF.addRange(FF.range))
+          Ms.forEach((ss => ss.removeAllRanges())), qs.forEach((ss => {
+            var Ms;
+            return ss && (null == (Ms = ss.selection) ? void 0 : Ms.addRange(ss.range))
           }))
-        } catch (cF) {}
+        } catch (Ms) {}
       }
-      applyStyleSheetMutation(FF) {
-        var cF;
-        let IF = null;
-        FF.styleId ? IF = this.styleMirror.getStyle(FF.styleId) : FF.id && (IF = (null == (cF = this.mirror.NAF(FF.id)) ? void 0 : cF.sheet) || null), IF && (FF.source === au.StyleSheetRule ? this.applyStyleSheetRule(FF, IF) : FF.source === au.StyleDeclaration && this.applyStyleDeclaration(FF, IF))
+      applyStyleSheetMutation(ss) {
+        var Ms;
+        let qs = null;
+        ss.styleId ? qs = this.styleMirror.getStyle(ss.styleId) : ss.id && (qs = (null == (Ms = this.mirror.Gbs(ss.id)) ? void 0 : Ms.sheet) || null), qs && (ss.source === Kb.StyleSheetRule ? this.applyStyleSheetRule(ss, qs) : ss.source === Kb.StyleDeclaration && this.applyStyleDeclaration(ss, qs))
       }
-      applyStyleSheetRule(FF, cF) {
-        var IF, KF, sF, AF;
-        if (null == (IF = FF.adds) || IF.forEach((FF => {
+      applyStyleSheetRule(ss, Ms) {
+        var qs, Ps, as, Ys;
+        if (null == (qs = ss.adds) || qs.forEach((ss => {
             let {
-              rule: IF,
-              index: KF
-            } = FF;
+              rule: qs,
+              index: Ps
+            } = ss;
             try {
-              if (Array.isArray(KF)) {
+              if (Array.isArray(Ps)) {
                 const {
-                  positions: FF,
-                  index: sF
-                } = pu(KF), AF = Ru(cF.cssRules, FF);
-                null == AF || AF.insertRule(IF, sF)
+                  positions: ss,
+                  index: as
+                } = Ub(Ps), Ys = Zb(Ms.cssRules, ss);
+                null == Ys || Ys.insertRule(qs, as)
               } else {
-                const FF = void 0 === KF ? void 0 : Math.min(KF, cF.cssRules.length);
-                null == cF || cF.insertRule(IF, FF)
+                const ss = void 0 === Ps ? void 0 : Math.min(Ps, Ms.cssRules.length);
+                null == Ms || Ms.insertRule(qs, ss)
               }
-            } catch (sF) {}
-          })), null == (KF = FF.removes) || KF.forEach((FF => {
+            } catch (as) {}
+          })), null == (Ps = ss.removes) || Ps.forEach((ss => {
             let {
-              index: IF
-            } = FF;
+              index: qs
+            } = ss;
             try {
-              if (Array.isArray(IF)) {
+              if (Array.isArray(qs)) {
                 const {
-                  positions: FF,
-                  index: KF
-                } = pu(IF), sF = Ru(cF.cssRules, FF);
-                null == sF || sF.deleteRule(KF || 0)
-              } else null == cF || cF.deleteRule(IF)
-            } catch (KF) {}
-          })), "string" === typeof FF.replace) try {
-          null == (sF = cF.replace) || sF.call(cF, FF.replace)
-        } catch (uF) {}
-        if ("string" === typeof FF.replaceSync) try {
-          null == (AF = cF.replaceSync) || AF.call(cF, FF.replaceSync)
-        } catch (uF) {}
+                  positions: ss,
+                  index: Ps
+                } = Ub(qs), as = Zb(Ms.cssRules, ss);
+                null == as || as.deleteRule(Ps || 0)
+              } else null == Ms || Ms.deleteRule(qs)
+            } catch (Ps) {}
+          })), "string" === typeof ss.replace) try {
+          null == (as = Ms.replace) || as.call(Ms, ss.replace)
+        } catch (bs) {}
+        if ("string" === typeof ss.replaceSync) try {
+          null == (Ys = Ms.replaceSync) || Ys.call(Ms, ss.replaceSync)
+        } catch (bs) {}
       }
-      applyStyleDeclaration(FF, cF) {
-        if (FF.set) {
-          const IF = Ru(cF.rules, FF.index);
-          (null == IF ? void 0 : IF.style) && IF.style.setProperty(FF.set.property, FF.set.value, FF.set.priority)
+      applyStyleDeclaration(ss, Ms) {
+        if (ss.set) {
+          const qs = Zb(Ms.rules, ss.index);
+          (null == qs ? void 0 : qs.style) && qs.style.setProperty(ss.set.property, ss.set.value, ss.set.priority)
         }
-        if (FF.remove) {
-          const IF = Ru(cF.rules, FF.index);
-          (null == IF ? void 0 : IF.style) && IF.style.removeProperty(FF.remove.property)
+        if (ss.remove) {
+          const qs = Zb(Ms.rules, ss.index);
+          (null == qs ? void 0 : qs.style) && qs.style.removeProperty(ss.remove.property)
         }
       }
-      applyAdoptedStyleSheet(FF) {
-        var cF;
-        const IF = this.mirror.NAF(FF.id);
-        if (!IF) return;
-        null == (cF = FF.styles) || cF.forEach((FF => {
-          var cF;
-          let KF = null,
-            sF = null;
-          if (tu(IF) ? sF = (null == (cF = IF.ownerDocument) ? void 0 : cF.defaultView) || null : "#document" === IF.nodeName && (sF = IF.defaultView), sF) try {
-            KF = new sF.CSSStyleSheet, this.styleMirror.add(KF, FF.styleId), this.applyStyleSheetRule({
-              source: au.StyleSheetRule,
-              adds: FF.rules
-            }, KF)
-          } catch (AF) {}
+      applyAdoptedStyleSheet(ss) {
+        var Ms;
+        const qs = this.mirror.Gbs(ss.id);
+        if (!qs) return;
+        null == (Ms = ss.styles) || Ms.forEach((ss => {
+          var Ms;
+          let Ps = null,
+            as = null;
+          if (Gb(qs) ? as = (null == (Ms = qs.ownerDocument) ? void 0 : Ms.defaultView) || null : "#document" === qs.nodeName && (as = qs.defaultView), as) try {
+            Ps = new as.CSSStyleSheet, this.styleMirror.add(Ps, ss.styleId), this.applyStyleSheetRule({
+              source: Kb.StyleSheetRule,
+              adds: ss.rules
+            }, Ps)
+          } catch (Ys) {}
         }));
-        let KF = 0;
-        const sF = (FF, cF) => {
-          const IF = cF.map((FF => this.styleMirror.getStyle(FF))).filter((FF => null !== FF));
-          tu(FF) ? FF.shadowRoot.adoptedStyleSheets = IF : "#document" === FF.nodeName && (FF.adoptedStyleSheets = IF), IF.length !== cF.length && KF < 10 && (setTimeout((() => sF(FF, cF)), 0 + 100 * KF), KF++)
+        let Ps = 0;
+        const as = (ss, Ms) => {
+          const qs = Ms.map((ss => this.styleMirror.getStyle(ss))).filter((ss => null !== ss));
+          Gb(ss) ? ss.shadowRoot.adoptedStyleSheets = qs : "#document" === ss.nodeName && (ss.adoptedStyleSheets = qs), qs.length !== Ms.length && Ps < 10 && (setTimeout((() => as(ss, Ms)), 0 + 100 * Ps), Ps++)
         };
-        sF(IF, FF.styleIds)
+        as(qs, ss.styleIds)
       }
-      legacy_resolveMissingNode(FF, cF, IF, KF) {
+      legacy_resolveMissingNode(ss, Ms, qs, Ps) {
         const {
-          previousId: sF,
-          nextId: AF
-        } = KF, uF = sF && FF[sF], iF = AF && FF[AF];
-        if (uF) {
+          previousId: as,
+          nextId: Ys
+        } = Ps, bs = as && ss[as], gs = Ys && ss[Ys];
+        if (bs) {
           const {
-            node: KF,
-            mutation: sF
-          } = uF;
-          cF.insertBefore(KF, IF), delete FF[sF.node.id], delete this.legacy_missingNodeRetryMap[sF.node.id], (sF.previousId || sF.nextId) && this.legacy_resolveMissingNode(FF, cF, KF, sF)
+            node: Ps,
+            mutation: as
+          } = bs;
+          Ms.insertBefore(Ps, qs), delete ss[as.node.id], delete this.legacy_missingNodeRetryMap[as.node.id], (as.previousId || as.nextId) && this.legacy_resolveMissingNode(ss, Ms, Ps, as)
         }
-        if (iF) {
+        if (gs) {
           const {
-            node: KF,
-            mutation: sF
-          } = iF;
-          cF.insertBefore(KF, IF.nextSibling), delete FF[sF.node.id], delete this.legacy_missingNodeRetryMap[sF.node.id], (sF.previousId || sF.nextId) && this.legacy_resolveMissingNode(FF, cF, KF, sF)
+            node: Ps,
+            mutation: as
+          } = gs;
+          Ms.insertBefore(Ps, qs.nextSibling), delete ss[as.node.id], delete this.legacy_missingNodeRetryMap[as.node.id], (as.previousId || as.nextId) && this.legacy_resolveMissingNode(ss, Ms, Ps, as)
         }
       }
-      moveAndHover(FF, cF, IF, KF, sF) {
-        const AF = this.mirror.NAF(IF);
-        if (!AF) return this.debugNodeNotFound(sF, IF);
-        const uF = Vu(AF, this.iframe),
-          iF = FF * uF.absoluteScale + uF.x,
-          bF = cF * uF.absoluteScale + uF.y;
-        this.mouse.style.left = `${iF}px`, this.mouse.style.top = `${bF}px`, KF || this.drawMouseTail({
-          x: iF,
-          y: bF
-        }), this.hoverElements(AF)
+      moveAndHover(ss, Ms, qs, Ps, as) {
+        const Ys = this.mirror.Gbs(qs);
+        if (!Ys) return this.debugNodeNotFound(as, qs);
+        const bs = tb(Ys, this.iframe),
+          gs = ss * bs.absoluteScale + bs.x,
+          vs = Ms * bs.absoluteScale + bs.y;
+        this.mouse.style.left = `${gs}px`, this.mouse.style.top = `${vs}px`, Ps || this.drawMouseTail({
+          x: gs,
+          y: vs
+        }), this.hoverElements(Ys)
       }
-      drawMouseTail(FF) {
+      drawMouseTail(ss) {
         if (!this.mouseTail) return;
         const {
-          lineCap: cF,
-          lineWidth: IF,
-          strokeStyle: KF,
-          duration: sF
-        } = !0 === this.config.mouseTail ? ob : Object.assign({}, ob, this.config.mouseTail), AF = () => {
+          lineCap: Ms,
+          lineWidth: qs,
+          strokeStyle: Ps,
+          duration: as
+        } = !0 === this.config.mouseTail ? gv : Object.assign({}, gv, this.config.mouseTail), Ys = () => {
           if (!this.mouseTail) return;
-          const FF = this.mouseTail.getContext("2d");
-          FF && this.tailPositions.length && (FF.clearRect(0, 0, this.mouseTail.width, this.mouseTail.height), FF.beginPath(), FF.lineWidth = IF, FF.lineCap = cF, FF.strokeStyle = KF, FF.moveTo(this.tailPositions[0].x, this.tailPositions[0].y), this.tailPositions.forEach((cF => FF.lineTo(cF.x, cF.y))), FF.stroke())
+          const ss = this.mouseTail.getContext("2d");
+          ss && this.tailPositions.length && (ss.clearRect(0, 0, this.mouseTail.width, this.mouseTail.height), ss.beginPath(), ss.lineWidth = qs, ss.lineCap = Ms, ss.strokeStyle = Ps, ss.moveTo(this.tailPositions[0].x, this.tailPositions[0].y), this.tailPositions.forEach((Ms => ss.lineTo(Ms.x, Ms.y))), ss.stroke())
         };
-        this.tailPositions.push(FF), AF(), setTimeout((() => {
-          this.tailPositions = this.tailPositions.filter((cF => cF !== FF)), AF()
-        }), sF / this.speedService.state.context.timer.speed)
+        this.tailPositions.push(ss), Ys(), setTimeout((() => {
+          this.tailPositions = this.tailPositions.filter((Ms => Ms !== ss)), Ys()
+        }), as / this.speedService.state.context.timer.speed)
       }
-      hoverElements(FF) {
-        var cF;
-        null == (cF = this.lastHoveredRootNode || this.iframe.contentDocument) || cF.querySelectorAll(".\\:hover").forEach((FF => {
-          FF.classList.remove(":hover")
-        })), this.lastHoveredRootNode = FF.getRootNode();
-        let IF = FF;
-        for (; IF;) IF.classList && IF.classList.add(":hover"), IF = IF.parentElement
+      hoverElements(ss) {
+        var Ms;
+        null == (Ms = this.lastHoveredRootNode || this.iframe.contentDocument) || Ms.querySelectorAll(".\\:hover").forEach((ss => {
+          ss.classList.remove(":hover")
+        })), this.lastHoveredRootNode = ss.getRootNode();
+        let qs = ss;
+        for (; qs;) qs.classList && qs.classList.add(":hover"), qs = qs.parentElement
       }
-      isUserInteraction(FF) {
-        return FF.type === xu.IncrementalSnapshot && (FF.data.source > au.Mutation && FF.data.source <= au.Input)
+      isUserInteraction(ss) {
+        return ss.type === Hb.IncrementalSnapshot && (ss.data.source > Kb.Mutation && ss.data.source <= Kb.Input)
       }
       backToNormal() {
         this.nextUserInteractionEvent = null, this.speedService.state.matches("normal") || (this.speedService.send({
           type: "BACK_TO_NORMAL"
-        }), this.emitter.emit(Xu.SkipEnd, {
+        }), this.emitter.emit(Lb.SkipEnd, {
           speed: this.speedService.state.context.normalSpeed
         }))
       }
-      warnNodeNotFound(FF, cF) {
-        this.warn(`Node with id '${cF}' not found. `, FF)
+      warnNodeNotFound(ss, Ms) {
+        this.warn(`Node with id '${Ms}' not found. `, ss)
       }
-      warnCanvasMutationFailed(FF, cF) {
-        this.warn("Has error on canvas update", cF, "canvas mutation:", FF)
+      warnCanvasMutationFailed(ss, Ms) {
+        this.warn("Has error on canvas update", Ms, "canvas mutation:", ss)
       }
-      debugNodeNotFound(FF, cF) {
-        this.debug(`Node with id '${cF}' not found. `, FF)
+      debugNodeNotFound(ss, Ms) {
+        this.debug(`Node with id '${Ms}' not found. `, ss)
       }
       warn() {
         if (this.config.showWarning) {
-          for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-          this.config.logger.warn(bb, ...cF)
+          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+          this.config.logger.warn(bv, ...Ms)
         }
       }
       debug() {
         if (this.config.showDebug) {
-          for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-          this.config.logger.log(bb, ...cF)
+          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+          this.config.logger.log(bv, ...Ms)
         }
       }
     }
     const {
-      addCustomEvent: kb
-    } = ai, {
-      freezePage: Qb
-    } = ai, {
-      takeFullSnapshot: Yb
-    } = ai
+      addCustomEvent: zv
+    } = Hg, {
+      freezePage: Xv
+    } = Hg, {
+      takeFullSnapshot: dv
+    } = Hg
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

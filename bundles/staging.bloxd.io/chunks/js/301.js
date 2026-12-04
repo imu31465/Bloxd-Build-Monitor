@@ -1,175 +1,175 @@
 export const id = 301;
 export const ids = [301];
 export const modules = {
-  55917: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      PostMatchWinners: () => YF
+  56054: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      PostMatchWinners: () => Bs
     });
-    var KF = IF(83),
-      sF = IF(1294),
-      AF = IF.n(sF),
-      uF = IF(36535),
-      iF = IF(55926),
-      bF = IF(55928),
-      oF = IF(2361),
-      rF = IF(39665),
-      GF = IF(39673),
-      kF = IF(1490);
+    var Ps = qs(60),
+      as = qs(1345),
+      Ys = qs.n(as),
+      bs = qs(36498),
+      gs = qs(56063),
+      vs = qs(56071),
+      Fs = qs(2431),
+      zs = qs(39602),
+      Xs = qs(39609),
+      ds = qs(1552);
 
-    function QF(FF) {
-      return uF.i.openMobLineup(FF)
+    function os(ss) {
+      return bs.h.openMobLineup(ss)
     }
-    const YF = (0, KF.memo)((function(FF) {
-      var cF, IF;
+    const Bs = (0, Ps.memo)((function(ss) {
+      var Ms, qs;
       let {
-        view: sF
-      } = FF;
-      const uF = (0, oF.h)("players"),
-        YF = (0, KF.useRef)(null),
-        zF = sF.winners.slice(0, (0, rF.i)(sF)),
-        BF = sF.winners.length - zF.length,
-        JF = (0, KF.useMemo)((() => zF.map((FF => ({
-          cosmetics: (0, rF.b)(FF, uF.byId),
+        view: as
+      } = ss;
+      const bs = (0, Fs.h)("players"),
+        Bs = (0, Ps.useRef)(null),
+        Os = as.winners.slice(0, (0, zs.n)(as)),
+        is = as.winners.length - Os.length,
+        Ds = (0, Ps.useMemo)((() => Os.map((ss => ({
+          cosmetics: (0, zs.d)(ss, bs.byId),
           size: 1.15,
-          pD: null,
-          animation: iF.d
-        })))), [sF.MG]),
-        SF = (0, KF.useMemo)((() => ({
-          figures: JF,
-          shown: JF.map((() => !0))
-        })), [JF]);
-      return (0, bF.d)(YF, QF, SF), (0, kF.jsxs)("div", {
+          XE: null,
+          animation: gs.h
+        })))), [as.mz]),
+        ts = (0, Ps.useMemo)((() => ({
+          figures: Ds,
+          shown: Ds.map((() => !0))
+        })), [Ds]);
+      return (0, vs.e)(Bs, os, ts), (0, ds.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": zF.length,
-          "--teamColour": null !== (cF = null === (IF = zF[0]) || void 0 === IF ? void 0 : IF.colour) && void 0 !== cF ? cF : void 0
+          "--figures": Os.length,
+          "--teamColour": null !== (Ms = null === (qs = Os[0]) || void 0 === qs ? void 0 : qs.colour) && void 0 !== Ms ? Ms : void 0
         },
-        children: [(0, kF.jsx)("div", {
+        children: [(0, ds.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, kF.jsx)("div", {
+          children: (0, ds.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: YF
+            ref: Bs
           })
-        }), (0, kF.jsx)("div", {
+        }), (0, ds.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: zF.map((FF => (0, kF.jsxs)("div", {
-            className: AF()("PostMatchWinnersName", {
-              IsLocal: FF.isLocal
+          children: Os.map((ss => (0, ds.jsxs)("div", {
+            className: Ys()("PostMatchWinnersName", {
+              IsLocal: ss.isLocal
             }),
-            children: [(0, kF.jsx)("span", {
+            children: [(0, ds.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: FF.name
-            }), (0, kF.jsx)(GF.e, {
-              row: FF
+              children: ss.name
+            }), (0, ds.jsx)(Xs.b, {
+              row: ss
             })]
-          }, FF.index)))
-        }), BF > 0 && (0, kF.jsxs)("div", {
+          }, ss.index)))
+        }), is > 0 && (0, ds.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", BF]
+          children: ["+", is]
         })]
       })
     }))
   },
-  55928: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => AF
+  56071: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Ys
     });
-    var KF = IF(83),
-      sF = IF(4390);
+    var Ps = qs(60),
+      as = qs(4409);
 
-    function AF(FF, cF, IF) {
-      const AF = (0, KF.useRef)(null),
+    function Ys(ss, Ms, qs) {
+      const Ys = (0, Ps.useRef)(null),
         {
-          width: uF,
-          height: iF
-        } = (0, sF.b)(FF);
-      (0, KF.useEffect)((() => {
-        const IF = cF(FF.current);
-        return AF.current = IF, () => {
-          IF.close(), AF.current = null
+          width: bs,
+          height: gs
+        } = (0, as.d)(ss);
+      (0, Ps.useEffect)((() => {
+        const qs = Ms(ss.current);
+        return Ys.current = qs, () => {
+          qs.close(), Ys.current = null
         }
-      }), [FF, cF]), (0, KF.useEffect)((() => {
-        uF <= 0 || iF <= 0 || AF.current.resize(uF, iF)
-      }), [uF, iF]), (0, KF.useEffect)((() => {
-        AF.current.show(IF)
-      }), [IF])
+      }), [ss, Ms]), (0, Ps.useEffect)((() => {
+        bs <= 0 || gs <= 0 || Ys.current.resize(bs, gs)
+      }), [bs, gs]), (0, Ps.useEffect)((() => {
+        Ys.current.show(qs)
+      }), [qs])
     }
   },
-  55926: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => kF,
-      c: () => GF,
-      d: () => bF
+  56063: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => ds,
+      e: () => Xs,
+      h: () => vs
     });
-    var KF = IF(40133),
-      sF = IF(41680);
+    var Ps = qs(40142),
+      as = qs(41740);
 
-    function AF(FF, cF) {
-      let [IF, KF, sF] = FF;
-      return [0, .5, 1].map((FF => ({
-        timeFraction: FF,
+    function Ys(ss, Ms) {
+      let [qs, Ps, as] = ss;
+      return [0, .5, 1].map((ss => ({
+        timeFraction: ss,
         rotation: {
-          kF: "catmull-rom-spline",
-          point: [IF, KF, sF + (.5 === FF ? cF : 0)]
+          os: "catmull-rom-spline",
+          point: [qs, Ps, as + (.5 === ss ? Ms : 0)]
         }
       })))
     }
 
-    function uF(FF, cF, IF) {
+    function bs(ss, Ms, qs) {
       return {
-        iF: 3200,
+        vs: 3200,
         loop: !0,
-        oF: {
+        zs: {
           Root: {
-            timeline: [0, .5, 1].map((FF => ({
-              timeFraction: FF,
+            timeline: [0, .5, 1].map((ss => ({
+              timeFraction: ss,
               position: {
-                kF: "catmull-rom-spline",
-                point: [0, .5 === FF ? .18 : 0, 0]
+                os: "catmull-rom-spline",
+                point: [0, .5 === ss ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((FF => ({
-              timeFraction: FF,
+            timeline: [0, .25, .75, 1].map((ss => ({
+              timeFraction: ss,
               rotation: {
-                kF: "catmull-rom-spline",
-                point: [0, .25 === FF ? .12 : .75 === FF ? -.12 : 0, 0]
+                os: "catmull-rom-spline",
+                point: [0, .25 === ss ? .12 : .75 === ss ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: AF(FF, IF)
+            timeline: Ys(ss, qs)
           },
           ArmRightMesh: {
-            timeline: AF(cF, -IF)
+            timeline: Ys(Ms, -qs)
           }
         }
       }
     }
-    const iF = uF([0, 0, 0], [0, 0, 0], .07),
-      bF = (0, sF.c)((0, KF.d)(iF), "mobIdle"),
-      oF = uF([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      rF = uF([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      GF = (0, sF.c)((0, KF.d)(oF), "gunReady"),
-      kF = (0, sF.c)((0, KF.d)(rF), "gunAimed")
+    const gs = bs([0, 0, 0], [0, 0, 0], .07),
+      vs = (0, as.d)((0, Ps.c)(gs), "mobIdle"),
+      Fs = bs([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      zs = bs([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      Xs = (0, as.d)((0, Ps.c)(Fs), "gunReady"),
+      ds = (0, as.d)((0, Ps.c)(zs), "gunAimed")
   },
-  41680: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => sF,
-      f: () => AF
+  41740: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => as,
+      e: () => Ys
     });
-    const KF = new WeakMap;
+    const Ps = new WeakMap;
 
-    function sF(FF, cF) {
-      return KF.set(FF, cF), FF
+    function as(ss, Ms) {
+      return Ps.set(ss, Ms), ss
     }
 
-    function AF(FF) {
-      var cF;
-      return null !== (cF = KF.get(FF)) && void 0 !== cF ? cF : null
+    function Ys(ss) {
+      var Ms;
+      return null !== (Ms = Ps.get(ss)) && void 0 !== Ms ? Ms : null
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

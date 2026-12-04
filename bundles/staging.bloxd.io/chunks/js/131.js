@@ -1,173 +1,173 @@
 export const id = 131;
 export const ids = [131];
 export const modules = {
-  6729: (FF, cF, IF) => {
-    function KF(FF) {
-      return KF = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(FF) {
-        return typeof FF
-      } : function(FF) {
-        return FF && "function" == typeof Symbol && FF.constructor === Symbol && FF !== Symbol.prototype ? "symbol" : typeof FF
-      }, KF(FF)
+  6718: (ss, Ms, qs) => {
+    function Ps(ss) {
+      return Ps = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ss) {
+        return typeof ss
+      } : function(ss) {
+        return ss && "function" == typeof Symbol && ss.constructor === Symbol && ss !== Symbol.prototype ? "symbol" : typeof ss
+      }, Ps(ss)
     }
-    Object.defineProperty(cF, "__esModule", {
+    Object.defineProperty(Ms, "__esModule", {
       value: !0
-    }), cF.default = void 0;
-    var sF = GF(IF(1294)),
-      AF = function(FF, cF) {
-        if (!cF && FF && FF.__esModule) return FF;
-        if (null === FF || "object" !== KF(FF) && "function" !== typeof FF) return {
-          default: FF
+    }), Ms.default = void 0;
+    var as = Xs(qs(1345)),
+      Ys = function(ss, Ms) {
+        if (!Ms && ss && ss.__esModule) return ss;
+        if (null === ss || "object" !== Ps(ss) && "function" !== typeof ss) return {
+          default: ss
         };
-        var IF = rF(cF);
-        if (IF && IF.has(FF)) return IF.get(FF);
-        var sF = {},
-          AF = Object.defineProperty && Object.getOwnPropertyDescriptor;
-        for (var uF in FF)
-          if ("default" !== uF && Object.prototype.hasOwnProperty.call(FF, uF)) {
-            var iF = AF ? Object.getOwnPropertyDescriptor(FF, uF) : null;
-            iF && (iF.get || iF.set) ? Object.defineProperty(sF, uF, iF) : sF[uF] = FF[uF]
-          } sF.default = FF, IF && IF.set(FF, sF);
-        return sF
-      }(IF(83)),
-      uF = GF(IF(6678)),
-      iF = GF(IF(6731)),
-      bF = IF(6738),
-      oF = IF(1490);
+        var qs = zs(Ms);
+        if (qs && qs.has(ss)) return qs.get(ss);
+        var as = {},
+          Ys = Object.defineProperty && Object.getOwnPropertyDescriptor;
+        for (var bs in ss)
+          if ("default" !== bs && Object.prototype.hasOwnProperty.call(ss, bs)) {
+            var gs = Ys ? Object.getOwnPropertyDescriptor(ss, bs) : null;
+            gs && (gs.get || gs.set) ? Object.defineProperty(as, bs, gs) : as[bs] = ss[bs]
+          } as.default = ss, qs && qs.set(ss, as);
+        return as
+      }(qs(60)),
+      bs = Xs(qs(6673)),
+      gs = Xs(qs(6727)),
+      vs = qs(6734),
+      Fs = qs(1552);
 
-    function rF(FF) {
+    function zs(ss) {
       if ("function" !== typeof WeakMap) return null;
-      var cF = new WeakMap,
-        IF = new WeakMap;
-      return (rF = function(FF) {
-        return FF ? IF : cF
-      })(FF)
+      var Ms = new WeakMap,
+        qs = new WeakMap;
+      return (zs = function(ss) {
+        return ss ? qs : Ms
+      })(ss)
     }
 
-    function GF(FF) {
-      return FF && FF.__esModule ? FF : {
-        default: FF
+    function Xs(ss) {
+      return ss && ss.__esModule ? ss : {
+        default: ss
       }
     }
 
-    function kF(FF, cF) {
-      var IF = "undefined" !== typeof Symbol && FF[Symbol.iterator] || FF["@@iterator"];
-      if (!IF) {
-        if (Array.isArray(FF) || (IF = function(FF, cF) {
-            if (!FF) return;
-            if ("string" === typeof FF) return QF(FF, cF);
-            var IF = Object.prototype.toString.call(FF).slice(8, -1);
-            "Object" === IF && FF.constructor && (IF = FF.constructor.name);
-            if ("Map" === IF || "Set" === IF) return Array.from(FF);
-            if ("Arguments" === IF || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(IF)) return QF(FF, cF)
-          }(FF)) || cF && FF && "number" === typeof FF.length) {
-          IF && (FF = IF);
-          var KF = 0,
-            sF = function() {};
+    function ds(ss, Ms) {
+      var qs = "undefined" !== typeof Symbol && ss[Symbol.iterator] || ss["@@iterator"];
+      if (!qs) {
+        if (Array.isArray(ss) || (qs = function(ss, Ms) {
+            if (!ss) return;
+            if ("string" === typeof ss) return os(ss, Ms);
+            var qs = Object.prototype.toString.call(ss).slice(8, -1);
+            "Object" === qs && ss.constructor && (qs = ss.constructor.name);
+            if ("Map" === qs || "Set" === qs) return Array.from(ss);
+            if ("Arguments" === qs || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(qs)) return os(ss, Ms)
+          }(ss)) || Ms && ss && "number" === typeof ss.length) {
+          qs && (ss = qs);
+          var Ps = 0,
+            as = function() {};
           return {
-            s: sF,
+            s: as,
             n: function() {
-              return KF >= FF.length ? {
+              return Ps >= ss.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: FF[KF++]
+                value: ss[Ps++]
               }
             },
-            e: function(FF) {
-              throw FF
+            e: function(ss) {
+              throw ss
             },
-            f: sF
+            f: as
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var AF, uF = !0,
-        iF = !1;
+      var Ys, bs = !0,
+        gs = !1;
       return {
         s: function() {
-          IF = IF.call(FF)
+          qs = qs.call(ss)
         },
         n: function() {
-          var FF = IF.next();
-          return uF = FF.done, FF
+          var ss = qs.next();
+          return bs = ss.done, ss
         },
-        e: function(FF) {
-          iF = !0, AF = FF
+        e: function(ss) {
+          gs = !0, Ys = ss
         },
         f: function() {
           try {
-            uF || null == IF.return || IF.return()
+            bs || null == qs.return || qs.return()
           } finally {
-            if (iF) throw AF
+            if (gs) throw Ys
           }
         }
       }
     }
 
-    function QF(FF, cF) {
-      (null == cF || cF > FF.length) && (cF = FF.length);
-      for (var IF = 0, KF = new Array(cF); IF < cF; IF++) KF[IF] = FF[IF];
-      return KF
+    function os(ss, Ms) {
+      (null == Ms || Ms > ss.length) && (Ms = ss.length);
+      for (var qs = 0, Ps = new Array(Ms); qs < Ms; qs++) Ps[qs] = ss[qs];
+      return Ps
     }
 
-    function YF(FF, cF) {
-      for (var IF = 0; IF < cF.length; IF++) {
-        var KF = cF[IF];
-        KF.enumerable = KF.enumerable || !1, KF.configurable = !0, "value" in KF && (KF.writable = !0), Object.defineProperty(FF, KF.key, KF)
+    function Bs(ss, Ms) {
+      for (var qs = 0; qs < Ms.length; qs++) {
+        var Ps = Ms[qs];
+        Ps.enumerable = Ps.enumerable || !1, Ps.configurable = !0, "value" in Ps && (Ps.writable = !0), Object.defineProperty(ss, Ps.key, Ps)
       }
     }
 
-    function zF(FF, cF) {
-      return zF = Object.setPrototypeOf || function(FF, cF) {
-        return FF.__proto__ = cF, FF
-      }, zF(FF, cF)
+    function Os(ss, Ms) {
+      return Os = Object.setPrototypeOf || function(ss, Ms) {
+        return ss.__proto__ = Ms, ss
+      }, Os(ss, Ms)
     }
 
-    function BF(FF) {
-      var cF = function() {
+    function is(ss) {
+      var Ms = function() {
         if ("undefined" === typeof Reflect || !Reflect.construct) return !1;
         if (Reflect.construct.sham) return !1;
         if ("function" === typeof Proxy) return !0;
         try {
           return Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {}))), !0
-        } catch (FF) {
+        } catch (ss) {
           return !1
         }
       }();
       return function() {
-        var IF, sF = SF(FF);
-        if (cF) {
-          var AF = SF(this).constructor;
-          IF = Reflect.construct(sF, arguments, AF)
-        } else IF = sF.apply(this, arguments);
-        return function(FF, cF) {
-          if (cF && ("object" === KF(cF) || "function" === typeof cF)) return cF;
-          if (void 0 !== cF) throw new TypeError("Derived constructors may only return object or undefined");
-          return JF(FF)
-        }(this, IF)
+        var qs, as = ts(ss);
+        if (Ms) {
+          var Ys = ts(this).constructor;
+          qs = Reflect.construct(as, arguments, Ys)
+        } else qs = as.apply(this, arguments);
+        return function(ss, Ms) {
+          if (Ms && ("object" === Ps(Ms) || "function" === typeof Ms)) return Ms;
+          if (void 0 !== Ms) throw new TypeError("Derived constructors may only return object or undefined");
+          return Ds(ss)
+        }(this, qs)
       }
     }
 
-    function JF(FF) {
-      if (void 0 === FF) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
-      return FF
+    function Ds(ss) {
+      if (void 0 === ss) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
+      return ss
     }
 
-    function SF(FF) {
-      return SF = Object.setPrototypeOf ? Object.getPrototypeOf : function(FF) {
-        return FF.__proto__ || Object.getPrototypeOf(FF)
-      }, SF(FF)
+    function ts(ss) {
+      return ts = Object.setPrototypeOf ? Object.getPrototypeOf : function(ss) {
+        return ss.__proto__ || Object.getPrototypeOf(ss)
+      }, ts(ss)
     }
 
-    function VF(FF, cF, IF) {
-      return cF in FF ? Object.defineProperty(FF, cF, {
-        value: IF,
+    function Gs(ss, Ms, qs) {
+      return Ms in ss ? Object.defineProperty(ss, Ms, {
+        value: qs,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : FF[cF] = IF, FF
+      }) : ss[Ms] = qs, ss
     }
-    var tF = {
+    var Zs = {
         orientation: {
           horizontal: {
             dimension: "width",
@@ -183,258 +183,258 @@ export const modules = {
           }
         }
       },
-      RF = function(FF) {
-        ! function(FF, cF) {
-          if ("function" !== typeof cF && null !== cF) throw new TypeError("Super expression must either be null or a function");
-          Object.defineProperty(FF, "prototype", {
-            value: Object.create(cF && cF.prototype, {
+      Us = function(ss) {
+        ! function(ss, Ms) {
+          if ("function" !== typeof Ms && null !== Ms) throw new TypeError("Super expression must either be null or a function");
+          Object.defineProperty(ss, "prototype", {
+            value: Object.create(Ms && Ms.prototype, {
               constructor: {
-                value: FF,
+                value: ss,
                 writable: !0,
                 configurable: !0
               }
             }),
             writable: !1
-          }), cF && zF(FF, cF)
-        }(uF, FF);
-        var cF, IF, KF, AF = BF(uF);
+          }), Ms && Os(ss, Ms)
+        }(bs, ss);
+        var Ms, qs, Ps, Ys = is(bs);
 
-        function uF(FF, cF) {
-          var IF;
-          return function(FF, cF) {
-            if (!(FF instanceof cF)) throw new TypeError("Cannot call a class as a function")
-          }(this, uF), VF(JF(IF = AF.call(this, FF, cF)), "handleFormat", (function(FF) {
-            var cF = IF.props.format;
-            return cF ? cF(FF) : FF
-          })), VF(JF(IF), "handleUpdate", (function() {
-            if (IF.slider) {
-              var FF = IF.props.orientation,
-                cF = (0, bF.capitalize)(tF.orientation[FF].dimension),
-                KF = IF.slider["offset".concat(cF)],
-                sF = IF.handle["offset".concat(cF)];
-              IF.setState({
-                limit: KF - sF,
-                grab: sF / 2
+        function bs(ss, Ms) {
+          var qs;
+          return function(ss, Ms) {
+            if (!(ss instanceof Ms)) throw new TypeError("Cannot call a class as a function")
+          }(this, bs), Gs(Ds(qs = Ys.call(this, ss, Ms)), "handleFormat", (function(ss) {
+            var Ms = qs.props.format;
+            return Ms ? Ms(ss) : ss
+          })), Gs(Ds(qs), "handleUpdate", (function() {
+            if (qs.slider) {
+              var ss = qs.props.orientation,
+                Ms = (0, vs.capitalize)(Zs.orientation[ss].dimension),
+                Ps = qs.slider["offset".concat(Ms)],
+                as = qs.handle["offset".concat(Ms)];
+              qs.setState({
+                limit: Ps - as,
+                grab: as / 2
               })
             }
-          })), VF(JF(IF), "handleStart", (function(FF) {
-            var cF = IF.props.onChangeStart;
-            document.addEventListener("mousemove", IF.handleDrag), document.addEventListener("mouseup", IF.handleEnd), IF.setState({
+          })), Gs(Ds(qs), "handleStart", (function(ss) {
+            var Ms = qs.props.onChangeStart;
+            document.addEventListener("mousemove", qs.handleDrag), document.addEventListener("mouseup", qs.handleEnd), qs.setState({
               active: !0
             }, (function() {
-              cF && cF(FF)
+              Ms && Ms(ss)
             }))
-          })), VF(JF(IF), "handleDrag", (function(FF) {
-            FF.stopPropagation();
-            var cF = IF.props.onChange,
-              KF = FF.target,
-              sF = KF.className,
-              AF = KF.classList,
-              uF = KF.dataset;
-            if (cF && "rangeslider__labels" !== sF) {
-              var iF = IF.position(FF);
-              AF && AF.contains("rangeslider__label-item") && uF.value && (iF = parseFloat(uF.value)), cF && cF(iF, FF)
+          })), Gs(Ds(qs), "handleDrag", (function(ss) {
+            ss.stopPropagation();
+            var Ms = qs.props.onChange,
+              Ps = ss.target,
+              as = Ps.className,
+              Ys = Ps.classList,
+              bs = Ps.dataset;
+            if (Ms && "rangeslider__labels" !== as) {
+              var gs = qs.position(ss);
+              Ys && Ys.contains("rangeslider__label-item") && bs.value && (gs = parseFloat(bs.value)), Ms && Ms(gs, ss)
             }
-          })), VF(JF(IF), "handleEnd", (function(FF) {
-            var cF = IF.props.onChangeComplete;
-            IF.setState({
+          })), Gs(Ds(qs), "handleEnd", (function(ss) {
+            var Ms = qs.props.onChangeComplete;
+            qs.setState({
               active: !1
             }, (function() {
-              cF && cF(FF)
-            })), document.removeEventListener("mousemove", IF.handleDrag), document.removeEventListener("mouseup", IF.handleEnd)
-          })), VF(JF(IF), "handleKeyDown", (function(FF) {
-            FF.preventDefault();
-            var cF, KF = FF.keyCode,
-              sF = IF.props,
-              AF = sF.value,
-              uF = sF.min,
-              iF = sF.max,
-              bF = sF.step,
-              oF = sF.onChange;
-            switch (KF) {
+              Ms && Ms(ss)
+            })), document.removeEventListener("mousemove", qs.handleDrag), document.removeEventListener("mouseup", qs.handleEnd)
+          })), Gs(Ds(qs), "handleKeyDown", (function(ss) {
+            ss.preventDefault();
+            var Ms, Ps = ss.keyCode,
+              as = qs.props,
+              Ys = as.value,
+              bs = as.min,
+              gs = as.max,
+              vs = as.step,
+              Fs = as.onChange;
+            switch (Ps) {
               case 38:
               case 39:
-                cF = AF + bF > iF ? iF : AF + bF, oF && oF(cF, FF);
+                Ms = Ys + vs > gs ? gs : Ys + vs, Fs && Fs(Ms, ss);
                 break;
               case 37:
               case 40:
-                cF = AF - bF < uF ? uF : AF - bF, oF && oF(cF, FF)
+                Ms = Ys - vs < bs ? bs : Ys - vs, Fs && Fs(Ms, ss)
             }
-          })), VF(JF(IF), "getPositionFromValue", (function(FF) {
-            var cF = IF.state.limit,
-              KF = IF.props,
-              sF = KF.min,
-              AF = (FF - sF) / (KF.max - sF);
-            return Math.round(AF * cF)
-          })), VF(JF(IF), "getValueFromPosition", (function(FF) {
-            var cF = IF.state.limit,
-              KF = IF.props,
-              sF = KF.orientation,
-              AF = KF.min,
-              uF = KF.max,
-              iF = KF.step,
-              oF = (0, bF.clamp)(FF, 0, cF) / (cF || 1),
-              rF = iF * Math.round(oF * (uF - AF) / iF),
-              GF = "horizontal" === sF ? rF + AF : uF - rF;
-            return (0, bF.clamp)(GF, AF, uF)
-          })), VF(JF(IF), "position", (function(FF) {
-            var cF = IF.state.grab,
-              KF = IF.props,
-              sF = KF.orientation,
-              AF = KF.reverse,
-              uF = IF.slider,
-              iF = tF.orientation[sF].coordinate,
-              oF = AF ? tF.orientation[sF].reverseDirection : tF.orientation[sF].direction,
-              rF = "client".concat((0, bF.capitalize)(iF)),
-              GF = FF.touches ? FF.touches[0][rF] : FF[rF],
-              kF = uF.getBoundingClientRect()[oF],
-              QF = AF ? kF - GF - cF : GF - kF - cF;
-            return IF.getValueFromPosition(QF)
-          })), VF(JF(IF), "coordinates", (function(FF) {
-            var cF = IF.state,
-              KF = cF.limit,
-              sF = cF.grab,
-              AF = IF.props.orientation,
-              uF = IF.getValueFromPosition(FF),
-              iF = IF.getPositionFromValue(uF),
-              bF = "horizontal" === AF ? iF + sF : iF;
+          })), Gs(Ds(qs), "getPositionFromValue", (function(ss) {
+            var Ms = qs.state.limit,
+              Ps = qs.props,
+              as = Ps.min,
+              Ys = (ss - as) / (Ps.max - as);
+            return Math.round(Ys * Ms)
+          })), Gs(Ds(qs), "getValueFromPosition", (function(ss) {
+            var Ms = qs.state.limit,
+              Ps = qs.props,
+              as = Ps.orientation,
+              Ys = Ps.min,
+              bs = Ps.max,
+              gs = Ps.step,
+              Fs = (0, vs.clamp)(ss, 0, Ms) / (Ms || 1),
+              zs = gs * Math.round(Fs * (bs - Ys) / gs),
+              Xs = "horizontal" === as ? zs + Ys : bs - zs;
+            return (0, vs.clamp)(Xs, Ys, bs)
+          })), Gs(Ds(qs), "position", (function(ss) {
+            var Ms = qs.state.grab,
+              Ps = qs.props,
+              as = Ps.orientation,
+              Ys = Ps.reverse,
+              bs = qs.slider,
+              gs = Zs.orientation[as].coordinate,
+              Fs = Ys ? Zs.orientation[as].reverseDirection : Zs.orientation[as].direction,
+              zs = "client".concat((0, vs.capitalize)(gs)),
+              Xs = ss.touches ? ss.touches[0][zs] : ss[zs],
+              ds = bs.getBoundingClientRect()[Fs],
+              os = Ys ? ds - Xs - Ms : Xs - ds - Ms;
+            return qs.getValueFromPosition(os)
+          })), Gs(Ds(qs), "coordinates", (function(ss) {
+            var Ms = qs.state,
+              Ps = Ms.limit,
+              as = Ms.grab,
+              Ys = qs.props.orientation,
+              bs = qs.getValueFromPosition(ss),
+              gs = qs.getPositionFromValue(bs),
+              vs = "horizontal" === Ys ? gs + as : gs;
             return {
-              fill: "horizontal" === AF ? bF : KF - bF,
-              handle: bF,
-              label: bF
+              fill: "horizontal" === Ys ? vs : Ps - vs,
+              handle: vs,
+              label: vs
             }
-          })), VF(JF(IF), "renderLabels", (function(FF) {
-            return (0, oF.jsx)("ul", {
-              ref: function(FF) {
-                IF.labels = FF
+          })), Gs(Ds(qs), "renderLabels", (function(ss) {
+            return (0, Fs.jsx)("ul", {
+              ref: function(ss) {
+                qs.labels = ss
               },
-              className: (0, sF.default)("rangeslider__labels"),
-              children: FF
+              className: (0, as.default)("rangeslider__labels"),
+              children: ss
             })
-          })), IF.state = {
+          })), qs.state = {
             active: !1,
             limit: 0,
             grab: 0
-          }, IF
+          }, qs
         }
-        return cF = uF, (IF = [{
+        return Ms = bs, (qs = [{
           key: "componentDidMount",
           value: function() {
-            this.handleUpdate(), new iF.default(this.handleUpdate).observe(this.slider)
+            this.handleUpdate(), new gs.default(this.handleUpdate).observe(this.slider)
           }
         }, {
           key: "render",
           value: function() {
-            var FF = this,
-              cF = this.props,
-              IF = cF.value,
-              KF = cF.orientation,
-              AF = cF.className,
-              uF = cF.tooltip,
-              iF = cF.reverse,
-              bF = cF.labels,
-              rF = cF.min,
-              GF = cF.max,
-              QF = cF.handleLabel,
-              YF = this.state.active,
-              zF = tF.orientation[KF].dimension,
-              BF = iF ? tF.orientation[KF].reverseDirection : tF.orientation[KF].direction,
-              JF = this.getPositionFromValue(IF),
-              SF = this.coordinates(JF),
-              RF = VF({}, zF, "".concat(SF.fill, "px")),
-              pF = VF({}, BF, "".concat(SF.handle, "px")),
-              fF = uF && YF,
-              MF = [],
-              eF = Object.keys(bF);
-            if (eF.length > 0) {
-              var DF, LF = kF(eF = eF.sort((function(FF, cF) {
-                return iF ? FF - cF : cF - FF
+            var ss = this,
+              Ms = this.props,
+              qs = Ms.value,
+              Ps = Ms.orientation,
+              Ys = Ms.className,
+              bs = Ms.tooltip,
+              gs = Ms.reverse,
+              vs = Ms.labels,
+              zs = Ms.min,
+              Xs = Ms.max,
+              os = Ms.handleLabel,
+              Bs = this.state.active,
+              Os = Zs.orientation[Ps].dimension,
+              is = gs ? Zs.orientation[Ps].reverseDirection : Zs.orientation[Ps].direction,
+              Ds = this.getPositionFromValue(qs),
+              ts = this.coordinates(Ds),
+              Us = Gs({}, Os, "".concat(ts.fill, "px")),
+              Qs = Gs({}, is, "".concat(ts.handle, "px")),
+              Ws = bs && Bs,
+              Es = [],
+              cs = Object.keys(vs);
+            if (cs.length > 0) {
+              var Ss, ps = ds(cs = cs.sort((function(ss, Ms) {
+                return gs ? ss - Ms : Ms - ss
               })));
               try {
-                for (LF.s(); !(DF = LF.n()).done;) {
-                  var CF = DF.value,
-                    xF = this.getPositionFromValue(CF),
-                    aF = this.coordinates(xF),
-                    qF = VF({}, BF, "".concat(aF.label, "px"));
-                  MF.push((0, oF.jsx)("li", {
-                    className: (0, sF.default)("rangeslider__label-item"),
-                    "data-value": CF,
+                for (ps.s(); !(Ss = ps.n()).done;) {
+                  var Hs = Ss.value,
+                    Ks = this.getPositionFromValue(Hs),
+                    ns = this.coordinates(Ks),
+                    Is = Gs({}, is, "".concat(ns.label, "px"));
+                  Es.push((0, Fs.jsx)("li", {
+                    className: (0, as.default)("rangeslider__label-item"),
+                    "data-value": Hs,
                     onMouseDown: this.handleDrag,
                     onTouchStart: this.handleStart,
                     onTouchEnd: this.handleEnd,
-                    style: qF,
-                    children: this.props.labels[CF]
-                  }, CF))
+                    style: Is,
+                    children: this.props.labels[Hs]
+                  }, Hs))
                 }
-              } catch (PF) {
-                LF.e(PF)
+              } catch (ks) {
+                ps.e(ks)
               } finally {
-                LF.f()
+                ps.f()
               }
             }
-            return (0, oF.jsxs)("div", {
-              ref: function(cF) {
-                FF.slider = cF
+            return (0, Fs.jsxs)("div", {
+              ref: function(Ms) {
+                ss.slider = Ms
               },
-              className: (0, sF.default)("rangeslider", "rangeslider-".concat(KF), {
-                "rangeslider-reverse": iF
-              }, AF),
+              className: (0, as.default)("rangeslider", "rangeslider-".concat(Ps), {
+                "rangeslider-reverse": gs
+              }, Ys),
               onMouseDown: this.handleDrag,
               onMouseUp: this.handleEnd,
               onTouchStart: this.handleStart,
               onTouchEnd: this.handleEnd,
-              "aria-valuemin": rF,
-              "aria-valuemax": GF,
-              "aria-valuenow": IF,
-              "aria-orientation": KF,
-              children: [(0, oF.jsx)("div", {
+              "aria-valuemin": zs,
+              "aria-valuemax": Xs,
+              "aria-valuenow": qs,
+              "aria-orientation": Ps,
+              children: [(0, Fs.jsx)("div", {
                 className: "rangeslider__fill",
-                style: RF
-              }), (0, oF.jsxs)("div", {
-                ref: function(cF) {
-                  FF.handle = cF
+                style: Us
+              }), (0, Fs.jsxs)("div", {
+                ref: function(Ms) {
+                  ss.handle = Ms
                 },
                 className: "rangeslider__handle",
                 onMouseDown: this.handleStart,
                 onTouchMove: this.handleDrag,
                 onTouchEnd: this.handleEnd,
                 onKeyDown: this.handleKeyDown,
-                style: pF,
+                style: Qs,
                 tabIndex: 0,
-                children: [fF && (0, oF.jsx)("div", {
-                  ref: function(cF) {
-                    FF.tooltip = cF
+                children: [Ws && (0, Fs.jsx)("div", {
+                  ref: function(Ms) {
+                    ss.tooltip = Ms
                   },
                   className: "rangeslider__handle-tooltip",
-                  children: (0, oF.jsx)("span", {
-                    children: this.handleFormat(IF)
+                  children: (0, Fs.jsx)("span", {
+                    children: this.handleFormat(qs)
                   })
-                }), (0, oF.jsx)("div", {
+                }), (0, Fs.jsx)("div", {
                   className: "rangeslider__handle-label",
-                  children: QF
+                  children: os
                 })]
-              }), bF && this.renderLabels(MF)]
+              }), vs && this.renderLabels(Es)]
             })
           }
-        }]) && YF(cF.prototype, IF), KF && YF(cF, KF), Object.defineProperty(cF, "prototype", {
+        }]) && Bs(Ms.prototype, qs), Ps && Bs(Ms, Ps), Object.defineProperty(Ms, "prototype", {
           writable: !1
-        }), uF
-      }(AF.Component);
-    VF(RF, "propTypes", {
-      min: uF.default.number,
-      max: uF.default.number,
-      step: uF.default.number,
-      value: uF.default.number,
-      orientation: uF.default.string,
-      tooltip: uF.default.bool,
-      reverse: uF.default.bool,
-      labels: uF.default.object,
-      handleLabel: uF.default.string,
-      format: uF.default.func,
-      onChangeStart: uF.default.func,
-      onChange: uF.default.func,
-      onChangeComplete: uF.default.func
-    }), VF(RF, "defaultProps", {
+        }), bs
+      }(Ys.Component);
+    Gs(Us, "propTypes", {
+      min: bs.default.number,
+      max: bs.default.number,
+      step: bs.default.number,
+      value: bs.default.number,
+      orientation: bs.default.string,
+      tooltip: bs.default.bool,
+      reverse: bs.default.bool,
+      labels: bs.default.object,
+      handleLabel: bs.default.string,
+      format: bs.default.func,
+      onChangeStart: bs.default.func,
+      onChange: bs.default.func,
+      onChangeComplete: bs.default.func
+    }), Gs(Us, "defaultProps", {
       min: 0,
       max: 100,
       step: 1,
@@ -445,359 +445,359 @@ export const modules = {
       labels: {},
       handleLabel: ""
     });
-    var pF = RF;
-    cF.default = pF
+    var Qs = Us;
+    Ms.default = Qs
   },
-  6722: (FF, cF, IF) => {
-    var KF;
-    cF.e = void 0;
-    var sF = ((KF = IF(6729)) && KF.__esModule ? KF : {
-      default: KF
+  6716: (ss, Ms, qs) => {
+    var Ps;
+    Ms.d = void 0;
+    var as = ((Ps = qs(6718)) && Ps.__esModule ? Ps : {
+      default: Ps
     }).default;
-    cF.e = sF
+    Ms.d = as
   },
-  6738: (FF, cF) => {
-    Object.defineProperty(cF, "__esModule", {
+  6734: (ss, Ms) => {
+    Object.defineProperty(Ms, "__esModule", {
       value: !0
-    }), cF.capitalize = function(FF) {
-      return FF.charAt(0).toUpperCase() + FF.substr(1)
-    }, cF.clamp = function(FF, cF, IF) {
-      return Math.min(Math.max(FF, cF), IF)
+    }), Ms.capitalize = function(ss) {
+      return ss.charAt(0).toUpperCase() + ss.substr(1)
+    }, Ms.clamp = function(ss, Ms, qs) {
+      return Math.min(Math.max(ss, Ms), qs)
     }
   },
-  6683: (FF, cF, IF) => {
-    var KF = IF(6690);
+  6681: (ss, Ms, qs) => {
+    var Ps = qs(6683);
 
-    function sF() {}
+    function as() {}
 
-    function AF() {}
-    AF.resetWarningCache = sF, FF.exports = function() {
-      function FF(FF, cF, IF, sF, AF, uF) {
-        if (uF !== KF) {
-          var iF = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw iF.name = "Invariant Violation", iF
+    function Ys() {}
+    Ys.resetWarningCache = as, ss.exports = function() {
+      function ss(ss, Ms, qs, as, Ys, bs) {
+        if (bs !== Ps) {
+          var gs = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw gs.name = "Invariant Violation", gs
         }
       }
 
-      function cF() {
-        return FF
+      function Ms() {
+        return ss
       }
-      FF.isRequired = FF;
-      var IF = {
-        array: FF,
-        bigint: FF,
-        bool: FF,
-        func: FF,
-        number: FF,
-        object: FF,
-        string: FF,
-        symbol: FF,
-        any: FF,
-        arrayOf: cF,
-        element: FF,
-        elementType: FF,
-        instanceOf: cF,
-        node: FF,
-        objectOf: cF,
-        oneOf: cF,
-        oneOfType: cF,
-        shape: cF,
-        exact: cF,
-        checkPropTypes: AF,
-        resetWarningCache: sF
+      ss.isRequired = ss;
+      var qs = {
+        array: ss,
+        bigint: ss,
+        bool: ss,
+        func: ss,
+        number: ss,
+        object: ss,
+        string: ss,
+        symbol: ss,
+        any: ss,
+        arrayOf: Ms,
+        element: ss,
+        elementType: ss,
+        instanceOf: Ms,
+        node: ss,
+        objectOf: Ms,
+        oneOf: Ms,
+        oneOfType: Ms,
+        shape: Ms,
+        exact: Ms,
+        checkPropTypes: Ys,
+        resetWarningCache: as
       };
-      return IF.PropTypes = IF, IF
+      return qs.PropTypes = qs, qs
     }
   },
-  6678: (FF, cF, IF) => {
-    FF.exports = IF(6683)()
+  6673: (ss, Ms, qs) => {
+    ss.exports = qs(6681)()
   },
-  6690: FF => {
-    FF.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  6683: ss => {
+    ss.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  6731: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      default: () => MF
+  6727: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      default: () => Es
     });
-    var KF = function() {
+    var Ps = function() {
         if ("undefined" !== typeof Map) return Map;
 
-        function FF(FF, cF) {
-          var IF = -1;
-          return FF.some((function(FF, KF) {
-            return FF[0] === cF && (IF = KF, !0)
-          })), IF
+        function ss(ss, Ms) {
+          var qs = -1;
+          return ss.some((function(ss, Ps) {
+            return ss[0] === Ms && (qs = Ps, !0)
+          })), qs
         }
         return function() {
-          function cF() {
+          function Ms() {
             this.__entries__ = []
           }
-          return Object.defineProperty(cF.prototype, "size", {
+          return Object.defineProperty(Ms.prototype, "size", {
             get: function() {
               return this.__entries__.length
             },
             enumerable: !0,
             configurable: !0
-          }), cF.prototype.get = function(cF) {
-            var IF = FF(this.__entries__, cF),
-              KF = this.__entries__[IF];
-            return KF && KF[1]
-          }, cF.prototype.set = function(cF, IF) {
-            var KF = FF(this.__entries__, cF);
-            ~KF ? this.__entries__[KF][1] = IF : this.__entries__.push([cF, IF])
-          }, cF.prototype.delete = function(cF) {
-            var IF = this.__entries__,
-              KF = FF(IF, cF);
-            ~KF && IF.splice(KF, 1)
-          }, cF.prototype.has = function(cF) {
-            return !!~FF(this.__entries__, cF)
-          }, cF.prototype.clear = function() {
+          }), Ms.prototype.get = function(Ms) {
+            var qs = ss(this.__entries__, Ms),
+              Ps = this.__entries__[qs];
+            return Ps && Ps[1]
+          }, Ms.prototype.set = function(Ms, qs) {
+            var Ps = ss(this.__entries__, Ms);
+            ~Ps ? this.__entries__[Ps][1] = qs : this.__entries__.push([Ms, qs])
+          }, Ms.prototype.delete = function(Ms) {
+            var qs = this.__entries__,
+              Ps = ss(qs, Ms);
+            ~Ps && qs.splice(Ps, 1)
+          }, Ms.prototype.has = function(Ms) {
+            return !!~ss(this.__entries__, Ms)
+          }, Ms.prototype.clear = function() {
             this.__entries__.splice(0)
-          }, cF.prototype.forEach = function(FF, cF) {
-            void 0 === cF && (cF = null);
-            for (var IF = 0, KF = this.__entries__; IF < KF.length; IF++) {
-              var sF = KF[IF];
-              FF.call(cF, sF[1], sF[0])
+          }, Ms.prototype.forEach = function(ss, Ms) {
+            void 0 === Ms && (Ms = null);
+            for (var qs = 0, Ps = this.__entries__; qs < Ps.length; qs++) {
+              var as = Ps[qs];
+              ss.call(Ms, as[1], as[0])
             }
-          }, cF
+          }, Ms
         }()
       }(),
-      sF = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
-      AF = "undefined" !== typeof IF.g && IF.g.Math === Math ? IF.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
-      uF = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(AF) : function(FF) {
+      as = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
+      Ys = "undefined" !== typeof qs.g && qs.g.Math === Math ? qs.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
+      bs = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(Ys) : function(ss) {
         return setTimeout((function() {
-          return FF(Date.now())
+          return ss(Date.now())
         }), 1e3 / 60)
       };
-    var iF = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
-      bF = "undefined" !== typeof MutationObserver,
-      oF = function() {
-        function FF() {
-          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(FF, cF) {
-            var IF = !1,
-              KF = !1,
-              sF = 0;
+    var gs = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
+      vs = "undefined" !== typeof MutationObserver,
+      Fs = function() {
+        function ss() {
+          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(ss, Ms) {
+            var qs = !1,
+              Ps = !1,
+              as = 0;
 
-            function AF() {
-              IF && (IF = !1, FF()), KF && bF()
+            function Ys() {
+              qs && (qs = !1, ss()), Ps && vs()
             }
 
-            function iF() {
-              uF(AF)
+            function gs() {
+              bs(Ys)
             }
 
-            function bF() {
-              var FF = Date.now();
-              if (IF) {
-                if (FF - sF < 2) return;
-                KF = !0
-              } else IF = !0, KF = !1, setTimeout(iF, cF);
-              sF = FF
+            function vs() {
+              var ss = Date.now();
+              if (qs) {
+                if (ss - as < 2) return;
+                Ps = !0
+              } else qs = !0, Ps = !1, setTimeout(gs, Ms);
+              as = ss
             }
-            return bF
+            return vs
           }(this.refresh.bind(this), 20)
         }
-        return FF.prototype.addObserver = function(FF) {
-          ~this.observers_.indexOf(FF) || this.observers_.push(FF), this.connected_ || this.connect_()
-        }, FF.prototype.removeObserver = function(FF) {
-          var cF = this.observers_,
-            IF = cF.indexOf(FF);
-          ~IF && cF.splice(IF, 1), !cF.length && this.connected_ && this.disconnect_()
-        }, FF.prototype.refresh = function() {
+        return ss.prototype.addObserver = function(ss) {
+          ~this.observers_.indexOf(ss) || this.observers_.push(ss), this.connected_ || this.connect_()
+        }, ss.prototype.removeObserver = function(ss) {
+          var Ms = this.observers_,
+            qs = Ms.indexOf(ss);
+          ~qs && Ms.splice(qs, 1), !Ms.length && this.connected_ && this.disconnect_()
+        }, ss.prototype.refresh = function() {
           this.updateObservers_() && this.refresh()
-        }, FF.prototype.updateObservers_ = function() {
-          var FF = this.observers_.filter((function(FF) {
-            return FF.gatherActive(), FF.hasActive()
+        }, ss.prototype.updateObservers_ = function() {
+          var ss = this.observers_.filter((function(ss) {
+            return ss.gatherActive(), ss.hasActive()
           }));
-          return FF.forEach((function(FF) {
-            return FF.broadcastActive()
-          })), FF.length > 0
-        }, FF.prototype.connect_ = function() {
-          sF && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), bF ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
+          return ss.forEach((function(ss) {
+            return ss.broadcastActive()
+          })), ss.length > 0
+        }, ss.prototype.connect_ = function() {
+          as && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), vs ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
             attributes: !0,
             childList: !0,
             characterData: !0,
             subtree: !0
           })) : (document.addEventListener("DOMSubtreeModified", this.refresh), this.mutationEventsAdded_ = !0), this.connected_ = !0)
-        }, FF.prototype.disconnect_ = function() {
-          sF && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
-        }, FF.prototype.onTransitionEnd_ = function(FF) {
-          var cF = FF.propertyName,
-            IF = void 0 === cF ? "" : cF;
-          iF.some((function(FF) {
-            return !!~IF.indexOf(FF)
+        }, ss.prototype.disconnect_ = function() {
+          as && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
+        }, ss.prototype.onTransitionEnd_ = function(ss) {
+          var Ms = ss.propertyName,
+            qs = void 0 === Ms ? "" : Ms;
+          gs.some((function(ss) {
+            return !!~qs.indexOf(ss)
           })) && this.refresh()
-        }, FF.getInstance = function() {
-          return this.instance_ || (this.instance_ = new FF), this.instance_
-        }, FF.instance_ = null, FF
+        }, ss.getInstance = function() {
+          return this.instance_ || (this.instance_ = new ss), this.instance_
+        }, ss.instance_ = null, ss
       }(),
-      rF = function(FF, cF) {
-        for (var IF = 0, KF = Object.keys(cF); IF < KF.length; IF++) {
-          var sF = KF[IF];
-          Object.defineProperty(FF, sF, {
-            value: cF[sF],
+      zs = function(ss, Ms) {
+        for (var qs = 0, Ps = Object.keys(Ms); qs < Ps.length; qs++) {
+          var as = Ps[qs];
+          Object.defineProperty(ss, as, {
+            value: Ms[as],
             enumerable: !1,
             writable: !1,
             configurable: !0
           })
         }
-        return FF
+        return ss
       },
-      GF = function(FF) {
-        return FF && FF.ownerDocument && FF.ownerDocument.defaultView || AF
+      Xs = function(ss) {
+        return ss && ss.ownerDocument && ss.ownerDocument.defaultView || Ys
       },
-      kF = SF(0, 0, 0, 0);
+      ds = ts(0, 0, 0, 0);
 
-    function QF(FF) {
-      return parseFloat(FF) || 0
+    function os(ss) {
+      return parseFloat(ss) || 0
     }
 
-    function YF(FF) {
-      for (var cF = [], IF = 1; IF < arguments.length; IF++) cF[IF - 1] = arguments[IF];
-      return cF.reduce((function(cF, IF) {
-        return cF + QF(FF["border-" + IF + "-width"])
+    function Bs(ss) {
+      for (var Ms = [], qs = 1; qs < arguments.length; qs++) Ms[qs - 1] = arguments[qs];
+      return Ms.reduce((function(Ms, qs) {
+        return Ms + os(ss["border-" + qs + "-width"])
       }), 0)
     }
 
-    function zF(FF) {
-      var cF = FF.clientWidth,
-        IF = FF.clientHeight;
-      if (!cF && !IF) return kF;
-      var KF = GF(FF).getComputedStyle(FF),
-        sF = function(FF) {
-          for (var cF = {}, IF = 0, KF = ["top", "right", "bottom", "left"]; IF < KF.length; IF++) {
-            var sF = KF[IF],
-              AF = FF["padding-" + sF];
-            cF[sF] = QF(AF)
+    function Os(ss) {
+      var Ms = ss.clientWidth,
+        qs = ss.clientHeight;
+      if (!Ms && !qs) return ds;
+      var Ps = Xs(ss).getComputedStyle(ss),
+        as = function(ss) {
+          for (var Ms = {}, qs = 0, Ps = ["top", "right", "bottom", "left"]; qs < Ps.length; qs++) {
+            var as = Ps[qs],
+              Ys = ss["padding-" + as];
+            Ms[as] = os(Ys)
           }
-          return cF
-        }(KF),
-        AF = sF.left + sF.right,
-        uF = sF.top + sF.bottom,
-        iF = QF(KF.width),
-        bF = QF(KF.height);
-      if ("border-box" === KF.boxSizing && (Math.round(iF + AF) !== cF && (iF -= YF(KF, "left", "right") + AF), Math.round(bF + uF) !== IF && (bF -= YF(KF, "top", "bottom") + uF)), ! function(FF) {
-          return FF === GF(FF).document.documentElement
-        }(FF)) {
-        var oF = Math.round(iF + AF) - cF,
-          rF = Math.round(bF + uF) - IF;
-        1 !== Math.abs(oF) && (iF -= oF), 1 !== Math.abs(rF) && (bF -= rF)
+          return Ms
+        }(Ps),
+        Ys = as.left + as.right,
+        bs = as.top + as.bottom,
+        gs = os(Ps.width),
+        vs = os(Ps.height);
+      if ("border-box" === Ps.boxSizing && (Math.round(gs + Ys) !== Ms && (gs -= Bs(Ps, "left", "right") + Ys), Math.round(vs + bs) !== qs && (vs -= Bs(Ps, "top", "bottom") + bs)), ! function(ss) {
+          return ss === Xs(ss).document.documentElement
+        }(ss)) {
+        var Fs = Math.round(gs + Ys) - Ms,
+          zs = Math.round(vs + bs) - qs;
+        1 !== Math.abs(Fs) && (gs -= Fs), 1 !== Math.abs(zs) && (vs -= zs)
       }
-      return SF(sF.left, sF.top, iF, bF)
+      return ts(as.left, as.top, gs, vs)
     }
-    var BF = "undefined" !== typeof SVGGraphicsElement ? function(FF) {
-      return FF instanceof GF(FF).SVGGraphicsElement
-    } : function(FF) {
-      return FF instanceof GF(FF).SVGElement && "function" === typeof FF.getBBox
+    var is = "undefined" !== typeof SVGGraphicsElement ? function(ss) {
+      return ss instanceof Xs(ss).SVGGraphicsElement
+    } : function(ss) {
+      return ss instanceof Xs(ss).SVGElement && "function" === typeof ss.getBBox
     };
 
-    function JF(FF) {
-      return sF ? BF(FF) ? function(FF) {
-        var cF = FF.getBBox();
-        return SF(0, 0, cF.width, cF.height)
-      }(FF) : zF(FF) : kF
+    function Ds(ss) {
+      return as ? is(ss) ? function(ss) {
+        var Ms = ss.getBBox();
+        return ts(0, 0, Ms.width, Ms.height)
+      }(ss) : Os(ss) : ds
     }
 
-    function SF(FF, cF, IF, KF) {
+    function ts(ss, Ms, qs, Ps) {
       return {
-        x: FF,
-        y: cF,
-        width: IF,
-        height: KF
+        x: ss,
+        y: Ms,
+        width: qs,
+        height: Ps
       }
     }
-    var VF = function() {
-        function FF(FF) {
-          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = SF(0, 0, 0, 0), this.target = FF
+    var Gs = function() {
+        function ss(ss) {
+          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = ts(0, 0, 0, 0), this.target = ss
         }
-        return FF.prototype.isActive = function() {
-          var FF = JF(this.target);
-          return this.contentRect_ = FF, FF.width !== this.broadcastWidth || FF.height !== this.broadcastHeight
-        }, FF.prototype.broadcastRect = function() {
-          var FF = this.contentRect_;
-          return this.broadcastWidth = FF.width, this.broadcastHeight = FF.height, FF
-        }, FF
+        return ss.prototype.isActive = function() {
+          var ss = Ds(this.target);
+          return this.contentRect_ = ss, ss.width !== this.broadcastWidth || ss.height !== this.broadcastHeight
+        }, ss.prototype.broadcastRect = function() {
+          var ss = this.contentRect_;
+          return this.broadcastWidth = ss.width, this.broadcastHeight = ss.height, ss
+        }, ss
       }(),
-      tF = function(FF, cF) {
-        var IF = function(FF) {
-          var cF = FF.x,
-            IF = FF.y,
-            KF = FF.width,
-            sF = FF.height,
-            AF = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
-            uF = Object.create(AF.prototype);
-          return rF(uF, {
-            x: cF,
-            y: IF,
-            width: KF,
-            height: sF,
-            top: IF,
-            right: cF + KF,
-            bottom: sF + IF,
-            left: cF
-          }), uF
-        }(cF);
-        rF(this, {
-          target: FF,
-          contentRect: IF
+      Zs = function(ss, Ms) {
+        var qs = function(ss) {
+          var Ms = ss.x,
+            qs = ss.y,
+            Ps = ss.width,
+            as = ss.height,
+            Ys = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
+            bs = Object.create(Ys.prototype);
+          return zs(bs, {
+            x: Ms,
+            y: qs,
+            width: Ps,
+            height: as,
+            top: qs,
+            right: Ms + Ps,
+            bottom: as + qs,
+            left: Ms
+          }), bs
+        }(Ms);
+        zs(this, {
+          target: ss,
+          contentRect: qs
         })
       },
-      RF = function() {
-        function FF(FF, cF, IF) {
-          if (this.activeObservations_ = [], this.observations_ = new KF, "function" !== typeof FF) throw new TypeError("The callback provided as parameter 1 is not a function.");
-          this.callback_ = FF, this.controller_ = cF, this.callbackCtx_ = IF
+      Us = function() {
+        function ss(ss, Ms, qs) {
+          if (this.activeObservations_ = [], this.observations_ = new Ps, "function" !== typeof ss) throw new TypeError("The callback provided as parameter 1 is not a function.");
+          this.callback_ = ss, this.controller_ = Ms, this.callbackCtx_ = qs
         }
-        return FF.prototype.observe = function(FF) {
+        return ss.prototype.observe = function(ss) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(FF instanceof GF(FF).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var cF = this.observations_;
-            cF.has(FF) || (cF.set(FF, new VF(FF)), this.controller_.addObserver(this), this.controller_.refresh())
+            if (!(ss instanceof Xs(ss).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var Ms = this.observations_;
+            Ms.has(ss) || (Ms.set(ss, new Gs(ss)), this.controller_.addObserver(this), this.controller_.refresh())
           }
-        }, FF.prototype.unobserve = function(FF) {
+        }, ss.prototype.unobserve = function(ss) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(FF instanceof GF(FF).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var cF = this.observations_;
-            cF.has(FF) && (cF.delete(FF), cF.size || this.controller_.removeObserver(this))
+            if (!(ss instanceof Xs(ss).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var Ms = this.observations_;
+            Ms.has(ss) && (Ms.delete(ss), Ms.size || this.controller_.removeObserver(this))
           }
-        }, FF.prototype.disconnect = function() {
+        }, ss.prototype.disconnect = function() {
           this.clearActive(), this.observations_.clear(), this.controller_.removeObserver(this)
-        }, FF.prototype.gatherActive = function() {
-          var FF = this;
-          this.clearActive(), this.observations_.forEach((function(cF) {
-            cF.isActive() && FF.activeObservations_.push(cF)
+        }, ss.prototype.gatherActive = function() {
+          var ss = this;
+          this.clearActive(), this.observations_.forEach((function(Ms) {
+            Ms.isActive() && ss.activeObservations_.push(Ms)
           }))
-        }, FF.prototype.broadcastActive = function() {
+        }, ss.prototype.broadcastActive = function() {
           if (this.hasActive()) {
-            var FF = this.callbackCtx_,
-              cF = this.activeObservations_.map((function(FF) {
-                return new tF(FF.target, FF.broadcastRect())
+            var ss = this.callbackCtx_,
+              Ms = this.activeObservations_.map((function(ss) {
+                return new Zs(ss.target, ss.broadcastRect())
               }));
-            this.callback_.call(FF, cF, FF), this.clearActive()
+            this.callback_.call(ss, Ms, ss), this.clearActive()
           }
-        }, FF.prototype.clearActive = function() {
+        }, ss.prototype.clearActive = function() {
           this.activeObservations_.splice(0)
-        }, FF.prototype.hasActive = function() {
+        }, ss.prototype.hasActive = function() {
           return this.activeObservations_.length > 0
-        }, FF
+        }, ss
       }(),
-      pF = "undefined" !== typeof WeakMap ? new WeakMap : new KF,
-      fF = function FF(cF) {
-        if (!(this instanceof FF)) throw new TypeError("Cannot call a class as a function.");
+      Qs = "undefined" !== typeof WeakMap ? new WeakMap : new Ps,
+      Ws = function ss(Ms) {
+        if (!(this instanceof ss)) throw new TypeError("Cannot call a class as a function.");
         if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-        var IF = oF.getInstance(),
-          KF = new RF(cF, IF, this);
-        pF.set(this, KF)
+        var qs = Fs.getInstance(),
+          Ps = new Us(Ms, qs, this);
+        Qs.set(this, Ps)
       };
-    ["observe", "unobserve", "disconnect"].forEach((function(FF) {
-      fF.prototype[FF] = function() {
-        var cF;
-        return (cF = pF.get(this))[FF].apply(cF, arguments)
+    ["observe", "unobserve", "disconnect"].forEach((function(ss) {
+      Ws.prototype[ss] = function() {
+        var Ms;
+        return (Ms = Qs.get(this))[ss].apply(Ms, arguments)
       }
     }));
-    const MF = "undefined" !== typeof AF.ResizeObserver ? AF.ResizeObserver : fF
+    const Es = "undefined" !== typeof Ys.ResizeObserver ? Ys.ResizeObserver : Ws
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

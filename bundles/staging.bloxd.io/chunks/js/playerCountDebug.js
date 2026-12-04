@@ -1,169 +1,169 @@
 export const id = 61;
 export const ids = [61];
 export const modules = {
-  57436: (FF, cF, IF) => {
-    IF.d(cF, {
-      startPlayerCountDebug: () => iF
+  57486: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      startPlayerCountDebug: () => gs
     });
-    var KF = IF(44257),
-      sF = IF(4290);
-    let AF = 0,
-      uF = !1;
+    var Ps = qs(44354),
+      as = qs(4321);
+    let Ys = 0,
+      bs = !1;
 
-    function iF() {
-      uF || (uF = !0, (0, KF.d)((FF => {
-        "reset" !== FF.kind || FF.resume || (AF = 0), bF()
-      })), bF())
+    function gs() {
+      bs || (bs = !0, (0, Ps.d)((ss => {
+        "reset" !== ss.kind || ss.resume || (Ys = 0), vs()
+      })), vs())
     }
 
-    function bF() {
-      const FF = KF.f.ids().length;
-      0 !== FF && FF !== AF && (AF = FF, (0, sF.i)("playercount", `players ${FF}`))
+    function vs() {
+      const ss = Ps.g.ids().length;
+      0 !== ss && ss !== Ys && (Ys = ss, (0, as.k)("playercount", `players ${ss}`))
     }
   },
-  44257: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => QF,
-      f: () => oF,
-      g: () => GF
+  44354: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => os,
+      g: () => Fs,
+      i: () => Xs
     });
-    var KF = IF(42025),
-      sF = IF(2306),
-      AF = IF(1502),
-      uF = IF(44055),
-      iF = IF(44058),
-      bF = IF(44073);
-    const oF = new KF.b;
-    let rF = {};
+    var Ps = qs(42112),
+      as = qs(2380),
+      Ys = qs(1572),
+      bs = qs(44153),
+      gs = qs(44156),
+      vs = qs(44171);
+    const Fs = new Ps.e;
+    let zs = {};
 
-    function GF(FF) {
-      return rF[FF]
+    function Xs(ss) {
+      return zs[ss]
     }
-    const kF = new AF.b;
+    const ds = new Ys.c;
 
-    function QF(FF) {
-      return kF.add(FF)
+    function os(ss) {
+      return ds.add(ss)
     }
 
-    function YF(FF) {
-      kF.callEach(FF, "a roster listener")
-    }(0, bF.l)(uF.U, (FF => {
-      const cF = (0, iF.f)(uF.U, FF);
-      if (void 0 === cF) return;
-      const IF = cF.Jc.some((FF => {
+    function Bs(ss) {
+      ds.callEach(ss, "a roster listener")
+    }(0, vs.j)(bs.Z, (ss => {
+      const Ms = (0, gs.f)(bs.Z, ss);
+      if (void 0 === Ms) return;
+      const qs = Ms.WM.some((ss => {
           let {
-            Sc: cF,
-            Vc: IF
-          } = FF;
-          return null !== IF && oF.has(cF) && oF.getName(cF) !== IF
+            EM: Ms,
+            cM: qs
+          } = ss;
+          return null !== qs && Fs.has(Ms) && Fs.getName(Ms) !== qs
         })),
         {
-          added: KF,
-          removed: AF,
-          settingChanges: bF
-        } = oF.apply(cF),
-        rF = new Set;
-      for (const sF of bF)
-        for (const FF in sF.settings) rF.add(FF);
-      const GF = IF || KF.length > 0 || AF.length > 0;
-      (GF || rF.has("hideNameSeed")) && function() {
-        const FF = new Map;
-        for (const cF of oF.ids()) {
-          const IF = oF.getName(cF),
-            KF = oF.getSetting(cF, "hideNameSeed");
-          void 0 !== IF && void 0 !== KF && null !== KF && FF.set(IF, KF)
+          added: Ps,
+          removed: Ys,
+          settingChanges: vs
+        } = Fs.apply(Ms),
+        zs = new Set;
+      for (const as of vs)
+        for (const ss in as.settings) zs.add(ss);
+      const Xs = qs || Ps.length > 0 || Ys.length > 0;
+      (Xs || zs.has("hideNameSeed")) && function() {
+        const ss = new Map;
+        for (const Ms of Fs.ids()) {
+          const qs = Fs.getName(Ms),
+            Ps = Fs.getSetting(Ms, "hideNameSeed");
+          void 0 !== qs && void 0 !== Ps && null !== Ps && ss.set(qs, Ps)
         }
-        sF.c.replaceAll(FF)
-      }(), YF({
+        as.c.replaceAll(ss)
+      }(), Bs({
         kind: "roster",
-        members: GF,
-        settings: rF
+        members: Xs,
+        settings: zs
       })
-    })), (0, bF.l)(uF.O, (FF => {
-      const cF = (0, iF.f)(uF.O, FF);
-      if (void 0 !== cF) {
+    })), (0, vs.j)(bs.O, (ss => {
+      const Ms = (0, gs.f)(bs.O, ss);
+      if (void 0 !== Ms) {
         for (const {
-            lI: FF,
-            HI: IF,
-            OI: KF
+            yq: ss,
+            Cq: qs,
+            eq: Ps
           }
-          of cF) rF[FF] = {
-          ...rF[FF],
-          [IF]: KF
+          of Ms) zs[ss] = {
+          ...zs[ss],
+          [qs]: Ps
         };
-        YF({
+        Bs({
           kind: "cosmetics",
-          updates: cF
+          updates: Ms
         })
       }
-    })), (0, bF.g)((() => {
-      oF.clear(), rF = {}, sF.c.clear(), YF({
+    })), (0, vs.e)((() => {
+      Fs.clear(), zs = {}, as.c.clear(), Bs({
         kind: "reset",
         resume: !1
       })
-    })), (0, bF.h)((() => {
-      oF.clear(), YF({
+    })), (0, vs.h)((() => {
+      Fs.clear(), Bs({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  42025: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => KF
+  42112: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Ps
     });
-    class KF {
+    class Ps {
       constructor() {
         this.members = new Map
       }
-      apply(FF) {
-        const cF = {
+      apply(ss) {
+        const Ms = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const KF of FF.Jc) {
-          let FF = this.members.get(KF.Sc);
-          if (FF || (FF = {
+        for (const Ps of ss.WM) {
+          let ss = this.members.get(Ps.EM);
+          if (ss || (ss = {
               name: null,
               settings: {}
-            }, this.members.set(KF.Sc, FF), cF.added.push(KF.Sc)), null !== KF.Vc && (FF.name = KF.Vc), null !== KF.tc || KF.Rc.length > 0) {
-            const IF = null === KF.tc ? {} : JSON.parse(KF.tc);
-            Object.assign(FF.settings, IF);
-            for (const cF of KF.Rc) delete FF.settings[cF], IF[cF] = void 0;
-            cF.settingChanges.push({
-              playerId: KF.Sc,
-              settings: IF
+            }, this.members.set(Ps.EM, ss), Ms.added.push(Ps.EM)), null !== Ps.cM && (ss.name = Ps.cM), null !== Ps.SM || Ps.pM.length > 0) {
+            const qs = null === Ps.SM ? {} : JSON.parse(Ps.SM);
+            Object.assign(ss.settings, qs);
+            for (const Ms of Ps.pM) delete ss.settings[Ms], qs[Ms] = void 0;
+            Ms.settingChanges.push({
+              playerId: Ps.EM,
+              settings: qs
             })
           }
         }
-        for (const KF of FF.fc) {
-          const FF = this.members.get(KF);
-          var IF;
-          if (FF) this.members.delete(KF), cF.removed.push({
-            playerId: KF,
-            name: null !== (IF = FF.name) && void 0 !== IF ? IF : void 0
+        for (const Ps of ss.HM) {
+          const ss = this.members.get(Ps);
+          var qs;
+          if (ss) this.members.delete(Ps), Ms.removed.push({
+            playerId: Ps,
+            name: null !== (qs = ss.name) && void 0 !== qs ? qs : void 0
           })
         }
-        return cF
+        return Ms
       }
-      has(FF) {
-        return this.members.has(FF)
+      has(ss) {
+        return this.members.has(ss)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(FF) {
-        var cF, IF;
-        return null !== (cF = null === (IF = this.members.get(FF)) || void 0 === IF ? void 0 : IF.name) && void 0 !== cF ? cF : void 0
+      getName(ss) {
+        var Ms, qs;
+        return null !== (Ms = null === (qs = this.members.get(ss)) || void 0 === qs ? void 0 : qs.name) && void 0 !== Ms ? Ms : void 0
       }
-      getSettings(FF) {
-        var cF;
-        return null === (cF = this.members.get(FF)) || void 0 === cF ? void 0 : cF.settings
+      getSettings(ss) {
+        var Ms;
+        return null === (Ms = this.members.get(ss)) || void 0 === Ms ? void 0 : Ms.settings
       }
-      getSetting(FF, cF) {
-        var IF;
-        return null === (IF = this.members.get(FF)) || void 0 === IF ? void 0 : IF.settings[cF]
+      getSetting(ss, Ms) {
+        var qs;
+        return null === (qs = this.members.get(ss)) || void 0 === qs ? void 0 : qs.settings[Ms]
       }
       clear() {
         this.members.clear()
@@ -172,4 +172,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

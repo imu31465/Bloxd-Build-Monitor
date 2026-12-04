@@ -1,12 +1,12 @@
 export const id = 290;
 export const ids = [290];
 export const modules = {
-  40093: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => sF
+  40091: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => as
     });
-    var KF = IF(40097);
-    class sF {
+    var Ps = qs(40093);
+    class as {
       static get LastCreatedEngine() {
         return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
       }
@@ -14,178 +14,178 @@ export const modules = {
         return this._LastCreatedScene
       }
     }
-    sF.Instances = [], sF.OnEnginesDisposedObservable = new KF.c, sF._LastCreatedScene = null, sF.UseFallbackTexture = !0, sF.FallbackTexture = ""
+    as.Instances = [], as.OnEnginesDisposedObservable = new Ps.d, as._LastCreatedScene = null, as.UseFallbackTexture = !0, as.FallbackTexture = ""
   },
-  40085: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => KF
+  40086: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ps
     });
-    class KF {
-      static SetMatrixPrecision(FF) {
-        if (KF.MatrixTrackPrecisionChange = !1, FF && !KF.MatrixUse64Bits && KF.MatrixTrackedMatrices)
-          for (let cF = 0; cF < KF.MatrixTrackedMatrices.length; ++cF) {
-            const FF = KF.MatrixTrackedMatrices[cF],
-              IF = FF._m;
-            FF._m = new Array(16);
-            for (let cF = 0; cF < 16; ++cF) FF._m[cF] = IF[cF]
+    class Ps {
+      static SetMatrixPrecision(ss) {
+        if (Ps.MatrixTrackPrecisionChange = !1, ss && !Ps.MatrixUse64Bits && Ps.MatrixTrackedMatrices)
+          for (let Ms = 0; Ms < Ps.MatrixTrackedMatrices.length; ++Ms) {
+            const ss = Ps.MatrixTrackedMatrices[Ms],
+              qs = ss._m;
+            ss._m = new Array(16);
+            for (let Ms = 0; Ms < 16; ++Ms) ss._m[Ms] = qs[Ms]
           }
-        KF.MatrixUse64Bits = FF, KF.MatrixCurrentType = KF.MatrixUse64Bits ? Array : Float32Array, KF.MatrixTrackedMatrices = null
+        Ps.MatrixUse64Bits = ss, Ps.MatrixCurrentType = Ps.MatrixUse64Bits ? Array : Float32Array, Ps.MatrixTrackedMatrices = null
       }
     }
-    KF.MatrixUse64Bits = !1, KF.MatrixTrackPrecisionChange = !0, KF.MatrixCurrentType = Float32Array, KF.MatrixTrackedMatrices = []
+    Ps.MatrixUse64Bits = !1, Ps.MatrixTrackPrecisionChange = !0, Ps.MatrixCurrentType = Float32Array, Ps.MatrixTrackedMatrices = []
   },
-  40106: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => iF,
-      f: () => oF,
-      j: () => bF,
-      m: () => KF,
-      o: () => AF,
-      r: () => uF
+  40110: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => gs,
+      f: () => Fs,
+      i: () => vs,
+      m: () => Ps,
+      o: () => Ys,
+      q: () => bs
     });
-    class KF {}
+    class Ps {}
 
-    function sF(FF) {
-      FF.updateFlag = KF._UpdateFlagSeed++
+    function as(ss) {
+      ss.updateFlag = Ps._UpdateFlagSeed++
     }
 
-    function AF(FF, cF, IF) {
-      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      const sF = FF.fuF(),
-        AF = cF.fuF(),
-        uF = sF[0],
-        iF = sF[1],
-        bF = sF[2],
-        oF = sF[3],
-        rF = sF[4],
-        GF = sF[5],
-        kF = sF[6],
-        QF = sF[7],
-        YF = sF[8],
-        zF = sF[9],
-        BF = sF[10],
-        JF = sF[11],
-        SF = sF[12],
-        VF = sF[13],
-        tF = sF[14],
-        RF = sF[15],
-        pF = AF[0],
-        fF = AF[1],
-        MF = AF[2],
-        eF = AF[3],
-        DF = AF[4],
-        LF = AF[5],
-        CF = AF[6],
-        xF = AF[7],
-        aF = AF[8],
-        qF = AF[9],
-        PF = AF[10],
-        TF = AF[11],
-        dF = AF[12],
-        XF = AF[13],
-        yF = AF[14],
-        lF = AF[15];
-      IF[KF] = uF * pF + iF * DF + bF * aF + oF * dF, IF[KF + 1] = uF * fF + iF * LF + bF * qF + oF * XF, IF[KF + 2] = uF * MF + iF * CF + bF * PF + oF * yF, IF[KF + 3] = uF * eF + iF * xF + bF * TF + oF * lF, IF[KF + 4] = rF * pF + GF * DF + kF * aF + QF * dF, IF[KF + 5] = rF * fF + GF * LF + kF * qF + QF * XF, IF[KF + 6] = rF * MF + GF * CF + kF * PF + QF * yF, IF[KF + 7] = rF * eF + GF * xF + kF * TF + QF * lF, IF[KF + 8] = YF * pF + zF * DF + BF * aF + JF * dF, IF[KF + 9] = YF * fF + zF * LF + BF * qF + JF * XF, IF[KF + 10] = YF * MF + zF * CF + BF * PF + JF * yF, IF[KF + 11] = YF * eF + zF * xF + BF * TF + JF * lF, IF[KF + 12] = SF * pF + VF * DF + tF * aF + RF * dF, IF[KF + 13] = SF * fF + VF * LF + tF * qF + RF * XF, IF[KF + 14] = SF * MF + VF * CF + tF * PF + RF * yF, IF[KF + 15] = SF * eF + VF * xF + tF * TF + RF * lF
+    function Ys(ss, Ms, qs) {
+      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const as = ss.mbs(),
+        Ys = Ms.mbs(),
+        bs = as[0],
+        gs = as[1],
+        vs = as[2],
+        Fs = as[3],
+        zs = as[4],
+        Xs = as[5],
+        ds = as[6],
+        os = as[7],
+        Bs = as[8],
+        Os = as[9],
+        is = as[10],
+        Ds = as[11],
+        ts = as[12],
+        Gs = as[13],
+        Zs = as[14],
+        Us = as[15],
+        Qs = Ys[0],
+        Ws = Ys[1],
+        Es = Ys[2],
+        cs = Ys[3],
+        Ss = Ys[4],
+        ps = Ys[5],
+        Hs = Ys[6],
+        Ks = Ys[7],
+        ns = Ys[8],
+        Is = Ys[9],
+        ks = Ys[10],
+        xs = Ys[11],
+        Ls = Ys[12],
+        Ts = Ys[13],
+        ls = Ys[14],
+        As = Ys[15];
+      qs[Ps] = bs * Qs + gs * Ss + vs * ns + Fs * Ls, qs[Ps + 1] = bs * Ws + gs * ps + vs * Is + Fs * Ts, qs[Ps + 2] = bs * Es + gs * Hs + vs * ks + Fs * ls, qs[Ps + 3] = bs * cs + gs * Ks + vs * xs + Fs * As, qs[Ps + 4] = zs * Qs + Xs * Ss + ds * ns + os * Ls, qs[Ps + 5] = zs * Ws + Xs * ps + ds * Is + os * Ts, qs[Ps + 6] = zs * Es + Xs * Hs + ds * ks + os * ls, qs[Ps + 7] = zs * cs + Xs * Ks + ds * xs + os * As, qs[Ps + 8] = Bs * Qs + Os * Ss + is * ns + Ds * Ls, qs[Ps + 9] = Bs * Ws + Os * ps + is * Is + Ds * Ts, qs[Ps + 10] = Bs * Es + Os * Hs + is * ks + Ds * ls, qs[Ps + 11] = Bs * cs + Os * Ks + is * xs + Ds * As, qs[Ps + 12] = ts * Qs + Gs * Ss + Zs * ns + Us * Ls, qs[Ps + 13] = ts * Ws + Gs * ps + Zs * Is + Us * Ts, qs[Ps + 14] = ts * Es + Gs * Hs + Zs * ks + Us * ls, qs[Ps + 15] = ts * cs + Gs * Ks + Zs * xs + Us * As
     }
 
-    function uF(FF, cF, IF) {
-      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      AF(FF, cF, IF.fuF(), KF), sF(IF)
+    function bs(ss, Ms, qs) {
+      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      Ys(ss, Ms, qs.mbs(), Ps), as(qs)
     }
 
-    function iF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const KF = FF.fuF();
-      cF[IF] = KF[0], cF[IF + 1] = KF[1], cF[IF + 2] = KF[2], cF[IF + 3] = KF[3], cF[IF + 4] = KF[4], cF[IF + 5] = KF[5], cF[IF + 6] = KF[6], cF[IF + 7] = KF[7], cF[IF + 8] = KF[8], cF[IF + 9] = KF[9], cF[IF + 10] = KF[10], cF[IF + 11] = KF[11], cF[IF + 12] = KF[12], cF[IF + 13] = KF[13], cF[IF + 14] = KF[14], cF[IF + 15] = KF[15]
+    function gs(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const Ps = ss.mbs();
+      Ms[qs] = Ps[0], Ms[qs + 1] = Ps[1], Ms[qs + 2] = Ps[2], Ms[qs + 3] = Ps[3], Ms[qs + 4] = Ps[4], Ms[qs + 5] = Ps[5], Ms[qs + 6] = Ps[6], Ms[qs + 7] = Ps[7], Ms[qs + 8] = Ps[8], Ms[qs + 9] = Ps[9], Ms[qs + 10] = Ps[10], Ms[qs + 11] = Ps[11], Ms[qs + 12] = Ps[12], Ms[qs + 13] = Ps[13], Ms[qs + 14] = Ps[14], Ms[qs + 15] = Ps[15]
     }
 
-    function bF(FF, cF) {
-      const IF = oF(FF, cF.fuF());
-      return IF && sF(cF), IF
+    function vs(ss, Ms) {
+      const qs = Fs(ss, Ms.mbs());
+      return qs && as(Ms), qs
     }
 
-    function oF(FF, cF) {
-      const IF = FF.fuF(),
-        KF = IF[0],
-        sF = IF[1],
-        AF = IF[2],
-        uF = IF[3],
-        iF = IF[4],
-        bF = IF[5],
-        oF = IF[6],
-        rF = IF[7],
-        GF = IF[8],
-        kF = IF[9],
-        QF = IF[10],
-        YF = IF[11],
-        zF = IF[12],
-        BF = IF[13],
-        JF = IF[14],
-        SF = IF[15],
-        VF = QF * SF - JF * YF,
-        tF = kF * SF - BF * YF,
-        RF = kF * JF - BF * QF,
-        pF = GF * SF - zF * YF,
-        fF = GF * JF - QF * zF,
-        MF = GF * BF - zF * kF,
-        eF = +(bF * VF - oF * tF + rF * RF),
-        DF = -(iF * VF - oF * pF + rF * fF),
-        LF = +(iF * tF - bF * pF + rF * MF),
-        CF = -(iF * RF - bF * fF + oF * MF),
-        xF = KF * eF + sF * DF + AF * LF + uF * CF;
-      if (0 === xF) return !1;
-      const aF = 1 / xF,
-        qF = oF * SF - JF * rF,
-        PF = bF * SF - BF * rF,
-        TF = bF * JF - BF * oF,
-        dF = iF * SF - zF * rF,
-        XF = iF * JF - zF * oF,
-        yF = iF * BF - zF * bF,
-        lF = oF * YF - QF * rF,
-        HF = bF * YF - kF * rF,
-        OF = bF * QF - kF * oF,
-        UF = iF * YF - GF * rF,
-        hF = iF * QF - GF * oF,
-        mF = iF * kF - GF * bF,
-        nF = -(sF * VF - AF * tF + uF * RF),
-        ZF = +(KF * VF - AF * pF + uF * fF),
-        jF = -(KF * tF - sF * pF + uF * MF),
-        NF = +(KF * RF - sF * fF + AF * MF),
-        wF = +(sF * qF - AF * PF + uF * TF),
-        EF = -(KF * qF - AF * dF + uF * XF),
-        gF = +(KF * PF - sF * dF + uF * yF),
-        WF = -(KF * TF - sF * XF + AF * yF),
-        vF = -(sF * lF - AF * HF + uF * OF),
-        Fc = +(KF * lF - AF * UF + uF * hF),
-        cc = -(KF * HF - sF * UF + uF * mF),
-        Ic = +(KF * OF - sF * hF + AF * mF);
-      return cF[0] = eF * aF, cF[1] = nF * aF, cF[2] = wF * aF, cF[3] = vF * aF, cF[4] = DF * aF, cF[5] = ZF * aF, cF[6] = EF * aF, cF[7] = Fc * aF, cF[8] = LF * aF, cF[9] = jF * aF, cF[10] = gF * aF, cF[11] = cc * aF, cF[12] = CF * aF, cF[13] = NF * aF, cF[14] = WF * aF, cF[15] = Ic * aF, !0
+    function Fs(ss, Ms) {
+      const qs = ss.mbs(),
+        Ps = qs[0],
+        as = qs[1],
+        Ys = qs[2],
+        bs = qs[3],
+        gs = qs[4],
+        vs = qs[5],
+        Fs = qs[6],
+        zs = qs[7],
+        Xs = qs[8],
+        ds = qs[9],
+        os = qs[10],
+        Bs = qs[11],
+        Os = qs[12],
+        is = qs[13],
+        Ds = qs[14],
+        ts = qs[15],
+        Gs = os * ts - Ds * Bs,
+        Zs = ds * ts - is * Bs,
+        Us = ds * Ds - is * os,
+        Qs = Xs * ts - Os * Bs,
+        Ws = Xs * Ds - os * Os,
+        Es = Xs * is - Os * ds,
+        cs = +(vs * Gs - Fs * Zs + zs * Us),
+        Ss = -(gs * Gs - Fs * Qs + zs * Ws),
+        ps = +(gs * Zs - vs * Qs + zs * Es),
+        Hs = -(gs * Us - vs * Ws + Fs * Es),
+        Ks = Ps * cs + as * Ss + Ys * ps + bs * Hs;
+      if (0 === Ks) return !1;
+      const ns = 1 / Ks,
+        Is = Fs * ts - Ds * zs,
+        ks = vs * ts - is * zs,
+        xs = vs * Ds - is * Fs,
+        Ls = gs * ts - Os * zs,
+        Ts = gs * Ds - Os * Fs,
+        ls = gs * is - Os * vs,
+        As = Fs * Bs - os * zs,
+        fs = vs * Bs - ds * zs,
+        Rs = vs * os - ds * Fs,
+        ys = gs * Bs - Xs * zs,
+        Cs = gs * os - Xs * Fs,
+        es = gs * ds - Xs * vs,
+        hs = -(as * Gs - Ys * Zs + bs * Us),
+        Ns = +(Ps * Gs - Ys * Qs + bs * Ws),
+        us = -(Ps * Zs - as * Qs + bs * Es),
+        Vs = +(Ps * Us - as * Ws + Ys * Es),
+        ws = +(as * Is - Ys * ks + bs * xs),
+        rs = -(Ps * Is - Ys * Ls + bs * Ts),
+        ms = +(Ps * ks - as * Ls + bs * ls),
+        sM = -(Ps * xs - as * Ts + Ys * ls),
+        MM = -(as * As - Ys * fs + bs * Rs),
+        qM = +(Ps * As - Ys * ys + bs * Cs),
+        PM = -(Ps * fs - as * ys + bs * es),
+        aM = +(Ps * Rs - as * Cs + Ys * es);
+      return Ms[0] = cs * ns, Ms[1] = hs * ns, Ms[2] = ws * ns, Ms[3] = MM * ns, Ms[4] = Ss * ns, Ms[5] = Ns * ns, Ms[6] = rs * ns, Ms[7] = qM * ns, Ms[8] = ps * ns, Ms[9] = us * ns, Ms[10] = ms * ns, Ms[11] = PM * ns, Ms[12] = Hs * ns, Ms[13] = Vs * ns, Ms[14] = sM * ns, Ms[15] = aM * ns, !0
     }
-    KF._UpdateFlagSeed = 0
+    Ps._UpdateFlagSeed = 0
   },
-  40071: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => zF,
-      h: () => YF,
-      i: () => tF,
-      l: () => JF,
-      n: () => GF,
-      o: () => kF,
-      r: () => QF
+  40067: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => Os,
+      f: () => Bs,
+      g: () => Zs,
+      i: () => Ds,
+      k: () => Xs,
+      l: () => ds,
+      o: () => os
     });
-    var KF = IF(40076),
-      sF = IF(40083),
-      AF = IF(40085),
-      uF = IF(40093),
-      iF = IF(40104),
-      bF = IF(40106),
-      oF = IF(40111);
-    const rF = FF => parseInt(FF.toString().replace(/\W/g, ""));
-    class GF {
+    var Ps = qs(40076),
+      as = qs(40078),
+      Ys = qs(40086),
+      bs = qs(40091),
+      gs = qs(40101),
+      vs = qs(40110),
+      Fs = qs(40115);
+    const zs = ss => parseInt(ss.toString().replace(/\W/g, ""));
+    class Xs {
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.x = FF, this.y = cF
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.x = ss, this.y = Ms
       }
       toString() {
         return `{X: ${this.x} Y: ${this.y}}`
@@ -194,145 +194,145 @@ export const modules = {
         return "Vector2"
       }
       getHashCode() {
-        let FF = rF(this.x);
-        return FF = 397 * FF ^ rF(this.y), FF
+        let ss = zs(this.x);
+        return ss = 397 * ss ^ zs(this.y), ss
       }
-      toArray(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return FF[cF] = this.x, FF[cF + 1] = this.y, this
+      toArray(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ss[Ms] = this.x, ss[Ms + 1] = this.y, this
       }
-      JG(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return GF.FromArrayToRef(FF, cF, this), this
+      Nz(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Xs.FromArrayToRef(ss, Ms, this), this
       }
-      fuF() {
+      mbs() {
         return [this.x, this.y]
       }
-      vy(FF) {
-        return this.x = FF.x, this.y = FF.y, this
+      uL(ss) {
+        return this.x = ss.x, this.y = ss.y, this
       }
-      gIF(FF, cF) {
-        return this.x = FF, this.y = cF, this
+      BPs(ss, Ms) {
+        return this.x = ss, this.y = Ms, this
       }
-      set(FF, cF) {
-        return this.gIF(FF, cF)
+      set(ss, Ms) {
+        return this.BPs(ss, Ms)
       }
-      RIF(FF) {
-        return this.gIF(FF, FF)
+      lqs(ss) {
+        return this.BPs(ss, ss)
       }
-      add(FF) {
-        return new GF(this.x + FF.x, this.y + FF.y)
+      add(ss) {
+        return new Xs(this.x + ss.x, this.y + ss.y)
       }
-      addToRef(FF, cF) {
-        return cF.x = this.x + FF.x, cF.y = this.y + FF.y, cF
+      addToRef(ss, Ms) {
+        return Ms.x = this.x + ss.x, Ms.y = this.y + ss.y, Ms
       }
-      addInPlace(FF) {
-        return this.x += FF.x, this.y += FF.y, this
+      addInPlace(ss) {
+        return this.x += ss.x, this.y += ss.y, this
       }
-      addInPlaceFromFloats(FF, cF) {
-        return this.x += FF, this.y += cF, this
+      addInPlaceFromFloats(ss, Ms) {
+        return this.x += ss, this.y += Ms, this
       }
-      addVector3(FF) {
-        return new GF(this.x + FF.x, this.y + FF.y)
+      addVector3(ss) {
+        return new Xs(this.x + ss.x, this.y + ss.y)
       }
-      subtract(FF) {
-        return new GF(this.x - FF.x, this.y - FF.y)
+      subtract(ss) {
+        return new Xs(this.x - ss.x, this.y - ss.y)
       }
-      subtractToRef(FF, cF) {
-        return cF.x = this.x - FF.x, cF.y = this.y - FF.y, cF
+      subtractToRef(ss, Ms) {
+        return Ms.x = this.x - ss.x, Ms.y = this.y - ss.y, Ms
       }
-      VoF(FF) {
-        return this.x -= FF.x, this.y -= FF.y, this
+      Mzs(ss) {
+        return this.x -= ss.x, this.y -= ss.y, this
       }
-      multiplyInPlace(FF) {
-        return this.x *= FF.x, this.y *= FF.y, this
+      multiplyInPlace(ss) {
+        return this.x *= ss.x, this.y *= ss.y, this
       }
-      multiply(FF) {
-        return new GF(this.x * FF.x, this.y * FF.y)
+      multiply(ss) {
+        return new Xs(this.x * ss.x, this.y * ss.y)
       }
-      multiplyToRef(FF, cF) {
-        return cF.x = this.x * FF.x, cF.y = this.y * FF.y, cF
+      multiplyToRef(ss, Ms) {
+        return Ms.x = this.x * ss.x, Ms.y = this.y * ss.y, Ms
       }
-      multiplyByFloats(FF, cF) {
-        return new GF(this.x * FF, this.y * cF)
+      multiplyByFloats(ss, Ms) {
+        return new Xs(this.x * ss, this.y * Ms)
       }
-      divide(FF) {
-        return new GF(this.x / FF.x, this.y / FF.y)
+      divide(ss) {
+        return new Xs(this.x / ss.x, this.y / ss.y)
       }
-      divideToRef(FF, cF) {
-        return cF.x = this.x / FF.x, cF.y = this.y / FF.y, cF
+      divideToRef(ss, Ms) {
+        return Ms.x = this.x / ss.x, Ms.y = this.y / ss.y, Ms
       }
-      divideInPlace(FF) {
-        return this.x = this.x / FF.x, this.y = this.y / FF.y, this
+      divideInPlace(ss) {
+        return this.x = this.x / ss.x, this.y = this.y / ss.y, this
       }
-      minimizeInPlace(FF) {
-        return this.minimizeInPlaceFromFloats(FF.x, FF.y)
+      minimizeInPlace(ss) {
+        return this.minimizeInPlaceFromFloats(ss.x, ss.y)
       }
-      maximizeInPlace(FF) {
-        return this.maximizeInPlaceFromFloats(FF.x, FF.y)
+      maximizeInPlace(ss) {
+        return this.maximizeInPlaceFromFloats(ss.x, ss.y)
       }
-      minimizeInPlaceFromFloats(FF, cF) {
-        return this.x = Math.min(FF, this.x), this.y = Math.min(cF, this.y), this
+      minimizeInPlaceFromFloats(ss, Ms) {
+        return this.x = Math.min(ss, this.x), this.y = Math.min(Ms, this.y), this
       }
-      maximizeInPlaceFromFloats(FF, cF) {
-        return this.x = Math.max(FF, this.x), this.y = Math.max(cF, this.y), this
+      maximizeInPlaceFromFloats(ss, Ms) {
+        return this.x = Math.max(ss, this.x), this.y = Math.max(Ms, this.y), this
       }
-      subtractFromFloats(FF, cF) {
-        return new GF(this.x - FF, this.y - cF)
+      subtractFromFloats(ss, Ms) {
+        return new Xs(this.x - ss, this.y - Ms)
       }
-      subtractFromFloatsToRef(FF, cF, IF) {
-        return IF.x = this.x - FF, IF.y = this.y - cF, IF
+      subtractFromFloatsToRef(ss, Ms, qs) {
+        return qs.x = this.x - ss, qs.y = this.y - Ms, qs
       }
-      nY() {
-        return new GF(-this.x, -this.y)
+      zJ() {
+        return new Xs(-this.x, -this.y)
       }
       negateInPlace() {
         return this.x *= -1, this.y *= -1, this
       }
-      negateToRef(FF) {
-        return FF.x = -this.x, FF.y = -this.y, FF
+      negateToRef(ss) {
+        return ss.x = -this.x, ss.y = -this.y, ss
       }
-      scaleInPlace(FF) {
-        return this.x *= FF, this.y *= FF, this
+      scaleInPlace(ss) {
+        return this.x *= ss, this.y *= ss, this
       }
-      scale(FF) {
-        return new GF(this.x * FF, this.y * FF)
+      scale(ss) {
+        return new Xs(this.x * ss, this.y * ss)
       }
-      scaleToRef(FF, cF) {
-        return cF.x = this.x * FF, cF.y = this.y * FF, cF
+      scaleToRef(ss, Ms) {
+        return Ms.x = this.x * ss, Ms.y = this.y * ss, Ms
       }
-      scaleAndAddToRef(FF, cF) {
-        return cF.x += this.x * FF, cF.y += this.y * FF, cF
+      scaleAndAddToRef(ss, Ms) {
+        return Ms.x += this.x * ss, Ms.y += this.y * ss, Ms
       }
-      equals(FF) {
-        return FF && this.x === FF.x && this.y === FF.y
+      equals(ss) {
+        return ss && this.x === ss.x && this.y === ss.y
       }
-      equalsWithEpsilon(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KF.b;
-        return FF && (0, iF.WithinEpsilon)(this.x, FF.x, cF) && (0, iF.WithinEpsilon)(this.y, FF.y, cF)
+      equalsWithEpsilon(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ps.c;
+        return ss && (0, gs.WithinEpsilon)(this.x, ss.x, Ms) && (0, gs.WithinEpsilon)(this.y, ss.y, Ms)
       }
-      goF(FF, cF) {
-        return this.x === FF && this.y === cF
+      Izs(ss, Ms) {
+        return this.x === ss && this.y === Ms
       }
       floor() {
-        return new GF(Math.floor(this.x), Math.floor(this.y))
+        return new Xs(Math.floor(this.x), Math.floor(this.y))
       }
-      floorToRef(FF) {
-        return FF.x = Math.floor(this.x), FF.y = Math.floor(this.y), FF
+      floorToRef(ss) {
+        return ss.x = Math.floor(this.x), ss.y = Math.floor(this.y), ss
       }
       fract() {
-        return new GF(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
+        return new Xs(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
       }
-      fractToRef(FF) {
-        return FF.x = this.x - Math.floor(this.x), FF.y = this.y - Math.floor(this.y), FF
+      fractToRef(ss) {
+        return ss.x = this.x - Math.floor(this.x), ss.y = this.y - Math.floor(this.y), ss
       }
-      rotate(FF) {
-        return this.rotateToRef(FF, new GF)
+      rotate(ss) {
+        return this.rotateToRef(ss, new Xs)
       }
-      rotateToRef(FF, cF) {
-        const IF = Math.cos(FF),
-          KF = Math.sin(FF);
-        return cF.x = IF * this.x - KF * this.y, cF.y = KF * this.x + IF * this.y, cF
+      rotateToRef(ss, Ms) {
+        const qs = Math.cos(ss),
+          Ps = Math.sin(ss);
+        return Ms.x = qs * this.x - Ps * this.y, Ms.y = Ps * this.x + qs * this.y, Ms
       }
       length() {
         return Math.sqrt(this.x * this.x + this.y * this.y)
@@ -343,359 +343,359 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(FF) {
-        return 0 === FF || 1 === FF ? this : this.scaleInPlace(1 / FF)
+      normalizeFromLength(ss) {
+        return 0 === ss || 1 === ss ? this : this.scaleInPlace(1 / ss)
       }
       normalizeToNew() {
-        const FF = new GF;
-        return this.normalizeToRef(FF), FF
+        const ss = new Xs;
+        return this.normalizeToRef(ss), ss
       }
-      normalizeToRef(FF) {
-        const cF = this.length();
-        return 0 === cF || 1 === cF ? (FF.x = this.x, FF.y = this.y, FF) : this.scaleToRef(1 / cF, FF)
+      normalizeToRef(ss) {
+        const Ms = this.length();
+        return 0 === Ms || 1 === Ms ? (ss.x = this.x, ss.y = this.y, ss) : this.scaleToRef(1 / Ms, ss)
       }
       clone() {
-        return new GF(this.x, this.y)
+        return new Xs(this.x, this.y)
       }
-      dot(FF) {
-        return this.x * FF.x + this.y * FF.y
+      dot(ss) {
+        return this.x * ss.x + this.y * ss.y
       }
       static Zero() {
-        return new GF(0, 0)
+        return new Xs(0, 0)
       }
       static One() {
-        return new GF(1, 1)
+        return new Xs(1, 1)
       }
       static Random() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new GF((0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Xs((0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms))
       }
       static RandomToRef() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).gIF((0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).BPs((0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms))
       }
       static get ZeroReadOnly() {
-        return GF._ZeroReadOnly
+        return Xs._ZeroReadOnly
       }
-      static FromArray(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new GF(FF[cF], FF[cF + 1])
+      static FromArray(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Xs(ss[Ms], ss[Ms + 1])
       }
-      static FromArrayToRef(FF, cF, IF) {
-        return IF.x = FF[cF], IF.y = FF[cF + 1], IF
+      static FromArrayToRef(ss, Ms, qs) {
+        return qs.x = ss[Ms], qs.y = ss[Ms + 1], qs
       }
-      static FromFloatsToRef(FF, cF, IF) {
-        return IF.gIF(FF, cF), IF
+      static FromFloatsToRef(ss, Ms, qs) {
+        return qs.BPs(ss, Ms), qs
       }
-      static CatmullRom(FF, cF, IF, KF, sF) {
-        const AF = sF * sF,
-          uF = sF * AF,
-          iF = .5 * (2 * cF.x + (-FF.x + IF.x) * sF + (2 * FF.x - 5 * cF.x + 4 * IF.x - KF.x) * AF + (-FF.x + 3 * cF.x - 3 * IF.x + KF.x) * uF),
-          bF = .5 * (2 * cF.y + (-FF.y + IF.y) * sF + (2 * FF.y - 5 * cF.y + 4 * IF.y - KF.y) * AF + (-FF.y + 3 * cF.y - 3 * IF.y + KF.y) * uF);
-        return new GF(iF, bF)
+      static CatmullRom(ss, Ms, qs, Ps, as) {
+        const Ys = as * as,
+          bs = as * Ys,
+          gs = .5 * (2 * Ms.x + (-ss.x + qs.x) * as + (2 * ss.x - 5 * Ms.x + 4 * qs.x - Ps.x) * Ys + (-ss.x + 3 * Ms.x - 3 * qs.x + Ps.x) * bs),
+          vs = .5 * (2 * Ms.y + (-ss.y + qs.y) * as + (2 * ss.y - 5 * Ms.y + 4 * qs.y - Ps.y) * Ys + (-ss.y + 3 * Ms.y - 3 * qs.y + Ps.y) * bs);
+        return new Xs(gs, vs)
       }
-      static ClampToRef(FF, cF, IF, KF) {
-        return KF.x = (0, iF.Clamp)(FF.x, cF.x, IF.x), KF.y = (0, iF.Clamp)(FF.y, cF.y, IF.y), KF
+      static ClampToRef(ss, Ms, qs, Ps) {
+        return Ps.x = (0, gs.Clamp)(ss.x, Ms.x, qs.x), Ps.y = (0, gs.Clamp)(ss.y, Ms.y, qs.y), Ps
       }
-      static Clamp(FF, cF, IF) {
-        const KF = (0, iF.Clamp)(FF.x, cF.x, IF.x),
-          sF = (0, iF.Clamp)(FF.y, cF.y, IF.y);
-        return new GF(KF, sF)
+      static Clamp(ss, Ms, qs) {
+        const Ps = (0, gs.Clamp)(ss.x, Ms.x, qs.x),
+          as = (0, gs.Clamp)(ss.y, Ms.y, qs.y);
+        return new Xs(Ps, as)
       }
-      static Hermite(FF, cF, IF, KF, sF) {
-        const AF = sF * sF,
-          uF = sF * AF,
-          iF = 2 * uF - 3 * AF + 1,
-          bF = -2 * uF + 3 * AF,
-          oF = uF - 2 * AF + sF,
-          rF = uF - AF,
-          kF = FF.x * iF + IF.x * bF + cF.x * oF + KF.x * rF,
-          QF = FF.y * iF + IF.y * bF + cF.y * oF + KF.y * rF;
-        return new GF(kF, QF)
+      static Hermite(ss, Ms, qs, Ps, as) {
+        const Ys = as * as,
+          bs = as * Ys,
+          gs = 2 * bs - 3 * Ys + 1,
+          vs = -2 * bs + 3 * Ys,
+          Fs = bs - 2 * Ys + as,
+          zs = bs - Ys,
+          ds = ss.x * gs + qs.x * vs + Ms.x * Fs + Ps.x * zs,
+          os = ss.y * gs + qs.y * vs + Ms.y * Fs + Ps.y * zs;
+        return new Xs(ds, os)
       }
-      static Hermite1stDerivative(FF, cF, IF, KF, sF) {
-        return this.Hermite1stDerivativeToRef(FF, cF, IF, KF, sF, new GF)
+      static Hermite1stDerivative(ss, Ms, qs, Ps, as) {
+        return this.Hermite1stDerivativeToRef(ss, Ms, qs, Ps, as, new Xs)
       }
-      static Hermite1stDerivativeToRef(FF, cF, IF, KF, sF, AF) {
-        const uF = sF * sF;
-        return AF.x = 6 * (uF - sF) * FF.x + (3 * uF - 4 * sF + 1) * cF.x + 6 * (-uF + sF) * IF.x + (3 * uF - 2 * sF) * KF.x, AF.y = 6 * (uF - sF) * FF.y + (3 * uF - 4 * sF + 1) * cF.y + 6 * (-uF + sF) * IF.y + (3 * uF - 2 * sF) * KF.y, AF
+      static Hermite1stDerivativeToRef(ss, Ms, qs, Ps, as, Ys) {
+        const bs = as * as;
+        return Ys.x = 6 * (bs - as) * ss.x + (3 * bs - 4 * as + 1) * Ms.x + 6 * (-bs + as) * qs.x + (3 * bs - 2 * as) * Ps.x, Ys.y = 6 * (bs - as) * ss.y + (3 * bs - 4 * as + 1) * Ms.y + 6 * (-bs + as) * qs.y + (3 * bs - 2 * as) * Ps.y, Ys
       }
-      static Lerp(FF, cF, IF) {
-        return GF.LerpToRef(FF, cF, IF, new GF)
+      static Lerp(ss, Ms, qs) {
+        return Xs.LerpToRef(ss, Ms, qs, new Xs)
       }
-      static LerpToRef(FF, cF, IF, KF) {
-        return KF.x = FF.x + (cF.x - FF.x) * IF, KF.y = FF.y + (cF.y - FF.y) * IF, KF
+      static LerpToRef(ss, Ms, qs, Ps) {
+        return Ps.x = ss.x + (Ms.x - ss.x) * qs, Ps.y = ss.y + (Ms.y - ss.y) * qs, Ps
       }
-      static Dot(FF, cF) {
-        return FF.x * cF.x + FF.y * cF.y
+      static Dot(ss, Ms) {
+        return ss.x * Ms.x + ss.y * Ms.y
       }
-      static Normalize(FF) {
-        return GF.NormalizeToRef(FF, new GF)
+      static Normalize(ss) {
+        return Xs.NormalizeToRef(ss, new Xs)
       }
-      static NormalizeToRef(FF, cF) {
-        return FF.normalizeToRef(cF), cF
+      static NormalizeToRef(ss, Ms) {
+        return ss.normalizeToRef(Ms), Ms
       }
-      static Minimize(FF, cF) {
-        const IF = FF.x < cF.x ? FF.x : cF.x,
-          KF = FF.y < cF.y ? FF.y : cF.y;
-        return new GF(IF, KF)
+      static Minimize(ss, Ms) {
+        const qs = ss.x < Ms.x ? ss.x : Ms.x,
+          Ps = ss.y < Ms.y ? ss.y : Ms.y;
+        return new Xs(qs, Ps)
       }
-      static Maximize(FF, cF) {
-        const IF = FF.x > cF.x ? FF.x : cF.x,
-          KF = FF.y > cF.y ? FF.y : cF.y;
-        return new GF(IF, KF)
+      static Maximize(ss, Ms) {
+        const qs = ss.x > Ms.x ? ss.x : Ms.x,
+          Ps = ss.y > Ms.y ? ss.y : Ms.y;
+        return new Xs(qs, Ps)
       }
-      static Transform(FF, cF) {
-        return GF.TransformToRef(FF, cF, new GF)
+      static Transform(ss, Ms) {
+        return Xs.TransformToRef(ss, Ms, new Xs)
       }
-      static TransformToRef(FF, cF, IF) {
-        const KF = cF.m,
-          sF = FF.x * KF[0] + FF.y * KF[4] + KF[12],
-          AF = FF.x * KF[1] + FF.y * KF[5] + KF[13];
-        return IF.x = sF, IF.y = AF, IF
+      static TransformToRef(ss, Ms, qs) {
+        const Ps = Ms.m,
+          as = ss.x * Ps[0] + ss.y * Ps[4] + Ps[12],
+          Ys = ss.x * Ps[1] + ss.y * Ps[5] + Ps[13];
+        return qs.x = as, qs.y = Ys, qs
       }
-      static PointInTriangle(FF, cF, IF, KF) {
-        const sF = .5 * (-IF.y * KF.x + cF.y * (-IF.x + KF.x) + cF.x * (IF.y - KF.y) + IF.x * KF.y),
-          AF = sF < 0 ? -1 : 1,
-          uF = (cF.y * KF.x - cF.x * KF.y + (KF.y - cF.y) * FF.x + (cF.x - KF.x) * FF.y) * AF,
-          iF = (cF.x * IF.y - cF.y * IF.x + (cF.y - IF.y) * FF.x + (IF.x - cF.x) * FF.y) * AF;
-        return uF > 0 && iF > 0 && uF + iF < 2 * sF * AF
+      static PointInTriangle(ss, Ms, qs, Ps) {
+        const as = .5 * (-qs.y * Ps.x + Ms.y * (-qs.x + Ps.x) + Ms.x * (qs.y - Ps.y) + qs.x * Ps.y),
+          Ys = as < 0 ? -1 : 1,
+          bs = (Ms.y * Ps.x - Ms.x * Ps.y + (Ps.y - Ms.y) * ss.x + (Ms.x - Ps.x) * ss.y) * Ys,
+          gs = (Ms.x * qs.y - Ms.y * qs.x + (Ms.y - qs.y) * ss.x + (qs.x - Ms.x) * ss.y) * Ys;
+        return bs > 0 && gs > 0 && bs + gs < 2 * as * Ys
       }
-      static Distance(FF, cF) {
-        return Math.sqrt(GF.DistanceSquared(FF, cF))
+      static Distance(ss, Ms) {
+        return Math.sqrt(Xs.DistanceSquared(ss, Ms))
       }
-      static DistanceSquared(FF, cF) {
-        const IF = FF.x - cF.x,
-          KF = FF.y - cF.y;
-        return IF * IF + KF * KF
+      static DistanceSquared(ss, Ms) {
+        const qs = ss.x - Ms.x,
+          Ps = ss.y - Ms.y;
+        return qs * qs + Ps * Ps
       }
-      static Center(FF, cF) {
-        return GF.CenterToRef(FF, cF, new GF)
+      static Center(ss, Ms) {
+        return Xs.CenterToRef(ss, Ms, new Xs)
       }
-      static CenterToRef(FF, cF, IF) {
-        return IF.gIF((FF.x + cF.x) / 2, (FF.y + cF.y) / 2)
+      static CenterToRef(ss, Ms, qs) {
+        return qs.BPs((ss.x + Ms.x) / 2, (ss.y + Ms.y) / 2)
       }
-      static DistanceOfPointFromSegment(FF, cF, IF) {
-        const KF = GF.DistanceSquared(cF, IF);
-        if (0 === KF) return GF.Distance(FF, cF);
-        const sF = IF.subtract(cF),
-          AF = Math.max(0, Math.min(1, GF.Dot(FF.subtract(cF), sF) / KF)),
-          uF = cF.add(sF.multiplyByFloats(AF, AF));
-        return GF.Distance(FF, uF)
+      static DistanceOfPointFromSegment(ss, Ms, qs) {
+        const Ps = Xs.DistanceSquared(Ms, qs);
+        if (0 === Ps) return Xs.Distance(ss, Ms);
+        const as = qs.subtract(Ms),
+          Ys = Math.max(0, Math.min(1, Xs.Dot(ss.subtract(Ms), as) / Ps)),
+          bs = Ms.add(as.multiplyByFloats(Ys, Ys));
+        return Xs.Distance(ss, bs)
       }
     }
-    GF._V8PerformanceHack = new GF(.5, .5), GF._ZeroReadOnly = GF.Zero();
-    class kF {
+    Xs._V8PerformanceHack = new Xs(.5, .5), Xs._ZeroReadOnly = Xs.Zero();
+    class ds {
       get x() {
         return this._x
       }
-      set x(FF) {
-        this._x = FF, this._isDirty = !0
+      set x(ss) {
+        this._x = ss, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(FF) {
-        this._y = FF, this._isDirty = !0
+      set y(ss) {
+        this._y = ss, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(FF) {
-        this._z = FF, this._isDirty = !0
+      set z(ss) {
+        this._z = ss, this._isDirty = !0
       }
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this._isDirty = !0, this._x = FF, this._y = cF, this._z = IF
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this._isDirty = !0, this._x = ss, this._y = Ms, this._z = qs
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z}}`
       }
       getClassName() {
-        return "vY"
+        return "uB"
       }
       getHashCode() {
-        let FF = rF(this._x);
-        return FF = 397 * FF ^ rF(this._y), FF = 397 * FF ^ rF(this._z), FF
+        let ss = zs(this._x);
+        return ss = 397 * ss ^ zs(this._y), ss = 397 * ss ^ zs(this._z), ss
       }
-      fuF() {
+      mbs() {
         return [this._x, this._y, this._z]
       }
-      toArray(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return FF[cF] = this._x, FF[cF + 1] = this._y, FF[cF + 2] = this._z, this
+      toArray(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ss[Ms] = this._x, ss[Ms + 1] = this._y, ss[Ms + 2] = this._z, this
       }
-      JG(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return kF.FromArrayToRef(FF, cF, this), this
+      Nz(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ds.FromArrayToRef(ss, Ms, this), this
       }
       toQuaternion() {
-        return YF.RotationYawPitchRoll(this._y, this._x, this._z)
+        return Bs.RotationYawPitchRoll(this._y, this._x, this._z)
       }
-      addInPlace(FF) {
-        return this._x += FF._x, this._y += FF._y, this._z += FF._z, this._isDirty = !0, this
+      addInPlace(ss) {
+        return this._x += ss._x, this._y += ss._y, this._z += ss._z, this._isDirty = !0, this
       }
-      addInPlaceFromFloats(FF, cF, IF) {
-        return this._x += FF, this._y += cF, this._z += IF, this._isDirty = !0, this
+      addInPlaceFromFloats(ss, Ms, qs) {
+        return this._x += ss, this._y += Ms, this._z += qs, this._isDirty = !0, this
       }
-      add(FF) {
-        return new kF(this._x + FF._x, this._y + FF._y, this._z + FF._z)
+      add(ss) {
+        return new ds(this._x + ss._x, this._y + ss._y, this._z + ss._z)
       }
-      addToRef(FF, cF) {
-        return cF._x = this._x + FF._x, cF._y = this._y + FF._y, cF._z = this._z + FF._z, cF._isDirty = !0, cF
+      addToRef(ss, Ms) {
+        return Ms._x = this._x + ss._x, Ms._y = this._y + ss._y, Ms._z = this._z + ss._z, Ms._isDirty = !0, Ms
       }
-      VoF(FF) {
-        return this._x -= FF._x, this._y -= FF._y, this._z -= FF._z, this._isDirty = !0, this
+      Mzs(ss) {
+        return this._x -= ss._x, this._y -= ss._y, this._z -= ss._z, this._isDirty = !0, this
       }
-      subtract(FF) {
-        return new kF(this._x - FF._x, this._y - FF._y, this._z - FF._z)
+      subtract(ss) {
+        return new ds(this._x - ss._x, this._y - ss._y, this._z - ss._z)
       }
-      subtractToRef(FF, cF) {
-        return this.subtractFromFloatsToRef(FF._x, FF._y, FF._z, cF)
+      subtractToRef(ss, Ms) {
+        return this.subtractFromFloatsToRef(ss._x, ss._y, ss._z, Ms)
       }
-      subtractFromFloats(FF, cF, IF) {
-        return new kF(this._x - FF, this._y - cF, this._z - IF)
+      subtractFromFloats(ss, Ms, qs) {
+        return new ds(this._x - ss, this._y - Ms, this._z - qs)
       }
-      subtractFromFloatsToRef(FF, cF, IF, KF) {
-        return KF._x = this._x - FF, KF._y = this._y - cF, KF._z = this._z - IF, KF._isDirty = !0, KF
+      subtractFromFloatsToRef(ss, Ms, qs, Ps) {
+        return Ps._x = this._x - ss, Ps._y = this._y - Ms, Ps._z = this._z - qs, Ps._isDirty = !0, Ps
       }
-      nY() {
-        return new kF(-this._x, -this._y, -this._z)
+      zJ() {
+        return new ds(-this._x, -this._y, -this._z)
       }
       negateInPlace() {
         return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
       }
-      negateToRef(FF) {
-        return FF._x = -1 * this._x, FF._y = -1 * this._y, FF._z = -1 * this._z, FF._isDirty = !0, FF
+      negateToRef(ss) {
+        return ss._x = -1 * this._x, ss._y = -1 * this._y, ss._z = -1 * this._z, ss._isDirty = !0, ss
       }
-      scaleInPlace(FF) {
-        return this._x *= FF, this._y *= FF, this._z *= FF, this._isDirty = !0, this
+      scaleInPlace(ss) {
+        return this._x *= ss, this._y *= ss, this._z *= ss, this._isDirty = !0, this
       }
-      scale(FF) {
-        return new kF(this._x * FF, this._y * FF, this._z * FF)
+      scale(ss) {
+        return new ds(this._x * ss, this._y * ss, this._z * ss)
       }
-      scaleToRef(FF, cF) {
-        return cF._x = this._x * FF, cF._y = this._y * FF, cF._z = this._z * FF, cF._isDirty = !0, cF
+      scaleToRef(ss, Ms) {
+        return Ms._x = this._x * ss, Ms._y = this._y * ss, Ms._z = this._z * ss, Ms._isDirty = !0, Ms
       }
-      getNormalToRef(FF) {
-        const cF = this.length();
-        let IF = Math.acos(this._y / cF);
-        const KF = Math.atan2(this._z, this._x);
-        IF > Math.PI / 2 ? IF -= Math.PI / 2 : IF += Math.PI / 2;
-        const sF = cF * Math.sin(IF) * Math.cos(KF),
-          AF = cF * Math.cos(IF),
-          uF = cF * Math.sin(IF) * Math.sin(KF);
-        return FF.set(sF, AF, uF), FF
+      getNormalToRef(ss) {
+        const Ms = this.length();
+        let qs = Math.acos(this._y / Ms);
+        const Ps = Math.atan2(this._z, this._x);
+        qs > Math.PI / 2 ? qs -= Math.PI / 2 : qs += Math.PI / 2;
+        const as = Ms * Math.sin(qs) * Math.cos(Ps),
+          Ys = Ms * Math.cos(qs),
+          bs = Ms * Math.sin(qs) * Math.sin(Ps);
+        return ss.set(as, Ys, bs), ss
       }
-      applyRotationQuaternionToRef(FF, cF) {
-        const IF = this._x,
-          KF = this._y,
-          sF = this._z,
-          AF = FF._x,
-          uF = FF._y,
-          iF = FF._z,
-          bF = FF._w,
-          oF = 2 * (uF * sF - iF * KF),
-          rF = 2 * (iF * IF - AF * sF),
-          GF = 2 * (AF * KF - uF * IF);
-        return cF._x = IF + bF * oF + uF * GF - iF * rF, cF._y = KF + bF * rF + iF * oF - AF * GF, cF._z = sF + bF * GF + AF * rF - uF * oF, cF._isDirty = !0, cF
+      applyRotationQuaternionToRef(ss, Ms) {
+        const qs = this._x,
+          Ps = this._y,
+          as = this._z,
+          Ys = ss._x,
+          bs = ss._y,
+          gs = ss._z,
+          vs = ss._w,
+          Fs = 2 * (bs * as - gs * Ps),
+          zs = 2 * (gs * qs - Ys * as),
+          Xs = 2 * (Ys * Ps - bs * qs);
+        return Ms._x = qs + vs * Fs + bs * Xs - gs * zs, Ms._y = Ps + vs * zs + gs * Fs - Ys * Xs, Ms._z = as + vs * Xs + Ys * zs - bs * Fs, Ms._isDirty = !0, Ms
       }
-      applyRotationQuaternionInPlace(FF) {
-        return this.applyRotationQuaternionToRef(FF, this)
+      applyRotationQuaternionInPlace(ss) {
+        return this.applyRotationQuaternionToRef(ss, this)
       }
-      applyRotationQuaternion(FF) {
-        return this.applyRotationQuaternionToRef(FF, new kF)
+      applyRotationQuaternion(ss) {
+        return this.applyRotationQuaternionToRef(ss, new ds)
       }
-      scaleAndAddToRef(FF, cF) {
-        return cF._x += this._x * FF, cF._y += this._y * FF, cF._z += this._z * FF, cF._isDirty = !0, cF
+      scaleAndAddToRef(ss, Ms) {
+        return Ms._x += this._x * ss, Ms._y += this._y * ss, Ms._z += this._z * ss, Ms._isDirty = !0, Ms
       }
-      projectOnPlane(FF, cF) {
-        return this.projectOnPlaneToRef(FF, cF, new kF)
+      projectOnPlane(ss, Ms) {
+        return this.projectOnPlaneToRef(ss, Ms, new ds)
       }
-      projectOnPlaneToRef(FF, cF, IF) {
-        const KF = FF.normal,
-          sF = FF.d,
-          AF = BF.vY[0];
-        this.subtractToRef(cF, AF), AF.normalize();
-        const uF = kF.Dot(AF, KF);
-        if (Math.abs(uF) < 1e-10) IF.RIF(1 / 0);
+      projectOnPlaneToRef(ss, Ms, qs) {
+        const Ps = ss.normal,
+          as = ss.d,
+          Ys = is.uB[0];
+        this.subtractToRef(Ms, Ys), Ys.normalize();
+        const bs = ds.Dot(Ys, Ps);
+        if (Math.abs(bs) < 1e-10) qs.lqs(1 / 0);
         else {
-          const FF = -(kF.Dot(cF, KF) + sF) / uF,
-            iF = AF.scaleInPlace(FF);
-          cF.addToRef(iF, IF)
+          const ss = -(ds.Dot(Ms, Ps) + as) / bs,
+            gs = Ys.scaleInPlace(ss);
+          Ms.addToRef(gs, qs)
         }
-        return IF
+        return qs
       }
-      equals(FF) {
-        return FF && this._x === FF._x && this._y === FF._y && this._z === FF._z
+      equals(ss) {
+        return ss && this._x === ss._x && this._y === ss._y && this._z === ss._z
       }
-      equalsWithEpsilon(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KF.b;
-        return FF && (0, iF.WithinEpsilon)(this._x, FF._x, cF) && (0, iF.WithinEpsilon)(this._y, FF._y, cF) && (0, iF.WithinEpsilon)(this._z, FF._z, cF)
+      equalsWithEpsilon(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ps.c;
+        return ss && (0, gs.WithinEpsilon)(this._x, ss._x, Ms) && (0, gs.WithinEpsilon)(this._y, ss._y, Ms) && (0, gs.WithinEpsilon)(this._z, ss._z, Ms)
       }
-      goF(FF, cF, IF) {
-        return this._x === FF && this._y === cF && this._z === IF
+      Izs(ss, Ms, qs) {
+        return this._x === ss && this._y === Ms && this._z === qs
       }
-      multiplyInPlace(FF) {
-        return this._x *= FF._x, this._y *= FF._y, this._z *= FF._z, this._isDirty = !0, this
+      multiplyInPlace(ss) {
+        return this._x *= ss._x, this._y *= ss._y, this._z *= ss._z, this._isDirty = !0, this
       }
-      multiply(FF) {
-        return this.multiplyByFloats(FF._x, FF._y, FF._z)
+      multiply(ss) {
+        return this.multiplyByFloats(ss._x, ss._y, ss._z)
       }
-      multiplyToRef(FF, cF) {
-        return cF._x = this._x * FF._x, cF._y = this._y * FF._y, cF._z = this._z * FF._z, cF._isDirty = !0, cF
+      multiplyToRef(ss, Ms) {
+        return Ms._x = this._x * ss._x, Ms._y = this._y * ss._y, Ms._z = this._z * ss._z, Ms._isDirty = !0, Ms
       }
-      multiplyByFloats(FF, cF, IF) {
-        return new kF(this._x * FF, this._y * cF, this._z * IF)
+      multiplyByFloats(ss, Ms, qs) {
+        return new ds(this._x * ss, this._y * Ms, this._z * qs)
       }
-      divide(FF) {
-        return new kF(this._x / FF._x, this._y / FF._y, this._z / FF._z)
+      divide(ss) {
+        return new ds(this._x / ss._x, this._y / ss._y, this._z / ss._z)
       }
-      divideToRef(FF, cF) {
-        return cF._x = this._x / FF._x, cF._y = this._y / FF._y, cF._z = this._z / FF._z, cF._isDirty = !0, cF
+      divideToRef(ss, Ms) {
+        return Ms._x = this._x / ss._x, Ms._y = this._y / ss._y, Ms._z = this._z / ss._z, Ms._isDirty = !0, Ms
       }
-      divideInPlace(FF) {
-        return this._x = this._x / FF._x, this._y = this._y / FF._y, this._z = this._z / FF._z, this._isDirty = !0, this
+      divideInPlace(ss) {
+        return this._x = this._x / ss._x, this._y = this._y / ss._y, this._z = this._z / ss._z, this._isDirty = !0, this
       }
-      minimizeInPlace(FF) {
-        return this.minimizeInPlaceFromFloats(FF._x, FF._y, FF._z)
+      minimizeInPlace(ss) {
+        return this.minimizeInPlaceFromFloats(ss._x, ss._y, ss._z)
       }
-      maximizeInPlace(FF) {
-        return this.maximizeInPlaceFromFloats(FF._x, FF._y, FF._z)
+      maximizeInPlace(ss) {
+        return this.maximizeInPlaceFromFloats(ss._x, ss._y, ss._z)
       }
-      minimizeInPlaceFromFloats(FF, cF, IF) {
-        return FF < this._x && (this.x = FF), cF < this._y && (this.y = cF), IF < this._z && (this.z = IF), this
+      minimizeInPlaceFromFloats(ss, Ms, qs) {
+        return ss < this._x && (this.x = ss), Ms < this._y && (this.y = Ms), qs < this._z && (this.z = qs), this
       }
-      maximizeInPlaceFromFloats(FF, cF, IF) {
-        return FF > this._x && (this.x = FF), cF > this._y && (this.y = cF), IF > this._z && (this.z = IF), this
+      maximizeInPlaceFromFloats(ss, Ms, qs) {
+        return ss > this._x && (this.x = ss), Ms > this._y && (this.y = Ms), qs > this._z && (this.z = qs), this
       }
-      isNonUniformWithinEpsilon(FF) {
-        const cF = Math.abs(this._x),
-          IF = Math.abs(this._y);
-        if (!(0, iF.WithinEpsilon)(cF, IF, FF)) return !0;
-        const KF = Math.abs(this._z);
-        return !(0, iF.WithinEpsilon)(cF, KF, FF) || !(0, iF.WithinEpsilon)(IF, KF, FF)
+      isNonUniformWithinEpsilon(ss) {
+        const Ms = Math.abs(this._x),
+          qs = Math.abs(this._y);
+        if (!(0, gs.WithinEpsilon)(Ms, qs, ss)) return !0;
+        const Ps = Math.abs(this._z);
+        return !(0, gs.WithinEpsilon)(Ms, Ps, ss) || !(0, gs.WithinEpsilon)(qs, Ps, ss)
       }
       get isNonUniform() {
-        const FF = Math.abs(this._x);
-        if (FF !== Math.abs(this._y)) return !0;
-        return FF !== Math.abs(this._z)
+        const ss = Math.abs(this._x);
+        if (ss !== Math.abs(this._y)) return !0;
+        return ss !== Math.abs(this._z)
       }
-      floorToRef(FF) {
-        return FF._x = Math.floor(this._x), FF._y = Math.floor(this._y), FF._z = Math.floor(this._z), FF._isDirty = !0, FF
+      floorToRef(ss) {
+        return ss._x = Math.floor(this._x), ss._y = Math.floor(this._y), ss._z = Math.floor(this._z), ss._isDirty = !0, ss
       }
       floor() {
-        return new kF(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
+        return new ds(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
       }
-      fractToRef(FF) {
-        return FF._x = this._x - Math.floor(this._x), FF._y = this._y - Math.floor(this._y), FF._z = this._z - Math.floor(this._z), FF._isDirty = !0, FF
+      fractToRef(ss) {
+        return ss._x = this._x - Math.floor(this._x), ss._y = this._y - Math.floor(this._y), ss._z = this._z - Math.floor(this._z), ss._isDirty = !0, ss
       }
       fract() {
-        return new kF(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
+        return new ds(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
       }
       length() {
         return Math.sqrt(this.lengthSquared())
@@ -709,438 +709,438 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      reorderInPlace(FF) {
-        if ("xyz" === (FF = FF.toLowerCase())) return this;
-        const cF = BF.vY[0].vy(this);
-        return this.x = cF[FF[0]], this.y = cF[FF[1]], this.z = cF[FF[2]], this
+      reorderInPlace(ss) {
+        if ("xyz" === (ss = ss.toLowerCase())) return this;
+        const Ms = is.uB[0].uL(this);
+        return this.x = Ms[ss[0]], this.y = Ms[ss[1]], this.z = Ms[ss[2]], this
       }
-      rotateByQuaternionToRef(FF, cF) {
-        return FF.toRotationMatrix(BF.Matrix[0]), kF.TransformCoordinatesToRef(this, BF.Matrix[0], cF), cF
+      rotateByQuaternionToRef(ss, Ms) {
+        return ss.toRotationMatrix(is.Matrix[0]), ds.TransformCoordinatesToRef(this, is.Matrix[0], Ms), Ms
       }
-      rotateByQuaternionAroundPointToRef(FF, cF, IF) {
-        return this.subtractToRef(cF, BF.vY[0]), BF.vY[0].rotateByQuaternionToRef(FF, BF.vY[0]), cF.addToRef(BF.vY[0], IF), IF
+      rotateByQuaternionAroundPointToRef(ss, Ms, qs) {
+        return this.subtractToRef(Ms, is.uB[0]), is.uB[0].rotateByQuaternionToRef(ss, is.uB[0]), Ms.addToRef(is.uB[0], qs), qs
       }
-      cross(FF) {
-        return kF.CrossToRef(this, FF, new kF)
+      cross(ss) {
+        return ds.CrossToRef(this, ss, new ds)
       }
-      normalizeFromLength(FF) {
-        return 0 === FF || 1 === FF ? this : this.scaleInPlace(1 / FF)
+      normalizeFromLength(ss) {
+        return 0 === ss || 1 === ss ? this : this.scaleInPlace(1 / ss)
       }
       normalizeToNew() {
-        return this.normalizeToRef(new kF)
+        return this.normalizeToRef(new ds)
       }
-      normalizeToRef(FF) {
-        const cF = this.length();
-        return 0 === cF || 1 === cF ? (FF._x = this._x, FF._y = this._y, FF._z = this._z, FF._isDirty = !0, FF) : this.scaleToRef(1 / cF, FF)
+      normalizeToRef(ss) {
+        const Ms = this.length();
+        return 0 === Ms || 1 === Ms ? (ss._x = this._x, ss._y = this._y, ss._z = this._z, ss._isDirty = !0, ss) : this.scaleToRef(1 / Ms, ss)
       }
       clone() {
-        return new kF(this._x, this._y, this._z)
+        return new ds(this._x, this._y, this._z)
       }
-      vy(FF) {
-        return this.gIF(FF._x, FF._y, FF._z)
+      uL(ss) {
+        return this.BPs(ss._x, ss._y, ss._z)
       }
-      gIF(FF, cF, IF) {
-        return this._x = FF, this._y = cF, this._z = IF, this._isDirty = !0, this
+      BPs(ss, Ms, qs) {
+        return this._x = ss, this._y = Ms, this._z = qs, this._isDirty = !0, this
       }
-      set(FF, cF, IF) {
-        return this.gIF(FF, cF, IF)
+      set(ss, Ms, qs) {
+        return this.BPs(ss, Ms, qs)
       }
-      RIF(FF) {
-        return this._x = this._y = this._z = FF, this._isDirty = !0, this
+      lqs(ss) {
+        return this._x = this._y = this._z = ss, this._isDirty = !0, this
       }
-      static GetClipFactor(FF, cF, IF, KF) {
-        const sF = kF.Dot(FF, IF);
-        return (sF - KF) / (sF - kF.Dot(cF, IF))
+      static GetClipFactor(ss, Ms, qs, Ps) {
+        const as = ds.Dot(ss, qs);
+        return (as - Ps) / (as - ds.Dot(Ms, qs))
       }
-      static GetAngleBetweenVectors(FF, cF, IF) {
-        const KF = FF.normalizeToRef(BF.vY[1]),
-          sF = cF.normalizeToRef(BF.vY[2]);
-        let AF = kF.Dot(KF, sF);
-        AF = (0, iF.Clamp)(AF, -1, 1);
-        const uF = Math.acos(AF),
-          bF = BF.vY[3];
-        return kF.CrossToRef(KF, sF, bF), kF.Dot(bF, IF) > 0 ? isNaN(uF) ? 0 : uF : isNaN(uF) ? -Math.PI : -Math.acos(AF)
+      static GetAngleBetweenVectors(ss, Ms, qs) {
+        const Ps = ss.normalizeToRef(is.uB[1]),
+          as = Ms.normalizeToRef(is.uB[2]);
+        let Ys = ds.Dot(Ps, as);
+        Ys = (0, gs.Clamp)(Ys, -1, 1);
+        const bs = Math.acos(Ys),
+          vs = is.uB[3];
+        return ds.CrossToRef(Ps, as, vs), ds.Dot(vs, qs) > 0 ? isNaN(bs) ? 0 : bs : isNaN(bs) ? -Math.PI : -Math.acos(Ys)
       }
-      static GetAngleBetweenVectorsOnPlane(FF, cF, IF) {
-        BF.vY[0].vy(FF);
-        const KF = BF.vY[0];
-        BF.vY[1].vy(cF);
-        const sF = BF.vY[1];
-        BF.vY[2].vy(IF);
-        const AF = BF.vY[2],
-          uF = BF.vY[3],
-          bF = BF.vY[4];
-        KF.normalize(), sF.normalize(), AF.normalize(), kF.CrossToRef(AF, KF, uF), kF.CrossToRef(uF, AF, bF);
-        const oF = Math.atan2(kF.Dot(sF, uF), kF.Dot(sF, bF));
-        return (0, iF.NormalizeRadians)(oF)
+      static GetAngleBetweenVectorsOnPlane(ss, Ms, qs) {
+        is.uB[0].uL(ss);
+        const Ps = is.uB[0];
+        is.uB[1].uL(Ms);
+        const as = is.uB[1];
+        is.uB[2].uL(qs);
+        const Ys = is.uB[2],
+          bs = is.uB[3],
+          vs = is.uB[4];
+        Ps.normalize(), as.normalize(), Ys.normalize(), ds.CrossToRef(Ys, Ps, bs), ds.CrossToRef(bs, Ys, vs);
+        const Fs = Math.atan2(ds.Dot(as, bs), ds.Dot(as, vs));
+        return (0, gs.NormalizeRadians)(Fs)
       }
-      static PitchYawRollToMoveBetweenPointsToRef(FF, cF, IF) {
-        const KF = JF.vY[0];
-        return cF.subtractToRef(FF, KF), IF._y = Math.atan2(KF.x, KF.z) || 0, IF._x = Math.atan2(Math.sqrt(KF.x ** 2 + KF.z ** 2), KF.y) || 0, IF._z = 0, IF._isDirty = !0, IF
+      static PitchYawRollToMoveBetweenPointsToRef(ss, Ms, qs) {
+        const Ps = Ds.uB[0];
+        return Ms.subtractToRef(ss, Ps), qs._y = Math.atan2(Ps.x, Ps.z) || 0, qs._x = Math.atan2(Math.sqrt(Ps.x ** 2 + Ps.z ** 2), Ps.y) || 0, qs._z = 0, qs._isDirty = !0, qs
       }
-      static PitchYawRollToMoveBetweenPoints(FF, cF) {
-        const IF = kF.Zero();
-        return kF.PitchYawRollToMoveBetweenPointsToRef(FF, cF, IF)
+      static PitchYawRollToMoveBetweenPoints(ss, Ms) {
+        const qs = ds.Zero();
+        return ds.PitchYawRollToMoveBetweenPointsToRef(ss, Ms, qs)
       }
-      static SlerpToRef(FF, cF, IF, sF) {
-        IF = (0, iF.Clamp)(IF, 0, 1);
-        const AF = BF.vY[0],
-          uF = BF.vY[1];
-        AF.vy(FF);
-        const bF = AF.length();
-        AF.normalizeFromLength(bF), uF.vy(cF);
-        const oF = uF.length();
-        uF.normalizeFromLength(oF);
-        const rF = kF.Dot(AF, uF);
-        let GF, QF;
-        if (rF < 1 - KF.b) {
-          const FF = Math.acos(rF),
-            cF = 1 / Math.sin(FF);
-          GF = Math.sin((1 - IF) * FF) * cF, QF = Math.sin(IF * FF) * cF
-        } else GF = 1 - IF, QF = IF;
-        return AF.scaleInPlace(GF), uF.scaleInPlace(QF), sF.vy(AF).addInPlace(uF), sF.scaleInPlace((0, iF.Lerp)(bF, oF, IF)), sF
+      static SlerpToRef(ss, Ms, qs, as) {
+        qs = (0, gs.Clamp)(qs, 0, 1);
+        const Ys = is.uB[0],
+          bs = is.uB[1];
+        Ys.uL(ss);
+        const vs = Ys.length();
+        Ys.normalizeFromLength(vs), bs.uL(Ms);
+        const Fs = bs.length();
+        bs.normalizeFromLength(Fs);
+        const zs = ds.Dot(Ys, bs);
+        let Xs, os;
+        if (zs < 1 - Ps.c) {
+          const ss = Math.acos(zs),
+            Ms = 1 / Math.sin(ss);
+          Xs = Math.sin((1 - qs) * ss) * Ms, os = Math.sin(qs * ss) * Ms
+        } else Xs = 1 - qs, os = qs;
+        return Ys.scaleInPlace(Xs), bs.scaleInPlace(os), as.uL(Ys).addInPlace(bs), as.scaleInPlace((0, gs.Lerp)(vs, Fs, qs)), as
       }
-      static SmoothToRef(FF, cF, IF, KF, sF) {
-        return kF.SlerpToRef(FF, cF, 0 === KF ? 1 : IF / KF, sF), sF
+      static SmoothToRef(ss, Ms, qs, Ps, as) {
+        return ds.SlerpToRef(ss, Ms, 0 === Ps ? 1 : qs / Ps, as), as
       }
-      static FromArray(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new kF(FF[cF], FF[cF + 1], FF[cF + 2])
+      static FromArray(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new ds(ss[Ms], ss[Ms + 1], ss[Ms + 2])
       }
-      static FromFloatArray(FF, cF) {
-        return kF.FromArray(FF, cF)
+      static FromFloatArray(ss, Ms) {
+        return ds.FromArray(ss, Ms)
       }
-      static FromArrayToRef(FF, cF, IF) {
-        return IF._x = FF[cF], IF._y = FF[cF + 1], IF._z = FF[cF + 2], IF._isDirty = !0, IF
+      static FromArrayToRef(ss, Ms, qs) {
+        return qs._x = ss[Ms], qs._y = ss[Ms + 1], qs._z = ss[Ms + 2], qs._isDirty = !0, qs
       }
-      static FromFloatArrayToRef(FF, cF, IF) {
-        return kF.FromArrayToRef(FF, cF, IF)
+      static FromFloatArrayToRef(ss, Ms, qs) {
+        return ds.FromArrayToRef(ss, Ms, qs)
       }
-      static FromFloatsToRef(FF, cF, IF, KF) {
-        return KF.gIF(FF, cF, IF), KF
+      static FromFloatsToRef(ss, Ms, qs, Ps) {
+        return Ps.BPs(ss, Ms, qs), Ps
       }
       static Zero() {
-        return new kF(0, 0, 0)
+        return new ds(0, 0, 0)
       }
       static One() {
-        return new kF(1, 1, 1)
+        return new ds(1, 1, 1)
       }
       static Up() {
-        return new kF(0, 1, 0)
+        return new ds(0, 1, 0)
       }
       static get UpReadOnly() {
-        return kF._UpReadOnly
+        return ds._UpReadOnly
       }
       static get DownReadOnly() {
-        return kF._DownReadOnly
+        return ds._DownReadOnly
       }
       static get RightReadOnly() {
-        return kF._RightReadOnly
+        return ds._RightReadOnly
       }
       static get LeftReadOnly() {
-        return kF._LeftReadOnly
+        return ds._LeftReadOnly
       }
       static get LeftHandedForwardReadOnly() {
-        return kF._LeftHandedForwardReadOnly
+        return ds._LeftHandedForwardReadOnly
       }
       static get RightHandedForwardReadOnly() {
-        return kF._RightHandedForwardReadOnly
+        return ds._RightHandedForwardReadOnly
       }
       static get LeftHandedBackwardReadOnly() {
-        return kF._LeftHandedBackwardReadOnly
+        return ds._LeftHandedBackwardReadOnly
       }
       static get RightHandedBackwardReadOnly() {
-        return kF._RightHandedBackwardReadOnly
+        return ds._RightHandedBackwardReadOnly
       }
       static get ZeroReadOnly() {
-        return kF._ZeroReadOnly
+        return ds._ZeroReadOnly
       }
       static get OneReadOnly() {
-        return kF._OneReadOnly
+        return ds._OneReadOnly
       }
       static Down() {
-        return new kF(0, -1, 0)
+        return new ds(0, -1, 0)
       }
       static Forward() {
-        return new kF(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
+        return new ds(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
       }
       static Backward() {
-        return new kF(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
+        return new ds(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
       }
       static Right() {
-        return new kF(1, 0, 0)
+        return new ds(1, 0, 0)
       }
       static Left() {
-        return new kF(-1, 0, 0)
+        return new ds(-1, 0, 0)
       }
       static Random() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new kF((0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new ds((0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms))
       }
       static RandomToRef() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).gIF((0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).BPs((0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms))
       }
-      static TransformCoordinates(FF, cF) {
-        const IF = kF.Zero();
-        return kF.TransformCoordinatesToRef(FF, cF, IF), IF
+      static TransformCoordinates(ss, Ms) {
+        const qs = ds.Zero();
+        return ds.TransformCoordinatesToRef(ss, Ms, qs), qs
       }
-      static TransformCoordinatesToRef(FF, cF, IF) {
-        return kF.TransformCoordinatesFromFloatsToRef(FF._x, FF._y, FF._z, cF, IF), IF
+      static TransformCoordinatesToRef(ss, Ms, qs) {
+        return ds.TransformCoordinatesFromFloatsToRef(ss._x, ss._y, ss._z, Ms, qs), qs
       }
-      static TransformCoordinatesFromFloatsToRef(FF, cF, IF, KF, sF) {
-        const AF = KF.m,
-          uF = FF * AF[0] + cF * AF[4] + IF * AF[8] + AF[12],
-          iF = FF * AF[1] + cF * AF[5] + IF * AF[9] + AF[13],
-          bF = FF * AF[2] + cF * AF[6] + IF * AF[10] + AF[14],
-          oF = 1 / (FF * AF[3] + cF * AF[7] + IF * AF[11] + AF[15]);
-        return sF._x = uF * oF, sF._y = iF * oF, sF._z = bF * oF, sF._isDirty = !0, sF
+      static TransformCoordinatesFromFloatsToRef(ss, Ms, qs, Ps, as) {
+        const Ys = Ps.m,
+          bs = ss * Ys[0] + Ms * Ys[4] + qs * Ys[8] + Ys[12],
+          gs = ss * Ys[1] + Ms * Ys[5] + qs * Ys[9] + Ys[13],
+          vs = ss * Ys[2] + Ms * Ys[6] + qs * Ys[10] + Ys[14],
+          Fs = 1 / (ss * Ys[3] + Ms * Ys[7] + qs * Ys[11] + Ys[15]);
+        return as._x = bs * Fs, as._y = gs * Fs, as._z = vs * Fs, as._isDirty = !0, as
       }
-      static TransformNormal(FF, cF) {
-        const IF = kF.Zero();
-        return kF.TransformNormalToRef(FF, cF, IF), IF
+      static TransformNormal(ss, Ms) {
+        const qs = ds.Zero();
+        return ds.TransformNormalToRef(ss, Ms, qs), qs
       }
-      static TransformNormalToRef(FF, cF, IF) {
-        return this.TransformNormalFromFloatsToRef(FF._x, FF._y, FF._z, cF, IF), IF
+      static TransformNormalToRef(ss, Ms, qs) {
+        return this.TransformNormalFromFloatsToRef(ss._x, ss._y, ss._z, Ms, qs), qs
       }
-      static TransformNormalFromFloatsToRef(FF, cF, IF, KF, sF) {
-        const AF = KF.m;
-        return sF._x = FF * AF[0] + cF * AF[4] + IF * AF[8], sF._y = FF * AF[1] + cF * AF[5] + IF * AF[9], sF._z = FF * AF[2] + cF * AF[6] + IF * AF[10], sF._isDirty = !0, sF
+      static TransformNormalFromFloatsToRef(ss, Ms, qs, Ps, as) {
+        const Ys = Ps.m;
+        return as._x = ss * Ys[0] + Ms * Ys[4] + qs * Ys[8], as._y = ss * Ys[1] + Ms * Ys[5] + qs * Ys[9], as._z = ss * Ys[2] + Ms * Ys[6] + qs * Ys[10], as._isDirty = !0, as
       }
-      static CatmullRom(FF, cF, IF, KF, sF) {
-        const AF = sF * sF,
-          uF = sF * AF,
-          iF = .5 * (2 * cF._x + (-FF._x + IF._x) * sF + (2 * FF._x - 5 * cF._x + 4 * IF._x - KF._x) * AF + (-FF._x + 3 * cF._x - 3 * IF._x + KF._x) * uF),
-          bF = .5 * (2 * cF._y + (-FF._y + IF._y) * sF + (2 * FF._y - 5 * cF._y + 4 * IF._y - KF._y) * AF + (-FF._y + 3 * cF._y - 3 * IF._y + KF._y) * uF),
-          oF = .5 * (2 * cF._z + (-FF._z + IF._z) * sF + (2 * FF._z - 5 * cF._z + 4 * IF._z - KF._z) * AF + (-FF._z + 3 * cF._z - 3 * IF._z + KF._z) * uF);
-        return new kF(iF, bF, oF)
+      static CatmullRom(ss, Ms, qs, Ps, as) {
+        const Ys = as * as,
+          bs = as * Ys,
+          gs = .5 * (2 * Ms._x + (-ss._x + qs._x) * as + (2 * ss._x - 5 * Ms._x + 4 * qs._x - Ps._x) * Ys + (-ss._x + 3 * Ms._x - 3 * qs._x + Ps._x) * bs),
+          vs = .5 * (2 * Ms._y + (-ss._y + qs._y) * as + (2 * ss._y - 5 * Ms._y + 4 * qs._y - Ps._y) * Ys + (-ss._y + 3 * Ms._y - 3 * qs._y + Ps._y) * bs),
+          Fs = .5 * (2 * Ms._z + (-ss._z + qs._z) * as + (2 * ss._z - 5 * Ms._z + 4 * qs._z - Ps._z) * Ys + (-ss._z + 3 * Ms._z - 3 * qs._z + Ps._z) * bs);
+        return new ds(gs, vs, Fs)
       }
-      static Clamp(FF, cF, IF) {
-        const KF = new kF;
-        return kF.ClampToRef(FF, cF, IF, KF), KF
+      static Clamp(ss, Ms, qs) {
+        const Ps = new ds;
+        return ds.ClampToRef(ss, Ms, qs, Ps), Ps
       }
-      static ClampToRef(FF, cF, IF, KF) {
-        let sF = FF._x;
-        sF = sF > IF._x ? IF._x : sF, sF = sF < cF._x ? cF._x : sF;
-        let AF = FF._y;
-        AF = AF > IF._y ? IF._y : AF, AF = AF < cF._y ? cF._y : AF;
-        let uF = FF._z;
-        return uF = uF > IF._z ? IF._z : uF, uF = uF < cF._z ? cF._z : uF, KF.gIF(sF, AF, uF), KF
+      static ClampToRef(ss, Ms, qs, Ps) {
+        let as = ss._x;
+        as = as > qs._x ? qs._x : as, as = as < Ms._x ? Ms._x : as;
+        let Ys = ss._y;
+        Ys = Ys > qs._y ? qs._y : Ys, Ys = Ys < Ms._y ? Ms._y : Ys;
+        let bs = ss._z;
+        return bs = bs > qs._z ? qs._z : bs, bs = bs < Ms._z ? Ms._z : bs, Ps.BPs(as, Ys, bs), Ps
       }
-      static CheckExtends(FF, cF, IF) {
-        cF.minimizeInPlace(FF), IF.maximizeInPlace(FF)
+      static CheckExtends(ss, Ms, qs) {
+        Ms.minimizeInPlace(ss), qs.maximizeInPlace(ss)
       }
-      static Hermite(FF, cF, IF, KF, sF) {
-        const AF = sF * sF,
-          uF = sF * AF,
-          iF = 2 * uF - 3 * AF + 1,
-          bF = -2 * uF + 3 * AF,
-          oF = uF - 2 * AF + sF,
-          rF = uF - AF,
-          GF = FF._x * iF + IF._x * bF + cF._x * oF + KF._x * rF,
-          QF = FF._y * iF + IF._y * bF + cF._y * oF + KF._y * rF,
-          YF = FF._z * iF + IF._z * bF + cF._z * oF + KF._z * rF;
-        return new kF(GF, QF, YF)
+      static Hermite(ss, Ms, qs, Ps, as) {
+        const Ys = as * as,
+          bs = as * Ys,
+          gs = 2 * bs - 3 * Ys + 1,
+          vs = -2 * bs + 3 * Ys,
+          Fs = bs - 2 * Ys + as,
+          zs = bs - Ys,
+          Xs = ss._x * gs + qs._x * vs + Ms._x * Fs + Ps._x * zs,
+          os = ss._y * gs + qs._y * vs + Ms._y * Fs + Ps._y * zs,
+          Bs = ss._z * gs + qs._z * vs + Ms._z * Fs + Ps._z * zs;
+        return new ds(Xs, os, Bs)
       }
-      static Hermite1stDerivative(FF, cF, IF, KF, sF) {
-        const AF = new kF;
-        return this.Hermite1stDerivativeToRef(FF, cF, IF, KF, sF, AF), AF
+      static Hermite1stDerivative(ss, Ms, qs, Ps, as) {
+        const Ys = new ds;
+        return this.Hermite1stDerivativeToRef(ss, Ms, qs, Ps, as, Ys), Ys
       }
-      static Hermite1stDerivativeToRef(FF, cF, IF, KF, sF, AF) {
-        const uF = sF * sF;
-        return AF._x = 6 * (uF - sF) * FF._x + (3 * uF - 4 * sF + 1) * cF._x + 6 * (-uF + sF) * IF._x + (3 * uF - 2 * sF) * KF._x, AF._y = 6 * (uF - sF) * FF._y + (3 * uF - 4 * sF + 1) * cF._y + 6 * (-uF + sF) * IF._y + (3 * uF - 2 * sF) * KF._y, AF._z = 6 * (uF - sF) * FF._z + (3 * uF - 4 * sF + 1) * cF._z + 6 * (-uF + sF) * IF._z + (3 * uF - 2 * sF) * KF._z, AF._isDirty = !0, AF
+      static Hermite1stDerivativeToRef(ss, Ms, qs, Ps, as, Ys) {
+        const bs = as * as;
+        return Ys._x = 6 * (bs - as) * ss._x + (3 * bs - 4 * as + 1) * Ms._x + 6 * (-bs + as) * qs._x + (3 * bs - 2 * as) * Ps._x, Ys._y = 6 * (bs - as) * ss._y + (3 * bs - 4 * as + 1) * Ms._y + 6 * (-bs + as) * qs._y + (3 * bs - 2 * as) * Ps._y, Ys._z = 6 * (bs - as) * ss._z + (3 * bs - 4 * as + 1) * Ms._z + 6 * (-bs + as) * qs._z + (3 * bs - 2 * as) * Ps._z, Ys._isDirty = !0, Ys
       }
-      static Lerp(FF, cF, IF) {
-        const KF = new kF(0, 0, 0);
-        return kF.LerpToRef(FF, cF, IF, KF), KF
+      static Lerp(ss, Ms, qs) {
+        const Ps = new ds(0, 0, 0);
+        return ds.LerpToRef(ss, Ms, qs, Ps), Ps
       }
-      static LerpToRef(FF, cF, IF, KF) {
-        return KF._x = FF._x + (cF._x - FF._x) * IF, KF._y = FF._y + (cF._y - FF._y) * IF, KF._z = FF._z + (cF._z - FF._z) * IF, KF._isDirty = !0, KF
+      static LerpToRef(ss, Ms, qs, Ps) {
+        return Ps._x = ss._x + (Ms._x - ss._x) * qs, Ps._y = ss._y + (Ms._y - ss._y) * qs, Ps._z = ss._z + (Ms._z - ss._z) * qs, Ps._isDirty = !0, Ps
       }
-      static Dot(FF, cF) {
-        return FF._x * cF._x + FF._y * cF._y + FF._z * cF._z
+      static Dot(ss, Ms) {
+        return ss._x * Ms._x + ss._y * Ms._y + ss._z * Ms._z
       }
-      dot(FF) {
-        return this._x * FF._x + this._y * FF._y + this._z * FF._z
+      dot(ss) {
+        return this._x * ss._x + this._y * ss._y + this._z * ss._z
       }
-      static Cross(FF, cF) {
-        const IF = new kF;
-        return kF.CrossToRef(FF, cF, IF), IF
+      static Cross(ss, Ms) {
+        const qs = new ds;
+        return ds.CrossToRef(ss, Ms, qs), qs
       }
-      static CrossToRef(FF, cF, IF) {
-        const KF = FF._y * cF._z - FF._z * cF._y,
-          sF = FF._z * cF._x - FF._x * cF._z,
-          AF = FF._x * cF._y - FF._y * cF._x;
-        return IF.gIF(KF, sF, AF), IF
+      static CrossToRef(ss, Ms, qs) {
+        const Ps = ss._y * Ms._z - ss._z * Ms._y,
+          as = ss._z * Ms._x - ss._x * Ms._z,
+          Ys = ss._x * Ms._y - ss._y * Ms._x;
+        return qs.BPs(Ps, as, Ys), qs
       }
-      static Normalize(FF) {
-        const cF = kF.Zero();
-        return kF.NormalizeToRef(FF, cF), cF
+      static Normalize(ss) {
+        const Ms = ds.Zero();
+        return ds.NormalizeToRef(ss, Ms), Ms
       }
-      static NormalizeToRef(FF, cF) {
-        return FF.normalizeToRef(cF), cF
+      static NormalizeToRef(ss, Ms) {
+        return ss.normalizeToRef(Ms), Ms
       }
-      static Project(FF, cF, IF, KF) {
-        const sF = new kF;
-        return kF.ProjectToRef(FF, cF, IF, KF, sF), sF
+      static Project(ss, Ms, qs, Ps) {
+        const as = new ds;
+        return ds.ProjectToRef(ss, Ms, qs, Ps, as), as
       }
-      static ProjectToRef(FF, cF, IF, KF, sF) {
-        const AF = KF.width,
-          iF = KF.height,
-          bF = KF.x,
-          oF = KF.y,
-          rF = BF.Matrix[1],
-          GF = uF.e.LastCreatedEngine?.isNDCHalfZRange,
-          QF = GF ? 1 : .5,
-          YF = GF ? 0 : .5;
-        zF.FromValuesToRef(AF / 2, 0, 0, 0, 0, -iF / 2, 0, 0, 0, 0, QF, 0, bF + AF / 2, iF / 2 + oF, YF, 1, rF);
-        const JF = BF.Matrix[0];
-        return cF.multiplyToRef(IF, JF), JF.multiplyToRef(rF, JF), kF.TransformCoordinatesToRef(FF, JF, sF), sF
+      static ProjectToRef(ss, Ms, qs, Ps, as) {
+        const Ys = Ps.width,
+          gs = Ps.height,
+          vs = Ps.x,
+          Fs = Ps.y,
+          zs = is.Matrix[1],
+          Xs = bs.d.LastCreatedEngine?.isNDCHalfZRange,
+          os = Xs ? 1 : .5,
+          Bs = Xs ? 0 : .5;
+        Os.FromValuesToRef(Ys / 2, 0, 0, 0, 0, -gs / 2, 0, 0, 0, 0, os, 0, vs + Ys / 2, gs / 2 + Fs, Bs, 1, zs);
+        const Ds = is.Matrix[0];
+        return Ms.multiplyToRef(qs, Ds), Ds.multiplyToRef(zs, Ds), ds.TransformCoordinatesToRef(ss, Ds, as), as
       }
-      static Reflect(FF, cF) {
-        return this.ReflectToRef(FF, cF, new kF)
+      static Reflect(ss, Ms) {
+        return this.ReflectToRef(ss, Ms, new ds)
       }
-      static ReflectToRef(FF, cF, IF) {
-        const KF = JF.vY[0];
-        return KF.vy(cF).scaleInPlace(2 * kF.Dot(FF, cF)), IF.vy(FF).VoF(KF)
+      static ReflectToRef(ss, Ms, qs) {
+        const Ps = Ds.uB[0];
+        return Ps.uL(Ms).scaleInPlace(2 * ds.Dot(ss, Ms)), qs.uL(ss).Mzs(Ps)
       }
-      static UnprojectFromTransform(FF, cF, IF, KF, sF) {
-        return this.Unproject(FF, cF, IF, KF, sF, zF.IdentityReadOnly)
+      static UnprojectFromTransform(ss, Ms, qs, Ps, as) {
+        return this.Unproject(ss, Ms, qs, Ps, as, Os.IdentityReadOnly)
       }
-      static Unproject(FF, cF, IF, KF, sF, AF) {
-        const uF = new kF;
-        return kF.UnprojectToRef(FF, cF, IF, KF, sF, AF, uF), uF
+      static Unproject(ss, Ms, qs, Ps, as, Ys) {
+        const bs = new ds;
+        return ds.UnprojectToRef(ss, Ms, qs, Ps, as, Ys, bs), bs
       }
-      static UnprojectToRef(FF, cF, IF, KF, sF, AF, uF) {
-        return kF.UnprojectFloatsToRef(FF._x, FF._y, FF._z, cF, IF, KF, sF, AF, uF), uF
+      static UnprojectToRef(ss, Ms, qs, Ps, as, Ys, bs) {
+        return ds.UnprojectFloatsToRef(ss._x, ss._y, ss._z, Ms, qs, Ps, as, Ys, bs), bs
       }
-      static UnprojectFloatsToRef(FF, cF, IF, KF, sF, AF, iF, bF, oF) {
-        const rF = BF.Matrix[0];
-        AF.multiplyToRef(iF, rF), rF.multiplyToRef(bF, rF), rF.invert();
-        const GF = BF.vY[0];
-        return GF.x = FF / KF * 2 - 1, GF.y = -(cF / sF * 2 - 1), uF.e.LastCreatedEngine?.isNDCHalfZRange ? GF.z = IF : GF.z = 2 * IF - 1, kF.TransformCoordinatesToRef(GF, rF, oF), oF
+      static UnprojectFloatsToRef(ss, Ms, qs, Ps, as, Ys, gs, vs, Fs) {
+        const zs = is.Matrix[0];
+        Ys.multiplyToRef(gs, zs), zs.multiplyToRef(vs, zs), zs.invert();
+        const Xs = is.uB[0];
+        return Xs.x = ss / Ps * 2 - 1, Xs.y = -(Ms / as * 2 - 1), bs.d.LastCreatedEngine?.isNDCHalfZRange ? Xs.z = qs : Xs.z = 2 * qs - 1, ds.TransformCoordinatesToRef(Xs, zs, Fs), Fs
       }
-      static Minimize(FF, cF) {
-        const IF = new kF;
-        return IF.vy(FF), IF.minimizeInPlace(cF), IF
+      static Minimize(ss, Ms) {
+        const qs = new ds;
+        return qs.uL(ss), qs.minimizeInPlace(Ms), qs
       }
-      static Maximize(FF, cF) {
-        const IF = new kF;
-        return IF.vy(FF), IF.maximizeInPlace(cF), IF
+      static Maximize(ss, Ms) {
+        const qs = new ds;
+        return qs.uL(ss), qs.maximizeInPlace(Ms), qs
       }
-      static Distance(FF, cF) {
-        return Math.sqrt(kF.DistanceSquared(FF, cF))
+      static Distance(ss, Ms) {
+        return Math.sqrt(ds.DistanceSquared(ss, Ms))
       }
-      static DistanceSquared(FF, cF) {
-        const IF = FF._x - cF._x,
-          KF = FF._y - cF._y,
-          sF = FF._z - cF._z;
-        return IF * IF + KF * KF + sF * sF
+      static DistanceSquared(ss, Ms) {
+        const qs = ss._x - Ms._x,
+          Ps = ss._y - Ms._y,
+          as = ss._z - Ms._z;
+        return qs * qs + Ps * Ps + as * as
       }
-      static ProjectOnTriangleToRef(FF, cF, IF, sF, AF) {
-        const uF = BF.vY[0],
-          bF = BF.vY[1],
-          oF = BF.vY[2],
-          rF = BF.vY[3],
-          GF = BF.vY[4];
-        IF.subtractToRef(cF, uF), sF.subtractToRef(cF, bF), sF.subtractToRef(IF, oF);
-        const QF = uF.length(),
-          YF = bF.length(),
-          zF = oF.length();
-        if (QF < KF.b || YF < KF.b || zF < KF.b) return AF.vy(cF), kF.Distance(FF, cF);
-        FF.subtractToRef(cF, GF), kF.CrossToRef(uF, bF, rF);
-        const JF = rF.length();
-        if (JF < KF.b) return AF.vy(cF), kF.Distance(FF, cF);
-        rF.normalizeFromLength(JF);
-        let SF = GF.length();
-        if (SF < KF.b) return AF.vy(cF), 0;
-        GF.normalizeFromLength(SF);
-        const VF = kF.Dot(rF, GF),
-          tF = BF.vY[5],
-          RF = BF.vY[6];
-        tF.vy(rF).scaleInPlace(-SF * VF), RF.vy(FF).addInPlace(tF);
-        const pF = BF.vY[4],
-          fF = BF.vY[5],
-          MF = BF.vY[7],
-          eF = BF.vY[8];
-        pF.vy(uF).scaleInPlace(1 / QF), eF.vy(bF).scaleInPlace(1 / YF), pF.addInPlace(eF).scaleInPlace(-1), fF.vy(uF).scaleInPlace(-1 / QF), eF.vy(oF).scaleInPlace(1 / zF), fF.addInPlace(eF).scaleInPlace(-1), MF.vy(oF).scaleInPlace(-1 / zF), eF.vy(bF).scaleInPlace(-1 / YF), MF.addInPlace(eF).scaleInPlace(-1);
-        const DF = BF.vY[9];
-        let LF;
-        DF.vy(RF).VoF(cF), kF.CrossToRef(pF, DF, eF), LF = kF.Dot(eF, rF);
-        const CF = LF;
-        DF.vy(RF).VoF(IF), kF.CrossToRef(fF, DF, eF), LF = kF.Dot(eF, rF);
-        const xF = LF;
-        DF.vy(RF).VoF(sF), kF.CrossToRef(MF, DF, eF), LF = kF.Dot(eF, rF);
-        const aF = LF,
-          qF = BF.vY[10];
-        let PF, TF;
-        CF > 0 && xF < 0 ? (qF.vy(uF), PF = cF, TF = IF) : xF > 0 && aF < 0 ? (qF.vy(oF), PF = IF, TF = sF) : (qF.vy(bF).scaleInPlace(-1), PF = sF, TF = cF);
-        const dF = BF.vY[9],
-          XF = BF.vY[4];
-        PF.subtractToRef(RF, eF), TF.subtractToRef(RF, dF), kF.CrossToRef(eF, dF, XF);
-        if (!(kF.Dot(XF, rF) < 0)) return AF.vy(RF), Math.abs(SF * VF);
-        const yF = BF.vY[5];
-        kF.CrossToRef(qF, XF, yF), yF.normalize();
-        const lF = BF.vY[9];
-        lF.vy(PF).VoF(RF);
-        const HF = lF.length();
-        if (HF < KF.b) return AF.vy(PF), kF.Distance(FF, PF);
-        lF.normalizeFromLength(HF);
-        const OF = kF.Dot(yF, lF),
-          UF = BF.vY[7];
-        UF.vy(RF).addInPlace(yF.scaleInPlace(HF * OF)), eF.vy(UF).VoF(PF), SF = qF.length(), qF.normalizeFromLength(SF);
-        let hF = kF.Dot(eF, qF) / Math.max(SF, KF.b);
-        return hF = (0, iF.Clamp)(hF, 0, 1), UF.vy(PF).addInPlace(qF.scaleInPlace(hF * SF)), AF.vy(UF), kF.Distance(FF, UF)
+      static ProjectOnTriangleToRef(ss, Ms, qs, as, Ys) {
+        const bs = is.uB[0],
+          vs = is.uB[1],
+          Fs = is.uB[2],
+          zs = is.uB[3],
+          Xs = is.uB[4];
+        qs.subtractToRef(Ms, bs), as.subtractToRef(Ms, vs), as.subtractToRef(qs, Fs);
+        const os = bs.length(),
+          Bs = vs.length(),
+          Os = Fs.length();
+        if (os < Ps.c || Bs < Ps.c || Os < Ps.c) return Ys.uL(Ms), ds.Distance(ss, Ms);
+        ss.subtractToRef(Ms, Xs), ds.CrossToRef(bs, vs, zs);
+        const Ds = zs.length();
+        if (Ds < Ps.c) return Ys.uL(Ms), ds.Distance(ss, Ms);
+        zs.normalizeFromLength(Ds);
+        let ts = Xs.length();
+        if (ts < Ps.c) return Ys.uL(Ms), 0;
+        Xs.normalizeFromLength(ts);
+        const Gs = ds.Dot(zs, Xs),
+          Zs = is.uB[5],
+          Us = is.uB[6];
+        Zs.uL(zs).scaleInPlace(-ts * Gs), Us.uL(ss).addInPlace(Zs);
+        const Qs = is.uB[4],
+          Ws = is.uB[5],
+          Es = is.uB[7],
+          cs = is.uB[8];
+        Qs.uL(bs).scaleInPlace(1 / os), cs.uL(vs).scaleInPlace(1 / Bs), Qs.addInPlace(cs).scaleInPlace(-1), Ws.uL(bs).scaleInPlace(-1 / os), cs.uL(Fs).scaleInPlace(1 / Os), Ws.addInPlace(cs).scaleInPlace(-1), Es.uL(Fs).scaleInPlace(-1 / Os), cs.uL(vs).scaleInPlace(-1 / Bs), Es.addInPlace(cs).scaleInPlace(-1);
+        const Ss = is.uB[9];
+        let ps;
+        Ss.uL(Us).Mzs(Ms), ds.CrossToRef(Qs, Ss, cs), ps = ds.Dot(cs, zs);
+        const Hs = ps;
+        Ss.uL(Us).Mzs(qs), ds.CrossToRef(Ws, Ss, cs), ps = ds.Dot(cs, zs);
+        const Ks = ps;
+        Ss.uL(Us).Mzs(as), ds.CrossToRef(Es, Ss, cs), ps = ds.Dot(cs, zs);
+        const ns = ps,
+          Is = is.uB[10];
+        let ks, xs;
+        Hs > 0 && Ks < 0 ? (Is.uL(bs), ks = Ms, xs = qs) : Ks > 0 && ns < 0 ? (Is.uL(Fs), ks = qs, xs = as) : (Is.uL(vs).scaleInPlace(-1), ks = as, xs = Ms);
+        const Ls = is.uB[9],
+          Ts = is.uB[4];
+        ks.subtractToRef(Us, cs), xs.subtractToRef(Us, Ls), ds.CrossToRef(cs, Ls, Ts);
+        if (!(ds.Dot(Ts, zs) < 0)) return Ys.uL(Us), Math.abs(ts * Gs);
+        const ls = is.uB[5];
+        ds.CrossToRef(Is, Ts, ls), ls.normalize();
+        const As = is.uB[9];
+        As.uL(ks).Mzs(Us);
+        const fs = As.length();
+        if (fs < Ps.c) return Ys.uL(ks), ds.Distance(ss, ks);
+        As.normalizeFromLength(fs);
+        const Rs = ds.Dot(ls, As),
+          ys = is.uB[7];
+        ys.uL(Us).addInPlace(ls.scaleInPlace(fs * Rs)), cs.uL(ys).Mzs(ks), ts = Is.length(), Is.normalizeFromLength(ts);
+        let Cs = ds.Dot(cs, Is) / Math.max(ts, Ps.c);
+        return Cs = (0, gs.Clamp)(Cs, 0, 1), ys.uL(ks).addInPlace(Is.scaleInPlace(Cs * ts)), Ys.uL(ys), ds.Distance(ss, ys)
       }
-      static Center(FF, cF) {
-        return kF.CenterToRef(FF, cF, kF.Zero())
+      static Center(ss, Ms) {
+        return ds.CenterToRef(ss, Ms, ds.Zero())
       }
-      static CenterToRef(FF, cF, IF) {
-        return IF.gIF((FF._x + cF._x) / 2, (FF._y + cF._y) / 2, (FF._z + cF._z) / 2)
+      static CenterToRef(ss, Ms, qs) {
+        return qs.BPs((ss._x + Ms._x) / 2, (ss._y + Ms._y) / 2, (ss._z + Ms._z) / 2)
       }
-      static RotationFromAxis(FF, cF, IF) {
-        const KF = new kF;
-        return kF.RotationFromAxisToRef(FF, cF, IF, KF), KF
+      static RotationFromAxis(ss, Ms, qs) {
+        const Ps = new ds;
+        return ds.RotationFromAxisToRef(ss, Ms, qs, Ps), Ps
       }
-      static RotationFromAxisToRef(FF, cF, IF, KF) {
-        const sF = BF.Quaternion[0];
-        return YF.RotationQuaternionFromAxisToRef(FF, cF, IF, sF), sF.toEulerAnglesToRef(KF), KF
+      static RotationFromAxisToRef(ss, Ms, qs, Ps) {
+        const as = is.Quaternion[0];
+        return Bs.RotationQuaternionFromAxisToRef(ss, Ms, qs, as), as.toEulerAnglesToRef(Ps), Ps
       }
     }
-    kF._V8PerformanceHack = new kF(.5, .5, .5), kF._UpReadOnly = kF.Up(), kF._DownReadOnly = kF.Down(), kF._LeftHandedForwardReadOnly = kF.Forward(!1), kF._RightHandedForwardReadOnly = kF.Forward(!0), kF._LeftHandedBackwardReadOnly = kF.Backward(!1), kF._RightHandedBackwardReadOnly = kF.Backward(!0), kF._RightReadOnly = kF.Right(), kF._LeftReadOnly = kF.Left(), kF._ZeroReadOnly = kF.Zero(), kF._OneReadOnly = kF.One();
-    class QF {
+    ds._V8PerformanceHack = new ds(.5, .5, .5), ds._UpReadOnly = ds.Up(), ds._DownReadOnly = ds.Down(), ds._LeftHandedForwardReadOnly = ds.Forward(!1), ds._RightHandedForwardReadOnly = ds.Forward(!0), ds._LeftHandedBackwardReadOnly = ds.Backward(!1), ds._RightHandedBackwardReadOnly = ds.Backward(!0), ds._RightReadOnly = ds.Right(), ds._LeftReadOnly = ds.Left(), ds._ZeroReadOnly = ds.Zero(), ds._OneReadOnly = ds.One();
+    class os {
       get x() {
         return this._x
       }
-      set x(FF) {
-        this._x = FF, this._isDirty = !0
+      set x(ss) {
+        this._x = ss, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(FF) {
-        this._y = FF, this._isDirty = !0
+      set y(ss) {
+        this._y = ss, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(FF) {
-        this._z = FF, this._isDirty = !0
+      set z(ss) {
+        this._z = ss, this._isDirty = !0
       }
       get w() {
         return this._w
       }
-      set w(FF) {
-        this._w = FF, this._isDirty = !0
+      set w(ss) {
+        this._w = ss, this._isDirty = !0
       }
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this._isDirty = !0, this._x = FF, this._y = cF, this._z = IF, this._w = KF
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this._isDirty = !0, this._x = ss, this._y = Ms, this._z = qs, this._w = Ps
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
@@ -1149,121 +1149,121 @@ export const modules = {
         return "Vector4"
       }
       getHashCode() {
-        let FF = rF(this._x);
-        return FF = 397 * FF ^ rF(this._y), FF = 397 * FF ^ rF(this._z), FF = 397 * FF ^ rF(this._w), FF
+        let ss = zs(this._x);
+        return ss = 397 * ss ^ zs(this._y), ss = 397 * ss ^ zs(this._z), ss = 397 * ss ^ zs(this._w), ss
       }
-      fuF() {
+      mbs() {
         return [this._x, this._y, this._z, this._w]
       }
-      toArray(FF, cF) {
-        return void 0 === cF && (cF = 0), FF[cF] = this._x, FF[cF + 1] = this._y, FF[cF + 2] = this._z, FF[cF + 3] = this._w, this
+      toArray(ss, Ms) {
+        return void 0 === Ms && (Ms = 0), ss[Ms] = this._x, ss[Ms + 1] = this._y, ss[Ms + 2] = this._z, ss[Ms + 3] = this._w, this
       }
-      JG(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return QF.FromArrayToRef(FF, cF, this), this
+      Nz(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return os.FromArrayToRef(ss, Ms, this), this
       }
-      addInPlace(FF) {
-        return this.x += FF._x, this.y += FF._y, this.z += FF._z, this.w += FF._w, this
+      addInPlace(ss) {
+        return this.x += ss._x, this.y += ss._y, this.z += ss._z, this.w += ss._w, this
       }
-      addInPlaceFromFloats(FF, cF, IF, KF) {
-        return this.x += FF, this.y += cF, this.z += IF, this.w += KF, this
+      addInPlaceFromFloats(ss, Ms, qs, Ps) {
+        return this.x += ss, this.y += Ms, this.z += qs, this.w += Ps, this
       }
-      add(FF) {
-        return new QF(this._x + FF.x, this._y + FF.y, this._z + FF.z, this._w + FF.w)
+      add(ss) {
+        return new os(this._x + ss.x, this._y + ss.y, this._z + ss.z, this._w + ss.w)
       }
-      addToRef(FF, cF) {
-        return cF.x = this._x + FF.x, cF.y = this._y + FF.y, cF.z = this._z + FF.z, cF.w = this._w + FF.w, cF
+      addToRef(ss, Ms) {
+        return Ms.x = this._x + ss.x, Ms.y = this._y + ss.y, Ms.z = this._z + ss.z, Ms.w = this._w + ss.w, Ms
       }
-      VoF(FF) {
-        return this.x -= FF.x, this.y -= FF.y, this.z -= FF.z, this.w -= FF.w, this
+      Mzs(ss) {
+        return this.x -= ss.x, this.y -= ss.y, this.z -= ss.z, this.w -= ss.w, this
       }
-      subtract(FF) {
-        return new QF(this._x - FF.x, this._y - FF.y, this._z - FF.z, this._w - FF.w)
+      subtract(ss) {
+        return new os(this._x - ss.x, this._y - ss.y, this._z - ss.z, this._w - ss.w)
       }
-      subtractToRef(FF, cF) {
-        return cF.x = this._x - FF.x, cF.y = this._y - FF.y, cF.z = this._z - FF.z, cF.w = this._w - FF.w, cF
+      subtractToRef(ss, Ms) {
+        return Ms.x = this._x - ss.x, Ms.y = this._y - ss.y, Ms.z = this._z - ss.z, Ms.w = this._w - ss.w, Ms
       }
-      subtractFromFloats(FF, cF, IF, KF) {
-        return new QF(this._x - FF, this._y - cF, this._z - IF, this._w - KF)
+      subtractFromFloats(ss, Ms, qs, Ps) {
+        return new os(this._x - ss, this._y - Ms, this._z - qs, this._w - Ps)
       }
-      subtractFromFloatsToRef(FF, cF, IF, KF, sF) {
-        return sF.x = this._x - FF, sF.y = this._y - cF, sF.z = this._z - IF, sF.w = this._w - KF, sF
+      subtractFromFloatsToRef(ss, Ms, qs, Ps, as) {
+        return as.x = this._x - ss, as.y = this._y - Ms, as.z = this._z - qs, as.w = this._w - Ps, as
       }
-      nY() {
-        return new QF(-this._x, -this._y, -this._z, -this._w)
+      zJ() {
+        return new os(-this._x, -this._y, -this._z, -this._w)
       }
       negateInPlace() {
         return this.x *= -1, this.y *= -1, this.z *= -1, this.w *= -1, this
       }
-      negateToRef(FF) {
-        return FF.x = -this._x, FF.y = -this._y, FF.z = -this._z, FF.w = -this._w, FF
+      negateToRef(ss) {
+        return ss.x = -this._x, ss.y = -this._y, ss.z = -this._z, ss.w = -this._w, ss
       }
-      scaleInPlace(FF) {
-        return this.x *= FF, this.y *= FF, this.z *= FF, this.w *= FF, this
+      scaleInPlace(ss) {
+        return this.x *= ss, this.y *= ss, this.z *= ss, this.w *= ss, this
       }
-      scale(FF) {
-        return new QF(this._x * FF, this._y * FF, this._z * FF, this._w * FF)
+      scale(ss) {
+        return new os(this._x * ss, this._y * ss, this._z * ss, this._w * ss)
       }
-      scaleToRef(FF, cF) {
-        return cF.x = this._x * FF, cF.y = this._y * FF, cF.z = this._z * FF, cF.w = this._w * FF, cF
+      scaleToRef(ss, Ms) {
+        return Ms.x = this._x * ss, Ms.y = this._y * ss, Ms.z = this._z * ss, Ms.w = this._w * ss, Ms
       }
-      scaleAndAddToRef(FF, cF) {
-        return cF.x += this._x * FF, cF.y += this._y * FF, cF.z += this._z * FF, cF.w += this._w * FF, cF
+      scaleAndAddToRef(ss, Ms) {
+        return Ms.x += this._x * ss, Ms.y += this._y * ss, Ms.z += this._z * ss, Ms.w += this._w * ss, Ms
       }
-      equals(FF) {
-        return FF && this._x === FF.x && this._y === FF.y && this._z === FF.z && this._w === FF.w
+      equals(ss) {
+        return ss && this._x === ss.x && this._y === ss.y && this._z === ss.z && this._w === ss.w
       }
-      equalsWithEpsilon(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KF.b;
-        return FF && (0, iF.WithinEpsilon)(this._x, FF.x, cF) && (0, iF.WithinEpsilon)(this._y, FF.y, cF) && (0, iF.WithinEpsilon)(this._z, FF.z, cF) && (0, iF.WithinEpsilon)(this._w, FF.w, cF)
+      equalsWithEpsilon(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ps.c;
+        return ss && (0, gs.WithinEpsilon)(this._x, ss.x, Ms) && (0, gs.WithinEpsilon)(this._y, ss.y, Ms) && (0, gs.WithinEpsilon)(this._z, ss.z, Ms) && (0, gs.WithinEpsilon)(this._w, ss.w, Ms)
       }
-      goF(FF, cF, IF, KF) {
-        return this._x === FF && this._y === cF && this._z === IF && this._w === KF
+      Izs(ss, Ms, qs, Ps) {
+        return this._x === ss && this._y === Ms && this._z === qs && this._w === Ps
       }
-      multiplyInPlace(FF) {
-        return this.x *= FF.x, this.y *= FF.y, this.z *= FF.z, this.w *= FF.w, this
+      multiplyInPlace(ss) {
+        return this.x *= ss.x, this.y *= ss.y, this.z *= ss.z, this.w *= ss.w, this
       }
-      multiply(FF) {
-        return new QF(this._x * FF.x, this._y * FF.y, this._z * FF.z, this._w * FF.w)
+      multiply(ss) {
+        return new os(this._x * ss.x, this._y * ss.y, this._z * ss.z, this._w * ss.w)
       }
-      multiplyToRef(FF, cF) {
-        return cF.x = this._x * FF.x, cF.y = this._y * FF.y, cF.z = this._z * FF.z, cF.w = this._w * FF.w, cF
+      multiplyToRef(ss, Ms) {
+        return Ms.x = this._x * ss.x, Ms.y = this._y * ss.y, Ms.z = this._z * ss.z, Ms.w = this._w * ss.w, Ms
       }
-      multiplyByFloats(FF, cF, IF, KF) {
-        return new QF(this._x * FF, this._y * cF, this._z * IF, this._w * KF)
+      multiplyByFloats(ss, Ms, qs, Ps) {
+        return new os(this._x * ss, this._y * Ms, this._z * qs, this._w * Ps)
       }
-      divide(FF) {
-        return new QF(this._x / FF.x, this._y / FF.y, this._z / FF.z, this._w / FF.w)
+      divide(ss) {
+        return new os(this._x / ss.x, this._y / ss.y, this._z / ss.z, this._w / ss.w)
       }
-      divideToRef(FF, cF) {
-        return cF.x = this._x / FF.x, cF.y = this._y / FF.y, cF.z = this._z / FF.z, cF.w = this._w / FF.w, cF
+      divideToRef(ss, Ms) {
+        return Ms.x = this._x / ss.x, Ms.y = this._y / ss.y, Ms.z = this._z / ss.z, Ms.w = this._w / ss.w, Ms
       }
-      divideInPlace(FF) {
-        return this.divideToRef(FF, this)
+      divideInPlace(ss) {
+        return this.divideToRef(ss, this)
       }
-      minimizeInPlace(FF) {
-        return FF.x < this._x && (this.x = FF.x), FF.y < this._y && (this.y = FF.y), FF.z < this._z && (this.z = FF.z), FF.w < this._w && (this.w = FF.w), this
+      minimizeInPlace(ss) {
+        return ss.x < this._x && (this.x = ss.x), ss.y < this._y && (this.y = ss.y), ss.z < this._z && (this.z = ss.z), ss.w < this._w && (this.w = ss.w), this
       }
-      maximizeInPlace(FF) {
-        return FF.x > this._x && (this.x = FF.x), FF.y > this._y && (this.y = FF.y), FF.z > this._z && (this.z = FF.z), FF.w > this._w && (this.w = FF.w), this
+      maximizeInPlace(ss) {
+        return ss.x > this._x && (this.x = ss.x), ss.y > this._y && (this.y = ss.y), ss.z > this._z && (this.z = ss.z), ss.w > this._w && (this.w = ss.w), this
       }
-      minimizeInPlaceFromFloats(FF, cF, IF, KF) {
-        return this.x = Math.min(FF, this._x), this.y = Math.min(cF, this._y), this.z = Math.min(IF, this._z), this.w = Math.min(KF, this._w), this
+      minimizeInPlaceFromFloats(ss, Ms, qs, Ps) {
+        return this.x = Math.min(ss, this._x), this.y = Math.min(Ms, this._y), this.z = Math.min(qs, this._z), this.w = Math.min(Ps, this._w), this
       }
-      maximizeInPlaceFromFloats(FF, cF, IF, KF) {
-        return this.x = Math.max(FF, this._x), this.y = Math.max(cF, this._y), this.z = Math.max(IF, this._z), this.w = Math.max(KF, this._w), this
+      maximizeInPlaceFromFloats(ss, Ms, qs, Ps) {
+        return this.x = Math.max(ss, this._x), this.y = Math.max(Ms, this._y), this.z = Math.max(qs, this._z), this.w = Math.max(Ps, this._w), this
       }
-      floorToRef(FF) {
-        return FF.x = Math.floor(this._x), FF.y = Math.floor(this._y), FF.z = Math.floor(this._z), FF.w = Math.floor(this._w), FF
+      floorToRef(ss) {
+        return ss.x = Math.floor(this._x), ss.y = Math.floor(this._y), ss.z = Math.floor(this._z), ss.w = Math.floor(this._w), ss
       }
       floor() {
-        return new QF(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
+        return new os(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
       }
-      fractToRef(FF) {
-        return FF.x = this._x - Math.floor(this._x), FF.y = this._y - Math.floor(this._y), FF.z = this._z - Math.floor(this._z), FF.w = this._w - Math.floor(this._w), FF
+      fractToRef(ss) {
+        return ss.x = this._x - Math.floor(this._x), ss.y = this._y - Math.floor(this._y), ss.z = this._z - Math.floor(this._z), ss.w = this._w - Math.floor(this._w), ss
       }
       fract() {
-        return new QF(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
+        return new os(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
       }
       length() {
         return Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w)
@@ -1274,176 +1274,176 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(FF) {
-        return 0 === FF || 1 === FF ? this : this.scaleInPlace(1 / FF)
+      normalizeFromLength(ss) {
+        return 0 === ss || 1 === ss ? this : this.scaleInPlace(1 / ss)
       }
       normalizeToNew() {
-        return this.normalizeToRef(new QF)
+        return this.normalizeToRef(new os)
       }
-      normalizeToRef(FF) {
-        const cF = this.length();
-        return 0 === cF || 1 === cF ? (FF.x = this._x, FF.y = this._y, FF.z = this._z, FF.w = this._w, FF) : this.scaleToRef(1 / cF, FF)
+      normalizeToRef(ss) {
+        const Ms = this.length();
+        return 0 === Ms || 1 === Ms ? (ss.x = this._x, ss.y = this._y, ss.z = this._z, ss.w = this._w, ss) : this.scaleToRef(1 / Ms, ss)
       }
       toVector3() {
-        return new kF(this._x, this._y, this._z)
+        return new ds(this._x, this._y, this._z)
       }
       clone() {
-        return new QF(this._x, this._y, this._z, this._w)
+        return new os(this._x, this._y, this._z, this._w)
       }
-      vy(FF) {
-        return this.x = FF.x, this.y = FF.y, this.z = FF.z, this.w = FF.w, this
+      uL(ss) {
+        return this.x = ss.x, this.y = ss.y, this.z = ss.z, this.w = ss.w, this
       }
-      gIF(FF, cF, IF, KF) {
-        return this.x = FF, this.y = cF, this.z = IF, this.w = KF, this
+      BPs(ss, Ms, qs, Ps) {
+        return this.x = ss, this.y = Ms, this.z = qs, this.w = Ps, this
       }
-      set(FF, cF, IF, KF) {
-        return this.gIF(FF, cF, IF, KF)
+      set(ss, Ms, qs, Ps) {
+        return this.BPs(ss, Ms, qs, Ps)
       }
-      RIF(FF) {
-        return this.x = this.y = this.z = this.w = FF, this
+      lqs(ss) {
+        return this.x = this.y = this.z = this.w = ss, this
       }
-      dot(FF) {
-        return this._x * FF.x + this._y * FF.y + this._z * FF.z + this._w * FF.w
+      dot(ss) {
+        return this._x * ss.x + this._y * ss.y + this._z * ss.z + this._w * ss.w
       }
-      static FromArray(FF, cF) {
-        return cF || (cF = 0), new QF(FF[cF], FF[cF + 1], FF[cF + 2], FF[cF + 3])
+      static FromArray(ss, Ms) {
+        return Ms || (Ms = 0), new os(ss[Ms], ss[Ms + 1], ss[Ms + 2], ss[Ms + 3])
       }
-      static FromArrayToRef(FF, cF, IF) {
-        return IF.x = FF[cF], IF.y = FF[cF + 1], IF.z = FF[cF + 2], IF.w = FF[cF + 3], IF
+      static FromArrayToRef(ss, Ms, qs) {
+        return qs.x = ss[Ms], qs.y = ss[Ms + 1], qs.z = ss[Ms + 2], qs.w = ss[Ms + 3], qs
       }
-      static FromFloatArrayToRef(FF, cF, IF) {
-        return QF.FromArrayToRef(FF, cF, IF), IF
+      static FromFloatArrayToRef(ss, Ms, qs) {
+        return os.FromArrayToRef(ss, Ms, qs), qs
       }
-      static FromFloatsToRef(FF, cF, IF, KF, sF) {
-        return sF.x = FF, sF.y = cF, sF.z = IF, sF.w = KF, sF
+      static FromFloatsToRef(ss, Ms, qs, Ps, as) {
+        return as.x = ss, as.y = Ms, as.z = qs, as.w = Ps, as
       }
       static Zero() {
-        return new QF(0, 0, 0, 0)
+        return new os(0, 0, 0, 0)
       }
       static One() {
-        return new QF(1, 1, 1, 1)
+        return new os(1, 1, 1, 1)
       }
       static Random() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new QF((0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new os((0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms))
       }
       static RandomToRef() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          IF = arguments.length > 2 ? arguments[2] : void 0;
-        return IF.x = (0, iF.RandomRange)(FF, cF), IF.y = (0, iF.RandomRange)(FF, cF), IF.z = (0, iF.RandomRange)(FF, cF), IF.w = (0, iF.RandomRange)(FF, cF), IF
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          qs = arguments.length > 2 ? arguments[2] : void 0;
+        return qs.x = (0, gs.RandomRange)(ss, Ms), qs.y = (0, gs.RandomRange)(ss, Ms), qs.z = (0, gs.RandomRange)(ss, Ms), qs.w = (0, gs.RandomRange)(ss, Ms), qs
       }
-      static Clamp(FF, cF, IF) {
-        return QF.ClampToRef(FF, cF, IF, new QF)
+      static Clamp(ss, Ms, qs) {
+        return os.ClampToRef(ss, Ms, qs, new os)
       }
-      static ClampToRef(FF, cF, IF, KF) {
-        return KF.x = (0, iF.Clamp)(FF.x, cF.x, IF.x), KF.y = (0, iF.Clamp)(FF.y, cF.y, IF.y), KF.z = (0, iF.Clamp)(FF.z, cF.z, IF.z), KF.w = (0, iF.Clamp)(FF.w, cF.w, IF.w), KF
+      static ClampToRef(ss, Ms, qs, Ps) {
+        return Ps.x = (0, gs.Clamp)(ss.x, Ms.x, qs.x), Ps.y = (0, gs.Clamp)(ss.y, Ms.y, qs.y), Ps.z = (0, gs.Clamp)(ss.z, Ms.z, qs.z), Ps.w = (0, gs.Clamp)(ss.w, Ms.w, qs.w), Ps
       }
-      static CheckExtends(FF, cF, IF) {
-        cF.minimizeInPlace(FF), IF.maximizeInPlace(FF)
+      static CheckExtends(ss, Ms, qs) {
+        Ms.minimizeInPlace(ss), qs.maximizeInPlace(ss)
       }
       static get ZeroReadOnly() {
-        return QF._ZeroReadOnly
+        return os._ZeroReadOnly
       }
-      static Normalize(FF) {
-        return QF.NormalizeToRef(FF, new QF)
+      static Normalize(ss) {
+        return os.NormalizeToRef(ss, new os)
       }
-      static NormalizeToRef(FF, cF) {
-        return FF.normalizeToRef(cF), cF
+      static NormalizeToRef(ss, Ms) {
+        return ss.normalizeToRef(Ms), Ms
       }
-      static Minimize(FF, cF) {
-        const IF = new QF;
-        return IF.vy(FF), IF.minimizeInPlace(cF), IF
+      static Minimize(ss, Ms) {
+        const qs = new os;
+        return qs.uL(ss), qs.minimizeInPlace(Ms), qs
       }
-      static Maximize(FF, cF) {
-        const IF = new QF;
-        return IF.vy(FF), IF.maximizeInPlace(cF), IF
+      static Maximize(ss, Ms) {
+        const qs = new os;
+        return qs.uL(ss), qs.maximizeInPlace(Ms), qs
       }
-      static Distance(FF, cF) {
-        return Math.sqrt(QF.DistanceSquared(FF, cF))
+      static Distance(ss, Ms) {
+        return Math.sqrt(os.DistanceSquared(ss, Ms))
       }
-      static DistanceSquared(FF, cF) {
-        const IF = FF.x - cF.x,
-          KF = FF.y - cF.y,
-          sF = FF.z - cF.z,
-          AF = FF.w - cF.w;
-        return IF * IF + KF * KF + sF * sF + AF * AF
+      static DistanceSquared(ss, Ms) {
+        const qs = ss.x - Ms.x,
+          Ps = ss.y - Ms.y,
+          as = ss.z - Ms.z,
+          Ys = ss.w - Ms.w;
+        return qs * qs + Ps * Ps + as * as + Ys * Ys
       }
-      static Center(FF, cF) {
-        return QF.CenterToRef(FF, cF, new QF)
+      static Center(ss, Ms) {
+        return os.CenterToRef(ss, Ms, new os)
       }
-      static CenterToRef(FF, cF, IF) {
-        return IF.x = (FF.x + cF.x) / 2, IF.y = (FF.y + cF.y) / 2, IF.z = (FF.z + cF.z) / 2, IF.w = (FF.w + cF.w) / 2, IF
+      static CenterToRef(ss, Ms, qs) {
+        return qs.x = (ss.x + Ms.x) / 2, qs.y = (ss.y + Ms.y) / 2, qs.z = (ss.z + Ms.z) / 2, qs.w = (ss.w + Ms.w) / 2, qs
       }
-      static TransformCoordinates(FF, cF) {
-        return QF.TransformCoordinatesToRef(FF, cF, new QF)
+      static TransformCoordinates(ss, Ms) {
+        return os.TransformCoordinatesToRef(ss, Ms, new os)
       }
-      static TransformCoordinatesToRef(FF, cF, IF) {
-        return QF.TransformCoordinatesFromFloatsToRef(FF._x, FF._y, FF._z, cF, IF), IF
+      static TransformCoordinatesToRef(ss, Ms, qs) {
+        return os.TransformCoordinatesFromFloatsToRef(ss._x, ss._y, ss._z, Ms, qs), qs
       }
-      static TransformCoordinatesFromFloatsToRef(FF, cF, IF, KF, sF) {
-        const AF = KF.m,
-          uF = FF * AF[0] + cF * AF[4] + IF * AF[8] + AF[12],
-          iF = FF * AF[1] + cF * AF[5] + IF * AF[9] + AF[13],
-          bF = FF * AF[2] + cF * AF[6] + IF * AF[10] + AF[14],
-          oF = FF * AF[3] + cF * AF[7] + IF * AF[11] + AF[15];
-        return sF.x = uF, sF.y = iF, sF.z = bF, sF.w = oF, sF
+      static TransformCoordinatesFromFloatsToRef(ss, Ms, qs, Ps, as) {
+        const Ys = Ps.m,
+          bs = ss * Ys[0] + Ms * Ys[4] + qs * Ys[8] + Ys[12],
+          gs = ss * Ys[1] + Ms * Ys[5] + qs * Ys[9] + Ys[13],
+          vs = ss * Ys[2] + Ms * Ys[6] + qs * Ys[10] + Ys[14],
+          Fs = ss * Ys[3] + Ms * Ys[7] + qs * Ys[11] + Ys[15];
+        return as.x = bs, as.y = gs, as.z = vs, as.w = Fs, as
       }
-      static TransformNormal(FF, cF) {
-        return QF.TransformNormalToRef(FF, cF, new QF)
+      static TransformNormal(ss, Ms) {
+        return os.TransformNormalToRef(ss, Ms, new os)
       }
-      static TransformNormalToRef(FF, cF, IF) {
-        const KF = cF.m,
-          sF = FF.x * KF[0] + FF.y * KF[4] + FF.z * KF[8],
-          AF = FF.x * KF[1] + FF.y * KF[5] + FF.z * KF[9],
-          uF = FF.x * KF[2] + FF.y * KF[6] + FF.z * KF[10];
-        return IF.x = sF, IF.y = AF, IF.z = uF, IF.w = FF.w, IF
+      static TransformNormalToRef(ss, Ms, qs) {
+        const Ps = Ms.m,
+          as = ss.x * Ps[0] + ss.y * Ps[4] + ss.z * Ps[8],
+          Ys = ss.x * Ps[1] + ss.y * Ps[5] + ss.z * Ps[9],
+          bs = ss.x * Ps[2] + ss.y * Ps[6] + ss.z * Ps[10];
+        return qs.x = as, qs.y = Ys, qs.z = bs, qs.w = ss.w, qs
       }
-      static TransformNormalFromFloatsToRef(FF, cF, IF, KF, sF, AF) {
-        const uF = sF.m;
-        return AF.x = FF * uF[0] + cF * uF[4] + IF * uF[8], AF.y = FF * uF[1] + cF * uF[5] + IF * uF[9], AF.z = FF * uF[2] + cF * uF[6] + IF * uF[10], AF.w = KF, AF
+      static TransformNormalFromFloatsToRef(ss, Ms, qs, Ps, as, Ys) {
+        const bs = as.m;
+        return Ys.x = ss * bs[0] + Ms * bs[4] + qs * bs[8], Ys.y = ss * bs[1] + Ms * bs[5] + qs * bs[9], Ys.z = ss * bs[2] + Ms * bs[6] + qs * bs[10], Ys.w = Ps, Ys
       }
-      static FromVector3(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new QF(FF._x, FF._y, FF._z, cF)
+      static FromVector3(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new os(ss._x, ss._y, ss._z, Ms)
       }
-      static Dot(FF, cF) {
-        return FF.x * cF.x + FF.y * cF.y + FF.z * cF.z + FF.w * cF.w
+      static Dot(ss, Ms) {
+        return ss.x * Ms.x + ss.y * Ms.y + ss.z * Ms.z + ss.w * Ms.w
       }
     }
-    QF._V8PerformanceHack = new QF(.5, .5, .5, .5), QF._ZeroReadOnly = QF.Zero();
-    class YF {
+    os._V8PerformanceHack = new os(.5, .5, .5, .5), os._ZeroReadOnly = os.Zero();
+    class Bs {
       get x() {
         return this._x
       }
-      set x(FF) {
-        this._x = FF, this._isDirty = !0
+      set x(ss) {
+        this._x = ss, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(FF) {
-        this._y = FF, this._isDirty = !0
+      set y(ss) {
+        this._y = ss, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(FF) {
-        this._z = FF, this._isDirty = !0
+      set z(ss) {
+        this._z = ss, this._isDirty = !0
       }
       get w() {
         return this._w
       }
-      set w(FF) {
-        this._w = FF, this._isDirty = !0
+      set w(ss) {
+        this._w = ss, this._isDirty = !0
       }
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this._isDirty = !0, this._x = FF, this._y = cF, this._z = IF, this._w = KF
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this._isDirty = !0, this._x = ss, this._y = Ms, this._z = qs, this._w = Ps
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
@@ -1452,109 +1452,109 @@ export const modules = {
         return "Quaternion"
       }
       getHashCode() {
-        let FF = rF(this._x);
-        return FF = 397 * FF ^ rF(this._y), FF = 397 * FF ^ rF(this._z), FF = 397 * FF ^ rF(this._w), FF
+        let ss = zs(this._x);
+        return ss = 397 * ss ^ zs(this._y), ss = 397 * ss ^ zs(this._z), ss = 397 * ss ^ zs(this._w), ss
       }
-      fuF() {
+      mbs() {
         return [this._x, this._y, this._z, this._w]
       }
-      toArray(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return FF[cF] = this._x, FF[cF + 1] = this._y, FF[cF + 2] = this._z, FF[cF + 3] = this._w, this
+      toArray(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ss[Ms] = this._x, ss[Ms + 1] = this._y, ss[Ms + 2] = this._z, ss[Ms + 3] = this._w, this
       }
-      JG(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return YF.FromArrayToRef(FF, cF, this)
+      Nz(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Bs.FromArrayToRef(ss, Ms, this)
       }
-      equals(FF) {
-        return FF && this._x === FF._x && this._y === FF._y && this._z === FF._z && this._w === FF._w
+      equals(ss) {
+        return ss && this._x === ss._x && this._y === ss._y && this._z === ss._z && this._w === ss._w
       }
-      equalsWithEpsilon(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KF.b;
-        return FF && (0, iF.WithinEpsilon)(this._x, FF._x, cF) && (0, iF.WithinEpsilon)(this._y, FF._y, cF) && (0, iF.WithinEpsilon)(this._z, FF._z, cF) && (0, iF.WithinEpsilon)(this._w, FF._w, cF)
+      equalsWithEpsilon(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ps.c;
+        return ss && (0, gs.WithinEpsilon)(this._x, ss._x, Ms) && (0, gs.WithinEpsilon)(this._y, ss._y, Ms) && (0, gs.WithinEpsilon)(this._z, ss._z, Ms) && (0, gs.WithinEpsilon)(this._w, ss._w, Ms)
       }
-      isApprox(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KF.b;
-        return FF && ((0, iF.WithinEpsilon)(this._x, FF._x, cF) && (0, iF.WithinEpsilon)(this._y, FF._y, cF) && (0, iF.WithinEpsilon)(this._z, FF._z, cF) && (0, iF.WithinEpsilon)(this._w, FF._w, cF) || (0, iF.WithinEpsilon)(this._x, -FF._x, cF) && (0, iF.WithinEpsilon)(this._y, -FF._y, cF) && (0, iF.WithinEpsilon)(this._z, -FF._z, cF) && (0, iF.WithinEpsilon)(this._w, -FF._w, cF))
+      isApprox(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ps.c;
+        return ss && ((0, gs.WithinEpsilon)(this._x, ss._x, Ms) && (0, gs.WithinEpsilon)(this._y, ss._y, Ms) && (0, gs.WithinEpsilon)(this._z, ss._z, Ms) && (0, gs.WithinEpsilon)(this._w, ss._w, Ms) || (0, gs.WithinEpsilon)(this._x, -ss._x, Ms) && (0, gs.WithinEpsilon)(this._y, -ss._y, Ms) && (0, gs.WithinEpsilon)(this._z, -ss._z, Ms) && (0, gs.WithinEpsilon)(this._w, -ss._w, Ms))
       }
       clone() {
-        return new YF(this._x, this._y, this._z, this._w)
+        return new Bs(this._x, this._y, this._z, this._w)
       }
-      vy(FF) {
-        return this._x = FF._x, this._y = FF._y, this._z = FF._z, this._w = FF._w, this._isDirty = !0, this
+      uL(ss) {
+        return this._x = ss._x, this._y = ss._y, this._z = ss._z, this._w = ss._w, this._isDirty = !0, this
       }
-      gIF(FF, cF, IF, KF) {
-        return this._x = FF, this._y = cF, this._z = IF, this._w = KF, this._isDirty = !0, this
+      BPs(ss, Ms, qs, Ps) {
+        return this._x = ss, this._y = Ms, this._z = qs, this._w = Ps, this._isDirty = !0, this
       }
-      set(FF, cF, IF, KF) {
-        return this.gIF(FF, cF, IF, KF)
+      set(ss, Ms, qs, Ps) {
+        return this.BPs(ss, Ms, qs, Ps)
       }
-      RIF(FF) {
-        return this.gIF(FF, FF, FF, FF)
+      lqs(ss) {
+        return this.BPs(ss, ss, ss, ss)
       }
-      add(FF) {
-        return new YF(this._x + FF._x, this._y + FF._y, this._z + FF._z, this._w + FF._w)
+      add(ss) {
+        return new Bs(this._x + ss._x, this._y + ss._y, this._z + ss._z, this._w + ss._w)
       }
-      addInPlace(FF) {
-        return this._x += FF._x, this._y += FF._y, this._z += FF._z, this._w += FF._w, this._isDirty = !0, this
+      addInPlace(ss) {
+        return this._x += ss._x, this._y += ss._y, this._z += ss._z, this._w += ss._w, this._isDirty = !0, this
       }
-      addToRef(FF, cF) {
-        return cF._x = this._x + FF._x, cF._y = this._y + FF._y, cF._z = this._z + FF._z, cF._w = this._w + FF._w, cF._isDirty = !0, cF
+      addToRef(ss, Ms) {
+        return Ms._x = this._x + ss._x, Ms._y = this._y + ss._y, Ms._z = this._z + ss._z, Ms._w = this._w + ss._w, Ms._isDirty = !0, Ms
       }
-      addInPlaceFromFloats(FF, cF, IF, KF) {
-        return this._x += FF, this._y += cF, this._z += IF, this._w += KF, this._isDirty = !0, this
+      addInPlaceFromFloats(ss, Ms, qs, Ps) {
+        return this._x += ss, this._y += Ms, this._z += qs, this._w += Ps, this._isDirty = !0, this
       }
-      subtractToRef(FF, cF) {
-        return cF._x = this._x - FF._x, cF._y = this._y - FF._y, cF._z = this._z - FF._z, cF._w = this._w - FF._w, cF._isDirty = !0, cF
+      subtractToRef(ss, Ms) {
+        return Ms._x = this._x - ss._x, Ms._y = this._y - ss._y, Ms._z = this._z - ss._z, Ms._w = this._w - ss._w, Ms._isDirty = !0, Ms
       }
-      subtractFromFloats(FF, cF, IF, KF) {
-        return this.subtractFromFloatsToRef(FF, cF, IF, KF, new YF)
+      subtractFromFloats(ss, Ms, qs, Ps) {
+        return this.subtractFromFloatsToRef(ss, Ms, qs, Ps, new Bs)
       }
-      subtractFromFloatsToRef(FF, cF, IF, KF, sF) {
-        return sF._x = this._x - FF, sF._y = this._y - cF, sF._z = this._z - IF, sF._w = this._w - KF, sF._isDirty = !0, sF
+      subtractFromFloatsToRef(ss, Ms, qs, Ps, as) {
+        return as._x = this._x - ss, as._y = this._y - Ms, as._z = this._z - qs, as._w = this._w - Ps, as._isDirty = !0, as
       }
-      subtract(FF) {
-        return new YF(this._x - FF._x, this._y - FF._y, this._z - FF._z, this._w - FF._w)
+      subtract(ss) {
+        return new Bs(this._x - ss._x, this._y - ss._y, this._z - ss._z, this._w - ss._w)
       }
-      VoF(FF) {
-        return this._x -= FF._x, this._y -= FF._y, this._z -= FF._z, this._w -= FF._w, this._isDirty = !0, this
+      Mzs(ss) {
+        return this._x -= ss._x, this._y -= ss._y, this._z -= ss._z, this._w -= ss._w, this._isDirty = !0, this
       }
-      scale(FF) {
-        return new YF(this._x * FF, this._y * FF, this._z * FF, this._w * FF)
+      scale(ss) {
+        return new Bs(this._x * ss, this._y * ss, this._z * ss, this._w * ss)
       }
-      scaleToRef(FF, cF) {
-        return cF._x = this._x * FF, cF._y = this._y * FF, cF._z = this._z * FF, cF._w = this._w * FF, cF._isDirty = !0, cF
+      scaleToRef(ss, Ms) {
+        return Ms._x = this._x * ss, Ms._y = this._y * ss, Ms._z = this._z * ss, Ms._w = this._w * ss, Ms._isDirty = !0, Ms
       }
-      scaleInPlace(FF) {
-        return this._x *= FF, this._y *= FF, this._z *= FF, this._w *= FF, this._isDirty = !0, this
+      scaleInPlace(ss) {
+        return this._x *= ss, this._y *= ss, this._z *= ss, this._w *= ss, this._isDirty = !0, this
       }
-      scaleAndAddToRef(FF, cF) {
-        return cF._x += this._x * FF, cF._y += this._y * FF, cF._z += this._z * FF, cF._w += this._w * FF, cF._isDirty = !0, cF
+      scaleAndAddToRef(ss, Ms) {
+        return Ms._x += this._x * ss, Ms._y += this._y * ss, Ms._z += this._z * ss, Ms._w += this._w * ss, Ms._isDirty = !0, Ms
       }
-      multiply(FF) {
-        const cF = new YF(0, 0, 0, 1);
-        return this.multiplyToRef(FF, cF), cF
+      multiply(ss) {
+        const Ms = new Bs(0, 0, 0, 1);
+        return this.multiplyToRef(ss, Ms), Ms
       }
-      multiplyToRef(FF, cF) {
-        const IF = this._x * FF._w + this._y * FF._z - this._z * FF._y + this._w * FF._x,
-          KF = -this._x * FF._z + this._y * FF._w + this._z * FF._x + this._w * FF._y,
-          sF = this._x * FF._y - this._y * FF._x + this._z * FF._w + this._w * FF._z,
-          AF = -this._x * FF._x - this._y * FF._y - this._z * FF._z + this._w * FF._w;
-        return cF.gIF(IF, KF, sF, AF), cF
+      multiplyToRef(ss, Ms) {
+        const qs = this._x * ss._w + this._y * ss._z - this._z * ss._y + this._w * ss._x,
+          Ps = -this._x * ss._z + this._y * ss._w + this._z * ss._x + this._w * ss._y,
+          as = this._x * ss._y - this._y * ss._x + this._z * ss._w + this._w * ss._z,
+          Ys = -this._x * ss._x - this._y * ss._y - this._z * ss._z + this._w * ss._w;
+        return Ms.BPs(qs, Ps, as, Ys), Ms
       }
-      multiplyInPlace(FF) {
-        return this.multiplyToRef(FF, this)
+      multiplyInPlace(ss) {
+        return this.multiplyToRef(ss, this)
       }
-      multiplyByFloats(FF, cF, IF, KF) {
-        return this._x *= FF, this._y *= cF, this._z *= IF, this._w *= KF, this._isDirty = !0, this
+      multiplyByFloats(ss, Ms, qs, Ps) {
+        return this._x *= ss, this._y *= Ms, this._z *= qs, this._w *= Ps, this._isDirty = !0, this
       }
-      divide(FF) {
+      divide(ss) {
         throw new ReferenceError("Can not divide a quaternion")
       }
-      divideToRef(FF, cF) {
+      divideToRef(ss, Ms) {
         throw new ReferenceError("Can not divide a quaternion")
       }
-      divideInPlace(FF) {
+      divideInPlace(ss) {
         throw new ReferenceError("Can not divide a quaternion")
       }
       minimizeInPlace() {
@@ -1569,48 +1569,48 @@ export const modules = {
       maximizeInPlaceFromFloats() {
         throw new ReferenceError("Can not maximize a quaternion")
       }
-      nY() {
-        return this.negateToRef(new YF)
+      zJ() {
+        return this.negateToRef(new Bs)
       }
       negateInPlace() {
         return this._x = -this._x, this._y = -this._y, this._z = -this._z, this._w = -this._w, this._isDirty = !0, this
       }
-      negateToRef(FF) {
-        return FF._x = -this._x, FF._y = -this._y, FF._z = -this._z, FF._w = -this._w, FF._isDirty = !0, FF
+      negateToRef(ss) {
+        return ss._x = -this._x, ss._y = -this._y, ss._z = -this._z, ss._w = -this._w, ss._isDirty = !0, ss
       }
-      goF(FF, cF, IF, KF) {
-        return this._x === FF && this._y === cF && this._z === IF && this._w === KF
+      Izs(ss, Ms, qs, Ps) {
+        return this._x === ss && this._y === Ms && this._z === qs && this._w === Ps
       }
-      floorToRef(FF) {
+      floorToRef(ss) {
         throw new ReferenceError("Can not floor a quaternion")
       }
       floor() {
         throw new ReferenceError("Can not floor a quaternion")
       }
-      fractToRef(FF) {
+      fractToRef(ss) {
         throw new ReferenceError("Can not fract a quaternion")
       }
       fract() {
         throw new ReferenceError("Can not fract a quaternion")
       }
-      conjugateToRef(FF) {
-        return FF.gIF(-this._x, -this._y, -this._z, this._w), FF
+      conjugateToRef(ss) {
+        return ss.BPs(-this._x, -this._y, -this._z, this._w), ss
       }
       conjugateInPlace() {
         return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
       }
       conjugate() {
-        return new YF(-this._x, -this._y, -this._z, this._w)
+        return new Bs(-this._x, -this._y, -this._z, this._w)
       }
       invert() {
-        const FF = this.conjugate(),
-          cF = this.lengthSquared();
-        return 0 == cF || 1 == cF || FF.scaleInPlace(1 / cF), FF
+        const ss = this.conjugate(),
+          Ms = this.lengthSquared();
+        return 0 == Ms || 1 == Ms || ss.scaleInPlace(1 / Ms), ss
       }
       invertInPlace() {
         this.conjugateInPlace();
-        const FF = this.lengthSquared();
-        return 0 == FF || 1 == FF || this.scaleInPlace(1 / FF), this
+        const ss = this.lengthSquared();
+        return 0 == ss || 1 == ss || this.scaleInPlace(1 / ss), this
       }
       lengthSquared() {
         return this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w
@@ -1621,266 +1621,266 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(FF) {
-        return 0 === FF || 1 === FF ? this : this.scaleInPlace(1 / FF)
+      normalizeFromLength(ss) {
+        return 0 === ss || 1 === ss ? this : this.scaleInPlace(1 / ss)
       }
       normalizeToNew() {
-        const FF = new YF(0, 0, 0, 1);
-        return this.normalizeToRef(FF), FF
+        const ss = new Bs(0, 0, 0, 1);
+        return this.normalizeToRef(ss), ss
       }
-      normalizeToRef(FF) {
-        const cF = this.length();
-        return 0 === cF || 1 === cF ? FF.gIF(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / cF, FF)
+      normalizeToRef(ss) {
+        const Ms = this.length();
+        return 0 === Ms || 1 === Ms ? ss.BPs(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / Ms, ss)
       }
       toEulerAngles() {
-        const FF = kF.Zero();
-        return this.toEulerAnglesToRef(FF), FF
+        const ss = ds.Zero();
+        return this.toEulerAnglesToRef(ss), ss
       }
-      toEulerAnglesToRef(FF) {
-        const cF = this._z,
-          IF = this._x,
-          KF = this._y,
-          sF = this._w,
-          AF = KF * cF - IF * sF,
-          uF = .4999999;
-        if (AF < -uF) FF._y = 2 * Math.atan2(KF, sF), FF._x = Math.PI / 2, FF._z = 0, FF._isDirty = !0;
-        else if (AF > uF) FF._y = 2 * Math.atan2(KF, sF), FF._x = -Math.PI / 2, FF._z = 0, FF._isDirty = !0;
+      toEulerAnglesToRef(ss) {
+        const Ms = this._z,
+          qs = this._x,
+          Ps = this._y,
+          as = this._w,
+          Ys = Ps * Ms - qs * as,
+          bs = .4999999;
+        if (Ys < -bs) ss._y = 2 * Math.atan2(Ps, as), ss._x = Math.PI / 2, ss._z = 0, ss._isDirty = !0;
+        else if (Ys > bs) ss._y = 2 * Math.atan2(Ps, as), ss._x = -Math.PI / 2, ss._z = 0, ss._isDirty = !0;
         else {
-          const uF = sF * sF,
-            iF = cF * cF,
-            bF = IF * IF,
-            oF = KF * KF;
-          FF._z = Math.atan2(2 * (IF * KF + cF * sF), -iF - bF + oF + uF), FF._x = Math.asin(-2 * AF), FF._y = Math.atan2(2 * (cF * IF + KF * sF), iF - bF - oF + uF), FF._isDirty = !0
+          const bs = as * as,
+            gs = Ms * Ms,
+            vs = qs * qs,
+            Fs = Ps * Ps;
+          ss._z = Math.atan2(2 * (qs * Ps + Ms * as), -gs - vs + Fs + bs), ss._x = Math.asin(-2 * Ys), ss._y = Math.atan2(2 * (Ms * qs + Ps * as), gs - vs - Fs + bs), ss._isDirty = !0
         }
-        return FF
+        return ss
       }
-      toAlphaBetaGammaToRef(FF) {
-        const cF = this._z,
-          IF = this._x,
-          KF = this._y,
-          sF = this._w,
-          AF = Math.sqrt(IF * IF + KF * KF),
-          uF = Math.sqrt(cF * cF + sF * sF),
-          iF = 2 * Math.atan2(AF, uF),
-          bF = 2 * Math.atan2(cF, sF),
-          oF = 2 * Math.atan2(KF, IF),
-          rF = (bF + oF) / 2,
-          GF = (bF - oF) / 2;
-        return FF.set(GF, iF, rF), FF
+      toAlphaBetaGammaToRef(ss) {
+        const Ms = this._z,
+          qs = this._x,
+          Ps = this._y,
+          as = this._w,
+          Ys = Math.sqrt(qs * qs + Ps * Ps),
+          bs = Math.sqrt(Ms * Ms + as * as),
+          gs = 2 * Math.atan2(Ys, bs),
+          vs = 2 * Math.atan2(Ms, as),
+          Fs = 2 * Math.atan2(Ps, qs),
+          zs = (vs + Fs) / 2,
+          Xs = (vs - Fs) / 2;
+        return ss.set(Xs, gs, zs), ss
       }
-      toRotationMatrix(FF) {
-        return zF.FromQuaternionToRef(this, FF), FF
+      toRotationMatrix(ss) {
+        return Os.FromQuaternionToRef(this, ss), ss
       }
-      fromRotationMatrix(FF) {
-        return YF.FromRotationMatrixToRef(FF, this), this
+      fromRotationMatrix(ss) {
+        return Bs.FromRotationMatrixToRef(ss, this), this
       }
-      dot(FF) {
-        return this._x * FF._x + this._y * FF._y + this._z * FF._z + this._w * FF._w
+      dot(ss) {
+        return this._x * ss._x + this._y * ss._y + this._z * ss._z + this._w * ss._w
       }
       toAxisAngle() {
-        const FF = kF.Zero();
+        const ss = ds.Zero();
         return {
-          axis: FF,
-          angle: this.toAxisAngleToRef(FF)
+          axis: ss,
+          angle: this.toAxisAngleToRef(ss)
         }
       }
-      toAxisAngleToRef(FF) {
-        let cF;
-        const IF = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
-          KF = this._w;
-        return IF > 0 ? (cF = 2 * Math.atan2(IF, KF), FF.set(this._x / IF, this._y / IF, this._z / IF)) : (cF = 0, FF.set(1, 0, 0)), cF
+      toAxisAngleToRef(ss) {
+        let Ms;
+        const qs = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
+          Ps = this._w;
+        return qs > 0 ? (Ms = 2 * Math.atan2(qs, Ps), ss.set(this._x / qs, this._y / qs, this._z / qs)) : (Ms = 0, ss.set(1, 0, 0)), Ms
       }
-      static FromRotationMatrix(FF) {
-        const cF = new YF;
-        return YF.FromRotationMatrixToRef(FF, cF), cF
+      static FromRotationMatrix(ss) {
+        const Ms = new Bs;
+        return Bs.FromRotationMatrixToRef(ss, Ms), Ms
       }
-      static FromRotationMatrixToRef(FF, cF) {
-        const IF = FF.m,
-          KF = IF[0],
-          sF = IF[4],
-          AF = IF[8],
-          uF = IF[1],
-          iF = IF[5],
-          bF = IF[9],
-          oF = IF[2],
-          rF = IF[6],
-          GF = IF[10],
-          kF = KF + iF + GF;
-        let QF;
-        return kF > 0 ? (QF = .5 / Math.sqrt(kF + 1), cF._w = .25 / QF, cF._x = (rF - bF) * QF, cF._y = (AF - oF) * QF, cF._z = (uF - sF) * QF, cF._isDirty = !0) : KF > iF && KF > GF ? (QF = 2 * Math.sqrt(1 + KF - iF - GF), cF._w = (rF - bF) / QF, cF._x = .25 * QF, cF._y = (sF + uF) / QF, cF._z = (AF + oF) / QF, cF._isDirty = !0) : iF > GF ? (QF = 2 * Math.sqrt(1 + iF - KF - GF), cF._w = (AF - oF) / QF, cF._x = (sF + uF) / QF, cF._y = .25 * QF, cF._z = (bF + rF) / QF, cF._isDirty = !0) : (QF = 2 * Math.sqrt(1 + GF - KF - iF), cF._w = (uF - sF) / QF, cF._x = (AF + oF) / QF, cF._y = (bF + rF) / QF, cF._z = .25 * QF, cF._isDirty = !0), cF
+      static FromRotationMatrixToRef(ss, Ms) {
+        const qs = ss.m,
+          Ps = qs[0],
+          as = qs[4],
+          Ys = qs[8],
+          bs = qs[1],
+          gs = qs[5],
+          vs = qs[9],
+          Fs = qs[2],
+          zs = qs[6],
+          Xs = qs[10],
+          ds = Ps + gs + Xs;
+        let os;
+        return ds > 0 ? (os = .5 / Math.sqrt(ds + 1), Ms._w = .25 / os, Ms._x = (zs - vs) * os, Ms._y = (Ys - Fs) * os, Ms._z = (bs - as) * os, Ms._isDirty = !0) : Ps > gs && Ps > Xs ? (os = 2 * Math.sqrt(1 + Ps - gs - Xs), Ms._w = (zs - vs) / os, Ms._x = .25 * os, Ms._y = (as + bs) / os, Ms._z = (Ys + Fs) / os, Ms._isDirty = !0) : gs > Xs ? (os = 2 * Math.sqrt(1 + gs - Ps - Xs), Ms._w = (Ys - Fs) / os, Ms._x = (as + bs) / os, Ms._y = .25 * os, Ms._z = (vs + zs) / os, Ms._isDirty = !0) : (os = 2 * Math.sqrt(1 + Xs - Ps - gs), Ms._w = (bs - as) / os, Ms._x = (Ys + Fs) / os, Ms._y = (vs + zs) / os, Ms._z = .25 * os, Ms._isDirty = !0), Ms
       }
-      static Dot(FF, cF) {
-        return FF._x * cF._x + FF._y * cF._y + FF._z * cF._z + FF._w * cF._w
+      static Dot(ss, Ms) {
+        return ss._x * Ms._x + ss._y * Ms._y + ss._z * Ms._z + ss._w * Ms._w
       }
-      static AreClose(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
-        const KF = YF.Dot(FF, cF);
-        return 1 - KF * KF <= IF
+      static AreClose(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
+        const Ps = Bs.Dot(ss, Ms);
+        return 1 - Ps * Ps <= qs
       }
-      static SmoothToRef(FF, cF, IF, KF, sF) {
-        let AF = 0 === KF ? 1 : IF / KF;
-        return AF = (0, iF.Clamp)(AF, 0, 1), YF.SlerpToRef(FF, cF, AF, sF), sF
+      static SmoothToRef(ss, Ms, qs, Ps, as) {
+        let Ys = 0 === Ps ? 1 : qs / Ps;
+        return Ys = (0, gs.Clamp)(Ys, 0, 1), Bs.SlerpToRef(ss, Ms, Ys, as), as
       }
       static Zero() {
-        return new YF(0, 0, 0, 0)
+        return new Bs(0, 0, 0, 0)
       }
-      static Inverse(FF) {
-        return new YF(-FF._x, -FF._y, -FF._z, FF._w)
+      static Inverse(ss) {
+        return new Bs(-ss._x, -ss._y, -ss._z, ss._w)
       }
-      static InverseToRef(FF, cF) {
-        return cF.set(-FF._x, -FF._y, -FF._z, FF._w), cF
+      static InverseToRef(ss, Ms) {
+        return Ms.set(-ss._x, -ss._y, -ss._z, ss._w), Ms
       }
       static Identity() {
-        return new YF(0, 0, 0, 1)
+        return new Bs(0, 0, 0, 1)
       }
-      static IsIdentity(FF) {
-        return FF && 0 === FF._x && 0 === FF._y && 0 === FF._z && 1 === FF._w
+      static IsIdentity(ss) {
+        return ss && 0 === ss._x && 0 === ss._y && 0 === ss._z && 1 === ss._w
       }
-      static RotationAxis(FF, cF) {
-        return YF.RotationAxisToRef(FF, cF, new YF)
+      static RotationAxis(ss, Ms) {
+        return Bs.RotationAxisToRef(ss, Ms, new Bs)
       }
-      static RotationAxisToRef(FF, cF, IF) {
-        IF._w = Math.cos(cF / 2);
-        const KF = Math.sin(cF / 2) / FF.length();
-        return IF._x = FF._x * KF, IF._y = FF._y * KF, IF._z = FF._z * KF, IF._isDirty = !0, IF
+      static RotationAxisToRef(ss, Ms, qs) {
+        qs._w = Math.cos(Ms / 2);
+        const Ps = Math.sin(Ms / 2) / ss.length();
+        return qs._x = ss._x * Ps, qs._y = ss._y * Ps, qs._z = ss._z * Ps, qs._isDirty = !0, qs
       }
-      static FromArray(FF, cF) {
-        return cF || (cF = 0), new YF(FF[cF], FF[cF + 1], FF[cF + 2], FF[cF + 3])
+      static FromArray(ss, Ms) {
+        return Ms || (Ms = 0), new Bs(ss[Ms], ss[Ms + 1], ss[Ms + 2], ss[Ms + 3])
       }
-      static FromArrayToRef(FF, cF, IF) {
-        return IF._x = FF[cF], IF._y = FF[cF + 1], IF._z = FF[cF + 2], IF._w = FF[cF + 3], IF._isDirty = !0, IF
+      static FromArrayToRef(ss, Ms, qs) {
+        return qs._x = ss[Ms], qs._y = ss[Ms + 1], qs._z = ss[Ms + 2], qs._w = ss[Ms + 3], qs._isDirty = !0, qs
       }
-      static FromFloatsToRef(FF, cF, IF, KF, sF) {
-        return sF.gIF(FF, cF, IF, KF), sF
+      static FromFloatsToRef(ss, Ms, qs, Ps, as) {
+        return as.BPs(ss, Ms, qs, Ps), as
       }
-      static FromEulerAngles(FF, cF, IF) {
-        const KF = new YF;
-        return YF.RotationYawPitchRollToRef(cF, FF, IF, KF), KF
+      static FromEulerAngles(ss, Ms, qs) {
+        const Ps = new Bs;
+        return Bs.RotationYawPitchRollToRef(Ms, ss, qs, Ps), Ps
       }
-      static FromEulerAnglesToRef(FF, cF, IF, KF) {
-        return YF.RotationYawPitchRollToRef(cF, FF, IF, KF), KF
+      static FromEulerAnglesToRef(ss, Ms, qs, Ps) {
+        return Bs.RotationYawPitchRollToRef(Ms, ss, qs, Ps), Ps
       }
-      static FromEulerVector(FF) {
-        const cF = new YF;
-        return YF.RotationYawPitchRollToRef(FF._y, FF._x, FF._z, cF), cF
+      static FromEulerVector(ss) {
+        const Ms = new Bs;
+        return Bs.RotationYawPitchRollToRef(ss._y, ss._x, ss._z, Ms), Ms
       }
-      static FromEulerVectorToRef(FF, cF) {
-        return YF.RotationYawPitchRollToRef(FF._y, FF._x, FF._z, cF), cF
+      static FromEulerVectorToRef(ss, Ms) {
+        return Bs.RotationYawPitchRollToRef(ss._y, ss._x, ss._z, Ms), Ms
       }
-      static FromUnitVectorsToRef(FF, cF, IF) {
-        let sF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : KF.b;
-        const AF = kF.Dot(FF, cF) + 1;
-        return AF < sF ? Math.abs(FF.x) > Math.abs(FF.z) ? IF.set(-FF.y, FF.x, 0, 0) : IF.set(0, -FF.z, FF.y, 0) : (kF.CrossToRef(FF, cF, JF.vY[0]), IF.set(JF.vY[0].x, JF.vY[0].y, JF.vY[0].z, AF)), IF.normalize()
+      static FromUnitVectorsToRef(ss, Ms, qs) {
+        let as = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ps.c;
+        const Ys = ds.Dot(ss, Ms) + 1;
+        return Ys < as ? Math.abs(ss.x) > Math.abs(ss.z) ? qs.set(-ss.y, ss.x, 0, 0) : qs.set(0, -ss.z, ss.y, 0) : (ds.CrossToRef(ss, Ms, Ds.uB[0]), qs.set(Ds.uB[0].x, Ds.uB[0].y, Ds.uB[0].z, Ys)), qs.normalize()
       }
-      static RotationYawPitchRoll(FF, cF, IF) {
-        const KF = new YF;
-        return YF.RotationYawPitchRollToRef(FF, cF, IF, KF), KF
+      static RotationYawPitchRoll(ss, Ms, qs) {
+        const Ps = new Bs;
+        return Bs.RotationYawPitchRollToRef(ss, Ms, qs, Ps), Ps
       }
-      static RotationYawPitchRollToRef(FF, cF, IF, KF) {
-        const sF = .5 * IF,
-          AF = .5 * cF,
-          uF = .5 * FF,
-          iF = Math.sin(sF),
-          bF = Math.cos(sF),
-          oF = Math.sin(AF),
-          rF = Math.cos(AF),
-          GF = Math.sin(uF),
-          kF = Math.cos(uF);
-        return KF._x = kF * oF * bF + GF * rF * iF, KF._y = GF * rF * bF - kF * oF * iF, KF._z = kF * rF * iF - GF * oF * bF, KF._w = kF * rF * bF + GF * oF * iF, KF._isDirty = !0, KF
+      static RotationYawPitchRollToRef(ss, Ms, qs, Ps) {
+        const as = .5 * qs,
+          Ys = .5 * Ms,
+          bs = .5 * ss,
+          gs = Math.sin(as),
+          vs = Math.cos(as),
+          Fs = Math.sin(Ys),
+          zs = Math.cos(Ys),
+          Xs = Math.sin(bs),
+          ds = Math.cos(bs);
+        return Ps._x = ds * Fs * vs + Xs * zs * gs, Ps._y = Xs * zs * vs - ds * Fs * gs, Ps._z = ds * zs * gs - Xs * Fs * vs, Ps._w = ds * zs * vs + Xs * Fs * gs, Ps._isDirty = !0, Ps
       }
-      static RotationAlphaBetaGamma(FF, cF, IF) {
-        const KF = new YF;
-        return YF.RotationAlphaBetaGammaToRef(FF, cF, IF, KF), KF
+      static RotationAlphaBetaGamma(ss, Ms, qs) {
+        const Ps = new Bs;
+        return Bs.RotationAlphaBetaGammaToRef(ss, Ms, qs, Ps), Ps
       }
-      static RotationAlphaBetaGammaToRef(FF, cF, IF, KF) {
-        const sF = .5 * (IF + FF),
-          AF = .5 * (IF - FF),
-          uF = .5 * cF;
-        return KF._x = Math.cos(AF) * Math.sin(uF), KF._y = Math.sin(AF) * Math.sin(uF), KF._z = Math.sin(sF) * Math.cos(uF), KF._w = Math.cos(sF) * Math.cos(uF), KF._isDirty = !0, KF
+      static RotationAlphaBetaGammaToRef(ss, Ms, qs, Ps) {
+        const as = .5 * (qs + ss),
+          Ys = .5 * (qs - ss),
+          bs = .5 * Ms;
+        return Ps._x = Math.cos(Ys) * Math.sin(bs), Ps._y = Math.sin(Ys) * Math.sin(bs), Ps._z = Math.sin(as) * Math.cos(bs), Ps._w = Math.cos(as) * Math.cos(bs), Ps._isDirty = !0, Ps
       }
-      static RotationQuaternionFromAxis(FF, cF, IF) {
-        const KF = new YF(0, 0, 0, 0);
-        return YF.RotationQuaternionFromAxisToRef(FF, cF, IF, KF), KF
+      static RotationQuaternionFromAxis(ss, Ms, qs) {
+        const Ps = new Bs(0, 0, 0, 0);
+        return Bs.RotationQuaternionFromAxisToRef(ss, Ms, qs, Ps), Ps
       }
-      static RotationQuaternionFromAxisToRef(FF, cF, IF, KF) {
-        const sF = BF.Matrix[0];
-        return FF = FF.normalizeToRef(BF.vY[0]), cF = cF.normalizeToRef(BF.vY[1]), IF = IF.normalizeToRef(BF.vY[2]), zF.FromXYZAxesToRef(FF, cF, IF, sF), YF.FromRotationMatrixToRef(sF, KF), KF
+      static RotationQuaternionFromAxisToRef(ss, Ms, qs, Ps) {
+        const as = is.Matrix[0];
+        return ss = ss.normalizeToRef(is.uB[0]), Ms = Ms.normalizeToRef(is.uB[1]), qs = qs.normalizeToRef(is.uB[2]), Os.FromXYZAxesToRef(ss, Ms, qs, as), Bs.FromRotationMatrixToRef(as, Ps), Ps
       }
-      static FromLookDirectionLH(FF, cF) {
-        const IF = new YF;
-        return YF.FromLookDirectionLHToRef(FF, cF, IF), IF
+      static FromLookDirectionLH(ss, Ms) {
+        const qs = new Bs;
+        return Bs.FromLookDirectionLHToRef(ss, Ms, qs), qs
       }
-      static FromLookDirectionLHToRef(FF, cF, IF) {
-        const KF = BF.Matrix[0];
-        return zF.LookDirectionLHToRef(FF, cF, KF), YF.FromRotationMatrixToRef(KF, IF), IF
+      static FromLookDirectionLHToRef(ss, Ms, qs) {
+        const Ps = is.Matrix[0];
+        return Os.LookDirectionLHToRef(ss, Ms, Ps), Bs.FromRotationMatrixToRef(Ps, qs), qs
       }
-      static FromLookDirectionRH(FF, cF) {
-        const IF = new YF;
-        return YF.FromLookDirectionRHToRef(FF, cF, IF), IF
+      static FromLookDirectionRH(ss, Ms) {
+        const qs = new Bs;
+        return Bs.FromLookDirectionRHToRef(ss, Ms, qs), qs
       }
-      static FromLookDirectionRHToRef(FF, cF, IF) {
-        const KF = BF.Matrix[0];
-        return zF.LookDirectionRHToRef(FF, cF, KF), YF.FromRotationMatrixToRef(KF, IF)
+      static FromLookDirectionRHToRef(ss, Ms, qs) {
+        const Ps = is.Matrix[0];
+        return Os.LookDirectionRHToRef(ss, Ms, Ps), Bs.FromRotationMatrixToRef(Ps, qs)
       }
-      static Slerp(FF, cF, IF) {
-        const KF = YF.Identity();
-        return YF.SlerpToRef(FF, cF, IF, KF), KF
+      static Slerp(ss, Ms, qs) {
+        const Ps = Bs.Identity();
+        return Bs.SlerpToRef(ss, Ms, qs, Ps), Ps
       }
-      static SlerpToRef(FF, cF, IF, KF) {
-        let sF, AF, uF = FF._x * cF._x + FF._y * cF._y + FF._z * cF._z + FF._w * cF._w,
-          iF = !1;
-        if (uF < 0 && (iF = !0, uF = -uF), uF > .999999) AF = 1 - IF, sF = iF ? -IF : IF;
+      static SlerpToRef(ss, Ms, qs, Ps) {
+        let as, Ys, bs = ss._x * Ms._x + ss._y * Ms._y + ss._z * Ms._z + ss._w * Ms._w,
+          gs = !1;
+        if (bs < 0 && (gs = !0, bs = -bs), bs > .999999) Ys = 1 - qs, as = gs ? -qs : qs;
         else {
-          const FF = Math.acos(uF),
-            cF = 1 / Math.sin(FF);
-          AF = Math.sin((1 - IF) * FF) * cF, sF = iF ? -Math.sin(IF * FF) * cF : Math.sin(IF * FF) * cF
+          const ss = Math.acos(bs),
+            Ms = 1 / Math.sin(ss);
+          Ys = Math.sin((1 - qs) * ss) * Ms, as = gs ? -Math.sin(qs * ss) * Ms : Math.sin(qs * ss) * Ms
         }
-        return KF._x = AF * FF._x + sF * cF._x, KF._y = AF * FF._y + sF * cF._y, KF._z = AF * FF._z + sF * cF._z, KF._w = AF * FF._w + sF * cF._w, KF._isDirty = !0, KF
+        return Ps._x = Ys * ss._x + as * Ms._x, Ps._y = Ys * ss._y + as * Ms._y, Ps._z = Ys * ss._z + as * Ms._z, Ps._w = Ys * ss._w + as * Ms._w, Ps._isDirty = !0, Ps
       }
-      static Hermite(FF, cF, IF, KF, sF) {
-        const AF = sF * sF,
-          uF = sF * AF,
-          iF = 2 * uF - 3 * AF + 1,
-          bF = -2 * uF + 3 * AF,
-          oF = uF - 2 * AF + sF,
-          rF = uF - AF,
-          GF = FF._x * iF + IF._x * bF + cF._x * oF + KF._x * rF,
-          kF = FF._y * iF + IF._y * bF + cF._y * oF + KF._y * rF,
-          QF = FF._z * iF + IF._z * bF + cF._z * oF + KF._z * rF,
-          zF = FF._w * iF + IF._w * bF + cF._w * oF + KF._w * rF;
-        return new YF(GF, kF, QF, zF)
+      static Hermite(ss, Ms, qs, Ps, as) {
+        const Ys = as * as,
+          bs = as * Ys,
+          gs = 2 * bs - 3 * Ys + 1,
+          vs = -2 * bs + 3 * Ys,
+          Fs = bs - 2 * Ys + as,
+          zs = bs - Ys,
+          Xs = ss._x * gs + qs._x * vs + Ms._x * Fs + Ps._x * zs,
+          ds = ss._y * gs + qs._y * vs + Ms._y * Fs + Ps._y * zs,
+          os = ss._z * gs + qs._z * vs + Ms._z * Fs + Ps._z * zs,
+          Os = ss._w * gs + qs._w * vs + Ms._w * Fs + Ps._w * zs;
+        return new Bs(Xs, ds, os, Os)
       }
-      static Hermite1stDerivative(FF, cF, IF, KF, sF) {
-        const AF = new YF;
-        return this.Hermite1stDerivativeToRef(FF, cF, IF, KF, sF, AF), AF
+      static Hermite1stDerivative(ss, Ms, qs, Ps, as) {
+        const Ys = new Bs;
+        return this.Hermite1stDerivativeToRef(ss, Ms, qs, Ps, as, Ys), Ys
       }
-      static Hermite1stDerivativeToRef(FF, cF, IF, KF, sF, AF) {
-        const uF = sF * sF;
-        return AF._x = 6 * (uF - sF) * FF._x + (3 * uF - 4 * sF + 1) * cF._x + 6 * (-uF + sF) * IF._x + (3 * uF - 2 * sF) * KF._x, AF._y = 6 * (uF - sF) * FF._y + (3 * uF - 4 * sF + 1) * cF._y + 6 * (-uF + sF) * IF._y + (3 * uF - 2 * sF) * KF._y, AF._z = 6 * (uF - sF) * FF._z + (3 * uF - 4 * sF + 1) * cF._z + 6 * (-uF + sF) * IF._z + (3 * uF - 2 * sF) * KF._z, AF._w = 6 * (uF - sF) * FF._w + (3 * uF - 4 * sF + 1) * cF._w + 6 * (-uF + sF) * IF._w + (3 * uF - 2 * sF) * KF._w, AF._isDirty = !0, AF
+      static Hermite1stDerivativeToRef(ss, Ms, qs, Ps, as, Ys) {
+        const bs = as * as;
+        return Ys._x = 6 * (bs - as) * ss._x + (3 * bs - 4 * as + 1) * Ms._x + 6 * (-bs + as) * qs._x + (3 * bs - 2 * as) * Ps._x, Ys._y = 6 * (bs - as) * ss._y + (3 * bs - 4 * as + 1) * Ms._y + 6 * (-bs + as) * qs._y + (3 * bs - 2 * as) * Ps._y, Ys._z = 6 * (bs - as) * ss._z + (3 * bs - 4 * as + 1) * Ms._z + 6 * (-bs + as) * qs._z + (3 * bs - 2 * as) * Ps._z, Ys._w = 6 * (bs - as) * ss._w + (3 * bs - 4 * as + 1) * Ms._w + 6 * (-bs + as) * qs._w + (3 * bs - 2 * as) * Ps._w, Ys._isDirty = !0, Ys
       }
-      static Normalize(FF) {
-        const cF = YF.Zero();
-        return YF.NormalizeToRef(FF, cF), cF
+      static Normalize(ss) {
+        const Ms = Bs.Zero();
+        return Bs.NormalizeToRef(ss, Ms), Ms
       }
-      static NormalizeToRef(FF, cF) {
-        return FF.normalizeToRef(cF), cF
+      static NormalizeToRef(ss, Ms) {
+        return ss.normalizeToRef(Ms), Ms
       }
-      static Clamp(FF, cF, IF) {
-        const KF = new YF;
-        return YF.ClampToRef(FF, cF, IF, KF), KF
+      static Clamp(ss, Ms, qs) {
+        const Ps = new Bs;
+        return Bs.ClampToRef(ss, Ms, qs, Ps), Ps
       }
-      static ClampToRef(FF, cF, IF, KF) {
-        return KF.gIF((0, iF.Clamp)(FF.x, cF.x, IF.x), (0, iF.Clamp)(FF.y, cF.y, IF.y), (0, iF.Clamp)(FF.z, cF.z, IF.z), (0, iF.Clamp)(FF.w, cF.w, IF.w))
+      static ClampToRef(ss, Ms, qs, Ps) {
+        return Ps.BPs((0, gs.Clamp)(ss.x, Ms.x, qs.x), (0, gs.Clamp)(ss.y, Ms.y, qs.y), (0, gs.Clamp)(ss.z, Ms.z, qs.z), (0, gs.Clamp)(ss.w, Ms.w, qs.w))
       }
       static Random() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new YF((0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Bs((0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms))
       }
       static RandomToRef() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).gIF((0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF), (0, iF.RandomRange)(FF, cF))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).BPs((0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms), (0, gs.RandomRange)(ss, Ms))
       }
       static Minimize() {
         throw new ReferenceError("Quaternion.Minimize does not make sense")
@@ -1888,48 +1888,48 @@ export const modules = {
       static Maximize() {
         throw new ReferenceError("Quaternion.Maximize does not make sense")
       }
-      static Distance(FF, cF) {
-        return Math.sqrt(YF.DistanceSquared(FF, cF))
+      static Distance(ss, Ms) {
+        return Math.sqrt(Bs.DistanceSquared(ss, Ms))
       }
-      static DistanceSquared(FF, cF) {
-        const IF = FF.x - cF.x,
-          KF = FF.y - cF.y,
-          sF = FF.z - cF.z,
-          AF = FF.w - cF.w;
-        return IF * IF + KF * KF + sF * sF + AF * AF
+      static DistanceSquared(ss, Ms) {
+        const qs = ss.x - Ms.x,
+          Ps = ss.y - Ms.y,
+          as = ss.z - Ms.z,
+          Ys = ss.w - Ms.w;
+        return qs * qs + Ps * Ps + as * as + Ys * Ys
       }
-      static Center(FF, cF) {
-        return YF.CenterToRef(FF, cF, YF.Zero())
+      static Center(ss, Ms) {
+        return Bs.CenterToRef(ss, Ms, Bs.Zero())
       }
-      static CenterToRef(FF, cF, IF) {
-        return IF.gIF((FF.x + cF.x) / 2, (FF.y + cF.y) / 2, (FF.z + cF.z) / 2, (FF.w + cF.w) / 2)
+      static CenterToRef(ss, Ms, qs) {
+        return qs.BPs((ss.x + Ms.x) / 2, (ss.y + Ms.y) / 2, (ss.z + Ms.z) / 2, (ss.w + Ms.w) / 2)
       }
     }
-    YF._V8PerformanceHack = new YF(.5, .5, .5, .5);
-    class zF {
+    Bs._V8PerformanceHack = new Bs(.5, .5, .5, .5);
+    class Os {
       static get Use64Bits() {
-        return AF.b.MatrixUse64Bits
+        return Ys.d.MatrixUse64Bits
       }
       get m() {
         return this._m
       }
       markAsUpdated() {
-        this.updateFlag = bF.m._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
+        this.updateFlag = vs.m._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
       }
-      _updateIdentityStatus(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          IF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          KF = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._isIdentity = FF, this._isIdentity3x2 = FF || IF, this._isIdentityDirty = !this._isIdentity && cF, this._isIdentity3x2Dirty = !this._isIdentity3x2 && KF
+      _updateIdentityStatus(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          Ps = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this._isIdentity = ss, this._isIdentity3x2 = ss || qs, this._isIdentityDirty = !this._isIdentity && Ms, this._isIdentity3x2Dirty = !this._isIdentity3x2 && Ps
       }
       constructor() {
-        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, AF.b.MatrixTrackPrecisionChange && AF.b.MatrixTrackedMatrices.push(this), this._m = new AF.b.MatrixCurrentType(16), this.markAsUpdated()
+        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, Ys.d.MatrixTrackPrecisionChange && Ys.d.MatrixTrackedMatrices.push(this), this._m = new Ys.d.MatrixCurrentType(16), this.markAsUpdated()
       }
       isIdentity() {
         if (this._isIdentityDirty) {
           this._isIdentityDirty = !1;
-          const FF = this._m;
-          this._isIdentity = 1 === FF[0] && 0 === FF[1] && 0 === FF[2] && 0 === FF[3] && 0 === FF[4] && 1 === FF[5] && 0 === FF[6] && 0 === FF[7] && 0 === FF[8] && 0 === FF[9] && 1 === FF[10] && 0 === FF[11] && 0 === FF[12] && 0 === FF[13] && 0 === FF[14] && 1 === FF[15]
+          const ss = this._m;
+          this._isIdentity = 1 === ss[0] && 0 === ss[1] && 0 === ss[2] && 0 === ss[3] && 0 === ss[4] && 1 === ss[5] && 0 === ss[6] && 0 === ss[7] && 0 === ss[8] && 0 === ss[9] && 1 === ss[10] && 0 === ss[11] && 0 === ss[12] && 0 === ss[13] && 0 === ss[14] && 1 === ss[15]
         }
         return this._isIdentity
       }
@@ -1938,966 +1938,966 @@ export const modules = {
       }
       determinant() {
         if (!0 === this._isIdentity) return 1;
-        const FF = this._m,
-          cF = FF[0],
-          IF = FF[1],
-          KF = FF[2],
-          sF = FF[3],
-          AF = FF[4],
-          uF = FF[5],
-          iF = FF[6],
-          bF = FF[7],
-          oF = FF[8],
-          rF = FF[9],
-          GF = FF[10],
-          kF = FF[11],
-          QF = FF[12],
-          YF = FF[13],
-          zF = FF[14],
-          BF = FF[15],
-          JF = GF * BF - zF * kF,
-          SF = rF * BF - YF * kF,
-          VF = rF * zF - YF * GF,
-          tF = oF * BF - QF * kF,
-          RF = oF * zF - GF * QF,
-          pF = oF * YF - QF * rF;
-        return cF * +(uF * JF - iF * SF + bF * VF) + IF * -(AF * JF - iF * tF + bF * RF) + KF * +(AF * SF - uF * tF + bF * pF) + sF * -(AF * VF - uF * RF + iF * pF)
+        const ss = this._m,
+          Ms = ss[0],
+          qs = ss[1],
+          Ps = ss[2],
+          as = ss[3],
+          Ys = ss[4],
+          bs = ss[5],
+          gs = ss[6],
+          vs = ss[7],
+          Fs = ss[8],
+          zs = ss[9],
+          Xs = ss[10],
+          ds = ss[11],
+          os = ss[12],
+          Bs = ss[13],
+          Os = ss[14],
+          is = ss[15],
+          Ds = Xs * is - Os * ds,
+          ts = zs * is - Bs * ds,
+          Gs = zs * Os - Bs * Xs,
+          Zs = Fs * is - os * ds,
+          Us = Fs * Os - Xs * os,
+          Qs = Fs * Bs - os * zs;
+        return Ms * +(bs * Ds - gs * ts + vs * Gs) + qs * -(Ys * Ds - gs * Zs + vs * Us) + Ps * +(Ys * ts - bs * Zs + vs * Qs) + as * -(Ys * Gs - bs * Us + gs * Qs)
       }
       toString() {
         return `{${this.m[0]}, ${this.m[1]}, ${this.m[2]}, ${this.m[3]}\n${this.m[4]}, ${this.m[5]}, ${this.m[6]}, ${this.m[7]}\n${this.m[8]}, ${this.m[9]}, ${this.m[10]}, ${this.m[11]}\n${this.m[12]}, ${this.m[13]}, ${this.m[14]}, ${this.m[15]}}`
       }
       toArray() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (!FF) return this._m;
-        const IF = this._m;
-        for (let KF = 0; KF < 16; KF++) FF[cF + KF] = IF[KF];
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (!ss) return this._m;
+        const qs = this._m;
+        for (let Ps = 0; Ps < 16; Ps++) ss[Ms + Ps] = qs[Ps];
         return this
       }
-      fuF() {
+      mbs() {
         return this._m
       }
-      JG(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return zF.FromArrayToRef(FF, cF, this)
+      Nz(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Os.FromArrayToRef(ss, Ms, this)
       }
-      gIF() {
-        for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-        return zF.FromArrayToRef(cF, 0, this)
+      BPs() {
+        for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+        return Os.FromArrayToRef(Ms, 0, this)
       }
       set() {
-        const FF = this._m;
-        for (let cF = 0; cF < 16; cF++) FF[cF] = cF < 0 || arguments.length <= cF ? void 0 : arguments[cF];
+        const ss = this._m;
+        for (let Ms = 0; Ms < 16; Ms++) ss[Ms] = Ms < 0 || arguments.length <= Ms ? void 0 : arguments[Ms];
         return this.markAsUpdated(), this
       }
-      RIF(FF) {
-        const cF = this._m;
-        for (let IF = 0; IF < 16; IF++) cF[IF] = FF;
+      lqs(ss) {
+        const Ms = this._m;
+        for (let qs = 0; qs < 16; qs++) Ms[qs] = ss;
         return this.markAsUpdated(), this
       }
       invert() {
         return this.invertToRef(this), this
       }
       reset() {
-        return zF.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
+        return Os.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
       }
-      add(FF) {
-        const cF = new zF;
-        return this.addToRef(FF, cF), cF
+      add(ss) {
+        const Ms = new Os;
+        return this.addToRef(ss, Ms), Ms
       }
-      addToRef(FF, cF) {
-        const IF = this._m,
-          KF = cF._m,
-          sF = FF.m;
-        for (let AF = 0; AF < 16; AF++) KF[AF] = IF[AF] + sF[AF];
-        return cF.markAsUpdated(), cF
+      addToRef(ss, Ms) {
+        const qs = this._m,
+          Ps = Ms._m,
+          as = ss.m;
+        for (let Ys = 0; Ys < 16; Ys++) Ps[Ys] = qs[Ys] + as[Ys];
+        return Ms.markAsUpdated(), Ms
       }
-      addToSelf(FF) {
-        const cF = this._m,
-          IF = FF.m;
-        return cF[0] += IF[0], cF[1] += IF[1], cF[2] += IF[2], cF[3] += IF[3], cF[4] += IF[4], cF[5] += IF[5], cF[6] += IF[6], cF[7] += IF[7], cF[8] += IF[8], cF[9] += IF[9], cF[10] += IF[10], cF[11] += IF[11], cF[12] += IF[12], cF[13] += IF[13], cF[14] += IF[14], cF[15] += IF[15], this.markAsUpdated(), this
+      addToSelf(ss) {
+        const Ms = this._m,
+          qs = ss.m;
+        return Ms[0] += qs[0], Ms[1] += qs[1], Ms[2] += qs[2], Ms[3] += qs[3], Ms[4] += qs[4], Ms[5] += qs[5], Ms[6] += qs[6], Ms[7] += qs[7], Ms[8] += qs[8], Ms[9] += qs[9], Ms[10] += qs[10], Ms[11] += qs[11], Ms[12] += qs[12], Ms[13] += qs[13], Ms[14] += qs[14], Ms[15] += qs[15], this.markAsUpdated(), this
       }
-      addInPlace(FF) {
-        const cF = this._m,
-          IF = FF.m;
-        for (let KF = 0; KF < 16; KF++) cF[KF] += IF[KF];
+      addInPlace(ss) {
+        const Ms = this._m,
+          qs = ss.m;
+        for (let Ps = 0; Ps < 16; Ps++) Ms[Ps] += qs[Ps];
         return this.markAsUpdated(), this
       }
       addInPlaceFromFloats() {
-        const FF = this._m;
-        for (let cF = 0; cF < 16; cF++) FF[cF] += cF < 0 || arguments.length <= cF ? void 0 : arguments[cF];
+        const ss = this._m;
+        for (let Ms = 0; Ms < 16; Ms++) ss[Ms] += Ms < 0 || arguments.length <= Ms ? void 0 : arguments[Ms];
         return this.markAsUpdated(), this
       }
-      subtract(FF) {
-        const cF = this._m,
-          IF = FF.m;
-        for (let KF = 0; KF < 16; KF++) cF[KF] -= IF[KF];
+      subtract(ss) {
+        const Ms = this._m,
+          qs = ss.m;
+        for (let Ps = 0; Ps < 16; Ps++) Ms[Ps] -= qs[Ps];
         return this.markAsUpdated(), this
       }
-      subtractToRef(FF, cF) {
-        const IF = this._m,
-          KF = FF.m,
-          sF = cF._m;
-        for (let AF = 0; AF < 16; AF++) sF[AF] = IF[AF] - KF[AF];
-        return cF.markAsUpdated(), cF
+      subtractToRef(ss, Ms) {
+        const qs = this._m,
+          Ps = ss.m,
+          as = Ms._m;
+        for (let Ys = 0; Ys < 16; Ys++) as[Ys] = qs[Ys] - Ps[Ys];
+        return Ms.markAsUpdated(), Ms
       }
-      VoF(FF) {
-        const cF = this._m,
-          IF = FF.m;
-        for (let KF = 0; KF < 16; KF++) cF[KF] -= IF[KF];
+      Mzs(ss) {
+        const Ms = this._m,
+          qs = ss.m;
+        for (let Ps = 0; Ps < 16; Ps++) Ms[Ps] -= qs[Ps];
         return this.markAsUpdated(), this
       }
       subtractFromFloats() {
-        for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-        return this.subtractFromFloatsToRef(...cF, new zF)
+        for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+        return this.subtractFromFloatsToRef(...Ms, new Os)
       }
       subtractFromFloatsToRef() {
-        for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-        const KF = cF.pop(),
-          sF = this._m,
-          AF = KF._m,
-          uF = cF;
-        for (let iF = 0; iF < 16; iF++) AF[iF] = sF[iF] - uF[iF];
-        return KF.markAsUpdated(), KF
+        for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+        const Ps = Ms.pop(),
+          as = this._m,
+          Ys = Ps._m,
+          bs = Ms;
+        for (let gs = 0; gs < 16; gs++) Ys[gs] = as[gs] - bs[gs];
+        return Ps.markAsUpdated(), Ps
       }
-      invertToRef(FF) {
-        return !0 === this._isIdentity ? (zF.IdentityToRef(FF), FF) : ((0, bF.f)(this, FF.fuF()) ? FF.markAsUpdated() : FF.vy(this), FF)
+      invertToRef(ss) {
+        return !0 === this._isIdentity ? (Os.IdentityToRef(ss), ss) : ((0, vs.f)(this, ss.mbs()) ? ss.markAsUpdated() : ss.uL(this), ss)
       }
-      addAtIndex(FF, cF) {
-        return this._m[FF] += cF, this.markAsUpdated(), this
+      addAtIndex(ss, Ms) {
+        return this._m[ss] += Ms, this.markAsUpdated(), this
       }
-      multiplyAtIndex(FF, cF) {
-        return this._m[FF] *= cF, this.markAsUpdated(), this
+      multiplyAtIndex(ss, Ms) {
+        return this._m[ss] *= Ms, this.markAsUpdated(), this
       }
-      setTranslationFromFloats(FF, cF, IF) {
-        return this._m[12] = FF, this._m[13] = cF, this._m[14] = IF, this.markAsUpdated(), this
+      setTranslationFromFloats(ss, Ms, qs) {
+        return this._m[12] = ss, this._m[13] = Ms, this._m[14] = qs, this.markAsUpdated(), this
       }
-      addTranslationFromFloats(FF, cF, IF) {
-        return this._m[12] += FF, this._m[13] += cF, this._m[14] += IF, this.markAsUpdated(), this
+      addTranslationFromFloats(ss, Ms, qs) {
+        return this._m[12] += ss, this._m[13] += Ms, this._m[14] += qs, this.markAsUpdated(), this
       }
-      setTranslation(FF) {
-        return this.setTranslationFromFloats(FF._x, FF._y, FF._z)
+      setTranslation(ss) {
+        return this.setTranslationFromFloats(ss._x, ss._y, ss._z)
       }
       getTranslation() {
-        return new kF(this._m[12], this._m[13], this._m[14])
+        return new ds(this._m[12], this._m[13], this._m[14])
       }
-      getTranslationToRef(FF) {
-        return FF.x = this._m[12], FF.y = this._m[13], FF.z = this._m[14], FF
+      getTranslationToRef(ss) {
+        return ss.x = this._m[12], ss.y = this._m[13], ss.z = this._m[14], ss
       }
       removeRotationAndScaling() {
-        const FF = this.m;
-        return zF.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, FF[12], FF[13], FF[14], FF[15], this), this._updateIdentityStatus(0 === FF[12] && 0 === FF[13] && 0 === FF[14] && 1 === FF[15]), this
+        const ss = this.m;
+        return Os.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, ss[12], ss[13], ss[14], ss[15], this), this._updateIdentityStatus(0 === ss[12] && 0 === ss[13] && 0 === ss[14] && 1 === ss[15]), this
       }
-      vy(FF) {
-        FF.copyToArray(this._m);
-        const cF = FF;
-        return this.updateFlag = cF.updateFlag, this._updateIdentityStatus(cF._isIdentity, cF._isIdentityDirty, cF._isIdentity3x2, cF._isIdentity3x2Dirty), this
+      uL(ss) {
+        ss.copyToArray(this._m);
+        const Ms = ss;
+        return this.updateFlag = Ms.updateFlag, this._updateIdentityStatus(Ms._isIdentity, Ms._isIdentityDirty, Ms._isIdentity3x2, Ms._isIdentity3x2Dirty), this
       }
-      copyToArray(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return (0, bF.b)(this, FF, cF), this
+      copyToArray(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return (0, vs.c)(this, ss, Ms), this
       }
-      multiply(FF) {
-        const cF = new zF;
-        return this.multiplyToRef(FF, cF), cF
+      multiply(ss) {
+        const Ms = new Os;
+        return this.multiplyToRef(ss, Ms), Ms
       }
-      multiplyInPlace(FF) {
-        const cF = this._m,
-          IF = FF.m;
-        for (let KF = 0; KF < 16; KF++) cF[KF] *= IF[KF];
+      multiplyInPlace(ss) {
+        const Ms = this._m,
+          qs = ss.m;
+        for (let Ps = 0; Ps < 16; Ps++) Ms[Ps] *= qs[Ps];
         return this.markAsUpdated(), this
       }
       multiplyByFloats() {
-        const FF = this._m;
-        for (let cF = 0; cF < 16; cF++) FF[cF] *= cF < 0 || arguments.length <= cF ? void 0 : arguments[cF];
+        const ss = this._m;
+        for (let Ms = 0; Ms < 16; Ms++) ss[Ms] *= Ms < 0 || arguments.length <= Ms ? void 0 : arguments[Ms];
         return this.markAsUpdated(), this
       }
       multiplyByFloatsToRef() {
-        for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-        const KF = cF.pop(),
-          sF = this._m,
-          AF = KF._m,
-          uF = cF;
-        for (let iF = 0; iF < 16; iF++) AF[iF] = sF[iF] * uF[iF];
-        return KF.markAsUpdated(), KF
+        for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
+        const Ps = Ms.pop(),
+          as = this._m,
+          Ys = Ps._m,
+          bs = Ms;
+        for (let gs = 0; gs < 16; gs++) Ys[gs] = as[gs] * bs[gs];
+        return Ps.markAsUpdated(), Ps
       }
-      multiplyToRef(FF, cF) {
-        return this._isIdentity ? (cF.vy(FF), cF) : FF._isIdentity ? (cF.vy(this), cF) : (this.multiplyToArray(FF, cF._m, 0), cF.markAsUpdated(), cF)
+      multiplyToRef(ss, Ms) {
+        return this._isIdentity ? (Ms.uL(ss), Ms) : ss._isIdentity ? (Ms.uL(this), Ms) : (this.multiplyToArray(ss, Ms._m, 0), Ms.markAsUpdated(), Ms)
       }
-      multiplyToArray(FF, cF, IF) {
-        return (0, bF.o)(this, FF, cF, IF), this
+      multiplyToArray(ss, Ms, qs) {
+        return (0, vs.o)(this, ss, Ms, qs), this
       }
-      divide(FF) {
-        return this.divideToRef(FF, new zF)
+      divide(ss) {
+        return this.divideToRef(ss, new Os)
       }
-      divideToRef(FF, cF) {
-        const IF = this._m,
-          KF = FF.m,
-          sF = cF._m;
-        for (let AF = 0; AF < 16; AF++) sF[AF] = IF[AF] / KF[AF];
-        return cF.markAsUpdated(), cF
+      divideToRef(ss, Ms) {
+        const qs = this._m,
+          Ps = ss.m,
+          as = Ms._m;
+        for (let Ys = 0; Ys < 16; Ys++) as[Ys] = qs[Ys] / Ps[Ys];
+        return Ms.markAsUpdated(), Ms
       }
-      divideInPlace(FF) {
-        const cF = this._m,
-          IF = FF.m;
-        for (let KF = 0; KF < 16; KF++) cF[KF] /= IF[KF];
+      divideInPlace(ss) {
+        const Ms = this._m,
+          qs = ss.m;
+        for (let Ps = 0; Ps < 16; Ps++) Ms[Ps] /= qs[Ps];
         return this.markAsUpdated(), this
       }
-      minimizeInPlace(FF) {
-        const cF = this._m,
-          IF = FF.m;
-        for (let KF = 0; KF < 16; KF++) cF[KF] = Math.min(cF[KF], IF[KF]);
+      minimizeInPlace(ss) {
+        const Ms = this._m,
+          qs = ss.m;
+        for (let Ps = 0; Ps < 16; Ps++) Ms[Ps] = Math.min(Ms[Ps], qs[Ps]);
         return this.markAsUpdated(), this
       }
       minimizeInPlaceFromFloats() {
-        const FF = this._m;
-        for (let cF = 0; cF < 16; cF++) FF[cF] = Math.min(FF[cF], cF < 0 || arguments.length <= cF ? void 0 : arguments[cF]);
+        const ss = this._m;
+        for (let Ms = 0; Ms < 16; Ms++) ss[Ms] = Math.min(ss[Ms], Ms < 0 || arguments.length <= Ms ? void 0 : arguments[Ms]);
         return this.markAsUpdated(), this
       }
-      maximizeInPlace(FF) {
-        const cF = this._m,
-          IF = FF.m;
-        for (let KF = 0; KF < 16; KF++) cF[KF] = Math.max(cF[KF], IF[KF]);
+      maximizeInPlace(ss) {
+        const Ms = this._m,
+          qs = ss.m;
+        for (let Ps = 0; Ps < 16; Ps++) Ms[Ps] = Math.max(Ms[Ps], qs[Ps]);
         return this.markAsUpdated(), this
       }
       maximizeInPlaceFromFloats() {
-        const FF = this._m;
-        for (let cF = 0; cF < 16; cF++) FF[cF] = Math.max(FF[cF], cF < 0 || arguments.length <= cF ? void 0 : arguments[cF]);
+        const ss = this._m;
+        for (let Ms = 0; Ms < 16; Ms++) ss[Ms] = Math.max(ss[Ms], Ms < 0 || arguments.length <= Ms ? void 0 : arguments[Ms]);
         return this.markAsUpdated(), this
       }
-      nY() {
-        return this.negateToRef(new zF)
+      zJ() {
+        return this.negateToRef(new Os)
       }
       negateInPlace() {
-        const FF = this._m;
-        for (let cF = 0; cF < 16; cF++) FF[cF] = -FF[cF];
+        const ss = this._m;
+        for (let Ms = 0; Ms < 16; Ms++) ss[Ms] = -ss[Ms];
         return this.markAsUpdated(), this
       }
-      negateToRef(FF) {
-        const cF = this._m,
-          IF = FF._m;
-        for (let KF = 0; KF < 16; KF++) IF[KF] = -cF[KF];
-        return FF.markAsUpdated(), FF
+      negateToRef(ss) {
+        const Ms = this._m,
+          qs = ss._m;
+        for (let Ps = 0; Ps < 16; Ps++) qs[Ps] = -Ms[Ps];
+        return ss.markAsUpdated(), ss
       }
-      equals(FF) {
-        const cF = FF;
-        if (!cF) return !1;
-        if ((this._isIdentity || cF._isIdentity) && !this._isIdentityDirty && !cF._isIdentityDirty) return this._isIdentity && cF._isIdentity;
-        const IF = this.m,
-          KF = cF.m;
-        return IF[0] === KF[0] && IF[1] === KF[1] && IF[2] === KF[2] && IF[3] === KF[3] && IF[4] === KF[4] && IF[5] === KF[5] && IF[6] === KF[6] && IF[7] === KF[7] && IF[8] === KF[8] && IF[9] === KF[9] && IF[10] === KF[10] && IF[11] === KF[11] && IF[12] === KF[12] && IF[13] === KF[13] && IF[14] === KF[14] && IF[15] === KF[15]
+      equals(ss) {
+        const Ms = ss;
+        if (!Ms) return !1;
+        if ((this._isIdentity || Ms._isIdentity) && !this._isIdentityDirty && !Ms._isIdentityDirty) return this._isIdentity && Ms._isIdentity;
+        const qs = this.m,
+          Ps = Ms.m;
+        return qs[0] === Ps[0] && qs[1] === Ps[1] && qs[2] === Ps[2] && qs[3] === Ps[3] && qs[4] === Ps[4] && qs[5] === Ps[5] && qs[6] === Ps[6] && qs[7] === Ps[7] && qs[8] === Ps[8] && qs[9] === Ps[9] && qs[10] === Ps[10] && qs[11] === Ps[11] && qs[12] === Ps[12] && qs[13] === Ps[13] && qs[14] === Ps[14] && qs[15] === Ps[15]
       }
-      equalsWithEpsilon(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const IF = this._m,
-          KF = FF.m;
-        for (let sF = 0; sF < 16; sF++)
-          if (!(0, iF.WithinEpsilon)(IF[sF], KF[sF], cF)) return !1;
+      equalsWithEpsilon(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const qs = this._m,
+          Ps = ss.m;
+        for (let as = 0; as < 16; as++)
+          if (!(0, gs.WithinEpsilon)(qs[as], Ps[as], Ms)) return !1;
         return !0
       }
-      goF() {
-        const FF = this._m;
-        for (let cF = 0; cF < 16; cF++)
-          if (FF[cF] != (cF < 0 || arguments.length <= cF ? void 0 : arguments[cF])) return !1;
+      Izs() {
+        const ss = this._m;
+        for (let Ms = 0; Ms < 16; Ms++)
+          if (ss[Ms] != (Ms < 0 || arguments.length <= Ms ? void 0 : arguments[Ms])) return !1;
         return !0
       }
       floor() {
-        return this.floorToRef(new zF)
+        return this.floorToRef(new Os)
       }
-      floorToRef(FF) {
-        const cF = this._m,
-          IF = FF._m;
-        for (let KF = 0; KF < 16; KF++) IF[KF] = Math.floor(cF[KF]);
-        return FF.markAsUpdated(), FF
+      floorToRef(ss) {
+        const Ms = this._m,
+          qs = ss._m;
+        for (let Ps = 0; Ps < 16; Ps++) qs[Ps] = Math.floor(Ms[Ps]);
+        return ss.markAsUpdated(), ss
       }
       fract() {
-        return this.fractToRef(new zF)
+        return this.fractToRef(new Os)
       }
-      fractToRef(FF) {
-        const cF = this._m,
-          IF = FF._m;
-        for (let KF = 0; KF < 16; KF++) IF[KF] = cF[KF] - Math.floor(cF[KF]);
-        return FF.markAsUpdated(), FF
+      fractToRef(ss) {
+        const Ms = this._m,
+          qs = ss._m;
+        for (let Ps = 0; Ps < 16; Ps++) qs[Ps] = Ms[Ps] - Math.floor(Ms[Ps]);
+        return ss.markAsUpdated(), ss
       }
       clone() {
-        const FF = new zF;
-        return FF.vy(this), FF
+        const ss = new Os;
+        return ss.uL(this), ss
       }
       getClassName() {
         return "Matrix"
       }
       getHashCode() {
-        let FF = rF(this._m[0]);
-        for (let cF = 1; cF < 16; cF++) FF = 397 * FF ^ rF(this._m[cF]);
-        return FF
+        let ss = zs(this._m[0]);
+        for (let Ms = 1; Ms < 16; Ms++) ss = 397 * ss ^ zs(this._m[Ms]);
+        return ss
       }
-      decomposeToTransformNode(FF) {
-        return FF.rotationQuaternion = FF.rotationQuaternion || new YF, this.decompose(FF.HG, FF.rotationQuaternion, FF.position)
+      decomposeToTransformNode(ss) {
+        return ss.rotationQuaternion = ss.rotationQuaternion || new Bs, this.decompose(ss.oX, ss.rotationQuaternion, ss.position)
       }
-      decompose(FF, cF, IF, KF) {
-        let sF = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        if (this._isIdentity) return IF && IF.RIF(0), FF && FF.RIF(1), cF && cF.gIF(0, 0, 0, 1), !0;
-        const AF = this._m;
-        if (IF && IF.gIF(AF[12], AF[13], AF[14]), (FF = FF || BF.vY[0]).x = Math.sqrt(AF[0] * AF[0] + AF[1] * AF[1] + AF[2] * AF[2]), FF.y = Math.sqrt(AF[4] * AF[4] + AF[5] * AF[5] + AF[6] * AF[6]), FF.z = Math.sqrt(AF[8] * AF[8] + AF[9] * AF[9] + AF[10] * AF[10]), KF) {
-          const cF = (sF ? KF.absoluteScaling.x : KF.HG.x) < 0 ? -1 : 1,
-            IF = (sF ? KF.absoluteScaling.y : KF.HG.y) < 0 ? -1 : 1,
-            AF = (sF ? KF.absoluteScaling.z : KF.HG.z) < 0 ? -1 : 1;
-          FF.x *= cF, FF.y *= IF, FF.z *= AF
-        } else this.determinant() <= 0 && (FF.y *= -1);
-        if (0 === FF._x || 0 === FF._y || 0 === FF._z) return cF && cF.gIF(0, 0, 0, 1), !1;
-        if (cF) {
-          const IF = 1 / FF._x,
-            KF = 1 / FF._y,
-            sF = 1 / FF._z;
-          zF.FromValuesToRef(AF[0] * IF, AF[1] * IF, AF[2] * IF, 0, AF[4] * KF, AF[5] * KF, AF[6] * KF, 0, AF[8] * sF, AF[9] * sF, AF[10] * sF, 0, 0, 0, 0, 1, BF.Matrix[0]), YF.FromRotationMatrixToRef(BF.Matrix[0], cF)
+      decompose(ss, Ms, qs, Ps) {
+        let as = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        if (this._isIdentity) return qs && qs.lqs(0), ss && ss.lqs(1), Ms && Ms.BPs(0, 0, 0, 1), !0;
+        const Ys = this._m;
+        if (qs && qs.BPs(Ys[12], Ys[13], Ys[14]), (ss = ss || is.uB[0]).x = Math.sqrt(Ys[0] * Ys[0] + Ys[1] * Ys[1] + Ys[2] * Ys[2]), ss.y = Math.sqrt(Ys[4] * Ys[4] + Ys[5] * Ys[5] + Ys[6] * Ys[6]), ss.z = Math.sqrt(Ys[8] * Ys[8] + Ys[9] * Ys[9] + Ys[10] * Ys[10]), Ps) {
+          const Ms = (as ? Ps.absoluteScaling.x : Ps.oX.x) < 0 ? -1 : 1,
+            qs = (as ? Ps.absoluteScaling.y : Ps.oX.y) < 0 ? -1 : 1,
+            Ys = (as ? Ps.absoluteScaling.z : Ps.oX.z) < 0 ? -1 : 1;
+          ss.x *= Ms, ss.y *= qs, ss.z *= Ys
+        } else this.determinant() <= 0 && (ss.y *= -1);
+        if (0 === ss._x || 0 === ss._y || 0 === ss._z) return Ms && Ms.BPs(0, 0, 0, 1), !1;
+        if (Ms) {
+          const qs = 1 / ss._x,
+            Ps = 1 / ss._y,
+            as = 1 / ss._z;
+          Os.FromValuesToRef(Ys[0] * qs, Ys[1] * qs, Ys[2] * qs, 0, Ys[4] * Ps, Ys[5] * Ps, Ys[6] * Ps, 0, Ys[8] * as, Ys[9] * as, Ys[10] * as, 0, 0, 0, 0, 1, is.Matrix[0]), Bs.FromRotationMatrixToRef(is.Matrix[0], Ms)
         }
         return !0
       }
-      getRow(FF) {
-        if (FF < 0 || FF > 3) return null;
-        const cF = 4 * FF;
-        return new QF(this._m[cF + 0], this._m[cF + 1], this._m[cF + 2], this._m[cF + 3])
+      getRow(ss) {
+        if (ss < 0 || ss > 3) return null;
+        const Ms = 4 * ss;
+        return new os(this._m[Ms + 0], this._m[Ms + 1], this._m[Ms + 2], this._m[Ms + 3])
       }
-      getRowToRef(FF, cF) {
-        if (FF >= 0 && FF <= 3) {
-          const IF = 4 * FF;
-          cF.x = this._m[IF + 0], cF.y = this._m[IF + 1], cF.z = this._m[IF + 2], cF.w = this._m[IF + 3]
+      getRowToRef(ss, Ms) {
+        if (ss >= 0 && ss <= 3) {
+          const qs = 4 * ss;
+          Ms.x = this._m[qs + 0], Ms.y = this._m[qs + 1], Ms.z = this._m[qs + 2], Ms.w = this._m[qs + 3]
         }
-        return cF
+        return Ms
       }
-      setRow(FF, cF) {
-        return this.setRowFromFloats(FF, cF.x, cF.y, cF.z, cF.w)
+      setRow(ss, Ms) {
+        return this.setRowFromFloats(ss, Ms.x, Ms.y, Ms.z, Ms.w)
       }
       transpose() {
-        const FF = new zF;
-        return zF.TransposeToRef(this, FF), FF
+        const ss = new Os;
+        return Os.TransposeToRef(this, ss), ss
       }
-      transposeToRef(FF) {
-        return zF.TransposeToRef(this, FF), FF
+      transposeToRef(ss) {
+        return Os.TransposeToRef(this, ss), ss
       }
-      setRowFromFloats(FF, cF, IF, KF, sF) {
-        if (FF < 0 || FF > 3) return this;
-        const AF = 4 * FF;
-        return this._m[AF + 0] = cF, this._m[AF + 1] = IF, this._m[AF + 2] = KF, this._m[AF + 3] = sF, this.markAsUpdated(), this
+      setRowFromFloats(ss, Ms, qs, Ps, as) {
+        if (ss < 0 || ss > 3) return this;
+        const Ys = 4 * ss;
+        return this._m[Ys + 0] = Ms, this._m[Ys + 1] = qs, this._m[Ys + 2] = Ps, this._m[Ys + 3] = as, this.markAsUpdated(), this
       }
-      scale(FF) {
-        const cF = new zF;
-        return this.scaleToRef(FF, cF), cF
+      scale(ss) {
+        const Ms = new Os;
+        return this.scaleToRef(ss, Ms), Ms
       }
-      scaleToRef(FF, cF) {
-        for (let IF = 0; IF < 16; IF++) cF._m[IF] = this._m[IF] * FF;
-        return cF.markAsUpdated(), cF
+      scaleToRef(ss, Ms) {
+        for (let qs = 0; qs < 16; qs++) Ms._m[qs] = this._m[qs] * ss;
+        return Ms.markAsUpdated(), Ms
       }
-      scaleAndAddToRef(FF, cF) {
-        for (let IF = 0; IF < 16; IF++) cF._m[IF] += this._m[IF] * FF;
-        return cF.markAsUpdated(), cF
+      scaleAndAddToRef(ss, Ms) {
+        for (let qs = 0; qs < 16; qs++) Ms._m[qs] += this._m[qs] * ss;
+        return Ms.markAsUpdated(), Ms
       }
-      scaleInPlace(FF) {
-        const cF = this._m;
-        for (let IF = 0; IF < 16; IF++) cF[IF] *= FF;
+      scaleInPlace(ss) {
+        const Ms = this._m;
+        for (let qs = 0; qs < 16; qs++) Ms[qs] *= ss;
         return this.markAsUpdated(), this
       }
-      toNormalMatrix(FF) {
-        const cF = BF.Matrix[0];
-        this.invertToRef(cF), cF.transposeToRef(FF);
-        const IF = FF._m;
-        return zF.FromValuesToRef(IF[0], IF[1], IF[2], 0, IF[4], IF[5], IF[6], 0, IF[8], IF[9], IF[10], 0, 0, 0, 0, 1, FF), FF
+      toNormalMatrix(ss) {
+        const Ms = is.Matrix[0];
+        this.invertToRef(Ms), Ms.transposeToRef(ss);
+        const qs = ss._m;
+        return Os.FromValuesToRef(qs[0], qs[1], qs[2], 0, qs[4], qs[5], qs[6], 0, qs[8], qs[9], qs[10], 0, 0, 0, 0, 1, ss), ss
       }
       getRotationMatrix() {
-        const FF = new zF;
-        return this.getRotationMatrixToRef(FF), FF
+        const ss = new Os;
+        return this.getRotationMatrixToRef(ss), ss
       }
-      getRotationMatrixToRef(FF) {
-        const cF = BF.vY[0];
-        if (!this.decompose(cF)) return zF.IdentityToRef(FF), FF;
-        const IF = this._m,
-          KF = 1 / cF._x,
-          sF = 1 / cF._y,
-          AF = 1 / cF._z;
-        return zF.FromValuesToRef(IF[0] * KF, IF[1] * KF, IF[2] * KF, 0, IF[4] * sF, IF[5] * sF, IF[6] * sF, 0, IF[8] * AF, IF[9] * AF, IF[10] * AF, 0, 0, 0, 0, 1, FF), FF
+      getRotationMatrixToRef(ss) {
+        const Ms = is.uB[0];
+        if (!this.decompose(Ms)) return Os.IdentityToRef(ss), ss;
+        const qs = this._m,
+          Ps = 1 / Ms._x,
+          as = 1 / Ms._y,
+          Ys = 1 / Ms._z;
+        return Os.FromValuesToRef(qs[0] * Ps, qs[1] * Ps, qs[2] * Ps, 0, qs[4] * as, qs[5] * as, qs[6] * as, 0, qs[8] * Ys, qs[9] * Ys, qs[10] * Ys, 0, 0, 0, 0, 1, ss), ss
       }
       toggleModelMatrixHandInPlace() {
-        const FF = this._m;
-        return FF[2] *= -1, FF[6] *= -1, FF[8] *= -1, FF[9] *= -1, FF[14] *= -1, this.markAsUpdated(), this
+        const ss = this._m;
+        return ss[2] *= -1, ss[6] *= -1, ss[8] *= -1, ss[9] *= -1, ss[14] *= -1, this.markAsUpdated(), this
       }
       toggleProjectionMatrixHandInPlace() {
-        const FF = this._m;
-        return FF[8] *= -1, FF[9] *= -1, FF[10] *= -1, FF[11] *= -1, this.markAsUpdated(), this
+        const ss = this._m;
+        return ss[8] *= -1, ss[9] *= -1, ss[10] *= -1, ss[11] *= -1, this.markAsUpdated(), this
       }
       _convertProjectionToHalfZRangeInPlace() {
-        return this.multiplyToRef(SF, this), this
+        return this.multiplyToRef(ts, this), this
       }
-      static FromArray(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const IF = new zF;
-        return zF.FromArrayToRef(FF, cF, IF), IF
+      static FromArray(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const qs = new Os;
+        return Os.FromArrayToRef(ss, Ms, qs), qs
       }
-      static FromArrayToRef(FF, cF, IF) {
-        for (let KF = 0; KF < 16; KF++) IF._m[KF] = FF[KF + cF];
-        return IF.markAsUpdated(), IF
+      static FromArrayToRef(ss, Ms, qs) {
+        for (let Ps = 0; Ps < 16; Ps++) qs._m[Ps] = ss[Ps + Ms];
+        return qs.markAsUpdated(), qs
       }
-      static FromFloat32ArrayToRefScaled(FF, cF, IF, KF) {
-        return KF._m[0] = FF[0 + cF] * IF, KF._m[1] = FF[1 + cF] * IF, KF._m[2] = FF[2 + cF] * IF, KF._m[3] = FF[3 + cF] * IF, KF._m[4] = FF[4 + cF] * IF, KF._m[5] = FF[5 + cF] * IF, KF._m[6] = FF[6 + cF] * IF, KF._m[7] = FF[7 + cF] * IF, KF._m[8] = FF[8 + cF] * IF, KF._m[9] = FF[9 + cF] * IF, KF._m[10] = FF[10 + cF] * IF, KF._m[11] = FF[11 + cF] * IF, KF._m[12] = FF[12 + cF] * IF, KF._m[13] = FF[13 + cF] * IF, KF._m[14] = FF[14 + cF] * IF, KF._m[15] = FF[15 + cF] * IF, KF.markAsUpdated(), KF
+      static FromFloat32ArrayToRefScaled(ss, Ms, qs, Ps) {
+        return Ps._m[0] = ss[0 + Ms] * qs, Ps._m[1] = ss[1 + Ms] * qs, Ps._m[2] = ss[2 + Ms] * qs, Ps._m[3] = ss[3 + Ms] * qs, Ps._m[4] = ss[4 + Ms] * qs, Ps._m[5] = ss[5 + Ms] * qs, Ps._m[6] = ss[6 + Ms] * qs, Ps._m[7] = ss[7 + Ms] * qs, Ps._m[8] = ss[8 + Ms] * qs, Ps._m[9] = ss[9 + Ms] * qs, Ps._m[10] = ss[10 + Ms] * qs, Ps._m[11] = ss[11 + Ms] * qs, Ps._m[12] = ss[12 + Ms] * qs, Ps._m[13] = ss[13 + Ms] * qs, Ps._m[14] = ss[14 + Ms] * qs, Ps._m[15] = ss[15 + Ms] * qs, Ps.markAsUpdated(), Ps
       }
       static get IdentityReadOnly() {
-        return zF._IdentityReadOnly
+        return Os._IdentityReadOnly
       }
-      static FromValuesToRef(FF, cF, IF, KF, sF, AF, uF, iF, bF, oF, rF, GF, kF, QF, YF, zF, BF) {
-        const JF = BF._m;
-        JF[0] = FF, JF[1] = cF, JF[2] = IF, JF[3] = KF, JF[4] = sF, JF[5] = AF, JF[6] = uF, JF[7] = iF, JF[8] = bF, JF[9] = oF, JF[10] = rF, JF[11] = GF, JF[12] = kF, JF[13] = QF, JF[14] = YF, JF[15] = zF, BF.markAsUpdated()
+      static FromValuesToRef(ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs, zs, Xs, ds, os, Bs, Os, is) {
+        const Ds = is._m;
+        Ds[0] = ss, Ds[1] = Ms, Ds[2] = qs, Ds[3] = Ps, Ds[4] = as, Ds[5] = Ys, Ds[6] = bs, Ds[7] = gs, Ds[8] = vs, Ds[9] = Fs, Ds[10] = zs, Ds[11] = Xs, Ds[12] = ds, Ds[13] = os, Ds[14] = Bs, Ds[15] = Os, is.markAsUpdated()
       }
-      static FromValues(FF, cF, IF, KF, sF, AF, uF, iF, bF, oF, rF, GF, kF, QF, YF, BF) {
-        const JF = new zF,
-          SF = JF._m;
-        return SF[0] = FF, SF[1] = cF, SF[2] = IF, SF[3] = KF, SF[4] = sF, SF[5] = AF, SF[6] = uF, SF[7] = iF, SF[8] = bF, SF[9] = oF, SF[10] = rF, SF[11] = GF, SF[12] = kF, SF[13] = QF, SF[14] = YF, SF[15] = BF, JF.markAsUpdated(), JF
+      static FromValues(ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs, zs, Xs, ds, os, Bs, is) {
+        const Ds = new Os,
+          ts = Ds._m;
+        return ts[0] = ss, ts[1] = Ms, ts[2] = qs, ts[3] = Ps, ts[4] = as, ts[5] = Ys, ts[6] = bs, ts[7] = gs, ts[8] = vs, ts[9] = Fs, ts[10] = zs, ts[11] = Xs, ts[12] = ds, ts[13] = os, ts[14] = Bs, ts[15] = is, Ds.markAsUpdated(), Ds
       }
-      static Compose(FF, cF, IF) {
-        const KF = new zF;
-        return zF.ComposeToRef(FF, cF, IF, KF), KF
+      static Compose(ss, Ms, qs) {
+        const Ps = new Os;
+        return Os.ComposeToRef(ss, Ms, qs, Ps), Ps
       }
-      static ComposeToRef(FF, cF, IF, KF) {
-        const sF = KF._m,
-          AF = cF._x,
-          uF = cF._y,
-          iF = cF._z,
-          bF = cF._w,
-          oF = AF + AF,
-          rF = uF + uF,
-          GF = iF + iF,
-          kF = AF * oF,
-          QF = AF * rF,
-          YF = AF * GF,
-          zF = uF * rF,
-          BF = uF * GF,
-          JF = iF * GF,
-          SF = bF * oF,
-          VF = bF * rF,
-          tF = bF * GF,
-          RF = FF._x,
-          pF = FF._y,
-          fF = FF._z;
-        return sF[0] = (1 - (zF + JF)) * RF, sF[1] = (QF + tF) * RF, sF[2] = (YF - VF) * RF, sF[3] = 0, sF[4] = (QF - tF) * pF, sF[5] = (1 - (kF + JF)) * pF, sF[6] = (BF + SF) * pF, sF[7] = 0, sF[8] = (YF + VF) * fF, sF[9] = (BF - SF) * fF, sF[10] = (1 - (kF + zF)) * fF, sF[11] = 0, sF[12] = IF._x, sF[13] = IF._y, sF[14] = IF._z, sF[15] = 1, KF.markAsUpdated(), KF
+      static ComposeToRef(ss, Ms, qs, Ps) {
+        const as = Ps._m,
+          Ys = Ms._x,
+          bs = Ms._y,
+          gs = Ms._z,
+          vs = Ms._w,
+          Fs = Ys + Ys,
+          zs = bs + bs,
+          Xs = gs + gs,
+          ds = Ys * Fs,
+          os = Ys * zs,
+          Bs = Ys * Xs,
+          Os = bs * zs,
+          is = bs * Xs,
+          Ds = gs * Xs,
+          ts = vs * Fs,
+          Gs = vs * zs,
+          Zs = vs * Xs,
+          Us = ss._x,
+          Qs = ss._y,
+          Ws = ss._z;
+        return as[0] = (1 - (Os + Ds)) * Us, as[1] = (os + Zs) * Us, as[2] = (Bs - Gs) * Us, as[3] = 0, as[4] = (os - Zs) * Qs, as[5] = (1 - (ds + Ds)) * Qs, as[6] = (is + ts) * Qs, as[7] = 0, as[8] = (Bs + Gs) * Ws, as[9] = (is - ts) * Ws, as[10] = (1 - (ds + Os)) * Ws, as[11] = 0, as[12] = qs._x, as[13] = qs._y, as[14] = qs._z, as[15] = 1, Ps.markAsUpdated(), Ps
       }
       static Identity() {
-        const FF = zF.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
-        return FF._updateIdentityStatus(!0), FF
+        const ss = Os.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+        return ss._updateIdentityStatus(!0), ss
       }
-      static IdentityToRef(FF) {
-        return zF.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, FF), FF._updateIdentityStatus(!0), FF
+      static IdentityToRef(ss) {
+        return Os.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, ss), ss._updateIdentityStatus(!0), ss
       }
       static Zero() {
-        const FF = zF.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
-        return FF._updateIdentityStatus(!1), FF
+        const ss = Os.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+        return ss._updateIdentityStatus(!1), ss
       }
-      static RotationX(FF) {
-        const cF = new zF;
-        return zF.RotationXToRef(FF, cF), cF
+      static RotationX(ss) {
+        const Ms = new Os;
+        return Os.RotationXToRef(ss, Ms), Ms
       }
-      static Invert(FF) {
-        const cF = new zF;
-        return FF.invertToRef(cF), cF
+      static Invert(ss) {
+        const Ms = new Os;
+        return ss.invertToRef(Ms), Ms
       }
-      static RotationXToRef(FF, cF) {
-        const IF = Math.sin(FF),
-          KF = Math.cos(FF);
-        return zF.FromValuesToRef(1, 0, 0, 0, 0, KF, IF, 0, 0, -IF, KF, 0, 0, 0, 0, 1, cF), cF._updateIdentityStatus(1 === KF && 0 === IF), cF
+      static RotationXToRef(ss, Ms) {
+        const qs = Math.sin(ss),
+          Ps = Math.cos(ss);
+        return Os.FromValuesToRef(1, 0, 0, 0, 0, Ps, qs, 0, 0, -qs, Ps, 0, 0, 0, 0, 1, Ms), Ms._updateIdentityStatus(1 === Ps && 0 === qs), Ms
       }
-      static RotationY(FF) {
-        const cF = new zF;
-        return zF.RotationYToRef(FF, cF), cF
+      static RotationY(ss) {
+        const Ms = new Os;
+        return Os.RotationYToRef(ss, Ms), Ms
       }
-      static RotationYToRef(FF, cF) {
-        const IF = Math.sin(FF),
-          KF = Math.cos(FF);
-        return zF.FromValuesToRef(KF, 0, -IF, 0, 0, 1, 0, 0, IF, 0, KF, 0, 0, 0, 0, 1, cF), cF._updateIdentityStatus(1 === KF && 0 === IF), cF
+      static RotationYToRef(ss, Ms) {
+        const qs = Math.sin(ss),
+          Ps = Math.cos(ss);
+        return Os.FromValuesToRef(Ps, 0, -qs, 0, 0, 1, 0, 0, qs, 0, Ps, 0, 0, 0, 0, 1, Ms), Ms._updateIdentityStatus(1 === Ps && 0 === qs), Ms
       }
-      static RotationZ(FF) {
-        const cF = new zF;
-        return zF.RotationZToRef(FF, cF), cF
+      static RotationZ(ss) {
+        const Ms = new Os;
+        return Os.RotationZToRef(ss, Ms), Ms
       }
-      static RotationZToRef(FF, cF) {
-        const IF = Math.sin(FF),
-          KF = Math.cos(FF);
-        return zF.FromValuesToRef(KF, IF, 0, 0, -IF, KF, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, cF), cF._updateIdentityStatus(1 === KF && 0 === IF), cF
+      static RotationZToRef(ss, Ms) {
+        const qs = Math.sin(ss),
+          Ps = Math.cos(ss);
+        return Os.FromValuesToRef(Ps, qs, 0, 0, -qs, Ps, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, Ms), Ms._updateIdentityStatus(1 === Ps && 0 === qs), Ms
       }
-      static RotationAxis(FF, cF) {
-        const IF = new zF;
-        return zF.RotationAxisToRef(FF, cF, IF), IF
+      static RotationAxis(ss, Ms) {
+        const qs = new Os;
+        return Os.RotationAxisToRef(ss, Ms, qs), qs
       }
-      static RotationAxisToRef(FF, cF, IF) {
-        const KF = Math.sin(-cF),
-          sF = Math.cos(-cF),
-          AF = 1 - sF;
-        FF = FF.normalizeToRef(BF.vY[0]);
-        const uF = IF._m;
-        return uF[0] = FF._x * FF._x * AF + sF, uF[1] = FF._x * FF._y * AF - FF._z * KF, uF[2] = FF._x * FF._z * AF + FF._y * KF, uF[3] = 0, uF[4] = FF._y * FF._x * AF + FF._z * KF, uF[5] = FF._y * FF._y * AF + sF, uF[6] = FF._y * FF._z * AF - FF._x * KF, uF[7] = 0, uF[8] = FF._z * FF._x * AF - FF._y * KF, uF[9] = FF._z * FF._y * AF + FF._x * KF, uF[10] = FF._z * FF._z * AF + sF, uF[11] = 0, uF[12] = 0, uF[13] = 0, uF[14] = 0, uF[15] = 1, IF.markAsUpdated(), IF
+      static RotationAxisToRef(ss, Ms, qs) {
+        const Ps = Math.sin(-Ms),
+          as = Math.cos(-Ms),
+          Ys = 1 - as;
+        ss = ss.normalizeToRef(is.uB[0]);
+        const bs = qs._m;
+        return bs[0] = ss._x * ss._x * Ys + as, bs[1] = ss._x * ss._y * Ys - ss._z * Ps, bs[2] = ss._x * ss._z * Ys + ss._y * Ps, bs[3] = 0, bs[4] = ss._y * ss._x * Ys + ss._z * Ps, bs[5] = ss._y * ss._y * Ys + as, bs[6] = ss._y * ss._z * Ys - ss._x * Ps, bs[7] = 0, bs[8] = ss._z * ss._x * Ys - ss._y * Ps, bs[9] = ss._z * ss._y * Ys + ss._x * Ps, bs[10] = ss._z * ss._z * Ys + as, bs[11] = 0, bs[12] = 0, bs[13] = 0, bs[14] = 0, bs[15] = 1, qs.markAsUpdated(), qs
       }
-      static RotationAlignToRef(FF, cF, IF) {
-        let sF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const AF = kF.Dot(cF, FF),
-          uF = IF._m;
-        if (AF < -1 + KF.b) uF[0] = -1, uF[1] = 0, uF[2] = 0, uF[3] = 0, uF[4] = 0, uF[5] = sF ? 1 : -1, uF[6] = 0, uF[7] = 0, uF[8] = 0, uF[9] = 0, uF[10] = sF ? -1 : 1, uF[11] = 0;
+      static RotationAlignToRef(ss, Ms, qs) {
+        let as = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const Ys = ds.Dot(Ms, ss),
+          bs = qs._m;
+        if (Ys < -1 + Ps.c) bs[0] = -1, bs[1] = 0, bs[2] = 0, bs[3] = 0, bs[4] = 0, bs[5] = as ? 1 : -1, bs[6] = 0, bs[7] = 0, bs[8] = 0, bs[9] = 0, bs[10] = as ? -1 : 1, bs[11] = 0;
         else {
-          const IF = kF.Cross(cF, FF),
-            KF = 1 / (1 + AF);
-          uF[0] = IF._x * IF._x * KF + AF, uF[1] = IF._y * IF._x * KF - IF._z, uF[2] = IF._z * IF._x * KF + IF._y, uF[3] = 0, uF[4] = IF._x * IF._y * KF + IF._z, uF[5] = IF._y * IF._y * KF + AF, uF[6] = IF._z * IF._y * KF - IF._x, uF[7] = 0, uF[8] = IF._x * IF._z * KF - IF._y, uF[9] = IF._y * IF._z * KF + IF._x, uF[10] = IF._z * IF._z * KF + AF, uF[11] = 0
+          const qs = ds.Cross(Ms, ss),
+            Ps = 1 / (1 + Ys);
+          bs[0] = qs._x * qs._x * Ps + Ys, bs[1] = qs._y * qs._x * Ps - qs._z, bs[2] = qs._z * qs._x * Ps + qs._y, bs[3] = 0, bs[4] = qs._x * qs._y * Ps + qs._z, bs[5] = qs._y * qs._y * Ps + Ys, bs[6] = qs._z * qs._y * Ps - qs._x, bs[7] = 0, bs[8] = qs._x * qs._z * Ps - qs._y, bs[9] = qs._y * qs._z * Ps + qs._x, bs[10] = qs._z * qs._z * Ps + Ys, bs[11] = 0
         }
-        return uF[12] = 0, uF[13] = 0, uF[14] = 0, uF[15] = 1, IF.markAsUpdated(), IF
+        return bs[12] = 0, bs[13] = 0, bs[14] = 0, bs[15] = 1, qs.markAsUpdated(), qs
       }
-      static RotationYawPitchRoll(FF, cF, IF) {
-        const KF = new zF;
-        return zF.RotationYawPitchRollToRef(FF, cF, IF, KF), KF
+      static RotationYawPitchRoll(ss, Ms, qs) {
+        const Ps = new Os;
+        return Os.RotationYawPitchRollToRef(ss, Ms, qs, Ps), Ps
       }
-      static RotationYawPitchRollToRef(FF, cF, IF, KF) {
-        return YF.RotationYawPitchRollToRef(FF, cF, IF, BF.Quaternion[0]), BF.Quaternion[0].toRotationMatrix(KF), KF
+      static RotationYawPitchRollToRef(ss, Ms, qs, Ps) {
+        return Bs.RotationYawPitchRollToRef(ss, Ms, qs, is.Quaternion[0]), is.Quaternion[0].toRotationMatrix(Ps), Ps
       }
-      static Scaling(FF, cF, IF) {
-        const KF = new zF;
-        return zF.ScalingToRef(FF, cF, IF, KF), KF
+      static Scaling(ss, Ms, qs) {
+        const Ps = new Os;
+        return Os.ScalingToRef(ss, Ms, qs, Ps), Ps
       }
-      static ScalingToRef(FF, cF, IF, KF) {
-        return zF.FromValuesToRef(FF, 0, 0, 0, 0, cF, 0, 0, 0, 0, IF, 0, 0, 0, 0, 1, KF), KF._updateIdentityStatus(1 === FF && 1 === cF && 1 === IF), KF
+      static ScalingToRef(ss, Ms, qs, Ps) {
+        return Os.FromValuesToRef(ss, 0, 0, 0, 0, Ms, 0, 0, 0, 0, qs, 0, 0, 0, 0, 1, Ps), Ps._updateIdentityStatus(1 === ss && 1 === Ms && 1 === qs), Ps
       }
-      static Translation(FF, cF, IF) {
-        const KF = new zF;
-        return zF.TranslationToRef(FF, cF, IF, KF), KF
+      static Translation(ss, Ms, qs) {
+        const Ps = new Os;
+        return Os.TranslationToRef(ss, Ms, qs, Ps), Ps
       }
-      static TranslationToRef(FF, cF, IF, KF) {
-        return zF.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, FF, cF, IF, 1, KF), KF._updateIdentityStatus(0 === FF && 0 === cF && 0 === IF), KF
+      static TranslationToRef(ss, Ms, qs, Ps) {
+        return Os.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, ss, Ms, qs, 1, Ps), Ps._updateIdentityStatus(0 === ss && 0 === Ms && 0 === qs), Ps
       }
-      static Lerp(FF, cF, IF) {
-        const KF = new zF;
-        return zF.LerpToRef(FF, cF, IF, KF), KF
+      static Lerp(ss, Ms, qs) {
+        const Ps = new Os;
+        return Os.LerpToRef(ss, Ms, qs, Ps), Ps
       }
-      static LerpToRef(FF, cF, IF, KF) {
-        const sF = KF._m,
-          AF = FF.m,
-          uF = cF.m;
-        for (let iF = 0; iF < 16; iF++) sF[iF] = AF[iF] * (1 - IF) + uF[iF] * IF;
-        return KF.markAsUpdated(), KF
+      static LerpToRef(ss, Ms, qs, Ps) {
+        const as = Ps._m,
+          Ys = ss.m,
+          bs = Ms.m;
+        for (let gs = 0; gs < 16; gs++) as[gs] = Ys[gs] * (1 - qs) + bs[gs] * qs;
+        return Ps.markAsUpdated(), Ps
       }
-      static DecomposeLerp(FF, cF, IF) {
-        const KF = new zF;
-        return zF.DecomposeLerpToRef(FF, cF, IF, KF), KF
+      static DecomposeLerp(ss, Ms, qs) {
+        const Ps = new Os;
+        return Os.DecomposeLerpToRef(ss, Ms, qs, Ps), Ps
       }
-      static DecomposeLerpToRef(FF, cF, IF, KF) {
-        const sF = BF.vY[0],
-          AF = BF.Quaternion[0],
-          uF = BF.vY[1];
-        FF.decompose(sF, AF, uF);
-        const iF = BF.vY[2],
-          bF = BF.Quaternion[1],
-          oF = BF.vY[3];
-        cF.decompose(iF, bF, oF);
-        const rF = BF.vY[4];
-        kF.LerpToRef(sF, iF, IF, rF);
-        const GF = BF.Quaternion[2];
-        YF.SlerpToRef(AF, bF, IF, GF);
-        const QF = BF.vY[5];
-        return kF.LerpToRef(uF, oF, IF, QF), zF.ComposeToRef(rF, GF, QF, KF), KF
+      static DecomposeLerpToRef(ss, Ms, qs, Ps) {
+        const as = is.uB[0],
+          Ys = is.Quaternion[0],
+          bs = is.uB[1];
+        ss.decompose(as, Ys, bs);
+        const gs = is.uB[2],
+          vs = is.Quaternion[1],
+          Fs = is.uB[3];
+        Ms.decompose(gs, vs, Fs);
+        const zs = is.uB[4];
+        ds.LerpToRef(as, gs, qs, zs);
+        const Xs = is.Quaternion[2];
+        Bs.SlerpToRef(Ys, vs, qs, Xs);
+        const os = is.uB[5];
+        return ds.LerpToRef(bs, Fs, qs, os), Os.ComposeToRef(zs, Xs, os, Ps), Ps
       }
-      static LookAtLH(FF, cF, IF) {
-        const KF = new zF;
-        return zF.LookAtLHToRef(FF, cF, IF, KF), KF
+      static LookAtLH(ss, Ms, qs) {
+        const Ps = new Os;
+        return Os.LookAtLHToRef(ss, Ms, qs, Ps), Ps
       }
-      static LookAtLHToRef(FF, cF, IF, KF) {
-        const sF = BF.vY[0],
-          AF = BF.vY[1],
-          uF = BF.vY[2];
-        cF.subtractToRef(FF, uF), uF.normalize(), kF.CrossToRef(IF, uF, sF);
-        const iF = sF.lengthSquared();
-        0 === iF ? sF.x = 1 : sF.normalizeFromLength(Math.sqrt(iF)), kF.CrossToRef(uF, sF, AF), AF.normalize();
-        const bF = -kF.Dot(sF, FF),
-          oF = -kF.Dot(AF, FF),
-          rF = -kF.Dot(uF, FF);
-        return zF.FromValuesToRef(sF._x, AF._x, uF._x, 0, sF._y, AF._y, uF._y, 0, sF._z, AF._z, uF._z, 0, bF, oF, rF, 1, KF), KF
+      static LookAtLHToRef(ss, Ms, qs, Ps) {
+        const as = is.uB[0],
+          Ys = is.uB[1],
+          bs = is.uB[2];
+        Ms.subtractToRef(ss, bs), bs.normalize(), ds.CrossToRef(qs, bs, as);
+        const gs = as.lengthSquared();
+        0 === gs ? as.x = 1 : as.normalizeFromLength(Math.sqrt(gs)), ds.CrossToRef(bs, as, Ys), Ys.normalize();
+        const vs = -ds.Dot(as, ss),
+          Fs = -ds.Dot(Ys, ss),
+          zs = -ds.Dot(bs, ss);
+        return Os.FromValuesToRef(as._x, Ys._x, bs._x, 0, as._y, Ys._y, bs._y, 0, as._z, Ys._z, bs._z, 0, vs, Fs, zs, 1, Ps), Ps
       }
-      static LookAtRH(FF, cF, IF) {
-        const KF = new zF;
-        return zF.LookAtRHToRef(FF, cF, IF, KF), KF
+      static LookAtRH(ss, Ms, qs) {
+        const Ps = new Os;
+        return Os.LookAtRHToRef(ss, Ms, qs, Ps), Ps
       }
-      static LookAtRHToRef(FF, cF, IF, KF) {
-        const sF = BF.vY[0],
-          AF = BF.vY[1],
-          uF = BF.vY[2];
-        FF.subtractToRef(cF, uF), uF.normalize(), kF.CrossToRef(IF, uF, sF);
-        const iF = sF.lengthSquared();
-        0 === iF ? sF.x = 1 : sF.normalizeFromLength(Math.sqrt(iF)), kF.CrossToRef(uF, sF, AF), AF.normalize();
-        const bF = -kF.Dot(sF, FF),
-          oF = -kF.Dot(AF, FF),
-          rF = -kF.Dot(uF, FF);
-        return zF.FromValuesToRef(sF._x, AF._x, uF._x, 0, sF._y, AF._y, uF._y, 0, sF._z, AF._z, uF._z, 0, bF, oF, rF, 1, KF), KF
+      static LookAtRHToRef(ss, Ms, qs, Ps) {
+        const as = is.uB[0],
+          Ys = is.uB[1],
+          bs = is.uB[2];
+        ss.subtractToRef(Ms, bs), bs.normalize(), ds.CrossToRef(qs, bs, as);
+        const gs = as.lengthSquared();
+        0 === gs ? as.x = 1 : as.normalizeFromLength(Math.sqrt(gs)), ds.CrossToRef(bs, as, Ys), Ys.normalize();
+        const vs = -ds.Dot(as, ss),
+          Fs = -ds.Dot(Ys, ss),
+          zs = -ds.Dot(bs, ss);
+        return Os.FromValuesToRef(as._x, Ys._x, bs._x, 0, as._y, Ys._y, bs._y, 0, as._z, Ys._z, bs._z, 0, vs, Fs, zs, 1, Ps), Ps
       }
-      static LookDirectionLH(FF, cF) {
-        const IF = new zF;
-        return zF.LookDirectionLHToRef(FF, cF, IF), IF
+      static LookDirectionLH(ss, Ms) {
+        const qs = new Os;
+        return Os.LookDirectionLHToRef(ss, Ms, qs), qs
       }
-      static LookDirectionLHToRef(FF, cF, IF) {
-        const KF = BF.vY[0];
-        KF.vy(FF), KF.scaleInPlace(-1);
-        const sF = BF.vY[1];
-        return kF.CrossToRef(cF, KF, sF), zF.FromValuesToRef(sF._x, sF._y, sF._z, 0, cF._x, cF._y, cF._z, 0, KF._x, KF._y, KF._z, 0, 0, 0, 0, 1, IF), IF
+      static LookDirectionLHToRef(ss, Ms, qs) {
+        const Ps = is.uB[0];
+        Ps.uL(ss), Ps.scaleInPlace(-1);
+        const as = is.uB[1];
+        return ds.CrossToRef(Ms, Ps, as), Os.FromValuesToRef(as._x, as._y, as._z, 0, Ms._x, Ms._y, Ms._z, 0, Ps._x, Ps._y, Ps._z, 0, 0, 0, 0, 1, qs), qs
       }
-      static LookDirectionRH(FF, cF) {
-        const IF = new zF;
-        return zF.LookDirectionRHToRef(FF, cF, IF), IF
+      static LookDirectionRH(ss, Ms) {
+        const qs = new Os;
+        return Os.LookDirectionRHToRef(ss, Ms, qs), qs
       }
-      static LookDirectionRHToRef(FF, cF, IF) {
-        const KF = BF.vY[2];
-        return kF.CrossToRef(cF, FF, KF), zF.FromValuesToRef(KF._x, KF._y, KF._z, 0, cF._x, cF._y, cF._z, 0, FF._x, FF._y, FF._z, 0, 0, 0, 0, 1, IF), IF
+      static LookDirectionRHToRef(ss, Ms, qs) {
+        const Ps = is.uB[2];
+        return ds.CrossToRef(Ms, ss, Ps), Os.FromValuesToRef(Ps._x, Ps._y, Ps._z, 0, Ms._x, Ms._y, Ms._z, 0, ss._x, ss._y, ss._z, 0, 0, 0, 0, 1, qs), qs
       }
-      static OrthoLH(FF, cF, IF, KF, sF) {
-        const AF = new zF;
-        return zF.OrthoLHToRef(FF, cF, IF, KF, AF, sF), AF
+      static OrthoLH(ss, Ms, qs, Ps, as) {
+        const Ys = new Os;
+        return Os.OrthoLHToRef(ss, Ms, qs, Ps, Ys, as), Ys
       }
-      static OrthoLHToRef(FF, cF, IF, KF, sF, AF) {
-        const uF = 2 / FF,
-          iF = 2 / cF,
-          bF = 2 / (KF - IF),
-          oF = -(KF + IF) / (KF - IF);
-        return zF.FromValuesToRef(uF, 0, 0, 0, 0, iF, 0, 0, 0, 0, bF, 0, 0, 0, oF, 1, sF), AF && sF.multiplyToRef(SF, sF), sF._updateIdentityStatus(1 === uF && 1 === iF && 1 === bF && 0 === oF), sF
+      static OrthoLHToRef(ss, Ms, qs, Ps, as, Ys) {
+        const bs = 2 / ss,
+          gs = 2 / Ms,
+          vs = 2 / (Ps - qs),
+          Fs = -(Ps + qs) / (Ps - qs);
+        return Os.FromValuesToRef(bs, 0, 0, 0, 0, gs, 0, 0, 0, 0, vs, 0, 0, 0, Fs, 1, as), Ys && as.multiplyToRef(ts, as), as._updateIdentityStatus(1 === bs && 1 === gs && 1 === vs && 0 === Fs), as
       }
-      static OrthoOffCenterLH(FF, cF, IF, KF, sF, AF, uF) {
-        const iF = new zF;
-        return zF.OrthoOffCenterLHToRef(FF, cF, IF, KF, sF, AF, iF, uF), iF
+      static OrthoOffCenterLH(ss, Ms, qs, Ps, as, Ys, bs) {
+        const gs = new Os;
+        return Os.OrthoOffCenterLHToRef(ss, Ms, qs, Ps, as, Ys, gs, bs), gs
       }
-      static OrthoOffCenterLHToRef(FF, cF, IF, KF, sF, AF, uF, iF) {
-        const bF = 2 / (cF - FF),
-          oF = 2 / (KF - IF),
-          rF = 2 / (AF - sF),
-          GF = -(AF + sF) / (AF - sF),
-          kF = (FF + cF) / (FF - cF),
-          QF = (KF + IF) / (IF - KF);
-        return zF.FromValuesToRef(bF, 0, 0, 0, 0, oF, 0, 0, 0, 0, rF, 0, kF, QF, GF, 1, uF), iF && uF.multiplyToRef(SF, uF), uF.markAsUpdated(), uF
+      static OrthoOffCenterLHToRef(ss, Ms, qs, Ps, as, Ys, bs, gs) {
+        const vs = 2 / (Ms - ss),
+          Fs = 2 / (Ps - qs),
+          zs = 2 / (Ys - as),
+          Xs = -(Ys + as) / (Ys - as),
+          ds = (ss + Ms) / (ss - Ms),
+          os = (Ps + qs) / (qs - Ps);
+        return Os.FromValuesToRef(vs, 0, 0, 0, 0, Fs, 0, 0, 0, 0, zs, 0, ds, os, Xs, 1, bs), gs && bs.multiplyToRef(ts, bs), bs.markAsUpdated(), bs
       }
-      static ObliqueOffCenterLHToRef(FF, cF, IF, KF, sF, AF, uF, iF, bF, oF, rF) {
-        const GF = -uF * Math.cos(iF),
-          kF = -uF * Math.sin(iF);
-        return zF.TranslationToRef(0, 0, -bF, BF.Matrix[1]), zF.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, GF, kF, 1, 0, 0, 0, 0, 1, BF.Matrix[0]), BF.Matrix[1].multiplyToRef(BF.Matrix[0], BF.Matrix[0]), zF.TranslationToRef(0, 0, bF, BF.Matrix[1]), BF.Matrix[0].multiplyToRef(BF.Matrix[1], BF.Matrix[0]), zF.OrthoOffCenterLHToRef(FF, cF, IF, KF, sF, AF, oF, rF), BF.Matrix[0].multiplyToRef(oF, oF), oF
+      static ObliqueOffCenterLHToRef(ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs, zs) {
+        const Xs = -bs * Math.cos(gs),
+          ds = -bs * Math.sin(gs);
+        return Os.TranslationToRef(0, 0, -vs, is.Matrix[1]), Os.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, Xs, ds, 1, 0, 0, 0, 0, 1, is.Matrix[0]), is.Matrix[1].multiplyToRef(is.Matrix[0], is.Matrix[0]), Os.TranslationToRef(0, 0, vs, is.Matrix[1]), is.Matrix[0].multiplyToRef(is.Matrix[1], is.Matrix[0]), Os.OrthoOffCenterLHToRef(ss, Ms, qs, Ps, as, Ys, Fs, zs), is.Matrix[0].multiplyToRef(Fs, Fs), Fs
       }
-      static OrthoOffCenterRH(FF, cF, IF, KF, sF, AF, uF) {
-        const iF = new zF;
-        return zF.OrthoOffCenterRHToRef(FF, cF, IF, KF, sF, AF, iF, uF), iF
+      static OrthoOffCenterRH(ss, Ms, qs, Ps, as, Ys, bs) {
+        const gs = new Os;
+        return Os.OrthoOffCenterRHToRef(ss, Ms, qs, Ps, as, Ys, gs, bs), gs
       }
-      static OrthoOffCenterRHToRef(FF, cF, IF, KF, sF, AF, uF, iF) {
-        return zF.OrthoOffCenterLHToRef(FF, cF, IF, KF, sF, AF, uF, iF), uF._m[10] *= -1, uF
+      static OrthoOffCenterRHToRef(ss, Ms, qs, Ps, as, Ys, bs, gs) {
+        return Os.OrthoOffCenterLHToRef(ss, Ms, qs, Ps, as, Ys, bs, gs), bs._m[10] *= -1, bs
       }
-      static ObliqueOffCenterRHToRef(FF, cF, IF, KF, sF, AF, uF, iF, bF, oF, rF) {
-        const GF = uF * Math.cos(iF),
-          kF = uF * Math.sin(iF);
-        return zF.TranslationToRef(0, 0, bF, BF.Matrix[1]), zF.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, GF, kF, 1, 0, 0, 0, 0, 1, BF.Matrix[0]), BF.Matrix[1].multiplyToRef(BF.Matrix[0], BF.Matrix[0]), zF.TranslationToRef(0, 0, -bF, BF.Matrix[1]), BF.Matrix[0].multiplyToRef(BF.Matrix[1], BF.Matrix[0]), zF.OrthoOffCenterRHToRef(FF, cF, IF, KF, sF, AF, oF, rF), BF.Matrix[0].multiplyToRef(oF, oF), oF
+      static ObliqueOffCenterRHToRef(ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs, zs) {
+        const Xs = bs * Math.cos(gs),
+          ds = bs * Math.sin(gs);
+        return Os.TranslationToRef(0, 0, vs, is.Matrix[1]), Os.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, Xs, ds, 1, 0, 0, 0, 0, 1, is.Matrix[0]), is.Matrix[1].multiplyToRef(is.Matrix[0], is.Matrix[0]), Os.TranslationToRef(0, 0, -vs, is.Matrix[1]), is.Matrix[0].multiplyToRef(is.Matrix[1], is.Matrix[0]), Os.OrthoOffCenterRHToRef(ss, Ms, qs, Ps, as, Ys, Fs, zs), is.Matrix[0].multiplyToRef(Fs, Fs), Fs
       }
-      static PerspectiveLH(FF, cF, IF, KF, sF) {
-        let AF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        const uF = new zF,
-          iF = 2 * IF / FF,
-          bF = 2 * IF / cF,
-          oF = (KF + IF) / (KF - IF),
-          rF = -2 * KF * IF / (KF - IF),
-          GF = Math.tan(AF);
-        return zF.FromValuesToRef(iF, 0, 0, 0, 0, bF, 0, GF, 0, 0, oF, 1, 0, 0, rF, 0, uF), sF && uF.multiplyToRef(SF, uF), uF._updateIdentityStatus(!1), uF
+      static PerspectiveLH(ss, Ms, qs, Ps, as) {
+        let Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const bs = new Os,
+          gs = 2 * qs / ss,
+          vs = 2 * qs / Ms,
+          Fs = (Ps + qs) / (Ps - qs),
+          zs = -2 * Ps * qs / (Ps - qs),
+          Xs = Math.tan(Ys);
+        return Os.FromValuesToRef(gs, 0, 0, 0, 0, vs, 0, Xs, 0, 0, Fs, 1, 0, 0, zs, 0, bs), as && bs.multiplyToRef(ts, bs), bs._updateIdentityStatus(!1), bs
       }
-      static PerspectiveFovLH(FF, cF, IF, KF, sF) {
-        let AF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          uF = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const iF = new zF;
-        return zF.PerspectiveFovLHToRef(FF, cF, IF, KF, iF, !0, sF, AF, uF), iF
+      static PerspectiveFovLH(ss, Ms, qs, Ps, as) {
+        let Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          bs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const gs = new Os;
+        return Os.PerspectiveFovLHToRef(ss, Ms, qs, Ps, gs, !0, as, Ys, bs), gs
       }
-      static PerspectiveFovLHToRef(FF, cF, IF, KF, sF) {
-        let AF = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          uF = arguments.length > 6 ? arguments[6] : void 0,
-          iF = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          bF = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const oF = IF,
-          rF = KF,
-          GF = 1 / Math.tan(.5 * FF),
-          kF = AF ? GF / cF : GF,
-          QF = AF ? GF : GF * cF,
-          YF = bF && 0 === oF ? -1 : 0 !== rF ? (rF + oF) / (rF - oF) : 1,
-          BF = bF && 0 === oF ? 2 * rF : 0 !== rF ? -2 * rF * oF / (rF - oF) : -2 * oF,
-          JF = Math.tan(iF);
-        return zF.FromValuesToRef(kF, 0, 0, 0, 0, QF, 0, JF, 0, 0, YF, 1, 0, 0, BF, 0, sF), uF && sF.multiplyToRef(SF, sF), sF._updateIdentityStatus(!1), sF
+      static PerspectiveFovLHToRef(ss, Ms, qs, Ps, as) {
+        let Ys = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          bs = arguments.length > 6 ? arguments[6] : void 0,
+          gs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          vs = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const Fs = qs,
+          zs = Ps,
+          Xs = 1 / Math.tan(.5 * ss),
+          ds = Ys ? Xs / Ms : Xs,
+          os = Ys ? Xs : Xs * Ms,
+          Bs = vs && 0 === Fs ? -1 : 0 !== zs ? (zs + Fs) / (zs - Fs) : 1,
+          is = vs && 0 === Fs ? 2 * zs : 0 !== zs ? -2 * zs * Fs / (zs - Fs) : -2 * Fs,
+          Ds = Math.tan(gs);
+        return Os.FromValuesToRef(ds, 0, 0, 0, 0, os, 0, Ds, 0, 0, Bs, 1, 0, 0, is, 0, as), bs && as.multiplyToRef(ts, as), as._updateIdentityStatus(!1), as
       }
-      static PerspectiveFovReverseLHToRef(FF, cF, IF, KF, sF) {
-        let AF = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          uF = arguments.length > 6 ? arguments[6] : void 0,
-          iF = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const bF = 1 / Math.tan(.5 * FF),
-          oF = AF ? bF / cF : bF,
-          rF = AF ? bF : bF * cF,
-          GF = Math.tan(iF);
-        return zF.FromValuesToRef(oF, 0, 0, 0, 0, rF, 0, GF, 0, 0, -IF, 1, 0, 0, 1, 0, sF), uF && sF.multiplyToRef(SF, sF), sF._updateIdentityStatus(!1), sF
+      static PerspectiveFovReverseLHToRef(ss, Ms, qs, Ps, as) {
+        let Ys = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          bs = arguments.length > 6 ? arguments[6] : void 0,
+          gs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const vs = 1 / Math.tan(.5 * ss),
+          Fs = Ys ? vs / Ms : vs,
+          zs = Ys ? vs : vs * Ms,
+          Xs = Math.tan(gs);
+        return Os.FromValuesToRef(Fs, 0, 0, 0, 0, zs, 0, Xs, 0, 0, -qs, 1, 0, 0, 1, 0, as), bs && as.multiplyToRef(ts, as), as._updateIdentityStatus(!1), as
       }
-      static PerspectiveFovRH(FF, cF, IF, KF, sF) {
-        let AF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          uF = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const iF = new zF;
-        return zF.PerspectiveFovRHToRef(FF, cF, IF, KF, iF, !0, sF, AF, uF), iF
+      static PerspectiveFovRH(ss, Ms, qs, Ps, as) {
+        let Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          bs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const gs = new Os;
+        return Os.PerspectiveFovRHToRef(ss, Ms, qs, Ps, gs, !0, as, Ys, bs), gs
       }
-      static PerspectiveFovRHToRef(FF, cF, IF, KF, sF) {
-        let AF = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          uF = arguments.length > 6 ? arguments[6] : void 0,
-          iF = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          bF = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const oF = IF,
-          rF = KF,
-          GF = 1 / Math.tan(.5 * FF),
-          kF = AF ? GF / cF : GF,
-          QF = AF ? GF : GF * cF,
-          YF = bF && 0 === oF ? 1 : 0 !== rF ? -(rF + oF) / (rF - oF) : -1,
-          BF = bF && 0 === oF ? 2 * rF : 0 !== rF ? -2 * rF * oF / (rF - oF) : -2 * oF,
-          JF = Math.tan(iF);
-        return zF.FromValuesToRef(kF, 0, 0, 0, 0, QF, 0, JF, 0, 0, YF, -1, 0, 0, BF, 0, sF), uF && sF.multiplyToRef(SF, sF), sF._updateIdentityStatus(!1), sF
+      static PerspectiveFovRHToRef(ss, Ms, qs, Ps, as) {
+        let Ys = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          bs = arguments.length > 6 ? arguments[6] : void 0,
+          gs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          vs = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const Fs = qs,
+          zs = Ps,
+          Xs = 1 / Math.tan(.5 * ss),
+          ds = Ys ? Xs / Ms : Xs,
+          os = Ys ? Xs : Xs * Ms,
+          Bs = vs && 0 === Fs ? 1 : 0 !== zs ? -(zs + Fs) / (zs - Fs) : -1,
+          is = vs && 0 === Fs ? 2 * zs : 0 !== zs ? -2 * zs * Fs / (zs - Fs) : -2 * Fs,
+          Ds = Math.tan(gs);
+        return Os.FromValuesToRef(ds, 0, 0, 0, 0, os, 0, Ds, 0, 0, Bs, -1, 0, 0, is, 0, as), bs && as.multiplyToRef(ts, as), as._updateIdentityStatus(!1), as
       }
-      static PerspectiveFovReverseRHToRef(FF, cF, IF, KF, sF) {
-        let AF = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          uF = arguments.length > 6 ? arguments[6] : void 0,
-          iF = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const bF = 1 / Math.tan(.5 * FF),
-          oF = AF ? bF / cF : bF,
-          rF = AF ? bF : bF * cF,
-          GF = Math.tan(iF);
-        return zF.FromValuesToRef(oF, 0, 0, 0, 0, rF, 0, GF, 0, 0, -IF, -1, 0, 0, -1, 0, sF), uF && sF.multiplyToRef(SF, sF), sF._updateIdentityStatus(!1), sF
+      static PerspectiveFovReverseRHToRef(ss, Ms, qs, Ps, as) {
+        let Ys = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          bs = arguments.length > 6 ? arguments[6] : void 0,
+          gs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const vs = 1 / Math.tan(.5 * ss),
+          Fs = Ys ? vs / Ms : vs,
+          zs = Ys ? vs : vs * Ms,
+          Xs = Math.tan(gs);
+        return Os.FromValuesToRef(Fs, 0, 0, 0, 0, zs, 0, Xs, 0, 0, -qs, -1, 0, 0, -1, 0, as), bs && as.multiplyToRef(ts, as), as._updateIdentityStatus(!1), as
       }
-      static GetFinalMatrix(FF, cF, IF, KF, sF, AF) {
-        const uF = FF.width,
-          iF = FF.height,
-          bF = FF.x,
-          oF = FF.y,
-          rF = zF.FromValues(uF / 2, 0, 0, 0, 0, -iF / 2, 0, 0, 0, 0, AF - sF, 0, bF + uF / 2, iF / 2 + oF, sF, 1),
-          GF = new zF;
-        return cF.multiplyToRef(IF, GF), GF.multiplyToRef(KF, GF), GF.multiplyToRef(rF, GF)
+      static GetFinalMatrix(ss, Ms, qs, Ps, as, Ys) {
+        const bs = ss.width,
+          gs = ss.height,
+          vs = ss.x,
+          Fs = ss.y,
+          zs = Os.FromValues(bs / 2, 0, 0, 0, 0, -gs / 2, 0, 0, 0, 0, Ys - as, 0, vs + bs / 2, gs / 2 + Fs, as, 1),
+          Xs = new Os;
+        return Ms.multiplyToRef(qs, Xs), Xs.multiplyToRef(Ps, Xs), Xs.multiplyToRef(zs, Xs)
       }
-      static GetAsMatrix2x2(FF) {
-        const cF = FF.m,
-          IF = [cF[0], cF[1], cF[4], cF[5]];
-        return AF.b.MatrixUse64Bits ? IF : new Float32Array(IF)
+      static GetAsMatrix2x2(ss) {
+        const Ms = ss.m,
+          qs = [Ms[0], Ms[1], Ms[4], Ms[5]];
+        return Ys.d.MatrixUse64Bits ? qs : new Float32Array(qs)
       }
-      static GetAsMatrix3x3(FF) {
-        const cF = FF.m,
-          IF = [cF[0], cF[1], cF[2], cF[4], cF[5], cF[6], cF[8], cF[9], cF[10]];
-        return AF.b.MatrixUse64Bits ? IF : new Float32Array(IF)
+      static GetAsMatrix3x3(ss) {
+        const Ms = ss.m,
+          qs = [Ms[0], Ms[1], Ms[2], Ms[4], Ms[5], Ms[6], Ms[8], Ms[9], Ms[10]];
+        return Ys.d.MatrixUse64Bits ? qs : new Float32Array(qs)
       }
-      static Transpose(FF) {
-        const cF = new zF;
-        return zF.TransposeToRef(FF, cF), cF
+      static Transpose(ss) {
+        const Ms = new Os;
+        return Os.TransposeToRef(ss, Ms), Ms
       }
-      static TransposeToRef(FF, cF) {
-        const IF = FF.m,
-          KF = IF[0],
-          sF = IF[4],
-          AF = IF[8],
-          uF = IF[12],
-          iF = IF[1],
-          bF = IF[5],
-          oF = IF[9],
-          rF = IF[13],
-          GF = IF[2],
-          kF = IF[6],
-          QF = IF[10],
-          YF = IF[14],
-          zF = IF[3],
-          BF = IF[7],
-          JF = IF[11],
-          SF = IF[15],
-          VF = cF._m;
-        return VF[0] = KF, VF[1] = sF, VF[2] = AF, VF[3] = uF, VF[4] = iF, VF[5] = bF, VF[6] = oF, VF[7] = rF, VF[8] = GF, VF[9] = kF, VF[10] = QF, VF[11] = YF, VF[12] = zF, VF[13] = BF, VF[14] = JF, VF[15] = SF, cF.markAsUpdated(), cF._updateIdentityStatus(FF._isIdentity, FF._isIdentityDirty), cF
+      static TransposeToRef(ss, Ms) {
+        const qs = ss.m,
+          Ps = qs[0],
+          as = qs[4],
+          Ys = qs[8],
+          bs = qs[12],
+          gs = qs[1],
+          vs = qs[5],
+          Fs = qs[9],
+          zs = qs[13],
+          Xs = qs[2],
+          ds = qs[6],
+          os = qs[10],
+          Bs = qs[14],
+          Os = qs[3],
+          is = qs[7],
+          Ds = qs[11],
+          ts = qs[15],
+          Gs = Ms._m;
+        return Gs[0] = Ps, Gs[1] = as, Gs[2] = Ys, Gs[3] = bs, Gs[4] = gs, Gs[5] = vs, Gs[6] = Fs, Gs[7] = zs, Gs[8] = Xs, Gs[9] = ds, Gs[10] = os, Gs[11] = Bs, Gs[12] = Os, Gs[13] = is, Gs[14] = Ds, Gs[15] = ts, Ms.markAsUpdated(), Ms._updateIdentityStatus(ss._isIdentity, ss._isIdentityDirty), Ms
       }
-      static Reflection(FF) {
-        const cF = new zF;
-        return zF.ReflectionToRef(FF, cF), cF
+      static Reflection(ss) {
+        const Ms = new Os;
+        return Os.ReflectionToRef(ss, Ms), Ms
       }
-      static ReflectionToRef(FF, cF) {
-        FF.normalize();
-        const IF = FF.normal.x,
-          KF = FF.normal.y,
-          sF = FF.normal.z,
-          AF = -2 * IF,
-          uF = -2 * KF,
-          iF = -2 * sF;
-        return zF.FromValuesToRef(AF * IF + 1, uF * IF, iF * IF, 0, AF * KF, uF * KF + 1, iF * KF, 0, AF * sF, uF * sF, iF * sF + 1, 0, AF * FF.d, uF * FF.d, iF * FF.d, 1, cF), cF
+      static ReflectionToRef(ss, Ms) {
+        ss.normalize();
+        const qs = ss.normal.x,
+          Ps = ss.normal.y,
+          as = ss.normal.z,
+          Ys = -2 * qs,
+          bs = -2 * Ps,
+          gs = -2 * as;
+        return Os.FromValuesToRef(Ys * qs + 1, bs * qs, gs * qs, 0, Ys * Ps, bs * Ps + 1, gs * Ps, 0, Ys * as, bs * as, gs * as + 1, 0, Ys * ss.d, bs * ss.d, gs * ss.d, 1, Ms), Ms
       }
-      static FromXYZAxesToRef(FF, cF, IF, KF) {
-        return zF.FromValuesToRef(FF._x, FF._y, FF._z, 0, cF._x, cF._y, cF._z, 0, IF._x, IF._y, IF._z, 0, 0, 0, 0, 1, KF), KF
+      static FromXYZAxesToRef(ss, Ms, qs, Ps) {
+        return Os.FromValuesToRef(ss._x, ss._y, ss._z, 0, Ms._x, Ms._y, Ms._z, 0, qs._x, qs._y, qs._z, 0, 0, 0, 0, 1, Ps), Ps
       }
-      static FromQuaternionToRef(FF, cF) {
-        const IF = FF._x * FF._x,
-          KF = FF._y * FF._y,
-          sF = FF._z * FF._z,
-          AF = FF._x * FF._y,
-          uF = FF._z * FF._w,
-          iF = FF._z * FF._x,
-          bF = FF._y * FF._w,
-          oF = FF._y * FF._z,
-          rF = FF._x * FF._w;
-        return cF._m[0] = 1 - 2 * (KF + sF), cF._m[1] = 2 * (AF + uF), cF._m[2] = 2 * (iF - bF), cF._m[3] = 0, cF._m[4] = 2 * (AF - uF), cF._m[5] = 1 - 2 * (sF + IF), cF._m[6] = 2 * (oF + rF), cF._m[7] = 0, cF._m[8] = 2 * (iF + bF), cF._m[9] = 2 * (oF - rF), cF._m[10] = 1 - 2 * (KF + IF), cF._m[11] = 0, cF._m[12] = 0, cF._m[13] = 0, cF._m[14] = 0, cF._m[15] = 1, cF.markAsUpdated(), cF
+      static FromQuaternionToRef(ss, Ms) {
+        const qs = ss._x * ss._x,
+          Ps = ss._y * ss._y,
+          as = ss._z * ss._z,
+          Ys = ss._x * ss._y,
+          bs = ss._z * ss._w,
+          gs = ss._z * ss._x,
+          vs = ss._y * ss._w,
+          Fs = ss._y * ss._z,
+          zs = ss._x * ss._w;
+        return Ms._m[0] = 1 - 2 * (Ps + as), Ms._m[1] = 2 * (Ys + bs), Ms._m[2] = 2 * (gs - vs), Ms._m[3] = 0, Ms._m[4] = 2 * (Ys - bs), Ms._m[5] = 1 - 2 * (as + qs), Ms._m[6] = 2 * (Fs + zs), Ms._m[7] = 0, Ms._m[8] = 2 * (gs + vs), Ms._m[9] = 2 * (Fs - zs), Ms._m[10] = 1 - 2 * (Ps + qs), Ms._m[11] = 0, Ms._m[12] = 0, Ms._m[13] = 0, Ms._m[14] = 0, Ms._m[15] = 1, Ms.markAsUpdated(), Ms
       }
     }
-    zF._IdentityReadOnly = zF.Identity();
-    class BF {}
-    BF.vY = (0, sF.c)(11, kF.Zero), BF.Matrix = (0, sF.c)(2, zF.Identity), BF.Quaternion = (0, sF.c)(3, YF.Zero);
-    class JF {}
-    JF.Vector2 = (0, sF.c)(3, GF.Zero), JF.vY = (0, sF.c)(13, kF.Zero), JF.Vector4 = (0, sF.c)(3, QF.Zero), JF.Quaternion = (0, sF.c)(3, YF.Zero), JF.Matrix = (0, sF.c)(8, zF.Identity);
-    const SF = zF.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
-    let VF = !1;
+    Os._IdentityReadOnly = Os.Identity();
+    class is {}
+    is.uB = (0, as.f)(11, ds.Zero), is.Matrix = (0, as.f)(2, Os.Identity), is.Quaternion = (0, as.f)(3, Bs.Zero);
+    class Ds {}
+    Ds.Vector2 = (0, as.f)(3, Xs.Zero), Ds.uB = (0, as.f)(13, ds.Zero), Ds.Vector4 = (0, as.f)(3, os.Zero), Ds.Quaternion = (0, as.f)(3, Bs.Zero), Ds.Matrix = (0, as.f)(8, Os.Identity);
+    const ts = Os.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
+    let Gs = !1;
 
-    function tF() {
-      VF || (VF = !0, Object.defineProperties(GF.prototype, {
+    function Zs() {
+      Gs || (Gs = !0, Object.defineProperties(Xs.prototype, {
         dimension: {
           value: [2]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(kF.prototype, {
+      }), Object.defineProperties(ds.prototype, {
         dimension: {
           value: [3]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(QF.prototype, {
+      }), Object.defineProperties(os.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(YF.prototype, {
+      }), Object.defineProperties(Bs.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(zF.prototype, {
+      }), Object.defineProperties(Os.prototype, {
         dimension: {
           value: [4, 4]
         },
         rank: {
           value: 2
         }
-      }), (0, oF.i)("BABYLON.Vector2", GF), (0, oF.i)("BABYLON.Vector3", kF), (0, oF.i)("BABYLON.Vector4", QF), (0, oF.i)("BABYLON.Matrix", zF))
+      }), (0, Fs.e)("BABYLON.Vector2", Xs), (0, Fs.e)("BABYLON.Vector3", ds), (0, Fs.e)("BABYLON.Vector4", os), (0, Fs.e)("BABYLON.Matrix", Os))
     }
   },
-  40097: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => uF
+  40093: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => bs
     });
-    const KF = "undefined" !== typeof WeakRef;
-    class sF {
-      constructor(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          IF = arguments.length > 2 ? arguments[2] : void 0,
-          KF = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(FF, cF, IF, KF)
+    const Ps = "undefined" !== typeof WeakRef;
+    class as {
+      constructor(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          qs = arguments.length > 2 ? arguments[2] : void 0,
+          Ps = arguments.length > 3 ? arguments[3] : void 0;
+        this.initialize(ss, Ms, qs, Ps)
       }
-      initialize(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          IF = arguments.length > 2 ? arguments[2] : void 0,
-          KF = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = FF, this.skipNextObservers = cF, this.target = IF, this.currentTarget = KF, this
+      initialize(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          qs = arguments.length > 2 ? arguments[2] : void 0,
+          Ps = arguments.length > 3 ? arguments[3] : void 0;
+        return this.mask = ss, this.skipNextObservers = Ms, this.target = qs, this.currentTarget = Ps, this
       }
     }
-    class AF {
-      constructor(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = FF, this.mask = cF, this.scope = IF, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+    class Ys {
+      constructor(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.callback = ss, this.mask = Ms, this.scope = qs, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
       }
       remove() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(FF)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._remove && this._remove(ss)
       }
     }
-    class uF {
-      static FromPromise(FF, cF) {
-        const IF = new uF;
-        return FF.then((FF => {
-          IF.notifyObservers(FF)
-        })).catch((FF => {
-          if (!cF) throw FF;
-          cF.notifyObservers(FF)
-        })), IF
+    class bs {
+      static FromPromise(ss, Ms) {
+        const qs = new bs;
+        return ss.then((ss => {
+          qs.notifyObservers(ss)
+        })).catch((ss => {
+          if (!Ms) throw ss;
+          Ms.notifyObservers(ss)
+        })), qs
       }
       get observers() {
         return this._observers
       }
-      constructor(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = cF, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new sF(0), FF && (this._onObserverAdded = FF)
+      constructor(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.notifyIfTriggered = Ms, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new as(0), ss && (this._onObserverAdded = ss)
       }
-      add(FF) {
-        let cF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          IF = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!FF) return null;
-        const sF = new AF(FF, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        sF.unregisterOnNextCall = IF, cF ? this._observers.unshift(sF) : this._observers.push(sF), this._onObserverAdded && this._onObserverAdded(sF), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(sF, this._lastNotifiedValue);
-        const uF = KF ? new WeakRef(this) : {
+      add(ss) {
+        let Ms = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          qs = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (!ss) return null;
+        const as = new Ys(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
+        as.unregisterOnNextCall = qs, Ms ? this._observers.unshift(as) : this._observers.push(as), this._onObserverAdded && this._onObserverAdded(as), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(as, this._lastNotifiedValue);
+        const bs = Ps ? new WeakRef(this) : {
           deref: () => this
         };
-        return sF._remove = function() {
-          let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const cF = uF.deref();
-          cF && (FF ? cF.remove(sF) : cF._remove(sF))
-        }, sF
+        return as._remove = function() {
+          let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const Ms = bs.deref();
+          Ms && (ss ? Ms.remove(as) : Ms._remove(as))
+        }, as
       }
-      addOnce(FF) {
-        return this.add(FF, void 0, void 0, void 0, !0)
+      addOnce(ss) {
+        return this.add(ss, void 0, void 0, void 0, !0)
       }
-      remove(FF) {
-        if (!FF) return !1;
-        FF._remove = null;
-        return -1 !== this._observers.indexOf(FF) && (this._deferUnregister(FF), !0)
+      remove(ss) {
+        if (!ss) return !1;
+        ss._remove = null;
+        return -1 !== this._observers.indexOf(ss) && (this._deferUnregister(ss), !0)
       }
-      removeCallback(FF, cF) {
-        for (let IF = 0; IF < this._observers.length; IF++) {
-          const KF = this._observers[IF];
-          if (!KF._willBeUnregistered && (KF.callback === FF && (!cF || cF === KF.scope))) return this._deferUnregister(KF), !0
+      removeCallback(ss, Ms) {
+        for (let qs = 0; qs < this._observers.length; qs++) {
+          const Ps = this._observers[qs];
+          if (!Ps._willBeUnregistered && (Ps.callback === ss && (!Ms || Ms === Ps.scope))) return this._deferUnregister(Ps), !0
         }
         return !1
       }
-      _deferUnregister(FF) {
-        FF._willBeUnregistered || (this._numObserversMarkedAsDeleted++, FF.unregisterOnNextCall = !1, FF._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(FF)
+      _deferUnregister(ss) {
+        ss._willBeUnregistered || (this._numObserversMarkedAsDeleted++, ss.unregisterOnNextCall = !1, ss._willBeUnregistered = !0, setTimeout((() => {
+          this._remove(ss)
         }), 0))
       }
-      _remove(FF) {
-        let cF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!FF) return !1;
-        const IF = this._observers.indexOf(FF);
-        return -1 !== IF && (cF && this._numObserversMarkedAsDeleted--, this._observers.splice(IF, 1), !0)
+      _remove(ss) {
+        let Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!ss) return !1;
+        const qs = this._observers.indexOf(ss);
+        return -1 !== qs && (Ms && this._numObserversMarkedAsDeleted--, this._observers.splice(qs, 1), !0)
       }
-      makeObserverTopPriority(FF) {
-        this._remove(FF, !1), this._observers.unshift(FF)
+      makeObserverTopPriority(ss) {
+        this._remove(ss, !1), this._observers.unshift(ss)
       }
-      makeObserverBottomPriority(FF) {
-        this._remove(FF, !1), this._observers.push(FF)
+      makeObserverBottomPriority(ss) {
+        this._remove(ss, !1), this._observers.push(ss)
       }
-      notifyObservers(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          IF = arguments.length > 2 ? arguments[2] : void 0,
-          KF = arguments.length > 3 ? arguments[3] : void 0,
-          sF = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = FF), !this._observers.length) return !0;
-        const AF = this._eventState;
-        AF.mask = cF, AF.target = IF, AF.currentTarget = KF, AF.skipNextObservers = !1, AF.lastReturnValue = FF, AF.userInfo = sF;
-        for (const uF of this._observers)
-          if (!uF._willBeUnregistered && (uF.mask & cF && (uF.unregisterOnNextCall && this._deferUnregister(uF), uF.scope ? AF.lastReturnValue = uF.callback.apply(uF.scope, [FF, AF]) : AF.lastReturnValue = uF.callback(FF, AF)), AF.skipNextObservers)) return !1;
+      notifyObservers(ss) {
+        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          qs = arguments.length > 2 ? arguments[2] : void 0,
+          Ps = arguments.length > 3 ? arguments[3] : void 0,
+          as = arguments.length > 4 ? arguments[4] : void 0;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = ss), !this._observers.length) return !0;
+        const Ys = this._eventState;
+        Ys.mask = Ms, Ys.target = qs, Ys.currentTarget = Ps, Ys.skipNextObservers = !1, Ys.lastReturnValue = ss, Ys.userInfo = as;
+        for (const bs of this._observers)
+          if (!bs._willBeUnregistered && (bs.mask & Ms && (bs.unregisterOnNextCall && this._deferUnregister(bs), bs.scope ? Ys.lastReturnValue = bs.callback.apply(bs.scope, [ss, Ys]) : Ys.lastReturnValue = bs.callback(ss, Ys)), Ys.skipNextObservers)) return !1;
         return !0
       }
-      notifyObserver(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = cF), FF._willBeUnregistered) return;
-        const KF = this._eventState;
-        KF.mask = IF, KF.skipNextObservers = !1, FF.unregisterOnNextCall && this._deferUnregister(FF), FF.callback(cF, KF)
+      notifyObserver(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = Ms), ss._willBeUnregistered) return;
+        const Ps = this._eventState;
+        Ps.mask = qs, Ps.skipNextObservers = !1, ss.unregisterOnNextCall && this._deferUnregister(ss), ss.callback(Ms, Ps)
       }
       hasObservers() {
         return this._observers.length - this._numObserversMarkedAsDeleted > 0
       }
       clear() {
         for (; this._observers.length;) {
-          const FF = this._observers.pop();
-          FF && (FF._remove = null)
+          const ss = this._observers.pop();
+          ss && (ss._remove = null)
         }
         this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
       }
@@ -2905,17 +2905,17 @@ export const modules = {
         this._hasNotified = !1, this._lastNotifiedValue = void 0
       }
       clone() {
-        const FF = new uF;
-        return FF._observers = this._observers.slice(0), FF
+        const ss = new bs;
+        return ss._observers = this._observers.slice(0), ss
       }
       hasSpecificMask() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const cF of this._observers)
-          if (cF.mask & FF || cF.mask === FF) return !0;
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
+        for (const Ms of this._observers)
+          if (Ms.mask & ss || Ms.mask === ss) return !0;
         return !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

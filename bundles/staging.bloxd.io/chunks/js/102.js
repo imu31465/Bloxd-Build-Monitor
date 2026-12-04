@@ -1,22 +1,22 @@
 export const id = 102;
 export const ids = [102];
 export const modules = {
-  38896: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF
+  38832: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => gs
     });
-    var KF = IF(432);
+    var Ps = qs(422);
 
-    function sF(FF) {
-      const cF = /(\d*\.?\d+)px/.exec(FF);
-      return cF ? Number(cF[1]) : null
+    function as(ss) {
+      const Ms = /(\d*\.?\d+)px/.exec(ss);
+      return Ms ? Number(Ms[1]) : null
     }
 
-    function AF(FF) {
-      return FF.split(/[\s,]+/).pop()
+    function Ys(ss) {
+      return ss.split(/[\s,]+/).pop()
     }
-    let uF = !1;
-    const iF = {
+    let bs = !1;
+    const gs = {
       debug: !1,
       align: "center",
       vAlign: "middle",
@@ -27,344 +27,344 @@ export const modules = {
       font: "Arial",
       lineHeight: null,
       justify: !1,
-      drawText: function(FF, cF, KF, iF, bF, oF) {
-        if (bF <= 0 || oF <= 0 || this.fontSize <= 0) return {
+      drawText: function(ss, Ms, Ps, gs, vs, Fs) {
+        if (vs <= 0 || Fs <= 0 || this.fontSize <= 0) return {
           height: 0
         };
         const {
-          fontStyle: rF,
-          fontVariant: GF,
-          fontWeight: kF,
-          fontSize: QF,
-          font: YF
-        } = this, zF = [rF, GF, kF, `${QF}px`, YF].filter(Boolean).join(" "), BF = [
-          [kF, `${QF}px`, AF(YF)].filter(Boolean).join(" "), `${QF}px sans-serif`
-        ], JF = FF.font, SF = function(FF, cF, IF) {
-          for (const KF of cF) {
-            FF.font = KF;
-            const cF = sF(FF.font),
-              uF = AF(KF);
-            if (null !== cF && Math.abs(cF - IF) <= .5 && FF.font.toLowerCase().includes(uF.toLowerCase())) return KF
+          fontStyle: zs,
+          fontVariant: Xs,
+          fontWeight: ds,
+          fontSize: os,
+          font: Bs
+        } = this, Os = [zs, Xs, ds, `${os}px`, Bs].filter(Boolean).join(" "), is = [
+          [ds, `${os}px`, Ys(Bs)].filter(Boolean).join(" "), `${os}px sans-serif`
+        ], Ds = ss.font, ts = function(ss, Ms, qs) {
+          for (const Ps of Ms) {
+            ss.font = Ps;
+            const Ms = as(ss.font),
+              bs = Ys(Ps);
+            if (null !== Ms && Math.abs(Ms - qs) <= .5 && ss.font.toLowerCase().includes(bs.toLowerCase())) return Ps
           }
           return null
-        }(FF, [zF, ...BF], QF);
-        SF !== zF && function(FF, cF, KF) {
-          uF || (uF = !0, Promise.resolve().then((() => IF(1516))).then((IF => {
+        }(ss, [Os, ...is], os);
+        ts !== Os && function(ss, Ms, Ps) {
+          bs || (bs = !0, Promise.resolve().then((() => qs(1578))).then((qs => {
             let {
-              nz: sF
-            } = IF;
-            sF(new Error("A canvas didn't take canvasTxt's font"), {
-              font: FF,
-              SG: cF,
-              drawnWith: null !== KF && void 0 !== KF ? KF : "the kept font, scaled"
+              xO: as
+            } = qs;
+            as(new Error("A canvas didn't take canvasTxt's font"), {
+              font: ss,
+              uz: Ms,
+              drawnWith: null !== Ps && void 0 !== Ps ? Ps : "the kept font, scaled"
             })
           })).catch((() => {})))
-        }(zF, JF, SF);
-        const VF = sF(FF.font);
-        if (null === SF && null !== VF && VF > 0) {
-          const IF = QF / VF;
-          FF.save();
+        }(Os, Ds, ts);
+        const Gs = as(ss.font);
+        if (null === ts && null !== Gs && Gs > 0) {
+          const qs = os / Gs;
+          ss.save();
           try {
-            return FF.scale(IF, IF), {
-              height: this.drawLines(FF, cF, KF / IF, iF / IF, bF / IF, oF / IF, VF).height * IF
+            return ss.scale(qs, qs), {
+              height: this.drawLines(ss, Ms, Ps / qs, gs / qs, vs / qs, Fs / qs, Gs).height * qs
             }
           } finally {
-            FF.restore()
+            ss.restore()
           }
         }
-        return this.drawLines(FF, cF, KF, iF, bF, oF, QF)
+        return this.drawLines(ss, Ms, Ps, gs, vs, Fs, os)
       },
-      drawLines: function(FF, cF, IF, sF, AF, uF, iF) {
-        const bF = IF + AF,
-          oF = sF + uF;
-        let rF, GF = sF + uF / 2 + iF / 2;
-        "right" === this.align ? (rF = bF, FF.textAlign = "right") : "left" === this.align ? (rF = IF, FF.textAlign = "left") : (rF = IF + AF / 2, FF.textAlign = "center");
-        for (const KF of cF) {
-          FF.measureText(KF).width >= AF && (cF = cF.replace(KF, ""))
+      drawLines: function(ss, Ms, qs, as, Ys, bs, gs) {
+        const vs = qs + Ys,
+          Fs = as + bs;
+        let zs, Xs = as + bs / 2 + gs / 2;
+        "right" === this.align ? (zs = vs, ss.textAlign = "right") : "left" === this.align ? (zs = qs, ss.textAlign = "left") : (zs = qs + Ys / 2, ss.textAlign = "center");
+        for (const Ps of Ms) {
+          ss.measureText(Ps).width >= Ys && (Ms = Ms.replace(Ps, ""))
         }
-        cF = (0, KF.R)(cF);
-        const kF = [],
-          QF = cF.split("\n"),
-          YF = this.justify ? FF.measureText("\u200a").width : 0;
-        QF.forEach((cF => {
-          let IF = FF.measureText(cF).width;
-          if (IF <= AF) kF.push(cF);
+        Ms = (0, Ps.U)(Ms);
+        const ds = [],
+          os = Ms.split("\n"),
+          Bs = this.justify ? ss.measureText("\u200a").width : 0;
+        os.forEach((Ms => {
+          let qs = ss.measureText(Ms).width;
+          if (qs <= Ys) ds.push(Ms);
           else {
-            let KF = cF;
-            const sF = AF;
-            let uF, iF, bF;
-            for (IF = FF.measureText(KF).width; IF > sF;) {
-              for (uF = 0, iF = 0, bF = ""; iF < sF;) uF++, bF = KF.substr(0, uF), iF = FF.measureText(bF).width;
-              uF--, bF = bF.substr(0, uF);
-              const cF = uF;
-              if (" " !== KF.substr(uF, 1)) {
+            let Ps = Ms;
+            const as = Ys;
+            let bs, gs, vs;
+            for (qs = ss.measureText(Ps).width; qs > as;) {
+              for (bs = 0, gs = 0, vs = ""; gs < as;) bs++, vs = Ps.substr(0, bs), gs = ss.measureText(vs).width;
+              bs--, vs = vs.substr(0, bs);
+              const Ms = bs;
+              if (" " !== Ps.substr(bs, 1)) {
                 for (;
-                  " " !== KF.substr(uF, 1) && 0 !== uF;) uF--;
-                0 === uF && (uF = cF), bF = KF.substr(0, uF)
+                  " " !== Ps.substr(bs, 1) && 0 !== bs;) bs--;
+                0 === bs && (bs = Ms), vs = Ps.substr(0, bs)
               }
-              bF = this.justify ? this.justifyLine(FF, bF, YF, "\u200a", AF) : bF, KF = KF.substr(uF), IF = FF.measureText(KF).width, kF.push(bF)
+              vs = this.justify ? this.justifyLine(ss, vs, Bs, "\u200a", Ys) : vs, Ps = Ps.substr(bs), qs = ss.measureText(Ps).width, ds.push(vs)
             }
-            IF > 0 && kF.push(KF)
+            qs > 0 && ds.push(Ps)
           }
         }));
-        const zF = this.lineHeight ? this.lineHeight : this.getTextHeight(FF, cF),
-          BF = zF * (kF.length - 1),
-          JF = BF / 2;
-        let SF = sF;
-        "top" === this.vAlign ? GF = sF + iF : "bottom" === this.vAlign ? (GF = oF - BF, SF = oF) : (SF = sF + uF / 2, GF -= JF), kF.forEach((cF => {
-          cF = cF.trim(), FF.fillText(cF, rF, GF), GF += zF
-        })), this.debug && (FF.lineWidth = 3, FF.strokeStyle = "#00909e", FF.strokeRect(IF, sF, AF, uF), FF.lineWidth = 2, FF.strokeStyle = "#f6d743", FF.beginPath(), FF.moveTo(rF, sF), FF.lineTo(rF, oF), FF.stroke(), FF.strokeStyle = "#ff6363", FF.beginPath(), FF.moveTo(IF, SF), FF.lineTo(bF, SF), FF.stroke());
+        const Os = this.lineHeight ? this.lineHeight : this.getTextHeight(ss, Ms),
+          is = Os * (ds.length - 1),
+          Ds = is / 2;
+        let ts = as;
+        "top" === this.vAlign ? Xs = as + gs : "bottom" === this.vAlign ? (Xs = Fs - is, ts = Fs) : (ts = as + bs / 2, Xs -= Ds), ds.forEach((Ms => {
+          Ms = Ms.trim(), ss.fillText(Ms, zs, Xs), Xs += Os
+        })), this.debug && (ss.lineWidth = 3, ss.strokeStyle = "#00909e", ss.strokeRect(qs, as, Ys, bs), ss.lineWidth = 2, ss.strokeStyle = "#f6d743", ss.beginPath(), ss.moveTo(zs, as), ss.lineTo(zs, Fs), ss.stroke(), ss.strokeStyle = "#ff6363", ss.beginPath(), ss.moveTo(qs, ts), ss.lineTo(vs, ts), ss.stroke());
         return {
-          height: BF + zF
+          height: is + Os
         }
       },
-      getTextHeight: function(FF, cF) {
-        const IF = FF.textBaseline;
-        FF.textBaseline = "bottom";
+      getTextHeight: function(ss, Ms) {
+        const qs = ss.textBaseline;
+        ss.textBaseline = "bottom";
         const {
-          actualBoundingBoxAscent: KF
-        } = FF.measureText(cF);
-        return FF.textBaseline = IF, KF
+          actualBoundingBoxAscent: Ps
+        } = ss.measureText(Ms);
+        return ss.textBaseline = qs, Ps
       },
-      justifyLine: function(FF, cF, IF, KF, sF) {
-        const AF = cF.trim(),
-          uF = FF.measureText(AF).width,
-          iF = AF.split(/\s+/).length - 1,
-          bF = Math.floor((sF - uF) / IF);
-        if (iF <= 0 || bF <= 0) return AF;
-        const oF = Math.floor(bF / iF);
-        let rF = bF - iF * oF,
-          GF = [];
-        for (let kF = 0; kF < oF; kF++) GF.push(KF);
-        GF = GF.join("");
-        return AF.replace(/\s+/g, (FF => {
-          const cF = rF > 0 ? GF + KF : GF;
-          return rF--, FF + cF
+      justifyLine: function(ss, Ms, qs, Ps, as) {
+        const Ys = Ms.trim(),
+          bs = ss.measureText(Ys).width,
+          gs = Ys.split(/\s+/).length - 1,
+          vs = Math.floor((as - bs) / qs);
+        if (gs <= 0 || vs <= 0) return Ys;
+        const Fs = Math.floor(vs / gs);
+        let zs = vs - gs * Fs,
+          Xs = [];
+        for (let ds = 0; ds < Fs; ds++) Xs.push(Ps);
+        Xs = Xs.join("");
+        return Ys.replace(/\s+/g, (ss => {
+          const Ms = zs > 0 ? Xs + Ps : Xs;
+          return zs--, ss + Ms
         }))
       }
     }
   },
-  6404: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => zF,
-      i: () => YF,
-      k: () => kF,
-      n: () => rF,
-      r: () => GF
+  6412: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Os,
+      f: () => Bs,
+      j: () => ds,
+      k: () => zs,
+      l: () => Xs
     });
-    var KF = IF(3339),
-      sF = IF(450);
-    const AF = 1024,
-      uF = 1536,
-      iF = 2 * KF.j + 1,
-      bF = new Intl.NumberFormat("en", {
+    var Ps = qs(3373),
+      as = qs(450);
+    const Ys = 1024,
+      bs = 1536,
+      gs = 2 * Ps.f + 1,
+      vs = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      oF = 1.5;
+      Fs = 1.5;
 
-    function rF(FF, cF, IF) {
-      if ("string" !== typeof FF) return cF;
+    function zs(ss, Ms, qs) {
+      if ("string" !== typeof ss) return Ms;
       try {
-        const IF = JSON.parse(FF);
-        return IF && "object" === typeof IF ? IF : cF
-      } catch (KF) {
-        return void 0 !== IF && console.error(`Couldn't parse ${IF}`, KF), cF
+        const qs = JSON.parse(ss);
+        return qs && "object" === typeof qs ? qs : Ms
+      } catch (Ps) {
+        return void 0 !== qs && console.error(`Couldn't parse ${qs}`, Ps), Ms
       }
     }
 
-    function GF(FF) {
-      return rF(FF, null, "a leaderboard's rows")
+    function Xs(ss) {
+      return zs(ss, null, "a leaderboard's rows")
     }
 
-    function kF(FF, cF) {
-      var IF, KF;
-      return null !== cF && void 0 !== cF ? cF : {
-        status: null !== (IF = FF.status) && void 0 !== IF ? IF : "loading",
-        entries: null !== (KF = FF.entries) && void 0 !== KF ? KF : []
+    function ds(ss, Ms) {
+      var qs, Ps;
+      return null !== Ms && void 0 !== Ms ? Ms : {
+        status: null !== (qs = ss.status) && void 0 !== qs ? qs : "loading",
+        entries: null !== (Ps = ss.entries) && void 0 !== Ps ? Ps : []
       }
     }
 
-    function QF(FF, cF) {
-      return "number" === typeof FF && Number.isFinite(FF) && FF > 0 ? FF : cF
+    function os(ss, Ms) {
+      return "number" === typeof ss && Number.isFinite(ss) && ss > 0 ? ss : Ms
     }
 
-    function YF(FF, cF) {
-      const IF = QF(FF.size, 1);
-      let KF = QF(FF.width, QF(2.5 * IF, 2.5)),
-        sF = QF(FF.height, QF(3.75 * IF, 3.75));
-      Number.isFinite(AF * sF / KF) && Number.isFinite(uF * KF / sF) || (KF = 2.5, sF = 3.75);
-      const iF = sF / KF,
-        bF = Math.max(1, Math.min(AF, cF / iF));
+    function Bs(ss, Ms) {
+      const qs = os(ss.size, 1);
+      let Ps = os(ss.width, os(2.5 * qs, 2.5)),
+        as = os(ss.height, os(3.75 * qs, 3.75));
+      Number.isFinite(Ys * as / Ps) && Number.isFinite(bs * Ps / as) || (Ps = 2.5, as = 3.75);
+      const gs = as / Ps,
+        vs = Math.max(1, Math.min(Ys, Ms / gs));
       return {
-        width: KF,
-        height: sF,
-        layoutWidth: Math.max(AF, uF / iF),
-        layoutHeight: Math.max(uF, AF * iF),
-        pixelWidth: Math.round(bF),
-        pixelHeight: Math.round(Math.max(1, Math.min(cF, bF * iF)))
+        width: Ps,
+        height: as,
+        layoutWidth: Math.max(Ys, bs / gs),
+        layoutHeight: Math.max(bs, Ys * gs),
+        pixelWidth: Math.round(vs),
+        pixelHeight: Math.round(Math.max(1, Math.min(Ms, vs * gs)))
       }
     }
 
-    function zF(FF, cF, IF, uF, rF, GF) {
-      FF.setTransform(1, 0, 0, 1, 0, 0), FF.fillStyle = sF.M.defaultNameTagBackground, FF.fillRect(0, 0, cF, IF), FF.scale(cF / uF.layoutWidth, IF / uF.layoutHeight), FF.translate((uF.layoutWidth - AF) / 2, 0),
-        function(FF, cF, IF, AF) {
-          var uF, rF, GF, kF;
+    function Os(ss, Ms, qs, bs, zs, Xs) {
+      ss.setTransform(1, 0, 0, 1, 0, 0), ss.fillStyle = as.G.defaultNameTagBackground, ss.fillRect(0, 0, Ms, qs), ss.scale(Ms / bs.layoutWidth, qs / bs.layoutHeight), ss.translate((bs.layoutWidth - Ys) / 2, 0),
+        function(ss, Ms, qs, Ys) {
+          var bs, zs, Xs, ds;
           const {
-            top: QF,
-            around: YF,
-            showPlayerText: zF,
-            localPlayerDbId: SF
-          } = IF, {
-            whiteUiText: VF,
-            grayUiText: tF,
-            yellowUiText: RF
-          } = sF.M;
-          FF.textBaseline = "middle";
-          const pF = function(cF, IF, KF, sF, AF, uF) {
-              let iF = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              FF.font = `bold ${sF}px 'Jetbrains Mono', monospace`, FF.fillStyle = AF, FF.textAlign = iF;
-              let bF = cF.replace(/[\r\n\t]/g, " ");
-              if (FF.measureText(bF).width > uF) {
-                for (; bF.length > 0 && FF.measureText(`${bF}\u2026`).width > uF;) bF = bF.slice(0, -1);
-                bF += "\u2026"
+            top: os,
+            around: Bs,
+            showPlayerText: Os,
+            localPlayerDbId: ts
+          } = qs, {
+            whiteUiText: Gs,
+            grayUiText: Zs,
+            yellowUiText: Us
+          } = as.G;
+          ss.textBaseline = "middle";
+          const Qs = function(Ms, qs, Ps, as, Ys, bs) {
+              let gs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              ss.font = `bold ${as}px 'Jetbrains Mono', monospace`, ss.fillStyle = Ys, ss.textAlign = gs;
+              let vs = Ms.replace(/[\r\n\t]/g, " ");
+              if (ss.measureText(vs).width > bs) {
+                for (; vs.length > 0 && ss.measureText(`${vs}\u2026`).width > bs;) vs = vs.slice(0, -1);
+                vs += "\u2026"
               }
-              FF.fillText(bF, IF, KF)
+              ss.fillText(vs, qs, Ps)
             },
-            fF = cF => {
-              FF.fillStyle = VF, FF.globalAlpha = .15, FF.fillRect(24, cF, 976, 2), FF.globalAlpha = 1
+            Ws = Ms => {
+              ss.fillStyle = Gs, ss.globalAlpha = .15, ss.fillRect(24, Ms, 976, 2), ss.globalAlpha = 1
             },
-            MF = null === SF ? null : (0, sF.Fc)(SF),
-            eF = FF => null !== MF && FF.playerHash === MF,
-            DF = BF(QF.entries, KF.k),
-            LF = "ready" === QF.status && DF.length > 0,
-            CF = null === YF ? [] : BF(YF.entries, iF),
-            xF = DF.some(eF),
-            aF = null === YF ? null : function(FF) {
-              const cF = FF;
-              if (!cF || !Number.isFinite(cF.rank) || !Number.isFinite(cF.tied) || !Number.isFinite(cF.total)) return null;
-              return cF
-            }(YF.standing),
-            qF = CF.find(eF),
-            PF = DF.find(eF),
-            TF = null === aF || void 0 === qF ? null : {
-              value: qF.value,
-              rank: aF.rank
+            Es = null === ts ? null : (0, as.Mc)(ts),
+            cs = ss => null !== Es && ss.playerHash === Es,
+            Ss = is(os.entries, Ps.h),
+            ps = "ready" === os.status && Ss.length > 0,
+            Hs = null === Bs ? [] : is(Bs.entries, gs),
+            Ks = Ss.some(cs),
+            ns = null === Bs ? null : function(ss) {
+              const Ms = ss;
+              if (!Ms || !Number.isFinite(Ms.rank) || !Number.isFinite(Ms.tied) || !Number.isFinite(Ms.total)) return null;
+              return Ms
+            }(Bs.standing),
+            Is = Hs.find(cs),
+            ks = Ss.find(cs),
+            xs = null === ns || void 0 === Is ? null : {
+              value: Is.value,
+              rank: ns.rank
             },
-            dF = JF(DF, void 0 === PF || PF.value === (null === TF || void 0 === TF ? void 0 : TF.value) ? TF : null),
-            XF = JF(CF, TF),
-            yF = (FF, cF) => {
-              const IF = FF.findIndex(eF);
-              return IF >= 0 ? cF[IF] : null
+            Ls = Ds(Ss, void 0 === ks || ks.value === (null === xs || void 0 === xs ? void 0 : xs.value) ? xs : null),
+            Ts = Ds(Hs, xs),
+            ls = (ss, Ms) => {
+              const qs = ss.findIndex(cs);
+              return qs >= 0 ? Ms[qs] : null
             },
-            lF = null !== (uF = null !== (rF = null === aF || void 0 === aF ? void 0 : aF.rank) && void 0 !== rF ? rF : yF(CF, XF)) && void 0 !== uF ? uF : yF(DF, dF);
-          FF.font = "bold 34px 'Jetbrains Mono', monospace";
-          const HF = [...LF ? dF : [], ...xF ? [] : XF],
-            OF = Math.min(280, Math.max(0, ...HF.map((cF => FF.measureText(bF.format(cF)).width)))),
-            UF = OF <= 80,
-            hF = UF ? 80 : 32 + OF,
-            mF = UF ? 148 : hF + 28,
-            nF = 660 - mF;
-          pF(`TOP ${KF.k}  /  ALL TIME`, 24, 52, 28, tF, 976), pF(zF ? String(null !== (GF = cF.title) && void 0 !== GF ? GF : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, VF, 976), pF("RANK", 32, 174, 28, tF, mF - 40), pF("PLAYER", mF, 174, 28, tF, nF), pF(zF ? String(null !== (kF = cF.scoreLabel) && void 0 !== kF ? kF : "Score").slice(0, 24) : "Score", 992, 174, 28, tF, 304, "right"), fF(202);
-          const ZF = (AF - 232) / (KF.k + oF + iF),
-            jF = 208 + KF.k * ZF,
-            NF = jF + oF * ZF,
-            wF = (cF, IF, KF, sF) => {
-              const AF = eF(cF);
-              FF.fillStyle = AF ? RF : VF, FF.globalAlpha = AF ? .15 : sF ? .035 : 0, FF.fillRect(24, KF - ZF / 2 + 1, 976, ZF - 2), FF.globalAlpha = 1;
-              const uF = AF ? RF : VF;
-              pF(bF.format(IF), hF, KF, 34, uF, UF ? 80 : OF, UF ? "center" : "right"), pF(zF ? String(cF.name).slice(0, 64) : "Player", mF, KF, 34, uF, nF);
-              const iF = bF.format(cF.value);
-              pF(FF.measureText(iF).width > 304 ? cF.value.toExponential(6) : iF, 992, KF, 34, uF, 304, "right")
+            As = null !== (bs = null !== (zs = null === ns || void 0 === ns ? void 0 : ns.rank) && void 0 !== zs ? zs : ls(Hs, Ts)) && void 0 !== bs ? bs : ls(Ss, Ls);
+          ss.font = "bold 34px 'Jetbrains Mono', monospace";
+          const fs = [...ps ? Ls : [], ...Ks ? [] : Ts],
+            Rs = Math.min(280, Math.max(0, ...fs.map((Ms => ss.measureText(vs.format(Ms)).width)))),
+            ys = Rs <= 80,
+            Cs = ys ? 80 : 32 + Rs,
+            es = ys ? 148 : Cs + 28,
+            hs = 660 - es;
+          Qs(`TOP ${Ps.h}  /  ALL TIME`, 24, 52, 28, Zs, 976), Qs(Os ? String(null !== (Xs = Ms.title) && void 0 !== Xs ? Xs : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, Gs, 976), Qs("RANK", 32, 174, 28, Zs, es - 40), Qs("PLAYER", es, 174, 28, Zs, hs), Qs(Os ? String(null !== (ds = Ms.scoreLabel) && void 0 !== ds ? ds : "Score").slice(0, 24) : "Score", 992, 174, 28, Zs, 304, "right"), Ws(202);
+          const Ns = (Ys - 232) / (Ps.h + Fs + gs),
+            us = 208 + Ps.h * Ns,
+            Vs = us + Fs * Ns,
+            ws = (Ms, qs, Ps, as) => {
+              const Ys = cs(Ms);
+              ss.fillStyle = Ys ? Us : Gs, ss.globalAlpha = Ys ? .15 : as ? .035 : 0, ss.fillRect(24, Ps - Ns / 2 + 1, 976, Ns - 2), ss.globalAlpha = 1;
+              const bs = Ys ? Us : Gs;
+              Qs(vs.format(qs), Cs, Ps, 34, bs, ys ? 80 : Rs, ys ? "center" : "right"), Qs(Os ? String(Ms.name).slice(0, 64) : "Player", es, Ps, 34, bs, hs);
+              const gs = vs.format(Ms.value);
+              Qs(ss.measureText(gs).width > 304 ? Ms.value.toExponential(6) : gs, 992, Ps, 34, bs, 304, "right")
             };
-          if (LF)
-            for (const [KF, sF] of DF.entries()) wF(sF, dF[KF], 208 + (KF + .5) * ZF, KF % 2 === 0);
+          if (ps)
+            for (const [Ps, as] of Ss.entries()) ws(as, Ls[Ps], 208 + (Ps + .5) * Ns, Ps % 2 === 0);
           else {
-            const FF = "error" === QF.status,
-              cF = FF ? "Couldn't load leaderboard" : "ready" === QF.status ? "No scores yet" : "Loading leaderboard\u2026",
-              IF = FF ? "Trying again shortly" : "ready" === QF.status ? "Be the first on the board!" : "Fetching the top players",
-              KF = (208 + jF) / 2;
-            pF(cF, 512, KF - 28, 40, FF ? sF.M.redUiText : VF, 960, "center"), pF(IF, 512, KF + 27, 30, tF, 960, "center")
+            const ss = "error" === os.status,
+              Ms = ss ? "Couldn't load leaderboard" : "ready" === os.status ? "No scores yet" : "Loading leaderboard\u2026",
+              qs = ss ? "Trying again shortly" : "ready" === os.status ? "Be the first on the board!" : "Fetching the top players",
+              Ps = (208 + us) / 2;
+            Qs(Ms, 512, Ps - 28, 40, ss ? as.G.redUiText : Gs, 960, "center"), Qs(qs, 512, Ps + 27, 30, Zs, 960, "center")
           }
-          const EF = jF + oF * ZF / 2;
-          if (null === lF) fF(EF);
+          const rs = us + Fs * Ns / 2;
+          if (null === As) Ws(rs);
           else {
-            const cF = null === aF ? 0 : aF.tied - 1,
-              IF = `YOUR RANK #${bF.format(lF)}${null===aF?"":` of ${bF.format(aF.total)}`}`;
-            FF.font = "bold 36px 'Jetbrains Mono', monospace";
-            const KF = Math.max(20, Math.min(36, Math.floor(34560 / FF.measureText(IF).width)));
-            pF(IF, 512, EF - (cF > 0 ? 15 : 0), KF, RF, 960, "center"), cF > 0 && pF(`Tied with ${bF.format(cF)} other${1===cF?"":"s"}`, 512, EF + 24, 24, tF, 960, "center")
+            const Ms = null === ns ? 0 : ns.tied - 1,
+              qs = `YOUR RANK #${vs.format(As)}${null===ns?"":` of ${vs.format(ns.total)}`}`;
+            ss.font = "bold 36px 'Jetbrains Mono', monospace";
+            const Ps = Math.max(20, Math.min(36, Math.floor(34560 / ss.measureText(qs).width)));
+            Qs(qs, 512, rs - (Ms > 0 ? 15 : 0), Ps, Us, 960, "center"), Ms > 0 && Qs(`Tied with ${vs.format(Ms)} other${1===Ms?"":"s"}`, 512, rs + 24, 24, Zs, 960, "center")
           }
-          if (null === YF) return;
-          const gF = NF + iF * ZF / 2;
-          if (xF) pF(`You're in the top ${KF.k}!`, 512, gF, 40, RF, 960, "center");
-          else if (0 === CF.length) pF("You're not on this board yet", 512, gF, 34, tF, 960, "center");
+          if (null === Bs) return;
+          const ms = Vs + gs * Ns / 2;
+          if (Ks) Qs(`You're in the top ${Ps.h}!`, 512, ms, 40, Us, 960, "center");
+          else if (0 === Hs.length) Qs("You're not on this board yet", 512, ms, 34, Zs, 960, "center");
           else
-            for (const [KF, sF] of CF.entries()) wF(sF, XF[KF], NF + (KF + .5) * ZF, KF % 2 === 0)
-        }(FF, rF, GF, uF.layoutHeight)
+            for (const [Ps, as] of Hs.entries()) ws(as, Ts[Ps], Vs + (Ps + .5) * Ns, Ps % 2 === 0)
+        }(ss, zs, Xs, bs.layoutHeight)
     }
 
-    function BF(FF, cF) {
-      return Array.isArray(FF) ? FF.slice(0, cF).filter((FF => FF && Number.isFinite(FF.rank) && Number.isFinite(FF.value))) : []
+    function is(ss, Ms) {
+      return Array.isArray(ss) ? ss.slice(0, Ms).filter((ss => ss && Number.isFinite(ss.rank) && Number.isFinite(ss.value))) : []
     }
 
-    function JF(FF, cF) {
-      const IF = [];
-      let KF = !1;
-      return FF.forEach(((sF, AF) => {
-        if (null !== cF && sF.value === cF.value) return void IF.push(cF.rank);
-        const uF = AF > 0 && sF.value === FF[AF - 1].value;
-        uF || (KF = 0 === AF && 1 !== sF.rank), IF.push(uF && !KF ? IF[AF - 1] : sF.rank)
-      })), IF
+    function Ds(ss, Ms) {
+      const qs = [];
+      let Ps = !1;
+      return ss.forEach(((as, Ys) => {
+        if (null !== Ms && as.value === Ms.value) return void qs.push(Ms.rank);
+        const bs = Ys > 0 && as.value === ss[Ys - 1].value;
+        bs || (Ps = 0 === Ys && 1 !== as.rank), qs.push(bs && !Ps ? qs[Ys - 1] : as.rank)
+      })), qs
     }
   },
-  38817: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => sF,
-      i: () => AF
+  38755: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => as,
+      h: () => Ys
     });
-    const KF = 32;
+    const Ps = 32;
 
-    function sF(FF) {
-      return Array.from(FF).length
+    function as(ss) {
+      return Array.from(ss).length
     }
 
-    function AF(FF) {
-      const cF = [""];
-      let IF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        sF = "";
-      const AF = () => {
-        cF.push(""), IF = 0, sF = ""
+    function Ys(ss) {
+      const Ms = [""];
+      let qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        as = "";
+      const Ys = () => {
+        Ms.push(""), qs = 0, as = ""
       };
-      for (const uF of FF.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(uF)) AF();
-        else if (/^\s+$/.test(uF)) sF += uF;
-      else if (uF.length > 0) {
-        const FF = Array.from(uF);
-        IF > 0 && IF + sF.length + FF.length > KF && AF(), cF[cF.length - 1] += sF, IF += sF.length, sF = "";
-        for (const sF of FF) IF >= KF && AF(), cF[cF.length - 1] += sF, IF++
+      for (const bs of ss.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(bs)) Ys();
+        else if (/^\s+$/.test(bs)) as += bs;
+      else if (bs.length > 0) {
+        const ss = Array.from(bs);
+        qs > 0 && qs + as.length + ss.length > Ps && Ys(), Ms[Ms.length - 1] += as, qs += as.length, as = "";
+        for (const as of ss) qs >= Ps && Ys(), Ms[Ms.length - 1] += as, qs++
       }
-      return cF[cF.length - 1] += sF, cF
+      return Ms[Ms.length - 1] += as, Ms
     }
   },
-  38905: (FF, cF, IF) => {
-    IF.d(cF, {
-      C: () => BF,
-      E: () => JF,
-      H: () => VF,
-      d: () => sF,
-      e: () => QF,
-      g: () => uF,
-      h: () => YF,
-      k: () => SF,
-      n: () => kF,
-      r: () => tF,
-      s: () => AF,
-      u: () => rF,
-      v: () => GF,
-      y: () => zF
+  38838: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      C: () => zs,
+      G: () => Xs,
+      H: () => Os,
+      J: () => is,
+      M: () => Ds,
+      O: () => Gs,
+      e: () => as,
+      h: () => os,
+      j: () => bs,
+      l: () => Bs,
+      p: () => ts,
+      q: () => ds,
+      u: () => Zs,
+      y: () => Ys
     });
-    var KF = IF(2240);
-    const sF = [{
+    var Ps = qs(2326);
+    const as = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -381,68 +381,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function AF(FF) {
-      return (0, KF.t)(FF.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function Ys(ss) {
+      return (0, Ps.q)(ss.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function uF(FF, cF) {
+    function bs(ss, Ms) {
       const {
-        numLines: IF,
-        charsPerLine: KF
-      } = sF[cF];
-      return RF(FF, IF, KF, !1)
+        numLines: qs,
+        charsPerLine: Ps
+      } = as[Ms];
+      return Us(ss, qs, Ps, !1)
     }
-    const iF = 7 / 8,
-      bF = .25,
-      oF = 8;
+    const gs = 7 / 8,
+      vs = .25,
+      Fs = 8;
 
-    function rF(FF, cF) {
+    function zs(ss, Ms) {
       return {
-        width: Math.min(FF, oF) - 2 * bF,
-        height: Math.min(cF, oF) - 2 * bF
+        width: Math.min(ss, Fs) - 2 * vs,
+        height: Math.min(Ms, Fs) - 2 * vs
       }
     }
 
-    function GF(FF, cF, IF) {
-      const KF = rF(FF, cF),
+    function Xs(ss, Ms, qs) {
+      const Ps = zs(ss, Ms),
         {
-          numLines: AF,
-          charsPerLine: uF
-        } = sF[IF];
+          numLines: Ys,
+          charsPerLine: bs
+        } = as[qs];
       return {
-        numLines: Math.max(1, Math.floor(AF / iF * KF.height)),
-        charsPerLine: Math.max(1, Math.floor(uF * KF.width))
+        numLines: Math.max(1, Math.floor(Ys / gs * Ps.height)),
+        charsPerLine: Math.max(1, Math.floor(bs * Ps.width))
       }
     }
 
-    function kF(FF, cF, IF, KF) {
+    function ds(ss, Ms, qs, Ps) {
       const {
-        numLines: sF,
-        charsPerLine: AF
-      } = GF(IF, KF, cF);
-      return RF(FF, sF, AF, !1)
+        numLines: as,
+        charsPerLine: Ys
+      } = Xs(qs, Ps, Ms);
+      return Us(ss, as, Ys, !1)
     }
-    const QF = 32e3;
+    const os = 32e3;
 
-    function YF(FF) {
-      return FF.slice(0, QF)
+    function Bs(ss) {
+      return ss.slice(0, os)
     }
-    const zF = 512e3,
-      BF = 64,
-      JF = zF;
+    const Os = 512e3,
+      is = 64,
+      Ds = Os;
 
-    function SF(FF, cF) {
-      const IF = Math.max(0, JF - cF),
-        KF = Math.min(zF, IF);
-      return FF.slice(0, KF)
+    function ts(ss, Ms) {
+      const qs = Math.max(0, Ds - Ms),
+        Ps = Math.min(Os, qs);
+      return ss.slice(0, Ps)
     }
-    const VF = {
+    const Gs = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      ui: {
+      Mg: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -454,25 +454,25 @@ export const modules = {
       }
     };
 
-    function tF(FF, cF) {
+    function Zs(ss, Ms) {
       const {
-        numLines: IF,
-        charsPerLine: KF
-      } = VF[cF];
-      return RF(FF, IF, KF, !1)
+        numLines: qs,
+        charsPerLine: Ps
+      } = Gs[Ms];
+      return Us(ss, qs, Ps, !1)
     }
 
-    function RF(FF, cF, IF, KF, sF) {
-      (sF || KF) && (FF = FF.slice(0, null !== sF && void 0 !== sF ? sF : cF * IF));
-      const AF = FF.split("\n");
-      if (AF.length > cF && AF.splice(cF, AF.length - cF), !KF)
-        for (let uF = 0; uF < AF.length; uF++) {
-          const FF = AF[uF];
-          FF.length > IF && (AF[uF] = FF.substring(0, IF), AF.length < cF && AF.splice(uF + 1, 0, FF.substring(IF)))
+    function Us(ss, Ms, qs, Ps, as) {
+      (as || Ps) && (ss = ss.slice(0, null !== as && void 0 !== as ? as : Ms * qs));
+      const Ys = ss.split("\n");
+      if (Ys.length > Ms && Ys.splice(Ms, Ys.length - Ms), !Ps)
+        for (let bs = 0; bs < Ys.length; bs++) {
+          const ss = Ys[bs];
+          ss.length > qs && (Ys[bs] = ss.substring(0, qs), Ys.length < Ms && Ys.splice(bs + 1, 0, ss.substring(qs)))
         }
-      return AF.join("\n")
+      return Ys.join("\n")
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

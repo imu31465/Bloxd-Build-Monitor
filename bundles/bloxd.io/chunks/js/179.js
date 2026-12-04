@@ -1,335 +1,335 @@
 export const id = 179;
 export const ids = [179];
 export const modules = {
-  10872: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF
+  10825: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => gs
     });
-    var KF = IF(26),
-      sF = IF(1393),
-      AF = IF(6714),
-      uF = IF(1490);
+    var Ps = qs(25),
+      as = qs(1467),
+      Ys = qs(6707),
+      bs = qs(1552);
 
-    function iF(FF) {
+    function gs(ss) {
       let {
-        note: cF
-      } = FF;
+        note: Ms
+      } = ss;
       const {
-        t: IF
-      } = (0, sF.F)(), {
-        clientEscMenuOptions: iF
-      } = (0, KF.n)(["clientEscMenuOptions"]);
-      return (0, uF.jsx)(AF.c, {
-        label: IF("touchSettings:actionButtons"),
-        checked: iF.touchActionButtons,
-        onClick: FF => {
-          KF.c.setClientEscMenuOptions({
-            touchActionButtons: FF
+        t: qs
+      } = (0, as.H)(), {
+        clientEscMenuOptions: gs
+      } = (0, Ps.p)(["clientEscMenuOptions"]);
+      return (0, bs.jsx)(Ys.b, {
+        label: qs("touchSettings:actionButtons"),
+        checked: gs.touchActionButtons,
+        onClick: ss => {
+          Ps.d.setClientEscMenuOptions({
+            touchActionButtons: ss
           })
         },
-        circleInfoText: IF("touchSettings:actionButtonsInfo"),
-        note: cF
+        circleInfoText: qs("touchSettings:actionButtonsInfo"),
+        note: Ms
       })
     }
   },
-  10854: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => UI,
-      g: () => OI
+  10814: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Cq,
+      f: () => yq
     });
-    var KF = IF(1393),
-      sF = IF(83),
-      AF = IF(2266),
-      uF = IF(2276),
-      iF = IF(1294),
-      bF = IF.n(iF),
-      oF = IF(1714),
-      rF = IF(26),
-      GF = IF(120),
-      kF = IF(785),
-      QF = IF(6714),
-      YF = IF(3761),
-      zF = IF(934),
-      BF = IF(2280),
-      JF = IF(2286),
-      SF = IF(10863),
-      VF = IF(10872),
-      tF = IF(440),
-      RF = IF(1490);
-    const pF = {
+    var Ps = qs(1467),
+      as = qs(60),
+      Ys = qs(2348),
+      bs = qs(2359),
+      gs = qs(1345),
+      vs = qs.n(gs),
+      Fs = qs(1785),
+      zs = qs(25),
+      Xs = qs(90),
+      ds = qs(800),
+      os = qs(6707),
+      Bs = qs(3819),
+      Os = qs(964),
+      is = qs(2361),
+      Ds = qs(2365),
+      ts = qs(10821),
+      Gs = qs(10825),
+      Zs = qs(436),
+      Us = qs(1552);
+    const Qs = {
       floating: "settingsMenu:joystickFloating",
       fixed_shown: "settingsMenu:joystickFixed",
       fixed_hidden: "settingsMenu:joystickHidden"
     };
-    var fF = IF(1745),
-      MF = IF(10878),
-      eF = IF(3816),
-      DF = IF(3869);
-    var LF = IF(10880);
-    var CF = IF(1590),
-      xF = IF(10886),
-      aF = IF(1661),
-      qF = IF(1625),
-      PF = IF(10890);
+    var Ws = qs(1814),
+      Es = qs(10833),
+      cs = qs(3866),
+      Ss = qs(3925);
+    var ps = qs(10842);
+    var Hs = qs(1666),
+      Ks = qs(10850),
+      ns = qs(1755),
+      Is = qs(1713),
+      ks = qs(10856);
 
-    function TF(FF) {
+    function xs(ss) {
       let {
-        className: cF,
-        keepPlace: IF
-      } = FF;
-      return IF ? (0, RF.jsx)("div", {
-        className: bF()(cF, "Placeholder")
+        className: Ms,
+        keepPlace: qs
+      } = ss;
+      return qs ? (0, Us.jsx)("div", {
+        className: vs()(Ms, "Placeholder")
       }) : null
     }
 
-    function dF(FF) {
+    function Ls(ss) {
       let {
-        id: cF,
-        elements: IF,
-        actionButtons: sF,
-        keyNames: AF,
-        className: uF,
-        keepPlace: iF,
-        onHidden: bF
-      } = FF;
+        id: Ms,
+        elements: qs,
+        actionButtons: as,
+        keyNames: Ys,
+        className: bs,
+        keepPlace: gs,
+        onHidden: vs
+      } = ss;
       const {
-        t: rF
-      } = (0, KF.F)();
-      if (!PF.m[cF].hide) return (0, RF.jsx)(TF, {
-        className: uF,
-        keepPlace: iF
+        t: zs
+      } = (0, Ps.H)();
+      if (!ks.d[Ms].hide) return (0, Us.jsx)(xs, {
+        className: bs,
+        keepPlace: gs
       });
-      const GF = (0, eF.u)(IF, cF);
-      return (0, RF.jsx)(oF.T, {
-        className: uF,
-        ariaLabel: rF(GF ? "hudLayout:showElement" : "hudLayout:hideElement", {
-          name: (0, PF.y)(cF, sF, rF, AF)
+      const Xs = (0, cs.D)(qs, Ms);
+      return (0, Us.jsx)(Fs.P, {
+        className: bs,
+        ariaLabel: zs(Xs ? "hudLayout:showElement" : "hudLayout:hideElement", {
+          name: (0, ks.o)(Ms, as, zs, Ys)
         }),
-        pressed: !GF,
+        pressed: !Xs,
         onClick: () => {
-          bF(cF, !GF)
+          vs(Ms, !Xs)
         },
-        children: (0, RF.jsx)(qF.b, {
-          name: GF ? "eye-slash" : "eye"
+        children: (0, Us.jsx)(Is.c, {
+          name: Xs ? "eye-slash" : "eye"
         })
       })
     }
 
-    function XF(FF) {
+    function Ts(ss) {
       let {
-        id: cF,
-        elements: IF,
-        actionButtons: sF,
-        keyNames: AF,
-        className: uF,
-        keepPlace: iF,
-        onlyWhenMoved: bF,
-        locked: rF,
-        onReset: GF
-      } = FF;
+        id: Ms,
+        elements: qs,
+        actionButtons: as,
+        keyNames: Ys,
+        className: bs,
+        keepPlace: gs,
+        onlyWhenMoved: vs,
+        locked: zs,
+        onReset: Xs
+      } = ss;
       const {
-        t: kF
-      } = (0, KF.F)(), QF = PF.m[cF], YF = (0, eF.M)(IF[cF]);
-      return !QF.move && !QF.scale || bF && YF ? (0, RF.jsx)(TF, {
-        className: uF,
-        keepPlace: iF
-      }) : (0, RF.jsx)(oF.T, {
-        className: uF,
-        disabled: YF || rF,
-        ariaLabel: kF("hudLayout:resetElement", {
-          name: (0, PF.y)(cF, sF, kF, AF)
+        t: ds
+      } = (0, Ps.H)(), os = ks.d[Ms], Bs = (0, cs.U)(qs[Ms]);
+      return !os.move && !os.scale || vs && Bs ? (0, Us.jsx)(xs, {
+        className: bs,
+        keepPlace: gs
+      }) : (0, Us.jsx)(Fs.P, {
+        className: bs,
+        disabled: Bs || zs,
+        ariaLabel: ds("hudLayout:resetElement", {
+          name: (0, ks.o)(Ms, as, ds, Ys)
         }),
         analyticsClick: {
           id: "hud_layout.reset_element",
-          value: cF
+          value: Ms
         },
-        onClick: FF => {
-          bF && OF(FF.currentTarget), GF(cF)
+        onClick: ss => {
+          vs && Rs(ss.currentTarget), Xs(Ms)
         },
-        children: (0, RF.jsx)(qF.b, {
+        children: (0, Us.jsx)(Is.c, {
           name: "rotate-left"
         })
       })
     }
 
-    function yF(FF) {
+    function ls(ss) {
       let {
-        id: cF,
-        actionButtons: IF,
-        keyNames: sF,
-        className: AF,
-        keepPlace: uF,
-        locked: iF,
-        lockable: bF,
-        onLocked: rF
-      } = FF;
+        id: Ms,
+        actionButtons: qs,
+        keyNames: as,
+        className: Ys,
+        keepPlace: bs,
+        locked: gs,
+        lockable: vs,
+        onLocked: zs
+      } = ss;
       const {
-        t: GF
-      } = (0, KF.F)();
-      return bF || iF ? (0, RF.jsx)(oF.T, {
-        className: AF,
-        ariaLabel: GF(iF ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
-          name: (0, PF.y)(cF, IF, GF, sF)
+        t: Xs
+      } = (0, Ps.H)();
+      return vs || gs ? (0, Us.jsx)(Fs.P, {
+        className: Ys,
+        ariaLabel: Xs(gs ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
+          name: (0, ks.o)(Ms, qs, Xs, as)
         }),
-        pressed: iF,
-        active: iF,
+        pressed: gs,
+        active: gs,
         analyticsClick: {
           id: "hud_layout.edit",
-          value: `${iF?"unlock":"lock"}:${cF}`
+          value: `${gs?"unlock":"lock"}:${Ms}`
         },
         onClick: () => {
-          rF(cF, !iF)
+          zs(Ms, !gs)
         },
-        children: (0, RF.jsx)(qF.b, {
-          name: iF ? "lock" : "lock-open"
+        children: (0, Us.jsx)(Is.c, {
+          name: gs ? "lock" : "lock-open"
         })
-      }) : (0, RF.jsx)(TF, {
-        className: AF,
-        keepPlace: uF
+      }) : (0, Us.jsx)(xs, {
+        className: Ys,
+        keepPlace: bs
       })
     }
 
-    function lF(FF) {
+    function As(ss) {
       let {
-        className: cF,
-        open: IF,
-        name: sF,
-        onToggle: AF
-      } = FF;
+        className: Ms,
+        open: qs,
+        name: as,
+        onToggle: Ys
+      } = ss;
       const {
-        t: uF
-      } = (0, KF.F)();
-      return (0, RF.jsx)(oF.T, {
-        className: cF,
-        ariaLabel: uF(IF ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
-          name: sF
+        t: bs
+      } = (0, Ps.H)();
+      return (0, Us.jsx)(Fs.P, {
+        className: Ms,
+        ariaLabel: bs(qs ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
+          name: as
         }),
-        pressed: IF,
+        pressed: qs,
         analyticsClick: {
           id: "hud_layout.children",
-          value: IF ? "close" : "open"
+          value: qs ? "close" : "open"
         },
         onClick: () => {
-          AF(!IF)
+          Ys(!qs)
         },
-        children: (0, RF.jsx)(qF.b, {
-          name: IF ? "angle-up" : "angle-down"
+        children: (0, Us.jsx)(Is.c, {
+          name: qs ? "angle-up" : "angle-down"
         })
       })
     }
 
-    function HF(FF, cF) {
-      var IF;
-      FF.contains(document.activeElement) && cF.focus({
+    function fs(ss, Ms) {
+      var qs;
+      ss.contains(document.activeElement) && Ms.focus({
         preventScroll: !0
-      }), null === (IF = (0, aF.g)()) || void 0 === IF || IF.handOverPadFocus(FF, cF)
+      }), null === (qs = (0, ns.f)()) || void 0 === qs || qs.handOverPadFocus(ss, Ms)
     }
 
-    function OF(FF) {
-      const cF = FF.closest("[data-hud-row]"),
-        IF = null === cF || void 0 === cF ? void 0 : cF.querySelector(".HudElementRowName");
-      return !(!cF || !IF) && (HF(cF, IF), !0)
+    function Rs(ss) {
+      const Ms = ss.closest("[data-hud-row]"),
+        qs = null === Ms || void 0 === Ms ? void 0 : Ms.querySelector(".HudElementRowName");
+      return !(!Ms || !qs) && (fs(Ms, qs), !0)
     }
-    const UF = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
+    const ys = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
 
-    function hF(FF, cF) {
-      return "joystick" === FF && !cF
+    function Cs(ss, Ms) {
+      return "joystick" === ss && !Ms
     }
 
-    function mF() {
+    function es() {
       const {
-        t: FF
-      } = (0, KF.F)();
-      return (0, RF.jsx)(oF.T, {
+        t: ss
+      } = (0, Ps.H)();
+      return (0, Us.jsx)(Fs.P, {
         className: "HudFixJoystickButton",
         analyticsClick: {
           id: "hud_layout.fix_joystick"
         },
-        onClick: FF => {
-          const cF = FF.currentTarget;
-          if (!OF(cF)) {
-            const FF = function(FF) {
-              var cF, IF;
-              const KF = [FF.previousElementSibling, FF.nextElementSibling].find((FF => FF instanceof HTMLElement && FF.matches(UF)));
-              return null !== (cF = null !== KF && void 0 !== KF ? KF : null === (IF = FF.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === IF ? void 0 : IF.querySelector(`:is(${UF}):not(.HudFixJoystickButton)`)) && void 0 !== cF ? cF : null
-            }(cF);
-            FF && HF(cF, FF)
+        onClick: ss => {
+          const Ms = ss.currentTarget;
+          if (!Rs(Ms)) {
+            const ss = function(ss) {
+              var Ms, qs;
+              const Ps = [ss.previousElementSibling, ss.nextElementSibling].find((ss => ss instanceof HTMLElement && ss.matches(ys)));
+              return null !== (Ms = null !== Ps && void 0 !== Ps ? Ps : null === (qs = ss.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === qs ? void 0 : qs.querySelector(`:is(${ys}):not(.HudFixJoystickButton)`)) && void 0 !== Ms ? Ms : null
+            }(Ms);
+            ss && fs(Ms, ss)
           }
-          rF.c.setClientEscMenuOptions({
+          zs.d.setClientEscMenuOptions({
             joystickMode: "fixed_shown"
           })
         },
-        children: FF("hudLayout:fixJoystick")
+        children: ss("hudLayout:fixJoystick")
       })
     }
-    var nF = IF(103),
-      ZF = IF(1473),
-      jF = IF(4905),
-      NF = IF(4390),
-      wF = IF(10897),
-      EF = IF(10901),
-      gF = IF(3866),
-      WF = IF(3874),
-      vF = IF(4970),
-      Fc = IF(450),
-      cc = IF(10910);
-    const Ic = FF => ({
-      [PF.i]: FF
+    var hs = qs(74),
+      Ns = qs(1534),
+      us = qs(4921),
+      Vs = qs(4409),
+      ws = qs(10864),
+      rs = qs(10869),
+      ms = qs(3921),
+      sM = qs(3933),
+      MM = qs(4989),
+      qM = qs(450),
+      PM = qs(10871);
+    const aM = ss => ({
+      [ks.c]: ss
     });
 
-    function Kc(FF) {
+    function YM(ss) {
       let {
-        id: cF,
-        slot: IF,
-        icon: KF,
-        label: AF,
-        hidden: uF,
-        className: iF,
-        face: oF
-      } = FF;
-      const rF = (0, sF.useRef)(null);
-      return (0, sF.useLayoutEffect)((() => {
-        oF && rF.current && (0, cc.n)(rF.current, oF)
-      }), [oF]), (0, RF.jsxs)("div", {
-        className: bF()("TouchKeyHit", `TouchSlot${IF}`, iF, {
-          HudPreviewGhost: uF.has(cF)
+        id: Ms,
+        slot: qs,
+        icon: Ps,
+        label: Ys,
+        hidden: bs,
+        className: gs,
+        face: Fs
+      } = ss;
+      const zs = (0, as.useRef)(null);
+      return (0, as.useLayoutEffect)((() => {
+        Fs && zs.current && (0, PM.o)(zs.current, Fs)
+      }), [Fs]), (0, Us.jsxs)("div", {
+        className: vs()("TouchKeyHit", `TouchSlot${qs}`, gs, {
+          HudPreviewGhost: bs.has(Ms)
         }),
-        ...Ic(cF),
-        children: [oF && (0, RF.jsx)("div", {
-          ref: rF,
-          className: bF()("TouchKey", {
-            Labelled: oF.classList.contains("Labelled")
+        ...aM(Ms),
+        children: [Fs && (0, Us.jsx)("div", {
+          ref: zs,
+          className: vs()("TouchKey", {
+            Labelled: Fs.classList.contains("Labelled")
           })
-        }), !oF && (0, RF.jsxs)("div", {
-          className: bF()("TouchKey", {
-            Labelled: void 0 !== AF
+        }), !Fs && (0, Us.jsxs)("div", {
+          className: vs()("TouchKey", {
+            Labelled: void 0 !== Ys
           }),
-          children: [KF && (0, RF.jsx)(qF.b, {
-            name: KF
-          }), void 0 !== AF && (0, RF.jsx)("span", {
+          children: [Ps && (0, Us.jsx)(Is.c, {
+            name: Ps
+          }), void 0 !== Ys && (0, Us.jsx)("span", {
             className: "TouchKeyLabel",
-            children: AF
+            children: Ys
           })]
         })]
       })
     }
 
-    function sc(FF) {
+    function bM(ss) {
       let {
-        item: cF,
-        selected: IF
-      } = FF;
-      const KF = (0, sF.useRef)(null);
-      return (0, sF.useLayoutEffect)((() => {
-        KF.current && (0, cc.n)(KF.current, cF)
-      }), [cF]), (0, RF.jsx)("div", {
-        ref: KF,
-        className: bF()("InvenItem", {
-          Selected: IF
+        item: Ms,
+        selected: qs
+      } = ss;
+      const Ps = (0, as.useRef)(null);
+      return (0, as.useLayoutEffect)((() => {
+        Ps.current && (0, PM.o)(Ps.current, Ms)
+      }), [Ms]), (0, Us.jsx)("div", {
+        ref: Ps,
+        className: vs()("InvenItem", {
+          Selected: qs
         })
       })
     }
-    const Ac = {
+    const gM = {
         emotes: "face-smile",
         perspective: "video",
         scoreboard: "list",
@@ -338,173 +338,173 @@ export const modules = {
         invite: "user-plus",
         settings: "gear"
       },
-      uc = FF => void 0 === FF ? {} : {
+      vM = ss => void 0 === ss ? {} : {
         style: {
-          "--parked": FF
+          "--parked": ss
         }
       };
 
-    function ic(FF) {
+    function FM(ss) {
       let {
-        id: cF,
-        hidden: IF,
-        parked: KF,
-        unslotted: sF = !1
-      } = FF;
-      return (0, RF.jsx)("div", {
-        className: bF()("TopRightIcon", WF.n[cF], {
-          HudPreviewGhost: IF.has(cF),
-          [gF.c]: void 0 !== KF,
-          [gF.e]: sF
+        id: Ms,
+        hidden: qs,
+        parked: Ps,
+        unslotted: as = !1
+      } = ss;
+      return (0, Us.jsx)("div", {
+        className: vs()("TopRightIcon", sM.k[Ms], {
+          HudPreviewGhost: qs.has(Ms),
+          [ms.d]: void 0 !== Ps,
+          [ms.h]: as
         }),
-        ...uc(KF),
-        children: (0, RF.jsx)("div", {
+        ...vM(Ps),
+        children: (0, Us.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          ...Ic(cF),
-          children: (0, RF.jsx)("div", {
+          ...aM(Ms),
+          children: (0, Us.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, RF.jsx)(qF.b, {
-              name: Ac[cF]
+            children: (0, Us.jsx)(Is.c, {
+              name: gM[Ms]
             })
           })
         })
       })
     }
 
-    function bc(FF) {
+    function zM(ss) {
       let {
-        portraitPhone: cF,
-        icons: IF,
-        pinnedIcons: KF,
-        hidden: AF,
-        moved: uF,
-        trayState: iF
-      } = FF;
-      const oF = cF ? (0, gF.x)(IF) : [],
-        rF = IF.filter((FF => "settings" === FF)),
-        GF = IF.filter((FF => "settings" !== FF && !oF.includes(FF))).reverse(),
-        kF = oF.length > 0 && "gone" === iF,
-        QF = [...rF, ...kF ? ["tray"] : [], ...GF].filter((FF => "tray" === FF || AF.has(FF) && !uF.has(FF))),
-        YF = FF => {
-          const cF = QF.indexOf(FF);
-          return cF < 0 ? void 0 : cF
+        portraitPhone: Ms,
+        icons: qs,
+        pinnedIcons: Ps,
+        hidden: Ys,
+        moved: bs,
+        trayState: gs
+      } = ss;
+      const Fs = Ms ? (0, ms.H)(qs) : [],
+        zs = qs.filter((ss => "settings" === ss)),
+        Xs = qs.filter((ss => "settings" !== ss && !Fs.includes(ss))).reverse(),
+        ds = Fs.length > 0 && "gone" === gs,
+        os = [...zs, ...ds ? ["tray"] : [], ...Xs].filter((ss => "tray" === ss || Ys.has(ss) && !bs.has(ss))),
+        Bs = ss => {
+          const Ms = os.indexOf(ss);
+          return Ms < 0 ? void 0 : Ms
         },
-        zF = (FF, cF) => (0, RF.jsx)(ic, {
-          id: FF,
-          hidden: AF,
-          parked: cF ? YF(FF) : void 0,
-          unslotted: cF && AF.has(FF) && uF.has(FF)
-        }, FF);
-      return (0, RF.jsxs)("div", {
-        className: bF()("TopRightIcons TouchInGame", {
-          Column: cF
+        Os = (ss, Ms) => (0, Us.jsx)(FM, {
+          id: ss,
+          hidden: Ys,
+          parked: Ms ? Bs(ss) : void 0,
+          unslotted: Ms && Ys.has(ss) && bs.has(ss)
+        }, ss);
+      return (0, Us.jsxs)("div", {
+        className: vs()("TopRightIcons TouchInGame", {
+          Column: Ms
         }),
-        children: [rF.map((FF => zF(FF, !0))), oF.length > 0 && (0, RF.jsxs)("div", {
-          className: bF()("TopRightIcon TopRightTrayToggle Open", {
-            [gF.c]: kF
+        children: [zs.map((ss => Os(ss, !0))), Fs.length > 0 && (0, Us.jsxs)("div", {
+          className: vs()("TopRightIcon TopRightTrayToggle Open", {
+            [ms.d]: ds
           }),
-          ...uc(YF("tray")),
-          children: [(0, RF.jsx)("div", {
-            className: bF()("UiItemIcon SmallTextBold", {
-              HudPreviewGhost: "filled" !== iF
+          ...vM(Bs("tray")),
+          children: [(0, Us.jsx)("div", {
+            className: vs()("UiItemIcon SmallTextBold", {
+              HudPreviewGhost: "filled" !== gs
             }),
-            children: (0, RF.jsx)("div", {
+            children: (0, Us.jsx)("div", {
               className: "ScaleOnHover",
-              children: (0, RF.jsx)(qF.b, {
+              children: (0, Us.jsx)(Is.c, {
                 name: "ellipsis"
               })
             })
-          }), (0, RF.jsx)("div", {
+          }), (0, Us.jsx)("div", {
             className: "TopRightTray",
-            children: oF.map((FF => zF(FF, !1)))
+            children: Fs.map((ss => Os(ss, !1)))
           })]
-        }), GF.map((FF => (0, RF.jsxs)(sF.Fragment, {
-          children: ["perspective" === FF && null !== KF.rightOfCamera && (0, RF.jsx)(oc, {
-            icon: KF.rightOfCamera
-          }), zF(FF, !0)]
-        }, FF))), null !== KF.leftEnd && (0, RF.jsx)(oc, {
-          icon: KF.leftEnd
+        }), Xs.map((ss => (0, Us.jsxs)(as.Fragment, {
+          children: ["perspective" === ss && null !== Ps.rightOfCamera && (0, Us.jsx)(XM, {
+            icon: Ps.rightOfCamera
+          }), Os(ss, !0)]
+        }, ss))), null !== Ps.leftEnd && (0, Us.jsx)(XM, {
+          icon: Ps.leftEnd
         })]
       })
     }
 
-    function oc(FF) {
+    function XM(ss) {
       let {
-        icon: cF
-      } = FF;
-      return (0, RF.jsx)("div", {
+        icon: Ms
+      } = ss;
+      return (0, Us.jsx)("div", {
         className: "TopRightIcon",
-        children: (0, RF.jsx)("div", {
+        children: (0, Us.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          children: (0, RF.jsx)("div", {
+          children: (0, Us.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, RF.jsx)(qF.b, {
-              name: cF
+            children: (0, Us.jsx)(Is.c, {
+              name: Ms
             })
           })
         })
       })
     }
 
-    function rc(FF) {
+    function dM(ss) {
       let {
-        next: cF,
-        hidden: IF
-      } = FF;
-      return (0, RF.jsx)("div", {
-        className: bF()("HotBarArrow", cF ? "Next" : "Previous", {
-          HudPreviewGhost: IF
+        next: Ms,
+        hidden: qs
+      } = ss;
+      return (0, Us.jsx)("div", {
+        className: vs()("HotBarArrow", Ms ? "Next" : "Previous", {
+          HudPreviewGhost: qs
         }),
-        ...Ic("arrows"),
-        children: (0, RF.jsx)("div", {
+        ...aM("arrows"),
+        children: (0, Us.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          children: (0, RF.jsx)("div", {
+          children: (0, Us.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, RF.jsx)(qF.b, {
-              name: cF ? "caret-right" : "caret-left"
+            children: (0, Us.jsx)(Is.c, {
+              name: Ms ? "caret-right" : "caret-left"
             })
           })
         })
       })
     }
 
-    function Gc() {
-      return (0, RF.jsx)("div", {
+    function oM() {
+      return (0, Us.jsx)("div", {
         className: "SocialBarContainer",
-        children: (0, RF.jsx)("div", {
+        children: (0, Us.jsx)("div", {
           className: "SocialBarOuter",
-          children: (0, RF.jsx)("div", {
+          children: (0, Us.jsx)("div", {
             className: "SocialBar",
-            children: (0, RF.jsx)("div", {
+            children: (0, Us.jsx)("div", {
               className: "CondensedSocialBarInner",
-              children: (0, RF.jsx)("div", {
+              children: (0, Us.jsx)("div", {
                 className: "CondensedSectionsContainer",
-                children: (0, RF.jsxs)("div", {
+                children: (0, Us.jsxs)("div", {
                   className: "CondensedSections",
-                  children: [(0, RF.jsxs)("div", {
+                  children: [(0, Us.jsxs)("div", {
                     className: "CondensedSection CondensedSectionFriendRequests",
-                    children: [(0, RF.jsx)("div", {
+                    children: [(0, Us.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, RF.jsx)("div", {
+                    }), (0, Us.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, RF.jsx)(qF.b, {
+                      children: (0, Us.jsx)(Is.c, {
                         name: "user-clock"
                       })
                     })]
-                  }), (0, RF.jsx)("div", {
+                  }), (0, Us.jsx)("div", {
                     className: "SocialBarDividerContainer",
-                    children: (0, RF.jsx)("div", {
+                    children: (0, Us.jsx)("div", {
                       className: "SocialBarDivider"
                     })
-                  }), (0, RF.jsxs)("div", {
+                  }), (0, Us.jsxs)("div", {
                     className: "CondensedSection CondensedSectionOnlineFriends",
-                    children: [(0, RF.jsx)("div", {
+                    children: [(0, Us.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, RF.jsx)("div", {
+                    }), (0, Us.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, RF.jsx)(qF.b, {
+                      children: (0, Us.jsx)(Is.c, {
                         name: "user"
                       })
                     })]
@@ -516,7 +516,7 @@ export const modules = {
         })
       })
     }
-    const kc = [{
+    const BM = [{
       icon: "person-running",
       labelKey: "hudLayout:previewEffectSpeed",
       level: 2,
@@ -533,59 +533,59 @@ export const modules = {
       leftMs: null
     }];
 
-    function Qc(FF) {
+    function OM(ss) {
       let {
-        ghost: cF
-      } = FF;
+        ghost: Ms
+      } = ss;
       const {
-        t: IF
-      } = (0, KF.F)();
-      return (0, RF.jsx)("div", {
-        className: bF()("EffectInfosWrapper", {
-          HudPreviewGhost: cF
+        t: qs
+      } = (0, Ps.H)();
+      return (0, Us.jsx)("div", {
+        className: vs()("EffectInfosWrapper", {
+          HudPreviewGhost: Ms
         }),
-        ...Ic("effects"),
-        children: kc.map((FF => {
+        ...aM("effects"),
+        children: BM.map((ss => {
           let {
-            icon: cF,
-            labelKey: KF,
-            level: sF,
-            leftMs: AF
-          } = FF;
-          return (0, RF.jsxs)("div", {
+            icon: Ms,
+            labelKey: Ps,
+            level: as,
+            leftMs: Ys
+          } = ss;
+          return (0, Us.jsxs)("div", {
             className: "EffectInfo",
-            children: [(0, RF.jsx)("span", {
+            children: [(0, Us.jsx)("span", {
               className: "EffectInfoIcon HudPreviewEffectIcon",
-              children: (0, RF.jsx)(qF.b, {
-                name: cF
+              children: (0, Us.jsx)(Is.c, {
+                name: Ms
               })
-            }), (0, RF.jsxs)("div", {
-              className: bF()("EffectInfoRightSide", {
-                Untimed: null === AF
+            }), (0, Us.jsxs)("div", {
+              className: vs()("EffectInfoRightSide", {
+                Untimed: null === Ys
               }),
-              children: [(0, RF.jsxs)("div", {
+              children: [(0, Us.jsxs)("div", {
                 className: "EffectInfoNameWrapper",
-                children: [(0, RF.jsx)("div", {
+                children: [(0, Us.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: IF(KF)
-                }), sF > 1 && (0, RF.jsx)("div", {
+                  children: qs(Ps)
+                }), as > 1 && (0, Us.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: (0, Fc.R)(sF)
+                  children: (0, qM.R)(as)
                 })]
-              }), null !== AF && (0, RF.jsx)("div", {
+              }), null !== Ys && (0, Us.jsx)("div", {
                 className: "EffectInfoDuration SmallTextLight",
-                children: (0, Fc.qb)(AF)
+                children: (0, qM.kb)(Ys)
               })]
             })]
-          }, KF)
+          }, Ps)
         }))
       })
     }
-    const Yc = {
+    const JM = {
         J: "JumpKey",
         C: "CrouchKey"
       },
-      zc = {
+      iM = {
         P: {
           icon: "crosshairs",
           labelKey: "touchKeys:scope"
@@ -595,8 +595,8 @@ export const modules = {
           labelKey: "touchKeys:fly"
         }
       },
-      Bc = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-      Jc = {
+      DM = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+      tM = {
         0: "swords",
         1: "hammer",
         2: "cube",
@@ -604,83 +604,83 @@ export const modules = {
         5: "cookie"
       };
 
-    function Sc(FF) {
+    function GM(ss) {
       let {
-        presence: cF,
-        portraitPhone: IF,
-        hidden: sF,
-        actionButtons: AF,
-        joystickFixed: uF,
-        keysAbove: iF,
-        auraBar: oF,
-        trayState: rF,
-        moved: kF
-      } = FF;
+        presence: Ms,
+        portraitPhone: qs,
+        hidden: as,
+        actionButtons: Ys,
+        joystickFixed: bs,
+        keysAbove: gs,
+        auraBar: Fs,
+        trayState: zs,
+        moved: ds
+      } = ss;
       const {
-        t: QF
-      } = (0, KF.F)(), {
-        faces: YF,
-        items: zF
-      } = cF, BF = FF => ({
-        HudPreviewGhost: (0, PF.G)(FF).some((FF => sF.has(FF)))
+        t: os
+      } = (0, Ps.H)(), {
+        faces: Bs,
+        items: Os
+      } = Ms, is = ss => ({
+        HudPreviewGhost: (0, ks.y)(ss).some((ss => as.has(ss)))
       });
-      return (0, RF.jsxs)("div", {
+      return (0, Us.jsxs)("div", {
         className: "InGameUi HudPreviewInGameUi",
-        children: [(0, RF.jsx)("div", {
+        children: [(0, Us.jsx)("div", {
           className: "InGameHeaderContainer Touchscreen",
-          children: (0, RF.jsxs)("div", {
+          children: (0, Us.jsxs)("div", {
             className: "InGameHeader",
-            children: [(0, RF.jsx)("div", {
+            children: [(0, Us.jsx)("div", {
               className: "InGameHeaderLogo",
               children: "bloxd.io"
-            }), (0, RF.jsx)("div", {
+            }), (0, Us.jsx)("div", {
               className: "InGameHeaderSpacer"
-            }), (0, RF.jsx)("div", {
+            }), (0, Us.jsx)("div", {
               className: "InGameHeaderGameName",
-              children: QF("hudLayout:previewGameName")
+              children: os("hudLayout:previewGameName")
             })]
           })
-        }), (0, RF.jsx)("div", {
+        }), (0, Us.jsx)("div", {
           className: "TopLeftElements",
-          children: (0, RF.jsx)("div", {
+          children: (0, Us.jsx)("div", {
             className: "InGameHeaderAndChat",
-            children: (0, RF.jsxs)("div", {
+            children: (0, Us.jsxs)("div", {
               className: "Chat",
-              children: [(0, RF.jsx)("div", {
+              children: [(0, Us.jsx)("div", {
                 className: "ChatMessages HideScrollbar",
-                children: [QF("hudLayout:previewChatLine"), QF("hudLayout:previewChatJoined", {
+                children: [os("hudLayout:previewChatLine"), os("hudLayout:previewChatJoined", {
                   name: "Arthur"
-                }), QF("hudLayout:previewChatJoined", {
+                }), os("hudLayout:previewChatJoined", {
                   name: "Alex"
-                })].map((FF => (0, RF.jsx)("div", {
+                })].map((ss => (0, Us.jsx)("div", {
                   className: "MessageWrapper",
-                  children: (0, RF.jsx)("div", {
+                  children: (0, Us.jsx)("div", {
                     className: "TextFromServer",
-                    children: (0, RF.jsx)("div", {
+                    children: (0, Us.jsx)("div", {
                       className: "IndividualText",
-                      children: FF
+                      children: ss
                     })
                   })
-                }, FF)))
-              }), (0, RF.jsxs)("div", {
+                }, ss)))
+              }), (0, Us.jsxs)("div", {
                 className: "ChatIcons",
-                children: [(0, RF.jsx)("button", {
+                children: [(0, Us.jsx)("button", {
                   type: "button",
                   tabIndex: -1,
-                  className: bF()("ChatIconWrapper SmallTextLight", BF("chat")),
-                  ...Ic("chat"),
-                  children: (0, RF.jsx)(qF.b, {
+                  className: vs()("ChatIconWrapper SmallTextLight", is("chat")),
+                  ...aM("chat"),
+                  children: (0, Us.jsx)(Is.c, {
                     name: "comment-dots",
                     className: "ChatIcon"
                   })
-                }), (0, RF.jsx)("div", {
+                }), (0, Us.jsx)("div", {
                   className: "QuickChat",
-                  children: (0, RF.jsx)("button", {
+                  children: (0, Us.jsx)("button", {
                     type: "button",
                     tabIndex: -1,
-                    className: bF()("QuickChatIconWrapper SmallTextLight", BF("quickChat")),
-                    ...Ic("quickChat"),
-                    children: (0, RF.jsx)(qF.b, {
+                    className: vs()("QuickChatIconWrapper SmallTextLight", is("quickChat")),
+                    ...aM("quickChat"),
+                    children: (0, Us.jsx)(Is.c, {
                       name: "comment-smile",
                       className: "QuickChatIcon"
                     })
@@ -689,263 +689,263 @@ export const modules = {
               })]
             })
           })
-        }), (0, RF.jsx)("div", {
+        }), (0, Us.jsx)("div", {
           className: "RightElements RightElementsTouchscreen",
-          children: (0, RF.jsxs)("div", {
+          children: (0, Us.jsxs)("div", {
             className: "TopRightElements",
-            children: [(0, RF.jsx)("div", {
+            children: [(0, Us.jsx)("div", {
               className: "TopRightElementsLeft",
-              children: (0, RF.jsx)("div", {
+              children: (0, Us.jsx)("div", {
                 className: "TopRightIconsContainer",
-                ...Ic("menu"),
-                children: (0, RF.jsx)(bc, {
-                  portraitPhone: IF,
-                  icons: cF.rowIcons,
-                  pinnedIcons: cF.pinnedIcons,
-                  hidden: sF,
-                  trayState: rF,
-                  moved: kF
+                ...aM("menu"),
+                children: (0, Us.jsx)(zM, {
+                  portraitPhone: qs,
+                  icons: Ms.rowIcons,
+                  pinnedIcons: Ms.pinnedIcons,
+                  hidden: as,
+                  trayState: zs,
+                  moved: ds
                 })
               })
-            }), GF.featureFlags.useSocialFeatures && (0, RF.jsx)("div", {
+            }), Xs.featureFlags.useSocialFeatures && (0, Us.jsx)("div", {
               className: "TopRightElementsRight",
-              children: (0, RF.jsx)(Gc, {})
+              children: (0, Us.jsx)(oM, {})
             })]
           })
-        }), (0, RF.jsx)("div", {
+        }), (0, Us.jsx)("div", {
           className: "HudPreviewCrosshair"
-        }), (0, RF.jsx)("div", {
+        }), (0, Us.jsx)("div", {
           className: "TouchInteractHit HudPreviewInteract",
-          children: (0, RF.jsxs)("div", {
+          children: (0, Us.jsxs)("div", {
             className: "TouchInteractKey",
-            ...Ic("interact"),
-            children: [(0, RF.jsx)("div", {
+            ...aM("interact"),
+            children: [(0, Us.jsx)("div", {
               className: "TouchInteractIcon",
-              children: (0, RF.jsx)(qF.b, {
+              children: (0, Us.jsx)(Is.c, {
                 name: "hand-back-point-up"
               })
-            }), (0, RF.jsx)("div", {
-              children: QF("hudLayout:previewInteract")
+            }), (0, Us.jsx)("div", {
+              children: os("hudLayout:previewInteract")
             })]
           })
-        }), (0, RF.jsx)("div", {
+        }), (0, Us.jsx)("div", {
           className: "BottomCentre",
-          children: (0, RF.jsxs)("div", {
+          children: (0, Us.jsxs)("div", {
             className: "BottomElements",
-            children: [(0, RF.jsx)("div", {
+            children: [(0, Us.jsx)("div", {
               className: "BottomLeftElements Touch",
-              children: (0, RF.jsx)(Qc, {
-                ghost: sF.has("effects")
+              children: (0, Us.jsx)(OM, {
+                ghost: as.has("effects")
               })
-            }), (0, RF.jsxs)("div", {
+            }), (0, Us.jsxs)("div", {
               className: "BottomMiddleElements",
-              children: [(0, RF.jsx)("div", {
+              children: [(0, Us.jsx)("div", {
                 className: "BottomScreenStatBarList",
-                ...Ic("hotbar"),
-                children: (0, RF.jsx)("div", {
+                ...aM("hotbar"),
+                children: (0, Us.jsx)("div", {
                   className: "BottomScreenStatBarWrapper",
-                  children: (0, RF.jsxs)("div", {
+                  children: (0, Us.jsxs)("div", {
                     className: "BottomScreenStatBarBackground",
-                    children: [(0, RF.jsx)("div", {
+                    children: [(0, Us.jsx)("div", {
                       className: "BottomScreenStatBar HealthBar",
                       style: {
                         transform: "scaleX(0.8)",
                         transformOrigin: "left center"
                       }
-                    }), (0, RF.jsxs)("div", {
+                    }), (0, Us.jsxs)("div", {
                       className: "BottomScreenStatBarText SmallTextBold",
-                      children: [(0, RF.jsx)(qF.b, {
+                      children: [(0, Us.jsx)(Is.c, {
                         name: "heart"
                       }), " 80/100"]
                     })]
                   })
                 })
-              }), oF && (0, RF.jsxs)("div", {
+              }), Fs && (0, Us.jsxs)("div", {
                 className: "AuraBarWrapper",
-                children: [(0, RF.jsxs)("div", {
+                children: [(0, Us.jsxs)("div", {
                   className: "AuraBarLabel SmallTextBold",
-                  children: [(0, RF.jsx)("img", {
+                  children: [(0, Us.jsx)("img", {
                     className: "AuraBarLabelImage",
-                    src: (0, vF.f)("glint"),
+                    src: (0, MM.c)("glint"),
                     alt: ""
-                  }), (0, RF.jsx)("div", {
+                  }), (0, Us.jsx)("div", {
                     className: "AuraBarLabelText",
                     children: "0"
                   })]
-                }), (0, RF.jsx)("div", {
+                }), (0, Us.jsx)("div", {
                   className: "AuraBar",
-                  children: (0, RF.jsx)("div", {
+                  children: (0, Us.jsx)("div", {
                     className: "AuraBarBackground",
                     style: {
                       width: "40%"
                     }
                   })
                 })]
-              }), (0, RF.jsx)("div", {
+              }), (0, Us.jsx)("div", {
                 className: "HotBarRow",
-                children: (0, RF.jsx)("div", {
-                  className: bF()("HotBarContainer Touch", {
-                    KeysAbove: iF
+                children: (0, Us.jsx)("div", {
+                  className: vs()("HotBarContainer Touch", {
+                    KeysAbove: gs
                   }),
-                  children: (0, RF.jsxs)("div", {
+                  children: (0, Us.jsxs)("div", {
                     className: "HotBar",
-                    ...Ic("hotbar"),
-                    children: [(0, RF.jsxs)("div", {
-                      className: bF()("TouchInventoryKeys", {
-                        NoAuraBar: !oF
+                    ...aM("hotbar"),
+                    children: [(0, Us.jsxs)("div", {
+                      className: vs()("TouchInventoryKeys", {
+                        NoAuraBar: !Fs
                       }),
-                      children: [(0, RF.jsx)("div", {
-                        className: bF()("TouchInventoryKey ShopKey", BF("shop"), {
-                          Hidden: !cF.shop
+                      children: [(0, Us.jsx)("div", {
+                        className: vs()("TouchInventoryKey ShopKey", is("shop"), {
+                          Hidden: !Ms.shop
                         }),
-                        ...Ic("shop"),
-                        children: (0, RF.jsx)("div", {
+                        ...aM("shop"),
+                        children: (0, Us.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, RF.jsx)("div", {
+                          children: (0, Us.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, RF.jsx)(qF.b, {
+                            children: (0, Us.jsx)(Is.c, {
                               name: "cart-shopping"
                             })
                           })
                         })
-                      }), (0, RF.jsx)("div", {
-                        className: bF()("TouchInventoryKey BagKey", BF("bag"), {
-                          Hidden: !cF.bag
+                      }), (0, Us.jsx)("div", {
+                        className: vs()("TouchInventoryKey BagKey", is("bag"), {
+                          Hidden: !Ms.bag
                         }),
-                        ...Ic("bag"),
-                        children: (0, RF.jsx)("div", {
+                        ...aM("bag"),
+                        children: (0, Us.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, RF.jsx)("div", {
+                          children: (0, Us.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, RF.jsx)(qF.b, {
+                            children: (0, Us.jsx)(Is.c, {
                               name: "backpack"
                             })
                           })
                         })
                       })]
-                    }), (0, RF.jsx)(rc, {
+                    }), (0, Us.jsx)(dM, {
                       next: !1,
-                      hidden: sF.has("arrows")
-                    }), (0, RF.jsxs)("div", {
+                      hidden: as.has("arrows")
+                    }), (0, Us.jsxs)("div", {
                       className: "HotBarGameItemsContainer",
-                      children: [null !== zF && zF.map(((FF, cF) => (0, RF.jsx)(sc, {
-                        item: FF,
-                        selected: FF.classList.contains("Selected")
-                      }, cF))), null === zF && Bc.map((FF => {
-                        const cF = Jc[FF];
-                        return (0, RF.jsx)("div", {
-                          className: bF()("InvenItem", {
-                            Selected: 0 === FF
+                      children: [null !== Os && Os.map(((ss, Ms) => (0, Us.jsx)(bM, {
+                        item: ss,
+                        selected: ss.classList.contains("Selected")
+                      }, Ms))), null === Os && DM.map((ss => {
+                        const Ms = tM[ss];
+                        return (0, Us.jsx)("div", {
+                          className: vs()("InvenItem", {
+                            Selected: 0 === ss
                           }),
-                          children: cF && (0, RF.jsx)("div", {
+                          children: Ms && (0, Us.jsx)("div", {
                             className: "HudPreviewItem",
-                            children: (0, RF.jsx)(qF.b, {
-                              name: cF
+                            children: (0, Us.jsx)(Is.c, {
+                              name: Ms
                             })
                           })
-                        }, FF)
+                        }, ss)
                       }))]
-                    }), (0, RF.jsx)(rc, {
+                    }), (0, Us.jsx)(dM, {
                       next: !0,
-                      hidden: sF.has("arrows")
+                      hidden: as.has("arrows")
                     })]
                   })
                 })
               })]
-            }), (0, RF.jsx)("div", {
+            }), (0, Us.jsx)("div", {
               className: "BottomRightElements",
-              children: (0, RF.jsxs)("div", {
+              children: (0, Us.jsxs)("div", {
                 className: "TouchComponentsButtons",
-                children: [null !== YF && cc.j.map((FF => {
-                  const cF = YF[FF];
-                  return cF && (0, RF.jsx)(Kc, {
-                    id: cc.f[FF],
-                    slot: FF,
-                    face: cF,
-                    className: Yc[FF],
-                    hidden: sF
-                  }, FF)
-                })), (0, cc.r)(cF, AF).map((FF => (0, RF.jsx)(Kc, {
-                  id: cc.f[FF],
-                  slot: FF,
-                  icon: zc[FF].icon,
-                  label: QF(zc[FF].labelKey),
+                children: [null !== Bs && PM.j.map((ss => {
+                  const Ms = Bs[ss];
+                  return Ms && (0, Us.jsx)(YM, {
+                    id: PM.f[ss],
+                    slot: ss,
+                    face: Ms,
+                    className: JM[ss],
+                    hidden: as
+                  }, ss)
+                })), (0, PM.q)(Ms, Ys).map((ss => (0, Us.jsx)(YM, {
+                  id: PM.f[ss],
+                  slot: ss,
+                  icon: iM[ss].icon,
+                  label: os(iM[ss].labelKey),
                   className: "HudPreviewContextSlot",
-                  hidden: sF
-                }, FF))), null === YF && (0, RF.jsxs)(RF.Fragment, {
-                  children: [(0, RF.jsx)(Kc, {
+                  hidden: as
+                }, ss))), null === Bs && (0, Us.jsxs)(Us.Fragment, {
+                  children: [(0, Us.jsx)(YM, {
                     id: "jump",
                     slot: "J",
                     icon: "arrow-up-from-line",
                     className: "JumpKey",
-                    hidden: sF
-                  }), (0, RF.jsx)(Kc, {
+                    hidden: as
+                  }), (0, Us.jsx)(YM, {
                     id: "crouch",
                     slot: "C",
                     icon: "arrow-down-to-line",
                     className: "CrouchKey",
-                    hidden: sF
-                  }), AF && (0, RF.jsxs)(RF.Fragment, {
-                    children: [(0, RF.jsx)(Kc, {
+                    hidden: as
+                  }), Ys && (0, Us.jsxs)(Us.Fragment, {
+                    children: [(0, Us.jsx)(YM, {
                       id: "attack",
                       slot: "A",
                       icon: "swords",
-                      hidden: sF
-                    }), (0, RF.jsx)(Kc, {
+                      hidden: as
+                    }), (0, Us.jsx)(YM, {
                       id: "use",
                       slot: "U",
                       icon: "hand-back-point-up",
-                      hidden: sF
+                      hidden: as
                     })]
-                  }), (0, cc.k)(AF).map((FF => (0, RF.jsx)(Kc, {
-                    id: cc.f[FF],
-                    slot: FF,
-                    icon: zc[FF].icon,
-                    label: QF(zc[FF].labelKey),
-                    hidden: sF
-                  }, FF))), (0, RF.jsx)(Kc, {
+                  }), (0, PM.k)(Ys).map((ss => (0, Us.jsx)(YM, {
+                    id: PM.f[ss],
+                    slot: ss,
+                    icon: iM[ss].icon,
+                    label: os(iM[ss].labelKey),
+                    hidden: as
+                  }, ss))), (0, Us.jsx)(YM, {
                     id: "game",
                     slot: "G",
                     icon: "bolt",
-                    hidden: sF
-                  }), (0, RF.jsx)(Kc, {
+                    hidden: as
+                  }), (0, Us.jsx)(YM, {
                     id: "zoom",
                     slot: "Z",
                     icon: "magnifying-glass-plus",
-                    hidden: sF
-                  }), (0, RF.jsx)(Kc, {
+                    hidden: as
+                  }), (0, Us.jsx)(YM, {
                     id: "drop",
                     slot: "D",
                     icon: "hand-holding-box",
-                    hidden: sF
+                    hidden: as
                   })]
                 })]
               })
             })]
           })
-        }), (0, RF.jsxs)("div", {
+        }), (0, Us.jsxs)("div", {
           className: "TouchMovementWrapper",
-          children: [(0, RF.jsx)("div", {
+          children: [(0, Us.jsx)("div", {
             className: "JoystickZone HudPreviewJoystickZone",
-            children: (0, RF.jsxs)("div", {
-              className: bF()("Joystick Resting HudPreviewJoystick", {
-                Floating: !uF
+            children: (0, Us.jsxs)("div", {
+              className: vs()("Joystick Resting HudPreviewJoystick", {
+                Floating: !bs
               }),
-              ...Ic("joystick"),
-              children: [(0, RF.jsx)("div", {
+              ...aM("joystick"),
+              children: [(0, Us.jsx)("div", {
                 className: "JoystickBase"
-              }), (0, RF.jsx)("div", {
+              }), (0, Us.jsx)("div", {
                 className: "JoystickKnob"
               })]
             })
-          }), cF.sprint && (0, RF.jsx)("div", {
-            className: bF()("TouchSprintHit", BF("sprint"), {
-              AtHome: !uF
+          }), Ms.sprint && (0, Us.jsx)("div", {
+            className: vs()("TouchSprintHit", is("sprint"), {
+              AtHome: !bs
             }),
-            ...Ic("sprint"),
-            children: (0, RF.jsx)("div", {
+            ...aM("sprint"),
+            children: (0, Us.jsx)("div", {
               className: "TouchKey TouchSprintKey Lit",
-              children: (0, RF.jsx)(qF.b, {
+              children: (0, Us.jsx)(Is.c, {
                 name: "person-running"
               })
             })
@@ -954,1182 +954,1182 @@ export const modules = {
       })
     }
 
-    function Vc() {
-      const [FF, cF] = (0, sF.useState)({}), IF = (0, sF.useCallback)((FF => {
-        cF((cF => [...new Set([...Object.keys(cF), ...Object.keys(FF)])].every((IF => cF[IF] === FF[IF])) ? cF : FF))
+    function ZM() {
+      const [ss, Ms] = (0, as.useState)({}), qs = (0, as.useCallback)((ss => {
+        Ms((Ms => [...new Set([...Object.keys(Ms), ...Object.keys(ss)])].every((qs => Ms[qs] === ss[qs])) ? Ms : ss))
       }), []);
-      return [FF, IF]
+      return [ss, qs]
     }
-    const tc = .05;
+    const UM = .05;
 
-    function Rc(FF) {
-      var cF;
+    function QM(ss) {
+      var Ms;
       let {
-        selected: IF,
-        layout: sF,
-        actionButtons: AF,
-        keyNames: uF,
-        overlaps: iF,
-        scaleCaps: rF,
-        joystickFixed: GF,
-        onScale: kF,
-        onHidden: QF,
-        onReset: YF,
-        locked: zF,
-        lockable: BF,
-        onLocked: JF,
-        extra: SF
-      } = FF;
+        selected: qs,
+        layout: as,
+        actionButtons: Ys,
+        keyNames: bs,
+        overlaps: gs,
+        scaleCaps: zs,
+        joystickFixed: Xs,
+        onScale: ds,
+        onHidden: os,
+        onReset: Bs,
+        locked: Os,
+        lockable: is,
+        onLocked: Ds,
+        extra: ts
+      } = ss;
       const {
-        t: VF
-      } = (0, KF.F)(), tF = IF ? PF.m[IF] : null, pF = null !== IF && zF.has(IF), fF = IF ? (0, eF.F)(sF.hudElements, IF)[2] : 1, MF = null !== (cF = IF && rF[IF]) && void 0 !== cF ? cF : eF.i, DF = FF => {
-        IF && kF(IF, Math.min(MF, Math.round(100 * (fF + .1 * FF)) / 100))
+        t: Gs
+      } = (0, Ps.H)(), Zs = qs ? ks.d[qs] : null, Qs = null !== qs && Os.has(qs), Ws = qs ? (0, cs.N)(as.hudElements, qs)[2] : 1, Es = null !== (Ms = qs && zs[qs]) && void 0 !== Ms ? Ms : cs.l, Ss = ss => {
+        qs && ds(qs, Math.min(Es, Math.round(100 * (Ws + .1 * ss)) / 100))
       };
-      return (0, RF.jsxs)(RF.Fragment, {
-        children: [(0, RF.jsxs)("div", {
-          className: bF()("HudQuickName SmallTextBold", {
-            Overlap: iF.length > 0
+      return (0, Us.jsxs)(Us.Fragment, {
+        children: [(0, Us.jsxs)("div", {
+          className: vs()("HudQuickName SmallTextBold", {
+            Overlap: gs.length > 0
           }),
-          children: [iF.length > 0 && (0, RF.jsx)(qF.b, {
+          children: [gs.length > 0 && (0, Us.jsx)(Is.c, {
             name: "triangle-exclamation"
-          }), tF ? (0, PF.y)(tF.id, AF, VF, uF) : VF("hudLayout:fullScreenHint"), iF.length > 0 && (0, RF.jsx)("span", {
+          }), Zs ? (0, ks.o)(Zs.id, Ys, Gs, bs) : Gs("hudLayout:fullScreenHint"), gs.length > 0 && (0, Us.jsx)("span", {
             className: "HudQuickOverlap",
-            children: VF("hudLayout:overlapsShort", {
-              names: (0, PF.x)(iF, AF, VF, uF)
+            children: Gs("hudLayout:overlapsShort", {
+              names: (0, ks.m)(gs, Ys, Gs, bs)
             })
           })]
-        }), (null === tF || void 0 === tF ? void 0 : tF.scale) && (0, RF.jsxs)("div", {
+        }), (null === Zs || void 0 === Zs ? void 0 : Zs.scale) && (0, Us.jsxs)("div", {
           className: "HudQuickSize",
-          children: [(0, RF.jsx)(oF.T, {
-            disabled: pF || fF <= eF.m,
-            ariaLabel: VF("hudLayout:smaller"),
+          children: [(0, Us.jsx)(Fs.P, {
+            disabled: Qs || Ws <= cs.p,
+            ariaLabel: Gs("hudLayout:smaller"),
             onClick: () => {
-              DF(-1)
+              Ss(-1)
             },
-            children: (0, RF.jsx)(qF.b, {
+            children: (0, Us.jsx)(Is.c, {
               name: "minus"
             })
-          }), (0, RF.jsx)("span", {
+          }), (0, Us.jsx)("span", {
             className: "HudQuickSizeValue",
-            children: `${Math.round(100*fF)}%`
-          }), (0, RF.jsx)(oF.T, {
-            disabled: pF || fF >= MF,
-            ariaLabel: VF("hudLayout:larger"),
+            children: `${Math.round(100*Ws)}%`
+          }), (0, Us.jsx)(Fs.P, {
+            disabled: Qs || Ws >= Es,
+            ariaLabel: Gs("hudLayout:larger"),
             onClick: () => {
-              DF(1)
+              Ss(1)
             },
-            children: (0, RF.jsx)(qF.b, {
+            children: (0, Us.jsx)(Is.c, {
               name: "plus"
             })
           })]
-        }), (tF || SF) && (0, RF.jsxs)("div", {
+        }), (Zs || ts) && (0, Us.jsxs)("div", {
           className: "HudQuickActions",
-          children: [tF && (0, RF.jsxs)(RF.Fragment, {
-            children: [(0, RF.jsx)(yF, {
-              id: tF.id,
-              actionButtons: AF,
-              keyNames: uF,
-              locked: pF,
-              lockable: BF(tF.id),
-              onLocked: JF
-            }), (0, RF.jsx)(dF, {
-              id: tF.id,
-              elements: sF.hudElements,
-              actionButtons: AF,
-              keyNames: uF,
-              onHidden: QF
-            }), (0, RF.jsx)(XF, {
-              id: tF.id,
-              elements: sF.hudElements,
-              actionButtons: AF,
-              keyNames: uF,
-              locked: pF,
-              onReset: YF
-            }), hF(tF.id, GF) && (0, RF.jsx)(mF, {})]
-          }), SF]
+          children: [Zs && (0, Us.jsxs)(Us.Fragment, {
+            children: [(0, Us.jsx)(ls, {
+              id: Zs.id,
+              actionButtons: Ys,
+              keyNames: bs,
+              locked: Qs,
+              lockable: is(Zs.id),
+              onLocked: Ds
+            }), (0, Us.jsx)(Ls, {
+              id: Zs.id,
+              elements: as.hudElements,
+              actionButtons: Ys,
+              keyNames: bs,
+              onHidden: os
+            }), (0, Us.jsx)(Ts, {
+              id: Zs.id,
+              elements: as.hudElements,
+              actionButtons: Ys,
+              keyNames: bs,
+              locked: Qs,
+              onReset: Bs
+            }), Cs(Zs.id, Xs) && (0, Us.jsx)(es, {})]
+          }), ts]
         })]
       })
     }
-    var pc = IF(1307),
-      fc = IF(5719);
-    const Mc = "HudPreviewDoc",
-      ec = {
+    var WM = qs(1359),
+      EM = qs(5752);
+    const cM = "HudPreviewDoc",
+      SM = {
         hotbar: "TouchHotbar",
         keysAbove: "TouchHotbarKeysAbove",
         hasShop: "TouchHotbarHasShop",
         hasBag: "TouchHotbarHasBag"
       },
-      Dc = new Set([Mc, ...Object.values(ec)]),
-      Lc = new Set(eF.z.map(WF.z)),
-      Cc = new Set(WF.i),
-      xc = 'style, link[rel="stylesheet"]';
+      pM = new Set([cM, ...Object.values(SM)]),
+      HM = new Set(cs.J.map(sM.z)),
+      KM = new Set(sM.g),
+      nM = 'style, link[rel="stylesheet"]';
 
-    function ac(FF, cF, IF, KF) {
-      const sF = new Map,
-        AF = new Set,
-        uF = new URL(FF.baseURI).origin,
-        iF = cF => {
-          var IF;
-          if ("LINK" !== cF.nodeName) return !0;
-          const KF = null === (IF = cF.getAttribute("href")) || void 0 === IF ? void 0 : IF.trim();
-          if (!KF) return !1;
+    function IM(ss, Ms, qs, Ps) {
+      const as = new Map,
+        Ys = new Set,
+        bs = new URL(ss.baseURI).origin,
+        gs = Ms => {
+          var qs;
+          if ("LINK" !== Ms.nodeName) return !0;
+          const Ps = null === (qs = Ms.getAttribute("href")) || void 0 === qs ? void 0 : qs.trim();
+          if (!Ps) return !1;
           try {
-            return new URL(KF, FF.baseURI).origin === uF
+            return new URL(Ps, ss.baseURI).origin === bs
           } catch {
             return !1
           }
         };
-      let bF = null;
-      const oF = () => {
-          bF !== (0 === AF.size) && (bF = 0 === AF.size, null === KF || void 0 === KF || KF(bF))
+      let vs = null;
+      const Fs = () => {
+          vs !== (0 === Ys.size) && (vs = 0 === Ys.size, null === Ps || void 0 === Ps || Ps(vs))
         },
-        rF = FF => {
-          const cF = FF.cloneNode(!0);
-          if ("LINK" === cF.tagName) {
-            AF.add(cF);
-            const FF = () => {
-              AF.delete(cF), oF()
+        zs = ss => {
+          const Ms = ss.cloneNode(!0);
+          if ("LINK" === Ms.tagName) {
+            Ys.add(Ms);
+            const ss = () => {
+              Ys.delete(Ms), Fs()
             };
-            cF.addEventListener("load", FF), cF.addEventListener("error", FF), IF && cF.addEventListener("load", IF)
+            Ms.addEventListener("load", ss), Ms.addEventListener("error", ss), qs && Ms.addEventListener("load", qs)
           }
-          return cF
+          return Ms
         },
-        GF = () => {
-          const KF = function(FF) {
-              const cF = [...FF.body.children].filter((FF => FF.matches(xc)));
-              return [...FF.head.querySelectorAll(xc), ...cF]
-            }(FF).filter(iF),
-            uF = new Set(KF);
-          for (const [FF, cF] of sF) uF.has(FF) || (cF.remove(), sF.delete(FF), AF.delete(cF));
-          let bF = null;
-          for (let FF = KF.length - 1; FF >= 0; FF--) {
-            const AF = KF[FF];
-            let uF = sF.get(AF);
-            uF ? "STYLE" === AF.tagName && uF.textContent !== AF.textContent && (uF.textContent = AF.textContent, null === IF || void 0 === IF || IF()) : (uF = rF(AF), sF.set(AF, uF), cF.head.insertBefore(uF, bF)), bF = uF
+        Xs = () => {
+          const Ps = function(ss) {
+              const Ms = [...ss.body.children].filter((ss => ss.matches(nM)));
+              return [...ss.head.querySelectorAll(nM), ...Ms]
+            }(ss).filter(gs),
+            bs = new Set(Ps);
+          for (const [ss, Ms] of as) bs.has(ss) || (Ms.remove(), as.delete(ss), Ys.delete(Ms));
+          let vs = null;
+          for (let ss = Ps.length - 1; ss >= 0; ss--) {
+            const Ys = Ps[ss];
+            let bs = as.get(Ys);
+            bs ? "STYLE" === Ys.tagName && bs.textContent !== Ys.textContent && (bs.textContent = Ys.textContent, null === qs || void 0 === qs || qs()) : (bs = zs(Ys), as.set(Ys, bs), Ms.head.insertBefore(bs, vs)), vs = bs
           }
-          oF()
+          Fs()
         };
-      GF();
-      const kF = new MutationObserver(GF);
-      return kF.observe(FF.head, {
+      Xs();
+      const ds = new MutationObserver(Xs);
+      return ds.observe(ss.head, {
         childList: !0,
         subtree: !0,
         characterData: !0
-      }), kF.observe(FF.body, {
+      }), ds.observe(ss.body, {
         childList: !0
       }), () => {
-        kF.disconnect()
+        ds.disconnect()
       }
     }
 
-    function qc(FF, cF, IF) {
+    function kM(ss, Ms, qs) {
       let {
-        keysAbove: KF
-      } = IF;
-      const sF = [...FF.documentElement.classList].filter((FF => !Dc.has(FF) && !Cc.has(FF))),
-        AF = [...cF.documentElement.classList].filter((FF => Cc.has(FF))),
-        uF = [Mc, ec.hotbar, ec.hasShop, ec.hasBag];
-      KF && uF.push(ec.keysAbove), cF.documentElement.className = [...sF, ...uF, ...AF].join(" ")
+        keysAbove: Ps
+      } = qs;
+      const as = [...ss.documentElement.classList].filter((ss => !pM.has(ss) && !KM.has(ss))),
+        Ys = [...Ms.documentElement.classList].filter((ss => KM.has(ss))),
+        bs = [cM, SM.hotbar, SM.hasShop, SM.hasBag];
+      Ps && bs.push(SM.keysAbove), Ms.documentElement.className = [...as, ...bs, ...Ys].join(" ")
     }
-    const Pc = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"];
+    const xM = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"];
 
-    function Tc(FF, cF, IF, KF, sF) {
-      const AF = (0, eF.B)(IF, KF, "joystick"),
-        uF = (0, WF.A)((0, WF.K)(IF, KF, sF), KF),
-        iF = uF.classes.filter((FF => !Lc.has(FF))),
-        bF = cF.documentElement,
-        oF = IF.hudLayouts[KF].hudSafe,
-        rF = (0, WF.D)(oF, window.innerWidth, window.innerHeight, dc(), oF ? (0, WF.L)(cF) : 0);
-      (0, WF.N)({
-        ...uF,
-        classes: iF
+    function LM(ss, Ms, qs, Ps, as) {
+      const Ys = (0, cs.K)(qs, Ps, "joystick"),
+        bs = (0, sM.A)((0, sM.K)(qs, Ps, as), Ps),
+        gs = bs.classes.filter((ss => !HM.has(ss))),
+        vs = Ms.documentElement,
+        Fs = qs.hudLayouts[Ps].hudSafe,
+        zs = (0, sM.D)(Fs, window.innerWidth, window.innerHeight, TM(), Fs ? (0, sM.M)(Ms) : 0);
+      (0, sM.Q)({
+        ...bs,
+        classes: gs
       }, {
-        vars: bF,
-        safe: bF,
-        classes: bF
-      }), bF.style.setProperty("--preview-joystick-shift-left", `${rF[3]}px`), bF.style.setProperty("--preview-joystick-shift-bottom", `${rF[2]}px`), bF.style.setProperty("--preview-joystick-scale", String(AF[2])), (0, fc.d)(bF, cF, IF, KF);
-      for (const GF of Pc) bF.style.setProperty(GF, FF.documentElement.style.getPropertyValue(GF) || "0px")
+        vars: vs,
+        safe: vs,
+        classes: vs
+      }), vs.style.setProperty("--preview-joystick-shift-left", `${zs[3]}px`), vs.style.setProperty("--preview-joystick-shift-bottom", `${zs[2]}px`), vs.style.setProperty("--preview-joystick-scale", String(Ys[2])), (0, EM.e)(vs, Ms, qs, Ps);
+      for (const Xs of xM) vs.style.setProperty(Xs, ss.documentElement.style.getPropertyValue(Xs) || "0px")
     }
 
-    function dc() {
-      return (0, WF.G)(rF.c.get("notchSize"), window.innerWidth, window.innerHeight)
+    function TM() {
+      return (0, sM.I)(zs.d.get("notchSize"), window.innerWidth, window.innerHeight)
     }
 
-    function Xc(FF) {
-      return (0, WF.w)(dc(), (0, WF.L)(FF))
+    function lM(ss) {
+      return (0, sM.v)(TM(), (0, sM.M)(ss))
     }
 
-    function yc(FF, cF, IF) {
-      const KF = FF.documentElement.style,
-        sF = (0, WF.E)(cF),
-        AF = KF.getPropertyValue(sF);
+    function AM(ss, Ms, qs) {
+      const Ps = ss.documentElement.style,
+        as = (0, sM.E)(Ms),
+        Ys = Ps.getPropertyValue(as);
       try {
-        return IF((FF => {
-          KF.setProperty(sF, String(FF))
+        return qs((ss => {
+          Ps.setProperty(as, String(ss))
         }))
       } finally {
-        "" === AF ? KF.removeProperty(sF) : KF.setProperty(sF, AF)
+        "" === Ys ? Ps.removeProperty(as) : Ps.setProperty(as, Ys)
       }
     }
 
-    function lc(FF, cF) {
-      const [IF, KF] = yc(FF, "hotbar", (cF => {
-        const IF = IF => {
-          var KF, sF;
-          return cF(IF), null !== (KF = null === (sF = FF.querySelector(".HotBarGameItemsContainer")) || void 0 === sF ? void 0 : sF.getBoundingClientRect().width) && void 0 !== KF ? KF : 0
+    function fM(ss, Ms) {
+      const [qs, Ps] = AM(ss, "hotbar", (Ms => {
+        const qs = qs => {
+          var Ps, as;
+          return Ms(qs), null !== (Ps = null === (as = ss.querySelector(".HotBarGameItemsContainer")) || void 0 === as ? void 0 : as.getBoundingClientRect().width) && void 0 !== Ps ? Ps : 0
         };
-        return [IF(1), IF(eF.i)]
+        return [qs(1), qs(cs.l)]
       }));
-      return IF <= 0 ? eF.i : Math.min(eF.i, Math.max(1, Math.floor(KF / IF / cF + 1e-6) * cF))
+      return qs <= 0 ? cs.l : Math.min(cs.l, Math.max(1, Math.floor(Ps / qs / Ms + 1e-6) * Ms))
     }
-    const Hc = 3,
-      Oc = .5,
-      Uc = FF => FF.right - FF.left;
-    const hc = (FF, cF) => Math.abs((0, wF.c)(FF).x - (0, wF.c)(cF).x) + Math.abs((0, wF.c)(FF).y - (0, wF.c)(cF).y) + Math.abs(Uc(FF) - Uc(cF));
+    const RM = 3,
+      yM = .5,
+      CM = ss => ss.right - ss.left;
+    const eM = (ss, Ms) => Math.abs((0, ws.e)(ss).x - (0, ws.e)(Ms).x) + Math.abs((0, ws.e)(ss).y - (0, ws.e)(Ms).y) + Math.abs(CM(ss) - CM(Ms));
 
-    function mc(FF, cF, IF, KF, sF) {
+    function hM(ss, Ms, qs, Ps, as) {
       let {
-        canKeep: AF = () => !0,
-        passes: uF = Hc,
-        before: iF
+        canKeep: Ys = () => !0,
+        passes: bs = RM,
+        before: gs
       } = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : {};
-      const bF = cF.hudLayouts[IF].hudLocked.filter(AF);
-      if (0 === bF.length) return cF;
-      const oF = [...PF.e].filter((KF => !bF.includes(KF) && (0, eF.B)(FF, IF, KF).join() === (0, eF.B)(cF, IF, KF).join())),
-        rF = FF => {
-          const cF = (0, wF.J)(oF.flatMap((cF => FF[cF] ? [FF[cF]] : [])));
+      const vs = Ms.hudLayouts[qs].hudLocked.filter(Ys);
+      if (0 === vs.length) return Ms;
+      const Fs = [...ks.b].filter((Ps => !vs.includes(Ps) && (0, cs.K)(ss, qs, Ps).join() === (0, cs.K)(Ms, qs, Ps).join())),
+        zs = ss => {
+          const Ms = (0, ws.D)(Fs.flatMap((Ms => ss[Ms] ? [ss[Ms]] : [])));
           return {
-            ...FF,
-            cluster: null !== cF && void 0 !== cF ? cF : void 0
+            ...ss,
+            cluster: null !== Ms && void 0 !== Ms ? Ms : void 0
           }
         };
-      let GF = null;
-      const kF = FF => {
-          GF = FF;
-          const cF = sF(FF);
-          return cF && {
-            ...cF,
-            boxes: rF(cF.boxes)
+      let Xs = null;
+      const ds = ss => {
+          Xs = ss;
+          const Ms = as(ss);
+          return Ms && {
+            ...Ms,
+            boxes: zs(Ms.boxes)
           }
         },
-        QF = iF ? {
-          ...iF,
-          boxes: rF(iF.boxes)
-        } : kF(FF),
-        YF = QF && kF(cF);
-      if (!QF || !YF) return cF;
-      const zF = QF.boxes;
-      let BF = YF.boxes;
-      const JF = QF.keysAbove !== YF.keysAbove,
-        SF = JF || Boolean(QF.shopAlone) !== Boolean(YF.shopAlone),
-        VF = new Set(bF.filter((FF => !(0, PF.B)(FF) || !("bag" === FF ? JF : SF))));
-      let tF = cF;
-      for (let fF = 0; fF < uF && VF.size > 0; fF++) {
-        var RF, pF;
-        const FF = new Map;
-        for (const cF of VF) {
-          const sF = zF[cF],
-            AF = BF[cF],
-            uF = sF && AF ? nc(cF, (0, eF.B)(tF, IF, cF), sF, AF, KF) : null;
-          uF ? FF.set(cF, uF) : VF.delete(cF)
+        os = gs ? {
+          ...gs,
+          boxes: zs(gs.boxes)
+        } : ds(ss),
+        Bs = os && ds(Ms);
+      if (!os || !Bs) return Ms;
+      const Os = os.boxes;
+      let is = Bs.boxes;
+      const Ds = os.keysAbove !== Bs.keysAbove,
+        ts = Ds || Boolean(os.shopAlone) !== Boolean(Bs.shopAlone),
+        Gs = new Set(vs.filter((ss => !(0, ks.p)(ss) || !("bag" === ss ? Ds : ts))));
+      let Zs = Ms;
+      for (let Ws = 0; Ws < bs && Gs.size > 0; Ws++) {
+        var Us, Qs;
+        const ss = new Map;
+        for (const Ms of Gs) {
+          const as = Os[Ms],
+            Ys = is[Ms],
+            bs = as && Ys ? NM(Ms, (0, cs.K)(Zs, qs, Ms), as, Ys, Ps) : null;
+          bs ? ss.set(Ms, bs) : Gs.delete(Ms)
         }
-        if (0 === FF.size) break;
-        let sF = tF;
-        for (const [cF, KF] of FF) sF = (0, eF.lb)(sF, IF, cF, KF);
-        const AF = null === (RF = kF(sF)) || void 0 === RF ? void 0 : RF.boxes;
-        if (!AF) return cF;
-        let uF = tF;
-        for (const [cF, KF] of FF) {
-          const FF = AF[cF];
-          FF && hc(zF[cF], FF) < hc(zF[cF], BF[cF]) - Oc ? uF = (0, eF.lb)(uF, IF, cF, KF) : VF.delete(cF)
+        if (0 === ss.size) break;
+        let as = Zs;
+        for (const [Ms, Ps] of ss) as = (0, cs.ub)(as, qs, Ms, Ps);
+        const Ys = null === (Us = ds(as)) || void 0 === Us ? void 0 : Us.boxes;
+        if (!Ys) return Ms;
+        let bs = Zs;
+        for (const [Ms, Ps] of ss) {
+          const ss = Ys[Ms];
+          ss && eM(Os[Ms], ss) < eM(Os[Ms], is[Ms]) - yM ? bs = (0, cs.ub)(bs, qs, Ms, Ps) : Gs.delete(Ms)
         }
-        if (uF === tF) break;
-        const iF = [...FF.keys()].every((FF => VF.has(FF)));
-        tF = iF ? sF : uF;
-        const bF = iF ? AF : null === (pF = kF(tF)) || void 0 === pF ? void 0 : pF.boxes;
-        if (!bF) return cF;
-        BF = bF
+        if (bs === Zs) break;
+        const gs = [...ss.keys()].every((ss => Gs.has(ss)));
+        Zs = gs ? as : bs;
+        const vs = gs ? Ys : null === (Qs = ds(Zs)) || void 0 === Qs ? void 0 : Qs.boxes;
+        if (!vs) return Ms;
+        is = vs
       }
-      return GF !== tF && sF(tF), tF
+      return Xs !== Zs && as(Zs), Zs
     }
 
-    function nc(FF, cF, IF, KF, sF) {
-      let [AF, uF, iF] = cF;
-      const bF = eF.x[FF],
-        oF = {};
-      bF.scale && Uc(KF) > 0 && Math.abs(Uc(IF) - Uc(KF)) > Oc && (oF.scale = Math.max(eF.m, Math.min(eF.i, iF * Uc(IF) / Uc(KF))));
-      const rF = (0, wF.c)(IF).x - (0, wF.c)(KF).x,
-        GF = (0, wF.c)(IF).y - (0, wF.c)(KF).y;
-      return bF.move && (Math.abs(rF) > Oc || Math.abs(GF) > Oc) && (oF.dx = AF + rF / sF.width, oF.dy = uF + GF / sF.height), void 0 === oF.scale && void 0 === oF.dx ? null : oF
+    function NM(ss, Ms, qs, Ps, as) {
+      let [Ys, bs, gs] = Ms;
+      const vs = cs.H[ss],
+        Fs = {};
+      vs.scale && CM(Ps) > 0 && Math.abs(CM(qs) - CM(Ps)) > yM && (Fs.scale = Math.max(cs.p, Math.min(cs.l, gs * CM(qs) / CM(Ps))));
+      const zs = (0, ws.e)(qs).x - (0, ws.e)(Ps).x,
+        Xs = (0, ws.e)(qs).y - (0, ws.e)(Ps).y;
+      return vs.move && (Math.abs(zs) > yM || Math.abs(Xs) > yM) && (Fs.dx = Ys + zs / as.width, Fs.dy = bs + Xs / as.height), void 0 === Fs.scale && void 0 === Fs.dx ? null : Fs
     }
-    let Zc = 0;
+    let uM = 0;
 
-    function jc() {
-      return Zc > 0
+    function VM() {
+      return uM > 0
     }
-    const Nc = FF => 0 === FF.dx && 0 === FF.dy,
-      wc = .001,
-      Ec = FF => Math.abs(FF.dx) >= 5e-4 || Math.abs(FF.dy) >= 5e-4 ? FF : {
-        dx: FF.dx,
-        dy: FF.dy < 0 ? -.001 : wc
+    const wM = ss => 0 === ss.dx && 0 === ss.dy,
+      rM = .001,
+      jM = ss => Math.abs(ss.dx) >= 5e-4 || Math.abs(ss.dy) >= 5e-4 ? ss : {
+        dx: ss.dx,
+        dy: ss.dy < 0 ? -.001 : rM
       };
 
-    function gc(FF) {
+    function mM(ss) {
       let {
-        preview: cF,
-        stageRef: IF,
-        ringRef: KF,
-        centreLineRef: AF,
-        snapCentre: uF,
-        ready: iF,
-        measure: bF,
-        k: oF,
-        viewport: rF,
-        boxes: GF,
-        pieces: kF,
-        selected: QF,
-        insets: YF,
-        layout: zF,
-        canMove: BF,
-        onSelect: JF,
-        onMove: SF
-      } = FF;
-      const VF = (0, sF.useRef)(null),
-        tF = (0, sF.useCallback)((() => null !== VF.current), []),
-        RF = (FF, cF) => {
-          if (!cF) return null;
-          const IF = (0, wF.c)(FF.origin),
-            KF = (0, wF.c)(cF),
-            sF = (FF.to.dx - FF.from.dx) * rF.width,
-            AF = (FF.to.dy - FF.from.dy) * rF.height,
-            uF = cF.right - cF.left,
-            iF = cF.bottom - cF.top;
+        preview: Ms,
+        stageRef: qs,
+        ringRef: Ps,
+        centreLineRef: Ys,
+        snapCentre: bs,
+        ready: gs,
+        measure: vs,
+        k: Fs,
+        viewport: zs,
+        boxes: Xs,
+        pieces: ds,
+        selected: os,
+        insets: Bs,
+        layout: Os,
+        canMove: is,
+        onSelect: Ds,
+        onMove: ts
+      } = ss;
+      const Gs = (0, as.useRef)(null),
+        Zs = (0, as.useCallback)((() => null !== Gs.current), []),
+        Us = (ss, Ms) => {
+          if (!Ms) return null;
+          const qs = (0, ws.e)(ss.origin),
+            Ps = (0, ws.e)(Ms),
+            as = (ss.to.dx - ss.from.dx) * zs.width,
+            Ys = (ss.to.dy - ss.from.dy) * zs.height,
+            bs = Ms.right - Ms.left,
+            gs = Ms.bottom - Ms.top;
           return {
             skew: {
-              x: KF.x - IF.x - sF,
-              y: KF.y - IF.y - AF
+              x: Ps.x - qs.x - as,
+              y: Ps.y - qs.y - Ys
             },
             box: {
-              left: IF.x - uF / 2,
-              top: IF.y - iF / 2,
-              right: IF.x + uF / 2,
-              bottom: IF.y + iF / 2
+              left: qs.x - bs / 2,
+              top: qs.y - gs / 2,
+              right: qs.x + bs / 2,
+              bottom: qs.y + gs / 2
             }
           }
         },
-        pF = (FF, IF) => {
-          var sF;
-          const uF = VF.current;
-          if (!uF || uF.pointerId !== FF.pointerId) return;
-          VF.current = null, null === (sF = AF.current) || void 0 === sF || sF.classList.remove("Shown", "Snapped");
-          const iF = KF.current;
-          if (iF && null !== uF.ringStyle && iF.setAttribute("style", uF.ringStyle), IF && uF.moved) {
-            const FF = Nc(uF.to) ? null : bF(uF.id),
-              cF = FF ? (0, wF.G)(FF, (0, wF.C)(rF.width, rF.height, YF)) : {
+        Qs = (ss, qs) => {
+          var as;
+          const bs = Gs.current;
+          if (!bs || bs.pointerId !== ss.pointerId) return;
+          Gs.current = null, null === (as = Ys.current) || void 0 === as || as.classList.remove("Shown", "Snapped");
+          const gs = Ps.current;
+          if (gs && null !== bs.ringStyle && gs.setAttribute("style", bs.ringStyle), qs && bs.moved) {
+            const ss = wM(bs.to) ? null : vs(bs.id),
+              Ms = ss ? (0, ws.C)(ss, (0, ws.z)(zs.width, zs.height, Bs)) : {
                 x: 0,
                 y: 0
               },
-              IF = {
-                dx: uF.to.dx + cF.x / rF.width,
-                dy: uF.to.dy + cF.y / rF.height
+              qs = {
+                dx: bs.to.dx + Ms.x / zs.width,
+                dy: bs.to.dy + Ms.y / zs.height
               },
-              KF = Nc(uF.to) ? IF : Ec(IF);
-            SF(uF.id, KF.dx, KF.dy)
-          } else cF(uF.id, null), IF && uF.tapPick && JF(uF.tapPick)
+              Ps = wM(bs.to) ? qs : jM(qs);
+            ts(bs.id, Ps.dx, Ps.dy)
+          } else Ms(bs.id, null), qs && bs.tapPick && Ds(bs.tapPick)
         };
       return {
-        busy: tF,
+        busy: Zs,
         handlers: {
-          onPointerDown: FF => {
-            var cF;
-            if (!iF || VF.current || !FF.target.closest(".HudPreviewHandle")) return;
-            const KF = IF.current.getBoundingClientRect(),
-              sF = {
-                x: (FF.clientX - KF.left) / oF,
-                y: (FF.clientY - KF.top) / oF
+          onPointerDown: ss => {
+            var Ms;
+            if (!gs || Gs.current || !ss.target.closest(".HudPreviewHandle")) return;
+            const Ps = qs.current.getBoundingClientRect(),
+              as = {
+                x: (ss.clientX - Ps.left) / Fs,
+                y: (ss.clientY - Ps.top) / Fs
               },
-              AF = (0, wF.x)(sF, kF, 40 / oF),
-              uF = null !== QF ? PF.q.get(QF) : void 0,
-              bF = void 0 !== uF && null !== (0, wF.x)(sF, kF.filter((FF => {
+              Ys = (0, ws.w)(as, ds, 40 / Fs),
+              bs = null !== os ? ks.j.get(os) : void 0,
+              vs = void 0 !== bs && null !== (0, ws.w)(as, ds.filter((ss => {
                 let {
-                  id: cF
-                } = FF;
-                return uF.has(cF)
-              })), 40 / oF),
-              rF = "menu" === QF && void 0 !== GF.menu && (0, wF.e)(GF.menu, sF) && ("menu" === AF || null !== AF && (0, gF.t)(AF, zF.hudElements[AF])),
-              YF = bF ? QF : rF ? "menu" : null,
-              SF = null !== YF,
-              tF = null !== YF && void 0 !== YF ? YF : AF;
-            if (!tF) return;
-            if (function(FF) {
-                Zc++;
-                const cF = IF => {
-                  IF.pointerId === FF && (Zc = Math.max(0, Zc - 1), window.removeEventListener("pointerup", cF, !0), window.removeEventListener("pointercancel", cF, !0))
+                  id: Ms
+                } = ss;
+                return bs.has(Ms)
+              })), 40 / Fs),
+              zs = "menu" === os && void 0 !== Xs.menu && (0, ws.h)(Xs.menu, as) && ("menu" === Ys || null !== Ys && (0, ms.B)(Ys, Os.hudElements[Ys])),
+              Bs = vs ? os : zs ? "menu" : null,
+              ts = null !== Bs,
+              Zs = null !== Bs && void 0 !== Bs ? Bs : Ys;
+            if (!Zs) return;
+            if (function(ss) {
+                uM++;
+                const Ms = qs => {
+                  qs.pointerId === ss && (uM = Math.max(0, uM - 1), window.removeEventListener("pointerup", Ms, !0), window.removeEventListener("pointercancel", Ms, !0))
                 };
-                window.addEventListener("pointerup", cF, !0), window.addEventListener("pointercancel", cF, !0)
-              }(FF.pointerId), !BF(tF)) return void JF(SF && AF ? AF : tF);
-            JF(tF);
-            const [RF, pF] = null !== (cF = zF.hudElements[tF]) && void 0 !== cF ? cF : [0, 0], fF = {
-              dx: RF,
-              dy: pF
-            }, MF = {
+                window.addEventListener("pointerup", Ms, !0), window.addEventListener("pointercancel", Ms, !0)
+              }(ss.pointerId), !is(Zs)) return void Ds(ts && Ys ? Ys : Zs);
+            Ds(Zs);
+            const [Us, Qs] = null !== (Ms = Os.hudElements[Zs]) && void 0 !== Ms ? Ms : [0, 0], Ws = {
+              dx: Us,
+              dy: Qs
+            }, Es = {
               skew: {
                 x: 0,
                 y: 0
               },
-              box: GF[tF]
+              box: Xs[Zs]
             };
-            VF.current = {
-              id: tF,
-              pointerId: FF.pointerId,
-              startX: FF.clientX,
-              startY: FF.clientY,
-              origin: GF[tF],
-              from: fF,
-              to: fF,
+            Gs.current = {
+              id: Zs,
+              pointerId: ss.pointerId,
+              startX: ss.clientX,
+              startY: ss.clientY,
+              origin: Xs[Zs],
+              from: Ws,
+              to: Ws,
               moved: !1,
-              home: Nc(fF) ? {
-                centre: (0, wF.c)(GF[tF]),
-                anchor: MF
+              home: wM(Ws) ? {
+                centre: (0, ws.e)(Xs[Zs]),
+                anchor: Es
               } : null,
-              away: Nc(fF) ? null : MF,
-              anchor: MF,
+              away: wM(Ws) ? null : Es,
+              anchor: Es,
               ringStyle: null,
-              tapPick: SF ? AF : null
-            }, FF.currentTarget.setPointerCapture(FF.pointerId)
+              tapPick: ts ? Ys : null
+            }, ss.currentTarget.setPointerCapture(ss.pointerId)
           },
-          onPointerMove: FF => {
-            const IF = VF.current;
-            if (!IF || IF.pointerId !== FF.pointerId) return;
-            const sF = FF.clientX - IF.startX,
-              iF = FF.clientY - IF.startY;
-            if (!IF.moved && Math.hypot(sF, iF) < 5) return;
-            const GF = !IF.moved;
-            var kF, QF;
-            (IF.moved = !0, GF) && (IF.ringStyle = null !== (kF = null === (QF = KF.current) || void 0 === QF ? void 0 : QF.getAttribute("style")) && void 0 !== kF ? kF : null);
-            const zF = (0, wF.C)(rF.width, rF.height, YF);
-            if (!IF.home) {
-              var BF;
-              IF.to = {
+          onPointerMove: ss => {
+            const qs = Gs.current;
+            if (!qs || qs.pointerId !== ss.pointerId) return;
+            const as = ss.clientX - qs.startX,
+              gs = ss.clientY - qs.startY;
+            if (!qs.moved && Math.hypot(as, gs) < 5) return;
+            const Xs = !qs.moved;
+            var ds, os;
+            (qs.moved = !0, Xs) && (qs.ringStyle = null !== (ds = null === (os = Ps.current) || void 0 === os ? void 0 : os.getAttribute("style")) && void 0 !== ds ? ds : null);
+            const Os = (0, ws.z)(zs.width, zs.height, Bs);
+            if (!qs.home) {
+              var is;
+              qs.to = {
                 dx: 0,
                 dy: 0
-              }, cF(IF.id, IF.to);
-              const FF = bF(IF.id),
-                KF = null !== (BF = RF(IF, FF)) && void 0 !== BF ? BF : {
+              }, Ms(qs.id, qs.to);
+              const ss = vs(qs.id),
+                Ps = null !== (is = Us(qs, ss)) && void 0 !== is ? is : {
                   skew: {
                     x: 0,
                     y: 0
                   },
-                  box: IF.origin
+                  box: qs.origin
                 },
-                sF = (0, wF.c)(IF.origin);
-              IF.home = {
-                centre: FF ? (0, wF.c)(FF) : {
-                  x: sF.x - IF.from.dx * rF.width,
-                  y: sF.y - IF.from.dy * rF.height
+                as = (0, ws.e)(qs.origin);
+              qs.home = {
+                centre: ss ? (0, ws.e)(ss) : {
+                  x: as.x - qs.from.dx * zs.width,
+                  y: as.y - qs.from.dy * zs.height
                 },
-                anchor: KF
+                anchor: Ps
               }
             }
-            const JF = IF.home;
-            let SF = !1;
-            const tF = FF => {
-                SF = !1;
-                let KF = (0, wF.n)(FF.box, sF / oF, iF / oF, zF);
-                const AF = rF.width / 2;
-                if (uF && Math.abs((0, wF.c)(IF.origin).x + KF.x - AF) <= 8 / oF) {
-                  const cF = AF - (0, wF.c)(IF.origin).x,
-                    sF = (0, wF.n)(FF.box, cF, KF.y, zF);
-                  SF = Math.abs(sF.x - cF) < .01, SF && (KF = sF)
+            const Ds = qs.home;
+            let ts = !1;
+            const Zs = ss => {
+                ts = !1;
+                let Ps = (0, ws.r)(ss.box, as / Fs, gs / Fs, Os);
+                const Ys = zs.width / 2;
+                if (bs && Math.abs((0, ws.e)(qs.origin).x + Ps.x - Ys) <= 8 / Fs) {
+                  const Ms = Ys - (0, ws.e)(qs.origin).x,
+                    as = (0, ws.r)(ss.box, Ms, Ps.y, Os);
+                  ts = Math.abs(as.x - Ms) < .01, ts && (Ps = as)
                 }
-                const bF = (0, wF.u)(IF.from, KF.x - FF.skew.x, KF.y - FF.skew.y, rF.width, rF.height);
-                IF.to = Ec(bF), IF.anchor = FF, cF(IF.id, IF.to)
+                const vs = (0, ws.v)(qs.from, Ps.x - ss.skew.x, Ps.y - ss.skew.y, zs.width, zs.height);
+                qs.to = jM(vs), qs.anchor = ss, Ms(qs.id, qs.to)
               },
-              pF = (0, wF.n)(JF.anchor.box, sF / oF, iF / oF, zF),
-              fF = AF.current,
-              MF = (0, wF.c)(IF.origin),
-              DF = ((0, eF.S)(IF.id) ? 20 : 6) / oF;
-            if (Math.abs(MF.x + pF.x - JF.centre.x) <= DF && Math.abs(MF.y + pF.y - JF.centre.y) <= DF) IF.to = {
+              Qs = (0, ws.r)(Ds.anchor.box, as / Fs, gs / Fs, Os),
+              Ws = Ys.current,
+              Es = (0, ws.e)(qs.origin),
+              Ss = ((0, cs._)(qs.id) ? 20 : 6) / Fs;
+            if (Math.abs(Es.x + Qs.x - Ds.centre.x) <= Ss && Math.abs(Es.y + Qs.y - Ds.centre.y) <= Ss) qs.to = {
               dx: 0,
               dy: 0
-            }, IF.anchor = JF.anchor, SF = uF && Math.abs(JF.centre.x - rF.width / 2) < 1, cF(IF.id, IF.to);
-            else if (IF.away) tF(IF.away);
+            }, qs.anchor = Ds.anchor, ts = bs && Math.abs(Ds.centre.x - zs.width / 2) < 1, Ms(qs.id, qs.to);
+            else if (qs.away) Zs(qs.away);
             else {
-              var LF;
-              tF(JF.anchor), IF.away = null !== (LF = RF(IF, bF(IF.id))) && void 0 !== LF ? LF : JF.anchor, tF(IF.away)
+              var ps;
+              Zs(Ds.anchor), qs.away = null !== (ps = Us(qs, vs(qs.id))) && void 0 !== ps ? ps : Ds.anchor, Zs(qs.away)
             }
-            null === fF || void 0 === fF || fF.classList.add("Shown"), null === fF || void 0 === fF || fF.classList.toggle("Snapped", SF), (FF => {
-              const cF = KF.current;
-              if (cF) {
+            null === Ws || void 0 === Ws || Ws.classList.add("Shown"), null === Ws || void 0 === Ws || Ws.classList.toggle("Snapped", ts), (ss => {
+              const Ms = Ps.current;
+              if (Ms) {
                 const {
-                  skew: IF,
-                  box: KF
-                } = FF.anchor;
-                cF.style.left = KF.left * oF + "px", cF.style.top = KF.top * oF + "px", cF.style.width = (KF.right - KF.left) * oF + "px", cF.style.height = (KF.bottom - KF.top) * oF + "px", cF.style.translate = `${((FF.to.dx-FF.from.dx)*rF.width+IF.x)*oF}px ${((FF.to.dy-FF.from.dy)*rF.height+IF.y)*oF}px`
+                  skew: qs,
+                  box: Ps
+                } = ss.anchor;
+                Ms.style.left = Ps.left * Fs + "px", Ms.style.top = Ps.top * Fs + "px", Ms.style.width = (Ps.right - Ps.left) * Fs + "px", Ms.style.height = (Ps.bottom - Ps.top) * Fs + "px", Ms.style.translate = `${((ss.to.dx-ss.from.dx)*zs.width+qs.x)*Fs}px ${((ss.to.dy-ss.from.dy)*zs.height+qs.y)*Fs}px`
               }
-            })(IF)
+            })(qs)
           },
-          onPointerUp: FF => {
-            pF(FF, !0)
+          onPointerUp: ss => {
+            Qs(ss, !0)
           },
-          onPointerCancel: FF => {
-            pF(FF, !1)
+          onPointerCancel: ss => {
+            Qs(ss, !1)
           }
         }
       }
     }
-    var Wc = IF(10912);
+    var sq = qs(10877);
 
-    function vc(FF, cF) {
-      return Object.keys(FF).filter((FF => FF !== cF)).map((cF => FF[cF]))
+    function Mq(ss, Ms) {
+      return Object.keys(ss).filter((ss => ss !== Ms)).map((Ms => ss[Ms]))
     }
 
-    function FI(FF) {
-      return FF.map((FF => {
+    function qq(ss) {
+      return ss.map((ss => {
         let {
-          id: cF,
-          box: IF
-        } = FF;
-        return `${cF}:${IF.left},${IF.top},${IF.right},${IF.bottom}`
+          id: Ms,
+          box: qs
+        } = ss;
+        return `${Ms}:${qs.left},${qs.top},${qs.right},${qs.bottom}`
       })).join(";")
     }
 
-    function cI(FF) {
-      const cF = [],
-        IF = cF => (0, eF.S)(cF) && !FF.documentElement.classList.contains((0, WF.B)(cF));
-      for (const iF of FF.querySelectorAll(`[${PF.i}]`)) {
-        if (iF.matches(".TouchInventoryKey.Hidden")) continue;
-        const FF = IF(iF.getAttribute(PF.i)) ? iF.querySelector(".ScaleOnHover") : null,
-          KF = (null !== FF && void 0 !== FF ? FF : iF).getBoundingClientRect();
-        (KF.width > 0 || KF.height > 0) && cF.push({
-          id: iF.getAttribute(PF.i),
-          box: (0, wF.i)(KF)
+    function Pq(ss) {
+      const Ms = [],
+        qs = Ms => (0, cs._)(Ms) && !ss.documentElement.classList.contains((0, sM.C)(Ms));
+      for (const gs of ss.querySelectorAll(`[${ks.c}]`)) {
+        if (gs.matches(".TouchInventoryKey.Hidden")) continue;
+        const ss = qs(gs.getAttribute(ks.c)) ? gs.querySelector(".ScaleOnHover") : null,
+          Ps = (null !== ss && void 0 !== ss ? ss : gs).getBoundingClientRect();
+        (Ps.width > 0 || Ps.height > 0) && Ms.push({
+          id: gs.getAttribute(ks.c),
+          box: (0, ws.k)(Ps)
         })
       }
-      const KF = FF => (0, wF.J)(cF.filter((cF => {
+      const Ps = ss => (0, ws.D)(Ms.filter((Ms => {
           let {
-            id: IF
-          } = cF;
-          return FF(IF)
-        })).map((FF => {
+            id: qs
+          } = Ms;
+          return ss(qs)
+        })).map((ss => {
           let {
-            box: cF
-          } = FF;
-          return cF
+            box: Ms
+          } = ss;
+          return Ms
         }))),
-        sF = {};
-      for (const iF of new Set(cF.map((FF => FF.id)))) sF[iF] = KF((FF => FF === iF));
-      for (const [iF, bF] of PF.q) {
-        const FF = KF((FF => bF.has(FF)));
-        FF && (sF[iF] = FF)
+        as = {};
+      for (const gs of new Set(Ms.map((ss => ss.id)))) as[gs] = Ps((ss => ss === gs));
+      for (const [gs, vs] of ks.j) {
+        const ss = Ps((ss => vs.has(ss)));
+        ss && (as[gs] = ss)
       }
-      const AF = FF.querySelector(".TouchInventoryKeys"),
-        uF = AF ? (0, wF.i)(AF.getBoundingClientRect()) : null;
+      const Ys = ss.querySelector(".TouchInventoryKeys"),
+        bs = Ys ? (0, ws.k)(Ys.getBoundingClientRect()) : null;
       return {
-        boxes: sF,
-        pieces: cF,
-        pairHome: uF
+        boxes: as,
+        pieces: Ms,
+        pairHome: bs
       }
     }
 
-    function II(FF, cF, IF) {
-      const KF = cF.right - cF.left,
-        sF = cF.bottom - cF.top;
-      return yc(FF, "cluster", (cF => {
-        const AF = IF => {
-            cF(IF);
-            const KF = [...FF.querySelectorAll(`[${PF.i}]:not(.HudPreviewGhost)`)].filter((FF => PF.e.has(FF.getAttribute(PF.i)))).map((FF => (0, wF.i)(FF.getBoundingClientRect()))),
-              sF = (0, wF.J)(KF);
-            return sF ? {
-              w: sF.right - sF.left,
-              h: sF.bottom - sF.top
+    function aq(ss, Ms, qs) {
+      const Ps = Ms.right - Ms.left,
+        as = Ms.bottom - Ms.top;
+      return AM(ss, "cluster", (Ms => {
+        const Ys = qs => {
+            Ms(qs);
+            const Ps = [...ss.querySelectorAll(`[${ks.c}]:not(.HudPreviewGhost)`)].filter((ss => ks.b.has(ss.getAttribute(ks.c)))).map((ss => (0, ws.k)(ss.getBoundingClientRect()))),
+              as = (0, ws.D)(Ps);
+            return as ? {
+              w: as.right - as.left,
+              h: as.bottom - as.top
             } : null
           },
-          uF = FF => !FF || FF.w <= KF && FF.h <= sF,
-          iF = AF(1),
-          bF = AF(eF.i);
-        if (!iF || uF(bF)) return eF.i;
-        const oF = (FF, cF, IF) => cF > FF ? 1 + (IF - FF) * (eF.i - 1) / (cF - FF) : eF.i;
-        let rF = Math.floor(Math.min(eF.i, oF(iF.w, bF.w, KF), oF(iF.h, bF.h, sF)) / IF + 1e-6) * IF;
-        for (; rF > 1 && !uF(AF(rF));) rF = Math.round(100 * (rF - IF)) / 100;
-        return Math.max(1, rF)
+          bs = ss => !ss || ss.w <= Ps && ss.h <= as,
+          gs = Ys(1),
+          vs = Ys(cs.l);
+        if (!gs || bs(vs)) return cs.l;
+        const Fs = (ss, Ms, qs) => Ms > ss ? 1 + (qs - ss) * (cs.l - 1) / (Ms - ss) : cs.l;
+        let zs = Math.floor(Math.min(cs.l, Fs(gs.w, vs.w, Ps), Fs(gs.h, vs.h, as)) / qs + 1e-6) * qs;
+        for (; zs > 1 && !bs(Ys(zs));) zs = Math.round(100 * (zs - qs)) / 100;
+        return Math.max(1, zs)
       }))
     }
 
-    function KI(FF) {
-      qc(document, FF, {
+    function Yq(ss) {
+      kM(document, ss, {
         keysAbove: !1
       });
-      const cF = parseFloat(getComputedStyle(FF.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
-        IF = Number.isFinite(cF) && cF < 0;
-      return qc(document, FF, {
-        keysAbove: IF
-      }), (0, Wc.c)(FF), IF
+      const Ms = parseFloat(getComputedStyle(ss.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
+        qs = Number.isFinite(Ms) && Ms < 0;
+      return kM(document, ss, {
+        keysAbove: qs
+      }), (0, sq.d)(ss), qs
     }
 
-    function sI(FF) {
-      const cF = FF.querySelector(".TouchInventoryKey.ShopKey");
-      return null !== cF && "1" === getComputedStyle(cF).getPropertyValue("--touch-shop-above").trim()
+    function bq(ss) {
+      const Ms = ss.querySelector(".TouchInventoryKey.ShopKey");
+      return null !== Ms && "1" === getComputedStyle(Ms).getPropertyValue("--touch-shop-above").trim()
     }
 
-    function AI(FF, cF) {
+    function gq(ss, Ms) {
       let {
-        layout: IF,
-        orientation: KF,
-        viewport: AF,
-        replicaKey: uF,
-        joystickFixed: iF,
-        busy: bF
-      } = cF;
-      const [oF, rF] = (0, sF.useState)(null), [GF, kF] = (0, sF.useState)({
+        layout: qs,
+        orientation: Ps,
+        viewport: Ys,
+        replicaKey: bs,
+        joystickFixed: gs,
+        busy: vs
+      } = Ms;
+      const [Fs, zs] = (0, as.useState)(null), [Xs, ds] = (0, as.useState)({
         boxes: {},
         pieces: []
-      }), [QF, YF] = (0, sF.useState)({
+      }), [os, Bs] = (0, as.useState)({
         top: 0,
         right: 0,
         bottom: 0,
         left: 0
-      }), [zF, BF] = (0, sF.useState)(!1), [JF, SF] = (0, sF.useState)(!1), [VF, tF] = (0, sF.useState)(!1), RF = (0, sF.useCallback)((FF => {
-        SF(FF), FF && tF(!0)
-      }), []), pF = IF.hudLayouts[KF].hudSafe;
-      (0, sF.useLayoutEffect)((() => {
-        const cF = FF.current.contentDocument;
-        cF.open(), cF.write("<!DOCTYPE html><html><head></head><body></body></html>"), cF.close(), rF(cF)
-      }), [FF]);
-      const fF = (0, sF.useCallback)((() => {
-          oF && ((0, gF.u)(oF), kF(cI(oF)), YF(function(FF, cF) {
-            const IF = Xc(FF),
-              [KF, sF, AF, uF] = cF ? (0, WF.x)(cF, window.innerWidth, window.innerHeight, IF) : IF;
+      }), [Os, is] = (0, as.useState)(!1), [Ds, ts] = (0, as.useState)(!1), [Gs, Zs] = (0, as.useState)(!1), Us = (0, as.useCallback)((ss => {
+        ts(ss), ss && Zs(!0)
+      }), []), Qs = qs.hudLayouts[Ps].hudSafe;
+      (0, as.useLayoutEffect)((() => {
+        const Ms = ss.current.contentDocument;
+        Ms.open(), Ms.write("<!DOCTYPE html><html><head></head><body></body></html>"), Ms.close(), zs(Ms)
+      }), [ss]);
+      const Ws = (0, as.useCallback)((() => {
+          Fs && ((0, ms.E)(Fs), ds(Pq(Fs)), Bs(function(ss, Ms) {
+            const qs = lM(ss),
+              [Ps, as, Ys, bs] = Ms ? (0, sM.y)(Ms, window.innerWidth, window.innerHeight, qs) : qs;
             return {
-              top: KF,
-              right: sF,
-              bottom: AF,
-              left: uF
+              top: Ps,
+              right: as,
+              bottom: Ys,
+              left: bs
             }
-          }(oF, pF)))
-        }), [oF, pF]),
-        MF = (0, sF.useCallback)((() => {
-          oF && BF(KI(oF))
-        }), [oF]),
-        eF = (0, sF.useRef)((() => {}));
-      return eF.current = () => {
-        MF(), bF() || fF()
-      }, (0, sF.useLayoutEffect)((() => {
-        if (oF) return ac(document, oF, (() => {
-          eF.current()
-        }), RF)
-      }), [oF, RF]), (0, sF.useLayoutEffect)(MF, [MF, AF]), (0, sF.useLayoutEffect)((() => {
-        oF && (qc(document, oF, {
-          keysAbove: zF
-        }), Tc(document, oF, IF, KF, iF), MF(), fF())
-      }), [oF, IF, KF, zF, uF, iF, AF, fF, MF]), (0, sF.useEffect)((() => {
-        var FF;
-        if (!oF) return;
-        const cF = new ResizeObserver((() => {
-          bF() || fF()
+          }(Fs, Qs)))
+        }), [Fs, Qs]),
+        Es = (0, as.useCallback)((() => {
+          Fs && is(Yq(Fs))
+        }), [Fs]),
+        cs = (0, as.useRef)((() => {}));
+      return cs.current = () => {
+        Es(), vs() || Ws()
+      }, (0, as.useLayoutEffect)((() => {
+        if (Fs) return IM(document, Fs, (() => {
+          cs.current()
+        }), Us)
+      }), [Fs, Us]), (0, as.useLayoutEffect)(Es, [Es, Ys]), (0, as.useLayoutEffect)((() => {
+        Fs && (kM(document, Fs, {
+          keysAbove: Os
+        }), LM(document, Fs, qs, Ps, gs), Es(), Ws())
+      }), [Fs, qs, Ps, Os, bs, gs, Ys, Ws, Es]), (0, as.useEffect)((() => {
+        var ss;
+        if (!Fs) return;
+        const Ms = new ResizeObserver((() => {
+          vs() || Ws()
         }));
-        for (const IF of oF.querySelectorAll(`[${PF.i}]`)) cF.observe(IF);
-        return null === (FF = oF.fonts) || void 0 === FF || FF.ready.then(fF), () => {
-          cF.disconnect()
+        for (const qs of Fs.querySelectorAll(`[${ks.c}]`)) Ms.observe(qs);
+        return null === (ss = Fs.fonts) || void 0 === ss || ss.ready.then(Ws), () => {
+          Ms.disconnect()
         }
-      }), [oF, fF, bF, uF]), {
-        doc: oF,
-        boxes: GF.boxes,
-        pieces: GF.pieces,
-        insets: QF,
-        keysAbove: zF,
-        ready: JF,
-        settled: VF
+      }), [Fs, Ws, vs, bs]), {
+        doc: Fs,
+        boxes: Xs.boxes,
+        pieces: Xs.pieces,
+        insets: os,
+        keysAbove: Os,
+        ready: Ds,
+        settled: Gs
       }
     }
-    const uI = ["Above", "Below", "Left", "Right"];
+    const vq = ["Above", "Below", "Left", "Right"];
 
-    function iI(FF, cF, IF, KF, sF) {
-      const AF = IF[FF],
-        uF = (AF.left + AF.right) / 2,
-        iF = (AF.top + AF.bottom) / 2,
-        bF = (7.5 * cF.length + 14) / KF,
-        oF = 18 / KF,
-        rF = {
+    function Fq(ss, Ms, qs, Ps, as) {
+      const Ys = qs[ss],
+        bs = (Ys.left + Ys.right) / 2,
+        gs = (Ys.top + Ys.bottom) / 2,
+        vs = (7.5 * Ms.length + 14) / Ps,
+        Fs = 18 / Ps,
+        zs = {
           Above: {
-            left: uF - bF / 2,
-            top: AF.top - oF,
-            right: uF + bF / 2,
-            bottom: AF.top
+            left: bs - vs / 2,
+            top: Ys.top - Fs,
+            right: bs + vs / 2,
+            bottom: Ys.top
           },
           Below: {
-            left: uF - bF / 2,
-            top: AF.bottom,
-            right: uF + bF / 2,
-            bottom: AF.bottom + oF
+            left: bs - vs / 2,
+            top: Ys.bottom,
+            right: bs + vs / 2,
+            bottom: Ys.bottom + Fs
           },
           Left: {
-            left: AF.left - bF,
-            top: iF - oF / 2,
-            right: AF.left,
-            bottom: iF + oF / 2
+            left: Ys.left - vs,
+            top: gs - Fs / 2,
+            right: Ys.left,
+            bottom: gs + Fs / 2
           },
           Right: {
-            left: AF.right,
-            top: iF - oF / 2,
-            right: AF.right + bF,
-            bottom: iF + oF / 2
+            left: Ys.right,
+            top: gs - Fs / 2,
+            right: Ys.right + vs,
+            bottom: gs + Fs / 2
           }
         },
-        GF = vc(IF, FF),
-        kF = {
+        Xs = Mq(qs, ss),
+        ds = {
           left: 0,
           top: 0,
-          right: sF.width,
-          bottom: sF.height
+          right: as.width,
+          bottom: as.height
         };
-      return uI[(0, wF.s)(uI.map((FF => rF[FF])), GF, {
-        bounds: kF
+      return vq[(0, ws.t)(vq.map((ss => zs[ss])), Xs, {
+        bounds: ds
       })]
     }
 
-    function bI() {
-      const [FF, cF] = (0, jF.e)();
-      return (0, sF.useMemo)((() => ({
-        width: FF,
-        height: cF
-      })), [FF, cF])
+    function zq() {
+      const [ss, Ms] = (0, us.d)();
+      return (0, as.useMemo)((() => ({
+        width: ss,
+        height: Ms
+      })), [ss, Ms])
     }
 
-    function oI(FF) {
-      var cF;
+    function Xq(ss) {
+      var Ms;
       const {
-        layout: IF,
-        orientation: AF,
-        selected: uF,
-        onSelect: iF,
-        onMove: oF,
-        canMove: rF,
-        actionButtons: GF,
-        joystickFixed: kF,
-        presence: QF,
-        keyNames: zF,
-        maxHeight: BF,
-        fill: JF = !1,
-        apiRef: SF
-      } = FF, {
-        t: VF
-      } = (0, KF.F)(), tF = bI(), pF = (null !== (cF = (0, YF.e)("maxAuraLevel")) && void 0 !== cF ? cF : 0) > 0, fF = IF.hudLayouts[AF], MF = (0, sF.useRef)(null), DF = (0, sF.useRef)(null), LF = (0, sF.useRef)(null), CF = (0, sF.useRef)(null), xF = (0, sF.useRef)(null), aF = (0, sF.useRef)(null), TF = (0, NF.b)(MF).width, dF = JF ? 1 : TF > 0 ? (0, wF.A)(TF, tF.width, tF.height, BF) : 0, XF = (0, sF.useRef)((() => !1)), yF = (0, sF.useCallback)((() => XF.current()), []), lF = `${GF}:${kF}:${pF}`, {
-        doc: HF,
-        boxes: OF,
-        pieces: UF,
-        insets: hF,
-        keysAbove: mF,
-        ready: ZF,
-        settled: jF
-      } = AI(LF, {
-        layout: IF,
-        orientation: AF,
-        viewport: tF,
-        replicaKey: lF,
-        joystickFixed: kF,
-        busy: yF
-      }), vF = (0, sF.useCallback)((FF => {
-        HF && Tc(document, HF, FF, AF, kF)
-      }), [HF, AF, kF]), Fc = (0, sF.useCallback)((FF => {
-        if (!HF || !jF) return null;
-        vF(FF);
-        const cF = KI(HF),
-          IF = function(FF, cF) {
+        layout: qs,
+        orientation: Ys,
+        selected: bs,
+        onSelect: gs,
+        onMove: Fs,
+        canMove: zs,
+        actionButtons: Xs,
+        joystickFixed: ds,
+        presence: os,
+        keyNames: Os,
+        maxHeight: is,
+        fill: Ds = !1,
+        apiRef: ts
+      } = ss, {
+        t: Gs
+      } = (0, Ps.H)(), Zs = zq(), Qs = (null !== (Ms = (0, Bs.i)("maxAuraLevel")) && void 0 !== Ms ? Ms : 0) > 0, Ws = qs.hudLayouts[Ys], Es = (0, as.useRef)(null), Ss = (0, as.useRef)(null), ps = (0, as.useRef)(null), Hs = (0, as.useRef)(null), Ks = (0, as.useRef)(null), ns = (0, as.useRef)(null), xs = (0, Vs.d)(Es).width, Ls = Ds ? 1 : xs > 0 ? (0, ws.y)(xs, Zs.width, Zs.height, is) : 0, Ts = (0, as.useRef)((() => !1)), ls = (0, as.useCallback)((() => Ts.current()), []), As = `${Xs}:${ds}:${Qs}`, {
+        doc: fs,
+        boxes: Rs,
+        pieces: ys,
+        insets: Cs,
+        keysAbove: es,
+        ready: Ns,
+        settled: us
+      } = gq(ps, {
+        layout: qs,
+        orientation: Ys,
+        viewport: Zs,
+        replicaKey: As,
+        joystickFixed: ds,
+        busy: ls
+      }), MM = (0, as.useCallback)((ss => {
+        fs && LM(document, fs, ss, Ys, ds)
+      }), [fs, Ys, ds]), qM = (0, as.useCallback)((ss => {
+        if (!fs || !us) return null;
+        MM(ss);
+        const Ms = Yq(fs),
+          qs = function(ss, Ms) {
             let {
-              boxes: IF,
-              pieces: KF,
-              pairHome: sF
-            } = FF;
-            const AF = KF.find((FF => PF.p.has(FF.id)));
-            if (!AF || !sF) return IF;
-            const uF = (0, wF.c)(sF),
-              iF = cF(AF.id),
-              bF = Uc(AF.box) / iF / 2,
-              oF = (AF.box.bottom - AF.box.top) / iF / 2;
+              boxes: qs,
+              pieces: Ps,
+              pairHome: as
+            } = ss;
+            const Ys = Ps.find((ss => ks.h.has(ss.id)));
+            if (!Ys || !as) return qs;
+            const bs = (0, ws.e)(as),
+              gs = Ms(Ys.id),
+              vs = CM(Ys.box) / gs / 2,
+              Fs = (Ys.box.bottom - Ys.box.top) / gs / 2;
             return {
-              ...IF,
+              ...qs,
               inventory: {
-                left: uF.x - bF,
-                top: uF.y - oF,
-                right: uF.x + bF,
-                bottom: uF.y + oF
+                left: bs.x - vs,
+                top: bs.y - Fs,
+                right: bs.x + vs,
+                bottom: bs.y + Fs
               }
             }
-          }(cI(HF), (cF => (0, eF.B)(FF, AF, cF)[2]));
+          }(Pq(fs), (Ms => (0, cs.K)(ss, Ys, Ms)[2]));
         return {
-          boxes: IF,
-          keysAbove: cF,
-          shopAlone: sI(HF)
+          boxes: qs,
+          keysAbove: Ms,
+          shopAlone: bq(fs)
         }
-      }), [HF, jF, vF, AF]), cc = (0, sF.useRef)(null), Ic = (0, sF.useRef)(null), Kc = (0, sF.useRef)(IF);
-      Kc.current = IF;
-      const sc = (0, sF.useCallback)((() => {
-        null !== cc.current && (cancelAnimationFrame(cc.current), cc.current = null)
+      }), [fs, us, MM, Ys]), PM = (0, as.useRef)(null), aM = (0, as.useRef)(null), YM = (0, as.useRef)(qs);
+      YM.current = qs;
+      const bM = (0, as.useCallback)((() => {
+        null !== PM.current && (cancelAnimationFrame(PM.current), PM.current = null)
       }), []);
-      (0, sF.useEffect)((() => sc), [IF, sc]);
-      const Ac = (0, sF.useRef)(-1 / 0),
+      (0, as.useEffect)((() => bM), [qs, bM]);
+      const gM = (0, as.useRef)(-1 / 0),
         {
-          lockable: uc
-        } = FF,
-        ic = (0, sF.useCallback)((FF => {
-          if (vF(FF), Ac.current = performance.now(), !jF || 0 === IF.hudLayouts[AF].hudLocked.length) return;
-          const cF = IF;
-          sc(), cc.current = requestAnimationFrame((() => {
-            var IF;
-            if (cc.current = null, Kc.current !== cF) return;
-            const KF = (null === (IF = Ic.current) || void 0 === IF ? void 0 : IF.from) === cF ? Ic.current.measured : Fc(cF);
-            KF && (Ic.current = {
-              from: cF,
-              measured: KF
-            }), vF(KF ? mc(cF, FF, AF, tF, Fc, {
-              canKeep: uc,
+          lockable: vM
+        } = ss,
+        FM = (0, as.useCallback)((ss => {
+          if (MM(ss), gM.current = performance.now(), !us || 0 === qs.hudLayouts[Ys].hudLocked.length) return;
+          const Ms = qs;
+          bM(), PM.current = requestAnimationFrame((() => {
+            var qs;
+            if (PM.current = null, YM.current !== Ms) return;
+            const Ps = (null === (qs = aM.current) || void 0 === qs ? void 0 : qs.from) === Ms ? aM.current.measured : qM(Ms);
+            Ps && (aM.current = {
+              from: Ms,
+              measured: Ps
+            }), MM(Ps ? hM(Ms, ss, Ys, Zs, qM, {
+              canKeep: vM,
               passes: 1,
-              before: KF
-            }) : FF)
+              before: Ps
+            }) : ss)
           }))
-        }), [vF, jF, IF, AF, tF, Fc, uc, sc]),
-        bc = gc({
-          preview: (FF, cF) => {
-            cF ? ic((0, eF.lb)(IF, AF, FF, cF)) : (sc(), vF(IF))
+        }), [MM, us, qs, Ys, Zs, qM, vM, bM]),
+        zM = mM({
+          preview: (ss, Ms) => {
+            Ms ? FM((0, cs.ub)(qs, Ys, ss, Ms)) : (bM(), MM(qs))
           },
-          stageRef: DF,
-          ringRef: CF,
-          centreLineRef: xF,
-          snapCentre: IF.hudSnapCentre,
-          ready: jF,
-          measure: FF => {
-            const cF = HF && ZF ? cI(HF).boxes[FF] : void 0;
-            return cF && (0, wF.k)(cF, tF.width, tF.height) ? cF : null
+          stageRef: Ss,
+          ringRef: Hs,
+          centreLineRef: Ks,
+          snapCentre: qs.hudSnapCentre,
+          ready: us,
+          measure: ss => {
+            const Ms = fs && Ns ? Pq(fs).boxes[ss] : void 0;
+            return Ms && (0, ws.n)(Ms, Zs.width, Zs.height) ? Ms : null
           },
-          k: dF,
-          viewport: tF,
-          boxes: OF,
-          pieces: UF,
-          selected: uF,
-          insets: hF,
-          layout: fF,
-          canMove: rF,
-          onSelect: iF,
-          onMove: (FF, cF, IF) => {
-            sc(), oF(FF, cF, IF)
+          k: Ls,
+          viewport: Zs,
+          boxes: Rs,
+          pieces: ys,
+          selected: bs,
+          insets: Cs,
+          layout: Ws,
+          canMove: zs,
+          onSelect: gs,
+          onMove: (ss, Ms, qs) => {
+            bM(), Fs(ss, Ms, qs)
           }
         });
-      (0, sF.useLayoutEffect)((() => {
-        XF.current = bc.busy
-      }), [bc.busy]);
-      const oc = (0, sF.useRef)([]),
-        rc = (0, sF.useRef)(fF.hudElements);
-      (0, sF.useEffect)((() => {
-        for (const sF of Object.keys(fF.hudElements)) {
-          var FF, cF, IF, KF;
-          (null !== (FF = null === (cF = fF.hudElements[sF]) || void 0 === cF ? void 0 : cF[2]) && void 0 !== FF ? FF : 1) > (null !== (IF = null === (KF = rc.current[sF]) || void 0 === KF ? void 0 : KF[2]) && void 0 !== IF ? IF : 1) && rF(sF) && !(0, gF.t)(sF, fF.hudElements[sF]) && oc.current.push(...(0, PF.F)(sF, mF, rF))
+      (0, as.useLayoutEffect)((() => {
+        Ts.current = zM.busy
+      }), [zM.busy]);
+      const XM = (0, as.useRef)([]),
+        dM = (0, as.useRef)(Ws.hudElements);
+      (0, as.useEffect)((() => {
+        for (const as of Object.keys(Ws.hudElements)) {
+          var ss, Ms, qs, Ps;
+          (null !== (ss = null === (Ms = Ws.hudElements[as]) || void 0 === Ms ? void 0 : Ms[2]) && void 0 !== ss ? ss : 1) > (null !== (qs = null === (Ps = dM.current[as]) || void 0 === Ps ? void 0 : Ps[2]) && void 0 !== qs ? qs : 1) && zs(as) && !(0, ms.B)(as, Ws.hudElements[as]) && XM.current.push(...(0, ks.v)(as, es, zs))
         }
-        rc.current = fF.hudElements
-      }), [fF.hudElements, rF, mF]), (0, sF.useEffect)((() => {
-        if (!ZF) return;
-        const FF = (0, wF.C)(tF.width, tF.height, hF);
-        for (const IF of (0, PF.D)(oc.current.splice(0), OF, FF, rF)) {
-          const KF = OF[IF];
-          if (!KF || bc.busy() || !(0, wF.k)(KF, tF.width, tF.height)) continue;
-          const sF = (0, wF.G)(KF, FF);
-          if (0 !== sF.x || 0 !== sF.y) {
-            var cF;
-            const [FF, KF] = null !== (cF = fF.hudElements[IF]) && void 0 !== cF ? cF : [0, 0];
-            oF(IF, FF + sF.x / tF.width, KF + sF.y / tF.height)
+        dM.current = Ws.hudElements
+      }), [Ws.hudElements, zs, es]), (0, as.useEffect)((() => {
+        if (!Ns) return;
+        const ss = (0, ws.z)(Zs.width, Zs.height, Cs);
+        for (const qs of (0, ks.t)(XM.current.splice(0), Rs, ss, zs)) {
+          const Ps = Rs[qs];
+          if (!Ps || zM.busy() || !(0, ws.n)(Ps, Zs.width, Zs.height)) continue;
+          const as = (0, ws.C)(Ps, ss);
+          if (0 !== as.x || 0 !== as.y) {
+            var Ms;
+            const [ss, Ps] = null !== (Ms = Ws.hudElements[qs]) && void 0 !== Ms ? Ms : [0, 0];
+            Fs(qs, ss + as.x / Zs.width, Ps + as.y / Zs.height)
           }
         }
-      }), [OF, ZF]), (0, sF.useImperativeHandle)(SF, (() => ({
-        setScale: (FF, cF) => {
-          ic((0, eF.lb)(IF, AF, FF, {
-            scale: cF
+      }), [Rs, Ns]), (0, as.useImperativeHandle)(ts, (() => ({
+        setScale: (ss, Ms) => {
+          FM((0, cs.ub)(qs, Ys, ss, {
+            scale: Ms
           }))
         },
-        setKeyStyle: FF => {
-          vF({
-            ...IF,
-            ...FF
+        setKeyStyle: ss => {
+          MM({
+            ...qs,
+            ...ss
           })
         },
-        keepLocks: (FF, cF) => (sc(), mc(FF, cF, AF, tF, Fc, {
-          canKeep: uc
+        keepLocks: (ss, Ms) => (bM(), hM(ss, Ms, Ys, Zs, qM, {
+          canKeep: vM
         })),
-        setSafe: FF => {
-          const cF = (0, WF.x)(FF, tF.width, tF.height, Xc(null !== HF && void 0 !== HF ? HF : document));
-          ic((0, eF.rb)(IF, AF, FF)), aF.current && (aF.current.style.inset = cF.map((FF => FF * dF + "px")).join(" "))
+        setSafe: ss => {
+          const Ms = (0, sM.y)(ss, Zs.width, Zs.height, lM(null !== fs && void 0 !== fs ? fs : document));
+          FM((0, cs.xb)(qs, Ys, ss)), ns.current && (ns.current.style.inset = Ms.map((ss => ss * Ls + "px")).join(" "))
         }
-      })), [vF, ic, Fc, sc, uc, HF, IF, AF, tF, dF]);
-      const Gc = (0, eF.t)(fF.hudElements),
-        kc = uF ? OF[uF] : void 0,
-        Qc = uF ? (0, PF.y)(uF, GF, VF, zF) : "",
-        Yc = (0, pc.h)(tF.width, tF.height),
-        zc = uF ? (0, EF.h)(uF, UF, fF, Yc) : [],
-        Bc = new Set((0, gF.o)(fF.hudElements)),
-        Jc = (0, gF.B)(fF, (0, gF.x)(QF.rowIcons)).state,
-        Vc = zc.join(),
-        Rc = (0, sF.useRef)(FF.onReady);
-      Rc.current = FF.onReady, (0, sF.useEffect)((() => {
-        var FF;
-        null === (FF = Rc.current) || void 0 === FF || FF.call(Rc, jF)
-      }), [jF]);
-      const fc = (0, sF.useRef)(FF.onMeasured);
-      (0, sF.useLayoutEffect)((() => {
-        fc.current = FF.onMeasured
+      })), [MM, FM, qM, bM, vM, fs, qs, Ys, Zs, Ls]);
+      const oM = (0, cs.A)(Ws.hudElements),
+        BM = bs ? Rs[bs] : void 0,
+        OM = bs ? (0, ks.o)(bs, Xs, Gs, Os) : "",
+        JM = (0, WM.g)(Zs.width, Zs.height),
+        iM = bs ? (0, rs.e)(bs, ys, Ws, JM) : [],
+        DM = new Set((0, ms.w)(Ws.hudElements)),
+        tM = (0, ms.J)(Ws, (0, ms.H)(os.rowIcons)).state,
+        ZM = iM.join(),
+        QM = (0, as.useRef)(ss.onReady);
+      QM.current = ss.onReady, (0, as.useEffect)((() => {
+        var ss;
+        null === (ss = QM.current) || void 0 === ss || ss.call(QM, us)
+      }), [us]);
+      const EM = (0, as.useRef)(ss.onMeasured);
+      (0, as.useLayoutEffect)((() => {
+        EM.current = ss.onMeasured
       }));
-      const Mc = (0, sF.useRef)({
+      const cM = (0, as.useRef)({
           layout: null,
           input: "",
           caps: {}
         }),
-        ec = [FI(UF), tF.width, tF.height, hF.top, hF.right, hF.bottom, hF.left, ZF, lF].join("|");
-      (0, sF.useEffect)((() => {
-        const FF = Vc ? Vc.split(",") : [],
-          cF = () => {
-            var cF;
-            null === (cF = fc.current) || void 0 === cF || cF.call(fc, OF, FF, Mc.current.caps)
+        SM = [qq(ys), Zs.width, Zs.height, Cs.top, Cs.right, Cs.bottom, Cs.left, Ns, As].join("|");
+      (0, as.useEffect)((() => {
+        const ss = ZM ? ZM.split(",") : [],
+          Ms = () => {
+            var Ms;
+            null === (Ms = EM.current) || void 0 === Ms || Ms.call(EM, Rs, ss, cM.current.caps)
           };
-        let IF;
-        const KF = () => {
-          const FF = Kc.current;
-          if (!HF || FF === Mc.current.layout && ec === Mc.current.input) return !1;
-          const sF = Ac.current + 250 - performance.now();
-          return FF === Mc.current.layout && (sF > 0 || yF()) ? (IF = setTimeout((() => {
-            KF() && cF()
-          }), Math.max(sF, 62.5)), !1) : (Mc.current = {
-            layout: FF,
-            input: ec,
+        let qs;
+        const Ps = () => {
+          const ss = YM.current;
+          if (!fs || ss === cM.current.layout && SM === cM.current.input) return !1;
+          const as = gM.current + 250 - performance.now();
+          return ss === cM.current.layout && (as > 0 || ls()) ? (qs = setTimeout((() => {
+            Ps() && Ms()
+          }), Math.max(as, 62.5)), !1) : (cM.current = {
+            layout: ss,
+            input: SM,
             caps: {
-              hotbar: lc(HF, tc),
-              cluster: II(HF, (0, wF.C)(tF.width, tF.height, hF), tc)
+              hotbar: fM(fs, UM),
+              cluster: aq(fs, (0, ws.z)(Zs.width, Zs.height, Cs), UM)
             }
           }, !0)
         };
-        return KF(), cF(), () => {
-          clearTimeout(IF)
+        return Ps(), Ms(), () => {
+          clearTimeout(qs)
         }
-      }), [OF, Vc, HF, tF, hF, ec, yF]);
-      const Dc = FF => ({
-        left: FF.left * dF,
-        top: FF.top * dF,
-        width: (FF.right - FF.left) * dF,
-        height: (FF.bottom - FF.top) * dF
+      }), [Rs, ZM, fs, Zs, Cs, SM, ls]);
+      const pM = ss => ({
+        left: ss.left * Ls,
+        top: ss.top * Ls,
+        width: (ss.right - ss.left) * Ls,
+        height: (ss.bottom - ss.top) * Ls
       });
-      return (0, RF.jsx)("div", {
-        ref: MF,
-        className: bF()("HudPreviewBox", {
-          Fill: JF
+      return (0, Us.jsx)("div", {
+        ref: Es,
+        className: vs()("HudPreviewBox", {
+          Fill: Ds
         }),
         style: {
-          height: tF.height * dF
+          height: Zs.height * Ls
         },
-        children: (0, RF.jsxs)("div", {
-          ref: DF,
+        children: (0, Us.jsxs)("div", {
+          ref: Ss,
           className: "HudPreviewStage",
           style: {
-            width: tF.width * dF,
-            height: tF.height * dF
+            width: Zs.width * Ls,
+            height: Zs.height * Ls
           },
-          children: [(0, RF.jsx)("iframe", {
-            ref: LF,
+          children: [(0, Us.jsx)("iframe", {
+            ref: ps,
             className: "HudPreviewFrame",
-            title: VF("hudLayout:preview"),
+            title: Gs("hudLayout:preview"),
             "aria-hidden": !0,
             tabIndex: -1,
             style: {
-              width: tF.width,
-              height: tF.height,
-              transform: `scale(${dF})`
+              width: Zs.width,
+              height: Zs.height,
+              transform: `scale(${Ls})`
             }
-          }), HF && (0, nF.createPortal)((0, RF.jsx)(Sc, {
-            presence: QF,
-            portraitPhone: Yc,
-            hidden: Gc,
-            actionButtons: GF,
-            joystickFixed: kF,
-            keysAbove: mF,
-            auraBar: pF,
-            trayState: Jc,
-            moved: Bc
-          }), HF.body), (0, RF.jsxs)("div", {
+          }), fs && (0, hs.createPortal)((0, Us.jsx)(GM, {
+            presence: os,
+            portraitPhone: JM,
+            hidden: oM,
+            actionButtons: Xs,
+            joystickFixed: ds,
+            keysAbove: es,
+            auraBar: Qs,
+            trayState: tM,
+            moved: DM
+          }), fs.body), (0, Us.jsxs)("div", {
             className: "HudPreviewOverlay",
-            ...bc.handlers,
-            children: [(0, RF.jsx)("div", {
-              ref: aF,
+            ...zM.handlers,
+            children: [(0, Us.jsx)("div", {
+              ref: ns,
               className: "HudPreviewSafeZone",
               style: {
-                top: hF.top * dF,
-                right: hF.right * dF,
-                bottom: hF.bottom * dF,
-                left: hF.left * dF
+                top: Cs.top * Ls,
+                right: Cs.right * Ls,
+                bottom: Cs.bottom * Ls,
+                left: Cs.left * Ls
               }
-            }), UF.map(((FF, cF) => {
+            }), ys.map(((ss, Ms) => {
               let {
-                id: IF,
-                box: KF
-              } = FF;
-              return (0, RF.jsx)("div", {
+                id: qs,
+                box: Ps
+              } = ss;
+              return (0, Us.jsx)("div", {
                 className: "HudPreviewHandle",
-                style: Dc((0, wF.p)(KF, 40 / dF))
-              }, `${IF}:${cF}`)
-            })), fF.hudLocked.map((FF => {
-              const cF = OF[FF];
-              return cF && (0, RF.jsx)("span", {
+                style: pM((0, ws.s)(Ps, 40 / Ls))
+              }, `${qs}:${Ms}`)
+            })), Ws.hudLocked.map((ss => {
+              const Ms = Rs[ss];
+              return Ms && (0, Us.jsx)("span", {
                 className: "HudPreviewLockBadge",
                 style: {
-                  left: cF.right * dF,
-                  top: cF.top * dF
+                  left: Ms.right * Ls,
+                  top: Ms.top * Ls
                 },
-                children: (0, RF.jsx)(qF.b, {
+                children: (0, Us.jsx)(Is.c, {
                   name: "lock"
                 })
-              }, FF)
-            })), (0, RF.jsx)("div", {
-              ref: xF,
+              }, ss)
+            })), (0, Us.jsx)("div", {
+              ref: Ks,
               className: "HudPreviewCentreLine",
               style: {
-                left: tF.width / 2 * dF
+                left: Zs.width / 2 * Ls
               }
-            }), uF && kc && (0, RF.jsx)("div", {
-              ref: CF,
-              className: bF()("HudPreviewRing", {
-                Fixed: !rF(uF),
-                Overlap: zc.length > 0
+            }), bs && BM && (0, Us.jsx)("div", {
+              ref: Hs,
+              className: vs()("HudPreviewRing", {
+                Fixed: !zs(bs),
+                Overlap: iM.length > 0
               }),
-              style: Dc(kc),
-              children: (0, RF.jsx)("span", {
-                className: bF()("HudPreviewRingLabel", iI(uF, Qc, OF, dF, tF)),
-                children: Qc
+              style: pM(BM),
+              children: (0, Us.jsx)("span", {
+                className: vs()("HudPreviewRingLabel", Fq(bs, OM, Rs, Ls, Zs)),
+                children: OM
               })
             })]
           })]
         })
       })
     }
-    var rI = IF(10926);
-    const GI = "hudFullScreen";
+    var dq = qs(10885);
+    const oq = "hudFullScreen";
 
-    function kI(FF) {
+    function Bq(ss) {
       let {
-        onScale: cF,
-        onHidden: IF,
-        onReset: AF,
-        locked: uF,
-        lockable: iF,
-        onLocked: bF,
-        onClose: rF,
-        ...GF
-      } = FF;
+        onScale: Ms,
+        onHidden: qs,
+        onReset: Ys,
+        locked: bs,
+        lockable: gs,
+        onLocked: vs,
+        onClose: zs,
+        ...Xs
+      } = ss;
       const {
-        t: kF
-      } = (0, KF.F)(), QF = (0, sF.useRef)(null);
-      (0, ZF.u)("popup", QF, rF),
-      function(FF) {
-        const cF = (0, sF.useRef)(FF);
-        cF.current = FF, (0, sF.useEffect)((() => {
+        t: ds
+      } = (0, Ps.H)(), os = (0, as.useRef)(null);
+      (0, Ns.r)("popup", os, zs),
+      function(ss) {
+        const Ms = (0, as.useRef)(ss);
+        Ms.current = ss, (0, as.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [GI]: !0
+            [oq]: !0
           }, "");
-          let FF = !1;
-          const IF = () => {
-            FF = !0, cF.current()
+          let ss = !1;
+          const qs = () => {
+            ss = !0, Ms.current()
           };
-          return window.addEventListener("popstate", IF), () => {
-            var cF;
-            window.removeEventListener("popstate", IF), !FF && null !== (cF = window.history.state) && void 0 !== cF && cF[GI] && window.history.back()
+          return window.addEventListener("popstate", qs), () => {
+            var Ms;
+            window.removeEventListener("popstate", qs), !ss && null !== (Ms = window.history.state) && void 0 !== Ms && Ms[oq] && window.history.back()
           }
         }), [])
-      }(rF), (0, sF.useEffect)((() => {
-        function FF(FF) {
-          "Escape" === FF.key && (FF.stopPropagation(), rF())
+      }(zs), (0, as.useEffect)((() => {
+        function ss(ss) {
+          "Escape" === ss.key && (ss.stopPropagation(), zs())
         }
-        return window.addEventListener("keydown", FF, !0), () => {
-          window.removeEventListener("keydown", FF, !0)
+        return window.addEventListener("keydown", ss, !0), () => {
+          window.removeEventListener("keydown", ss, !0)
         }
-      }), [rF]);
+      }), [zs]);
       const {
-        selected: YF
-      } = GF, zF = (0, sF.useRef)(null), BF = (0, sF.useRef)(null), [JF, SF] = (0, sF.useState)(!1);
-      (0, rI.b)(BF, !JF);
-      const [VF, tF] = (0, sF.useState)(null), [pF, fF] = (0, sF.useState)([]), [MF, eF] = Vc(), DF = (0, sF.useRef)(GF.selected);
-      DF.current = GF.selected;
-      const LF = (0, sF.useRef)({}),
-        CF = (0, sF.useCallback)((() => {
-          const FF = zF.current;
-          FF && tF(function(FF, cF, IF) {
-            var KF;
+        selected: Bs
+      } = Xs, Os = (0, as.useRef)(null), is = (0, as.useRef)(null), [Ds, ts] = (0, as.useState)(!1);
+      (0, dq.e)(is, !Ds);
+      const [Gs, Zs] = (0, as.useState)(null), [Qs, Ws] = (0, as.useState)([]), [Es, cs] = ZM(), Ss = (0, as.useRef)(Xs.selected);
+      Ss.current = Xs.selected;
+      const ps = (0, as.useRef)({}),
+        Hs = (0, as.useCallback)((() => {
+          const ss = Os.current;
+          ss && Zs(function(ss, Ms, qs) {
+            var Ps;
             const {
-              innerWidth: sF,
-              innerHeight: AF
-            } = window, uF = FF.offsetWidth, iF = FF.offsetHeight, bF = Math.max(dc()[0], 6), oF = [];
-            for (const kF of [bF, .2 * AF, .5 * AF - iF / 2, .33 * AF])
-              for (const FF of [.5, .3, .7]) oF.push({
-                left: Math.max(0, Math.min(sF - uF - 6, Math.max(6, sF * FF - uF / 2))),
-                top: kF
+              innerWidth: as,
+              innerHeight: Ys
+            } = window, bs = ss.offsetWidth, gs = ss.offsetHeight, vs = Math.max(TM()[0], 6), Fs = [];
+            for (const ds of [vs, .2 * Ys, .5 * Ys - gs / 2, .33 * Ys])
+              for (const ss of [.5, .3, .7]) Fs.push({
+                left: Math.max(0, Math.min(as - bs - 6, Math.max(6, as * ss - bs / 2))),
+                top: ds
               });
-            const rF = oF.map((FF => ({
-                left: FF.left - 6,
-                top: FF.top - 6,
-                right: FF.left + uF + 6,
-                bottom: FF.top + iF + 6
+            const zs = Fs.map((ss => ({
+                left: ss.left - 6,
+                top: ss.top - 6,
+                right: ss.left + bs + 6,
+                bottom: ss.top + gs + 6
               }))),
-              GF = vc(cF, IF);
-            return oF[(0, wF.s)(rF, GF, {
-              avoid: IF && null !== (KF = cF[IF]) && void 0 !== KF ? KF : null
+              Xs = Mq(Ms, qs);
+            return Fs[(0, ws.t)(zs, Xs, {
+              avoid: qs && null !== (Ps = Ms[qs]) && void 0 !== Ps ? Ps : null
             })]
-          }(FF, LF.current, DF.current))
+          }(ss, ps.current, Ss.current))
         }), []),
-        xF = (0, sF.useCallback)(((FF, cF, IF) => {
-          fF(cF), eF(IF), LF.current = FF, CF()
-        }), [CF, eF]);
-      return (0, sF.useLayoutEffect)(CF, [GF.selected, CF]), (0, nF.createPortal)((0, RF.jsxs)("div", {
-        ref: QF,
+        Ks = (0, as.useCallback)(((ss, Ms, qs) => {
+          Ws(Ms), cs(qs), ps.current = ss, Hs()
+        }), [Hs, cs]);
+      return (0, as.useLayoutEffect)(Hs, [Xs.selected, Hs]), (0, hs.createPortal)((0, Us.jsxs)("div", {
+        ref: os,
         className: "HudFullScreenEditor",
-        children: [(0, RF.jsx)(oI, {
-          ...GF,
+        children: [(0, Us.jsx)(Xq, {
+          ...Xs,
           maxHeight: window.innerHeight,
           fill: !0,
-          onMeasured: xF,
-          onReady: SF,
-          lockable: iF
-        }), (0, RF.jsxs)("div", {
-          ref: zF,
+          onMeasured: Ks,
+          onReady: ts,
+          lockable: gs
+        }), (0, Us.jsxs)("div", {
+          ref: Os,
           className: "HudFullScreenToolbar",
-          style: null === VF ? void 0 : {
-            left: VF.left,
-            top: VF.top,
+          style: null === Gs ? void 0 : {
+            left: Gs.left,
+            top: Gs.top,
             transform: "none"
           },
-          children: [(0, RF.jsx)("div", {
-            ref: BF,
+          children: [(0, Us.jsx)("div", {
+            ref: is,
             className: "HudFullScreenControls",
-            children: (0, RF.jsx)(Rc, {
-              selected: YF,
-              layout: GF.layout.hudLayouts[GF.orientation],
-              actionButtons: GF.actionButtons,
-              keyNames: GF.keyNames,
-              overlaps: pF,
-              scaleCaps: MF,
-              onScale: cF,
-              onHidden: IF,
-              onReset: AF,
-              locked: uF,
-              lockable: iF,
-              onLocked: bF,
-              joystickFixed: GF.joystickFixed
+            children: (0, Us.jsx)(QM, {
+              selected: Bs,
+              layout: Xs.layout.hudLayouts[Xs.orientation],
+              actionButtons: Xs.actionButtons,
+              keyNames: Xs.keyNames,
+              overlaps: Qs,
+              scaleCaps: Es,
+              onScale: Ms,
+              onHidden: qs,
+              onReset: Ys,
+              locked: bs,
+              lockable: gs,
+              onLocked: vs,
+              joystickFixed: Xs.joystickFixed
             })
-          }), (0, RF.jsx)(oF.e, {
+          }), (0, Us.jsx)(Fs.c, {
             className: "HudFullScreenDone",
-            onClick: rF,
+            onClick: zs,
             padDefaultFocus: !0,
-            children: kF("hudLayout:done")
+            children: ds("hudLayout:done")
           })]
         })]
       }), document.body)
     }
-    var QI = IF(10933);
-    const YI = [{
-      colour: IF(3818).b,
+    var Oq = qs(10894);
+    const Jq = [{
+      colour: qs(3872).c,
       name: "default"
     }, {
       colour: "#e34f4f",
@@ -2154,339 +2154,339 @@ export const modules = {
       name: "black"
     }];
 
-    function zI(FF) {
+    function iq(ss) {
       let {
-        colour: cF,
-        previewApi: IF
-      } = FF;
+        colour: Ms,
+        previewApi: qs
+      } = ss;
       const {
-        t: AF
-      } = (0, KF.F)(), [uF, iF] = (0, sF.useState)(null), bF = (0, sF.useRef)(null), oF = (0, sF.useRef)(), rF = (0, sF.useRef)(!1), GF = (0, sF.useCallback)((() => {
-        clearTimeout(oF.current), null !== bF.current && ((0, eF.X)(bF.current), bF.current = null)
+        t: Ys
+      } = (0, Ps.H)(), [bs, gs] = (0, as.useState)(null), vs = (0, as.useRef)(null), Fs = (0, as.useRef)(), zs = (0, as.useRef)(!1), Xs = (0, as.useCallback)((() => {
+        clearTimeout(Fs.current), null !== vs.current && ((0, cs.gb)(vs.current), vs.current = null)
       }), []);
-      return (0, sF.useEffect)((() => GF), [GF]), (0, RF.jsx)(QI.e, {
-        label: AF("hudLayout:keyColour"),
-        value: null !== uF && void 0 !== uF ? uF : cF,
-        swatches: YI.map((FF => ({
-          colour: FF.colour,
-          label: AF(`hudLayout:keyColour_${FF.name}`)
+      return (0, as.useEffect)((() => Xs), [Xs]), (0, Us.jsx)(Oq.d, {
+        label: Ys("hudLayout:keyColour"),
+        value: null !== bs && void 0 !== bs ? bs : Ms,
+        swatches: Jq.map((ss => ({
+          colour: ss.colour,
+          label: Ys(`hudLayout:keyColour_${ss.name}`)
         }))),
-        customLabel: AF("hudLayout:keyColourCustom"),
-        onChange: FF => {
-          var cF;
-          bF.current = FF, iF(FF), null === (cF = IF.current) || void 0 === cF || cF.setKeyStyle({
-            hudKeyColour: FF
-          }), clearTimeout(oF.current), oF.current = setTimeout((() => {
-            GF(), iF(null)
-          }), 250), rF.current || (rF.current = !0, (0, fF.reportAnalyticsClick)({
+        customLabel: Ys("hudLayout:keyColourCustom"),
+        onChange: ss => {
+          var Ms;
+          vs.current = ss, gs(ss), null === (Ms = qs.current) || void 0 === Ms || Ms.setKeyStyle({
+            hudKeyColour: ss
+          }), clearTimeout(Fs.current), Fs.current = setTimeout((() => {
+            Xs(), gs(null)
+          }), 250), zs.current || (zs.current = !0, (0, Ws.reportAnalyticsClick)({
             id: "hud_layout.edit",
             value: "colour"
           }))
         }
       })
     }
-    const BI = FF => `${Math.round(100*FF)}%`;
+    const Dq = ss => `${Math.round(100*ss)}%`;
 
-    function JI(FF) {
+    function tq(ss) {
       let {
-        info: cF,
-        tuple: IF,
-        props: sF
-      } = FF;
+        info: Ms,
+        tuple: qs,
+        props: as
+      } = ss;
       const {
-        t: AF
-      } = (0, KF.F)();
-      return (0, RF.jsx)(QF.h, {
-        name: AF("hudLayout:size"),
-        min: eF.m,
-        max: eF.i,
-        step: tc,
-        initValue: IF[2],
-        disabled: sF.locked.has(cF.id),
-        selectableMax: sF.scaleCaps[cF.id],
-        cappedNote: AF("hudLayout:sizeCapped"),
-        format: BI,
-        onChange: FF => {
-          sF.onScalePreview(cF.id, FF)
+        t: Ys
+      } = (0, Ps.H)();
+      return (0, Us.jsx)(os.e, {
+        name: Ys("hudLayout:size"),
+        min: cs.p,
+        max: cs.l,
+        step: UM,
+        initValue: qs[2],
+        disabled: as.locked.has(Ms.id),
+        selectableMax: as.scaleCaps[Ms.id],
+        cappedNote: Ys("hudLayout:sizeCapped"),
+        format: Dq,
+        onChange: ss => {
+          as.onScalePreview(Ms.id, ss)
         },
-        onChangeComplete: FF => {
-          sF.onScale(cF.id, FF)
+        onChangeComplete: ss => {
+          as.onScale(Ms.id, ss)
         }
       })
     }
 
-    function SI(FF) {
+    function Gq(ss) {
       const {
-        t: cF
-      } = (0, KF.F)(), {
-        present: IF,
-        elements: AF,
-        selected: uF,
-        onSelect: iF,
-        onHidden: oF,
-        onReset: rF,
-        note: GF,
-        actionButtons: kF,
-        keyNames: QF,
-        sizeBesidePreview: YF,
-        locked: zF,
-        lockable: BF,
-        onLocked: JF
-      } = FF, {
-        rowIconsOpen: SF,
-        onRowIconsOpen: VF
-      } = FF, tF = (0, sF.useRef)(null), pF = null !== uF && (SF || !(0, eF.S)(uF));
-      return (0, sF.useEffect)((() => {
-        var FF;
-        const cF = uF ? null === (FF = tF.current) || void 0 === FF ? void 0 : FF.querySelector(`[data-hud-row="${uF}"]`) : null;
-        if (!cF) return;
-        const IF = cF.closest(".SettingsMenuRight"),
-          KF = performance.now();
-        let sF = null;
-        const AF = () => {
-            clearInterval(bF), null === IF || void 0 === IF || IF.removeEventListener("scroll", iF)
+        t: Ms
+      } = (0, Ps.H)(), {
+        present: qs,
+        elements: Ys,
+        selected: bs,
+        onSelect: gs,
+        onHidden: Fs,
+        onReset: zs,
+        note: Xs,
+        actionButtons: ds,
+        keyNames: os,
+        sizeBesidePreview: Bs,
+        locked: Os,
+        lockable: is,
+        onLocked: Ds
+      } = ss, {
+        rowIconsOpen: ts,
+        onRowIconsOpen: Gs
+      } = ss, Zs = (0, as.useRef)(null), Qs = null !== bs && (ts || !(0, cs._)(bs));
+      return (0, as.useEffect)((() => {
+        var ss;
+        const Ms = bs ? null === (ss = Zs.current) || void 0 === ss ? void 0 : ss.querySelector(`[data-hud-row="${bs}"]`) : null;
+        if (!Ms) return;
+        const qs = Ms.closest(".SettingsMenuRight"),
+          Ps = performance.now();
+        let as = null;
+        const Ys = () => {
+            clearInterval(vs), null === qs || void 0 === qs || qs.removeEventListener("scroll", gs)
           },
-          iF = () => {
-            jc() || AF()
+          gs = () => {
+            VM() || Ys()
           },
-          bF = setInterval((() => {
-            const FF = performance.now();
-            FF - KF > 1500 ? AF() : jc() ? sF = null : null === sF ? sF = FF : FF - sF >= 150 && (AF(), function(FF) {
-              var cF;
-              const IF = FF.closest(".SettingsMenuRight"),
-                KF = null === (cF = FF.closest(".HudLayoutSettings")) || void 0 === cF ? void 0 : cF.querySelector(".HudLayoutPreviewBox");
-              if (!IF || !KF) return;
-              const sF = KF.getBoundingClientRect().bottom + 8,
-                AF = IF.getBoundingClientRect().bottom - 8,
-                uF = FF.getBoundingClientRect();
-              uF.top < sF ? IF.scrollBy({
-                top: uF.top - sF,
+          vs = setInterval((() => {
+            const ss = performance.now();
+            ss - Ps > 1500 ? Ys() : VM() ? as = null : null === as ? as = ss : ss - as >= 150 && (Ys(), function(ss) {
+              var Ms;
+              const qs = ss.closest(".SettingsMenuRight"),
+                Ps = null === (Ms = ss.closest(".HudLayoutSettings")) || void 0 === Ms ? void 0 : Ms.querySelector(".HudLayoutPreviewBox");
+              if (!qs || !Ps) return;
+              const as = Ps.getBoundingClientRect().bottom + 8,
+                Ys = qs.getBoundingClientRect().bottom - 8,
+                bs = ss.getBoundingClientRect();
+              bs.top < as ? qs.scrollBy({
+                top: bs.top - as,
                 behavior: "smooth"
-              }) : uF.bottom > AF && IF.scrollBy({
-                top: Math.min(uF.bottom - AF, uF.top - sF),
+              }) : bs.bottom > Ys && qs.scrollBy({
+                top: Math.min(bs.bottom - Ys, bs.top - as),
                 behavior: "smooth"
               })
-            }(cF))
+            }(Ms))
           }), 50);
-        return null === IF || void 0 === IF || IF.addEventListener("scroll", iF, {
+        return null === qs || void 0 === qs || qs.addEventListener("scroll", gs, {
           passive: !0
-        }), AF
-      }), [uF, pF]), (0, RF.jsx)("div", {
-        ref: tF,
+        }), Ys
+      }), [bs, Qs]), (0, Us.jsx)("div", {
+        ref: Zs,
         className: "SettingBoxGroup HudElementList",
-        children: PF.n.filter((FF => IF.has(FF.id) && (SF || !(0, eF.S)(FF.id)))).map((IF => {
-          const KF = (0, eF.F)(AF, IF.id),
-            sF = (0, eF.u)(AF, IF.id),
-            tF = IF.id === uF,
-            pF = IF.scale && !YF,
-            fF = GF(IF.id, tF);
-          return (0, RF.jsxs)("div", {
-            "data-hud-row": IF.id,
-            className: bF()("SettingBox HudElementRow", {
-              Open: tF,
-              Hidden: sF,
-              Child: void 0 !== IF.parent,
-              Grandchild: (0, PF.t)(IF.id).length > 1
+        children: ks.e.filter((ss => qs.has(ss.id) && (ts || !(0, cs._)(ss.id)))).map((qs => {
+          const Ps = (0, cs.N)(Ys, qs.id),
+            as = (0, cs.D)(Ys, qs.id),
+            Zs = qs.id === bs,
+            Qs = qs.scale && !Bs,
+            Ws = Xs(qs.id, Zs);
+          return (0, Us.jsxs)("div", {
+            "data-hud-row": qs.id,
+            className: vs()("SettingBox HudElementRow", {
+              Open: Zs,
+              Hidden: as,
+              Child: void 0 !== qs.parent,
+              Grandchild: (0, ks.k)(qs.id).length > 1
             }),
-            children: [(0, RF.jsxs)("div", {
+            children: [(0, Us.jsxs)("div", {
               className: "HudElementRowHead",
-              children: [(0, RF.jsx)("button", {
+              children: [(0, Us.jsx)("button", {
                 type: "button",
                 className: "HudElementRowName",
-                "aria-expanded": pF ? tF : void 0,
+                "aria-expanded": Qs ? Zs : void 0,
                 onClick: () => {
-                  iF(IF.id)
+                  gs(qs.id)
                 },
-                children: (0, RF.jsxs)("span", {
+                children: (0, Us.jsxs)("span", {
                   className: "HudElementRowLabel",
-                  children: [(0, PF.y)(IF.id, kF, cF, QF), IF.scale && 1 !== KF[2] && !(tF && pF) && (0, RF.jsxs)(RF.Fragment, {
-                    children: [" ", (0, RF.jsx)("span", {
+                  children: [(0, ks.o)(qs.id, ds, Ms, os), qs.scale && 1 !== Ps[2] && !(Zs && Qs) && (0, Us.jsxs)(Us.Fragment, {
+                    children: [" ", (0, Us.jsx)("span", {
                       className: "HudElementRowSize",
-                      children: BI(KF[2])
+                      children: Dq(Ps[2])
                     })]
-                  }), pF && (0, RF.jsxs)(RF.Fragment, {
-                    children: [" ", (0, RF.jsx)("span", {
+                  }), Qs && (0, Us.jsxs)(Us.Fragment, {
+                    children: [" ", (0, Us.jsx)("span", {
                       className: "HudElementRowChevron",
                       children: "\u25be"
                     })]
                   })]
                 })
-              }), (0, RF.jsx)(yF, {
+              }), (0, Us.jsx)(ls, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: IF.id,
-                actionButtons: kF,
-                keyNames: QF,
-                locked: zF.has(IF.id),
-                lockable: BF(IF.id),
-                onLocked: JF
-              }), "menu" === IF.id && (0, RF.jsx)(lF, {
+                id: qs.id,
+                actionButtons: ds,
+                keyNames: os,
+                locked: Os.has(qs.id),
+                lockable: is(qs.id),
+                onLocked: Ds
+              }), "menu" === qs.id && (0, Us.jsx)(As, {
                 className: "HudElementRowIcon",
-                open: SF,
-                name: (0, PF.y)(IF.id, kF, cF, QF),
-                onToggle: VF
-              }), "menu" !== IF.id && (0, RF.jsx)(dF, {
+                open: ts,
+                name: (0, ks.o)(qs.id, ds, Ms, os),
+                onToggle: Gs
+              }), "menu" !== qs.id && (0, Us.jsx)(Ls, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: IF.id,
-                elements: AF,
-                actionButtons: kF,
-                keyNames: QF,
-                onHidden: oF
-              }), (0, RF.jsx)(XF, {
+                id: qs.id,
+                elements: Ys,
+                actionButtons: ds,
+                keyNames: os,
+                onHidden: Fs
+              }), (0, Us.jsx)(Ts, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
                 onlyWhenMoved: !0,
-                locked: zF.has(IF.id),
-                id: IF.id,
-                elements: AF,
-                actionButtons: kF,
-                keyNames: QF,
-                onReset: rF
+                locked: Os.has(qs.id),
+                id: qs.id,
+                elements: Ys,
+                actionButtons: ds,
+                keyNames: os,
+                onReset: zs
               })]
-            }), tF && pF && (0, RF.jsx)(JI, {
-              info: IF,
-              tuple: KF,
-              props: FF
-            }), fF && (0, RF.jsx)("div", {
+            }), Zs && Qs && (0, Us.jsx)(tq, {
+              info: qs,
+              tuple: Ps,
+              props: ss
+            }), Ws && (0, Us.jsx)("div", {
               className: "HudElementNote",
-              children: fF
+              children: Ws
             })]
-          }, IF.id)
+          }, qs.id)
         }))
       })
     }
 
-    function VI(FF) {
+    function Zq(ss) {
       let {
-        preview: cF,
-        quick: IF,
-        onFullScreen: AF,
-        resting: uF,
-        onSidePanel: iF
-      } = FF;
+        preview: Ms,
+        quick: qs,
+        onFullScreen: Ys,
+        resting: bs,
+        onSidePanel: gs
+      } = ss;
       const {
-        t: bF
-      } = (0, KF.F)(), rF = bI(), GF = (0, sF.useRef)(null), {
-        width: kF
-      } = (0, NF.b)(GF), QF = Math.floor(rF.width * Math.min(1, cF.maxHeight / rF.height)), YF = kF - QF - 12, zF = YF >= 130, BF = kF > 0;
-      (0, sF.useEffect)((() => {
-        BF && iF(zF)
-      }), [BF, zF, iF]);
-      const JF = (0, wF.A)(zF ? QF : kF, rF.width, rF.height, cF.maxHeight),
-        SF = uF ? (0, RF.jsx)("div", {
+        t: vs
+      } = (0, Ps.H)(), zs = zq(), Xs = (0, as.useRef)(null), {
+        width: ds
+      } = (0, Vs.d)(Xs), os = Math.floor(zs.width * Math.min(1, Ms.maxHeight / zs.height)), Bs = ds - os - 12, Os = Bs >= 130, is = ds > 0;
+      (0, as.useEffect)((() => {
+        is && gs(Os)
+      }), [is, Os, gs]);
+      const Ds = (0, ws.y)(Os ? os : ds, zs.width, zs.height, Ms.maxHeight),
+        ts = bs ? (0, Us.jsx)("div", {
           className: "HudPreviewResting",
           style: {
-            height: rF.height * JF
+            height: zs.height * Ds
           }
-        }) : (0, RF.jsx)(oI, {
-          ...cF
+        }) : (0, Us.jsx)(Xq, {
+          ...Ms
         }),
-        VF = FF => (0, RF.jsxs)(oF.T, {
+        Gs = ss => (0, Us.jsxs)(Fs.P, {
           className: "HudLayoutFullScreenButton",
-          ariaLabel: bF("hudLayout:fullScreen"),
+          ariaLabel: vs("hudLayout:fullScreen"),
           analyticsClick: {
             id: "hud_layout.full_screen"
           },
-          onClick: AF,
-          children: [(0, RF.jsx)(qF.b, {
+          onClick: Ys,
+          children: [(0, Us.jsx)(Is.c, {
             name: "expand"
-          }), FF && (0, RF.jsx)("span", {
-            children: bF("hudLayout:fullScreen")
+          }), ss && (0, Us.jsx)("span", {
+            children: vs("hudLayout:fullScreen")
           })]
         });
-      return (0, RF.jsxs)("div", {
-        ref: GF,
+      return (0, Us.jsxs)("div", {
+        ref: Xs,
         className: "SettingBox HudLayoutPreviewBox",
-        children: [kF > 0 && zF && (0, RF.jsxs)("div", {
+        children: [ds > 0 && Os && (0, Us.jsxs)("div", {
           className: "HudLayoutPreviewRow",
-          children: [(0, RF.jsx)("div", {
+          children: [(0, Us.jsx)("div", {
             style: {
-              width: QF
+              width: os
             },
-            children: SF
-          }), (0, RF.jsx)("div", {
+            children: ts
+          }), (0, Us.jsx)("div", {
             className: "HudLayoutSidePanel",
-            children: (0, RF.jsx)(Rc, {
-              selected: cF.selected,
-              ...IF,
-              joystickFixed: cF.joystickFixed,
-              extra: VF(!cF.selected || YF >= 278)
+            children: (0, Us.jsx)(QM, {
+              selected: Ms.selected,
+              ...qs,
+              joystickFixed: Ms.joystickFixed,
+              extra: Gs(!Ms.selected || Bs >= 278)
             })
           })]
-        }), kF > 0 && !zF && (0, RF.jsxs)(RF.Fragment, {
-          children: [SF, (0, RF.jsx)("div", {
+        }), ds > 0 && !Os && (0, Us.jsxs)(Us.Fragment, {
+          children: [ts, (0, Us.jsx)("div", {
             className: "HudLayoutCornerButton",
-            children: VF(!1)
+            children: Gs(!1)
           })]
         })]
       })
     }
-    var tI = IF(5715),
-      RI = IF(3814),
-      pI = IF(3747);
-    const fI = FF => {
-      const cF = WF.p * ("sides" === FF ? window.innerWidth : window.innerHeight);
-      return Math.min(64, 2 * Math.floor(cF / 2))
+    var Uq = qs(5750),
+      Qq = qs(3864),
+      Wq = qs(3804);
+    const Eq = ss => {
+      const Ms = sM.o * ("sides" === ss ? window.innerWidth : window.innerHeight);
+      return Math.min(64, 2 * Math.floor(Ms / 2))
     };
 
-    function MI(FF, cF, IF) {
-      const [KF, sF, AF, uF] = FF;
-      return "sides" === cF ? [KF, IF, AF, IF] : [IF, sF, IF, uF]
+    function cq(ss, Ms, qs) {
+      const [Ps, as, Ys, bs] = ss;
+      return "sides" === Ms ? [Ps, qs, Ys, qs] : [qs, as, qs, bs]
     }
-    const eI = [null, null, null, null],
-      DI = FF => `${FF}px`;
+    const Sq = [null, null, null, null],
+      pq = ss => `${ss}px`;
 
-    function LI(FF) {
+    function Hq(ss) {
       let {
-        safe: cF,
-        onPreview: IF,
-        onCommit: AF
-      } = FF;
+        safe: Ms,
+        onPreview: qs,
+        onCommit: Ys
+      } = ss;
       const {
-        t: uF
-      } = (0, KF.F)(), iF = (0, WF.x)(null !== cF && void 0 !== cF ? cF : eI, window.innerWidth, window.innerHeight, Xc(document).map(Math.round)), bF = (0, sF.useRef)(null !== cF && void 0 !== cF ? cF : eI);
-      bF.current = null !== cF && void 0 !== cF ? cF : eI;
-      const rF = FF => {
-        const cF = Math.min(fI(FF), "sides" === FF ? Math.max(iF[1], iF[3]) : Math.max(iF[0], iF[2]));
-        return (0, RF.jsx)(QF.h, {
-          name: uF("sides" === FF ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
+        t: bs
+      } = (0, Ps.H)(), gs = (0, sM.y)(null !== Ms && void 0 !== Ms ? Ms : Sq, window.innerWidth, window.innerHeight, lM(document).map(Math.round)), vs = (0, as.useRef)(null !== Ms && void 0 !== Ms ? Ms : Sq);
+      vs.current = null !== Ms && void 0 !== Ms ? Ms : Sq;
+      const zs = ss => {
+        const Ms = Math.min(Eq(ss), "sides" === ss ? Math.max(gs[1], gs[3]) : Math.max(gs[0], gs[2]));
+        return (0, Us.jsx)(os.e, {
+          name: bs("sides" === ss ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
           min: 0,
-          max: fI(FF),
+          max: Eq(ss),
           step: 2,
-          initValue: cF,
-          format: DI,
-          onChange: cF => {
-            IF(MI(bF.current, FF, cF))
+          initValue: Ms,
+          format: pq,
+          onChange: Ms => {
+            qs(cq(vs.current, ss, Ms))
           },
-          onChangeComplete: KF => {
-            if (KF === cF) return void IF(bF.current);
-            const sF = MI(bF.current, FF, KF);
-            bF.current = sF, AF(sF), (0, fF.reportAnalyticsClick)({
+          onChangeComplete: Ps => {
+            if (Ps === Ms) return void qs(vs.current);
+            const as = cq(vs.current, ss, Ps);
+            vs.current = as, Ys(as), (0, Ws.reportAnalyticsClick)({
               id: "hud_layout.safe_zone",
-              value: FF
+              value: ss
             })
           }
         })
       };
-      return (0, RF.jsxs)("div", {
+      return (0, Us.jsxs)("div", {
         className: "SettingBoxGroup HudSafeZone",
-        children: [(0, RF.jsxs)("div", {
+        children: [(0, Us.jsxs)("div", {
           className: "SettingBox HudSafeZoneHeader",
-          children: [(0, RF.jsx)("div", {
-            children: uF("hudLayout:safeZone")
-          }), (0, RF.jsx)(oF.T, {
-            active: null === cF,
-            pressed: null === cF,
+          children: [(0, Us.jsx)("div", {
+            children: bs("hudLayout:safeZone")
+          }), (0, Us.jsx)(Fs.P, {
+            active: null === Ms,
+            pressed: null === Ms,
             onClick: () => {
-              AF(null)
+              Ys(null)
             },
-            children: uF("hudLayout:safeZoneAuto")
+            children: bs("hudLayout:safeZoneAuto")
           })]
-        }), rF("sides"), rF("ends")]
+        }), zs("sides"), zs("ends")]
       })
     }
-    const CI = {
+    const Kq = {
       cluster: "hudLayout:clusterNote",
       inventory: "hudLayout:inventoryNote",
       menu: "hudLayout:menuNote",
@@ -2497,864 +2497,864 @@ export const modules = {
       drop: "hudLayout:dropNote"
     };
 
-    function xI() {
+    function nq() {
       const {
-        t: FF
-      } = (0, KF.F)(), cF = (0, eF.hb)(), {
-        clientEscMenuOptions: IF
-      } = (0, rF.n)(["clientEscMenuOptions"]), AF = (0, DF.j)(), uF = cF.hudLayouts[AF], [iF, bF] = (0, sF.useState)(null), {
-        rowIconsOpen: GF,
-        onRowIconsOpen: kF,
-        select: YF
-      } = function(FF, cF) {
-        const [IF, KF] = (0, sF.useState)((() => eF.H.some((cF => void 0 !== FF.hudElements[cF] || FF.hudLocked.includes(cF))))), AF = (0, sF.useCallback)((FF => {
-          cF(FF), (0, eF.S)(FF) && KF(!0)
-        }), [cF]);
+        t: ss
+      } = (0, Ps.H)(), Ms = (0, cs.rb)(), {
+        clientEscMenuOptions: qs
+      } = (0, zs.p)(["clientEscMenuOptions"]), Ys = (0, Ss.h)(), bs = Ms.hudLayouts[Ys], [gs, vs] = (0, as.useState)(null), {
+        rowIconsOpen: Xs,
+        onRowIconsOpen: ds,
+        select: Bs
+      } = function(ss, Ms) {
+        const [qs, Ps] = (0, as.useState)((() => cs.O.some((Ms => void 0 !== ss.hudElements[Ms] || ss.hudLocked.includes(Ms))))), Ys = (0, as.useCallback)((ss => {
+          Ms(ss), (0, cs._)(ss) && Ps(!0)
+        }), [Ms]);
         return {
-          rowIconsOpen: IF,
-          onRowIconsOpen: KF,
-          select: AF
+          rowIconsOpen: qs,
+          onRowIconsOpen: Ps,
+          select: Ys
         }
-      }(uF, bF), [zF, BF] = (0, sF.useState)([]), [JF, SF] = (0, sF.useState)(null), [VF, tF] = Vc(), pF = (0, sF.useCallback)(((FF, cF, IF) => {
-        BF(cF), tF(IF);
-        const KF = Object.keys(FF);
-        SF((FF => (null === FF || void 0 === FF ? void 0 : FF.size) === KF.length && KF.every((cF => FF.has(cF))) ? FF : new Set(KF)))
-      }), [tF]), {
-        gameState: MF
-      } = (0, rF.n)(["gameState"]), LF = (0, RI.h)(), xF = (0, pI.s)(), [aF] = (0, sF.useState)((() => {
-        var FF, cF, IF, KF;
-        return "inGame" === MF ? (0, cc.v)(document, LF, {
-          rightOfCamera: null !== (FF = null === (cF = xF.rightOfCamera) || void 0 === cF ? void 0 : cF.icon) && void 0 !== FF ? FF : null,
-          leftEnd: null !== (IF = null === (KF = xF.leftEnd) || void 0 === KF ? void 0 : KF.icon) && void 0 !== IF ? IF : null
-        }) : cc.d
-      })), qF = (0, sF.useRef)(null), TF = (0, sF.useRef)(null), dF = function(FF) {
-        const [cF, IF] = (0, sF.useState)((() => .4 * window.innerHeight));
-        return (0, sF.useLayoutEffect)((() => {
-          var cF;
-          const KF = null === (cF = FF.current) || void 0 === cF ? void 0 : cF.closest(".SettingsMenuRight");
-          if (!KF) return;
-          const sF = () => {
-            const FF = KF.clientHeight < aI ? .4 : .5;
-            IF(Math.max(80, KF.clientHeight * FF - 24))
+      }(bs, vs), [Os, is] = (0, as.useState)([]), [Ds, ts] = (0, as.useState)(null), [Gs, Zs] = ZM(), Qs = (0, as.useCallback)(((ss, Ms, qs) => {
+        is(Ms), Zs(qs);
+        const Ps = Object.keys(ss);
+        ts((ss => (null === ss || void 0 === ss ? void 0 : ss.size) === Ps.length && Ps.every((Ms => ss.has(Ms))) ? ss : new Set(Ps)))
+      }), [Zs]), {
+        gameState: Es
+      } = (0, zs.p)(["gameState"]), ps = (0, Qq.h)(), Ks = (0, Wq.o)(), [ns] = (0, as.useState)((() => {
+        var ss, Ms, qs, Ps;
+        return "inGame" === Es ? (0, PM.u)(document, ps, {
+          rightOfCamera: null !== (ss = null === (Ms = Ks.rightOfCamera) || void 0 === Ms ? void 0 : Ms.icon) && void 0 !== ss ? ss : null,
+          leftEnd: null !== (qs = null === (Ps = Ks.leftEnd) || void 0 === Ps ? void 0 : Ps.icon) && void 0 !== qs ? qs : null
+        }) : PM.d
+      })), Is = (0, as.useRef)(null), xs = (0, as.useRef)(null), Ls = function(ss) {
+        const [Ms, qs] = (0, as.useState)((() => .4 * window.innerHeight));
+        return (0, as.useLayoutEffect)((() => {
+          var Ms;
+          const Ps = null === (Ms = ss.current) || void 0 === Ms ? void 0 : Ms.closest(".SettingsMenuRight");
+          if (!Ps) return;
+          const as = () => {
+            const ss = Ps.clientHeight < Iq ? .4 : .5;
+            qs(Math.max(80, Ps.clientHeight * ss - 24))
           };
-          sF();
-          const AF = new ResizeObserver(sF);
-          return AF.observe(KF), () => {
-            AF.disconnect()
+          as();
+          const Ys = new ResizeObserver(as);
+          return Ys.observe(Ps), () => {
+            Ys.disconnect()
           }
-        }), [FF]), cF
-      }(TF), XF = (0, tI.r)(IF.joystickMode), yF = IF.touchActionButtons, lF = (0, sF.useMemo)((() => (0, cc.u)(aF, yF)), [aF, yF]), HF = (0, sF.useMemo)((() => new Set((0, cc.r)(aF, yF).map((FF => cc.f[FF])))), [aF, yF]);
-      (0, sF.useEffect)((() => {
-        (0, fF.reportAnalyticsClick)({
+        }), [ss]), Ms
+      }(xs), Ts = (0, Uq.r)(qs.joystickMode), ls = qs.touchActionButtons, As = (0, as.useMemo)((() => (0, PM.t)(ns, ls)), [ns, ls]), fs = (0, as.useMemo)((() => new Set((0, PM.q)(ns, ls).map((ss => PM.f[ss])))), [ns, ls]);
+      (0, as.useEffect)((() => {
+        (0, Ws.reportAnalyticsClick)({
           id: "hud_layout.open"
         })
       }), []);
-      const [OF, UF] = (0, sF.useState)(!1), [nF, ZF] = (0, sF.useState)(!1), jF = (0, sF.useRef)(null);
-      (0, rI.b)(jF, !nF);
-      const [NF, wF] = (0, sF.useState)(!1), EF = (0, sF.useCallback)((() => {
-        wF(!1)
-      }), []), WF = (0, sF.useMemo)((() => new Set(uF.hudLocked)), [uF.hudLocked]), vF = FF => {
-        var cF, IF;
-        const KF = (0, eF.p)(),
-          sF = FF(KF);
-        (0, eF.cb)(null !== (cF = null === (IF = qF.current) || void 0 === IF ? void 0 : IF.keepLocks(KF, sF)) && void 0 !== cF ? cF : sF)
-      }, Fc = (FF, cF) => {
-        vF((IF => (0, eF.lb)(IF, AF, FF, cF)))
-      }, Ic = (FF, cF, IF) => {
-        Fc(FF, {
-          dx: cF,
-          dy: IF
-        }), (0, fF.reportAnalyticsClick)({
+      const [Rs, ys] = (0, as.useState)(!1), [hs, Ns] = (0, as.useState)(!1), us = (0, as.useRef)(null);
+      (0, dq.e)(us, !hs);
+      const [Vs, ws] = (0, as.useState)(!1), rs = (0, as.useCallback)((() => {
+        ws(!1)
+      }), []), sM = (0, as.useMemo)((() => new Set(bs.hudLocked)), [bs.hudLocked]), MM = ss => {
+        var Ms, qs;
+        const Ps = (0, cs.x)(),
+          as = ss(Ps);
+        (0, cs.lb)(null !== (Ms = null === (qs = Is.current) || void 0 === qs ? void 0 : qs.keepLocks(Ps, as)) && void 0 !== Ms ? Ms : as)
+      }, qM = (ss, Ms) => {
+        MM((qs => (0, cs.ub)(qs, Ys, ss, Ms)))
+      }, aM = (ss, Ms, qs) => {
+        qM(ss, {
+          dx: Ms,
+          dy: qs
+        }), (0, Ws.reportAnalyticsClick)({
           id: "hud_layout.edit",
-          value: `move:${FF}`
+          value: `move:${ss}`
         })
-      }, Kc = (FF, cF) => {
-        vF((IF => (0, eF.nb)(IF, AF, FF, cF)))
-      }, sc = FF => {
-        const cF = PF.m[FF];
-        return (cF.move || cF.scale) && ("joystick" !== FF || XF) && !(0, gF.t)(FF, uF.hudElements[FF])
-      }, Ac = FF => PF.m[FF].move && ("joystick" !== FF || XF) && !WF.has(FF), uc = new Set(PF.n.map((FF => FF.id)).filter((FF => {
-        const cF = (0, eF.S)(FF) && !aF.rowIcons.includes(FF) || eF.x[FF].hiddenByDefault && !(0, cc.p)(aF, FF);
-        return null === JF || JF.has(FF) || (0, eF.u)(uF.hudElements, FF) && !cF
-      }))), ic = {
-        present: uc,
-        actionButtons: yF,
-        keyNames: lF,
-        scaleCaps: VF,
-        sizeBesidePreview: OF,
-        elements: uF.hudElements,
-        selected: iF,
-        onSelect: YF,
-        rowIconsOpen: GF,
-        onRowIconsOpen: kF,
-        onScalePreview: (FF, cF) => {
-          var IF;
-          null === (IF = qF.current) || void 0 === IF || IF.setScale(FF, cF)
+      }, YM = (ss, Ms) => {
+        MM((qs => (0, cs.wb)(qs, Ys, ss, Ms)))
+      }, bM = ss => {
+        const Ms = ks.d[ss];
+        return (Ms.move || Ms.scale) && ("joystick" !== ss || Ts) && !(0, ms.B)(ss, bs.hudElements[ss])
+      }, gM = ss => ks.d[ss].move && ("joystick" !== ss || Ts) && !sM.has(ss), vM = new Set(ks.e.map((ss => ss.id)).filter((ss => {
+        const Ms = (0, cs._)(ss) && !ns.rowIcons.includes(ss) || cs.H[ss].hiddenByDefault && !(0, PM.p)(ns, ss);
+        return null === Ds || Ds.has(ss) || (0, cs.D)(bs.hudElements, ss) && !Ms
+      }))), FM = {
+        present: vM,
+        actionButtons: ls,
+        keyNames: As,
+        scaleCaps: Gs,
+        sizeBesidePreview: Rs,
+        elements: bs.hudElements,
+        selected: gs,
+        onSelect: Bs,
+        rowIconsOpen: Xs,
+        onRowIconsOpen: ds,
+        onScalePreview: (ss, Ms) => {
+          var qs;
+          null === (qs = Is.current) || void 0 === qs || qs.setScale(ss, Ms)
         },
-        onScale: (FF, cF) => {
-          Fc(FF, {
-            scale: cF
-          }), (0, fF.reportAnalyticsClick)({
+        onScale: (ss, Ms) => {
+          qM(ss, {
+            scale: Ms
+          }), (0, Ws.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `size:${FF}`
+            value: `size:${ss}`
           })
         },
-        onHidden: (FF, cF) => {
-          Fc(FF, {
-            hidden: cF
-          }), (0, fF.reportAnalyticsClick)({
+        onHidden: (ss, Ms) => {
+          qM(ss, {
+            hidden: Ms
+          }), (0, Ws.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `${cF?"hide":"show"}:${FF}`
+            value: `${Ms?"hide":"show"}:${ss}`
           })
         },
-        onReset: FF => {
-          Fc(FF, eF.c)
+        onReset: ss => {
+          qM(ss, cs.e)
         },
-        locked: WF,
-        lockable: sc,
-        onLocked: Kc,
-        note: (cF, IF) => {
-          const KF = IF && zF.length > 0 ? FF("hudLayout:overlapsNote", {
-            names: (0, PF.x)(zF, yF, FF, lF)
+        locked: sM,
+        lockable: bM,
+        onLocked: YM,
+        note: (Ms, qs) => {
+          const Ps = qs && Os.length > 0 ? ss("hudLayout:overlapsNote", {
+            names: (0, ks.m)(Os, ls, ss, As)
           }) : null;
-          if (IF && hF(cF, XF)) return (0, RF.jsxs)(RF.Fragment, {
-            children: [KF && (0, RF.jsx)("span", {
-              children: KF
-            }), (0, RF.jsx)("span", {
-              children: FF("hudLayout:floatingJoystickNote")
-            }), !OF && (0, RF.jsx)(mF, {})]
+          if (qs && Cs(Ms, Ts)) return (0, Us.jsxs)(Us.Fragment, {
+            children: [Ps && (0, Us.jsx)("span", {
+              children: Ps
+            }), (0, Us.jsx)("span", {
+              children: ss("hudLayout:floatingJoystickNote")
+            }), !Rs && (0, Us.jsx)(es, {})]
           });
-          if (KF) return KF;
-          const sF = IF && WF.has(cF) ? FF("hudLayout:lockedNote") : null,
-            AF = IF && HF.has(cF) ? FF("hudLayout:contextSlotNote") : null;
-          if (sF || AF) return (0, RF.jsxs)(RF.Fragment, {
-            children: [sF && (0, RF.jsx)("span", {
-              children: sF
-            }), AF && (0, RF.jsx)("span", {
-              children: AF
+          if (Ps) return Ps;
+          const as = qs && sM.has(Ms) ? ss("hudLayout:lockedNote") : null,
+            Ys = qs && fs.has(Ms) ? ss("hudLayout:contextSlotNote") : null;
+          if (as || Ys) return (0, Us.jsxs)(Us.Fragment, {
+            children: [as && (0, Us.jsx)("span", {
+              children: as
+            }), Ys && (0, Us.jsx)("span", {
+              children: Ys
             })]
           });
-          if (IF && (0, gF.t)(cF, uF.hudElements[cF]) && Ac(cF)) return FF("hudLayout:rowIconNote");
-          const iF = CI[cF];
-          return IF && iF ? FF(iF) : (0, PF.B)(cF) && (0, eF.u)(uF.hudElements, cF) ? FF("hudLayout:inventoryHiddenNote", {
-            name: (0, PF.y)(cF, yF, FF, lF)
+          if (qs && (0, ms.B)(Ms, bs.hudElements[Ms]) && gM(Ms)) return ss("hudLayout:rowIconNote");
+          const gs = Kq[Ms];
+          return qs && gs ? ss(gs) : (0, ks.p)(Ms) && (0, cs.D)(bs.hudElements, Ms) ? ss("hudLayout:inventoryHiddenNote", {
+            name: (0, ks.o)(Ms, ls, ss, As)
           }) : null
         }
       };
-      return (0, RF.jsxs)("div", {
-        ref: TF,
+      return (0, Us.jsxs)("div", {
+        ref: xs,
         className: "HudLayoutSettings",
-        children: [(0, RF.jsxs)("div", {
-          ref: jF,
+        children: [(0, Us.jsxs)("div", {
+          ref: us,
           className: "HudLayoutBody",
-          children: [(0, RF.jsx)("div", {
+          children: [(0, Us.jsx)("div", {
             className: "HudLayoutOrientation",
-            children: FF("landscape" === AF ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
-          }), (0, RF.jsx)(VI, {
+            children: ss("landscape" === Ys ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
+          }), (0, Us.jsx)(Zq, {
             preview: {
-              layout: cF,
-              orientation: AF,
-              selected: iF,
-              onSelect: YF,
-              onMove: Ic,
-              canMove: Ac,
-              actionButtons: yF,
-              joystickFixed: XF,
-              presence: aF,
-              keyNames: lF,
-              maxHeight: dF,
-              apiRef: qF,
-              onMeasured: pF,
-              onReady: ZF,
-              lockable: sc
+              layout: Ms,
+              orientation: Ys,
+              selected: gs,
+              onSelect: Bs,
+              onMove: aM,
+              canMove: gM,
+              actionButtons: ls,
+              joystickFixed: Ts,
+              presence: ns,
+              keyNames: As,
+              maxHeight: Ls,
+              apiRef: Is,
+              onMeasured: Qs,
+              onReady: Ns,
+              lockable: bM
             },
             quick: {
-              layout: uF,
-              actionButtons: yF,
-              keyNames: lF,
-              scaleCaps: VF,
-              overlaps: zF,
-              onScale: ic.onScale,
-              onHidden: ic.onHidden,
-              onReset: ic.onReset,
-              locked: WF,
-              lockable: sc,
-              onLocked: Kc
+              layout: bs,
+              actionButtons: ls,
+              keyNames: As,
+              scaleCaps: Gs,
+              overlaps: Os,
+              onScale: FM.onScale,
+              onHidden: FM.onHidden,
+              onReset: FM.onReset,
+              locked: sM,
+              lockable: bM,
+              onLocked: YM
             },
             onFullScreen: () => {
-              wF(!0)
+              ws(!0)
             },
-            resting: NF,
-            onSidePanel: UF
-          }), NF && (0, RF.jsx)(kI, {
-            layout: cF,
-            orientation: AF,
-            selected: iF,
-            onSelect: YF,
-            onMove: Ic,
-            canMove: Ac,
-            actionButtons: yF,
-            joystickFixed: XF,
-            presence: aF,
-            keyNames: lF,
-            onScale: ic.onScale,
-            onHidden: ic.onHidden,
-            onReset: ic.onReset,
-            locked: WF,
-            lockable: sc,
-            onLocked: Kc,
-            apiRef: qF,
-            onClose: EF
-          }), (0, RF.jsx)(LI, {
-            safe: uF.hudSafe,
-            onCommit: FF => {
-              vF((cF => (0, eF.rb)(cF, AF, FF)))
+            resting: Vs,
+            onSidePanel: ys
+          }), Vs && (0, Us.jsx)(Bq, {
+            layout: Ms,
+            orientation: Ys,
+            selected: gs,
+            onSelect: Bs,
+            onMove: aM,
+            canMove: gM,
+            actionButtons: ls,
+            joystickFixed: Ts,
+            presence: ns,
+            keyNames: As,
+            onScale: FM.onScale,
+            onHidden: FM.onHidden,
+            onReset: FM.onReset,
+            locked: sM,
+            lockable: bM,
+            onLocked: YM,
+            apiRef: Is,
+            onClose: rs
+          }), (0, Us.jsx)(Hq, {
+            safe: bs.hudSafe,
+            onCommit: ss => {
+              MM((Ms => (0, cs.xb)(Ms, Ys, ss)))
             },
-            onPreview: FF => {
-              var cF;
-              null === (cF = qF.current) || void 0 === cF || cF.setSafe(FF)
+            onPreview: ss => {
+              var Ms;
+              null === (Ms = Is.current) || void 0 === Ms || Ms.setSafe(ss)
             }
-          }), (0, RF.jsx)(QF.c, {
-            label: FF("hudLayout:snapCentre"),
-            checked: cF.hudSnapCentre,
-            onClick: FF => {
-              (0, eF.$)(FF)
+          }), (0, Us.jsx)(os.b, {
+            label: ss("hudLayout:snapCentre"),
+            checked: Ms.hudSnapCentre,
+            onClick: ss => {
+              (0, cs.kb)(ss)
             },
-            circleInfoText: FF("hudLayout:snapCentreInfo")
-          }), (0, RF.jsx)(SI, {
-            ...ic
-          }), (0, RF.jsx)(QF.g, {
-            label: FF("hudLayout:shape"),
-            options: eF.J.map((cF => ({
-              value: cF,
-              label: FF(`hudLayout:shape_${cF}`)
+            circleInfoText: ss("hudLayout:snapCentreInfo")
+          }), (0, Us.jsx)(Gq, {
+            ...FM
+          }), (0, Us.jsx)(os.c, {
+            label: ss("hudLayout:shape"),
+            options: cs.S.map((Ms => ({
+              value: Ms,
+              label: ss(`hudLayout:shape_${Ms}`)
             }))),
-            value: cF.hudShape,
-            onChange: FF => {
-              vF((cF => ({
-                ...cF,
-                hudShape: FF
-              }))), (0, fF.reportAnalyticsClick)({
+            value: Ms.hudShape,
+            onChange: ss => {
+              MM((Ms => ({
+                ...Ms,
+                hudShape: ss
+              }))), (0, Ws.reportAnalyticsClick)({
                 id: "hud_layout.shape",
-                value: FF
+                value: ss
               })
             }
-          }), (0, RF.jsx)(QF.h, {
-            name: FF("hudLayout:opacity"),
-            min: eF.f,
+          }), (0, Us.jsx)(os.e, {
+            name: ss("hudLayout:opacity"),
+            min: cs.i,
             max: 1,
             step: .05,
-            initValue: cF.hudKeyOpacity,
-            format: FF => `${Math.round(100*FF)}%`,
-            circleInfoText: FF("hudLayout:opacityInfo"),
-            onChange: FF => {
-              var cF;
-              null === (cF = qF.current) || void 0 === cF || cF.setKeyStyle({
-                hudKeyOpacity: FF
+            initValue: Ms.hudKeyOpacity,
+            format: ss => `${Math.round(100*ss)}%`,
+            circleInfoText: ss("hudLayout:opacityInfo"),
+            onChange: ss => {
+              var Ms;
+              null === (Ms = Is.current) || void 0 === Ms || Ms.setKeyStyle({
+                hudKeyOpacity: ss
               })
             },
-            onChangeComplete: FF => {
-              (0, eF.Y)(FF), (0, fF.reportAnalyticsClick)({
+            onChangeComplete: ss => {
+              (0, cs.jb)(ss), (0, Ws.reportAnalyticsClick)({
                 id: "hud_layout.edit",
                 value: "opacity"
               })
             }
-          }), (0, RF.jsx)(zI, {
-            colour: cF.hudKeyColour,
-            previewApi: qF
+          }), (0, Us.jsx)(iq, {
+            colour: Ms.hudKeyColour,
+            previewApi: Is
           })]
-        }), (0, RF.jsx)(oF.J, {
+        }), (0, Us.jsx)(Fs.J, {
           className: "HudLayoutResetAll",
           analyticsClick: {
             id: "hud_layout.reset_all"
           },
           onClick: () => {
             !async function() {
-              const FF = CF.NotificationProvider.showPromptPopup({
+              const ss = Hs.NotificationProvider.showPromptPopup({
                 title: "hudLayout:resetAllTitle",
                 subtitle: "hudLayout:resetAllSubtitle",
                 confirmText: "hudLayout:resetAllConfirm",
                 cancelText: "general:cancel",
                 destructive: !0
               });
-              !0 === await FF.getResult() && (0, eF.U)()
+              !0 === await ss.getResult() && (0, cs.bb)()
             }()
           },
-          children: FF("hudLayout:resetAll")
+          children: ss("hudLayout:resetAll")
         })]
       })
     }
-    const aI = 350;
-    const qI = [function() {
+    const Iq = 350;
+    const kq = [function() {
       const {
-        t: FF
-      } = (0, KF.F)(), [cF, IF] = (0, sF.useState)(!1), AF = (0, sF.useRef)(null);
-      return (0, sF.useEffect)((() => {
-        var FF;
-        cF && (null === (FF = AF.current) || void 0 === FF || FF.scrollIntoView({
+        t: ss
+      } = (0, Ps.H)(), [Ms, qs] = (0, as.useState)(!1), Ys = (0, as.useRef)(null);
+      return (0, as.useEffect)((() => {
+        var ss;
+        Ms && (null === (ss = Ys.current) || void 0 === ss || ss.scrollIntoView({
           block: "start",
           behavior: "smooth"
         }))
-      }), [cF]), (0, RF.jsxs)("div", {
+      }), [Ms]), (0, Us.jsxs)("div", {
         className: "HudLayoutSection",
-        children: [(0, RF.jsx)(xF.b, {
-          ref: AF,
+        children: [(0, Us.jsx)(Ks.c, {
+          ref: Ys,
           icon: "arrows-up-down-left-right",
-          title: FF("hudLayout:title"),
-          sub: FF("hudLayout:entrySub"),
-          expanded: cF,
+          title: ss("hudLayout:title"),
+          sub: ss("hudLayout:entrySub"),
+          expanded: Ms,
           onClick: () => {
-            IF(!cF)
+            qs(!Ms)
           }
-        }), cF && (0, RF.jsx)(xI, {})]
+        }), Ms && (0, Us.jsx)(nq, {})]
       })
     }, function() {
       const {
-        t: FF
-      } = (0, KF.F)(), {
-        gameState: cF
-      } = (0, rF.n)(["gameState"]), IF = (0, MF.j)((0, YF.e)("runningSpeed"), (0, YF.e)("walkingSpeed")), sF = !(0, eF.u)((0, DF.h)().hudElements, "sprint");
-      return "inGame" !== cF || IF ? (0, RF.jsx)(QF.c, {
-        label: FF("touchSettings:sprintKey"),
-        checked: sF,
-        onClick: FF => {
-          (0, eF.W)("sprint", !FF), (0, fF.reportAnalyticsClick)({
+        t: ss
+      } = (0, Ps.H)(), {
+        gameState: Ms
+      } = (0, zs.p)(["gameState"]), qs = (0, Es.j)((0, Bs.i)("runningSpeed"), (0, Bs.i)("walkingSpeed")), as = !(0, cs.D)((0, Ss.g)().hudElements, "sprint");
+      return "inGame" !== Ms || qs ? (0, Us.jsx)(os.b, {
+        label: ss("touchSettings:sprintKey"),
+        checked: as,
+        onClick: ss => {
+          (0, cs.cb)("sprint", !ss), (0, Ws.reportAnalyticsClick)({
             id: "touch_settings.sprint_key",
-            value: FF ? "show" : "hide"
+            value: ss ? "show" : "hide"
           })
         },
-        circleInfoText: FF("touchSettings:sprintKeyInfo")
+        circleInfoText: ss("touchSettings:sprintKeyInfo")
       }) : null
     }, function() {
       const {
-        t: FF
-      } = (0, KF.F)(), {
-        joystickMode: cF,
-        touchSpeedCurve: IF,
-        autorun: sF,
-        jumpLock: AF,
-        touchEdgeGuard: uF
-      } = (0, rF.n)(["clientEscMenuOptions"]).clientEscMenuOptions;
-      return (0, RF.jsxs)(RF.Fragment, {
-        children: [(0, RF.jsx)(QF.g, {
-          label: FF("settingsMenu:joystick"),
-          options: tF.Lb.map((cF => ({
-            value: cF,
-            label: FF(pF[cF])
+        t: ss
+      } = (0, Ps.H)(), {
+        joystickMode: Ms,
+        touchSpeedCurve: qs,
+        autorun: as,
+        jumpLock: Ys,
+        touchEdgeGuard: bs
+      } = (0, zs.p)(["clientEscMenuOptions"]).clientEscMenuOptions;
+      return (0, Us.jsxs)(Us.Fragment, {
+        children: [(0, Us.jsx)(os.c, {
+          label: ss("settingsMenu:joystick"),
+          options: Zs.Hb.map((Ms => ({
+            value: Ms,
+            label: ss(Qs[Ms])
           }))),
-          value: cF,
-          onChange: FF => {
-            rF.c.setClientEscMenuOptions({
-              joystickMode: FF
+          value: Ms,
+          onChange: ss => {
+            zs.d.setClientEscMenuOptions({
+              joystickMode: ss
             })
           },
-          circleInfoText: FF("settingsMenu:joystickInfo")
-        }), (0, RF.jsx)(QF.c, {
-          label: FF("settingsMenu:preciseWalking"),
-          checked: IF,
-          onClick: FF => {
-            rF.c.setClientEscMenuOptions({
-              touchSpeedCurve: FF
+          circleInfoText: ss("settingsMenu:joystickInfo")
+        }), (0, Us.jsx)(os.b, {
+          label: ss("settingsMenu:preciseWalking"),
+          checked: qs,
+          onClick: ss => {
+            zs.d.setClientEscMenuOptions({
+              touchSpeedCurve: ss
             })
           },
-          circleInfoText: FF("settingsMenu:preciseWalkingInfo")
-        }), (0, RF.jsx)(QF.c, {
-          label: FF("settingsMenu:autoRun"),
-          checked: sF,
-          onClick: FF => {
-            rF.c.setClientEscMenuOptions({
-              autorun: FF
+          circleInfoText: ss("settingsMenu:preciseWalkingInfo")
+        }), (0, Us.jsx)(os.b, {
+          label: ss("settingsMenu:autoRun"),
+          checked: as,
+          onClick: ss => {
+            zs.d.setClientEscMenuOptions({
+              autorun: ss
             })
           },
-          circleInfoText: FF("settingsMenu:autoRunInfo")
-        }), (0, RF.jsx)(QF.c, {
-          label: FF("settingsMenu:jumpLock"),
-          checked: AF,
-          onClick: FF => {
-            rF.c.setClientEscMenuOptions({
-              jumpLock: FF
+          circleInfoText: ss("settingsMenu:autoRunInfo")
+        }), (0, Us.jsx)(os.b, {
+          label: ss("settingsMenu:jumpLock"),
+          checked: Ys,
+          onClick: ss => {
+            zs.d.setClientEscMenuOptions({
+              jumpLock: ss
             })
           },
-          circleInfoText: FF("settingsMenu:jumpLockInfo")
-        }), (0, RF.jsx)(QF.c, {
-          label: FF("touchSettings:stopAtEdges"),
-          checked: uF,
-          onClick: FF => {
-            rF.c.setClientEscMenuOptions({
-              touchEdgeGuard: FF
+          circleInfoText: ss("settingsMenu:jumpLockInfo")
+        }), (0, Us.jsx)(os.b, {
+          label: ss("touchSettings:stopAtEdges"),
+          checked: bs,
+          onClick: ss => {
+            zs.d.setClientEscMenuOptions({
+              touchEdgeGuard: ss
             })
           },
-          circleInfoText: FF("touchSettings:stopAtEdgesInfo")
+          circleInfoText: ss("touchSettings:stopAtEdgesInfo")
         })]
       })
     }, function() {
-      return (0, RF.jsx)(VF.e, {})
+      return (0, Us.jsx)(Gs.b, {})
     }, function() {
       const {
-        t: FF
-      } = (0, KF.F)(), {
-        clientEscMenuOptions: cF
-      } = (0, rF.n)(["clientEscMenuOptions"]);
-      return (0, LF.e)() ? (0, RF.jsx)(QF.c, {
-        label: FF("settingsMenu:vibration"),
-        checked: cF.vibration,
-        onClick: FF => {
-          rF.c.setClientEscMenuOptions({
-            vibration: FF
+        t: ss
+      } = (0, Ps.H)(), {
+        clientEscMenuOptions: Ms
+      } = (0, zs.p)(["clientEscMenuOptions"]);
+      return (0, ps.b)() ? (0, Us.jsx)(os.b, {
+        label: ss("settingsMenu:vibration"),
+        checked: Ms.vibration,
+        onClick: ss => {
+          zs.d.setClientEscMenuOptions({
+            vibration: ss
           })
         },
-        circleInfoText: FF("settingsMenu:vibrationInfo")
+        circleInfoText: ss("settingsMenu:vibrationInfo")
       }) : null
     }];
 
-    function PI() {
-      return (0, RF.jsx)(RF.Fragment, {
-        children: qI.map(((FF, cF) => (0, RF.jsx)(FF, {}, cF)))
+    function xq() {
+      return (0, Us.jsx)(Us.Fragment, {
+        children: kq.map(((ss, Ms) => (0, Us.jsx)(ss, {}, Ms)))
       })
     }
-    var TI = IF(10781),
-      dI = IF(10772),
-      XI = IF(1955);
+    var Lq = qs(10738),
+      Tq = qs(10731),
+      lq = qs(2052);
 
-    function yI() {
+    function Aq() {
       const {
-        t: FF
-      } = (0, KF.F)(), cF = (0, TI.n)(), IF = dI.d.filter((FF => void 0 !== cF[FF])).length;
-      return (0, RF.jsx)("div", {
+        t: ss
+      } = (0, Ps.H)(), Ms = (0, Lq.n)(), qs = Tq.f.filter((ss => void 0 !== Ms[ss])).length;
+      return (0, Us.jsx)("div", {
         className: "ControlsContainer QuickChatPhrasesSection",
-        children: (0, RF.jsxs)(UI, {
-          title: FF("quickChat:settingsTitle"),
+        children: (0, Us.jsxs)(Cq, {
+          title: ss("quickChat:settingsTitle"),
           defaultOpen: !1,
-          children: [dI.d.map(((FF, IF) => (0, RF.jsx)(lI, {
-            phraseKey: FF,
-            number: IF + 1,
-            custom: cF[FF]
-          }, FF))), IF > 1 && (0, RF.jsx)(oF.J, {
+          children: [Tq.f.map(((ss, qs) => (0, Us.jsx)(fq, {
+            phraseKey: ss,
+            number: qs + 1,
+            custom: Ms[ss]
+          }, ss))), qs > 1 && (0, Us.jsx)(Fs.J, {
             className: "QuickChatPhrasesResetAll",
-            onClick: TI.e,
-            children: FF("quickChat:resetAll")
+            onClick: Lq.h,
+            children: ss("quickChat:resetAll")
           })]
         })
       })
     }
 
-    function lI(FF) {
+    function fq(ss) {
       let {
-        phraseKey: cF,
-        number: IF,
-        custom: AF
-      } = FF;
+        phraseKey: Ms,
+        number: qs,
+        custom: Ys
+      } = ss;
       const {
-        t: uF
-      } = (0, KF.F)(), iF = uF(cF), bF = null !== AF && void 0 !== AF ? AF : iF, rF = (0, sF.useRef)(null);
-      return (0, sF.useEffect)((() => {
-        const FF = rF.current;
+        t: bs
+      } = (0, Ps.H)(), gs = bs(Ms), vs = null !== Ys && void 0 !== Ys ? Ys : gs, zs = (0, as.useRef)(null);
+      return (0, as.useEffect)((() => {
+        const ss = zs.current;
         return () => {
-          var IF;
-          FF && (null !== (IF = (0, TI.d)()[cF]) && void 0 !== IF ? IF : iF) === bF && (0, TI.j)(cF, FF.value, iF)
+          var qs;
+          ss && (null !== (qs = (0, Lq.e)()[Ms]) && void 0 !== qs ? qs : gs) === vs && (0, Lq.m)(Ms, ss.value, gs)
         }
-      }), [cF, iF, bF]), (0, RF.jsxs)("div", {
+      }), [Ms, gs, vs]), (0, Us.jsxs)("div", {
         className: "ControlRow QuickChatPhraseRow",
-        children: [(0, RF.jsx)(XI.b, {
-          domRef: rF,
+        children: [(0, Us.jsx)(lq.e, {
+          domRef: zs,
           className: "QuickChatPhraseInput",
-          defaultValue: bF,
-          maxLength: Fc.wd,
-          ariaLabel: uF("quickChat:phraseNumber", {
-            number: IF
+          defaultValue: vs,
+          maxLength: qM.yd,
+          ariaLabel: bs("quickChat:phraseNumber", {
+            number: qs
           }),
           onEnter: () => {
-            var FF;
-            null === (FF = rF.current) || void 0 === FF || FF.blur()
+            var ss;
+            null === (ss = zs.current) || void 0 === ss || ss.blur()
           },
           onBlur: () => {
-            var FF;
-            const IF = rF.current;
-            IF && ((0, TI.j)(cF, IF.value, iF), IF.value = null !== (FF = (0, TI.d)()[cF]) && void 0 !== FF ? FF : iF)
+            var ss;
+            const qs = zs.current;
+            qs && ((0, Lq.m)(Ms, qs.value, gs), qs.value = null !== (ss = (0, Lq.e)()[Ms]) && void 0 !== ss ? ss : gs)
           }
-        }, bF), (0, RF.jsx)(oF.T, {
+        }, vs), (0, Us.jsx)(Fs.P, {
           className: "QuickChatPhraseReset",
-          disabled: void 0 === AF,
-          ariaLabel: uF("quickChat:resetPhrase", {
-            number: IF
+          disabled: void 0 === Ys,
+          ariaLabel: bs("quickChat:resetPhrase", {
+            number: qs
           }),
           onClick: () => {
-            (0, TI.h)(cF)
+            (0, Lq.l)(Ms)
           },
-          children: (0, RF.jsx)(qF.b, {
+          children: (0, Us.jsx)(Is.c, {
             name: "rotate-left"
           })
         })]
       })
     }
-    var HI = IF(5636);
+    var Rq = qs(5660);
 
-    function OI() {
+    function yq() {
       const {
-        t: FF
-      } = (0, KF.F)(), {
-        isTouchScreen: cF,
-        clientEscMenuOptions: IF,
-        gameState: uF
-      } = (0, rF.n)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), iF = (0, YF.e)("ezBridging"), bF = (0, YF.e)("ezTowering"), BF = "inGame" !== uF || !0 === iF, JF = (0, zF.c)(), VF = null !== JF && ("inGame" !== uF || !0 === bF), [, tF] = (0, sF.useReducer)((FF => FF + 1), 0), pF = (0, SF.f)(), [fF, MF] = (0, sF.useState)(HI.f);
-      return (0, RF.jsxs)("div", {
+        t: ss
+      } = (0, Ps.H)(), {
+        isTouchScreen: Ms,
+        clientEscMenuOptions: qs,
+        gameState: bs
+      } = (0, zs.p)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), gs = (0, Bs.i)("ezBridging"), vs = (0, Bs.i)("ezTowering"), is = "inGame" !== bs || !0 === gs, Ds = (0, Os.i)(), Gs = null !== Ds && ("inGame" !== bs || !0 === vs), [, Zs] = (0, as.useReducer)((ss => ss + 1), 0), Qs = (0, ts.g)(), [Ws, Es] = (0, as.useState)(Rq.h);
+      return (0, Us.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [pF && (0, RF.jsxs)("div", {
+        children: [Qs && (0, Us.jsxs)("div", {
           className: "SettingBox SettingBoxWithButton",
-          children: [(0, RF.jsx)("div", {
-            children: FF("controller:settingsControlsNote")
-          }), (0, RF.jsx)(oF.T, {
+          children: [(0, Us.jsx)("div", {
+            children: ss("controller:settingsControlsNote")
+          }), (0, Us.jsx)(Fs.P, {
             onClick: () => {
-              rF.c.set({
+              zs.d.set({
                 openSettingsCategory: "controller"
               })
             },
-            children: FF("controller:settingsOpenController")
+            children: ss("controller:settingsOpenController")
           })]
-        }), (0, GF.isTouchscreen)() && !(0, GF.isMobile)() ? (0, RF.jsx)(RF.Fragment, {
-          children: (0, RF.jsx)(QF.c, {
-            label: FF("settingsMenu:useTouchControls"),
-            checked: fF,
-            onClick: FF => {
-              (0, HI.c)(FF), MF(FF)
+        }), (0, Xs.isTouchscreen)() && !(0, Xs.isMobile)() ? (0, Us.jsx)(Us.Fragment, {
+          children: (0, Us.jsx)(os.b, {
+            label: ss("settingsMenu:useTouchControls"),
+            checked: Ws,
+            onClick: ss => {
+              (0, Rq.e)(ss), Es(ss)
             }
           })
-        }) : null, cF && (0, RF.jsx)(PI, {}), (cF || pF) && (0, RF.jsx)(yI, {}), BF && (0, RF.jsx)(QF.c, {
-          label: FF("settingsMenu:ezBridging"),
-          checked: IF.ezBridging,
-          onClick: FF => {
-            rF.c.setClientEscMenuOptions({
-              ezBridging: FF
+        }) : null, Ms && (0, Us.jsx)(xq, {}), (Ms || Qs) && (0, Us.jsx)(Aq, {}), is && (0, Us.jsx)(os.b, {
+          label: ss("settingsMenu:ezBridging"),
+          checked: qs.ezBridging,
+          onClick: ss => {
+            zs.d.setClientEscMenuOptions({
+              ezBridging: ss
             })
           },
-          circleInfoText: FF("settingsMenu:ezBridgingInfo")
-        }), VF && (0, RF.jsx)(QF.c, {
-          label: FF("settingsMenu:ezTowering"),
-          checked: IF.ezTowering,
-          onClick: FF => {
-            rF.c.setClientEscMenuOptions({
-              ezTowering: FF
+          circleInfoText: ss("settingsMenu:ezBridgingInfo")
+        }), Gs && (0, Us.jsx)(os.b, {
+          label: ss("settingsMenu:ezTowering"),
+          checked: qs.ezTowering,
+          onClick: ss => {
+            zs.d.setClientEscMenuOptions({
+              ezTowering: ss
             })
           },
-          circleInfoText: FF("jump" === JF ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
-        }), (0, RF.jsx)(QF.c, {
-          label: FF("settingsMenu:crouchToggle"),
-          checked: IF.crouchIsToggle,
-          onClick: FF => {
-            rF.c.setClientEscMenuOptions({
-              crouchIsToggle: FF
+          circleInfoText: ss("jump" === Ds ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
+        }), (0, Us.jsx)(os.b, {
+          label: ss("settingsMenu:crouchToggle"),
+          checked: qs.crouchIsToggle,
+          onClick: ss => {
+            zs.d.setClientEscMenuOptions({
+              crouchIsToggle: ss
             })
           },
-          circleInfoText: FF("settingsMenu:crouchToggleInfo")
-        }), (0, RF.jsx)(QF.c, {
-          label: FF("settingsMenu:hideUiToggle"),
-          checked: IF.hideUiIsToggle,
-          onClick: FF => {
-            rF.c.setClientEscMenuOptions({
-              hideUiIsToggle: FF
+          circleInfoText: ss("settingsMenu:crouchToggleInfo")
+        }), (0, Us.jsx)(os.b, {
+          label: ss("settingsMenu:hideUiToggle"),
+          checked: qs.hideUiIsToggle,
+          onClick: ss => {
+            zs.d.setClientEscMenuOptions({
+              hideUiIsToggle: ss
             })
           },
-          circleInfoText: FF("settingsMenu:hideUiToggleInfo")
-        }), "mouseOnly" !== (0, kF.d)() && (0, RF.jsx)(QF.h, {
-          name: FF("settingsMenu:touchscreenSensitivity"),
+          circleInfoText: ss("settingsMenu:hideUiToggleInfo")
+        }), "mouseOnly" !== (0, ds.c)() && (0, Us.jsx)(os.e, {
+          name: ss("settingsMenu:touchscreenSensitivity"),
           min: 1,
           max: 900,
           step: 1,
-          initValue: IF.touchscreenSensitivity,
-          onChange: FF => {
-            rF.c.setClientEscMenuOptions({
-              touchscreenSensitivity: FF
+          initValue: qs.touchscreenSensitivity,
+          onChange: ss => {
+            zs.d.setClientEscMenuOptions({
+              touchscreenSensitivity: ss
             })
           }
-        }), !(0, GF.isMobile)() && (0, RF.jsx)(QF.h, {
-          name: FF("settingsMenu:mouseSensitivity"),
+        }), !(0, Xs.isMobile)() && (0, Us.jsx)(os.e, {
+          name: ss("settingsMenu:mouseSensitivity"),
           min: 1,
           max: 200,
           step: 1,
-          initValue: IF.mouseSensitivity,
-          onChange: FF => {
-            rF.c.setClientEscMenuOptions({
-              mouseSensitivity: FF
+          initValue: qs.mouseSensitivity,
+          onChange: ss => {
+            zs.d.setClientEscMenuOptions({
+              mouseSensitivity: ss
             })
           }
-        }), !(0, GF.isMobile)() && (0, RF.jsxs)("div", {
+        }), !(0, Xs.isMobile)() && (0, Us.jsxs)("div", {
           className: "ControlsContainer",
-          children: [(0, RF.jsx)("div", {
+          children: [(0, Us.jsx)("div", {
             className: "SliderText",
-            children: FF("settingsMenu:keyBindings")
-          }), AF.f.map((cF => (0, RF.jsx)(UI, {
-            title: FF(cF.name.translationKey, cF.name.params),
-            defaultOpen: AF.i.has(cF.id),
-            children: cF.actions.map((FF => (0, RF.jsx)(hI, {
-              noaAction: FF,
-              forceUpdate: tF,
-              clashesWith: cF.clashesWith,
-              showPadGlyph: pF
-            }, FF)))
-          }, cF.name.translationKey))), (0, RF.jsx)(oF.J, {
+            children: ss("settingsMenu:keyBindings")
+          }), Ys.h.map((Ms => (0, Us.jsx)(Cq, {
+            title: ss(Ms.name.translationKey, Ms.name.params),
+            defaultOpen: Ys.l.has(Ms.id),
+            children: Ms.actions.map((ss => (0, Us.jsx)(eq, {
+              noaAction: ss,
+              forceUpdate: Zs,
+              clashesWith: Ms.clashesWith,
+              showPadGlyph: Qs
+            }, ss)))
+          }, Ms.name.translationKey))), (0, Us.jsx)(Fs.J, {
             className: "ResetBindingsButton",
             onClick: () => {
-              (0, AF.z)(), tF()
+              (0, Ys.H)(), Zs()
             },
-            children: FF("controls:resetBindings")
+            children: ss("controls:resetBindings")
           })]
         })]
       })
     }
 
-    function UI(FF) {
+    function Cq(ss) {
       let {
-        title: cF,
-        defaultOpen: IF,
-        children: KF
-      } = FF;
-      const [AF, uF] = (0, sF.useState)(IF);
-      return (0, RF.jsxs)("div", {
-        className: bF()("ControlsSection", {
-          Collapsed: !AF
+        title: Ms,
+        defaultOpen: qs,
+        children: Ps
+      } = ss;
+      const [Ys, bs] = (0, as.useState)(qs);
+      return (0, Us.jsxs)("div", {
+        className: vs()("ControlsSection", {
+          Collapsed: !Ys
         }),
-        children: [(0, RF.jsxs)("div", {
+        children: [(0, Us.jsxs)("div", {
           className: "ControlsSectionHeader",
           "data-pad-focusable": !0,
           onClick: () => {
-            uF(!AF)
+            bs(!Ys)
           },
-          children: [(0, RF.jsx)("div", {
+          children: [(0, Us.jsx)("div", {
             className: "ControlsSectionTitle",
-            children: cF
-          }), (0, RF.jsx)("div", {
+            children: Ms
+          }), (0, Us.jsx)("div", {
             className: "ControlsSectionChevron",
             children: "\u25be"
           })]
-        }), AF && (0, RF.jsx)("div", {
+        }), Ys && (0, Us.jsx)("div", {
           className: "ControlsSectionRows",
-          children: KF
+          children: Ps
         })]
       })
     }
 
-    function hI(FF) {
+    function eq(ss) {
       let {
-        noaAction: cF,
-        forceUpdate: IF,
-        clashesWith: iF,
-        showPadGlyph: rF
-      } = FF;
+        noaAction: Ms,
+        forceUpdate: qs,
+        clashesWith: gs,
+        showPadGlyph: zs
+      } = ss;
       const {
-        t: GF
-      } = (0, KF.F)(), kF = (0, JF.e)(cF), [QF, YF] = (0, sF.useState)(!1), [zF, SF] = (0, sF.useState)("controls:clickToEnterNewBinding"), [VF, tF] = (0, sF.useState)(null), [pF, fF] = (0, sF.useState)(null), MF = (0, sF.useRef)(null);
-      (0, sF.useEffect)((() => {
-        QF && MF.current && MF.current.focus()
-      }), [QF]);
-      const eF = AF.u[cF].filter((FF => uF.k[FF]));
-      let DF = null;
-      const LF = [],
-        CF = iF.flatMap((FF => {
-          var cF, IF;
-          return null !== (cF = null === (IF = AF.f.find((cF => cF.id === FF))) || void 0 === IF ? void 0 : IF.actions) && void 0 !== cF ? cF : []
+        t: Xs
+      } = (0, Ps.H)(), ds = (0, Ds.e)(Ms), [os, Bs] = (0, as.useState)(!1), [Os, ts] = (0, as.useState)("controls:clickToEnterNewBinding"), [Gs, Zs] = (0, as.useState)(null), [Qs, Ws] = (0, as.useState)(null), Es = (0, as.useRef)(null);
+      (0, as.useEffect)((() => {
+        os && Es.current && Es.current.focus()
+      }), [os]);
+      const cs = Ys.z[Ms].filter((ss => bs.g[ss]));
+      let Ss = null;
+      const ps = [],
+        Hs = gs.flatMap((ss => {
+          var Ms, qs;
+          return null !== (Ms = null === (qs = Ys.h.find((Ms => Ms.id === ss))) || void 0 === qs ? void 0 : qs.actions) && void 0 !== Ms ? Ms : []
         }));
-      for (const KF of CF) {
-        if (KF === cF) continue;
-        const FF = AF.u[KF];
-        for (const cF of FF) eF.includes(cF) && LF.push(GF(AF.v[KF].translationKey, AF.v[KF].params))
+      for (const Ps of Hs) {
+        if (Ps === Ms) continue;
+        const ss = Ys.z[Ps];
+        for (const Ms of ss) cs.includes(Ms) && ps.push(Xs(Ys.A[Ps].translationKey, Ys.A[Ps].params))
       }
-      LF.length > 0 && (DF = GF("controls:sharedBindingsWarning") + " ", DF += LF.join(", "));
-      const xF = () => {
-          YF(!1), tF(null), SF("controls:clickToEnterNewBinding"), fF(null)
+      ps.length > 0 && (Ss = Xs("controls:sharedBindingsWarning") + " ", Ss += ps.join(", "));
+      const Ks = () => {
+          Bs(!1), Zs(null), ts("controls:clickToEnterNewBinding"), Ws(null)
         },
-        aF = () => "BindingInput_" + cF;
-      return (0, RF.jsxs)("div", {
-        className: bF()("ControlRow", {
-          WarningBorder: null !== DF
+        ns = () => "BindingInput_" + Ms;
+      return (0, Us.jsxs)("div", {
+        className: vs()("ControlRow", {
+          WarningBorder: null !== Ss
         }),
-        children: [(0, RF.jsxs)("div", {
+        children: [(0, Us.jsxs)("div", {
           className: "ControlRowInner",
-          children: [(0, RF.jsxs)("div", {
+          children: [(0, Us.jsxs)("div", {
             className: "ControlName",
-            children: [GF(AF.v[cF].translationKey, AF.v[cF].params), rF && kF && (0, RF.jsx)(BF.c, {
-              glyph: kF,
+            children: [Xs(Ys.A[Ms].translationKey, Ys.A[Ms].params), zs && ds && (0, Us.jsx)(is.b, {
+              glyph: ds,
               className: "ControlPadGlyph"
             })]
-          }), (0, RF.jsxs)("div", {
+          }), (0, Us.jsxs)("div", {
             className: "ControlBindingsContainer",
-            children: [(0, RF.jsxs)("div", {
+            children: [(0, Us.jsxs)("div", {
               className: "ControlBindingsList",
-              children: [eF.map((FF => (0, RF.jsxs)("div", {
+              children: [cs.map((ss => (0, Us.jsxs)("div", {
                 className: "ControlBinding",
-                children: [(0, RF.jsx)("div", {
-                  children: (0, AF.l)(FF)
-                }), (0, RF.jsx)("div", {
+                children: [(0, Us.jsx)("div", {
+                  children: (0, Ys.q)(ss)
+                }), (0, Us.jsx)("div", {
                   className: "ControlBindingRemoveIcon",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    const KF = (0, AF.x)(cF, FF);
-                    KF.isError() ? fF(KF.asError().message) : fF(null), IF()
+                    const Ps = (0, Ys.D)(Ms, ss);
+                    Ps.isError() ? Ws(Ps.asError().message) : Ws(null), qs()
                   },
                   children: "\xd7"
                 })]
-              }, FF))), !QF && (0, RF.jsx)("div", {
+              }, ss))), !os && (0, Us.jsx)("div", {
                 className: "ControlBinding ControlBindingAdd",
                 onClick: () => {
-                  YF(!0), fF(null)
+                  Bs(!0), Ws(null)
                 },
-                children: (0, RF.jsx)("div", {
+                children: (0, Us.jsx)("div", {
                   className: "ControlBindingAddIcon",
                   children: "+"
                 })
               })]
-            }), QF && (0, RF.jsxs)("div", {
+            }), os && (0, Us.jsxs)("div", {
               className: "ControlBindingAddInput",
-              children: [(0, RF.jsxs)("div", {
+              children: [(0, Us.jsxs)("div", {
                 className: "InputContainer",
-                children: [(0, RF.jsx)("div", {
+                children: [(0, Us.jsx)("div", {
                   className: "InputOverlay",
-                  children: VF ? (0, AF.l)(VF) : (0, RF.jsx)("div", {
+                  children: Gs ? (0, Ys.q)(Gs) : (0, Us.jsx)("div", {
                     className: "InputOverlayPlaceholder",
-                    children: GF(zF)
+                    children: Xs(Os)
                   })
-                }), (0, RF.jsx)("input", {
-                  ref: MF,
-                  id: aF(),
+                }), (0, Us.jsx)("input", {
+                  ref: Es,
+                  id: ns(),
                   "data-pad-no-osk": !0,
                   defaultValue: "",
-                  onKeyDown: FF => {
-                    if ("Escape" === FF.code) return xF(), FF.preventDefault(), void FF.stopPropagation();
-                    const cF = FF.code;
-                    uF.e.includes(cF) ? (fF(null), tF(cF)) : (fF("controls:keyIsReserved"), tF(null)), FF.preventDefault(), FF.stopPropagation()
+                  onKeyDown: ss => {
+                    if ("Escape" === ss.code) return Ks(), ss.preventDefault(), void ss.stopPropagation();
+                    const Ms = ss.code;
+                    bs.c.includes(Ms) ? (Ws(null), Zs(Ms)) : (Ws("controls:keyIsReserved"), Zs(null)), ss.preventDefault(), ss.stopPropagation()
                   },
-                  onMouseDown: FF => {
-                    const cF = "Mouse" + (FF.button + 1);
-                    document.activeElement && document.activeElement.id === aF() ? uF.e.includes(cF) ? (fF(null), tF(cF)) : (fF("controls:keyIsReserved"), tF(null)) : SF("controls:enterNewBinding"), FF.stopPropagation()
+                  onMouseDown: ss => {
+                    const Ms = "Mouse" + (ss.button + 1);
+                    document.activeElement && document.activeElement.id === ns() ? bs.c.includes(Ms) ? (Ws(null), Zs(Ms)) : (Ws("controls:keyIsReserved"), Zs(null)) : ts("controls:enterNewBinding"), ss.stopPropagation()
                   },
                   onBlur: () => {
-                    SF("controls:clickToEnterNewBinding")
+                    ts("controls:clickToEnterNewBinding")
                   }
                 })]
-              }), (0, RF.jsx)(oF.e, {
-                onPointerDown: FF => {
-                  FF.preventDefault()
+              }), (0, Us.jsx)(Fs.c, {
+                onPointerDown: ss => {
+                  ss.preventDefault()
                 },
                 onClick: () => {
-                  (0, AF.e)(cF, VF), IF(), xF()
+                  (0, Ys.e)(Ms, Gs), qs(), Ks()
                 },
                 className: "ControlBindingAddButton",
-                disabled: null === VF,
-                children: GF("general:add")
-              }), (0, RF.jsx)("div", {
+                disabled: null === Gs,
+                children: Xs("general:add")
+              }), (0, Us.jsx)("div", {
                 className: "ControlBindingAddCancel",
                 onClick: () => {
-                  xF()
+                  Ks()
                 },
                 children: "\xd7"
               })]
-            }), pF && (0, RF.jsx)("div", {
+            }), Qs && (0, Us.jsx)("div", {
               className: "ControlBindingError",
-              children: GF(pF)
+              children: Xs(Qs)
             })]
           })]
-        }), DF && (0, RF.jsx)("div", {
+        }), Ss && (0, Us.jsx)("div", {
           className: "ControlRowWarning",
-          children: DF
+          children: Ss
         })]
       })
     }
   },
-  10886: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => uF
+  10850: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => bs
     });
-    var KF = IF(83),
-      sF = IF(1625),
-      AF = IF(1490);
-    const uF = (0, KF.forwardRef)((function(FF, cF) {
+    var Ps = qs(60),
+      as = qs(1713),
+      Ys = qs(1552);
+    const bs = (0, Ps.forwardRef)((function(ss, Ms) {
       let {
-        icon: IF,
-        title: KF,
-        sub: uF,
-        expanded: iF,
-        onClick: bF
-      } = FF;
-      return (0, AF.jsxs)("button", {
-        ref: cF,
+        icon: qs,
+        title: Ps,
+        sub: bs,
+        expanded: gs,
+        onClick: vs
+      } = ss;
+      return (0, Ys.jsxs)("button", {
+        ref: Ms,
         type: "button",
         className: "SettingBox SettingBoxFeatured FeaturedSettingsEntry",
-        "aria-expanded": iF,
-        onClick: bF,
-        children: [(0, AF.jsx)(sF.b, {
-          name: IF,
+        "aria-expanded": gs,
+        onClick: vs,
+        children: [(0, Ys.jsx)(as.c, {
+          name: qs,
           className: "FeaturedSettingsEntryIcon"
-        }), (0, AF.jsxs)("span", {
+        }), (0, Ys.jsxs)("span", {
           className: "FeaturedSettingsEntryText",
-          children: [(0, AF.jsx)("span", {
+          children: [(0, Ys.jsx)("span", {
             className: "FeaturedSettingsEntryTitle",
-            children: KF
-          }), (0, AF.jsx)("span", {
+            children: Ps
+          }), (0, Ys.jsx)("span", {
             className: "FeaturedSettingsEntrySub",
-            children: uF
+            children: bs
           })]
-        }), (0, AF.jsx)("span", {
+        }), (0, Ys.jsx)("span", {
           className: "FeaturedSettingsEntryChevron",
           children: "\u25be"
         })]
       })
     }))
   },
-  10933: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => uF
+  10894: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => bs
     });
-    var KF = IF(1294),
-      sF = IF.n(KF),
-      AF = IF(1490);
+    var Ps = qs(1345),
+      as = qs.n(Ps),
+      Ys = qs(1552);
 
-    function uF(FF) {
+    function bs(ss) {
       let {
-        label: cF,
-        value: IF,
-        swatches: KF,
-        customLabel: uF,
-        onChange: iF
-      } = FF;
-      const bF = !KF.some((FF => FF.colour === IF));
-      return (0, AF.jsxs)("div", {
+        label: Ms,
+        value: qs,
+        swatches: Ps,
+        customLabel: bs,
+        onChange: gs
+      } = ss;
+      const vs = !Ps.some((ss => ss.colour === qs));
+      return (0, Ys.jsxs)("div", {
         className: "SettingBox SettingsColourRow",
-        children: [(0, AF.jsx)("div", {
+        children: [(0, Ys.jsx)("div", {
           className: "SliderText",
-          children: cF
-        }), (0, AF.jsxs)("div", {
+          children: Ms
+        }), (0, Ys.jsxs)("div", {
           className: "SettingsSwatches",
           role: "radiogroup",
-          "aria-label": cF,
-          children: [KF.map((FF => (0, AF.jsx)("button", {
+          "aria-label": Ms,
+          children: [Ps.map((ss => (0, Ys.jsx)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": FF.colour === IF,
-            "aria-label": FF.label,
+            "aria-checked": ss.colour === qs,
+            "aria-label": ss.label,
             "data-pad-focusable": !0,
-            className: sF()("SettingsSwatch", {
-              Selected: FF.colour === IF
+            className: as()("SettingsSwatch", {
+              Selected: ss.colour === qs
             }),
             style: {
-              background: FF.colour
+              background: ss.colour
             },
             onClick: () => {
-              iF(FF.colour)
+              gs(ss.colour)
             }
-          }, FF.colour))), (0, AF.jsx)("label", {
-            className: sF()("SettingsSwatch SettingsSwatchCustom", {
-              Selected: bF
+          }, ss.colour))), (0, Ys.jsx)("label", {
+            className: as()("SettingsSwatch SettingsSwatchCustom", {
+              Selected: vs
             }),
-            style: bF ? {
-              background: IF
+            style: vs ? {
+              background: qs
             } : void 0,
-            title: uF,
+            title: bs,
             "data-pad-focusable": !0,
-            children: (0, AF.jsx)("input", {
+            children: (0, Ys.jsx)("input", {
               type: "color",
-              "aria-label": uF,
-              value: IF,
-              onChange: FF => {
-                iF(FF.target.value)
+              "aria-label": bs,
+              value: qs,
+              onChange: ss => {
+                gs(ss.target.value)
               }
             })
           })]
@@ -3362,317 +3362,317 @@ export const modules = {
       })
     }
   },
-  10926: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => sF
+  10885: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => as
     });
-    var KF = IF(83);
+    var Ps = qs(60);
 
-    function sF(FF, cF) {
-      (0, KF.useEffect)((() => {
-        var IF;
-        null === (IF = FF.current) || void 0 === IF || IF.toggleAttribute("inert", cF)
-      }), [FF, cF])
+    function as(ss, Ms) {
+      (0, Ps.useEffect)((() => {
+        var qs;
+        null === (qs = ss.current) || void 0 === qs || qs.toggleAttribute("inert", Ms)
+      }), [ss, Ms])
     }
   },
-  10668: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => JF,
-      f: () => BF,
-      g: () => rF,
-      h: () => SF,
-      l: () => VF,
-      n: () => kF
+  10615: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Ds,
+      e: () => is,
+      i: () => zs,
+      m: () => ts,
+      q: () => Gs,
+      r: () => ds
     });
-    var KF = IF(1945),
-      sF = IF(2032);
-    const AF = FF => FF >= 56320 && FF <= 57343,
-      uF = FF => FF >= 55296 && FF <= 56319,
-      iF = (FF, cF) => cF >= 2 && AF(FF.charCodeAt(cF - 1)) && uF(FF.charCodeAt(cF - 2)) ? cF - 2 : Math.max(0, cF - 1),
-      bF = (FF, cF) => {
-        let IF;
-        var KF, sF;
-        return IF = FF.start !== FF.end ? cF < 0 ? FF.start : FF.end : cF < 0 ? iF(FF.value, FF.start) : (KF = FF.value, (sF = FF.start) + 1 < KF.length && uF(KF.charCodeAt(sF)) && AF(KF.charCodeAt(sF + 1)) ? sF + 2 : Math.min(KF.length, sF + 1)), {
-          value: FF.value,
-          start: IF,
-          end: IF
+    var Ps = qs(2036),
+      as = qs(2117);
+    const Ys = ss => ss >= 56320 && ss <= 57343,
+      bs = ss => ss >= 55296 && ss <= 56319,
+      gs = (ss, Ms) => Ms >= 2 && Ys(ss.charCodeAt(Ms - 1)) && bs(ss.charCodeAt(Ms - 2)) ? Ms - 2 : Math.max(0, Ms - 1),
+      vs = (ss, Ms) => {
+        let qs;
+        var Ps, as;
+        return qs = ss.start !== ss.end ? Ms < 0 ? ss.start : ss.end : Ms < 0 ? gs(ss.value, ss.start) : (Ps = ss.value, (as = ss.start) + 1 < Ps.length && bs(Ps.charCodeAt(as)) && Ys(Ps.charCodeAt(as + 1)) ? as + 2 : Math.min(Ps.length, as + 1)), {
+          value: ss.value,
+          start: qs,
+          end: qs
         }
       },
-      oF = ["text", "search", "url", "email", "tel", "password", "number"],
-      rF = FF => !(!(0, sF.c)(FF) || FF.isContentEditable || FF.hasAttribute("data-pad-no-osk")) && (FF instanceof HTMLTextAreaElement || FF instanceof HTMLInputElement && oF.includes(FF.type)),
-      GF = FF => null !== FF.selectionStart,
-      kF = FF => {
-        var cF, IF;
+      Fs = ["text", "search", "url", "email", "tel", "password", "number"],
+      zs = ss => !(!(0, as.e)(ss) || ss.isContentEditable || ss.hasAttribute("data-pad-no-osk")) && (ss instanceof HTMLTextAreaElement || ss instanceof HTMLInputElement && Fs.includes(ss.type)),
+      Xs = ss => null !== ss.selectionStart,
+      ds = ss => {
+        var Ms, qs;
         const {
-          value: KF
-        } = FF;
+          value: Ps
+        } = ss;
         return {
-          value: KF,
-          start: null !== (cF = FF.selectionStart) && void 0 !== cF ? cF : KF.length,
-          end: null !== (IF = FF.selectionEnd) && void 0 !== IF ? IF : KF.length
+          value: Ps,
+          start: null !== (Ms = ss.selectionStart) && void 0 !== Ms ? Ms : Ps.length,
+          end: null !== (qs = ss.selectionEnd) && void 0 !== qs ? qs : Ps.length
         }
       },
-      QF = (FF, cF, IF) => {
-        if (FF.readOnly) return;
-        const sF = FF instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
-        Object.getOwnPropertyDescriptor(sF, "value").set.call(FF, cF.value), GF(FF) && FF.setSelectionRange(cF.start, cF.end), (0, KF.i)(FF, new InputEvent("input", {
+      os = (ss, Ms, qs) => {
+        if (ss.readOnly) return;
+        const as = ss instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+        Object.getOwnPropertyDescriptor(as, "value").set.call(ss, Ms.value), Xs(ss) && ss.setSelectionRange(Ms.start, Ms.end), (0, Ps.c)(ss, new InputEvent("input", {
           bubbles: !0,
-          inputType: IF
+          inputType: qs
         }))
       };
-    let YF = !1;
-    const zF = (FF, cF) => !!document.execCommand(FF, !1, cF) || (YF || (YF = !0, console.warn(`execCommand("${FF}") failed; the on-screen keyboard is setting the value directly`)), !1),
-      BF = (FF, cF) => {
-        zF("insertText", cF) || QF(FF, function(FF, cF) {
-          let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-          const KF = FF.value.slice(0, FF.start),
-            sF = FF.value.slice(FF.end);
-          let AF = IF < 0 ? cF.length : Math.max(0, IF - KF.length - sF.length);
-          AF > 0 && AF < cF.length && uF(cF.charCodeAt(AF - 1)) && AF--;
-          const iF = cF.slice(0, AF),
-            bF = KF.length + iF.length;
+    let Bs = !1;
+    const Os = (ss, Ms) => !!document.execCommand(ss, !1, Ms) || (Bs || (Bs = !0, console.warn(`execCommand("${ss}") failed; the on-screen keyboard is setting the value directly`)), !1),
+      is = (ss, Ms) => {
+        Os("insertText", Ms) || os(ss, function(ss, Ms) {
+          let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+          const Ps = ss.value.slice(0, ss.start),
+            as = ss.value.slice(ss.end);
+          let Ys = qs < 0 ? Ms.length : Math.max(0, qs - Ps.length - as.length);
+          Ys > 0 && Ys < Ms.length && bs(Ms.charCodeAt(Ys - 1)) && Ys--;
+          const gs = Ms.slice(0, Ys),
+            vs = Ps.length + gs.length;
           return {
-            value: KF + iF + sF,
-            start: bF,
-            end: bF
+            value: Ps + gs + as,
+            start: vs,
+            end: vs
           }
-        }(kF(FF), cF, FF.maxLength), "insertText")
+        }(ds(ss), Ms, ss.maxLength), "insertText")
       },
-      JF = FF => {
-        zF("delete") || QF(FF, (FF => {
-          const cF = FF.start === FF.end ? iF(FF.value, FF.start) : FF.start;
+      Ds = ss => {
+        Os("delete") || os(ss, (ss => {
+          const Ms = ss.start === ss.end ? gs(ss.value, ss.start) : ss.start;
           return {
-            value: FF.value.slice(0, cF) + FF.value.slice(FF.end),
-            start: cF,
-            end: cF
+            value: ss.value.slice(0, Ms) + ss.value.slice(ss.end),
+            start: Ms,
+            end: Ms
           }
-        })(kF(FF)), "deleteContentBackward")
+        })(ds(ss)), "deleteContentBackward")
       },
-      SF = (FF, cF) => {
-        if (!GF(FF)) return;
-        const IF = bF(kF(FF), cF);
-        FF.setSelectionRange(IF.start, IF.end)
+      ts = (ss, Ms) => {
+        if (!Xs(ss)) return;
+        const qs = vs(ds(ss), Ms);
+        ss.setSelectionRange(qs.start, qs.end)
       },
-      VF = FF => {
-        GF(FF) && 0 === FF.selectionStart && 0 === FF.selectionEnd && FF.setSelectionRange(FF.value.length, FF.value.length)
+      Gs = ss => {
+        Xs(ss) && 0 === ss.selectionStart && 0 === ss.selectionEnd && ss.setSelectionRange(ss.value.length, ss.value.length)
       }
   },
-  10837: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => bF
+  10798: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => vs
     });
-    var KF = IF(26),
-      sF = IF(2618),
-      AF = IF(1590),
-      uF = IF(1649),
-      iF = IF(5523);
-    const bF = async () => {
-      if ((0, uF.h)()) {
-        if (!0 !== await AF.NotificationProvider.showPromptPopup({
+    var Ps = qs(25),
+      as = qs(2685),
+      Ys = qs(1666),
+      bs = qs(1740),
+      gs = qs(5550);
+    const vs = async () => {
+      if ((0, bs.n)()) {
+        if (!0 !== await Ys.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             destructive: !0
-          }).getResult() || "inGame" !== KF.c.get("gameState")) return
+          }).getResult() || "inGame" !== Ps.d.get("gameState")) return
       }
-      const FF = await (0, iF.d)();
-      "stay" !== FF && "inGame" === KF.c.get("gameState") && ("save" === FF && (0, iF.i)(), (0, sF.i)())
+      const ss = await (0, gs.c)();
+      "stay" !== ss && "inGame" === Ps.d.get("gameState") && ("save" === ss && (0, gs.j)(), (0, as.d)())
     }
   },
-  10842: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => bF,
-      d: () => AF,
-      h: () => uF,
-      i: () => sF,
-      m: () => iF
+  10806: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => vs,
+      c: () => Ys,
+      d: () => bs,
+      e: () => as,
+      i: () => gs
     });
-    var KF = IF(2338);
-    const sF = "controllerPadShopOpen",
-      AF = FF => KF.n.includes(FF),
-      uF = FF => Object.values(FF).some((FF => !1 !== FF.canBuy && !FF.isRewardedAd)),
-      iF = (FF, cF, IF) => {
-        var KF, sF, uF, iF;
-        const bF = FF.filter((FF => !AF(FF))),
-          oF = null !== cF && FF.includes(cF) ? cF : null;
-        return null !== oF && !AF(oF) && IF(oF) ? oF : null !== (KF = null !== (sF = null !== (uF = null !== (iF = bF.find(IF)) && void 0 !== iF ? iF : bF[0]) && void 0 !== uF ? uF : oF) && void 0 !== sF ? sF : FF[0]) && void 0 !== KF ? KF : null
+    var Ps = qs(2409);
+    const as = "controllerPadShopOpen",
+      Ys = ss => Ps.m.includes(ss),
+      bs = ss => Object.values(ss).some((ss => !1 !== ss.canBuy && !ss.isRewardedAd)),
+      gs = (ss, Ms, qs) => {
+        var Ps, as, bs, gs;
+        const vs = ss.filter((ss => !Ys(ss))),
+          Fs = null !== Ms && ss.includes(Ms) ? Ms : null;
+        return null !== Fs && !Ys(Fs) && qs(Fs) ? Fs : null !== (Ps = null !== (as = null !== (bs = null !== (gs = vs.find(qs)) && void 0 !== gs ? gs : vs[0]) && void 0 !== bs ? bs : Fs) && void 0 !== as ? as : ss[0]) && void 0 !== Ps ? Ps : null
       },
-      bF = FF => FF.userInput || FF.isRewardedAd || "boolean" === typeof FF.isSelected ? null : JSON.stringify([FF.image, FF.cost, FF.currency, FF.amount, FF.customTitle, FF.buyButtonText, FF.description, FF.canBuy])
+      vs = ss => ss.userInput || ss.isRewardedAd || "boolean" === typeof ss.isSelected ? null : JSON.stringify([ss.image, ss.cost, ss.currency, ss.amount, ss.customTitle, ss.buyButtonText, ss.description, ss.canBuy])
   },
-  10863: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => oF,
-      f: () => rF
+  10821: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Fs,
+      g: () => zs
     });
-    var KF = IF(83),
-      sF = IF(1710),
-      AF = IF(2293),
-      uF = IF(1661),
-      iF = IF(1685),
-      bF = IF(1490);
-    const oF = () => {
-        const FF = (0, uF.r)();
-        if ((0, KF.useEffect)((() => {
-            (0, uF.k)()
-          }), []), !FF) return null;
+    var Ps = qs(60),
+      as = qs(1777),
+      Ys = qs(2372),
+      bs = qs(1755),
+      gs = qs(1768),
+      vs = qs(1552);
+    const Fs = () => {
+        const ss = (0, bs.p)();
+        if ((0, Ps.useEffect)((() => {
+            (0, bs.k)()
+          }), []), !ss) return null;
         const {
-          ControllerCategory: cF
-        } = FF;
-        return (0, bF.jsx)(iF.e, {
-          children: (0, bF.jsx)(cF, {})
+          ControllerCategory: Ms
+        } = ss;
+        return (0, vs.jsx)(gs.b, {
+          children: (0, vs.jsx)(Ms, {})
         })
       },
-      rF = () => {
-        var FF;
-        const cF = (0, uF.r)(),
-          [, IF] = (0, KF.useReducer)((FF => FF + 1), 0);
-        return (0, sF.e)(AF.d, IF), null !== (FF = null === cF || void 0 === cF ? void 0 : cF.hasActivePad()) && void 0 !== FF && FF
+      zs = () => {
+        var ss;
+        const Ms = (0, bs.p)(),
+          [, qs] = (0, Ps.useReducer)((ss => ss + 1), 0);
+        return (0, as.f)(Ys.c, qs), null !== (ss = null === Ms || void 0 === Ms ? void 0 : Ms.hasActivePad()) && void 0 !== ss && ss
       }
   },
-  10658: (FF, cF, IF) => {
-    IF.d(cF, {
-      C: () => MF,
-      G: () => oF,
-      J: () => DF,
-      L: () => pF,
-      P: () => fF,
-      R: () => BF,
-      V: () => bF,
-      Z: () => rF,
-      c: () => JF,
-      g: () => eF,
-      k: () => RF,
-      n: () => tF,
-      p: () => YF,
-      t: () => zF,
-      w: () => kF,
-      y: () => QF
+  10601: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      A: () => Fs,
+      E: () => Ss,
+      H: () => Qs,
+      L: () => Ws,
+      O: () => is,
+      S: () => vs,
+      T: () => zs,
+      c: () => Ds,
+      d: () => cs,
+      f: () => Us,
+      j: () => Zs,
+      k: () => Bs,
+      l: () => Os,
+      p: () => ds,
+      t: () => os,
+      x: () => Es
     });
-    var KF = IF(34),
-      sF = IF(1945),
-      AF = IF(10665),
-      uF = IF(10668),
-      iF = IF(3694);
-    const bF = FF => (0, uF.g)(FF),
-      oF = FF => {
-        const cF = FF.getBoundingClientRect();
+    var Ps = qs(28),
+      as = qs(2036),
+      Ys = qs(10609),
+      bs = qs(10615),
+      gs = qs(3748);
+    const vs = ss => (0, bs.i)(ss),
+      Fs = ss => {
+        const Ms = ss.getBoundingClientRect();
         return {
-          x: cF.left + cF.width / 2,
-          y: cF.top + cF.height / 2
+          x: Ms.left + Ms.width / 2,
+          y: Ms.top + Ms.height / 2
         }
       },
-      rF = (FF, cF, IF) => ({
+      zs = (ss, Ms, qs) => ({
         bubbles: !0,
         cancelable: !0,
         composed: !0,
         view: window,
-        clientX: FF.x,
-        clientY: FF.y,
-        screenX: FF.x,
-        screenY: FF.y,
-        button: cF,
-        buttons: IF,
+        clientX: ss.x,
+        clientY: ss.y,
+        screenX: ss.x,
+        screenY: ss.y,
+        button: Ms,
+        buttons: qs,
         pointerId: 1,
         pointerType: "mouse",
         isPrimary: !0
       }),
-      GF = (FF, cF) => {
-        (0, sF.i)(FF, cF)
+      Xs = (ss, Ms) => {
+        (0, as.c)(ss, Ms)
       },
-      kF = function(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const KF = 0 === IF ? 1 : 2;
-        GF(FF, new PointerEvent("pointerdown", rF(cF, IF, KF))), GF(FF, new MouseEvent("mousedown", rF(cF, IF, KF)))
+      ds = function(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const Ps = 0 === qs ? 1 : 2;
+        Xs(ss, new PointerEvent("pointerdown", zs(Ms, qs, Ps))), Xs(ss, new MouseEvent("mousedown", zs(Ms, qs, Ps)))
       },
-      QF = function(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        GF(FF, new PointerEvent("pointerup", rF(cF, IF, 0))), GF(FF, new MouseEvent("mouseup", rF(cF, IF, 0)))
+      os = function(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        Xs(ss, new PointerEvent("pointerup", zs(Ms, qs, 0))), Xs(ss, new MouseEvent("mouseup", zs(Ms, qs, 0)))
       },
-      YF = function(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        kF(FF, cF, IF), QF(FF, cF, IF), GF(FF, 0 === IF ? new MouseEvent("click", rF(cF, 0, 0)) : new MouseEvent("contextmenu", rF(cF, 2, 0)))
+      Bs = function(ss, Ms) {
+        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        ds(ss, Ms, qs), os(ss, Ms, qs), Xs(ss, 0 === qs ? new MouseEvent("click", zs(Ms, 0, 0)) : new MouseEvent("contextmenu", zs(Ms, 2, 0)))
       },
-      zF = function(FF, cF, IF) {
+      Os = function(ss, Ms, qs) {
         let {
-          leaveBelow: KF = null,
-          enterBelow: sF = null
+          leaveBelow: Ps = null,
+          enterBelow: as = null
         } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        if (FF !== cF) {
-          if (null !== FF && void 0 !== FF && FF.isConnected) {
-            const sF = {
-              ...rF(IF, 0, 0),
-              relatedTarget: cF
+        if (ss !== Ms) {
+          if (null !== ss && void 0 !== ss && ss.isConnected) {
+            const as = {
+              ...zs(qs, 0, 0),
+              relatedTarget: Ms
             };
-            GF(FF, new PointerEvent("pointerout", sF)), GF(FF, new MouseEvent("mouseout", sF));
-            const AF = FF => !!cF && FF.contains(cF) || !!KF && FF.contains(KF);
-            for (let cF = FF; cF && !AF(cF); cF = cF.parentElement) GF(cF, new PointerEvent("pointerleave", {
-              ...sF,
+            Xs(ss, new PointerEvent("pointerout", as)), Xs(ss, new MouseEvent("mouseout", as));
+            const Ys = ss => !!Ms && ss.contains(Ms) || !!Ps && ss.contains(Ps);
+            for (let Ms = ss; Ms && !Ys(Ms); Ms = Ms.parentElement) Xs(Ms, new PointerEvent("pointerleave", {
+              ...as,
               bubbles: !1
-            })), GF(cF, new MouseEvent("mouseleave", {
-              ...sF,
+            })), Xs(Ms, new MouseEvent("mouseleave", {
+              ...as,
               bubbles: !1
             }))
           }
-          if (cF) {
-            const KF = {
-              ...rF(IF, 0, 0),
-              relatedTarget: FF
+          if (Ms) {
+            const Ps = {
+              ...zs(qs, 0, 0),
+              relatedTarget: ss
             };
-            GF(cF, new PointerEvent("pointerover", KF)), GF(cF, new MouseEvent("mouseover", KF));
-            const AF = [],
-              uF = cF => !(null === FF || void 0 === FF || !FF.isConnected) && cF.contains(FF) || !!sF && cF.contains(sF);
-            for (let FF = cF; FF && !uF(FF); FF = FF.parentElement) AF.push(FF);
-            for (const FF of AF.reverse()) GF(FF, new PointerEvent("pointerenter", {
-              ...KF,
+            Xs(Ms, new PointerEvent("pointerover", Ps)), Xs(Ms, new MouseEvent("mouseover", Ps));
+            const Ys = [],
+              bs = Ms => !(null === ss || void 0 === ss || !ss.isConnected) && Ms.contains(ss) || !!as && Ms.contains(as);
+            for (let ss = Ms; ss && !bs(ss); ss = ss.parentElement) Ys.push(ss);
+            for (const ss of Ys.reverse()) Xs(ss, new PointerEvent("pointerenter", {
+              ...Ps,
               bubbles: !1
-            })), GF(FF, new MouseEvent("mouseenter", {
-              ...KF,
+            })), Xs(ss, new MouseEvent("mouseenter", {
+              ...Ps,
               bubbles: !1
             }));
-            GF(cF, new PointerEvent("pointermove", rF(IF, 0, 0))), GF(cF, new MouseEvent("mousemove", rF(IF, 0, 0)))
+            Xs(Ms, new PointerEvent("pointermove", zs(qs, 0, 0))), Xs(Ms, new MouseEvent("mousemove", zs(qs, 0, 0)))
           }
-        } else cF && (GF(cF, new PointerEvent("pointermove", rF(IF, 0, 0))), GF(cF, new MouseEvent("mousemove", rF(IF, 0, 0))))
+        } else Ms && (Xs(Ms, new PointerEvent("pointermove", zs(qs, 0, 0))), Xs(Ms, new MouseEvent("mousemove", zs(qs, 0, 0))))
       },
-      BF = FF => {
-        KF.k.YG(AF.f, FF)
+      is = ss => {
+        Ps.l.ez(Ys.h, ss)
       },
-      JF = FF => {
-        if (bF(FF)) return void BF(FF);
-        const cF = FF.hasAttribute("data-pad-focusable") ? FF.querySelector("a[href]") : null,
-          IF = null !== cF && void 0 !== cF ? cF : FF;
-        YF(IF, oF(IF))
+      Ds = ss => {
+        if (vs(ss)) return void is(ss);
+        const Ms = ss.hasAttribute("data-pad-focusable") ? ss.querySelector("a[href]") : null,
+          qs = null !== Ms && void 0 !== Ms ? Ms : ss;
+        Bs(qs, Fs(qs))
       },
-      SF = ".Dropdown-root.is-open",
-      VF = FF => {
-        const cF = FF.querySelector(".Dropdown-control");
-        return JF(cF), cF
+      ts = ".Dropdown-root.is-open",
+      Gs = ss => {
+        const Ms = ss.querySelector(".Dropdown-control");
+        return Ds(Ms), Ms
       },
-      tF = FF => {
-        var cF;
-        const IF = null !== (cF = FF.closest(SF)) && void 0 !== cF ? cF : FF.querySelector(SF);
-        return IF ? VF(IF) : null
+      Zs = ss => {
+        var Ms;
+        const qs = null !== (Ms = ss.closest(ts)) && void 0 !== Ms ? Ms : ss.querySelector(ts);
+        return qs ? Gs(qs) : null
       },
-      RF = FF => {
-        for (const cF of document.querySelectorAll(SF)) cF.contains(FF) || VF(cF)
+      Us = ss => {
+        for (const Ms of document.querySelectorAll(ts)) Ms.contains(ss) || Gs(Ms)
       },
-      pF = FF => null !== FF.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
-      fF = FF => {
-        const cF = FF ? document.elementFromPoint(FF.x, FF.y) : null;
-        return !(null === cF || void 0 === cF || !cF.closest("[data-pad-repeat]"))
+      Qs = ss => null !== ss.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
+      Ws = ss => {
+        const Ms = ss ? document.elementFromPoint(ss.x, ss.y) : null;
+        return !(null === Ms || void 0 === Ms || !Ms.closest("[data-pad-repeat]"))
       },
-      MF = FF => {
-        var cF;
-        return null !== (cF = [...FF.querySelectorAll("[data-pad-back]")].find(iF.n)) && void 0 !== cF ? cF : null
+      Es = ss => {
+        var Ms;
+        return null !== (Ms = [...ss.querySelectorAll("[data-pad-back]")].find(gs.n)) && void 0 !== Ms ? Ms : null
       },
-      eF = FF => {
-        const cF = MF(FF);
-        return !!cF && (JF(cF), !0)
+      cs = ss => {
+        const Ms = Es(ss);
+        return !!Ms && (Ds(Ms), !0)
       },
-      DF = FF => {
-        var cF, IF, KF, sF;
-        return null !== (cF = null !== (IF = null !== (KF = FF.getAttribute("data-pad-key")) && void 0 !== KF ? KF : FF.getAttribute("href")) && void 0 !== IF ? IF : null === (sF = FF.querySelector("a[href]")) || void 0 === sF ? void 0 : sF.getAttribute("href")) && void 0 !== cF ? cF : null
+      Ss = ss => {
+        var Ms, qs, Ps, as;
+        return null !== (Ms = null !== (qs = null !== (Ps = ss.getAttribute("data-pad-key")) && void 0 !== Ps ? Ps : ss.getAttribute("href")) && void 0 !== qs ? qs : null === (as = ss.querySelector("a[href]")) || void 0 === as ? void 0 : as.getAttribute("href")) && void 0 !== Ms ? Ms : null
       }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

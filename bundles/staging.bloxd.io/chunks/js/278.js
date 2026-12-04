@@ -1,508 +1,508 @@
 export const id = 278;
 export const ids = [278];
 export const modules = {
-  44383: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => bF
+  44492: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => vs
     });
-    var KF = IF(1294),
-      sF = IF.n(KF),
-      AF = IF(1393),
-      uF = IF(39262),
-      iF = IF(1490);
+    var Ps = qs(1345),
+      as = qs.n(Ps),
+      Ys = qs(1467),
+      bs = qs(39166),
+      gs = qs(1552);
 
-    function bF(FF) {
+    function vs(ss) {
       let {
-        view: cF,
-        className: IF
-      } = FF;
+        view: Ms,
+        className: qs
+      } = ss;
       const {
-        t: KF
-      } = (0, AF.F)(), bF = (0, uF.o)(KF, cF);
-      return null !== bF && (0, iF.jsx)("span", {
-        className: sF()("AchievementProgressNote", IF),
-        title: KF("achievements:progressLimitDetail"),
-        children: bF
+        t: Ps
+      } = (0, Ys.H)(), vs = (0, bs.p)(Ps, Ms);
+      return null !== vs && (0, gs.jsx)("span", {
+        className: as()("AchievementProgressNote", qs),
+        title: Ps("achievements:progressLimitDetail"),
+        children: vs
       })
     }
   },
-  44378: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => oF
+  44485: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => Fs
     });
-    var KF = IF(1294),
-      sF = IF.n(KF),
-      AF = IF(1393),
-      uF = IF(1625),
-      iF = IF(39262),
-      bF = IF(1490);
+    var Ps = qs(1345),
+      as = qs.n(Ps),
+      Ys = qs(1467),
+      bs = qs(1713),
+      gs = qs(39166),
+      vs = qs(1552);
 
-    function oF(FF) {
+    function Fs(ss) {
       let {
-        rarity: cF,
-        className: IF
-      } = FF;
+        rarity: Ms,
+        className: qs
+      } = ss;
       const {
-        t: KF,
-        selectedLanguage: oF
-      } = (0, AF.F)();
-      return (0, bF.jsxs)("span", {
-        className: sF()("AchievementRarityLabel", `AchievementRarity-${cF.tier}`, IF),
-        children: [(0, bF.jsx)(uF.b, {
+        t: Ps,
+        selectedLanguage: Fs
+      } = (0, Ys.H)();
+      return (0, vs.jsxs)("span", {
+        className: as()("AchievementRarityLabel", `AchievementRarity-${Ms.tier}`, qs),
+        children: [(0, vs.jsx)(bs.c, {
           name: "gem"
-        }), (0, iF.s)(KF, oF.code, cF)]
+        }), (0, gs.r)(Ps, Fs.code, Ms)]
       })
     }
   },
-  44334: (FF, cF, IF) => {
-    IF.d(cF, {
-      C: () => YF,
-      D: () => rF,
-      d: () => QF,
-      f: () => GF,
-      j: () => BF,
-      n: () => iF,
-      q: () => kF,
-      s: () => JF,
-      w: () => SF,
-      y: () => zF,
-      z: () => oF
+  44448: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      A: () => Bs,
+      D: () => zs,
+      d: () => os,
+      h: () => Xs,
+      j: () => is,
+      l: () => gs,
+      p: () => ds,
+      q: () => Ds,
+      t: () => ts,
+      w: () => Os,
+      y: () => Fs
     });
-    var KF = IF(39241),
-      sF = IF(44303),
-      AF = IF(44340);
+    var Ps = qs(39141),
+      as = qs(44405),
+      Ys = qs(44457);
 
-    function uF(FF) {
-      var cF, IF;
-      const KF = FF.filter((FF => null !== FF.unlockedAt)),
-        sF = null !== (cF = KF.at(-1)) && void 0 !== cF ? cF : FF[0],
-        AF = null !== (IF = FF.slice(null === sF.unlockedAt ? 0 : FF.indexOf(sF) + 1).find((FF => null === FF.unlockedAt))) && void 0 !== IF ? IF : null,
-        uF = KF.filter((FF => FF.toClaim));
+    function bs(ss) {
+      var Ms, qs;
+      const Ps = ss.filter((ss => null !== ss.unlockedAt)),
+        as = null !== (Ms = Ps.at(-1)) && void 0 !== Ms ? Ms : ss[0],
+        Ys = null !== (qs = ss.slice(null === as.unlockedAt ? 0 : ss.indexOf(as) + 1).find((ss => null === ss.unlockedAt))) && void 0 !== qs ? qs : null,
+        bs = Ps.filter((ss => ss.toClaim));
       return {
-        key: FF[0].key,
-        tiers: FF,
-        face: sF,
-        next: AF,
-        toClaim: uF
+        key: ss[0].key,
+        tiers: ss,
+        face: as,
+        next: Ys,
+        toClaim: bs
       }
     }
 
-    function iF(FF) {
-      if (0 === FF.toClaim.length) return null;
-      const cF = FF.toClaim.filter((FF => FF.claimableHere)),
-        IF = cF.length > 0 ? cF : FF.toClaim;
-      let KF = 0;
-      for (const sF of IF) KF += sF.xp;
+    function gs(ss) {
+      if (0 === ss.toClaim.length) return null;
+      const Ms = ss.toClaim.filter((ss => ss.claimableHere)),
+        qs = Ms.length > 0 ? Ms : ss.toClaim;
+      let Ps = 0;
+      for (const as of qs) Ps += as.xp;
       return {
-        keys: cF.map((FF => FF.key)),
-        xp: KF,
-        rewards: (0, sF.g)(IF.map((FF => FF.reward))),
-        here: cF.length > 0
+        keys: Ms.map((ss => ss.key)),
+        xp: Ps,
+        rewards: (0, as.k)(qs.map((ss => ss.reward))),
+        here: Ms.length > 0
       }
     }
 
-    function bF(FF) {
-      let cF = null;
-      for (const IF of FF.toClaim) IF.claimableHere && (null === cF || IF.unlockedAt > cF) && (cF = IF.unlockedAt);
-      return cF
+    function vs(ss) {
+      let Ms = null;
+      for (const qs of ss.toClaim) qs.claimableHere && (null === Ms || qs.unlockedAt > Ms) && (Ms = qs.unlockedAt);
+      return Ms
     }
 
-    function oF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return GF((0, AF.n)(FF, cF, IF).filter((FF => !(0, KF.cb)(FF.definition, IF))), (0, KF.V)(cF))
+    function Fs(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return Xs((0, Ys.r)(ss, Ms, qs).filter((ss => !(0, Ps.X)(ss.definition, qs))), (0, Ps.M)(Ms))
     }
 
-    function rF(FF, cF) {
-      return (0, KF._)(FF, cF).length > 0
+    function zs(ss, Ms) {
+      return (0, Ps.T)(ss, Ms).length > 0
     }
 
-    function GF(FF, cF) {
-      const IF = new Map(FF.map((FF => [FF.id, FF]))),
-        KF = new Map;
-      for (const AF of cF) {
-        const FF = AF.ids.flatMap((FF => {
-          var cF;
-          return null !== (cF = IF.get(FF)) && void 0 !== cF ? cF : []
+    function Xs(ss, Ms) {
+      const qs = new Map(ss.map((ss => [ss.id, ss]))),
+        Ps = new Map;
+      for (const Ys of Ms) {
+        const ss = Ys.ids.flatMap((ss => {
+          var Ms;
+          return null !== (Ms = qs.get(ss)) && void 0 !== Ms ? Ms : []
         }));
-        for (const cF of AF.ids) KF.set(cF, FF)
+        for (const Ms of Ys.ids) Ps.set(Ms, ss)
       }
-      const sF = [];
-      for (const AF of FF) {
-        const FF = KF.get(AF.id);
-        FF ? FF[0] === AF && sF.push(uF(FF)) : sF.push(uF([AF]))
+      const as = [];
+      for (const Ys of ss) {
+        const ss = Ps.get(Ys.id);
+        ss ? ss[0] === Ys && as.push(bs(ss)) : as.push(bs([Ys]))
       }
-      return sF
+      return as
     }
 
-    function kF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const IF = FF.scopes.filter((FF => FF !== KF.ab)),
-        sF = FF => {
-          if (FF.scope === KF.ab) return IF.length;
-          const cF = IF.indexOf(FF.scope);
-          return -1 === cF ? IF.length + 1 : cF
+    function ds(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const qs = ss.scopes.filter((ss => ss !== Ps.V)),
+        as = ss => {
+          if (ss.scope === Ps.V) return qs.length;
+          const Ms = qs.indexOf(ss.scope);
+          return -1 === Ms ? qs.length + 1 : Ms
         };
-      return FF.shown.sets.filter((FF => rF(FF, cF))).sort(((FF, cF) => sF(FF) - sF(cF)))
+      return ss.shown.sets.filter((ss => zs(ss, Ms))).sort(((ss, Ms) => as(ss) - as(Ms)))
     }
 
-    function QF(FF, cF) {
-      return FF.tiers.some((FF => FF.key === cF))
+    function os(ss, Ms) {
+      return ss.tiers.some((ss => ss.key === Ms))
     }
 
-    function YF(FF, cF) {
-      var IF;
-      return null !== (IF = FF.tiers.find((FF => FF.key === cF))) && void 0 !== IF ? IF : FF.face
+    function Bs(ss, Ms) {
+      var qs;
+      return null !== (qs = ss.tiers.find((ss => ss.key === Ms))) && void 0 !== qs ? qs : ss.face
     }
 
-    function zF(FF, cF) {
-      return FF.tiers.filter((FF => FF !== cF))
+    function Os(ss, Ms) {
+      return ss.tiers.filter((ss => ss !== Ms))
     }
 
-    function BF(FF, cF) {
-      var IF;
-      return null !== (IF = FF.find((FF => QF(FF, cF)))) && void 0 !== IF ? IF : null
+    function is(ss, Ms) {
+      var qs;
+      return null !== (qs = ss.find((ss => os(ss, Ms)))) && void 0 !== qs ? qs : null
     }
 
-    function JF(FF) {
-      var cF, IF;
-      let KF = null;
-      for (const uF of FF) {
-        var sF;
+    function Ds(ss) {
+      var Ms, qs;
+      let Ps = null;
+      for (const bs of ss) {
+        var as;
         const {
-          next: FF
-        } = uF;
-        if (!FF || !(0, AF.q)(FF)) continue;
-        const cF = null === (sF = KF) || void 0 === sF ? void 0 : sF.next;
-        (!cF || (0, AF.e)(FF, cF) < 0) && (KF = uF)
+          next: ss
+        } = bs;
+        if (!ss || !(0, Ys.w)(ss)) continue;
+        const Ms = null === (as = Ps) || void 0 === as ? void 0 : as.next;
+        (!Ms || (0, Ys.i)(ss, Ms) < 0) && (Ps = bs)
       }
-      return null !== (cF = null === (IF = KF) || void 0 === IF ? void 0 : IF.key) && void 0 !== cF ? cF : null
+      return null !== (Ms = null === (qs = Ps) || void 0 === qs ? void 0 : qs.key) && void 0 !== Ms ? Ms : null
     }
 
-    function SF(FF, cF) {
-      var IF, KF, sF, uF, iF;
-      let oF = null;
-      for (const AF of cF) {
-        const FF = bF(AF);
-        null !== FF && (null === oF || FF > oF.at) && (oF = {
-          key: AF.key,
-          at: FF
+    function ts(ss, Ms) {
+      var qs, Ps, as, bs, gs;
+      let Fs = null;
+      for (const Ys of Ms) {
+        const ss = vs(Ys);
+        null !== ss && (null === Fs || ss > Fs.at) && (Fs = {
+          key: Ys.key,
+          at: ss
         })
       }
-      if (oF) return oF.key;
-      const rF = null === (IF = cF[0]) || void 0 === IF ? void 0 : IF.face.scope,
-        GF = void 0 !== rF && FF.scopes.includes(rF) ? JF(cF) : null;
-      if (null !== GF) return GF;
-      const kF = null !== (KF = null !== (sF = null !== (uF = cF.find((FF => {
+      if (Fs) return Fs.key;
+      const zs = null === (qs = Ms[0]) || void 0 === qs ? void 0 : qs.face.scope,
+        Xs = void 0 !== zs && ss.scopes.includes(zs) ? Ds(Ms) : null;
+      if (null !== Xs) return Xs;
+      const ds = null !== (Ps = null !== (as = null !== (bs = Ms.find((ss => {
         let {
-          next: cF
-        } = FF;
-        return null !== cF && (0, AF.q)(cF)
-      }))) && void 0 !== uF ? uF : cF.find((FF => {
+          next: Ms
+        } = ss;
+        return null !== Ms && (0, Ys.w)(Ms)
+      }))) && void 0 !== bs ? bs : Ms.find((ss => {
         let {
-          next: cF
-        } = FF;
-        return null !== cF && !cF.hidden
-      }))) && void 0 !== sF ? sF : cF.find((FF => {
+          next: Ms
+        } = ss;
+        return null !== Ms && !Ms.hidden
+      }))) && void 0 !== as ? as : Ms.find((ss => {
         let {
-          next: cF
-        } = FF;
-        return null !== cF
-      }))) && void 0 !== KF ? KF : cF[0];
-      return null !== (iF = null === kF || void 0 === kF ? void 0 : kF.key) && void 0 !== iF ? iF : null
+          next: Ms
+        } = ss;
+        return null !== Ms
+      }))) && void 0 !== Ps ? Ps : Ms[0];
+      return null !== (gs = null === ds || void 0 === ds ? void 0 : ds.key) && void 0 !== gs ? gs : null
     }
   },
-  44362: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => GF,
-      g: () => QF,
-      i: () => SF,
-      k: () => BF,
-      n: () => zF,
-      q: () => YF,
-      s: () => VF
+  44470: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Xs,
+      h: () => os,
+      j: () => ts,
+      m: () => is,
+      p: () => Os,
+      r: () => Bs,
+      s: () => Gs
     });
-    var KF = IF(83),
-      sF = IF(39241),
-      AF = IF(44334),
-      uF = IF(39262),
-      iF = IF(44340);
-    const bF = 6e4,
-      oF = 60 * bF,
-      rF = 24 * oF;
+    var Ps = qs(60),
+      as = qs(39141),
+      Ys = qs(44448),
+      bs = qs(39166),
+      gs = qs(44457);
+    const vs = 6e4,
+      Fs = 60 * vs,
+      zs = 24 * Fs;
 
-    function GF(FF, cF) {
-      const IF = FF - cF;
-      return IF <= 0 ? null : IF >= rF ? {
+    function Xs(ss, Ms) {
+      const qs = ss - Ms;
+      return qs <= 0 ? null : qs >= zs ? {
         unit: "days",
-        count: Math.floor(IF / rF)
-      } : IF >= oF ? {
+        count: Math.floor(qs / zs)
+      } : qs >= Fs ? {
         unit: "hours",
-        count: Math.floor(IF / oF)
+        count: Math.floor(qs / Fs)
       } : {
         unit: "minutes",
-        count: Math.max(1, Math.floor(IF / bF))
+        count: Math.max(1, Math.floor(qs / vs))
       }
     }
 
-    function kF(FF, cF) {
-      return void 0 === FF.retiresAt || (0, sF.cb)(FF, cF) ? null : Date.parse(FF.retiresAt)
+    function ds(ss, Ms) {
+      return void 0 === ss.retiresAt || (0, as.X)(ss, Ms) ? null : Date.parse(ss.retiresAt)
     }
 
-    function QF(FF, cF) {
-      let IF = null;
-      for (const KF of FF.tiers) {
-        const FF = null === KF.unlockedAt ? kF(KF.definition, cF) : null;
-        null !== FF && (null === IF || FF < IF) && (IF = FF)
+    function os(ss, Ms) {
+      let qs = null;
+      for (const Ps of ss.tiers) {
+        const ss = null === Ps.unlockedAt ? ds(Ps.definition, Ms) : null;
+        null !== ss && (null === qs || ss < qs) && (qs = ss)
       }
-      return IF
+      return qs
     }
 
-    function YF(FF) {
-      const cF = Object.values(FF.achievements).map((FF => {
+    function Bs(ss) {
+      const Ms = Object.values(ss.achievements).map((ss => {
         let {
-          retiresAt: cF
-        } = FF;
-        return void 0 === cF ? Number.NaN : Date.parse(cF)
+          retiresAt: Ms
+        } = ss;
+        return void 0 === Ms ? Number.NaN : Date.parse(Ms)
       }));
-      return cF.length > 0 && !Number.isNaN(cF[0]) && cF.every((FF => FF === cF[0])) ? cF[0] : null
+      return Ms.length > 0 && !Number.isNaN(Ms[0]) && Ms.every((ss => ss === Ms[0])) ? Ms[0] : null
     }
 
-    function zF(FF) {
-      if (void 0 === FF.retiresAt) return null;
-      const cF = void 0 === FF.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(FF.addedAt);
-      return Math.max(cF, Date.parse(FF.retiresAt) - rF)
+    function Os(ss) {
+      if (void 0 === ss.retiresAt) return null;
+      const Ms = void 0 === ss.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(ss.addedAt);
+      return Math.max(Ms, Date.parse(ss.retiresAt) - zs)
     }
 
-    function BF(FF, cF, IF, KF) {
+    function is(ss, Ms, qs, Ps) {
       let {
-        definition: AF,
-        unlockedAt: iF
-      } = IF;
-      const bF = null === iF ? kF(AF, KF) : null,
-        oF = null === bF ? null : GF(bF, KF);
-      if (null !== oF) return (0, uF.l)(FF, cF, oF);
-      if (!(0, sF.cb)(AF, KF)) return null;
-      const rF = zF(AF);
-      return null === rF ? FF("achievements:limitedTime") : FF("achievements:limitedTimeOn", {
-        date: (0, uF.d)(cF, rF)
+        definition: Ys,
+        unlockedAt: gs
+      } = qs;
+      const vs = null === gs ? ds(Ys, Ps) : null,
+        Fs = null === vs ? null : Xs(vs, Ps);
+      if (null !== Fs) return (0, bs.l)(ss, Ms, Fs);
+      if (!(0, as.X)(Ys, Ps)) return null;
+      const zs = Os(Ys);
+      return null === zs ? ss("achievements:limitedTime") : ss("achievements:limitedTimeOn", {
+        date: (0, bs.f)(Ms, zs)
       })
     }
 
-    function JF(FF, cF, IF) {
-      const KF = Object.keys(cF.achievements).filter((FF => (0, sF.cb)(cF.achievements[FF], IF))).map((IF => (0, iF.g)(FF, cF, IF))).filter((FF => null !== FF.unlockedAt)),
-        uF = Object.keys(cF.counters).map((FF => ({
-          counter: FF,
-          ids: (0, sF.M)(cF, FF)
+    function Ds(ss, Ms, qs) {
+      const Ps = Object.keys(Ms.achievements).filter((ss => (0, as.X)(Ms.achievements[ss], qs))).map((qs => (0, gs.n)(ss, Ms, qs))).filter((ss => null !== ss.unlockedAt)),
+        bs = Object.keys(Ms.counters).map((ss => ({
+          counter: ss,
+          ids: (0, as.E)(Ms, ss)
         })));
-      return (0, AF.f)(KF, uF)
+      return (0, Ys.h)(Ps, bs)
     }
 
-    function SF(FF, cF) {
-      const IF = [],
-        KF = [];
-      for (const sF of FF.shown.sets) {
-        const uF = JF(FF, sF, cF);
-        0 !== uF.length && ((0, AF.D)(sF, cF) ? IF.push(...uF) : KF.push({
-          set: sF,
-          badges: uF
+    function ts(ss, Ms) {
+      const qs = [],
+        Ps = [];
+      for (const as of ss.shown.sets) {
+        const bs = Ds(ss, as, Ms);
+        0 !== bs.length && ((0, Ys.D)(as, Ms) ? qs.push(...bs) : Ps.push({
+          set: as,
+          badges: bs
         }))
       }
-      return IF.length > 0 ? [{
+      return qs.length > 0 ? [{
         set: null,
-        badges: IF
-      }, ...KF] : KF
+        badges: qs
+      }, ...Ps] : Ps
     }
 
-    function VF(FF) {
-      const [cF, IF] = (0, KF.useState)(Date.now);
-      let sF = Number.POSITIVE_INFINITY;
-      for (const KF of FF)
-        for (const FF of Object.values(KF.achievements)) {
-          var AF;
-          sF = Math.min(sF, null !== (AF = kF(FF, cF)) && void 0 !== AF ? AF : Number.POSITIVE_INFINITY)
+    function Gs(ss) {
+      const [Ms, qs] = (0, Ps.useState)(Date.now);
+      let as = Number.POSITIVE_INFINITY;
+      for (const Ps of ss)
+        for (const ss of Object.values(Ps.achievements)) {
+          var Ys;
+          as = Math.min(as, null !== (Ys = ds(ss, Ms)) && void 0 !== Ys ? Ys : Number.POSITIVE_INFINITY)
         }
-      return (0, KF.useEffect)((() => {
-        if (sF === Number.POSITIVE_INFINITY) return;
-        const FF = setTimeout((() => {
-          IF(Date.now())
-        }), Math.min(bF, sF - cF));
+      return (0, Ps.useEffect)((() => {
+        if (as === Number.POSITIVE_INFINITY) return;
+        const ss = setTimeout((() => {
+          qs(Date.now())
+        }), Math.min(vs, as - Ms));
         return () => {
-          clearTimeout(FF)
+          clearTimeout(ss)
         }
-      }), [cF, sF]), cF
+      }), [Ms, as]), Ms
     }
   },
-  44340: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => QF,
-      e: () => RF,
-      f: () => BF,
-      g: () => kF,
-      j: () => zF,
-      n: () => JF,
-      p: () => YF,
-      q: () => tF,
-      r: () => SF,
-      u: () => fF
+  44457: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      A: () => Ws,
+      e: () => os,
+      i: () => Us,
+      j: () => is,
+      n: () => ds,
+      q: () => Os,
+      r: () => Ds,
+      t: () => Bs,
+      w: () => Zs,
+      y: () => ts
     });
-    var KF = IF(147),
-      sF = IF(39241),
-      AF = IF(39251),
-      uF = IF(39247),
-      iF = IF(44314),
-      bF = IF(39293);
-    const oF = new Map;
+    var Ps = qs(110),
+      as = qs(39141),
+      Ys = qs(39154),
+      bs = qs(39149),
+      gs = qs(44416),
+      vs = qs(39195);
+    const Fs = new Map;
 
-    function rF(FF) {
-      let cF = oF.get(FF);
-      if (!cF) {
-        cF = new Map;
-        for (const IF of (0, sF.V)(FF)) IF.ids.forEach(((FF, KF) => {
-          cF.set(FF, {
-            index: KF + 1,
-            count: IF.ids.length
+    function zs(ss) {
+      let Ms = Fs.get(ss);
+      if (!Ms) {
+        Ms = new Map;
+        for (const qs of (0, as.M)(ss)) qs.ids.forEach(((ss, Ps) => {
+          Ms.set(ss, {
+            index: Ps + 1,
+            count: qs.ids.length
           })
         }));
-        oF.set(FF, cF)
+        Fs.set(ss, Ms)
       }
-      return cF
+      return Ms
     }
 
-    function GF(FF, cF) {
-      var IF;
-      const KF = null === (IF = cF.progress) || void 0 === IF ? void 0 : IF.counter;
-      return FF.scope === sF.ab && void 0 !== KF && sF.C.includes(KF)
+    function Xs(ss, Ms) {
+      var qs;
+      const Ps = null === (qs = Ms.progress) || void 0 === qs ? void 0 : qs.counter;
+      return ss.scope === as.V && void 0 !== Ps && as.w.includes(Ps)
     }
 
-    function kF(FF, cF, IF) {
-      var iF, bF, oF, kF;
-      const QF = cF.achievements[IF],
-        YF = (0, AF.d)(cF.scope, IF),
-        zF = Object.hasOwn(FF.unlocks, YF) ? FF.unlocks[YF] : null,
-        BF = null !== zF && !Object.hasOwn(FF.claims, YF),
-        JF = null !== (iF = null === (bF = QF.progress) || void 0 === bF ? void 0 : bF.target) && void 0 !== iF ? iF : 0,
-        SF = QF.progress && (0, AF.d)(cF.scope, QF.progress.counter),
-        VF = SF && Object.hasOwn(FF.counters, SF) ? FF.counters[SF] : 0,
-        tF = void 0 !== FF.otherPlayer,
-        RF = !tF && null === zF && void 0 !== QF.progress && JF > 1;
+    function ds(ss, Ms, qs) {
+      var gs, vs, Fs, ds;
+      const os = Ms.achievements[qs],
+        Bs = (0, Ys.h)(Ms.scope, qs),
+        Os = Object.hasOwn(ss.unlocks, Bs) ? ss.unlocks[Bs] : null,
+        is = null !== Os && !Object.hasOwn(ss.claims, Bs),
+        Ds = null !== (gs = null === (vs = os.progress) || void 0 === vs ? void 0 : vs.target) && void 0 !== gs ? gs : 0,
+        ts = os.progress && (0, Ys.h)(Ms.scope, os.progress.counter),
+        Gs = ts && Object.hasOwn(ss.counters, ts) ? ss.counters[ts] : 0,
+        Zs = void 0 !== ss.otherPlayer,
+        Us = !Zs && null === Os && void 0 !== os.progress && Ds > 1;
       return {
-        key: YF,
-        scope: cF.scope,
-        id: IF,
-        definition: QF,
-        difficulty: (0, sF.K)(QF),
-        xp: (0, sF.Z)(QF),
-        unlockedAt: zF,
-        undated: tF && null !== zF,
-        toClaim: BF,
-        claimableHere: BF && uF.e.isClaimableIn(YF, FF.rewardScopes),
-        reward: uF.e.getReward(YF),
-        progress: RF ? {
-          value: Math.min(VF, JF),
-          target: JF
+        key: Bs,
+        scope: Ms.scope,
+        id: qs,
+        definition: os,
+        difficulty: (0, as.C)(os),
+        xp: (0, as.P)(os),
+        unlockedAt: Os,
+        undated: Zs && null !== Os,
+        toClaim: is,
+        claimableHere: is && bs.g.isClaimableIn(Bs, ss.rewardScopes),
+        reward: bs.g.getReward(Bs),
+        progress: Us ? {
+          value: Math.min(Gs, Ds),
+          target: Ds
         } : null,
-        tier: null !== (oF = rF(cF).get(IF)) && void 0 !== oF ? oF : null,
-        hidden: null === zF && !0 === QF.secret,
-        meta: GF(cF, QF),
-        progressLimit: (0, sF.N)(cF, QF),
-        companion: null === zF ? null : null !== (kF = (0, KF.d)(FF.companions, YF)) && void 0 !== kF ? kF : null
+        tier: null !== (Fs = zs(Ms).get(qs)) && void 0 !== Fs ? Fs : null,
+        hidden: null === Os && !0 === os.secret,
+        meta: Xs(Ms, os),
+        progressLimit: (0, as.H)(Ms, os),
+        companion: null === Os ? null : null !== (ds = (0, Ps.b)(ss.companions, Bs)) && void 0 !== ds ? ds : null
       }
     }
 
-    function QF(FF, cF, IF) {
-      var sF, AF;
-      const oF = (0, KF.i)();
-      for (const KF of cF.achUnlocked) oF[KF] = 0;
+    function os(ss, Ms, qs) {
+      var as, Ys;
+      const Fs = (0, Ps.i)();
+      for (const Ps of Ms.achUnlocked) Fs[Ps] = 0;
       return {
         hasRecord: !0,
-        releasedScopes: IF,
-        shown: (0, iF.d)(uF.e, IF).shown,
+        releasedScopes: qs,
+        shown: (0, gs.e)(bs.g, qs).shown,
         scopes: [],
         rewardScopes: [],
-        unlocks: oF,
-        claims: oF,
-        counters: (0, KF.i)(),
-        xp: null !== (sF = FF.achXp) && void 0 !== sF ? sF : 0,
-        level: (0, bF.l)(null !== (AF = FF.achXp) && void 0 !== AF ? AF : 0),
+        unlocks: Fs,
+        claims: Fs,
+        counters: (0, Ps.i)(),
+        xp: null !== (as = ss.achXp) && void 0 !== as ? as : 0,
+        level: (0, vs.j)(null !== (Ys = ss.achXp) && void 0 !== Ys ? Ys : 0),
         unclaimed: [],
         claimable: [],
-        showcase: FF.achShowcase,
+        showcase: ss.achShowcase,
         creatorGames: [],
         creatorSet: null,
-        companions: (0, KF.i)(),
+        companions: (0, Ps.i)(),
         otherPlayer: {
-          secrets: cF.achSecrets
+          secrets: Ms.achSecrets
         }
       }
     }
 
-    function YF(FF, cF) {
-      var IF, sF, AF;
-      return null !== (IF = (0, KF.d)(null !== (sF = null === (AF = FF.otherPlayer) || void 0 === AF ? void 0 : AF.secrets) && void 0 !== sF ? sF : {}, cF)) && void 0 !== IF ? IF : 0
+    function Bs(ss, Ms) {
+      var qs, as, Ys;
+      return null !== (qs = (0, Ps.b)(null !== (as = null === (Ys = ss.otherPlayer) || void 0 === Ys ? void 0 : Ys.secrets) && void 0 !== as ? as : {}, Ms)) && void 0 !== qs ? qs : 0
     }
 
-    function zF(FF) {
-      const cF = new Map;
+    function Os(ss) {
+      const Ms = new Map;
       for (const {
-          definition: KF
+          definition: Ps
         }
-        of FF) {
-        var IF;
-        if (KF.hint) cF.set(KF.hint, (null !== (IF = cF.get(KF.hint)) && void 0 !== IF ? IF : 0) + 1)
+        of ss) {
+        var qs;
+        if (Ps.hint) Ms.set(Ps.hint, (null !== (qs = Ms.get(Ps.hint)) && void 0 !== qs ? qs : 0) + 1)
       }
-      return [...cF]
+      return [...Ms]
     }
 
-    function BF(FF, cF) {
-      const IF = (0, AF.l)(cF),
-        KF = IF && FF.shown.getAchievementSet(IF.scope);
-      return KF && Object.hasOwn(KF.achievements, IF.name) ? kF(FF, KF, IF.name) : null
+    function is(ss, Ms) {
+      const qs = (0, Ys.k)(Ms),
+        Ps = qs && ss.shown.getAchievementSet(qs.scope);
+      return Ps && Object.hasOwn(Ps.achievements, qs.name) ? ds(ss, Ps, qs.name) : null
     }
 
-    function JF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(cF.achievements).map((IF => kF(FF, cF, IF))).filter((FF => !(0, sF.cb)(FF.definition, IF) || null !== FF.unlockedAt))
+    function Ds(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return Object.keys(Ms.achievements).map((qs => ds(ss, Ms, qs))).filter((ss => !(0, as.X)(ss.definition, qs) || null !== ss.unlockedAt))
     }
 
-    function SF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        KF = 0,
-        uF = 0,
-        iF = 0;
-      const bF = (0, sF._)(cF, IF);
-      for (const oF of bF) {
-        const IF = (0, sF.Z)(cF.achievements[oF]);
-        iF += IF;
-        const bF = (0, AF.d)(cF.scope, oF);
-        Object.hasOwn(FF.unlocks, bF) && (KF++, uF += Object.hasOwn(FF.claims, bF) ? IF : 0)
+    function ts(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
+        Ps = 0,
+        bs = 0,
+        gs = 0;
+      const vs = (0, as.T)(Ms, qs);
+      for (const Fs of vs) {
+        const qs = (0, as.P)(Ms.achievements[Fs]);
+        gs += qs;
+        const vs = (0, Ys.h)(Ms.scope, Fs);
+        Object.hasOwn(ss.unlocks, vs) && (Ps++, bs += Object.hasOwn(ss.claims, vs) ? qs : 0)
       }
-      return KF = Math.min(bF.length, KF + YF(FF, cF.scope)), {
-        scope: cF.scope,
-        unlocked: KF,
-        total: bF.length,
-        toClaim: FF.unclaimed.filter((FF => {
-          const IF = (0, AF.l)(FF);
-          return (null === IF || void 0 === IF ? void 0 : IF.scope) === cF.scope && bF.includes(IF.name)
+      return Ps = Math.min(vs.length, Ps + Bs(ss, Ms.scope)), {
+        scope: Ms.scope,
+        unlocked: Ps,
+        total: vs.length,
+        toClaim: ss.unclaimed.filter((ss => {
+          const qs = (0, Ys.k)(ss);
+          return (null === qs || void 0 === qs ? void 0 : qs.scope) === Ms.scope && vs.includes(qs.name)
         })).length,
-        earnedXp: uF,
-        totalXp: iF,
-        fraction: 0 === bF.length ? 0 : KF / bF.length,
-        mastered: bF.length > 0 && KF === bF.length
+        earnedXp: bs,
+        totalXp: gs,
+        fraction: 0 === vs.length ? 0 : Ps / vs.length,
+        mastered: vs.length > 0 && Ps === vs.length
       }
     }
 
-    function VF(FF) {
-      return null === FF.progress ? 0 : FF.progress.value / FF.progress.target
+    function Gs(ss) {
+      return null === ss.progress ? 0 : ss.progress.value / ss.progress.target
     }
 
-    function tF(FF) {
-      return null === FF.unlockedAt && !FF.hidden && !(0, sF.cb)(FF.definition) && null !== FF.progress && FF.progress.value > 0
+    function Zs(ss) {
+      return null === ss.unlockedAt && !ss.hidden && !(0, as.X)(ss.definition) && null !== ss.progress && ss.progress.value > 0
     }
 
-    function RF(FF, cF) {
-      return VF(cF) - VF(FF) || FF.xp - cF.xp
+    function Us(ss, Ms) {
+      return Gs(Ms) - Gs(ss) || ss.xp - Ms.xp
     }
-    const pF = [
+    const Qs = [
       [10, "X"],
       [9, "IX"],
       [5, "V"],
@@ -510,151 +510,151 @@ export const modules = {
       [1, "I"]
     ];
 
-    function fF(FF) {
-      let cF = FF,
-        IF = "";
-      for (const [KF, sF] of pF)
-        for (; cF >= KF;) IF += sF, cF -= KF;
-      return IF
+    function Ws(ss) {
+      let Ms = ss,
+        qs = "";
+      for (const [Ps, as] of Qs)
+        for (; Ms >= Ps;) qs += as, Ms -= Ps;
+      return qs
     }
   },
-  39278: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => JF,
-      g: () => QF,
-      k: () => SF
+  39184: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Ds,
+      e: () => os,
+      g: () => ts
     });
-    var KF = IF(83),
-      sF = IF(1914),
-      AF = IF.n(sF),
-      uF = IF(727),
-      iF = IF(2065),
-      bF = IF(1756),
-      oF = IF(1923),
-      rF = IF(1316);
-    const GF = new(AF())({
+    var Ps = qs(60),
+      as = qs(1998),
+      Ys = qs.n(as),
+      bs = qs(753),
+      gs = qs(2168),
+      vs = qs(1831),
+      Fs = qs(2002),
+      zs = qs(1368);
+    const Xs = new(Ys())({
         ttl: 6e4,
         max: 100
       }),
-      kF = new Set;
+      ds = new Set;
 
-    function QF() {
-      GF.clear();
-      for (const FF of kF) FF()
+    function os() {
+      Xs.clear();
+      for (const ss of ds) ss()
     }
 
-    function YF(FF) {
-      var cF, IF, KF;
-      return `${null!==(cF=FF.playerUrlId)&&void 0!==cF?cF:""}|${null!==(IF=FF.playerLowerCaseName)&&void 0!==IF?IF:""}|${null!==(KF=FF.achScope)&&void 0!==KF?KF:""}|${!0===FF.achAll}`
+    function Bs(ss) {
+      var Ms, qs, Ps;
+      return `${null!==(Ms=ss.playerUrlId)&&void 0!==Ms?Ms:""}|${null!==(qs=ss.playerLowerCaseName)&&void 0!==qs?qs:""}|${null!==(Ps=ss.achScope)&&void 0!==Ps?Ps:""}|${!0===ss.achAll}`
     }
-    const zF = new Set([420, 435]);
+    const Os = new Set([420, 435]);
 
-    function BF(FF, cF) {
-      const IF = YF(cF),
-        KF = GF.get(IF);
-      if ((null === KF || void 0 === KF ? void 0 : KF.userContext) === FF) return KF.response;
-      const sF = bF.d.makeSocialApiRequest("/social/get-player-achievements", FF, cF).then((FF => function(FF) {
-        var cF, IF;
-        return null === FF.achView ? FF : {
-          ...FF,
-          achReleasedScopes: null !== (cF = FF.achReleasedScopes) && void 0 !== cF ? cF : [],
-          achOwnAll: null !== (IF = FF.achOwnAll) && void 0 !== IF ? IF : null
+    function is(ss, Ms) {
+      const qs = Bs(Ms),
+        Ps = Xs.get(qs);
+      if ((null === Ps || void 0 === Ps ? void 0 : Ps.userContext) === ss) return Ps.response;
+      const as = vs.e.makeSocialApiRequest("/social/get-player-achievements", ss, Ms).then((ss => function(ss) {
+        var Ms, qs;
+        return null === ss.achView ? ss : {
+          ...ss,
+          achReleasedScopes: null !== (Ms = ss.achReleasedScopes) && void 0 !== Ms ? Ms : [],
+          achOwnAll: null !== (qs = ss.achOwnAll) && void 0 !== qs ? qs : null
         }
-      }(FF)));
-      return GF.set(IF, {
-        userContext: FF,
-        response: sF
-      }), sF.catch((FF => {
-        var cF;
-        ! function(FF) {
-          FF instanceof uF.d && zF.has(FF.httpCode) || (0, iF.reportClientError)("uncaught", FF, `achievements_${(0,oF.h)(FF)}`)
-        }(FF), (null === (cF = GF.get(IF)) || void 0 === cF ? void 0 : cF.response) === sF && GF.delete(IF)
-      })), sF
+      }(ss)));
+      return Xs.set(qs, {
+        userContext: ss,
+        response: as
+      }), as.catch((ss => {
+        var Ms;
+        ! function(ss) {
+          ss instanceof bs.b && Os.has(ss.httpCode) || (0, gs.reportClientError)("uncaught", ss, `achievements_${(0,Fs.d)(ss)}`)
+        }(ss), (null === (Ms = Xs.get(qs)) || void 0 === Ms ? void 0 : Ms.response) === as && Xs.delete(qs)
+      })), as
     }
 
-    function JF(FF) {
-      return FF.urlId ? {
-        playerUrlId: FF.urlId
+    function Ds(ss) {
+      return ss.urlId ? {
+        playerUrlId: ss.urlId
       } : {
-        playerLowerCaseName: FF.name.toLowerCase()
+        playerLowerCaseName: ss.name.toLowerCase()
       }
     }
 
-    function SF(FF) {
+    function ts(ss) {
       const {
-        userContext: cF,
-        isUserContextUpdating: IF
-      } = (0, rF.e)(), sF = null === FF || void 0 === FF ? void 0 : FF.playerUrlId, AF = null === FF || void 0 === FF ? void 0 : FF.playerLowerCaseName, uF = null === FF || void 0 === FF ? void 0 : FF.achScope, iF = null === FF || void 0 === FF ? void 0 : FF.achAll, bF = FF && YF(FF), [oF, GF] = (0, KF.useState)({
+        userContext: Ms,
+        isUserContextUpdating: qs
+      } = (0, zs.b)(), as = null === ss || void 0 === ss ? void 0 : ss.playerUrlId, Ys = null === ss || void 0 === ss ? void 0 : ss.playerLowerCaseName, bs = null === ss || void 0 === ss ? void 0 : ss.achScope, gs = null === ss || void 0 === ss ? void 0 : ss.achAll, vs = ss && Bs(ss), [Fs, Xs] = (0, Ps.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [QF, zF] = (0, KF.useState)(0);
-      return (0, KF.useEffect)((() => {
-        const FF = () => {
-          zF((FF => FF + 1))
+      }), [os, Os] = (0, Ps.useState)(0);
+      return (0, Ps.useEffect)((() => {
+        const ss = () => {
+          Os((ss => ss + 1))
         };
-        return kF.add(FF), () => {
-          kF.delete(FF)
+        return ds.add(ss), () => {
+          ds.delete(ss)
         }
-      }), []), (0, KF.useEffect)((() => {
-        if (null === bF || IF) return;
-        let FF = !0;
-        return GF((FF => FF.key === bF && FF.userContext === cF && "loaded" === FF.state.status ? FF : {
-          key: bF,
-          userContext: cF,
+      }), []), (0, Ps.useEffect)((() => {
+        if (null === vs || qs) return;
+        let ss = !0;
+        return Xs((ss => ss.key === vs && ss.userContext === Ms && "loaded" === ss.state.status ? ss : {
+          key: vs,
+          userContext: Ms,
           state: {
             status: "loading"
           }
-        })), BF(cF, {
-          playerUrlId: sF,
-          playerLowerCaseName: AF,
-          achScope: uF,
-          achAll: iF
-        }).then((IF => {
-          FF && GF({
-            key: bF,
-            userContext: cF,
+        })), is(Ms, {
+          playerUrlId: as,
+          playerLowerCaseName: Ys,
+          achScope: bs,
+          achAll: gs
+        }).then((qs => {
+          ss && Xs({
+            key: vs,
+            userContext: Ms,
             state: {
               status: "loaded",
-              response: IF
+              response: qs
             }
           })
-        })).catch((IF => {
-          console.error("Failed to load player achievements", IF), FF && GF({
-            key: bF,
-            userContext: cF,
+        })).catch((qs => {
+          console.error("Failed to load player achievements", qs), ss && Xs({
+            key: vs,
+            userContext: Ms,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          FF = !1
+          ss = !1
         }
-      }), [bF, IF, cF, QF]), oF.key === bF ? oF.state : {
+      }), [vs, qs, Ms, os]), Fs.key === vs ? Fs.state : {
         status: "loading"
       }
     }
   },
-  39840: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => sF,
-      c: () => KF,
-      f: () => iF
+  39797: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => as,
+      g: () => Ps,
+      h: () => gs
     });
-    const KF = "Plugin|Achievements",
-      sF = 8,
-      AF = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const Ps = "Plugin|Achievements",
+      as = 8,
+      Ys = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function uF(FF) {
-      return "object" === typeof FF && null !== FF && !Array.isArray(FF)
+    function bs(ss) {
+      return "object" === typeof ss && null !== ss && !Array.isArray(ss)
     }
 
-    function iF(FF) {
-      return uF(FF) && AF.includes(FF.achKind) ? FF : (console.warn("Ignored a malformed achievements message"), null)
+    function gs(ss) {
+      return bs(ss) && Ys.includes(ss.achKind) ? ss : (console.warn("Ignored a malformed achievements message"), null)
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,14 +1,14 @@
 export const id = 294;
 export const ids = [294];
 export const modules = {
-  40175: (FF, cF, IF) => {
-    IF.d(cF, {
-      Color3: () => KF.d,
-      c: () => KF.e
+  40192: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      Color3: () => Ps.c,
+      c: () => Ps.f
     });
-    var KF = IF(40184);
-    (0, KF.h)()
+    var Ps = qs(40196);
+    (0, Ps.j)()
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

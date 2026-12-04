@@ -1,18 +1,18 @@
 export const id = 96;
 export const ids = [96];
 export const modules = {
-  40036: (FF, cF, IF) => {
-    if (IF.d(cF, {
-        b: () => bF,
-        c: () => sF,
-        g: () => uF,
-        i: () => AF,
-        m: () => RF,
-        p: () => JF
-      }), 51 == IF.j) var KF = IF(40040);
-    const sF = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      AF = ["Blade", "Guard", "Handle"],
-      uF = {
+  40026: (ss, Ms, qs) => {
+    if (qs.d(Ms, {
+        d: () => vs,
+        g: () => as,
+        j: () => bs,
+        m: () => Ys,
+        q: () => Us,
+        t: () => Ds
+      }), 51 == qs.j) var Ps = qs(40030);
+    const as = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      Ys = ["Blade", "Guard", "Handle"],
+      bs = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,59 +131,59 @@ export const modules = {
           handleReach: .5
         }
       },
-      iF = 4,
-      bF = "Coal",
-      oF = {
+      gs = 4,
+      vs = "Coal",
+      Fs = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      rF = 1.15,
-      GF = 1.35,
-      kF = .06,
-      QF = {
+      zs = 1.15,
+      Xs = 1.35,
+      ds = .06,
+      os = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: FF => `${MF(.06*FF)} less damage taken`
+          describe: ss => `${Es(.06*ss)} less damage taken`
         },
         coins: {
           name: "Midas",
           amount: 4,
-          describe: FF => `Mobs you slay drop ${Math.round(4*FF)}+ extra coins`
+          describe: ss => `Mobs you slay drop ${Math.round(4*ss)}+ extra coins`
         },
         crit: {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: FF => `${MF(.12*FF)} chance to strike for +60% damage`
+          describe: ss => `${Es(.12*ss)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: FF => `+${MF(.2*FF)} damage to bosses`
+          describe: ss => `+${Es(.2*ss)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: FF => `${MF(.15*FF)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: ss => `${Es(.15*ss)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: FF => `Heal ${MF(.06*FF)} of the damage you deal`
+          describe: ss => `Heal ${Es(.06*ss)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: FF => `${MF(.1*FF)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: ss => `${Es(.1*ss)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      YF = {
+      Bs = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,120 +225,120 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      zF = 51 == IF.j ? KF.b : null,
-      BF = "skyblock:forged:";
+      Os = 51 == qs.j ? Ps.b : null,
+      is = "skyblock:forged:";
 
-    function JF(FF, cF) {
-      return `${FF} ${cF}`
+    function Ds(ss, Ms) {
+      return `${ss} ${Ms}`
     }
-    sF.flatMap((FF => AF.map((cF => JF(FF, cF)))));
+    as.flatMap((ss => Ys.map((Ms => Ds(ss, Ms)))));
 
-    function SF(FF) {
+    function ts(ss) {
       let {
-        blade: cF,
-        guard: IF,
-        handle: KF
-      } = FF;
-      return `${BF}${cF.toLowerCase()}-${IF.toLowerCase()}-${KF.toLowerCase()}`
+        blade: Ms,
+        guard: qs,
+        handle: Ps
+      } = ss;
+      return `${is}${Ms.toLowerCase()}-${qs.toLowerCase()}-${Ps.toLowerCase()}`
     }
 
-    function VF(FF) {
-      if (! function(FF) {
-          return "string" === typeof FF && FF.startsWith(BF)
-        }(FF)) return null;
-      const cF = FF.slice(BF.length).split("-").map((FF => sF.find((cF => cF.toLowerCase() === FF))));
-      return 3 !== cF.length || cF.includes(void 0) ? null : {
-        blade: cF[0],
-        guard: cF[1],
-        handle: cF[2]
+    function Gs(ss) {
+      if (! function(ss) {
+          return "string" === typeof ss && ss.startsWith(is)
+        }(ss)) return null;
+      const Ms = ss.slice(is.length).split("-").map((ss => as.find((Ms => Ms.toLowerCase() === ss))));
+      return 3 !== Ms.length || Ms.includes(void 0) ? null : {
+        blade: Ms[0],
+        guard: Ms[1],
+        handle: Ms[2]
       }
     }
-    const tF = new Map;
+    const Zs = new Map;
 
-    function RF(FF) {
-      var cF;
-      let IF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zF;
-      const KF = "string" === typeof FF ? VF(FF) : FF;
-      if (null === KF) return null;
-      const sF = SF(KF),
-        bF = IF === zF ? tF.get(sF) : void 0;
-      if (void 0 !== bF) return bF;
-      const BF = function(FF, cF) {
-        var IF, KF, sF, bF, zF, BF, JF, VF, tF;
+    function Us(ss) {
+      var Ms;
+      let qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Os;
+      const Ps = "string" === typeof ss ? Gs(ss) : ss;
+      if (null === Ps) return null;
+      const as = ts(Ps),
+        vs = qs === Os ? Zs.get(as) : void 0;
+      if (void 0 !== vs) return vs;
+      const is = function(ss, Ms) {
+        var qs, Ps, as, vs, Os, is, Ds, Gs, Zs;
         const {
-          blade: RF,
-          guard: DF,
-          handle: LF
-        } = FF, CF = uF, xF = RF === DF && DF === LF, aF = fF((1 + CF[RF].bladeDamage) * (xF ? 1 + kF : 1)), qF = null !== (IF = cF.damageMultiplier) && void 0 !== IF ? IF : aF, PF = null !== (KF = cF.cooldownMultiplier) && void 0 !== KF ? KF : CF[LF].handleCooldown, TF = null !== (sF = cF.knockbackMultiplier) && void 0 !== sF ? sF : fF(1 + CF[LF].handleKnockback), dF = null !== (bF = cF.reachBonus) && void 0 !== bF ? bF : CF[LF].handleReach, XF = null !== (zF = cF.damageReduction) && void 0 !== zF ? zF : CF[DF].guardReduction, yF = null !== (BF = cF.traits) && void 0 !== BF ? BF : function(FF) {
-          const cF = {},
-            IF = {};
-          for (const iF of AF) {
-            var KF, sF;
-            const AF = uF[pF(FF, iF)].trait;
-            null !== AF && (cF[AF] = (null !== (KF = cF[AF]) && void 0 !== KF ? KF : 0) + oF[iF], IF[AF] = (null !== (sF = IF[AF]) && void 0 !== sF ? sF : 0) + 1)
+          blade: Us,
+          guard: Ss,
+          handle: ps
+        } = ss, Hs = bs, Ks = Us === Ss && Ss === ps, ns = Ws((1 + Hs[Us].bladeDamage) * (Ks ? 1 + ds : 1)), Is = null !== (qs = Ms.damageMultiplier) && void 0 !== qs ? qs : ns, ks = null !== (Ps = Ms.cooldownMultiplier) && void 0 !== Ps ? Ps : Hs[ps].handleCooldown, xs = null !== (as = Ms.knockbackMultiplier) && void 0 !== as ? as : Ws(1 + Hs[ps].handleKnockback), Ls = null !== (vs = Ms.reachBonus) && void 0 !== vs ? vs : Hs[ps].handleReach, Ts = null !== (Os = Ms.damageReduction) && void 0 !== Os ? Os : Hs[Ss].guardReduction, ls = null !== (is = Ms.traits) && void 0 !== is ? is : function(ss) {
+          const Ms = {},
+            qs = {};
+          for (const gs of Ys) {
+            var Ps, as;
+            const Ys = bs[Qs(ss, gs)].trait;
+            null !== Ys && (Ms[Ys] = (null !== (Ps = Ms[Ys]) && void 0 !== Ps ? Ps : 0) + Fs[gs], qs[Ys] = (null !== (as = qs[Ys]) && void 0 !== as ? as : 0) + 1)
           }
-          for (const AF of Object.keys(cF)) {
-            const FF = 3 === IF[AF] ? GF : 2 === IF[AF] ? rF : 1;
-            cF[AF] = fF(cF[AF] * FF)
+          for (const Ys of Object.keys(Ms)) {
+            const ss = 3 === qs[Ys] ? Xs : 2 === qs[Ys] ? zs : 1;
+            Ms[Ys] = Ws(Ms[Ys] * ss)
           }
-          return cF
-        }(FF), lF = null !== (JF = cF.ability) && void 0 !== JF ? JF : null, HF = void 0 !== cF.name, OF = null !== (VF = cF.name) && void 0 !== VF ? VF : xF ? `Pure ${RF} Sword` : `${CF[DF].epithet} ${RF} Sword`, UF = null !== (tF = cF.lore) && void 0 !== tF ? tF : `Forged by the Forge Mother from a ${RF.toLowerCase()} blade, ${DF.toLowerCase()} guard and ${LF.toLowerCase()} handle.`, hF = function(FF) {
+          return Ms
+        }(ss), As = null !== (Ds = Ms.ability) && void 0 !== Ds ? Ds : null, fs = void 0 !== Ms.name, Rs = null !== (Gs = Ms.name) && void 0 !== Gs ? Gs : Ks ? `Pure ${Us} Sword` : `${Hs[Ss].epithet} ${Us} Sword`, ys = null !== (Zs = Ms.lore) && void 0 !== Zs ? Zs : `Forged by the Forge Mother from a ${Us.toLowerCase()} blade, ${Ss.toLowerCase()} guard and ${ps.toLowerCase()} handle.`, Cs = function(ss) {
           let {
-            blade: cF,
-            guard: IF,
-            handle: KF
-          } = FF;
-          const sF = uF;
-          return iF * (sF[cF].value + sF[IF].value + sF[KF].value)
-        }(FF), mF = CF[RF].value + CF[DF].value + CF[LF].value, nF = HF ? "Tier 5" : mF <= 4 ? "Tier 1" : mF <= 8 ? "Tier 2" : mF <= 14 ? "Tier 3" : mF <= 22 ? "Tier 4" : "Tier 5", ZF = [];
-        1 !== qF && ZF.push(`${eF(qF-1)} damage`);
-        1 !== PF && ZF.push(`${MF(1/PF-1)} faster strikes`);
-        1 !== TF && ZF.push(`${eF(TF-1)} knockback`);
-        dF > 0 && ZF.push(`+${dF} reach`);
-        XF > 0 && ZF.push(`${MF(XF)} less damage taken while held`);
-        const jF = [];
-        for (const AF of Object.keys(yF)) jF.push(`${QF[AF].name}: ${QF[AF].describe(yF[AF])}`);
-        null !== lF && jF.push(`${YF[lF].name}: ${YF[lF].description}`);
-        return ZF.push(...jF), {
-          id: SF(FF),
-          parts: FF,
-          baseSword: CF[RF].baseSword,
-          displayName: OF,
-          lore: UF,
-          properties: ZF,
-          effects: jF,
-          named: HF,
-          damageMultiplier: qF,
-          cooldownMultiplier: PF,
-          knockbackMultiplier: TF,
-          reachBonus: dF,
-          damageReduction: XF,
-          traits: yF,
-          ability: lF,
-          coalCost: hF,
-          enchantmentTier: nF,
-          powerMultiplier: fF(qF / PF)
+            blade: Ms,
+            guard: qs,
+            handle: Ps
+          } = ss;
+          const as = bs;
+          return gs * (as[Ms].value + as[qs].value + as[Ps].value)
+        }(ss), es = Hs[Us].value + Hs[Ss].value + Hs[ps].value, hs = fs ? "Tier 5" : es <= 4 ? "Tier 1" : es <= 8 ? "Tier 2" : es <= 14 ? "Tier 3" : es <= 22 ? "Tier 4" : "Tier 5", Ns = [];
+        1 !== Is && Ns.push(`${cs(Is-1)} damage`);
+        1 !== ks && Ns.push(`${Es(1/ks-1)} faster strikes`);
+        1 !== xs && Ns.push(`${cs(xs-1)} knockback`);
+        Ls > 0 && Ns.push(`+${Ls} reach`);
+        Ts > 0 && Ns.push(`${Es(Ts)} less damage taken while held`);
+        const us = [];
+        for (const Ys of Object.keys(ls)) us.push(`${os[Ys].name}: ${os[Ys].describe(ls[Ys])}`);
+        null !== As && us.push(`${Bs[As].name}: ${Bs[As].description}`);
+        return Ns.push(...us), {
+          id: ts(ss),
+          parts: ss,
+          baseSword: Hs[Us].baseSword,
+          displayName: Rs,
+          lore: ys,
+          properties: Ns,
+          effects: us,
+          named: fs,
+          damageMultiplier: Is,
+          cooldownMultiplier: ks,
+          knockbackMultiplier: xs,
+          reachBonus: Ls,
+          damageReduction: Ts,
+          traits: ls,
+          ability: As,
+          coalCost: Cs,
+          enchantmentTier: hs,
+          powerMultiplier: Ws(Is / ks)
         }
-      }(KF, null !== (cF = IF[sF]) && void 0 !== cF ? cF : {});
-      return IF === zF && tF.set(sF, BF), BF
+      }(Ps, null !== (Ms = qs[as]) && void 0 !== Ms ? Ms : {});
+      return qs === Os && Zs.set(as, is), is
     }
 
-    function pF(FF, cF) {
-      return "Blade" === cF ? FF.blade : "Guard" === cF ? FF.guard : FF.handle
+    function Qs(ss, Ms) {
+      return "Blade" === Ms ? ss.blade : "Guard" === Ms ? ss.guard : ss.handle
     }
 
-    function fF(FF) {
-      return Math.round(100 * FF) / 100
+    function Ws(ss) {
+      return Math.round(100 * ss) / 100
     }
 
-    function MF(FF) {
-      return `${Math.round(100*FF)}%`
+    function Es(ss) {
+      return `${Math.round(100*ss)}%`
     }
 
-    function eF(FF) {
-      return `${FF>=0?"+":""}${MF(FF)}`
+    function cs(ss) {
+      return `${ss>=0?"+":""}${Es(ss)}`
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,113 +1,113 @@
 export const id = 268;
 export const ids = [268];
 export const modules = {
-  44227: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => uF,
-      i: () => AF
+  44318: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => bs,
+      h: () => Ys
     });
-    var KF = IF(2639),
-      sF = IF(759);
+    var Ps = qs(2713),
+      as = qs(782);
 
-    function AF(FF, cF) {
-      return null !== FF.gameSource && (0, KF.m)(cF, FF.gameSource)
+    function Ys(ss, Ms) {
+      return null !== ss.gameSource && (0, Ps.j)(Ms, ss.gameSource)
     }
 
-    function uF(FF, cF) {
-      if (null === FF.gameSource || "" === FF.gameSource || null === cF) return !0;
-      const IF = (0, sF.l)(cF) ? (0, sF.q)(cF) : null;
-      return null !== IF && AF(FF, IF)
+    function bs(ss, Ms) {
+      if (null === ss.gameSource || "" === ss.gameSource || null === Ms) return !0;
+      const qs = (0, as.o)(Ms) ? (0, as.u)(Ms) : null;
+      return null !== qs && Ys(ss, qs)
     }
   },
-  44208: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => iF
+  44300: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => gs
     });
-    var KF = IF(730),
-      sF = IF(44213),
-      AF = IF(39157);
-    async function uF(FF) {
-      const cF = await (0, sF.k)({
-        Helmet: IF(40943),
-        Chestplate: IF(40951),
-        Gauntlets: IF(40966),
-        Leggings: IF(40958),
-        Boots: IF(40963)
-      } [KF.e[FF]]);
+    var Ps = qs(758),
+      as = qs(44307),
+      Ys = qs(39051);
+    async function bs(ss) {
+      const Ms = await (0, as.k)({
+        Helmet: qs(40999),
+        Chestplate: qs(41001),
+        Gauntlets: qs(41018),
+        Leggings: qs(41009),
+        Boots: qs(41014)
+      } [Ps.e[ss]]);
       try {
-        return (0, AF.u)(cF)
+        return (0, Ys.m)(Ms)
       } finally {
-        cF.close()
+        Ms.close()
       }
     }
-    const iF = new class {
+    const gs = new class {
       constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uF,
-          cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sF.q;
-        this.decode = FF, this.register = cF, this.decoded = new Map
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs,
+          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : as.p;
+        this.decode = ss, this.register = Ms, this.decoded = new Map
       }
       warm() {
-        for (let FF = 0; FF < KF.e.length; FF++) this.part(FF).catch((cF => {
-          console.warn(`The grayscale armour ${KF.e[FF]} image didn't decode ahead of use`, cF)
+        for (let ss = 0; ss < Ps.e.length; ss++) this.part(ss).catch((Ms => {
+          console.warn(`The grayscale armour ${Ps.e[ss]} image didn't decode ahead of use`, Ms)
         }))
       }
-      async load(FF, cF) {
+      async load(ss, Ms) {
         const {
-          width: IF,
-          height: AF,
-          pixels: uF
-        } = await this.part(FF), iF = new ImageData(function(FF, cF) {
-          const IF = new Uint8ClampedArray(FF.length);
-          for (let KF = 0; KF < FF.length; KF += 4) IF[KF] = Math.round(FF[KF] * cF[0] / 255), IF[KF + 1] = Math.round(FF[KF + 1] * cF[1] / 255), IF[KF + 2] = Math.round(FF[KF + 2] * cF[2] / 255), IF[KF + 3] = FF[KF + 3];
-          return IF
-        }(uF, function(FF) {
-          return [FF >>> 16 & 255, FF >>> 8 & 255, 255 & FF]
-        }(cF)), IF, AF);
-        let bF;
+          width: qs,
+          height: Ys,
+          pixels: bs
+        } = await this.part(ss), gs = new ImageData(function(ss, Ms) {
+          const qs = new Uint8ClampedArray(ss.length);
+          for (let Ps = 0; Ps < ss.length; Ps += 4) qs[Ps] = Math.round(ss[Ps] * Ms[0] / 255), qs[Ps + 1] = Math.round(ss[Ps + 1] * Ms[1] / 255), qs[Ps + 2] = Math.round(ss[Ps + 2] * Ms[2] / 255), qs[Ps + 3] = ss[Ps + 3];
+          return qs
+        }(bs, function(ss) {
+          return [ss >>> 16 & 255, ss >>> 8 & 255, 255 & ss]
+        }(Ms)), qs, Ys);
+        let vs;
         try {
-          bF = await createImageBitmap(iF, {
+          vs = await createImageBitmap(gs, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
           })
-        } catch (oF) {
-          throw new sF.d("decode", `grayscale armour ${KF.e[FF]}`, {
-            cause: oF
+        } catch (Fs) {
+          throw new as.d("decode", `grayscale armour ${Ps.e[ss]}`, {
+            cause: Fs
           })
         }
         return {
-          id: this.register(bF),
-          width: IF,
-          height: AF
+          id: this.register(vs),
+          width: qs,
+          height: Ys
         }
       }
-      part(FF) {
-        const cF = this.decoded.get(FF);
-        if (void 0 !== cF) return cF;
-        const IF = this.decode(FF).catch((cF => {
-          throw this.decoded.delete(FF), cF instanceof sF.d ? cF : new sF.d("decode", `grayscale armour ${KF.e[FF]}`, {
-            cause: cF
+      part(ss) {
+        const Ms = this.decoded.get(ss);
+        if (void 0 !== Ms) return Ms;
+        const qs = this.decode(ss).catch((Ms => {
+          throw this.decoded.delete(ss), Ms instanceof as.d ? Ms : new as.d("decode", `grayscale armour ${Ps.e[ss]}`, {
+            cause: Ms
           })
         }));
-        return this.decoded.set(FF, IF), IF
+        return this.decoded.set(ss, qs), qs
       }
     }
   },
-  44206: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => uF,
-      f: () => BF,
-      i: () => rF,
-      k: () => GF,
-      n: () => zF
+  44291: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => bs,
+      g: () => is,
+      i: () => zs,
+      k: () => Xs,
+      n: () => Os
     });
-    var KF = IF(39142),
-      sF = IF(44208),
-      AF = IF(44213);
-    const uF = 396,
-      iF = 1,
-      bF = 2,
-      oF = 3,
-      rF = {
+    var Ps = qs(39046),
+      as = qs(44300),
+      Ys = qs(44307);
+    const bs = 396,
+      gs = 1,
+      vs = 2,
+      Fs = 3,
+      zs = {
         Glb: 1,
         LifeformAtlas: 2,
         ArmourAtlas: 3,
@@ -118,39 +118,39 @@ export const modules = {
         BlockImage: 8,
         GreyscaleArmour: 9
       },
-      GF = {
+      Xs = {
         File: 0,
         Item: 1
       },
-      kF = 0,
-      QF = 1,
-      YF = 2;
+      ds = 0,
+      os = 1,
+      Bs = 2;
 
-    function zF(FF) {
-      const cF = (0, KF.o)();
-      cF.catch((() => {}));
-      let sF = null;
+    function Os(ss) {
+      const Ms = (0, Ps.l)();
+      Ms.catch((() => {}));
+      let as = null;
       return {
-        glbUrl: FF,
-        lifeformAtlasUrl: async FF => (await cF).lifeformAtlasUrl(FF),
-        armourAtlasUrl: async () => (await IF.e(259).then((() => IF(36690)))).armourAtlasUrl,
-        capeUrl: async FF => (await cF).capeUrl(FF),
-        attachmentImageUrl: async FF => (await cF).attachmentImageUrl(FF),
-        blockImageUrl: async FF => (await cF).blockImageUrl(FF),
-        groupAtlasUrl: async FF => (await cF).groupAtlasUrl(FF),
-        particleTextureUrl: async FF => (await cF).particleTextureUrl(FF),
-        particleItemUrl: async FF => (sF ??= IF.e(49).then((() => IF(57490))).catch((FF => {
-          throw sF = null, FF
-        })), (await sF).particleItemUrl(FF))
+        glbUrl: ss,
+        lifeformAtlasUrl: async ss => (await Ms).lifeformAtlasUrl(ss),
+        armourAtlasUrl: async () => (await qs.e(259).then((() => qs(36648)))).armourAtlasUrl,
+        capeUrl: async ss => (await Ms).capeUrl(ss),
+        attachmentImageUrl: async ss => (await Ms).attachmentImageUrl(ss),
+        blockImageUrl: async ss => (await Ms).blockImageUrl(ss),
+        groupAtlasUrl: async ss => (await Ms).groupAtlasUrl(ss),
+        particleTextureUrl: async ss => (await Ms).particleTextureUrl(ss),
+        particleItemUrl: async ss => (as ??= qs.e(49).then((() => qs(57556))).catch((ss => {
+          throw as = null, ss
+        })), (await as).particleItemUrl(ss))
       }
     }
-    class BF {
-      constructor(FF, cF) {
-        var IF, uF, iF, bF;
-        let oF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = FF, this.onFailure = cF, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.lY = !1, this.load = null !== (IF = oF.load) && void 0 !== IF ? IF : (FF, cF, IF) => (0, AF.o)(this, FF, oF.fetchImage, cF, IF), this.release = null !== (uF = oF.release) && void 0 !== uF ? uF : FF => {
-          (0, AF.t)(this, FF)
-        }, this.fetchFile = null !== (iF = oF.fetchFile) && void 0 !== iF ? iF : FF => (0, KF.l)(FF), this.greyscaleArmour = null !== (bF = oF.greyscaleArmour) && void 0 !== bF ? bF : sF.b
+    class is {
+      constructor(ss, Ms) {
+        var qs, bs, gs, vs;
+        let Fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = ss, this.onFailure = Ms, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.kB = !1, this.load = null !== (qs = Fs.load) && void 0 !== qs ? qs : (ss, Ms, qs) => (0, Ys.o)(this, ss, Fs.fetchImage, Ms, qs), this.release = null !== (bs = Fs.release) && void 0 !== bs ? bs : ss => {
+          (0, Ys.q)(this, ss)
+        }, this.fetchFile = null !== (gs = Fs.fetchFile) && void 0 !== gs ? gs : ss => (0, Ps.h)(ss), this.greyscaleArmour = null !== (vs = Fs.greyscaleArmour) && void 0 !== vs ? vs : as.e
       }
       get waiting() {
         return this.ready.length
@@ -158,799 +158,799 @@ export const modules = {
       get inFlight() {
         return this.loading.size
       }
-      glbWritten(FF, cF) {
-        this.glbWrittenImages.set(FF, fF(cF))
+      glbWritten(ss, Ms) {
+        this.glbWrittenImages.set(ss, Ws(Ms))
       }
-      glbTaken(FF, cF) {
-        const IF = this.glbWrittenImages.get(FF);
-        this.glbWrittenImages.delete(FF), cF && this.setGlbImages(FF, void 0 !== IF && IF.length > 0 ? IF : void 0)
+      glbTaken(ss, Ms) {
+        const qs = this.glbWrittenImages.get(ss);
+        this.glbWrittenImages.delete(ss), Ms && this.setGlbImages(ss, void 0 !== qs && qs.length > 0 ? qs : void 0)
       }
-      setGlbImages(FF, cF) {
-        var IF;
-        this.glbTakenCount.set(FF, (null !== (IF = this.glbTakenCount.get(FF)) && void 0 !== IF ? IF : 0) + 1), void 0 === cF ? this.glbImages.delete(FF) : this.glbImages.set(FF, cF);
-        const KF = [];
+      setGlbImages(ss, Ms) {
+        var qs;
+        this.glbTakenCount.set(ss, (null !== (qs = this.glbTakenCount.get(ss)) && void 0 !== qs ? qs : 0) + 1), void 0 === Ms ? this.glbImages.delete(ss) : this.glbImages.set(ss, Ms);
+        const Ps = [];
         for (const {
-            key: sF
+            key: as
           }
-          of this.loading.values()) sF.kind === rF.Glb && sF.word === FF && KF.push(sF);
-        for (let sF = this.ready.length - 1; sF >= 0; sF--) {
+          of this.loading.values()) as.kind === zs.Glb && as.word === ss && Ps.push(as);
+        for (let as = this.ready.length - 1; as >= 0; as--) {
           const {
-            key: cF,
-            id: IF
-          } = this.ready[sF];
-          cF.kind === rF.Glb && cF.word === FF && (this.ready.splice(sF, 1), null !== IF && (this.answered.delete(IF), this.release(IF)), KF.push(cF))
+            key: Ms,
+            id: qs
+          } = this.ready[as];
+          Ms.kind === zs.Glb && Ms.word === ss && (this.ready.splice(as, 1), null !== qs && (this.answered.delete(qs), this.release(qs)), Ps.push(Ms))
         }
-        this.loadAgain(KF)
+        this.loadAgain(Ps)
       }
-      onEvent(FF) {
-        if (this.lY) return;
-        const cF = new DataView(FF.buffer, FF.byteOffset, FF.byteLength);
-        for (let IF = 0; IF + 8 <= FF.byteLength; IF += 8) {
-          const FF = cF.getUint8(IF),
-            KF = cF.getUint32(IF + 4, !0);
-          if (FF === oF) {
-            this.answered.delete(KF), this.release(KF);
+      onEvent(ss) {
+        if (this.kB) return;
+        const Ms = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+        for (let qs = 0; qs + 8 <= ss.byteLength; qs += 8) {
+          const ss = Ms.getUint8(qs),
+            Ps = Ms.getUint32(qs + 4, !0);
+          if (ss === Fs) {
+            this.answered.delete(Ps), this.release(Ps);
             continue
           }
-          const sF = {
-            kind: cF.getUint8(IF + 1),
-            index: cF.getUint8(IF + 2),
-            word: KF
+          const as = {
+            kind: Ms.getUint8(qs + 1),
+            index: Ms.getUint8(qs + 2),
+            word: Ps
           };
-          FF === iF ? this.want(sF) : FF === bF && this.loading.delete(JF(sF))
+          ss === gs ? this.want(as) : ss === vs && this.loading.delete(Ds(as))
         }
       }
-      reload(FF, cF) {
-        const IF = IF => FF.includes(IF.kind) && (void 0 === cF || cF(IF)),
-          KF = new Map;
-        for (const sF of this.answered.values()) IF(sF) && KF.set(JF(sF), sF);
-        for (const [sF, {
-            key: AF
-          }] of this.loading) IF(AF) && KF.set(sF, AF);
-        this.loadAgain(KF.values())
+      reload(ss, Ms) {
+        const qs = qs => ss.includes(qs.kind) && (void 0 === Ms || Ms(qs)),
+          Ps = new Map;
+        for (const as of this.answered.values()) qs(as) && Ps.set(Ds(as), as);
+        for (const [as, {
+            key: Ys
+          }] of this.loading) qs(Ys) && Ps.set(as, Ys);
+        this.loadAgain(Ps.values())
       }
-      loadAgain(FF) {
-        for (const cF of FF) this.loading.delete(JF(cF)), this.want(cF)
+      loadAgain(ss) {
+        for (const Ms of ss) this.loading.delete(Ds(Ms)), this.want(Ms)
       }
-      drain(FF) {
-        if (null !== FF)
+      drain(ss) {
+        if (null !== ss)
           for (; this.ready.length > 0;) {
-            if (!FF(uF, 0, this.ready[0].record)) return;
+            if (!ss(bs, 0, this.ready[0].record)) return;
             this.ready.shift()
           }
       }
       dispose() {
-        this.lY = !0, this.loading.clear(), this.ready.length = 0;
-        for (const FF of this.answered.keys()) this.release(FF);
+        this.kB = !0, this.loading.clear(), this.ready.length = 0;
+        for (const ss of this.answered.keys()) this.release(ss);
         this.answered.clear()
       }
-      want(FF) {
-        const cF = JF(FF);
-        if (this.loading.has(cF)) return;
-        const IF = {
-          key: FF
+      want(ss) {
+        const Ms = Ds(ss);
+        if (this.loading.has(Ms)) return;
+        const qs = {
+          key: ss
         };
-        this.loading.set(cF, IF), this.loadKey(FF).then((KF => {
-          this.lY || this.loading.get(cF) !== IF ? this.release(KF.id) : (this.loading.delete(cF), this.answered.set(KF.id, FF), this.ready.push({
-            record: VF(FF, kF, KF),
-            key: FF,
-            id: KF.id
+        this.loading.set(Ms, qs), this.loadKey(ss).then((Ps => {
+          this.kB || this.loading.get(Ms) !== qs ? this.release(Ps.id) : (this.loading.delete(Ms), this.answered.set(Ps.id, ss), this.ready.push({
+            record: Gs(ss, ds, Ps),
+            key: ss,
+            id: Ps.id
           }))
-        }), (KF => {
-          if (this.lY || this.loading.get(cF) !== IF) return;
-          this.loading.delete(cF), this.onFailure({
-            key: FF,
-            error: KF
+        }), (Ps => {
+          if (this.kB || this.loading.get(Ms) !== qs) return;
+          this.loading.delete(Ms), this.onFailure({
+            key: ss,
+            error: Ps
           });
-          const sF = KF instanceof AF.d && "decode" === KF.stage ? QF : YF;
+          const as = Ps instanceof Ys.d && "decode" === Ps.stage ? os : Bs;
           this.ready.push({
-            record: VF(FF, sF, null),
-            key: FF,
+            record: Gs(ss, as, null),
+            key: ss,
             id: null
           })
         }))
       }
-      async loadKey(FF) {
-        switch (FF.kind) {
-          case rF.Glb:
-            return this.load(await this.glbImage(FF), "none");
-          case rF.LifeformAtlas:
-            return this.load(SF(await this.sources.lifeformAtlasUrl(FF.word), FF), "none", !0);
-          case rF.ArmourAtlas:
-            return this.load(SF(await this.sources.armourAtlasUrl(), FF), "none");
-          case rF.Cape:
-            return this.load(SF(await this.sources.capeUrl(FF.word), FF), "none");
-          case rF.AttachmentImage:
-            return this.load(SF(await this.sources.attachmentImageUrl(FF.word), FF), "none");
-          case rF.GroupAtlas:
-            return this.load(SF(await this.sources.groupAtlasUrl(FF.word), FF), "none");
-          case rF.BlockImage:
-            return this.load(SF(await this.sources.blockImageUrl(FF.word), FF), "none");
-          case rF.Particle: {
-            const cF = await (FF.index === GF.Item ? this.sources.particleItemUrl(FF.word) : this.sources.particleTextureUrl(FF.word));
-            return this.load(SF(cF, FF), "flipY")
+      async loadKey(ss) {
+        switch (ss.kind) {
+          case zs.Glb:
+            return this.load(await this.glbImage(ss), "none");
+          case zs.LifeformAtlas:
+            return this.load(ts(await this.sources.lifeformAtlasUrl(ss.word), ss), "none", !0);
+          case zs.ArmourAtlas:
+            return this.load(ts(await this.sources.armourAtlasUrl(), ss), "none");
+          case zs.Cape:
+            return this.load(ts(await this.sources.capeUrl(ss.word), ss), "none");
+          case zs.AttachmentImage:
+            return this.load(ts(await this.sources.attachmentImageUrl(ss.word), ss), "none");
+          case zs.GroupAtlas:
+            return this.load(ts(await this.sources.groupAtlasUrl(ss.word), ss), "none");
+          case zs.BlockImage:
+            return this.load(ts(await this.sources.blockImageUrl(ss.word), ss), "none");
+          case zs.Particle: {
+            const Ms = await (ss.index === Xs.Item ? this.sources.particleItemUrl(ss.word) : this.sources.particleTextureUrl(ss.word));
+            return this.load(ts(Ms, ss), "flipY")
           }
-          case rF.GreyscaleArmour:
-            return this.greyscaleArmour.load(FF.index, FF.word);
+          case zs.GreyscaleArmour:
+            return this.greyscaleArmour.load(ss.index, ss.word);
           default:
-            throw new AF.d("fetch", `image kind ${FF.kind}`, {
+            throw new Ys.d("fetch", `image kind ${ss.kind}`, {
               cause: null
             })
         }
       }
-      async glbImage(FF) {
-        var cF;
-        let IF = this.glbImages.get(FF.word);
-        if (void 0 === IF) {
-          const cF = this.glbTakenCount.get(FF.word),
-            KF = SF(await this.sources.glbUrl(FF.word), FF);
+      async glbImage(ss) {
+        var Ms;
+        let qs = this.glbImages.get(ss.word);
+        if (void 0 === qs) {
+          const Ms = this.glbTakenCount.get(ss.word),
+            Ps = ts(await this.sources.glbUrl(ss.word), ss);
           try {
-            IF = fF(await this.fetchFile(KF))
-          } catch (sF) {
-            throw new AF.d("fetch", KF, {
-              cause: sF
+            qs = Ws(await this.fetchFile(Ps))
+          } catch (as) {
+            throw new Ys.d("fetch", Ps, {
+              cause: as
             })
           }
-          this.glbTakenCount.get(FF.word) === cF && this.glbImages.set(FF.word, IF)
+          this.glbTakenCount.get(ss.word) === Ms && this.glbImages.set(ss.word, qs)
         }
-        const KF = null === (cF = IF) || void 0 === cF ? void 0 : cF[FF.index];
-        if (!KF) throw new AF.d("decode", `image ${FF.index} of file ${2147483647&FF.word}`, {
+        const Ps = null === (Ms = qs) || void 0 === Ms ? void 0 : Ms[ss.index];
+        if (!Ps) throw new Ys.d("decode", `image ${ss.index} of file ${2147483647&ss.word}`, {
           cause: null
         });
-        return KF
+        return Ps
       }
     }
 
-    function JF(FF) {
+    function Ds(ss) {
       let {
-        kind: cF,
-        index: IF,
-        word: KF
-      } = FF;
-      return `${cF}:${IF}:${KF}`
+        kind: Ms,
+        index: qs,
+        word: Ps
+      } = ss;
+      return `${Ms}:${qs}:${Ps}`
     }
 
-    function SF(FF, cF) {
-      if (null === FF) throw new AF.d("fetch", `no URL for image ${JF(cF)}`, {
+    function ts(ss, Ms) {
+      if (null === ss) throw new Ys.d("fetch", `no URL for image ${Ds(Ms)}`, {
         cause: null
       });
-      return FF
+      return ss
     }
 
-    function VF(FF, cF, IF) {
-      var KF, sF, AF;
-      const uF = new Uint8Array(16),
-        iF = new DataView(uF.buffer);
-      return iF.setUint8(0, FF.kind), iF.setUint8(1, FF.index), iF.setUint8(2, cF), iF.setUint32(4, FF.word, !0), iF.setUint32(8, null !== (KF = null === IF || void 0 === IF ? void 0 : IF.id) && void 0 !== KF ? KF : 0, !0), iF.setUint16(12, Math.min(null !== (sF = null === IF || void 0 === IF ? void 0 : IF.width) && void 0 !== sF ? sF : 0, 65535), !0), iF.setUint16(14, Math.min(null !== (AF = null === IF || void 0 === IF ? void 0 : IF.height) && void 0 !== AF ? AF : 0, 65535), !0), uF
+    function Gs(ss, Ms, qs) {
+      var Ps, as, Ys;
+      const bs = new Uint8Array(16),
+        gs = new DataView(bs.buffer);
+      return gs.setUint8(0, ss.kind), gs.setUint8(1, ss.index), gs.setUint8(2, Ms), gs.setUint32(4, ss.word, !0), gs.setUint32(8, null !== (Ps = null === qs || void 0 === qs ? void 0 : qs.id) && void 0 !== Ps ? Ps : 0, !0), gs.setUint16(12, Math.min(null !== (as = null === qs || void 0 === qs ? void 0 : qs.width) && void 0 !== as ? as : 0, 65535), !0), gs.setUint16(14, Math.min(null !== (Ys = null === qs || void 0 === qs ? void 0 : qs.height) && void 0 !== Ys ? Ys : 0, 65535), !0), bs
     }
-    const tF = 1179937895,
-      RF = 1313821514,
-      pF = 5130562;
+    const Zs = 1179937895,
+      Us = 1313821514,
+      Qs = 5130562;
 
-    function fF(FF) {
-      var cF;
-      const IF = new DataView(FF.buffer, FF.byteOffset, FF.byteLength);
-      if (FF.byteLength < 20 || IF.getUint32(0, !0) !== tF || IF.getUint32(16, !0) !== RF) return [];
-      let KF, sF = 20 + IF.getUint32(12, !0);
+    function Ws(ss) {
+      var Ms;
+      const qs = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+      if (ss.byteLength < 20 || qs.getUint32(0, !0) !== Zs || qs.getUint32(16, !0) !== Us) return [];
+      let Ps, as = 20 + qs.getUint32(12, !0);
       try {
-        KF = JSON.parse((new TextDecoder).decode(FF.subarray(20, sF)))
+        Ps = JSON.parse((new TextDecoder).decode(ss.subarray(20, as)))
       } catch {
         return []
       }
-      for (; sF + 8 <= FF.byteLength && IF.getUint32(sF + 4, !0) !== pF;) sF += 8 + IF.getUint32(sF, !0);
-      const AF = null !== (cF = KF.images) && void 0 !== cF ? cF : [];
-      if (0 === AF.length || sF + 8 > FF.byteLength) return AF.map((() => null));
-      const uF = FF.subarray(sF + 8, Math.min(FF.byteLength, sF + 8 + IF.getUint32(sF, !0)));
-      return AF.map((FF => {
-        var cF, IF, sF;
-        const AF = void 0 === FF.bufferView || null === (cF = KF.bufferViews) || void 0 === cF ? void 0 : cF[FF.bufferView];
-        if (!AF || 0 !== (null !== (IF = AF.buffer) && void 0 !== IF ? IF : 0) || void 0 === AF.byteLength) return null;
-        const iF = null !== (sF = AF.byteOffset) && void 0 !== sF ? sF : 0,
-          bF = iF + AF.byteLength;
-        return bF <= uF.byteLength ? uF.slice(iF, bF) : null
+      for (; as + 8 <= ss.byteLength && qs.getUint32(as + 4, !0) !== Qs;) as += 8 + qs.getUint32(as, !0);
+      const Ys = null !== (Ms = Ps.images) && void 0 !== Ms ? Ms : [];
+      if (0 === Ys.length || as + 8 > ss.byteLength) return Ys.map((() => null));
+      const bs = ss.subarray(as + 8, Math.min(ss.byteLength, as + 8 + qs.getUint32(as, !0)));
+      return Ys.map((ss => {
+        var Ms, qs, as;
+        const Ys = void 0 === ss.bufferView || null === (Ms = Ps.bufferViews) || void 0 === Ms ? void 0 : Ms[ss.bufferView];
+        if (!Ys || 0 !== (null !== (qs = Ys.buffer) && void 0 !== qs ? qs : 0) || void 0 === Ys.byteLength) return null;
+        const gs = null !== (as = Ys.byteOffset) && void 0 !== as ? as : 0,
+          vs = gs + Ys.byteLength;
+        return vs <= bs.byteLength ? bs.slice(gs, vs) : null
       }))
     }
   },
-  44217: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => rF,
-      e: () => AF,
-      g: () => GF,
-      j: () => uF
+  44311: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => zs,
+      h: () => Ys,
+      i: () => Xs,
+      j: () => bs
     });
-    var KF = IF(44206),
-      sF = IF(39142);
-    const AF = new class {
+    var Ps = qs(44291),
+      as = qs(39046);
+    const Ys = new class {
       constructor() {
         this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
       }
       get current() {
         return void 0 === this.session ? this.page : this.session
       }
-      setPageFiles(FF) {
+      setPageFiles(ss) {
         this.change((() => {
-          this.page = FF
+          this.page = ss
         }))
       }
-      setSessionFiles(FF) {
-        const cF = void 0 !== this.session && void 0 === FF;
+      setSessionFiles(ss) {
+        const Ms = void 0 !== this.session && void 0 === ss;
         if (this.change((() => {
-            this.session = FF
-          })), cF)
-          for (const IF of [...this.pageListeners]) IF()
+            this.session = ss
+          })), Ms)
+          for (const qs of [...this.pageListeners]) qs()
       }
       showsPage() {
         return void 0 === this.session
       }
-      onPageShown(FF) {
-        return this.pageListeners.add(FF), () => {
-          this.pageListeners.delete(FF)
+      onPageShown(ss) {
+        return this.pageListeners.add(ss), () => {
+          this.pageListeners.delete(ss)
         }
       }
-      setFollower(FF) {
-        this.follower = FF, this.startFollower()
+      setFollower(ss) {
+        this.follower = ss, this.startFollower()
       }
       wanted() {
         this.isWanted = !0;
-        for (const FF of [...this.wantedListeners]) FF();
+        for (const ss of [...this.wantedListeners]) ss();
         this.startFollower()
       }
-      onWanted(FF) {
-        return this.wantedListeners.add(FF), () => {
-          this.wantedListeners.delete(FF)
+      onWanted(ss) {
+        return this.wantedListeners.add(ss), () => {
+          this.wantedListeners.delete(ss)
         }
       }
-      onChange(FF) {
-        return this.listeners.add(FF), () => {
-          this.listeners.delete(FF)
+      onChange(ss) {
+        return this.listeners.add(ss), () => {
+          this.listeners.delete(ss)
         }
       }
       startFollower() {
-        const FF = this.follower;
-        this.isWanted && null !== FF && (this.follower = null, FF((() => {
-          this.follower = FF
+        const ss = this.follower;
+        this.isWanted && null !== ss && (this.follower = null, ss((() => {
+          this.follower = ss
         })))
       }
-      change(FF) {
-        const cF = this.current;
-        if (FF(), this.current !== cF)
-          for (const IF of this.listeners) IF()
+      change(ss) {
+        const Ms = this.current;
+        if (ss(), this.current !== Ms)
+          for (const qs of this.listeners) qs()
       }
     };
 
-    function uF(FF, cF) {
+    function bs(ss, Ms) {
       return {
-        ...FF,
+        ...ss,
         armourAtlasUrl: () => {
-          var IF, KF;
-          return null !== (IF = null === (KF = cF()) || void 0 === KF ? void 0 : KF.armourAtlasUrl()) && void 0 !== IF ? IF : FF.armourAtlasUrl()
+          var qs, Ps;
+          return null !== (qs = null === (Ps = Ms()) || void 0 === Ps ? void 0 : Ps.armourAtlasUrl()) && void 0 !== qs ? qs : ss.armourAtlasUrl()
         },
-        lifeformAtlasUrl: IF => bF(cF(), (FF => FF.LIFEFORM_ATLAS_PATHS[IF]), (() => FF.lifeformAtlasUrl(IF))),
-        groupAtlasUrl: IF => bF(cF(), (FF => FF.GROUP_ATLAS_PATHS[IF]), (() => FF.groupAtlasUrl(IF))),
-        particleItemUrl: KF => oF(cF(), (async () => {
-          const FF = await IF.e(49).then((() => IF(57490))).catch((() => null));
-          return (null === FF || void 0 === FF ? void 0 : FF.particleItemSprite(KF)) || null
-        }), (() => FF.particleItemUrl(KF))),
-        blockImageUrl: IF => oF(cF(), (async () => {
-          var FF, cF;
-          return null !== (FF = null === (cF = await iF()) || void 0 === cF ? void 0 : cF.blockImageName(IF)) && void 0 !== FF ? FF : null
-        }), (() => FF.blockImageUrl(IF)))
+        lifeformAtlasUrl: qs => vs(Ms(), (ss => ss.LIFEFORM_ATLAS_PATHS[qs]), (() => ss.lifeformAtlasUrl(qs))),
+        groupAtlasUrl: qs => vs(Ms(), (ss => ss.GROUP_ATLAS_PATHS[qs]), (() => ss.groupAtlasUrl(qs))),
+        particleItemUrl: Ps => Fs(Ms(), (async () => {
+          const ss = await qs.e(49).then((() => qs(57556))).catch((() => null));
+          return (null === ss || void 0 === ss ? void 0 : ss.particleItemSprite(Ps)) || null
+        }), (() => ss.particleItemUrl(Ps))),
+        blockImageUrl: qs => Fs(Ms(), (async () => {
+          var ss, Ms;
+          return null !== (ss = null === (Ms = await gs()) || void 0 === Ms ? void 0 : Ms.blockImageName(qs)) && void 0 !== ss ? ss : null
+        }), (() => ss.blockImageUrl(qs)))
       }
     }
 
-    function iF() {
-      return (0, sF.o)().catch((() => null))
+    function gs() {
+      return (0, as.l)().catch((() => null))
     }
 
-    function bF(FF, cF, IF) {
-      return oF(FF, (async () => {
-        var FF;
-        const IF = await iF(),
-          KF = null === IF ? null : cF(IF),
-          sF = null !== (FF = null === KF || void 0 === KF ? void 0 : KF.slice(KF.lastIndexOf("/") + 1)) && void 0 !== FF ? FF : null;
-        return "Player_Atlas" === sF ? null : sF
-      }), IF)
+    function vs(ss, Ms, qs) {
+      return Fs(ss, (async () => {
+        var ss;
+        const qs = await gs(),
+          Ps = null === qs ? null : Ms(qs),
+          as = null !== (ss = null === Ps || void 0 === Ps ? void 0 : Ps.slice(Ps.lastIndexOf("/") + 1)) && void 0 !== ss ? ss : null;
+        return "Player_Atlas" === as ? null : as
+      }), qs)
     }
-    async function oF(FF, cF, IF) {
-      if (null !== FF) {
-        const IF = await cF(),
-          KF = null === IF ? null : FF.textureUrl(IF);
-        if (null !== KF) return KF
+    async function Fs(ss, Ms, qs) {
+      if (null !== ss) {
+        const qs = await Ms(),
+          Ps = null === qs ? null : ss.textureUrl(qs);
+        if (null !== Ps) return Ps
       }
-      return IF()
+      return qs()
     }
-    const rF = 0;
+    const zs = 0;
 
-    function GF(FF) {
-      const cF = [KF.i.ArmourAtlas, KF.i.LifeformAtlas, KF.i.GroupAtlas, KF.i.BlockImage, KF.i.Particle];
-      FF.reload(cF, (FF => {
-        switch (FF.kind) {
-          case KF.i.Particle:
-            return FF.index === KF.k.Item;
-          case KF.i.LifeformAtlas:
-            return FF.word !== rF;
+    function Xs(ss) {
+      const Ms = [Ps.i.ArmourAtlas, Ps.i.LifeformAtlas, Ps.i.GroupAtlas, Ps.i.BlockImage, Ps.i.Particle];
+      ss.reload(Ms, (ss => {
+        switch (ss.kind) {
+          case Ps.i.Particle:
+            return ss.index === Ps.k.Item;
+          case Ps.i.LifeformAtlas:
+            return ss.word !== zs;
           default:
             return !0
         }
       }))
     }
   },
-  44155: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => KF,
-      i: () => iF,
-      l: () => sF,
-      m: () => AF
+  44236: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ps,
+      h: () => gs,
+      j: () => as,
+      l: () => Ys
     });
-    const KF = 1e3;
+    const Ps = 1e3;
 
-    function sF() {
-      bF((() => {
+    function as() {
+      vs((() => {
         window.location.reload()
       }))
     }
 
-    function AF() {
+    function Ys() {
       return new Promise((() => {}))
     }
 
-    function uF(FF) {
-      bF((() => {
-        window.location.replace(FF(window.location.href))
+    function bs(ss) {
+      vs((() => {
+        window.location.replace(ss(window.location.href))
       }))
     }
 
-    function iF(FF) {
-      Promise.resolve().then((() => IF(128))).then((cF => {
+    function gs(ss) {
+      Promise.resolve().then((() => qs(103))).then((Ms => {
         let {
-          currentUrl: IF
-        } = cF;
-        uF((() => IF.mergeSearchParamsInto(FF)))
+          currentUrl: qs
+        } = Ms;
+        bs((() => qs.mergeSearchParamsInto(ss)))
       }), (() => {
-        uF((() => FF))
+        bs((() => ss))
       }))
     }
 
-    function bF(FF) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => IF(2029))).then((cF => {
+    function vs(ss) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => qs(2114))).then((Ms => {
         let {
-          prepareForUnloadWithoutConfirmation: IF
-        } = cF;
+          prepareForUnloadWithoutConfirmation: qs
+        } = Ms;
         try {
-          IF()
-        } catch (KF) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", KF), window.onbeforeunload = null
+          qs()
+        } catch (Ps) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", Ps), window.onbeforeunload = null
         }
-        FF()
+        ss()
       }), (() => {
-        window.onbeforeunload = null, FF()
-      })) : FF()
+        window.onbeforeunload = null, ss()
+      })) : ss()
     }
   },
-  44129: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => bF,
-      d: () => oF
+  44212: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => vs,
+      h: () => Fs
     });
-    var KF = IF(38770),
-      sF = IF(44120),
-      AF = IF(5685),
-      uF = IF(980),
-      iF = IF(38993);
-    async function bF(FF, cF) {
-      return await Promise.all([(0, AF.f)(void 0, !0), (0, uF.n)()]), (0, KF.q)(FF, sF.f, {
-        ...cF,
-        memoryMaximumBytes: (0, iF.k)()
+    var Ps = qs(38691),
+      as = qs(44197),
+      Ys = qs(5729),
+      bs = qs(1003),
+      gs = qs(38915);
+    async function vs(ss, Ms) {
+      return await Promise.all([(0, Ys.i)(void 0, !0), (0, bs.r)()]), (0, Ps.i)(ss, as.h, {
+        ...Ms,
+        memoryMaximumBytes: (0, gs.j)()
       })
     }
-    async function oF() {
-      return await (0, AF.f)(void 0, !0), (0, KF.u)((0, iF.k)())
+    async function Fs() {
+      return await (0, Ys.i)(void 0, !0), (0, Ps.j)((0, gs.j)())
     }
   },
-  38795: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => BF,
-      f: () => rF,
-      j: () => QF,
-      n: () => GF,
-      r: () => JF,
-      v: () => YF,
-      y: () => zF,
-      z: () => kF
+  38728: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      c: () => is,
+      g: () => zs,
+      k: () => os,
+      o: () => Xs,
+      r: () => Ds,
+      t: () => Bs,
+      w: () => Os,
+      y: () => ds
     });
-    const KF = 30,
-      sF = 4;
-    let AF = 0,
-      uF = !1,
-      iF = !1,
-      bF = Number.NEGATIVE_INFINITY,
-      oF = [];
+    const Ps = 30,
+      as = 4;
+    let Ys = 0,
+      bs = !1,
+      gs = !1,
+      vs = Number.NEGATIVE_INFINITY,
+      Fs = [];
 
-    function rF() {
-      0 === AF && (uF = !1, iF = !1), AF++;
-      let FF = !1;
+    function zs() {
+      0 === Ys && (bs = !1, gs = !1), Ys++;
+      let ss = !1;
       return () => {
-        FF || (FF = !0, AF--)
+        ss || (ss = !0, Ys--)
       }
     }
 
-    function GF(FF) {
-      FF && (iF = !0)
+    function Xs(ss) {
+      ss && (gs = !0)
     }
 
-    function kF() {
-      return iF
+    function ds() {
+      return gs
     }
 
-    function QF(FF) {
-      uF = FF
+    function os(ss) {
+      bs = ss
     }
 
-    function YF() {
-      return AF > 0
+    function Bs() {
+      return Ys > 0
     }
 
-    function zF(FF) {
-      return !(AF > 0 && (uF || FF - bF < 1e3 / KF - sF)) && (bF = FF, !0)
+    function Os(ss) {
+      return !(Ys > 0 && (bs || ss - vs < 1e3 / Ps - as)) && (vs = ss, !0)
     }
 
-    function BF(FF) {
-      return oF.push(FF), () => {
-        oF = oF.filter((cF => cF !== FF))
+    function is(ss) {
+      return Fs.push(ss), () => {
+        Fs = Fs.filter((Ms => Ms !== ss))
       }
     }
 
-    function JF() {
-      if (0 === oF.length) return;
-      const FF = oF;
-      oF = [];
-      for (const IF of FF) try {
-        IF()
-      } catch (cF) {
-        console.warn("[bloxd-previews] an after-draw callback threw", cF)
+    function Ds() {
+      if (0 === Fs.length) return;
+      const ss = Fs;
+      Fs = [];
+      for (const qs of ss) try {
+        qs()
+      } catch (Ms) {
+        console.warn("[bloxd-previews] an after-draw callback threw", Ms)
       }
     }
   },
-  44161: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => pF,
-      c: () => kF,
-      g: () => VF,
-      k: () => RF,
-      o: () => tF,
-      s: () => fF
+  44240: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      b: () => Qs,
+      e: () => ds,
+      i: () => Gs,
+      l: () => Us,
+      o: () => Zs,
+      r: () => Ws
     });
-    var KF = IF(850),
-      sF = IF(26),
-      AF = IF(34),
-      uF = IF(4569),
-      iF = IF(1509),
-      bF = IF(36356),
-      oF = IF(954),
-      rF = IF(120),
-      GF = IF(848);
+    var Ps = qs(884),
+      as = qs(25),
+      Ys = qs(28),
+      bs = qs(4592),
+      gs = qs(1576),
+      vs = qs(36339),
+      Fs = qs(982),
+      zs = qs(90),
+      Xs = qs(875);
 
-    function kF() {
-      var FF;
-      const cF = (0, uF.Q)(),
-        IF = function(FF, cF) {
+    function ds() {
+      var ss;
+      const Ms = (0, bs.K)(),
+        qs = function(ss, Ms) {
           return {
-            sampleCount: FF.antiAliasing ? 4 : 1,
-            n: (0, uF.F)(FF.pixelScale, cF),
-            pixelated: (0, uF.B)(FF.pixelSmoothing)
+            sampleCount: ss.antiAliasing ? 4 : 1,
+            n: (0, bs.D)(ss.pixelScale, Ms),
+            pixelated: (0, bs.z)(ss.pixelSmoothing)
           }
-        }(sF.c.get("clientEscMenuOptions"), cF);
-      return IF.sampleCount > 1 && (0, bF.e)() && (IF.sampleCount = 1), IF.n = null !== (FF = (0, bF.s)()) && void 0 !== FF ? FF : IF.n, KF.i.includes((0, rF.getSoftwareRenderer)()) && (IF.sampleCount = 1, IF.n = Math.max(IF.n, (0, uF.F)(GF.w.pixelScale, cF))), IF
+        }(as.d.get("clientEscMenuOptions"), Ms);
+      return qs.sampleCount > 1 && (0, vs.b)() && (qs.sampleCount = 1), qs.n = null !== (ss = (0, vs.h)()) && void 0 !== ss ? ss : qs.n, Ps.e.includes((0, zs.getSoftwareRenderer)()) && (qs.sampleCount = 1, qs.n = Math.max(qs.n, (0, bs.D)(Xs.s.pixelScale, Ms))), qs
     }
-    let QF = null,
-      YF = null;
-    const zF = new Set;
-    let BF = null;
+    let os = null,
+      Bs = null;
+    const Os = new Set;
+    let is = null;
 
-    function JF() {
-      for (const FF of zF) FF()
+    function Ds() {
+      for (const ss of Os) ss()
     }
 
-    function SF() {
-      if (null === QF) {
-        const FF = document.createElement("div");
-        FF.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", FF.setAttribute("aria-hidden", "true"), document.body.append(FF), YF = FF, QF = new uF.d(FF, JF)
+    function ts() {
+      if (null === os) {
+        const ss = document.createElement("div");
+        ss.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", ss.setAttribute("aria-hidden", "true"), document.body.append(ss), Bs = ss, os = new bs.e(ss, Ds)
       }
-      return QF
+      return os
     }
 
-    function VF(FF) {
-      const cF = (0, uF.o)(),
-        [IF, KF] = SF().size(cF);
-      return (0, uF.j)(IF, KF, cF, FF.n)
+    function Gs(ss) {
+      const Ms = (0, bs.o)(),
+        [qs, Ps] = ts().size(Ms);
+      return (0, bs.l)(qs, Ps, Ms, ss.n)
     }
 
-    function tF(FF) {
-      var cF, IF, KF, sF;
-      const AF = (0, uF.o)(),
-        [bF, oF] = SF().size(AF);
-      if (bF <= 0 || oF <= 0) return null;
-      const rF = (0, uF.j)(bF, oF, AF, kF().n);
-      return (0, uF.f)(FF, rF), FF.style.left = `${null!==(cF=null===(IF=BF)||void 0===IF?void 0:IF.rect.left)&&void 0!==cF?cF:0}px`, FF.style.top = `${null!==(KF=null===(sF=BF)||void 0===sF?void 0:sF.rect.top)&&void 0!==KF?KF:0}px`, (0, iF.bb)(FF.style, BF), rF
+    function Zs(ss) {
+      var Ms, qs, Ps, as;
+      const Ys = (0, bs.o)(),
+        [vs, Fs] = ts().size(Ys);
+      if (vs <= 0 || Fs <= 0) return null;
+      const zs = (0, bs.l)(vs, Fs, Ys, ds().n);
+      return (0, bs.h)(ss, zs), ss.style.left = `${null!==(Ms=null===(qs=is)||void 0===qs?void 0:qs.rect.left)&&void 0!==Ms?Ms:0}px`, ss.style.top = `${null!==(Ps=null===(as=is)||void 0===as?void 0:as.rect.top)&&void 0!==Ps?Ps:0}px`, (0, gs.fb)(ss.style, is), zs
     }
 
-    function RF(FF) {
-      BF = FF, SF(), (0, iF.V)(YF.style, FF, ""), JF()
+    function Us(ss) {
+      is = ss, ts(), (0, gs.$)(Bs.style, ss, ""), Ds()
     }
 
-    function pF(FF, cF) {
-      FF.style.imageRendering = (0, uF.S)(cF.pixelated)
+    function Qs(ss, Ms) {
+      ss.style.imageRendering = (0, bs.N)(Ms.pixelated)
     }
 
-    function fF(FF, cF) {
-      const IF = (0, AF.o)("appManagerUpdated|clientEscMenuOptions", (() => {
-          pF(FF, kF()), cF()
+    function Ws(ss, Ms) {
+      const qs = (0, Ys.o)("appManagerUpdated|clientEscMenuOptions", (() => {
+          Qs(ss, ds()), Ms()
         })),
-        KF = (0, bF.A)(cF),
-        sF = (0, oF.n)(cF);
-      return SF(), zF.add(cF), () => {
-        IF(), KF(), sF(), zF.delete(cF)
+        Ps = (0, vs.s)(Ms),
+        as = (0, Fs.n)(Ms);
+      return ts(), Os.add(Ms), () => {
+        qs(), Ps(), as(), Os.delete(Ms)
       }
     }
   },
-  44219: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => AF
+  44315: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => Ys
     });
-    var KF = IF(44227),
-      sF = IF(44217);
-    const AF = new class {
-      constructor(FF) {
-        this.pack = FF, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, FF.onWanted((() => {
+    var Ps = qs(44318),
+      as = qs(44311);
+    const Ys = new class {
+      constructor(ss) {
+        this.pack = ss, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, ss.onWanted((() => {
           this.release()
         }))
       }
-      setGame(FF) {
-        if (void 0 === FF && null !== this.hold) return void(this.endedWhileHeld = !0);
+      setGame(ss) {
+        if (void 0 === ss && null !== this.hold) return void(this.endedWhileHeld = !0);
         this.hold = null, this.endedWhileHeld = !1;
-        const cF = this.inGame();
-        if (this.game = FF, this.update(), this.inGame() !== cF)
-          for (const IF of this.gameListeners) IF()
+        const Ms = this.inGame();
+        if (this.game = ss, this.update(), this.inGame() !== Ms)
+          for (const qs of this.gameListeners) qs()
       }
       inGame() {
         return void 0 !== this.game
       }
-      onGameChange(FF) {
-        return this.gameListeners.add(FF), () => {
-          this.gameListeners.delete(FF)
+      onGameChange(ss) {
+        return this.gameListeners.add(ss), () => {
+          this.gameListeners.delete(ss)
         }
       }
-      unwantedLeave(FF) {
-        FF && void 0 !== this.game ? this.hold = {
+      unwantedLeave(ss) {
+        ss && void 0 !== this.game ? this.hold = {
           game: this.game
         } : this.release()
       }
       rejoinHold() {
         return this.hold
       }
-      releaseHold(FF) {
-        null !== FF && FF === this.hold && this.release()
+      releaseHold(ss) {
+        null !== ss && ss === this.hold && this.release()
       }
       release() {
         if (null === this.hold) return;
-        const FF = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, FF && this.setGame(void 0)
+        const ss = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, ss && this.setGame(void 0)
       }
-      setSettled(FF) {
-        this.settle = FF, this.update()
+      setSettled(ss) {
+        this.settle = ss, this.update()
       }
       update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, KF.e)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, Ps.d)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
       }
-    }(sF.e)
+    }(as.h)
   },
-  44213: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF,
-      h: () => SF,
-      k: () => bF,
-      o: () => fF,
-      q: () => pF,
-      t: () => eF,
-      w: () => DF
+  44307: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      d: () => gs,
+      g: () => ts,
+      k: () => vs,
+      o: () => Ws,
+      p: () => Qs,
+      q: () => cs,
+      u: () => Ss
     });
-    var KF = IF(2729);
-    const sF = 8388608,
-      AF = 1e3,
-      uF = 3e4;
-    class iF extends Error {
-      constructor(FF, cF, IF) {
-        super(`${"fetch"===FF?"fetching":"decoding"} ${cF} failed`, IF), this.stage = FF, this.source = cF, this.name = "ShellImageError"
+    var Ps = qs(2797);
+    const as = 8388608,
+      Ys = 1e3,
+      bs = 3e4;
+    class gs extends Error {
+      constructor(ss, Ms, qs) {
+        super(`${"fetch"===ss?"fetching":"decoding"} ${Ms} failed`, qs), this.stage = ss, this.source = Ms, this.name = "ShellImageError"
       }
     }
-    async function bF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KF.G,
-        IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return rF(await oF(FF, cF), "string" === typeof FF ? FF : null, IF)
+    async function vs(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ps.G,
+        qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return zs(await Fs(ss, Ms), "string" === typeof ss ? ss : null, qs)
     }
-    async function oF(FF, cF) {
-      if ("string" !== typeof FF) return FF;
+    async function Fs(ss, Ms) {
+      if ("string" !== typeof ss) return ss;
       try {
-        return await cF(FF)
-      } catch (IF) {
-        throw new iF("fetch", FF, {
-          cause: IF
+        return await Ms(ss)
+      } catch (qs) {
+        throw new gs("fetch", ss, {
+          cause: qs
         })
       }
     }
-    async function rF(FF, cF, IF) {
+    async function zs(ss, Ms, qs) {
       try {
-        const cF = new Blob([FF.slice()], {
+        const Ms = new Blob([ss.slice()], {
           type: "image/png"
         });
-        return await createImageBitmap(cF, {
+        return await createImageBitmap(Ms, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: IF
+          imageOrientation: qs
         })
-      } catch (KF) {
-        throw new iF("decode", null !== cF && void 0 !== cF ? cF : `${FF.byteLength} bytes`, {
-          cause: KF
+      } catch (Ps) {
+        throw new gs("decode", null !== Ms && void 0 !== Ms ? Ms : `${ss.byteLength} bytes`, {
+          cause: Ps
         })
       }
     }
-    let GF = null;
-    const kF = new Map;
-    let QF = 1;
-    const YF = new Map,
-      zF = new Map,
-      BF = new Map;
-    let JF = null;
+    let Xs = null;
+    const ds = new Map;
+    let os = 1;
+    const Bs = new Map,
+      Os = new Map,
+      is = new Map;
+    let Ds = null;
 
-    function SF(FF) {
-      var cF;
-      if (GF = FF, null !== FF) {
-        null === (cF = FF.DuF) || void 0 === cF || cF.call(FF, RF);
-        for (const [cF, IF] of kF) VF(FF, cF, IF);
-        kF.clear()
+    function ts(ss) {
+      var Ms;
+      if (Xs = ss, null !== ss) {
+        null === (Ms = ss.Pgs) || void 0 === Ms || Ms.call(ss, Us);
+        for (const [Ms, qs] of ds) Gs(ss, Ms, qs);
+        ds.clear()
       }
     }
 
-    function VF(FF, cF, IF) {
-      YF.has(cF) && void 0 !== FF.xuF ? FF.xuF(cF, IF) : FF.LuF(cF, IF)
+    function Gs(ss, Ms, qs) {
+      Bs.has(Ms) && void 0 !== ss.bgs ? ss.bgs(Ms, qs) : ss.ags(Ms, qs)
     }
 
-    function tF(FF, cF) {
-      GF ? VF(GF, FF, cF) : kF.set(FF, cF)
+    function Zs(ss, Ms) {
+      Xs ? Gs(Xs, ss, Ms) : ds.set(ss, Ms)
     }
 
-    function RF(FF) {
-      const cF = YF.get(FF);
-      void 0 === cF || cF.decoding || (cF.decoding = !0, rF(cF.bytes, cF.url, cF.orientation).then((IF => {
-        cF.decoding = !1, YF.get(FF) === cF ? (cF.failures = 0, tF(FF, IF)) : IF.close()
-      }), (IF => {
-        cF.decoding = !1, cF.failures++, 1 === cF.failures && console.warn(`shellImages: decoding image ${FF} again failed; trying again until it decodes`, IF), setTimeout((() => {
-          RF(FF)
-        }), Math.min(AF * 2 ** (cF.failures - 1), uF))
+    function Us(ss) {
+      const Ms = Bs.get(ss);
+      void 0 === Ms || Ms.decoding || (Ms.decoding = !0, zs(Ms.bytes, Ms.url, Ms.orientation).then((qs => {
+        Ms.decoding = !1, Bs.get(ss) === Ms ? (Ms.failures = 0, Zs(ss, qs)) : qs.close()
+      }), (qs => {
+        Ms.decoding = !1, Ms.failures++, 1 === Ms.failures && console.warn(`shellImages: decoding image ${ss} again failed; trying again until it decodes`, qs), setTimeout((() => {
+          Us(ss)
+        }), Math.min(Ys * 2 ** (Ms.failures - 1), bs))
       })))
     }
 
-    function pF(FF) {
-      const cF = QF++;
-      return tF(cF, FF), cF
+    function Qs(ss) {
+      const Ms = os++;
+      return Zs(Ms, ss), Ms
     }
-    async function fF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : KF.G,
-        sF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        AF = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (AF && "string" === typeof cF && function() {
-          if (null === JF) {
-            let cF = null;
+    async function Ws(ss, Ms) {
+      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ps.G,
+        as = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        Ys = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (Ys && "string" === typeof Ms && function() {
+          if (null === Ds) {
+            let Ms = null;
             try {
-              var FF;
-              cF = null !== (FF = new URLSearchParams(window.location.search).get("labAtlasReuse")) && void 0 !== FF ? FF : window.localStorage.getItem("labAtlasReuse")
+              var ss;
+              Ms = null !== (ss = new URLSearchParams(window.location.search).get("labAtlasReuse")) && void 0 !== ss ? ss : window.localStorage.getItem("labAtlasReuse")
             } catch {}
-            JF = "on" === cF
+            Ds = "on" === Ms
           }
-          return JF
+          return Ds
         }()) {
-        const KF = function(FF, cF, IF, KF) {
-          const sF = `${IF} ${FF}`,
-            AF = zF.get(sF);
-          if (void 0 === AF) {
-            const AF = {
-              key: sF,
-              holders: new Set([KF]),
-              loaded: MF(FF, cF, IF, !0)
+        const Ps = function(ss, Ms, qs, Ps) {
+          const as = `${qs} ${ss}`,
+            Ys = Os.get(as);
+          if (void 0 === Ys) {
+            const Ys = {
+              key: as,
+              holders: new Set([Ps]),
+              loaded: Es(ss, Ms, qs, !0)
             };
-            return zF.set(sF, AF), AF.loaded.then((FF => {
-              BF.set(FF.id, AF)
+            return Os.set(as, Ys), Ys.loaded.then((ss => {
+              is.set(ss.id, Ys)
             }), (() => {
-              zF.get(sF) === AF && zF.delete(sF)
-            })), AF.loaded
+              Os.get(as) === Ys && Os.delete(as)
+            })), Ys.loaded
           }
-          if (AF.holders.has(KF)) return null;
-          return AF.holders.add(KF), AF.loaded.catch((() => MF(FF, cF, IF, !0)))
-        }(cF, IF, sF, FF);
-        if (null !== KF) return KF
+          if (Ys.holders.has(Ps)) return null;
+          return Ys.holders.add(Ps), Ys.loaded.catch((() => Es(ss, Ms, qs, !0)))
+        }(Ms, qs, as, ss);
+        if (null !== Ps) return Ps
       }
-      return MF(cF, IF, sF, AF)
+      return Es(Ms, qs, as, Ys)
     }
-    async function MF(FF, cF, IF, KF) {
-      const AF = "string" === typeof FF ? FF : null,
-        uF = await oF(FF, cF),
-        iF = await rF(uF, AF, IF),
+    async function Es(ss, Ms, qs, Ps) {
+      const Ys = "string" === typeof ss ? ss : null,
+        bs = await Fs(ss, Ms),
+        gs = await zs(bs, Ys, qs),
         {
-          width: bF,
-          height: GF
-        } = iF,
-        kF = QF++;
-      return KF && bF * GF * 4 >= sF && YF.set(kF, {
-        bytes: uF.slice(),
-        url: AF,
-        orientation: IF,
+          width: vs,
+          height: Xs
+        } = gs,
+        ds = os++;
+      return Ps && vs * Xs * 4 >= as && Bs.set(ds, {
+        bytes: bs.slice(),
+        url: Ys,
+        orientation: qs,
         decoding: !1,
         failures: 0
-      }), tF(kF, iF), {
-        id: kF,
-        width: bF,
-        height: GF
+      }), Zs(ds, gs), {
+        id: ds,
+        width: vs,
+        height: Xs
       }
     }
 
-    function eF(FF, cF) {
-      const IF = BF.get(cF);
-      void 0 !== IF && (!IF.holders.delete(FF) || IF.holders.size > 0) || LF(cF)
+    function cs(ss, Ms) {
+      const qs = is.get(Ms);
+      void 0 !== qs && (!qs.holders.delete(ss) || qs.holders.size > 0) || ps(Ms)
     }
 
-    function DF(FF) {
-      const cF = BF.get(FF);
-      void 0 !== cF && cF.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${FF} is shared: releaseHeldImage releases it once its last holder does`) : LF(FF)
+    function Ss(ss) {
+      const Ms = is.get(ss);
+      void 0 !== Ms && Ms.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${ss} is shared: releaseHeldImage releases it once its last holder does`) : ps(ss)
     }
 
-    function LF(FF) {
-      var cF;
-      const IF = BF.get(FF);
-      void 0 !== IF && (BF.delete(FF), zF.get(IF.key) === IF && zF.delete(IF.key)), YF.delete(FF);
-      const KF = kF.get(FF);
-      if (KF) return KF.close(), void kF.delete(FF);
-      null === (cF = GF) || void 0 === cF || cF.auF(FF)
+    function ps(ss) {
+      var Ms;
+      const qs = is.get(ss);
+      void 0 !== qs && (is.delete(ss), Os.get(qs.key) === qs && Os.delete(qs.key)), Bs.delete(ss);
+      const Ps = ds.get(ss);
+      if (Ps) return Ps.close(), void ds.delete(ss);
+      null === (Ms = Xs) || void 0 === Ms || Ms.ggs(ss)
     }
   },
-  44125: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/bloxd_wasm_models_bg.08f5788639a4b0c63f70.wasm"
+  44204: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/bloxd_wasm_models_bg.dfb4a83aa2684fcc77a8.wasm"
   },
-  44122: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/bloxd_wasm_workers_bg.b42ab0567cc0d14cf296.wasm"
+  44200: (ss, Ms, qs) => {
+    ss.exports = qs.p + "static/media/bloxd_wasm_workers_bg.49fd72f0fe7f171c32a0.wasm"
   },
-  40963: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  41014: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
   },
-  40951: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  41001: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
   },
-  40966: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  41018: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  40943: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  40999: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
   },
-  40958: FF => {
-    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  41009: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  44120: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => sF,
-      f: () => KF
+  44197: (ss, Ms, qs) => {
+    qs.d(Ms, {
+      e: () => as,
+      h: () => Ps
     });
-    const KF = {
+    const Ps = {
       name: "bloxd_wasm_workers",
       url: function() {
-        return new IF.U(IF(44122))
+        return new qs.U(qs(44200))
       }
     };
-    const sF = {
+    const as = {
       name: "bloxd_wasm_models",
       url: function() {
-        return new IF.U(IF(44125))
+        return new qs.U(qs(44204))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);

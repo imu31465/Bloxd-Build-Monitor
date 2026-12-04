@@ -1,197 +1,197 @@
 export const id = 745;
 export const ids = [745];
 export const modules = {
-  67670: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      rebuildScenePbrPipelines: () => iF,
-      rebuildSceneRenderables: () => bF
+  67911: (ss, Ms, qs) => {
+    qs.r(Ms), qs.d(Ms, {
+      rebuildScenePbrPipelines: () => gs,
+      rebuildSceneRenderables: () => vs
     });
-    var KF = IF(56551),
-      sF = (FF, cF) => FF.order - cF.order,
-      AF = 8,
-      uF = FF => bF(FF);
-    async function iF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      await oF(FF, "pbr", cF)
+    var Ps = qs(56642),
+      as = (ss, Ms) => ss.order - Ms.order,
+      Ys = 8,
+      bs = ss => vs(ss);
+    async function gs(ss) {
+      let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      await Fs(ss, "pbr", Ms)
     }
-    async function bF(FF) {
-      await oF(FF, void 0, !1)
+    async function vs(ss) {
+      await Fs(ss, void 0, !1)
     }
-    async function oF(FF, cF, iF) {
-      const bF = FF;
-      if (!bF._built && !iF) return;
-      const oF = bF._lightListVersion ?? 0,
-        rF = bF.surface.engine,
-        GF = FF => {
-          bF._z ? FF.forEach((FF => FF())) : (0, KF.h)(rF, (() => FF.forEach((FF => FF()))))
+    async function Fs(ss, Ms, gs) {
+      const vs = ss;
+      if (!vs._built && !gs) return;
+      const Fs = vs._lightListVersion ?? 0,
+        zs = vs.surface.engine,
+        Xs = ss => {
+          vs._z ? ss.forEach((ss => ss())) : (0, Ps.g)(zs, (() => ss.forEach((ss => ss()))))
         };
-      let kF = !1,
-        QF = !1,
-        YF = !1,
-        zF = !1;
+      let ds = !1,
+        os = !1,
+        Bs = !1,
+        Os = !1;
       try {
-        for (let FF = 1;; FF++) {
-          if (void 0 !== cF) {
-            await BF();
+        for (let ss = 1;; ss++) {
+          if (void 0 !== Ms) {
+            await is();
             break
           }
-          if (SF(bF), await BF(), !JF(bF)) break;
-          if (FF >= AF) {
-            bF._rebuildHook = uF, zF = !0, QF = !0;
+          if (ts(vs), await is(), !Ds(vs)) break;
+          if (ss >= Ys) {
+            vs._rebuildHook = bs, Os = !0, os = !0;
             break
           }
         }
-        YF = !0
+        Bs = !0
       } finally {
-        if (kF && (bF._renderables.sort(sF), bF._renderableVersion++, bF._materialEpoch++, bF._built && bF._frameGraph.build()), void 0 === cF && YF && !QF && (bF._lightListVersion ?? 0) === oF) {
-          const FF = bF._pendingTopologyRetirements?.splice(0);
-          FF?.length && GF(FF), zF || (bF._rebuildHook = void 0)
+        if (ds && (vs._renderables.sort(as), vs._renderableVersion++, vs._materialEpoch++, vs._built && vs._frameGraph.build()), void 0 === Ms && Bs && !os && (vs._lightListVersion ?? 0) === Fs) {
+          const ss = vs._pendingTopologyRetirements?.splice(0);
+          ss?.length && Xs(ss), Os || (vs._rebuildHook = void 0)
         }
       }
-      async function BF() {
-        for (const [FF, KF] of bF._groups) {
-          if (void 0 !== cF && FF._materialFamily !== cF) continue;
-          if (0 === KF.length) {
-            (KF.o || KF.r) && (VF(FF, KF), kF = !0);
+      async function is() {
+        for (const [ss, Ps] of vs._groups) {
+          if (void 0 !== Ms && ss._materialFamily !== Ms) continue;
+          if (0 === Ps.length) {
+            (Ps.o || Ps.r) && (Gs(ss, Ps), ds = !0);
             continue
           }
-          const sF = bF._runtimeBuilds;
-          await (sF?.wait(KF));
-          let AF = !1;
-          const iF = async () => {
-            const cF = bF._runtimeBuilds,
-              IF = [...KF].filter((cF => bF.meshes.includes(cF) && cF.material?._buildGroup === FF));
-            if (0 === IF.length) return void VF(FF, KF);
-            const uF = !!KF.r,
-              iF = bF._disposables.length,
-              oF = new Map,
-              rF = new Map(IF.map((FF => [FF, FF.material])));
-            for (const FF of IF) {
-              const IF = bF._meshDisposables.get(FF);
-              IF && (oF.set(FF, IF), bF._meshDisposables.delete(FF), cF?.holdPendingDisposers(FF, IF))
+          const as = vs._runtimeBuilds;
+          await (as?.wait(Ps));
+          let Ys = !1;
+          const gs = async () => {
+            const Ms = vs._runtimeBuilds,
+              qs = [...Ps].filter((Ms => vs.meshes.includes(Ms) && Ms.material?._buildGroup === ss));
+            if (0 === qs.length) return void Gs(ss, Ps);
+            const bs = !!Ps.r,
+              gs = vs._disposables.length,
+              Fs = new Map,
+              zs = new Map(qs.map((ss => [ss, ss.material])));
+            for (const ss of qs) {
+              const qs = vs._meshDisposables.get(ss);
+              qs && (Fs.set(ss, qs), vs._meshDisposables.delete(ss), Ms?.holdPendingDisposers(ss, qs))
             }
-            let kF, QF;
-            bF._p = FF => (QF = FF, !0);
+            let ds, os;
+            vs._p = ss => (os = ss, !0);
             try {
-              kF = await FF(bF, IF)
-            } catch (pF) {
-              QF?.[1]();
-              for (const sF of IF) {
-                const IF = oF.get(sF),
-                  AF = bF._meshDisposables.get(sF);
-                if (AF && AF !== IF)
-                  for (const FF of AF) FF();
-                const uF = bF.meshes.includes(sF) && sF.material === rF.get(sF) && sF.material?._buildGroup === FF && KF.includes(sF);
-                IF && uF ? bF._meshDisposables.set(sF, IF) : (bF._meshDisposables.delete(sF), IF && GF(IF)), IF && cF?.releasePendingDisposers(sF, IF)
+              ds = await ss(vs, qs)
+            } catch (Qs) {
+              os?.[1]();
+              for (const as of qs) {
+                const qs = Fs.get(as),
+                  Ys = vs._meshDisposables.get(as);
+                if (Ys && Ys !== qs)
+                  for (const ss of Ys) ss();
+                const bs = vs.meshes.includes(as) && as.material === zs.get(as) && as.material?._buildGroup === ss && Ps.includes(as);
+                qs && bs ? vs._meshDisposables.set(as, qs) : (vs._meshDisposables.delete(as), qs && Xs(qs)), qs && Ms?.releasePendingDisposers(as, qs)
               }
-              throw pF
+              throw Qs
             } finally {
-              delete bF._p
+              delete vs._p
             }
-            if (bF._z || sF?._d()) {
-              QF?.[1]();
-              for (const cF of IF) {
-                const FF = bF._meshDisposables.get(cF),
-                  IF = oF.get(cF);
-                if (FF && FF !== IF)
-                  for (const cF of FF) cF();
-                bF._meshDisposables.delete(cF)
+            if (vs._z || as?._d()) {
+              os?.[1]();
+              for (const Ms of qs) {
+                const ss = vs._meshDisposables.get(Ms),
+                  qs = Fs.get(Ms);
+                if (ss && ss !== qs)
+                  for (const Ms of ss) Ms();
+                vs._meshDisposables.delete(Ms)
               }
-              for (const cF of bF._disposables.splice(0)) cF();
-              const FF = [...oF.values()].flat();
-              GF(FF);
-              for (const [IF, KF] of oF) cF?.releasePendingDisposers(IF, KF);
+              for (const Ms of vs._disposables.splice(0)) Ms();
+              const ss = [...Fs.values()].flat();
+              Xs(ss);
+              for (const [qs, Ps] of Fs) Ms?.releasePendingDisposers(qs, Ps);
               return
             }
-            QF?.[0](), FF._rebuildSingle = kF.rebuildSingle, KF.r = bF._runtimeBuilds?.base(FF, kF.rebuildSingle) ?? kF.rebuildSingle, "pbr" === FF._materialFamily && kF._G && (KF._w = null), uF && tF(bF, iF);
-            const YF = new Set(IF.filter((cF => bF.meshes.includes(cF) && cF.material === rF.get(cF) && cF.material?._buildGroup === FF && KF.includes(cF))));
-            if (YF.size !== IF.length && kF.renderables.some((FF => !FF.mesh))) {
-              for (const FF of IF) {
-                const IF = bF._meshDisposables.get(FF),
-                  KF = oF.get(FF);
-                if (IF && IF !== KF)
-                  for (const FF of IF) FF();
-                KF && bF.meshes.includes(FF) ? bF._meshDisposables.set(FF, KF) : (bF._meshDisposables.delete(FF), KF && GF(KF)), KF && cF?.releasePendingDisposers(FF, KF)
+            os?.[0](), ss._rebuildSingle = ds.rebuildSingle, Ps.r = vs._runtimeBuilds?.base(ss, ds.rebuildSingle) ?? ds.rebuildSingle, "pbr" === ss._materialFamily && ds._G && (Ps._w = null), bs && Zs(vs, gs);
+            const Bs = new Set(qs.filter((Ms => vs.meshes.includes(Ms) && Ms.material === zs.get(Ms) && Ms.material?._buildGroup === ss && Ps.includes(Ms))));
+            if (Bs.size !== qs.length && ds.renderables.some((ss => !ss.mesh))) {
+              for (const ss of qs) {
+                const qs = vs._meshDisposables.get(ss),
+                  Ps = Fs.get(ss);
+                if (qs && qs !== Ps)
+                  for (const ss of qs) ss();
+                Ps && vs.meshes.includes(ss) ? vs._meshDisposables.set(ss, Ps) : (vs._meshDisposables.delete(ss), Ps && Xs(Ps)), Ps && Ms?.releasePendingDisposers(ss, Ps)
               }
-              return void(AF = !0)
+              return void(Ys = !0)
             }
-            const zF = new Set;
-            for (const FF of IF)
-              if (YF.has(FF)) zF.add(FF.material), bF._runtimeBuilds?.reset(FF);
+            const Os = new Set;
+            for (const ss of qs)
+              if (Bs.has(ss)) Os.add(ss.material), vs._runtimeBuilds?.reset(ss);
               else {
-                const IF = oF.get(FF),
-                  KF = bF._meshDisposables.get(FF);
-                if (KF && KF !== IF)
-                  for (const FF of KF) FF();
-                IF && bF.meshes.includes(FF) ? (bF._meshDisposables.set(FF, IF), oF.delete(FF), cF?.releasePendingDisposers(FF, IF)) : bF._meshDisposables.delete(FF)
-              } for (const FF of zF) FF._csmGen = (FF._csmGen ?? 0) + 1;
-            const BF = KF.o,
-              JF = BF?.length ? new Set(BF) : null;
-            for (let FF = bF._renderables.length - 1; FF >= 0; FF--) {
-              const cF = bF._renderables[FF];
-              (YF.has(cF.mesh) || JF?.has(cF)) && bF._renderables.splice(FF, 1)
+                const qs = Fs.get(ss),
+                  Ps = vs._meshDisposables.get(ss);
+                if (Ps && Ps !== qs)
+                  for (const ss of Ps) ss();
+                qs && vs.meshes.includes(ss) ? (vs._meshDisposables.set(ss, qs), Fs.delete(ss), Ms?.releasePendingDisposers(ss, qs)) : vs._meshDisposables.delete(ss)
+              } for (const ss of Os) ss._csmGen = (ss._csmGen ?? 0) + 1;
+            const is = Ps.o,
+              Ds = is?.length ? new Set(is) : null;
+            for (let ss = vs._renderables.length - 1; ss >= 0; ss--) {
+              const Ms = vs._renderables[ss];
+              (Bs.has(Ms.mesh) || Ds?.has(Ms)) && vs._renderables.splice(ss, 1)
             }
-            const SF = kF.renderables.filter((FF => !FF.mesh || YF.has(FF.mesh)));
-            bF._renderables.push(...SF), KF.o = SF;
-            const RF = [...oF.values()].flat();
-            GF(RF);
-            for (const [FF, KF] of oF) cF?.releasePendingDisposers(FF, KF)
+            const ts = ds.renderables.filter((ss => !ss.mesh || Bs.has(ss.mesh)));
+            vs._renderables.push(...ts), Ps.o = ts;
+            const Us = [...Fs.values()].flat();
+            Xs(Us);
+            for (const [ss, Ps] of Fs) Ms?.releasePendingDisposers(ss, Ps)
           }, {
-            X: oF
-          } = await Promise.resolve().then((() => IF(67167))), rF = 3;
-          for (let cF = 1;; cF++) {
-            if (AF = !1, await oF(bF, FF, iF), bF._z || sF?._d()) return void(QF = !0);
-            if (!AF) break;
-            if (cF >= rF) {
-              VF(FF, KF), bF._rebuildHook = uF, zF = !0, QF = !0;
+            X: Fs
+          } = await Promise.resolve().then((() => qs(67414))), zs = 3;
+          for (let Ms = 1;; Ms++) {
+            if (Ys = !1, await Fs(vs, ss, gs), vs._z || as?._d()) return void(os = !0);
+            if (!Ys) break;
+            if (Ms >= zs) {
+              Gs(ss, Ps), vs._rebuildHook = bs, Os = !0, os = !0;
               break
             }
           }
-          AF ? kF = !0 : kF = !0
+          Ys ? ds = !0 : ds = !0
         }
       }
 
-      function JF(FF) {
-        for (const cF of FF.meshes) {
-          const IF = cF.material?._buildGroup;
-          if (IF && !FF._groups.get(IF)?.includes(cF)) return !0
+      function Ds(ss) {
+        for (const Ms of ss.meshes) {
+          const qs = Ms.material?._buildGroup;
+          if (qs && !ss._groups.get(qs)?.includes(Ms)) return !0
         }
         return !1
       }
 
-      function SF(FF) {
-        const cF = new Map;
-        for (const IF of FF.meshes) {
-          const FF = IF.material?._buildGroup;
-          if (!FF) continue;
-          const KF = cF.get(FF);
-          KF ? KF.push(IF) : cF.set(FF, [IF])
+      function ts(ss) {
+        const Ms = new Map;
+        for (const qs of ss.meshes) {
+          const ss = qs.material?._buildGroup;
+          if (!ss) continue;
+          const Ps = Ms.get(ss);
+          Ps ? Ps.push(qs) : Ms.set(ss, [qs])
         }
-        for (const [IF, KF] of FF._groups) {
-          const FF = cF.get(IF) ?? [];
-          (KF.length !== FF.length || FF.some(((FF, cF) => KF[cF] !== FF))) && (KF.length = 0, KF.push(...FF)), cF.delete(IF)
+        for (const [qs, Ps] of ss._groups) {
+          const ss = Ms.get(qs) ?? [];
+          (Ps.length !== ss.length || ss.some(((ss, Ms) => Ps[Ms] !== ss))) && (Ps.length = 0, Ps.push(...ss)), Ms.delete(qs)
         }
-        for (const [IF, KF] of cF) {
-          const cF = KF;
-          FF._groups.set(IF, cF)
+        for (const [qs, Ps] of Ms) {
+          const Ms = Ps;
+          ss._groups.set(qs, Ms)
         }
       }
 
-      function VF(FF, cF) {
-        const IF = cF.o;
-        if (IF?.length) {
-          const FF = new Set(IF);
-          for (let cF = bF._renderables.length - 1; cF >= 0; cF--) FF.has(bF._renderables[cF]) && bF._renderables.splice(cF, 1)
+      function Gs(ss, Ms) {
+        const qs = Ms.o;
+        if (qs?.length) {
+          const ss = new Set(qs);
+          for (let Ms = vs._renderables.length - 1; Ms >= 0; Ms--) ss.has(vs._renderables[Ms]) && vs._renderables.splice(Ms, 1)
         }
-        cF.o = void 0, cF.r = void 0, bF._runtimeBuilds?.dropBase(FF), bF._rebuildHook = uF, zF = !0
+        Ms.o = void 0, Ms.r = void 0, vs._runtimeBuilds?.dropBase(ss), vs._rebuildHook = bs, Os = !0
       }
 
-      function tF(FF, cF) {
-        const IF = new Set(FF._disposables.slice(0, cF));
-        for (let KF = FF._disposables.length - 1; KF >= cF; KF--) IF.has(FF._disposables[KF]) && FF._disposables.splice(KF, 1)
+      function Zs(ss, Ms) {
+        const qs = new Set(ss._disposables.slice(0, Ms));
+        for (let Ps = ss._disposables.length - 1; Ps >= Ms; Ps--) qs.has(ss._disposables[Ps]) && ss._disposables.splice(Ps, 1)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const ss in modules) Object.freeze(modules[ss]);
