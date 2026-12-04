@@ -1,601 +1,601 @@
 export const id = 228;
 export const ids = [228];
 export const modules = {
-  39437: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      default: () => Bj
+  39300: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      default: () => sc
     });
-    var fs = xs(66),
-      Bs = xs(1861),
-      Gs = xs(456),
-      Ys = xs(771),
-      Xs = xs(1938),
-      rs = xs(1495),
-      Es = xs(1879),
-      qs = xs(1831),
-      Ns = xs(4221);
-    const Ks = {
+    var KF = IF(83),
+      sF = IF(1786),
+      AF = IF(450),
+      uF = IF(769),
+      iF = IF(1878),
+      bF = IF(1467),
+      oF = IF(1807),
+      rF = IF(1756),
+      GF = IF(4154);
+    const kF = {
       retries: 2,
       minTimeout: 2e3
     };
-    var ws = xs(1325),
-      Ls = xs(1933),
-      Vs = xs(1331),
-      Fs = xs(2307),
-      is = xs(1418),
-      Os = xs(439),
-      ps = xs(3976),
-      us = xs(5382),
-      gs = xs(1787),
-      es = xs(1774),
-      Rs = xs(1852),
-      Ss = xs(4145),
-      bs = xs(4161),
-      Ws = xs(16048),
-      cs = xs(3581),
-      Hs = xs(1311),
-      vs = xs.n(Hs),
-      Us = xs(1676),
-      Ts = xs(1518);
+    var QF = IF(1307),
+      YF = IF(1876),
+      zF = IF(1316),
+      BF = IF(2249),
+      JF = IF(1393),
+      SF = IF(432),
+      VF = IF(3895),
+      tF = IF(5296),
+      RF = IF(1722),
+      pF = IF(1714),
+      fF = IF(1775),
+      MF = IF(4084),
+      eF = IF(4097),
+      DF = IF(15811),
+      LF = IF(3515),
+      CF = IF(1294),
+      xF = IF.n(CF),
+      aF = IF(1625),
+      qF = IF(1490);
 
-    function ys(ss) {
+    function PF(FF) {
       let {
-        icon: ds,
-        label: xs,
-        value: fs
-      } = ss;
-      return (0, Ts.jsxs)("div", {
+        icon: cF,
+        label: IF,
+        value: KF
+      } = FF;
+      return (0, qF.jsxs)("div", {
         className: "PlayerProfileStat",
-        children: [(0, Ts.jsx)(Us.e, {
-          name: ds,
+        children: [(0, qF.jsx)(aF.b, {
+          name: cF,
           className: "PlayerProfileStatIcon"
-        }), (0, Ts.jsxs)("div", {
+        }), (0, qF.jsxs)("div", {
           className: "PlayerProfileStatText",
-          children: [(0, Ts.jsx)("div", {
+          children: [(0, qF.jsx)("div", {
             className: "PlayerProfileStatLabel SmallTextLight",
-            children: xs
-          }), (0, Ts.jsx)("div", {
+            children: IF
+          }), (0, qF.jsx)("div", {
             className: "PlayerProfileStatValue",
-            children: fs
+            children: KF
           })]
         })]
       })
     }
-    var Zs = xs(36522),
-      Cs = xs(5806),
-      As = xs(1477),
-      zs = xs(1636);
-    var as = xs(5012),
-      ls = xs(1646);
+    var TF = IF(36314),
+      dF = IF(5736),
+      XF = IF(1442),
+      yF = IF(1590);
+    var lF = IF(4942),
+      HF = IF(1600);
 
-    function os(ss, ds, xs) {
-      const fs = [];
-      for (let Bs = xs - (0, Cs.p)(xs); Bs + Cs.d > ds; Bs -= Cs.d) {
-        const Gs = [];
-        for (let fs = Bs; fs < Bs + Cs.d; fs++) Gs.push(fs < ds || fs > xs ? null : {
-          day: fs,
-          played: ss.has(fs)
+    function OF(FF, cF, IF) {
+      const KF = [];
+      for (let sF = IF - (0, dF.p)(IF); sF + dF.c > cF; sF -= dF.c) {
+        const AF = [];
+        for (let KF = sF; KF < sF + dF.c; KF++) AF.push(KF < cF || KF > IF ? null : {
+          day: KF,
+          played: FF.has(KF)
         });
-        fs.push({
-          start: Bs,
-          days: Gs
+        KF.push({
+          start: sF,
+          days: AF
         })
       }
-      return fs
+      return KF
     }
-    const ms = {
+    const UF = {
       one: "st",
       two: "nd",
       few: "rd",
       other: "th"
     };
 
-    function Is(ss, ds) {
-      var xs;
-      const fs = new Date(ds * Gs.g);
-      if (ss !== As.d.ENGLISH) return new Intl.DateTimeFormat(ss, {
+    function hF(FF, cF) {
+      var IF;
+      const KF = new Date(cF * AF.f);
+      if (FF !== XF.d.ENGLISH) return new Intl.DateTimeFormat(FF, {
         month: "short",
         day: "numeric",
         timeZone: "UTC"
-      }).format(fs);
-      const Bs = fs.getUTCDate(),
-        Ys = null !== (xs = ms[new Intl.PluralRules("en", {
+      }).format(KF);
+      const sF = KF.getUTCDate(),
+        uF = null !== (IF = UF[new Intl.PluralRules("en", {
           type: "ordinal"
-        }).select(Bs)]) && void 0 !== xs ? xs : "th";
-      return `${new Intl.DateTimeFormat("en",{month:"short",timeZone:"UTC"}).format(fs)} ${Bs}${Ys}`
+        }).select(sF)]) && void 0 !== IF ? IF : "th";
+      return `${new Intl.DateTimeFormat("en",{month:"short",timeZone:"UTC"}).format(KF)} ${sF}${uF}`
     }
-    const Qs = {
+    const mF = {
       anyone: "homePage:profileVisibilityAnyone",
       friends: "homePage:profileVisibilityFriends",
       self: "homePage:profileVisibilitySelf"
     };
 
-    function ks(ss) {
-      return ss instanceof HTMLElement && void 0 !== ss.dataset.day ? {
-        element: ss,
-        day: Number(ss.dataset.day)
+    function nF(FF) {
+      return FF instanceof HTMLElement && void 0 !== FF.dataset.day ? {
+        element: FF,
+        day: Number(FF.dataset.day)
       } : null
     }
-    const Ps = (0, fs.memo)((function(ss) {
-      var ds;
+    const ZF = (0, KF.memo)((function(FF) {
+      var cF;
       let {
-        playDays: xs,
-        hidden: Bs,
-        extraPlayedDay: Ys,
-        savedVisibility: Xs,
-        userContext: rs,
-        onVisibilitySaved: Es
-      } = ss;
+        playDays: IF,
+        hidden: sF,
+        extraPlayedDay: uF,
+        savedVisibility: iF,
+        userContext: bF,
+        onVisibilitySaved: oF
+      } = FF;
       const {
-        t: Ns,
-        selectedLanguage: Ks
-      } = (0, is.I)(), [ws, Ls] = (0, fs.useState)("last12Months"), [Vs, Fs] = (0, fs.useState)(null), {
-        visibility: Os,
-        setVisibility: ps
-      } = function(ss, ds, xs) {
-        const [Bs, Gs] = (0, fs.useState)(null), Ys = (0, fs.useRef)(0), Xs = (0, fs.useRef)(null), rs = (0, fs.useRef)(Promise.resolve()), Es = (0, fs.useRef)(!0);
-        return (0, fs.useEffect)((() => (Es.current = !0, () => {
-          Es.current = !1
+        t: GF,
+        selectedLanguage: kF
+      } = (0, JF.F)(), [QF, YF] = (0, KF.useState)("last12Months"), [zF, BF] = (0, KF.useState)(null), {
+        visibility: SF,
+        setVisibility: VF
+      } = function(FF, cF, IF) {
+        const [sF, AF] = (0, KF.useState)(null), uF = (0, KF.useRef)(0), iF = (0, KF.useRef)(null), bF = (0, KF.useRef)(Promise.resolve()), oF = (0, KF.useRef)(!0);
+        return (0, KF.useEffect)((() => (oF.current = !0, () => {
+          oF.current = !1
         })), []), {
-          visibility: null === ds ? null : null !== Bs && void 0 !== Bs ? Bs : ds,
-          setVisibility: (0, fs.useCallback)((ds => {
-            const fs = ++Ys.current;
-            Gs(ds), rs.current = rs.current.then((() => qs.b.setPlayDaysVisibility(ss, ds))).then((() => {
-              Xs.current = ds, fs === Ys.current && xs()
-            }), (ss => {
-              var ds;
-              (console.error("Failed to set play days visibility", ss), fs === Ys.current) && (Es.current && (Gs(Xs.current), zs.NotificationProvider.showAlertPopup({
-                title: null !== (ds = null === ss || void 0 === ss ? void 0 : ss.errorMessageForUser) && void 0 !== ds ? ds : "general:error",
+          visibility: null === cF ? null : null !== sF && void 0 !== sF ? sF : cF,
+          setVisibility: (0, KF.useCallback)((cF => {
+            const KF = ++uF.current;
+            AF(cF), bF.current = bF.current.then((() => rF.d.setPlayDaysVisibility(FF, cF))).then((() => {
+              iF.current = cF, KF === uF.current && IF()
+            }), (FF => {
+              var cF;
+              (console.error("Failed to set play days visibility", FF), KF === uF.current) && (oF.current && (AF(iF.current), yF.NotificationProvider.showAlertPopup({
+                title: null !== (cF = null === FF || void 0 === FF ? void 0 : FF.errorMessageForUser) && void 0 !== cF ? cF : "general:error",
                 confirmText: "general:ok"
-              })), xs().then((ss => {
-                ss && Es.current && fs === Ys.current && Gs(null)
+              })), IF().then((FF => {
+                FF && oF.current && KF === uF.current && AF(null)
               })))
             }))
-          }), [ss, xs])
+          }), [FF, IF])
         }
-      }(rs, Xs, Es), {
-        played: us,
-        lastDay: gs
-      } = (0, fs.useMemo)((() => {
-        const ss = new Set((0, Cs.o)(xs));
-        return null !== Ys && ss.add(Ys), {
-          played: ss,
-          lastDay: Math.max((0, Cs.l)(), ...ss)
+      }(bF, iF, oF), {
+        played: tF,
+        lastDay: RF
+      } = (0, KF.useMemo)((() => {
+        const FF = new Set((0, dF.o)(IF));
+        return null !== uF && FF.add(uF), {
+          played: FF,
+          lastDay: Math.max((0, dF.m)(), ...FF)
         }
-      }), [xs, Ys]), es = (0, Cs.t)(gs), {
-        weeks: Rs,
-        daysPlayed: Ss,
-        streak: bs
-      } = (0, fs.useMemo)((() => {
+      }), [IF, uF]), pF = (0, dF.t)(RF), {
+        weeks: fF,
+        daysPlayed: MF,
+        streak: eF
+      } = (0, KF.useMemo)((() => {
         const {
-          first: ss,
-          last: ds
-        } = (0, Cs.k)(ws, gs);
-        let xs = 0;
-        for (const fs of us) fs >= ss && fs <= ds && xs++;
+          first: FF,
+          last: cF
+        } = (0, dF.j)(QF, RF);
+        let IF = 0;
+        for (const KF of tF) KF >= FF && KF <= cF && IF++;
         return {
-          weeks: os(us, ss, ds),
-          daysPlayed: xs,
-          streak: (0, Cs.j)(us, gs)
+          weeks: OF(tF, FF, cF),
+          daysPlayed: IF,
+          streak: (0, dF.h)(tF, RF)
         }
-      }), [us, gs, ws]), Ws = (0, fs.useMemo)((() => {
-        const ss = [{
+      }), [tF, RF, QF]), DF = (0, KF.useMemo)((() => {
+        const FF = [{
           value: "last12Months",
-          label: Ns("homePage:profileDaysPlayedLast12Months")
+          label: GF("homePage:profileDaysPlayedLast12Months")
         }];
-        for (let ds = es; ds >= Cs.h; ds--) ss.push({
-          value: String(ds),
-          label: String(ds)
+        for (let cF = pF; cF >= dF.f; cF--) FF.push({
+          value: String(cF),
+          label: String(cF)
         });
-        return ss
-      }), [es, Ns]), cs = (0, fs.useMemo)((() => new Intl.DateTimeFormat(Ks.code, {
+        return FF
+      }), [pF, GF]), LF = (0, KF.useMemo)((() => new Intl.DateTimeFormat(kF.code, {
         month: "short",
         timeZone: "UTC"
-      })), [Ks.code]), Hs = (0, fs.useMemo)((() => Cs.v.map((ss => ({
-        value: ss,
-        label: Ns(Qs[ss])
-      })))), [Ns]), Us = (0, fs.useCallback)((ss => {
-        if ("mouse" !== ss.pointerType) return;
-        const ds = ks(ss.target),
-          xs = ss.target === ss.currentTarget || ss.target instanceof HTMLElement && ss.target.classList.contains("PlayerProfilePlayGraphWeek");
-        null === ds && xs || Fs(ds)
-      }), []), ys = (0, fs.useCallback)((ss => {
-        "mouse" === ss.pointerType && Fs(null)
-      }), []), Zs = (0, fs.useCallback)((ss => {
-        Fs(ks(ss.target))
-      }), []), As = (0, fs.useCallback)((() => {
-        Fs(null)
+      })), [kF.code]), CF = (0, KF.useMemo)((() => dF.u.map((FF => ({
+        value: FF,
+        label: GF(mF[FF])
+      })))), [GF]), aF = (0, KF.useCallback)((FF => {
+        if ("mouse" !== FF.pointerType) return;
+        const cF = nF(FF.target),
+          IF = FF.target === FF.currentTarget || FF.target instanceof HTMLElement && FF.target.classList.contains("PlayerProfilePlayGraphWeek");
+        null === cF && IF || BF(cF)
+      }), []), PF = (0, KF.useCallback)((FF => {
+        "mouse" === FF.pointerType && BF(null)
+      }), []), TF = (0, KF.useCallback)((FF => {
+        BF(nF(FF.target))
+      }), []), XF = (0, KF.useCallback)((() => {
+        BF(null)
       }), []);
-      return (0, Ts.jsxs)("div", {
+      return (0, qF.jsxs)("div", {
         className: "PlayerProfilePlayGraph",
-        children: [Bs && (0, Ts.jsxs)(Ts.Fragment, {
-          children: [(0, Ts.jsx)("div", {
+        children: [sF && (0, qF.jsxs)(qF.Fragment, {
+          children: [(0, qF.jsx)("div", {
             className: "PlayerProfilePlayGraphTitle SmallTextBold",
-            children: Ns("homePage:profileDaysPlayed")
-          }), (0, Ts.jsx)("div", {
+            children: GF("homePage:profileDaysPlayed")
+          }), (0, qF.jsx)("div", {
             className: "PlayerProfilePlayGraphHidden",
-            children: Ns("homePage:profileDaysPlayedHidden")
+            children: GF("homePage:profileDaysPlayedHidden")
           })]
-        }), !Bs && (0, Ts.jsxs)(Ts.Fragment, {
-          children: [(0, Ts.jsxs)("div", {
+        }), !sF && (0, qF.jsxs)(qF.Fragment, {
+          children: [(0, qF.jsxs)("div", {
             className: "PlayerProfilePlayGraphHeader",
-            children: [(0, Ts.jsx)("div", {
+            children: [(0, qF.jsx)("div", {
               className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: 1 === Ss ? Ns("homePage:profileDaysPlayedCountOne") : Ns("homePage:profileDaysPlayedCount", {
-                count: Ss.toLocaleString(Ks.code)
+              children: 1 === MF ? GF("homePage:profileDaysPlayedCountOne") : GF("homePage:profileDaysPlayedCount", {
+                count: MF.toLocaleString(kF.code)
               })
-            }), bs > 0 && (0, Ts.jsx)("div", {
+            }), eF > 0 && (0, qF.jsx)("div", {
               className: "PlayerProfilePlayGraphStreak SmallTextLight",
-              children: Ns("homePage:profileDaysPlayedStreak", {
-                count: bs.toLocaleString(Ks.code)
+              children: GF("homePage:profileDaysPlayedStreak", {
+                count: eF.toLocaleString(kF.code)
               })
-            }), (0, Ts.jsxs)("div", {
+            }), (0, qF.jsxs)("div", {
               className: "PlayerProfilePlayGraphControls",
-              children: [(0, Ts.jsx)(as.d, {
-                options: Ws,
-                value: null !== (ds = Ws.find((ss => ss.value === String(ws)))) && void 0 !== ds ? ds : Ws[0],
-                onChange: ss => {
-                  Fs(null), Ls("last12Months" === ss.value ? "last12Months" : Number(ss.value))
+              children: [(0, qF.jsx)(lF.e, {
+                options: DF,
+                value: null !== (cF = DF.find((FF => FF.value === String(QF)))) && void 0 !== cF ? cF : DF[0],
+                onChange: FF => {
+                  BF(null), YF("last12Months" === FF.value ? "last12Months" : Number(FF.value))
                 },
                 compact: !0,
                 keyboard: !0
-              }), null !== Os && (0, Ts.jsx)(as.d, {
-                options: Hs,
-                value: Os,
-                label: Ns("homePage:profileVisibility"),
-                onChange: ss => {
-                  ss.value !== Os && ps(ss.value)
+              }), null !== SF && (0, qF.jsx)(lF.e, {
+                options: CF,
+                value: SF,
+                label: GF("homePage:profileVisibility"),
+                onChange: FF => {
+                  FF.value !== SF && VF(FF.value)
                 },
                 compact: !0,
                 keyboard: !0
               })]
             })]
-          }), (0, Ts.jsx)("div", {
+          }), (0, qF.jsx)("div", {
             className: "PlayerProfilePlayGraphWeeks",
-            onPointerOver: Us,
-            onPointerLeave: ys,
-            onClick: Zs,
-            children: Rs.map((ss => {
+            onPointerOver: aF,
+            onPointerLeave: PF,
+            onClick: TF,
+            children: fF.map((FF => {
               let {
-                start: ds,
-                days: xs
-              } = ss;
-              const fs = function(ss) {
-                for (const ds of ss)
-                  if (null !== ds && 1 === new Date(ds.day * Gs.g).getUTCDate()) return ds.day;
+                start: cF,
+                days: IF
+              } = FF;
+              const KF = function(FF) {
+                for (const cF of FF)
+                  if (null !== cF && 1 === new Date(cF.day * AF.f).getUTCDate()) return cF.day;
                 return null
-              }(xs);
-              return (0, Ts.jsxs)("div", {
+              }(IF);
+              return (0, qF.jsxs)("div", {
                 className: "PlayerProfilePlayGraphWeek",
-                children: [(0, Ts.jsx)("div", {
+                children: [(0, qF.jsx)("div", {
                   className: "PlayerProfilePlayGraphMonth",
-                  children: null === fs ? null : cs.format(fs * Gs.g)
-                }), xs.map(((ss, ds) => (0, Ts.jsx)("div", {
-                  className: vs()("PlayerProfilePlayGraphDay", {
-                    PlayerProfilePlayGraphPlayed: null === ss || void 0 === ss ? void 0 : ss.played,
-                    PlayerProfilePlayGraphOutside: null === ss,
-                    PlayerProfilePlayGraphShown: null !== ss && ss.day === (null === Vs || void 0 === Vs ? void 0 : Vs.day)
+                  children: null === KF ? null : LF.format(KF * AF.f)
+                }), IF.map(((FF, cF) => (0, qF.jsx)("div", {
+                  className: xF()("PlayerProfilePlayGraphDay", {
+                    PlayerProfilePlayGraphPlayed: null === FF || void 0 === FF ? void 0 : FF.played,
+                    PlayerProfilePlayGraphOutside: null === FF,
+                    PlayerProfilePlayGraphShown: null !== FF && FF.day === (null === zF || void 0 === zF ? void 0 : zF.day)
                   }),
-                  "data-day": null === ss ? void 0 : ss.day
-                }, ds)))]
-              }, ds)
+                  "data-day": null === FF ? void 0 : FF.day
+                }, cF)))]
+              }, cF)
             }))
-          }), null !== Vs && (0, Ts.jsx)(ls.f, {
-            reference: Vs.element,
+          }), null !== zF && (0, qF.jsx)(HF.i, {
+            reference: zF.element,
             placement: "top",
             className: "",
-            onPressOutside: As,
-            children: Is(Ks.code, Vs.day)
+            onPressOutside: XF,
+            children: hF(kF.code, zF.day)
           })]
         })]
       })
     }));
-    var ns = xs(5799),
-      Ms = xs(16),
-      ts = xs(2367),
-      hs = xs(4391),
-      Ds = xs(2413),
-      sj = xs(5481),
-      jj = xs(117),
-      dj = xs(5961);
-    const xj = [Ws],
-      fj = (0, ps.e)() ? (0, fs.lazy)((() => Promise.all([xs.e(277), xs.e(337), xs.e(276), xs.e(279), xs.e(338), xs.e(187)]).then((() => xs(54272))))) : null;
+    var jF = IF(5727),
+      NF = IF(26),
+      wF = IF(2300),
+      EF = IF(4329),
+      gF = IF(2353),
+      WF = IF(5393),
+      vF = IF(120),
+      Fc = IF(5881);
+    const cc = [DF],
+      Ic = (0, VF.b)() ? (0, KF.lazy)((() => Promise.all([IF.e(277), IF.e(336), IF.e(276), IF.e(278), IF.e(337), IF.e(187)]).then((() => IF(54147))))) : null;
 
-    function Jj(ss) {
-      var ds;
+    function Kc(FF) {
+      var cF;
       let {
-        profile: xs
-      } = ss;
+        profile: IF
+      } = FF;
       const {
-        t: fs,
-        selectedLanguage: Bs
-      } = (0, is.I)();
-      let Ys = fs("homePage:profileUnknown");
-      if (xs.lastOnline) {
-        const ss = (0, is.q)(Bs.code, "homePage:profileTimeAgo");
-        Ys = fs("homePage:profileTimeAgo", {
-          time: (0, Gs.tb)(ss, xs.lastOnline, Date.now())
+        t: KF,
+        selectedLanguage: sF
+      } = (0, JF.F)();
+      let uF = KF("homePage:profileUnknown");
+      if (IF.lastOnline) {
+        const FF = (0, JF.n)(sF.code, "homePage:profileTimeAgo");
+        uF = KF("homePage:profileTimeAgo", {
+          time: (0, AF.pb)(FF, IF.lastOnline, Date.now())
         })
       }
-      let Xs = fs("homePage:profileUnknown");
-      xs.accountCreatedAt && (Xs = new Date(xs.accountCreatedAt).toLocaleDateString(void 0, {
+      let iF = KF("homePage:profileUnknown");
+      IF.accountCreatedAt && (iF = new Date(IF.accountCreatedAt).toLocaleDateString(void 0, {
         year: "numeric",
         month: "short",
         day: "numeric"
       }));
-      const rs = null !== (ds = xs.matchesPlayed) && void 0 !== ds ? ds : 0;
-      return (0, Ts.jsxs)("div", {
+      const bF = null !== (cF = IF.matchesPlayed) && void 0 !== cF ? cF : 0;
+      return (0, qF.jsxs)("div", {
         className: "PlayerProfileStats",
-        children: [(0, Ts.jsx)(ys, {
+        children: [(0, qF.jsx)(PF, {
           icon: "hourglass",
-          label: fs("homePage:profileTimePlayed"),
-          value: (0, hs.d)(xs.totalPlayMinutes)
-        }), (0, Ts.jsx)(ys, {
+          label: KF("homePage:profileTimePlayed"),
+          value: (0, EF.d)(IF.totalPlayMinutes)
+        }), (0, qF.jsx)(PF, {
           icon: "wifi",
-          label: fs("homePage:profileLastOnline"),
-          value: Ys
-        }), (0, Ts.jsx)(ys, {
+          label: KF("homePage:profileLastOnline"),
+          value: uF
+        }), (0, qF.jsx)(PF, {
           icon: "calendar",
-          label: fs("homePage:profileJoined"),
-          value: Xs
-        }), rs > 0 && (0, Ts.jsx)(ys, {
+          label: KF("homePage:profileJoined"),
+          value: iF
+        }), bF > 0 && (0, qF.jsx)(PF, {
           icon: "swords",
-          label: fs("homePage:profileMatchesPlayed"),
-          value: rs.toLocaleString()
+          label: KF("homePage:profileMatchesPlayed"),
+          value: bF.toLocaleString()
         })]
       })
     }
 
-    function Bj() {
-      var ss;
+    function sc() {
+      var FF;
       const {
-        t: ds
-      } = (0, is.I)(), xs = (0, Rs.useNavigatePreserveSearch)(), ps = (0, ws.i)(), {
-        playerName: Ws,
-        playerUrlName: Hs
-      } = (0, Bs.G)(), ys = (0, Bs.v)(), Cs = (0, Ys.f)(ys.pathname), As = Cs && ("urlId" in Cs ? `urlId:${Cs.urlId}` : `name:${Cs.lowerCaseName}`), zs = (0, fs.useRef)(As);
-      zs.current = As;
+        t: cF
+      } = (0, JF.F)(), IF = (0, fF.useNavigatePreserveSearch)(), VF = (0, QF.k)(), {
+        playerName: DF,
+        playerUrlName: CF
+      } = (0, sF.E)(), PF = (0, sF.w)(), dF = (0, uF.f)(PF.pathname), XF = dF && ("urlId" in dF ? `urlId:${dF.urlId}` : `name:${dF.lowerCaseName}`), yF = (0, KF.useRef)(XF);
+      yF.current = XF;
       const {
-        userContext: as,
-        isUserContextUpdating: ls
-      } = (0, Vs.d)(), os = (0, fs.useRef)(null), ms = (0, fs.useRef)(null), Is = (0, fs.useRef)(null), Qs = (0, fs.useRef)(!1), ks = (0, fs.useRef)(null), hs = (0, fs.useRef)((0, Gs.Kc)(xj)), [Bj, Gj] = (0, fs.useState)((() => {
-        const ss = Cs && bs.c.peek(as, Cs);
-        return ss ? {
+        userContext: lF,
+        isUserContextUpdating: HF
+      } = (0, zF.e)(), OF = (0, KF.useRef)(null), UF = (0, KF.useRef)(null), hF = (0, KF.useRef)(null), mF = (0, KF.useRef)(!1), nF = (0, KF.useRef)(null), EF = (0, KF.useRef)((0, AF.vc)(cc)), [sc, Ac] = (0, KF.useState)((() => {
+        const FF = dF && eF.b.peek(lF, dF);
+        return FF ? {
           status: "loaded",
-          profile: ss,
-          playerKey: As
+          profile: FF,
+          playerKey: XF
         } : {
           status: "loading"
         }
-      })), [Yj, Xj] = (0, fs.useState)(0);
-      (0, fs.useEffect)(Ss.e, []), (0, fs.useEffect)((() => {
-        ts.gameBridge.send("leaveGame", {
+      })), [uc, ic] = (0, KF.useState)(0);
+      (0, KF.useEffect)(MF.e, []), (0, KF.useEffect)((() => {
+        wF.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), Ms.c.set({
+        }), NF.c.set({
           gameState: "landingPage",
           openEverythingMenuName: null,
           openInGameMenuName: null
         })
-      }), [ys.key]);
-      const rj = () => {
-        const ss = (0, Rs.getPreviousLocation)();
-        null === ss || ss.startsWith("/play") ? (0, Rs.navigateToHomePage)() : xs(-1)
+      }), [PF.key]);
+      const bc = () => {
+        const FF = (0, fF.getPreviousLocation)();
+        null === FF || FF.startsWith("/play") ? (0, fF.navigateToHomePage)() : IF(-1)
       };
-      (0, dj.b)(rj), (0, fs.useEffect)((() => {
-        var ss;
-        if (ls) return;
-        if (!Cs) return void Gj({
+      (0, Fc.b)(bc), (0, KF.useEffect)((() => {
+        var FF;
+        if (HF) return;
+        if (!dF) return void Ac({
           status: "notFound",
-          playerKey: As
+          playerKey: XF
         });
-        const ds = "urlId" in Cs && (null === (ss = ms.current) || void 0 === ss ? void 0 : ss.urlId) === Cs.urlId && Is.current === as;
-        if (ds && Qs.current) return;
-        const xs = ds ? null : bs.c.peek(as, Cs);
-        let fs = !1;
-        const Bs = ss => "loaded" === ss.status && (ss.playerKey === As || "urlId" in Cs && ss.profile.urlId === Cs.urlId);
-        return xs ? (Is.current = as, Qs.current = !1, Gj({
+        const cF = "urlId" in dF && (null === (FF = UF.current) || void 0 === FF ? void 0 : FF.urlId) === dF.urlId && hF.current === lF;
+        if (cF && mF.current) return;
+        const IF = cF ? null : eF.b.peek(lF, dF);
+        let KF = !1;
+        const sF = FF => "loaded" === FF.status && (FF.playerKey === XF || "urlId" in dF && FF.profile.urlId === dF.urlId);
+        return IF ? (hF.current = lF, mF.current = !1, Ac({
           status: "loaded",
-          profile: xs,
-          playerKey: As
-        }), bs.c.invalidate(Cs)) : Gj((ss => Bs(ss) ? ss : {
+          profile: IF,
+          playerKey: XF
+        }), eF.b.invalidate(dF)) : Ac((FF => sF(FF) ? FF : {
           status: "loading"
-        })), async function(ss, ds) {
-          if ("lowerCaseName" in ds && ds.lowerCaseName.length > rs.i) return {
+        })), async function(FF, cF) {
+          if ("lowerCaseName" in cF && cF.lowerCaseName.length > bF.g) return {
             status: "notFound"
           };
           try {
             return {
               status: "loaded",
-              profile: await qs.b.getPlayerProfile(ss, ds, Ks)
+              profile: await rF.d.getPlayerProfile(FF, cF, kF)
             }
-          } catch (xs) {
-            return (0, Ns.d)(xs) ? {
+          } catch (IF) {
+            return (0, GF.b)(IF) ? {
               status: "notFound"
-            } : (console.error("Failed to load user profile", xs), {
+            } : (console.error("Failed to load user profile", IF), {
               status: "failed"
             })
           }
-        }(as, Cs).then((ss => {
-          fs || ("loaded" === ss.status && (Is.current = as, Qs.current = !0), Gj((ds => "failed" === ss.status && Bs(ds) ? ds : {
-            ...ss,
-            playerKey: As
+        }(lF, dF).then((FF => {
+          KF || ("loaded" === FF.status && (hF.current = lF, mF.current = !0), Ac((cF => "failed" === FF.status && sF(cF) ? cF : {
+            ...FF,
+            playerKey: XF
           })))
         })), () => {
-          fs = !0
+          KF = !0
         }
-      }), [ls, As, as, Yj]);
-      const Ej = "loading" === Bj.status || Bj.playerKey === As || "loaded" === Bj.status && !!Cs && "urlId" in Cs && Bj.profile.urlId === Cs.urlId ? Bj : {
+      }), [HF, XF, lF, uc]);
+      const oc = "loading" === sc.status || sc.playerKey === XF || "loaded" === sc.status && !!dF && "urlId" in dF && sc.profile.urlId === dF.urlId ? sc : {
           status: "loading"
         },
-        qj = "loaded" === Ej.status ? Ej.profile : null,
-        Nj = "loading" === Ej.status ? null : function(ss) {
-          if ("loaded" === ss.status) {
+        rc = "loaded" === oc.status ? oc.profile : null,
+        Gc = "loading" === oc.status ? null : function(FF) {
+          if ("loaded" === FF.status) {
             const {
-              profile: ds
-            } = ss;
-            return (0, Es.R)({
-              urlId: ds.urlId,
-              name: ds.player.name,
-              ranks: ds.player.ranks,
-              socialLinks: ds.socialLinks
+              profile: cF
+            } = FF;
+            return (0, oF.Q)({
+              urlId: cF.urlId,
+              name: cF.player.name,
+              ranks: cF.player.ranks,
+              socialLinks: cF.socialLinks
             })
           }
-          return "notFound" === ss.status ? (0, Es.$)() : null
-        }(Ej),
-        Kj = null !== qj && void 0 !== qj && qj.urlId ? (0, Ys.j)({
-          urlId: qj.urlId,
-          name: qj.player.name
+          return "notFound" === FF.status ? (0, oF.cb)() : null
+        }(oc),
+        kc = null !== rc && void 0 !== rc && rc.urlId ? (0, uF.h)({
+          urlId: rc.urlId,
+          name: rc.player.name
         }) : null;
-      (0, Ls.e)(Kj);
-      const wj = null !== qj && void 0 !== qj && qj.player.cosmetics.profileEffect ? cs.h[qj.player.cosmetics.profileEffect] : void 0,
-        Lj = null !== qj && !ls && as.getPlayerName().toLowerCase() === qj.player.name.toLowerCase(),
-        Vj = (0, Ds.d)(null === qj || void 0 === qj ? void 0 : qj.player.name),
-        Fj = Lj && as.playerHasRank("youtuber");
-      ms.current = qj;
-      const ij = (0, fs.useCallback)((() => {
-          if (!Cs) return Promise.resolve(!1);
-          bs.c.invalidate(Cs);
-          const ss = bs.c.get(as, Cs).then((ds => {
-            const xs = ks.current;
-            return xs && xs !== ss ? xs : zs.current === As && (Qs.current = !0, Gj({
+      (0, YF.g)(kc);
+      const Qc = null !== rc && void 0 !== rc && rc.player.cosmetics.profileEffect ? LF.e[rc.player.cosmetics.profileEffect] : void 0,
+        Yc = null !== rc && !HF && lF.getPlayerName().toLowerCase() === rc.player.name.toLowerCase(),
+        zc = (0, gF.b)(null === rc || void 0 === rc ? void 0 : rc.player.name),
+        Bc = Yc && lF.playerHasRank("youtuber");
+      UF.current = rc;
+      const Jc = (0, KF.useCallback)((() => {
+          if (!dF) return Promise.resolve(!1);
+          eF.b.invalidate(dF);
+          const FF = eF.b.get(lF, dF).then((cF => {
+            const IF = nF.current;
+            return IF && IF !== FF ? IF : yF.current === XF && (mF.current = !0, Ac({
               status: "loaded",
-              profile: ds,
-              playerKey: As
+              profile: cF,
+              playerKey: XF
             }), !0)
-          })).catch((ds => {
-            console.error("Failed to refresh user profile", ds);
-            const xs = ks.current;
-            return !(!xs || xs === ss) && xs
+          })).catch((cF => {
+            console.error("Failed to refresh user profile", cF);
+            const IF = nF.current;
+            return !(!IF || IF === FF) && IF
           }));
-          return ks.current = ss, ss
-        }), [As, as]),
-        Oj = (0, fs.useCallback)((() => {
-          var ss;
-          const ds = ms.current;
-          return !(!ds || null === (ss = os.current) || void 0 === ss || !ss.isReady()) && (os.current.setAllCosmetics(ds.player.cosmetics), !0)
+          return nF.current = FF, FF
+        }), [XF, lF]),
+        Sc = (0, KF.useCallback)((() => {
+          var FF;
+          const cF = UF.current;
+          return !(!cF || null === (FF = OF.current) || void 0 === FF || !FF.isReady()) && (OF.current.setAllCosmetics(cF.player.cosmetics), !0)
         }), []);
-      return (0, fs.useEffect)((() => {
-        if (!qj) return;
-        let ss, ds = !1;
-        const xs = () => {
-          ds || Oj() || (ss = setTimeout(xs, 100))
+      return (0, KF.useEffect)((() => {
+        if (!rc) return;
+        let FF, cF = !1;
+        const IF = () => {
+          cF || Sc() || (FF = setTimeout(IF, 100))
         };
-        return xs(), () => {
-          ds = !0, clearTimeout(ss)
+        return IF(), () => {
+          cF = !0, clearTimeout(FF)
         }
-      }), [qj, Oj]), (0, Ts.jsxs)("div", {
-        className: vs()("PlayerProfile", {
-          PlayerProfilePortrait: ps
+      }), [rc, Sc]), (0, qF.jsxs)("div", {
+        className: xF()("PlayerProfile", {
+          PlayerProfilePortrait: VF
         }),
-        children: [Nj && (0, Ts.jsx)(Xs.c, {
-          meta: Nj
-        }), (0, Ts.jsxs)("div", {
+        children: [Gc && (0, qF.jsx)(iF.b, {
+          meta: Gc
+        }), (0, qF.jsxs)("div", {
           className: "PlayerProfileBackgroundContainer",
-          children: [wj && (0, Ts.jsx)(wj, {}), !wj && (0, Ts.jsx)("div", {
+          children: [Qc && (0, qF.jsx)(Qc, {}), !Qc && (0, qF.jsx)("div", {
             className: "PlayerProfileBackground",
             style: {
-              backgroundImage: `url(${hs.current})`
+              backgroundImage: `url(${EF.current})`
             }
           })]
-        }), (0, Ts.jsxs)("div", {
+        }), (0, qF.jsxs)("div", {
           className: "PlayerProfileHeader",
-          children: [(0, Ts.jsx)(es.d, {
-            onClick: rj,
-            children: ds("general:back")
-          }), qj && !ls && !Lj && jj.featureFlags.useSocialFeatures && (0, Ts.jsx)("div", {
+          children: [(0, qF.jsx)(pF.d, {
+            onClick: bc,
+            children: cF("general:back")
+          }), rc && !HF && !Yc && vF.featureFlags.useSocialFeatures && (0, qF.jsx)("div", {
             className: "PlayerProfileExclusionActions",
-            children: (0, Ts.jsx)(sj.b, {
-              playerName: qj.player.name,
+            children: (0, qF.jsx)(WF.e, {
+              playerName: rc.player.name,
               className: "SmallTextLight"
             })
           })]
-        }), "loading" === Ej.status && (0, Ts.jsx)("div", {
+        }), "loading" === oc.status && (0, qF.jsx)("div", {
           className: "PlayerProfileCentredMessage",
-          children: (0, Ts.jsx)(gs.d, {})
-        }), ("notFound" === Ej.status || "failed" === Ej.status) && (0, Ts.jsxs)("div", {
+          children: (0, qF.jsx)(RF.b, {})
+        }), ("notFound" === oc.status || "failed" === oc.status) && (0, qF.jsxs)("div", {
           className: "PlayerProfileCentredMessage PlayerProfileError",
-          children: [(0, Ts.jsx)(Us.e, {
+          children: [(0, qF.jsx)(aF.b, {
             name: "face-dizzy"
-          }), (0, Ts.jsx)("div", {
+          }), (0, qF.jsx)("div", {
             className: "PlayerProfileErrorText",
-            children: "notFound" === Ej.status ? ds("socialBar:playerNotFound", {
-              playerName: null !== Hs && void 0 !== Hs ? Hs : Ws
-            }) : ds("playerProfile:loadFailed")
-          }), "failed" === Ej.status && (0, Ts.jsx)(es.e, {
+            children: "notFound" === oc.status ? cF("socialBar:playerNotFound", {
+              playerName: null !== CF && void 0 !== CF ? CF : DF
+            }) : cF("playerProfile:loadFailed")
+          }), "failed" === oc.status && (0, qF.jsx)(pF.e, {
             onClick: () => {
-              Xj((ss => ss + 1))
+              ic((FF => FF + 1))
             },
-            children: ds("general:tryAgain")
+            children: cF("general:tryAgain")
           })]
-        }), qj && (0, Ts.jsxs)("div", {
-          className: vs()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== fj
+        }), rc && (0, qF.jsxs)("div", {
+          className: xF()("PlayerProfileContent", {
+            PlayerProfileContentTopAligned: null !== Ic
           }),
-          children: [(0, Ts.jsxs)("div", {
+          children: [(0, qF.jsxs)("div", {
             className: "PlayerProfileLeft",
-            children: [(0, Ts.jsx)("div", {
+            children: [(0, qF.jsx)("div", {
               className: "PlayerProfileName FullyFancyText",
-              children: (0, Ts.jsx)(Fs.e, {
-                text: (0, Os.s)(qj.player.ranks, qj.player.name, qj.player.nameColour),
-                friendBadgeFor: Vj ? qj.player.name : void 0
+              children: (0, qF.jsx)(BF.d, {
+                text: (0, SF.x)(rc.player.ranks, rc.player.name, rc.player.nameColour),
+                friendBadgeFor: zc ? rc.player.name : void 0
               })
-            }), (0, Ts.jsx)("div", {
+            }), (0, qF.jsx)("div", {
               className: "PlayerProfileModel",
-              children: (0, Ts.jsx)(fs.Suspense, {
-                fallback: (0, Ts.jsx)("div", {
+              children: (0, qF.jsx)(KF.Suspense, {
+                fallback: (0, qF.jsx)("div", {
                   className: "PlayerProfileModelLoading",
-                  children: (0, Ts.jsx)(gs.d, {})
+                  children: (0, qF.jsx)(RF.b, {})
                 }),
-                children: (0, Ts.jsx)(Ss.d, {
-                  ref: os,
+                children: (0, qF.jsx)(MF.c, {
+                  ref: OF,
                   onReady: () => {
-                    Oj()
+                    Sc()
                   }
                 })
               })
             })]
-          }), (0, Ts.jsxs)("div", {
+          }), (0, qF.jsxs)("div", {
             className: "PlayerProfileRight",
-            children: [(0, Ts.jsx)(Jj, {
-              profile: qj
-            }), void 0 !== qj.playDays && (0, Ts.jsx)(Ps, {
-              playDays: qj.playDays,
-              hidden: !0 === qj.playDaysHidden,
-              extraPlayedDay: Lj && void 0 !== qj.playDaysVisibility ? (0, ns.c)(qj.player.name) : null,
-              savedVisibility: null !== (ss = qj.playDaysVisibility) && void 0 !== ss ? ss : null,
-              userContext: as,
-              onVisibilitySaved: ij
-            }, qj.player.name), fj && (0, Ts.jsx)(fs.Suspense, {
+            children: [(0, qF.jsx)(Kc, {
+              profile: rc
+            }), void 0 !== rc.playDays && (0, qF.jsx)(ZF, {
+              playDays: rc.playDays,
+              hidden: !0 === rc.playDaysHidden,
+              extraPlayedDay: Yc && void 0 !== rc.playDaysVisibility ? (0, jF.b)(rc.player.name) : null,
+              savedVisibility: null !== (FF = rc.playDaysVisibility) && void 0 !== FF ? FF : null,
+              userContext: lF,
+              onVisibilitySaved: Jc
+            }, rc.player.name), Ic && (0, qF.jsx)(KF.Suspense, {
               fallback: null,
-              children: (0, Ts.jsx)(fj, {
-                player: qj.player,
-                isOwnProfile: Lj
+              children: (0, qF.jsx)(Ic, {
+                player: rc.player,
+                isOwnProfile: Yc
               })
-            }), (qj.socialLinks.length > 0 || Fj) && (0, Ts.jsx)(Zs.b, {
-              socialLinks: qj.socialLinks,
-              editable: Fj,
-              userContext: as,
-              onLinksUpdated: ij
-            }), (0, Ts.jsxs)("div", {
+            }), (rc.socialLinks.length > 0 || Bc) && (0, qF.jsx)(TF.b, {
+              socialLinks: rc.socialLinks,
+              editable: Bc,
+              userContext: lF,
+              onLinksUpdated: Jc
+            }), (0, qF.jsxs)("div", {
               className: "PlayerProfileGames",
-              children: [(0, Ts.jsx)("div", {
+              children: [(0, qF.jsx)("div", {
                 className: "PlayerProfileGamesTitle SmallTextBold",
-                children: ds("homePage:profileReleasedGames")
-              }), 0 === qj.releasedGames.length && (0, Ts.jsx)("div", {
+                children: cF("homePage:profileReleasedGames")
+              }), 0 === rc.releasedGames.length && (0, qF.jsx)("div", {
                 className: "PlayerProfileNoGames",
-                children: ds("homePage:profileNoReleasedGames")
-              }), qj.releasedGames.length > 0 && (0, Ts.jsx)("div", {
+                children: cF("homePage:profileNoReleasedGames")
+              }), rc.releasedGames.length > 0 && (0, qF.jsx)("div", {
                 className: "PlayerProfileGamesGrid",
-                children: qj.releasedGames.map((ss => (0, Ts.jsx)(us.f, {
+                children: rc.releasedGames.map((FF => (0, qF.jsx)(tF.f, {
                   source: {
                     type: "preview",
-                    preview: ss
+                    preview: FF
                   },
                   gameWidth: "100%",
                   useLongRatio: !0,
                   hideFavourites: !0,
                   entrySource: "other"
-                }, ss.schematicId)))
+                }, FF.schematicId)))
               })]
             })]
           })]
@@ -603,21 +603,21 @@ export const modules = {
       })
     }
   },
-  36522: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => Fs
+  36314: (FF, cF, IF) => {
+    IF.d(cF, {
+      b: () => BF
     });
-    var fs = xs(1311),
-      Bs = xs.n(fs),
-      Gs = xs(6048),
-      Ys = xs(1418),
-      Xs = xs(1676),
-      rs = xs(1774),
-      Es = xs(1831),
-      qs = xs(1636),
-      Ns = xs(3971),
-      Ks = xs(1518);
-    const ws = {
+    var KF = IF(1294),
+      sF = IF.n(KF),
+      AF = IF(5962),
+      uF = IF(1393),
+      iF = IF(1625),
+      bF = IF(1714),
+      oF = IF(1756),
+      rF = IF(1590),
+      GF = IF(3890),
+      kF = IF(1490);
+    const QF = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -645,163 +645,163 @@ export const modules = {
       }
     };
 
-    function Ls(ss) {
+    function YF(FF) {
       let {
-        platform: ds
-      } = ss;
-      const xs = "youtube" === ds;
-      return (0, Ks.jsxs)("span", {
-        className: Bs()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: xs
+        platform: cF
+      } = FF;
+      const IF = "youtube" === cF;
+      return (0, kF.jsxs)("span", {
+        className: sF()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: IF
         }),
-        children: [xs && (0, Ks.jsx)(Ns.d, {
+        children: [IF && (0, kF.jsx)(GF.b, {
           variant: "white"
-        }), !xs && (0, Ks.jsx)(Xs.e, {
-          name: ws[ds].icon,
+        }), !IF && (0, kF.jsx)(iF.b, {
+          name: QF[cF].icon,
           kit: "brands"
         })]
       })
     }
 
-    function Vs(ss) {
+    function zF(FF) {
       let {
-        platform: ds,
-        link: xs,
-        editable: fs,
-        userContext: Bs,
-        onLinksUpdated: Ns
-      } = ss;
+        platform: cF,
+        link: IF,
+        editable: KF,
+        userContext: sF,
+        onLinksUpdated: GF
+      } = FF;
       const {
-        t: Vs
-      } = (0, Ys.I)(), Fs = ws[ds];
-      if (!xs && !fs) return null;
+        t: zF
+      } = (0, uF.F)(), BF = QF[cF];
+      if (!IF && !KF) return null;
 
-      function is() {
-        var ss;
-        if (!Bs || !Ns) return;
-        qs.NotificationProvider.showInputPopup({
+      function JF() {
+        var FF;
+        if (!sF || !GF) return;
+        rF.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: Fs.name
+              platform: BF.name
             }
           },
-          prefixText: Gs.A[ds],
+          prefixText: AF.w[cF],
           placeholderText: "playBloxd",
-          initialValue: null !== (ss = null === xs || void 0 === xs ? void 0 : xs.handle) && void 0 !== ss ? ss : "",
+          initialValue: null !== (FF = null === IF || void 0 === IF ? void 0 : IF.handle) && void 0 !== FF ? FF : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: xs ? "general:remove" : void 0
-        }).getResult().then((async ss => {
-          if ("notificationTornDown" !== ss && null !== ss) try {
-            "submit" === ss.type ? await Es.b.setSocialLink(Bs, ds, ss.value) : await Es.b.clearSocialLink(Bs, ds), Ns()
-          } catch (xs) {
-            console.error("Failed to update social link", xs), qs.NotificationProvider.showAlertPopup({
-              title: xs.errorMessageForUser,
+          secondaryButtonText: IF ? "general:remove" : void 0
+        }).getResult().then((async FF => {
+          if ("notificationTornDown" !== FF && null !== FF) try {
+            "submit" === FF.type ? await oF.d.setSocialLink(sF, cF, FF.value) : await oF.d.clearSocialLink(sF, cF), GF()
+          } catch (IF) {
+            console.error("Failed to update social link", IF), rF.NotificationProvider.showAlertPopup({
+              title: IF.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (xs) {
-        const ss = `@${xs.handle}`;
-        return (0, Ks.jsxs)("a", {
+      if (IF) {
+        const FF = `@${IF.handle}`;
+        return (0, kF.jsxs)("a", {
           className: "PlayerProfileSocialLink",
           style: {
-            background: Fs.color
+            background: BF.color
           },
-          href: xs.profileUrl,
+          href: IF.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, Ks.jsxs)("div", {
+          children: [(0, kF.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, Ks.jsx)(Ls, {
-              platform: ds
-            }), (0, Ks.jsx)("span", {
+            children: [(0, kF.jsx)(YF, {
+              platform: cF
+            }), (0, kF.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, Ks.jsx)("span", {
+              children: (0, kF.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: ss
+                children: FF
               })
             })]
-          }), fs && (0, Ks.jsx)("button", {
+          }), KF && (0, kF.jsx)("button", {
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, rs.ib)({
+            ...(0, bF.Y)({
               stopPropagation: !0
             }),
-            onClick: ss => {
-              ss.stopPropagation(), ss.preventDefault(), is()
+            onClick: FF => {
+              FF.stopPropagation(), FF.preventDefault(), JF()
             },
-            children: (0, Ks.jsx)(Xs.e, {
+            children: (0, kF.jsx)(iF.b, {
               name: "pen-to-square"
             })
-          }), !fs && (0, Ks.jsx)("span", {
+          }), !KF && (0, kF.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, Ks.jsx)(Xs.e, {
+            children: (0, kF.jsx)(iF.b, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, Ks.jsxs)("button", {
+      return (0, kF.jsxs)("button", {
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          background: Fs.color
+          background: BF.color
         },
-        ...(0, rs.ib)(),
+        ...(0, bF.Y)(),
         onClick: () => {
-          is()
+          JF()
         },
-        children: [(0, Ks.jsx)(Ls, {
-          platform: ds
-        }), (0, Ks.jsxs)("span", {
+        children: [(0, kF.jsx)(YF, {
+          platform: cF
+        }), (0, kF.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, Ks.jsx)("span", {
+          children: [(0, kF.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: Fs.name
-          }), (0, Ks.jsx)("span", {
+            children: BF.name
+          }), (0, kF.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: Vs("homePage:profileSocialLinkAdd")
+            children: zF("homePage:profileSocialLinkAdd")
           })]
-        }), (0, Ks.jsx)("span", {
+        }), (0, kF.jsx)("span", {
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, Ks.jsx)(Xs.e, {
+          children: (0, kF.jsx)(iF.b, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function Fs(ss) {
+    function BF(FF) {
       let {
-        socialLinks: ds,
-        editable: xs = !1,
-        userContext: fs,
-        onLinksUpdated: Bs
-      } = ss;
-      if (!xs && 0 === ds.length) return null;
-      const Ys = new Map(ds.map((ss => [ss.platform, ss]))),
-        Xs = xs ? Gs.x : ds.map((ss => ss.platform));
-      return (0, Ks.jsx)("div", {
+        socialLinks: cF,
+        editable: IF = !1,
+        userContext: KF,
+        onLinksUpdated: sF
+      } = FF;
+      if (!IF && 0 === cF.length) return null;
+      const uF = new Map(cF.map((FF => [FF.platform, FF]))),
+        iF = IF ? AF.t : cF.map((FF => FF.platform));
+      return (0, kF.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, Ks.jsx)("div", {
+        children: (0, kF.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: Xs.map((ss => (0, Ks.jsx)(Vs, {
-            platform: ss,
-            link: Ys.get(ss),
-            editable: xs,
-            userContext: fs,
-            onLinksUpdated: Bs
-          }, ss)))
+          children: iF.map((FF => (0, kF.jsx)(zF, {
+            platform: FF,
+            link: uF.get(FF),
+            editable: IF,
+            userContext: KF,
+            onLinksUpdated: sF
+          }, FF)))
         })
       })
     }
   },
-  16048: ss => {
-    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
+  15811: FF => {
+    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,608 +1,1130 @@
 export const id = 297;
-export const ids = [297];
+export const ids = [297, 298];
 export const modules = {
-  44785: (ss, ds, xs) => {
-    xs.d(ds, {
-      noaDevTools: () => Ns
+  43708: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => rF,
+      g: () => kF
     });
-    var fs = xs(40656),
-      Bs = xs(40635),
-      Gs = xs(2807),
-      Ys = xs(2102),
-      Xs = xs(44585);
+    var KF = IF(43459),
+      sF = IF(43467),
+      AF = IF(40071),
+      uF = IF(40184),
+      iF = IF(43715),
+      bF = IF(43675),
+      oF = IF(40111);
+    let rF = (() => {
+        var FF;
+        let cF, IF, bF = iF.c,
+          oF = [],
+          rF = [],
+          GF = [],
+          kF = [];
+        return FF = class extends bF {
+          constructor(FF, cF, IF, sF) {
+            super(FF, IF, sF), this.groundColor = (0, KF.h)(this, oF, new uF.d(0, 0, 0)), this.direction = ((0, KF.h)(this, rF), (0, KF.h)(this, GF, void 0)), (0, KF.h)(this, kF), this.direction = cF || AF.o.Up()
+          }
+          _buildUniformLayout() {
+            this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
+          }
+          getClassName() {
+            return "HemisphericLight"
+          }
+          setDirectionToTarget(FF) {
+            return this.direction = AF.o.Normalize(FF.subtract(AF.o.Zero())), this.direction
+          }
+          getShadowGenerator() {
+            return null
+          }
+          transferToEffect(FF, cF) {
+            const IF = AF.o.Normalize(this.direction);
+            return this._uniformBuffer.updateFloat4("vLightData", IF.x, IF.y, IF.z, 0, cF), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), cF), this
+          }
+          transferToNodeMaterialEffect(FF, cF) {
+            const IF = AF.o.Normalize(this.direction);
+            return FF.setFloat3(cF, IF.x, IF.y, IF.z), this
+          }
+          computeWorldMatrix() {
+            return this._worldMatrix || (this._worldMatrix = AF.e.Identity()), this._worldMatrix
+          }
+          getTypeID() {
+            return iF.c.LIGHTTYPEID_HEMISPHERICLIGHT
+          }
+          prepareLightSpecificDefines(FF, cF) {
+            FF["HEMILIGHT" + cF] = !0
+          }
+        }, (() => {
+          const AF = "function" === typeof Symbol && Symbol.metadata ? Object.create(bF[Symbol.metadata] ?? null) : void 0;
+          cF = [(0, sF.k)()], IF = [(0, sF.I)()], (0, KF.f)(null, null, cF, {
+            kind: "field",
+            name: "groundColor",
+            static: !1,
+            private: !1,
+            access: {
+              has: FF => "groundColor" in FF,
+              get: FF => FF.groundColor,
+              set: (FF, cF) => {
+                FF.groundColor = cF
+              }
+            },
+            metadata: AF
+          }, oF, rF), (0, KF.f)(null, null, IF, {
+            kind: "field",
+            name: "direction",
+            static: !1,
+            private: !1,
+            access: {
+              has: FF => "direction" in FF,
+              get: FF => FF.direction,
+              set: (FF, cF) => {
+                FF.direction = cF
+              }
+            },
+            metadata: AF
+          }, GF, kF), AF && Object.defineProperty(FF, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: AF
+          })
+        })(), FF
+      })(),
+      GF = !1;
 
-    function rs(ss) {
-      const {
-        CE: ds
-      } = ss, xs = ds.engine, fs = {
-        width: xs.getRenderWidth(),
-        height: xs.getRenderHeight()
-      };
-      return {
-        canvas: xs.getRenderingCanvas(),
-        maxTextureSize: xs.getCaps().maxTextureSize,
-        UE: () => !ss.AE,
-        resize: (ss, ds) => {
-          xs.setSize(ss, ds)
-        },
-        restoreSize: () => {
-          xs.setSize(fs.width, fs.height), ds.resize()
-        },
-        onFrameDrawn: xs => {
-          const fs = () => {
-            ds.Qv && xs()
-          };
-          return ss.on("afterRender", fs), () => {
-            ss.off("afterRender", fs)
+    function kF() {
+      GF || (GF = !0, bF.c.AddNodeConstructor("Light_Type_3", ((FF, cF) => () => new rF(FF, AF.o.Zero(), cF))), (0, oF.i)("BABYLON.HemisphericLight", rF))
+    }
+  },
+  40754: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => sF
+    });
+    var KF = IF(40762);
+    class sF {
+      static GetPlanes(FF) {
+        const cF = [];
+        for (let IF = 0; IF < 6; IF++) cF.push(new KF.d(0, 0, 0, 0));
+        return sF.GetPlanesToRef(FF, cF), cF
+      }
+      static GetNearPlaneToRef(FF, cF) {
+        const IF = FF.m;
+        cF.normal.x = IF[3] + IF[2], cF.normal.y = IF[7] + IF[6], cF.normal.z = IF[11] + IF[10], cF.d = IF[15] + IF[14], cF.normalize()
+      }
+      static GetFarPlaneToRef(FF, cF) {
+        const IF = FF.m;
+        cF.normal.x = IF[3] - IF[2], cF.normal.y = IF[7] - IF[6], cF.normal.z = IF[11] - IF[10], cF.d = IF[15] - IF[14], cF.normalize()
+      }
+      static GetLeftPlaneToRef(FF, cF) {
+        const IF = FF.m;
+        cF.normal.x = IF[3] + IF[0], cF.normal.y = IF[7] + IF[4], cF.normal.z = IF[11] + IF[8], cF.d = IF[15] + IF[12], cF.normalize()
+      }
+      static GetRightPlaneToRef(FF, cF) {
+        const IF = FF.m;
+        cF.normal.x = IF[3] - IF[0], cF.normal.y = IF[7] - IF[4], cF.normal.z = IF[11] - IF[8], cF.d = IF[15] - IF[12], cF.normalize()
+      }
+      static GetTopPlaneToRef(FF, cF) {
+        const IF = FF.m;
+        cF.normal.x = IF[3] - IF[1], cF.normal.y = IF[7] - IF[5], cF.normal.z = IF[11] - IF[9], cF.d = IF[15] - IF[13], cF.normalize()
+      }
+      static GetBottomPlaneToRef(FF, cF) {
+        const IF = FF.m;
+        cF.normal.x = IF[3] + IF[1], cF.normal.y = IF[7] + IF[5], cF.normal.z = IF[11] + IF[9], cF.d = IF[15] + IF[13], cF.normalize()
+      }
+      static GetPlanesToRef(FF, cF) {
+        sF.GetNearPlaneToRef(FF, cF[0]), sF.GetFarPlaneToRef(FF, cF[1]), sF.GetLeftPlaneToRef(FF, cF[2]), sF.GetRightPlaneToRef(FF, cF[3]), sF.GetTopPlaneToRef(FF, cF[4]), sF.GetBottomPlaneToRef(FF, cF[5])
+      }
+      static IsPointInFrustum(FF, cF) {
+        for (let IF = 0; IF < 6; IF++)
+          if (cF[IF].dotCoordinate(FF) < 0) return !1;
+        return !0
+      }
+    }
+  },
+  40762: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => sF
+    });
+    var KF = IF(40071);
+    class sF {
+      constructor(FF, cF, IF, sF) {
+        this.normal = new KF.o(FF, cF, IF), this.d = sF
+      }
+      fuF() {
+        return [this.normal.x, this.normal.y, this.normal.z, this.d]
+      }
+      clone() {
+        return new sF(this.normal.x, this.normal.y, this.normal.z, this.d)
+      }
+      getClassName() {
+        return "Plane"
+      }
+      getHashCode() {
+        let FF = this.normal.getHashCode();
+        return FF = 397 * FF ^ this.d, FF
+      }
+      normalize() {
+        const FF = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let cF = 0;
+        return 0 !== FF && (cF = 1 / FF), this.normal.x *= cF, this.normal.y *= cF, this.normal.z *= cF, this.d *= cF, this
+      }
+      transform(FF) {
+        const cF = sF._TmpMatrix;
+        FF.invertToRef(cF);
+        const IF = cF.m,
+          KF = this.normal.x,
+          AF = this.normal.y,
+          uF = this.normal.z,
+          iF = this.d,
+          bF = KF * IF[0] + AF * IF[1] + uF * IF[2] + iF * IF[3],
+          oF = KF * IF[4] + AF * IF[5] + uF * IF[6] + iF * IF[7],
+          rF = KF * IF[8] + AF * IF[9] + uF * IF[10] + iF * IF[11],
+          GF = KF * IF[12] + AF * IF[13] + uF * IF[14] + iF * IF[15];
+        return new sF(bF, oF, rF, GF)
+      }
+      dotCoordinate(FF) {
+        return this.normal.x * FF.x + this.normal.y * FF.y + this.normal.z * FF.z + this.d
+      }
+      copyFromPoints(FF, cF, IF) {
+        const KF = cF.x - FF.x,
+          sF = cF.y - FF.y,
+          AF = cF.z - FF.z,
+          uF = IF.x - FF.x,
+          iF = IF.y - FF.y,
+          bF = IF.z - FF.z,
+          oF = sF * bF - AF * iF,
+          rF = AF * uF - KF * bF,
+          GF = KF * iF - sF * uF,
+          kF = Math.sqrt(oF * oF + rF * rF + GF * GF);
+        let QF;
+        return QF = 0 !== kF ? 1 / kF : 0, this.normal.x = oF * QF, this.normal.y = rF * QF, this.normal.z = GF * QF, this.d = -(this.normal.x * FF.x + this.normal.y * FF.y + this.normal.z * FF.z), this
+      }
+      isFrontFacingTo(FF, cF) {
+        return KF.o.Dot(this.normal, FF) <= cF
+      }
+      signedDistanceTo(FF) {
+        return KF.o.Dot(FF, this.normal) + this.d
+      }
+      static FromArray(FF) {
+        return new sF(FF[0], FF[1], FF[2], FF[3])
+      }
+      static FromPoints(FF, cF, IF) {
+        const KF = new sF(0, 0, 0, 0);
+        return KF.copyFromPoints(FF, cF, IF), KF
+      }
+      static FromPositionAndNormal(FF, cF) {
+        const IF = new sF(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(FF, cF, IF)
+      }
+      static FromPositionAndNormalToRef(FF, cF, IF) {
+        return IF.normal.vy(cF), IF.normal.normalize(), IF.d = -FF.dot(IF.normal), IF
+      }
+      static SignedDistanceToPlaneFromPositionAndNormal(FF, cF, IF) {
+        const sF = -(cF.x * FF.x + cF.y * FF.y + cF.z * FF.z);
+        return KF.o.Dot(IF, cF) + sF
+      }
+    }
+    sF._TmpMatrix = KF.e.Identity()
+  },
+  41073: (FF, cF, IF) => {
+    IF.d(cF, {
+      c: () => KF
+    });
+    class KF {
+      constructor(FF, cF, IF, KF) {
+        this.x = FF, this.y = cF, this.width = IF, this.height = KF
+      }
+      toGlobal(FF, cF) {
+        return new KF(this.x * FF, this.y * cF, this.width * FF, this.height * cF)
+      }
+      toGlobalToRef(FF, cF, IF) {
+        return IF.x = this.x * FF, IF.y = this.y * cF, IF.width = this.width * FF, IF.height = this.height * cF, this
+      }
+      clone() {
+        return new KF(this.x, this.y, this.width, this.height)
+      }
+    }
+  },
+  41713: (FF, cF, IF) => {
+    IF.d(cF, {
+      d: () => AF
+    });
+    var KF = IF(41720);
+    const sF = (FF, cF, IF) => FF ? FF.getClassName && "Mesh" === FF.getClassName() ? null : !FF.getClassName || "SubMesh" !== FF.getClassName() && "PhysicsBody" !== FF.getClassName() ? FF.clone ? FF.clone() : Array.isArray(FF) ? FF.slice() : IF && "object" === typeof FF ? {
+      ...FF
+    } : null : FF.clone(cF) : null;
+    class AF {
+      static DeepCopy(FF, cF, IF, AF) {
+        let uF = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const iF = function(FF) {
+          const cF = [];
+          do {
+            const IF = Object.getOwnPropertyNames(FF);
+            for (const FF of IF) - 1 === cF.indexOf(FF) && cF.push(FF)
+          } while (FF = Object.getPrototypeOf(FF));
+          return cF
+        }(FF);
+        for (const oF of iF) {
+          if ("_" === oF[0] && (!AF || -1 === AF.indexOf(oF))) continue;
+          if (oF.endsWith("Observable")) continue;
+          if (IF && -1 !== IF.indexOf(oF)) continue;
+          const iF = FF[oF],
+            rF = typeof iF;
+          if ("function" !== rF) try {
+            if ("object" === rF)
+              if (iF instanceof Uint8Array) cF[oF] = Uint8Array.from(iF);
+              else if (iF instanceof Array) {
+              if (cF[oF] = [], iF.length > 0)
+                if ("object" == typeof iF[0])
+                  for (let FF = 0; FF < iF.length; FF++) {
+                    const IF = sF(iF[FF], cF, uF); - 1 === cF[oF].indexOf(IF) && cF[oF].push(IF)
+                  } else cF[oF] = iF.slice(0)
+            } else cF[oF] = sF(iF, cF, uF);
+            else cF[oF] = iF
+          } catch (bF) {
+            KF.e.Warn(bF.message)
           }
         }
       }
     }
-    var Es = xs(36508);
-
-    function qs(ss, ds) {
-      let {
-        width: Es,
-        height: qs,
-        colouring: Ns
-      } = ds;
-      const Ks = "normals" === Ns,
-        ws = "depth" === Ns;
-      return new Promise((ds => {
-        try {
-          const Ls = (0, Gs.e)();
-          if (Ls.CE.Ew) return "screenshot" !== ss || null !== Ns ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void ds()) : void(0, Xs.e)(rs(Ls), Es, qs).finally(ds);
-          const Vs = Ls.CE.engine,
-            Fs = Ls.CE.x_(),
-            is = Es,
-            Os = qs;
-          Promise.all([Promise.all([xs.e(316), xs.e(317), xs.e(293)]).then((() => xs(67169))), Promise.all([xs.e(292), xs.e(291), xs.e(316), xs.e(317), xs.e(314), xs.e(318), xs.e(321), xs.e(664), xs.e(298)]).then((() => xs(67175))), Promise.all([xs.e(292), xs.e(291), xs.e(316), xs.e(317), xs.e(314), xs.e(324), xs.e(318), xs.e(326), xs.e(300)]).then((() => xs(67184))), xs.e(705).then((() => xs(67188))), Promise.all([xs.e(291), xs.e(287)]).then((() => xs(40271))), xs.e(315).then((() => xs(67190))), xs.e(296).then((() => xs(67195)))]).then((Gs => {
-            const {
-              CreateScreenshotUsingRenderTarget: Xs
-            } = Gs[1], {
-              ShaderMaterial: rs
-            } = Gs[2], {
-              ShaderLanguage: Es
-            } = Gs[3], {
-              kK: qs
-            } = Gs[4], {
-              registerDevtoolsShader: Ns
-            } = Gs[6], Ls = Es.GLSL, ps = new Map, us = Fs.meshes.filter((ss => ss.material));
-            let gs = !1,
-              es = null;
-
-            function Rs() {
-              var ss;
-              gs && (gs = !1, (0, fs.i)(Fs.meshes, !1)), null === (ss = es) || void 0 === ss || ss(), es = null, us.forEach((ss => {
-                const ds = ps.get(ss);
-                ds && (ss.material = ds)
-              }))
-            }
-            if (Ks) {
-              const ss = [],
-                ds = [];
-              us.forEach((xs => {
-                const fs = xs.name.toLowerCase(),
-                  Bs = xs.A_().boundingBox.center,
-                  Gs = Fs.activeCamera.position.subtract(Bs).length();
-                fs.includes("sky") || fs.includes("background") || fs.includes("environment") || Gs > 1e3 ? ds.push(xs) : ss.push(xs)
-              })), Ns("devtoolsNormal", Ls);
-              const xs = new rs("normalMaterial", Fs, "devtoolsNormal", {
-                attributes: ["position", "normal"],
-                uniforms: ["worldViewProjection", "world"],
-                shaderLanguage: Ls
-              });
-              Ns("devtoolsWhite", Ls);
-              const fs = new rs("whiteMaterial", Fs, "devtoolsWhite", {
-                attributes: ["position"],
-                uniforms: ["worldViewProjection"],
-                shaderLanguage: Ls
-              });
-              ss.forEach((ss => {
-                ps.set(ss, ss.material), ss.material = xs
-              })), ds.forEach((ss => {
-                ps.set(ss, ss.material), ss.material = fs
-              }))
-            } else if (ws) {
-              Ns("devtoolsDepth", Ls);
-              const ss = Fs.activeCamera.position;
-              let ds = 0,
-                xs = 1 / 0;
-              us.forEach((fs => {
-                const Bs = fs.name.toLowerCase();
-                if (Bs.includes("sky") || Bs.includes("background") || Bs.includes("environment")) return;
-                const Gs = fs.A_().boundingBox.center,
-                  Ys = qs.TransformCoordinates(Gs, fs.getWorldMatrix()),
-                  Xs = ss.subtract(Ys).length();
-                Xs > 1e3 || (ds = Math.max(ds, Xs), xs = Math.min(xs, Xs))
-              }));
-              const fs = ds - xs;
-              ds += .1 * fs, xs = Math.max(0, xs - .1 * fs), console.log(`Depth range: min=${xs.toFixed(2)}, max=${ds.toFixed(2)}, range=${fs.toFixed(2)}`), fs < 1 && (ds = xs + 10);
-              const Bs = new rs("depthMaterial", Fs, "devtoolsDepth", {
-                attributes: ["position"],
-                uniforms: ["worldViewProjection", "world", "cameraPosition", "maxDepth", "minDepth"],
-                shaderLanguage: Ls
-              });
-              Bs.setVector3("cameraPosition", ss), Bs.setFloat("maxDepth", ds), Bs.setFloat("minDepth", xs), us.forEach((ss => {
-                ps.set(ss, ss.material), ss.material = Bs
-              }))
-            }
-            if ((0, fs.i)(Fs.meshes, !0), gs = !0, "glb" === ss && (es = (0, Bs.c)(Fs.meshes)), "screenshot" === ss) {
-              let ss = `bloxd-screenshot-${is}x${Os}-${Date.now()}.png`;
-              Ks ? ss = `bloxd-screenshot-normals-${is}x${Os}-${Date.now()}.png` : ws && (ss = `bloxd-screenshot-depth-${is}x${Os}-${Date.now()}.png`), Xs(Vs, Fs.activeCamera, {
-                width: is,
-                height: Os
-              }, (function(xs) {
-                Rs(), fetch(xs).then((function(ss) {
-                  return ss.blob()
-                })).then((function(xs) {
-                  (0, Ys.downloadBlob)(xs, ss), ds()
-                })).catch((function(ss) {
-                  console.error("Error processing screenshot:", ss), ds()
-                }))
-              }), "image/png", void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, (function() {
-                console.error("Screenshot timed out"), Rs(), ds()
-              }))
-            } else {
-              let ss = "Dw";
-              Ks ? ss = "scene-normals" : ws && (ss = "scene-depth"), Ks || ws ? setTimeout((() => {
-                (async function() {
-                  const {
-                    StandardMaterial: ss
-                  } = await Promise.all([xs.e(292), xs.e(291), xs.e(316), xs.e(317), xs.e(314), xs.e(324), xs.e(323), xs.e(299)]).then((() => xs(43983))), {
-                    Color3: ds
-                  } = await Promise.all([xs.e(292), xs.e(295)]).then((() => xs(40387))), fs = [], Bs = [];
-                  if (us.forEach((ss => {
-                      const ds = ss.name.toLowerCase(),
-                        xs = ss.A_().boundingBox.center,
-                        Gs = Fs.activeCamera.position.subtract(xs).length();
-                      ds.includes("sky") || ds.includes("background") || ds.includes("environment") || Gs > 1e3 ? Bs.push(ss) : fs.push(ss)
-                    })), Ks) fs.forEach(((xs, fs) => {
-                    const Bs = xs.getVerticesData("normal");
-                    if (Bs) {
-                      const Gs = [];
-                      for (let ss = 0; ss < Bs.length; ss += 3) {
-                        const ds = Math.abs(Bs[ss]),
-                          xs = Math.abs(Bs[ss + 1]),
-                          fs = Math.abs(Bs[ss + 2]);
-                        Gs.push(ds, xs, fs, 1)
-                      }
-                      xs.setVerticesData("color", Gs);
-                      const Ys = new ss(`vertexColorMat_${fs}`, Fs);
-                      Ys.disableLighting = !0, Ys.emissiveColor = new ds(1, 1, 1), Ys.specularColor = new ds(0, 0, 0), xs.material = Ys
-                    }
-                  })), Bs.forEach(((xs, fs) => {
-                    const Bs = xs.getVerticesData("position");
-                    if (Bs) {
-                      const Gs = [],
-                        Ys = Bs.length / 3;
-                      for (let ss = 0; ss < Ys; ss++) Gs.push(1, 1, 1, 1);
-                      xs.setVerticesData("color", Gs);
-                      const Xs = new ss(`whiteMat_${fs}`, Fs);
-                      Xs.disableLighting = !0, Xs.emissiveColor = new ds(1, 1, 1), Xs.specularColor = new ds(0, 0, 0), xs.material = Xs
-                    }
-                  }));
-                  else if (ws) {
-                    const xs = Fs.activeCamera.position;
-                    let Bs = 0,
-                      Gs = 1 / 0;
-                    fs.forEach((ss => {
-                      const ds = ss.A_().boundingBox.center,
-                        fs = qs.TransformCoordinates(ds, ss.getWorldMatrix()),
-                        Ys = xs.subtract(fs).length();
-                      Bs = Math.max(Bs, Ys), Gs = Math.min(Gs, Ys)
-                    }));
-                    const Ys = Bs - Gs;
-                    Bs += .1 * Ys, Gs = Math.max(0, Gs - .1 * Ys), Ys < 1 && (Bs = Gs + 10), us.forEach(((fs, Ys) => {
-                      const Xs = fs.name.toLowerCase(),
-                        rs = fs.A_().boundingBox.center,
-                        Es = qs.TransformCoordinates(rs, fs.getWorldMatrix()),
-                        Ns = xs.subtract(Es).length();
-                      if (!(Xs.includes("sky") || Xs.includes("background") || Xs.includes("environment") || Ns > 1e3)) {
-                        const xs = 1 - Math.min(Math.max((Ns - Gs) / (Bs - Gs), 0), 1),
-                          Xs = new ss(`depthMat_${Ys}`, Fs);
-                        Xs.diffuseColor = new ds(xs, xs, xs), Xs.specularColor = new ds(0, 0, 0), fs.material = Xs
-                      }
-                    }))
-                  }
-                })().then((() => Promise.all([xs.e(292), xs.e(291), xs.e(316), xs.e(317), xs.e(314), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(326), xs.e(341), xs.e(664), xs.e(304), xs.e(325), xs.e(290)]).then((() => xs(67204))))).then((ds => ds.GLTF2Export.GLBAsync(Fs, ss))).then((ss => {
-                  Rs(), ss.downloadFiles(), ds()
-                })).catch((ss => {
-                  console.error("Error exporting GLB:", ss), Rs(), ds()
-                }))
-              }), 100) : Promise.all([xs.e(292), xs.e(291), xs.e(316), xs.e(317), xs.e(314), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(326), xs.e(341), xs.e(664), xs.e(304), xs.e(325), xs.e(290)]).then((() => xs(67204))).then((xs => {
-                xs.GLTF2Export.GLBAsync(Fs, ss).then((ss => {
-                  Rs(), ss.downloadFiles(), ds()
-                })).catch((ss => {
-                  console.error("Error exporting GLB:", ss), Rs(), ds()
-                }))
-              })).catch((ss => {
-                console.error("Error importing serializers:", ss), Rs(), ds()
-              }))
-            }
-          })).catch((ss => {
-            console.error("Error downloading the scene:", ss), ds()
-          }))
-        } catch (Ls) {
-          console.error("Error taking screenshot:", Ls), ds()
-        }
+  },
+  40896: (FF, cF, IF) => {
+    function KF() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (FF => {
+        const cF = 16 * Math.random() | 0;
+        return ("x" === FF ? cF : 3 & cF | 8).toString(16)
       }))
     }
-    const Ns = new class {
-      constructor() {
-        this.tools = Es.ALL_DEV_TOOLS
+    IF.d(cF, {
+      c: () => KF
+    })
+  },
+  41720: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => KF
+    });
+    class KF {
+      static _CheckLimit(FF, cF) {
+        let IF = KF._LogLimitOutputs[FF];
+        return IF ? IF.current++ : (IF = {
+          limit: cF,
+          current: 1
+        }, KF._LogLimitOutputs[FF] = IF), IF.current <= IF.limit
       }
-      downloadScene(ss, ds) {
-        return qs(ss, ds)
+      static _GenerateLimitMessage(FF) {
+        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const IF = KF._LogLimitOutputs[FF];
+        if (!IF || !KF.MessageLimitReached) return;
+        const sF = this._Levels[cF];
+        IF.current === IF.limit && KF[sF.name](KF.MessageLimitReached.replace(/%LIMIT%/g, "" + IF.limit).replace(/%TYPE%/g, sF.name ?? ""))
       }
-      async setAmbientLightIntensity(ss) {
-        const {
-          Color3: ds
-        } = await Promise.all([xs.e(292), xs.e(295)]).then((() => xs(40387)));
-        (0, Gs.e)().CE.x_().ambientColor = ds.FromArray([ss, ss, ss])
+      static _AddLogEntry(FF) {
+        KF._LogCache = FF + KF._LogCache, KF.OnNewCacheEntry && KF.OnNewCacheEntry(FF)
       }
-      capturePhoto(ss, ds, xs) {
-        return function(ss, ds, xs, fs) {
-          return (0, Xs.b)(rs(ss), ds, xs, fs)
-        }((0, Gs.e)(), ss, ds, xs)
+      static _FormatMessage(FF) {
+        const cF = FF => FF < 10 ? "0" + FF : "" + FF,
+          IF = new Date;
+        return "[" + cF(IF.getHours()) + ":" + cF(IF.getMinutes()) + ":" + cF(IF.getSeconds()) + "]: " + FF
       }
-      snapshotNextFrame() {
-        return (0, Xs.i)(rs((0, Gs.e)()))
+      static _LogDisabled(FF, cF) {}
+      static _LogEnabled() {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          cF = arguments.length > 1 ? arguments[1] : void 0,
+          IF = arguments.length > 2 ? arguments[2] : void 0;
+        const sF = Array.isArray(cF) ? cF[0] : cF;
+        if (void 0 !== IF && !KF._CheckLimit(sF, IF)) return;
+        const AF = KF._FormatMessage(sF),
+          uF = this._Levels[FF],
+          iF = Array.isArray(cF) ? cF.slice(1) : [];
+        uF.logFunc && uF.logFunc("BJS - " + AF, ...iF);
+        const bF = `<div style='color:${uF.color}'>${AF}</div><br>`;
+        KF._AddLogEntry(bF), KF._GenerateLimitMessage(sF, FF)
+      }
+      static get LogCache() {
+        return KF._LogCache
+      }
+      static ClearLogCache() {
+        KF._LogCache = "", KF._LogLimitOutputs = {}, KF.errorsCount = 0
+      }
+      static set LogLevels(FF) {
+        KF.Log = KF._LogDisabled, KF.Warn = KF._LogDisabled, KF.Error = KF._LogDisabled;
+        const cF = [KF.MessageLogLevel, KF.WarningLogLevel, KF.ErrorLogLevel];
+        for (const IF of cF)
+          if ((FF & IF) === IF) {
+            const FF = this._Levels[IF];
+            KF[FF.name] = KF._LogEnabled.bind(KF, IF)
+          }
       }
     }
+    KF.NoneLogLevel = 0, KF.MessageLogLevel = 1, KF.WarningLogLevel = 2, KF.ErrorLogLevel = 4, KF.AllLogLevel = 7, KF.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", KF._LogCache = "", KF._LogLimitOutputs = {}, KF._Levels = [{}, {
+      color: "white",
+      logFunc: console.log,
+      name: "Log"
+    }, {
+      color: "orange",
+      logFunc: console.warn,
+      name: "Warn"
+    }, {}, {
+      color: "red",
+      logFunc: console.error,
+      name: "Error"
+    }], KF.errorsCount = 0, KF.Log = KF._LogEnabled.bind(KF, KF.MessageLogLevel), KF.Warn = KF._LogEnabled.bind(KF, KF.WarningLogLevel), KF.Error = KF._LogEnabled.bind(KF, KF.ErrorLogLevel)
   },
-  44585: (ss, ds, xs) => {
-    xs.d(ds, {
-      b: () => Xs,
-      e: () => Es,
-      i: () => rs
+  67020: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      CreateScreenshot: () => XF,
+      CreateScreenshotAsync: () => yF,
+      CreateScreenshotForFrameGraphAsync: () => UF,
+      CreateScreenshotUsingRenderTarget: () => HF,
+      CreateScreenshotUsingRenderTargetAsync: () => OF,
+      CreateScreenshotWithResizeAsync: () => lF,
+      RegisterScreenshotTools: () => ZF,
+      ScreenshotTools: () => mF
     });
-    var fs = xs(2116);
-    const Bs = 33177600,
-      Gs = 3e4;
-    let Ys = !1;
-
-    function Xs(ss, ds, xs) {
-      let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const {
-        scale: Xs = 1,
-        type: rs = "image/png",
-        quality: Es
-      } = fs;
-      return ss.UE() ? Ys ? Promise.reject(new Error("A screenshot is already being taken")) : (Ys = !0, new Promise(((fs, qs) => {
-        let Ns, Ks = 2,
-          ws = null;
-        const Ls = () => {
-          var ds;
-          Ys = !1, null === (ds = ws) || void 0 === ds || ds(), clearTimeout(Ns);
-          try {
-            ss.restoreSize()
-          } catch (xs) {
-            console.error("A screenshot couldn't size the canvas back", xs)
-          }
+    var KF = IF(43929),
+      sF = IF(56646),
+      AF = IF(56626),
+      uF = IF(43481),
+      iF = IF(56629),
+      bF = IF(40093),
+      oF = IF(40071);
+    class rF extends iF.h {
+      static _GetDefines(FF) {
+        if (!FF) return null;
+        return FF.extractDriverInfo().toLowerCase().indexOf("mali") > -1 ? "#define MALI 1\n" : null
+      }
+      _gatherImports(FF, cF) {
+        FF ? (this._webGPUReady = !0, cF.push(Promise.all([IF.e(727).then((() => IF(67291))), IF.e(728).then((() => IF(67296)))]))) : cF.push(Promise.all([IF.e(729).then((() => IF(67298))), IF.e(730).then((() => IF(67301)))]))
+      }
+      constructor(FF) {
+        const cF = {
+          ...arguments.length > 2 ? arguments[2] : void 0,
+          name: FF,
+          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || bF.e.LastCreatedEngine,
+          useShaderStore: !0,
+          useAsPostProcess: !0,
+          vertexShader: rF.VertexUrl,
+          fragmentShader: rF.FragmentUrl,
+          uniforms: rF.Uniforms
         };
-        Ns = setTimeout((() => {
-          Ls(), qs(new Error("No frame was drawn to capture"))
-        }), Gs);
-        try {
-          const fs = function(ss, ds, xs) {
-            const fs = Math.max(1, ss),
-              Gs = Math.max(1, ds),
-              Ys = Math.min(1, xs / Math.max(fs, Gs), Math.sqrt(Bs / (fs * Gs)));
-            return {
-              width: Math.max(1, Math.floor(fs * Ys)),
-              height: Math.max(1, Math.floor(Gs * Ys))
-            }
-          }(ds, xs, ss.maxTextureSize);
-          ss.resize(fs.width, fs.height, Xs * fs.width / Math.max(1, ds))
-        } catch (Vs) {
-          return Ls(), void qs(Vs)
+        super({
+          ...cF,
+          defines: rF._GetDefines(cF.engine)
+        }), this.texelSize = new oF.n(0, 0)
+      }
+      bind() {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        super.bind(FF), this._drawWrapper.effect.setFloat2("texelSize", this.texelSize.x, this.texelSize.y)
+      }
+    }
+    rF.VertexUrl = "fxaa", rF.FragmentUrl = "fxaa", rF.Uniforms = ["texelSize"];
+    class GF extends AF.c {
+      getClassName() {
+        return "FxaaPostProcess"
+      }
+      constructor(FF, cF) {
+        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          sF = arguments.length > 3 ? arguments[3] : void 0,
+          AF = arguments.length > 4 ? arguments[4] : void 0,
+          uF = arguments.length > 5 ? arguments[5] : void 0,
+          iF = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
+        const bF = {
+          uniforms: rF.Uniforms,
+          size: "number" === typeof cF ? cF : void 0,
+          camera: IF,
+          samplingMode: sF || KF.e.BILINEAR_SAMPLINGMODE,
+          engine: AF,
+          reusable: uF,
+          textureType: iF,
+          ...cF
+        };
+        super(FF, rF.FragmentUrl, {
+          effectWrapper: "number" !== typeof cF && cF.effectWrapper ? void 0 : new rF(FF, AF, bF),
+          ...bF
+        }), this.onApplyObservable.add((FF => {
+          this._effectWrapper.texelSize = this.texelSize
+        }))
+      }
+      static _Parse(FF, cF, IF, KF) {
+        return uF.b.Parse((() => new GF(FF.name, FF.options, cF, FF.renderTargetSamplingMode, IF.gY(), FF.reusable)), FF, IF, KF)
+      }
+    }
+    var kF = IF(41720),
+      QF = IF(43558),
+      YF = IF(56655),
+      zF = IF(56637),
+      BF = IF(43358);
+    const JF = 0;
+    class SF {
+      constructor(FF, cF, IF) {
+        this.name = FF, this._parentTask = cF, this._context = IF, this.disabled = !1
+      }
+      setInitializeFunc(FF) {
+        this._initFunc = FF
+      }
+      setExecuteFunc(FF) {
+        this._executeFunc = FF
+      }
+      _execute() {
+        this.disabled || this._executeFunc(this._context)
+      }
+      _initialize() {
+        this._initFunc?.(this._context)
+      }
+      _isValid() {
+        return void 0 !== this._executeFunc ? null : "Execute function is not set (call setExecuteFunc to set it)"
+      }
+      _dispose() {}
+    }
+    class VF extends SF {
+      static IsObjectListPass(FF) {
+        return void 0 !== FF.setObjectList
+      }
+      get objectList() {
+        return this._objectList
+      }
+      setObjectList(FF) {
+        this._objectList = FF
+      }
+      constructor(FF, cF, IF, KF) {
+        super(FF, cF, IF), this._engine = KF
+      }
+      _isValid() {
+        const FF = super._isValid();
+        return FF || (void 0 !== this._objectList ? null : "Object list is not set (call setObjectList to set it)")
+      }
+    }
+    class tF extends SF {
+      static IsRenderPass(FF) {
+        return void 0 !== FF.setRenderTarget
+      }
+      get renderTarget() {
+        return this._renderTarget
+      }
+      get renderTargetDepth() {
+        return this._renderTargetDepth
+      }
+      get frameGraphRenderTarget() {
+        return this._frameGraphRenderTarget
+      }
+      constructor(FF, cF, IF, KF) {
+        super(FF, cF, IF), this._dependencies = new Set, this.depthReadOnly = !1, this.stencilReadOnly = !1, this._engine = KF
+      }
+      setRenderTarget(FF) {
+        this._renderTarget = FF
+      }
+      setRenderTargetDepth(FF) {
+        this._renderTargetDepth = FF
+      }
+      addDependencies(FF) {
+        if (void 0 !== FF)
+          if (Array.isArray(FF))
+            for (const cF of FF) this._dependencies.add(cF);
+          else this._dependencies.add(FF)
+      }
+      collectDependencies(FF) {
+        const cF = this._dependencies.keys();
+        for (let IF = cF.next(); !0 !== IF.done; IF = cF.next()) FF.add(IF.value);
+        if (void 0 !== this._renderTarget)
+          if (Array.isArray(this._renderTarget))
+            for (const IF of this._renderTarget) void 0 !== IF && FF.add(IF);
+          else FF.add(this._renderTarget);
+        void 0 !== this._renderTargetDepth && FF.add(this._renderTargetDepth)
+      }
+      setOutputLayerAndFaceIndices(FF) {
+        const cF = this.frameGraphRenderTarget.renderTargetWrapper;
+        if (cF)
+          for (const IF of FF) cF.setLayerAndFaceIndex(IF.targetIndex, IF.layerIndex, IF.faceIndex)
+      }
+      _initialize() {
+        this._frameGraphRenderTarget = this._context.createRenderTarget(this.name, this._renderTarget, this._renderTargetDepth, this.depthReadOnly, this.stencilReadOnly), super._initialize()
+      }
+      _execute() {
+        this._context.bindRenderTarget(this._frameGraphRenderTarget), super._execute(), this._context.restoreDefaultFramebuffer()
+      }
+      _isValid() {
+        const FF = super._isValid();
+        return FF || (void 0 !== this._renderTarget || void 0 !== this.renderTargetDepth ? null : "Render target and render target depth cannot both be undefined.")
+      }
+      _dispose() {
+        this._frameGraphRenderTarget?.dispose()
+      }
+    }
+    var RF = IF(40097);
+    class pF {
+      get name() {
+        return this._name
+      }
+      set name(FF) {
+        this._name = FF
+      }
+      get disabled() {
+        return this._disabled
+      }
+      set disabled(FF) {
+        this._disabled = FF
+      }
+      get passes() {
+        return this._passes
+      }
+      get passesDisabled() {
+        return this._passesDisabled
+      }
+      getClassName() {
+        return "FrameGraphTask"
+      }
+      initAsync() {
+        return Promise.resolve()
+      }
+      isReady() {
+        return !0
+      }
+      dispose() {
+        this._reset(), this.onTexturesAllocatedObservable.clear(), this.onBeforeTaskExecute.clear(), this.onAfterTaskExecute.clear()
+      }
+      constructor(FF, cF) {
+        this._passes = [], this._passesDisabled = [], this._disabled = !1, this.onTexturesAllocatedObservable = new RF.c, this.onBeforeTaskExecute = new RF.c, this.onAfterTaskExecute = new RF.c, this.name = FF, this._frameGraph = cF, this._reset()
+      }
+      _reset() {
+        for (const FF of this._passes) FF._dispose();
+        for (const FF of this._passesDisabled) FF._dispose();
+        this._passes.length = 0, this._passesDisabled.length = 0
+      }
+      _addPass(FF, cF) {
+        cF ? this._passesDisabled.push(FF) : this._passes.push(FF)
+      }
+      _checkTask() {
+        let FF, cF = null,
+          IF = null;
+        for (const iF of this._passes) {
+          const KF = iF._isValid();
+          if (KF) throw new Error(`Pass "${iF.name}" is not valid. ${KF}`);
+          if (tF.IsRenderPass(iF)) {
+            const FF = Array.isArray(iF.renderTarget) ? iF.renderTarget : [iF.renderTarget];
+            cF = [];
+            for (const IF of FF) void 0 !== IF && cF.push(this._frameGraph.textureManager.getTextureFromHandle(IF));
+            IF = void 0 !== iF.renderTargetDepth ? this._frameGraph.textureManager.getTextureFromHandle(iF.renderTargetDepth) : null
+          } else VF.IsObjectListPass(iF) && (FF = iF.objectList)
         }
-        ws = ss.onFrameDrawn((() => {
-          if (Ks--, Ks > 0) return;
-          const {
-            canvas: ds
-          } = ss, xs = {
-            width: ds.width,
-            height: ds.height
-          };
-          try {
-            "toBlob" in ds ? ds.toBlob((ss => {
-              ss ? fs({
-                blob: ss,
-                ...xs
-              }) : qs(new Error("The canvas gave no image"))
-            }), rs, Es) : ds.convertToBlob({
-              type: rs,
-              quality: Es
-            }).then((ss => {
-              fs({
-                blob: ss,
-                ...xs
-              })
-            }), qs)
-          } catch (Vs) {
-            qs(Vs)
-          } finally {
-            Ls()
+        let KF, sF = null,
+          AF = [],
+          uF = null;
+        for (const iF of this._passesDisabled) {
+          const FF = iF._isValid();
+          if (FF) throw new Error(`Pass "${iF.name}" is not valid. ${FF}`);
+          if (tF.IsRenderPass(iF)) {
+            const FF = Array.isArray(iF.renderTarget) ? iF.renderTarget : [iF.renderTarget];
+            sF = [];
+            for (const cF of FF) void 0 !== cF && sF.push(this._frameGraph.textureManager.getTextureFromHandle(cF));
+            AF = FF, uF = void 0 !== iF.renderTargetDepth ? this._frameGraph.textureManager.getTextureFromHandle(iF.renderTargetDepth) : null
+          } else VF.IsObjectListPass(iF) && (KF = iF.objectList)
+        }
+        if (this._passesDisabled.length > 0) {
+          if (!this._checkSameRenderTarget(cF, sF)) {
+            let FF = !0;
+            for (const cF of AF)
+              if (void 0 !== cF && !this._frameGraph.textureManager.isHistoryTexture(cF)) {
+                FF = !1;
+                break
+              } if (!FF) throw new Error(`The output texture of the task "${this.name}" is different when it is enabled or disabled.`)
+          }
+          if (IF !== uF && null !== uF) throw new Error(`The output depth texture of the task "${this.name}" is different when it is enabled or disabled.`);
+          if (FF !== KF && null !== KF) throw new Error(`The output object list of the task "${this.name}" is different when it is enabled or disabled.`)
+        }
+      }
+      _execute() {
+        const FF = this._disabled && this._passesDisabled.length > 0 ? this._passesDisabled : this._passes;
+        this.onBeforeTaskExecute.notifyObservers(this), this._frameGraph.engine._debugPushGroup?.(`${this.getClassName()} (${this.name})`);
+        try {
+          for (const cF of FF) cF._execute()
+        } finally {
+          this._frameGraph.engine._debugPopGroup?.()
+        }
+        this.onAfterTaskExecute.notifyObservers(this)
+      }
+      _initializePasses() {
+        this._frameGraph.engine._debugPushGroup?.(`${this.getClassName()} (${this.name})`);
+        try {
+          for (const FF of this._passes) FF._initialize();
+          for (const FF of this._passesDisabled) FF._initialize()
+        } finally {
+          this._frameGraph.engine._debugPopGroup?.()
+        }
+      }
+      _checkSameRenderTarget(FF, cF) {
+        if (null === FF || null === cF) return FF === cF;
+        if (FF.length !== cF.length) return !1;
+        for (let IF = 0; IF < FF.length; IF++)
+          if (FF[IF] !== cF[IF]) return !1;
+        return !0
+      }
+    }
+    class fF extends pF {
+      get alphaMode() {
+        return this.postProcess.alphaMode
+      }
+      set alphaMode(FF) {
+        this.postProcess.alphaMode = FF
+      }
+      get drawWrapper() {
+        return this._postProcessDrawWrapper
+      }
+      constructor(FF, cF, IF) {
+        super(FF, cF), this.sourceSamplingMode = 2, this.depthReadOnly = !1, this.stencilReadOnly = !1, this.disableColorWrite = !1, this.drawBackFace = !1, this.depthTest = !0, this.postProcess = IF, this._postProcessDrawWrapper = this.postProcess.drawWrapper, this.outputTexture = this._frameGraph.textureManager.createDanglingHandle(), this.outputDepthAttachmentTexture = this._frameGraph.textureManager.createDanglingHandle()
+      }
+      isReady() {
+        return this.postProcess.isReady()
+      }
+      getClassName() {
+        return "FrameGraphPostProcessTask"
+      }
+      record() {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          cF = arguments.length > 1 ? arguments[1] : void 0,
+          IF = arguments.length > 2 ? arguments[2] : void 0;
+        if (void 0 === this.sourceTexture && void 0 === this.targetTexture) throw new Error(`FrameGraphPostProcessTask "${this.name}": sourceTexture or targetTexture is required`);
+        const KF = void 0 !== this.sourceTexture ? this._frameGraph.textureManager.getTextureCreationOptions(this.sourceTexture) : void 0;
+        if (KF && (KF.options.samples = 1), this._frameGraph.textureManager.resolveDanglingHandle(this.outputTexture, this.targetTexture, this.name, KF), void 0 !== this.depthAttachmentTexture && this._frameGraph.textureManager.resolveDanglingHandle(this.outputDepthAttachmentTexture, this.depthAttachmentTexture), KF) {
+          const FF = this._frameGraph.textureManager.getTextureAbsoluteDimensions(KF);
+          this._sourceWidth = FF.width, this._sourceHeight = FF.height
+        }
+        const sF = this._frameGraph.textureManager.getTextureDescription(this.outputTexture);
+        this._outputWidth = sF.size.width, this._outputHeight = sF.size.height;
+        const AF = this._frameGraph.addRenderPass(this.name);
+        if (AF.depthReadOnly = this.depthReadOnly, AF.stencilReadOnly = this.stencilReadOnly, AF.addDependencies(this.sourceTexture), AF.setRenderTarget(this.outputTexture), AF.setRenderTargetDepth(this.depthAttachmentTexture), AF.setExecuteFunc((FF => {
+            FF.pushDebugGroup(`Apply post-process (${this.name})`), void 0 !== this.sourceTexture && FF.setTextureSamplingMode(this.sourceTexture, this.sourceSamplingMode), cF?.(FF), this.viewport && FF.setViewport(this.viewport), FF.applyFullScreenEffect(this._postProcessDrawWrapper, (() => {
+              void 0 !== this.sourceTexture && FF.bindTextureHandle(this._postProcessDrawWrapper.effect, "textureSampler", this.sourceTexture), IF?.(FF), this.postProcess.bind()
+            }), this.stencilState, this.disableColorWrite, this.drawBackFace, this.depthTest, void 0 !== this.viewport), FF.restoreDefaultFramebuffer(), FF.popDebugGroup()
+          })), !FF) {
+          const FF = this._frameGraph.addRenderPass(this.name + "_disabled", !0);
+          FF.depthReadOnly = this.depthReadOnly, FF.stencilReadOnly = this.stencilReadOnly, FF.addDependencies(this.sourceTexture), FF.setRenderTarget(this.outputTexture), FF.setRenderTargetDepth(this.depthAttachmentTexture), FF.setExecuteFunc((FF => {
+            void 0 !== this.sourceTexture && 0 === this.alphaMode && (this.viewport && FF.setViewport(this.viewport), FF.copyTexture(this.sourceTexture, void 0, void 0 !== this.viewport))
+          }))
+        }
+        return AF
+      }
+      dispose() {
+        this.postProcess.dispose(), super.dispose()
+      }
+    }
+    class MF extends fF {
+      constructor(FF, cF, IF) {
+        super(FF, cF, IF || new rF(FF, cF.engine))
+      }
+      getClassName() {
+        return "FrameGraphFXAATask"
+      }
+      record() {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          cF = arguments.length > 1 ? arguments[1] : void 0,
+          IF = arguments.length > 2 ? arguments[2] : void 0;
+        const KF = super.record(FF, cF, IF);
+        return this.postProcess.texelSize.x = 1 / this._sourceWidth, this.postProcess.texelSize.y = 1 / this._sourceHeight, KF
+      }
+    }
+    var eF = IF(56650);
+    class DF extends fF {
+      constructor(FF, cF, IF) {
+        super(FF, cF, IF || new eF.e(FF, cF.engine))
+      }
+      getClassName() {
+        return "FrameGraphPassTask"
+      }
+    }
+    var LF = IF(43549),
+      CF = IF(43623),
+      xF = IF(43589),
+      aF = IF(43708),
+      qF = IF(40184);
+    class PF {
+      getRenderCamera(FF) {
+        if (this._renderCamera) return this._renderCamera;
+        {
+          let cF;
+          return cF = this.originalScene.activeCameras && this.originalScene.activeCameras.length > 1 ? this.originalScene.activeCameras[this.originalScene.activeCameras.length - 1] : this.originalScene.activeCamera, FF && cF && cF.isRigCamera ? cF.rigParent : cF
+        }
+      }
+      setRenderCamera(FF) {
+        this._renderCamera = FF
+      }
+      _getSharedGizmoLight() {
+        return this._sharedGizmoLight || (this._sharedGizmoLight = new aF.e("shared gizmo light", new oF.o(0, 1, 0), this.utilityLayerScene), this._sharedGizmoLight.intensity = 2, this._sharedGizmoLight.groundColor = qF.d.Gray()), this._sharedGizmoLight
+      }
+      static get DefaultUtilityLayer() {
+        return null == PF._DefaultUtilityLayer ? PF._CreateDefaultUtilityLayerFromScene(bF.e.LastCreatedScene) : PF._DefaultUtilityLayer
+      }
+      static _CreateDefaultUtilityLayerFromScene(FF) {
+        return PF._DefaultUtilityLayer = new PF(FF), PF._DefaultUtilityLayer.originalScene.Iw.addOnce((() => {
+          PF._DefaultUtilityLayer = null
+        })), PF._DefaultUtilityLayer
+      }
+      static get DefaultKeepDepthUtilityLayer() {
+        return null == PF._DefaultKeepDepthUtilityLayer ? PF._CreateDefaultKeepUtilityLayerFromScene(bF.e.LastCreatedScene) : PF._DefaultKeepDepthUtilityLayer
+      }
+      static _CreateDefaultKeepUtilityLayerFromScene(FF) {
+        return PF._DefaultKeepDepthUtilityLayer = new PF(FF), PF._DefaultKeepDepthUtilityLayer.utilityLayerScene.autoClearDepthAndStencil = !1, PF._DefaultKeepDepthUtilityLayer.originalScene.Iw.addOnce((() => {
+          PF._DefaultKeepDepthUtilityLayer = null
+        })), PF._DefaultKeepDepthUtilityLayer
+      }
+      constructor(FF) {
+        let cF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          IF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this.originalScene = FF, this.handleEvents = cF, this._pointerCaptures = {}, this._lastPointerEvents = {}, this._sharedGizmoLight = null, this._renderCamera = null, this.pickUtilitySceneFirst = !0, this.shouldRender = !0, this.onlyCheckPointerDownEvents = !0, this.processAllEvents = !1, this.pickingEnabled = !0, this.onPointerOutObservable = new RF.c, this.utilityLayerScene = new LF.g(FF.gY(), {
+          virtual: !0,
+          useFloatingOrigin: FF.floatingOriginMode
+        }), this.utilityLayerScene.useRightHandedSystem = FF.useRightHandedSystem, this.utilityLayerScene._allowPostProcessClearColor = !1, this.utilityLayerScene.postProcessesEnabled = !1, this.utilityLayerScene.detachControl(), cF && (this._originalPointerObserver = FF.onPrePointerObservable.add((cF => {
+          if (!this.utilityLayerScene.activeCamera) return;
+          if (!this.pickingEnabled) return;
+          if (!this.processAllEvents && cF.type !== CF.d.POINTERMOVE && cF.type !== CF.d.POINTERUP && cF.type !== CF.d.POINTERDOWN && cF.type !== CF.d.POINTERDOUBLETAP) return;
+          this.utilityLayerScene.pointerX = FF.pointerX, this.utilityLayerScene.pointerY = FF.pointerY;
+          const IF = cF.event;
+          if (FF.isPointerCaptured(IF.pointerId)) return void(this._pointerCaptures[IF.pointerId] = !1);
+          const KF = IF => {
+              let KF;
+              if (cF.nearInteractionPickingInfo) KF = cF.nearInteractionPickingInfo.pickedMesh.vN() == IF ? cF.nearInteractionPickingInfo : new xF.e;
+              else if (IF !== this.utilityLayerScene && cF.originalPickingInfo) KF = cF.originalPickingInfo;
+              else {
+                let sF = null;
+                this._renderCamera && (sF = IF._activeCamera, IF._activeCamera = this._renderCamera, cF.ray = null), KF = cF.ray ? IF.pickWithRay(cF.ray) : IF.qQ(FF.pointerX, FF.pointerY), sF && (IF._activeCamera = sF)
+              }
+              return KF
+            },
+            sF = KF(this.utilityLayerScene);
+          if (!cF.ray && sF && (cF.ray = sF.ray), cF.originalPickingInfo?.aimTransform && sF && (sF.aimTransform = cF.originalPickingInfo.aimTransform, sF.gripTransform = cF.originalPickingInfo.gripTransform), this.utilityLayerScene.onPrePointerObservable.notifyObservers(cF), this.onlyCheckPointerDownEvents && cF.type != CF.d.POINTERDOWN) return cF.skipOnPointerObservable || this.utilityLayerScene.onPointerObservable.notifyObservers(new CF.i(cF.type, cF.event, sF), cF.type), void(cF.type === CF.d.POINTERUP && this._pointerCaptures[IF.pointerId] && (this._pointerCaptures[IF.pointerId] = !1));
+          if (this.utilityLayerScene.autoClearDepthAndStencil || this.pickUtilitySceneFirst) sF && sF.hit && (cF.skipOnPointerObservable || this.utilityLayerScene.onPointerObservable.notifyObservers(new CF.i(cF.type, cF.event, sF), cF.type), cF.skipOnPointerObservable = !0);
+          else {
+            const IF = KF(FF),
+              AF = cF.event;
+            IF && sF && (0 === sF.distance && IF.pickedMesh ? this.mainSceneTrackerPredicate && this.mainSceneTrackerPredicate(IF.pickedMesh) ? (this._notifyObservers(cF, IF, AF), cF.skipOnPointerObservable = !0) : cF.type === CF.d.POINTERDOWN ? (this._pointerCaptures[AF.pointerId] = !0, this._notifyObservers(cF, IF, AF)) : cF.type !== CF.d.POINTERMOVE && cF.type !== CF.d.POINTERUP || (this._lastPointerEvents[AF.pointerId] && (this.onPointerOutObservable.notifyObservers(AF.pointerId), delete this._lastPointerEvents[AF.pointerId]), this._notifyObservers(cF, IF, AF)) : !this._pointerCaptures[AF.pointerId] && (sF.distance < IF.distance || 0 === IF.distance) ? (this._notifyObservers(cF, sF, AF), cF.skipOnPointerObservable || (cF.skipOnPointerObservable = sF.distance > 0)) : !this._pointerCaptures[AF.pointerId] && sF.distance >= IF.distance && (this.mainSceneTrackerPredicate && this.mainSceneTrackerPredicate(IF.pickedMesh) ? (this._notifyObservers(cF, IF, AF), cF.skipOnPointerObservable = !0) : (cF.type !== CF.d.POINTERMOVE && cF.type !== CF.d.POINTERUP || this._lastPointerEvents[AF.pointerId] && (this.onPointerOutObservable.notifyObservers(AF.pointerId), delete this._lastPointerEvents[AF.pointerId]), this._notifyObservers(cF, sF, AF))), cF.type === CF.d.POINTERUP && this._pointerCaptures[AF.pointerId] && (this._pointerCaptures[AF.pointerId] = !1))
+          }
+        })), this._originalPointerObserver && FF.onPrePointerObservable.makeObserverTopPriority(this._originalPointerObserver)), this.utilityLayerScene.autoClear = !1, IF || (this._afterRenderObserver = this.originalScene.onAfterRenderCameraObservable.add((FF => {
+          this.shouldRender && FF == this.getRenderCamera() && this.render()
+        }))), this._sceneDisposeObserver = this.originalScene.Iw.add((() => {
+          this.dispose()
+        })), this._updateCamera()
+      }
+      _notifyObservers(FF, cF, IF) {
+        FF.skipOnPointerObservable || (this.utilityLayerScene.onPointerObservable.notifyObservers(new CF.i(FF.type, FF.event, cF), FF.type), this._lastPointerEvents[IF.pointerId] = !0)
+      }
+      render() {
+        if (this._updateCamera(), this.utilityLayerScene.activeCamera) {
+          const FF = this.utilityLayerScene.activeCamera.vN(),
+            cF = this.utilityLayerScene.activeCamera;
+          cF._scene = this.utilityLayerScene, cF.leftCamera && (cF.leftCamera._scene = this.utilityLayerScene), cF.rightCamera && (cF.rightCamera._scene = this.utilityLayerScene), this.utilityLayerScene.render(!1), cF._scene = FF, cF.leftCamera && (cF.leftCamera._scene = FF), cF.rightCamera && (cF.rightCamera._scene = FF)
+        }
+      }
+      dispose() {
+        this.onPointerOutObservable.clear(), this._afterRenderObserver && this.originalScene.onAfterRenderCameraObservable.remove(this._afterRenderObserver), this._sceneDisposeObserver && this.originalScene.Iw.remove(this._sceneDisposeObserver), this._originalPointerObserver && this.originalScene.onPrePointerObservable.remove(this._originalPointerObserver), this.utilityLayerScene.dispose()
+      }
+      _updateCamera() {
+        this.utilityLayerScene.cameraToUseForPointers = this.getRenderCamera(), this.utilityLayerScene.activeCamera = this.getRenderCamera()
+      }
+    }
+    PF._DefaultUtilityLayer = null, PF._DefaultKeepDepthUtilityLayer = null;
+    const TF = {
+      FindMainCamera: function(FF) {
+        return FF.findMainCamera()
+      },
+      FindMainObjectRenderer: function(FF) {
+        return FF.findMainObjectRenderer()
+      },
+      CreateUtilityLayerRenderer: function(FF) {
+        let cF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const IF = FF.bB,
+          KF = new PF(IF, cF, !0);
+        KF.utilityLayerScene.activeCamera = IF.activeCamera;
+        let sF = TF.FindMainCamera(IF.frameGraph);
+        !sF && IF.cameras.length > 0 && (sF = IF.cameras[0]), sF && (KF.setRenderCamera(sF), KF.utilityLayerScene.activeCamera = sF);
+        const AF = IF.onAfterRenderObservable.add((() => {
+          KF.render()
+        }));
+        return KF.utilityLayerScene.Iw.addOnce((() => {
+          IF.onAfterRenderObservable.remove(AF)
+        })), KF
+      }
+    };
+    let dF = null;
+
+    function XF(FF, cF, IF, KF) {
+      let sF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
+        AF = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        uF = arguments.length > 6 ? arguments[6] : void 0,
+        iF = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+        bF = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+      const {
+        height: oF,
+        width: rF
+      } = hF(FF, cF, IF);
+      if (!oF || !rF) return void kF.e.Error("Invalid 'size' parameter !");
+      const GF = cF.vN();
+      let YF = GF.activeCamera !== cF;
+      if (GF.frameGraph) {
+        const FF = TF.FindMainObjectRenderer(GF.frameGraph);
+        FF && (YF = FF.camera !== cF)
+      }
+      YF ? HF(FF, cF, IF, (FF => {
+        if (AF) {
+          const cF = new Blob([FF]);
+          QF.l.DownloadBlob(cF), KF && KF("")
+        } else KF && KF(FF)
+      }), sF, 1, FF.getCreationOptions().antialias, void 0, void 0, void 0, void 0, uF) : FF.onEndFrameObservable.addOnce((() => {
+        dF || (dF = document.createElement("canvas")), dF.width = rF, dF.height = oF;
+        const cF = dF.getContext("2d"),
+          IF = FF.getRenderingCanvas();
+        if (!cF || !IF) return void kF.e.Error("Failed to create screenshot. Rendering context or rendering canvas is not available.");
+        const YF = IF.width,
+          zF = IF.height,
+          BF = dF.width,
+          JF = dF.height,
+          SF = BF / YF,
+          VF = JF / zF,
+          tF = iF ? Math.max(SF, VF) : Math.min(SF, VF),
+          RF = YF * tF,
+          pF = zF * tF,
+          fF = (BF - RF) / 2,
+          MF = (JF - pF) / 2;
+        cF.save(), cF.fillStyle = bF ? GF.clearColor.toHexString() : "rgba(0, 0, 0, 0)", cF.fillRect(0, 0, rF, oF), cF.restore(), cF.drawImage(IF, 0, 0, YF, zF, fF, MF, RF, pF), AF ? (QF.l.EncodeScreenshotCanvasData(dF, void 0, sF, void 0, uF), KF && KF("")) : QF.l.EncodeScreenshotCanvasData(dF, KF, sF, void 0, uF)
+      }))
+    }
+    async function yF(FF, cF, IF) {
+      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
+        sF = arguments.length > 4 ? arguments[4] : void 0,
+        AF = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        uF = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        iF = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+      return await new Promise(((bF, oF) => {
+        XF(FF, cF, IF, (FF => {
+          "undefined" !== typeof FF ? bF(FF) : oF(new Error("Data is undefined"))
+        }), KF, iF, sF, AF, uF)
+      }))
+    }
+    async function lF(FF, cF, IF, KF) {
+      let sF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
+        AF = arguments.length > 5 ? arguments[5] : void 0,
+        uF = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      return await new Promise((iF => {
+        XF(FF, cF, {
+          width: IF,
+          height: KF
+        }, (() => {
+          iF()
+        }), sF, !0, AF, uF)
+      }))
+    }
+
+    function HF(FF, cF, AF, uF) {
+      let iF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
+        bF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+        oF = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        rF = arguments.length > 7 ? arguments[7] : void 0,
+        QF = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+        JF = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+        SF = !(arguments.length > 10 && void 0 !== arguments[10]) || arguments[10],
+        VF = arguments.length > 11 ? arguments[11] : void 0,
+        tF = arguments.length > 12 ? arguments[12] : void 0,
+        RF = arguments.length > 13 ? arguments[13] : void 0,
+        pF = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : 3e4,
+        fF = arguments.length > 15 ? arguments[15] : void 0;
+      const MF = cF.vN();
+      if (MF.frameGraph) return void UF(MF.frameGraph, cF, AF, iF, bF, oF, rF, VF, RF, !uF).then((FF => {
+        uF && uF(FF)
+      }));
+      const {
+        height: eF,
+        width: DF,
+        finalWidth: LF,
+        finalHeight: CF
+      } = hF(FF, cF, AF), xF = {
+        width: DF,
+        height: eF
+      };
+      if (!eF || !DF) return void kF.e.Error("Invalid 'size' parameter !");
+      FF.skipFrameRender = !0;
+      const aF = FF.getRenderWidth,
+        qF = FF.getRenderHeight;
+      FF.getRenderWidth = function() {
+        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && FF._currentRenderTarget ? FF._currentRenderTarget.width : DF
+      }, FF.getRenderHeight = function() {
+        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && FF._currentRenderTarget ? FF._currentRenderTarget.height : eF
+      }, FF.onResizeObservable.hasObservers() && FF.onResizeObservable.notifyObservers(FF);
+      const PF = new sF.e("screenShot", xF, MF, !1, !1, 0, !1, KF.e.BILINEAR_SAMPLINGMODE, void 0, JF, void 0, void 0, void 0, bF);
+      PF.renderList = MF.meshes.slice(), PF.samples = bF, PF.renderSprites = QF, PF.activeCamera = cF, PF.forceLayerMaskCheck = SF, tF?.(PF);
+      const TF = RF || YF.DumpData,
+        dF = () => {
+          MF.incrementRenderId(), MF.resetCachedMaterial(), (0, BF.c)((() => PF.isReadyForRendering() && cF.isReady(!0)), (() => {
+            FF.onEndFrameObservable.addOnce((() => {
+              LF === DF && CF === eF ? PF.readPixels(void 0, void 0, void 0, !1).then((FF => {
+                TF(DF, eF, FF, uF, iF, rF, !0, void 0, VF), PF.dispose()
+              })) : (FF.isWebGPU ? IF.e(723).then((() => IF(67257))) : IF.e(724).then((() => IF(67263)))).then((async () => await (0, zF.c)("pass", PF.getInternalTexture(), MF, void 0, void 0, void 0, LF, CF).then((cF => {
+                FF._readTexturePixels(cF, LF, CF, -1, 0, null, !0, !1, 0, 0).then((FF => {
+                  TF(LF, CF, FF, uF, iF, rF, !0, void 0, VF), cF.dispose()
+                }))
+              }))))
+            })), MF.incrementRenderId(), MF.resetCachedMaterial();
+            const KF = MF.activeCamera,
+              sF = MF.activeCameras,
+              AF = cF.outputRenderTarget,
+              bF = MF.spritesEnabled;
+            MF.activeCamera = cF, MF.activeCameras = null, cF.outputRenderTarget = PF, MF.spritesEnabled = QF;
+            const oF = MF.meshes;
+            MF.meshes = PF.renderList || MF.meshes;
+            try {
+              MF.render()
+            } finally {
+              MF.activeCamera = KF, MF.activeCameras = sF, cF.outputRenderTarget = AF, MF.spritesEnabled = bF, MF.meshes = oF, FF.getRenderWidth = aF, FF.getRenderHeight = qF, FF.onResizeObservable.hasObservers() && FF.onResizeObservable.notifyObservers(FF), cF.getProjectionMatrix(!0), FF.skipFrameRender = !1
+            }
+          }), (() => {
+            FF.skipFrameRender = !1, FF.getRenderWidth = aF, FF.getRenderHeight = qF, fF?.()
+          }), void 0, pF)
+        };
+      if (oF) {
+        const FF = new GF("antialiasing", 1, MF.activeCamera);
+        PF.addPostProcess(FF), FF.autoClear = !0, FF.onEffectCreatedObservable.addOnce((FF => {
+          FF.isReady() ? dF() : FF.onCompiled = () => {
+            dF()
           }
         }))
-      }))) : Promise.reject(new Error("Screenshots need a game to be running"))
+      } else dF()
+    }
+    async function OF(FF, cF, IF) {
+      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
+        sF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        AF = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        uF = arguments.length > 6 ? arguments[6] : void 0,
+        iF = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+        bF = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+        oF = !(arguments.length > 9 && void 0 !== arguments[9]) || arguments[9],
+        rF = arguments.length > 10 ? arguments[10] : void 0,
+        GF = arguments.length > 11 ? arguments[11] : void 0,
+        kF = arguments.length > 12 ? arguments[12] : void 0;
+      return await new Promise(((QF, YF) => {
+        HF(FF, cF, IF, (FF => {
+          "undefined" !== typeof FF ? QF(FF) : YF(new Error("Data is undefined"))
+        }), KF, sF, AF, uF, iF, bF, oF, rF, GF, kF)
+      }))
+    }
+    async function UF(FF, cF, IF) {
+      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
+        sF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        AF = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        uF = arguments.length > 6 ? arguments[6] : void 0,
+        iF = arguments.length > 7 ? arguments[7] : void 0,
+        bF = arguments.length > 8 ? arguments[8] : void 0,
+        oF = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+        rF = arguments.length > 10 ? arguments[10] : void 0;
+      const GF = FF.engine,
+        kF = FF.textureManager,
+        {
+          height: QF,
+          width: zF,
+          finalWidth: BF,
+          finalHeight: SF
+        } = hF(GF, cF, IF),
+        VF = {
+          width: zF,
+          height: QF
+        },
+        tF = bF || YF.DumpData,
+        RF = FF.tasks,
+        pF = RF.length,
+        fF = FF.pausedExecution,
+        eF = GF.getCaps().parallelShaderCompile;
+      kF.setBackBufferTextures(0, 0, {
+        size: VF,
+        options: {
+          createMipMaps: !1,
+          samples: sF,
+          types: [0],
+          formats: [5],
+          useSRGBBuffers: [!1],
+          creationFlags: [0],
+          labels: ["screenshot color"]
+        },
+        sizeIsPercentage: !1
+      }, {
+        size: VF,
+        options: {
+          createMipMaps: !1,
+          samples: sF,
+          types: [0],
+          formats: [GF.isStencilEnable ? 13 : 14],
+          useSRGBBuffers: [!1],
+          creationFlags: [0],
+          labels: ["screenshot depth"]
+        },
+        sizeIsPercentage: !1
+      });
+      let LF = JF;
+      if (AF) {
+        const cF = new MF("fxaa", FF);
+        cF.sourceTexture = LF, LF = cF.outputTexture, FF.addTask(cF)
+      }
+      if (BF !== zF || SF !== QF) {
+        const cF = new DF("pass", FF);
+        cF.sourceTexture = LF, cF.targetTexture = FF.textureManager.createRenderTargetTexture("pass_output", {
+          size: {
+            width: BF,
+            height: SF
+          },
+          options: {
+            createMipMaps: !1,
+            types: [0],
+            formats: [5],
+            samples: 1,
+            labels: ["screenshot_final_texture"],
+            useSRGBBuffers: [!1]
+          },
+          sizeIsPercentage: !1
+        }), LF = cF.outputTexture, FF.addTask(cF)
+      }
+      const CF = TF.FindMainObjectRenderer(FF);
+      let xF = null;
+      CF && (xF = CF.camera, CF.camera = cF), GF.getCaps().parallelShaderCompile = void 0, await FF.buildAsync();
+      const aF = rF ?? (kF.hasHistoryTextures ? 32 : 1);
+      for (let YF = 0; YF < aF; ++YF) FF.execute();
+      FF.pausedExecution = !0, GF.getCaps().parallelShaderCompile = eF;
+      for (let YF = pF; YF < RF.length; ++YF) FF.tasks[YF].dispose();
+      FF.tasks.length = pF, CF && xF && (CF.camera = xF);
+      const qF = FF.textureManager.getTextureFromHandle(LF);
+      return qF.incrementReferences(), kF.resetBackBufferTextures(), await FF.buildAsync(), FF.pausedExecution = fF, new Promise((FF => {
+        GF._readTexturePixels(qF, BF, SF, -1, 0, null, !0, !1, 0, 0).then((async cF => {
+          qF.dispose(), tF(BF, SF, cF, oF ? void 0 : cF => FF(cF), KF, uF, !0, void 0, iF), oF && FF(null)
+        }))
+      }))
     }
 
-    function rs(ss) {
-      return ss.UE() ? new Promise(((ds, xs) => {
-        let fs;
-        const Bs = ss.onFrameDrawn((() => {
-          Bs(), clearTimeout(fs), createImageBitmap(ss.canvas).then(ds, xs)
-        }));
-        fs = setTimeout((() => {
-          Bs(), xs(new Error("No frame was drawn to take"))
-        }), Gs)
-      })) : Promise.reject(new Error("No game is drawing"))
-    }
-    async function Es(ss, ds, xs) {
-      try {
-        const Bs = await Xs(ss, ds, xs);
-        (0, fs.d)(Bs.blob, `bloxd-screenshot-${Bs.width}x${Bs.height}-${Date.now()}.png`)
-      } catch (Bs) {
-        console.error("Error taking screenshot:", Bs)
+    function hF(FF, cF, IF) {
+      let KF = 0,
+        sF = 0,
+        AF = 0,
+        uF = 0;
+      if ("object" === typeof IF) {
+        const iF = IF.precision ? Math.abs(IF.precision) : 1;
+        IF.width && IF.height ? (KF = IF.height * iF, sF = IF.width * iF) : IF.width && !IF.height ? (sF = IF.width * iF, KF = Math.round(sF / FF.getAspectRatio(cF))) : IF.height && !IF.width ? (KF = IF.height * iF, sF = Math.round(KF * FF.getAspectRatio(cF))) : (sF = Math.round(FF.getRenderWidth() * iF), KF = Math.round(sF / FF.getAspectRatio(cF))), IF.finalWidth && IF.finalHeight ? (uF = IF.finalHeight, AF = IF.finalWidth) : IF.finalWidth && !IF.finalHeight ? (AF = IF.finalWidth, uF = Math.round(AF / FF.getAspectRatio(cF))) : IF.finalHeight && !IF.finalWidth ? (uF = IF.finalHeight, AF = Math.round(uF * FF.getAspectRatio(cF))) : (AF = sF, uF = KF)
+      } else isNaN(IF) || (KF = IF, sF = IF, AF = IF, uF = IF);
+      return sF && (sF = Math.floor(sF)), KF && (KF = Math.floor(KF)), AF && (AF = Math.floor(AF)), uF && (uF = Math.floor(uF)), {
+        height: 0 | KF,
+        width: 0 | sF,
+        finalWidth: 0 | AF,
+        finalHeight: 0 | uF
       }
     }
-  },
-  40656: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => Es,
-      i: () => Xs,
-      k: () => Ys
-    });
-    var fs = xs(40649),
-      Bs = xs(40665);
-    let Gs = 0;
+    const mF = {
+      CreateScreenshot: XF,
+      CreateScreenshotAsync: yF,
+      CreateScreenshotWithResizeAsync: lF,
+      CreateScreenshotUsingRenderTarget: HF,
+      CreateScreenshotUsingRenderTargetAsync: OF,
+      CreateScreenshotForFrameGraphAsync: UF
+    };
+    let nF = !1;
 
-    function Ys(ss, ds) {
-      const xs = ss;
-      xs._noaFaceGroups = null !== ds && void 0 !== ds ? ds : null, xs._noaFaceEpoch = -1, xs._noaFaceMask = -1, xs._noaFaceCount = -1, xs._noaFaceMaterial = null;
-      const fs = ss.KU;
-      fs && 1 === fs.length && (fs[0].indexStart = 0, fs[0].indexCount = ss.getTotalIndices())
+    function ZF() {
+      if (nF) return;
+      nF = !0;
+      QF.l.CreateScreenshot = XF, QF.l.CreateScreenshotAsync = yF, QF.l.CreateScreenshotUsingRenderTarget = HF, QF.l.CreateScreenshotUsingRenderTargetAsync = OF
     }
-
-    function Xs(ss, ds) {
-      if (ds) {
-        Gs++;
-        for (const ds of ss) {
-          const ss = ds._noaFaceGroups;
-          ss && Ys(ds, ss)
-        }
-      } else Gs = Math.max(0, Gs - 1)
-    }
-
-    function rs(ss, ds, xs) {
-      let Bs = -1,
-        Gs = 0;
-      for (let Ys = 0; Ys < fs.g; Ys++) {
-        const xs = ss[Ys],
-          Xs = ss[Ys + 1];
-        Xs > xs && ds & 1 << fs.e[Ys] && (Bs < 0 && (Bs = xs), Gs = Xs)
-      }
-      return Bs < 0 ? (xs[0] = 0, xs[1] = 0, 0) : (xs[0] = Bs, xs[1] = Gs - Bs, Gs - Bs)
-    }
-    class Es {
-      constructor(ss, ds) {
-        this.SE = ss, this.engine = ds, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
-      }
-      apply(ss, ds) {
-        if (!ds) return;
-        const xs = ds.getProjectionMatrix().m,
-          Ys = 0 === Gs && 0 === xs[15],
-          Xs = ds.globalPosition,
-          {
-            engine: Es
-          } = this,
-          qs = Ys ? (0, Bs.e)(xs, Es.getRenderWidth(), Es.getRenderHeight()) : 0;
-        Xs.x === this.eyeX && Xs.y === this.eyeY && Xs.z === this.eyeZ && qs === this.focalPx && Ys === this.culling || (this.epoch++, this.eyeX = Xs.x, this.eyeY = Xs.y, this.eyeZ = Xs.z, this.focalPx = qs, this.culling = Ys);
-        const {
-          epoch: Ns,
-          range: Ks
-        } = this, ws = this.SE / 2, Ls = ws * Math.sqrt(3), Vs = ss.data, Fs = ss.length;
-        let is = 0;
-        for (let Gs = 0; Gs < Fs; Gs++) {
-          const ss = Vs[Gs],
-            ds = ss._noaFaceGroups;
-          if (ds && (ss._noaFaceEpoch !== Ns || ss._noaFaceMaterial !== ss.material)) {
-            ss._noaFaceEpoch = Ns, ss._noaFaceMaterial = ss.material;
-            const xs = ss.KU,
-              Gs = xs && 1 === xs.length ? xs[0] : null;
-            let Es = -1;
-            if (Ys && Gs && (0, fs.s)(ss.material)) {
-              const xs = ss.position,
-                fs = Xs.x - xs.x,
-                Gs = Xs.y - xs.y,
-                Ys = Xs.z - xs.z,
-                rs = fs - ws,
-                Ns = Gs - ws,
-                Ks = Ys - ws,
-                Vs = Math.sqrt(rs * rs + Ns * Ns + Ks * Ks) + Ls;
-              Es = (0, Bs.o)(ds, fs, Gs, Ys, (0, Bs.h)(Vs, qs))
-            }
-            if (Gs && Es !== ss._noaFaceMask) {
-              ss._noaFaceMask = Es;
-              let xs = 0,
-                Bs = ds[fs.g]; - 1 !== Es && (Bs = rs(ds, Es, Ks), xs = Ks[0]), ss._noaFaceCount = Bs, Gs.indexStart = 6 * xs, Gs.indexCount = 6 * Bs, Gs.setBoundingInfo(ss.A_())
-            }
-          }
-          ds && 0 === ss._noaFaceCount || (Vs[is++] = ss)
-        }
-        ss.length = is
-      }
-    }
-  },
-  40635: (ss, ds, xs) => {
-    xs.d(ds, {
-      c: () => rs,
-      f: () => Xs
-    });
-    const fs = new WeakSet;
-    let Bs = 0;
-    const Gs = new Set;
-
-    function Ys(ss, ds) {
-      ss._data = ds
-    }
-
-    function Xs(ss) {
-      var ds, xs;
-      (null !== (ds = null === (xs = ss.getBuffer()) || void 0 === xs ? void 0 : xs.capacity) && void 0 !== ds ? ds : 0) > 0 && (fs.add(ss), 0 === Bs ? Ys(ss, null) : Gs.add(ss))
-    }
-
-    function rs(ss) {
-      Bs++;
-      for (const xs of function(ss) {
-          const ds = new Set;
-          for (const Bs of ss) {
-            const ss = Bs.geometry;
-            for (const Bs of Object.values(null !== (xs = null === ss || void 0 === ss ? void 0 : ss.getVertexBuffers()) && void 0 !== xs ? xs : {})) {
-              var xs;
-              const ss = Bs.getWrapperBuffer();
-              fs.has(ss) && ds.add(ss)
-            }
-          }
-          return ds
-        }(ss)) xs.getData() || Es(xs), Gs.add(xs);
-      let ds = !0;
-      return () => {
-        if (ds && (ds = !1, Bs--, 0 === Bs)) {
-          for (const ss of Gs) Ys(ss, null);
-          Gs.clear()
-        }
-      }
-    }
-
-    function Es(ss) {
-      const ds = ss.getBuffer();
-      if (!ds || !(ds.capacity > 0)) return;
-      const xs = ss._engine,
-        fs = new Uint8Array(ds.capacity);
-      xs.bindArrayBuffer(ds), xs._gl.getBufferSubData(xs._gl.ARRAY_BUFFER, 0, fs), xs._resetVertexBufferBinding(), Ys(ss, fs)
-    }
-  },
-  40649: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => Ys,
-      g: () => Gs,
-      j: () => rs,
-      k: () => fs,
-      o: () => Xs,
-      p: () => Bs,
-      s: () => Es
-    });
-    const fs = 6,
-      Bs = [0, 2, 4, 1, 3, 5, 0, 2],
-      Gs = 6,
-      Ys = [1, 0, 3, 2, 5, 4];
-    for (let qs = Gs; qs < Bs.length; qs++)
-      if (Bs[qs] !== Bs[qs - Gs]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
-    const Xs = Bs.length + 1,
-      rs = (() => {
-        const ss = [];
-        for (let ds = 0; ds < Gs; ds++) ss[Bs[ds]] = ds;
-        return ss
-      })();
-
-    function Es(ss) {
-      return !!ss && ss.backFaceCulling && (0 === ss.transparencyMode || 1 === ss.transparencyMode)
-    }
-  },
-  40665: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => Xs,
-      h: () => rs,
-      k: () => qs,
-      o: () => Es,
-      q: () => Ls
-    });
-    var fs = xs(40649);
-    const Bs = 1 / 16,
-      Gs = 1 / 64,
-      Ys = 2048;
-    fs.k;
-
-    function Xs(ss, ds, xs) {
-      return Math.min(Math.abs(ss[0] * ds), Math.abs(ss[5] * xs)) / 2
-    }
-
-    function rs(ss, ds) {
-      return Bs + Gs * ss * ss / ds
-    }
-
-    function Es(ss, ds, xs, Bs, Gs) {
-      const Ys = fs.o;
-      return qs(ss[Ys], ss[Ys + 1], ss[Ys + 2], ss[Ys + 3], ss[Ys + 4], ss[Ys + 5], ds, xs, Bs, Gs)
-    }
-
-    function qs(ss, ds, xs, fs, Bs, Gs, Ys, Xs, rs, Es) {
-      return (Ys <= ss - Es ? 0 : 1) | (Ys >= ds + Es ? 0 : 2) | (Xs <= xs - Es ? 0 : 4) | (Xs >= fs + Es ? 0 : 8) | (rs <= Bs - Es ? 0 : 16) | (rs >= Gs + Es ? 0 : 32)
-    }
-    const Ns = (() => {
-        const ss = [];
-        for (let ds = 0; ds < fs.p.length; ds++) {
-          let xs = 0;
-          for (let Bs = ds + 1; Bs <= fs.p.length; Bs++) {
-            const Gs = 1 << fs.p[Bs - 1];
-            if (xs & Gs) break;
-            xs |= Gs, ss.push({
-              start: ds,
-              end: Bs,
-              Pj: xs
-            })
-          }
-        }
-        return ss
-      })(),
-      Ks = [];
-
-    function ws(ss, ds) {
-      const xs = fs.j[ds];
-      return ss[xs + 1] - ss[xs]
-    }
-
-    function Ls(ss, ds, xs) {
-      let Bs = 0;
-      for (let Ys = 0; Ys < fs.k; Ys++) ws(ss, Ys) > 0 && (Bs |= 1 << Ys);
-      if (0 === (ds &= Bs)) return 0;
-      if (ds === Bs) return xs[0] = 0, xs[1] = ss[fs.g], 1;
-      let Gs = null,
-        Xs = 1 / 0;
-      for (const Es of function(ss) {
-          let ds = Ks[ss];
-          if (ds) return ds;
-          const xs = new Map,
-            fs = (ss, ds) => {
-              const fs = 4 * ss + ds.length / 2;
-              xs.has(fs) || xs.set(fs, {
-                Pj: ss,
-                windows: ds
-              })
-            };
-          for (const Gs of Ns)
-            if ((Gs.Pj & ss) === ss && fs(Gs.Pj, [Gs.start, Gs.end]), 0 !== (Gs.Pj & ss))
-              for (const ds of Ns) ds.start < Gs.end || 0 !== (Gs.Pj & ds.Pj) || 0 === (ds.Pj & ss) || ((Gs.Pj | ds.Pj) & ss) !== ss || fs(Gs.Pj | ds.Pj, [Gs.start, Gs.end, ds.start, ds.end]);
-          const Bs = [...xs.values()];
-          return ds = Bs.filter((ss => !Bs.some((ds => ds !== ss && (ds.Pj & ss.Pj) === ds.Pj && ds.windows.length <= ss.windows.length)))), Ks[ss] = ds, ds
-        }(ds)) {
-        let xs = (Es.windows.length / 2 - 1) * Ys;
-        const rs = Es.Pj & ~ds & Bs;
-        for (let ds = 0; ds < fs.k; ds++) rs & 1 << ds && (xs += ws(ss, ds));
-        xs < Xs && (Gs = Es, Xs = xs)
-      }
-      const rs = Gs.windows;
-      for (let fs = 0; fs < rs.length; fs += 2) {
-        const ds = ss[rs[fs]];
-        xs[fs] = ds, xs[fs + 1] = ss[rs[fs + 1]] - ds
-      }
-      return rs.length / 2
-    }
+    ZF()
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

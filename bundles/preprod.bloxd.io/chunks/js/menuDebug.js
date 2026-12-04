@@ -1,145 +1,145 @@
 export const id = 53;
 export const ids = [53];
 export const modules = {
-  6487: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      startMenuDebug: () => Os
+  6382: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      startMenuDebug: () => SF
     });
-    var fs = xs(19),
-      Bs = xs(16),
-      Gs = xs(2367),
-      Ys = xs(4348),
-      Xs = xs(447),
-      rs = xs(2106);
-    const Es = 300,
-      qs = 2e3,
-      Ns = 500,
-      Ks = 40;
+    var KF = IF(34),
+      sF = IF(26),
+      AF = IF(2300),
+      uF = IF(4290),
+      iF = IF(440),
+      bF = IF(2032);
+    const oF = 300,
+      rF = 2e3,
+      GF = 500,
+      kF = 40;
 
-    function ws(ss) {
-      var ds;
-      return null === ss ? null : "number" === typeof ss ? null !== (ds = Xs.u[ss]) && void 0 !== ds ? ds : String(ss) : ss
+    function QF(FF) {
+      var cF;
+      return null === FF ? null : "number" === typeof FF ? null !== (cF = iF.q[FF]) && void 0 !== cF ? cF : String(FF) : FF
     }
 
-    function Ls(ss) {
-      const ds = (null !== ss && void 0 !== ss ? ss : "").trim().replace(/[\s=,:]+/g, ".").slice(0, Ks);
-      return "" === ds ? "-" : ds
+    function YF(FF) {
+      const cF = (null !== FF && void 0 !== FF ? FF : "").trim().replace(/[\s=,:]+/g, ".").slice(0, kF);
+      return "" === cF ? "-" : cF
     }
 
-    function Vs(ss) {
-      return ss ? "1" : "0"
+    function zF(FF) {
+      return FF ? "1" : "0"
     }
 
-    function Fs(ss) {
-      const ds = new Map;
-      let xs = 0,
-        fs = ss.everythingMenu(),
-        Bs = ss.inGameMenu(),
-        Gs = "inventory" === Bs && ss.chestOpen(),
-        Ys = null,
-        Xs = !1;
-      const rs = fs => {
-        ss.defer((() => {
-          (ds => {
-            if (!Xs) {
-              if (xs === Es) return Xs = !0, void ss.log(`menu line cap reached: ${Es} lines logged this page load`);
-              xs++, ss.log(ds)
+    function BF(FF) {
+      const cF = new Map;
+      let IF = 0,
+        KF = FF.everythingMenu(),
+        sF = FF.inGameMenu(),
+        AF = "inventory" === sF && FF.chestOpen(),
+        uF = null,
+        iF = !1;
+      const bF = KF => {
+        FF.defer((() => {
+          (cF => {
+            if (!iF) {
+              if (IF === oF) return iF = !0, void FF.log(`menu line cap reached: ${oF} lines logged this page load`);
+              IF++, FF.log(cF)
             }
-          })(`${fs} ${function(ss,ds){const xs=[...ss].filter((ss=>{let[,xs]=ss;return ds-xs<=qs})).sort(((ss,ds)=>ds[1]-ss[1])).map((ss=>{let[xs,fs]=ss;return`
+          })(`${KF} ${function(FF,cF){const IF=[...FF].filter((FF=>{let[,IF]=FF;return cF-IF<=rF})).sort(((FF,cF)=>cF[1]-FF[1])).map((FF=>{let[IF,KF]=FF;return`
             $ {
-              xs
+              IF
             }: $ {
-              Math.max(0, Math.round(ds - fs))
+              Math.max(0, Math.round(cF - KF))
             }
-            `}));return xs.length>0?`
+            `}));return IF.length>0?`
             recent = $ {
-              xs.join(",")
+              IF.join(",")
             }
-            `:"via=programmatic"}(ds,ss.now())} ${(()=>{const ds=ss.page();return`locked=${Vs(ds.locked)} hidden=${Vs(ds.hidden)} focus=${Vs(ds.focused)}`})()}`)
+            `:"via=programmatic"}(cF,FF.now())} ${(()=>{const cF=FF.page();return`locked=${zF(cF.locked)} hidden=${zF(cF.hidden)} focus=${zF(cF.focused)}`})()}`)
         }))
       };
       return {
-        signal: xs => {
-          ds.set(xs, ss.now())
+        signal: IF => {
+          cF.set(IF, FF.now())
         },
-        everythingMenuChanged: ss => {
-          const ds = fs;
-          fs = ss, null === ds && null !== ss ? rs(`menu open name=${Ls(ss)}`) : null !== ds && null === ss && rs(`menu close name=${Ls(ds)}`)
+        everythingMenuChanged: FF => {
+          const cF = KF;
+          KF = FF, null === cF && null !== FF ? bF(`menu open name=${YF(FF)}`) : null !== cF && null === FF && bF(`menu close name=${YF(cF)}`)
         },
-        inGameMenuChanged: ds => {
-          const xs = Bs;
-          if (Bs = ds, "inventory" === ds) return void(Gs = ss.chestOpen() || null !== Ys && ss.now() - Ys <= Ns);
-          const fs = "inventory" === xs && (Gs || ss.chestOpen());
-          Gs = !1, fs && rs(`chest close to=${Ls(ds)} menu=${Ls(ss.everythingMenu())} alive=${Vs(ss.alive())}`)
+        inGameMenuChanged: cF => {
+          const IF = sF;
+          if (sF = cF, "inventory" === cF) return void(AF = FF.chestOpen() || null !== uF && FF.now() - uF <= GF);
+          const KF = "inventory" === IF && (AF || FF.chestOpen());
+          AF = !1, KF && bF(`chest close to=${YF(cF)} menu=${YF(FF.everythingMenu())} alive=${zF(FF.alive())}`)
         },
-        chestToggled: xs => {
-          if (!xs) return void ds.set("serverClose", ss.now());
-          Ys = ss.now();
-          rs(`chest open again=${Vs("inventory"===Bs)}`)
+        chestToggled: IF => {
+          if (!IF) return void cF.set("serverClose", FF.now());
+          uF = FF.now();
+          bF(`chest open again=${zF("inventory"===sF)}`)
         }
       }
     }
 
-    function is(ss, ds) {
+    function JF(FF, cF) {
       try {
-        return ss()
+        return FF()
       } catch {
-        return ds
+        return cF
       }
     }
 
-    function Os() {
-      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      const ds = ss.document,
-        xs = Fs({
-          log: ss => {
-            (0, Ys.k)("menu", ss)
+    function SF() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      const cF = FF.document,
+        IF = BF({
+          log: FF => {
+            (0, uF.i)("menu", FF)
           },
-          now: () => ss.performance.now(),
+          now: () => FF.performance.now(),
           page: () => ({
-            locked: null !== ds.pointerLockElement,
-            hidden: "hidden" === ds.visibilityState,
-            focused: ds.hasFocus()
+            locked: null !== cF.pointerLockElement,
+            hidden: "hidden" === cF.visibilityState,
+            focused: cF.hasFocus()
           }),
-          chestOpen: () => is((() => null !== Gs.gameBridge.latest("inventory").chest), !1),
-          alive: () => is((() => Gs.gameBridge.latest("localPlayerAlive")), !0),
-          everythingMenu: () => ws(Bs.c.get("openEverythingMenuName")),
-          inGameMenu: () => Bs.c.get("openInGameMenuName"),
-          defer: ss => {
-            queueMicrotask(ss)
+          chestOpen: () => JF((() => null !== AF.gameBridge.latest("inventory").chest), !1),
+          alive: () => JF((() => AF.gameBridge.latest("localPlayerAlive")), !0),
+          everythingMenu: () => QF(sF.c.get("openEverythingMenuName")),
+          inGameMenu: () => sF.c.get("openInGameMenuName"),
+          defer: FF => {
+            queueMicrotask(FF)
           }
         });
-      return ss.addEventListener("keydown", (ss => {
-        const ds = ss.repeat ? null : "Escape" === (fs = ss).key ? "escape" : (0, rs.c)(fs.target) ? null : "Tab" === fs.key ? "tab" : "key";
-        var fs;
-        null !== ds && xs.signal(ds)
+      return FF.addEventListener("keydown", (FF => {
+        const cF = FF.repeat ? null : "Escape" === (KF = FF).key ? "escape" : (0, bF.c)(KF.target) ? null : "Tab" === KF.key ? "tab" : "key";
+        var KF;
+        null !== cF && IF.signal(cF)
       }), {
         capture: !0,
         passive: !0
-      }), ss.addEventListener("pointerdown", (() => {
-        xs.signal(null === ds.pointerLockElement ? "click" : "playClick")
+      }), FF.addEventListener("pointerdown", (() => {
+        IF.signal(null === cF.pointerLockElement ? "click" : "playClick")
       }), {
         capture: !0,
         passive: !0
-      }), ss.addEventListener("blur", (() => {
-        xs.signal("blur")
-      })), ds.addEventListener("pointerlockchange", (() => {
-        null === ds.pointerLockElement && xs.signal("lockLost")
-      })), ds.addEventListener("fullscreenchange", (() => {
-        null === ds.fullscreenElement && xs.signal("fullscreenExit")
-      })), ds.addEventListener("visibilitychange", (() => {
-        "hidden" === ds.visibilityState && xs.signal("hidden")
-      })), fs.k.subscribe("appManagerUpdated|openEverythingMenuName", (ss => {
-        xs.everythingMenuChanged(ws(ss))
-      })), fs.k.subscribe("appManagerUpdated|openInGameMenuName", (ss => {
-        xs.inGameMenuChanged(ss)
-      })), Gs.gameBridge.subscribe("chestToggled", (ss => {
-        xs.chestToggled(ss)
-      })), Gs.gameBridge.subscribe("localPlayerAliveSet", (ss => {
-        ss || xs.signal("death")
-      })), xs
+      }), FF.addEventListener("blur", (() => {
+        IF.signal("blur")
+      })), cF.addEventListener("pointerlockchange", (() => {
+        null === cF.pointerLockElement && IF.signal("lockLost")
+      })), cF.addEventListener("fullscreenchange", (() => {
+        null === cF.fullscreenElement && IF.signal("fullscreenExit")
+      })), cF.addEventListener("visibilitychange", (() => {
+        "hidden" === cF.visibilityState && IF.signal("hidden")
+      })), KF.k.subscribe("appManagerUpdated|openEverythingMenuName", (FF => {
+        IF.everythingMenuChanged(QF(FF))
+      })), KF.k.subscribe("appManagerUpdated|openInGameMenuName", (FF => {
+        IF.inGameMenuChanged(FF)
+      })), AF.gameBridge.subscribe("chestToggled", (FF => {
+        IF.chestToggled(FF)
+      })), AF.gameBridge.subscribe("localPlayerAliveSet", (FF => {
+        FF || IF.signal("death")
+      })), IF
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

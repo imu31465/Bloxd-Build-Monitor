@@ -1,174 +1,174 @@
 export const id = 162;
 export const ids = [162];
 export const modules = {
-  8428: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      forgetOwnShaderPack: () => us,
-      forgetShaderPackActiveHint: () => ys,
-      isOtherApiVersion: () => Hs,
-      isShaderPackActive: () => Ws,
-      loadOwnShaderPack: () => ps,
-      pageShaderPackValidationVersion: () => vs,
-      reconcileStoredShaderPackHint: () => Ts,
-      removeShaderPack: () => bs,
-      replaceShaderPack: () => es,
-      restoreOwnShaderPack: () => Os,
-      saveShaderPack: () => Fs,
-      saveShaderPackIfNone: () => gs,
-      shaderPackNeedsCheck: () => Us,
-      storedPackOutcome: () => cs,
-      storedShaderPackFiles: () => ws,
-      switchShaderPack: () => is,
-      toStoredShaderPack: () => Ks
+  8463: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      forgetOwnShaderPack: () => tF,
+      forgetShaderPackActiveHint: () => PF,
+      isOtherApiVersion: () => CF,
+      isShaderPackActive: () => DF,
+      loadOwnShaderPack: () => VF,
+      pageShaderPackValidationVersion: () => xF,
+      reconcileStoredShaderPackHint: () => qF,
+      removeShaderPack: () => eF,
+      replaceShaderPack: () => pF,
+      restoreOwnShaderPack: () => SF,
+      saveShaderPack: () => BF,
+      saveShaderPackIfNone: () => RF,
+      shaderPackNeedsCheck: () => aF,
+      storedPackOutcome: () => LF,
+      storedShaderPackFiles: () => QF,
+      switchShaderPack: () => JF,
+      toStoredShaderPack: () => kF
     });
-    var fs = xs(4511),
-      Bs = xs(4507),
-      Gs = xs(31),
-      Ys = xs(1124),
-      Xs = xs(4530),
-      rs = xs(4523),
-      Es = xs(4532);
-    const qs = "shaderPackOwn";
-    let Ns = null;
+    var KF = IF(4446),
+      sF = IF(4443),
+      AF = IF(49),
+      uF = IF(1138),
+      iF = IF(4470),
+      bF = IF(4461),
+      oF = IF(4476);
+    const rF = "shaderPackOwn";
+    let GF = null;
 
-    function Ks(ss, ds, xs) {
+    function kF(FF, cF, IF) {
       return {
-        manifest: ss.manifest,
-        files: (0, fs.x)(ss.files),
-        validation: ds,
-        ...xs && {
-          listing: xs
+        manifest: FF.manifest,
+        files: (0, KF.u)(FF.files),
+        validation: cF,
+        ...IF && {
+          listing: IF
         }
       }
     }
 
-    function ws(ss) {
-      return Object.keys(ss.files).map((ds => ({
-        path: ds,
-        source: ss.files[ds]
+    function QF(FF) {
+      return Object.keys(FF.files).map((cF => ({
+        path: cF,
+        source: FF.files[cF]
       })))
     }
-    let Ls = Promise.resolve();
+    let YF = Promise.resolve();
 
-    function Vs(ss) {
-      const ds = Ls.then(ss);
-      return Ls = ds.catch((() => {})), ds
+    function zF(FF) {
+      const cF = YF.then(FF);
+      return YF = cF.catch((() => {})), cF
     }
 
-    function Fs(ss, ds) {
-      return Vs((async () => {
-        const xs = await Rs(ss, ds);
-        return xs && void 0 === ss.preset && await Gs.g.removeItem(qs), xs
+    function BF(FF, cF) {
+      return zF((async () => {
+        const IF = await fF(FF, cF);
+        return IF && void 0 === FF.preset && await AF.e.removeItem(rF), IF
       }))
     }
 
-    function is(ss, ds) {
-      return Vs((async () => {
-        const xs = await (0, rs.f)(!0);
-        return !(null !== xs && void 0 === xs.preset && !await Gs.g.setItem(qs, xs)) && (null === ss ? (await Ss(), !0) : Rs(ss, ds))
+    function JF(FF, cF) {
+      return zF((async () => {
+        const IF = await (0, bF.i)(!0);
+        return !(null !== IF && void 0 === IF.preset && !await AF.e.setItem(rF, IF)) && (null === FF ? (await MF(), !0) : fF(FF, cF))
       }))
     }
 
-    function Os(ss) {
-      return Vs((async () => {
-        var ds;
-        const xs = null !== (ds = await Gs.g.getItem(qs)) && void 0 !== ds ? ds : null;
-        return null !== xs && await Rs(xs, ss) ? (await Gs.g.removeItem(qs), xs) : null
+    function SF(FF) {
+      return zF((async () => {
+        var cF;
+        const IF = null !== (cF = await AF.e.getItem(rF)) && void 0 !== cF ? cF : null;
+        return null !== IF && await fF(IF, FF) ? (await AF.e.removeItem(rF), IF) : null
       }))
     }
-    async function ps() {
-      var ss;
-      return null !== (ss = await Gs.g.getItem(qs)) && void 0 !== ss ? ss : null
+    async function VF() {
+      var FF;
+      return null !== (FF = await AF.e.getItem(rF)) && void 0 !== FF ? FF : null
     }
 
-    function us() {
-      return Vs((async () => {
-        await Gs.g.removeItem(qs)
+    function tF() {
+      return zF((async () => {
+        await AF.e.removeItem(rF)
       }))
     }
 
-    function gs(ss, ds) {
-      return Vs((async () => null === await (0, rs.f)(!0) && Rs(ss, ds)))
+    function RF(FF, cF) {
+      return zF((async () => null === await (0, bF.i)(!0) && fF(FF, cF)))
     }
 
-    function es(ss, ds, xs) {
-      return Vs((async () => JSON.stringify(await (0, rs.f)()) === JSON.stringify(ss) && (null === ds ? (await Ss(), !0) : Rs(ds, xs))))
+    function pF(FF, cF, IF) {
+      return zF((async () => JSON.stringify(await (0, bF.i)()) === JSON.stringify(FF) && (null === cF ? (await MF(), !0) : fF(cF, IF))))
     }
-    async function Rs(ss, ds) {
-      const xs = await Gs.g.setItem(rs.b, ss);
-      return xs && Zs(ss, ds), xs
+    async function fF(FF, cF) {
+      const IF = await AF.e.setItem(bF.e, FF);
+      return IF && TF(FF, cF), IF
     }
-    async function Ss() {
-      await Gs.g.removeItem(rs.b), Gs.i.removeItem(Ys.b)
-    }
-
-    function bs() {
-      return Vs(Ss)
+    async function MF() {
+      await AF.e.removeItem(bF.e), AF.g.removeItem(uF.b)
     }
 
-    function Ws(ss, ds) {
-      return "active" === cs(ss, ds).kind
+    function eF() {
+      return zF(MF)
     }
 
-    function cs(ss, ds) {
-      var xs;
-      if (null === ss) return {
+    function DF(FF, cF) {
+      return "active" === LF(FF, cF).kind
+    }
+
+    function LF(FF, cF) {
+      var IF;
+      if (null === FF) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (Hs(ss)) return {
+      if (CF(FF)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (xs = ss.validation) || void 0 === xs ? void 0 : xs.ok) && (ss.validation.failedInGame || !ss.validation.fromRecheck)) return {
+      if (!1 === (null === (IF = FF.validation) || void 0 === IF ? void 0 : IF.ok) && (FF.validation.failedInGame || !FF.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === ds) return {
+      if (null === cF) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const fs = Us(ss, ds);
-      return !fs && ss.validation.ok ? {
+      const KF = aF(FF, cF);
+      return !KF && FF.validation.ok ? {
         kind: "active"
-      } : void 0 !== ss.preset ? {
+      } : void 0 !== FF.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: fs ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: KF ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function Hs(ss) {
-      return !(0, Bs.i)(ss.manifest.apiVersion)
+    function CF(FF) {
+      return !(0, sF.i)(FF.manifest.apiVersion)
     }
 
-    function vs(ss) {
-      return Ns ??= ss.O4((0, Es.shaderPackTextures)()), Ns
+    function xF(FF) {
+      return GF ??= FF.HZ((0, oF.shaderPackTextures)()), GF
     }
 
-    function Us(ss, ds) {
-      var xs;
-      return (null === (xs = ss.validation) || void 0 === xs ? void 0 : xs.headerVersion) !== vs(ds)
+    function aF(FF, cF) {
+      var IF;
+      return (null === (IF = FF.validation) || void 0 === IF ? void 0 : IF.headerVersion) !== xF(cF)
     }
 
-    function Ts(ss) {
-      return Vs((async () => {
-        Zs(await (0, rs.f)(!0), ss)
+    function qF(FF) {
+      return zF((async () => {
+        TF(await (0, bF.i)(!0), FF)
       }))
     }
 
-    function ys() {
-      return Vs((async () => {
-        Gs.i.removeItem(Ys.b)
+    function PF() {
+      return zF((async () => {
+        AF.g.removeItem(uF.b)
       }))
     }
 
-    function Zs(ss, ds) {
-      null !== ss && Ws(ss, ds) && !(0, Xs.shaderPackPresetTestStopsForcing)(ss) ? Gs.i.setItem(Ys.b, !0) : Gs.i.removeItem(Ys.b)
+    function TF(FF, cF) {
+      null !== FF && DF(FF, cF) && !(0, iF.shaderPackPresetTestStopsForcing)(FF) ? AF.g.setItem(uF.b, !0) : AF.g.removeItem(uF.b)
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

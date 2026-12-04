@@ -1,25 +1,25 @@
 export const id = 67;
 export const ids = [67];
 export const modules = {
-  6468: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      MAX_LINES: () => Xs,
-      MAX_SETTLE_MS: () => Ys,
-      SETTLE_MS: () => Gs,
-      ScrollDebugLog: () => us,
-      changeText: () => Fs,
-      elementText: () => Os,
-      fullStateText: () => Vs,
-      startScrollDebug: () => gs,
-      touchedText: () => ps
+  6371: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      MAX_LINES: () => iF,
+      MAX_SETTLE_MS: () => uF,
+      SETTLE_MS: () => AF,
+      ScrollDebugLog: () => tF,
+      changeText: () => BF,
+      elementText: () => SF,
+      fullStateText: () => zF,
+      startScrollDebug: () => RF,
+      touchedText: () => VF
     });
-    var fs = xs(16),
-      Bs = xs(4348);
-    const Gs = 300,
-      Ys = 2e3,
-      Xs = 40,
-      rs = 2,
-      Es = {
+    var KF = IF(26),
+      sF = IF(4290);
+    const AF = 300,
+      uF = 2e3,
+      iF = 40,
+      bF = 2,
+      oF = {
         vvOffsetTop: "vv offsetTop",
         vvOffsetLeft: "vv offsetLeft",
         vvPageTop: "vv pageTop",
@@ -31,142 +31,142 @@ export const modules = {
         scrollHeight: "scrollHeight",
         innerHeight: "innerHeight"
       },
-      qs = Object.keys(Es),
-      Ns = new Set(["scrollHeight", "innerHeight"]);
+      rF = Object.keys(oF),
+      GF = new Set(["scrollHeight", "innerHeight"]);
 
-    function Ks(ss, ds) {
-      const xs = 10 ** ds;
-      return Math.round(ss * xs) / xs
+    function kF(FF, cF) {
+      const IF = 10 ** cF;
+      return Math.round(FF * IF) / IF
     }
 
-    function ws() {
-      const ss = window.visualViewport;
+    function QF() {
+      const FF = window.visualViewport;
       return {
-        vvOffsetTop: Ks(ss.offsetTop, 1),
-        vvOffsetLeft: Ks(ss.offsetLeft, 1),
-        vvPageTop: Ks(ss.pageTop, 1),
-        vvPageLeft: Ks(ss.pageLeft, 1),
-        vvHeight: Ks(ss.height, 1),
-        vvScale: Ks(ss.scale, 3),
-        scrollX: Ks(window.scrollX, 1),
-        scrollY: Ks(window.scrollY, 1),
+        vvOffsetTop: kF(FF.offsetTop, 1),
+        vvOffsetLeft: kF(FF.offsetLeft, 1),
+        vvPageTop: kF(FF.pageTop, 1),
+        vvPageLeft: kF(FF.pageLeft, 1),
+        vvHeight: kF(FF.height, 1),
+        vvScale: kF(FF.scale, 3),
+        scrollX: kF(window.scrollX, 1),
+        scrollY: kF(window.scrollY, 1),
         scrollHeight: document.documentElement.scrollHeight,
         innerHeight: window.innerHeight
       }
     }
 
-    function Ls(ss, ds) {
-      return `${Es[ss]} ${ds}`
+    function YF(FF, cF) {
+      return `${oF[FF]} ${cF}`
     }
 
-    function Vs(ss) {
-      return qs.map((ds => Ls(ds, String(ss[ds])))).join(", ")
+    function zF(FF) {
+      return rF.map((cF => YF(cF, String(FF[cF])))).join(", ")
     }
 
-    function Fs(ss, ds, xs, fs) {
-      return qs.flatMap((Bs => {
-        const Gs = ss[Bs] !== ds[Bs],
-          Ys = xs[Bs] < Math.min(ss[Bs], ds[Bs]) || fs[Bs] > Math.max(ss[Bs], ds[Bs]);
-        if (!Gs && !Ys && !Ns.has(Bs)) return [];
-        return [Ls(Bs, `${Gs?`${ss[Bs]} -> ${ds[Bs]}`:String(ds[Bs])}${Ys?` (via ${xs[Bs]}..${fs[Bs]})`:""}`)]
+    function BF(FF, cF, IF, KF) {
+      return rF.flatMap((sF => {
+        const AF = FF[sF] !== cF[sF],
+          uF = IF[sF] < Math.min(FF[sF], cF[sF]) || KF[sF] > Math.max(FF[sF], cF[sF]);
+        if (!AF && !uF && !GF.has(sF)) return [];
+        return [YF(sF, `${AF?`${FF[sF]} -> ${cF[sF]}`:String(cF[sF])}${uF?` (via ${IF[sF]}..${KF[sF]})`:""}`)]
       })).join(", ")
     }
 
-    function is(ss, ds, xs) {
-      return Object.fromEntries(qs.map((fs => [fs, xs(ss[fs], ds[fs])])))
+    function JF(FF, cF, IF) {
+      return Object.fromEntries(rF.map((KF => [KF, IF(FF[KF], cF[KF])])))
     }
 
-    function Os(ss) {
-      var ds;
-      const xs = (null !== (ds = ss.getAttribute("class")) && void 0 !== ds ? ds : "").trim().replace(/\s+/g, ".").slice(0, 40);
-      return `${ss.tagName.toLowerCase()}${xs?`.${xs}`:""}`
+    function SF(FF) {
+      var cF;
+      const IF = (null !== (cF = FF.getAttribute("class")) && void 0 !== cF ? cF : "").trim().replace(/\s+/g, ".").slice(0, 40);
+      return `${FF.tagName.toLowerCase()}${IF?`.${IF}`:""}`
     }
 
-    function ps(ss, ds) {
-      const xs = [];
-      for (let fs = ss.parentElement; null !== fs && xs.length < rs; fs = fs.parentElement) {
-        const ss = ds(fs);
-        "auto" !== ss && xs.push(`${ss} on ${Os(fs)}`)
+    function VF(FF, cF) {
+      const IF = [];
+      for (let KF = FF.parentElement; null !== KF && IF.length < bF; KF = KF.parentElement) {
+        const FF = cF(KF);
+        "auto" !== FF && IF.push(`${FF} on ${SF(KF)}`)
       }
-      return `${Os(ss)} touch-action ${ds(ss)}${xs.length>0?` (${xs.join(", ")})`:""}`
+      return `${SF(FF)} touch-action ${cF(FF)}${IF.length>0?` (${IF.join(", ")})`:""}`
     }
-    class us {
-      constructor(ss) {
-        this.deps = ss, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
-          const ss = this.deps.now(),
-            ds = ss - this.lastEventMs;
-          if (ds < Gs && ss - this.burstStartMs < Ys) return void(this.timer = setTimeout(this.settle, Gs - ds));
+    class tF {
+      constructor(FF) {
+        this.deps = FF, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
+          const FF = this.deps.now(),
+            cF = FF - this.lastEventMs;
+          if (cF < AF && FF - this.burstStartMs < uF) return void(this.timer = setTimeout(this.settle, AF - cF));
           this.timer = null;
-          const xs = this.deps.read(),
+          const IF = this.deps.read(),
             {
-              last: fs,
-              innerScrolled: Bs,
-              burstTouch: rs
+              last: KF,
+              innerScrolled: sF,
+              burstTouch: bF
             } = this,
-            Es = is(this.low, xs, Math.min),
-            Ns = is(this.high, xs, Math.max);
-          if (this.last = xs, this.low = xs, this.high = xs, this.innerScrolled = null, ws = Es, Ls = Ns, qs.every((ss => ws[ss] === Ls[ss])) || !this.burstInGame || !this.deps.inGame()) return;
-          var ws, Ls;
-          if (this.lines === Xs) return this.capped = !0, void this.deps.log(`further changes unlogged: ${Xs} lines logged`);
+            oF = JF(this.low, IF, Math.min),
+            GF = JF(this.high, IF, Math.max);
+          if (this.last = IF, this.low = IF, this.high = IF, this.innerScrolled = null, QF = oF, YF = GF, rF.every((FF => QF[FF] === YF[FF])) || !this.burstInGame || !this.deps.inGame()) return;
+          var QF, YF;
+          if (this.lines === iF) return this.capped = !0, void this.deps.log(`further changes unlogged: ${iF} lines logged`);
           this.lines++;
-          const Vs = null === rs ? "no touch yet" : `touch on ${rs.text}, ${Math.round(this.burstStartMs-rs.atMs)} ms before`,
-            ps = null === Bs ? "" : `; inner scroll ${Os(Bs)} scrollTop ${Ks(Bs.scrollTop,1)}`;
-          this.deps.log(`moved over ${Math.round(ss-this.burstStartMs)} ms; ${Vs}${ps}: ${Fs(fs,xs,Es,Ns)}`)
-        }, this.last = ss.read(), this.low = this.last, this.high = this.last, ss.log(`start: ${Vs(this.last)}`)
+          const zF = null === bF ? "no touch yet" : `touch on ${bF.text}, ${Math.round(this.burstStartMs-bF.atMs)} ms before`,
+            VF = null === sF ? "" : `; inner scroll ${SF(sF)} scrollTop ${kF(sF.scrollTop,1)}`;
+          this.deps.log(`moved over ${Math.round(FF-this.burstStartMs)} ms; ${zF}${VF}: ${BF(KF,IF,oF,GF)}`)
+        }, this.last = FF.read(), this.low = this.last, this.high = this.last, FF.log(`start: ${zF(this.last)}`)
       }
       moved() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         if (this.capped) return;
-        const ds = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
-        if (null !== ss && (null === ds || !ss.contains(ds.target))) return;
-        const xs = this.deps.now();
-        this.lastEventMs = xs, null === this.timer && (this.burstStartMs = xs, this.burstInGame = this.deps.inGame(), this.burstTouch = ds, this.timer = setTimeout(this.settle, Gs));
-        const fs = this.deps.read();
-        this.low = is(this.low, fs, Math.min), this.high = is(this.high, fs, Math.max), this.innerScrolled = null !== ss && void 0 !== ss ? ss : this.innerScrolled
+        const cF = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
+        if (null !== FF && (null === cF || !FF.contains(cF.target))) return;
+        const IF = this.deps.now();
+        this.lastEventMs = IF, null === this.timer && (this.burstStartMs = IF, this.burstInGame = this.deps.inGame(), this.burstTouch = cF, this.timer = setTimeout(this.settle, AF));
+        const KF = this.deps.read();
+        this.low = JF(this.low, KF, Math.min), this.high = JF(this.high, KF, Math.max), this.innerScrolled = null !== FF && void 0 !== FF ? FF : this.innerScrolled
       }
     }
 
-    function gs() {
-      let ss = null;
-      const ds = new us({
-        read: ws,
-        inGame: () => "inGame" === fs.c.get("gameState"),
-        lastTouch: () => ss,
-        log: ss => {
-          (0, Bs.k)("scroll", ss)
+    function RF() {
+      let FF = null;
+      const cF = new tF({
+        read: QF,
+        inGame: () => "inGame" === KF.c.get("gameState"),
+        lastTouch: () => FF,
+        log: FF => {
+          (0, sF.i)("scroll", FF)
         },
         now: () => performance.now()
       });
-      document.addEventListener("touchstart", (ds => {
-        if (ds.target instanceof Element) {
-          const xs = ps(ds.target, (ss => getComputedStyle(ss).touchAction));
-          ss = {
-            target: ds.target,
-            text: xs,
+      document.addEventListener("touchstart", (cF => {
+        if (cF.target instanceof Element) {
+          const IF = VF(cF.target, (FF => getComputedStyle(FF).touchAction));
+          FF = {
+            target: cF.target,
+            text: IF,
             atMs: performance.now()
           }
         }
       }), {
         capture: !0,
         passive: !0
-      }), document.addEventListener("scroll", (ss => {
-        ds.moved(ss.target instanceof Element ? ss.target : null)
+      }), document.addEventListener("scroll", (FF => {
+        cF.moved(FF.target instanceof Element ? FF.target : null)
       }), {
         capture: !0,
         passive: !0
       });
-      const xs = () => {
-        ds.moved()
+      const IF = () => {
+        cF.moved()
       };
-      window.addEventListener("resize", xs, {
+      window.addEventListener("resize", IF, {
         passive: !0
-      }), window.visualViewport.addEventListener("scroll", xs, {
+      }), window.visualViewport.addEventListener("scroll", IF, {
         passive: !0
-      }), window.visualViewport.addEventListener("resize", xs, {
+      }), window.visualViewport.addEventListener("resize", IF, {
         passive: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);

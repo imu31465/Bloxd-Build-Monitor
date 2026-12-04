@@ -1,241 +1,232 @@
 export const id = 286;
 export const ids = [286];
 export const modules = {
-  43527: (ss, ds, xs) => {
-    xs.r(ds), xs.d(ds, {
-      getBlockFaces: () => Ks,
-      getIngameIconUrl: () => Vs,
-      getItemIconUrl: () => Ls,
-      getItemTextureUrl: () => ws,
-      getParticleTextureUrl: () => Fs
+  40076: (FF, cF, IF) => {
+    IF.d(cF, {
+      b: () => AF,
+      f: () => KF,
+      j: () => sF
     });
-    var fs = xs(5860),
-      Bs = xs(40190),
-      Gs = xs(11346),
-      Ys = xs(5051);
-    const Xs = new Set,
-      rs = new Set;
-    let Es = null;
-
-    function qs(ss) {
-      Xs.has(ss) || (Xs.add(ss), rs.add(ss), Es ??= setTimeout((() => {
-        console.warn(`Docs gallery: no default texture for ${rs.size} names`, [...rs]), rs.clear(), Es = null
-      }), 1e3))
+    const KF = 1 / 2.2,
+      sF = 2.2;
+    Math.sqrt(5);
+    let AF = .001
+  },
+  40104: (FF, cF, IF) => {
+    function KF(FF) {
+      return parseInt(FF.toString().replace(/\W/g, ""))
     }
 
-    function Ns(ss, ds) {
-      try {
-        return (0, Gs.getDefaultTexture)(ss, ds).url
-      } catch {
-        return qs(ss), null
-      }
+    function sF(FF, cF) {
+      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(FF - cF) <= IF
     }
 
-    function Ks(ss) {
-      var ds, xs;
-      const Gs = Bs.n[ss];
-      if (!Gs || Gs.itemTexture || !Gs.textureInfo) return null;
-      const {
-        textureInfo: Xs,
-        texturePerSide: rs
-      } = Gs, Es = ss => {
-        return "string" === typeof(ds = rs && Array.isArray(Xs) ? Xs[rs[ss]] : Xs) ? Ns(ds, Ys.j.BLOCK) : ds && "object" === typeof ds && "animTextures" in ds ? Ns((0, fs.j)(ds), Ys.j.BLOCK) : null;
-        var ds
-      }, qs = Es(2);
-      return qs ? {
-        top: qs,
-        left: null !== (ds = Es(4)) && void 0 !== ds ? ds : qs,
-        right: null !== (xs = Es(0)) && void 0 !== xs ? xs : qs
-      } : null
+    function AF(FF, cF, IF) {
+      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return FF < cF - KF || FF > IF + KF
     }
 
-    function ws(ss) {
-      var ds;
-      const xs = Bs.n[ss];
-      return Ns(null !== (ds = null === xs || void 0 === xs ? void 0 : xs.itemTexture) && void 0 !== ds ? ds : "string" === typeof(null === xs || void 0 === xs ? void 0 : xs.textureInfo) ? xs.textureInfo : ss, Ys.j.ITEM)
+    function uF(FF, cF) {
+      return FF === cF ? FF : Math.random() * (cF - FF) + FF
     }
 
-    function Ls(ss) {
-      var ds, xs;
-      return Bs.n[ss] ? null !== (ds = null === (xs = Ks(ss)) || void 0 === xs ? void 0 : xs.top) && void 0 !== ds ? ds : ws(ss) : null
+    function iF(FF, cF, IF) {
+      return FF + (cF - FF) * IF
     }
 
-    function Vs(ss) {
-      return Ns(ss, Ys.j.ICON)
+    function bF(FF, cF, IF) {
+      let KF = BF(cF - FF, 360);
+      return KF > 180 && (KF -= 360), FF + KF * kF(IF)
     }
 
-    function Fs(ss) {
-      try {
-        return xs(5190)(`./${ss}.png`)
-      } catch {
-        return qs(ss), null
+    function oF(FF, cF, IF) {
+      let KF;
+      return KF = FF != cF ? kF((IF - FF) / (cF - FF)) : 0, KF
+    }
+
+    function rF(FF, cF, IF, KF, sF) {
+      const AF = sF * sF,
+        uF = sF * AF;
+      return FF * (2 * uF - 3 * AF + 1) + IF * (-2 * uF + 3 * AF) + cF * (uF - 2 * AF + sF) + KF * (uF - AF)
+    }
+
+    function GF(FF, cF, IF, KF, sF) {
+      const AF = sF * sF;
+      return 6 * (AF - sF) * FF + (3 * AF - 4 * sF + 1) * cF + 6 * (-AF + sF) * IF + (3 * AF - 2 * sF) * KF
+    }
+
+    function kF(FF) {
+      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(IF, Math.max(cF, FF))
+    }
+
+    function QF(FF) {
+      return FF -= 2 * Math.PI * Math.floor((FF + Math.PI) / (2 * Math.PI))
+    }
+
+    function YF(FF) {
+      const cF = FF.toString(16);
+      return FF <= 15 ? ("0" + cF).toUpperCase() : cF.toUpperCase()
+    }
+
+    function zF(FF) {
+      if (Math.log2) return Math.floor(Math.log2(FF));
+      if (FF < 0) return NaN;
+      if (0 === FF) return -1 / 0;
+      let cF = 0;
+      if (FF < 1) {
+        for (; FF < 1;) cF++, FF *= 2;
+        cF = -cF
+      } else if (FF > 1)
+        for (; FF > 1;) cF++, FF = Math.floor(FF / 2);
+      return cF
+    }
+
+    function BF(FF, cF) {
+      return FF - Math.floor(FF / cF) * cF
+    }
+
+    function JF(FF, cF, IF) {
+      return (FF - cF) / (IF - cF)
+    }
+
+    function SF(FF, cF, IF) {
+      return FF * (IF - cF) + cF
+    }
+
+    function VF(FF, cF) {
+      let IF = BF(cF - FF, 360);
+      return IF > 180 && (IF -= 360), IF
+    }
+
+    function tF(FF, cF) {
+      const IF = BF(FF, 2 * cF);
+      return cF - Math.abs(IF - cF)
+    }
+
+    function RF(FF, cF, IF) {
+      let KF = kF(IF);
+      return KF = -2 * KF * KF * KF + 3 * KF * KF, cF * KF + FF * (1 - KF)
+    }
+
+    function pF(FF, cF, IF) {
+      let KF;
+      return KF = Math.abs(cF - FF) <= IF ? cF : FF + Math.sign(cF - FF) * IF, KF
+    }
+
+    function fF(FF, cF, IF) {
+      const KF = VF(FF, cF);
+      let sF;
+      return sF = -IF < KF && KF < IF ? cF : pF(FF, cF = FF + KF, IF), sF
+    }
+
+    function MF(FF, cF, IF) {
+      return (FF - cF) / (IF - cF)
+    }
+
+    function eF(FF, cF, IF) {
+      return (IF - cF) * FF + cF
+    }
+
+    function DF(FF, cF) {
+      const IF = FF % cF;
+      return 0 === IF ? cF : DF(cF, IF)
+    }
+    IF.r(cF), IF.d(cF, {
+      Clamp: () => kF,
+      DeltaAngle: () => VF,
+      Denormalize: () => SF,
+      ExtractAsInt: () => KF,
+      Hermite: () => rF,
+      Hermite1stDerivative: () => GF,
+      HighestCommonFactor: () => DF,
+      ILog2: () => zF,
+      InverseLerp: () => oF,
+      Lerp: () => iF,
+      LerpAngle: () => bF,
+      MoveTowards: () => pF,
+      MoveTowardsAngle: () => fF,
+      Normalize: () => JF,
+      NormalizeRadians: () => QF,
+      OutsideRange: () => AF,
+      PercentToRange: () => eF,
+      PingPong: () => tF,
+      RandomRange: () => uF,
+      RangeToPercent: () => MF,
+      Repeat: () => BF,
+      SmoothStep: () => RF,
+      ToHex: () => YF,
+      WithinEpsilon: () => sF
+    })
+  },
+  40068: (FF, cF, IF) => {
+    IF.r(cF), IF.d(cF, {
+      Matrix: () => KF.e,
+      Quaternion: () => KF.h,
+      RegisterMathVector: () => KF.i,
+      TmpVectors: () => KF.l,
+      Vector2: () => KF.n,
+      vY: () => KF.o,
+      Vector4: () => KF.r
+    });
+    var KF = IF(40071);
+    (0, KF.i)()
+  },
+  40083: (FF, cF, IF) => {
+    function KF(FF, cF) {
+      const IF = [];
+      for (let KF = 0; KF < FF; ++KF) IF.push(cF());
+      return IF
+    }
+
+    function sF(FF, cF) {
+      return KF(FF, cF)
+    }
+    IF.d(cF, {
+      b: () => KF,
+      c: () => sF,
+      d: () => uF
+    });
+    const AF = ["push", "splice", "pop", "shift", "unshift"];
+
+    function uF(FF, cF) {
+      const IF = AF.map((IF => function(FF, cF, IF) {
+        const KF = FF[cF];
+        if ("function" !== typeof KF) return null;
+        const sF = function() {
+          const KF = FF.length,
+            AF = sF.previous.apply(FF, arguments);
+          return IF(cF, KF), AF
+        };
+        return KF.next = sF, sF.previous = KF, FF[cF] = sF, () => {
+          const IF = sF.previous;
+          if (!IF) return;
+          const KF = sF.next;
+          KF ? (IF.next = KF, KF.previous = IF) : (IF.next = void 0, FF[cF] = IF), sF.next = void 0, sF.previous = void 0
+        }
+      }(FF, IF, cF)));
+      return () => {
+        for (const FF of IF) FF?.()
       }
     }
   },
-  40224: (ss, ds, xs) => {
-    xs.d(ds, {
-      e: () => fs
+  40111: (FF, cF, IF) => {
+    IF.d(cF, {
+      e: () => AF,
+      i: () => sF
     });
-    const fs = {
-      "skyblock:forged:astral-astral-astral": {
-        name: "Heart of the Cosmos",
-        lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
-        damageMultiplier: 1.8,
-        cooldownMultiplier: .8,
-        ability: "starfall"
-      },
-      "skyblock:forged:astral-moonstone-sanguine": {
-        name: "Eclipse Edge",
-        lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
-        damageMultiplier: 1.7,
-        cooldownMultiplier: .81,
-        ability: "eclipseField"
-      },
-      "skyblock:forged:astral-diamond-moonstone": {
-        name: "Starcutter",
-        lore: "A blade so sharp the Forge Mother swears it once cut a falling star in two.",
-        damageMultiplier: 1.65,
-        cooldownMultiplier: .83,
-        ability: "starfall"
-      },
-      "skyblock:forged:astral-sanguine-magmasteel": {
-        name: "Triune Flame",
-        lore: "Each of Lord Vulcan's three faces, bound into one burning edge.",
-        damageMultiplier: 1.65,
-        cooldownMultiplier: .83,
-        ability: "magmaWave"
-      },
-      "skyblock:forged:magmasteel-magmasteel-magmasteel": {
-        name: "Vulcan's Bane",
-        lore: "Forged in the heat of his own rift. It remembers the way down.",
-        damageMultiplier: 1.56,
-        cooldownMultiplier: .83,
-        ability: "magmaWave"
-      },
-      "skyblock:forged:magmasteel-astral-sanguine": {
-        name: "Comet's Wake",
-        lore: "It leaves a trail of fire through the air, like something falling from very far up.",
-        damageMultiplier: 1.56,
-        cooldownMultiplier: .83,
-        ability: "starfall"
-      },
-      "skyblock:forged:magmasteel-sanguine-astral": {
-        name: "Vulcan's Ruin",
-        lore: "The Forge Mother made only one, then sat down for a long while.",
-        damageMultiplier: 1.6,
-        cooldownMultiplier: .83,
-        ability: "warcry"
-      },
-      "skyblock:forged:magmasteel-iron-stone": {
-        name: "Forgehand",
-        lore: "A smith's sword: plain to look at, and it hits like a hammer.",
-        damageMultiplier: 1.4,
-        cooldownMultiplier: .9,
-        ability: "quake"
-      },
-      "skyblock:forged:sanguine-sanguine-sanguine": {
-        name: "Crimson Covenant",
-        lore: "It drinks, and so do you.",
-        damageMultiplier: 1.53,
-        cooldownMultiplier: .83,
-        ability: "bloodPact"
-      },
-      "skyblock:forged:sanguine-astral-moonstone": {
-        name: "Nightbloom",
-        lore: "A red flower that only opens after dark.",
-        damageMultiplier: 1.56,
-        cooldownMultiplier: .83,
-        ability: "eclipseField"
-      },
-      "skyblock:forged:sanguine-iron-wood": {
-        name: "Butcher's Oath",
-        lore: "Heavy, honest and always hungry.",
-        damageMultiplier: 1.35,
-        cooldownMultiplier: .95,
-        ability: "bloodPact"
-      },
-      "skyblock:forged:moonstone-moonstone-moonstone": {
-        name: "Lunar Requiem",
-        lore: "Swung, it leaves a pale arc that lingers like a second moon.",
-        damageMultiplier: 1.35,
-        cooldownMultiplier: .85,
-        ability: "moonDash"
-      },
-      "skyblock:forged:moonstone-astral-moonstone": {
-        name: "Silver Tide",
-        lore: "Pulled by the same moon that pulls the sea.",
-        damageMultiplier: 1.4,
-        cooldownMultiplier: .84,
-        ability: "moonDash"
-      },
-      "skyblock:forged:diamond-diamond-diamond": {
-        name: "Prism Fang",
-        lore: "Every facet catches a different light, and every strike finds a different weakness.",
-        damageMultiplier: 1.29,
-        cooldownMultiplier: .88,
-        ability: "gildedEdge",
-        traits: {
-          crit: 1.8
-        }
-      },
-      "skyblock:forged:diamond-moonstone-gold": {
-        name: "Jeweller's Pride",
-        lore: "Too pretty to fight with. Fight with it anyway.",
-        damageMultiplier: 1.24,
-        cooldownMultiplier: .91,
-        ability: "gildedEdge"
-      },
-      "skyblock:forged:gold-gold-gold": {
-        name: "King's Ransom",
-        lore: "Worth more than the treasure it guards.",
-        damageMultiplier: 1.18,
-        cooldownMultiplier: .91,
-        ability: "gildedEdge",
-        traits: {
-          coins: 2.5
-        }
-      },
-      "skyblock:forged:gold-moonstone-gold": {
-        name: "Midas Moon",
-        lore: "Mobs it fells seem to rattle with coins.",
-        damageMultiplier: 1.18,
-        cooldownMultiplier: .92,
-        ability: "gildedEdge",
-        traits: {
-          coins: 2,
-          bossBane: .6
-        }
-      },
-      "skyblock:forged:iron-iron-iron": {
-        name: "Old Faithful",
-        lore: "It has never let anyone down. It never will.",
-        damageMultiplier: 1.15,
-        cooldownMultiplier: .94,
-        ability: "warcry"
-      },
-      "skyblock:forged:iron-wood-wood": {
-        name: "Militia Blade",
-        lore: "Handed out at the outpost gate when the rift first opened.",
-        damageMultiplier: 1.09,
-        cooldownMultiplier: .97,
-        ability: "warcry"
-      },
-      "skyblock:forged:stone-stone-stone": {
-        name: "Quarryman's Cleaver",
-        lore: "Chipped from one block of stone, handle and all.",
-        damageMultiplier: 1.09,
-        cooldownMultiplier: .97,
-        ability: "quake"
-      },
-      "skyblock:forged:wood-wood-wood": {
-        name: "Lorenzo's Lesson",
-        lore: "Courage matters more than the blade. This one is mostly courage.",
-        damageMultiplier: 1.06,
-        cooldownMultiplier: .97,
-        ability: "warcry"
-      }
+    const KF = {};
+
+    function sF(FF, cF) {
+      KF[FF] = cF
+    }
+
+    function AF(FF) {
+      return KF[FF]
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const FF in modules) Object.freeze(modules[FF]);
