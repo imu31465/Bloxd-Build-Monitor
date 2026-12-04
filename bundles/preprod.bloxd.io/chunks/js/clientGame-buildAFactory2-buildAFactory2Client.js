@@ -1,178 +1,178 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  39761: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => XI,
-      d: () => wI,
-      h: () => cI,
-      j: () => AI
+  39810: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Fs,
+      h: () => is,
+      j: () => Ks,
+      m: () => Ns
     });
-    var WI = sI(36594),
-      QI = sI(3878),
-      TI = sI(3880),
-      eI = sI(10712),
-      gI = sI(1825),
-      MI = sI(73),
-      OI = sI(95),
-      lI = sI(1575);
+    var fs = xs(36659),
+      Bs = xs(3872),
+      Gs = xs(3875),
+      Ys = xs(10785),
+      Xs = xs(1765),
+      rs = xs(66),
+      Es = xs(88),
+      qs = xs(1518);
 
-    function AI() {
-      var II;
-      return (0, gI.i)(QI.f, (0, QI.z)()), (0, lI.jsx)(lI.Fragment, {
-        children: null === (II = (0, QI.z)()) || void 0 === II ? void 0 : II.content
+    function Ns() {
+      var ss;
+      return (0, Xs.f)(Bs.i, (0, Bs.A)()), (0, qs.jsx)(qs.Fragment, {
+        children: null === (ss = (0, Bs.A)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function cI(II) {
-      var RI;
+    function Ks(ss) {
+      var ds;
       let {
-        show: sI
-      } = II;
-      (0, gI.i)(QI.f, (0, QI.z)());
-      const OI = null === (RI = (0, QI.z)()) || void 0 === RI ? void 0 : RI.menu;
-      return (0, MI.useEffect)((() => {
-        var II;
-        sI || (null === OI || void 0 === OI || null === (II = OI.onClose) || void 0 === II || II.call(OI), (0, TI.p)())
-      }), [sI, OI]), (0, MI.useEffect)((() => sI ? (0, eI.f)(TI.y, TI.h) : void 0), [sI]), (0, lI.jsx)(WI.b, {
-        showing: sI,
+        show: xs
+      } = ss;
+      (0, Xs.f)(Bs.i, (0, Bs.A)());
+      const Es = null === (ds = (0, Bs.A)()) || void 0 === ds ? void 0 : ds.menu;
+      return (0, rs.useEffect)((() => {
+        var ss;
+        xs || (null === Es || void 0 === Es || null === (ss = Es.onClose) || void 0 === ss || ss.call(Es), (0, Gs.r)())
+      }), [xs, Es]), (0, rs.useEffect)((() => xs ? (0, Ys.i)(Gs.A, Gs.f) : void 0), [xs]), (0, qs.jsx)(fs.e, {
+        showing: xs,
         globallyUniqueKey: "clientGameMenu",
-        children: null === OI || void 0 === OI ? void 0 : OI.content
+        children: null === Es || void 0 === Es ? void 0 : Es.content
       })
     }
-    const zI = new Map,
-      JI = new Set;
+    const ws = new Map,
+      Ls = new Set;
 
-    function qI(II, RI) {
-      RI ? zI.set(II, RI) : zI.delete(II);
-      for (const sI of JI) sI()
+    function Vs(ss, ds) {
+      ds ? ws.set(ss, ds) : ws.delete(ss);
+      for (const xs of Ls) xs()
     }
 
-    function XI(II) {
+    function Fs(ss) {
       let {
-        placement: RI = "bottom"
-      } = II;
-      const sI = (0, MI.useRef)(null);
-      return (0, MI.useLayoutEffect)((() => {
-        const II = sI.current;
-        return qI(RI, II), () => {
-          zI.get(RI) === II && qI(RI, null)
+        placement: ds = "bottom"
+      } = ss;
+      const xs = (0, rs.useRef)(null);
+      return (0, rs.useLayoutEffect)((() => {
+        const ss = xs.current;
+        return Vs(ds, ss), () => {
+          ws.get(ds) === ss && Vs(ds, null)
         }
-      }), [RI]), (0, lI.jsx)("div", {
-        ref: sI,
-        id: `clientGameHud-${RI}`,
+      }), [ds]), (0, qs.jsx)("div", {
+        ref: xs,
+        id: `clientGameHud-${ds}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function wI(II) {
+    function is(ss) {
       let {
-        children: RI,
-        placement: sI = "bottom"
-      } = II;
-      const [WI, QI] = (0, MI.useState)((() => {
-        var II;
-        return null !== (II = zI.get(sI)) && void 0 !== II ? II : null
+        children: ds,
+        placement: xs = "bottom"
+      } = ss;
+      const [fs, Bs] = (0, rs.useState)((() => {
+        var ss;
+        return null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null
       }));
-      return (0, MI.useEffect)((() => {
-        const II = () => {
-          var II;
-          QI(null !== (II = zI.get(sI)) && void 0 !== II ? II : null)
+      return (0, rs.useEffect)((() => {
+        const ss = () => {
+          var ss;
+          Bs(null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null)
         };
-        return JI.add(II), II(), () => {
-          JI.delete(II)
+        return Ls.add(ss), ss(), () => {
+          Ls.delete(ss)
         }
-      }), [sI]), WI ? (0, OI.createPortal)(RI, WI) : null
+      }), [xs]), fs ? (0, Es.createPortal)(ds, fs) : null
     }
   },
-  36594: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => TI
+  36659: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs
     });
-    var WI = sI(6034),
-      QI = sI(6036);
+    var fs = xs(5946),
+      Bs = xs(5948);
 
-    function TI(II) {
+    function Gs(ss) {
       let {
-        children: RI,
-        showing: sI,
-        globallyUniqueKey: TI,
-        alwaysMountChildren: eI = !1,
-        doGameplayStartStopOnShow: gI = !0,
-        keepsMovement: MI = !1
-      } = II;
-      return (0, QI.d)(!0, sI, TI, MI), (0, WI.c)(gI, sI), sI || eI ? RI : null
+        children: ds,
+        showing: xs,
+        globallyUniqueKey: Gs,
+        alwaysMountChildren: Ys = !1,
+        doGameplayStartStopOnShow: Xs = !0,
+        keepsMovement: rs = !1
+      } = ss;
+      return (0, Bs.c)(!0, xs, Gs, rs), (0, fs.d)(Xs, xs), xs || Ys ? ds : null
     }
   },
-  10712: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => TI,
-      f: () => QI
+  10785: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      i: () => Bs
     });
-    let WI = null;
-    const QI = function(II) {
-        const RI = {
-          cycle: II,
+    let fs = null;
+    const Bs = function(ss) {
+        const ds = {
+          cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return WI = RI, () => {
-          WI === RI && (WI = null)
+        return fs = ds, () => {
+          fs === ds && (fs = null)
         }
       },
-      TI = () => {
-        var II;
-        return null !== (II = WI) && void 0 !== II && II.canCycle() ? WI.cycle : null
+      Gs = () => {
+        var ss;
+        return null !== (ss = fs) && void 0 !== ss && ss.canCycle() ? fs.cycle : null
       }
   },
-  39943: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => QI,
-      d: () => TI
+  39978: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Bs,
+      h: () => Gs
     });
-    const WI = new Map;
+    const fs = new Map;
 
-    function QI(II) {
-      var RI;
-      return null === II ? null : null !== (RI = WI.get(II)) && void 0 !== RI ? RI : null
+    function Bs(ss) {
+      var ds;
+      return null === ss ? null : null !== (ds = fs.get(ss)) && void 0 !== ds ? ds : null
     }
 
-    function TI(II, RI) {
-      return WI.set(II, RI), () => {
-        WI.get(II) === RI && WI.delete(II)
+    function Gs(ss, ds) {
+      return fs.set(ss, ds), () => {
+        fs.get(ss) === ds && fs.delete(ss)
       }
     }
   },
-  41702: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => eI
+  41784: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ys
     });
-    var WI = sI(41709);
-    const QI = [0, 0, 0];
-    class TI {
-      constructor(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QI;
-        this.pool = II, this.origin = RI, this.count = 0, this.free = []
+    var fs = xs(41790);
+    const Bs = [0, 0, 0];
+    class Gs {
+      constructor(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bs;
+        this.pool = ss, this.origin = ds, this.count = 0, this.free = []
       }
       take() {
-        var II;
-        const RI = null !== (II = this.free.pop()) && void 0 !== II ? II : this.count++;
-        return RI >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, RI + 1)), this.hide(RI), RI
+        var ss;
+        const ds = null !== (ss = this.free.pop()) && void 0 !== ss ? ss : this.count++;
+        return ds >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, ds + 1)), this.hide(ds), ds
       }
-      release(II) {
-        this.hide(II), this.free.push(II)
+      release(ss) {
+        this.hide(ss), this.free.push(ss)
       }
-      write(II, RI, sI, QI) {
+      write(ss, ds, xs, Bs) {
         const {
-          records: TI
+          records: Gs
         } = this.pool, {
-          origin: eI
-        } = this, gI = II * WI.e;
-        TI[gI] = RI - eI[0], TI[gI + 1] = sI - eI[1], TI[gI + 2] = QI - eI[2], TI[gI + WI.i] = 0, this.pool.markDirty(II)
+          origin: Ys
+        } = this, Xs = ss * fs.c;
+        Gs[Xs] = ds - Ys[0], Gs[Xs + 1] = xs - Ys[1], Gs[Xs + 2] = Bs - Ys[2], Gs[Xs + fs.g] = 0, this.pool.markDirty(ss)
       }
-      hide(II) {
-        this.pool.records[II * WI.e + WI.i] = 1, this.pool.markDirty(II)
+      hide(ss) {
+        this.pool.records[ss * fs.c + fs.g] = 1, this.pool.markDirty(ss)
       }
       commit() {
         this.pool.commit(this.count)
@@ -181,47 +181,47 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class eI {
-      constructor(II, RI, sI) {
-        this.api = II, this.model = RI, this.initialCapacity = sI, this.kinds = new Map, this.origin = [0, 0, 0]
+    class Ys {
+      constructor(ss, ds, xs) {
+        this.api = ss, this.model = ds, this.initialCapacity = xs, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(II) {
-        let RI = this.kinds.get(II);
-        if (void 0 === RI) {
-          const sI = this.api.createInstancePool({
+      kindOf(ss) {
+        let ds = this.kinds.get(ss);
+        if (void 0 === ds) {
+          const xs = this.api.createInstancePool({
             ...this.model,
-            item: II
+            item: ss
           }, this.initialCapacity);
-          null === sI || void 0 === sI || sI.setOrigin(this.origin[0], this.origin[1], this.origin[2]), RI = sI && new TI(sI, this.origin), this.kinds.set(II, RI)
+          null === xs || void 0 === xs || xs.setOrigin(this.origin[0], this.origin[1], this.origin[2]), ds = xs && new Gs(xs, this.origin), this.kinds.set(ss, ds)
         }
-        return RI
+        return ds
       }
-      follow(II) {
+      follow(ss) {
         const {
-          origin: RI
+          origin: ds
         } = this;
-        if (Math.abs(II[0] - RI[0]) <= 512 && Math.abs(II[1] - RI[1]) <= 512 && Math.abs(II[2] - RI[2]) <= 512) return !1;
-        RI[0] = Math.floor(II[0]), RI[1] = Math.floor(II[1]), RI[2] = Math.floor(II[2]);
-        for (const sI of this.kinds.values()) null === sI || void 0 === sI || sI.pool.setOrigin(RI[0], RI[1], RI[2]);
+        if (Math.abs(ss[0] - ds[0]) <= 512 && Math.abs(ss[1] - ds[1]) <= 512 && Math.abs(ss[2] - ds[2]) <= 512) return !1;
+        ds[0] = Math.floor(ss[0]), ds[1] = Math.floor(ss[1]), ds[2] = Math.floor(ss[2]);
+        for (const xs of this.kinds.values()) null === xs || void 0 === xs || xs.pool.setOrigin(ds[0], ds[1], ds[2]);
         return !0
       }
       commit() {
-        for (const II of this.kinds.values()) null === II || void 0 === II || II.commit()
+        for (const ss of this.kinds.values()) null === ss || void 0 === ss || ss.commit()
       }
       dispose() {
-        for (const II of this.kinds.values()) null === II || void 0 === II || II.dispose();
+        for (const ss of this.kinds.values()) null === ss || void 0 === ss || ss.dispose();
         this.kinds.clear()
       }
     }
   },
-  41656: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => JI
+  41722: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ls
     });
-    var WI = sI(237),
-      QI = sI(40815);
-    const TI = 1.2,
-      eI = {
+    var fs = xs(856),
+      Bs = xs(40871);
+    const Gs = 1.2,
+      Ys = {
         poseRig: "golem",
         physicsBodyDimensions: {
           width: .5,
@@ -233,10 +233,10 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        yl: .5,
-        EQI: !1
+        BX: .5,
+        ZJs: !1
       },
-      gI = {
+      Xs = {
         physicsBodyDimensions: {
           width: .5,
           height: 2.5
@@ -247,24 +247,24 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        yl: .5,
-        EQI: !1
+        BX: .5,
+        ZJs: !1
       },
-      MI = {
+      rs = {
         physicsBodyDimensions: {
-          width: WI.i.ew,
-          height: WI.i.gw
+          width: fs.e.uV,
+          height: fs.e.gV
         },
         hitBoxDimensions: {
-          width: WI.i.ew + .4,
-          height: WI.i.gw + .6
+          width: fs.e.uV + .4,
+          height: fs.e.gV + .6
         },
-        eyeHeight: WI.i.gw * WI.i.playerEyeToHeightRatio,
-        rideHeight: WI.i.gw - .3,
-        yl: .5,
-        EQI: !1
+        eyeHeight: fs.e.gV * fs.e.playerEyeToHeightRatio,
+        rideHeight: fs.e.gV - .3,
+        BX: .5,
+        ZJs: !1
       },
-      OI = {
+      Es = {
         physicsBodyDimensions: {
           width: .5,
           height: .95
@@ -275,10 +275,10 @@ export const modules = {
         },
         eyeHeight: .9,
         rideHeight: .5,
-        yl: .5,
-        EQI: !1
+        BX: .5,
+        ZJs: !1
       },
-      lI = {
+      qs = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.8
@@ -289,10 +289,10 @@ export const modules = {
         },
         eyeHeight: 1.3,
         rideHeight: 1.3,
-        yl: .5,
-        EQI: !1
+        BX: .5,
+        ZJs: !1
       },
-      AI = {
+      Ns = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -303,10 +303,10 @@ export const modules = {
         },
         eyeHeight: 1.9,
         rideHeight: 1,
-        yl: .5,
-        EQI: !1
+        BX: .5,
+        ZJs: !1
       },
-      cI = {
+      Ks = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -317,24 +317,24 @@ export const modules = {
         },
         eyeHeight: 2,
         rideHeight: 1.8,
-        yl: .5,
-        EQI: !1
+        BX: .5,
+        ZJs: !1
       },
-      zI = {
+      ws = {
         Player: {
           defaultName: "Player",
           physicsBodyDimensions: {
-            width: WI.i.ew,
-            height: WI.i.gw
+            width: fs.e.uV,
+            height: fs.e.gV
           },
           hitBoxDimensions: {
-            width: WI.i.ew + .4,
-            height: WI.i.gw + .6
+            width: fs.e.uV + .4,
+            height: fs.e.gV + .6
           },
-          eyeHeight: WI.i.gw * WI.i.playerEyeToHeightRatio,
-          rideHeight: WI.i.gw - .1,
-          yl: QI.d.yl,
-          EQI: !0
+          eyeHeight: fs.e.gV * fs.e.playerEyeToHeightRatio,
+          rideHeight: fs.e.gV - .1,
+          BX: Bs.g.BX,
+          ZJs: !0
         },
         Pig: {
           poseNameRise: {
@@ -350,8 +350,8 @@ export const modules = {
           },
           eyeHeight: .8,
           rideHeight: .5,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         Cow: {
           physicsBodyDimensions: {
@@ -364,8 +364,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: 1,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         Sheep: {
           physicsBodyDimensions: {
@@ -378,8 +378,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: .8,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         Horse: {
           physicsBodyDimensions: {
@@ -392,11 +392,11 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: .9,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         Camel: {
-          modelScale: TI,
+          modelScale: Gs,
           physicsBodyDimensions: {
             width: .6,
             height: 2.52
@@ -407,8 +407,8 @@ export const modules = {
           },
           eyeHeight: 2.52,
           rideHeight: 1.7999999999999998,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         Slime: {
           physicsBodyDimensions: {
@@ -421,37 +421,37 @@ export const modules = {
           },
           eyeHeight: .5,
           rideHeight: .5,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
-        "Cave Golem": eI,
+        "Cave Golem": Ys,
         "Draugr Zombie": {
-          ...MI,
+          ...rs,
           defaultPose: "zombie"
         },
-        "Draugr Skeleton": MI,
-        "Frost Golem": eI,
+        "Draugr Skeleton": rs,
+        "Frost Golem": Ys,
         "Frost Zombie": {
-          ...MI,
+          ...rs,
           defaultPose: "zombie"
         },
-        "Frost Skeleton": MI,
+        "Frost Skeleton": rs,
         "Draugr Knight": {
           physicsBodyDimensions: {
-            width: WI.i.ew,
-            height: WI.i.gw
+            width: fs.e.uV,
+            height: fs.e.gV
           },
           hitBoxDimensions: {
-            width: WI.i.ew + .4,
+            width: fs.e.uV + .4,
             height: 2.8
           },
           eyeHeight: 1.9,
           rideHeight: 1.8,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
-        Wolf: OI,
-        Bear: lI,
+        Wolf: Es,
+        Bear: qs,
         Deer: {
           physicsBodyDimensions: {
             width: .5,
@@ -463,10 +463,10 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: .8,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
-        Stag: AI,
+        Stag: Ns,
         "Gold Watermelon Stag": {
           physicsBodyDimensions: {
             width: .5,
@@ -478,10 +478,10 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 1,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
-        Gorilla: cI,
+        Gorilla: Ks,
         Wildcat: {
           physicsBodyDimensions: {
             width: .5,
@@ -493,16 +493,16 @@ export const modules = {
           },
           eyeHeight: .55,
           rideHeight: .4,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
-        "Draugr Huntress": MI,
-        "Magma Golem": eI,
-        "Spirit Golem": eI,
-        "Spirit Wolf": OI,
-        "Spirit Bear": lI,
-        "Spirit Stag": AI,
-        "Spirit Gorilla": cI,
+        "Draugr Huntress": rs,
+        "Magma Golem": Ys,
+        "Spirit Golem": Ys,
+        "Spirit Wolf": Es,
+        "Spirit Bear": qs,
+        "Spirit Stag": Ns,
+        "Spirit Gorilla": Ks,
         "Draugr Warper": {
           physicsBodyDimensions: {
             width: .5,
@@ -514,8 +514,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.8,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         "Frost Wraith": {
           poseRig: "wraith",
@@ -529,8 +529,8 @@ export const modules = {
           },
           eyeHeight: 2.3,
           rideHeight: 2.6,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         "Draugr Reaver": {
           physicsBodyDimensions: {
@@ -543,22 +543,22 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.5,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         NPC: {
           physicsBodyDimensions: {
-            width: WI.i.ew,
-            height: WI.i.gw
+            width: fs.e.uV,
+            height: fs.e.gV
           },
           hitBoxDimensions: {
-            width: WI.i.ew + .4,
-            height: WI.i.gw + .6
+            width: fs.e.uV + .4,
+            height: fs.e.gV + .6
           },
-          eyeHeight: WI.i.gw * WI.i.playerEyeToHeightRatio,
-          rideHeight: WI.i.gw - .1,
-          yl: .5,
-          EQI: !1
+          eyeHeight: fs.e.gV * fs.e.playerEyeToHeightRatio,
+          rideHeight: fs.e.gV - .1,
+          BX: .5,
+          ZJs: !1
         },
         67: {
           physicsBodyDimensions: {
@@ -571,22 +571,22 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 2.5,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         "Bobino Musculino": {
           physicsBodyDimensions: {
-            width: WI.i.ew,
-            height: WI.i.gw
+            width: fs.e.uV,
+            height: fs.e.gV
           },
           hitBoxDimensions: {
-            width: WI.i.ew + .4,
-            height: WI.i.gw + .6
+            width: fs.e.uV + .4,
+            height: fs.e.gV + .6
           },
-          eyeHeight: WI.i.gw * WI.i.playerEyeToHeightRatio,
-          rideHeight: WI.i.gw - .1,
-          yl: .5,
-          EQI: !1
+          eyeHeight: fs.e.gV * fs.e.playerEyeToHeightRatio,
+          rideHeight: fs.e.gV - .1,
+          BX: .5,
+          ZJs: !1
         },
         "Capitano Explovissimo": {
           physicsBodyDimensions: {
@@ -599,8 +599,8 @@ export const modules = {
           },
           eyeHeight: 1.5,
           rideHeight: 2,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         "Desert Fennec": {
           physicsBodyDimensions: {
@@ -613,8 +613,8 @@ export const modules = {
           },
           eyeHeight: .65,
           rideHeight: .6,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         "Armour Collector": {
           physicsBodyDimensions: {
@@ -627,8 +627,8 @@ export const modules = {
           },
           eyeHeight: 3.1,
           rideHeight: 3.6,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         "Furnace Knight": {
           physicsBodyDimensions: {
@@ -641,8 +641,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.45,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         "Lil Knight": {
           physicsBodyDimensions: {
@@ -655,8 +655,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.5,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         "Glass Gremlin": {
           physicsBodyDimensions: {
@@ -669,8 +669,8 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.55,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         "Glass Bro": {
           physicsBodyDimensions: {
@@ -683,8 +683,8 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: 2.1,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         "Lord Vulcan": {
           physicsBodyDimensions: {
@@ -697,16 +697,16 @@ export const modules = {
           },
           eyeHeight: 4.1,
           rideHeight: 5.4,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         Zombie: {
-          ...MI,
+          ...rs,
           defaultPose: "zombie"
         },
-        Skeleton: MI,
+        Skeleton: rs,
         Mummy: {
-          ...MI,
+          ...rs,
           defaultPose: "zombie"
         },
         Scorpion: {
@@ -720,8 +720,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .9,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         Vulcanite: {
           physicsBodyDimensions: {
@@ -734,8 +734,8 @@ export const modules = {
           },
           eyeHeight: 1.6,
           rideHeight: 2.1,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         "Evil Tome": {
           physicsBodyDimensions: {
@@ -748,8 +748,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .95,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         "Magma Toad": {
           physicsBodyDimensions: {
@@ -762,8 +762,8 @@ export const modules = {
           },
           eyeHeight: 1,
           rideHeight: 1.1,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         Stalker: {
           physicsBodyDimensions: {
@@ -776,8 +776,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.5,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
         Crone: {
           turnRate: 1.2,
@@ -791,17 +791,17 @@ export const modules = {
           },
           eyeHeight: 2.7,
           rideHeight: 2.8,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         },
-        "Iron Guardian": gI,
-        "Gold Guardian": gI,
-        "Diamond Guardian": gI,
-        "Moonstone Guardian": gI,
-        "Iron Goofy Golem": gI,
-        "Gold Goofy Golem": gI,
-        "Diamond Goofy Golem": gI,
-        "Moonstone Goofy Golem": gI,
+        "Iron Guardian": Xs,
+        "Gold Guardian": Xs,
+        "Diamond Guardian": Xs,
+        "Moonstone Guardian": Xs,
+        "Iron Goofy Golem": Xs,
+        "Gold Goofy Golem": Xs,
+        "Diamond Goofy Golem": Xs,
+        "Moonstone Goofy Golem": Xs,
         "Tiki Terror": {
           poseRig: "tiki",
           physicsBodyDimensions: {
@@ -814,52 +814,52 @@ export const modules = {
           },
           eyeHeight: 3.9,
           rideHeight: 4.3,
-          yl: .5,
-          EQI: !1
+          BX: .5,
+          ZJs: !1
         }
       };
 
-    function JI(II) {
-      return zI[II]
+    function Ls(ss) {
+      return ws[ss]
     }
   },
-  41612: (II, RI, sI) => {
-    sI.d(RI, {
-      A: () => SI,
-      D: () => HI,
-      G: () => xI,
-      K: () => bI,
-      O: () => cI,
-      R: () => qI,
-      T: () => wI,
-      X: () => QI,
-      e: () => lI,
-      f: () => MI,
-      j: () => kI,
-      m: () => OI,
-      q: () => gI,
-      r: () => eI,
-      u: () => TI,
-      w: () => zI
+  41677: (ss, ds, xs) => {
+    xs.d(ds, {
+      C: () => es,
+      E: () => Rs,
+      F: () => gs,
+      J: () => us,
+      N: () => Ks,
+      R: () => Vs,
+      T: () => is,
+      V: () => Bs,
+      e: () => qs,
+      g: () => rs,
+      k: () => ps,
+      l: () => Es,
+      n: () => Xs,
+      r: () => Ys,
+      u: () => Gs,
+      y: () => ws
     });
-    var WI = sI(11381);
+    var fs = xs(11425);
 
-    function QI(II) {
-      return Math.floor(II).toLocaleString("en-US")
+    function Bs(ss) {
+      return Math.floor(ss).toLocaleString("en-US")
     }
-    const TI = 2e3,
-      eI = .005,
-      gI = .001,
-      MI = 2,
-      OI = "Fluid Tank",
-      lI = "Coolant Mixer",
-      AI = 144;
+    const Gs = 2e3,
+      Ys = .005,
+      Xs = .001,
+      rs = 2,
+      Es = "Fluid Tank",
+      qs = "Coolant Mixer",
+      Ns = 144;
 
-    function cI(II) {
-      const RI = II.split("|")[0];
-      return (0, WI.j)(RI) ? RI === WI.c ? "cryo" : "water" : null
+    function Ks(ss) {
+      const ds = ss.split("|")[0];
+      return (0, fs.n)(ds) ? ds === fs.c ? "cryo" : "water" : null
     }
-    const zI = [
+    const ws = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -867,43 +867,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      JI = 63;
+      Ls = 63;
 
-    function qI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const sI = RI ? function(II, RI, sI) {
-        const WI = zI.findIndex((WI => {
-          let [QI, TI, eI] = WI;
-          return QI === II && TI === RI && eI === sI
+    function Vs(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const xs = ds ? function(ss, ds, xs) {
+        const fs = ws.findIndex((fs => {
+          let [Bs, Gs, Ys] = fs;
+          return Bs === ss && Gs === ds && Ys === xs
         }));
-        return WI < 0 ? 0 : 1 << WI
-      }(RI[0], RI[1], RI[2]) : 0;
-      return "maker" === II ? {
-        kind: II,
-        faces: sI
-      } : "user" === II ? {
-        kind: II,
-        faces: JI & ~sI
+        return fs < 0 ? 0 : 1 << fs
+      }(ds[0], ds[1], ds[2]) : 0;
+      return "maker" === ss ? {
+        kind: ss,
+        faces: xs
+      } : "user" === ss ? {
+        kind: ss,
+        faces: Ls & ~xs
       } : {
-        kind: II,
-        faces: JI
+        kind: ss,
+        faces: Ls
       }
     }
 
-    function XI(II) {
-      return "pipe" === II || "tank" === II || "maker" === II
+    function Fs(ss) {
+      return "pipe" === ss || "tank" === ss || "maker" === ss
     }
 
-    function wI(II, RI, sI) {
-      return 0 !== (II.faces & 1 << sI) && 0 !== (RI.faces & 1 << (1 ^ sI)) && (XI(II.kind) || XI(RI.kind))
+    function is(ss, ds, xs) {
+      return 0 !== (ss.faces & 1 << xs) && 0 !== (ds.faces & 1 << (1 ^ xs)) && (Fs(ss.kind) || Fs(ds.kind))
     }
-    const EI = (II, RI, sI, WI) => ({
-        input: II,
-        inputAmount: WI,
-        output: RI,
-        outputAmount: sI
+    const Os = (ss, ds, xs, fs) => ({
+        input: ss,
+        inputAmount: fs,
+        output: ds,
+        outputAmount: xs
       }),
-      kI = {
+      ps = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -922,7 +922,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [EI("Uranium Grit", "Uranium Pellet", 1, 12), EI("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [Os("Uranium Grit", "Uranium Pellet", 1, 12), Os("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -943,32 +943,32 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [EI("Biomass", "", 0, 1)],
+          recipes: [Os("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: AI,
+          cryoMade: Ns,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function bI(II, RI) {
-      return 1e3 * (null !== RI && void 0 !== RI ? RI : 0) / II.opMs
+    function us(ss, ds) {
+      return 1e3 * (null !== ds && void 0 !== ds ? ds : 0) / ss.opMs
     }
 
-    function xI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const sI = bI(kI["Coolant Mixer"], AI) * RI;
-      return II <= 0 ? 0 : Math.ceil(II / sI - 1e-9)
+    function gs(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const xs = us(ps["Coolant Mixer"], Ns) * ds;
+      return ss <= 0 ? 0 : Math.ceil(ss / xs - 1e-9)
     }
-    const SI = "baf2Water",
-      HI = "baf2WaterRequest"
+    const es = "baf2Water",
+      Rs = "baf2WaterRequest"
   },
-  40211: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => WI
+  40224: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs
     });
-    const WI = {
+    const fs = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1128,35 +1128,35 @@ export const modules = {
       }
     }
   },
-  41606: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => vI,
-      f: () => bI,
-      h: () => kI
+  41669: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => bs,
+      g: () => us,
+      h: () => ps
     });
-    var WI = sI(11309),
-      QI = sI(11334),
-      TI = sI(11381),
-      eI = sI(41612),
-      gI = sI(11374);
-    const MI = (0, eI.R)("pipe"),
-      OI = (0, eI.R)("tank"),
-      lI = (0, eI.R)("port"),
-      AI = "Reactor Port";
+    var fs = xs(11351),
+      Bs = xs(11372),
+      Gs = xs(11425),
+      Ys = xs(41677),
+      Xs = xs(11423);
+    const rs = (0, Ys.R)("pipe"),
+      Es = (0, Ys.R)("tank"),
+      qs = (0, Ys.R)("port"),
+      Ns = "Reactor Port";
 
-    function cI(II, RI, sI) {
-      const WI = new Set([TI.g, TI.c, AI, ...RI, ...sI, ...II ? [eI.m] : []]);
+    function Ks(ss, ds, xs) {
+      const fs = new Set([Gs.f, Gs.c, Ns, ...ds, ...xs, ...ss ? [Ys.l] : []]);
       return {
-        makers: new Set(RI),
-        roots: WI
+        makers: new Set(ds),
+        roots: fs
       }
     }
-    const zI = {
-        water: cI(!0, ["Condenser"], ["Centrifuge", "Synthesizer", eI.e]),
-        cryo: cI(!1, [eI.e], [])
+    const ws = {
+        water: Ks(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Ys.e]),
+        cryo: Ks(!1, [Ys.e], [])
       },
-      JI = new Set([...zI.water.roots, ...zI.cryo.roots]),
-      qI = {
+      Ls = new Set([...ws.water.roots, ...ws.cryo.roots]),
+      Vs = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -1164,120 +1164,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      XI = QI.d.map((II => qI[II])),
-      wI = XI.map((II => {
-        let [RI, sI, WI] = II;
-        return eI.w.findIndex((II => {
-          let [QI, TI, eI] = II;
-          return QI === RI && TI === sI && eI === WI
+      Fs = Bs.f.map((ss => Vs[ss])),
+      is = Fs.map((ss => {
+        let [ds, xs, fs] = ss;
+        return Ys.y.findIndex((ss => {
+          let [Bs, Gs, Ys] = ss;
+          return Bs === ds && Gs === xs && Ys === fs
         }))
       }));
 
-    function EI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const sI = WI.l[II],
-        QI = null === sI || void 0 === sI ? void 0 : sI.meta.rootName,
-        cI = zI[RI];
-      if (!QI || !cI.roots.has(QI)) return null;
-      if ((0, TI.j)(QI)) return (0, eI.O)(sI.name) === RI ? MI : null;
-      if (QI === eI.m) return OI;
-      if (QI === AI) return sI.name.endsWith("|Water") ? lI : null;
-      const [JI, qI] = gI.f[(sI.meta.rot || 1) - 1];
-      return (0, eI.R)(cI.makers.has(QI) ? "maker" : "user", [-JI, 0, -qI])
+    function Os(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const xs = fs.f[ss],
+        Bs = null === xs || void 0 === xs ? void 0 : xs.meta.rootName,
+        Ks = ws[ds];
+      if (!Bs || !Ks.roots.has(Bs)) return null;
+      if ((0, Gs.n)(Bs)) return (0, Ys.N)(xs.name) === ds ? rs : null;
+      if (Bs === Ys.l) return Es;
+      if (Bs === Ns) return xs.name.endsWith("|Water") ? qs : null;
+      const [Ls, Vs] = Xs.e[(xs.meta.rot || 1) - 1];
+      return (0, Ys.R)(Ks.makers.has(Bs) ? "maker" : "user", [-Ls, 0, -Vs])
     }
 
-    function kI(II, RI, sI, QI) {
-      let TI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function ps(ss, ds, xs, Bs) {
+      let Gs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: gI
-      } = zI[TI];
-      return XI.some(((OI, lI) => {
-        var AI, cI;
-        let [zI, JI, qI] = OI;
-        const XI = II(RI + zI, sI + JI, QI + qI),
-          kI = EI(XI, TI);
-        return null !== kI && gI.has(null !== (AI = null === (cI = WI.l[XI]) || void 0 === cI ? void 0 : cI.meta.rootName) && void 0 !== AI ? AI : "") && !(0, eI.T)(MI, kI, wI[lI])
+        makers: Xs
+      } = ws[Gs];
+      return Fs.some(((Es, qs) => {
+        var Ns, Ks;
+        let [ws, Ls, Vs] = Es;
+        const Fs = ss(ds + ws, xs + Ls, Bs + Vs),
+          ps = Os(Fs, Gs);
+        return null !== ps && Xs.has(null !== (Ns = null === (Ks = fs.f[Fs]) || void 0 === Ks ? void 0 : Ks.meta.rootName) && void 0 !== Ns ? Ns : "") && !(0, Ys.T)(rs, ps, is[qs])
       }))
     }
 
-    function bI(II) {
-      const RI = WI.l[II];
-      return RI ? (0, eI.O)(RI.name) : null
+    function us(ss) {
+      const ds = fs.f[ss];
+      return ds ? (0, Ys.N)(ds.name) : null
     }
-    let xI = null;
+    let gs = null;
 
-    function SI(II) {
-      if (!xI) {
-        xI = new Map;
-        for (const II of ["water", "cryo"])
-          for (let RI = 0; RI < 64; RI++)
-            for (const sI of [!1, !0]) xI.set((0, TI.n)(II, RI, sI), {
-              Sz: II,
-              mask: RI,
-              full: sI
+    function es(ss) {
+      if (!gs) {
+        gs = new Map;
+        for (const ss of ["water", "cryo"])
+          for (let ds = 0; ds < 64; ds++)
+            for (const xs of [!1, !0]) gs.set((0, Gs.o)(ss, ds, xs), {
+              UN: ss,
+              mask: ds,
+              full: xs
             })
       }
-      return xI.get(II)
+      return gs.get(ss)
     }
-    const HI = new Map(Array.from({
-      length: TI.i + 1
-    }, ((II, RI) => [(0, TI.q)(RI), RI])));
+    const Rs = new Map(Array.from({
+      length: Gs.j + 1
+    }, ((ss, ds) => [(0, Gs.r)(ds), ds])));
 
-    function pI(II, RI, sI, QI, TI, eI) {
-      return XI.some(((gI, MI) => {
-        var OI, lI, AI;
-        let [cI, zI, JI] = gI;
-        if (0 === (eI >> MI & 1)) return !1;
-        const qI = null !== (OI = null === (lI = WI.l[II(RI + cI, sI + zI, QI + JI)]) || void 0 === lI ? void 0 : lI.name) && void 0 !== OI ? OI : "",
-          XI = SI(qI);
-        return XI ? XI.Sz === TI && XI.full : (null !== (AI = function(II) {
-          var RI;
-          return null !== (RI = HI.get(II)) && void 0 !== RI ? RI : null
-        }(qI)) && void 0 !== AI ? AI : 0) > 0
+    function Ss(ss, ds, xs, Bs, Gs, Ys) {
+      return Fs.some(((Xs, rs) => {
+        var Es, qs, Ns;
+        let [Ks, ws, Ls] = Xs;
+        if (0 === (Ys >> rs & 1)) return !1;
+        const Vs = null !== (Es = null === (qs = fs.f[ss(ds + Ks, xs + ws, Bs + Ls)]) || void 0 === qs ? void 0 : qs.name) && void 0 !== Es ? Es : "",
+          Fs = es(Vs);
+        return Fs ? Fs.UN === Gs && Fs.full : (null !== (Ns = function(ss) {
+          var ds;
+          return null !== (ds = Rs.get(ss)) && void 0 !== ds ? ds : null
+        }(Vs)) && void 0 !== Ns ? Ns : 0) > 0
       }))
     }
-    class vI {
+    class bs {
       constructor() {
-        this.reshapeOffsets = XI
+        this.reshapeOffsets = Fs
       }
-      handles(II) {
-        return null !== bI(II)
+      handles(ss) {
+        return null !== us(ss)
       }
-      affects(II) {
-        var RI, sI;
-        return JI.has(null !== (RI = null === (sI = WI.l[II]) || void 0 === sI ? void 0 : sI.meta.rootName) && void 0 !== RI ? RI : "")
+      affects(ss) {
+        var ds, xs;
+        return Ls.has(null !== (ds = null === (xs = fs.f[ss]) || void 0 === xs ? void 0 : xs.meta.rootName) && void 0 !== ds ? ds : "")
       }
-      placedBy(II) {
-        var RI;
-        return (null === (RI = WI.l[II]) || void 0 === RI ? void 0 : RI.meta.rootName) === TI.c ? TI.g : null
+      placedBy(ss) {
+        var ds;
+        return (null === (ds = fs.f[ss]) || void 0 === ds ? void 0 : ds.meta.rootName) === Gs.c ? Gs.f : null
       }
-      shape(II, RI, sI, QI, gI, OI) {
-        var lI, AI, cI;
-        const zI = null !== (lI = null === (AI = WI.l[gI]) || void 0 === AI ? void 0 : AI.name) && void 0 !== lI ? lI : "",
-          JI = OI || zI !== TI.g ? null !== (cI = (0, eI.O)(zI)) && void 0 !== cI ? cI : "water" : function(II, RI, sI, WI) {
-            return XI.some(((QI, TI) => {
-              let [gI, OI, lI] = QI;
-              const AI = EI(II(RI + gI, sI + OI, WI + lI), "cryo");
-              return null !== AI && "port" !== AI.kind && (0, eI.T)(MI, AI, wI[TI])
+      shape(ss, ds, xs, Bs, Xs, Es) {
+        var qs, Ns, Ks;
+        const ws = null !== (qs = null === (Ns = fs.f[Xs]) || void 0 === Ns ? void 0 : Ns.name) && void 0 !== qs ? qs : "",
+          Ls = Es || ws !== Gs.f ? null !== (Ks = (0, Ys.N)(ws)) && void 0 !== Ks ? Ks : "water" : function(ss, ds, xs, fs) {
+            return Fs.some(((Bs, Gs) => {
+              let [Xs, Es, qs] = Bs;
+              const Ns = Os(ss(ds + Xs, xs + Es, fs + qs), "cryo");
+              return null !== Ns && "port" !== Ns.kind && (0, Ys.T)(rs, Ns, is[Gs])
             })) ? "cryo" : "water"
-          }(II, RI, sI, QI),
-          qI = function(II, RI, sI, WI) {
-            let QI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              TI = 0;
-            return XI.forEach(((gI, OI) => {
-              let [lI, AI, cI] = gI;
-              const zI = EI(II(RI + lI, sI + AI, WI + cI), QI);
-              zI && (0, eI.T)(MI, zI, wI[OI]) && (TI |= 1 << OI)
-            })), TI
-          }(II, RI, sI, QI, JI),
-          kI = OI ? function(II) {
-            var RI;
-            return !0 === (null === (RI = SI(II)) || void 0 === RI ? void 0 : RI.full)
-          }(zI) : pI(II, RI, sI, QI, JI, qI);
-        return (0, WI.p)((0, TI.n)(JI, qI, kI))
+          }(ss, ds, xs, Bs),
+          Vs = function(ss, ds, xs, fs) {
+            let Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              Gs = 0;
+            return Fs.forEach(((Xs, Es) => {
+              let [qs, Ns, Ks] = Xs;
+              const ws = Os(ss(ds + qs, xs + Ns, fs + Ks), Bs);
+              ws && (0, Ys.T)(rs, ws, is[Es]) && (Gs |= 1 << Es)
+            })), Gs
+          }(ss, ds, xs, Bs, Ls),
+          ps = Es ? function(ss) {
+            var ds;
+            return !0 === (null === (ds = es(ss)) || void 0 === ds ? void 0 : ds.full)
+          }(ws) : Ss(ss, ds, xs, Bs, Ls, Vs);
+        return (0, fs.j)((0, Gs.o)(Ls, Vs, ps))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

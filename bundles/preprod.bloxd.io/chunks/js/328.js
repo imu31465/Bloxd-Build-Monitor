@@ -1,156 +1,157 @@
-/*! For license information please see 0vgmun.328.259ccbbe.chunk.js.LICENSE.txt */
+/*! For license information please see d74n7s.328.5806c887.chunk.js.LICENSE.txt */
 export const id = 328;
 export const ids = [328];
 export const modules = {
-  44137: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => je,
-      h: () => ne,
-      l: () => OM
+  44239: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => TB,
+      c: () => yB,
+      e: () => ZB,
+      f: () => NY
     });
-    var WI, QI = Object.defineProperty,
-      TI = (II, RI, sI) => ((II, RI, sI) => RI in II ? QI(II, RI, {
+    var fs, Bs = Object.defineProperty,
+      Gs = (ss, ds, xs) => ((ss, ds, xs) => ds in ss ? Bs(ss, ds, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: sI
-      }) : II[RI] = sI)(II, "symbol" !== typeof RI ? RI + "" : RI, sI),
-      eI = Object.defineProperty,
-      gI = (II, RI, sI) => ((II, RI, sI) => RI in II ? eI(II, RI, {
+        value: xs
+      }) : ss[ds] = xs)(ss, "symbol" !== typeof ds ? ds + "" : ds, xs),
+      Ys = Object.defineProperty,
+      Xs = (ss, ds, xs) => ((ss, ds, xs) => ds in ss ? Ys(ss, ds, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: sI
-      }) : II[RI] = sI)(II, "symbol" !== typeof RI ? RI + "" : RI, sI),
-      MI = (II => (II[II.Document = 0] = "Document", II[II.DocumentType = 1] = "DocumentType", II[II.Element = 2] = "Element", II[II.Text = 3] = "Text", II[II.CDATA = 4] = "CDATA", II[II.Comment = 5] = "Comment", II))(MI || {});
-    const OI = {
+        value: xs
+      }) : ss[ds] = xs)(ss, "symbol" !== typeof ds ? ds + "" : ds, xs),
+      rs = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(rs || {});
+    const Es = {
         Node: ["childNodes", "parentNode", "parentElement", "textContent", "ownerDocument", "firstChild", "lastChild", "nextSibling", "previousSibling"],
         ShadowRoot: ["host", "styleSheets"],
         Element: ["shadowRoot", "querySelector", "querySelectorAll"],
         MutationObserver: []
       },
-      lI = {
+      qs = {
         Node: ["contains", "getRootNode"],
         ShadowRoot: ["getSelection"],
         Element: [],
         MutationObserver: ["constructor"]
       },
-      AI = {},
-      cI = {};
+      Ns = {},
+      Ks = {};
 
-    function zI(II) {
-      if (AI[II]) return AI[II];
-      const RI = globalThis[II],
-        sI = RI.prototype,
-        WI = II in OI ? OI[II] : void 0,
-        QI = Boolean(WI && WI.every((II => {
-          var RI, WI;
-          return Boolean(null == (WI = null == (RI = Object.getOwnPropertyDescriptor(sI, II)) ? void 0 : RI.get) ? void 0 : WI.toString().includes("[native code]"))
+    function ws(ss) {
+      if (Ns[ss]) return Ns[ss];
+      const ds = globalThis[ss],
+        xs = ds.prototype,
+        fs = ss in Es ? Es[ss] : void 0,
+        Bs = Boolean(fs && fs.every((ss => {
+          var ds, fs;
+          return Boolean(null == (fs = null == (ds = Object.getOwnPropertyDescriptor(xs, ss)) ? void 0 : ds.get) ? void 0 : fs.toString().includes("[native code]"))
         }))),
-        TI = II in lI ? lI[II] : void 0,
-        eI = Boolean(TI && TI.every((II => {
-          var RI;
-          return "function" === typeof sI[II] && (null == (RI = sI[II]) ? void 0 : RI.toString().includes("[native code]"))
+        Gs = ss in qs ? qs[ss] : void 0,
+        Ys = Boolean(Gs && Gs.every((ss => {
+          var ds;
+          return "function" === typeof xs[ss] && (null == (ds = xs[ss]) ? void 0 : ds.toString().includes("[native code]"))
         })));
-      if (QI && eI && !globalThis.Zone) return AI[II] = RI.prototype, RI.prototype;
+      if (Bs && Ys && !globalThis.Zone) return Ns[ss] = ds.prototype, ds.prototype;
       try {
-        const WI = document.createElement("iframe");
-        WI.style.display = "none", document.body.appendChild(WI);
-        const QI = WI.contentWindow;
-        if (!QI) return RI.prototype;
-        const TI = QI[II].prototype;
-        if (!TI) return WI.remove(), sI;
-        const eI = navigator.userAgent;
-        return eI.includes("Safari") && !eI.includes("Chrome") ? (WI.classList.add("rr-block"), WI.setAttribute("__rrwebUntaintedMutationObserver", ""), cI[II] = () => WI.remove()) : WI.remove(), AI[II] = TI
+        const fs = document.createElement("iframe");
+        fs.style.display = "none", document.body.appendChild(fs);
+        const Bs = fs.contentWindow;
+        if (!Bs) return ds.prototype;
+        const Gs = Bs[ss].prototype;
+        if (!Gs) return fs.remove(), xs;
+        const Ys = navigator.userAgent;
+        return Ys.includes("Safari") && !Ys.includes("Chrome") ? (fs.classList.add("rr-block"), fs.setAttribute("__rrwebUntaintedMutationObserver", ""), Ks[ss] = () => fs.remove()) : fs.remove(), Ns[ss] = Gs
       } catch {
-        return sI
+        return xs
       }
     }
-    const JI = {};
+    const Ls = {};
 
-    function qI(II, RI, sI) {
-      var WI, QI;
-      const TI = null == (WI = JI[II]) ? void 0 : WI[sI];
-      if (TI) return TI.call(RI);
-      const eI = zI(II),
-        gI = null == (QI = Object.getOwnPropertyDescriptor(eI, sI)) ? void 0 : QI.get;
-      return gI ? ((JI[II] || (JI[II] = {}))[sI] = gI, gI.call(RI)) : RI[sI]
+    function Vs(ss, ds, xs) {
+      var fs, Bs;
+      const Gs = null == (fs = Ls[ss]) ? void 0 : fs[xs];
+      if (Gs) return Gs.call(ds);
+      const Ys = ws(ss),
+        Xs = null == (Bs = Object.getOwnPropertyDescriptor(Ys, xs)) ? void 0 : Bs.get;
+      return Xs ? ((Ls[ss] || (Ls[ss] = {}))[xs] = Xs, Xs.call(ds)) : ds[xs]
     }
-    const XI = {};
+    const Fs = {};
 
-    function wI(II, RI, sI) {
-      const WI = `${II}.${String(sI)}`;
-      if (XI[WI]) return XI[WI].bind(RI);
-      const QI = zI(II)[sI];
-      return "function" !== typeof QI ? RI[sI] : (XI[WI] = QI, QI.bind(RI))
+    function is(ss, ds, xs) {
+      const fs = `${ss}.${String(xs)}`;
+      if (Fs[fs]) return Fs[fs].bind(ds);
+      const Bs = ws(ss)[xs];
+      return "function" !== typeof Bs ? ds[xs] : (Fs[fs] = Bs, Bs.bind(ds))
     }
-    let EI = Date.now;
-    /[1-9][0-9]{12}/.test(Date.now().toString()) || (EI = () => (new Date).getTime());
-    const kI = {
-      ownerDocument: function(II) {
-        return qI("Node", II, "ownerDocument")
+    let Os = Date.now;
+    /[1-9][0-9]{12}/.test(Date.now().toString()) || (Os = () => (new Date).getTime());
+    const ps = {
+      ownerDocument: function(ss) {
+        return Vs("Node", ss, "ownerDocument")
       },
-      childNodes: function(II) {
-        return qI("Node", II, "childNodes")
+      childNodes: function(ss) {
+        return Vs("Node", ss, "childNodes")
       },
-      parentNode: function(II) {
-        return qI("Node", II, "parentNode")
+      parentNode: function(ss) {
+        return Vs("Node", ss, "parentNode")
       },
-      parentElement: function(II) {
-        return qI("Node", II, "parentElement")
+      parentElement: function(ss) {
+        return Vs("Node", ss, "parentElement")
       },
-      textContent: function(II) {
-        return qI("Node", II, "textContent")
+      textContent: function(ss) {
+        return Vs("Node", ss, "textContent")
       },
-      firstChild: function(II) {
-        return qI("Node", II, "firstChild")
+      firstChild: function(ss) {
+        return Vs("Node", ss, "firstChild")
       },
-      lastChild: function(II) {
-        return qI("Node", II, "lastChild")
+      lastChild: function(ss) {
+        return Vs("Node", ss, "lastChild")
       },
-      nextSibling: function(II) {
-        return qI("Node", II, "nextSibling")
+      nextSibling: function(ss) {
+        return Vs("Node", ss, "nextSibling")
       },
-      previousSibling: function(II) {
-        return qI("Node", II, "previousSibling")
+      previousSibling: function(ss) {
+        return Vs("Node", ss, "previousSibling")
       },
-      contains: function(II, RI) {
-        return wI("Node", II, "contains")(RI)
+      contains: function(ss, ds) {
+        return is("Node", ss, "contains")(ds)
       },
-      getRootNode: function(II) {
-        return wI("Node", II, "getRootNode")()
+      getRootNode: function(ss) {
+        return is("Node", ss, "getRootNode")()
       },
-      host: function(II) {
-        return II && "host" in II ? qI("ShadowRoot", II, "host") : null
+      host: function(ss) {
+        return ss && "host" in ss ? Vs("ShadowRoot", ss, "host") : null
       },
-      styleSheets: function(II) {
-        return II.styleSheets
+      styleSheets: function(ss) {
+        return ss.styleSheets
       },
-      shadowRoot: function(II) {
-        return II && "shadowRoot" in II ? qI("Element", II, "shadowRoot") : null
+      shadowRoot: function(ss) {
+        return ss && "shadowRoot" in ss ? Vs("Element", ss, "shadowRoot") : null
       },
-      querySelector: function(II, RI) {
-        return qI("Element", II, "querySelector")(RI)
+      querySelector: function(ss, ds) {
+        return Vs("Element", ss, "querySelector")(ds)
       },
-      querySelectorAll: function(II, RI) {
-        return qI("Element", II, "querySelectorAll")(RI)
+      querySelectorAll: function(ss, ds) {
+        return Vs("Element", ss, "querySelectorAll")(ds)
       },
-      nowTimestamp: EI,
+      nowTimestamp: Os,
       mutationObserverCtor: function() {
-        return [zI("MutationObserver").constructor, cI.MutationObserver ?? (() => {})]
+        return [ws("MutationObserver").constructor, Ks.MutationObserver ?? (() => {})]
       },
-      patch: function(II, RI, sI) {
+      patch: function(ss, ds, xs) {
         try {
-          if (!(RI in II)) return () => {};
-          const WI = II[RI],
-            QI = sI(WI);
-          return "function" === typeof QI && (QI.prototype = QI.prototype || {}, Object.defineProperties(QI, {
+          if (!(ds in ss)) return () => {};
+          const fs = ss[ds],
+            Bs = xs(fs);
+          return "function" === typeof Bs && (Bs.prototype = Bs.prototype || {}, Object.defineProperties(Bs, {
             __rrweb_original__: {
               enumerable: !1,
-              value: WI
+              value: fs
             }
-          })), II[RI] = QI, () => {
-            II[RI] = WI
+          })), ss[ds] = Bs, () => {
+            ss[ds] = fs
           }
         } catch {
           return () => {}
@@ -158,548 +159,548 @@ export const modules = {
       }
     };
 
-    function bI(II) {
-      return II.nodeType === II.ELEMENT_NODE
+    function us(ss) {
+      return ss.nodeType === ss.ELEMENT_NODE
     }
 
-    function xI(II) {
-      const RI = II && "host" in II && "mode" in II && kI.host(II) || null;
-      return Boolean(RI && "shadowRoot" in RI && kI.shadowRoot(RI) === II)
+    function gs(ss) {
+      const ds = ss && "host" in ss && "mode" in ss && ps.host(ss) || null;
+      return Boolean(ds && "shadowRoot" in ds && ps.shadowRoot(ds) === ss)
     }
 
-    function SI(II) {
-      return "[object ShadowRoot]" === Object.prototype.toString.call(II)
+    function es(ss) {
+      return "[object ShadowRoot]" === Object.prototype.toString.call(ss)
     }
 
-    function HI(II) {
+    function Rs(ss) {
       try {
-        const sI = II.rules || II.cssRules;
-        if (!sI) return null;
-        let WI = II.href;
-        !WI && II.ownerNode && (WI = II.ownerNode.baseURI);
-        const QI = Array.from(sI, (II => pI(II, WI))).join("");
-        return (RI = QI).includes(" background-clip: text;") && !RI.includes(" -webkit-background-clip: text;") && (RI = RI.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), RI
-      } catch (sI) {
+        const xs = ss.rules || ss.cssRules;
+        if (!xs) return null;
+        let fs = ss.href;
+        !fs && ss.ownerNode && (fs = ss.ownerNode.baseURI);
+        const Bs = Array.from(xs, (ss => Ss(ss, fs))).join("");
+        return (ds = Bs).includes(" background-clip: text;") && !ds.includes(" -webkit-background-clip: text;") && (ds = ds.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), ds
+      } catch (xs) {
         return null
       }
-      var RI
+      var ds
     }
 
-    function pI(II, RI) {
-      if (function(II) {
-          return "styleSheet" in II
-        }(II)) {
-        let RI;
+    function Ss(ss, ds) {
+      if (function(ss) {
+          return "styleSheet" in ss
+        }(ss)) {
+        let ds;
         try {
-          RI = HI(II.styleSheet) || function(II) {
+          ds = Rs(ss.styleSheet) || function(ss) {
             const {
-              cssText: RI
-            } = II;
-            if (RI.split('"').length < 3) return RI;
-            const sI = ["@import", `url(${JSON.stringify(II.href)})`];
-            return "" === II.layerName ? sI.push("layer") : II.layerName && sI.push(`layer(${II.layerName})`), II.supportsText && sI.push(`supports(${II.supportsText})`), II.media.length && sI.push(II.media.mediaText), sI.join(" ") + ";"
-          }(II)
-        } catch (sI) {
-          RI = II.cssText
+              cssText: ds
+            } = ss;
+            if (ds.split('"').length < 3) return ds;
+            const xs = ["@import", `url(${JSON.stringify(ss.href)})`];
+            return "" === ss.layerName ? xs.push("layer") : ss.layerName && xs.push(`layer(${ss.layerName})`), ss.supportsText && xs.push(`supports(${ss.supportsText})`), ss.media.length && xs.push(ss.media.mediaText), xs.join(" ") + ";"
+          }(ss)
+        } catch (xs) {
+          ds = ss.cssText
         }
-        return II.styleSheet.href ? mI(RI, II.styleSheet.href) : RI
+        return ss.styleSheet.href ? zs(ds, ss.styleSheet.href) : ds
       } {
-        let sI = II.cssText;
-        return function(II) {
-          return "selectorText" in II
-        }(II) && II.selectorText.includes(":") && (sI = function(II) {
-          const RI = /(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm;
-          return II.replace(RI, "$1\\$2")
-        }(sI)), RI ? mI(sI, RI) : sI
+        let xs = ss.cssText;
+        return function(ss) {
+          return "selectorText" in ss
+        }(ss) && ss.selectorText.includes(":") && (xs = function(ss) {
+          const ds = /(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm;
+          return ss.replace(ds, "$1\\$2")
+        }(xs)), ds ? zs(xs, ds) : xs
       }
     }
-    class vI {
+    class bs {
       constructor() {
-        gI(this, "idNodeMap", new Map), gI(this, "nodeMetaMap", new WeakMap)
+        Xs(this, "idNodeMap", new Map), Xs(this, "nodeMetaMap", new WeakMap)
       }
-      getId(II) {
-        var RI;
-        if (!II) return -1;
-        return (null == (RI = this.getMeta(II)) ? void 0 : RI.id) ?? -1
+      getId(ss) {
+        var ds;
+        if (!ss) return -1;
+        return (null == (ds = this.getMeta(ss)) ? void 0 : ds.id) ?? -1
       }
-      mTI(II) {
-        return this.idNodeMap.get(II) || null
+      dGs(ss) {
+        return this.idNodeMap.get(ss) || null
       }
       getIds() {
         return Array.from(this.idNodeMap.keys())
       }
-      getMeta(II) {
-        return this.nodeMetaMap.get(II) || null
+      getMeta(ss) {
+        return this.nodeMetaMap.get(ss) || null
       }
-      removeNodeFromMap(II) {
-        const RI = this.getId(II);
-        this.idNodeMap.delete(RI), II.childNodes && II.childNodes.forEach((II => this.removeNodeFromMap(II)))
+      removeNodeFromMap(ss) {
+        const ds = this.getId(ss);
+        this.idNodeMap.delete(ds), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
       }
-      has(II) {
-        return this.idNodeMap.has(II)
+      has(ss) {
+        return this.idNodeMap.has(ss)
       }
-      hasNode(II) {
-        return this.nodeMetaMap.has(II)
+      hasNode(ss) {
+        return this.nodeMetaMap.has(ss)
       }
-      add(II, RI) {
-        const sI = RI.id;
-        this.idNodeMap.set(sI, II), this.nodeMetaMap.set(II, RI)
+      add(ss, ds) {
+        const xs = ds.id;
+        this.idNodeMap.set(xs, ss), this.nodeMetaMap.set(ss, ds)
       }
-      replace(II, RI) {
-        const sI = this.mTI(II);
-        if (sI) {
-          const II = this.nodeMetaMap.get(sI);
-          II && this.nodeMetaMap.set(RI, II)
+      replace(ss, ds) {
+        const xs = this.dGs(ss);
+        if (xs) {
+          const ss = this.nodeMetaMap.get(xs);
+          ss && this.nodeMetaMap.set(ds, ss)
         }
-        this.idNodeMap.set(II, RI)
+        this.idNodeMap.set(ss, ds)
       }
       reset() {
         this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
       }
     }
 
-    function KI() {
-      return new vI
+    function Ws() {
+      return new bs
     }
 
-    function rI(II) {
+    function cs(ss) {
       let {
-        element: RI,
-        maskInputOptions: sI,
-        tagName: WI,
-        type: QI,
-        value: TI,
-        maskInputFn: eI
-      } = II, gI = TI || "";
-      const MI = QI && dI(QI);
-      return (sI[WI.toLowerCase()] || MI && sI[MI]) && (gI = eI ? eI(gI, RI) : "*".repeat(gI.length)), gI
+        element: ds,
+        maskInputOptions: xs,
+        tagName: fs,
+        type: Bs,
+        value: Gs,
+        maskInputFn: Ys
+      } = ss, Xs = Gs || "";
+      const rs = Bs && Hs(Bs);
+      return (xs[fs.toLowerCase()] || rs && xs[rs]) && (Xs = Ys ? Ys(Xs, ds) : "*".repeat(Xs.length)), Xs
     }
 
-    function dI(II) {
-      return II.toLowerCase()
+    function Hs(ss) {
+      return ss.toLowerCase()
     }
-    const jI = "__rrweb_original__";
+    const vs = "__rrweb_original__";
 
-    function nI(II) {
-      const RI = II.type;
-      return II.hasAttribute("data-rr-is-password") ? "password" : RI ? dI(RI) : null
+    function Us(ss) {
+      const ds = ss.type;
+      return ss.hasAttribute("data-rr-is-password") ? "password" : ds ? Hs(ds) : null
     }
 
-    function ZI(II, RI) {
-      let sI;
+    function Ts(ss, ds) {
+      let xs;
       try {
-        sI = new URL(II, RI ?? window.location.href)
-      } catch (QI) {
+        xs = new URL(ss, ds ?? window.location.href)
+      } catch (Bs) {
         return null
       }
-      const WI = sI.pathname.match(/\.([0-9a-z]+)(?:$)/i);
-      return (null == WI ? void 0 : WI[1]) ?? null
+      const fs = xs.pathname.match(/\.([0-9a-z]+)(?:$)/i);
+      return (null == fs ? void 0 : fs[1]) ?? null
     }
-    const LI = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
-      CI = /^(?:[a-z+]+:)?\/\//i,
-      FI = /^www\..*/i,
-      iI = /^(data:)([^,]*),(.*)/i;
+    const ys = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
+      Zs = /^(?:[a-z+]+:)?\/\//i,
+      Cs = /^www\..*/i,
+      As = /^(data:)([^,]*),(.*)/i;
 
-    function mI(II, RI) {
-      return (II || "").replace(LI, ((II, sI, WI, QI, TI, eI) => {
-        const gI = WI || TI || eI,
-          MI = sI || QI || "";
-        if (!gI) return II;
-        if (CI.test(gI) || FI.test(gI)) return `url(${MI}${gI}${MI})`;
-        if (iI.test(gI)) return `url(${MI}${gI}${MI})`;
-        if ("/" === gI[0]) return `url(${MI}${function(II){let RI="";return RI=II.indexOf("//")>-1?II.split("/").slice(0,3).join("/"):II.split("/")[0],RI=RI.split("?")[0],RI}(RI)+gI}${MI})`;
-        const OI = gI.split("#")[0],
-          lI = gI.substring(OI.length),
-          AI = RI.split("#")[0].split("/"),
-          cI = OI.split("/");
-        AI.pop();
-        for (const RI of cI) "." !== RI && (".." === RI ? AI.pop() : AI.push(RI));
-        return `url(${MI}${AI.join("/")}${lI}${MI})`
+    function zs(ss, ds) {
+      return (ss || "").replace(ys, ((ss, xs, fs, Bs, Gs, Ys) => {
+        const Xs = fs || Gs || Ys,
+          rs = xs || Bs || "";
+        if (!Xs) return ss;
+        if (Zs.test(Xs) || Cs.test(Xs)) return `url(${rs}${Xs}${rs})`;
+        if (As.test(Xs)) return `url(${rs}${Xs}${rs})`;
+        if ("/" === Xs[0]) return `url(${rs}${function(ss){let ds="";return ds=ss.indexOf("//")>-1?ss.split("/").slice(0,3).join("/"):ss.split("/")[0],ds=ds.split("?")[0],ds}(ds)+Xs}${rs})`;
+        const Es = Xs.split("#")[0],
+          qs = Xs.substring(Es.length),
+          Ns = ds.split("#")[0].split("/"),
+          Ks = Es.split("/");
+        Ns.pop();
+        for (const ds of Ks) "." !== ds && (".." === ds ? Ns.pop() : Ns.push(ds));
+        return `url(${rs}${Ns.join("/")}${qs}${rs})`
       }))
     }
-    const VI = "(?:/\\*[^*]*\\*/)|[\\s;]",
-      DI = new RegExp(`${VI}|\\b(0)px?`, "g"),
-      BI = new RegExp(VI, "g");
+    const as = "(?:/\\*[^*]*\\*/)|[\\s;]",
+      ls = new RegExp(`${as}|\\b(0)px?`, "g"),
+      os = new RegExp(as, "g");
 
-    function tI(II) {
-      return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? II.replace(BI, "") : II.replace(DI, "$1")
+    function ms(ss) {
+      return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? ss.replace(os, "") : ss.replace(ls, "$1")
     }
 
-    function fI(II, RI) {
-      return function(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const WI = Array.from(RI.childNodes),
-          QI = [];
-        let TI = 0;
-        if (WI.length > 1 && II && "string" === typeof II) {
-          let RI = tI(II, sI);
-          const eI = RI.length / II.length;
-          for (let gI = 1; gI < WI.length; gI++)
-            if (WI[gI].textContent && "string" === typeof WI[gI].textContent) {
-              const MI = tI(WI[gI].textContent, sI),
-                OI = 100;
-              let lI = 3;
-              for (; lI < MI.length && (MI[lI].match(/[a-zA-Z0-9]/) || -1 !== MI.indexOf(MI.substring(0, lI), 1)); lI++);
-              for (; lI < MI.length; lI++) {
-                let AI = MI.substring(0, lI),
-                  cI = RI.split(AI),
-                  zI = -1;
-                if (2 === cI.length) zI = cI[0].length;
-                else if (cI.length > 2 && "" === cI[0] && "" !== WI[gI - 1].textContent) zI = RI.indexOf(AI, 1);
-                else if (1 === cI.length) {
-                  if (AI = AI.substring(0, AI.length - 1), cI = RI.split(AI), cI.length <= 1) return QI.push(II), QI;
-                  lI = OI + 1
-                } else lI === MI.length - 1 && (zI = RI.indexOf(AI));
-                if (cI.length >= 2 && lI > OI) {
-                  const II = WI[gI - 1].textContent;
-                  if (II && "string" === typeof II) {
-                    const sI = tI(II).length;
-                    zI = RI.indexOf(AI, sI)
-                  } - 1 === zI && (zI = cI[0].length)
+    function Is(ss, ds) {
+      return function(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const fs = Array.from(ds.childNodes),
+          Bs = [];
+        let Gs = 0;
+        if (fs.length > 1 && ss && "string" === typeof ss) {
+          let ds = ms(ss, xs);
+          const Ys = ds.length / ss.length;
+          for (let Xs = 1; Xs < fs.length; Xs++)
+            if (fs[Xs].textContent && "string" === typeof fs[Xs].textContent) {
+              const rs = ms(fs[Xs].textContent, xs),
+                Es = 100;
+              let qs = 3;
+              for (; qs < rs.length && (rs[qs].match(/[a-zA-Z0-9]/) || -1 !== rs.indexOf(rs.substring(0, qs), 1)); qs++);
+              for (; qs < rs.length; qs++) {
+                let Ns = rs.substring(0, qs),
+                  Ks = ds.split(Ns),
+                  ws = -1;
+                if (2 === Ks.length) ws = Ks[0].length;
+                else if (Ks.length > 2 && "" === Ks[0] && "" !== fs[Xs - 1].textContent) ws = ds.indexOf(Ns, 1);
+                else if (1 === Ks.length) {
+                  if (Ns = Ns.substring(0, Ns.length - 1), Ks = ds.split(Ns), Ks.length <= 1) return Bs.push(ss), Bs;
+                  qs = Es + 1
+                } else qs === rs.length - 1 && (ws = ds.indexOf(Ns));
+                if (Ks.length >= 2 && qs > Es) {
+                  const ss = fs[Xs - 1].textContent;
+                  if (ss && "string" === typeof ss) {
+                    const xs = ms(ss).length;
+                    ws = ds.indexOf(Ns, xs)
+                  } - 1 === ws && (ws = Ks[0].length)
                 }
-                if (-1 !== zI) {
-                  let gI = Math.floor(zI / eI);
-                  for (; gI > 0 && gI < II.length;) {
-                    if (TI += 1, TI > 50 * WI.length) return QI.push(II), QI;
-                    const MI = tI(II.substring(0, gI), sI);
-                    if (MI.length === zI) {
-                      QI.push(II.substring(0, gI)), II = II.substring(gI), RI = RI.substring(zI);
+                if (-1 !== ws) {
+                  let Xs = Math.floor(ws / Ys);
+                  for (; Xs > 0 && Xs < ss.length;) {
+                    if (Gs += 1, Gs > 50 * fs.length) return Bs.push(ss), Bs;
+                    const rs = ms(ss.substring(0, Xs), xs);
+                    if (rs.length === ws) {
+                      Bs.push(ss.substring(0, Xs)), ss = ss.substring(Xs), ds = ds.substring(ws);
                       break
                     }
-                    MI.length < zI ? gI += Math.max(1, Math.floor((zI - MI.length) / eI)) : gI -= Math.max(1, Math.floor((MI.length - zI) * eI))
+                    rs.length < ws ? Xs += Math.max(1, Math.floor((ws - rs.length) / Ys)) : Xs -= Math.max(1, Math.floor((rs.length - ws) * Ys))
                   }
                   break
                 }
               }
             }
         }
-        return QI.push(II), QI
-      }(II, RI).join("/* rr_split */")
+        return Bs.push(ss), Bs
+      }(ss, ds).join("/* rr_split */")
     }
-    let YI = 1;
-    const UI = new RegExp("[^a-z0-9-_:]");
+    let Qs = 1;
+    const ks = new RegExp("[^a-z0-9-_:]");
 
-    function GI() {
-      return YI++
+    function Ps() {
+      return Qs++
     }
-    let uI, NI;
-    const aI = /^[^ \t\n\r\u000c]+/,
-      oI = /^[, \t\n\r\u000c]+/;
-    const PI = new WeakMap;
+    let ns, Ms;
+    const ts = /^[^ \t\n\r\u000c]+/,
+      hs = /^[, \t\n\r\u000c]+/;
+    const Ds = new WeakMap;
 
-    function yI(II, RI) {
-      return RI && "" !== RI.trim() ? IR(II, RI) : RI
-    }
-
-    function hI(II) {
-      return Boolean("svg" === II.tagName || II.ownerSVGElement)
+    function sj(ss, ds) {
+      return ds && "" !== ds.trim() ? dj(ss, ds) : ds
     }
 
-    function IR(II, RI) {
-      let sI = PI.get(II);
-      if (sI || (sI = II.createElement("a"), PI.set(II, sI)), RI) {
-        if (RI.startsWith("blob:") || RI.startsWith("data:")) return RI
-      } else RI = "";
-      return sI.setAttribute("href", RI), sI.href
+    function jj(ss) {
+      return Boolean("svg" === ss.tagName || ss.ownerSVGElement)
     }
 
-    function RR(II, RI, sI, WI) {
-      return WI ? "src" === sI || "href" === sI && ("use" !== RI || "#" !== WI[0]) || "xlink:href" === sI && "#" !== WI[0] || "background" === sI && ["table", "td", "th"].includes(RI) ? yI(II, WI) : "srcset" === sI ? function(II, RI) {
-        if ("" === RI.trim()) return RI;
-        let sI = 0;
+    function dj(ss, ds) {
+      let xs = Ds.get(ss);
+      if (xs || (xs = ss.createElement("a"), Ds.set(ss, xs)), ds) {
+        if (ds.startsWith("blob:") || ds.startsWith("data:")) return ds
+      } else ds = "";
+      return xs.setAttribute("href", ds), xs.href
+    }
 
-        function WI(II) {
-          let WI;
-          const QI = II.exec(RI.substring(sI));
-          return QI ? (WI = QI[0], sI += WI.length, WI) : ""
+    function xj(ss, ds, xs, fs) {
+      return fs ? "src" === xs || "href" === xs && ("use" !== ds || "#" !== fs[0]) || "xlink:href" === xs && "#" !== fs[0] || "background" === xs && ["table", "td", "th"].includes(ds) ? sj(ss, fs) : "srcset" === xs ? function(ss, ds) {
+        if ("" === ds.trim()) return ds;
+        let xs = 0;
+
+        function fs(ss) {
+          let fs;
+          const Bs = ss.exec(ds.substring(xs));
+          return Bs ? (fs = Bs[0], xs += fs.length, fs) : ""
         }
-        const QI = [];
-        for (; WI(oI), !(sI >= RI.length);) {
-          let TI = WI(aI);
-          if ("," === TI.slice(-1)) TI = yI(II, TI.substring(0, TI.length - 1)), QI.push(TI);
+        const Bs = [];
+        for (; fs(hs), !(xs >= ds.length);) {
+          let Gs = fs(ts);
+          if ("," === Gs.slice(-1)) Gs = sj(ss, Gs.substring(0, Gs.length - 1)), Bs.push(Gs);
           else {
-            let WI = "";
-            TI = yI(II, TI);
-            let eI = !1;
+            let fs = "";
+            Gs = sj(ss, Gs);
+            let Ys = !1;
             for (;;) {
-              const II = RI.charAt(sI);
-              if ("" === II) {
-                QI.push((TI + WI).trim());
+              const ss = ds.charAt(xs);
+              if ("" === ss) {
+                Bs.push((Gs + fs).trim());
                 break
               }
-              if (eI) ")" === II && (eI = !1);
+              if (Ys) ")" === ss && (Ys = !1);
               else {
-                if ("," === II) {
-                  sI += 1, QI.push((TI + WI).trim());
+                if ("," === ss) {
+                  xs += 1, Bs.push((Gs + fs).trim());
                   break
                 }
-                "(" === II && (eI = !0)
+                "(" === ss && (Ys = !0)
               }
-              WI += II, sI += 1
+              fs += ss, xs += 1
             }
           }
         }
-        return QI.join(", ")
-      }(II, WI) : "style" === sI ? mI(WI, IR(II)) : "object" === RI && "data" === sI ? yI(II, WI) : WI : WI
+        return Bs.join(", ")
+      }(ss, fs) : "style" === xs ? zs(fs, dj(ss)) : "object" === ds && "data" === xs ? sj(ss, fs) : fs : fs
     }
 
-    function sR(II, RI, sI) {
-      return ["video", "audio"].includes(II) && "autoplay" === dI(RI)
+    function fj(ss, ds, xs) {
+      return ["video", "audio"].includes(ss) && "autoplay" === Hs(ds)
     }
 
-    function WR(II, RI, sI) {
-      if (!II) return !1;
-      if (II.nodeType !== II.ELEMENT_NODE) return !!sI && WR(kI.parentNode(II), RI, sI);
-      for (let WI = II.classList.length; WI--;) {
-        const sI = II.classList[WI];
-        if (RI.test(sI)) return !0
+    function Jj(ss, ds, xs) {
+      if (!ss) return !1;
+      if (ss.nodeType !== ss.ELEMENT_NODE) return !!xs && Jj(ps.parentNode(ss), ds, xs);
+      for (let fs = ss.classList.length; fs--;) {
+        const xs = ss.classList[fs];
+        if (ds.test(xs)) return !0
       }
-      return !!sI && WR(kI.parentNode(II), RI, sI)
+      return !!xs && Jj(ps.parentNode(ss), ds, xs)
     }
 
-    function QR(II, RI, sI, WI) {
-      let QI;
-      if (bI(II)) {
-        if (QI = II, !kI.childNodes(QI).length) return !1
+    function Bj(ss, ds, xs, fs) {
+      let Bs;
+      if (us(ss)) {
+        if (Bs = ss, !ps.childNodes(Bs).length) return !1
       } else {
-        if (null === kI.parentElement(II)) return !1;
-        QI = kI.parentElement(II)
+        if (null === ps.parentElement(ss)) return !1;
+        Bs = ps.parentElement(ss)
       }
       try {
-        if ("string" === typeof RI) {
-          if (WI) {
-            if (QI.closest(`.${RI}`)) return !0
-          } else if (QI.classList.contains(RI)) return !0
-        } else if (WR(QI, RI, WI)) return !0;
-        if (sI)
-          if (WI) {
-            if (QI.closest(sI)) return !0
-          } else if (QI.matches(sI)) return !0
-      } catch (TI) {}
+        if ("string" === typeof ds) {
+          if (fs) {
+            if (Bs.closest(`.${ds}`)) return !0
+          } else if (Bs.classList.contains(ds)) return !0
+        } else if (Jj(Bs, ds, fs)) return !0;
+        if (xs)
+          if (fs) {
+            if (Bs.closest(xs)) return !0
+          } else if (Bs.matches(xs)) return !0
+      } catch (Gs) {}
       return !1
     }
 
-    function TR(II, RI) {
+    function Gj(ss, ds) {
       const {
-        doc: sI,
-        mirror: WI,
-        blockClass: QI,
-        blockSelector: TI,
-        needsMask: eI,
-        inlineStylesheet: gI,
-        maskInputOptions: OI = {},
-        maskTextFn: lI,
-        maskInputFn: AI,
-        dataURLOptions: cI = {},
-        inlineImages: zI,
-        recordCanvas: JI,
-        keepIframeSrcFn: qI,
-        newlyAddedElement: XI = !1,
-        cssCaptured: wI = !1
-      } = RI, EI = function(II, RI) {
-        if (!RI.hasNode(II)) return;
-        const sI = RI.getId(II);
-        return 1 === sI ? void 0 : sI
-      }(sI, WI);
-      switch (II.nodeType) {
-        case II.DOCUMENT_NODE:
-          return "CSS1Compat" !== II.compatMode ? {
-            type: MI.Document,
+        doc: xs,
+        mirror: fs,
+        blockClass: Bs,
+        blockSelector: Gs,
+        needsMask: Ys,
+        inlineStylesheet: Xs,
+        maskInputOptions: Es = {},
+        maskTextFn: qs,
+        maskInputFn: Ns,
+        dataURLOptions: Ks = {},
+        inlineImages: ws,
+        recordCanvas: Ls,
+        keepIframeSrcFn: Vs,
+        newlyAddedElement: Fs = !1,
+        cssCaptured: is = !1
+      } = ds, Os = function(ss, ds) {
+        if (!ds.hasNode(ss)) return;
+        const xs = ds.getId(ss);
+        return 1 === xs ? void 0 : xs
+      }(xs, fs);
+      switch (ss.nodeType) {
+        case ss.DOCUMENT_NODE:
+          return "CSS1Compat" !== ss.compatMode ? {
+            type: rs.Document,
             childNodes: [],
-            compatMode: II.compatMode
+            compatMode: ss.compatMode
           } : {
-            type: MI.Document,
+            type: rs.Document,
             childNodes: []
           };
-        case II.DOCUMENT_TYPE_NODE:
+        case ss.DOCUMENT_TYPE_NODE:
           return {
-            type: MI.DocumentType, name: II.name, publicId: II.publicId, systemId: II.systemId, rootId: EI
+            type: rs.DocumentType, name: ss.name, publicId: ss.publicId, systemId: ss.systemId, rootId: Os
           };
-        case II.ELEMENT_NODE:
-          return function(II, RI) {
+        case ss.ELEMENT_NODE:
+          return function(ss, ds) {
             const {
-              doc: sI,
-              blockClass: WI,
-              blockSelector: QI,
-              inlineStylesheet: TI,
-              maskInputOptions: eI = {},
-              maskInputFn: gI,
-              dataURLOptions: OI = {},
-              inlineImages: lI,
-              recordCanvas: AI,
-              keepIframeSrcFn: cI,
-              newlyAddedElement: zI = !1,
-              rootId: JI
-            } = RI, qI = function(II, RI, sI) {
+              doc: xs,
+              blockClass: fs,
+              blockSelector: Bs,
+              inlineStylesheet: Gs,
+              maskInputOptions: Ys = {},
+              maskInputFn: Xs,
+              dataURLOptions: Es = {},
+              inlineImages: qs,
+              recordCanvas: Ns,
+              keepIframeSrcFn: Ks,
+              newlyAddedElement: ws = !1,
+              rootId: Ls
+            } = ds, Vs = function(ss, ds, xs) {
               try {
-                if ("string" === typeof RI) {
-                  if (II.classList.contains(RI)) return !0
+                if ("string" === typeof ds) {
+                  if (ss.classList.contains(ds)) return !0
                 } else
-                  for (let sI = II.classList.length; sI--;) {
-                    const WI = II.classList[sI];
-                    if (RI.test(WI)) return !0
+                  for (let xs = ss.classList.length; xs--;) {
+                    const fs = ss.classList[xs];
+                    if (ds.test(fs)) return !0
                   }
-                if (sI) return II.matches(sI)
-              } catch (WI) {}
+                if (xs) return ss.matches(xs)
+              } catch (fs) {}
               return !1
-            }(II, WI, QI), XI = function(II) {
-              if (II instanceof HTMLFormElement) return "form";
-              const RI = dI(II.tagName);
-              return UI.test(RI) ? "div" : RI
-            }(II);
-            let wI = {};
-            const EI = II.attributes.length;
-            for (let MI = 0; MI < EI; MI++) {
-              const RI = II.attributes[MI];
-              sR(XI, RI.name, RI.value) || (wI[RI.name] = RR(sI, XI, dI(RI.name), RI.value))
+            }(ss, fs, Bs), Fs = function(ss) {
+              if (ss instanceof HTMLFormElement) return "form";
+              const ds = Hs(ss.tagName);
+              return ks.test(ds) ? "div" : ds
+            }(ss);
+            let is = {};
+            const Os = ss.attributes.length;
+            for (let rs = 0; rs < Os; rs++) {
+              const ds = ss.attributes[rs];
+              fj(Fs, ds.name, ds.value) || (is[ds.name] = xj(xs, Fs, Hs(ds.name), ds.value))
             }
-            if ("link" === XI && TI) {
-              const RI = Array.from(sI.styleSheets).find((RI => RI.href === II.href));
-              let WI = null;
-              RI && (WI = HI(RI)), WI && (delete wI.rel, delete wI.href, wI._cssText = WI)
+            if ("link" === Fs && Gs) {
+              const ds = Array.from(xs.styleSheets).find((ds => ds.href === ss.href));
+              let fs = null;
+              ds && (fs = Rs(ds)), fs && (delete is.rel, delete is.href, is._cssText = fs)
             }
-            if ("style" === XI && II.sheet) {
-              let RI = HI(II.sheet);
-              RI && (II.childNodes.length > 1 && (RI = fI(RI, II)), wI._cssText = RI)
+            if ("style" === Fs && ss.sheet) {
+              let ds = Rs(ss.sheet);
+              ds && (ss.childNodes.length > 1 && (ds = Is(ds, ss)), is._cssText = ds)
             }
-            if (["input", "textarea", "select"].includes(XI)) {
-              const RI = II.value,
-                sI = II.checked;
-              "radio" !== wI.type && "checkbox" !== wI.type && "submit" !== wI.type && "button" !== wI.type && RI ? wI.value = rI({
-                element: II,
-                type: nI(II),
-                tagName: XI,
-                value: RI,
-                maskInputOptions: eI,
-                maskInputFn: gI
-              }) : sI && (wI.checked = sI)
+            if (["input", "textarea", "select"].includes(Fs)) {
+              const ds = ss.value,
+                xs = ss.checked;
+              "radio" !== is.type && "checkbox" !== is.type && "submit" !== is.type && "button" !== is.type && ds ? is.value = cs({
+                element: ss,
+                type: Us(ss),
+                tagName: Fs,
+                value: ds,
+                maskInputOptions: Ys,
+                maskInputFn: Xs
+              }) : xs && (is.checked = xs)
             }
-            "option" === XI && (II.selected && !eI.select ? wI.selected = !0 : delete wI.selected);
-            "dialog" === XI && II.open && (wI.rr_open_mode = II.matches("dialog:modal") ? "modal" : "non-modal");
-            if ("canvas" === XI && AI)
-              if ("2d" === II.__context)(function(II) {
-                const RI = II.getContext("2d");
-                if (!RI) return !0;
-                for (let sI = 0; sI < II.width; sI += 50)
-                  for (let WI = 0; WI < II.height; WI += 50) {
-                    const QI = RI.getImageData,
-                      TI = jI in QI ? QI[jI] : QI;
-                    if (new Uint32Array(TI.call(RI, sI, WI, Math.min(50, II.width - sI), Math.min(50, II.height - WI)).data.buffer).some((II => 0 !== II))) return !1
+            "option" === Fs && (ss.selected && !Ys.select ? is.selected = !0 : delete is.selected);
+            "dialog" === Fs && ss.open && (is.rr_open_mode = ss.matches("dialog:modal") ? "modal" : "non-modal");
+            if ("canvas" === Fs && Ns)
+              if ("2d" === ss.__context)(function(ss) {
+                const ds = ss.getContext("2d");
+                if (!ds) return !0;
+                for (let xs = 0; xs < ss.width; xs += 50)
+                  for (let fs = 0; fs < ss.height; fs += 50) {
+                    const Bs = ds.getImageData,
+                      Gs = vs in Bs ? Bs[vs] : Bs;
+                    if (new Uint32Array(Gs.call(ds, xs, fs, Math.min(50, ss.width - xs), Math.min(50, ss.height - fs)).data.buffer).some((ss => 0 !== ss))) return !1
                   }
                 return !0
-              })(II) || (wI.rr_dataURL = II.toDataURL(OI.type, OI.quality));
-              else if (!("__context" in II)) {
-              const RI = II.toDataURL(OI.type, OI.quality),
-                WI = sI.createElement("canvas");
-              WI.width = II.width, WI.height = II.height;
-              RI !== WI.toDataURL(OI.type, OI.quality) && (wI.rr_dataURL = RI)
+              })(ss) || (is.rr_dataURL = ss.toDataURL(Es.type, Es.quality));
+              else if (!("__context" in ss)) {
+              const ds = ss.toDataURL(Es.type, Es.quality),
+                fs = xs.createElement("canvas");
+              fs.width = ss.width, fs.height = ss.height;
+              ds !== fs.toDataURL(Es.type, Es.quality) && (is.rr_dataURL = ds)
             }
-            if ("img" === XI && lI) {
-              uI || (uI = sI.createElement("canvas"), NI = uI.getContext("2d"));
-              const RI = II,
-                WI = RI.currentSrc || RI.getAttribute("src") || "<unknown-src>",
-                QI = RI.crossOrigin,
-                TI = () => {
-                  RI.removeEventListener("load", TI);
+            if ("img" === Fs && qs) {
+              ns || (ns = xs.createElement("canvas"), Ms = ns.getContext("2d"));
+              const ds = ss,
+                fs = ds.currentSrc || ds.getAttribute("src") || "<unknown-src>",
+                Bs = ds.crossOrigin,
+                Gs = () => {
+                  ds.removeEventListener("load", Gs);
                   try {
-                    uI.width = RI.naturalWidth, uI.height = RI.naturalHeight, NI.drawImage(RI, 0, 0), wI.rr_dataURL = uI.toDataURL(OI.type, OI.quality)
-                  } catch (II) {
-                    if ("anonymous" !== RI.crossOrigin) return RI.crossOrigin = "anonymous", void(RI.complete && 0 !== RI.naturalWidth ? TI() : RI.addEventListener("load", TI));
-                    console.warn(`Cannot inline img src=${WI}! Error: ${II}`)
+                    ns.width = ds.naturalWidth, ns.height = ds.naturalHeight, Ms.drawImage(ds, 0, 0), is.rr_dataURL = ns.toDataURL(Es.type, Es.quality)
+                  } catch (ss) {
+                    if ("anonymous" !== ds.crossOrigin) return ds.crossOrigin = "anonymous", void(ds.complete && 0 !== ds.naturalWidth ? Gs() : ds.addEventListener("load", Gs));
+                    console.warn(`Cannot inline img src=${fs}! Error: ${ss}`)
                   }
-                  "anonymous" === RI.crossOrigin && (QI ? wI.crossOrigin = QI : RI.removeAttribute("crossorigin"))
+                  "anonymous" === ds.crossOrigin && (Bs ? is.crossOrigin = Bs : ds.removeAttribute("crossorigin"))
                 };
-              RI.complete && 0 !== RI.naturalWidth ? TI() : RI.addEventListener("load", TI)
+              ds.complete && 0 !== ds.naturalWidth ? Gs() : ds.addEventListener("load", Gs)
             }
-            if (["audio", "video"].includes(XI)) {
-              const RI = wI;
-              RI.rr_mediaState = II.paused ? "paused" : "played", RI.rr_mediaCurrentTime = II.currentTime, RI.rr_mediaPlaybackRate = II.playbackRate, RI.rr_mediaMuted = II.muted, RI.rr_mediaLoop = II.loop, RI.rr_mediaVolume = II.volume
+            if (["audio", "video"].includes(Fs)) {
+              const ds = is;
+              ds.rr_mediaState = ss.paused ? "paused" : "played", ds.rr_mediaCurrentTime = ss.currentTime, ds.rr_mediaPlaybackRate = ss.playbackRate, ds.rr_mediaMuted = ss.muted, ds.rr_mediaLoop = ss.loop, ds.rr_mediaVolume = ss.volume
             }
-            zI || (II.scrollLeft && (wI.rr_scrollLeft = II.scrollLeft), II.scrollTop && (wI.rr_scrollTop = II.scrollTop));
-            if (qI) {
+            ws || (ss.scrollLeft && (is.rr_scrollLeft = ss.scrollLeft), ss.scrollTop && (is.rr_scrollTop = ss.scrollTop));
+            if (Vs) {
               const {
-                width: RI,
-                height: sI
-              } = II.getBoundingClientRect();
-              wI = {
-                class: wI.class,
-                rr_width: `${RI}px`,
-                rr_height: `${sI}px`
+                width: ds,
+                height: xs
+              } = ss.getBoundingClientRect();
+              is = {
+                class: is.class,
+                rr_width: `${ds}px`,
+                rr_height: `${xs}px`
               }
             }
-            "iframe" !== XI || cI(wI.src) || (II.contentDocument || (wI.rr_src = wI.src), delete wI.src);
-            let kI;
+            "iframe" !== Fs || Ks(is.src) || (ss.contentDocument || (is.rr_src = is.src), delete is.src);
+            let ps;
             try {
-              customElements.get(XI) && (kI = !0)
-            } catch (bI) {}
+              customElements.get(Fs) && (ps = !0)
+            } catch (us) {}
             return {
-              type: MI.Element,
-              tagName: XI,
-              attributes: wI,
+              type: rs.Element,
+              tagName: Fs,
+              attributes: is,
               childNodes: [],
-              isSVG: hI(II) || void 0,
-              needBlock: qI,
-              rootId: JI,
-              isCustom: kI
+              isSVG: jj(ss) || void 0,
+              needBlock: Vs,
+              rootId: Ls,
+              isCustom: ps
             }
-          }(II, {
-            doc: sI,
-            blockClass: QI,
-            blockSelector: TI,
-            inlineStylesheet: gI,
-            maskInputOptions: OI,
-            maskInputFn: AI,
-            dataURLOptions: cI,
-            inlineImages: zI,
-            recordCanvas: JI,
-            keepIframeSrcFn: qI,
-            newlyAddedElement: XI,
-            rootId: EI
+          }(ss, {
+            doc: xs,
+            blockClass: Bs,
+            blockSelector: Gs,
+            inlineStylesheet: Xs,
+            maskInputOptions: Es,
+            maskInputFn: Ns,
+            dataURLOptions: Ks,
+            inlineImages: ws,
+            recordCanvas: Ls,
+            keepIframeSrcFn: Vs,
+            newlyAddedElement: Fs,
+            rootId: Os
           });
-        case II.TEXT_NODE:
-          return function(II, RI) {
+        case ss.TEXT_NODE:
+          return function(ss, ds) {
             const {
-              needsMask: sI,
-              maskTextFn: WI,
-              rootId: QI,
-              cssCaptured: TI
-            } = RI, eI = kI.parentNode(II), gI = eI && eI.tagName;
-            let OI = "";
-            const lI = "STYLE" === gI || void 0,
-              AI = "SCRIPT" === gI || void 0;
-            AI ? OI = "SCRIPT_PLACEHOLDER" : TI || (OI = kI.textContent(II), lI && OI && (OI = mI(OI, IR(RI.doc))));
-            !lI && !AI && OI && sI && (OI = WI ? WI(OI, kI.parentElement(II)) : OI.replace(/[\S]/g, "*"));
+              needsMask: xs,
+              maskTextFn: fs,
+              rootId: Bs,
+              cssCaptured: Gs
+            } = ds, Ys = ps.parentNode(ss), Xs = Ys && Ys.tagName;
+            let Es = "";
+            const qs = "STYLE" === Xs || void 0,
+              Ns = "SCRIPT" === Xs || void 0;
+            Ns ? Es = "SCRIPT_PLACEHOLDER" : Gs || (Es = ps.textContent(ss), qs && Es && (Es = zs(Es, dj(ds.doc))));
+            !qs && !Ns && Es && xs && (Es = fs ? fs(Es, ps.parentElement(ss)) : Es.replace(/[\S]/g, "*"));
             return {
-              type: MI.Text,
-              textContent: OI || "",
-              rootId: QI
+              type: rs.Text,
+              textContent: Es || "",
+              rootId: Bs
             }
-          }(II, {
-            doc: sI,
-            needsMask: eI,
-            maskTextFn: lI,
-            rootId: EI,
-            cssCaptured: wI
+          }(ss, {
+            doc: xs,
+            needsMask: Ys,
+            maskTextFn: qs,
+            rootId: Os,
+            cssCaptured: is
           });
-        case II.CDATA_SECTION_NODE:
+        case ss.CDATA_SECTION_NODE:
           return {
-            type: MI.CDATA, textContent: "", rootId: EI
+            type: rs.CDATA, textContent: "", rootId: Os
           };
-        case II.COMMENT_NODE:
+        case ss.COMMENT_NODE:
           return {
-            type: MI.Comment, textContent: kI.textContent(II) || "", rootId: EI
+            type: rs.Comment, textContent: ps.textContent(ss) || "", rootId: Os
           };
         default:
           return !1
       }
     }
 
-    function eR(II) {
-      return void 0 === II || null === II ? "" : II.toLowerCase()
+    function Yj(ss) {
+      return void 0 === ss || null === ss ? "" : ss.toLowerCase()
     }
 
-    function gR(II) {
-      return !0 === II || "all" === II ? {
+    function Xj(ss) {
+      return !0 === ss || "all" === ss ? {
         script: !0,
         comment: !0,
         headFavicon: !0,
@@ -708,383 +709,383 @@ export const modules = {
         headMetaRobots: !0,
         headMetaHttpEquiv: !0,
         headMetaVerification: !0,
-        headMetaAuthorship: "all" === II,
-        headMetaDescKeywords: "all" === II,
-        headTitleMutations: "all" === II
-      } : II || {}
+        headMetaAuthorship: "all" === ss,
+        headMetaDescKeywords: "all" === ss,
+        headTitleMutations: "all" === ss
+      } : ss || {}
     }
 
-    function MR(II, RI) {
+    function rj(ss, ds) {
       const {
-        doc: sI,
-        mirror: WI,
-        blockClass: QI,
-        blockSelector: TI,
-        maskTextClass: eI,
-        maskTextSelector: gI,
-        skipChild: OI = !1,
-        inlineStylesheet: lI = !0,
-        maskInputOptions: AI = {},
-        maskTextFn: cI,
-        maskInputFn: zI,
-        slimDOMOptions: JI,
-        dataURLOptions: qI = {},
-        inlineImages: XI = !1,
-        recordCanvas: wI = !1,
-        onSerialize: EI,
-        onIframeLoad: HI,
-        iframeLoadTimeout: pI = 5e3,
-        onStylesheetLoad: vI,
-        stylesheetLoadTimeout: KI = 5e3,
-        keepIframeSrcFn: rI = () => !1,
-        newlyAddedElement: dI = !1,
-        cssCaptured: jI = !1
-      } = RI;
+        doc: xs,
+        mirror: fs,
+        blockClass: Bs,
+        blockSelector: Gs,
+        maskTextClass: Ys,
+        maskTextSelector: Xs,
+        skipChild: Es = !1,
+        inlineStylesheet: qs = !0,
+        maskInputOptions: Ns = {},
+        maskTextFn: Ks,
+        maskInputFn: ws,
+        slimDOMOptions: Ls,
+        dataURLOptions: Vs = {},
+        inlineImages: Fs = !1,
+        recordCanvas: is = !1,
+        onSerialize: Os,
+        onIframeLoad: Rs,
+        iframeLoadTimeout: Ss = 5e3,
+        onStylesheetLoad: bs,
+        stylesheetLoadTimeout: Ws = 5e3,
+        keepIframeSrcFn: cs = () => !1,
+        newlyAddedElement: Hs = !1,
+        cssCaptured: vs = !1
+      } = ds;
       let {
-        needsMask: nI
-      } = RI, {
-        preserveWhiteSpace: LI = !0
-      } = RI;
-      if (!nI) {
-        nI = QR(II, eI, gI, void 0 === nI)
+        needsMask: Us
+      } = ds, {
+        preserveWhiteSpace: ys = !0
+      } = ds;
+      if (!Us) {
+        Us = Bj(ss, Ys, Xs, void 0 === Us)
       }
-      const CI = TR(II, {
-        doc: sI,
-        mirror: WI,
-        blockClass: QI,
-        blockSelector: TI,
-        needsMask: nI,
-        inlineStylesheet: lI,
-        maskInputOptions: AI,
-        maskTextFn: cI,
-        maskInputFn: zI,
-        dataURLOptions: qI,
-        inlineImages: XI,
-        recordCanvas: wI,
-        keepIframeSrcFn: rI,
-        newlyAddedElement: dI,
-        cssCaptured: jI
+      const Zs = Gj(ss, {
+        doc: xs,
+        mirror: fs,
+        blockClass: Bs,
+        blockSelector: Gs,
+        needsMask: Us,
+        inlineStylesheet: qs,
+        maskInputOptions: Ns,
+        maskTextFn: Ks,
+        maskInputFn: ws,
+        dataURLOptions: Vs,
+        inlineImages: Fs,
+        recordCanvas: is,
+        keepIframeSrcFn: cs,
+        newlyAddedElement: Hs,
+        cssCaptured: vs
       });
-      if (!CI) return console.warn(II, "not serialized"), null;
-      let FI;
-      FI = WI.hasNode(II) ? WI.getId(II) : function(II, RI) {
-        if (RI.comment && II.type === MI.Comment) return !0;
-        if (II.type === MI.Element) {
-          if (RI.script && ("script" === II.tagName || "link" === II.tagName && ("preload" === II.attributes.rel && "script" === II.attributes.as || "modulepreload" === II.attributes.rel) || "link" === II.tagName && "prefetch" === II.attributes.rel && "string" === typeof II.attributes.href && "js" === ZI(II.attributes.href))) return !0;
-          if (RI.headFavicon && ("link" === II.tagName && "shortcut icon" === II.attributes.rel || "meta" === II.tagName && (eR(II.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === eR(II.attributes.name) || "icon" === eR(II.attributes.rel) || "apple-touch-icon" === eR(II.attributes.rel) || "shortcut icon" === eR(II.attributes.rel)))) return !0;
-          if ("meta" === II.tagName) {
-            if (RI.headMetaDescKeywords && eR(II.attributes.name).match(/^description|keywords$/)) return !0;
-            if (RI.headMetaSocial && (eR(II.attributes.property).match(/^(og|twitter|fb):/) || eR(II.attributes.name).match(/^(og|twitter):/) || "pinterest" === eR(II.attributes.name))) return !0;
-            if (RI.headMetaRobots && ("robots" === eR(II.attributes.name) || "googlebot" === eR(II.attributes.name) || "bingbot" === eR(II.attributes.name))) return !0;
-            if (RI.headMetaHttpEquiv && void 0 !== II.attributes["http-equiv"]) return !0;
-            if (RI.headMetaAuthorship && ("author" === eR(II.attributes.name) || "generator" === eR(II.attributes.name) || "framework" === eR(II.attributes.name) || "publisher" === eR(II.attributes.name) || "progid" === eR(II.attributes.name) || eR(II.attributes.property).match(/^article:/) || eR(II.attributes.property).match(/^product:/))) return !0;
-            if (RI.headMetaVerification && ("google-site-verification" === eR(II.attributes.name) || "yandex-verification" === eR(II.attributes.name) || "csrf-token" === eR(II.attributes.name) || "p:domain_verify" === eR(II.attributes.name) || "verify-v1" === eR(II.attributes.name) || "verification" === eR(II.attributes.name) || "shopify-checkout-api-token" === eR(II.attributes.name))) return !0
+      if (!Zs) return console.warn(ss, "not serialized"), null;
+      let Cs;
+      Cs = fs.hasNode(ss) ? fs.getId(ss) : function(ss, ds) {
+        if (ds.comment && ss.type === rs.Comment) return !0;
+        if (ss.type === rs.Element) {
+          if (ds.script && ("script" === ss.tagName || "link" === ss.tagName && ("preload" === ss.attributes.rel && "script" === ss.attributes.as || "modulepreload" === ss.attributes.rel) || "link" === ss.tagName && "prefetch" === ss.attributes.rel && "string" === typeof ss.attributes.href && "js" === Ts(ss.attributes.href))) return !0;
+          if (ds.headFavicon && ("link" === ss.tagName && "shortcut icon" === ss.attributes.rel || "meta" === ss.tagName && (Yj(ss.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === Yj(ss.attributes.name) || "icon" === Yj(ss.attributes.rel) || "apple-touch-icon" === Yj(ss.attributes.rel) || "shortcut icon" === Yj(ss.attributes.rel)))) return !0;
+          if ("meta" === ss.tagName) {
+            if (ds.headMetaDescKeywords && Yj(ss.attributes.name).match(/^description|keywords$/)) return !0;
+            if (ds.headMetaSocial && (Yj(ss.attributes.property).match(/^(og|twitter|fb):/) || Yj(ss.attributes.name).match(/^(og|twitter):/) || "pinterest" === Yj(ss.attributes.name))) return !0;
+            if (ds.headMetaRobots && ("robots" === Yj(ss.attributes.name) || "googlebot" === Yj(ss.attributes.name) || "bingbot" === Yj(ss.attributes.name))) return !0;
+            if (ds.headMetaHttpEquiv && void 0 !== ss.attributes["http-equiv"]) return !0;
+            if (ds.headMetaAuthorship && ("author" === Yj(ss.attributes.name) || "generator" === Yj(ss.attributes.name) || "framework" === Yj(ss.attributes.name) || "publisher" === Yj(ss.attributes.name) || "progid" === Yj(ss.attributes.name) || Yj(ss.attributes.property).match(/^article:/) || Yj(ss.attributes.property).match(/^product:/))) return !0;
+            if (ds.headMetaVerification && ("google-site-verification" === Yj(ss.attributes.name) || "yandex-verification" === Yj(ss.attributes.name) || "csrf-token" === Yj(ss.attributes.name) || "p:domain_verify" === Yj(ss.attributes.name) || "verify-v1" === Yj(ss.attributes.name) || "verification" === Yj(ss.attributes.name) || "shopify-checkout-api-token" === Yj(ss.attributes.name))) return !0
           }
         }
         return !1
-      }(CI, JI) || !LI && CI.type === MI.Text && !CI.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : GI();
-      const iI = Object.assign(CI, {
-        id: FI
+      }(Zs, Ls) || !ys && Zs.type === rs.Text && !Zs.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : Ps();
+      const As = Object.assign(Zs, {
+        id: Cs
       });
-      if (WI.add(II, iI), -2 === FI) return null;
-      EI && EI(II);
-      let mI = !OI;
-      if (iI.type === MI.Element) {
-        mI = mI && !iI.needBlock, delete iI.needBlock;
-        const RI = kI.shadowRoot(II);
-        RI && SI(RI) && (iI.isShadowHost = !0)
+      if (fs.add(ss, As), -2 === Cs) return null;
+      Os && Os(ss);
+      let zs = !Es;
+      if (As.type === rs.Element) {
+        zs = zs && !As.needBlock, delete As.needBlock;
+        const ds = ps.shadowRoot(ss);
+        ds && es(ds) && (As.isShadowHost = !0)
       }
-      if ((iI.type === MI.Document || iI.type === MI.Element) && mI) {
-        JI.headWhitespace && iI.type === MI.Element && "head" === iI.tagName && (LI = !1);
-        const RI = {
-          doc: sI,
-          mirror: WI,
-          blockClass: QI,
-          blockSelector: TI,
-          needsMask: nI,
-          maskTextClass: eI,
-          maskTextSelector: gI,
-          skipChild: OI,
-          inlineStylesheet: lI,
-          maskInputOptions: AI,
-          maskTextFn: cI,
-          maskInputFn: zI,
-          slimDOMOptions: JI,
-          dataURLOptions: qI,
-          inlineImages: XI,
-          recordCanvas: wI,
-          preserveWhiteSpace: LI,
-          onSerialize: EI,
-          onIframeLoad: HI,
-          iframeLoadTimeout: pI,
-          onStylesheetLoad: vI,
-          stylesheetLoadTimeout: KI,
-          keepIframeSrcFn: rI,
+      if ((As.type === rs.Document || As.type === rs.Element) && zs) {
+        Ls.headWhitespace && As.type === rs.Element && "head" === As.tagName && (ys = !1);
+        const ds = {
+          doc: xs,
+          mirror: fs,
+          blockClass: Bs,
+          blockSelector: Gs,
+          needsMask: Us,
+          maskTextClass: Ys,
+          maskTextSelector: Xs,
+          skipChild: Es,
+          inlineStylesheet: qs,
+          maskInputOptions: Ns,
+          maskTextFn: Ks,
+          maskInputFn: ws,
+          slimDOMOptions: Ls,
+          dataURLOptions: Vs,
+          inlineImages: Fs,
+          recordCanvas: is,
+          preserveWhiteSpace: ys,
+          onSerialize: Os,
+          onIframeLoad: Rs,
+          iframeLoadTimeout: Ss,
+          onStylesheetLoad: bs,
+          stylesheetLoadTimeout: Ws,
+          keepIframeSrcFn: cs,
           cssCaptured: !1
         };
-        if (iI.type === MI.Element && "textarea" === iI.tagName && void 0 !== iI.attributes.value);
+        if (As.type === rs.Element && "textarea" === As.tagName && void 0 !== As.attributes.value);
         else {
-          iI.type === MI.Element && void 0 !== iI.attributes._cssText && "string" === typeof iI.attributes._cssText && (RI.cssCaptured = !0);
-          for (const sI of Array.from(kI.childNodes(II))) {
-            const II = MR(sI, RI);
-            II && iI.childNodes.push(II)
+          As.type === rs.Element && void 0 !== As.attributes._cssText && "string" === typeof As.attributes._cssText && (ds.cssCaptured = !0);
+          for (const xs of Array.from(ps.childNodes(ss))) {
+            const ss = rj(xs, ds);
+            ss && As.childNodes.push(ss)
           }
         }
-        let xI = null;
-        if (bI(II) && (xI = kI.shadowRoot(II)))
-          for (const II of Array.from(kI.childNodes(xI))) {
-            const sI = MR(II, RI);
-            sI && (SI(xI) && (sI.isShadow = !0), iI.childNodes.push(sI))
+        let gs = null;
+        if (us(ss) && (gs = ps.shadowRoot(ss)))
+          for (const ss of Array.from(ps.childNodes(gs))) {
+            const xs = rj(ss, ds);
+            xs && (es(gs) && (xs.isShadow = !0), As.childNodes.push(xs))
           }
       }
-      const VI = kI.parentNode(II);
-      return VI && xI(VI) && SI(VI) && (iI.isShadow = !0), iI.type === MI.Element && "iframe" === iI.tagName && function(II, RI, sI) {
-        const WI = II.contentWindow;
-        if (!WI) return;
-        let QI, TI = !1;
+      const as = ps.parentNode(ss);
+      return as && gs(as) && es(as) && (As.isShadow = !0), As.type === rs.Element && "iframe" === As.tagName && function(ss, ds, xs) {
+        const fs = ss.contentWindow;
+        if (!fs) return;
+        let Bs, Gs = !1;
         try {
-          QI = WI.document.readyState
-        } catch (gI) {
+          Bs = fs.document.readyState
+        } catch (Xs) {
           return
         }
-        if ("complete" !== QI) {
-          const WI = setTimeout((() => {
-            TI || (RI(), TI = !0)
-          }), sI);
-          return void II.addEventListener("load", (() => {
-            clearTimeout(WI), TI = !0, RI()
+        if ("complete" !== Bs) {
+          const fs = setTimeout((() => {
+            Gs || (ds(), Gs = !0)
+          }), xs);
+          return void ss.addEventListener("load", (() => {
+            clearTimeout(fs), Gs = !0, ds()
           }))
         }
-        const eI = "about:blank";
-        if (WI.location.href !== eI || II.src === eI || "" === II.src) return setTimeout(RI, 0), II.addEventListener("load", RI);
-        II.addEventListener("load", RI)
-      }(II, (() => {
-        const RI = II.contentDocument;
-        if (RI && HI) {
-          const sI = MR(RI, {
-            doc: RI,
-            mirror: WI,
-            blockClass: QI,
-            blockSelector: TI,
-            needsMask: nI,
-            maskTextClass: eI,
-            maskTextSelector: gI,
+        const Ys = "about:blank";
+        if (fs.location.href !== Ys || ss.src === Ys || "" === ss.src) return setTimeout(ds, 0), ss.addEventListener("load", ds);
+        ss.addEventListener("load", ds)
+      }(ss, (() => {
+        const ds = ss.contentDocument;
+        if (ds && Rs) {
+          const xs = rj(ds, {
+            doc: ds,
+            mirror: fs,
+            blockClass: Bs,
+            blockSelector: Gs,
+            needsMask: Us,
+            maskTextClass: Ys,
+            maskTextSelector: Xs,
             skipChild: !1,
-            inlineStylesheet: lI,
-            maskInputOptions: AI,
-            maskTextFn: cI,
-            maskInputFn: zI,
-            slimDOMOptions: JI,
-            dataURLOptions: qI,
-            inlineImages: XI,
-            recordCanvas: wI,
-            preserveWhiteSpace: LI,
-            onSerialize: EI,
-            onIframeLoad: HI,
-            iframeLoadTimeout: pI,
-            onStylesheetLoad: vI,
-            stylesheetLoadTimeout: KI,
-            keepIframeSrcFn: rI
+            inlineStylesheet: qs,
+            maskInputOptions: Ns,
+            maskTextFn: Ks,
+            maskInputFn: ws,
+            slimDOMOptions: Ls,
+            dataURLOptions: Vs,
+            inlineImages: Fs,
+            recordCanvas: is,
+            preserveWhiteSpace: ys,
+            onSerialize: Os,
+            onIframeLoad: Rs,
+            iframeLoadTimeout: Ss,
+            onStylesheetLoad: bs,
+            stylesheetLoadTimeout: Ws,
+            keepIframeSrcFn: cs
           });
-          sI && HI(II, sI)
+          xs && Rs(ss, xs)
         }
-      }), pI), iI.type === MI.Element && "link" === iI.tagName && "string" === typeof iI.attributes.rel && ("stylesheet" === iI.attributes.rel || "preload" === iI.attributes.rel && "string" === typeof iI.attributes.href && "css" === ZI(iI.attributes.href)) && function(II, RI, sI) {
-        let WI, QI = !1;
+      }), Ss), As.type === rs.Element && "link" === As.tagName && "string" === typeof As.attributes.rel && ("stylesheet" === As.attributes.rel || "preload" === As.attributes.rel && "string" === typeof As.attributes.href && "css" === Ts(As.attributes.href)) && function(ss, ds, xs) {
+        let fs, Bs = !1;
         try {
-          WI = II.sheet
-        } catch (eI) {
+          fs = ss.sheet
+        } catch (Ys) {
           return
         }
-        if (WI) return;
-        const TI = setTimeout((() => {
-          QI || (RI(), QI = !0)
-        }), sI);
-        II.addEventListener("load", (() => {
-          clearTimeout(TI), QI = !0, RI()
+        if (fs) return;
+        const Gs = setTimeout((() => {
+          Bs || (ds(), Bs = !0)
+        }), xs);
+        ss.addEventListener("load", (() => {
+          clearTimeout(Gs), Bs = !0, ds()
         }))
-      }(II, (() => {
-        if (vI) {
-          const RI = MR(II, {
-            doc: sI,
-            mirror: WI,
-            blockClass: QI,
-            blockSelector: TI,
-            needsMask: nI,
-            maskTextClass: eI,
-            maskTextSelector: gI,
+      }(ss, (() => {
+        if (bs) {
+          const ds = rj(ss, {
+            doc: xs,
+            mirror: fs,
+            blockClass: Bs,
+            blockSelector: Gs,
+            needsMask: Us,
+            maskTextClass: Ys,
+            maskTextSelector: Xs,
             skipChild: !1,
-            inlineStylesheet: lI,
-            maskInputOptions: AI,
-            maskTextFn: cI,
-            maskInputFn: zI,
-            slimDOMOptions: JI,
-            dataURLOptions: qI,
-            inlineImages: XI,
-            recordCanvas: wI,
-            preserveWhiteSpace: LI,
-            onSerialize: EI,
-            onIframeLoad: HI,
-            iframeLoadTimeout: pI,
-            onStylesheetLoad: vI,
-            stylesheetLoadTimeout: KI,
-            keepIframeSrcFn: rI
+            inlineStylesheet: qs,
+            maskInputOptions: Ns,
+            maskTextFn: Ks,
+            maskInputFn: ws,
+            slimDOMOptions: Ls,
+            dataURLOptions: Vs,
+            inlineImages: Fs,
+            recordCanvas: is,
+            preserveWhiteSpace: ys,
+            onSerialize: Os,
+            onIframeLoad: Rs,
+            iframeLoadTimeout: Ss,
+            onStylesheetLoad: bs,
+            stylesheetLoadTimeout: Ws,
+            keepIframeSrcFn: cs
           });
-          RI && vI(II, RI)
+          ds && bs(ss, ds)
         }
-      }), KI), iI
+      }), Ws), As
     }
-    const OR = new RegExp(/(max|min)-device-(width|height)/.source, "g"),
-      lR = {
+    const Ej = new RegExp(/(max|min)-device-(width|height)/.source, "g"),
+      qj = {
         postcssPlugin: "postcss-custom-selectors",
         prepare: () => ({
           postcssPlugin: "postcss-custom-selectors",
-          AtRule: function(II) {
-            II.params.match(OR) && (II.params = II.params.replace(OR, "$1-$2"))
+          AtRule: function(ss) {
+            ss.params.match(Ej) && (ss.params = ss.params.replace(Ej, "$1-$2"))
           }
         })
       },
-      AR = {
+      Nj = {
         postcssPlugin: "postcss-hover-classes",
         prepare: function() {
-          const II = [];
+          const ss = [];
           return {
-            Rule: function(RI) {
-              -1 === II.indexOf(RI) && (II.push(RI), RI.selectors.forEach((function(II) {
-                II.includes(":hover") && (RI.selector += ",\n" + II.replace(/:hover/g, ".\\:hover"))
+            Rule: function(ds) {
+              -1 === ss.indexOf(ds) && (ss.push(ds), ds.selectors.forEach((function(ss) {
+                ss.includes(":hover") && (ds.selector += ",\n" + ss.replace(/:hover/g, ".\\:hover"))
               })))
             }
           }
         }
       };
 
-    function cR(II) {
-      return II && II.__esModule && Object.prototype.hasOwnProperty.call(II, "default") ? II.default : II
+    function Kj(ss) {
+      return ss && ss.__esModule && Object.prototype.hasOwnProperty.call(ss, "default") ? ss.default : ss
     }
 
-    function zR(II) {
-      if (II.__esModule) return II;
-      var RI = II.default;
-      if ("function" == typeof RI) {
-        var sI = function II() {
-          return this instanceof II ? Reflect.construct(RI, arguments, this.constructor) : RI.apply(this, arguments)
+    function wj(ss) {
+      if (ss.__esModule) return ss;
+      var ds = ss.default;
+      if ("function" == typeof ds) {
+        var xs = function ss() {
+          return this instanceof ss ? Reflect.construct(ds, arguments, this.constructor) : ds.apply(this, arguments)
         };
-        sI.prototype = RI.prototype
-      } else sI = {};
-      return Object.defineProperty(sI, "__esModule", {
+        xs.prototype = ds.prototype
+      } else xs = {};
+      return Object.defineProperty(xs, "__esModule", {
         value: !0
-      }), Object.keys(II).forEach((function(RI) {
-        var WI = Object.getOwnPropertyDescriptor(II, RI);
-        Object.defineProperty(sI, RI, WI.get ? WI : {
+      }), Object.keys(ss).forEach((function(ds) {
+        var fs = Object.getOwnPropertyDescriptor(ss, ds);
+        Object.defineProperty(xs, ds, fs.get ? fs : {
           enumerable: !0,
           get: function() {
-            return II[RI]
+            return ss[ds]
           }
         })
-      })), sI
+      })), xs
     }
-    var JR, qR = {
+    var Lj, Vj = {
       exports: {}
     };
 
-    function XR() {
-      if (JR) return qR.exports;
-      JR = 1;
-      var II = String,
-        RI = function() {
+    function Fj() {
+      if (Lj) return Vj.exports;
+      Lj = 1;
+      var ss = String,
+        ds = function() {
           return {
             isColorSupported: !1,
-            reset: II,
-            bold: II,
-            dim: II,
-            italic: II,
-            underline: II,
-            inverse: II,
-            hidden: II,
-            strikethrough: II,
-            black: II,
-            red: II,
-            green: II,
-            yellow: II,
-            blue: II,
-            magenta: II,
-            cyan: II,
-            white: II,
-            gray: II,
-            bgBlack: II,
-            bgRed: II,
-            bgGreen: II,
-            bgYellow: II,
-            bgBlue: II,
-            bgMagenta: II,
-            bgCyan: II,
-            bgWhite: II
+            reset: ss,
+            bold: ss,
+            dim: ss,
+            italic: ss,
+            underline: ss,
+            inverse: ss,
+            hidden: ss,
+            strikethrough: ss,
+            black: ss,
+            red: ss,
+            green: ss,
+            yellow: ss,
+            blue: ss,
+            magenta: ss,
+            cyan: ss,
+            white: ss,
+            gray: ss,
+            bgBlack: ss,
+            bgRed: ss,
+            bgGreen: ss,
+            bgYellow: ss,
+            bgBlue: ss,
+            bgMagenta: ss,
+            bgCyan: ss,
+            bgWhite: ss
           }
         };
-      return qR.exports = RI(), qR.exports.createColors = RI, qR.exports
+      return Vj.exports = ds(), Vj.exports.createColors = ds, Vj.exports
     }
-    const wR = zR(Object.freeze(Object.defineProperty({
+    const ij = wj(Object.freeze(Object.defineProperty({
       __proto__: null,
       default: {}
     }, Symbol.toStringTag, {
       value: "Module"
     })));
-    var ER, kR;
+    var Oj, pj;
 
-    function bR() {
-      if (kR) return ER;
-      kR = 1;
-      let II = XR(),
-        RI = wR;
-      class sI extends Error {
-        constructor(II, RI, WI, QI, TI, eI) {
-          super(II), this.name = "CssSyntaxError", this.reason = II, TI && (this.file = TI), QI && (this.source = QI), eI && (this.plugin = eI), "undefined" !== typeof RI && "undefined" !== typeof WI && ("number" === typeof RI ? (this.line = RI, this.column = WI) : (this.line = RI.line, this.column = RI.column, this.endLine = WI.line, this.endColumn = WI.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, sI)
+    function uj() {
+      if (pj) return Oj;
+      pj = 1;
+      let ss = Fj(),
+        ds = ij;
+      class xs extends Error {
+        constructor(ss, ds, fs, Bs, Gs, Ys) {
+          super(ss), this.name = "CssSyntaxError", this.reason = ss, Gs && (this.file = Gs), Bs && (this.source = Bs), Ys && (this.plugin = Ys), "undefined" !== typeof ds && "undefined" !== typeof fs && ("number" === typeof ds ? (this.line = ds, this.column = fs) : (this.line = ds.line, this.column = ds.column, this.endLine = fs.line, this.endColumn = fs.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, xs)
         }
         setMessage() {
           this.message = this.plugin ? this.plugin + ": " : "", this.message += this.file ? this.file : "<css input>", "undefined" !== typeof this.line && (this.message += ":" + this.line + ":" + this.column), this.message += ": " + this.reason
         }
-        showSourceCode(sI) {
+        showSourceCode(xs) {
           if (!this.source) return "";
-          let WI = this.source;
-          null == sI && (sI = II.isColorSupported), RI && sI && (WI = RI(WI));
-          let QI, TI, eI = WI.split(/\r?\n/),
-            gI = Math.max(this.line - 3, 0),
-            MI = Math.min(this.line + 2, eI.length),
-            OI = String(MI).length;
-          if (sI) {
+          let fs = this.source;
+          null == xs && (xs = ss.isColorSupported), ds && xs && (fs = ds(fs));
+          let Bs, Gs, Ys = fs.split(/\r?\n/),
+            Xs = Math.max(this.line - 3, 0),
+            rs = Math.min(this.line + 2, Ys.length),
+            Es = String(rs).length;
+          if (xs) {
             let {
-              bold: RI,
-              gray: sI,
-              red: WI
-            } = II.createColors(!0);
-            QI = II => RI(WI(II)), TI = II => sI(II)
-          } else QI = TI = II => II;
-          return eI.slice(gI, MI).map(((II, RI) => {
-            let sI = gI + 1 + RI,
-              WI = " " + (" " + sI).slice(-OI) + " | ";
-            if (sI === this.line) {
-              let RI = TI(WI.replace(/\d/g, " ")) + II.slice(0, this.column - 1).replace(/[^\t]/g, " ");
-              return QI(">") + TI(WI) + II + "\n " + RI + QI("^")
+              bold: ds,
+              gray: xs,
+              red: fs
+            } = ss.createColors(!0);
+            Bs = ss => ds(fs(ss)), Gs = ss => xs(ss)
+          } else Bs = Gs = ss => ss;
+          return Ys.slice(Xs, rs).map(((ss, ds) => {
+            let xs = Xs + 1 + ds,
+              fs = " " + (" " + xs).slice(-Es) + " | ";
+            if (xs === this.line) {
+              let ds = Gs(fs.replace(/\d/g, " ")) + ss.slice(0, this.column - 1).replace(/[^\t]/g, " ");
+              return Bs(">") + Gs(fs) + ss + "\n " + ds + Bs("^")
             }
-            return " " + TI(WI) + II
+            return " " + Gs(fs) + ss
           })).join("\n")
         }
         toString() {
-          let II = this.showSourceCode();
-          return II && (II = "\n\n" + II + "\n"), this.name + ": " + this.message + II
+          let ss = this.showSourceCode();
+          return ss && (ss = "\n\n" + ss + "\n"), this.name + ": " + this.message + ss
         }
       }
-      return ER = sI, sI.default = sI, ER
+      return Oj = xs, xs.default = xs, Oj
     }
-    var xR, SR, HR, pR, vR, KR, rR, dR, jR, nR, ZR, LR, CR, FR, iR, mR, VR, DR, BR, tR, fR, YR, UR, GR, uR, NR, aR, oR, PR, yR, hR, Is, Rs, ss, Ws, Qs, Ts, es, gs, Ms, Os, ls, As, cs, zs, qs, Xs, ws, Es, ks, bs, xs, Ss, Hs = {};
+    var gj, ej, Rj, Sj, bj, Wj, cj, Hj, vj, Uj, Tj, yj, Zj, Cj, Aj, zj, aj, lj, oj, mj, Ij, Qj, kj, Pj, nj, Mj, tj, hj, Dj, sd, jd, dd, xd, fd, Jd, Bd, Gd, Yd, Xd, rd, Ed, qd, Nd, Kd, wd, Ld, Vd, Fd, Od, pd, ud, gd, ed, Rd = {};
 
-    function ps() {
-      return xR || (xR = 1, Hs.isClean = Symbol("isClean"), Hs.my = Symbol("my")), Hs
+    function Sd() {
+      return gj || (gj = 1, Rd.isClean = Symbol("isClean"), Rd.my = Symbol("my")), Rd
     }
 
-    function vs() {
-      if (HR) return SR;
-      HR = 1;
-      const II = {
+    function bd() {
+      if (Rj) return ej;
+      Rj = 1;
+      const ss = {
         after: "\n",
         beforeClose: "\n",
         beforeComment: "\n",
@@ -1098,708 +1099,708 @@ export const modules = {
         indent: "    ",
         semicolon: !1
       };
-      class RI {
-        constructor(II) {
-          this.builder = II
+      class ds {
+        constructor(ss) {
+          this.builder = ss
         }
-        atrule(II, RI) {
-          let sI = "@" + II.name,
-            WI = II.params ? this.rawValue(II, "params") : "";
-          if ("undefined" !== typeof II.raws.afterName ? sI += II.raws.afterName : WI && (sI += " "), II.nodes) this.block(II, sI + WI);
+        atrule(ss, ds) {
+          let xs = "@" + ss.name,
+            fs = ss.params ? this.rawValue(ss, "params") : "";
+          if ("undefined" !== typeof ss.raws.afterName ? xs += ss.raws.afterName : fs && (xs += " "), ss.nodes) this.block(ss, xs + fs);
           else {
-            let QI = (II.raws.between || "") + (RI ? ";" : "");
-            this.builder(sI + WI + QI, II)
+            let Bs = (ss.raws.between || "") + (ds ? ";" : "");
+            this.builder(xs + fs + Bs, ss)
           }
         }
-        beforeAfter(II, RI) {
-          let sI;
-          sI = "decl" === II.type ? this.raw(II, null, "beforeDecl") : "comment" === II.type ? this.raw(II, null, "beforeComment") : "before" === RI ? this.raw(II, null, "beforeRule") : this.raw(II, null, "beforeClose");
-          let WI = II.parent,
-            QI = 0;
-          for (; WI && "root" !== WI.type;) QI += 1, WI = WI.parent;
-          if (sI.includes("\n")) {
-            let RI = this.raw(II, null, "indent");
-            if (RI.length)
-              for (let II = 0; II < QI; II++) sI += RI
+        beforeAfter(ss, ds) {
+          let xs;
+          xs = "decl" === ss.type ? this.raw(ss, null, "beforeDecl") : "comment" === ss.type ? this.raw(ss, null, "beforeComment") : "before" === ds ? this.raw(ss, null, "beforeRule") : this.raw(ss, null, "beforeClose");
+          let fs = ss.parent,
+            Bs = 0;
+          for (; fs && "root" !== fs.type;) Bs += 1, fs = fs.parent;
+          if (xs.includes("\n")) {
+            let ds = this.raw(ss, null, "indent");
+            if (ds.length)
+              for (let ss = 0; ss < Bs; ss++) xs += ds
           }
-          return sI
+          return xs
         }
-        block(II, RI) {
-          let sI, WI = this.raw(II, "between", "beforeOpen");
-          this.builder(RI + WI + "{", II, "start"), II.nodes && II.nodes.length ? (this.body(II), sI = this.raw(II, "after")) : sI = this.raw(II, "after", "emptyBody"), sI && this.builder(sI), this.builder("}", II, "end")
+        block(ss, ds) {
+          let xs, fs = this.raw(ss, "between", "beforeOpen");
+          this.builder(ds + fs + "{", ss, "start"), ss.nodes && ss.nodes.length ? (this.body(ss), xs = this.raw(ss, "after")) : xs = this.raw(ss, "after", "emptyBody"), xs && this.builder(xs), this.builder("}", ss, "end")
         }
-        body(II) {
-          let RI = II.nodes.length - 1;
-          for (; RI > 0 && "comment" === II.nodes[RI].type;) RI -= 1;
-          let sI = this.raw(II, "semicolon");
-          for (let WI = 0; WI < II.nodes.length; WI++) {
-            let QI = II.nodes[WI],
-              TI = this.raw(QI, "before");
-            TI && this.builder(TI), this.stringify(QI, RI !== WI || sI)
+        body(ss) {
+          let ds = ss.nodes.length - 1;
+          for (; ds > 0 && "comment" === ss.nodes[ds].type;) ds -= 1;
+          let xs = this.raw(ss, "semicolon");
+          for (let fs = 0; fs < ss.nodes.length; fs++) {
+            let Bs = ss.nodes[fs],
+              Gs = this.raw(Bs, "before");
+            Gs && this.builder(Gs), this.stringify(Bs, ds !== fs || xs)
           }
         }
-        comment(II) {
-          let RI = this.raw(II, "left", "commentLeft"),
-            sI = this.raw(II, "right", "commentRight");
-          this.builder("/*" + RI + II.text + sI + "*/", II)
+        comment(ss) {
+          let ds = this.raw(ss, "left", "commentLeft"),
+            xs = this.raw(ss, "right", "commentRight");
+          this.builder("/*" + ds + ss.text + xs + "*/", ss)
         }
-        decl(II, RI) {
-          let sI = this.raw(II, "between", "colon"),
-            WI = II.prop + sI + this.rawValue(II, "value");
-          II.important && (WI += II.raws.important || " !important"), RI && (WI += ";"), this.builder(WI, II)
+        decl(ss, ds) {
+          let xs = this.raw(ss, "between", "colon"),
+            fs = ss.prop + xs + this.rawValue(ss, "value");
+          ss.important && (fs += ss.raws.important || " !important"), ds && (fs += ";"), this.builder(fs, ss)
         }
-        document(II) {
-          this.body(II)
+        document(ss) {
+          this.body(ss)
         }
-        raw(RI, sI, WI) {
-          let QI;
-          if (WI || (WI = sI), sI && (QI = RI.raws[sI], "undefined" !== typeof QI)) return QI;
-          let TI = RI.parent;
-          if ("before" === WI) {
-            if (!TI || "root" === TI.type && TI.first === RI) return "";
-            if (TI && "document" === TI.type) return ""
+        raw(ds, xs, fs) {
+          let Bs;
+          if (fs || (fs = xs), xs && (Bs = ds.raws[xs], "undefined" !== typeof Bs)) return Bs;
+          let Gs = ds.parent;
+          if ("before" === fs) {
+            if (!Gs || "root" === Gs.type && Gs.first === ds) return "";
+            if (Gs && "document" === Gs.type) return ""
           }
-          if (!TI) return II[WI];
-          let eI = RI.root();
-          if (eI.rawCache || (eI.rawCache = {}), "undefined" !== typeof eI.rawCache[WI]) return eI.rawCache[WI];
-          if ("before" === WI || "after" === WI) return this.beforeAfter(RI, WI);
+          if (!Gs) return ss[fs];
+          let Ys = ds.root();
+          if (Ys.rawCache || (Ys.rawCache = {}), "undefined" !== typeof Ys.rawCache[fs]) return Ys.rawCache[fs];
+          if ("before" === fs || "after" === fs) return this.beforeAfter(ds, fs);
           {
-            let II = "raw" + ((gI = WI)[0].toUpperCase() + gI.slice(1));
-            this[II] ? QI = this[II](eI, RI) : eI.walk((II => {
-              if (QI = II.raws[sI], "undefined" !== typeof QI) return !1
+            let ss = "raw" + ((Xs = fs)[0].toUpperCase() + Xs.slice(1));
+            this[ss] ? Bs = this[ss](Ys, ds) : Ys.walk((ss => {
+              if (Bs = ss.raws[xs], "undefined" !== typeof Bs) return !1
             }))
           }
-          var gI;
-          return "undefined" === typeof QI && (QI = II[WI]), eI.rawCache[WI] = QI, QI
+          var Xs;
+          return "undefined" === typeof Bs && (Bs = ss[fs]), Ys.rawCache[fs] = Bs, Bs
         }
-        rawBeforeClose(II) {
-          let RI;
-          return II.walk((II => {
-            if (II.nodes && II.nodes.length > 0 && "undefined" !== typeof II.raws.after) return RI = II.raws.after, RI.includes("\n") && (RI = RI.replace(/[^\n]+$/, "")), !1
-          })), RI && (RI = RI.replace(/\S/g, "")), RI
+        rawBeforeClose(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if (ss.nodes && ss.nodes.length > 0 && "undefined" !== typeof ss.raws.after) return ds = ss.raws.after, ds.includes("\n") && (ds = ds.replace(/[^\n]+$/, "")), !1
+          })), ds && (ds = ds.replace(/\S/g, "")), ds
         }
-        rawBeforeComment(II, RI) {
-          let sI;
-          return II.walkComments((II => {
-            if ("undefined" !== typeof II.raws.before) return sI = II.raws.before, sI.includes("\n") && (sI = sI.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof sI ? sI = this.raw(RI, null, "beforeDecl") : sI && (sI = sI.replace(/\S/g, "")), sI
+        rawBeforeComment(ss, ds) {
+          let xs;
+          return ss.walkComments((ss => {
+            if ("undefined" !== typeof ss.raws.before) return xs = ss.raws.before, xs.includes("\n") && (xs = xs.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof xs ? xs = this.raw(ds, null, "beforeDecl") : xs && (xs = xs.replace(/\S/g, "")), xs
         }
-        rawBeforeDecl(II, RI) {
-          let sI;
-          return II.walkDecls((II => {
-            if ("undefined" !== typeof II.raws.before) return sI = II.raws.before, sI.includes("\n") && (sI = sI.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof sI ? sI = this.raw(RI, null, "beforeRule") : sI && (sI = sI.replace(/\S/g, "")), sI
+        rawBeforeDecl(ss, ds) {
+          let xs;
+          return ss.walkDecls((ss => {
+            if ("undefined" !== typeof ss.raws.before) return xs = ss.raws.before, xs.includes("\n") && (xs = xs.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof xs ? xs = this.raw(ds, null, "beforeRule") : xs && (xs = xs.replace(/\S/g, "")), xs
         }
-        rawBeforeOpen(II) {
-          let RI;
-          return II.walk((II => {
-            if ("decl" !== II.type && (RI = II.raws.between, "undefined" !== typeof RI)) return !1
-          })), RI
+        rawBeforeOpen(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if ("decl" !== ss.type && (ds = ss.raws.between, "undefined" !== typeof ds)) return !1
+          })), ds
         }
-        rawBeforeRule(II) {
-          let RI;
-          return II.walk((sI => {
-            if (sI.nodes && (sI.parent !== II || II.first !== sI) && "undefined" !== typeof sI.raws.before) return RI = sI.raws.before, RI.includes("\n") && (RI = RI.replace(/[^\n]+$/, "")), !1
-          })), RI && (RI = RI.replace(/\S/g, "")), RI
+        rawBeforeRule(ss) {
+          let ds;
+          return ss.walk((xs => {
+            if (xs.nodes && (xs.parent !== ss || ss.first !== xs) && "undefined" !== typeof xs.raws.before) return ds = xs.raws.before, ds.includes("\n") && (ds = ds.replace(/[^\n]+$/, "")), !1
+          })), ds && (ds = ds.replace(/\S/g, "")), ds
         }
-        rawColon(II) {
-          let RI;
-          return II.walkDecls((II => {
-            if ("undefined" !== typeof II.raws.between) return RI = II.raws.between.replace(/[^\s:]/g, ""), !1
-          })), RI
+        rawColon(ss) {
+          let ds;
+          return ss.walkDecls((ss => {
+            if ("undefined" !== typeof ss.raws.between) return ds = ss.raws.between.replace(/[^\s:]/g, ""), !1
+          })), ds
         }
-        rawEmptyBody(II) {
-          let RI;
-          return II.walk((II => {
-            if (II.nodes && 0 === II.nodes.length && (RI = II.raws.after, "undefined" !== typeof RI)) return !1
-          })), RI
+        rawEmptyBody(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if (ss.nodes && 0 === ss.nodes.length && (ds = ss.raws.after, "undefined" !== typeof ds)) return !1
+          })), ds
         }
-        rawIndent(II) {
-          if (II.raws.indent) return II.raws.indent;
-          let RI;
-          return II.walk((sI => {
-            let WI = sI.parent;
-            if (WI && WI !== II && WI.parent && WI.parent === II && "undefined" !== typeof sI.raws.before) {
-              let II = sI.raws.before.split("\n");
-              return RI = II[II.length - 1], RI = RI.replace(/\S/g, ""), !1
+        rawIndent(ss) {
+          if (ss.raws.indent) return ss.raws.indent;
+          let ds;
+          return ss.walk((xs => {
+            let fs = xs.parent;
+            if (fs && fs !== ss && fs.parent && fs.parent === ss && "undefined" !== typeof xs.raws.before) {
+              let ss = xs.raws.before.split("\n");
+              return ds = ss[ss.length - 1], ds = ds.replace(/\S/g, ""), !1
             }
-          })), RI
+          })), ds
         }
-        rawSemicolon(II) {
-          let RI;
-          return II.walk((II => {
-            if (II.nodes && II.nodes.length && "decl" === II.last.type && (RI = II.raws.semicolon, "undefined" !== typeof RI)) return !1
-          })), RI
+        rawSemicolon(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if (ss.nodes && ss.nodes.length && "decl" === ss.last.type && (ds = ss.raws.semicolon, "undefined" !== typeof ds)) return !1
+          })), ds
         }
-        rawValue(II, RI) {
-          let sI = II[RI],
-            WI = II.raws[RI];
-          return WI && WI.value === sI ? WI.raw : sI
+        rawValue(ss, ds) {
+          let xs = ss[ds],
+            fs = ss.raws[ds];
+          return fs && fs.value === xs ? fs.raw : xs
         }
-        root(II) {
-          this.body(II), II.raws.after && this.builder(II.raws.after)
+        root(ss) {
+          this.body(ss), ss.raws.after && this.builder(ss.raws.after)
         }
-        rule(II) {
-          this.block(II, this.rawValue(II, "selector")), II.raws.ownSemicolon && this.builder(II.raws.ownSemicolon, II, "end")
+        rule(ss) {
+          this.block(ss, this.rawValue(ss, "selector")), ss.raws.ownSemicolon && this.builder(ss.raws.ownSemicolon, ss, "end")
         }
-        stringify(II, RI) {
-          if (!this[II.type]) throw new Error("Unknown AST node type " + II.type + ". Maybe you need to change PostCSS stringifier.");
-          this[II.type](II, RI)
+        stringify(ss, ds) {
+          if (!this[ss.type]) throw new Error("Unknown AST node type " + ss.type + ". Maybe you need to change PostCSS stringifier.");
+          this[ss.type](ss, ds)
         }
       }
-      return SR = RI, RI.default = RI, SR
+      return ej = ds, ds.default = ds, ej
     }
 
-    function Ks() {
-      if (vR) return pR;
-      vR = 1;
-      let II = vs();
+    function Wd() {
+      if (bj) return Sj;
+      bj = 1;
+      let ss = bd();
 
-      function RI(RI, sI) {
-        new II(sI).stringify(RI)
+      function ds(ds, xs) {
+        new ss(xs).stringify(ds)
       }
-      return pR = RI, RI.default = RI, pR
+      return Sj = ds, ds.default = ds, Sj
     }
 
-    function rs() {
-      if (rR) return KR;
-      rR = 1;
+    function cd() {
+      if (cj) return Wj;
+      cj = 1;
       let {
-        isClean: II,
-        my: RI
-      } = ps(), sI = bR(), WI = vs(), QI = Ks();
+        isClean: ss,
+        my: ds
+      } = Sd(), xs = uj(), fs = bd(), Bs = Wd();
 
-      function TI(II, RI) {
-        let sI = new II.constructor;
-        for (let WI in II) {
-          if (!Object.prototype.hasOwnProperty.call(II, WI)) continue;
-          if ("proxyCache" === WI) continue;
-          let QI = II[WI],
-            eI = typeof QI;
-          "parent" === WI && "object" === eI ? RI && (sI[WI] = RI) : "source" === WI ? sI[WI] = QI : Array.isArray(QI) ? sI[WI] = QI.map((II => TI(II, sI))) : ("object" === eI && null !== QI && (QI = TI(QI)), sI[WI] = QI)
+      function Gs(ss, ds) {
+        let xs = new ss.constructor;
+        for (let fs in ss) {
+          if (!Object.prototype.hasOwnProperty.call(ss, fs)) continue;
+          if ("proxyCache" === fs) continue;
+          let Bs = ss[fs],
+            Ys = typeof Bs;
+          "parent" === fs && "object" === Ys ? ds && (xs[fs] = ds) : "source" === fs ? xs[fs] = Bs : Array.isArray(Bs) ? xs[fs] = Bs.map((ss => Gs(ss, xs))) : ("object" === Ys && null !== Bs && (Bs = Gs(Bs)), xs[fs] = Bs)
         }
-        return sI
+        return xs
       }
-      class eI {
+      class Ys {
         constructor() {
-          let sI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          this.raws = {}, this[II] = !1, this[RI] = !0;
-          for (let II in sI)
-            if ("nodes" === II) {
+          let xs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          this.raws = {}, this[ss] = !1, this[ds] = !0;
+          for (let ss in xs)
+            if ("nodes" === ss) {
               this.nodes = [];
-              for (let RI of sI[II]) "function" === typeof RI.clone ? this.append(RI.clone()) : this.append(RI)
-            } else this[II] = sI[II]
+              for (let ds of xs[ss]) "function" === typeof ds.clone ? this.append(ds.clone()) : this.append(ds)
+            } else this[ss] = xs[ss]
         }
-        addToError(II) {
-          if (II.postcssNode = this, II.stack && this.source && /\n\s{4}at /.test(II.stack)) {
-            let RI = this.source;
-            II.stack = II.stack.replace(/\n\s{4}at /, `$&${RI.input.from}:${RI.start.line}:${RI.start.column}$&`)
+        addToError(ss) {
+          if (ss.postcssNode = this, ss.stack && this.source && /\n\s{4}at /.test(ss.stack)) {
+            let ds = this.source;
+            ss.stack = ss.stack.replace(/\n\s{4}at /, `$&${ds.input.from}:${ds.start.line}:${ds.start.column}$&`)
           }
-          return II
+          return ss
         }
-        after(II) {
-          return this.parent.insertAfter(this, II), this
+        after(ss) {
+          return this.parent.insertAfter(this, ss), this
         }
         assign() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          for (let RI in II) this[RI] = II[RI];
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          for (let ds in ss) this[ds] = ss[ds];
           return this
         }
-        before(II) {
-          return this.parent.insertBefore(this, II), this
+        before(ss) {
+          return this.parent.insertBefore(this, ss), this
         }
-        cleanRaws(II) {
-          delete this.raws.before, delete this.raws.after, II || delete this.raws.between
+        cleanRaws(ss) {
+          delete this.raws.before, delete this.raws.after, ss || delete this.raws.between
         }
         clone() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            RI = TI(this);
-          for (let sI in II) RI[sI] = II[sI];
-          return RI
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            ds = Gs(this);
+          for (let xs in ss) ds[xs] = ss[xs];
+          return ds
         }
         cloneAfter() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            RI = this.clone(II);
-          return this.parent.insertAfter(this, RI), RI
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            ds = this.clone(ss);
+          return this.parent.insertAfter(this, ds), ds
         }
         cloneBefore() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            RI = this.clone(II);
-          return this.parent.insertBefore(this, RI), RI
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            ds = this.clone(ss);
+          return this.parent.insertBefore(this, ds), ds
         }
-        error(II) {
-          let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        error(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
           if (this.source) {
             let {
-              end: sI,
-              start: WI
-            } = this.rangeBy(RI);
-            return this.source.input.error(II, {
-              column: WI.column,
-              line: WI.line
+              end: xs,
+              start: fs
+            } = this.rangeBy(ds);
+            return this.source.input.error(ss, {
+              column: fs.column,
+              line: fs.line
             }, {
-              column: sI.column,
-              line: sI.line
-            }, RI)
+              column: xs.column,
+              line: xs.line
+            }, ds)
           }
-          return new sI(II)
+          return new xs(ss)
         }
         getProxyProcessor() {
           return {
-            get: (II, RI) => "proxyOf" === RI ? II : "root" === RI ? () => II.root().toProxy() : II[RI],
-            set: (II, RI, sI) => (II[RI] === sI || (II[RI] = sI, "prop" !== RI && "value" !== RI && "name" !== RI && "params" !== RI && "important" !== RI && "text" !== RI || II.markDirty()), !0)
+            get: (ss, ds) => "proxyOf" === ds ? ss : "root" === ds ? () => ss.root().toProxy() : ss[ds],
+            set: (ss, ds, xs) => (ss[ds] === xs || (ss[ds] = xs, "prop" !== ds && "value" !== ds && "name" !== ds && "params" !== ds && "important" !== ds && "text" !== ds || ss.markDirty()), !0)
           }
         }
         markDirty() {
-          if (this[II]) {
-            this[II] = !1;
-            let RI = this;
-            for (; RI = RI.parent;) RI[II] = !1
+          if (this[ss]) {
+            this[ss] = !1;
+            let ds = this;
+            for (; ds = ds.parent;) ds[ss] = !1
           }
         }
         next() {
           if (!this.parent) return;
-          let II = this.parent.index(this);
-          return this.parent.nodes[II + 1]
+          let ss = this.parent.index(this);
+          return this.parent.nodes[ss + 1]
         }
-        positionBy(II, RI) {
-          let sI = this.source.start;
-          if (II.index) sI = this.positionInside(II.index, RI);
-          else if (II.word) {
-            let WI = (RI = this.toString()).indexOf(II.word); - 1 !== WI && (sI = this.positionInside(WI, RI))
+        positionBy(ss, ds) {
+          let xs = this.source.start;
+          if (ss.index) xs = this.positionInside(ss.index, ds);
+          else if (ss.word) {
+            let fs = (ds = this.toString()).indexOf(ss.word); - 1 !== fs && (xs = this.positionInside(fs, ds))
           }
-          return sI
+          return xs
         }
-        positionInside(II, RI) {
-          let sI = RI || this.toString(),
-            WI = this.source.start.column,
-            QI = this.source.start.line;
-          for (let TI = 0; TI < II; TI++) "\n" === sI[TI] ? (WI = 1, QI += 1) : WI += 1;
+        positionInside(ss, ds) {
+          let xs = ds || this.toString(),
+            fs = this.source.start.column,
+            Bs = this.source.start.line;
+          for (let Gs = 0; Gs < ss; Gs++) "\n" === xs[Gs] ? (fs = 1, Bs += 1) : fs += 1;
           return {
-            column: WI,
-            line: QI
+            column: fs,
+            line: Bs
           }
         }
         prev() {
           if (!this.parent) return;
-          let II = this.parent.index(this);
-          return this.parent.nodes[II - 1]
+          let ss = this.parent.index(this);
+          return this.parent.nodes[ss - 1]
         }
-        rangeBy(II) {
-          let RI = {
+        rangeBy(ss) {
+          let ds = {
               column: this.source.start.column,
               line: this.source.start.line
             },
-            sI = this.source.end ? {
+            xs = this.source.end ? {
               column: this.source.end.column + 1,
               line: this.source.end.line
             } : {
-              column: RI.column + 1,
-              line: RI.line
+              column: ds.column + 1,
+              line: ds.line
             };
-          if (II.word) {
-            let WI = this.toString(),
-              QI = WI.indexOf(II.word); - 1 !== QI && (RI = this.positionInside(QI, WI), sI = this.positionInside(QI + II.word.length, WI))
-          } else II.start ? RI = {
-            column: II.start.column,
-            line: II.start.line
-          } : II.index && (RI = this.positionInside(II.index)), II.end ? sI = {
-            column: II.end.column,
-            line: II.end.line
-          } : "number" === typeof II.endIndex ? sI = this.positionInside(II.endIndex) : II.index && (sI = this.positionInside(II.index + 1));
-          return (sI.line < RI.line || sI.line === RI.line && sI.column <= RI.column) && (sI = {
-            column: RI.column + 1,
-            line: RI.line
+          if (ss.word) {
+            let fs = this.toString(),
+              Bs = fs.indexOf(ss.word); - 1 !== Bs && (ds = this.positionInside(Bs, fs), xs = this.positionInside(Bs + ss.word.length, fs))
+          } else ss.start ? ds = {
+            column: ss.start.column,
+            line: ss.start.line
+          } : ss.index && (ds = this.positionInside(ss.index)), ss.end ? xs = {
+            column: ss.end.column,
+            line: ss.end.line
+          } : "number" === typeof ss.endIndex ? xs = this.positionInside(ss.endIndex) : ss.index && (xs = this.positionInside(ss.index + 1));
+          return (xs.line < ds.line || xs.line === ds.line && xs.column <= ds.column) && (xs = {
+            column: ds.column + 1,
+            line: ds.line
           }), {
-            end: sI,
-            start: RI
+            end: xs,
+            start: ds
           }
         }
-        raw(II, RI) {
-          return (new WI).raw(this, II, RI)
+        raw(ss, ds) {
+          return (new fs).raw(this, ss, ds)
         }
         remove() {
           return this.parent && this.parent.removeChild(this), this.parent = void 0, this
         }
         replaceWith() {
           if (this.parent) {
-            let WI = this,
-              QI = !1;
-            for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-            for (let II of RI) II === this ? QI = !0 : QI ? (this.parent.insertAfter(WI, II), WI = II) : this.parent.insertBefore(WI, II);
-            QI || this.remove()
+            let fs = this,
+              Bs = !1;
+            for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+            for (let ss of ds) ss === this ? Bs = !0 : Bs ? (this.parent.insertAfter(fs, ss), fs = ss) : this.parent.insertBefore(fs, ss);
+            Bs || this.remove()
           }
           return this
         }
         root() {
-          let II = this;
-          for (; II.parent && "document" !== II.parent.type;) II = II.parent;
-          return II
+          let ss = this;
+          for (; ss.parent && "document" !== ss.parent.type;) ss = ss.parent;
+          return ss
         }
-        toJSON(II, RI) {
-          let sI = {},
-            WI = null == RI;
-          RI = RI || new Map;
-          let QI = 0;
-          for (let TI in this) {
-            if (!Object.prototype.hasOwnProperty.call(this, TI)) continue;
-            if ("parent" === TI || "proxyCache" === TI) continue;
-            let II = this[TI];
-            if (Array.isArray(II)) sI[TI] = II.map((II => "object" === typeof II && II.toJSON ? II.toJSON(null, RI) : II));
-            else if ("object" === typeof II && II.toJSON) sI[TI] = II.toJSON(null, RI);
-            else if ("source" === TI) {
-              let WI = RI.get(II.input);
-              null == WI && (WI = QI, RI.set(II.input, QI), QI++), sI[TI] = {
-                end: II.end,
-                inputId: WI,
-                start: II.start
+        toJSON(ss, ds) {
+          let xs = {},
+            fs = null == ds;
+          ds = ds || new Map;
+          let Bs = 0;
+          for (let Gs in this) {
+            if (!Object.prototype.hasOwnProperty.call(this, Gs)) continue;
+            if ("parent" === Gs || "proxyCache" === Gs) continue;
+            let ss = this[Gs];
+            if (Array.isArray(ss)) xs[Gs] = ss.map((ss => "object" === typeof ss && ss.toJSON ? ss.toJSON(null, ds) : ss));
+            else if ("object" === typeof ss && ss.toJSON) xs[Gs] = ss.toJSON(null, ds);
+            else if ("source" === Gs) {
+              let fs = ds.get(ss.input);
+              null == fs && (fs = Bs, ds.set(ss.input, Bs), Bs++), xs[Gs] = {
+                end: ss.end,
+                inputId: fs,
+                start: ss.start
               }
-            } else sI[TI] = II
+            } else xs[Gs] = ss
           }
-          return WI && (sI.inputs = [...RI.keys()].map((II => II.toJSON()))), sI
+          return fs && (xs.inputs = [...ds.keys()].map((ss => ss.toJSON()))), xs
         }
         toProxy() {
           return this.proxyCache || (this.proxyCache = new Proxy(this, this.getProxyProcessor())), this.proxyCache
         }
         toString() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : QI;
-          II.stringify && (II = II.stringify);
-          let RI = "";
-          return II(this, (II => {
-            RI += II
-          })), RI
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bs;
+          ss.stringify && (ss = ss.stringify);
+          let ds = "";
+          return ss(this, (ss => {
+            ds += ss
+          })), ds
         }
-        warn(II, RI, sI) {
-          let WI = {
+        warn(ss, ds, xs) {
+          let fs = {
             node: this
           };
-          for (let QI in sI) WI[QI] = sI[QI];
-          return II.warn(RI, WI)
+          for (let Bs in xs) fs[Bs] = xs[Bs];
+          return ss.warn(ds, fs)
         }
         get proxyOf() {
           return this
         }
       }
-      return KR = eI, eI.default = eI, KR
+      return Wj = Ys, Ys.default = Ys, Wj
     }
 
-    function ds() {
-      if (jR) return dR;
-      jR = 1;
-      let II = rs();
-      class RI extends II {
-        constructor(II) {
-          II && "undefined" !== typeof II.value && "string" !== typeof II.value && (II = {
-            ...II,
-            value: String(II.value)
-          }), super(II), this.type = "decl"
+    function Hd() {
+      if (vj) return Hj;
+      vj = 1;
+      let ss = cd();
+      class ds extends ss {
+        constructor(ss) {
+          ss && "undefined" !== typeof ss.value && "string" !== typeof ss.value && (ss = {
+            ...ss,
+            value: String(ss.value)
+          }), super(ss), this.type = "decl"
         }
         get variable() {
           return this.prop.startsWith("--") || "$" === this.prop[0]
         }
       }
-      return dR = RI, RI.default = RI, dR
+      return Hj = ds, ds.default = ds, Hj
     }
 
-    function ns() {
-      if (ZR) return nR;
-      ZR = 1;
-      return nR = {
+    function vd() {
+      if (Tj) return Uj;
+      Tj = 1;
+      return Uj = {
         nanoid: function() {
-          let II = "",
-            RI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
-          for (; RI--;) II += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
-          return II
+          let ss = "",
+            ds = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
+          for (; ds--;) ss += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
+          return ss
         },
-        customAlphabet: function(II) {
-          let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
+        customAlphabet: function(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
           return function() {
-            let sI = "",
-              WI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : RI;
-            for (; WI--;) sI += II[Math.random() * II.length | 0];
-            return sI
+            let xs = "",
+              fs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ds;
+            for (; fs--;) xs += ss[Math.random() * ss.length | 0];
+            return xs
           }
         }
-      }, nR
+      }, Uj
     }
 
-    function Zs() {
-      if (CR) return LR;
-      CR = 1;
+    function Ud() {
+      if (Zj) return yj;
+      Zj = 1;
       let {
-        SourceMapConsumer: II,
-        SourceMapGenerator: RI
-      } = wR, {
-        existsSync: sI,
-        readFileSync: WI
-      } = wR, {
-        dirname: QI,
-        join: TI
-      } = wR;
-      class eI {
-        constructor(II, RI) {
-          if (!1 === RI.map) return;
-          this.loadAnnotation(II), this.inline = this.startWith(this.annotation, "data:");
-          let sI = RI.map ? RI.map.prev : void 0,
-            WI = this.loadMap(RI.from, sI);
-          !this.mapFile && RI.from && (this.mapFile = RI.from), this.mapFile && (this.root = QI(this.mapFile)), WI && (this.text = WI)
+        SourceMapConsumer: ss,
+        SourceMapGenerator: ds
+      } = ij, {
+        existsSync: xs,
+        readFileSync: fs
+      } = ij, {
+        dirname: Bs,
+        join: Gs
+      } = ij;
+      class Ys {
+        constructor(ss, ds) {
+          if (!1 === ds.map) return;
+          this.loadAnnotation(ss), this.inline = this.startWith(this.annotation, "data:");
+          let xs = ds.map ? ds.map.prev : void 0,
+            fs = this.loadMap(ds.from, xs);
+          !this.mapFile && ds.from && (this.mapFile = ds.from), this.mapFile && (this.root = Bs(this.mapFile)), fs && (this.text = fs)
         }
         consumer() {
-          return this.consumerCache || (this.consumerCache = new II(this.text)), this.consumerCache
+          return this.consumerCache || (this.consumerCache = new ss(this.text)), this.consumerCache
         }
-        decodeInline(II) {
-          if (/^data:application\/json;charset=utf-?8,/.test(II) || /^data:application\/json,/.test(II)) return decodeURIComponent(II.substr(RegExp.lastMatch.length));
-          if (/^data:application\/json;charset=utf-?8;base64,/.test(II) || /^data:application\/json;base64,/.test(II)) return RI = II.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(RI, "base64").toString() : window.atob(RI);
-          var RI;
-          let sI = II.match(/data:application\/json;([^,]+),/)[1];
-          throw new Error("Unsupported source map encoding " + sI)
+        decodeInline(ss) {
+          if (/^data:application\/json;charset=utf-?8,/.test(ss) || /^data:application\/json,/.test(ss)) return decodeURIComponent(ss.substr(RegExp.lastMatch.length));
+          if (/^data:application\/json;charset=utf-?8;base64,/.test(ss) || /^data:application\/json;base64,/.test(ss)) return ds = ss.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(ds, "base64").toString() : window.atob(ds);
+          var ds;
+          let xs = ss.match(/data:application\/json;([^,]+),/)[1];
+          throw new Error("Unsupported source map encoding " + xs)
         }
-        getAnnotationURL(II) {
-          return II.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
+        getAnnotationURL(ss) {
+          return ss.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
         }
-        isMap(II) {
-          return "object" === typeof II && ("string" === typeof II.mappings || "string" === typeof II._mappings || Array.isArray(II.sections))
+        isMap(ss) {
+          return "object" === typeof ss && ("string" === typeof ss.mappings || "string" === typeof ss._mappings || Array.isArray(ss.sections))
         }
-        loadAnnotation(II) {
-          let RI = II.match(/\/\*\s*# sourceMappingURL=/gm);
-          if (!RI) return;
-          let sI = II.lastIndexOf(RI.pop()),
-            WI = II.indexOf("*/", sI);
-          sI > -1 && WI > -1 && (this.annotation = this.getAnnotationURL(II.substring(sI, WI)))
+        loadAnnotation(ss) {
+          let ds = ss.match(/\/\*\s*# sourceMappingURL=/gm);
+          if (!ds) return;
+          let xs = ss.lastIndexOf(ds.pop()),
+            fs = ss.indexOf("*/", xs);
+          xs > -1 && fs > -1 && (this.annotation = this.getAnnotationURL(ss.substring(xs, fs)))
         }
-        loadFile(II) {
-          if (this.root = QI(II), sI(II)) return this.mapFile = II, WI(II, "utf-8").toString().trim()
+        loadFile(ss) {
+          if (this.root = Bs(ss), xs(ss)) return this.mapFile = ss, fs(ss, "utf-8").toString().trim()
         }
-        loadMap(sI, WI) {
-          if (!1 === WI) return !1;
-          if (WI) {
-            if ("string" === typeof WI) return WI;
-            if ("function" !== typeof WI) {
-              if (WI instanceof II) return RI.fromSourceMap(WI).toString();
-              if (WI instanceof RI) return WI.toString();
-              if (this.isMap(WI)) return JSON.stringify(WI);
-              throw new Error("Unsupported previous source map format: " + WI.toString())
+        loadMap(xs, fs) {
+          if (!1 === fs) return !1;
+          if (fs) {
+            if ("string" === typeof fs) return fs;
+            if ("function" !== typeof fs) {
+              if (fs instanceof ss) return ds.fromSourceMap(fs).toString();
+              if (fs instanceof ds) return fs.toString();
+              if (this.isMap(fs)) return JSON.stringify(fs);
+              throw new Error("Unsupported previous source map format: " + fs.toString())
             } {
-              let II = WI(sI);
-              if (II) {
-                let RI = this.loadFile(II);
-                if (!RI) throw new Error("Unable to load previous source map: " + II.toString());
-                return RI
+              let ss = fs(xs);
+              if (ss) {
+                let ds = this.loadFile(ss);
+                if (!ds) throw new Error("Unable to load previous source map: " + ss.toString());
+                return ds
               }
             }
           } else {
             if (this.inline) return this.decodeInline(this.annotation);
             if (this.annotation) {
-              let II = this.annotation;
-              return sI && (II = TI(QI(sI), II)), this.loadFile(II)
+              let ss = this.annotation;
+              return xs && (ss = Gs(Bs(xs), ss)), this.loadFile(ss)
             }
           }
         }
-        startWith(II, RI) {
-          return !!II && II.substr(0, RI.length) === RI
+        startWith(ss, ds) {
+          return !!ss && ss.substr(0, ds.length) === ds
         }
         withContent() {
           return !!(this.consumer().sourcesContent && this.consumer().sourcesContent.length > 0)
         }
       }
-      return LR = eI, eI.default = eI, LR
+      return yj = Ys, Ys.default = Ys, yj
     }
 
-    function Ls() {
-      if (iR) return FR;
-      iR = 1;
+    function Td() {
+      if (Aj) return Cj;
+      Aj = 1;
       let {
-        SourceMapConsumer: II,
-        SourceMapGenerator: RI
-      } = wR, {
-        fileURLToPath: sI,
-        pathToFileURL: WI
-      } = wR, {
-        isAbsolute: QI,
-        resolve: TI
-      } = wR, {
-        nanoid: eI
-      } = ns(), gI = wR, MI = bR(), OI = Zs(), lI = Symbol("fromOffsetCache"), AI = Boolean(II && RI), cI = Boolean(TI && QI);
-      class zI {
-        constructor(II) {
-          let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (null === II || "undefined" === typeof II || "object" === typeof II && !II.toString) throw new Error(`PostCSS received ${II} instead of CSS string`);
-          if (this.css = II.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, RI.from && (!cI || /^\w+:\/\//.test(RI.from) || QI(RI.from) ? this.file = RI.from : this.file = TI(RI.from)), cI && AI) {
-            let II = new OI(this.css, RI);
-            if (II.text) {
-              this.map = II;
-              let RI = II.consumer().file;
-              !this.file && RI && (this.file = this.mapResolve(RI))
+        SourceMapConsumer: ss,
+        SourceMapGenerator: ds
+      } = ij, {
+        fileURLToPath: xs,
+        pathToFileURL: fs
+      } = ij, {
+        isAbsolute: Bs,
+        resolve: Gs
+      } = ij, {
+        nanoid: Ys
+      } = vd(), Xs = ij, rs = uj(), Es = Ud(), qs = Symbol("fromOffsetCache"), Ns = Boolean(ss && ds), Ks = Boolean(Gs && Bs);
+      class ws {
+        constructor(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (null === ss || "undefined" === typeof ss || "object" === typeof ss && !ss.toString) throw new Error(`PostCSS received ${ss} instead of CSS string`);
+          if (this.css = ss.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, ds.from && (!Ks || /^\w+:\/\//.test(ds.from) || Bs(ds.from) ? this.file = ds.from : this.file = Gs(ds.from)), Ks && Ns) {
+            let ss = new Es(this.css, ds);
+            if (ss.text) {
+              this.map = ss;
+              let ds = ss.consumer().file;
+              !this.file && ds && (this.file = this.mapResolve(ds))
             }
           }
-          this.file || (this.id = "<input css " + eI(6) + ">"), this.map && (this.map.file = this.from)
+          this.file || (this.id = "<input css " + Ys(6) + ">"), this.map && (this.map.file = this.from)
         }
-        error(II, RI, sI) {
-          let QI, TI, eI, gI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-          if (RI && "object" === typeof RI) {
-            let II = RI,
-              WI = sI;
-            if ("number" === typeof II.offset) {
-              let WI = this.fromOffset(II.offset);
-              RI = WI.line, sI = WI.col
-            } else RI = II.line, sI = II.column;
-            if ("number" === typeof WI.offset) {
-              let II = this.fromOffset(WI.offset);
-              TI = II.line, eI = II.col
-            } else TI = WI.line, eI = WI.column
-          } else if (!sI) {
-            let II = this.fromOffset(RI);
-            RI = II.line, sI = II.col
+        error(ss, ds, xs) {
+          let Bs, Gs, Ys, Xs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+          if (ds && "object" === typeof ds) {
+            let ss = ds,
+              fs = xs;
+            if ("number" === typeof ss.offset) {
+              let fs = this.fromOffset(ss.offset);
+              ds = fs.line, xs = fs.col
+            } else ds = ss.line, xs = ss.column;
+            if ("number" === typeof fs.offset) {
+              let ss = this.fromOffset(fs.offset);
+              Gs = ss.line, Ys = ss.col
+            } else Gs = fs.line, Ys = fs.column
+          } else if (!xs) {
+            let ss = this.fromOffset(ds);
+            ds = ss.line, xs = ss.col
           }
-          let OI = this.origin(RI, sI, TI, eI);
-          return QI = OI ? new MI(II, void 0 === OI.endLine ? OI.line : {
-            column: OI.column,
-            line: OI.line
-          }, void 0 === OI.endLine ? OI.column : {
-            column: OI.endColumn,
-            line: OI.endLine
-          }, OI.source, OI.file, gI.plugin) : new MI(II, void 0 === TI ? RI : {
-            column: sI,
-            line: RI
-          }, void 0 === TI ? sI : {
-            column: eI,
-            line: TI
-          }, this.css, this.file, gI.plugin), QI.input = {
-            column: sI,
-            endColumn: eI,
-            endLine: TI,
-            line: RI,
+          let Es = this.origin(ds, xs, Gs, Ys);
+          return Bs = Es ? new rs(ss, void 0 === Es.endLine ? Es.line : {
+            column: Es.column,
+            line: Es.line
+          }, void 0 === Es.endLine ? Es.column : {
+            column: Es.endColumn,
+            line: Es.endLine
+          }, Es.source, Es.file, Xs.plugin) : new rs(ss, void 0 === Gs ? ds : {
+            column: xs,
+            line: ds
+          }, void 0 === Gs ? xs : {
+            column: Ys,
+            line: Gs
+          }, this.css, this.file, Xs.plugin), Bs.input = {
+            column: xs,
+            endColumn: Ys,
+            endLine: Gs,
+            line: ds,
             source: this.css
-          }, this.file && (WI && (QI.input.url = WI(this.file).toString()), QI.input.file = this.file), QI
+          }, this.file && (fs && (Bs.input.url = fs(this.file).toString()), Bs.input.file = this.file), Bs
         }
-        fromOffset(II) {
-          let RI, sI;
-          if (this[lI]) sI = this[lI];
+        fromOffset(ss) {
+          let ds, xs;
+          if (this[qs]) xs = this[qs];
           else {
-            let II = this.css.split("\n");
-            sI = new Array(II.length);
-            let RI = 0;
-            for (let WI = 0, QI = II.length; WI < QI; WI++) sI[WI] = RI, RI += II[WI].length + 1;
-            this[lI] = sI
+            let ss = this.css.split("\n");
+            xs = new Array(ss.length);
+            let ds = 0;
+            for (let fs = 0, Bs = ss.length; fs < Bs; fs++) xs[fs] = ds, ds += ss[fs].length + 1;
+            this[qs] = xs
           }
-          RI = sI[sI.length - 1];
-          let WI = 0;
-          if (II >= RI) WI = sI.length - 1;
+          ds = xs[xs.length - 1];
+          let fs = 0;
+          if (ss >= ds) fs = xs.length - 1;
           else {
-            let RI, QI = sI.length - 2;
-            for (; WI < QI;)
-              if (RI = WI + (QI - WI >> 1), II < sI[RI]) QI = RI - 1;
+            let ds, Bs = xs.length - 2;
+            for (; fs < Bs;)
+              if (ds = fs + (Bs - fs >> 1), ss < xs[ds]) Bs = ds - 1;
               else {
-                if (!(II >= sI[RI + 1])) {
-                  WI = RI;
+                if (!(ss >= xs[ds + 1])) {
+                  fs = ds;
                   break
                 }
-                WI = RI + 1
+                fs = ds + 1
               }
           }
           return {
-            col: II - sI[WI] + 1,
-            line: WI + 1
+            col: ss - xs[fs] + 1,
+            line: fs + 1
           }
         }
-        mapResolve(II) {
-          return /^\w+:\/\//.test(II) ? II : TI(this.map.consumer().sourceRoot || this.map.root || ".", II)
+        mapResolve(ss) {
+          return /^\w+:\/\//.test(ss) ? ss : Gs(this.map.consumer().sourceRoot || this.map.root || ".", ss)
         }
-        origin(II, RI, TI, eI) {
+        origin(ss, ds, Gs, Ys) {
           if (!this.map) return !1;
-          let gI, MI, OI = this.map.consumer(),
-            lI = OI.originalPositionFor({
-              column: RI,
-              line: II
+          let Xs, rs, Es = this.map.consumer(),
+            qs = Es.originalPositionFor({
+              column: ds,
+              line: ss
             });
-          if (!lI.source) return !1;
-          "number" === typeof TI && (gI = OI.originalPositionFor({
-            column: eI,
-            line: TI
-          })), MI = QI(lI.source) ? WI(lI.source) : new URL(lI.source, this.map.consumer().sourceRoot || WI(this.map.mapFile));
-          let AI = {
-            column: lI.column,
-            endColumn: gI && gI.column,
-            endLine: gI && gI.line,
-            line: lI.line,
-            url: MI.toString()
+          if (!qs.source) return !1;
+          "number" === typeof Gs && (Xs = Es.originalPositionFor({
+            column: Ys,
+            line: Gs
+          })), rs = Bs(qs.source) ? fs(qs.source) : new URL(qs.source, this.map.consumer().sourceRoot || fs(this.map.mapFile));
+          let Ns = {
+            column: qs.column,
+            endColumn: Xs && Xs.column,
+            endLine: Xs && Xs.line,
+            line: qs.line,
+            url: rs.toString()
           };
-          if ("file:" === MI.protocol) {
-            if (!sI) throw new Error("file: protocol is not available in this PostCSS build");
-            AI.file = sI(MI)
+          if ("file:" === rs.protocol) {
+            if (!xs) throw new Error("file: protocol is not available in this PostCSS build");
+            Ns.file = xs(rs)
           }
-          let cI = OI.sourceContentFor(lI.source);
-          return cI && (AI.source = cI), AI
+          let Ks = Es.sourceContentFor(qs.source);
+          return Ks && (Ns.source = Ks), Ns
         }
         toJSON() {
-          let II = {};
-          for (let RI of ["hasBOM", "css", "file", "id"]) null != this[RI] && (II[RI] = this[RI]);
-          return this.map && (II.map = {
+          let ss = {};
+          for (let ds of ["hasBOM", "css", "file", "id"]) null != this[ds] && (ss[ds] = this[ds]);
+          return this.map && (ss.map = {
             ...this.map
-          }, II.map.consumerCache && (II.map.consumerCache = void 0)), II
+          }, ss.map.consumerCache && (ss.map.consumerCache = void 0)), ss
         }
         get from() {
           return this.file || this.id
         }
       }
-      return FR = zI, zI.default = zI, gI && gI.registerInput && gI.registerInput(zI), FR
+      return Cj = ws, ws.default = ws, Xs && Xs.registerInput && Xs.registerInput(ws), Cj
     }
 
-    function Cs() {
-      if (VR) return mR;
-      VR = 1;
+    function yd() {
+      if (aj) return zj;
+      aj = 1;
       let {
-        SourceMapConsumer: II,
-        SourceMapGenerator: RI
-      } = wR, {
-        dirname: sI,
-        relative: WI,
-        resolve: QI,
-        sep: TI
-      } = wR, {
-        pathToFileURL: eI
-      } = wR, gI = Ls(), MI = Boolean(II && RI), OI = Boolean(sI && QI && WI && TI);
-      return mR = class {
-        constructor(II, RI, sI, WI) {
-          this.stringify = II, this.mapOpts = sI.map || {}, this.root = RI, this.opts = sI, this.css = WI, this.originalCSS = WI, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
+        SourceMapConsumer: ss,
+        SourceMapGenerator: ds
+      } = ij, {
+        dirname: xs,
+        relative: fs,
+        resolve: Bs,
+        sep: Gs
+      } = ij, {
+        pathToFileURL: Ys
+      } = ij, Xs = Td(), rs = Boolean(ss && ds), Es = Boolean(xs && Bs && fs && Gs);
+      return zj = class {
+        constructor(ss, ds, xs, fs) {
+          this.stringify = ss, this.mapOpts = xs.map || {}, this.root = ds, this.opts = xs, this.css = fs, this.originalCSS = fs, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
         }
         addAnnotation() {
-          let II;
-          II = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
-          let RI = "\n";
-          this.css.includes("\r\n") && (RI = "\r\n"), this.css += RI + "/*# sourceMappingURL=" + II + " */"
+          let ss;
+          ss = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
+          let ds = "\n";
+          this.css.includes("\r\n") && (ds = "\r\n"), this.css += ds + "/*# sourceMappingURL=" + ss + " */"
         }
         applyPrevMaps() {
-          for (let RI of this.previous()) {
-            let WI, QI = this.toUrl(this.path(RI.file)),
-              TI = RI.root || sI(RI.file);
-            !1 === this.mapOpts.sourcesContent ? (WI = new II(RI.text), WI.sourcesContent && (WI.sourcesContent = null)) : WI = RI.consumer(), this.map.applySourceMap(WI, QI, this.toUrl(this.path(TI)))
+          for (let ds of this.previous()) {
+            let fs, Bs = this.toUrl(this.path(ds.file)),
+              Gs = ds.root || xs(ds.file);
+            !1 === this.mapOpts.sourcesContent ? (fs = new ss(ds.text), fs.sourcesContent && (fs.sourcesContent = null)) : fs = ds.consumer(), this.map.applySourceMap(fs, Bs, this.toUrl(this.path(Gs)))
           }
         }
         clearAnnotation() {
           if (!1 !== this.mapOpts.annotation)
             if (this.root) {
-              let II;
-              for (let RI = this.root.nodes.length - 1; RI >= 0; RI--) II = this.root.nodes[RI], "comment" === II.type && 0 === II.text.indexOf("# sourceMappingURL=") && this.root.removeChild(RI)
+              let ss;
+              for (let ds = this.root.nodes.length - 1; ds >= 0; ds--) ss = this.root.nodes[ds], "comment" === ss.type && 0 === ss.text.indexOf("# sourceMappingURL=") && this.root.removeChild(ds)
             } else this.css && (this.css = this.css.replace(/\n*?\/\*#[\S\s]*?\*\/$/gm, ""))
         }
         generate() {
-          if (this.clearAnnotation(), OI && MI && this.isMap()) return this.generateMap();
+          if (this.clearAnnotation(), Es && rs && this.isMap()) return this.generateMap();
           {
-            let II = "";
-            return this.stringify(this.root, (RI => {
-              II += RI
-            })), [II]
+            let ss = "";
+            return this.stringify(this.root, (ds => {
+              ss += ds
+            })), [ss]
           }
         }
         generateMap() {
           if (this.root) this.generateString();
           else if (1 === this.previous().length) {
-            let II = this.previous()[0].consumer();
-            II.file = this.outputFile(), this.map = RI.fromSourceMap(II, {
+            let ss = this.previous()[0].consumer();
+            ss.file = this.outputFile(), this.map = ds.fromSourceMap(ss, {
               ignoreInvalidMapping: !0
             })
-          } else this.map = new RI({
+          } else this.map = new ds({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           }), this.map.addMapping({
@@ -1816,14 +1817,14 @@ export const modules = {
           return this.isSourcesContent() && this.setSourcesContent(), this.root && this.previous().length > 0 && this.applyPrevMaps(), this.isAnnotation() && this.addAnnotation(), this.isInline() ? [this.css] : [this.css, this.map]
         }
         generateString() {
-          this.css = "", this.map = new RI({
+          this.css = "", this.map = new ds({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           });
-          let II, sI, WI = 1,
-            QI = 1,
-            TI = "<no source>",
-            eI = {
+          let ss, xs, fs = 1,
+            Bs = 1,
+            Gs = "<no source>",
+            Ys = {
               generated: {
                 column: 0,
                 line: 0
@@ -1834,281 +1835,281 @@ export const modules = {
               },
               source: ""
             };
-          this.stringify(this.root, ((RI, gI, MI) => {
-            if (this.css += RI, gI && "end" !== MI && (eI.generated.line = WI, eI.generated.column = QI - 1, gI.source && gI.source.start ? (eI.source = this.sourcePath(gI), eI.original.line = gI.source.start.line, eI.original.column = gI.source.start.column - 1, this.map.addMapping(eI)) : (eI.source = TI, eI.original.line = 1, eI.original.column = 0, this.map.addMapping(eI))), II = RI.match(/\n/g), II ? (WI += II.length, sI = RI.lastIndexOf("\n"), QI = RI.length - sI) : QI += RI.length, gI && "start" !== MI) {
-              let II = gI.parent || {
+          this.stringify(this.root, ((ds, Xs, rs) => {
+            if (this.css += ds, Xs && "end" !== rs && (Ys.generated.line = fs, Ys.generated.column = Bs - 1, Xs.source && Xs.source.start ? (Ys.source = this.sourcePath(Xs), Ys.original.line = Xs.source.start.line, Ys.original.column = Xs.source.start.column - 1, this.map.addMapping(Ys)) : (Ys.source = Gs, Ys.original.line = 1, Ys.original.column = 0, this.map.addMapping(Ys))), ss = ds.match(/\n/g), ss ? (fs += ss.length, xs = ds.lastIndexOf("\n"), Bs = ds.length - xs) : Bs += ds.length, Xs && "start" !== rs) {
+              let ss = Xs.parent || {
                 raws: {}
               };
-              ("decl" === gI.type || "atrule" === gI.type && !gI.nodes) && gI === II.last && !II.raws.semicolon || (gI.source && gI.source.end ? (eI.source = this.sourcePath(gI), eI.original.line = gI.source.end.line, eI.original.column = gI.source.end.column - 1, eI.generated.line = WI, eI.generated.column = QI - 2, this.map.addMapping(eI)) : (eI.source = TI, eI.original.line = 1, eI.original.column = 0, eI.generated.line = WI, eI.generated.column = QI - 1, this.map.addMapping(eI)))
+              ("decl" === Xs.type || "atrule" === Xs.type && !Xs.nodes) && Xs === ss.last && !ss.raws.semicolon || (Xs.source && Xs.source.end ? (Ys.source = this.sourcePath(Xs), Ys.original.line = Xs.source.end.line, Ys.original.column = Xs.source.end.column - 1, Ys.generated.line = fs, Ys.generated.column = Bs - 2, this.map.addMapping(Ys)) : (Ys.source = Gs, Ys.original.line = 1, Ys.original.column = 0, Ys.generated.line = fs, Ys.generated.column = Bs - 1, this.map.addMapping(Ys)))
             }
           }))
         }
         isAnnotation() {
-          return !!this.isInline() || ("undefined" !== typeof this.mapOpts.annotation ? this.mapOpts.annotation : !this.previous().length || this.previous().some((II => II.annotation)))
+          return !!this.isInline() || ("undefined" !== typeof this.mapOpts.annotation ? this.mapOpts.annotation : !this.previous().length || this.previous().some((ss => ss.annotation)))
         }
         isInline() {
           if ("undefined" !== typeof this.mapOpts.inline) return this.mapOpts.inline;
-          let II = this.mapOpts.annotation;
-          return ("undefined" === typeof II || !0 === II) && (!this.previous().length || this.previous().some((II => II.inline)))
+          let ss = this.mapOpts.annotation;
+          return ("undefined" === typeof ss || !0 === ss) && (!this.previous().length || this.previous().some((ss => ss.inline)))
         }
         isMap() {
           return "undefined" !== typeof this.opts.map ? !!this.opts.map : this.previous().length > 0
         }
         isSourcesContent() {
-          return "undefined" !== typeof this.mapOpts.sourcesContent ? this.mapOpts.sourcesContent : !this.previous().length || this.previous().some((II => II.withContent()))
+          return "undefined" !== typeof this.mapOpts.sourcesContent ? this.mapOpts.sourcesContent : !this.previous().length || this.previous().some((ss => ss.withContent()))
         }
         outputFile() {
           return this.opts.to ? this.path(this.opts.to) : this.opts.from ? this.path(this.opts.from) : "to.css"
         }
-        path(II) {
-          if (this.mapOpts.absolute) return II;
-          if (60 === II.charCodeAt(0)) return II;
-          if (/^\w+:\/\//.test(II)) return II;
-          let RI = this.memoizedPaths.get(II);
-          if (RI) return RI;
-          let TI = this.opts.to ? sI(this.opts.to) : ".";
-          "string" === typeof this.mapOpts.annotation && (TI = sI(QI(TI, this.mapOpts.annotation)));
-          let eI = WI(TI, II);
-          return this.memoizedPaths.set(II, eI), eI
+        path(ss) {
+          if (this.mapOpts.absolute) return ss;
+          if (60 === ss.charCodeAt(0)) return ss;
+          if (/^\w+:\/\//.test(ss)) return ss;
+          let ds = this.memoizedPaths.get(ss);
+          if (ds) return ds;
+          let Gs = this.opts.to ? xs(this.opts.to) : ".";
+          "string" === typeof this.mapOpts.annotation && (Gs = xs(Bs(Gs, this.mapOpts.annotation)));
+          let Ys = fs(Gs, ss);
+          return this.memoizedPaths.set(ss, Ys), Ys
         }
         previous() {
           if (!this.previousMaps)
-            if (this.previousMaps = [], this.root) this.root.walk((II => {
-              if (II.source && II.source.input.map) {
-                let RI = II.source.input.map;
-                this.previousMaps.includes(RI) || this.previousMaps.push(RI)
+            if (this.previousMaps = [], this.root) this.root.walk((ss => {
+              if (ss.source && ss.source.input.map) {
+                let ds = ss.source.input.map;
+                this.previousMaps.includes(ds) || this.previousMaps.push(ds)
               }
             }));
             else {
-              let II = new gI(this.originalCSS, this.opts);
-              II.map && this.previousMaps.push(II.map)
+              let ss = new Xs(this.originalCSS, this.opts);
+              ss.map && this.previousMaps.push(ss.map)
             } return this.previousMaps
         }
         setSourcesContent() {
-          let II = {};
-          if (this.root) this.root.walk((RI => {
-            if (RI.source) {
-              let sI = RI.source.input.from;
-              if (sI && !II[sI]) {
-                II[sI] = !0;
-                let WI = this.usesFileUrls ? this.toFileUrl(sI) : this.toUrl(this.path(sI));
-                this.map.setSourceContent(WI, RI.source.input.css)
+          let ss = {};
+          if (this.root) this.root.walk((ds => {
+            if (ds.source) {
+              let xs = ds.source.input.from;
+              if (xs && !ss[xs]) {
+                ss[xs] = !0;
+                let fs = this.usesFileUrls ? this.toFileUrl(xs) : this.toUrl(this.path(xs));
+                this.map.setSourceContent(fs, ds.source.input.css)
               }
             }
           }));
           else if (this.css) {
-            let II = this.opts.from ? this.toUrl(this.path(this.opts.from)) : "<no source>";
-            this.map.setSourceContent(II, this.css)
+            let ss = this.opts.from ? this.toUrl(this.path(this.opts.from)) : "<no source>";
+            this.map.setSourceContent(ss, this.css)
           }
         }
-        sourcePath(II) {
-          return this.mapOpts.from ? this.toUrl(this.mapOpts.from) : this.usesFileUrls ? this.toFileUrl(II.source.input.from) : this.toUrl(this.path(II.source.input.from))
+        sourcePath(ss) {
+          return this.mapOpts.from ? this.toUrl(this.mapOpts.from) : this.usesFileUrls ? this.toFileUrl(ss.source.input.from) : this.toUrl(this.path(ss.source.input.from))
         }
-        toBase64(II) {
-          return Buffer ? Buffer.from(II).toString("base64") : window.btoa(unescape(encodeURIComponent(II)))
+        toBase64(ss) {
+          return Buffer ? Buffer.from(ss).toString("base64") : window.btoa(unescape(encodeURIComponent(ss)))
         }
-        toFileUrl(II) {
-          let RI = this.memoizedFileURLs.get(II);
-          if (RI) return RI;
-          if (eI) {
-            let RI = eI(II).toString();
-            return this.memoizedFileURLs.set(II, RI), RI
+        toFileUrl(ss) {
+          let ds = this.memoizedFileURLs.get(ss);
+          if (ds) return ds;
+          if (Ys) {
+            let ds = Ys(ss).toString();
+            return this.memoizedFileURLs.set(ss, ds), ds
           }
           throw new Error("`map.absolute` option is not available in this PostCSS build")
         }
-        toUrl(II) {
-          let RI = this.memoizedURLs.get(II);
-          if (RI) return RI;
-          "\\" === TI && (II = II.replace(/\\/g, "/"));
-          let sI = encodeURI(II).replace(/[#?]/g, encodeURIComponent);
-          return this.memoizedURLs.set(II, sI), sI
+        toUrl(ss) {
+          let ds = this.memoizedURLs.get(ss);
+          if (ds) return ds;
+          "\\" === Gs && (ss = ss.replace(/\\/g, "/"));
+          let xs = encodeURI(ss).replace(/[#?]/g, encodeURIComponent);
+          return this.memoizedURLs.set(ss, xs), xs
         }
       }
     }
 
-    function Fs() {
-      if (BR) return DR;
-      BR = 1;
-      let II = rs();
-      class RI extends II {
-        constructor(II) {
-          super(II), this.type = "comment"
+    function Zd() {
+      if (oj) return lj;
+      oj = 1;
+      let ss = cd();
+      class ds extends ss {
+        constructor(ss) {
+          super(ss), this.type = "comment"
         }
       }
-      return DR = RI, RI.default = RI, DR
+      return lj = ds, ds.default = ds, lj
     }
 
-    function is() {
-      if (fR) return tR;
-      fR = 1;
-      let II, RI, sI, WI, {
-          isClean: QI,
-          my: TI
-        } = ps(),
-        eI = ds(),
-        gI = Fs(),
-        MI = rs();
+    function Cd() {
+      if (Ij) return mj;
+      Ij = 1;
+      let ss, ds, xs, fs, {
+          isClean: Bs,
+          my: Gs
+        } = Sd(),
+        Ys = Hd(),
+        Xs = Zd(),
+        rs = cd();
 
-      function OI(II) {
-        return II.map((II => (II.nodes && (II.nodes = OI(II.nodes)), delete II.source, II)))
+      function Es(ss) {
+        return ss.map((ss => (ss.nodes && (ss.nodes = Es(ss.nodes)), delete ss.source, ss)))
       }
 
-      function lI(II) {
-        if (II[QI] = !1, II.proxyOf.nodes)
-          for (let RI of II.proxyOf.nodes) lI(RI)
+      function qs(ss) {
+        if (ss[Bs] = !1, ss.proxyOf.nodes)
+          for (let ds of ss.proxyOf.nodes) qs(ds)
       }
-      class AI extends MI {
+      class Ns extends rs {
         append() {
-          for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-          for (let WI of RI) {
-            let II = this.normalize(WI, this.last);
-            for (let RI of II) this.proxyOf.nodes.push(RI)
+          for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+          for (let fs of ds) {
+            let ss = this.normalize(fs, this.last);
+            for (let ds of ss) this.proxyOf.nodes.push(ds)
           }
           return this.markDirty(), this
         }
-        cleanRaws(II) {
-          if (super.cleanRaws(II), this.nodes)
-            for (let RI of this.nodes) RI.cleanRaws(II)
+        cleanRaws(ss) {
+          if (super.cleanRaws(ss), this.nodes)
+            for (let ds of this.nodes) ds.cleanRaws(ss)
         }
-        each(II) {
+        each(ss) {
           if (!this.proxyOf.nodes) return;
-          let RI, sI, WI = this.getIterator();
-          for (; this.indexes[WI] < this.proxyOf.nodes.length && (RI = this.indexes[WI], sI = II(this.proxyOf.nodes[RI], RI), !1 !== sI);) this.indexes[WI] += 1;
-          return delete this.indexes[WI], sI
+          let ds, xs, fs = this.getIterator();
+          for (; this.indexes[fs] < this.proxyOf.nodes.length && (ds = this.indexes[fs], xs = ss(this.proxyOf.nodes[ds], ds), !1 !== xs);) this.indexes[fs] += 1;
+          return delete this.indexes[fs], xs
         }
-        every(II) {
-          return this.nodes.every(II)
+        every(ss) {
+          return this.nodes.every(ss)
         }
         getIterator() {
           this.lastEach || (this.lastEach = 0), this.indexes || (this.indexes = {}), this.lastEach += 1;
-          let II = this.lastEach;
-          return this.indexes[II] = 0, II
+          let ss = this.lastEach;
+          return this.indexes[ss] = 0, ss
         }
         getProxyProcessor() {
           return {
-            get: (II, RI) => "proxyOf" === RI ? II : II[RI] ? "each" === RI || "string" === typeof RI && RI.startsWith("walk") ? function() {
-              for (var sI = arguments.length, WI = new Array(sI), QI = 0; QI < sI; QI++) WI[QI] = arguments[QI];
-              return II[RI](...WI.map((II => "function" === typeof II ? (RI, sI) => II(RI.toProxy(), sI) : II)))
-            } : "every" === RI || "some" === RI ? sI => II[RI]((function(II) {
-              for (var RI = arguments.length, WI = new Array(RI > 1 ? RI - 1 : 0), QI = 1; QI < RI; QI++) WI[QI - 1] = arguments[QI];
-              return sI(II.toProxy(), ...WI)
-            })) : "root" === RI ? () => II.root().toProxy() : "nodes" === RI ? II.nodes.map((II => II.toProxy())) : "first" === RI || "last" === RI ? II[RI].toProxy() : II[RI] : II[RI],
-            set: (II, RI, sI) => (II[RI] === sI || (II[RI] = sI, "name" !== RI && "params" !== RI && "selector" !== RI || II.markDirty()), !0)
+            get: (ss, ds) => "proxyOf" === ds ? ss : ss[ds] ? "each" === ds || "string" === typeof ds && ds.startsWith("walk") ? function() {
+              for (var xs = arguments.length, fs = new Array(xs), Bs = 0; Bs < xs; Bs++) fs[Bs] = arguments[Bs];
+              return ss[ds](...fs.map((ss => "function" === typeof ss ? (ds, xs) => ss(ds.toProxy(), xs) : ss)))
+            } : "every" === ds || "some" === ds ? xs => ss[ds]((function(ss) {
+              for (var ds = arguments.length, fs = new Array(ds > 1 ? ds - 1 : 0), Bs = 1; Bs < ds; Bs++) fs[Bs - 1] = arguments[Bs];
+              return xs(ss.toProxy(), ...fs)
+            })) : "root" === ds ? () => ss.root().toProxy() : "nodes" === ds ? ss.nodes.map((ss => ss.toProxy())) : "first" === ds || "last" === ds ? ss[ds].toProxy() : ss[ds] : ss[ds],
+            set: (ss, ds, xs) => (ss[ds] === xs || (ss[ds] = xs, "name" !== ds && "params" !== ds && "selector" !== ds || ss.markDirty()), !0)
           }
         }
-        index(II) {
-          return "number" === typeof II ? II : (II.proxyOf && (II = II.proxyOf), this.proxyOf.nodes.indexOf(II))
+        index(ss) {
+          return "number" === typeof ss ? ss : (ss.proxyOf && (ss = ss.proxyOf), this.proxyOf.nodes.indexOf(ss))
         }
-        insertAfter(II, RI) {
-          let sI, WI = this.index(II),
-            QI = this.normalize(RI, this.proxyOf.nodes[WI]).reverse();
-          WI = this.index(II);
-          for (let TI of QI) this.proxyOf.nodes.splice(WI + 1, 0, TI);
-          for (let TI in this.indexes) sI = this.indexes[TI], WI < sI && (this.indexes[TI] = sI + QI.length);
+        insertAfter(ss, ds) {
+          let xs, fs = this.index(ss),
+            Bs = this.normalize(ds, this.proxyOf.nodes[fs]).reverse();
+          fs = this.index(ss);
+          for (let Gs of Bs) this.proxyOf.nodes.splice(fs + 1, 0, Gs);
+          for (let Gs in this.indexes) xs = this.indexes[Gs], fs < xs && (this.indexes[Gs] = xs + Bs.length);
           return this.markDirty(), this
         }
-        insertBefore(II, RI) {
-          let sI, WI = this.index(II),
-            QI = 0 === WI && "prepend",
-            TI = this.normalize(RI, this.proxyOf.nodes[WI], QI).reverse();
-          WI = this.index(II);
-          for (let eI of TI) this.proxyOf.nodes.splice(WI, 0, eI);
-          for (let eI in this.indexes) sI = this.indexes[eI], WI <= sI && (this.indexes[eI] = sI + TI.length);
+        insertBefore(ss, ds) {
+          let xs, fs = this.index(ss),
+            Bs = 0 === fs && "prepend",
+            Gs = this.normalize(ds, this.proxyOf.nodes[fs], Bs).reverse();
+          fs = this.index(ss);
+          for (let Ys of Gs) this.proxyOf.nodes.splice(fs, 0, Ys);
+          for (let Ys in this.indexes) xs = this.indexes[Ys], fs <= xs && (this.indexes[Ys] = xs + Gs.length);
           return this.markDirty(), this
         }
-        normalize(WI, MI) {
-          if ("string" === typeof WI) WI = OI(II(WI).nodes);
-          else if ("undefined" === typeof WI) WI = [];
-          else if (Array.isArray(WI)) {
-            WI = WI.slice(0);
-            for (let II of WI) II.parent && II.parent.removeChild(II, "ignore")
-          } else if ("root" === WI.type && "document" !== this.type) {
-            WI = WI.nodes.slice(0);
-            for (let II of WI) II.parent && II.parent.removeChild(II, "ignore")
-          } else if (WI.type) WI = [WI];
-          else if (WI.prop) {
-            if ("undefined" === typeof WI.value) throw new Error("Value field is missed in node creation");
-            "string" !== typeof WI.value && (WI.value = String(WI.value)), WI = [new eI(WI)]
-          } else if (WI.selector) WI = [new RI(WI)];
-          else if (WI.name) WI = [new sI(WI)];
+        normalize(fs, rs) {
+          if ("string" === typeof fs) fs = Es(ss(fs).nodes);
+          else if ("undefined" === typeof fs) fs = [];
+          else if (Array.isArray(fs)) {
+            fs = fs.slice(0);
+            for (let ss of fs) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if ("root" === fs.type && "document" !== this.type) {
+            fs = fs.nodes.slice(0);
+            for (let ss of fs) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if (fs.type) fs = [fs];
+          else if (fs.prop) {
+            if ("undefined" === typeof fs.value) throw new Error("Value field is missed in node creation");
+            "string" !== typeof fs.value && (fs.value = String(fs.value)), fs = [new Ys(fs)]
+          } else if (fs.selector) fs = [new ds(fs)];
+          else if (fs.name) fs = [new xs(fs)];
           else {
-            if (!WI.text) throw new Error("Unknown node type in node creation");
-            WI = [new gI(WI)]
+            if (!fs.text) throw new Error("Unknown node type in node creation");
+            fs = [new Xs(fs)]
           }
-          return WI.map((II => (II[TI] || AI.rebuild(II), (II = II.proxyOf).parent && II.parent.removeChild(II), II[QI] && lI(II), "undefined" === typeof II.raws.before && MI && "undefined" !== typeof MI.raws.before && (II.raws.before = MI.raws.before.replace(/\S/g, "")), II.parent = this.proxyOf, II)))
+          return fs.map((ss => (ss[Gs] || Ns.rebuild(ss), (ss = ss.proxyOf).parent && ss.parent.removeChild(ss), ss[Bs] && qs(ss), "undefined" === typeof ss.raws.before && rs && "undefined" !== typeof rs.raws.before && (ss.raws.before = rs.raws.before.replace(/\S/g, "")), ss.parent = this.proxyOf, ss)))
         }
         prepend() {
-          for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-          RI = RI.reverse();
-          for (let WI of RI) {
-            let II = this.normalize(WI, this.first, "prepend").reverse();
-            for (let RI of II) this.proxyOf.nodes.unshift(RI);
-            for (let RI in this.indexes) this.indexes[RI] = this.indexes[RI] + II.length
+          for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+          ds = ds.reverse();
+          for (let fs of ds) {
+            let ss = this.normalize(fs, this.first, "prepend").reverse();
+            for (let ds of ss) this.proxyOf.nodes.unshift(ds);
+            for (let ds in this.indexes) this.indexes[ds] = this.indexes[ds] + ss.length
           }
           return this.markDirty(), this
         }
-        push(II) {
-          return II.parent = this, this.proxyOf.nodes.push(II), this
+        push(ss) {
+          return ss.parent = this, this.proxyOf.nodes.push(ss), this
         }
         removeAll() {
-          for (let II of this.proxyOf.nodes) II.parent = void 0;
+          for (let ss of this.proxyOf.nodes) ss.parent = void 0;
           return this.proxyOf.nodes = [], this.markDirty(), this
         }
-        removeChild(II) {
-          let RI;
-          II = this.index(II), this.proxyOf.nodes[II].parent = void 0, this.proxyOf.nodes.splice(II, 1);
-          for (let sI in this.indexes) RI = this.indexes[sI], RI >= II && (this.indexes[sI] = RI - 1);
+        removeChild(ss) {
+          let ds;
+          ss = this.index(ss), this.proxyOf.nodes[ss].parent = void 0, this.proxyOf.nodes.splice(ss, 1);
+          for (let xs in this.indexes) ds = this.indexes[xs], ds >= ss && (this.indexes[xs] = ds - 1);
           return this.markDirty(), this
         }
-        replaceValues(II, RI, sI) {
-          return sI || (sI = RI, RI = {}), this.walkDecls((WI => {
-            RI.props && !RI.props.includes(WI.prop) || RI.fast && !WI.value.includes(RI.fast) || (WI.value = WI.value.replace(II, sI))
+        replaceValues(ss, ds, xs) {
+          return xs || (xs = ds, ds = {}), this.walkDecls((fs => {
+            ds.props && !ds.props.includes(fs.prop) || ds.fast && !fs.value.includes(ds.fast) || (fs.value = fs.value.replace(ss, xs))
           })), this.markDirty(), this
         }
-        some(II) {
-          return this.nodes.some(II)
+        some(ss) {
+          return this.nodes.some(ss)
         }
-        walk(II) {
-          return this.each(((RI, sI) => {
-            let WI;
+        walk(ss) {
+          return this.each(((ds, xs) => {
+            let fs;
             try {
-              WI = II(RI, sI)
-            } catch (QI) {
-              throw RI.addToError(QI)
+              fs = ss(ds, xs)
+            } catch (Bs) {
+              throw ds.addToError(Bs)
             }
-            return !1 !== WI && RI.walk && (WI = RI.walk(II)), WI
+            return !1 !== fs && ds.walk && (fs = ds.walk(ss)), fs
           }))
         }
-        walkAtRules(II, RI) {
-          return RI ? II instanceof RegExp ? this.walk(((sI, WI) => {
-            if ("atrule" === sI.type && II.test(sI.name)) return RI(sI, WI)
-          })) : this.walk(((sI, WI) => {
-            if ("atrule" === sI.type && sI.name === II) return RI(sI, WI)
-          })) : (RI = II, this.walk(((II, sI) => {
-            if ("atrule" === II.type) return RI(II, sI)
+        walkAtRules(ss, ds) {
+          return ds ? ss instanceof RegExp ? this.walk(((xs, fs) => {
+            if ("atrule" === xs.type && ss.test(xs.name)) return ds(xs, fs)
+          })) : this.walk(((xs, fs) => {
+            if ("atrule" === xs.type && xs.name === ss) return ds(xs, fs)
+          })) : (ds = ss, this.walk(((ss, xs) => {
+            if ("atrule" === ss.type) return ds(ss, xs)
           })))
         }
-        walkComments(II) {
-          return this.walk(((RI, sI) => {
-            if ("comment" === RI.type) return II(RI, sI)
+        walkComments(ss) {
+          return this.walk(((ds, xs) => {
+            if ("comment" === ds.type) return ss(ds, xs)
           }))
         }
-        walkDecls(II, RI) {
-          return RI ? II instanceof RegExp ? this.walk(((sI, WI) => {
-            if ("decl" === sI.type && II.test(sI.prop)) return RI(sI, WI)
-          })) : this.walk(((sI, WI) => {
-            if ("decl" === sI.type && sI.prop === II) return RI(sI, WI)
-          })) : (RI = II, this.walk(((II, sI) => {
-            if ("decl" === II.type) return RI(II, sI)
+        walkDecls(ss, ds) {
+          return ds ? ss instanceof RegExp ? this.walk(((xs, fs) => {
+            if ("decl" === xs.type && ss.test(xs.prop)) return ds(xs, fs)
+          })) : this.walk(((xs, fs) => {
+            if ("decl" === xs.type && xs.prop === ss) return ds(xs, fs)
+          })) : (ds = ss, this.walk(((ss, xs) => {
+            if ("decl" === ss.type) return ds(ss, xs)
           })))
         }
-        walkRules(II, RI) {
-          return RI ? II instanceof RegExp ? this.walk(((sI, WI) => {
-            if ("rule" === sI.type && II.test(sI.selector)) return RI(sI, WI)
-          })) : this.walk(((sI, WI) => {
-            if ("rule" === sI.type && sI.selector === II) return RI(sI, WI)
-          })) : (RI = II, this.walk(((II, sI) => {
-            if ("rule" === II.type) return RI(II, sI)
+        walkRules(ss, ds) {
+          return ds ? ss instanceof RegExp ? this.walk(((xs, fs) => {
+            if ("rule" === xs.type && ss.test(xs.selector)) return ds(xs, fs)
+          })) : this.walk(((xs, fs) => {
+            if ("rule" === xs.type && xs.selector === ss) return ds(xs, fs)
+          })) : (ds = ss, this.walk(((ss, xs) => {
+            if ("rule" === ss.type) return ds(ss, xs)
           })))
         }
         get first() {
@@ -2118,64 +2119,64 @@ export const modules = {
           if (this.proxyOf.nodes) return this.proxyOf.nodes[this.proxyOf.nodes.length - 1]
         }
       }
-      return AI.registerParse = RI => {
-        II = RI
-      }, AI.registerRule = II => {
-        RI = II
-      }, AI.registerAtRule = II => {
-        sI = II
-      }, AI.registerRoot = II => {
-        WI = II
-      }, tR = AI, AI.default = AI, AI.rebuild = II => {
-        "atrule" === II.type ? Object.setPrototypeOf(II, sI.prototype) : "rule" === II.type ? Object.setPrototypeOf(II, RI.prototype) : "decl" === II.type ? Object.setPrototypeOf(II, eI.prototype) : "comment" === II.type ? Object.setPrototypeOf(II, gI.prototype) : "root" === II.type && Object.setPrototypeOf(II, WI.prototype), II[TI] = !0, II.nodes && II.nodes.forEach((II => {
-          AI.rebuild(II)
+      return Ns.registerParse = ds => {
+        ss = ds
+      }, Ns.registerRule = ss => {
+        ds = ss
+      }, Ns.registerAtRule = ss => {
+        xs = ss
+      }, Ns.registerRoot = ss => {
+        fs = ss
+      }, mj = Ns, Ns.default = Ns, Ns.rebuild = ss => {
+        "atrule" === ss.type ? Object.setPrototypeOf(ss, xs.prototype) : "rule" === ss.type ? Object.setPrototypeOf(ss, ds.prototype) : "decl" === ss.type ? Object.setPrototypeOf(ss, Ys.prototype) : "comment" === ss.type ? Object.setPrototypeOf(ss, Xs.prototype) : "root" === ss.type && Object.setPrototypeOf(ss, fs.prototype), ss[Gs] = !0, ss.nodes && ss.nodes.forEach((ss => {
+          Ns.rebuild(ss)
         }))
-      }, tR
+      }, mj
     }
 
-    function ms() {
-      if (UR) return YR;
-      UR = 1;
-      let II, RI, sI = is();
-      class WI extends sI {
-        constructor(II) {
+    function Ad() {
+      if (kj) return Qj;
+      kj = 1;
+      let ss, ds, xs = Cd();
+      class fs extends xs {
+        constructor(ss) {
           super({
             type: "document",
-            ...II
+            ...ss
           }), this.nodes || (this.nodes = [])
         }
         toResult() {
-          let sI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new II(new RI, this, sI).stringify()
+          let xs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new ds, this, xs).stringify()
         }
       }
-      return WI.registerLazyResult = RI => {
-        II = RI
-      }, WI.registerProcessor = II => {
-        RI = II
-      }, YR = WI, WI.default = WI, YR
+      return fs.registerLazyResult = ds => {
+        ss = ds
+      }, fs.registerProcessor = ss => {
+        ds = ss
+      }, Qj = fs, fs.default = fs, Qj
     }
 
-    function Vs() {
-      if (uR) return GR;
-      uR = 1;
-      let II = {};
-      return GR = function(RI) {
-        II[RI] || (II[RI] = !0, "undefined" !== typeof console && console.warn && console.warn(RI))
+    function zd() {
+      if (nj) return Pj;
+      nj = 1;
+      let ss = {};
+      return Pj = function(ds) {
+        ss[ds] || (ss[ds] = !0, "undefined" !== typeof console && console.warn && console.warn(ds))
       }
     }
 
-    function Ds() {
-      if (aR) return NR;
-      aR = 1;
-      class II {
-        constructor(II) {
-          let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (this.type = "warning", this.text = II, RI.node && RI.node.source) {
-            let II = RI.node.rangeBy(RI);
-            this.line = II.start.line, this.column = II.start.column, this.endLine = II.end.line, this.endColumn = II.end.column
+    function ld() {
+      if (tj) return Mj;
+      tj = 1;
+      class ss {
+        constructor(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (this.type = "warning", this.text = ss, ds.node && ds.node.source) {
+            let ss = ds.node.rangeBy(ds);
+            this.line = ss.start.line, this.column = ss.start.column, this.endLine = ss.end.line, this.endColumn = ss.end.column
           }
-          for (let sI in RI) this[sI] = RI[sI]
+          for (let xs in ds) this[xs] = ds[xs]
         }
         toString() {
           return this.node ? this.node.error(this.text, {
@@ -2185,43 +2186,43 @@ export const modules = {
           }).message : this.plugin ? this.plugin + ": " + this.text : this.text
         }
       }
-      return NR = II, II.default = II, NR
+      return Mj = ss, ss.default = ss, Mj
     }
 
-    function Bs() {
-      if (PR) return oR;
-      PR = 1;
-      let II = Ds();
-      class RI {
-        constructor(II, RI, sI) {
-          this.processor = II, this.messages = [], this.root = RI, this.opts = sI, this.css = void 0, this.map = void 0
+    function od() {
+      if (Dj) return hj;
+      Dj = 1;
+      let ss = ld();
+      class ds {
+        constructor(ss, ds, xs) {
+          this.processor = ss, this.messages = [], this.root = ds, this.opts = xs, this.css = void 0, this.map = void 0
         }
         toString() {
           return this.css
         }
-        warn(RI) {
-          let sI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          sI.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (sI.plugin = this.lastPlugin.postcssPlugin);
-          let WI = new II(RI, sI);
-          return this.messages.push(WI), WI
+        warn(ds) {
+          let xs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          xs.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (xs.plugin = this.lastPlugin.postcssPlugin);
+          let fs = new ss(ds, xs);
+          return this.messages.push(fs), fs
         }
         warnings() {
-          return this.messages.filter((II => "warning" === II.type))
+          return this.messages.filter((ss => "warning" === ss.type))
         }
         get content() {
           return this.css
         }
       }
-      return oR = RI, RI.default = RI, oR
+      return hj = ds, ds.default = ds, hj
     }
 
-    function ts() {
-      if (Rs) return Is;
-      Rs = 1;
-      let II = is();
-      class RI extends II {
-        constructor(II) {
-          super(II), this.type = "atrule"
+    function md() {
+      if (xd) return dd;
+      xd = 1;
+      let ss = Cd();
+      class ds extends ss {
+        constructor(ss) {
+          super(ss), this.type = "atrule"
         }
         append() {
           return this.proxyOf.nodes || (this.nodes = []), super.append(...arguments)
@@ -2230,224 +2231,224 @@ export const modules = {
           return this.proxyOf.nodes || (this.nodes = []), super.prepend(...arguments)
         }
       }
-      return Is = RI, RI.default = RI, II.registerAtRule(RI), Is
+      return dd = ds, ds.default = ds, ss.registerAtRule(ds), dd
     }
 
-    function fs() {
-      if (Ws) return ss;
-      Ws = 1;
-      let II, RI, sI = is();
-      class WI extends sI {
-        constructor(II) {
-          super(II), this.type = "root", this.nodes || (this.nodes = [])
+    function Id() {
+      if (Jd) return fd;
+      Jd = 1;
+      let ss, ds, xs = Cd();
+      class fs extends xs {
+        constructor(ss) {
+          super(ss), this.type = "root", this.nodes || (this.nodes = [])
         }
-        normalize(II, RI, sI) {
-          let WI = super.normalize(II);
-          if (RI)
-            if ("prepend" === sI) this.nodes.length > 1 ? RI.raws.before = this.nodes[1].raws.before : delete RI.raws.before;
-            else if (this.first !== RI)
-            for (let QI of WI) QI.raws.before = RI.raws.before;
-          return WI
+        normalize(ss, ds, xs) {
+          let fs = super.normalize(ss);
+          if (ds)
+            if ("prepend" === xs) this.nodes.length > 1 ? ds.raws.before = this.nodes[1].raws.before : delete ds.raws.before;
+            else if (this.first !== ds)
+            for (let Bs of fs) Bs.raws.before = ds.raws.before;
+          return fs
         }
-        removeChild(II, RI) {
-          let sI = this.index(II);
-          return !RI && 0 === sI && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[sI].raws.before), super.removeChild(II)
+        removeChild(ss, ds) {
+          let xs = this.index(ss);
+          return !ds && 0 === xs && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[xs].raws.before), super.removeChild(ss)
         }
         toResult() {
-          let sI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new II(new RI, this, sI).stringify()
+          let xs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new ds, this, xs).stringify()
         }
       }
-      return WI.registerLazyResult = RI => {
-        II = RI
-      }, WI.registerProcessor = II => {
-        RI = II
-      }, ss = WI, WI.default = WI, sI.registerRoot(WI), ss
+      return fs.registerLazyResult = ds => {
+        ss = ds
+      }, fs.registerProcessor = ss => {
+        ds = ss
+      }, fd = fs, fs.default = fs, xs.registerRoot(fs), fd
     }
 
-    function Ys() {
-      if (Ts) return Qs;
-      Ts = 1;
-      let II = {
-        comma: RI => II.split(RI, [","], !0),
-        space: RI => II.split(RI, [" ", "\n", "\t"]),
-        split(II, RI, sI) {
-          let WI = [],
-            QI = "",
-            TI = !1,
-            eI = 0,
-            gI = !1,
-            MI = "",
-            OI = !1;
-          for (let lI of II) OI ? OI = !1 : "\\" === lI ? OI = !0 : gI ? lI === MI && (gI = !1) : '"' === lI || "'" === lI ? (gI = !0, MI = lI) : "(" === lI ? eI += 1 : ")" === lI ? eI > 0 && (eI -= 1) : 0 === eI && RI.includes(lI) && (TI = !0), TI ? ("" !== QI && WI.push(QI.trim()), QI = "", TI = !1) : QI += lI;
-          return (sI || "" !== QI) && WI.push(QI.trim()), WI
+    function Qd() {
+      if (Gd) return Bd;
+      Gd = 1;
+      let ss = {
+        comma: ds => ss.split(ds, [","], !0),
+        space: ds => ss.split(ds, [" ", "\n", "\t"]),
+        split(ss, ds, xs) {
+          let fs = [],
+            Bs = "",
+            Gs = !1,
+            Ys = 0,
+            Xs = !1,
+            rs = "",
+            Es = !1;
+          for (let qs of ss) Es ? Es = !1 : "\\" === qs ? Es = !0 : Xs ? qs === rs && (Xs = !1) : '"' === qs || "'" === qs ? (Xs = !0, rs = qs) : "(" === qs ? Ys += 1 : ")" === qs ? Ys > 0 && (Ys -= 1) : 0 === Ys && ds.includes(qs) && (Gs = !0), Gs ? ("" !== Bs && fs.push(Bs.trim()), Bs = "", Gs = !1) : Bs += qs;
+          return (xs || "" !== Bs) && fs.push(Bs.trim()), fs
         }
       };
-      return Qs = II, II.default = II, Qs
+      return Bd = ss, ss.default = ss, Bd
     }
 
-    function Us() {
-      if (gs) return es;
-      gs = 1;
-      let II = is(),
-        RI = Ys();
-      class sI extends II {
-        constructor(II) {
-          super(II), this.type = "rule", this.nodes || (this.nodes = [])
+    function kd() {
+      if (Xd) return Yd;
+      Xd = 1;
+      let ss = Cd(),
+        ds = Qd();
+      class xs extends ss {
+        constructor(ss) {
+          super(ss), this.type = "rule", this.nodes || (this.nodes = [])
         }
         get selectors() {
-          return RI.comma(this.selector)
+          return ds.comma(this.selector)
         }
-        set selectors(II) {
-          let RI = this.selector ? this.selector.match(/,\s*/) : null,
-            sI = RI ? RI[0] : "," + this.raw("between", "beforeOpen");
-          this.selector = II.join(sI)
+        set selectors(ss) {
+          let ds = this.selector ? this.selector.match(/,\s*/) : null,
+            xs = ds ? ds[0] : "," + this.raw("between", "beforeOpen");
+          this.selector = ss.join(xs)
         }
       }
-      return es = sI, sI.default = sI, II.registerRule(sI), es
+      return Yd = xs, xs.default = xs, ss.registerRule(xs), Yd
     }
 
-    function Gs() {
-      if (Os) return Ms;
-      Os = 1;
-      let II = ds(),
-        RI = function() {
-          if (hR) return yR;
-          hR = 1;
-          const II = "'".charCodeAt(0),
-            RI = '"'.charCodeAt(0),
-            sI = "\\".charCodeAt(0),
-            WI = "/".charCodeAt(0),
-            QI = "\n".charCodeAt(0),
-            TI = " ".charCodeAt(0),
-            eI = "\f".charCodeAt(0),
-            gI = "\t".charCodeAt(0),
-            MI = "\r".charCodeAt(0),
-            OI = "[".charCodeAt(0),
-            lI = "]".charCodeAt(0),
-            AI = "(".charCodeAt(0),
-            cI = ")".charCodeAt(0),
-            zI = "{".charCodeAt(0),
-            JI = "}".charCodeAt(0),
-            qI = ";".charCodeAt(0),
-            XI = "*".charCodeAt(0),
-            wI = ":".charCodeAt(0),
-            EI = "@".charCodeAt(0),
-            kI = /[\t\n\f\r "#'()/;[\\\]{}]/g,
-            bI = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
-            xI = /.[\r\n"'(/\\]/,
-            SI = /[\da-f]/i;
-          return yR = function(HI) {
-            let pI, vI, KI, rI, dI, jI, nI, ZI, LI, CI, FI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-              iI = HI.css.valueOf(),
-              mI = FI.ignoreErrors,
-              VI = iI.length,
-              DI = 0,
-              BI = [],
-              tI = [];
+    function Pd() {
+      if (Ed) return rd;
+      Ed = 1;
+      let ss = Hd(),
+        ds = function() {
+          if (jd) return sd;
+          jd = 1;
+          const ss = "'".charCodeAt(0),
+            ds = '"'.charCodeAt(0),
+            xs = "\\".charCodeAt(0),
+            fs = "/".charCodeAt(0),
+            Bs = "\n".charCodeAt(0),
+            Gs = " ".charCodeAt(0),
+            Ys = "\f".charCodeAt(0),
+            Xs = "\t".charCodeAt(0),
+            rs = "\r".charCodeAt(0),
+            Es = "[".charCodeAt(0),
+            qs = "]".charCodeAt(0),
+            Ns = "(".charCodeAt(0),
+            Ks = ")".charCodeAt(0),
+            ws = "{".charCodeAt(0),
+            Ls = "}".charCodeAt(0),
+            Vs = ";".charCodeAt(0),
+            Fs = "*".charCodeAt(0),
+            is = ":".charCodeAt(0),
+            Os = "@".charCodeAt(0),
+            ps = /[\t\n\f\r "#'()/;[\\\]{}]/g,
+            us = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
+            gs = /.[\r\n"'(/\\]/,
+            es = /[\da-f]/i;
+          return sd = function(Rs) {
+            let Ss, bs, Ws, cs, Hs, vs, Us, Ts, ys, Zs, Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+              As = Rs.css.valueOf(),
+              zs = Cs.ignoreErrors,
+              as = As.length,
+              ls = 0,
+              os = [],
+              ms = [];
 
-            function fI(II) {
-              throw HI.error("Unclosed " + II, DI)
+            function Is(ss) {
+              throw Rs.error("Unclosed " + ss, ls)
             }
             return {
-              back: function(II) {
-                tI.push(II)
+              back: function(ss) {
+                ms.push(ss)
               },
               endOfFile: function() {
-                return 0 === tI.length && DI >= VI
+                return 0 === ms.length && ls >= as
               },
-              nextToken: function(HI) {
-                if (tI.length) return tI.pop();
-                if (DI >= VI) return;
-                let FI = !!HI && HI.ignoreUnclosed;
-                switch (pI = iI.charCodeAt(DI), pI) {
-                  case QI:
-                  case TI:
-                  case gI:
-                  case MI:
-                  case eI:
-                    vI = DI;
+              nextToken: function(Rs) {
+                if (ms.length) return ms.pop();
+                if (ls >= as) return;
+                let Cs = !!Rs && Rs.ignoreUnclosed;
+                switch (Ss = As.charCodeAt(ls), Ss) {
+                  case Bs:
+                  case Gs:
+                  case Xs:
+                  case rs:
+                  case Ys:
+                    bs = ls;
                     do {
-                      vI += 1, pI = iI.charCodeAt(vI)
-                    } while (pI === TI || pI === QI || pI === gI || pI === MI || pI === eI);
-                    CI = ["space", iI.slice(DI, vI)], DI = vI - 1;
+                      bs += 1, Ss = As.charCodeAt(bs)
+                    } while (Ss === Gs || Ss === Bs || Ss === Xs || Ss === rs || Ss === Ys);
+                    Zs = ["space", As.slice(ls, bs)], ls = bs - 1;
                     break;
-                  case OI:
-                  case lI:
-                  case zI:
-                  case JI:
-                  case wI:
-                  case qI:
-                  case cI: {
-                    let II = String.fromCharCode(pI);
-                    CI = [II, II, DI];
+                  case Es:
+                  case qs:
+                  case ws:
+                  case Ls:
+                  case is:
+                  case Vs:
+                  case Ks: {
+                    let ss = String.fromCharCode(Ss);
+                    Zs = [ss, ss, ls];
                     break
                   }
-                  case AI:
-                    if (ZI = BI.length ? BI.pop()[1] : "", LI = iI.charCodeAt(DI + 1), "url" === ZI && LI !== II && LI !== RI && LI !== TI && LI !== QI && LI !== gI && LI !== eI && LI !== MI) {
-                      vI = DI;
+                  case Ns:
+                    if (Ts = os.length ? os.pop()[1] : "", ys = As.charCodeAt(ls + 1), "url" === Ts && ys !== ss && ys !== ds && ys !== Gs && ys !== Bs && ys !== Xs && ys !== Ys && ys !== rs) {
+                      bs = ls;
                       do {
-                        if (jI = !1, vI = iI.indexOf(")", vI + 1), -1 === vI) {
-                          if (mI || FI) {
-                            vI = DI;
+                        if (vs = !1, bs = As.indexOf(")", bs + 1), -1 === bs) {
+                          if (zs || Cs) {
+                            bs = ls;
                             break
                           }
-                          fI("bracket")
+                          Is("bracket")
                         }
-                        for (nI = vI; iI.charCodeAt(nI - 1) === sI;) nI -= 1, jI = !jI
-                      } while (jI);
-                      CI = ["brackets", iI.slice(DI, vI + 1), DI, vI], DI = vI
-                    } else vI = iI.indexOf(")", DI + 1), rI = iI.slice(DI, vI + 1), -1 === vI || xI.test(rI) ? CI = ["(", "(", DI] : (CI = ["brackets", rI, DI, vI], DI = vI);
+                        for (Us = bs; As.charCodeAt(Us - 1) === xs;) Us -= 1, vs = !vs
+                      } while (vs);
+                      Zs = ["brackets", As.slice(ls, bs + 1), ls, bs], ls = bs
+                    } else bs = As.indexOf(")", ls + 1), cs = As.slice(ls, bs + 1), -1 === bs || gs.test(cs) ? Zs = ["(", "(", ls] : (Zs = ["brackets", cs, ls, bs], ls = bs);
                     break;
-                  case II:
-                  case RI:
-                    KI = pI === II ? "'" : '"', vI = DI;
+                  case ss:
+                  case ds:
+                    Ws = Ss === ss ? "'" : '"', bs = ls;
                     do {
-                      if (jI = !1, vI = iI.indexOf(KI, vI + 1), -1 === vI) {
-                        if (mI || FI) {
-                          vI = DI + 1;
+                      if (vs = !1, bs = As.indexOf(Ws, bs + 1), -1 === bs) {
+                        if (zs || Cs) {
+                          bs = ls + 1;
                           break
                         }
-                        fI("string")
+                        Is("string")
                       }
-                      for (nI = vI; iI.charCodeAt(nI - 1) === sI;) nI -= 1, jI = !jI
-                    } while (jI);
-                    CI = ["string", iI.slice(DI, vI + 1), DI, vI], DI = vI;
+                      for (Us = bs; As.charCodeAt(Us - 1) === xs;) Us -= 1, vs = !vs
+                    } while (vs);
+                    Zs = ["string", As.slice(ls, bs + 1), ls, bs], ls = bs;
                     break;
-                  case EI:
-                    kI.lastIndex = DI + 1, kI.test(iI), vI = 0 === kI.lastIndex ? iI.length - 1 : kI.lastIndex - 2, CI = ["at-word", iI.slice(DI, vI + 1), DI, vI], DI = vI;
+                  case Os:
+                    ps.lastIndex = ls + 1, ps.test(As), bs = 0 === ps.lastIndex ? As.length - 1 : ps.lastIndex - 2, Zs = ["at-word", As.slice(ls, bs + 1), ls, bs], ls = bs;
                     break;
-                  case sI:
-                    for (vI = DI, dI = !0; iI.charCodeAt(vI + 1) === sI;) vI += 1, dI = !dI;
-                    if (pI = iI.charCodeAt(vI + 1), dI && pI !== WI && pI !== TI && pI !== QI && pI !== gI && pI !== MI && pI !== eI && (vI += 1, SI.test(iI.charAt(vI)))) {
-                      for (; SI.test(iI.charAt(vI + 1));) vI += 1;
-                      iI.charCodeAt(vI + 1) === TI && (vI += 1)
+                  case xs:
+                    for (bs = ls, Hs = !0; As.charCodeAt(bs + 1) === xs;) bs += 1, Hs = !Hs;
+                    if (Ss = As.charCodeAt(bs + 1), Hs && Ss !== fs && Ss !== Gs && Ss !== Bs && Ss !== Xs && Ss !== rs && Ss !== Ys && (bs += 1, es.test(As.charAt(bs)))) {
+                      for (; es.test(As.charAt(bs + 1));) bs += 1;
+                      As.charCodeAt(bs + 1) === Gs && (bs += 1)
                     }
-                    CI = ["word", iI.slice(DI, vI + 1), DI, vI], DI = vI;
+                    Zs = ["word", As.slice(ls, bs + 1), ls, bs], ls = bs;
                     break;
                   default:
-                    pI === WI && iI.charCodeAt(DI + 1) === XI ? (vI = iI.indexOf("*/", DI + 2) + 1, 0 === vI && (mI || FI ? vI = iI.length : fI("comment")), CI = ["comment", iI.slice(DI, vI + 1), DI, vI], DI = vI) : (bI.lastIndex = DI + 1, bI.test(iI), vI = 0 === bI.lastIndex ? iI.length - 1 : bI.lastIndex - 2, CI = ["word", iI.slice(DI, vI + 1), DI, vI], BI.push(CI), DI = vI)
+                    Ss === fs && As.charCodeAt(ls + 1) === Fs ? (bs = As.indexOf("*/", ls + 2) + 1, 0 === bs && (zs || Cs ? bs = As.length : Is("comment")), Zs = ["comment", As.slice(ls, bs + 1), ls, bs], ls = bs) : (us.lastIndex = ls + 1, us.test(As), bs = 0 === us.lastIndex ? As.length - 1 : us.lastIndex - 2, Zs = ["word", As.slice(ls, bs + 1), ls, bs], os.push(Zs), ls = bs)
                 }
-                return DI++, CI
+                return ls++, Zs
               },
               position: function() {
-                return DI
+                return ls
               }
             }
-          }, yR
+          }, sd
         }(),
-        sI = Fs(),
-        WI = ts(),
-        QI = fs(),
-        TI = Us();
-      const eI = {
+        xs = Zd(),
+        fs = md(),
+        Bs = Id(),
+        Gs = kd();
+      const Ys = {
         empty: !0,
         space: !0
       };
-      return Ms = class {
-        constructor(II) {
-          this.input = II, this.root = new QI, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
-            input: II,
+      return rd = class {
+        constructor(ss) {
+          this.input = ss, this.root = new Bs, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
+            input: ss,
             start: {
               column: 1,
               line: 1,
@@ -2455,321 +2456,321 @@ export const modules = {
             }
           }
         }
-        atrule(II) {
-          let RI, sI, QI, TI = new WI;
-          TI.name = II[1].slice(1), "" === TI.name && this.unnamedAtrule(TI, II), this.init(TI, II[2]);
-          let eI = !1,
-            gI = !1,
-            MI = [],
-            OI = [];
+        atrule(ss) {
+          let ds, xs, Bs, Gs = new fs;
+          Gs.name = ss[1].slice(1), "" === Gs.name && this.unnamedAtrule(Gs, ss), this.init(Gs, ss[2]);
+          let Ys = !1,
+            Xs = !1,
+            rs = [],
+            Es = [];
           for (; !this.tokenizer.endOfFile();) {
-            if (RI = (II = this.tokenizer.nextToken())[0], "(" === RI || "[" === RI ? OI.push("(" === RI ? ")" : "]") : "{" === RI && OI.length > 0 ? OI.push("}") : RI === OI[OI.length - 1] && OI.pop(), 0 === OI.length) {
-              if (";" === RI) {
-                TI.source.end = this.Fk(II[2]), TI.source.end.offset++, this.semicolon = !0;
+            if (ds = (ss = this.tokenizer.nextToken())[0], "(" === ds || "[" === ds ? Es.push("(" === ds ? ")" : "]") : "{" === ds && Es.length > 0 ? Es.push("}") : ds === Es[Es.length - 1] && Es.pop(), 0 === Es.length) {
+              if (";" === ds) {
+                Gs.source.end = this.JR(ss[2]), Gs.source.end.offset++, this.semicolon = !0;
                 break
               }
-              if ("{" === RI) {
-                gI = !0;
+              if ("{" === ds) {
+                Xs = !0;
                 break
               }
-              if ("}" === RI) {
-                if (MI.length > 0) {
-                  for (QI = MI.length - 1, sI = MI[QI]; sI && "space" === sI[0];) sI = MI[--QI];
-                  sI && (TI.source.end = this.Fk(sI[3] || sI[2]), TI.source.end.offset++)
+              if ("}" === ds) {
+                if (rs.length > 0) {
+                  for (Bs = rs.length - 1, xs = rs[Bs]; xs && "space" === xs[0];) xs = rs[--Bs];
+                  xs && (Gs.source.end = this.JR(xs[3] || xs[2]), Gs.source.end.offset++)
                 }
-                this.end(II);
+                this.end(ss);
                 break
               }
-              MI.push(II)
-            } else MI.push(II);
+              rs.push(ss)
+            } else rs.push(ss);
             if (this.tokenizer.endOfFile()) {
-              eI = !0;
+              Ys = !0;
               break
             }
           }
-          TI.raws.between = this.spacesAndCommentsFromEnd(MI), MI.length ? (TI.raws.afterName = this.spacesAndCommentsFromStart(MI), this.raw(TI, "params", MI), eI && (II = MI[MI.length - 1], TI.source.end = this.Fk(II[3] || II[2]), TI.source.end.offset++, this.spaces = TI.raws.between, TI.raws.between = "")) : (TI.raws.afterName = "", TI.params = ""), gI && (TI.nodes = [], this.current = TI)
+          Gs.raws.between = this.spacesAndCommentsFromEnd(rs), rs.length ? (Gs.raws.afterName = this.spacesAndCommentsFromStart(rs), this.raw(Gs, "params", rs), Ys && (ss = rs[rs.length - 1], Gs.source.end = this.JR(ss[3] || ss[2]), Gs.source.end.offset++, this.spaces = Gs.raws.between, Gs.raws.between = "")) : (Gs.raws.afterName = "", Gs.params = ""), Xs && (Gs.nodes = [], this.current = Gs)
         }
-        checkMissedSemicolon(II) {
-          let RI = this.colon(II);
-          if (!1 === RI) return;
-          let sI, WI = 0;
-          for (let QI = RI - 1; QI >= 0 && (sI = II[QI], "space" === sI[0] || (WI += 1, 2 !== WI)); QI--);
-          throw this.input.error("Missed semicolon", "word" === sI[0] ? sI[3] + 1 : sI[2])
+        checkMissedSemicolon(ss) {
+          let ds = this.colon(ss);
+          if (!1 === ds) return;
+          let xs, fs = 0;
+          for (let Bs = ds - 1; Bs >= 0 && (xs = ss[Bs], "space" === xs[0] || (fs += 1, 2 !== fs)); Bs--);
+          throw this.input.error("Missed semicolon", "word" === xs[0] ? xs[3] + 1 : xs[2])
         }
-        colon(II) {
-          let RI, sI, WI, QI = 0;
-          for (let [TI, eI] of II.entries()) {
-            if (RI = eI, sI = RI[0], "(" === sI && (QI += 1), ")" === sI && (QI -= 1), 0 === QI && ":" === sI) {
-              if (WI) {
-                if ("word" === WI[0] && "progid" === WI[1]) continue;
-                return TI
+        colon(ss) {
+          let ds, xs, fs, Bs = 0;
+          for (let [Gs, Ys] of ss.entries()) {
+            if (ds = Ys, xs = ds[0], "(" === xs && (Bs += 1), ")" === xs && (Bs -= 1), 0 === Bs && ":" === xs) {
+              if (fs) {
+                if ("word" === fs[0] && "progid" === fs[1]) continue;
+                return Gs
               }
-              this.doubleColon(RI)
+              this.doubleColon(ds)
             }
-            WI = RI
+            fs = ds
           }
           return !1
         }
-        comment(II) {
-          let RI = new sI;
-          this.init(RI, II[2]), RI.source.end = this.Fk(II[3] || II[2]), RI.source.end.offset++;
-          let WI = II[1].slice(2, -2);
-          if (/^\s*$/.test(WI)) RI.text = "", RI.raws.left = WI, RI.raws.right = "";
+        comment(ss) {
+          let ds = new xs;
+          this.init(ds, ss[2]), ds.source.end = this.JR(ss[3] || ss[2]), ds.source.end.offset++;
+          let fs = ss[1].slice(2, -2);
+          if (/^\s*$/.test(fs)) ds.text = "", ds.raws.left = fs, ds.raws.right = "";
           else {
-            let II = WI.match(/^(\s*)([^]*\S)(\s*)$/);
-            RI.text = II[2], RI.raws.left = II[1], RI.raws.right = II[3]
+            let ss = fs.match(/^(\s*)([^]*\S)(\s*)$/);
+            ds.text = ss[2], ds.raws.left = ss[1], ds.raws.right = ss[3]
           }
         }
         createTokenizer() {
-          this.tokenizer = RI(this.input)
+          this.tokenizer = ds(this.input)
         }
-        decl(RI, sI) {
-          let WI = new II;
-          this.init(WI, RI[0][2]);
-          let QI, TI = RI[RI.length - 1];
-          for (";" === TI[0] && (this.semicolon = !0, RI.pop()), WI.source.end = this.Fk(TI[3] || TI[2] || function(II) {
-              for (let RI = II.length - 1; RI >= 0; RI--) {
-                let sI = II[RI],
-                  WI = sI[3] || sI[2];
-                if (WI) return WI
+        decl(ds, xs) {
+          let fs = new ss;
+          this.init(fs, ds[0][2]);
+          let Bs, Gs = ds[ds.length - 1];
+          for (";" === Gs[0] && (this.semicolon = !0, ds.pop()), fs.source.end = this.JR(Gs[3] || Gs[2] || function(ss) {
+              for (let ds = ss.length - 1; ds >= 0; ds--) {
+                let xs = ss[ds],
+                  fs = xs[3] || xs[2];
+                if (fs) return fs
               }
-            }(RI)), WI.source.end.offset++;
-            "word" !== RI[0][0];) 1 === RI.length && this.unknownWord(RI), WI.raws.before += RI.shift()[1];
-          for (WI.source.start = this.Fk(RI[0][2]), WI.prop = ""; RI.length;) {
-            let II = RI[0][0];
-            if (":" === II || "space" === II || "comment" === II) break;
-            WI.prop += RI.shift()[1]
+            }(ds)), fs.source.end.offset++;
+            "word" !== ds[0][0];) 1 === ds.length && this.unknownWord(ds), fs.raws.before += ds.shift()[1];
+          for (fs.source.start = this.JR(ds[0][2]), fs.prop = ""; ds.length;) {
+            let ss = ds[0][0];
+            if (":" === ss || "space" === ss || "comment" === ss) break;
+            fs.prop += ds.shift()[1]
           }
-          for (WI.raws.between = ""; RI.length;) {
-            if (QI = RI.shift(), ":" === QI[0]) {
-              WI.raws.between += QI[1];
+          for (fs.raws.between = ""; ds.length;) {
+            if (Bs = ds.shift(), ":" === Bs[0]) {
+              fs.raws.between += Bs[1];
               break
             }
-            "word" === QI[0] && /\w/.test(QI[1]) && this.unknownWord([QI]), WI.raws.between += QI[1]
+            "word" === Bs[0] && /\w/.test(Bs[1]) && this.unknownWord([Bs]), fs.raws.between += Bs[1]
           }
-          "_" !== WI.prop[0] && "*" !== WI.prop[0] || (WI.raws.before += WI.prop[0], WI.prop = WI.prop.slice(1));
-          let eI, gI = [];
-          for (; RI.length && (eI = RI[0][0], "space" === eI || "comment" === eI);) gI.push(RI.shift());
-          this.precheckMissedSemicolon(RI);
-          for (let II = RI.length - 1; II >= 0; II--) {
-            if (QI = RI[II], "!important" === QI[1].toLowerCase()) {
-              WI.important = !0;
-              let sI = this.stringFrom(RI, II);
-              sI = this.spacesFromEnd(RI) + sI, " !important" !== sI && (WI.raws.important = sI);
+          "_" !== fs.prop[0] && "*" !== fs.prop[0] || (fs.raws.before += fs.prop[0], fs.prop = fs.prop.slice(1));
+          let Ys, Xs = [];
+          for (; ds.length && (Ys = ds[0][0], "space" === Ys || "comment" === Ys);) Xs.push(ds.shift());
+          this.precheckMissedSemicolon(ds);
+          for (let ss = ds.length - 1; ss >= 0; ss--) {
+            if (Bs = ds[ss], "!important" === Bs[1].toLowerCase()) {
+              fs.important = !0;
+              let xs = this.stringFrom(ds, ss);
+              xs = this.spacesFromEnd(ds) + xs, " !important" !== xs && (fs.raws.important = xs);
               break
             }
-            if ("important" === QI[1].toLowerCase()) {
-              let sI = RI.slice(0),
-                QI = "";
-              for (let RI = II; RI > 0; RI--) {
-                let II = sI[RI][0];
-                if (0 === QI.trim().indexOf("!") && "space" !== II) break;
-                QI = sI.pop()[1] + QI
+            if ("important" === Bs[1].toLowerCase()) {
+              let xs = ds.slice(0),
+                Bs = "";
+              for (let ds = ss; ds > 0; ds--) {
+                let ss = xs[ds][0];
+                if (0 === Bs.trim().indexOf("!") && "space" !== ss) break;
+                Bs = xs.pop()[1] + Bs
               }
-              0 === QI.trim().indexOf("!") && (WI.important = !0, WI.raws.important = QI, RI = sI)
+              0 === Bs.trim().indexOf("!") && (fs.important = !0, fs.raws.important = Bs, ds = xs)
             }
-            if ("space" !== QI[0] && "comment" !== QI[0]) break
+            if ("space" !== Bs[0] && "comment" !== Bs[0]) break
           }
-          RI.some((II => "space" !== II[0] && "comment" !== II[0])) && (WI.raws.between += gI.map((II => II[1])).join(""), gI = []), this.raw(WI, "value", gI.concat(RI), sI), WI.value.includes(":") && !sI && this.checkMissedSemicolon(RI)
+          ds.some((ss => "space" !== ss[0] && "comment" !== ss[0])) && (fs.raws.between += Xs.map((ss => ss[1])).join(""), Xs = []), this.raw(fs, "value", Xs.concat(ds), xs), fs.value.includes(":") && !xs && this.checkMissedSemicolon(ds)
         }
-        doubleColon(II) {
+        doubleColon(ss) {
           throw this.input.error("Double colon", {
-            offset: II[2]
+            offset: ss[2]
           }, {
-            offset: II[2] + II[1].length
+            offset: ss[2] + ss[1].length
           })
         }
-        emptyRule(II) {
-          let RI = new TI;
-          this.init(RI, II[2]), RI.selector = "", RI.raws.between = "", this.current = RI
+        emptyRule(ss) {
+          let ds = new Gs;
+          this.init(ds, ss[2]), ds.selector = "", ds.raws.between = "", this.current = ds
         }
-        end(II) {
-          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.Fk(II[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(II)
+        end(ss) {
+          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.JR(ss[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(ss)
         }
         endFile() {
-          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.Fk(this.tokenizer.position())
+          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.JR(this.tokenizer.position())
         }
-        freeSemicolon(II) {
-          if (this.spaces += II[1], this.current.nodes) {
-            let II = this.current.nodes[this.current.nodes.length - 1];
-            II && "rule" === II.type && !II.raws.ownSemicolon && (II.raws.ownSemicolon = this.spaces, this.spaces = "")
+        freeSemicolon(ss) {
+          if (this.spaces += ss[1], this.current.nodes) {
+            let ss = this.current.nodes[this.current.nodes.length - 1];
+            ss && "rule" === ss.type && !ss.raws.ownSemicolon && (ss.raws.ownSemicolon = this.spaces, this.spaces = "")
           }
         }
-        Fk(II) {
-          let RI = this.input.fromOffset(II);
+        JR(ss) {
+          let ds = this.input.fromOffset(ss);
           return {
-            column: RI.col,
-            line: RI.line,
-            offset: II
+            column: ds.col,
+            line: ds.line,
+            offset: ss
           }
         }
-        init(II, RI) {
-          this.current.push(II), II.source = {
+        init(ss, ds) {
+          this.current.push(ss), ss.source = {
             input: this.input,
-            start: this.Fk(RI)
-          }, II.raws.before = this.spaces, this.spaces = "", "comment" !== II.type && (this.semicolon = !1)
+            start: this.JR(ds)
+          }, ss.raws.before = this.spaces, this.spaces = "", "comment" !== ss.type && (this.semicolon = !1)
         }
-        other(II) {
-          let RI = !1,
-            sI = null,
-            WI = !1,
-            QI = null,
-            TI = [],
-            eI = II[1].startsWith("--"),
-            gI = [],
-            MI = II;
-          for (; MI;) {
-            if (sI = MI[0], gI.push(MI), "(" === sI || "[" === sI) QI || (QI = MI), TI.push("(" === sI ? ")" : "]");
-            else if (eI && WI && "{" === sI) QI || (QI = MI), TI.push("}");
-            else if (0 === TI.length) {
-              if (";" === sI) {
-                if (WI) return void this.decl(gI, eI);
+        other(ss) {
+          let ds = !1,
+            xs = null,
+            fs = !1,
+            Bs = null,
+            Gs = [],
+            Ys = ss[1].startsWith("--"),
+            Xs = [],
+            rs = ss;
+          for (; rs;) {
+            if (xs = rs[0], Xs.push(rs), "(" === xs || "[" === xs) Bs || (Bs = rs), Gs.push("(" === xs ? ")" : "]");
+            else if (Ys && fs && "{" === xs) Bs || (Bs = rs), Gs.push("}");
+            else if (0 === Gs.length) {
+              if (";" === xs) {
+                if (fs) return void this.decl(Xs, Ys);
                 break
               }
-              if ("{" === sI) return void this.rule(gI);
-              if ("}" === sI) {
-                this.tokenizer.back(gI.pop()), RI = !0;
+              if ("{" === xs) return void this.rule(Xs);
+              if ("}" === xs) {
+                this.tokenizer.back(Xs.pop()), ds = !0;
                 break
               }
-              ":" === sI && (WI = !0)
-            } else sI === TI[TI.length - 1] && (TI.pop(), 0 === TI.length && (QI = null));
-            MI = this.tokenizer.nextToken()
+              ":" === xs && (fs = !0)
+            } else xs === Gs[Gs.length - 1] && (Gs.pop(), 0 === Gs.length && (Bs = null));
+            rs = this.tokenizer.nextToken()
           }
-          if (this.tokenizer.endOfFile() && (RI = !0), TI.length > 0 && this.unclosedBracket(QI), RI && WI) {
-            if (!eI)
-              for (; gI.length && (MI = gI[gI.length - 1][0], "space" === MI || "comment" === MI);) this.tokenizer.back(gI.pop());
-            this.decl(gI, eI)
-          } else this.unknownWord(gI)
+          if (this.tokenizer.endOfFile() && (ds = !0), Gs.length > 0 && this.unclosedBracket(Bs), ds && fs) {
+            if (!Ys)
+              for (; Xs.length && (rs = Xs[Xs.length - 1][0], "space" === rs || "comment" === rs);) this.tokenizer.back(Xs.pop());
+            this.decl(Xs, Ys)
+          } else this.unknownWord(Xs)
         }
         parse() {
-          let II;
-          for (; !this.tokenizer.endOfFile();) switch (II = this.tokenizer.nextToken(), II[0]) {
+          let ss;
+          for (; !this.tokenizer.endOfFile();) switch (ss = this.tokenizer.nextToken(), ss[0]) {
             case "space":
-              this.spaces += II[1];
+              this.spaces += ss[1];
               break;
             case ";":
-              this.freeSemicolon(II);
+              this.freeSemicolon(ss);
               break;
             case "}":
-              this.end(II);
+              this.end(ss);
               break;
             case "comment":
-              this.comment(II);
+              this.comment(ss);
               break;
             case "at-word":
-              this.atrule(II);
+              this.atrule(ss);
               break;
             case "{":
-              this.emptyRule(II);
+              this.emptyRule(ss);
               break;
             default:
-              this.other(II)
+              this.other(ss)
           }
           this.endFile()
         }
         precheckMissedSemicolon() {}
-        raw(II, RI, sI, WI) {
-          let QI, TI, gI, MI, OI = sI.length,
-            lI = "",
-            AI = !0;
-          for (let cI = 0; cI < OI; cI += 1) QI = sI[cI], TI = QI[0], "space" !== TI || cI !== OI - 1 || WI ? "comment" === TI ? (MI = sI[cI - 1] ? sI[cI - 1][0] : "empty", gI = sI[cI + 1] ? sI[cI + 1][0] : "empty", eI[MI] || eI[gI] || "," === lI.slice(-1) ? AI = !1 : lI += QI[1]) : lI += QI[1] : AI = !1;
-          if (!AI) {
-            let WI = sI.reduce(((II, RI) => II + RI[1]), "");
-            II.raws[RI] = {
-              raw: WI,
-              value: lI
+        raw(ss, ds, xs, fs) {
+          let Bs, Gs, Xs, rs, Es = xs.length,
+            qs = "",
+            Ns = !0;
+          for (let Ks = 0; Ks < Es; Ks += 1) Bs = xs[Ks], Gs = Bs[0], "space" !== Gs || Ks !== Es - 1 || fs ? "comment" === Gs ? (rs = xs[Ks - 1] ? xs[Ks - 1][0] : "empty", Xs = xs[Ks + 1] ? xs[Ks + 1][0] : "empty", Ys[rs] || Ys[Xs] || "," === qs.slice(-1) ? Ns = !1 : qs += Bs[1]) : qs += Bs[1] : Ns = !1;
+          if (!Ns) {
+            let fs = xs.reduce(((ss, ds) => ss + ds[1]), "");
+            ss.raws[ds] = {
+              raw: fs,
+              value: qs
             }
           }
-          II[RI] = lI
+          ss[ds] = qs
         }
-        rule(II) {
-          II.pop();
-          let RI = new TI;
-          this.init(RI, II[0][2]), RI.raws.between = this.spacesAndCommentsFromEnd(II), this.raw(RI, "selector", II), this.current = RI
+        rule(ss) {
+          ss.pop();
+          let ds = new Gs;
+          this.init(ds, ss[0][2]), ds.raws.between = this.spacesAndCommentsFromEnd(ss), this.raw(ds, "selector", ss), this.current = ds
         }
-        spacesAndCommentsFromEnd(II) {
-          let RI, sI = "";
-          for (; II.length && (RI = II[II.length - 1][0], "space" === RI || "comment" === RI);) sI = II.pop()[1] + sI;
-          return sI
+        spacesAndCommentsFromEnd(ss) {
+          let ds, xs = "";
+          for (; ss.length && (ds = ss[ss.length - 1][0], "space" === ds || "comment" === ds);) xs = ss.pop()[1] + xs;
+          return xs
         }
-        spacesAndCommentsFromStart(II) {
-          let RI, sI = "";
-          for (; II.length && (RI = II[0][0], "space" === RI || "comment" === RI);) sI += II.shift()[1];
-          return sI
+        spacesAndCommentsFromStart(ss) {
+          let ds, xs = "";
+          for (; ss.length && (ds = ss[0][0], "space" === ds || "comment" === ds);) xs += ss.shift()[1];
+          return xs
         }
-        spacesFromEnd(II) {
-          let RI, sI = "";
-          for (; II.length && (RI = II[II.length - 1][0], "space" === RI);) sI = II.pop()[1] + sI;
-          return sI
+        spacesFromEnd(ss) {
+          let ds, xs = "";
+          for (; ss.length && (ds = ss[ss.length - 1][0], "space" === ds);) xs = ss.pop()[1] + xs;
+          return xs
         }
-        stringFrom(II, RI) {
-          let sI = "";
-          for (let WI = RI; WI < II.length; WI++) sI += II[WI][1];
-          return II.splice(RI, II.length - RI), sI
+        stringFrom(ss, ds) {
+          let xs = "";
+          for (let fs = ds; fs < ss.length; fs++) xs += ss[fs][1];
+          return ss.splice(ds, ss.length - ds), xs
         }
         unclosedBlock() {
-          let II = this.current.source.start;
-          throw this.input.error("Unclosed block", II.line, II.column)
+          let ss = this.current.source.start;
+          throw this.input.error("Unclosed block", ss.line, ss.column)
         }
-        unclosedBracket(II) {
+        unclosedBracket(ss) {
           throw this.input.error("Unclosed bracket", {
-            offset: II[2]
+            offset: ss[2]
           }, {
-            offset: II[2] + 1
+            offset: ss[2] + 1
           })
         }
-        unexpectedClose(II) {
+        unexpectedClose(ss) {
           throw this.input.error("Unexpected }", {
-            offset: II[2]
+            offset: ss[2]
           }, {
-            offset: II[2] + 1
+            offset: ss[2] + 1
           })
         }
-        unknownWord(II) {
+        unknownWord(ss) {
           throw this.input.error("Unknown word", {
-            offset: II[0][2]
+            offset: ss[0][2]
           }, {
-            offset: II[0][2] + II[0][1].length
+            offset: ss[0][2] + ss[0][1].length
           })
         }
-        unnamedAtrule(II, RI) {
+        unnamedAtrule(ss, ds) {
           throw this.input.error("At-rule without name", {
-            offset: RI[2]
+            offset: ds[2]
           }, {
-            offset: RI[2] + RI[1].length
+            offset: ds[2] + ds[1].length
           })
         }
       }
     }
 
-    function us() {
-      if (As) return ls;
-      As = 1;
-      let II = is(),
-        RI = Gs(),
-        sI = Ls();
+    function nd() {
+      if (Nd) return qd;
+      Nd = 1;
+      let ss = Cd(),
+        ds = Pd(),
+        xs = Td();
 
-      function WI(II, WI) {
-        let QI = new sI(II, WI),
-          TI = new RI(QI);
+      function fs(ss, fs) {
+        let Bs = new xs(ss, fs),
+          Gs = new ds(Bs);
         try {
-          TI.parse()
-        } catch (eI) {
-          throw eI
+          Gs.parse()
+        } catch (Ys) {
+          throw Ys
         }
-        return TI.root
+        return Gs.root
       }
-      return ls = WI, WI.default = WI, II.registerParse(WI), ls
+      return qd = fs, fs.default = fs, ss.registerParse(fs), qd
     }
 
-    function Ns() {
-      if (zs) return cs;
-      zs = 1;
+    function Md() {
+      if (wd) return Kd;
+      wd = 1;
       let {
-        isClean: II,
-        my: RI
-      } = ps(), sI = Cs(), WI = Ks(), QI = is(), TI = ms(), eI = (Vs(), Bs()), gI = us(), MI = fs();
-      const OI = {
+        isClean: ss,
+        my: ds
+      } = Sd(), xs = yd(), fs = Wd(), Bs = Cd(), Gs = Ad(), Ys = (zd(), od()), Xs = nd(), rs = Id();
+      const Es = {
           atrule: "AtRule",
           comment: "Comment",
           decl: "Declaration",
@@ -2777,7 +2778,7 @@ export const modules = {
           root: "Root",
           rule: "Rule"
         },
-        lI = {
+        qs = {
           AtRule: !0,
           AtRuleExit: !0,
           Comment: !0,
@@ -2795,240 +2796,240 @@ export const modules = {
           Rule: !0,
           RuleExit: !0
         },
-        AI = {
+        Ns = {
           Once: !0,
           postcssPlugin: !0,
           prepare: !0
         };
 
-      function cI(II) {
-        return "object" === typeof II && "function" === typeof II.then
+      function Ks(ss) {
+        return "object" === typeof ss && "function" === typeof ss.then
       }
 
-      function zI(II) {
-        let RI = !1,
-          sI = OI[II.type];
-        return "decl" === II.type ? RI = II.prop.toLowerCase() : "atrule" === II.type && (RI = II.name.toLowerCase()), RI && II.append ? [sI, sI + "-" + RI, 0, sI + "Exit", sI + "Exit-" + RI] : RI ? [sI, sI + "-" + RI, sI + "Exit", sI + "Exit-" + RI] : II.append ? [sI, 0, sI + "Exit"] : [sI, sI + "Exit"]
+      function ws(ss) {
+        let ds = !1,
+          xs = Es[ss.type];
+        return "decl" === ss.type ? ds = ss.prop.toLowerCase() : "atrule" === ss.type && (ds = ss.name.toLowerCase()), ds && ss.append ? [xs, xs + "-" + ds, 0, xs + "Exit", xs + "Exit-" + ds] : ds ? [xs, xs + "-" + ds, xs + "Exit", xs + "Exit-" + ds] : ss.append ? [xs, 0, xs + "Exit"] : [xs, xs + "Exit"]
       }
 
-      function JI(II) {
-        let RI;
-        return RI = "document" === II.type ? ["Document", 0, "DocumentExit"] : "root" === II.type ? ["Root", 0, "RootExit"] : zI(II), {
+      function Ls(ss) {
+        let ds;
+        return ds = "document" === ss.type ? ["Document", 0, "DocumentExit"] : "root" === ss.type ? ["Root", 0, "RootExit"] : ws(ss), {
           eventIndex: 0,
-          events: RI,
+          events: ds,
           iterator: 0,
-          node: II,
+          node: ss,
           visitorIndex: 0,
           visitors: []
         }
       }
 
-      function qI(RI) {
-        return RI[II] = !1, RI.nodes && RI.nodes.forEach((II => qI(II))), RI
+      function Vs(ds) {
+        return ds[ss] = !1, ds.nodes && ds.nodes.forEach((ss => Vs(ss))), ds
       }
-      let XI = {};
-      class wI {
-        constructor(II, sI, WI) {
-          let TI;
-          if (this.stringified = !1, this.processed = !1, "object" !== typeof sI || null === sI || "root" !== sI.type && "document" !== sI.type)
-            if (sI instanceof wI || sI instanceof eI) TI = qI(sI.root), sI.map && ("undefined" === typeof WI.map && (WI.map = {}), WI.map.inline || (WI.map.inline = !1), WI.map.prev = sI.map);
+      let Fs = {};
+      class is {
+        constructor(ss, xs, fs) {
+          let Gs;
+          if (this.stringified = !1, this.processed = !1, "object" !== typeof xs || null === xs || "root" !== xs.type && "document" !== xs.type)
+            if (xs instanceof is || xs instanceof Ys) Gs = Vs(xs.root), xs.map && ("undefined" === typeof fs.map && (fs.map = {}), fs.map.inline || (fs.map.inline = !1), fs.map.prev = xs.map);
             else {
-              let II = gI;
-              WI.syntax && (II = WI.syntax.parse), WI.parser && (II = WI.parser), II.parse && (II = II.parse);
+              let ss = Xs;
+              fs.syntax && (ss = fs.syntax.parse), fs.parser && (ss = fs.parser), ss.parse && (ss = ss.parse);
               try {
-                TI = II(sI, WI)
-              } catch (MI) {
-                this.processed = !0, this.error = MI
+                Gs = ss(xs, fs)
+              } catch (rs) {
+                this.processed = !0, this.error = rs
               }
-              TI && !TI[RI] && QI.rebuild(TI)
+              Gs && !Gs[ds] && Bs.rebuild(Gs)
             }
-          else TI = qI(sI);
-          this.result = new eI(II, TI, WI), this.helpers = {
-            ...XI,
-            postcss: XI,
+          else Gs = Vs(xs);
+          this.result = new Ys(ss, Gs, fs), this.helpers = {
+            ...Fs,
+            postcss: Fs,
             result: this.result
-          }, this.plugins = this.processor.plugins.map((II => "object" === typeof II && II.prepare ? {
-            ...II,
-            ...II.prepare(this.result)
-          } : II))
+          }, this.plugins = this.processor.plugins.map((ss => "object" === typeof ss && ss.prepare ? {
+            ...ss,
+            ...ss.prepare(this.result)
+          } : ss))
         }
         async () {
           return this.error ? Promise.reject(this.error) : this.processed ? Promise.resolve(this.result) : (this.processing || (this.processing = this.runAsync()), this.processing)
-        } catch (II) {
-          return this.async().catch(II)
-        } finally(II) {
-          return this.async().then(II, II)
+        } catch (ss) {
+          return this.async().catch(ss)
+        } finally(ss) {
+          return this.async().then(ss, ss)
         }
         getAsyncError() {
           throw new Error("Use process(css).then(cb) to work with async plugins")
         }
-        handleError(II, RI) {
-          let sI = this.result.lastPlugin;
+        handleError(ss, ds) {
+          let xs = this.result.lastPlugin;
           try {
-            RI && RI.addToError(II), this.error = II, "CssSyntaxError" !== II.name || II.plugin ? sI.postcssVersion : (II.plugin = sI.postcssPlugin, II.setMessage())
-          } catch (WI) {
-            console && console.error && console.error(WI)
+            ds && ds.addToError(ss), this.error = ss, "CssSyntaxError" !== ss.name || ss.plugin ? xs.postcssVersion : (ss.plugin = xs.postcssPlugin, ss.setMessage())
+          } catch (fs) {
+            console && console.error && console.error(fs)
           }
-          return II
+          return ss
         }
         prepareVisitors() {
           this.listeners = {};
-          let II = (II, RI, sI) => {
-            this.listeners[RI] || (this.listeners[RI] = []), this.listeners[RI].push([II, sI])
+          let ss = (ss, ds, xs) => {
+            this.listeners[ds] || (this.listeners[ds] = []), this.listeners[ds].push([ss, xs])
           };
-          for (let RI of this.plugins)
-            if ("object" === typeof RI)
-              for (let sI in RI) {
-                if (!lI[sI] && /^[A-Z]/.test(sI)) throw new Error(`Unknown event ${sI} in ${RI.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
-                if (!AI[sI])
-                  if ("object" === typeof RI[sI])
-                    for (let WI in RI[sI]) II(RI, "*" === WI ? sI : sI + "-" + WI.toLowerCase(), RI[sI][WI]);
-                  else "function" === typeof RI[sI] && II(RI, sI, RI[sI])
+          for (let ds of this.plugins)
+            if ("object" === typeof ds)
+              for (let xs in ds) {
+                if (!qs[xs] && /^[A-Z]/.test(xs)) throw new Error(`Unknown event ${xs} in ${ds.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
+                if (!Ns[xs])
+                  if ("object" === typeof ds[xs])
+                    for (let fs in ds[xs]) ss(ds, "*" === fs ? xs : xs + "-" + fs.toLowerCase(), ds[xs][fs]);
+                  else "function" === typeof ds[xs] && ss(ds, xs, ds[xs])
               }
           this.hasListener = Object.keys(this.listeners).length > 0
         }
         async runAsync() {
           this.plugin = 0;
-          for (let II = 0; II < this.plugins.length; II++) {
-            let sI = this.plugins[II],
-              WI = this.runOnRoot(sI);
-            if (cI(WI)) try {
-              await WI
-            } catch (RI) {
-              throw this.handleError(RI)
+          for (let ss = 0; ss < this.plugins.length; ss++) {
+            let xs = this.plugins[ss],
+              fs = this.runOnRoot(xs);
+            if (Ks(fs)) try {
+              await fs
+            } catch (ds) {
+              throw this.handleError(ds)
             }
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let RI = this.result.root;
-            for (; !RI[II];) {
-              RI[II] = !0;
-              let WI = [JI(RI)];
-              for (; WI.length > 0;) {
-                let II = this.visitTick(WI);
-                if (cI(II)) try {
-                  await II
-                } catch (sI) {
-                  let II = WI[WI.length - 1].node;
-                  throw this.handleError(sI, II)
+            let ds = this.result.root;
+            for (; !ds[ss];) {
+              ds[ss] = !0;
+              let fs = [Ls(ds)];
+              for (; fs.length > 0;) {
+                let ss = this.visitTick(fs);
+                if (Ks(ss)) try {
+                  await ss
+                } catch (xs) {
+                  let ss = fs[fs.length - 1].node;
+                  throw this.handleError(xs, ss)
                 }
               }
             }
             if (this.listeners.OnceExit)
-              for (let [II, WI] of this.listeners.OnceExit) {
-                this.result.lastPlugin = II;
+              for (let [ss, fs] of this.listeners.OnceExit) {
+                this.result.lastPlugin = ss;
                 try {
-                  if ("document" === RI.type) {
-                    let II = RI.nodes.map((II => WI(II, this.helpers)));
-                    await Promise.all(II)
-                  } else await WI(RI, this.helpers)
-                } catch (sI) {
-                  throw this.handleError(sI)
+                  if ("document" === ds.type) {
+                    let ss = ds.nodes.map((ss => fs(ss, this.helpers)));
+                    await Promise.all(ss)
+                  } else await fs(ds, this.helpers)
+                } catch (xs) {
+                  throw this.handleError(xs)
                 }
               }
           }
           return this.processed = !0, this.stringify()
         }
-        runOnRoot(II) {
-          this.result.lastPlugin = II;
+        runOnRoot(ss) {
+          this.result.lastPlugin = ss;
           try {
-            if ("object" === typeof II && II.Once) {
+            if ("object" === typeof ss && ss.Once) {
               if ("document" === this.result.root.type) {
-                let RI = this.result.root.nodes.map((RI => II.Once(RI, this.helpers)));
-                return cI(RI[0]) ? Promise.all(RI) : RI
+                let ds = this.result.root.nodes.map((ds => ss.Once(ds, this.helpers)));
+                return Ks(ds[0]) ? Promise.all(ds) : ds
               }
-              return II.Once(this.result.root, this.helpers)
+              return ss.Once(this.result.root, this.helpers)
             }
-            if ("function" === typeof II) return II(this.result.root, this.result)
-          } catch (RI) {
-            throw this.handleError(RI)
+            if ("function" === typeof ss) return ss(this.result.root, this.result)
+          } catch (ds) {
+            throw this.handleError(ds)
           }
         }
         stringify() {
           if (this.error) throw this.error;
           if (this.stringified) return this.result;
           this.stringified = !0, this.sync();
-          let II = this.result.opts,
-            RI = WI;
-          II.syntax && (RI = II.syntax.stringify), II.stringifier && (RI = II.stringifier), RI.stringify && (RI = RI.stringify);
-          let QI = new sI(RI, this.result.root, this.result.opts).generate();
-          return this.result.css = QI[0], this.result.map = QI[1], this.result
+          let ss = this.result.opts,
+            ds = fs;
+          ss.syntax && (ds = ss.syntax.stringify), ss.stringifier && (ds = ss.stringifier), ds.stringify && (ds = ds.stringify);
+          let Bs = new xs(ds, this.result.root, this.result.opts).generate();
+          return this.result.css = Bs[0], this.result.map = Bs[1], this.result
         }
         sync() {
           if (this.error) throw this.error;
           if (this.processed) return this.result;
           if (this.processed = !0, this.processing) throw this.getAsyncError();
-          for (let II of this.plugins) {
-            if (cI(this.runOnRoot(II))) throw this.getAsyncError()
+          for (let ss of this.plugins) {
+            if (Ks(this.runOnRoot(ss))) throw this.getAsyncError()
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let RI = this.result.root;
-            for (; !RI[II];) RI[II] = !0, this.walkSync(RI);
+            let ds = this.result.root;
+            for (; !ds[ss];) ds[ss] = !0, this.walkSync(ds);
             if (this.listeners.OnceExit)
-              if ("document" === RI.type)
-                for (let II of RI.nodes) this.visitSync(this.listeners.OnceExit, II);
-              else this.visitSync(this.listeners.OnceExit, RI)
+              if ("document" === ds.type)
+                for (let ss of ds.nodes) this.visitSync(this.listeners.OnceExit, ss);
+              else this.visitSync(this.listeners.OnceExit, ds)
           }
           return this.result
         }
-        then(II, RI) {
-          return this.async().then(II, RI)
+        then(ss, ds) {
+          return this.async().then(ss, ds)
         }
         toString() {
           return this.css
         }
-        visitSync(II, RI) {
-          for (let [WI, QI] of II) {
-            let II;
-            this.result.lastPlugin = WI;
+        visitSync(ss, ds) {
+          for (let [fs, Bs] of ss) {
+            let ss;
+            this.result.lastPlugin = fs;
             try {
-              II = QI(RI, this.helpers)
-            } catch (sI) {
-              throw this.handleError(sI, RI.proxyOf)
+              ss = Bs(ds, this.helpers)
+            } catch (xs) {
+              throw this.handleError(xs, ds.proxyOf)
             }
-            if ("root" !== RI.type && "document" !== RI.type && !RI.parent) return !0;
-            if (cI(II)) throw this.getAsyncError()
+            if ("root" !== ds.type && "document" !== ds.type && !ds.parent) return !0;
+            if (Ks(ss)) throw this.getAsyncError()
           }
         }
-        visitTick(RI) {
-          let sI = RI[RI.length - 1],
+        visitTick(ds) {
+          let xs = ds[ds.length - 1],
             {
-              node: WI,
-              visitors: QI
-            } = sI;
-          if ("root" !== WI.type && "document" !== WI.type && !WI.parent) return void RI.pop();
-          if (QI.length > 0 && sI.visitorIndex < QI.length) {
-            let [II, RI] = QI[sI.visitorIndex];
-            sI.visitorIndex += 1, sI.visitorIndex === QI.length && (sI.visitors = [], sI.visitorIndex = 0), this.result.lastPlugin = II;
+              node: fs,
+              visitors: Bs
+            } = xs;
+          if ("root" !== fs.type && "document" !== fs.type && !fs.parent) return void ds.pop();
+          if (Bs.length > 0 && xs.visitorIndex < Bs.length) {
+            let [ss, ds] = Bs[xs.visitorIndex];
+            xs.visitorIndex += 1, xs.visitorIndex === Bs.length && (xs.visitors = [], xs.visitorIndex = 0), this.result.lastPlugin = ss;
             try {
-              return RI(WI.toProxy(), this.helpers)
-            } catch (eI) {
-              throw this.handleError(eI, WI)
+              return ds(fs.toProxy(), this.helpers)
+            } catch (Ys) {
+              throw this.handleError(Ys, fs)
             }
           }
-          if (0 !== sI.iterator) {
-            let QI, TI = sI.iterator;
-            for (; QI = WI.nodes[WI.indexes[TI]];)
-              if (WI.indexes[TI] += 1, !QI[II]) return QI[II] = !0, void RI.push(JI(QI));
-            sI.iterator = 0, delete WI.indexes[TI]
+          if (0 !== xs.iterator) {
+            let Bs, Gs = xs.iterator;
+            for (; Bs = fs.nodes[fs.indexes[Gs]];)
+              if (fs.indexes[Gs] += 1, !Bs[ss]) return Bs[ss] = !0, void ds.push(Ls(Bs));
+            xs.iterator = 0, delete fs.indexes[Gs]
           }
-          let TI = sI.events;
-          for (; sI.eventIndex < TI.length;) {
-            let RI = TI[sI.eventIndex];
-            if (sI.eventIndex += 1, 0 === RI) return void(WI.nodes && WI.nodes.length && (WI[II] = !0, sI.iterator = WI.getIterator()));
-            if (this.listeners[RI]) return void(sI.visitors = this.listeners[RI])
+          let Gs = xs.events;
+          for (; xs.eventIndex < Gs.length;) {
+            let ds = Gs[xs.eventIndex];
+            if (xs.eventIndex += 1, 0 === ds) return void(fs.nodes && fs.nodes.length && (fs[ss] = !0, xs.iterator = fs.getIterator()));
+            if (this.listeners[ds]) return void(xs.visitors = this.listeners[ds])
           }
-          RI.pop()
+          ds.pop()
         }
-        walkSync(RI) {
-          RI[II] = !0;
-          let sI = zI(RI);
-          for (let WI of sI)
-            if (0 === WI) RI.nodes && RI.each((RI => {
-              RI[II] || this.walkSync(RI)
+        walkSync(ds) {
+          ds[ss] = !0;
+          let xs = ws(ds);
+          for (let fs of xs)
+            if (0 === fs) ds.nodes && ds.each((ds => {
+              ds[ss] || this.walkSync(ds)
             }));
             else {
-              let II = this.listeners[WI];
-              if (II && this.visitSync(II, RI.toProxy())) return
+              let ss = this.listeners[fs];
+              if (ss && this.visitSync(ss, ds.toProxy())) return
             }
         }
         warnings() {
@@ -3059,50 +3060,50 @@ export const modules = {
           return "LazyResult"
         }
       }
-      return wI.registerPostcss = II => {
-        XI = II
-      }, cs = wI, wI.default = wI, MI.registerLazyResult(wI), TI.registerLazyResult(wI), cs
+      return is.registerPostcss = ss => {
+        Fs = ss
+      }, Kd = is, is.default = is, rs.registerLazyResult(is), Gs.registerLazyResult(is), Kd
     }
 
-    function as() {
-      if (Es) return ws;
-      Es = 1;
-      let II = function() {
-          if (Xs) return qs;
-          Xs = 1;
-          let II = Cs(),
-            RI = Ks(),
-            sI = (Vs(), us());
-          const WI = Bs();
-          class QI {
-            constructor(sI, QI, TI) {
-              let eI;
-              QI = QI.toString(), this.stringified = !1, this._processor = sI, this._css = QI, this._opts = TI, this._map = void 0;
-              let gI = RI;
-              this.result = new WI(this._processor, eI, this._opts), this.result.css = QI;
-              let MI = this;
+    function td() {
+      if (Od) return Fd;
+      Od = 1;
+      let ss = function() {
+          if (Vd) return Ld;
+          Vd = 1;
+          let ss = yd(),
+            ds = Wd(),
+            xs = (zd(), nd());
+          const fs = od();
+          class Bs {
+            constructor(xs, Bs, Gs) {
+              let Ys;
+              Bs = Bs.toString(), this.stringified = !1, this._processor = xs, this._css = Bs, this._opts = Gs, this._map = void 0;
+              let Xs = ds;
+              this.result = new fs(this._processor, Ys, this._opts), this.result.css = Bs;
+              let rs = this;
               Object.defineProperty(this.result, "root", {
-                get: () => MI.root
+                get: () => rs.root
               });
-              let OI = new II(gI, eI, this._opts, QI);
-              if (OI.isMap()) {
-                let [II, RI] = OI.generate();
-                II && (this.result.css = II), RI && (this.result.map = RI)
-              } else OI.clearAnnotation(), this.result.css = OI.css
+              let Es = new ss(Xs, Ys, this._opts, Bs);
+              if (Es.isMap()) {
+                let [ss, ds] = Es.generate();
+                ss && (this.result.css = ss), ds && (this.result.map = ds)
+              } else Es.clearAnnotation(), this.result.css = Es.css
             }
             async () {
               return this.error ? Promise.reject(this.error) : Promise.resolve(this.result)
-            } catch (II) {
-              return this.async().catch(II)
-            } finally(II) {
-              return this.async().then(II, II)
+            } catch (ss) {
+              return this.async().catch(ss)
+            } finally(ss) {
+              return this.async().then(ss, ss)
             }
             sync() {
               if (this.error) throw this.error;
               return this.result
             }
-            then(II, RI) {
-              return this.async().then(II, RI)
+            then(ss, ds) {
+              return this.async().then(ss, ds)
             }
             toString() {
               return this._css
@@ -3130,126 +3131,126 @@ export const modules = {
             }
             get root() {
               if (this._root) return this._root;
-              let II, RI = sI;
+              let ss, ds = xs;
               try {
-                II = RI(this._css, this._opts)
-              } catch (WI) {
-                this.error = WI
+                ss = ds(this._css, this._opts)
+              } catch (fs) {
+                this.error = fs
               }
               if (this.error) throw this.error;
-              return this._root = II, II
+              return this._root = ss, ss
             }
             get[Symbol.toStringTag]() {
               return "NoWorkResult"
             }
           }
-          return qs = QI, QI.default = QI, qs
+          return Ld = Bs, Bs.default = Bs, Ld
         }(),
-        RI = Ns(),
-        sI = ms(),
-        WI = fs();
-      class QI {
+        ds = Md(),
+        xs = Ad(),
+        fs = Id();
+      class Bs {
         constructor() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-          this.version = "8.4.38", this.plugins = this.normalize(II)
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+          this.version = "8.4.38", this.plugins = this.normalize(ss)
         }
-        normalize(II) {
-          let RI = [];
-          for (let sI of II)
-            if (!0 === sI.postcss ? sI = sI() : sI.postcss && (sI = sI.postcss), "object" === typeof sI && Array.isArray(sI.plugins)) RI = RI.concat(sI.plugins);
-            else if ("object" === typeof sI && sI.postcssPlugin) RI.push(sI);
-          else if ("function" === typeof sI) RI.push(sI);
+        normalize(ss) {
+          let ds = [];
+          for (let xs of ss)
+            if (!0 === xs.postcss ? xs = xs() : xs.postcss && (xs = xs.postcss), "object" === typeof xs && Array.isArray(xs.plugins)) ds = ds.concat(xs.plugins);
+            else if ("object" === typeof xs && xs.postcssPlugin) ds.push(xs);
+          else if ("function" === typeof xs) ds.push(xs);
           else {
-            if ("object" !== typeof sI || !sI.parse && !sI.stringify) throw new Error(sI + " is not a PostCSS plugin")
+            if ("object" !== typeof xs || !xs.parse && !xs.stringify) throw new Error(xs + " is not a PostCSS plugin")
           }
-          return RI
+          return ds
         }
-        process(sI) {
-          let WI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return this.plugins.length || WI.parser || WI.stringifier || WI.syntax ? new RI(this, sI, WI) : new II(this, sI, WI)
+        process(xs) {
+          let fs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return this.plugins.length || fs.parser || fs.stringifier || fs.syntax ? new ds(this, xs, fs) : new ss(this, xs, fs)
         }
-        use(II) {
-          return this.plugins = this.plugins.concat(this.normalize([II])), this
+        use(ss) {
+          return this.plugins = this.plugins.concat(this.normalize([ss])), this
         }
       }
-      return ws = QI, QI.default = QI, WI.registerProcessor(QI), sI.registerProcessor(QI), ws
+      return Fd = Bs, Bs.default = Bs, fs.registerProcessor(Bs), xs.registerProcessor(Bs), Fd
     }
-    const os = cR(function() {
-      if (Ss) return xs;
-      Ss = 1;
-      let II = bR(),
-        RI = ds(),
-        sI = Ns(),
-        WI = is(),
-        QI = as(),
-        TI = Ks(),
-        eI = function() {
-          if (bs) return ks;
-          bs = 1;
-          let II = ds(),
-            RI = Zs(),
-            sI = Fs(),
-            WI = ts(),
-            QI = Ls(),
-            TI = fs(),
-            eI = Us();
+    const hd = Kj(function() {
+      if (ed) return gd;
+      ed = 1;
+      let ss = uj(),
+        ds = Hd(),
+        xs = Md(),
+        fs = Cd(),
+        Bs = td(),
+        Gs = Wd(),
+        Ys = function() {
+          if (ud) return pd;
+          ud = 1;
+          let ss = Hd(),
+            ds = Ud(),
+            xs = Zd(),
+            fs = md(),
+            Bs = Td(),
+            Gs = Id(),
+            Ys = kd();
 
-          function gI(MI, OI) {
-            if (Array.isArray(MI)) return MI.map((II => gI(II)));
+          function Xs(rs, Es) {
+            if (Array.isArray(rs)) return rs.map((ss => Xs(ss)));
             let {
-              inputs: lI,
-              ...AI
-            } = MI;
-            if (lI) {
-              OI = [];
-              for (let II of lI) {
-                let sI = {
-                  ...II,
-                  __proto__: QI.prototype
+              inputs: qs,
+              ...Ns
+            } = rs;
+            if (qs) {
+              Es = [];
+              for (let ss of qs) {
+                let xs = {
+                  ...ss,
+                  __proto__: Bs.prototype
                 };
-                sI.map && (sI.map = {
-                  ...sI.map,
-                  __proto__: RI.prototype
-                }), OI.push(sI)
+                xs.map && (xs.map = {
+                  ...xs.map,
+                  __proto__: ds.prototype
+                }), Es.push(xs)
               }
             }
-            if (AI.nodes && (AI.nodes = MI.nodes.map((II => gI(II, OI)))), AI.source) {
+            if (Ns.nodes && (Ns.nodes = rs.nodes.map((ss => Xs(ss, Es)))), Ns.source) {
               let {
-                inputId: II,
-                ...RI
-              } = AI.source;
-              AI.source = RI, null != II && (AI.source.input = OI[II])
+                inputId: ss,
+                ...ds
+              } = Ns.source;
+              Ns.source = ds, null != ss && (Ns.source.input = Es[ss])
             }
-            if ("root" === AI.type) return new TI(AI);
-            if ("decl" === AI.type) return new II(AI);
-            if ("rule" === AI.type) return new eI(AI);
-            if ("comment" === AI.type) return new sI(AI);
-            if ("atrule" === AI.type) return new WI(AI);
-            throw new Error("Unknown node type: " + MI.type)
+            if ("root" === Ns.type) return new Gs(Ns);
+            if ("decl" === Ns.type) return new ss(Ns);
+            if ("rule" === Ns.type) return new Ys(Ns);
+            if ("comment" === Ns.type) return new xs(Ns);
+            if ("atrule" === Ns.type) return new fs(Ns);
+            throw new Error("Unknown node type: " + rs.type)
           }
-          return ks = gI, gI.default = gI, ks
+          return pd = Xs, Xs.default = Xs, pd
         }(),
-        gI = ms(),
-        MI = Ds(),
-        OI = Fs(),
-        lI = ts(),
-        AI = Bs(),
-        cI = Ls(),
-        zI = us(),
-        JI = Ys(),
-        qI = Us(),
-        XI = fs(),
-        wI = rs();
+        Xs = Ad(),
+        rs = ld(),
+        Es = Zd(),
+        qs = md(),
+        Ns = od(),
+        Ks = Td(),
+        ws = nd(),
+        Ls = Qd(),
+        Vs = kd(),
+        Fs = Id(),
+        is = cd();
 
-      function EI() {
-        for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-        return 1 === RI.length && Array.isArray(RI[0]) && (RI = RI[0]), new QI(RI)
+      function Os() {
+        for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+        return 1 === ds.length && Array.isArray(ds[0]) && (ds = ds[0]), new Bs(ds)
       }
-      return EI.plugin = function(II, RI) {
-        let sI, WI = !1;
+      return Os.plugin = function(ss, ds) {
+        let xs, fs = !1;
 
-        function TI() {
-          console && console.warn && !WI && (WI = !0, console.warn(II + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
+        function Gs() {
+          console && console.warn && !fs && (fs = !0, console.warn(ss + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
             NODE_ENV: "production",
             PUBLIC_URL: "",
             WDS_SOCKET_HOST: void 0,
@@ -3265,19 +3266,19 @@ export const modules = {
             WDS_SOCKET_PORT: void 0,
             FAST_REFRESH: !0,
             REACT_APP_DEV_URLS: "false"
-          }.LANG.startsWith("cn") && console.warn(II + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
-          let sI = RI(...arguments);
-          return sI.postcssPlugin = II, sI.postcssVersion = (new QI).version, sI
+          }.LANG.startsWith("cn") && console.warn(ss + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
+          let xs = ds(...arguments);
+          return xs.postcssPlugin = ss, xs.postcssVersion = (new Bs).version, xs
         }
-        return Object.defineProperty(TI, "postcss", {
-          get: () => (sI || (sI = TI()), sI)
-        }), TI.process = function(II, RI, sI) {
-          return EI([TI(sI)]).process(II, RI)
-        }, TI
-      }, EI.stringify = TI, EI.parse = zI, EI.fromJSON = eI, EI.list = JI, EI.comment = II => new OI(II), EI.atRule = II => new lI(II), EI.decl = II => new RI(II), EI.rule = II => new qI(II), EI.root = II => new XI(II), EI.document = II => new gI(II), EI.CssSyntaxError = II, EI.Declaration = RI, EI.iN = WI, EI.Processor = QI, EI.Document = gI, EI.Comment = OI, EI.Warning = MI, EI.AtRule = lI, EI.Result = AI, EI.Input = cI, EI.Rule = qI, EI.Root = XI, EI.Node = wI, sI.registerPostcss(EI), xs = EI, EI.default = EI, xs
+        return Object.defineProperty(Gs, "postcss", {
+          get: () => (xs || (xs = Gs()), xs)
+        }), Gs.process = function(ss, ds, xs) {
+          return Os([Gs(xs)]).process(ss, ds)
+        }, Gs
+      }, Os.stringify = Gs, Os.parse = ws, Os.fromJSON = Ys, Os.list = Ls, Os.comment = ss => new Es(ss), Os.atRule = ss => new qs(ss), Os.decl = ss => new ds(ss), Os.rule = ss => new Vs(ss), Os.root = ss => new Fs(ss), Os.document = ss => new Xs(ss), Os.CssSyntaxError = ss, Os.Declaration = ds, Os.o_ = fs, Os.Processor = Bs, Os.Document = Xs, Os.Comment = Es, Os.Warning = rs, Os.AtRule = qs, Os.Result = Ns, Os.Input = Ks, Os.Rule = Vs, Os.Root = Fs, Os.Node = is, xs.registerPostcss(Os), gd = Os, Os.default = Os, gd
     }());
-    os.stringify, os.fromJSON, os.plugin, os.parse, os.list, os.document, os.comment, os.atRule, os.rule, os.decl, os.root, os.CssSyntaxError, os.Declaration, os.iN, os.Processor, os.Document, os.Comment, os.Warning, os.AtRule, os.Result, os.Input, os.Rule, os.Root, os.Node;
-    const Ps = {
+    hd.stringify, hd.fromJSON, hd.plugin, hd.parse, hd.list, hd.document, hd.comment, hd.atRule, hd.rule, hd.decl, hd.root, hd.CssSyntaxError, hd.Declaration, hd.o_, hd.Processor, hd.Document, hd.Comment, hd.Warning, hd.AtRule, hd.Result, hd.Input, hd.Rule, hd.Root, hd.Node;
+    const Dd = {
       script: "noscript",
       altglyph: "altGlyph",
       altglyphdef: "altGlyphDef",
@@ -3317,435 +3318,435 @@ export const modules = {
       radialgradient: "radialGradient"
     };
 
-    function ys(II, RI) {
-      const sI = null == RI ? void 0 : RI.stylesWithHoverClass.get(II);
-      if (sI) return sI;
-      let WI = II;
+    function sx(ss, ds) {
+      const xs = null == ds ? void 0 : ds.stylesWithHoverClass.get(ss);
+      if (xs) return xs;
+      let fs = ss;
       try {
-        WI = os([lR, AR]).process(II).css
-      } catch (QI) {
-        console.warn("Failed to adapt css for replay", QI)
+        fs = hd([qj, Nj]).process(ss).css
+      } catch (Bs) {
+        console.warn("Failed to adapt css for replay", Bs)
       }
-      return null == RI || RI.stylesWithHoverClass.set(II, WI), WI
+      return null == ds || ds.stylesWithHoverClass.set(ss, fs), fs
     }
 
-    function hs() {
+    function jx() {
       return {
         stylesWithHoverClass: new Map
       }
     }
-    const IW = "rrweb-snapshot.createSandboxedIframe() requires root to be connected to a document before creating a sandboxed iframe.",
-      RW = new WeakSet;
+    const dx = "rrweb-snapshot.createSandboxedIframe() requires root to be connected to a document before creating a sandboxed iframe.",
+      xx = new WeakSet;
 
-    function sW(II) {
-      if (II.UNSAFE_allowUnprotectedRebuild) return;
-      const RI = II.doc.defaultView;
-      if (RI && (!RW.has(II.doc) || ! function(II) {
-          if (!II || "IFRAME" !== II.tagName) return !1;
-          if (!("sandbox" in II)) return !1;
-          const RI = Array.from(II.sandbox);
-          return 1 === RI.length && "allow-same-origin" === RI[0]
-        }(RI.frameElement))) throw new Error("rrweb-snapshot.rebuild() cannot rebuild into an unprotected browser document. Use rebuildIntoSandboxedIframe() or set UNSAFE_allowUnprotectedRebuild: true only when you accept the script-execution risk.")
+    function fx(ss) {
+      if (ss.UNSAFE_allowUnprotectedRebuild) return;
+      const ds = ss.doc.defaultView;
+      if (ds && (!xx.has(ss.doc) || ! function(ss) {
+          if (!ss || "IFRAME" !== ss.tagName) return !1;
+          if (!("sandbox" in ss)) return !1;
+          const ds = Array.from(ss.sandbox);
+          return 1 === ds.length && "allow-same-origin" === ds[0]
+        }(ds.frameElement))) throw new Error("rrweb-snapshot.rebuild() cannot rebuild into an unprotected browser document. Use rebuildIntoSandboxedIframe() or set UNSAFE_allowUnprotectedRebuild: true only when you accept the script-execution risk.")
     }
 
-    function WW(II, RI, sI, WI) {
+    function Jx(ss, ds, xs, fs) {
       const {
-        doc: QI,
-        hackCss: TI,
-        cache: eI
-      } = WI;
-      II.childNodes.length ? function(II, RI, sI, WI) {
-        const QI = [];
-        for (const lI of II.childNodes) lI.type === MI.Text && QI.push(lI);
-        const TI = RI.split("/* rr_split */");
-        for (; TI.length > 1 && TI.length > QI.length;) TI.splice(-2, 2, TI.slice(-2).join(""));
-        let eI = "";
-        sI && (eI = ys(TI.join(""), WI));
-        let gI = 0,
-          OI = -1;
-        for (let MI = 0; MI < QI.length && MI !== TI.length; MI++) {
-          const II = QI[MI];
-          let RI = TI[MI];
-          const WI = MI < TI.length - 1 ? TI[MI + 1] : null;
-          if (sI && WI) {
-            let II = gI,
-              sI = WI.length;
-            sI = Math.min(sI, 30);
-            let QI = !1;
-            for (; sI > 2; sI--) {
-              const RI = WI.substring(0, sI),
-                TI = eI.substring(gI).indexOf(RI);
-              if (QI = -1 !== TI, QI) {
-                II += TI;
+        doc: Bs,
+        hackCss: Gs,
+        cache: Ys
+      } = fs;
+      ss.childNodes.length ? function(ss, ds, xs, fs) {
+        const Bs = [];
+        for (const qs of ss.childNodes) qs.type === rs.Text && Bs.push(qs);
+        const Gs = ds.split("/* rr_split */");
+        for (; Gs.length > 1 && Gs.length > Bs.length;) Gs.splice(-2, 2, Gs.slice(-2).join(""));
+        let Ys = "";
+        xs && (Ys = sx(Gs.join(""), fs));
+        let Xs = 0,
+          Es = -1;
+        for (let rs = 0; rs < Bs.length && rs !== Gs.length; rs++) {
+          const ss = Bs[rs];
+          let ds = Gs[rs];
+          const fs = rs < Gs.length - 1 ? Gs[rs + 1] : null;
+          if (xs && fs) {
+            let ss = Xs,
+              xs = fs.length;
+            xs = Math.min(xs, 30);
+            let Bs = !1;
+            for (; xs > 2; xs--) {
+              const ds = fs.substring(0, xs),
+                Gs = Ys.substring(Xs).indexOf(ds);
+              if (Bs = -1 !== Gs, Bs) {
+                ss += Gs;
                 break
               }
             }
-            QI || (II += RI.length), RI = eI.substring(gI, II), gI = II
-          } else sI && (RI = eI.substring(gI)); - 1 !== OI && (RI = RI.substring(OI)), WI && (-1 !== OI || RI.endsWith("0p") && WI.startsWith("x")) && (OI = WI.indexOf("}"), -1 !== OI && (OI += 1, RI += WI.substring(0, OI))), II.textContent = RI
+            Bs || (ss += ds.length), ds = Ys.substring(Xs, ss), Xs = ss
+          } else xs && (ds = Ys.substring(Xs)); - 1 !== Es && (ds = ds.substring(Es)), fs && (-1 !== Es || ds.endsWith("0p") && fs.startsWith("x")) && (Es = fs.indexOf("}"), -1 !== Es && (Es += 1, ds += fs.substring(0, Es))), ss.textContent = ds
         }
-      }(II, sI, TI, eI) : (TI && (sI = ys(sI, eI)), RI.appendChild(QI.createTextNode(sI)))
+      }(ss, xs, Gs, Ys) : (Gs && (xs = sx(xs, Ys)), ds.appendChild(Bs.createTextNode(xs)))
     }
 
-    function QW(II, RI) {
-      var sI;
+    function Bx(ss, ds) {
+      var xs;
       const {
-        doc: WI,
-        hackCss: QI,
-        cache: TI
-      } = RI;
-      switch (II.type) {
-        case MI.Document:
-          return WI.implementation.createDocument(null, "", null);
-        case MI.DocumentType:
-          return WI.implementation.createDocumentType(II.name || "html", II.publicId, II.systemId);
-        case MI.Element: {
-          const QI = function(II) {
-            let RI = Ps[II.tagName] ? Ps[II.tagName] : II.tagName;
-            return "link" === RI && II.attributes._cssText && (RI = "style"), RI
-          }(II);
-          let TI;
-          II.isSVG ? TI = WI.createElementNS("http://www.w3.org/2000/svg", QI) : (II.isCustom && (null == (sI = WI.defaultView) ? void 0 : sI.customElements) && !WI.defaultView.customElements.get(II.tagName) && WI.defaultView.customElements.define(II.tagName, class extends WI.defaultView.HTMLElement {}), TI = WI.createElement(QI));
-          const gI = {};
-          for (const sI in II.attributes) {
-            if (!Object.prototype.hasOwnProperty.call(II.attributes, sI)) continue;
-            let MI = II.attributes[sI];
-            if (("option" !== QI || "selected" !== sI || !1 !== MI) && null !== MI)
-              if (!0 === MI && (MI = ""), sI.startsWith("rr_")) gI[sI] = MI;
+        doc: fs,
+        hackCss: Bs,
+        cache: Gs
+      } = ds;
+      switch (ss.type) {
+        case rs.Document:
+          return fs.implementation.createDocument(null, "", null);
+        case rs.DocumentType:
+          return fs.implementation.createDocumentType(ss.name || "html", ss.publicId, ss.systemId);
+        case rs.Element: {
+          const Bs = function(ss) {
+            let ds = Dd[ss.tagName] ? Dd[ss.tagName] : ss.tagName;
+            return "link" === ds && ss.attributes._cssText && (ds = "style"), ds
+          }(ss);
+          let Gs;
+          ss.isSVG ? Gs = fs.createElementNS("http://www.w3.org/2000/svg", Bs) : (ss.isCustom && (null == (xs = fs.defaultView) ? void 0 : xs.customElements) && !fs.defaultView.customElements.get(ss.tagName) && fs.defaultView.customElements.define(ss.tagName, class extends fs.defaultView.HTMLElement {}), Gs = fs.createElement(Bs));
+          const Xs = {};
+          for (const xs in ss.attributes) {
+            if (!Object.prototype.hasOwnProperty.call(ss.attributes, xs)) continue;
+            let rs = ss.attributes[xs];
+            if (("option" !== Bs || "selected" !== xs || !1 !== rs) && null !== rs)
+              if (!0 === rs && (rs = ""), xs.startsWith("rr_")) Xs[xs] = rs;
               else {
-                if ("string" !== typeof MI);
+                if ("string" !== typeof rs);
                 else {
-                  if ("style" === QI && "_cssText" === sI) {
-                    WW(II, TI, MI, RI);
+                  if ("style" === Bs && "_cssText" === xs) {
+                    Jx(ss, Gs, rs, ds);
                     continue
                   }
-                  if ("textarea" === QI && "value" === sI) {
-                    TI.appendChild(WI.createTextNode(MI)), II.childNodes = [];
+                  if ("textarea" === Bs && "value" === xs) {
+                    Gs.appendChild(fs.createTextNode(rs)), ss.childNodes = [];
                     continue
                   }
                 }
                 try {
-                  if (II.isSVG && "xlink:href" === sI) TI.setAttributeNS("http://www.w3.org/1999/xlink", sI, MI.toString());
-                  else if ("onload" === sI || "onclick" === sI || "onmouse" === sI.substring(0, 7)) TI.setAttribute("_" + sI, MI.toString());
+                  if (ss.isSVG && "xlink:href" === xs) Gs.setAttributeNS("http://www.w3.org/1999/xlink", xs, rs.toString());
+                  else if ("onload" === xs || "onclick" === xs || "onmouse" === xs.substring(0, 7)) Gs.setAttribute("_" + xs, rs.toString());
                   else {
-                    if ("meta" === QI && "Content-Security-Policy" === II.attributes["http-equiv"] && "content" === sI) {
-                      TI.setAttribute("csp-content", MI.toString());
+                    if ("meta" === Bs && "Content-Security-Policy" === ss.attributes["http-equiv"] && "content" === xs) {
+                      Gs.setAttribute("csp-content", rs.toString());
                       continue
                     }
-                    "link" === QI && ("preload" === II.attributes.rel && "script" === II.attributes.as || "modulepreload" === II.attributes.rel) || "link" === QI && "prefetch" === II.attributes.rel && "string" === typeof II.attributes.href && "js" === ZI(II.attributes.href) || ("img" === QI && II.attributes.srcset && II.attributes.rr_dataURL ? TI.setAttribute("rrweb-original-srcset", II.attributes.srcset) : TI.setAttribute(sI, MI.toString()))
+                    "link" === Bs && ("preload" === ss.attributes.rel && "script" === ss.attributes.as || "modulepreload" === ss.attributes.rel) || "link" === Bs && "prefetch" === ss.attributes.rel && "string" === typeof ss.attributes.href && "js" === Ts(ss.attributes.href) || ("img" === Bs && ss.attributes.srcset && ss.attributes.rr_dataURL ? Gs.setAttribute("rrweb-original-srcset", ss.attributes.srcset) : Gs.setAttribute(xs, rs.toString()))
                   }
-                } catch (eI) {}
+                } catch (Ys) {}
               }
           }
-          for (const RI in gI) {
-            const sI = gI[RI];
-            if ("canvas" === QI && "rr_dataURL" === RI) {
-              const II = WI.createElement("img");
-              II.onload = () => {
-                const RI = TI.getContext("2d");
-                RI && RI.drawImage(II, 0, 0, II.width, II.height)
-              }, II.src = sI.toString(), TI.RRNodeType && (TI.rr_dataURL = sI.toString())
-            } else if ("img" === QI && "rr_dataURL" === RI) {
-              const RI = TI;
-              RI.currentSrc.startsWith("data:") || (RI.setAttribute("rrweb-original-src", II.attributes.src), RI.src = sI.toString())
+          for (const ds in Xs) {
+            const xs = Xs[ds];
+            if ("canvas" === Bs && "rr_dataURL" === ds) {
+              const ss = fs.createElement("img");
+              ss.onload = () => {
+                const ds = Gs.getContext("2d");
+                ds && ds.drawImage(ss, 0, 0, ss.width, ss.height)
+              }, ss.src = xs.toString(), Gs.RRNodeType && (Gs.rr_dataURL = xs.toString())
+            } else if ("img" === Bs && "rr_dataURL" === ds) {
+              const ds = Gs;
+              ds.currentSrc.startsWith("data:") || (ds.setAttribute("rrweb-original-src", ss.attributes.src), ds.src = xs.toString())
             }
-            if ("rr_width" === RI) TI.style.setProperty("width", sI.toString());
-            else if ("rr_height" === RI) TI.style.setProperty("height", sI.toString());
-            else if ("rr_mediaCurrentTime" === RI && "number" === typeof sI) TI.currentTime = sI;
-            else if ("rr_mediaState" === RI) switch (sI) {
+            if ("rr_width" === ds) Gs.style.setProperty("width", xs.toString());
+            else if ("rr_height" === ds) Gs.style.setProperty("height", xs.toString());
+            else if ("rr_mediaCurrentTime" === ds && "number" === typeof xs) Gs.currentTime = xs;
+            else if ("rr_mediaState" === ds) switch (xs) {
               case "played":
-                TI.play().catch((II => console.warn("media playback error", II)));
+                Gs.play().catch((ss => console.warn("media playback error", ss)));
                 break;
               case "paused":
-                TI.pause()
-            } else "rr_mediaPlaybackRate" === RI && "number" === typeof sI ? TI.playbackRate = sI : "rr_mediaMuted" === RI && "boolean" === typeof sI ? TI.muted = sI : "rr_mediaLoop" === RI && "boolean" === typeof sI ? TI.loop = sI : "rr_mediaVolume" === RI && "number" === typeof sI ? TI.volume = sI : "rr_open_mode" === RI && TI.setAttribute("rr_open_mode", sI)
+                Gs.pause()
+            } else "rr_mediaPlaybackRate" === ds && "number" === typeof xs ? Gs.playbackRate = xs : "rr_mediaMuted" === ds && "boolean" === typeof xs ? Gs.muted = xs : "rr_mediaLoop" === ds && "boolean" === typeof xs ? Gs.loop = xs : "rr_mediaVolume" === ds && "number" === typeof xs ? Gs.volume = xs : "rr_open_mode" === ds && Gs.setAttribute("rr_open_mode", xs)
           }
-          if (II.isShadowHost)
-            if (TI.shadowRoot)
-              for (; TI.shadowRoot.firstChild;) TI.shadowRoot.removeChild(TI.shadowRoot.firstChild);
-            else TI.attachShadow({
+          if (ss.isShadowHost)
+            if (Gs.shadowRoot)
+              for (; Gs.shadowRoot.firstChild;) Gs.shadowRoot.removeChild(Gs.shadowRoot.firstChild);
+            else Gs.attachShadow({
               mode: "open"
             });
-          return "input" !== QI && "textarea" !== QI || TI.setAttribute("autocomplete", "off"), TI
+          return "input" !== Bs && "textarea" !== Bs || Gs.setAttribute("autocomplete", "off"), Gs
         }
-        case MI.Text:
-          return II.isStyle && QI ? WI.createTextNode(ys(II.textContent, TI)) : WI.createTextNode(II.textContent);
-        case MI.CDATA:
-          return WI.createCDATASection(II.textContent);
-        case MI.Comment:
-          return WI.createComment(II.textContent);
+        case rs.Text:
+          return ss.isStyle && Bs ? fs.createTextNode(sx(ss.textContent, Gs)) : fs.createTextNode(ss.textContent);
+        case rs.CDATA:
+          return fs.createCDATASection(ss.textContent);
+        case rs.Comment:
+          return fs.createComment(ss.textContent);
         default:
           return null
       }
     }
 
-    function TW(II, RI) {
+    function Gx(ss, ds) {
       const {
-        doc: sI,
-        mirror: WI,
-        skipChild: QI = !1,
-        hackCss: TI = !0,
-        afterAppend: eI,
-        cache: gI
-      } = RI;
-      if (WI.has(II.id)) {
-        const RI = WI.mTI(II.id),
-          sI = WI.getMeta(RI);
-        if (lI = II, (OI = sI) && lI && OI.type === lI.type && (OI.type === MI.Document ? OI.compatMode === lI.compatMode : OI.type === MI.DocumentType ? OI.name === lI.name && OI.publicId === lI.publicId && OI.systemId === lI.systemId : OI.type === MI.Comment || OI.type === MI.Text || OI.type === MI.CDATA ? OI.textContent === lI.textContent : OI.type === MI.Element && OI.tagName === lI.tagName && JSON.stringify(OI.attributes) === JSON.stringify(lI.attributes) && OI.isSVG === lI.isSVG && OI.needBlock === lI.needBlock)) return WI.mTI(II.id)
+        doc: xs,
+        mirror: fs,
+        skipChild: Bs = !1,
+        hackCss: Gs = !0,
+        afterAppend: Ys,
+        cache: Xs
+      } = ds;
+      if (fs.has(ss.id)) {
+        const ds = fs.dGs(ss.id),
+          xs = fs.getMeta(ds);
+        if (qs = ss, (Es = xs) && qs && Es.type === qs.type && (Es.type === rs.Document ? Es.compatMode === qs.compatMode : Es.type === rs.DocumentType ? Es.name === qs.name && Es.publicId === qs.publicId && Es.systemId === qs.systemId : Es.type === rs.Comment || Es.type === rs.Text || Es.type === rs.CDATA ? Es.textContent === qs.textContent : Es.type === rs.Element && Es.tagName === qs.tagName && JSON.stringify(Es.attributes) === JSON.stringify(qs.attributes) && Es.isSVG === qs.isSVG && Es.needBlock === qs.needBlock)) return fs.dGs(ss.id)
       }
-      var OI, lI;
-      let AI = QW(II, {
-        doc: sI,
-        hackCss: TI,
-        cache: gI
+      var Es, qs;
+      let Ns = Bx(ss, {
+        doc: xs,
+        hackCss: Gs,
+        cache: Xs
       });
-      if (!AI) return null;
-      if (II.rootId && WI.mTI(II.rootId) !== sI && WI.replace(II.rootId, sI), II.type === MI.Document && (sI.close(), sI.open(), "BackCompat" === II.compatMode && II.childNodes && II.childNodes[0].type !== MI.DocumentType && (II.childNodes[0].type === MI.Element && "xmlns" in II.childNodes[0].attributes && "http://www.w3.org/1999/xhtml" === II.childNodes[0].attributes.xmlns ? sI.write('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">') : sI.write('<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">')), AI = sI), WI.add(AI, II), (II.type === MI.Document || II.type === MI.Element) && !QI)
-        for (const cI of II.childNodes) {
-          const RI = TW(cI, {
-            doc: sI,
-            mirror: WI,
+      if (!Ns) return null;
+      if (ss.rootId && fs.dGs(ss.rootId) !== xs && fs.replace(ss.rootId, xs), ss.type === rs.Document && (xs.close(), xs.open(), "BackCompat" === ss.compatMode && ss.childNodes && ss.childNodes[0].type !== rs.DocumentType && (ss.childNodes[0].type === rs.Element && "xmlns" in ss.childNodes[0].attributes && "http://www.w3.org/1999/xhtml" === ss.childNodes[0].attributes.xmlns ? xs.write('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">') : xs.write('<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">')), Ns = xs), fs.add(Ns, ss), (ss.type === rs.Document || ss.type === rs.Element) && !Bs)
+        for (const Ks of ss.childNodes) {
+          const ds = Gx(Ks, {
+            doc: xs,
+            mirror: fs,
             skipChild: !1,
-            hackCss: TI,
-            afterAppend: eI,
-            cache: gI
+            hackCss: Gs,
+            afterAppend: Ys,
+            cache: Xs
           });
-          if (RI) {
-            if (cI.isShadow && bI(AI) && AI.shadowRoot) AI.shadowRoot.appendChild(RI);
-            else if (II.type === MI.Document && cI.type == MI.Element) {
-              const II = RI;
-              let sI = null;
-              II.childNodes.forEach((II => {
-                "BODY" === II.nodeName && (sI = II)
-              })), sI ? (II.removeChild(sI), AI.appendChild(RI), II.appendChild(sI)) : AI.appendChild(RI)
-            } else AI.appendChild(RI);
-            eI && eI(RI, cI.id)
-          } else console.warn("Failed to rebuild", cI)
+          if (ds) {
+            if (Ks.isShadow && us(Ns) && Ns.shadowRoot) Ns.shadowRoot.appendChild(ds);
+            else if (ss.type === rs.Document && Ks.type == rs.Element) {
+              const ss = ds;
+              let xs = null;
+              ss.childNodes.forEach((ss => {
+                "BODY" === ss.nodeName && (xs = ss)
+              })), xs ? (ss.removeChild(xs), Ns.appendChild(ds), ss.appendChild(xs)) : Ns.appendChild(ds)
+            } else Ns.appendChild(ds);
+            Ys && Ys(ds, Ks.id)
+          } else console.warn("Failed to rebuild", Ks)
         }
-      return AI
+      return Ns
     }
 
-    function eW(II, RI) {
-      sW(RI);
+    function Yx(ss, ds) {
+      fx(ds);
       const {
-        doc: sI,
-        onVisit: WI,
-        hackCss: QI = !0,
-        afterAppend: TI,
-        cache: eI,
-        mirror: gI = new vI
-      } = RI, OI = TW(II, {
-        doc: sI,
-        mirror: gI,
+        doc: xs,
+        onVisit: fs,
+        hackCss: Bs = !0,
+        afterAppend: Gs,
+        cache: Ys,
+        mirror: Xs = new bs
+      } = ds, Es = Gx(ss, {
+        doc: xs,
+        mirror: Xs,
         skipChild: !1,
-        hackCss: QI,
-        afterAppend: TI,
-        cache: eI
+        hackCss: Bs,
+        afterAppend: Gs,
+        cache: Ys
       });
-      return function(II, RI) {
-        for (const WI of II.getIds()) II.has(WI) && (sI = II.mTI(WI), RI(sI));
-        var sI
-      }(gI, (II => {
-        WI && WI(II),
-          function(II, RI) {
-            const sI = RI.getMeta(II);
-            if ((null == sI ? void 0 : sI.type) !== MI.Element) return;
-            const WI = II;
-            for (const QI in sI.attributes) {
-              if (!Object.prototype.hasOwnProperty.call(sI.attributes, QI) || !QI.startsWith("rr_")) continue;
-              const II = sI.attributes[QI];
-              "rr_scrollLeft" === QI && (WI.scrollLeft = II), "rr_scrollTop" === QI && (WI.scrollTop = II)
+      return function(ss, ds) {
+        for (const fs of ss.getIds()) ss.has(fs) && (xs = ss.dGs(fs), ds(xs));
+        var xs
+      }(Xs, (ss => {
+        fs && fs(ss),
+          function(ss, ds) {
+            const xs = ds.getMeta(ss);
+            if ((null == xs ? void 0 : xs.type) !== rs.Element) return;
+            const fs = ss;
+            for (const Bs in xs.attributes) {
+              if (!Object.prototype.hasOwnProperty.call(xs.attributes, Bs) || !Bs.startsWith("rr_")) continue;
+              const ss = xs.attributes[Bs];
+              "rr_scrollLeft" === Bs && (fs.scrollLeft = ss), "rr_scrollTop" === Bs && (fs.scrollTop = ss)
             }
-          }(II, gI)
-      })), OI
+          }(ss, Xs)
+      })), Es
     }
-    var gW = Object.defineProperty,
-      MW = (II, RI, sI) => ((II, RI, sI) => RI in II ? gW(II, RI, {
+    var Xx = Object.defineProperty,
+      rx = (ss, ds, xs) => ((ss, ds, xs) => ds in ss ? Xx(ss, ds, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: sI
-      }) : II[RI] = sI)(II, "symbol" !== typeof RI ? RI + "" : RI, sI),
-      OW = Object.defineProperty,
-      lW = (II, RI, sI) => ((II, RI, sI) => RI in II ? OW(II, RI, {
+        value: xs
+      }) : ss[ds] = xs)(ss, "symbol" !== typeof ds ? ds + "" : ds, xs),
+      Ex = Object.defineProperty,
+      qx = (ss, ds, xs) => ((ss, ds, xs) => ds in ss ? Ex(ss, ds, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: sI
-      }) : II[RI] = sI)(II, "symbol" !== typeof RI ? RI + "" : RI, sI);
+        value: xs
+      }) : ss[ds] = xs)(ss, "symbol" !== typeof ds ? ds + "" : ds, xs);
     Date.now().toString();
-    let AW = class {
+    let Nx = class {
       constructor() {
-        lW(this, "idNodeMap", new Map), lW(this, "nodeMetaMap", new WeakMap)
+        qx(this, "idNodeMap", new Map), qx(this, "nodeMetaMap", new WeakMap)
       }
-      getId(II) {
-        var RI;
-        if (!II) return -1;
-        return (null == (RI = this.getMeta(II)) ? void 0 : RI.id) ?? -1
+      getId(ss) {
+        var ds;
+        if (!ss) return -1;
+        return (null == (ds = this.getMeta(ss)) ? void 0 : ds.id) ?? -1
       }
-      mTI(II) {
-        return this.idNodeMap.get(II) || null
+      dGs(ss) {
+        return this.idNodeMap.get(ss) || null
       }
       getIds() {
         return Array.from(this.idNodeMap.keys())
       }
-      getMeta(II) {
-        return this.nodeMetaMap.get(II) || null
+      getMeta(ss) {
+        return this.nodeMetaMap.get(ss) || null
       }
-      removeNodeFromMap(II) {
-        const RI = this.getId(II);
-        this.idNodeMap.delete(RI), II.childNodes && II.childNodes.forEach((II => this.removeNodeFromMap(II)))
+      removeNodeFromMap(ss) {
+        const ds = this.getId(ss);
+        this.idNodeMap.delete(ds), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
       }
-      has(II) {
-        return this.idNodeMap.has(II)
+      has(ss) {
+        return this.idNodeMap.has(ss)
       }
-      hasNode(II) {
-        return this.nodeMetaMap.has(II)
+      hasNode(ss) {
+        return this.nodeMetaMap.has(ss)
       }
-      add(II, RI) {
-        const sI = RI.id;
-        this.idNodeMap.set(sI, II), this.nodeMetaMap.set(II, RI)
+      add(ss, ds) {
+        const xs = ds.id;
+        this.idNodeMap.set(xs, ss), this.nodeMetaMap.set(ss, ds)
       }
-      replace(II, RI) {
-        const sI = this.mTI(II);
-        if (sI) {
-          const II = this.nodeMetaMap.get(sI);
-          II && this.nodeMetaMap.set(RI, II)
+      replace(ss, ds) {
+        const xs = this.dGs(ss);
+        if (xs) {
+          const ss = this.nodeMetaMap.get(xs);
+          ss && this.nodeMetaMap.set(ds, ss)
         }
-        this.idNodeMap.set(II, RI)
+        this.idNodeMap.set(ss, ds)
       }
       reset() {
         this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
       }
     };
 
-    function cW(II) {
-      return II && II.__esModule && Object.prototype.hasOwnProperty.call(II, "default") ? II.default : II
+    function Kx(ss) {
+      return ss && ss.__esModule && Object.prototype.hasOwnProperty.call(ss, "default") ? ss.default : ss
     }
 
-    function zW(II) {
-      if (II.__esModule) return II;
-      var RI = II.default;
-      if ("function" == typeof RI) {
-        var sI = function II() {
-          return this instanceof II ? Reflect.construct(RI, arguments, this.constructor) : RI.apply(this, arguments)
+    function wx(ss) {
+      if (ss.__esModule) return ss;
+      var ds = ss.default;
+      if ("function" == typeof ds) {
+        var xs = function ss() {
+          return this instanceof ss ? Reflect.construct(ds, arguments, this.constructor) : ds.apply(this, arguments)
         };
-        sI.prototype = RI.prototype
-      } else sI = {};
-      return Object.defineProperty(sI, "__esModule", {
+        xs.prototype = ds.prototype
+      } else xs = {};
+      return Object.defineProperty(xs, "__esModule", {
         value: !0
-      }), Object.keys(II).forEach((function(RI) {
-        var WI = Object.getOwnPropertyDescriptor(II, RI);
-        Object.defineProperty(sI, RI, WI.get ? WI : {
+      }), Object.keys(ss).forEach((function(ds) {
+        var fs = Object.getOwnPropertyDescriptor(ss, ds);
+        Object.defineProperty(xs, ds, fs.get ? fs : {
           enumerable: !0,
           get: function() {
-            return II[RI]
+            return ss[ds]
           }
         })
-      })), sI
+      })), xs
     }
-    var JW, qW = {
+    var Lx, Vx = {
       exports: {}
     };
 
-    function XW() {
-      if (JW) return qW.exports;
-      JW = 1;
-      var II = String,
-        RI = function() {
+    function Fx() {
+      if (Lx) return Vx.exports;
+      Lx = 1;
+      var ss = String,
+        ds = function() {
           return {
             isColorSupported: !1,
-            reset: II,
-            bold: II,
-            dim: II,
-            italic: II,
-            underline: II,
-            inverse: II,
-            hidden: II,
-            strikethrough: II,
-            black: II,
-            red: II,
-            green: II,
-            yellow: II,
-            blue: II,
-            magenta: II,
-            cyan: II,
-            white: II,
-            gray: II,
-            bgBlack: II,
-            bgRed: II,
-            bgGreen: II,
-            bgYellow: II,
-            bgBlue: II,
-            bgMagenta: II,
-            bgCyan: II,
-            bgWhite: II
+            reset: ss,
+            bold: ss,
+            dim: ss,
+            italic: ss,
+            underline: ss,
+            inverse: ss,
+            hidden: ss,
+            strikethrough: ss,
+            black: ss,
+            red: ss,
+            green: ss,
+            yellow: ss,
+            blue: ss,
+            magenta: ss,
+            cyan: ss,
+            white: ss,
+            gray: ss,
+            bgBlack: ss,
+            bgRed: ss,
+            bgGreen: ss,
+            bgYellow: ss,
+            bgBlue: ss,
+            bgMagenta: ss,
+            bgCyan: ss,
+            bgWhite: ss
           }
         };
-      return qW.exports = RI(), qW.exports.createColors = RI, qW.exports
+      return Vx.exports = ds(), Vx.exports.createColors = ds, Vx.exports
     }
-    const wW = zW(Object.freeze(Object.defineProperty({
+    const ix = wx(Object.freeze(Object.defineProperty({
       __proto__: null,
       default: {}
     }, Symbol.toStringTag, {
       value: "Module"
     })));
-    var EW, kW;
+    var Ox, px;
 
-    function bW() {
-      if (kW) return EW;
-      kW = 1;
-      let II = XW(),
-        RI = wW;
-      class sI extends Error {
-        constructor(II, RI, WI, QI, TI, eI) {
-          super(II), this.name = "CssSyntaxError", this.reason = II, TI && (this.file = TI), QI && (this.source = QI), eI && (this.plugin = eI), "undefined" !== typeof RI && "undefined" !== typeof WI && ("number" === typeof RI ? (this.line = RI, this.column = WI) : (this.line = RI.line, this.column = RI.column, this.endLine = WI.line, this.endColumn = WI.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, sI)
+    function ux() {
+      if (px) return Ox;
+      px = 1;
+      let ss = Fx(),
+        ds = ix;
+      class xs extends Error {
+        constructor(ss, ds, fs, Bs, Gs, Ys) {
+          super(ss), this.name = "CssSyntaxError", this.reason = ss, Gs && (this.file = Gs), Bs && (this.source = Bs), Ys && (this.plugin = Ys), "undefined" !== typeof ds && "undefined" !== typeof fs && ("number" === typeof ds ? (this.line = ds, this.column = fs) : (this.line = ds.line, this.column = ds.column, this.endLine = fs.line, this.endColumn = fs.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, xs)
         }
         setMessage() {
           this.message = this.plugin ? this.plugin + ": " : "", this.message += this.file ? this.file : "<css input>", "undefined" !== typeof this.line && (this.message += ":" + this.line + ":" + this.column), this.message += ": " + this.reason
         }
-        showSourceCode(sI) {
+        showSourceCode(xs) {
           if (!this.source) return "";
-          let WI = this.source;
-          null == sI && (sI = II.isColorSupported), RI && sI && (WI = RI(WI));
-          let QI, TI, eI = WI.split(/\r?\n/),
-            gI = Math.max(this.line - 3, 0),
-            MI = Math.min(this.line + 2, eI.length),
-            OI = String(MI).length;
-          if (sI) {
+          let fs = this.source;
+          null == xs && (xs = ss.isColorSupported), ds && xs && (fs = ds(fs));
+          let Bs, Gs, Ys = fs.split(/\r?\n/),
+            Xs = Math.max(this.line - 3, 0),
+            rs = Math.min(this.line + 2, Ys.length),
+            Es = String(rs).length;
+          if (xs) {
             let {
-              bold: RI,
-              gray: sI,
-              red: WI
-            } = II.createColors(!0);
-            QI = II => RI(WI(II)), TI = II => sI(II)
-          } else QI = TI = II => II;
-          return eI.slice(gI, MI).map(((II, RI) => {
-            let sI = gI + 1 + RI,
-              WI = " " + (" " + sI).slice(-OI) + " | ";
-            if (sI === this.line) {
-              let RI = TI(WI.replace(/\d/g, " ")) + II.slice(0, this.column - 1).replace(/[^\t]/g, " ");
-              return QI(">") + TI(WI) + II + "\n " + RI + QI("^")
+              bold: ds,
+              gray: xs,
+              red: fs
+            } = ss.createColors(!0);
+            Bs = ss => ds(fs(ss)), Gs = ss => xs(ss)
+          } else Bs = Gs = ss => ss;
+          return Ys.slice(Xs, rs).map(((ss, ds) => {
+            let xs = Xs + 1 + ds,
+              fs = " " + (" " + xs).slice(-Es) + " | ";
+            if (xs === this.line) {
+              let ds = Gs(fs.replace(/\d/g, " ")) + ss.slice(0, this.column - 1).replace(/[^\t]/g, " ");
+              return Bs(">") + Gs(fs) + ss + "\n " + ds + Bs("^")
             }
-            return " " + TI(WI) + II
+            return " " + Gs(fs) + ss
           })).join("\n")
         }
         toString() {
-          let II = this.showSourceCode();
-          return II && (II = "\n\n" + II + "\n"), this.name + ": " + this.message + II
+          let ss = this.showSourceCode();
+          return ss && (ss = "\n\n" + ss + "\n"), this.name + ": " + this.message + ss
         }
       }
-      return EW = sI, sI.default = sI, EW
+      return Ox = xs, xs.default = xs, Ox
     }
-    var xW, SW, HW, pW, vW, KW, rW, dW, jW, nW, ZW, LW, CW, FW, iW, mW, VW, DW, BW, tW, fW, YW, UW, GW, uW, NW, aW, oW, PW, yW, hW, IQ, RQ, sQ, WQ, QQ, TQ, eQ, gQ, MQ, OQ, lQ, AQ, cQ, zQ, JQ, qQ, XQ, wQ, EQ, kQ, bQ, xQ, SQ = {};
+    var gx, ex, Rx, Sx, bx, Wx, cx, Hx, vx, Ux, Tx, yx, Zx, Cx, Ax, zx, ax, lx, ox, mx, Ix, Qx, kx, Px, nx, Mx, tx, hx, Dx, sf, jf, df, xf, ff, Jf, Bf, Gf, Yf, Xf, rf, Ef, qf, Nf, Kf, wf, Lf, Vf, Ff, Of, pf, uf, gf, ef, Rf = {};
 
-    function HQ() {
-      return xW || (xW = 1, SQ.isClean = Symbol("isClean"), SQ.my = Symbol("my")), SQ
+    function Sf() {
+      return gx || (gx = 1, Rf.isClean = Symbol("isClean"), Rf.my = Symbol("my")), Rf
     }
 
-    function pQ() {
-      if (HW) return SW;
-      HW = 1;
-      const II = {
+    function bf() {
+      if (Rx) return ex;
+      Rx = 1;
+      const ss = {
         after: "\n",
         beforeClose: "\n",
         beforeComment: "\n",
@@ -3759,708 +3760,708 @@ export const modules = {
         indent: "    ",
         semicolon: !1
       };
-      class RI {
-        constructor(II) {
-          this.builder = II
+      class ds {
+        constructor(ss) {
+          this.builder = ss
         }
-        atrule(II, RI) {
-          let sI = "@" + II.name,
-            WI = II.params ? this.rawValue(II, "params") : "";
-          if ("undefined" !== typeof II.raws.afterName ? sI += II.raws.afterName : WI && (sI += " "), II.nodes) this.block(II, sI + WI);
+        atrule(ss, ds) {
+          let xs = "@" + ss.name,
+            fs = ss.params ? this.rawValue(ss, "params") : "";
+          if ("undefined" !== typeof ss.raws.afterName ? xs += ss.raws.afterName : fs && (xs += " "), ss.nodes) this.block(ss, xs + fs);
           else {
-            let QI = (II.raws.between || "") + (RI ? ";" : "");
-            this.builder(sI + WI + QI, II)
+            let Bs = (ss.raws.between || "") + (ds ? ";" : "");
+            this.builder(xs + fs + Bs, ss)
           }
         }
-        beforeAfter(II, RI) {
-          let sI;
-          sI = "decl" === II.type ? this.raw(II, null, "beforeDecl") : "comment" === II.type ? this.raw(II, null, "beforeComment") : "before" === RI ? this.raw(II, null, "beforeRule") : this.raw(II, null, "beforeClose");
-          let WI = II.parent,
-            QI = 0;
-          for (; WI && "root" !== WI.type;) QI += 1, WI = WI.parent;
-          if (sI.includes("\n")) {
-            let RI = this.raw(II, null, "indent");
-            if (RI.length)
-              for (let II = 0; II < QI; II++) sI += RI
+        beforeAfter(ss, ds) {
+          let xs;
+          xs = "decl" === ss.type ? this.raw(ss, null, "beforeDecl") : "comment" === ss.type ? this.raw(ss, null, "beforeComment") : "before" === ds ? this.raw(ss, null, "beforeRule") : this.raw(ss, null, "beforeClose");
+          let fs = ss.parent,
+            Bs = 0;
+          for (; fs && "root" !== fs.type;) Bs += 1, fs = fs.parent;
+          if (xs.includes("\n")) {
+            let ds = this.raw(ss, null, "indent");
+            if (ds.length)
+              for (let ss = 0; ss < Bs; ss++) xs += ds
           }
-          return sI
+          return xs
         }
-        block(II, RI) {
-          let sI, WI = this.raw(II, "between", "beforeOpen");
-          this.builder(RI + WI + "{", II, "start"), II.nodes && II.nodes.length ? (this.body(II), sI = this.raw(II, "after")) : sI = this.raw(II, "after", "emptyBody"), sI && this.builder(sI), this.builder("}", II, "end")
+        block(ss, ds) {
+          let xs, fs = this.raw(ss, "between", "beforeOpen");
+          this.builder(ds + fs + "{", ss, "start"), ss.nodes && ss.nodes.length ? (this.body(ss), xs = this.raw(ss, "after")) : xs = this.raw(ss, "after", "emptyBody"), xs && this.builder(xs), this.builder("}", ss, "end")
         }
-        body(II) {
-          let RI = II.nodes.length - 1;
-          for (; RI > 0 && "comment" === II.nodes[RI].type;) RI -= 1;
-          let sI = this.raw(II, "semicolon");
-          for (let WI = 0; WI < II.nodes.length; WI++) {
-            let QI = II.nodes[WI],
-              TI = this.raw(QI, "before");
-            TI && this.builder(TI), this.stringify(QI, RI !== WI || sI)
+        body(ss) {
+          let ds = ss.nodes.length - 1;
+          for (; ds > 0 && "comment" === ss.nodes[ds].type;) ds -= 1;
+          let xs = this.raw(ss, "semicolon");
+          for (let fs = 0; fs < ss.nodes.length; fs++) {
+            let Bs = ss.nodes[fs],
+              Gs = this.raw(Bs, "before");
+            Gs && this.builder(Gs), this.stringify(Bs, ds !== fs || xs)
           }
         }
-        comment(II) {
-          let RI = this.raw(II, "left", "commentLeft"),
-            sI = this.raw(II, "right", "commentRight");
-          this.builder("/*" + RI + II.text + sI + "*/", II)
+        comment(ss) {
+          let ds = this.raw(ss, "left", "commentLeft"),
+            xs = this.raw(ss, "right", "commentRight");
+          this.builder("/*" + ds + ss.text + xs + "*/", ss)
         }
-        decl(II, RI) {
-          let sI = this.raw(II, "between", "colon"),
-            WI = II.prop + sI + this.rawValue(II, "value");
-          II.important && (WI += II.raws.important || " !important"), RI && (WI += ";"), this.builder(WI, II)
+        decl(ss, ds) {
+          let xs = this.raw(ss, "between", "colon"),
+            fs = ss.prop + xs + this.rawValue(ss, "value");
+          ss.important && (fs += ss.raws.important || " !important"), ds && (fs += ";"), this.builder(fs, ss)
         }
-        document(II) {
-          this.body(II)
+        document(ss) {
+          this.body(ss)
         }
-        raw(RI, sI, WI) {
-          let QI;
-          if (WI || (WI = sI), sI && (QI = RI.raws[sI], "undefined" !== typeof QI)) return QI;
-          let TI = RI.parent;
-          if ("before" === WI) {
-            if (!TI || "root" === TI.type && TI.first === RI) return "";
-            if (TI && "document" === TI.type) return ""
+        raw(ds, xs, fs) {
+          let Bs;
+          if (fs || (fs = xs), xs && (Bs = ds.raws[xs], "undefined" !== typeof Bs)) return Bs;
+          let Gs = ds.parent;
+          if ("before" === fs) {
+            if (!Gs || "root" === Gs.type && Gs.first === ds) return "";
+            if (Gs && "document" === Gs.type) return ""
           }
-          if (!TI) return II[WI];
-          let eI = RI.root();
-          if (eI.rawCache || (eI.rawCache = {}), "undefined" !== typeof eI.rawCache[WI]) return eI.rawCache[WI];
-          if ("before" === WI || "after" === WI) return this.beforeAfter(RI, WI);
+          if (!Gs) return ss[fs];
+          let Ys = ds.root();
+          if (Ys.rawCache || (Ys.rawCache = {}), "undefined" !== typeof Ys.rawCache[fs]) return Ys.rawCache[fs];
+          if ("before" === fs || "after" === fs) return this.beforeAfter(ds, fs);
           {
-            let II = "raw" + ((gI = WI)[0].toUpperCase() + gI.slice(1));
-            this[II] ? QI = this[II](eI, RI) : eI.walk((II => {
-              if (QI = II.raws[sI], "undefined" !== typeof QI) return !1
+            let ss = "raw" + ((Xs = fs)[0].toUpperCase() + Xs.slice(1));
+            this[ss] ? Bs = this[ss](Ys, ds) : Ys.walk((ss => {
+              if (Bs = ss.raws[xs], "undefined" !== typeof Bs) return !1
             }))
           }
-          var gI;
-          return "undefined" === typeof QI && (QI = II[WI]), eI.rawCache[WI] = QI, QI
+          var Xs;
+          return "undefined" === typeof Bs && (Bs = ss[fs]), Ys.rawCache[fs] = Bs, Bs
         }
-        rawBeforeClose(II) {
-          let RI;
-          return II.walk((II => {
-            if (II.nodes && II.nodes.length > 0 && "undefined" !== typeof II.raws.after) return RI = II.raws.after, RI.includes("\n") && (RI = RI.replace(/[^\n]+$/, "")), !1
-          })), RI && (RI = RI.replace(/\S/g, "")), RI
+        rawBeforeClose(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if (ss.nodes && ss.nodes.length > 0 && "undefined" !== typeof ss.raws.after) return ds = ss.raws.after, ds.includes("\n") && (ds = ds.replace(/[^\n]+$/, "")), !1
+          })), ds && (ds = ds.replace(/\S/g, "")), ds
         }
-        rawBeforeComment(II, RI) {
-          let sI;
-          return II.walkComments((II => {
-            if ("undefined" !== typeof II.raws.before) return sI = II.raws.before, sI.includes("\n") && (sI = sI.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof sI ? sI = this.raw(RI, null, "beforeDecl") : sI && (sI = sI.replace(/\S/g, "")), sI
+        rawBeforeComment(ss, ds) {
+          let xs;
+          return ss.walkComments((ss => {
+            if ("undefined" !== typeof ss.raws.before) return xs = ss.raws.before, xs.includes("\n") && (xs = xs.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof xs ? xs = this.raw(ds, null, "beforeDecl") : xs && (xs = xs.replace(/\S/g, "")), xs
         }
-        rawBeforeDecl(II, RI) {
-          let sI;
-          return II.walkDecls((II => {
-            if ("undefined" !== typeof II.raws.before) return sI = II.raws.before, sI.includes("\n") && (sI = sI.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof sI ? sI = this.raw(RI, null, "beforeRule") : sI && (sI = sI.replace(/\S/g, "")), sI
+        rawBeforeDecl(ss, ds) {
+          let xs;
+          return ss.walkDecls((ss => {
+            if ("undefined" !== typeof ss.raws.before) return xs = ss.raws.before, xs.includes("\n") && (xs = xs.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof xs ? xs = this.raw(ds, null, "beforeRule") : xs && (xs = xs.replace(/\S/g, "")), xs
         }
-        rawBeforeOpen(II) {
-          let RI;
-          return II.walk((II => {
-            if ("decl" !== II.type && (RI = II.raws.between, "undefined" !== typeof RI)) return !1
-          })), RI
+        rawBeforeOpen(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if ("decl" !== ss.type && (ds = ss.raws.between, "undefined" !== typeof ds)) return !1
+          })), ds
         }
-        rawBeforeRule(II) {
-          let RI;
-          return II.walk((sI => {
-            if (sI.nodes && (sI.parent !== II || II.first !== sI) && "undefined" !== typeof sI.raws.before) return RI = sI.raws.before, RI.includes("\n") && (RI = RI.replace(/[^\n]+$/, "")), !1
-          })), RI && (RI = RI.replace(/\S/g, "")), RI
+        rawBeforeRule(ss) {
+          let ds;
+          return ss.walk((xs => {
+            if (xs.nodes && (xs.parent !== ss || ss.first !== xs) && "undefined" !== typeof xs.raws.before) return ds = xs.raws.before, ds.includes("\n") && (ds = ds.replace(/[^\n]+$/, "")), !1
+          })), ds && (ds = ds.replace(/\S/g, "")), ds
         }
-        rawColon(II) {
-          let RI;
-          return II.walkDecls((II => {
-            if ("undefined" !== typeof II.raws.between) return RI = II.raws.between.replace(/[^\s:]/g, ""), !1
-          })), RI
+        rawColon(ss) {
+          let ds;
+          return ss.walkDecls((ss => {
+            if ("undefined" !== typeof ss.raws.between) return ds = ss.raws.between.replace(/[^\s:]/g, ""), !1
+          })), ds
         }
-        rawEmptyBody(II) {
-          let RI;
-          return II.walk((II => {
-            if (II.nodes && 0 === II.nodes.length && (RI = II.raws.after, "undefined" !== typeof RI)) return !1
-          })), RI
+        rawEmptyBody(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if (ss.nodes && 0 === ss.nodes.length && (ds = ss.raws.after, "undefined" !== typeof ds)) return !1
+          })), ds
         }
-        rawIndent(II) {
-          if (II.raws.indent) return II.raws.indent;
-          let RI;
-          return II.walk((sI => {
-            let WI = sI.parent;
-            if (WI && WI !== II && WI.parent && WI.parent === II && "undefined" !== typeof sI.raws.before) {
-              let II = sI.raws.before.split("\n");
-              return RI = II[II.length - 1], RI = RI.replace(/\S/g, ""), !1
+        rawIndent(ss) {
+          if (ss.raws.indent) return ss.raws.indent;
+          let ds;
+          return ss.walk((xs => {
+            let fs = xs.parent;
+            if (fs && fs !== ss && fs.parent && fs.parent === ss && "undefined" !== typeof xs.raws.before) {
+              let ss = xs.raws.before.split("\n");
+              return ds = ss[ss.length - 1], ds = ds.replace(/\S/g, ""), !1
             }
-          })), RI
+          })), ds
         }
-        rawSemicolon(II) {
-          let RI;
-          return II.walk((II => {
-            if (II.nodes && II.nodes.length && "decl" === II.last.type && (RI = II.raws.semicolon, "undefined" !== typeof RI)) return !1
-          })), RI
+        rawSemicolon(ss) {
+          let ds;
+          return ss.walk((ss => {
+            if (ss.nodes && ss.nodes.length && "decl" === ss.last.type && (ds = ss.raws.semicolon, "undefined" !== typeof ds)) return !1
+          })), ds
         }
-        rawValue(II, RI) {
-          let sI = II[RI],
-            WI = II.raws[RI];
-          return WI && WI.value === sI ? WI.raw : sI
+        rawValue(ss, ds) {
+          let xs = ss[ds],
+            fs = ss.raws[ds];
+          return fs && fs.value === xs ? fs.raw : xs
         }
-        root(II) {
-          this.body(II), II.raws.after && this.builder(II.raws.after)
+        root(ss) {
+          this.body(ss), ss.raws.after && this.builder(ss.raws.after)
         }
-        rule(II) {
-          this.block(II, this.rawValue(II, "selector")), II.raws.ownSemicolon && this.builder(II.raws.ownSemicolon, II, "end")
+        rule(ss) {
+          this.block(ss, this.rawValue(ss, "selector")), ss.raws.ownSemicolon && this.builder(ss.raws.ownSemicolon, ss, "end")
         }
-        stringify(II, RI) {
-          if (!this[II.type]) throw new Error("Unknown AST node type " + II.type + ". Maybe you need to change PostCSS stringifier.");
-          this[II.type](II, RI)
+        stringify(ss, ds) {
+          if (!this[ss.type]) throw new Error("Unknown AST node type " + ss.type + ". Maybe you need to change PostCSS stringifier.");
+          this[ss.type](ss, ds)
         }
       }
-      return SW = RI, RI.default = RI, SW
+      return ex = ds, ds.default = ds, ex
     }
 
-    function vQ() {
-      if (vW) return pW;
-      vW = 1;
-      let II = pQ();
+    function Wf() {
+      if (bx) return Sx;
+      bx = 1;
+      let ss = bf();
 
-      function RI(RI, sI) {
-        new II(sI).stringify(RI)
+      function ds(ds, xs) {
+        new ss(xs).stringify(ds)
       }
-      return pW = RI, RI.default = RI, pW
+      return Sx = ds, ds.default = ds, Sx
     }
 
-    function KQ() {
-      if (rW) return KW;
-      rW = 1;
+    function Hf() {
+      if (cx) return Wx;
+      cx = 1;
       let {
-        isClean: II,
-        my: RI
-      } = HQ(), sI = bW(), WI = pQ(), QI = vQ();
+        isClean: ss,
+        my: ds
+      } = Sf(), xs = ux(), fs = bf(), Bs = Wf();
 
-      function TI(II, RI) {
-        let sI = new II.constructor;
-        for (let WI in II) {
-          if (!Object.prototype.hasOwnProperty.call(II, WI)) continue;
-          if ("proxyCache" === WI) continue;
-          let QI = II[WI],
-            eI = typeof QI;
-          "parent" === WI && "object" === eI ? RI && (sI[WI] = RI) : "source" === WI ? sI[WI] = QI : Array.isArray(QI) ? sI[WI] = QI.map((II => TI(II, sI))) : ("object" === eI && null !== QI && (QI = TI(QI)), sI[WI] = QI)
+      function Gs(ss, ds) {
+        let xs = new ss.constructor;
+        for (let fs in ss) {
+          if (!Object.prototype.hasOwnProperty.call(ss, fs)) continue;
+          if ("proxyCache" === fs) continue;
+          let Bs = ss[fs],
+            Ys = typeof Bs;
+          "parent" === fs && "object" === Ys ? ds && (xs[fs] = ds) : "source" === fs ? xs[fs] = Bs : Array.isArray(Bs) ? xs[fs] = Bs.map((ss => Gs(ss, xs))) : ("object" === Ys && null !== Bs && (Bs = Gs(Bs)), xs[fs] = Bs)
         }
-        return sI
+        return xs
       }
-      class eI {
+      class Ys {
         constructor() {
-          let sI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          this.raws = {}, this[II] = !1, this[RI] = !0;
-          for (let II in sI)
-            if ("nodes" === II) {
+          let xs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          this.raws = {}, this[ss] = !1, this[ds] = !0;
+          for (let ss in xs)
+            if ("nodes" === ss) {
               this.nodes = [];
-              for (let RI of sI[II]) "function" === typeof RI.clone ? this.append(RI.clone()) : this.append(RI)
-            } else this[II] = sI[II]
+              for (let ds of xs[ss]) "function" === typeof ds.clone ? this.append(ds.clone()) : this.append(ds)
+            } else this[ss] = xs[ss]
         }
-        addToError(II) {
-          if (II.postcssNode = this, II.stack && this.source && /\n\s{4}at /.test(II.stack)) {
-            let RI = this.source;
-            II.stack = II.stack.replace(/\n\s{4}at /, `$&${RI.input.from}:${RI.start.line}:${RI.start.column}$&`)
+        addToError(ss) {
+          if (ss.postcssNode = this, ss.stack && this.source && /\n\s{4}at /.test(ss.stack)) {
+            let ds = this.source;
+            ss.stack = ss.stack.replace(/\n\s{4}at /, `$&${ds.input.from}:${ds.start.line}:${ds.start.column}$&`)
           }
-          return II
+          return ss
         }
-        after(II) {
-          return this.parent.insertAfter(this, II), this
+        after(ss) {
+          return this.parent.insertAfter(this, ss), this
         }
         assign() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          for (let RI in II) this[RI] = II[RI];
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          for (let ds in ss) this[ds] = ss[ds];
           return this
         }
-        before(II) {
-          return this.parent.insertBefore(this, II), this
+        before(ss) {
+          return this.parent.insertBefore(this, ss), this
         }
-        cleanRaws(II) {
-          delete this.raws.before, delete this.raws.after, II || delete this.raws.between
+        cleanRaws(ss) {
+          delete this.raws.before, delete this.raws.after, ss || delete this.raws.between
         }
         clone() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            RI = TI(this);
-          for (let sI in II) RI[sI] = II[sI];
-          return RI
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            ds = Gs(this);
+          for (let xs in ss) ds[xs] = ss[xs];
+          return ds
         }
         cloneAfter() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            RI = this.clone(II);
-          return this.parent.insertAfter(this, RI), RI
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            ds = this.clone(ss);
+          return this.parent.insertAfter(this, ds), ds
         }
         cloneBefore() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            RI = this.clone(II);
-          return this.parent.insertBefore(this, RI), RI
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            ds = this.clone(ss);
+          return this.parent.insertBefore(this, ds), ds
         }
-        error(II) {
-          let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        error(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
           if (this.source) {
             let {
-              end: sI,
-              start: WI
-            } = this.rangeBy(RI);
-            return this.source.input.error(II, {
-              column: WI.column,
-              line: WI.line
+              end: xs,
+              start: fs
+            } = this.rangeBy(ds);
+            return this.source.input.error(ss, {
+              column: fs.column,
+              line: fs.line
             }, {
-              column: sI.column,
-              line: sI.line
-            }, RI)
+              column: xs.column,
+              line: xs.line
+            }, ds)
           }
-          return new sI(II)
+          return new xs(ss)
         }
         getProxyProcessor() {
           return {
-            get: (II, RI) => "proxyOf" === RI ? II : "root" === RI ? () => II.root().toProxy() : II[RI],
-            set: (II, RI, sI) => (II[RI] === sI || (II[RI] = sI, "prop" !== RI && "value" !== RI && "name" !== RI && "params" !== RI && "important" !== RI && "text" !== RI || II.markDirty()), !0)
+            get: (ss, ds) => "proxyOf" === ds ? ss : "root" === ds ? () => ss.root().toProxy() : ss[ds],
+            set: (ss, ds, xs) => (ss[ds] === xs || (ss[ds] = xs, "prop" !== ds && "value" !== ds && "name" !== ds && "params" !== ds && "important" !== ds && "text" !== ds || ss.markDirty()), !0)
           }
         }
         markDirty() {
-          if (this[II]) {
-            this[II] = !1;
-            let RI = this;
-            for (; RI = RI.parent;) RI[II] = !1
+          if (this[ss]) {
+            this[ss] = !1;
+            let ds = this;
+            for (; ds = ds.parent;) ds[ss] = !1
           }
         }
         next() {
           if (!this.parent) return;
-          let II = this.parent.index(this);
-          return this.parent.nodes[II + 1]
+          let ss = this.parent.index(this);
+          return this.parent.nodes[ss + 1]
         }
-        positionBy(II, RI) {
-          let sI = this.source.start;
-          if (II.index) sI = this.positionInside(II.index, RI);
-          else if (II.word) {
-            let WI = (RI = this.toString()).indexOf(II.word); - 1 !== WI && (sI = this.positionInside(WI, RI))
+        positionBy(ss, ds) {
+          let xs = this.source.start;
+          if (ss.index) xs = this.positionInside(ss.index, ds);
+          else if (ss.word) {
+            let fs = (ds = this.toString()).indexOf(ss.word); - 1 !== fs && (xs = this.positionInside(fs, ds))
           }
-          return sI
+          return xs
         }
-        positionInside(II, RI) {
-          let sI = RI || this.toString(),
-            WI = this.source.start.column,
-            QI = this.source.start.line;
-          for (let TI = 0; TI < II; TI++) "\n" === sI[TI] ? (WI = 1, QI += 1) : WI += 1;
+        positionInside(ss, ds) {
+          let xs = ds || this.toString(),
+            fs = this.source.start.column,
+            Bs = this.source.start.line;
+          for (let Gs = 0; Gs < ss; Gs++) "\n" === xs[Gs] ? (fs = 1, Bs += 1) : fs += 1;
           return {
-            column: WI,
-            line: QI
+            column: fs,
+            line: Bs
           }
         }
         prev() {
           if (!this.parent) return;
-          let II = this.parent.index(this);
-          return this.parent.nodes[II - 1]
+          let ss = this.parent.index(this);
+          return this.parent.nodes[ss - 1]
         }
-        rangeBy(II) {
-          let RI = {
+        rangeBy(ss) {
+          let ds = {
               column: this.source.start.column,
               line: this.source.start.line
             },
-            sI = this.source.end ? {
+            xs = this.source.end ? {
               column: this.source.end.column + 1,
               line: this.source.end.line
             } : {
-              column: RI.column + 1,
-              line: RI.line
+              column: ds.column + 1,
+              line: ds.line
             };
-          if (II.word) {
-            let WI = this.toString(),
-              QI = WI.indexOf(II.word); - 1 !== QI && (RI = this.positionInside(QI, WI), sI = this.positionInside(QI + II.word.length, WI))
-          } else II.start ? RI = {
-            column: II.start.column,
-            line: II.start.line
-          } : II.index && (RI = this.positionInside(II.index)), II.end ? sI = {
-            column: II.end.column,
-            line: II.end.line
-          } : "number" === typeof II.endIndex ? sI = this.positionInside(II.endIndex) : II.index && (sI = this.positionInside(II.index + 1));
-          return (sI.line < RI.line || sI.line === RI.line && sI.column <= RI.column) && (sI = {
-            column: RI.column + 1,
-            line: RI.line
+          if (ss.word) {
+            let fs = this.toString(),
+              Bs = fs.indexOf(ss.word); - 1 !== Bs && (ds = this.positionInside(Bs, fs), xs = this.positionInside(Bs + ss.word.length, fs))
+          } else ss.start ? ds = {
+            column: ss.start.column,
+            line: ss.start.line
+          } : ss.index && (ds = this.positionInside(ss.index)), ss.end ? xs = {
+            column: ss.end.column,
+            line: ss.end.line
+          } : "number" === typeof ss.endIndex ? xs = this.positionInside(ss.endIndex) : ss.index && (xs = this.positionInside(ss.index + 1));
+          return (xs.line < ds.line || xs.line === ds.line && xs.column <= ds.column) && (xs = {
+            column: ds.column + 1,
+            line: ds.line
           }), {
-            end: sI,
-            start: RI
+            end: xs,
+            start: ds
           }
         }
-        raw(II, RI) {
-          return (new WI).raw(this, II, RI)
+        raw(ss, ds) {
+          return (new fs).raw(this, ss, ds)
         }
         remove() {
           return this.parent && this.parent.removeChild(this), this.parent = void 0, this
         }
         replaceWith() {
           if (this.parent) {
-            let WI = this,
-              QI = !1;
-            for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-            for (let II of RI) II === this ? QI = !0 : QI ? (this.parent.insertAfter(WI, II), WI = II) : this.parent.insertBefore(WI, II);
-            QI || this.remove()
+            let fs = this,
+              Bs = !1;
+            for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+            for (let ss of ds) ss === this ? Bs = !0 : Bs ? (this.parent.insertAfter(fs, ss), fs = ss) : this.parent.insertBefore(fs, ss);
+            Bs || this.remove()
           }
           return this
         }
         root() {
-          let II = this;
-          for (; II.parent && "document" !== II.parent.type;) II = II.parent;
-          return II
+          let ss = this;
+          for (; ss.parent && "document" !== ss.parent.type;) ss = ss.parent;
+          return ss
         }
-        toJSON(II, RI) {
-          let sI = {},
-            WI = null == RI;
-          RI = RI || new Map;
-          let QI = 0;
-          for (let TI in this) {
-            if (!Object.prototype.hasOwnProperty.call(this, TI)) continue;
-            if ("parent" === TI || "proxyCache" === TI) continue;
-            let II = this[TI];
-            if (Array.isArray(II)) sI[TI] = II.map((II => "object" === typeof II && II.toJSON ? II.toJSON(null, RI) : II));
-            else if ("object" === typeof II && II.toJSON) sI[TI] = II.toJSON(null, RI);
-            else if ("source" === TI) {
-              let WI = RI.get(II.input);
-              null == WI && (WI = QI, RI.set(II.input, QI), QI++), sI[TI] = {
-                end: II.end,
-                inputId: WI,
-                start: II.start
+        toJSON(ss, ds) {
+          let xs = {},
+            fs = null == ds;
+          ds = ds || new Map;
+          let Bs = 0;
+          for (let Gs in this) {
+            if (!Object.prototype.hasOwnProperty.call(this, Gs)) continue;
+            if ("parent" === Gs || "proxyCache" === Gs) continue;
+            let ss = this[Gs];
+            if (Array.isArray(ss)) xs[Gs] = ss.map((ss => "object" === typeof ss && ss.toJSON ? ss.toJSON(null, ds) : ss));
+            else if ("object" === typeof ss && ss.toJSON) xs[Gs] = ss.toJSON(null, ds);
+            else if ("source" === Gs) {
+              let fs = ds.get(ss.input);
+              null == fs && (fs = Bs, ds.set(ss.input, Bs), Bs++), xs[Gs] = {
+                end: ss.end,
+                inputId: fs,
+                start: ss.start
               }
-            } else sI[TI] = II
+            } else xs[Gs] = ss
           }
-          return WI && (sI.inputs = [...RI.keys()].map((II => II.toJSON()))), sI
+          return fs && (xs.inputs = [...ds.keys()].map((ss => ss.toJSON()))), xs
         }
         toProxy() {
           return this.proxyCache || (this.proxyCache = new Proxy(this, this.getProxyProcessor())), this.proxyCache
         }
         toString() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : QI;
-          II.stringify && (II = II.stringify);
-          let RI = "";
-          return II(this, (II => {
-            RI += II
-          })), RI
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bs;
+          ss.stringify && (ss = ss.stringify);
+          let ds = "";
+          return ss(this, (ss => {
+            ds += ss
+          })), ds
         }
-        warn(II, RI, sI) {
-          let WI = {
+        warn(ss, ds, xs) {
+          let fs = {
             node: this
           };
-          for (let QI in sI) WI[QI] = sI[QI];
-          return II.warn(RI, WI)
+          for (let Bs in xs) fs[Bs] = xs[Bs];
+          return ss.warn(ds, fs)
         }
         get proxyOf() {
           return this
         }
       }
-      return KW = eI, eI.default = eI, KW
+      return Wx = Ys, Ys.default = Ys, Wx
     }
 
-    function rQ() {
-      if (jW) return dW;
-      jW = 1;
-      let II = KQ();
-      class RI extends II {
-        constructor(II) {
-          II && "undefined" !== typeof II.value && "string" !== typeof II.value && (II = {
-            ...II,
-            value: String(II.value)
-          }), super(II), this.type = "decl"
+    function vf() {
+      if (vx) return Hx;
+      vx = 1;
+      let ss = Hf();
+      class ds extends ss {
+        constructor(ss) {
+          ss && "undefined" !== typeof ss.value && "string" !== typeof ss.value && (ss = {
+            ...ss,
+            value: String(ss.value)
+          }), super(ss), this.type = "decl"
         }
         get variable() {
           return this.prop.startsWith("--") || "$" === this.prop[0]
         }
       }
-      return dW = RI, RI.default = RI, dW
+      return Hx = ds, ds.default = ds, Hx
     }
 
-    function dQ() {
-      if (ZW) return nW;
-      ZW = 1;
-      return nW = {
+    function Uf() {
+      if (Tx) return Ux;
+      Tx = 1;
+      return Ux = {
         nanoid: function() {
-          let II = "",
-            RI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
-          for (; RI--;) II += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
-          return II
+          let ss = "",
+            ds = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
+          for (; ds--;) ss += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
+          return ss
         },
-        customAlphabet: function(II) {
-          let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
+        customAlphabet: function(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
           return function() {
-            let sI = "",
-              WI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : RI;
-            for (; WI--;) sI += II[Math.random() * II.length | 0];
-            return sI
+            let xs = "",
+              fs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ds;
+            for (; fs--;) xs += ss[Math.random() * ss.length | 0];
+            return xs
           }
         }
-      }, nW
+      }, Ux
     }
 
-    function jQ() {
-      if (CW) return LW;
-      CW = 1;
+    function Tf() {
+      if (Zx) return yx;
+      Zx = 1;
       let {
-        SourceMapConsumer: II,
-        SourceMapGenerator: RI
-      } = wW, {
-        existsSync: sI,
-        readFileSync: WI
-      } = wW, {
-        dirname: QI,
-        join: TI
-      } = wW;
-      class eI {
-        constructor(II, RI) {
-          if (!1 === RI.map) return;
-          this.loadAnnotation(II), this.inline = this.startWith(this.annotation, "data:");
-          let sI = RI.map ? RI.map.prev : void 0,
-            WI = this.loadMap(RI.from, sI);
-          !this.mapFile && RI.from && (this.mapFile = RI.from), this.mapFile && (this.root = QI(this.mapFile)), WI && (this.text = WI)
+        SourceMapConsumer: ss,
+        SourceMapGenerator: ds
+      } = ix, {
+        existsSync: xs,
+        readFileSync: fs
+      } = ix, {
+        dirname: Bs,
+        join: Gs
+      } = ix;
+      class Ys {
+        constructor(ss, ds) {
+          if (!1 === ds.map) return;
+          this.loadAnnotation(ss), this.inline = this.startWith(this.annotation, "data:");
+          let xs = ds.map ? ds.map.prev : void 0,
+            fs = this.loadMap(ds.from, xs);
+          !this.mapFile && ds.from && (this.mapFile = ds.from), this.mapFile && (this.root = Bs(this.mapFile)), fs && (this.text = fs)
         }
         consumer() {
-          return this.consumerCache || (this.consumerCache = new II(this.text)), this.consumerCache
+          return this.consumerCache || (this.consumerCache = new ss(this.text)), this.consumerCache
         }
-        decodeInline(II) {
-          if (/^data:application\/json;charset=utf-?8,/.test(II) || /^data:application\/json,/.test(II)) return decodeURIComponent(II.substr(RegExp.lastMatch.length));
-          if (/^data:application\/json;charset=utf-?8;base64,/.test(II) || /^data:application\/json;base64,/.test(II)) return RI = II.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(RI, "base64").toString() : window.atob(RI);
-          var RI;
-          let sI = II.match(/data:application\/json;([^,]+),/)[1];
-          throw new Error("Unsupported source map encoding " + sI)
+        decodeInline(ss) {
+          if (/^data:application\/json;charset=utf-?8,/.test(ss) || /^data:application\/json,/.test(ss)) return decodeURIComponent(ss.substr(RegExp.lastMatch.length));
+          if (/^data:application\/json;charset=utf-?8;base64,/.test(ss) || /^data:application\/json;base64,/.test(ss)) return ds = ss.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(ds, "base64").toString() : window.atob(ds);
+          var ds;
+          let xs = ss.match(/data:application\/json;([^,]+),/)[1];
+          throw new Error("Unsupported source map encoding " + xs)
         }
-        getAnnotationURL(II) {
-          return II.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
+        getAnnotationURL(ss) {
+          return ss.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
         }
-        isMap(II) {
-          return "object" === typeof II && ("string" === typeof II.mappings || "string" === typeof II._mappings || Array.isArray(II.sections))
+        isMap(ss) {
+          return "object" === typeof ss && ("string" === typeof ss.mappings || "string" === typeof ss._mappings || Array.isArray(ss.sections))
         }
-        loadAnnotation(II) {
-          let RI = II.match(/\/\*\s*# sourceMappingURL=/gm);
-          if (!RI) return;
-          let sI = II.lastIndexOf(RI.pop()),
-            WI = II.indexOf("*/", sI);
-          sI > -1 && WI > -1 && (this.annotation = this.getAnnotationURL(II.substring(sI, WI)))
+        loadAnnotation(ss) {
+          let ds = ss.match(/\/\*\s*# sourceMappingURL=/gm);
+          if (!ds) return;
+          let xs = ss.lastIndexOf(ds.pop()),
+            fs = ss.indexOf("*/", xs);
+          xs > -1 && fs > -1 && (this.annotation = this.getAnnotationURL(ss.substring(xs, fs)))
         }
-        loadFile(II) {
-          if (this.root = QI(II), sI(II)) return this.mapFile = II, WI(II, "utf-8").toString().trim()
+        loadFile(ss) {
+          if (this.root = Bs(ss), xs(ss)) return this.mapFile = ss, fs(ss, "utf-8").toString().trim()
         }
-        loadMap(sI, WI) {
-          if (!1 === WI) return !1;
-          if (WI) {
-            if ("string" === typeof WI) return WI;
-            if ("function" !== typeof WI) {
-              if (WI instanceof II) return RI.fromSourceMap(WI).toString();
-              if (WI instanceof RI) return WI.toString();
-              if (this.isMap(WI)) return JSON.stringify(WI);
-              throw new Error("Unsupported previous source map format: " + WI.toString())
+        loadMap(xs, fs) {
+          if (!1 === fs) return !1;
+          if (fs) {
+            if ("string" === typeof fs) return fs;
+            if ("function" !== typeof fs) {
+              if (fs instanceof ss) return ds.fromSourceMap(fs).toString();
+              if (fs instanceof ds) return fs.toString();
+              if (this.isMap(fs)) return JSON.stringify(fs);
+              throw new Error("Unsupported previous source map format: " + fs.toString())
             } {
-              let II = WI(sI);
-              if (II) {
-                let RI = this.loadFile(II);
-                if (!RI) throw new Error("Unable to load previous source map: " + II.toString());
-                return RI
+              let ss = fs(xs);
+              if (ss) {
+                let ds = this.loadFile(ss);
+                if (!ds) throw new Error("Unable to load previous source map: " + ss.toString());
+                return ds
               }
             }
           } else {
             if (this.inline) return this.decodeInline(this.annotation);
             if (this.annotation) {
-              let II = this.annotation;
-              return sI && (II = TI(QI(sI), II)), this.loadFile(II)
+              let ss = this.annotation;
+              return xs && (ss = Gs(Bs(xs), ss)), this.loadFile(ss)
             }
           }
         }
-        startWith(II, RI) {
-          return !!II && II.substr(0, RI.length) === RI
+        startWith(ss, ds) {
+          return !!ss && ss.substr(0, ds.length) === ds
         }
         withContent() {
           return !!(this.consumer().sourcesContent && this.consumer().sourcesContent.length > 0)
         }
       }
-      return LW = eI, eI.default = eI, LW
+      return yx = Ys, Ys.default = Ys, yx
     }
 
-    function nQ() {
-      if (iW) return FW;
-      iW = 1;
+    function yf() {
+      if (Ax) return Cx;
+      Ax = 1;
       let {
-        SourceMapConsumer: II,
-        SourceMapGenerator: RI
-      } = wW, {
-        fileURLToPath: sI,
-        pathToFileURL: WI
-      } = wW, {
-        isAbsolute: QI,
-        resolve: TI
-      } = wW, {
-        nanoid: eI
-      } = dQ(), gI = wW, MI = bW(), OI = jQ(), lI = Symbol("fromOffsetCache"), AI = Boolean(II && RI), cI = Boolean(TI && QI);
-      class zI {
-        constructor(II) {
-          let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (null === II || "undefined" === typeof II || "object" === typeof II && !II.toString) throw new Error(`PostCSS received ${II} instead of CSS string`);
-          if (this.css = II.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, RI.from && (!cI || /^\w+:\/\//.test(RI.from) || QI(RI.from) ? this.file = RI.from : this.file = TI(RI.from)), cI && AI) {
-            let II = new OI(this.css, RI);
-            if (II.text) {
-              this.map = II;
-              let RI = II.consumer().file;
-              !this.file && RI && (this.file = this.mapResolve(RI))
+        SourceMapConsumer: ss,
+        SourceMapGenerator: ds
+      } = ix, {
+        fileURLToPath: xs,
+        pathToFileURL: fs
+      } = ix, {
+        isAbsolute: Bs,
+        resolve: Gs
+      } = ix, {
+        nanoid: Ys
+      } = Uf(), Xs = ix, rs = ux(), Es = Tf(), qs = Symbol("fromOffsetCache"), Ns = Boolean(ss && ds), Ks = Boolean(Gs && Bs);
+      class ws {
+        constructor(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (null === ss || "undefined" === typeof ss || "object" === typeof ss && !ss.toString) throw new Error(`PostCSS received ${ss} instead of CSS string`);
+          if (this.css = ss.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, ds.from && (!Ks || /^\w+:\/\//.test(ds.from) || Bs(ds.from) ? this.file = ds.from : this.file = Gs(ds.from)), Ks && Ns) {
+            let ss = new Es(this.css, ds);
+            if (ss.text) {
+              this.map = ss;
+              let ds = ss.consumer().file;
+              !this.file && ds && (this.file = this.mapResolve(ds))
             }
           }
-          this.file || (this.id = "<input css " + eI(6) + ">"), this.map && (this.map.file = this.from)
+          this.file || (this.id = "<input css " + Ys(6) + ">"), this.map && (this.map.file = this.from)
         }
-        error(II, RI, sI) {
-          let QI, TI, eI, gI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-          if (RI && "object" === typeof RI) {
-            let II = RI,
-              WI = sI;
-            if ("number" === typeof II.offset) {
-              let WI = this.fromOffset(II.offset);
-              RI = WI.line, sI = WI.col
-            } else RI = II.line, sI = II.column;
-            if ("number" === typeof WI.offset) {
-              let II = this.fromOffset(WI.offset);
-              TI = II.line, eI = II.col
-            } else TI = WI.line, eI = WI.column
-          } else if (!sI) {
-            let II = this.fromOffset(RI);
-            RI = II.line, sI = II.col
+        error(ss, ds, xs) {
+          let Bs, Gs, Ys, Xs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+          if (ds && "object" === typeof ds) {
+            let ss = ds,
+              fs = xs;
+            if ("number" === typeof ss.offset) {
+              let fs = this.fromOffset(ss.offset);
+              ds = fs.line, xs = fs.col
+            } else ds = ss.line, xs = ss.column;
+            if ("number" === typeof fs.offset) {
+              let ss = this.fromOffset(fs.offset);
+              Gs = ss.line, Ys = ss.col
+            } else Gs = fs.line, Ys = fs.column
+          } else if (!xs) {
+            let ss = this.fromOffset(ds);
+            ds = ss.line, xs = ss.col
           }
-          let OI = this.origin(RI, sI, TI, eI);
-          return QI = OI ? new MI(II, void 0 === OI.endLine ? OI.line : {
-            column: OI.column,
-            line: OI.line
-          }, void 0 === OI.endLine ? OI.column : {
-            column: OI.endColumn,
-            line: OI.endLine
-          }, OI.source, OI.file, gI.plugin) : new MI(II, void 0 === TI ? RI : {
-            column: sI,
-            line: RI
-          }, void 0 === TI ? sI : {
-            column: eI,
-            line: TI
-          }, this.css, this.file, gI.plugin), QI.input = {
-            column: sI,
-            endColumn: eI,
-            endLine: TI,
-            line: RI,
+          let Es = this.origin(ds, xs, Gs, Ys);
+          return Bs = Es ? new rs(ss, void 0 === Es.endLine ? Es.line : {
+            column: Es.column,
+            line: Es.line
+          }, void 0 === Es.endLine ? Es.column : {
+            column: Es.endColumn,
+            line: Es.endLine
+          }, Es.source, Es.file, Xs.plugin) : new rs(ss, void 0 === Gs ? ds : {
+            column: xs,
+            line: ds
+          }, void 0 === Gs ? xs : {
+            column: Ys,
+            line: Gs
+          }, this.css, this.file, Xs.plugin), Bs.input = {
+            column: xs,
+            endColumn: Ys,
+            endLine: Gs,
+            line: ds,
             source: this.css
-          }, this.file && (WI && (QI.input.url = WI(this.file).toString()), QI.input.file = this.file), QI
+          }, this.file && (fs && (Bs.input.url = fs(this.file).toString()), Bs.input.file = this.file), Bs
         }
-        fromOffset(II) {
-          let RI, sI;
-          if (this[lI]) sI = this[lI];
+        fromOffset(ss) {
+          let ds, xs;
+          if (this[qs]) xs = this[qs];
           else {
-            let II = this.css.split("\n");
-            sI = new Array(II.length);
-            let RI = 0;
-            for (let WI = 0, QI = II.length; WI < QI; WI++) sI[WI] = RI, RI += II[WI].length + 1;
-            this[lI] = sI
+            let ss = this.css.split("\n");
+            xs = new Array(ss.length);
+            let ds = 0;
+            for (let fs = 0, Bs = ss.length; fs < Bs; fs++) xs[fs] = ds, ds += ss[fs].length + 1;
+            this[qs] = xs
           }
-          RI = sI[sI.length - 1];
-          let WI = 0;
-          if (II >= RI) WI = sI.length - 1;
+          ds = xs[xs.length - 1];
+          let fs = 0;
+          if (ss >= ds) fs = xs.length - 1;
           else {
-            let RI, QI = sI.length - 2;
-            for (; WI < QI;)
-              if (RI = WI + (QI - WI >> 1), II < sI[RI]) QI = RI - 1;
+            let ds, Bs = xs.length - 2;
+            for (; fs < Bs;)
+              if (ds = fs + (Bs - fs >> 1), ss < xs[ds]) Bs = ds - 1;
               else {
-                if (!(II >= sI[RI + 1])) {
-                  WI = RI;
+                if (!(ss >= xs[ds + 1])) {
+                  fs = ds;
                   break
                 }
-                WI = RI + 1
+                fs = ds + 1
               }
           }
           return {
-            col: II - sI[WI] + 1,
-            line: WI + 1
+            col: ss - xs[fs] + 1,
+            line: fs + 1
           }
         }
-        mapResolve(II) {
-          return /^\w+:\/\//.test(II) ? II : TI(this.map.consumer().sourceRoot || this.map.root || ".", II)
+        mapResolve(ss) {
+          return /^\w+:\/\//.test(ss) ? ss : Gs(this.map.consumer().sourceRoot || this.map.root || ".", ss)
         }
-        origin(II, RI, TI, eI) {
+        origin(ss, ds, Gs, Ys) {
           if (!this.map) return !1;
-          let gI, MI, OI = this.map.consumer(),
-            lI = OI.originalPositionFor({
-              column: RI,
-              line: II
+          let Xs, rs, Es = this.map.consumer(),
+            qs = Es.originalPositionFor({
+              column: ds,
+              line: ss
             });
-          if (!lI.source) return !1;
-          "number" === typeof TI && (gI = OI.originalPositionFor({
-            column: eI,
-            line: TI
-          })), MI = QI(lI.source) ? WI(lI.source) : new URL(lI.source, this.map.consumer().sourceRoot || WI(this.map.mapFile));
-          let AI = {
-            column: lI.column,
-            endColumn: gI && gI.column,
-            endLine: gI && gI.line,
-            line: lI.line,
-            url: MI.toString()
+          if (!qs.source) return !1;
+          "number" === typeof Gs && (Xs = Es.originalPositionFor({
+            column: Ys,
+            line: Gs
+          })), rs = Bs(qs.source) ? fs(qs.source) : new URL(qs.source, this.map.consumer().sourceRoot || fs(this.map.mapFile));
+          let Ns = {
+            column: qs.column,
+            endColumn: Xs && Xs.column,
+            endLine: Xs && Xs.line,
+            line: qs.line,
+            url: rs.toString()
           };
-          if ("file:" === MI.protocol) {
-            if (!sI) throw new Error("file: protocol is not available in this PostCSS build");
-            AI.file = sI(MI)
+          if ("file:" === rs.protocol) {
+            if (!xs) throw new Error("file: protocol is not available in this PostCSS build");
+            Ns.file = xs(rs)
           }
-          let cI = OI.sourceContentFor(lI.source);
-          return cI && (AI.source = cI), AI
+          let Ks = Es.sourceContentFor(qs.source);
+          return Ks && (Ns.source = Ks), Ns
         }
         toJSON() {
-          let II = {};
-          for (let RI of ["hasBOM", "css", "file", "id"]) null != this[RI] && (II[RI] = this[RI]);
-          return this.map && (II.map = {
+          let ss = {};
+          for (let ds of ["hasBOM", "css", "file", "id"]) null != this[ds] && (ss[ds] = this[ds]);
+          return this.map && (ss.map = {
             ...this.map
-          }, II.map.consumerCache && (II.map.consumerCache = void 0)), II
+          }, ss.map.consumerCache && (ss.map.consumerCache = void 0)), ss
         }
         get from() {
           return this.file || this.id
         }
       }
-      return FW = zI, zI.default = zI, gI && gI.registerInput && gI.registerInput(zI), FW
+      return Cx = ws, ws.default = ws, Xs && Xs.registerInput && Xs.registerInput(ws), Cx
     }
 
-    function ZQ() {
-      if (VW) return mW;
-      VW = 1;
+    function Zf() {
+      if (ax) return zx;
+      ax = 1;
       let {
-        SourceMapConsumer: II,
-        SourceMapGenerator: RI
-      } = wW, {
-        dirname: sI,
-        relative: WI,
-        resolve: QI,
-        sep: TI
-      } = wW, {
-        pathToFileURL: eI
-      } = wW, gI = nQ(), MI = Boolean(II && RI), OI = Boolean(sI && QI && WI && TI);
-      return mW = class {
-        constructor(II, RI, sI, WI) {
-          this.stringify = II, this.mapOpts = sI.map || {}, this.root = RI, this.opts = sI, this.css = WI, this.originalCSS = WI, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
+        SourceMapConsumer: ss,
+        SourceMapGenerator: ds
+      } = ix, {
+        dirname: xs,
+        relative: fs,
+        resolve: Bs,
+        sep: Gs
+      } = ix, {
+        pathToFileURL: Ys
+      } = ix, Xs = yf(), rs = Boolean(ss && ds), Es = Boolean(xs && Bs && fs && Gs);
+      return zx = class {
+        constructor(ss, ds, xs, fs) {
+          this.stringify = ss, this.mapOpts = xs.map || {}, this.root = ds, this.opts = xs, this.css = fs, this.originalCSS = fs, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
         }
         addAnnotation() {
-          let II;
-          II = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
-          let RI = "\n";
-          this.css.includes("\r\n") && (RI = "\r\n"), this.css += RI + "/*# sourceMappingURL=" + II + " */"
+          let ss;
+          ss = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
+          let ds = "\n";
+          this.css.includes("\r\n") && (ds = "\r\n"), this.css += ds + "/*# sourceMappingURL=" + ss + " */"
         }
         applyPrevMaps() {
-          for (let RI of this.previous()) {
-            let WI, QI = this.toUrl(this.path(RI.file)),
-              TI = RI.root || sI(RI.file);
-            !1 === this.mapOpts.sourcesContent ? (WI = new II(RI.text), WI.sourcesContent && (WI.sourcesContent = null)) : WI = RI.consumer(), this.map.applySourceMap(WI, QI, this.toUrl(this.path(TI)))
+          for (let ds of this.previous()) {
+            let fs, Bs = this.toUrl(this.path(ds.file)),
+              Gs = ds.root || xs(ds.file);
+            !1 === this.mapOpts.sourcesContent ? (fs = new ss(ds.text), fs.sourcesContent && (fs.sourcesContent = null)) : fs = ds.consumer(), this.map.applySourceMap(fs, Bs, this.toUrl(this.path(Gs)))
           }
         }
         clearAnnotation() {
           if (!1 !== this.mapOpts.annotation)
             if (this.root) {
-              let II;
-              for (let RI = this.root.nodes.length - 1; RI >= 0; RI--) II = this.root.nodes[RI], "comment" === II.type && 0 === II.text.indexOf("# sourceMappingURL=") && this.root.removeChild(RI)
+              let ss;
+              for (let ds = this.root.nodes.length - 1; ds >= 0; ds--) ss = this.root.nodes[ds], "comment" === ss.type && 0 === ss.text.indexOf("# sourceMappingURL=") && this.root.removeChild(ds)
             } else this.css && (this.css = this.css.replace(/\n*?\/\*#[\S\s]*?\*\/$/gm, ""))
         }
         generate() {
-          if (this.clearAnnotation(), OI && MI && this.isMap()) return this.generateMap();
+          if (this.clearAnnotation(), Es && rs && this.isMap()) return this.generateMap();
           {
-            let II = "";
-            return this.stringify(this.root, (RI => {
-              II += RI
-            })), [II]
+            let ss = "";
+            return this.stringify(this.root, (ds => {
+              ss += ds
+            })), [ss]
           }
         }
         generateMap() {
           if (this.root) this.generateString();
           else if (1 === this.previous().length) {
-            let II = this.previous()[0].consumer();
-            II.file = this.outputFile(), this.map = RI.fromSourceMap(II, {
+            let ss = this.previous()[0].consumer();
+            ss.file = this.outputFile(), this.map = ds.fromSourceMap(ss, {
               ignoreInvalidMapping: !0
             })
-          } else this.map = new RI({
+          } else this.map = new ds({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           }), this.map.addMapping({
@@ -4477,14 +4478,14 @@ export const modules = {
           return this.isSourcesContent() && this.setSourcesContent(), this.root && this.previous().length > 0 && this.applyPrevMaps(), this.isAnnotation() && this.addAnnotation(), this.isInline() ? [this.css] : [this.css, this.map]
         }
         generateString() {
-          this.css = "", this.map = new RI({
+          this.css = "", this.map = new ds({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           });
-          let II, sI, WI = 1,
-            QI = 1,
-            TI = "<no source>",
-            eI = {
+          let ss, xs, fs = 1,
+            Bs = 1,
+            Gs = "<no source>",
+            Ys = {
               generated: {
                 column: 0,
                 line: 0
@@ -4495,281 +4496,281 @@ export const modules = {
               },
               source: ""
             };
-          this.stringify(this.root, ((RI, gI, MI) => {
-            if (this.css += RI, gI && "end" !== MI && (eI.generated.line = WI, eI.generated.column = QI - 1, gI.source && gI.source.start ? (eI.source = this.sourcePath(gI), eI.original.line = gI.source.start.line, eI.original.column = gI.source.start.column - 1, this.map.addMapping(eI)) : (eI.source = TI, eI.original.line = 1, eI.original.column = 0, this.map.addMapping(eI))), II = RI.match(/\n/g), II ? (WI += II.length, sI = RI.lastIndexOf("\n"), QI = RI.length - sI) : QI += RI.length, gI && "start" !== MI) {
-              let II = gI.parent || {
+          this.stringify(this.root, ((ds, Xs, rs) => {
+            if (this.css += ds, Xs && "end" !== rs && (Ys.generated.line = fs, Ys.generated.column = Bs - 1, Xs.source && Xs.source.start ? (Ys.source = this.sourcePath(Xs), Ys.original.line = Xs.source.start.line, Ys.original.column = Xs.source.start.column - 1, this.map.addMapping(Ys)) : (Ys.source = Gs, Ys.original.line = 1, Ys.original.column = 0, this.map.addMapping(Ys))), ss = ds.match(/\n/g), ss ? (fs += ss.length, xs = ds.lastIndexOf("\n"), Bs = ds.length - xs) : Bs += ds.length, Xs && "start" !== rs) {
+              let ss = Xs.parent || {
                 raws: {}
               };
-              ("decl" === gI.type || "atrule" === gI.type && !gI.nodes) && gI === II.last && !II.raws.semicolon || (gI.source && gI.source.end ? (eI.source = this.sourcePath(gI), eI.original.line = gI.source.end.line, eI.original.column = gI.source.end.column - 1, eI.generated.line = WI, eI.generated.column = QI - 2, this.map.addMapping(eI)) : (eI.source = TI, eI.original.line = 1, eI.original.column = 0, eI.generated.line = WI, eI.generated.column = QI - 1, this.map.addMapping(eI)))
+              ("decl" === Xs.type || "atrule" === Xs.type && !Xs.nodes) && Xs === ss.last && !ss.raws.semicolon || (Xs.source && Xs.source.end ? (Ys.source = this.sourcePath(Xs), Ys.original.line = Xs.source.end.line, Ys.original.column = Xs.source.end.column - 1, Ys.generated.line = fs, Ys.generated.column = Bs - 2, this.map.addMapping(Ys)) : (Ys.source = Gs, Ys.original.line = 1, Ys.original.column = 0, Ys.generated.line = fs, Ys.generated.column = Bs - 1, this.map.addMapping(Ys)))
             }
           }))
         }
         isAnnotation() {
-          return !!this.isInline() || ("undefined" !== typeof this.mapOpts.annotation ? this.mapOpts.annotation : !this.previous().length || this.previous().some((II => II.annotation)))
+          return !!this.isInline() || ("undefined" !== typeof this.mapOpts.annotation ? this.mapOpts.annotation : !this.previous().length || this.previous().some((ss => ss.annotation)))
         }
         isInline() {
           if ("undefined" !== typeof this.mapOpts.inline) return this.mapOpts.inline;
-          let II = this.mapOpts.annotation;
-          return ("undefined" === typeof II || !0 === II) && (!this.previous().length || this.previous().some((II => II.inline)))
+          let ss = this.mapOpts.annotation;
+          return ("undefined" === typeof ss || !0 === ss) && (!this.previous().length || this.previous().some((ss => ss.inline)))
         }
         isMap() {
           return "undefined" !== typeof this.opts.map ? !!this.opts.map : this.previous().length > 0
         }
         isSourcesContent() {
-          return "undefined" !== typeof this.mapOpts.sourcesContent ? this.mapOpts.sourcesContent : !this.previous().length || this.previous().some((II => II.withContent()))
+          return "undefined" !== typeof this.mapOpts.sourcesContent ? this.mapOpts.sourcesContent : !this.previous().length || this.previous().some((ss => ss.withContent()))
         }
         outputFile() {
           return this.opts.to ? this.path(this.opts.to) : this.opts.from ? this.path(this.opts.from) : "to.css"
         }
-        path(II) {
-          if (this.mapOpts.absolute) return II;
-          if (60 === II.charCodeAt(0)) return II;
-          if (/^\w+:\/\//.test(II)) return II;
-          let RI = this.memoizedPaths.get(II);
-          if (RI) return RI;
-          let TI = this.opts.to ? sI(this.opts.to) : ".";
-          "string" === typeof this.mapOpts.annotation && (TI = sI(QI(TI, this.mapOpts.annotation)));
-          let eI = WI(TI, II);
-          return this.memoizedPaths.set(II, eI), eI
+        path(ss) {
+          if (this.mapOpts.absolute) return ss;
+          if (60 === ss.charCodeAt(0)) return ss;
+          if (/^\w+:\/\//.test(ss)) return ss;
+          let ds = this.memoizedPaths.get(ss);
+          if (ds) return ds;
+          let Gs = this.opts.to ? xs(this.opts.to) : ".";
+          "string" === typeof this.mapOpts.annotation && (Gs = xs(Bs(Gs, this.mapOpts.annotation)));
+          let Ys = fs(Gs, ss);
+          return this.memoizedPaths.set(ss, Ys), Ys
         }
         previous() {
           if (!this.previousMaps)
-            if (this.previousMaps = [], this.root) this.root.walk((II => {
-              if (II.source && II.source.input.map) {
-                let RI = II.source.input.map;
-                this.previousMaps.includes(RI) || this.previousMaps.push(RI)
+            if (this.previousMaps = [], this.root) this.root.walk((ss => {
+              if (ss.source && ss.source.input.map) {
+                let ds = ss.source.input.map;
+                this.previousMaps.includes(ds) || this.previousMaps.push(ds)
               }
             }));
             else {
-              let II = new gI(this.originalCSS, this.opts);
-              II.map && this.previousMaps.push(II.map)
+              let ss = new Xs(this.originalCSS, this.opts);
+              ss.map && this.previousMaps.push(ss.map)
             } return this.previousMaps
         }
         setSourcesContent() {
-          let II = {};
-          if (this.root) this.root.walk((RI => {
-            if (RI.source) {
-              let sI = RI.source.input.from;
-              if (sI && !II[sI]) {
-                II[sI] = !0;
-                let WI = this.usesFileUrls ? this.toFileUrl(sI) : this.toUrl(this.path(sI));
-                this.map.setSourceContent(WI, RI.source.input.css)
+          let ss = {};
+          if (this.root) this.root.walk((ds => {
+            if (ds.source) {
+              let xs = ds.source.input.from;
+              if (xs && !ss[xs]) {
+                ss[xs] = !0;
+                let fs = this.usesFileUrls ? this.toFileUrl(xs) : this.toUrl(this.path(xs));
+                this.map.setSourceContent(fs, ds.source.input.css)
               }
             }
           }));
           else if (this.css) {
-            let II = this.opts.from ? this.toUrl(this.path(this.opts.from)) : "<no source>";
-            this.map.setSourceContent(II, this.css)
+            let ss = this.opts.from ? this.toUrl(this.path(this.opts.from)) : "<no source>";
+            this.map.setSourceContent(ss, this.css)
           }
         }
-        sourcePath(II) {
-          return this.mapOpts.from ? this.toUrl(this.mapOpts.from) : this.usesFileUrls ? this.toFileUrl(II.source.input.from) : this.toUrl(this.path(II.source.input.from))
+        sourcePath(ss) {
+          return this.mapOpts.from ? this.toUrl(this.mapOpts.from) : this.usesFileUrls ? this.toFileUrl(ss.source.input.from) : this.toUrl(this.path(ss.source.input.from))
         }
-        toBase64(II) {
-          return Buffer ? Buffer.from(II).toString("base64") : window.btoa(unescape(encodeURIComponent(II)))
+        toBase64(ss) {
+          return Buffer ? Buffer.from(ss).toString("base64") : window.btoa(unescape(encodeURIComponent(ss)))
         }
-        toFileUrl(II) {
-          let RI = this.memoizedFileURLs.get(II);
-          if (RI) return RI;
-          if (eI) {
-            let RI = eI(II).toString();
-            return this.memoizedFileURLs.set(II, RI), RI
+        toFileUrl(ss) {
+          let ds = this.memoizedFileURLs.get(ss);
+          if (ds) return ds;
+          if (Ys) {
+            let ds = Ys(ss).toString();
+            return this.memoizedFileURLs.set(ss, ds), ds
           }
           throw new Error("`map.absolute` option is not available in this PostCSS build")
         }
-        toUrl(II) {
-          let RI = this.memoizedURLs.get(II);
-          if (RI) return RI;
-          "\\" === TI && (II = II.replace(/\\/g, "/"));
-          let sI = encodeURI(II).replace(/[#?]/g, encodeURIComponent);
-          return this.memoizedURLs.set(II, sI), sI
+        toUrl(ss) {
+          let ds = this.memoizedURLs.get(ss);
+          if (ds) return ds;
+          "\\" === Gs && (ss = ss.replace(/\\/g, "/"));
+          let xs = encodeURI(ss).replace(/[#?]/g, encodeURIComponent);
+          return this.memoizedURLs.set(ss, xs), xs
         }
       }
     }
 
-    function LQ() {
-      if (BW) return DW;
-      BW = 1;
-      let II = KQ();
-      class RI extends II {
-        constructor(II) {
-          super(II), this.type = "comment"
+    function Cf() {
+      if (ox) return lx;
+      ox = 1;
+      let ss = Hf();
+      class ds extends ss {
+        constructor(ss) {
+          super(ss), this.type = "comment"
         }
       }
-      return DW = RI, RI.default = RI, DW
+      return lx = ds, ds.default = ds, lx
     }
 
-    function CQ() {
-      if (fW) return tW;
-      fW = 1;
-      let II, RI, sI, WI, {
-          isClean: QI,
-          my: TI
-        } = HQ(),
-        eI = rQ(),
-        gI = LQ(),
-        MI = KQ();
+    function Af() {
+      if (Ix) return mx;
+      Ix = 1;
+      let ss, ds, xs, fs, {
+          isClean: Bs,
+          my: Gs
+        } = Sf(),
+        Ys = vf(),
+        Xs = Cf(),
+        rs = Hf();
 
-      function OI(II) {
-        return II.map((II => (II.nodes && (II.nodes = OI(II.nodes)), delete II.source, II)))
+      function Es(ss) {
+        return ss.map((ss => (ss.nodes && (ss.nodes = Es(ss.nodes)), delete ss.source, ss)))
       }
 
-      function lI(II) {
-        if (II[QI] = !1, II.proxyOf.nodes)
-          for (let RI of II.proxyOf.nodes) lI(RI)
+      function qs(ss) {
+        if (ss[Bs] = !1, ss.proxyOf.nodes)
+          for (let ds of ss.proxyOf.nodes) qs(ds)
       }
-      class AI extends MI {
+      class Ns extends rs {
         append() {
-          for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-          for (let WI of RI) {
-            let II = this.normalize(WI, this.last);
-            for (let RI of II) this.proxyOf.nodes.push(RI)
+          for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+          for (let fs of ds) {
+            let ss = this.normalize(fs, this.last);
+            for (let ds of ss) this.proxyOf.nodes.push(ds)
           }
           return this.markDirty(), this
         }
-        cleanRaws(II) {
-          if (super.cleanRaws(II), this.nodes)
-            for (let RI of this.nodes) RI.cleanRaws(II)
+        cleanRaws(ss) {
+          if (super.cleanRaws(ss), this.nodes)
+            for (let ds of this.nodes) ds.cleanRaws(ss)
         }
-        each(II) {
+        each(ss) {
           if (!this.proxyOf.nodes) return;
-          let RI, sI, WI = this.getIterator();
-          for (; this.indexes[WI] < this.proxyOf.nodes.length && (RI = this.indexes[WI], sI = II(this.proxyOf.nodes[RI], RI), !1 !== sI);) this.indexes[WI] += 1;
-          return delete this.indexes[WI], sI
+          let ds, xs, fs = this.getIterator();
+          for (; this.indexes[fs] < this.proxyOf.nodes.length && (ds = this.indexes[fs], xs = ss(this.proxyOf.nodes[ds], ds), !1 !== xs);) this.indexes[fs] += 1;
+          return delete this.indexes[fs], xs
         }
-        every(II) {
-          return this.nodes.every(II)
+        every(ss) {
+          return this.nodes.every(ss)
         }
         getIterator() {
           this.lastEach || (this.lastEach = 0), this.indexes || (this.indexes = {}), this.lastEach += 1;
-          let II = this.lastEach;
-          return this.indexes[II] = 0, II
+          let ss = this.lastEach;
+          return this.indexes[ss] = 0, ss
         }
         getProxyProcessor() {
           return {
-            get: (II, RI) => "proxyOf" === RI ? II : II[RI] ? "each" === RI || "string" === typeof RI && RI.startsWith("walk") ? function() {
-              for (var sI = arguments.length, WI = new Array(sI), QI = 0; QI < sI; QI++) WI[QI] = arguments[QI];
-              return II[RI](...WI.map((II => "function" === typeof II ? (RI, sI) => II(RI.toProxy(), sI) : II)))
-            } : "every" === RI || "some" === RI ? sI => II[RI]((function(II) {
-              for (var RI = arguments.length, WI = new Array(RI > 1 ? RI - 1 : 0), QI = 1; QI < RI; QI++) WI[QI - 1] = arguments[QI];
-              return sI(II.toProxy(), ...WI)
-            })) : "root" === RI ? () => II.root().toProxy() : "nodes" === RI ? II.nodes.map((II => II.toProxy())) : "first" === RI || "last" === RI ? II[RI].toProxy() : II[RI] : II[RI],
-            set: (II, RI, sI) => (II[RI] === sI || (II[RI] = sI, "name" !== RI && "params" !== RI && "selector" !== RI || II.markDirty()), !0)
+            get: (ss, ds) => "proxyOf" === ds ? ss : ss[ds] ? "each" === ds || "string" === typeof ds && ds.startsWith("walk") ? function() {
+              for (var xs = arguments.length, fs = new Array(xs), Bs = 0; Bs < xs; Bs++) fs[Bs] = arguments[Bs];
+              return ss[ds](...fs.map((ss => "function" === typeof ss ? (ds, xs) => ss(ds.toProxy(), xs) : ss)))
+            } : "every" === ds || "some" === ds ? xs => ss[ds]((function(ss) {
+              for (var ds = arguments.length, fs = new Array(ds > 1 ? ds - 1 : 0), Bs = 1; Bs < ds; Bs++) fs[Bs - 1] = arguments[Bs];
+              return xs(ss.toProxy(), ...fs)
+            })) : "root" === ds ? () => ss.root().toProxy() : "nodes" === ds ? ss.nodes.map((ss => ss.toProxy())) : "first" === ds || "last" === ds ? ss[ds].toProxy() : ss[ds] : ss[ds],
+            set: (ss, ds, xs) => (ss[ds] === xs || (ss[ds] = xs, "name" !== ds && "params" !== ds && "selector" !== ds || ss.markDirty()), !0)
           }
         }
-        index(II) {
-          return "number" === typeof II ? II : (II.proxyOf && (II = II.proxyOf), this.proxyOf.nodes.indexOf(II))
+        index(ss) {
+          return "number" === typeof ss ? ss : (ss.proxyOf && (ss = ss.proxyOf), this.proxyOf.nodes.indexOf(ss))
         }
-        insertAfter(II, RI) {
-          let sI, WI = this.index(II),
-            QI = this.normalize(RI, this.proxyOf.nodes[WI]).reverse();
-          WI = this.index(II);
-          for (let TI of QI) this.proxyOf.nodes.splice(WI + 1, 0, TI);
-          for (let TI in this.indexes) sI = this.indexes[TI], WI < sI && (this.indexes[TI] = sI + QI.length);
+        insertAfter(ss, ds) {
+          let xs, fs = this.index(ss),
+            Bs = this.normalize(ds, this.proxyOf.nodes[fs]).reverse();
+          fs = this.index(ss);
+          for (let Gs of Bs) this.proxyOf.nodes.splice(fs + 1, 0, Gs);
+          for (let Gs in this.indexes) xs = this.indexes[Gs], fs < xs && (this.indexes[Gs] = xs + Bs.length);
           return this.markDirty(), this
         }
-        insertBefore(II, RI) {
-          let sI, WI = this.index(II),
-            QI = 0 === WI && "prepend",
-            TI = this.normalize(RI, this.proxyOf.nodes[WI], QI).reverse();
-          WI = this.index(II);
-          for (let eI of TI) this.proxyOf.nodes.splice(WI, 0, eI);
-          for (let eI in this.indexes) sI = this.indexes[eI], WI <= sI && (this.indexes[eI] = sI + TI.length);
+        insertBefore(ss, ds) {
+          let xs, fs = this.index(ss),
+            Bs = 0 === fs && "prepend",
+            Gs = this.normalize(ds, this.proxyOf.nodes[fs], Bs).reverse();
+          fs = this.index(ss);
+          for (let Ys of Gs) this.proxyOf.nodes.splice(fs, 0, Ys);
+          for (let Ys in this.indexes) xs = this.indexes[Ys], fs <= xs && (this.indexes[Ys] = xs + Gs.length);
           return this.markDirty(), this
         }
-        normalize(WI, MI) {
-          if ("string" === typeof WI) WI = OI(II(WI).nodes);
-          else if ("undefined" === typeof WI) WI = [];
-          else if (Array.isArray(WI)) {
-            WI = WI.slice(0);
-            for (let II of WI) II.parent && II.parent.removeChild(II, "ignore")
-          } else if ("root" === WI.type && "document" !== this.type) {
-            WI = WI.nodes.slice(0);
-            for (let II of WI) II.parent && II.parent.removeChild(II, "ignore")
-          } else if (WI.type) WI = [WI];
-          else if (WI.prop) {
-            if ("undefined" === typeof WI.value) throw new Error("Value field is missed in node creation");
-            "string" !== typeof WI.value && (WI.value = String(WI.value)), WI = [new eI(WI)]
-          } else if (WI.selector) WI = [new RI(WI)];
-          else if (WI.name) WI = [new sI(WI)];
+        normalize(fs, rs) {
+          if ("string" === typeof fs) fs = Es(ss(fs).nodes);
+          else if ("undefined" === typeof fs) fs = [];
+          else if (Array.isArray(fs)) {
+            fs = fs.slice(0);
+            for (let ss of fs) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if ("root" === fs.type && "document" !== this.type) {
+            fs = fs.nodes.slice(0);
+            for (let ss of fs) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if (fs.type) fs = [fs];
+          else if (fs.prop) {
+            if ("undefined" === typeof fs.value) throw new Error("Value field is missed in node creation");
+            "string" !== typeof fs.value && (fs.value = String(fs.value)), fs = [new Ys(fs)]
+          } else if (fs.selector) fs = [new ds(fs)];
+          else if (fs.name) fs = [new xs(fs)];
           else {
-            if (!WI.text) throw new Error("Unknown node type in node creation");
-            WI = [new gI(WI)]
+            if (!fs.text) throw new Error("Unknown node type in node creation");
+            fs = [new Xs(fs)]
           }
-          return WI.map((II => (II[TI] || AI.rebuild(II), (II = II.proxyOf).parent && II.parent.removeChild(II), II[QI] && lI(II), "undefined" === typeof II.raws.before && MI && "undefined" !== typeof MI.raws.before && (II.raws.before = MI.raws.before.replace(/\S/g, "")), II.parent = this.proxyOf, II)))
+          return fs.map((ss => (ss[Gs] || Ns.rebuild(ss), (ss = ss.proxyOf).parent && ss.parent.removeChild(ss), ss[Bs] && qs(ss), "undefined" === typeof ss.raws.before && rs && "undefined" !== typeof rs.raws.before && (ss.raws.before = rs.raws.before.replace(/\S/g, "")), ss.parent = this.proxyOf, ss)))
         }
         prepend() {
-          for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-          RI = RI.reverse();
-          for (let WI of RI) {
-            let II = this.normalize(WI, this.first, "prepend").reverse();
-            for (let RI of II) this.proxyOf.nodes.unshift(RI);
-            for (let RI in this.indexes) this.indexes[RI] = this.indexes[RI] + II.length
+          for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+          ds = ds.reverse();
+          for (let fs of ds) {
+            let ss = this.normalize(fs, this.first, "prepend").reverse();
+            for (let ds of ss) this.proxyOf.nodes.unshift(ds);
+            for (let ds in this.indexes) this.indexes[ds] = this.indexes[ds] + ss.length
           }
           return this.markDirty(), this
         }
-        push(II) {
-          return II.parent = this, this.proxyOf.nodes.push(II), this
+        push(ss) {
+          return ss.parent = this, this.proxyOf.nodes.push(ss), this
         }
         removeAll() {
-          for (let II of this.proxyOf.nodes) II.parent = void 0;
+          for (let ss of this.proxyOf.nodes) ss.parent = void 0;
           return this.proxyOf.nodes = [], this.markDirty(), this
         }
-        removeChild(II) {
-          let RI;
-          II = this.index(II), this.proxyOf.nodes[II].parent = void 0, this.proxyOf.nodes.splice(II, 1);
-          for (let sI in this.indexes) RI = this.indexes[sI], RI >= II && (this.indexes[sI] = RI - 1);
+        removeChild(ss) {
+          let ds;
+          ss = this.index(ss), this.proxyOf.nodes[ss].parent = void 0, this.proxyOf.nodes.splice(ss, 1);
+          for (let xs in this.indexes) ds = this.indexes[xs], ds >= ss && (this.indexes[xs] = ds - 1);
           return this.markDirty(), this
         }
-        replaceValues(II, RI, sI) {
-          return sI || (sI = RI, RI = {}), this.walkDecls((WI => {
-            RI.props && !RI.props.includes(WI.prop) || RI.fast && !WI.value.includes(RI.fast) || (WI.value = WI.value.replace(II, sI))
+        replaceValues(ss, ds, xs) {
+          return xs || (xs = ds, ds = {}), this.walkDecls((fs => {
+            ds.props && !ds.props.includes(fs.prop) || ds.fast && !fs.value.includes(ds.fast) || (fs.value = fs.value.replace(ss, xs))
           })), this.markDirty(), this
         }
-        some(II) {
-          return this.nodes.some(II)
+        some(ss) {
+          return this.nodes.some(ss)
         }
-        walk(II) {
-          return this.each(((RI, sI) => {
-            let WI;
+        walk(ss) {
+          return this.each(((ds, xs) => {
+            let fs;
             try {
-              WI = II(RI, sI)
-            } catch (QI) {
-              throw RI.addToError(QI)
+              fs = ss(ds, xs)
+            } catch (Bs) {
+              throw ds.addToError(Bs)
             }
-            return !1 !== WI && RI.walk && (WI = RI.walk(II)), WI
+            return !1 !== fs && ds.walk && (fs = ds.walk(ss)), fs
           }))
         }
-        walkAtRules(II, RI) {
-          return RI ? II instanceof RegExp ? this.walk(((sI, WI) => {
-            if ("atrule" === sI.type && II.test(sI.name)) return RI(sI, WI)
-          })) : this.walk(((sI, WI) => {
-            if ("atrule" === sI.type && sI.name === II) return RI(sI, WI)
-          })) : (RI = II, this.walk(((II, sI) => {
-            if ("atrule" === II.type) return RI(II, sI)
+        walkAtRules(ss, ds) {
+          return ds ? ss instanceof RegExp ? this.walk(((xs, fs) => {
+            if ("atrule" === xs.type && ss.test(xs.name)) return ds(xs, fs)
+          })) : this.walk(((xs, fs) => {
+            if ("atrule" === xs.type && xs.name === ss) return ds(xs, fs)
+          })) : (ds = ss, this.walk(((ss, xs) => {
+            if ("atrule" === ss.type) return ds(ss, xs)
           })))
         }
-        walkComments(II) {
-          return this.walk(((RI, sI) => {
-            if ("comment" === RI.type) return II(RI, sI)
+        walkComments(ss) {
+          return this.walk(((ds, xs) => {
+            if ("comment" === ds.type) return ss(ds, xs)
           }))
         }
-        walkDecls(II, RI) {
-          return RI ? II instanceof RegExp ? this.walk(((sI, WI) => {
-            if ("decl" === sI.type && II.test(sI.prop)) return RI(sI, WI)
-          })) : this.walk(((sI, WI) => {
-            if ("decl" === sI.type && sI.prop === II) return RI(sI, WI)
-          })) : (RI = II, this.walk(((II, sI) => {
-            if ("decl" === II.type) return RI(II, sI)
+        walkDecls(ss, ds) {
+          return ds ? ss instanceof RegExp ? this.walk(((xs, fs) => {
+            if ("decl" === xs.type && ss.test(xs.prop)) return ds(xs, fs)
+          })) : this.walk(((xs, fs) => {
+            if ("decl" === xs.type && xs.prop === ss) return ds(xs, fs)
+          })) : (ds = ss, this.walk(((ss, xs) => {
+            if ("decl" === ss.type) return ds(ss, xs)
           })))
         }
-        walkRules(II, RI) {
-          return RI ? II instanceof RegExp ? this.walk(((sI, WI) => {
-            if ("rule" === sI.type && II.test(sI.selector)) return RI(sI, WI)
-          })) : this.walk(((sI, WI) => {
-            if ("rule" === sI.type && sI.selector === II) return RI(sI, WI)
-          })) : (RI = II, this.walk(((II, sI) => {
-            if ("rule" === II.type) return RI(II, sI)
+        walkRules(ss, ds) {
+          return ds ? ss instanceof RegExp ? this.walk(((xs, fs) => {
+            if ("rule" === xs.type && ss.test(xs.selector)) return ds(xs, fs)
+          })) : this.walk(((xs, fs) => {
+            if ("rule" === xs.type && xs.selector === ss) return ds(xs, fs)
+          })) : (ds = ss, this.walk(((ss, xs) => {
+            if ("rule" === ss.type) return ds(ss, xs)
           })))
         }
         get first() {
@@ -4779,64 +4780,64 @@ export const modules = {
           if (this.proxyOf.nodes) return this.proxyOf.nodes[this.proxyOf.nodes.length - 1]
         }
       }
-      return AI.registerParse = RI => {
-        II = RI
-      }, AI.registerRule = II => {
-        RI = II
-      }, AI.registerAtRule = II => {
-        sI = II
-      }, AI.registerRoot = II => {
-        WI = II
-      }, tW = AI, AI.default = AI, AI.rebuild = II => {
-        "atrule" === II.type ? Object.setPrototypeOf(II, sI.prototype) : "rule" === II.type ? Object.setPrototypeOf(II, RI.prototype) : "decl" === II.type ? Object.setPrototypeOf(II, eI.prototype) : "comment" === II.type ? Object.setPrototypeOf(II, gI.prototype) : "root" === II.type && Object.setPrototypeOf(II, WI.prototype), II[TI] = !0, II.nodes && II.nodes.forEach((II => {
-          AI.rebuild(II)
+      return Ns.registerParse = ds => {
+        ss = ds
+      }, Ns.registerRule = ss => {
+        ds = ss
+      }, Ns.registerAtRule = ss => {
+        xs = ss
+      }, Ns.registerRoot = ss => {
+        fs = ss
+      }, mx = Ns, Ns.default = Ns, Ns.rebuild = ss => {
+        "atrule" === ss.type ? Object.setPrototypeOf(ss, xs.prototype) : "rule" === ss.type ? Object.setPrototypeOf(ss, ds.prototype) : "decl" === ss.type ? Object.setPrototypeOf(ss, Ys.prototype) : "comment" === ss.type ? Object.setPrototypeOf(ss, Xs.prototype) : "root" === ss.type && Object.setPrototypeOf(ss, fs.prototype), ss[Gs] = !0, ss.nodes && ss.nodes.forEach((ss => {
+          Ns.rebuild(ss)
         }))
-      }, tW
+      }, mx
     }
 
-    function FQ() {
-      if (UW) return YW;
-      UW = 1;
-      let II, RI, sI = CQ();
-      class WI extends sI {
-        constructor(II) {
+    function zf() {
+      if (kx) return Qx;
+      kx = 1;
+      let ss, ds, xs = Af();
+      class fs extends xs {
+        constructor(ss) {
           super({
             type: "document",
-            ...II
+            ...ss
           }), this.nodes || (this.nodes = [])
         }
         toResult() {
-          let sI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new II(new RI, this, sI).stringify()
+          let xs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new ds, this, xs).stringify()
         }
       }
-      return WI.registerLazyResult = RI => {
-        II = RI
-      }, WI.registerProcessor = II => {
-        RI = II
-      }, YW = WI, WI.default = WI, YW
+      return fs.registerLazyResult = ds => {
+        ss = ds
+      }, fs.registerProcessor = ss => {
+        ds = ss
+      }, Qx = fs, fs.default = fs, Qx
     }
 
-    function iQ() {
-      if (uW) return GW;
-      uW = 1;
-      let II = {};
-      return GW = function(RI) {
-        II[RI] || (II[RI] = !0, "undefined" !== typeof console && console.warn && console.warn(RI))
+    function af() {
+      if (nx) return Px;
+      nx = 1;
+      let ss = {};
+      return Px = function(ds) {
+        ss[ds] || (ss[ds] = !0, "undefined" !== typeof console && console.warn && console.warn(ds))
       }
     }
 
-    function mQ() {
-      if (aW) return NW;
-      aW = 1;
-      class II {
-        constructor(II) {
-          let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (this.type = "warning", this.text = II, RI.node && RI.node.source) {
-            let II = RI.node.rangeBy(RI);
-            this.line = II.start.line, this.column = II.start.column, this.endLine = II.end.line, this.endColumn = II.end.column
+    function lf() {
+      if (tx) return Mx;
+      tx = 1;
+      class ss {
+        constructor(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (this.type = "warning", this.text = ss, ds.node && ds.node.source) {
+            let ss = ds.node.rangeBy(ds);
+            this.line = ss.start.line, this.column = ss.start.column, this.endLine = ss.end.line, this.endColumn = ss.end.column
           }
-          for (let sI in RI) this[sI] = RI[sI]
+          for (let xs in ds) this[xs] = ds[xs]
         }
         toString() {
           return this.node ? this.node.error(this.text, {
@@ -4846,43 +4847,43 @@ export const modules = {
           }).message : this.plugin ? this.plugin + ": " + this.text : this.text
         }
       }
-      return NW = II, II.default = II, NW
+      return Mx = ss, ss.default = ss, Mx
     }
 
-    function VQ() {
-      if (PW) return oW;
-      PW = 1;
-      let II = mQ();
-      class RI {
-        constructor(II, RI, sI) {
-          this.processor = II, this.messages = [], this.root = RI, this.opts = sI, this.css = void 0, this.map = void 0
+    function of() {
+      if (Dx) return hx;
+      Dx = 1;
+      let ss = lf();
+      class ds {
+        constructor(ss, ds, xs) {
+          this.processor = ss, this.messages = [], this.root = ds, this.opts = xs, this.css = void 0, this.map = void 0
         }
         toString() {
           return this.css
         }
-        warn(RI) {
-          let sI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          sI.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (sI.plugin = this.lastPlugin.postcssPlugin);
-          let WI = new II(RI, sI);
-          return this.messages.push(WI), WI
+        warn(ds) {
+          let xs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          xs.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (xs.plugin = this.lastPlugin.postcssPlugin);
+          let fs = new ss(ds, xs);
+          return this.messages.push(fs), fs
         }
         warnings() {
-          return this.messages.filter((II => "warning" === II.type))
+          return this.messages.filter((ss => "warning" === ss.type))
         }
         get content() {
           return this.css
         }
       }
-      return oW = RI, RI.default = RI, oW
+      return hx = ds, ds.default = ds, hx
     }
 
-    function DQ() {
-      if (RQ) return IQ;
-      RQ = 1;
-      let II = CQ();
-      class RI extends II {
-        constructor(II) {
-          super(II), this.type = "atrule"
+    function mf() {
+      if (xf) return df;
+      xf = 1;
+      let ss = Af();
+      class ds extends ss {
+        constructor(ss) {
+          super(ss), this.type = "atrule"
         }
         append() {
           return this.proxyOf.nodes || (this.nodes = []), super.append(...arguments)
@@ -4891,224 +4892,224 @@ export const modules = {
           return this.proxyOf.nodes || (this.nodes = []), super.prepend(...arguments)
         }
       }
-      return IQ = RI, RI.default = RI, II.registerAtRule(RI), IQ
+      return df = ds, ds.default = ds, ss.registerAtRule(ds), df
     }
 
-    function BQ() {
-      if (WQ) return sQ;
-      WQ = 1;
-      let II, RI, sI = CQ();
-      class WI extends sI {
-        constructor(II) {
-          super(II), this.type = "root", this.nodes || (this.nodes = [])
+    function If() {
+      if (Jf) return ff;
+      Jf = 1;
+      let ss, ds, xs = Af();
+      class fs extends xs {
+        constructor(ss) {
+          super(ss), this.type = "root", this.nodes || (this.nodes = [])
         }
-        normalize(II, RI, sI) {
-          let WI = super.normalize(II);
-          if (RI)
-            if ("prepend" === sI) this.nodes.length > 1 ? RI.raws.before = this.nodes[1].raws.before : delete RI.raws.before;
-            else if (this.first !== RI)
-            for (let QI of WI) QI.raws.before = RI.raws.before;
-          return WI
+        normalize(ss, ds, xs) {
+          let fs = super.normalize(ss);
+          if (ds)
+            if ("prepend" === xs) this.nodes.length > 1 ? ds.raws.before = this.nodes[1].raws.before : delete ds.raws.before;
+            else if (this.first !== ds)
+            for (let Bs of fs) Bs.raws.before = ds.raws.before;
+          return fs
         }
-        removeChild(II, RI) {
-          let sI = this.index(II);
-          return !RI && 0 === sI && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[sI].raws.before), super.removeChild(II)
+        removeChild(ss, ds) {
+          let xs = this.index(ss);
+          return !ds && 0 === xs && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[xs].raws.before), super.removeChild(ss)
         }
         toResult() {
-          let sI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new II(new RI, this, sI).stringify()
+          let xs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new ds, this, xs).stringify()
         }
       }
-      return WI.registerLazyResult = RI => {
-        II = RI
-      }, WI.registerProcessor = II => {
-        RI = II
-      }, sQ = WI, WI.default = WI, sI.registerRoot(WI), sQ
+      return fs.registerLazyResult = ds => {
+        ss = ds
+      }, fs.registerProcessor = ss => {
+        ds = ss
+      }, ff = fs, fs.default = fs, xs.registerRoot(fs), ff
     }
 
-    function tQ() {
-      if (TQ) return QQ;
-      TQ = 1;
-      let II = {
-        comma: RI => II.split(RI, [","], !0),
-        space: RI => II.split(RI, [" ", "\n", "\t"]),
-        split(II, RI, sI) {
-          let WI = [],
-            QI = "",
-            TI = !1,
-            eI = 0,
-            gI = !1,
-            MI = "",
-            OI = !1;
-          for (let lI of II) OI ? OI = !1 : "\\" === lI ? OI = !0 : gI ? lI === MI && (gI = !1) : '"' === lI || "'" === lI ? (gI = !0, MI = lI) : "(" === lI ? eI += 1 : ")" === lI ? eI > 0 && (eI -= 1) : 0 === eI && RI.includes(lI) && (TI = !0), TI ? ("" !== QI && WI.push(QI.trim()), QI = "", TI = !1) : QI += lI;
-          return (sI || "" !== QI) && WI.push(QI.trim()), WI
+    function Qf() {
+      if (Gf) return Bf;
+      Gf = 1;
+      let ss = {
+        comma: ds => ss.split(ds, [","], !0),
+        space: ds => ss.split(ds, [" ", "\n", "\t"]),
+        split(ss, ds, xs) {
+          let fs = [],
+            Bs = "",
+            Gs = !1,
+            Ys = 0,
+            Xs = !1,
+            rs = "",
+            Es = !1;
+          for (let qs of ss) Es ? Es = !1 : "\\" === qs ? Es = !0 : Xs ? qs === rs && (Xs = !1) : '"' === qs || "'" === qs ? (Xs = !0, rs = qs) : "(" === qs ? Ys += 1 : ")" === qs ? Ys > 0 && (Ys -= 1) : 0 === Ys && ds.includes(qs) && (Gs = !0), Gs ? ("" !== Bs && fs.push(Bs.trim()), Bs = "", Gs = !1) : Bs += qs;
+          return (xs || "" !== Bs) && fs.push(Bs.trim()), fs
         }
       };
-      return QQ = II, II.default = II, QQ
+      return Bf = ss, ss.default = ss, Bf
     }
 
-    function fQ() {
-      if (gQ) return eQ;
-      gQ = 1;
-      let II = CQ(),
-        RI = tQ();
-      class sI extends II {
-        constructor(II) {
-          super(II), this.type = "rule", this.nodes || (this.nodes = [])
+    function kf() {
+      if (Xf) return Yf;
+      Xf = 1;
+      let ss = Af(),
+        ds = Qf();
+      class xs extends ss {
+        constructor(ss) {
+          super(ss), this.type = "rule", this.nodes || (this.nodes = [])
         }
         get selectors() {
-          return RI.comma(this.selector)
+          return ds.comma(this.selector)
         }
-        set selectors(II) {
-          let RI = this.selector ? this.selector.match(/,\s*/) : null,
-            sI = RI ? RI[0] : "," + this.raw("between", "beforeOpen");
-          this.selector = II.join(sI)
+        set selectors(ss) {
+          let ds = this.selector ? this.selector.match(/,\s*/) : null,
+            xs = ds ? ds[0] : "," + this.raw("between", "beforeOpen");
+          this.selector = ss.join(xs)
         }
       }
-      return eQ = sI, sI.default = sI, II.registerRule(sI), eQ
+      return Yf = xs, xs.default = xs, ss.registerRule(xs), Yf
     }
 
-    function YQ() {
-      if (OQ) return MQ;
-      OQ = 1;
-      let II = rQ(),
-        RI = function() {
-          if (hW) return yW;
-          hW = 1;
-          const II = "'".charCodeAt(0),
-            RI = '"'.charCodeAt(0),
-            sI = "\\".charCodeAt(0),
-            WI = "/".charCodeAt(0),
-            QI = "\n".charCodeAt(0),
-            TI = " ".charCodeAt(0),
-            eI = "\f".charCodeAt(0),
-            gI = "\t".charCodeAt(0),
-            MI = "\r".charCodeAt(0),
-            OI = "[".charCodeAt(0),
-            lI = "]".charCodeAt(0),
-            AI = "(".charCodeAt(0),
-            cI = ")".charCodeAt(0),
-            zI = "{".charCodeAt(0),
-            JI = "}".charCodeAt(0),
-            qI = ";".charCodeAt(0),
-            XI = "*".charCodeAt(0),
-            wI = ":".charCodeAt(0),
-            EI = "@".charCodeAt(0),
-            kI = /[\t\n\f\r "#'()/;[\\\]{}]/g,
-            bI = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
-            xI = /.[\r\n"'(/\\]/,
-            SI = /[\da-f]/i;
-          return yW = function(HI) {
-            let pI, vI, KI, rI, dI, jI, nI, ZI, LI, CI, FI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-              iI = HI.css.valueOf(),
-              mI = FI.ignoreErrors,
-              VI = iI.length,
-              DI = 0,
-              BI = [],
-              tI = [];
+    function Pf() {
+      if (Ef) return rf;
+      Ef = 1;
+      let ss = vf(),
+        ds = function() {
+          if (jf) return sf;
+          jf = 1;
+          const ss = "'".charCodeAt(0),
+            ds = '"'.charCodeAt(0),
+            xs = "\\".charCodeAt(0),
+            fs = "/".charCodeAt(0),
+            Bs = "\n".charCodeAt(0),
+            Gs = " ".charCodeAt(0),
+            Ys = "\f".charCodeAt(0),
+            Xs = "\t".charCodeAt(0),
+            rs = "\r".charCodeAt(0),
+            Es = "[".charCodeAt(0),
+            qs = "]".charCodeAt(0),
+            Ns = "(".charCodeAt(0),
+            Ks = ")".charCodeAt(0),
+            ws = "{".charCodeAt(0),
+            Ls = "}".charCodeAt(0),
+            Vs = ";".charCodeAt(0),
+            Fs = "*".charCodeAt(0),
+            is = ":".charCodeAt(0),
+            Os = "@".charCodeAt(0),
+            ps = /[\t\n\f\r "#'()/;[\\\]{}]/g,
+            us = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
+            gs = /.[\r\n"'(/\\]/,
+            es = /[\da-f]/i;
+          return sf = function(Rs) {
+            let Ss, bs, Ws, cs, Hs, vs, Us, Ts, ys, Zs, Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+              As = Rs.css.valueOf(),
+              zs = Cs.ignoreErrors,
+              as = As.length,
+              ls = 0,
+              os = [],
+              ms = [];
 
-            function fI(II) {
-              throw HI.error("Unclosed " + II, DI)
+            function Is(ss) {
+              throw Rs.error("Unclosed " + ss, ls)
             }
             return {
-              back: function(II) {
-                tI.push(II)
+              back: function(ss) {
+                ms.push(ss)
               },
               endOfFile: function() {
-                return 0 === tI.length && DI >= VI
+                return 0 === ms.length && ls >= as
               },
-              nextToken: function(HI) {
-                if (tI.length) return tI.pop();
-                if (DI >= VI) return;
-                let FI = !!HI && HI.ignoreUnclosed;
-                switch (pI = iI.charCodeAt(DI), pI) {
-                  case QI:
-                  case TI:
-                  case gI:
-                  case MI:
-                  case eI:
-                    vI = DI;
+              nextToken: function(Rs) {
+                if (ms.length) return ms.pop();
+                if (ls >= as) return;
+                let Cs = !!Rs && Rs.ignoreUnclosed;
+                switch (Ss = As.charCodeAt(ls), Ss) {
+                  case Bs:
+                  case Gs:
+                  case Xs:
+                  case rs:
+                  case Ys:
+                    bs = ls;
                     do {
-                      vI += 1, pI = iI.charCodeAt(vI)
-                    } while (pI === TI || pI === QI || pI === gI || pI === MI || pI === eI);
-                    CI = ["space", iI.slice(DI, vI)], DI = vI - 1;
+                      bs += 1, Ss = As.charCodeAt(bs)
+                    } while (Ss === Gs || Ss === Bs || Ss === Xs || Ss === rs || Ss === Ys);
+                    Zs = ["space", As.slice(ls, bs)], ls = bs - 1;
                     break;
-                  case OI:
-                  case lI:
-                  case zI:
-                  case JI:
-                  case wI:
-                  case qI:
-                  case cI: {
-                    let II = String.fromCharCode(pI);
-                    CI = [II, II, DI];
+                  case Es:
+                  case qs:
+                  case ws:
+                  case Ls:
+                  case is:
+                  case Vs:
+                  case Ks: {
+                    let ss = String.fromCharCode(Ss);
+                    Zs = [ss, ss, ls];
                     break
                   }
-                  case AI:
-                    if (ZI = BI.length ? BI.pop()[1] : "", LI = iI.charCodeAt(DI + 1), "url" === ZI && LI !== II && LI !== RI && LI !== TI && LI !== QI && LI !== gI && LI !== eI && LI !== MI) {
-                      vI = DI;
+                  case Ns:
+                    if (Ts = os.length ? os.pop()[1] : "", ys = As.charCodeAt(ls + 1), "url" === Ts && ys !== ss && ys !== ds && ys !== Gs && ys !== Bs && ys !== Xs && ys !== Ys && ys !== rs) {
+                      bs = ls;
                       do {
-                        if (jI = !1, vI = iI.indexOf(")", vI + 1), -1 === vI) {
-                          if (mI || FI) {
-                            vI = DI;
+                        if (vs = !1, bs = As.indexOf(")", bs + 1), -1 === bs) {
+                          if (zs || Cs) {
+                            bs = ls;
                             break
                           }
-                          fI("bracket")
+                          Is("bracket")
                         }
-                        for (nI = vI; iI.charCodeAt(nI - 1) === sI;) nI -= 1, jI = !jI
-                      } while (jI);
-                      CI = ["brackets", iI.slice(DI, vI + 1), DI, vI], DI = vI
-                    } else vI = iI.indexOf(")", DI + 1), rI = iI.slice(DI, vI + 1), -1 === vI || xI.test(rI) ? CI = ["(", "(", DI] : (CI = ["brackets", rI, DI, vI], DI = vI);
+                        for (Us = bs; As.charCodeAt(Us - 1) === xs;) Us -= 1, vs = !vs
+                      } while (vs);
+                      Zs = ["brackets", As.slice(ls, bs + 1), ls, bs], ls = bs
+                    } else bs = As.indexOf(")", ls + 1), cs = As.slice(ls, bs + 1), -1 === bs || gs.test(cs) ? Zs = ["(", "(", ls] : (Zs = ["brackets", cs, ls, bs], ls = bs);
                     break;
-                  case II:
-                  case RI:
-                    KI = pI === II ? "'" : '"', vI = DI;
+                  case ss:
+                  case ds:
+                    Ws = Ss === ss ? "'" : '"', bs = ls;
                     do {
-                      if (jI = !1, vI = iI.indexOf(KI, vI + 1), -1 === vI) {
-                        if (mI || FI) {
-                          vI = DI + 1;
+                      if (vs = !1, bs = As.indexOf(Ws, bs + 1), -1 === bs) {
+                        if (zs || Cs) {
+                          bs = ls + 1;
                           break
                         }
-                        fI("string")
+                        Is("string")
                       }
-                      for (nI = vI; iI.charCodeAt(nI - 1) === sI;) nI -= 1, jI = !jI
-                    } while (jI);
-                    CI = ["string", iI.slice(DI, vI + 1), DI, vI], DI = vI;
+                      for (Us = bs; As.charCodeAt(Us - 1) === xs;) Us -= 1, vs = !vs
+                    } while (vs);
+                    Zs = ["string", As.slice(ls, bs + 1), ls, bs], ls = bs;
                     break;
-                  case EI:
-                    kI.lastIndex = DI + 1, kI.test(iI), vI = 0 === kI.lastIndex ? iI.length - 1 : kI.lastIndex - 2, CI = ["at-word", iI.slice(DI, vI + 1), DI, vI], DI = vI;
+                  case Os:
+                    ps.lastIndex = ls + 1, ps.test(As), bs = 0 === ps.lastIndex ? As.length - 1 : ps.lastIndex - 2, Zs = ["at-word", As.slice(ls, bs + 1), ls, bs], ls = bs;
                     break;
-                  case sI:
-                    for (vI = DI, dI = !0; iI.charCodeAt(vI + 1) === sI;) vI += 1, dI = !dI;
-                    if (pI = iI.charCodeAt(vI + 1), dI && pI !== WI && pI !== TI && pI !== QI && pI !== gI && pI !== MI && pI !== eI && (vI += 1, SI.test(iI.charAt(vI)))) {
-                      for (; SI.test(iI.charAt(vI + 1));) vI += 1;
-                      iI.charCodeAt(vI + 1) === TI && (vI += 1)
+                  case xs:
+                    for (bs = ls, Hs = !0; As.charCodeAt(bs + 1) === xs;) bs += 1, Hs = !Hs;
+                    if (Ss = As.charCodeAt(bs + 1), Hs && Ss !== fs && Ss !== Gs && Ss !== Bs && Ss !== Xs && Ss !== rs && Ss !== Ys && (bs += 1, es.test(As.charAt(bs)))) {
+                      for (; es.test(As.charAt(bs + 1));) bs += 1;
+                      As.charCodeAt(bs + 1) === Gs && (bs += 1)
                     }
-                    CI = ["word", iI.slice(DI, vI + 1), DI, vI], DI = vI;
+                    Zs = ["word", As.slice(ls, bs + 1), ls, bs], ls = bs;
                     break;
                   default:
-                    pI === WI && iI.charCodeAt(DI + 1) === XI ? (vI = iI.indexOf("*/", DI + 2) + 1, 0 === vI && (mI || FI ? vI = iI.length : fI("comment")), CI = ["comment", iI.slice(DI, vI + 1), DI, vI], DI = vI) : (bI.lastIndex = DI + 1, bI.test(iI), vI = 0 === bI.lastIndex ? iI.length - 1 : bI.lastIndex - 2, CI = ["word", iI.slice(DI, vI + 1), DI, vI], BI.push(CI), DI = vI)
+                    Ss === fs && As.charCodeAt(ls + 1) === Fs ? (bs = As.indexOf("*/", ls + 2) + 1, 0 === bs && (zs || Cs ? bs = As.length : Is("comment")), Zs = ["comment", As.slice(ls, bs + 1), ls, bs], ls = bs) : (us.lastIndex = ls + 1, us.test(As), bs = 0 === us.lastIndex ? As.length - 1 : us.lastIndex - 2, Zs = ["word", As.slice(ls, bs + 1), ls, bs], os.push(Zs), ls = bs)
                 }
-                return DI++, CI
+                return ls++, Zs
               },
               position: function() {
-                return DI
+                return ls
               }
             }
-          }, yW
+          }, sf
         }(),
-        sI = LQ(),
-        WI = DQ(),
-        QI = BQ(),
-        TI = fQ();
-      const eI = {
+        xs = Cf(),
+        fs = mf(),
+        Bs = If(),
+        Gs = kf();
+      const Ys = {
         empty: !0,
         space: !0
       };
-      return MQ = class {
-        constructor(II) {
-          this.input = II, this.root = new QI, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
-            input: II,
+      return rf = class {
+        constructor(ss) {
+          this.input = ss, this.root = new Bs, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
+            input: ss,
             start: {
               column: 1,
               line: 1,
@@ -5116,321 +5117,321 @@ export const modules = {
             }
           }
         }
-        atrule(II) {
-          let RI, sI, QI, TI = new WI;
-          TI.name = II[1].slice(1), "" === TI.name && this.unnamedAtrule(TI, II), this.init(TI, II[2]);
-          let eI = !1,
-            gI = !1,
-            MI = [],
-            OI = [];
+        atrule(ss) {
+          let ds, xs, Bs, Gs = new fs;
+          Gs.name = ss[1].slice(1), "" === Gs.name && this.unnamedAtrule(Gs, ss), this.init(Gs, ss[2]);
+          let Ys = !1,
+            Xs = !1,
+            rs = [],
+            Es = [];
           for (; !this.tokenizer.endOfFile();) {
-            if (RI = (II = this.tokenizer.nextToken())[0], "(" === RI || "[" === RI ? OI.push("(" === RI ? ")" : "]") : "{" === RI && OI.length > 0 ? OI.push("}") : RI === OI[OI.length - 1] && OI.pop(), 0 === OI.length) {
-              if (";" === RI) {
-                TI.source.end = this.Fk(II[2]), TI.source.end.offset++, this.semicolon = !0;
+            if (ds = (ss = this.tokenizer.nextToken())[0], "(" === ds || "[" === ds ? Es.push("(" === ds ? ")" : "]") : "{" === ds && Es.length > 0 ? Es.push("}") : ds === Es[Es.length - 1] && Es.pop(), 0 === Es.length) {
+              if (";" === ds) {
+                Gs.source.end = this.JR(ss[2]), Gs.source.end.offset++, this.semicolon = !0;
                 break
               }
-              if ("{" === RI) {
-                gI = !0;
+              if ("{" === ds) {
+                Xs = !0;
                 break
               }
-              if ("}" === RI) {
-                if (MI.length > 0) {
-                  for (QI = MI.length - 1, sI = MI[QI]; sI && "space" === sI[0];) sI = MI[--QI];
-                  sI && (TI.source.end = this.Fk(sI[3] || sI[2]), TI.source.end.offset++)
+              if ("}" === ds) {
+                if (rs.length > 0) {
+                  for (Bs = rs.length - 1, xs = rs[Bs]; xs && "space" === xs[0];) xs = rs[--Bs];
+                  xs && (Gs.source.end = this.JR(xs[3] || xs[2]), Gs.source.end.offset++)
                 }
-                this.end(II);
+                this.end(ss);
                 break
               }
-              MI.push(II)
-            } else MI.push(II);
+              rs.push(ss)
+            } else rs.push(ss);
             if (this.tokenizer.endOfFile()) {
-              eI = !0;
+              Ys = !0;
               break
             }
           }
-          TI.raws.between = this.spacesAndCommentsFromEnd(MI), MI.length ? (TI.raws.afterName = this.spacesAndCommentsFromStart(MI), this.raw(TI, "params", MI), eI && (II = MI[MI.length - 1], TI.source.end = this.Fk(II[3] || II[2]), TI.source.end.offset++, this.spaces = TI.raws.between, TI.raws.between = "")) : (TI.raws.afterName = "", TI.params = ""), gI && (TI.nodes = [], this.current = TI)
+          Gs.raws.between = this.spacesAndCommentsFromEnd(rs), rs.length ? (Gs.raws.afterName = this.spacesAndCommentsFromStart(rs), this.raw(Gs, "params", rs), Ys && (ss = rs[rs.length - 1], Gs.source.end = this.JR(ss[3] || ss[2]), Gs.source.end.offset++, this.spaces = Gs.raws.between, Gs.raws.between = "")) : (Gs.raws.afterName = "", Gs.params = ""), Xs && (Gs.nodes = [], this.current = Gs)
         }
-        checkMissedSemicolon(II) {
-          let RI = this.colon(II);
-          if (!1 === RI) return;
-          let sI, WI = 0;
-          for (let QI = RI - 1; QI >= 0 && (sI = II[QI], "space" === sI[0] || (WI += 1, 2 !== WI)); QI--);
-          throw this.input.error("Missed semicolon", "word" === sI[0] ? sI[3] + 1 : sI[2])
+        checkMissedSemicolon(ss) {
+          let ds = this.colon(ss);
+          if (!1 === ds) return;
+          let xs, fs = 0;
+          for (let Bs = ds - 1; Bs >= 0 && (xs = ss[Bs], "space" === xs[0] || (fs += 1, 2 !== fs)); Bs--);
+          throw this.input.error("Missed semicolon", "word" === xs[0] ? xs[3] + 1 : xs[2])
         }
-        colon(II) {
-          let RI, sI, WI, QI = 0;
-          for (let [TI, eI] of II.entries()) {
-            if (RI = eI, sI = RI[0], "(" === sI && (QI += 1), ")" === sI && (QI -= 1), 0 === QI && ":" === sI) {
-              if (WI) {
-                if ("word" === WI[0] && "progid" === WI[1]) continue;
-                return TI
+        colon(ss) {
+          let ds, xs, fs, Bs = 0;
+          for (let [Gs, Ys] of ss.entries()) {
+            if (ds = Ys, xs = ds[0], "(" === xs && (Bs += 1), ")" === xs && (Bs -= 1), 0 === Bs && ":" === xs) {
+              if (fs) {
+                if ("word" === fs[0] && "progid" === fs[1]) continue;
+                return Gs
               }
-              this.doubleColon(RI)
+              this.doubleColon(ds)
             }
-            WI = RI
+            fs = ds
           }
           return !1
         }
-        comment(II) {
-          let RI = new sI;
-          this.init(RI, II[2]), RI.source.end = this.Fk(II[3] || II[2]), RI.source.end.offset++;
-          let WI = II[1].slice(2, -2);
-          if (/^\s*$/.test(WI)) RI.text = "", RI.raws.left = WI, RI.raws.right = "";
+        comment(ss) {
+          let ds = new xs;
+          this.init(ds, ss[2]), ds.source.end = this.JR(ss[3] || ss[2]), ds.source.end.offset++;
+          let fs = ss[1].slice(2, -2);
+          if (/^\s*$/.test(fs)) ds.text = "", ds.raws.left = fs, ds.raws.right = "";
           else {
-            let II = WI.match(/^(\s*)([^]*\S)(\s*)$/);
-            RI.text = II[2], RI.raws.left = II[1], RI.raws.right = II[3]
+            let ss = fs.match(/^(\s*)([^]*\S)(\s*)$/);
+            ds.text = ss[2], ds.raws.left = ss[1], ds.raws.right = ss[3]
           }
         }
         createTokenizer() {
-          this.tokenizer = RI(this.input)
+          this.tokenizer = ds(this.input)
         }
-        decl(RI, sI) {
-          let WI = new II;
-          this.init(WI, RI[0][2]);
-          let QI, TI = RI[RI.length - 1];
-          for (";" === TI[0] && (this.semicolon = !0, RI.pop()), WI.source.end = this.Fk(TI[3] || TI[2] || function(II) {
-              for (let RI = II.length - 1; RI >= 0; RI--) {
-                let sI = II[RI],
-                  WI = sI[3] || sI[2];
-                if (WI) return WI
+        decl(ds, xs) {
+          let fs = new ss;
+          this.init(fs, ds[0][2]);
+          let Bs, Gs = ds[ds.length - 1];
+          for (";" === Gs[0] && (this.semicolon = !0, ds.pop()), fs.source.end = this.JR(Gs[3] || Gs[2] || function(ss) {
+              for (let ds = ss.length - 1; ds >= 0; ds--) {
+                let xs = ss[ds],
+                  fs = xs[3] || xs[2];
+                if (fs) return fs
               }
-            }(RI)), WI.source.end.offset++;
-            "word" !== RI[0][0];) 1 === RI.length && this.unknownWord(RI), WI.raws.before += RI.shift()[1];
-          for (WI.source.start = this.Fk(RI[0][2]), WI.prop = ""; RI.length;) {
-            let II = RI[0][0];
-            if (":" === II || "space" === II || "comment" === II) break;
-            WI.prop += RI.shift()[1]
+            }(ds)), fs.source.end.offset++;
+            "word" !== ds[0][0];) 1 === ds.length && this.unknownWord(ds), fs.raws.before += ds.shift()[1];
+          for (fs.source.start = this.JR(ds[0][2]), fs.prop = ""; ds.length;) {
+            let ss = ds[0][0];
+            if (":" === ss || "space" === ss || "comment" === ss) break;
+            fs.prop += ds.shift()[1]
           }
-          for (WI.raws.between = ""; RI.length;) {
-            if (QI = RI.shift(), ":" === QI[0]) {
-              WI.raws.between += QI[1];
+          for (fs.raws.between = ""; ds.length;) {
+            if (Bs = ds.shift(), ":" === Bs[0]) {
+              fs.raws.between += Bs[1];
               break
             }
-            "word" === QI[0] && /\w/.test(QI[1]) && this.unknownWord([QI]), WI.raws.between += QI[1]
+            "word" === Bs[0] && /\w/.test(Bs[1]) && this.unknownWord([Bs]), fs.raws.between += Bs[1]
           }
-          "_" !== WI.prop[0] && "*" !== WI.prop[0] || (WI.raws.before += WI.prop[0], WI.prop = WI.prop.slice(1));
-          let eI, gI = [];
-          for (; RI.length && (eI = RI[0][0], "space" === eI || "comment" === eI);) gI.push(RI.shift());
-          this.precheckMissedSemicolon(RI);
-          for (let II = RI.length - 1; II >= 0; II--) {
-            if (QI = RI[II], "!important" === QI[1].toLowerCase()) {
-              WI.important = !0;
-              let sI = this.stringFrom(RI, II);
-              sI = this.spacesFromEnd(RI) + sI, " !important" !== sI && (WI.raws.important = sI);
+          "_" !== fs.prop[0] && "*" !== fs.prop[0] || (fs.raws.before += fs.prop[0], fs.prop = fs.prop.slice(1));
+          let Ys, Xs = [];
+          for (; ds.length && (Ys = ds[0][0], "space" === Ys || "comment" === Ys);) Xs.push(ds.shift());
+          this.precheckMissedSemicolon(ds);
+          for (let ss = ds.length - 1; ss >= 0; ss--) {
+            if (Bs = ds[ss], "!important" === Bs[1].toLowerCase()) {
+              fs.important = !0;
+              let xs = this.stringFrom(ds, ss);
+              xs = this.spacesFromEnd(ds) + xs, " !important" !== xs && (fs.raws.important = xs);
               break
             }
-            if ("important" === QI[1].toLowerCase()) {
-              let sI = RI.slice(0),
-                QI = "";
-              for (let RI = II; RI > 0; RI--) {
-                let II = sI[RI][0];
-                if (0 === QI.trim().indexOf("!") && "space" !== II) break;
-                QI = sI.pop()[1] + QI
+            if ("important" === Bs[1].toLowerCase()) {
+              let xs = ds.slice(0),
+                Bs = "";
+              for (let ds = ss; ds > 0; ds--) {
+                let ss = xs[ds][0];
+                if (0 === Bs.trim().indexOf("!") && "space" !== ss) break;
+                Bs = xs.pop()[1] + Bs
               }
-              0 === QI.trim().indexOf("!") && (WI.important = !0, WI.raws.important = QI, RI = sI)
+              0 === Bs.trim().indexOf("!") && (fs.important = !0, fs.raws.important = Bs, ds = xs)
             }
-            if ("space" !== QI[0] && "comment" !== QI[0]) break
+            if ("space" !== Bs[0] && "comment" !== Bs[0]) break
           }
-          RI.some((II => "space" !== II[0] && "comment" !== II[0])) && (WI.raws.between += gI.map((II => II[1])).join(""), gI = []), this.raw(WI, "value", gI.concat(RI), sI), WI.value.includes(":") && !sI && this.checkMissedSemicolon(RI)
+          ds.some((ss => "space" !== ss[0] && "comment" !== ss[0])) && (fs.raws.between += Xs.map((ss => ss[1])).join(""), Xs = []), this.raw(fs, "value", Xs.concat(ds), xs), fs.value.includes(":") && !xs && this.checkMissedSemicolon(ds)
         }
-        doubleColon(II) {
+        doubleColon(ss) {
           throw this.input.error("Double colon", {
-            offset: II[2]
+            offset: ss[2]
           }, {
-            offset: II[2] + II[1].length
+            offset: ss[2] + ss[1].length
           })
         }
-        emptyRule(II) {
-          let RI = new TI;
-          this.init(RI, II[2]), RI.selector = "", RI.raws.between = "", this.current = RI
+        emptyRule(ss) {
+          let ds = new Gs;
+          this.init(ds, ss[2]), ds.selector = "", ds.raws.between = "", this.current = ds
         }
-        end(II) {
-          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.Fk(II[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(II)
+        end(ss) {
+          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.JR(ss[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(ss)
         }
         endFile() {
-          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.Fk(this.tokenizer.position())
+          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.JR(this.tokenizer.position())
         }
-        freeSemicolon(II) {
-          if (this.spaces += II[1], this.current.nodes) {
-            let II = this.current.nodes[this.current.nodes.length - 1];
-            II && "rule" === II.type && !II.raws.ownSemicolon && (II.raws.ownSemicolon = this.spaces, this.spaces = "")
+        freeSemicolon(ss) {
+          if (this.spaces += ss[1], this.current.nodes) {
+            let ss = this.current.nodes[this.current.nodes.length - 1];
+            ss && "rule" === ss.type && !ss.raws.ownSemicolon && (ss.raws.ownSemicolon = this.spaces, this.spaces = "")
           }
         }
-        Fk(II) {
-          let RI = this.input.fromOffset(II);
+        JR(ss) {
+          let ds = this.input.fromOffset(ss);
           return {
-            column: RI.col,
-            line: RI.line,
-            offset: II
+            column: ds.col,
+            line: ds.line,
+            offset: ss
           }
         }
-        init(II, RI) {
-          this.current.push(II), II.source = {
+        init(ss, ds) {
+          this.current.push(ss), ss.source = {
             input: this.input,
-            start: this.Fk(RI)
-          }, II.raws.before = this.spaces, this.spaces = "", "comment" !== II.type && (this.semicolon = !1)
+            start: this.JR(ds)
+          }, ss.raws.before = this.spaces, this.spaces = "", "comment" !== ss.type && (this.semicolon = !1)
         }
-        other(II) {
-          let RI = !1,
-            sI = null,
-            WI = !1,
-            QI = null,
-            TI = [],
-            eI = II[1].startsWith("--"),
-            gI = [],
-            MI = II;
-          for (; MI;) {
-            if (sI = MI[0], gI.push(MI), "(" === sI || "[" === sI) QI || (QI = MI), TI.push("(" === sI ? ")" : "]");
-            else if (eI && WI && "{" === sI) QI || (QI = MI), TI.push("}");
-            else if (0 === TI.length) {
-              if (";" === sI) {
-                if (WI) return void this.decl(gI, eI);
+        other(ss) {
+          let ds = !1,
+            xs = null,
+            fs = !1,
+            Bs = null,
+            Gs = [],
+            Ys = ss[1].startsWith("--"),
+            Xs = [],
+            rs = ss;
+          for (; rs;) {
+            if (xs = rs[0], Xs.push(rs), "(" === xs || "[" === xs) Bs || (Bs = rs), Gs.push("(" === xs ? ")" : "]");
+            else if (Ys && fs && "{" === xs) Bs || (Bs = rs), Gs.push("}");
+            else if (0 === Gs.length) {
+              if (";" === xs) {
+                if (fs) return void this.decl(Xs, Ys);
                 break
               }
-              if ("{" === sI) return void this.rule(gI);
-              if ("}" === sI) {
-                this.tokenizer.back(gI.pop()), RI = !0;
+              if ("{" === xs) return void this.rule(Xs);
+              if ("}" === xs) {
+                this.tokenizer.back(Xs.pop()), ds = !0;
                 break
               }
-              ":" === sI && (WI = !0)
-            } else sI === TI[TI.length - 1] && (TI.pop(), 0 === TI.length && (QI = null));
-            MI = this.tokenizer.nextToken()
+              ":" === xs && (fs = !0)
+            } else xs === Gs[Gs.length - 1] && (Gs.pop(), 0 === Gs.length && (Bs = null));
+            rs = this.tokenizer.nextToken()
           }
-          if (this.tokenizer.endOfFile() && (RI = !0), TI.length > 0 && this.unclosedBracket(QI), RI && WI) {
-            if (!eI)
-              for (; gI.length && (MI = gI[gI.length - 1][0], "space" === MI || "comment" === MI);) this.tokenizer.back(gI.pop());
-            this.decl(gI, eI)
-          } else this.unknownWord(gI)
+          if (this.tokenizer.endOfFile() && (ds = !0), Gs.length > 0 && this.unclosedBracket(Bs), ds && fs) {
+            if (!Ys)
+              for (; Xs.length && (rs = Xs[Xs.length - 1][0], "space" === rs || "comment" === rs);) this.tokenizer.back(Xs.pop());
+            this.decl(Xs, Ys)
+          } else this.unknownWord(Xs)
         }
         parse() {
-          let II;
-          for (; !this.tokenizer.endOfFile();) switch (II = this.tokenizer.nextToken(), II[0]) {
+          let ss;
+          for (; !this.tokenizer.endOfFile();) switch (ss = this.tokenizer.nextToken(), ss[0]) {
             case "space":
-              this.spaces += II[1];
+              this.spaces += ss[1];
               break;
             case ";":
-              this.freeSemicolon(II);
+              this.freeSemicolon(ss);
               break;
             case "}":
-              this.end(II);
+              this.end(ss);
               break;
             case "comment":
-              this.comment(II);
+              this.comment(ss);
               break;
             case "at-word":
-              this.atrule(II);
+              this.atrule(ss);
               break;
             case "{":
-              this.emptyRule(II);
+              this.emptyRule(ss);
               break;
             default:
-              this.other(II)
+              this.other(ss)
           }
           this.endFile()
         }
         precheckMissedSemicolon() {}
-        raw(II, RI, sI, WI) {
-          let QI, TI, gI, MI, OI = sI.length,
-            lI = "",
-            AI = !0;
-          for (let cI = 0; cI < OI; cI += 1) QI = sI[cI], TI = QI[0], "space" !== TI || cI !== OI - 1 || WI ? "comment" === TI ? (MI = sI[cI - 1] ? sI[cI - 1][0] : "empty", gI = sI[cI + 1] ? sI[cI + 1][0] : "empty", eI[MI] || eI[gI] || "," === lI.slice(-1) ? AI = !1 : lI += QI[1]) : lI += QI[1] : AI = !1;
-          if (!AI) {
-            let WI = sI.reduce(((II, RI) => II + RI[1]), "");
-            II.raws[RI] = {
-              raw: WI,
-              value: lI
+        raw(ss, ds, xs, fs) {
+          let Bs, Gs, Xs, rs, Es = xs.length,
+            qs = "",
+            Ns = !0;
+          for (let Ks = 0; Ks < Es; Ks += 1) Bs = xs[Ks], Gs = Bs[0], "space" !== Gs || Ks !== Es - 1 || fs ? "comment" === Gs ? (rs = xs[Ks - 1] ? xs[Ks - 1][0] : "empty", Xs = xs[Ks + 1] ? xs[Ks + 1][0] : "empty", Ys[rs] || Ys[Xs] || "," === qs.slice(-1) ? Ns = !1 : qs += Bs[1]) : qs += Bs[1] : Ns = !1;
+          if (!Ns) {
+            let fs = xs.reduce(((ss, ds) => ss + ds[1]), "");
+            ss.raws[ds] = {
+              raw: fs,
+              value: qs
             }
           }
-          II[RI] = lI
+          ss[ds] = qs
         }
-        rule(II) {
-          II.pop();
-          let RI = new TI;
-          this.init(RI, II[0][2]), RI.raws.between = this.spacesAndCommentsFromEnd(II), this.raw(RI, "selector", II), this.current = RI
+        rule(ss) {
+          ss.pop();
+          let ds = new Gs;
+          this.init(ds, ss[0][2]), ds.raws.between = this.spacesAndCommentsFromEnd(ss), this.raw(ds, "selector", ss), this.current = ds
         }
-        spacesAndCommentsFromEnd(II) {
-          let RI, sI = "";
-          for (; II.length && (RI = II[II.length - 1][0], "space" === RI || "comment" === RI);) sI = II.pop()[1] + sI;
-          return sI
+        spacesAndCommentsFromEnd(ss) {
+          let ds, xs = "";
+          for (; ss.length && (ds = ss[ss.length - 1][0], "space" === ds || "comment" === ds);) xs = ss.pop()[1] + xs;
+          return xs
         }
-        spacesAndCommentsFromStart(II) {
-          let RI, sI = "";
-          for (; II.length && (RI = II[0][0], "space" === RI || "comment" === RI);) sI += II.shift()[1];
-          return sI
+        spacesAndCommentsFromStart(ss) {
+          let ds, xs = "";
+          for (; ss.length && (ds = ss[0][0], "space" === ds || "comment" === ds);) xs += ss.shift()[1];
+          return xs
         }
-        spacesFromEnd(II) {
-          let RI, sI = "";
-          for (; II.length && (RI = II[II.length - 1][0], "space" === RI);) sI = II.pop()[1] + sI;
-          return sI
+        spacesFromEnd(ss) {
+          let ds, xs = "";
+          for (; ss.length && (ds = ss[ss.length - 1][0], "space" === ds);) xs = ss.pop()[1] + xs;
+          return xs
         }
-        stringFrom(II, RI) {
-          let sI = "";
-          for (let WI = RI; WI < II.length; WI++) sI += II[WI][1];
-          return II.splice(RI, II.length - RI), sI
+        stringFrom(ss, ds) {
+          let xs = "";
+          for (let fs = ds; fs < ss.length; fs++) xs += ss[fs][1];
+          return ss.splice(ds, ss.length - ds), xs
         }
         unclosedBlock() {
-          let II = this.current.source.start;
-          throw this.input.error("Unclosed block", II.line, II.column)
+          let ss = this.current.source.start;
+          throw this.input.error("Unclosed block", ss.line, ss.column)
         }
-        unclosedBracket(II) {
+        unclosedBracket(ss) {
           throw this.input.error("Unclosed bracket", {
-            offset: II[2]
+            offset: ss[2]
           }, {
-            offset: II[2] + 1
+            offset: ss[2] + 1
           })
         }
-        unexpectedClose(II) {
+        unexpectedClose(ss) {
           throw this.input.error("Unexpected }", {
-            offset: II[2]
+            offset: ss[2]
           }, {
-            offset: II[2] + 1
+            offset: ss[2] + 1
           })
         }
-        unknownWord(II) {
+        unknownWord(ss) {
           throw this.input.error("Unknown word", {
-            offset: II[0][2]
+            offset: ss[0][2]
           }, {
-            offset: II[0][2] + II[0][1].length
+            offset: ss[0][2] + ss[0][1].length
           })
         }
-        unnamedAtrule(II, RI) {
+        unnamedAtrule(ss, ds) {
           throw this.input.error("At-rule without name", {
-            offset: RI[2]
+            offset: ds[2]
           }, {
-            offset: RI[2] + RI[1].length
+            offset: ds[2] + ds[1].length
           })
         }
       }
     }
 
-    function UQ() {
-      if (AQ) return lQ;
-      AQ = 1;
-      let II = CQ(),
-        RI = YQ(),
-        sI = nQ();
+    function nf() {
+      if (Nf) return qf;
+      Nf = 1;
+      let ss = Af(),
+        ds = Pf(),
+        xs = yf();
 
-      function WI(II, WI) {
-        let QI = new sI(II, WI),
-          TI = new RI(QI);
+      function fs(ss, fs) {
+        let Bs = new xs(ss, fs),
+          Gs = new ds(Bs);
         try {
-          TI.parse()
-        } catch (eI) {
-          throw eI
+          Gs.parse()
+        } catch (Ys) {
+          throw Ys
         }
-        return TI.root
+        return Gs.root
       }
-      return lQ = WI, WI.default = WI, II.registerParse(WI), lQ
+      return qf = fs, fs.default = fs, ss.registerParse(fs), qf
     }
 
-    function GQ() {
-      if (zQ) return cQ;
-      zQ = 1;
+    function Mf() {
+      if (wf) return Kf;
+      wf = 1;
       let {
-        isClean: II,
-        my: RI
-      } = HQ(), sI = ZQ(), WI = vQ(), QI = CQ(), TI = FQ(), eI = (iQ(), VQ()), gI = UQ(), MI = BQ();
-      const OI = {
+        isClean: ss,
+        my: ds
+      } = Sf(), xs = Zf(), fs = Wf(), Bs = Af(), Gs = zf(), Ys = (af(), of()), Xs = nf(), rs = If();
+      const Es = {
           atrule: "AtRule",
           comment: "Comment",
           decl: "Declaration",
@@ -5438,7 +5439,7 @@ export const modules = {
           root: "Root",
           rule: "Rule"
         },
-        lI = {
+        qs = {
           AtRule: !0,
           AtRuleExit: !0,
           Comment: !0,
@@ -5456,240 +5457,240 @@ export const modules = {
           Rule: !0,
           RuleExit: !0
         },
-        AI = {
+        Ns = {
           Once: !0,
           postcssPlugin: !0,
           prepare: !0
         };
 
-      function cI(II) {
-        return "object" === typeof II && "function" === typeof II.then
+      function Ks(ss) {
+        return "object" === typeof ss && "function" === typeof ss.then
       }
 
-      function zI(II) {
-        let RI = !1,
-          sI = OI[II.type];
-        return "decl" === II.type ? RI = II.prop.toLowerCase() : "atrule" === II.type && (RI = II.name.toLowerCase()), RI && II.append ? [sI, sI + "-" + RI, 0, sI + "Exit", sI + "Exit-" + RI] : RI ? [sI, sI + "-" + RI, sI + "Exit", sI + "Exit-" + RI] : II.append ? [sI, 0, sI + "Exit"] : [sI, sI + "Exit"]
+      function ws(ss) {
+        let ds = !1,
+          xs = Es[ss.type];
+        return "decl" === ss.type ? ds = ss.prop.toLowerCase() : "atrule" === ss.type && (ds = ss.name.toLowerCase()), ds && ss.append ? [xs, xs + "-" + ds, 0, xs + "Exit", xs + "Exit-" + ds] : ds ? [xs, xs + "-" + ds, xs + "Exit", xs + "Exit-" + ds] : ss.append ? [xs, 0, xs + "Exit"] : [xs, xs + "Exit"]
       }
 
-      function JI(II) {
-        let RI;
-        return RI = "document" === II.type ? ["Document", 0, "DocumentExit"] : "root" === II.type ? ["Root", 0, "RootExit"] : zI(II), {
+      function Ls(ss) {
+        let ds;
+        return ds = "document" === ss.type ? ["Document", 0, "DocumentExit"] : "root" === ss.type ? ["Root", 0, "RootExit"] : ws(ss), {
           eventIndex: 0,
-          events: RI,
+          events: ds,
           iterator: 0,
-          node: II,
+          node: ss,
           visitorIndex: 0,
           visitors: []
         }
       }
 
-      function qI(RI) {
-        return RI[II] = !1, RI.nodes && RI.nodes.forEach((II => qI(II))), RI
+      function Vs(ds) {
+        return ds[ss] = !1, ds.nodes && ds.nodes.forEach((ss => Vs(ss))), ds
       }
-      let XI = {};
-      class wI {
-        constructor(II, sI, WI) {
-          let TI;
-          if (this.stringified = !1, this.processed = !1, "object" !== typeof sI || null === sI || "root" !== sI.type && "document" !== sI.type)
-            if (sI instanceof wI || sI instanceof eI) TI = qI(sI.root), sI.map && ("undefined" === typeof WI.map && (WI.map = {}), WI.map.inline || (WI.map.inline = !1), WI.map.prev = sI.map);
+      let Fs = {};
+      class is {
+        constructor(ss, xs, fs) {
+          let Gs;
+          if (this.stringified = !1, this.processed = !1, "object" !== typeof xs || null === xs || "root" !== xs.type && "document" !== xs.type)
+            if (xs instanceof is || xs instanceof Ys) Gs = Vs(xs.root), xs.map && ("undefined" === typeof fs.map && (fs.map = {}), fs.map.inline || (fs.map.inline = !1), fs.map.prev = xs.map);
             else {
-              let II = gI;
-              WI.syntax && (II = WI.syntax.parse), WI.parser && (II = WI.parser), II.parse && (II = II.parse);
+              let ss = Xs;
+              fs.syntax && (ss = fs.syntax.parse), fs.parser && (ss = fs.parser), ss.parse && (ss = ss.parse);
               try {
-                TI = II(sI, WI)
-              } catch (MI) {
-                this.processed = !0, this.error = MI
+                Gs = ss(xs, fs)
+              } catch (rs) {
+                this.processed = !0, this.error = rs
               }
-              TI && !TI[RI] && QI.rebuild(TI)
+              Gs && !Gs[ds] && Bs.rebuild(Gs)
             }
-          else TI = qI(sI);
-          this.result = new eI(II, TI, WI), this.helpers = {
-            ...XI,
-            postcss: XI,
+          else Gs = Vs(xs);
+          this.result = new Ys(ss, Gs, fs), this.helpers = {
+            ...Fs,
+            postcss: Fs,
             result: this.result
-          }, this.plugins = this.processor.plugins.map((II => "object" === typeof II && II.prepare ? {
-            ...II,
-            ...II.prepare(this.result)
-          } : II))
+          }, this.plugins = this.processor.plugins.map((ss => "object" === typeof ss && ss.prepare ? {
+            ...ss,
+            ...ss.prepare(this.result)
+          } : ss))
         }
         async () {
           return this.error ? Promise.reject(this.error) : this.processed ? Promise.resolve(this.result) : (this.processing || (this.processing = this.runAsync()), this.processing)
-        } catch (II) {
-          return this.async().catch(II)
-        } finally(II) {
-          return this.async().then(II, II)
+        } catch (ss) {
+          return this.async().catch(ss)
+        } finally(ss) {
+          return this.async().then(ss, ss)
         }
         getAsyncError() {
           throw new Error("Use process(css).then(cb) to work with async plugins")
         }
-        handleError(II, RI) {
-          let sI = this.result.lastPlugin;
+        handleError(ss, ds) {
+          let xs = this.result.lastPlugin;
           try {
-            RI && RI.addToError(II), this.error = II, "CssSyntaxError" !== II.name || II.plugin ? sI.postcssVersion : (II.plugin = sI.postcssPlugin, II.setMessage())
-          } catch (WI) {
-            console && console.error && console.error(WI)
+            ds && ds.addToError(ss), this.error = ss, "CssSyntaxError" !== ss.name || ss.plugin ? xs.postcssVersion : (ss.plugin = xs.postcssPlugin, ss.setMessage())
+          } catch (fs) {
+            console && console.error && console.error(fs)
           }
-          return II
+          return ss
         }
         prepareVisitors() {
           this.listeners = {};
-          let II = (II, RI, sI) => {
-            this.listeners[RI] || (this.listeners[RI] = []), this.listeners[RI].push([II, sI])
+          let ss = (ss, ds, xs) => {
+            this.listeners[ds] || (this.listeners[ds] = []), this.listeners[ds].push([ss, xs])
           };
-          for (let RI of this.plugins)
-            if ("object" === typeof RI)
-              for (let sI in RI) {
-                if (!lI[sI] && /^[A-Z]/.test(sI)) throw new Error(`Unknown event ${sI} in ${RI.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
-                if (!AI[sI])
-                  if ("object" === typeof RI[sI])
-                    for (let WI in RI[sI]) II(RI, "*" === WI ? sI : sI + "-" + WI.toLowerCase(), RI[sI][WI]);
-                  else "function" === typeof RI[sI] && II(RI, sI, RI[sI])
+          for (let ds of this.plugins)
+            if ("object" === typeof ds)
+              for (let xs in ds) {
+                if (!qs[xs] && /^[A-Z]/.test(xs)) throw new Error(`Unknown event ${xs} in ${ds.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
+                if (!Ns[xs])
+                  if ("object" === typeof ds[xs])
+                    for (let fs in ds[xs]) ss(ds, "*" === fs ? xs : xs + "-" + fs.toLowerCase(), ds[xs][fs]);
+                  else "function" === typeof ds[xs] && ss(ds, xs, ds[xs])
               }
           this.hasListener = Object.keys(this.listeners).length > 0
         }
         async runAsync() {
           this.plugin = 0;
-          for (let II = 0; II < this.plugins.length; II++) {
-            let sI = this.plugins[II],
-              WI = this.runOnRoot(sI);
-            if (cI(WI)) try {
-              await WI
-            } catch (RI) {
-              throw this.handleError(RI)
+          for (let ss = 0; ss < this.plugins.length; ss++) {
+            let xs = this.plugins[ss],
+              fs = this.runOnRoot(xs);
+            if (Ks(fs)) try {
+              await fs
+            } catch (ds) {
+              throw this.handleError(ds)
             }
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let RI = this.result.root;
-            for (; !RI[II];) {
-              RI[II] = !0;
-              let WI = [JI(RI)];
-              for (; WI.length > 0;) {
-                let II = this.visitTick(WI);
-                if (cI(II)) try {
-                  await II
-                } catch (sI) {
-                  let II = WI[WI.length - 1].node;
-                  throw this.handleError(sI, II)
+            let ds = this.result.root;
+            for (; !ds[ss];) {
+              ds[ss] = !0;
+              let fs = [Ls(ds)];
+              for (; fs.length > 0;) {
+                let ss = this.visitTick(fs);
+                if (Ks(ss)) try {
+                  await ss
+                } catch (xs) {
+                  let ss = fs[fs.length - 1].node;
+                  throw this.handleError(xs, ss)
                 }
               }
             }
             if (this.listeners.OnceExit)
-              for (let [II, WI] of this.listeners.OnceExit) {
-                this.result.lastPlugin = II;
+              for (let [ss, fs] of this.listeners.OnceExit) {
+                this.result.lastPlugin = ss;
                 try {
-                  if ("document" === RI.type) {
-                    let II = RI.nodes.map((II => WI(II, this.helpers)));
-                    await Promise.all(II)
-                  } else await WI(RI, this.helpers)
-                } catch (sI) {
-                  throw this.handleError(sI)
+                  if ("document" === ds.type) {
+                    let ss = ds.nodes.map((ss => fs(ss, this.helpers)));
+                    await Promise.all(ss)
+                  } else await fs(ds, this.helpers)
+                } catch (xs) {
+                  throw this.handleError(xs)
                 }
               }
           }
           return this.processed = !0, this.stringify()
         }
-        runOnRoot(II) {
-          this.result.lastPlugin = II;
+        runOnRoot(ss) {
+          this.result.lastPlugin = ss;
           try {
-            if ("object" === typeof II && II.Once) {
+            if ("object" === typeof ss && ss.Once) {
               if ("document" === this.result.root.type) {
-                let RI = this.result.root.nodes.map((RI => II.Once(RI, this.helpers)));
-                return cI(RI[0]) ? Promise.all(RI) : RI
+                let ds = this.result.root.nodes.map((ds => ss.Once(ds, this.helpers)));
+                return Ks(ds[0]) ? Promise.all(ds) : ds
               }
-              return II.Once(this.result.root, this.helpers)
+              return ss.Once(this.result.root, this.helpers)
             }
-            if ("function" === typeof II) return II(this.result.root, this.result)
-          } catch (RI) {
-            throw this.handleError(RI)
+            if ("function" === typeof ss) return ss(this.result.root, this.result)
+          } catch (ds) {
+            throw this.handleError(ds)
           }
         }
         stringify() {
           if (this.error) throw this.error;
           if (this.stringified) return this.result;
           this.stringified = !0, this.sync();
-          let II = this.result.opts,
-            RI = WI;
-          II.syntax && (RI = II.syntax.stringify), II.stringifier && (RI = II.stringifier), RI.stringify && (RI = RI.stringify);
-          let QI = new sI(RI, this.result.root, this.result.opts).generate();
-          return this.result.css = QI[0], this.result.map = QI[1], this.result
+          let ss = this.result.opts,
+            ds = fs;
+          ss.syntax && (ds = ss.syntax.stringify), ss.stringifier && (ds = ss.stringifier), ds.stringify && (ds = ds.stringify);
+          let Bs = new xs(ds, this.result.root, this.result.opts).generate();
+          return this.result.css = Bs[0], this.result.map = Bs[1], this.result
         }
         sync() {
           if (this.error) throw this.error;
           if (this.processed) return this.result;
           if (this.processed = !0, this.processing) throw this.getAsyncError();
-          for (let II of this.plugins) {
-            if (cI(this.runOnRoot(II))) throw this.getAsyncError()
+          for (let ss of this.plugins) {
+            if (Ks(this.runOnRoot(ss))) throw this.getAsyncError()
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let RI = this.result.root;
-            for (; !RI[II];) RI[II] = !0, this.walkSync(RI);
+            let ds = this.result.root;
+            for (; !ds[ss];) ds[ss] = !0, this.walkSync(ds);
             if (this.listeners.OnceExit)
-              if ("document" === RI.type)
-                for (let II of RI.nodes) this.visitSync(this.listeners.OnceExit, II);
-              else this.visitSync(this.listeners.OnceExit, RI)
+              if ("document" === ds.type)
+                for (let ss of ds.nodes) this.visitSync(this.listeners.OnceExit, ss);
+              else this.visitSync(this.listeners.OnceExit, ds)
           }
           return this.result
         }
-        then(II, RI) {
-          return this.async().then(II, RI)
+        then(ss, ds) {
+          return this.async().then(ss, ds)
         }
         toString() {
           return this.css
         }
-        visitSync(II, RI) {
-          for (let [WI, QI] of II) {
-            let II;
-            this.result.lastPlugin = WI;
+        visitSync(ss, ds) {
+          for (let [fs, Bs] of ss) {
+            let ss;
+            this.result.lastPlugin = fs;
             try {
-              II = QI(RI, this.helpers)
-            } catch (sI) {
-              throw this.handleError(sI, RI.proxyOf)
+              ss = Bs(ds, this.helpers)
+            } catch (xs) {
+              throw this.handleError(xs, ds.proxyOf)
             }
-            if ("root" !== RI.type && "document" !== RI.type && !RI.parent) return !0;
-            if (cI(II)) throw this.getAsyncError()
+            if ("root" !== ds.type && "document" !== ds.type && !ds.parent) return !0;
+            if (Ks(ss)) throw this.getAsyncError()
           }
         }
-        visitTick(RI) {
-          let sI = RI[RI.length - 1],
+        visitTick(ds) {
+          let xs = ds[ds.length - 1],
             {
-              node: WI,
-              visitors: QI
-            } = sI;
-          if ("root" !== WI.type && "document" !== WI.type && !WI.parent) return void RI.pop();
-          if (QI.length > 0 && sI.visitorIndex < QI.length) {
-            let [II, RI] = QI[sI.visitorIndex];
-            sI.visitorIndex += 1, sI.visitorIndex === QI.length && (sI.visitors = [], sI.visitorIndex = 0), this.result.lastPlugin = II;
+              node: fs,
+              visitors: Bs
+            } = xs;
+          if ("root" !== fs.type && "document" !== fs.type && !fs.parent) return void ds.pop();
+          if (Bs.length > 0 && xs.visitorIndex < Bs.length) {
+            let [ss, ds] = Bs[xs.visitorIndex];
+            xs.visitorIndex += 1, xs.visitorIndex === Bs.length && (xs.visitors = [], xs.visitorIndex = 0), this.result.lastPlugin = ss;
             try {
-              return RI(WI.toProxy(), this.helpers)
-            } catch (eI) {
-              throw this.handleError(eI, WI)
+              return ds(fs.toProxy(), this.helpers)
+            } catch (Ys) {
+              throw this.handleError(Ys, fs)
             }
           }
-          if (0 !== sI.iterator) {
-            let QI, TI = sI.iterator;
-            for (; QI = WI.nodes[WI.indexes[TI]];)
-              if (WI.indexes[TI] += 1, !QI[II]) return QI[II] = !0, void RI.push(JI(QI));
-            sI.iterator = 0, delete WI.indexes[TI]
+          if (0 !== xs.iterator) {
+            let Bs, Gs = xs.iterator;
+            for (; Bs = fs.nodes[fs.indexes[Gs]];)
+              if (fs.indexes[Gs] += 1, !Bs[ss]) return Bs[ss] = !0, void ds.push(Ls(Bs));
+            xs.iterator = 0, delete fs.indexes[Gs]
           }
-          let TI = sI.events;
-          for (; sI.eventIndex < TI.length;) {
-            let RI = TI[sI.eventIndex];
-            if (sI.eventIndex += 1, 0 === RI) return void(WI.nodes && WI.nodes.length && (WI[II] = !0, sI.iterator = WI.getIterator()));
-            if (this.listeners[RI]) return void(sI.visitors = this.listeners[RI])
+          let Gs = xs.events;
+          for (; xs.eventIndex < Gs.length;) {
+            let ds = Gs[xs.eventIndex];
+            if (xs.eventIndex += 1, 0 === ds) return void(fs.nodes && fs.nodes.length && (fs[ss] = !0, xs.iterator = fs.getIterator()));
+            if (this.listeners[ds]) return void(xs.visitors = this.listeners[ds])
           }
-          RI.pop()
+          ds.pop()
         }
-        walkSync(RI) {
-          RI[II] = !0;
-          let sI = zI(RI);
-          for (let WI of sI)
-            if (0 === WI) RI.nodes && RI.each((RI => {
-              RI[II] || this.walkSync(RI)
+        walkSync(ds) {
+          ds[ss] = !0;
+          let xs = ws(ds);
+          for (let fs of xs)
+            if (0 === fs) ds.nodes && ds.each((ds => {
+              ds[ss] || this.walkSync(ds)
             }));
             else {
-              let II = this.listeners[WI];
-              if (II && this.visitSync(II, RI.toProxy())) return
+              let ss = this.listeners[fs];
+              if (ss && this.visitSync(ss, ds.toProxy())) return
             }
         }
         warnings() {
@@ -5720,50 +5721,50 @@ export const modules = {
           return "LazyResult"
         }
       }
-      return wI.registerPostcss = II => {
-        XI = II
-      }, cQ = wI, wI.default = wI, MI.registerLazyResult(wI), TI.registerLazyResult(wI), cQ
+      return is.registerPostcss = ss => {
+        Fs = ss
+      }, Kf = is, is.default = is, rs.registerLazyResult(is), Gs.registerLazyResult(is), Kf
     }
 
-    function uQ() {
-      if (wQ) return XQ;
-      wQ = 1;
-      let II = function() {
-          if (qQ) return JQ;
-          qQ = 1;
-          let II = ZQ(),
-            RI = vQ(),
-            sI = (iQ(), UQ());
-          const WI = VQ();
-          class QI {
-            constructor(sI, QI, TI) {
-              let eI;
-              QI = QI.toString(), this.stringified = !1, this._processor = sI, this._css = QI, this._opts = TI, this._map = void 0;
-              let gI = RI;
-              this.result = new WI(this._processor, eI, this._opts), this.result.css = QI;
-              let MI = this;
+    function tf() {
+      if (Of) return Ff;
+      Of = 1;
+      let ss = function() {
+          if (Vf) return Lf;
+          Vf = 1;
+          let ss = Zf(),
+            ds = Wf(),
+            xs = (af(), nf());
+          const fs = of();
+          class Bs {
+            constructor(xs, Bs, Gs) {
+              let Ys;
+              Bs = Bs.toString(), this.stringified = !1, this._processor = xs, this._css = Bs, this._opts = Gs, this._map = void 0;
+              let Xs = ds;
+              this.result = new fs(this._processor, Ys, this._opts), this.result.css = Bs;
+              let rs = this;
               Object.defineProperty(this.result, "root", {
-                get: () => MI.root
+                get: () => rs.root
               });
-              let OI = new II(gI, eI, this._opts, QI);
-              if (OI.isMap()) {
-                let [II, RI] = OI.generate();
-                II && (this.result.css = II), RI && (this.result.map = RI)
-              } else OI.clearAnnotation(), this.result.css = OI.css
+              let Es = new ss(Xs, Ys, this._opts, Bs);
+              if (Es.isMap()) {
+                let [ss, ds] = Es.generate();
+                ss && (this.result.css = ss), ds && (this.result.map = ds)
+              } else Es.clearAnnotation(), this.result.css = Es.css
             }
             async () {
               return this.error ? Promise.reject(this.error) : Promise.resolve(this.result)
-            } catch (II) {
-              return this.async().catch(II)
-            } finally(II) {
-              return this.async().then(II, II)
+            } catch (ss) {
+              return this.async().catch(ss)
+            } finally(ss) {
+              return this.async().then(ss, ss)
             }
             sync() {
               if (this.error) throw this.error;
               return this.result
             }
-            then(II, RI) {
-              return this.async().then(II, RI)
+            then(ss, ds) {
+              return this.async().then(ss, ds)
             }
             toString() {
               return this._css
@@ -5791,126 +5792,126 @@ export const modules = {
             }
             get root() {
               if (this._root) return this._root;
-              let II, RI = sI;
+              let ss, ds = xs;
               try {
-                II = RI(this._css, this._opts)
-              } catch (WI) {
-                this.error = WI
+                ss = ds(this._css, this._opts)
+              } catch (fs) {
+                this.error = fs
               }
               if (this.error) throw this.error;
-              return this._root = II, II
+              return this._root = ss, ss
             }
             get[Symbol.toStringTag]() {
               return "NoWorkResult"
             }
           }
-          return JQ = QI, QI.default = QI, JQ
+          return Lf = Bs, Bs.default = Bs, Lf
         }(),
-        RI = GQ(),
-        sI = FQ(),
-        WI = BQ();
-      class QI {
+        ds = Mf(),
+        xs = zf(),
+        fs = If();
+      class Bs {
         constructor() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-          this.version = "8.4.38", this.plugins = this.normalize(II)
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+          this.version = "8.4.38", this.plugins = this.normalize(ss)
         }
-        normalize(II) {
-          let RI = [];
-          for (let sI of II)
-            if (!0 === sI.postcss ? sI = sI() : sI.postcss && (sI = sI.postcss), "object" === typeof sI && Array.isArray(sI.plugins)) RI = RI.concat(sI.plugins);
-            else if ("object" === typeof sI && sI.postcssPlugin) RI.push(sI);
-          else if ("function" === typeof sI) RI.push(sI);
+        normalize(ss) {
+          let ds = [];
+          for (let xs of ss)
+            if (!0 === xs.postcss ? xs = xs() : xs.postcss && (xs = xs.postcss), "object" === typeof xs && Array.isArray(xs.plugins)) ds = ds.concat(xs.plugins);
+            else if ("object" === typeof xs && xs.postcssPlugin) ds.push(xs);
+          else if ("function" === typeof xs) ds.push(xs);
           else {
-            if ("object" !== typeof sI || !sI.parse && !sI.stringify) throw new Error(sI + " is not a PostCSS plugin")
+            if ("object" !== typeof xs || !xs.parse && !xs.stringify) throw new Error(xs + " is not a PostCSS plugin")
           }
-          return RI
+          return ds
         }
-        process(sI) {
-          let WI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return this.plugins.length || WI.parser || WI.stringifier || WI.syntax ? new RI(this, sI, WI) : new II(this, sI, WI)
+        process(xs) {
+          let fs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return this.plugins.length || fs.parser || fs.stringifier || fs.syntax ? new ds(this, xs, fs) : new ss(this, xs, fs)
         }
-        use(II) {
-          return this.plugins = this.plugins.concat(this.normalize([II])), this
+        use(ss) {
+          return this.plugins = this.plugins.concat(this.normalize([ss])), this
         }
       }
-      return XQ = QI, QI.default = QI, WI.registerProcessor(QI), sI.registerProcessor(QI), XQ
+      return Ff = Bs, Bs.default = Bs, fs.registerProcessor(Bs), xs.registerProcessor(Bs), Ff
     }
-    const NQ = cW(function() {
-      if (xQ) return bQ;
-      xQ = 1;
-      let II = bW(),
-        RI = rQ(),
-        sI = GQ(),
-        WI = CQ(),
-        QI = uQ(),
-        TI = vQ(),
-        eI = function() {
-          if (kQ) return EQ;
-          kQ = 1;
-          let II = rQ(),
-            RI = jQ(),
-            sI = LQ(),
-            WI = DQ(),
-            QI = nQ(),
-            TI = BQ(),
-            eI = fQ();
+    const hf = Kx(function() {
+      if (ef) return gf;
+      ef = 1;
+      let ss = ux(),
+        ds = vf(),
+        xs = Mf(),
+        fs = Af(),
+        Bs = tf(),
+        Gs = Wf(),
+        Ys = function() {
+          if (uf) return pf;
+          uf = 1;
+          let ss = vf(),
+            ds = Tf(),
+            xs = Cf(),
+            fs = mf(),
+            Bs = yf(),
+            Gs = If(),
+            Ys = kf();
 
-          function gI(MI, OI) {
-            if (Array.isArray(MI)) return MI.map((II => gI(II)));
+          function Xs(rs, Es) {
+            if (Array.isArray(rs)) return rs.map((ss => Xs(ss)));
             let {
-              inputs: lI,
-              ...AI
-            } = MI;
-            if (lI) {
-              OI = [];
-              for (let II of lI) {
-                let sI = {
-                  ...II,
-                  __proto__: QI.prototype
+              inputs: qs,
+              ...Ns
+            } = rs;
+            if (qs) {
+              Es = [];
+              for (let ss of qs) {
+                let xs = {
+                  ...ss,
+                  __proto__: Bs.prototype
                 };
-                sI.map && (sI.map = {
-                  ...sI.map,
-                  __proto__: RI.prototype
-                }), OI.push(sI)
+                xs.map && (xs.map = {
+                  ...xs.map,
+                  __proto__: ds.prototype
+                }), Es.push(xs)
               }
             }
-            if (AI.nodes && (AI.nodes = MI.nodes.map((II => gI(II, OI)))), AI.source) {
+            if (Ns.nodes && (Ns.nodes = rs.nodes.map((ss => Xs(ss, Es)))), Ns.source) {
               let {
-                inputId: II,
-                ...RI
-              } = AI.source;
-              AI.source = RI, null != II && (AI.source.input = OI[II])
+                inputId: ss,
+                ...ds
+              } = Ns.source;
+              Ns.source = ds, null != ss && (Ns.source.input = Es[ss])
             }
-            if ("root" === AI.type) return new TI(AI);
-            if ("decl" === AI.type) return new II(AI);
-            if ("rule" === AI.type) return new eI(AI);
-            if ("comment" === AI.type) return new sI(AI);
-            if ("atrule" === AI.type) return new WI(AI);
-            throw new Error("Unknown node type: " + MI.type)
+            if ("root" === Ns.type) return new Gs(Ns);
+            if ("decl" === Ns.type) return new ss(Ns);
+            if ("rule" === Ns.type) return new Ys(Ns);
+            if ("comment" === Ns.type) return new xs(Ns);
+            if ("atrule" === Ns.type) return new fs(Ns);
+            throw new Error("Unknown node type: " + rs.type)
           }
-          return EQ = gI, gI.default = gI, EQ
+          return pf = Xs, Xs.default = Xs, pf
         }(),
-        gI = FQ(),
-        MI = mQ(),
-        OI = LQ(),
-        lI = DQ(),
-        AI = VQ(),
-        cI = nQ(),
-        zI = UQ(),
-        JI = tQ(),
-        qI = fQ(),
-        XI = BQ(),
-        wI = KQ();
+        Xs = zf(),
+        rs = lf(),
+        Es = Cf(),
+        qs = mf(),
+        Ns = of(),
+        Ks = yf(),
+        ws = nf(),
+        Ls = Qf(),
+        Vs = kf(),
+        Fs = If(),
+        is = Hf();
 
-      function EI() {
-        for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-        return 1 === RI.length && Array.isArray(RI[0]) && (RI = RI[0]), new QI(RI)
+      function Os() {
+        for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+        return 1 === ds.length && Array.isArray(ds[0]) && (ds = ds[0]), new Bs(ds)
       }
-      return EI.plugin = function(II, RI) {
-        let sI, WI = !1;
+      return Os.plugin = function(ss, ds) {
+        let xs, fs = !1;
 
-        function TI() {
-          console && console.warn && !WI && (WI = !0, console.warn(II + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
+        function Gs() {
+          console && console.warn && !fs && (fs = !0, console.warn(ss + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
             NODE_ENV: "production",
             PUBLIC_URL: "",
             WDS_SOCKET_HOST: void 0,
@@ -5926,83 +5927,83 @@ export const modules = {
             WDS_SOCKET_PORT: void 0,
             FAST_REFRESH: !0,
             REACT_APP_DEV_URLS: "false"
-          }.LANG.startsWith("cn") && console.warn(II + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
-          let sI = RI(...arguments);
-          return sI.postcssPlugin = II, sI.postcssVersion = (new QI).version, sI
+          }.LANG.startsWith("cn") && console.warn(ss + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
+          let xs = ds(...arguments);
+          return xs.postcssPlugin = ss, xs.postcssVersion = (new Bs).version, xs
         }
-        return Object.defineProperty(TI, "postcss", {
-          get: () => (sI || (sI = TI()), sI)
-        }), TI.process = function(II, RI, sI) {
-          return EI([TI(sI)]).process(II, RI)
-        }, TI
-      }, EI.stringify = TI, EI.parse = zI, EI.fromJSON = eI, EI.list = JI, EI.comment = II => new OI(II), EI.atRule = II => new lI(II), EI.decl = II => new RI(II), EI.rule = II => new qI(II), EI.root = II => new XI(II), EI.document = II => new gI(II), EI.CssSyntaxError = II, EI.Declaration = RI, EI.iN = WI, EI.Processor = QI, EI.Document = gI, EI.Comment = OI, EI.Warning = MI, EI.AtRule = lI, EI.Result = AI, EI.Input = cI, EI.Rule = qI, EI.Root = XI, EI.Node = wI, sI.registerPostcss(EI), bQ = EI, EI.default = EI, bQ
+        return Object.defineProperty(Gs, "postcss", {
+          get: () => (xs || (xs = Gs()), xs)
+        }), Gs.process = function(ss, ds, xs) {
+          return Os([Gs(xs)]).process(ss, ds)
+        }, Gs
+      }, Os.stringify = Gs, Os.parse = ws, Os.fromJSON = Ys, Os.list = Ls, Os.comment = ss => new Es(ss), Os.atRule = ss => new qs(ss), Os.decl = ss => new ds(ss), Os.rule = ss => new Vs(ss), Os.root = ss => new Fs(ss), Os.document = ss => new Xs(ss), Os.CssSyntaxError = ss, Os.Declaration = ds, Os.o_ = fs, Os.Processor = Bs, Os.Document = Xs, Os.Comment = Es, Os.Warning = rs, Os.AtRule = qs, Os.Result = Ns, Os.Input = Ks, Os.Rule = Vs, Os.Root = Fs, Os.Node = is, xs.registerPostcss(Os), gf = Os, Os.default = Os, gf
     }());
-    NQ.stringify, NQ.fromJSON, NQ.plugin, NQ.parse, NQ.list, NQ.document, NQ.comment, NQ.atRule, NQ.rule, NQ.decl, NQ.root, NQ.CssSyntaxError, NQ.Declaration, NQ.iN, NQ.Processor, NQ.Document, NQ.Comment, NQ.Warning, NQ.AtRule, NQ.Result, NQ.Input, NQ.Rule, NQ.Root, NQ.Node;
-    var aQ = (II => (II[II.Document = 0] = "Document", II[II.DocumentType = 1] = "DocumentType", II[II.Element = 2] = "Element", II[II.Text = 3] = "Text", II[II.CDATA = 4] = "CDATA", II[II.Comment = 5] = "Comment", II))(aQ || {});
+    hf.stringify, hf.fromJSON, hf.plugin, hf.parse, hf.list, hf.document, hf.comment, hf.atRule, hf.rule, hf.decl, hf.root, hf.CssSyntaxError, hf.Declaration, hf.o_, hf.Processor, hf.Document, hf.Comment, hf.Warning, hf.AtRule, hf.Result, hf.Input, hf.Rule, hf.Root, hf.Node;
+    var Df = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(Df || {});
 
-    function oQ(II) {
-      const RI = [];
-      for (const sI in II) {
-        const WI = II[sI];
-        if ("string" !== typeof WI) continue;
-        const QI = RT(sI);
-        RI.push(`${QI}: ${WI};`)
+    function sJ(ss) {
+      const ds = [];
+      for (const xs in ss) {
+        const fs = ss[xs];
+        if ("string" !== typeof fs) continue;
+        const Bs = JJ(xs);
+        ds.push(`${Bs}: ${fs};`)
       }
-      return RI.join(" ")
+      return ds.join(" ")
     }
-    const PQ = /-([a-z])/g,
-      yQ = /^--[a-zA-Z0-9-]+$/,
-      hQ = II => yQ.test(II) ? II : II.replace(PQ, ((II, RI) => RI ? RI.toUpperCase() : "")),
-      IT = /\B([A-Z])/g,
-      RT = II => II.replace(IT, "-$1").toLowerCase();
-    class sT {
+    const jJ = /-([a-z])/g,
+      dJ = /^--[a-zA-Z0-9-]+$/,
+      xJ = ss => dJ.test(ss) ? ss : ss.replace(jJ, ((ss, ds) => ds ? ds.toUpperCase() : "")),
+      fJ = /\B([A-Z])/g,
+      JJ = ss => ss.replace(fJ, "-$1").toLowerCase();
+    class BJ {
       constructor() {
-        MW(this, "parentElement", null), MW(this, "parentNode", null), MW(this, "ownerDocument"), MW(this, "firstChild", null), MW(this, "lastChild", null), MW(this, "previousSibling", null), MW(this, "nextSibling", null), MW(this, "ELEMENT_NODE", 1), MW(this, "TEXT_NODE", 3), MW(this, "nodeType"), MW(this, "nodeName"), MW(this, "RRNodeType")
+        rx(this, "parentElement", null), rx(this, "parentNode", null), rx(this, "ownerDocument"), rx(this, "firstChild", null), rx(this, "lastChild", null), rx(this, "previousSibling", null), rx(this, "nextSibling", null), rx(this, "ELEMENT_NODE", 1), rx(this, "TEXT_NODE", 3), rx(this, "nodeType"), rx(this, "nodeName"), rx(this, "RRNodeType")
       }
       get childNodes() {
-        const II = [];
-        let RI = this.firstChild;
-        for (; RI;) II.push(RI), RI = RI.nextSibling;
-        return II
+        const ss = [];
+        let ds = this.firstChild;
+        for (; ds;) ss.push(ds), ds = ds.nextSibling;
+        return ss
       }
-      contains(II) {
-        if (!(II instanceof sT)) return !1;
-        if (II.ownerDocument !== this.ownerDocument) return !1;
-        if (II === this) return !0;
-        for (; II.parentNode;) {
-          if (II.parentNode === this) return !0;
-          II = II.parentNode
+      contains(ss) {
+        if (!(ss instanceof BJ)) return !1;
+        if (ss.ownerDocument !== this.ownerDocument) return !1;
+        if (ss === this) return !0;
+        for (; ss.parentNode;) {
+          if (ss.parentNode === this) return !0;
+          ss = ss.parentNode
         }
         return !1
       }
-      appendChild(II) {
+      appendChild(ss) {
         throw new Error("RRDomException: Failed to execute 'appendChild' on 'RRNode': This RRNode type does not support this method.")
       }
-      insertBefore(II, RI) {
+      insertBefore(ss, ds) {
         throw new Error("RRDomException: Failed to execute 'insertBefore' on 'RRNode': This RRNode type does not support this method.")
       }
-      removeChild(II) {
+      removeChild(ss) {
         throw new Error("RRDomException: Failed to execute 'removeChild' on 'RRNode': This RRNode type does not support this method.")
       }
       toString() {
         return "RRNode"
       }
     }
-    class WT extends sT {
+    class GJ extends BJ {
       constructor() {
-        for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-        super(RI), MW(this, "nodeType", 9), MW(this, "nodeName", "#document"), MW(this, "compatMode", "CSS1Compat"), MW(this, "RRNodeType", aQ.Document), MW(this, "textContent", null), this.ownerDocument = this
+        for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+        super(ds), rx(this, "nodeType", 9), rx(this, "nodeName", "#document"), rx(this, "compatMode", "CSS1Compat"), rx(this, "RRNodeType", Df.Document), rx(this, "textContent", null), this.ownerDocument = this
       }
       get documentElement() {
-        return this.childNodes.find((II => II.RRNodeType === aQ.Element && "HTML" === II.tagName)) || null
+        return this.childNodes.find((ss => ss.RRNodeType === Df.Element && "HTML" === ss.tagName)) || null
       }
       get body() {
-        var II;
-        return (null == (II = this.documentElement) ? void 0 : II.childNodes.find((II => II.RRNodeType === aQ.Element && "BODY" === II.tagName))) || null
+        var ss;
+        return (null == (ss = this.documentElement) ? void 0 : ss.childNodes.find((ss => ss.RRNodeType === Df.Element && "BODY" === ss.tagName))) || null
       }
       get head() {
-        var II;
-        return (null == (II = this.documentElement) ? void 0 : II.childNodes.find((II => II.RRNodeType === aQ.Element && "HEAD" === II.tagName))) || null
+        var ss;
+        return (null == (ss = this.documentElement) ? void 0 : ss.childNodes.find((ss => ss.RRNodeType === Df.Element && "HEAD" === ss.tagName))) || null
       }
       get implementation() {
         return this
@@ -6010,84 +6011,84 @@ export const modules = {
       get firstElementChild() {
         return this.documentElement
       }
-      appendChild(II) {
-        const RI = II.RRNodeType;
-        if ((RI === aQ.Element || RI === aQ.DocumentType) && this.childNodes.some((II => II.RRNodeType === RI))) throw new Error(`RRDomException: Failed to execute 'appendChild' on 'RRNode': Only one ${RI===aQ.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
-        const sI = cT(this, II);
-        return sI.parentElement = null, sI
+      appendChild(ss) {
+        const ds = ss.RRNodeType;
+        if ((ds === Df.Element || ds === Df.DocumentType) && this.childNodes.some((ss => ss.RRNodeType === ds))) throw new Error(`RRDomException: Failed to execute 'appendChild' on 'RRNode': Only one ${ds===Df.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
+        const xs = LJ(this, ss);
+        return xs.parentElement = null, xs
       }
-      insertBefore(II, RI) {
-        const sI = II.RRNodeType;
-        if ((sI === aQ.Element || sI === aQ.DocumentType) && this.childNodes.some((II => II.RRNodeType === sI))) throw new Error(`RRDomException: Failed to execute 'insertBefore' on 'RRNode': Only one ${sI===aQ.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
-        const WI = zT(this, II, RI);
-        return WI.parentElement = null, WI
+      insertBefore(ss, ds) {
+        const xs = ss.RRNodeType;
+        if ((xs === Df.Element || xs === Df.DocumentType) && this.childNodes.some((ss => ss.RRNodeType === xs))) throw new Error(`RRDomException: Failed to execute 'insertBefore' on 'RRNode': Only one ${xs===Df.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
+        const fs = VJ(this, ss, ds);
+        return fs.parentElement = null, fs
       }
-      removeChild(II) {
-        return JT(this, II)
+      removeChild(ss) {
+        return FJ(this, ss)
       }
       open() {
         this.firstChild = null, this.lastChild = null
       }
       close() {}
-      write(II) {
-        let RI;
-        if ('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">' === II ? RI = "-//W3C//DTD XHTML 1.0 Transitional//EN" : '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">' === II && (RI = "-//W3C//DTD HTML 4.0 Transitional//EN"), RI) {
-          const II = this.createDocumentType("html", RI, "");
-          this.open(), this.appendChild(II)
+      write(ss) {
+        let ds;
+        if ('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">' === ss ? ds = "-//W3C//DTD XHTML 1.0 Transitional//EN" : '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">' === ss && (ds = "-//W3C//DTD HTML 4.0 Transitional//EN"), ds) {
+          const ss = this.createDocumentType("html", ds, "");
+          this.open(), this.appendChild(ss)
         }
       }
-      createDocument(II, RI, sI) {
-        return new WT
+      createDocument(ss, ds, xs) {
+        return new GJ
       }
-      createDocumentType(II, RI, sI) {
-        const WI = new QT(II, RI, sI);
-        return WI.ownerDocument = this, WI
+      createDocumentType(ss, ds, xs) {
+        const fs = new YJ(ss, ds, xs);
+        return fs.ownerDocument = this, fs
       }
-      createElement(II) {
-        const RI = new TT(II);
-        return RI.ownerDocument = this, RI
+      createElement(ss) {
+        const ds = new XJ(ss);
+        return ds.ownerDocument = this, ds
       }
-      createElementNS(II, RI) {
-        return this.createElement(RI)
+      createElementNS(ss, ds) {
+        return this.createElement(ds)
       }
-      createTextNode(II) {
-        const RI = new MT(II);
-        return RI.ownerDocument = this, RI
+      createTextNode(ss) {
+        const ds = new qJ(ss);
+        return ds.ownerDocument = this, ds
       }
-      createComment(II) {
-        const RI = new OT(II);
-        return RI.ownerDocument = this, RI
+      createComment(ss) {
+        const ds = new NJ(ss);
+        return ds.ownerDocument = this, ds
       }
-      createCDATASection(II) {
-        const RI = new lT(II);
-        return RI.ownerDocument = this, RI
+      createCDATASection(ss) {
+        const ds = new KJ(ss);
+        return ds.ownerDocument = this, ds
       }
       toString() {
         return "RRDocument"
       }
     }
-    class QT extends sT {
-      constructor(II, RI, sI) {
-        super(), MW(this, "nodeType", 10), MW(this, "RRNodeType", aQ.DocumentType), MW(this, "name"), MW(this, "publicId"), MW(this, "systemId"), MW(this, "textContent", null), this.name = II, this.publicId = RI, this.systemId = sI, this.nodeName = II
+    class YJ extends BJ {
+      constructor(ss, ds, xs) {
+        super(), rx(this, "nodeType", 10), rx(this, "RRNodeType", Df.DocumentType), rx(this, "name"), rx(this, "publicId"), rx(this, "systemId"), rx(this, "textContent", null), this.name = ss, this.publicId = ds, this.systemId = xs, this.nodeName = ss
       }
       toString() {
         return "RRDocumentType"
       }
     }
-    class TT extends sT {
-      constructor(II) {
-        super(), MW(this, "nodeType", 1), MW(this, "RRNodeType", aQ.Element), MW(this, "tagName"), MW(this, "attributes", {}), MW(this, "shadowRoot", null), MW(this, "scrollLeft"), MW(this, "scrollTop"), this.tagName = II.toUpperCase(), this.nodeName = II.toUpperCase()
+    class XJ extends BJ {
+      constructor(ss) {
+        super(), rx(this, "nodeType", 1), rx(this, "RRNodeType", Df.Element), rx(this, "tagName"), rx(this, "attributes", {}), rx(this, "shadowRoot", null), rx(this, "scrollLeft"), rx(this, "scrollTop"), this.tagName = ss.toUpperCase(), this.nodeName = ss.toUpperCase()
       }
       get textContent() {
-        let II = "";
-        return this.childNodes.forEach((RI => II += RI.textContent)), II
+        let ss = "";
+        return this.childNodes.forEach((ds => ss += ds.textContent)), ss
       }
-      set textContent(II) {
-        this.firstChild = null, this.lastChild = null, this.appendChild(this.ownerDocument.createTextNode(II))
+      set textContent(ss) {
+        this.firstChild = null, this.lastChild = null, this.appendChild(this.ownerDocument.createTextNode(ss))
       }
       get classList() {
-        return new AT(this.attributes.class, (II => {
-          this.attributes.class = II
+        return new wJ(this.attributes.class, (ss => {
+          this.attributes.class = ss
         }))
       }
       get id() {
@@ -6097,67 +6098,67 @@ export const modules = {
         return this.attributes.class || ""
       }
       get style() {
-        const II = this.attributes.style ? function(II) {
-            const RI = {},
-              sI = /:(.+)/;
-            return II.replace(/\/\*.*?\*\//g, "").split(/;(?![^(]*\))/g).forEach((function(II) {
-              if (II) {
-                const WI = II.split(sI);
-                WI.length > 1 && (RI[hQ(WI[0].trim())] = WI[1].trim())
+        const ss = this.attributes.style ? function(ss) {
+            const ds = {},
+              xs = /:(.+)/;
+            return ss.replace(/\/\*.*?\*\//g, "").split(/;(?![^(]*\))/g).forEach((function(ss) {
+              if (ss) {
+                const fs = ss.split(xs);
+                fs.length > 1 && (ds[xJ(fs[0].trim())] = fs[1].trim())
               }
-            })), RI
+            })), ds
           }(this.attributes.style) : {},
-          RI = /\B([A-Z])/g;
-        return II.setProperty = (sI, WI, QI) => {
-          if (RI.test(sI)) return;
-          const TI = hQ(sI);
-          WI ? II[TI] = WI : delete II[TI], "important" === QI && (II[TI] += " !important"), this.attributes.style = oQ(II)
-        }, II.removeProperty = sI => {
-          if (RI.test(sI)) return "";
-          const WI = hQ(sI),
-            QI = II[WI] || "";
-          return delete II[WI], this.attributes.style = oQ(II), QI
-        }, II
+          ds = /\B([A-Z])/g;
+        return ss.setProperty = (xs, fs, Bs) => {
+          if (ds.test(xs)) return;
+          const Gs = xJ(xs);
+          fs ? ss[Gs] = fs : delete ss[Gs], "important" === Bs && (ss[Gs] += " !important"), this.attributes.style = sJ(ss)
+        }, ss.removeProperty = xs => {
+          if (ds.test(xs)) return "";
+          const fs = xJ(xs),
+            Bs = ss[fs] || "";
+          return delete ss[fs], this.attributes.style = sJ(ss), Bs
+        }, ss
       }
-      getAttribute(II) {
-        return void 0 === this.attributes[II] ? null : this.attributes[II]
+      getAttribute(ss) {
+        return void 0 === this.attributes[ss] ? null : this.attributes[ss]
       }
-      setAttribute(II, RI) {
-        this.attributes[II] = RI
+      setAttribute(ss, ds) {
+        this.attributes[ss] = ds
       }
-      setAttributeNS(II, RI, sI) {
-        this.setAttribute(RI, sI)
+      setAttributeNS(ss, ds, xs) {
+        this.setAttribute(ds, xs)
       }
-      removeAttribute(II) {
-        delete this.attributes[II]
+      removeAttribute(ss) {
+        delete this.attributes[ss]
       }
-      appendChild(II) {
-        return cT(this, II)
+      appendChild(ss) {
+        return LJ(this, ss)
       }
-      insertBefore(II, RI) {
-        return zT(this, II, RI)
+      insertBefore(ss, ds) {
+        return VJ(this, ss, ds)
       }
-      removeChild(II) {
-        return JT(this, II)
+      removeChild(ss) {
+        return FJ(this, ss)
       }
-      attachShadow(II) {
-        const RI = this.ownerDocument.createElement("SHADOWROOT");
-        return this.shadowRoot = RI, RI
+      attachShadow(ss) {
+        const ds = this.ownerDocument.createElement("SHADOWROOT");
+        return this.shadowRoot = ds, ds
       }
-      dispatchEvent(II) {
+      dispatchEvent(ss) {
         return !0
       }
       toString() {
-        let II = "";
-        for (const RI in this.attributes) II += `${RI}="${this.attributes[RI]}" `;
-        return `${this.tagName} ${II}`
+        let ss = "";
+        for (const ds in this.attributes) ss += `${ds}="${this.attributes[ds]}" `;
+        return `${this.tagName} ${ss}`
       }
     }
-    class eT extends TT {
+    class rJ extends XJ {
       constructor() {
-        super(...arguments), MW(this, "currentTime"), MW(this, "volume"), MW(this, "paused"), MW(this, "muted"), MW(this, "playbackRate"), MW(this, "loop")
+        super(...arguments), rx(this, "currentTime"), rx(this, "volume"), rx(this, "paused"), rx(this, "muted"), rx(this, "playbackRate"), rx(this, "loop")
       }
-      attachShadow(II) {
+      attachShadow(ss) {
         throw new Error("RRDomException: Failed to execute 'attachShadow' on 'RRElement': This RRElement does not support attachShadow")
       }
       play() {
@@ -6167,9 +6168,9 @@ export const modules = {
         this.paused = !0
       }
     }
-    class gT extends TT {
+    class EJ extends XJ {
       constructor() {
-        super(...arguments), MW(this, "tagName", "DIALOG"), MW(this, "nodeName", "DIALOG")
+        super(...arguments), rx(this, "tagName", "DIALOG"), rx(this, "nodeName", "DIALOG")
       }
       get isModal() {
         return "modal" === this.getAttribute("rr_open_mode")
@@ -6187,90 +6188,90 @@ export const modules = {
         this.setAttribute("open", ""), this.setAttribute("rr_open_mode", "modal")
       }
     }
-    class MT extends sT {
-      constructor(II) {
-        super(), MW(this, "nodeType", 3), MW(this, "nodeName", "#text"), MW(this, "RRNodeType", aQ.Text), MW(this, "data"), this.data = II
+    class qJ extends BJ {
+      constructor(ss) {
+        super(), rx(this, "nodeType", 3), rx(this, "nodeName", "#text"), rx(this, "RRNodeType", Df.Text), rx(this, "data"), this.data = ss
       }
       get textContent() {
         return this.data
       }
-      set textContent(II) {
-        this.data = II
+      set textContent(ss) {
+        this.data = ss
       }
       toString() {
         return `RRText text=${JSON.stringify(this.data)}`
       }
     }
-    class OT extends sT {
-      constructor(II) {
-        super(), MW(this, "nodeType", 8), MW(this, "nodeName", "#comment"), MW(this, "RRNodeType", aQ.Comment), MW(this, "data"), this.data = II
+    class NJ extends BJ {
+      constructor(ss) {
+        super(), rx(this, "nodeType", 8), rx(this, "nodeName", "#comment"), rx(this, "RRNodeType", Df.Comment), rx(this, "data"), this.data = ss
       }
       get textContent() {
         return this.data
       }
-      set textContent(II) {
-        this.data = II
+      set textContent(ss) {
+        this.data = ss
       }
       toString() {
         return `RRComment text=${JSON.stringify(this.data)}`
       }
     }
-    class lT extends sT {
-      constructor(II) {
-        super(), MW(this, "nodeName", "#cdata-section"), MW(this, "nodeType", 4), MW(this, "RRNodeType", aQ.CDATA), MW(this, "data"), this.data = II
+    class KJ extends BJ {
+      constructor(ss) {
+        super(), rx(this, "nodeName", "#cdata-section"), rx(this, "nodeType", 4), rx(this, "RRNodeType", Df.CDATA), rx(this, "data"), this.data = ss
       }
       get textContent() {
         return this.data
       }
-      set textContent(II) {
-        this.data = II
+      set textContent(ss) {
+        this.data = ss
       }
       toString() {
         return `RRCDATASection data=${JSON.stringify(this.data)}`
       }
     }
-    class AT {
-      constructor(II, RI) {
-        var sI = this;
-        if (MW(this, "onChange"), MW(this, "classes", []), MW(this, "add", (function() {
-            for (var II = arguments.length, RI = new Array(II), WI = 0; WI < II; WI++) RI[WI] = arguments[WI];
-            for (const QI of RI) {
-              const II = String(QI);
-              sI.classes.indexOf(II) >= 0 || sI.classes.push(II)
+    class wJ {
+      constructor(ss, ds) {
+        var xs = this;
+        if (rx(this, "onChange"), rx(this, "classes", []), rx(this, "add", (function() {
+            for (var ss = arguments.length, ds = new Array(ss), fs = 0; fs < ss; fs++) ds[fs] = arguments[fs];
+            for (const Bs of ds) {
+              const ss = String(Bs);
+              xs.classes.indexOf(ss) >= 0 || xs.classes.push(ss)
             }
-            sI.onChange && sI.onChange(sI.classes.join(" "))
-          })), MW(this, "remove", (function() {
-            for (var II = arguments.length, RI = new Array(II), WI = 0; WI < II; WI++) RI[WI] = arguments[WI];
-            sI.classes = sI.classes.filter((II => -1 === RI.indexOf(II))), sI.onChange && sI.onChange(sI.classes.join(" "))
-          })), II) {
-          const RI = II.trim().split(/\s+/);
-          this.classes.push(...RI)
+            xs.onChange && xs.onChange(xs.classes.join(" "))
+          })), rx(this, "remove", (function() {
+            for (var ss = arguments.length, ds = new Array(ss), fs = 0; fs < ss; fs++) ds[fs] = arguments[fs];
+            xs.classes = xs.classes.filter((ss => -1 === ds.indexOf(ss))), xs.onChange && xs.onChange(xs.classes.join(" "))
+          })), ss) {
+          const ds = ss.trim().split(/\s+/);
+          this.classes.push(...ds)
         }
-        this.onChange = RI
+        this.onChange = ds
       }
     }
 
-    function cT(II, RI) {
-      return RI.parentNode && RI.parentNode.removeChild(RI), II.lastChild ? (II.lastChild.nextSibling = RI, RI.previousSibling = II.lastChild) : (II.firstChild = RI, RI.previousSibling = null), II.lastChild = RI, RI.nextSibling = null, RI.parentNode = II, RI.parentElement = II, RI.ownerDocument = II.ownerDocument, RI
+    function LJ(ss, ds) {
+      return ds.parentNode && ds.parentNode.removeChild(ds), ss.lastChild ? (ss.lastChild.nextSibling = ds, ds.previousSibling = ss.lastChild) : (ss.firstChild = ds, ds.previousSibling = null), ss.lastChild = ds, ds.nextSibling = null, ds.parentNode = ss, ds.parentElement = ss, ds.ownerDocument = ss.ownerDocument, ds
     }
 
-    function zT(II, RI, sI) {
-      if (!sI) return cT(II, RI);
-      if (sI.parentNode !== II) throw new Error("Failed to execute 'insertBefore' on 'RRNode': The RRNode before which the new node is to be inserted is not a child of this RRNode.");
-      return RI === sI || (RI.parentNode && RI.parentNode.removeChild(RI), RI.previousSibling = sI.previousSibling, sI.previousSibling = RI, RI.nextSibling = sI, RI.previousSibling ? RI.previousSibling.nextSibling = RI : II.firstChild = RI, RI.parentElement = II, RI.parentNode = II, RI.ownerDocument = II.ownerDocument), RI
+    function VJ(ss, ds, xs) {
+      if (!xs) return LJ(ss, ds);
+      if (xs.parentNode !== ss) throw new Error("Failed to execute 'insertBefore' on 'RRNode': The RRNode before which the new node is to be inserted is not a child of this RRNode.");
+      return ds === xs || (ds.parentNode && ds.parentNode.removeChild(ds), ds.previousSibling = xs.previousSibling, xs.previousSibling = ds, ds.nextSibling = xs, ds.previousSibling ? ds.previousSibling.nextSibling = ds : ss.firstChild = ds, ds.parentElement = ss, ds.parentNode = ss, ds.ownerDocument = ss.ownerDocument), ds
     }
 
-    function JT(II, RI) {
-      if (RI.parentNode !== II) throw new Error("Failed to execute 'removeChild' on 'RRNode': The RRNode to be removed is not a child of this RRNode.");
-      return RI.previousSibling ? RI.previousSibling.nextSibling = RI.nextSibling : II.firstChild = RI.nextSibling, RI.nextSibling ? RI.nextSibling.previousSibling = RI.previousSibling : II.lastChild = RI.previousSibling, RI.previousSibling = null, RI.nextSibling = null, RI.parentElement = null, RI.parentNode = null, RI
+    function FJ(ss, ds) {
+      if (ds.parentNode !== ss) throw new Error("Failed to execute 'removeChild' on 'RRNode': The RRNode to be removed is not a child of this RRNode.");
+      return ds.previousSibling ? ds.previousSibling.nextSibling = ds.nextSibling : ss.firstChild = ds.nextSibling, ds.nextSibling ? ds.nextSibling.previousSibling = ds.previousSibling : ss.lastChild = ds.previousSibling, ds.previousSibling = null, ds.nextSibling = null, ds.parentElement = null, ds.parentNode = null, ds
     }
-    var qT = (II => (II[II.PLACEHOLDER = 0] = "PLACEHOLDER", II[II.ELEMENT_NODE = 1] = "ELEMENT_NODE", II[II.ATTRIBUTE_NODE = 2] = "ATTRIBUTE_NODE", II[II.TEXT_NODE = 3] = "TEXT_NODE", II[II.CDATA_SECTION_NODE = 4] = "CDATA_SECTION_NODE", II[II.ENTITY_REFERENCE_NODE = 5] = "ENTITY_REFERENCE_NODE", II[II.ENTITY_NODE = 6] = "ENTITY_NODE", II[II.PROCESSING_INSTRUCTION_NODE = 7] = "PROCESSING_INSTRUCTION_NODE", II[II.COMMENT_NODE = 8] = "COMMENT_NODE", II[II.DOCUMENT_NODE = 9] = "DOCUMENT_NODE", II[II.DOCUMENT_TYPE_NODE = 10] = "DOCUMENT_TYPE_NODE", II[II.DOCUMENT_FRAGMENT_NODE = 11] = "DOCUMENT_FRAGMENT_NODE", II))(qT || {});
-    const XT = {
+    var iJ = (ss => (ss[ss.PLACEHOLDER = 0] = "PLACEHOLDER", ss[ss.ELEMENT_NODE = 1] = "ELEMENT_NODE", ss[ss.ATTRIBUTE_NODE = 2] = "ATTRIBUTE_NODE", ss[ss.TEXT_NODE = 3] = "TEXT_NODE", ss[ss.CDATA_SECTION_NODE = 4] = "CDATA_SECTION_NODE", ss[ss.ENTITY_REFERENCE_NODE = 5] = "ENTITY_REFERENCE_NODE", ss[ss.ENTITY_NODE = 6] = "ENTITY_NODE", ss[ss.PROCESSING_INSTRUCTION_NODE = 7] = "PROCESSING_INSTRUCTION_NODE", ss[ss.COMMENT_NODE = 8] = "COMMENT_NODE", ss[ss.DOCUMENT_NODE = 9] = "DOCUMENT_NODE", ss[ss.DOCUMENT_TYPE_NODE = 10] = "DOCUMENT_TYPE_NODE", ss[ss.DOCUMENT_FRAGMENT_NODE = 11] = "DOCUMENT_FRAGMENT_NODE", ss))(iJ || {});
+    const OJ = {
         svg: "http://www.w3.org/2000/svg",
         "xlink:href": "http://www.w3.org/1999/xlink",
         xmlns: "http://www.w3.org/2000/xmlns/"
       },
-      wT = {
+      pJ = {
         altglyph: "altGlyph",
         altglyphdef: "altGlyphDef",
         altglyphitem: "altGlyphItem",
@@ -6308,314 +6309,314 @@ export const modules = {
         lineargradient: "linearGradient",
         radialgradient: "radialGradient"
       };
-    let ET = null;
+    let uJ = null;
 
-    function kT(II, RI, sI) {
-      let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : RI.mirror || RI.ownerDocument.mirror;
-      II = function(II, RI, sI, WI) {
-          var QI;
-          sI.afterAppend && !ET && (ET = new WeakSet, setTimeout((() => {
-            ET = null
+    function gJ(ss, ds, xs) {
+      let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ds.mirror || ds.ownerDocument.mirror;
+      ss = function(ss, ds, xs, fs) {
+          var Bs;
+          xs.afterAppend && !uJ && (uJ = new WeakSet, setTimeout((() => {
+            uJ = null
           }), 0));
-          if (!ST(II, RI)) {
-            const TI = xT(RI, sI.mirror, WI);
-            null == (QI = II.parentNode) || QI.replaceChild(TI, II), II = TI
+          if (!SJ(ss, ds)) {
+            const Gs = RJ(ds, xs.mirror, fs);
+            null == (Bs = ss.parentNode) || Bs.replaceChild(Gs, ss), ss = Gs
           }
-          switch (RI.RRNodeType) {
-            case aQ.Document:
-              if (!HT(II, RI, sI.mirror, WI)) {
-                const QI = WI.getMeta(RI);
-                QI && (sI.mirror.removeNodeFromMap(II), II.close(), II.open(), sI.mirror.add(II, QI), null == ET || ET.add(II))
+          switch (ds.RRNodeType) {
+            case Df.Document:
+              if (!bJ(ss, ds, xs.mirror, fs)) {
+                const Bs = fs.getMeta(ds);
+                Bs && (xs.mirror.removeNodeFromMap(ss), ss.close(), ss.open(), xs.mirror.add(ss, Bs), null == uJ || uJ.add(ss))
               }
               break;
-            case aQ.Element: {
-              const QI = II,
-                TI = RI;
-              switch (TI.tagName) {
+            case Df.Element: {
+              const Bs = ss,
+                Gs = ds;
+              switch (Gs.tagName) {
                 case "IFRAME": {
-                  const QI = II.contentDocument;
-                  if (!QI) break;
-                  kT(QI, RI.contentDocument, sI, WI);
+                  const Bs = ss.contentDocument;
+                  if (!Bs) break;
+                  gJ(Bs, ds.contentDocument, xs, fs);
                   break
                 }
               }
-              TI.shadowRoot && (QI.shadowRoot || QI.attachShadow({
+              Gs.shadowRoot && (Bs.shadowRoot || Bs.attachShadow({
                   mode: "open"
-                }), bT(QI.shadowRoot, TI.shadowRoot, sI, WI)),
-                function(II, RI, sI) {
-                  const WI = II.attributes,
-                    QI = RI.attributes;
-                  for (const eI in QI) {
-                    const WI = QI[eI],
-                      gI = sI.getMeta(RI);
-                    if ((null == gI ? void 0 : gI.isSVG) && XT[eI]) II.setAttributeNS(XT[eI], eI, WI);
-                    else if ("CANVAS" === RI.tagName && "rr_dataURL" === eI) {
-                      const RI = document.createElement("img");
-                      RI.src = WI, RI.onload = () => {
-                        const sI = II.getContext("2d");
-                        sI && sI.drawImage(RI, 0, 0, RI.width, RI.height)
+                }), eJ(Bs.shadowRoot, Gs.shadowRoot, xs, fs)),
+                function(ss, ds, xs) {
+                  const fs = ss.attributes,
+                    Bs = ds.attributes;
+                  for (const Ys in Bs) {
+                    const fs = Bs[Ys],
+                      Xs = xs.getMeta(ds);
+                    if ((null == Xs ? void 0 : Xs.isSVG) && OJ[Ys]) ss.setAttributeNS(OJ[Ys], Ys, fs);
+                    else if ("CANVAS" === ds.tagName && "rr_dataURL" === Ys) {
+                      const ds = document.createElement("img");
+                      ds.src = fs, ds.onload = () => {
+                        const xs = ss.getContext("2d");
+                        xs && xs.drawImage(ds, 0, 0, ds.width, ds.height)
                       }
                     } else {
-                      if ("IFRAME" === RI.tagName && "srcdoc" === eI) continue;
+                      if ("IFRAME" === ds.tagName && "srcdoc" === Ys) continue;
                       try {
-                        II.setAttribute(eI, WI)
-                      } catch (TI) {
-                        console.warn(TI)
+                        ss.setAttribute(Ys, fs)
+                      } catch (Gs) {
+                        console.warn(Gs)
                       }
                     }
                   }
                   for (const {
-                      name: eI
+                      name: Ys
                     }
-                    of Array.from(WI)) eI in QI || II.removeAttribute(eI);
-                  RI.scrollLeft && (II.scrollLeft = RI.scrollLeft), RI.scrollTop && (II.scrollTop = RI.scrollTop)
-                }(QI, TI, WI);
+                    of Array.from(fs)) Ys in Bs || ss.removeAttribute(Ys);
+                  ds.scrollLeft && (ss.scrollLeft = ds.scrollLeft), ds.scrollTop && (ss.scrollTop = ds.scrollTop)
+                }(Bs, Gs, fs);
               break
             }
           }
-          return II
-        }(II, RI, sI, WI), bT(II, RI, sI, WI),
-        function(II, RI, sI) {
-          var WI;
-          switch (RI.RRNodeType) {
-            case aQ.Document: {
-              const II = RI.scrollData;
-              II && sI.applyScroll(II, !0);
+          return ss
+        }(ss, ds, xs, fs), eJ(ss, ds, xs, fs),
+        function(ss, ds, xs) {
+          var fs;
+          switch (ds.RRNodeType) {
+            case Df.Document: {
+              const ss = ds.scrollData;
+              ss && xs.applyScroll(ss, !0);
               break
             }
-            case aQ.Element: {
-              const WI = II,
-                TI = RI;
-              switch (TI.scrollData && sI.applyScroll(TI.scrollData, !0), TI.inputData && sI.applyInput(TI.inputData), TI.tagName) {
+            case Df.Element: {
+              const fs = ss,
+                Gs = ds;
+              switch (Gs.scrollData && xs.applyScroll(Gs.scrollData, !0), Gs.inputData && xs.applyInput(Gs.inputData), Gs.tagName) {
                 case "AUDIO":
                 case "VIDEO": {
-                  const RI = II,
-                    sI = TI;
-                  void 0 !== sI.paused && (sI.paused ? RI.pause() : RI.play()), void 0 !== sI.muted && (RI.muted = sI.muted), void 0 !== sI.volume && (RI.volume = sI.volume), void 0 !== sI.currentTime && (RI.currentTime = sI.currentTime), void 0 !== sI.playbackRate && (RI.playbackRate = sI.playbackRate), void 0 !== sI.loop && (RI.loop = sI.loop);
+                  const ds = ss,
+                    xs = Gs;
+                  void 0 !== xs.paused && (xs.paused ? ds.pause() : ds.play()), void 0 !== xs.muted && (ds.muted = xs.muted), void 0 !== xs.volume && (ds.volume = xs.volume), void 0 !== xs.currentTime && (ds.currentTime = xs.currentTime), void 0 !== xs.playbackRate && (ds.playbackRate = xs.playbackRate), void 0 !== xs.loop && (ds.loop = xs.loop);
                   break
                 }
                 case "CANVAS": {
-                  const QI = RI;
-                  if (null !== QI.rr_dataURL) {
-                    const II = document.createElement("img");
-                    II.onload = () => {
-                      const RI = WI.getContext("2d");
-                      RI && RI.drawImage(II, 0, 0, II.width, II.height)
-                    }, II.src = QI.rr_dataURL
+                  const Bs = ds;
+                  if (null !== Bs.rr_dataURL) {
+                    const ss = document.createElement("img");
+                    ss.onload = () => {
+                      const ds = fs.getContext("2d");
+                      ds && ds.drawImage(ss, 0, 0, ss.width, ss.height)
+                    }, ss.src = Bs.rr_dataURL
                   }
-                  QI.canvasMutations.forEach((RI => sI.applyCanvas(RI.event, RI.mutation, II)));
+                  Bs.canvasMutations.forEach((ds => xs.applyCanvas(ds.event, ds.mutation, ss)));
                   break
                 }
                 case "STYLE": {
-                  const II = WI.sheet;
-                  II && RI.rules.forEach((RI => sI.applyStyleSheetMutation(RI, II)));
+                  const ss = fs.sheet;
+                  ss && ds.rules.forEach((ds => xs.applyStyleSheetMutation(ds, ss)));
                   break
                 }
                 case "DIALOG": {
-                  const II = WI,
-                    RI = TI,
-                    sI = II.open,
-                    eI = II.matches("dialog:modal"),
-                    gI = RI.open,
-                    MI = RI.isModal,
-                    OI = eI !== MI,
-                    lI = sI !== gI;
-                  if ((OI || sI && lI) && II.close(), gI && (lI || OI)) try {
-                    MI ? II.showModal() : II.show()
-                  } catch (QI) {
-                    console.warn(QI)
+                  const ss = fs,
+                    ds = Gs,
+                    xs = ss.open,
+                    Ys = ss.matches("dialog:modal"),
+                    Xs = ds.open,
+                    rs = ds.isModal,
+                    Es = Ys !== rs,
+                    qs = xs !== Xs;
+                  if ((Es || xs && qs) && ss.close(), Xs && (qs || Es)) try {
+                    rs ? ss.showModal() : ss.show()
+                  } catch (Bs) {
+                    console.warn(Bs)
                   }
                   break
                 }
               }
               break
             }
-            case aQ.Text:
-            case aQ.Comment:
-            case aQ.CDATA:
-              II.textContent !== RI.data && (II.textContent = RI.data)
-          }(null == ET ? void 0 : ET.has(II)) && (ET.delete(II), null == (WI = sI.afterAppend) || WI.call(sI, II, sI.mirror.getId(II)))
-        }(II, RI, sI)
+            case Df.Text:
+            case Df.Comment:
+            case Df.CDATA:
+              ss.textContent !== ds.data && (ss.textContent = ds.data)
+          }(null == uJ ? void 0 : uJ.has(ss)) && (uJ.delete(ss), null == (fs = xs.afterAppend) || fs.call(xs, ss, xs.mirror.getId(ss)))
+        }(ss, ds, xs)
     }
 
-    function bT(II, RI, sI, WI) {
-      const QI = Array.from(II.childNodes),
-        TI = RI.childNodes;
-      if (0 === QI.length && 0 === TI.length) return;
-      let eI, gI, MI = 0,
-        OI = QI.length - 1,
-        lI = 0,
-        AI = TI.length - 1,
-        cI = QI[MI],
-        zI = QI[OI],
-        JI = TI[lI],
-        qI = TI[AI];
-      for (; MI <= OI && lI <= AI;)
-        if (void 0 === cI) cI = QI[++MI];
-        else if (void 0 === zI) zI = QI[--OI];
-      else if (HT(cI, JI, sI.mirror, WI)) cI = QI[++MI], JI = TI[++lI];
-      else if (HT(zI, qI, sI.mirror, WI)) zI = QI[--OI], qI = TI[--AI];
-      else if (HT(cI, qI, sI.mirror, WI)) {
+    function eJ(ss, ds, xs, fs) {
+      const Bs = Array.from(ss.childNodes),
+        Gs = ds.childNodes;
+      if (0 === Bs.length && 0 === Gs.length) return;
+      let Ys, Xs, rs = 0,
+        Es = Bs.length - 1,
+        qs = 0,
+        Ns = Gs.length - 1,
+        Ks = Bs[rs],
+        ws = Bs[Es],
+        Ls = Gs[qs],
+        Vs = Gs[Ns];
+      for (; rs <= Es && qs <= Ns;)
+        if (void 0 === Ks) Ks = Bs[++rs];
+        else if (void 0 === ws) ws = Bs[--Es];
+      else if (bJ(Ks, Ls, xs.mirror, fs)) Ks = Bs[++rs], Ls = Gs[++qs];
+      else if (bJ(ws, Vs, xs.mirror, fs)) ws = Bs[--Es], Vs = Gs[--Ns];
+      else if (bJ(Ks, Vs, xs.mirror, fs)) {
         try {
-          II.insertBefore(cI, zI.nextSibling)
-        } catch (EI) {
-          console.warn(EI)
+          ss.insertBefore(Ks, ws.nextSibling)
+        } catch (Os) {
+          console.warn(Os)
         }
-        cI = QI[++MI], qI = TI[--AI]
-      } else if (HT(zI, JI, sI.mirror, WI)) {
+        Ks = Bs[++rs], Vs = Gs[--Ns]
+      } else if (bJ(ws, Ls, xs.mirror, fs)) {
         try {
-          II.insertBefore(zI, cI)
-        } catch (EI) {
-          console.warn(EI)
+          ss.insertBefore(ws, Ks)
+        } catch (Os) {
+          console.warn(Os)
         }
-        zI = QI[--OI], JI = TI[++lI]
+        ws = Bs[--Es], Ls = Gs[++qs]
       } else {
-        if (!eI) {
-          eI = {};
-          for (let II = MI; II <= OI; II++) {
-            const RI = QI[II];
-            RI && sI.mirror.hasNode(RI) && (eI[sI.mirror.getId(RI)] = II)
+        if (!Ys) {
+          Ys = {};
+          for (let ss = rs; ss <= Es; ss++) {
+            const ds = Bs[ss];
+            ds && xs.mirror.hasNode(ds) && (Ys[xs.mirror.getId(ds)] = ss)
           }
         }
-        gI = eI[WI.getId(JI)];
-        const RI = QI[gI];
-        if (void 0 !== gI && RI && HT(RI, JI, sI.mirror, WI)) {
+        Xs = Ys[fs.getId(Ls)];
+        const ds = Bs[Xs];
+        if (void 0 !== Xs && ds && bJ(ds, Ls, xs.mirror, fs)) {
           try {
-            II.insertBefore(RI, cI)
-          } catch (EI) {
-            console.warn(EI)
+            ss.insertBefore(ds, Ks)
+          } catch (Os) {
+            console.warn(Os)
           }
-          QI[gI] = void 0
+          Bs[Xs] = void 0
         } else {
-          const RI = xT(JI, sI.mirror, WI);
-          "#document" === II.nodeName && cI && (RI.nodeType === RI.DOCUMENT_TYPE_NODE && cI.nodeType === cI.DOCUMENT_TYPE_NODE || RI.nodeType === RI.ELEMENT_NODE && cI.nodeType === cI.ELEMENT_NODE) && (II.removeChild(cI), sI.mirror.removeNodeFromMap(cI), cI = QI[++MI]);
+          const ds = RJ(Ls, xs.mirror, fs);
+          "#document" === ss.nodeName && Ks && (ds.nodeType === ds.DOCUMENT_TYPE_NODE && Ks.nodeType === Ks.DOCUMENT_TYPE_NODE || ds.nodeType === ds.ELEMENT_NODE && Ks.nodeType === Ks.ELEMENT_NODE) && (ss.removeChild(Ks), xs.mirror.removeNodeFromMap(Ks), Ks = Bs[++rs]);
           try {
-            II.insertBefore(RI, cI || null)
-          } catch (EI) {
-            console.warn(EI)
+            ss.insertBefore(ds, Ks || null)
+          } catch (Os) {
+            console.warn(Os)
           }
         }
-        JI = TI[++lI]
+        Ls = Gs[++qs]
       }
-      if (MI > OI) {
-        const RI = TI[AI + 1];
-        let QI = null;
-        for (RI && (QI = sI.mirror.mTI(WI.getId(RI))); lI <= AI; ++lI) {
-          const RI = xT(TI[lI], sI.mirror, WI);
+      if (rs > Es) {
+        const ds = Gs[Ns + 1];
+        let Bs = null;
+        for (ds && (Bs = xs.mirror.dGs(fs.getId(ds))); qs <= Ns; ++qs) {
+          const ds = RJ(Gs[qs], xs.mirror, fs);
           try {
-            II.insertBefore(RI, QI)
-          } catch (EI) {
-            console.warn(EI)
+            ss.insertBefore(ds, Bs)
+          } catch (Os) {
+            console.warn(Os)
           }
         }
-      } else if (lI > AI)
-        for (; MI <= OI; MI++) {
-          const RI = QI[MI];
-          if (RI && RI.parentNode === II) try {
-            II.removeChild(RI), sI.mirror.removeNodeFromMap(RI)
-          } catch (EI) {
-            console.warn(EI)
+      } else if (qs > Ns)
+        for (; rs <= Es; rs++) {
+          const ds = Bs[rs];
+          if (ds && ds.parentNode === ss) try {
+            ss.removeChild(ds), xs.mirror.removeNodeFromMap(ds)
+          } catch (Os) {
+            console.warn(Os)
           }
         }
-      let XI = II.firstChild,
-        wI = RI.firstChild;
-      for (; null !== XI && null !== wI;) kT(XI, wI, sI, WI), XI = XI.nextSibling, wI = wI.nextSibling
+      let Fs = ss.firstChild,
+        is = ds.firstChild;
+      for (; null !== Fs && null !== is;) gJ(Fs, is, xs, fs), Fs = Fs.nextSibling, is = is.nextSibling
     }
 
-    function xT(II, RI, sI) {
-      const WI = sI.getId(II),
-        QI = sI.getMeta(II);
-      let TI = null;
-      if (WI > -1 && (TI = RI.mTI(WI)), null !== TI && ST(TI, II)) return TI;
-      switch (II.RRNodeType) {
-        case aQ.Document:
-          TI = new Document;
+    function RJ(ss, ds, xs) {
+      const fs = xs.getId(ss),
+        Bs = xs.getMeta(ss);
+      let Gs = null;
+      if (fs > -1 && (Gs = ds.dGs(fs)), null !== Gs && SJ(Gs, ss)) return Gs;
+      switch (ss.RRNodeType) {
+        case Df.Document:
+          Gs = new Document;
           break;
-        case aQ.DocumentType:
-          TI = document.implementation.createDocumentType(II.name, II.publicId, II.systemId);
+        case Df.DocumentType:
+          Gs = document.implementation.createDocumentType(ss.name, ss.publicId, ss.systemId);
           break;
-        case aQ.Element: {
-          let RI = II.tagName.toLowerCase();
-          RI = wT[RI] || RI, TI = QI && "isSVG" in QI && (null == QI ? void 0 : QI.isSVG) ? document.createElementNS(XT.svg, RI) : document.createElement(II.tagName);
+        case Df.Element: {
+          let ds = ss.tagName.toLowerCase();
+          ds = pJ[ds] || ds, Gs = Bs && "isSVG" in Bs && (null == Bs ? void 0 : Bs.isSVG) ? document.createElementNS(OJ.svg, ds) : document.createElement(ss.tagName);
           break
         }
-        case aQ.Text:
-          TI = document.createTextNode(II.data);
+        case Df.Text:
+          Gs = document.createTextNode(ss.data);
           break;
-        case aQ.Comment:
-          TI = document.createComment(II.data);
+        case Df.Comment:
+          Gs = document.createComment(ss.data);
           break;
-        case aQ.CDATA:
-          TI = document.createCDATASection(II.data)
+        case Df.CDATA:
+          Gs = document.createCDATASection(ss.data)
       }
-      QI && RI.add(TI, {
-        ...QI
+      Bs && ds.add(Gs, {
+        ...Bs
       });
       try {
-        null == ET || ET.add(TI)
-      } catch (eI) {}
-      return TI
+        null == uJ || uJ.add(Gs)
+      } catch (Ys) {}
+      return Gs
     }
 
-    function ST(II, RI) {
-      return II.nodeType === RI.nodeType && (II.nodeType !== II.ELEMENT_NODE || II.tagName.toUpperCase() === RI.tagName)
+    function SJ(ss, ds) {
+      return ss.nodeType === ds.nodeType && (ss.nodeType !== ss.ELEMENT_NODE || ss.tagName.toUpperCase() === ds.tagName)
     }
 
-    function HT(II, RI, sI, WI) {
-      const QI = sI.getId(II),
-        TI = WI.getId(RI);
-      return -1 !== QI && QI === TI && ST(II, RI)
+    function bJ(ss, ds, xs, fs) {
+      const Bs = xs.getId(ss),
+        Gs = fs.getId(ds);
+      return -1 !== Bs && Bs === Gs && SJ(ss, ds)
     }
-    class pT extends WT {
-      constructor(II) {
-        super(), MW(this, "UNSERIALIZED_STARTING_ID", -2), MW(this, "_unserializedId", this.UNSERIALIZED_STARTING_ID), MW(this, "mirror", new VT), MW(this, "scrollData", null), II && (this.mirror = II)
+    class WJ extends GJ {
+      constructor(ss) {
+        super(), rx(this, "UNSERIALIZED_STARTING_ID", -2), rx(this, "_unserializedId", this.UNSERIALIZED_STARTING_ID), rx(this, "mirror", new oJ), rx(this, "scrollData", null), ss && (this.mirror = ss)
       }
       get unserializedId() {
         return this._unserializedId--
       }
-      createDocument(II, RI, sI) {
-        return new pT
+      createDocument(ss, ds, xs) {
+        return new WJ
       }
-      createDocumentType(II, RI, sI) {
-        const WI = new vT(II, RI, sI);
-        return WI.ownerDocument = this, WI
+      createDocumentType(ss, ds, xs) {
+        const fs = new cJ(ss, ds, xs);
+        return fs.ownerDocument = this, fs
       }
-      createElement(II) {
-        const RI = II.toUpperCase();
-        let sI;
-        switch (RI) {
+      createElement(ss) {
+        const ds = ss.toUpperCase();
+        let xs;
+        switch (ds) {
           case "AUDIO":
           case "VIDEO":
-            sI = new rT(RI);
+            xs = new vJ(ds);
             break;
           case "IFRAME":
-            sI = new ZT(RI, this.mirror);
+            xs = new ZJ(ds, this.mirror);
             break;
           case "CANVAS":
-            sI = new jT(RI);
+            xs = new TJ(ds);
             break;
           case "STYLE":
-            sI = new nT(RI);
+            xs = new yJ(ds);
             break;
           case "DIALOG":
-            sI = new dT(RI);
+            xs = new UJ(ds);
             break;
           default:
-            sI = new KT(RI)
+            xs = new HJ(ds)
         }
-        return sI.ownerDocument = this, sI
+        return xs.ownerDocument = this, xs
       }
-      createComment(II) {
-        const RI = new CT(II);
-        return RI.ownerDocument = this, RI
+      createComment(ss) {
+        const ds = new AJ(ss);
+        return ds.ownerDocument = this, ds
       }
-      createCDATASection(II) {
-        const RI = new FT(II);
-        return RI.ownerDocument = this, RI
+      createCDATASection(ss) {
+        const ds = new zJ(ss);
+        return ds.ownerDocument = this, ds
       }
-      createTextNode(II) {
-        const RI = new LT(II);
-        return RI.ownerDocument = this, RI
+      createTextNode(ss) {
+        const ds = new CJ(ss);
+        return ds.ownerDocument = this, ds
       }
       destroyTree() {
         this.firstChild = null, this.lastChild = null, this.mirror.reset()
@@ -6624,538 +6625,538 @@ export const modules = {
         super.open(), this._unserializedId = this.UNSERIALIZED_STARTING_ID
       }
     }
-    const vT = QT;
-    class KT extends TT {
+    const cJ = YJ;
+    class HJ extends XJ {
       constructor() {
-        super(...arguments), MW(this, "inputData", null), MW(this, "scrollData", null)
+        super(...arguments), rx(this, "inputData", null), rx(this, "scrollData", null)
       }
     }
-    class rT extends eT {}
-    class dT extends gT {}
-    class jT extends KT {
+    class vJ extends rJ {}
+    class UJ extends EJ {}
+    class TJ extends HJ {
       constructor() {
-        super(...arguments), MW(this, "rr_dataURL", null), MW(this, "canvasMutations", [])
+        super(...arguments), rx(this, "rr_dataURL", null), rx(this, "canvasMutations", [])
       }
       getContext() {
         return null
       }
     }
-    class nT extends KT {
+    class yJ extends HJ {
       constructor() {
-        super(...arguments), MW(this, "rules", [])
+        super(...arguments), rx(this, "rules", [])
       }
     }
-    class ZT extends KT {
-      constructor(II, RI) {
-        super(II), MW(this, "contentDocument", new pT), this.contentDocument.mirror = RI
+    class ZJ extends HJ {
+      constructor(ss, ds) {
+        super(ss), rx(this, "contentDocument", new WJ), this.contentDocument.mirror = ds
       }
     }
-    const LT = MT,
-      CT = OT,
-      FT = lT;
+    const CJ = qJ,
+      AJ = NJ,
+      zJ = KJ;
 
-    function iT(II, RI, sI, WI) {
-      let QI;
-      switch (II.nodeType) {
-        case qT.DOCUMENT_NODE:
-          WI && "IFRAME" === WI.nodeName ? QI = WI.contentDocument : (QI = RI, QI.compatMode = II.compatMode);
+    function aJ(ss, ds, xs, fs) {
+      let Bs;
+      switch (ss.nodeType) {
+        case iJ.DOCUMENT_NODE:
+          fs && "IFRAME" === fs.nodeName ? Bs = fs.contentDocument : (Bs = ds, Bs.compatMode = ss.compatMode);
           break;
-        case qT.DOCUMENT_TYPE_NODE: {
-          const sI = II;
-          QI = RI.createDocumentType(sI.name, sI.publicId, sI.systemId);
+        case iJ.DOCUMENT_TYPE_NODE: {
+          const xs = ss;
+          Bs = ds.createDocumentType(xs.name, xs.publicId, xs.systemId);
           break
         }
-        case qT.ELEMENT_NODE: {
-          const sI = II,
-            WI = (TI = sI) instanceof HTMLFormElement ? "FORM" : TI.tagName.toUpperCase();
-          QI = RI.createElement(WI);
-          const eI = QI;
+        case iJ.ELEMENT_NODE: {
+          const xs = ss,
+            fs = (Gs = xs) instanceof HTMLFormElement ? "FORM" : Gs.tagName.toUpperCase();
+          Bs = ds.createElement(fs);
+          const Ys = Bs;
           for (const {
-              name: II,
-              value: RI
+              name: ss,
+              value: ds
             }
-            of Array.from(sI.attributes)) eI.attributes[II] = RI;
-          sI.scrollLeft && (eI.scrollLeft = sI.scrollLeft), sI.scrollTop && (eI.scrollTop = sI.scrollTop);
+            of Array.from(xs.attributes)) Ys.attributes[ss] = ds;
+          xs.scrollLeft && (Ys.scrollLeft = xs.scrollLeft), xs.scrollTop && (Ys.scrollTop = xs.scrollTop);
           break
         }
-        case qT.TEXT_NODE:
-          QI = RI.createTextNode(II.textContent || "");
+        case iJ.TEXT_NODE:
+          Bs = ds.createTextNode(ss.textContent || "");
           break;
-        case qT.CDATA_SECTION_NODE:
-          QI = RI.createCDATASection(II.data);
+        case iJ.CDATA_SECTION_NODE:
+          Bs = ds.createCDATASection(ss.data);
           break;
-        case qT.COMMENT_NODE:
-          QI = RI.createComment(II.textContent || "");
+        case iJ.COMMENT_NODE:
+          Bs = ds.createComment(ss.textContent || "");
           break;
-        case qT.DOCUMENT_FRAGMENT_NODE:
-          QI = WI.attachShadow({
+        case iJ.DOCUMENT_FRAGMENT_NODE:
+          Bs = fs.attachShadow({
             mode: "open"
           });
           break;
         default:
           return null
       }
-      var TI;
-      let eI = sI.getMeta(II);
-      return RI instanceof pT && (eI || (eI = DT(QI, RI.unserializedId), sI.add(II, eI)), RI.mirror.add(QI, {
-        ...eI
-      })), QI
+      var Gs;
+      let Ys = xs.getMeta(ss);
+      return ds instanceof WJ && (Ys || (Ys = mJ(Bs, ds.unserializedId), xs.add(ss, Ys)), ds.mirror.add(Bs, {
+        ...Ys
+      })), Bs
     }
 
-    function mT(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new AW,
-        sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new pT;
-      return function II(WI, QI) {
-        const TI = iT(WI, sI, RI, QI);
-        if (null !== TI)
-          if ("IFRAME" !== (null == QI ? void 0 : QI.nodeName) && WI.nodeType !== qT.DOCUMENT_FRAGMENT_NODE && (null == QI || QI.appendChild(TI), TI.parentNode = QI, TI.parentElement = QI), "IFRAME" === WI.nodeName) {
-            const RI = WI.contentDocument;
-            RI && II(RI, TI)
-          } else WI.nodeType !== qT.DOCUMENT_NODE && WI.nodeType !== qT.ELEMENT_NODE && WI.nodeType !== qT.DOCUMENT_FRAGMENT_NODE || (WI.nodeType === qT.ELEMENT_NODE && WI.shadowRoot && II(WI.shadowRoot, TI), WI.childNodes.forEach((RI => II(RI, TI))))
-      }(II, null), sI
+    function lJ(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Nx,
+        xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new WJ;
+      return function ss(fs, Bs) {
+        const Gs = aJ(fs, xs, ds, Bs);
+        if (null !== Gs)
+          if ("IFRAME" !== (null == Bs ? void 0 : Bs.nodeName) && fs.nodeType !== iJ.DOCUMENT_FRAGMENT_NODE && (null == Bs || Bs.appendChild(Gs), Gs.parentNode = Bs, Gs.parentElement = Bs), "IFRAME" === fs.nodeName) {
+            const ds = fs.contentDocument;
+            ds && ss(ds, Gs)
+          } else fs.nodeType !== iJ.DOCUMENT_NODE && fs.nodeType !== iJ.ELEMENT_NODE && fs.nodeType !== iJ.DOCUMENT_FRAGMENT_NODE || (fs.nodeType === iJ.ELEMENT_NODE && fs.shadowRoot && ss(fs.shadowRoot, Gs), fs.childNodes.forEach((ds => ss(ds, Gs))))
+      }(ss, null), xs
     }
-    class VT {
+    class oJ {
       constructor() {
-        MW(this, "idNodeMap", new Map), MW(this, "nodeMetaMap", new WeakMap)
+        rx(this, "idNodeMap", new Map), rx(this, "nodeMetaMap", new WeakMap)
       }
-      getId(II) {
-        var RI;
-        if (!II) return -1;
-        return (null == (RI = this.getMeta(II)) ? void 0 : RI.id) ?? -1
+      getId(ss) {
+        var ds;
+        if (!ss) return -1;
+        return (null == (ds = this.getMeta(ss)) ? void 0 : ds.id) ?? -1
       }
-      mTI(II) {
-        return this.idNodeMap.get(II) || null
+      dGs(ss) {
+        return this.idNodeMap.get(ss) || null
       }
       getIds() {
         return Array.from(this.idNodeMap.keys())
       }
-      getMeta(II) {
-        return this.nodeMetaMap.get(II) || null
+      getMeta(ss) {
+        return this.nodeMetaMap.get(ss) || null
       }
-      removeNodeFromMap(II) {
-        const RI = this.getId(II);
-        this.idNodeMap.delete(RI), II.childNodes && II.childNodes.forEach((II => this.removeNodeFromMap(II)))
+      removeNodeFromMap(ss) {
+        const ds = this.getId(ss);
+        this.idNodeMap.delete(ds), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
       }
-      has(II) {
-        return this.idNodeMap.has(II)
+      has(ss) {
+        return this.idNodeMap.has(ss)
       }
-      hasNode(II) {
-        return this.nodeMetaMap.has(II)
+      hasNode(ss) {
+        return this.nodeMetaMap.has(ss)
       }
-      add(II, RI) {
-        const sI = RI.id;
-        this.idNodeMap.set(sI, II), this.nodeMetaMap.set(II, RI)
+      add(ss, ds) {
+        const xs = ds.id;
+        this.idNodeMap.set(xs, ss), this.nodeMetaMap.set(ss, ds)
       }
-      replace(II, RI) {
-        const sI = this.mTI(II);
-        if (sI) {
-          const II = this.nodeMetaMap.get(sI);
-          II && this.nodeMetaMap.set(RI, II)
+      replace(ss, ds) {
+        const xs = this.dGs(ss);
+        if (xs) {
+          const ss = this.nodeMetaMap.get(xs);
+          ss && this.nodeMetaMap.set(ds, ss)
         }
-        this.idNodeMap.set(II, RI)
+        this.idNodeMap.set(ss, ds)
       }
       reset() {
         this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
       }
     }
 
-    function DT(II, RI) {
-      switch (II.RRNodeType) {
-        case aQ.Document:
+    function mJ(ss, ds) {
+      switch (ss.RRNodeType) {
+        case Df.Document:
           return {
-            id: RI, type: II.RRNodeType, childNodes: []
+            id: ds, type: ss.RRNodeType, childNodes: []
           };
-        case aQ.DocumentType: {
-          const sI = II;
+        case Df.DocumentType: {
+          const xs = ss;
           return {
-            id: RI,
-            type: II.RRNodeType,
-            name: sI.name,
-            publicId: sI.publicId,
-            systemId: sI.systemId
+            id: ds,
+            type: ss.RRNodeType,
+            name: xs.name,
+            publicId: xs.publicId,
+            systemId: xs.systemId
           }
         }
-        case aQ.Element:
+        case Df.Element:
           return {
-            id: RI, type: II.RRNodeType, tagName: II.tagName.toLowerCase(), attributes: {}, childNodes: []
+            id: ds, type: ss.RRNodeType, tagName: ss.tagName.toLowerCase(), attributes: {}, childNodes: []
           };
-        case aQ.Text:
-        case aQ.Comment:
+        case Df.Text:
+        case Df.Comment:
           return {
-            id: RI, type: II.RRNodeType, textContent: II.textContent || ""
+            id: ds, type: ss.RRNodeType, textContent: ss.textContent || ""
           };
-        case aQ.CDATA:
+        case Df.CDATA:
           return {
-            id: RI, type: II.RRNodeType, textContent: ""
+            id: ds, type: ss.RRNodeType, textContent: ""
           }
       }
     }
-    const BT = {
+    const IJ = {
         Node: ["childNodes", "parentNode", "parentElement", "textContent", "ownerDocument", "firstChild", "lastChild", "nextSibling", "previousSibling"],
         ShadowRoot: ["host", "styleSheets"],
         Element: ["shadowRoot", "querySelector", "querySelectorAll"],
         MutationObserver: []
       },
-      tT = {
+      QJ = {
         Node: ["contains", "getRootNode"],
         ShadowRoot: ["getSelection"],
         Element: [],
         MutationObserver: ["constructor"]
       },
-      fT = {},
-      YT = {};
+      kJ = {},
+      PJ = {};
 
-    function UT(II) {
-      if (fT[II]) return fT[II];
-      const RI = globalThis[II],
-        sI = RI.prototype,
-        WI = II in BT ? BT[II] : void 0,
-        QI = Boolean(WI && WI.every((II => {
-          var RI, WI;
-          return Boolean(null == (WI = null == (RI = Object.getOwnPropertyDescriptor(sI, II)) ? void 0 : RI.get) ? void 0 : WI.toString().includes("[native code]"))
+    function nJ(ss) {
+      if (kJ[ss]) return kJ[ss];
+      const ds = globalThis[ss],
+        xs = ds.prototype,
+        fs = ss in IJ ? IJ[ss] : void 0,
+        Bs = Boolean(fs && fs.every((ss => {
+          var ds, fs;
+          return Boolean(null == (fs = null == (ds = Object.getOwnPropertyDescriptor(xs, ss)) ? void 0 : ds.get) ? void 0 : fs.toString().includes("[native code]"))
         }))),
-        TI = II in tT ? tT[II] : void 0,
-        eI = Boolean(TI && TI.every((II => {
-          var RI;
-          return "function" === typeof sI[II] && (null == (RI = sI[II]) ? void 0 : RI.toString().includes("[native code]"))
+        Gs = ss in QJ ? QJ[ss] : void 0,
+        Ys = Boolean(Gs && Gs.every((ss => {
+          var ds;
+          return "function" === typeof xs[ss] && (null == (ds = xs[ss]) ? void 0 : ds.toString().includes("[native code]"))
         })));
-      if (QI && eI && !globalThis.Zone) return fT[II] = RI.prototype, RI.prototype;
+      if (Bs && Ys && !globalThis.Zone) return kJ[ss] = ds.prototype, ds.prototype;
       try {
-        const WI = document.createElement("iframe");
-        WI.style.display = "none", document.body.appendChild(WI);
-        const QI = WI.contentWindow;
-        if (!QI) return RI.prototype;
-        const TI = QI[II].prototype;
-        if (!TI) return WI.remove(), sI;
-        const eI = navigator.userAgent;
-        return eI.includes("Safari") && !eI.includes("Chrome") ? (WI.classList.add("rr-block"), WI.setAttribute("__rrwebUntaintedMutationObserver", ""), YT[II] = () => WI.remove()) : WI.remove(), fT[II] = TI
+        const fs = document.createElement("iframe");
+        fs.style.display = "none", document.body.appendChild(fs);
+        const Bs = fs.contentWindow;
+        if (!Bs) return ds.prototype;
+        const Gs = Bs[ss].prototype;
+        if (!Gs) return fs.remove(), xs;
+        const Ys = navigator.userAgent;
+        return Ys.includes("Safari") && !Ys.includes("Chrome") ? (fs.classList.add("rr-block"), fs.setAttribute("__rrwebUntaintedMutationObserver", ""), PJ[ss] = () => fs.remove()) : fs.remove(), kJ[ss] = Gs
       } catch {
-        return sI
+        return xs
       }
     }
-    const GT = {};
+    const MJ = {};
 
-    function uT(II, RI, sI) {
-      var WI, QI;
-      const TI = null == (WI = GT[II]) ? void 0 : WI[sI];
-      if (TI) return TI.call(RI);
-      const eI = UT(II),
-        gI = null == (QI = Object.getOwnPropertyDescriptor(eI, sI)) ? void 0 : QI.get;
-      return gI ? ((GT[II] || (GT[II] = {}))[sI] = gI, gI.call(RI)) : RI[sI]
+    function tJ(ss, ds, xs) {
+      var fs, Bs;
+      const Gs = null == (fs = MJ[ss]) ? void 0 : fs[xs];
+      if (Gs) return Gs.call(ds);
+      const Ys = nJ(ss),
+        Xs = null == (Bs = Object.getOwnPropertyDescriptor(Ys, xs)) ? void 0 : Bs.get;
+      return Xs ? ((MJ[ss] || (MJ[ss] = {}))[xs] = Xs, Xs.call(ds)) : ds[xs]
     }
-    const NT = {};
+    const hJ = {};
 
-    function aT(II, RI, sI) {
-      const WI = `${II}.${String(sI)}`;
-      if (NT[WI]) return NT[WI].bind(RI);
-      const QI = UT(II)[sI];
-      return "function" !== typeof QI ? RI[sI] : (NT[WI] = QI, QI.bind(RI))
+    function DJ(ss, ds, xs) {
+      const fs = `${ss}.${String(xs)}`;
+      if (hJ[fs]) return hJ[fs].bind(ds);
+      const Bs = nJ(ss)[xs];
+      return "function" !== typeof Bs ? ds[xs] : (hJ[fs] = Bs, Bs.bind(ds))
     }
 
-    function oT() {
-      return [UT("MutationObserver").constructor, YT.MutationObserver ?? (() => {})]
+    function sB() {
+      return [nJ("MutationObserver").constructor, PJ.MutationObserver ?? (() => {})]
     }
-    let PT = Date.now;
+    let jB = Date.now;
 
-    function yT(II, RI, sI) {
+    function dB(ss, ds, xs) {
       try {
-        if (!(RI in II)) return () => {};
-        const WI = II[RI],
-          QI = sI(WI);
-        return "function" === typeof QI && (QI.prototype = QI.prototype || {}, Object.defineProperties(QI, {
+        if (!(ds in ss)) return () => {};
+        const fs = ss[ds],
+          Bs = xs(fs);
+        return "function" === typeof Bs && (Bs.prototype = Bs.prototype || {}, Object.defineProperties(Bs, {
           __rrweb_original__: {
             enumerable: !1,
-            value: WI
+            value: fs
           }
-        })), II[RI] = QI, () => {
-          II[RI] = WI
+        })), ss[ds] = Bs, () => {
+          ss[ds] = fs
         }
       } catch {
         return () => {}
       }
     }
-    /[1-9][0-9]{12}/.test(Date.now().toString()) || (PT = () => (new Date).getTime());
-    const hT = {
-      ownerDocument: function(II) {
-        return uT("Node", II, "ownerDocument")
+    /[1-9][0-9]{12}/.test(Date.now().toString()) || (jB = () => (new Date).getTime());
+    const xB = {
+      ownerDocument: function(ss) {
+        return tJ("Node", ss, "ownerDocument")
       },
-      childNodes: function(II) {
-        return uT("Node", II, "childNodes")
+      childNodes: function(ss) {
+        return tJ("Node", ss, "childNodes")
       },
-      parentNode: function(II) {
-        return uT("Node", II, "parentNode")
+      parentNode: function(ss) {
+        return tJ("Node", ss, "parentNode")
       },
-      parentElement: function(II) {
-        return uT("Node", II, "parentElement")
+      parentElement: function(ss) {
+        return tJ("Node", ss, "parentElement")
       },
-      textContent: function(II) {
-        return uT("Node", II, "textContent")
+      textContent: function(ss) {
+        return tJ("Node", ss, "textContent")
       },
-      firstChild: function(II) {
-        return uT("Node", II, "firstChild")
+      firstChild: function(ss) {
+        return tJ("Node", ss, "firstChild")
       },
-      lastChild: function(II) {
-        return uT("Node", II, "lastChild")
+      lastChild: function(ss) {
+        return tJ("Node", ss, "lastChild")
       },
-      nextSibling: function(II) {
-        return uT("Node", II, "nextSibling")
+      nextSibling: function(ss) {
+        return tJ("Node", ss, "nextSibling")
       },
-      previousSibling: function(II) {
-        return uT("Node", II, "previousSibling")
+      previousSibling: function(ss) {
+        return tJ("Node", ss, "previousSibling")
       },
-      contains: function(II, RI) {
-        return aT("Node", II, "contains")(RI)
+      contains: function(ss, ds) {
+        return DJ("Node", ss, "contains")(ds)
       },
-      getRootNode: function(II) {
-        return aT("Node", II, "getRootNode")()
+      getRootNode: function(ss) {
+        return DJ("Node", ss, "getRootNode")()
       },
-      host: function(II) {
-        return II && "host" in II ? uT("ShadowRoot", II, "host") : null
+      host: function(ss) {
+        return ss && "host" in ss ? tJ("ShadowRoot", ss, "host") : null
       },
-      styleSheets: function(II) {
-        return II.styleSheets
+      styleSheets: function(ss) {
+        return ss.styleSheets
       },
-      shadowRoot: function(II) {
-        return II && "shadowRoot" in II ? uT("Element", II, "shadowRoot") : null
+      shadowRoot: function(ss) {
+        return ss && "shadowRoot" in ss ? tJ("Element", ss, "shadowRoot") : null
       },
-      querySelector: function(II, RI) {
-        return uT("Element", II, "querySelector")(RI)
+      querySelector: function(ss, ds) {
+        return tJ("Element", ss, "querySelector")(ds)
       },
-      querySelectorAll: function(II, RI) {
-        return uT("Element", II, "querySelectorAll")(RI)
+      querySelectorAll: function(ss, ds) {
+        return tJ("Element", ss, "querySelectorAll")(ds)
       },
-      nowTimestamp: PT,
-      mutationObserverCtor: oT,
-      patch: yT
+      nowTimestamp: jB,
+      mutationObserverCtor: sB,
+      patch: dB
     };
 
-    function Ie(II, RI) {
-      let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
-      const WI = {
+    function fB(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
+      const fs = {
         capture: !0,
         passive: !0
       };
-      return sI.addEventListener(II, RI, WI), () => sI.removeEventListener(II, RI, WI)
+      return xs.addEventListener(ss, ds, fs), () => xs.removeEventListener(ss, ds, fs)
     }
-    const Re = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.";
-    let se = {
+    const JB = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.";
+    let BB = {
       map: {},
-      getId: () => (console.error(Re), -1),
-      mTI: () => (console.error(Re), null),
+      getId: () => (console.error(JB), -1),
+      dGs: () => (console.error(JB), null),
       removeNodeFromMap() {
-        console.error(Re)
+        console.error(JB)
       },
-      has: () => (console.error(Re), !1),
+      has: () => (console.error(JB), !1),
       reset() {
-        console.error(Re)
+        console.error(JB)
       }
     };
 
-    function We(II, RI) {
-      let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        WI = null,
-        QI = 0;
+    function GB(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        fs = null,
+        Bs = 0;
       return function() {
-        for (var TI = arguments.length, eI = new Array(TI), gI = 0; gI < TI; gI++) eI[gI] = arguments[gI];
-        const MI = Date.now();
-        QI || !1 !== sI.leading || (QI = MI);
-        const OI = RI - (MI - QI),
-          lI = this;
-        OI <= 0 || OI > RI ? (WI && (clearTimeout(WI), WI = null), QI = MI, II.apply(lI, eI)) : WI || !1 === sI.trailing || (WI = setTimeout((() => {
-          QI = !1 === sI.leading ? 0 : Date.now(), WI = null, II.apply(lI, eI)
-        }), OI))
+        for (var Gs = arguments.length, Ys = new Array(Gs), Xs = 0; Xs < Gs; Xs++) Ys[Xs] = arguments[Xs];
+        const rs = Date.now();
+        Bs || !1 !== xs.leading || (Bs = rs);
+        const Es = ds - (rs - Bs),
+          qs = this;
+        Es <= 0 || Es > ds ? (fs && (clearTimeout(fs), fs = null), Bs = rs, ss.apply(qs, Ys)) : fs || !1 === xs.trailing || (fs = setTimeout((() => {
+          Bs = !1 === xs.leading ? 0 : Date.now(), fs = null, ss.apply(qs, Ys)
+        }), Es))
       }
     }
 
-    function Qe(II, RI, sI, WI) {
-      let QI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
-      const TI = QI.Object.getOwnPropertyDescriptor(II, RI);
-      return QI.Object.defineProperty(II, RI, WI ? sI : {
-        set(II) {
+    function YB(ss, ds, xs, fs) {
+      let Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
+      const Gs = Bs.Object.getOwnPropertyDescriptor(ss, ds);
+      return Bs.Object.defineProperty(ss, ds, fs ? xs : {
+        set(ss) {
           setTimeout((() => {
-            sI.set.call(this, II)
-          }), 0), TI && TI.set && TI.set.call(this, II)
+            xs.set.call(this, ss)
+          }), 0), Gs && Gs.set && Gs.set.call(this, ss)
         }
-      }), () => Qe(II, RI, TI || {}, !0)
+      }), () => YB(ss, ds, Gs || {}, !0)
     }
 
-    function Te(II) {
-      var RI, sI, WI, QI;
-      const TI = II.document;
+    function XB(ss) {
+      var ds, xs, fs, Bs;
+      const Gs = ss.document;
       return {
-        left: TI.scrollingElement ? TI.scrollingElement.scrollLeft : void 0 !== II.pageXOffset ? II.pageXOffset : TI.documentElement.scrollLeft || (null == TI ? void 0 : TI.body) && (null == (RI = hT.parentElement(TI.body)) ? void 0 : RI.scrollLeft) || (null == (sI = null == TI ? void 0 : TI.body) ? void 0 : sI.scrollLeft) || 0,
-        top: TI.scrollingElement ? TI.scrollingElement.scrollTop : void 0 !== II.pageYOffset ? II.pageYOffset : (null == TI ? void 0 : TI.documentElement.scrollTop) || (null == TI ? void 0 : TI.body) && (null == (WI = hT.parentElement(TI.body)) ? void 0 : WI.scrollTop) || (null == (QI = null == TI ? void 0 : TI.body) ? void 0 : QI.scrollTop) || 0
+        left: Gs.scrollingElement ? Gs.scrollingElement.scrollLeft : void 0 !== ss.pageXOffset ? ss.pageXOffset : Gs.documentElement.scrollLeft || (null == Gs ? void 0 : Gs.body) && (null == (ds = xB.parentElement(Gs.body)) ? void 0 : ds.scrollLeft) || (null == (xs = null == Gs ? void 0 : Gs.body) ? void 0 : xs.scrollLeft) || 0,
+        top: Gs.scrollingElement ? Gs.scrollingElement.scrollTop : void 0 !== ss.pageYOffset ? ss.pageYOffset : (null == Gs ? void 0 : Gs.documentElement.scrollTop) || (null == Gs ? void 0 : Gs.body) && (null == (fs = xB.parentElement(Gs.body)) ? void 0 : fs.scrollTop) || (null == (Bs = null == Gs ? void 0 : Gs.body) ? void 0 : Bs.scrollTop) || 0
       }
     }
 
-    function ee() {
+    function rB() {
       return window.innerHeight || document.documentElement && document.documentElement.clientHeight || document.body && document.body.clientHeight
     }
 
-    function ge() {
+    function EB() {
       return window.innerWidth || document.documentElement && document.documentElement.clientWidth || document.body && document.body.clientWidth
     }
 
-    function Me(II) {
-      if (!II) return null;
-      return II.nodeType === II.ELEMENT_NODE ? II : hT.parentElement(II)
+    function qB(ss) {
+      if (!ss) return null;
+      return ss.nodeType === ss.ELEMENT_NODE ? ss : xB.parentElement(ss)
     }
 
-    function Oe(II, RI, sI, WI) {
-      if (!II) return !1;
-      const QI = Me(II);
-      if (!QI) return !1;
+    function NB(ss, ds, xs, fs) {
+      if (!ss) return !1;
+      const Bs = qB(ss);
+      if (!Bs) return !1;
       try {
-        if ("string" === typeof RI) {
-          if (QI.classList.contains(RI)) return !0;
-          if (WI && null !== QI.closest("." + RI)) return !0
-        } else if (WR(QI, RI, WI)) return !0
-      } catch (TI) {}
-      if (sI) {
-        if (QI.matches(sI)) return !0;
-        if (WI && null !== QI.closest(sI)) return !0
+        if ("string" === typeof ds) {
+          if (Bs.classList.contains(ds)) return !0;
+          if (fs && null !== Bs.closest("." + ds)) return !0
+        } else if (Jj(Bs, ds, fs)) return !0
+      } catch (Gs) {}
+      if (xs) {
+        if (Bs.matches(xs)) return !0;
+        if (fs && null !== Bs.closest(xs)) return !0
       }
       return !1
     }
 
-    function le(II, RI) {
-      return -1 !== RI.getId(II)
+    function KB(ss, ds) {
+      return -1 !== ds.getId(ss)
     }
 
-    function Ae(II, RI, sI) {
-      return !("TITLE" !== II.tagName || !sI.headTitleMutations) || -2 === RI.getId(II)
+    function wB(ss, ds, xs) {
+      return !("TITLE" !== ss.tagName || !xs.headTitleMutations) || -2 === ds.getId(ss)
     }
 
-    function ce(II, RI) {
-      if (xI(II)) return !1;
-      const sI = RI.getId(II);
-      if (!RI.has(sI)) return !0;
-      const WI = hT.parentNode(II);
-      return (!WI || WI.nodeType !== II.DOCUMENT_NODE) && (!WI || ce(WI, RI))
+    function LB(ss, ds) {
+      if (gs(ss)) return !1;
+      const xs = ds.getId(ss);
+      if (!ds.has(xs)) return !0;
+      const fs = xB.parentNode(ss);
+      return (!fs || fs.nodeType !== ss.DOCUMENT_NODE) && (!fs || LB(fs, ds))
     }
 
-    function ze(II) {
-      return Boolean(II.changedTouches)
+    function VB(ss) {
+      return Boolean(ss.changedTouches)
     }
 
-    function Je() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      "NodeList" in II && !II.NodeList.prototype.forEach && (II.NodeList.prototype.forEach = Array.prototype.forEach), "DOMTokenList" in II && !II.DOMTokenList.prototype.forEach && (II.DOMTokenList.prototype.forEach = Array.prototype.forEach)
+    function FB() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      "NodeList" in ss && !ss.NodeList.prototype.forEach && (ss.NodeList.prototype.forEach = Array.prototype.forEach), "DOMTokenList" in ss && !ss.DOMTokenList.prototype.forEach && (ss.DOMTokenList.prototype.forEach = Array.prototype.forEach)
     }
 
-    function qe(II) {
-      const RI = {},
-        sI = (II, sI) => {
-          const WI = {
-            value: II,
-            parent: sI,
+    function iB(ss) {
+      const ds = {},
+        xs = (ss, xs) => {
+          const fs = {
+            value: ss,
+            parent: xs,
             children: []
           };
-          return RI[II.node.id] = WI, WI
+          return ds[ss.node.id] = fs, fs
         },
-        WI = [];
-      for (const QI of II) {
+        fs = [];
+      for (const Bs of ss) {
         const {
-          nextId: II,
-          parentId: TI
-        } = QI;
-        if (II && II in RI) {
-          const TI = RI[II];
-          if (TI.parent) {
-            const II = TI.parent.children.indexOf(TI);
-            TI.parent.children.splice(II, 0, sI(QI, TI.parent))
+          nextId: ss,
+          parentId: Gs
+        } = Bs;
+        if (ss && ss in ds) {
+          const Gs = ds[ss];
+          if (Gs.parent) {
+            const ss = Gs.parent.children.indexOf(Gs);
+            Gs.parent.children.splice(ss, 0, xs(Bs, Gs.parent))
           } else {
-            const II = WI.indexOf(TI);
-            WI.splice(II, 0, sI(QI, null))
+            const ss = fs.indexOf(Gs);
+            fs.splice(ss, 0, xs(Bs, null))
           }
-        } else if (TI in RI) {
-          const II = RI[TI];
-          II.children.push(sI(QI, II))
-        } else WI.push(sI(QI, null))
+        } else if (Gs in ds) {
+          const ss = ds[Gs];
+          ss.children.push(xs(Bs, ss))
+        } else fs.push(xs(Bs, null))
       }
-      return WI
+      return fs
     }
 
-    function Xe(II, RI) {
-      RI(II.value);
-      for (let sI = II.children.length - 1; sI >= 0; sI--) Xe(II.children[sI], RI)
+    function OB(ss, ds) {
+      ds(ss.value);
+      for (let xs = ss.children.length - 1; xs >= 0; xs--) OB(ss.children[xs], ds)
     }
 
-    function we(II, RI) {
-      return Boolean("IFRAME" === II.nodeName && RI.getMeta(II))
+    function pB(ss, ds) {
+      return Boolean("IFRAME" === ss.nodeName && ds.getMeta(ss))
     }
 
-    function Ee(II, RI) {
-      return Boolean("LINK" === II.nodeName && II.nodeType === II.ELEMENT_NODE && II.getAttribute && "stylesheet" === II.getAttribute("rel") && RI.getMeta(II))
+    function uB(ss, ds) {
+      return Boolean("LINK" === ss.nodeName && ss.nodeType === ss.ELEMENT_NODE && ss.getAttribute && "stylesheet" === ss.getAttribute("rel") && ds.getMeta(ss))
     }
 
-    function ke(II, RI) {
-      var sI, WI;
-      const QI = null == (WI = null == (sI = II.ownerDocument) ? void 0 : sI.defaultView) ? void 0 : WI.frameElement;
-      if (!QI || QI === RI) return {
+    function gB(ss, ds) {
+      var xs, fs;
+      const Bs = null == (fs = null == (xs = ss.ownerDocument) ? void 0 : xs.defaultView) ? void 0 : fs.frameElement;
+      if (!Bs || Bs === ds) return {
         x: 0,
         y: 0,
         relativeScale: 1,
         absoluteScale: 1
       };
-      const TI = QI.getBoundingClientRect(),
-        eI = ke(QI, RI),
-        gI = TI.height / QI.clientHeight;
+      const Gs = Bs.getBoundingClientRect(),
+        Ys = gB(Bs, ds),
+        Xs = Gs.height / Bs.clientHeight;
       return {
-        x: TI.x * eI.relativeScale + eI.x,
-        y: TI.y * eI.relativeScale + eI.y,
-        relativeScale: gI,
-        absoluteScale: eI.absoluteScale * gI
+        x: Gs.x * Ys.relativeScale + Ys.x,
+        y: Gs.y * Ys.relativeScale + Ys.y,
+        relativeScale: Xs,
+        absoluteScale: Ys.absoluteScale * Xs
       }
     }
 
-    function be(II) {
-      return !!II && (II instanceof sT && "shadowRoot" in II ? Boolean(II.shadowRoot) : Boolean(hT.shadowRoot(II)))
+    function eB(ss) {
+      return !!ss && (ss instanceof BJ && "shadowRoot" in ss ? Boolean(ss.shadowRoot) : Boolean(xB.shadowRoot(ss)))
     }
 
-    function xe(II, RI) {
-      const sI = null == II ? void 0 : II[RI[0]];
-      return sI ? 1 === RI.length ? sI : xe(sI.cssRules, RI.slice(1)) : null
+    function RB(ss, ds) {
+      const xs = null == ss ? void 0 : ss[ds[0]];
+      return xs ? 1 === ds.length ? xs : RB(xs.cssRules, ds.slice(1)) : null
     }
 
-    function Se(II) {
-      const RI = [...II],
-        sI = RI.pop();
+    function SB(ss) {
+      const ds = [...ss],
+        xs = ds.pop();
       return {
-        positions: RI,
-        index: sI
+        positions: ds,
+        index: xs
       }
     }
 
-    function He(II) {
-      const RI = new Set,
-        sI = [];
-      for (let WI = II.length; WI--;) {
-        const QI = II[WI];
-        RI.has(QI.id) || (sI.push(QI), RI.add(QI.id))
+    function bB(ss) {
+      const ds = new Set,
+        xs = [];
+      for (let fs = ss.length; fs--;) {
+        const Bs = ss[fs];
+        ds.has(Bs.id) || (xs.push(Bs), ds.add(Bs.id))
       }
-      return sI
+      return xs
     }
-    "undefined" !== typeof window && window.Proxy && window.Reflect && (se = new Proxy(se, {
-      get: (II, RI, sI) => ("map" === RI && console.error(Re), Reflect.get(II, RI, sI))
+    "undefined" !== typeof window && window.Proxy && window.Reflect && (BB = new Proxy(BB, {
+      get: (ss, ds, xs) => ("map" === ds && console.error(JB), Reflect.get(ss, ds, xs))
     }));
-    class pe {
+    class WB {
       constructor() {
-        TI(this, "id", 1), TI(this, "styleIDMap", new WeakMap), TI(this, "idStyleMap", new Map)
+        Gs(this, "id", 1), Gs(this, "styleIDMap", new WeakMap), Gs(this, "idStyleMap", new Map)
       }
-      getId(II) {
-        return this.styleIDMap.get(II) ?? -1
+      getId(ss) {
+        return this.styleIDMap.get(ss) ?? -1
       }
-      has(II) {
-        return this.styleIDMap.has(II)
+      has(ss) {
+        return this.styleIDMap.has(ss)
       }
-      add(II, RI) {
-        if (this.has(II)) return this.getId(II);
-        let sI;
-        return sI = void 0 === RI ? this.id++ : RI, this.styleIDMap.set(II, sI), this.idStyleMap.set(sI, II), sI
+      add(ss, ds) {
+        if (this.has(ss)) return this.getId(ss);
+        let xs;
+        return xs = void 0 === ds ? this.id++ : ds, this.styleIDMap.set(ss, xs), this.idStyleMap.set(xs, ss), xs
       }
-      getStyle(II) {
-        return this.idStyleMap.get(II) || null
+      getStyle(ss) {
+        return this.idStyleMap.get(ss) || null
       }
       reset() {
         this.styleIDMap = new WeakMap, this.idStyleMap = new Map, this.id = 1
@@ -7165,96 +7166,96 @@ export const modules = {
       }
     }
 
-    function ve(II) {
-      var RI;
-      let sI = null;
-      return "getRootNode" in II && (null == (RI = hT.getRootNode(II)) ? void 0 : RI.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && hT.host(hT.getRootNode(II)) && (sI = hT.host(hT.getRootNode(II))), sI
+    function cB(ss) {
+      var ds;
+      let xs = null;
+      return "getRootNode" in ss && (null == (ds = xB.getRootNode(ss)) ? void 0 : ds.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && xB.host(xB.getRootNode(ss)) && (xs = xB.host(xB.getRootNode(ss))), xs
     }
 
-    function Ke(II) {
-      let RI, sI = II;
-      for (; RI = ve(sI);) sI = RI;
-      return sI
+    function HB(ss) {
+      let ds, xs = ss;
+      for (; ds = cB(xs);) xs = ds;
+      return xs
     }
 
-    function re(II) {
-      const RI = hT.ownerDocument(II);
-      if (!RI) return !1;
-      const sI = Ke(II);
-      return hT.contains(RI, sI)
+    function vB(ss) {
+      const ds = xB.ownerDocument(ss);
+      if (!ds) return !1;
+      const xs = HB(ss);
+      return xB.contains(ds, xs)
     }
 
-    function de(II) {
-      const RI = hT.ownerDocument(II);
-      return !!RI && (hT.contains(RI, II) || re(II))
+    function UB(ss) {
+      const ds = xB.ownerDocument(ss);
+      return !!ds && (xB.contains(ds, ss) || vB(ss))
     }
     Symbol.toStringTag;
-    var je = (II => (II[II.DomContentLoaded = 0] = "DomContentLoaded", II[II.Load = 1] = "Load", II[II.FullSnapshot = 2] = "FullSnapshot", II[II.IncrementalSnapshot = 3] = "IncrementalSnapshot", II[II.Meta = 4] = "Meta", II[II.Custom = 5] = "Custom", II[II.Plugin = 6] = "Plugin", II[II.Asset = 7] = "Asset", II))(je || {}),
-      ne = (II => (II[II.Mutation = 0] = "Mutation", II[II.MouseMove = 1] = "MouseMove", II[II.MouseInteraction = 2] = "MouseInteraction", II[II.Scroll = 3] = "Scroll", II[II.ViewportResize = 4] = "ViewportResize", II[II.Input = 5] = "Input", II[II.TouchMove = 6] = "TouchMove", II[II.MediaInteraction = 7] = "MediaInteraction", II[II.StyleSheetRule = 8] = "StyleSheetRule", II[II.CanvasMutation = 9] = "CanvasMutation", II[II.Font = 10] = "Font", II[II.Log = 11] = "Log", II[II.Drag = 12] = "Drag", II[II.StyleDeclaration = 13] = "StyleDeclaration", II[II.Selection = 14] = "Selection", II[II.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", II[II.CustomElement = 16] = "CustomElement", II))(ne || {}),
-      Ze = (II => (II[II.MouseUp = 0] = "MouseUp", II[II.MouseDown = 1] = "MouseDown", II[II.Click = 2] = "Click", II[II.ContextMenu = 3] = "ContextMenu", II[II.DblClick = 4] = "DblClick", II[II.Focus = 5] = "Focus", II[II.Blur = 6] = "Blur", II[II.TouchStart = 7] = "TouchStart", II[II.TouchMove_Departed = 8] = "TouchMove_Departed", II[II.TouchEnd = 9] = "TouchEnd", II[II.TouchCancel = 10] = "TouchCancel", II))(Ze || {}),
-      Le = (II => (II[II.Mouse = 0] = "Mouse", II[II.Pen = 1] = "Pen", II[II.Touch = 2] = "Touch", II))(Le || {}),
-      Ce = (II => (II[II["2D"] = 0] = "2D", II[II.WebGL = 1] = "WebGL", II[II.WebGL2 = 2] = "WebGL2", II))(Ce || {}),
-      Fe = (II => (II[II.Play = 0] = "Play", II[II.Pause = 1] = "Pause", II[II.Seeked = 2] = "Seeked", II[II.VolumeChange = 3] = "VolumeChange", II[II.RateChange = 4] = "RateChange", II))(Fe || {}),
-      ie = (II => (II.Start = "start", II.Pause = "pause", II.Resume = "resume", II.Resize = "resize", II.Finish = "finish", II.FullsnapshotRebuilded = "fullsnapshot-rebuilded", II.LoadStylesheetStart = "load-stylesheet-start", II.LoadStylesheetEnd = "load-stylesheet-end", II.SkipStart = "skip-start", II.SkipEnd = "skip-end", II.MouseInteraction = "mouse-interaction", II.EventCast = "event-cast", II.CustomEvent = "custom-event", II.Flush = "flush", II.StateChange = "state-change", II.PlayBack = "play-back", II.Destroy = "destroy", II))(ie || {}),
-      me = (II => (II[II.Document = 0] = "Document", II[II.DocumentType = 1] = "DocumentType", II[II.Element = 2] = "Element", II[II.Text = 3] = "Text", II[II.CDATA = 4] = "CDATA", II[II.Comment = 5] = "Comment", II))(me || {});
-    const Ve = (II, RI) => `${II}@${RI}`;
-    class De {
+    var TB = (ss => (ss[ss.DomContentLoaded = 0] = "DomContentLoaded", ss[ss.Load = 1] = "Load", ss[ss.FullSnapshot = 2] = "FullSnapshot", ss[ss.IncrementalSnapshot = 3] = "IncrementalSnapshot", ss[ss.Meta = 4] = "Meta", ss[ss.Custom = 5] = "Custom", ss[ss.Plugin = 6] = "Plugin", ss[ss.Asset = 7] = "Asset", ss))(TB || {}),
+      yB = (ss => (ss[ss.Mutation = 0] = "Mutation", ss[ss.MouseMove = 1] = "MouseMove", ss[ss.MouseInteraction = 2] = "MouseInteraction", ss[ss.Scroll = 3] = "Scroll", ss[ss.ViewportResize = 4] = "ViewportResize", ss[ss.Input = 5] = "Input", ss[ss.TouchMove = 6] = "TouchMove", ss[ss.MediaInteraction = 7] = "MediaInteraction", ss[ss.StyleSheetRule = 8] = "StyleSheetRule", ss[ss.CanvasMutation = 9] = "CanvasMutation", ss[ss.Font = 10] = "Font", ss[ss.Log = 11] = "Log", ss[ss.Drag = 12] = "Drag", ss[ss.StyleDeclaration = 13] = "StyleDeclaration", ss[ss.Selection = 14] = "Selection", ss[ss.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", ss[ss.CustomElement = 16] = "CustomElement", ss))(yB || {}),
+      ZB = (ss => (ss[ss.MouseUp = 0] = "MouseUp", ss[ss.MouseDown = 1] = "MouseDown", ss[ss.Click = 2] = "Click", ss[ss.ContextMenu = 3] = "ContextMenu", ss[ss.DblClick = 4] = "DblClick", ss[ss.Focus = 5] = "Focus", ss[ss.Blur = 6] = "Blur", ss[ss.TouchStart = 7] = "TouchStart", ss[ss.TouchMove_Departed = 8] = "TouchMove_Departed", ss[ss.TouchEnd = 9] = "TouchEnd", ss[ss.TouchCancel = 10] = "TouchCancel", ss))(ZB || {}),
+      CB = (ss => (ss[ss.Mouse = 0] = "Mouse", ss[ss.Pen = 1] = "Pen", ss[ss.Touch = 2] = "Touch", ss))(CB || {}),
+      AB = (ss => (ss[ss["2D"] = 0] = "2D", ss[ss.WebGL = 1] = "WebGL", ss[ss.WebGL2 = 2] = "WebGL2", ss))(AB || {}),
+      zB = (ss => (ss[ss.Play = 0] = "Play", ss[ss.Pause = 1] = "Pause", ss[ss.Seeked = 2] = "Seeked", ss[ss.VolumeChange = 3] = "VolumeChange", ss[ss.RateChange = 4] = "RateChange", ss))(zB || {}),
+      aB = (ss => (ss.Start = "start", ss.Pause = "pause", ss.Resume = "resume", ss.Resize = "resize", ss.Finish = "finish", ss.FullsnapshotRebuilded = "fullsnapshot-rebuilded", ss.LoadStylesheetStart = "load-stylesheet-start", ss.LoadStylesheetEnd = "load-stylesheet-end", ss.SkipStart = "skip-start", ss.SkipEnd = "skip-end", ss.MouseInteraction = "mouse-interaction", ss.EventCast = "event-cast", ss.CustomEvent = "custom-event", ss.Flush = "flush", ss.StateChange = "state-change", ss.PlayBack = "play-back", ss.Destroy = "destroy", ss))(aB || {}),
+      lB = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(lB || {});
+    const oB = (ss, ds) => `${ss}@${ds}`;
+    class mB {
       constructor() {
-        TI(this, "frozen", !1), TI(this, "locked", !1), TI(this, "texts", []), TI(this, "attributes", []), TI(this, "attributeMap", new WeakMap), TI(this, "removes", []), TI(this, "mapRemoves", []), TI(this, "movedMap", {}), TI(this, "addedSet", new Set), TI(this, "movedSet", new Set), TI(this, "droppedSet", new Set), TI(this, "removesSubTreeCache", new Set), TI(this, "mutationCb"), TI(this, "blockClass"), TI(this, "blockSelector"), TI(this, "maskTextClass"), TI(this, "maskTextSelector"), TI(this, "inlineStylesheet"), TI(this, "maskInputOptions"), TI(this, "maskTextFn"), TI(this, "maskInputFn"), TI(this, "keepIframeSrcFn"), TI(this, "recordCanvas"), TI(this, "inlineImages"), TI(this, "slimDOMOptions"), TI(this, "dataURLOptions"), TI(this, "doc"), TI(this, "mirror"), TI(this, "iframeManager"), TI(this, "stylesheetManager"), TI(this, "shadowDomManager"), TI(this, "canvasManager"), TI(this, "processedNodeManager"), TI(this, "unattachedDoc"), TI(this, "processMutations", (II => {
-          II.forEach(this.processMutation), this.emit()
-        })), TI(this, "emit", (() => {
+        Gs(this, "frozen", !1), Gs(this, "locked", !1), Gs(this, "texts", []), Gs(this, "attributes", []), Gs(this, "attributeMap", new WeakMap), Gs(this, "removes", []), Gs(this, "mapRemoves", []), Gs(this, "movedMap", {}), Gs(this, "addedSet", new Set), Gs(this, "movedSet", new Set), Gs(this, "droppedSet", new Set), Gs(this, "removesSubTreeCache", new Set), Gs(this, "mutationCb"), Gs(this, "blockClass"), Gs(this, "blockSelector"), Gs(this, "maskTextClass"), Gs(this, "maskTextSelector"), Gs(this, "inlineStylesheet"), Gs(this, "maskInputOptions"), Gs(this, "maskTextFn"), Gs(this, "maskInputFn"), Gs(this, "keepIframeSrcFn"), Gs(this, "recordCanvas"), Gs(this, "inlineImages"), Gs(this, "slimDOMOptions"), Gs(this, "dataURLOptions"), Gs(this, "doc"), Gs(this, "mirror"), Gs(this, "iframeManager"), Gs(this, "stylesheetManager"), Gs(this, "shadowDomManager"), Gs(this, "canvasManager"), Gs(this, "processedNodeManager"), Gs(this, "unattachedDoc"), Gs(this, "processMutations", (ss => {
+          ss.forEach(this.processMutation), this.emit()
+        })), Gs(this, "emit", (() => {
           if (this.frozen || this.locked) return;
-          const II = [],
-            RI = new Set;
+          const ss = [],
+            ds = new Set;
           for (; this.mapRemoves.length;) this.mirror.removeNodeFromMap(this.mapRemoves.shift());
-          for (const AI of this.movedSet) {
-            const II = hT.parentNode(AI);
-            this.removesSubTreeCache.has(II) && !this.movedSet.has(II) || this.addedSet.add(AI)
+          for (const Ns of this.movedSet) {
+            const ss = xB.parentNode(Ns);
+            this.removesSubTreeCache.has(ss) && !this.movedSet.has(ss) || this.addedSet.add(Ns)
           }
-          let sI = null,
-            WI = null,
-            QI = -1,
-            TI = null,
-            eI = !1;
-          const gI = new Set,
-            MI = this.addedSet.values();
-          let OI = MI.next();
+          let xs = null,
+            fs = null,
+            Bs = -1,
+            Gs = null,
+            Ys = !1;
+          const Xs = new Set,
+            rs = this.addedSet.values();
+          let Es = rs.next();
           for (; this.addedSet.size;) {
-            if (null !== sI && this.addedSet.has(hT.previousSibling(sI))) TI = sI, sI = hT.previousSibling(sI);
+            if (null !== xs && this.addedSet.has(xB.previousSibling(xs))) Gs = xs, xs = xB.previousSibling(xs);
             else {
-              for (this.addedSet.has(OI.value) || (OI = MI.next()), sI = OI.value; WI = hT.parentNode(sI), this.addedSet.has(WI);) sI = WI;
-              if (gI.has(WI)) WI = null;
-              else if (WI) {
-                if (de(WI) ? (eI = te(this.droppedSet, WI) || this.removesSubTreeCache.has(WI), eI && te(this.movedSet, sI) && (eI = !1)) : eI = !0, this.addedSet.has(hT.lastChild(WI))) sI = hT.lastChild(WI), TI = null;
+              for (this.addedSet.has(Es.value) || (Es = rs.next()), xs = Es.value; fs = xB.parentNode(xs), this.addedSet.has(fs);) xs = fs;
+              if (Xs.has(fs)) fs = null;
+              else if (fs) {
+                if (UB(fs) ? (Ys = QB(this.droppedSet, fs) || this.removesSubTreeCache.has(fs), Ys && QB(this.movedSet, xs) && (Ys = !1)) : Ys = !0, this.addedSet.has(xB.lastChild(fs))) xs = xB.lastChild(fs), Gs = null;
                 else
-                  for (; TI = hT.nextSibling(sI), this.addedSet.has(TI);) sI = TI;
-                if (QI = xI(WI) ? this.mirror.getId(ve(sI)) : this.mirror.getId(WI), -1 === QI && WI.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
-                  const II = hT.host(WI);
-                  QI = this.mirror.getId(II)
+                  for (; Gs = xB.nextSibling(xs), this.addedSet.has(Gs);) xs = Gs;
+                if (Bs = gs(fs) ? this.mirror.getId(cB(xs)) : this.mirror.getId(fs), -1 === Bs && fs.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
+                  const ss = xB.host(fs);
+                  Bs = this.mirror.getId(ss)
                 }
               }
             }
-            if (this.addedSet.delete(sI), !WI || -1 === QI) {
-              gI.add(sI);
+            if (this.addedSet.delete(xs), !fs || -1 === Bs) {
+              Xs.add(xs);
               continue
             }
-            if (eI) {
-              this.droppedSet.add(sI);
+            if (Ys) {
+              this.droppedSet.add(xs);
               continue
             }
-            let lI = !1;
-            if (sI.nodeType === Node.TEXT_NODE) {
-              const II = WI.tagName;
-              if ("TEXTAREA" === II) continue;
-              "STYLE" === II && RI.has(QI) && (lI = !0)
+            let qs = !1;
+            if (xs.nodeType === Node.TEXT_NODE) {
+              const ss = fs.tagName;
+              if ("TEXTAREA" === ss) continue;
+              "STYLE" === ss && ds.has(Bs) && (qs = !0)
             }
-            let AI = TI ? this.mirror.getId(TI) : null;
-            for (; - 2 === AI;) TI = TI && hT.nextSibling(TI), AI = TI && this.mirror.getId(TI);
-            if (-1 === AI) {
-              console.warn("Couldn't record new node. Couldn't find mirror id for nextSibling:", TI), sI = null;
+            let Ns = Gs ? this.mirror.getId(Gs) : null;
+            for (; - 2 === Ns;) Gs = Gs && xB.nextSibling(Gs), Ns = Gs && this.mirror.getId(Gs);
+            if (-1 === Ns) {
+              console.warn("Couldn't record new node. Couldn't find mirror id for nextSibling:", Gs), xs = null;
               continue
             }
-            const cI = MR(sI, {
+            const Ks = rj(xs, {
               doc: this.doc,
               mirror: this.mirror,
               blockClass: this.blockClass,
@@ -7271,158 +7272,158 @@ export const modules = {
               dataURLOptions: this.dataURLOptions,
               recordCanvas: this.recordCanvas,
               inlineImages: this.inlineImages,
-              onSerialize: II => {
-                we(II, this.mirror) && this.iframeManager.addIframe(II), Ee(II, this.mirror) && this.stylesheetManager.trackLinkElement(II), be(sI) && this.shadowDomManager.addShadowRoot(hT.shadowRoot(sI), this.doc)
+              onSerialize: ss => {
+                pB(ss, this.mirror) && this.iframeManager.addIframe(ss), uB(ss, this.mirror) && this.stylesheetManager.trackLinkElement(ss), eB(xs) && this.shadowDomManager.addShadowRoot(xB.shadowRoot(xs), this.doc)
               },
-              onIframeLoad: (II, RI) => {
-                this.iframeManager.attachIframe(II, RI), this.shadowDomManager.observeAttachShadow(II)
+              onIframeLoad: (ss, ds) => {
+                this.iframeManager.attachIframe(ss, ds), this.shadowDomManager.observeAttachShadow(ss)
               },
-              onStylesheetLoad: (II, RI) => {
-                this.stylesheetManager.attachLinkElement(II, RI)
+              onStylesheetLoad: (ss, ds) => {
+                this.stylesheetManager.attachLinkElement(ss, ds)
               },
-              cssCaptured: lI
+              cssCaptured: qs
             });
-            cI && (II.push({
-              parentId: QI,
-              nextId: AI,
-              node: cI
-            }), RI.add(cI.id))
+            Ks && (ss.push({
+              parentId: Bs,
+              nextId: Ns,
+              node: Ks
+            }), ds.add(Ks.id))
           }
-          const lI = {
-            texts: this.texts.map((II => {
-              const RI = II.node,
-                sI = hT.parentNode(RI);
-              return sI && "TEXTAREA" === sI.tagName && this.genTextAreaValueMutation(sI), {
-                id: this.mirror.getId(RI),
-                value: II.value
+          const qs = {
+            texts: this.texts.map((ss => {
+              const ds = ss.node,
+                xs = xB.parentNode(ds);
+              return xs && "TEXTAREA" === xs.tagName && this.genTextAreaValueMutation(xs), {
+                id: this.mirror.getId(ds),
+                value: ss.value
               }
-            })).filter((II => !RI.has(II.id))).filter((II => this.mirror.has(II.id))),
-            attributes: this.attributes.map((II => {
+            })).filter((ss => !ds.has(ss.id))).filter((ss => this.mirror.has(ss.id))),
+            attributes: this.attributes.map((ss => {
               const {
-                attributes: RI
-              } = II;
-              if ("string" === typeof RI.style) {
-                const sI = JSON.stringify(II.styleDiff),
-                  WI = JSON.stringify(II._unchangedStyles);
-                sI.length < RI.style.length && (sI + WI).split("var(").length === RI.style.split("var(").length && (RI.style = II.styleDiff)
+                attributes: ds
+              } = ss;
+              if ("string" === typeof ds.style) {
+                const xs = JSON.stringify(ss.styleDiff),
+                  fs = JSON.stringify(ss._unchangedStyles);
+                xs.length < ds.style.length && (xs + fs).split("var(").length === ds.style.split("var(").length && (ds.style = ss.styleDiff)
               }
               return {
-                id: this.mirror.getId(II.node),
-                attributes: RI
+                id: this.mirror.getId(ss.node),
+                attributes: ds
               }
-            })).filter((II => !RI.has(II.id))).filter((II => this.mirror.has(II.id))),
+            })).filter((ss => !ds.has(ss.id))).filter((ss => this.mirror.has(ss.id))),
             removes: this.removes,
-            adds: II
+            adds: ss
           };
-          (lI.texts.length || lI.attributes.length || lI.removes.length || lI.adds.length) && (this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, this.mutationCb(lI))
-        })), TI(this, "genTextAreaValueMutation", (II => {
-          let RI = this.attributeMap.get(II);
-          RI || (RI = {
-            node: II,
+          (qs.texts.length || qs.attributes.length || qs.removes.length || qs.adds.length) && (this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, this.mutationCb(qs))
+        })), Gs(this, "genTextAreaValueMutation", (ss => {
+          let ds = this.attributeMap.get(ss);
+          ds || (ds = {
+            node: ss,
             attributes: {},
             styleDiff: {},
             _unchangedStyles: {}
-          }, this.attributes.push(RI), this.attributeMap.set(II, RI));
-          const sI = Array.from(hT.childNodes(II), (II => hT.textContent(II) || "")).join("");
-          RI.attributes.value = rI({
-            element: II,
+          }, this.attributes.push(ds), this.attributeMap.set(ss, ds));
+          const xs = Array.from(xB.childNodes(ss), (ss => xB.textContent(ss) || "")).join("");
+          ds.attributes.value = cs({
+            element: ss,
             maskInputOptions: this.maskInputOptions,
-            tagName: II.tagName,
-            type: nI(II),
-            value: sI,
+            tagName: ss.tagName,
+            type: Us(ss),
+            value: xs,
             maskInputFn: this.maskInputFn
           })
-        })), TI(this, "processMutation", (II => {
-          if (!Ae(II.target, this.mirror, this.slimDOMOptions)) switch (II.type) {
+        })), Gs(this, "processMutation", (ss => {
+          if (!wB(ss.target, this.mirror, this.slimDOMOptions)) switch (ss.type) {
             case "characterData": {
-              const RI = hT.textContent(II.target);
-              Oe(II.target, this.blockClass, this.blockSelector, !1) || RI === II.oldValue || this.texts.push({
-                value: QR(II.target, this.maskTextClass, this.maskTextSelector, !0) && RI ? this.maskTextFn ? this.maskTextFn(RI, Me(II.target)) : RI.replace(/[\S]/g, "*") : RI,
-                node: II.target
+              const ds = xB.textContent(ss.target);
+              NB(ss.target, this.blockClass, this.blockSelector, !1) || ds === ss.oldValue || this.texts.push({
+                value: Bj(ss.target, this.maskTextClass, this.maskTextSelector, !0) && ds ? this.maskTextFn ? this.maskTextFn(ds, qB(ss.target)) : ds.replace(/[\S]/g, "*") : ds,
+                node: ss.target
               });
               break
             }
             case "attributes": {
-              const sI = II.target,
-                WI = dI(sI.tagName);
-              let QI = II.attributeName,
-                TI = II.target.getAttribute(QI);
-              if ("value" === QI) {
-                const II = nI(sI);
-                TI = rI({
-                  element: sI,
+              const xs = ss.target,
+                fs = Hs(xs.tagName);
+              let Bs = ss.attributeName,
+                Gs = ss.target.getAttribute(Bs);
+              if ("value" === Bs) {
+                const ss = Us(xs);
+                Gs = cs({
+                  element: xs,
                   maskInputOptions: this.maskInputOptions,
-                  tagName: sI.tagName,
-                  type: II,
-                  value: TI,
+                  tagName: xs.tagName,
+                  type: ss,
+                  value: Gs,
                   maskInputFn: this.maskInputFn
                 })
               }
-              if (Oe(II.target, this.blockClass, this.blockSelector, !1) || TI === II.oldValue) return;
-              let eI = this.attributeMap.get(II.target);
-              if ("iframe" === WI && "src" === QI && !this.keepIframeSrcFn(TI)) {
-                if (sI.contentDocument) return;
-                QI = "rr_src"
+              if (NB(ss.target, this.blockClass, this.blockSelector, !1) || Gs === ss.oldValue) return;
+              let Ys = this.attributeMap.get(ss.target);
+              if ("iframe" === fs && "src" === Bs && !this.keepIframeSrcFn(Gs)) {
+                if (xs.contentDocument) return;
+                Bs = "rr_src"
               }
-              if (eI || (eI = {
-                  node: II.target,
+              if (Ys || (Ys = {
+                  node: ss.target,
                   attributes: {},
                   styleDiff: {},
                   _unchangedStyles: {}
-                }, this.attributes.push(eI), this.attributeMap.set(II.target, eI)), "type" === QI && "input" === WI && "password" === (II.oldValue || "").toLowerCase() && sI.setAttribute("data-rr-is-password", "true"), !sR(WI, QI))
-                if (eI.attributes[QI] = RR(this.doc, WI, dI(QI), TI), "style" === QI) {
+                }, this.attributes.push(Ys), this.attributeMap.set(ss.target, Ys)), "type" === Bs && "input" === fs && "password" === (ss.oldValue || "").toLowerCase() && xs.setAttribute("data-rr-is-password", "true"), !fj(fs, Bs))
+                if (Ys.attributes[Bs] = xj(this.doc, fs, Hs(Bs), Gs), "style" === Bs) {
                   if (!this.unattachedDoc) try {
                     this.unattachedDoc = document.implementation.createHTMLDocument()
-                  } catch (RI) {
+                  } catch (ds) {
                     this.unattachedDoc = this.doc
                   }
-                  const WI = this.unattachedDoc.createElement("span");
-                  II.oldValue && WI.setAttribute("style", II.oldValue);
-                  for (const II of Array.from(sI.style)) {
-                    const RI = sI.style.getPropertyValue(II),
-                      QI = sI.style.getPropertyPriority(II);
-                    RI !== WI.style.getPropertyValue(II) || QI !== WI.style.getPropertyPriority(II) ? eI.styleDiff[II] = "" === QI ? RI : [RI, QI] : eI._unchangedStyles[II] = [RI, QI]
+                  const fs = this.unattachedDoc.createElement("span");
+                  ss.oldValue && fs.setAttribute("style", ss.oldValue);
+                  for (const ss of Array.from(xs.style)) {
+                    const ds = xs.style.getPropertyValue(ss),
+                      Bs = xs.style.getPropertyPriority(ss);
+                    ds !== fs.style.getPropertyValue(ss) || Bs !== fs.style.getPropertyPriority(ss) ? Ys.styleDiff[ss] = "" === Bs ? ds : [ds, Bs] : Ys._unchangedStyles[ss] = [ds, Bs]
                   }
-                  for (const II of Array.from(WI.style)) "" === sI.style.getPropertyValue(II) && (eI.styleDiff[II] = !1)
-                } else "open" === QI && "DIALOG" === sI.tagName && (sI.matches("dialog:modal") ? eI.attributes.rr_open_mode = "modal" : eI.attributes.rr_open_mode = "non-modal");
+                  for (const ss of Array.from(fs.style)) "" === xs.style.getPropertyValue(ss) && (Ys.styleDiff[ss] = !1)
+                } else "open" === Bs && "DIALOG" === xs.tagName && (xs.matches("dialog:modal") ? Ys.attributes.rr_open_mode = "modal" : Ys.attributes.rr_open_mode = "non-modal");
               break
             }
             case "childList":
-              if (Oe(II.target, this.blockClass, this.blockSelector, !0)) return;
-              if ("TEXTAREA" === II.target.tagName) return void this.genTextAreaValueMutation(II.target);
-              II.addedNodes.forEach((RI => this.genAdds(RI, II.target))), II.removedNodes.forEach((RI => {
-                const sI = this.mirror.getId(RI),
-                  WI = xI(II.target) ? this.mirror.getId(hT.host(II.target)) : this.mirror.getId(II.target);
-                Oe(II.target, this.blockClass, this.blockSelector, !1) || Ae(RI, this.mirror, this.slimDOMOptions) || !le(RI, this.mirror) || (this.addedSet.has(RI) ? (Be(this.addedSet, RI), this.droppedSet.add(RI)) : this.addedSet.has(II.target) && -1 === sI || ce(II.target, this.mirror) || (this.movedSet.has(RI) && this.movedMap[Ve(sI, WI)] ? Be(this.movedSet, RI) : (this.removes.push({
-                  parentId: WI,
-                  id: sI,
-                  isShadow: !(!xI(II.target) || !SI(II.target)) || void 0
-                }), function(II, RI) {
-                  const sI = [II];
-                  for (; sI.length;) {
-                    const II = sI.pop();
-                    RI.has(II) || (RI.add(II), hT.childNodes(II).forEach((II => sI.push(II))))
+              if (NB(ss.target, this.blockClass, this.blockSelector, !0)) return;
+              if ("TEXTAREA" === ss.target.tagName) return void this.genTextAreaValueMutation(ss.target);
+              ss.addedNodes.forEach((ds => this.genAdds(ds, ss.target))), ss.removedNodes.forEach((ds => {
+                const xs = this.mirror.getId(ds),
+                  fs = gs(ss.target) ? this.mirror.getId(xB.host(ss.target)) : this.mirror.getId(ss.target);
+                NB(ss.target, this.blockClass, this.blockSelector, !1) || wB(ds, this.mirror, this.slimDOMOptions) || !KB(ds, this.mirror) || (this.addedSet.has(ds) ? (IB(this.addedSet, ds), this.droppedSet.add(ds)) : this.addedSet.has(ss.target) && -1 === xs || LB(ss.target, this.mirror) || (this.movedSet.has(ds) && this.movedMap[oB(xs, fs)] ? IB(this.movedSet, ds) : (this.removes.push({
+                  parentId: fs,
+                  id: xs,
+                  isShadow: !(!gs(ss.target) || !es(ss.target)) || void 0
+                }), function(ss, ds) {
+                  const xs = [ss];
+                  for (; xs.length;) {
+                    const ss = xs.pop();
+                    ds.has(ss) || (ds.add(ss), xB.childNodes(ss).forEach((ss => xs.push(ss))))
                   }
-                }(RI, this.removesSubTreeCache))), this.mapRemoves.push(RI))
+                }(ds, this.removesSubTreeCache))), this.mapRemoves.push(ds))
               }))
           }
-        })), TI(this, "genAdds", ((II, RI) => {
-          if (!this.processedNodeManager.inOtherBuffer(II, this) && !this.addedSet.has(II) && !this.movedSet.has(II)) {
-            if (this.mirror.hasNode(II)) {
-              if (Ae(II, this.mirror, this.slimDOMOptions)) return;
-              this.movedSet.add(II);
-              let sI = null;
-              RI && this.mirror.hasNode(RI) && (sI = this.mirror.getId(RI)), sI && -1 !== sI && (this.movedMap[Ve(this.mirror.getId(II), sI)] = !0)
-            } else this.addedSet.add(II), this.droppedSet.delete(II);
-            Oe(II, this.blockClass, this.blockSelector, !1) || (hT.childNodes(II).forEach((II => this.genAdds(II))), be(II) && hT.childNodes(hT.shadowRoot(II)).forEach((RI => {
-              this.processedNodeManager.add(RI, this), this.genAdds(RI, II)
+        })), Gs(this, "genAdds", ((ss, ds) => {
+          if (!this.processedNodeManager.inOtherBuffer(ss, this) && !this.addedSet.has(ss) && !this.movedSet.has(ss)) {
+            if (this.mirror.hasNode(ss)) {
+              if (wB(ss, this.mirror, this.slimDOMOptions)) return;
+              this.movedSet.add(ss);
+              let xs = null;
+              ds && this.mirror.hasNode(ds) && (xs = this.mirror.getId(ds)), xs && -1 !== xs && (this.movedMap[oB(this.mirror.getId(ss), xs)] = !0)
+            } else this.addedSet.add(ss), this.droppedSet.delete(ss);
+            NB(ss, this.blockClass, this.blockSelector, !1) || (xB.childNodes(ss).forEach((ss => this.genAdds(ss))), eB(ss) && xB.childNodes(xB.shadowRoot(ss)).forEach((ds => {
+              this.processedNodeManager.add(ds, this), this.genAdds(ds, ss)
             })))
           }
         }))
       }
-      init(II) {
-        ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "keepIframeSrcFn", "recordCanvas", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((RI => {
-          this[RI] = II[RI]
+      init(ss) {
+        ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "keepIframeSrcFn", "recordCanvas", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((ds => {
+          this[ds] = ss[ds]
         }))
       }
       freeze() {
@@ -7445,809 +7446,809 @@ export const modules = {
       }
     }
 
-    function Be(II, RI) {
-      II.delete(RI), hT.childNodes(RI).forEach((RI => Be(II, RI)))
+    function IB(ss, ds) {
+      ss.delete(ds), xB.childNodes(ds).forEach((ds => IB(ss, ds)))
     }
 
-    function te(II, RI) {
-      return 0 !== II.size && fe(II, RI)
+    function QB(ss, ds) {
+      return 0 !== ss.size && kB(ss, ds)
     }
 
-    function fe(II, RI) {
-      if (II.has(RI)) return !0;
-      const sI = hT.parentNode(RI);
-      return !!sI && fe(II, sI)
+    function kB(ss, ds) {
+      if (ss.has(ds)) return !0;
+      const xs = xB.parentNode(ds);
+      return !!xs && kB(ss, xs)
     }
-    let Ye;
-    const Ue = II => {
-        if (!Ye) return II;
+    let PB;
+    const nB = ss => {
+        if (!PB) return ss;
         return function() {
           try {
-            return II(...arguments)
-          } catch (RI) {
-            if (Ye && !0 === Ye(RI)) return;
-            throw RI
+            return ss(...arguments)
+          } catch (ds) {
+            if (PB && !0 === PB(ds)) return;
+            throw ds
           }
         }
       },
-      Ge = [];
+      MB = [];
 
-    function ue(II) {
+    function tB(ss) {
       try {
-        if ("composedPath" in II) {
-          const RI = II.composedPath();
-          if (RI.length) return RI[0]
-        } else if ("path" in II && II.path.length) return II.path[0]
+        if ("composedPath" in ss) {
+          const ds = ss.composedPath();
+          if (ds.length) return ds[0]
+        } else if ("path" in ss && ss.path.length) return ss.path[0]
       } catch {}
-      return II && II.target
+      return ss && ss.target
     }
 
-    function Ne(II, RI) {
-      const sI = new De;
-      Ge.push(sI), sI.init(II);
-      const [WI, QI] = oT(), TI = new WI(Ue(sI.processMutations.bind(sI)));
-      return TI.observe(RI, {
+    function hB(ss, ds) {
+      const xs = new mB;
+      MB.push(xs), xs.init(ss);
+      const [fs, Bs] = sB(), Gs = new fs(nB(xs.processMutations.bind(xs)));
+      return Gs.observe(ds, {
         attributes: !0,
         attributeOldValue: !0,
         characterData: !0,
         characterDataOldValue: !0,
         childList: !0,
         subtree: !0
-      }), [TI, QI]
+      }), [Gs, Bs]
     }
 
-    function ae(II) {
+    function DB(ss) {
       let {
-        mouseInteractionCb: RI,
-        doc: sI,
-        mirror: WI,
-        blockClass: QI,
-        blockSelector: TI,
-        sampling: eI
-      } = II;
-      if (!1 === eI.mouseInteraction) return () => {};
-      const gI = !0 === eI.mouseInteraction || void 0 === eI.mouseInteraction ? {} : eI.mouseInteraction,
-        MI = [];
-      let OI = null;
-      return Object.keys(Ze).filter((II => Number.isNaN(Number(II)) && !II.endsWith("_Departed") && !1 !== gI[II])).forEach((II => {
-        let eI = dI(II);
-        const gI = (II => sI => {
-          const eI = ue(sI);
-          if (Oe(eI, QI, TI, !0)) return;
-          let gI = null,
-            MI = II;
-          if ("pointerType" in sI) {
-            switch (sI.pointerType) {
+        mouseInteractionCb: ds,
+        doc: xs,
+        mirror: fs,
+        blockClass: Bs,
+        blockSelector: Gs,
+        sampling: Ys
+      } = ss;
+      if (!1 === Ys.mouseInteraction) return () => {};
+      const Xs = !0 === Ys.mouseInteraction || void 0 === Ys.mouseInteraction ? {} : Ys.mouseInteraction,
+        rs = [];
+      let Es = null;
+      return Object.keys(ZB).filter((ss => Number.isNaN(Number(ss)) && !ss.endsWith("_Departed") && !1 !== Xs[ss])).forEach((ss => {
+        let Ys = Hs(ss);
+        const Xs = (ss => xs => {
+          const Ys = tB(xs);
+          if (NB(Ys, Bs, Gs, !0)) return;
+          let Xs = null,
+            rs = ss;
+          if ("pointerType" in xs) {
+            switch (xs.pointerType) {
               case "mouse":
-                gI = Le.Mouse;
+                Xs = CB.Mouse;
                 break;
               case "touch":
-                gI = Le.Touch;
+                Xs = CB.Touch;
                 break;
               case "pen":
-                gI = Le.Pen
+                Xs = CB.Pen
             }
-            gI === Le.Touch ? Ze[II] === Ze.MouseDown ? MI = "TouchStart" : Ze[II] === Ze.MouseUp && (MI = "TouchEnd") : Le.Pen
-          } else ze(sI) && (gI = Le.Touch);
-          null !== gI ? (OI = gI, (MI.startsWith("Touch") && gI === Le.Touch || MI.startsWith("Mouse") && gI === Le.Mouse) && (gI = null)) : Ze[II] === Ze.Click && (gI = OI, OI = null);
-          const lI = ze(sI) ? sI.changedTouches[0] : sI;
-          if (!lI) return;
-          const AI = WI.getId(eI),
+            Xs === CB.Touch ? ZB[ss] === ZB.MouseDown ? rs = "TouchStart" : ZB[ss] === ZB.MouseUp && (rs = "TouchEnd") : CB.Pen
+          } else VB(xs) && (Xs = CB.Touch);
+          null !== Xs ? (Es = Xs, (rs.startsWith("Touch") && Xs === CB.Touch || rs.startsWith("Mouse") && Xs === CB.Mouse) && (Xs = null)) : ZB[ss] === ZB.Click && (Xs = Es, Es = null);
+          const qs = VB(xs) ? xs.changedTouches[0] : xs;
+          if (!qs) return;
+          const Ns = fs.getId(Ys),
             {
-              clientX: cI,
-              clientY: zI
-            } = lI;
-          Ue(RI)({
-            type: Ze[MI],
-            id: AI,
-            x: cI,
-            y: zI,
-            ...null !== gI && {
-              pointerType: gI
+              clientX: Ks,
+              clientY: ws
+            } = qs;
+          nB(ds)({
+            type: ZB[rs],
+            id: Ns,
+            x: Ks,
+            y: ws,
+            ...null !== Xs && {
+              pointerType: Xs
             }
           })
-        })(II);
-        if (window.PointerEvent) switch (Ze[II]) {
-          case Ze.MouseDown:
-          case Ze.MouseUp:
-            eI = eI.replace("mouse", "pointer");
+        })(ss);
+        if (window.PointerEvent) switch (ZB[ss]) {
+          case ZB.MouseDown:
+          case ZB.MouseUp:
+            Ys = Ys.replace("mouse", "pointer");
             break;
-          case Ze.TouchStart:
-          case Ze.TouchEnd:
+          case ZB.TouchStart:
+          case ZB.TouchEnd:
             return
         }
-        MI.push(Ie(eI, gI, sI))
-      })), Ue((() => {
-        MI.forEach((II => II()))
+        rs.push(fB(Ys, Xs, xs))
+      })), nB((() => {
+        rs.forEach((ss => ss()))
       }))
     }
 
-    function oe(II) {
+    function sG(ss) {
       let {
-        scrollCb: RI,
-        doc: sI,
-        mirror: WI,
-        blockClass: QI,
-        blockSelector: TI,
-        sampling: eI
-      } = II;
-      const gI = Ue(We(Ue((II => {
-        const eI = ue(II);
-        if (!eI || Oe(eI, QI, TI, !0)) return;
-        const gI = WI.getId(eI);
-        if (eI === sI && sI.defaultView) {
-          const II = Te(sI.defaultView);
-          RI({
-            id: gI,
-            x: II.left,
-            y: II.top
+        scrollCb: ds,
+        doc: xs,
+        mirror: fs,
+        blockClass: Bs,
+        blockSelector: Gs,
+        sampling: Ys
+      } = ss;
+      const Xs = nB(GB(nB((ss => {
+        const Ys = tB(ss);
+        if (!Ys || NB(Ys, Bs, Gs, !0)) return;
+        const Xs = fs.getId(Ys);
+        if (Ys === xs && xs.defaultView) {
+          const ss = XB(xs.defaultView);
+          ds({
+            id: Xs,
+            x: ss.left,
+            y: ss.top
           })
-        } else RI({
-          id: gI,
-          x: eI.scrollLeft,
-          y: eI.scrollTop
+        } else ds({
+          id: Xs,
+          x: Ys.scrollLeft,
+          y: Ys.scrollTop
         })
-      })), eI.scroll || 100));
-      return Ie("scroll", gI, sI)
+      })), Ys.scroll || 100));
+      return fB("scroll", Xs, xs)
     }
-    const Pe = ["INPUT", "TEXTAREA", "SELECT"],
-      ye = new WeakMap;
+    const jG = ["INPUT", "TEXTAREA", "SELECT"],
+      dG = new WeakMap;
 
-    function he(II) {
-      return function II(RI, sI) {
-        if (Wg("CSSGroupingRule") && RI.parentRule instanceof CSSGroupingRule || Wg("CSSMediaRule") && RI.parentRule instanceof CSSMediaRule || Wg("CSSSupportsRule") && RI.parentRule instanceof CSSSupportsRule || Wg("CSSConditionRule") && RI.parentRule instanceof CSSConditionRule) {
-          const WI = Array.from(RI.parentRule.cssRules).indexOf(RI);
-          return sI.unshift(WI), II(RI.parentRule, sI)
+    function xG(ss) {
+      return function ss(ds, xs) {
+        if (GG("CSSGroupingRule") && ds.parentRule instanceof CSSGroupingRule || GG("CSSMediaRule") && ds.parentRule instanceof CSSMediaRule || GG("CSSSupportsRule") && ds.parentRule instanceof CSSSupportsRule || GG("CSSConditionRule") && ds.parentRule instanceof CSSConditionRule) {
+          const fs = Array.from(ds.parentRule.cssRules).indexOf(ds);
+          return xs.unshift(fs), ss(ds.parentRule, xs)
         }
-        if (RI.parentStyleSheet) {
-          const II = Array.from(RI.parentStyleSheet.cssRules).indexOf(RI);
-          sI.unshift(II)
+        if (ds.parentStyleSheet) {
+          const ss = Array.from(ds.parentStyleSheet.cssRules).indexOf(ds);
+          xs.unshift(ss)
         }
-        return sI
-      }(II, [])
+        return xs
+      }(ss, [])
     }
 
-    function Ig(II, RI, sI) {
-      let WI, QI;
-      return II ? (II.ownerNode ? WI = RI.getId(II.ownerNode) : QI = sI.getId(II), {
-        styleId: QI,
-        id: WI
+    function fG(ss, ds, xs) {
+      let fs, Bs;
+      return ss ? (ss.ownerNode ? fs = ds.getId(ss.ownerNode) : Bs = xs.getId(ss), {
+        styleId: Bs,
+        id: fs
       }) : {}
     }
 
-    function Rg(II, RI) {
+    function JG(ss, ds) {
       let {
-        mirror: sI,
-        stylesheetManager: WI
-      } = II;
-      var QI, TI, eI;
-      let gI = null;
-      gI = "#document" === RI.nodeName ? sI.getId(RI) : sI.getId(hT.host(RI));
-      const MI = "#document" === RI.nodeName ? null == (QI = RI.defaultView) ? void 0 : QI.Document : null == (eI = null == (TI = RI.ownerDocument) ? void 0 : TI.defaultView) ? void 0 : eI.ShadowRoot,
-        OI = (null == MI ? void 0 : MI.prototype) ? Object.getOwnPropertyDescriptor(null == MI ? void 0 : MI.prototype, "adoptedStyleSheets") : void 0;
-      return null !== gI && -1 !== gI && MI && OI ? (Object.defineProperty(RI, "adoptedStyleSheets", {
-        configurable: OI.configurable,
-        enumerable: OI.enumerable,
+        mirror: xs,
+        stylesheetManager: fs
+      } = ss;
+      var Bs, Gs, Ys;
+      let Xs = null;
+      Xs = "#document" === ds.nodeName ? xs.getId(ds) : xs.getId(xB.host(ds));
+      const rs = "#document" === ds.nodeName ? null == (Bs = ds.defaultView) ? void 0 : Bs.Document : null == (Ys = null == (Gs = ds.ownerDocument) ? void 0 : Gs.defaultView) ? void 0 : Ys.ShadowRoot,
+        Es = (null == rs ? void 0 : rs.prototype) ? Object.getOwnPropertyDescriptor(null == rs ? void 0 : rs.prototype, "adoptedStyleSheets") : void 0;
+      return null !== Xs && -1 !== Xs && rs && Es ? (Object.defineProperty(ds, "adoptedStyleSheets", {
+        configurable: Es.configurable,
+        enumerable: Es.enumerable,
         get() {
-          var II;
-          return null == (II = OI.get) ? void 0 : II.call(this)
+          var ss;
+          return null == (ss = Es.get) ? void 0 : ss.call(this)
         },
-        set(II) {
-          var RI;
-          const sI = null == (RI = OI.set) ? void 0 : RI.call(this, II);
-          if (null !== gI && -1 !== gI) try {
-            WI.adoptStyleSheets(II, gI)
-          } catch (QI) {}
-          return sI
+        set(ss) {
+          var ds;
+          const xs = null == (ds = Es.set) ? void 0 : ds.call(this, ss);
+          if (null !== Xs && -1 !== Xs) try {
+            fs.adoptStyleSheets(ss, Xs)
+          } catch (Bs) {}
+          return xs
         }
-      }), Ue((() => {
-        Object.defineProperty(RI, "adoptedStyleSheets", {
-          configurable: OI.configurable,
-          enumerable: OI.enumerable,
-          get: OI.get,
-          set: OI.set
+      }), nB((() => {
+        Object.defineProperty(ds, "adoptedStyleSheets", {
+          configurable: Es.configurable,
+          enumerable: Es.enumerable,
+          get: Es.get,
+          set: Es.set
         })
       }))) : () => {}
     }
 
-    function sg(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const sI = II.doc.defaultView;
-      if (!sI) return () => {};
-      let WI;
-      ! function(II, RI) {
+    function BG(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const xs = ss.doc.defaultView;
+      if (!xs) return () => {};
+      let fs;
+      ! function(ss, ds) {
         const {
-          mutationCb: sI,
-          mousemoveCb: WI,
-          mouseInteractionCb: QI,
-          scrollCb: TI,
-          viewportResizeCb: eI,
-          inputCb: gI,
-          mediaInteractionCb: MI,
-          styleSheetRuleCb: OI,
-          styleDeclarationCb: lI,
-          canvasMutationCb: AI,
-          fontCb: cI,
-          selectionCb: zI,
-          customElementCb: JI
-        } = II;
-        II.mutationCb = function() {
-          RI.mutation && RI.mutation(...arguments), sI(...arguments)
-        }, II.mousemoveCb = function() {
-          RI.mousemove && RI.mousemove(...arguments), WI(...arguments)
-        }, II.mouseInteractionCb = function() {
-          RI.mouseInteraction && RI.mouseInteraction(...arguments), QI(...arguments)
-        }, II.scrollCb = function() {
-          RI.scroll && RI.scroll(...arguments), TI(...arguments)
-        }, II.viewportResizeCb = function() {
-          RI.viewportResize && RI.viewportResize(...arguments), eI(...arguments)
-        }, II.inputCb = function() {
-          RI.input && RI.input(...arguments), gI(...arguments)
-        }, II.mediaInteractionCb = function() {
-          RI.mediaInteaction && RI.mediaInteaction(...arguments), MI(...arguments)
-        }, II.styleSheetRuleCb = function() {
-          RI.styleSheetRule && RI.styleSheetRule(...arguments), OI(...arguments)
-        }, II.styleDeclarationCb = function() {
-          RI.styleDeclaration && RI.styleDeclaration(...arguments), lI(...arguments)
-        }, II.canvasMutationCb = function() {
-          RI.canvasMutation && RI.canvasMutation(...arguments), AI(...arguments)
-        }, II.fontCb = function() {
-          RI.font && RI.font(...arguments), cI(...arguments)
-        }, II.selectionCb = function() {
-          RI.selection && RI.selection(...arguments), zI(...arguments)
-        }, II.customElementCb = function() {
-          RI.customElement && RI.customElement(...arguments), JI(...arguments)
+          mutationCb: xs,
+          mousemoveCb: fs,
+          mouseInteractionCb: Bs,
+          scrollCb: Gs,
+          viewportResizeCb: Ys,
+          inputCb: Xs,
+          mediaInteractionCb: rs,
+          styleSheetRuleCb: Es,
+          styleDeclarationCb: qs,
+          canvasMutationCb: Ns,
+          fontCb: Ks,
+          selectionCb: ws,
+          customElementCb: Ls
+        } = ss;
+        ss.mutationCb = function() {
+          ds.mutation && ds.mutation(...arguments), xs(...arguments)
+        }, ss.mousemoveCb = function() {
+          ds.mousemove && ds.mousemove(...arguments), fs(...arguments)
+        }, ss.mouseInteractionCb = function() {
+          ds.mouseInteraction && ds.mouseInteraction(...arguments), Bs(...arguments)
+        }, ss.scrollCb = function() {
+          ds.scroll && ds.scroll(...arguments), Gs(...arguments)
+        }, ss.viewportResizeCb = function() {
+          ds.viewportResize && ds.viewportResize(...arguments), Ys(...arguments)
+        }, ss.inputCb = function() {
+          ds.input && ds.input(...arguments), Xs(...arguments)
+        }, ss.mediaInteractionCb = function() {
+          ds.mediaInteaction && ds.mediaInteaction(...arguments), rs(...arguments)
+        }, ss.styleSheetRuleCb = function() {
+          ds.styleSheetRule && ds.styleSheetRule(...arguments), Es(...arguments)
+        }, ss.styleDeclarationCb = function() {
+          ds.styleDeclaration && ds.styleDeclaration(...arguments), qs(...arguments)
+        }, ss.canvasMutationCb = function() {
+          ds.canvasMutation && ds.canvasMutation(...arguments), Ns(...arguments)
+        }, ss.fontCb = function() {
+          ds.font && ds.font(...arguments), Ks(...arguments)
+        }, ss.selectionCb = function() {
+          ds.selection && ds.selection(...arguments), ws(...arguments)
+        }, ss.customElementCb = function() {
+          ds.customElement && ds.customElement(...arguments), Ls(...arguments)
         }
-      }(II, RI);
-      let QI = () => {};
-      II.recordDOM && ([WI, QI] = Ne(II, II.doc));
-      const TI = function(II) {
+      }(ss, ds);
+      let Bs = () => {};
+      ss.recordDOM && ([fs, Bs] = hB(ss, ss.doc));
+      const Gs = function(ss) {
           let {
-            mousemoveCb: RI,
-            sampling: sI,
-            doc: WI,
-            mirror: QI
-          } = II;
-          if (!1 === sI.mousemove) return () => {};
-          const TI = "number" === typeof sI.mousemove ? sI.mousemove : 50,
-            eI = "number" === typeof sI.mousemoveCallback ? sI.mousemoveCallback : 500;
-          let gI, MI = [];
-          const OI = We(Ue((II => {
-              const sI = Date.now() - gI;
-              RI(MI.map((II => (II.timeOffset -= sI, II))), II), MI = [], gI = null
-            })), eI),
-            lI = Ue(We(Ue((II => {
-              const RI = ue(II),
+            mousemoveCb: ds,
+            sampling: xs,
+            doc: fs,
+            mirror: Bs
+          } = ss;
+          if (!1 === xs.mousemove) return () => {};
+          const Gs = "number" === typeof xs.mousemove ? xs.mousemove : 50,
+            Ys = "number" === typeof xs.mousemoveCallback ? xs.mousemoveCallback : 500;
+          let Xs, rs = [];
+          const Es = GB(nB((ss => {
+              const xs = Date.now() - Xs;
+              ds(rs.map((ss => (ss.timeOffset -= xs, ss))), ss), rs = [], Xs = null
+            })), Ys),
+            qs = nB(GB(nB((ss => {
+              const ds = tB(ss),
                 {
-                  clientX: sI,
-                  clientY: WI
-                } = ze(II) ? II.changedTouches[0] : II;
-              gI || (gI = PT()), MI.push({
-                x: sI,
-                y: WI,
-                id: QI.getId(RI),
-                timeOffset: PT() - gI
-              }), OI("undefined" !== typeof DragEvent && II instanceof DragEvent ? ne.Drag : II instanceof MouseEvent ? ne.MouseMove : ne.TouchMove)
-            })), TI, {
+                  clientX: xs,
+                  clientY: fs
+                } = VB(ss) ? ss.changedTouches[0] : ss;
+              Xs || (Xs = jB()), rs.push({
+                x: xs,
+                y: fs,
+                id: Bs.getId(ds),
+                timeOffset: jB() - Xs
+              }), Es("undefined" !== typeof DragEvent && ss instanceof DragEvent ? yB.Drag : ss instanceof MouseEvent ? yB.MouseMove : yB.TouchMove)
+            })), Gs, {
               trailing: !1
             })),
-            AI = [Ie("mousemove", lI, WI), Ie("touchmove", lI, WI), Ie("drag", lI, WI)];
-          return Ue((() => {
-            AI.forEach((II => II()))
+            Ns = [fB("mousemove", qs, fs), fB("touchmove", qs, fs), fB("drag", qs, fs)];
+          return nB((() => {
+            Ns.forEach((ss => ss()))
           }))
-        }(II),
-        eI = ae(II),
-        gI = oe(II),
-        MI = function(II, RI) {
+        }(ss),
+        Ys = DB(ss),
+        Xs = sG(ss),
+        rs = function(ss, ds) {
           let {
-            viewportResizeCb: sI
-          } = II, {
-            win: WI
-          } = RI, QI = -1, TI = -1;
-          return Ie("resize", Ue(We(Ue((() => {
-            const II = ee(),
-              RI = ge();
-            QI === II && TI === RI || (sI({
-              width: Number(RI),
-              height: Number(II)
-            }), QI = II, TI = RI)
-          })), 200)), WI)
-        }(II, {
-          win: sI
+            viewportResizeCb: xs
+          } = ss, {
+            win: fs
+          } = ds, Bs = -1, Gs = -1;
+          return fB("resize", nB(GB(nB((() => {
+            const ss = rB(),
+              ds = EB();
+            Bs === ss && Gs === ds || (xs({
+              width: Number(ds),
+              height: Number(ss)
+            }), Bs = ss, Gs = ds)
+          })), 200)), fs)
+        }(ss, {
+          win: xs
         }),
-        OI = function(II) {
+        Es = function(ss) {
           let {
-            inputCb: RI,
-            doc: sI,
-            mirror: WI,
-            blockClass: QI,
-            blockSelector: TI,
-            ignoreClass: eI,
-            ignoreSelector: gI,
-            maskInputOptions: MI,
-            maskInputFn: OI,
-            sampling: lI,
-            userTriggeredOnInput: AI
-          } = II;
+            inputCb: ds,
+            doc: xs,
+            mirror: fs,
+            blockClass: Bs,
+            blockSelector: Gs,
+            ignoreClass: Ys,
+            ignoreSelector: Xs,
+            maskInputOptions: rs,
+            maskInputFn: Es,
+            sampling: qs,
+            userTriggeredOnInput: Ns
+          } = ss;
 
-          function cI(II) {
-            let RI = ue(II);
-            const WI = II.isTrusted,
-              lI = RI && RI.tagName;
-            if (RI && "OPTION" === lI && (RI = hT.parentElement(RI)), !RI || !lI || Pe.indexOf(lI) < 0 || Oe(RI, QI, TI, !0)) return;
-            if (RI.classList.contains(eI) || gI && RI.matches(gI)) return;
-            let cI = RI.value,
-              JI = !1;
-            const qI = nI(RI) || "";
-            "radio" === qI || "checkbox" === qI ? JI = RI.checked : (MI[lI.toLowerCase()] || MI[qI]) && (cI = rI({
-              element: RI,
-              maskInputOptions: MI,
-              tagName: lI,
-              type: qI,
-              value: cI,
-              maskInputFn: OI
-            })), zI(RI, AI ? {
-              text: cI,
-              isChecked: JI,
-              userTriggered: WI
+          function Ks(ss) {
+            let ds = tB(ss);
+            const fs = ss.isTrusted,
+              qs = ds && ds.tagName;
+            if (ds && "OPTION" === qs && (ds = xB.parentElement(ds)), !ds || !qs || jG.indexOf(qs) < 0 || NB(ds, Bs, Gs, !0)) return;
+            if (ds.classList.contains(Ys) || Xs && ds.matches(Xs)) return;
+            let Ks = ds.value,
+              Ls = !1;
+            const Vs = Us(ds) || "";
+            "radio" === Vs || "checkbox" === Vs ? Ls = ds.checked : (rs[qs.toLowerCase()] || rs[Vs]) && (Ks = cs({
+              element: ds,
+              maskInputOptions: rs,
+              tagName: qs,
+              type: Vs,
+              value: Ks,
+              maskInputFn: Es
+            })), ws(ds, Ns ? {
+              text: Ks,
+              isChecked: Ls,
+              userTriggered: fs
             } : {
-              text: cI,
-              isChecked: JI
+              text: Ks,
+              isChecked: Ls
             });
-            const XI = RI.name;
-            "radio" === qI && XI && JI && sI.querySelectorAll(`input[type="radio"][name="${XI}"]`).forEach((II => {
-              if (II !== RI) {
-                const RI = II.value;
-                zI(II, AI ? {
-                  text: RI,
-                  isChecked: !JI,
+            const Fs = ds.name;
+            "radio" === Vs && Fs && Ls && xs.querySelectorAll(`input[type="radio"][name="${Fs}"]`).forEach((ss => {
+              if (ss !== ds) {
+                const ds = ss.value;
+                ws(ss, Ns ? {
+                  text: ds,
+                  isChecked: !Ls,
                   userTriggered: !1
                 } : {
-                  text: RI,
-                  isChecked: !JI
+                  text: ds,
+                  isChecked: !Ls
                 })
               }
             }))
           }
 
-          function zI(II, sI) {
-            const QI = ye.get(II);
-            if (!QI || QI.text !== sI.text || QI.isChecked !== sI.isChecked) {
-              ye.set(II, sI);
-              const QI = WI.getId(II);
-              Ue(RI)({
-                ...sI,
-                id: QI
+          function ws(ss, xs) {
+            const Bs = dG.get(ss);
+            if (!Bs || Bs.text !== xs.text || Bs.isChecked !== xs.isChecked) {
+              dG.set(ss, xs);
+              const Bs = fs.getId(ss);
+              nB(ds)({
+                ...xs,
+                id: Bs
               })
             }
           }
-          const JI = ("last" === lI.input ? ["change"] : ["input", "change"]).map((II => Ie(II, Ue(cI), sI))),
-            qI = sI.defaultView;
-          if (!qI) return () => {
-            JI.forEach((II => II()))
+          const Ls = ("last" === qs.input ? ["change"] : ["input", "change"]).map((ss => fB(ss, nB(Ks), xs))),
+            Vs = xs.defaultView;
+          if (!Vs) return () => {
+            Ls.forEach((ss => ss()))
           };
-          const XI = qI.Object.getOwnPropertyDescriptor(qI.HTMLInputElement.prototype, "value"),
-            wI = [
-              [qI.HTMLInputElement.prototype, "value"],
-              [qI.HTMLInputElement.prototype, "checked"],
-              [qI.HTMLSelectElement.prototype, "value"],
-              [qI.HTMLTextAreaElement.prototype, "value"],
-              [qI.HTMLSelectElement.prototype, "selectedIndex"],
-              [qI.HTMLOptionElement.prototype, "selected"]
+          const Fs = Vs.Object.getOwnPropertyDescriptor(Vs.HTMLInputElement.prototype, "value"),
+            is = [
+              [Vs.HTMLInputElement.prototype, "value"],
+              [Vs.HTMLInputElement.prototype, "checked"],
+              [Vs.HTMLSelectElement.prototype, "value"],
+              [Vs.HTMLTextAreaElement.prototype, "value"],
+              [Vs.HTMLSelectElement.prototype, "selectedIndex"],
+              [Vs.HTMLOptionElement.prototype, "selected"]
             ];
-          return XI && XI.set && JI.push(...wI.map((II => Qe(II[0], II[1], {
+          return Fs && Fs.set && Ls.push(...is.map((ss => YB(ss[0], ss[1], {
             set() {
-              Ue(cI)({
+              nB(Ks)({
                 target: this,
                 isTrusted: !1
               })
             }
-          }, !1, qI)))), Ue((() => {
-            JI.forEach((II => II()))
+          }, !1, Vs)))), nB((() => {
+            Ls.forEach((ss => ss()))
           }))
-        }(II),
-        lI = function(II) {
+        }(ss),
+        qs = function(ss) {
           let {
-            mediaInteractionCb: RI,
-            blockClass: sI,
-            blockSelector: WI,
-            mirror: QI,
-            sampling: TI,
-            doc: eI
-          } = II;
-          const gI = Ue((II => We(Ue((TI => {
-              const eI = ue(TI);
-              if (!eI || Oe(eI, sI, WI, !0)) return;
+            mediaInteractionCb: ds,
+            blockClass: xs,
+            blockSelector: fs,
+            mirror: Bs,
+            sampling: Gs,
+            doc: Ys
+          } = ss;
+          const Xs = nB((ss => GB(nB((Gs => {
+              const Ys = tB(Gs);
+              if (!Ys || NB(Ys, xs, fs, !0)) return;
               const {
-                currentTime: gI,
-                volume: MI,
-                muted: OI,
-                playbackRate: lI,
-                loop: AI
-              } = eI;
-              RI({
-                type: II,
-                id: QI.getId(eI),
-                currentTime: gI,
-                volume: MI,
-                muted: OI,
-                playbackRate: lI,
-                loop: AI
+                currentTime: Xs,
+                volume: rs,
+                muted: Es,
+                playbackRate: qs,
+                loop: Ns
+              } = Ys;
+              ds({
+                type: ss,
+                id: Bs.getId(Ys),
+                currentTime: Xs,
+                volume: rs,
+                muted: Es,
+                playbackRate: qs,
+                loop: Ns
               })
-            })), TI.media || 500))),
-            MI = [Ie("play", gI(Fe.Play), eI), Ie("pause", gI(Fe.Pause), eI), Ie("seeked", gI(Fe.Seeked), eI), Ie("volumechange", gI(Fe.VolumeChange), eI), Ie("ratechange", gI(Fe.RateChange), eI)];
-          return Ue((() => {
-            MI.forEach((II => II()))
+            })), Gs.media || 500))),
+            rs = [fB("play", Xs(zB.Play), Ys), fB("pause", Xs(zB.Pause), Ys), fB("seeked", Xs(zB.Seeked), Ys), fB("volumechange", Xs(zB.VolumeChange), Ys), fB("ratechange", Xs(zB.RateChange), Ys)];
+          return nB((() => {
+            rs.forEach((ss => ss()))
           }))
-        }(II);
-      let AI = () => {},
-        cI = () => {},
-        zI = () => {},
-        JI = () => {};
-      II.recordDOM && (AI = function(II, RI) {
+        }(ss);
+      let Ns = () => {},
+        Ks = () => {},
+        ws = () => {},
+        Ls = () => {};
+      ss.recordDOM && (Ns = function(ss, ds) {
         let {
-          styleSheetRuleCb: sI,
-          mirror: WI,
-          stylesheetManager: QI
-        } = II, {
-          win: TI
-        } = RI;
-        if (!TI.CSSStyleSheet || !TI.CSSStyleSheet.prototype) return () => {};
-        const eI = TI.CSSStyleSheet.prototype.insertRule;
-        TI.CSSStyleSheet.prototype.insertRule = new Proxy(eI, {
-          apply: Ue(((II, RI, TI) => {
-            const [eI, gI] = TI, {
-              id: MI,
-              styleId: OI
-            } = Ig(RI, WI, QI.styleMirror);
-            return (MI && -1 !== MI || OI && -1 !== OI) && sI({
-              id: MI,
-              styleId: OI,
+          styleSheetRuleCb: xs,
+          mirror: fs,
+          stylesheetManager: Bs
+        } = ss, {
+          win: Gs
+        } = ds;
+        if (!Gs.CSSStyleSheet || !Gs.CSSStyleSheet.prototype) return () => {};
+        const Ys = Gs.CSSStyleSheet.prototype.insertRule;
+        Gs.CSSStyleSheet.prototype.insertRule = new Proxy(Ys, {
+          apply: nB(((ss, ds, Gs) => {
+            const [Ys, Xs] = Gs, {
+              id: rs,
+              styleId: Es
+            } = fG(ds, fs, Bs.styleMirror);
+            return (rs && -1 !== rs || Es && -1 !== Es) && xs({
+              id: rs,
+              styleId: Es,
               adds: [{
-                rule: eI,
-                index: gI
+                rule: Ys,
+                index: Xs
               }]
-            }), II.apply(RI, TI)
+            }), ss.apply(ds, Gs)
           }))
-        }), TI.CSSStyleSheet.prototype.addRule = function(II, RI) {
-          let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
-          const WI = `${II} { ${RI} }`;
-          return TI.CSSStyleSheet.prototype.insertRule.apply(this, [WI, sI])
+        }), Gs.CSSStyleSheet.prototype.addRule = function(ss, ds) {
+          let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
+          const fs = `${ss} { ${ds} }`;
+          return Gs.CSSStyleSheet.prototype.insertRule.apply(this, [fs, xs])
         };
-        const gI = TI.CSSStyleSheet.prototype.deleteRule;
-        let MI, OI;
-        TI.CSSStyleSheet.prototype.deleteRule = new Proxy(gI, {
-          apply: Ue(((II, RI, TI) => {
-            const [eI] = TI, {
-              id: gI,
-              styleId: MI
-            } = Ig(RI, WI, QI.styleMirror);
-            return (gI && -1 !== gI || MI && -1 !== MI) && sI({
-              id: gI,
-              styleId: MI,
+        const Xs = Gs.CSSStyleSheet.prototype.deleteRule;
+        let rs, Es;
+        Gs.CSSStyleSheet.prototype.deleteRule = new Proxy(Xs, {
+          apply: nB(((ss, ds, Gs) => {
+            const [Ys] = Gs, {
+              id: Xs,
+              styleId: rs
+            } = fG(ds, fs, Bs.styleMirror);
+            return (Xs && -1 !== Xs || rs && -1 !== rs) && xs({
+              id: Xs,
+              styleId: rs,
               removes: [{
-                index: eI
+                index: Ys
               }]
-            }), II.apply(RI, TI)
+            }), ss.apply(ds, Gs)
           }))
-        }), TI.CSSStyleSheet.prototype.removeRule = function(II) {
-          return TI.CSSStyleSheet.prototype.deleteRule.apply(this, [II])
-        }, TI.CSSStyleSheet.prototype.replace && (MI = TI.CSSStyleSheet.prototype.replace, TI.CSSStyleSheet.prototype.replace = new Proxy(MI, {
-          apply: Ue(((II, RI, TI) => {
-            const [eI] = TI, {
-              id: gI,
-              styleId: MI
-            } = Ig(RI, WI, QI.styleMirror);
-            return (gI && -1 !== gI || MI && -1 !== MI) && sI({
-              id: gI,
-              styleId: MI,
-              replace: eI
-            }), II.apply(RI, TI)
+        }), Gs.CSSStyleSheet.prototype.removeRule = function(ss) {
+          return Gs.CSSStyleSheet.prototype.deleteRule.apply(this, [ss])
+        }, Gs.CSSStyleSheet.prototype.replace && (rs = Gs.CSSStyleSheet.prototype.replace, Gs.CSSStyleSheet.prototype.replace = new Proxy(rs, {
+          apply: nB(((ss, ds, Gs) => {
+            const [Ys] = Gs, {
+              id: Xs,
+              styleId: rs
+            } = fG(ds, fs, Bs.styleMirror);
+            return (Xs && -1 !== Xs || rs && -1 !== rs) && xs({
+              id: Xs,
+              styleId: rs,
+              replace: Ys
+            }), ss.apply(ds, Gs)
           }))
-        })), TI.CSSStyleSheet.prototype.replaceSync && (OI = TI.CSSStyleSheet.prototype.replaceSync, TI.CSSStyleSheet.prototype.replaceSync = new Proxy(OI, {
-          apply: Ue(((II, RI, TI) => {
-            const [eI] = TI, {
-              id: gI,
-              styleId: MI
-            } = Ig(RI, WI, QI.styleMirror);
-            return (gI && -1 !== gI || MI && -1 !== MI) && sI({
-              id: gI,
-              styleId: MI,
-              replaceSync: eI
-            }), II.apply(RI, TI)
+        })), Gs.CSSStyleSheet.prototype.replaceSync && (Es = Gs.CSSStyleSheet.prototype.replaceSync, Gs.CSSStyleSheet.prototype.replaceSync = new Proxy(Es, {
+          apply: nB(((ss, ds, Gs) => {
+            const [Ys] = Gs, {
+              id: Xs,
+              styleId: rs
+            } = fG(ds, fs, Bs.styleMirror);
+            return (Xs && -1 !== Xs || rs && -1 !== rs) && xs({
+              id: Xs,
+              styleId: rs,
+              replaceSync: Ys
+            }), ss.apply(ds, Gs)
           }))
         }));
-        const lI = {};
-        Qg("CSSGroupingRule") ? lI.CSSGroupingRule = TI.CSSGroupingRule : (Qg("CSSMediaRule") && (lI.CSSMediaRule = TI.CSSMediaRule), Qg("CSSConditionRule") && (lI.CSSConditionRule = TI.CSSConditionRule), Qg("CSSSupportsRule") && (lI.CSSSupportsRule = TI.CSSSupportsRule));
-        const AI = {};
-        return Object.entries(lI).forEach((II => {
-          let [RI, TI] = II;
-          AI[RI] = {
-            insertRule: TI.prototype.insertRule,
-            deleteRule: TI.prototype.deleteRule
-          }, TI.prototype.insertRule = new Proxy(AI[RI].insertRule, {
-            apply: Ue(((II, RI, TI) => {
-              const [eI, gI] = TI, {
-                id: MI,
-                styleId: OI
-              } = Ig(RI.parentStyleSheet, WI, QI.styleMirror);
-              return (MI && -1 !== MI || OI && -1 !== OI) && sI({
-                id: MI,
-                styleId: OI,
+        const qs = {};
+        YG("CSSGroupingRule") ? qs.CSSGroupingRule = Gs.CSSGroupingRule : (YG("CSSMediaRule") && (qs.CSSMediaRule = Gs.CSSMediaRule), YG("CSSConditionRule") && (qs.CSSConditionRule = Gs.CSSConditionRule), YG("CSSSupportsRule") && (qs.CSSSupportsRule = Gs.CSSSupportsRule));
+        const Ns = {};
+        return Object.entries(qs).forEach((ss => {
+          let [ds, Gs] = ss;
+          Ns[ds] = {
+            insertRule: Gs.prototype.insertRule,
+            deleteRule: Gs.prototype.deleteRule
+          }, Gs.prototype.insertRule = new Proxy(Ns[ds].insertRule, {
+            apply: nB(((ss, ds, Gs) => {
+              const [Ys, Xs] = Gs, {
+                id: rs,
+                styleId: Es
+              } = fG(ds.parentStyleSheet, fs, Bs.styleMirror);
+              return (rs && -1 !== rs || Es && -1 !== Es) && xs({
+                id: rs,
+                styleId: Es,
                 adds: [{
-                  rule: eI,
-                  index: [...he(RI), gI || 0]
+                  rule: Ys,
+                  index: [...xG(ds), Xs || 0]
                 }]
-              }), II.apply(RI, TI)
+              }), ss.apply(ds, Gs)
             }))
-          }), TI.prototype.deleteRule = new Proxy(AI[RI].deleteRule, {
-            apply: Ue(((II, RI, TI) => {
-              const [eI] = TI, {
-                id: gI,
-                styleId: MI
-              } = Ig(RI.parentStyleSheet, WI, QI.styleMirror);
-              return (gI && -1 !== gI || MI && -1 !== MI) && sI({
-                id: gI,
-                styleId: MI,
+          }), Gs.prototype.deleteRule = new Proxy(Ns[ds].deleteRule, {
+            apply: nB(((ss, ds, Gs) => {
+              const [Ys] = Gs, {
+                id: Xs,
+                styleId: rs
+              } = fG(ds.parentStyleSheet, fs, Bs.styleMirror);
+              return (Xs && -1 !== Xs || rs && -1 !== rs) && xs({
+                id: Xs,
+                styleId: rs,
                 removes: [{
-                  index: [...he(RI), eI]
+                  index: [...xG(ds), Ys]
                 }]
-              }), II.apply(RI, TI)
+              }), ss.apply(ds, Gs)
             }))
           })
-        })), Ue((() => {
-          TI.CSSStyleSheet.prototype.insertRule = eI, TI.CSSStyleSheet.prototype.deleteRule = gI, MI && (TI.CSSStyleSheet.prototype.replace = MI), OI && (TI.CSSStyleSheet.prototype.replaceSync = OI), Object.entries(lI).forEach((II => {
-            let [RI, sI] = II;
-            sI.prototype.insertRule = AI[RI].insertRule, sI.prototype.deleteRule = AI[RI].deleteRule
+        })), nB((() => {
+          Gs.CSSStyleSheet.prototype.insertRule = Ys, Gs.CSSStyleSheet.prototype.deleteRule = Xs, rs && (Gs.CSSStyleSheet.prototype.replace = rs), Es && (Gs.CSSStyleSheet.prototype.replaceSync = Es), Object.entries(qs).forEach((ss => {
+            let [ds, xs] = ss;
+            xs.prototype.insertRule = Ns[ds].insertRule, xs.prototype.deleteRule = Ns[ds].deleteRule
           }))
         }))
-      }(II, {
-        win: sI
-      }), cI = Rg(II, II.doc), zI = function(II, RI) {
+      }(ss, {
+        win: xs
+      }), Ks = JG(ss, ss.doc), ws = function(ss, ds) {
         let {
-          styleDeclarationCb: sI,
-          mirror: WI,
-          ignoreCSSAttributes: QI,
-          stylesheetManager: TI
-        } = II, {
-          win: eI
-        } = RI;
-        const gI = eI.CSSStyleDeclaration.prototype.setProperty;
-        eI.CSSStyleDeclaration.prototype.setProperty = new Proxy(gI, {
-          apply: Ue(((II, RI, eI) => {
-            var MI;
-            const [OI, lI, AI] = eI;
-            if (QI.has(OI)) return gI.apply(RI, [OI, lI, AI]);
+          styleDeclarationCb: xs,
+          mirror: fs,
+          ignoreCSSAttributes: Bs,
+          stylesheetManager: Gs
+        } = ss, {
+          win: Ys
+        } = ds;
+        const Xs = Ys.CSSStyleDeclaration.prototype.setProperty;
+        Ys.CSSStyleDeclaration.prototype.setProperty = new Proxy(Xs, {
+          apply: nB(((ss, ds, Ys) => {
+            var rs;
+            const [Es, qs, Ns] = Ys;
+            if (Bs.has(Es)) return Xs.apply(ds, [Es, qs, Ns]);
             const {
-              id: cI,
-              styleId: zI
-            } = Ig(null == (MI = RI.parentRule) ? void 0 : MI.parentStyleSheet, WI, TI.styleMirror);
-            return (cI && -1 !== cI || zI && -1 !== zI) && sI({
-              id: cI,
-              styleId: zI,
+              id: Ks,
+              styleId: ws
+            } = fG(null == (rs = ds.parentRule) ? void 0 : rs.parentStyleSheet, fs, Gs.styleMirror);
+            return (Ks && -1 !== Ks || ws && -1 !== ws) && xs({
+              id: Ks,
+              styleId: ws,
               set: {
-                property: OI,
-                value: lI,
-                priority: AI
+                property: Es,
+                value: qs,
+                priority: Ns
               },
-              index: he(RI.parentRule)
-            }), II.apply(RI, eI)
+              index: xG(ds.parentRule)
+            }), ss.apply(ds, Ys)
           }))
         });
-        const MI = eI.CSSStyleDeclaration.prototype.removeProperty;
-        return eI.CSSStyleDeclaration.prototype.removeProperty = new Proxy(MI, {
-          apply: Ue(((II, RI, eI) => {
-            var gI;
-            const [OI] = eI;
-            if (QI.has(OI)) return MI.apply(RI, [OI]);
+        const rs = Ys.CSSStyleDeclaration.prototype.removeProperty;
+        return Ys.CSSStyleDeclaration.prototype.removeProperty = new Proxy(rs, {
+          apply: nB(((ss, ds, Ys) => {
+            var Xs;
+            const [Es] = Ys;
+            if (Bs.has(Es)) return rs.apply(ds, [Es]);
             const {
-              id: lI,
-              styleId: AI
-            } = Ig(null == (gI = RI.parentRule) ? void 0 : gI.parentStyleSheet, WI, TI.styleMirror);
-            return (lI && -1 !== lI || AI && -1 !== AI) && sI({
-              id: lI,
-              styleId: AI,
+              id: qs,
+              styleId: Ns
+            } = fG(null == (Xs = ds.parentRule) ? void 0 : Xs.parentStyleSheet, fs, Gs.styleMirror);
+            return (qs && -1 !== qs || Ns && -1 !== Ns) && xs({
+              id: qs,
+              styleId: Ns,
               remove: {
-                property: OI
+                property: Es
               },
-              index: he(RI.parentRule)
-            }), II.apply(RI, eI)
+              index: xG(ds.parentRule)
+            }), ss.apply(ds, Ys)
           }))
-        }), Ue((() => {
-          eI.CSSStyleDeclaration.prototype.setProperty = gI, eI.CSSStyleDeclaration.prototype.removeProperty = MI
+        }), nB((() => {
+          Ys.CSSStyleDeclaration.prototype.setProperty = Xs, Ys.CSSStyleDeclaration.prototype.removeProperty = rs
         }))
-      }(II, {
-        win: sI
-      }), II.collectFonts && (JI = function(II) {
+      }(ss, {
+        win: xs
+      }), ss.collectFonts && (Ls = function(ss) {
         let {
-          fontCb: RI,
-          doc: sI
-        } = II;
-        const WI = sI.defaultView;
-        if (!WI) return () => {};
-        const QI = [],
-          TI = new WeakMap,
-          eI = WI.FontFace;
-        WI.FontFace = function(II, RI, sI) {
-          const WI = new eI(II, RI, sI);
-          return TI.set(WI, {
-            family: II,
-            buffer: "string" !== typeof RI,
-            descriptors: sI,
-            fontSource: "string" === typeof RI ? RI : JSON.stringify(Array.from(new Uint8Array(RI)))
-          }), WI
+          fontCb: ds,
+          doc: xs
+        } = ss;
+        const fs = xs.defaultView;
+        if (!fs) return () => {};
+        const Bs = [],
+          Gs = new WeakMap,
+          Ys = fs.FontFace;
+        fs.FontFace = function(ss, ds, xs) {
+          const fs = new Ys(ss, ds, xs);
+          return Gs.set(fs, {
+            family: ss,
+            buffer: "string" !== typeof ds,
+            descriptors: xs,
+            fontSource: "string" === typeof ds ? ds : JSON.stringify(Array.from(new Uint8Array(ds)))
+          }), fs
         };
-        const gI = yT(sI.fonts, "add", (function(II) {
-          return function(sI) {
-            return setTimeout(Ue((() => {
-              const II = TI.get(sI);
-              II && (RI(II), TI.delete(sI))
-            })), 0), II.apply(this, [sI])
+        const Xs = dB(xs.fonts, "add", (function(ss) {
+          return function(xs) {
+            return setTimeout(nB((() => {
+              const ss = Gs.get(xs);
+              ss && (ds(ss), Gs.delete(xs))
+            })), 0), ss.apply(this, [xs])
           }
         }));
-        return QI.push((() => {
-          WI.FontFace = eI
-        })), QI.push(gI), Ue((() => {
-          QI.forEach((II => II()))
+        return Bs.push((() => {
+          fs.FontFace = Ys
+        })), Bs.push(Xs), nB((() => {
+          Bs.forEach((ss => ss()))
         }))
-      }(II)));
-      const qI = function(II) {
+      }(ss)));
+      const Vs = function(ss) {
           const {
-            doc: RI,
-            mirror: sI,
-            blockClass: WI,
-            blockSelector: QI,
-            selectionCb: TI
-          } = II;
-          let eI = !0;
-          const gI = Ue((() => {
-            const II = RI.getSelection();
-            if (!II || eI && (null == II ? void 0 : II.isCollapsed)) return;
-            eI = II.isCollapsed || !1;
-            const gI = [],
-              MI = II.rangeCount || 0;
-            for (let RI = 0; RI < MI; RI++) {
-              const TI = II.getRangeAt(RI),
+            doc: ds,
+            mirror: xs,
+            blockClass: fs,
+            blockSelector: Bs,
+            selectionCb: Gs
+          } = ss;
+          let Ys = !0;
+          const Xs = nB((() => {
+            const ss = ds.getSelection();
+            if (!ss || Ys && (null == ss ? void 0 : ss.isCollapsed)) return;
+            Ys = ss.isCollapsed || !1;
+            const Xs = [],
+              rs = ss.rangeCount || 0;
+            for (let ds = 0; ds < rs; ds++) {
+              const Gs = ss.getRangeAt(ds),
                 {
-                  startContainer: eI,
-                  startOffset: MI,
-                  endContainer: OI,
-                  endOffset: lI
-                } = TI;
-              Oe(eI, WI, QI, !0) || Oe(OI, WI, QI, !0) || gI.push({
-                start: sI.getId(eI),
-                startOffset: MI,
-                end: sI.getId(OI),
-                endOffset: lI
+                  startContainer: Ys,
+                  startOffset: rs,
+                  endContainer: Es,
+                  endOffset: qs
+                } = Gs;
+              NB(Ys, fs, Bs, !0) || NB(Es, fs, Bs, !0) || Xs.push({
+                start: xs.getId(Ys),
+                startOffset: rs,
+                end: xs.getId(Es),
+                endOffset: qs
               })
             }
-            TI({
-              AX: gI
+            Gs({
+              pL: Xs
             })
           }));
-          return gI(), Ie("selectionchange", gI)
-        }(II),
-        XI = function(II) {
+          return Xs(), fB("selectionchange", Xs)
+        }(ss),
+        Fs = function(ss) {
           let {
-            doc: RI,
-            customElementCb: sI
-          } = II;
-          const WI = RI.defaultView;
-          return WI && WI.customElements ? yT(WI.customElements, "define", (function(II) {
-            return function(RI, WI, QI) {
+            doc: ds,
+            customElementCb: xs
+          } = ss;
+          const fs = ds.defaultView;
+          return fs && fs.customElements ? dB(fs.customElements, "define", (function(ss) {
+            return function(ds, fs, Bs) {
               try {
-                sI({
+                xs({
                   define: {
-                    name: RI
+                    name: ds
                   }
                 })
-              } catch (TI) {
-                console.warn(`Custom element callback failed for ${RI}`)
+              } catch (Gs) {
+                console.warn(`Custom element callback failed for ${ds}`)
               }
-              return II.apply(this, [RI, WI, QI])
+              return ss.apply(this, [ds, fs, Bs])
             }
           })) : () => {}
-        }(II),
-        wI = [];
-      for (const EI of II.plugins) wI.push(EI.observer(EI.callback, sI, EI.options));
-      return Ue((() => {
-        Ge.forEach((II => II.reset())), null == WI || WI.disconnect(), QI(), TI(), eI(), gI(), MI(), OI(), lI(), AI(), cI(), zI(), JI(), qI(), XI(), wI.forEach((II => II()))
+        }(ss),
+        is = [];
+      for (const Os of ss.plugins) is.push(Os.observer(Os.callback, xs, Os.options));
+      return nB((() => {
+        MB.forEach((ss => ss.reset())), null == fs || fs.disconnect(), Bs(), Gs(), Ys(), Xs(), rs(), Es(), qs(), Ns(), Ks(), ws(), Ls(), Vs(), Fs(), is.forEach((ss => ss()))
       }))
     }
 
-    function Wg(II) {
-      return "undefined" !== typeof window[II]
+    function GG(ss) {
+      return "undefined" !== typeof window[ss]
     }
 
-    function Qg(II) {
-      return Boolean("undefined" !== typeof window[II] && window[II].prototype && "insertRule" in window[II].prototype && "deleteRule" in window[II].prototype)
+    function YG(ss) {
+      return Boolean("undefined" !== typeof window[ss] && window[ss].prototype && "insertRule" in window[ss].prototype && "deleteRule" in window[ss].prototype)
     }
-    class Tg {
-      constructor(II) {
-        TI(this, "iframeIdToRemoteIdMap", new WeakMap), TI(this, "iframeRemoteIdToIdMap", new WeakMap), this.generateIdFn = II
+    class XG {
+      constructor(ss) {
+        Gs(this, "iframeIdToRemoteIdMap", new WeakMap), Gs(this, "iframeRemoteIdToIdMap", new WeakMap), this.generateIdFn = ss
       }
-      getId(II, RI, sI, WI) {
-        const QI = sI || this.getIdToRemoteIdMap(II),
-          TI = WI || this.getRemoteIdToIdMap(II);
-        let eI = QI.get(RI);
-        return eI || (eI = this.generateIdFn(), QI.set(RI, eI), TI.set(eI, RI)), eI
+      getId(ss, ds, xs, fs) {
+        const Bs = xs || this.getIdToRemoteIdMap(ss),
+          Gs = fs || this.getRemoteIdToIdMap(ss);
+        let Ys = Bs.get(ds);
+        return Ys || (Ys = this.generateIdFn(), Bs.set(ds, Ys), Gs.set(Ys, ds)), Ys
       }
-      getIds(II, RI) {
-        const sI = this.getIdToRemoteIdMap(II),
-          WI = this.getRemoteIdToIdMap(II);
-        return RI.map((RI => this.getId(II, RI, sI, WI)))
+      getIds(ss, ds) {
+        const xs = this.getIdToRemoteIdMap(ss),
+          fs = this.getRemoteIdToIdMap(ss);
+        return ds.map((ds => this.getId(ss, ds, xs, fs)))
       }
-      getRemoteId(II, RI, sI) {
-        const WI = sI || this.getRemoteIdToIdMap(II);
-        if ("number" !== typeof RI) return RI;
-        const QI = WI.get(RI);
-        return QI || -1
+      getRemoteId(ss, ds, xs) {
+        const fs = xs || this.getRemoteIdToIdMap(ss);
+        if ("number" !== typeof ds) return ds;
+        const Bs = fs.get(ds);
+        return Bs || -1
       }
-      getRemoteIds(II, RI) {
-        const sI = this.getRemoteIdToIdMap(II);
-        return RI.map((RI => this.getRemoteId(II, RI, sI)))
+      getRemoteIds(ss, ds) {
+        const xs = this.getRemoteIdToIdMap(ss);
+        return ds.map((ds => this.getRemoteId(ss, ds, xs)))
       }
-      reset(II) {
-        if (!II) return this.iframeIdToRemoteIdMap = new WeakMap, void(this.iframeRemoteIdToIdMap = new WeakMap);
-        this.iframeIdToRemoteIdMap.delete(II), this.iframeRemoteIdToIdMap.delete(II)
+      reset(ss) {
+        if (!ss) return this.iframeIdToRemoteIdMap = new WeakMap, void(this.iframeRemoteIdToIdMap = new WeakMap);
+        this.iframeIdToRemoteIdMap.delete(ss), this.iframeRemoteIdToIdMap.delete(ss)
       }
-      getIdToRemoteIdMap(II) {
-        let RI = this.iframeIdToRemoteIdMap.get(II);
-        return RI || (RI = new Map, this.iframeIdToRemoteIdMap.set(II, RI)), RI
+      getIdToRemoteIdMap(ss) {
+        let ds = this.iframeIdToRemoteIdMap.get(ss);
+        return ds || (ds = new Map, this.iframeIdToRemoteIdMap.set(ss, ds)), ds
       }
-      getRemoteIdToIdMap(II) {
-        let RI = this.iframeRemoteIdToIdMap.get(II);
-        return RI || (RI = new Map, this.iframeRemoteIdToIdMap.set(II, RI)), RI
+      getRemoteIdToIdMap(ss) {
+        let ds = this.iframeRemoteIdToIdMap.get(ss);
+        return ds || (ds = new Map, this.iframeRemoteIdToIdMap.set(ss, ds)), ds
       }
     }
-    class eg {
-      constructor(II) {
-        TI(this, "iframes", new WeakMap), TI(this, "crossOriginIframeMap", new WeakMap), TI(this, "crossOriginIframeMirror", new Tg(GI)), TI(this, "crossOriginIframeStyleMirror"), TI(this, "crossOriginIframeRootIdMap", new WeakMap), TI(this, "mirror"), TI(this, "mutationCb"), TI(this, "wrappedEmit"), TI(this, "loadListener"), TI(this, "stylesheetManager"), TI(this, "recordCrossOriginIframes"), this.mutationCb = II.mutationCb, this.wrappedEmit = II.wrappedEmit, this.stylesheetManager = II.stylesheetManager, this.recordCrossOriginIframes = II.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new Tg(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = II.mirror, this.recordCrossOriginIframes && window.addEventListener("message", this.handleMessage.bind(this))
+    class rG {
+      constructor(ss) {
+        Gs(this, "iframes", new WeakMap), Gs(this, "crossOriginIframeMap", new WeakMap), Gs(this, "crossOriginIframeMirror", new XG(Ps)), Gs(this, "crossOriginIframeStyleMirror"), Gs(this, "crossOriginIframeRootIdMap", new WeakMap), Gs(this, "mirror"), Gs(this, "mutationCb"), Gs(this, "wrappedEmit"), Gs(this, "loadListener"), Gs(this, "stylesheetManager"), Gs(this, "recordCrossOriginIframes"), this.mutationCb = ss.mutationCb, this.wrappedEmit = ss.wrappedEmit, this.stylesheetManager = ss.stylesheetManager, this.recordCrossOriginIframes = ss.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new XG(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = ss.mirror, this.recordCrossOriginIframes && window.addEventListener("message", this.handleMessage.bind(this))
       }
-      addIframe(II) {
-        this.iframes.set(II, !0), II.contentWindow && this.crossOriginIframeMap.set(II.contentWindow, II)
+      addIframe(ss) {
+        this.iframes.set(ss, !0), ss.contentWindow && this.crossOriginIframeMap.set(ss.contentWindow, ss)
       }
-      addLoadListener(II) {
-        this.loadListener = II
+      addLoadListener(ss) {
+        this.loadListener = ss
       }
-      attachIframe(II, RI) {
-        var sI, WI;
+      attachIframe(ss, ds) {
+        var xs, fs;
         this.mutationCb({
           adds: [{
-            parentId: this.mirror.getId(II),
+            parentId: this.mirror.getId(ss),
             nextId: null,
-            node: RI
+            node: ds
           }],
           removes: [],
           texts: [],
           attributes: [],
           isAttachIframe: !0
-        }), this.recordCrossOriginIframes && (null == (sI = II.contentWindow) || sI.addEventListener("message", this.handleMessage.bind(this))), null == (WI = this.loadListener) || WI.call(this, II), II.contentDocument && II.contentDocument.adoptedStyleSheets && II.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(II.contentDocument.adoptedStyleSheets, this.mirror.getId(II.contentDocument))
+        }), this.recordCrossOriginIframes && (null == (xs = ss.contentWindow) || xs.addEventListener("message", this.handleMessage.bind(this))), null == (fs = this.loadListener) || fs.call(this, ss), ss.contentDocument && ss.contentDocument.adoptedStyleSheets && ss.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(ss.contentDocument.adoptedStyleSheets, this.mirror.getId(ss.contentDocument))
       }
-      handleMessage(II) {
-        const RI = II;
-        if ("rrweb" !== RI.data.type || RI.origin !== RI.data.origin) return;
-        if (!II.source) return;
-        const sI = this.crossOriginIframeMap.get(II.source);
-        if (!sI) return;
-        const WI = this.transformCrossOriginEvent(sI, RI.data.event);
-        WI && this.wrappedEmit(WI, RI.data.isCheckout)
+      handleMessage(ss) {
+        const ds = ss;
+        if ("rrweb" !== ds.data.type || ds.origin !== ds.data.origin) return;
+        if (!ss.source) return;
+        const xs = this.crossOriginIframeMap.get(ss.source);
+        if (!xs) return;
+        const fs = this.transformCrossOriginEvent(xs, ds.data.event);
+        fs && this.wrappedEmit(fs, ds.data.isCheckout)
       }
-      transformCrossOriginEvent(II, RI) {
-        var sI;
-        switch (RI.type) {
-          case je.FullSnapshot: {
-            this.crossOriginIframeMirror.reset(II), this.crossOriginIframeStyleMirror.reset(II), this.replaceIdOnNode(RI.data.node, II);
-            const sI = RI.data.node.id;
-            return this.crossOriginIframeRootIdMap.set(II, sI), this.patchRootIdOnNode(RI.data.node, sI), {
-              timestamp: RI.timestamp,
-              type: je.IncrementalSnapshot,
+      transformCrossOriginEvent(ss, ds) {
+        var xs;
+        switch (ds.type) {
+          case TB.FullSnapshot: {
+            this.crossOriginIframeMirror.reset(ss), this.crossOriginIframeStyleMirror.reset(ss), this.replaceIdOnNode(ds.data.node, ss);
+            const xs = ds.data.node.id;
+            return this.crossOriginIframeRootIdMap.set(ss, xs), this.patchRootIdOnNode(ds.data.node, xs), {
+              timestamp: ds.timestamp,
+              type: TB.IncrementalSnapshot,
               data: {
-                source: ne.Mutation,
+                source: yB.Mutation,
                 adds: [{
-                  parentId: this.mirror.getId(II),
+                  parentId: this.mirror.getId(ss),
                   nextId: null,
-                  node: RI.data.node
+                  node: ds.data.node
                 }],
                 removes: [],
                 texts: [],
@@ -8256,315 +8257,315 @@ export const modules = {
               }
             }
           }
-          case je.Meta:
-          case je.Load:
-          case je.DomContentLoaded:
+          case TB.Meta:
+          case TB.Load:
+          case TB.DomContentLoaded:
             return !1;
-          case je.Plugin:
-            return RI;
-          case je.Custom:
-            return this.replaceIds(RI.data.payload, II, ["id", "parentId", "previousId", "nextId"]), RI;
-          case je.IncrementalSnapshot:
-            switch (RI.data.source) {
-              case ne.Mutation:
-                return RI.data.adds.forEach((RI => {
-                  this.replaceIds(RI, II, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(RI.node, II);
-                  const sI = this.crossOriginIframeRootIdMap.get(II);
-                  sI && this.patchRootIdOnNode(RI.node, sI)
-                })), RI.data.removes.forEach((RI => {
-                  this.replaceIds(RI, II, ["parentId", "id"])
-                })), RI.data.attributes.forEach((RI => {
-                  this.replaceIds(RI, II, ["id"])
-                })), RI.data.texts.forEach((RI => {
-                  this.replaceIds(RI, II, ["id"])
-                })), RI;
-              case ne.Drag:
-              case ne.TouchMove:
-              case ne.MouseMove:
-                return RI.data.positions.forEach((RI => {
-                  this.replaceIds(RI, II, ["id"])
-                })), RI;
-              case ne.ViewportResize:
+          case TB.Plugin:
+            return ds;
+          case TB.Custom:
+            return this.replaceIds(ds.data.payload, ss, ["id", "parentId", "previousId", "nextId"]), ds;
+          case TB.IncrementalSnapshot:
+            switch (ds.data.source) {
+              case yB.Mutation:
+                return ds.data.adds.forEach((ds => {
+                  this.replaceIds(ds, ss, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(ds.node, ss);
+                  const xs = this.crossOriginIframeRootIdMap.get(ss);
+                  xs && this.patchRootIdOnNode(ds.node, xs)
+                })), ds.data.removes.forEach((ds => {
+                  this.replaceIds(ds, ss, ["parentId", "id"])
+                })), ds.data.attributes.forEach((ds => {
+                  this.replaceIds(ds, ss, ["id"])
+                })), ds.data.texts.forEach((ds => {
+                  this.replaceIds(ds, ss, ["id"])
+                })), ds;
+              case yB.Drag:
+              case yB.TouchMove:
+              case yB.MouseMove:
+                return ds.data.positions.forEach((ds => {
+                  this.replaceIds(ds, ss, ["id"])
+                })), ds;
+              case yB.ViewportResize:
                 return !1;
-              case ne.MediaInteraction:
-              case ne.MouseInteraction:
-              case ne.Scroll:
-              case ne.CanvasMutation:
-              case ne.Input:
-                return this.replaceIds(RI.data, II, ["id"]), RI;
-              case ne.StyleSheetRule:
-              case ne.StyleDeclaration:
-                return this.replaceIds(RI.data, II, ["id"]), this.replaceStyleIds(RI.data, II, ["styleId"]), RI;
-              case ne.Font:
-                return RI;
-              case ne.Selection:
-                return RI.data.AX.forEach((RI => {
-                  this.replaceIds(RI, II, ["start", "end"])
-                })), RI;
-              case ne.AdoptedStyleSheet:
-                return this.replaceIds(RI.data, II, ["id"]), this.replaceStyleIds(RI.data, II, ["styleIds"]), null == (sI = RI.data.styles) || sI.forEach((RI => {
-                  this.replaceStyleIds(RI, II, ["styleId"])
-                })), RI
+              case yB.MediaInteraction:
+              case yB.MouseInteraction:
+              case yB.Scroll:
+              case yB.CanvasMutation:
+              case yB.Input:
+                return this.replaceIds(ds.data, ss, ["id"]), ds;
+              case yB.StyleSheetRule:
+              case yB.StyleDeclaration:
+                return this.replaceIds(ds.data, ss, ["id"]), this.replaceStyleIds(ds.data, ss, ["styleId"]), ds;
+              case yB.Font:
+                return ds;
+              case yB.Selection:
+                return ds.data.pL.forEach((ds => {
+                  this.replaceIds(ds, ss, ["start", "end"])
+                })), ds;
+              case yB.AdoptedStyleSheet:
+                return this.replaceIds(ds.data, ss, ["id"]), this.replaceStyleIds(ds.data, ss, ["styleIds"]), null == (xs = ds.data.styles) || xs.forEach((ds => {
+                  this.replaceStyleIds(ds, ss, ["styleId"])
+                })), ds
             }
         }
         return !1
       }
-      replace(II, RI, sI, WI) {
-        for (const QI of WI)(Array.isArray(RI[QI]) || "number" === typeof RI[QI]) && (Array.isArray(RI[QI]) ? RI[QI] = II.getIds(sI, RI[QI]) : RI[QI] = II.getId(sI, RI[QI]));
-        return RI
+      replace(ss, ds, xs, fs) {
+        for (const Bs of fs)(Array.isArray(ds[Bs]) || "number" === typeof ds[Bs]) && (Array.isArray(ds[Bs]) ? ds[Bs] = ss.getIds(xs, ds[Bs]) : ds[Bs] = ss.getId(xs, ds[Bs]));
+        return ds
       }
-      replaceIds(II, RI, sI) {
-        return this.replace(this.crossOriginIframeMirror, II, RI, sI)
+      replaceIds(ss, ds, xs) {
+        return this.replace(this.crossOriginIframeMirror, ss, ds, xs)
       }
-      replaceStyleIds(II, RI, sI) {
-        return this.replace(this.crossOriginIframeStyleMirror, II, RI, sI)
+      replaceStyleIds(ss, ds, xs) {
+        return this.replace(this.crossOriginIframeStyleMirror, ss, ds, xs)
       }
-      replaceIdOnNode(II, RI) {
-        this.replaceIds(II, RI, ["id", "rootId"]), "childNodes" in II && II.childNodes.forEach((II => {
-          this.replaceIdOnNode(II, RI)
+      replaceIdOnNode(ss, ds) {
+        this.replaceIds(ss, ds, ["id", "rootId"]), "childNodes" in ss && ss.childNodes.forEach((ss => {
+          this.replaceIdOnNode(ss, ds)
         }))
       }
-      patchRootIdOnNode(II, RI) {
-        II.type === me.Document || II.rootId || (II.rootId = RI), "childNodes" in II && II.childNodes.forEach((II => {
-          this.patchRootIdOnNode(II, RI)
+      patchRootIdOnNode(ss, ds) {
+        ss.type === lB.Document || ss.rootId || (ss.rootId = ds), "childNodes" in ss && ss.childNodes.forEach((ss => {
+          this.patchRootIdOnNode(ss, ds)
         }))
       }
     }
-    class gg {
-      constructor(II) {
-        TI(this, "shadowDoms", new WeakSet), TI(this, "mutationCb"), TI(this, "scrollCb"), TI(this, "bypassOptions"), TI(this, "mirror"), TI(this, "restoreHandlers", []), this.mutationCb = II.mutationCb, this.scrollCb = II.scrollCb, this.bypassOptions = II.bypassOptions, this.mirror = II.mirror, this.init()
+    class EG {
+      constructor(ss) {
+        Gs(this, "shadowDoms", new WeakSet), Gs(this, "mutationCb"), Gs(this, "scrollCb"), Gs(this, "bypassOptions"), Gs(this, "mirror"), Gs(this, "restoreHandlers", []), this.mutationCb = ss.mutationCb, this.scrollCb = ss.scrollCb, this.bypassOptions = ss.bypassOptions, this.mirror = ss.mirror, this.init()
       }
       init() {
         this.reset(), this.patchAttachShadow(Element, document)
       }
-      addShadowRoot(II, RI) {
-        if (!SI(II)) return;
-        if (this.shadowDoms.has(II)) return;
-        this.shadowDoms.add(II);
-        const [sI] = Ne({
+      addShadowRoot(ss, ds) {
+        if (!es(ss)) return;
+        if (this.shadowDoms.has(ss)) return;
+        this.shadowDoms.add(ss);
+        const [xs] = hB({
           ...this.bypassOptions,
-          doc: RI,
+          doc: ds,
           mutationCb: this.mutationCb,
           mirror: this.mirror,
           shadowDomManager: this
-        }, II);
-        this.restoreHandlers.push((() => sI.disconnect())), this.restoreHandlers.push(oe({
+        }, ss);
+        this.restoreHandlers.push((() => xs.disconnect())), this.restoreHandlers.push(sG({
           ...this.bypassOptions,
           scrollCb: this.scrollCb,
-          doc: II,
+          doc: ss,
           mirror: this.mirror
         })), setTimeout((() => {
-          II.adoptedStyleSheets && II.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(II.adoptedStyleSheets, this.mirror.getId(hT.host(II))), this.restoreHandlers.push(Rg({
+          ss.adoptedStyleSheets && ss.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(ss.adoptedStyleSheets, this.mirror.getId(xB.host(ss))), this.restoreHandlers.push(JG({
             mirror: this.mirror,
             stylesheetManager: this.bypassOptions.stylesheetManager
-          }, II))
+          }, ss))
         }), 0)
       }
-      observeAttachShadow(II) {
-        II.contentWindow && II.contentDocument && this.patchAttachShadow(II.contentWindow.Element, II.contentDocument)
+      observeAttachShadow(ss) {
+        ss.contentWindow && ss.contentDocument && this.patchAttachShadow(ss.contentWindow.Element, ss.contentDocument)
       }
-      patchAttachShadow(II, RI) {
-        const sI = this;
-        this.restoreHandlers.push(yT(II.prototype, "attachShadow", (function(II) {
-          return function(WI) {
-            const QI = II.call(this, WI),
-              TI = hT.shadowRoot(this);
-            return TI && de(this) && sI.addShadowRoot(TI, RI), QI
+      patchAttachShadow(ss, ds) {
+        const xs = this;
+        this.restoreHandlers.push(dB(ss.prototype, "attachShadow", (function(ss) {
+          return function(fs) {
+            const Bs = ss.call(this, fs),
+              Gs = xB.shadowRoot(this);
+            return Gs && UB(this) && xs.addShadowRoot(Gs, ds), Bs
           }
         })))
       }
       reset() {
-        this.restoreHandlers.forEach((II => {
+        this.restoreHandlers.forEach((ss => {
           try {
-            II()
-          } catch (RI) {}
+            ss()
+          } catch (ds) {}
         })), this.restoreHandlers = [], this.shadowDoms = new WeakSet
       }
     }
-    for (var Mg = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", Og = "undefined" === typeof Uint8Array ? [] : new Uint8Array(256), lg = 0; lg < 64; lg++) Og[Mg.charCodeAt(lg)] = lg;
-    const Ag = new Map;
-    const cg = (II, RI, sI) => {
-      if (!II || !qg(II, RI) && "object" !== typeof II) return;
-      const WI = function(II, RI) {
-        let sI = Ag.get(II);
-        return sI || (sI = new Map, Ag.set(II, sI)), sI.has(RI) || sI.set(RI, []), sI.get(RI)
-      }(sI, II.constructor.name);
-      let QI = WI.indexOf(II);
-      return -1 === QI && (QI = WI.length, WI.push(II)), QI
+    for (var qG = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", NG = "undefined" === typeof Uint8Array ? [] : new Uint8Array(256), KG = 0; KG < 64; KG++) NG[qG.charCodeAt(KG)] = KG;
+    const wG = new Map;
+    const LG = (ss, ds, xs) => {
+      if (!ss || !iG(ss, ds) && "object" !== typeof ss) return;
+      const fs = function(ss, ds) {
+        let xs = wG.get(ss);
+        return xs || (xs = new Map, wG.set(ss, xs)), xs.has(ds) || xs.set(ds, []), xs.get(ds)
+      }(xs, ss.constructor.name);
+      let Bs = fs.indexOf(ss);
+      return -1 === Bs && (Bs = fs.length, fs.push(ss)), Bs
     };
 
-    function zg(II, RI, sI) {
-      if (II instanceof Array) return II.map((II => zg(II, RI, sI)));
-      if (null === II) return II;
-      if (II instanceof Float32Array || II instanceof Float64Array || II instanceof Int32Array || II instanceof Uint32Array || II instanceof Uint8Array || II instanceof Uint16Array || II instanceof Int16Array || II instanceof Int8Array || II instanceof Uint8ClampedArray) {
+    function VG(ss, ds, xs) {
+      if (ss instanceof Array) return ss.map((ss => VG(ss, ds, xs)));
+      if (null === ss) return ss;
+      if (ss instanceof Float32Array || ss instanceof Float64Array || ss instanceof Int32Array || ss instanceof Uint32Array || ss instanceof Uint8Array || ss instanceof Uint16Array || ss instanceof Int16Array || ss instanceof Int8Array || ss instanceof Uint8ClampedArray) {
         return {
-          rr_type: II.constructor.name,
-          args: [Object.values(II)]
+          rr_type: ss.constructor.name,
+          args: [Object.values(ss)]
         }
       }
-      if (II instanceof ArrayBuffer) {
+      if (ss instanceof ArrayBuffer) {
         return {
-          rr_type: II.constructor.name,
-          base64: function(II) {
-            var RI, sI = new Uint8Array(II),
-              WI = sI.length,
-              QI = "";
-            for (RI = 0; RI < WI; RI += 3) QI += Mg[sI[RI] >> 2], QI += Mg[(3 & sI[RI]) << 4 | sI[RI + 1] >> 4], QI += Mg[(15 & sI[RI + 1]) << 2 | sI[RI + 2] >> 6], QI += Mg[63 & sI[RI + 2]];
-            return WI % 3 === 2 ? QI = QI.substring(0, QI.length - 1) + "=" : WI % 3 === 1 && (QI = QI.substring(0, QI.length - 2) + "=="), QI
-          }(II)
+          rr_type: ss.constructor.name,
+          base64: function(ss) {
+            var ds, xs = new Uint8Array(ss),
+              fs = xs.length,
+              Bs = "";
+            for (ds = 0; ds < fs; ds += 3) Bs += qG[xs[ds] >> 2], Bs += qG[(3 & xs[ds]) << 4 | xs[ds + 1] >> 4], Bs += qG[(15 & xs[ds + 1]) << 2 | xs[ds + 2] >> 6], Bs += qG[63 & xs[ds + 2]];
+            return fs % 3 === 2 ? Bs = Bs.substring(0, Bs.length - 1) + "=" : fs % 3 === 1 && (Bs = Bs.substring(0, Bs.length - 2) + "=="), Bs
+          }(ss)
         }
       }
-      if (II instanceof DataView) {
+      if (ss instanceof DataView) {
         return {
-          rr_type: II.constructor.name,
-          args: [zg(II.buffer, RI, sI), II.byteOffset, II.byteLength]
+          rr_type: ss.constructor.name,
+          args: [VG(ss.buffer, ds, xs), ss.byteOffset, ss.byteLength]
         }
       }
-      if (II instanceof HTMLImageElement) {
-        const RI = II.constructor.name,
+      if (ss instanceof HTMLImageElement) {
+        const ds = ss.constructor.name,
           {
-            src: sI
-          } = II;
+            src: xs
+          } = ss;
         return {
-          rr_type: RI,
-          src: sI
+          rr_type: ds,
+          src: xs
         }
       }
-      if (II instanceof HTMLCanvasElement) {
+      if (ss instanceof HTMLCanvasElement) {
         return {
           rr_type: "HTMLImageElement",
-          src: II.toDataURL()
+          src: ss.toDataURL()
         }
       }
-      if (II instanceof ImageData) {
+      if (ss instanceof ImageData) {
         return {
-          rr_type: II.constructor.name,
-          args: [zg(II.data, RI, sI), II.width, II.height]
+          rr_type: ss.constructor.name,
+          args: [VG(ss.data, ds, xs), ss.width, ss.height]
         }
       }
-      if (qg(II, RI) || "object" === typeof II) {
+      if (iG(ss, ds) || "object" === typeof ss) {
         return {
-          rr_type: II.constructor.name,
-          index: cg(II, RI, sI)
+          rr_type: ss.constructor.name,
+          index: LG(ss, ds, xs)
         }
       }
-      return II
+      return ss
     }
-    const Jg = (II, RI, sI) => II.map((II => zg(II, RI, sI))),
-      qg = (II, RI) => {
-        const sI = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((II => "function" === typeof RI[II]));
-        return Boolean(sI.find((sI => II instanceof RI[sI])))
+    const FG = (ss, ds, xs) => ss.map((ss => VG(ss, ds, xs))),
+      iG = (ss, ds) => {
+        const xs = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((ss => "function" === typeof ds[ss]));
+        return Boolean(xs.find((xs => ss instanceof ds[xs])))
       };
 
-    function Xg(II, RI, sI, WI) {
-      const QI = [];
+    function OG(ss, ds, xs, fs) {
+      const Bs = [];
       try {
-        const TI = yT(II.HTMLCanvasElement.prototype, "getContext", (function(II) {
-          return function(QI) {
-            for (var TI = arguments.length, eI = new Array(TI > 1 ? TI - 1 : 0), gI = 1; gI < TI; gI++) eI[gI - 1] = arguments[gI];
-            if (!Oe(this, RI, sI, !0)) {
-              const II = function(II) {
-                return "experimental-webgl" === II ? "webgl" : II
-              }(QI);
-              if ("__context" in this || (this.__context = II), WI && ["webgl", "webgl2"].includes(II))
-                if (eI[0] && "object" === typeof eI[0]) {
-                  const II = eI[0];
-                  II.preserveDrawingBuffer || (II.preserveDrawingBuffer = !0)
-                } else eI.splice(0, 1, {
+        const Gs = dB(ss.HTMLCanvasElement.prototype, "getContext", (function(ss) {
+          return function(Bs) {
+            for (var Gs = arguments.length, Ys = new Array(Gs > 1 ? Gs - 1 : 0), Xs = 1; Xs < Gs; Xs++) Ys[Xs - 1] = arguments[Xs];
+            if (!NB(this, ds, xs, !0)) {
+              const ss = function(ss) {
+                return "experimental-webgl" === ss ? "webgl" : ss
+              }(Bs);
+              if ("__context" in this || (this.__context = ss), fs && ["webgl", "webgl2"].includes(ss))
+                if (Ys[0] && "object" === typeof Ys[0]) {
+                  const ss = Ys[0];
+                  ss.preserveDrawingBuffer || (ss.preserveDrawingBuffer = !0)
+                } else Ys.splice(0, 1, {
                   preserveDrawingBuffer: !0
                 })
             }
-            return II.apply(this, [QI, ...eI])
+            return ss.apply(this, [Bs, ...Ys])
           }
         }));
-        QI.push(TI)
+        Bs.push(Gs)
       } catch {
         console.error("failed to patch HTMLCanvasElement.prototype.getContext")
       }
       return () => {
-        QI.forEach((II => II()))
+        Bs.forEach((ss => ss()))
       }
     }
 
-    function wg(II, RI, sI, WI, QI, TI) {
-      const eI = [],
-        gI = Object.getOwnPropertyNames(II);
-      for (const MI of gI)
-        if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(MI)) try {
-          if ("function" !== typeof II[MI]) continue;
-          const gI = yT(II, MI, (function(II) {
+    function pG(ss, ds, xs, fs, Bs, Gs) {
+      const Ys = [],
+        Xs = Object.getOwnPropertyNames(ss);
+      for (const rs of Xs)
+        if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(rs)) try {
+          if ("function" !== typeof ss[rs]) continue;
+          const Xs = dB(ss, rs, (function(ss) {
             return function() {
-              for (var eI = arguments.length, gI = new Array(eI), OI = 0; OI < eI; OI++) gI[OI] = arguments[OI];
-              const lI = II.apply(this, gI);
-              if (cg(lI, TI, this), "tagName" in this.canvas && !Oe(this.canvas, WI, QI, !0)) {
-                const II = Jg(gI, TI, this),
-                  WI = {
-                    type: RI,
-                    property: MI,
-                    args: II
+              for (var Ys = arguments.length, Xs = new Array(Ys), Es = 0; Es < Ys; Es++) Xs[Es] = arguments[Es];
+              const qs = ss.apply(this, Xs);
+              if (LG(qs, Gs, this), "tagName" in this.canvas && !NB(this.canvas, fs, Bs, !0)) {
+                const ss = FG(Xs, Gs, this),
+                  fs = {
+                    type: ds,
+                    property: rs,
+                    args: ss
                   };
-                sI(this.canvas, WI)
+                xs(this.canvas, fs)
               }
-              return lI
+              return qs
             }
           }));
-          eI.push(gI)
+          Ys.push(Xs)
         } catch {
-          const WI = Qe(II, MI, {
-            set(II) {
-              sI(this.canvas, {
-                type: RI,
-                property: MI,
-                args: [II],
+          const fs = YB(ss, rs, {
+            set(ss) {
+              xs(this.canvas, {
+                type: ds,
+                property: rs,
+                args: [ss],
                 setter: !0
               })
             }
           });
-          eI.push(WI)
+          Ys.push(fs)
         }
-      return eI
+      return Ys
     }
-    const Eg = '(function() {\n  "use strict";\n  var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n  var lookup = typeof Uint8Array === "undefined" ? [] : new Uint8Array(256);\n  for (var i = 0; i < chars.length; i++) {\n    lookup[chars.charCodeAt(i)] = i;\n  }\n  var encode = function(arraybuffer) {\n    var bytes = new Uint8Array(arraybuffer), i2, len = bytes.length, base64 = "";\n    for (i2 = 0; i2 < len; i2 += 3) {\n      base64 += chars[bytes[i2] >> 2];\n      base64 += chars[(bytes[i2] & 3) << 4 | bytes[i2 + 1] >> 4];\n      base64 += chars[(bytes[i2 + 1] & 15) << 2 | bytes[i2 + 2] >> 6];\n      base64 += chars[bytes[i2 + 2] & 63];\n    }\n    if (len % 3 === 2) {\n      base64 = base64.substring(0, base64.length - 1) + "=";\n    } else if (len % 3 === 1) {\n      base64 = base64.substring(0, base64.length - 2) + "==";\n    }\n    return base64;\n  };\n  const lastBlobMap = /* @__PURE__ */ new Map();\n  const transparentBlobMap = /* @__PURE__ */ new Map();\n  async function getTransparentBlobFor(width, height, dataURLOptions) {\n    const id = `${width}-${height}`;\n    if ("OffscreenCanvas" in globalThis) {\n      if (transparentBlobMap.has(id)) return transparentBlobMap.get(id);\n      const offscreen = new OffscreenCanvas(width, height);\n      offscreen.getContext("2d");\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      transparentBlobMap.set(id, base64);\n      return base64;\n    } else {\n      return "";\n    }\n  }\n  const worker = self;\n  worker.onmessage = async function(e) {\n    if ("OffscreenCanvas" in globalThis) {\n      const { id, bitmap, width, height, dataURLOptions } = e.data;\n      const transparentBase64 = getTransparentBlobFor(\n        width,\n        height,\n        dataURLOptions\n      );\n      const offscreen = new OffscreenCanvas(width, height);\n      const ctx = offscreen.getContext("2d");\n      ctx.drawImage(bitmap, 0, 0);\n      bitmap.close();\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const type = blob.type;\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      if (!lastBlobMap.has(id) && await transparentBase64 === base64) {\n        lastBlobMap.set(id, base64);\n        return worker.postMessage({ id });\n      }\n      if (lastBlobMap.get(id) === base64) return worker.postMessage({ id });\n      worker.postMessage({\n        id,\n        type,\n        base64,\n        width,\n        height\n      });\n      lastBlobMap.set(id, base64);\n    } else {\n      return worker.postMessage({ id: e.data.id });\n    }\n  };\n})();\n//# sourceMappingURL=image-bitmap-data-url-worker-IJpC7g_b.js.map\n',
-      kg = "undefined" !== typeof self && self.Blob && new Blob([Eg], {
+    const uG = '(function() {\n  "use strict";\n  var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n  var lookup = typeof Uint8Array === "undefined" ? [] : new Uint8Array(256);\n  for (var i = 0; i < chars.length; i++) {\n    lookup[chars.charCodeAt(i)] = i;\n  }\n  var encode = function(arraybuffer) {\n    var bytes = new Uint8Array(arraybuffer), i2, len = bytes.length, base64 = "";\n    for (i2 = 0; i2 < len; i2 += 3) {\n      base64 += chars[bytes[i2] >> 2];\n      base64 += chars[(bytes[i2] & 3) << 4 | bytes[i2 + 1] >> 4];\n      base64 += chars[(bytes[i2 + 1] & 15) << 2 | bytes[i2 + 2] >> 6];\n      base64 += chars[bytes[i2 + 2] & 63];\n    }\n    if (len % 3 === 2) {\n      base64 = base64.substring(0, base64.length - 1) + "=";\n    } else if (len % 3 === 1) {\n      base64 = base64.substring(0, base64.length - 2) + "==";\n    }\n    return base64;\n  };\n  const lastBlobMap = /* @__PURE__ */ new Map();\n  const transparentBlobMap = /* @__PURE__ */ new Map();\n  async function getTransparentBlobFor(width, height, dataURLOptions) {\n    const id = `${width}-${height}`;\n    if ("OffscreenCanvas" in globalThis) {\n      if (transparentBlobMap.has(id)) return transparentBlobMap.get(id);\n      const offscreen = new OffscreenCanvas(width, height);\n      offscreen.getContext("2d");\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      transparentBlobMap.set(id, base64);\n      return base64;\n    } else {\n      return "";\n    }\n  }\n  const worker = self;\n  worker.onmessage = async function(e) {\n    if ("OffscreenCanvas" in globalThis) {\n      const { id, bitmap, width, height, dataURLOptions } = e.data;\n      const transparentBase64 = getTransparentBlobFor(\n        width,\n        height,\n        dataURLOptions\n      );\n      const offscreen = new OffscreenCanvas(width, height);\n      const ctx = offscreen.getContext("2d");\n      ctx.drawImage(bitmap, 0, 0);\n      bitmap.close();\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const type = blob.type;\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      if (!lastBlobMap.has(id) && await transparentBase64 === base64) {\n        lastBlobMap.set(id, base64);\n        return worker.postMessage({ id });\n      }\n      if (lastBlobMap.get(id) === base64) return worker.postMessage({ id });\n      worker.postMessage({\n        id,\n        type,\n        base64,\n        width,\n        height\n      });\n      lastBlobMap.set(id, base64);\n    } else {\n      return worker.postMessage({ id: e.data.id });\n    }\n  };\n})();\n//# sourceMappingURL=image-bitmap-data-url-worker-IJpC7g_b.js.map\n',
+      gG = "undefined" !== typeof self && self.Blob && new Blob([uG], {
         type: "text/javascript;charset=utf-8"
       });
 
-    function bg(II) {
-      let RI;
+    function eG(ss) {
+      let ds;
       try {
-        if (RI = kg && (self.URL || self.webkitURL).createObjectURL(kg), !RI) throw "";
-        const sI = new Worker(RI, {
-          name: null == II ? void 0 : II.name
+        if (ds = gG && (self.URL || self.webkitURL).createObjectURL(gG), !ds) throw "";
+        const xs = new Worker(ds, {
+          name: null == ss ? void 0 : ss.name
         });
-        return sI.addEventListener("error", (() => {
-          (self.URL || self.webkitURL).revokeObjectURL(RI)
-        })), sI
-      } catch (sI) {
-        return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(Eg), {
-          name: null == II ? void 0 : II.name
+        return xs.addEventListener("error", (() => {
+          (self.URL || self.webkitURL).revokeObjectURL(ds)
+        })), xs
+      } catch (xs) {
+        return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(uG), {
+          name: null == ss ? void 0 : ss.name
         })
       } finally {
-        RI && (self.URL || self.webkitURL).revokeObjectURL(RI)
+        ds && (self.URL || self.webkitURL).revokeObjectURL(ds)
       }
     }
-    class xg {
-      constructor(II) {
-        TI(this, "pendingCanvasMutations", new Map), TI(this, "rafStamps", {
+    class RG {
+      constructor(ss) {
+        Gs(this, "pendingCanvasMutations", new Map), Gs(this, "rafStamps", {
           latestId: 0,
           invokeId: null
-        }), TI(this, "mirror"), TI(this, "mutationCb"), TI(this, "resetObservers"), TI(this, "frozen", !1), TI(this, "locked", !1), TI(this, "processMutation", ((II, RI) => {
-          !(this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId) && this.rafStamps.invokeId || (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(II) || this.pendingCanvasMutations.set(II, []), this.pendingCanvasMutations.get(II).push(RI)
+        }), Gs(this, "mirror"), Gs(this, "mutationCb"), Gs(this, "resetObservers"), Gs(this, "frozen", !1), Gs(this, "locked", !1), Gs(this, "processMutation", ((ss, ds) => {
+          !(this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId) && this.rafStamps.invokeId || (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(ss) || this.pendingCanvasMutations.set(ss, []), this.pendingCanvasMutations.get(ss).push(ds)
         }));
         const {
-          sampling: RI = "all",
-          win: sI,
-          blockClass: WI,
-          blockSelector: QI,
-          recordCanvas: eI,
-          dataURLOptions: gI
-        } = II;
-        this.mutationCb = II.mutationCb, this.mirror = II.mirror, eI && "all" === RI && this.initCanvasMutationObserver(sI, WI, QI), eI && "number" === typeof RI && this.initCanvasFPSObserver(RI, sI, WI, QI, {
-          dataURLOptions: gI
+          sampling: ds = "all",
+          win: xs,
+          blockClass: fs,
+          blockSelector: Bs,
+          recordCanvas: Ys,
+          dataURLOptions: Xs
+        } = ss;
+        this.mutationCb = ss.mutationCb, this.mirror = ss.mirror, Ys && "all" === ds && this.initCanvasMutationObserver(xs, fs, Bs), Ys && "number" === typeof ds && this.initCanvasFPSObserver(ds, xs, fs, Bs, {
+          dataURLOptions: Xs
         })
       }
       reset() {
@@ -8582,27 +8583,27 @@ export const modules = {
       unlock() {
         this.locked = !1
       }
-      initCanvasFPSObserver(II, RI, sI, WI, QI) {
-        const TI = Xg(RI, sI, WI, !0),
-          eI = new Map,
-          gI = new bg;
-        gI.onmessage = II => {
+      initCanvasFPSObserver(ss, ds, xs, fs, Bs) {
+        const Gs = OG(ds, xs, fs, !0),
+          Ys = new Map,
+          Xs = new eG;
+        Xs.onmessage = ss => {
           const {
-            id: RI
-          } = II.data;
-          if (eI.set(RI, !1), !("base64" in II.data)) return;
+            id: ds
+          } = ss.data;
+          if (Ys.set(ds, !1), !("base64" in ss.data)) return;
           const {
-            base64: sI,
-            type: WI,
-            width: QI,
-            height: TI
-          } = II.data;
+            base64: xs,
+            type: fs,
+            width: Bs,
+            height: Gs
+          } = ss.data;
           this.mutationCb({
-            id: RI,
-            type: Ce["2D"],
+            id: ds,
+            type: AB["2D"],
             commands: [{
               property: "clearRect",
-              args: [0, 0, QI, TI]
+              args: [0, 0, Bs, Gs]
             }, {
               property: "drawImage",
               args: [{
@@ -8611,245 +8612,245 @@ export const modules = {
                   rr_type: "Blob",
                   data: [{
                     rr_type: "ArrayBuffer",
-                    base64: sI
+                    base64: xs
                   }],
-                  type: WI
+                  type: fs
                 }]
               }, 0, 0]
             }]
           })
         };
-        const MI = 1e3 / II;
-        let OI, lI = 0;
-        const AI = II => {
-          lI && II - lI < MI || (lI = II, (() => {
-            const II = [];
-            return RI.document.querySelectorAll("canvas").forEach((RI => {
-              Oe(RI, sI, WI, !0) || II.push(RI)
-            })), II
-          })().forEach((async II => {
-            var RI;
-            const sI = this.mirror.getId(II);
-            if (eI.get(sI)) return;
-            if (0 === II.width || 0 === II.height) return;
-            if (eI.set(sI, !0), ["webgl", "webgl2"].includes(II.__context)) {
-              const sI = II.getContext(II.__context);
-              !1 === (null == (RI = null == sI ? void 0 : sI.getContextAttributes()) ? void 0 : RI.preserveDrawingBuffer) && sI.clear(sI.COLOR_BUFFER_BIT)
+        const rs = 1e3 / ss;
+        let Es, qs = 0;
+        const Ns = ss => {
+          qs && ss - qs < rs || (qs = ss, (() => {
+            const ss = [];
+            return ds.document.querySelectorAll("canvas").forEach((ds => {
+              NB(ds, xs, fs, !0) || ss.push(ds)
+            })), ss
+          })().forEach((async ss => {
+            var ds;
+            const xs = this.mirror.getId(ss);
+            if (Ys.get(xs)) return;
+            if (0 === ss.width || 0 === ss.height) return;
+            if (Ys.set(xs, !0), ["webgl", "webgl2"].includes(ss.__context)) {
+              const xs = ss.getContext(ss.__context);
+              !1 === (null == (ds = null == xs ? void 0 : xs.getContextAttributes()) ? void 0 : ds.preserveDrawingBuffer) && xs.clear(xs.COLOR_BUFFER_BIT)
             }
-            const WI = await createImageBitmap(II);
-            gI.postMessage({
-              id: sI,
-              bitmap: WI,
-              width: II.width,
-              height: II.height,
-              dataURLOptions: QI.dataURLOptions
-            }, [WI])
-          }))), OI = requestAnimationFrame(AI)
+            const fs = await createImageBitmap(ss);
+            Xs.postMessage({
+              id: xs,
+              bitmap: fs,
+              width: ss.width,
+              height: ss.height,
+              dataURLOptions: Bs.dataURLOptions
+            }, [fs])
+          }))), Es = requestAnimationFrame(Ns)
         };
-        OI = requestAnimationFrame(AI), this.resetObservers = () => {
-          TI(), cancelAnimationFrame(OI)
+        Es = requestAnimationFrame(Ns), this.resetObservers = () => {
+          Gs(), cancelAnimationFrame(Es)
         }
       }
-      initCanvasMutationObserver(II, RI, sI) {
+      initCanvasMutationObserver(ss, ds, xs) {
         this.startRAFTimestamping(), this.startPendingCanvasMutationFlusher();
-        const WI = Xg(II, RI, sI, !1),
-          QI = function(II, RI, sI, WI) {
-            const QI = [],
-              TI = Object.getOwnPropertyNames(RI.CanvasRenderingContext2D.prototype);
-            for (const eI of TI) try {
-              if ("function" !== typeof RI.CanvasRenderingContext2D.prototype[eI]) continue;
-              const TI = yT(RI.CanvasRenderingContext2D.prototype, eI, (function(QI) {
+        const fs = OG(ss, ds, xs, !1),
+          Bs = function(ss, ds, xs, fs) {
+            const Bs = [],
+              Gs = Object.getOwnPropertyNames(ds.CanvasRenderingContext2D.prototype);
+            for (const Ys of Gs) try {
+              if ("function" !== typeof ds.CanvasRenderingContext2D.prototype[Ys]) continue;
+              const Gs = dB(ds.CanvasRenderingContext2D.prototype, Ys, (function(Bs) {
                 return function() {
-                  for (var TI = arguments.length, gI = new Array(TI), MI = 0; MI < TI; MI++) gI[MI] = arguments[MI];
-                  return Oe(this.canvas, sI, WI, !0) || setTimeout((() => {
-                    const sI = Jg(gI, RI, this);
-                    II(this.canvas, {
-                      type: Ce["2D"],
-                      property: eI,
-                      args: sI
+                  for (var Gs = arguments.length, Xs = new Array(Gs), rs = 0; rs < Gs; rs++) Xs[rs] = arguments[rs];
+                  return NB(this.canvas, xs, fs, !0) || setTimeout((() => {
+                    const xs = FG(Xs, ds, this);
+                    ss(this.canvas, {
+                      type: AB["2D"],
+                      property: Ys,
+                      args: xs
                     })
-                  }), 0), QI.apply(this, gI)
+                  }), 0), Bs.apply(this, Xs)
                 }
               }));
-              QI.push(TI)
+              Bs.push(Gs)
             } catch {
-              const sI = Qe(RI.CanvasRenderingContext2D.prototype, eI, {
-                set(RI) {
-                  II(this.canvas, {
-                    type: Ce["2D"],
-                    property: eI,
-                    args: [RI],
+              const xs = YB(ds.CanvasRenderingContext2D.prototype, Ys, {
+                set(ds) {
+                  ss(this.canvas, {
+                    type: AB["2D"],
+                    property: Ys,
+                    args: [ds],
                     setter: !0
                   })
                 }
               });
-              QI.push(sI)
+              Bs.push(xs)
             }
             return () => {
-              QI.forEach((II => II()))
+              Bs.forEach((ss => ss()))
             }
-          }(this.processMutation.bind(this), II, RI, sI),
-          TI = function(II, RI, sI, WI) {
-            const QI = [];
-            return "undefined" !== typeof RI.WebGLRenderingContext && QI.push(...wg(RI.WebGLRenderingContext.prototype, Ce.WebGL, II, sI, WI, RI)), "undefined" !== typeof RI.WebGL2RenderingContext && QI.push(...wg(RI.WebGL2RenderingContext.prototype, Ce.WebGL2, II, sI, WI, RI)), () => {
-              QI.forEach((II => II()))
+          }(this.processMutation.bind(this), ss, ds, xs),
+          Gs = function(ss, ds, xs, fs) {
+            const Bs = [];
+            return "undefined" !== typeof ds.WebGLRenderingContext && Bs.push(...pG(ds.WebGLRenderingContext.prototype, AB.WebGL, ss, xs, fs, ds)), "undefined" !== typeof ds.WebGL2RenderingContext && Bs.push(...pG(ds.WebGL2RenderingContext.prototype, AB.WebGL2, ss, xs, fs, ds)), () => {
+              Bs.forEach((ss => ss()))
             }
-          }(this.processMutation.bind(this), II, RI, sI);
+          }(this.processMutation.bind(this), ss, ds, xs);
         this.resetObservers = () => {
-          WI(), QI(), TI()
+          fs(), Bs(), Gs()
         }
       }
       startPendingCanvasMutationFlusher() {
         requestAnimationFrame((() => this.flushPendingCanvasMutations()))
       }
       startRAFTimestamping() {
-        const II = RI => {
-          this.rafStamps.latestId = RI, requestAnimationFrame(II)
+        const ss = ds => {
+          this.rafStamps.latestId = ds, requestAnimationFrame(ss)
         };
-        requestAnimationFrame(II)
+        requestAnimationFrame(ss)
       }
       flushPendingCanvasMutations() {
-        this.pendingCanvasMutations.forEach(((II, RI) => {
-          const sI = this.mirror.getId(RI);
-          this.flushPendingCanvasMutationFor(RI, sI)
+        this.pendingCanvasMutations.forEach(((ss, ds) => {
+          const xs = this.mirror.getId(ds);
+          this.flushPendingCanvasMutationFor(ds, xs)
         })), requestAnimationFrame((() => this.flushPendingCanvasMutations()))
       }
-      flushPendingCanvasMutationFor(II, RI) {
+      flushPendingCanvasMutationFor(ss, ds) {
         if (this.frozen || this.locked) return;
-        const sI = this.pendingCanvasMutations.get(II);
-        if (!sI || -1 === RI) return;
-        const WI = sI.map((II => {
+        const xs = this.pendingCanvasMutations.get(ss);
+        if (!xs || -1 === ds) return;
+        const fs = xs.map((ss => {
             const {
-              type: RI,
-              ...sI
-            } = II;
-            return sI
+              type: ds,
+              ...xs
+            } = ss;
+            return xs
           })),
           {
-            type: QI
-          } = sI[0];
+            type: Bs
+          } = xs[0];
         this.mutationCb({
-          id: RI,
-          type: QI,
-          commands: WI
-        }), this.pendingCanvasMutations.delete(II)
+          id: ds,
+          type: Bs,
+          commands: fs
+        }), this.pendingCanvasMutations.delete(ss)
       }
     }
-    class Sg {
-      constructor(II) {
-        TI(this, "trackedLinkElements", new WeakSet), TI(this, "mutationCb"), TI(this, "adoptedStyleSheetCb"), TI(this, "styleMirror", new pe), this.mutationCb = II.mutationCb, this.adoptedStyleSheetCb = II.adoptedStyleSheetCb
+    class SG {
+      constructor(ss) {
+        Gs(this, "trackedLinkElements", new WeakSet), Gs(this, "mutationCb"), Gs(this, "adoptedStyleSheetCb"), Gs(this, "styleMirror", new WB), this.mutationCb = ss.mutationCb, this.adoptedStyleSheetCb = ss.adoptedStyleSheetCb
       }
-      attachLinkElement(II, RI) {
-        "_cssText" in RI.attributes && this.mutationCb({
+      attachLinkElement(ss, ds) {
+        "_cssText" in ds.attributes && this.mutationCb({
           adds: [],
           removes: [],
           texts: [],
           attributes: [{
-            id: RI.id,
-            attributes: RI.attributes
+            id: ds.id,
+            attributes: ds.attributes
           }]
-        }), this.trackLinkElement(II)
+        }), this.trackLinkElement(ss)
       }
-      trackLinkElement(II) {
-        this.trackedLinkElements.has(II) || (this.trackedLinkElements.add(II), this.trackStylesheetInLinkElement(II))
+      trackLinkElement(ss) {
+        this.trackedLinkElements.has(ss) || (this.trackedLinkElements.add(ss), this.trackStylesheetInLinkElement(ss))
       }
-      adoptStyleSheets(II, RI) {
-        if (0 === II.length) return;
-        const sI = {
-            id: RI,
+      adoptStyleSheets(ss, ds) {
+        if (0 === ss.length) return;
+        const xs = {
+            id: ds,
             styleIds: []
           },
-          WI = [];
-        for (const QI of II) {
-          let II;
-          this.styleMirror.has(QI) ? II = this.styleMirror.getId(QI) : (II = this.styleMirror.add(QI), WI.push({
-            styleId: II,
-            rules: Array.from(QI.rules || CSSRule, ((II, RI) => ({
-              rule: pI(II, QI.href),
-              index: RI
+          fs = [];
+        for (const Bs of ss) {
+          let ss;
+          this.styleMirror.has(Bs) ? ss = this.styleMirror.getId(Bs) : (ss = this.styleMirror.add(Bs), fs.push({
+            styleId: ss,
+            rules: Array.from(Bs.rules || CSSRule, ((ss, ds) => ({
+              rule: Ss(ss, Bs.href),
+              index: ds
             })))
-          })), sI.styleIds.push(II)
+          })), xs.styleIds.push(ss)
         }
-        WI.length > 0 && (sI.styles = WI), this.adoptedStyleSheetCb(sI)
+        fs.length > 0 && (xs.styles = fs), this.adoptedStyleSheetCb(xs)
       }
       reset() {
         this.styleMirror.reset(), this.trackedLinkElements = new WeakSet
       }
-      trackStylesheetInLinkElement(II) {}
+      trackStylesheetInLinkElement(ss) {}
     }
-    class Hg {
+    class bG {
       constructor() {
-        TI(this, "nodeMap", new WeakMap), TI(this, "active", !1)
+        Gs(this, "nodeMap", new WeakMap), Gs(this, "active", !1)
       }
-      inOtherBuffer(II, RI) {
-        const sI = this.nodeMap.get(II);
-        return sI && Array.from(sI).some((II => II !== RI))
+      inOtherBuffer(ss, ds) {
+        const xs = this.nodeMap.get(ss);
+        return xs && Array.from(xs).some((ss => ss !== ds))
       }
-      add(II, RI) {
+      add(ss, ds) {
         this.active || (this.active = !0, requestAnimationFrame((() => {
           this.nodeMap = new WeakMap, this.active = !1
-        }))), this.nodeMap.set(II, (this.nodeMap.get(II) || new Set).add(RI))
+        }))), this.nodeMap.set(ss, (this.nodeMap.get(ss) || new Set).add(ds))
       }
       destroy() {}
     }
-    let pg, vg, Kg, rg = !1;
+    let WG, cG, HG, vG = !1;
     try {
-      if (2 !== Array.from([1], (II => 2 * II))[0]) {
-        const II = document.createElement("iframe");
-        document.body.appendChild(II), Array.from = (null == (WI = II.contentWindow) ? void 0 : WI.Array.from) || Array.from, document.body.removeChild(II)
+      if (2 !== Array.from([1], (ss => 2 * ss))[0]) {
+        const ss = document.createElement("iframe");
+        document.body.appendChild(ss), Array.from = (null == (fs = ss.contentWindow) ? void 0 : fs.Array.from) || Array.from, document.body.removeChild(ss)
       }
-    } catch (zM) {
-      console.debug("Unable to override Array.from", zM)
+    } catch (VY) {
+      console.debug("Unable to override Array.from", VY)
     }
-    const dg = KI();
+    const UG = Ws();
 
-    function jg() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+    function TG() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
       const {
-        emit: RI,
-        checkoutEveryNms: sI,
-        checkoutEveryNth: WI,
-        blockClass: QI = "rr-block",
-        blockSelector: TI = null,
-        ignoreClass: eI = "rr-ignore",
-        ignoreSelector: gI = null,
-        maskTextClass: MI = "rr-mask",
-        maskTextSelector: OI = null,
-        inlineStylesheet: lI = !0,
-        maskAllInputs: AI,
-        maskInputOptions: cI,
-        slimDOMOptions: zI,
-        maskInputFn: JI,
-        maskTextFn: qI,
-        hooks: XI,
-        packFn: wI,
-        sampling: EI = {},
-        dataURLOptions: kI = {},
-        mousemoveWait: bI,
-        recordDOM: xI = !0,
-        recordCanvas: SI = !1,
-        recordCrossOriginIframes: HI = !1,
-        recordAfter: pI = ("DOMContentLoaded" === II.recordAfter ? II.recordAfter : "load"),
-        userTriggeredOnInput: KI = !1,
-        collectFonts: rI = !1,
-        inlineImages: dI = !1,
-        plugins: jI,
-        keepIframeSrcFn: nI = () => !1,
-        ignoreCSSAttributes: ZI = new Set([]),
-        errorHandler: LI
-      } = II;
-      Ye = LI;
-      const CI = !HI || window.parent === window;
-      let FI = !1;
-      if (!CI) try {
-        window.parent.document && (FI = !1)
-      } catch (aI) {
-        FI = !0
+        emit: ds,
+        checkoutEveryNms: xs,
+        checkoutEveryNth: fs,
+        blockClass: Bs = "rr-block",
+        blockSelector: Gs = null,
+        ignoreClass: Ys = "rr-ignore",
+        ignoreSelector: Xs = null,
+        maskTextClass: rs = "rr-mask",
+        maskTextSelector: Es = null,
+        inlineStylesheet: qs = !0,
+        maskAllInputs: Ns,
+        maskInputOptions: Ks,
+        slimDOMOptions: ws,
+        maskInputFn: Ls,
+        maskTextFn: Vs,
+        hooks: Fs,
+        packFn: is,
+        sampling: Os = {},
+        dataURLOptions: ps = {},
+        mousemoveWait: us,
+        recordDOM: gs = !0,
+        recordCanvas: es = !1,
+        recordCrossOriginIframes: Rs = !1,
+        recordAfter: Ss = ("DOMContentLoaded" === ss.recordAfter ? ss.recordAfter : "load"),
+        userTriggeredOnInput: Ws = !1,
+        collectFonts: cs = !1,
+        inlineImages: Hs = !1,
+        plugins: vs,
+        keepIframeSrcFn: Us = () => !1,
+        ignoreCSSAttributes: Ts = new Set([]),
+        errorHandler: ys
+      } = ss;
+      PB = ys;
+      const Zs = !Rs || window.parent === window;
+      let Cs = !1;
+      if (!Zs) try {
+        window.parent.document && (Cs = !1)
+      } catch (ts) {
+        Cs = !0
       }
-      if (CI && !RI) throw new Error("emit function is required");
-      if (!CI && !FI) return () => {};
-      void 0 !== bI && void 0 === EI.mousemove && (EI.mousemove = bI), dg.reset();
-      const iI = !0 === AI ? {
+      if (Zs && !ds) throw new Error("emit function is required");
+      if (!Zs && !Cs) return () => {};
+      void 0 !== us && void 0 === Os.mousemove && (Os.mousemove = us), UG.reset();
+      const As = !0 === Ns ? {
           color: !0,
           date: !0,
           "datetime-local": !0,
@@ -8866,164 +8867,164 @@ export const modules = {
           textarea: !0,
           select: !0,
           password: !0
-        } : void 0 !== cI ? cI : {
+        } : void 0 !== Ks ? Ks : {
           password: !0
         },
-        mI = gR(zI);
-      let VI;
-      Je();
-      let DI = 0;
-      const BI = II => {
-        for (const RI of jI || []) RI.eventProcessor && (II = RI.eventProcessor(II));
-        return wI && !FI && (II = wI(II)), II
+        zs = Xj(ws);
+      let as;
+      FB();
+      let ls = 0;
+      const os = ss => {
+        for (const ds of vs || []) ds.eventProcessor && (ss = ds.eventProcessor(ss));
+        return is && !Cs && (ss = is(ss)), ss
       };
-      pg = (II, QI) => {
-        var TI;
-        const eI = II;
-        if (eI.timestamp = PT(), !(null == (TI = Ge[0]) ? void 0 : TI.isFrozen()) || eI.type === je.FullSnapshot || eI.type === je.IncrementalSnapshot && eI.data.source === ne.Mutation || Ge.forEach((II => II.unfreeze())), CI) null == RI || RI(BI(eI), QI);
-        else if (FI) {
-          const II = {
+      WG = (ss, Bs) => {
+        var Gs;
+        const Ys = ss;
+        if (Ys.timestamp = jB(), !(null == (Gs = MB[0]) ? void 0 : Gs.isFrozen()) || Ys.type === TB.FullSnapshot || Ys.type === TB.IncrementalSnapshot && Ys.data.source === yB.Mutation || MB.forEach((ss => ss.unfreeze())), Zs) null == ds || ds(os(Ys), Bs);
+        else if (Cs) {
+          const ss = {
             type: "rrweb",
-            event: BI(eI),
+            event: os(Ys),
             origin: window.location.origin,
-            isCheckout: QI
+            isCheckout: Bs
           };
-          window.parent.postMessage(II, "*")
+          window.parent.postMessage(ss, "*")
         }
-        if (eI.type === je.FullSnapshot) VI = eI, DI = 0;
-        else if (eI.type === je.IncrementalSnapshot) {
-          if (eI.data.source === ne.Mutation && eI.data.isAttachIframe) return;
-          DI++;
-          const II = WI && DI >= WI,
-            RI = sI && eI.timestamp - VI.timestamp > sI;
-          (II || RI) && vg(!0)
+        if (Ys.type === TB.FullSnapshot) as = Ys, ls = 0;
+        else if (Ys.type === TB.IncrementalSnapshot) {
+          if (Ys.data.source === yB.Mutation && Ys.data.isAttachIframe) return;
+          ls++;
+          const ss = fs && ls >= fs,
+            ds = xs && Ys.timestamp - as.timestamp > xs;
+          (ss || ds) && cG(!0)
         }
       };
-      const tI = II => {
-          pg({
-            type: je.IncrementalSnapshot,
+      const ms = ss => {
+          WG({
+            type: TB.IncrementalSnapshot,
             data: {
-              source: ne.Mutation,
-              ...II
+              source: yB.Mutation,
+              ...ss
             }
           })
         },
-        fI = II => pg({
-          type: je.IncrementalSnapshot,
+        Is = ss => WG({
+          type: TB.IncrementalSnapshot,
           data: {
-            source: ne.Scroll,
-            ...II
+            source: yB.Scroll,
+            ...ss
           }
         }),
-        YI = II => pg({
-          type: je.IncrementalSnapshot,
+        Qs = ss => WG({
+          type: TB.IncrementalSnapshot,
           data: {
-            source: ne.CanvasMutation,
-            ...II
+            source: yB.CanvasMutation,
+            ...ss
           }
         }),
-        UI = new Sg({
-          mutationCb: tI,
-          adoptedStyleSheetCb: II => pg({
-            type: je.IncrementalSnapshot,
+        ks = new SG({
+          mutationCb: ms,
+          adoptedStyleSheetCb: ss => WG({
+            type: TB.IncrementalSnapshot,
             data: {
-              source: ne.AdoptedStyleSheet,
-              ...II
+              source: yB.AdoptedStyleSheet,
+              ...ss
             }
           })
         }),
-        GI = new eg({
-          mirror: dg,
-          mutationCb: tI,
-          stylesheetManager: UI,
-          recordCrossOriginIframes: HI,
-          wrappedEmit: pg
+        Ps = new rG({
+          mirror: UG,
+          mutationCb: ms,
+          stylesheetManager: ks,
+          recordCrossOriginIframes: Rs,
+          wrappedEmit: WG
         });
-      for (const vI of jI || []) vI.getMirror && vI.getMirror({
-        nodeMirror: dg,
-        crossOriginIframeMirror: GI.crossOriginIframeMirror,
-        crossOriginIframeStyleMirror: GI.crossOriginIframeStyleMirror
+      for (const bs of vs || []) bs.getMirror && bs.getMirror({
+        nodeMirror: UG,
+        crossOriginIframeMirror: Ps.crossOriginIframeMirror,
+        crossOriginIframeStyleMirror: Ps.crossOriginIframeStyleMirror
       });
-      const uI = new Hg;
-      Kg = new xg({
-        recordCanvas: SI,
-        mutationCb: YI,
+      const ns = new bG;
+      HG = new RG({
+        recordCanvas: es,
+        mutationCb: Qs,
         win: window,
-        blockClass: QI,
-        blockSelector: TI,
-        mirror: dg,
-        sampling: EI.canvas,
-        dataURLOptions: kI
+        blockClass: Bs,
+        blockSelector: Gs,
+        mirror: UG,
+        sampling: Os.canvas,
+        dataURLOptions: ps
       });
-      const NI = new gg({
-        mutationCb: tI,
-        scrollCb: fI,
+      const Ms = new EG({
+        mutationCb: ms,
+        scrollCb: Is,
         bypassOptions: {
-          blockClass: QI,
-          blockSelector: TI,
-          maskTextClass: MI,
-          maskTextSelector: OI,
-          inlineStylesheet: lI,
-          maskInputOptions: iI,
-          dataURLOptions: kI,
-          maskTextFn: qI,
-          maskInputFn: JI,
-          recordCanvas: SI,
-          inlineImages: dI,
-          sampling: EI,
-          slimDOMOptions: mI,
-          iframeManager: GI,
-          stylesheetManager: UI,
-          canvasManager: Kg,
-          keepIframeSrcFn: nI,
-          processedNodeManager: uI
+          blockClass: Bs,
+          blockSelector: Gs,
+          maskTextClass: rs,
+          maskTextSelector: Es,
+          inlineStylesheet: qs,
+          maskInputOptions: As,
+          dataURLOptions: ps,
+          maskTextFn: Vs,
+          maskInputFn: Ls,
+          recordCanvas: es,
+          inlineImages: Hs,
+          sampling: Os,
+          slimDOMOptions: zs,
+          iframeManager: Ps,
+          stylesheetManager: ks,
+          canvasManager: HG,
+          keepIframeSrcFn: Us,
+          processedNodeManager: ns
         },
-        mirror: dg
+        mirror: UG
       });
-      vg = function() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (!xI) return;
-        pg({
-          type: je.Meta,
+      cG = function() {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (!gs) return;
+        WG({
+          type: TB.Meta,
           data: {
             href: window.location.href,
-            width: ge(),
-            height: ee()
+            width: EB(),
+            height: rB()
           }
-        }, II), UI.reset(), NI.init(), Ge.forEach((II => II.lock()));
-        const RI = function(II, RI) {
+        }, ss), ks.reset(), Ms.init(), MB.forEach((ss => ss.lock()));
+        const ds = function(ss, ds) {
           const {
-            mirror: sI = new vI,
-            blockClass: WI = "rr-block",
-            blockSelector: QI = null,
-            maskTextClass: TI = "rr-mask",
-            maskTextSelector: eI = null,
-            inlineStylesheet: gI = !0,
-            inlineImages: MI = !1,
-            recordCanvas: OI = !1,
-            maskAllInputs: lI = !1,
-            maskTextFn: AI,
-            maskInputFn: cI,
-            slimDOM: zI = !1,
-            dataURLOptions: JI,
-            preserveWhiteSpace: qI,
-            onSerialize: XI,
-            onIframeLoad: wI,
-            iframeLoadTimeout: EI,
-            onStylesheetLoad: kI,
-            stylesheetLoadTimeout: bI,
-            keepIframeSrcFn: xI = () => !1
-          } = RI;
-          return MR(II, {
-            doc: II,
-            mirror: sI,
-            blockClass: WI,
-            blockSelector: QI,
-            maskTextClass: TI,
-            maskTextSelector: eI,
+            mirror: xs = new bs,
+            blockClass: fs = "rr-block",
+            blockSelector: Bs = null,
+            maskTextClass: Gs = "rr-mask",
+            maskTextSelector: Ys = null,
+            inlineStylesheet: Xs = !0,
+            inlineImages: rs = !1,
+            recordCanvas: Es = !1,
+            maskAllInputs: qs = !1,
+            maskTextFn: Ns,
+            maskInputFn: Ks,
+            slimDOM: ws = !1,
+            dataURLOptions: Ls,
+            preserveWhiteSpace: Vs,
+            onSerialize: Fs,
+            onIframeLoad: is,
+            iframeLoadTimeout: Os,
+            onStylesheetLoad: ps,
+            stylesheetLoadTimeout: us,
+            keepIframeSrcFn: gs = () => !1
+          } = ds;
+          return rj(ss, {
+            doc: ss,
+            mirror: xs,
+            blockClass: fs,
+            blockSelector: Bs,
+            maskTextClass: Gs,
+            maskTextSelector: Ys,
             skipChild: !1,
-            inlineStylesheet: gI,
-            maskInputOptions: !0 === lI ? {
+            inlineStylesheet: Xs,
+            maskInputOptions: !0 === qs ? {
               color: !0,
               date: !0,
               "datetime-local": !0,
@@ -9040,340 +9041,340 @@ export const modules = {
               textarea: !0,
               select: !0,
               password: !0
-            } : !1 === lI ? {
+            } : !1 === qs ? {
               password: !0
-            } : lI,
-            maskTextFn: AI,
-            maskInputFn: cI,
-            slimDOMOptions: gR(zI),
-            dataURLOptions: JI,
-            inlineImages: MI,
-            recordCanvas: OI,
-            preserveWhiteSpace: qI,
-            onSerialize: XI,
-            onIframeLoad: wI,
-            iframeLoadTimeout: EI,
-            onStylesheetLoad: kI,
-            stylesheetLoadTimeout: bI,
-            keepIframeSrcFn: xI,
+            } : qs,
+            maskTextFn: Ns,
+            maskInputFn: Ks,
+            slimDOMOptions: Xj(ws),
+            dataURLOptions: Ls,
+            inlineImages: rs,
+            recordCanvas: Es,
+            preserveWhiteSpace: Vs,
+            onSerialize: Fs,
+            onIframeLoad: is,
+            iframeLoadTimeout: Os,
+            onStylesheetLoad: ps,
+            stylesheetLoadTimeout: us,
+            keepIframeSrcFn: gs,
             newlyAddedElement: !1
           })
         }(document, {
-          mirror: dg,
-          blockClass: QI,
-          blockSelector: TI,
-          maskTextClass: MI,
-          maskTextSelector: OI,
-          inlineStylesheet: lI,
-          maskAllInputs: iI,
-          maskTextFn: qI,
-          maskInputFn: JI,
-          slimDOM: mI,
-          dataURLOptions: kI,
-          recordCanvas: SI,
-          inlineImages: dI,
-          onSerialize: II => {
-            we(II, dg) && GI.addIframe(II), Ee(II, dg) && UI.trackLinkElement(II), be(II) && NI.addShadowRoot(hT.shadowRoot(II), document)
+          mirror: UG,
+          blockClass: Bs,
+          blockSelector: Gs,
+          maskTextClass: rs,
+          maskTextSelector: Es,
+          inlineStylesheet: qs,
+          maskAllInputs: As,
+          maskTextFn: Vs,
+          maskInputFn: Ls,
+          slimDOM: zs,
+          dataURLOptions: ps,
+          recordCanvas: es,
+          inlineImages: Hs,
+          onSerialize: ss => {
+            pB(ss, UG) && Ps.addIframe(ss), uB(ss, UG) && ks.trackLinkElement(ss), eB(ss) && Ms.addShadowRoot(xB.shadowRoot(ss), document)
           },
-          onIframeLoad: (II, RI) => {
-            GI.attachIframe(II, RI), NI.observeAttachShadow(II)
+          onIframeLoad: (ss, ds) => {
+            Ps.attachIframe(ss, ds), Ms.observeAttachShadow(ss)
           },
-          onStylesheetLoad: (II, RI) => {
-            UI.attachLinkElement(II, RI)
+          onStylesheetLoad: (ss, ds) => {
+            ks.attachLinkElement(ss, ds)
           },
-          keepIframeSrcFn: nI
+          keepIframeSrcFn: Us
         });
-        if (!RI) return console.warn("Failed to snapshot the document");
-        pg({
-          type: je.FullSnapshot,
+        if (!ds) return console.warn("Failed to snapshot the document");
+        WG({
+          type: TB.FullSnapshot,
           data: {
-            node: RI,
-            initialOffset: Te(window)
+            node: ds,
+            initialOffset: XB(window)
           }
-        }, II), Ge.forEach((II => II.unlock())), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && UI.adoptStyleSheets(document.adoptedStyleSheets, dg.getId(document))
+        }, ss), MB.forEach((ss => ss.unlock())), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && ks.adoptStyleSheets(document.adoptedStyleSheets, UG.getId(document))
       };
       try {
-        const II = [],
-          RI = II => {
-            var RI;
-            return Ue(sg)({
-              mutationCb: tI,
-              mousemoveCb: (II, RI) => pg({
-                type: je.IncrementalSnapshot,
+        const ss = [],
+          ds = ss => {
+            var ds;
+            return nB(BG)({
+              mutationCb: ms,
+              mousemoveCb: (ss, ds) => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: RI,
-                  positions: II
+                  source: ds,
+                  positions: ss
                 }
               }),
-              mouseInteractionCb: II => pg({
-                type: je.IncrementalSnapshot,
+              mouseInteractionCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: ne.MouseInteraction,
-                  ...II
+                  source: yB.MouseInteraction,
+                  ...ss
                 }
               }),
-              scrollCb: fI,
-              viewportResizeCb: II => pg({
-                type: je.IncrementalSnapshot,
+              scrollCb: Is,
+              viewportResizeCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: ne.ViewportResize,
-                  ...II
+                  source: yB.ViewportResize,
+                  ...ss
                 }
               }),
-              inputCb: II => pg({
-                type: je.IncrementalSnapshot,
+              inputCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: ne.Input,
-                  ...II
+                  source: yB.Input,
+                  ...ss
                 }
               }),
-              mediaInteractionCb: II => pg({
-                type: je.IncrementalSnapshot,
+              mediaInteractionCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: ne.MediaInteraction,
-                  ...II
+                  source: yB.MediaInteraction,
+                  ...ss
                 }
               }),
-              styleSheetRuleCb: II => pg({
-                type: je.IncrementalSnapshot,
+              styleSheetRuleCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: ne.StyleSheetRule,
-                  ...II
+                  source: yB.StyleSheetRule,
+                  ...ss
                 }
               }),
-              styleDeclarationCb: II => pg({
-                type: je.IncrementalSnapshot,
+              styleDeclarationCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: ne.StyleDeclaration,
-                  ...II
+                  source: yB.StyleDeclaration,
+                  ...ss
                 }
               }),
-              canvasMutationCb: YI,
-              fontCb: II => pg({
-                type: je.IncrementalSnapshot,
+              canvasMutationCb: Qs,
+              fontCb: ss => WG({
+                type: TB.IncrementalSnapshot,
                 data: {
-                  source: ne.Font,
-                  ...II
+                  source: yB.Font,
+                  ...ss
                 }
               }),
-              selectionCb: II => {
-                pg({
-                  type: je.IncrementalSnapshot,
+              selectionCb: ss => {
+                WG({
+                  type: TB.IncrementalSnapshot,
                   data: {
-                    source: ne.Selection,
-                    ...II
+                    source: yB.Selection,
+                    ...ss
                   }
                 })
               },
-              customElementCb: II => {
-                pg({
-                  type: je.IncrementalSnapshot,
+              customElementCb: ss => {
+                WG({
+                  type: TB.IncrementalSnapshot,
                   data: {
-                    source: ne.CustomElement,
-                    ...II
+                    source: yB.CustomElement,
+                    ...ss
                   }
                 })
               },
-              blockClass: QI,
-              ignoreClass: eI,
-              ignoreSelector: gI,
-              maskTextClass: MI,
-              maskTextSelector: OI,
-              maskInputOptions: iI,
-              inlineStylesheet: lI,
-              sampling: EI,
-              recordDOM: xI,
-              recordCanvas: SI,
-              inlineImages: dI,
-              userTriggeredOnInput: KI,
-              collectFonts: rI,
-              doc: II,
-              maskInputFn: JI,
-              maskTextFn: qI,
-              keepIframeSrcFn: nI,
-              blockSelector: TI,
-              slimDOMOptions: mI,
-              dataURLOptions: kI,
-              mirror: dg,
-              iframeManager: GI,
-              stylesheetManager: UI,
-              shadowDomManager: NI,
-              processedNodeManager: uI,
-              canvasManager: Kg,
-              ignoreCSSAttributes: ZI,
-              plugins: (null == (RI = null == jI ? void 0 : jI.filter((II => II.observer))) ? void 0 : RI.map((II => ({
-                observer: II.observer,
-                options: II.options,
-                callback: RI => pg({
-                  type: je.Plugin,
+              blockClass: Bs,
+              ignoreClass: Ys,
+              ignoreSelector: Xs,
+              maskTextClass: rs,
+              maskTextSelector: Es,
+              maskInputOptions: As,
+              inlineStylesheet: qs,
+              sampling: Os,
+              recordDOM: gs,
+              recordCanvas: es,
+              inlineImages: Hs,
+              userTriggeredOnInput: Ws,
+              collectFonts: cs,
+              doc: ss,
+              maskInputFn: Ls,
+              maskTextFn: Vs,
+              keepIframeSrcFn: Us,
+              blockSelector: Gs,
+              slimDOMOptions: zs,
+              dataURLOptions: ps,
+              mirror: UG,
+              iframeManager: Ps,
+              stylesheetManager: ks,
+              shadowDomManager: Ms,
+              processedNodeManager: ns,
+              canvasManager: HG,
+              ignoreCSSAttributes: Ts,
+              plugins: (null == (ds = null == vs ? void 0 : vs.filter((ss => ss.observer))) ? void 0 : ds.map((ss => ({
+                observer: ss.observer,
+                options: ss.options,
+                callback: ds => WG({
+                  type: TB.Plugin,
                   data: {
-                    plugin: II.name,
-                    payload: RI
+                    plugin: ss.name,
+                    payload: ds
                   }
                 })
               })))) || []
-            }, XI)
+            }, Fs)
           };
-        GI.addLoadListener((sI => {
+        Ps.addLoadListener((xs => {
           try {
-            II.push(RI(sI.contentDocument))
-          } catch (WI) {
-            console.warn(WI)
+            ss.push(ds(xs.contentDocument))
+          } catch (fs) {
+            console.warn(fs)
           }
         }));
-        const sI = () => {
-          vg(), II.push(RI(document)), rg = !0
+        const xs = () => {
+          cG(), ss.push(ds(document)), vG = !0
         };
-        return ["interactive", "complete"].includes(document.readyState) ? sI() : (II.push(Ie("DOMContentLoaded", (() => {
-          pg({
-            type: je.DomContentLoaded,
+        return ["interactive", "complete"].includes(document.readyState) ? xs() : (ss.push(fB("DOMContentLoaded", (() => {
+          WG({
+            type: TB.DomContentLoaded,
             data: {}
-          }), "DOMContentLoaded" === pI && sI()
-        }))), II.push(Ie("load", (() => {
-          pg({
-            type: je.Load,
+          }), "DOMContentLoaded" === Ss && xs()
+        }))), ss.push(fB("load", (() => {
+          WG({
+            type: TB.Load,
             data: {}
-          }), "load" === pI && sI()
+          }), "load" === Ss && xs()
         }), window))), () => {
-          II.forEach((II => {
+          ss.forEach((ss => {
             try {
-              II()
-            } catch (RI) {
-              String(RI).toLowerCase().includes("cross-origin") || console.warn(RI)
+              ss()
+            } catch (ds) {
+              String(ds).toLowerCase().includes("cross-origin") || console.warn(ds)
             }
-          })), uI.destroy(), rg = !1, Ye = void 0
+          })), ns.destroy(), vG = !1, PB = void 0
         }
-      } catch (oI) {
-        console.warn(oI)
+      } catch (hs) {
+        console.warn(hs)
       }
     }
 
-    function ng() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window,
-        RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : document;
-      if ("scrollBehavior" in RI.documentElement.style && !0 !== II.__forceSmoothScrollPolyfill__) return;
-      const sI = II.HTMLElement || II.Element,
-        WI = {
-          scroll: II.scroll || II.scrollTo,
-          scrollBy: II.scrollBy,
-          elementScroll: sI.prototype.scroll || gI,
-          scrollIntoView: sI.prototype.scrollIntoView
+    function yG() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window,
+        ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : document;
+      if ("scrollBehavior" in ds.documentElement.style && !0 !== ss.__forceSmoothScrollPolyfill__) return;
+      const xs = ss.HTMLElement || ss.Element,
+        fs = {
+          scroll: ss.scroll || ss.scrollTo,
+          scrollBy: ss.scrollBy,
+          elementScroll: xs.prototype.scroll || Xs,
+          scrollIntoView: xs.prototype.scrollIntoView
         },
-        QI = II.performance && II.performance.now ? II.performance.now.bind(II.performance) : Date.now;
-      const TI = (eI = II.navigator.userAgent, new RegExp(["MSIE ", "Trident/", "Edge/"].join("|")).test(eI) ? 1 : 0);
-      var eI;
+        Bs = ss.performance && ss.performance.now ? ss.performance.now.bind(ss.performance) : Date.now;
+      const Gs = (Ys = ss.navigator.userAgent, new RegExp(["MSIE ", "Trident/", "Edge/"].join("|")).test(Ys) ? 1 : 0);
+      var Ys;
 
-      function gI(II, RI) {
-        this.scrollLeft = II, this.scrollTop = RI
+      function Xs(ss, ds) {
+        this.scrollLeft = ss, this.scrollTop = ds
       }
 
-      function MI(II) {
-        if (null === II || "object" !== typeof II || void 0 === II.behavior || "auto" === II.behavior || "instant" === II.behavior) return !0;
-        if ("object" === typeof II && "smooth" === II.behavior) return !1;
-        throw new TypeError("behavior member of ScrollOptions " + II.behavior + " is not a valid value for enumeration ScrollBehavior.")
+      function rs(ss) {
+        if (null === ss || "object" !== typeof ss || void 0 === ss.behavior || "auto" === ss.behavior || "instant" === ss.behavior) return !0;
+        if ("object" === typeof ss && "smooth" === ss.behavior) return !1;
+        throw new TypeError("behavior member of ScrollOptions " + ss.behavior + " is not a valid value for enumeration ScrollBehavior.")
       }
 
-      function OI(II, RI) {
-        return "Y" === RI ? II.clientHeight + TI < II.scrollHeight : "X" === RI ? II.clientWidth + TI < II.scrollWidth : void 0
+      function Es(ss, ds) {
+        return "Y" === ds ? ss.clientHeight + Gs < ss.scrollHeight : "X" === ds ? ss.clientWidth + Gs < ss.scrollWidth : void 0
       }
 
-      function lI(RI, sI) {
-        const WI = II.getComputedStyle(RI, null)["overflow" + sI];
-        return "auto" === WI || "scroll" === WI
+      function qs(ds, xs) {
+        const fs = ss.getComputedStyle(ds, null)["overflow" + xs];
+        return "auto" === fs || "scroll" === fs
       }
 
-      function AI(II) {
-        const RI = OI(II, "Y") && lI(II, "Y"),
-          sI = OI(II, "X") && lI(II, "X");
-        return RI || sI
+      function Ns(ss) {
+        const ds = Es(ss, "Y") && qs(ss, "Y"),
+          xs = Es(ss, "X") && qs(ss, "X");
+        return ds || xs
       }
 
-      function cI(RI) {
-        let sI, WI, TI, eI = (QI() - RI.startTime) / 468;
-        var gI;
-        eI = eI > 1 ? 1 : eI, gI = eI, sI = .5 * (1 - Math.cos(Math.PI * gI)), WI = RI.startX + (RI.x - RI.startX) * sI, TI = RI.startY + (RI.y - RI.startY) * sI, RI.method.call(RI.scrollable, WI, TI), WI === RI.x && TI === RI.y || II.requestAnimationFrame(cI.bind(II, RI))
+      function Ks(ds) {
+        let xs, fs, Gs, Ys = (Bs() - ds.startTime) / 468;
+        var Xs;
+        Ys = Ys > 1 ? 1 : Ys, Xs = Ys, xs = .5 * (1 - Math.cos(Math.PI * Xs)), fs = ds.startX + (ds.x - ds.startX) * xs, Gs = ds.startY + (ds.y - ds.startY) * xs, ds.method.call(ds.scrollable, fs, Gs), fs === ds.x && Gs === ds.y || ss.requestAnimationFrame(Ks.bind(ss, ds))
       }
 
-      function zI(sI, TI, eI) {
-        let MI, OI, lI, AI;
-        const zI = QI();
-        sI === RI.body ? (MI = II, OI = II.scrollX || II.pageXOffset, lI = II.scrollY || II.pageYOffset, AI = WI.scroll) : (MI = sI, OI = sI.scrollLeft, lI = sI.scrollTop, AI = gI), cI({
-          scrollable: MI,
-          method: AI,
-          startTime: zI,
-          startX: OI,
-          startY: lI,
-          x: TI,
-          y: eI
+      function ws(xs, Gs, Ys) {
+        let rs, Es, qs, Ns;
+        const ws = Bs();
+        xs === ds.body ? (rs = ss, Es = ss.scrollX || ss.pageXOffset, qs = ss.scrollY || ss.pageYOffset, Ns = fs.scroll) : (rs = xs, Es = xs.scrollLeft, qs = xs.scrollTop, Ns = Xs), Ks({
+          scrollable: rs,
+          method: Ns,
+          startTime: ws,
+          startX: Es,
+          startY: qs,
+          x: Gs,
+          y: Ys
         })
       }
-      II.scroll = II.scrollTo = function() {
-        void 0 !== arguments[0] && (!0 !== MI(arguments[0]) ? zI.call(II, RI.body, void 0 !== arguments[0].left ? ~~arguments[0].left : II.scrollX || II.pageXOffset, void 0 !== arguments[0].top ? ~~arguments[0].top : II.scrollY || II.pageYOffset) : WI.scroll.call(II, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : II.scrollX || II.pageXOffset, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : II.scrollY || II.pageYOffset))
-      }, II.scrollBy = function() {
-        void 0 !== arguments[0] && (MI(arguments[0]) ? WI.scrollBy.call(II, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : 0, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : 0) : zI.call(II, RI.body, ~~arguments[0].left + (II.scrollX || II.pageXOffset), ~~arguments[0].top + (II.scrollY || II.pageYOffset)))
-      }, sI.prototype.scroll = sI.prototype.scrollTo = function() {
+      ss.scroll = ss.scrollTo = function() {
+        void 0 !== arguments[0] && (!0 !== rs(arguments[0]) ? ws.call(ss, ds.body, void 0 !== arguments[0].left ? ~~arguments[0].left : ss.scrollX || ss.pageXOffset, void 0 !== arguments[0].top ? ~~arguments[0].top : ss.scrollY || ss.pageYOffset) : fs.scroll.call(ss, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : ss.scrollX || ss.pageXOffset, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : ss.scrollY || ss.pageYOffset))
+      }, ss.scrollBy = function() {
+        void 0 !== arguments[0] && (rs(arguments[0]) ? fs.scrollBy.call(ss, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : 0, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : 0) : ws.call(ss, ds.body, ~~arguments[0].left + (ss.scrollX || ss.pageXOffset), ~~arguments[0].top + (ss.scrollY || ss.pageYOffset)))
+      }, xs.prototype.scroll = xs.prototype.scrollTo = function() {
         if (void 0 === arguments[0]) return;
-        if (!0 === MI(arguments[0])) {
+        if (!0 === rs(arguments[0])) {
           if ("number" === typeof arguments[0] && void 0 === arguments[1]) throw new SyntaxError("Value could not be converted");
-          return void WI.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left : "object" !== typeof arguments[0] ? ~~arguments[0] : this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top : void 0 !== arguments[1] ? ~~arguments[1] : this.scrollTop)
+          return void fs.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left : "object" !== typeof arguments[0] ? ~~arguments[0] : this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top : void 0 !== arguments[1] ? ~~arguments[1] : this.scrollTop)
         }
-        const II = arguments[0].left,
-          RI = arguments[0].top;
-        zI.call(this, this, "undefined" === typeof II ? this.scrollLeft : ~~II, "undefined" === typeof RI ? this.scrollTop : ~~RI)
-      }, sI.prototype.scrollBy = function() {
-        void 0 !== arguments[0] && (!0 !== MI(arguments[0]) ? this.scroll({
+        const ss = arguments[0].left,
+          ds = arguments[0].top;
+        ws.call(this, this, "undefined" === typeof ss ? this.scrollLeft : ~~ss, "undefined" === typeof ds ? this.scrollTop : ~~ds)
+      }, xs.prototype.scrollBy = function() {
+        void 0 !== arguments[0] && (!0 !== rs(arguments[0]) ? this.scroll({
           left: ~~arguments[0].left + this.scrollLeft,
           top: ~~arguments[0].top + this.scrollTop,
           behavior: arguments[0].behavior
-        }) : WI.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left + this.scrollLeft : ~~arguments[0] + this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top + this.scrollTop : ~~arguments[1] + this.scrollTop))
-      }, sI.prototype.scrollIntoView = function() {
-        if (!0 === MI(arguments[0])) return void WI.scrollIntoView.call(this, void 0 === arguments[0] || arguments[0]);
-        const sI = function(II) {
-            for (; II !== RI.body && !1 === AI(II);) II = II.parentNode || II.host;
-            return II
+        }) : fs.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left + this.scrollLeft : ~~arguments[0] + this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top + this.scrollTop : ~~arguments[1] + this.scrollTop))
+      }, xs.prototype.scrollIntoView = function() {
+        if (!0 === rs(arguments[0])) return void fs.scrollIntoView.call(this, void 0 === arguments[0] || arguments[0]);
+        const xs = function(ss) {
+            for (; ss !== ds.body && !1 === Ns(ss);) ss = ss.parentNode || ss.host;
+            return ss
           }(this),
-          QI = sI.getBoundingClientRect(),
-          TI = this.getBoundingClientRect();
-        sI !== RI.body ? (zI.call(this, sI, sI.scrollLeft + TI.left - QI.left, sI.scrollTop + TI.top - QI.top), "fixed" !== II.getComputedStyle(sI).position && II.scrollBy({
-          left: QI.left,
-          top: QI.top,
+          Bs = xs.getBoundingClientRect(),
+          Gs = this.getBoundingClientRect();
+        xs !== ds.body ? (ws.call(this, xs, xs.scrollLeft + Gs.left - Bs.left, xs.scrollTop + Gs.top - Bs.top), "fixed" !== ss.getComputedStyle(xs).position && ss.scrollBy({
+          left: Bs.left,
+          top: Bs.top,
           behavior: "smooth"
-        })) : II.scrollBy({
-          left: TI.left,
-          top: TI.top,
+        })) : ss.scrollBy({
+          left: Gs.left,
+          top: Gs.top,
           behavior: "smooth"
         })
       }
     }
-    jg.addCustomEvent = (II, RI) => {
-      if (!rg) throw new Error("please add custom event after start recording");
-      pg({
-        type: je.Custom,
+    TG.addCustomEvent = (ss, ds) => {
+      if (!vG) throw new Error("please add custom event after start recording");
+      WG({
+        type: TB.Custom,
         data: {
-          tag: II,
-          payload: RI
+          tag: ss,
+          payload: ds
         }
       })
-    }, jg.freezePage = () => {
-      Ge.forEach((II => II.freeze()))
-    }, jg.takeFullSnapshot = II => {
-      if (!rg) throw new Error("please take full snapshot after start recording");
-      vg(II)
-    }, jg.mirror = dg;
-    class Zg {
+    }, TG.freezePage = () => {
+      MB.forEach((ss => ss.freeze()))
+    }, TG.takeFullSnapshot = ss => {
+      if (!vG) throw new Error("please take full snapshot after start recording");
+      cG(ss)
+    }, TG.mirror = UG;
+    class ZG {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
-          RI = arguments.length > 1 ? arguments[1] : void 0;
-        TI(this, "timeOffset", 0), TI(this, "speed"), TI(this, "actions"), TI(this, "raf", null), TI(this, "lastTimestamp"), this.actions = II, this.speed = RI.speed
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
+          ds = arguments.length > 1 ? arguments[1] : void 0;
+        Gs(this, "timeOffset", 0), Gs(this, "speed"), Gs(this, "actions"), Gs(this, "raf", null), Gs(this, "lastTimestamp"), this.actions = ss, this.speed = ds.speed
       }
-      addAction(II) {
-        const RI = !0 === this.raf;
-        if (!this.actions.length || this.actions[this.actions.length - 1].delay <= II.delay) this.actions.push(II);
+      addAction(ss) {
+        const ds = !0 === this.raf;
+        if (!this.actions.length || this.actions[this.actions.length - 1].delay <= ss.delay) this.actions.push(ss);
         else {
-          const RI = this.findActionIndex(II);
-          this.actions.splice(RI, 0, II)
+          const ds = this.findActionIndex(ss);
+          this.actions.splice(ds, 0, ss)
         }
-        RI && (this.raf = requestAnimationFrame(this.rafCheck.bind(this)))
+        ds && (this.raf = requestAnimationFrame(this.rafCheck.bind(this)))
       }
       start() {
         this.timeOffset = 0, this.lastTimestamp = performance.now(), this.raf = requestAnimationFrame(this.rafCheck.bind(this))
@@ -9382,287 +9383,287 @@ export const modules = {
         !0 === this.raf && this.rafCheck()
       }
       rafCheck() {
-        const II = performance.now();
-        for (this.timeOffset += (II - this.lastTimestamp) * this.speed, this.lastTimestamp = II; this.actions.length;) {
-          const II = this.actions[0];
-          if (!(this.timeOffset >= II.delay)) break;
-          this.actions.shift(), II.doAction()
+        const ss = performance.now();
+        for (this.timeOffset += (ss - this.lastTimestamp) * this.speed, this.lastTimestamp = ss; this.actions.length;) {
+          const ss = this.actions[0];
+          if (!(this.timeOffset >= ss.delay)) break;
+          this.actions.shift(), ss.doAction()
         }
         this.actions.length > 0 ? this.raf = requestAnimationFrame(this.rafCheck.bind(this)) : this.raf = !0
       }
       clear() {
         this.raf && (!0 !== this.raf && cancelAnimationFrame(this.raf), this.raf = null), this.actions.length = 0
       }
-      setSpeed(II) {
-        this.speed = II
+      setSpeed(ss) {
+        this.speed = ss
       }
       isActive() {
         return null !== this.raf
       }
-      findActionIndex(II) {
-        let RI = 0,
-          sI = this.actions.length - 1;
-        for (; RI <= sI;) {
-          const WI = Math.floor((RI + sI) / 2);
-          if (this.actions[WI].delay < II.delay) RI = WI + 1;
+      findActionIndex(ss) {
+        let ds = 0,
+          xs = this.actions.length - 1;
+        for (; ds <= xs;) {
+          const fs = Math.floor((ds + xs) / 2);
+          if (this.actions[fs].delay < ss.delay) ds = fs + 1;
           else {
-            if (!(this.actions[WI].delay > II.delay)) return WI + 1;
-            sI = WI - 1
+            if (!(this.actions[fs].delay > ss.delay)) return fs + 1;
+            xs = fs - 1
           }
         }
-        return RI
+        return ds
       }
     }
 
-    function Lg(II, RI) {
-      if (II.type === je.IncrementalSnapshot && II.data.source === ne.MouseMove && II.data.positions && II.data.positions.length) {
-        const sI = II.data.positions[0].timeOffset,
-          WI = II.timestamp + sI;
-        return II.delay = WI - RI, WI - RI
+    function CG(ss, ds) {
+      if (ss.type === TB.IncrementalSnapshot && ss.data.source === yB.MouseMove && ss.data.positions && ss.data.positions.length) {
+        const xs = ss.data.positions[0].timeOffset,
+          fs = ss.timestamp + xs;
+        return ss.delay = fs - ds, fs - ds
       }
-      return II.delay = II.timestamp - RI, II.delay
+      return ss.delay = ss.timestamp - ds, ss.delay
     }
 
-    function Cg(II, RI) {
-      var sI = "function" == typeof Symbol && II[Symbol.iterator];
-      if (!sI) return II;
-      var WI, QI, TI = sI.call(II),
-        eI = [];
+    function AG(ss, ds) {
+      var xs = "function" == typeof Symbol && ss[Symbol.iterator];
+      if (!xs) return ss;
+      var fs, Bs, Gs = xs.call(ss),
+        Ys = [];
       try {
         for (;
-          (void 0 === RI || RI-- > 0) && !(WI = TI.next()).done;) eI.push(WI.value)
-      } catch (gI) {
-        QI = {
-          error: gI
+          (void 0 === ds || ds-- > 0) && !(fs = Gs.next()).done;) Ys.push(fs.value)
+      } catch (Xs) {
+        Bs = {
+          error: Xs
         }
       } finally {
         try {
-          WI && !WI.done && (sI = TI.return) && sI.call(TI)
+          fs && !fs.done && (xs = Gs.return) && xs.call(Gs)
         } finally {
-          if (QI) throw QI.error
+          if (Bs) throw Bs.error
         }
       }
-      return eI
+      return Ys
     }
-    var Fg, ig;
-    (ig = Fg || (Fg = {}))[ig.NotStarted = 0] = "NotStarted", ig[ig.Running = 1] = "Running", ig[ig.Stopped = 2] = "Stopped";
-    var mg = {
+    var zG, aG;
+    (aG = zG || (zG = {}))[aG.NotStarted = 0] = "NotStarted", aG[aG.Running = 1] = "Running", aG[aG.Stopped = 2] = "Stopped";
+    var lG = {
       type: "xstate.init"
     };
 
-    function Vg(II) {
-      return void 0 === II ? [] : [].concat(II)
+    function oG(ss) {
+      return void 0 === ss ? [] : [].concat(ss)
     }
 
-    function Dg(II) {
+    function mG(ss) {
       return {
         type: "xstate.assign",
-        assignment: II
+        assignment: ss
       }
     }
 
-    function Bg(II, RI) {
-      return "string" == typeof(II = "string" == typeof II && RI && RI[II] ? RI[II] : II) ? {
-        type: II
-      } : "function" == typeof II ? {
-        type: II.name,
-        exec: II
-      } : II
+    function IG(ss, ds) {
+      return "string" == typeof(ss = "string" == typeof ss && ds && ds[ss] ? ds[ss] : ss) ? {
+        type: ss
+      } : "function" == typeof ss ? {
+        type: ss.name,
+        exec: ss
+      } : ss
     }
 
-    function tg(II) {
-      return function(RI) {
-        return II === RI
+    function QG(ss) {
+      return function(ds) {
+        return ss === ds
       }
     }
 
-    function fg(II) {
-      return "string" == typeof II ? {
-        type: II
-      } : II
+    function kG(ss) {
+      return "string" == typeof ss ? {
+        type: ss
+      } : ss
     }
 
-    function Yg(II, RI) {
+    function PG(ss, ds) {
       return {
-        value: II,
-        context: RI,
+        value: ss,
+        context: ds,
         actions: [],
         changed: !1,
-        matches: tg(II)
+        matches: QG(ss)
       }
     }
 
-    function Ug(II, RI, sI) {
-      var WI = RI,
-        QI = !1;
-      return [II.filter((function(II) {
-        if ("xstate.assign" === II.type) {
-          QI = !0;
-          var RI = Object.assign({}, WI);
-          return "function" == typeof II.assignment ? RI = II.assignment(WI, sI) : Object.keys(II.assignment).forEach((function(QI) {
-            RI[QI] = "function" == typeof II.assignment[QI] ? II.assignment[QI](WI, sI) : II.assignment[QI]
-          })), WI = RI, !1
+    function nG(ss, ds, xs) {
+      var fs = ds,
+        Bs = !1;
+      return [ss.filter((function(ss) {
+        if ("xstate.assign" === ss.type) {
+          Bs = !0;
+          var ds = Object.assign({}, fs);
+          return "function" == typeof ss.assignment ? ds = ss.assignment(fs, xs) : Object.keys(ss.assignment).forEach((function(Bs) {
+            ds[Bs] = "function" == typeof ss.assignment[Bs] ? ss.assignment[Bs](fs, xs) : ss.assignment[Bs]
+          })), fs = ds, !1
         }
         return !0
-      })), WI, QI]
+      })), fs, Bs]
     }
 
-    function Gg(II, RI) {
-      void 0 === RI && (RI = {});
-      var sI = Cg(Ug(Vg(II.states[II.initial].entry).map((function(II) {
-          return Bg(II, RI.actions)
-        })), II.context, mg), 2),
-        WI = sI[0],
-        QI = sI[1],
-        TI = {
-          config: II,
-          _options: RI,
+    function MG(ss, ds) {
+      void 0 === ds && (ds = {});
+      var xs = AG(nG(oG(ss.states[ss.initial].entry).map((function(ss) {
+          return IG(ss, ds.actions)
+        })), ss.context, lG), 2),
+        fs = xs[0],
+        Bs = xs[1],
+        Gs = {
+          config: ss,
+          _options: ds,
           initialState: {
-            value: II.initial,
-            actions: WI,
-            context: QI,
-            matches: tg(II.initial)
+            value: ss.initial,
+            actions: fs,
+            context: Bs,
+            matches: QG(ss.initial)
           },
-          transition: function(RI, sI) {
-            var WI, QI, eI = "string" == typeof RI ? {
-                value: RI,
-                context: II.context
-              } : RI,
-              gI = eI.value,
-              MI = eI.context,
-              OI = fg(sI),
-              lI = II.states[gI];
-            if (lI.on) {
-              var AI = Vg(lI.on[OI.type]);
+          transition: function(ds, xs) {
+            var fs, Bs, Ys = "string" == typeof ds ? {
+                value: ds,
+                context: ss.context
+              } : ds,
+              Xs = Ys.value,
+              rs = Ys.context,
+              Es = kG(xs),
+              qs = ss.states[Xs];
+            if (qs.on) {
+              var Ns = oG(qs.on[Es.type]);
               try {
-                for (var cI = function(II) {
-                    var RI = "function" == typeof Symbol && Symbol.iterator,
-                      sI = RI && II[RI],
-                      WI = 0;
-                    if (sI) return sI.call(II);
-                    if (II && "number" == typeof II.length) return {
+                for (var Ks = function(ss) {
+                    var ds = "function" == typeof Symbol && Symbol.iterator,
+                      xs = ds && ss[ds],
+                      fs = 0;
+                    if (xs) return xs.call(ss);
+                    if (ss && "number" == typeof ss.length) return {
                       next: function() {
-                        return II && WI >= II.length && (II = void 0), {
-                          value: II && II[WI++],
-                          done: !II
+                        return ss && fs >= ss.length && (ss = void 0), {
+                          value: ss && ss[fs++],
+                          done: !ss
                         }
                       }
                     };
-                    throw new TypeError(RI ? "Object is not iterable." : "Symbol.iterator is not defined.")
-                  }(AI), zI = cI.next(); !zI.done; zI = cI.next()) {
-                  var JI = zI.value;
-                  if (void 0 === JI) return Yg(gI, MI);
-                  var qI = "string" == typeof JI ? {
-                      target: JI
-                    } : JI,
-                    XI = qI.target,
-                    wI = qI.actions,
-                    EI = void 0 === wI ? [] : wI,
-                    kI = qI.cond,
-                    bI = void 0 === kI ? function() {
+                    throw new TypeError(ds ? "Object is not iterable." : "Symbol.iterator is not defined.")
+                  }(Ns), ws = Ks.next(); !ws.done; ws = Ks.next()) {
+                  var Ls = ws.value;
+                  if (void 0 === Ls) return PG(Xs, rs);
+                  var Vs = "string" == typeof Ls ? {
+                      target: Ls
+                    } : Ls,
+                    Fs = Vs.target,
+                    is = Vs.actions,
+                    Os = void 0 === is ? [] : is,
+                    ps = Vs.cond,
+                    us = void 0 === ps ? function() {
                       return !0
-                    } : kI,
-                    xI = void 0 === XI,
-                    SI = null != XI ? XI : gI,
-                    HI = II.states[SI];
-                  if (bI(MI, OI)) {
-                    var pI = Cg(Ug((xI ? Vg(EI) : [].concat(lI.exit, EI, HI.entry).filter((function(II) {
-                        return II
-                      }))).map((function(II) {
-                        return Bg(II, TI._options.actions)
-                      })), MI, OI), 3),
-                      vI = pI[0],
-                      KI = pI[1],
-                      rI = pI[2],
-                      dI = null != XI ? XI : gI;
+                    } : ps,
+                    gs = void 0 === Fs,
+                    es = null != Fs ? Fs : Xs,
+                    Rs = ss.states[es];
+                  if (us(rs, Es)) {
+                    var Ss = AG(nG((gs ? oG(Os) : [].concat(qs.exit, Os, Rs.entry).filter((function(ss) {
+                        return ss
+                      }))).map((function(ss) {
+                        return IG(ss, Gs._options.actions)
+                      })), rs, Es), 3),
+                      bs = Ss[0],
+                      Ws = Ss[1],
+                      cs = Ss[2],
+                      Hs = null != Fs ? Fs : Xs;
                     return {
-                      value: dI,
-                      context: KI,
-                      actions: vI,
-                      changed: XI !== gI || vI.length > 0 || rI,
-                      matches: tg(dI)
+                      value: Hs,
+                      context: Ws,
+                      actions: bs,
+                      changed: Fs !== Xs || bs.length > 0 || cs,
+                      matches: QG(Hs)
                     }
                   }
                 }
-              } catch (ig) {
-                WI = {
-                  error: ig
+              } catch (aG) {
+                fs = {
+                  error: aG
                 }
               } finally {
                 try {
-                  zI && !zI.done && (QI = cI.return) && QI.call(cI)
+                  ws && !ws.done && (Bs = Ks.return) && Bs.call(Ks)
                 } finally {
-                  if (WI) throw WI.error
+                  if (fs) throw fs.error
                 }
               }
             }
-            return Yg(gI, MI)
+            return PG(Xs, rs)
           }
         };
-      return TI
+      return Gs
     }
-    var ug = function(II, RI) {
-      return II.actions.forEach((function(sI) {
-        var WI = sI.exec;
-        return WI && WI(II.context, RI)
+    var tG = function(ss, ds) {
+      return ss.actions.forEach((function(xs) {
+        var fs = xs.exec;
+        return fs && fs(ss.context, ds)
       }))
     };
 
-    function Ng(II) {
-      var RI = II.initialState,
-        sI = Fg.NotStarted,
-        WI = new Set,
-        QI = {
-          _machine: II,
-          send: function(QI) {
-            sI === Fg.Running && (RI = II.transition(RI, QI), ug(RI, fg(QI)), WI.forEach((function(II) {
-              return II(RI)
+    function hG(ss) {
+      var ds = ss.initialState,
+        xs = zG.NotStarted,
+        fs = new Set,
+        Bs = {
+          _machine: ss,
+          send: function(Bs) {
+            xs === zG.Running && (ds = ss.transition(ds, Bs), tG(ds, kG(Bs)), fs.forEach((function(ss) {
+              return ss(ds)
             })))
           },
-          subscribe: function(II) {
-            return WI.add(II), II(RI), {
+          subscribe: function(ss) {
+            return fs.add(ss), ss(ds), {
               unsubscribe: function() {
-                return WI.delete(II)
+                return fs.delete(ss)
               }
             }
           },
-          start: function(WI) {
-            if (WI) {
-              var TI = "object" == typeof WI ? WI : {
-                context: II.config.context,
-                value: WI
+          start: function(fs) {
+            if (fs) {
+              var Gs = "object" == typeof fs ? fs : {
+                context: ss.config.context,
+                value: fs
               };
-              RI = {
-                value: TI.value,
+              ds = {
+                value: Gs.value,
                 actions: [],
-                context: TI.context,
-                matches: tg(TI.value)
+                context: Gs.context,
+                matches: QG(Gs.value)
               }
             }
-            return sI = Fg.Running, ug(RI, mg), QI
+            return xs = zG.Running, tG(ds, lG), Bs
           },
           stop: function() {
-            return sI = Fg.Stopped, WI.clear(), QI
+            return xs = zG.Stopped, fs.clear(), Bs
           },
           get state() {
-            return RI
+            return ds
           },
           get status() {
-            return sI
+            return xs
           }
         };
-      return QI
+      return Bs
     }
 
-    function ag(II, RI) {
+    function DG(ss, ds) {
       let {
-        getCastFn: sI,
-        applyEventsSynchronously: WI,
-        emitter: QI
-      } = RI;
-      return Ng(Gg({
+        getCastFn: xs,
+        applyEventsSynchronously: fs,
+        emitter: Bs
+      } = ds;
+      return hG(MG({
         id: "player",
-        context: II,
+        context: ss,
         initial: "paused",
         states: {
           playing: {
@@ -9720,260 +9721,260 @@ export const modules = {
         }
       }, {
         actions: {
-          castEvent: Dg({
-            lastPlayedEvent: (II, RI) => "CAST_EVENT" === RI.type ? RI.payload.event : II.lastPlayedEvent
+          castEvent: mG({
+            lastPlayedEvent: (ss, ds) => "CAST_EVENT" === ds.type ? ds.payload.event : ss.lastPlayedEvent
           }),
-          recordTimeOffset: Dg(((II, RI) => {
-            let sI = II.timeOffset;
-            return "payload" in RI && "timeOffset" in RI.payload && (sI = RI.payload.timeOffset), {
-              ...II,
-              timeOffset: sI,
-              baselineTime: II.events[0].timestamp + sI
+          recordTimeOffset: mG(((ss, ds) => {
+            let xs = ss.timeOffset;
+            return "payload" in ds && "timeOffset" in ds.payload && (xs = ds.payload.timeOffset), {
+              ...ss,
+              timeOffset: xs,
+              baselineTime: ss.events[0].timestamp + xs
             }
           })),
-          play(II) {
-            var RI;
+          play(ss) {
+            var ds;
             const {
-              timer: TI,
-              events: eI,
-              baselineTime: gI,
-              lastPlayedEvent: MI
-            } = II;
-            TI.clear();
-            for (const sI of eI) Lg(sI, gI);
-            const OI = function(II, RI) {
-              for (let sI = II.length - 1; sI >= 0; sI--) {
-                const WI = II[sI];
-                if (WI.type === je.Meta && WI.timestamp <= RI) return II.slice(sI)
+              timer: Gs,
+              events: Ys,
+              baselineTime: Xs,
+              lastPlayedEvent: rs
+            } = ss;
+            Gs.clear();
+            for (const xs of Ys) CG(xs, Xs);
+            const Es = function(ss, ds) {
+              for (let xs = ss.length - 1; xs >= 0; xs--) {
+                const fs = ss[xs];
+                if (fs.type === TB.Meta && fs.timestamp <= ds) return ss.slice(xs)
               }
-              return II
-            }(eI, gI);
-            let lI = null == MI ? void 0 : MI.timestamp;
-            (null == MI ? void 0 : MI.type) === je.IncrementalSnapshot && MI.data.source === ne.MouseMove && (lI = MI.timestamp + (null == (RI = MI.data.positions[0]) ? void 0 : RI.timeOffset)), gI < (lI || 0) && QI.emit(ie.PlayBack);
-            const AI = new Array;
-            for (const WI of OI)
-              if (!(lI && lI < gI && (WI.timestamp <= lI || WI === MI)))
-                if (WI.timestamp < gI) AI.push(WI);
+              return ss
+            }(Ys, Xs);
+            let qs = null == rs ? void 0 : rs.timestamp;
+            (null == rs ? void 0 : rs.type) === TB.IncrementalSnapshot && rs.data.source === yB.MouseMove && (qs = rs.timestamp + (null == (ds = rs.data.positions[0]) ? void 0 : ds.timeOffset)), Xs < (qs || 0) && Bs.emit(aB.PlayBack);
+            const Ns = new Array;
+            for (const fs of Es)
+              if (!(qs && qs < Xs && (fs.timestamp <= qs || fs === rs)))
+                if (fs.timestamp < Xs) Ns.push(fs);
                 else {
-                  const II = sI(WI, !1);
-                  TI.addAction({
+                  const ss = xs(fs, !1);
+                  Gs.addAction({
                     doAction: () => {
-                      II()
+                      ss()
                     },
-                    delay: WI.delay
+                    delay: fs.delay
                   })
-                } WI(AI), QI.emit(ie.Flush), TI.start()
+                } fs(Ns), Bs.emit(aB.Flush), Gs.start()
           },
-          pause(II) {
-            II.timer.clear()
+          pause(ss) {
+            ss.timer.clear()
           },
-          resetLastPlayedEvent: Dg((II => ({
-            ...II,
+          resetLastPlayedEvent: mG((ss => ({
+            ...ss,
             lastPlayedEvent: null
           }))),
-          startLive: Dg({
-            baselineTime: (II, RI) => (II.timer.start(), "TO_LIVE" === RI.type && RI.payload.baselineTime ? RI.payload.baselineTime : Date.now())
+          startLive: mG({
+            baselineTime: (ss, ds) => (ss.timer.start(), "TO_LIVE" === ds.type && ds.payload.baselineTime ? ds.payload.baselineTime : Date.now())
           }),
-          addEvent: Dg(((II, RI) => {
+          addEvent: mG(((ss, ds) => {
             const {
-              baselineTime: WI,
-              timer: QI,
-              events: TI
-            } = II;
-            if ("ADD_EVENT" === RI.type) {
+              baselineTime: fs,
+              timer: Bs,
+              events: Gs
+            } = ss;
+            if ("ADD_EVENT" === ds.type) {
               const {
-                event: II
-              } = RI.payload;
-              Lg(II, WI);
-              let eI = TI.length - 1;
-              if (!TI[eI] || TI[eI].timestamp <= II.timestamp) TI.push(II);
+                event: ss
+              } = ds.payload;
+              CG(ss, fs);
+              let Ys = Gs.length - 1;
+              if (!Gs[Ys] || Gs[Ys].timestamp <= ss.timestamp) Gs.push(ss);
               else {
-                let RI = -1,
-                  sI = 0;
-                for (; sI <= eI;) {
-                  const RI = Math.floor((sI + eI) / 2);
-                  TI[RI].timestamp <= II.timestamp ? sI = RI + 1 : eI = RI - 1
-                } - 1 === RI && (RI = sI), TI.splice(RI, 0, II)
+                let ds = -1,
+                  xs = 0;
+                for (; xs <= Ys;) {
+                  const ds = Math.floor((xs + Ys) / 2);
+                  Gs[ds].timestamp <= ss.timestamp ? xs = ds + 1 : Ys = ds - 1
+                } - 1 === ds && (ds = xs), Gs.splice(ds, 0, ss)
               }
-              const gI = II.timestamp < WI,
-                MI = sI(II, gI);
-              gI ? MI() : QI.isActive() && QI.addAction({
+              const Xs = ss.timestamp < fs,
+                rs = xs(ss, Xs);
+              Xs ? rs() : Bs.isActive() && Bs.addAction({
                 doAction: () => {
-                  MI()
+                  rs()
                 },
-                delay: II.delay
+                delay: ss.delay
               })
             }
             return {
-              ...II,
-              events: TI
+              ...ss,
+              events: Gs
             }
           }))
         }
       }))
     }
-    const og = new Map;
+    const sY = new Map;
 
-    function Pg(II, RI) {
-      let sI = og.get(II);
-      return sI || (sI = new Map, og.set(II, sI)), sI.has(RI) || sI.set(RI, []), sI.get(RI)
+    function jY(ss, ds) {
+      let xs = sY.get(ss);
+      return xs || (xs = new Map, sY.set(ss, xs)), xs.has(ds) || xs.set(ds, []), xs.get(ds)
     }
 
-    function yg(II, RI, sI) {
-      return async WI => {
-        if (WI && "object" === typeof WI && "rr_type" in WI) {
-          if (sI && (sI.isUnchanged = !1), "ImageBitmap" === WI.rr_type && "args" in WI) {
-            const QI = await yg(II, RI, sI)(WI.args);
-            return await createImageBitmap.apply(null, QI)
+    function dY(ss, ds, xs) {
+      return async fs => {
+        if (fs && "object" === typeof fs && "rr_type" in fs) {
+          if (xs && (xs.isUnchanged = !1), "ImageBitmap" === fs.rr_type && "args" in fs) {
+            const Bs = await dY(ss, ds, xs)(fs.args);
+            return await createImageBitmap.apply(null, Bs)
           }
-          if ("index" in WI) {
-            if (sI || null === RI) return WI;
+          if ("index" in fs) {
+            if (xs || null === ds) return fs;
             const {
-              rr_type: II,
-              index: QI
-            } = WI;
-            return Pg(RI, II)[QI]
+              rr_type: ss,
+              index: Bs
+            } = fs;
+            return jY(ds, ss)[Bs]
           }
-          if ("args" in WI) {
+          if ("args" in fs) {
             const {
-              rr_type: QI,
-              args: TI
-            } = WI;
-            return new(0, window[QI])(...await Promise.all(TI.map(yg(II, RI, sI))))
+              rr_type: Bs,
+              args: Gs
+            } = fs;
+            return new(0, window[Bs])(...await Promise.all(Gs.map(dY(ss, ds, xs))))
           }
-          if ("base64" in WI) return function(II) {
-            var RI, sI, WI, QI, TI, eI = .75 * II.length,
-              gI = II.length,
-              MI = 0;
-            "=" === II[II.length - 1] && (eI--, "=" === II[II.length - 2] && eI--);
-            var OI = new ArrayBuffer(eI),
-              lI = new Uint8Array(OI);
-            for (RI = 0; RI < gI; RI += 4) sI = Og[II.charCodeAt(RI)], WI = Og[II.charCodeAt(RI + 1)], QI = Og[II.charCodeAt(RI + 2)], TI = Og[II.charCodeAt(RI + 3)], lI[MI++] = sI << 2 | WI >> 4, lI[MI++] = (15 & WI) << 4 | QI >> 2, lI[MI++] = (3 & QI) << 6 | 63 & TI;
-            return OI
-          }(WI.base64);
-          if ("src" in WI) {
-            const RI = II.get(WI.src);
-            if (RI) return RI;
+          if ("base64" in fs) return function(ss) {
+            var ds, xs, fs, Bs, Gs, Ys = .75 * ss.length,
+              Xs = ss.length,
+              rs = 0;
+            "=" === ss[ss.length - 1] && (Ys--, "=" === ss[ss.length - 2] && Ys--);
+            var Es = new ArrayBuffer(Ys),
+              qs = new Uint8Array(Es);
+            for (ds = 0; ds < Xs; ds += 4) xs = NG[ss.charCodeAt(ds)], fs = NG[ss.charCodeAt(ds + 1)], Bs = NG[ss.charCodeAt(ds + 2)], Gs = NG[ss.charCodeAt(ds + 3)], qs[rs++] = xs << 2 | fs >> 4, qs[rs++] = (15 & fs) << 4 | Bs >> 2, qs[rs++] = (3 & Bs) << 6 | 63 & Gs;
+            return Es
+          }(fs.base64);
+          if ("src" in fs) {
+            const ds = ss.get(fs.src);
+            if (ds) return ds;
             {
-              const RI = new Image;
-              return RI.src = WI.src, II.set(WI.src, RI), RI
+              const ds = new Image;
+              return ds.src = fs.src, ss.set(fs.src, ds), ds
             }
           }
-          if ("data" in WI && "Blob" === WI.rr_type) {
-            const QI = await Promise.all(WI.data.map(yg(II, RI, sI)));
-            return new Blob(QI, {
-              type: WI.type
+          if ("data" in fs && "Blob" === fs.rr_type) {
+            const Bs = await Promise.all(fs.data.map(dY(ss, ds, xs)));
+            return new Blob(Bs, {
+              type: fs.type
             })
           }
-        } else if (Array.isArray(WI)) {
-          return await Promise.all(WI.map(yg(II, RI, sI)))
+        } else if (Array.isArray(fs)) {
+          return await Promise.all(fs.map(dY(ss, ds, xs)))
         }
-        return WI
+        return fs
       }
     }
-    const hg = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject"];
-    async function IM(II) {
+    const xY = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject"];
+    async function fY(ss) {
       let {
-        mutation: RI,
-        target: sI,
-        type: WI,
-        imageMap: QI,
-        errorHandler: TI
-      } = II;
+        mutation: ds,
+        target: xs,
+        type: fs,
+        imageMap: Bs,
+        errorHandler: Gs
+      } = ss;
       try {
-        const II = function(II, RI) {
+        const ss = function(ss, ds) {
           try {
-            return RI === Ce.WebGL ? II.getContext("webgl") || II.getContext("experimental-webgl") : II.getContext("webgl2")
-          } catch (sI) {
+            return ds === AB.WebGL ? ss.getContext("webgl") || ss.getContext("experimental-webgl") : ss.getContext("webgl2")
+          } catch (xs) {
             return null
           }
-        }(sI, WI);
-        if (!II) return;
-        if (RI.setter) return void(II[RI.property] = RI.args[0]);
-        const TI = II[RI.property],
-          eI = await Promise.all(RI.args.map(yg(QI, II)));
-        ! function(II, RI) {
-          if (!(null == RI ? void 0 : RI.constructor)) return;
+        }(xs, fs);
+        if (!ss) return;
+        if (ds.setter) return void(ss[ds.property] = ds.args[0]);
+        const Gs = ss[ds.property],
+          Ys = await Promise.all(ds.args.map(dY(Bs, ss)));
+        ! function(ss, ds) {
+          if (!(null == ds ? void 0 : ds.constructor)) return;
           const {
-            name: sI
-          } = RI.constructor;
-          if (!hg.includes(sI)) return;
-          const WI = Pg(II, sI);
-          WI.includes(RI) || WI.push(RI)
-        }(II, TI.apply(II, eI))
-      } catch (eI) {
-        TI(RI, eI)
+            name: xs
+          } = ds.constructor;
+          if (!xY.includes(xs)) return;
+          const fs = jY(ss, xs);
+          fs.includes(ds) || fs.push(ds)
+        }(ss, Gs.apply(ss, Ys))
+      } catch (Ys) {
+        Gs(ds, Ys)
       }
     }
-    async function RM(II) {
+    async function JY(ss) {
       let {
-        event: RI,
-        mutation: sI,
-        target: WI,
-        imageMap: QI,
-        canvasEventMap: TI,
-        errorHandler: eI
-      } = II;
+        event: ds,
+        mutation: xs,
+        target: fs,
+        imageMap: Bs,
+        canvasEventMap: Gs,
+        errorHandler: Ys
+      } = ss;
       try {
-        const II = TI.get(RI) || sI,
-          gI = "commands" in II ? II.commands : [II];
-        if ([Ce.WebGL, Ce.WebGL2].includes(sI.type)) {
-          for (let II = 0; II < gI.length; II++) {
-            const RI = gI[II];
-            await IM({
-              mutation: RI,
-              type: sI.type,
-              target: WI,
-              imageMap: QI,
-              errorHandler: eI
+        const ss = Gs.get(ds) || xs,
+          Xs = "commands" in ss ? ss.commands : [ss];
+        if ([AB.WebGL, AB.WebGL2].includes(xs.type)) {
+          for (let ss = 0; ss < Xs.length; ss++) {
+            const ds = Xs[ss];
+            await fY({
+              mutation: ds,
+              type: xs.type,
+              target: fs,
+              imageMap: Bs,
+              errorHandler: Ys
             })
           }
           return
         }
-        await async function(II) {
+        await async function(ss) {
           let {
-            event: RI,
-            mutations: sI,
-            target: WI,
-            imageMap: QI,
-            errorHandler: TI
-          } = II;
-          const eI = WI.getContext("2d");
-          if (!eI) return void TI(sI[0], new Error("Canvas context is null"));
-          const gI = sI.map((async II => Promise.all(II.args.map(yg(QI, eI)))));
-          (await Promise.all(gI)).forEach(((II, WI) => {
-            const gI = sI[WI];
+            event: ds,
+            mutations: xs,
+            target: fs,
+            imageMap: Bs,
+            errorHandler: Gs
+          } = ss;
+          const Ys = fs.getContext("2d");
+          if (!Ys) return void Gs(xs[0], new Error("Canvas context is null"));
+          const Xs = xs.map((async ss => Promise.all(ss.args.map(dY(Bs, Ys)))));
+          (await Promise.all(Xs)).forEach(((ss, fs) => {
+            const Xs = xs[fs];
             try {
-              if (gI.setter) return void(eI[gI.property] = gI.args[0]);
-              const sI = eI[gI.property];
-              "drawImage" === gI.property && "string" === typeof gI.args[0] ? (QI.get(RI), sI.apply(eI, gI.args)) : sI.apply(eI, II)
-            } catch (MI) {
-              TI(gI, MI)
+              if (Xs.setter) return void(Ys[Xs.property] = Xs.args[0]);
+              const xs = Ys[Xs.property];
+              "drawImage" === Xs.property && "string" === typeof Xs.args[0] ? (Bs.get(ds), xs.apply(Ys, Xs.args)) : xs.apply(Ys, ss)
+            } catch (rs) {
+              Gs(Xs, rs)
             }
           }))
         }({
-          event: RI,
-          mutations: gI,
-          target: WI,
-          imageMap: QI,
-          errorHandler: eI
+          event: ds,
+          mutations: Xs,
+          target: fs,
+          imageMap: Bs,
+          errorHandler: Ys
         })
-      } catch (gI) {
-        eI(sI, gI)
+      } catch (Xs) {
+        Ys(xs, Xs)
       }
     }
-    class sM {
-      constructor(II) {
-        TI(this, "mediaMap", new Map), TI(this, "warn"), TI(this, "service"), TI(this, "speedService"), TI(this, "emitter"), TI(this, "getCurrentTime"), TI(this, "metadataCallbackMap", new Map), this.warn = II.warn, this.service = II.service, this.speedService = II.speedService, this.emitter = II.emitter, this.getCurrentTime = II.getCurrentTime, this.emitter.on(ie.Start, this.start.bind(this)), this.emitter.on(ie.SkipStart, this.start.bind(this)), this.emitter.on(ie.Pause, this.pause.bind(this)), this.emitter.on(ie.Finish, this.pause.bind(this)), this.speedService.subscribe((() => {
+    class BY {
+      constructor(ss) {
+        Gs(this, "mediaMap", new Map), Gs(this, "warn"), Gs(this, "service"), Gs(this, "speedService"), Gs(this, "emitter"), Gs(this, "getCurrentTime"), Gs(this, "metadataCallbackMap", new Map), this.warn = ss.warn, this.service = ss.service, this.speedService = ss.speedService, this.emitter = ss.emitter, this.getCurrentTime = ss.getCurrentTime, this.emitter.on(aB.Start, this.start.bind(this)), this.emitter.on(aB.SkipStart, this.start.bind(this)), this.emitter.on(aB.Pause, this.pause.bind(this)), this.emitter.on(aB.Finish, this.pause.bind(this)), this.speedService.subscribe((() => {
           this.syncAllMediaElements()
         }))
       }
       syncAllMediaElements() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
           pause: !1
         };
-        this.mediaMap.forEach(((RI, sI) => {
-          this.syncTargetWithState(sI), II.pause && sI.pause()
+        this.mediaMap.forEach(((ds, xs) => {
+          this.syncTargetWithState(xs), ss.pause && xs.pause()
         }))
       }
       start() {
@@ -9984,264 +9985,264 @@ export const modules = {
           pause: !0
         })
       }
-      seekTo(II) {
+      seekTo(ss) {
         let {
-          time: RI,
-          target: sI,
-          mediaState: WI
-        } = II;
-        if (WI.isPlaying) {
-          const II = (RI - WI.lastInteractionTimeOffset) / 1e3 * WI.playbackRate,
-            QI = "duration" in sI && sI.duration;
-          if (Number.isNaN(QI)) return void this.waitForMetadata(sI);
-          let TI = WI.currentTimeAtLastInteraction + II;
-          sI.loop && !1 !== QI && (TI %= QI), sI.currentTime = TI
-        } else sI.pause(), sI.currentTime = WI.currentTimeAtLastInteraction
+          time: ds,
+          target: xs,
+          mediaState: fs
+        } = ss;
+        if (fs.isPlaying) {
+          const ss = (ds - fs.lastInteractionTimeOffset) / 1e3 * fs.playbackRate,
+            Bs = "duration" in xs && xs.duration;
+          if (Number.isNaN(Bs)) return void this.waitForMetadata(xs);
+          let Gs = fs.currentTimeAtLastInteraction + ss;
+          xs.loop && !1 !== Bs && (Gs %= Bs), xs.currentTime = Gs
+        } else xs.pause(), xs.currentTime = fs.currentTimeAtLastInteraction
       }
-      waitForMetadata(II) {
-        if (this.metadataCallbackMap.has(II)) return;
-        if (!("addEventListener" in II)) return;
-        const RI = () => {
-          this.metadataCallbackMap.delete(II);
-          const RI = this.mediaMap.get(II);
-          RI && this.seekTo({
+      waitForMetadata(ss) {
+        if (this.metadataCallbackMap.has(ss)) return;
+        if (!("addEventListener" in ss)) return;
+        const ds = () => {
+          this.metadataCallbackMap.delete(ss);
+          const ds = this.mediaMap.get(ss);
+          ds && this.seekTo({
             time: this.getCurrentTime(),
-            target: II,
-            mediaState: RI
+            target: ss,
+            mediaState: ds
           })
         };
-        this.metadataCallbackMap.set(II, RI), II.addEventListener("loadedmetadata", RI, {
+        this.metadataCallbackMap.set(ss, ds), ss.addEventListener("loadedmetadata", ds, {
           once: !0
         })
       }
-      getMediaStateFromMutation(II) {
+      getMediaStateFromMutation(ss) {
         let {
-          target: RI,
-          timeOffset: sI,
-          mutation: WI
-        } = II;
-        const QI = this.mediaMap.get(RI),
+          target: ds,
+          timeOffset: xs,
+          mutation: fs
+        } = ss;
+        const Bs = this.mediaMap.get(ds),
           {
-            type: TI,
-            playbackRate: eI,
-            currentTime: gI,
-            muted: MI,
-            volume: OI,
-            loop: lI
-          } = WI;
+            type: Gs,
+            playbackRate: Ys,
+            currentTime: Xs,
+            muted: rs,
+            volume: Es,
+            loop: qs
+          } = fs;
         return {
-          isPlaying: TI === Fe.Play || TI !== Fe.Pause && ((null == QI ? void 0 : QI.isPlaying) || null !== RI.getAttribute("autoplay")),
-          currentTimeAtLastInteraction: gI ?? (null == QI ? void 0 : QI.currentTimeAtLastInteraction) ?? 0,
-          lastInteractionTimeOffset: sI,
-          playbackRate: eI ?? (null == QI ? void 0 : QI.playbackRate) ?? 1,
-          volume: OI ?? (null == QI ? void 0 : QI.volume) ?? 1,
-          muted: MI ?? (null == QI ? void 0 : QI.muted) ?? null === RI.getAttribute("muted"),
-          loop: lI ?? (null == QI ? void 0 : QI.loop) ?? null === RI.getAttribute("loop")
+          isPlaying: Gs === zB.Play || Gs !== zB.Pause && ((null == Bs ? void 0 : Bs.isPlaying) || null !== ds.getAttribute("autoplay")),
+          currentTimeAtLastInteraction: Xs ?? (null == Bs ? void 0 : Bs.currentTimeAtLastInteraction) ?? 0,
+          lastInteractionTimeOffset: xs,
+          playbackRate: Ys ?? (null == Bs ? void 0 : Bs.playbackRate) ?? 1,
+          volume: Es ?? (null == Bs ? void 0 : Bs.volume) ?? 1,
+          muted: rs ?? (null == Bs ? void 0 : Bs.muted) ?? null === ds.getAttribute("muted"),
+          loop: qs ?? (null == Bs ? void 0 : Bs.loop) ?? null === ds.getAttribute("loop")
         }
       }
-      syncTargetWithState(II) {
-        const RI = this.mediaMap.get(II);
-        if (!RI) return;
+      syncTargetWithState(ss) {
+        const ds = this.mediaMap.get(ss);
+        if (!ds) return;
         const {
-          muted: sI,
-          loop: WI,
-          volume: QI,
-          isPlaying: TI
-        } = RI, eI = this.service.state.matches("paused"), gI = RI.playbackRate * this.speedService.state.context.timer.speed;
+          muted: xs,
+          loop: fs,
+          volume: Bs,
+          isPlaying: Gs
+        } = ds, Ys = this.service.state.matches("paused"), Xs = ds.playbackRate * this.speedService.state.context.timer.speed;
         try {
           this.seekTo({
             time: this.getCurrentTime(),
-            target: II,
-            mediaState: RI
-          }), II.volume !== QI && (II.volume = QI), II.muted = sI, II.loop = WI, II.playbackRate !== gI && (II.playbackRate = gI), TI && !eI ? II.play() : II.pause()
-        } catch (MI) {
-          this.warn(`Failed to replay media interactions: ${MI.message||MI}`)
+            target: ss,
+            mediaState: ds
+          }), ss.volume !== Bs && (ss.volume = Bs), ss.muted = xs, ss.loop = fs, ss.playbackRate !== Xs && (ss.playbackRate = Xs), Gs && !Ys ? ss.play() : ss.pause()
+        } catch (rs) {
+          this.warn(`Failed to replay media interactions: ${rs.message||rs}`)
         }
       }
-      addMediaElements(II, RI, sI) {
-        if (!["AUDIO", "VIDEO"].includes(II.nodeName)) return;
-        const WI = II,
-          QI = sI.getMeta(WI);
-        if (!QI || !("attributes" in QI)) return;
-        const TI = this.service.state.matches("paused"),
-          eI = QI.attributes;
-        let gI = !1;
-        gI = eI.rr_mediaState ? "played" === eI.rr_mediaState : null !== WI.getAttribute("autoplay"), gI && TI && WI.pause();
-        let MI = 1;
-        "number" === typeof eI.rr_mediaPlaybackRate && (MI = eI.rr_mediaPlaybackRate);
-        let OI = !1;
-        OI = "boolean" === typeof eI.rr_mediaMuted ? eI.rr_mediaMuted : null !== WI.getAttribute("muted");
-        let lI = !1;
-        lI = "boolean" === typeof eI.rr_mediaLoop ? eI.rr_mediaLoop : null !== WI.getAttribute("loop");
-        let AI = 1;
-        "number" === typeof eI.rr_mediaVolume && (AI = eI.rr_mediaVolume);
-        let cI = 0;
-        "number" === typeof eI.rr_mediaCurrentTime && (cI = eI.rr_mediaCurrentTime), this.mediaMap.set(WI, {
-          isPlaying: gI,
-          currentTimeAtLastInteraction: cI,
-          lastInteractionTimeOffset: RI,
-          playbackRate: MI,
-          volume: AI,
-          muted: OI,
-          loop: lI
-        }), this.syncTargetWithState(WI)
+      addMediaElements(ss, ds, xs) {
+        if (!["AUDIO", "VIDEO"].includes(ss.nodeName)) return;
+        const fs = ss,
+          Bs = xs.getMeta(fs);
+        if (!Bs || !("attributes" in Bs)) return;
+        const Gs = this.service.state.matches("paused"),
+          Ys = Bs.attributes;
+        let Xs = !1;
+        Xs = Ys.rr_mediaState ? "played" === Ys.rr_mediaState : null !== fs.getAttribute("autoplay"), Xs && Gs && fs.pause();
+        let rs = 1;
+        "number" === typeof Ys.rr_mediaPlaybackRate && (rs = Ys.rr_mediaPlaybackRate);
+        let Es = !1;
+        Es = "boolean" === typeof Ys.rr_mediaMuted ? Ys.rr_mediaMuted : null !== fs.getAttribute("muted");
+        let qs = !1;
+        qs = "boolean" === typeof Ys.rr_mediaLoop ? Ys.rr_mediaLoop : null !== fs.getAttribute("loop");
+        let Ns = 1;
+        "number" === typeof Ys.rr_mediaVolume && (Ns = Ys.rr_mediaVolume);
+        let Ks = 0;
+        "number" === typeof Ys.rr_mediaCurrentTime && (Ks = Ys.rr_mediaCurrentTime), this.mediaMap.set(fs, {
+          isPlaying: Xs,
+          currentTimeAtLastInteraction: Ks,
+          lastInteractionTimeOffset: ds,
+          playbackRate: rs,
+          volume: Ns,
+          muted: Es,
+          loop: qs
+        }), this.syncTargetWithState(fs)
       }
-      mediaMutation(II) {
+      mediaMutation(ss) {
         let {
-          target: RI,
-          timeOffset: sI,
-          mutation: WI
-        } = II;
-        this.mediaMap.set(RI, this.getMediaStateFromMutation({
-          target: RI,
-          timeOffset: sI,
-          mutation: WI
-        })), this.syncTargetWithState(RI)
+          target: ds,
+          timeOffset: xs,
+          mutation: fs
+        } = ss;
+        this.mediaMap.set(ds, this.getMediaStateFromMutation({
+          target: ds,
+          timeOffset: xs,
+          mutation: fs
+        })), this.syncTargetWithState(ds)
       }
-      isSupportedMediaElement(II) {
-        return ["AUDIO", "VIDEO"].includes(II.nodeName)
+      isSupportedMediaElement(ss) {
+        return ["AUDIO", "VIDEO"].includes(ss.nodeName)
       }
       reset() {
         this.mediaMap.clear()
       }
     }
 
-    function WM(II, RI) {
-      if ("DIALOG" !== II.nodeName || II instanceof sT) return;
-      const sI = II,
-        WI = sI.open,
-        QI = WI && sI.matches("dialog:modal"),
-        TI = sI.getAttribute("rr_open_mode"),
-        eI = "string" === typeof(null == RI ? void 0 : RI.attributes.open) || "string" === typeof sI.getAttribute("open"),
-        gI = "modal" === TI;
-      WI && !(QI && "non-modal" === TI || !QI && gI) || (sI.isConnected ? (WI && sI.close(), eI && (gI ? sI.showModal() : sI.show())) : console.warn("dialog is not attached to the dom", sI))
+    function GY(ss, ds) {
+      if ("DIALOG" !== ss.nodeName || ss instanceof BJ) return;
+      const xs = ss,
+        fs = xs.open,
+        Bs = fs && xs.matches("dialog:modal"),
+        Gs = xs.getAttribute("rr_open_mode"),
+        Ys = "string" === typeof(null == ds ? void 0 : ds.attributes.open) || "string" === typeof xs.getAttribute("open"),
+        Xs = "modal" === Gs;
+      fs && !(Bs && "non-modal" === Gs || !Bs && Xs) || (xs.isConnected ? (fs && xs.close(), Ys && (Xs ? xs.showModal() : xs.show())) : console.warn("dialog is not attached to the dom", xs))
     }
 
-    function QM(II, RI) {
-      if ("DIALOG" !== II.nodeName || II instanceof sT) return;
-      const sI = II;
-      sI.isConnected ? null === RI.attributes.open && (sI.removeAttribute("open"), sI.removeAttribute("rr_open_mode")) : console.warn("dialog is not attached to the dom", sI)
+    function YY(ss, ds) {
+      if ("DIALOG" !== ss.nodeName || ss instanceof BJ) return;
+      const xs = ss;
+      xs.isConnected ? null === ds.attributes.open && (xs.removeAttribute("open"), xs.removeAttribute("rr_open_mode")) : console.warn("dialog is not attached to the dom", xs)
     }
-    const TM = function(II) {
+    const XY = function(ss) {
         return {
-          all: II = II || new Map,
-          on: function(RI, sI) {
-            var WI = II.get(RI);
-            WI ? WI.push(sI) : II.set(RI, [sI])
+          all: ss = ss || new Map,
+          on: function(ds, xs) {
+            var fs = ss.get(ds);
+            fs ? fs.push(xs) : ss.set(ds, [xs])
           },
-          off: function(RI, sI) {
-            var WI = II.get(RI);
-            WI && (sI ? WI.splice(WI.indexOf(sI) >>> 0, 1) : II.set(RI, []))
+          off: function(ds, xs) {
+            var fs = ss.get(ds);
+            fs && (xs ? fs.splice(fs.indexOf(xs) >>> 0, 1) : ss.set(ds, []))
           },
-          emit: function(RI, sI) {
-            var WI = II.get(RI);
-            WI && WI.slice().map((function(II) {
-              II(sI)
-            })), (WI = II.get("*")) && WI.slice().map((function(II) {
-              II(RI, sI)
+          emit: function(ds, xs) {
+            var fs = ss.get(ds);
+            fs && fs.slice().map((function(ss) {
+              ss(xs)
+            })), (fs = ss.get("*")) && fs.slice().map((function(ss) {
+              ss(ds, xs)
             }))
           }
         }
       },
-      eM = "[replayer]",
-      gM = {
+      rY = "[replayer]",
+      EY = {
         duration: 500,
         lineCap: "round",
         lineWidth: 3,
         strokeStyle: "red"
       };
 
-    function MM(II) {
-      return II.type == je.IncrementalSnapshot && (II.data.source == ne.TouchMove || II.data.source == ne.MouseInteraction && II.data.type == Ze.TouchStart)
+    function qY(ss) {
+      return ss.type == TB.IncrementalSnapshot && (ss.data.source == yB.TouchMove || ss.data.source == yB.MouseInteraction && ss.data.type == ZB.TouchStart)
     }
-    class OM {
-      constructor(II, RI) {
-        var sI = this;
-        if (TI(this, "wrapper"), TI(this, "iframe"), TI(this, "UNSAFE_replayCanvas", !1), TI(this, "service"), TI(this, "speedService"), TI(this, "config"), TI(this, "usingVirtualDom", !1), TI(this, "virtualDom", new pT), TI(this, "mouse"), TI(this, "mouseTail", null), TI(this, "tailPositions", []), TI(this, "emitter", TM()), TI(this, "nextUserInteractionEvent"), TI(this, "legacy_missingNodeRetryMap", {}), TI(this, "cache", hs()), TI(this, "imageMap", new Map), TI(this, "canvasEventMap", new Map), TI(this, "mirror", KI()), TI(this, "styleMirror", new pe), TI(this, "mediaManager"), TI(this, "firstFullSnapshot", null), TI(this, "newDocumentQueue", []), TI(this, "mousePos", null), TI(this, "touchActive", null), TI(this, "lastMouseDownEvent", null), TI(this, "lastHoveredRootNode"), TI(this, "lastSelectionData", null), TI(this, "constructedStyleMutations", []), TI(this, "adoptedStyleSheets", []), TI(this, "handleResize", (II => {
+    class NY {
+      constructor(ss, ds) {
+        var xs = this;
+        if (Gs(this, "wrapper"), Gs(this, "iframe"), Gs(this, "UNSAFE_replayCanvas", !1), Gs(this, "service"), Gs(this, "speedService"), Gs(this, "config"), Gs(this, "usingVirtualDom", !1), Gs(this, "virtualDom", new WJ), Gs(this, "mouse"), Gs(this, "mouseTail", null), Gs(this, "tailPositions", []), Gs(this, "emitter", XY()), Gs(this, "nextUserInteractionEvent"), Gs(this, "legacy_missingNodeRetryMap", {}), Gs(this, "cache", jx()), Gs(this, "imageMap", new Map), Gs(this, "canvasEventMap", new Map), Gs(this, "mirror", Ws()), Gs(this, "styleMirror", new WB), Gs(this, "mediaManager"), Gs(this, "firstFullSnapshot", null), Gs(this, "newDocumentQueue", []), Gs(this, "mousePos", null), Gs(this, "touchActive", null), Gs(this, "lastMouseDownEvent", null), Gs(this, "lastHoveredRootNode"), Gs(this, "lastSelectionData", null), Gs(this, "constructedStyleMutations", []), Gs(this, "adoptedStyleSheets", []), Gs(this, "handleResize", (ss => {
             this.iframe.style.display = "inherit";
-            for (const RI of [this.mouseTail, this.iframe]) RI && (RI.setAttribute("width", String(II.width)), RI.setAttribute("height", String(II.height)))
-          })), TI(this, "applyEventsSynchronously", (II => {
-            for (const RI of II) {
-              switch (RI.type) {
-                case je.DomContentLoaded:
-                case je.Load:
+            for (const ds of [this.mouseTail, this.iframe]) ds && (ds.setAttribute("width", String(ss.width)), ds.setAttribute("height", String(ss.height)))
+          })), Gs(this, "applyEventsSynchronously", (ss => {
+            for (const ds of ss) {
+              switch (ds.type) {
+                case TB.DomContentLoaded:
+                case TB.Load:
                   continue;
-                case je.FullSnapshot:
-                case je.Meta:
-                case je.Plugin:
-                case je.IncrementalSnapshot:
+                case TB.FullSnapshot:
+                case TB.Meta:
+                case TB.Plugin:
+                case TB.IncrementalSnapshot:
               }
-              this.getCastFn(RI, !0)()
+              this.getCastFn(ds, !0)()
             }
-          })), TI(this, "getCastFn", (function(II) {
-            let RI, WI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            switch (II.type) {
-              case je.DomContentLoaded:
-              case je.Load:
+          })), Gs(this, "getCastFn", (function(ss) {
+            let ds, fs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            switch (ss.type) {
+              case TB.DomContentLoaded:
+              case TB.Load:
                 break;
-              case je.Custom:
-                RI = () => {
-                  sI.emitter.emit(ie.CustomEvent, II)
+              case TB.Custom:
+                ds = () => {
+                  xs.emitter.emit(aB.CustomEvent, ss)
                 };
                 break;
-              case je.Meta:
-                RI = () => sI.emitter.emit(ie.Resize, {
-                  width: II.data.width,
-                  height: II.data.height
+              case TB.Meta:
+                ds = () => xs.emitter.emit(aB.Resize, {
+                  width: ss.data.width,
+                  height: ss.data.height
                 });
                 break;
-              case je.FullSnapshot:
-                RI = () => {
-                  var RI;
-                  if (sI.firstFullSnapshot) {
-                    if (sI.firstFullSnapshot === II) return void(sI.firstFullSnapshot = !0)
-                  } else sI.firstFullSnapshot = !0;
-                  sI.mediaManager.reset(), sI.styleMirror.reset(), sI.rebuildFullSnapshot(II, WI), null == (RI = sI.iframe.contentWindow) || RI.scrollTo(II.data.initialOffset)
+              case TB.FullSnapshot:
+                ds = () => {
+                  var ds;
+                  if (xs.firstFullSnapshot) {
+                    if (xs.firstFullSnapshot === ss) return void(xs.firstFullSnapshot = !0)
+                  } else xs.firstFullSnapshot = !0;
+                  xs.mediaManager.reset(), xs.styleMirror.reset(), xs.rebuildFullSnapshot(ss, fs), null == (ds = xs.iframe.contentWindow) || ds.scrollTo(ss.data.initialOffset)
                 };
                 break;
-              case je.IncrementalSnapshot:
-                RI = () => {
-                  if (sI.applyIncremental(II, WI), !WI && (II === sI.nextUserInteractionEvent && (sI.nextUserInteractionEvent = null, sI.backToNormal()), sI.config.skipInactive && !sI.nextUserInteractionEvent)) {
-                    for (const RI of sI.service.state.context.events)
-                      if (!(RI.timestamp <= II.timestamp) && sI.isUserInteraction(RI)) {
-                        RI.delay - II.delay > sI.config.inactivePeriodThreshold * sI.speedService.state.context.timer.speed && (sI.nextUserInteractionEvent = RI);
+              case TB.IncrementalSnapshot:
+                ds = () => {
+                  if (xs.applyIncremental(ss, fs), !fs && (ss === xs.nextUserInteractionEvent && (xs.nextUserInteractionEvent = null, xs.backToNormal()), xs.config.skipInactive && !xs.nextUserInteractionEvent)) {
+                    for (const ds of xs.service.state.context.events)
+                      if (!(ds.timestamp <= ss.timestamp) && xs.isUserInteraction(ds)) {
+                        ds.delay - ss.delay > xs.config.inactivePeriodThreshold * xs.speedService.state.context.timer.speed && (xs.nextUserInteractionEvent = ds);
                         break
-                      } if (sI.nextUserInteractionEvent) {
-                      const RI = sI.nextUserInteractionEvent.delay - II.delay,
-                        WI = {
-                          speed: Math.min(Math.round(RI / 5e3), sI.config.maxSpeed)
+                      } if (xs.nextUserInteractionEvent) {
+                      const ds = xs.nextUserInteractionEvent.delay - ss.delay,
+                        fs = {
+                          speed: Math.min(Math.round(ds / 5e3), xs.config.maxSpeed)
                         };
-                      sI.speedService.send({
+                      xs.speedService.send({
                         type: "FAST_FORWARD",
-                        payload: WI
-                      }), sI.emitter.emit(ie.SkipStart, WI)
+                        payload: fs
+                      }), xs.emitter.emit(aB.SkipStart, fs)
                     }
                   }
                 }
             }
             return () => {
-              RI && RI();
-              for (const RI of sI.config.plugins || []) RI.handler && RI.handler(II, WI, {
-                replayer: sI
+              ds && ds();
+              for (const ds of xs.config.plugins || []) ds.handler && ds.handler(ss, fs, {
+                replayer: xs
               });
-              sI.service.send({
+              xs.service.send({
                 type: "CAST_EVENT",
                 payload: {
-                  event: II
+                  event: ss
                 }
               });
-              const QI = sI.service.state.context.events.length - 1;
-              if (!sI.config.liveMode && II === sI.service.state.context.events[QI]) {
-                const RI = () => {
-                  QI < sI.service.state.context.events.length - 1 || (sI.backToNormal(), sI.service.send("END"), sI.emitter.emit(ie.Finish))
+              const Bs = xs.service.state.context.events.length - 1;
+              if (!xs.config.liveMode && ss === xs.service.state.context.events[Bs]) {
+                const ds = () => {
+                  Bs < xs.service.state.context.events.length - 1 || (xs.backToNormal(), xs.service.send("END"), xs.emitter.emit(aB.Finish))
                 };
-                let WI = 50;
-                II.type === je.IncrementalSnapshot && II.data.source === ne.MouseMove && II.data.positions.length && (WI += Math.max(0, -II.data.positions[0].timeOffset)), setTimeout(RI, WI)
+                let fs = 50;
+                ss.type === TB.IncrementalSnapshot && ss.data.source === yB.MouseMove && ss.data.positions.length && (fs += Math.max(0, -ss.data.positions[0].timeOffset)), setTimeout(ds, fs)
               }
-              sI.emitter.emit(ie.EventCast, II)
+              xs.emitter.emit(aB.EventCast, ss)
             }
-          })), !(null == RI ? void 0 : RI.liveMode) && II.length < 2) throw new Error("Replayer need at least 2 events.");
-        const WI = {
+          })), !(null == ds ? void 0 : ds.liveMode) && ss.length < 2) throw new Error("Replayer need at least 2 events.");
+        const fs = {
           speed: 1,
           maxSpeed: 360,
           root: document.body,
@@ -10256,23 +10257,23 @@ export const modules = {
           triggerFocus: !0,
           UNSAFE_replayCanvas: !1,
           pauseAnimation: !0,
-          mouseTail: gM,
+          mouseTail: EY,
           useVirtualDom: !0,
           logger: console
         };
-        this.config = Object.assign({}, WI, RI), this.handleResize = this.handleResize.bind(this), this.getCastFn = this.getCastFn.bind(this), this.applyEventsSynchronously = this.applyEventsSynchronously.bind(this), this.emitter.on(ie.Resize, this.handleResize), this.setupDom();
-        for (const TI of this.config.plugins || []) TI.getMirror && TI.getMirror({
+        this.config = Object.assign({}, fs, ds), this.handleResize = this.handleResize.bind(this), this.getCastFn = this.getCastFn.bind(this), this.applyEventsSynchronously = this.applyEventsSynchronously.bind(this), this.emitter.on(aB.Resize, this.handleResize), this.setupDom();
+        for (const Gs of this.config.plugins || []) Gs.getMirror && Gs.getMirror({
           nodeMirror: this.mirror
         });
-        this.emitter.on(ie.Flush, (() => {
+        this.emitter.on(aB.Flush, (() => {
           if (this.usingVirtualDom) {
-            const sI = {
+            const xs = {
               mirror: this.mirror,
-              applyCanvas: (II, RI, sI) => {
-                RM({
-                  event: II,
-                  mutation: RI,
-                  target: sI,
+              applyCanvas: (ss, ds, xs) => {
+                JY({
+                  event: ss,
+                  mutation: ds,
+                  target: xs,
                   imageMap: this.imageMap,
                   canvasEventMap: this.canvasEventMap,
                   errorHandler: this.warnCanvasMutationFailed.bind(this)
@@ -10280,49 +10281,49 @@ export const modules = {
               },
               applyInput: this.applyInput.bind(this),
               applyScroll: this.applyScroll.bind(this),
-              applyStyleSheetMutation: (II, RI) => {
-                II.source === ne.StyleSheetRule ? this.applyStyleSheetRule(II, RI) : II.source === ne.StyleDeclaration && this.applyStyleDeclaration(II, RI)
+              applyStyleSheetMutation: (ss, ds) => {
+                ss.source === yB.StyleSheetRule ? this.applyStyleSheetRule(ss, ds) : ss.source === yB.StyleDeclaration && this.applyStyleDeclaration(ss, ds)
               },
-              afterAppend: (II, RI) => {
-                for (const sI of this.config.plugins || []) sI.onBuild && sI.onBuild(II, {
-                  id: RI,
+              afterAppend: (ss, ds) => {
+                for (const xs of this.config.plugins || []) xs.onBuild && xs.onBuild(ss, {
+                  id: ds,
                   replayer: this
                 })
               }
             };
             if (this.iframe.contentDocument) try {
-              kT(this.iframe.contentDocument, this.virtualDom, sI, this.virtualDom.mirror)
-            } catch (II) {
-              this.warn(II)
+              gJ(this.iframe.contentDocument, this.virtualDom, xs, this.virtualDom.mirror)
+            } catch (ss) {
+              this.warn(ss)
             }
             if (this.virtualDom.destroyTree(), this.usingVirtualDom = !1, Object.keys(this.legacy_missingNodeRetryMap).length)
-              for (const II in this.legacy_missingNodeRetryMap) try {
-                const RI = this.legacy_missingNodeRetryMap[II],
-                  WI = xT(RI.node, this.mirror, this.virtualDom.mirror);
-                kT(WI, RI.node, sI, this.virtualDom.mirror), RI.node = WI
-              } catch (RI) {
-                this.warn(RI)
+              for (const ss in this.legacy_missingNodeRetryMap) try {
+                const ds = this.legacy_missingNodeRetryMap[ss],
+                  fs = RJ(ds.node, this.mirror, this.virtualDom.mirror);
+                gJ(fs, ds.node, xs, this.virtualDom.mirror), ds.node = fs
+              } catch (ds) {
+                this.warn(ds)
               }
-            this.constructedStyleMutations.forEach((II => {
-              this.applyStyleSheetMutation(II)
-            })), this.constructedStyleMutations = [], this.adoptedStyleSheets.forEach((II => {
-              this.applyAdoptedStyleSheet(II)
+            this.constructedStyleMutations.forEach((ss => {
+              this.applyStyleSheetMutation(ss)
+            })), this.constructedStyleMutations = [], this.adoptedStyleSheets.forEach((ss => {
+              this.applyAdoptedStyleSheet(ss)
             })), this.adoptedStyleSheets = []
           }
           if (this.mousePos && (this.moveAndHover(this.mousePos.x, this.mousePos.y, this.mousePos.id, !0, this.mousePos.debugData), this.mousePos = null), !0 === this.touchActive ? this.mouse.classList.add("touch-active") : !1 === this.touchActive && this.mouse.classList.remove("touch-active"), this.touchActive = null, this.lastMouseDownEvent) {
-            const [II, RI] = this.lastMouseDownEvent;
-            II.dispatchEvent(RI)
+            const [ss, ds] = this.lastMouseDownEvent;
+            ss.dispatchEvent(ds)
           }
           this.lastMouseDownEvent = null, this.lastSelectionData && (this.applySelection(this.lastSelectionData), this.lastSelectionData = null)
-        })), this.emitter.on(ie.PlayBack, (() => {
+        })), this.emitter.on(aB.PlayBack, (() => {
           this.firstFullSnapshot = null, this.mirror.reset(), this.styleMirror.reset(), this.mediaManager.reset()
         }));
-        const QI = new Zg([], {
+        const Bs = new ZG([], {
           speed: this.config.speed
         });
-        this.service = ag({
-          events: II.map((II => RI && RI.unpackFn ? RI.unpackFn(II) : II)).sort(((II, RI) => II.timestamp - RI.timestamp)),
-          timer: QI,
+        this.service = DG({
+          events: ss.map((ss => ds && ds.unpackFn ? ds.unpackFn(ss) : ss)).sort(((ss, ds) => ss.timestamp - ds.timestamp)),
+          timer: Bs,
           timeOffset: 0,
           baselineTime: 0,
           lastPlayedEvent: null
@@ -10330,15 +10331,15 @@ export const modules = {
           getCastFn: this.getCastFn,
           applyEventsSynchronously: this.applyEventsSynchronously,
           emitter: this.emitter
-        }), this.service.start(), this.service.subscribe((II => {
-          this.emitter.emit(ie.StateChange, {
-            player: II
+        }), this.service.start(), this.service.subscribe((ss => {
+          this.emitter.emit(aB.StateChange, {
+            player: ss
           })
-        })), this.speedService = Ng(Gg({
+        })), this.speedService = hG(MG({
           id: "speed",
           context: {
             normalSpeed: -1,
-            timer: QI
+            timer: Bs
           },
           initial: "normal",
           states: {
@@ -10369,72 +10370,72 @@ export const modules = {
           }
         }, {
           actions: {
-            setSpeed: (II, RI) => {
-              "payload" in RI && II.timer.setSpeed(RI.payload.speed)
+            setSpeed: (ss, ds) => {
+              "payload" in ds && ss.timer.setSpeed(ds.payload.speed)
             },
-            recordSpeed: Dg({
-              normalSpeed: II => II.timer.speed
+            recordSpeed: mG({
+              normalSpeed: ss => ss.timer.speed
             }),
-            restoreSpeed: II => {
-              II.timer.setSpeed(II.normalSpeed)
+            restoreSpeed: ss => {
+              ss.timer.setSpeed(ss.normalSpeed)
             }
           }
-        })), this.speedService.start(), this.speedService.subscribe((II => {
-          this.emitter.emit(ie.StateChange, {
-            speed: II
+        })), this.speedService.start(), this.speedService.subscribe((ss => {
+          this.emitter.emit(aB.StateChange, {
+            speed: ss
           })
-        })), this.mediaManager = new sM({
+        })), this.mediaManager = new BY({
           warn: this.warn.bind(this),
           service: this.service,
           speedService: this.speedService,
           emitter: this.emitter,
           getCurrentTime: this.getCurrentTime.bind(this)
         });
-        const eI = this.service.state.context.events.find((II => II.type === je.Meta)),
-          gI = this.service.state.context.events.find((II => II.type === je.FullSnapshot));
-        if (eI) {
+        const Ys = this.service.state.context.events.find((ss => ss.type === TB.Meta)),
+          Xs = this.service.state.context.events.find((ss => ss.type === TB.FullSnapshot));
+        if (Ys) {
           const {
-            width: II,
-            height: RI
-          } = eI.data;
+            width: ss,
+            height: ds
+          } = Ys.data;
           setTimeout((() => {
-            this.emitter.emit(ie.Resize, {
-              width: II,
-              height: RI
+            this.emitter.emit(aB.Resize, {
+              width: ss,
+              height: ds
             })
           }), 0)
         }
-        gI && setTimeout((() => {
-          var II;
-          this.firstFullSnapshot || (this.firstFullSnapshot = gI, this.rebuildFullSnapshot(gI), null == (II = this.iframe.contentWindow) || II.scrollTo(gI.data.initialOffset))
-        }), 1), this.service.state.context.events.find(MM) && this.mouse.classList.add("touch-device")
+        Xs && setTimeout((() => {
+          var ss;
+          this.firstFullSnapshot || (this.firstFullSnapshot = Xs, this.rebuildFullSnapshot(Xs), null == (ss = this.iframe.contentWindow) || ss.scrollTo(Xs.data.initialOffset))
+        }), 1), this.service.state.context.events.find(qY) && this.mouse.classList.add("touch-device")
       }
       get timer() {
         return this.service.state.context.timer
       }
-      on(II, RI) {
-        return this.emitter.on(II, RI), this
+      on(ss, ds) {
+        return this.emitter.on(ss, ds), this
       }
-      off(II, RI) {
-        return this.emitter.off(II, RI), this
+      off(ss, ds) {
+        return this.emitter.off(ss, ds), this
       }
-      setConfig(II) {
-        Object.keys(II).forEach((RI => {
-          II[RI], this.config[RI] = II[RI]
-        })), this.config.skipInactive || this.backToNormal(), "undefined" !== typeof II.speed && this.speedService.send({
+      setConfig(ss) {
+        Object.keys(ss).forEach((ds => {
+          ss[ds], this.config[ds] = ss[ds]
+        })), this.config.skipInactive || this.backToNormal(), "undefined" !== typeof ss.speed && this.speedService.send({
           type: "SET_SPEED",
           payload: {
-            speed: II.speed
+            speed: ss.speed
           }
-        }), "undefined" !== typeof II.mouseTail && (!1 === II.mouseTail ? this.mouseTail && (this.mouseTail.style.display = "none") : (this.mouseTail || (this.mouseTail = document.createElement("canvas"), this.mouseTail.width = Number.parseFloat(this.iframe.width), this.mouseTail.height = Number.parseFloat(this.iframe.height), this.mouseTail.classList.add("replayer-mouse-tail"), this.wrapper.insertBefore(this.mouseTail, this.iframe)), this.mouseTail.style.display = "inherit"))
+        }), "undefined" !== typeof ss.mouseTail && (!1 === ss.mouseTail ? this.mouseTail && (this.mouseTail.style.display = "none") : (this.mouseTail || (this.mouseTail = document.createElement("canvas"), this.mouseTail.width = Number.parseFloat(this.iframe.width), this.mouseTail.height = Number.parseFloat(this.iframe.height), this.mouseTail.classList.add("replayer-mouse-tail"), this.wrapper.insertBefore(this.mouseTail, this.iframe)), this.mouseTail.style.display = "inherit"))
       }
       getMetaData() {
-        const II = this.service.state.context.events[0],
-          RI = this.service.state.context.events[this.service.state.context.events.length - 1];
+        const ss = this.service.state.context.events[0],
+          ds = this.service.state.context.events[this.service.state.context.events.length - 1];
         return {
-          startTime: II.timestamp,
-          endTime: RI.timestamp,
-          totalTime: RI.timestamp - II.timestamp
+          startTime: ss.timestamp,
+          endTime: ds.timestamp,
+          totalTime: ds.timestamp - ss.timestamp
         }
       }
       getCurrentTime() {
@@ -10442,55 +10443,55 @@ export const modules = {
       }
       getTimeOffset() {
         const {
-          baselineTime: II,
-          events: RI
+          baselineTime: ss,
+          events: ds
         } = this.service.state.context;
-        return II - RI[0].timestamp
+        return ss - ds[0].timestamp
       }
       getMirror() {
         return this.mirror
       }
       play() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        var RI, sI;
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        var ds, xs;
         this.service.state.matches("paused") || this.service.send({
           type: "PAUSE"
         }), this.service.send({
           type: "PLAY",
           payload: {
-            timeOffset: II
+            timeOffset: ss
           }
-        }), null == (sI = null == (RI = this.iframe.contentDocument) ? void 0 : RI.getElementsByTagName("html")[0]) || sI.classList.remove("rrweb-paused"), this.emitter.emit(ie.Start)
+        }), null == (xs = null == (ds = this.iframe.contentDocument) ? void 0 : ds.getElementsByTagName("html")[0]) || xs.classList.remove("rrweb-paused"), this.emitter.emit(aB.Start)
       }
-      pause(II) {
-        var RI, sI;
-        void 0 === II && this.service.state.matches("playing") && this.service.send({
+      pause(ss) {
+        var ds, xs;
+        void 0 === ss && this.service.state.matches("playing") && this.service.send({
           type: "PAUSE"
-        }), "number" === typeof II && (this.play(II), this.service.send({
+        }), "number" === typeof ss && (this.play(ss), this.service.send({
           type: "PAUSE"
-        })), null == (sI = null == (RI = this.iframe.contentDocument) ? void 0 : RI.getElementsByTagName("html")[0]) || sI.classList.add("rrweb-paused"), this.emitter.emit(ie.Pause)
+        })), null == (xs = null == (ds = this.iframe.contentDocument) ? void 0 : ds.getElementsByTagName("html")[0]) || xs.classList.add("rrweb-paused"), this.emitter.emit(aB.Pause)
       }
       resume() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        this.warn("The 'resume' was deprecated in 1.0. Please use 'play' method which has the same interface."), this.play(II), this.emitter.emit(ie.Resume)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        this.warn("The 'resume' was deprecated in 1.0. Please use 'play' method which has the same interface."), this.play(ss), this.emitter.emit(aB.Resume)
       }
       destroy() {
-        this.pause(), this.mirror.reset(), this.styleMirror.reset(), this.mediaManager.reset(), this.config.root.removeChild(this.wrapper), this.emitter.emit(ie.Destroy)
+        this.pause(), this.mirror.reset(), this.styleMirror.reset(), this.mediaManager.reset(), this.config.root.removeChild(this.wrapper), this.emitter.emit(aB.Destroy)
       }
-      startLive(II) {
+      startLive(ss) {
         this.service.send({
           type: "TO_LIVE",
           payload: {
-            baselineTime: II
+            baselineTime: ss
           }
         })
       }
-      addEvent(II) {
-        const RI = this.config.unpackFn ? this.config.unpackFn(II) : II;
-        MM(RI) && this.mouse.classList.add("touch-device"), Promise.resolve().then((() => this.service.send({
+      addEvent(ss) {
+        const ds = this.config.unpackFn ? this.config.unpackFn(ss) : ss;
+        qY(ds) && this.mouse.classList.add("touch-device"), Promise.resolve().then((() => this.service.send({
           type: "ADD_EVENT",
           payload: {
-            event: RI
+            event: ds
           }
         })))
       }
@@ -10501,752 +10502,752 @@ export const modules = {
         this.iframe.setAttribute("scrolling", "no"), this.iframe.style.pointerEvents = "none"
       }
       resetCache() {
-        this.cache = hs()
+        this.cache = jx()
       }
       setupDom() {
-        this.wrapper = document.createElement("div"), this.wrapper.classList.add("replayer-wrapper"), this.config.root.appendChild(this.wrapper), this.mouse = document.createElement("div"), this.mouse.classList.add("replayer-mouse"), this.wrapper.appendChild(this.mouse), !1 !== this.config.mouseTail && (this.mouseTail = document.createElement("canvas"), this.mouseTail.classList.add("replayer-mouse-tail"), this.mouseTail.style.display = "inherit", this.wrapper.appendChild(this.mouseTail)), this.config.UNSAFE_replayCanvas ? (this.iframe = document.createElement("iframe"), this.iframe.setAttribute("sandbox", "allow-same-origin allow-scripts"), this.wrapper.appendChild(this.iframe), this.UNSAFE_replayCanvas = !0) : (this.iframe = function(II) {
-          var RI;
-          if (!II.root.isConnected) throw new Error(IW);
-          const sI = II.root.ownerDocument.createElement("iframe");
-          for (const [QI, TI] of Object.entries(II.iframeAttributes || {})) "sandbox" !== QI && sI.setAttribute(QI, TI);
-          sI.setAttribute("sandbox", "allow-same-origin"), II.root.appendChild(sI);
-          const WI = sI.contentDocument;
-          if (!WI || !sI.contentWindow) throw null == (RI = sI.parentNode) || RI.removeChild(sI), new Error(IW);
-          return RW.add(WI), sI
+        this.wrapper = document.createElement("div"), this.wrapper.classList.add("replayer-wrapper"), this.config.root.appendChild(this.wrapper), this.mouse = document.createElement("div"), this.mouse.classList.add("replayer-mouse"), this.wrapper.appendChild(this.mouse), !1 !== this.config.mouseTail && (this.mouseTail = document.createElement("canvas"), this.mouseTail.classList.add("replayer-mouse-tail"), this.mouseTail.style.display = "inherit", this.wrapper.appendChild(this.mouseTail)), this.config.UNSAFE_replayCanvas ? (this.iframe = document.createElement("iframe"), this.iframe.setAttribute("sandbox", "allow-same-origin allow-scripts"), this.wrapper.appendChild(this.iframe), this.UNSAFE_replayCanvas = !0) : (this.iframe = function(ss) {
+          var ds;
+          if (!ss.root.isConnected) throw new Error(dx);
+          const xs = ss.root.ownerDocument.createElement("iframe");
+          for (const [Bs, Gs] of Object.entries(ss.iframeAttributes || {})) "sandbox" !== Bs && xs.setAttribute(Bs, Gs);
+          xs.setAttribute("sandbox", "allow-same-origin"), ss.root.appendChild(xs);
+          const fs = xs.contentDocument;
+          if (!fs || !xs.contentWindow) throw null == (ds = xs.parentNode) || ds.removeChild(xs), new Error(dx);
+          return xx.add(fs), xs
         }({
           root: this.wrapper
-        }), this.UNSAFE_replayCanvas = !1), this.iframe.style.display = "none", this.disableInteract(), this.iframe.contentWindow && this.iframe.contentDocument && (ng(this.iframe.contentWindow, this.iframe.contentDocument), Je(this.iframe.contentWindow))
+        }), this.UNSAFE_replayCanvas = !1), this.iframe.style.display = "none", this.disableInteract(), this.iframe.contentWindow && this.iframe.contentDocument && (yG(this.iframe.contentWindow, this.iframe.contentDocument), FB(this.iframe.contentWindow))
       }
-      rebuildFullSnapshot(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      rebuildFullSnapshot(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
         if (!this.iframe.contentDocument) return this.warn("Looks like your replayer has been destroyed.");
         Object.keys(this.legacy_missingNodeRetryMap).length && this.warn("Found unresolved missing node map", this.legacy_missingNodeRetryMap), this.legacy_missingNodeRetryMap = {};
-        const sI = [],
-          WI = new Set,
-          QI = (RI, QI) => {
-            if ("DIALOG" === RI.nodeName && WI.add(RI), this.collectIframeAndAttachDocument(sI, RI), this.mediaManager.isSupportedMediaElement(RI)) {
+        const xs = [],
+          fs = new Set,
+          Bs = (ds, Bs) => {
+            if ("DIALOG" === ds.nodeName && fs.add(ds), this.collectIframeAndAttachDocument(xs, ds), this.mediaManager.isSupportedMediaElement(ds)) {
               const {
-                events: sI
+                events: xs
               } = this.service.state.context;
-              this.mediaManager.addMediaElements(RI, II.timestamp - sI[0].timestamp, this.mirror)
+              this.mediaManager.addMediaElements(ds, ss.timestamp - xs[0].timestamp, this.mirror)
             }
-            for (const II of this.config.plugins || []) II.onBuild && II.onBuild(RI, {
-              id: QI,
+            for (const ss of this.config.plugins || []) ss.onBuild && ss.onBuild(ds, {
+              id: Bs,
               replayer: this
             })
           };
-        this.usingVirtualDom && (this.virtualDom.destroyTree(), this.usingVirtualDom = !1), this.mirror.reset(), eW(II.data.node, {
+        this.usingVirtualDom && (this.virtualDom.destroyTree(), this.usingVirtualDom = !1), this.mirror.reset(), Yx(ss.data.node, {
           doc: this.iframe.contentDocument,
-          afterAppend: QI,
+          afterAppend: Bs,
           cache: this.cache,
           mirror: this.mirror,
           UNSAFE_allowUnprotectedRebuild: this.UNSAFE_replayCanvas
-        }), QI(this.iframe.contentDocument, II.data.node.id);
+        }), Bs(this.iframe.contentDocument, ss.data.node.id);
         for (const {
-            mutationInQueue: gI,
-            builtNode: MI
+            mutationInQueue: Xs,
+            builtNode: rs
           }
-          of sI) this.attachDocumentToIframe(gI, MI), this.newDocumentQueue = this.newDocumentQueue.filter((II => II !== gI));
+          of xs) this.attachDocumentToIframe(Xs, rs), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== Xs));
         const {
-          documentElement: TI,
-          head: eI
+          documentElement: Gs,
+          head: Ys
         } = this.iframe.contentDocument;
-        this.insertStyleRules(TI, eI), WI.forEach((II => WM(II))), this.service.state.matches("playing") || this.iframe.contentDocument.getElementsByTagName("html")[0].classList.add("rrweb-paused"), this.emitter.emit(ie.FullsnapshotRebuilded, II), RI || this.waitForStylesheetLoad(), this.config.UNSAFE_replayCanvas && this.preloadAllImages()
+        this.insertStyleRules(Gs, Ys), fs.forEach((ss => GY(ss))), this.service.state.matches("playing") || this.iframe.contentDocument.getElementsByTagName("html")[0].classList.add("rrweb-paused"), this.emitter.emit(aB.FullsnapshotRebuilded, ss), ds || this.waitForStylesheetLoad(), this.config.UNSAFE_replayCanvas && this.preloadAllImages()
       }
-      insertStyleRules(II, RI) {
-        var sI;
-        const WI = (QI = this.config.blockClass, [`.${QI} { background: currentColor }`, "noscript { display: none !important; }"]).concat(this.config.insertStyleRules);
-        var QI;
-        if (this.config.pauseAnimation && WI.push("html.rrweb-paused *, html.rrweb-paused *:before, html.rrweb-paused *:after { animation-play-state: paused !important; }"), WI.length)
+      insertStyleRules(ss, ds) {
+        var xs;
+        const fs = (Bs = this.config.blockClass, [`.${Bs} { background: currentColor }`, "noscript { display: none !important; }"]).concat(this.config.insertStyleRules);
+        var Bs;
+        if (this.config.pauseAnimation && fs.push("html.rrweb-paused *, html.rrweb-paused *:before, html.rrweb-paused *:after { animation-play-state: paused !important; }"), fs.length)
           if (this.usingVirtualDom) {
-            const sI = this.virtualDom.createElement("style");
-            this.virtualDom.mirror.add(sI, DT(sI, this.virtualDom.unserializedId)), II.insertBefore(sI, RI), sI.rules.push({
-              source: ne.StyleSheetRule,
-              adds: WI.map(((II, RI) => ({
-                rule: II,
-                index: RI
+            const xs = this.virtualDom.createElement("style");
+            this.virtualDom.mirror.add(xs, mJ(xs, this.virtualDom.unserializedId)), ss.insertBefore(xs, ds), xs.rules.push({
+              source: yB.StyleSheetRule,
+              adds: fs.map(((ss, ds) => ({
+                rule: ss,
+                index: ds
               })))
             })
           } else {
-            const QI = document.createElement("style");
-            II.insertBefore(QI, RI);
-            for (let II = 0; II < WI.length; II++) null == (sI = QI.sheet) || sI.insertRule(WI[II], II)
+            const Bs = document.createElement("style");
+            ss.insertBefore(Bs, ds);
+            for (let ss = 0; ss < fs.length; ss++) null == (xs = Bs.sheet) || xs.insertRule(fs[ss], ss)
           }
       }
-      attachDocumentToIframe(II, RI) {
-        const sI = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror,
-          WI = [],
-          QI = new Set,
-          TI = (II, TI) => {
-            "DIALOG" === II.nodeName && QI.add(II), this.collectIframeAndAttachDocument(WI, II);
-            const eI = sI.getMeta(II);
-            if ((null == eI ? void 0 : eI.type) === me.Element && "HTML" === (null == eI ? void 0 : eI.tagName.toUpperCase())) {
+      attachDocumentToIframe(ss, ds) {
+        const xs = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror,
+          fs = [],
+          Bs = new Set,
+          Gs = (ss, Gs) => {
+            "DIALOG" === ss.nodeName && Bs.add(ss), this.collectIframeAndAttachDocument(fs, ss);
+            const Ys = xs.getMeta(ss);
+            if ((null == Ys ? void 0 : Ys.type) === lB.Element && "HTML" === (null == Ys ? void 0 : Ys.tagName.toUpperCase())) {
               const {
-                documentElement: II,
-                head: sI
-              } = RI.contentDocument;
-              this.insertStyleRules(II, sI)
+                documentElement: ss,
+                head: xs
+              } = ds.contentDocument;
+              this.insertStyleRules(ss, xs)
             }
             if (!this.usingVirtualDom)
-              for (const RI of this.config.plugins || []) RI.onBuild && RI.onBuild(II, {
-                id: TI,
+              for (const ds of this.config.plugins || []) ds.onBuild && ds.onBuild(ss, {
+                id: Gs,
                 replayer: this
               })
           };
-        TW(II.node, {
-          doc: RI.contentDocument,
-          mirror: sI,
+        Gx(ss.node, {
+          doc: ds.contentDocument,
+          mirror: xs,
           hackCss: !0,
           skipChild: !1,
-          afterAppend: TI,
+          afterAppend: Gs,
           cache: this.cache
-        }), TI(RI.contentDocument, II.node.id);
+        }), Gs(ds.contentDocument, ss.node.id);
         for (const {
-            mutationInQueue: eI,
-            builtNode: gI
+            mutationInQueue: Ys,
+            builtNode: Xs
           }
-          of WI) this.attachDocumentToIframe(eI, gI), this.newDocumentQueue = this.newDocumentQueue.filter((II => II !== eI));
-        QI.forEach((II => WM(II)))
+          of fs) this.attachDocumentToIframe(Ys, Xs), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== Ys));
+        Bs.forEach((ss => GY(ss)))
       }
-      collectIframeAndAttachDocument(II, RI) {
-        if (we(RI, this.mirror)) {
-          const sI = this.newDocumentQueue.find((II => II.parentId === this.mirror.getId(RI)));
-          sI && II.push({
-            mutationInQueue: sI,
-            builtNode: RI
+      collectIframeAndAttachDocument(ss, ds) {
+        if (pB(ds, this.mirror)) {
+          const xs = this.newDocumentQueue.find((ss => ss.parentId === this.mirror.getId(ds)));
+          xs && ss.push({
+            mutationInQueue: xs,
+            builtNode: ds
           })
         }
       }
       waitForStylesheetLoad() {
-        var II;
-        const RI = null == (II = this.iframe.contentDocument) ? void 0 : II.head;
-        if (RI) {
-          const II = new Set;
-          let sI, WI = this.service.state;
-          const QI = () => {
-            WI = this.service.state
+        var ss;
+        const ds = null == (ss = this.iframe.contentDocument) ? void 0 : ss.head;
+        if (ds) {
+          const ss = new Set;
+          let xs, fs = this.service.state;
+          const Bs = () => {
+            fs = this.service.state
           };
-          this.emitter.on(ie.Start, QI), this.emitter.on(ie.Pause, QI);
-          const TI = () => {
-            this.emitter.off(ie.Start, QI), this.emitter.off(ie.Pause, QI)
+          this.emitter.on(aB.Start, Bs), this.emitter.on(aB.Pause, Bs);
+          const Gs = () => {
+            this.emitter.off(aB.Start, Bs), this.emitter.off(aB.Pause, Bs)
           };
-          RI.querySelectorAll('link[rel="stylesheet"]').forEach((RI => {
-            RI.sheet || (II.add(RI), RI.addEventListener("load", (() => {
-              II.delete(RI), 0 === II.size && -1 !== sI && (WI.matches("playing") && this.play(this.getCurrentTime()), this.emitter.emit(ie.LoadStylesheetEnd), sI && clearTimeout(sI), TI())
+          ds.querySelectorAll('link[rel="stylesheet"]').forEach((ds => {
+            ds.sheet || (ss.add(ds), ds.addEventListener("load", (() => {
+              ss.delete(ds), 0 === ss.size && -1 !== xs && (fs.matches("playing") && this.play(this.getCurrentTime()), this.emitter.emit(aB.LoadStylesheetEnd), xs && clearTimeout(xs), Gs())
             })))
-          })), II.size > 0 && (this.service.send({
+          })), ss.size > 0 && (this.service.send({
             type: "PAUSE"
-          }), this.emitter.emit(ie.LoadStylesheetStart), sI = setTimeout((() => {
-            WI.matches("playing") && this.play(this.getCurrentTime()), sI = -1, TI()
+          }), this.emitter.emit(aB.LoadStylesheetStart), xs = setTimeout((() => {
+            fs.matches("playing") && this.play(this.getCurrentTime()), xs = -1, Gs()
           }), this.config.loadTimeout))
         }
       }
       async preloadAllImages() {
-        const II = [];
-        for (const RI of this.service.state.context.events)
-          if (RI.type === je.IncrementalSnapshot && RI.data.source === ne.CanvasMutation) {
-            II.push(this.deserializeAndPreloadCanvasEvents(RI.data, RI));
-            ("commands" in RI.data ? RI.data.commands : [RI.data]).forEach((II => {
-              this.preloadImages(II, RI)
+        const ss = [];
+        for (const ds of this.service.state.context.events)
+          if (ds.type === TB.IncrementalSnapshot && ds.data.source === yB.CanvasMutation) {
+            ss.push(this.deserializeAndPreloadCanvasEvents(ds.data, ds));
+            ("commands" in ds.data ? ds.data.commands : [ds.data]).forEach((ss => {
+              this.preloadImages(ss, ds)
             }))
-          } return Promise.all(II)
+          } return Promise.all(ss)
       }
-      preloadImages(II, RI) {
-        if ("drawImage" === II.property && "string" === typeof II.args[0] && !this.imageMap.has(RI)) {
-          const II = document.createElement("canvas"),
-            RI = II.getContext("2d"),
-            sI = null == RI ? void 0 : RI.createImageData(II.width, II.height);
-          null == RI || RI.putImageData(sI, 0, 0)
+      preloadImages(ss, ds) {
+        if ("drawImage" === ss.property && "string" === typeof ss.args[0] && !this.imageMap.has(ds)) {
+          const ss = document.createElement("canvas"),
+            ds = ss.getContext("2d"),
+            xs = null == ds ? void 0 : ds.createImageData(ss.width, ss.height);
+          null == ds || ds.putImageData(xs, 0, 0)
         }
       }
-      async deserializeAndPreloadCanvasEvents(II, RI) {
-        if (!this.canvasEventMap.has(RI)) {
-          const sI = {
+      async deserializeAndPreloadCanvasEvents(ss, ds) {
+        if (!this.canvasEventMap.has(ds)) {
+          const xs = {
             isUnchanged: !0
           };
-          if ("commands" in II) {
-            const WI = await Promise.all(II.commands.map((async II => {
-              const RI = await Promise.all(II.args.map(yg(this.imageMap, null, sI)));
+          if ("commands" in ss) {
+            const fs = await Promise.all(ss.commands.map((async ss => {
+              const ds = await Promise.all(ss.args.map(dY(this.imageMap, null, xs)));
               return {
-                ...II,
-                args: RI
+                ...ss,
+                args: ds
               }
             })));
-            !1 === sI.isUnchanged && this.canvasEventMap.set(RI, {
-              ...II,
-              commands: WI
+            !1 === xs.isUnchanged && this.canvasEventMap.set(ds, {
+              ...ss,
+              commands: fs
             })
           } else {
-            const WI = await Promise.all(II.args.map(yg(this.imageMap, null, sI)));
-            !1 === sI.isUnchanged && this.canvasEventMap.set(RI, {
-              ...II,
-              args: WI
+            const fs = await Promise.all(ss.args.map(dY(this.imageMap, null, xs)));
+            !1 === xs.isUnchanged && this.canvasEventMap.set(ds, {
+              ...ss,
+              args: fs
             })
           }
         }
       }
-      applyIncremental(II, RI) {
-        var sI, WI, QI;
+      applyIncremental(ss, ds) {
+        var xs, fs, Bs;
         const {
-          data: TI
-        } = II;
-        switch (TI.source) {
-          case ne.Mutation:
+          data: Gs
+        } = ss;
+        switch (Gs.source) {
+          case yB.Mutation:
             try {
-              this.applyMutation(TI, RI)
-            } catch (eI) {
-              this.warn(`Exception in mutation ${eI.message||eI}`, TI)
+              this.applyMutation(Gs, ds)
+            } catch (Ys) {
+              this.warn(`Exception in mutation ${Ys.message||Ys}`, Gs)
             }
             break;
-          case ne.Drag:
-          case ne.TouchMove:
-          case ne.MouseMove:
-            if (RI) {
-              const II = TI.positions[TI.positions.length - 1];
+          case yB.Drag:
+          case yB.TouchMove:
+          case yB.MouseMove:
+            if (ds) {
+              const ss = Gs.positions[Gs.positions.length - 1];
               this.mousePos = {
-                x: II.x,
-                y: II.y,
-                id: II.id,
-                debugData: TI
+                x: ss.x,
+                y: ss.y,
+                id: ss.id,
+                debugData: Gs
               }
-            } else TI.positions.forEach((sI => {
-              const WI = {
+            } else Gs.positions.forEach((xs => {
+              const fs = {
                 doAction: () => {
-                  this.moveAndHover(sI.x, sI.y, sI.id, RI, TI)
+                  this.moveAndHover(xs.x, xs.y, xs.id, ds, Gs)
                 },
-                delay: sI.timeOffset + II.timestamp - this.service.state.context.baselineTime
+                delay: xs.timeOffset + ss.timestamp - this.service.state.context.baselineTime
               };
-              this.timer.addAction(WI)
+              this.timer.addAction(fs)
             })), this.timer.addAction({
               doAction() {},
-              delay: II.delay - (null == (sI = TI.positions[0]) ? void 0 : sI.timeOffset)
+              delay: ss.delay - (null == (xs = Gs.positions[0]) ? void 0 : xs.timeOffset)
             });
             break;
-          case ne.MouseInteraction: {
-            if (-1 === TI.id) break;
-            const II = new Event(dI(Ze[TI.type])),
-              sI = this.mirror.mTI(TI.id);
-            if (!sI) return this.debugNodeNotFound(TI, TI.id);
-            this.emitter.emit(ie.MouseInteraction, {
-              type: TI.type,
-              target: sI
+          case yB.MouseInteraction: {
+            if (-1 === Gs.id) break;
+            const ss = new Event(Hs(ZB[Gs.type])),
+              xs = this.mirror.dGs(Gs.id);
+            if (!xs) return this.debugNodeNotFound(Gs, Gs.id);
+            this.emitter.emit(aB.MouseInteraction, {
+              type: Gs.type,
+              target: xs
             });
             const {
-              triggerFocus: WI
+              triggerFocus: fs
             } = this.config;
-            switch (TI.type) {
-              case Ze.Blur:
-                "blur" in sI && sI.blur();
+            switch (Gs.type) {
+              case ZB.Blur:
+                "blur" in xs && xs.blur();
                 break;
-              case Ze.Focus:
-                WI && sI.focus && sI.focus({
+              case ZB.Focus:
+                fs && xs.focus && xs.focus({
                   preventScroll: !0
                 });
                 break;
-              case Ze.Click:
-              case Ze.TouchStart:
-              case Ze.TouchEnd:
-              case Ze.MouseDown:
-              case Ze.MouseUp:
-                RI ? (TI.type === Ze.TouchStart ? this.touchActive = !0 : TI.type === Ze.TouchEnd && (this.touchActive = !1), TI.type === Ze.MouseDown ? this.lastMouseDownEvent = [sI, II] : TI.type === Ze.MouseUp && (this.lastMouseDownEvent = null), this.mousePos = {
-                  x: TI.x || 0,
-                  y: TI.y || 0,
-                  id: TI.id,
-                  debugData: TI
-                }) : (TI.type === Ze.TouchStart && (this.tailPositions.length = 0), this.moveAndHover(TI.x || 0, TI.y || 0, TI.id, RI, TI), TI.type === Ze.Click ? (this.mouse.classList.remove("active"), this.mouse.offsetWidth, this.mouse.classList.add("active")) : TI.type === Ze.TouchStart ? (this.mouse.offsetWidth, this.mouse.classList.add("touch-active")) : TI.type === Ze.TouchEnd ? this.mouse.classList.remove("touch-active") : sI.dispatchEvent(II));
+              case ZB.Click:
+              case ZB.TouchStart:
+              case ZB.TouchEnd:
+              case ZB.MouseDown:
+              case ZB.MouseUp:
+                ds ? (Gs.type === ZB.TouchStart ? this.touchActive = !0 : Gs.type === ZB.TouchEnd && (this.touchActive = !1), Gs.type === ZB.MouseDown ? this.lastMouseDownEvent = [xs, ss] : Gs.type === ZB.MouseUp && (this.lastMouseDownEvent = null), this.mousePos = {
+                  x: Gs.x || 0,
+                  y: Gs.y || 0,
+                  id: Gs.id,
+                  debugData: Gs
+                }) : (Gs.type === ZB.TouchStart && (this.tailPositions.length = 0), this.moveAndHover(Gs.x || 0, Gs.y || 0, Gs.id, ds, Gs), Gs.type === ZB.Click ? (this.mouse.classList.remove("active"), this.mouse.offsetWidth, this.mouse.classList.add("active")) : Gs.type === ZB.TouchStart ? (this.mouse.offsetWidth, this.mouse.classList.add("touch-active")) : Gs.type === ZB.TouchEnd ? this.mouse.classList.remove("touch-active") : xs.dispatchEvent(ss));
                 break;
-              case Ze.TouchCancel:
-                RI ? this.touchActive = !1 : this.mouse.classList.remove("touch-active");
+              case ZB.TouchCancel:
+                ds ? this.touchActive = !1 : this.mouse.classList.remove("touch-active");
                 break;
               default:
-                sI.dispatchEvent(II)
+                xs.dispatchEvent(ss)
             }
             break
           }
-          case ne.Scroll:
-            if (-1 === TI.id) break;
+          case yB.Scroll:
+            if (-1 === Gs.id) break;
             if (this.usingVirtualDom) {
-              const II = this.virtualDom.mirror.mTI(TI.id);
-              if (!II) return this.debugNodeNotFound(TI, TI.id);
-              II.scrollData = TI;
+              const ss = this.virtualDom.mirror.dGs(Gs.id);
+              if (!ss) return this.debugNodeNotFound(Gs, Gs.id);
+              ss.scrollData = Gs;
               break
             }
-            this.applyScroll(TI, RI);
+            this.applyScroll(Gs, ds);
             break;
-          case ne.ViewportResize:
-            this.emitter.emit(ie.Resize, {
-              width: TI.width,
-              height: TI.height
+          case yB.ViewportResize:
+            this.emitter.emit(aB.Resize, {
+              width: Gs.width,
+              height: Gs.height
             });
             break;
-          case ne.Input:
-            if (-1 === TI.id) break;
+          case yB.Input:
+            if (-1 === Gs.id) break;
             if (this.usingVirtualDom) {
-              const II = this.virtualDom.mirror.mTI(TI.id);
-              if (!II) return this.debugNodeNotFound(TI, TI.id);
-              II.inputData = TI;
+              const ss = this.virtualDom.mirror.dGs(Gs.id);
+              if (!ss) return this.debugNodeNotFound(Gs, Gs.id);
+              ss.inputData = Gs;
               break
             }
-            this.applyInput(TI);
+            this.applyInput(Gs);
             break;
-          case ne.MediaInteraction: {
-            const RI = this.usingVirtualDom ? this.virtualDom.mirror.mTI(TI.id) : this.mirror.mTI(TI.id);
-            if (!RI) return this.debugNodeNotFound(TI, TI.id);
-            const sI = RI,
+          case yB.MediaInteraction: {
+            const ds = this.usingVirtualDom ? this.virtualDom.mirror.dGs(Gs.id) : this.mirror.dGs(Gs.id);
+            if (!ds) return this.debugNodeNotFound(Gs, Gs.id);
+            const xs = ds,
               {
-                events: WI
+                events: fs
               } = this.service.state.context;
             this.mediaManager.mediaMutation({
-              target: sI,
-              timeOffset: II.timestamp - WI[0].timestamp,
-              mutation: TI
+              target: xs,
+              timeOffset: ss.timestamp - fs[0].timestamp,
+              mutation: Gs
             });
             break
           }
-          case ne.StyleSheetRule:
-          case ne.StyleDeclaration:
-            this.usingVirtualDom ? TI.styleId ? this.constructedStyleMutations.push(TI) : TI.id && (null == (WI = this.virtualDom.mirror.mTI(TI.id)) || WI.rules.push(TI)) : this.applyStyleSheetMutation(TI);
+          case yB.StyleSheetRule:
+          case yB.StyleDeclaration:
+            this.usingVirtualDom ? Gs.styleId ? this.constructedStyleMutations.push(Gs) : Gs.id && (null == (fs = this.virtualDom.mirror.dGs(Gs.id)) || fs.rules.push(Gs)) : this.applyStyleSheetMutation(Gs);
             break;
-          case ne.CanvasMutation:
+          case yB.CanvasMutation:
             if (!this.config.UNSAFE_replayCanvas) return;
             if (this.usingVirtualDom) {
-              const RI = this.virtualDom.mirror.mTI(TI.id);
-              if (!RI) return this.debugNodeNotFound(TI, TI.id);
-              RI.canvasMutations.push({
-                event: II,
-                mutation: TI
+              const ds = this.virtualDom.mirror.dGs(Gs.id);
+              if (!ds) return this.debugNodeNotFound(Gs, Gs.id);
+              ds.canvasMutations.push({
+                event: ss,
+                mutation: Gs
               })
             } else {
-              const RI = this.mirror.mTI(TI.id);
-              if (!RI) return this.debugNodeNotFound(TI, TI.id);
-              RM({
-                event: II,
-                mutation: TI,
-                target: RI,
+              const ds = this.mirror.dGs(Gs.id);
+              if (!ds) return this.debugNodeNotFound(Gs, Gs.id);
+              JY({
+                event: ss,
+                mutation: Gs,
+                target: ds,
                 imageMap: this.imageMap,
                 canvasEventMap: this.canvasEventMap,
                 errorHandler: this.warnCanvasMutationFailed.bind(this)
               })
             }
             break;
-          case ne.Font:
+          case yB.Font:
             try {
-              const II = new FontFace(TI.family, TI.buffer ? new Uint8Array(JSON.parse(TI.fontSource)) : TI.fontSource, TI.descriptors);
-              null == (QI = this.iframe.contentDocument) || QI.fonts.add(II)
-            } catch (eI) {
-              this.warn(eI)
+              const ss = new FontFace(Gs.family, Gs.buffer ? new Uint8Array(JSON.parse(Gs.fontSource)) : Gs.fontSource, Gs.descriptors);
+              null == (Bs = this.iframe.contentDocument) || Bs.fonts.add(ss)
+            } catch (Ys) {
+              this.warn(Ys)
             }
             break;
-          case ne.Selection:
-            if (RI) {
-              this.lastSelectionData = TI;
+          case yB.Selection:
+            if (ds) {
+              this.lastSelectionData = Gs;
               break
             }
-            this.applySelection(TI);
+            this.applySelection(Gs);
             break;
-          case ne.AdoptedStyleSheet:
-            this.usingVirtualDom ? this.adoptedStyleSheets.push(TI) : this.applyAdoptedStyleSheet(TI)
+          case yB.AdoptedStyleSheet:
+            this.usingVirtualDom ? this.adoptedStyleSheets.push(Gs) : this.applyAdoptedStyleSheet(Gs)
         }
       }
-      applyMutation(II, RI) {
-        if (this.config.useVirtualDom && !this.usingVirtualDom && RI && (this.usingVirtualDom = !0, mT(this.iframe.contentDocument, this.mirror, this.virtualDom), Object.keys(this.legacy_missingNodeRetryMap).length))
-          for (const MI in this.legacy_missingNodeRetryMap) try {
-            const II = this.legacy_missingNodeRetryMap[MI],
-              RI = iT(II.node, this.virtualDom, this.mirror);
-            RI && (II.node = RI)
-          } catch (gI) {
-            this.warn(gI)
+      applyMutation(ss, ds) {
+        if (this.config.useVirtualDom && !this.usingVirtualDom && ds && (this.usingVirtualDom = !0, lJ(this.iframe.contentDocument, this.mirror, this.virtualDom), Object.keys(this.legacy_missingNodeRetryMap).length))
+          for (const rs in this.legacy_missingNodeRetryMap) try {
+            const ss = this.legacy_missingNodeRetryMap[rs],
+              ds = aJ(ss.node, this.virtualDom, this.mirror);
+            ds && (ss.node = ds)
+          } catch (Xs) {
+            this.warn(Xs)
           }
-        const sI = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror;
-        II.removes = II.removes.filter((RI => !!sI.mTI(RI.id) || (this.warnNodeNotFound(II, RI.id), !1))), II.removes.forEach((RI => {
-          var WI;
-          const QI = sI.mTI(RI.id);
-          if (!QI) return;
-          let TI = sI.mTI(RI.parentId);
-          if (!TI) return this.warnNodeNotFound(II, RI.parentId);
-          if (RI.isShadow && be(TI) && (TI = TI.shadowRoot), sI.removeNodeFromMap(QI), TI) try {
-            TI.removeChild(QI), this.usingVirtualDom && "#text" === QI.nodeName && "STYLE" === TI.nodeName && (null == (WI = TI.rules) ? void 0 : WI.length) > 0 && (TI.rules = [])
-          } catch (gI) {
-            if (!(gI instanceof DOMException)) throw gI;
-            this.warn("parent could not remove child in mutation", TI, QI, II)
+        const xs = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror;
+        ss.removes = ss.removes.filter((ds => !!xs.dGs(ds.id) || (this.warnNodeNotFound(ss, ds.id), !1))), ss.removes.forEach((ds => {
+          var fs;
+          const Bs = xs.dGs(ds.id);
+          if (!Bs) return;
+          let Gs = xs.dGs(ds.parentId);
+          if (!Gs) return this.warnNodeNotFound(ss, ds.parentId);
+          if (ds.isShadow && eB(Gs) && (Gs = Gs.shadowRoot), xs.removeNodeFromMap(Bs), Gs) try {
+            Gs.removeChild(Bs), this.usingVirtualDom && "#text" === Bs.nodeName && "STYLE" === Gs.nodeName && (null == (fs = Gs.rules) ? void 0 : fs.length) > 0 && (Gs.rules = [])
+          } catch (Xs) {
+            if (!(Xs instanceof DOMException)) throw Xs;
+            this.warn("parent could not remove child in mutation", Gs, Bs, ss)
           }
         }));
-        const WI = {
+        const fs = {
             ...this.legacy_missingNodeRetryMap
           },
-          QI = [],
-          TI = II => {
-            var RI, TI;
+          Bs = [],
+          Gs = ss => {
+            var ds, Gs;
             if (!this.iframe.contentDocument) return this.warn("Looks like your replayer has been destroyed.");
-            let eI = sI.mTI(II.parentId);
-            if (!eI) return II.node.type === me.Document ? this.newDocumentQueue.push(II) : QI.push(II);
-            II.node.isShadow && (be(eI) || eI.attachShadow({
+            let Ys = xs.dGs(ss.parentId);
+            if (!Ys) return ss.node.type === lB.Document ? this.newDocumentQueue.push(ss) : Bs.push(ss);
+            ss.node.isShadow && (eB(Ys) || Ys.attachShadow({
               mode: "open"
-            }), eI = eI.shadowRoot);
-            let gI = null,
-              MI = null;
-            if (II.previousId && (gI = sI.mTI(II.previousId)), II.nextId && (MI = sI.mTI(II.nextId)), (II => {
-                let RI = null;
-                return II.nextId && (RI = sI.mTI(II.nextId)), null !== II.nextId && void 0 !== II.nextId && -1 !== II.nextId && !RI
-              })(II)) return QI.push(II);
-            if (II.node.rootId && !sI.mTI(II.node.rootId)) return;
-            const OI = II.node.rootId ? sI.mTI(II.node.rootId) : this.usingVirtualDom ? this.virtualDom : this.iframe.contentDocument;
-            if (we(eI, sI)) return void this.attachDocumentToIframe(II, eI);
-            const lI = (II, RI) => {
+            }), Ys = Ys.shadowRoot);
+            let Xs = null,
+              rs = null;
+            if (ss.previousId && (Xs = xs.dGs(ss.previousId)), ss.nextId && (rs = xs.dGs(ss.nextId)), (ss => {
+                let ds = null;
+                return ss.nextId && (ds = xs.dGs(ss.nextId)), null !== ss.nextId && void 0 !== ss.nextId && -1 !== ss.nextId && !ds
+              })(ss)) return Bs.push(ss);
+            if (ss.node.rootId && !xs.dGs(ss.node.rootId)) return;
+            const Es = ss.node.rootId ? xs.dGs(ss.node.rootId) : this.usingVirtualDom ? this.virtualDom : this.iframe.contentDocument;
+            if (pB(Ys, xs)) return void this.attachDocumentToIframe(ss, Ys);
+            const qs = (ss, ds) => {
                 if (!this.usingVirtualDom) {
-                  WM(II);
-                  for (const sI of this.config.plugins || []) sI.onBuild && sI.onBuild(II, {
-                    id: RI,
+                  GY(ss);
+                  for (const xs of this.config.plugins || []) xs.onBuild && xs.onBuild(ss, {
+                    id: ds,
                     replayer: this
                   })
                 }
               },
-              AI = TW(II.node, {
-                doc: OI,
-                mirror: sI,
+              Ns = Gx(ss.node, {
+                doc: Es,
+                mirror: xs,
                 skipChild: !0,
                 hackCss: !0,
                 cache: this.cache,
-                afterAppend: lI
+                afterAppend: qs
               });
-            if (-1 === II.previousId || -1 === II.nextId) return void(WI[II.node.id] = {
-              node: AI,
-              mutation: II
+            if (-1 === ss.previousId || -1 === ss.nextId) return void(fs[ss.node.id] = {
+              node: Ns,
+              mutation: ss
             });
-            const cI = sI.getMeta(eI);
-            if (cI && cI.type === me.Element && II.node.type === me.Text) {
-              const II = Array.isArray(eI.childNodes) ? eI.childNodes : Array.from(eI.childNodes);
-              if ("textarea" === cI.tagName)
-                for (const RI of II) RI.nodeType === eI.TEXT_NODE && eI.removeChild(RI);
-              else if ("style" === cI.tagName && 1 === II.length)
-                for (const RI of II) RI.nodeType !== eI.TEXT_NODE || sI.hasNode(RI) || (AI.textContent = RI.textContent, eI.removeChild(RI))
-            } else if ((null == cI ? void 0 : cI.type) === me.Document) {
-              const sI = eI;
-              II.node.type === me.DocumentType && (null == (RI = sI.childNodes[0]) ? void 0 : RI.nodeType) === Node.DOCUMENT_TYPE_NODE && sI.removeChild(sI.childNodes[0]), "HTML" === AI.nodeName && sI.documentElement && sI.removeChild(sI.documentElement)
+            const Ks = xs.getMeta(Ys);
+            if (Ks && Ks.type === lB.Element && ss.node.type === lB.Text) {
+              const ss = Array.isArray(Ys.childNodes) ? Ys.childNodes : Array.from(Ys.childNodes);
+              if ("textarea" === Ks.tagName)
+                for (const ds of ss) ds.nodeType === Ys.TEXT_NODE && Ys.removeChild(ds);
+              else if ("style" === Ks.tagName && 1 === ss.length)
+                for (const ds of ss) ds.nodeType !== Ys.TEXT_NODE || xs.hasNode(ds) || (Ns.textContent = ds.textContent, Ys.removeChild(ds))
+            } else if ((null == Ks ? void 0 : Ks.type) === lB.Document) {
+              const xs = Ys;
+              ss.node.type === lB.DocumentType && (null == (ds = xs.childNodes[0]) ? void 0 : ds.nodeType) === Node.DOCUMENT_TYPE_NODE && xs.removeChild(xs.childNodes[0]), "HTML" === Ns.nodeName && xs.documentElement && xs.removeChild(xs.documentElement)
             }
-            if (gI && gI.nextSibling && gI.nextSibling.parentNode ? eI.insertBefore(AI, gI.nextSibling) : MI && MI.parentNode ? eI.contains(MI) ? eI.insertBefore(AI, MI) : eI.insertBefore(AI, null) : eI.appendChild(AI), lI(AI, II.node.id), this.usingVirtualDom && "#text" === AI.nodeName && "STYLE" === eI.nodeName && (null == (TI = eI.rules) ? void 0 : TI.length) > 0 && (eI.rules = []), we(AI, this.mirror)) {
-              const II = this.mirror.getId(AI),
-                RI = this.newDocumentQueue.find((RI => RI.parentId === II));
-              RI && (this.attachDocumentToIframe(RI, AI), this.newDocumentQueue = this.newDocumentQueue.filter((II => II !== RI)))
-            }(II.previousId || II.nextId) && this.legacy_resolveMissingNode(WI, eI, AI, II)
+            if (Xs && Xs.nextSibling && Xs.nextSibling.parentNode ? Ys.insertBefore(Ns, Xs.nextSibling) : rs && rs.parentNode ? Ys.contains(rs) ? Ys.insertBefore(Ns, rs) : Ys.insertBefore(Ns, null) : Ys.appendChild(Ns), qs(Ns, ss.node.id), this.usingVirtualDom && "#text" === Ns.nodeName && "STYLE" === Ys.nodeName && (null == (Gs = Ys.rules) ? void 0 : Gs.length) > 0 && (Ys.rules = []), pB(Ns, this.mirror)) {
+              const ss = this.mirror.getId(Ns),
+                ds = this.newDocumentQueue.find((ds => ds.parentId === ss));
+              ds && (this.attachDocumentToIframe(ds, Ns), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== ds)))
+            }(ss.previousId || ss.nextId) && this.legacy_resolveMissingNode(fs, Ys, Ns, ss)
           };
-        II.adds.forEach((II => {
-          TI(II)
+        ss.adds.forEach((ss => {
+          Gs(ss)
         }));
-        const eI = Date.now();
-        for (; QI.length;) {
-          const II = qe(QI);
-          if (QI.length = 0, Date.now() - eI > 500) {
-            this.warn("Timeout in the loop, please check the resolve tree data:", II);
+        const Ys = Date.now();
+        for (; Bs.length;) {
+          const ss = iB(Bs);
+          if (Bs.length = 0, Date.now() - Ys > 500) {
+            this.warn("Timeout in the loop, please check the resolve tree data:", ss);
             break
           }
-          for (const RI of II) {
-            sI.mTI(RI.value.parentId) ? Xe(RI, (II => {
-              TI(II)
-            })) : this.debug("Drop resolve tree since there is no parent for the root node.", RI)
+          for (const ds of ss) {
+            xs.dGs(ds.value.parentId) ? OB(ds, (ss => {
+              Gs(ss)
+            })) : this.debug("Drop resolve tree since there is no parent for the root node.", ds)
           }
         }
-        Object.keys(WI).length && Object.assign(this.legacy_missingNodeRetryMap, WI), He(II.texts).forEach((RI => {
-          var WI;
-          const QI = sI.mTI(RI.id);
-          if (!QI) {
-            if (II.removes.find((II => II.id === RI.id))) return;
-            return this.warnNodeNotFound(II, RI.id)
+        Object.keys(fs).length && Object.assign(this.legacy_missingNodeRetryMap, fs), bB(ss.texts).forEach((ds => {
+          var fs;
+          const Bs = xs.dGs(ds.id);
+          if (!Bs) {
+            if (ss.removes.find((ss => ss.id === ds.id))) return;
+            return this.warnNodeNotFound(ss, ds.id)
           }
-          const TI = QI.parentElement;
-          if (RI.value && TI && "STYLE" === TI.tagName ? QI.textContent = ys(RI.value, this.cache) : QI.textContent = RI.value, this.usingVirtualDom) {
-            const II = QI.parentNode;
-            (null == (WI = null == II ? void 0 : II.rules) ? void 0 : WI.length) > 0 && (II.rules = [])
+          const Gs = Bs.parentElement;
+          if (ds.value && Gs && "STYLE" === Gs.tagName ? Bs.textContent = sx(ds.value, this.cache) : Bs.textContent = ds.value, this.usingVirtualDom) {
+            const ss = Bs.parentNode;
+            (null == (fs = null == ss ? void 0 : ss.rules) ? void 0 : fs.length) > 0 && (ss.rules = [])
           }
-        })), II.attributes.forEach((RI => {
-          var WI;
-          const QI = sI.mTI(RI.id);
-          if (!QI) {
-            if (II.removes.find((II => II.id === RI.id))) return;
-            return this.warnNodeNotFound(II, RI.id)
+        })), ss.attributes.forEach((ds => {
+          var fs;
+          const Bs = xs.dGs(ds.id);
+          if (!Bs) {
+            if (ss.removes.find((ss => ss.id === ds.id))) return;
+            return this.warnNodeNotFound(ss, ds.id)
           }
-          for (const II in RI.attributes)
-            if ("string" === typeof II) {
-              const eI = RI.attributes[II];
-              if (null === eI) QI.removeAttribute(II), "open" === II && QM(QI, RI);
-              else if ("string" === typeof eI) try {
-                if ("_cssText" === II && ("LINK" === QI.nodeName || "STYLE" === QI.nodeName)) try {
-                  const II = sI.getMeta(QI),
-                    WI = TW({
-                      ...II,
+          for (const ss in ds.attributes)
+            if ("string" === typeof ss) {
+              const Ys = ds.attributes[ss];
+              if (null === Ys) Bs.removeAttribute(ss), "open" === ss && YY(Bs, ds);
+              else if ("string" === typeof Ys) try {
+                if ("_cssText" === ss && ("LINK" === Bs.nodeName || "STYLE" === Bs.nodeName)) try {
+                  const ss = xs.getMeta(Bs),
+                    fs = Gx({
+                      ...ss,
                       attributes: {
-                        ...II.attributes,
-                        ...RI.attributes
+                        ...ss.attributes,
+                        ...ds.attributes
                       }
                     }, {
-                      doc: QI.ownerDocument,
-                      mirror: sI,
+                      doc: Bs.ownerDocument,
+                      mirror: xs,
                       skipChild: !0,
                       hackCss: !0,
                       cache: this.cache
                     });
-                  Object.assign(II.attributes, RI.attributes);
-                  const TI = QI.nextSibling,
-                    eI = QI.parentNode;
-                  if (WI && eI) {
-                    eI.removeChild(QI), eI.insertBefore(WI, TI), sI.replace(RI.id, WI);
+                  Object.assign(ss.attributes, ds.attributes);
+                  const Gs = Bs.nextSibling,
+                    Ys = Bs.parentNode;
+                  if (fs && Ys) {
+                    Ys.removeChild(Bs), Ys.insertBefore(fs, Gs), xs.replace(ds.id, fs);
                     break
                   }
-                } catch (TI) {}
-                if ("value" === II && "TEXTAREA" === QI.nodeName) {
-                  const II = QI;
-                  II.childNodes.forEach((RI => II.removeChild(RI)));
-                  const RI = null == (WI = QI.ownerDocument) ? void 0 : WI.createTextNode(eI);
-                  RI && II.appendChild(RI)
-                } else QI.setAttribute(II, eI);
-                "rr_open_mode" === II && "DIALOG" === QI.nodeName && WM(QI, RI)
-              } catch (gI) {
-                this.warn("An error occurred may due to the checkout feature.", gI)
-              } else if ("style" === II) {
-                const II = eI,
-                  RI = QI;
-                for (const sI in II)
-                  if (!1 === II[sI]) RI.style.removeProperty(sI);
-                  else if (II[sI] instanceof Array) {
-                  const WI = II[sI];
-                  RI.style.setProperty(sI, WI[0], WI[1])
+                } catch (Gs) {}
+                if ("value" === ss && "TEXTAREA" === Bs.nodeName) {
+                  const ss = Bs;
+                  ss.childNodes.forEach((ds => ss.removeChild(ds)));
+                  const ds = null == (fs = Bs.ownerDocument) ? void 0 : fs.createTextNode(Ys);
+                  ds && ss.appendChild(ds)
+                } else Bs.setAttribute(ss, Ys);
+                "rr_open_mode" === ss && "DIALOG" === Bs.nodeName && GY(Bs, ds)
+              } catch (Xs) {
+                this.warn("An error occurred may due to the checkout feature.", Xs)
+              } else if ("style" === ss) {
+                const ss = Ys,
+                  ds = Bs;
+                for (const xs in ss)
+                  if (!1 === ss[xs]) ds.style.removeProperty(xs);
+                  else if (ss[xs] instanceof Array) {
+                  const fs = ss[xs];
+                  ds.style.setProperty(xs, fs[0], fs[1])
                 } else {
-                  const WI = II[sI];
-                  RI.style.setProperty(sI, WI)
+                  const fs = ss[xs];
+                  ds.style.setProperty(xs, fs)
                 }
               }
             }
         }))
       }
-      applyScroll(II, RI) {
-        var sI, WI;
-        const QI = this.mirror.mTI(II.id);
-        if (!QI) return this.debugNodeNotFound(II, II.id);
-        const TI = this.mirror.getMeta(QI);
-        if (QI === this.iframe.contentDocument) null == (sI = this.iframe.contentWindow) || sI.scrollTo({
-          top: II.y,
-          left: II.x,
-          behavior: RI ? "auto" : "smooth"
+      applyScroll(ss, ds) {
+        var xs, fs;
+        const Bs = this.mirror.dGs(ss.id);
+        if (!Bs) return this.debugNodeNotFound(ss, ss.id);
+        const Gs = this.mirror.getMeta(Bs);
+        if (Bs === this.iframe.contentDocument) null == (xs = this.iframe.contentWindow) || xs.scrollTo({
+          top: ss.y,
+          left: ss.x,
+          behavior: ds ? "auto" : "smooth"
         });
-        else if ((null == TI ? void 0 : TI.type) === me.Document) null == (WI = QI.defaultView) || WI.scrollTo({
-          top: II.y,
-          left: II.x,
-          behavior: RI ? "auto" : "smooth"
+        else if ((null == Gs ? void 0 : Gs.type) === lB.Document) null == (fs = Bs.defaultView) || fs.scrollTo({
+          top: ss.y,
+          left: ss.x,
+          behavior: ds ? "auto" : "smooth"
         });
         else try {
-          QI.scrollTo({
-            top: II.y,
-            left: II.x,
-            behavior: RI ? "auto" : "smooth"
+          Bs.scrollTo({
+            top: ss.y,
+            left: ss.x,
+            behavior: ds ? "auto" : "smooth"
           })
-        } catch (eI) {}
+        } catch (Ys) {}
       }
-      applyInput(II) {
-        const RI = this.mirror.mTI(II.id);
-        if (!RI) return this.debugNodeNotFound(II, II.id);
+      applyInput(ss) {
+        const ds = this.mirror.dGs(ss.id);
+        if (!ds) return this.debugNodeNotFound(ss, ss.id);
         try {
-          RI.checked = II.isChecked, RI.value = II.text
-        } catch (sI) {}
+          ds.checked = ss.isChecked, ds.value = ss.text
+        } catch (xs) {}
       }
-      applySelection(II) {
+      applySelection(ss) {
         try {
-          const RI = new Set,
-            sI = II.AX.map((II => {
+          const ds = new Set,
+            xs = ss.pL.map((ss => {
               let {
-                start: sI,
-                startOffset: WI,
-                end: QI,
-                endOffset: TI
-              } = II;
-              const eI = this.mirror.mTI(sI),
-                gI = this.mirror.mTI(QI);
-              if (!eI || !gI) return;
-              const MI = new Range;
-              MI.setStart(eI, WI), MI.setEnd(gI, TI);
-              const OI = eI.ownerDocument,
-                lI = null == OI ? void 0 : OI.getSelection();
-              return lI && RI.add(lI), {
-                range: MI,
-                selection: lI
+                start: xs,
+                startOffset: fs,
+                end: Bs,
+                endOffset: Gs
+              } = ss;
+              const Ys = this.mirror.dGs(xs),
+                Xs = this.mirror.dGs(Bs);
+              if (!Ys || !Xs) return;
+              const rs = new Range;
+              rs.setStart(Ys, fs), rs.setEnd(Xs, Gs);
+              const Es = Ys.ownerDocument,
+                qs = null == Es ? void 0 : Es.getSelection();
+              return qs && ds.add(qs), {
+                range: rs,
+                selection: qs
               }
             }));
-          RI.forEach((II => II.removeAllRanges())), sI.forEach((II => {
-            var RI;
-            return II && (null == (RI = II.selection) ? void 0 : RI.addRange(II.range))
+          ds.forEach((ss => ss.removeAllRanges())), xs.forEach((ss => {
+            var ds;
+            return ss && (null == (ds = ss.selection) ? void 0 : ds.addRange(ss.range))
           }))
-        } catch (RI) {}
+        } catch (ds) {}
       }
-      applyStyleSheetMutation(II) {
-        var RI;
-        let sI = null;
-        II.styleId ? sI = this.styleMirror.getStyle(II.styleId) : II.id && (sI = (null == (RI = this.mirror.mTI(II.id)) ? void 0 : RI.sheet) || null), sI && (II.source === ne.StyleSheetRule ? this.applyStyleSheetRule(II, sI) : II.source === ne.StyleDeclaration && this.applyStyleDeclaration(II, sI))
+      applyStyleSheetMutation(ss) {
+        var ds;
+        let xs = null;
+        ss.styleId ? xs = this.styleMirror.getStyle(ss.styleId) : ss.id && (xs = (null == (ds = this.mirror.dGs(ss.id)) ? void 0 : ds.sheet) || null), xs && (ss.source === yB.StyleSheetRule ? this.applyStyleSheetRule(ss, xs) : ss.source === yB.StyleDeclaration && this.applyStyleDeclaration(ss, xs))
       }
-      applyStyleSheetRule(II, RI) {
-        var sI, WI, QI, TI;
-        if (null == (sI = II.adds) || sI.forEach((II => {
+      applyStyleSheetRule(ss, ds) {
+        var xs, fs, Bs, Gs;
+        if (null == (xs = ss.adds) || xs.forEach((ss => {
             let {
-              rule: sI,
-              index: WI
-            } = II;
+              rule: xs,
+              index: fs
+            } = ss;
             try {
-              if (Array.isArray(WI)) {
+              if (Array.isArray(fs)) {
                 const {
-                  positions: II,
-                  index: QI
-                } = Se(WI), TI = xe(RI.cssRules, II);
-                null == TI || TI.insertRule(sI, QI)
+                  positions: ss,
+                  index: Bs
+                } = SB(fs), Gs = RB(ds.cssRules, ss);
+                null == Gs || Gs.insertRule(xs, Bs)
               } else {
-                const II = void 0 === WI ? void 0 : Math.min(WI, RI.cssRules.length);
-                null == RI || RI.insertRule(sI, II)
+                const ss = void 0 === fs ? void 0 : Math.min(fs, ds.cssRules.length);
+                null == ds || ds.insertRule(xs, ss)
               }
-            } catch (QI) {}
-          })), null == (WI = II.removes) || WI.forEach((II => {
+            } catch (Bs) {}
+          })), null == (fs = ss.removes) || fs.forEach((ss => {
             let {
-              index: sI
-            } = II;
+              index: xs
+            } = ss;
             try {
-              if (Array.isArray(sI)) {
+              if (Array.isArray(xs)) {
                 const {
-                  positions: II,
-                  index: WI
-                } = Se(sI), QI = xe(RI.cssRules, II);
-                null == QI || QI.deleteRule(WI || 0)
-              } else null == RI || RI.deleteRule(sI)
-            } catch (WI) {}
-          })), "string" === typeof II.replace) try {
-          null == (QI = RI.replace) || QI.call(RI, II.replace)
-        } catch (eI) {}
-        if ("string" === typeof II.replaceSync) try {
-          null == (TI = RI.replaceSync) || TI.call(RI, II.replaceSync)
-        } catch (eI) {}
+                  positions: ss,
+                  index: fs
+                } = SB(xs), Bs = RB(ds.cssRules, ss);
+                null == Bs || Bs.deleteRule(fs || 0)
+              } else null == ds || ds.deleteRule(xs)
+            } catch (fs) {}
+          })), "string" === typeof ss.replace) try {
+          null == (Bs = ds.replace) || Bs.call(ds, ss.replace)
+        } catch (Ys) {}
+        if ("string" === typeof ss.replaceSync) try {
+          null == (Gs = ds.replaceSync) || Gs.call(ds, ss.replaceSync)
+        } catch (Ys) {}
       }
-      applyStyleDeclaration(II, RI) {
-        if (II.set) {
-          const sI = xe(RI.rules, II.index);
-          (null == sI ? void 0 : sI.style) && sI.style.setProperty(II.set.property, II.set.value, II.set.priority)
+      applyStyleDeclaration(ss, ds) {
+        if (ss.set) {
+          const xs = RB(ds.rules, ss.index);
+          (null == xs ? void 0 : xs.style) && xs.style.setProperty(ss.set.property, ss.set.value, ss.set.priority)
         }
-        if (II.remove) {
-          const sI = xe(RI.rules, II.index);
-          (null == sI ? void 0 : sI.style) && sI.style.removeProperty(II.remove.property)
+        if (ss.remove) {
+          const xs = RB(ds.rules, ss.index);
+          (null == xs ? void 0 : xs.style) && xs.style.removeProperty(ss.remove.property)
         }
       }
-      applyAdoptedStyleSheet(II) {
-        var RI;
-        const sI = this.mirror.mTI(II.id);
-        if (!sI) return;
-        null == (RI = II.styles) || RI.forEach((II => {
-          var RI;
-          let WI = null,
-            QI = null;
-          if (be(sI) ? QI = (null == (RI = sI.ownerDocument) ? void 0 : RI.defaultView) || null : "#document" === sI.nodeName && (QI = sI.defaultView), QI) try {
-            WI = new QI.CSSStyleSheet, this.styleMirror.add(WI, II.styleId), this.applyStyleSheetRule({
-              source: ne.StyleSheetRule,
-              adds: II.rules
-            }, WI)
-          } catch (TI) {}
+      applyAdoptedStyleSheet(ss) {
+        var ds;
+        const xs = this.mirror.dGs(ss.id);
+        if (!xs) return;
+        null == (ds = ss.styles) || ds.forEach((ss => {
+          var ds;
+          let fs = null,
+            Bs = null;
+          if (eB(xs) ? Bs = (null == (ds = xs.ownerDocument) ? void 0 : ds.defaultView) || null : "#document" === xs.nodeName && (Bs = xs.defaultView), Bs) try {
+            fs = new Bs.CSSStyleSheet, this.styleMirror.add(fs, ss.styleId), this.applyStyleSheetRule({
+              source: yB.StyleSheetRule,
+              adds: ss.rules
+            }, fs)
+          } catch (Gs) {}
         }));
-        let WI = 0;
-        const QI = (II, RI) => {
-          const sI = RI.map((II => this.styleMirror.getStyle(II))).filter((II => null !== II));
-          be(II) ? II.shadowRoot.adoptedStyleSheets = sI : "#document" === II.nodeName && (II.adoptedStyleSheets = sI), sI.length !== RI.length && WI < 10 && (setTimeout((() => QI(II, RI)), 0 + 100 * WI), WI++)
+        let fs = 0;
+        const Bs = (ss, ds) => {
+          const xs = ds.map((ss => this.styleMirror.getStyle(ss))).filter((ss => null !== ss));
+          eB(ss) ? ss.shadowRoot.adoptedStyleSheets = xs : "#document" === ss.nodeName && (ss.adoptedStyleSheets = xs), xs.length !== ds.length && fs < 10 && (setTimeout((() => Bs(ss, ds)), 0 + 100 * fs), fs++)
         };
-        QI(sI, II.styleIds)
+        Bs(xs, ss.styleIds)
       }
-      legacy_resolveMissingNode(II, RI, sI, WI) {
+      legacy_resolveMissingNode(ss, ds, xs, fs) {
         const {
-          previousId: QI,
-          nextId: TI
-        } = WI, eI = QI && II[QI], gI = TI && II[TI];
-        if (eI) {
+          previousId: Bs,
+          nextId: Gs
+        } = fs, Ys = Bs && ss[Bs], Xs = Gs && ss[Gs];
+        if (Ys) {
           const {
-            node: WI,
-            mutation: QI
-          } = eI;
-          RI.insertBefore(WI, sI), delete II[QI.node.id], delete this.legacy_missingNodeRetryMap[QI.node.id], (QI.previousId || QI.nextId) && this.legacy_resolveMissingNode(II, RI, WI, QI)
+            node: fs,
+            mutation: Bs
+          } = Ys;
+          ds.insertBefore(fs, xs), delete ss[Bs.node.id], delete this.legacy_missingNodeRetryMap[Bs.node.id], (Bs.previousId || Bs.nextId) && this.legacy_resolveMissingNode(ss, ds, fs, Bs)
         }
-        if (gI) {
+        if (Xs) {
           const {
-            node: WI,
-            mutation: QI
-          } = gI;
-          RI.insertBefore(WI, sI.nextSibling), delete II[QI.node.id], delete this.legacy_missingNodeRetryMap[QI.node.id], (QI.previousId || QI.nextId) && this.legacy_resolveMissingNode(II, RI, WI, QI)
+            node: fs,
+            mutation: Bs
+          } = Xs;
+          ds.insertBefore(fs, xs.nextSibling), delete ss[Bs.node.id], delete this.legacy_missingNodeRetryMap[Bs.node.id], (Bs.previousId || Bs.nextId) && this.legacy_resolveMissingNode(ss, ds, fs, Bs)
         }
       }
-      moveAndHover(II, RI, sI, WI, QI) {
-        const TI = this.mirror.mTI(sI);
-        if (!TI) return this.debugNodeNotFound(QI, sI);
-        const eI = ke(TI, this.iframe),
-          gI = II * eI.absoluteScale + eI.x,
-          MI = RI * eI.absoluteScale + eI.y;
-        this.mouse.style.left = `${gI}px`, this.mouse.style.top = `${MI}px`, WI || this.drawMouseTail({
-          x: gI,
-          y: MI
-        }), this.hoverElements(TI)
+      moveAndHover(ss, ds, xs, fs, Bs) {
+        const Gs = this.mirror.dGs(xs);
+        if (!Gs) return this.debugNodeNotFound(Bs, xs);
+        const Ys = gB(Gs, this.iframe),
+          Xs = ss * Ys.absoluteScale + Ys.x,
+          rs = ds * Ys.absoluteScale + Ys.y;
+        this.mouse.style.left = `${Xs}px`, this.mouse.style.top = `${rs}px`, fs || this.drawMouseTail({
+          x: Xs,
+          y: rs
+        }), this.hoverElements(Gs)
       }
-      drawMouseTail(II) {
+      drawMouseTail(ss) {
         if (!this.mouseTail) return;
         const {
-          lineCap: RI,
-          lineWidth: sI,
-          strokeStyle: WI,
-          duration: QI
-        } = !0 === this.config.mouseTail ? gM : Object.assign({}, gM, this.config.mouseTail), TI = () => {
+          lineCap: ds,
+          lineWidth: xs,
+          strokeStyle: fs,
+          duration: Bs
+        } = !0 === this.config.mouseTail ? EY : Object.assign({}, EY, this.config.mouseTail), Gs = () => {
           if (!this.mouseTail) return;
-          const II = this.mouseTail.getContext("2d");
-          II && this.tailPositions.length && (II.clearRect(0, 0, this.mouseTail.width, this.mouseTail.height), II.beginPath(), II.lineWidth = sI, II.lineCap = RI, II.strokeStyle = WI, II.moveTo(this.tailPositions[0].x, this.tailPositions[0].y), this.tailPositions.forEach((RI => II.lineTo(RI.x, RI.y))), II.stroke())
+          const ss = this.mouseTail.getContext("2d");
+          ss && this.tailPositions.length && (ss.clearRect(0, 0, this.mouseTail.width, this.mouseTail.height), ss.beginPath(), ss.lineWidth = xs, ss.lineCap = ds, ss.strokeStyle = fs, ss.moveTo(this.tailPositions[0].x, this.tailPositions[0].y), this.tailPositions.forEach((ds => ss.lineTo(ds.x, ds.y))), ss.stroke())
         };
-        this.tailPositions.push(II), TI(), setTimeout((() => {
-          this.tailPositions = this.tailPositions.filter((RI => RI !== II)), TI()
-        }), QI / this.speedService.state.context.timer.speed)
+        this.tailPositions.push(ss), Gs(), setTimeout((() => {
+          this.tailPositions = this.tailPositions.filter((ds => ds !== ss)), Gs()
+        }), Bs / this.speedService.state.context.timer.speed)
       }
-      hoverElements(II) {
-        var RI;
-        null == (RI = this.lastHoveredRootNode || this.iframe.contentDocument) || RI.querySelectorAll(".\\:hover").forEach((II => {
-          II.classList.remove(":hover")
-        })), this.lastHoveredRootNode = II.getRootNode();
-        let sI = II;
-        for (; sI;) sI.classList && sI.classList.add(":hover"), sI = sI.parentElement
+      hoverElements(ss) {
+        var ds;
+        null == (ds = this.lastHoveredRootNode || this.iframe.contentDocument) || ds.querySelectorAll(".\\:hover").forEach((ss => {
+          ss.classList.remove(":hover")
+        })), this.lastHoveredRootNode = ss.getRootNode();
+        let xs = ss;
+        for (; xs;) xs.classList && xs.classList.add(":hover"), xs = xs.parentElement
       }
-      isUserInteraction(II) {
-        return II.type === je.IncrementalSnapshot && (II.data.source > ne.Mutation && II.data.source <= ne.Input)
+      isUserInteraction(ss) {
+        return ss.type === TB.IncrementalSnapshot && (ss.data.source > yB.Mutation && ss.data.source <= yB.Input)
       }
       backToNormal() {
         this.nextUserInteractionEvent = null, this.speedService.state.matches("normal") || (this.speedService.send({
           type: "BACK_TO_NORMAL"
-        }), this.emitter.emit(ie.SkipEnd, {
+        }), this.emitter.emit(aB.SkipEnd, {
           speed: this.speedService.state.context.normalSpeed
         }))
       }
-      warnNodeNotFound(II, RI) {
-        this.warn(`Node with id '${RI}' not found. `, II)
+      warnNodeNotFound(ss, ds) {
+        this.warn(`Node with id '${ds}' not found. `, ss)
       }
-      warnCanvasMutationFailed(II, RI) {
-        this.warn("Has error on canvas update", RI, "canvas mutation:", II)
+      warnCanvasMutationFailed(ss, ds) {
+        this.warn("Has error on canvas update", ds, "canvas mutation:", ss)
       }
-      debugNodeNotFound(II, RI) {
-        this.debug(`Node with id '${RI}' not found. `, II)
+      debugNodeNotFound(ss, ds) {
+        this.debug(`Node with id '${ds}' not found. `, ss)
       }
       warn() {
         if (this.config.showWarning) {
-          for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-          this.config.logger.warn(eM, ...RI)
+          for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+          this.config.logger.warn(rY, ...ds)
         }
       }
       debug() {
         if (this.config.showDebug) {
-          for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-          this.config.logger.log(eM, ...RI)
+          for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+          this.config.logger.log(rY, ...ds)
         }
       }
     }
     const {
-      addCustomEvent: lM
-    } = jg, {
-      freezePage: AM
-    } = jg, {
-      takeFullSnapshot: cM
-    } = jg
+      addCustomEvent: KY
+    } = TG, {
+      freezePage: wY
+    } = TG, {
+      takeFullSnapshot: LY
+    } = TG
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

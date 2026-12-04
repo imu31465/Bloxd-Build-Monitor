@@ -1,16 +1,16 @@
 export const id = 163;
 export const ids = [163];
 export const modules = {
-  8443: (II, RI, sI) => {
-    sI.d(RI, {
-      encodeBinaryMessageWithMetricsCookies: () => QI
+  8449: (ss, ds, xs) => {
+    xs.d(ds, {
+      encodeBinaryMessageWithMetricsCookies: () => Bs
     });
-    var WI = sI(2944);
+    var fs = xs(2912);
 
-    function QI(II) {
-      return WI.f.toBuffer(II)
+    function Bs(ss) {
+      return fs.m.toBuffer(ss)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

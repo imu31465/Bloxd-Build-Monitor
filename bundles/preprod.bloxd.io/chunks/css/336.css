@@ -118,11 +118,34 @@
   }
 }
 
-.EverythingMenuTabAchievements .AchievementsTabDot {
+.EverythingMenuTabAchievements .AchievementsTabCount {
+  align-items: center;
   background-color: #e34f4f;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
   flex-shrink: 0;
-  height: .7rem;
-  width: .7rem
+  font-size: .8rem;
+  font-weight: 800;
+  height: 1.15rem;
+  justify-content: center;
+  line-height: 1;
+  min-width: 1.15rem;
+  padding: 0 .2rem;
+  text-shadow: -1px -1px 0 #303a59, -1px 0 0 #303a59, -1px 1px 0 #303a59, 0 -1px 0 #303a59, 0 0 0 #303a59, 0 1px 0 #303a59, 1px -1px 0 #303a59, 1px 0 0 #303a59, 1px 1px 0 #303a59
+}
+
+.EverythingMenuTabAchievements .AchievementsTabCount .svg-inline--fa,
+.EverythingMenuTabAchievements .AchievementsTabCount.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.EverythingMenuTabAchievements .AchievementsTabCount .svg-inline--fa path:only-of-type,
+.EverythingMenuTabAchievements .AchievementsTabCount.svg-inline--fa path:only-of-type {
+  stroke: #303a59;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
 }
 
 .AchievementsMenu {

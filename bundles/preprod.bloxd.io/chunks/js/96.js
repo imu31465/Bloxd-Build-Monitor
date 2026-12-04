@@ -1,18 +1,18 @@
 export const id = 96;
 export const ids = [96];
 export const modules = {
-  40204: (II, RI, sI) => {
-    if (sI.d(RI, {
-        b: () => MI,
-        e: () => QI,
-        i: () => eI,
-        l: () => TI,
-        m: () => xI,
-        q: () => wI
-      }), 51 == sI.j) var WI = sI(40211);
-    const QI = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      TI = ["Blade", "Guard", "Handle"],
-      eI = {
+  40215: (ss, ds, xs) => {
+    if (xs.d(ds, {
+        b: () => rs,
+        e: () => Bs,
+        h: () => Ys,
+        k: () => Gs,
+        l: () => gs,
+        n: () => is
+      }), 51 == xs.j) var fs = xs(40224);
+    const Bs = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      Gs = ["Blade", "Guard", "Handle"],
+      Ys = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,59 +131,59 @@ export const modules = {
           handleReach: .5
         }
       },
-      gI = 4,
-      MI = "Coal",
-      OI = {
+      Xs = 4,
+      rs = "Coal",
+      Es = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      lI = 1.15,
-      AI = 1.35,
-      cI = .06,
-      zI = {
+      qs = 1.15,
+      Ns = 1.35,
+      Ks = .06,
+      ws = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: II => `${pI(.06*II)} less damage taken`
+          describe: ss => `${Ss(.06*ss)} less damage taken`
         },
         coins: {
           name: "Midas",
           amount: 4,
-          describe: II => `Mobs you slay drop ${Math.round(4*II)}+ extra coins`
+          describe: ss => `Mobs you slay drop ${Math.round(4*ss)}+ extra coins`
         },
         crit: {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: II => `${pI(.12*II)} chance to strike for +60% damage`
+          describe: ss => `${Ss(.12*ss)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: II => `+${pI(.2*II)} damage to bosses`
+          describe: ss => `+${Ss(.2*ss)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: II => `${pI(.15*II)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: ss => `${Ss(.15*ss)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: II => `Heal ${pI(.06*II)} of the damage you deal`
+          describe: ss => `Heal ${Ss(.06*ss)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: II => `${pI(.1*II)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: ss => `${Ss(.1*ss)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      JI = {
+      Ls = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,120 +225,120 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      qI = 51 == sI.j ? WI.c : null,
-      XI = "skyblock:forged:";
+      Vs = 51 == xs.j ? fs.e : null,
+      Fs = "skyblock:forged:";
 
-    function wI(II, RI) {
-      return `${II} ${RI}`
+    function is(ss, ds) {
+      return `${ss} ${ds}`
     }
-    QI.flatMap((II => TI.map((RI => wI(II, RI)))));
+    Bs.flatMap((ss => Gs.map((ds => is(ss, ds)))));
 
-    function EI(II) {
+    function Os(ss) {
       let {
-        blade: RI,
-        guard: sI,
-        handle: WI
-      } = II;
-      return `${XI}${RI.toLowerCase()}-${sI.toLowerCase()}-${WI.toLowerCase()}`
+        blade: ds,
+        guard: xs,
+        handle: fs
+      } = ss;
+      return `${Fs}${ds.toLowerCase()}-${xs.toLowerCase()}-${fs.toLowerCase()}`
     }
 
-    function kI(II) {
-      if (! function(II) {
-          return "string" === typeof II && II.startsWith(XI)
-        }(II)) return null;
-      const RI = II.slice(XI.length).split("-").map((II => QI.find((RI => RI.toLowerCase() === II))));
-      return 3 !== RI.length || RI.includes(void 0) ? null : {
-        blade: RI[0],
-        guard: RI[1],
-        handle: RI[2]
+    function ps(ss) {
+      if (! function(ss) {
+          return "string" === typeof ss && ss.startsWith(Fs)
+        }(ss)) return null;
+      const ds = ss.slice(Fs.length).split("-").map((ss => Bs.find((ds => ds.toLowerCase() === ss))));
+      return 3 !== ds.length || ds.includes(void 0) ? null : {
+        blade: ds[0],
+        guard: ds[1],
+        handle: ds[2]
       }
     }
-    const bI = new Map;
+    const us = new Map;
 
-    function xI(II) {
-      var RI;
-      let sI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qI;
-      const WI = "string" === typeof II ? kI(II) : II;
-      if (null === WI) return null;
-      const QI = EI(WI),
-        MI = sI === qI ? bI.get(QI) : void 0;
-      if (void 0 !== MI) return MI;
-      const XI = function(II, RI) {
-        var sI, WI, QI, MI, qI, XI, wI, kI, bI;
+    function gs(ss) {
+      var ds;
+      let xs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vs;
+      const fs = "string" === typeof ss ? ps(ss) : ss;
+      if (null === fs) return null;
+      const Bs = Os(fs),
+        rs = xs === Vs ? us.get(Bs) : void 0;
+      if (void 0 !== rs) return rs;
+      const Fs = function(ss, ds) {
+        var xs, fs, Bs, rs, Vs, Fs, is, ps, us;
         const {
-          blade: xI,
-          guard: KI,
-          handle: rI
-        } = II, dI = eI, jI = xI === KI && KI === rI, nI = HI((1 + dI[xI].bladeDamage) * (jI ? 1 + cI : 1)), ZI = null !== (sI = RI.damageMultiplier) && void 0 !== sI ? sI : nI, LI = null !== (WI = RI.cooldownMultiplier) && void 0 !== WI ? WI : dI[rI].handleCooldown, CI = null !== (QI = RI.knockbackMultiplier) && void 0 !== QI ? QI : HI(1 + dI[rI].handleKnockback), FI = null !== (MI = RI.reachBonus) && void 0 !== MI ? MI : dI[rI].handleReach, iI = null !== (qI = RI.damageReduction) && void 0 !== qI ? qI : dI[KI].guardReduction, mI = null !== (XI = RI.traits) && void 0 !== XI ? XI : function(II) {
-          const RI = {},
-            sI = {};
-          for (const gI of TI) {
-            var WI, QI;
-            const TI = eI[SI(II, gI)].trait;
-            null !== TI && (RI[TI] = (null !== (WI = RI[TI]) && void 0 !== WI ? WI : 0) + OI[gI], sI[TI] = (null !== (QI = sI[TI]) && void 0 !== QI ? QI : 0) + 1)
+          blade: gs,
+          guard: Ws,
+          handle: cs
+        } = ss, Hs = Ys, vs = gs === Ws && Ws === cs, Us = Rs((1 + Hs[gs].bladeDamage) * (vs ? 1 + Ks : 1)), Ts = null !== (xs = ds.damageMultiplier) && void 0 !== xs ? xs : Us, ys = null !== (fs = ds.cooldownMultiplier) && void 0 !== fs ? fs : Hs[cs].handleCooldown, Zs = null !== (Bs = ds.knockbackMultiplier) && void 0 !== Bs ? Bs : Rs(1 + Hs[cs].handleKnockback), Cs = null !== (rs = ds.reachBonus) && void 0 !== rs ? rs : Hs[cs].handleReach, As = null !== (Vs = ds.damageReduction) && void 0 !== Vs ? Vs : Hs[Ws].guardReduction, zs = null !== (Fs = ds.traits) && void 0 !== Fs ? Fs : function(ss) {
+          const ds = {},
+            xs = {};
+          for (const Xs of Gs) {
+            var fs, Bs;
+            const Gs = Ys[es(ss, Xs)].trait;
+            null !== Gs && (ds[Gs] = (null !== (fs = ds[Gs]) && void 0 !== fs ? fs : 0) + Es[Xs], xs[Gs] = (null !== (Bs = xs[Gs]) && void 0 !== Bs ? Bs : 0) + 1)
           }
-          for (const TI of Object.keys(RI)) {
-            const II = 3 === sI[TI] ? AI : 2 === sI[TI] ? lI : 1;
-            RI[TI] = HI(RI[TI] * II)
+          for (const Gs of Object.keys(ds)) {
+            const ss = 3 === xs[Gs] ? Ns : 2 === xs[Gs] ? qs : 1;
+            ds[Gs] = Rs(ds[Gs] * ss)
           }
-          return RI
-        }(II), VI = null !== (wI = RI.ability) && void 0 !== wI ? wI : null, DI = void 0 !== RI.name, BI = null !== (kI = RI.name) && void 0 !== kI ? kI : jI ? `Pure ${xI} Sword` : `${dI[KI].epithet} ${xI} Sword`, tI = null !== (bI = RI.lore) && void 0 !== bI ? bI : `Forged by the Forge Mother from a ${xI.toLowerCase()} blade, ${KI.toLowerCase()} guard and ${rI.toLowerCase()} handle.`, fI = function(II) {
+          return ds
+        }(ss), as = null !== (is = ds.ability) && void 0 !== is ? is : null, ls = void 0 !== ds.name, os = null !== (ps = ds.name) && void 0 !== ps ? ps : vs ? `Pure ${gs} Sword` : `${Hs[Ws].epithet} ${gs} Sword`, ms = null !== (us = ds.lore) && void 0 !== us ? us : `Forged by the Forge Mother from a ${gs.toLowerCase()} blade, ${Ws.toLowerCase()} guard and ${cs.toLowerCase()} handle.`, Is = function(ss) {
           let {
-            blade: RI,
-            guard: sI,
-            handle: WI
-          } = II;
-          const QI = eI;
-          return gI * (QI[RI].value + QI[sI].value + QI[WI].value)
-        }(II), YI = dI[xI].value + dI[KI].value + dI[rI].value, UI = DI ? "Tier 5" : YI <= 4 ? "Tier 1" : YI <= 8 ? "Tier 2" : YI <= 14 ? "Tier 3" : YI <= 22 ? "Tier 4" : "Tier 5", GI = [];
-        1 !== ZI && GI.push(`${vI(ZI-1)} damage`);
-        1 !== LI && GI.push(`${pI(1/LI-1)} faster strikes`);
-        1 !== CI && GI.push(`${vI(CI-1)} knockback`);
-        FI > 0 && GI.push(`+${FI} reach`);
-        iI > 0 && GI.push(`${pI(iI)} less damage taken while held`);
-        const uI = [];
-        for (const TI of Object.keys(mI)) uI.push(`${zI[TI].name}: ${zI[TI].describe(mI[TI])}`);
-        null !== VI && uI.push(`${JI[VI].name}: ${JI[VI].description}`);
-        return GI.push(...uI), {
-          id: EI(II),
-          parts: II,
-          baseSword: dI[xI].baseSword,
-          displayName: BI,
-          lore: tI,
-          properties: GI,
-          effects: uI,
-          named: DI,
-          damageMultiplier: ZI,
-          cooldownMultiplier: LI,
-          knockbackMultiplier: CI,
-          reachBonus: FI,
-          damageReduction: iI,
-          traits: mI,
-          ability: VI,
-          coalCost: fI,
-          enchantmentTier: UI,
-          powerMultiplier: HI(ZI / LI)
+            blade: ds,
+            guard: xs,
+            handle: fs
+          } = ss;
+          const Bs = Ys;
+          return Xs * (Bs[ds].value + Bs[xs].value + Bs[fs].value)
+        }(ss), Qs = Hs[gs].value + Hs[Ws].value + Hs[cs].value, ks = ls ? "Tier 5" : Qs <= 4 ? "Tier 1" : Qs <= 8 ? "Tier 2" : Qs <= 14 ? "Tier 3" : Qs <= 22 ? "Tier 4" : "Tier 5", Ps = [];
+        1 !== Ts && Ps.push(`${bs(Ts-1)} damage`);
+        1 !== ys && Ps.push(`${Ss(1/ys-1)} faster strikes`);
+        1 !== Zs && Ps.push(`${bs(Zs-1)} knockback`);
+        Cs > 0 && Ps.push(`+${Cs} reach`);
+        As > 0 && Ps.push(`${Ss(As)} less damage taken while held`);
+        const ns = [];
+        for (const Gs of Object.keys(zs)) ns.push(`${ws[Gs].name}: ${ws[Gs].describe(zs[Gs])}`);
+        null !== as && ns.push(`${Ls[as].name}: ${Ls[as].description}`);
+        return Ps.push(...ns), {
+          id: Os(ss),
+          parts: ss,
+          baseSword: Hs[gs].baseSword,
+          displayName: os,
+          lore: ms,
+          properties: Ps,
+          effects: ns,
+          named: ls,
+          damageMultiplier: Ts,
+          cooldownMultiplier: ys,
+          knockbackMultiplier: Zs,
+          reachBonus: Cs,
+          damageReduction: As,
+          traits: zs,
+          ability: as,
+          coalCost: Is,
+          enchantmentTier: ks,
+          powerMultiplier: Rs(Ts / ys)
         }
-      }(WI, null !== (RI = sI[QI]) && void 0 !== RI ? RI : {});
-      return sI === qI && bI.set(QI, XI), XI
+      }(fs, null !== (ds = xs[Bs]) && void 0 !== ds ? ds : {});
+      return xs === Vs && us.set(Bs, Fs), Fs
     }
 
-    function SI(II, RI) {
-      return "Blade" === RI ? II.blade : "Guard" === RI ? II.guard : II.handle
+    function es(ss, ds) {
+      return "Blade" === ds ? ss.blade : "Guard" === ds ? ss.guard : ss.handle
     }
 
-    function HI(II) {
-      return Math.round(100 * II) / 100
+    function Rs(ss) {
+      return Math.round(100 * ss) / 100
     }
 
-    function pI(II) {
-      return `${Math.round(100*II)}%`
+    function Ss(ss) {
+      return `${Math.round(100*ss)}%`
     }
 
-    function vI(II) {
-      return `${II>=0?"+":""}${pI(II)}`
+    function bs(ss) {
+      return `${ss>=0?"+":""}${Ss(ss)}`
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

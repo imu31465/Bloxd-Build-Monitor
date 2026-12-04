@@ -1,19 +1,19 @@
 export const id = 142;
 export const ids = [142];
 export const modules = {
-  8238: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => eI,
-      h: () => QI,
-      l: () => TI
+  8247: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ys,
+      i: () => Bs,
+      l: () => Gs
     });
-    var WI = sI(928);
-    class QI extends Error {
-      constructor(II) {
-        super("The game server didn't answer in time"), this.leg = II, this.name = "SeatRequestTimedOut"
+    var fs = xs(1176);
+    class Bs extends Error {
+      constructor(ss) {
+        super("The game server didn't answer in time"), this.leg = ss, this.name = "SeatRequestTimedOut"
       }
     }
-    const TI = new class {
+    const Gs = new class {
       constructor() {
         this.count = 0, this.answers = 0, this.waiting = new Set
       }
@@ -25,369 +25,369 @@ export const modules = {
       }
       add() {
         this.count++;
-        for (const II of this.waiting) II()
+        for (const ss of this.waiting) ss()
       }
       remove() {
         this.count--
       }
-      whenSlow(II) {
-        return this.count > 0 || II.aborted ? Promise.resolve(!II.aborted) : new Promise((RI => {
-          const sI = () => {
-            this.waiting.delete(sI), RI(!II.aborted)
+      whenSlow(ss) {
+        return this.count > 0 || ss.aborted ? Promise.resolve(!ss.aborted) : new Promise((ds => {
+          const xs = () => {
+            this.waiting.delete(xs), ds(!ss.aborted)
           };
-          this.waiting.add(sI), II.addEventListener("abort", sI, {
+          this.waiting.add(xs), ss.addEventListener("abort", xs, {
             once: !0
           })
         }))
       }
     };
-    class eI {
-      constructor(II) {
-        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new WI.e(45e3, II), this.slow = new WI.e(8e3, (() => {
-          this.countedSlow = !0, TI.add()
+    class Ys {
+      constructor(ss) {
+        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new fs.c(45e3, ss), this.slow = new fs.c(8e3, (() => {
+          this.countedSlow = !0, Gs.add()
         }))
       }
       restart() {
-        TI.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
+        Gs.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
       }
       stop() {
         this.timeout.stop(), this.slow.stop(), this.uncountSlow()
       }
       answered() {
-        this.stop(), TI.answer()
+        this.stop(), Gs.answer()
       }
       socketOpened() {
-        this.slow.stop(), this.uncountSlow(), TI.answer()
+        this.slow.stop(), this.uncountSlow(), Gs.answer()
       }
       uncountSlow() {
-        this.countedSlow && (this.countedSlow = !1, TI.remove())
+        this.countedSlow && (this.countedSlow = !1, Gs.remove())
       }
     }
   },
-  38883: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => WI,
-      d: () => QI,
-      f: () => TI,
-      g: () => eI
+  38869: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => fs,
+      d: () => Bs,
+      h: () => Gs,
+      l: () => Ys
     });
-    const WI = 1024,
-      QI = 1024 * WI;
+    const fs = 1024,
+      Bs = 1024 * fs;
 
-    function TI(II) {
-      return 2 ** Math.floor(Math.log2(Math.max(1, II / QI)))
+    function Gs(ss) {
+      return 2 ** Math.floor(Math.log2(Math.max(1, ss / Bs)))
     }
 
-    function eI(II) {
-      return (II / QI).toFixed(1)
+    function Ys(ss) {
+      return (ss / Bs).toFixed(1)
     }
   },
-  39156: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => TI,
-      e: () => MI,
-      g: () => gI,
-      h: () => eI,
-      l: () => OI,
-      m: () => lI,
-      o: () => cI
+  39144: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      g: () => rs,
+      k: () => Xs,
+      o: () => Ys,
+      q: () => Es,
+      u: () => qs,
+      y: () => Ks
     });
-    var WI = sI(237);
-    const QI = 32 * sI(38883).d,
-      TI = 6144,
-      eI = 4608,
-      gI = 512,
-      MI = function() {
-        const II = cI(WI.i.maxChunkHorizAddDistance + 1, WI.i.maxChunkVertAddDistance + 1);
-        let RI = II;
-        for (; AI(RI) < II;) RI++;
-        return RI
+    var fs = xs(856);
+    const Bs = 32 * xs(38869).d,
+      Gs = 6144,
+      Ys = 4608,
+      Xs = 512,
+      rs = function() {
+        const ss = Ks(fs.e.maxChunkHorizAddDistance + 1, fs.e.maxChunkVertAddDistance + 1);
+        let ds = ss;
+        for (; Ns(ds) < ss;) ds++;
+        return ds
       }();
 
-    function OI(II) {
-      return Math.floor(QI * II / TI)
+    function Es(ss) {
+      return Math.floor(Bs * ss / Gs)
     }
 
-    function lI(II) {
-      const RI = AI(II);
-      let sI = WI.i.maxChunkHorizAddDistance,
-        QI = WI.i.maxChunkVertAddDistance;
-      if (cI(sI + 1, QI + 1) <= RI) return null;
-      for (; cI(sI + 1, QI + 1) > RI && (sI > 0 || QI > 0);) sI > QI ? sI-- : QI--;
+    function qs(ss) {
+      const ds = Ns(ss);
+      let xs = fs.e.maxChunkHorizAddDistance,
+        Bs = fs.e.maxChunkVertAddDistance;
+      if (Ks(xs + 1, Bs + 1) <= ds) return null;
+      for (; Ks(xs + 1, Bs + 1) > ds && (xs > 0 || Bs > 0);) xs > Bs ? xs-- : Bs--;
       return {
-        horizontal: sI,
-        vertical: QI
+        horizontal: xs,
+        vertical: Bs
       }
     }
 
-    function AI(II) {
-      return II - Math.floor(II / 6)
+    function Ns(ss) {
+      return ss - Math.floor(ss / 6)
     }
 
-    function cI(II, RI) {
-      const sI = Math.max(II, RI);
-      let WI = 0;
-      for (let QI = -sI; QI <= sI; QI++)
-        for (let TI = -sI; TI <= sI; TI++)
-          for (let eI = -sI; eI <= sI; eI++) zI(II, RI, QI, TI, eI) && WI++;
-      return WI
+    function Ks(ss, ds) {
+      const xs = Math.max(ss, ds);
+      let fs = 0;
+      for (let Bs = -xs; Bs <= xs; Bs++)
+        for (let Gs = -xs; Gs <= xs; Gs++)
+          for (let Ys = -xs; Ys <= xs; Ys++) ws(ss, ds, Bs, Gs, Ys) && fs++;
+      return fs
     }
 
-    function zI(II, RI, sI, WI, QI) {
-      const TI = sI * sI + QI * QI;
-      return II === RI ? TI + WI * WI <= II * II : II > RI ? Math.abs(WI) <= RI && TI + WI * WI <= II * II : TI <= II * II && TI + WI * WI <= RI * RI
+    function ws(ss, ds, xs, fs, Bs) {
+      const Gs = xs * xs + Bs * Bs;
+      return ss === ds ? Gs + fs * fs <= ss * ss : ss > ds ? Math.abs(fs) <= ds && Gs + fs * fs <= ss * ss : Gs <= ss * ss && Gs + fs * fs <= ds * ds
     }
   },
-  39152: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => rI,
-      i: () => GI,
-      l: () => UI,
-      o: () => YI,
-      q: () => iI,
-      u: () => fI,
-      x: () => BI
+  39141: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => cs,
+      e: () => Ps,
+      h: () => ks,
+      i: () => Qs,
+      k: () => As,
+      o: () => Is,
+      q: () => os
     });
-    var WI = sI(237),
-      QI = sI(117),
-      TI = sI(157),
-      eI = sI(350),
-      gI = sI(4697),
-      MI = sI(5828),
-      OI = sI(781),
-      lI = sI(819),
-      AI = sI(5833),
-      cI = sI(5847),
-      zI = sI(39156),
-      JI = sI(39163),
-      qI = sI(39172);
-    const XI = 1048576,
-      wI = 1024 * XI,
-      EI = 400 * XI,
-      kI = 147456,
-      bI = .5,
-      xI = 2048,
-      SI = 1.5 * wI,
-      HI = 768 * XI;
+    var fs = xs(856),
+      Bs = xs(117),
+      Gs = xs(803),
+      Ys = xs(925),
+      Xs = xs(4687),
+      rs = xs(5740),
+      Es = xs(1018),
+      qs = xs(1045),
+      Ns = xs(5747),
+      Ks = xs(5758),
+      ws = xs(39144),
+      Ls = xs(39146),
+      Vs = xs(39150);
+    const Fs = 1048576,
+      is = 1024 * Fs,
+      Os = 400 * Fs,
+      ps = 147456,
+      us = .5,
+      gs = 2048,
+      es = 1.5 * is,
+      Rs = 768 * Fs;
 
-    function pI(II, RI) {
+    function Ss(ss, ds) {
       const {
-        os: sI,
-        deviceMemory: WI
-      } = II;
-      if ("ios" === sI) switch ((0, eI.e)(II)) {
+        os: xs,
+        deviceMemory: fs
+      } = ss;
+      if ("ios" === xs) switch ((0, Ys.e)(ss)) {
         case "ipad_m":
           return {
-            footprintBytes: KI(zI.d, RI), basis: "ipad-m", namesLimit: !1
+            footprintBytes: Ws(ws.e, ds), basis: "ipad-m", namesLimit: !1
           };
         case "ipad":
           return {
-            footprintBytes: HI, basis: "ipad", namesLimit: !0
+            footprintBytes: Rs, basis: "ipad", namesLimit: !0
           };
         case "iphone_6gb":
           return {
-            footprintBytes: SI, basis: "iphone-6gb", namesLimit: !0
+            footprintBytes: es, basis: "iphone-6gb", namesLimit: !0
           };
         case "iphone":
           return {
-            footprintBytes: HI, basis: "iphone", namesLimit: !0
+            footprintBytes: Rs, basis: "iphone", namesLimit: !0
           }
       }
-      return "number" === typeof WI && Number.isFinite(WI) && WI > 0 ? {
-        footprintBytes: WI * wI * bI,
-        basis: `memory-${WI}`,
+      return "number" === typeof fs && Number.isFinite(fs) && fs > 0 ? {
+        footprintBytes: fs * is * us,
+        basis: `memory-${fs}`,
         namesLimit: !0
-      } : "android" === sI ? {
-        footprintBytes: HI,
+      } : "android" === xs ? {
+        footprintBytes: Rs,
         basis: "android",
         namesLimit: !0
       } : {
-        footprintBytes: KI(zI.h, RI),
+        footprintBytes: Ws(ws.o, ds),
         basis: "unreported",
         namesLimit: !1
       }
     }
 
-    function vI(II) {
-      var RI;
-      return EI + (0, JI.g)(null !== (RI = II.jsFloor) && void 0 !== RI ? RI : null) - JI.f
+    function bs(ss) {
+      var ds;
+      return Os + (0, Ls.j)(null !== (ds = ss.jsFloor) && void 0 !== ds ? ds : null) - Ls.g
     }
 
-    function KI(II) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EI) + II * kI
+    function Ws(ss) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Os) + ss * ps
     }
 
-    function rI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : CI(),
-        RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TI.siteUsed;
-      if ("android" !== II.os || "mobileAndroid" === RI) return !0;
+    function cs() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zs(),
+        ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Gs.siteUsed;
+      if ("android" !== ss.os || "mobileAndroid" === ds) return !0;
       const {
-        footprintBytes: sI,
-        basis: WI
-      } = pI(II, vI(II));
-      return "android" === WI || sI > 2 * wI
+        footprintBytes: xs,
+        basis: fs
+      } = Ss(ss, bs(ss));
+      return "android" === fs || xs > 2 * is
     }
 
-    function dI(II, RI) {
-      const sI = Math.min(II, KI(zI.d, RI));
-      return RI + Math.max(0, sI - RI) / 2
+    function Hs(ss, ds) {
+      const xs = Math.min(ss, Ws(ws.e, ds));
+      return ds + Math.max(0, xs - ds) / 2
     }
 
-    function jI(II, RI, sI) {
-      var QI, TI, eI, MI, OI;
-      let lI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const JI = vI(II);
+    function vs(ss, ds, xs) {
+      var Bs, Gs, Ys, rs, Es;
+      let qs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Ls = bs(ss);
       let {
-        footprintBytes: qI,
-        basis: XI,
-        namesLimit: wI
-      } = pI(II, JI);
-      sI && (qI = dI(qI, JI), XI += "+killed", wI = !0), null !== RI && KI(RI, JI) < qI && (qI = KI(RI, JI), XI += "+learned", wI = !0), XI += (0, cI.y)(null !== (QI = II.x32) && void 0 !== QI ? QI : null) + (0, AI.g)(null !== (TI = II.lowRam) && void 0 !== TI ? TI : null) + (0, gI.f)(null !== (eI = II.jsFloor) && void 0 !== eI ? eI : null), "fix" === II.x32 && KI(xI, JI) < qI && (qI = KI(xI, JI), wI = !0), lI && (qI = dI(qI, JI), XI += "+refused", wI = !0);
-      const bI = function(II) {
-          let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EI;
-          const sI = Math.floor((II - RI) / kI);
-          return Math.min(zI.d, Math.max(zI.g, sI))
-        }(qI, JI),
-        SI = wI && bI < zI.d ? Math.min(bI, zI.e) : bI,
-        HI = (0, zI.m)(SI);
+        footprintBytes: Vs,
+        basis: Fs,
+        namesLimit: is
+      } = Ss(ss, Ls);
+      xs && (Vs = Hs(Vs, Ls), Fs += "+killed", is = !0), null !== ds && Ws(ds, Ls) < Vs && (Vs = Ws(ds, Ls), Fs += "+learned", is = !0), Fs += (0, Ks.C)(null !== (Bs = ss.x32) && void 0 !== Bs ? Bs : null) + (0, Ns.f)(null !== (Gs = ss.lowRam) && void 0 !== Gs ? Gs : null) + (0, Xs.c)(null !== (Ys = ss.jsFloor) && void 0 !== Ys ? Ys : null), "fix" === ss.x32 && Ws(gs, Ls) < Vs && (Vs = Ws(gs, Ls), is = !0), qs && (Vs = Hs(Vs, Ls), Fs += "+refused", is = !0);
+      const us = function(ss) {
+          let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Os;
+          const xs = Math.floor((ss - ds) / ps);
+          return Math.min(ws.e, Math.max(ws.k, xs))
+        }(Vs, Ls),
+        es = is && us < ws.e ? Math.min(us, ws.g) : us,
+        Rs = (0, ws.u)(es);
       return {
-        footprintBytes: qI,
-        shedFootprintBytes: wI ? Math.max(qI, KI(SI, JI)) : null,
-        chunkCap: SI,
-        maxHorizDistance: null !== (MI = null === HI || void 0 === HI ? void 0 : HI.horizontal) && void 0 !== MI ? MI : WI.i.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (OI = null === HI || void 0 === HI ? void 0 : HI.vertical) && void 0 !== OI ? OI : WI.i.maxChunkVertAddDistance,
-        basis: XI
+        footprintBytes: Vs,
+        shedFootprintBytes: is ? Math.max(Vs, Ws(es, Ls)) : null,
+        chunkCap: es,
+        maxHorizDistance: null !== (rs = null === Rs || void 0 === Rs ? void 0 : Rs.horizontal) && void 0 !== rs ? rs : fs.e.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (Es = null === Rs || void 0 === Rs ? void 0 : Rs.vertical) && void 0 !== Es ? Es : fs.e.maxChunkVertAddDistance,
+        basis: Fs
       }
     }
-    let nI = null,
-      ZI = null,
-      LI = null;
+    let Us = null,
+      Ts = null,
+      ys = null;
 
-    function CI() {
-      var II, RI, sI;
-      return nI ??= {
-        os: (0, QI.getOperatingSystem)(),
+    function Zs() {
+      var ss, ds, xs;
+      return Us ??= {
+        os: (0, Bs.getOperatingSystem)(),
         deviceMemory: navigator.deviceMemory,
-        ...(0, eI.f)()
+        ...(0, Ys.f)()
       }, {
-        ...nI,
-        x32: null !== (II = (0, cI.x)()) && void 0 !== II ? II : void 0,
-        lowRam: null !== (RI = (0, AI.e)()) && void 0 !== RI ? RI : void 0,
-        jsFloor: null !== (sI = (0, gI.b)()) && void 0 !== sI ? sI : void 0
+        ...Us,
+        x32: null !== (ss = (0, Ks.y)()) && void 0 !== ss ? ss : void 0,
+        lowRam: null !== (ds = (0, Ns.e)()) && void 0 !== ds ? ds : void 0,
+        jsFloor: null !== (xs = (0, Xs.b)()) && void 0 !== xs ? xs : void 0
       }
     }
 
-    function FI() {
-      return jI(CI(), (0, MI.g)(), (0, OI.K)("wasm").length > 0, BI())
+    function Cs() {
+      return vs(Zs(), (0, rs.e)(), (0, Es.N)("wasm").length > 0, os())
     }
 
-    function iI() {
-      return LI ??= (0, qI.q)(jI(CI(), null, !1, BI()).chunkCap), LI
+    function As() {
+      return ys ??= (0, Vs.s)(vs(Zs(), null, !1, os()).chunkCap), ys
     }
-    const mI = "wasmMemoryRecord",
-      VI = {
+    const zs = "wasmMemoryRecord",
+      as = {
         halvedAt: null,
         reloadSpent: !1
       };
 
-    function DI() {
-      let II = null;
+    function ls() {
+      let ss = null;
       try {
-        var RI;
-        II = JSON.parse(null !== (RI = (0, lI.m)((0, lI.u)(), mI)) && void 0 !== RI ? RI : "null")
+        var ds;
+        ss = JSON.parse(null !== (ds = (0, qs.p)((0, qs.y)(), zs)) && void 0 !== ds ? ds : "null")
       } catch {
-        return VI
+        return as
       }
-      if ("object" !== typeof II || null === II) return VI;
+      if ("object" !== typeof ss || null === ss) return as;
       const {
-        halvedAt: sI,
-        reloadSpent: WI
-      } = II;
+        halvedAt: xs,
+        reloadSpent: fs
+      } = ss;
       return {
-        halvedAt: "number" === typeof sI && Number.isFinite(sI) ? sI : null,
-        reloadSpent: !0 === WI
+        halvedAt: "number" === typeof xs && Number.isFinite(xs) ? xs : null,
+        reloadSpent: !0 === fs
       }
     }
 
-    function BI() {
-      return null !== DI().halvedAt
+    function os() {
+      return null !== ls().halvedAt
     }
 
-    function tI(II) {
-      const RI = (0, lI.u)(),
-        sI = JSON.stringify(II);
+    function ms(ss) {
+      const ds = (0, qs.y)(),
+        xs = JSON.stringify(ss);
       try {
-        null === RI || void 0 === RI || RI.setItem(mI, sI)
+        null === ds || void 0 === ds || ds.setItem(zs, xs)
       } catch {
         return !1
       }
-      return (0, lI.m)(RI, mI) === sI
+      return (0, qs.p)(ds, zs) === xs
     }
 
-    function fI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const sI = DI();
-      return null === sI.halvedAt ? tI({
-        halvedAt: II,
-        reloadSpent: RI
-      }) ? (LI = null, ZI = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : sI.reloadSpent ? "spent" : tI({
-        ...sI,
+    function Is() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const xs = ls();
+      return null === xs.halvedAt ? ms({
+        halvedAt: ss,
+        reloadSpent: ds
+      }) ? (ys = null, Ts = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : xs.reloadSpent ? "spent" : ms({
+        ...xs,
         reloadSpent: !0
       }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
     }
 
-    function YI() {
-      return ZI ??= FI(), ZI
+    function Qs() {
+      return Ts ??= Cs(), Ts
     }
 
-    function UI() {
-      var II;
-      return (null !== (II = ZI) && void 0 !== II ? II : FI()).basis
+    function ks() {
+      var ss;
+      return (null !== (ss = Ts) && void 0 !== ss ? ss : Cs()).basis
     }
 
-    function GI(II, RI) {
-      return II.setChunkCap(RI.chunkCap)
+    function Ps(ss, ds) {
+      return ss.setChunkCap(ds.chunkCap)
     }
   },
-  39163: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => AI,
-      f: () => eI,
-      g: () => lI,
-      j: () => OI
+  39146: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ns,
+      g: () => Ys,
+      j: () => qs,
+      m: () => Es
     });
-    var WI = sI(38883);
-    const QI = 216 * WI.d,
-      TI = 92 * WI.c,
-      eI = 64 * WI.d,
-      gI = 136 * WI.d,
-      MI = 16 * WI.d;
+    var fs = xs(38869);
+    const Bs = 216 * fs.d,
+      Gs = 92 * fs.c,
+      Ys = 64 * fs.d,
+      Xs = 136 * fs.d,
+      rs = 16 * fs.d;
 
-    function OI() {
-      var II, RI;
-      return null !== (II = null === (RI = performance.memory) || void 0 === RI ? void 0 : RI.pE) && void 0 !== II ? II : null
+    function Es() {
+      var ss, ds;
+      return null !== (ss = null === (ds = performance.memory) || void 0 === ds ? void 0 : ds.Rp) && void 0 !== ss ? ss : null
     }
 
-    function lI(II) {
-      return "floor" === II ? gI : eI
+    function qs(ss) {
+      return "floor" === ss ? Xs : Ys
     }
-    class AI {
-      constructor(II, RI) {
-        this.budgetBytes = II, this.reads = RI, this.estimate = null, this.shedAt = null
+    class Ns {
+      constructor(ss, ds) {
+        this.budgetBytes = ss, this.reads = ds, this.estimate = null, this.shedAt = null
       }
-      read(II) {
-        var RI;
-        const sI = this.reads.storedChunks(),
-          WI = this.reads.gpuBytes(),
-          eI = Math.max(null !== (RI = this.reads.jsHeapBytes()) && void 0 !== RI ? RI : 0, this.reads.jsHeapFloorBytes),
-          gI = QI + II + eI + WI + sI * TI;
+      read(ss) {
+        var ds;
+        const xs = this.reads.storedChunks(),
+          fs = this.reads.gpuBytes(),
+          Ys = Math.max(null !== (ds = this.reads.jsHeapBytes()) && void 0 !== ds ? ds : 0, this.reads.jsHeapFloorBytes),
+          Xs = Bs + ss + Ys + fs + xs * Gs;
         this.estimate = {
-          wasmBytes: II,
-          jsHeapBytes: eI,
-          gpuBytes: WI,
-          storedChunks: sI,
-          totalBytes: gI
+          wasmBytes: ss,
+          jsHeapBytes: Ys,
+          gpuBytes: fs,
+          storedChunks: xs,
+          totalBytes: Xs
         }
       }
       last() {
@@ -395,311 +395,311 @@ export const modules = {
       }
       takeShed() {
         const {
-          estimate: II,
-          budgetBytes: RI,
-          shedAt: sI
+          estimate: ss,
+          budgetBytes: ds,
+          shedAt: xs
         } = this;
-        return !(null === II || null === RI || II.totalBytes < RI || null !== sI && II.totalBytes < sI + MI) && (this.shedAt = II.totalBytes, !0)
+        return !(null === ss || null === ds || ss.totalBytes < ds || null !== xs && ss.totalBytes < xs + rs) && (this.shedAt = ss.totalBytes, !0)
       }
       describe() {
         const {
-          estimate: II,
-          budgetBytes: RI
+          estimate: ss,
+          budgetBytes: ds
         } = this;
-        return null === II ? null : `estimate ${(0,WI.g)(II.totalBytes)} MiB of budget ${null===RI?"none":(0,WI.g)(RI)}: wasm ${(0,WI.g)(II.wasmBytes)} js ${(0,WI.g)(II.jsHeapBytes)} gpu ${(0,WI.g)(II.gpuBytes)} chunks ${II.storedChunks}`
+        return null === ss ? null : `estimate ${(0,fs.l)(ss.totalBytes)} MiB of budget ${null===ds?"none":(0,fs.l)(ds)}: wasm ${(0,fs.l)(ss.wasmBytes)} js ${(0,fs.l)(ss.jsHeapBytes)} gpu ${(0,fs.l)(ss.gpuBytes)} chunks ${ss.storedChunks}`
       }
       snapshot() {
         const {
-          estimate: II,
-          budgetBytes: RI
+          estimate: ss,
+          budgetBytes: ds
         } = this;
         return {
-          ...null === II ? {} : {
-            footprintMiB: Number((0, WI.g)(II.totalBytes)),
-            footprintJsMiB: Number((0, WI.g)(II.jsHeapBytes)),
-            gpuMiB: Number((0, WI.g)(II.gpuBytes)),
-            storedChunks: II.storedChunks
+          ...null === ss ? {} : {
+            footprintMiB: Number((0, fs.l)(ss.totalBytes)),
+            footprintJsMiB: Number((0, fs.l)(ss.jsHeapBytes)),
+            gpuMiB: Number((0, fs.l)(ss.gpuBytes)),
+            storedChunks: ss.storedChunks
           },
-          footprintBudgetMiB: null === RI ? -1 : Number((0, WI.g)(RI))
+          footprintBudgetMiB: null === ds ? -1 : Number((0, fs.l)(ds))
         }
       }
     }
   },
-  39172: (II, RI, sI) => {
-    sI.d(RI, {
-      A: () => cI,
-      d: () => KI,
-      h: () => xI,
-      j: () => AI,
-      n: () => SI,
-      q: () => EI,
-      s: () => pI,
-      y: () => vI
+  39150: (ss, ds, xs) => {
+    xs.d(ds, {
+      A: () => Ks,
+      c: () => Ws,
+      j: () => gs,
+      n: () => Ns,
+      q: () => es,
+      s: () => Os,
+      t: () => Ss,
+      y: () => bs
     });
-    var WI = sI(38883),
-      QI = sI(39156);
-    const TI = 64 * WI.c,
-      eI = 40 * WI.d,
-      gI = 36 * WI.d,
-      MI = 20 * WI.d,
-      OI = 2 * WI.d,
-      lI = 5 * WI.d;
+    var fs = xs(38869),
+      Bs = xs(39144);
+    const Gs = 64 * fs.c,
+      Ys = 40 * fs.d,
+      Xs = 36 * fs.d,
+      rs = 20 * fs.d,
+      Es = 2 * fs.d,
+      qs = 5 * fs.d;
 
-    function AI(II) {
-      return "footprint" !== II && "gcPressure" !== II
+    function Ns(ss) {
+      return "footprint" !== ss && "gcPressure" !== ss
     }
 
-    function cI(II) {
-      return AI(II) ? "wasm memory was refused" : "gcPressure" === II ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
+    function Ks(ss) {
+      return Ns(ss) ? "wasm memory was refused" : "gcPressure" === ss ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
     }
-    const zI = 2 * WI.d,
-      JI = 4 * WI.d,
-      qI = 35 * WI.d + zI + JI,
-      XI = 6.5 * WI.d,
-      wI = 132.5 * WI.c;
+    const ws = 2 * fs.d,
+      Ls = 4 * fs.d,
+      Vs = 35 * fs.d + ws + Ls,
+      Fs = 6.5 * fs.d,
+      is = 132.5 * fs.c;
 
-    function EI(II) {
-      const RI = XI + (0, QI.l)(II) + II * wI;
-      return Math.ceil((2 * qI + RI) / TI) * TI
+    function Os(ss) {
+      const ds = Fs + (0, Bs.q)(ss) + ss * is;
+      return Math.ceil((2 * Vs + ds) / Gs) * Gs
     }
-    EI(QI.d), WI.d, WI.d, WI.d;
-    const kI = {
-        targetBytes: eI,
-        leastBytes: MI
+    Os(Bs.e), fs.d, fs.d, fs.d;
+    const ps = {
+        targetBytes: Ys,
+        leastBytes: rs
       },
-      bI = {
-        targetBytes: gI,
-        leastBytes: MI
+      us = {
+        targetBytes: Xs,
+        leastBytes: rs
       };
 
-    function xI(II) {
+    function gs(ss) {
       return {
-        targetBytes: II,
+        targetBytes: ss,
         leastBytes: 0
       }
     }
 
-    function SI(II) {
-      return II >= QI.d ? kI : bI
+    function es(ss) {
+      return ss >= Bs.e ? ps : us
     }
-    const HI = 2 * TI;
+    const Rs = 2 * Gs;
 
-    function pI(II, RI, sI) {
-      return II + RI + HI > sI
+    function Ss(ss, ds, xs) {
+      return ss + ds + Rs > xs
     }
-    const vI = {
+    const bs = {
       now: () => performance.now(),
-      requestIdle: "function" === typeof requestIdleCallback ? II => {
-        requestIdleCallback(II)
+      requestIdle: "function" === typeof requestIdleCallback ? ss => {
+        requestIdleCallback(ss)
       } : null
     };
-    class KI {
-      constructor(II, RI, sI) {
-        let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : vI;
-        this.memory = II, this.readPeakStoredChunks = RI, this.onError = sI, this.clock = WI, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
+    class Ws {
+      constructor(ss, ds, xs) {
+        let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : bs;
+        this.memory = ss, this.readPeakStoredChunks = ds, this.onError = xs, this.clock = fs, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
           reserves: 0,
           allocations: 0
         }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
       }
-      setShed(II, RI, sI) {
+      setShed(ss, ds, xs) {
         this.shedding = {
-          shed: II,
-          cA: RI,
-          readDistanceInUse: sI
+          shed: ss,
+          iE: ds,
+          readDistanceInUse: xs
         }
       }
       shedDistanceInUse() {
         return this.distanceInUse
       }
-      setFootprint(II) {
-        this.footprint = II
+      setFootprint(ss) {
+        this.footprint = ss
       }
-      setGcPressure(II) {
+      setGcPressure(ss) {
         this.gcPressure = {
-          highEpisode: II,
+          highEpisode: ss,
           shedEpisode: null,
           nextAt: null
         }
       }
-      setCeiling(II) {
-        this.ceilingBytes = II, this.call((() => {
-          this.memory.setCeiling(II)
+      setCeiling(ss) {
+        this.ceilingBytes = ss, this.call((() => {
+          this.memory.setCeiling(ss)
         }), void 0)
       }
-      ceilingMayRefuse(II, RI) {
-        var sI;
-        return pI(this.memory.memoryBytes(), II, null !== (sI = this.ceilingBytes) && void 0 !== sI ? sI : RI)
+      ceilingMayRefuse(ss, ds) {
+        var xs;
+        return Ss(this.memory.memoryBytes(), ss, null !== (xs = this.ceilingBytes) && void 0 !== xs ? xs : ds)
       }
-      reserveAtJoin(II) {
+      reserveAtJoin(ss) {
         let {
-          targetBytes: RI,
-          leastBytes: sI
-        } = II;
-        const WI = this.memory.memoryBytes(),
-          QI = WI + sI,
-          TI = Math.max(RI + (this.ballastOn() ? lI : 0), QI),
-          eI = this.call((() => this.memory.reserveUpFront(TI) ? "target" : TI > QI && this.memory.reserveUpFront(QI) ? "least" : "none"), "none");
+          targetBytes: ds,
+          leastBytes: xs
+        } = ss;
+        const fs = this.memory.memoryBytes(),
+          Bs = fs + xs,
+          Gs = Math.max(ds + (this.ballastOn() ? qs : 0), Bs),
+          Ys = this.call((() => this.memory.reserveUpFront(Gs) ? "target" : Gs > Bs && this.memory.reserveUpFront(Bs) ? "least" : "none"), "none");
         if (this.stopped) return !1;
-        if ("target" !== eI) {
-          const II = "least" === eI ? `took ${QI} bytes instead` : "frames grow it in steps";
-          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${TI} bytes was refused at ${WI} bytes; ${II}`)
+        if ("target" !== Ys) {
+          const ss = "least" === Ys ? `took ${Bs} bytes instead` : "frames grow it in steps";
+          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${Gs} bytes was refused at ${fs} bytes; ${ss}`)
         }
-        return this.joinReserveTaken = eI, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== eI && this.shedFor("joinReserve"), "none" !== eI
+        return this.joinReserveTaken = Ys, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== Ys && this.shedFor("joinReserve"), "none" !== Ys
       }
       afterFrame() {
         if (this.stopped) return;
-        const II = this.clock.now(),
-          RI = null !== this.stepsHeldUntil && II >= this.stepsHeldUntil;
-        if (RI && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
-        if (null === this.stepsHeldUntil && II >= this.ballastCheckAt && (this.takeBallast(II), this.stopped)) return;
-        const sI = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
-          WI = RI && "now" === sI ? "none" : sI,
+        const ss = this.clock.now(),
+          ds = null !== this.stepsHeldUntil && ss >= this.stepsHeldUntil;
+        if (ds && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
+        if (null === this.stepsHeldUntil && ss >= this.ballastCheckAt && (this.takeBallast(ss), this.stopped)) return;
+        const xs = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
+          fs = ds && "now" === xs ? "none" : xs,
           {
-            requestIdle: QI
+            requestIdle: Bs
           } = this.clock;
-        "now" === WI || null !== this.pendingSince && II - this.pendingSince >= 500 ? this.step() : "idle" === WI && null === this.pendingSince && (null === QI ? this.step() : (this.pendingSince = II, QI((() => {
+        "now" === fs || null !== this.pendingSince && ss - this.pendingSince >= 500 ? this.step() : "idle" === fs && null === this.pendingSince && (null === Bs ? this.step() : (this.pendingSince = ss, Bs((() => {
           null !== this.pendingSince && this.step()
-        })))), II - this.statsAt >= 1e3 && (this.statsAt = II, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(II))
+        })))), ss - this.statsAt >= 1e3 && (this.statsAt = ss, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(ss))
       }
       refreshStats() {
         this.call((() => {
-          var II, RI;
-          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (RI = this.shedding.readDistanceInUse()) && void 0 !== RI ? RI : this.distanceInUse);
-          null === (II = this.footprint) || void 0 === II || II.read(this.memory.memoryBytes() + this.workersMemoryBytes())
+          var ss, ds;
+          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (ds = this.shedding.readDistanceInUse()) && void 0 !== ds ? ds : this.distanceInUse);
+          null === (ss = this.footprint) || void 0 === ss || ss.read(this.memory.memoryBytes() + this.workersMemoryBytes())
         }), void 0)
       }
       stop() {
         this.stopped = !0, this.pendingSince = null
       }
-      noteMeshWorker(II, RI) {
-        this.noteWorker(`Mesh${II}`, RI)
+      noteMeshWorker(ss, ds) {
+        this.noteWorker(`Mesh${ss}`, ds)
       }
-      meshWorkerGone(II) {
-        this.workerGone(`Mesh${II}`)
+      meshWorkerGone(ss) {
+        this.workerGone(`Mesh${ss}`)
       }
-      noteWorldgen(II) {
-        this.noteWorker("Worldgen", II)
+      noteWorldgen(ss) {
+        this.noteWorker("Worldgen", ss)
       }
       worldgenGone() {
         this.workerGone("Worldgen")
       }
-      noteWorker(II, RI) {
-        const sI = this.workers.get(II);
-        null !== sI && void 0 !== sI && sI.gone && (this.replacedRefusals.reserves += sI.stats.reservesRefused, this.replacedRefusals.allocations += sI.stats.allocationsRefused), this.workers.set(II, {
-          stats: RI,
+      noteWorker(ss, ds) {
+        const xs = this.workers.get(ss);
+        null !== xs && void 0 !== xs && xs.gone && (this.replacedRefusals.reserves += xs.stats.reservesRefused, this.replacedRefusals.allocations += xs.stats.allocationsRefused), this.workers.set(ss, {
+          stats: ds,
           gone: !1
         })
       }
-      workerGone(II) {
-        const RI = this.workers.get(II);
-        RI && (RI.gone = !0)
+      workerGone(ss) {
+        const ds = this.workers.get(ss);
+        ds && (ds.gone = !0)
       }
       details() {
-        var II, RI;
-        const sI = this.memory.memoryBytes(),
-          QI = {
-            wasmMemoryNow: `${(0,WI.g)(sI)} MiB`,
-            wasmMemoryMiB: String(Math.floor(sI / WI.d))
+        var ss, ds;
+        const xs = this.memory.memoryBytes(),
+          Bs = {
+            wasmMemoryNow: `${(0,fs.l)(xs)} MiB`,
+            wasmMemoryMiB: String(Math.floor(xs / fs.d))
           };
-        null !== this.joinReserveTaken && (QI.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (QI.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
-        const TI = this.main;
-        if (TI) {
-          QI.wasmMemoryMain = rI(TI);
-          const II = Math.max(0, TI.peakLiveBytes - this.ballastPeakBytes),
-            RI = 0 === this.peakStoredChunks ? "-" : (II / this.peakStoredChunks / WI.c).toFixed(1);
-          QI.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${RI} KiB`
+        null !== this.joinReserveTaken && (Bs.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (Bs.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
+        const Gs = this.main;
+        if (Gs) {
+          Bs.wasmMemoryMain = cs(Gs);
+          const ss = Math.max(0, Gs.peakLiveBytes - this.ballastPeakBytes),
+            ds = 0 === this.peakStoredChunks ? "-" : (ss / this.peakStoredChunks / fs.c).toFixed(1);
+          Bs.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${ds} KiB`
         }
-        for (const [WI, {
-            stats: gI,
-            gone: MI
-          }] of this.workers) QI[`wasmMemory${WI}`] = rI(gI) + (MI ? " (gone)" : "");
-        const eI = null !== (II = null === (RI = this.footprint) || void 0 === RI ? void 0 : RI.describe()) && void 0 !== II ? II : null;
-        return null !== eI && (QI.wasmMemoryFootprint = eI), QI
+        for (const [fs, {
+            stats: Xs,
+            gone: rs
+          }] of this.workers) Bs[`wasmMemory${fs}`] = cs(Xs) + (rs ? " (gone)" : "");
+        const Ys = null !== (ss = null === (ds = this.footprint) || void 0 === ds ? void 0 : ds.describe()) && void 0 !== ss ? ss : null;
+        return null !== Ys && (Bs.wasmMemoryFootprint = Ys), Bs
       }
       pageKillSnapshot() {
-        var II, RI, sI, QI, TI;
-        let eI = (null !== (II = null === (RI = this.main) || void 0 === RI ? void 0 : RI.reservesRefused) && void 0 !== II ? II : 0) + this.replacedRefusals.reserves,
-          gI = (null !== (sI = null === (QI = this.main) || void 0 === QI ? void 0 : QI.allocationsRefused) && void 0 !== sI ? sI : 0) + this.replacedRefusals.allocations;
+        var ss, ds, xs, Bs, Gs;
+        let Ys = (null !== (ss = null === (ds = this.main) || void 0 === ds ? void 0 : ds.reservesRefused) && void 0 !== ss ? ss : 0) + this.replacedRefusals.reserves,
+          Xs = (null !== (xs = null === (Bs = this.main) || void 0 === Bs ? void 0 : Bs.allocationsRefused) && void 0 !== xs ? xs : 0) + this.replacedRefusals.allocations;
         for (const {
-            stats: WI
+            stats: fs
           }
-          of this.workers.values()) eI += WI.reservesRefused, gI += WI.allocationsRefused;
+          of this.workers.values()) Ys += fs.reservesRefused, Xs += fs.allocationsRefused;
         return {
-          wasmMainMiB: Number((0, WI.g)(this.memory.memoryBytes())),
-          wasmWorkersMiB: Number((0, WI.g)(this.workersMemoryBytes())),
+          wasmMainMiB: Number((0, fs.l)(this.memory.memoryBytes())),
+          wasmWorkersMiB: Number((0, fs.l)(this.workersMemoryBytes())),
           peakStoredChunks: this.peakStoredChunks,
-          refusedReserves: eI,
-          refusedAllocations: gI,
+          refusedReserves: Ys,
+          refusedAllocations: Xs,
           sheds: this.sheds,
-          ...null === (TI = this.footprint) || void 0 === TI ? void 0 : TI.snapshot()
+          ...null === (Gs = this.footprint) || void 0 === Gs ? void 0 : Gs.snapshot()
         }
       }
       workersMemoryBytes() {
-        let II = 0;
+        let ss = 0;
         for (const {
-            stats: RI,
-            gone: sI
+            stats: ds,
+            gone: xs
           }
-          of this.workers.values()) II += sI ? 0 : RI.memoryBytes;
-        return II
+          of this.workers.values()) ss += xs ? 0 : ds.memoryBytes;
+        return ss
       }
       checkFootprint() {
         null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
       }
-      checkGcPressure(II) {
-        const RI = this.gcPressure;
-        if (null === RI) return;
-        if (null !== RI.nextAt || "undefined" !== typeof document && document.hidden || (RI.nextAt = II + 6e4), null === RI.nextAt || II < RI.nextAt) return;
+      checkGcPressure(ss) {
+        const ds = this.gcPressure;
+        if (null === ds) return;
+        if (null !== ds.nextAt || "undefined" !== typeof document && document.hidden || (ds.nextAt = ss + 6e4), null === ds.nextAt || ss < ds.nextAt) return;
         if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
-        const sI = RI.highEpisode();
-        null !== sI && sI !== RI.shedEpisode && (RI.shedEpisode = sI, RI.nextAt = II + 3e4, this.shedFor("gcPressure"))
+        const xs = ds.highEpisode();
+        null !== xs && xs !== ds.shedEpisode && (ds.shedEpisode = xs, ds.nextAt = ss + 3e4, this.shedFor("gcPressure"))
       }
       step() {
-        this.pendingSince = null, this.call((() => this.memory.reserveAhead(OI)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
+        this.pendingSince = null, this.call((() => this.memory.reserveAhead(Es)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
       }
       ballastOn() {
         return null !== this.shedding
       }
-      takeBallast(II) {
+      takeBallast(ss) {
         if (!this.ballastOn() || null === this.joinReserveTaken) return;
-        this.ballastCheckAt = II + 1e3;
-        const RI = this.call((() => this.memory.takeBallast()), 0);
-        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, RI)
+        this.ballastCheckAt = ss + 1e3;
+        const ds = this.call((() => this.memory.takeBallast()), 0);
+        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, ds)
       }
       takePressure() {
         return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
       }
-      stopSteps(II) {
-        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${II}: frames grow on demand from here`)
+      stopSteps(ss) {
+        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${ss}: frames grow on demand from here`)
       }
-      shedFor(II) {
+      shedFor(ss) {
         const {
-          shedding: RI
+          shedding: ds
         } = this;
-        if (null === RI) return;
+        if (null === ds) return;
         this.pendingSince = null;
-        const sI = this.call((() => RI.shed(II)), null);
+        const xs = this.call((() => ds.shed(ss)), null);
         if (this.stopped) return;
-        if (null === sI) return void(AI(II) && this.stopSteps("nothing is left to shed"));
-        this.sheds++, this.shedCap = sI, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
-        const WI = "gcPressure" === II ? ++this.gcSheds : this.sheds - this.gcSheds;
-        RI.cA(II, WI, this.details())
+        if (null === xs) return void(Ns(ss) && this.stopSteps("nothing is left to shed"));
+        this.sheds++, this.shedCap = xs, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
+        const fs = "gcPressure" === ss ? ++this.gcSheds : this.sheds - this.gcSheds;
+        ds.iE(ss, fs, this.details())
       }
-      call(II, RI) {
-        if (this.stopped) return RI;
+      call(ss, ds) {
+        if (this.stopped) return ds;
         try {
-          return II()
-        } catch (sI) {
-          return this.stop(), this.onError(sI), RI
+          return ss()
+        } catch (xs) {
+          return this.stop(), this.onError(xs), ds
         }
       }
     }
 
-    function rI(II) {
-      const RI = (II, RI) => `${II}/${(0,WI.g)(RI)}`;
-      return `memory ${(0,WI.g)(II.memoryBytes)} live ${(0,WI.g)(II.liveBytes)} peak ${(0,WI.g)(II.peakLiveBytes)} unused ${(0,WI.g)(II.unusedBytes)} ceiling ${(0,WI.g)(II.ceilingBytes)} MiB; grows upFront ${RI(II.grows.upFront,II.grownBytes.upFront)} ahead ${RI(II.grows.ahead,II.grownBytes.ahead)} inFrame ${RI(II.grows.onDemandInFrame,II.grownBytes.onDemandInFrame)} other ${RI(II.grows.onDemand,II.grownBytes.onDemand)}; refused reserves ${II.reservesRefused} allocations ${II.allocationsRefused}`
+    function cs(ss) {
+      const ds = (ss, ds) => `${ss}/${(0,fs.l)(ds)}`;
+      return `memory ${(0,fs.l)(ss.memoryBytes)} live ${(0,fs.l)(ss.liveBytes)} peak ${(0,fs.l)(ss.peakLiveBytes)} unused ${(0,fs.l)(ss.unusedBytes)} ceiling ${(0,fs.l)(ss.ceilingBytes)} MiB; grows upFront ${ds(ss.grows.upFront,ss.grownBytes.upFront)} ahead ${ds(ss.grows.ahead,ss.grownBytes.ahead)} inFrame ${ds(ss.grows.onDemandInFrame,ss.grownBytes.onDemandInFrame)} other ${ds(ss.grows.onDemand,ss.grownBytes.onDemand)}; refused reserves ${ss.reservesRefused} allocations ${ss.allocationsRefused}`
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

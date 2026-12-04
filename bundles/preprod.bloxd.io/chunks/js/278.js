@@ -1,158 +1,167 @@
 export const id = 278;
 export const ids = [278];
 export const modules = {
-  39363: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => OI,
-      i: () => MI
+  39378: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Es,
+      f: () => rs
     });
-    var WI = sI(39360);
-    const QI = ".",
-      TI = "#000000",
-      eI = WI.e - 2;
+    var fs = xs(39369);
+    const Bs = ".",
+      Gs = "#000000",
+      Ys = fs.g - 2;
 
-    function gI(II, RI, sI) {
-      const QI = (RI, sI) => RI >= 0 && RI < WI.e && sI >= 0 && sI < WI.e && II(RI * WI.e + sI);
-      return QI(RI - 1, sI) || QI(RI + 1, sI) || QI(RI, sI - 1) || QI(RI, sI + 1)
+    function Xs(ss, ds, xs) {
+      const Bs = (ds, xs) => ds >= 0 && ds < fs.g && xs >= 0 && xs < fs.g && ss(ds * fs.g + xs);
+      return Bs(ds - 1, xs) || Bs(ds + 1, xs) || Bs(ds, xs - 1) || Bs(ds, xs + 1)
     }
 
-    function MI(II) {
-      if (II.grid.length !== eI || II.grid.some((II => II.length !== eI))) throw new Error(`Item-style achievement icons are ${eI}\xd7${eI}`);
-      const RI = [TI],
-        sI = new Map;
-      for (const WI in II.palette) {
-        const QI = II.palette[WI].toLowerCase();
-        if (QI === TI) throw new Error("Item art has no pure black fill; the outline is the only black");
-        sI.set(WI, RI.length), RI.push(QI)
+    function rs(ss) {
+      if (ss.grid.length !== Ys || ss.grid.some((ss => ss.length !== Ys))) throw new Error(`Item-style achievement icons are ${Ys}\xd7${Ys}`);
+      const ds = [Gs],
+        xs = new Map;
+      for (const fs in ss.palette) {
+        const Bs = ss.palette[fs].toLowerCase();
+        if (Bs === Gs) throw new Error("Item art has no pure black fill; the outline is the only black");
+        xs.set(fs, ds.length), ds.push(Bs)
       }
-      const MI = new Array(WI.e * WI.e).fill(-1);
-      for (let TI = 0; TI < eI; TI++)
-        for (let RI = 0; RI < eI; RI++) {
-          const eI = II.grid[TI][RI];
-          if (eI === QI) continue;
-          const gI = sI.get(eI);
-          if (void 0 === gI) throw new Error(`Palette has no colour for "${eI}"`);
-          MI[(TI + 1) * WI.e + RI + 1] = gI
+      const rs = new Array(fs.g * fs.g).fill(-1);
+      for (let Gs = 0; Gs < Ys; Gs++)
+        for (let ds = 0; ds < Ys; ds++) {
+          const Ys = ss.grid[Gs][ds];
+          if (Ys === Bs) continue;
+          const Xs = xs.get(Ys);
+          if (void 0 === Xs) throw new Error(`Palette has no colour for "${Ys}"`);
+          rs[(Gs + 1) * fs.g + ds + 1] = Xs
         }
-      const OI = II => MI[II] > 0;
-      let lI = "";
-      for (let TI = 0; TI < WI.e; TI++)
-        for (let II = 0; II < WI.e; II++) {
-          const RI = MI[TI * WI.e + II];
-          RI > 0 ? lI += RI.toString(36) : gI(OI, TI, II) ? lI += "0" : lI += QI
+      const Es = ss => rs[ss] > 0;
+      let qs = "";
+      for (let Gs = 0; Gs < fs.g; Gs++)
+        for (let ss = 0; ss < fs.g; ss++) {
+          const ds = rs[Gs * fs.g + ss];
+          ds > 0 ? qs += ds.toString(36) : Xs(Es, Gs, ss) ? qs += "0" : qs += Bs
         }
       return {
-        palette: RI,
-        pixels: lI
+        palette: ds,
+        pixels: qs
       }
     }
 
-    function OI(II) {
-      const RI = [];
-      for (const sI of II.pixels) RI.push(sI === QI ? null : II.palette[parseInt(sI, 36)]);
-      return RI
+    function Es(ss) {
+      const ds = [];
+      for (const xs of ss.pixels) ds.push(xs === Bs ? null : ss.palette[parseInt(xs, 36)]);
+      return ds
     }
   },
-  54245: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      globalAchievementIcons: () => zI
+  54266: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      globalAchievementIcons: () => Rs
     });
-    var WI = sI(39363);
-    const QI = {
+    var fs = xs(39378);
+    const Bs = {
         light: "#eef1f4",
         mid: "#b9c2cc",
         dark: "#7a8594"
       },
-      TI = {
+      Gs = {
         light: "#c4f6ff",
         mid: "#52d3ea",
         dark: "#2b7fb5"
       },
-      eI = {
+      Ys = {
         light: "#fff3a6",
         mid: "#f2c230",
         dark: "#b47a16"
       };
-    const gI = {
+    const Xs = {
       g: "#6b4a2a",
       w: "#b07a45"
     };
 
-    function MI(II) {
-      return (0, WI.i)({
+    function rs(ss) {
+      return (0, fs.f)({
         palette: {
-          L: II.light,
-          M: II.mid,
-          D: II.dark,
+          L: ss.light,
+          M: ss.mid,
+          D: ss.dark,
           b: "#3a3d41"
         },
         grid: ["LMLLML", "MDLLDM", "MDLLDM", ".DDDD.", "..DD..", ".bbbb."]
       })
     }
 
-    function OI(II) {
-      return (0, WI.i)({
+    function Es(ss) {
+      return (0, fs.f)({
         palette: {
-          L: II.light,
-          M: II.mid,
-          D: II.dark,
-          ...gI
+          L: ss.light,
+          M: ss.mid,
+          D: ss.dark,
+          ...Xs
         },
         grid: ["....LM", "...LMD", "g.LMD.", ".gMD..", ".wg...", "w..g.."]
       })
     }
 
-    function lI(II) {
-      return (0, WI.i)({
+    function qs(ss) {
+      return (0, fs.f)({
         palette: {
-          L: II.light,
-          M: II.mid,
-          D: II.dark
+          L: ss.light,
+          M: ss.mid,
+          ...Xs
+        },
+        grid: ["L....M", ".L..M.", "..LM..", "..ML..", ".w..w.", "g....g"]
+      })
+    }
+    const Ns = {
+      light: "#f3c9a0",
+      mid: "#cd7f32",
+      dark: "#8a5222"
+    };
+
+    function Ks(ss) {
+      return (0, fs.f)({
+        palette: {
+          L: ss.light,
+          M: ss.mid,
+          D: ss.dark
         },
         grid: ["..LM..", "LLLMMD", ".LLMD.", ".LMMD.", "LM..MD", "......"]
       })
     }
 
-    function AI(II) {
-      return (0, WI.i)({
+    function ws(ss) {
+      return (0, fs.f)({
         palette: {
-          L: II.light,
-          M: II.mid,
-          D: II.dark
+          L: ss.light,
+          M: ss.mid,
+          D: ss.dark
         },
         grid: [".DDDD.", "DLLMLD", "DLLMLD", "DLLMMD", "DLLLLD", ".DDDD."]
       })
     }
 
-    function cI(II) {
-      return (0, WI.i)({
+    function Ls(ss) {
+      return (0, fs.f)({
         palette: {
-          L: II.light,
-          M: II.mid,
-          ...gI
+          L: ss.light,
+          M: ss.mid,
+          D: ss.dark
+        },
+        grid: ["..LM..", ".LLMM.", "LLLMMD", "..LM..", "..LM..", "..LD.."]
+      })
+    }
+
+    function Vs(ss) {
+      return (0, fs.f)({
+        palette: {
+          L: ss.light,
+          M: ss.mid,
+          ...Xs
         },
         grid: [".LLLL.", "....ML", "...g.M", "..w..M", ".g...M", "w....."]
       })
     }
-    const zI = {
-      welcome: (0, WI.i)({
-        palette: {
-          d: "#6b4a38",
-          Y: "#ffe27a",
-          D: "#a87a45",
-          g: "#6fa53c"
-        },
-        grid: [".dddd.", ".dYYDd", ".dYYDd", ".dYYDd", ".dYYDd", "gggggg"]
-      }),
-      games_10: lI(QI),
-      games_100: lI(TI),
-      games_1000: lI(eI),
-      play_hour: AI(QI),
-      play_10_hours: AI(TI),
-      first_win: MI(QI),
-      wins_25: MI(TI),
-      wins_250: MI(eI),
-      try_again: (0, WI.i)({
+    const Fs = (0, fs.f)({
         palette: {
           r: "#c9343a",
           R: "#ff6b70",
@@ -161,16 +170,7 @@ export const modules = {
         },
         grid: [".rr.rr", "rRrrRr", "rppPpr", ".pPpp.", "..rr..", "......"]
       }),
-      blocks_placed_100: (0, WI.i)({
-        palette: {
-          G: "#6fa53c",
-          g: "#4f7f2a",
-          d: "#85624d",
-          D: "#6b4a38"
-        },
-        grid: ["GgGGgG", "gGgGGg", "dgdgdg", "ddDddd", "dDdddD", "ddddDd"]
-      }),
-      blocks_placed_10000: (0, WI.i)({
+      is = (0, fs.f)({
         palette: {
           R: "#d0473a",
           r: "#971e1e",
@@ -179,9 +179,7 @@ export const modules = {
         },
         grid: ["..Rr..", ".RRrr.", "RRRrrr", ".wwww.", ".wdww.", ".wdww."]
       }),
-      blocks_broken_100: cI(QI),
-      blocks_broken_10000: cI(TI),
-      items_crafted_50: (0, WI.i)({
+      Os = (0, fs.f)({
         palette: {
           W: "#c9975d",
           w: "#a87a45",
@@ -190,17 +188,7 @@ export const modules = {
         },
         grid: ["WWWWWW", "WdWWdW", "wwwwww", "wswwsw", "wwwwww", "d....d"]
       }),
-      first_player_kill: OI(QI),
-      player_kills_500: (JI = eI, (0, WI.i)({
-        palette: {
-          L: JI.light,
-          M: JI.mid,
-          ...gI
-        },
-        grid: ["L....M", ".L..M.", "..LM..", "..ML..", ".w..w.", "g....g"]
-      })),
-      mob_kills_100: OI(TI),
-      fish_10: (0, WI.i)({
+      ps = (0, fs.f)({
         palette: {
           0: "#c4e6e5",
           1: "#5b91ad",
@@ -209,7 +197,7 @@ export const modules = {
         },
         grid: ["....00", "..1220", ".2221.", "23211.", "2221..", ".21..."]
       }),
-      chests_100: (0, WI.i)({
+      us = (0, fs.f)({
         palette: {
           W: "#d39a45",
           w: "#b77d2d",
@@ -218,21 +206,7 @@ export const modules = {
         },
         grid: ["WWWWWW", "wwwwww", "ddyydd", "wwyyww", "wwwwww", "dddddd"]
       }),
-      jumps_1000: function(II) {
-        return (0, WI.i)({
-          palette: {
-            L: II.light,
-            M: II.mid,
-            D: II.dark
-          },
-          grid: ["..LM..", ".LLMM.", "LLLMMD", "..LM..", "..LM..", "..LD.."]
-        })
-      }({
-        light: "#a8f08a",
-        mid: "#4fc24a",
-        dark: "#2f8f3a"
-      }),
-      first_emote: (0, WI.i)({
+      gs = (0, fs.f)({
         palette: {
           w: "#c9ced6",
           W: "#f5f7fa",
@@ -240,7 +214,7 @@ export const modules = {
         },
         grid: [".wwww.", "wWWWWw", "WkWWkW", "WWkkWW", "wWWWWw", ".w...."]
       }),
-      explorer: (0, WI.i)({
+      es = (0, fs.f)({
         palette: {
           b: "#7c5a37",
           w: "#f5f7fa",
@@ -249,116 +223,188 @@ export const modules = {
         },
         grid: [".bbbb.", "bwwrwb", "bwwrwb", "bwgwwb", "bwgwwb", ".bbbb."]
       }),
-      globetrotter: (0, WI.i)({
-        palette: {
-          b: "#3d8fe0",
-          B: "#8cc8ff",
-          g: "#5d9e3a"
-        },
-        grid: [".bbbb.", "bBbbgb", "ggbggb", "bggbbb", "bbbggb", ".bbbb."]
-      }),
-      logged_in: (0, WI.i)({
-        palette: {
-          s: QI.mid,
-          Y: eI.mid,
-          y: eI.light,
-          d: eI.dark
-        },
-        grid: ["..ss..", ".s..s.", ".s....", "YYYYYY", "YyddyY", "YYYYYd"]
-      }),
-      mobile_app: (0, WI.i)({
-        palette: {
-          g: "#4a4f57",
-          B: TI.light,
-          b: TI.mid,
-          w: QI.light
-        },
-        grid: [".gggg.", ".gBbg.", ".gbbg.", ".gbBg.", ".gbbg.", ".gwwg."]
-      }),
-      own_world: (0, WI.i)({
-        palette: {
-          G: "#6fa53c",
-          g: "#4f7f2a",
-          d: "#85624d",
-          D: "#6b4a38"
-        },
-        grid: [".GGGG.", "GgGGgG", "dDddDd", "dddDdd", ".dDdd.", "..dd.."]
-      }),
-      party_game: (0, WI.i)({
-        palette: {
-          p: "#f2d3a2",
-          a: "#db3030",
-          A: "#971e1e",
-          b: "#3d8fe0",
-          B: "#2b5fa0"
-        },
-        grid: [".p..p.", "aaabbb", "aAabBb", "aAabBb", ".a..b.", ".a..b."]
-      }),
-      met_developer: (0, WI.i)({
-        palette: {
-          L: QI.light,
-          M: QI.mid,
-          D: QI.dark
-        },
-        grid: ["...L.L", "...LLL", "..LMD.", ".LMD..", "LMD...", "MD...."]
-      }),
-      defeat_founder: (0, WI.i)({
-        palette: {
-          L: eI.light,
-          M: eI.mid,
-          D: eI.dark,
-          r: "#db3030"
-        },
-        grid: ["L.LL.L", "M.MM.M", "MMMMMM", "MMMMMM", "DDrrDD", "......"]
-      }),
-      create_party: (0, WI.i)({
-        palette: {
-          r: "#db3030",
-          R: "#ff6b70",
-          b: "#3d8fe0",
-          B: "#8cc8ff",
-          w: QI.light
-        },
-        grid: [".rr.bb", "rRrbBb", "rrrbbb", ".r..b.", "..ww..", "..w..."]
-      }),
-      add_friend: (0, WI.i)({
-        palette: {
-          p: "#f2d3a2",
-          b: "#3d8fe0",
-          B: "#2b5fa0",
-          g: "#6fa53c"
-        },
-        grid: [".pp...", ".pp.g.", "bbbggg", "bBb.g.", "bBb...", "b.b..."]
-      }),
-      publish_game: (0, WI.i)({
-        palette: {
-          w: QI.light,
-          W: QI.mid,
-          b: TI.mid,
-          r: "#db3030",
-          o: "#efa30c"
-        },
-        grid: ["..ww..", ".wWWw.", ".wbbw.", ".wWWw.", "rwWWwr", "..oo.."]
-      }),
-      youtube_visit: (0, WI.i)({
-        palette: {
-          r: "#ff0033",
-          R: "#b30024",
-          w: "#f5f7fa"
-        },
-        grid: ["......", ".rrrr.", "rrwrrr", "rrwwrr", "rrwrrR", ".RRRR."]
-      }),
-      discord_visit: (0, WI.i)({
-        palette: {
-          b: "#5865f2",
-          B: "#3c45a5",
-          w: "#f5f7fa"
-        },
-        grid: ["......", ".bbbb.", "bbbbbb", "bwbbwb", "bbbbbB", ".B..B."]
-      })
-    };
-    var JI
+      Rs = {
+        welcome: (0, fs.f)({
+          palette: {
+            d: "#6b4a38",
+            Y: "#ffe27a",
+            D: "#a87a45",
+            g: "#6fa53c"
+          },
+          grid: [".dddd.", ".dYYDd", ".dYYDd", ".dYYDd", ".dYYDd", "gggggg"]
+        }),
+        games_10: Ks(Bs),
+        games_25: Ks(Ns),
+        games_100: Ks(Gs),
+        games_1000: Ks(Ys),
+        play_hour: ws(Bs),
+        play_3_hours: ws(Ns),
+        play_10_hours: ws(Gs),
+        first_win: rs(Bs),
+        wins_25: rs(Gs),
+        wins_250: rs(Ys),
+        try_again: Fs,
+        losses_100: Fs,
+        losses_1000: Fs,
+        blocks_placed_100: (0, fs.f)({
+          palette: {
+            G: "#6fa53c",
+            g: "#4f7f2a",
+            d: "#85624d",
+            D: "#6b4a38"
+          },
+          grid: ["GgGGgG", "gGgGGg", "dgdgdg", "ddDddd", "dDdddD", "ddddDd"]
+        }),
+        blocks_placed_10000: is,
+        blocks_placed_100000: is,
+        blocks_broken_100: Vs(Bs),
+        blocks_broken_10000: Vs(Gs),
+        blocks_broken_100000: Vs(Ys),
+        items_crafted_50: Os,
+        items_crafted_1000: Os,
+        items_crafted_10000: Os,
+        first_player_kill: Es(Bs),
+        player_kills_50: qs(Gs),
+        player_kills_500: qs(Ys),
+        mob_kills_10: Es(Bs),
+        mob_kills_100: Es(Gs),
+        mob_kills_1000: Es(Ys),
+        fish_10: ps,
+        fish_100: ps,
+        fish_1000: ps,
+        chests_10: us,
+        chests_100: us,
+        chests_1000: us,
+        jumps_1000: Ls({
+          light: "#a8f08a",
+          mid: "#4fc24a",
+          dark: "#2f8f3a"
+        }),
+        jumps_25000: Ls(Gs),
+        jumps_250000: Ls(Ys),
+        first_emote: gs,
+        emotes_100: gs,
+        modes_2: es,
+        explorer: es,
+        globetrotter: (0, fs.f)({
+          palette: {
+            b: "#3d8fe0",
+            B: "#8cc8ff",
+            g: "#5d9e3a"
+          },
+          grid: [".bbbb.", "bBbbgb", "ggbggb", "bggbbb", "bbbggb", ".bbbb."]
+        }),
+        logged_in: (0, fs.f)({
+          palette: {
+            s: Bs.mid,
+            Y: Ys.mid,
+            y: Ys.light,
+            d: Ys.dark
+          },
+          grid: ["..ss..", ".s..s.", ".s....", "YYYYYY", "YyddyY", "YYYYYd"]
+        }),
+        mobile_app: (0, fs.f)({
+          palette: {
+            g: "#4a4f57",
+            B: Gs.light,
+            b: Gs.mid,
+            w: Bs.light
+          },
+          grid: [".gggg.", ".gBbg.", ".gbbg.", ".gbBg.", ".gbbg.", ".gwwg."]
+        }),
+        own_world: (0, fs.f)({
+          palette: {
+            G: "#6fa53c",
+            g: "#4f7f2a",
+            d: "#85624d",
+            D: "#6b4a38"
+          },
+          grid: [".GGGG.", "GgGGgG", "dDddDd", "dddDdd", ".dDdd.", "..dd.."]
+        }),
+        party_game: (0, fs.f)({
+          palette: {
+            p: "#f2d3a2",
+            a: "#db3030",
+            A: "#971e1e",
+            b: "#3d8fe0",
+            B: "#2b5fa0"
+          },
+          grid: [".p..p.", "aaabbb", "aAabBb", "aAabBb", ".a..b.", ".a..b."]
+        }),
+        met_developer: (0, fs.f)({
+          palette: {
+            L: Bs.light,
+            M: Bs.mid,
+            D: Bs.dark
+          },
+          grid: ["...L.L", "...LLL", "..LMD.", ".LMD..", "LMD...", "MD...."]
+        }),
+        defeat_founder: (0, fs.f)({
+          palette: {
+            L: Ys.light,
+            M: Ys.mid,
+            D: Ys.dark,
+            r: "#db3030"
+          },
+          grid: ["L.LL.L", "M.MM.M", "MMMMMM", "MMMMMM", "DDrrDD", "......"]
+        }),
+        defeat_slushie: (0, fs.f)({
+          palette: {
+            r: "#db3030",
+            B: Gs.light,
+            b: Gs.mid,
+            w: Bs.light,
+            W: Bs.mid
+          },
+          grid: ["....r.", "..BBr.", ".BbbBB", "wbbbbw", ".wbbw.", ".WwwW."]
+        }),
+        create_party: (0, fs.f)({
+          palette: {
+            r: "#db3030",
+            R: "#ff6b70",
+            b: "#3d8fe0",
+            B: "#8cc8ff",
+            w: Bs.light
+          },
+          grid: [".rr.bb", "rRrbBb", "rrrbbb", ".r..b.", "..ww..", "..w..."]
+        }),
+        add_friend: (0, fs.f)({
+          palette: {
+            p: "#f2d3a2",
+            b: "#3d8fe0",
+            B: "#2b5fa0",
+            g: "#6fa53c"
+          },
+          grid: [".pp...", ".pp.g.", "bbbggg", "bBb.g.", "bBb...", "b.b..."]
+        }),
+        publish_game: (0, fs.f)({
+          palette: {
+            w: Bs.light,
+            W: Bs.mid,
+            b: Gs.mid,
+            r: "#db3030",
+            o: "#efa30c"
+          },
+          grid: ["..ww..", ".wWWw.", ".wbbw.", ".wWWw.", "rwWWwr", "..oo.."]
+        }),
+        youtube_visit: (0, fs.f)({
+          palette: {
+            r: "#ff0033",
+            R: "#b30024",
+            w: "#f5f7fa"
+          },
+          grid: ["......", ".rrrr.", "rrwrrr", "rrwwrr", "rrwrrR", ".RRRR."]
+        }),
+        discord_visit: (0, fs.f)({
+          palette: {
+            b: "#5865f2",
+            B: "#3c45a5",
+            w: "#f5f7fa"
+          },
+          grid: ["......", ".bbbb.", "bbbbbb", "bwbbwb", "bbbbbB", ".B..B."]
+        })
+      }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

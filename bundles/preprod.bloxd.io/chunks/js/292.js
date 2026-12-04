@@ -1,39 +1,39 @@
 export const id = 292;
 export const ids = [292];
 export const modules = {
-  40354: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => AI,
-      f: () => cI,
-      i: () => qI,
-      k: () => zI
+  40390: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ns,
+      d: () => Ks,
+      g: () => Vs,
+      k: () => ws
     });
-    var WI = sI(40251),
-      QI = sI(40249),
-      TI = sI(40271),
-      eI = sI(40277);
+    var fs = xs(40280),
+      Bs = xs(40277),
+      Gs = xs(40301),
+      Ys = xs(40317);
 
-    function gI(II) {
-      return Math.pow(II, QI.g)
+    function Xs(ss) {
+      return Math.pow(ss, Bs.e)
     }
 
-    function MI(II) {
-      return II <= .04045 ? .0773993808 * II : Math.pow(.947867299 * (II + .055), 2.4)
+    function rs(ss) {
+      return ss <= .04045 ? .0773993808 * ss : Math.pow(.947867299 * (ss + .055), 2.4)
     }
 
-    function OI(II) {
-      return Math.pow(II, QI.e)
+    function Es(ss) {
+      return Math.pow(ss, Bs.d)
     }
 
-    function lI(II) {
-      return II <= .0031308 ? 12.92 * II : 1.055 * Math.pow(II, .41666) - .055
+    function qs(ss) {
+      return ss <= .0031308 ? 12.92 * ss : 1.055 * Math.pow(ss, .41666) - .055
     }
-    class AI {
+    class Ns {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.r = II, this.g = RI, this.b = sI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.r = ss, this.g = ds, this.b = xs
       }
       toString() {
         return "{R: " + this.r + " G:" + this.g + " B:" + this.b + "}"
@@ -42,416 +42,416 @@ export const modules = {
         return "Color3"
       }
       getHashCode() {
-        let II = 255 * this.r | 0;
-        return II = 397 * II ^ 255 * this.g, II = 397 * II ^ 255 * this.b, II
+        let ss = 255 * this.r | 0;
+        return ss = 397 * ss ^ 255 * this.g, ss = 397 * ss ^ 255 * this.b, ss
       }
-      toArray(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return II[RI] = this.r, II[RI + 1] = this.g, II[RI + 2] = this.b, this
+      toArray(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ss[ds] = this.r, ss[ds + 1] = this.g, ss[ds + 2] = this.b, this
       }
-      eA(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return AI.FromArrayToRef(II, RI, this), this
+      NE(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Ns.FromArrayToRef(ss, ds, this), this
       }
       toColor4() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        return new cI(this.r, this.g, this.b, II)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        return new Ks(this.r, this.g, this.b, ss)
       }
-      AeI() {
+      cGs() {
         return [this.r, this.g, this.b]
       }
       toLuminance() {
         return .3 * this.r + .59 * this.g + .11 * this.b
       }
-      multiply(II) {
-        return new AI(this.r * II.r, this.g * II.g, this.b * II.b)
+      multiply(ss) {
+        return new Ns(this.r * ss.r, this.g * ss.g, this.b * ss.b)
       }
-      multiplyToRef(II, RI) {
-        return RI.r = this.r * II.r, RI.g = this.g * II.g, RI.b = this.b * II.b, RI
+      multiplyToRef(ss, ds) {
+        return ds.r = this.r * ss.r, ds.g = this.g * ss.g, ds.b = this.b * ss.b, ds
       }
-      multiplyInPlace(II) {
-        return this.r *= II.r, this.g *= II.g, this.b *= II.b, this
+      multiplyInPlace(ss) {
+        return this.r *= ss.r, this.g *= ss.g, this.b *= ss.b, this
       }
-      multiplyByFloats(II, RI, sI) {
-        return new AI(this.r * II, this.g * RI, this.b * sI)
+      multiplyByFloats(ss, ds, xs) {
+        return new Ns(this.r * ss, this.g * ds, this.b * xs)
       }
-      divide(II) {
+      divide(ss) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideToRef(II, RI) {
+      divideToRef(ss, ds) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideInPlace(II) {
+      divideInPlace(ss) {
         throw new ReferenceError("Can not divide a color")
       }
-      minimizeInPlace(II) {
-        return this.minimizeInPlaceFromFloats(II.r, II.g, II.b)
+      minimizeInPlace(ss) {
+        return this.minimizeInPlaceFromFloats(ss.r, ss.g, ss.b)
       }
-      maximizeInPlace(II) {
-        return this.maximizeInPlaceFromFloats(II.r, II.g, II.b)
+      maximizeInPlace(ss) {
+        return this.maximizeInPlaceFromFloats(ss.r, ss.g, ss.b)
       }
-      minimizeInPlaceFromFloats(II, RI, sI) {
-        return this.r = Math.min(II, this.r), this.g = Math.min(RI, this.g), this.b = Math.min(sI, this.b), this
+      minimizeInPlaceFromFloats(ss, ds, xs) {
+        return this.r = Math.min(ss, this.r), this.g = Math.min(ds, this.g), this.b = Math.min(xs, this.b), this
       }
-      maximizeInPlaceFromFloats(II, RI, sI) {
-        return this.r = Math.max(II, this.r), this.g = Math.max(RI, this.g), this.b = Math.max(sI, this.b), this
+      maximizeInPlaceFromFloats(ss, ds, xs) {
+        return this.r = Math.max(ss, this.r), this.g = Math.max(ds, this.g), this.b = Math.max(xs, this.b), this
       }
-      floorToRef(II) {
+      floorToRef(ss) {
         throw new ReferenceError("Can not floor a color")
       }
       floor() {
         throw new ReferenceError("Can not floor a color")
       }
-      fractToRef(II) {
+      fractToRef(ss) {
         throw new ReferenceError("Can not fract a color")
       }
       fract() {
         throw new ReferenceError("Can not fract a color")
       }
-      equals(II) {
-        return II && this.r === II.r && this.g === II.g && this.b === II.b
+      equals(ss) {
+        return ss && this.r === ss.r && this.g === ss.g && this.b === ss.b
       }
-      equalsFloats(II, RI, sI) {
-        return this.BOI(II, RI, sI)
+      equalsFloats(ss, ds, xs) {
+        return this.uEs(ss, ds, xs)
       }
-      BOI(II, RI, sI) {
-        return this.r === II && this.g === RI && this.b === sI
+      uEs(ss, ds, xs) {
+        return this.r === ss && this.g === ds && this.b === xs
       }
-      equalsWithEpsilon(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QI.c;
-        return (0, TI.WithinEpsilon)(this.r, II.r, RI) && (0, TI.WithinEpsilon)(this.g, II.g, RI) && (0, TI.WithinEpsilon)(this.b, II.b, RI)
+      equalsWithEpsilon(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bs.b;
+        return (0, Gs.WithinEpsilon)(this.r, ss.r, ds) && (0, Gs.WithinEpsilon)(this.g, ss.g, ds) && (0, Gs.WithinEpsilon)(this.b, ss.b, ds)
       }
-      gq() {
+      EL() {
         throw new ReferenceError("Can not negate a color")
       }
       negateInPlace() {
         throw new ReferenceError("Can not negate a color")
       }
-      negateToRef(II) {
+      negateToRef(ss) {
         throw new ReferenceError("Can not negate a color")
       }
-      scale(II) {
-        return new AI(this.r * II, this.g * II, this.b * II)
+      scale(ss) {
+        return new Ns(this.r * ss, this.g * ss, this.b * ss)
       }
-      scaleInPlace(II) {
-        return this.r *= II, this.g *= II, this.b *= II, this
+      scaleInPlace(ss) {
+        return this.r *= ss, this.g *= ss, this.b *= ss, this
       }
-      scaleToRef(II, RI) {
-        return RI.r = this.r * II, RI.g = this.g * II, RI.b = this.b * II, RI
+      scaleToRef(ss, ds) {
+        return ds.r = this.r * ss, ds.g = this.g * ss, ds.b = this.b * ss, ds
       }
-      scaleAndAddToRef(II, RI) {
-        return RI.r += this.r * II, RI.g += this.g * II, RI.b += this.b * II, RI
+      scaleAndAddToRef(ss, ds) {
+        return ds.r += this.r * ss, ds.g += this.g * ss, ds.b += this.b * ss, ds
       }
       clampToRef() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        return sI.r = (0, TI.Clamp)(this.r, II, RI), sI.g = (0, TI.Clamp)(this.g, II, RI), sI.b = (0, TI.Clamp)(this.b, II, RI), sI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        return xs.r = (0, Gs.Clamp)(this.r, ss, ds), xs.g = (0, Gs.Clamp)(this.g, ss, ds), xs.b = (0, Gs.Clamp)(this.b, ss, ds), xs
       }
-      add(II) {
-        return new AI(this.r + II.r, this.g + II.g, this.b + II.b)
+      add(ss) {
+        return new Ns(this.r + ss.r, this.g + ss.g, this.b + ss.b)
       }
-      addInPlace(II) {
-        return this.r += II.r, this.g += II.g, this.b += II.b, this
+      addInPlace(ss) {
+        return this.r += ss.r, this.g += ss.g, this.b += ss.b, this
       }
-      addInPlaceFromFloats(II, RI, sI) {
-        return this.r += II, this.g += RI, this.b += sI, this
+      addInPlaceFromFloats(ss, ds, xs) {
+        return this.r += ss, this.g += ds, this.b += xs, this
       }
-      addToRef(II, RI) {
-        return RI.r = this.r + II.r, RI.g = this.g + II.g, RI.b = this.b + II.b, RI
+      addToRef(ss, ds) {
+        return ds.r = this.r + ss.r, ds.g = this.g + ss.g, ds.b = this.b + ss.b, ds
       }
-      subtract(II) {
-        return new AI(this.r - II.r, this.g - II.g, this.b - II.b)
+      subtract(ss) {
+        return new Ns(this.r - ss.r, this.g - ss.g, this.b - ss.b)
       }
-      subtractToRef(II, RI) {
-        return RI.r = this.r - II.r, RI.g = this.g - II.g, RI.b = this.b - II.b, RI
+      subtractToRef(ss, ds) {
+        return ds.r = this.r - ss.r, ds.g = this.g - ss.g, ds.b = this.b - ss.b, ds
       }
-      MOI(II) {
-        return this.r -= II.r, this.g -= II.g, this.b -= II.b, this
+      yrs(ss) {
+        return this.r -= ss.r, this.g -= ss.g, this.b -= ss.b, this
       }
-      subtractFromFloats(II, RI, sI) {
-        return new AI(this.r - II, this.g - RI, this.b - sI)
+      subtractFromFloats(ss, ds, xs) {
+        return new Ns(this.r - ss, this.g - ds, this.b - xs)
       }
-      subtractFromFloatsToRef(II, RI, sI, WI) {
-        return WI.r = this.r - II, WI.g = this.g - RI, WI.b = this.b - sI, WI
+      subtractFromFloatsToRef(ss, ds, xs, fs) {
+        return fs.r = this.r - ss, fs.g = this.g - ds, fs.b = this.b - xs, fs
       }
       clone() {
-        return new AI(this.r, this.g, this.b)
+        return new Ns(this.r, this.g, this.b)
       }
-      VV(II) {
-        return this.r = II.r, this.g = II.g, this.b = II.b, this
+      Xk(ss) {
+        return this.r = ss.r, this.g = ss.g, this.b = ss.b, this
       }
-      GsI(II, RI, sI) {
-        return this.r = II, this.g = RI, this.b = sI, this
+      Bfs(ss, ds, xs) {
+        return this.r = ss, this.g = ds, this.b = xs, this
       }
-      set(II, RI, sI) {
-        return this.GsI(II, RI, sI)
+      set(ss, ds, xs) {
+        return this.Bfs(ss, ds, xs)
       }
-      qsI(II) {
-        return this.r = this.g = this.b = II, this
+      vxs(ss) {
+        return this.r = this.g = this.b = ss, this
       }
       toHexString() {
-        const II = Math.round(255 * this.r),
-          RI = Math.round(255 * this.g),
-          sI = Math.round(255 * this.b);
-        return "#" + (0, TI.ToHex)(II) + (0, TI.ToHex)(RI) + (0, TI.ToHex)(sI)
+        const ss = Math.round(255 * this.r),
+          ds = Math.round(255 * this.g),
+          xs = Math.round(255 * this.b);
+        return "#" + (0, Gs.ToHex)(ss) + (0, Gs.ToHex)(ds) + (0, Gs.ToHex)(xs)
       }
-      fromHexString(II) {
-        return "#" !== II.substring(0, 1) || 7 !== II.length || (this.r = parseInt(II.substring(1, 3), 16) / 255, this.g = parseInt(II.substring(3, 5), 16) / 255, this.b = parseInt(II.substring(5, 7), 16) / 255), this
+      fromHexString(ss) {
+        return "#" !== ss.substring(0, 1) || 7 !== ss.length || (this.r = parseInt(ss.substring(1, 3), 16) / 255, this.g = parseInt(ss.substring(3, 5), 16) / 255, this.b = parseInt(ss.substring(5, 7), 16) / 255), this
       }
       toHSV() {
-        return this.toHSVToRef(new AI)
+        return this.toHSVToRef(new Ns)
       }
-      toHSVToRef(II) {
-        const RI = this.r,
-          sI = this.g,
-          WI = this.b,
-          QI = Math.max(RI, sI, WI),
-          TI = Math.min(RI, sI, WI);
-        let eI = 0,
-          gI = 0;
-        const MI = QI,
-          OI = QI - TI;
-        return 0 !== QI && (gI = OI / QI), QI != TI && (QI == RI ? (eI = (sI - WI) / OI, sI < WI && (eI += 6)) : QI == sI ? eI = (WI - RI) / OI + 2 : QI == WI && (eI = (RI - sI) / OI + 4), eI *= 60), II.r = eI, II.g = gI, II.b = MI, II
+      toHSVToRef(ss) {
+        const ds = this.r,
+          xs = this.g,
+          fs = this.b,
+          Bs = Math.max(ds, xs, fs),
+          Gs = Math.min(ds, xs, fs);
+        let Ys = 0,
+          Xs = 0;
+        const rs = Bs,
+          Es = Bs - Gs;
+        return 0 !== Bs && (Xs = Es / Bs), Bs != Gs && (Bs == ds ? (Ys = (xs - fs) / Es, xs < fs && (Ys += 6)) : Bs == xs ? Ys = (fs - ds) / Es + 2 : Bs == fs && (Ys = (ds - xs) / Es + 4), Ys *= 60), ss.r = Ys, ss.g = Xs, ss.b = rs, ss
       }
       toLinearSpace() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const RI = new AI;
-        return this.toLinearSpaceToRef(RI, II), RI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ds = new Ns;
+        return this.toLinearSpaceToRef(ds, ss), ds
       }
-      toLinearSpaceToRef(II) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (II.r = MI(this.r), II.g = MI(this.g), II.b = MI(this.b)) : (II.r = gI(this.r), II.g = gI(this.g), II.b = gI(this.b)), this
+      toLinearSpaceToRef(ss) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = rs(this.r), ss.g = rs(this.g), ss.b = rs(this.b)) : (ss.r = Xs(this.r), ss.g = Xs(this.g), ss.b = Xs(this.b)), this
       }
       toGammaSpace() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const RI = new AI;
-        return this.toGammaSpaceToRef(RI, II), RI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ds = new Ns;
+        return this.toGammaSpaceToRef(ds, ss), ds
       }
-      toGammaSpaceToRef(II) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (II.r = lI(this.r), II.g = lI(this.g), II.b = lI(this.b)) : (II.r = OI(this.r), II.g = OI(this.g), II.b = OI(this.b)), this
+      toGammaSpaceToRef(ss) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = qs(this.r), ss.g = qs(this.g), ss.b = qs(this.b)) : (ss.r = Es(this.r), ss.g = Es(this.g), ss.b = Es(this.b)), this
       }
-      static HSVtoRGBToRef(II, RI, sI, WI) {
-        const QI = sI * RI,
-          TI = II / 60,
-          eI = QI * (1 - Math.abs(TI % 2 - 1));
-        let gI = 0,
-          MI = 0,
-          OI = 0;
-        TI >= 0 && TI <= 1 ? (gI = QI, MI = eI) : TI >= 1 && TI <= 2 ? (gI = eI, MI = QI) : TI >= 2 && TI <= 3 ? (MI = QI, OI = eI) : TI >= 3 && TI <= 4 ? (MI = eI, OI = QI) : TI >= 4 && TI <= 5 ? (gI = eI, OI = QI) : TI >= 5 && TI <= 6 && (gI = QI, OI = eI);
-        const lI = sI - QI;
-        return WI.r = gI + lI, WI.g = MI + lI, WI.b = OI + lI, WI
+      static HSVtoRGBToRef(ss, ds, xs, fs) {
+        const Bs = xs * ds,
+          Gs = ss / 60,
+          Ys = Bs * (1 - Math.abs(Gs % 2 - 1));
+        let Xs = 0,
+          rs = 0,
+          Es = 0;
+        Gs >= 0 && Gs <= 1 ? (Xs = Bs, rs = Ys) : Gs >= 1 && Gs <= 2 ? (Xs = Ys, rs = Bs) : Gs >= 2 && Gs <= 3 ? (rs = Bs, Es = Ys) : Gs >= 3 && Gs <= 4 ? (rs = Ys, Es = Bs) : Gs >= 4 && Gs <= 5 ? (Xs = Ys, Es = Bs) : Gs >= 5 && Gs <= 6 && (Xs = Bs, Es = Ys);
+        const qs = xs - Bs;
+        return fs.r = Xs + qs, fs.g = rs + qs, fs.b = Es + qs, fs
       }
-      static FromHSV(II, RI, sI) {
-        const WI = new AI(0, 0, 0);
-        return AI.HSVtoRGBToRef(II, RI, sI, WI), WI
+      static FromHSV(ss, ds, xs) {
+        const fs = new Ns(0, 0, 0);
+        return Ns.HSVtoRGBToRef(ss, ds, xs, fs), fs
       }
-      static FromHexString(II) {
-        return new AI(0, 0, 0).fromHexString(II)
+      static FromHexString(ss) {
+        return new Ns(0, 0, 0).fromHexString(ss)
       }
-      static FromArray(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new AI(II[RI], II[RI + 1], II[RI + 2])
+      static FromArray(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Ns(ss[ds], ss[ds + 1], ss[ds + 2])
       }
-      static FromArrayToRef(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        sI.r = II[RI], sI.g = II[RI + 1], sI.b = II[RI + 2]
+      static FromArrayToRef(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        xs.r = ss[ds], xs.g = ss[ds + 1], xs.b = ss[ds + 2]
       }
-      static FromInts(II, RI, sI) {
-        return new AI(II / 255, RI / 255, sI / 255)
+      static FromInts(ss, ds, xs) {
+        return new Ns(ss / 255, ds / 255, xs / 255)
       }
-      static Lerp(II, RI, sI) {
-        const WI = new AI(0, 0, 0);
-        return AI.LerpToRef(II, RI, sI, WI), WI
+      static Lerp(ss, ds, xs) {
+        const fs = new Ns(0, 0, 0);
+        return Ns.LerpToRef(ss, ds, xs, fs), fs
       }
-      static LerpToRef(II, RI, sI, WI) {
-        WI.r = II.r + (RI.r - II.r) * sI, WI.g = II.g + (RI.g - II.g) * sI, WI.b = II.b + (RI.b - II.b) * sI
+      static LerpToRef(ss, ds, xs, fs) {
+        fs.r = ss.r + (ds.r - ss.r) * xs, fs.g = ss.g + (ds.g - ss.g) * xs, fs.b = ss.b + (ds.b - ss.b) * xs
       }
-      static Hermite(II, RI, sI, WI, QI) {
-        const TI = QI * QI,
-          eI = QI * TI,
-          gI = 2 * eI - 3 * TI + 1,
-          MI = -2 * eI + 3 * TI,
-          OI = eI - 2 * TI + QI,
-          lI = eI - TI,
-          cI = II.r * gI + sI.r * MI + RI.r * OI + WI.r * lI,
-          zI = II.g * gI + sI.g * MI + RI.g * OI + WI.g * lI,
-          JI = II.b * gI + sI.b * MI + RI.b * OI + WI.b * lI;
-        return new AI(cI, zI, JI)
+      static Hermite(ss, ds, xs, fs, Bs) {
+        const Gs = Bs * Bs,
+          Ys = Bs * Gs,
+          Xs = 2 * Ys - 3 * Gs + 1,
+          rs = -2 * Ys + 3 * Gs,
+          Es = Ys - 2 * Gs + Bs,
+          qs = Ys - Gs,
+          Ks = ss.r * Xs + xs.r * rs + ds.r * Es + fs.r * qs,
+          ws = ss.g * Xs + xs.g * rs + ds.g * Es + fs.g * qs,
+          Ls = ss.b * Xs + xs.b * rs + ds.b * Es + fs.b * qs;
+        return new Ns(Ks, ws, Ls)
       }
-      static Hermite1stDerivative(II, RI, sI, WI, QI) {
-        const TI = AI.Black();
-        return this.Hermite1stDerivativeToRef(II, RI, sI, WI, QI, TI), TI
+      static Hermite1stDerivative(ss, ds, xs, fs, Bs) {
+        const Gs = Ns.Black();
+        return this.Hermite1stDerivativeToRef(ss, ds, xs, fs, Bs, Gs), Gs
       }
-      static Hermite1stDerivativeToRef(II, RI, sI, WI, QI, TI) {
-        const eI = QI * QI;
-        TI.r = 6 * (eI - QI) * II.r + (3 * eI - 4 * QI + 1) * RI.r + 6 * (-eI + QI) * sI.r + (3 * eI - 2 * QI) * WI.r, TI.g = 6 * (eI - QI) * II.g + (3 * eI - 4 * QI + 1) * RI.g + 6 * (-eI + QI) * sI.g + (3 * eI - 2 * QI) * WI.g, TI.b = 6 * (eI - QI) * II.b + (3 * eI - 4 * QI + 1) * RI.b + 6 * (-eI + QI) * sI.b + (3 * eI - 2 * QI) * WI.b
+      static Hermite1stDerivativeToRef(ss, ds, xs, fs, Bs, Gs) {
+        const Ys = Bs * Bs;
+        Gs.r = 6 * (Ys - Bs) * ss.r + (3 * Ys - 4 * Bs + 1) * ds.r + 6 * (-Ys + Bs) * xs.r + (3 * Ys - 2 * Bs) * fs.r, Gs.g = 6 * (Ys - Bs) * ss.g + (3 * Ys - 4 * Bs + 1) * ds.g + 6 * (-Ys + Bs) * xs.g + (3 * Ys - 2 * Bs) * fs.g, Gs.b = 6 * (Ys - Bs) * ss.b + (3 * Ys - 4 * Bs + 1) * ds.b + 6 * (-Ys + Bs) * xs.b + (3 * Ys - 2 * Bs) * fs.b
       }
       static Red() {
-        return new AI(1, 0, 0)
+        return new Ns(1, 0, 0)
       }
       static Green() {
-        return new AI(0, 1, 0)
+        return new Ns(0, 1, 0)
       }
       static Blue() {
-        return new AI(0, 0, 1)
+        return new Ns(0, 0, 1)
       }
       static Black() {
-        return new AI(0, 0, 0)
+        return new Ns(0, 0, 0)
       }
       static get BlackReadOnly() {
-        return AI._BlackReadOnly
+        return Ns._BlackReadOnly
       }
       static White() {
-        return new AI(1, 1, 1)
+        return new Ns(1, 1, 1)
       }
       static Purple() {
-        return new AI(.5, 0, .5)
+        return new Ns(.5, 0, .5)
       }
       static Magenta() {
-        return new AI(1, 0, 1)
+        return new Ns(1, 0, 1)
       }
       static Yellow() {
-        return new AI(1, 1, 0)
+        return new Ns(1, 1, 0)
       }
       static Gray() {
-        return new AI(.5, .5, .5)
+        return new Ns(.5, .5, .5)
       }
       static Teal() {
-        return new AI(0, 1, 1)
+        return new Ns(0, 1, 1)
       }
       static Random() {
-        return new AI(Math.random(), Math.random(), Math.random())
+        return new Ns(Math.random(), Math.random(), Math.random())
       }
     }
-    AI._V8PerformanceHack = new AI(.5, .5, .5), AI._BlackReadOnly = AI.Black();
-    class cI {
+    Ns._V8PerformanceHack = new Ns(.5, .5, .5), Ns._BlackReadOnly = Ns.Black();
+    class Ks {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this.r = II, this.g = RI, this.b = sI, this.a = WI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this.r = ss, this.g = ds, this.b = xs, this.a = fs
       }
-      AeI() {
+      cGs() {
         return [this.r, this.g, this.b, this.a]
       }
-      toArray(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return II[RI] = this.r, II[RI + 1] = this.g, II[RI + 2] = this.b, II[RI + 3] = this.a, this
+      toArray(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ss[ds] = this.r, ss[ds + 1] = this.g, ss[ds + 2] = this.b, ss[ds + 3] = this.a, this
       }
-      eA(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.r = II[RI], this.g = II[RI + 1], this.b = II[RI + 2], this.a = II[RI + 3], this
+      NE(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.r = ss[ds], this.g = ss[ds + 1], this.b = ss[ds + 2], this.a = ss[ds + 3], this
       }
-      equals(II) {
-        return II && this.r === II.r && this.g === II.g && this.b === II.b && this.a === II.a
+      equals(ss) {
+        return ss && this.r === ss.r && this.g === ss.g && this.b === ss.b && this.a === ss.a
       }
-      add(II) {
-        return new cI(this.r + II.r, this.g + II.g, this.b + II.b, this.a + II.a)
+      add(ss) {
+        return new Ks(this.r + ss.r, this.g + ss.g, this.b + ss.b, this.a + ss.a)
       }
-      addToRef(II, RI) {
-        return RI.r = this.r + II.r, RI.g = this.g + II.g, RI.b = this.b + II.b, RI.a = this.a + II.a, RI
+      addToRef(ss, ds) {
+        return ds.r = this.r + ss.r, ds.g = this.g + ss.g, ds.b = this.b + ss.b, ds.a = this.a + ss.a, ds
       }
-      addInPlace(II) {
-        return this.r += II.r, this.g += II.g, this.b += II.b, this.a += II.a, this
+      addInPlace(ss) {
+        return this.r += ss.r, this.g += ss.g, this.b += ss.b, this.a += ss.a, this
       }
-      addInPlaceFromFloats(II, RI, sI, WI) {
-        return this.r += II, this.g += RI, this.b += sI, this.a += WI, this
+      addInPlaceFromFloats(ss, ds, xs, fs) {
+        return this.r += ss, this.g += ds, this.b += xs, this.a += fs, this
       }
-      subtract(II) {
-        return new cI(this.r - II.r, this.g - II.g, this.b - II.b, this.a - II.a)
+      subtract(ss) {
+        return new Ks(this.r - ss.r, this.g - ss.g, this.b - ss.b, this.a - ss.a)
       }
-      subtractToRef(II, RI) {
-        return RI.r = this.r - II.r, RI.g = this.g - II.g, RI.b = this.b - II.b, RI.a = this.a - II.a, RI
+      subtractToRef(ss, ds) {
+        return ds.r = this.r - ss.r, ds.g = this.g - ss.g, ds.b = this.b - ss.b, ds.a = this.a - ss.a, ds
       }
-      MOI(II) {
-        return this.r -= II.r, this.g -= II.g, this.b -= II.b, this.a -= II.a, this
+      yrs(ss) {
+        return this.r -= ss.r, this.g -= ss.g, this.b -= ss.b, this.a -= ss.a, this
       }
-      subtractFromFloats(II, RI, sI, WI) {
-        return new cI(this.r - II, this.g - RI, this.b - sI, this.a - WI)
+      subtractFromFloats(ss, ds, xs, fs) {
+        return new Ks(this.r - ss, this.g - ds, this.b - xs, this.a - fs)
       }
-      subtractFromFloatsToRef(II, RI, sI, WI, QI) {
-        return QI.r = this.r - II, QI.g = this.g - RI, QI.b = this.b - sI, QI.a = this.a - WI, QI
+      subtractFromFloatsToRef(ss, ds, xs, fs, Bs) {
+        return Bs.r = this.r - ss, Bs.g = this.g - ds, Bs.b = this.b - xs, Bs.a = this.a - fs, Bs
       }
-      scale(II) {
-        return new cI(this.r * II, this.g * II, this.b * II, this.a * II)
+      scale(ss) {
+        return new Ks(this.r * ss, this.g * ss, this.b * ss, this.a * ss)
       }
-      scaleInPlace(II) {
-        return this.r *= II, this.g *= II, this.b *= II, this.a *= II, this
+      scaleInPlace(ss) {
+        return this.r *= ss, this.g *= ss, this.b *= ss, this.a *= ss, this
       }
-      scaleToRef(II, RI) {
-        return RI.r = this.r * II, RI.g = this.g * II, RI.b = this.b * II, RI.a = this.a * II, RI
+      scaleToRef(ss, ds) {
+        return ds.r = this.r * ss, ds.g = this.g * ss, ds.b = this.b * ss, ds.a = this.a * ss, ds
       }
-      scaleAndAddToRef(II, RI) {
-        return RI.r += this.r * II, RI.g += this.g * II, RI.b += this.b * II, RI.a += this.a * II, RI
+      scaleAndAddToRef(ss, ds) {
+        return ds.r += this.r * ss, ds.g += this.g * ss, ds.b += this.b * ss, ds.a += this.a * ss, ds
       }
       clampToRef() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        return sI.r = (0, TI.Clamp)(this.r, II, RI), sI.g = (0, TI.Clamp)(this.g, II, RI), sI.b = (0, TI.Clamp)(this.b, II, RI), sI.a = (0, TI.Clamp)(this.a, II, RI), sI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        return xs.r = (0, Gs.Clamp)(this.r, ss, ds), xs.g = (0, Gs.Clamp)(this.g, ss, ds), xs.b = (0, Gs.Clamp)(this.b, ss, ds), xs.a = (0, Gs.Clamp)(this.a, ss, ds), xs
       }
-      multiply(II) {
-        return new cI(this.r * II.r, this.g * II.g, this.b * II.b, this.a * II.a)
+      multiply(ss) {
+        return new Ks(this.r * ss.r, this.g * ss.g, this.b * ss.b, this.a * ss.a)
       }
-      multiplyToRef(II, RI) {
-        return RI.r = this.r * II.r, RI.g = this.g * II.g, RI.b = this.b * II.b, RI.a = this.a * II.a, RI
+      multiplyToRef(ss, ds) {
+        return ds.r = this.r * ss.r, ds.g = this.g * ss.g, ds.b = this.b * ss.b, ds.a = this.a * ss.a, ds
       }
-      multiplyInPlace(II) {
-        return this.r *= II.r, this.g *= II.g, this.b *= II.b, this.a *= II.a, this
+      multiplyInPlace(ss) {
+        return this.r *= ss.r, this.g *= ss.g, this.b *= ss.b, this.a *= ss.a, this
       }
-      multiplyByFloats(II, RI, sI, WI) {
-        return new cI(this.r * II, this.g * RI, this.b * sI, this.a * WI)
+      multiplyByFloats(ss, ds, xs, fs) {
+        return new Ks(this.r * ss, this.g * ds, this.b * xs, this.a * fs)
       }
-      divide(II) {
+      divide(ss) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideToRef(II, RI) {
+      divideToRef(ss, ds) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideInPlace(II) {
+      divideInPlace(ss) {
         throw new ReferenceError("Can not divide a color")
       }
-      minimizeInPlace(II) {
-        return this.r = Math.min(this.r, II.r), this.g = Math.min(this.g, II.g), this.b = Math.min(this.b, II.b), this.a = Math.min(this.a, II.a), this
+      minimizeInPlace(ss) {
+        return this.r = Math.min(this.r, ss.r), this.g = Math.min(this.g, ss.g), this.b = Math.min(this.b, ss.b), this.a = Math.min(this.a, ss.a), this
       }
-      maximizeInPlace(II) {
-        return this.r = Math.max(this.r, II.r), this.g = Math.max(this.g, II.g), this.b = Math.max(this.b, II.b), this.a = Math.max(this.a, II.a), this
+      maximizeInPlace(ss) {
+        return this.r = Math.max(this.r, ss.r), this.g = Math.max(this.g, ss.g), this.b = Math.max(this.b, ss.b), this.a = Math.max(this.a, ss.a), this
       }
-      minimizeInPlaceFromFloats(II, RI, sI, WI) {
-        return this.r = Math.min(II, this.r), this.g = Math.min(RI, this.g), this.b = Math.min(sI, this.b), this.a = Math.min(WI, this.a), this
+      minimizeInPlaceFromFloats(ss, ds, xs, fs) {
+        return this.r = Math.min(ss, this.r), this.g = Math.min(ds, this.g), this.b = Math.min(xs, this.b), this.a = Math.min(fs, this.a), this
       }
-      maximizeInPlaceFromFloats(II, RI, sI, WI) {
-        return this.r = Math.max(II, this.r), this.g = Math.max(RI, this.g), this.b = Math.max(sI, this.b), this.a = Math.max(WI, this.a), this
+      maximizeInPlaceFromFloats(ss, ds, xs, fs) {
+        return this.r = Math.max(ss, this.r), this.g = Math.max(ds, this.g), this.b = Math.max(xs, this.b), this.a = Math.max(fs, this.a), this
       }
-      floorToRef(II) {
+      floorToRef(ss) {
         throw new ReferenceError("Can not floor a color")
       }
       floor() {
         throw new ReferenceError("Can not floor a color")
       }
-      fractToRef(II) {
+      fractToRef(ss) {
         throw new ReferenceError("Can not fract a color")
       }
       fract() {
         throw new ReferenceError("Can not fract a color")
       }
-      gq() {
+      EL() {
         throw new ReferenceError("Can not negate a color")
       }
       negateInPlace() {
         throw new ReferenceError("Can not negate a color")
       }
-      negateToRef(II) {
+      negateToRef(ss) {
         throw new ReferenceError("Can not negate a color")
       }
-      equalsWithEpsilon(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QI.c;
-        return (0, TI.WithinEpsilon)(this.r, II.r, RI) && (0, TI.WithinEpsilon)(this.g, II.g, RI) && (0, TI.WithinEpsilon)(this.b, II.b, RI) && (0, TI.WithinEpsilon)(this.a, II.a, RI)
+      equalsWithEpsilon(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bs.b;
+        return (0, Gs.WithinEpsilon)(this.r, ss.r, ds) && (0, Gs.WithinEpsilon)(this.g, ss.g, ds) && (0, Gs.WithinEpsilon)(this.b, ss.b, ds) && (0, Gs.WithinEpsilon)(this.a, ss.a, ds)
       }
-      BOI(II, RI, sI, WI) {
-        return this.r === II && this.g === RI && this.b === sI && this.a === WI
+      uEs(ss, ds, xs, fs) {
+        return this.r === ss && this.g === ds && this.b === xs && this.a === fs
       }
       toString() {
         return "{R: " + this.r + " G:" + this.g + " B:" + this.b + " A:" + this.a + "}"
@@ -460,346 +460,346 @@ export const modules = {
         return "Color4"
       }
       getHashCode() {
-        let II = 255 * this.r | 0;
-        return II = 397 * II ^ 255 * this.g, II = 397 * II ^ 255 * this.b, II = 397 * II ^ 255 * this.a, II
+        let ss = 255 * this.r | 0;
+        return ss = 397 * ss ^ 255 * this.g, ss = 397 * ss ^ 255 * this.b, ss = 397 * ss ^ 255 * this.a, ss
       }
       clone() {
-        return (new cI).VV(this)
+        return (new Ks).Xk(this)
       }
-      VV(II) {
-        return this.r = II.r, this.g = II.g, this.b = II.b, this.a = II.a, this
+      Xk(ss) {
+        return this.r = ss.r, this.g = ss.g, this.b = ss.b, this.a = ss.a, this
       }
-      GsI(II, RI, sI, WI) {
-        return this.r = II, this.g = RI, this.b = sI, this.a = WI, this
+      Bfs(ss, ds, xs, fs) {
+        return this.r = ss, this.g = ds, this.b = xs, this.a = fs, this
       }
-      set(II, RI, sI, WI) {
-        return this.GsI(II, RI, sI, WI)
+      set(ss, ds, xs, fs) {
+        return this.Bfs(ss, ds, xs, fs)
       }
-      qsI(II) {
-        return this.r = this.g = this.b = this.a = II, this
+      vxs(ss) {
+        return this.r = this.g = this.b = this.a = ss, this
       }
       toHexString() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const RI = Math.round(255 * this.r),
-          sI = Math.round(255 * this.g),
-          WI = Math.round(255 * this.b);
-        if (II) return "#" + (0, TI.ToHex)(RI) + (0, TI.ToHex)(sI) + (0, TI.ToHex)(WI);
-        const QI = Math.round(255 * this.a);
-        return "#" + (0, TI.ToHex)(RI) + (0, TI.ToHex)(sI) + (0, TI.ToHex)(WI) + (0, TI.ToHex)(QI)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ds = Math.round(255 * this.r),
+          xs = Math.round(255 * this.g),
+          fs = Math.round(255 * this.b);
+        if (ss) return "#" + (0, Gs.ToHex)(ds) + (0, Gs.ToHex)(xs) + (0, Gs.ToHex)(fs);
+        const Bs = Math.round(255 * this.a);
+        return "#" + (0, Gs.ToHex)(ds) + (0, Gs.ToHex)(xs) + (0, Gs.ToHex)(fs) + (0, Gs.ToHex)(Bs)
       }
-      fromHexString(II) {
-        return "#" !== II.substring(0, 1) || 9 !== II.length && 7 !== II.length || (this.r = parseInt(II.substring(1, 3), 16) / 255, this.g = parseInt(II.substring(3, 5), 16) / 255, this.b = parseInt(II.substring(5, 7), 16) / 255, 9 === II.length && (this.a = parseInt(II.substring(7, 9), 16) / 255)), this
+      fromHexString(ss) {
+        return "#" !== ss.substring(0, 1) || 9 !== ss.length && 7 !== ss.length || (this.r = parseInt(ss.substring(1, 3), 16) / 255, this.g = parseInt(ss.substring(3, 5), 16) / 255, this.b = parseInt(ss.substring(5, 7), 16) / 255, 9 === ss.length && (this.a = parseInt(ss.substring(7, 9), 16) / 255)), this
       }
       toLinearSpace() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const RI = new cI;
-        return this.toLinearSpaceToRef(RI, II), RI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ds = new Ks;
+        return this.toLinearSpaceToRef(ds, ss), ds
       }
-      toLinearSpaceToRef(II) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (II.r = MI(this.r), II.g = MI(this.g), II.b = MI(this.b)) : (II.r = gI(this.r), II.g = gI(this.g), II.b = gI(this.b)), II.a = this.a, this
+      toLinearSpaceToRef(ss) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = rs(this.r), ss.g = rs(this.g), ss.b = rs(this.b)) : (ss.r = Xs(this.r), ss.g = Xs(this.g), ss.b = Xs(this.b)), ss.a = this.a, this
       }
       toGammaSpace() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const RI = new cI;
-        return this.toGammaSpaceToRef(RI, II), RI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ds = new Ks;
+        return this.toGammaSpaceToRef(ds, ss), ds
       }
-      toGammaSpaceToRef(II) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (II.r = lI(this.r), II.g = lI(this.g), II.b = lI(this.b)) : (II.r = OI(this.r), II.g = OI(this.g), II.b = OI(this.b)), II.a = this.a, this
+      toGammaSpaceToRef(ss) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = qs(this.r), ss.g = qs(this.g), ss.b = qs(this.b)) : (ss.r = Es(this.r), ss.g = Es(this.g), ss.b = Es(this.b)), ss.a = this.a, this
       }
-      static FromHexString(II) {
-        return "#" !== II.substring(0, 1) || 9 !== II.length && 7 !== II.length ? new cI(0, 0, 0, 0) : new cI(0, 0, 0, 1).fromHexString(II)
+      static FromHexString(ss) {
+        return "#" !== ss.substring(0, 1) || 9 !== ss.length && 7 !== ss.length ? new Ks(0, 0, 0, 0) : new Ks(0, 0, 0, 1).fromHexString(ss)
       }
-      static Lerp(II, RI, sI) {
-        return cI.LerpToRef(II, RI, sI, new cI)
+      static Lerp(ss, ds, xs) {
+        return Ks.LerpToRef(ss, ds, xs, new Ks)
       }
-      static LerpToRef(II, RI, sI, WI) {
-        return WI.r = II.r + (RI.r - II.r) * sI, WI.g = II.g + (RI.g - II.g) * sI, WI.b = II.b + (RI.b - II.b) * sI, WI.a = II.a + (RI.a - II.a) * sI, WI
+      static LerpToRef(ss, ds, xs, fs) {
+        return fs.r = ss.r + (ds.r - ss.r) * xs, fs.g = ss.g + (ds.g - ss.g) * xs, fs.b = ss.b + (ds.b - ss.b) * xs, fs.a = ss.a + (ds.a - ss.a) * xs, fs
       }
-      static Hermite(II, RI, sI, WI, QI) {
-        const TI = QI * QI,
-          eI = QI * TI,
-          gI = 2 * eI - 3 * TI + 1,
-          MI = -2 * eI + 3 * TI,
-          OI = eI - 2 * TI + QI,
-          lI = eI - TI,
-          AI = II.r * gI + sI.r * MI + RI.r * OI + WI.r * lI,
-          zI = II.g * gI + sI.g * MI + RI.g * OI + WI.g * lI,
-          JI = II.b * gI + sI.b * MI + RI.b * OI + WI.b * lI,
-          qI = II.a * gI + sI.a * MI + RI.a * OI + WI.a * lI;
-        return new cI(AI, zI, JI, qI)
+      static Hermite(ss, ds, xs, fs, Bs) {
+        const Gs = Bs * Bs,
+          Ys = Bs * Gs,
+          Xs = 2 * Ys - 3 * Gs + 1,
+          rs = -2 * Ys + 3 * Gs,
+          Es = Ys - 2 * Gs + Bs,
+          qs = Ys - Gs,
+          Ns = ss.r * Xs + xs.r * rs + ds.r * Es + fs.r * qs,
+          ws = ss.g * Xs + xs.g * rs + ds.g * Es + fs.g * qs,
+          Ls = ss.b * Xs + xs.b * rs + ds.b * Es + fs.b * qs,
+          Vs = ss.a * Xs + xs.a * rs + ds.a * Es + fs.a * qs;
+        return new Ks(Ns, ws, Ls, Vs)
       }
-      static Hermite1stDerivative(II, RI, sI, WI, QI) {
-        const TI = new cI;
-        return this.Hermite1stDerivativeToRef(II, RI, sI, WI, QI, TI), TI
+      static Hermite1stDerivative(ss, ds, xs, fs, Bs) {
+        const Gs = new Ks;
+        return this.Hermite1stDerivativeToRef(ss, ds, xs, fs, Bs, Gs), Gs
       }
-      static Hermite1stDerivativeToRef(II, RI, sI, WI, QI, TI) {
-        const eI = QI * QI;
-        TI.r = 6 * (eI - QI) * II.r + (3 * eI - 4 * QI + 1) * RI.r + 6 * (-eI + QI) * sI.r + (3 * eI - 2 * QI) * WI.r, TI.g = 6 * (eI - QI) * II.g + (3 * eI - 4 * QI + 1) * RI.g + 6 * (-eI + QI) * sI.g + (3 * eI - 2 * QI) * WI.g, TI.b = 6 * (eI - QI) * II.b + (3 * eI - 4 * QI + 1) * RI.b + 6 * (-eI + QI) * sI.b + (3 * eI - 2 * QI) * WI.b, TI.a = 6 * (eI - QI) * II.a + (3 * eI - 4 * QI + 1) * RI.a + 6 * (-eI + QI) * sI.a + (3 * eI - 2 * QI) * WI.a
+      static Hermite1stDerivativeToRef(ss, ds, xs, fs, Bs, Gs) {
+        const Ys = Bs * Bs;
+        Gs.r = 6 * (Ys - Bs) * ss.r + (3 * Ys - 4 * Bs + 1) * ds.r + 6 * (-Ys + Bs) * xs.r + (3 * Ys - 2 * Bs) * fs.r, Gs.g = 6 * (Ys - Bs) * ss.g + (3 * Ys - 4 * Bs + 1) * ds.g + 6 * (-Ys + Bs) * xs.g + (3 * Ys - 2 * Bs) * fs.g, Gs.b = 6 * (Ys - Bs) * ss.b + (3 * Ys - 4 * Bs + 1) * ds.b + 6 * (-Ys + Bs) * xs.b + (3 * Ys - 2 * Bs) * fs.b, Gs.a = 6 * (Ys - Bs) * ss.a + (3 * Ys - 4 * Bs + 1) * ds.a + 6 * (-Ys + Bs) * xs.a + (3 * Ys - 2 * Bs) * fs.a
       }
-      static FromColor3(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new cI(II.r, II.g, II.b, RI)
+      static FromColor3(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Ks(ss.r, ss.g, ss.b, ds)
       }
-      static FromArray(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new cI(II[RI], II[RI + 1], II[RI + 2], II[RI + 3])
+      static FromArray(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Ks(ss[ds], ss[ds + 1], ss[ds + 2], ss[ds + 3])
       }
-      static FromArrayToRef(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        sI.r = II[RI], sI.g = II[RI + 1], sI.b = II[RI + 2], sI.a = II[RI + 3]
+      static FromArrayToRef(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        xs.r = ss[ds], xs.g = ss[ds + 1], xs.b = ss[ds + 2], xs.a = ss[ds + 3]
       }
-      static FromInts(II, RI, sI, WI) {
-        return new cI(II / 255, RI / 255, sI / 255, WI / 255)
+      static FromInts(ss, ds, xs, fs) {
+        return new Ks(ss / 255, ds / 255, xs / 255, fs / 255)
       }
-      static CheckColors4(II, RI) {
-        if (II.length === 3 * RI) {
-          const RI = [];
-          for (let sI = 0; sI < II.length; sI += 3) {
-            const WI = sI / 3 * 4;
-            RI[WI] = II[sI], RI[WI + 1] = II[sI + 1], RI[WI + 2] = II[sI + 2], RI[WI + 3] = 1
+      static CheckColors4(ss, ds) {
+        if (ss.length === 3 * ds) {
+          const ds = [];
+          for (let xs = 0; xs < ss.length; xs += 3) {
+            const fs = xs / 3 * 4;
+            ds[fs] = ss[xs], ds[fs + 1] = ss[xs + 1], ds[fs + 2] = ss[xs + 2], ds[fs + 3] = 1
           }
-          return RI
+          return ds
         }
-        return II
+        return ss
       }
     }
-    cI._V8PerformanceHack = new cI(.5, .5, .5, .5);
-    class zI {}
-    zI.Color3 = (0, WI.c)(3, AI.Black), zI.Color4 = (0, WI.c)(3, (() => new cI(0, 0, 0, 0)));
-    let JI = !1;
+    Ks._V8PerformanceHack = new Ks(.5, .5, .5, .5);
+    class ws {}
+    ws.Color3 = (0, fs.c)(3, Ns.Black), ws.Color4 = (0, fs.c)(3, (() => new Ks(0, 0, 0, 0)));
+    let Ls = !1;
 
-    function qI() {
-      JI || (JI = !0, Object.defineProperties(AI.prototype, {
+    function Vs() {
+      Ls || (Ls = !0, Object.defineProperties(Ns.prototype, {
         dimension: {
           value: [3]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(cI.prototype, {
+      }), Object.defineProperties(Ks.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), (0, eI.e)("BABYLON.Color3", AI), (0, eI.e)("BABYLON.Color4", cI))
+      }), (0, Ys.e)("BABYLON.Color3", Ns), (0, Ys.e)("BABYLON.Color4", Ks))
     }
   },
-  40249: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => TI,
-      e: () => WI,
-      g: () => QI
+  40277: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Gs,
+      d: () => fs,
+      e: () => Bs
     });
-    const WI = 1 / 2.2,
-      QI = 2.2;
+    const fs = 1 / 2.2,
+      Bs = 2.2;
     Math.sqrt(5);
-    let TI = .001
+    let Gs = .001
   },
-  40271: (II, RI, sI) => {
-    function WI(II) {
-      return parseInt(II.toString().replace(/\W/g, ""))
+  40301: (ss, ds, xs) => {
+    function fs(ss) {
+      return parseInt(ss.toString().replace(/\W/g, ""))
     }
 
-    function QI(II, RI) {
-      let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
-      return Math.abs(II - RI) <= sI
+    function Bs(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(ss - ds) <= xs
     }
 
-    function TI(II, RI, sI) {
-      let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
-      return II < RI - WI || II > sI + WI
+    function Gs(ss, ds, xs) {
+      let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return ss < ds - fs || ss > xs + fs
     }
 
-    function eI(II, RI) {
-      return II === RI ? II : Math.random() * (RI - II) + II
+    function Ys(ss, ds) {
+      return ss === ds ? ss : Math.random() * (ds - ss) + ss
     }
 
-    function gI(II, RI, sI) {
-      return II + (RI - II) * sI
+    function Xs(ss, ds, xs) {
+      return ss + (ds - ss) * xs
     }
 
-    function MI(II, RI, sI) {
-      let WI = XI(RI - II, 360);
-      return WI > 180 && (WI -= 360), II + WI * cI(sI)
+    function rs(ss, ds, xs) {
+      let fs = Fs(ds - ss, 360);
+      return fs > 180 && (fs -= 360), ss + fs * Ks(xs)
     }
 
-    function OI(II, RI, sI) {
-      let WI;
-      return WI = II != RI ? cI((sI - II) / (RI - II)) : 0, WI
+    function Es(ss, ds, xs) {
+      let fs;
+      return fs = ss != ds ? Ks((xs - ss) / (ds - ss)) : 0, fs
     }
 
-    function lI(II, RI, sI, WI, QI) {
-      const TI = QI * QI,
-        eI = QI * TI;
-      return II * (2 * eI - 3 * TI + 1) + sI * (-2 * eI + 3 * TI) + RI * (eI - 2 * TI + QI) + WI * (eI - TI)
+    function qs(ss, ds, xs, fs, Bs) {
+      const Gs = Bs * Bs,
+        Ys = Bs * Gs;
+      return ss * (2 * Ys - 3 * Gs + 1) + xs * (-2 * Ys + 3 * Gs) + ds * (Ys - 2 * Gs + Bs) + fs * (Ys - Gs)
     }
 
-    function AI(II, RI, sI, WI, QI) {
-      const TI = QI * QI;
-      return 6 * (TI - QI) * II + (3 * TI - 4 * QI + 1) * RI + 6 * (-TI + QI) * sI + (3 * TI - 2 * QI) * WI
+    function Ns(ss, ds, xs, fs, Bs) {
+      const Gs = Bs * Bs;
+      return 6 * (Gs - Bs) * ss + (3 * Gs - 4 * Bs + 1) * ds + 6 * (-Gs + Bs) * xs + (3 * Gs - 2 * Bs) * fs
     }
 
-    function cI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return Math.min(sI, Math.max(RI, II))
+    function Ks(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(xs, Math.max(ds, ss))
     }
 
-    function zI(II) {
-      return II -= 2 * Math.PI * Math.floor((II + Math.PI) / (2 * Math.PI))
+    function ws(ss) {
+      return ss -= 2 * Math.PI * Math.floor((ss + Math.PI) / (2 * Math.PI))
     }
 
-    function JI(II) {
-      const RI = II.toString(16);
-      return II <= 15 ? ("0" + RI).toUpperCase() : RI.toUpperCase()
+    function Ls(ss) {
+      const ds = ss.toString(16);
+      return ss <= 15 ? ("0" + ds).toUpperCase() : ds.toUpperCase()
     }
 
-    function qI(II) {
-      if (Math.log2) return Math.floor(Math.log2(II));
-      if (II < 0) return NaN;
-      if (0 === II) return -1 / 0;
-      let RI = 0;
-      if (II < 1) {
-        for (; II < 1;) RI++, II *= 2;
-        RI = -RI
-      } else if (II > 1)
-        for (; II > 1;) RI++, II = Math.floor(II / 2);
-      return RI
+    function Vs(ss) {
+      if (Math.log2) return Math.floor(Math.log2(ss));
+      if (ss < 0) return NaN;
+      if (0 === ss) return -1 / 0;
+      let ds = 0;
+      if (ss < 1) {
+        for (; ss < 1;) ds++, ss *= 2;
+        ds = -ds
+      } else if (ss > 1)
+        for (; ss > 1;) ds++, ss = Math.floor(ss / 2);
+      return ds
     }
 
-    function XI(II, RI) {
-      return II - Math.floor(II / RI) * RI
+    function Fs(ss, ds) {
+      return ss - Math.floor(ss / ds) * ds
     }
 
-    function wI(II, RI, sI) {
-      return (II - RI) / (sI - RI)
+    function is(ss, ds, xs) {
+      return (ss - ds) / (xs - ds)
     }
 
-    function EI(II, RI, sI) {
-      return II * (sI - RI) + RI
+    function Os(ss, ds, xs) {
+      return ss * (xs - ds) + ds
     }
 
-    function kI(II, RI) {
-      let sI = XI(RI - II, 360);
-      return sI > 180 && (sI -= 360), sI
+    function ps(ss, ds) {
+      let xs = Fs(ds - ss, 360);
+      return xs > 180 && (xs -= 360), xs
     }
 
-    function bI(II, RI) {
-      const sI = XI(II, 2 * RI);
-      return RI - Math.abs(sI - RI)
+    function us(ss, ds) {
+      const xs = Fs(ss, 2 * ds);
+      return ds - Math.abs(xs - ds)
     }
 
-    function xI(II, RI, sI) {
-      let WI = cI(sI);
-      return WI = -2 * WI * WI * WI + 3 * WI * WI, RI * WI + II * (1 - WI)
+    function gs(ss, ds, xs) {
+      let fs = Ks(xs);
+      return fs = -2 * fs * fs * fs + 3 * fs * fs, ds * fs + ss * (1 - fs)
     }
 
-    function SI(II, RI, sI) {
-      let WI;
-      return WI = Math.abs(RI - II) <= sI ? RI : II + Math.sign(RI - II) * sI, WI
+    function es(ss, ds, xs) {
+      let fs;
+      return fs = Math.abs(ds - ss) <= xs ? ds : ss + Math.sign(ds - ss) * xs, fs
     }
 
-    function HI(II, RI, sI) {
-      const WI = kI(II, RI);
-      let QI;
-      return QI = -sI < WI && WI < sI ? RI : SI(II, RI = II + WI, sI), QI
+    function Rs(ss, ds, xs) {
+      const fs = ps(ss, ds);
+      let Bs;
+      return Bs = -xs < fs && fs < xs ? ds : es(ss, ds = ss + fs, xs), Bs
     }
 
-    function pI(II, RI, sI) {
-      return (II - RI) / (sI - RI)
+    function Ss(ss, ds, xs) {
+      return (ss - ds) / (xs - ds)
     }
 
-    function vI(II, RI, sI) {
-      return (sI - RI) * II + RI
+    function bs(ss, ds, xs) {
+      return (xs - ds) * ss + ds
     }
 
-    function KI(II, RI) {
-      const sI = II % RI;
-      return 0 === sI ? RI : KI(RI, sI)
+    function Ws(ss, ds) {
+      const xs = ss % ds;
+      return 0 === xs ? ds : Ws(ds, xs)
     }
-    sI.r(RI), sI.d(RI, {
-      Clamp: () => cI,
-      DeltaAngle: () => kI,
-      Denormalize: () => EI,
-      ExtractAsInt: () => WI,
-      Hermite: () => lI,
-      Hermite1stDerivative: () => AI,
-      HighestCommonFactor: () => KI,
-      ILog2: () => qI,
-      InverseLerp: () => OI,
-      Lerp: () => gI,
-      LerpAngle: () => MI,
-      MoveTowards: () => SI,
-      MoveTowardsAngle: () => HI,
-      Normalize: () => wI,
-      NormalizeRadians: () => zI,
-      OutsideRange: () => TI,
-      PercentToRange: () => vI,
-      PingPong: () => bI,
-      RandomRange: () => eI,
-      RangeToPercent: () => pI,
-      Repeat: () => XI,
-      SmoothStep: () => xI,
-      ToHex: () => JI,
-      WithinEpsilon: () => QI
+    xs.r(ds), xs.d(ds, {
+      Clamp: () => Ks,
+      DeltaAngle: () => ps,
+      Denormalize: () => Os,
+      ExtractAsInt: () => fs,
+      Hermite: () => qs,
+      Hermite1stDerivative: () => Ns,
+      HighestCommonFactor: () => Ws,
+      ILog2: () => Vs,
+      InverseLerp: () => Es,
+      Lerp: () => Xs,
+      LerpAngle: () => rs,
+      MoveTowards: () => es,
+      MoveTowardsAngle: () => Rs,
+      Normalize: () => is,
+      NormalizeRadians: () => ws,
+      OutsideRange: () => Gs,
+      PercentToRange: () => bs,
+      PingPong: () => us,
+      RandomRange: () => Ys,
+      RangeToPercent: () => Ss,
+      Repeat: () => Fs,
+      SmoothStep: () => gs,
+      ToHex: () => Ls,
+      WithinEpsilon: () => Bs
     })
   },
-  40251: (II, RI, sI) => {
-    function WI(II, RI) {
-      const sI = [];
-      for (let WI = 0; WI < II; ++WI) sI.push(RI());
-      return sI
+  40280: (ss, ds, xs) => {
+    function fs(ss, ds) {
+      const xs = [];
+      for (let fs = 0; fs < ss; ++fs) xs.push(ds());
+      return xs
     }
 
-    function QI(II, RI) {
-      return WI(II, RI)
+    function Bs(ss, ds) {
+      return fs(ss, ds)
     }
-    sI.d(RI, {
-      c: () => WI,
-      g: () => QI,
-      h: () => eI
+    xs.d(ds, {
+      c: () => fs,
+      f: () => Bs,
+      i: () => Ys
     });
-    const TI = ["push", "splice", "pop", "shift", "unshift"];
+    const Gs = ["push", "splice", "pop", "shift", "unshift"];
 
-    function eI(II, RI) {
-      const sI = TI.map((sI => function(II, RI, sI) {
-        const WI = II[RI];
-        if ("function" !== typeof WI) return null;
-        const QI = function() {
-          const WI = II.length,
-            TI = QI.previous.apply(II, arguments);
-          return sI(RI, WI), TI
+    function Ys(ss, ds) {
+      const xs = Gs.map((xs => function(ss, ds, xs) {
+        const fs = ss[ds];
+        if ("function" !== typeof fs) return null;
+        const Bs = function() {
+          const fs = ss.length,
+            Gs = Bs.previous.apply(ss, arguments);
+          return xs(ds, fs), Gs
         };
-        return WI.next = QI, QI.previous = WI, II[RI] = QI, () => {
-          const sI = QI.previous;
-          if (!sI) return;
-          const WI = QI.next;
-          WI ? (sI.next = WI, WI.previous = sI) : (sI.next = void 0, II[RI] = sI), QI.next = void 0, QI.previous = void 0
+        return fs.next = Bs, Bs.previous = fs, ss[ds] = Bs, () => {
+          const xs = Bs.previous;
+          if (!xs) return;
+          const fs = Bs.next;
+          fs ? (xs.next = fs, fs.previous = xs) : (xs.next = void 0, ss[ds] = xs), Bs.next = void 0, Bs.previous = void 0
         }
-      }(II, sI, RI)));
+      }(ss, xs, ds)));
       return () => {
-        for (const II of sI) II?.()
+        for (const ss of xs) ss?.()
       }
     }
   },
-  40277: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => TI,
-      e: () => QI
+  40317: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Gs,
+      e: () => Bs
     });
-    const WI = {};
+    const fs = {};
 
-    function QI(II, RI) {
-      WI[II] = RI
+    function Bs(ss, ds) {
+      fs[ss] = ds
     }
 
-    function TI(II) {
-      return WI[II]
+    function Gs(ss) {
+      return fs[ss]
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

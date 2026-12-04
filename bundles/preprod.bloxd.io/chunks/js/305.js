@@ -1,75 +1,76 @@
 export const id = 305;
 export const ids = [305];
 export const modules = {
-  42022: (II, RI, sI) => {
-    var WI = {
-      "./cape_cow_cream.png": 30197,
-      "./cape_cow_normal.png": 30203,
-      "./cape_creator_level1.png": 30211,
-      "./cape_creator_level2.png": 30220,
-      "./cape_creator_level3.png": 30224,
-      "./cape_none.png": 30232,
-      "./cape_pig.png": 30241,
-      "./cape_sheep.png": 30247,
-      "./cape_super.png": 30253,
-      "./cape_super_inverted.png": 30256,
-      "./cape_youtuber.png": 30263
+  42123: (ss, ds, xs) => {
+    var fs = {
+      "./cape_cow_cream.png": 30016,
+      "./cape_cow_normal.png": 30022,
+      "./cape_creator_level1.png": 30030,
+      "./cape_creator_level2.png": 30038,
+      "./cape_creator_level3.png": 30043,
+      "./cape_gift.png": 30047,
+      "./cape_none.png": 30053,
+      "./cape_pig.png": 30056,
+      "./cape_sheep.png": 30061,
+      "./cape_super.png": 30063,
+      "./cape_super_inverted.png": 30067,
+      "./cape_youtuber.png": 30071
     };
 
-    function QI(II) {
-      var RI = TI(II);
-      return sI(RI)
+    function Bs(ss) {
+      var ds = Gs(ss);
+      return xs(ds)
     }
 
-    function TI(II) {
-      if (!sI.o(WI, II)) {
-        var RI = new Error("Cannot find module '" + II + "'");
-        throw RI.code = "MODULE_NOT_FOUND", RI
+    function Gs(ss) {
+      if (!xs.o(fs, ss)) {
+        var ds = new Error("Cannot find module '" + ss + "'");
+        throw ds.code = "MODULE_NOT_FOUND", ds
       }
-      return WI[II]
+      return fs[ss]
     }
-    QI.keys = function() {
-      return Object.keys(WI)
-    }, QI.resolve = TI, II.exports = QI, QI.id = 42022
+    Bs.keys = function() {
+      return Object.keys(fs)
+    }, Bs.resolve = Gs, ss.exports = Bs, Bs.id = 42123
   },
-  42382: (II, RI, sI) => {
-    function WI(II) {
-      return void 0 === II ? void 0 : [II[0], II[1], II[2]]
+  42491: (ss, ds, xs) => {
+    function fs(ss) {
+      return void 0 === ss ? void 0 : [ss[0], ss[1], ss[2]]
     }
 
-    function QI(II) {
-      const RI = II.particles;
+    function Bs(ss) {
+      const ds = ss.particles;
       return {
         opts: {
-          texture: RI.texture,
-          capacity: RI.capacity,
-          minLifeTime: RI.minLifeTime,
-          maxLifeTime: RI.maxLifeTime,
-          minSize: RI.minSize,
-          maxSize: RI.maxSize,
-          minEmitPower: RI.minEmitPower,
-          maxEmitPower: RI.maxEmitPower,
-          emitRate: RI.emitRate,
-          gravity: WI(RI.gravity),
-          dir1: WI(RI.dir1),
-          dir2: WI(RI.dir2),
-          colorGradients: RI.colorGradients,
-          blendMode: RI.blendMode
+          texture: ds.texture,
+          capacity: ds.capacity,
+          minLifeTime: ds.minLifeTime,
+          maxLifeTime: ds.maxLifeTime,
+          minSize: ds.minSize,
+          maxSize: ds.maxSize,
+          minEmitPower: ds.minEmitPower,
+          maxEmitPower: ds.maxEmitPower,
+          emitRate: ds.emitRate,
+          gravity: fs(ds.gravity),
+          dir1: fs(ds.dir1),
+          dir2: fs(ds.dir2),
+          colorGradients: ds.colorGradients,
+          blendMode: ds.blendMode
         },
-        half: [RI.width / 2, RI.height / 2, RI.depth / 2]
+        half: [ds.width / 2, ds.height / 2, ds.depth / 2]
       }
     }
-    sI.d(RI, {
-      d: () => QI
+    xs.d(ds, {
+      d: () => Bs
     })
   },
-  42380: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => QI,
-      h: () => WI
+  42485: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Bs,
+      f: () => fs
     });
-    const WI = 130,
-      QI = {
+    const fs = 130,
+      Bs = {
         hat: {
           hat_0_0: 141,
           hat_0_1: 141,
@@ -178,7 +179,8 @@ export const modules = {
           hat_34: 153,
           hat_35: 151,
           hat_36: 170,
-          hat_37: 151
+          hat_37: 151,
+          hat_38: 168
         },
         head: {
           head_10_0: 139,
@@ -218,611 +220,633 @@ export const modules = {
         }
       }
   },
-  42349: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => TI,
-      g: () => OI,
-      i: () => MI,
-      m: () => eI
+  42455: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Gs,
+      d: () => Es,
+      g: () => rs,
+      k: () => Ys
     });
-    var WI = sI(252);
-    const QI = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
-      TI = "PetRoot";
-    let eI = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      gI = QI;
+    var fs = xs(139);
+    const Bs = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
+      Gs = "PetRoot";
+    let Ys = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      Xs = Bs;
     new Map, new Map;
 
-    function MI(II) {
-      var RI;
-      return null !== (RI = (0, WI.c)(eI, II)) && void 0 !== RI ? RI : null
+    function rs(ss) {
+      var ds;
+      return null !== (ds = (0, fs.b)(Ys, ss)) && void 0 !== ds ? ds : null
     }
 
-    function OI(II) {
-      var RI;
-      return null !== (RI = (0, WI.c)(gI, II)) && void 0 !== RI ? RI : null
+    function Es(ss) {
+      var ds;
+      return null !== (ds = (0, fs.b)(Xs, ss)) && void 0 !== ds ? ds : null
     }
   },
-  42373: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => gI,
-      h: () => OI,
-      j: () => MI,
-      l: () => AI
+  42483: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Xs,
+      g: () => Es,
+      h: () => rs,
+      j: () => Ns
     });
-    var WI = sI(252),
-      QI = sI(3506),
-      TI = sI(42380);
-    const eI = ["hat", "head"];
-    class gI {
+    var fs = xs(139),
+      Bs = xs(3499),
+      Gs = xs(42485);
+    const Ys = ["hat", "head"];
+    class Xs {
       constructor() {
-        this.pose = {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = ss, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
+          moving: !1,
           clip: void 0
-        }, this.qX = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0
+        }, this.RL = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(II) {
-        var RI;
+      step(ss) {
+        var ds;
         const {
-          feet: sI,
-          heading: WI,
-          tuning: QI
-        } = II, TI = Math.min(Math.max(II.dt, 0), .1), {
-          pose: eI,
-          qX: gI,
-          target: OI
+          feet: xs,
+          heading: fs,
+          tuning: Bs
+        } = ss, Gs = Math.min(Math.max(ss.dt, 0), .1), {
+          pose: Ys,
+          RL: Xs,
+          target: Es
         } = this;
-        if (this.started && TI > 0) {
-          const II = Math.hypot(sI[0] - this.lastFeet[0], sI[1] - this.lastFeet[1], sI[2] - this.lastFeet[2]);
-          this.speed += (II / TI - this.speed) * Math.min(TI / .15, 1)
+        if (this.started && Gs > 0) {
+          const ss = Math.hypot(xs[0] - this.lastFeet[0], xs[1] - this.lastFeet[1], xs[2] - this.lastFeet[2]);
+          this.speed += (ss / Gs - this.speed) * Math.min(Gs / .15, 1)
         }
-        this.lastFeet[0] = sI[0], this.lastFeet[1] = sI[1], this.lastFeet[2] = sI[2], this.stillS = this.speed > .3 ? 0 : this.stillS + TI;
-        const lI = this.stillS >= .6 ? "perched" : "flying";
-        "flying" === lI && "perched" === eI.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += TI, eI.mode = lI;
-        const cI = Math.sin(WI),
-          zI = Math.cos(WI);
-        "perched" === lI ? (AI(OI, sI, QI.perchOffset, cI, zI), OI[1] += II.headTopY - sI[1]) : (AI(OI, sI, QI.followOffset, cI, zI), OI[1] += MI(QI, II.timeS));
+        this.lastFeet[0] = xs[0], this.lastFeet[1] = xs[1], this.lastFeet[2] = xs[2];
+        const qs = this.speed > .3;
+        this.stillS = qs ? 0 : this.stillS + Gs;
+        const Ks = this.stillS >= .6 && !this.tricking(Bs) ? "perched" : "flying";
+        "flying" === Ks && "perched" === Ys.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Gs, this.stepTrick(Bs, "flying" === Ks && qs && this.sinceTakeOffS >= .4, Gs), Ys.mode = Ks, Ys.moving = qs;
+        const ws = Math.sin(fs),
+          Ls = Math.cos(fs);
+        "perched" === Ks ? (Ns(Es, xs, Bs.perchOffset, ws, Ls), Es[1] += ss.headTopY - xs[1]) : (Ns(Es, xs, Bs.followOffset, ws, Ls), Es[1] += rs(Bs, ss.timeS));
         const {
-          pos: JI
-        } = eI, qI = Math.hypot(OI[0] - JI[0], OI[1] - JI[1], OI[2] - JI[2]);
-        if (!this.started || qI > 8 || "perched" === lI && (this.perchLocked || qI < .05)) this.perchLocked = this.started && "perched" === lI, JI[0] = OI[0], JI[1] = OI[1], JI[2] = OI[2], gI[0] = gI[1] = gI[2] = 0;
+          pos: Vs
+        } = Ys, Fs = Math.hypot(Es[0] - Vs[0], Es[1] - Vs[1], Es[2] - Vs[2]);
+        if (!this.started || Fs > 8 || "perched" === Ks && (this.perchLocked || Fs < .05)) this.perchLocked = this.started && "perched" === Ks, Vs[0] = Es[0], Vs[1] = Es[1], Vs[2] = Es[2], Xs[0] = Xs[1] = Xs[2] = 0;
         else {
-          const II = QI.followStiffness;
-          for (let RI = 0; RI < 3; RI++) gI[RI] += (II * II * (OI[RI] - JI[RI]) - 2 * II * gI[RI]) * TI, JI[RI] += gI[RI] * TI
+          const ss = Bs.followStiffness;
+          for (let ds = 0; ds < 3; ds++) Xs[ds] += (ss * ss * (Es[ds] - Vs[ds]) - 2 * ss * Xs[ds]) * Gs, Vs[ds] += Xs[ds] * Gs
         }
-        const XI = WI + QI.yawOffset;
-        var wI;
-        return this.started ? eI.yaw += ((wI = XI - eI.yaw) - 2 * Math.PI * Math.round(wI / (2 * Math.PI))) * Math.min(8 * TI, 1) : eI.yaw = XI, this.started = !0, eI.seated = "perched" === lI && this.perchLocked, eI.clip = null === (RI = QI.clips) || void 0 === RI ? void 0 : RI[this.ZI(lI)], eI
+        const is = fs + Bs.yawOffset;
+        var Os;
+        return this.started ? Ys.yaw += ((Os = is - Ys.yaw) - 2 * Math.PI * Math.round(Os / (2 * Math.PI))) * Math.min(8 * Gs, 1) : Ys.yaw = is, this.started = !0, Ys.seated = "perched" === Ks && this.perchLocked, Ys.clip = null === (ds = Bs.clips) || void 0 === ds ? void 0 : ds[this.iJ(Ks, Bs)], Ys
       }
       reset() {
-        this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.pose.mode = "flying", this.pose.seated = !1
+        this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      ZI(II) {
-        return "perched" === II ? this.perchLocked ? "perch" : "land" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      tricking(ss) {
+        return void 0 !== ss.trick && this.trickS < ss.trick.lengthS
+      }
+      stepTrick(ss, ds, xs) {
+        var fs;
+        this.trickS += xs;
+        const {
+          trick: Bs
+        } = ss;
+        Bs && void 0 !== (null === (fs = ss.clips) || void 0 === fs ? void 0 : fs.trick) && ds && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Bs)), this.untilTrickS -= xs, this.untilTrickS <= 0 && !this.tricking(ss) && (this.trickS = 0, this.untilTrickS = this.trickGap(Bs)))
+      }
+      trickGap(ss) {
+        let {
+          minGapS: ds,
+          maxGapS: xs
+        } = ss;
+        return ds + (xs - ds) * this.random()
+      }
+      iJ(ss, ds) {
+        return "perched" === ss ? this.perchLocked ? "perch" : "land" : this.tricking(ds) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function MI(II, RI) {
-      return II.bobAmplitude * Math.sin(2 * Math.PI * II.bobHz * RI)
+    function rs(ss, ds) {
+      return ss.bobAmplitude * Math.sin(2 * Math.PI * ss.bobHz * ds)
     }
 
-    function OI(II, RI) {
-      let sI = TI.h;
-      for (const gI of eI) {
-        const eI = II[gI];
-        if (void 0 === eI) continue;
-        const MI = (0, WI.c)(TI.e[gI], eI);
-        void 0 !== MI && MI > sI && !lI((0, WI.c)(QI.f[gI], eI), RI) && (sI = MI)
+    function Es(ss, ds) {
+      let xs = Gs.f;
+      for (const Xs of Ys) {
+        const Ys = ss[Xs];
+        if (void 0 === Ys) continue;
+        const rs = (0, fs.b)(Gs.c[Xs], Ys);
+        void 0 !== rs && rs > xs && !qs((0, fs.b)(Bs.f[Xs], Ys), ds) && (xs = rs)
       }
-      return (sI - TI.h) / 64
+      return (xs - Gs.f) / 64
     }
 
-    function lI(II, RI) {
-      var sI;
-      const WI = null !== (sI = null === II || void 0 === II ? void 0 : II.attachments) && void 0 !== sI ? sI : [];
-      return WI.length > 0 && WI.every((II => {
-        var sI, WI;
-        return null !== (sI = null === (WI = II.hideOnArmourPartsEquip) || void 0 === WI ? void 0 : WI.some(RI)) && void 0 !== sI && sI
+    function qs(ss, ds) {
+      var xs;
+      const fs = null !== (xs = null === ss || void 0 === ss ? void 0 : ss.attachments) && void 0 !== xs ? xs : [];
+      return fs.length > 0 && fs.every((ss => {
+        var xs, fs;
+        return null !== (xs = null === (fs = ss.hideOnArmourPartsEquip) || void 0 === fs ? void 0 : fs.some(ds)) && void 0 !== xs && xs
       }))
     }
 
-    function AI(II, RI, sI, WI, QI) {
-      const [TI, eI, gI] = sI;
-      II[0] = RI[0] + TI * QI + gI * WI, II[1] = RI[1] + eI, II[2] = RI[2] - TI * WI + gI * QI
+    function Ns(ss, ds, xs, fs, Bs) {
+      const [Gs, Ys, Xs] = xs;
+      ss[0] = ds[0] + Gs * Bs + Xs * fs, ss[1] = ds[1] + Ys, ss[2] = ds[2] - Gs * fs + Xs * Bs
     }
   },
-  42093: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => eI
+  42189: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys
     });
-    var WI = sI(437),
-      QI = sI.n(WI);
-    const TI = [0, 0, 0];
+    var fs = xs(467),
+      Bs = xs.n(fs);
+    const Gs = [0, 0, 0];
 
-    function eI(II, RI, sI, WI, eI, gI) {
-      const MI = WI ? II.cameraRotationOffset : QI().ZERO;
-      QI().set(TI, eI[0], eI[1], 0), QI().QX(TI, TI, QI().ZERO, II.XA + II.OX[2] + MI[2]), QI().sX(TI, TI, QI().ZERO, sI + II.OX[0] + MI[0]), QI().WX(TI, TI, QI().ZERO, RI + II.OX[1] + MI[1]), QI().add(gI, gI, TI)
+    function Ys(ss, ds, xs, fs, Ys, Xs) {
+      const rs = fs ? ss.cameraRotationOffset : Bs().ZERO;
+      Bs().set(Gs, Ys[0], Ys[1], 0), Bs().KL(Gs, Gs, Bs().ZERO, ss.gE + ss.iL[2] + rs[2]), Bs().qL(Gs, Gs, Bs().ZERO, xs + ss.iL[0] + rs[0]), Bs().NL(Gs, Gs, Bs().ZERO, ds + ss.iL[1] + rs[1]), Bs().add(Xs, Xs, Gs)
     }
   },
-  42358: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => TI
+  42457: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs
     });
-    var WI = sI(40238),
-      QI = sI(41040);
+    var fs = xs(40271),
+      Bs = xs(41102);
 
-    function TI(II, RI) {
-      var sI;
-      II.blendMode = RI.blendMode, II.minLifeTime = RI.minLifeTime, II.maxLifeTime = RI.maxLifeTime, II.minSize = RI.minSize, II.maxSize = RI.maxSize, II.minEmitPower = RI.minEmitPower, II.maxEmitPower = RI.maxEmitPower;
-      const TI = null !== (sI = RI.gravity) && void 0 !== sI ? sI : [0, 0, 0];
-      II.gravity = new WI.VJ(TI[0], TI[1], TI[2]);
-      for (const WI of RI.colorGradients) II.addColorGradient(WI.timeFraction, (0, QI.k)(WI.minColor), WI.maxColor ? (0, QI.k)(WI.maxColor) : void 0)
+    function Gs(ss, ds) {
+      var xs;
+      ss.blendMode = ds.blendMode, ss.minLifeTime = ds.minLifeTime, ss.maxLifeTime = ds.maxLifeTime, ss.minSize = ds.minSize, ss.maxSize = ds.maxSize, ss.minEmitPower = ds.minEmitPower, ss.maxEmitPower = ds.maxEmitPower;
+      const Gs = null !== (xs = ds.gravity) && void 0 !== xs ? xs : [0, 0, 0];
+      ss.gravity = new fs.kK(Gs[0], Gs[1], Gs[2]);
+      for (const fs of ds.colorGradients) ss.addColorGradient(fs.timeFraction, (0, Bs.h)(fs.minColor), fs.maxColor ? (0, Bs.h)(fs.maxColor) : void 0)
     }
   },
-  41954: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => bI,
-      f: () => HI,
-      g: () => SI,
-      j: () => vI,
-      m: () => KI,
-      q: () => kI
+  42052: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => us,
+      g: () => Rs,
+      j: () => es,
+      k: () => bs,
+      o: () => Ws,
+      q: () => ps
     });
-    var WI = sI(406),
-      QI = sI(41973),
-      TI = sI(4486),
-      eI = sI(4493),
-      gI = sI(41960),
-      MI = sI(41966),
-      OI = sI(30),
-      lI = sI(133),
-      AI = sI(4649),
-      cI = sI(117),
-      zI = sI(155),
-      JI = sI(43),
-      qI = sI(389),
-      XI = sI(5513),
-      wI = sI(145);
-    const EI = {
+    var fs = xs(447),
+      Bs = xs(42069),
+      Gs = xs(4478),
+      Ys = xs(4483),
+      Xs = xs(42059),
+      rs = xs(42067),
+      Es = xs(16),
+      qs = xs(131),
+      Ns = xs(4630),
+      Ks = xs(117),
+      ws = xs(801),
+      Ls = xs(31),
+      Vs = xs(970),
+      Fs = xs(5436),
+      is = xs(791);
+    const Os = {
       no_adapter: "start_no_adapter",
       device: "device_failed"
     };
 
-    function kI(II) {
-      var RI;
-      const sI = null !== (RI = lI.currentUrl.getSearchParam(II)) && void 0 !== RI ? RI : JI.j.getItem(II);
-      return null === sI || void 0 === sI || "" === sI ? null : "0" !== sI && "false" !== sI && !1 !== sI && 0 !== sI
+    function ps(ss) {
+      var ds;
+      const xs = null !== (ds = qs.currentUrl.getSearchParam(ss)) && void 0 !== ds ? ds : Ls.i.getItem(ss);
+      return null === xs || void 0 === xs || "" === xs ? null : "0" !== xs && "false" !== xs && !1 !== xs && 0 !== xs
     }
-    async function bI(II, RI) {
-      (0, TI.y)(null);
-      const sI = (0, eI.p)((0, eI.m)(RI.useWebGpu, !0));
-      (0, cI.setWebGpuRequested)("lite" === sI.requested && (0, cI.getWebGpuSupported)());
-      const gI = (0, eI.i)(sI.source);
-      null !== gI && console.info(`Renderer: ${sI.requested} from ${gI}`), null !== sI.fallbackReason && console.warn(`Renderer: ${sI.fallbackReason}`);
-      let lI = sI.fallbackReason;
-      if ("webgl2" !== sI.choice) {
-        const gI = await async function(II, RI, sI, eI) {
-          const gI = await (0, cI.probeWebGpuAdapter)();
-          if ("usable" !== gI) return (0, cI.setWebGpuFallbackReason)(gI), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
-          if (sI && !0 !== JI.j.getItem(WI.Dc)) {
-            if (!0 === JI.j.getItem(wI.S)) return (0, cI.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), wI.g;
-            if (!RI.packForcesWebGpu && !0 === JI.j.getItem(wI.M)) return (0, cI.setWebGpuFallbackReason)(wI.c), console.info("The WebGPU adapter is a ChromeOS Intel gen-11 GPU, whose WebGPU can flash, rendering with WebGL."), wI.d;
-            if (await (0, qI.o)(), (0, qI.d)()) return (0, cI.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), qI.b
+    async function us(ss, ds) {
+      (0, Gs.A)(null);
+      const xs = (0, Ys.o)((0, Ys.m)(ds.useWebGpu, !0));
+      (0, Ks.setWebGpuRequested)("lite" === xs.requested && (0, Ks.getWebGpuSupported)());
+      const Xs = (0, Ys.f)(xs.source);
+      null !== Xs && console.info(`Renderer: ${xs.requested} from ${Xs}`), null !== xs.fallbackReason && console.warn(`Renderer: ${xs.fallbackReason}`);
+      let qs = xs.fallbackReason;
+      if ("webgl2" !== xs.choice) {
+        const Xs = await async function(ss, ds, xs, Ys) {
+          const Xs = await (0, Ks.probeWebGpuAdapter)();
+          if ("usable" !== Xs) return (0, Ks.setWebGpuFallbackReason)(Xs), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
+          if (xs && !0 !== Ls.i.getItem(fs.Kc)) {
+            if (!0 === Ls.i.getItem(is.V)) return (0, Ks.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), is.m;
+            if (!ds.packForcesWebGpu && !0 === Ls.i.getItem(is.N)) return (0, Ks.setWebGpuFallbackReason)(is.e), console.info("The WebGPU adapter is a ChromeOS Intel gen-11 GPU, whose WebGPU can flash, rendering with WebGL."), is.i;
+            if (await (0, Vs.i)(), (0, Vs.d)()) return (0, Ks.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), Vs.b
           }
-          let lI = "load_failed";
+          let qs = "load_failed";
           try {
             const {
-              create: sI
-            } = await (0, TI.o)(eI).load();
-            lI = "start_failed";
-            const WI = OI.b.antiAliasingOnWebGpuAdapter((0, zI.j)()),
-              QI = (0, MI.i)(II),
-              gI = (0, MI.e)(QI, {
-                size: II => (0, AI.j)(QI, II)
+              create: xs
+            } = await (0, Gs.q)(Ys).load();
+            qs = "start_failed";
+            const fs = Es.c.antiAliasingOnWebGpuAdapter((0, ws.m)()),
+              Bs = (0, rs.f)(ss),
+              Xs = (0, rs.d)(Bs, {
+                size: ss => (0, Ns.i)(Bs, ss)
               });
-            return await sI(II, {
-              xY: WI,
-              sceneDepth: RI.sceneDepth,
-              sunShadow: RI.sunShadow,
-              bufferSize: gI
+            return await xs(ss, {
+              i4: fs,
+              sceneDepth: ds.sceneDepth,
+              sunShadow: ds.sunShadow,
+              bufferSize: Xs
             })
-          } catch (XI) {
-            const II = (0, QI.c)(XI);
-            (0, cI.setWebGpuFallbackReason)(II ? EI[II] : lI);
-            const RI = null === XI || void 0 === XI ? void 0 : XI.fallbackReason;
-            return "string" === typeof RI ? (console.warn(`Lite could not start, falling back to WebGL: ${String(XI)}`), RI) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", XI), "it failed to start (see the console)")
+          } catch (Fs) {
+            const ss = (0, Bs.b)(Fs);
+            (0, Ks.setWebGpuFallbackReason)(ss ? Os[ss] : qs);
+            const ds = null === Fs || void 0 === Fs ? void 0 : Fs.fallbackReason;
+            return "string" === typeof ds ? (console.warn(`Lite could not start, falling back to WebGL: ${String(Fs)}`), ds) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", Fs), "it failed to start (see the console)")
           }
-        }(II, RI, "setting" === sI.source, sI.choice);
-        if ("lite" === sI.choice && JI.j.setItem(wI.D, "string" === typeof gI), "string" !== typeof gI) return OI.b.followGameGpu((0, zI.j)(), gI.sampleCount > 1), (0, cI.setWebGpuFallbackReason)("none"), (0, eI.q)(sI), (0, TI.y)(gI), {
-          lite: gI
+        }(ss, ds, "setting" === xs.source, xs.choice);
+        if ("lite" === xs.choice && Ls.i.setItem(is.G, "string" === typeof Xs), "string" !== typeof Xs) return Es.c.followGameGpu((0, ws.m)(), Xs.sampleCount > 1), (0, Ks.setWebGpuFallbackReason)("none"), (0, Ys.r)(xs), (0, Gs.A)(Xs), {
+          lite: Xs
         };
-        lI = (0, eI.e)(sI.choice, [gI]), II.replaceWith(II.cloneNode(!1))
-      } else "lite" === sI.requested ? (0, cI.setWebGpuFallbackReason)("load_failed") : "default" === sI.source && RI.webGpuDefaultOffReason ? (0, cI.setWebGpuFallbackReason)(RI.webGpuDefaultOffReason) : (0, cI.setWebGpuFallbackReason)("not_requested");
-      return (0, eI.q)({
-        ...sI,
+        qs = (0, Ys.e)(xs.choice, [Xs]), ss.replaceWith(ss.cloneNode(!1))
+      } else "lite" === xs.requested ? (0, Ks.setWebGpuFallbackReason)("load_failed") : "default" === xs.source && ds.webGpuDefaultOffReason ? (0, Ks.setWebGpuFallbackReason)(ds.webGpuDefaultOffReason) : (0, Ks.setWebGpuFallbackReason)("not_requested");
+      return (0, Ys.r)({
+        ...xs,
         choice: "webgl2",
-        fallbackReason: lI
-      }), OI.b.followGameGpu(null), {
+        fallbackReason: qs
+      }), Es.c.followGameGpu(null), {
         lite: null
       }
     }
 
-    function xI() {
-      return Promise.all([sI.e(316), sI.e(317), sI.e(314), sI.e(324), sI.e(318), sI.e(323), sI.e(321), sI.e(313), sI.e(326), sI.e(341), sI.e(325), sI.e(319), sI.e(320), sI.e(303), sI.e(0)]).then((() => sI(56450)))
+    function gs() {
+      return Promise.all([xs.e(316), xs.e(317), xs.e(314), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(326), xs.e(341), xs.e(325), xs.e(319), xs.e(320), xs.e(303), xs.e(0)]).then((() => xs(56452)))
     }
-    async function SI() {
-      return (await xI()).createSceneParticleSystem
+    async function es() {
+      return (await gs()).createSceneParticleSystem
     }
-    async function HI() {
-      Promise.all([sI.e(316), sI.e(657)]).then((() => sI(56530))).then((II => {
-        II.installImageBitmapTextureLoader()
+    async function Rs() {
+      Promise.all([xs.e(316), xs.e(657)]).then((() => xs(56540))).then((ss => {
+        ss.installImageBitmapTextureLoader()
       })).catch((() => {}));
-      const [II, RI] = await Promise.all([xI(), Promise.all([sI.e(316), sI.e(317), sI.e(314), sI.e(324), sI.e(318), sI.e(323), sI.e(321), sI.e(313), sI.e(326), sI.e(341), sI.e(325), sI.e(319), sI.e(320), sI.e(303), sI.e(0)]).then((() => sI(56541))), Promise.all([sI.e(316), sI.e(317), sI.e(314), sI.e(324), sI.e(318), sI.e(323), sI.e(321), sI.e(313), sI.e(326), sI.e(341), sI.e(325), sI.e(319), sI.e(320), sI.e(303), sI.e(0)]).then((() => sI(44734)))]);
-      return (0, gI.e)(RI.SkyMaterial), II.default
+      const [ss, ds] = await Promise.all([gs(), Promise.all([xs.e(316), xs.e(317), xs.e(314), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(326), xs.e(341), xs.e(325), xs.e(319), xs.e(320), xs.e(303), xs.e(0)]).then((() => xs(56554))), Promise.all([xs.e(316), xs.e(317), xs.e(314), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(326), xs.e(341), xs.e(325), xs.e(319), xs.e(320), xs.e(303), xs.e(0)]).then((() => xs(44847)))]);
+      return (0, Xs.h)(ds.SkyMaterial), ss.default
     }
 
-    function pI(II) {
-      return "lite" === (0, eI.p)((0, eI.m)(II, !1)).choice && (0, cI.getWebGpuSupported)() && !JI.j.getItem(wI.D)
+    function Ss(ss) {
+      return "lite" === (0, Ys.o)((0, Ys.m)(ss, !1)).choice && (0, Ks.getWebGpuSupported)() && !Ls.i.getItem(is.G)
     }
 
-    function vI(II) {
-      pI(II) || HI().catch((II => {
-        console.warn("Failed to prefetch noa's Babylon backend.", II)
+    function bs(ss) {
+      Ss(ss) || Rs().catch((ss => {
+        console.warn("Failed to prefetch noa's Babylon backend.", ss)
       }))
     }
 
-    function KI(II) {
-      (0, XI.g)((() => {
-        pI(II) ? (0, TI.l)().load().catch((II => {
-          console.warn("Failed to prefetch the Lite renderer.", II)
-        })) : vI(II)
+    function Ws(ss) {
+      (0, Fs.h)((() => {
+        Ss(ss) ? (0, Gs.m)().load().catch((ss => {
+          console.warn("Failed to prefetch the Lite renderer.", ss)
+        })) : bs(ss)
       }))
     }
   },
-  41966: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => gI,
-      i: () => eI
+  42067: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Xs,
+      f: () => Ys
     });
-    var WI = sI(30),
-      QI = sI(36521),
-      TI = sI(4649);
+    var fs = xs(16),
+      Bs = xs(36572),
+      Gs = xs(4630);
 
-    function eI(II) {
-      var RI;
-      return null !== (RI = II.parentElement) && void 0 !== RI ? RI : II
+    function Ys(ss) {
+      var ds;
+      return null !== (ds = ss.parentElement) && void 0 !== ds ? ds : ss
     }
 
-    function gI(II, RI) {
-      if (II.clientWidth <= 0 || II.clientHeight <= 0 || QI.d.isHeld()) return null;
-      const sI = (0, TI.l)(),
-        [eI, gI] = RI.size(sI);
-      return (0, TI.q)(eI, gI, sI, WI.b.get("clientEscMenuOptions").pixelScale)
+    function Xs(ss, ds) {
+      if (ss.clientWidth <= 0 || ss.clientHeight <= 0 || Bs.d.isHeld()) return null;
+      const xs = (0, Gs.j)(),
+        [Ys, Xs] = ds.size(xs);
+      return (0, Gs.m)(Ys, Xs, xs, fs.c.get("clientEscMenuOptions").pixelScale)
     }
   },
-  42109: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => WI,
-      f: () => QI
+  42198: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs,
+      i: () => Bs
     });
-    const WI = 2.2;
+    const fs = 2.2;
 
-    function QI(II) {
-      let RI = 0;
-      return II > 5 && (RI = .12 * Math.min(II - 5, 15), II > 20 && (RI += .01 * (II - 20))), 1.4 + RI
+    function Bs(ss) {
+      let ds = 0;
+      return ss > 5 && (ds = .12 * Math.min(ss - 5, 15), ss > 20 && (ds += .01 * (ss - 20))), 1.4 + ds
     }
   },
-  42091: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => gI,
-      c: () => MI,
-      f: () => eI,
-      j: () => XI,
-      n: () => JI,
-      o: () => OI,
-      s: () => AI,
-      v: () => lI,
-      z: () => qI
+  42182: (ss, ds, xs) => {
+    xs.d(ds, {
+      A: () => Ns,
+      D: () => qs,
+      G: () => Vs,
+      e: () => Xs,
+      i: () => rs,
+      m: () => Ys,
+      p: () => Fs,
+      s: () => Ls,
+      w: () => Es
     });
-    var WI = sI(40238),
-      QI = sI(40521),
-      TI = sI(42093);
-    const eI = 0,
-      gI = 1,
-      MI = 18;
+    var fs = xs(40271),
+      Bs = xs(40546),
+      Gs = xs(42189);
+    const Ys = 0,
+      Xs = 1,
+      rs = 18;
 
-    function OI(II) {
-      return !1 !== II && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
+    function Es(ss) {
+      return !1 !== ss && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
     }
 
-    function lI(II, RI) {
-      return null !== II && void 0 !== II ? II : RI
+    function qs(ss, ds) {
+      return null !== ss && void 0 !== ss ? ss : ds
     }
 
-    function AI(II, RI, sI) {
-      return RI && !sI ? Math.max(1, II / MI) : 1
+    function Ns(ss, ds, xs) {
+      return ds && !xs ? Math.max(1, ss / rs) : 1
     }
-    const cI = new WeakMap,
-      zI = [0, 0, 0];
+    const Ks = new WeakMap,
+      ws = [0, 0, 0];
 
-    function JI(II) {
-      const RI = II.camera,
-        sI = Math.min(RI.SII, RI.ZII),
-        WI = 0 !== sI ? RI.DII() : II.zK.bII(RI.EII).BII,
-        QI = sI * II.bloxd.fII(II.pU),
-        eI = RI.PII();
-      for (let TI = 0; TI < 3; TI++) zI[TI] = WI[TI] - eI[TI] * QI;
-      return (0, TI.c)(RI, RI.heading, RI.pitch, 0 !== sI, II.dA.TRI().eRI, zI), zI
+    function Ls(ss) {
+      const ds = ss.camera,
+        xs = Math.min(ds.Rjs, ds.Ajs),
+        fs = 0 !== xs ? ds.kjs() : ss.uH.gjs(ds.pjs).Pjs,
+        Bs = xs * ss.bloxd.hjs(ss.I5),
+        Ys = ds.Yds();
+      for (let Gs = 0; Gs < 3; Gs++) ws[Gs] = fs[Gs] - Ys[Gs] * Bs;
+      return (0, Gs.d)(ds, ds.heading, ds.pitch, 0 !== xs, ss.CE.Lds().Vds, ws), ws
     }
 
-    function qI(II, RI, sI, QI) {
-      const TI = II.zK.MQI(sI),
-        eI = TI.offset;
-      eI[0] = eI[1] = eI[2] = 0;
-      const gI = II.zK.MQI(RI);
-      if (QI || !gI || !TI.mesh.isEnabled() || !TI.mesh.isVisible) return 1;
-      const MI = II.zK.bII(sI).BII,
-        OI = JI(II),
-        lI = II.camera.PII(),
-        AI = OI[0] - MI[0],
-        zI = OI[1] - MI[1],
-        qI = OI[2] - MI[2];
-      if (-(lI[0] * AI + lI[1] * zI + lI[2] * qI) <= 0 || Math.hypot(AI, zI, qI) < .1) return 1;
-      const XI = II.dA.rU().getFrameId();
-      let wI = cI.get(gI);
-      if (wI || (wI = {
+    function Vs(ss, ds, xs, Bs) {
+      const Gs = ss.uH.RJs(xs),
+        Ys = Gs.offset;
+      Ys[0] = Ys[1] = Ys[2] = 0;
+      const Xs = ss.uH.RJs(ds);
+      if (Bs || !Xs || !Gs.mesh.isEnabled() || !Gs.mesh.isVisible) return 1;
+      const rs = ss.uH.gjs(xs).Pjs,
+        Es = Ls(ss),
+        qs = ss.camera.Yds(),
+        Ns = Es[0] - rs[0],
+        ws = Es[1] - rs[1],
+        Vs = Es[2] - rs[2];
+      if (-(qs[0] * Ns + qs[1] * ws + qs[2] * Vs) <= 0 || Math.hypot(Ns, ws, Vs) < .1) return 1;
+      const Fs = ss.CE.x_().getFrameId();
+      let is = Ks.get(Xs);
+      if (is || (is = {
           frame: -1,
-          minimum: new WI.VJ,
-          maximum: new WI.VJ,
+          minimum: new fs.kK,
+          maximum: new fs.kK,
           valid: !1
-        }, cI.set(gI, wI)), wI.frame !== XI)
-        if (wI.frame = XI, gI.STI) wI.valid = II.dA.hU.getObjectBounds(gI.sG, wI.minimum, wI.maximum);
+        }, Ks.set(Xs, is)), is.frame !== Fs)
+        if (is.frame = Fs, Xs.zBs) is.valid = ss.CE.B_.getObjectBounds(Xs.Y_, is.minimum, is.maximum);
         else {
-          wI.minimum.qsI(1 / 0), wI.maximum.qsI(-1 / 0), wI.valid = !1;
-          const II = [gI.mesh, ...gI.mesh.getChildMeshes(!1)];
-          for (const RI of II) {
-            if (!("getTotalVertices" in RI) || !RI.isEnabled() || !RI.isVisible || !RI.getTotalVertices()) continue;
-            RI.computeWorldMatrix();
-            const II = RI.kN().boundingBox;
-            wI.minimum.minimizeInPlace(II.minimumWorld), wI.maximum.maximizeInPlace(II.maximumWorld), wI.valid = !0
+          is.minimum.vxs(1 / 0), is.maximum.vxs(-1 / 0), is.valid = !1;
+          const ss = [Xs.mesh, ...Xs.mesh.getChildMeshes(!1)];
+          for (const ds of ss) {
+            if (!("getTotalVertices" in ds) || !ds.isEnabled() || !ds.isVisible || !ds.getTotalVertices()) continue;
+            ds.computeWorldMatrix();
+            const ss = ds.A_().boundingBox;
+            is.minimum.minimizeInPlace(ss.minimumWorld), is.maximum.maximizeInPlace(ss.maximumWorld), is.valid = !0
           }
-        } if (!wI.valid) return 1;
-      const EI = function(II, RI, sI, WI, QI) {
-        const TI = RI[0] - II[0],
-          eI = RI[1] - II[1],
-          gI = RI[2] - II[2],
-          MI = Math.hypot(TI, eI, gI),
-          OI = -(QI[0] * TI + QI[1] * eI + QI[2] * gI);
-        if (MI < .1 || OI <= 0) return 0;
-        const lI = (Math.abs(QI[0]) * (WI.x - sI.x) + Math.abs(QI[1]) * (WI.y - sI.y) + Math.abs(QI[2]) * (WI.z - sI.z)) / 2,
-          AI = -(QI[0] * ((sI.x + WI.x) / 2 - II[0]) + QI[1] * ((sI.y + WI.y) / 2 - II[1]) + QI[2] * ((sI.z + WI.z) / 2 - II[2]));
-        return Math.max(0, Math.min((AI + lI + .01) / OI, 2 * lI / OI, 1 - .1 / OI))
-      }(MI, OI, wI.minimum, wI.maximum, II.camera.PII());
-      for (let WI = 0; WI < 3; WI++) eI[WI] = (OI[WI] - MI[WI]) * EI;
-      return 1 - EI
+        } if (!is.valid) return 1;
+      const Os = function(ss, ds, xs, fs, Bs) {
+        const Gs = ds[0] - ss[0],
+          Ys = ds[1] - ss[1],
+          Xs = ds[2] - ss[2],
+          rs = Math.hypot(Gs, Ys, Xs),
+          Es = -(Bs[0] * Gs + Bs[1] * Ys + Bs[2] * Xs);
+        if (rs < .1 || Es <= 0) return 0;
+        const qs = (Math.abs(Bs[0]) * (fs.x - xs.x) + Math.abs(Bs[1]) * (fs.y - xs.y) + Math.abs(Bs[2]) * (fs.z - xs.z)) / 2,
+          Ns = -(Bs[0] * ((xs.x + fs.x) / 2 - ss[0]) + Bs[1] * ((xs.y + fs.y) / 2 - ss[1]) + Bs[2] * ((xs.z + fs.z) / 2 - ss[2]));
+        return Math.max(0, Math.min((Ns + qs + .01) / Es, 2 * qs / Es, 1 - .1 / Es))
+      }(rs, Es, is.minimum, is.maximum, ss.camera.Yds());
+      for (let fs = 0; fs < 3; fs++) Ys[fs] = (Es[fs] - rs[fs]) * Os;
+      return 1 - Os
     }
 
-    function XI(II, RI) {
+    function Fs(ss, ds) {
       const {
-        mesh: sI,
-        offset: WI
-      } = II.zK.MQI(RI), TI = II.zK.bII(RI).BII, eI = TI[0] + WI[0], gI = TI[1] + WI[1], MI = TI[2] + WI[2];
-      (0, QI.n)(sI, eI, gI, MI)
+        mesh: xs,
+        offset: fs
+      } = ss.uH.RJs(ds), Gs = ss.uH.gjs(ds).Pjs, Ys = Gs[0] + fs[0], Xs = Gs[1] + fs[1], rs = Gs[2] + fs[2];
+      (0, Bs.s)(xs, Ys, Xs, rs)
     }
   },
-  42014: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => cI
+  42119: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ks
     });
-    var WI = sI(40371),
-      QI = sI(40483),
-      TI = sI(40465),
-      eI = sI(40394),
-      gI = sI(40378);
+    var fs = xs(40404),
+      Bs = xs(40511),
+      Gs = xs(40494),
+      Ys = xs(40418),
+      Xs = xs(40406);
 
-    function MI(II) {
-      return `\n\t\t\t\t${(0,gI.x)(II,"mat2","rotate",[{name:"ang",type:"float"}],`\
+    function rs(ss) {
+      return `\n\t\t\t\t${(0,Xs.A)(ss,"mat2","rotate",[{name:"ang",type:"float"}],`\
       n\ t\ t\ t\ t\ t$ {
-        (0, gI.E)(II, "float", "s", "sin(ang)")
+        (0, Xs.C)(ss, "float", "s", "sin(ang)")
       }\
       n\ t\ t\ t\ t\ t$ {
-        (0, gI.E)(II, "float", "c", "cos(ang)")
+        (0, Xs.C)(ss, "float", "c", "cos(ang)")
       }\
       n\ t\ t\ t\ t\ treturn $ {
-        (0, gI.l)(II, "mat2", "c", "s", "-s", "c")
+        (0, Xs.o)(ss, "mat2", "c", "s", "-s", "c")
       };\
       n\ t\ t\ t\ t`)}\n\t\t\t`
     }
 
-    function OI(II, RI) {
-      let sI = (0, gI.Fb)(II, "skele" + (RI - 1));
-      for (let QI = RI - 2; QI >= 0; QI--) sI = (0, gI.sb)(II, `boneIdx == ${QI}`, (0, gI.Fb)(II, `skele${QI}`), sI);
-      const WI = "bone.yz + rotate(bone.x) * pivot - pivot";
-      return `\n\t\t\t\t${(0,gI.E)(II,"int","boneIdx",(0,gI.zb)(II,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,gI.E)(II,"vec3","bone",sI)}\n\t\t\t\t${(0,gI.E)(II,"vec2","pivot",(0,gI.l)(II,"vec2","0.0",`${(0,gI.Lb)(II,"position")}.z`))}\n\t\t\t\t${(0,gI.bb)(II)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${WI}));`:`positionUpdated.yz += ${WI};`}\n\t\t`
+    function Es(ss, ds) {
+      let xs = (0, Xs.xb)(ss, "skele" + (ds - 1));
+      for (let Bs = ds - 2; Bs >= 0; Bs--) xs = (0, Xs.lb)(ss, `boneIdx == ${Bs}`, (0, Xs.xb)(ss, `skele${Bs}`), xs);
+      const fs = "bone.yz + rotate(bone.x) * pivot - pivot";
+      return `\n\t\t\t\t${(0,Xs.C)(ss,"int","boneIdx",(0,Xs.sb)(ss,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,Xs.C)(ss,"vec3","bone",xs)}\n\t\t\t\t${(0,Xs.C)(ss,"vec2","pivot",(0,Xs.o)(ss,"vec2","0.0",`${(0,Xs.Gb)(ss,"position")}.z`))}\n\t\t\t\t${(0,Xs.V)(ss)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${fs}));`:`positionUpdated.yz += ${fs};`}\n\t\t`
     }
 
-    function lI(II) {
-      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,gI.l)(II,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
+    function qs(ss) {
+      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,Xs.o)(ss,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
     }
-    const AI = {
+    const Ns = {
         x: 0,
         y: 0,
         z: 0,
-        eA(II, RI) {
-          return this.x = II[RI], this.y = II[RI + 1], this.z = II[RI + 2], this
+        NE(ss, ds) {
+          return this.x = ss[ds], this.y = ss[ds + 1], this.z = ss[ds + 2], this
         }
       },
-      cI = {
+      Ks = {
         name: "Cape",
         className: "CapeMaterialPlugin",
         priority: 200,
-        defines: (II, RI) => ({
-          ...(0, WI.e)("CAPE"),
-          BLOXD_CAPE_BONES: `${II}`,
-          BLOXD_CAPE_MAX_Y: (0, QI.vb)(RI)
+        defines: (ss, ds) => ({
+          ...(0, fs.d)("CAPE"),
+          BLOXD_CAPE_BONES: `${ss}`,
+          BLOXD_CAPE_MAX_Y: (0, Bs.tb)(ds)
         }),
-        getUniforms(II) {
-          return (0, TI.d)(function(II) {
-            const RI = [];
-            for (let sI = 0; sI < II; sI++) RI.push({
-              name: `skele${sI}`,
+        getUniforms(ss) {
+          return (0, Gs.b)(function(ss) {
+            const ds = [];
+            for (let xs = 0; xs < ss; xs++) ds.push({
+              name: `skele${xs}`,
               type: "highp vec3"
             });
-            return RI
-          }(this.skeleLen), "vertex", II)
+            return ds
+          }(this.skeleLen), "vertex", ss)
         },
-        bind(II) {
-          for (let RI = 0; RI < this.skeleLen; RI++) II.updateVector3(`skele${RI}`, AI.eA(this.skele, 3 * RI))
+        bind(ss) {
+          for (let ds = 0; ds < this.skeleLen; ds++) ss.updateVector3(`skele${ds}`, Ns.NE(this.skele, 3 * ds))
         },
         uniformsVersion() {
           return this.bonesVersion
         },
-        getCustomCode(II, RI) {
-          return "vertex" !== II ? null : {
-            CUSTOM_VERTEX_DEFINITIONS: MI(RI),
-            CUSTOM_VERTEX_UPDATE_POSITION: OI(RI, this.skeleLen),
-            CUSTOM_VERTEX_UPDATE_NORMAL: lI(RI)
+        getCustomCode(ss, ds) {
+          return "vertex" !== ss ? null : {
+            CUSTOM_VERTEX_DEFINITIONS: rs(ds),
+            CUSTOM_VERTEX_UPDATE_POSITION: Es(ds, this.skeleLen),
+            CUSTOM_VERTEX_UPDATE_NORMAL: qs(ds)
           }
         }
       };
-    (0, eI.l)(cI)
+    (0, Ys.i)(Ks)
   },
-  41921: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => lI,
-      i: () => AI
+  42016: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => qs,
+      e: () => Ns
     });
-    var WI = sI(40371),
-      QI = sI(40465),
-      TI = sI(40378),
-      eI = sI(40394);
-    const gI = "bloxdTextLodBias",
-      MI = [{
-        name: gI,
+    var fs = xs(40404),
+      Bs = xs(40494),
+      Gs = xs(40406),
+      Ys = xs(40418);
+    const Xs = "bloxdTextLodBias",
+      rs = [{
+        name: Xs,
         type: "float"
       }],
-      OI = "bloxdTextSample",
-      lI = {
+      Es = "bloxdTextSample",
+      qs = {
         planes: -.5,
         boards: -.5
       },
-      AI = {
+      Ns = {
         name: "TextSampler",
         className: "TextSamplerMaterialPlugin",
         priority: 60,
-        defines: () => (0, WI.e)("TEXT_SAMPLER"),
-        getUniforms: II => (0, QI.d)(MI, "fragment", II),
-        bind(II) {
-          II.updateFloat(gI, this.lodBias)
+        defines: () => (0, fs.d)("TEXT_SAMPLER"),
+        getUniforms: ss => (0, Bs.b)(rs, "fragment", ss),
+        bind(ss) {
+          ss.updateFloat(Xs, this.lodBias)
         },
         uniformsVersion: () => 0,
-        getCustomCode(II, RI) {
-          if ("fragment" !== II) return null;
-          const sI = (0, TI.L)(RI, `vec4 ${OI}(sampler2D s, vec2 uv, float bias)`, `fn ${OI}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
-            WI = (0, TI.L)(RI, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
-            QI = `${(0,TI.W)(RI,"vDiffuseUV")} + uvOffset`,
-            eI = (0, TI.L)(RI, `${OI}(diffuseSampler, ${QI}, ${(0,TI.Fb)(RI,gI)})`, `${OI}(diffuseSampler, diffuseSamplerSampler, ${QI}, ${(0,TI.Fb)(RI,gI)})`);
+        getCustomCode(ss, ds) {
+          if ("fragment" !== ss) return null;
+          const xs = (0, Gs.K)(ds, `vec4 ${Es}(sampler2D s, vec2 uv, float bias)`, `fn ${Es}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
+            fs = (0, Gs.K)(ds, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
+            Bs = `${(0,Gs.R)(ds,"vDiffuseUV")} + uvOffset`,
+            Ys = (0, Gs.K)(ds, `${Es}(diffuseSampler, ${Bs}, ${(0,Gs.xb)(ds,Xs)})`, `${Es}(diffuseSampler, diffuseSamplerSampler, ${Bs}, ${(0,Gs.xb)(ds,Xs)})`);
           return {
-            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${sI} {\n\t\t\t\t\t${(0,TI.E)(RI,"vec4","texel",WI)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,TI.l)(RI,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,TI.l)(RI,"vec3","0.0")}, ${(0,TI.l)(RI,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
-            [(0, TI.G)(RI)]: `baseColor = ${eI};`
+            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${xs} {\n\t\t\t\t\t${(0,Gs.C)(ds,"vec4","texel",fs)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,Gs.o)(ds,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,Gs.o)(ds,"vec3","0.0")}, ${(0,Gs.o)(ds,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
+            [(0, Gs.E)(ds)]: `baseColor = ${Ys};`
           }
         }
       };
-    (0, eI.l)(AI)
+    (0, Ys.i)(Ns)
   },
-  41960: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => OI,
-      e: () => gI,
-      f: () => MI
+  42059: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Es,
+      h: () => Xs,
+      j: () => rs
     });
-    var WI = sI(40513),
-      QI = sI(40412);
-    const TI = new Set;
-    let eI = null;
+    var fs = xs(40542),
+      Bs = xs(40434);
+    const Gs = new Set;
+    let Ys = null;
 
-    function gI(II) {
-      eI = II
+    function Xs(ss) {
+      Ys = ss
     }
 
-    function MI(II) {
-      if (!eI) throw new Error("No SkyMaterial: WebGL2's backend installs it");
-      return new eI("sky", II)
+    function rs(ss) {
+      if (!Ys) throw new Error("No SkyMaterial: WebGL2's backend installs it");
+      return new Ys("sky", ss)
     }
 
-    function OI(II, RI, sI) {
-      if (!(0, WI.f)(II)) return void II.material.forceCompilation(II, RI);
-      const eI = () => {
-        if (II.rC()) return void TI.delete(II);
-        const WI = (0, QI.Y)(II.material);
-        if (![null === WI || void 0 === WI ? void 0 : WI.diffuseTexture, null === WI || void 0 === WI ? void 0 : WI.opacityTexture, null === WI || void 0 === WI ? void 0 : WI.emissiveTexture, null === WI || void 0 === WI ? void 0 : WI.reflectionTexture].every((II => !II || sI.prepareTexture(II)))) return TI.add(II), void setTimeout(eI, 16);
-        TI.delete(II), RI()
+    function Es(ss, ds, xs) {
+      if (!(0, fs.h)(ss)) return void ss.material.forceCompilation(ss, ds);
+      const Ys = () => {
+        if (ss.vy()) return void Gs.delete(ss);
+        const fs = (0, Bs.jb)(ss.material);
+        if (![null === fs || void 0 === fs ? void 0 : fs.diffuseTexture, null === fs || void 0 === fs ? void 0 : fs.opacityTexture, null === fs || void 0 === fs ? void 0 : fs.emissiveTexture, null === fs || void 0 === fs ? void 0 : fs.reflectionTexture].every((ss => !ss || xs.prepareTexture(ss)))) return Gs.add(ss), void setTimeout(Ys, 16);
+        Gs.delete(ss), ds()
       };
-      eI()
+      Ys()
     }
   },
-  42084: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => tI,
-      g: () => IR,
-      k: () => GI,
-      o: () => cR,
-      s: () => MR,
-      w: () => gR,
-      x: () => UI,
-      B: () => yI,
-      D: () => uI,
-      F: () => TR,
-      H: () => zR
+  42176: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => ms,
+      g: () => dj,
+      k: () => Ps,
+      o: () => Kj,
+      p: () => rj,
+      r: () => Xj,
+      t: () => ks,
+      u: () => sj,
+      w: () => ns,
+      z: () => Gj,
+      A: () => wj
     });
-    var WI = sI(1468),
-      QI = sI(1525),
-      TI = sI(406),
-      eI = sI(724),
-      gI = sI(2598),
-      MI = sI(1755),
-      OI = sI(5978),
-      lI = sI(5996),
-      AI = sI(2854),
-      cI = sI(40432),
-      zI = sI(40430),
-      JI = sI(41081),
-      qI = sI(40678),
-      XI = sI(40560),
-      wI = sI(40338),
-      EI = sI(42091),
-      kI = sI(41102),
-      bI = sI(41914),
-      xI = sI(40401),
-      SI = sI(40494),
-      HI = sI(744),
-      pI = sI(1535),
-      vI = sI(2456),
-      KI = sI(5114),
-      rI = sI(5109),
-      dI = sI(2421),
-      jI = sI(30),
-      nI = sI(10832),
-      ZI = sI(5952),
-      LI = sI(5984),
-      CI = sI(5988);
+    var fs = xs(1418),
+      Bs = xs(1477),
+      Gs = xs(447),
+      Ys = xs(721),
+      Xs = xs(2524),
+      rs = xs(1693),
+      Es = xs(5875),
+      qs = xs(5900),
+      Ns = xs(2807),
+      Ks = xs(40455),
+      ws = xs(40451),
+      Ls = xs(41142),
+      Vs = xs(40737),
+      Fs = xs(40579),
+      is = xs(40380),
+      Os = xs(42182),
+      ps = xs(41178),
+      us = xs(42011),
+      gs = xs(40422),
+      es = xs(40522),
+      Rs = xs(744),
+      Ss = xs(1492),
+      bs = xs(2371),
+      Ws = xs(5051),
+      cs = xs(5046),
+      Hs = xs(2330),
+      vs = xs(16),
+      Us = xs(10876),
+      Ts = xs(5848),
+      ys = xs(5881),
+      Zs = xs(5885);
 
-    function FI(II, RI, sI, WI, QI, TI, eI, gI) {
-      for (const MI of [-1, 1])
-        for (const TI of [-1, 1]) iI(II, RI, sI + gI * MI, WI + gI * TI, QI, eI);
-      iI(II, RI, sI, WI, QI, TI)
+    function Cs(ss, ds, xs, fs, Bs, Gs, Ys, Xs) {
+      for (const rs of [-1, 1])
+        for (const Gs of [-1, 1]) As(ss, ds, xs + Xs * rs, fs + Xs * Gs, Bs, Ys);
+      As(ss, ds, xs, fs, Bs, Gs)
     }
 
-    function iI(II, RI, sI, WI, QI, TI) {
-      II.save(), II.translate(sI, WI), II.scale(QI, QI), II.fillStyle = TI, II.fill(RI), II.restore()
+    function As(ss, ds, xs, fs, Bs, Gs) {
+      ss.save(), ss.translate(xs, fs), ss.scale(Bs, Bs), ss.fillStyle = Gs, ss.fill(ds), ss.restore()
     }
-    var mI = sI(38999),
-      VI = sI(39004);
-    const DI = Object.create(null),
-      BI = Object.create(null),
-      tI = {
+    var zs = xs(38980),
+      as = xs(38990);
+    const ls = Object.create(null),
+      os = Object.create(null),
+      ms = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -834,368 +858,368 @@ export const modules = {
         ANIMATE_IN_DELAY: 40,
         EFFECT_ICON_SIZE: 70
       },
-      fI = {
-        text: II => `bolder ${II}px 'Jetbrains Mono'`
+      Is = {
+        text: ss => `bolder ${ss}px 'Jetbrains Mono'`
       },
-      YI = 41;
+      Qs = 41;
 
-    function UI(II, RI) {
-      return II.flatMap((II => {
-        var sI;
-        if ("object" === typeof II && "chatTag" in II) return [II];
-        if (NI(II)) return [II];
-        if ((0, TI.Mb)(II)) return [{
+    function ks(ss, ds) {
+      return ss.flatMap((ss => {
+        var xs;
+        if ("object" === typeof ss && "chatTag" in ss) return [ss];
+        if (Ms(ss)) return [ss];
+        if ((0, Gs.Qb)(ss)) return [{
           str: ""
         }];
-        if ((0, TI.Jb)(II)) {
-          const sI = (0, nI.e)(II.action);
-          if (sI) {
-            var eI;
-            const WI = II.style;
+        if ((0, Gs.Nb)(ss)) {
+          const xs = (0, Us.d)(ss.action);
+          if (xs) {
+            var Ys;
+            const fs = ss.style;
             return [{
-              icon: (0, nI.g)(sI),
+              icon: (0, Us.e)(xs),
               style: {
-                fontSize: null !== (eI = null === WI || void 0 === WI ? void 0 : WI.fontSize) && void 0 !== eI ? eI : `${RI}px`,
-                opacity: null === WI || void 0 === WI ? void 0 : WI.opacity
+                fontSize: null !== (Ys = null === fs || void 0 === fs ? void 0 : fs.fontSize) && void 0 !== Ys ? Ys : `${ds}px`,
+                opacity: null === fs || void 0 === fs ? void 0 : fs.opacity
               }
             }]
           }
-          const WI = (0, dI.u)(II.action, jI.b.get("isTouchScreen")),
-            QI = (0, dI.r)(II.action);
-          null === WI && null === QI && console.warn(`No key binding found for action: ${II.action}`), II = {
-            str: null !== WI && void 0 !== WI ? WI : (0, dI.n)(QI),
-            style: II.style
+          const fs = (0, Hs.u)(ss.action, vs.c.get("isTouchScreen")),
+            Bs = (0, Hs.t)(ss.action);
+          null === fs && null === Bs && console.warn(`No key binding found for action: ${ss.action}`), ss = {
+            str: null !== fs && void 0 !== fs ? fs : (0, Hs.q)(Bs),
+            style: ss.style
           }
         }
-        let gI;
-        return gI = "string" !== typeof II && "str" in II ? II : {
-            str: II
-          }, null !== (sI = gI.style) && void 0 !== sI && sI.fontSize ? gI.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : gI.style ? gI.style.fontSize = `${RI}px` : gI.style = {
-            fontSize: `${RI}px`
+        let Xs;
+        return Xs = "string" !== typeof ss && "str" in ss ? ss : {
+            str: ss
+          }, null !== (xs = Xs.style) && void 0 !== xs && xs.fontSize ? Xs.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : Xs.style ? Xs.style.fontSize = `${ds}px` : Xs.style = {
+            fontSize: `${ds}px`
           },
-          function(II) {
-            if ("object" !== typeof II.str || !("translationKey" in II.str)) return [II];
-            const RI = QI.e.get().getCurrentLanguageCode(),
-              sI = (0, WI.t)(II.str.params, vI.e.shown),
-              TI = (0, WI.z)(RI, II.str.translationKey, sI);
-            if (TI.every((II => "string" === typeof II))) return [II];
-            return TI.map((RI => "string" === typeof RI ? {
-              str: RI,
-              style: II.style
+          function(ss) {
+            if ("object" !== typeof ss.str || !("translationKey" in ss.str)) return [ss];
+            const ds = Bs.h.get().getCurrentLanguageCode(),
+              xs = (0, fs.t)(ss.str.params, bs.e.shown),
+              Gs = (0, fs.y)(ds, ss.str.translationKey, xs);
+            if (Gs.every((ss => "string" === typeof ss))) return [ss];
+            return Gs.map((ds => "string" === typeof ds ? {
+              str: ds,
+              style: ss.style
             } : {
-              icon: RI.icon,
+              icon: ds.icon,
               style: {
-                fontSize: II.style.fontSize,
-                opacity: II.style.opacity
+                fontSize: ss.style.fontSize,
+                opacity: ss.style.opacity
               }
             }))
-          }(gI)
+          }(Xs)
       }))
     }
 
-    function GI(II) {
-      const RI = Object.keys(II).length;
+    function Ps(ss) {
+      const ds = Object.keys(ss).length;
       return {
-        width: tI.EFFECT_ICON_SIZE * RI,
-        height: RI > 0 ? tI.EFFECT_ICON_SIZE : 0
+        width: ms.EFFECT_ICON_SIZE * ds,
+        height: ds > 0 ? ms.EFFECT_ICON_SIZE : 0
       }
     }
 
-    function uI(II) {
-      return II && void 0 !== II.str
+    function ns(ss) {
+      return ss && void 0 !== ss.str
     }
 
-    function NI(II) {
-      return II && "object" === typeof II && "icon" in II && !("mainRGB" in II)
+    function Ms(ss) {
+      return ss && "object" === typeof ss && "icon" in ss && !("mainRGB" in ss)
     }
 
-    function aI(II) {
-      return II && "object" === typeof II && "mainRGB" in II
+    function ts(ss) {
+      return ss && "object" === typeof ss && "mainRGB" in ss
     }
 
-    function oI(II) {
-      var RI, sI;
-      const WI = null !== (RI = uI(II) ? null === (sI = II.style) || void 0 === sI ? void 0 : sI.fontSize : void 0) && void 0 !== RI ? RI : `${tI.DEFAULT_FONT_SIZE}px`;
-      return fI.text(Number(WI.replace("px", "")))
+    function hs(ss) {
+      var ds, xs;
+      const fs = null !== (ds = ns(ss) ? null === (xs = ss.style) || void 0 === xs ? void 0 : xs.fontSize : void 0) && void 0 !== ds ? ds : `${ms.DEFAULT_FONT_SIZE}px`;
+      return Is.text(Number(fs.replace("px", "")))
     }
 
-    function PI(II) {
-      var RI;
-      const sI = null !== (RI = Object.hasOwn(VI.b, II) ? VI.b[II] : null) && void 0 !== RI ? RI : (0, MI.c)(II, (0, MI.l)(II));
-      return sI || console.warn(`Unknown rank icon "${II}" \u2014 not in the bundled Font Awesome subset.`), sI
+    function Ds(ss) {
+      var ds;
+      const xs = null !== (ds = Object.hasOwn(as.e, ss) ? as.e[ss] : null) && void 0 !== ds ? ds : (0, rs.e)(ss, (0, rs.l)(ss));
+      return xs || console.warn(`Unknown rank icon "${ss}" \u2014 not in the bundled Font Awesome subset.`), xs
     }
 
-    function yI(II) {
-      return aI(II) ? "" : hI(II)
+    function sj(ss) {
+      return ts(ss) ? "" : jj(ss)
     }
 
-    function hI(II) {
-      if (!uI(II)) return "";
-      if ("string" === typeof II.str) return II.str;
-      if ("translationKey" in II.str) {
-        const RI = QI.e.get().getCurrentLanguageCode(),
-          sI = (0, WI.t)(II.str.params, vI.e.shown);
-        return (0, WI.B)(RI, II.str.translationKey, sI)
+    function jj(ss) {
+      if (!ns(ss)) return "";
+      if ("string" === typeof ss.str) return ss.str;
+      if ("translationKey" in ss.str) {
+        const ds = Bs.h.get().getCurrentLanguageCode(),
+          xs = (0, fs.t)(ss.str.params, bs.e.shown);
+        return (0, fs.B)(ds, ss.str.translationKey, xs)
       }
-      return "entityName" in II.str ? (0, pI.e)(II.str.entityName, vI.e.shown) : ""
+      return "entityName" in ss.str ? (0, Ss.e)(ss.str.entityName, bs.e.shown) : ""
     }
 
-    function IR(II, RI) {
-      if ((0, HI.L)(II) || 0 === II.length) return {
+    function dj(ss, ds) {
+      if ((0, Rs.P)(ss) || 0 === ss.length) return {
         width: 0,
         height: 0,
         sizeCache: []
       };
-      let sI = 0;
-      for (const eI of II) {
-        const II = AR(eI);
-        sI = Math.max(sI, II)
+      let xs = 0;
+      for (const Ys of ss) {
+        const ss = Nj(Ys);
+        xs = Math.max(xs, ss)
       }
-      const WI = sI + tI.VERTICAL_PADDING,
-        QI = [];
-      let TI = 0;
-      TI += WR(void 0, II[0]);
-      for (let eI = 0; eI < II.length; eI++) {
-        const sI = II[eI],
-          WI = {
-            x: TI,
+      const fs = xs + ms.VERTICAL_PADDING,
+        Bs = [];
+      let Gs = 0;
+      Gs += Jj(void 0, ss[0]);
+      for (let Ys = 0; Ys < ss.length; Ys++) {
+        const xs = ss[Ys],
+          fs = {
+            x: Gs,
             width: 0
           };
-        TI += RR(sI, RI), TI += WR(sI, II[eI + 1]), WI.width = TI - WI.x, QI.push(WI)
+        Gs += xj(xs, ds), Gs += Jj(xs, ss[Ys + 1]), fs.width = Gs - fs.x, Bs.push(fs)
       }
       return {
-        width: TI,
-        height: WI,
-        sizeCache: QI
+        width: Gs,
+        height: fs,
+        sizeCache: Bs
       }
     }
 
-    function RR(II, RI) {
-      if (NI(II)) return AR(II);
-      if (aI(II)) return II.icon === eI.n ? gI.b + tI.HORIZONTAL_PADDING : function(II) {
-        const RI = PI(II);
-        if (!RI) return YI;
-        const [sI, WI] = RI.icon;
-        return YI * (sI / WI)
-      }(II.icon) + tI.HORIZONTAL_PADDING;
-      const sI = oI(II);
-      return function(II, RI, sI) {
-        return sI.font = RI, sI.measureText(II).width
-      }(hI(II), sI, RI)
+    function xj(ss, ds) {
+      if (Ms(ss)) return Nj(ss);
+      if (ts(ss)) return ss.icon === Ys.t ? Xs.e + ms.HORIZONTAL_PADDING : function(ss) {
+        const ds = Ds(ss);
+        if (!ds) return Qs;
+        const [xs, fs] = ds.icon;
+        return Qs * (xs / fs)
+      }(ss.icon) + ms.HORIZONTAL_PADDING;
+      const xs = hs(ss);
+      return function(ss, ds, xs) {
+        return xs.font = ds, xs.measureText(ss).width
+      }(jj(ss), xs, ds)
     }
 
-    function sR(II) {
-      return uI(II) || NI(II)
+    function fj(ss) {
+      return ns(ss) || Ms(ss)
     }
 
-    function WR(II, RI) {
-      const sI = sR(II),
-        WI = sR(RI);
-      return void 0 === II && !WI || !sI && void 0 === RI ? 0 : sI !== WI ? .5 * tI.HORIZONTAL_PADDING : 0
+    function Jj(ss, ds) {
+      const xs = fj(ss),
+        fs = fj(ds);
+      return void 0 === ss && !fs || !xs && void 0 === ds ? 0 : xs !== fs ? .5 * ms.HORIZONTAL_PADDING : 0
     }
-    let QR;
+    let Bj;
 
-    function TR() {
-      return QR ??= document.createElement("canvas").getContext("2d"), QR
+    function Gj() {
+      return Bj ??= document.createElement("canvas").getContext("2d"), Bj
     }
-    const eR = () => 0;
+    const Yj = () => 0;
 
-    function gR(II, RI, sI, WI, QI) {
-      let TI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : eR;
-      RI += WR(void 0, II[0]);
-      for (let eI = 0; eI < II.length; eI++) {
-        const gI = II[eI],
-          MI = MR(gI, RI, sI, WI, QI, void 0, TI);
-        RI += 0 === MI ? 0 : MI + WR(gI, II[eI + 1])
+    function Xj(ss, ds, xs, fs, Bs) {
+      let Gs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Yj;
+      ds += Jj(void 0, ss[0]);
+      for (let Ys = 0; Ys < ss.length; Ys++) {
+        const Xs = ss[Ys],
+          rs = rj(Xs, ds, xs, fs, Bs, void 0, Gs);
+        ds += 0 === rs ? 0 : rs + Jj(Xs, ss[Ys + 1])
       }
     }
 
-    function MR(II, RI, sI, WI, QI, MI) {
-      var zI;
-      let JI = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : eR;
-      if (NI(II)) {
-        const WI = AR(II);
-        return function(II, RI, sI, WI, QI) {
-          var eI;
-          let gI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : eR;
-          const MI = (0, cI.h)(QI);
-          sI += tI.VERTICAL_PADDING / 2;
-          const zI = gI(),
-            JI = (0, nI.l)(II.icon),
-            qI = (0, mI.c)(II.icon);
-          if (qI) {
-            var XI;
-            const QI = null !== (XI = (0, TI.qc)(II.style)) && void 0 !== XI ? XI : "white";
+    function rj(ss, ds, xs, fs, Bs, rs) {
+      var ws;
+      let Ls = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : Yj;
+      if (Ms(ss)) {
+        const fs = Nj(ss);
+        return function(ss, ds, xs, fs, Bs) {
+          var Ys;
+          let Xs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Yj;
+          const rs = (0, Ks.f)(Bs);
+          xs += ms.VERTICAL_PADDING / 2;
+          const ws = Xs(),
+            Ls = (0, Us.m)(ss.icon),
+            Vs = (0, zs.h)(ss.icon);
+          if (Vs) {
+            var Fs;
+            const Bs = null !== (Fs = (0, Gs.zc)(ss.style)) && void 0 !== Fs ? Fs : "white";
             return void
-            function(II, RI, sI, WI, QI, TI, eI) {
+            function(ss, ds, xs, fs, Bs, Gs, Ys) {
               let {
-                width: gI,
-                height: MI,
-                path: OI
-              } = RI;
-              const lI = QI / Math.max(gI, MI);
-              FI(II, new Path2D(OI), sI + (QI - gI * lI) / 2, WI + (QI - MI * lI) / 2, lI, TI, "black", eI)
-            }(MI, qI, RI, sI, WI, QI, tI.TEXT_SHADOW_WIDTH)
+                width: Xs,
+                height: rs,
+                path: Es
+              } = ds;
+              const qs = Bs / Math.max(Xs, rs);
+              Cs(ss, new Path2D(Es), xs + (Bs - Xs * qs) / 2, fs + (Bs - rs * qs) / 2, qs, Gs, "black", Ys)
+            }(rs, Vs, ds, xs, fs, Bs, ms.TEXT_SHADOW_WIDTH)
           }
-          const wI = II => {
-            if (zI === gI())
-              if (MI.imageSmoothingEnabled = JI, JI && II.width > II.height) {
-                const QI = WI * II.height / II.width;
-                MI.drawImage(II, RI, sI + (WI - QI) / 2, WI, QI)
-              } else MI.drawImage(II, RI, sI, WI, WI)
+          const is = ss => {
+            if (ws === Xs())
+              if (rs.imageSmoothingEnabled = Ls, Ls && ss.width > ss.height) {
+                const Bs = fs * ss.height / ss.width;
+                rs.drawImage(ss, ds, xs + (fs - Bs) / 2, fs, Bs)
+              } else rs.drawImage(ss, ds, xs, fs, fs)
           };
-          if (BI[II.icon]) return void wI(BI[II.icon]);
-          if (DI[II.icon]) {
-            const RI = DI[II.icon];
-            if (RI.complete) return void wI(RI)
+          if (os[ss.icon]) return void is(os[ss.icon]);
+          if (ls[ss.icon]) {
+            const ds = ls[ss.icon];
+            if (ds.complete) return void is(ds)
           }
-          const EI = (0, ZI.i)(II.icon, WI);
-          if (EI) return void wI(EI);
-          const kI = function(II) {
-              const RI = (0, nI.k)(II);
-              if (null !== RI) return {
-                url: RI,
+          const Os = (0, Ts.g)(ss.icon, fs);
+          if (Os) return void is(Os);
+          const ps = function(ss) {
+              const ds = (0, Us.i)(ss);
+              if (null !== ds) return {
+                url: ds,
                 type: "padGlyph"
               };
-              if (OI.d.includes(II)) return {
-                url: rI.c.getTexture(II, KI.i.ICON).url,
+              if (Es.b.includes(ss)) return {
+                url: cs.c.getTexture(ss, Ws.j.ICON).url,
                 type: "ingameIcon"
               };
               {
-                var sI;
-                const RI = null === (sI = AI.k.itemsClient[II]) || void 0 === sI ? void 0 : sI.type;
-                return lR.includes(RI) ? (console.error(new Error(`Invalid icon type ${RI} is not supported in nametags`).stack), {
+                var xs;
+                const ds = null === (xs = Ns.g.itemsClient[ss]) || void 0 === xs ? void 0 : xs.type;
+                return qj.includes(ds) ? (console.error(new Error(`Invalid icon type ${ds} is not supported in nametags`).stack), {
                   url: "",
                   type: ""
-                }) : (0, LI.d)(RI) ? {
+                }) : (0, ys.b)(ds) ? {
                   url: "",
-                  type: RI
-                } : "GrayscaleArmour" === RI || lI.e[II] ? {
-                  url: (0, CI.f)(II),
-                  type: RI,
-                  tint: (0, lI.h)(II)
+                  type: ds
+                } : "GrayscaleArmour" === ds || qs.d[ss] ? {
+                  url: (0, Zs.d)(ss),
+                  type: ds,
+                  tint: (0, qs.g)(ss)
                 } : {
-                  url: (0, CI.f)(II),
-                  type: RI
+                  url: (0, Zs.d)(ss),
+                  type: ds
                 }
               }
-            }(II.icon),
-            xI = kI.tint;
-          let SI = kI.url;
-          if ((0, LI.d)(null === (eI = AI.k.itemsClient[II.icon]) || void 0 === eI ? void 0 : eI.type)) {
-            const RI = II.icon;
-            if (!AI.k.itemsClient[RI].itemTexture) return void(0, ZI.f)(RI, WI).then((II => {
-              wI(II), (0, bI.m)(QI)
+            }(ss.icon),
+            gs = ps.tint;
+          let es = ps.url;
+          if ((0, ys.b)(null === (Ys = Ns.g.itemsClient[ss.icon]) || void 0 === Ys ? void 0 : Ys.type)) {
+            const ds = ss.icon;
+            if (!Ns.g.itemsClient[ds].itemTexture) return void(0, Ts.f)(ds, fs).then((ss => {
+              is(ss), (0, us.j)(Bs)
             }), (() => {}));
-            SI = (0, CI.f)(RI)
+            es = (0, Zs.d)(ds)
           }
-          if (!SI) return;
-          const HI = new Image;
-          JI && (HI.crossOrigin = "anonymous");
-          if (HI.src = SI, xI) return void(HI.onload = () => {
-            const RI = function(II, RI) {
-              let [sI, WI, QI] = RI;
-              const TI = document.createElement("canvas");
-              TI.width = II.naturalWidth, TI.height = II.naturalHeight;
-              const eI = TI.getContext("2d", {
+          if (!es) return;
+          const Rs = new Image;
+          Ls && (Rs.crossOrigin = "anonymous");
+          if (Rs.src = es, gs) return void(Rs.onload = () => {
+            const ds = function(ss, ds) {
+              let [xs, fs, Bs] = ds;
+              const Gs = document.createElement("canvas");
+              Gs.width = ss.naturalWidth, Gs.height = ss.naturalHeight;
+              const Ys = Gs.getContext("2d", {
                 willReadFrequently: !0
               });
-              return eI.drawImage(II, 0, 0), eI.globalCompositeOperation = "multiply", eI.fillStyle = `rgb(${sI}, ${WI}, ${QI})`, eI.fillRect(0, 0, TI.width, TI.height), eI.globalCompositeOperation = "destination-in", eI.drawImage(II, 0, 0), TI
-            }(HI, xI);
-            BI[II.icon] = RI, wI(RI), (0, bI.m)(QI)
+              return Ys.drawImage(ss, 0, 0), Ys.globalCompositeOperation = "multiply", Ys.fillStyle = `rgb(${xs}, ${fs}, ${Bs})`, Ys.fillRect(0, 0, Gs.width, Gs.height), Ys.globalCompositeOperation = "destination-in", Ys.drawImage(ss, 0, 0), Gs
+            }(Rs, gs);
+            os[ss.icon] = ds, is(ds), (0, us.j)(Bs)
           });
-          DI[II.icon] = HI, HI.onload = () => {
-            wI(HI), (0, bI.m)(QI)
+          ls[ss.icon] = Rs, Rs.onload = () => {
+            is(Rs), (0, us.j)(Bs)
           }
-        }(II, RI, sI, WI, QI, JI), WI
+        }(ss, ds, xs, fs, Bs, Ls), fs
       }
-      const qI = (0, cI.h)(QI);
-      if (aI(II)) {
-        const QI = null !== MI && void 0 !== MI ? MI : RR(II, qI);
-        return function(II, RI, sI, WI, QI, TI) {
-          var MI, OI;
-          if (II.icon === eI.n) {
-            const II = TI;
-            return void(0, gI.e)(II, RI, sI, WI, QI, ((RI, sI, WI, QI, TI, eI) => {
-              FI(II, RI, sI, WI, QI, TI, eI, tI.TEXT_SHADOW_WIDTH)
+      const Vs = (0, Ks.f)(Bs);
+      if (ts(ss)) {
+        const Bs = null !== rs && void 0 !== rs ? rs : xj(ss, Vs);
+        return function(ss, ds, xs, fs, Bs, Gs) {
+          var rs, Es;
+          if (ss.icon === Ys.t) {
+            const ss = Gs;
+            return void(0, Xs.j)(ss, ds, xs, fs, Bs, ((ds, xs, fs, Bs, Gs, Ys) => {
+              Cs(ss, ds, xs, fs, Bs, Gs, Ys, ms.TEXT_SHADOW_WIDTH)
             }))
           }
-          TI.fillStyle = II.mainRGB, TI.fillRect(RI, sI, WI, QI);
-          const lI = PI(II.icon);
-          if (!lI) return;
-          const AI = (null === (MI = II.nameTag) || void 0 === MI ? void 0 : MI.iconRGB) || "white",
-            cI = (null === (OI = II.nameTag) || void 0 === OI ? void 0 : OI.iconShadowRGB) || "black",
-            [zI, JI, , , qI] = lI.icon,
-            XI = "string" === typeof qI ? qI : qI.join(" "),
-            wI = YI / JI,
-            EI = RI + (WI - zI * wI) / 2,
-            kI = sI + (QI - YI) / 2,
-            bI = TI;
-          FI(bI, new Path2D(XI), EI, kI, wI, AI, cI, tI.TEXT_SHADOW_WIDTH)
-        }(II, RI, sI, QI, WI, qI), QI
+          Gs.fillStyle = ss.mainRGB, Gs.fillRect(ds, xs, fs, Bs);
+          const qs = Ds(ss.icon);
+          if (!qs) return;
+          const Ns = (null === (rs = ss.nameTag) || void 0 === rs ? void 0 : rs.iconRGB) || "white",
+            Ks = (null === (Es = ss.nameTag) || void 0 === Es ? void 0 : Es.iconShadowRGB) || "black",
+            [ws, Ls, , , Vs] = qs.icon,
+            Fs = "string" === typeof Vs ? Vs : Vs.join(" "),
+            is = Qs / Ls,
+            Os = ds + (fs - ws * is) / 2,
+            ps = xs + (Bs - Qs) / 2,
+            us = Gs;
+          Cs(us, new Path2D(Fs), Os, ps, is, Ns, Ks, ms.TEXT_SHADOW_WIDTH)
+        }(ss, ds, xs, Bs, fs, Vs), Bs
       }
-      const XI = hI(II);
-      if (0 === XI.length) return 0;
-      const wI = oI(II);
-      qI.font = wI;
-      const EI = null !== MI && void 0 !== MI ? MI : RR(II, qI),
-        kI = uI(II) && null !== (zI = (0, TI.qc)(II.style)) && void 0 !== zI ? zI : "white";
-      let xI = sI + WI;
-      return xI -= tI.VERTICAL_PADDING, xI += uI(II) ? 5 : 0,
-        function(II, RI, sI, WI, QI, TI, eI) {
-          let gI = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : tI.TEXT_SHADOW_WIDTH;
-          for (const MI of [-1, 1])
-            for (const QI of [-1, 1]) OR(eI, II, RI + gI * MI, sI + gI * QI, WI, TI);
-          OR(eI, II, RI, sI, WI, QI)
-        }(XI, RI, xI, wI, kI, "black", qI), EI
+      const Fs = jj(ss);
+      if (0 === Fs.length) return 0;
+      const is = hs(ss);
+      Vs.font = is;
+      const Os = null !== rs && void 0 !== rs ? rs : xj(ss, Vs),
+        ps = ns(ss) && null !== (ws = (0, Gs.zc)(ss.style)) && void 0 !== ws ? ws : "white";
+      let gs = xs + fs;
+      return gs -= ms.VERTICAL_PADDING, gs += ns(ss) ? 5 : 0,
+        function(ss, ds, xs, fs, Bs, Gs, Ys) {
+          let Xs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : ms.TEXT_SHADOW_WIDTH;
+          for (const rs of [-1, 1])
+            for (const Bs of [-1, 1]) Ej(Ys, ss, ds + Xs * rs, xs + Xs * Bs, fs, Gs);
+          Ej(Ys, ss, ds, xs, fs, Bs)
+        }(Fs, ds, gs, is, ps, "black", Vs), Os
     }
 
-    function OR(II, RI, sI, WI, QI, TI) {
-      II.font = QI, II.fillStyle = TI, II.fillText(RI, sI, WI)
+    function Ej(ss, ds, xs, fs, Bs, Gs) {
+      ss.font = Bs, ss.fillStyle = Gs, ss.fillText(ds, xs, fs)
     }
-    const lR = ["Gun"];
+    const qj = ["Gun"];
 
-    function AR(II) {
-      if (uI(II) || NI(II)) {
-        var RI, sI;
-        const WI = null !== (RI = null === (sI = II.style) || void 0 === sI ? void 0 : sI.fontSize) && void 0 !== RI ? RI : `${tI.DEFAULT_FONT_SIZE}px`;
-        return Number(WI.replace("px", "")) || tI.DEFAULT_FONT_SIZE
+    function Nj(ss) {
+      if (ns(ss) || Ms(ss)) {
+        var ds, xs;
+        const fs = null !== (ds = null === (xs = ss.style) || void 0 === xs ? void 0 : xs.fontSize) && void 0 !== ds ? ds : `${ms.DEFAULT_FONT_SIZE}px`;
+        return Number(fs.replace("px", "")) || ms.DEFAULT_FONT_SIZE
       }
-      return tI.DEFAULT_FONT_SIZE
+      return ms.DEFAULT_FONT_SIZE
     }
 
-    function cR(II, RI, sI) {
-      let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-        QI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        TI = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const eI = II.dA.rU(),
-        gI = (0, bI.g)(II, `${sI}Tex`, WI, QI, {
-          mipped: zI.k.nearestLinearMipLinear,
-          unmipped: zI.k.nearestLinearMipNearest
+    function Kj(ss, ds, xs) {
+      let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+        Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        Gs = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const Ys = ss.CE.x_(),
+        Xs = (0, us.e)(ss, `${xs}Tex`, fs, Bs, {
+          mipped: ws.i.nearestLinearMipLinear,
+          unmipped: ws.i.nearestLinearMipNearest
         }),
-        MI = (0, JI.m)(II.dA, sI, (0, qI.l)({
+        rs = (0, Ls.q)(ss.CE, xs, (0, Vs.f)({
           width: 1,
           height: 1
         }));
-      MI.metadata = new II.dA.Nq, MI.metadata[XI.z] = !0, MI.billboardMode = wI.e.BILLBOARDMODE_ALL, MI.renderingGroupId = EI.b;
-      const OI = II.zK.add([0, 0, 0], 1, 1, MI, [0, 0, 0]);
-      let lI;
-      II.zK.vG(OI, II.zK.names.sK, {
-        EJ: RI
+      rs.metadata = new ss.CE.dL, rs.metadata[Fs.F] = !0, rs.billboardMode = is.b.BILLBOARDMODE_ALL, rs.renderingGroupId = Os.e;
+      const Es = ss.uH.add([0, 0, 0], 1, 1, rs, [0, 0, 0]);
+      let qs;
+      ss.uH.R_(Es, ss.uH.names.iH, {
+        SK: ds
       });
       const {
-        mirror: AI
-      } = (0, xI.e)({
-        name: `${sI}Mat`,
-        Uq: eI,
+        mirror: Ns
+      } = (0, gs.e)({
+        name: `${xs}Mat`,
+        Dw: Ys,
         sets: {
           specularColor: [0, 0, 0],
           ambientColor: [1.3, 1.3, 1.3],
           emissiveColor: [1, 1, 1],
-          ...(0, bI.j)(gI)
+          ...(0, us.g)(Xs)
         },
-        features: RI => {
-          (0, bI.d)(RI, "planes"), lI = (0, SI.c)(RI, II.dA, TI ? {
+        features: ds => {
+          (0, us.c)(ds, "planes"), qs = (0, es.d)(ds, ss.CE, Gs ? {
             x: 1,
             y: 1,
             z: 1,
@@ -1205,84 +1229,84 @@ export const modules = {
         unrendered: !0,
         freeze: !0
       });
-      return MI.material = AI, TI ? II.zK.MQI(OI).WlI = !1 : (0, kI.f)(MI), MI.aU.add((() => {
-        AI.dispose(!1, !0)
+      return rs.material = Ns, Gs ? ss.uH.RJs(Es).zEs = !1 : (0, ps.i)(rs), rs.f_.add((() => {
+        Ns.dispose(!1, !0)
       })), {
-        planeEId: OI,
-        plane: MI,
-        texture: gI,
-        lightState: lI
+        planeEId: Es,
+        plane: rs,
+        texture: Xs,
+        lightState: qs
       }
     }
 
-    function zR(II, RI) {
-      let sI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        WI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const QI = (0, EI.o)(RI, sI, WI);
-      return II.renderingGroupId = QI ? EI.b : EI.f, QI
+    function wj(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        fs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Bs = (0, Os.w)(ds, xs, fs);
+      return ss.renderingGroupId = Bs ? Os.e : Os.m, Bs
     }
   },
-  41914: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => OI,
-      g: () => eI,
-      j: () => MI,
-      m: () => gI
+  42011: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Es,
+      e: () => Ys,
+      g: () => rs,
+      j: () => Xs
     });
-    var WI = sI(40432),
-      QI = sI(40412),
-      TI = sI(41921);
+    var fs = xs(40455),
+      Bs = xs(40434),
+      Gs = xs(42016);
 
-    function eI(II, RI, sI, QI, TI) {
-      const eI = function(II) {
-          return !II.dA.engine.needPOTTextures
-        }(II),
-        gI = eI ? TI.mipped : TI.unmipped;
-      return (0, WI.i)(II.dA.rU(), RI, {
-        width: sI,
-        height: QI,
-        mipmaps: eI,
-        samplingMode: gI,
+    function Ys(ss, ds, xs, Bs, Gs) {
+      const Ys = function(ss) {
+          return !ss.CE.engine.needPOTTextures
+        }(ss),
+        Xs = Ys ? Gs.mipped : Gs.unmipped;
+      return (0, fs.h)(ss.CE.x_(), ds, {
+        width: xs,
+        height: Bs,
+        mipmaps: Ys,
+        samplingMode: Xs,
         hasAlpha: !0
       })
     }
 
-    function gI(II) {
-      (0, WI.M)(II, !0, !II.sampler.noMipmap)
+    function Xs(ss) {
+      (0, fs.J)(ss, !0, !ss.sampler.noMipmap)
     }
 
-    function MI(II) {
+    function rs(ss) {
       return {
-        diffuseTexture: II,
+        diffuseTexture: ss,
         useAlphaFromDiffuseTexture: !0,
-        transparencyMode: QI.l.alphaTestAndBlend,
+        transparencyMode: Bs.s.alphaTestAndBlend,
         alphaCutOff: .05,
-        alphaMode: QI.e.premultiplied,
+        alphaMode: Bs.d.premultiplied,
         forceDepthWrite: !0
       }
     }
 
-    function OI(II, RI) {
-      II.diffuseTexture.sampler.noMipmap || (0, QI.o)(II, TI.i, {
-        lodBias: TI.e[RI]
+    function Es(ss, ds) {
+      ss.diffuseTexture.sampler.noMipmap || (0, Bs.w)(ss, Gs.e, {
+        lodBias: Gs.c[ds]
       })
     }
   },
-  41973: (II, RI, sI) => {
-    function WI(II, RI) {
-      return "object" === typeof II && null !== II ? Object.assign(II, {
-        startStep: RI
-      }) : II
+  42069: (ss, ds, xs) => {
+    function fs(ss, ds) {
+      return "object" === typeof ss && null !== ss ? Object.assign(ss, {
+        startStep: ds
+      }) : ss
     }
 
-    function QI(II) {
-      return "object" === typeof II && null !== II && "startStep" in II ? II.startStep : null
+    function Bs(ss) {
+      return "object" === typeof ss && null !== ss && "startStep" in ss ? ss.startStep : null
     }
-    sI.d(RI, {
-      c: () => QI,
-      g: () => WI
+    xs.d(ds, {
+      b: () => Bs,
+      c: () => fs
     })
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

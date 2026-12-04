@@ -1,104 +1,104 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var II = __webpack_require__.u,
-        RI = __webpack_require__.e,
-        sI = {},
-        WI = {};
-      __webpack_require__.u = function(RI) {
-        return II(RI) + (sI.hasOwnProperty(RI) ? "?" + sI[RI] : "")
-      }, __webpack_require__.e = function(QI) {
-        return RI(QI).catch((function(RI) {
-          var TI = WI.hasOwnProperty(QI) ? WI[QI] : 4;
-          if (TI < 1) {
-            var eI = II(QI);
-            if (RI.message = "Loading chunk " + QI + " failed after 4 retries.\n(" + eI + ")", RI.request = eI, sI[QI] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete WI[QI]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === RI.code) {
-              var gI = __webpack_require__.miniCssF(QI);
-              RI.message = RI.message.replace("Loading chunk", "Loading CSS chunk").replace(eI, gI), RI.request = gI, "function" === typeof reportError ? reportError(RI) : console.error(RI);
-              var MI = [];
-              return __webpack_require__.f.j(QI, MI), Promise.all(MI)
+      var ss = __webpack_require__.u,
+        ds = __webpack_require__.e,
+        xs = {},
+        fs = {};
+      __webpack_require__.u = function(ds) {
+        return ss(ds) + (xs.hasOwnProperty(ds) ? "?" + xs[ds] : "")
+      }, __webpack_require__.e = function(Bs) {
+        return ds(Bs).catch((function(ds) {
+          var Gs = fs.hasOwnProperty(Bs) ? fs[Bs] : 4;
+          if (Gs < 1) {
+            var Ys = ss(Bs);
+            if (ds.message = "Loading chunk " + Bs + " failed after 4 retries.\n(" + Ys + ")", ds.request = Ys, xs[Bs] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete fs[Bs]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === ds.code) {
+              var Xs = __webpack_require__.miniCssF(Bs);
+              ds.message = ds.message.replace("Loading chunk", "Loading CSS chunk").replace(Ys, Xs), ds.request = Xs, "function" === typeof reportError ? reportError(ds) : console.error(ds);
+              var rs = [];
+              return __webpack_require__.f.j(Bs, rs), Promise.all(rs)
             }
-            throw RI
+            throw ds
           }
-          return new Promise((function(II) {
-            var RI = 4 - TI + 1;
+          return new Promise((function(ss) {
+            var ds = 4 - Gs + 1;
             setTimeout((function() {
-              var RI = "cache-bust=" + Date.now();
-              sI[QI] = RI, WI[QI] = TI - 1, II(__webpack_require__.e(QI))
-            }), function(II) {
-              return 500 * Math.pow(2, II)
-            }(RI))
+              var ds = "cache-bust=" + Date.now();
+              xs[Bs] = ds, fs[Bs] = Gs - 1, ss(__webpack_require__.e(Bs))
+            }), function(ss) {
+              return 500 * Math.pow(2, ss)
+            }(ds))
           }))
         }))
       }
     }
   })();
-  const II = {
-      draw(II, RI, sI, WI) {
-        const QI = new OffscreenCanvas(sI, WI),
-          TI = QI.getContext("2d", {
+  const ss = {
+      draw(ss, ds, xs, fs) {
+        const Bs = new OffscreenCanvas(xs, fs),
+          Gs = Bs.getContext("2d", {
             willReadFrequently: !0
           });
-        return TI ? (TI.drawImage(II, RI.x, 0, RI.width, II.height, 0, 0, sI, WI), {
-          pixels: TI.getImageData(0, 0, sI, WI).data,
+        return Gs ? (Gs.drawImage(ss, ds.x, 0, ds.width, ss.height, 0, 0, xs, fs), {
+          pixels: Gs.getImageData(0, 0, xs, fs).data,
           encode: async () => {
-            const II = await QI.convertToBlob({
+            const ss = await Bs.convertToBlob({
               type: "image/webp",
               quality: .85
             });
-            return new Promise(((RI, sI) => {
-              const WI = new FileReader;
-              WI.onload = () => {
-                RI(WI.result)
-              }, WI.onerror = () => {
-                var II;
-                sI(null !== (II = WI.error) && void 0 !== II ? II : new Error("the picture did not encode"))
-              }, WI.readAsDataURL(II)
+            return new Promise(((ds, xs) => {
+              const fs = new FileReader;
+              fs.onload = () => {
+                ds(fs.result)
+              }, fs.onerror = () => {
+                var ss;
+                xs(null !== (ss = fs.error) && void 0 !== ss ? ss : new Error("the picture did not encode"))
+              }, fs.readAsDataURL(ss)
             }))
           }
         }) : null
       }
     },
-    RI = globalThis.WorkerGlobalScope;
-  void 0 !== RI && globalThis instanceof RI && function(II, RI) {
-    let sI = Promise.resolve();
-    II.onmessage = WI => {
+    ds = globalThis.WorkerGlobalScope;
+  void 0 !== ds && globalThis instanceof ds && function(ss, ds) {
+    let xs = Promise.resolve();
+    ss.onmessage = fs => {
       let {
-        data: QI
-      } = WI;
-      sI = sI.then((async () => {
+        data: Bs
+      } = fs;
+      xs = xs.then((async () => {
         const {
-          id: sI,
-          bitmap: WI,
-          crop: TI,
-          width: eI,
-          height: gI
-        } = QI;
+          id: xs,
+          bitmap: fs,
+          crop: Gs,
+          width: Ys,
+          height: Xs
+        } = Bs;
         try {
-          const QI = RI.draw(WI, TI, eI, gI),
-            MI = null !== QI && function(II) {
-              for (let RI = 3; RI < II.length; RI += 4)
-                if (0 !== II[RI]) return !0;
+          const Bs = ds.draw(fs, Gs, Ys, Xs),
+            rs = null !== Bs && function(ss) {
+              for (let ds = 3; ds < ss.length; ds += 4)
+                if (0 !== ss[ds]) return !0;
               return !1
-            }(QI.pixels) ? await QI.encode() : null;
-          II.postMessage({
+            }(Bs.pixels) ? await Bs.encode() : null;
+          ss.postMessage({
             type: "pictured",
-            id: sI,
-            url: MI
+            id: xs,
+            url: rs
           })
-        } catch (MI) {
-          II.postMessage({
+        } catch (rs) {
+          ss.postMessage({
             type: "failed",
-            message: String(MI)
+            message: String(rs)
           })
         } finally {
-          WI.close()
+          fs.close()
         }
       }))
-    }, II.postMessage({
+    }, ss.postMessage({
       type: "started"
     })
-  }(globalThis, II)
+  }(globalThis, ss)
 })();

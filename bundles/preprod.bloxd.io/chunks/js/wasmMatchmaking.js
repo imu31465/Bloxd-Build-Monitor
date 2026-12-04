@@ -1,152 +1,152 @@
 export const id = 82;
 export const ids = [82, 192];
 export const modules = {
-  39761: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => XI,
-      d: () => wI,
-      h: () => cI,
-      j: () => AI
+  39810: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Fs,
+      h: () => is,
+      j: () => Ks,
+      m: () => Ns
     });
-    var WI = sI(36594),
-      QI = sI(3878),
-      TI = sI(3880),
-      eI = sI(10712),
-      gI = sI(1825),
-      MI = sI(73),
-      OI = sI(95),
-      lI = sI(1575);
+    var fs = xs(36659),
+      Bs = xs(3872),
+      Gs = xs(3875),
+      Ys = xs(10785),
+      Xs = xs(1765),
+      rs = xs(66),
+      Es = xs(88),
+      qs = xs(1518);
 
-    function AI() {
-      var II;
-      return (0, gI.i)(QI.f, (0, QI.z)()), (0, lI.jsx)(lI.Fragment, {
-        children: null === (II = (0, QI.z)()) || void 0 === II ? void 0 : II.content
+    function Ns() {
+      var ss;
+      return (0, Xs.f)(Bs.i, (0, Bs.A)()), (0, qs.jsx)(qs.Fragment, {
+        children: null === (ss = (0, Bs.A)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function cI(II) {
-      var RI;
+    function Ks(ss) {
+      var ds;
       let {
-        show: sI
-      } = II;
-      (0, gI.i)(QI.f, (0, QI.z)());
-      const OI = null === (RI = (0, QI.z)()) || void 0 === RI ? void 0 : RI.menu;
-      return (0, MI.useEffect)((() => {
-        var II;
-        sI || (null === OI || void 0 === OI || null === (II = OI.onClose) || void 0 === II || II.call(OI), (0, TI.p)())
-      }), [sI, OI]), (0, MI.useEffect)((() => sI ? (0, eI.f)(TI.y, TI.h) : void 0), [sI]), (0, lI.jsx)(WI.b, {
-        showing: sI,
+        show: xs
+      } = ss;
+      (0, Xs.f)(Bs.i, (0, Bs.A)());
+      const Es = null === (ds = (0, Bs.A)()) || void 0 === ds ? void 0 : ds.menu;
+      return (0, rs.useEffect)((() => {
+        var ss;
+        xs || (null === Es || void 0 === Es || null === (ss = Es.onClose) || void 0 === ss || ss.call(Es), (0, Gs.r)())
+      }), [xs, Es]), (0, rs.useEffect)((() => xs ? (0, Ys.i)(Gs.A, Gs.f) : void 0), [xs]), (0, qs.jsx)(fs.e, {
+        showing: xs,
         globallyUniqueKey: "clientGameMenu",
-        children: null === OI || void 0 === OI ? void 0 : OI.content
+        children: null === Es || void 0 === Es ? void 0 : Es.content
       })
     }
-    const zI = new Map,
-      JI = new Set;
+    const ws = new Map,
+      Ls = new Set;
 
-    function qI(II, RI) {
-      RI ? zI.set(II, RI) : zI.delete(II);
-      for (const sI of JI) sI()
+    function Vs(ss, ds) {
+      ds ? ws.set(ss, ds) : ws.delete(ss);
+      for (const xs of Ls) xs()
     }
 
-    function XI(II) {
+    function Fs(ss) {
       let {
-        placement: RI = "bottom"
-      } = II;
-      const sI = (0, MI.useRef)(null);
-      return (0, MI.useLayoutEffect)((() => {
-        const II = sI.current;
-        return qI(RI, II), () => {
-          zI.get(RI) === II && qI(RI, null)
+        placement: ds = "bottom"
+      } = ss;
+      const xs = (0, rs.useRef)(null);
+      return (0, rs.useLayoutEffect)((() => {
+        const ss = xs.current;
+        return Vs(ds, ss), () => {
+          ws.get(ds) === ss && Vs(ds, null)
         }
-      }), [RI]), (0, lI.jsx)("div", {
-        ref: sI,
-        id: `clientGameHud-${RI}`,
+      }), [ds]), (0, qs.jsx)("div", {
+        ref: xs,
+        id: `clientGameHud-${ds}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function wI(II) {
+    function is(ss) {
       let {
-        children: RI,
-        placement: sI = "bottom"
-      } = II;
-      const [WI, QI] = (0, MI.useState)((() => {
-        var II;
-        return null !== (II = zI.get(sI)) && void 0 !== II ? II : null
+        children: ds,
+        placement: xs = "bottom"
+      } = ss;
+      const [fs, Bs] = (0, rs.useState)((() => {
+        var ss;
+        return null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null
       }));
-      return (0, MI.useEffect)((() => {
-        const II = () => {
-          var II;
-          QI(null !== (II = zI.get(sI)) && void 0 !== II ? II : null)
+      return (0, rs.useEffect)((() => {
+        const ss = () => {
+          var ss;
+          Bs(null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null)
         };
-        return JI.add(II), II(), () => {
-          JI.delete(II)
+        return Ls.add(ss), ss(), () => {
+          Ls.delete(ss)
         }
-      }), [sI]), WI ? (0, OI.createPortal)(RI, WI) : null
+      }), [xs]), fs ? (0, Es.createPortal)(ds, fs) : null
     }
   },
-  39800: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => qI,
-      d: () => SI
+  39843: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Vs,
+      f: () => es
     });
-    sI(36555);
-    var WI = sI(73),
-      QI = sI(1825),
-      TI = sI(2452),
-      eI = sI(2488),
-      gI = sI(30),
-      MI = sI(3850),
-      OI = sI(39809),
-      lI = sI(39818),
-      AI = sI(36537),
-      cI = sI(36549),
-      zI = sI(36566),
-      JI = sI(1575);
-    const qI = (0, WI.memo)((function() {
-      var II;
+    xs(36612);
+    var fs = xs(66),
+      Bs = xs(1765),
+      Gs = xs(2367),
+      Ys = xs(2421),
+      Xs = xs(16),
+      rs = xs(3847),
+      Es = xs(39850),
+      qs = xs(39857),
+      Ns = xs(36595),
+      Ks = xs(36609),
+      ws = xs(36621),
+      Ls = xs(1518);
+    const Vs = (0, fs.memo)((function() {
+      var ss;
       const {
-        isTouchScreen: RI,
-        clientEscMenuOptions: sI,
-        scriptedCameraFacing: TI,
-        crosshairShownOverride: qI,
-        crosshairGameView: wI
-      } = (0, gI.n)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), EI = (0, MI.f)("gunshotOrigin"), kI = (0, WI.useRef)(null), bI = (0, WI.useRef)(!1), [xI, HI] = (0, WI.useState)(XI);
-      (0, QI.g)("cameraZoomSet", HI), (0, WI.useEffect)((() => {
-        HI(XI())
+        isTouchScreen: ds,
+        clientEscMenuOptions: xs,
+        scriptedCameraFacing: Gs,
+        crosshairShownOverride: Vs,
+        crosshairGameView: is
+      } = (0, Xs.o)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), Os = (0, rs.g)("gunshotOrigin"), ps = (0, fs.useRef)(null), us = (0, fs.useRef)(!1), [gs, Rs] = (0, fs.useState)(Fs);
+      (0, Bs.e)("cameraZoomSet", Rs), (0, fs.useEffect)((() => {
+        Rs(Fs())
       }), []);
-      const pI = (0, eI.g)("heldItemAim"),
-        KI = pI.gun,
-        rI = (0, zI.h)(),
-        dI = (0, WI.useRef)(rI);
-      dI.current = rI;
-      const [jI, nI] = (0, WI.useState)(!1);
-      (0, WI.useEffect)((() => (0, lI.g)("crosshairAccuracy", SI)), []), (0, QI.g)("mouseState", (II => {
+      const Ss = (0, Ys.j)("heldItemAim"),
+        Ws = Ss.gun,
+        cs = (0, ws.e)(),
+        Hs = (0, fs.useRef)(cs);
+      Hs.current = cs;
+      const [vs, Us] = (0, fs.useState)(!1);
+      (0, fs.useEffect)((() => (0, qs.f)("crosshairAccuracy", es)), []), (0, Bs.e)("mouseState", (ss => {
         let {
-          isDown: RI
-        } = II;
-        bI.current = RI, kI.current && (kI.current.style.transform = (0, cI.g)(RI, dI.current.growOnClick)), "shapes" === dI.current.style && nI(RI)
+          isDown: ds
+        } = ss;
+        us.current = ds, ps.current && (ps.current.style.transform = (0, Ks.d)(ds, Hs.current.growOnClick)), "shapes" === Hs.current.style && Us(ds)
       }));
-      const ZI = (0, AI.g)(RI, sI.touchActionButtons);
-      return (null !== (II = (0, OI.e)(wI, qI)) && void 0 !== II ? II : (0, OI.j)(pI, xI > 1, ZI, EI)) ? "movement" === TI || "cursor" === TI ? null : (0, JI.jsxs)(JI.Fragment, {
-        children: [KI && (0, JI.jsx)(vI, {
-          custom: rI.forGuns && "shapes" === rI.style ? rI : null,
-          touch: RI
-        }), !KI && (0, JI.jsx)(cI.c, {
-          settings: rI,
-          touch: RI,
-          pressRef: kI,
-          pressed: "shapes" === rI.style ? jI : bI.current
+      const Ts = (0, Ns.e)(ds, xs.touchActionButtons);
+      return (null !== (ss = (0, Es.b)(is, Vs)) && void 0 !== ss ? ss : (0, Es.i)(Ss, gs > 1, Ts, Os)) ? "movement" === Gs || "cursor" === Gs ? null : (0, Ls.jsxs)(Ls.Fragment, {
+        children: [Ws && (0, Ls.jsx)(bs, {
+          custom: cs.forGuns && "shapes" === cs.style ? cs : null,
+          touch: ds
+        }), !Ws && (0, Ls.jsx)(Ks.c, {
+          settings: cs,
+          touch: ds,
+          pressRef: ps,
+          pressed: "shapes" === cs.style ? vs : us.current
         })]
       }) : null
     }));
 
-    function XI() {
-      return TI.gameBridge.lookup("cameraZoom", null)
+    function Fs() {
+      return Gs.gameBridge.lookup("cameraZoom", null)
     }
-    const wI = [{
+    const is = [{
         current: null
       }, {
         current: null
@@ -155,340 +155,340 @@ export const modules = {
       }, {
         current: null
       }],
-      EI = {
+      Os = {
         current: null
       },
-      kI = {
+      ps = {
         current: null
       };
-    let bI = 0,
-      xI = 0;
+    let us = 0,
+      gs = 0;
 
-    function SI(II) {
-      xI = II, wI[0].current || EI.current || kI.current ? pI(II) : bI = II
+    function es(ss) {
+      gs = ss, is[0].current || Os.current || ps.current ? Ss(ss) : us = ss
     }
 
-    function HI(II) {
-      return ((0, OI.h)(II) - (0, OI.h)(0)) * window.innerHeight / 100
+    function Rs(ss) {
+      return ((0, Es.f)(ss) - (0, Es.f)(0)) * window.innerHeight / 100
     }
 
-    function pI(II) {
-      var RI;
-      if (null === (RI = kI.current) || void 0 === RI || RI.call(kI, HI(II)), wI[0].current) {
-        const RI = `${(0,OI.h)(II)}vh`;
-        wI[0].current.style.transform = `translateX(calc(0px - ${RI}))`, wI[1].current.style.transform = `translateX(calc(0px + ${RI}))`, wI[2].current.style.transform = `translateY(calc(0px - ${RI}))`, wI[3].current.style.transform = `translateY(calc(0px + ${RI}))`
+    function Ss(ss) {
+      var ds;
+      if (null === (ds = ps.current) || void 0 === ds || ds.call(ps, Rs(ss)), is[0].current) {
+        const ds = `${(0,Es.f)(ss)}vh`;
+        is[0].current.style.transform = `translateX(calc(0px - ${ds}))`, is[1].current.style.transform = `translateX(calc(0px + ${ds}))`, is[2].current.style.transform = `translateY(calc(0px - ${ds}))`, is[3].current.style.transform = `translateY(calc(0px + ${ds}))`
       }
-      EI.current && (EI.current.style.filter = `blur(${Math.round(II/10)}px)`)
+      Os.current && (Os.current.style.filter = `blur(${Math.round(ss/10)}px)`)
     }
 
-    function vI(II) {
+    function bs(ss) {
       let {
-        custom: RI,
-        touch: sI
-      } = II;
-      const TI = (0, QI.i)("aimingOverlay", "none"),
-        eI = "1.2vh",
-        gI = "0.3vh";
-      (0, WI.useEffect)((() => {
-        bI && pI(bI)
+        custom: ds,
+        touch: xs
+      } = ss;
+      const Gs = (0, Bs.f)("aimingOverlay", "none"),
+        Ys = "1.2vh",
+        Xs = "0.3vh";
+      (0, fs.useEffect)((() => {
+        us && Ss(us)
       }), []);
-      const MI = (0, WI.useRef)(null !== RI);
-      return (0, WI.useLayoutEffect)((() => {
-        var II;
-        RI ? null === (II = kI.current) || void 0 === II || II.call(kI, HI(xI)) : MI.current && pI(xI);
-        MI.current = null !== RI
-      }), [RI]), (0, JI.jsxs)(JI.Fragment, {
-        children: ["sniper" === TI && (0, JI.jsxs)("div", {
-          ref: EI,
+      const rs = (0, fs.useRef)(null !== ds);
+      return (0, fs.useLayoutEffect)((() => {
+        var ss;
+        ds ? null === (ss = ps.current) || void 0 === ss || ss.call(ps, Rs(gs)) : rs.current && Ss(gs);
+        rs.current = null !== ds
+      }), [ds]), (0, Ls.jsxs)(Ls.Fragment, {
+        children: ["sniper" === Gs && (0, Ls.jsxs)("div", {
+          ref: Os,
           className: "GunCrosshairOverlayWrapper",
-          children: [(0, JI.jsx)("div", {
+          children: [(0, Ls.jsx)("div", {
             className: "GunCrosshairOverlay"
-          }), (0, JI.jsx)("div", {
+          }), (0, Ls.jsx)("div", {
             className: "GunCrosshairOverlayLine1"
-          }), (0, JI.jsx)("div", {
+          }), (0, Ls.jsx)("div", {
             className: "GunCrosshairOverlayLine2"
-          }), (0, JI.jsx)("div", {
+          }), (0, Ls.jsx)("div", {
             className: "GunCrosshairOverlayDot"
           })]
-        }), (0, JI.jsxs)("div", {
+        }), (0, Ls.jsxs)("div", {
           className: "GunCrosshairWrapper",
           style: {
-            opacity: "sniper" === TI ? 0 : 1
+            opacity: "sniper" === Gs ? 0 : 1
           },
-          children: [RI && (0, JI.jsx)(cI.c, {
-            settings: RI,
-            touch: sI,
-            spreadRef: kI
-          }), !RI && (0, JI.jsxs)(JI.Fragment, {
-            children: [(0, JI.jsx)("div", {
+          children: [ds && (0, Ls.jsx)(Ks.c, {
+            settings: ds,
+            touch: xs,
+            spreadRef: ps
+          }), !ds && (0, Ls.jsxs)(Ls.Fragment, {
+            children: [(0, Ls.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: eI,
-                height: gI,
+                width: Ys,
+                height: Xs,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: wI[0]
-            }), (0, JI.jsx)("div", {
+              ref: is[0]
+            }), (0, Ls.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: eI,
-                height: gI,
+                width: Ys,
+                height: Xs,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: wI[1]
-            }), (0, JI.jsx)("div", {
+              ref: is[1]
+            }), (0, Ls.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: gI,
-                height: eI,
+                width: Xs,
+                height: Ys,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: wI[2]
-            }), (0, JI.jsx)("div", {
+              ref: is[2]
+            }), (0, Ls.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: gI,
-                height: eI,
+                width: Xs,
+                height: Ys,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: wI[3]
+              ref: is[3]
             })]
           })]
         })]
       })
     }
   },
-  36549: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => qI,
-      g: () => JI
+  36609: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Vs,
+      d: () => Ls
     });
-    sI(36555);
-    var WI = sI(1368),
-      QI = sI.n(WI),
-      TI = sI(73),
-      eI = sI(36546);
+    xs(36612);
+    var fs = xs(1311),
+      Bs = xs.n(fs),
+      Gs = xs(66),
+      Ys = xs(36600);
 
-    function gI(II, RI) {
-      return Math.max(1, Math.round(II * RI))
+    function Xs(ss, ds) {
+      return Math.max(1, Math.round(ss * ds))
     }
 
-    function MI(II, RI) {
-      const sI = RI * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        WI = function(II, RI) {
-          if (II.lines) return gI(II.lineThickness, RI) % 2;
-          if (II.dot) return gI(II.dotSize, RI) % 2;
-          return OI(II, RI) % 2
-        }(II, RI),
-        QI = lI(II.lineThickness * sI, WI),
-        TI = gI(II.lineLength, sI),
-        eI = Math.round(II.gap * sI),
-        MI = II.outline > 0 ? gI(II.outline, sI) : 0,
-        cI = [];
-      if (II.lines && (cI.push({
-          x: QI + eI,
+    function rs(ss, ds) {
+      const xs = ds * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        fs = function(ss, ds) {
+          if (ss.lines) return Xs(ss.lineThickness, ds) % 2;
+          if (ss.dot) return Xs(ss.dotSize, ds) % 2;
+          return Es(ss, ds) % 2
+        }(ss, ds),
+        Bs = qs(ss.lineThickness * xs, fs),
+        Gs = Xs(ss.lineLength, xs),
+        Ys = Math.round(ss.gap * xs),
+        rs = ss.outline > 0 ? Xs(ss.outline, xs) : 0,
+        Ks = [];
+      if (ss.lines && (Ks.push({
+          x: Bs + Ys,
           y: 0,
-          w: TI,
-          h: QI,
+          w: Gs,
+          h: Bs,
           arm: "right"
-        }), cI.push({
-          x: -eI - TI,
+        }), Ks.push({
+          x: -Ys - Gs,
           y: 0,
-          w: TI,
-          h: QI,
+          w: Gs,
+          h: Bs,
           arm: "left"
-        }), cI.push({
+        }), Ks.push({
           x: 0,
-          y: QI + eI,
-          w: QI,
-          h: TI,
+          y: Bs + Ys,
+          w: Bs,
+          h: Gs,
           arm: "down"
-        }), II.tStyle || cI.push({
+        }), ss.tStyle || Ks.push({
           x: 0,
-          y: -eI - TI,
-          w: QI,
-          h: TI,
+          y: -Ys - Gs,
+          w: Bs,
+          h: Gs,
           arm: "up"
-        }), 0 === eI && cI.push({
+        }), 0 === Ys && Ks.push({
           x: 0,
           y: 0,
-          w: QI,
-          h: QI
-        })), II.dot) {
-        const RI = lI(II.dotSize * sI, WI),
-          TI = II.lines && 0 === eI && II.dotSize > II.lineThickness ? Math.max(RI, QI + 2) : RI,
-          gI = (QI - TI) / 2;
-        cI.push({
-          x: gI,
-          y: gI,
-          w: TI,
-          h: TI
+          w: Bs,
+          h: Bs
+        })), ss.dot) {
+        const ds = qs(ss.dotSize * xs, fs),
+          Gs = ss.lines && 0 === Ys && ss.dotSize > ss.lineThickness ? Math.max(ds, Bs + 2) : ds,
+          Xs = (Bs - Gs) / 2;
+        Ks.push({
+          x: Xs,
+          y: Xs,
+          w: Gs,
+          h: Gs
         })
       }
-      const zI = cI.map((II => ({
-        ...II,
-        x: II.x - MI,
-        y: II.y - MI,
-        w: II.w + 2 * MI,
-        h: II.h + 2 * MI
+      const ws = Ks.map((ss => ({
+        ...ss,
+        x: ss.x - rs,
+        y: ss.y - rs,
+        w: ss.w + 2 * rs,
+        h: ss.h + 2 * rs
       })));
-      let JI = null,
-        qI = null;
-      if (II.circle) {
-        const RI = gI(II.circleThickness, sI),
-          TI = function(II, RI) {
-            return II + (II % 2 === RI ? 0 : 1)
-          }(OI(II, sI), WI),
-          eI = (QI - TI) / 2;
-        JI = AI(eI, TI, RI), MI > 0 && (qI = AI(eI - MI, TI + 2 * MI, RI + 2 * MI))
+      let Ls = null,
+        Vs = null;
+      if (ss.circle) {
+        const ds = Xs(ss.circleThickness, xs),
+          Gs = function(ss, ds) {
+            return ss + (ss % 2 === ds ? 0 : 1)
+          }(Es(ss, xs), fs),
+          Ys = (Bs - Gs) / 2;
+        Ls = Ns(Ys, Gs, ds), rs > 0 && (Vs = Ns(Ys - rs, Gs + 2 * rs, ds + 2 * rs))
       }
       return {
-        cell: QI,
-        fills: cI,
-        outlines: MI > 0 ? zI : [],
-        ring: JI,
-        ringOutline: qI
+        cell: Bs,
+        fills: Ks,
+        outlines: rs > 0 ? ws : [],
+        ring: Ls,
+        ringOutline: Vs
       }
     }
 
-    function OI(II, RI) {
-      return Math.round(II.circleRadius * RI * 2 + gI(II.circleThickness, RI))
+    function Es(ss, ds) {
+      return Math.round(ss.circleRadius * ds * 2 + Xs(ss.circleThickness, ds))
     }
 
-    function lI(II, RI) {
-      return Math.max(2 - RI, 2 * Math.round((II - RI) / 2) + RI)
+    function qs(ss, ds) {
+      return Math.max(2 - ds, 2 * Math.round((ss - ds) / 2) + ds)
     }
 
-    function AI(II, RI, sI) {
-      const WI = 2 * sI >= RI - 1;
+    function Ns(ss, ds, xs) {
+      const fs = 2 * xs >= ds - 1;
       return {
-        x: II,
-        y: II,
-        size: RI,
-        border: Math.min(sI, Math.floor(RI / 2)),
-        filled: WI
+        x: ss,
+        y: ss,
+        size: ds,
+        border: Math.min(xs, Math.floor(ds / 2)),
+        filled: fs
       }
     }
-    var cI = sI(1575);
-    const zI = 1.4;
+    var Ks = xs(1518);
+    const ws = 1.4;
 
-    function JI(II, RI) {
-      return II && RI ? `scale(${zI})` : "scale(1)"
+    function Ls(ss, ds) {
+      return ss && ds ? `scale(${ws})` : "scale(1)"
     }
 
-    function qI(II) {
-      return "classic" === II.settings.style ? (0, cI.jsx)(EI, {
-        ...II
-      }) : (0, cI.jsx)(vI, {
-        ...II
+    function Vs(ss) {
+      return "classic" === ss.settings.style ? (0, Ks.jsx)(Os, {
+        ...ss
+      }) : (0, Ks.jsx)(bs, {
+        ...ss
       })
     }
-    const XI = .125;
+    const Fs = .125;
 
-    function wI(II, RI) {
-      const sI = {};
-      if (II.color !== eI.g.color && (sI.color = (0, eI.j)(II.color)), II.opacity !== eI.g.opacity && (sI.opacity = II.opacity / 100), II.outline !== eI.g.outline || II.outlineColor !== eI.g.outlineColor) {
-        const RI = II.outline,
-          WI = (0, eI.j)(II.outlineColor);
-        sI.textShadow = RI > 0 ? `-${RI}px 0 ${WI}, 0 ${RI}px ${WI}, ${RI}px 0 ${WI}, 0 -${RI}px ${WI}` : "none"
+    function is(ss, ds) {
+      const xs = {};
+      if (ss.color !== Ys.e.color && (xs.color = (0, Ys.i)(ss.color)), ss.opacity !== Ys.e.opacity && (xs.opacity = ss.opacity / 100), ss.outline !== Ys.e.outline || ss.outlineColor !== Ys.e.outlineColor) {
+        const ds = ss.outline,
+          fs = (0, Ys.i)(ss.outlineColor);
+        xs.textShadow = ds > 0 ? `-${ds}px 0 ${fs}, 0 ${ds}px ${fs}, ${ds}px 0 ${fs}, 0 -${ds}px ${fs}` : "none"
       }
-      if (II.size !== eI.g.size) {
-        const WI = II.size / 100;
-        sI.fontSize = RI ? `calc(max(1.3rem, 18px) * ${WI})` : `calc(1.3rem * ${WI})`, sI.marginTop = `-${XI}em`, sI.transformOrigin = `50% calc(50% + ${XI}em)`
+      if (ss.size !== Ys.e.size) {
+        const fs = ss.size / 100;
+        xs.fontSize = ds ? `calc(max(1.3rem, 18px) * ${fs})` : `calc(1.3rem * ${fs})`, xs.marginTop = `-${Fs}em`, xs.transformOrigin = `50% calc(50% + ${Fs}em)`
       }
-      return sI
+      return xs
     }
 
-    function EI(II) {
+    function Os(ss) {
       let {
-        settings: RI,
-        touch: sI,
-        inPreview: WI,
-        inEditor: TI,
-        pressed: eI = !1,
-        pressRef: gI
-      } = II;
-      return (0, cI.jsx)("div", {
-        className: QI()("Crosshair", {
-          Touch: sI,
-          CrosshairInPreview: WI,
-          CrosshairInEditor: TI || WI
+        settings: ds,
+        touch: xs,
+        inPreview: fs,
+        inEditor: Gs,
+        pressed: Ys = !1,
+        pressRef: Xs
+      } = ss;
+      return (0, Ks.jsx)("div", {
+        className: Bs()("Crosshair", {
+          Touch: xs,
+          CrosshairInPreview: fs,
+          CrosshairInEditor: Gs || fs
         }),
-        ref: gI,
+        ref: Xs,
         style: {
-          transform: JI(eI, RI.growOnClick),
-          ...wI(RI, sI)
+          transform: Ls(Ys, ds.growOnClick),
+          ...is(ds, xs)
         },
         children: "+"
       })
     }
 
-    function kI(II, RI) {
-      return II / RI + "px"
+    function ps(ss, ds) {
+      return ss / ds + "px"
     }
 
-    function bI(II, RI, sI, WI) {
+    function us(ss, ds, xs, fs) {
       return {
-        ...HI(II, RI, sI),
-        width: kI(II.w, sI),
-        height: kI(II.h, sI),
-        background: WI
+        ...Rs(ss, ds, xs),
+        width: ps(ss.w, xs),
+        height: ps(ss.h, xs),
+        background: fs
       }
     }
 
-    function xI(II, RI, sI) {
+    function gs(ss, ds, xs) {
       return {
-        left: kI(II.x, RI),
-        top: kI(II.y, RI),
-        width: kI(II.size, RI),
-        height: kI(II.size, RI),
-        borderWidth: kI(II.border, RI),
-        borderColor: sI,
-        background: II.filled ? sI : void 0
+        left: ps(ss.x, ds),
+        top: ps(ss.y, ds),
+        width: ps(ss.size, ds),
+        height: ps(ss.size, ds),
+        borderWidth: ps(ss.border, ds),
+        borderColor: xs,
+        background: ss.filled ? xs : void 0
       }
     }
-    const SI = {
+    const es = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function HI(II, RI, sI) {
-      const [WI, QI] = II.arm ? SI[II.arm] : [0, 0], TI = Math.round(RI * sI);
+    function Rs(ss, ds, xs) {
+      const [fs, Bs] = ss.arm ? es[ss.arm] : [0, 0], Gs = Math.round(ds * xs);
       return {
-        left: kI(II.x + WI * TI, sI),
-        top: kI(II.y + QI * TI, sI)
+        left: ps(ss.x + fs * Gs, xs),
+        top: ps(ss.y + Bs * Gs, xs)
       }
     }
 
-    function pI(II) {
-      return II.arm ? {
-        "data-arm": II.arm,
-        "data-x": II.x,
-        "data-y": II.y
+    function Ss(ss) {
+      return ss.arm ? {
+        "data-arm": ss.arm,
+        "data-x": ss.x,
+        "data-y": ss.y
       } : {}
     }
 
-    function vI(II) {
+    function bs(ss) {
       let {
-        settings: RI,
-        inPreview: sI,
-        inEditor: WI,
-        pressed: gI = !1,
-        spread: OI,
-        spreadRef: lI
-      } = II;
-      const AI = (0, TI.useRef)(null),
+        settings: ds,
+        inPreview: xs,
+        inEditor: fs,
+        pressed: Xs = !1,
+        spread: Es,
+        spreadRef: qs
+      } = ss;
+      const Ns = (0, Gs.useRef)(null),
         {
-          box: JI,
-          dpr: qI
-        } = function(II) {
-          const [RI, sI] = (0, TI.useState)({
+          box: Ls,
+          dpr: Vs
+        } = function(ss) {
+          const [ds, xs] = (0, Gs.useState)({
             box: {
               left: 0,
               top: 0,
@@ -497,200 +497,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, TI.useLayoutEffect)((() => {
-            const RI = II.current;
-            if (!RI) return;
-            const WI = () => {
-              const II = RI.getBoundingClientRect(),
-                WI = window.devicePixelRatio || 1;
-              sI((RI => RI.dpr === WI && RI.box.left === II.left && RI.box.top === II.top && RI.box.width === II.width && RI.box.height === II.height ? RI : {
+          return (0, Gs.useLayoutEffect)((() => {
+            const ds = ss.current;
+            if (!ds) return;
+            const fs = () => {
+              const ss = ds.getBoundingClientRect(),
+                fs = window.devicePixelRatio || 1;
+              xs((ds => ds.dpr === fs && ds.box.left === ss.left && ds.box.top === ss.top && ds.box.width === ss.width && ds.box.height === ss.height ? ds : {
                 box: {
-                  left: II.left,
-                  top: II.top,
-                  width: II.width,
-                  height: II.height
+                  left: ss.left,
+                  top: ss.top,
+                  width: ss.width,
+                  height: ss.height
                 },
-                dpr: WI
+                dpr: fs
               }))
             };
-            WI();
-            const QI = new ResizeObserver(WI);
-            return QI.observe(RI), window.addEventListener("resize", WI), window.addEventListener("scroll", WI, !0), () => {
-              QI.disconnect(), window.removeEventListener("resize", WI), window.removeEventListener("scroll", WI, !0)
+            fs();
+            const Bs = new ResizeObserver(fs);
+            return Bs.observe(ds), window.addEventListener("resize", fs), window.addEventListener("scroll", fs, !0), () => {
+              Bs.disconnect(), window.removeEventListener("resize", fs), window.removeEventListener("scroll", fs, !0)
             }
-          }), [II]), RI
-        }(AI),
-        XI = (0, TI.useRef)(qI);
-      XI.current = qI;
-      const wI = MI(RI, qI, gI && RI.growOnClick ? zI : 1),
-        EI = function(II, RI, sI) {
-          const WI = Math.round((II.left + II.width / 2) * sI - RI / 2),
-            QI = Math.round((II.top + II.height / 2) * sI - RI / 2);
+          }), [ss]), ds
+        }(Ns),
+        Fs = (0, Gs.useRef)(Vs);
+      Fs.current = Vs;
+      const is = rs(ds, Vs, Xs && ds.growOnClick ? ws : 1),
+        Os = function(ss, ds, xs) {
+          const fs = Math.round((ss.left + ss.width / 2) * xs - ds / 2),
+            Bs = Math.round((ss.top + ss.height / 2) * xs - ds / 2);
           return {
-            x: WI / sI - II.left,
-            y: QI / sI - II.top
+            x: fs / xs - ss.left,
+            y: Bs / xs - ss.top
           }
-        }(JI, wI.cell, qI),
-        kI = (0, eI.j)(RI.color),
-        SI = (0, eI.j)(RI.outlineColor),
-        vI = (0, TI.useRef)(0);
-      (0, TI.useLayoutEffect)((() => {
-        if (lI) return lI.current = II => {
-          var RI;
-          vI.current = II, null === (RI = AI.current) || void 0 === RI || RI.querySelectorAll("[data-arm]").forEach((RI => {
-            Object.assign(RI.style, HI(function(II) {
+        }(Ls, is.cell, Vs),
+        ps = (0, Ys.i)(ds.color),
+        es = (0, Ys.i)(ds.outlineColor),
+        bs = (0, Gs.useRef)(0);
+      (0, Gs.useLayoutEffect)((() => {
+        if (qs) return qs.current = ss => {
+          var ds;
+          bs.current = ss, null === (ds = Ns.current) || void 0 === ds || ds.querySelectorAll("[data-arm]").forEach((ds => {
+            Object.assign(ds.style, Rs(function(ss) {
               return {
-                x: Number(II.dataset.x),
-                y: Number(II.dataset.y),
-                arm: II.dataset.arm
+                x: Number(ss.dataset.x),
+                y: Number(ss.dataset.y),
+                arm: ss.dataset.arm
               }
-            }(RI), II, XI.current))
+            }(ds), ss, Fs.current))
           }))
         }, () => {
-          lI.current = null
+          qs.current = null
         }
-      }), [lI]);
-      const KI = null !== OI && void 0 !== OI ? OI : vI.current;
-      return (0, cI.jsx)("div", {
-        ref: AI,
-        className: QI()("CrosshairShapes", {
-          CrosshairInPreview: sI,
-          CrosshairInEditor: WI || sI,
-          CrosshairSpreads: void 0 !== lI
+      }), [qs]);
+      const Ws = null !== Es && void 0 !== Es ? Es : bs.current;
+      return (0, Ks.jsx)("div", {
+        ref: Ns,
+        className: Bs()("CrosshairShapes", {
+          CrosshairInPreview: xs,
+          CrosshairInEditor: fs || xs,
+          CrosshairSpreads: void 0 !== qs
         }),
-        children: (0, cI.jsx)("div", {
+        children: (0, Ks.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: EI.x,
-            top: EI.y,
-            opacity: RI.opacity / 100
+            left: Os.x,
+            top: Os.y,
+            opacity: ds.opacity / 100
           },
-          children: (0, cI.jsxs)("div", {
+          children: (0, Ks.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [wI.ringOutline && (0, cI.jsx)("div", {
+            children: [is.ringOutline && (0, Ks.jsx)("div", {
               className: "CrosshairRing",
-              style: xI(wI.ringOutline, qI, SI)
-            }), wI.outlines.map(((II, RI) => (0, cI.jsx)("div", {
+              style: gs(is.ringOutline, Vs, es)
+            }), is.outlines.map(((ss, ds) => (0, Ks.jsx)("div", {
               className: "CrosshairPart",
-              ...pI(II),
-              style: bI(II, KI, qI, SI)
-            }, `o${RI}`))), wI.ring && (0, cI.jsx)("div", {
+              ...Ss(ss),
+              style: us(ss, Ws, Vs, es)
+            }, `o${ds}`))), is.ring && (0, Ks.jsx)("div", {
               className: "CrosshairRing",
-              style: xI(wI.ring, qI, kI)
-            }), wI.fills.map(((II, RI) => (0, cI.jsx)("div", {
+              style: gs(is.ring, Vs, ps)
+            }), is.fills.map(((ss, ds) => (0, Ks.jsx)("div", {
               className: "CrosshairPart",
-              ...pI(II),
-              style: bI(II, KI, qI, kI)
-            }, `f${RI}`)))]
+              ...Ss(ss),
+              style: us(ss, Ws, Vs, ps)
+            }, `f${ds}`)))]
           })
         })
       })
     }
   },
-  36557: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => lI,
-      g: () => XI,
-      i: () => qI
+  36615: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => qs,
+      g: () => Fs,
+      j: () => Vs
     });
-    var WI = sI(36546);
-    const QI = "XH1-",
-      TI = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      eI = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      gI = ["color", "outlineColor"],
-      MI = 1 + 3 * gI.length + eI.length + 1,
-      OI = Math.ceil(8 * MI / Math.log2(62)),
-      lI = QI.length + OI;
+    var fs = xs(36600);
+    const Bs = "XH1-",
+      Gs = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      Ys = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      Xs = ["color", "outlineColor"],
+      rs = 1 + 3 * Xs.length + Ys.length + 1,
+      Es = Math.ceil(8 * rs / Math.log2(62)),
+      qs = Bs.length + Es;
 
-    function AI(II) {
-      let RI = 90;
-      for (const sI of II) RI = 31 * RI + sI & 255;
-      return RI
+    function Ns(ss) {
+      let ds = 90;
+      for (const xs of ss) ds = 31 * ds + xs & 255;
+      return ds
     }
-    const cI = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      zI = BigInt(cI.length);
+    const Ks = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      ws = BigInt(Ks.length);
 
-    function JI(II, RI) {
-      let sI = 0n;
-      for (const QI of II) {
-        const II = cI.indexOf(QI);
-        if (II < 0) return null;
-        sI = sI * zI + BigInt(II)
+    function Ls(ss, ds) {
+      let xs = 0n;
+      for (const Bs of ss) {
+        const ss = Ks.indexOf(Bs);
+        if (ss < 0) return null;
+        xs = xs * ws + BigInt(ss)
       }
-      if (sI >> BigInt(8 * RI) !== 0n) return null;
-      const WI = [];
-      for (let QI = 0; QI < RI; QI++) WI.unshift(Number(0xffn & sI)), sI >>= 8n;
-      return WI
+      if (xs >> BigInt(8 * ds) !== 0n) return null;
+      const fs = [];
+      for (let Bs = 0; Bs < ds; Bs++) fs.unshift(Number(0xffn & xs)), xs >>= 8n;
+      return fs
     }
 
-    function qI(II) {
-      let RI = "shapes" === II.style ? 1 : 0;
-      TI.forEach(((sI, WI) => {
-        II[sI] && (RI |= 1 << WI + 1)
+    function Vs(ss) {
+      let ds = "shapes" === ss.style ? 1 : 0;
+      Gs.forEach(((xs, fs) => {
+        ss[xs] && (ds |= 1 << fs + 1)
       }));
-      const sI = [RI];
-      for (const QI of gI) {
-        const RI = (0, WI.i)(QI, II[QI]);
-        sI.push(RI >> 16 & 255, RI >> 8 & 255, 255 & RI)
+      const xs = [ds];
+      for (const Bs of Xs) {
+        const ds = (0, fs.h)(Bs, ss[Bs]);
+        xs.push(ds >> 16 & 255, ds >> 8 & 255, 255 & ds)
       }
-      for (const QI of eI) {
+      for (const Bs of Ys) {
         const {
-          min: RI,
-          step: TI
-        } = WI.e[QI];
-        sI.push(Math.round(((0, WI.i)(QI, II[QI]) - RI) / TI))
+          min: ds,
+          step: Gs
+        } = fs.b[Bs];
+        xs.push(Math.round(((0, fs.h)(Bs, ss[Bs]) - ds) / Gs))
       }
-      return sI.push(AI(sI)), QI + function(II, RI) {
-        let sI = 0n;
-        for (const QI of II) sI = sI << 8n | BigInt(QI);
-        let WI = "";
-        for (let QI = 0; QI < RI; QI++) WI = cI[Number(sI % zI)] + WI, sI /= zI;
-        return WI
-      }(sI, OI)
+      return xs.push(Ns(xs)), Bs + function(ss, ds) {
+        let xs = 0n;
+        for (const Bs of ss) xs = xs << 8n | BigInt(Bs);
+        let fs = "";
+        for (let Bs = 0; Bs < ds; Bs++) fs = Ks[Number(xs % ws)] + fs, xs /= ws;
+        return fs
+      }(xs, Es)
     }
 
-    function XI(II) {
-      for (const RI of II.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${OI}})`, "gi"))) {
-        const II = wI(JI(RI[1], MI));
-        if (II) return II
+    function Fs(ss) {
+      for (const ds of ss.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Es}})`, "gi"))) {
+        const ss = is(Ls(ds[1], rs));
+        if (ss) return ss
       }
       return null
     }
 
-    function wI(II) {
-      if (!II || II.length !== MI || AI(II.slice(0, -1)) !== II[II.length - 1]) return null;
-      const RI = II[0],
-        sI = {
-          ...WI.g,
-          style: 1 & RI ? "shapes" : "classic"
+    function is(ss) {
+      if (!ss || ss.length !== rs || Ns(ss.slice(0, -1)) !== ss[ss.length - 1]) return null;
+      const ds = ss[0],
+        xs = {
+          ...fs.e,
+          style: 1 & ds ? "shapes" : "classic"
         };
-      TI.forEach(((II, WI) => {
-        sI[II] = 0 !== (RI & 1 << WI + 1)
+      Gs.forEach(((ss, fs) => {
+        xs[ss] = 0 !== (ds & 1 << fs + 1)
       }));
-      let QI = 1;
-      for (const WI of gI) sI[WI] = II[QI] << 16 | II[QI + 1] << 8 | II[QI + 2], QI += 3;
-      for (const TI of eI) {
+      let Bs = 1;
+      for (const fs of Xs) xs[fs] = ss[Bs] << 16 | ss[Bs + 1] << 8 | ss[Bs + 2], Bs += 3;
+      for (const Gs of Ys) {
         const {
-          min: RI,
-          step: eI
-        } = WI.e[TI];
-        sI[TI] = (0, WI.i)(TI, RI + II[QI] * eI), QI++
+          min: ds,
+          step: Ys
+        } = fs.b[Gs];
+        xs[Gs] = (0, fs.h)(Gs, ds + ss[Bs] * Ys), Bs++
       }
-      return sI
+      return xs
     }
   },
-  36546: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => WI,
-      g: () => QI,
-      i: () => TI,
-      j: () => OI,
-      l: () => MI,
-      m: () => lI,
-      p: () => gI,
-      q: () => eI
+  36600: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => fs,
+      e: () => Bs,
+      h: () => Gs,
+      i: () => Es,
+      k: () => rs,
+      o: () => qs,
+      r: () => Xs,
+      t: () => Ys
     });
-    const WI = {
+    const fs = {
         opacity: {
           min: 5,
           max: 100,
@@ -747,7 +747,7 @@ export const modules = {
           step: 1
         }
       },
-      QI = Object.freeze({
+      Bs = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -768,682 +768,695 @@ export const modules = {
         forGuns: !1
       });
 
-    function TI(II, RI) {
-      var sI;
+    function Gs(ss, ds) {
+      var xs;
       const {
-        min: TI,
-        max: eI,
-        step: gI
-      } = WI[II];
-      if (!Number.isFinite(RI)) return QI[II];
-      const MI = (null !== (sI = String(gI).split(".")[1]) && void 0 !== sI ? sI : "").length,
-        OI = Number((Math.round(RI / gI) * gI).toFixed(MI));
-      return Math.min(eI, Math.max(TI, OI))
+        min: Gs,
+        max: Ys,
+        step: Xs
+      } = fs[ss];
+      if (!Number.isFinite(ds)) return Bs[ss];
+      const rs = (null !== (xs = String(Xs).split(".")[1]) && void 0 !== xs ? xs : "").length,
+        Es = Number((Math.round(ds / Xs) * Xs).toFixed(rs));
+      return Math.min(Ys, Math.max(Gs, Es))
     }
 
-    function eI(II, RI, sI) {
-      const WI = "number" === typeof sI ? TI(RI, sI) : sI;
+    function Ys(ss, ds, xs) {
+      const fs = "number" === typeof xs ? Gs(ds, xs) : xs;
       return {
-        ...II,
-        [RI]: WI
+        ...ss,
+        [ds]: fs
       }
     }
 
-    function gI(II, RI) {
-      let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(QI).every((WI => sI.includes(WI) || II[WI] === RI[WI]))
+    function Xs(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(Bs).every((fs => xs.includes(fs) || ss[fs] === ds[fs]))
     }
 
-    function MI(II) {
-      return gI(II, QI)
+    function rs(ss) {
+      return Xs(ss, Bs)
     }
 
-    function OI(II) {
-      return `#${II.toString(16).padStart(6,"0")}`
+    function Es(ss) {
+      return `#${ss.toString(16).padStart(6,"0")}`
     }
 
-    function lI(II) {
-      const RI = /^#?([0-9a-f]{6})$/i.exec(II.trim());
-      return RI ? parseInt(RI[1], 16) : null
+    function qs(ss) {
+      const ds = /^#?([0-9a-f]{6})$/i.exec(ss.trim());
+      return ds ? parseInt(ds[1], 16) : null
     }
   },
-  36566: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => AI,
-      h: () => cI
+  36621: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ns,
+      e: () => Ks
     });
-    var WI = sI(73),
-      QI = sI(43),
-      TI = sI(36557),
-      eI = sI(36546);
-    const gI = "crosshairCode";
-    let MI = null;
-    const OI = new Set;
+    var fs = xs(66),
+      Bs = xs(31),
+      Gs = xs(36615),
+      Ys = xs(36600);
+    const Xs = "crosshairCode";
+    let rs = null;
+    const Es = new Set;
 
-    function lI() {
-      if (null === MI) {
-        var II;
-        const RI = QI.j.getItem(gI);
-        MI = null !== (II = "string" === typeof RI ? (0, TI.g)(RI) : null) && void 0 !== II ? II : eI.g
+    function qs() {
+      if (null === rs) {
+        var ss;
+        const ds = Bs.i.getItem(Xs);
+        rs = null !== (ss = "string" === typeof ds ? (0, Gs.g)(ds) : null) && void 0 !== ss ? ss : Ys.e
       }
-      return MI
+      return rs
     }
 
-    function AI(II) {
-      MI = II, (0, eI.l)(II) ? QI.j.removeItem(gI) : QI.j.setItem(gI, (0, TI.i)(II));
-      for (const RI of OI) RI()
+    function Ns(ss) {
+      rs = ss, (0, Ys.k)(ss) ? Bs.i.removeItem(Xs) : Bs.i.setItem(Xs, (0, Gs.j)(ss));
+      for (const ds of Es) ds()
     }
 
-    function cI() {
-      const [II, RI] = (0, WI.useState)(lI);
-      return (0, WI.useEffect)((() => {
-        const II = () => {
-          RI(lI())
+    function Ks() {
+      const [ss, ds] = (0, fs.useState)(qs);
+      return (0, fs.useEffect)((() => {
+        const ss = () => {
+          ds(qs())
         };
-        return II(), sI = II, OI.add(sI), () => {
-          OI.delete(sI)
+        return ss(), xs = ss, Es.add(xs), () => {
+          Es.delete(xs)
         };
-        var sI
-      }), []), II
+        var xs
+      }), []), ss
     }
   },
-  10974: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => QI,
-      h: () => eI
+  11008: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Bs,
+      e: () => Ys
     });
-    var WI = sI(226);
-    class QI {
+    var fs = xs(849);
+    class Bs {
       constructor() {
         this.marks = new Map, this.fromTap = !1
       }
-      mark(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(II) || this.marks.set(II, RI)
+      mark(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(ss) || this.marks.set(ss, ds)
       }
       marked() {
-        return WI.P.flatMap((II => {
-          var RI;
-          const sI = null !== (RI = this.marks.get(II)) && void 0 !== RI ? RI : TI.marks.get(II);
-          return void 0 === sI ? [] : [
-            [II, sI]
+        return fs.S.flatMap((ss => {
+          var ds;
+          const xs = null !== (ds = this.marks.get(ss)) && void 0 !== ds ? ds : Gs.marks.get(ss);
+          return void 0 === xs ? [] : [
+            [ss, xs]
           ]
         }))
       }
     }
-    const TI = new QI;
+    const Gs = new Bs;
 
-    function eI(II) {
-      TI.mark(II)
+    function Ys(ss) {
+      Gs.mark(ss)
     }
   },
-  39809: (II, RI, sI) => {
-    function WI(II, RI, sI, WI) {
-      return !(sI && !II.aimable) && (!RI || II.gun && "head" !== WI)
+  39850: (ss, ds, xs) => {
+    function fs(ss, ds, xs, fs) {
+      return !(xs && !ss.aimable) && (!ds || ss.gun && "head" !== fs)
     }
 
-    function QI(II) {
-      return Math.max(.1 * II, 1)
+    function Bs(ss) {
+      return Math.max(.1 * ss, 1)
     }
 
-    function TI(II, RI) {
-      return !II && RI
+    function Gs(ss, ds) {
+      return !ss && ds
     }
-    sI.d(RI, {
-      e: () => TI,
-      h: () => QI,
-      j: () => WI
+    xs.d(ds, {
+      b: () => Gs,
+      f: () => Bs,
+      i: () => fs
     })
   },
-  39818: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => gI,
-      g: () => eI
+  39857: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Xs,
+      f: () => Ys
     });
-    let WI = null;
-    const QI = {
+    let fs = null;
+    const Bs = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      TI = {
-        crosshairAccuracy: II => {
-          const RI = QI.crosshairAccuracy.at(-1);
-          RI ? RI.hook(II) : WI = II
+      Gs = {
+        crosshairAccuracy: ss => {
+          const ds = Bs.crosshairAccuracy.at(-1);
+          ds ? ds.hook(ss) : fs = ss
         },
-        turnDamageIndicators: II => {
-          var RI;
-          null === (RI = QI.turnDamageIndicators.at(-1)) || void 0 === RI || RI.hook(II)
+        turnDamageIndicators: ss => {
+          var ds;
+          null === (ds = Bs.turnDamageIndicators.at(-1)) || void 0 === ds || ds.hook(ss)
         },
-        turnSoundCues: II => {
-          var RI;
-          null === (RI = QI.turnSoundCues.at(-1)) || void 0 === RI || RI.hook(II)
+        turnSoundCues: ss => {
+          var ds;
+          null === (ds = Bs.turnSoundCues.at(-1)) || void 0 === ds || ds.hook(ss)
         }
       };
 
-    function eI(II, RI) {
-      const sI = {
-          hook: RI
+    function Ys(ss, ds) {
+      const xs = {
+          hook: ds
         },
-        eI = QI[II];
-      if (eI.push(sI), "crosshairAccuracy" === II && null !== WI) {
-        const II = WI;
-        WI = null, TI.crosshairAccuracy(II)
+        Ys = Bs[ss];
+      if (Ys.push(xs), "crosshairAccuracy" === ss && null !== fs) {
+        const ss = fs;
+        fs = null, Gs.crosshairAccuracy(ss)
       }
       return () => {
-        const II = eI.indexOf(sI); - 1 !== II && eI.splice(II, 1)
+        const ss = Ys.indexOf(xs); - 1 !== ss && Ys.splice(ss, 1)
       }
     }
 
-    function gI() {
-      return TI
+    function Xs() {
+      return Gs
     }
   },
-  36537: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => TI,
-      g: () => QI
+  36595: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Gs,
+      e: () => Bs
     });
-    var WI = sI(30);
+    var fs = xs(16);
 
-    function QI(II, RI) {
-      return II && !RI
+    function Bs(ss, ds) {
+      return ss && !ds
     }
 
-    function TI() {
-      return QI(WI.b.get("isTouchScreen"), WI.b.get("clientEscMenuOptions").touchActionButtons)
+    function Gs() {
+      return Bs(fs.c.get("isTouchScreen"), fs.c.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  10712: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => TI,
-      f: () => QI
+  10785: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      i: () => Bs
     });
-    let WI = null;
-    const QI = function(II) {
-        const RI = {
-          cycle: II,
+    let fs = null;
+    const Bs = function(ss) {
+        const ds = {
+          cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return WI = RI, () => {
-          WI === RI && (WI = null)
+        return fs = ds, () => {
+          fs === ds && (fs = null)
         }
       },
-      TI = () => {
-        var II;
-        return null !== (II = WI) && void 0 !== II && II.canCycle() ? WI.cycle : null
+      Gs = () => {
+        var ss;
+        return null !== (ss = fs) && void 0 !== ss && ss.canCycle() ? fs.cycle : null
       }
   },
-  39459: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => TI,
-      g: () => OI,
-      j: () => eI,
-      n: () => gI
+  39501: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Gs,
+      f: () => Es,
+      j: () => Ys,
+      k: () => Xs
     });
-    var WI = sI(744),
-      QI = sI(2854);
+    var fs = xs(744),
+      Bs = xs(2807);
 
-    function TI(II) {
-      return II === (0, QI.h)().WU ? (0, QI.h)().pU : II
+    function Gs(ss) {
+      return ss === (0, Bs.e)().B5 ? (0, Bs.e)().I5 : ss
     }
 
-    function eI(II, RI) {
-      const sI = TI(RI);
-      return String(sI) === String(II.pU) ? II.pU : sI
+    function Ys(ss, ds) {
+      const xs = Gs(ds);
+      return String(xs) === String(ss.I5) ? ss.I5 : xs
     }
 
-    function gI(II) {
-      return !(0, WI.L)(II) && TI(II) === (0, QI.h)().pU
+    function Xs(ss) {
+      return !(0, fs.P)(ss) && Gs(ss) === (0, Bs.e)().I5
     }
-    const MI = "gravity";
+    const rs = "gravity";
 
-    function OI() {
-      return (0, QI.h)().physics[MI][1]
+    function Es() {
+      return (0, Bs.e)().physics[rs][1]
     }
   },
-  39567: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      InGameUi: () => KI.d,
-      LobbyLeaderboard: () => ZI.e,
-      loadCharacterCustomisationUI: () => LI,
-      loadCharacterPreview: () => CI,
-      loadGameAheadOfCode: () => nI,
-      matchmakeAndPlay: () => VI,
-      matchmakeForAhead: () => MI.d,
-      setUpGame: () => FI
+  39603: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      InGameUi: () => Ws.b,
+      LobbyLeaderboard: () => Ts.c,
+      loadCharacterCustomisationUI: () => ys,
+      loadCharacterPreview: () => Zs,
+      loadGameAheadOfCode: () => Us,
+      matchmakeAndPlay: () => as,
+      matchmakeForAhead: () => rs.c,
+      setUpGame: () => Cs
     });
-    var WI = sI(1517),
-      QI = sI(197),
-      TI = sI(30),
-      eI = sI(39571),
-      gI = sI(39581),
-      MI = sI(39586),
-      OI = sI(2473),
-      lI = sI(39613);
+    var fs = xs(1469),
+      Bs = xs(724),
+      Gs = xs(16),
+      Ys = xs(39612),
+      Xs = xs(39624),
+      rs = xs(39633),
+      Es = xs(2396),
+      qs = xs(39657);
 
-    function AI() {
-      return !1 !== OI.c.get("canCustomiseChar")
+    function Ns() {
+      return !1 !== Es.c.get("canCustomiseChar")
     }
-    let cI = !1;
-    var zI = sI(1686),
-      JI = sI(6201),
-      qI = sI(1525),
-      XI = sI(299),
-      wI = sI(5513),
-      EI = sI(6195),
-      kI = sI(39578),
-      bI = sI(10968);
+    let Ks = !1;
+    var ws = xs(1621),
+      Ls = xs(6126),
+      Vs = xs(1477),
+      Fs = xs(883),
+      is = xs(5436),
+      Os = xs(6121),
+      ps = xs(39616),
+      us = xs(11001);
 
-    function xI() {
+    function gs() {
       return {
-        joinStarted: EI.d,
-        language: qI.e.get().getCurrentLanguageCode()
+        joinStarted: Os.e,
+        language: Vs.h.get().getCurrentLanguageCode()
       }
     }
 
-    function SI() {
-      return new Promise((II => {
-        (0, JI.s)(II)
+    function es() {
+      return new Promise((ss => {
+        (0, Ls.u)(ss)
       }))
     }
 
-    function HI() {
-      (0, EI.d)() || (0, bI.loadWasmPlayAhead)().catch((II => {
-        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", II)
+    function Rs() {
+      (0, Os.e)() || (0, us.loadWasmPlayAhead)().catch((ss => {
+        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", ss)
       }))
     }
-    var pI = sI(5379),
-      vI = sI(985);
-    var KI = sI(39627),
-      rI = sI(381),
-      dI = sI(1650);
-    let jI = null;
+    var Ss = xs(5313),
+      bs = xs(1240);
+    var Ws = xs(39665),
+      cs = xs(961),
+      Hs = xs(1580);
+    let vs = null;
 
-    function nI(II, RI) {
-      (jI ??= (0, dI.h)(rI.k).then((II => !0 === II), (() => !1)), jI).then((async sI => {
-        if (!sI || !RI()) return;
-        const WI = await (0, bI.loadWasmPlay)();
-        RI() && WI.loadGameAheadOfCode(II, RI)
+    function Us(ss, ds) {
+      (vs ??= (0, Hs.g)(cs.p).then((ss => !0 === ss), (() => !1)), vs).then((async xs => {
+        if (!xs || !ds()) return;
+        const fs = await (0, us.loadWasmPlay)();
+        ds() && fs.loadGameAheadOfCode(ss, ds)
       })).catch((() => {}))
     }
-    var ZI = sI(40144);
+    var Ts = xs(40173);
 
-    function LI() {
-      return sI.e(254).then((() => sI(55996)))
+    function ys() {
+      return xs.e(254).then((() => xs(55998)))
     }
 
-    function CI() {
-      return sI.e(645).then((() => sI(56e3)))
+    function Zs() {
+      return xs.e(645).then((() => xs(56005)))
     }
-    async function FI() {
+    async function Cs() {
       return await async function() {
-        if ((0, JI.g)()) {
-          if ((0, kI.d)()) try {
-            await (0, JI.o)("wasm loads ahead");
-            const II = await (0, bI.importClientLoad)();
-            await Promise.race([II.startLoadAheadOfJoin(xI()), SI()]), await (0, JI.o)("wasm previews");
+        if ((0, Ls.g)()) {
+          if ((0, ps.g)()) try {
+            await (0, Ls.t)("wasm loads ahead");
+            const ss = await (0, us.importClientLoad)();
+            await Promise.race([ss.startLoadAheadOfJoin(gs()), es()]), await (0, Ls.t)("wasm previews");
             const {
-              pagePreviews: RI
-            } = await Promise.all([sI.e(176), sI.e(99), sI.e(242), sI.e(266), sI.e(160), sI.e(269), sI.e(159), sI.e(102), sI.e(241), sI.e(101), sI.e(55), sI.e(268), sI.e(79)]).then((() => sI(56016)));
-            RI().prefetch((0, JI.g)() ? JI.o : void 0)
-          } catch (II) {
-            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", II)
+              pagePreviews: ds
+            } = await Promise.all([xs.e(176), xs.e(99), xs.e(242), xs.e(266), xs.e(160), xs.e(269), xs.e(159), xs.e(102), xs.e(241), xs.e(101), xs.e(55), xs.e(268), xs.e(79)]).then((() => xs(56010)));
+            ds().prefetch((0, Ls.g)() ? Ls.t : void 0)
+          } catch (ss) {
+            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", ss)
           }
-          await SI()
+          await es()
         }
-      }(), (0, bI.loadWasmPreviews)()
+      }(), (0, us.loadWasmPreviews)()
     }
-    cI || (cI = !0, document.addEventListener("keydown", (II => {
-      (0, lI.c)(II, AI)
-    }))), (0, kI.d)() && (0, wI.g)((() => {
-      (0, EI.d)() || (0, bI.importClientLoad)().then((async II => {
-        if ((0, EI.d)()) return;
-        const RI = II.startLoadAheadOfJoin(xI());
-        (0, XI.e)((() => {
-          (0, EI.d)() || II.probeWebgl2AheadOfJoin()
-        })), await RI, (0, XI.e)(HI)
-      }), (II => {
-        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", II)
+    Ks || (Ks = !0, document.addEventListener("keydown", (ss => {
+      (0, qs.e)(ss, Ns)
+    }))), (0, ps.g)() && (0, is.h)((() => {
+      (0, Os.e)() || (0, us.importClientLoad)().then((async ss => {
+        if ((0, Os.e)()) return;
+        const ds = ss.startLoadAheadOfJoin(gs());
+        (0, Fs.d)((() => {
+          (0, Os.e)() || ss.probeWebgl2AheadOfJoin()
+        })), await ds, (0, Fs.d)(Rs)
+      }), (ss => {
+        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", ss)
       }))
     }));
-    const iI = TI.b.get("router");
-    null === iI ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function II(RI) {
-      if ((0, vI.c)(RI.state.location.pathname)) return void(0, bI.loadWasmPlay)().catch((() => {}));
-      const sI = RI.subscribe((WI => {
-        (0, vI.c)(WI.location.pathname) && (sI(), (0, pI.d)().then((() => {
-          II(RI)
+    const As = Gs.c.get("router");
+    null === As ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function ss(ds) {
+      if ((0, bs.e)(ds.state.location.pathname)) return void(0, us.loadWasmPlay)().catch((() => {}));
+      const xs = ds.subscribe((fs => {
+        (0, bs.e)(fs.location.pathname) && (xs(), (0, Ss.g)().then((() => {
+          ss(ds)
         })))
       }))
-    }(iI), (0, gI.d)(), (0, eI.c)();
-    const mI = (0, MI.c)((async function(II, RI) {
+    }(As), (0, Xs.d)(), (0, Ys.b)();
+    const zs = (0, rs.b)((async function(ss, ds) {
       let {
-        place: sI,
-        userContext: TI,
-        direct: eI,
-        matchedAt: gI,
-        rematch: MI
-      } = II;
-      const OI = eI ? 1 / 0 : gI;
-      let lI;
+        place: xs,
+        userContext: Gs,
+        direct: Ys,
+        matchedAt: Xs,
+        rematch: rs
+      } = ss;
+      const Es = Ys ? 1 / 0 : Xs;
+      let qs;
       try {
-        lI = await (0, bI.loadWasmPlay)()
-      } catch (AI) {
-        return console.error("The wasm client did not load:", AI), (0, zI.n)({
+        qs = await (0, us.loadWasmPlay)()
+      } catch (Ns) {
+        return console.error("The wasm client did not load:", Ns), (0, ws.s)({
           websocketUrl: null
-        }), WI.b.errorWithCode(String(AI), QI.k.CONNECT_TO_GAME_SERVER, {
-          error: AI,
-          severity: RI.aborted ? "low" : "medium",
-          AI: RI.aborted
+        }), fs.c.errorWithCode(String(Ns), Bs.i.CONNECT_TO_GAME_SERVER, {
+          error: Ns,
+          severity: ds.aborted ? "low" : "medium",
+          Wj: ds.aborted
         })
       }
-      return lI.playWasmGame({
-        userContext: TI,
-        place: sI,
-        matchedAt: OI,
-        rematch: MI
-      }, RI)
+      return qs.playWasmGame({
+        userContext: Gs,
+        place: xs,
+        matchedAt: Es,
+        rematch: rs
+      }, ds)
     }));
 
-    function VI() {
-      return (0, bI.loadWasmPlay)().catch((() => {})), mI(...arguments)
+    function as() {
+      return (0, us.loadWasmPlay)().catch((() => {})), zs(...arguments)
     }
   },
-  10968: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      importClientLoad: () => AI,
-      loadWasmPlay: () => JI,
-      loadWasmPlayAhead: () => qI,
-      loadWasmPreviews: () => XI
+  11001: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      importClientLoad: () => Ns,
+      loadWasmPlay: () => Ls,
+      loadWasmPlayAhead: () => Vs,
+      loadWasmPreviews: () => Fs
     });
-    var WI = sI(5109),
-      QI = sI(3469),
-      TI = sI(2770),
-      eI = sI(6165),
-      gI = sI(5471),
-      MI = sI(6195),
-      OI = sI(10974);
-    let lI = null;
+    var fs = xs(5046),
+      Bs = xs(3449),
+      Gs = xs(2713),
+      Ys = xs(6091),
+      Xs = xs(5402),
+      rs = xs(6121),
+      Es = xs(11008);
+    let qs = null;
 
-    function AI() {
-      return Promise.all([sI.e(99), sI.e(116), sI.e(142), sI.e(266), sI.e(160), sI.e(159), sI.e(271), sI.e(78)]).then((() => sI(44282)))
+    function Ns() {
+      return Promise.all([xs.e(99), xs.e(116), xs.e(142), xs.e(266), xs.e(160), xs.e(159), xs.e(271), xs.e(78)]).then((() => xs(44432)))
     }
 
-    function cI() {
-      return Promise.all([sI.e(95), sI.e(99), sI.e(116), sI.e(142), sI.e(266), sI.e(160), sI.e(159), sI.e(241), sI.e(188), sI.e(268), sI.e(114), sI.e(255), sI.e(271), sI.e(83)]).then((() => sI(44310)))
+    function Ks() {
+      return Promise.all([xs.e(95), xs.e(99), xs.e(116), xs.e(142), xs.e(266), xs.e(160), xs.e(159), xs.e(241), xs.e(188), xs.e(268), xs.e(114), xs.e(255), xs.e(271), xs.e(83)]).then((() => xs(44468)))
     }
 
-    function zI() {
-      Promise.all([sI.e(92), sI.e(96), sI.e(93), sI.e(97), sI.e(94), sI.e(95), sI.e(116), sI.e(113), sI.e(334), sI.e(335), sI.e(226), sI.e(307), sI.e(255), sI.e(60)]).then((() => sI(44456))).catch((() => {}))
+    function ws() {
+      Promise.all([xs.e(92), xs.e(96), xs.e(93), xs.e(97), xs.e(94), xs.e(95), xs.e(116), xs.e(113), xs.e(334), xs.e(335), xs.e(226), xs.e(307), xs.e(255), xs.e(60)]).then((() => xs(44611))).catch((() => {}))
     }
 
-    function JI() {
-      return eI.e.cancelDownloadForJoin(), (0, gI.b)(), (0, QI.e)(), (0, MI.f)(), (0, TI.j)(), zI(), AI().then((II => {
+    function Ls() {
+      return Ys.b.cancelDownloadForJoin(), (0, Xs.c)(), (0, Bs.g)(), (0, rs.i)(), (0, Gs.f)(), ws(), Ns().then((ss => {
         let {
-          startJoinLoad: RI
-        } = II;
-        RI()
-      }), (() => {})), lI ??= cI().then((II => ((0, OI.h)("phase_chunk"), II.startWasmPlay(), (0, OI.h)("phase_start"), II.followPageUiPack((II => {
-        WI.c.showGamePack(II)
-      })), II)), (II => {
-        throw lI = null, II
-      })), lI
+          startJoinLoad: ds
+        } = ss;
+        ds()
+      }), (() => {})), qs ??= Ks().then((ss => ((0, Es.e)("phase_chunk"), ss.startWasmPlay(), (0, Es.e)("phase_start"), ss.followPageUiPack((ss => {
+        fs.c.showGamePack(ss)
+      })), ss)), (ss => {
+        throw qs = null, ss
+      })), qs
     }
 
-    function qI() {
-      return zI(), sI.e(135).then((() => sI(44492))).catch((() => {})), cI().then((() => {
-        (0, OI.h)("phase_chunk")
+    function Vs() {
+      return ws(), xs.e(135).then((() => xs(44637))).catch((() => {})), Ks().then((() => {
+        (0, Es.e)("phase_chunk")
       }))
     }
 
-    function XI() {
-      return cI().then((II => {
-        II.startWasmPreviews(), II.prefetchWasmPreviews()
+    function Fs() {
+      return Ks().then((ss => {
+        ss.startWasmPreviews(), ss.prefetchWasmPreviews()
       }))
     }
   },
-  39601: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => cI,
-      e: () => lI,
-      h: () => zI,
-      l: () => AI
+  39642: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ks,
+      e: () => qs,
+      f: () => ws,
+      g: () => Ns
     });
-    var WI = sI(421),
-      QI = sI(786),
-      TI = sI(803),
-      eI = sI(43);
-    const gI = {
+    var fs = xs(456),
+      Bs = xs(1026),
+      Gs = xs(1037),
+      Ys = xs(31);
+    const Xs = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      MI = "playSessionGameNameWithVariation",
-      OI = "wasMatchmakePlayer";
+      rs = "playSessionGameNameWithVariation",
+      Es = "wasMatchmakePlayer";
 
-    function lI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eI.n;
-      (0, TI.h)(II, gI)
+    function qs() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ys.m;
+      (0, Gs.k)(ss, Xs)
     }
 
-    function AI() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eI.n).setItem(OI, !0)
+    function Ns() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ys.m).setItem(Es, !0)
     }
 
-    function cI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eI.n;
-      return (0, TI.b)(II, gI)
+    function Ks() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ys.m;
+      return (0, Gs.d)(ss, Xs)
     }
 
-    function zI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eI.n;
-      const sI = (0, TI.b)(RI, gI),
-        lI = function(II) {
-          const RI = II.getItem(MI);
-          return "string" !== typeof RI ? null : RI
-        }(RI),
-        AI = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eI.n).getItem(OI)
-        }(RI);
-      let cI;
-      return cI = null !== sI && null !== lI && (0, TI.d)(RI, gI) && function(II, RI, sI) {
-          const QI = (0, WI.gc)(II),
-            TI = (0, WI.gc)(RI),
-            eI = (0, WI.bc)(II),
-            gI = (0, WI.bc)(RI);
-          return !(QI !== TI || !sI) || QI === TI && eI === gI
-        }(lI, II, AI) ? sI : (0, QI.h)(), (0, TI.i)(RI, gI, cI), RI.setItem(MI, II),
+    function ws(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ys.m;
+      const xs = (0, Gs.d)(ds, Xs),
+        qs = function(ss) {
+          const ds = ss.getItem(rs);
+          return "string" !== typeof ds ? null : ds
+        }(ds),
+        Ns = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ys.m).getItem(Es)
+        }(ds);
+      let Ks;
+      return Ks = null !== xs && null !== qs && (0, Gs.h)(ds, Xs) && function(ss, ds, xs) {
+          const Bs = (0, fs.rc)(ss),
+            Gs = (0, fs.rc)(ds),
+            Ys = (0, fs.mc)(ss),
+            Xs = (0, fs.mc)(ds);
+          return !(Bs !== Gs || !xs) || Bs === Gs && Ys === Xs
+        }(qs, ss, Ns) ? xs : (0, Bs.f)(), (0, Gs.m)(ds, Xs, Ks), ds.setItem(rs, ss),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eI.n).removeItem(OI)
-        }(RI), cI
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ys.m).removeItem(Es)
+        }(ds), Ks
     }
   },
-  39593: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => SI,
-      g: () => HI
+  39636: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Rs,
+      e: () => Ss
     });
-    var WI = sI(1326),
-      QI = sI(252),
-      TI = sI(414),
-      eI = sI(747),
-      gI = sI(3411),
-      MI = sI(421),
-      OI = sI(1333),
-      lI = sI(777),
-      AI = sI(823),
-      cI = sI(6017),
-      zI = sI(117),
-      JI = sI(157),
-      qI = sI(2200),
-      XI = sI(138),
-      wI = sI(39601),
-      EI = sI(43),
-      kI = sI(795),
-      bI = sI(754),
-      xI = sI(39152);
+    var fs = xs(755),
+      Bs = xs(139),
+      Gs = xs(989),
+      Ys = xs(750),
+      Xs = xs(3385),
+      rs = xs(456),
+      Es = xs(763),
+      qs = xs(1015),
+      Ns = xs(1052),
+      Ks = xs(5932),
+      ws = xs(117),
+      Ls = xs(803),
+      Vs = xs(2102),
+      Fs = xs(788),
+      is = xs(39642),
+      Os = xs(31),
+      ps = xs(1034),
+      us = xs(994),
+      gs = xs(39141),
+      es = xs(1621);
 
-    function SI() {
-      var II, RI;
-      return [...null !== (II = navigator.languages) && void 0 !== II ? II : [null !== (RI = navigator.language) && void 0 !== RI ? RI : "none"], "en-gb"]
+    function Rs() {
+      var ss, ds;
+      return [...null !== (ss = navigator.languages) && void 0 !== ss ? ss : [null !== (ds = navigator.language) && void 0 !== ds ? ds : "none"], "En-Gb"]
     }
 
-    function HI(II, RI, sI, HI, pI) {
-      const vI = (0, WI.k)(RI) ? (0, WI.o)(RI) : null,
-        KI = II.isLoggedIn() && void 0 !== (0, QI.c)(TI.l, JI.siteUsed) ? (0, bI.g)() : null,
-        rI = {
-          cookies: (0, qI.getAllCookiesForGameNameWithVariation)(RI),
-          isMobile: (0, zI.isMobile)(),
-          isUsingCustomGameTexturePack: null !== vI && pI(vI),
+    function Ss(ss, ds, xs, Ss, bs) {
+      const Ws = (0, fs.l)(ds) ? (0, fs.n)(ds) : null,
+        cs = ss.isLoggedIn() && void 0 !== (0, Bs.b)(Gs.m, Ls.siteUsed) ? (0, us.c)() : null,
+        {
+          review: Hs
+        } = (0, es.d)(),
+        vs = {
+          cookies: (0, Vs.getAllCookiesForGameNameWithVariation)(ds),
+          isMobile: (0, ws.isMobile)(),
+          isUsingCustomGameTexturePack: null !== Ws && bs(Ws),
           generalCookies: {
-            joinDiscord: !!EI.j.getItem("DiscordPressed"),
-            newGo: cI.b,
-            ...II.getMetricsCookies(),
-            trafficCode: HI,
-            compliance: zI.compliance
+            joinDiscord: !!Os.i.getItem("DiscordPressed"),
+            newGo: Ks.b,
+            ...ss.getMetricsCookies(),
+            trafficCode: Ss,
+            compliance: ws.compliance
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, zI.getBrowserName)(),
-            version: (0, zI.getBrowserVersion)(),
+            name: (0, ws.getBrowserName)(),
+            version: (0, ws.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, zI.getPlatformType)(),
-            deviceType: (0, XI.e)()
+            platformType: (0, ws.getPlatformType)(),
+            deviceType: (0, Fs.d)()
           },
-          isLoggedIn: II.isLoggedIn(),
-          lobbyName: sI,
-          languages: SI(),
-          version: eI.e,
-          siteUsed: JI.siteUsed,
-          subsiteUsed: JI.subsiteUsed,
-          playSessionId: (0, wI.h)(RI),
-          visitSessionId: (0, kI.getVisitSessionId)(),
-          clientReason: lI.v.reason,
-          budgetBasis: (0, xI.l)(),
-          utcOffsetMinutes: (0, gI.e)(),
-          ...null !== AI.u && {
-            diagClaim: AI.u.claimId
+          isLoggedIn: ss.isLoggedIn(),
+          lobbyName: xs,
+          languages: Rs(),
+          version: Ys.b,
+          siteUsed: Ls.siteUsed,
+          subsiteUsed: Ls.subsiteUsed,
+          playSessionId: (0, is.f)(ds),
+          visitSessionId: (0, ps.getVisitSessionId)(),
+          clientReason: qs.r.reason,
+          budgetBasis: (0, gs.h)(),
+          utcOffsetMinutes: (0, Xs.l)(),
+          ...null !== Ns.r && {
+            diagClaim: Ns.r.claimId
           },
-          ...null !== KI && {
-            webGpuLoss: KI
+          ...null !== cs && {
+            webGpuLoss: cs
+          },
+          ...null !== Hs && {
+            review: Hs
           }
         };
-      return null !== vI && (0, MI.cd)(vI) ? (rI.lobbyName = (0, WI.g)(vI, (0, WI.l)(RI), sI), {
-        roomName: `classic_${OI.d}`,
-        joinOptions: rI
+      return null !== Ws && (0, rs.kd)(Ws) ? (vs.lobbyName = (0, fs.k)(Ws, (0, fs.m)(ds), xs), {
+        roomName: `classic_${Es.f}`,
+        joinOptions: vs
       }) : {
-        roomName: RI,
-        joinOptions: rI
+        roomName: ds,
+        joinOptions: vs
       }
     }
   },
-  39442: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => vI
+  39486: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ws
     });
-    var WI = sI(39444),
-      QI = sI(237),
-      TI = sI(6515),
-      eI = sI(39450),
-      gI = sI(39456),
-      MI = sI(39504),
-      OI = sI(39459),
-      lI = sI(437),
-      AI = sI.n(lI),
-      cI = sI(2854),
-      zI = sI(39498),
-      JI = sI(35),
-      qI = sI(30),
-      XI = sI(39461),
-      wI = sI(39464),
-      EI = sI(39469),
-      kI = sI(39474),
-      bI = sI(39491),
-      xI = sI(39494);
-    const SI = new Set(["note"]);
-    const HI = {
-      stop: () => HI,
-      fade: () => HI,
-      rate: () => HI,
+    var fs = xs(39488),
+      Bs = xs(856),
+      Gs = xs(6668),
+      Ys = xs(39493),
+      Xs = xs(39499),
+      rs = xs(39551),
+      Es = xs(39501),
+      qs = xs(467),
+      Ns = xs.n(qs),
+      Ks = xs(2807),
+      ws = xs(39542),
+      Ls = xs(19),
+      Vs = xs(16),
+      Fs = xs(39508),
+      is = xs(39512),
+      Os = xs(39517),
+      ps = xs(39523),
+      us = xs(39531),
+      gs = xs(39538),
+      es = xs(39540);
+    const Rs = new Set(["note"]);
+    const Ss = {
+      stop: () => Ss,
+      fade: () => Ss,
+      rate: () => Ss,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => HI,
-      setPannerAttr: () => HI,
-      setPosition: () => HI
+      setRelativeVolume: () => Ss,
+      setPannerAttr: () => Ss,
+      setPosition: () => Ss,
+      setMuffle: () => Ss
     };
-    class pI {
-      constructor(II) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new MI.g, this._howl = (0, gI.countDecodesAs)(new TI.Howl({
-          src: [...(0, WI.y)(II).src],
+    class bs {
+      constructor(ss) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new rs.k, this._howl = (0, Xs.countDecodesAs)(new Gs.Howl({
+          src: [...(0, fs.w)(ss).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const RI = this._howl.play(eI.c);
-        II && this._howl.loop(!0, RI);
-        let sI = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), RI);
-        const WI = {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ds = this._howl.play(Ys.d);
+        ss && this._howl.loop(!0, ds);
+        let xs = 1;
+        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), ds);
+        const fs = {
           stop: () => {
-            var II;
-            return null === (II = this.liveHowl()) || void 0 === II || II.stop(RI), WI
+            var ss;
+            return null === (ss = this.liveHowl()) || void 0 === ss || ss.stop(ds), fs
           },
-          fade: (II, sI, QI) => {
-            var TI;
-            return null === (TI = this.liveHowl()) || void 0 === TI || TI.fade(II, sI, QI, RI), WI
+          fade: (ss, xs, Bs) => {
+            var Gs;
+            return null === (Gs = this.liveHowl()) || void 0 === Gs || Gs.fade(ss, xs, Bs, ds), fs
           },
-          rate: II => {
-            var sI;
-            return null === (sI = this.liveHowl()) || void 0 === sI || sI.rate(II, RI), WI
+          rate: ss => {
+            var xs;
+            return null === (xs = this.liveHowl()) || void 0 === xs || xs.rate(ss, ds), fs
           },
-          stopsAtOnce: () => this._howl.playing(RI) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(ds) && !this._howl._playLock,
           isAlive: () => {
-            const II = this._howl._soundById(RI);
-            return !this._loadFailed && !!II && !II._ended
+            const ss = this._howl._soundById(ds);
+            return !this._loadFailed && !!ss && !ss._ended
           },
-          getDurationMs: () => this._howl._soundById(RI) ? 1e3 * this._howl.duration(RI) / this._howl.rate(RI) : 0,
-          getVolume: () => sI * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => sI,
-          setRelativeVolume: II => {
-            var QI;
-            if (II > 1) throw new Error("Volume should be <= 1");
-            return sI = qI.b.get("soundOnFromAd") ? II : 0, null === (QI = this.liveHowl()) || void 0 === QI || QI.volume(Math.min(1, sI * this._volumeMultiplier.getTotalMultipliedVal()), RI), WI
+          getDurationMs: () => this._howl._soundById(ds) ? 1e3 * this._howl.duration(ds) / this._howl.rate(ds) : 0,
+          getVolume: () => xs * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => xs,
+          setRelativeVolume: ss => {
+            var Bs;
+            if (ss > 1) throw new Error("Volume should be <= 1");
+            return xs = Vs.c.get("soundOnFromAd") ? ss : 0, null === (Bs = this.liveHowl()) || void 0 === Bs || Bs.volume(Math.min(1, xs * this._volumeMultiplier.getTotalMultipliedVal()), ds), fs
           },
-          setPannerAttr: II => {
+          setPannerAttr: ss => {
             let {
-              coneInnerAngle: sI,
-              coneOuterAngle: QI = 360,
-              coneOuterGain: TI,
-              distanceModel: eI,
-              maxDistance: gI,
-              panningModel: MI,
-              refDistance: OI,
-              rolloffFactor: lI
-            } = II;
+              coneInnerAngle: xs,
+              coneOuterAngle: Bs = 360,
+              coneOuterGain: Gs,
+              distanceModel: Ys,
+              maxDistance: Xs,
+              panningModel: rs,
+              refDistance: Es,
+              rolloffFactor: qs
+            } = ss;
             return this._setPannerAttr({
-              id: RI,
-              coneInnerAngle: sI,
-              coneOuterAngle: QI,
-              coneOuterGain: TI,
-              distanceModel: eI,
-              maxDistance: gI,
-              panningModel: MI,
-              refDistance: OI,
-              rolloffFactor: lI
-            }), WI
+              id: ds,
+              coneInnerAngle: xs,
+              coneOuterAngle: Bs,
+              coneOuterGain: Gs,
+              distanceModel: Ys,
+              maxDistance: Xs,
+              panningModel: rs,
+              refDistance: Es,
+              rolloffFactor: qs
+            }), fs
           },
-          setPosition: II => {
-            var sI;
-            return null === (sI = this.liveHowl()) || void 0 === sI || sI.pos(II[2], II[1], II[0], RI), WI
+          setPosition: ss => {
+            var xs;
+            return null === (xs = this.liveHowl()) || void 0 === xs || xs.pos(ss[2], ss[1], ss[0], ds), fs
+          },
+          setMuffle: ss => {
+            const xs = this.liveHowl();
+            return xs && (0, es.b)(xs, ds, ss), fs
           }
         };
-        return WI
+        return fs
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1452,162 +1465,162 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, eI.e)(this._howl, (() => {
+        (0, Ys.e)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(II) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", II), this._howl.volume(II)
+      setGlobalVolume(ss) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", ss), this._howl.volume(ss)
       }
-      _setPannerAttr(II) {
+      _setPannerAttr(ss) {
         let {
-          id: RI,
-          coneInnerAngle: sI = 360,
-          coneOuterAngle: WI = 360,
-          coneOuterGain: QI = 0,
-          distanceModel: TI = "inverse",
-          maxDistance: eI = 1e3,
-          panningModel: gI = "HRTF",
-          refDistance: MI = zI.g,
-          rolloffFactor: OI = 1
-        } = II;
-        const lI = this.liveHowl();
-        if (null === lI) return;
-        lI.pannerAttr({
-          coneOuterAngle: WI
-        }, RI);
-        const AI = {
-          coneInnerAngle: sI,
-          coneOuterAngle: WI,
-          coneOuterGain: QI,
-          distanceModel: TI,
-          maxDistance: eI,
-          panningModel: gI,
-          refDistance: MI,
-          rolloffFactor: OI
+          id: ds,
+          coneInnerAngle: xs = 360,
+          coneOuterAngle: fs = 360,
+          coneOuterGain: Bs = 0,
+          distanceModel: Gs = "inverse",
+          maxDistance: Ys = 1e3,
+          panningModel: Xs = "HRTF",
+          refDistance: rs = ws.g,
+          rolloffFactor: Es = 1
+        } = ss;
+        const qs = this.liveHowl();
+        if (null === qs) return;
+        qs.pannerAttr({
+          coneOuterAngle: fs
+        }, ds);
+        const Ns = {
+          coneInnerAngle: xs,
+          coneOuterAngle: fs,
+          coneOuterGain: Bs,
+          distanceModel: Gs,
+          maxDistance: Ys,
+          panningModel: Xs,
+          refDistance: rs,
+          rolloffFactor: Es
         };
-        lI.pannerAttr(AI, RI)
+        qs.pannerAttr(Ns, ds)
       }
     }
-    const vI = new class {
+    const Ws = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new XI.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, JI.m.subscribe("appManagerUpdated|soundVolume", (II => {
-          const RI = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const sI of RI) sI.setGlobalVolume(II)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Fs.b, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Ls.k.subscribe("appManagerUpdated|soundVolume", (ss => {
+          const ds = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const xs of ds) xs.setGlobalVolume(ss)
         }))
       }
-      play(II, RI) {
-        var sI;
-        let TI, eI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (sI = (0, cI.h)()) || void 0 === sI ? void 0 : sI.pU,
-          gI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : zI.e,
-          MI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : zI.g,
-          lI = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var JI;
-        (0, cI.h)() ? TI = !!Array.isArray(eI) || (0, OI.d)(eI) !== (null === (JI = (0, cI.h)()) || void 0 === JI ? void 0 : JI.pU): TI = !1;
-        const qI = (0, WI.n)(II),
-          wI = this.loadSound(TI ? this.spatialSounds : this.stereoSounds, II);
-        if (!TI) {
-          const II = wI.play(lI);
-          return II.setRelativeVolume(RI), II
+      play(ss, ds) {
+        var xs;
+        let Gs, Ys = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (xs = (0, Ks.e)()) || void 0 === xs ? void 0 : xs.I5,
+          Xs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ws.f,
+          rs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ws.g,
+          qs = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var Ls;
+        (0, Ks.e)() ? Gs = !!Array.isArray(Ys) || (0, Es.c)(Ys) !== (null === (Ls = (0, Ks.e)()) || void 0 === Ls ? void 0 : Ls.I5): Gs = !1;
+        const Vs = (0, fs.l)(ss),
+          is = this.loadSound(Gs ? this.spatialSounds : this.stereoSounds, ss);
+        if (!Gs) {
+          const ss = is.play(qs);
+          return ss.setRelativeVolume(ds), ss
         }
-        const EI = (0, cI.h)(),
-          kI = Array.isArray(eI) ? eI : EI.zK.Fk(eI),
-          bI = EI.zK.Fk(EI.pU);
-        if (!kI || AI().sqrDist(kI, bI) > gI * gI) return HI;
-        let pI;
-        if (!lI) {
+        const Os = (0, Ks.e)(),
+          ps = Array.isArray(Ys) ? Ys : Os.uH.JR(Ys),
+          us = Os.uH.JR(Os.I5);
+        if (!ps || Ns().sqrDist(ps, us) > Xs * Xs) return Ss;
+        let es;
+        if (!qs) {
           if (!this.spatialVoices.admit({
-              group: SI.has(qI) ? null : (0, XI.f)(II),
-              loudness: (0, XI.e)(RI, AI().Ge(kI, bI), MI),
+              group: Rs.has(Vs) ? null : (0, Fs.f)(ss),
+              loudness: (0, Fs.e)(ds, Ns().FX(ps, us), rs),
               startMs: performance.now(),
               getDurationMs: () => {
-                var II, RI;
-                return null !== (II = null === (RI = pI) || void 0 === RI ? void 0 : RI.getDurationMs()) && void 0 !== II ? II : 0
+                var ss, ds;
+                return null !== (ss = null === (ds = es) || void 0 === ds ? void 0 : ds.getDurationMs()) && void 0 !== ss ? ss : 0
               },
               isAlive: () => {
-                var II, RI;
-                return null !== (II = null === (RI = pI) || void 0 === RI ? void 0 : RI.isAlive()) && void 0 !== II && II
+                var ss, ds;
+                return null !== (ss = null === (ds = es) || void 0 === ds ? void 0 : ds.isAlive()) && void 0 !== ss && ss
               },
               canStop: () => {
-                var II, RI;
-                return null !== (II = null === (RI = pI) || void 0 === RI ? void 0 : RI.stopsAtOnce()) && void 0 !== II && II
+                var ss, ds;
+                return null !== (ss = null === (ds = es) || void 0 === ds ? void 0 : ds.stopsAtOnce()) && void 0 !== ss && ss
               },
               stop: () => {
-                var II;
-                null === (II = pI) || void 0 === II || II.stop()
+                var ss;
+                null === (ss = es) || void 0 === ss || ss.stop()
               }
-            })) return HI
+            })) return Ss
         }
-        return pI = wI.play(lI), pI.setRelativeVolume(RI), pI.setPannerAttr({
-          refDistance: MI
-        }), pI.setPosition([kI[0], kI[1] + QI.i.gw * QI.i.playerEyeToHeightRatio, kI[2]]), !lI && (0, xI.i)() && (0, xI.f)(qI, II, kI[0] - bI[0], kI[2] - bI[2]), pI
+        return es = is.play(qs), es.setRelativeVolume(ds), es.setPannerAttr({
+          refDistance: rs
+        }), es.setPosition([ps[0], ps[1] + Bs.e.gV * Bs.e.playerEyeToHeightRatio, ps[2]]), !qs && (0, gs.f)() && (0, gs.e)(Vs, ss, ps[0] - us[0], ps[2] - us[2]), es
       }
-      preload(II) {
-        const RI = (0, WI.r)(II) ? [II] : (0, WI.A)(II);
-        if (0 === RI.length) throw new Error(`Invalid sound name ${II} (no sound has it or starts with it)`);
-        for (const sI of RI) this.loadSound(this.stereoSounds, sI)
+      preload(ss) {
+        const ds = (0, fs.q)(ss) ? [ss] : (0, fs.z)(ss);
+        if (0 === ds.length) throw new Error(`Invalid sound name ${ss} (no sound has it or starts with it)`);
+        for (const xs of ds) this.loadSound(this.stereoSounds, xs)
       }
-      preloadAtIdle(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kI.e;
-        const sI = II.filter((II => !this.idlePreloads.has(II)));
-        for (const QI of sI) this.idlePreloads.add(QI);
-        const WI = this.idlePreloadGeneration;
-        (0, EI.b)(sI, {
-          ...RI,
-          AI: () => WI !== this.idlePreloadGeneration,
-          fetchFile: II => {
-            this.idlePreloads.delete(II);
+      preloadAtIdle(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ps.c;
+        const xs = ss.filter((ss => !this.idlePreloads.has(ss)));
+        for (const Bs of xs) this.idlePreloads.add(Bs);
+        const fs = this.idlePreloadGeneration;
+        (0, Os.c)(xs, {
+          ...ds,
+          Wj: () => fs !== this.idlePreloadGeneration,
+          fetchFile: ss => {
+            this.idlePreloads.delete(ss);
             try {
-              return this.preload(II), Promise.resolve()
-            } catch (RI) {
-              return Promise.reject(RI)
+              return this.preload(ss), Promise.resolve()
+            } catch (ds) {
+              return Promise.reject(ds)
             }
           }
         })
       }
-      loadSound(II, RI) {
-        const sI = II[RI];
-        if (sI) return sI;
-        const QI = this.makeSound(II, RI);
-        for (const eI of null !== (TI = (0, WI.v)(RI)) && void 0 !== TI ? TI : []) {
-          var TI;
-          II[eI] || this.makeSound(II, eI)
+      loadSound(ss, ds) {
+        const xs = ss[ds];
+        if (xs) return xs;
+        const Bs = this.makeSound(ss, ds);
+        for (const Ys of null !== (Gs = (0, fs.t)(ds)) && void 0 !== Gs ? Gs : []) {
+          var Gs;
+          ss[Ys] || this.makeSound(ss, Ys)
         }
-        return QI
+        return Bs
       }
-      makeSound(II, RI) {
-        (0, kI.f)(RI);
-        const sI = new pI(RI);
-        return sI.setGlobalVolume(qI.b.get("soundVolume")), II[RI] = sI, sI
+      makeSound(ss, ds) {
+        (0, ps.e)(ds);
+        const xs = new bs(ds);
+        return xs.setGlobalVolume(Vs.c.get("soundVolume")), ss[ds] = xs, xs
       }
       freeSoundsAfterGame() {
-        (0, bI.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, us.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const II of [this.stereoSounds, this.spatialSounds])
-          for (const [RI, sI] of Object.entries(II)) !wI.b.has((0, WI.n)(RI)) && sI.loaded() && (sI.unloadOnceIdle(), delete II[RI])
+        for (const ss of [this.stereoSounds, this.spatialSounds])
+          for (const [ds, xs] of Object.entries(ss)) !is.e.has((0, fs.l)(ds)) && xs.loaded() && (xs.unloadOnceIdle(), delete ss[ds])
       }
     }
   },
-  39070: (II, RI, sI) => {
-    sI.d(RI, {
-      B: () => qI,
-      E: () => XI,
-      I: () => wI,
-      K: () => kI,
-      e: () => QI,
-      i: () => zI,
-      k: () => eI,
-      m: () => JI,
-      n: () => EI,
-      q: () => cI,
-      t: () => bI,
-      v: () => TI,
-      w: () => lI,
-      y: () => AI
+  39055: (ss, ds, xs) => {
+    xs.d(ds, {
+      A: () => Vs,
+      C: () => Fs,
+      F: () => is,
+      J: () => ps,
+      c: () => Bs,
+      d: () => ws,
+      g: () => Ys,
+      k: () => Ls,
+      l: () => Os,
+      o: () => Ks,
+      r: () => us,
+      u: () => Gs,
+      w: () => qs,
+      z: () => Ns
     });
-    var WI = sI(2399);
-    const QI = [{
+    var fs = xs(2304);
+    const Bs = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -1624,68 +1637,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function TI(II) {
-      return (0, WI.s)(II.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function Gs(ss) {
+      return (0, fs.w)(ss.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function eI(II, RI) {
+    function Ys(ss, ds) {
       const {
-        numLines: sI,
-        charsPerLine: WI
-      } = QI[RI];
-      return xI(II, sI, WI, !1)
+        numLines: xs,
+        charsPerLine: fs
+      } = Bs[ds];
+      return gs(ss, xs, fs, !1)
     }
-    const gI = 7 / 8,
-      MI = .25,
-      OI = 8;
+    const Xs = 7 / 8,
+      rs = .25,
+      Es = 8;
 
-    function lI(II, RI) {
+    function qs(ss, ds) {
       return {
-        width: Math.min(II, OI) - 2 * MI,
-        height: Math.min(RI, OI) - 2 * MI
+        width: Math.min(ss, Es) - 2 * rs,
+        height: Math.min(ds, Es) - 2 * rs
       }
     }
 
-    function AI(II, RI, sI) {
-      const WI = lI(II, RI),
+    function Ns(ss, ds, xs) {
+      const fs = qs(ss, ds),
         {
-          numLines: TI,
-          charsPerLine: eI
-        } = QI[sI];
+          numLines: Gs,
+          charsPerLine: Ys
+        } = Bs[xs];
       return {
-        numLines: Math.max(1, Math.floor(TI / gI * WI.height)),
-        charsPerLine: Math.max(1, Math.floor(eI * WI.width))
+        numLines: Math.max(1, Math.floor(Gs / Xs * fs.height)),
+        charsPerLine: Math.max(1, Math.floor(Ys * fs.width))
       }
     }
 
-    function cI(II, RI, sI, WI) {
+    function Ks(ss, ds, xs, fs) {
       const {
-        numLines: QI,
-        charsPerLine: TI
-      } = AI(sI, WI, RI);
-      return xI(II, QI, TI, !1)
+        numLines: Bs,
+        charsPerLine: Gs
+      } = Ns(xs, fs, ds);
+      return gs(ss, Bs, Gs, !1)
     }
-    const zI = 32e3;
+    const ws = 32e3;
 
-    function JI(II) {
-      return II.slice(0, zI)
+    function Ls(ss) {
+      return ss.slice(0, ws)
     }
-    const qI = 512e3,
-      XI = 64,
-      wI = qI;
+    const Vs = 512e3,
+      Fs = 64,
+      is = Vs;
 
-    function EI(II, RI) {
-      const sI = Math.max(0, wI - RI),
-        WI = Math.min(qI, sI);
-      return II.slice(0, WI)
+    function Os(ss, ds) {
+      const xs = Math.max(0, is - ds),
+        fs = Math.min(Vs, xs);
+      return ss.slice(0, fs)
     }
-    const kI = {
+    const ps = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      HO: {
+      WB: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -1697,120 +1710,120 @@ export const modules = {
       }
     };
 
-    function bI(II, RI) {
+    function us(ss, ds) {
       const {
-        numLines: sI,
-        charsPerLine: WI
-      } = kI[RI];
-      return xI(II, sI, WI, !1)
+        numLines: xs,
+        charsPerLine: fs
+      } = ps[ds];
+      return gs(ss, xs, fs, !1)
     }
 
-    function xI(II, RI, sI, WI, QI) {
-      (QI || WI) && (II = II.slice(0, null !== QI && void 0 !== QI ? QI : RI * sI));
-      const TI = II.split("\n");
-      if (TI.length > RI && TI.splice(RI, TI.length - RI), !WI)
-        for (let eI = 0; eI < TI.length; eI++) {
-          const II = TI[eI];
-          II.length > sI && (TI[eI] = II.substring(0, sI), TI.length < RI && TI.splice(eI + 1, 0, II.substring(sI)))
+    function gs(ss, ds, xs, fs, Bs) {
+      (Bs || fs) && (ss = ss.slice(0, null !== Bs && void 0 !== Bs ? Bs : ds * xs));
+      const Gs = ss.split("\n");
+      if (Gs.length > ds && Gs.splice(ds, Gs.length - ds), !fs)
+        for (let Ys = 0; Ys < Gs.length; Ys++) {
+          const ss = Gs[Ys];
+          ss.length > xs && (Gs[Ys] = ss.substring(0, xs), Gs.length < ds && Gs.splice(Ys + 1, 0, ss.substring(xs)))
         }
-      return TI.join("\n")
+      return Gs.join("\n")
     }
   },
-  39956: (II, RI, sI) => {
-    function WI(II, RI) {
-      var sI, WI, QI, TI, eI, gI, MI, OI;
-      return II.name === RI.name && ((null === (sI = II.attributes) || void 0 === sI || null === (WI = sI.customAttributes) || void 0 === WI ? void 0 : WI.stackKey) === (null === (QI = RI.attributes) || void 0 === QI || null === (TI = QI.customAttributes) || void 0 === TI ? void 0 : TI.stackKey) && (!0 !== (null === (eI = II.attributes) || void 0 === eI || null === (gI = eI.customAttributes) || void 0 === gI ? void 0 : gI.unstackable) && !0 !== (null === (MI = RI.attributes) || void 0 === MI || null === (OI = MI.customAttributes) || void 0 === OI ? void 0 : OI.unstackable)))
+  39990: (ss, ds, xs) => {
+    function fs(ss, ds) {
+      var xs, fs, Bs, Gs, Ys, Xs, rs, Es;
+      return ss.name === ds.name && ((null === (xs = ss.attributes) || void 0 === xs || null === (fs = xs.customAttributes) || void 0 === fs ? void 0 : fs.stackKey) === (null === (Bs = ds.attributes) || void 0 === Bs || null === (Gs = Bs.customAttributes) || void 0 === Gs ? void 0 : Gs.stackKey) && (!0 !== (null === (Ys = ss.attributes) || void 0 === Ys || null === (Xs = Ys.customAttributes) || void 0 === Xs ? void 0 : Xs.unstackable) && !0 !== (null === (rs = ds.attributes) || void 0 === rs || null === (Es = rs.customAttributes) || void 0 === Es ? void 0 : Es.unstackable)))
     }
-    sI.d(RI, {
-      d: () => WI
+    xs.d(ds, {
+      c: () => fs
     })
   },
-  11395: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => QI,
-      g: () => TI
+  11457: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Bs,
+      e: () => Gs
     });
-    var WI = sI(11354);
-    const QI = "Air",
-      TI = Object.freeze(new WI.e(QI, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var fs = xs(11392);
+    const Bs = "Air",
+      Gs = Object.freeze(new fs.f(Bs, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  40078: (II, RI, sI) => {
-    function WI(II) {
-      return II.includes("Leaf Bed")
+  40110: (ss, ds, xs) => {
+    function fs(ss) {
+      return ss.includes("Leaf Bed")
     }
 
-    function QI(II) {
-      return / Bed(?: Head)?(?:\||$)/.test(II) && !WI(II)
+    function Bs(ss) {
+      return / Bed(?: Head)?(?:\||$)/.test(ss) && !fs(ss)
     }
 
-    function TI(II) {
-      return II.includes(" Strongbed")
+    function Gs(ss) {
+      return ss.includes(" Strongbed")
     }
 
-    function eI(II) {
-      return WI(II) || QI(II) || TI(II)
+    function Ys(ss) {
+      return fs(ss) || Bs(ss) || Gs(ss)
     }
-    sI.d(RI, {
-      d: () => eI,
-      g: () => WI,
-      j: () => TI,
-      m: () => QI
+    xs.d(ds, {
+      c: () => Ys,
+      e: () => fs,
+      h: () => Gs,
+      k: () => Bs
     })
   },
-  40075: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => OI
+  40106: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Es
     });
-    var WI = sI(40078),
-      QI = sI(11309);
-    const TI = [],
-      eI = [],
-      gI = [],
-      MI = [];
-    for (const lI of Object.keys(QI.t))(0, WI.g)(lI) ? TI.push(lI) : (0, WI.m)(lI) && eI.push(lI), (0, WI.j)(lI) && gI.push(lI), (lI.includes(" Bed Head") || lI.includes(" Strongbed Head")) && MI.push(lI);
-    const OI = {
-      leafBeds: TI,
-      woolBeds: eI,
-      strongBeds: gI,
-      beds: [...TI, ...eI, ...gI],
-      bedHeads: MI,
+    var fs = xs(40110),
+      Bs = xs(11351);
+    const Gs = [],
+      Ys = [],
+      Xs = [],
+      rs = [];
+    for (const qs of Object.keys(Bs.k))(0, fs.e)(qs) ? Gs.push(qs) : (0, fs.k)(qs) && Ys.push(qs), (0, fs.h)(qs) && Xs.push(qs), (qs.includes(" Bed Head") || qs.includes(" Strongbed Head")) && rs.push(qs);
+    const Es = {
+      leafBeds: Gs,
+      woolBeds: Ys,
+      strongBeds: Xs,
+      beds: [...Gs, ...Ys, ...Xs],
+      bedHeads: rs,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  8205: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => eI,
-      e: () => QI,
-      h: () => MI,
-      j: () => TI,
-      m: () => OI,
-      q: () => WI,
-      t: () => gI
+  8215: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys,
+      h: () => Bs,
+      j: () => rs,
+      k: () => Gs,
+      l: () => Es,
+      p: () => fs,
+      r: () => Xs
     });
-    let WI = function(II) {
-        return II[II.DEFAULT = 0] = "DEFAULT", II[II.BOAT = 1] = "BOAT", II[II.GLIDER = 2] = "GLIDER", II[II.BALLOON = 3] = "BALLOON", II[II.SLEEPING = 4] = "SLEEPING", II[II.RIDING_MOB = 5] = "RIDING_MOB", II[II.CAR = 6] = "CAR", II[II.HOVERCRAFT = 7] = "HOVERCRAFT", II
+    let fs = function(ss) {
+        return ss[ss.DEFAULT = 0] = "DEFAULT", ss[ss.BOAT = 1] = "BOAT", ss[ss.GLIDER = 2] = "GLIDER", ss[ss.BALLOON = 3] = "BALLOON", ss[ss.SLEEPING = 4] = "SLEEPING", ss[ss.RIDING_MOB = 5] = "RIDING_MOB", ss[ss.CAR = 6] = "CAR", ss[ss.HOVERCRAFT = 7] = "HOVERCRAFT", ss
       }({}),
-      QI = function(II) {
-        return II[II.WOOD = 0] = "WOOD", II[II.OBSIDIAN = 1] = "OBSIDIAN", II[II.SPEED = 2] = "SPEED", II
+      Bs = function(ss) {
+        return ss[ss.WOOD = 0] = "WOOD", ss[ss.OBSIDIAN = 1] = "OBSIDIAN", ss[ss.SPEED = 2] = "SPEED", ss
       }({}),
-      TI = function(II) {
-        return II[II.WOOD = 0] = "WOOD", II[II.IRON = 1] = "IRON", II[II.GOLD = 2] = "GOLD", II[II.DIAMOND = 3] = "DIAMOND", II
+      Gs = function(ss) {
+        return ss[ss.WOOD = 0] = "WOOD", ss[ss.IRON = 1] = "IRON", ss[ss.GOLD = 2] = "GOLD", ss[ss.DIAMOND = 3] = "DIAMOND", ss
       }({}),
-      eI = function(II) {
-        return II[II.YELLOW = 0] = "YELLOW", II[II.WHITE = 1] = "WHITE", II[II.RED = 2] = "RED", II[II.PURPLE = 3] = "PURPLE", II[II.PINK = 4] = "PINK", II[II.ORANGE = 5] = "ORANGE", II[II.MAGENTA = 6] = "MAGENTA", II[II.LIME = 7] = "LIME", II[II.LIGHT_GRAY = 8] = "LIGHT_GRAY", II[II.LIGHT_BLUE = 9] = "LIGHT_BLUE", II[II.GREEN = 10] = "GREEN", II[II.GRAY = 11] = "GRAY", II[II.CYAN = 12] = "CYAN", II[II.BROWN = 13] = "BROWN", II[II.BLUE = 14] = "BLUE", II[II.BLACK = 15] = "BLACK", II
+      Ys = function(ss) {
+        return ss[ss.YELLOW = 0] = "YELLOW", ss[ss.WHITE = 1] = "WHITE", ss[ss.RED = 2] = "RED", ss[ss.PURPLE = 3] = "PURPLE", ss[ss.PINK = 4] = "PINK", ss[ss.ORANGE = 5] = "ORANGE", ss[ss.MAGENTA = 6] = "MAGENTA", ss[ss.LIME = 7] = "LIME", ss[ss.LIGHT_GRAY = 8] = "LIGHT_GRAY", ss[ss.LIGHT_BLUE = 9] = "LIGHT_BLUE", ss[ss.GREEN = 10] = "GREEN", ss[ss.GRAY = 11] = "GRAY", ss[ss.CYAN = 12] = "CYAN", ss[ss.BROWN = 13] = "BROWN", ss[ss.BLUE = 14] = "BLUE", ss[ss.BLACK = 15] = "BLACK", ss
       }({}),
-      gI = function(II) {
-        return II[II.ROTATION_1 = 0] = "ROTATION_1", II[II.ROTATION_2 = 1] = "ROTATION_2", II[II.ROTATION_3 = 2] = "ROTATION_3", II[II.ROTATION_4 = 3] = "ROTATION_4", II
+      Xs = function(ss) {
+        return ss[ss.ROTATION_1 = 0] = "ROTATION_1", ss[ss.ROTATION_2 = 1] = "ROTATION_2", ss[ss.ROTATION_3 = 2] = "ROTATION_3", ss[ss.ROTATION_4 = 3] = "ROTATION_4", ss
       }({}),
-      MI = function(II) {
-        return II[II.KART = 0] = "KART", II[II.OFF_ROADER = 1] = "OFF_ROADER", II[II.CAR = 2] = "CAR", II[II.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", II[II.ARMORED_CAR = 4] = "ARMORED_CAR", II[II.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", II[II.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", II[II.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", II
+      rs = function(ss) {
+        return ss[ss.KART = 0] = "KART", ss[ss.OFF_ROADER = 1] = "OFF_ROADER", ss[ss.CAR = 2] = "CAR", ss[ss.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ss[ss.ARMORED_CAR = 4] = "ARMORED_CAR", ss[ss.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ss[ss.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ss[ss.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ss
       }({});
-    WI.DEFAULT, WI.BOAT, QI.SPEED, WI.GLIDER, TI.DIAMOND, WI.BALLOON, eI.BLACK, WI.SLEEPING, gI.ROTATION_4, WI.RIDING_MOB, WI.CAR, MI.MOONSTONE_MINING_DRILL, WI.HOVERCRAFT;
-    let OI = function(II) {
-      return II[II.NORMAL = 0] = "NORMAL", II[II.GLIDING = 1] = "GLIDING", II[II.FLOATING = 2] = "FLOATING", II
+    fs.DEFAULT, fs.BOAT, Bs.SPEED, fs.GLIDER, Gs.DIAMOND, fs.BALLOON, Ys.BLACK, fs.SLEEPING, Xs.ROTATION_4, fs.RIDING_MOB, fs.CAR, rs.MOONSTONE_MINING_DRILL, fs.HOVERCRAFT;
+    let Es = function(ss) {
+      return ss[ss.NORMAL = 0] = "NORMAL", ss[ss.GLIDING = 1] = "GLIDING", ss[ss.FLOATING = 2] = "FLOATING", ss
     }({})
   },
-  36555: () => {}
+  36612: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

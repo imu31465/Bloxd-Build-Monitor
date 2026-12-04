@@ -1,88 +1,88 @@
 export const id = 329;
 export const ids = [329];
 export const modules = {
-  44143: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => cI,
-      installListedShaderPack: () => AI
+  44246: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ks,
+      installListedShaderPack: () => Ns
     });
-    var WI = sI(8325),
-      QI = sI(4532),
-      TI = sI(1475),
-      eI = sI(8387),
-      gI = sI(4527),
-      MI = sI(4520),
-      OI = sI(8425),
-      lI = sI(8413);
-    async function AI(II) {
-      const RI = await (0, eI.loadPageShaderPackCompiler)();
-      if (null === RI) return {
+    var fs = xs(8337),
+      Bs = xs(4511),
+      Gs = xs(1429),
+      Ys = xs(8393),
+      Xs = xs(4507),
+      rs = xs(4500),
+      Es = xs(8428),
+      qs = xs(8416);
+    async function Ns(ss) {
+      const ds = await (0, Ys.loadPageShaderPackCompiler)();
+      if (null === ds) return {
         kind: "failed",
         reason: "compiler"
       };
-      const sI = await cI(II, RI);
-      return "failed" === sI.kind ? sI : await (0, OI.saveShaderPack)(sI.stored, RI) ? ((0, MI.f)(), sI) : {
+      const xs = await Ks(ss, ds);
+      return "failed" === xs.kind ? xs : await (0, Es.saveShaderPack)(xs.stored, ds) ? ((0, rs.h)(), xs) : {
         kind: "failed",
         reason: "save"
       }
     }
-    async function cI(II, RI) {
-      const sI = await async function(II) {
+    async function Ks(ss, ds) {
+      const xs = await async function(ss) {
         let {
-          packId: RI,
-          sourceHash: sI
-        } = II;
+          packId: ds,
+          sourceHash: xs
+        } = ss;
         try {
-          const II = await fetch(`${TI.clientSideServerUrls.s3Url}/${(0,WI.Q)(RI,sI)}`, {
+          const ss = await fetch(`${Gs.clientSideServerUrls.s3Url}/${(0,fs.S)(ds,xs)}`, {
             headers: {
               Accept: "application/json"
             }
           });
-          if (!II.ok) return console.error(`Failed to download shader pack ${RI} (${II.status})`), null;
-          const QI = await II.json();
-          return "object" !== typeof QI || null === QI ? (console.error(`Shader pack ${RI}'s source isn't an object`), null) : QI
-        } catch (QI) {
-          return console.error(`Failed to download shader pack ${RI}`, QI), null
+          if (!ss.ok) return console.error(`Failed to download shader pack ${ds} (${ss.status})`), null;
+          const Bs = await ss.json();
+          return "object" !== typeof Bs || null === Bs ? (console.error(`Shader pack ${ds}'s source isn't an object`), null) : Bs
+        } catch (Bs) {
+          return console.error(`Failed to download shader pack ${ds}`, Bs), null
         }
-      }(II);
-      if (null === sI) return {
+      }(ss);
+      if (null === xs) return {
         kind: "failed",
         reason: "download"
       };
       const {
-        apiVersion: eI,
-        keepCircleShadows: MI
-      } = sI;
-      if (!(0, gI.g)(eI)) return {
+        apiVersion: Ys,
+        keepCircleShadows: rs
+      } = xs;
+      if (!(0, Xs.i)(Ys)) return {
         kind: "failed",
         reason: "apiVersion"
       };
-      const AI = (0, QI.u)(sI.files);
-      if ("string" === typeof AI) return console.error(`A listed shader pack breaks the pack rules: ${AI}`), {
+      const Ns = (0, Bs.v)(xs.files);
+      if ("string" === typeof Ns) return console.error(`A listed shader pack breaks the pack rules: ${Ns}`), {
         kind: "failed",
         reason: "invalid"
       };
-      const cI = await (0, lI.i)(RI, AI, !1);
-      if (!1 === (null === cI || void 0 === cI ? void 0 : cI.ok)) return {
+      const Ks = await (0, qs.i)(ds, Ns, !1);
+      if (!1 === (null === Ks || void 0 === Ks ? void 0 : Ks.ok)) return {
         kind: "failed",
         reason: "errors"
       };
-      const zI = {
-        manifest: (0, WI.r)(II, {
-          apiVersion: eI,
-          keepCircleShadows: MI
+      const ws = {
+        manifest: (0, fs.n)(ss, {
+          apiVersion: Ys,
+          keepCircleShadows: rs
         }),
-        files: AI
+        files: Ns
       };
       return {
         kind: "loaded",
-        stored: (0, OI.toStoredShaderPack)(zI, cI, {
-          packId: II.packId,
-          sourceHash: II.sourceHash
+        stored: (0, Es.toStoredShaderPack)(ws, Ks, {
+          packId: ss.packId,
+          sourceHash: ss.sourceHash
         })
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

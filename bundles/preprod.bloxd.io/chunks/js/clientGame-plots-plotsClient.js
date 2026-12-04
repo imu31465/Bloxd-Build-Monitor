@@ -1,794 +1,794 @@
 export const id = 28;
 export const ids = [28];
 export const modules = {
-  39761: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => XI,
-      d: () => wI,
-      h: () => cI,
-      j: () => AI
+  39810: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Fs,
+      h: () => is,
+      j: () => Ks,
+      m: () => Ns
     });
-    var WI = sI(36594),
-      QI = sI(3878),
-      TI = sI(3880),
-      eI = sI(10712),
-      gI = sI(1825),
-      MI = sI(73),
-      OI = sI(95),
-      lI = sI(1575);
+    var fs = xs(36659),
+      Bs = xs(3872),
+      Gs = xs(3875),
+      Ys = xs(10785),
+      Xs = xs(1765),
+      rs = xs(66),
+      Es = xs(88),
+      qs = xs(1518);
 
-    function AI() {
-      var II;
-      return (0, gI.i)(QI.f, (0, QI.z)()), (0, lI.jsx)(lI.Fragment, {
-        children: null === (II = (0, QI.z)()) || void 0 === II ? void 0 : II.content
+    function Ns() {
+      var ss;
+      return (0, Xs.f)(Bs.i, (0, Bs.A)()), (0, qs.jsx)(qs.Fragment, {
+        children: null === (ss = (0, Bs.A)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function cI(II) {
-      var RI;
+    function Ks(ss) {
+      var ds;
       let {
-        show: sI
-      } = II;
-      (0, gI.i)(QI.f, (0, QI.z)());
-      const OI = null === (RI = (0, QI.z)()) || void 0 === RI ? void 0 : RI.menu;
-      return (0, MI.useEffect)((() => {
-        var II;
-        sI || (null === OI || void 0 === OI || null === (II = OI.onClose) || void 0 === II || II.call(OI), (0, TI.p)())
-      }), [sI, OI]), (0, MI.useEffect)((() => sI ? (0, eI.f)(TI.y, TI.h) : void 0), [sI]), (0, lI.jsx)(WI.b, {
-        showing: sI,
+        show: xs
+      } = ss;
+      (0, Xs.f)(Bs.i, (0, Bs.A)());
+      const Es = null === (ds = (0, Bs.A)()) || void 0 === ds ? void 0 : ds.menu;
+      return (0, rs.useEffect)((() => {
+        var ss;
+        xs || (null === Es || void 0 === Es || null === (ss = Es.onClose) || void 0 === ss || ss.call(Es), (0, Gs.r)())
+      }), [xs, Es]), (0, rs.useEffect)((() => xs ? (0, Ys.i)(Gs.A, Gs.f) : void 0), [xs]), (0, qs.jsx)(fs.e, {
+        showing: xs,
         globallyUniqueKey: "clientGameMenu",
-        children: null === OI || void 0 === OI ? void 0 : OI.content
+        children: null === Es || void 0 === Es ? void 0 : Es.content
       })
     }
-    const zI = new Map,
-      JI = new Set;
+    const ws = new Map,
+      Ls = new Set;
 
-    function qI(II, RI) {
-      RI ? zI.set(II, RI) : zI.delete(II);
-      for (const sI of JI) sI()
+    function Vs(ss, ds) {
+      ds ? ws.set(ss, ds) : ws.delete(ss);
+      for (const xs of Ls) xs()
     }
 
-    function XI(II) {
+    function Fs(ss) {
       let {
-        placement: RI = "bottom"
-      } = II;
-      const sI = (0, MI.useRef)(null);
-      return (0, MI.useLayoutEffect)((() => {
-        const II = sI.current;
-        return qI(RI, II), () => {
-          zI.get(RI) === II && qI(RI, null)
+        placement: ds = "bottom"
+      } = ss;
+      const xs = (0, rs.useRef)(null);
+      return (0, rs.useLayoutEffect)((() => {
+        const ss = xs.current;
+        return Vs(ds, ss), () => {
+          ws.get(ds) === ss && Vs(ds, null)
         }
-      }), [RI]), (0, lI.jsx)("div", {
-        ref: sI,
-        id: `clientGameHud-${RI}`,
+      }), [ds]), (0, qs.jsx)("div", {
+        ref: xs,
+        id: `clientGameHud-${ds}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function wI(II) {
+    function is(ss) {
       let {
-        children: RI,
-        placement: sI = "bottom"
-      } = II;
-      const [WI, QI] = (0, MI.useState)((() => {
-        var II;
-        return null !== (II = zI.get(sI)) && void 0 !== II ? II : null
+        children: ds,
+        placement: xs = "bottom"
+      } = ss;
+      const [fs, Bs] = (0, rs.useState)((() => {
+        var ss;
+        return null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null
       }));
-      return (0, MI.useEffect)((() => {
-        const II = () => {
-          var II;
-          QI(null !== (II = zI.get(sI)) && void 0 !== II ? II : null)
+      return (0, rs.useEffect)((() => {
+        const ss = () => {
+          var ss;
+          Bs(null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null)
         };
-        return JI.add(II), II(), () => {
-          JI.delete(II)
+        return Ls.add(ss), ss(), () => {
+          Ls.delete(ss)
         }
-      }), [sI]), WI ? (0, OI.createPortal)(RI, WI) : null
+      }), [xs]), fs ? (0, Es.createPortal)(ds, fs) : null
     }
   },
-  36594: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => TI
+  36659: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs
     });
-    var WI = sI(6034),
-      QI = sI(6036);
+    var fs = xs(5946),
+      Bs = xs(5948);
 
-    function TI(II) {
+    function Gs(ss) {
       let {
-        children: RI,
-        showing: sI,
-        globallyUniqueKey: TI,
-        alwaysMountChildren: eI = !1,
-        doGameplayStartStopOnShow: gI = !0,
-        keepsMovement: MI = !1
-      } = II;
-      return (0, QI.d)(!0, sI, TI, MI), (0, WI.c)(gI, sI), sI || eI ? RI : null
+        children: ds,
+        showing: xs,
+        globallyUniqueKey: Gs,
+        alwaysMountChildren: Ys = !1,
+        doGameplayStartStopOnShow: Xs = !0,
+        keepsMovement: rs = !1
+      } = ss;
+      return (0, Bs.c)(!0, xs, Gs, rs), (0, fs.d)(Xs, xs), xs || Ys ? ds : null
     }
   },
-  40040: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => pI,
-      g: () => SI,
-      h: () => HI,
-      j: () => JI
+  40066: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ss,
+      d: () => es,
+      h: () => Rs,
+      k: () => Ls
     });
-    var WI = sI(1368),
-      QI = sI.n(WI),
-      TI = sI(73),
-      eI = sI(95),
-      gI = sI(1723),
-      MI = sI(1829),
-      OI = sI(1714),
-      lI = sI(1557),
-      AI = sI(1468),
-      cI = sI(40043),
-      zI = sI(1575);
+    var fs = xs(1311),
+      Bs = xs.n(fs),
+      Gs = xs(66),
+      Ys = xs(88),
+      Xs = xs(1651),
+      rs = xs(1774),
+      Es = xs(1646),
+      qs = xs(1501),
+      Ns = xs(1418),
+      Ks = xs(40070),
+      ws = xs(1518);
 
-    function JI(II) {
-      const [RI, sI] = (0, TI.useState)((() => (0, cI.k)(II)));
-      return (0, TI.useEffect)((() => (sI((0, cI.k)(II)), (0, cI.K)((() => {
-        sI((0, cI.k)(II))
-      })))), [II]), RI
+    function Ls(ss) {
+      const [ds, xs] = (0, Gs.useState)((() => (0, Ks.g)(ss)));
+      return (0, Gs.useEffect)((() => (xs((0, Ks.g)(ss)), (0, Ks.D)((() => {
+        xs((0, Ks.g)(ss))
+      })))), [ss]), ds
     }
 
-    function qI(II, RI) {
-      "function" === typeof II ? II(RI) : II && (II.current = RI)
+    function Vs(ss, ds) {
+      "function" === typeof ss ? ss(ds) : ss && (ss.current = ds)
     }
 
-    function XI(II) {
+    function Fs(ss) {
       let {
-        tutorial: RI,
-        step: sI,
-        enabled: WI = !0
-      } = II;
-      const QI = JI(RI);
-      return WI && QI === sI
+        tutorial: ds,
+        step: xs,
+        enabled: fs = !0
+      } = ss;
+      const Bs = Ls(ds);
+      return fs && Bs === xs
     }
 
-    function wI(II, RI) {
-      const sI = (0, cI.n)(II),
-        WI = sI.indexOf(RI);
-      return !sI.slice(WI + 1).some((RI => (0, cI.u)(II, RI)))
+    function is(ss, ds) {
+      const xs = (0, Ks.i)(ss),
+        fs = xs.indexOf(ds);
+      return !xs.slice(fs + 1).some((ds => (0, Ks.s)(ss, ds)))
     }
 
-    function EI(II, RI, sI, WI) {
+    function Os(ss, ds, xs, fs) {
       let {
-        tutorial: QI,
-        step: TI,
-        waitForClick: eI = !1,
-        onPrevious: gI
-      } = II;
-      const MI = RI && (0, cI.s)(QI, TI),
-        OI = RI && !wI(QI, TI),
-        AI = eI ? WI : sI;
-      let zI = null;
-      MI ? zI = () => {
-        null === gI || void 0 === gI || gI(), (0, cI.r)(QI, TI)
-      } : OI && (zI = () => {
-        (0, cI.i)(QI)
-      }), (0, lI.s)("popup", null !== AI && void 0 !== AI ? AI : sI, zI, RI && null !== AI, null, MI ? void 0 : "controller:menusSkipTutorial")
+        tutorial: Bs,
+        step: Gs,
+        waitForClick: Ys = !1,
+        onPrevious: Xs
+      } = ss;
+      const rs = ds && (0, Ks.p)(Bs, Gs),
+        Es = ds && !is(Bs, Gs),
+        Ns = Ys ? fs : xs;
+      let ws = null;
+      rs ? ws = () => {
+        null === Xs || void 0 === Xs || Xs(), (0, Ks.l)(Bs, Gs)
+      } : Es && (ws = () => {
+        (0, Ks.f)(Bs)
+      }), (0, qs.s)("popup", null !== Ns && void 0 !== Ns ? Ns : xs, ws, ds && null !== Ns, null, rs ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function kI(II) {
+    function ps(ss) {
       let {
-        tutorial: RI,
-        step: sI,
-        text: WI,
-        waitForClick: QI = !1,
-        onPrevious: TI
-      } = II;
+        tutorial: ds,
+        step: xs,
+        text: fs,
+        waitForClick: Bs = !1,
+        onPrevious: Gs
+      } = ss;
       const {
-        t: eI
-      } = (0, AI.H)(), gI = wI(RI, sI);
-      return (0, zI.jsxs)(zI.Fragment, {
-        children: [(0, zI.jsx)("div", {
+        t: Ys
+      } = (0, Ns.I)(), Xs = is(ds, xs);
+      return (0, ws.jsxs)(ws.Fragment, {
+        children: [(0, ws.jsx)("div", {
           className: "TutorialStepText",
-          children: WI
-        }), (0, zI.jsxs)("div", {
+          children: fs
+        }), (0, ws.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, cI.s)(RI, sI) && (0, zI.jsx)(MI.k, {
+          children: [(0, Ks.p)(ds, xs) && (0, ws.jsx)(rs.g, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === TI || void 0 === TI || TI(), (0, cI.r)(RI, sI)
+              null === Gs || void 0 === Gs || Gs(), (0, Ks.l)(ds, xs)
             },
-            children: eI("tutorial:back")
-          }), !QI && (0, zI.jsx)(MI.g, {
+            children: Ys("tutorial:back")
+          }), !Bs && (0, ws.jsx)(rs.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, cI.e)(sI)
+              (0, Ks.c)(xs)
             },
             padDefaultFocus: !0,
-            children: eI(gI ? "tutorial:done" : "tutorial:next")
-          }), !gI && (0, zI.jsx)(MI.k, {
+            children: Ys(Xs ? "tutorial:done" : "tutorial:next")
+          }), !Xs && (0, ws.jsx)(rs.g, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, cI.i)(RI)
+              (0, Ks.f)(ds)
             },
-            children: eI("tutorial:skip")
+            children: Ys("tutorial:skip")
           })]
         })]
       })
     }
-    const bI = 6;
+    const us = 6;
 
-    function xI(II) {
+    function gs(ss) {
       let {
-        rect: RI,
-        margin: sI
-      } = II;
-      const WI = Math.max(0, RI.top - sI),
-        QI = RI.bottom + sI,
-        TI = Math.max(0, RI.left - sI),
-        eI = RI.right + sI;
-      return (0, zI.jsxs)(zI.Fragment, {
-        children: [(0, zI.jsx)("div", {
+        rect: ds,
+        margin: xs
+      } = ss;
+      const fs = Math.max(0, ds.top - xs),
+        Bs = ds.bottom + xs,
+        Gs = Math.max(0, ds.left - xs),
+        Ys = ds.right + xs;
+      return (0, ws.jsxs)(ws.Fragment, {
+        children: [(0, ws.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: WI
+            height: fs
           }
-        }), (0, zI.jsx)("div", {
+        }), (0, ws.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: QI,
+            top: Bs,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, zI.jsx)("div", {
+        }), (0, ws.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: WI,
+            top: fs,
             left: 0,
-            width: TI,
-            height: QI - WI
+            width: Gs,
+            height: Bs - fs
           }
-        }), (0, zI.jsx)("div", {
+        }), (0, ws.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: WI,
-            left: eI,
+            top: fs,
+            left: Ys,
             right: 0,
-            height: QI - WI
+            height: Bs - fs
           }
         })]
       })
     }
 
-    function SI(II) {
+    function es(ss) {
       let {
-        target: RI,
-        placement: sI,
-        boxRef: WI,
-        className: MI,
-        spotlight: lI = !0,
-        spotlightMargin: AI = bI,
-        children: cI
-      } = II;
+        target: ds,
+        placement: xs,
+        boxRef: fs,
+        className: rs,
+        spotlight: qs = !0,
+        spotlightMargin: Ns = us,
+        children: Ks
+      } = ss;
       const {
-        getArrowProps: JI,
-        getTooltipProps: qI,
-        setTooltipRef: XI,
-        setTriggerRef: wI,
-        update: EI
-      } = (0, gI.e)({
-        placement: sI,
+        getArrowProps: Ls,
+        getTooltipProps: Vs,
+        setTooltipRef: Fs,
+        setTriggerRef: is,
+        update: Os
+      } = (0, Xs.b)({
+        placement: xs,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, AI]
+        offset: [0, Ns]
       });
-      (0, TI.useLayoutEffect)((() => {
-        wI(RI)
-      }), [RI, wI]);
-      const kI = function(II, RI) {
-        const [sI, WI] = (0, TI.useState)(null);
-        return (0, TI.useEffect)((() => {
-          if (!RI || !II) return void WI(null);
-          let sI = 0,
-            QI = null;
-          const TI = () => {
-            const RI = II.getBoundingClientRect();
-            QI && RI.left === QI.left && RI.top === QI.top && RI.width === QI.width && RI.height === QI.height || (QI = RI, WI(RI)), sI = requestAnimationFrame(TI)
+      (0, Gs.useLayoutEffect)((() => {
+        is(ds)
+      }), [ds, is]);
+      const ps = function(ss, ds) {
+        const [xs, fs] = (0, Gs.useState)(null);
+        return (0, Gs.useEffect)((() => {
+          if (!ds || !ss) return void fs(null);
+          let xs = 0,
+            Bs = null;
+          const Gs = () => {
+            const ds = ss.getBoundingClientRect();
+            Bs && ds.left === Bs.left && ds.top === Bs.top && ds.width === Bs.width && ds.height === Bs.height || (Bs = ds, fs(ds)), xs = requestAnimationFrame(Gs)
           };
-          return TI(), () => {
-            cancelAnimationFrame(sI)
+          return Gs(), () => {
+            cancelAnimationFrame(xs)
           }
-        }), [II, RI]), sI
-      }(RI, lI);
-      (0, TI.useEffect)((() => {
-        null === EI || void 0 === EI || EI()
-      }), [kI, EI]), (0, TI.useEffect)((() => {
-        if (lI || !RI || !EI) return;
-        const II = new ResizeObserver((() => {
-          EI()
+        }), [ss, ds]), xs
+      }(ds, qs);
+      (0, Gs.useEffect)((() => {
+        null === Os || void 0 === Os || Os()
+      }), [ps, Os]), (0, Gs.useEffect)((() => {
+        if (qs || !ds || !Os) return;
+        const ss = new ResizeObserver((() => {
+          Os()
         }));
-        return II.observe(RI), RI.parentElement && II.observe(RI.parentElement), () => {
-          II.disconnect()
+        return ss.observe(ds), ds.parentElement && ss.observe(ds.parentElement), () => {
+          ss.disconnect()
         }
-      }), [RI, lI, EI]), (0, TI.useEffect)((() => {
-        lI && (null === RI || void 0 === RI || RI.scrollIntoView({
+      }), [ds, qs, Os]), (0, Gs.useEffect)((() => {
+        qs && (null === ds || void 0 === ds || ds.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [RI, lI]);
-      const SI = (0, TI.useCallback)((II => {
-        XI(II), WI && (WI.current = II)
-      }), [XI, WI]);
-      return (0, eI.createPortal)((0, zI.jsxs)(zI.Fragment, {
-        children: [kI && (0, zI.jsx)(xI, {
-          rect: kI,
-          margin: AI
-        }), (0, zI.jsxs)("div", {
-          ref: SI,
-          ...qI({
-            className: QI()("tooltip-container SmallTextLight TutorialStep", MI)
+      }), [ds, qs]);
+      const es = (0, Gs.useCallback)((ss => {
+        Fs(ss), fs && (fs.current = ss)
+      }), [Fs, fs]);
+      return (0, Ys.createPortal)((0, ws.jsxs)(ws.Fragment, {
+        children: [ps && (0, ws.jsx)(gs, {
+          rect: ps,
+          margin: Ns
+        }), (0, ws.jsxs)("div", {
+          ref: es,
+          ...Vs({
+            className: Bs()("tooltip-container SmallTextLight TutorialStep", rs)
           }),
-          children: [cI, (0, zI.jsx)("div", {
-            ...JI({
+          children: [Ks, (0, ws.jsx)("div", {
+            ...Ls({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, OI.l)())
+      }), (0, Es.g)())
     }
-    const HI = (0, TI.forwardRef)((function(II, RI) {
+    const Rs = (0, Gs.forwardRef)((function(ss, ds) {
       let {
-        placement: sI = "right",
-        children: WI,
-        ...QI
-      } = II;
-      const eI = XI(QI),
-        gI = (0, TI.useRef)(null),
-        MI = (0, TI.useRef)(null);
-      EI(QI, eI, gI, MI);
-      const [OI, lI] = (0, TI.useState)(null), AI = WI.ref, cI = (0, TI.useCallback)((II => {
-        MI.current = II, lI(II), qI(RI, II), qI(AI, II)
-      }), [RI, AI]);
-      return (0, zI.jsxs)(zI.Fragment, {
-        children: [(0, TI.cloneElement)(WI, {
-          ref: cI
-        }), eI && (0, zI.jsx)(SI, {
-          target: OI,
-          placement: sI,
-          boxRef: gI,
-          children: (0, zI.jsx)(kI, {
-            ...QI
+        placement: xs = "right",
+        children: fs,
+        ...Bs
+      } = ss;
+      const Ys = Fs(Bs),
+        Xs = (0, Gs.useRef)(null),
+        rs = (0, Gs.useRef)(null);
+      Os(Bs, Ys, Xs, rs);
+      const [Es, qs] = (0, Gs.useState)(null), Ns = fs.ref, Ks = (0, Gs.useCallback)((ss => {
+        rs.current = ss, qs(ss), Vs(ds, ss), Vs(Ns, ss)
+      }), [ds, Ns]);
+      return (0, ws.jsxs)(ws.Fragment, {
+        children: [(0, Gs.cloneElement)(fs, {
+          ref: Ks
+        }), Ys && (0, ws.jsx)(es, {
+          target: Es,
+          placement: xs,
+          boxRef: Xs,
+          children: (0, ws.jsx)(ps, {
+            ...Bs
           })
         })]
       })
     }));
 
-    function pI(II) {
-      const RI = XI(II),
-        sI = (0, TI.useRef)(null);
-      return EI(II, RI, sI, null), RI ? (0, eI.createPortal)((0, zI.jsx)("div", {
+    function Ss(ss) {
+      const ds = Fs(ss),
+        xs = (0, Gs.useRef)(null);
+      return Os(ss, ds, xs, null), ds ? (0, Ys.createPortal)((0, ws.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, zI.jsx)("div", {
-          ref: sI,
+        children: (0, ws.jsx)("div", {
+          ref: xs,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, zI.jsx)(kI, {
-            ...II
+          children: (0, ws.jsx)(ps, {
+            ...ss
           })
         })
-      }), (0, OI.l)()) : null
+      }), (0, Es.g)()) : null
     }
   },
-  36787: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => gI,
-      f: () => MI,
-      i: () => OI,
-      j: () => lI,
-      l: () => JI
+  36875: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Xs,
+      g: () => rs,
+      k: () => Es,
+      o: () => qs,
+      s: () => Ls
     });
-    var WI = sI(73),
-      QI = sI(5031),
-      TI = sI(3969),
-      eI = sI(35);
-    const gI = 8,
-      MI = "InGameHeaderContainer",
-      OI = "TopRightElements";
+    var fs = xs(66),
+      Bs = xs(4986),
+      Gs = xs(3953),
+      Ys = xs(19);
+    const Xs = 8,
+      rs = "InGameHeaderContainer",
+      Es = "TopRightElements";
 
-    function lI(II) {
-      const [RI] = (0, QI.c)(), [sI, TI] = (0, WI.useState)(!1);
-      return (0, WI.useLayoutEffect)((() => {
-        if (!II) return;
-        const RI = document.querySelector(`.${MI}`),
-          sI = document.querySelector(`.${OI}`),
-          WI = () => {
-            const WI = II.getBoundingClientRect(),
-              QI = RI ? RI.getBoundingClientRect().right : 0,
-              eI = sI ? sI.getBoundingClientRect().left : window.innerWidth,
-              MI = WI.left < QI + gI,
-              OI = WI.right > eI - gI;
-            TI(MI || OI)
+    function qs(ss) {
+      const [ds] = (0, Bs.b)(), [xs, Gs] = (0, fs.useState)(!1);
+      return (0, fs.useLayoutEffect)((() => {
+        if (!ss) return;
+        const ds = document.querySelector(`.${rs}`),
+          xs = document.querySelector(`.${Es}`),
+          fs = () => {
+            const fs = ss.getBoundingClientRect(),
+              Bs = ds ? ds.getBoundingClientRect().right : 0,
+              Ys = xs ? xs.getBoundingClientRect().left : window.innerWidth,
+              rs = fs.left < Bs + Xs,
+              Es = fs.right > Ys - Xs;
+            Gs(rs || Es)
           };
-        WI();
-        const QI = new ResizeObserver(WI);
-        return QI.observe(II), RI && QI.observe(RI), sI && QI.observe(sI), () => {
-          QI.disconnect()
+        fs();
+        const Bs = new ResizeObserver(fs);
+        return Bs.observe(ss), ds && Bs.observe(ds), xs && Bs.observe(xs), () => {
+          Bs.disconnect()
         }
-      }), [II, RI]), sI
+      }), [ss, ds]), xs
     }
-    const AI = `.InGameUi .${MI}`,
-      cI = [AI, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      zI = 1e3;
+    const Ns = `.InGameUi .${rs}`,
+      Ks = [Ns, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      ws = 1e3;
 
-    function JI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : II,
-        sI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [QI, MI] = (0, WI.useState)(null);
-      return (0, WI.useLayoutEffect)((() => {
-        if (!II) return;
-        const WI = new ResizeObserver((() => {
-          OI()
+    function Ls(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
+        xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [Bs, rs] = (0, fs.useState)(null);
+      return (0, fs.useLayoutEffect)((() => {
+        if (!ss) return;
+        const fs = new ResizeObserver((() => {
+          Es()
         }));
-        WI.observe(II), RI && RI !== II && WI.observe(RI);
-        let QI = [];
+        fs.observe(ss), ds && ds !== ss && fs.observe(ds);
+        let Bs = [];
 
-        function OI() {
-          var TI, eI, OI;
-          const lI = II.getBoundingClientRect(),
-            zI = function() {
-              const II = cI.map((II => document.querySelector(II))).filter((II => null !== II));
-              for (const RI of II) QI.includes(RI) || WI.observe(RI);
-              for (const RI of QI) II.includes(RI) || WI.unobserve(RI);
-              return QI = II, II
+        function Es() {
+          var Gs, Ys, Es;
+          const qs = ss.getBoundingClientRect(),
+            ws = function() {
+              const ss = Ks.map((ss => document.querySelector(ss))).filter((ss => null !== ss));
+              for (const ds of ss) Bs.includes(ds) || fs.observe(ds);
+              for (const ds of Bs) ss.includes(ds) || fs.unobserve(ds);
+              return Bs = ss, ss
             }(),
-            JI = zI.filter((II => {
-              const RI = II.getBoundingClientRect();
-              return RI.width > 0 && RI.height > 0 && lI.left < RI.right + gI && lI.right > RI.left - gI
+            Ls = ws.filter((ss => {
+              const ds = ss.getBoundingClientRect();
+              return ds.width > 0 && ds.height > 0 && qs.left < ds.right + Xs && qs.right > ds.left - Xs
             }));
-          if (0 === JI.length && !sI) return void MI(null);
-          const qI = zI.find((II => II.matches(AI))),
-            XI = Math.max(null !== (TI = null === qI || void 0 === qI ? void 0 : qI.getBoundingClientRect().bottom) && void 0 !== TI ? TI : 0, ...JI.map((II => II.getBoundingClientRect().bottom))),
-            wI = null !== (eI = null === RI || void 0 === RI || null === (OI = RI.offsetParent) || void 0 === OI ? void 0 : OI.getBoundingClientRect().top) && void 0 !== eI ? eI : 0;
-          MI(Math.ceil(XI + gI / 2) - Math.round(wI))
+          if (0 === Ls.length && !xs) return void rs(null);
+          const Vs = ws.find((ss => ss.matches(Ns))),
+            Fs = Math.max(null !== (Gs = null === Vs || void 0 === Vs ? void 0 : Vs.getBoundingClientRect().bottom) && void 0 !== Gs ? Gs : 0, ...Ls.map((ss => ss.getBoundingClientRect().bottom))),
+            is = null !== (Ys = null === ds || void 0 === ds || null === (Es = ds.offsetParent) || void 0 === Es ? void 0 : Es.getBoundingClientRect().top) && void 0 !== Ys ? Ys : 0;
+          rs(Math.ceil(Fs + Xs / 2) - Math.round(is))
         }
-        const lI = setInterval(OI, zI);
-        OI(), window.addEventListener("resize", OI);
-        const JI = (0, eI.o)(TI.c, OI);
+        const qs = setInterval(Es, ws);
+        Es(), window.addEventListener("resize", Es);
+        const Ls = (0, Ys.m)(Gs.e, Es);
         return () => {
-          WI.disconnect(), clearInterval(lI), window.removeEventListener("resize", OI), JI()
+          fs.disconnect(), clearInterval(qs), window.removeEventListener("resize", Es), Ls()
         }
-      }), [II, RI, sI]), QI
+      }), [ss, ds, xs]), Bs
     }
   },
-  10920: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => QI
+  10969: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Bs
     });
-    var WI = sI(73);
+    var fs = xs(66);
 
-    function QI(II, RI) {
-      (0, WI.useEffect)((() => {
-        var sI;
-        null === (sI = II.current) || void 0 === sI || sI.toggleAttribute("inert", RI)
-      }), [II, RI])
+    function Bs(ss, ds) {
+      (0, fs.useEffect)((() => {
+        var xs;
+        null === (xs = ss.current) || void 0 === xs || xs.toggleAttribute("inert", ds)
+      }), [ss, ds])
     }
   },
-  41226: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => cI,
-      g: () => WI,
-      h: () => lI,
-      l: () => QI,
-      m: () => eI,
-      p: () => gI,
-      t: () => MI,
-      u: () => OI,
-      x: () => TI
+  41298: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ks,
+      g: () => fs,
+      i: () => qs,
+      m: () => Bs,
+      n: () => Ys,
+      o: () => Xs,
+      q: () => rs,
+      r: () => Es,
+      u: () => Gs
     });
-    const WI = 1.001,
-      QI = .501,
-      TI = .025,
-      eI = .75,
-      gI = .25,
-      MI = 1 - (1 - eI) / (1 - gI);
+    const fs = 1.001,
+      Bs = .501,
+      Gs = .025,
+      Ys = .75,
+      Xs = .375,
+      rs = 1 - (1 - Ys) / (1 - Xs);
 
-    function OI(II) {
-      return II * (1 - gI) / (1 - gI * II)
+    function Es(ss) {
+      return ss * (1 - Xs) / (1 - Xs * ss)
     }
-    const lI = .08,
-      AI = 4;
+    const qs = .08,
+      Ns = 4;
 
-    function cI() {
-      const II = QI,
-        RI = TI,
-        sI = II - RI / 2,
-        WI = (2 * II - 2 * RI) / (2 * AI - 1),
-        eI = [];
-      for (const QI of [-sI, sI])
-        for (const TI of [-sI, sI])
-          for (let sI = 0; sI < AI; sI++) {
-            const gI = -II + RI + WI * (2 * sI + .5);
-            eI.push([WI, RI, RI, gI, QI, TI]), eI.push([RI, WI, RI, QI, gI, TI]), eI.push([RI, RI, WI, QI, TI, gI])
+    function Ks() {
+      const ss = Bs,
+        ds = Gs,
+        xs = ss - ds / 2,
+        fs = (2 * ss - 2 * ds) / (2 * Ns - 1),
+        Ys = [];
+      for (const Bs of [-xs, xs])
+        for (const Gs of [-xs, xs])
+          for (let xs = 0; xs < Ns; xs++) {
+            const Xs = -ss + ds + fs * (2 * xs + .5);
+            Ys.push([fs, ds, ds, Xs, Bs, Gs]), Ys.push([ds, fs, ds, Bs, Xs, Gs]), Ys.push([ds, ds, fs, Bs, Gs, Xs])
           }
-      for (const QI of [-sI, sI])
-        for (const II of [-sI, sI])
-          for (const WI of [-sI, sI]) eI.push([RI, RI, RI, QI, II, WI]);
-      return eI
+      for (const Bs of [-xs, xs])
+        for (const ss of [-xs, xs])
+          for (const fs of [-xs, xs]) Ys.push([ds, ds, ds, Bs, ss, fs]);
+      return Ys
     }
   },
-  10712: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => TI,
-      f: () => QI
+  10785: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      i: () => Bs
     });
-    let WI = null;
-    const QI = function(II) {
-        const RI = {
-          cycle: II,
+    let fs = null;
+    const Bs = function(ss) {
+        const ds = {
+          cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return WI = RI, () => {
-          WI === RI && (WI = null)
+        return fs = ds, () => {
+          fs === ds && (fs = null)
         }
       },
-      TI = () => {
-        var II;
-        return null !== (II = WI) && void 0 !== II && II.canCycle() ? WI.cycle : null
+      Gs = () => {
+        var ss;
+        return null !== (ss = fs) && void 0 !== ss && ss.canCycle() ? fs.cycle : null
       }
   },
-  41718: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => MI,
-      g: () => eI,
-      i: () => gI,
-      m: () => OI,
-      o: () => AI,
-      q: () => cI,
-      s: () => lI
+  41798: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => rs,
+      e: () => Ys,
+      h: () => Xs,
+      l: () => Es,
+      n: () => Ns,
+      o: () => Ks,
+      q: () => qs
     });
-    const WI = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      QI = [0, 1, 2, 0, 2, 3],
-      TI = [4, 5];
+    const fs = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      Bs = [0, 1, 2, 0, 2, 3],
+      Gs = [4, 5];
 
-    function eI(II, RI, sI, WI, QI) {
-      for (let eI = 0; eI < 6; eI++) TI.includes(eI) === QI && zI(II, RI, sI, WI, eI)
+    function Ys(ss, ds, xs, fs, Bs) {
+      for (let Ys = 0; Ys < 6; Ys++) Gs.includes(Ys) === Bs && ws(ss, ds, xs, fs, Ys)
     }
 
-    function gI(II, RI, sI, WI) {
-      for (let QI = 0; QI < 6; QI++) zI(II, RI, sI, WI, QI)
+    function Xs(ss, ds, xs, fs) {
+      for (let Bs = 0; Bs < 6; Bs++) ws(ss, ds, xs, fs, Bs)
     }
 
-    function MI(II, RI, sI, WI, QI) {
-      for (let TI = 0; TI < 3; TI++) {
-        const [eI, MI] = [(TI + 1) % 3, (TI + 2) % 3];
-        for (const OI of [-1, 1])
-          for (const lI of [-1, 1]) {
-            const AI = [sI[0], sI[1], sI[2]];
-            AI[eI] += OI * WI[eI] / 2, AI[MI] += lI * WI[MI] / 2;
-            const cI = [QI, QI, QI];
-            cI[TI] = WI[TI] + QI, gI(II, RI, AI, cI)
+    function rs(ss, ds, xs, fs, Bs) {
+      for (let Gs = 0; Gs < 3; Gs++) {
+        const [Ys, rs] = [(Gs + 1) % 3, (Gs + 2) % 3];
+        for (const Es of [-1, 1])
+          for (const qs of [-1, 1]) {
+            const Ns = [xs[0], xs[1], xs[2]];
+            Ns[Ys] += Es * fs[Ys] / 2, Ns[rs] += qs * fs[rs] / 2;
+            const Ks = [Bs, Bs, Bs];
+            Ks[Gs] = fs[Gs] + Bs, Xs(ss, ds, Ns, Ks)
           }
       }
     }
 
-    function OI(II, RI, sI, TI, eI) {
-      for (let gI = 0; gI < 6; gI++)
-        for (const MI of [0, 1]) {
-          const [OI, lI, AI] = [MI + 2, MI + 1, (MI + 3) % 4], cI = II.length / 3;
-          for (const [RI, QI] of [
-              [MI, lI],
-              [OI, lI],
-              [OI, AI],
-              [MI, AI]
+    function Es(ss, ds, xs, Gs, Ys) {
+      for (let Xs = 0; Xs < 6; Xs++)
+        for (const rs of [0, 1]) {
+          const [Es, qs, Ns] = [rs + 2, rs + 1, (rs + 3) % 4], Ks = ss.length / 3;
+          for (const [ds, Bs] of [
+              [rs, qs],
+              [Es, qs],
+              [Es, Ns],
+              [rs, Ns]
             ])
-            for (let MI = 0; MI < 3; MI++) {
-              const OI = WI[3 * (4 * gI + RI) + MI],
-                lI = WI[3 * (4 * gI + QI) + MI];
-              II.push((OI + (lI - OI) * eI) * TI / 2 + sI[MI])
+            for (let rs = 0; rs < 3; rs++) {
+              const Es = fs[3 * (4 * Xs + ds) + rs],
+                qs = fs[3 * (4 * Xs + Bs) + rs];
+              ss.push((Es + (qs - Es) * Ys) * Gs / 2 + xs[rs])
             }
-          for (const II of QI) RI.push(cI + II)
+          for (const ss of Bs) ds.push(Ks + ss)
         }
     }
 
-    function lI(II, RI, sI) {
-      const WI = [RI[0] - II[0], RI[1] - II[1], RI[2] - II[2]],
-        QI = [(II[0] + RI[0]) / 2, (II[1] + RI[1]) / 2, (II[2] + RI[2]) / 2],
-        TI = [];
-      for (let eI = 0; eI < 3; eI++) {
-        const gI = (eI + 1) % 3,
-          MI = (eI + 2) % 3;
-        for (const OI of [II[gI], RI[gI]])
-          for (const lI of [II[MI], RI[MI]]) {
-            const II = [0, 0, 0],
-              RI = [sI, sI, sI];
-            II[eI] = QI[eI], RI[eI] = WI[eI] + sI, II[gI] = OI, II[MI] = lI, TI.push([II, RI])
+    function qs(ss, ds, xs) {
+      const fs = [ds[0] - ss[0], ds[1] - ss[1], ds[2] - ss[2]],
+        Bs = [(ss[0] + ds[0]) / 2, (ss[1] + ds[1]) / 2, (ss[2] + ds[2]) / 2],
+        Gs = [];
+      for (let Ys = 0; Ys < 3; Ys++) {
+        const Xs = (Ys + 1) % 3,
+          rs = (Ys + 2) % 3;
+        for (const Es of [ss[Xs], ds[Xs]])
+          for (const qs of [ss[rs], ds[rs]]) {
+            const ss = [0, 0, 0],
+              ds = [xs, xs, xs];
+            ss[Ys] = Bs[Ys], ds[Ys] = fs[Ys] + xs, ss[Xs] = Es, ss[rs] = qs, Gs.push([ss, ds])
           }
       }
-      return TI
+      return Gs
     }
 
-    function AI(II, RI, sI) {
-      const WI = RI[0][0],
-        QI = [],
-        TI = [];
-      for (const [eI, MI] of RI) gI(QI, TI, [eI[0] - WI[0], eI[1] - WI[1], eI[2] - WI[2]], MI);
-      return II.createGameMesh({
-        positions: QI,
-        indices: TI
-      }, sI, WI)
+    function Ns(ss, ds, xs) {
+      const fs = ds[0][0],
+        Bs = [],
+        Gs = [];
+      for (const [Ys, rs] of ds) Xs(Bs, Gs, [Ys[0] - fs[0], Ys[1] - fs[1], Ys[2] - fs[2]], rs);
+      return ss.createGameMesh({
+        positions: Bs,
+        indices: Gs
+      }, xs, fs)
     }
 
-    function cI(II, RI, sI, WI) {
-      const QI = [],
-        TI = [];
-      for (const [eI, MI, OI, lI, AI, cI] of RI) gI(QI, TI, [lI + .5, AI + .5, cI + .5], [eI, MI, OI]);
-      return II.createGameMesh({
-        positions: QI,
-        indices: TI
-      }, sI, WI)
+    function Ks(ss, ds, xs, fs) {
+      const Bs = [],
+        Gs = [];
+      for (const [Ys, rs, Es, qs, Ns, Ks] of ds) Xs(Bs, Gs, [qs + .5, Ns + .5, Ks + .5], [Ys, rs, Es]);
+      return ss.createGameMesh({
+        positions: Bs,
+        indices: Gs
+      }, xs, fs)
     }
 
-    function zI(II, RI, sI, TI, eI) {
-      let [gI, MI, OI] = sI, [lI, AI, cI] = TI;
-      const zI = II.length / 3;
-      for (let QI = 4 * eI; QI < 4 * eI + 4; QI++) II.push(WI[3 * QI] * lI / 2 + gI, WI[3 * QI + 1] * AI / 2 + MI, WI[3 * QI + 2] * cI / 2 + OI);
-      for (const WI of QI) RI.push(zI + WI)
+    function ws(ss, ds, xs, Gs, Ys) {
+      let [Xs, rs, Es] = xs, [qs, Ns, Ks] = Gs;
+      const ws = ss.length / 3;
+      for (let Bs = 4 * Ys; Bs < 4 * Ys + 4; Bs++) ss.push(fs[3 * Bs] * qs / 2 + Xs, fs[3 * Bs + 1] * Ns / 2 + rs, fs[3 * Bs + 2] * Ks / 2 + Es);
+      for (const fs of Bs) ds.push(ws + fs)
     }
   },
-  42867: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => gI,
-      e: () => MI,
-      f: () => eI,
-      g: () => OI,
-      k: () => lI
+  42961: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Xs,
+      d: () => rs,
+      g: () => Ys,
+      k: () => Es,
+      l: () => qs
     });
-    var WI = sI(42869),
-      QI = sI(41718);
-    const TI = .35,
-      eI = {
+    var fs = xs(42968),
+      Bs = xs(41798);
+    const Gs = .35,
+      Ys = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      gI = {
+      Xs = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      MI = [.95, .2, .15];
-    class OI {
+      rs = [.95, .2, .15];
+    class Es {
       constructor() {
         this.groups = []
       }
-      add(II, RI, sI, QI, TI) {
-        let eI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : WI.e;
-        for (const WI of this.groups)
-          if (cI(WI, QI, TI)) return WI.cells.push(II, RI, sI), void WI.boxes.push(eI);
+      add(ss, ds, xs, Bs, Gs) {
+        let Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : fs.d;
+        for (const fs of this.groups)
+          if (Ks(fs, Bs, Gs)) return fs.cells.push(ss, ds, xs), void fs.boxes.push(Ys);
         this.groups.push({
-          rgb: QI,
-          look: TI,
-          cells: [II, RI, sI],
-          boxes: [eI]
+          rgb: Bs,
+          look: Gs,
+          cells: [ss, ds, xs],
+          boxes: [Ys]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class lI {
-      constructor(II) {
-        this.api = II, this.shown = []
+    class qs {
+      constructor(ss) {
+        this.api = ss, this.shown = []
       }
-      show(II) {
-        const RI = [];
-        for (const sI of II) {
-          const II = this.shown.findIndex((II => {
+      show(ss) {
+        const ds = [];
+        for (const xs of ss) {
+          const ss = this.shown.findIndex((ss => {
             let {
-              group: RI
-            } = II;
-            return cI(RI, sI.rgb, sI.look) && zI(RI, sI)
-          })); - 1 === II ? RI.push(this.build(sI)) : (RI.push(this.shown[II]), this.shown.splice(II, 1))
+              group: ds
+            } = ss;
+            return Ks(ds, xs.rgb, xs.look) && ws(ds, xs)
+          })); - 1 === ss ? ds.push(this.build(xs)) : (ds.push(this.shown[ss]), this.shown.splice(ss, 1))
         }
-        this.dispose(), this.shown = RI
+        this.dispose(), this.shown = ds
       }
       dispose() {
         for (const {
-            meshes: II
+            meshes: ss
           }
           of this.shown)
-          for (const RI of II) this.api.disposeGameMesh(RI);
+          for (const ds of ss) this.api.disposeGameMesh(ds);
         this.shown = []
       }
-      build(II) {
+      build(ss) {
         const {
-          rgb: RI,
-          look: sI,
-          boxes: WI
-        } = II, eI = [RI[0] + (1 - RI[0]) * TI, RI[1] + (1 - RI[1]) * TI, RI[2] + (1 - RI[2]) * TI], gI = [this.buildMesh(II.cells, RI, sI.alpha, ((II, RI, QI, TI) => {
-          AI(II, RI, QI, WI[TI], sI.size, !1)
-        })), this.buildMesh(II.cells, eI, sI.alpha, ((II, RI, QI, TI) => {
-          AI(II, RI, QI, WI[TI], sI.size, !0)
+          rgb: ds,
+          look: xs,
+          boxes: fs
+        } = ss, Ys = [ds[0] + (1 - ds[0]) * Gs, ds[1] + (1 - ds[1]) * Gs, ds[2] + (1 - ds[2]) * Gs], Xs = [this.buildMesh(ss.cells, ds, xs.alpha, ((ss, ds, Bs, Gs) => {
+          Ns(ss, ds, Bs, fs[Gs], xs.size, !1)
+        })), this.buildMesh(ss.cells, Ys, xs.alpha, ((ss, ds, Bs, Gs) => {
+          Ns(ss, ds, Bs, fs[Gs], xs.size, !0)
         }))];
-        return sI.crossed && gI.push(this.buildMesh(II.cells, RI, .9, ((II, RI, WI) => {
-          (0, QI.m)(II, RI, WI, sI.size + .01, .12)
+        return xs.crossed && Xs.push(this.buildMesh(ss.cells, ds, .9, ((ss, ds, fs) => {
+          (0, Bs.l)(ss, ds, fs, xs.size + .01, .12)
         }))), {
-          group: II,
-          meshes: gI
+          group: ss,
+          meshes: Xs
         }
       }
-      buildMesh(II, RI, sI, WI) {
-        const QI = [II[0], II[1], II[2]],
-          TI = [],
-          eI = [];
-        for (let gI = 0; gI < II.length; gI += 3) WI(TI, eI, [II[gI] - QI[0] + .5, II[gI + 1] - QI[1] + .5, II[gI + 2] - QI[2] + .5], gI / 3);
+      buildMesh(ss, ds, xs, fs) {
+        const Bs = [ss[0], ss[1], ss[2]],
+          Gs = [],
+          Ys = [];
+        for (let Xs = 0; Xs < ss.length; Xs += 3) fs(Gs, Ys, [ss[Xs] - Bs[0] + .5, ss[Xs + 1] - Bs[1] + .5, ss[Xs + 2] - Bs[2] + .5], Xs / 3);
         return this.api.createGameMesh({
-          positions: TI,
-          indices: eI
+          positions: Gs,
+          indices: Ys
         }, {
-          rgb: [RI[0], RI[1], RI[2]],
-          alpha: sI
-        }, QI)
+          rgb: [ds[0], ds[1], ds[2]],
+          alpha: xs
+        }, Bs)
       }
     }
 
-    function AI(II, RI, sI, WI, TI, eI) {
-      for (let gI = 0; gI < WI.length; gI += 6) {
-        const MI = [0, 0, 0],
-          OI = [0, 0, 0];
-        for (let II = 0; II < 3; II++) MI[II] = sI[II] + ((WI[gI + II] + WI[gI + II + 3]) / 2 - .5) * TI, OI[II] = (WI[gI + II + 3] - WI[gI + II]) * TI;
-        (0, QI.g)(II, RI, MI, OI, eI)
+    function Ns(ss, ds, xs, fs, Gs, Ys) {
+      for (let Xs = 0; Xs < fs.length; Xs += 6) {
+        const rs = [0, 0, 0],
+          Es = [0, 0, 0];
+        for (let ss = 0; ss < 3; ss++) rs[ss] = xs[ss] + ((fs[Xs + ss] + fs[Xs + ss + 3]) / 2 - .5) * Gs, Es[ss] = (fs[Xs + ss + 3] - fs[Xs + ss]) * Gs;
+        (0, Bs.e)(ss, ds, rs, Es, Ys)
       }
     }
 
-    function cI(II, RI, sI) {
-      return II.rgb[0] === RI[0] && II.rgb[1] === RI[1] && II.rgb[2] === RI[2] && II.look === sI
+    function Ks(ss, ds, xs) {
+      return ss.rgb[0] === ds[0] && ss.rgb[1] === ds[1] && ss.rgb[2] === ds[2] && ss.look === xs
     }
 
-    function zI(II, RI) {
-      if (II.cells.length !== RI.cells.length) return !1;
-      for (let sI = 0; sI < II.cells.length; sI++)
-        if (II.cells[sI] !== RI.cells[sI]) return !1;
-      return II.boxes.every(((II, sI) => II === RI.boxes[sI]))
+    function ws(ss, ds) {
+      if (ss.cells.length !== ds.cells.length) return !1;
+      for (let xs = 0; xs < ss.cells.length; xs++)
+        if (ss.cells[xs] !== ds.cells[xs]) return !1;
+      return ss.boxes.every(((ss, xs) => ss === ds.boxes[xs]))
     }
   },
-  42873: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      default: () => XW
+  42975: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      default: () => Fx
     });
-    const WI = [0, 90, 180, 270],
-      QI = "plotsBlueprintRequest";
-    var TI = sI(73),
-      eI = sI(3878),
-      gI = sI(30),
-      MI = sI(1825),
-      OI = sI(2421),
-      lI = sI(1468),
-      AI = sI(1368),
-      cI = sI.n(AI),
-      zI = sI(2068),
-      JI = sI(42879),
-      qI = sI(39761),
-      XI = sI(1747),
-      wI = sI(2579),
-      EI = sI(2412),
-      kI = sI(5352),
-      bI = sI(2200);
+    const fs = [0, 90, 180, 270],
+      Bs = "plotsBlueprintRequest";
+    var Gs = xs(66),
+      Ys = xs(3872),
+      Xs = xs(16),
+      rs = xs(1765),
+      Es = xs(2330),
+      qs = xs(1418),
+      Ns = xs(1311),
+      Ks = xs.n(Ns),
+      ws = xs(1956),
+      Ls = xs(42977),
+      Vs = xs(39810),
+      Fs = xs(1676),
+      is = xs(2492),
+      Os = xs(2314),
+      ps = xs(5291),
+      us = xs(2102);
 
-    function xI() {}
-    const SI = (0, TI.createContext)({
+    function gs() {}
+    const es = (0, Gs.createContext)({
       hint: null,
-      journalRef: xI,
-      placementCardRef: xI,
-      buildRef: xI
+      journalRef: gs,
+      placementCardRef: gs,
+      buildRef: gs
     });
-    var HI = sI(35);
-    const pI = [
+    var Rs = xs(19);
+    const Ss = [
         ["farm_hut", "farm_house", "farm_barn"],
         ["rusticHome_tent", "rusticHome_cabin", "rusticHome_house"],
         ["market_stand", "market_stall", "market_shop"],
         ["castle_wall", "castle_gate", "castle_tower"]
       ],
-      vI = {
+      bs = {
         farm_hut: {
           displayName: {
             translationKey: "plotsGame:blueprintFarmHut"
@@ -862,18 +862,18 @@ export const modules = {
           tier: "large"
         }
       },
-      KI = ["small", "medium", "large"].flatMap((II => pI.flat().filter((RI => vI[RI].tier === II))));
+      Ws = ["small", "medium", "large"].flatMap((ss => Ss.flat().filter((ds => bs[ds].tier === ss))));
 
-    function rI(II) {
-      return vI[II]
+    function cs(ss) {
+      return bs[ss]
     }
-    const dI = new Map(pI.flatMap((II => II.slice(1).map(((RI, sI) => [RI, II[sI]])))));
+    const Hs = new Map(Ss.flatMap((ss => ss.slice(1).map(((ds, xs) => [ds, ss[xs]])))));
 
-    function jI(II) {
-      var RI;
-      return null !== (RI = dI.get(II)) && void 0 !== RI ? RI : null
+    function vs(ss) {
+      var ds;
+      return null !== (ds = Hs.get(ss)) && void 0 !== ds ? ds : null
     }
-    const nI = {
+    const Us = {
       farm_hut: {
         key: "plotsGame:journalNoteFarmHut",
         firstBuild: !0
@@ -896,50 +896,50 @@ export const modules = {
       }
     };
 
-    function ZI(II, RI) {
-      const sI = new Set(II),
-        WI = function(II) {
-          const RI = new Set(II);
-          return new Set(KI.filter((II => {
-            const sI = jI(II);
-            return null === sI || RI.has(sI)
+    function Ts(ss, ds) {
+      const xs = new Set(ss),
+        fs = function(ss) {
+          const ds = new Set(ss);
+          return new Set(Ws.filter((ss => {
+            const xs = vs(ss);
+            return null === xs || ds.has(xs)
           })))
-        }(sI);
-      return KI.map((II => {
-        const QI = II === RI;
-        if (sI.has(II)) return {
-          id: II,
-          active: QI,
+        }(xs);
+      return Ws.map((ss => {
+        const Bs = ss === ds;
+        if (xs.has(ss)) return {
+          id: ss,
+          active: Bs,
           note: null,
           state: "completed",
           unlockedBy: null
         };
-        const TI = nI[II],
-          eI = void 0 === TI || TI.firstBuild && sI.size > 0 ? null : TI.key;
-        return WI.has(II) ? {
-          id: II,
-          active: QI,
-          note: eI,
+        const Gs = Us[ss],
+          Ys = void 0 === Gs || Gs.firstBuild && xs.size > 0 ? null : Gs.key;
+        return fs.has(ss) ? {
+          id: ss,
+          active: Bs,
+          note: Ys,
           state: "open",
           unlockedBy: null
         } : {
-          id: II,
-          active: QI,
-          note: eI,
+          id: ss,
+          active: Bs,
+          note: Ys,
           state: "locked",
-          unlockedBy: jI(II)
+          unlockedBy: vs(ss)
         }
       }))
     }
-    const LI = "plotsJournalChanged";
-    class CI {
-      constructor(II, RI) {
-        this.api = II, this.placement = RI, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
-          this.placement.stop(), this.cA(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
-        }, this.build = II => {
-          this.placement.start(II), (0, eI.n)()
+    const ys = "plotsJournalChanged";
+    class Zs {
+      constructor(ss, ds) {
+        this.api = ss, this.placement = ds, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
+          this.placement.stop(), this.iE(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
+        }, this.build = ss => {
+          this.placement.start(ss), (0, Ys.p)()
         }, this.putAway = () => {
-          this.api.sendMessageToServer(QI, {
+          this.api.sendMessageToServer(Bs, {
             plotsBlueprintAction: "plotsCancel"
           })
         }
@@ -947,64 +947,64 @@ export const modules = {
       getPages() {
         return this.pages
       }
-      rA(II) {
-        let [, RI, sI] = II;
-        this.pages = ZI(RI, sI), HI.m.QA(LI, this.pages, !0)
+      ZE(ss) {
+        let [, ds, xs] = ss;
+        this.pages = Ts(ds, xs), Rs.k.EE(ys, this.pages, !0)
       }
-      openFromServer(II) {
-        let [, RI] = II;
-        this.openRequested = RI, this.nA()
+      openFromServer(ss) {
+        let [, ds] = ss;
+        this.openRequested = ds, this.zE()
       }
-      nA() {
-        const II = this.openRequested;
-        null === II || gI.b.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, zI.k)() || (0, bI.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = II, (0, eI.B)()))
+      zE() {
+        const ss = this.openRequested;
+        null === ss || Xs.c.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, ws.s)() || (0, us.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = ss, (0, Ys.D)()))
       }
-      cA(II) {
-        this.reported.has(II) || (this.reported.add(II), this.api.sendMessageToServer(QI, {
+      iE(ss) {
+        this.reported.has(ss) || (this.reported.add(ss), this.api.sendMessageToServer(Bs, {
           plotsBlueprintAction: "plotsReport",
-          plotsReportStep: II
+          plotsReportStep: ss
         }))
       }
     }
-    var FI = sI(1575);
-    const iI = "KeyJ";
+    var Cs = xs(1518);
+    const As = "KeyJ";
 
-    function mI(II) {
+    function zs(ss) {
       let {
-        journal: RI
-      } = II;
-      const sI = (0, MI.i)(LI, RI.getPages()),
+        journal: ds
+      } = ss;
+      const xs = (0, rs.f)(ys, ds.getPages()),
         {
-          isTouchScreen: WI
-        } = (0, gI.n)(["isTouchScreen"]),
+          isTouchScreen: fs
+        } = (0, Xs.o)(["isTouchScreen"]),
         {
-          t: QI
-        } = (0, lI.H)(),
-        OI = (0, TI.useContext)(SI),
-        AI = null !== sI;
-      return (0, TI.useEffect)((() => AI ? (0, JI.e)(iI) : void 0), [AI]), (0, kI.c)((II => AI && II.code === iI && !II.repeat && !(0, bI.isTypingInInput)()), (II => {
-        (0, zI.J)(II, !0, eI.B)
-      })), null === sI ? null : (0, FI.jsx)(qI.d, {
+          t: Bs
+        } = (0, qs.I)(),
+        Es = (0, Gs.useContext)(es),
+        Ns = null !== xs;
+      return (0, Gs.useEffect)((() => Ns ? (0, Ls.b)(As) : void 0), [Ns]), (0, ps.d)((ss => Ns && ss.code === As && !ss.repeat && !(0, us.isTypingInInput)()), (ss => {
+        (0, ws.Z)(ss, !0, Ys.D)
+      })), null === xs ? null : (0, Cs.jsx)(Vs.h, {
         placement: "topRight",
-        children: (0, FI.jsx)("div", {
+        children: (0, Cs.jsx)("div", {
           className: "PlotsJournalButtonContainer",
-          children: (0, FI.jsxs)("button", {
-            ref: OI.journalRef,
+          children: (0, Cs.jsxs)("button", {
+            ref: Es.journalRef,
             type: "button",
-            className: cI()("PlotsJournalButton SmallTextBold", {
-              Touch: WI
+            className: Ks()("PlotsJournalButton SmallTextBold", {
+              Touch: fs
             }),
-            onClick: eI.B,
-            children: [(0, FI.jsx)("span", {
+            onClick: Ys.D,
+            children: [(0, Cs.jsx)("span", {
               className: "PlotsJournalButtonIcon",
-              children: (0, FI.jsx)(wI.d, {
+              children: (0, Cs.jsx)(is.d, {
                 itemName: "Book",
                 amount: 0
               })
-            }), QI("plotsGame:journalButton"), !WI && (0, FI.jsx)(EI.e, {
+            }), Bs("plotsGame:journalButton"), !fs && (0, Cs.jsx)(Os.d, {
               className: "PlotsJournalButtonKey",
-              keyCode: iI
-            }), "openJournal" === OI.hint && (0, FI.jsx)(XI.b, {
+              keyCode: As
+            }), "openJournal" === Es.hint && (0, Cs.jsx)(Fs.e, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon HandLeftAnim PlotsJournalButtonHand"
             })]
@@ -1012,114 +1012,114 @@ export const modules = {
         })
       })
     }
-    var VI = sI(11309);
-    const DI = [0, 90, 180, 270],
-      BI = /^(meta\|rot\d)\|([lrud]+)$/,
-      tI = "nesw",
-      fI = /^meta\|([nesw]*)\|?(Stacked)?$/,
-      YI = function(II) {
-        const RI = new WeakMap;
-        return (sI, WI) => {
-          let QI = RI.get(sI);
-          return void 0 === QI && (QI = II(sI, WI), RI.set(sI, QI)), QI
+    var as = xs(11351);
+    const ls = [0, 90, 180, 270],
+      os = /^(meta\|rot\d)\|([lrud]+)$/,
+      ms = "nesw",
+      Is = /^meta\|([nesw]*)\|?(Stacked)?$/,
+      Qs = function(ss) {
+        const ds = new WeakMap;
+        return (xs, fs) => {
+          let Bs = ds.get(xs);
+          return void 0 === Bs && (Bs = ss(xs, fs), ds.set(xs, Bs)), Bs
         }
-      }((II => new UI(II)));
-    class UI {
-      constructor(II) {
-        this.blockMetadata = II, this.blockIdMappings = new Map, this.maxBlockId = void 0;
-        const RI = new Set(Object.keys(II).map((RI => II[RI].id)));
-        RI.add(0), this.maxBlockId = Math.max(...RI)
+      }((ss => new ks(ss)));
+    class ks {
+      constructor(ss) {
+        this.blockMetadata = ss, this.blockIdMappings = new Map, this.maxBlockId = void 0;
+        const ds = new Set(Object.keys(ss).map((ds => ss[ds].id)));
+        ds.add(0), this.maxBlockId = Math.max(...ds)
       }
       static
-      for (II) {
-        return YI(II)
+      for (ss) {
+        return Qs(ss)
       }
-      getBlockIdMapping(II, RI) {
-        const sI = this.getBlockIdMappingKey(II, RI);
-        let WI = this.blockIdMappings.get(sI);
-        return void 0 === WI && DI.includes(II) && (WI = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, II, RI), this.blockIdMappings.set(sI, WI)), WI
+      getBlockIdMapping(ss, ds) {
+        const xs = this.getBlockIdMappingKey(ss, ds);
+        let fs = this.blockIdMappings.get(xs);
+        return void 0 === fs && ls.includes(ss) && (fs = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, ss, ds), this.blockIdMappings.set(xs, fs)), fs
       }
-      turnBlockId(II, RI, sI) {
-        return this.mapBlockId(this.blockMetadata[II], RI, this.getRotationMapping(RI, sI), sI)
+      turnBlockId(ss, ds, xs) {
+        return this.mapBlockId(this.blockMetadata[ss], ds, this.getRotationMapping(ds, xs), xs)
       }
-      getBlockIdMappingKey(II, RI) {
-        return `r${II}|m${Number(RI)}`
+      getBlockIdMappingKey(ss, ds) {
+        return `r${ss}|m${Number(ds)}`
       }
-      createBlockIdMapping(II, RI, sI, WI) {
-        const QI = new Uint16Array(RI + 1),
-          TI = this.getRotationMapping(sI, WI);
-        for (const eI in II) {
-          const RI = II[eI];
-          QI[RI.id] = this.mapBlockId(RI, sI, TI, WI)
+      createBlockIdMapping(ss, ds, xs, fs) {
+        const Bs = new Uint16Array(ds + 1),
+          Gs = this.getRotationMapping(xs, fs);
+        for (const Ys in ss) {
+          const ds = ss[Ys];
+          Bs[ds.id] = this.mapBlockId(ds, xs, Gs, fs)
         }
-        return QI
+        return Bs
       }
-      getRotationMapping(II, RI) {
-        const sI = Math.round(II / 90),
-          WI = new Uint8Array(4);
-        for (let QI = 0; QI < 4; QI++) WI[QI] = (4 + QI - sI) % 4;
-        if (RI) {
-          let II = WI[0];
-          WI[0] = WI[1], WI[1] = II, II = WI[2], WI[2] = WI[3], WI[3] = II
+      getRotationMapping(ss, ds) {
+        const xs = Math.round(ss / 90),
+          fs = new Uint8Array(4);
+        for (let Bs = 0; Bs < 4; Bs++) fs[Bs] = (4 + Bs - xs) % 4;
+        if (ds) {
+          let ss = fs[0];
+          fs[0] = fs[1], fs[1] = ss, ss = fs[2], fs[2] = fs[3], fs[3] = ss
         }
-        return WI
+        return fs
       }
-      mapBlockId(II, RI, sI, WI) {
-        var QI;
+      mapBlockId(ss, ds, xs, fs) {
+        var Bs;
         const {
-          blockMetadata: TI
-        } = this, eI = Math.round(RI / 90), {
-          id: gI,
-          meta: MI
-        } = II, {
-          rot: OI,
-          rootName: lI,
-          metaStr: AI
-        } = MI;
-        let cI;
-        const [, zI, JI] = null !== (QI = fI.exec(AI)) && void 0 !== QI ? QI : [];
-        if (void 0 !== zI) {
-          var qI, XI;
-          cI = null !== (qI = null === (XI = TI[`${lI}|meta|${[tI.split("").filter(((II,RI)=>zI.split("").some((II=>{const sI=tI.indexOf(II);return((WI?3-sI:sI)+eI)%4===RI})))).join(""),JI].filter(Boolean).join("|")}`]) || void 0 === XI ? void 0 : XI.id) && void 0 !== qI ? qI : gI
-        } else if (null === OI) cI = gI;
+          blockMetadata: Gs
+        } = this, Ys = Math.round(ds / 90), {
+          id: Xs,
+          meta: rs
+        } = ss, {
+          rot: Es,
+          rootName: qs,
+          metaStr: Ns
+        } = rs;
+        let Ks;
+        const [, ws, Ls] = null !== (Bs = Is.exec(Ns)) && void 0 !== Bs ? Bs : [];
+        if (void 0 !== ws) {
+          var Vs, Fs;
+          Ks = null !== (Vs = null === (Fs = Gs[`${qs}|meta|${[ms.split("").filter(((ss,ds)=>ws.split("").some((ss=>{const xs=ms.indexOf(ss);return((fs?3-xs:xs)+Ys)%4===ds})))).join(""),Ls].filter(Boolean).join("|")}`]) || void 0 === Fs ? void 0 : Fs.id) && void 0 !== Vs ? Vs : Xs
+        } else if (null === Es) Ks = Xs;
         else {
-          var wI, EI;
-          const II = sI[OI - 1] + 1;
-          let RI = AI.replace(`rot${OI}`, `rot${II}`);
-          WI && MI.stairsCorner && (RI = RI.replace(/(Left|Right)$/, (II => "Left" === II ? "Right" : "Left"))), WI && "Chest" === lI && (RI = RI.replace(/\|(left|right)$/, ((II, RI) => "left" === RI ? "|right" : "|left")));
-          const QI = BI.exec(RI);
-          if (WI && null !== QI) {
-            const II = "lrud".split("").filter((II => QI[2].includes("l" === II ? "r" : "r" === II ? "l" : II)));
-            RI = `${QI[1]}|${II.join("")}`
+          var is, Os;
+          const ss = xs[Es - 1] + 1;
+          let ds = Ns.replace(`rot${Es}`, `rot${ss}`);
+          fs && rs.stairsCorner && (ds = ds.replace(/(Left|Right)$/, (ss => "Left" === ss ? "Right" : "Left"))), fs && "Chest" === qs && (ds = ds.replace(/\|(left|right)$/, ((ss, ds) => "left" === ds ? "|right" : "|left")));
+          const Bs = os.exec(ds);
+          if (fs && null !== Bs) {
+            const ss = "lrud".split("").filter((ss => Bs[2].includes("l" === ss ? "r" : "r" === ss ? "l" : ss)));
+            ds = `${Bs[1]}|${ss.join("")}`
           }
-          const eI = `${lI}|${RI}`;
-          if (cI = null !== (wI = null === (EI = TI[eI]) || void 0 === EI ? void 0 : EI.id) && void 0 !== wI ? wI : null, null === cI) {
-            const II = TI[lI];
-            cI = II.rootMetaDesc === eI ? II.id : gI
+          const Ys = `${qs}|${ds}`;
+          if (Ks = null !== (is = null === (Os = Gs[Ys]) || void 0 === Os ? void 0 : Os.id) && void 0 !== is ? is : null, null === Ks) {
+            const ss = Gs[qs];
+            Ks = ss.rootMetaDesc === Ys ? ss.id : Xs
           }
         }
-        return cI
+        return Ks
       }
     }
 
-    function GI(II, RI, sI) {
+    function Ps(ss, ds, xs) {
       let {
-        xRotationMappedOrigin: WI,
-        shouldSwapXZ: QI
-      } = sI;
-      const TI = QI ? RI : II;
-      return null === WI ? TI : WI - TI
+        xRotationMappedOrigin: fs,
+        shouldSwapXZ: Bs
+      } = xs;
+      const Gs = Bs ? ds : ss;
+      return null === fs ? Gs : fs - Gs
     }
 
-    function uI(II, RI, sI) {
+    function ns(ss, ds, xs) {
       let {
-        zRotationMappedOrigin: WI,
-        shouldSwapXZ: QI
-      } = sI;
-      const TI = QI ? II : RI;
-      return null === WI ? TI : WI - TI
+        zRotationMappedOrigin: fs,
+        shouldSwapXZ: Bs
+      } = xs;
+      const Gs = Bs ? ss : ds;
+      return null === fs ? Gs : fs - Gs
     }
-    const NI = {
+    const Ms = {
         farm_hut: {
           size: [7, 7, 7],
           palette: ["Aspen Wood Planks", "Messy Stone", "Barkless Aspen Log", "Red Planks", "Glass", "Barkless Pine Log", "Maple Wood Planks", "Smooth Stone"],
@@ -1181,306 +1181,306 @@ export const modules = {
           layers: ["aaaaaaaaa accccccca accccccca accccccca accccccca accccccca accccccca accccccca aaaaaaaaa", "bbbb.bbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbb.bbba b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b abbbbbbba", "bbbbabbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbbbbbb b.......b b.......b b.......b b...d...b b.......b b.......b b.......b bbbbbbbbb", "ab.bbb.ba b.......b ......... b.......b b...d...b b.......b ......... b.......b ab.bbb.ba", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....a.... ......... ......... ......... ........."]
         }
       },
-      aI = new Map;
+      ts = new Map;
 
-    function oI(II, RI) {
-      const sI = `${II}|${RI}`;
-      let WI = aI.get(sI);
-      if (void 0 === WI) {
+    function hs(ss, ds) {
+      const xs = `${ss}|${ds}`;
+      let fs = ts.get(xs);
+      if (void 0 === fs) {
         const {
-          size: QI,
-          palette: TI,
-          layers: eI
-        } = NI[II], gI = 90 === RI || 270 === RI, [MI, OI] = gI ? [QI[2], QI[0]] : [QI[0], QI[2]], lI = function(II, RI, sI) {
-          let WI = null,
-            QI = null,
-            TI = !1;
-          switch (II) {
+          size: Bs,
+          palette: Gs,
+          layers: Ys
+        } = Ms[ss], Xs = 90 === ds || 270 === ds, [rs, Es] = Xs ? [Bs[2], Bs[0]] : [Bs[0], Bs[2]], qs = function(ss, ds, xs) {
+          let fs = null,
+            Bs = null,
+            Gs = !1;
+          switch (ss) {
             case 0:
               break;
             case 90:
-              WI = RI - 1, TI = !0;
+              fs = ds - 1, Gs = !0;
               break;
             case 180:
-              WI = RI - 1, QI = sI - 1;
+              fs = ds - 1, Bs = xs - 1;
               break;
             case 270:
-              QI = sI - 1, TI = !0;
+              Bs = xs - 1, Gs = !0;
               break;
             default:
-              throw new Error(`Invalid rotation: ${II}`)
+              throw new Error(`Invalid rotation: ${ss}`)
           }
           return {
-            xRotationMappedOrigin: WI,
-            zRotationMappedOrigin: QI,
-            shouldSwapXZ: TI
+            xRotationMappedOrigin: fs,
+            zRotationMappedOrigin: Bs,
+            shouldSwapXZ: Gs
           }
-        }(RI, MI, OI), AI = UI.for(VI.l), cI = TI.map((II => (0, VI.i)(AI.turnBlockId((0, VI.p)(II), RI, !1)))), zI = [];
-        eI.forEach(((II, RI) => {
-          II.split(" ").forEach(((II, sI) => {
-            for (let WI = 0; WI < II.length; WI++)
-              if ("." !== II[WI]) {
-                const QI = [GI(WI, sI, lI), RI, uI(WI, sI, lI)];
-                zI.push({
-                  offset: QI,
-                  block: cI[II.charCodeAt(WI) - "a".charCodeAt(0)]
+        }(ds, rs, Es), Ns = ks.for(as.f), Ks = Gs.map((ss => (0, as.d)(Ns.turnBlockId((0, as.j)(ss), ds, !1)))), ws = [];
+        Ys.forEach(((ss, ds) => {
+          ss.split(" ").forEach(((ss, xs) => {
+            for (let fs = 0; fs < ss.length; fs++)
+              if ("." !== ss[fs]) {
+                const Bs = [Ps(fs, xs, qs), ds, ns(fs, xs, qs)];
+                ws.push({
+                  offset: Bs,
+                  block: Ks[ss.charCodeAt(fs) - "a".charCodeAt(0)]
                 })
               }
           }))
-        })), WI = {
-          size: [MI, QI[1], OI],
-          cells: zI
-        }, aI.set(sI, WI)
+        })), fs = {
+          size: [rs, Bs[1], Es],
+          cells: ws
+        }, ts.set(xs, fs)
       }
-      return WI
+      return fs
     }
-    const PI = "plotsBuildProgressChanged",
-      yI = new Map;
+    const Ds = "plotsBuildProgressChanged",
+      sj = new Map;
 
-    function hI(II, RI, sI) {
-      let WI = 0,
-        QI = 0;
-      return function(II) {
-        let RI = yI.get(II);
-        if (void 0 === RI) {
-          const WI = [];
+    function jj(ss, ds, xs) {
+      let fs = 0,
+        Bs = 0;
+      return function(ss) {
+        let ds = sj.get(ss);
+        if (void 0 === ds) {
+          const fs = [];
           for (const {
-              offset: RI
+              offset: ds
             }
-            of oI(II, 0).cells) {
-            var sI;
-            WI[RI[1]] = (null !== (sI = WI[RI[1]]) && void 0 !== sI ? sI : 0) + 1
+            of hs(ss, 0).cells) {
+            var xs;
+            fs[ds[1]] = (null !== (xs = fs[ds[1]]) && void 0 !== xs ? xs : 0) + 1
           }
-          RI = WI, yI.set(II, RI)
+          ds = fs, sj.set(ss, ds)
         }
-        return RI
-      }(II).forEach(((II, sI) => {
-        WI += II, sI > RI && (QI += II)
+        return ds
+      }(ss).forEach(((ss, xs) => {
+        fs += ss, xs > ds && (Bs += ss)
       })), {
-        id: II,
-        filled: WI - QI - sI,
-        total: WI
+        id: ss,
+        filled: fs - Bs - xs,
+        total: fs
       }
     }
-    class IR {
+    class dj {
       constructor() {
         this.shown = null, this.topOpen = 0, this.progress = null
       }
       get() {
         return this.progress
       }
-      show(II) {
-        this.shown = II, this.topOpen = 0, null === II && this.QA(null)
+      show(ss) {
+        this.shown = ss, this.topOpen = 0, null === ss && this.EE(null)
       }
-      update(II, RI, sI) {
-        const WI = this.shown;
-        null !== WI && (II >= RI && (this.topOpen = sI), this.QA(hI(WI.id, RI - WI.y, II >= RI ? sI : this.topOpen + sI)))
+      update(ss, ds, xs) {
+        const fs = this.shown;
+        null !== fs && (ss >= ds && (this.topOpen = xs), this.EE(jj(fs.id, ds - fs.y, ss >= ds ? xs : this.topOpen + xs)))
       }
-      QA(II) {
-        const RI = this.progress;
-        (null === II || void 0 === II ? void 0 : II.id) === (null === RI || void 0 === RI ? void 0 : RI.id) && (null === II || void 0 === II ? void 0 : II.filled) === (null === RI || void 0 === RI ? void 0 : RI.filled) && (null === II || void 0 === II ? void 0 : II.total) === (null === RI || void 0 === RI ? void 0 : RI.total) || (this.progress = II, HI.m.QA(PI, II, !0))
+      EE(ss) {
+        const ds = this.progress;
+        (null === ss || void 0 === ss ? void 0 : ss.id) === (null === ds || void 0 === ds ? void 0 : ds.id) && (null === ss || void 0 === ss ? void 0 : ss.filled) === (null === ds || void 0 === ds ? void 0 : ds.filled) && (null === ss || void 0 === ss ? void 0 : ss.total) === (null === ds || void 0 === ds ? void 0 : ds.total) || (this.progress = ss, Rs.k.EE(Ds, ss, !0))
       }
     }
-    const RR = "plotsPlotChanged",
-      sR = "plotsGuideChanged",
-      WR = "plotsGuideDone";
-    class QR {
+    const xj = "plotsPlotChanged",
+      fj = "plotsGuideChanged",
+      Jj = "plotsGuideDone";
+    class Bj {
       constructor() {
         this.plot = ["none"], this.guide = ["none"]
       }
       getPlot() {
         return this.plot
       }
-      receivePlot(II) {
-        this.plot = II, HI.m.QA(RR, II, !0)
+      receivePlot(ss) {
+        this.plot = ss, Rs.k.EE(xj, ss, !0)
       }
       getGuide() {
         return this.guide
       }
-      receiveGuide(II) {
-        this.guide = II, HI.m.QA(sR, II, !0)
+      receiveGuide(ss) {
+        this.guide = ss, Rs.k.EE(fj, ss, !0)
       }
       receiveGuideDone() {
-        HI.m.QA(WR, void 0, !0)
+        Rs.k.EE(Jj, void 0, !0)
       }
     }
-    var TR = sI(1557),
-      eR = sI(41757),
-      gR = sI(40040),
-      MR = sI(1867);
+    var Gj = xs(1501),
+      Yj = xs(41845),
+      Xj = xs(40066),
+      rj = xs(1805);
 
-    function OR(II) {
+    function Ej(ss) {
       let {
-        onSkip: RI,
-        className: sI
-      } = II;
+        onSkip: ds,
+        className: xs
+      } = ss;
       const {
-        t: WI
-      } = (0, lI.H)();
-      return (0, FI.jsx)("button", {
+        t: fs
+      } = (0, qs.I)();
+      return (0, Cs.jsx)("button", {
         type: "button",
-        className: cI()("PlotsGuideSkipButton", sI),
-        ...(0, MR.c)(RI, "pointerup"),
-        children: WI("tutorial:skip")
+        className: Ks()("PlotsGuideSkipButton", xs),
+        ...(0, rj.f)(ds, "pointerup"),
+        children: fs("tutorial:skip")
       })
     }
 
-    function lR(II) {
+    function qj(ss) {
       let {
-        target: RI,
-        placement: sI,
-        spotlight: WI = null,
-        children: QI
-      } = II;
+        target: ds,
+        placement: xs,
+        spotlight: fs = null,
+        children: Bs
+      } = ss;
       const {
-        t: eI
-      } = (0, lI.H)(), gI = (0, TI.useRef)(RI);
-      return gI.current = RI, (0, TR.s)("popup", gI, null === WI ? null : WI.onSkip, null !== WI, null, "controller:menusSkipTutorial"), (0, FI.jsxs)(gR.g, {
-        target: RI,
-        placement: sI,
-        className: cI()("PlotsGuideBubble", {
-          Passive: null === WI
+        t: Ys
+      } = (0, qs.I)(), Xs = (0, Gs.useRef)(ds);
+      return Xs.current = ds, (0, Gj.s)("popup", Xs, null === fs ? null : fs.onSkip, null !== fs, null, "controller:menusSkipTutorial"), (0, Cs.jsxs)(Xj.d, {
+        target: ds,
+        placement: xs,
+        className: Ks()("PlotsGuideBubble", {
+          Passive: null === fs
         }),
-        spotlight: null !== WI,
+        spotlight: null !== fs,
         spotlightMargin: 30,
-        children: [(0, FI.jsxs)("div", {
+        children: [(0, Cs.jsxs)("div", {
           className: "PlotsGuideBubbleHeader",
-          children: [(0, FI.jsx)("img", {
+          children: [(0, Cs.jsx)("img", {
             className: "PlotsGuideBubblePortrait",
-            src: eR,
+            src: Yj,
             alt: "",
             draggable: !1
-          }), (0, FI.jsx)("span", {
+          }), (0, Cs.jsx)("span", {
             className: "PlotsGuideBubbleSpeaker",
-            children: eI("plotsGame:maverickName")
-          }), null !== WI && (0, FI.jsx)(OR, {
-            onSkip: WI.onSkip
+            children: Ys("plotsGame:maverickName")
+          }), null !== fs && (0, Cs.jsx)(Ej, {
+            onSkip: fs.onSkip
           })]
-        }), (0, FI.jsx)("p", {
+        }), (0, Cs.jsx)("p", {
           className: "PlotsGuideBubbleText",
-          children: QI
+          children: Bs
         })]
       })
     }
 
-    function AR(II) {
+    function Nj(ss) {
       let {
-        className: RI,
-        icon: sI,
-        title: WI,
-        children: QI
-      } = II;
-      return (0, FI.jsxs)("div", {
-        className: cI()("PlotsCard", RI),
+        className: ds,
+        icon: xs,
+        title: fs,
+        children: Bs
+      } = ss;
+      return (0, Cs.jsxs)("div", {
+        className: Ks()("PlotsCard", ds),
         role: "status",
         "data-passing-over-row": "",
-        children: [(0, FI.jsx)("span", {
+        children: [(0, Cs.jsx)("span", {
           className: "PlotsCardIcon",
-          children: (0, FI.jsx)(XI.b, {
-            name: sI
+          children: (0, Cs.jsx)(Fs.e, {
+            name: xs
           })
-        }), (0, FI.jsxs)("div", {
+        }), (0, Cs.jsxs)("div", {
           className: "PlotsCardBody",
-          children: [(0, FI.jsx)("div", {
+          children: [(0, Cs.jsx)("div", {
             className: "PlotsCardTitle SmallTextBold",
-            children: WI
-          }), QI]
+            children: fs
+          }), Bs]
         })]
       })
     }
 
-    function cR(II) {
+    function Kj(ss) {
       let {
-        progress: RI,
-        goal: sI
-      } = II;
-      const WI = Math.min(RI, sI);
-      return (0, FI.jsxs)("div", {
+        progress: ds,
+        goal: xs
+      } = ss;
+      const fs = Math.min(ds, xs);
+      return (0, Cs.jsxs)("div", {
         className: "PlotsProgress",
-        children: [(0, FI.jsx)("div", {
+        children: [(0, Cs.jsx)("div", {
           className: "PlotsProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": sI,
-          "aria-valuenow": WI,
-          children: (0, FI.jsx)("div", {
+          "aria-valuemax": xs,
+          "aria-valuenow": fs,
+          children: (0, Cs.jsx)("div", {
             className: "PlotsProgressBarFill",
             style: {
-              transform: `scaleX(${WI/sI})`
+              transform: `scaleX(${fs/xs})`
             }
           })
-        }), (0, FI.jsxs)("span", {
+        }), (0, Cs.jsxs)("span", {
           className: "PlotsProgressCount",
-          children: [WI, "/", sI]
+          children: [fs, "/", xs]
         })]
       })
     }
 
-    function zR(II) {
+    function wj(ss) {
       let {
-        progress: RI,
-        guide: sI
-      } = II;
+        progress: ds,
+        guide: xs
+      } = ss;
       const {
-        t: WI
-      } = (0, lI.H)(), {
-        isTouchScreen: QI
-      } = (0, gI.n)(["isTouchScreen"]), TI = RI.filled < 5;
-      return (0, FI.jsxs)(FI.Fragment, {
-        children: [(TI || RI.total - RI.filled <= 5) && (0, FI.jsx)("div", {
+        t: fs
+      } = (0, qs.I)(), {
+        isTouchScreen: Bs
+      } = (0, Xs.o)(["isTouchScreen"]), Gs = ds.filled < 5;
+      return (0, Cs.jsxs)(Cs.Fragment, {
+        children: [(Gs || ds.total - ds.filled <= 5) && (0, Cs.jsx)("div", {
           className: "PlotsGuideHandLayer",
-          children: (0, FI.jsx)("div", {
-            ref: sI.bindHand,
+          children: (0, Cs.jsx)("div", {
+            ref: xs.bindHand,
             className: "PlotsGuideHand",
-            children: (0, FI.jsx)(XI.b, {
+            children: (0, Cs.jsx)(Fs.e, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon"
             })
           })
-        }), (0, FI.jsx)(qI.d, {
+        }), (0, Cs.jsx)(Vs.h, {
           placement: "bottom",
-          children: (0, FI.jsxs)(AR, {
+          children: (0, Cs.jsxs)(Nj, {
             icon: "hammer",
-            title: WI(rI(RI.id).displayName.translationKey),
-            children: [TI && (0, FI.jsx)("div", {
+            title: fs(cs(ds.id).displayName.translationKey),
+            children: [Gs && (0, Cs.jsx)("div", {
               className: "PlotsCardHint SmallTextLight",
-              children: QI ? WI("plotsGame:guideBuildTouch") : JR(WI)
-            }), (0, FI.jsx)(cR, {
-              progress: RI.filled,
-              goal: RI.total
+              children: Bs ? fs("plotsGame:guideBuildTouch") : Lj(fs)
+            }), (0, Cs.jsx)(Kj, {
+              progress: ds.filled,
+              goal: ds.total
             })]
           })
         })]
       })
     }
 
-    function JR(II) {
-      const RI = OI.w["alt-fire"][0];
-      return "Mouse3" === RI ? II("plotsGame:guideBuildRightClick") : II("plotsGame:guideBuildKeys", {
-        key: (0, OI.n)(RI)
+    function Lj(ss) {
+      const ds = Es.v["alt-fire"][0];
+      return "Mouse3" === ds ? ss("plotsGame:guideBuildRightClick") : ss("plotsGame:guideBuildKeys", {
+        key: (0, Es.q)(ds)
       })
     }
 
-    function qR() {
-      return (0, FI.jsx)("div", {
+    function Vj() {
+      return (0, Cs.jsx)("div", {
         className: "PlotsGuideDragHand",
-        children: (0, FI.jsx)(XI.b, {
+        children: (0, Cs.jsx)(Fs.e, {
           name: "hand-back-point-up",
           className: "SmallTextBold TouchTutorialIcon"
         })
       })
     }
-    var XR = sI(1587),
-      wR = sI(4157),
-      ER = sI(41668),
-      kR = sI(41599),
-      bR = sI(41357),
-      xR = sI(40075),
-      SR = sI(11343),
-      HR = sI(11357),
-      pR = sI(421),
-      vR = sI(40977);
-    const KR = new Map([
+    var Fj = xs(1530),
+      ij = xs(4126),
+      Oj = xs(41751),
+      pj = xs(41667),
+      uj = xs(41426),
+      gj = xs(40106),
+      ej = xs(11383),
+      Rj = xs(11396),
+      Sj = xs(456),
+      bj = xs(41050);
+    const Wj = new Map([
         ["Aspen Wood Planks", [.78, .706, .502]],
         ["Barkless Aspen Log", [.792, .718, .518]],
         ["Barkless Pine Log", [.49, .353, .275]],
@@ -1500,331 +1500,331 @@ export const modules = {
         ["Stone Bricks", [.522, .545, .573]],
         ["White Wool", [.98, .98, .98]]
       ]),
-      rR = [...xR.d.blockRemoveActionRoots, ...bR.d, ...SR.k, "Board", "Code Block", "Custom Lobby Block"],
-      dR = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full)$/;
-    let jR = null;
+      cj = [...gj.b.blockRemoveActionRoots, ...uj.d, ...ej.j, "Board", "Code Block", "Custom Lobby Block"],
+      Hj = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full)$/;
+    let vj = null;
 
-    function nR() {
-      return jR ??= function() {
-        const II = ZR(),
-          RI = Math.max(...II.map((II => VI.l[II].id))) + 1,
-          sI = new Int32Array(RI),
-          WI = new Int32Array(RI),
-          QI = new Uint8Array(RI).fill(1),
-          TI = new Uint8Array(RI),
-          eI = new Uint8Array(RI),
-          gI = new Array(RI).fill("Air"),
-          MI = new Map,
-          OI = II => {
-            let RI = MI.get(II);
-            return void 0 === RI && (RI = MI.size + 1, MI.set(II, RI)), RI
+    function Uj() {
+      return vj ??= function() {
+        const ss = Tj(),
+          ds = Math.max(...ss.map((ss => as.f[ss].id))) + 1,
+          xs = new Int32Array(ds),
+          fs = new Int32Array(ds),
+          Bs = new Uint8Array(ds).fill(1),
+          Gs = new Uint8Array(ds),
+          Ys = new Uint8Array(ds),
+          Xs = new Array(ds).fill("Air"),
+          rs = new Map,
+          Es = ss => {
+            let ds = rs.get(ss);
+            return void 0 === ds && (ds = rs.size + 1, rs.set(ss, ds)), ds
           },
-          lI = new Set(rR);
-        for (const cI of II) {
-          var AI;
+          qs = new Set(cj);
+        for (const Ks of ss) {
+          var Ns;
           const {
-            id: II,
-            meta: RI,
-            altActionable: MI,
-            canBePlacedOver: zI
-          } = VI.l[cI];
-          sI[II] = OI(LR(cI));
-          const JI = RI.stairsCorner;
-          if (null === JI) WI[II] = sI[II];
+            id: ss,
+            meta: ds,
+            altActionable: rs,
+            canBePlacedOver: ws
+          } = as.f[Ks];
+          xs[ss] = Es(yj(Ks));
+          const Ls = ds.stairsCorner;
+          if (null === Ls) fs[ss] = xs[ss];
           else {
-            const sI = JI.endsWith("Right");
-            WI[II] = OI(`${RI.rootName}|rot${sI?RI.rot%4+1:RI.rot}|${RI.halfblockPlacement}|${JI.replace("Right","Left")}`)
+            const xs = Ls.endsWith("Right");
+            fs[ss] = Es(`${ds.rootName}|rot${xs?ds.rot%4+1:ds.rot}|${ds.halfblockPlacement}|${Ls.replace("Right","Left")}`)
           }
-          QI[II] = zI ? 1 : 0, TI[II] = MI || null !== RI.open || cI in vR.e || lI.has(RI.rootName) || void 0 !== (0, bR.h)(RI.rootName) ? 1 : 0;
+          Bs[ss] = ws ? 1 : 0, Gs[ss] = rs || null !== ds.open || Ks in bj.b || qs.has(ds.rootName) || void 0 !== (0, uj.g)(ds.rootName) ? 1 : 0;
           const {
-            rootName: qI
-          } = RI;
-          eI[II] = null !== RI.open || bR.d.includes(qI) || qI.includes("Bookshelf") || qI.includes("Mailbox") ? 1 : 0, gI[II] = null !== (AI = (0, kR.g)(II)) && void 0 !== AI ? AI : qI
+            rootName: Vs
+          } = ds;
+          Ys[ss] = null !== ds.open || uj.d.includes(Vs) || Vs.includes("Bookshelf") || Vs.includes("Mailbox") ? 1 : 0, Xs[ss] = null !== (Ns = (0, pj.f)(ss)) && void 0 !== Ns ? Ns : Vs
         }
         return {
-          kinds: sI,
-          shapes: WI,
-          empty: QI,
-          inUse: TI,
-          ownAltActionMessage: eI,
-          placingItems: gI
+          kinds: xs,
+          shapes: fs,
+          empty: Bs,
+          inUse: Gs,
+          ownAltActionMessage: Ys,
+          placingItems: Xs
         }
-      }(), jR
+      }(), vj
     }
 
-    function ZR() {
-      return Object.keys(VI.l).filter((II => VI.l[II].name === II))
+    function Tj() {
+      return Object.keys(as.f).filter((ss => as.f[ss].name === ss))
     }
 
-    function LR(II) {
-      var RI;
-      const sI = VI.l[II],
+    function yj(ss) {
+      var ds;
+      const xs = as.f[ss],
         {
-          rootName: WI,
-          rot: QI
-        } = sI.meta,
-        [, ...TI] = (null !== (RI = sI.rootMetaDesc) && void 0 !== RI ? RI : II).split("|"),
-        eI = TI.filter((II => !("meta" === II || dR.test(II) || (0, HR.E)(sI) && /^[nesw]+$/.test(II) || SR.k.includes(WI) && /^[lrud]+$/.test(II) || pR.J.includes(WI) && /^(left|right)$/.test(II))));
-      return [WI, ...eI].map((II => "fenceGate" === sI.model && II === `rot${QI}` ? "rot" + ((QI - 1) % 2 + 1) : II)).join("|")
+          rootName: fs,
+          rot: Bs
+        } = xs.meta,
+        [, ...Gs] = (null !== (ds = xs.rootMetaDesc) && void 0 !== ds ? ds : ss).split("|"),
+        Ys = Gs.filter((ss => !("meta" === ss || Hj.test(ss) || (0, Rj.B)(xs) && /^[nesw]+$/.test(ss) || ej.j.includes(fs) && /^[lrud]+$/.test(ss) || Sj.K.includes(fs) && /^(left|right)$/.test(ss))));
+      return [fs, ...Ys].map((ss => "fenceGate" === xs.model && ss === `rot${Bs}` ? "rot" + ((Bs - 1) % 2 + 1) : ss)).join("|")
     }
 
-    function CR(II, RI) {
+    function Zj(ss, ds) {
       const {
-        kinds: sI,
-        shapes: WI
-      } = nR();
-      return sI[II] === sI[RI] || WI[II] === WI[RI]
+        kinds: xs,
+        shapes: fs
+      } = Uj();
+      return xs[ss] === xs[ds] || fs[ss] === fs[ds]
     }
 
-    function FR(II) {
-      return 1 === nR().empty[II]
+    function Cj(ss) {
+      return 1 === Uj().empty[ss]
     }
 
-    function iR(II) {
-      return nR().placingItems[II]
+    function Aj(ss) {
+      return Uj().placingItems[ss]
     }
 
-    function mR(II) {
-      return KR.get(VI.l[II].meta.rootName)
+    function zj(ss) {
+      return Wj.get(as.f[ss].meta.rootName)
     }
-    var VR = sI(42869),
-      DR = sI(237);
-    class BR {
-      constructor(II) {
-        this.api = II, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
+    var aj = xs(42968),
+      lj = xs(856);
+    class oj {
+      constructor(ss) {
+        this.api = ss, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
       }
-      watch(II) {
-        const RI = DR.i.kA;
+      watch(ss) {
+        const ds = lj.e.SE;
         this.chunks = [];
-        for (let sI = 0; sI < II.length; sI += 3) {
-          const WI = Math.floor(II[sI] / RI),
-            QI = Math.floor(II[sI + 1] / RI),
-            TI = Math.floor(II[sI + 2] / RI);
-          this.watches(WI, QI, TI) || this.chunks.push(WI, QI, TI)
+        for (let xs = 0; xs < ss.length; xs += 3) {
+          const fs = Math.floor(ss[xs] / ds),
+            Bs = Math.floor(ss[xs + 1] / ds),
+            Gs = Math.floor(ss[xs + 2] / ds);
+          this.watches(fs, Bs, Gs) || this.chunks.push(fs, Bs, Gs)
         }
         this.versions = [], this.lastCheckMs = -1 / 0, this.changed()
       }
       changed() {
-        const II = performance.now();
-        if (II - this.lastCheckMs < 100) return !1;
-        this.lastCheckMs = II;
-        let RI = !1;
-        for (let sI = 0; sI < this.chunks.length; sI += 3) {
-          const II = this.api.getChunkVersion(this.chunks[sI], this.chunks[sI + 1], this.chunks[sI + 2]);
-          this.versions[sI / 3] !== II && (this.versions[sI / 3] = II, RI = !0)
+        const ss = performance.now();
+        if (ss - this.lastCheckMs < 100) return !1;
+        this.lastCheckMs = ss;
+        let ds = !1;
+        for (let xs = 0; xs < this.chunks.length; xs += 3) {
+          const ss = this.api.getChunkVersion(this.chunks[xs], this.chunks[xs + 1], this.chunks[xs + 2]);
+          this.versions[xs / 3] !== ss && (this.versions[xs / 3] = ss, ds = !0)
         }
-        return RI
+        return ds
       }
-      watches(II, RI, sI) {
-        for (let WI = 0; WI < this.chunks.length; WI += 3)
-          if (this.chunks[WI] === II && this.chunks[WI + 1] === RI && this.chunks[WI + 2] === sI) return !0;
+      watches(ss, ds, xs) {
+        for (let fs = 0; fs < this.chunks.length; fs += 3)
+          if (this.chunks[fs] === ss && this.chunks[fs + 1] === ds && this.chunks[fs + 2] === xs) return !0;
         return !1
       }
     }
-    var tR = sI(42867);
+    var mj = xs(42961);
 
-    function fR(II, RI, sI, WI, QI) {
-      if (!II.isBlockInLoadedChunk(RI, WI - 6, sI) || !II.isBlockInLoadedChunk(RI, WI + 6 + QI, sI) || !II.canModifyBlockAt(RI, WI, sI)) return NaN;
-      let TI = WI - 1;
-      if (0 !== II.getBlockId(RI, TI, sI)) {
-        for (; TI < WI + 6 && 0 !== II.getBlockId(RI, TI + 1, sI);) TI++;
-        return TI
+    function Ij(ss, ds, xs, fs, Bs) {
+      if (!ss.isBlockInLoadedChunk(ds, fs - 6, xs) || !ss.isBlockInLoadedChunk(ds, fs + 6 + Bs, xs) || !ss.canModifyBlockAt(ds, fs, xs)) return NaN;
+      let Gs = fs - 1;
+      if (0 !== ss.getBlockId(ds, Gs, xs)) {
+        for (; Gs < fs + 6 && 0 !== ss.getBlockId(ds, Gs + 1, xs);) Gs++;
+        return Gs
       }
-      for (; TI > WI - 6;)
-        if (TI--, 0 !== II.getBlockId(RI, TI, sI)) return TI;
+      for (; Gs > fs - 6;)
+        if (Gs--, 0 !== ss.getBlockId(ds, Gs, xs)) return Gs;
       return NaN
     }
 
-    function YR(II, RI, sI, WI, QI) {
-      let TI = 0;
-      for (let eI = WI + 1; eI <= WI + QI; eI++) 0 !== II.getBlockId(RI, eI, sI) && TI++;
-      return TI
+    function Qj(ss, ds, xs, fs, Bs) {
+      let Gs = 0;
+      for (let Ys = fs + 1; Ys <= fs + Bs; Ys++) 0 !== ss.getBlockId(ds, Ys, xs) && Gs++;
+      return Gs
     }
 
-    function UR(II) {
-      const RI = new Map;
-      for (const eI of II) {
-        var sI;
-        if (Number.isNaN(eI)) return null;
-        RI.set(eI, (null !== (sI = RI.get(eI)) && void 0 !== sI ? sI : 0) + 1)
+    function kj(ss) {
+      const ds = new Map;
+      for (const Ys of ss) {
+        var xs;
+        if (Number.isNaN(Ys)) return null;
+        ds.set(Ys, (null !== (xs = ds.get(Ys)) && void 0 !== xs ? xs : 0) + 1)
       }
-      let WI = NaN,
-        QI = 0;
-      for (const [eI, gI] of RI)(gI > QI || gI === QI && eI < WI) && (WI = eI, QI = gI);
-      let TI = 0;
-      for (const eI of II) TI += Math.abs(eI - WI);
-      return TI
+      let fs = NaN,
+        Bs = 0;
+      for (const [Ys, Xs] of ds)(Xs > Bs || Xs === Bs && Ys < fs) && (fs = Ys, Bs = Xs);
+      let Gs = 0;
+      for (const Ys of ss) Gs += Math.abs(Ys - fs);
+      return Gs
     }
 
-    function GR(II, RI, sI, WI) {
+    function Pj(ss, ds, xs, fs) {
       const {
-        eye: QI,
-        forward: TI,
-        tanHalfFovX: eI,
-        tanHalfFovY: gI
-      } = II, [MI, OI] = function(II) {
-        let [RI, sI, WI] = II;
-        const QI = Math.hypot(RI, WI),
-          [TI, eI] = [WI / QI, -RI / QI];
+        eye: Bs,
+        forward: Gs,
+        tanHalfFovX: Ys,
+        tanHalfFovY: Xs
+      } = ss, [rs, Es] = function(ss) {
+        let [ds, xs, fs] = ss;
+        const Bs = Math.hypot(ds, fs),
+          [Gs, Ys] = [fs / Bs, -ds / Bs];
         return [
-          [TI, 0, eI],
-          [sI * eI, WI * TI - RI * eI, -sI * TI]
+          [Gs, 0, Ys],
+          [xs * Ys, fs * Gs - ds * Ys, -xs * Gs]
         ]
-      }(TI), [lI, AI] = [RI * eI, sI * gI], cI = TI[0] + lI * MI[0] + AI * OI[0], zI = TI[1] + AI * OI[1], JI = TI[2] + lI * MI[2] + AI * OI[2], qI = (WI - QI[1]) / zI;
-      return qI > 0 && qI < 1 / 0 ? [QI[0] + qI * cI, QI[2] + qI * JI] : null
+      }(Gs), [qs, Ns] = [ds * Ys, xs * Xs], Ks = Gs[0] + qs * rs[0] + Ns * Es[0], ws = Gs[1] + Ns * Es[1], Ls = Gs[2] + qs * rs[2] + Ns * Es[2], Vs = (fs - Bs[1]) / ws;
+      return Vs > 0 && Vs < 1 / 0 ? [Bs[0] + Vs * Ks, Bs[2] + Vs * Ls] : null
     }
-    const uR = "plotsBlueprintPlacementChanged",
-      NR = {
+    const nj = "plotsBlueprintPlacementChanged",
+      Mj = {
         size: .9,
         alpha: .2,
         crossed: !1
       };
-    class aR {
-      constructor(II, RI) {
-        this.api = II, this.localPlayerId = RI, this.placing = null, this.view = null, this.camera = {
+    class tj {
+      constructor(ss, ds) {
+        this.api = ss, this.localPlayerId = ds, this.placing = null, this.view = null, this.camera = {
           eye: [0, 0, 0],
           forward: [0, 0, 1],
           tanHalfFovX: 1,
           tanHalfFovY: 1
-        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = II => {
-          var RI, sI, WI, TI;
-          const eI = null !== (RI = null === (sI = this.placing) || void 0 === sI ? void 0 : sI.rotation) && void 0 !== RI ? RI : 0,
+        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = ss => {
+          var ds, xs, fs, Gs;
+          const Ys = null !== (ds = null === (xs = this.placing) || void 0 === xs ? void 0 : xs.rotation) && void 0 !== ds ? ds : 0,
             {
-              size: gI
-            } = oI(II, eI),
-            MI = this.api.Fk(this.localPlayerId),
-            [OI, lI] = null !== (WI = null !== (TI = function(II, RI, sI, WI) {
-              const [QI, TI, eI] = RI, [gI, MI, OI] = [Math.floor(sI[0]), Math.floor(sI[1]), Math.floor(sI[2])], lI = 6 + Math.max(QI, eI) / 2, [AI, cI] = [Math.ceil(lI + QI / 2), Math.ceil(lI + eI / 2)], [zI, JI] = [gI - AI, OI - cI], [qI, XI] = [2 * AI + 1, 2 * cI + 1], wI = new Float64Array(qI * XI), EI = new Uint16Array(qI * XI);
-              for (let HI = 0; HI < qI; HI++)
-                for (let RI = 0; RI < XI; RI++) {
-                  const sI = fR(II, zI + HI, JI + RI, MI, TI);
-                  wI[HI * XI + RI] = sI, Number.isNaN(sI) || (EI[HI * XI + RI] = YR(II, zI + HI, JI + RI, sI, TI))
+              size: Xs
+            } = hs(ss, Ys),
+            rs = this.api.JR(this.localPlayerId),
+            [Es, qs] = null !== (fs = null !== (Gs = function(ss, ds, xs, fs) {
+              const [Bs, Gs, Ys] = ds, [Xs, rs, Es] = [Math.floor(xs[0]), Math.floor(xs[1]), Math.floor(xs[2])], qs = 6 + Math.max(Bs, Ys) / 2, [Ns, Ks] = [Math.ceil(qs + Bs / 2), Math.ceil(qs + Ys / 2)], [ws, Ls] = [Xs - Ns, Es - Ks], [Vs, Fs] = [2 * Ns + 1, 2 * Ks + 1], is = new Float64Array(Vs * Fs), Os = new Uint16Array(Vs * Fs);
+              for (let Rs = 0; Rs < Vs; Rs++)
+                for (let ds = 0; ds < Fs; ds++) {
+                  const xs = Ij(ss, ws + Rs, Ls + ds, rs, Gs);
+                  is[Rs * Fs + ds] = xs, Number.isNaN(xs) || (Os[Rs * Fs + ds] = Qj(ss, ws + Rs, Ls + ds, xs, Gs))
                 }
-              const kI = Math.hypot(WI[0], WI[2]),
-                bI = [];
-              let xI = null,
-                SI = 1 / 0;
-              for (let HI = 0; HI + QI <= qI; HI++)
-                for (let II = 0; II + eI <= XI; II++) {
-                  const [RI, TI] = [zI + HI, JI + II], [MI, AI] = [RI + QI / 2 - sI[0], TI + eI / 2 - sI[2]], cI = Math.hypot(MI, AI);
-                  if (cI > lI || gI >= RI - 2 && gI < RI + QI + 2 && OI >= TI - 2 && OI < TI + eI + 2) continue;
-                  bI.length = 0;
-                  let qI = 0;
-                  for (let sI = 0; sI < QI; sI++)
-                    for (let RI = 0; RI < eI; RI++) bI.push(wI[(HI + sI) * XI + II + RI]), qI += EI[(HI + sI) * XI + II + RI];
-                  const pI = UR(bI);
-                  if (null === pI) continue;
-                  const vI = cI + 3 * (pI + qI) + (1 - (0 === kI ? 1 : (MI * WI[0] + AI * WI[2]) / (cI * kI))) / 2 * 6;
-                  vI < SI && (SI = vI, xI = [RI, TI])
+              const ps = Math.hypot(fs[0], fs[2]),
+                us = [];
+              let gs = null,
+                es = 1 / 0;
+              for (let Rs = 0; Rs + Bs <= Vs; Rs++)
+                for (let ss = 0; ss + Ys <= Fs; ss++) {
+                  const [ds, Gs] = [ws + Rs, Ls + ss], [rs, Ns] = [ds + Bs / 2 - xs[0], Gs + Ys / 2 - xs[2]], Ks = Math.hypot(rs, Ns);
+                  if (Ks > qs || Xs >= ds - 2 && Xs < ds + Bs + 2 && Es >= Gs - 2 && Es < Gs + Ys + 2) continue;
+                  us.length = 0;
+                  let Vs = 0;
+                  for (let xs = 0; xs < Bs; xs++)
+                    for (let ds = 0; ds < Ys; ds++) us.push(is[(Rs + xs) * Fs + ss + ds]), Vs += Os[(Rs + xs) * Fs + ss + ds];
+                  const Ss = kj(us);
+                  if (null === Ss) continue;
+                  const bs = Ks + 3 * (Ss + Vs) + (1 - (0 === ps ? 1 : (rs * fs[0] + Ns * fs[2]) / (Ks * ps))) / 2 * 6;
+                  bs < es && (es = bs, gs = [ds, Gs])
                 }
-              return xI
-            }(this.api, gI, MI, this.camera.forward)) && void 0 !== TI ? TI : this.cornerOnTarget(gI)) && void 0 !== WI ? WI : [Math.floor(MI[0]) + 2, Math.floor(MI[2])];
+              return gs
+            }(this.api, Xs, rs, this.camera.forward)) && void 0 !== Gs ? Gs : this.cornerOnTarget(Xs)) && void 0 !== fs ? fs : [Math.floor(rs[0]) + 2, Math.floor(rs[2])];
           this.placing = {
-            id: II,
-            rotation: eI,
-            corner: [OI, this.playerLevel(), lI],
+            id: ss,
+            rotation: Ys,
+            corner: [Es, this.playerLevel(), qs],
             sent: null,
             refusals: 0,
             hover: null,
             drag: null,
             moved: !1,
             stillSinceMs: performance.now()
-          }, this.update(), this.api.sendMessageToServer(QI, {
+          }, this.update(), this.api.sendMessageToServer(Bs, {
             plotsBlueprintAction: "plotsPreview"
           })
         }, this.rotate = () => {
           const {
-            id: II,
-            rotation: RI,
-            corner: sI
-          } = this.placing, QI = WI[(WI.indexOf(RI) + 1) % WI.length], [TI, , eI] = oI(II, RI).size, [gI, , MI] = oI(II, QI).size;
-          this.moveTo(sI[0] + Math.floor(TI / 2) - Math.floor(gI / 2), sI[2] + Math.floor(eI / 2) - Math.floor(MI / 2), QI)
-        }, this.hoverAt = (II, RI) => {
-          this.placing.hover = [II, RI], this.moveCentreTo(this.camera, II, RI)
+            id: ss,
+            rotation: ds,
+            corner: xs
+          } = this.placing, Bs = fs[(fs.indexOf(ds) + 1) % fs.length], [Gs, , Ys] = hs(ss, ds).size, [Xs, , rs] = hs(ss, Bs).size;
+          this.moveTo(xs[0] + Math.floor(Gs / 2) - Math.floor(Xs / 2), xs[2] + Math.floor(Ys / 2) - Math.floor(rs / 2), Bs)
+        }, this.hoverAt = (ss, ds) => {
+          this.placing.hover = [ss, ds], this.moveCentreTo(this.camera, ss, ds)
         }, this.endHover = () => {
           this.placing.hover = null
-        }, this.beginDrag = (II, RI) => {
-          const sI = this.placing,
+        }, this.beginDrag = (ss, ds) => {
+          const xs = this.placing,
             {
-              eye: WI,
-              forward: QI,
-              tanHalfFovX: TI,
-              tanHalfFovY: eI
+              eye: fs,
+              forward: Bs,
+              tanHalfFovX: Gs,
+              tanHalfFovY: Ys
             } = this.camera,
-            gI = {
-              eye: [WI[0], WI[1], WI[2]],
-              forward: [QI[0], QI[1], QI[2]],
-              tanHalfFovX: TI,
-              tanHalfFovY: eI
+            Xs = {
+              eye: [fs[0], fs[1], fs[2]],
+              forward: [Bs[0], Bs[1], Bs[2]],
+              tanHalfFovX: Gs,
+              tanHalfFovY: Ys
             },
-            MI = sI.corner[1],
-            OI = GR(gI, II, RI, MI);
-          sI.hover = null, sI.drag = OI && {
-            view: gI,
-            ground: OI,
-            corner: [sI.corner[0], sI.corner[2]],
-            level: MI
+            rs = xs.corner[1],
+            Es = Pj(Xs, ss, ds, rs);
+          xs.hover = null, xs.drag = Es && {
+            view: Xs,
+            ground: Es,
+            corner: [xs.corner[0], xs.corner[2]],
+            level: rs
           }
-        }, this.dragTo = (II, RI) => {
-          const sI = this.placing.drag,
-            WI = sI && GR(sI.view, II, RI, sI.level);
-          null !== sI && null !== WI && this.moveTo(sI.corner[0] + Math.round(WI[0] - sI.ground[0]), sI.corner[1] + Math.round(WI[1] - sI.ground[1]))
+        }, this.dragTo = (ss, ds) => {
+          const xs = this.placing.drag,
+            fs = xs && Pj(xs.view, ss, ds, xs.level);
+          null !== xs && null !== fs && this.moveTo(xs.corner[0] + Math.round(fs[0] - xs.ground[0]), xs.corner[1] + Math.round(fs[1] - xs.ground[1]))
         }, this.endDrag = () => {
           this.placing.drag = null
         }, this.tap = () => {
-          const II = this.view;
-          II.waiting || (II.blocked ? this.QA({
-            ...II,
+          const ss = this.view;
+          ss.waiting || (ss.blocked ? this.EE({
+            ...ss,
             refusals: ++this.placing.refusals
           }) : this.build())
         }, this.build = () => {
-          const II = this.placing,
+          const ss = this.placing,
             {
-              id: RI,
-              rotation: sI,
-              corner: WI
-            } = II;
-          this.api.sendMessageToServer(QI, {
+              id: ds,
+              rotation: xs,
+              corner: fs
+            } = ss;
+          this.api.sendMessageToServer(Bs, {
             plotsBlueprintAction: "plotsPlace",
-            plotsBlueprintId: RI,
-            plotsCornerX: WI[0],
-            plotsCornerY: WI[1],
-            plotsCornerZ: WI[2],
-            plotsRotation: sI
-          }), II.sent = {
+            plotsBlueprintId: ds,
+            plotsCornerX: fs[0],
+            plotsCornerY: fs[1],
+            plotsCornerZ: fs[2],
+            plotsRotation: xs
+          }), ss.sent = {
             atMs: performance.now(),
-            corner: [...WI],
-            rotation: sI,
+            corner: [...fs],
+            rotation: xs,
             timedOut: !1
           }, this.update()
         }, this.stop = () => {
-          null !== this.placing && (this.close(), this.api.sendMessageToServer(QI, {
+          null !== this.placing && (this.close(), this.api.sendMessageToServer(Bs, {
             plotsBlueprintAction: "plotsPreviewOff"
           }))
-        }, this.chunkWatch = new BR(II), this.meshes = new tR.k(II)
+        }, this.chunkWatch = new oj(ss), this.meshes = new mj.l(ss)
       }
       getView() {
         return this.view
       }
-      nA() {
-        const II = this.placing;
-        null !== II && (null !== II.sent && !II.sent.timedOut && performance.now() - II.sent.atMs > ER.b ? (II.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(II) || this.chunkWatch.changed() || this.view.settled !== oR(II, this.view.blocked)) && this.update())
+      zE() {
+        const ss = this.placing;
+        null !== ss && (null !== ss.sent && !ss.sent.timedOut && performance.now() - ss.sent.atMs > Oj.b ? (ss.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(ss) || this.chunkWatch.changed() || this.view.settled !== hj(ss, this.view.blocked)) && this.update())
       }
-      afterRender(II) {
-        ! function(II, RI) {
-          for (let sI = 0; sI < 3; sI++) RI.eye[sI] = II.cameraPosition[sI], RI.forward[sI] = II.cameraDirection[sI];
-          RI.tanHalfFovX = II.tanHalfFovX, RI.tanHalfFovY = II.tanHalfFovY
-        }(II, this.camera);
-        const RI = this.placing;
-        null !== RI && null !== RI.hover && this.moveCentreTo(this.camera, RI.hover[0], RI.hover[1])
+      afterRender(ss) {
+        ! function(ss, ds) {
+          for (let xs = 0; xs < 3; xs++) ds.eye[xs] = ss.cameraPosition[xs], ds.forward[xs] = ss.cameraDirection[xs];
+          ds.tanHalfFovX = ss.tanHalfFovX, ds.tanHalfFovY = ss.tanHalfFovY
+        }(ss, this.camera);
+        const ds = this.placing;
+        null !== ds && null !== ds.hover && this.moveCentreTo(this.camera, ds.hover[0], ds.hover[1])
       }
-      rA(II) {
-        const RI = this.placing;
-        if (null === RI || null === RI.sent || "active" !== II[0]) return;
+      ZE(ss) {
+        const ds = this.placing;
+        if (null === ds || null === ds.sent || "active" !== ss[0]) return;
         const {
-          sent: sI
-        } = RI, [, WI, QI, TI, eI, gI, MI] = II;
-        QI && WI === RI.id && MI === sI.rotation && TI === sI.corner[0] && eI === sI.corner[1] && gI === sI.corner[2] && this.close()
+          sent: xs
+        } = ds, [, fs, Bs, Gs, Ys, Xs, rs] = ss;
+        Bs && fs === ds.id && rs === xs.rotation && Gs === xs.corner[0] && Ys === xs.corner[1] && Xs === xs.corner[2] && this.close()
       }
       endFromServer() {
         null !== this.placing && this.close()
@@ -1832,1234 +1832,1234 @@ export const modules = {
       dispose() {
         this.meshes.dispose()
       }
-      cornerOnTarget(II) {
-        let [RI, , sI] = II;
-        const WI = this.api.getTargetedBlock();
-        if (null === WI) return null;
-        const [QI, , TI] = WI.position;
-        return [QI - Math.floor(RI / 2), TI - Math.floor(sI / 2)]
+      cornerOnTarget(ss) {
+        let [ds, , xs] = ss;
+        const fs = this.api.getTargetedBlock();
+        if (null === fs) return null;
+        const [Bs, , Gs] = fs.position;
+        return [Bs - Math.floor(ds / 2), Gs - Math.floor(xs / 2)]
       }
       playerLevel() {
-        var II;
-        const [RI, sI, WI] = this.api.Fk(this.localPlayerId);
-        if (null !== (II = this.api.getLocalPlayerMovement()) && void 0 !== II && II.onGround) return Math.ceil(sI - .01);
-        const [QI, TI, eI] = [Math.floor(RI), Math.floor(sI), Math.floor(WI)];
-        for (let gI = TI; gI >= TI - 2; gI--)
-          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(QI, gI, eI))) return gI + 1;
-        return TI
+        var ss;
+        const [ds, xs, fs] = this.api.JR(this.localPlayerId);
+        if (null !== (ss = this.api.getLocalPlayerMovement()) && void 0 !== ss && ss.onGround) return Math.ceil(xs - .01);
+        const [Bs, Gs, Ys] = [Math.floor(ds), Math.floor(xs), Math.floor(fs)];
+        for (let Xs = Gs; Xs >= Gs - 2; Xs--)
+          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(Bs, Xs, Ys))) return Xs + 1;
+        return Gs
       }
-      followPlayerLevel(II) {
-        if (PR(II)) return !1;
-        const RI = this.playerLevel();
-        return RI !== II.corner[1] && (II.corner[1] = RI, !0)
+      followPlayerLevel(ss) {
+        if (Dj(ss)) return !1;
+        const ds = this.playerLevel();
+        return ds !== ss.corner[1] && (ss.corner[1] = ds, !0)
       }
-      moveCentreTo(II, RI, sI) {
-        const WI = this.placing,
-          QI = GR(II, RI, sI, WI.corner[1]);
-        if (null !== QI) {
-          const [II, , RI] = oI(WI.id, WI.rotation).size;
-          this.moveTo(Math.round(QI[0] - II / 2), Math.round(QI[1] - RI / 2))
+      moveCentreTo(ss, ds, xs) {
+        const fs = this.placing,
+          Bs = Pj(ss, ds, xs, fs.corner[1]);
+        if (null !== Bs) {
+          const [ss, , ds] = hs(fs.id, fs.rotation).size;
+          this.moveTo(Math.round(Bs[0] - ss / 2), Math.round(Bs[1] - ds / 2))
         }
       }
-      moveTo(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
-        const WI = this.placing;
-        if (PR(WI)) return;
-        const [QI, TI, eI] = WI.corner;
-        if (this.centreOnPlot(QI, eI) && !this.centreOnPlot(II, RI, sI))
-          if (this.centreOnPlot(II, eI, sI)) RI = eI;
+      moveTo(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+        const fs = this.placing;
+        if (Dj(fs)) return;
+        const [Bs, Gs, Ys] = fs.corner;
+        if (this.centreOnPlot(Bs, Ys) && !this.centreOnPlot(ss, ds, xs))
+          if (this.centreOnPlot(ss, Ys, xs)) ds = Ys;
           else {
-            if (!this.centreOnPlot(QI, RI, sI)) return;
-            II = QI
-          } II === QI && RI === eI && sI === WI.rotation || (WI.rotation = sI, WI.corner = [II, TI, RI], WI.moved = !0, WI.stillSinceMs = performance.now(), this.update())
+            if (!this.centreOnPlot(Bs, ds, xs)) return;
+            ss = Bs
+          } ss === Bs && ds === Ys && xs === fs.rotation || (fs.rotation = xs, fs.corner = [ss, Gs, ds], fs.moved = !0, fs.stillSinceMs = performance.now(), this.update())
       }
-      centreOnPlot(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+      centreOnPlot(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
         const {
-          id: WI,
-          corner: QI
-        } = this.placing, [TI, , eI] = oI(WI, sI).size;
-        return this.api.canModifyBlockAt(II + Math.floor(TI / 2), QI[1], RI + Math.floor(eI / 2))
+          id: fs,
+          corner: Bs
+        } = this.placing, [Gs, , Ys] = hs(fs, xs).size;
+        return this.api.canModifyBlockAt(ss + Math.floor(Gs / 2), Bs[1], ds + Math.floor(Ys / 2))
       }
       close() {
-        this.placing = null, this.meshes.dispose(), this.QA(null)
+        this.placing = null, this.meshes.dispose(), this.EE(null)
       }
       update() {
         const {
-          id: II,
-          rotation: RI,
-          corner: sI,
-          refusals: WI
-        } = this.placing, QI = new tR.g, TI = [];
-        let eI = !1,
-          gI = 0;
+          id: ss,
+          rotation: ds,
+          corner: xs,
+          refusals: fs
+        } = this.placing, Bs = new mj.k, Gs = [];
+        let Ys = !1,
+          Xs = 0;
         for (const {
-            offset: AI,
-            block: cI
+            offset: Ns,
+            block: Ks
           }
-          of oI(II, RI).cells) {
-          const [II, RI, WI] = [sI[0] + AI[0], sI[1] + AI[1], sI[2] + AI[2]];
-          TI.push(II, RI, WI);
-          const MI = !this.api.canModifyBlockAt(II, RI, WI),
-            OI = this.api.getBlockId(II, RI, WI),
-            lI = !FR(OI) && !CR(this.api.blockNameToBlockId(cI), OI);
-          eI ||= MI, gI += lI ? 1 : 0, MI || lI ? QI.add(II, RI, WI, tR.e, tR.c) : QI.add(II, RI, WI, mR(cI), NR, (0, VR.h)(cI))
+          of hs(ss, ds).cells) {
+          const [ss, ds, fs] = [xs[0] + Ns[0], xs[1] + Ns[1], xs[2] + Ns[2]];
+          Gs.push(ss, ds, fs);
+          const rs = !this.api.canModifyBlockAt(ss, ds, fs),
+            Es = this.api.getBlockId(ss, ds, fs),
+            qs = !Cj(Es) && !Zj(this.api.blockNameToBlockId(Ks), Es);
+          Ys ||= rs, Xs += qs ? 1 : 0, rs || qs ? Bs.add(ss, ds, fs, mj.d, mj.b) : Bs.add(ss, ds, fs, zj(Ks), Mj, (0, aj.e)(Ks))
         }
-        this.chunkWatch.watch(TI), this.meshes.show(QI.toArray());
-        const MI = this.view,
-          OI = PR(this.placing),
-          lI = oR(this.placing, eI);
-        (null === MI || void 0 === MI ? void 0 : MI.id) === II && MI.blocked === eI && MI.toClear === gI && MI.waiting === OI && MI.refusals === WI && MI.settled === lI || this.QA({
-          id: II,
-          blocked: eI,
-          toClear: gI,
-          waiting: OI,
-          refusals: WI,
-          settled: lI
+        this.chunkWatch.watch(Gs), this.meshes.show(Bs.toArray());
+        const rs = this.view,
+          Es = Dj(this.placing),
+          qs = hj(this.placing, Ys);
+        (null === rs || void 0 === rs ? void 0 : rs.id) === ss && rs.blocked === Ys && rs.toClear === Xs && rs.waiting === Es && rs.refusals === fs && rs.settled === qs || this.EE({
+          id: ss,
+          blocked: Ys,
+          toClear: Xs,
+          waiting: Es,
+          refusals: fs,
+          settled: qs
         })
       }
-      QA(II) {
-        this.view = II, HI.m.QA(uR, II, !0)
+      EE(ss) {
+        this.view = ss, Rs.k.EE(nj, ss, !0)
       }
     }
 
-    function oR(II, RI) {
+    function hj(ss, ds) {
       let {
-        moved: sI,
-        stillSinceMs: WI
-      } = II;
-      return !RI && performance.now() - WI >= (sI ? 1500 : 6e3)
+        moved: xs,
+        stillSinceMs: fs
+      } = ss;
+      return !ds && performance.now() - fs >= (xs ? 1500 : 6e3)
     }
 
-    function PR(II) {
+    function Dj(ss) {
       let {
-        sent: RI
-      } = II;
-      return null !== RI && !RI.timedOut
+        sent: ds
+      } = ss;
+      return null !== ds && !ds.timedOut
     }
-    var yR = sI(6036);
-    class hR {
-      constructor(II) {
-        this.placement = II, this.press = null
+    var sd = xs(5948);
+    class jd {
+      constructor(ss) {
+        this.placement = ss, this.press = null
       }
-      down(II) {
+      down(ss) {
         if (null !== this.press) return !1;
         const {
-          id: RI,
-          mouse: sI,
-          x: WI,
-          y: QI,
-          atMs: TI
-        } = II;
+          id: ds,
+          mouse: xs,
+          x: fs,
+          y: Bs,
+          atMs: Gs
+        } = ss;
         return this.press = {
-          id: RI,
-          mouse: sI,
-          x: WI,
-          y: QI,
-          atMs: TI,
+          id: ds,
+          mouse: xs,
+          x: fs,
+          y: Bs,
+          atMs: Gs,
           moved: !1
-        }, sI || this.placement.beginDrag(II.ndcX, II.ndcY), !0
+        }, xs || this.placement.beginDrag(ss.ndcX, ss.ndcY), !0
       }
-      move(II) {
-        const RI = this.press;
-        null !== RI && RI.id === II.id && (RI.moved ||= Math.hypot(II.x - RI.x, II.y - RI.y) > 8), II.mouse ? this.placement.hoverAt(II.ndcX, II.ndcY) : (null === RI || void 0 === RI ? void 0 : RI.id) === II.id && this.placement.dragTo(II.ndcX, II.ndcY)
+      move(ss) {
+        const ds = this.press;
+        null !== ds && ds.id === ss.id && (ds.moved ||= Math.hypot(ss.x - ds.x, ss.y - ds.y) > 8), ss.mouse ? this.placement.hoverAt(ss.ndcX, ss.ndcY) : (null === ds || void 0 === ds ? void 0 : ds.id) === ss.id && this.placement.dragTo(ss.ndcX, ss.ndcY)
       }
-      up(II) {
-        const RI = this.press;
-        (null === RI || void 0 === RI ? void 0 : RI.id) === II.id && (this.move(II), this.end(), !RI.moved && (RI.mouse || II.atMs - RI.atMs <= 250) && this.placement.tap())
+      up(ss) {
+        const ds = this.press;
+        (null === ds || void 0 === ds ? void 0 : ds.id) === ss.id && (this.move(ss), this.end(), !ds.moved && (ds.mouse || ss.atMs - ds.atMs <= 250) && this.placement.tap())
       }
-      cancel(II) {
-        var RI;
-        (null === (RI = this.press) || void 0 === RI ? void 0 : RI.id) === II && this.end()
+      cancel(ss) {
+        var ds;
+        (null === (ds = this.press) || void 0 === ds ? void 0 : ds.id) === ss && this.end()
       }
-      leave(II) {
+      leave(ss) {
         let {
-          id: RI,
-          mouse: sI
-        } = II;
-        sI && this.placement.endHover(), this.cancel(RI)
+          id: ds,
+          mouse: xs
+        } = ss;
+        xs && this.placement.endHover(), this.cancel(ds)
       }
       end() {
         this.press.mouse || this.placement.endDrag(), this.press = null
       }
     }
-    const Is = "PlotsPlacementLayer";
+    const dd = "PlotsPlacementLayer";
 
-    function Rs(II) {
+    function xd(ss) {
       let {
-        placement: RI
-      } = II;
-      return null === (0, MI.i)(uR, RI.getView()) ? null : (0, FI.jsx)(ss, {
-        placement: RI
+        placement: ds
+      } = ss;
+      return null === (0, rs.f)(nj, ds.getView()) ? null : (0, Cs.jsx)(fd, {
+        placement: ds
       })
     }
 
-    function ss(II) {
+    function fd(ss) {
       let {
-        placement: RI
-      } = II;
-      (0, yR.d)(!0, !0, Is);
-      const sI = (0, TI.useMemo)((() => new hR(RI)), [RI]);
-      return (0, FI.jsx)("div", {
+        placement: ds
+      } = ss;
+      (0, sd.c)(!0, !0, dd);
+      const xs = (0, Gs.useMemo)((() => new jd(ds)), [ds]);
+      return (0, Cs.jsx)("div", {
         className: "PlotsPlacementLayer",
-        onPointerDown: II => {
-          "mouse" === II.pointerType && 0 !== II.button || !sI.down(Ws(II)) || II.currentTarget.setPointerCapture(II.pointerId)
+        onPointerDown: ss => {
+          "mouse" === ss.pointerType && 0 !== ss.button || !xs.down(Jd(ss)) || ss.currentTarget.setPointerCapture(ss.pointerId)
         },
-        onPointerMove: II => {
-          sI.move(Ws(II))
+        onPointerMove: ss => {
+          xs.move(Jd(ss))
         },
-        onPointerUp: II => {
-          sI.up(Ws(II))
+        onPointerUp: ss => {
+          xs.up(Jd(ss))
         },
-        onPointerCancel: II => {
-          sI.cancel(II.pointerId)
+        onPointerCancel: ss => {
+          xs.cancel(ss.pointerId)
         },
-        onLostPointerCapture: II => {
-          sI.cancel(II.pointerId)
+        onLostPointerCapture: ss => {
+          xs.cancel(ss.pointerId)
         },
-        onPointerLeave: II => {
-          sI.leave(Ws(II))
+        onPointerLeave: ss => {
+          xs.leave(Jd(ss))
         },
         "aria-hidden": !0
       })
     }
 
-    function Ws(II) {
+    function Jd(ss) {
       const {
-        left: RI,
-        top: sI,
-        width: WI,
-        height: QI
-      } = II.currentTarget.getBoundingClientRect();
+        left: ds,
+        top: xs,
+        width: fs,
+        height: Bs
+      } = ss.currentTarget.getBoundingClientRect();
       return {
-        id: II.pointerId,
-        mouse: "mouse" === II.pointerType,
-        x: II.clientX,
-        y: II.clientY,
-        ndcX: (II.clientX - RI) / WI * 2 - 1,
-        ndcY: 1 - (II.clientY - sI) / QI * 2,
-        atMs: II.timeStamp
+        id: ss.pointerId,
+        mouse: "mouse" === ss.pointerType,
+        x: ss.clientX,
+        y: ss.clientY,
+        ndcX: (ss.clientX - ds) / fs * 2 - 1,
+        ndcY: 1 - (ss.clientY - xs) / Bs * 2,
+        atMs: ss.timeStamp
       }
     }
 
-    function Qs() {
-      return (0, XR.o)().some((II => II !== XR.b && II !== Is))
+    function Bd() {
+      return (0, Fj.p)().some((ss => ss !== Fj.b && ss !== dd))
     }
-    const Ts = 2500;
+    const Gd = 2500;
 
-    function es(II) {
+    function Yd(ss) {
       let {
-        hud: RI,
-        guide: sI,
-        tracker: WI,
-        placement: QI,
-        children: eI
-      } = II;
+        hud: ds,
+        guide: xs,
+        tracker: fs,
+        placement: Bs,
+        children: Ys
+      } = ss;
       const {
-        t: AI
-      } = (0, lI.H)(), {
-        isTouchScreen: cI
-      } = (0, gI.n)(["isTouchScreen"]), zI = (0, MI.i)(sR, RI.getGuide()), JI = (0, MI.i)(RR, RI.getPlot()), qI = (0, MI.i)(PI, WI.get()), XI = function(II) {
+        t: Ns
+      } = (0, qs.I)(), {
+        isTouchScreen: Ks
+      } = (0, Xs.o)(["isTouchScreen"]), ws = (0, rs.f)(fj, ds.getGuide()), Ls = (0, rs.f)(xj, ds.getPlot()), Vs = (0, rs.f)(Ds, fs.get()), Fs = function(ss) {
         const {
-          openInGameMenuName: RI,
-          openEverythingMenuName: sI,
-          loadingOverlayVisible: WI
-        } = (0, gI.n)(["openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), QI = (0, wR.e)(), [eI, OI] = (0, TI.useState)(Qs);
-        (0, TI.useEffect)((() => {
-          const II = () => {
-            OI(Qs())
+          openInGameMenuName: ds,
+          openEverythingMenuName: xs,
+          loadingOverlayVisible: fs
+        } = (0, Xs.o)(["openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), Bs = (0, ij.b)(), [Ys, Es] = (0, Gs.useState)(Bd);
+        (0, Gs.useEffect)((() => {
+          const ss = () => {
+            Es(Bd())
           };
-          II();
-          const RI = (0, XR.k)(II),
-            sI = (0, XR.j)(II);
+          ss();
+          const ds = (0, Fj.l)(ss),
+            xs = (0, Fj.k)(ss);
           return () => {
-            RI(), sI()
+            ds(), xs()
           }
         }), []);
-        const lI = (0, MI.i)(uR, II.getView()),
-          AI = "clientGame" === RI;
+        const qs = (0, rs.f)(nj, ss.getView()),
+          Ns = "clientGame" === ds;
         return {
-          hudHidden: QI || WI,
-          journalOpen: AI,
-          covered: eI || null !== sI || null !== RI && !AI,
-          placing: null === lI ? null : lI.settled ? "placeBuild" : "placeSpot"
+          hudHidden: Bs || fs,
+          journalOpen: Ns,
+          covered: Ys || null !== xs || null !== ds && !Ns,
+          placing: null === qs ? null : qs.settled ? "placeBuild" : "placeSpot"
         }
-      }(QI), wI = function(II, RI, sI) {
-        return "none" === II[0] || sI.hudHidden || sI.journalOpen || sI.covered ? null : null !== sI.placing ? sI.placing : null !== RI ? "build" : "choose" === II[1] ? "openJournal" : null
-      }(zI, null === qI ? null : qI.id, XI), EI = function() {
-        const [II, RI] = (0, TI.useState)(null), [sI, WI] = (0, TI.useState)(!1);
-        return (0, MI.g)(WR, (() => {
-          RI(performance.now())
-        })), (0, TI.useEffect)((() => {
-          if (null === II) return;
-          const RI = window.setTimeout((() => {
-              WI(!0)
-            }), Ts),
-            sI = window.setTimeout((() => {
-              WI(!1)
+      }(Bs), is = function(ss, ds, xs) {
+        return "none" === ss[0] || xs.hudHidden || xs.journalOpen || xs.covered ? null : null !== xs.placing ? xs.placing : null !== ds ? "build" : "choose" === ss[1] ? "openJournal" : null
+      }(ws, null === Vs ? null : Vs.id, Fs), Os = function() {
+        const [ss, ds] = (0, Gs.useState)(null), [xs, fs] = (0, Gs.useState)(!1);
+        return (0, rs.e)(Jj, (() => {
+          ds(performance.now())
+        })), (0, Gs.useEffect)((() => {
+          if (null === ss) return;
+          const ds = window.setTimeout((() => {
+              fs(!0)
+            }), Gd),
+            xs = window.setTimeout((() => {
+              fs(!1)
             }), 7500);
           return () => {
-            window.clearTimeout(RI), window.clearTimeout(sI)
+            window.clearTimeout(ds), window.clearTimeout(xs)
           }
-        }), [II]), sI
-      }() && !XI.hudHidden && !XI.covered && !XI.journalOpen && null === XI.placing, [kI, bI] = (0, TI.useState)(!1);
-      (0, TI.useEffect)((() => {
-        XI.journalOpen && bI(!0)
-      }), [XI.journalOpen]);
-      const [xI, HI] = (0, TI.useState)(null), [pI, vI] = (0, TI.useState)(null), [KI, rI] = (0, TI.useState)(null), dI = (0, TI.useMemo)((() => ({
-        hint: wI,
-        journalRef: HI,
-        placementCardRef: vI,
-        buildRef: rI
-      })), [wI]), jI = "plot" === JI[0] && "own" === JI[5], nI = cI && !kI && jI ? {
-        onSkip: sI.skip
+        }), [ss]), xs
+      }() && !Fs.hudHidden && !Fs.covered && !Fs.journalOpen && null === Fs.placing, [ps, us] = (0, Gs.useState)(!1);
+      (0, Gs.useEffect)((() => {
+        Fs.journalOpen && us(!0)
+      }), [Fs.journalOpen]);
+      const [gs, Rs] = (0, Gs.useState)(null), [Ss, bs] = (0, Gs.useState)(null), [Ws, cs] = (0, Gs.useState)(null), Hs = (0, Gs.useMemo)((() => ({
+        hint: is,
+        journalRef: Rs,
+        placementCardRef: bs,
+        buildRef: cs
+      })), [is]), vs = "plot" === Ls[0] && "own" === Ls[5], Us = Ks && !ps && vs ? {
+        onSkip: xs.skip
       } : null;
-      return (0, FI.jsxs)(SI.Provider, {
-        value: dI,
-        children: [eI, "openJournal" === wI && null !== xI && (0, FI.jsx)(lR, {
-          target: xI,
+      return (0, Cs.jsxs)(es.Provider, {
+        value: Hs,
+        children: [Ys, "openJournal" === is && null !== gs && (0, Cs.jsx)(qj, {
+          target: gs,
           placement: "left",
-          spotlight: nI,
-          children: cI ? AI("plotsGame:guideOpenJournal") : AI("plotsGame:guideOpenJournalKeys", {
-            key: (0, OI.n)(iI)
+          spotlight: Us,
+          children: Ks ? Ns("plotsGame:guideOpenJournal") : Ns("plotsGame:guideOpenJournalKeys", {
+            key: (0, Es.q)(As)
           })
-        }), "placeSpot" === wI && null !== pI && (0, FI.jsxs)(FI.Fragment, {
-          children: [cI && (0, FI.jsx)(qR, {}), (0, FI.jsx)(lR, {
-            target: pI,
+        }), "placeSpot" === is && null !== Ss && (0, Cs.jsxs)(Cs.Fragment, {
+          children: [Ks && (0, Cs.jsx)(Vj, {}), (0, Cs.jsx)(qj, {
+            target: Ss,
             placement: "top",
-            children: AI(cI ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
+            children: Ns(Ks ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
           })]
-        }), "placeBuild" === wI && null !== KI && null !== pI && (0, FI.jsx)(lR, {
-          target: cI ? KI : pI,
+        }), "placeBuild" === is && null !== Ws && null !== Ss && (0, Cs.jsx)(qj, {
+          target: Ks ? Ws : Ss,
           placement: "top",
-          children: AI(cI ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
-        }), "build" === wI && null !== qI && (0, FI.jsx)(zR, {
-          progress: qI,
-          guide: sI
-        }), EI && null !== xI && (0, FI.jsx)(lR, {
-          target: xI,
+          children: Ns(Ks ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
+        }), "build" === is && null !== Vs && (0, Cs.jsx)(wj, {
+          progress: Vs,
+          guide: xs
+        }), Os && null !== gs && (0, Cs.jsx)(qj, {
+          target: gs,
           placement: "left",
-          children: AI("plotsGame:guideMoreBuilds")
+          children: Ns("plotsGame:guideMoreBuilds")
         })]
       })
     }
-    var gs = sI(41687),
-      Ms = sI(41696);
-    class Os {
-      constructor(II, RI, sI) {
-        this.api = II, this.localPlayerId = RI, this.nextCell = sI, this.hand = null, this.skip = () => {
+    var Xd = xs(41767),
+      rd = xs(41776);
+    class Ed {
+      constructor(ss, ds, xs) {
+        this.api = ss, this.localPlayerId = ds, this.nextCell = xs, this.hand = null, this.skip = () => {
           this.api.sendMessageToServer("plotsGuideSkip", null)
-        }, this.bindHand = II => {
-          this.hand = II
+        }, this.bindHand = ss => {
+          this.hand = ss
         }
       }
-      afterRender(II) {
-        const RI = this.hand;
-        if (null === RI) return;
-        const sI = this.nextCell.get();
-        if (null === sI) return void(0, gs.d)(RI, !0);
-        const WI = (0, Ms.d)(RI, II, this.api.getPositionView(this.localPlayerId), sI, 1, 40);
-        null !== WI && (0, gs.c)(RI, Math.round(100 * WI.x) / 100, Math.round(100 * WI.y) / 100)
+      afterRender(ss) {
+        const ds = this.hand;
+        if (null === ds) return;
+        const xs = this.nextCell.get();
+        if (null === xs) return void(0, Xd.g)(ds, !0);
+        const fs = (0, rd.c)(ds, ss, this.api.getPositionView(this.localPlayerId), xs, 1, 40);
+        null !== fs && (0, Xd.c)(ds, Math.round(100 * fs.x) / 100, Math.round(100 * fs.y) / 100)
       }
     }
-    var ls = sI(1829),
-      As = sI(6030),
-      cs = sI(944);
-    const zs = {
-        farm_hut: sI.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
-        farm_house: sI.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
-        farm_barn: sI.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
-        rusticHome_tent: sI.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
-        rusticHome_cabin: sI.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
-        rusticHome_house: sI.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
-        market_stand: sI.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
-        market_stall: sI.p + "static/media/market_stall.9a562807f9dff591618a.webp",
-        market_shop: sI.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
-        castle_wall: sI.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
-        castle_gate: sI.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
-        castle_tower: sI.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
+    var qd = xs(1774),
+      Nd = xs(5944),
+      Kd = xs(1192);
+    const wd = {
+        farm_hut: xs.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
+        farm_house: xs.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
+        farm_barn: xs.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
+        rusticHome_tent: xs.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
+        rusticHome_cabin: xs.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
+        rusticHome_house: xs.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
+        market_stand: xs.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
+        market_stall: xs.p + "static/media/market_stall.9a562807f9dff591618a.webp",
+        market_shop: xs.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
+        castle_wall: xs.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
+        castle_gate: xs.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
+        castle_tower: xs.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
       },
-      qs = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
-      Xs = ["market_stand", "rusticHome_tent", "farm_hut"].map((II => ({
-        id: II,
-        blocks: oI(II, 0).cells.length
-      }))).sort(((II, RI) => II.blocks - RI.blocks)).map(((II, RI) => ({
-        ...II,
-        effortKey: qs[RI]
+      Ld = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
+      Vd = ["market_stand", "rusticHome_tent", "farm_hut"].map((ss => ({
+        id: ss,
+        blocks: hs(ss, 0).cells.length
+      }))).sort(((ss, ds) => ss.blocks - ds.blocks)).map(((ss, ds) => ({
+        ...ss,
+        effortKey: Ld[ds]
       })));
 
-    function ws(II) {
+    function Fd(ss) {
       let {
-        onBuild: RI
-      } = II;
+        onBuild: ds
+      } = ss;
       const {
-        t: sI
-      } = (0, lI.H)();
-      return (0, FI.jsx)("div", {
+        t: xs
+      } = (0, qs.I)();
+      return (0, Cs.jsx)("div", {
         className: "PlotsJournalBookPages PlotsGuideChooserCover",
-        children: (0, FI.jsxs)("div", {
+        children: (0, Cs.jsxs)("div", {
           className: "PlotsGuideChooser",
-          children: [(0, FI.jsx)("h3", {
+          children: [(0, Cs.jsx)("h3", {
             className: "PlotsGuideChooserTitle",
-            children: sI("plotsGame:guidePickTitle")
-          }), (0, FI.jsxs)("p", {
+            children: xs("plotsGame:guidePickTitle")
+          }), (0, Cs.jsxs)("p", {
             className: "PlotsGuideChooserNote",
-            children: [(0, FI.jsx)("img", {
-              src: eR,
+            children: [(0, Cs.jsx)("img", {
+              src: Yj,
               alt: "",
               draggable: !1
-            }), sI("plotsGame:guidePickNote")]
-          }), (0, FI.jsx)("div", {
+            }), xs("plotsGame:guidePickNote")]
+          }), (0, Cs.jsx)("div", {
             className: "PlotsGuideChooserStarters",
-            children: Xs.map((II => {
+            children: Vd.map((ss => {
               let {
-                id: WI,
-                blocks: QI,
-                effortKey: TI
-              } = II;
-              return (0, FI.jsxs)("article", {
+                id: fs,
+                blocks: Bs,
+                effortKey: Gs
+              } = ss;
+              return (0, Cs.jsxs)("article", {
                 className: "PlotsGuideStarter",
-                children: [(0, FI.jsx)("button", {
+                children: [(0, Cs.jsx)("button", {
                   type: "button",
                   className: "PlotsGuideStarterSketch",
                   tabIndex: -1,
                   "aria-hidden": !0,
                   "data-pad-ignore": !0,
                   onClick: () => {
-                    RI(WI)
+                    ds(fs)
                   },
-                  children: (0, FI.jsx)("img", {
-                    src: zs[WI],
+                  children: (0, Cs.jsx)("img", {
+                    src: wd[fs],
                     alt: "",
                     draggable: !1
                   })
-                }), (0, FI.jsxs)("div", {
+                }), (0, Cs.jsxs)("div", {
                   className: "PlotsGuideStarterInfo",
-                  children: [(0, FI.jsxs)("span", {
+                  children: [(0, Cs.jsxs)("span", {
                     className: "PlotsGuideStarterText",
-                    children: [(0, FI.jsx)("span", {
+                    children: [(0, Cs.jsx)("span", {
                       className: "PlotsGuideStarterName",
-                      children: sI(rI(WI).displayName.translationKey)
-                    }), (0, FI.jsx)("span", {
+                      children: xs(cs(fs).displayName.translationKey)
+                    }), (0, Cs.jsx)("span", {
                       className: "PlotsGuideStarterEffort",
-                      children: sI(TI)
-                    }), (0, FI.jsx)("span", {
+                      children: xs(Gs)
+                    }), (0, Cs.jsx)("span", {
                       className: "PlotsGuideStarterBlocks",
-                      children: sI("plotsGame:journalBlocks", {
-                        blocks: String(QI)
+                      children: xs("plotsGame:journalBlocks", {
+                        blocks: String(Bs)
                       })
                     })]
-                  }), (0, FI.jsx)(ls.s, {
+                  }), (0, Cs.jsx)(qd.l, {
                     onClick: () => {
-                      RI(WI)
+                      ds(fs)
                     },
-                    children: sI("plotsGame:placementBuild")
+                    children: xs("plotsGame:placementBuild")
                   })]
                 })]
-              }, WI)
+              }, fs)
             }))
           })]
         })
       })
     }
 
-    function Es(II) {
+    function Od(ss) {
       let {
-        direction: RI,
-        disabled: sI,
-        onTurn: WI
-      } = II;
+        direction: ds,
+        disabled: xs,
+        onTurn: fs
+      } = ss;
       const {
-        t: QI
-      } = (0, lI.H)();
-      return (0, FI.jsx)("div", {
-        className: cI()("PlotsJournalArrow", RI),
-        children: (0, FI.jsx)(ls.g, {
-          disabled: sI,
-          ariaLabel: QI("Forward" === RI ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
+        t: Bs
+      } = (0, qs.I)();
+      return (0, Cs.jsx)("div", {
+        className: Ks()("PlotsJournalArrow", ds),
+        children: (0, Cs.jsx)(qd.e, {
+          disabled: xs,
+          ariaLabel: Bs("Forward" === ds ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
           onClick: () => {
-            WI(RI)
+            fs(ds)
           },
-          children: (0, FI.jsx)(XI.b, {
+          children: (0, Cs.jsx)(Fs.e, {
             name: "angle-up"
           })
         })
       })
     }
-    var ks = sI(10920);
-    const bs = {
+    var pd = xs(10969);
+    const ud = {
       small: "plotsGame:journalTierSmall",
       medium: "plotsGame:journalTierMedium",
       large: "plotsGame:journalTierLarge"
     };
 
-    function xs(II) {
+    function gd(ss) {
       let {
-        page: RI,
-        building: sI,
-        onBuild: WI,
-        onPutAway: QI
-      } = II;
+        page: ds,
+        building: xs,
+        onBuild: fs,
+        onPutAway: Bs
+      } = ss;
       const {
-        t: TI
-      } = (0, lI.H)(), {
-        displayName: eI,
-        tier: gI
-      } = rI(RI.id), MI = oI(RI.id, 0).cells.length, OI = "locked" === RI.state, AI = sI ? ls.g : ls.s;
-      return (0, FI.jsxs)("article", {
-        className: cI()("PlotsJournalPage", {
-          Locked: OI
+        t: Gs
+      } = (0, qs.I)(), {
+        displayName: Ys,
+        tier: Xs
+      } = cs(ds.id), rs = hs(ds.id, 0).cells.length, Es = "locked" === ds.state, Ns = xs ? qd.e : qd.l;
+      return (0, Cs.jsxs)("article", {
+        className: Ks()("PlotsJournalPage", {
+          Locked: Es
         }),
-        children: [(0, FI.jsx)("h3", {
+        children: [(0, Cs.jsx)("h3", {
           className: "PlotsJournalPageName",
-          children: TI(eI.translationKey)
-        }), (0, FI.jsxs)("div", {
+          children: Gs(Ys.translationKey)
+        }), (0, Cs.jsxs)("div", {
           className: "PlotsJournalPageMeta",
-          children: [TI(bs[gI]), " \xb7 ", TI("plotsGame:journalBlocks", {
-            blocks: String(MI)
+          children: [Gs(ud[Xs]), " \xb7 ", Gs("plotsGame:journalBlocks", {
+            blocks: String(rs)
           })]
-        }), (0, FI.jsxs)("div", {
+        }), (0, Cs.jsxs)("div", {
           className: "PlotsJournalSketch",
-          children: [KI.map((II => (0, FI.jsx)("img", {
-            className: cI()({
-              Shown: II === RI.id
+          children: [Ws.map((ss => (0, Cs.jsx)("img", {
+            className: Ks()({
+              Shown: ss === ds.id
             }),
-            src: zs[II],
+            src: wd[ss],
             alt: "",
             draggable: !1
-          }, II))), "completed" === RI.state && (0, FI.jsx)("span", {
+          }, ss))), "completed" === ds.state && (0, Cs.jsx)("span", {
             className: "PlotsJournalStamp",
-            children: TI("plotsGame:journalBuilt")
-          }), OI && (0, FI.jsx)("span", {
+            children: Gs("plotsGame:journalBuilt")
+          }), Es && (0, Cs.jsx)("span", {
             className: "PlotsJournalLock",
-            children: (0, FI.jsx)(XI.b, {
+            children: (0, Cs.jsx)(Fs.e, {
               name: "lock"
             })
           })]
-        }), null !== RI.note && (0, FI.jsx)("p", {
+        }), null !== ds.note && (0, Cs.jsx)("p", {
           className: "PlotsJournalNote",
-          children: TI(RI.note)
-        }), (0, FI.jsxs)("div", {
+          children: Gs(ds.note)
+        }), (0, Cs.jsxs)("div", {
           className: "PlotsJournalPageAction",
-          children: ["locked" === RI.state && (0, FI.jsx)("p", {
+          children: ["locked" === ds.state && (0, Cs.jsx)("p", {
             className: "PlotsJournalHint",
-            children: TI("plotsGame:journalLocked", {
-              name: TI(rI(RI.unlockedBy).displayName.translationKey)
+            children: Gs("plotsGame:journalLocked", {
+              name: Gs(cs(ds.unlockedBy).displayName.translationKey)
             })
-          }), RI.active && (0, FI.jsxs)(FI.Fragment, {
-            children: [(0, FI.jsx)("p", {
+          }), ds.active && (0, Cs.jsxs)(Cs.Fragment, {
+            children: [(0, Cs.jsx)("p", {
               className: "PlotsJournalHint Building",
-              children: TI("plotsGame:journalBuilding")
-            }), (0, FI.jsx)(ls.k, {
-              onClick: QI,
-              children: TI("plotsGame:journalPutAway")
+              children: Gs("plotsGame:journalBuilding")
+            }), (0, Cs.jsx)(qd.g, {
+              onClick: Bs,
+              children: Gs("plotsGame:journalPutAway")
             })]
-          }), !OI && !RI.active && (0, FI.jsx)(AI, {
+          }), !Es && !ds.active && (0, Cs.jsx)(Ns, {
             onClick: () => {
-              WI(RI.id)
+              fs(ds.id)
             },
-            children: TI("plotsGame:placementBuild")
+            children: Gs("plotsGame:placementBuild")
           })]
         })]
       })
     }
 
-    function Ss(II) {
+    function ed(ss) {
       let {
-        className: RI,
-        page: sI,
-        hidden: WI,
-        building: QI,
-        journal: eI
-      } = II;
-      const gI = (0, TI.useRef)(null);
-      return (0, ks.e)(gI, WI), (0, FI.jsxs)("div", {
-        ref: gI,
-        className: cI()("PlotsJournalSide", RI),
-        children: [void 0 !== sI && (0, FI.jsx)(xs, {
-          page: sI,
-          building: QI,
-          onBuild: eI.build,
-          onPutAway: eI.putAway
-        }), void 0 === sI && (0, FI.jsx)("div", {
+        className: ds,
+        page: xs,
+        hidden: fs,
+        building: Bs,
+        journal: Ys
+      } = ss;
+      const Xs = (0, Gs.useRef)(null);
+      return (0, pd.d)(Xs, fs), (0, Cs.jsxs)("div", {
+        ref: Xs,
+        className: Ks()("PlotsJournalSide", ds),
+        children: [void 0 !== xs && (0, Cs.jsx)(gd, {
+          page: xs,
+          building: Bs,
+          onBuild: Ys.build,
+          onPutAway: Ys.putAway
+        }), void 0 === xs && (0, Cs.jsx)("div", {
           className: "PlotsJournalPage"
         })]
       })
     }
-    var Hs = sI(2399);
+    var Rd = xs(2304);
 
-    function ps(II) {
-      return Math.cos((0, Hs.l)(II))
+    function Sd(ss) {
+      return Math.cos((0, Rd.o)(ss))
     }
 
-    function vs(II) {
-      return (0, Hs.x)(Math.acos(pR.b.clamp(II, -1, 1)))
+    function bd(ss) {
+      return (0, Rd.I)(Math.acos(Sj.e.clamp(ss, -1, 1)))
     }
 
-    function Ks(II, RI, sI, WI, QI) {
-      const TI = Math.abs(RI - II),
-        eI = (0, Hs.x)(QI / (sI * Math.abs(Math.sin((0, Hs.l)(II))))),
-        gI = 450 * Math.min(1, TI / WI),
-        MI = eI > 0 ? 3 * TI / eI : 1 / 0;
-      return Math.round(Math.max(120, Math.min(gI, MI)))
+    function Wd(ss, ds, xs, fs, Bs) {
+      const Gs = Math.abs(ds - ss),
+        Ys = (0, Rd.I)(Bs / (xs * Math.abs(Math.sin((0, Rd.o)(ss))))),
+        Xs = 450 * Math.min(1, Gs / fs),
+        rs = Ys > 0 ? 3 * Gs / Ys : 1 / 0;
+      return Math.round(Math.max(120, Math.min(Xs, rs)))
     }
-    class rs {
+    class cd {
       constructor() {
         this.samples = []
       }
-      add(II, RI) {
+      add(ss, ds) {
         for (this.samples.push({
-            x: II,
-            at: RI
-          }); RI - this.samples[0].at > 100;) this.samples.shift()
+            x: ss,
+            at: ds
+          }); ds - this.samples[0].at > 100;) this.samples.shift()
       }
       get() {
-        const II = this.samples[0],
-          RI = this.samples[this.samples.length - 1];
-        return RI.at > II.at ? (RI.x - II.x) / (RI.at - II.at) : 0
+        const ss = this.samples[0],
+          ds = this.samples[this.samples.length - 1];
+        return ds.at > ss.at ? (ds.x - ss.x) / (ds.at - ss.at) : 0
       }
     }
-    var ds = sI(5038);
+    var Hd = xs(4989);
 
-    function ns(II) {
-      return vs(new DOMMatrixReadOnly(getComputedStyle(II).transform).m11)
+    function vd(ss) {
+      return bd(new DOMMatrixReadOnly(getComputedStyle(ss).transform).m11)
     }
 
-    function Zs(II, RI) {
-      II.style.transform = `rotateY(${-RI}deg)`, II.classList.add("Turning")
+    function Ud(ss, ds) {
+      ss.style.transform = `rotateY(${-ds}deg)`, ss.classList.add("Turning")
     }
 
-    function Ls(II, RI, sI) {
-      const [WI, QI] = (0, TI.useState)(sI), eI = (0, TI.useRef)(null), gI = (0, TI.useRef)(null), MI = (0, TI.useRef)({
+    function Td(ss, ds, xs) {
+      const [fs, Bs] = (0, Gs.useState)(xs), Ys = (0, Gs.useRef)(null), Xs = (0, Gs.useRef)(null), rs = (0, Gs.useRef)({
         Forward: null,
         Back: null
-      }), OI = RI ? 2 : 1, lI = RI ? 180 : 90, AI = WI - WI % OI, cI = AI > 0, zI = AI + OI < II, JI = (0, TI.useCallback)((() => {
-        const II = gI.current;
-        return null === II ? AI : (gI.current = null, II.animation.cancel(), (RI = MI.current[II.direction]).style.transform = "", RI.classList.remove("Turning"), null === II.next ? AI : (QI(II.next), II.next));
-        var RI
-      }), [AI]), qI = (0, TI.useCallback)(((II, RI, sI, WI) => {
-        const QI = MI.current[II],
-          TI = ns(QI),
-          eI = RI === ("Forward" === II) ? lI : 0;
-        Zs(QI, eI);
-        const AI = QI.animate([{
-          transform: `rotateY(${-TI}deg)`
+      }), Es = ds ? 2 : 1, qs = ds ? 180 : 90, Ns = fs - fs % Es, Ks = Ns > 0, ws = Ns + Es < ss, Ls = (0, Gs.useCallback)((() => {
+        const ss = Xs.current;
+        return null === ss ? Ns : (Xs.current = null, ss.animation.cancel(), (ds = rs.current[ss.direction]).style.transform = "", ds.classList.remove("Turning"), null === ss.next ? Ns : (Bs(ss.next), ss.next));
+        var ds
+      }), [Ns]), Vs = (0, Gs.useCallback)(((ss, ds, xs, fs) => {
+        const Bs = rs.current[ss],
+          Gs = vd(Bs),
+          Ys = ds === ("Forward" === ss) ? qs : 0;
+        Ud(Bs, Ys);
+        const Ns = Bs.animate([{
+          transform: `rotateY(${-Gs}deg)`
         }, {
-          transform: `rotateY(${-eI}deg)`
+          transform: `rotateY(${-Ys}deg)`
         }], {
-          duration: (0, ds.e)() ? 0 : Ks(TI, eI, QI.offsetWidth, lI, eI > TI ? -sI : sI),
+          duration: (0, Hd.c)() ? 0 : Wd(Gs, Ys, Bs.offsetWidth, qs, Ys > Gs ? -xs : xs),
           easing: "cubic-bezier(0.25, 0.75, 0.5, 1)"
         });
-        gI.current = {
-          direction: II,
-          animation: AI,
-          next: RI ? WI + ("Forward" === II ? OI : -OI) : null
-        }, AI.onfinish = () => {
-          var II;
-          (null === (II = gI.current) || void 0 === II ? void 0 : II.animation) === AI && JI()
+        Xs.current = {
+          direction: ss,
+          animation: Ns,
+          next: ds ? fs + ("Forward" === ss ? Es : -Es) : null
+        }, Ns.onfinish = () => {
+          var ss;
+          (null === (ss = Xs.current) || void 0 === ss ? void 0 : ss.animation) === Ns && Ls()
         }
-      }), [OI, lI, JI]), XI = (0, TI.useCallback)((RI => {
-        if (null !== eI.current) return;
-        const sI = JI();
-        ("Forward" === RI ? sI + OI < II : sI > 0) && qI(RI, !0, 0, sI)
-      }), [JI, qI, OI, II]);
-      (0, TI.useEffect)((() => () => {
-        var II;
-        null === (II = gI.current) || void 0 === II || II.animation.cancel()
-      }), []), (0, TI.useEffect)((() => {
-        const II = II => {
-          var RI;
-          II.pointerId !== (null === (RI = eI.current) || void 0 === RI ? void 0 : RI.pointerId) || eI.current.following || (eI.current = null)
+      }), [Es, qs, Ls]), Fs = (0, Gs.useCallback)((ds => {
+        if (null !== Ys.current) return;
+        const xs = Ls();
+        ("Forward" === ds ? xs + Es < ss : xs > 0) && Vs(ds, !0, 0, xs)
+      }), [Ls, Vs, Es, ss]);
+      (0, Gs.useEffect)((() => () => {
+        var ss;
+        null === (ss = Xs.current) || void 0 === ss || ss.animation.cancel()
+      }), []), (0, Gs.useEffect)((() => {
+        const ss = ss => {
+          var ds;
+          ss.pointerId !== (null === (ds = Ys.current) || void 0 === ds ? void 0 : ds.pointerId) || Ys.current.following || (Ys.current = null)
         };
-        return window.addEventListener("pointerup", II), () => {
-          window.removeEventListener("pointerup", II)
+        return window.addEventListener("pointerup", ss), () => {
+          window.removeEventListener("pointerup", ss)
         }
       }), []);
-      const wI = (II, RI, sI) => {
-          const WI = function(II, RI, sI, WI) {
-            return (II < 0 ? sI : WI) ? pR.b.clampAbs(II, RI) : Math.sign(II) * RI * (1 - 1 / (.55 * Math.abs(II) / RI + 1))
-          }(II.base + sI, OI * II.width, zI, cI);
-          return "Forward" === RI ? Math.min(WI, 0) : Math.max(WI, 0)
+      const is = (ss, ds, xs) => {
+          const fs = function(ss, ds, xs, fs) {
+            return (ss < 0 ? xs : fs) ? Sj.e.clampAbs(ss, ds) : Math.sign(ss) * ds * (1 - 1 / (.55 * Math.abs(ss) / ds + 1))
+          }(ss.base + xs, Es * ss.width, ws, Ks);
+          return "Forward" === ds ? Math.min(fs, 0) : Math.max(fs, 0)
         },
-        EI = (II, RI) => {
-          const sI = eI.current;
-          if (eI.current = null, null === sI.direction) return;
-          sI.speed.add(II, RI);
-          const WI = sI.speed.get(),
-            QI = wI(sI, sI.direction, II - sI.x);
-          qI(sI.direction, null !== function(II, RI, sI, WI, QI) {
-            if (Math.abs(RI) >= .3 ? Math.sign(RI) !== Math.sign(II) : Math.abs(II) < .5 * sI) return null;
-            const TI = II < 0 ? "Forward" : "Back";
-            return ("Forward" === TI ? WI : QI) ? TI : null
-          }(QI, WI, OI * sI.width, zI, cI), WI, AI)
+        Os = (ss, ds) => {
+          const xs = Ys.current;
+          if (Ys.current = null, null === xs.direction) return;
+          xs.speed.add(ss, ds);
+          const fs = xs.speed.get(),
+            Bs = is(xs, xs.direction, ss - xs.x);
+          Vs(xs.direction, null !== function(ss, ds, xs, fs, Bs) {
+            if (Math.abs(ds) >= .3 ? Math.sign(ds) !== Math.sign(ss) : Math.abs(ss) < .5 * xs) return null;
+            const Gs = ss < 0 ? "Forward" : "Back";
+            return ("Forward" === Gs ? fs : Bs) ? Gs : null
+          }(Bs, fs, Es * xs.width, ws, Ks), fs, Ns)
         },
-        kI = {
-          onPointerDown: II => {
-            var RI;
-            if (!II.isPrimary || 0 !== II.button || null !== gI.current && null !== II.target.closest("button")) return;
-            const sI = new rs;
-            sI.add(II.clientX, II.timeStamp);
-            const WI = MI.current.Forward.offsetWidth,
-              QI = gI.current;
-            gI.current = null;
-            let TI = 0;
-            if (null !== QI) {
-              const RI = MI.current[QI.direction],
-                sI = ns(RI);
-              QI.animation.cancel(), Zs(RI, sI), TI = function(II, RI, sI, WI) {
-                return (II < 0 ? sI : WI) ? II : Math.sign(II) * RI * (1 / (1 - Math.min(Math.abs(II) / RI, .99)) - 1) / .55
-              }(function(II, RI, sI, WI) {
-                return sI * (ps(RI) - ps("Forward" === II ? 0 : WI))
-              }(QI.direction, sI, WI, lI), OI * WI, zI, cI), II.currentTarget.setPointerCapture(II.pointerId)
+        ps = {
+          onPointerDown: ss => {
+            var ds;
+            if (!ss.isPrimary || 0 !== ss.button || null !== Xs.current && null !== ss.target.closest("button")) return;
+            const xs = new cd;
+            xs.add(ss.clientX, ss.timeStamp);
+            const fs = rs.current.Forward.offsetWidth,
+              Bs = Xs.current;
+            Xs.current = null;
+            let Gs = 0;
+            if (null !== Bs) {
+              const ds = rs.current[Bs.direction],
+                xs = vd(ds);
+              Bs.animation.cancel(), Ud(ds, xs), Gs = function(ss, ds, xs, fs) {
+                return (ss < 0 ? xs : fs) ? ss : Math.sign(ss) * ds * (1 / (1 - Math.min(Math.abs(ss) / ds, .99)) - 1) / .55
+              }(function(ss, ds, xs, fs) {
+                return xs * (Sd(ds) - Sd("Forward" === ss ? 0 : fs))
+              }(Bs.direction, xs, fs, qs), Es * fs, ws, Ks), ss.currentTarget.setPointerCapture(ss.pointerId)
             }
-            eI.current = {
-              pointerId: II.pointerId,
-              x: II.clientX,
-              y: II.clientY,
-              base: TI,
-              width: WI,
-              following: null !== QI,
-              direction: null !== (RI = null === QI || void 0 === QI ? void 0 : QI.direction) && void 0 !== RI ? RI : null,
-              speed: sI
+            Ys.current = {
+              pointerId: ss.pointerId,
+              x: ss.clientX,
+              y: ss.clientY,
+              base: Gs,
+              width: fs,
+              following: null !== Bs,
+              direction: null !== (ds = null === Bs || void 0 === Bs ? void 0 : Bs.direction) && void 0 !== ds ? ds : null,
+              speed: xs
             }
           },
-          onPointerMove: II => {
-            const RI = eI.current;
-            if (null === RI || II.pointerId !== RI.pointerId) return;
-            if (0 === II.buttons) return void EI(II.clientX, II.timeStamp);
-            const sI = II.clientX - RI.x;
-            !RI.following && function(II, RI) {
-              return Math.abs(II) > 8 && Math.abs(II) > Math.abs(RI)
-            }(sI, II.clientY - RI.y) && (RI.following = !0, RI.direction = sI < 0 ? "Forward" : "Back", II.currentTarget.setPointerCapture(II.pointerId)), null !== RI.direction && (RI.speed.add(II.clientX, II.timeStamp), Zs(MI.current[RI.direction], function(II, RI, sI, WI) {
-              const QI = sI * ps("Forward" === II ? 0 : WI) + RI;
-              return pR.b.clamp(vs(QI / sI), 0, WI)
-            }(RI.direction, wI(RI, RI.direction, sI), RI.width, lI)))
+          onPointerMove: ss => {
+            const ds = Ys.current;
+            if (null === ds || ss.pointerId !== ds.pointerId) return;
+            if (0 === ss.buttons) return void Os(ss.clientX, ss.timeStamp);
+            const xs = ss.clientX - ds.x;
+            !ds.following && function(ss, ds) {
+              return Math.abs(ss) > 8 && Math.abs(ss) > Math.abs(ds)
+            }(xs, ss.clientY - ds.y) && (ds.following = !0, ds.direction = xs < 0 ? "Forward" : "Back", ss.currentTarget.setPointerCapture(ss.pointerId)), null !== ds.direction && (ds.speed.add(ss.clientX, ss.timeStamp), Ud(rs.current[ds.direction], function(ss, ds, xs, fs) {
+              const Bs = xs * Sd("Forward" === ss ? 0 : fs) + ds;
+              return Sj.e.clamp(bd(Bs / xs), 0, fs)
+            }(ds.direction, is(ds, ds.direction, xs), ds.width, qs)))
           },
-          onPointerUp: II => {
-            var RI;
-            II.pointerId === (null === (RI = eI.current) || void 0 === RI ? void 0 : RI.pointerId) && EI(II.clientX, II.timeStamp)
+          onPointerUp: ss => {
+            var ds;
+            ss.pointerId === (null === (ds = Ys.current) || void 0 === ds ? void 0 : ds.pointerId) && Os(ss.clientX, ss.timeStamp)
           },
-          onPointerCancel: II => {
-            const RI = eI.current;
-            II.pointerId === (null === RI || void 0 === RI ? void 0 : RI.pointerId) && (eI.current = null, null !== RI.direction && qI(RI.direction, !1, 0, AI))
+          onPointerCancel: ss => {
+            const ds = Ys.current;
+            ss.pointerId === (null === ds || void 0 === ds ? void 0 : ds.pointerId) && (Ys.current = null, null !== ds.direction && Vs(ds.direction, !1, 0, Ns))
           }
         };
       return {
-        first: AI,
-        step: OI,
-        canGoBack: cI,
-        canGoForward: zI,
-        turnPage: XI,
-        leaves: MI,
-        pagesHandlers: kI
+        first: Ns,
+        step: Es,
+        canGoBack: Ks,
+        canGoForward: ws,
+        turnPage: Fs,
+        leaves: rs,
+        pagesHandlers: ps
       }
     }
 
-    function Cs(II, RI) {
-      return II > RI && II >= 600
+    function yd(ss, ds) {
+      return ss > ds && ss >= 600
     }
 
-    function Fs(II) {
+    function Zd(ss) {
       let {
-        journal: RI,
-        hud: sI,
-        guide: WI
-      } = II;
+        journal: ds,
+        hud: xs,
+        guide: fs
+      } = ss;
       const {
-        t: QI
-      } = (0, lI.H)(), gI = (0, MI.i)(LI, RI.getPages()), OI = (0, MI.i)(sR, sI.getGuide()), AI = gI.find((II => II.active)), zI = (JI = OI, qI = void 0 === AI ? null : AI.id, "active" === JI[0] && null === qI);
-      var JI, qI;
-      const XI = (0, cs.m)(Cs),
+        t: Bs
+      } = (0, qs.I)(), Xs = (0, rs.f)(ys, ds.getPages()), Es = (0, rs.f)(fj, xs.getGuide()), Ns = Xs.find((ss => ss.active)), ws = (Ls = Es, Vs = void 0 === Ns ? null : Ns.id, "active" === Ls[0] && null === Vs);
+      var Ls, Vs;
+      const Fs = (0, Kd.m)(yd),
         {
-          first: wI,
-          step: EI,
-          canGoBack: xI,
-          canGoForward: SI,
-          turnPage: HI,
-          leaves: pI,
-          pagesHandlers: vI
-        } = Ls(gI.length, XI, (() => function(II) {
-          const RI = II.findIndex((II => II.active));
-          return -1 !== RI ? RI : Math.max(0, II.findIndex((II => "open" === II.state)))
-        }(gI)));
-      (0, TI.useEffect)((() => {
-        RI.onOpened()
-      }), [RI]), (0, kI.c)((II => !zI && ("ArrowLeft" === II.code || "ArrowRight" === II.code) && !(0, bI.isTypingInInput)()), (II => {
-        II.stopPropagation(), HI("ArrowLeft" === II.code ? "Back" : "Forward")
+          first: is,
+          step: Os,
+          canGoBack: gs,
+          canGoForward: es,
+          turnPage: Rs,
+          leaves: Ss,
+          pagesHandlers: bs
+        } = Td(Xs.length, Fs, (() => function(ss) {
+          const ds = ss.findIndex((ss => ss.active));
+          return -1 !== ds ? ds : Math.max(0, ss.findIndex((ss => "open" === ss.state)))
+        }(Xs)));
+      (0, Gs.useEffect)((() => {
+        ds.onOpened()
+      }), [ds]), (0, ps.d)((ss => !ws && ("ArrowLeft" === ss.code || "ArrowRight" === ss.code) && !(0, us.isTypingInInput)()), (ss => {
+        ss.stopPropagation(), Rs("ArrowLeft" === ss.code ? "Back" : "Forward")
       }));
-      const KI = void 0 !== AI,
-        rI = (II, sI, WI) => (0, FI.jsx)(Ss, {
-          className: II,
-          page: sI >= 0 && sI < gI.length ? gI[sI] : void 0,
-          hidden: WI,
-          building: KI,
-          journal: RI
+      const Ws = void 0 !== Ns,
+        cs = (ss, xs, fs) => (0, Cs.jsx)(ed, {
+          className: ss,
+          page: xs >= 0 && xs < Xs.length ? Xs[xs] : void 0,
+          hidden: fs,
+          building: Ws,
+          journal: ds
         });
-      return (0, FI.jsx)(As.c, {
-        close: eI.p,
+      return (0, Cs.jsx)(Nd.e, {
+        close: Ys.q,
         togglePointerLock: !1,
         className: "PlotsJournalOverlay",
         closeClassnameList: ["PlotsJournal", "PlotsJournalArrow"],
-        children: (0, FI.jsxs)("section", {
-          className: cI()("PlotsJournal", {
-            Spread: XI
+        children: (0, Cs.jsxs)("section", {
+          className: Ks()("PlotsJournal", {
+            Spread: Fs
           }),
           role: "dialog",
           "aria-modal": "true",
-          "aria-label": QI("plotsGame:journalTitle"),
-          children: [(0, FI.jsx)(ls.o, {
+          "aria-label": Bs("plotsGame:journalTitle"),
+          children: [(0, Cs.jsx)(qd.i, {
             className: "PlotsJournalClose",
-            onClick: eI.p
-          }), "active" === OI[0] && (0, FI.jsx)(OR, {
+            onClick: Ys.q
+          }), "active" === Es[0] && (0, Cs.jsx)(Ej, {
             className: "PlotsJournalGuideSkip",
-            onSkip: WI.skip
-          }), zI && (0, FI.jsx)(ws, {
-            onBuild: RI.build
-          }), !zI && (0, FI.jsx)(Es, {
+            onSkip: fs.skip
+          }), ws && (0, Cs.jsx)(Fd, {
+            onBuild: ds.build
+          }), !ws && (0, Cs.jsx)(Od, {
             direction: "Back",
-            disabled: !xI,
-            onTurn: HI
-          }), (0, FI.jsx)("div", {
-            hidden: zI,
+            disabled: !gs,
+            onTurn: Rs
+          }), (0, Cs.jsx)("div", {
+            hidden: ws,
             className: "PlotsJournalBookPages",
-            ...vI,
-            children: (0, FI.jsxs)("div", {
+            ...bs,
+            children: (0, Cs.jsxs)("div", {
               className: "PlotsJournalSheet",
-              children: [XI && rI("Left", wI - 2, !0), rI("Right", wI + 2 * EI - 1, !0), (0, FI.jsxs)("div", {
-                ref: II => {
-                  pI.current.Back = II
+              children: [Fs && cs("Left", is - 2, !0), cs("Right", is + 2 * Os - 1, !0), (0, Cs.jsxs)("div", {
+                ref: ss => {
+                  Ss.current.Back = ss
                 },
                 className: "PlotsJournalLeaf Back",
-                children: [rI("Recto", wI - 1, !0), XI && rI("Verso", wI, !1)]
-              }), (0, FI.jsxs)("div", {
-                ref: II => {
-                  pI.current.Forward = II
+                children: [cs("Recto", is - 1, !0), Fs && cs("Verso", is, !1)]
+              }), (0, Cs.jsxs)("div", {
+                ref: ss => {
+                  Ss.current.Forward = ss
                 },
                 className: "PlotsJournalLeaf Forward",
-                children: [rI("Recto", wI + EI - 1, !1), XI && rI("Verso", wI + EI, !0)]
+                children: [cs("Recto", is + Os - 1, !1), Fs && cs("Verso", is + Os, !0)]
               })]
             })
-          }), !zI && (0, FI.jsx)(Es, {
+          }), !ws && (0, Cs.jsx)(Od, {
             direction: "Forward",
-            disabled: !SI,
-            onTurn: HI
+            disabled: !es,
+            onTurn: Rs
           })]
         })
       })
     }
 
-    function is(II, RI, sI, WI, QI) {
-      const TI = Math.hypot(...RI.dir);
-      if (!Number.isFinite(TI) || 0 === TI) return -1;
+    function Cd(ss, ds, xs, fs, Bs) {
+      const Gs = Math.hypot(...ds.dir);
+      if (!Number.isFinite(Gs) || 0 === Gs) return -1;
       const {
-        from: eI,
-        reach: gI,
-        solid: MI
-      } = RI, OI = [RI.dir[0] / TI, RI.dir[1] / TI, RI.dir[2] / TI], lI = null === MI ? gI : Math.min(gI, function(II, RI, sI) {
-        const WI = ms(II, RI, sI);
-        if (WI !== 1 / 0) return WI;
-        return (sI[0] + .5 - II[0]) * RI[0] + (sI[1] + .5 - II[1]) * RI[1] + (sI[2] + .5 - II[2]) * RI[2]
-      }(eI, OI, MI) + .75);
-      let AI = -1,
-        cI = 1 / 0,
-        zI = 1 / 0;
-      for (let JI = 0; JI < II.length; JI += 4) {
-        const RI = [II[JI], II[JI + 1], II[JI + 2]],
-          TI = QI(JI) ? gI : lI;
-        let MI = -1,
-          qI = ms(eI, OI, RI);
-        if (qI > TI) {
-          const II = [RI[0] + .5 - eI[0], RI[1] + .5 - eI[1], RI[2] + .5 - eI[2]];
-          if (qI = II[0] * OI[0] + II[1] * OI[1] + II[2] * OI[2], qI <= 0 || qI > TI) continue;
-          if (MI = Math.hypot(II[0] - qI * OI[0], II[1] - qI * OI[1], II[2] - qI * OI[2]), MI > .7 || !WI(JI)) continue
-        }(MI < cI || MI === cI && qI < zI) && sI(JI) && (AI = JI, cI = MI, zI = qI)
+        from: Ys,
+        reach: Xs,
+        solid: rs
+      } = ds, Es = [ds.dir[0] / Gs, ds.dir[1] / Gs, ds.dir[2] / Gs], qs = null === rs ? Xs : Math.min(Xs, function(ss, ds, xs) {
+        const fs = Ad(ss, ds, xs);
+        if (fs !== 1 / 0) return fs;
+        return (xs[0] + .5 - ss[0]) * ds[0] + (xs[1] + .5 - ss[1]) * ds[1] + (xs[2] + .5 - ss[2]) * ds[2]
+      }(Ys, Es, rs) + .75);
+      let Ns = -1,
+        Ks = 1 / 0,
+        ws = 1 / 0;
+      for (let Ls = 0; Ls < ss.length; Ls += 4) {
+        const ds = [ss[Ls], ss[Ls + 1], ss[Ls + 2]],
+          Gs = Bs(Ls) ? Xs : qs;
+        let rs = -1,
+          Vs = Ad(Ys, Es, ds);
+        if (Vs > Gs) {
+          const ss = [ds[0] + .5 - Ys[0], ds[1] + .5 - Ys[1], ds[2] + .5 - Ys[2]];
+          if (Vs = ss[0] * Es[0] + ss[1] * Es[1] + ss[2] * Es[2], Vs <= 0 || Vs > Gs) continue;
+          if (rs = Math.hypot(ss[0] - Vs * Es[0], ss[1] - Vs * Es[1], ss[2] - Vs * Es[2]), rs > .7 || !fs(Ls)) continue
+        }(rs < Ks || rs === Ks && Vs < ws) && xs(Ls) && (Ns = Ls, Ks = rs, ws = Vs)
       }
-      return AI
+      return Ns
     }
 
-    function ms(II, RI, sI) {
-      let WI = 0,
-        QI = 1 / 0;
-      for (let TI = 0; TI < 3; TI++) {
-        const eI = sI[TI] - II[TI];
-        if (0 === RI[TI]) {
-          if (eI > 0 || eI + 1 < 0) return 1 / 0;
+    function Ad(ss, ds, xs) {
+      let fs = 0,
+        Bs = 1 / 0;
+      for (let Gs = 0; Gs < 3; Gs++) {
+        const Ys = xs[Gs] - ss[Gs];
+        if (0 === ds[Gs]) {
+          if (Ys > 0 || Ys + 1 < 0) return 1 / 0;
           continue
         }
-        const gI = eI / RI[TI],
-          MI = (eI + 1) / RI[TI];
-        WI = Math.max(WI, Math.min(gI, MI)), QI = Math.min(QI, Math.max(gI, MI))
+        const Xs = Ys / ds[Gs],
+          rs = (Ys + 1) / ds[Gs];
+        fs = Math.max(fs, Math.min(Xs, rs)), Bs = Math.min(Bs, Math.max(Xs, rs))
       }
-      return WI <= QI ? WI : 1 / 0
+      return fs <= Bs ? fs : 1 / 0
     }
-    var Vs = sI(40052),
-      Ds = sI(41226),
-      Bs = sI(41718);
-    const ts = [1, 1, 1];
-    class fs {
-      constructor(II) {
-        this.api = II, this.meshes = null, this.shown = null
+    var zd = xs(40077),
+      ld = xs(41298),
+      od = xs(41798);
+    const md = [1, 1, 1];
+    class Id {
+      constructor(ss) {
+        this.api = ss, this.meshes = null, this.shown = null
       }
-      show(II) {
-        if (!(0, Vs.f)(II, this.shown))
-          if (this.shown = null === II ? null : [II[0], II[1], II[2]], null !== this.meshes)
-            for (const RI of this.meshes) this.api.setGameMesh(RI, null === II ? {
+      show(ss) {
+        if (!(0, zd.h)(ss, this.shown))
+          if (this.shown = null === ss ? null : [ss[0], ss[1], ss[2]], null !== this.meshes)
+            for (const ds of this.meshes) this.api.setGameMesh(ds, null === ss ? {
               visible: !1
             } : {
-              anchor: II,
+              anchor: ss,
               visible: !0
             });
-          else if (null !== II) {
-          const RI = [Ds.g, Ds.g, Ds.g, 0, 0, 0];
-          this.meshes = [this.build([RI], Ds.h, II), this.build((0, Ds.e)(), Ds.m, II)]
+          else if (null !== ss) {
+          const ds = [ld.g, ld.g, ld.g, 0, 0, 0];
+          this.meshes = [this.build([ds], ld.i, ss), this.build((0, ld.c)(), ld.n, ss)]
         }
       }
       dispose() {
-        for (const RI of null !== (II = this.meshes) && void 0 !== II ? II : []) {
-          var II;
-          this.api.disposeGameMesh(RI)
+        for (const ds of null !== (ss = this.meshes) && void 0 !== ss ? ss : []) {
+          var ss;
+          this.api.disposeGameMesh(ds)
         }
         this.meshes = null, this.shown = null
       }
-      build(II, RI, sI) {
-        return (0, Bs.q)(this.api, II, {
-          rgb: ts,
-          alpha: RI,
+      build(ss, ds, xs) {
+        return (0, od.o)(this.api, ss, {
+          rgb: md,
+          alpha: ds,
           onTop: !0
-        }, sI)
+        }, xs)
       }
     }
 
-    function Ys(II, RI) {
-      const sI = DR.i.ew / 2;
-      return II[0] < RI[0] + sI && II[0] + 1 > RI[0] - sI && II[1] < RI[1] + DR.i.gw && II[1] + 1 > RI[1] && II[2] < RI[2] + sI && II[2] + 1 > RI[2] - sI
+    function Qd(ss, ds) {
+      const xs = lj.e.uV / 2;
+      return ss[0] < ds[0] + xs && ss[0] + 1 > ds[0] - xs && ss[1] < ds[1] + lj.e.gV && ss[1] + 1 > ds[1] && ss[2] < ds[2] + xs && ss[2] + 1 > ds[2] - xs
     }
 
-    function Us(II, RI) {
-      return II.getClientOption(RI, "blockReach") + 1
+    function kd(ss, ds) {
+      return ss.getClientOption(ds, "blockReach") + 1
     }
-    class Gs {
-      constructor(II, RI, sI) {
-        this.api = II, this.localPlayerId = RI, this.foreseen = sI, this.cells = [], this.playerCells = [], this.next = null
+    class Pd {
+      constructor(ss, ds, xs) {
+        this.api = ss, this.localPlayerId = ds, this.foreseen = xs, this.cells = [], this.playerCells = [], this.next = null
       }
       get() {
         return this.next
       }
-      setCells(II) {
-        this.cells = II
+      setCells(ss) {
+        this.cells = ss
       }
       playerMoved() {
-        return us(this.api.getPositionView(this.localPlayerId)).some(((II, RI) => II !== this.playerCells[RI]))
+        return nd(this.api.getPositionView(this.localPlayerId)).some(((ss, ds) => ss !== this.playerCells[ds]))
       }
-      qz(II) {
-        const RI = this.api.getPositionView(this.localPlayerId);
-        return this.playerCells.splice(0, 1 / 0, ...us(RI)), this.next = this.pickFrom(null === II ? [RI[0], RI[1] + 1, RI[2]] : (0, Vs.e)(II), (() => !1)), this.next
+      RN(ss) {
+        const ds = this.api.getPositionView(this.localPlayerId);
+        return this.playerCells.splice(0, 1 / 0, ...nd(ds)), this.next = this.pickFrom(null === ss ? [ds[0], ds[1] + 1, ds[2]] : (0, zd.e)(ss), (() => !1)), this.next
       }
-      pickFrom(II, RI) {
-        const sI = this.api.getPositionView(this.localPlayerId),
-          WI = [sI[0], sI[1] + DR.i.gw * DR.i.playerEyeToHeightRatio, sI[2]],
-          QI = Us(this.api, this.localPlayerId),
+      pickFrom(ss, ds) {
+        const xs = this.api.getPositionView(this.localPlayerId),
+          fs = [xs[0], xs[1] + lj.e.gV * lj.e.playerEyeToHeightRatio, xs[2]],
+          Bs = kd(this.api, this.localPlayerId),
           {
-            cells: TI
+            cells: Gs
           } = this,
-          eI = II => [TI[II], TI[II + 1], TI[II + 2]],
-          gI = function(II, RI, sI, WI, QI, TI) {
-            let eI = -1,
-              gI = -1,
-              MI = 1 / 0;
-            for (let OI = 0; OI < II.length; OI += RI) {
-              const RI = (TI(OI) ? 2 : 0) + (WI(OI) ? 1 : 0);
-              if (RI < gI || QI(OI)) continue;
-              const lI = (II[OI] + .5 - sI[0]) ** 2 + (II[OI + 1] + .5 - sI[1]) ** 2 + (II[OI + 2] + .5 - sI[2]) ** 2;
-              (RI > gI || lI < MI) && (eI = OI, gI = RI, MI = lI)
+          Ys = ss => [Gs[ss], Gs[ss + 1], Gs[ss + 2]],
+          Xs = function(ss, ds, xs, fs, Bs, Gs) {
+            let Ys = -1,
+              Xs = -1,
+              rs = 1 / 0;
+            for (let Es = 0; Es < ss.length; Es += ds) {
+              const ds = (Gs(Es) ? 2 : 0) + (fs(Es) ? 1 : 0);
+              if (ds < Xs || Bs(Es)) continue;
+              const qs = (ss[Es] + .5 - xs[0]) ** 2 + (ss[Es + 1] + .5 - xs[1]) ** 2 + (ss[Es + 2] + .5 - xs[2]) ** 2;
+              (ds > Xs || qs < rs) && (Ys = Es, Xs = ds, rs = qs)
             }
-            return eI
-          }(TI, 4, II, (II => 1 === TI[II + 3]), (II => {
-            const WI = eI(II);
-            return Ys(WI, sI) || this.foreseen.has(WI.join()) || RI(WI)
-          }), (II => function(II, RI, sI) {
-            return (RI[0] + .5 - II[0]) ** 2 + (RI[1] + .5 - II[1]) ** 2 + (RI[2] + .5 - II[2]) ** 2 <= sI ** 2
-          }(WI, eI(II), QI)));
-        return -1 === gI ? null : eI(gI)
+            return Ys
+          }(Gs, 4, ss, (ss => 1 === Gs[ss + 3]), (ss => {
+            const fs = Ys(ss);
+            return Qd(fs, xs) || this.foreseen.has(fs.join()) || ds(fs)
+          }), (ss => function(ss, ds, xs) {
+            return (ds[0] + .5 - ss[0]) ** 2 + (ds[1] + .5 - ss[1]) ** 2 + (ds[2] + .5 - ss[2]) ** 2 <= xs ** 2
+          }(fs, Ys(ss), Bs)));
+        return -1 === Xs ? null : Ys(Xs)
       }
     }
 
-    function us(II) {
-      let [RI, sI, WI] = II;
-      const QI = DR.i.ew / 2;
-      return [Math.floor(RI), Math.floor(sI), Math.floor(WI), Math.floor(RI - QI), Math.floor(RI + QI), Math.floor(sI + DR.i.gw), Math.floor(WI - QI), Math.floor(WI + QI)]
+    function nd(ss) {
+      let [ds, xs, fs] = ss;
+      const Bs = lj.e.uV / 2;
+      return [Math.floor(ds), Math.floor(xs), Math.floor(fs), Math.floor(ds - Bs), Math.floor(ds + Bs), Math.floor(xs + lj.e.gV), Math.floor(fs - Bs), Math.floor(fs + Bs)]
     }
-    class Ns {
-      constructor(II, RI, sI) {
-        this.api = II, this.localPlayerId = RI, this.pickNext = sI, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
+    class Md {
+      constructor(ss, ds, xs) {
+        this.api = ss, this.localPlayerId = ds, this.pickNext = xs, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
       }
-      look(II) {
-        const [RI, , sI] = II.cameraDirection, WI = Math.hypot(RI, sI);
-        WI > .001 && (this.heading = [RI / WI, sI / WI])
+      look(ss) {
+        const [ds, , xs] = ss.cameraDirection, fs = Math.hypot(ds, xs);
+        fs > .001 && (this.heading = [ds / fs, xs / fs])
       }
-      tapped(II, RI, sI) {
-        const WI = Us(this.api, this.localPlayerId),
+      tapped(ss, ds, xs) {
+        const fs = kd(this.api, this.localPlayerId),
           {
-            origin: QI,
-            direction: TI
+            origin: Bs,
+            direction: Gs
           } = this.api.getActionRay(),
-          eI = [...QI],
-          gI = [
-            [eI, [eI[0] + TI[0] * WI, eI[1] + TI[1] * WI, eI[2] + TI[2] * WI]]
+          Ys = [...Bs],
+          Xs = [
+            [Ys, [Ys[0] + Gs[0] * fs, Ys[1] + Gs[1] * fs, Ys[2] + Gs[2] * fs]]
           ];
-        null !== II && gI.push([eI, (0, Vs.e)(II)]), this.tap = {
-          lines: gI,
-          next: RI,
-          ms: sI
+        null !== ss && Xs.push([Ys, (0, zd.e)(ss)]), this.tap = {
+          lines: Xs,
+          next: ds,
+          ms: xs
         }
       }
-      filled(II, RI) {
-        this.tap = null, this.turnFrom(II, RI), this.retry(RI)
+      filled(ss, ds) {
+        this.tap = null, this.turnFrom(ss, ds), this.retry(ds)
       }
-      arrived(II, RI) {
+      arrived(ss, ds) {
         const {
-          tap: sI
+          tap: xs
         } = this;
-        if (null === sI || RI - sI.ms > 1500) return null;
-        const WI = (0, Vs.e)(II);
-        return (0, Vs.f)(sI.next, II) || sI.lines.some((II => {
-          let [RI, sI] = II;
-          return function(II, RI, sI) {
-            const WI = [sI[0] - RI[0], sI[1] - RI[1], sI[2] - RI[2]],
-              QI = [II[0] - RI[0], II[1] - RI[1], II[2] - RI[2]],
-              TI = WI[0] ** 2 + WI[1] ** 2 + WI[2] ** 2,
-              eI = 0 === TI ? 0 : Math.min(1, Math.max(0, (QI[0] * WI[0] + QI[1] * WI[1] + QI[2] * WI[2]) / TI));
-            return Math.hypot(QI[0] - WI[0] * eI, QI[1] - WI[1] * eI, QI[2] - WI[2] * eI)
-          }(WI, RI, sI) <= .9
-        })) ? (this.tap = null, this.turnFrom(II, RI), sI.ms) : null
+        if (null === xs || ds - xs.ms > 1500) return null;
+        const fs = (0, zd.e)(ss);
+        return (0, zd.h)(xs.next, ss) || xs.lines.some((ss => {
+          let [ds, xs] = ss;
+          return function(ss, ds, xs) {
+            const fs = [xs[0] - ds[0], xs[1] - ds[1], xs[2] - ds[2]],
+              Bs = [ss[0] - ds[0], ss[1] - ds[1], ss[2] - ds[2]],
+              Gs = fs[0] ** 2 + fs[1] ** 2 + fs[2] ** 2,
+              Ys = 0 === Gs ? 0 : Math.min(1, Math.max(0, (Bs[0] * fs[0] + Bs[1] * fs[1] + Bs[2] * fs[2]) / Gs));
+            return Math.hypot(Bs[0] - fs[0] * Ys, Bs[1] - fs[1] * Ys, Bs[2] - fs[2] * Ys)
+          }(fs, ds, xs) <= .9
+        })) ? (this.tap = null, this.turnFrom(ss, ds), xs.ms) : null
       }
-      turnFrom(II, RI) {
+      turnFrom(ss, ds) {
         this.pending = {
-          from: II,
-          ms: RI,
-          turnMs: Math.max(50, Math.min(250, RI - this.lastFillMs))
-        }, this.lastFillMs = RI
+          from: ss,
+          ms: ds,
+          turnMs: Math.max(50, Math.min(250, ds - this.lastFillMs))
+        }, this.lastFillMs = ds
       }
-      retry(II) {
+      retry(ss) {
         const {
-          pending: RI
+          pending: ds
         } = this;
-        if (null === RI) return;
-        if (II - RI.ms > 1500) return void(this.pending = null);
-        const sI = this.pickNext((0, Vs.e)(RI.from), (II => (0, Vs.f)(II, RI.from)));
-        if (null === sI) return;
+        if (null === ds) return;
+        if (ss - ds.ms > 1500) return void(this.pending = null);
+        const xs = this.pickNext((0, zd.e)(ds.from), (ss => (0, zd.h)(ss, ds.from)));
+        if (null === xs) return;
         this.pending = null;
         const {
-          turning: WI
+          turning: fs
         } = this;
-        if (null !== WI && II < WI.endMs && (0, Vs.f)(WI.to, sI)) return;
-        const QI = this.api.getActionRay().origin,
-          TI = [sI[0] + .5 - QI[0], sI[1] + .5 - QI[1], sI[2] + .5 - QI[2]],
-          eI = Math.hypot(TI[0], TI[2]);
-        if (eI < .3) {
-          const II = Math.max(eI, .001);
-          TI[0] = this.heading[0] * II, TI[2] = this.heading[1] * II
+        if (null !== fs && ss < fs.endMs && (0, zd.h)(fs.to, xs)) return;
+        const Bs = this.api.getActionRay().origin,
+          Gs = [xs[0] + .5 - Bs[0], xs[1] + .5 - Bs[1], xs[2] + .5 - Bs[2]],
+          Ys = Math.hypot(Gs[0], Gs[2]);
+        if (Ys < .3) {
+          const ss = Math.max(Ys, .001);
+          Gs[0] = this.heading[0] * ss, Gs[2] = this.heading[1] * ss
         }
-        this.api.turnCamera(TI, RI.turnMs), this.turning = {
-          to: sI,
-          endMs: II + RI.turnMs
+        this.api.turnCamera(Gs, ds.turnMs), this.turning = {
+          to: xs,
+          endMs: ss + ds.turnMs
         }
       }
     }
-    class as {
-      constructor(II, RI, sI, WI) {
-        this.api = II, this.localPlayerId = RI, this.juice = sI, this.tracker = WI, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new BR(II), this.meshes = new tR.k(II), this.outline = new fs(II), this.nextCell = new Gs(II, RI, this.foreseen), this.turn = new Ns(II, RI, ((II, RI) => this.nextCell.pickFrom(II, RI)))
+    class td {
+      constructor(ss, ds, xs, fs) {
+        this.api = ss, this.localPlayerId = ds, this.juice = xs, this.tracker = fs, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new oj(ss), this.meshes = new mj.l(ss), this.outline = new Id(ss), this.nextCell = new Pd(ss, ds, this.foreseen), this.turn = new Md(ss, ds, ((ss, ds) => this.nextCell.pickFrom(ss, ds)))
       }
-      rA(II) {
-        const RI = "active" === II[0] ? `${II[1]}|${II[3]}|${II[4]}|${II[5]}|${II[6]}` : "";
-        if ("active" !== II[0]) "built" === II[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
+      ZE(ss) {
+        const ds = "active" === ss[0] ? `${ss[1]}|${ss[3]}|${ss[4]}|${ss[5]}|${ss[6]}` : "";
+        if ("active" !== ss[0]) "built" === ss[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
         else {
-          const [, , , , , , , sI, WI, QI, TI] = II;
-          RI !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = sI) : sI === this.layerY ? this.burstUnlisted(WI) : sI > this.layerY && this.finishLayer(sI), this.layerY = sI, this.layerCells.has(sI) || this.layerCells.set(sI, WI.filter(os)), this.ghostCells = WI, this.palette = QI, this.occupiedCells = TI
+          const [, , , , , , , xs, fs, Bs, Gs] = ss;
+          ds !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = xs) : xs === this.layerY ? this.burstUnlisted(fs) : xs > this.layerY && this.finishLayer(xs), this.layerY = xs, this.layerCells.has(xs) || this.layerCells.set(xs, fs.filter(hd)), this.ghostCells = fs, this.palette = Bs, this.occupiedCells = Gs
         }
-        RI !== this.blueprint && (this.tracker.show("active" === II[0] && II[2] ? {
-          id: II[1],
-          y: II[4]
-        } : null), this.blueprint = RI, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((II => this.api.blockNameToBlockId(II))), this.chunkWatch.watch([...this.ghostCells.filter(os), ...this.occupiedCells]), this.refresh()
+        ds !== this.blueprint && (this.tracker.show("active" === ss[0] && ss[2] ? {
+          id: ss[1],
+          y: ss[4]
+        } : null), this.blueprint = ds, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((ss => this.api.blockNameToBlockId(ss))), this.chunkWatch.watch([...this.ghostCells.filter(hd), ...this.occupiedCells]), this.refresh()
       }
-      finishLayer(II) {
-        this.burstUnlisted([]), II > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = II)
+      finishLayer(ss) {
+        this.burstUnlisted([]), ss > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = ss)
       }
-      nA() {
+      zE() {
         if (this.chunkWatch.changed()) return void this.refresh();
-        const II = performance.now();
-        let RI = !1;
-        for (const [WI, QI] of this.foreseen) {
-          var sI;
-          if (II - QI > 1e3) this.foreseen.delete(WI), RI = !0, (null === (sI = this.lastFilled) || void 0 === sI ? void 0 : sI.join()) === WI && (this.lastFilled = this.lastSeenFilled)
-        }(RI || this.nextCell.playerMoved()) && this.showNext()
+        const ss = performance.now();
+        let ds = !1;
+        for (const [fs, Bs] of this.foreseen) {
+          var xs;
+          if (ss - Bs > 1e3) this.foreseen.delete(fs), ds = !0, (null === (xs = this.lastFilled) || void 0 === xs ? void 0 : xs.join()) === fs && (this.lastFilled = this.lastSeenFilled)
+        }(ds || this.nextCell.playerMoved()) && this.showNext()
       }
       dispose() {
         this.meshes.dispose(), this.outline.dispose()
       }
-      burstUnlisted(II) {
-        const RI = new Set;
-        for (let QI = 0; QI < II.length; QI += 4) RI.add(`${II[QI]},${II[QI+1]},${II[QI+2]}`);
-        const sI = [],
+      burstUnlisted(ss) {
+        const ds = new Set;
+        for (let Bs = 0; Bs < ss.length; Bs += 4) ds.add(`${ss[Bs]},${ss[Bs+1]},${ss[Bs+2]}`);
+        const xs = [],
           {
-            ghostCells: WI
+            ghostCells: fs
           } = this;
-        for (let QI = 0; QI < WI.length; QI += 4) {
-          const II = `${WI[QI]},${WI[QI+1]},${WI[QI+2]}`;
-          !RI.has(II) && this.open.delete(II) && sI.push(this.filledCell(QI))
+        for (let Bs = 0; Bs < fs.length; Bs += 4) {
+          const ss = `${fs[Bs]},${fs[Bs+1]},${fs[Bs+2]}`;
+          !ds.has(ss) && this.open.delete(ss) && xs.push(this.filledCell(Bs))
         }
-        this.burst(sI)
+        this.burst(xs)
       }
       refresh() {
         const {
-          ghostCells: II,
-          palette: RI,
-          occupiedCells: sI
-        } = this, WI = new tR.g, QI = new Set, TI = [], eI = [];
-        let gI = 0;
-        for (let MI = 0; MI < II.length; MI += 4) {
-          const [sI, OI, lI, AI] = [II[MI], II[MI + 1], II[MI + 2], II[MI + 3]], cI = this.api.getBlockId(sI, OI, lI), zI = `${sI},${OI},${lI}`, JI = CR(this.blockIds[AI], cI);
-          !JI && FR(cI) ? WI.add(sI, OI, lI, mR(RI[AI]), tR.f, (0, VR.h)(RI[AI])) : JI ? this.open.has(zI) && TI.push(this.filledCell(MI)) : WI.add(sI, OI, lI, tR.e, tR.c), JI || gI++, !JI && this.api.isBlockInLoadedChunk(sI, OI, lI) && (QI.add(zI), eI.push(sI, OI, lI, FR(cI) ? 0 : 1))
+          ghostCells: ss,
+          palette: ds,
+          occupiedCells: xs
+        } = this, fs = new mj.k, Bs = new Set, Gs = [], Ys = [];
+        let Xs = 0;
+        for (let rs = 0; rs < ss.length; rs += 4) {
+          const [xs, Es, qs, Ns] = [ss[rs], ss[rs + 1], ss[rs + 2], ss[rs + 3]], Ks = this.api.getBlockId(xs, Es, qs), ws = `${xs},${Es},${qs}`, Ls = Zj(this.blockIds[Ns], Ks);
+          !Ls && Cj(Ks) ? fs.add(xs, Es, qs, zj(ds[Ns]), mj.g, (0, aj.e)(ds[Ns])) : Ls ? this.open.has(ws) && Gs.push(this.filledCell(rs)) : fs.add(xs, Es, qs, mj.d, mj.b), Ls || Xs++, !Ls && this.api.isBlockInLoadedChunk(xs, Es, qs) && (Bs.add(ws), Ys.push(xs, Es, qs, Cj(Ks) ? 0 : 1))
         }
-        this.open = QI, this.nextCell.setCells(eI), this.tracker.update(this.layerY, this.topLayerY, gI);
-        for (let MI = 0; MI < sI.length; MI += 3) {
-          const [II, RI, QI] = [sI[MI], sI[MI + 1], sI[MI + 2]];
-          FR(this.api.getBlockId(II, RI, QI)) || WI.add(II, RI, QI, tR.e, tR.c)
+        this.open = Bs, this.nextCell.setCells(Ys), this.tracker.update(this.layerY, this.topLayerY, Xs);
+        for (let rs = 0; rs < xs.length; rs += 3) {
+          const [ss, ds, Bs] = [xs[rs], xs[rs + 1], xs[rs + 2]];
+          Cj(this.api.getBlockId(ss, ds, Bs)) || fs.add(ss, ds, Bs, mj.d, mj.b)
         }
-        this.meshes.show(WI.toArray()), this.burst(TI), this.showNext(), this.turn.retry(performance.now())
+        this.meshes.show(fs.toArray()), this.burst(Gs), this.showNext(), this.turn.retry(performance.now())
       }
-      burst(II) {
-        const RI = performance.now(),
-          sI = [];
-        for (const [QI, TI, eI] of II) {
-          const II = [QI, TI, eI];
-          this.lastSeenFilled = II, this.foreseen.delete(II.join()) || sI.push(II)
+      burst(ss) {
+        const ds = performance.now(),
+          xs = [];
+        for (const [Bs, Gs, Ys] of ss) {
+          const ss = [Bs, Gs, Ys];
+          this.lastSeenFilled = ss, this.foreseen.delete(ss.join()) || xs.push(ss)
         }
-        const WI = this.isHolding(RI);
-        for (const QI of sI) {
-          if (this.lastFilled = QI, WI && this.pressFilled) {
-            this.turn.filled(QI, RI);
+        const fs = this.isHolding(ds);
+        for (const Bs of xs) {
+          if (this.lastFilled = Bs, fs && this.pressFilled) {
+            this.turn.filled(Bs, ds);
             continue
           }
-          const II = this.turn.arrived(QI, RI);
-          if (null !== II) {
-            this.pressFilled = WI;
-            for (const [RI, sI] of this.foreseen) sI <= II && this.foreseen.delete(RI)
+          const ss = this.turn.arrived(Bs, ds);
+          if (null !== ss) {
+            this.pressFilled = fs;
+            for (const [ds, xs] of this.foreseen) xs <= ss && this.foreseen.delete(ds)
           }
         }
-        this.juice.filled(II)
+        this.juice.filled(ss)
       }
       showNext() {
-        var II;
-        this.outline.show(null !== (II = this.aimed) && void 0 !== II ? II : this.nextCell.qz(this.lastFilled))
+        var ss;
+        this.outline.show(null !== (ss = this.aimed) && void 0 !== ss ? ss : this.nextCell.RN(this.lastFilled))
       }
-      afterRender(II) {
-        var RI;
-        this.turn.look(II);
-        const sI = this.api.getTargetedBlock();
-        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === sI ? null : sI.position), this.outline.show(null !== (RI = this.aimed) && void 0 !== RI ? RI : this.nextCell.get())
+      afterRender(ss) {
+        var ds;
+        this.turn.look(ss);
+        const xs = this.api.getTargetedBlock();
+        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === xs ? null : xs.position), this.outline.show(null !== (ds = this.aimed) && void 0 !== ds ? ds : this.nextCell.get())
       }
-      isHolding(II) {
-        return null !== this.altMs && II - this.altMs <= 500
+      isHolding(ss) {
+        return null !== this.altMs && ss - this.altMs <= 500
       }
-      attemptAltAction(II) {
-        const RI = performance.now();
-        if (this.isHolding(RI) || (this.pressFilled = !1), this.altMs = RI, this.pressFilled) return "preventPlacement";
-        const sI = this.findAimed(II);
-        if (null !== sI) return this.foreseen.set(sI.join(), RI), this.lastFilled = sI, this.aimed = null, this.showNext(), this.turn.filled(sI, RI), this.pressFilled = !0, "preventPlacement";
+      attemptAltAction(ss) {
+        const ds = performance.now();
+        if (this.isHolding(ds) || (this.pressFilled = !1), this.altMs = ds, this.pressFilled) return "preventPlacement";
+        const xs = this.findAimed(ss);
+        if (null !== xs) return this.foreseen.set(xs.join(), ds), this.lastFilled = xs, this.aimed = null, this.showNext(), this.turn.filled(xs, ds), this.pressFilled = !0, "preventPlacement";
         {
-          const sI = this.nextCell.get();
-          null !== sI && this.turn.tapped(II, sI, RI)
+          const xs = this.nextCell.get();
+          null !== xs && this.turn.tapped(ss, xs, ds)
         }
       }
       holdPressOnEntity() {
-        const II = performance.now();
-        this.pressFilled && this.isHolding(II) && (this.altMs = II)
+        const ss = performance.now();
+        this.pressFilled && this.isHolding(ss) && (this.altMs = ss)
       }
-      findAimed(II) {
-        return function(II, RI, sI, WI, QI, TI, eI) {
-          const gI = II.VQI(RI),
-            MI = null === gI || null === II.blockNameToBlockId(gI.name, !0) ? null : gI.name,
-            OI = II.getPositionView(RI),
+      findAimed(ss) {
+        return function(ss, ds, xs, fs, Bs, Gs, Ys) {
+          const Xs = ss.dBs(ds),
+            rs = null === Xs || null === ss.blockNameToBlockId(Xs.name, !0) ? null : Xs.name,
+            Es = ss.getPositionView(ds),
             {
-              origin: lI,
-              direction: AI
-            } = II.getActionRay(),
-            cI = is(WI, {
-              from: lI,
-              dir: AI,
-              reach: Us(II, RI),
-              solid: sI
-            }, (RI => {
-              const sI = [WI[RI], WI[RI + 1], WI[RI + 2]];
-              return !CR(QI[WI[RI + 3]], II.getBlockId(...sI)) && !eI.has(sI.join()) && II.isBlockInLoadedChunk(...sI) && !Ys(sI, OI)
-            }), (II => null === MI || MI === iR(QI[WI[II + 3]])), (II => null !== TI && WI[II] === TI[0] && WI[II + 1] === TI[1] && WI[II + 2] === TI[2]));
-          return -1 === cI ? null : [WI[cI], WI[cI + 1], WI[cI + 2]]
-        }(this.api, this.localPlayerId, II, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
+              origin: qs,
+              direction: Ns
+            } = ss.getActionRay(),
+            Ks = Cd(fs, {
+              from: qs,
+              dir: Ns,
+              reach: kd(ss, ds),
+              solid: xs
+            }, (ds => {
+              const xs = [fs[ds], fs[ds + 1], fs[ds + 2]];
+              return !Zj(Bs[fs[ds + 3]], ss.getBlockId(...xs)) && !Ys.has(xs.join()) && ss.isBlockInLoadedChunk(...xs) && !Qd(xs, Es)
+            }), (ss => null === rs || rs === Aj(Bs[fs[ss + 3]])), (ss => null !== Gs && fs[ss] === Gs[0] && fs[ss + 1] === Gs[1] && fs[ss + 2] === Gs[2]));
+          return -1 === Ks ? null : [fs[Ks], fs[Ks + 1], fs[Ks + 2]]
+        }(this.api, this.localPlayerId, ss, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
       }
       endPress() {
         this.altMs = null, this.pressFilled = !1
       }
-      filledCell(II) {
+      filledCell(ss) {
         const {
-          ghostCells: RI
-        } = this, [sI, WI, QI] = mR(this.palette[RI[II + 3]]);
-        return [RI[II], RI[II + 1], RI[II + 2], sI, WI, QI]
+          ghostCells: ds
+        } = this, [xs, fs, Bs] = zj(this.palette[ds[ss + 3]]);
+        return [ds[ss], ds[ss + 1], ds[ss + 2], xs, fs, Bs]
       }
     }
 
-    function os(II, RI) {
-      return RI % 4 !== 3
+    function hd(ss, ds) {
+      return ds % 4 !== 3
     }
-    class Ps {
-      constructor(II) {
-        this.api = II, this.sent = !1
+    class Dd {
+      constructor(ss) {
+        this.api = ss, this.sent = !1
       }
-      nA() {
-        this.sent || gI.b.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
+      zE() {
+        this.sent || Xs.c.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
       }
     }
-    var ys = sI(3432),
-      hs = sI(42371);
+    var sx = xs(3409),
+      jx = xs(42476);
 
-    function IW(II, RI, sI) {
-      const WI = [255 * II, 255 * RI, 255 * sI],
-        [QI, TI, eI] = WI.map((II => II + .4 * (255 - II)));
+    function dx(ss, ds, xs) {
+      const fs = [255 * ss, 255 * ds, 255 * xs],
+        [Bs, Gs, Ys] = fs.map((ss => ss + .4 * (255 - ss)));
       return {
         texture: "square_particle",
         capacity: 48,
-        minLifeTime: .3 / hs.c,
-        maxLifeTime: .55 / hs.c,
+        minLifeTime: .3 / jx.b,
+        maxLifeTime: .55 / jx.b,
         minSize: .07,
         maxSize: .14,
         minEmitPower: 1,
         maxEmitPower: 1,
         emitRate: 0,
-        gravity: [0, -14 * hs.c * hs.c, 0],
+        gravity: [0, -14 * jx.b * jx.b, 0],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [...WI, 1],
-          maxColor: [QI, TI, eI, 1]
+          minColor: [...fs, 1],
+          maxColor: [Bs, Gs, Ys, 1]
         }, {
           timeFraction: 1,
-          minColor: [...WI, 0],
-          maxColor: [QI, TI, eI, 0]
+          minColor: [...fs, 0],
+          maxColor: [Bs, Gs, Ys, 0]
         }],
-        blendMode: ys.i.Standard
+        blendMode: sx.f.Standard
       }
     }
-    const RW = {
+    const xx = {
       texture: "glint",
       mipmaps: !1,
       capacity: 96,
-      minLifeTime: .5 / hs.c,
-      maxLifeTime: .9 / hs.c,
+      minLifeTime: .5 / jx.b,
+      maxLifeTime: .9 / jx.b,
       minSize: .15,
       maxSize: .3,
       minEmitPower: 1,
       maxEmitPower: 1,
       emitRate: 0,
-      gravity: [0, 2 * hs.c * hs.c, 0],
+      gravity: [0, 2 * jx.b * jx.b, 0],
       colorGradients: [{
         timeFraction: 0,
         minColor: [255, 224, 97, 1],
@@ -3068,112 +3068,112 @@ export const modules = {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }],
-      blendMode: ys.i.OneOne
+      blendMode: sx.f.OneOne
     };
-    class sW {
-      constructor(II, RI) {
-        this.api = II, this.localPlayerId = RI, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
+    class fx {
+      constructor(ss, ds) {
+        this.api = ss, this.localPlayerId = ds, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
       }
-      filled(II) {
+      filled(ss) {
         if (this.api.particlesEnabled())
-          for (const [RI, sI, WI, QI, TI, eI] of II.slice(0, 3)) {
-            const II = `${QI},${TI},${eI}`;
-            let gI = this.chips.get(II);
-            void 0 === gI && (gI = this.api.createParticles(IW(QI, TI, eI), {
-              pos: [RI + .5, sI + .5, WI + .5]
-            }), this.chips.set(II, gI));
-            for (let RI = 0; RI < 8; RI++) this.setPoint(RI, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
-            gI.emitPoints([RI + .5, sI + .5, WI + .5], this.points, 8)
+          for (const [ds, xs, fs, Bs, Gs, Ys] of ss.slice(0, 3)) {
+            const ss = `${Bs},${Gs},${Ys}`;
+            let Xs = this.chips.get(ss);
+            void 0 === Xs && (Xs = this.api.createParticles(dx(Bs, Gs, Ys), {
+              pos: [ds + .5, xs + .5, fs + .5]
+            }), this.chips.set(ss, Xs));
+            for (let ds = 0; ds < 8; ds++) this.setPoint(ds, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
+            Xs.emitPoints([ds + .5, xs + .5, fs + .5], this.points, 8)
           }
       }
-      layerDone(II) {
+      layerDone(ss) {
         this.api.playSound(this.localPlayerId, "magicAccent2", .7, 1.1);
-        const RI = II.length / 3;
-        if (0 === RI || !this.api.particlesEnabled()) return;
-        const sI = Math.min(RI, 48),
-          [WI, QI, TI] = [II[0] + .5, II[1] + 1, II[2] + .5];
-        let eI = 0;
-        for (let gI = 0; gI < sI; gI++) {
-          const MI = 3 * Math.floor(gI * RI / sI);
-          for (let RI = 0; RI < 2; RI++) this.setPoint(eI++, II[MI] + Math.random() - WI, II[MI + 1] + 1 - QI, II[MI + 2] + Math.random() - TI, .6 + .8 * Math.random())
+        const ds = ss.length / 3;
+        if (0 === ds || !this.api.particlesEnabled()) return;
+        const xs = Math.min(ds, 48),
+          [fs, Bs, Gs] = [ss[0] + .5, ss[1] + 1, ss[2] + .5];
+        let Ys = 0;
+        for (let Xs = 0; Xs < xs; Xs++) {
+          const rs = 3 * Math.floor(Xs * ds / xs);
+          for (let ds = 0; ds < 2; ds++) this.setPoint(Ys++, ss[rs] + Math.random() - fs, ss[rs + 1] + 1 - Bs, ss[rs + 2] + Math.random() - Gs, .6 + .8 * Math.random())
         }
-        this.sparkles ??= this.api.createParticles(RW, {
-          pos: [WI, QI, TI]
-        }), this.sparkles.emitPoints([WI, QI, TI], this.points, eI)
+        this.sparkles ??= this.api.createParticles(xx, {
+          pos: [fs, Bs, Gs]
+        }), this.sparkles.emitPoints([fs, Bs, Gs], this.points, Ys)
       }
       dispose() {
-        var II;
-        for (const RI of this.chips.values()) RI.stop();
-        this.chips.clear(), null === (II = this.sparkles) || void 0 === II || II.stop(), this.sparkles = null
+        var ss;
+        for (const ds of this.chips.values()) ds.stop();
+        this.chips.clear(), null === (ss = this.sparkles) || void 0 === ss || ss.stop(), this.sparkles = null
       }
-      setPoint(II, RI, sI, WI, QI) {
-        const TI = 4 * II;
-        this.points[TI] = RI, this.points[TI + 1] = sI, this.points[TI + 2] = WI, this.points[TI + 3] = QI
+      setPoint(ss, ds, xs, fs, Bs) {
+        const Gs = 4 * ss;
+        this.points[Gs] = ds, this.points[Gs + 1] = xs, this.points[Gs + 2] = fs, this.points[Gs + 3] = Bs
       }
     }
-    const WW = "SpecialAction1",
-      QW = "KeyY",
-      TW = "KeyX";
+    const Jx = "SpecialAction1",
+      Bx = "KeyY",
+      Gx = "KeyX";
 
-    function eW(II) {
+    function Yx(ss) {
       let {
-        placement: RI
-      } = II;
-      const sI = (0, MI.i)(uR, RI.getView()),
+        placement: ds
+      } = ss;
+      const xs = (0, rs.f)(nj, ds.getView()),
         {
-          t: WI
-        } = (0, lI.H)(),
+          t: fs
+        } = (0, qs.I)(),
         {
-          isTouchScreen: QI
-        } = (0, gI.n)(["isTouchScreen"]),
-        eI = (0, TI.useContext)(SI),
-        AI = null !== sI,
-        JI = AI && !sI.blocked && !sI.waiting;
-      if ((0, kI.c)((II => AI && !II.repeat && !(0, bI.isTypingInInput)() && !(0, zI.k)() && !QI), (II => {
-          const sI = function(II, RI, sI) {
-            if (II === TW) return RI.stop;
-            if (II === QW) return sI ? RI.build : MW;
-            return OI.w[WW].includes(II) ? RI.rotate : null
-          }(II.code, RI, JI);
-          null !== sI && (II.stopPropagation(), sI())
-        })), !AI) return null;
-      let XI = QI ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
-      return sI.blocked ? XI = "plotsGame:placementOffPlot" : sI.toClear > 0 ? XI = "plotsGame:placementClear" : "placeSpot" !== eI.hint && "placeBuild" !== eI.hint || (XI = null), (0, FI.jsx)(qI.d, {
+          isTouchScreen: Bs
+        } = (0, Xs.o)(["isTouchScreen"]),
+        Ys = (0, Gs.useContext)(es),
+        Ns = null !== xs,
+        Ls = Ns && !xs.blocked && !xs.waiting;
+      if ((0, ps.d)((ss => Ns && !ss.repeat && !(0, us.isTypingInInput)() && !(0, ws.s)() && !Bs), (ss => {
+          const xs = function(ss, ds, xs) {
+            if (ss === Gx) return ds.stop;
+            if (ss === Bx) return xs ? ds.build : rx;
+            return Es.v[Jx].includes(ss) ? ds.rotate : null
+          }(ss.code, ds, Ls);
+          null !== xs && (ss.stopPropagation(), xs())
+        })), !Ns) return null;
+      let Fs = Bs ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
+      return xs.blocked ? Fs = "plotsGame:placementOffPlot" : xs.toClear > 0 ? Fs = "plotsGame:placementClear" : "placeSpot" !== Ys.hint && "placeBuild" !== Ys.hint || (Fs = null), (0, Cs.jsx)(Vs.h, {
         placement: "bottom",
-        children: (0, FI.jsxs)("div", {
-          ref: eI.placementCardRef,
+        children: (0, Cs.jsxs)("div", {
+          ref: Ys.placementCardRef,
           className: "PlotsPlacementCard",
-          children: [(0, FI.jsx)("div", {
+          children: [(0, Cs.jsx)("div", {
             className: "PlotsPlacementCardTitle SmallTextBold",
-            children: WI(rI(sI.id).displayName.translationKey)
-          }), null !== XI && (0, FI.jsx)("div", {
-            className: cI()("PlotsPlacementCardHint SmallTextLight", {
-              Nudge: sI.refusals > 0
+            children: fs(cs(xs.id).displayName.translationKey)
+          }), null !== Fs && (0, Cs.jsx)("div", {
+            className: Ks()("PlotsPlacementCardHint SmallTextLight", {
+              Nudge: xs.refusals > 0
             }),
-            children: WI(XI)
-          }, sI.refusals), (0, FI.jsxs)("div", {
+            children: fs(Fs)
+          }, xs.refusals), (0, Cs.jsxs)("div", {
             className: "PlotsPlacementCardButtons",
-            children: [(0, FI.jsxs)(ls.g, {
-              onClick: RI.rotate,
-              children: [(0, FI.jsx)(gW, {
-                noaAction: WW
-              }), WI("plotsGame:placementRotate")]
-            }), (0, FI.jsxs)(ls.R, {
-              onClick: RI.stop,
-              children: [(0, FI.jsx)(gW, {
-                keyCode: TW
-              }), WI("general:cancel")]
-            }), (0, FI.jsx)("span", {
-              ref: eI.buildRef,
-              className: cI()("PlotsPlacementBuild", {
-                Pulse: "placeBuild" === eI.hint && JI && QI
+            children: [(0, Cs.jsxs)(qd.e, {
+              onClick: ds.rotate,
+              children: [(0, Cs.jsx)(Xx, {
+                noaAction: Jx
+              }), fs("plotsGame:placementRotate")]
+            }), (0, Cs.jsxs)(qd.Q, {
+              onClick: ds.stop,
+              children: [(0, Cs.jsx)(Xx, {
+                keyCode: Gx
+              }), fs("general:cancel")]
+            }), (0, Cs.jsx)("span", {
+              ref: Ys.buildRef,
+              className: Ks()("PlotsPlacementBuild", {
+                Pulse: "placeBuild" === Ys.hint && Ls && Bs
               }),
-              children: (0, FI.jsxs)(ls.s, {
-                disabled: !JI,
-                onClick: RI.build,
-                children: [(0, FI.jsx)(gW, {
-                  keyCode: QW
-                }), WI("plotsGame:placementBuild")]
+              children: (0, Cs.jsxs)(qd.l, {
+                disabled: !Ls,
+                onClick: ds.build,
+                children: [(0, Cs.jsx)(Xx, {
+                  keyCode: Bx
+                }), fs("plotsGame:placementBuild")]
               })
             })]
           })]
@@ -3181,494 +3181,494 @@ export const modules = {
       })
     }
 
-    function gW(II) {
-      return (0, FI.jsx)(EI.e, {
+    function Xx(ss) {
+      return (0, Cs.jsx)(Os.d, {
         className: "PlotsPlacementKey",
-        ...II
+        ...ss
       })
     }
 
-    function MW() {}
-    var OW = sI(3742),
-      lW = sI(36787),
-      AW = sI(2488),
-      cW = sI(1535);
-    const zW = {
+    function rx() {}
+    var Ex = xs(3745),
+      qx = xs(36875),
+      Nx = xs(2421),
+      Kx = xs(1492);
+    const wx = {
       own: "crown",
       shared: "user-group",
       other: "house"
     };
 
-    function JW(II) {
+    function Lx(ss) {
       let {
-        hud: RI
-      } = II;
-      const sI = (0, MI.i)(RR, RI.getPlot()),
-        [WI, QI] = (0, TI.useState)(null),
-        eI = (0, lW.j)(WI);
-      if ("none" === sI[0]) return null;
-      const [, gI, OI, lI, AI, zI] = sI;
-      return (0, FI.jsx)("div", {
-        className: cI()("PlotsPlotBannerContainer", {
-          Below: eI
+        hud: ds
+      } = ss;
+      const xs = (0, rs.f)(xj, ds.getPlot()),
+        [fs, Bs] = (0, Gs.useState)(null),
+        Ys = (0, qx.o)(fs);
+      if ("none" === xs[0]) return null;
+      const [, Xs, Es, qs, Ns, ws] = xs;
+      return (0, Cs.jsx)("div", {
+        className: Ks()("PlotsPlotBannerContainer", {
+          Below: Ys
         }),
-        children: (0, FI.jsx)(qW, {
-          plotX: gI,
-          plotZ: OI,
-          ownerName: lI,
-          ownerId: AI,
-          relation: zI,
-          plaqueRef: QI
-        }, `${gI},${OI}`)
+        children: (0, Cs.jsx)(Vx, {
+          plotX: Xs,
+          plotZ: Es,
+          ownerName: qs,
+          ownerId: Ns,
+          relation: ws,
+          plaqueRef: Bs
+        }, `${Xs},${Es}`)
       })
     }
 
-    function qW(II) {
-      var RI, sI;
+    function Vx(ss) {
+      var ds, xs;
       let {
-        plotX: WI,
-        plotZ: QI,
-        ownerName: TI,
-        ownerId: eI,
-        relation: gI,
-        plaqueRef: MI
-      } = II;
+        plotX: fs,
+        plotZ: Bs,
+        ownerName: Gs,
+        ownerId: Ys,
+        relation: Xs,
+        plaqueRef: rs
+      } = ss;
       const {
-        t: OI
-      } = (0, lI.H)(), AI = (0, AW.g)("hiddenPlayerNames"), zI = (0, AW.g)("players"), JI = null === eI ? null : null !== (RI = null === (sI = zI.byId[eI]) || void 0 === sI ? void 0 : sI.cosmetics) && void 0 !== RI ? RI : null, qI = OI("plotsGame:plotBannerCoords", {
-        x: WI,
-        z: QI
-      }), wI = "own" === gI || null !== TI;
-      return (0, FI.jsxs)("div", {
-        ref: MI,
-        className: cI()("PlotsPlotBanner", {
-          Own: "own" === gI,
-          Shared: "shared" === gI
+        t: Es
+      } = (0, qs.I)(), Ns = (0, Nx.j)("hiddenPlayerNames"), ws = (0, Nx.j)("players"), Ls = null === Ys ? null : null !== (ds = null === (xs = ws.byId[Ys]) || void 0 === xs ? void 0 : xs.cosmetics) && void 0 !== ds ? ds : null, Vs = Es("plotsGame:plotBannerCoords", {
+        x: fs,
+        z: Bs
+      }), is = "own" === Xs || null !== Gs;
+      return (0, Cs.jsxs)("div", {
+        ref: rs,
+        className: Ks()("PlotsPlotBanner", {
+          Own: "own" === Xs,
+          Shared: "shared" === Xs
         }),
         role: "status",
-        children: [(0, FI.jsxs)("span", {
-          className: cI()("PlotsPlotBannerSeal", {
-            Face: null !== JI
+        children: [(0, Cs.jsxs)("span", {
+          className: Ks()("PlotsPlotBannerSeal", {
+            Face: null !== Ls
           }),
-          children: [null !== JI && (0, FI.jsx)(OW.d, {
-            cosmetics: JI
-          }), null === JI && (0, FI.jsx)(XI.b, {
-            name: zW[gI]
+          children: [null !== Ls && (0, Cs.jsx)(Ex.e, {
+            cosmetics: Ls
+          }), null === Ls && (0, Cs.jsx)(Fs.e, {
+            name: wx[Xs]
           })]
-        }), (0, FI.jsxs)("div", {
+        }), (0, Cs.jsxs)("div", {
           className: "PlotsPlotBannerText",
-          children: [(0, FI.jsxs)("div", {
+          children: [(0, Cs.jsxs)("div", {
             className: "PlotsPlotBannerTitle SmallTextBold",
-            children: ["own" === gI && OI("plotsGame:plotBannerYours"), "own" !== gI && null !== TI && OI("plotsGame:plotBannerOwner", {
-              name: (0, cW.e)(TI, AI)
-            }), !wI && qI]
-          }), wI && (0, FI.jsxs)("div", {
+            children: ["own" === Xs && Es("plotsGame:plotBannerYours"), "own" !== Xs && null !== Gs && Es("plotsGame:plotBannerOwner", {
+              name: (0, Kx.e)(Gs, Ns)
+            }), !is && Vs]
+          }), is && (0, Cs.jsxs)("div", {
             className: "PlotsPlotBannerCoords SmallTextLight",
-            children: [qI, "shared" === gI && (0, FI.jsx)("span", {
+            children: [Vs, "shared" === Xs && (0, Cs.jsx)("span", {
               className: "PlotsPlotBannerBadge",
-              children: OI("plotsGame:plotBannerShared")
+              children: Es("plotsGame:plotBannerShared")
             })]
           })]
         })]
       })
     }
-    const XW = function(II, RI, sI, WI) {
+    const Fx = function(ss, ds, xs, fs) {
       let {
-        localPlayerId: QI
-      } = WI;
-      const gI = new QR;
-      let MI = null,
-        OI = null,
-        lI = null,
-        AI = null,
-        cI = null,
-        zI = null;
-      const JI = [];
+        localPlayerId: Bs
+      } = fs;
+      const Xs = new Bj;
+      let rs = null,
+        Es = null,
+        qs = null,
+        Ns = null,
+        Ks = null,
+        ws = null;
+      const Ls = [];
       return {
-        onCreate: II => {
-          MI = new sW(II, QI);
-          const RI = new IR;
-          OI = new as(II, QI, MI, RI), lI = new aR(II, QI), AI = new CI(II, lI), cI = new Os(II, QI, OI.nextCell), zI = new Ps(II), JI.push((0, eI.N)((0, TI.createElement)(es, {
-            hud: gI,
-            guide: cI,
-            tracker: RI,
-            placement: lI
-          }, (0, TI.createElement)(JW, {
-            hud: gI
-          }), (0, TI.createElement)(mI, {
-            journal: AI
-          }), (0, TI.createElement)(Rs, {
-            placement: lI
-          }), (0, TI.createElement)(eW, {
-            placement: lI
+        onCreate: ss => {
+          rs = new fx(ss, Bs);
+          const ds = new dj;
+          Es = new td(ss, Bs, rs, ds), qs = new tj(ss, Bs), Ns = new Zs(ss, qs), Ks = new Ed(ss, Bs, Es.nextCell), ws = new Dd(ss), Ls.push((0, Ys.P)((0, Gs.createElement)(Yd, {
+            hud: Xs,
+            guide: Ks,
+            tracker: ds,
+            placement: qs
+          }, (0, Gs.createElement)(Lx, {
+            hud: Xs
+          }), (0, Gs.createElement)(zs, {
+            journal: Ns
+          }), (0, Gs.createElement)(xd, {
+            placement: qs
+          }), (0, Gs.createElement)(Yx, {
+            placement: qs
           })), {
-            content: (0, TI.createElement)(Fs, {
-              journal: AI,
-              hud: gI,
-              guide: cI
+            content: (0, Gs.createElement)(Zd, {
+              journal: Ns,
+              hud: Xs,
+              guide: Ks
             })
           }))
         },
-        nA: () => {
-          zI.nA(), OI.nA(), lI.nA(), AI.nA()
+        zE: () => {
+          ws.zE(), Es.zE(), qs.zE(), Ns.zE()
         },
-        onPlayerAttemptAltAction: (II, RI, sI, WI, QI, TI) => {
-          if (null !== TI) return void OI.holdPressOnEntity();
-          const eI = void 0 === RI ? null : [RI, sI, WI];
-          return OI.attemptAltAction(eI)
+        onPlayerAttemptAltAction: (ss, ds, xs, fs, Bs, Gs) => {
+          if (null !== Gs) return void Es.holdPressOnEntity();
+          const Ys = void 0 === ds ? null : [ds, xs, fs];
+          return Es.attemptAltAction(Ys)
         },
         onPlayerClickUp: () => {
-          OI.endPress()
+          Es.endPress()
         },
-        onAfterRender: (II, RI) => {
-          lI.afterRender(RI), OI.afterRender(RI), cI.afterRender(RI)
+        onAfterRender: (ss, ds) => {
+          qs.afterRender(ds), Es.afterRender(ds), Ks.afterRender(ds)
         },
         onClose: () => {
-          for (const II of JI) II();
-          MI.dispose(), OI.dispose(), lI.dispose(), MI = null, OI = null, lI = null, AI = null, cI = null, zI = null
+          for (const ss of Ls) ss();
+          rs.dispose(), Es.dispose(), qs.dispose(), rs = null, Es = null, qs = null, Ns = null, Ks = null, ws = null
         },
-        onReceivedMessageFromServer: (II, RI) => {
-          if ("plotsPlot" === II) gI.receivePlot(RI);
-          else if ("plotsBlueprint" === II) {
-            const II = RI;
-            OI.rA(II), lI.rA(II)
-          } else "plotsJournal" === II ? AI.rA(RI) : "plotsJournalOpen" === II ? AI.openFromServer(RI) : "plotsPreviewEnd" === II ? lI.endFromServer() : "plotsGuide" === II ? gI.receiveGuide(RI) : "plotsGuideDone" === II && gI.receiveGuideDone()
+        onReceivedMessageFromServer: (ss, ds) => {
+          if ("plotsPlot" === ss) Xs.receivePlot(ds);
+          else if ("plotsBlueprint" === ss) {
+            const ss = ds;
+            Es.ZE(ss), qs.ZE(ss)
+          } else "plotsJournal" === ss ? Ns.ZE(ds) : "plotsJournalOpen" === ss ? Ns.openFromServer(ds) : "plotsPreviewEnd" === ss ? qs.endFromServer() : "plotsGuide" === ss ? Xs.receiveGuide(ds) : "plotsGuideDone" === ss && Xs.receiveGuideDone()
         }
       }
     }
   },
-  41696: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => gI
+  41776: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Xs
     });
-    var WI = sI(41687);
-    const QI = 5,
-      TI = [0, 0, 0],
-      eI = {
+    var fs = xs(41767);
+    const Bs = 5,
+      Gs = [0, 0, 0],
+      Ys = {
         x: 0,
         y: 0,
         distSq: 0
       };
 
-    function gI(II, RI, sI, gI, MI, OI) {
-      let [lI, AI, cI] = gI;
-      const zI = (lI + .5 - sI[0]) ** 2 + (AI - sI[1]) ** 2 + (cI + .5 - sI[2]) ** 2;
-      let JI = null;
-      zI <= OI ** 2 && (TI[0] = lI + .5, TI[1] = AI + MI, TI[2] = cI + .5, JI = RI.projectWorldPosToViewport(TI));
-      const qI = null !== JI && JI.x > -QI && JI.x < 100 + QI && JI.y > -QI && JI.y < 100 + QI;
-      return (0, WI.d)(II, !qI), qI ? (eI.x = JI.x, eI.y = JI.y, eI.distSq = zI, eI) : null
+    function Xs(ss, ds, xs, Xs, rs, Es) {
+      let [qs, Ns, Ks] = Xs;
+      const ws = (qs + .5 - xs[0]) ** 2 + (Ns - xs[1]) ** 2 + (Ks + .5 - xs[2]) ** 2;
+      let Ls = null;
+      ws <= Es ** 2 && (Gs[0] = qs + .5, Gs[1] = Ns + rs, Gs[2] = Ks + .5, Ls = ds.projectWorldPosToViewport(Gs));
+      const Vs = null !== Ls && Ls.x > -Bs && Ls.x < 100 + Bs && Ls.y > -Bs && Ls.y < 100 + Bs;
+      return (0, fs.g)(ss, !Vs), Vs ? (Ys.x = Ls.x, Ys.y = Ls.y, Ys.distSq = ws, Ys) : null
     }
   },
-  42371: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => WI,
-      d: () => TI
+  42476: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => fs,
+      e: () => Gs
     });
-    const WI = 1 / .6,
-      QI = {
+    const fs = 1 / .6,
+      Bs = {
         kind: "smokePuff"
       };
-    class TI {
-      constructor(II, RI, sI) {
-        this.style = II, this.capacity = RI, this.half = sI, this.particles = null, this.lastFrame = -1
+    class Gs {
+      constructor(ss, ds, xs) {
+        this.style = ss, this.capacity = ds, this.half = xs, this.particles = null, this.lastFrame = -1
       }
-      emit(II, RI, sI) {
-        let TI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        return sI !== this.lastFrame && (this.lastFrame = sI, this.particles || (this.particles = II.createParticles(function(II, RI) {
+      emit(ss, ds, xs) {
+        let Gs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        return xs !== this.lastFrame && (this.lastFrame = xs, this.particles || (this.particles = ss.createParticles(function(ss, ds) {
           const [
-            [sI, TI, eI],
-            [gI, MI, OI]
-          ] = II.colours;
+            [xs, Gs, Ys],
+            [Xs, rs, Es]
+          ] = ss.colours;
           return {
-            texture: II.soft ? QI : "square_particle",
-            capacity: RI,
-            minLifeTime: II.life[0] / WI,
-            maxLifeTime: II.life[1] / WI,
-            minEmitPower: II.power[0] * WI,
-            maxEmitPower: II.power[1] * WI,
-            minSize: II.size[0],
-            maxSize: II.size[1],
+            texture: ss.soft ? Bs : "square_particle",
+            capacity: ds,
+            minLifeTime: ss.life[0] / fs,
+            maxLifeTime: ss.life[1] / fs,
+            minEmitPower: ss.power[0] * fs,
+            maxEmitPower: ss.power[1] * fs,
+            minSize: ss.size[0],
+            maxSize: ss.size[1],
             emitRate: 0,
-            gravity: [0, II.lift * WI * WI, 0],
-            dir1: [-II.spread, 1, -II.spread],
-            dir2: [II.spread, 1, II.spread],
+            gravity: [0, ss.lift * fs * fs, 0],
+            dir1: [-ss.spread, 1, -ss.spread],
+            dir2: [ss.spread, 1, ss.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [sI, TI, eI, II.alpha],
-              maxColor: [gI, MI, OI, II.alpha]
+              minColor: [xs, Gs, Ys, ss.alpha],
+              maxColor: [Xs, rs, Es, ss.alpha]
             }, {
               timeFraction: 1,
-              minColor: [sI, TI, eI, 0],
-              maxColor: [gI, MI, OI, 0]
+              minColor: [xs, Gs, Ys, 0],
+              maxColor: [Xs, rs, Es, 0]
             }],
-            blendMode: II.blendMode
+            blendMode: ss.blendMode
           }
         }(this.style, this.capacity), {
-          pos: RI,
+          pos: ds,
           half: this.half
-        })), this.particles.moveTo(RI, this.half), this.particles.emit(TI), !0)
+        })), this.particles.moveTo(ds, this.half), this.particles.emit(Gs), !0)
       }
       dispose() {
-        var II;
-        null === (II = this.particles) || void 0 === II || II.stop(), this.particles = null
+        var ss;
+        null === (ss = this.particles) || void 0 === ss || ss.stop(), this.particles = null
       }
     }
   },
-  42879: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => eI,
-      g: () => gI,
-      j: () => MI
+  42977: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ys,
+      f: () => Xs,
+      j: () => rs
     });
-    const WI = new Map,
-      QI = [];
+    const fs = new Map,
+      Bs = [];
 
-    function TI() {
-      for (const II of QI) II()
+    function Gs() {
+      for (const ss of Bs) ss()
     }
 
-    function eI(II) {
-      var RI;
-      return WI.set(II, (null !== (RI = WI.get(II)) && void 0 !== RI ? RI : 0) + 1), TI(), () => {
-        const RI = WI.get(II) - 1;
-        0 === RI ? WI.delete(II) : WI.set(II, RI), TI()
+    function Ys(ss) {
+      var ds;
+      return fs.set(ss, (null !== (ds = fs.get(ss)) && void 0 !== ds ? ds : 0) + 1), Gs(), () => {
+        const ds = fs.get(ss) - 1;
+        0 === ds ? fs.delete(ss) : fs.set(ss, ds), Gs()
       }
     }
 
-    function gI() {
-      return [...WI.keys()]
+    function Xs() {
+      return [...fs.keys()]
     }
 
-    function MI(II) {
-      QI.push(II)
+    function rs(ss) {
+      Bs.push(ss)
     }
   },
-  40043: (II, RI, sI) => {
-    sI.d(RI, {
-      A: () => iI,
-      D: () => mI,
-      H: () => CI,
-      K: () => VI,
-      c: () => MI,
-      e: () => dI,
-      h: () => gI,
-      i: () => LI,
-      k: () => KI,
-      n: () => SI,
-      r: () => ZI,
-      s: () => nI,
-      u: () => vI,
-      y: () => FI
+  40070: (ss, ds, xs) => {
+    xs.d(ds, {
+      B: () => zs,
+      C: () => Zs,
+      D: () => as,
+      b: () => rs,
+      c: () => Hs,
+      d: () => Xs,
+      f: () => ys,
+      g: () => Ws,
+      i: () => es,
+      l: () => Ts,
+      p: () => Us,
+      s: () => bs,
+      u: () => Cs,
+      x: () => As
     });
-    var WI = sI(43);
-    const QI = {
+    var fs = xs(31);
+    const Bs = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      TI = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      eI = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      gI = TI.filter((II => "docsButton" !== II)),
-      MI = eI.filter((II => "aiHelperButton" !== II)),
-      OI = "codeEditorTutorials",
-      lI = {
+      Gs = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      Ys = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      Xs = Gs.filter((ss => "docsButton" !== ss)),
+      rs = Ys.filter((ss => "aiHelperButton" !== ss)),
+      Es = "codeEditorTutorials",
+      qs = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      AI = {
+      Ns = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let cI = null,
-      zI = null;
-    const JI = new Set,
-      qI = new Set;
-    let XI = null;
-    const wI = new Set,
-      EI = new Set;
+    let Ks = null,
+      ws = null;
+    const Ls = new Set,
+      Vs = new Set;
+    let Fs = null;
+    const is = new Set,
+      Os = new Set;
 
-    function kI() {
-      EI.forEach((II => {
-        II()
+    function ps() {
+      Os.forEach((ss => {
+        ss()
       }))
     }
 
-    function bI() {
-      if (!cI) {
-        const II = WI.j.getItem(OI);
-        cI = {
+    function us() {
+      if (!Ks) {
+        const ss = fs.i.getItem(Es);
+        Ks = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof II && null !== II ? II : {}
+          ..."object" === typeof ss && null !== ss ? ss : {}
         }
       }
-      return cI
+      return Ks
     }
 
-    function xI(II) {
-      const RI = bI();
-      RI[II] || (cI = {
-        ...RI,
-        [II]: !0
-      }, WI.j.setItem(OI, cI))
+    function gs(ss) {
+      const ds = us();
+      ds[ss] || (Ks = {
+        ...ds,
+        [ss]: !0
+      }, fs.i.setItem(Es, Ks))
     }
 
-    function SI(II) {
-      return "docsOverview" === II ? TI : "aiHelperOverview" === II ? eI : zI ? QI[zI] : []
+    function es(ss) {
+      return "docsOverview" === ss ? Gs : "aiHelperOverview" === ss ? Ys : ws ? Bs[ws] : []
     }
 
-    function HI(II) {
-      return ("worldCodeButton" !== II || !bI().worldCodeIntroShown) && !wI.has(II)
+    function Rs(ss) {
+      return ("worldCodeButton" !== ss || !us().worldCodeIntroShown) && !is.has(ss)
     }
 
-    function pI(II) {
-      var RI;
-      return (null === (RI = XI) || void 0 === RI ? void 0 : RI.name) === II ? XI.stepsDone : JI
+    function Ss(ss) {
+      var ds;
+      return (null === (ds = Fs) || void 0 === ds ? void 0 : ds.name) === ss ? Fs.stepsDone : Ls
     }
 
-    function vI(II, RI) {
-      if (! function(II) {
-          return XI ? XI.name === II : "welcome" === II
-        }(II) || !HI(RI) || pI(II).has(RI)) return !1;
-      if (XI) return !0;
-      const sI = lI[RI];
-      return sI ? !bI()[sI] || qI.has(RI) : !bI()[AI[II]]
+    function bs(ss, ds) {
+      if (! function(ss) {
+          return Fs ? Fs.name === ss : "welcome" === ss
+        }(ss) || !Rs(ds) || Ss(ss).has(ds)) return !1;
+      if (Fs) return !0;
+      const xs = qs[ds];
+      return xs ? !us()[xs] || Vs.has(ds) : !us()[Ns[ss]]
     }
 
-    function KI(II) {
-      var RI;
-      return null !== (RI = SI(II).find((RI => vI(II, RI)))) && void 0 !== RI ? RI : null
+    function Ws(ss) {
+      var ds;
+      return null !== (ds = es(ss).find((ds => bs(ss, ds)))) && void 0 !== ds ? ds : null
     }
 
-    function rI(II) {
-      var RI;
-      xI(AI[II]), (null === (RI = XI) || void 0 === RI ? void 0 : RI.name) === II && (XI = null)
+    function cs(ss) {
+      var ds;
+      gs(Ns[ss]), (null === (ds = Fs) || void 0 === ds ? void 0 : ds.name) === ss && (Fs = null)
     }
 
-    function dI(II) {
-      const RI = (XI ? [XI.name] : ["welcome", "docsOverview"]).find((RI => KI(RI) === II));
-      if (!RI) return;
-      pI(RI).add(II);
-      const sI = lI[II];
-      sI && (xI(sI), XI || qI.add(II)), null === KI(RI) && rI(RI), kI()
+    function Hs(ss) {
+      const ds = (Fs ? [Fs.name] : ["welcome", "docsOverview"]).find((ds => Ws(ds) === ss));
+      if (!ds) return;
+      Ss(ds).add(ss);
+      const xs = qs[ss];
+      xs && (gs(xs), Fs || Vs.add(ss)), null === Ws(ds) && cs(ds), ps()
     }
 
-    function jI(II, RI) {
-      const sI = SI(II),
-        WI = pI(II);
-      for (let QI = sI.indexOf(RI) - 1; QI >= 0; QI--)
-        if (WI.has(sI[QI]) && HI(sI[QI])) return sI[QI];
+    function vs(ss, ds) {
+      const xs = es(ss),
+        fs = Ss(ss);
+      for (let Bs = xs.indexOf(ds) - 1; Bs >= 0; Bs--)
+        if (fs.has(xs[Bs]) && Rs(xs[Bs])) return xs[Bs];
       return null
     }
 
-    function nI(II, RI) {
-      return null !== jI(II, RI)
+    function Us(ss, ds) {
+      return null !== vs(ss, ds)
     }
 
-    function ZI(II, RI) {
-      const sI = jI(II, RI);
-      sI && (pI(II).delete(sI), kI())
+    function Ts(ss, ds) {
+      const xs = vs(ss, ds);
+      xs && (Ss(ss).delete(xs), ps())
     }
 
-    function LI(II) {
-      rI(II), "welcome" === II && SI("welcome").forEach((II => {
-        const RI = lI[II];
-        RI && xI(RI)
-      })), kI()
+    function ys(ss) {
+      cs(ss), "welcome" === ss && es("welcome").forEach((ss => {
+        const ds = qs[ss];
+        ds && gs(ds)
+      })), ps()
     }
 
-    function CI(II) {
-      XI = {
-        name: II,
+    function Zs(ss) {
+      Fs = {
+        name: ss,
         stepsDone: new Set
-      }, kI()
+      }, ps()
     }
 
-    function FI() {
-      (XI || 0 !== JI.size || 0 !== qI.size) && (XI = null, JI.clear(), qI.clear(), kI())
+    function Cs() {
+      (Fs || 0 !== Ls.size || 0 !== Vs.size) && (Fs = null, Ls.clear(), Vs.clear(), ps())
     }
 
-    function iI(II, RI) {
-      const sI = RI ? II : zI === II ? null : zI;
-      sI !== zI && (zI = sI, kI())
+    function As(ss, ds) {
+      const xs = ds ? ss : ws === ss ? null : ws;
+      xs !== ws && (ws = xs, ps())
     }
 
-    function mI(II, RI) {
-      wI.has(II) === RI && (RI ? wI.delete(II) : wI.add(II), kI())
+    function zs(ss, ds) {
+      is.has(ss) === ds && (ds ? is.delete(ss) : is.add(ss), ps())
     }
 
-    function VI(II) {
-      return EI.add(II), () => {
-        EI.delete(II)
+    function as(ss) {
+      return Os.add(ss), () => {
+        Os.delete(ss)
       }
     }
   },
-  41687: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => eI,
-      d: () => TI
+  41767: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ys,
+      g: () => Gs
     });
-    const WI = new WeakMap;
+    const fs = new WeakMap;
 
-    function QI(II) {
-      let RI = WI.get(II);
-      return RI || (RI = {
-        hidden: II.hidden,
+    function Bs(ss) {
+      let ds = fs.get(ss);
+      return ds || (ds = {
+        hidden: ss.hidden,
         x: NaN,
         y: NaN
-      }, WI.set(II, RI)), RI
+      }, fs.set(ss, ds)), ds
     }
 
-    function TI(II, RI) {
-      const sI = QI(II);
-      sI.hidden !== RI && (sI.hidden = RI, II.hidden = RI)
+    function Gs(ss, ds) {
+      const xs = Bs(ss);
+      xs.hidden !== ds && (xs.hidden = ds, ss.hidden = ds)
     }
 
-    function eI(II, RI, sI) {
-      const WI = QI(II);
-      WI.x === RI && WI.y === sI || (WI.x = RI, WI.y = sI, II.style.translate = `${RI}vw ${sI}vh`)
+    function Ys(ss, ds, xs) {
+      const fs = Bs(ss);
+      fs.x === ds && fs.y === xs || (fs.x = ds, fs.y = xs, ss.style.translate = `${ds}vw ${xs}vh`)
     }
   },
-  41612: (II, RI, sI) => {
-    sI.d(RI, {
-      A: () => SI,
-      D: () => HI,
-      G: () => xI,
-      K: () => bI,
-      O: () => cI,
-      R: () => qI,
-      T: () => wI,
-      X: () => QI,
-      e: () => lI,
-      f: () => MI,
-      j: () => kI,
-      m: () => OI,
-      q: () => gI,
-      r: () => eI,
-      u: () => TI,
-      w: () => zI
+  41677: (ss, ds, xs) => {
+    xs.d(ds, {
+      C: () => es,
+      E: () => Rs,
+      F: () => gs,
+      J: () => us,
+      N: () => Ks,
+      R: () => Vs,
+      T: () => is,
+      V: () => Bs,
+      e: () => qs,
+      g: () => rs,
+      k: () => ps,
+      l: () => Es,
+      n: () => Xs,
+      r: () => Ys,
+      u: () => Gs,
+      y: () => ws
     });
-    var WI = sI(11381);
+    var fs = xs(11425);
 
-    function QI(II) {
-      return Math.floor(II).toLocaleString("en-US")
+    function Bs(ss) {
+      return Math.floor(ss).toLocaleString("en-US")
     }
-    const TI = 2e3,
-      eI = .005,
-      gI = .001,
-      MI = 2,
-      OI = "Fluid Tank",
-      lI = "Coolant Mixer",
-      AI = 144;
+    const Gs = 2e3,
+      Ys = .005,
+      Xs = .001,
+      rs = 2,
+      Es = "Fluid Tank",
+      qs = "Coolant Mixer",
+      Ns = 144;
 
-    function cI(II) {
-      const RI = II.split("|")[0];
-      return (0, WI.j)(RI) ? RI === WI.c ? "cryo" : "water" : null
+    function Ks(ss) {
+      const ds = ss.split("|")[0];
+      return (0, fs.n)(ds) ? ds === fs.c ? "cryo" : "water" : null
     }
-    const zI = [
+    const ws = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -3676,43 +3676,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      JI = 63;
+      Ls = 63;
 
-    function qI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const sI = RI ? function(II, RI, sI) {
-        const WI = zI.findIndex((WI => {
-          let [QI, TI, eI] = WI;
-          return QI === II && TI === RI && eI === sI
+    function Vs(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const xs = ds ? function(ss, ds, xs) {
+        const fs = ws.findIndex((fs => {
+          let [Bs, Gs, Ys] = fs;
+          return Bs === ss && Gs === ds && Ys === xs
         }));
-        return WI < 0 ? 0 : 1 << WI
-      }(RI[0], RI[1], RI[2]) : 0;
-      return "maker" === II ? {
-        kind: II,
-        faces: sI
-      } : "user" === II ? {
-        kind: II,
-        faces: JI & ~sI
+        return fs < 0 ? 0 : 1 << fs
+      }(ds[0], ds[1], ds[2]) : 0;
+      return "maker" === ss ? {
+        kind: ss,
+        faces: xs
+      } : "user" === ss ? {
+        kind: ss,
+        faces: Ls & ~xs
       } : {
-        kind: II,
-        faces: JI
+        kind: ss,
+        faces: Ls
       }
     }
 
-    function XI(II) {
-      return "pipe" === II || "tank" === II || "maker" === II
+    function Fs(ss) {
+      return "pipe" === ss || "tank" === ss || "maker" === ss
     }
 
-    function wI(II, RI, sI) {
-      return 0 !== (II.faces & 1 << sI) && 0 !== (RI.faces & 1 << (1 ^ sI)) && (XI(II.kind) || XI(RI.kind))
+    function is(ss, ds, xs) {
+      return 0 !== (ss.faces & 1 << xs) && 0 !== (ds.faces & 1 << (1 ^ xs)) && (Fs(ss.kind) || Fs(ds.kind))
     }
-    const EI = (II, RI, sI, WI) => ({
-        input: II,
-        inputAmount: WI,
-        output: RI,
-        outputAmount: sI
+    const Os = (ss, ds, xs, fs) => ({
+        input: ss,
+        inputAmount: fs,
+        output: ds,
+        outputAmount: xs
       }),
-      kI = {
+      ps = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -3731,7 +3731,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [EI("Uranium Grit", "Uranium Pellet", 1, 12), EI("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [Os("Uranium Grit", "Uranium Pellet", 1, 12), Os("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -3752,67 +3752,67 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [EI("Biomass", "", 0, 1)],
+          recipes: [Os("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: AI,
+          cryoMade: Ns,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function bI(II, RI) {
-      return 1e3 * (null !== RI && void 0 !== RI ? RI : 0) / II.opMs
+    function us(ss, ds) {
+      return 1e3 * (null !== ds && void 0 !== ds ? ds : 0) / ss.opMs
     }
 
-    function xI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const sI = bI(kI["Coolant Mixer"], AI) * RI;
-      return II <= 0 ? 0 : Math.ceil(II / sI - 1e-9)
+    function gs(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const xs = us(ps["Coolant Mixer"], Ns) * ds;
+      return ss <= 0 ? 0 : Math.ceil(ss / xs - 1e-9)
     }
-    const SI = "baf2Water",
-      HI = "baf2WaterRequest"
+    const es = "baf2Water",
+      Rs = "baf2WaterRequest"
   },
-  42869: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => eI,
-      h: () => AI
+  42968: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys,
+      e: () => Ns
     });
-    var WI = sI(11309),
-      QI = sI(11336),
-      TI = sI(11354);
-    const eI = [0, 0, 0, 1, 1, 1],
-      gI = (0, QI.d)([
+    var fs = xs(11351),
+      Bs = xs(11378),
+      Gs = xs(11392);
+    const Ys = [0, 0, 0, 1, 1, 1],
+      Xs = (0, Bs.b)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      MI = (0, QI.d)([
+      rs = (0, Bs.b)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      OI = (0, QI.d)([
+      Es = (0, Bs.b)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      lI = [0, 1, 2, 3].map((II => (0, QI.d)((0, QI.n)([
+      qs = [0, 1, 2, 3].map((ss => (0, Bs.b)((0, Bs.k)([
         [3, 2, 0, 5, 7, 3]
-      ], II))));
+      ], ss))));
 
-    function AI(II) {
+    function Ns(ss) {
       const {
-        cX: RI,
-        model: sI,
-        blockModel: QI,
-        meta: AI
-      } = WI.l[II];
-      return void 0 !== RI ? RI : "CentreCross" === sI ? gI : null !== QI && void 0 !== QI && QI.startsWith("torch") ? AI.halfblockPlacement === TI.d.side ? lI[AI.rot - 1] : AI.halfblockPlacement === TI.d.top ? OI : MI : eI
+        uL: ds,
+        model: xs,
+        blockModel: Bs,
+        meta: Ns
+      } = fs.f[ss];
+      return void 0 !== ds ? ds : "CentreCross" === xs ? Xs : null !== Bs && void 0 !== Bs && Bs.startsWith("torch") ? Ns.halfblockPlacement === Gs.d.side ? qs[Ns.rot - 1] : Ns.halfblockPlacement === Gs.d.top ? Es : rs : Ys
     }
   },
-  41599: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => CI,
-      g: () => FI
+  41667: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Zs,
+      f: () => Cs
     });
-    var WI = sI(11309),
-      QI = sI(11343);
-    const TI = [
+    var fs = xs(11351),
+      Bs = xs(11383);
+    const Gs = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
@@ -3820,45 +3820,45 @@ export const modules = {
       [0, 1, 0],
       [0, -1, 0]
     ];
-    var eI = sI(11357),
-      gI = sI(41405),
-      MI = sI(11354);
-    const OI = {
+    var Ys = xs(11396),
+      Xs = xs(41469),
+      rs = xs(11392);
+    const Es = {
       1: [0, -1],
       2: [-1, 0],
       3: [0, 1],
       4: [1, 0]
     };
 
-    function lI(II) {
-      let [RI, sI] = II;
-      return [-sI, RI]
+    function qs(ss) {
+      let [ds, xs] = ss;
+      return [-xs, ds]
     }
 
-    function AI(II, RI) {
-      return II[0] === RI[0] && II[1] === RI[1]
+    function Ns(ss, ds) {
+      return ss[0] === ds[0] && ss[1] === ds[1]
     }
 
-    function cI(II, RI) {
-      return II[0] * RI[0] + II[1] * RI[1] === 0
+    function Ks(ss, ds) {
+      return ss[0] * ds[0] + ss[1] * ds[1] === 0
     }
-    const zI = [
+    const ws = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
-    var JI = sI(11374);
+    var Ls = xs(11423);
 
-    function qI(II, RI, sI, WI, QI) {
-      return RI < JI.o || RI >= JI.o + JI.s || Math.floor(II / JI.x) === Math.floor(WI / JI.x) && Math.floor(sI / JI.x) === Math.floor(QI / JI.x)
+    function Vs(ss, ds, xs, fs, Bs) {
+      return ds < Ls.o || ds >= Ls.o + Ls.s || Math.floor(ss / Ls.w) === Math.floor(fs / Ls.w) && Math.floor(xs / Ls.w) === Math.floor(Bs / Ls.w)
     }
-    const XI = "Splitter",
-      wI = "Sorting Gate",
-      EI = new Set(JI.O),
-      kI = new Set([...JI.O, "Belt Loader", "Fast Loader", wI]),
-      bI = new Set(JI.t),
-      xI = [
+    const Fs = "Splitter",
+      is = "Sorting Gate",
+      Os = new Set(Ls.G),
+      ps = new Set([...Ls.G, "Belt Loader", "Fast Loader", is]),
+      us = new Set(Ls.t),
+      gs = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 0, 1],
@@ -3867,263 +3867,263 @@ export const modules = {
         [0, -1, 0]
       ];
 
-    function SI(II) {
-      var RI, sI;
-      return null !== (RI = null === (sI = WI.l[II]) || void 0 === sI ? void 0 : sI.meta.rootName) && void 0 !== RI ? RI : ""
+    function es(ss) {
+      var ds, xs;
+      return null !== (ds = null === (xs = fs.f[ss]) || void 0 === xs ? void 0 : xs.meta.rootName) && void 0 !== ds ? ds : ""
     }
 
-    function HI(II) {
-      return SI(II) === JI.i && (0, JI.Y)(WI.l[II].name)
+    function Rs(ss) {
+      return es(ss) === Ls.h && (0, Ls.P)(fs.f[ss].name)
     }
-    var pI = sI(11345),
-      vI = sI(11362);
-    const KI = [
+    var Ss = xs(11390),
+      bs = xs(11405);
+    const Ws = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
 
-    function rI(II) {
-      var RI, sI;
-      const QI = null === (RI = WI.l[II]) || void 0 === RI ? void 0 : RI.meta;
-      return (null === QI || void 0 === QI ? void 0 : QI.rootName) !== vI.s ? null : {
-        rot: null !== (sI = QI.rot) && void 0 !== sI ? sI : 1,
-        half: (0, vI.g)(QI.rootName, QI.metaStr)
+    function cs(ss) {
+      var ds, xs;
+      const Bs = null === (ds = fs.f[ss]) || void 0 === ds ? void 0 : ds.meta;
+      return (null === Bs || void 0 === Bs ? void 0 : Bs.rootName) !== bs.p ? null : {
+        rot: null !== (xs = Bs.rot) && void 0 !== xs ? xs : 1,
+        half: (0, bs.g)(Bs.rootName, Bs.metaStr)
       }
     }
 
-    function dI(II, RI, sI, WI) {
-      return rI(II(RI, sI, WI))
+    function Hs(ss, ds, xs, fs) {
+      return cs(ss(ds, xs, fs))
     }
 
-    function jI(II, RI) {
-      return null !== RI ? (0, vI.e)(vI.s, II, RI) : 1 === II ? vI.s : `${vI.s}|meta|rot${II}`
+    function vs(ss, ds) {
+      return null !== ds ? (0, bs.e)(bs.p, ss, ds) : 1 === ss ? bs.p : `${bs.p}|meta|rot${ss}`
     }
 
-    function nI(II, RI, sI, WI, QI) {
+    function Us(ss, ds, xs, fs, Bs) {
       let {
-        rot: TI,
-        half: eI
-      } = QI;
-      const [gI, MI] = (0, vI.o)(TI, eI), OI = dI(II, RI + gI, sI, WI + MI);
-      return null !== OI && OI.rot === TI && OI.half === vI.u[eI]
+        rot: Gs,
+        half: Ys
+      } = Bs;
+      const [Xs, rs] = (0, bs.n)(Gs, Ys), Es = Hs(ss, ds + Xs, xs, fs + rs);
+      return null !== Es && Es.rot === Gs && Es.half === bs.s[Ys]
     }
-    var ZI = sI(41606);
-    const LI = [new class {
+    var Ts = xs(41669);
+    const ys = [new class {
       constructor() {
-        this.reshapeOffsets = zI
+        this.reshapeOffsets = ws
       }
-      handles(II) {
-        var RI;
-        return "Stairs" === (null === (RI = WI.l[II]) || void 0 === RI ? void 0 : RI.model)
+      handles(ss) {
+        var ds;
+        return "Stairs" === (null === (ds = fs.f[ss]) || void 0 === ds ? void 0 : ds.model)
       }
-      affects(II) {
-        return this.handles(II)
+      affects(ss) {
+        return this.handles(ss)
       }
-      shape(II, RI, sI, QI, TI) {
-        const eI = this.stairsOf(TI),
-          gI = this.cornerAt(II, RI, sI, QI, eI),
-          OI = eI.half === MI.d.top ? "top" : "bot";
-        return (0, WI.p)(`${WI.l[TI].meta.rootName}|meta|rot${eI.rot}|${OI}${null===gI?"":`|${gI}`}`)
+      shape(ss, ds, xs, Bs, Gs) {
+        const Ys = this.stairsOf(Gs),
+          Xs = this.cornerAt(ss, ds, xs, Bs, Ys),
+          Es = Ys.half === rs.d.top ? "top" : "bot";
+        return (0, fs.j)(`${fs.f[Gs].meta.rootName}|meta|rot${Ys.rot}|${Es}${null===Xs?"":`|${Xs}`}`)
       }
-      stairsOf(II) {
+      stairsOf(ss) {
         const {
-          rot: RI,
-          halfblockPlacement: sI
-        } = WI.l[II].meta;
+          rot: ds,
+          halfblockPlacement: xs
+        } = fs.f[ss].meta;
         return {
-          rot: RI,
-          half: sI
+          rot: ds,
+          half: xs
         }
       }
-      stairsAt(II, RI, sI, WI) {
-        const QI = II(RI, sI, WI);
-        return this.handles(QI) ? this.stairsOf(QI) : null
+      stairsAt(ss, ds, xs, fs) {
+        const Bs = ss(ds, xs, fs);
+        return this.handles(Bs) ? this.stairsOf(Bs) : null
       }
-      cornerAt(II, RI, sI, WI, QI) {
+      cornerAt(ss, ds, xs, fs, Bs) {
         let {
-          rot: TI,
-          half: eI
-        } = QI;
-        const gI = OI[TI],
-          MI = QI => {
-            let [gI, MI] = QI;
-            const OI = this.stairsAt(II, RI + gI, sI, WI + MI);
-            return null !== OI && OI.rot === TI && OI.half === eI
+          rot: Gs,
+          half: Ys
+        } = Bs;
+        const Xs = Es[Gs],
+          rs = Bs => {
+            let [Xs, rs] = Bs;
+            const Es = this.stairsAt(ss, ds + Xs, xs, fs + rs);
+            return null !== Es && Es.rot === Gs && Es.half === Ys
           },
-          zI = this.stairsAt(II, RI + gI[0], sI, WI + gI[1]);
-        if (null !== zI && zI.half === eI) {
-          const II = OI[zI.rot];
-          if (cI(gI, II) && !MI([-II[0], -II[1]])) return AI(II, lI(gI)) ? "outerLeft" : "outerRight"
+          ws = this.stairsAt(ss, ds + Xs[0], xs, fs + Xs[1]);
+        if (null !== ws && ws.half === Ys) {
+          const ss = Es[ws.rot];
+          if (Ks(Xs, ss) && !rs([-ss[0], -ss[1]])) return Ns(ss, qs(Xs)) ? "outerLeft" : "outerRight"
         }
-        const JI = this.stairsAt(II, RI - gI[0], sI, WI - gI[1]);
-        if (null !== JI && JI.half === eI) {
-          const II = OI[JI.rot];
-          if (cI(gI, II) && !MI(II)) return AI(II, lI(gI)) ? "innerLeft" : "innerRight"
+        const Ls = this.stairsAt(ss, ds - Xs[0], xs, fs - Xs[1]);
+        if (null !== Ls && Ls.half === Ys) {
+          const ss = Es[Ls.rot];
+          if (Ks(Xs, ss) && !rs(ss)) return Ns(ss, qs(Xs)) ? "innerLeft" : "innerRight"
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = TI, this.rootIds = new Set(QI.k.map((II => (0, WI.p)(II))))
+        this.reshapeOffsets = Gs, this.rootIds = new Set(Bs.j.map((ss => (0, fs.j)(ss))))
       }
-      handles(II) {
-        var RI;
-        const sI = null === (RI = WI.l[II]) || void 0 === RI ? void 0 : RI.meta;
-        return void 0 !== sI && this.rootIds.has(sI.rootId)
+      handles(ss) {
+        var ds;
+        const xs = null === (ds = fs.f[ss]) || void 0 === ds ? void 0 : ds.meta;
+        return void 0 !== xs && this.rootIds.has(xs.rootId)
       }
-      affects(II) {
-        return this.handles(II)
+      affects(ss) {
+        return this.handles(ss)
       }
-      placedBy(II) {
-        return WI.l[II].meta.rootName === QI.q ? null : QI.q
+      placedBy(ss) {
+        return fs.f[ss].meta.rootName === Bs.q ? null : Bs.q
       }
-      shape(II, RI, sI, TI, eI) {
+      shape(ss, ds, xs, Gs, Ys) {
         const {
-          rootId: gI,
-          rootName: MI,
-          rot: OI
-        } = WI.l[eI].meta;
-        let lI = 0;
-        return QI.z[OI].forEach(((QI, eI) => {
-          var MI;
-          let [AI, cI, zI] = QI;
-          const JI = null === (MI = WI.l[II(RI + AI, sI + cI, TI + zI)]) || void 0 === MI ? void 0 : MI.meta;
-          (null === JI || void 0 === JI ? void 0 : JI.rootId) === gI && JI.rot === OI && (lI |= 1 << eI)
-        })), (0, WI.p)((0, QI.h)(MI, OI, lI))
+          rootId: Xs,
+          rootName: rs,
+          rot: Es
+        } = fs.f[Ys].meta;
+        let qs = 0;
+        return Bs.A[Es].forEach(((Bs, Ys) => {
+          var rs;
+          let [Ns, Ks, ws] = Bs;
+          const Ls = null === (rs = fs.f[ss(ds + Ns, xs + Ks, Gs + ws)]) || void 0 === rs ? void 0 : rs.meta;
+          (null === Ls || void 0 === Ls ? void 0 : Ls.rootId) === Xs && Ls.rot === Es && (qs |= 1 << Ys)
+        })), (0, fs.j)((0, Bs.g)(rs, Es, qs))
       }
-    }, ...eI.d.map((II => new gI.c(II))), new class {
+    }, ...Ys.e.map((ss => new Xs.d(ss))), new class {
       constructor() {
-        this.reshapeOffsets = xI
+        this.reshapeOffsets = gs
       }
-      handles(II) {
-        const RI = SI(II);
-        return EI.has(RI) || RI === JI.i
+      handles(ss) {
+        const ds = es(ss);
+        return Os.has(ds) || ds === Ls.h
       }
-      affects(II) {
-        const RI = SI(II);
-        return kI.has(RI) || bI.has(RI) || RI === XI || RI === JI.i || void 0 !== JI.e[RI]
+      affects(ss) {
+        const ds = es(ss);
+        return ps.has(ds) || us.has(ds) || ds === Fs || ds === Ls.h || void 0 !== Ls.c[ds]
       }
-      shape(II, RI, sI, QI, TI, eI) {
+      shape(ss, ds, xs, Bs, Gs, Ys) {
         const {
-          rootName: gI,
-          rot: MI
-        } = WI.l[TI].meta;
-        return gI === JI.i ? eI ? TI : function(II, RI, sI, QI, TI) {
-          const [eI, gI] = JI.f[TI - 1];
-          for (let MI = 1; MI <= JI.L; MI++) {
-            const [OI, lI] = [RI - eI * MI, QI - gI * MI], AI = II(OI, sI, lI);
-            if (SI(AI) === JI.i && WI.l[AI].meta.rot === TI && qI(RI, sI, QI, OI, lI)) return (0, WI.p)((0, JI.eb)(TI, !HI(AI)))
+          rootName: Xs,
+          rot: rs
+        } = fs.f[Gs].meta;
+        return Xs === Ls.h ? Ys ? Gs : function(ss, ds, xs, Bs, Gs) {
+          const [Ys, Xs] = Ls.e[Gs - 1];
+          for (let rs = 1; rs <= Ls.F; rs++) {
+            const [Es, qs] = [ds - Ys * rs, Bs - Xs * rs], Ns = ss(Es, xs, qs);
+            if (es(Ns) === Ls.h && fs.f[Ns].meta.rot === Gs && Vs(ds, xs, Bs, Es, qs)) return (0, fs.j)((0, Ls.U)(Gs, !Rs(Ns)))
           }
-          return (0, WI.p)((0, JI.eb)(TI, !1))
-        }(II, RI, sI, QI, MI) : (0, WI.p)((0, JI.Q)(gI, MI, function(II, RI, sI, QI, TI) {
-          const [eI, gI] = JI.f[TI - 1], MI = (TI, eI) => function(II, RI, sI) {
-            var QI;
-            const TI = null === (QI = WI.l[II]) || void 0 === QI ? void 0 : QI.meta;
-            if (!TI) return !1;
-            const eI = TI.rootName,
-              gI = kI.has(eI) || HI(II);
-            if (!gI && !bI.has(eI) && eI !== XI) return !1;
-            const [MI, OI] = JI.f[TI.rot - 1];
-            if (gI && MI === -RI && OI === -sI) return !0;
-            if (bI.has(eI)) return MI === RI && OI === sI;
-            const lI = WI.l[II].name;
-            return (eI === XI ? (0, JI.bb)(lI, MI, OI) : eI === wI ? [(0, JI.T)(lI, MI, OI)] : []).some((II => {
-              let [WI, QI] = II;
-              return WI === -RI && QI === -sI
+          return (0, fs.j)((0, Ls.U)(Gs, !1))
+        }(ss, ds, xs, Bs, rs) : (0, fs.j)((0, Ls.I)(Xs, rs, function(ss, ds, xs, Bs, Gs) {
+          const [Ys, Xs] = Ls.e[Gs - 1], rs = (Gs, Ys) => function(ss, ds, xs) {
+            var Bs;
+            const Gs = null === (Bs = fs.f[ss]) || void 0 === Bs ? void 0 : Bs.meta;
+            if (!Gs) return !1;
+            const Ys = Gs.rootName,
+              Xs = ps.has(Ys) || Rs(ss);
+            if (!Xs && !us.has(Ys) && Ys !== Fs) return !1;
+            const [rs, Es] = Ls.e[Gs.rot - 1];
+            if (Xs && rs === -ds && Es === -xs) return !0;
+            if (us.has(Ys)) return rs === ds && Es === xs;
+            const qs = fs.f[ss].name;
+            return (Ys === Fs ? (0, Ls.T)(qs, rs, Es) : Ys === is ? [(0, Ls.L)(qs, rs, Es)] : []).some((ss => {
+              let [fs, Bs] = ss;
+              return fs === -ds && Bs === -xs
             }))
-          }(II(RI + TI, sI, QI + eI), TI, eI), OI = II(RI - eI, sI, QI - gI), lI = SI(OI) === XI && WI.l[OI].meta.rot === TI, AI = 1 === JI.e[SI(II(RI, sI - 1, QI))] || -1 === JI.e[SI(II(RI, sI + 1, QI))];
-          if (AI || lI || MI(-eI, -gI)) return null;
-          const cI = MI(-gI, eI),
-            zI = MI(gI, -eI);
-          if (cI === zI) return null;
-          return cI ? "turnLeft" : "turnRight"
-        }(II, RI, sI, QI, MI)))
+          }(ss(ds + Gs, xs, Bs + Ys), Gs, Ys), Es = ss(ds - Ys, xs, Bs - Xs), qs = es(Es) === Fs && fs.f[Es].meta.rot === Gs, Ns = 1 === Ls.c[es(ss(ds, xs - 1, Bs))] || -1 === Ls.c[es(ss(ds, xs + 1, Bs))];
+          if (Ns || qs || rs(-Ys, -Xs)) return null;
+          const Ks = rs(-Xs, Ys),
+            ws = rs(Xs, -Ys);
+          if (Ks === ws) return null;
+          return Ks ? "turnLeft" : "turnRight"
+        }(ss, ds, xs, Bs, rs)))
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = KI, this.rootId = (0, WI.p)(vI.s)
+        this.reshapeOffsets = Ws, this.rootId = (0, fs.j)(bs.p)
       }
-      handles(II) {
-        var RI;
-        return (null === (RI = WI.l[II]) || void 0 === RI ? void 0 : RI.meta.rootId) === this.rootId
+      handles(ss) {
+        var ds;
+        return (null === (ds = fs.f[ss]) || void 0 === ds ? void 0 : ds.meta.rootId) === this.rootId
       }
-      affects(II) {
-        return this.handles(II)
+      affects(ss) {
+        return this.handles(ss)
       }
-      shape(II, RI, sI, QI, TI, eI, gI) {
-        const MI = rI(TI);
-        return eI ? (0, WI.p)(jI(MI.rot, this.reshapedHalf(II, RI, sI, QI, MI))) : (0, WI.p)(jI(MI.rot, gI ? null : this.placedHalf(II, RI, sI, QI, MI.rot)))
+      shape(ss, ds, xs, Bs, Gs, Ys, Xs) {
+        const rs = cs(Gs);
+        return Ys ? (0, fs.j)(vs(rs.rot, this.reshapedHalf(ss, ds, xs, Bs, rs))) : (0, fs.j)(vs(rs.rot, Xs ? null : this.placedHalf(ss, ds, xs, Bs, rs.rot)))
       }
-      placedHalf(II, RI, sI, WI, QI) {
-        const [TI, eI] = pI.e[QI];
-        for (const [gI, MI] of [
+      placedHalf(ss, ds, xs, fs, Bs) {
+        const [Gs, Ys] = Ss.d[Bs];
+        for (const [Xs, rs] of [
             ["right", 1],
             ["left", -1]
           ]) {
-          const OI = RI + MI * TI,
-            lI = WI + MI * eI,
-            AI = dI(II, OI, sI, lI);
-          if (null !== AI && AI.rot === QI && (null === AI.half || !nI(II, OI, sI, lI, AI))) return gI
+          const Es = ds + rs * Gs,
+            qs = fs + rs * Ys,
+            Ns = Hs(ss, Es, xs, qs);
+          if (null !== Ns && Ns.rot === Bs && (null === Ns.half || !Us(ss, Es, xs, qs, Ns))) return Xs
         }
         return null
       }
-      reshapedHalf(II, RI, sI, WI, QI) {
-        if (null !== QI.half && nI(II, RI, sI, WI, QI)) return QI.half;
-        for (const TI of ["right", "left"]) {
-          const [eI, gI] = (0, vI.o)(QI.rot, TI), MI = dI(II, RI + eI, sI, WI + gI);
-          if (null !== MI && MI.rot === QI.rot && MI.half === vI.u[TI]) return TI
+      reshapedHalf(ss, ds, xs, fs, Bs) {
+        if (null !== Bs.half && Us(ss, ds, xs, fs, Bs)) return Bs.half;
+        for (const Gs of ["right", "left"]) {
+          const [Ys, Xs] = (0, bs.n)(Bs.rot, Gs), rs = Hs(ss, ds + Ys, xs, fs + Xs);
+          if (null !== rs && rs.rot === Bs.rot && rs.half === bs.s[Gs]) return Gs
         }
         return null
       }
-    }, new ZI.b];
+    }, new Ts.c];
 
-    function CI(II, RI, sI, WI, QI) {
-      let TI = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        eI = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      for (const gI of LI)
-        if (gI.handles(QI)) return gI.shape(II, RI, sI, WI, QI, TI, eI);
-      return QI
+    function Zs(ss, ds, xs, fs, Bs) {
+      let Gs = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        Ys = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      for (const Xs of ys)
+        if (Xs.handles(Bs)) return Xs.shape(ss, ds, xs, fs, Bs, Gs, Ys);
+      return Bs
     }
 
-    function FI(II) {
-      for (const WI of LI) {
-        var RI, sI;
-        if (WI.handles(II)) return null !== (RI = null === (sI = WI.placedBy) || void 0 === sI ? void 0 : sI.call(WI, II)) && void 0 !== RI ? RI : null
+    function Cs(ss) {
+      for (const fs of ys) {
+        var ds, xs;
+        if (fs.handles(ss)) return null !== (ds = null === (xs = fs.placedBy) || void 0 === xs ? void 0 : xs.call(fs, ss)) && void 0 !== ds ? ds : null
       }
       return null
     }
   },
-  41606: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => vI,
-      f: () => bI,
-      h: () => kI
+  41669: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => bs,
+      g: () => us,
+      h: () => ps
     });
-    var WI = sI(11309),
-      QI = sI(11334),
-      TI = sI(11381),
-      eI = sI(41612),
-      gI = sI(11374);
-    const MI = (0, eI.R)("pipe"),
-      OI = (0, eI.R)("tank"),
-      lI = (0, eI.R)("port"),
-      AI = "Reactor Port";
+    var fs = xs(11351),
+      Bs = xs(11372),
+      Gs = xs(11425),
+      Ys = xs(41677),
+      Xs = xs(11423);
+    const rs = (0, Ys.R)("pipe"),
+      Es = (0, Ys.R)("tank"),
+      qs = (0, Ys.R)("port"),
+      Ns = "Reactor Port";
 
-    function cI(II, RI, sI) {
-      const WI = new Set([TI.g, TI.c, AI, ...RI, ...sI, ...II ? [eI.m] : []]);
+    function Ks(ss, ds, xs) {
+      const fs = new Set([Gs.f, Gs.c, Ns, ...ds, ...xs, ...ss ? [Ys.l] : []]);
       return {
-        makers: new Set(RI),
-        roots: WI
+        makers: new Set(ds),
+        roots: fs
       }
     }
-    const zI = {
-        water: cI(!0, ["Condenser"], ["Centrifuge", "Synthesizer", eI.e]),
-        cryo: cI(!1, [eI.e], [])
+    const ws = {
+        water: Ks(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Ys.e]),
+        cryo: Ks(!1, [Ys.e], [])
       },
-      JI = new Set([...zI.water.roots, ...zI.cryo.roots]),
-      qI = {
+      Ls = new Set([...ws.water.roots, ...ws.cryo.roots]),
+      Vs = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -4131,140 +4131,140 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      XI = QI.d.map((II => qI[II])),
-      wI = XI.map((II => {
-        let [RI, sI, WI] = II;
-        return eI.w.findIndex((II => {
-          let [QI, TI, eI] = II;
-          return QI === RI && TI === sI && eI === WI
+      Fs = Bs.f.map((ss => Vs[ss])),
+      is = Fs.map((ss => {
+        let [ds, xs, fs] = ss;
+        return Ys.y.findIndex((ss => {
+          let [Bs, Gs, Ys] = ss;
+          return Bs === ds && Gs === xs && Ys === fs
         }))
       }));
 
-    function EI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const sI = WI.l[II],
-        QI = null === sI || void 0 === sI ? void 0 : sI.meta.rootName,
-        cI = zI[RI];
-      if (!QI || !cI.roots.has(QI)) return null;
-      if ((0, TI.j)(QI)) return (0, eI.O)(sI.name) === RI ? MI : null;
-      if (QI === eI.m) return OI;
-      if (QI === AI) return sI.name.endsWith("|Water") ? lI : null;
-      const [JI, qI] = gI.f[(sI.meta.rot || 1) - 1];
-      return (0, eI.R)(cI.makers.has(QI) ? "maker" : "user", [-JI, 0, -qI])
+    function Os(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const xs = fs.f[ss],
+        Bs = null === xs || void 0 === xs ? void 0 : xs.meta.rootName,
+        Ks = ws[ds];
+      if (!Bs || !Ks.roots.has(Bs)) return null;
+      if ((0, Gs.n)(Bs)) return (0, Ys.N)(xs.name) === ds ? rs : null;
+      if (Bs === Ys.l) return Es;
+      if (Bs === Ns) return xs.name.endsWith("|Water") ? qs : null;
+      const [Ls, Vs] = Xs.e[(xs.meta.rot || 1) - 1];
+      return (0, Ys.R)(Ks.makers.has(Bs) ? "maker" : "user", [-Ls, 0, -Vs])
     }
 
-    function kI(II, RI, sI, QI) {
-      let TI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function ps(ss, ds, xs, Bs) {
+      let Gs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: gI
-      } = zI[TI];
-      return XI.some(((OI, lI) => {
-        var AI, cI;
-        let [zI, JI, qI] = OI;
-        const XI = II(RI + zI, sI + JI, QI + qI),
-          kI = EI(XI, TI);
-        return null !== kI && gI.has(null !== (AI = null === (cI = WI.l[XI]) || void 0 === cI ? void 0 : cI.meta.rootName) && void 0 !== AI ? AI : "") && !(0, eI.T)(MI, kI, wI[lI])
+        makers: Xs
+      } = ws[Gs];
+      return Fs.some(((Es, qs) => {
+        var Ns, Ks;
+        let [ws, Ls, Vs] = Es;
+        const Fs = ss(ds + ws, xs + Ls, Bs + Vs),
+          ps = Os(Fs, Gs);
+        return null !== ps && Xs.has(null !== (Ns = null === (Ks = fs.f[Fs]) || void 0 === Ks ? void 0 : Ks.meta.rootName) && void 0 !== Ns ? Ns : "") && !(0, Ys.T)(rs, ps, is[qs])
       }))
     }
 
-    function bI(II) {
-      const RI = WI.l[II];
-      return RI ? (0, eI.O)(RI.name) : null
+    function us(ss) {
+      const ds = fs.f[ss];
+      return ds ? (0, Ys.N)(ds.name) : null
     }
-    let xI = null;
+    let gs = null;
 
-    function SI(II) {
-      if (!xI) {
-        xI = new Map;
-        for (const II of ["water", "cryo"])
-          for (let RI = 0; RI < 64; RI++)
-            for (const sI of [!1, !0]) xI.set((0, TI.n)(II, RI, sI), {
-              Sz: II,
-              mask: RI,
-              full: sI
+    function es(ss) {
+      if (!gs) {
+        gs = new Map;
+        for (const ss of ["water", "cryo"])
+          for (let ds = 0; ds < 64; ds++)
+            for (const xs of [!1, !0]) gs.set((0, Gs.o)(ss, ds, xs), {
+              UN: ss,
+              mask: ds,
+              full: xs
             })
       }
-      return xI.get(II)
+      return gs.get(ss)
     }
-    const HI = new Map(Array.from({
-      length: TI.i + 1
-    }, ((II, RI) => [(0, TI.q)(RI), RI])));
+    const Rs = new Map(Array.from({
+      length: Gs.j + 1
+    }, ((ss, ds) => [(0, Gs.r)(ds), ds])));
 
-    function pI(II, RI, sI, QI, TI, eI) {
-      return XI.some(((gI, MI) => {
-        var OI, lI, AI;
-        let [cI, zI, JI] = gI;
-        if (0 === (eI >> MI & 1)) return !1;
-        const qI = null !== (OI = null === (lI = WI.l[II(RI + cI, sI + zI, QI + JI)]) || void 0 === lI ? void 0 : lI.name) && void 0 !== OI ? OI : "",
-          XI = SI(qI);
-        return XI ? XI.Sz === TI && XI.full : (null !== (AI = function(II) {
-          var RI;
-          return null !== (RI = HI.get(II)) && void 0 !== RI ? RI : null
-        }(qI)) && void 0 !== AI ? AI : 0) > 0
+    function Ss(ss, ds, xs, Bs, Gs, Ys) {
+      return Fs.some(((Xs, rs) => {
+        var Es, qs, Ns;
+        let [Ks, ws, Ls] = Xs;
+        if (0 === (Ys >> rs & 1)) return !1;
+        const Vs = null !== (Es = null === (qs = fs.f[ss(ds + Ks, xs + ws, Bs + Ls)]) || void 0 === qs ? void 0 : qs.name) && void 0 !== Es ? Es : "",
+          Fs = es(Vs);
+        return Fs ? Fs.UN === Gs && Fs.full : (null !== (Ns = function(ss) {
+          var ds;
+          return null !== (ds = Rs.get(ss)) && void 0 !== ds ? ds : null
+        }(Vs)) && void 0 !== Ns ? Ns : 0) > 0
       }))
     }
-    class vI {
+    class bs {
       constructor() {
-        this.reshapeOffsets = XI
+        this.reshapeOffsets = Fs
       }
-      handles(II) {
-        return null !== bI(II)
+      handles(ss) {
+        return null !== us(ss)
       }
-      affects(II) {
-        var RI, sI;
-        return JI.has(null !== (RI = null === (sI = WI.l[II]) || void 0 === sI ? void 0 : sI.meta.rootName) && void 0 !== RI ? RI : "")
+      affects(ss) {
+        var ds, xs;
+        return Ls.has(null !== (ds = null === (xs = fs.f[ss]) || void 0 === xs ? void 0 : xs.meta.rootName) && void 0 !== ds ? ds : "")
       }
-      placedBy(II) {
-        var RI;
-        return (null === (RI = WI.l[II]) || void 0 === RI ? void 0 : RI.meta.rootName) === TI.c ? TI.g : null
+      placedBy(ss) {
+        var ds;
+        return (null === (ds = fs.f[ss]) || void 0 === ds ? void 0 : ds.meta.rootName) === Gs.c ? Gs.f : null
       }
-      shape(II, RI, sI, QI, gI, OI) {
-        var lI, AI, cI;
-        const zI = null !== (lI = null === (AI = WI.l[gI]) || void 0 === AI ? void 0 : AI.name) && void 0 !== lI ? lI : "",
-          JI = OI || zI !== TI.g ? null !== (cI = (0, eI.O)(zI)) && void 0 !== cI ? cI : "water" : function(II, RI, sI, WI) {
-            return XI.some(((QI, TI) => {
-              let [gI, OI, lI] = QI;
-              const AI = EI(II(RI + gI, sI + OI, WI + lI), "cryo");
-              return null !== AI && "port" !== AI.kind && (0, eI.T)(MI, AI, wI[TI])
+      shape(ss, ds, xs, Bs, Xs, Es) {
+        var qs, Ns, Ks;
+        const ws = null !== (qs = null === (Ns = fs.f[Xs]) || void 0 === Ns ? void 0 : Ns.name) && void 0 !== qs ? qs : "",
+          Ls = Es || ws !== Gs.f ? null !== (Ks = (0, Ys.N)(ws)) && void 0 !== Ks ? Ks : "water" : function(ss, ds, xs, fs) {
+            return Fs.some(((Bs, Gs) => {
+              let [Xs, Es, qs] = Bs;
+              const Ns = Os(ss(ds + Xs, xs + Es, fs + qs), "cryo");
+              return null !== Ns && "port" !== Ns.kind && (0, Ys.T)(rs, Ns, is[Gs])
             })) ? "cryo" : "water"
-          }(II, RI, sI, QI),
-          qI = function(II, RI, sI, WI) {
-            let QI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              TI = 0;
-            return XI.forEach(((gI, OI) => {
-              let [lI, AI, cI] = gI;
-              const zI = EI(II(RI + lI, sI + AI, WI + cI), QI);
-              zI && (0, eI.T)(MI, zI, wI[OI]) && (TI |= 1 << OI)
-            })), TI
-          }(II, RI, sI, QI, JI),
-          kI = OI ? function(II) {
-            var RI;
-            return !0 === (null === (RI = SI(II)) || void 0 === RI ? void 0 : RI.full)
-          }(zI) : pI(II, RI, sI, QI, JI, qI);
-        return (0, WI.p)((0, TI.n)(JI, qI, kI))
+          }(ss, ds, xs, Bs),
+          Vs = function(ss, ds, xs, fs) {
+            let Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              Gs = 0;
+            return Fs.forEach(((Xs, Es) => {
+              let [qs, Ns, Ks] = Xs;
+              const ws = Os(ss(ds + qs, xs + Ns, fs + Ks), Bs);
+              ws && (0, Ys.T)(rs, ws, is[Es]) && (Gs |= 1 << Es)
+            })), Gs
+          }(ss, ds, xs, Bs, Ls),
+          ps = Es ? function(ss) {
+            var ds;
+            return !0 === (null === (ds = es(ss)) || void 0 === ds ? void 0 : ds.full)
+          }(ws) : Ss(ss, ds, xs, Bs, Ls, Vs);
+        return (0, fs.j)((0, Gs.o)(Ls, Vs, ps))
       }
     }
   },
-  40052: (II, RI, sI) => {
-    function WI(II, RI) {
-      return null === II || null === RI ? II === RI : II[0] === RI[0] && II[1] === RI[1] && II[2] === RI[2]
+  40077: (ss, ds, xs) => {
+    function fs(ss, ds) {
+      return null === ss || null === ds ? ss === ds : ss[0] === ds[0] && ss[1] === ds[1] && ss[2] === ds[2]
     }
 
-    function QI(II) {
-      return [II[0] + .5, II[1] + .5, II[2] + .5]
+    function Bs(ss) {
+      return [ss[0] + .5, ss[1] + .5, ss[2] + .5]
     }
-    sI.d(RI, {
-      e: () => QI,
-      f: () => WI
+    xs.d(ds, {
+      e: () => Bs,
+      h: () => fs
     })
   },
-  41357: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => WI,
-      h: () => TI
+  41426: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => fs,
+      g: () => Gs
     });
-    const WI = ["Chest", "Loot Chest", "Moonstone Chest"],
-      QI = [{
+    const fs = ["Chest", "Loot Chest", "Moonstone Chest"],
+      Bs = [{
         name: "Workbench",
         exactMatch: !0
       }, {
@@ -4284,56 +4284,56 @@ export const modules = {
         exactMatch: !1
       }];
 
-    function TI(II) {
-      return QI.find((RI => RI.exactMatch ? II === RI.name : II.includes(RI.name)))
+    function Gs(ss) {
+      return Bs.find((ds => ds.exactMatch ? ss === ds.name : ss.includes(ds.name)))
     }
   },
-  40078: (II, RI, sI) => {
-    function WI(II) {
-      return II.includes("Leaf Bed")
+  40110: (ss, ds, xs) => {
+    function fs(ss) {
+      return ss.includes("Leaf Bed")
     }
 
-    function QI(II) {
-      return / Bed(?: Head)?(?:\||$)/.test(II) && !WI(II)
+    function Bs(ss) {
+      return / Bed(?: Head)?(?:\||$)/.test(ss) && !fs(ss)
     }
 
-    function TI(II) {
-      return II.includes(" Strongbed")
+    function Gs(ss) {
+      return ss.includes(" Strongbed")
     }
 
-    function eI(II) {
-      return WI(II) || QI(II) || TI(II)
+    function Ys(ss) {
+      return fs(ss) || Bs(ss) || Gs(ss)
     }
-    sI.d(RI, {
-      d: () => eI,
-      g: () => WI,
-      j: () => TI,
-      m: () => QI
+    xs.d(ds, {
+      c: () => Ys,
+      e: () => fs,
+      h: () => Gs,
+      k: () => Bs
     })
   },
-  40075: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => OI
+  40106: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Es
     });
-    var WI = sI(40078),
-      QI = sI(11309);
-    const TI = [],
-      eI = [],
-      gI = [],
-      MI = [];
-    for (const lI of Object.keys(QI.t))(0, WI.g)(lI) ? TI.push(lI) : (0, WI.m)(lI) && eI.push(lI), (0, WI.j)(lI) && gI.push(lI), (lI.includes(" Bed Head") || lI.includes(" Strongbed Head")) && MI.push(lI);
-    const OI = {
-      leafBeds: TI,
-      woolBeds: eI,
-      strongBeds: gI,
-      beds: [...TI, ...eI, ...gI],
-      bedHeads: MI,
+    var fs = xs(40110),
+      Bs = xs(11351);
+    const Gs = [],
+      Ys = [],
+      Xs = [],
+      rs = [];
+    for (const qs of Object.keys(Bs.k))(0, fs.e)(qs) ? Gs.push(qs) : (0, fs.k)(qs) && Ys.push(qs), (0, fs.h)(qs) && Xs.push(qs), (qs.includes(" Bed Head") || qs.includes(" Strongbed Head")) && rs.push(qs);
+    const Es = {
+      leafBeds: Gs,
+      woolBeds: Ys,
+      strongBeds: Xs,
+      beds: [...Gs, ...Ys, ...Xs],
+      bedHeads: rs,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  41757: II => {
-    II.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  41845: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

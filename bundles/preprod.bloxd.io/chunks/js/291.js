@@ -1,12 +1,12 @@
 export const id = 291;
 export const ids = [291];
 export const modules = {
-  40261: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => QI
+  40293: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Bs
     });
-    var WI = sI(40266);
-    class QI {
+    var fs = xs(40298);
+    class Bs {
       static get LastCreatedEngine() {
         return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
       }
@@ -14,178 +14,178 @@ export const modules = {
         return this._LastCreatedScene
       }
     }
-    QI.Instances = [], QI.OnEnginesDisposedObservable = new WI.d, QI._LastCreatedScene = null, QI.UseFallbackTexture = !0, QI.FallbackTexture = ""
+    Bs.Instances = [], Bs.OnEnginesDisposedObservable = new fs.c, Bs._LastCreatedScene = null, Bs.UseFallbackTexture = !0, Bs.FallbackTexture = ""
   },
-  40255: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => WI
+  40288: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => fs
     });
-    class WI {
-      static SetMatrixPrecision(II) {
-        if (WI.MatrixTrackPrecisionChange = !1, II && !WI.MatrixUse64Bits && WI.MatrixTrackedMatrices)
-          for (let RI = 0; RI < WI.MatrixTrackedMatrices.length; ++RI) {
-            const II = WI.MatrixTrackedMatrices[RI],
-              sI = II._m;
-            II._m = new Array(16);
-            for (let RI = 0; RI < 16; ++RI) II._m[RI] = sI[RI]
+    class fs {
+      static SetMatrixPrecision(ss) {
+        if (fs.MatrixTrackPrecisionChange = !1, ss && !fs.MatrixUse64Bits && fs.MatrixTrackedMatrices)
+          for (let ds = 0; ds < fs.MatrixTrackedMatrices.length; ++ds) {
+            const ss = fs.MatrixTrackedMatrices[ds],
+              xs = ss._m;
+            ss._m = new Array(16);
+            for (let ds = 0; ds < 16; ++ds) ss._m[ds] = xs[ds]
           }
-        WI.MatrixUse64Bits = II, WI.MatrixCurrentType = WI.MatrixUse64Bits ? Array : Float32Array, WI.MatrixTrackedMatrices = null
+        fs.MatrixUse64Bits = ss, fs.MatrixCurrentType = fs.MatrixUse64Bits ? Array : Float32Array, fs.MatrixTrackedMatrices = null
       }
     }
-    WI.MatrixUse64Bits = !1, WI.MatrixTrackPrecisionChange = !0, WI.MatrixCurrentType = Float32Array, WI.MatrixTrackedMatrices = []
+    fs.MatrixUse64Bits = !1, fs.MatrixTrackPrecisionChange = !0, fs.MatrixCurrentType = Float32Array, fs.MatrixTrackedMatrices = []
   },
-  40274: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => gI,
-      g: () => OI,
-      j: () => MI,
-      k: () => WI,
-      n: () => TI,
-      r: () => eI
+  40309: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Xs,
+      d: () => Es,
+      f: () => rs,
+      i: () => fs,
+      j: () => Gs,
+      k: () => Ys
     });
-    class WI {}
+    class fs {}
 
-    function QI(II) {
-      II.updateFlag = WI._UpdateFlagSeed++
+    function Bs(ss) {
+      ss.updateFlag = fs._UpdateFlagSeed++
     }
 
-    function TI(II, RI, sI) {
-      let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      const QI = II.AeI(),
-        TI = RI.AeI(),
-        eI = QI[0],
-        gI = QI[1],
-        MI = QI[2],
-        OI = QI[3],
-        lI = QI[4],
-        AI = QI[5],
-        cI = QI[6],
-        zI = QI[7],
-        JI = QI[8],
-        qI = QI[9],
-        XI = QI[10],
-        wI = QI[11],
-        EI = QI[12],
-        kI = QI[13],
-        bI = QI[14],
-        xI = QI[15],
-        SI = TI[0],
-        HI = TI[1],
-        pI = TI[2],
-        vI = TI[3],
-        KI = TI[4],
-        rI = TI[5],
-        dI = TI[6],
-        jI = TI[7],
-        nI = TI[8],
-        ZI = TI[9],
-        LI = TI[10],
-        CI = TI[11],
-        FI = TI[12],
-        iI = TI[13],
-        mI = TI[14],
-        VI = TI[15];
-      sI[WI] = eI * SI + gI * KI + MI * nI + OI * FI, sI[WI + 1] = eI * HI + gI * rI + MI * ZI + OI * iI, sI[WI + 2] = eI * pI + gI * dI + MI * LI + OI * mI, sI[WI + 3] = eI * vI + gI * jI + MI * CI + OI * VI, sI[WI + 4] = lI * SI + AI * KI + cI * nI + zI * FI, sI[WI + 5] = lI * HI + AI * rI + cI * ZI + zI * iI, sI[WI + 6] = lI * pI + AI * dI + cI * LI + zI * mI, sI[WI + 7] = lI * vI + AI * jI + cI * CI + zI * VI, sI[WI + 8] = JI * SI + qI * KI + XI * nI + wI * FI, sI[WI + 9] = JI * HI + qI * rI + XI * ZI + wI * iI, sI[WI + 10] = JI * pI + qI * dI + XI * LI + wI * mI, sI[WI + 11] = JI * vI + qI * jI + XI * CI + wI * VI, sI[WI + 12] = EI * SI + kI * KI + bI * nI + xI * FI, sI[WI + 13] = EI * HI + kI * rI + bI * ZI + xI * iI, sI[WI + 14] = EI * pI + kI * dI + bI * LI + xI * mI, sI[WI + 15] = EI * vI + kI * jI + bI * CI + xI * VI
+    function Gs(ss, ds, xs) {
+      let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const Bs = ss.cGs(),
+        Gs = ds.cGs(),
+        Ys = Bs[0],
+        Xs = Bs[1],
+        rs = Bs[2],
+        Es = Bs[3],
+        qs = Bs[4],
+        Ns = Bs[5],
+        Ks = Bs[6],
+        ws = Bs[7],
+        Ls = Bs[8],
+        Vs = Bs[9],
+        Fs = Bs[10],
+        is = Bs[11],
+        Os = Bs[12],
+        ps = Bs[13],
+        us = Bs[14],
+        gs = Bs[15],
+        es = Gs[0],
+        Rs = Gs[1],
+        Ss = Gs[2],
+        bs = Gs[3],
+        Ws = Gs[4],
+        cs = Gs[5],
+        Hs = Gs[6],
+        vs = Gs[7],
+        Us = Gs[8],
+        Ts = Gs[9],
+        ys = Gs[10],
+        Zs = Gs[11],
+        Cs = Gs[12],
+        As = Gs[13],
+        zs = Gs[14],
+        as = Gs[15];
+      xs[fs] = Ys * es + Xs * Ws + rs * Us + Es * Cs, xs[fs + 1] = Ys * Rs + Xs * cs + rs * Ts + Es * As, xs[fs + 2] = Ys * Ss + Xs * Hs + rs * ys + Es * zs, xs[fs + 3] = Ys * bs + Xs * vs + rs * Zs + Es * as, xs[fs + 4] = qs * es + Ns * Ws + Ks * Us + ws * Cs, xs[fs + 5] = qs * Rs + Ns * cs + Ks * Ts + ws * As, xs[fs + 6] = qs * Ss + Ns * Hs + Ks * ys + ws * zs, xs[fs + 7] = qs * bs + Ns * vs + Ks * Zs + ws * as, xs[fs + 8] = Ls * es + Vs * Ws + Fs * Us + is * Cs, xs[fs + 9] = Ls * Rs + Vs * cs + Fs * Ts + is * As, xs[fs + 10] = Ls * Ss + Vs * Hs + Fs * ys + is * zs, xs[fs + 11] = Ls * bs + Vs * vs + Fs * Zs + is * as, xs[fs + 12] = Os * es + ps * Ws + us * Us + gs * Cs, xs[fs + 13] = Os * Rs + ps * cs + us * Ts + gs * As, xs[fs + 14] = Os * Ss + ps * Hs + us * ys + gs * zs, xs[fs + 15] = Os * bs + ps * vs + us * Zs + gs * as
     }
 
-    function eI(II, RI, sI) {
-      let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      TI(II, RI, sI.AeI(), WI), QI(sI)
+    function Ys(ss, ds, xs) {
+      let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      Gs(ss, ds, xs.cGs(), fs), Bs(xs)
     }
 
-    function gI(II, RI) {
-      let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const WI = II.AeI();
-      RI[sI] = WI[0], RI[sI + 1] = WI[1], RI[sI + 2] = WI[2], RI[sI + 3] = WI[3], RI[sI + 4] = WI[4], RI[sI + 5] = WI[5], RI[sI + 6] = WI[6], RI[sI + 7] = WI[7], RI[sI + 8] = WI[8], RI[sI + 9] = WI[9], RI[sI + 10] = WI[10], RI[sI + 11] = WI[11], RI[sI + 12] = WI[12], RI[sI + 13] = WI[13], RI[sI + 14] = WI[14], RI[sI + 15] = WI[15]
+    function Xs(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const fs = ss.cGs();
+      ds[xs] = fs[0], ds[xs + 1] = fs[1], ds[xs + 2] = fs[2], ds[xs + 3] = fs[3], ds[xs + 4] = fs[4], ds[xs + 5] = fs[5], ds[xs + 6] = fs[6], ds[xs + 7] = fs[7], ds[xs + 8] = fs[8], ds[xs + 9] = fs[9], ds[xs + 10] = fs[10], ds[xs + 11] = fs[11], ds[xs + 12] = fs[12], ds[xs + 13] = fs[13], ds[xs + 14] = fs[14], ds[xs + 15] = fs[15]
     }
 
-    function MI(II, RI) {
-      const sI = OI(II, RI.AeI());
-      return sI && QI(RI), sI
+    function rs(ss, ds) {
+      const xs = Es(ss, ds.cGs());
+      return xs && Bs(ds), xs
     }
 
-    function OI(II, RI) {
-      const sI = II.AeI(),
-        WI = sI[0],
-        QI = sI[1],
-        TI = sI[2],
-        eI = sI[3],
-        gI = sI[4],
-        MI = sI[5],
-        OI = sI[6],
-        lI = sI[7],
-        AI = sI[8],
-        cI = sI[9],
-        zI = sI[10],
-        JI = sI[11],
-        qI = sI[12],
-        XI = sI[13],
-        wI = sI[14],
-        EI = sI[15],
-        kI = zI * EI - wI * JI,
-        bI = cI * EI - XI * JI,
-        xI = cI * wI - XI * zI,
-        SI = AI * EI - qI * JI,
-        HI = AI * wI - zI * qI,
-        pI = AI * XI - qI * cI,
-        vI = +(MI * kI - OI * bI + lI * xI),
-        KI = -(gI * kI - OI * SI + lI * HI),
-        rI = +(gI * bI - MI * SI + lI * pI),
-        dI = -(gI * xI - MI * HI + OI * pI),
-        jI = WI * vI + QI * KI + TI * rI + eI * dI;
-      if (0 === jI) return !1;
-      const nI = 1 / jI,
-        ZI = OI * EI - wI * lI,
-        LI = MI * EI - XI * lI,
-        CI = MI * wI - XI * OI,
-        FI = gI * EI - qI * lI,
-        iI = gI * wI - qI * OI,
-        mI = gI * XI - qI * MI,
-        VI = OI * JI - zI * lI,
-        DI = MI * JI - cI * lI,
-        BI = MI * zI - cI * OI,
-        tI = gI * JI - AI * lI,
-        fI = gI * zI - AI * OI,
-        YI = gI * cI - AI * MI,
-        UI = -(QI * kI - TI * bI + eI * xI),
-        GI = +(WI * kI - TI * SI + eI * HI),
-        uI = -(WI * bI - QI * SI + eI * pI),
-        NI = +(WI * xI - QI * HI + TI * pI),
-        aI = +(QI * ZI - TI * LI + eI * CI),
-        oI = -(WI * ZI - TI * FI + eI * iI),
-        PI = +(WI * LI - QI * FI + eI * mI),
-        yI = -(WI * CI - QI * iI + TI * mI),
-        hI = -(QI * VI - TI * DI + eI * BI),
-        IR = +(WI * VI - TI * tI + eI * fI),
-        RR = -(WI * DI - QI * tI + eI * YI),
-        sR = +(WI * BI - QI * fI + TI * YI);
-      return RI[0] = vI * nI, RI[1] = UI * nI, RI[2] = aI * nI, RI[3] = hI * nI, RI[4] = KI * nI, RI[5] = GI * nI, RI[6] = oI * nI, RI[7] = IR * nI, RI[8] = rI * nI, RI[9] = uI * nI, RI[10] = PI * nI, RI[11] = RR * nI, RI[12] = dI * nI, RI[13] = NI * nI, RI[14] = yI * nI, RI[15] = sR * nI, !0
+    function Es(ss, ds) {
+      const xs = ss.cGs(),
+        fs = xs[0],
+        Bs = xs[1],
+        Gs = xs[2],
+        Ys = xs[3],
+        Xs = xs[4],
+        rs = xs[5],
+        Es = xs[6],
+        qs = xs[7],
+        Ns = xs[8],
+        Ks = xs[9],
+        ws = xs[10],
+        Ls = xs[11],
+        Vs = xs[12],
+        Fs = xs[13],
+        is = xs[14],
+        Os = xs[15],
+        ps = ws * Os - is * Ls,
+        us = Ks * Os - Fs * Ls,
+        gs = Ks * is - Fs * ws,
+        es = Ns * Os - Vs * Ls,
+        Rs = Ns * is - ws * Vs,
+        Ss = Ns * Fs - Vs * Ks,
+        bs = +(rs * ps - Es * us + qs * gs),
+        Ws = -(Xs * ps - Es * es + qs * Rs),
+        cs = +(Xs * us - rs * es + qs * Ss),
+        Hs = -(Xs * gs - rs * Rs + Es * Ss),
+        vs = fs * bs + Bs * Ws + Gs * cs + Ys * Hs;
+      if (0 === vs) return !1;
+      const Us = 1 / vs,
+        Ts = Es * Os - is * qs,
+        ys = rs * Os - Fs * qs,
+        Zs = rs * is - Fs * Es,
+        Cs = Xs * Os - Vs * qs,
+        As = Xs * is - Vs * Es,
+        zs = Xs * Fs - Vs * rs,
+        as = Es * Ls - ws * qs,
+        ls = rs * Ls - Ks * qs,
+        os = rs * ws - Ks * Es,
+        ms = Xs * Ls - Ns * qs,
+        Is = Xs * ws - Ns * Es,
+        Qs = Xs * Ks - Ns * rs,
+        ks = -(Bs * ps - Gs * us + Ys * gs),
+        Ps = +(fs * ps - Gs * es + Ys * Rs),
+        ns = -(fs * us - Bs * es + Ys * Ss),
+        Ms = +(fs * gs - Bs * Rs + Gs * Ss),
+        ts = +(Bs * Ts - Gs * ys + Ys * Zs),
+        hs = -(fs * Ts - Gs * Cs + Ys * As),
+        Ds = +(fs * ys - Bs * Cs + Ys * zs),
+        sj = -(fs * Zs - Bs * As + Gs * zs),
+        jj = -(Bs * as - Gs * ls + Ys * os),
+        dj = +(fs * as - Gs * ms + Ys * Is),
+        xj = -(fs * ls - Bs * ms + Ys * Qs),
+        fj = +(fs * os - Bs * Is + Gs * Qs);
+      return ds[0] = bs * Us, ds[1] = ks * Us, ds[2] = ts * Us, ds[3] = jj * Us, ds[4] = Ws * Us, ds[5] = Ps * Us, ds[6] = hs * Us, ds[7] = dj * Us, ds[8] = cs * Us, ds[9] = ns * Us, ds[10] = Ds * Us, ds[11] = xj * Us, ds[12] = Hs * Us, ds[13] = Ms * Us, ds[14] = sj * Us, ds[15] = fj * Us, !0
     }
-    WI._UpdateFlagSeed = 0
+    fs._UpdateFlagSeed = 0
   },
-  40244: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => qI,
-      d: () => JI,
-      g: () => bI,
-      i: () => wI,
-      j: () => AI,
-      n: () => cI,
-      r: () => zI
+  40273: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Vs,
+      f: () => Ls,
+      j: () => us,
+      k: () => is,
+      m: () => Ns,
+      o: () => Ks,
+      p: () => ws
     });
-    var WI = sI(40249),
-      QI = sI(40251),
-      TI = sI(40255),
-      eI = sI(40261),
-      gI = sI(40271),
-      MI = sI(40274),
-      OI = sI(40277);
-    const lI = II => parseInt(II.toString().replace(/\W/g, ""));
-    class AI {
+    var fs = xs(40277),
+      Bs = xs(40280),
+      Gs = xs(40288),
+      Ys = xs(40293),
+      Xs = xs(40301),
+      rs = xs(40309),
+      Es = xs(40317);
+    const qs = ss => parseInt(ss.toString().replace(/\W/g, ""));
+    class Ns {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.x = II, this.y = RI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.x = ss, this.y = ds
       }
       toString() {
         return `{X: ${this.x} Y: ${this.y}}`
@@ -194,145 +194,145 @@ export const modules = {
         return "Vector2"
       }
       getHashCode() {
-        let II = lI(this.x);
-        return II = 397 * II ^ lI(this.y), II
+        let ss = qs(this.x);
+        return ss = 397 * ss ^ qs(this.y), ss
       }
-      toArray(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return II[RI] = this.x, II[RI + 1] = this.y, this
+      toArray(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ss[ds] = this.x, ss[ds + 1] = this.y, this
       }
-      eA(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return AI.FromArrayToRef(II, RI, this), this
+      NE(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Ns.FromArrayToRef(ss, ds, this), this
       }
-      AeI() {
+      cGs() {
         return [this.x, this.y]
       }
-      VV(II) {
-        return this.x = II.x, this.y = II.y, this
+      Xk(ss) {
+        return this.x = ss.x, this.y = ss.y, this
       }
-      GsI(II, RI) {
-        return this.x = II, this.y = RI, this
+      Bfs(ss, ds) {
+        return this.x = ss, this.y = ds, this
       }
-      set(II, RI) {
-        return this.GsI(II, RI)
+      set(ss, ds) {
+        return this.Bfs(ss, ds)
       }
-      qsI(II) {
-        return this.GsI(II, II)
+      vxs(ss) {
+        return this.Bfs(ss, ss)
       }
-      add(II) {
-        return new AI(this.x + II.x, this.y + II.y)
+      add(ss) {
+        return new Ns(this.x + ss.x, this.y + ss.y)
       }
-      addToRef(II, RI) {
-        return RI.x = this.x + II.x, RI.y = this.y + II.y, RI
+      addToRef(ss, ds) {
+        return ds.x = this.x + ss.x, ds.y = this.y + ss.y, ds
       }
-      addInPlace(II) {
-        return this.x += II.x, this.y += II.y, this
+      addInPlace(ss) {
+        return this.x += ss.x, this.y += ss.y, this
       }
-      addInPlaceFromFloats(II, RI) {
-        return this.x += II, this.y += RI, this
+      addInPlaceFromFloats(ss, ds) {
+        return this.x += ss, this.y += ds, this
       }
-      addVector3(II) {
-        return new AI(this.x + II.x, this.y + II.y)
+      addVector3(ss) {
+        return new Ns(this.x + ss.x, this.y + ss.y)
       }
-      subtract(II) {
-        return new AI(this.x - II.x, this.y - II.y)
+      subtract(ss) {
+        return new Ns(this.x - ss.x, this.y - ss.y)
       }
-      subtractToRef(II, RI) {
-        return RI.x = this.x - II.x, RI.y = this.y - II.y, RI
+      subtractToRef(ss, ds) {
+        return ds.x = this.x - ss.x, ds.y = this.y - ss.y, ds
       }
-      MOI(II) {
-        return this.x -= II.x, this.y -= II.y, this
+      yrs(ss) {
+        return this.x -= ss.x, this.y -= ss.y, this
       }
-      multiplyInPlace(II) {
-        return this.x *= II.x, this.y *= II.y, this
+      multiplyInPlace(ss) {
+        return this.x *= ss.x, this.y *= ss.y, this
       }
-      multiply(II) {
-        return new AI(this.x * II.x, this.y * II.y)
+      multiply(ss) {
+        return new Ns(this.x * ss.x, this.y * ss.y)
       }
-      multiplyToRef(II, RI) {
-        return RI.x = this.x * II.x, RI.y = this.y * II.y, RI
+      multiplyToRef(ss, ds) {
+        return ds.x = this.x * ss.x, ds.y = this.y * ss.y, ds
       }
-      multiplyByFloats(II, RI) {
-        return new AI(this.x * II, this.y * RI)
+      multiplyByFloats(ss, ds) {
+        return new Ns(this.x * ss, this.y * ds)
       }
-      divide(II) {
-        return new AI(this.x / II.x, this.y / II.y)
+      divide(ss) {
+        return new Ns(this.x / ss.x, this.y / ss.y)
       }
-      divideToRef(II, RI) {
-        return RI.x = this.x / II.x, RI.y = this.y / II.y, RI
+      divideToRef(ss, ds) {
+        return ds.x = this.x / ss.x, ds.y = this.y / ss.y, ds
       }
-      divideInPlace(II) {
-        return this.x = this.x / II.x, this.y = this.y / II.y, this
+      divideInPlace(ss) {
+        return this.x = this.x / ss.x, this.y = this.y / ss.y, this
       }
-      minimizeInPlace(II) {
-        return this.minimizeInPlaceFromFloats(II.x, II.y)
+      minimizeInPlace(ss) {
+        return this.minimizeInPlaceFromFloats(ss.x, ss.y)
       }
-      maximizeInPlace(II) {
-        return this.maximizeInPlaceFromFloats(II.x, II.y)
+      maximizeInPlace(ss) {
+        return this.maximizeInPlaceFromFloats(ss.x, ss.y)
       }
-      minimizeInPlaceFromFloats(II, RI) {
-        return this.x = Math.min(II, this.x), this.y = Math.min(RI, this.y), this
+      minimizeInPlaceFromFloats(ss, ds) {
+        return this.x = Math.min(ss, this.x), this.y = Math.min(ds, this.y), this
       }
-      maximizeInPlaceFromFloats(II, RI) {
-        return this.x = Math.max(II, this.x), this.y = Math.max(RI, this.y), this
+      maximizeInPlaceFromFloats(ss, ds) {
+        return this.x = Math.max(ss, this.x), this.y = Math.max(ds, this.y), this
       }
-      subtractFromFloats(II, RI) {
-        return new AI(this.x - II, this.y - RI)
+      subtractFromFloats(ss, ds) {
+        return new Ns(this.x - ss, this.y - ds)
       }
-      subtractFromFloatsToRef(II, RI, sI) {
-        return sI.x = this.x - II, sI.y = this.y - RI, sI
+      subtractFromFloatsToRef(ss, ds, xs) {
+        return xs.x = this.x - ss, xs.y = this.y - ds, xs
       }
-      gq() {
-        return new AI(-this.x, -this.y)
+      EL() {
+        return new Ns(-this.x, -this.y)
       }
       negateInPlace() {
         return this.x *= -1, this.y *= -1, this
       }
-      negateToRef(II) {
-        return II.x = -this.x, II.y = -this.y, II
+      negateToRef(ss) {
+        return ss.x = -this.x, ss.y = -this.y, ss
       }
-      scaleInPlace(II) {
-        return this.x *= II, this.y *= II, this
+      scaleInPlace(ss) {
+        return this.x *= ss, this.y *= ss, this
       }
-      scale(II) {
-        return new AI(this.x * II, this.y * II)
+      scale(ss) {
+        return new Ns(this.x * ss, this.y * ss)
       }
-      scaleToRef(II, RI) {
-        return RI.x = this.x * II, RI.y = this.y * II, RI
+      scaleToRef(ss, ds) {
+        return ds.x = this.x * ss, ds.y = this.y * ss, ds
       }
-      scaleAndAddToRef(II, RI) {
-        return RI.x += this.x * II, RI.y += this.y * II, RI
+      scaleAndAddToRef(ss, ds) {
+        return ds.x += this.x * ss, ds.y += this.y * ss, ds
       }
-      equals(II) {
-        return II && this.x === II.x && this.y === II.y
+      equals(ss) {
+        return ss && this.x === ss.x && this.y === ss.y
       }
-      equalsWithEpsilon(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WI.c;
-        return II && (0, gI.WithinEpsilon)(this.x, II.x, RI) && (0, gI.WithinEpsilon)(this.y, II.y, RI)
+      equalsWithEpsilon(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fs.b;
+        return ss && (0, Xs.WithinEpsilon)(this.x, ss.x, ds) && (0, Xs.WithinEpsilon)(this.y, ss.y, ds)
       }
-      BOI(II, RI) {
-        return this.x === II && this.y === RI
+      uEs(ss, ds) {
+        return this.x === ss && this.y === ds
       }
       floor() {
-        return new AI(Math.floor(this.x), Math.floor(this.y))
+        return new Ns(Math.floor(this.x), Math.floor(this.y))
       }
-      floorToRef(II) {
-        return II.x = Math.floor(this.x), II.y = Math.floor(this.y), II
+      floorToRef(ss) {
+        return ss.x = Math.floor(this.x), ss.y = Math.floor(this.y), ss
       }
       fract() {
-        return new AI(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
+        return new Ns(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
       }
-      fractToRef(II) {
-        return II.x = this.x - Math.floor(this.x), II.y = this.y - Math.floor(this.y), II
+      fractToRef(ss) {
+        return ss.x = this.x - Math.floor(this.x), ss.y = this.y - Math.floor(this.y), ss
       }
-      rotate(II) {
-        return this.rotateToRef(II, new AI)
+      rotate(ss) {
+        return this.rotateToRef(ss, new Ns)
       }
-      rotateToRef(II, RI) {
-        const sI = Math.cos(II),
-          WI = Math.sin(II);
-        return RI.x = sI * this.x - WI * this.y, RI.y = WI * this.x + sI * this.y, RI
+      rotateToRef(ss, ds) {
+        const xs = Math.cos(ss),
+          fs = Math.sin(ss);
+        return ds.x = xs * this.x - fs * this.y, ds.y = fs * this.x + xs * this.y, ds
       }
       length() {
         return Math.sqrt(this.x * this.x + this.y * this.y)
@@ -343,359 +343,359 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(II) {
-        return 0 === II || 1 === II ? this : this.scaleInPlace(1 / II)
+      normalizeFromLength(ss) {
+        return 0 === ss || 1 === ss ? this : this.scaleInPlace(1 / ss)
       }
       normalizeToNew() {
-        const II = new AI;
-        return this.normalizeToRef(II), II
+        const ss = new Ns;
+        return this.normalizeToRef(ss), ss
       }
-      normalizeToRef(II) {
-        const RI = this.length();
-        return 0 === RI || 1 === RI ? (II.x = this.x, II.y = this.y, II) : this.scaleToRef(1 / RI, II)
+      normalizeToRef(ss) {
+        const ds = this.length();
+        return 0 === ds || 1 === ds ? (ss.x = this.x, ss.y = this.y, ss) : this.scaleToRef(1 / ds, ss)
       }
       clone() {
-        return new AI(this.x, this.y)
+        return new Ns(this.x, this.y)
       }
-      dot(II) {
-        return this.x * II.x + this.y * II.y
+      dot(ss) {
+        return this.x * ss.x + this.y * ss.y
       }
       static Zero() {
-        return new AI(0, 0)
+        return new Ns(0, 0)
       }
       static One() {
-        return new AI(1, 1)
+        return new Ns(1, 1)
       }
       static Random() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new AI((0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Ns((0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds))
       }
       static RandomToRef() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).GsI((0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).Bfs((0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds))
       }
       static get ZeroReadOnly() {
-        return AI._ZeroReadOnly
+        return Ns._ZeroReadOnly
       }
-      static FromArray(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new AI(II[RI], II[RI + 1])
+      static FromArray(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Ns(ss[ds], ss[ds + 1])
       }
-      static FromArrayToRef(II, RI, sI) {
-        return sI.x = II[RI], sI.y = II[RI + 1], sI
+      static FromArrayToRef(ss, ds, xs) {
+        return xs.x = ss[ds], xs.y = ss[ds + 1], xs
       }
-      static FromFloatsToRef(II, RI, sI) {
-        return sI.GsI(II, RI), sI
+      static FromFloatsToRef(ss, ds, xs) {
+        return xs.Bfs(ss, ds), xs
       }
-      static CatmullRom(II, RI, sI, WI, QI) {
-        const TI = QI * QI,
-          eI = QI * TI,
-          gI = .5 * (2 * RI.x + (-II.x + sI.x) * QI + (2 * II.x - 5 * RI.x + 4 * sI.x - WI.x) * TI + (-II.x + 3 * RI.x - 3 * sI.x + WI.x) * eI),
-          MI = .5 * (2 * RI.y + (-II.y + sI.y) * QI + (2 * II.y - 5 * RI.y + 4 * sI.y - WI.y) * TI + (-II.y + 3 * RI.y - 3 * sI.y + WI.y) * eI);
-        return new AI(gI, MI)
+      static CatmullRom(ss, ds, xs, fs, Bs) {
+        const Gs = Bs * Bs,
+          Ys = Bs * Gs,
+          Xs = .5 * (2 * ds.x + (-ss.x + xs.x) * Bs + (2 * ss.x - 5 * ds.x + 4 * xs.x - fs.x) * Gs + (-ss.x + 3 * ds.x - 3 * xs.x + fs.x) * Ys),
+          rs = .5 * (2 * ds.y + (-ss.y + xs.y) * Bs + (2 * ss.y - 5 * ds.y + 4 * xs.y - fs.y) * Gs + (-ss.y + 3 * ds.y - 3 * xs.y + fs.y) * Ys);
+        return new Ns(Xs, rs)
       }
-      static ClampToRef(II, RI, sI, WI) {
-        return WI.x = (0, gI.Clamp)(II.x, RI.x, sI.x), WI.y = (0, gI.Clamp)(II.y, RI.y, sI.y), WI
+      static ClampToRef(ss, ds, xs, fs) {
+        return fs.x = (0, Xs.Clamp)(ss.x, ds.x, xs.x), fs.y = (0, Xs.Clamp)(ss.y, ds.y, xs.y), fs
       }
-      static Clamp(II, RI, sI) {
-        const WI = (0, gI.Clamp)(II.x, RI.x, sI.x),
-          QI = (0, gI.Clamp)(II.y, RI.y, sI.y);
-        return new AI(WI, QI)
+      static Clamp(ss, ds, xs) {
+        const fs = (0, Xs.Clamp)(ss.x, ds.x, xs.x),
+          Bs = (0, Xs.Clamp)(ss.y, ds.y, xs.y);
+        return new Ns(fs, Bs)
       }
-      static Hermite(II, RI, sI, WI, QI) {
-        const TI = QI * QI,
-          eI = QI * TI,
-          gI = 2 * eI - 3 * TI + 1,
-          MI = -2 * eI + 3 * TI,
-          OI = eI - 2 * TI + QI,
-          lI = eI - TI,
-          cI = II.x * gI + sI.x * MI + RI.x * OI + WI.x * lI,
-          zI = II.y * gI + sI.y * MI + RI.y * OI + WI.y * lI;
-        return new AI(cI, zI)
+      static Hermite(ss, ds, xs, fs, Bs) {
+        const Gs = Bs * Bs,
+          Ys = Bs * Gs,
+          Xs = 2 * Ys - 3 * Gs + 1,
+          rs = -2 * Ys + 3 * Gs,
+          Es = Ys - 2 * Gs + Bs,
+          qs = Ys - Gs,
+          Ks = ss.x * Xs + xs.x * rs + ds.x * Es + fs.x * qs,
+          ws = ss.y * Xs + xs.y * rs + ds.y * Es + fs.y * qs;
+        return new Ns(Ks, ws)
       }
-      static Hermite1stDerivative(II, RI, sI, WI, QI) {
-        return this.Hermite1stDerivativeToRef(II, RI, sI, WI, QI, new AI)
+      static Hermite1stDerivative(ss, ds, xs, fs, Bs) {
+        return this.Hermite1stDerivativeToRef(ss, ds, xs, fs, Bs, new Ns)
       }
-      static Hermite1stDerivativeToRef(II, RI, sI, WI, QI, TI) {
-        const eI = QI * QI;
-        return TI.x = 6 * (eI - QI) * II.x + (3 * eI - 4 * QI + 1) * RI.x + 6 * (-eI + QI) * sI.x + (3 * eI - 2 * QI) * WI.x, TI.y = 6 * (eI - QI) * II.y + (3 * eI - 4 * QI + 1) * RI.y + 6 * (-eI + QI) * sI.y + (3 * eI - 2 * QI) * WI.y, TI
+      static Hermite1stDerivativeToRef(ss, ds, xs, fs, Bs, Gs) {
+        const Ys = Bs * Bs;
+        return Gs.x = 6 * (Ys - Bs) * ss.x + (3 * Ys - 4 * Bs + 1) * ds.x + 6 * (-Ys + Bs) * xs.x + (3 * Ys - 2 * Bs) * fs.x, Gs.y = 6 * (Ys - Bs) * ss.y + (3 * Ys - 4 * Bs + 1) * ds.y + 6 * (-Ys + Bs) * xs.y + (3 * Ys - 2 * Bs) * fs.y, Gs
       }
-      static Lerp(II, RI, sI) {
-        return AI.LerpToRef(II, RI, sI, new AI)
+      static Lerp(ss, ds, xs) {
+        return Ns.LerpToRef(ss, ds, xs, new Ns)
       }
-      static LerpToRef(II, RI, sI, WI) {
-        return WI.x = II.x + (RI.x - II.x) * sI, WI.y = II.y + (RI.y - II.y) * sI, WI
+      static LerpToRef(ss, ds, xs, fs) {
+        return fs.x = ss.x + (ds.x - ss.x) * xs, fs.y = ss.y + (ds.y - ss.y) * xs, fs
       }
-      static Dot(II, RI) {
-        return II.x * RI.x + II.y * RI.y
+      static Dot(ss, ds) {
+        return ss.x * ds.x + ss.y * ds.y
       }
-      static Normalize(II) {
-        return AI.NormalizeToRef(II, new AI)
+      static Normalize(ss) {
+        return Ns.NormalizeToRef(ss, new Ns)
       }
-      static NormalizeToRef(II, RI) {
-        return II.normalizeToRef(RI), RI
+      static NormalizeToRef(ss, ds) {
+        return ss.normalizeToRef(ds), ds
       }
-      static Minimize(II, RI) {
-        const sI = II.x < RI.x ? II.x : RI.x,
-          WI = II.y < RI.y ? II.y : RI.y;
-        return new AI(sI, WI)
+      static Minimize(ss, ds) {
+        const xs = ss.x < ds.x ? ss.x : ds.x,
+          fs = ss.y < ds.y ? ss.y : ds.y;
+        return new Ns(xs, fs)
       }
-      static Maximize(II, RI) {
-        const sI = II.x > RI.x ? II.x : RI.x,
-          WI = II.y > RI.y ? II.y : RI.y;
-        return new AI(sI, WI)
+      static Maximize(ss, ds) {
+        const xs = ss.x > ds.x ? ss.x : ds.x,
+          fs = ss.y > ds.y ? ss.y : ds.y;
+        return new Ns(xs, fs)
       }
-      static Transform(II, RI) {
-        return AI.TransformToRef(II, RI, new AI)
+      static Transform(ss, ds) {
+        return Ns.TransformToRef(ss, ds, new Ns)
       }
-      static TransformToRef(II, RI, sI) {
-        const WI = RI.m,
-          QI = II.x * WI[0] + II.y * WI[4] + WI[12],
-          TI = II.x * WI[1] + II.y * WI[5] + WI[13];
-        return sI.x = QI, sI.y = TI, sI
+      static TransformToRef(ss, ds, xs) {
+        const fs = ds.m,
+          Bs = ss.x * fs[0] + ss.y * fs[4] + fs[12],
+          Gs = ss.x * fs[1] + ss.y * fs[5] + fs[13];
+        return xs.x = Bs, xs.y = Gs, xs
       }
-      static PointInTriangle(II, RI, sI, WI) {
-        const QI = .5 * (-sI.y * WI.x + RI.y * (-sI.x + WI.x) + RI.x * (sI.y - WI.y) + sI.x * WI.y),
-          TI = QI < 0 ? -1 : 1,
-          eI = (RI.y * WI.x - RI.x * WI.y + (WI.y - RI.y) * II.x + (RI.x - WI.x) * II.y) * TI,
-          gI = (RI.x * sI.y - RI.y * sI.x + (RI.y - sI.y) * II.x + (sI.x - RI.x) * II.y) * TI;
-        return eI > 0 && gI > 0 && eI + gI < 2 * QI * TI
+      static PointInTriangle(ss, ds, xs, fs) {
+        const Bs = .5 * (-xs.y * fs.x + ds.y * (-xs.x + fs.x) + ds.x * (xs.y - fs.y) + xs.x * fs.y),
+          Gs = Bs < 0 ? -1 : 1,
+          Ys = (ds.y * fs.x - ds.x * fs.y + (fs.y - ds.y) * ss.x + (ds.x - fs.x) * ss.y) * Gs,
+          Xs = (ds.x * xs.y - ds.y * xs.x + (ds.y - xs.y) * ss.x + (xs.x - ds.x) * ss.y) * Gs;
+        return Ys > 0 && Xs > 0 && Ys + Xs < 2 * Bs * Gs
       }
-      static Distance(II, RI) {
-        return Math.sqrt(AI.DistanceSquared(II, RI))
+      static Distance(ss, ds) {
+        return Math.sqrt(Ns.DistanceSquared(ss, ds))
       }
-      static DistanceSquared(II, RI) {
-        const sI = II.x - RI.x,
-          WI = II.y - RI.y;
-        return sI * sI + WI * WI
+      static DistanceSquared(ss, ds) {
+        const xs = ss.x - ds.x,
+          fs = ss.y - ds.y;
+        return xs * xs + fs * fs
       }
-      static Center(II, RI) {
-        return AI.CenterToRef(II, RI, new AI)
+      static Center(ss, ds) {
+        return Ns.CenterToRef(ss, ds, new Ns)
       }
-      static CenterToRef(II, RI, sI) {
-        return sI.GsI((II.x + RI.x) / 2, (II.y + RI.y) / 2)
+      static CenterToRef(ss, ds, xs) {
+        return xs.Bfs((ss.x + ds.x) / 2, (ss.y + ds.y) / 2)
       }
-      static DistanceOfPointFromSegment(II, RI, sI) {
-        const WI = AI.DistanceSquared(RI, sI);
-        if (0 === WI) return AI.Distance(II, RI);
-        const QI = sI.subtract(RI),
-          TI = Math.max(0, Math.min(1, AI.Dot(II.subtract(RI), QI) / WI)),
-          eI = RI.add(QI.multiplyByFloats(TI, TI));
-        return AI.Distance(II, eI)
+      static DistanceOfPointFromSegment(ss, ds, xs) {
+        const fs = Ns.DistanceSquared(ds, xs);
+        if (0 === fs) return Ns.Distance(ss, ds);
+        const Bs = xs.subtract(ds),
+          Gs = Math.max(0, Math.min(1, Ns.Dot(ss.subtract(ds), Bs) / fs)),
+          Ys = ds.add(Bs.multiplyByFloats(Gs, Gs));
+        return Ns.Distance(ss, Ys)
       }
     }
-    AI._V8PerformanceHack = new AI(.5, .5), AI._ZeroReadOnly = AI.Zero();
-    class cI {
+    Ns._V8PerformanceHack = new Ns(.5, .5), Ns._ZeroReadOnly = Ns.Zero();
+    class Ks {
       get x() {
         return this._x
       }
-      set x(II) {
-        this._x = II, this._isDirty = !0
+      set x(ss) {
+        this._x = ss, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(II) {
-        this._y = II, this._isDirty = !0
+      set y(ss) {
+        this._y = ss, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(II) {
-        this._z = II, this._isDirty = !0
+      set z(ss) {
+        this._z = ss, this._isDirty = !0
       }
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this._isDirty = !0, this._x = II, this._y = RI, this._z = sI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this._isDirty = !0, this._x = ss, this._y = ds, this._z = xs
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z}}`
       }
       getClassName() {
-        return "VJ"
+        return "kK"
       }
       getHashCode() {
-        let II = lI(this._x);
-        return II = 397 * II ^ lI(this._y), II = 397 * II ^ lI(this._z), II
+        let ss = qs(this._x);
+        return ss = 397 * ss ^ qs(this._y), ss = 397 * ss ^ qs(this._z), ss
       }
-      AeI() {
+      cGs() {
         return [this._x, this._y, this._z]
       }
-      toArray(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return II[RI] = this._x, II[RI + 1] = this._y, II[RI + 2] = this._z, this
+      toArray(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ss[ds] = this._x, ss[ds + 1] = this._y, ss[ds + 2] = this._z, this
       }
-      eA(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return cI.FromArrayToRef(II, RI, this), this
+      NE(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Ks.FromArrayToRef(ss, ds, this), this
       }
       toQuaternion() {
-        return JI.RotationYawPitchRoll(this._y, this._x, this._z)
+        return Ls.RotationYawPitchRoll(this._y, this._x, this._z)
       }
-      addInPlace(II) {
-        return this._x += II._x, this._y += II._y, this._z += II._z, this._isDirty = !0, this
+      addInPlace(ss) {
+        return this._x += ss._x, this._y += ss._y, this._z += ss._z, this._isDirty = !0, this
       }
-      addInPlaceFromFloats(II, RI, sI) {
-        return this._x += II, this._y += RI, this._z += sI, this._isDirty = !0, this
+      addInPlaceFromFloats(ss, ds, xs) {
+        return this._x += ss, this._y += ds, this._z += xs, this._isDirty = !0, this
       }
-      add(II) {
-        return new cI(this._x + II._x, this._y + II._y, this._z + II._z)
+      add(ss) {
+        return new Ks(this._x + ss._x, this._y + ss._y, this._z + ss._z)
       }
-      addToRef(II, RI) {
-        return RI._x = this._x + II._x, RI._y = this._y + II._y, RI._z = this._z + II._z, RI._isDirty = !0, RI
+      addToRef(ss, ds) {
+        return ds._x = this._x + ss._x, ds._y = this._y + ss._y, ds._z = this._z + ss._z, ds._isDirty = !0, ds
       }
-      MOI(II) {
-        return this._x -= II._x, this._y -= II._y, this._z -= II._z, this._isDirty = !0, this
+      yrs(ss) {
+        return this._x -= ss._x, this._y -= ss._y, this._z -= ss._z, this._isDirty = !0, this
       }
-      subtract(II) {
-        return new cI(this._x - II._x, this._y - II._y, this._z - II._z)
+      subtract(ss) {
+        return new Ks(this._x - ss._x, this._y - ss._y, this._z - ss._z)
       }
-      subtractToRef(II, RI) {
-        return this.subtractFromFloatsToRef(II._x, II._y, II._z, RI)
+      subtractToRef(ss, ds) {
+        return this.subtractFromFloatsToRef(ss._x, ss._y, ss._z, ds)
       }
-      subtractFromFloats(II, RI, sI) {
-        return new cI(this._x - II, this._y - RI, this._z - sI)
+      subtractFromFloats(ss, ds, xs) {
+        return new Ks(this._x - ss, this._y - ds, this._z - xs)
       }
-      subtractFromFloatsToRef(II, RI, sI, WI) {
-        return WI._x = this._x - II, WI._y = this._y - RI, WI._z = this._z - sI, WI._isDirty = !0, WI
+      subtractFromFloatsToRef(ss, ds, xs, fs) {
+        return fs._x = this._x - ss, fs._y = this._y - ds, fs._z = this._z - xs, fs._isDirty = !0, fs
       }
-      gq() {
-        return new cI(-this._x, -this._y, -this._z)
+      EL() {
+        return new Ks(-this._x, -this._y, -this._z)
       }
       negateInPlace() {
         return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
       }
-      negateToRef(II) {
-        return II._x = -1 * this._x, II._y = -1 * this._y, II._z = -1 * this._z, II._isDirty = !0, II
+      negateToRef(ss) {
+        return ss._x = -1 * this._x, ss._y = -1 * this._y, ss._z = -1 * this._z, ss._isDirty = !0, ss
       }
-      scaleInPlace(II) {
-        return this._x *= II, this._y *= II, this._z *= II, this._isDirty = !0, this
+      scaleInPlace(ss) {
+        return this._x *= ss, this._y *= ss, this._z *= ss, this._isDirty = !0, this
       }
-      scale(II) {
-        return new cI(this._x * II, this._y * II, this._z * II)
+      scale(ss) {
+        return new Ks(this._x * ss, this._y * ss, this._z * ss)
       }
-      scaleToRef(II, RI) {
-        return RI._x = this._x * II, RI._y = this._y * II, RI._z = this._z * II, RI._isDirty = !0, RI
+      scaleToRef(ss, ds) {
+        return ds._x = this._x * ss, ds._y = this._y * ss, ds._z = this._z * ss, ds._isDirty = !0, ds
       }
-      getNormalToRef(II) {
-        const RI = this.length();
-        let sI = Math.acos(this._y / RI);
-        const WI = Math.atan2(this._z, this._x);
-        sI > Math.PI / 2 ? sI -= Math.PI / 2 : sI += Math.PI / 2;
-        const QI = RI * Math.sin(sI) * Math.cos(WI),
-          TI = RI * Math.cos(sI),
-          eI = RI * Math.sin(sI) * Math.sin(WI);
-        return II.set(QI, TI, eI), II
+      getNormalToRef(ss) {
+        const ds = this.length();
+        let xs = Math.acos(this._y / ds);
+        const fs = Math.atan2(this._z, this._x);
+        xs > Math.PI / 2 ? xs -= Math.PI / 2 : xs += Math.PI / 2;
+        const Bs = ds * Math.sin(xs) * Math.cos(fs),
+          Gs = ds * Math.cos(xs),
+          Ys = ds * Math.sin(xs) * Math.sin(fs);
+        return ss.set(Bs, Gs, Ys), ss
       }
-      applyRotationQuaternionToRef(II, RI) {
-        const sI = this._x,
-          WI = this._y,
-          QI = this._z,
-          TI = II._x,
-          eI = II._y,
-          gI = II._z,
-          MI = II._w,
-          OI = 2 * (eI * QI - gI * WI),
-          lI = 2 * (gI * sI - TI * QI),
-          AI = 2 * (TI * WI - eI * sI);
-        return RI._x = sI + MI * OI + eI * AI - gI * lI, RI._y = WI + MI * lI + gI * OI - TI * AI, RI._z = QI + MI * AI + TI * lI - eI * OI, RI._isDirty = !0, RI
+      applyRotationQuaternionToRef(ss, ds) {
+        const xs = this._x,
+          fs = this._y,
+          Bs = this._z,
+          Gs = ss._x,
+          Ys = ss._y,
+          Xs = ss._z,
+          rs = ss._w,
+          Es = 2 * (Ys * Bs - Xs * fs),
+          qs = 2 * (Xs * xs - Gs * Bs),
+          Ns = 2 * (Gs * fs - Ys * xs);
+        return ds._x = xs + rs * Es + Ys * Ns - Xs * qs, ds._y = fs + rs * qs + Xs * Es - Gs * Ns, ds._z = Bs + rs * Ns + Gs * qs - Ys * Es, ds._isDirty = !0, ds
       }
-      applyRotationQuaternionInPlace(II) {
-        return this.applyRotationQuaternionToRef(II, this)
+      applyRotationQuaternionInPlace(ss) {
+        return this.applyRotationQuaternionToRef(ss, this)
       }
-      applyRotationQuaternion(II) {
-        return this.applyRotationQuaternionToRef(II, new cI)
+      applyRotationQuaternion(ss) {
+        return this.applyRotationQuaternionToRef(ss, new Ks)
       }
-      scaleAndAddToRef(II, RI) {
-        return RI._x += this._x * II, RI._y += this._y * II, RI._z += this._z * II, RI._isDirty = !0, RI
+      scaleAndAddToRef(ss, ds) {
+        return ds._x += this._x * ss, ds._y += this._y * ss, ds._z += this._z * ss, ds._isDirty = !0, ds
       }
-      projectOnPlane(II, RI) {
-        return this.projectOnPlaneToRef(II, RI, new cI)
+      projectOnPlane(ss, ds) {
+        return this.projectOnPlaneToRef(ss, ds, new Ks)
       }
-      projectOnPlaneToRef(II, RI, sI) {
-        const WI = II.normal,
-          QI = II.d,
-          TI = XI.VJ[0];
-        this.subtractToRef(RI, TI), TI.normalize();
-        const eI = cI.Dot(TI, WI);
-        if (Math.abs(eI) < 1e-10) sI.qsI(1 / 0);
+      projectOnPlaneToRef(ss, ds, xs) {
+        const fs = ss.normal,
+          Bs = ss.d,
+          Gs = Fs.kK[0];
+        this.subtractToRef(ds, Gs), Gs.normalize();
+        const Ys = Ks.Dot(Gs, fs);
+        if (Math.abs(Ys) < 1e-10) xs.vxs(1 / 0);
         else {
-          const II = -(cI.Dot(RI, WI) + QI) / eI,
-            gI = TI.scaleInPlace(II);
-          RI.addToRef(gI, sI)
+          const ss = -(Ks.Dot(ds, fs) + Bs) / Ys,
+            Xs = Gs.scaleInPlace(ss);
+          ds.addToRef(Xs, xs)
         }
-        return sI
+        return xs
       }
-      equals(II) {
-        return II && this._x === II._x && this._y === II._y && this._z === II._z
+      equals(ss) {
+        return ss && this._x === ss._x && this._y === ss._y && this._z === ss._z
       }
-      equalsWithEpsilon(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WI.c;
-        return II && (0, gI.WithinEpsilon)(this._x, II._x, RI) && (0, gI.WithinEpsilon)(this._y, II._y, RI) && (0, gI.WithinEpsilon)(this._z, II._z, RI)
+      equalsWithEpsilon(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fs.b;
+        return ss && (0, Xs.WithinEpsilon)(this._x, ss._x, ds) && (0, Xs.WithinEpsilon)(this._y, ss._y, ds) && (0, Xs.WithinEpsilon)(this._z, ss._z, ds)
       }
-      BOI(II, RI, sI) {
-        return this._x === II && this._y === RI && this._z === sI
+      uEs(ss, ds, xs) {
+        return this._x === ss && this._y === ds && this._z === xs
       }
-      multiplyInPlace(II) {
-        return this._x *= II._x, this._y *= II._y, this._z *= II._z, this._isDirty = !0, this
+      multiplyInPlace(ss) {
+        return this._x *= ss._x, this._y *= ss._y, this._z *= ss._z, this._isDirty = !0, this
       }
-      multiply(II) {
-        return this.multiplyByFloats(II._x, II._y, II._z)
+      multiply(ss) {
+        return this.multiplyByFloats(ss._x, ss._y, ss._z)
       }
-      multiplyToRef(II, RI) {
-        return RI._x = this._x * II._x, RI._y = this._y * II._y, RI._z = this._z * II._z, RI._isDirty = !0, RI
+      multiplyToRef(ss, ds) {
+        return ds._x = this._x * ss._x, ds._y = this._y * ss._y, ds._z = this._z * ss._z, ds._isDirty = !0, ds
       }
-      multiplyByFloats(II, RI, sI) {
-        return new cI(this._x * II, this._y * RI, this._z * sI)
+      multiplyByFloats(ss, ds, xs) {
+        return new Ks(this._x * ss, this._y * ds, this._z * xs)
       }
-      divide(II) {
-        return new cI(this._x / II._x, this._y / II._y, this._z / II._z)
+      divide(ss) {
+        return new Ks(this._x / ss._x, this._y / ss._y, this._z / ss._z)
       }
-      divideToRef(II, RI) {
-        return RI._x = this._x / II._x, RI._y = this._y / II._y, RI._z = this._z / II._z, RI._isDirty = !0, RI
+      divideToRef(ss, ds) {
+        return ds._x = this._x / ss._x, ds._y = this._y / ss._y, ds._z = this._z / ss._z, ds._isDirty = !0, ds
       }
-      divideInPlace(II) {
-        return this._x = this._x / II._x, this._y = this._y / II._y, this._z = this._z / II._z, this._isDirty = !0, this
+      divideInPlace(ss) {
+        return this._x = this._x / ss._x, this._y = this._y / ss._y, this._z = this._z / ss._z, this._isDirty = !0, this
       }
-      minimizeInPlace(II) {
-        return this.minimizeInPlaceFromFloats(II._x, II._y, II._z)
+      minimizeInPlace(ss) {
+        return this.minimizeInPlaceFromFloats(ss._x, ss._y, ss._z)
       }
-      maximizeInPlace(II) {
-        return this.maximizeInPlaceFromFloats(II._x, II._y, II._z)
+      maximizeInPlace(ss) {
+        return this.maximizeInPlaceFromFloats(ss._x, ss._y, ss._z)
       }
-      minimizeInPlaceFromFloats(II, RI, sI) {
-        return II < this._x && (this.x = II), RI < this._y && (this.y = RI), sI < this._z && (this.z = sI), this
+      minimizeInPlaceFromFloats(ss, ds, xs) {
+        return ss < this._x && (this.x = ss), ds < this._y && (this.y = ds), xs < this._z && (this.z = xs), this
       }
-      maximizeInPlaceFromFloats(II, RI, sI) {
-        return II > this._x && (this.x = II), RI > this._y && (this.y = RI), sI > this._z && (this.z = sI), this
+      maximizeInPlaceFromFloats(ss, ds, xs) {
+        return ss > this._x && (this.x = ss), ds > this._y && (this.y = ds), xs > this._z && (this.z = xs), this
       }
-      isNonUniformWithinEpsilon(II) {
-        const RI = Math.abs(this._x),
-          sI = Math.abs(this._y);
-        if (!(0, gI.WithinEpsilon)(RI, sI, II)) return !0;
-        const WI = Math.abs(this._z);
-        return !(0, gI.WithinEpsilon)(RI, WI, II) || !(0, gI.WithinEpsilon)(sI, WI, II)
+      isNonUniformWithinEpsilon(ss) {
+        const ds = Math.abs(this._x),
+          xs = Math.abs(this._y);
+        if (!(0, Xs.WithinEpsilon)(ds, xs, ss)) return !0;
+        const fs = Math.abs(this._z);
+        return !(0, Xs.WithinEpsilon)(ds, fs, ss) || !(0, Xs.WithinEpsilon)(xs, fs, ss)
       }
       get isNonUniform() {
-        const II = Math.abs(this._x);
-        if (II !== Math.abs(this._y)) return !0;
-        return II !== Math.abs(this._z)
+        const ss = Math.abs(this._x);
+        if (ss !== Math.abs(this._y)) return !0;
+        return ss !== Math.abs(this._z)
       }
-      floorToRef(II) {
-        return II._x = Math.floor(this._x), II._y = Math.floor(this._y), II._z = Math.floor(this._z), II._isDirty = !0, II
+      floorToRef(ss) {
+        return ss._x = Math.floor(this._x), ss._y = Math.floor(this._y), ss._z = Math.floor(this._z), ss._isDirty = !0, ss
       }
       floor() {
-        return new cI(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
+        return new Ks(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
       }
-      fractToRef(II) {
-        return II._x = this._x - Math.floor(this._x), II._y = this._y - Math.floor(this._y), II._z = this._z - Math.floor(this._z), II._isDirty = !0, II
+      fractToRef(ss) {
+        return ss._x = this._x - Math.floor(this._x), ss._y = this._y - Math.floor(this._y), ss._z = this._z - Math.floor(this._z), ss._isDirty = !0, ss
       }
       fract() {
-        return new cI(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
+        return new Ks(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
       }
       length() {
         return Math.sqrt(this.lengthSquared())
@@ -709,438 +709,438 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      reorderInPlace(II) {
-        if ("xyz" === (II = II.toLowerCase())) return this;
-        const RI = XI.VJ[0].VV(this);
-        return this.x = RI[II[0]], this.y = RI[II[1]], this.z = RI[II[2]], this
+      reorderInPlace(ss) {
+        if ("xyz" === (ss = ss.toLowerCase())) return this;
+        const ds = Fs.kK[0].Xk(this);
+        return this.x = ds[ss[0]], this.y = ds[ss[1]], this.z = ds[ss[2]], this
       }
-      rotateByQuaternionToRef(II, RI) {
-        return II.toRotationMatrix(XI.Matrix[0]), cI.TransformCoordinatesToRef(this, XI.Matrix[0], RI), RI
+      rotateByQuaternionToRef(ss, ds) {
+        return ss.toRotationMatrix(Fs.Matrix[0]), Ks.TransformCoordinatesToRef(this, Fs.Matrix[0], ds), ds
       }
-      rotateByQuaternionAroundPointToRef(II, RI, sI) {
-        return this.subtractToRef(RI, XI.VJ[0]), XI.VJ[0].rotateByQuaternionToRef(II, XI.VJ[0]), RI.addToRef(XI.VJ[0], sI), sI
+      rotateByQuaternionAroundPointToRef(ss, ds, xs) {
+        return this.subtractToRef(ds, Fs.kK[0]), Fs.kK[0].rotateByQuaternionToRef(ss, Fs.kK[0]), ds.addToRef(Fs.kK[0], xs), xs
       }
-      cross(II) {
-        return cI.CrossToRef(this, II, new cI)
+      cross(ss) {
+        return Ks.CrossToRef(this, ss, new Ks)
       }
-      normalizeFromLength(II) {
-        return 0 === II || 1 === II ? this : this.scaleInPlace(1 / II)
+      normalizeFromLength(ss) {
+        return 0 === ss || 1 === ss ? this : this.scaleInPlace(1 / ss)
       }
       normalizeToNew() {
-        return this.normalizeToRef(new cI)
+        return this.normalizeToRef(new Ks)
       }
-      normalizeToRef(II) {
-        const RI = this.length();
-        return 0 === RI || 1 === RI ? (II._x = this._x, II._y = this._y, II._z = this._z, II._isDirty = !0, II) : this.scaleToRef(1 / RI, II)
+      normalizeToRef(ss) {
+        const ds = this.length();
+        return 0 === ds || 1 === ds ? (ss._x = this._x, ss._y = this._y, ss._z = this._z, ss._isDirty = !0, ss) : this.scaleToRef(1 / ds, ss)
       }
       clone() {
-        return new cI(this._x, this._y, this._z)
+        return new Ks(this._x, this._y, this._z)
       }
-      VV(II) {
-        return this.GsI(II._x, II._y, II._z)
+      Xk(ss) {
+        return this.Bfs(ss._x, ss._y, ss._z)
       }
-      GsI(II, RI, sI) {
-        return this._x = II, this._y = RI, this._z = sI, this._isDirty = !0, this
+      Bfs(ss, ds, xs) {
+        return this._x = ss, this._y = ds, this._z = xs, this._isDirty = !0, this
       }
-      set(II, RI, sI) {
-        return this.GsI(II, RI, sI)
+      set(ss, ds, xs) {
+        return this.Bfs(ss, ds, xs)
       }
-      qsI(II) {
-        return this._x = this._y = this._z = II, this._isDirty = !0, this
+      vxs(ss) {
+        return this._x = this._y = this._z = ss, this._isDirty = !0, this
       }
-      static GetClipFactor(II, RI, sI, WI) {
-        const QI = cI.Dot(II, sI);
-        return (QI - WI) / (QI - cI.Dot(RI, sI))
+      static GetClipFactor(ss, ds, xs, fs) {
+        const Bs = Ks.Dot(ss, xs);
+        return (Bs - fs) / (Bs - Ks.Dot(ds, xs))
       }
-      static GetAngleBetweenVectors(II, RI, sI) {
-        const WI = II.normalizeToRef(XI.VJ[1]),
-          QI = RI.normalizeToRef(XI.VJ[2]);
-        let TI = cI.Dot(WI, QI);
-        TI = (0, gI.Clamp)(TI, -1, 1);
-        const eI = Math.acos(TI),
-          MI = XI.VJ[3];
-        return cI.CrossToRef(WI, QI, MI), cI.Dot(MI, sI) > 0 ? isNaN(eI) ? 0 : eI : isNaN(eI) ? -Math.PI : -Math.acos(TI)
+      static GetAngleBetweenVectors(ss, ds, xs) {
+        const fs = ss.normalizeToRef(Fs.kK[1]),
+          Bs = ds.normalizeToRef(Fs.kK[2]);
+        let Gs = Ks.Dot(fs, Bs);
+        Gs = (0, Xs.Clamp)(Gs, -1, 1);
+        const Ys = Math.acos(Gs),
+          rs = Fs.kK[3];
+        return Ks.CrossToRef(fs, Bs, rs), Ks.Dot(rs, xs) > 0 ? isNaN(Ys) ? 0 : Ys : isNaN(Ys) ? -Math.PI : -Math.acos(Gs)
       }
-      static GetAngleBetweenVectorsOnPlane(II, RI, sI) {
-        XI.VJ[0].VV(II);
-        const WI = XI.VJ[0];
-        XI.VJ[1].VV(RI);
-        const QI = XI.VJ[1];
-        XI.VJ[2].VV(sI);
-        const TI = XI.VJ[2],
-          eI = XI.VJ[3],
-          MI = XI.VJ[4];
-        WI.normalize(), QI.normalize(), TI.normalize(), cI.CrossToRef(TI, WI, eI), cI.CrossToRef(eI, TI, MI);
-        const OI = Math.atan2(cI.Dot(QI, eI), cI.Dot(QI, MI));
-        return (0, gI.NormalizeRadians)(OI)
+      static GetAngleBetweenVectorsOnPlane(ss, ds, xs) {
+        Fs.kK[0].Xk(ss);
+        const fs = Fs.kK[0];
+        Fs.kK[1].Xk(ds);
+        const Bs = Fs.kK[1];
+        Fs.kK[2].Xk(xs);
+        const Gs = Fs.kK[2],
+          Ys = Fs.kK[3],
+          rs = Fs.kK[4];
+        fs.normalize(), Bs.normalize(), Gs.normalize(), Ks.CrossToRef(Gs, fs, Ys), Ks.CrossToRef(Ys, Gs, rs);
+        const Es = Math.atan2(Ks.Dot(Bs, Ys), Ks.Dot(Bs, rs));
+        return (0, Xs.NormalizeRadians)(Es)
       }
-      static PitchYawRollToMoveBetweenPointsToRef(II, RI, sI) {
-        const WI = wI.VJ[0];
-        return RI.subtractToRef(II, WI), sI._y = Math.atan2(WI.x, WI.z) || 0, sI._x = Math.atan2(Math.sqrt(WI.x ** 2 + WI.z ** 2), WI.y) || 0, sI._z = 0, sI._isDirty = !0, sI
+      static PitchYawRollToMoveBetweenPointsToRef(ss, ds, xs) {
+        const fs = is.kK[0];
+        return ds.subtractToRef(ss, fs), xs._y = Math.atan2(fs.x, fs.z) || 0, xs._x = Math.atan2(Math.sqrt(fs.x ** 2 + fs.z ** 2), fs.y) || 0, xs._z = 0, xs._isDirty = !0, xs
       }
-      static PitchYawRollToMoveBetweenPoints(II, RI) {
-        const sI = cI.Zero();
-        return cI.PitchYawRollToMoveBetweenPointsToRef(II, RI, sI)
+      static PitchYawRollToMoveBetweenPoints(ss, ds) {
+        const xs = Ks.Zero();
+        return Ks.PitchYawRollToMoveBetweenPointsToRef(ss, ds, xs)
       }
-      static SlerpToRef(II, RI, sI, QI) {
-        sI = (0, gI.Clamp)(sI, 0, 1);
-        const TI = XI.VJ[0],
-          eI = XI.VJ[1];
-        TI.VV(II);
-        const MI = TI.length();
-        TI.normalizeFromLength(MI), eI.VV(RI);
-        const OI = eI.length();
-        eI.normalizeFromLength(OI);
-        const lI = cI.Dot(TI, eI);
-        let AI, zI;
-        if (lI < 1 - WI.c) {
-          const II = Math.acos(lI),
-            RI = 1 / Math.sin(II);
-          AI = Math.sin((1 - sI) * II) * RI, zI = Math.sin(sI * II) * RI
-        } else AI = 1 - sI, zI = sI;
-        return TI.scaleInPlace(AI), eI.scaleInPlace(zI), QI.VV(TI).addInPlace(eI), QI.scaleInPlace((0, gI.Lerp)(MI, OI, sI)), QI
+      static SlerpToRef(ss, ds, xs, Bs) {
+        xs = (0, Xs.Clamp)(xs, 0, 1);
+        const Gs = Fs.kK[0],
+          Ys = Fs.kK[1];
+        Gs.Xk(ss);
+        const rs = Gs.length();
+        Gs.normalizeFromLength(rs), Ys.Xk(ds);
+        const Es = Ys.length();
+        Ys.normalizeFromLength(Es);
+        const qs = Ks.Dot(Gs, Ys);
+        let Ns, ws;
+        if (qs < 1 - fs.b) {
+          const ss = Math.acos(qs),
+            ds = 1 / Math.sin(ss);
+          Ns = Math.sin((1 - xs) * ss) * ds, ws = Math.sin(xs * ss) * ds
+        } else Ns = 1 - xs, ws = xs;
+        return Gs.scaleInPlace(Ns), Ys.scaleInPlace(ws), Bs.Xk(Gs).addInPlace(Ys), Bs.scaleInPlace((0, Xs.Lerp)(rs, Es, xs)), Bs
       }
-      static SmoothToRef(II, RI, sI, WI, QI) {
-        return cI.SlerpToRef(II, RI, 0 === WI ? 1 : sI / WI, QI), QI
+      static SmoothToRef(ss, ds, xs, fs, Bs) {
+        return Ks.SlerpToRef(ss, ds, 0 === fs ? 1 : xs / fs, Bs), Bs
       }
-      static FromArray(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new cI(II[RI], II[RI + 1], II[RI + 2])
+      static FromArray(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Ks(ss[ds], ss[ds + 1], ss[ds + 2])
       }
-      static FromFloatArray(II, RI) {
-        return cI.FromArray(II, RI)
+      static FromFloatArray(ss, ds) {
+        return Ks.FromArray(ss, ds)
       }
-      static FromArrayToRef(II, RI, sI) {
-        return sI._x = II[RI], sI._y = II[RI + 1], sI._z = II[RI + 2], sI._isDirty = !0, sI
+      static FromArrayToRef(ss, ds, xs) {
+        return xs._x = ss[ds], xs._y = ss[ds + 1], xs._z = ss[ds + 2], xs._isDirty = !0, xs
       }
-      static FromFloatArrayToRef(II, RI, sI) {
-        return cI.FromArrayToRef(II, RI, sI)
+      static FromFloatArrayToRef(ss, ds, xs) {
+        return Ks.FromArrayToRef(ss, ds, xs)
       }
-      static FromFloatsToRef(II, RI, sI, WI) {
-        return WI.GsI(II, RI, sI), WI
+      static FromFloatsToRef(ss, ds, xs, fs) {
+        return fs.Bfs(ss, ds, xs), fs
       }
       static Zero() {
-        return new cI(0, 0, 0)
+        return new Ks(0, 0, 0)
       }
       static One() {
-        return new cI(1, 1, 1)
+        return new Ks(1, 1, 1)
       }
       static Up() {
-        return new cI(0, 1, 0)
+        return new Ks(0, 1, 0)
       }
       static get UpReadOnly() {
-        return cI._UpReadOnly
+        return Ks._UpReadOnly
       }
       static get DownReadOnly() {
-        return cI._DownReadOnly
+        return Ks._DownReadOnly
       }
       static get RightReadOnly() {
-        return cI._RightReadOnly
+        return Ks._RightReadOnly
       }
       static get LeftReadOnly() {
-        return cI._LeftReadOnly
+        return Ks._LeftReadOnly
       }
       static get LeftHandedForwardReadOnly() {
-        return cI._LeftHandedForwardReadOnly
+        return Ks._LeftHandedForwardReadOnly
       }
       static get RightHandedForwardReadOnly() {
-        return cI._RightHandedForwardReadOnly
+        return Ks._RightHandedForwardReadOnly
       }
       static get LeftHandedBackwardReadOnly() {
-        return cI._LeftHandedBackwardReadOnly
+        return Ks._LeftHandedBackwardReadOnly
       }
       static get RightHandedBackwardReadOnly() {
-        return cI._RightHandedBackwardReadOnly
+        return Ks._RightHandedBackwardReadOnly
       }
       static get ZeroReadOnly() {
-        return cI._ZeroReadOnly
+        return Ks._ZeroReadOnly
       }
       static get OneReadOnly() {
-        return cI._OneReadOnly
+        return Ks._OneReadOnly
       }
       static Down() {
-        return new cI(0, -1, 0)
+        return new Ks(0, -1, 0)
       }
       static Forward() {
-        return new cI(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
+        return new Ks(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
       }
       static Backward() {
-        return new cI(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
+        return new Ks(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
       }
       static Right() {
-        return new cI(1, 0, 0)
+        return new Ks(1, 0, 0)
       }
       static Left() {
-        return new cI(-1, 0, 0)
+        return new Ks(-1, 0, 0)
       }
       static Random() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new cI((0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Ks((0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds))
       }
       static RandomToRef() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).GsI((0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).Bfs((0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds))
       }
-      static TransformCoordinates(II, RI) {
-        const sI = cI.Zero();
-        return cI.TransformCoordinatesToRef(II, RI, sI), sI
+      static TransformCoordinates(ss, ds) {
+        const xs = Ks.Zero();
+        return Ks.TransformCoordinatesToRef(ss, ds, xs), xs
       }
-      static TransformCoordinatesToRef(II, RI, sI) {
-        return cI.TransformCoordinatesFromFloatsToRef(II._x, II._y, II._z, RI, sI), sI
+      static TransformCoordinatesToRef(ss, ds, xs) {
+        return Ks.TransformCoordinatesFromFloatsToRef(ss._x, ss._y, ss._z, ds, xs), xs
       }
-      static TransformCoordinatesFromFloatsToRef(II, RI, sI, WI, QI) {
-        const TI = WI.m,
-          eI = II * TI[0] + RI * TI[4] + sI * TI[8] + TI[12],
-          gI = II * TI[1] + RI * TI[5] + sI * TI[9] + TI[13],
-          MI = II * TI[2] + RI * TI[6] + sI * TI[10] + TI[14],
-          OI = 1 / (II * TI[3] + RI * TI[7] + sI * TI[11] + TI[15]);
-        return QI._x = eI * OI, QI._y = gI * OI, QI._z = MI * OI, QI._isDirty = !0, QI
+      static TransformCoordinatesFromFloatsToRef(ss, ds, xs, fs, Bs) {
+        const Gs = fs.m,
+          Ys = ss * Gs[0] + ds * Gs[4] + xs * Gs[8] + Gs[12],
+          Xs = ss * Gs[1] + ds * Gs[5] + xs * Gs[9] + Gs[13],
+          rs = ss * Gs[2] + ds * Gs[6] + xs * Gs[10] + Gs[14],
+          Es = 1 / (ss * Gs[3] + ds * Gs[7] + xs * Gs[11] + Gs[15]);
+        return Bs._x = Ys * Es, Bs._y = Xs * Es, Bs._z = rs * Es, Bs._isDirty = !0, Bs
       }
-      static TransformNormal(II, RI) {
-        const sI = cI.Zero();
-        return cI.TransformNormalToRef(II, RI, sI), sI
+      static TransformNormal(ss, ds) {
+        const xs = Ks.Zero();
+        return Ks.TransformNormalToRef(ss, ds, xs), xs
       }
-      static TransformNormalToRef(II, RI, sI) {
-        return this.TransformNormalFromFloatsToRef(II._x, II._y, II._z, RI, sI), sI
+      static TransformNormalToRef(ss, ds, xs) {
+        return this.TransformNormalFromFloatsToRef(ss._x, ss._y, ss._z, ds, xs), xs
       }
-      static TransformNormalFromFloatsToRef(II, RI, sI, WI, QI) {
-        const TI = WI.m;
-        return QI._x = II * TI[0] + RI * TI[4] + sI * TI[8], QI._y = II * TI[1] + RI * TI[5] + sI * TI[9], QI._z = II * TI[2] + RI * TI[6] + sI * TI[10], QI._isDirty = !0, QI
+      static TransformNormalFromFloatsToRef(ss, ds, xs, fs, Bs) {
+        const Gs = fs.m;
+        return Bs._x = ss * Gs[0] + ds * Gs[4] + xs * Gs[8], Bs._y = ss * Gs[1] + ds * Gs[5] + xs * Gs[9], Bs._z = ss * Gs[2] + ds * Gs[6] + xs * Gs[10], Bs._isDirty = !0, Bs
       }
-      static CatmullRom(II, RI, sI, WI, QI) {
-        const TI = QI * QI,
-          eI = QI * TI,
-          gI = .5 * (2 * RI._x + (-II._x + sI._x) * QI + (2 * II._x - 5 * RI._x + 4 * sI._x - WI._x) * TI + (-II._x + 3 * RI._x - 3 * sI._x + WI._x) * eI),
-          MI = .5 * (2 * RI._y + (-II._y + sI._y) * QI + (2 * II._y - 5 * RI._y + 4 * sI._y - WI._y) * TI + (-II._y + 3 * RI._y - 3 * sI._y + WI._y) * eI),
-          OI = .5 * (2 * RI._z + (-II._z + sI._z) * QI + (2 * II._z - 5 * RI._z + 4 * sI._z - WI._z) * TI + (-II._z + 3 * RI._z - 3 * sI._z + WI._z) * eI);
-        return new cI(gI, MI, OI)
+      static CatmullRom(ss, ds, xs, fs, Bs) {
+        const Gs = Bs * Bs,
+          Ys = Bs * Gs,
+          Xs = .5 * (2 * ds._x + (-ss._x + xs._x) * Bs + (2 * ss._x - 5 * ds._x + 4 * xs._x - fs._x) * Gs + (-ss._x + 3 * ds._x - 3 * xs._x + fs._x) * Ys),
+          rs = .5 * (2 * ds._y + (-ss._y + xs._y) * Bs + (2 * ss._y - 5 * ds._y + 4 * xs._y - fs._y) * Gs + (-ss._y + 3 * ds._y - 3 * xs._y + fs._y) * Ys),
+          Es = .5 * (2 * ds._z + (-ss._z + xs._z) * Bs + (2 * ss._z - 5 * ds._z + 4 * xs._z - fs._z) * Gs + (-ss._z + 3 * ds._z - 3 * xs._z + fs._z) * Ys);
+        return new Ks(Xs, rs, Es)
       }
-      static Clamp(II, RI, sI) {
-        const WI = new cI;
-        return cI.ClampToRef(II, RI, sI, WI), WI
+      static Clamp(ss, ds, xs) {
+        const fs = new Ks;
+        return Ks.ClampToRef(ss, ds, xs, fs), fs
       }
-      static ClampToRef(II, RI, sI, WI) {
-        let QI = II._x;
-        QI = QI > sI._x ? sI._x : QI, QI = QI < RI._x ? RI._x : QI;
-        let TI = II._y;
-        TI = TI > sI._y ? sI._y : TI, TI = TI < RI._y ? RI._y : TI;
-        let eI = II._z;
-        return eI = eI > sI._z ? sI._z : eI, eI = eI < RI._z ? RI._z : eI, WI.GsI(QI, TI, eI), WI
+      static ClampToRef(ss, ds, xs, fs) {
+        let Bs = ss._x;
+        Bs = Bs > xs._x ? xs._x : Bs, Bs = Bs < ds._x ? ds._x : Bs;
+        let Gs = ss._y;
+        Gs = Gs > xs._y ? xs._y : Gs, Gs = Gs < ds._y ? ds._y : Gs;
+        let Ys = ss._z;
+        return Ys = Ys > xs._z ? xs._z : Ys, Ys = Ys < ds._z ? ds._z : Ys, fs.Bfs(Bs, Gs, Ys), fs
       }
-      static CheckExtends(II, RI, sI) {
-        RI.minimizeInPlace(II), sI.maximizeInPlace(II)
+      static CheckExtends(ss, ds, xs) {
+        ds.minimizeInPlace(ss), xs.maximizeInPlace(ss)
       }
-      static Hermite(II, RI, sI, WI, QI) {
-        const TI = QI * QI,
-          eI = QI * TI,
-          gI = 2 * eI - 3 * TI + 1,
-          MI = -2 * eI + 3 * TI,
-          OI = eI - 2 * TI + QI,
-          lI = eI - TI,
-          AI = II._x * gI + sI._x * MI + RI._x * OI + WI._x * lI,
-          zI = II._y * gI + sI._y * MI + RI._y * OI + WI._y * lI,
-          JI = II._z * gI + sI._z * MI + RI._z * OI + WI._z * lI;
-        return new cI(AI, zI, JI)
+      static Hermite(ss, ds, xs, fs, Bs) {
+        const Gs = Bs * Bs,
+          Ys = Bs * Gs,
+          Xs = 2 * Ys - 3 * Gs + 1,
+          rs = -2 * Ys + 3 * Gs,
+          Es = Ys - 2 * Gs + Bs,
+          qs = Ys - Gs,
+          Ns = ss._x * Xs + xs._x * rs + ds._x * Es + fs._x * qs,
+          ws = ss._y * Xs + xs._y * rs + ds._y * Es + fs._y * qs,
+          Ls = ss._z * Xs + xs._z * rs + ds._z * Es + fs._z * qs;
+        return new Ks(Ns, ws, Ls)
       }
-      static Hermite1stDerivative(II, RI, sI, WI, QI) {
-        const TI = new cI;
-        return this.Hermite1stDerivativeToRef(II, RI, sI, WI, QI, TI), TI
+      static Hermite1stDerivative(ss, ds, xs, fs, Bs) {
+        const Gs = new Ks;
+        return this.Hermite1stDerivativeToRef(ss, ds, xs, fs, Bs, Gs), Gs
       }
-      static Hermite1stDerivativeToRef(II, RI, sI, WI, QI, TI) {
-        const eI = QI * QI;
-        return TI._x = 6 * (eI - QI) * II._x + (3 * eI - 4 * QI + 1) * RI._x + 6 * (-eI + QI) * sI._x + (3 * eI - 2 * QI) * WI._x, TI._y = 6 * (eI - QI) * II._y + (3 * eI - 4 * QI + 1) * RI._y + 6 * (-eI + QI) * sI._y + (3 * eI - 2 * QI) * WI._y, TI._z = 6 * (eI - QI) * II._z + (3 * eI - 4 * QI + 1) * RI._z + 6 * (-eI + QI) * sI._z + (3 * eI - 2 * QI) * WI._z, TI._isDirty = !0, TI
+      static Hermite1stDerivativeToRef(ss, ds, xs, fs, Bs, Gs) {
+        const Ys = Bs * Bs;
+        return Gs._x = 6 * (Ys - Bs) * ss._x + (3 * Ys - 4 * Bs + 1) * ds._x + 6 * (-Ys + Bs) * xs._x + (3 * Ys - 2 * Bs) * fs._x, Gs._y = 6 * (Ys - Bs) * ss._y + (3 * Ys - 4 * Bs + 1) * ds._y + 6 * (-Ys + Bs) * xs._y + (3 * Ys - 2 * Bs) * fs._y, Gs._z = 6 * (Ys - Bs) * ss._z + (3 * Ys - 4 * Bs + 1) * ds._z + 6 * (-Ys + Bs) * xs._z + (3 * Ys - 2 * Bs) * fs._z, Gs._isDirty = !0, Gs
       }
-      static Lerp(II, RI, sI) {
-        const WI = new cI(0, 0, 0);
-        return cI.LerpToRef(II, RI, sI, WI), WI
+      static Lerp(ss, ds, xs) {
+        const fs = new Ks(0, 0, 0);
+        return Ks.LerpToRef(ss, ds, xs, fs), fs
       }
-      static LerpToRef(II, RI, sI, WI) {
-        return WI._x = II._x + (RI._x - II._x) * sI, WI._y = II._y + (RI._y - II._y) * sI, WI._z = II._z + (RI._z - II._z) * sI, WI._isDirty = !0, WI
+      static LerpToRef(ss, ds, xs, fs) {
+        return fs._x = ss._x + (ds._x - ss._x) * xs, fs._y = ss._y + (ds._y - ss._y) * xs, fs._z = ss._z + (ds._z - ss._z) * xs, fs._isDirty = !0, fs
       }
-      static Dot(II, RI) {
-        return II._x * RI._x + II._y * RI._y + II._z * RI._z
+      static Dot(ss, ds) {
+        return ss._x * ds._x + ss._y * ds._y + ss._z * ds._z
       }
-      dot(II) {
-        return this._x * II._x + this._y * II._y + this._z * II._z
+      dot(ss) {
+        return this._x * ss._x + this._y * ss._y + this._z * ss._z
       }
-      static Cross(II, RI) {
-        const sI = new cI;
-        return cI.CrossToRef(II, RI, sI), sI
+      static Cross(ss, ds) {
+        const xs = new Ks;
+        return Ks.CrossToRef(ss, ds, xs), xs
       }
-      static CrossToRef(II, RI, sI) {
-        const WI = II._y * RI._z - II._z * RI._y,
-          QI = II._z * RI._x - II._x * RI._z,
-          TI = II._x * RI._y - II._y * RI._x;
-        return sI.GsI(WI, QI, TI), sI
+      static CrossToRef(ss, ds, xs) {
+        const fs = ss._y * ds._z - ss._z * ds._y,
+          Bs = ss._z * ds._x - ss._x * ds._z,
+          Gs = ss._x * ds._y - ss._y * ds._x;
+        return xs.Bfs(fs, Bs, Gs), xs
       }
-      static Normalize(II) {
-        const RI = cI.Zero();
-        return cI.NormalizeToRef(II, RI), RI
+      static Normalize(ss) {
+        const ds = Ks.Zero();
+        return Ks.NormalizeToRef(ss, ds), ds
       }
-      static NormalizeToRef(II, RI) {
-        return II.normalizeToRef(RI), RI
+      static NormalizeToRef(ss, ds) {
+        return ss.normalizeToRef(ds), ds
       }
-      static Project(II, RI, sI, WI) {
-        const QI = new cI;
-        return cI.ProjectToRef(II, RI, sI, WI, QI), QI
+      static Project(ss, ds, xs, fs) {
+        const Bs = new Ks;
+        return Ks.ProjectToRef(ss, ds, xs, fs, Bs), Bs
       }
-      static ProjectToRef(II, RI, sI, WI, QI) {
-        const TI = WI.width,
-          gI = WI.height,
-          MI = WI.x,
-          OI = WI.y,
-          lI = XI.Matrix[1],
-          AI = eI.e.LastCreatedEngine?.isNDCHalfZRange,
-          zI = AI ? 1 : .5,
-          JI = AI ? 0 : .5;
-        qI.FromValuesToRef(TI / 2, 0, 0, 0, 0, -gI / 2, 0, 0, 0, 0, zI, 0, MI + TI / 2, gI / 2 + OI, JI, 1, lI);
-        const wI = XI.Matrix[0];
-        return RI.multiplyToRef(sI, wI), wI.multiplyToRef(lI, wI), cI.TransformCoordinatesToRef(II, wI, QI), QI
+      static ProjectToRef(ss, ds, xs, fs, Bs) {
+        const Gs = fs.width,
+          Xs = fs.height,
+          rs = fs.x,
+          Es = fs.y,
+          qs = Fs.Matrix[1],
+          Ns = Ys.c.LastCreatedEngine?.isNDCHalfZRange,
+          ws = Ns ? 1 : .5,
+          Ls = Ns ? 0 : .5;
+        Vs.FromValuesToRef(Gs / 2, 0, 0, 0, 0, -Xs / 2, 0, 0, 0, 0, ws, 0, rs + Gs / 2, Xs / 2 + Es, Ls, 1, qs);
+        const is = Fs.Matrix[0];
+        return ds.multiplyToRef(xs, is), is.multiplyToRef(qs, is), Ks.TransformCoordinatesToRef(ss, is, Bs), Bs
       }
-      static Reflect(II, RI) {
-        return this.ReflectToRef(II, RI, new cI)
+      static Reflect(ss, ds) {
+        return this.ReflectToRef(ss, ds, new Ks)
       }
-      static ReflectToRef(II, RI, sI) {
-        const WI = wI.VJ[0];
-        return WI.VV(RI).scaleInPlace(2 * cI.Dot(II, RI)), sI.VV(II).MOI(WI)
+      static ReflectToRef(ss, ds, xs) {
+        const fs = is.kK[0];
+        return fs.Xk(ds).scaleInPlace(2 * Ks.Dot(ss, ds)), xs.Xk(ss).yrs(fs)
       }
-      static UnprojectFromTransform(II, RI, sI, WI, QI) {
-        return this.Unproject(II, RI, sI, WI, QI, qI.IdentityReadOnly)
+      static UnprojectFromTransform(ss, ds, xs, fs, Bs) {
+        return this.Unproject(ss, ds, xs, fs, Bs, Vs.IdentityReadOnly)
       }
-      static Unproject(II, RI, sI, WI, QI, TI) {
-        const eI = new cI;
-        return cI.UnprojectToRef(II, RI, sI, WI, QI, TI, eI), eI
+      static Unproject(ss, ds, xs, fs, Bs, Gs) {
+        const Ys = new Ks;
+        return Ks.UnprojectToRef(ss, ds, xs, fs, Bs, Gs, Ys), Ys
       }
-      static UnprojectToRef(II, RI, sI, WI, QI, TI, eI) {
-        return cI.UnprojectFloatsToRef(II._x, II._y, II._z, RI, sI, WI, QI, TI, eI), eI
+      static UnprojectToRef(ss, ds, xs, fs, Bs, Gs, Ys) {
+        return Ks.UnprojectFloatsToRef(ss._x, ss._y, ss._z, ds, xs, fs, Bs, Gs, Ys), Ys
       }
-      static UnprojectFloatsToRef(II, RI, sI, WI, QI, TI, gI, MI, OI) {
-        const lI = XI.Matrix[0];
-        TI.multiplyToRef(gI, lI), lI.multiplyToRef(MI, lI), lI.invert();
-        const AI = XI.VJ[0];
-        return AI.x = II / WI * 2 - 1, AI.y = -(RI / QI * 2 - 1), eI.e.LastCreatedEngine?.isNDCHalfZRange ? AI.z = sI : AI.z = 2 * sI - 1, cI.TransformCoordinatesToRef(AI, lI, OI), OI
+      static UnprojectFloatsToRef(ss, ds, xs, fs, Bs, Gs, Xs, rs, Es) {
+        const qs = Fs.Matrix[0];
+        Gs.multiplyToRef(Xs, qs), qs.multiplyToRef(rs, qs), qs.invert();
+        const Ns = Fs.kK[0];
+        return Ns.x = ss / fs * 2 - 1, Ns.y = -(ds / Bs * 2 - 1), Ys.c.LastCreatedEngine?.isNDCHalfZRange ? Ns.z = xs : Ns.z = 2 * xs - 1, Ks.TransformCoordinatesToRef(Ns, qs, Es), Es
       }
-      static Minimize(II, RI) {
-        const sI = new cI;
-        return sI.VV(II), sI.minimizeInPlace(RI), sI
+      static Minimize(ss, ds) {
+        const xs = new Ks;
+        return xs.Xk(ss), xs.minimizeInPlace(ds), xs
       }
-      static Maximize(II, RI) {
-        const sI = new cI;
-        return sI.VV(II), sI.maximizeInPlace(RI), sI
+      static Maximize(ss, ds) {
+        const xs = new Ks;
+        return xs.Xk(ss), xs.maximizeInPlace(ds), xs
       }
-      static Distance(II, RI) {
-        return Math.sqrt(cI.DistanceSquared(II, RI))
+      static Distance(ss, ds) {
+        return Math.sqrt(Ks.DistanceSquared(ss, ds))
       }
-      static DistanceSquared(II, RI) {
-        const sI = II._x - RI._x,
-          WI = II._y - RI._y,
-          QI = II._z - RI._z;
-        return sI * sI + WI * WI + QI * QI
+      static DistanceSquared(ss, ds) {
+        const xs = ss._x - ds._x,
+          fs = ss._y - ds._y,
+          Bs = ss._z - ds._z;
+        return xs * xs + fs * fs + Bs * Bs
       }
-      static ProjectOnTriangleToRef(II, RI, sI, QI, TI) {
-        const eI = XI.VJ[0],
-          MI = XI.VJ[1],
-          OI = XI.VJ[2],
-          lI = XI.VJ[3],
-          AI = XI.VJ[4];
-        sI.subtractToRef(RI, eI), QI.subtractToRef(RI, MI), QI.subtractToRef(sI, OI);
-        const zI = eI.length(),
-          JI = MI.length(),
-          qI = OI.length();
-        if (zI < WI.c || JI < WI.c || qI < WI.c) return TI.VV(RI), cI.Distance(II, RI);
-        II.subtractToRef(RI, AI), cI.CrossToRef(eI, MI, lI);
-        const wI = lI.length();
-        if (wI < WI.c) return TI.VV(RI), cI.Distance(II, RI);
-        lI.normalizeFromLength(wI);
-        let EI = AI.length();
-        if (EI < WI.c) return TI.VV(RI), 0;
-        AI.normalizeFromLength(EI);
-        const kI = cI.Dot(lI, AI),
-          bI = XI.VJ[5],
-          xI = XI.VJ[6];
-        bI.VV(lI).scaleInPlace(-EI * kI), xI.VV(II).addInPlace(bI);
-        const SI = XI.VJ[4],
-          HI = XI.VJ[5],
-          pI = XI.VJ[7],
-          vI = XI.VJ[8];
-        SI.VV(eI).scaleInPlace(1 / zI), vI.VV(MI).scaleInPlace(1 / JI), SI.addInPlace(vI).scaleInPlace(-1), HI.VV(eI).scaleInPlace(-1 / zI), vI.VV(OI).scaleInPlace(1 / qI), HI.addInPlace(vI).scaleInPlace(-1), pI.VV(OI).scaleInPlace(-1 / qI), vI.VV(MI).scaleInPlace(-1 / JI), pI.addInPlace(vI).scaleInPlace(-1);
-        const KI = XI.VJ[9];
-        let rI;
-        KI.VV(xI).MOI(RI), cI.CrossToRef(SI, KI, vI), rI = cI.Dot(vI, lI);
-        const dI = rI;
-        KI.VV(xI).MOI(sI), cI.CrossToRef(HI, KI, vI), rI = cI.Dot(vI, lI);
-        const jI = rI;
-        KI.VV(xI).MOI(QI), cI.CrossToRef(pI, KI, vI), rI = cI.Dot(vI, lI);
-        const nI = rI,
-          ZI = XI.VJ[10];
-        let LI, CI;
-        dI > 0 && jI < 0 ? (ZI.VV(eI), LI = RI, CI = sI) : jI > 0 && nI < 0 ? (ZI.VV(OI), LI = sI, CI = QI) : (ZI.VV(MI).scaleInPlace(-1), LI = QI, CI = RI);
-        const FI = XI.VJ[9],
-          iI = XI.VJ[4];
-        LI.subtractToRef(xI, vI), CI.subtractToRef(xI, FI), cI.CrossToRef(vI, FI, iI);
-        if (!(cI.Dot(iI, lI) < 0)) return TI.VV(xI), Math.abs(EI * kI);
-        const mI = XI.VJ[5];
-        cI.CrossToRef(ZI, iI, mI), mI.normalize();
-        const VI = XI.VJ[9];
-        VI.VV(LI).MOI(xI);
-        const DI = VI.length();
-        if (DI < WI.c) return TI.VV(LI), cI.Distance(II, LI);
-        VI.normalizeFromLength(DI);
-        const BI = cI.Dot(mI, VI),
-          tI = XI.VJ[7];
-        tI.VV(xI).addInPlace(mI.scaleInPlace(DI * BI)), vI.VV(tI).MOI(LI), EI = ZI.length(), ZI.normalizeFromLength(EI);
-        let fI = cI.Dot(vI, ZI) / Math.max(EI, WI.c);
-        return fI = (0, gI.Clamp)(fI, 0, 1), tI.VV(LI).addInPlace(ZI.scaleInPlace(fI * EI)), TI.VV(tI), cI.Distance(II, tI)
+      static ProjectOnTriangleToRef(ss, ds, xs, Bs, Gs) {
+        const Ys = Fs.kK[0],
+          rs = Fs.kK[1],
+          Es = Fs.kK[2],
+          qs = Fs.kK[3],
+          Ns = Fs.kK[4];
+        xs.subtractToRef(ds, Ys), Bs.subtractToRef(ds, rs), Bs.subtractToRef(xs, Es);
+        const ws = Ys.length(),
+          Ls = rs.length(),
+          Vs = Es.length();
+        if (ws < fs.b || Ls < fs.b || Vs < fs.b) return Gs.Xk(ds), Ks.Distance(ss, ds);
+        ss.subtractToRef(ds, Ns), Ks.CrossToRef(Ys, rs, qs);
+        const is = qs.length();
+        if (is < fs.b) return Gs.Xk(ds), Ks.Distance(ss, ds);
+        qs.normalizeFromLength(is);
+        let Os = Ns.length();
+        if (Os < fs.b) return Gs.Xk(ds), 0;
+        Ns.normalizeFromLength(Os);
+        const ps = Ks.Dot(qs, Ns),
+          us = Fs.kK[5],
+          gs = Fs.kK[6];
+        us.Xk(qs).scaleInPlace(-Os * ps), gs.Xk(ss).addInPlace(us);
+        const es = Fs.kK[4],
+          Rs = Fs.kK[5],
+          Ss = Fs.kK[7],
+          bs = Fs.kK[8];
+        es.Xk(Ys).scaleInPlace(1 / ws), bs.Xk(rs).scaleInPlace(1 / Ls), es.addInPlace(bs).scaleInPlace(-1), Rs.Xk(Ys).scaleInPlace(-1 / ws), bs.Xk(Es).scaleInPlace(1 / Vs), Rs.addInPlace(bs).scaleInPlace(-1), Ss.Xk(Es).scaleInPlace(-1 / Vs), bs.Xk(rs).scaleInPlace(-1 / Ls), Ss.addInPlace(bs).scaleInPlace(-1);
+        const Ws = Fs.kK[9];
+        let cs;
+        Ws.Xk(gs).yrs(ds), Ks.CrossToRef(es, Ws, bs), cs = Ks.Dot(bs, qs);
+        const Hs = cs;
+        Ws.Xk(gs).yrs(xs), Ks.CrossToRef(Rs, Ws, bs), cs = Ks.Dot(bs, qs);
+        const vs = cs;
+        Ws.Xk(gs).yrs(Bs), Ks.CrossToRef(Ss, Ws, bs), cs = Ks.Dot(bs, qs);
+        const Us = cs,
+          Ts = Fs.kK[10];
+        let ys, Zs;
+        Hs > 0 && vs < 0 ? (Ts.Xk(Ys), ys = ds, Zs = xs) : vs > 0 && Us < 0 ? (Ts.Xk(Es), ys = xs, Zs = Bs) : (Ts.Xk(rs).scaleInPlace(-1), ys = Bs, Zs = ds);
+        const Cs = Fs.kK[9],
+          As = Fs.kK[4];
+        ys.subtractToRef(gs, bs), Zs.subtractToRef(gs, Cs), Ks.CrossToRef(bs, Cs, As);
+        if (!(Ks.Dot(As, qs) < 0)) return Gs.Xk(gs), Math.abs(Os * ps);
+        const zs = Fs.kK[5];
+        Ks.CrossToRef(Ts, As, zs), zs.normalize();
+        const as = Fs.kK[9];
+        as.Xk(ys).yrs(gs);
+        const ls = as.length();
+        if (ls < fs.b) return Gs.Xk(ys), Ks.Distance(ss, ys);
+        as.normalizeFromLength(ls);
+        const os = Ks.Dot(zs, as),
+          ms = Fs.kK[7];
+        ms.Xk(gs).addInPlace(zs.scaleInPlace(ls * os)), bs.Xk(ms).yrs(ys), Os = Ts.length(), Ts.normalizeFromLength(Os);
+        let Is = Ks.Dot(bs, Ts) / Math.max(Os, fs.b);
+        return Is = (0, Xs.Clamp)(Is, 0, 1), ms.Xk(ys).addInPlace(Ts.scaleInPlace(Is * Os)), Gs.Xk(ms), Ks.Distance(ss, ms)
       }
-      static Center(II, RI) {
-        return cI.CenterToRef(II, RI, cI.Zero())
+      static Center(ss, ds) {
+        return Ks.CenterToRef(ss, ds, Ks.Zero())
       }
-      static CenterToRef(II, RI, sI) {
-        return sI.GsI((II._x + RI._x) / 2, (II._y + RI._y) / 2, (II._z + RI._z) / 2)
+      static CenterToRef(ss, ds, xs) {
+        return xs.Bfs((ss._x + ds._x) / 2, (ss._y + ds._y) / 2, (ss._z + ds._z) / 2)
       }
-      static RotationFromAxis(II, RI, sI) {
-        const WI = new cI;
-        return cI.RotationFromAxisToRef(II, RI, sI, WI), WI
+      static RotationFromAxis(ss, ds, xs) {
+        const fs = new Ks;
+        return Ks.RotationFromAxisToRef(ss, ds, xs, fs), fs
       }
-      static RotationFromAxisToRef(II, RI, sI, WI) {
-        const QI = XI.Quaternion[0];
-        return JI.RotationQuaternionFromAxisToRef(II, RI, sI, QI), QI.toEulerAnglesToRef(WI), WI
+      static RotationFromAxisToRef(ss, ds, xs, fs) {
+        const Bs = Fs.Quaternion[0];
+        return Ls.RotationQuaternionFromAxisToRef(ss, ds, xs, Bs), Bs.toEulerAnglesToRef(fs), fs
       }
     }
-    cI._V8PerformanceHack = new cI(.5, .5, .5), cI._UpReadOnly = cI.Up(), cI._DownReadOnly = cI.Down(), cI._LeftHandedForwardReadOnly = cI.Forward(!1), cI._RightHandedForwardReadOnly = cI.Forward(!0), cI._LeftHandedBackwardReadOnly = cI.Backward(!1), cI._RightHandedBackwardReadOnly = cI.Backward(!0), cI._RightReadOnly = cI.Right(), cI._LeftReadOnly = cI.Left(), cI._ZeroReadOnly = cI.Zero(), cI._OneReadOnly = cI.One();
-    class zI {
+    Ks._V8PerformanceHack = new Ks(.5, .5, .5), Ks._UpReadOnly = Ks.Up(), Ks._DownReadOnly = Ks.Down(), Ks._LeftHandedForwardReadOnly = Ks.Forward(!1), Ks._RightHandedForwardReadOnly = Ks.Forward(!0), Ks._LeftHandedBackwardReadOnly = Ks.Backward(!1), Ks._RightHandedBackwardReadOnly = Ks.Backward(!0), Ks._RightReadOnly = Ks.Right(), Ks._LeftReadOnly = Ks.Left(), Ks._ZeroReadOnly = Ks.Zero(), Ks._OneReadOnly = Ks.One();
+    class ws {
       get x() {
         return this._x
       }
-      set x(II) {
-        this._x = II, this._isDirty = !0
+      set x(ss) {
+        this._x = ss, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(II) {
-        this._y = II, this._isDirty = !0
+      set y(ss) {
+        this._y = ss, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(II) {
-        this._z = II, this._isDirty = !0
+      set z(ss) {
+        this._z = ss, this._isDirty = !0
       }
       get w() {
         return this._w
       }
-      set w(II) {
-        this._w = II, this._isDirty = !0
+      set w(ss) {
+        this._w = ss, this._isDirty = !0
       }
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this._isDirty = !0, this._x = II, this._y = RI, this._z = sI, this._w = WI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this._isDirty = !0, this._x = ss, this._y = ds, this._z = xs, this._w = fs
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
@@ -1149,121 +1149,121 @@ export const modules = {
         return "Vector4"
       }
       getHashCode() {
-        let II = lI(this._x);
-        return II = 397 * II ^ lI(this._y), II = 397 * II ^ lI(this._z), II = 397 * II ^ lI(this._w), II
+        let ss = qs(this._x);
+        return ss = 397 * ss ^ qs(this._y), ss = 397 * ss ^ qs(this._z), ss = 397 * ss ^ qs(this._w), ss
       }
-      AeI() {
+      cGs() {
         return [this._x, this._y, this._z, this._w]
       }
-      toArray(II, RI) {
-        return void 0 === RI && (RI = 0), II[RI] = this._x, II[RI + 1] = this._y, II[RI + 2] = this._z, II[RI + 3] = this._w, this
+      toArray(ss, ds) {
+        return void 0 === ds && (ds = 0), ss[ds] = this._x, ss[ds + 1] = this._y, ss[ds + 2] = this._z, ss[ds + 3] = this._w, this
       }
-      eA(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return zI.FromArrayToRef(II, RI, this), this
+      NE(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ws.FromArrayToRef(ss, ds, this), this
       }
-      addInPlace(II) {
-        return this.x += II._x, this.y += II._y, this.z += II._z, this.w += II._w, this
+      addInPlace(ss) {
+        return this.x += ss._x, this.y += ss._y, this.z += ss._z, this.w += ss._w, this
       }
-      addInPlaceFromFloats(II, RI, sI, WI) {
-        return this.x += II, this.y += RI, this.z += sI, this.w += WI, this
+      addInPlaceFromFloats(ss, ds, xs, fs) {
+        return this.x += ss, this.y += ds, this.z += xs, this.w += fs, this
       }
-      add(II) {
-        return new zI(this._x + II.x, this._y + II.y, this._z + II.z, this._w + II.w)
+      add(ss) {
+        return new ws(this._x + ss.x, this._y + ss.y, this._z + ss.z, this._w + ss.w)
       }
-      addToRef(II, RI) {
-        return RI.x = this._x + II.x, RI.y = this._y + II.y, RI.z = this._z + II.z, RI.w = this._w + II.w, RI
+      addToRef(ss, ds) {
+        return ds.x = this._x + ss.x, ds.y = this._y + ss.y, ds.z = this._z + ss.z, ds.w = this._w + ss.w, ds
       }
-      MOI(II) {
-        return this.x -= II.x, this.y -= II.y, this.z -= II.z, this.w -= II.w, this
+      yrs(ss) {
+        return this.x -= ss.x, this.y -= ss.y, this.z -= ss.z, this.w -= ss.w, this
       }
-      subtract(II) {
-        return new zI(this._x - II.x, this._y - II.y, this._z - II.z, this._w - II.w)
+      subtract(ss) {
+        return new ws(this._x - ss.x, this._y - ss.y, this._z - ss.z, this._w - ss.w)
       }
-      subtractToRef(II, RI) {
-        return RI.x = this._x - II.x, RI.y = this._y - II.y, RI.z = this._z - II.z, RI.w = this._w - II.w, RI
+      subtractToRef(ss, ds) {
+        return ds.x = this._x - ss.x, ds.y = this._y - ss.y, ds.z = this._z - ss.z, ds.w = this._w - ss.w, ds
       }
-      subtractFromFloats(II, RI, sI, WI) {
-        return new zI(this._x - II, this._y - RI, this._z - sI, this._w - WI)
+      subtractFromFloats(ss, ds, xs, fs) {
+        return new ws(this._x - ss, this._y - ds, this._z - xs, this._w - fs)
       }
-      subtractFromFloatsToRef(II, RI, sI, WI, QI) {
-        return QI.x = this._x - II, QI.y = this._y - RI, QI.z = this._z - sI, QI.w = this._w - WI, QI
+      subtractFromFloatsToRef(ss, ds, xs, fs, Bs) {
+        return Bs.x = this._x - ss, Bs.y = this._y - ds, Bs.z = this._z - xs, Bs.w = this._w - fs, Bs
       }
-      gq() {
-        return new zI(-this._x, -this._y, -this._z, -this._w)
+      EL() {
+        return new ws(-this._x, -this._y, -this._z, -this._w)
       }
       negateInPlace() {
         return this.x *= -1, this.y *= -1, this.z *= -1, this.w *= -1, this
       }
-      negateToRef(II) {
-        return II.x = -this._x, II.y = -this._y, II.z = -this._z, II.w = -this._w, II
+      negateToRef(ss) {
+        return ss.x = -this._x, ss.y = -this._y, ss.z = -this._z, ss.w = -this._w, ss
       }
-      scaleInPlace(II) {
-        return this.x *= II, this.y *= II, this.z *= II, this.w *= II, this
+      scaleInPlace(ss) {
+        return this.x *= ss, this.y *= ss, this.z *= ss, this.w *= ss, this
       }
-      scale(II) {
-        return new zI(this._x * II, this._y * II, this._z * II, this._w * II)
+      scale(ss) {
+        return new ws(this._x * ss, this._y * ss, this._z * ss, this._w * ss)
       }
-      scaleToRef(II, RI) {
-        return RI.x = this._x * II, RI.y = this._y * II, RI.z = this._z * II, RI.w = this._w * II, RI
+      scaleToRef(ss, ds) {
+        return ds.x = this._x * ss, ds.y = this._y * ss, ds.z = this._z * ss, ds.w = this._w * ss, ds
       }
-      scaleAndAddToRef(II, RI) {
-        return RI.x += this._x * II, RI.y += this._y * II, RI.z += this._z * II, RI.w += this._w * II, RI
+      scaleAndAddToRef(ss, ds) {
+        return ds.x += this._x * ss, ds.y += this._y * ss, ds.z += this._z * ss, ds.w += this._w * ss, ds
       }
-      equals(II) {
-        return II && this._x === II.x && this._y === II.y && this._z === II.z && this._w === II.w
+      equals(ss) {
+        return ss && this._x === ss.x && this._y === ss.y && this._z === ss.z && this._w === ss.w
       }
-      equalsWithEpsilon(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WI.c;
-        return II && (0, gI.WithinEpsilon)(this._x, II.x, RI) && (0, gI.WithinEpsilon)(this._y, II.y, RI) && (0, gI.WithinEpsilon)(this._z, II.z, RI) && (0, gI.WithinEpsilon)(this._w, II.w, RI)
+      equalsWithEpsilon(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fs.b;
+        return ss && (0, Xs.WithinEpsilon)(this._x, ss.x, ds) && (0, Xs.WithinEpsilon)(this._y, ss.y, ds) && (0, Xs.WithinEpsilon)(this._z, ss.z, ds) && (0, Xs.WithinEpsilon)(this._w, ss.w, ds)
       }
-      BOI(II, RI, sI, WI) {
-        return this._x === II && this._y === RI && this._z === sI && this._w === WI
+      uEs(ss, ds, xs, fs) {
+        return this._x === ss && this._y === ds && this._z === xs && this._w === fs
       }
-      multiplyInPlace(II) {
-        return this.x *= II.x, this.y *= II.y, this.z *= II.z, this.w *= II.w, this
+      multiplyInPlace(ss) {
+        return this.x *= ss.x, this.y *= ss.y, this.z *= ss.z, this.w *= ss.w, this
       }
-      multiply(II) {
-        return new zI(this._x * II.x, this._y * II.y, this._z * II.z, this._w * II.w)
+      multiply(ss) {
+        return new ws(this._x * ss.x, this._y * ss.y, this._z * ss.z, this._w * ss.w)
       }
-      multiplyToRef(II, RI) {
-        return RI.x = this._x * II.x, RI.y = this._y * II.y, RI.z = this._z * II.z, RI.w = this._w * II.w, RI
+      multiplyToRef(ss, ds) {
+        return ds.x = this._x * ss.x, ds.y = this._y * ss.y, ds.z = this._z * ss.z, ds.w = this._w * ss.w, ds
       }
-      multiplyByFloats(II, RI, sI, WI) {
-        return new zI(this._x * II, this._y * RI, this._z * sI, this._w * WI)
+      multiplyByFloats(ss, ds, xs, fs) {
+        return new ws(this._x * ss, this._y * ds, this._z * xs, this._w * fs)
       }
-      divide(II) {
-        return new zI(this._x / II.x, this._y / II.y, this._z / II.z, this._w / II.w)
+      divide(ss) {
+        return new ws(this._x / ss.x, this._y / ss.y, this._z / ss.z, this._w / ss.w)
       }
-      divideToRef(II, RI) {
-        return RI.x = this._x / II.x, RI.y = this._y / II.y, RI.z = this._z / II.z, RI.w = this._w / II.w, RI
+      divideToRef(ss, ds) {
+        return ds.x = this._x / ss.x, ds.y = this._y / ss.y, ds.z = this._z / ss.z, ds.w = this._w / ss.w, ds
       }
-      divideInPlace(II) {
-        return this.divideToRef(II, this)
+      divideInPlace(ss) {
+        return this.divideToRef(ss, this)
       }
-      minimizeInPlace(II) {
-        return II.x < this._x && (this.x = II.x), II.y < this._y && (this.y = II.y), II.z < this._z && (this.z = II.z), II.w < this._w && (this.w = II.w), this
+      minimizeInPlace(ss) {
+        return ss.x < this._x && (this.x = ss.x), ss.y < this._y && (this.y = ss.y), ss.z < this._z && (this.z = ss.z), ss.w < this._w && (this.w = ss.w), this
       }
-      maximizeInPlace(II) {
-        return II.x > this._x && (this.x = II.x), II.y > this._y && (this.y = II.y), II.z > this._z && (this.z = II.z), II.w > this._w && (this.w = II.w), this
+      maximizeInPlace(ss) {
+        return ss.x > this._x && (this.x = ss.x), ss.y > this._y && (this.y = ss.y), ss.z > this._z && (this.z = ss.z), ss.w > this._w && (this.w = ss.w), this
       }
-      minimizeInPlaceFromFloats(II, RI, sI, WI) {
-        return this.x = Math.min(II, this._x), this.y = Math.min(RI, this._y), this.z = Math.min(sI, this._z), this.w = Math.min(WI, this._w), this
+      minimizeInPlaceFromFloats(ss, ds, xs, fs) {
+        return this.x = Math.min(ss, this._x), this.y = Math.min(ds, this._y), this.z = Math.min(xs, this._z), this.w = Math.min(fs, this._w), this
       }
-      maximizeInPlaceFromFloats(II, RI, sI, WI) {
-        return this.x = Math.max(II, this._x), this.y = Math.max(RI, this._y), this.z = Math.max(sI, this._z), this.w = Math.max(WI, this._w), this
+      maximizeInPlaceFromFloats(ss, ds, xs, fs) {
+        return this.x = Math.max(ss, this._x), this.y = Math.max(ds, this._y), this.z = Math.max(xs, this._z), this.w = Math.max(fs, this._w), this
       }
-      floorToRef(II) {
-        return II.x = Math.floor(this._x), II.y = Math.floor(this._y), II.z = Math.floor(this._z), II.w = Math.floor(this._w), II
+      floorToRef(ss) {
+        return ss.x = Math.floor(this._x), ss.y = Math.floor(this._y), ss.z = Math.floor(this._z), ss.w = Math.floor(this._w), ss
       }
       floor() {
-        return new zI(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
+        return new ws(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
       }
-      fractToRef(II) {
-        return II.x = this._x - Math.floor(this._x), II.y = this._y - Math.floor(this._y), II.z = this._z - Math.floor(this._z), II.w = this._w - Math.floor(this._w), II
+      fractToRef(ss) {
+        return ss.x = this._x - Math.floor(this._x), ss.y = this._y - Math.floor(this._y), ss.z = this._z - Math.floor(this._z), ss.w = this._w - Math.floor(this._w), ss
       }
       fract() {
-        return new zI(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
+        return new ws(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
       }
       length() {
         return Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w)
@@ -1274,176 +1274,176 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(II) {
-        return 0 === II || 1 === II ? this : this.scaleInPlace(1 / II)
+      normalizeFromLength(ss) {
+        return 0 === ss || 1 === ss ? this : this.scaleInPlace(1 / ss)
       }
       normalizeToNew() {
-        return this.normalizeToRef(new zI)
+        return this.normalizeToRef(new ws)
       }
-      normalizeToRef(II) {
-        const RI = this.length();
-        return 0 === RI || 1 === RI ? (II.x = this._x, II.y = this._y, II.z = this._z, II.w = this._w, II) : this.scaleToRef(1 / RI, II)
+      normalizeToRef(ss) {
+        const ds = this.length();
+        return 0 === ds || 1 === ds ? (ss.x = this._x, ss.y = this._y, ss.z = this._z, ss.w = this._w, ss) : this.scaleToRef(1 / ds, ss)
       }
       toVector3() {
-        return new cI(this._x, this._y, this._z)
+        return new Ks(this._x, this._y, this._z)
       }
       clone() {
-        return new zI(this._x, this._y, this._z, this._w)
+        return new ws(this._x, this._y, this._z, this._w)
       }
-      VV(II) {
-        return this.x = II.x, this.y = II.y, this.z = II.z, this.w = II.w, this
+      Xk(ss) {
+        return this.x = ss.x, this.y = ss.y, this.z = ss.z, this.w = ss.w, this
       }
-      GsI(II, RI, sI, WI) {
-        return this.x = II, this.y = RI, this.z = sI, this.w = WI, this
+      Bfs(ss, ds, xs, fs) {
+        return this.x = ss, this.y = ds, this.z = xs, this.w = fs, this
       }
-      set(II, RI, sI, WI) {
-        return this.GsI(II, RI, sI, WI)
+      set(ss, ds, xs, fs) {
+        return this.Bfs(ss, ds, xs, fs)
       }
-      qsI(II) {
-        return this.x = this.y = this.z = this.w = II, this
+      vxs(ss) {
+        return this.x = this.y = this.z = this.w = ss, this
       }
-      dot(II) {
-        return this._x * II.x + this._y * II.y + this._z * II.z + this._w * II.w
+      dot(ss) {
+        return this._x * ss.x + this._y * ss.y + this._z * ss.z + this._w * ss.w
       }
-      static FromArray(II, RI) {
-        return RI || (RI = 0), new zI(II[RI], II[RI + 1], II[RI + 2], II[RI + 3])
+      static FromArray(ss, ds) {
+        return ds || (ds = 0), new ws(ss[ds], ss[ds + 1], ss[ds + 2], ss[ds + 3])
       }
-      static FromArrayToRef(II, RI, sI) {
-        return sI.x = II[RI], sI.y = II[RI + 1], sI.z = II[RI + 2], sI.w = II[RI + 3], sI
+      static FromArrayToRef(ss, ds, xs) {
+        return xs.x = ss[ds], xs.y = ss[ds + 1], xs.z = ss[ds + 2], xs.w = ss[ds + 3], xs
       }
-      static FromFloatArrayToRef(II, RI, sI) {
-        return zI.FromArrayToRef(II, RI, sI), sI
+      static FromFloatArrayToRef(ss, ds, xs) {
+        return ws.FromArrayToRef(ss, ds, xs), xs
       }
-      static FromFloatsToRef(II, RI, sI, WI, QI) {
-        return QI.x = II, QI.y = RI, QI.z = sI, QI.w = WI, QI
+      static FromFloatsToRef(ss, ds, xs, fs, Bs) {
+        return Bs.x = ss, Bs.y = ds, Bs.z = xs, Bs.w = fs, Bs
       }
       static Zero() {
-        return new zI(0, 0, 0, 0)
+        return new ws(0, 0, 0, 0)
       }
       static One() {
-        return new zI(1, 1, 1, 1)
+        return new ws(1, 1, 1, 1)
       }
       static Random() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new zI((0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new ws((0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds))
       }
       static RandomToRef() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        return sI.x = (0, gI.RandomRange)(II, RI), sI.y = (0, gI.RandomRange)(II, RI), sI.z = (0, gI.RandomRange)(II, RI), sI.w = (0, gI.RandomRange)(II, RI), sI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        return xs.x = (0, Xs.RandomRange)(ss, ds), xs.y = (0, Xs.RandomRange)(ss, ds), xs.z = (0, Xs.RandomRange)(ss, ds), xs.w = (0, Xs.RandomRange)(ss, ds), xs
       }
-      static Clamp(II, RI, sI) {
-        return zI.ClampToRef(II, RI, sI, new zI)
+      static Clamp(ss, ds, xs) {
+        return ws.ClampToRef(ss, ds, xs, new ws)
       }
-      static ClampToRef(II, RI, sI, WI) {
-        return WI.x = (0, gI.Clamp)(II.x, RI.x, sI.x), WI.y = (0, gI.Clamp)(II.y, RI.y, sI.y), WI.z = (0, gI.Clamp)(II.z, RI.z, sI.z), WI.w = (0, gI.Clamp)(II.w, RI.w, sI.w), WI
+      static ClampToRef(ss, ds, xs, fs) {
+        return fs.x = (0, Xs.Clamp)(ss.x, ds.x, xs.x), fs.y = (0, Xs.Clamp)(ss.y, ds.y, xs.y), fs.z = (0, Xs.Clamp)(ss.z, ds.z, xs.z), fs.w = (0, Xs.Clamp)(ss.w, ds.w, xs.w), fs
       }
-      static CheckExtends(II, RI, sI) {
-        RI.minimizeInPlace(II), sI.maximizeInPlace(II)
+      static CheckExtends(ss, ds, xs) {
+        ds.minimizeInPlace(ss), xs.maximizeInPlace(ss)
       }
       static get ZeroReadOnly() {
-        return zI._ZeroReadOnly
+        return ws._ZeroReadOnly
       }
-      static Normalize(II) {
-        return zI.NormalizeToRef(II, new zI)
+      static Normalize(ss) {
+        return ws.NormalizeToRef(ss, new ws)
       }
-      static NormalizeToRef(II, RI) {
-        return II.normalizeToRef(RI), RI
+      static NormalizeToRef(ss, ds) {
+        return ss.normalizeToRef(ds), ds
       }
-      static Minimize(II, RI) {
-        const sI = new zI;
-        return sI.VV(II), sI.minimizeInPlace(RI), sI
+      static Minimize(ss, ds) {
+        const xs = new ws;
+        return xs.Xk(ss), xs.minimizeInPlace(ds), xs
       }
-      static Maximize(II, RI) {
-        const sI = new zI;
-        return sI.VV(II), sI.maximizeInPlace(RI), sI
+      static Maximize(ss, ds) {
+        const xs = new ws;
+        return xs.Xk(ss), xs.maximizeInPlace(ds), xs
       }
-      static Distance(II, RI) {
-        return Math.sqrt(zI.DistanceSquared(II, RI))
+      static Distance(ss, ds) {
+        return Math.sqrt(ws.DistanceSquared(ss, ds))
       }
-      static DistanceSquared(II, RI) {
-        const sI = II.x - RI.x,
-          WI = II.y - RI.y,
-          QI = II.z - RI.z,
-          TI = II.w - RI.w;
-        return sI * sI + WI * WI + QI * QI + TI * TI
+      static DistanceSquared(ss, ds) {
+        const xs = ss.x - ds.x,
+          fs = ss.y - ds.y,
+          Bs = ss.z - ds.z,
+          Gs = ss.w - ds.w;
+        return xs * xs + fs * fs + Bs * Bs + Gs * Gs
       }
-      static Center(II, RI) {
-        return zI.CenterToRef(II, RI, new zI)
+      static Center(ss, ds) {
+        return ws.CenterToRef(ss, ds, new ws)
       }
-      static CenterToRef(II, RI, sI) {
-        return sI.x = (II.x + RI.x) / 2, sI.y = (II.y + RI.y) / 2, sI.z = (II.z + RI.z) / 2, sI.w = (II.w + RI.w) / 2, sI
+      static CenterToRef(ss, ds, xs) {
+        return xs.x = (ss.x + ds.x) / 2, xs.y = (ss.y + ds.y) / 2, xs.z = (ss.z + ds.z) / 2, xs.w = (ss.w + ds.w) / 2, xs
       }
-      static TransformCoordinates(II, RI) {
-        return zI.TransformCoordinatesToRef(II, RI, new zI)
+      static TransformCoordinates(ss, ds) {
+        return ws.TransformCoordinatesToRef(ss, ds, new ws)
       }
-      static TransformCoordinatesToRef(II, RI, sI) {
-        return zI.TransformCoordinatesFromFloatsToRef(II._x, II._y, II._z, RI, sI), sI
+      static TransformCoordinatesToRef(ss, ds, xs) {
+        return ws.TransformCoordinatesFromFloatsToRef(ss._x, ss._y, ss._z, ds, xs), xs
       }
-      static TransformCoordinatesFromFloatsToRef(II, RI, sI, WI, QI) {
-        const TI = WI.m,
-          eI = II * TI[0] + RI * TI[4] + sI * TI[8] + TI[12],
-          gI = II * TI[1] + RI * TI[5] + sI * TI[9] + TI[13],
-          MI = II * TI[2] + RI * TI[6] + sI * TI[10] + TI[14],
-          OI = II * TI[3] + RI * TI[7] + sI * TI[11] + TI[15];
-        return QI.x = eI, QI.y = gI, QI.z = MI, QI.w = OI, QI
+      static TransformCoordinatesFromFloatsToRef(ss, ds, xs, fs, Bs) {
+        const Gs = fs.m,
+          Ys = ss * Gs[0] + ds * Gs[4] + xs * Gs[8] + Gs[12],
+          Xs = ss * Gs[1] + ds * Gs[5] + xs * Gs[9] + Gs[13],
+          rs = ss * Gs[2] + ds * Gs[6] + xs * Gs[10] + Gs[14],
+          Es = ss * Gs[3] + ds * Gs[7] + xs * Gs[11] + Gs[15];
+        return Bs.x = Ys, Bs.y = Xs, Bs.z = rs, Bs.w = Es, Bs
       }
-      static TransformNormal(II, RI) {
-        return zI.TransformNormalToRef(II, RI, new zI)
+      static TransformNormal(ss, ds) {
+        return ws.TransformNormalToRef(ss, ds, new ws)
       }
-      static TransformNormalToRef(II, RI, sI) {
-        const WI = RI.m,
-          QI = II.x * WI[0] + II.y * WI[4] + II.z * WI[8],
-          TI = II.x * WI[1] + II.y * WI[5] + II.z * WI[9],
-          eI = II.x * WI[2] + II.y * WI[6] + II.z * WI[10];
-        return sI.x = QI, sI.y = TI, sI.z = eI, sI.w = II.w, sI
+      static TransformNormalToRef(ss, ds, xs) {
+        const fs = ds.m,
+          Bs = ss.x * fs[0] + ss.y * fs[4] + ss.z * fs[8],
+          Gs = ss.x * fs[1] + ss.y * fs[5] + ss.z * fs[9],
+          Ys = ss.x * fs[2] + ss.y * fs[6] + ss.z * fs[10];
+        return xs.x = Bs, xs.y = Gs, xs.z = Ys, xs.w = ss.w, xs
       }
-      static TransformNormalFromFloatsToRef(II, RI, sI, WI, QI, TI) {
-        const eI = QI.m;
-        return TI.x = II * eI[0] + RI * eI[4] + sI * eI[8], TI.y = II * eI[1] + RI * eI[5] + sI * eI[9], TI.z = II * eI[2] + RI * eI[6] + sI * eI[10], TI.w = WI, TI
+      static TransformNormalFromFloatsToRef(ss, ds, xs, fs, Bs, Gs) {
+        const Ys = Bs.m;
+        return Gs.x = ss * Ys[0] + ds * Ys[4] + xs * Ys[8], Gs.y = ss * Ys[1] + ds * Ys[5] + xs * Ys[9], Gs.z = ss * Ys[2] + ds * Ys[6] + xs * Ys[10], Gs.w = fs, Gs
       }
-      static FromVector3(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new zI(II._x, II._y, II._z, RI)
+      static FromVector3(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new ws(ss._x, ss._y, ss._z, ds)
       }
-      static Dot(II, RI) {
-        return II.x * RI.x + II.y * RI.y + II.z * RI.z + II.w * RI.w
+      static Dot(ss, ds) {
+        return ss.x * ds.x + ss.y * ds.y + ss.z * ds.z + ss.w * ds.w
       }
     }
-    zI._V8PerformanceHack = new zI(.5, .5, .5, .5), zI._ZeroReadOnly = zI.Zero();
-    class JI {
+    ws._V8PerformanceHack = new ws(.5, .5, .5, .5), ws._ZeroReadOnly = ws.Zero();
+    class Ls {
       get x() {
         return this._x
       }
-      set x(II) {
-        this._x = II, this._isDirty = !0
+      set x(ss) {
+        this._x = ss, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(II) {
-        this._y = II, this._isDirty = !0
+      set y(ss) {
+        this._y = ss, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(II) {
-        this._z = II, this._isDirty = !0
+      set z(ss) {
+        this._z = ss, this._isDirty = !0
       }
       get w() {
         return this._w
       }
-      set w(II) {
-        this._w = II, this._isDirty = !0
+      set w(ss) {
+        this._w = ss, this._isDirty = !0
       }
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this._isDirty = !0, this._x = II, this._y = RI, this._z = sI, this._w = WI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this._isDirty = !0, this._x = ss, this._y = ds, this._z = xs, this._w = fs
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
@@ -1452,109 +1452,109 @@ export const modules = {
         return "Quaternion"
       }
       getHashCode() {
-        let II = lI(this._x);
-        return II = 397 * II ^ lI(this._y), II = 397 * II ^ lI(this._z), II = 397 * II ^ lI(this._w), II
+        let ss = qs(this._x);
+        return ss = 397 * ss ^ qs(this._y), ss = 397 * ss ^ qs(this._z), ss = 397 * ss ^ qs(this._w), ss
       }
-      AeI() {
+      cGs() {
         return [this._x, this._y, this._z, this._w]
       }
-      toArray(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return II[RI] = this._x, II[RI + 1] = this._y, II[RI + 2] = this._z, II[RI + 3] = this._w, this
+      toArray(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ss[ds] = this._x, ss[ds + 1] = this._y, ss[ds + 2] = this._z, ss[ds + 3] = this._w, this
       }
-      eA(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return JI.FromArrayToRef(II, RI, this)
+      NE(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Ls.FromArrayToRef(ss, ds, this)
       }
-      equals(II) {
-        return II && this._x === II._x && this._y === II._y && this._z === II._z && this._w === II._w
+      equals(ss) {
+        return ss && this._x === ss._x && this._y === ss._y && this._z === ss._z && this._w === ss._w
       }
-      equalsWithEpsilon(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WI.c;
-        return II && (0, gI.WithinEpsilon)(this._x, II._x, RI) && (0, gI.WithinEpsilon)(this._y, II._y, RI) && (0, gI.WithinEpsilon)(this._z, II._z, RI) && (0, gI.WithinEpsilon)(this._w, II._w, RI)
+      equalsWithEpsilon(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fs.b;
+        return ss && (0, Xs.WithinEpsilon)(this._x, ss._x, ds) && (0, Xs.WithinEpsilon)(this._y, ss._y, ds) && (0, Xs.WithinEpsilon)(this._z, ss._z, ds) && (0, Xs.WithinEpsilon)(this._w, ss._w, ds)
       }
-      isApprox(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WI.c;
-        return II && ((0, gI.WithinEpsilon)(this._x, II._x, RI) && (0, gI.WithinEpsilon)(this._y, II._y, RI) && (0, gI.WithinEpsilon)(this._z, II._z, RI) && (0, gI.WithinEpsilon)(this._w, II._w, RI) || (0, gI.WithinEpsilon)(this._x, -II._x, RI) && (0, gI.WithinEpsilon)(this._y, -II._y, RI) && (0, gI.WithinEpsilon)(this._z, -II._z, RI) && (0, gI.WithinEpsilon)(this._w, -II._w, RI))
+      isApprox(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fs.b;
+        return ss && ((0, Xs.WithinEpsilon)(this._x, ss._x, ds) && (0, Xs.WithinEpsilon)(this._y, ss._y, ds) && (0, Xs.WithinEpsilon)(this._z, ss._z, ds) && (0, Xs.WithinEpsilon)(this._w, ss._w, ds) || (0, Xs.WithinEpsilon)(this._x, -ss._x, ds) && (0, Xs.WithinEpsilon)(this._y, -ss._y, ds) && (0, Xs.WithinEpsilon)(this._z, -ss._z, ds) && (0, Xs.WithinEpsilon)(this._w, -ss._w, ds))
       }
       clone() {
-        return new JI(this._x, this._y, this._z, this._w)
+        return new Ls(this._x, this._y, this._z, this._w)
       }
-      VV(II) {
-        return this._x = II._x, this._y = II._y, this._z = II._z, this._w = II._w, this._isDirty = !0, this
+      Xk(ss) {
+        return this._x = ss._x, this._y = ss._y, this._z = ss._z, this._w = ss._w, this._isDirty = !0, this
       }
-      GsI(II, RI, sI, WI) {
-        return this._x = II, this._y = RI, this._z = sI, this._w = WI, this._isDirty = !0, this
+      Bfs(ss, ds, xs, fs) {
+        return this._x = ss, this._y = ds, this._z = xs, this._w = fs, this._isDirty = !0, this
       }
-      set(II, RI, sI, WI) {
-        return this.GsI(II, RI, sI, WI)
+      set(ss, ds, xs, fs) {
+        return this.Bfs(ss, ds, xs, fs)
       }
-      qsI(II) {
-        return this.GsI(II, II, II, II)
+      vxs(ss) {
+        return this.Bfs(ss, ss, ss, ss)
       }
-      add(II) {
-        return new JI(this._x + II._x, this._y + II._y, this._z + II._z, this._w + II._w)
+      add(ss) {
+        return new Ls(this._x + ss._x, this._y + ss._y, this._z + ss._z, this._w + ss._w)
       }
-      addInPlace(II) {
-        return this._x += II._x, this._y += II._y, this._z += II._z, this._w += II._w, this._isDirty = !0, this
+      addInPlace(ss) {
+        return this._x += ss._x, this._y += ss._y, this._z += ss._z, this._w += ss._w, this._isDirty = !0, this
       }
-      addToRef(II, RI) {
-        return RI._x = this._x + II._x, RI._y = this._y + II._y, RI._z = this._z + II._z, RI._w = this._w + II._w, RI._isDirty = !0, RI
+      addToRef(ss, ds) {
+        return ds._x = this._x + ss._x, ds._y = this._y + ss._y, ds._z = this._z + ss._z, ds._w = this._w + ss._w, ds._isDirty = !0, ds
       }
-      addInPlaceFromFloats(II, RI, sI, WI) {
-        return this._x += II, this._y += RI, this._z += sI, this._w += WI, this._isDirty = !0, this
+      addInPlaceFromFloats(ss, ds, xs, fs) {
+        return this._x += ss, this._y += ds, this._z += xs, this._w += fs, this._isDirty = !0, this
       }
-      subtractToRef(II, RI) {
-        return RI._x = this._x - II._x, RI._y = this._y - II._y, RI._z = this._z - II._z, RI._w = this._w - II._w, RI._isDirty = !0, RI
+      subtractToRef(ss, ds) {
+        return ds._x = this._x - ss._x, ds._y = this._y - ss._y, ds._z = this._z - ss._z, ds._w = this._w - ss._w, ds._isDirty = !0, ds
       }
-      subtractFromFloats(II, RI, sI, WI) {
-        return this.subtractFromFloatsToRef(II, RI, sI, WI, new JI)
+      subtractFromFloats(ss, ds, xs, fs) {
+        return this.subtractFromFloatsToRef(ss, ds, xs, fs, new Ls)
       }
-      subtractFromFloatsToRef(II, RI, sI, WI, QI) {
-        return QI._x = this._x - II, QI._y = this._y - RI, QI._z = this._z - sI, QI._w = this._w - WI, QI._isDirty = !0, QI
+      subtractFromFloatsToRef(ss, ds, xs, fs, Bs) {
+        return Bs._x = this._x - ss, Bs._y = this._y - ds, Bs._z = this._z - xs, Bs._w = this._w - fs, Bs._isDirty = !0, Bs
       }
-      subtract(II) {
-        return new JI(this._x - II._x, this._y - II._y, this._z - II._z, this._w - II._w)
+      subtract(ss) {
+        return new Ls(this._x - ss._x, this._y - ss._y, this._z - ss._z, this._w - ss._w)
       }
-      MOI(II) {
-        return this._x -= II._x, this._y -= II._y, this._z -= II._z, this._w -= II._w, this._isDirty = !0, this
+      yrs(ss) {
+        return this._x -= ss._x, this._y -= ss._y, this._z -= ss._z, this._w -= ss._w, this._isDirty = !0, this
       }
-      scale(II) {
-        return new JI(this._x * II, this._y * II, this._z * II, this._w * II)
+      scale(ss) {
+        return new Ls(this._x * ss, this._y * ss, this._z * ss, this._w * ss)
       }
-      scaleToRef(II, RI) {
-        return RI._x = this._x * II, RI._y = this._y * II, RI._z = this._z * II, RI._w = this._w * II, RI._isDirty = !0, RI
+      scaleToRef(ss, ds) {
+        return ds._x = this._x * ss, ds._y = this._y * ss, ds._z = this._z * ss, ds._w = this._w * ss, ds._isDirty = !0, ds
       }
-      scaleInPlace(II) {
-        return this._x *= II, this._y *= II, this._z *= II, this._w *= II, this._isDirty = !0, this
+      scaleInPlace(ss) {
+        return this._x *= ss, this._y *= ss, this._z *= ss, this._w *= ss, this._isDirty = !0, this
       }
-      scaleAndAddToRef(II, RI) {
-        return RI._x += this._x * II, RI._y += this._y * II, RI._z += this._z * II, RI._w += this._w * II, RI._isDirty = !0, RI
+      scaleAndAddToRef(ss, ds) {
+        return ds._x += this._x * ss, ds._y += this._y * ss, ds._z += this._z * ss, ds._w += this._w * ss, ds._isDirty = !0, ds
       }
-      multiply(II) {
-        const RI = new JI(0, 0, 0, 1);
-        return this.multiplyToRef(II, RI), RI
+      multiply(ss) {
+        const ds = new Ls(0, 0, 0, 1);
+        return this.multiplyToRef(ss, ds), ds
       }
-      multiplyToRef(II, RI) {
-        const sI = this._x * II._w + this._y * II._z - this._z * II._y + this._w * II._x,
-          WI = -this._x * II._z + this._y * II._w + this._z * II._x + this._w * II._y,
-          QI = this._x * II._y - this._y * II._x + this._z * II._w + this._w * II._z,
-          TI = -this._x * II._x - this._y * II._y - this._z * II._z + this._w * II._w;
-        return RI.GsI(sI, WI, QI, TI), RI
+      multiplyToRef(ss, ds) {
+        const xs = this._x * ss._w + this._y * ss._z - this._z * ss._y + this._w * ss._x,
+          fs = -this._x * ss._z + this._y * ss._w + this._z * ss._x + this._w * ss._y,
+          Bs = this._x * ss._y - this._y * ss._x + this._z * ss._w + this._w * ss._z,
+          Gs = -this._x * ss._x - this._y * ss._y - this._z * ss._z + this._w * ss._w;
+        return ds.Bfs(xs, fs, Bs, Gs), ds
       }
-      multiplyInPlace(II) {
-        return this.multiplyToRef(II, this)
+      multiplyInPlace(ss) {
+        return this.multiplyToRef(ss, this)
       }
-      multiplyByFloats(II, RI, sI, WI) {
-        return this._x *= II, this._y *= RI, this._z *= sI, this._w *= WI, this._isDirty = !0, this
+      multiplyByFloats(ss, ds, xs, fs) {
+        return this._x *= ss, this._y *= ds, this._z *= xs, this._w *= fs, this._isDirty = !0, this
       }
-      divide(II) {
+      divide(ss) {
         throw new ReferenceError("Can not divide a quaternion")
       }
-      divideToRef(II, RI) {
+      divideToRef(ss, ds) {
         throw new ReferenceError("Can not divide a quaternion")
       }
-      divideInPlace(II) {
+      divideInPlace(ss) {
         throw new ReferenceError("Can not divide a quaternion")
       }
       minimizeInPlace() {
@@ -1569,48 +1569,48 @@ export const modules = {
       maximizeInPlaceFromFloats() {
         throw new ReferenceError("Can not maximize a quaternion")
       }
-      gq() {
-        return this.negateToRef(new JI)
+      EL() {
+        return this.negateToRef(new Ls)
       }
       negateInPlace() {
         return this._x = -this._x, this._y = -this._y, this._z = -this._z, this._w = -this._w, this._isDirty = !0, this
       }
-      negateToRef(II) {
-        return II._x = -this._x, II._y = -this._y, II._z = -this._z, II._w = -this._w, II._isDirty = !0, II
+      negateToRef(ss) {
+        return ss._x = -this._x, ss._y = -this._y, ss._z = -this._z, ss._w = -this._w, ss._isDirty = !0, ss
       }
-      BOI(II, RI, sI, WI) {
-        return this._x === II && this._y === RI && this._z === sI && this._w === WI
+      uEs(ss, ds, xs, fs) {
+        return this._x === ss && this._y === ds && this._z === xs && this._w === fs
       }
-      floorToRef(II) {
+      floorToRef(ss) {
         throw new ReferenceError("Can not floor a quaternion")
       }
       floor() {
         throw new ReferenceError("Can not floor a quaternion")
       }
-      fractToRef(II) {
+      fractToRef(ss) {
         throw new ReferenceError("Can not fract a quaternion")
       }
       fract() {
         throw new ReferenceError("Can not fract a quaternion")
       }
-      conjugateToRef(II) {
-        return II.GsI(-this._x, -this._y, -this._z, this._w), II
+      conjugateToRef(ss) {
+        return ss.Bfs(-this._x, -this._y, -this._z, this._w), ss
       }
       conjugateInPlace() {
         return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
       }
       conjugate() {
-        return new JI(-this._x, -this._y, -this._z, this._w)
+        return new Ls(-this._x, -this._y, -this._z, this._w)
       }
       invert() {
-        const II = this.conjugate(),
-          RI = this.lengthSquared();
-        return 0 == RI || 1 == RI || II.scaleInPlace(1 / RI), II
+        const ss = this.conjugate(),
+          ds = this.lengthSquared();
+        return 0 == ds || 1 == ds || ss.scaleInPlace(1 / ds), ss
       }
       invertInPlace() {
         this.conjugateInPlace();
-        const II = this.lengthSquared();
-        return 0 == II || 1 == II || this.scaleInPlace(1 / II), this
+        const ss = this.lengthSquared();
+        return 0 == ss || 1 == ss || this.scaleInPlace(1 / ss), this
       }
       lengthSquared() {
         return this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w
@@ -1621,266 +1621,266 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(II) {
-        return 0 === II || 1 === II ? this : this.scaleInPlace(1 / II)
+      normalizeFromLength(ss) {
+        return 0 === ss || 1 === ss ? this : this.scaleInPlace(1 / ss)
       }
       normalizeToNew() {
-        const II = new JI(0, 0, 0, 1);
-        return this.normalizeToRef(II), II
+        const ss = new Ls(0, 0, 0, 1);
+        return this.normalizeToRef(ss), ss
       }
-      normalizeToRef(II) {
-        const RI = this.length();
-        return 0 === RI || 1 === RI ? II.GsI(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / RI, II)
+      normalizeToRef(ss) {
+        const ds = this.length();
+        return 0 === ds || 1 === ds ? ss.Bfs(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / ds, ss)
       }
       toEulerAngles() {
-        const II = cI.Zero();
-        return this.toEulerAnglesToRef(II), II
+        const ss = Ks.Zero();
+        return this.toEulerAnglesToRef(ss), ss
       }
-      toEulerAnglesToRef(II) {
-        const RI = this._z,
-          sI = this._x,
-          WI = this._y,
-          QI = this._w,
-          TI = WI * RI - sI * QI,
-          eI = .4999999;
-        if (TI < -eI) II._y = 2 * Math.atan2(WI, QI), II._x = Math.PI / 2, II._z = 0, II._isDirty = !0;
-        else if (TI > eI) II._y = 2 * Math.atan2(WI, QI), II._x = -Math.PI / 2, II._z = 0, II._isDirty = !0;
+      toEulerAnglesToRef(ss) {
+        const ds = this._z,
+          xs = this._x,
+          fs = this._y,
+          Bs = this._w,
+          Gs = fs * ds - xs * Bs,
+          Ys = .4999999;
+        if (Gs < -Ys) ss._y = 2 * Math.atan2(fs, Bs), ss._x = Math.PI / 2, ss._z = 0, ss._isDirty = !0;
+        else if (Gs > Ys) ss._y = 2 * Math.atan2(fs, Bs), ss._x = -Math.PI / 2, ss._z = 0, ss._isDirty = !0;
         else {
-          const eI = QI * QI,
-            gI = RI * RI,
-            MI = sI * sI,
-            OI = WI * WI;
-          II._z = Math.atan2(2 * (sI * WI + RI * QI), -gI - MI + OI + eI), II._x = Math.asin(-2 * TI), II._y = Math.atan2(2 * (RI * sI + WI * QI), gI - MI - OI + eI), II._isDirty = !0
+          const Ys = Bs * Bs,
+            Xs = ds * ds,
+            rs = xs * xs,
+            Es = fs * fs;
+          ss._z = Math.atan2(2 * (xs * fs + ds * Bs), -Xs - rs + Es + Ys), ss._x = Math.asin(-2 * Gs), ss._y = Math.atan2(2 * (ds * xs + fs * Bs), Xs - rs - Es + Ys), ss._isDirty = !0
         }
-        return II
+        return ss
       }
-      toAlphaBetaGammaToRef(II) {
-        const RI = this._z,
-          sI = this._x,
-          WI = this._y,
-          QI = this._w,
-          TI = Math.sqrt(sI * sI + WI * WI),
-          eI = Math.sqrt(RI * RI + QI * QI),
-          gI = 2 * Math.atan2(TI, eI),
-          MI = 2 * Math.atan2(RI, QI),
-          OI = 2 * Math.atan2(WI, sI),
-          lI = (MI + OI) / 2,
-          AI = (MI - OI) / 2;
-        return II.set(AI, gI, lI), II
+      toAlphaBetaGammaToRef(ss) {
+        const ds = this._z,
+          xs = this._x,
+          fs = this._y,
+          Bs = this._w,
+          Gs = Math.sqrt(xs * xs + fs * fs),
+          Ys = Math.sqrt(ds * ds + Bs * Bs),
+          Xs = 2 * Math.atan2(Gs, Ys),
+          rs = 2 * Math.atan2(ds, Bs),
+          Es = 2 * Math.atan2(fs, xs),
+          qs = (rs + Es) / 2,
+          Ns = (rs - Es) / 2;
+        return ss.set(Ns, Xs, qs), ss
       }
-      toRotationMatrix(II) {
-        return qI.FromQuaternionToRef(this, II), II
+      toRotationMatrix(ss) {
+        return Vs.FromQuaternionToRef(this, ss), ss
       }
-      fromRotationMatrix(II) {
-        return JI.FromRotationMatrixToRef(II, this), this
+      fromRotationMatrix(ss) {
+        return Ls.FromRotationMatrixToRef(ss, this), this
       }
-      dot(II) {
-        return this._x * II._x + this._y * II._y + this._z * II._z + this._w * II._w
+      dot(ss) {
+        return this._x * ss._x + this._y * ss._y + this._z * ss._z + this._w * ss._w
       }
       toAxisAngle() {
-        const II = cI.Zero();
+        const ss = Ks.Zero();
         return {
-          axis: II,
-          angle: this.toAxisAngleToRef(II)
+          axis: ss,
+          angle: this.toAxisAngleToRef(ss)
         }
       }
-      toAxisAngleToRef(II) {
-        let RI;
-        const sI = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
-          WI = this._w;
-        return sI > 0 ? (RI = 2 * Math.atan2(sI, WI), II.set(this._x / sI, this._y / sI, this._z / sI)) : (RI = 0, II.set(1, 0, 0)), RI
+      toAxisAngleToRef(ss) {
+        let ds;
+        const xs = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
+          fs = this._w;
+        return xs > 0 ? (ds = 2 * Math.atan2(xs, fs), ss.set(this._x / xs, this._y / xs, this._z / xs)) : (ds = 0, ss.set(1, 0, 0)), ds
       }
-      static FromRotationMatrix(II) {
-        const RI = new JI;
-        return JI.FromRotationMatrixToRef(II, RI), RI
+      static FromRotationMatrix(ss) {
+        const ds = new Ls;
+        return Ls.FromRotationMatrixToRef(ss, ds), ds
       }
-      static FromRotationMatrixToRef(II, RI) {
-        const sI = II.m,
-          WI = sI[0],
-          QI = sI[4],
-          TI = sI[8],
-          eI = sI[1],
-          gI = sI[5],
-          MI = sI[9],
-          OI = sI[2],
-          lI = sI[6],
-          AI = sI[10],
-          cI = WI + gI + AI;
-        let zI;
-        return cI > 0 ? (zI = .5 / Math.sqrt(cI + 1), RI._w = .25 / zI, RI._x = (lI - MI) * zI, RI._y = (TI - OI) * zI, RI._z = (eI - QI) * zI, RI._isDirty = !0) : WI > gI && WI > AI ? (zI = 2 * Math.sqrt(1 + WI - gI - AI), RI._w = (lI - MI) / zI, RI._x = .25 * zI, RI._y = (QI + eI) / zI, RI._z = (TI + OI) / zI, RI._isDirty = !0) : gI > AI ? (zI = 2 * Math.sqrt(1 + gI - WI - AI), RI._w = (TI - OI) / zI, RI._x = (QI + eI) / zI, RI._y = .25 * zI, RI._z = (MI + lI) / zI, RI._isDirty = !0) : (zI = 2 * Math.sqrt(1 + AI - WI - gI), RI._w = (eI - QI) / zI, RI._x = (TI + OI) / zI, RI._y = (MI + lI) / zI, RI._z = .25 * zI, RI._isDirty = !0), RI
+      static FromRotationMatrixToRef(ss, ds) {
+        const xs = ss.m,
+          fs = xs[0],
+          Bs = xs[4],
+          Gs = xs[8],
+          Ys = xs[1],
+          Xs = xs[5],
+          rs = xs[9],
+          Es = xs[2],
+          qs = xs[6],
+          Ns = xs[10],
+          Ks = fs + Xs + Ns;
+        let ws;
+        return Ks > 0 ? (ws = .5 / Math.sqrt(Ks + 1), ds._w = .25 / ws, ds._x = (qs - rs) * ws, ds._y = (Gs - Es) * ws, ds._z = (Ys - Bs) * ws, ds._isDirty = !0) : fs > Xs && fs > Ns ? (ws = 2 * Math.sqrt(1 + fs - Xs - Ns), ds._w = (qs - rs) / ws, ds._x = .25 * ws, ds._y = (Bs + Ys) / ws, ds._z = (Gs + Es) / ws, ds._isDirty = !0) : Xs > Ns ? (ws = 2 * Math.sqrt(1 + Xs - fs - Ns), ds._w = (Gs - Es) / ws, ds._x = (Bs + Ys) / ws, ds._y = .25 * ws, ds._z = (rs + qs) / ws, ds._isDirty = !0) : (ws = 2 * Math.sqrt(1 + Ns - fs - Xs), ds._w = (Ys - Bs) / ws, ds._x = (Gs + Es) / ws, ds._y = (rs + qs) / ws, ds._z = .25 * ws, ds._isDirty = !0), ds
       }
-      static Dot(II, RI) {
-        return II._x * RI._x + II._y * RI._y + II._z * RI._z + II._w * RI._w
+      static Dot(ss, ds) {
+        return ss._x * ds._x + ss._y * ds._y + ss._z * ds._z + ss._w * ds._w
       }
-      static AreClose(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
-        const WI = JI.Dot(II, RI);
-        return 1 - WI * WI <= sI
+      static AreClose(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
+        const fs = Ls.Dot(ss, ds);
+        return 1 - fs * fs <= xs
       }
-      static SmoothToRef(II, RI, sI, WI, QI) {
-        let TI = 0 === WI ? 1 : sI / WI;
-        return TI = (0, gI.Clamp)(TI, 0, 1), JI.SlerpToRef(II, RI, TI, QI), QI
+      static SmoothToRef(ss, ds, xs, fs, Bs) {
+        let Gs = 0 === fs ? 1 : xs / fs;
+        return Gs = (0, Xs.Clamp)(Gs, 0, 1), Ls.SlerpToRef(ss, ds, Gs, Bs), Bs
       }
       static Zero() {
-        return new JI(0, 0, 0, 0)
+        return new Ls(0, 0, 0, 0)
       }
-      static Inverse(II) {
-        return new JI(-II._x, -II._y, -II._z, II._w)
+      static Inverse(ss) {
+        return new Ls(-ss._x, -ss._y, -ss._z, ss._w)
       }
-      static InverseToRef(II, RI) {
-        return RI.set(-II._x, -II._y, -II._z, II._w), RI
+      static InverseToRef(ss, ds) {
+        return ds.set(-ss._x, -ss._y, -ss._z, ss._w), ds
       }
       static Identity() {
-        return new JI(0, 0, 0, 1)
+        return new Ls(0, 0, 0, 1)
       }
-      static IsIdentity(II) {
-        return II && 0 === II._x && 0 === II._y && 0 === II._z && 1 === II._w
+      static IsIdentity(ss) {
+        return ss && 0 === ss._x && 0 === ss._y && 0 === ss._z && 1 === ss._w
       }
-      static RotationAxis(II, RI) {
-        return JI.RotationAxisToRef(II, RI, new JI)
+      static RotationAxis(ss, ds) {
+        return Ls.RotationAxisToRef(ss, ds, new Ls)
       }
-      static RotationAxisToRef(II, RI, sI) {
-        sI._w = Math.cos(RI / 2);
-        const WI = Math.sin(RI / 2) / II.length();
-        return sI._x = II._x * WI, sI._y = II._y * WI, sI._z = II._z * WI, sI._isDirty = !0, sI
+      static RotationAxisToRef(ss, ds, xs) {
+        xs._w = Math.cos(ds / 2);
+        const fs = Math.sin(ds / 2) / ss.length();
+        return xs._x = ss._x * fs, xs._y = ss._y * fs, xs._z = ss._z * fs, xs._isDirty = !0, xs
       }
-      static FromArray(II, RI) {
-        return RI || (RI = 0), new JI(II[RI], II[RI + 1], II[RI + 2], II[RI + 3])
+      static FromArray(ss, ds) {
+        return ds || (ds = 0), new Ls(ss[ds], ss[ds + 1], ss[ds + 2], ss[ds + 3])
       }
-      static FromArrayToRef(II, RI, sI) {
-        return sI._x = II[RI], sI._y = II[RI + 1], sI._z = II[RI + 2], sI._w = II[RI + 3], sI._isDirty = !0, sI
+      static FromArrayToRef(ss, ds, xs) {
+        return xs._x = ss[ds], xs._y = ss[ds + 1], xs._z = ss[ds + 2], xs._w = ss[ds + 3], xs._isDirty = !0, xs
       }
-      static FromFloatsToRef(II, RI, sI, WI, QI) {
-        return QI.GsI(II, RI, sI, WI), QI
+      static FromFloatsToRef(ss, ds, xs, fs, Bs) {
+        return Bs.Bfs(ss, ds, xs, fs), Bs
       }
-      static FromEulerAngles(II, RI, sI) {
-        const WI = new JI;
-        return JI.RotationYawPitchRollToRef(RI, II, sI, WI), WI
+      static FromEulerAngles(ss, ds, xs) {
+        const fs = new Ls;
+        return Ls.RotationYawPitchRollToRef(ds, ss, xs, fs), fs
       }
-      static FromEulerAnglesToRef(II, RI, sI, WI) {
-        return JI.RotationYawPitchRollToRef(RI, II, sI, WI), WI
+      static FromEulerAnglesToRef(ss, ds, xs, fs) {
+        return Ls.RotationYawPitchRollToRef(ds, ss, xs, fs), fs
       }
-      static FromEulerVector(II) {
-        const RI = new JI;
-        return JI.RotationYawPitchRollToRef(II._y, II._x, II._z, RI), RI
+      static FromEulerVector(ss) {
+        const ds = new Ls;
+        return Ls.RotationYawPitchRollToRef(ss._y, ss._x, ss._z, ds), ds
       }
-      static FromEulerVectorToRef(II, RI) {
-        return JI.RotationYawPitchRollToRef(II._y, II._x, II._z, RI), RI
+      static FromEulerVectorToRef(ss, ds) {
+        return Ls.RotationYawPitchRollToRef(ss._y, ss._x, ss._z, ds), ds
       }
-      static FromUnitVectorsToRef(II, RI, sI) {
-        let QI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : WI.c;
-        const TI = cI.Dot(II, RI) + 1;
-        return TI < QI ? Math.abs(II.x) > Math.abs(II.z) ? sI.set(-II.y, II.x, 0, 0) : sI.set(0, -II.z, II.y, 0) : (cI.CrossToRef(II, RI, wI.VJ[0]), sI.set(wI.VJ[0].x, wI.VJ[0].y, wI.VJ[0].z, TI)), sI.normalize()
+      static FromUnitVectorsToRef(ss, ds, xs) {
+        let Bs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : fs.b;
+        const Gs = Ks.Dot(ss, ds) + 1;
+        return Gs < Bs ? Math.abs(ss.x) > Math.abs(ss.z) ? xs.set(-ss.y, ss.x, 0, 0) : xs.set(0, -ss.z, ss.y, 0) : (Ks.CrossToRef(ss, ds, is.kK[0]), xs.set(is.kK[0].x, is.kK[0].y, is.kK[0].z, Gs)), xs.normalize()
       }
-      static RotationYawPitchRoll(II, RI, sI) {
-        const WI = new JI;
-        return JI.RotationYawPitchRollToRef(II, RI, sI, WI), WI
+      static RotationYawPitchRoll(ss, ds, xs) {
+        const fs = new Ls;
+        return Ls.RotationYawPitchRollToRef(ss, ds, xs, fs), fs
       }
-      static RotationYawPitchRollToRef(II, RI, sI, WI) {
-        const QI = .5 * sI,
-          TI = .5 * RI,
-          eI = .5 * II,
-          gI = Math.sin(QI),
-          MI = Math.cos(QI),
-          OI = Math.sin(TI),
-          lI = Math.cos(TI),
-          AI = Math.sin(eI),
-          cI = Math.cos(eI);
-        return WI._x = cI * OI * MI + AI * lI * gI, WI._y = AI * lI * MI - cI * OI * gI, WI._z = cI * lI * gI - AI * OI * MI, WI._w = cI * lI * MI + AI * OI * gI, WI._isDirty = !0, WI
+      static RotationYawPitchRollToRef(ss, ds, xs, fs) {
+        const Bs = .5 * xs,
+          Gs = .5 * ds,
+          Ys = .5 * ss,
+          Xs = Math.sin(Bs),
+          rs = Math.cos(Bs),
+          Es = Math.sin(Gs),
+          qs = Math.cos(Gs),
+          Ns = Math.sin(Ys),
+          Ks = Math.cos(Ys);
+        return fs._x = Ks * Es * rs + Ns * qs * Xs, fs._y = Ns * qs * rs - Ks * Es * Xs, fs._z = Ks * qs * Xs - Ns * Es * rs, fs._w = Ks * qs * rs + Ns * Es * Xs, fs._isDirty = !0, fs
       }
-      static RotationAlphaBetaGamma(II, RI, sI) {
-        const WI = new JI;
-        return JI.RotationAlphaBetaGammaToRef(II, RI, sI, WI), WI
+      static RotationAlphaBetaGamma(ss, ds, xs) {
+        const fs = new Ls;
+        return Ls.RotationAlphaBetaGammaToRef(ss, ds, xs, fs), fs
       }
-      static RotationAlphaBetaGammaToRef(II, RI, sI, WI) {
-        const QI = .5 * (sI + II),
-          TI = .5 * (sI - II),
-          eI = .5 * RI;
-        return WI._x = Math.cos(TI) * Math.sin(eI), WI._y = Math.sin(TI) * Math.sin(eI), WI._z = Math.sin(QI) * Math.cos(eI), WI._w = Math.cos(QI) * Math.cos(eI), WI._isDirty = !0, WI
+      static RotationAlphaBetaGammaToRef(ss, ds, xs, fs) {
+        const Bs = .5 * (xs + ss),
+          Gs = .5 * (xs - ss),
+          Ys = .5 * ds;
+        return fs._x = Math.cos(Gs) * Math.sin(Ys), fs._y = Math.sin(Gs) * Math.sin(Ys), fs._z = Math.sin(Bs) * Math.cos(Ys), fs._w = Math.cos(Bs) * Math.cos(Ys), fs._isDirty = !0, fs
       }
-      static RotationQuaternionFromAxis(II, RI, sI) {
-        const WI = new JI(0, 0, 0, 0);
-        return JI.RotationQuaternionFromAxisToRef(II, RI, sI, WI), WI
+      static RotationQuaternionFromAxis(ss, ds, xs) {
+        const fs = new Ls(0, 0, 0, 0);
+        return Ls.RotationQuaternionFromAxisToRef(ss, ds, xs, fs), fs
       }
-      static RotationQuaternionFromAxisToRef(II, RI, sI, WI) {
-        const QI = XI.Matrix[0];
-        return II = II.normalizeToRef(XI.VJ[0]), RI = RI.normalizeToRef(XI.VJ[1]), sI = sI.normalizeToRef(XI.VJ[2]), qI.FromXYZAxesToRef(II, RI, sI, QI), JI.FromRotationMatrixToRef(QI, WI), WI
+      static RotationQuaternionFromAxisToRef(ss, ds, xs, fs) {
+        const Bs = Fs.Matrix[0];
+        return ss = ss.normalizeToRef(Fs.kK[0]), ds = ds.normalizeToRef(Fs.kK[1]), xs = xs.normalizeToRef(Fs.kK[2]), Vs.FromXYZAxesToRef(ss, ds, xs, Bs), Ls.FromRotationMatrixToRef(Bs, fs), fs
       }
-      static FromLookDirectionLH(II, RI) {
-        const sI = new JI;
-        return JI.FromLookDirectionLHToRef(II, RI, sI), sI
+      static FromLookDirectionLH(ss, ds) {
+        const xs = new Ls;
+        return Ls.FromLookDirectionLHToRef(ss, ds, xs), xs
       }
-      static FromLookDirectionLHToRef(II, RI, sI) {
-        const WI = XI.Matrix[0];
-        return qI.LookDirectionLHToRef(II, RI, WI), JI.FromRotationMatrixToRef(WI, sI), sI
+      static FromLookDirectionLHToRef(ss, ds, xs) {
+        const fs = Fs.Matrix[0];
+        return Vs.LookDirectionLHToRef(ss, ds, fs), Ls.FromRotationMatrixToRef(fs, xs), xs
       }
-      static FromLookDirectionRH(II, RI) {
-        const sI = new JI;
-        return JI.FromLookDirectionRHToRef(II, RI, sI), sI
+      static FromLookDirectionRH(ss, ds) {
+        const xs = new Ls;
+        return Ls.FromLookDirectionRHToRef(ss, ds, xs), xs
       }
-      static FromLookDirectionRHToRef(II, RI, sI) {
-        const WI = XI.Matrix[0];
-        return qI.LookDirectionRHToRef(II, RI, WI), JI.FromRotationMatrixToRef(WI, sI)
+      static FromLookDirectionRHToRef(ss, ds, xs) {
+        const fs = Fs.Matrix[0];
+        return Vs.LookDirectionRHToRef(ss, ds, fs), Ls.FromRotationMatrixToRef(fs, xs)
       }
-      static Slerp(II, RI, sI) {
-        const WI = JI.Identity();
-        return JI.SlerpToRef(II, RI, sI, WI), WI
+      static Slerp(ss, ds, xs) {
+        const fs = Ls.Identity();
+        return Ls.SlerpToRef(ss, ds, xs, fs), fs
       }
-      static SlerpToRef(II, RI, sI, WI) {
-        let QI, TI, eI = II._x * RI._x + II._y * RI._y + II._z * RI._z + II._w * RI._w,
-          gI = !1;
-        if (eI < 0 && (gI = !0, eI = -eI), eI > .999999) TI = 1 - sI, QI = gI ? -sI : sI;
+      static SlerpToRef(ss, ds, xs, fs) {
+        let Bs, Gs, Ys = ss._x * ds._x + ss._y * ds._y + ss._z * ds._z + ss._w * ds._w,
+          Xs = !1;
+        if (Ys < 0 && (Xs = !0, Ys = -Ys), Ys > .999999) Gs = 1 - xs, Bs = Xs ? -xs : xs;
         else {
-          const II = Math.acos(eI),
-            RI = 1 / Math.sin(II);
-          TI = Math.sin((1 - sI) * II) * RI, QI = gI ? -Math.sin(sI * II) * RI : Math.sin(sI * II) * RI
+          const ss = Math.acos(Ys),
+            ds = 1 / Math.sin(ss);
+          Gs = Math.sin((1 - xs) * ss) * ds, Bs = Xs ? -Math.sin(xs * ss) * ds : Math.sin(xs * ss) * ds
         }
-        return WI._x = TI * II._x + QI * RI._x, WI._y = TI * II._y + QI * RI._y, WI._z = TI * II._z + QI * RI._z, WI._w = TI * II._w + QI * RI._w, WI._isDirty = !0, WI
+        return fs._x = Gs * ss._x + Bs * ds._x, fs._y = Gs * ss._y + Bs * ds._y, fs._z = Gs * ss._z + Bs * ds._z, fs._w = Gs * ss._w + Bs * ds._w, fs._isDirty = !0, fs
       }
-      static Hermite(II, RI, sI, WI, QI) {
-        const TI = QI * QI,
-          eI = QI * TI,
-          gI = 2 * eI - 3 * TI + 1,
-          MI = -2 * eI + 3 * TI,
-          OI = eI - 2 * TI + QI,
-          lI = eI - TI,
-          AI = II._x * gI + sI._x * MI + RI._x * OI + WI._x * lI,
-          cI = II._y * gI + sI._y * MI + RI._y * OI + WI._y * lI,
-          zI = II._z * gI + sI._z * MI + RI._z * OI + WI._z * lI,
-          qI = II._w * gI + sI._w * MI + RI._w * OI + WI._w * lI;
-        return new JI(AI, cI, zI, qI)
+      static Hermite(ss, ds, xs, fs, Bs) {
+        const Gs = Bs * Bs,
+          Ys = Bs * Gs,
+          Xs = 2 * Ys - 3 * Gs + 1,
+          rs = -2 * Ys + 3 * Gs,
+          Es = Ys - 2 * Gs + Bs,
+          qs = Ys - Gs,
+          Ns = ss._x * Xs + xs._x * rs + ds._x * Es + fs._x * qs,
+          Ks = ss._y * Xs + xs._y * rs + ds._y * Es + fs._y * qs,
+          ws = ss._z * Xs + xs._z * rs + ds._z * Es + fs._z * qs,
+          Vs = ss._w * Xs + xs._w * rs + ds._w * Es + fs._w * qs;
+        return new Ls(Ns, Ks, ws, Vs)
       }
-      static Hermite1stDerivative(II, RI, sI, WI, QI) {
-        const TI = new JI;
-        return this.Hermite1stDerivativeToRef(II, RI, sI, WI, QI, TI), TI
+      static Hermite1stDerivative(ss, ds, xs, fs, Bs) {
+        const Gs = new Ls;
+        return this.Hermite1stDerivativeToRef(ss, ds, xs, fs, Bs, Gs), Gs
       }
-      static Hermite1stDerivativeToRef(II, RI, sI, WI, QI, TI) {
-        const eI = QI * QI;
-        return TI._x = 6 * (eI - QI) * II._x + (3 * eI - 4 * QI + 1) * RI._x + 6 * (-eI + QI) * sI._x + (3 * eI - 2 * QI) * WI._x, TI._y = 6 * (eI - QI) * II._y + (3 * eI - 4 * QI + 1) * RI._y + 6 * (-eI + QI) * sI._y + (3 * eI - 2 * QI) * WI._y, TI._z = 6 * (eI - QI) * II._z + (3 * eI - 4 * QI + 1) * RI._z + 6 * (-eI + QI) * sI._z + (3 * eI - 2 * QI) * WI._z, TI._w = 6 * (eI - QI) * II._w + (3 * eI - 4 * QI + 1) * RI._w + 6 * (-eI + QI) * sI._w + (3 * eI - 2 * QI) * WI._w, TI._isDirty = !0, TI
+      static Hermite1stDerivativeToRef(ss, ds, xs, fs, Bs, Gs) {
+        const Ys = Bs * Bs;
+        return Gs._x = 6 * (Ys - Bs) * ss._x + (3 * Ys - 4 * Bs + 1) * ds._x + 6 * (-Ys + Bs) * xs._x + (3 * Ys - 2 * Bs) * fs._x, Gs._y = 6 * (Ys - Bs) * ss._y + (3 * Ys - 4 * Bs + 1) * ds._y + 6 * (-Ys + Bs) * xs._y + (3 * Ys - 2 * Bs) * fs._y, Gs._z = 6 * (Ys - Bs) * ss._z + (3 * Ys - 4 * Bs + 1) * ds._z + 6 * (-Ys + Bs) * xs._z + (3 * Ys - 2 * Bs) * fs._z, Gs._w = 6 * (Ys - Bs) * ss._w + (3 * Ys - 4 * Bs + 1) * ds._w + 6 * (-Ys + Bs) * xs._w + (3 * Ys - 2 * Bs) * fs._w, Gs._isDirty = !0, Gs
       }
-      static Normalize(II) {
-        const RI = JI.Zero();
-        return JI.NormalizeToRef(II, RI), RI
+      static Normalize(ss) {
+        const ds = Ls.Zero();
+        return Ls.NormalizeToRef(ss, ds), ds
       }
-      static NormalizeToRef(II, RI) {
-        return II.normalizeToRef(RI), RI
+      static NormalizeToRef(ss, ds) {
+        return ss.normalizeToRef(ds), ds
       }
-      static Clamp(II, RI, sI) {
-        const WI = new JI;
-        return JI.ClampToRef(II, RI, sI, WI), WI
+      static Clamp(ss, ds, xs) {
+        const fs = new Ls;
+        return Ls.ClampToRef(ss, ds, xs, fs), fs
       }
-      static ClampToRef(II, RI, sI, WI) {
-        return WI.GsI((0, gI.Clamp)(II.x, RI.x, sI.x), (0, gI.Clamp)(II.y, RI.y, sI.y), (0, gI.Clamp)(II.z, RI.z, sI.z), (0, gI.Clamp)(II.w, RI.w, sI.w))
+      static ClampToRef(ss, ds, xs, fs) {
+        return fs.Bfs((0, Xs.Clamp)(ss.x, ds.x, xs.x), (0, Xs.Clamp)(ss.y, ds.y, xs.y), (0, Xs.Clamp)(ss.z, ds.z, xs.z), (0, Xs.Clamp)(ss.w, ds.w, xs.w))
       }
       static Random() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new JI((0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Ls((0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds))
       }
       static RandomToRef() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).GsI((0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI), (0, gI.RandomRange)(II, RI))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).Bfs((0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds), (0, Xs.RandomRange)(ss, ds))
       }
       static Minimize() {
         throw new ReferenceError("Quaternion.Minimize does not make sense")
@@ -1888,48 +1888,48 @@ export const modules = {
       static Maximize() {
         throw new ReferenceError("Quaternion.Maximize does not make sense")
       }
-      static Distance(II, RI) {
-        return Math.sqrt(JI.DistanceSquared(II, RI))
+      static Distance(ss, ds) {
+        return Math.sqrt(Ls.DistanceSquared(ss, ds))
       }
-      static DistanceSquared(II, RI) {
-        const sI = II.x - RI.x,
-          WI = II.y - RI.y,
-          QI = II.z - RI.z,
-          TI = II.w - RI.w;
-        return sI * sI + WI * WI + QI * QI + TI * TI
+      static DistanceSquared(ss, ds) {
+        const xs = ss.x - ds.x,
+          fs = ss.y - ds.y,
+          Bs = ss.z - ds.z,
+          Gs = ss.w - ds.w;
+        return xs * xs + fs * fs + Bs * Bs + Gs * Gs
       }
-      static Center(II, RI) {
-        return JI.CenterToRef(II, RI, JI.Zero())
+      static Center(ss, ds) {
+        return Ls.CenterToRef(ss, ds, Ls.Zero())
       }
-      static CenterToRef(II, RI, sI) {
-        return sI.GsI((II.x + RI.x) / 2, (II.y + RI.y) / 2, (II.z + RI.z) / 2, (II.w + RI.w) / 2)
+      static CenterToRef(ss, ds, xs) {
+        return xs.Bfs((ss.x + ds.x) / 2, (ss.y + ds.y) / 2, (ss.z + ds.z) / 2, (ss.w + ds.w) / 2)
       }
     }
-    JI._V8PerformanceHack = new JI(.5, .5, .5, .5);
-    class qI {
+    Ls._V8PerformanceHack = new Ls(.5, .5, .5, .5);
+    class Vs {
       static get Use64Bits() {
-        return TI.d.MatrixUse64Bits
+        return Gs.c.MatrixUse64Bits
       }
       get m() {
         return this._m
       }
       markAsUpdated() {
-        this.updateFlag = MI.k._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
+        this.updateFlag = rs.i._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
       }
-      _updateIdentityStatus(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          sI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          WI = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._isIdentity = II, this._isIdentity3x2 = II || sI, this._isIdentityDirty = !this._isIdentity && RI, this._isIdentity3x2Dirty = !this._isIdentity3x2 && WI
+      _updateIdentityStatus(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          fs = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this._isIdentity = ss, this._isIdentity3x2 = ss || xs, this._isIdentityDirty = !this._isIdentity && ds, this._isIdentity3x2Dirty = !this._isIdentity3x2 && fs
       }
       constructor() {
-        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, TI.d.MatrixTrackPrecisionChange && TI.d.MatrixTrackedMatrices.push(this), this._m = new TI.d.MatrixCurrentType(16), this.markAsUpdated()
+        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, Gs.c.MatrixTrackPrecisionChange && Gs.c.MatrixTrackedMatrices.push(this), this._m = new Gs.c.MatrixCurrentType(16), this.markAsUpdated()
       }
       isIdentity() {
         if (this._isIdentityDirty) {
           this._isIdentityDirty = !1;
-          const II = this._m;
-          this._isIdentity = 1 === II[0] && 0 === II[1] && 0 === II[2] && 0 === II[3] && 0 === II[4] && 1 === II[5] && 0 === II[6] && 0 === II[7] && 0 === II[8] && 0 === II[9] && 1 === II[10] && 0 === II[11] && 0 === II[12] && 0 === II[13] && 0 === II[14] && 1 === II[15]
+          const ss = this._m;
+          this._isIdentity = 1 === ss[0] && 0 === ss[1] && 0 === ss[2] && 0 === ss[3] && 0 === ss[4] && 1 === ss[5] && 0 === ss[6] && 0 === ss[7] && 0 === ss[8] && 0 === ss[9] && 1 === ss[10] && 0 === ss[11] && 0 === ss[12] && 0 === ss[13] && 0 === ss[14] && 1 === ss[15]
         }
         return this._isIdentity
       }
@@ -1938,966 +1938,966 @@ export const modules = {
       }
       determinant() {
         if (!0 === this._isIdentity) return 1;
-        const II = this._m,
-          RI = II[0],
-          sI = II[1],
-          WI = II[2],
-          QI = II[3],
-          TI = II[4],
-          eI = II[5],
-          gI = II[6],
-          MI = II[7],
-          OI = II[8],
-          lI = II[9],
-          AI = II[10],
-          cI = II[11],
-          zI = II[12],
-          JI = II[13],
-          qI = II[14],
-          XI = II[15],
-          wI = AI * XI - qI * cI,
-          EI = lI * XI - JI * cI,
-          kI = lI * qI - JI * AI,
-          bI = OI * XI - zI * cI,
-          xI = OI * qI - AI * zI,
-          SI = OI * JI - zI * lI;
-        return RI * +(eI * wI - gI * EI + MI * kI) + sI * -(TI * wI - gI * bI + MI * xI) + WI * +(TI * EI - eI * bI + MI * SI) + QI * -(TI * kI - eI * xI + gI * SI)
+        const ss = this._m,
+          ds = ss[0],
+          xs = ss[1],
+          fs = ss[2],
+          Bs = ss[3],
+          Gs = ss[4],
+          Ys = ss[5],
+          Xs = ss[6],
+          rs = ss[7],
+          Es = ss[8],
+          qs = ss[9],
+          Ns = ss[10],
+          Ks = ss[11],
+          ws = ss[12],
+          Ls = ss[13],
+          Vs = ss[14],
+          Fs = ss[15],
+          is = Ns * Fs - Vs * Ks,
+          Os = qs * Fs - Ls * Ks,
+          ps = qs * Vs - Ls * Ns,
+          us = Es * Fs - ws * Ks,
+          gs = Es * Vs - Ns * ws,
+          es = Es * Ls - ws * qs;
+        return ds * +(Ys * is - Xs * Os + rs * ps) + xs * -(Gs * is - Xs * us + rs * gs) + fs * +(Gs * Os - Ys * us + rs * es) + Bs * -(Gs * ps - Ys * gs + Xs * es)
       }
       toString() {
         return `{${this.m[0]}, ${this.m[1]}, ${this.m[2]}, ${this.m[3]}\n${this.m[4]}, ${this.m[5]}, ${this.m[6]}, ${this.m[7]}\n${this.m[8]}, ${this.m[9]}, ${this.m[10]}, ${this.m[11]}\n${this.m[12]}, ${this.m[13]}, ${this.m[14]}, ${this.m[15]}}`
       }
       toArray() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (!II) return this._m;
-        const sI = this._m;
-        for (let WI = 0; WI < 16; WI++) II[RI + WI] = sI[WI];
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (!ss) return this._m;
+        const xs = this._m;
+        for (let fs = 0; fs < 16; fs++) ss[ds + fs] = xs[fs];
         return this
       }
-      AeI() {
+      cGs() {
         return this._m
       }
-      eA(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return qI.FromArrayToRef(II, RI, this)
+      NE(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Vs.FromArrayToRef(ss, ds, this)
       }
-      GsI() {
-        for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-        return qI.FromArrayToRef(RI, 0, this)
+      Bfs() {
+        for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+        return Vs.FromArrayToRef(ds, 0, this)
       }
       set() {
-        const II = this._m;
-        for (let RI = 0; RI < 16; RI++) II[RI] = RI < 0 || arguments.length <= RI ? void 0 : arguments[RI];
+        const ss = this._m;
+        for (let ds = 0; ds < 16; ds++) ss[ds] = ds < 0 || arguments.length <= ds ? void 0 : arguments[ds];
         return this.markAsUpdated(), this
       }
-      qsI(II) {
-        const RI = this._m;
-        for (let sI = 0; sI < 16; sI++) RI[sI] = II;
+      vxs(ss) {
+        const ds = this._m;
+        for (let xs = 0; xs < 16; xs++) ds[xs] = ss;
         return this.markAsUpdated(), this
       }
       invert() {
         return this.invertToRef(this), this
       }
       reset() {
-        return qI.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
+        return Vs.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
       }
-      add(II) {
-        const RI = new qI;
-        return this.addToRef(II, RI), RI
+      add(ss) {
+        const ds = new Vs;
+        return this.addToRef(ss, ds), ds
       }
-      addToRef(II, RI) {
-        const sI = this._m,
-          WI = RI._m,
-          QI = II.m;
-        for (let TI = 0; TI < 16; TI++) WI[TI] = sI[TI] + QI[TI];
-        return RI.markAsUpdated(), RI
+      addToRef(ss, ds) {
+        const xs = this._m,
+          fs = ds._m,
+          Bs = ss.m;
+        for (let Gs = 0; Gs < 16; Gs++) fs[Gs] = xs[Gs] + Bs[Gs];
+        return ds.markAsUpdated(), ds
       }
-      addToSelf(II) {
-        const RI = this._m,
-          sI = II.m;
-        return RI[0] += sI[0], RI[1] += sI[1], RI[2] += sI[2], RI[3] += sI[3], RI[4] += sI[4], RI[5] += sI[5], RI[6] += sI[6], RI[7] += sI[7], RI[8] += sI[8], RI[9] += sI[9], RI[10] += sI[10], RI[11] += sI[11], RI[12] += sI[12], RI[13] += sI[13], RI[14] += sI[14], RI[15] += sI[15], this.markAsUpdated(), this
+      addToSelf(ss) {
+        const ds = this._m,
+          xs = ss.m;
+        return ds[0] += xs[0], ds[1] += xs[1], ds[2] += xs[2], ds[3] += xs[3], ds[4] += xs[4], ds[5] += xs[5], ds[6] += xs[6], ds[7] += xs[7], ds[8] += xs[8], ds[9] += xs[9], ds[10] += xs[10], ds[11] += xs[11], ds[12] += xs[12], ds[13] += xs[13], ds[14] += xs[14], ds[15] += xs[15], this.markAsUpdated(), this
       }
-      addInPlace(II) {
-        const RI = this._m,
-          sI = II.m;
-        for (let WI = 0; WI < 16; WI++) RI[WI] += sI[WI];
+      addInPlace(ss) {
+        const ds = this._m,
+          xs = ss.m;
+        for (let fs = 0; fs < 16; fs++) ds[fs] += xs[fs];
         return this.markAsUpdated(), this
       }
       addInPlaceFromFloats() {
-        const II = this._m;
-        for (let RI = 0; RI < 16; RI++) II[RI] += RI < 0 || arguments.length <= RI ? void 0 : arguments[RI];
+        const ss = this._m;
+        for (let ds = 0; ds < 16; ds++) ss[ds] += ds < 0 || arguments.length <= ds ? void 0 : arguments[ds];
         return this.markAsUpdated(), this
       }
-      subtract(II) {
-        const RI = this._m,
-          sI = II.m;
-        for (let WI = 0; WI < 16; WI++) RI[WI] -= sI[WI];
+      subtract(ss) {
+        const ds = this._m,
+          xs = ss.m;
+        for (let fs = 0; fs < 16; fs++) ds[fs] -= xs[fs];
         return this.markAsUpdated(), this
       }
-      subtractToRef(II, RI) {
-        const sI = this._m,
-          WI = II.m,
-          QI = RI._m;
-        for (let TI = 0; TI < 16; TI++) QI[TI] = sI[TI] - WI[TI];
-        return RI.markAsUpdated(), RI
+      subtractToRef(ss, ds) {
+        const xs = this._m,
+          fs = ss.m,
+          Bs = ds._m;
+        for (let Gs = 0; Gs < 16; Gs++) Bs[Gs] = xs[Gs] - fs[Gs];
+        return ds.markAsUpdated(), ds
       }
-      MOI(II) {
-        const RI = this._m,
-          sI = II.m;
-        for (let WI = 0; WI < 16; WI++) RI[WI] -= sI[WI];
+      yrs(ss) {
+        const ds = this._m,
+          xs = ss.m;
+        for (let fs = 0; fs < 16; fs++) ds[fs] -= xs[fs];
         return this.markAsUpdated(), this
       }
       subtractFromFloats() {
-        for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-        return this.subtractFromFloatsToRef(...RI, new qI)
+        for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+        return this.subtractFromFloatsToRef(...ds, new Vs)
       }
       subtractFromFloatsToRef() {
-        for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-        const WI = RI.pop(),
-          QI = this._m,
-          TI = WI._m,
-          eI = RI;
-        for (let gI = 0; gI < 16; gI++) TI[gI] = QI[gI] - eI[gI];
-        return WI.markAsUpdated(), WI
+        for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+        const fs = ds.pop(),
+          Bs = this._m,
+          Gs = fs._m,
+          Ys = ds;
+        for (let Xs = 0; Xs < 16; Xs++) Gs[Xs] = Bs[Xs] - Ys[Xs];
+        return fs.markAsUpdated(), fs
       }
-      invertToRef(II) {
-        return !0 === this._isIdentity ? (qI.IdentityToRef(II), II) : ((0, MI.g)(this, II.AeI()) ? II.markAsUpdated() : II.VV(this), II)
+      invertToRef(ss) {
+        return !0 === this._isIdentity ? (Vs.IdentityToRef(ss), ss) : ((0, rs.d)(this, ss.cGs()) ? ss.markAsUpdated() : ss.Xk(this), ss)
       }
-      addAtIndex(II, RI) {
-        return this._m[II] += RI, this.markAsUpdated(), this
+      addAtIndex(ss, ds) {
+        return this._m[ss] += ds, this.markAsUpdated(), this
       }
-      multiplyAtIndex(II, RI) {
-        return this._m[II] *= RI, this.markAsUpdated(), this
+      multiplyAtIndex(ss, ds) {
+        return this._m[ss] *= ds, this.markAsUpdated(), this
       }
-      setTranslationFromFloats(II, RI, sI) {
-        return this._m[12] = II, this._m[13] = RI, this._m[14] = sI, this.markAsUpdated(), this
+      setTranslationFromFloats(ss, ds, xs) {
+        return this._m[12] = ss, this._m[13] = ds, this._m[14] = xs, this.markAsUpdated(), this
       }
-      addTranslationFromFloats(II, RI, sI) {
-        return this._m[12] += II, this._m[13] += RI, this._m[14] += sI, this.markAsUpdated(), this
+      addTranslationFromFloats(ss, ds, xs) {
+        return this._m[12] += ss, this._m[13] += ds, this._m[14] += xs, this.markAsUpdated(), this
       }
-      setTranslation(II) {
-        return this.setTranslationFromFloats(II._x, II._y, II._z)
+      setTranslation(ss) {
+        return this.setTranslationFromFloats(ss._x, ss._y, ss._z)
       }
       getTranslation() {
-        return new cI(this._m[12], this._m[13], this._m[14])
+        return new Ks(this._m[12], this._m[13], this._m[14])
       }
-      getTranslationToRef(II) {
-        return II.x = this._m[12], II.y = this._m[13], II.z = this._m[14], II
+      getTranslationToRef(ss) {
+        return ss.x = this._m[12], ss.y = this._m[13], ss.z = this._m[14], ss
       }
       removeRotationAndScaling() {
-        const II = this.m;
-        return qI.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, II[12], II[13], II[14], II[15], this), this._updateIdentityStatus(0 === II[12] && 0 === II[13] && 0 === II[14] && 1 === II[15]), this
+        const ss = this.m;
+        return Vs.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, ss[12], ss[13], ss[14], ss[15], this), this._updateIdentityStatus(0 === ss[12] && 0 === ss[13] && 0 === ss[14] && 1 === ss[15]), this
       }
-      VV(II) {
-        II.copyToArray(this._m);
-        const RI = II;
-        return this.updateFlag = RI.updateFlag, this._updateIdentityStatus(RI._isIdentity, RI._isIdentityDirty, RI._isIdentity3x2, RI._isIdentity3x2Dirty), this
+      Xk(ss) {
+        ss.copyToArray(this._m);
+        const ds = ss;
+        return this.updateFlag = ds.updateFlag, this._updateIdentityStatus(ds._isIdentity, ds._isIdentityDirty, ds._isIdentity3x2, ds._isIdentity3x2Dirty), this
       }
-      copyToArray(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return (0, MI.d)(this, II, RI), this
+      copyToArray(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return (0, rs.b)(this, ss, ds), this
       }
-      multiply(II) {
-        const RI = new qI;
-        return this.multiplyToRef(II, RI), RI
+      multiply(ss) {
+        const ds = new Vs;
+        return this.multiplyToRef(ss, ds), ds
       }
-      multiplyInPlace(II) {
-        const RI = this._m,
-          sI = II.m;
-        for (let WI = 0; WI < 16; WI++) RI[WI] *= sI[WI];
+      multiplyInPlace(ss) {
+        const ds = this._m,
+          xs = ss.m;
+        for (let fs = 0; fs < 16; fs++) ds[fs] *= xs[fs];
         return this.markAsUpdated(), this
       }
       multiplyByFloats() {
-        const II = this._m;
-        for (let RI = 0; RI < 16; RI++) II[RI] *= RI < 0 || arguments.length <= RI ? void 0 : arguments[RI];
+        const ss = this._m;
+        for (let ds = 0; ds < 16; ds++) ss[ds] *= ds < 0 || arguments.length <= ds ? void 0 : arguments[ds];
         return this.markAsUpdated(), this
       }
       multiplyByFloatsToRef() {
-        for (var II = arguments.length, RI = new Array(II), sI = 0; sI < II; sI++) RI[sI] = arguments[sI];
-        const WI = RI.pop(),
-          QI = this._m,
-          TI = WI._m,
-          eI = RI;
-        for (let gI = 0; gI < 16; gI++) TI[gI] = QI[gI] * eI[gI];
-        return WI.markAsUpdated(), WI
+        for (var ss = arguments.length, ds = new Array(ss), xs = 0; xs < ss; xs++) ds[xs] = arguments[xs];
+        const fs = ds.pop(),
+          Bs = this._m,
+          Gs = fs._m,
+          Ys = ds;
+        for (let Xs = 0; Xs < 16; Xs++) Gs[Xs] = Bs[Xs] * Ys[Xs];
+        return fs.markAsUpdated(), fs
       }
-      multiplyToRef(II, RI) {
-        return this._isIdentity ? (RI.VV(II), RI) : II._isIdentity ? (RI.VV(this), RI) : (this.multiplyToArray(II, RI._m, 0), RI.markAsUpdated(), RI)
+      multiplyToRef(ss, ds) {
+        return this._isIdentity ? (ds.Xk(ss), ds) : ss._isIdentity ? (ds.Xk(this), ds) : (this.multiplyToArray(ss, ds._m, 0), ds.markAsUpdated(), ds)
       }
-      multiplyToArray(II, RI, sI) {
-        return (0, MI.n)(this, II, RI, sI), this
+      multiplyToArray(ss, ds, xs) {
+        return (0, rs.j)(this, ss, ds, xs), this
       }
-      divide(II) {
-        return this.divideToRef(II, new qI)
+      divide(ss) {
+        return this.divideToRef(ss, new Vs)
       }
-      divideToRef(II, RI) {
-        const sI = this._m,
-          WI = II.m,
-          QI = RI._m;
-        for (let TI = 0; TI < 16; TI++) QI[TI] = sI[TI] / WI[TI];
-        return RI.markAsUpdated(), RI
+      divideToRef(ss, ds) {
+        const xs = this._m,
+          fs = ss.m,
+          Bs = ds._m;
+        for (let Gs = 0; Gs < 16; Gs++) Bs[Gs] = xs[Gs] / fs[Gs];
+        return ds.markAsUpdated(), ds
       }
-      divideInPlace(II) {
-        const RI = this._m,
-          sI = II.m;
-        for (let WI = 0; WI < 16; WI++) RI[WI] /= sI[WI];
+      divideInPlace(ss) {
+        const ds = this._m,
+          xs = ss.m;
+        for (let fs = 0; fs < 16; fs++) ds[fs] /= xs[fs];
         return this.markAsUpdated(), this
       }
-      minimizeInPlace(II) {
-        const RI = this._m,
-          sI = II.m;
-        for (let WI = 0; WI < 16; WI++) RI[WI] = Math.min(RI[WI], sI[WI]);
+      minimizeInPlace(ss) {
+        const ds = this._m,
+          xs = ss.m;
+        for (let fs = 0; fs < 16; fs++) ds[fs] = Math.min(ds[fs], xs[fs]);
         return this.markAsUpdated(), this
       }
       minimizeInPlaceFromFloats() {
-        const II = this._m;
-        for (let RI = 0; RI < 16; RI++) II[RI] = Math.min(II[RI], RI < 0 || arguments.length <= RI ? void 0 : arguments[RI]);
+        const ss = this._m;
+        for (let ds = 0; ds < 16; ds++) ss[ds] = Math.min(ss[ds], ds < 0 || arguments.length <= ds ? void 0 : arguments[ds]);
         return this.markAsUpdated(), this
       }
-      maximizeInPlace(II) {
-        const RI = this._m,
-          sI = II.m;
-        for (let WI = 0; WI < 16; WI++) RI[WI] = Math.max(RI[WI], sI[WI]);
+      maximizeInPlace(ss) {
+        const ds = this._m,
+          xs = ss.m;
+        for (let fs = 0; fs < 16; fs++) ds[fs] = Math.max(ds[fs], xs[fs]);
         return this.markAsUpdated(), this
       }
       maximizeInPlaceFromFloats() {
-        const II = this._m;
-        for (let RI = 0; RI < 16; RI++) II[RI] = Math.max(II[RI], RI < 0 || arguments.length <= RI ? void 0 : arguments[RI]);
+        const ss = this._m;
+        for (let ds = 0; ds < 16; ds++) ss[ds] = Math.max(ss[ds], ds < 0 || arguments.length <= ds ? void 0 : arguments[ds]);
         return this.markAsUpdated(), this
       }
-      gq() {
-        return this.negateToRef(new qI)
+      EL() {
+        return this.negateToRef(new Vs)
       }
       negateInPlace() {
-        const II = this._m;
-        for (let RI = 0; RI < 16; RI++) II[RI] = -II[RI];
+        const ss = this._m;
+        for (let ds = 0; ds < 16; ds++) ss[ds] = -ss[ds];
         return this.markAsUpdated(), this
       }
-      negateToRef(II) {
-        const RI = this._m,
-          sI = II._m;
-        for (let WI = 0; WI < 16; WI++) sI[WI] = -RI[WI];
-        return II.markAsUpdated(), II
+      negateToRef(ss) {
+        const ds = this._m,
+          xs = ss._m;
+        for (let fs = 0; fs < 16; fs++) xs[fs] = -ds[fs];
+        return ss.markAsUpdated(), ss
       }
-      equals(II) {
-        const RI = II;
-        if (!RI) return !1;
-        if ((this._isIdentity || RI._isIdentity) && !this._isIdentityDirty && !RI._isIdentityDirty) return this._isIdentity && RI._isIdentity;
-        const sI = this.m,
-          WI = RI.m;
-        return sI[0] === WI[0] && sI[1] === WI[1] && sI[2] === WI[2] && sI[3] === WI[3] && sI[4] === WI[4] && sI[5] === WI[5] && sI[6] === WI[6] && sI[7] === WI[7] && sI[8] === WI[8] && sI[9] === WI[9] && sI[10] === WI[10] && sI[11] === WI[11] && sI[12] === WI[12] && sI[13] === WI[13] && sI[14] === WI[14] && sI[15] === WI[15]
+      equals(ss) {
+        const ds = ss;
+        if (!ds) return !1;
+        if ((this._isIdentity || ds._isIdentity) && !this._isIdentityDirty && !ds._isIdentityDirty) return this._isIdentity && ds._isIdentity;
+        const xs = this.m,
+          fs = ds.m;
+        return xs[0] === fs[0] && xs[1] === fs[1] && xs[2] === fs[2] && xs[3] === fs[3] && xs[4] === fs[4] && xs[5] === fs[5] && xs[6] === fs[6] && xs[7] === fs[7] && xs[8] === fs[8] && xs[9] === fs[9] && xs[10] === fs[10] && xs[11] === fs[11] && xs[12] === fs[12] && xs[13] === fs[13] && xs[14] === fs[14] && xs[15] === fs[15]
       }
-      equalsWithEpsilon(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const sI = this._m,
-          WI = II.m;
-        for (let QI = 0; QI < 16; QI++)
-          if (!(0, gI.WithinEpsilon)(sI[QI], WI[QI], RI)) return !1;
+      equalsWithEpsilon(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const xs = this._m,
+          fs = ss.m;
+        for (let Bs = 0; Bs < 16; Bs++)
+          if (!(0, Xs.WithinEpsilon)(xs[Bs], fs[Bs], ds)) return !1;
         return !0
       }
-      BOI() {
-        const II = this._m;
-        for (let RI = 0; RI < 16; RI++)
-          if (II[RI] != (RI < 0 || arguments.length <= RI ? void 0 : arguments[RI])) return !1;
+      uEs() {
+        const ss = this._m;
+        for (let ds = 0; ds < 16; ds++)
+          if (ss[ds] != (ds < 0 || arguments.length <= ds ? void 0 : arguments[ds])) return !1;
         return !0
       }
       floor() {
-        return this.floorToRef(new qI)
+        return this.floorToRef(new Vs)
       }
-      floorToRef(II) {
-        const RI = this._m,
-          sI = II._m;
-        for (let WI = 0; WI < 16; WI++) sI[WI] = Math.floor(RI[WI]);
-        return II.markAsUpdated(), II
+      floorToRef(ss) {
+        const ds = this._m,
+          xs = ss._m;
+        for (let fs = 0; fs < 16; fs++) xs[fs] = Math.floor(ds[fs]);
+        return ss.markAsUpdated(), ss
       }
       fract() {
-        return this.fractToRef(new qI)
+        return this.fractToRef(new Vs)
       }
-      fractToRef(II) {
-        const RI = this._m,
-          sI = II._m;
-        for (let WI = 0; WI < 16; WI++) sI[WI] = RI[WI] - Math.floor(RI[WI]);
-        return II.markAsUpdated(), II
+      fractToRef(ss) {
+        const ds = this._m,
+          xs = ss._m;
+        for (let fs = 0; fs < 16; fs++) xs[fs] = ds[fs] - Math.floor(ds[fs]);
+        return ss.markAsUpdated(), ss
       }
       clone() {
-        const II = new qI;
-        return II.VV(this), II
+        const ss = new Vs;
+        return ss.Xk(this), ss
       }
       getClassName() {
         return "Matrix"
       }
       getHashCode() {
-        let II = lI(this._m[0]);
-        for (let RI = 1; RI < 16; RI++) II = 397 * II ^ lI(this._m[RI]);
-        return II
+        let ss = qs(this._m[0]);
+        for (let ds = 1; ds < 16; ds++) ss = 397 * ss ^ qs(this._m[ds]);
+        return ss
       }
-      decomposeToTransformNode(II) {
-        return II.rotationQuaternion = II.rotationQuaternion || new JI, this.decompose(II.KA, II.rotationQuaternion, II.position)
+      decomposeToTransformNode(ss) {
+        return ss.rotationQuaternion = ss.rotationQuaternion || new Ls, this.decompose(ss.yE, ss.rotationQuaternion, ss.position)
       }
-      decompose(II, RI, sI, WI) {
-        let QI = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        if (this._isIdentity) return sI && sI.qsI(0), II && II.qsI(1), RI && RI.GsI(0, 0, 0, 1), !0;
-        const TI = this._m;
-        if (sI && sI.GsI(TI[12], TI[13], TI[14]), (II = II || XI.VJ[0]).x = Math.sqrt(TI[0] * TI[0] + TI[1] * TI[1] + TI[2] * TI[2]), II.y = Math.sqrt(TI[4] * TI[4] + TI[5] * TI[5] + TI[6] * TI[6]), II.z = Math.sqrt(TI[8] * TI[8] + TI[9] * TI[9] + TI[10] * TI[10]), WI) {
-          const RI = (QI ? WI.absoluteScaling.x : WI.KA.x) < 0 ? -1 : 1,
-            sI = (QI ? WI.absoluteScaling.y : WI.KA.y) < 0 ? -1 : 1,
-            TI = (QI ? WI.absoluteScaling.z : WI.KA.z) < 0 ? -1 : 1;
-          II.x *= RI, II.y *= sI, II.z *= TI
-        } else this.determinant() <= 0 && (II.y *= -1);
-        if (0 === II._x || 0 === II._y || 0 === II._z) return RI && RI.GsI(0, 0, 0, 1), !1;
-        if (RI) {
-          const sI = 1 / II._x,
-            WI = 1 / II._y,
-            QI = 1 / II._z;
-          qI.FromValuesToRef(TI[0] * sI, TI[1] * sI, TI[2] * sI, 0, TI[4] * WI, TI[5] * WI, TI[6] * WI, 0, TI[8] * QI, TI[9] * QI, TI[10] * QI, 0, 0, 0, 0, 1, XI.Matrix[0]), JI.FromRotationMatrixToRef(XI.Matrix[0], RI)
+      decompose(ss, ds, xs, fs) {
+        let Bs = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        if (this._isIdentity) return xs && xs.vxs(0), ss && ss.vxs(1), ds && ds.Bfs(0, 0, 0, 1), !0;
+        const Gs = this._m;
+        if (xs && xs.Bfs(Gs[12], Gs[13], Gs[14]), (ss = ss || Fs.kK[0]).x = Math.sqrt(Gs[0] * Gs[0] + Gs[1] * Gs[1] + Gs[2] * Gs[2]), ss.y = Math.sqrt(Gs[4] * Gs[4] + Gs[5] * Gs[5] + Gs[6] * Gs[6]), ss.z = Math.sqrt(Gs[8] * Gs[8] + Gs[9] * Gs[9] + Gs[10] * Gs[10]), fs) {
+          const ds = (Bs ? fs.absoluteScaling.x : fs.yE.x) < 0 ? -1 : 1,
+            xs = (Bs ? fs.absoluteScaling.y : fs.yE.y) < 0 ? -1 : 1,
+            Gs = (Bs ? fs.absoluteScaling.z : fs.yE.z) < 0 ? -1 : 1;
+          ss.x *= ds, ss.y *= xs, ss.z *= Gs
+        } else this.determinant() <= 0 && (ss.y *= -1);
+        if (0 === ss._x || 0 === ss._y || 0 === ss._z) return ds && ds.Bfs(0, 0, 0, 1), !1;
+        if (ds) {
+          const xs = 1 / ss._x,
+            fs = 1 / ss._y,
+            Bs = 1 / ss._z;
+          Vs.FromValuesToRef(Gs[0] * xs, Gs[1] * xs, Gs[2] * xs, 0, Gs[4] * fs, Gs[5] * fs, Gs[6] * fs, 0, Gs[8] * Bs, Gs[9] * Bs, Gs[10] * Bs, 0, 0, 0, 0, 1, Fs.Matrix[0]), Ls.FromRotationMatrixToRef(Fs.Matrix[0], ds)
         }
         return !0
       }
-      getRow(II) {
-        if (II < 0 || II > 3) return null;
-        const RI = 4 * II;
-        return new zI(this._m[RI + 0], this._m[RI + 1], this._m[RI + 2], this._m[RI + 3])
+      getRow(ss) {
+        if (ss < 0 || ss > 3) return null;
+        const ds = 4 * ss;
+        return new ws(this._m[ds + 0], this._m[ds + 1], this._m[ds + 2], this._m[ds + 3])
       }
-      getRowToRef(II, RI) {
-        if (II >= 0 && II <= 3) {
-          const sI = 4 * II;
-          RI.x = this._m[sI + 0], RI.y = this._m[sI + 1], RI.z = this._m[sI + 2], RI.w = this._m[sI + 3]
+      getRowToRef(ss, ds) {
+        if (ss >= 0 && ss <= 3) {
+          const xs = 4 * ss;
+          ds.x = this._m[xs + 0], ds.y = this._m[xs + 1], ds.z = this._m[xs + 2], ds.w = this._m[xs + 3]
         }
-        return RI
+        return ds
       }
-      setRow(II, RI) {
-        return this.setRowFromFloats(II, RI.x, RI.y, RI.z, RI.w)
+      setRow(ss, ds) {
+        return this.setRowFromFloats(ss, ds.x, ds.y, ds.z, ds.w)
       }
       transpose() {
-        const II = new qI;
-        return qI.TransposeToRef(this, II), II
+        const ss = new Vs;
+        return Vs.TransposeToRef(this, ss), ss
       }
-      transposeToRef(II) {
-        return qI.TransposeToRef(this, II), II
+      transposeToRef(ss) {
+        return Vs.TransposeToRef(this, ss), ss
       }
-      setRowFromFloats(II, RI, sI, WI, QI) {
-        if (II < 0 || II > 3) return this;
-        const TI = 4 * II;
-        return this._m[TI + 0] = RI, this._m[TI + 1] = sI, this._m[TI + 2] = WI, this._m[TI + 3] = QI, this.markAsUpdated(), this
+      setRowFromFloats(ss, ds, xs, fs, Bs) {
+        if (ss < 0 || ss > 3) return this;
+        const Gs = 4 * ss;
+        return this._m[Gs + 0] = ds, this._m[Gs + 1] = xs, this._m[Gs + 2] = fs, this._m[Gs + 3] = Bs, this.markAsUpdated(), this
       }
-      scale(II) {
-        const RI = new qI;
-        return this.scaleToRef(II, RI), RI
+      scale(ss) {
+        const ds = new Vs;
+        return this.scaleToRef(ss, ds), ds
       }
-      scaleToRef(II, RI) {
-        for (let sI = 0; sI < 16; sI++) RI._m[sI] = this._m[sI] * II;
-        return RI.markAsUpdated(), RI
+      scaleToRef(ss, ds) {
+        for (let xs = 0; xs < 16; xs++) ds._m[xs] = this._m[xs] * ss;
+        return ds.markAsUpdated(), ds
       }
-      scaleAndAddToRef(II, RI) {
-        for (let sI = 0; sI < 16; sI++) RI._m[sI] += this._m[sI] * II;
-        return RI.markAsUpdated(), RI
+      scaleAndAddToRef(ss, ds) {
+        for (let xs = 0; xs < 16; xs++) ds._m[xs] += this._m[xs] * ss;
+        return ds.markAsUpdated(), ds
       }
-      scaleInPlace(II) {
-        const RI = this._m;
-        for (let sI = 0; sI < 16; sI++) RI[sI] *= II;
+      scaleInPlace(ss) {
+        const ds = this._m;
+        for (let xs = 0; xs < 16; xs++) ds[xs] *= ss;
         return this.markAsUpdated(), this
       }
-      toNormalMatrix(II) {
-        const RI = XI.Matrix[0];
-        this.invertToRef(RI), RI.transposeToRef(II);
-        const sI = II._m;
-        return qI.FromValuesToRef(sI[0], sI[1], sI[2], 0, sI[4], sI[5], sI[6], 0, sI[8], sI[9], sI[10], 0, 0, 0, 0, 1, II), II
+      toNormalMatrix(ss) {
+        const ds = Fs.Matrix[0];
+        this.invertToRef(ds), ds.transposeToRef(ss);
+        const xs = ss._m;
+        return Vs.FromValuesToRef(xs[0], xs[1], xs[2], 0, xs[4], xs[5], xs[6], 0, xs[8], xs[9], xs[10], 0, 0, 0, 0, 1, ss), ss
       }
       getRotationMatrix() {
-        const II = new qI;
-        return this.getRotationMatrixToRef(II), II
+        const ss = new Vs;
+        return this.getRotationMatrixToRef(ss), ss
       }
-      getRotationMatrixToRef(II) {
-        const RI = XI.VJ[0];
-        if (!this.decompose(RI)) return qI.IdentityToRef(II), II;
-        const sI = this._m,
-          WI = 1 / RI._x,
-          QI = 1 / RI._y,
-          TI = 1 / RI._z;
-        return qI.FromValuesToRef(sI[0] * WI, sI[1] * WI, sI[2] * WI, 0, sI[4] * QI, sI[5] * QI, sI[6] * QI, 0, sI[8] * TI, sI[9] * TI, sI[10] * TI, 0, 0, 0, 0, 1, II), II
+      getRotationMatrixToRef(ss) {
+        const ds = Fs.kK[0];
+        if (!this.decompose(ds)) return Vs.IdentityToRef(ss), ss;
+        const xs = this._m,
+          fs = 1 / ds._x,
+          Bs = 1 / ds._y,
+          Gs = 1 / ds._z;
+        return Vs.FromValuesToRef(xs[0] * fs, xs[1] * fs, xs[2] * fs, 0, xs[4] * Bs, xs[5] * Bs, xs[6] * Bs, 0, xs[8] * Gs, xs[9] * Gs, xs[10] * Gs, 0, 0, 0, 0, 1, ss), ss
       }
       toggleModelMatrixHandInPlace() {
-        const II = this._m;
-        return II[2] *= -1, II[6] *= -1, II[8] *= -1, II[9] *= -1, II[14] *= -1, this.markAsUpdated(), this
+        const ss = this._m;
+        return ss[2] *= -1, ss[6] *= -1, ss[8] *= -1, ss[9] *= -1, ss[14] *= -1, this.markAsUpdated(), this
       }
       toggleProjectionMatrixHandInPlace() {
-        const II = this._m;
-        return II[8] *= -1, II[9] *= -1, II[10] *= -1, II[11] *= -1, this.markAsUpdated(), this
+        const ss = this._m;
+        return ss[8] *= -1, ss[9] *= -1, ss[10] *= -1, ss[11] *= -1, this.markAsUpdated(), this
       }
       _convertProjectionToHalfZRangeInPlace() {
-        return this.multiplyToRef(EI, this), this
+        return this.multiplyToRef(Os, this), this
       }
-      static FromArray(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const sI = new qI;
-        return qI.FromArrayToRef(II, RI, sI), sI
+      static FromArray(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const xs = new Vs;
+        return Vs.FromArrayToRef(ss, ds, xs), xs
       }
-      static FromArrayToRef(II, RI, sI) {
-        for (let WI = 0; WI < 16; WI++) sI._m[WI] = II[WI + RI];
-        return sI.markAsUpdated(), sI
+      static FromArrayToRef(ss, ds, xs) {
+        for (let fs = 0; fs < 16; fs++) xs._m[fs] = ss[fs + ds];
+        return xs.markAsUpdated(), xs
       }
-      static FromFloat32ArrayToRefScaled(II, RI, sI, WI) {
-        return WI._m[0] = II[0 + RI] * sI, WI._m[1] = II[1 + RI] * sI, WI._m[2] = II[2 + RI] * sI, WI._m[3] = II[3 + RI] * sI, WI._m[4] = II[4 + RI] * sI, WI._m[5] = II[5 + RI] * sI, WI._m[6] = II[6 + RI] * sI, WI._m[7] = II[7 + RI] * sI, WI._m[8] = II[8 + RI] * sI, WI._m[9] = II[9 + RI] * sI, WI._m[10] = II[10 + RI] * sI, WI._m[11] = II[11 + RI] * sI, WI._m[12] = II[12 + RI] * sI, WI._m[13] = II[13 + RI] * sI, WI._m[14] = II[14 + RI] * sI, WI._m[15] = II[15 + RI] * sI, WI.markAsUpdated(), WI
+      static FromFloat32ArrayToRefScaled(ss, ds, xs, fs) {
+        return fs._m[0] = ss[0 + ds] * xs, fs._m[1] = ss[1 + ds] * xs, fs._m[2] = ss[2 + ds] * xs, fs._m[3] = ss[3 + ds] * xs, fs._m[4] = ss[4 + ds] * xs, fs._m[5] = ss[5 + ds] * xs, fs._m[6] = ss[6 + ds] * xs, fs._m[7] = ss[7 + ds] * xs, fs._m[8] = ss[8 + ds] * xs, fs._m[9] = ss[9 + ds] * xs, fs._m[10] = ss[10 + ds] * xs, fs._m[11] = ss[11 + ds] * xs, fs._m[12] = ss[12 + ds] * xs, fs._m[13] = ss[13 + ds] * xs, fs._m[14] = ss[14 + ds] * xs, fs._m[15] = ss[15 + ds] * xs, fs.markAsUpdated(), fs
       }
       static get IdentityReadOnly() {
-        return qI._IdentityReadOnly
+        return Vs._IdentityReadOnly
       }
-      static FromValuesToRef(II, RI, sI, WI, QI, TI, eI, gI, MI, OI, lI, AI, cI, zI, JI, qI, XI) {
-        const wI = XI._m;
-        wI[0] = II, wI[1] = RI, wI[2] = sI, wI[3] = WI, wI[4] = QI, wI[5] = TI, wI[6] = eI, wI[7] = gI, wI[8] = MI, wI[9] = OI, wI[10] = lI, wI[11] = AI, wI[12] = cI, wI[13] = zI, wI[14] = JI, wI[15] = qI, XI.markAsUpdated()
+      static FromValuesToRef(ss, ds, xs, fs, Bs, Gs, Ys, Xs, rs, Es, qs, Ns, Ks, ws, Ls, Vs, Fs) {
+        const is = Fs._m;
+        is[0] = ss, is[1] = ds, is[2] = xs, is[3] = fs, is[4] = Bs, is[5] = Gs, is[6] = Ys, is[7] = Xs, is[8] = rs, is[9] = Es, is[10] = qs, is[11] = Ns, is[12] = Ks, is[13] = ws, is[14] = Ls, is[15] = Vs, Fs.markAsUpdated()
       }
-      static FromValues(II, RI, sI, WI, QI, TI, eI, gI, MI, OI, lI, AI, cI, zI, JI, XI) {
-        const wI = new qI,
-          EI = wI._m;
-        return EI[0] = II, EI[1] = RI, EI[2] = sI, EI[3] = WI, EI[4] = QI, EI[5] = TI, EI[6] = eI, EI[7] = gI, EI[8] = MI, EI[9] = OI, EI[10] = lI, EI[11] = AI, EI[12] = cI, EI[13] = zI, EI[14] = JI, EI[15] = XI, wI.markAsUpdated(), wI
+      static FromValues(ss, ds, xs, fs, Bs, Gs, Ys, Xs, rs, Es, qs, Ns, Ks, ws, Ls, Fs) {
+        const is = new Vs,
+          Os = is._m;
+        return Os[0] = ss, Os[1] = ds, Os[2] = xs, Os[3] = fs, Os[4] = Bs, Os[5] = Gs, Os[6] = Ys, Os[7] = Xs, Os[8] = rs, Os[9] = Es, Os[10] = qs, Os[11] = Ns, Os[12] = Ks, Os[13] = ws, Os[14] = Ls, Os[15] = Fs, is.markAsUpdated(), is
       }
-      static Compose(II, RI, sI) {
-        const WI = new qI;
-        return qI.ComposeToRef(II, RI, sI, WI), WI
+      static Compose(ss, ds, xs) {
+        const fs = new Vs;
+        return Vs.ComposeToRef(ss, ds, xs, fs), fs
       }
-      static ComposeToRef(II, RI, sI, WI) {
-        const QI = WI._m,
-          TI = RI._x,
-          eI = RI._y,
-          gI = RI._z,
-          MI = RI._w,
-          OI = TI + TI,
-          lI = eI + eI,
-          AI = gI + gI,
-          cI = TI * OI,
-          zI = TI * lI,
-          JI = TI * AI,
-          qI = eI * lI,
-          XI = eI * AI,
-          wI = gI * AI,
-          EI = MI * OI,
-          kI = MI * lI,
-          bI = MI * AI,
-          xI = II._x,
-          SI = II._y,
-          HI = II._z;
-        return QI[0] = (1 - (qI + wI)) * xI, QI[1] = (zI + bI) * xI, QI[2] = (JI - kI) * xI, QI[3] = 0, QI[4] = (zI - bI) * SI, QI[5] = (1 - (cI + wI)) * SI, QI[6] = (XI + EI) * SI, QI[7] = 0, QI[8] = (JI + kI) * HI, QI[9] = (XI - EI) * HI, QI[10] = (1 - (cI + qI)) * HI, QI[11] = 0, QI[12] = sI._x, QI[13] = sI._y, QI[14] = sI._z, QI[15] = 1, WI.markAsUpdated(), WI
+      static ComposeToRef(ss, ds, xs, fs) {
+        const Bs = fs._m,
+          Gs = ds._x,
+          Ys = ds._y,
+          Xs = ds._z,
+          rs = ds._w,
+          Es = Gs + Gs,
+          qs = Ys + Ys,
+          Ns = Xs + Xs,
+          Ks = Gs * Es,
+          ws = Gs * qs,
+          Ls = Gs * Ns,
+          Vs = Ys * qs,
+          Fs = Ys * Ns,
+          is = Xs * Ns,
+          Os = rs * Es,
+          ps = rs * qs,
+          us = rs * Ns,
+          gs = ss._x,
+          es = ss._y,
+          Rs = ss._z;
+        return Bs[0] = (1 - (Vs + is)) * gs, Bs[1] = (ws + us) * gs, Bs[2] = (Ls - ps) * gs, Bs[3] = 0, Bs[4] = (ws - us) * es, Bs[5] = (1 - (Ks + is)) * es, Bs[6] = (Fs + Os) * es, Bs[7] = 0, Bs[8] = (Ls + ps) * Rs, Bs[9] = (Fs - Os) * Rs, Bs[10] = (1 - (Ks + Vs)) * Rs, Bs[11] = 0, Bs[12] = xs._x, Bs[13] = xs._y, Bs[14] = xs._z, Bs[15] = 1, fs.markAsUpdated(), fs
       }
       static Identity() {
-        const II = qI.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
-        return II._updateIdentityStatus(!0), II
+        const ss = Vs.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+        return ss._updateIdentityStatus(!0), ss
       }
-      static IdentityToRef(II) {
-        return qI.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, II), II._updateIdentityStatus(!0), II
+      static IdentityToRef(ss) {
+        return Vs.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, ss), ss._updateIdentityStatus(!0), ss
       }
       static Zero() {
-        const II = qI.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
-        return II._updateIdentityStatus(!1), II
+        const ss = Vs.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+        return ss._updateIdentityStatus(!1), ss
       }
-      static RotationX(II) {
-        const RI = new qI;
-        return qI.RotationXToRef(II, RI), RI
+      static RotationX(ss) {
+        const ds = new Vs;
+        return Vs.RotationXToRef(ss, ds), ds
       }
-      static Invert(II) {
-        const RI = new qI;
-        return II.invertToRef(RI), RI
+      static Invert(ss) {
+        const ds = new Vs;
+        return ss.invertToRef(ds), ds
       }
-      static RotationXToRef(II, RI) {
-        const sI = Math.sin(II),
-          WI = Math.cos(II);
-        return qI.FromValuesToRef(1, 0, 0, 0, 0, WI, sI, 0, 0, -sI, WI, 0, 0, 0, 0, 1, RI), RI._updateIdentityStatus(1 === WI && 0 === sI), RI
+      static RotationXToRef(ss, ds) {
+        const xs = Math.sin(ss),
+          fs = Math.cos(ss);
+        return Vs.FromValuesToRef(1, 0, 0, 0, 0, fs, xs, 0, 0, -xs, fs, 0, 0, 0, 0, 1, ds), ds._updateIdentityStatus(1 === fs && 0 === xs), ds
       }
-      static RotationY(II) {
-        const RI = new qI;
-        return qI.RotationYToRef(II, RI), RI
+      static RotationY(ss) {
+        const ds = new Vs;
+        return Vs.RotationYToRef(ss, ds), ds
       }
-      static RotationYToRef(II, RI) {
-        const sI = Math.sin(II),
-          WI = Math.cos(II);
-        return qI.FromValuesToRef(WI, 0, -sI, 0, 0, 1, 0, 0, sI, 0, WI, 0, 0, 0, 0, 1, RI), RI._updateIdentityStatus(1 === WI && 0 === sI), RI
+      static RotationYToRef(ss, ds) {
+        const xs = Math.sin(ss),
+          fs = Math.cos(ss);
+        return Vs.FromValuesToRef(fs, 0, -xs, 0, 0, 1, 0, 0, xs, 0, fs, 0, 0, 0, 0, 1, ds), ds._updateIdentityStatus(1 === fs && 0 === xs), ds
       }
-      static RotationZ(II) {
-        const RI = new qI;
-        return qI.RotationZToRef(II, RI), RI
+      static RotationZ(ss) {
+        const ds = new Vs;
+        return Vs.RotationZToRef(ss, ds), ds
       }
-      static RotationZToRef(II, RI) {
-        const sI = Math.sin(II),
-          WI = Math.cos(II);
-        return qI.FromValuesToRef(WI, sI, 0, 0, -sI, WI, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, RI), RI._updateIdentityStatus(1 === WI && 0 === sI), RI
+      static RotationZToRef(ss, ds) {
+        const xs = Math.sin(ss),
+          fs = Math.cos(ss);
+        return Vs.FromValuesToRef(fs, xs, 0, 0, -xs, fs, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, ds), ds._updateIdentityStatus(1 === fs && 0 === xs), ds
       }
-      static RotationAxis(II, RI) {
-        const sI = new qI;
-        return qI.RotationAxisToRef(II, RI, sI), sI
+      static RotationAxis(ss, ds) {
+        const xs = new Vs;
+        return Vs.RotationAxisToRef(ss, ds, xs), xs
       }
-      static RotationAxisToRef(II, RI, sI) {
-        const WI = Math.sin(-RI),
-          QI = Math.cos(-RI),
-          TI = 1 - QI;
-        II = II.normalizeToRef(XI.VJ[0]);
-        const eI = sI._m;
-        return eI[0] = II._x * II._x * TI + QI, eI[1] = II._x * II._y * TI - II._z * WI, eI[2] = II._x * II._z * TI + II._y * WI, eI[3] = 0, eI[4] = II._y * II._x * TI + II._z * WI, eI[5] = II._y * II._y * TI + QI, eI[6] = II._y * II._z * TI - II._x * WI, eI[7] = 0, eI[8] = II._z * II._x * TI - II._y * WI, eI[9] = II._z * II._y * TI + II._x * WI, eI[10] = II._z * II._z * TI + QI, eI[11] = 0, eI[12] = 0, eI[13] = 0, eI[14] = 0, eI[15] = 1, sI.markAsUpdated(), sI
+      static RotationAxisToRef(ss, ds, xs) {
+        const fs = Math.sin(-ds),
+          Bs = Math.cos(-ds),
+          Gs = 1 - Bs;
+        ss = ss.normalizeToRef(Fs.kK[0]);
+        const Ys = xs._m;
+        return Ys[0] = ss._x * ss._x * Gs + Bs, Ys[1] = ss._x * ss._y * Gs - ss._z * fs, Ys[2] = ss._x * ss._z * Gs + ss._y * fs, Ys[3] = 0, Ys[4] = ss._y * ss._x * Gs + ss._z * fs, Ys[5] = ss._y * ss._y * Gs + Bs, Ys[6] = ss._y * ss._z * Gs - ss._x * fs, Ys[7] = 0, Ys[8] = ss._z * ss._x * Gs - ss._y * fs, Ys[9] = ss._z * ss._y * Gs + ss._x * fs, Ys[10] = ss._z * ss._z * Gs + Bs, Ys[11] = 0, Ys[12] = 0, Ys[13] = 0, Ys[14] = 0, Ys[15] = 1, xs.markAsUpdated(), xs
       }
-      static RotationAlignToRef(II, RI, sI) {
-        let QI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const TI = cI.Dot(RI, II),
-          eI = sI._m;
-        if (TI < -1 + WI.c) eI[0] = -1, eI[1] = 0, eI[2] = 0, eI[3] = 0, eI[4] = 0, eI[5] = QI ? 1 : -1, eI[6] = 0, eI[7] = 0, eI[8] = 0, eI[9] = 0, eI[10] = QI ? -1 : 1, eI[11] = 0;
+      static RotationAlignToRef(ss, ds, xs) {
+        let Bs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const Gs = Ks.Dot(ds, ss),
+          Ys = xs._m;
+        if (Gs < -1 + fs.b) Ys[0] = -1, Ys[1] = 0, Ys[2] = 0, Ys[3] = 0, Ys[4] = 0, Ys[5] = Bs ? 1 : -1, Ys[6] = 0, Ys[7] = 0, Ys[8] = 0, Ys[9] = 0, Ys[10] = Bs ? -1 : 1, Ys[11] = 0;
         else {
-          const sI = cI.Cross(RI, II),
-            WI = 1 / (1 + TI);
-          eI[0] = sI._x * sI._x * WI + TI, eI[1] = sI._y * sI._x * WI - sI._z, eI[2] = sI._z * sI._x * WI + sI._y, eI[3] = 0, eI[4] = sI._x * sI._y * WI + sI._z, eI[5] = sI._y * sI._y * WI + TI, eI[6] = sI._z * sI._y * WI - sI._x, eI[7] = 0, eI[8] = sI._x * sI._z * WI - sI._y, eI[9] = sI._y * sI._z * WI + sI._x, eI[10] = sI._z * sI._z * WI + TI, eI[11] = 0
+          const xs = Ks.Cross(ds, ss),
+            fs = 1 / (1 + Gs);
+          Ys[0] = xs._x * xs._x * fs + Gs, Ys[1] = xs._y * xs._x * fs - xs._z, Ys[2] = xs._z * xs._x * fs + xs._y, Ys[3] = 0, Ys[4] = xs._x * xs._y * fs + xs._z, Ys[5] = xs._y * xs._y * fs + Gs, Ys[6] = xs._z * xs._y * fs - xs._x, Ys[7] = 0, Ys[8] = xs._x * xs._z * fs - xs._y, Ys[9] = xs._y * xs._z * fs + xs._x, Ys[10] = xs._z * xs._z * fs + Gs, Ys[11] = 0
         }
-        return eI[12] = 0, eI[13] = 0, eI[14] = 0, eI[15] = 1, sI.markAsUpdated(), sI
+        return Ys[12] = 0, Ys[13] = 0, Ys[14] = 0, Ys[15] = 1, xs.markAsUpdated(), xs
       }
-      static RotationYawPitchRoll(II, RI, sI) {
-        const WI = new qI;
-        return qI.RotationYawPitchRollToRef(II, RI, sI, WI), WI
+      static RotationYawPitchRoll(ss, ds, xs) {
+        const fs = new Vs;
+        return Vs.RotationYawPitchRollToRef(ss, ds, xs, fs), fs
       }
-      static RotationYawPitchRollToRef(II, RI, sI, WI) {
-        return JI.RotationYawPitchRollToRef(II, RI, sI, XI.Quaternion[0]), XI.Quaternion[0].toRotationMatrix(WI), WI
+      static RotationYawPitchRollToRef(ss, ds, xs, fs) {
+        return Ls.RotationYawPitchRollToRef(ss, ds, xs, Fs.Quaternion[0]), Fs.Quaternion[0].toRotationMatrix(fs), fs
       }
-      static Scaling(II, RI, sI) {
-        const WI = new qI;
-        return qI.ScalingToRef(II, RI, sI, WI), WI
+      static Scaling(ss, ds, xs) {
+        const fs = new Vs;
+        return Vs.ScalingToRef(ss, ds, xs, fs), fs
       }
-      static ScalingToRef(II, RI, sI, WI) {
-        return qI.FromValuesToRef(II, 0, 0, 0, 0, RI, 0, 0, 0, 0, sI, 0, 0, 0, 0, 1, WI), WI._updateIdentityStatus(1 === II && 1 === RI && 1 === sI), WI
+      static ScalingToRef(ss, ds, xs, fs) {
+        return Vs.FromValuesToRef(ss, 0, 0, 0, 0, ds, 0, 0, 0, 0, xs, 0, 0, 0, 0, 1, fs), fs._updateIdentityStatus(1 === ss && 1 === ds && 1 === xs), fs
       }
-      static Translation(II, RI, sI) {
-        const WI = new qI;
-        return qI.TranslationToRef(II, RI, sI, WI), WI
+      static Translation(ss, ds, xs) {
+        const fs = new Vs;
+        return Vs.TranslationToRef(ss, ds, xs, fs), fs
       }
-      static TranslationToRef(II, RI, sI, WI) {
-        return qI.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, II, RI, sI, 1, WI), WI._updateIdentityStatus(0 === II && 0 === RI && 0 === sI), WI
+      static TranslationToRef(ss, ds, xs, fs) {
+        return Vs.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, ss, ds, xs, 1, fs), fs._updateIdentityStatus(0 === ss && 0 === ds && 0 === xs), fs
       }
-      static Lerp(II, RI, sI) {
-        const WI = new qI;
-        return qI.LerpToRef(II, RI, sI, WI), WI
+      static Lerp(ss, ds, xs) {
+        const fs = new Vs;
+        return Vs.LerpToRef(ss, ds, xs, fs), fs
       }
-      static LerpToRef(II, RI, sI, WI) {
-        const QI = WI._m,
-          TI = II.m,
-          eI = RI.m;
-        for (let gI = 0; gI < 16; gI++) QI[gI] = TI[gI] * (1 - sI) + eI[gI] * sI;
-        return WI.markAsUpdated(), WI
+      static LerpToRef(ss, ds, xs, fs) {
+        const Bs = fs._m,
+          Gs = ss.m,
+          Ys = ds.m;
+        for (let Xs = 0; Xs < 16; Xs++) Bs[Xs] = Gs[Xs] * (1 - xs) + Ys[Xs] * xs;
+        return fs.markAsUpdated(), fs
       }
-      static DecomposeLerp(II, RI, sI) {
-        const WI = new qI;
-        return qI.DecomposeLerpToRef(II, RI, sI, WI), WI
+      static DecomposeLerp(ss, ds, xs) {
+        const fs = new Vs;
+        return Vs.DecomposeLerpToRef(ss, ds, xs, fs), fs
       }
-      static DecomposeLerpToRef(II, RI, sI, WI) {
-        const QI = XI.VJ[0],
-          TI = XI.Quaternion[0],
-          eI = XI.VJ[1];
-        II.decompose(QI, TI, eI);
-        const gI = XI.VJ[2],
-          MI = XI.Quaternion[1],
-          OI = XI.VJ[3];
-        RI.decompose(gI, MI, OI);
-        const lI = XI.VJ[4];
-        cI.LerpToRef(QI, gI, sI, lI);
-        const AI = XI.Quaternion[2];
-        JI.SlerpToRef(TI, MI, sI, AI);
-        const zI = XI.VJ[5];
-        return cI.LerpToRef(eI, OI, sI, zI), qI.ComposeToRef(lI, AI, zI, WI), WI
+      static DecomposeLerpToRef(ss, ds, xs, fs) {
+        const Bs = Fs.kK[0],
+          Gs = Fs.Quaternion[0],
+          Ys = Fs.kK[1];
+        ss.decompose(Bs, Gs, Ys);
+        const Xs = Fs.kK[2],
+          rs = Fs.Quaternion[1],
+          Es = Fs.kK[3];
+        ds.decompose(Xs, rs, Es);
+        const qs = Fs.kK[4];
+        Ks.LerpToRef(Bs, Xs, xs, qs);
+        const Ns = Fs.Quaternion[2];
+        Ls.SlerpToRef(Gs, rs, xs, Ns);
+        const ws = Fs.kK[5];
+        return Ks.LerpToRef(Ys, Es, xs, ws), Vs.ComposeToRef(qs, Ns, ws, fs), fs
       }
-      static LookAtLH(II, RI, sI) {
-        const WI = new qI;
-        return qI.LookAtLHToRef(II, RI, sI, WI), WI
+      static LookAtLH(ss, ds, xs) {
+        const fs = new Vs;
+        return Vs.LookAtLHToRef(ss, ds, xs, fs), fs
       }
-      static LookAtLHToRef(II, RI, sI, WI) {
-        const QI = XI.VJ[0],
-          TI = XI.VJ[1],
-          eI = XI.VJ[2];
-        RI.subtractToRef(II, eI), eI.normalize(), cI.CrossToRef(sI, eI, QI);
-        const gI = QI.lengthSquared();
-        0 === gI ? QI.x = 1 : QI.normalizeFromLength(Math.sqrt(gI)), cI.CrossToRef(eI, QI, TI), TI.normalize();
-        const MI = -cI.Dot(QI, II),
-          OI = -cI.Dot(TI, II),
-          lI = -cI.Dot(eI, II);
-        return qI.FromValuesToRef(QI._x, TI._x, eI._x, 0, QI._y, TI._y, eI._y, 0, QI._z, TI._z, eI._z, 0, MI, OI, lI, 1, WI), WI
+      static LookAtLHToRef(ss, ds, xs, fs) {
+        const Bs = Fs.kK[0],
+          Gs = Fs.kK[1],
+          Ys = Fs.kK[2];
+        ds.subtractToRef(ss, Ys), Ys.normalize(), Ks.CrossToRef(xs, Ys, Bs);
+        const Xs = Bs.lengthSquared();
+        0 === Xs ? Bs.x = 1 : Bs.normalizeFromLength(Math.sqrt(Xs)), Ks.CrossToRef(Ys, Bs, Gs), Gs.normalize();
+        const rs = -Ks.Dot(Bs, ss),
+          Es = -Ks.Dot(Gs, ss),
+          qs = -Ks.Dot(Ys, ss);
+        return Vs.FromValuesToRef(Bs._x, Gs._x, Ys._x, 0, Bs._y, Gs._y, Ys._y, 0, Bs._z, Gs._z, Ys._z, 0, rs, Es, qs, 1, fs), fs
       }
-      static LookAtRH(II, RI, sI) {
-        const WI = new qI;
-        return qI.LookAtRHToRef(II, RI, sI, WI), WI
+      static LookAtRH(ss, ds, xs) {
+        const fs = new Vs;
+        return Vs.LookAtRHToRef(ss, ds, xs, fs), fs
       }
-      static LookAtRHToRef(II, RI, sI, WI) {
-        const QI = XI.VJ[0],
-          TI = XI.VJ[1],
-          eI = XI.VJ[2];
-        II.subtractToRef(RI, eI), eI.normalize(), cI.CrossToRef(sI, eI, QI);
-        const gI = QI.lengthSquared();
-        0 === gI ? QI.x = 1 : QI.normalizeFromLength(Math.sqrt(gI)), cI.CrossToRef(eI, QI, TI), TI.normalize();
-        const MI = -cI.Dot(QI, II),
-          OI = -cI.Dot(TI, II),
-          lI = -cI.Dot(eI, II);
-        return qI.FromValuesToRef(QI._x, TI._x, eI._x, 0, QI._y, TI._y, eI._y, 0, QI._z, TI._z, eI._z, 0, MI, OI, lI, 1, WI), WI
+      static LookAtRHToRef(ss, ds, xs, fs) {
+        const Bs = Fs.kK[0],
+          Gs = Fs.kK[1],
+          Ys = Fs.kK[2];
+        ss.subtractToRef(ds, Ys), Ys.normalize(), Ks.CrossToRef(xs, Ys, Bs);
+        const Xs = Bs.lengthSquared();
+        0 === Xs ? Bs.x = 1 : Bs.normalizeFromLength(Math.sqrt(Xs)), Ks.CrossToRef(Ys, Bs, Gs), Gs.normalize();
+        const rs = -Ks.Dot(Bs, ss),
+          Es = -Ks.Dot(Gs, ss),
+          qs = -Ks.Dot(Ys, ss);
+        return Vs.FromValuesToRef(Bs._x, Gs._x, Ys._x, 0, Bs._y, Gs._y, Ys._y, 0, Bs._z, Gs._z, Ys._z, 0, rs, Es, qs, 1, fs), fs
       }
-      static LookDirectionLH(II, RI) {
-        const sI = new qI;
-        return qI.LookDirectionLHToRef(II, RI, sI), sI
+      static LookDirectionLH(ss, ds) {
+        const xs = new Vs;
+        return Vs.LookDirectionLHToRef(ss, ds, xs), xs
       }
-      static LookDirectionLHToRef(II, RI, sI) {
-        const WI = XI.VJ[0];
-        WI.VV(II), WI.scaleInPlace(-1);
-        const QI = XI.VJ[1];
-        return cI.CrossToRef(RI, WI, QI), qI.FromValuesToRef(QI._x, QI._y, QI._z, 0, RI._x, RI._y, RI._z, 0, WI._x, WI._y, WI._z, 0, 0, 0, 0, 1, sI), sI
+      static LookDirectionLHToRef(ss, ds, xs) {
+        const fs = Fs.kK[0];
+        fs.Xk(ss), fs.scaleInPlace(-1);
+        const Bs = Fs.kK[1];
+        return Ks.CrossToRef(ds, fs, Bs), Vs.FromValuesToRef(Bs._x, Bs._y, Bs._z, 0, ds._x, ds._y, ds._z, 0, fs._x, fs._y, fs._z, 0, 0, 0, 0, 1, xs), xs
       }
-      static LookDirectionRH(II, RI) {
-        const sI = new qI;
-        return qI.LookDirectionRHToRef(II, RI, sI), sI
+      static LookDirectionRH(ss, ds) {
+        const xs = new Vs;
+        return Vs.LookDirectionRHToRef(ss, ds, xs), xs
       }
-      static LookDirectionRHToRef(II, RI, sI) {
-        const WI = XI.VJ[2];
-        return cI.CrossToRef(RI, II, WI), qI.FromValuesToRef(WI._x, WI._y, WI._z, 0, RI._x, RI._y, RI._z, 0, II._x, II._y, II._z, 0, 0, 0, 0, 1, sI), sI
+      static LookDirectionRHToRef(ss, ds, xs) {
+        const fs = Fs.kK[2];
+        return Ks.CrossToRef(ds, ss, fs), Vs.FromValuesToRef(fs._x, fs._y, fs._z, 0, ds._x, ds._y, ds._z, 0, ss._x, ss._y, ss._z, 0, 0, 0, 0, 1, xs), xs
       }
-      static OrthoLH(II, RI, sI, WI, QI) {
-        const TI = new qI;
-        return qI.OrthoLHToRef(II, RI, sI, WI, TI, QI), TI
+      static OrthoLH(ss, ds, xs, fs, Bs) {
+        const Gs = new Vs;
+        return Vs.OrthoLHToRef(ss, ds, xs, fs, Gs, Bs), Gs
       }
-      static OrthoLHToRef(II, RI, sI, WI, QI, TI) {
-        const eI = 2 / II,
-          gI = 2 / RI,
-          MI = 2 / (WI - sI),
-          OI = -(WI + sI) / (WI - sI);
-        return qI.FromValuesToRef(eI, 0, 0, 0, 0, gI, 0, 0, 0, 0, MI, 0, 0, 0, OI, 1, QI), TI && QI.multiplyToRef(EI, QI), QI._updateIdentityStatus(1 === eI && 1 === gI && 1 === MI && 0 === OI), QI
+      static OrthoLHToRef(ss, ds, xs, fs, Bs, Gs) {
+        const Ys = 2 / ss,
+          Xs = 2 / ds,
+          rs = 2 / (fs - xs),
+          Es = -(fs + xs) / (fs - xs);
+        return Vs.FromValuesToRef(Ys, 0, 0, 0, 0, Xs, 0, 0, 0, 0, rs, 0, 0, 0, Es, 1, Bs), Gs && Bs.multiplyToRef(Os, Bs), Bs._updateIdentityStatus(1 === Ys && 1 === Xs && 1 === rs && 0 === Es), Bs
       }
-      static OrthoOffCenterLH(II, RI, sI, WI, QI, TI, eI) {
-        const gI = new qI;
-        return qI.OrthoOffCenterLHToRef(II, RI, sI, WI, QI, TI, gI, eI), gI
+      static OrthoOffCenterLH(ss, ds, xs, fs, Bs, Gs, Ys) {
+        const Xs = new Vs;
+        return Vs.OrthoOffCenterLHToRef(ss, ds, xs, fs, Bs, Gs, Xs, Ys), Xs
       }
-      static OrthoOffCenterLHToRef(II, RI, sI, WI, QI, TI, eI, gI) {
-        const MI = 2 / (RI - II),
-          OI = 2 / (WI - sI),
-          lI = 2 / (TI - QI),
-          AI = -(TI + QI) / (TI - QI),
-          cI = (II + RI) / (II - RI),
-          zI = (WI + sI) / (sI - WI);
-        return qI.FromValuesToRef(MI, 0, 0, 0, 0, OI, 0, 0, 0, 0, lI, 0, cI, zI, AI, 1, eI), gI && eI.multiplyToRef(EI, eI), eI.markAsUpdated(), eI
+      static OrthoOffCenterLHToRef(ss, ds, xs, fs, Bs, Gs, Ys, Xs) {
+        const rs = 2 / (ds - ss),
+          Es = 2 / (fs - xs),
+          qs = 2 / (Gs - Bs),
+          Ns = -(Gs + Bs) / (Gs - Bs),
+          Ks = (ss + ds) / (ss - ds),
+          ws = (fs + xs) / (xs - fs);
+        return Vs.FromValuesToRef(rs, 0, 0, 0, 0, Es, 0, 0, 0, 0, qs, 0, Ks, ws, Ns, 1, Ys), Xs && Ys.multiplyToRef(Os, Ys), Ys.markAsUpdated(), Ys
       }
-      static ObliqueOffCenterLHToRef(II, RI, sI, WI, QI, TI, eI, gI, MI, OI, lI) {
-        const AI = -eI * Math.cos(gI),
-          cI = -eI * Math.sin(gI);
-        return qI.TranslationToRef(0, 0, -MI, XI.Matrix[1]), qI.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, AI, cI, 1, 0, 0, 0, 0, 1, XI.Matrix[0]), XI.Matrix[1].multiplyToRef(XI.Matrix[0], XI.Matrix[0]), qI.TranslationToRef(0, 0, MI, XI.Matrix[1]), XI.Matrix[0].multiplyToRef(XI.Matrix[1], XI.Matrix[0]), qI.OrthoOffCenterLHToRef(II, RI, sI, WI, QI, TI, OI, lI), XI.Matrix[0].multiplyToRef(OI, OI), OI
+      static ObliqueOffCenterLHToRef(ss, ds, xs, fs, Bs, Gs, Ys, Xs, rs, Es, qs) {
+        const Ns = -Ys * Math.cos(Xs),
+          Ks = -Ys * Math.sin(Xs);
+        return Vs.TranslationToRef(0, 0, -rs, Fs.Matrix[1]), Vs.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, Ns, Ks, 1, 0, 0, 0, 0, 1, Fs.Matrix[0]), Fs.Matrix[1].multiplyToRef(Fs.Matrix[0], Fs.Matrix[0]), Vs.TranslationToRef(0, 0, rs, Fs.Matrix[1]), Fs.Matrix[0].multiplyToRef(Fs.Matrix[1], Fs.Matrix[0]), Vs.OrthoOffCenterLHToRef(ss, ds, xs, fs, Bs, Gs, Es, qs), Fs.Matrix[0].multiplyToRef(Es, Es), Es
       }
-      static OrthoOffCenterRH(II, RI, sI, WI, QI, TI, eI) {
-        const gI = new qI;
-        return qI.OrthoOffCenterRHToRef(II, RI, sI, WI, QI, TI, gI, eI), gI
+      static OrthoOffCenterRH(ss, ds, xs, fs, Bs, Gs, Ys) {
+        const Xs = new Vs;
+        return Vs.OrthoOffCenterRHToRef(ss, ds, xs, fs, Bs, Gs, Xs, Ys), Xs
       }
-      static OrthoOffCenterRHToRef(II, RI, sI, WI, QI, TI, eI, gI) {
-        return qI.OrthoOffCenterLHToRef(II, RI, sI, WI, QI, TI, eI, gI), eI._m[10] *= -1, eI
+      static OrthoOffCenterRHToRef(ss, ds, xs, fs, Bs, Gs, Ys, Xs) {
+        return Vs.OrthoOffCenterLHToRef(ss, ds, xs, fs, Bs, Gs, Ys, Xs), Ys._m[10] *= -1, Ys
       }
-      static ObliqueOffCenterRHToRef(II, RI, sI, WI, QI, TI, eI, gI, MI, OI, lI) {
-        const AI = eI * Math.cos(gI),
-          cI = eI * Math.sin(gI);
-        return qI.TranslationToRef(0, 0, MI, XI.Matrix[1]), qI.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, AI, cI, 1, 0, 0, 0, 0, 1, XI.Matrix[0]), XI.Matrix[1].multiplyToRef(XI.Matrix[0], XI.Matrix[0]), qI.TranslationToRef(0, 0, -MI, XI.Matrix[1]), XI.Matrix[0].multiplyToRef(XI.Matrix[1], XI.Matrix[0]), qI.OrthoOffCenterRHToRef(II, RI, sI, WI, QI, TI, OI, lI), XI.Matrix[0].multiplyToRef(OI, OI), OI
+      static ObliqueOffCenterRHToRef(ss, ds, xs, fs, Bs, Gs, Ys, Xs, rs, Es, qs) {
+        const Ns = Ys * Math.cos(Xs),
+          Ks = Ys * Math.sin(Xs);
+        return Vs.TranslationToRef(0, 0, rs, Fs.Matrix[1]), Vs.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, Ns, Ks, 1, 0, 0, 0, 0, 1, Fs.Matrix[0]), Fs.Matrix[1].multiplyToRef(Fs.Matrix[0], Fs.Matrix[0]), Vs.TranslationToRef(0, 0, -rs, Fs.Matrix[1]), Fs.Matrix[0].multiplyToRef(Fs.Matrix[1], Fs.Matrix[0]), Vs.OrthoOffCenterRHToRef(ss, ds, xs, fs, Bs, Gs, Es, qs), Fs.Matrix[0].multiplyToRef(Es, Es), Es
       }
-      static PerspectiveLH(II, RI, sI, WI, QI) {
-        let TI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        const eI = new qI,
-          gI = 2 * sI / II,
-          MI = 2 * sI / RI,
-          OI = (WI + sI) / (WI - sI),
-          lI = -2 * WI * sI / (WI - sI),
-          AI = Math.tan(TI);
-        return qI.FromValuesToRef(gI, 0, 0, 0, 0, MI, 0, AI, 0, 0, OI, 1, 0, 0, lI, 0, eI), QI && eI.multiplyToRef(EI, eI), eI._updateIdentityStatus(!1), eI
+      static PerspectiveLH(ss, ds, xs, fs, Bs) {
+        let Gs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const Ys = new Vs,
+          Xs = 2 * xs / ss,
+          rs = 2 * xs / ds,
+          Es = (fs + xs) / (fs - xs),
+          qs = -2 * fs * xs / (fs - xs),
+          Ns = Math.tan(Gs);
+        return Vs.FromValuesToRef(Xs, 0, 0, 0, 0, rs, 0, Ns, 0, 0, Es, 1, 0, 0, qs, 0, Ys), Bs && Ys.multiplyToRef(Os, Ys), Ys._updateIdentityStatus(!1), Ys
       }
-      static PerspectiveFovLH(II, RI, sI, WI, QI) {
-        let TI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          eI = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const gI = new qI;
-        return qI.PerspectiveFovLHToRef(II, RI, sI, WI, gI, !0, QI, TI, eI), gI
+      static PerspectiveFovLH(ss, ds, xs, fs, Bs) {
+        let Gs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          Ys = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const Xs = new Vs;
+        return Vs.PerspectiveFovLHToRef(ss, ds, xs, fs, Xs, !0, Bs, Gs, Ys), Xs
       }
-      static PerspectiveFovLHToRef(II, RI, sI, WI, QI) {
-        let TI = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          eI = arguments.length > 6 ? arguments[6] : void 0,
-          gI = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          MI = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const OI = sI,
-          lI = WI,
-          AI = 1 / Math.tan(.5 * II),
-          cI = TI ? AI / RI : AI,
-          zI = TI ? AI : AI * RI,
-          JI = MI && 0 === OI ? -1 : 0 !== lI ? (lI + OI) / (lI - OI) : 1,
-          XI = MI && 0 === OI ? 2 * lI : 0 !== lI ? -2 * lI * OI / (lI - OI) : -2 * OI,
-          wI = Math.tan(gI);
-        return qI.FromValuesToRef(cI, 0, 0, 0, 0, zI, 0, wI, 0, 0, JI, 1, 0, 0, XI, 0, QI), eI && QI.multiplyToRef(EI, QI), QI._updateIdentityStatus(!1), QI
+      static PerspectiveFovLHToRef(ss, ds, xs, fs, Bs) {
+        let Gs = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Ys = arguments.length > 6 ? arguments[6] : void 0,
+          Xs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          rs = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const Es = xs,
+          qs = fs,
+          Ns = 1 / Math.tan(.5 * ss),
+          Ks = Gs ? Ns / ds : Ns,
+          ws = Gs ? Ns : Ns * ds,
+          Ls = rs && 0 === Es ? -1 : 0 !== qs ? (qs + Es) / (qs - Es) : 1,
+          Fs = rs && 0 === Es ? 2 * qs : 0 !== qs ? -2 * qs * Es / (qs - Es) : -2 * Es,
+          is = Math.tan(Xs);
+        return Vs.FromValuesToRef(Ks, 0, 0, 0, 0, ws, 0, is, 0, 0, Ls, 1, 0, 0, Fs, 0, Bs), Ys && Bs.multiplyToRef(Os, Bs), Bs._updateIdentityStatus(!1), Bs
       }
-      static PerspectiveFovReverseLHToRef(II, RI, sI, WI, QI) {
-        let TI = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          eI = arguments.length > 6 ? arguments[6] : void 0,
-          gI = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const MI = 1 / Math.tan(.5 * II),
-          OI = TI ? MI / RI : MI,
-          lI = TI ? MI : MI * RI,
-          AI = Math.tan(gI);
-        return qI.FromValuesToRef(OI, 0, 0, 0, 0, lI, 0, AI, 0, 0, -sI, 1, 0, 0, 1, 0, QI), eI && QI.multiplyToRef(EI, QI), QI._updateIdentityStatus(!1), QI
+      static PerspectiveFovReverseLHToRef(ss, ds, xs, fs, Bs) {
+        let Gs = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Ys = arguments.length > 6 ? arguments[6] : void 0,
+          Xs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const rs = 1 / Math.tan(.5 * ss),
+          Es = Gs ? rs / ds : rs,
+          qs = Gs ? rs : rs * ds,
+          Ns = Math.tan(Xs);
+        return Vs.FromValuesToRef(Es, 0, 0, 0, 0, qs, 0, Ns, 0, 0, -xs, 1, 0, 0, 1, 0, Bs), Ys && Bs.multiplyToRef(Os, Bs), Bs._updateIdentityStatus(!1), Bs
       }
-      static PerspectiveFovRH(II, RI, sI, WI, QI) {
-        let TI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          eI = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const gI = new qI;
-        return qI.PerspectiveFovRHToRef(II, RI, sI, WI, gI, !0, QI, TI, eI), gI
+      static PerspectiveFovRH(ss, ds, xs, fs, Bs) {
+        let Gs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          Ys = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const Xs = new Vs;
+        return Vs.PerspectiveFovRHToRef(ss, ds, xs, fs, Xs, !0, Bs, Gs, Ys), Xs
       }
-      static PerspectiveFovRHToRef(II, RI, sI, WI, QI) {
-        let TI = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          eI = arguments.length > 6 ? arguments[6] : void 0,
-          gI = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          MI = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const OI = sI,
-          lI = WI,
-          AI = 1 / Math.tan(.5 * II),
-          cI = TI ? AI / RI : AI,
-          zI = TI ? AI : AI * RI,
-          JI = MI && 0 === OI ? 1 : 0 !== lI ? -(lI + OI) / (lI - OI) : -1,
-          XI = MI && 0 === OI ? 2 * lI : 0 !== lI ? -2 * lI * OI / (lI - OI) : -2 * OI,
-          wI = Math.tan(gI);
-        return qI.FromValuesToRef(cI, 0, 0, 0, 0, zI, 0, wI, 0, 0, JI, -1, 0, 0, XI, 0, QI), eI && QI.multiplyToRef(EI, QI), QI._updateIdentityStatus(!1), QI
+      static PerspectiveFovRHToRef(ss, ds, xs, fs, Bs) {
+        let Gs = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Ys = arguments.length > 6 ? arguments[6] : void 0,
+          Xs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          rs = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const Es = xs,
+          qs = fs,
+          Ns = 1 / Math.tan(.5 * ss),
+          Ks = Gs ? Ns / ds : Ns,
+          ws = Gs ? Ns : Ns * ds,
+          Ls = rs && 0 === Es ? 1 : 0 !== qs ? -(qs + Es) / (qs - Es) : -1,
+          Fs = rs && 0 === Es ? 2 * qs : 0 !== qs ? -2 * qs * Es / (qs - Es) : -2 * Es,
+          is = Math.tan(Xs);
+        return Vs.FromValuesToRef(Ks, 0, 0, 0, 0, ws, 0, is, 0, 0, Ls, -1, 0, 0, Fs, 0, Bs), Ys && Bs.multiplyToRef(Os, Bs), Bs._updateIdentityStatus(!1), Bs
       }
-      static PerspectiveFovReverseRHToRef(II, RI, sI, WI, QI) {
-        let TI = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          eI = arguments.length > 6 ? arguments[6] : void 0,
-          gI = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const MI = 1 / Math.tan(.5 * II),
-          OI = TI ? MI / RI : MI,
-          lI = TI ? MI : MI * RI,
-          AI = Math.tan(gI);
-        return qI.FromValuesToRef(OI, 0, 0, 0, 0, lI, 0, AI, 0, 0, -sI, -1, 0, 0, -1, 0, QI), eI && QI.multiplyToRef(EI, QI), QI._updateIdentityStatus(!1), QI
+      static PerspectiveFovReverseRHToRef(ss, ds, xs, fs, Bs) {
+        let Gs = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Ys = arguments.length > 6 ? arguments[6] : void 0,
+          Xs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const rs = 1 / Math.tan(.5 * ss),
+          Es = Gs ? rs / ds : rs,
+          qs = Gs ? rs : rs * ds,
+          Ns = Math.tan(Xs);
+        return Vs.FromValuesToRef(Es, 0, 0, 0, 0, qs, 0, Ns, 0, 0, -xs, -1, 0, 0, -1, 0, Bs), Ys && Bs.multiplyToRef(Os, Bs), Bs._updateIdentityStatus(!1), Bs
       }
-      static GetFinalMatrix(II, RI, sI, WI, QI, TI) {
-        const eI = II.width,
-          gI = II.height,
-          MI = II.x,
-          OI = II.y,
-          lI = qI.FromValues(eI / 2, 0, 0, 0, 0, -gI / 2, 0, 0, 0, 0, TI - QI, 0, MI + eI / 2, gI / 2 + OI, QI, 1),
-          AI = new qI;
-        return RI.multiplyToRef(sI, AI), AI.multiplyToRef(WI, AI), AI.multiplyToRef(lI, AI)
+      static GetFinalMatrix(ss, ds, xs, fs, Bs, Gs) {
+        const Ys = ss.width,
+          Xs = ss.height,
+          rs = ss.x,
+          Es = ss.y,
+          qs = Vs.FromValues(Ys / 2, 0, 0, 0, 0, -Xs / 2, 0, 0, 0, 0, Gs - Bs, 0, rs + Ys / 2, Xs / 2 + Es, Bs, 1),
+          Ns = new Vs;
+        return ds.multiplyToRef(xs, Ns), Ns.multiplyToRef(fs, Ns), Ns.multiplyToRef(qs, Ns)
       }
-      static GetAsMatrix2x2(II) {
-        const RI = II.m,
-          sI = [RI[0], RI[1], RI[4], RI[5]];
-        return TI.d.MatrixUse64Bits ? sI : new Float32Array(sI)
+      static GetAsMatrix2x2(ss) {
+        const ds = ss.m,
+          xs = [ds[0], ds[1], ds[4], ds[5]];
+        return Gs.c.MatrixUse64Bits ? xs : new Float32Array(xs)
       }
-      static GetAsMatrix3x3(II) {
-        const RI = II.m,
-          sI = [RI[0], RI[1], RI[2], RI[4], RI[5], RI[6], RI[8], RI[9], RI[10]];
-        return TI.d.MatrixUse64Bits ? sI : new Float32Array(sI)
+      static GetAsMatrix3x3(ss) {
+        const ds = ss.m,
+          xs = [ds[0], ds[1], ds[2], ds[4], ds[5], ds[6], ds[8], ds[9], ds[10]];
+        return Gs.c.MatrixUse64Bits ? xs : new Float32Array(xs)
       }
-      static Transpose(II) {
-        const RI = new qI;
-        return qI.TransposeToRef(II, RI), RI
+      static Transpose(ss) {
+        const ds = new Vs;
+        return Vs.TransposeToRef(ss, ds), ds
       }
-      static TransposeToRef(II, RI) {
-        const sI = II.m,
-          WI = sI[0],
-          QI = sI[4],
-          TI = sI[8],
-          eI = sI[12],
-          gI = sI[1],
-          MI = sI[5],
-          OI = sI[9],
-          lI = sI[13],
-          AI = sI[2],
-          cI = sI[6],
-          zI = sI[10],
-          JI = sI[14],
-          qI = sI[3],
-          XI = sI[7],
-          wI = sI[11],
-          EI = sI[15],
-          kI = RI._m;
-        return kI[0] = WI, kI[1] = QI, kI[2] = TI, kI[3] = eI, kI[4] = gI, kI[5] = MI, kI[6] = OI, kI[7] = lI, kI[8] = AI, kI[9] = cI, kI[10] = zI, kI[11] = JI, kI[12] = qI, kI[13] = XI, kI[14] = wI, kI[15] = EI, RI.markAsUpdated(), RI._updateIdentityStatus(II._isIdentity, II._isIdentityDirty), RI
+      static TransposeToRef(ss, ds) {
+        const xs = ss.m,
+          fs = xs[0],
+          Bs = xs[4],
+          Gs = xs[8],
+          Ys = xs[12],
+          Xs = xs[1],
+          rs = xs[5],
+          Es = xs[9],
+          qs = xs[13],
+          Ns = xs[2],
+          Ks = xs[6],
+          ws = xs[10],
+          Ls = xs[14],
+          Vs = xs[3],
+          Fs = xs[7],
+          is = xs[11],
+          Os = xs[15],
+          ps = ds._m;
+        return ps[0] = fs, ps[1] = Bs, ps[2] = Gs, ps[3] = Ys, ps[4] = Xs, ps[5] = rs, ps[6] = Es, ps[7] = qs, ps[8] = Ns, ps[9] = Ks, ps[10] = ws, ps[11] = Ls, ps[12] = Vs, ps[13] = Fs, ps[14] = is, ps[15] = Os, ds.markAsUpdated(), ds._updateIdentityStatus(ss._isIdentity, ss._isIdentityDirty), ds
       }
-      static Reflection(II) {
-        const RI = new qI;
-        return qI.ReflectionToRef(II, RI), RI
+      static Reflection(ss) {
+        const ds = new Vs;
+        return Vs.ReflectionToRef(ss, ds), ds
       }
-      static ReflectionToRef(II, RI) {
-        II.normalize();
-        const sI = II.normal.x,
-          WI = II.normal.y,
-          QI = II.normal.z,
-          TI = -2 * sI,
-          eI = -2 * WI,
-          gI = -2 * QI;
-        return qI.FromValuesToRef(TI * sI + 1, eI * sI, gI * sI, 0, TI * WI, eI * WI + 1, gI * WI, 0, TI * QI, eI * QI, gI * QI + 1, 0, TI * II.d, eI * II.d, gI * II.d, 1, RI), RI
+      static ReflectionToRef(ss, ds) {
+        ss.normalize();
+        const xs = ss.normal.x,
+          fs = ss.normal.y,
+          Bs = ss.normal.z,
+          Gs = -2 * xs,
+          Ys = -2 * fs,
+          Xs = -2 * Bs;
+        return Vs.FromValuesToRef(Gs * xs + 1, Ys * xs, Xs * xs, 0, Gs * fs, Ys * fs + 1, Xs * fs, 0, Gs * Bs, Ys * Bs, Xs * Bs + 1, 0, Gs * ss.d, Ys * ss.d, Xs * ss.d, 1, ds), ds
       }
-      static FromXYZAxesToRef(II, RI, sI, WI) {
-        return qI.FromValuesToRef(II._x, II._y, II._z, 0, RI._x, RI._y, RI._z, 0, sI._x, sI._y, sI._z, 0, 0, 0, 0, 1, WI), WI
+      static FromXYZAxesToRef(ss, ds, xs, fs) {
+        return Vs.FromValuesToRef(ss._x, ss._y, ss._z, 0, ds._x, ds._y, ds._z, 0, xs._x, xs._y, xs._z, 0, 0, 0, 0, 1, fs), fs
       }
-      static FromQuaternionToRef(II, RI) {
-        const sI = II._x * II._x,
-          WI = II._y * II._y,
-          QI = II._z * II._z,
-          TI = II._x * II._y,
-          eI = II._z * II._w,
-          gI = II._z * II._x,
-          MI = II._y * II._w,
-          OI = II._y * II._z,
-          lI = II._x * II._w;
-        return RI._m[0] = 1 - 2 * (WI + QI), RI._m[1] = 2 * (TI + eI), RI._m[2] = 2 * (gI - MI), RI._m[3] = 0, RI._m[4] = 2 * (TI - eI), RI._m[5] = 1 - 2 * (QI + sI), RI._m[6] = 2 * (OI + lI), RI._m[7] = 0, RI._m[8] = 2 * (gI + MI), RI._m[9] = 2 * (OI - lI), RI._m[10] = 1 - 2 * (WI + sI), RI._m[11] = 0, RI._m[12] = 0, RI._m[13] = 0, RI._m[14] = 0, RI._m[15] = 1, RI.markAsUpdated(), RI
+      static FromQuaternionToRef(ss, ds) {
+        const xs = ss._x * ss._x,
+          fs = ss._y * ss._y,
+          Bs = ss._z * ss._z,
+          Gs = ss._x * ss._y,
+          Ys = ss._z * ss._w,
+          Xs = ss._z * ss._x,
+          rs = ss._y * ss._w,
+          Es = ss._y * ss._z,
+          qs = ss._x * ss._w;
+        return ds._m[0] = 1 - 2 * (fs + Bs), ds._m[1] = 2 * (Gs + Ys), ds._m[2] = 2 * (Xs - rs), ds._m[3] = 0, ds._m[4] = 2 * (Gs - Ys), ds._m[5] = 1 - 2 * (Bs + xs), ds._m[6] = 2 * (Es + qs), ds._m[7] = 0, ds._m[8] = 2 * (Xs + rs), ds._m[9] = 2 * (Es - qs), ds._m[10] = 1 - 2 * (fs + xs), ds._m[11] = 0, ds._m[12] = 0, ds._m[13] = 0, ds._m[14] = 0, ds._m[15] = 1, ds.markAsUpdated(), ds
       }
     }
-    qI._IdentityReadOnly = qI.Identity();
-    class XI {}
-    XI.VJ = (0, QI.g)(11, cI.Zero), XI.Matrix = (0, QI.g)(2, qI.Identity), XI.Quaternion = (0, QI.g)(3, JI.Zero);
-    class wI {}
-    wI.Vector2 = (0, QI.g)(3, AI.Zero), wI.VJ = (0, QI.g)(13, cI.Zero), wI.Vector4 = (0, QI.g)(3, zI.Zero), wI.Quaternion = (0, QI.g)(3, JI.Zero), wI.Matrix = (0, QI.g)(8, qI.Identity);
-    const EI = qI.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
-    let kI = !1;
+    Vs._IdentityReadOnly = Vs.Identity();
+    class Fs {}
+    Fs.kK = (0, Bs.f)(11, Ks.Zero), Fs.Matrix = (0, Bs.f)(2, Vs.Identity), Fs.Quaternion = (0, Bs.f)(3, Ls.Zero);
+    class is {}
+    is.Vector2 = (0, Bs.f)(3, Ns.Zero), is.kK = (0, Bs.f)(13, Ks.Zero), is.Vector4 = (0, Bs.f)(3, ws.Zero), is.Quaternion = (0, Bs.f)(3, Ls.Zero), is.Matrix = (0, Bs.f)(8, Vs.Identity);
+    const Os = Vs.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
+    let ps = !1;
 
-    function bI() {
-      kI || (kI = !0, Object.defineProperties(AI.prototype, {
+    function us() {
+      ps || (ps = !0, Object.defineProperties(Ns.prototype, {
         dimension: {
           value: [2]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(cI.prototype, {
+      }), Object.defineProperties(Ks.prototype, {
         dimension: {
           value: [3]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(zI.prototype, {
+      }), Object.defineProperties(ws.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(JI.prototype, {
+      }), Object.defineProperties(Ls.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(qI.prototype, {
+      }), Object.defineProperties(Vs.prototype, {
         dimension: {
           value: [4, 4]
         },
         rank: {
           value: 2
         }
-      }), (0, OI.e)("BABYLON.Vector2", AI), (0, OI.e)("BABYLON.Vector3", cI), (0, OI.e)("BABYLON.Vector4", zI), (0, OI.e)("BABYLON.Matrix", qI))
+      }), (0, Es.e)("BABYLON.Vector2", Ns), (0, Es.e)("BABYLON.Vector3", Ks), (0, Es.e)("BABYLON.Vector4", ws), (0, Es.e)("BABYLON.Matrix", Vs))
     }
   },
-  40266: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => eI
+  40298: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ys
     });
-    const WI = "undefined" !== typeof WeakRef;
-    class QI {
-      constructor(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          sI = arguments.length > 2 ? arguments[2] : void 0,
-          WI = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(II, RI, sI, WI)
+    const fs = "undefined" !== typeof WeakRef;
+    class Bs {
+      constructor(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          xs = arguments.length > 2 ? arguments[2] : void 0,
+          fs = arguments.length > 3 ? arguments[3] : void 0;
+        this.initialize(ss, ds, xs, fs)
       }
-      initialize(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          sI = arguments.length > 2 ? arguments[2] : void 0,
-          WI = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = II, this.skipNextObservers = RI, this.target = sI, this.currentTarget = WI, this
+      initialize(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          xs = arguments.length > 2 ? arguments[2] : void 0,
+          fs = arguments.length > 3 ? arguments[3] : void 0;
+        return this.mask = ss, this.skipNextObservers = ds, this.target = xs, this.currentTarget = fs, this
       }
     }
-    class TI {
-      constructor(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = II, this.mask = RI, this.scope = sI, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+    class Gs {
+      constructor(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.callback = ss, this.mask = ds, this.scope = xs, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
       }
       remove() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(II)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._remove && this._remove(ss)
       }
     }
-    class eI {
-      static FromPromise(II, RI) {
-        const sI = new eI;
-        return II.then((II => {
-          sI.notifyObservers(II)
-        })).catch((II => {
-          if (!RI) throw II;
-          RI.notifyObservers(II)
-        })), sI
+    class Ys {
+      static FromPromise(ss, ds) {
+        const xs = new Ys;
+        return ss.then((ss => {
+          xs.notifyObservers(ss)
+        })).catch((ss => {
+          if (!ds) throw ss;
+          ds.notifyObservers(ss)
+        })), xs
       }
       get observers() {
         return this._observers
       }
-      constructor(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = RI, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new QI(0), II && (this._onObserverAdded = II)
+      constructor(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.notifyIfTriggered = ds, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new Bs(0), ss && (this._onObserverAdded = ss)
       }
-      add(II) {
-        let RI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          sI = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!II) return null;
-        const QI = new TI(II, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        QI.unregisterOnNextCall = sI, RI ? this._observers.unshift(QI) : this._observers.push(QI), this._onObserverAdded && this._onObserverAdded(QI), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(QI, this._lastNotifiedValue);
-        const eI = WI ? new WeakRef(this) : {
+      add(ss) {
+        let ds = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          xs = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (!ss) return null;
+        const Bs = new Gs(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
+        Bs.unregisterOnNextCall = xs, ds ? this._observers.unshift(Bs) : this._observers.push(Bs), this._onObserverAdded && this._onObserverAdded(Bs), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(Bs, this._lastNotifiedValue);
+        const Ys = fs ? new WeakRef(this) : {
           deref: () => this
         };
-        return QI._remove = function() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const RI = eI.deref();
-          RI && (II ? RI.remove(QI) : RI._remove(QI))
-        }, QI
+        return Bs._remove = function() {
+          let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const ds = Ys.deref();
+          ds && (ss ? ds.remove(Bs) : ds._remove(Bs))
+        }, Bs
       }
-      addOnce(II) {
-        return this.add(II, void 0, void 0, void 0, !0)
+      addOnce(ss) {
+        return this.add(ss, void 0, void 0, void 0, !0)
       }
-      remove(II) {
-        if (!II) return !1;
-        II._remove = null;
-        return -1 !== this._observers.indexOf(II) && (this._deferUnregister(II), !0)
+      remove(ss) {
+        if (!ss) return !1;
+        ss._remove = null;
+        return -1 !== this._observers.indexOf(ss) && (this._deferUnregister(ss), !0)
       }
-      removeCallback(II, RI) {
-        for (let sI = 0; sI < this._observers.length; sI++) {
-          const WI = this._observers[sI];
-          if (!WI._willBeUnregistered && (WI.callback === II && (!RI || RI === WI.scope))) return this._deferUnregister(WI), !0
+      removeCallback(ss, ds) {
+        for (let xs = 0; xs < this._observers.length; xs++) {
+          const fs = this._observers[xs];
+          if (!fs._willBeUnregistered && (fs.callback === ss && (!ds || ds === fs.scope))) return this._deferUnregister(fs), !0
         }
         return !1
       }
-      _deferUnregister(II) {
-        II._willBeUnregistered || (this._numObserversMarkedAsDeleted++, II.unregisterOnNextCall = !1, II._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(II)
+      _deferUnregister(ss) {
+        ss._willBeUnregistered || (this._numObserversMarkedAsDeleted++, ss.unregisterOnNextCall = !1, ss._willBeUnregistered = !0, setTimeout((() => {
+          this._remove(ss)
         }), 0))
       }
-      _remove(II) {
-        let RI = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!II) return !1;
-        const sI = this._observers.indexOf(II);
-        return -1 !== sI && (RI && this._numObserversMarkedAsDeleted--, this._observers.splice(sI, 1), !0)
+      _remove(ss) {
+        let ds = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!ss) return !1;
+        const xs = this._observers.indexOf(ss);
+        return -1 !== xs && (ds && this._numObserversMarkedAsDeleted--, this._observers.splice(xs, 1), !0)
       }
-      makeObserverTopPriority(II) {
-        this._remove(II, !1), this._observers.unshift(II)
+      makeObserverTopPriority(ss) {
+        this._remove(ss, !1), this._observers.unshift(ss)
       }
-      makeObserverBottomPriority(II) {
-        this._remove(II, !1), this._observers.push(II)
+      makeObserverBottomPriority(ss) {
+        this._remove(ss, !1), this._observers.push(ss)
       }
-      notifyObservers(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          sI = arguments.length > 2 ? arguments[2] : void 0,
-          WI = arguments.length > 3 ? arguments[3] : void 0,
-          QI = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = II), !this._observers.length) return !0;
-        const TI = this._eventState;
-        TI.mask = RI, TI.target = sI, TI.currentTarget = WI, TI.skipNextObservers = !1, TI.lastReturnValue = II, TI.userInfo = QI;
-        for (const eI of this._observers)
-          if (!eI._willBeUnregistered && (eI.mask & RI && (eI.unregisterOnNextCall && this._deferUnregister(eI), eI.scope ? TI.lastReturnValue = eI.callback.apply(eI.scope, [II, TI]) : TI.lastReturnValue = eI.callback(II, TI)), TI.skipNextObservers)) return !1;
+      notifyObservers(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          xs = arguments.length > 2 ? arguments[2] : void 0,
+          fs = arguments.length > 3 ? arguments[3] : void 0,
+          Bs = arguments.length > 4 ? arguments[4] : void 0;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = ss), !this._observers.length) return !0;
+        const Gs = this._eventState;
+        Gs.mask = ds, Gs.target = xs, Gs.currentTarget = fs, Gs.skipNextObservers = !1, Gs.lastReturnValue = ss, Gs.userInfo = Bs;
+        for (const Ys of this._observers)
+          if (!Ys._willBeUnregistered && (Ys.mask & ds && (Ys.unregisterOnNextCall && this._deferUnregister(Ys), Ys.scope ? Gs.lastReturnValue = Ys.callback.apply(Ys.scope, [ss, Gs]) : Gs.lastReturnValue = Ys.callback(ss, Gs)), Gs.skipNextObservers)) return !1;
         return !0
       }
-      notifyObserver(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = RI), II._willBeUnregistered) return;
-        const WI = this._eventState;
-        WI.mask = sI, WI.skipNextObservers = !1, II.unregisterOnNextCall && this._deferUnregister(II), II.callback(RI, WI)
+      notifyObserver(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = ds), ss._willBeUnregistered) return;
+        const fs = this._eventState;
+        fs.mask = xs, fs.skipNextObservers = !1, ss.unregisterOnNextCall && this._deferUnregister(ss), ss.callback(ds, fs)
       }
       hasObservers() {
         return this._observers.length - this._numObserversMarkedAsDeleted > 0
       }
       clear() {
         for (; this._observers.length;) {
-          const II = this._observers.pop();
-          II && (II._remove = null)
+          const ss = this._observers.pop();
+          ss && (ss._remove = null)
         }
         this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
       }
@@ -2905,17 +2905,17 @@ export const modules = {
         this._hasNotified = !1, this._lastNotifiedValue = void 0
       }
       clone() {
-        const II = new eI;
-        return II._observers = this._observers.slice(0), II
+        const ss = new Ys;
+        return ss._observers = this._observers.slice(0), ss
       }
       hasSpecificMask() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const RI of this._observers)
-          if (RI.mask & II || RI.mask === II) return !0;
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
+        for (const ds of this._observers)
+          if (ds.mask & ss || ds.mask === ss) return !0;
         return !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,135 +1,135 @@
 export const id = 155;
 export const ids = [155, 238, 239];
 export const modules = {
-  36597: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => TI
+  36668: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Gs
     });
-    var WI = sI(421),
-      QI = sI(36604);
+    var fs = xs(456),
+      Bs = xs(36673);
 
-    function TI(II, RI, sI) {
-      const TI = Object.entries(RI).sort(((II, RI) => RI[1] - II[1])),
-        eI = (0, WI.Hb)(II);
-      eI.push(II ? "\n\n" : "\n");
-      for (const [QI, JI] of TI) {
-        var gI, MI, OI;
-        const II = null !== (gI = null === sI || void 0 === sI || null === (MI = sI[QI]) || void 0 === MI ? void 0 : MI.icon) && void 0 !== gI ? gI : `${QI} Enchantment`;
-        eI.push({
-          icon: II,
+    function Gs(ss, ds, xs) {
+      const Gs = Object.entries(ds).sort(((ss, ds) => ds[1] - ss[1])),
+        Ys = (0, fs.Sb)(ss);
+      Ys.push(ss ? "\n\n" : "\n");
+      for (const [Bs, Ls] of Gs) {
+        var Xs, rs, Es;
+        const ss = null !== (Xs = null === xs || void 0 === xs || null === (rs = xs[Bs]) || void 0 === rs ? void 0 : rs.icon) && void 0 !== Xs ? Xs : `${Bs} Enchantment`;
+        Ys.push({
+          icon: ss,
           style: {
             fontSize: "1.5rem"
           }
-        }), eI.push({
-          str: `${QI} ${null!==(OI=(0,WI.Z)(JI))&&void 0!==OI?OI:JI}\n`
+        }), Ys.push({
+          str: `${Bs} ${null!==(Es=(0,fs.X)(Ls))&&void 0!==Es?Es:Ls}\n`
         })
       }
-      eI.push({
+      Ys.push({
         str: "\n"
       });
-      for (const [WI, JI] of TI) {
-        var lI, AI, cI, zI;
-        const II = null !== (lI = null === sI || void 0 === sI || null === (AI = sI[WI]) || void 0 === AI ? void 0 : AI.icon) && void 0 !== lI ? lI : `${WI} Enchantment`,
-          RI = null !== (cI = null === sI || void 0 === sI || null === (zI = sI[WI]) || void 0 === zI ? void 0 : zI.description) && void 0 !== cI ? cI : (0, QI.n)(WI);
-        eI.push({
-          icon: II,
+      for (const [fs, Ls] of Gs) {
+        var qs, Ns, Ks, ws;
+        const ss = null !== (qs = null === xs || void 0 === xs || null === (Ns = xs[fs]) || void 0 === Ns ? void 0 : Ns.icon) && void 0 !== qs ? qs : `${fs} Enchantment`,
+          ds = null !== (Ks = null === xs || void 0 === xs || null === (ws = xs[fs]) || void 0 === ws ? void 0 : ws.description) && void 0 !== Ks ? Ks : (0, Bs.k)(fs);
+        Ys.push({
+          icon: ss,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), eI.push({
-          str: RI,
+        }), Ys.push({
+          str: ds,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), eI.push({
+        }), Ys.push({
           str: "\n"
         })
       }
-      return eI
+      return Ys
     }
   },
-  36609: (II, RI, sI) => {
-    sI.d(RI, {
-      A: () => qI,
-      B: () => AI,
-      d: () => OI,
-      h: () => EI,
-      j: () => XI,
-      m: () => MI,
-      p: () => wI,
-      t: () => lI,
-      x: () => cI
+  36676: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Es,
+      d: () => Os,
+      h: () => Fs,
+      l: () => rs,
+      m: () => is,
+      n: () => qs,
+      q: () => Ks,
+      r: () => Vs,
+      u: () => Ns
     });
-    var WI = sI(406),
-      QI = sI(744),
-      TI = sI(421),
-      eI = sI(3424),
-      gI = sI(36597);
+    var fs = xs(447),
+      Bs = xs(744),
+      Gs = xs(456),
+      Ys = xs(3398),
+      Xs = xs(36668);
 
-    function MI(II, RI) {
-      var sI;
+    function rs(ss, ds) {
+      var xs;
       let {
-        player: WI,
-        chestOrCreative: QI
-      } = II;
-      var TI;
-      return RI < WI.length ? null !== (TI = WI[RI]) && void 0 !== TI ? TI : null : null !== (sI = QI[RI - WI.length]) && void 0 !== sI ? sI : null
+        player: fs,
+        chestOrCreative: Bs
+      } = ss;
+      var Gs;
+      return ds < fs.length ? null !== (Gs = fs[ds]) && void 0 !== Gs ? Gs : null : null !== (xs = Bs[ds - fs.length]) && void 0 !== xs ? xs : null
     }
 
-    function OI(II) {
-      var RI;
-      return null !== (RI = II.amount) && void 0 !== RI ? RI : 0
+    function Es(ss) {
+      var ds;
+      return null !== (ds = ss.amount) && void 0 !== ds ? ds : 0
     }
 
-    function lI(II) {
-      return 0 === II.button || void 0 === II.button
+    function qs(ss) {
+      return 0 === ss.button || void 0 === ss.button
     }
 
-    function AI(II) {
-      return !!II.shiftKey
+    function Ns(ss) {
+      return !!ss.shiftKey
     }
 
-    function cI(II) {
-      return "touches" in II || "touch" === II.pointerType || "pen" === II.pointerType
+    function Ks(ss) {
+      return "touches" in ss || "touch" === ss.pointerType || "pen" === ss.pointerType
     }
-    const zI = new Set,
-      JI = 50;
+    const ws = new Set,
+      Ls = 50;
 
-    function qI(II, RI) {
-      var sI;
-      const WI = null === (sI = II[RI]) || void 0 === sI ? void 0 : sI.displayName;
-      return (0, QI.L)(WI) ? "string" !== typeof RI ? "" : (!zI.has(RI) && zI.size < JI && (zI.add(RI), console.warn(`No item called "${RI}", so its hover shows the name as given`)), RI) : WI
+    function Vs(ss, ds) {
+      var xs;
+      const fs = null === (xs = ss[ds]) || void 0 === xs ? void 0 : xs.displayName;
+      return (0, Bs.P)(fs) ? "string" !== typeof ds ? "" : (!ws.has(ds) && ws.size < Ls && (ws.add(ds), console.warn(`No item called "${ds}", so its hover shows the name as given`)), ds) : fs
     }
 
-    function XI(II, RI, sI) {
-      var MI, OI, lI, AI, cI, zI, JI, XI, wI, EI, kI, bI, xI, SI;
-      const HI = II.attributes,
-        pI = null !== (MI = null === (OI = RI[II.name]) || void 0 === OI ? void 0 : OI.rootName) && void 0 !== MI ? MI : II.name,
-        vI = null !== (lI = null !== (AI = HI.customDisplayName) && void 0 !== AI ? AI : null === (cI = RI[II.name]) || void 0 === cI ? void 0 : cI.displayName) && void 0 !== lI ? lI : qI(RI, pI);
-      let KI = vI;
-      const rI = null === (zI = HI.customAttributes) || void 0 === zI ? void 0 : zI.enchantmentTier;
-      rI && (KI = (0, TI.Hb)(vI, {
-        colour: TI.yb[rI]
+    function Fs(ss, ds, xs) {
+      var rs, Es, qs, Ns, Ks, ws, Ls, Fs, is, Os, ps, us, gs, es;
+      const Rs = ss.attributes,
+        Ss = null !== (rs = null === (Es = ds[ss.name]) || void 0 === Es ? void 0 : Es.rootName) && void 0 !== rs ? rs : ss.name,
+        bs = null !== (qs = null !== (Ns = Rs.customDisplayName) && void 0 !== Ns ? Ns : null === (Ks = ds[ss.name]) || void 0 === Ks ? void 0 : Ks.displayName) && void 0 !== qs ? qs : Vs(ds, Ss);
+      let Ws = bs;
+      const cs = null === (ws = Rs.customAttributes) || void 0 === ws ? void 0 : ws.enchantmentTier;
+      cs && (Ws = (0, Gs.Sb)(bs, {
+        colour: Gs.Kb[cs]
       }));
-      const dI = null !== (JI = null !== (XI = null !== (wI = function(II, RI) {
-        var sI;
-        if (void 0 === II || null !== (sI = RI.customAttributes) && void 0 !== sI && sI.author) return II;
-        const QI = (0, WI.yc)(II);
-        return QI.every((II => "string" === typeof II)) ? II : QI.map((II => "string" === typeof II ? II : {
-          icon: II.icon,
+      const Hs = null !== (Ls = null !== (Fs = null !== (is = function(ss, ds) {
+        var xs;
+        if (void 0 === ss || null !== (xs = ds.customAttributes) && void 0 !== xs && xs.author) return ss;
+        const Bs = (0, fs.Fc)(ss);
+        return Bs.every((ss => "string" === typeof ss)) ? ss : Bs.map((ss => "string" === typeof ss ? ss : {
+          icon: ss.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(HI.customDescription, HI)) && void 0 !== wI ? wI : null === (EI = RI[II.name]) || void 0 === EI ? void 0 : EI.description) && void 0 !== XI ? XI : null === (kI = RI[pI]) || void 0 === kI ? void 0 : kI.description) && void 0 !== JI ? JI : "";
-      let jI = dI;
-      if (null !== (bI = HI.customAttributes) && void 0 !== bI && bI.enchantments) jI = (0, gI.d)(dI, HI.customAttributes.enchantments, HI.customAttributes.enchantmentData);
-      else if (sI[pI]) jI = (0, TI.Hb)(dI), jI.push({
+      }(Rs.customDescription, Rs)) && void 0 !== is ? is : null === (Os = ds[ss.name]) || void 0 === Os ? void 0 : Os.description) && void 0 !== Fs ? Fs : null === (ps = ds[Ss]) || void 0 === ps ? void 0 : ps.description) && void 0 !== Ls ? Ls : "";
+      let vs = Hs;
+      if (null !== (us = Rs.customAttributes) && void 0 !== us && us.enchantments) vs = (0, Xs.c)(Hs, Rs.customAttributes.enchantments, Rs.customAttributes.enchantmentData);
+      else if (xs[Ss]) vs = (0, Gs.Sb)(Hs), vs.push({
         str: "\n"
-      }), jI.push({
+      }), vs.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -137,862 +137,883 @@ export const modules = {
           opacity: .4
         }
       });
-      else if (null !== (xI = HI.customAttributes) && void 0 !== xI && xI.mobSettings) {
-        var nI, ZI;
-        const II = HI.customAttributes.mobSettings;
-        var LI, CI;
-        if (jI = [], (0, QI.L)(HI.customAttributes.health) || (jI.push({
+      else if (null !== (gs = Rs.customAttributes) && void 0 !== gs && gs.mobSettings) {
+        var Us, Ts;
+        const ss = Rs.customAttributes.mobSettings;
+        var ys, Zs;
+        if (vs = [], (0, Bs.P)(Rs.customAttributes.health) || (vs.push({
             str: "\n"
-          }), jI.push({
+          }), vs.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), jI.push({
+          }), vs.push({
             str: " "
-          }), jI.push({
-            str: HI.customAttributes.health.toString()
-          }), (0, QI.L)(II.maxHealth) || (jI.push({
+          }), vs.push({
+            str: Rs.customAttributes.health.toString()
+          }), (0, Bs.P)(ss.maxHealth) || (vs.push({
             str: "/"
-          }), jI.push({
-            str: II.maxHealth.toString()
-          }))), !(0, QI.L)(II.attackDamage) && II.attackDamage > 0 && (jI.push({
+          }), vs.push({
+            str: ss.maxHealth.toString()
+          }))), !(0, Bs.P)(ss.attackDamage) && ss.attackDamage > 0 && (vs.push({
             str: "\n"
-          }), jI.push({
+          }), vs.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), jI.push({
+          }), vs.push({
             str: " "
-          }), jI.push({
-            str: II.attackDamage.toString()
-          })), !(0, QI.L)(II.secondaryAttackDamage) && II.secondaryAttackDamage > 0 && (jI.push({
+          }), vs.push({
+            str: ss.attackDamage.toString()
+          })), !(0, Bs.P)(ss.secondaryAttackDamage) && ss.secondaryAttackDamage > 0 && (vs.push({
             str: "\n"
-          }), jI.push({
+          }), vs.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), jI.push({
+          }), vs.push({
             str: " "
-          }), jI.push({
-            str: II.secondaryAttackDamage.toString()
-          })), (0, QI.L)(II.baseRunningSpeed) || (jI.push({
+          }), vs.push({
+            str: ss.secondaryAttackDamage.toString()
+          })), (0, Bs.P)(ss.baseRunningSpeed) || (vs.push({
             str: "\n"
-          }), jI.push({
+          }), vs.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), jI.push({
+          }), vs.push({
             str: " "
-          }), jI.push({
-            str: II.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === II.metaInfo) jI.push({
+          }), vs.push({
+            str: ss.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === ss.metaInfo) vs.push({
           str: "\n"
-        }), jI.push({
+        }), vs.push({
           str: {
             translationKey: "general:has"
           }
-        }), jI.push({
+        }), vs.push({
           str: " "
-        }), jI.push({
-          icon: null !== (LI = null === (CI = II.tameInfo) || void 0 === CI ? void 0 : CI.saddleItemName) && void 0 !== LI ? LI : "Saddle",
+        }), vs.push({
+          icon: null !== (ys = null === (Zs = ss.tameInfo) || void 0 === Zs ? void 0 : Zs.saddleItemName) && void 0 !== ys ? ys : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (jI.push({
+        if (vs.push({
             str: "\n"
-          }), jI.push({
+          }), vs.push({
             str: "\n"
-          }), II.petInfo && null !== (nI = II.tameInfo) && void 0 !== nI && nI.supportsFriendship) {
-          const RI = eI.d.getIconsFromFriendshipPoints(II.petInfo.friendshipPoints);
-          for (const II of RI) jI.push({
-            icon: II,
+          }), ss.petInfo && null !== (Us = ss.tameInfo) && void 0 !== Us && Us.supportsFriendship) {
+          const ds = Ys.d.getIconsFromFriendshipPoints(ss.petInfo.friendshipPoints);
+          for (const ss of ds) vs.push({
+            icon: ss,
             style: {
               fontSize: "1.5em"
             }
           });
-          jI.push({
+          vs.push({
             str: "\n"
           });
-          const sI = eI.d.getMobHungerLevel(II.petInfo.lastFedAt);
-          for (const II of eI.d.hungerLevelIcons[sI]) jI.push({
-            icon: II,
+          const xs = Ys.d.getMobHungerLevel(ss.petInfo.lastFedAt);
+          for (const ss of Ys.d.hungerLevelIcons[xs]) vs.push({
+            icon: ss,
             style: {
               fontSize: "1.5em"
             }
           });
-          jI.push({
+          vs.push({
             str: " "
-          }), jI.push({
-            str: eI.d.hungerLevelTranslations[sI],
+          }), vs.push({
+            str: Ys.d.hungerLevelTranslations[xs],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (II.tameInfo && null !== (ZI = II.tameInfo) && void 0 !== ZI && ZI.supportsFriendship) {
-          var FI, iI;
-          let RI = null !== (FI = II.tameInfo.likedFoods) && void 0 !== FI ? FI : [];
-          jI.push({
+        if (ss.tameInfo && null !== (Ts = ss.tameInfo) && void 0 !== Ts && Ts.supportsFriendship) {
+          var Cs, As;
+          let ds = null !== (Cs = ss.tameInfo.likedFoods) && void 0 !== Cs ? Cs : [];
+          vs.push({
             str: "\n"
-          }), jI.push({
+          }), vs.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: eI.d.feedTextColours[eI.d.MobFoodType.Superliked]
+              color: Ys.d.feedTextColours[Ys.d.MobFoodType.Superliked]
             }
-          }), jI.push({
+          }), vs.push({
             str: " "
-          }), null !== (iI = II.petInfo) && void 0 !== iI && iI.superlikedFoodKnown ? (jI.push({
-            icon: II.petInfo.superlikedFood,
+          }), null !== (As = ss.petInfo) && void 0 !== As && As.superlikedFoodKnown ? (vs.push({
+            icon: ss.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), RI = RI.filter((RI => RI !== II.petInfo.superlikedFood))) : jI.push({
+          }), ds = ds.filter((ds => ds !== ss.petInfo.superlikedFood))) : vs.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), jI.push({
+          }), vs.push({
             str: "\n"
-          }), jI.push({
+          }), vs.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: eI.d.feedTextColours[eI.d.MobFoodType.Liked]
+              color: Ys.d.feedTextColours[Ys.d.MobFoodType.Liked]
             }
-          }), jI.push({
+          }), vs.push({
             str: " "
           });
-          for (const II of RI) jI.push({
-            icon: II,
+          for (const ss of ds) vs.push({
+            icon: ss,
             style: {
               fontSize: "1.5em"
             }
           });
-          jI.push({
+          vs.push({
             str: "\n"
-          }), jI.push({
+          }), vs.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: eI.d.feedTextColours[eI.d.MobFoodType.Neutral]
+              color: Ys.d.feedTextColours[Ys.d.MobFoodType.Neutral]
             }
-          }), jI.push({
+          }), vs.push({
             str: " "
           });
-          for (const sI of null !== (mI = II.tameInfo.neutralFoods) && void 0 !== mI ? mI : []) {
-            var mI;
-            jI.push({
-              icon: sI,
+          for (const xs of null !== (zs = ss.tameInfo.neutralFoods) && void 0 !== zs ? zs : []) {
+            var zs;
+            vs.push({
+              icon: xs,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          jI.push({
+          vs.push({
             str: "\n"
-          }), jI.push({
+          }), vs.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: eI.d.feedTextColours[eI.d.MobFoodType.Disliked]
+              color: Ys.d.feedTextColours[Ys.d.MobFoodType.Disliked]
             }
-          }), jI.push({
+          }), vs.push({
             str: " "
           });
-          for (const sI of null !== (VI = II.tameInfo.dislikedFoods) && void 0 !== VI ? VI : []) {
-            var VI;
-            jI.push({
-              icon: sI,
+          for (const xs of null !== (as = ss.tameInfo.dislikedFoods) && void 0 !== as ? as : []) {
+            var as;
+            vs.push({
+              icon: xs,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        jI.length > 0 ? (jI.shift(), jI.unshift(...(0, TI.Hb)(dI))) : jI = (0, TI.Hb)(dI)
+        vs.length > 0 ? (vs.shift(), vs.unshift(...(0, Gs.Sb)(Hs))) : vs = (0, Gs.Sb)(Hs)
       }
       return {
-        name: KI,
-        desc: jI,
-        fontStyle: null !== (SI = HI.customAttributes) && void 0 !== SI && SI.author ? "italic" : "normal"
+        name: Ws,
+        desc: vs,
+        fontStyle: null !== (es = Rs.customAttributes) && void 0 !== es && es.author ? "italic" : "normal"
       }
     }
 
-    function wI(II, RI, sI, WI) {
-      const QI = MI(II, sI),
-        TI = MI(II, WI);
-      if (!QI) return !1;
-      const eI = RI[QI.name].armourReduction,
-        gI = RI[TI.name].armourReduction;
-      if (gI === eI) {
-        var OI, lI, AI, cI;
-        const II = null !== (OI = null === (lI = QI.attributes.customAttributes) || void 0 === lI ? void 0 : lI.enchantmentTier) && void 0 !== OI ? OI : "Tier 0",
-          RI = null !== (AI = null === (cI = TI.attributes.customAttributes) || void 0 === cI ? void 0 : cI.enchantmentTier) && void 0 !== AI ? AI : "Tier 0";
-        return parseInt(II.replace("Tier ", "")) >= parseInt(RI.replace("Tier ", ""))
+    function is(ss, ds, xs, fs) {
+      const Bs = rs(ss, xs),
+        Gs = rs(ss, fs);
+      if (!Bs) return !1;
+      const Ys = ds[Bs.name].armourReduction,
+        Xs = ds[Gs.name].armourReduction;
+      if (Xs === Ys) {
+        var Es, qs, Ns, Ks;
+        const ss = null !== (Es = null === (qs = Bs.attributes.customAttributes) || void 0 === qs ? void 0 : qs.enchantmentTier) && void 0 !== Es ? Es : "Tier 0",
+          ds = null !== (Ns = null === (Ks = Gs.attributes.customAttributes) || void 0 === Ks ? void 0 : Ks.enchantmentTier) && void 0 !== Ns ? Ns : "Tier 0";
+        return parseInt(ss.replace("Tier ", "")) >= parseInt(ds.replace("Tier ", ""))
       }
-      return eI > gI
+      return Ys > Xs
     }
 
-    function EI(II) {
-      let RI;
-      if ("number" === typeof II) {
-        const sI = document.querySelector(`[data-inven-idx="${II}"]`);
-        if (!sI) return null;
-        RI = sI.getBoundingClientRect()
-      } else RI = II.getBoundingClientRect();
+    function Os(ss) {
+      let ds;
+      if ("number" === typeof ss) {
+        const xs = document.querySelector(`[data-inven-idx="${ss}"]`);
+        if (!xs) return null;
+        ds = xs.getBoundingClientRect()
+      } else ds = ss.getBoundingClientRect();
       return {
-        x: RI.left + RI.width / 2,
-        y: RI.top + RI.height / 2
+        x: ds.left + ds.width / 2,
+        y: ds.top + ds.height / 2
       }
     }
   },
-  36472: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => XI,
-      g: () => wI,
-      i: () => EI
+  36527: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Fs,
+      e: () => is,
+      g: () => Os
     });
-    var WI = sI(73),
-      QI = sI(5776),
-      TI = sI(1468),
-      eI = sI(4252),
-      gI = sI(1829),
-      MI = sI(1575);
+    var fs = xs(66),
+      Bs = xs(5689),
+      Gs = xs(1418),
+      Ys = xs(4228),
+      Xs = xs(1774),
+      rs = xs(1518);
 
-    function OI(II) {
+    function Es(ss) {
       let {
-        text: RI
-      } = II;
+        text: ds
+      } = ss;
       const {
-        t: sI
-      } = (0, TI.H)(), [WI, OI] = (0, eI.i)();
-      return (0, MI.jsxs)("div", {
+        t: xs
+      } = (0, Gs.I)(), [fs, Es] = (0, Ys.j)();
+      return (0, rs.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, MI.jsx)("div", {
+        children: [(0, rs.jsx)("div", {
           className: "CopyTextRowText",
-          children: RI
-        }), (0, MI.jsx)(gI.g, {
+          children: ds
+        }), (0, rs.jsx)(Xs.e, {
           className: "CopyTextRowButton",
           onClick: () => {
-            (0, QI.e)(RI).catch((II => {
-              console.error("Failed to copy text:", II)
-            })), OI()
+            (0, Bs.e)(ds).catch((ss => {
+              console.error("Failed to copy text:", ss)
+            })), Es()
           },
-          disabled: WI,
-          children: sI(WI ? "general:copied" : "general:copy")
+          disabled: fs,
+          children: xs(fs ? "general:copied" : "general:copy")
         })]
       })
     }
-    var lI = sI(1672),
-      AI = sI(6030),
-      cI = sI(3733),
-      zI = sI(117),
-      JI = sI(2488),
-      qI = sI(1845);
+    var qs = xs(1607),
+      Ns = xs(5944),
+      Ks = xs(3730),
+      ws = xs(117),
+      Ls = xs(2421),
+      Vs = xs(1787);
 
-    function XI(II) {
+    function Fs(ss) {
       let {
-        show: RI,
-        onClose: sI
-      } = II;
+        show: ds,
+        onClose: xs
+      } = ss;
       const {
-        requestedGameNameWithVariation: WI,
-        lobbyName: QI,
-        shownLobbyName: TI
-      } = (0, JI.g)("connectedGame"), eI = (0, cI.e)(WI, QI, !1);
-      return zI.featureFlags.canUseInviteLinks && (0, MI.jsx)(AI.c, {
+        requestedGameNameWithVariation: fs,
+        lobbyName: Bs,
+        shownLobbyName: Gs
+      } = (0, Ls.j)("connectedGame"), Ys = (0, Ks.c)(fs, Bs, !1);
+      return ws.featureFlags.canUseInviteLinks && (0, rs.jsx)(Ns.e, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: RI,
-        close: sI,
+        show: ds,
+        close: xs,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, MI.jsxs)("div", {
+        children: (0, rs.jsxs)("div", {
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, MI.jsx)("div", {
+          children: [(0, rs.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, MI.jsxs)("div", {
+          }), (0, rs.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, MI.jsx)("div", {
+            children: [(0, rs.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === eI ? (0, MI.jsx)(qI.b, {}) : eI, (0, MI.jsx)("br", {}), "Lobby Name: ", TI, (0, MI.jsx)("br", {}), (0, MI.jsx)("br", {}), (0, MI.jsx)("br", {}), (0, MI.jsx)("div", {
+            }), "Game: ", null === Ys ? (0, rs.jsx)(Vs.d, {}) : Ys, (0, rs.jsx)("br", {}), "Lobby Name: ", Gs, (0, rs.jsx)("br", {}), (0, rs.jsx)("br", {}), (0, rs.jsx)("br", {}), (0, rs.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, MI.jsx)(wI, {})]
+          }), (0, rs.jsx)(is, {})]
         })
       })
     }
 
-    function wI() {
-      var II;
-      const RI = null !== (II = EI(zI.featureFlags.canUseInviteLinks)) && void 0 !== II ? II : "Loading Link...";
-      return zI.featureFlags.canUseInviteLinks && (0, MI.jsx)(OI, {
-        text: RI
+    function is() {
+      var ss;
+      const ds = null !== (ss = Os(ws.featureFlags.canUseInviteLinks)) && void 0 !== ss ? ss : "Loading Link...";
+      return ws.featureFlags.canUseInviteLinks && (0, rs.jsx)(Es, {
+        text: ds
       })
     }
 
-    function EI(II) {
-      const [RI, sI] = (0, WI.useState)(null);
-      return (0, WI.useEffect)((() => {
-        if (!II) return;
-        let RI = !0;
-        return (0, lI.v)().then((II => {
-          RI && sI(II)
-        })).catch((II => {
-          console.error("Failed to get invite link:", II)
+    function Os(ss) {
+      const [ds, xs] = (0, fs.useState)(null);
+      return (0, fs.useEffect)((() => {
+        if (!ss) return;
+        let ds = !0;
+        return (0, qs.D)().then((ss => {
+          ds && xs(ss)
+        })).catch((ss => {
+          console.error("Failed to get invite link:", ss)
         })), () => {
-          RI = !1
+          ds = !1
         }
-      }), [II]), RI
+      }), [ss]), ds
     }
   },
-  36573: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => OI
+  36630: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Es
     });
-    var WI = sI(73),
-      QI = sI(1368),
-      TI = sI.n(QI),
-      eI = sI(2488),
-      gI = sI(1575);
+    var fs = xs(66),
+      Bs = xs(1311),
+      Gs = xs.n(Bs),
+      Ys = xs(2421),
+      Xs = xs(1518);
 
-    function MI(II) {
-      const RI = Math.floor(II / 3600),
-        sI = Math.floor(II % 3600 / 60),
-        WI = Math.floor(II % 60),
-        QI = `${sI.toString().padStart(2,"0")}:${WI.toString().padStart(2,"0")}`;
-      return RI > 0 ? `${RI}:${QI}` : QI
+    function rs(ss) {
+      const ds = Math.floor(ss / 3600),
+        xs = Math.floor(ss % 3600 / 60),
+        fs = Math.floor(ss % 60),
+        Bs = `${xs.toString().padStart(2,"0")}:${fs.toString().padStart(2,"0")}`;
+      return ds > 0 ? `${ds}:${Bs}` : Bs
     }
-    const OI = (0, WI.memo)((function(II) {
+    const Es = (0, fs.memo)((function(ss) {
       let {
-        className: RI
-      } = II;
+        className: ds
+      } = ss;
       const {
-        recording: sI,
-        clipping: WI,
-        seconds: QI
-      } = (0, eI.g)("replayRecorder");
-      return sI || WI ? (0, gI.jsxs)("div", {
-        className: TI()("RecordingIndicator", {
-          RecordingIndicatorClipping: !sI
-        }, RI),
+        recording: xs,
+        clipping: fs,
+        seconds: Bs
+      } = (0, Ys.j)("replayRecorder");
+      return xs || fs ? (0, Xs.jsxs)("div", {
+        className: Gs()("RecordingIndicator", {
+          RecordingIndicatorClipping: !xs
+        }, ds),
         "data-camera-keeper": "",
-        children: [(0, gI.jsx)("span", {
+        children: [(0, Xs.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, gI.jsx)("span", {
+        }), (0, Xs.jsx)("span", {
           className: "RecordingIndicatorLabel",
-          children: sI ? "REC" : "CLIP"
-        }), sI && (0, gI.jsx)("span", {
+          children: xs ? "REC" : "CLIP"
+        }), xs && (0, Xs.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: MI(QI)
+          children: rs(Bs)
         })]
       }) : null
     }))
   },
-  36734: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => MI
+  36810: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => rs
     });
-    var WI = sI(1368),
-      QI = sI.n(WI),
-      TI = sI(1575);
-    const eI = 21,
-      gI = 2 * Math.PI * eI;
+    var fs = xs(1311),
+      Bs = xs.n(fs),
+      Gs = xs(1518);
+    const Ys = 21,
+      Xs = 2 * Math.PI * Ys;
 
-    function MI(II) {
+    function rs(ss) {
       let {
-        tier: RI,
-        state: sI,
-        progress: WI,
-        size: MI = "large"
-      } = II;
-      const OI = QI()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === MI,
-        SeasonPassTierNodeLarge: "large" === MI,
-        SeasonPassTierNodeReached: "reached" === sI,
-        SeasonPassTierNodeEarning: "earning" === sI
+        tier: ds,
+        state: xs,
+        progress: fs,
+        size: rs = "large"
+      } = ss;
+      const Es = Bs()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === rs,
+        SeasonPassTierNodeLarge: "large" === rs,
+        SeasonPassTierNodeReached: "reached" === xs,
+        SeasonPassTierNodeEarning: "earning" === xs
       });
-      if ("earning" !== sI || "large" === MI) return (0, TI.jsx)("span", {
-        className: OI,
-        children: (0, TI.jsx)("span", {
+      if ("earning" !== xs || "large" === rs) return (0, Gs.jsx)("span", {
+        className: Es,
+        children: (0, Gs.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: RI
+          children: ds
         })
       });
-      const lI = Math.max(0, Math.min(1, WI));
-      return (0, TI.jsxs)("span", {
-        className: OI,
+      const qs = Math.max(0, Math.min(1, fs));
+      return (0, Gs.jsxs)("span", {
+        className: Es,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * lI),
-        children: [(0, TI.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * qs),
+        children: [(0, Gs.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, TI.jsx)("circle", {
+          children: [(0, Gs.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, TI.jsx)("circle", {
+          }), (0, Gs.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: eI
-          }), (0, TI.jsx)("circle", {
+            r: Ys
+          }), (0, Gs.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: eI,
-            strokeDasharray: `${lI*gI} ${gI}`,
+            r: Ys,
+            strokeDasharray: `${qs*Xs} ${Xs}`,
             transform: "rotate(-90 28 28)"
-          }), (0, TI.jsx)("circle", {
+          }), (0, Gs.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, TI.jsx)("span", {
+        }), (0, Gs.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: RI
+          children: ds
         })]
       })
     }
   },
-  8346: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => TI
+  8358: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Gs
     });
-    var WI = sI(73),
-      QI = sI(43);
+    var fs = xs(66),
+      Bs = xs(31);
 
-    function TI(II, RI) {
-      var sI;
-      const [TI, eI] = (0, WI.useState)(null !== (sI = QI.j.getItem(II)) && void 0 !== sI ? sI : RI);
-      return [TI, RI => {
-        QI.j.setItem(II, RI), eI(RI)
+    function Gs(ss, ds) {
+      var xs;
+      const [Gs, Ys] = (0, fs.useState)(null !== (xs = Bs.i.getItem(ss)) && void 0 !== xs ? xs : ds);
+      return [Gs, ds => {
+        Bs.i.setItem(ss, ds), Ys(ds)
       }]
     }
   },
-  36638: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => lI,
-      f: () => AI
+  36713: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => qs,
+      i: () => Ns
     });
-    var WI = sI(10795),
-      QI = sI(35),
-      TI = sI(1825),
-      eI = sI(36619),
-      gI = sI(36636);
-    const MI = "bedwarsShopKey";
-    let OI = null;
+    var fs = xs(10837),
+      Bs = xs(19),
+      Gs = xs(1765),
+      Ys = xs(36685),
+      Xs = xs(36702);
+    const rs = "bedwarsShopKey";
+    let Es = null;
 
-    function lI(II, RI) {
-      const sI = (0, gI.x)(II, (II => (0, eI.e)(RI, II, (0, WI.d)(II, null))));
-      JSON.stringify(sI) !== JSON.stringify(OI) && (OI = sI, QI.m.QA(MI, sI, !0))
+    function qs(ss, ds) {
+      const xs = (0, Xs.y)(ss, (ss => (0, Ys.g)(ds, ss, (0, fs.e)(ss, null))));
+      JSON.stringify(xs) !== JSON.stringify(Es) && (Es = xs, Bs.k.EE(rs, xs, !0))
     }
 
-    function AI() {
-      return (0, TI.i)(MI, OI)
+    function Ns() {
+      return (0, Gs.f)(rs, Es)
     }
   },
-  36636: (II, RI, sI) => {
-    sI.d(RI, {
-      h: () => TI,
-      d: () => eI,
-      l: () => MI,
-      n: () => zI,
-      p: () => OI,
-      q: () => gI,
-      t: () => JI,
-      x: () => XI,
-      A: () => cI,
-      E: () => AI
+  36702: (ss, ds, xs) => {
+    xs.d(ds, {
+      A: () => Ks,
+      D: () => Ns,
+      e: () => Ys,
+      h: () => Gs,
+      j: () => rs,
+      m: () => ws,
+      n: () => Es,
+      q: () => Xs,
+      u: () => Ls,
+      y: () => Fs
     });
-    const WI = ["damage", "protection", "generator"];
-    var QI = sI(36619);
-    const TI = {
+    var fs = xs(36710),
+      Bs = xs(36685);
+    const Gs = {
         columns: 6,
         boardRows: 1,
         maxRows: 3
       },
-      eI = {
+      Ys = {
         columns: 4,
         boardRows: 2,
         maxRows: 4
       };
 
-    function gI(II) {
-      return Object.keys(II).some((RI => !!II[RI].bedwars))
+    function Xs(ss) {
+      return Object.keys(ss).some((ds => !!ss[ds].bedwars))
     }
 
-    function MI(II) {
-      const RI = [],
-        sI = [];
-      for (const WI of (0, QI.j)(II)) {
-        const QI = II[WI].bedwars;
-        QI ? RI.push({
-          categoryKey: WI,
-          tab: QI.tab
-        }) : sI.push({
-          categoryKey: WI,
+    function rs(ss) {
+      const ds = [],
+        xs = [];
+      for (const fs of (0, Bs.p)(ss)) {
+        const Bs = ss[fs].bedwars;
+        Bs ? ds.push({
+          categoryKey: fs,
+          tab: Bs.tab
+        }) : xs.push({
+          categoryKey: fs,
           tab: null
         })
       }
-      return [...RI, ...sI]
+      return [...ds, ...xs]
     }
 
-    function OI(II) {
-      return MI(II).map((II => {
+    function Es(ss) {
+      return rs(ss).map((ss => {
         let {
-          categoryKey: RI
-        } = II;
-        return RI
+          categoryKey: ds
+        } = ss;
+        return ds
       }))
     }
 
-    function lI(II, RI) {
-      var sI, WI;
-      return null !== (sI = null === (WI = MI(II).find((II => II.tab === RI))) || void 0 === WI ? void 0 : WI.categoryKey) && void 0 !== sI ? sI : null
+    function qs(ss, ds) {
+      var xs, fs;
+      return null !== (xs = null === (fs = rs(ss).find((ss => ss.tab === ds))) || void 0 === fs ? void 0 : fs.categoryKey) && void 0 !== xs ? xs : null
     }
 
-    function AI(II, RI) {
-      const sI = II.bedwars;
-      return null !== sI && void 0 !== sI && sI.lost ? "lost" : !1 === II.canBuy || null !== sI && void 0 !== sI && sI.tiers && sI.tiers.owned >= sI.tiers.total ? "done" : RI ? "buy" : "short"
+    function Ns(ss, ds) {
+      const xs = ss.bedwars;
+      return null !== xs && void 0 !== xs && xs.lost ? "lost" : !1 === ss.canBuy || null !== xs && void 0 !== xs && xs.tiers && xs.tiers.owned >= xs.tiers.total ? "done" : ds ? "buy" : "short"
     }
 
-    function cI(II) {
-      return (0, QI.j)(II).filter((RI => {
-        var sI;
-        return !(null !== (sI = II[RI].bedwars) && void 0 !== sI && sI.board)
+    function Ks(ss) {
+      return (0, Bs.p)(ss).filter((ds => {
+        var xs;
+        return !(null !== (xs = ss[ds].bedwars) && void 0 !== xs && xs.board)
       }))
     }
 
-    function zI(II) {
-      const RI = [];
-      for (const QI of WI)
-        for (const WI in II) {
-          var sI;
-          const TI = II[WI].bedwars;
-          (null === TI || void 0 === TI || null === (sI = TI.board) || void 0 === sI ? void 0 : sI.stat) === QI && TI.tiers && RI.push({
-            stat: QI,
-            itemKey: WI,
-            prices: TI.board.prices,
-            owned: TI.tiers.owned
+    function ws(ss) {
+      const ds = [];
+      for (const Bs of fs.h)
+        for (const fs in ss) {
+          var xs;
+          (null === (xs = ss[fs].bedwars) || void 0 === xs ? void 0 : xs.board) === Bs && ds.push({
+            stat: Bs,
+            itemKey: fs
           })
         }
-      return RI
+      return ds
     }
 
-    function JI(II, RI) {
+    function Ls(ss, ds) {
       let {
-        columns: sI,
-        boardRows: WI
-      } = RI, QI = 1;
+        columns: xs,
+        boardRows: fs
+      } = ds, Bs = 1;
       for (const {
-          categoryKey: TI,
-          tab: eI
+          categoryKey: Gs,
+          tab: Ys
         }
-        of MI(II)) {
-        if (null === eI) continue;
-        const RI = II[TI].items,
-          gI = Math.ceil(cI(RI).length / sI);
-        QI = Math.max(QI, zI(RI).length > 0 ? gI + WI : gI)
+        of rs(ss)) {
+        if (null === Ys) continue;
+        const ds = ss[Gs].items,
+          Xs = Math.ceil(Ks(ds).length / xs);
+        Bs = Math.max(Bs, ws(ds).length > 0 ? Xs + fs : Xs)
       }
-      return QI
+      return Bs
     }
 
-    function qI(II, RI) {
-      const sI = lI(II, "quickBuy");
-      return null !== sI && Object.values(II[sI].items).some(RI)
+    function Vs(ss, ds) {
+      const xs = qs(ss, "quickBuy");
+      return null !== xs && Object.values(ss[xs].items).some(ds)
     }
 
-    function XI(II, RI) {
-      if (!gI(II)) return null;
-      const sI = function(II) {
-        return null !== lI(II, "quickBuy") ? "quickBuy" : null !== lI(II, "upgrades") ? "upgrades" : null
-      }(II);
+    function Fs(ss, ds) {
+      if (!Xs(ss)) return null;
+      const xs = function(ss) {
+        return null !== qs(ss, "quickBuy") ? "quickBuy" : null !== qs(ss, "upgrades") ? "upgrades" : null
+      }(ss);
       return {
-        opens: sI && lI(II, sI),
-        goldDot: qI(II, RI)
+        opens: xs && qs(ss, xs),
+        goldDot: Vs(ss, ds)
       }
     }
   },
-  36489: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => QI,
-      c: () => WI
+  36540: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Bs,
+      c: () => fs
     });
-    const WI = "image/jpeg",
-      QI = "jpg"
+    const fs = "image/jpeg",
+      Bs = "jpg"
   },
-  36492: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => MI,
-      f: () => OI,
-      j: () => lI
+  36546: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => rs,
+      d: () => Es,
+      g: () => qs
     });
-    var WI = sI(2134),
-      QI = sI(5149),
-      TI = sI(117),
-      eI = sI(2212),
-      gI = sI(36489);
+    var fs = xs(2037),
+      Bs = xs(5090),
+      Gs = xs(117),
+      Ys = xs(2116),
+      Xs = xs(36540);
 
-    function MI() {
-      return !(0, TI.isMobileApp)() || WI.appBridge.supports("photos")
+    function rs() {
+      return !(0, Gs.isMobileApp)() || fs.appBridge.supports("photos")
     }
-    async function OI(II) {
-      var RI, sI;
-      if ((0, TI.isMobileApp)()) {
+    async function Es(ss) {
+      var ds, xs;
+      if ((0, Gs.isMobileApp)()) {
         const {
-          saved: RI
-        } = await WI.appBridge.request("photos.save", {
-          data: await (0, QI.e)(II),
-          mimeType: gI.c
+          saved: ds
+        } = await fs.appBridge.request("photos.save", {
+          data: await (0, Bs.e)(ss),
+          mimeType: Xs.c
         });
-        return RI ? "saved" : "denied"
+        return ds ? "saved" : "denied"
       }
-      return (0, TI.isIOS)() && null !== (RI = (sI = navigator).canShare) && void 0 !== RI && RI.call(sI, {
-        files: [II]
-      }) ? lI(II) : ((0, eI.d)(II, II.name), "saved")
+      return (0, Gs.isIOS)() && null !== (ds = (xs = navigator).canShare) && void 0 !== ds && ds.call(xs, {
+        files: [ss]
+      }) ? qs(ss) : ((0, Ys.d)(ss, ss.name), "saved")
     }
-    async function lI(II) {
+    async function qs(ss) {
       try {
         return await navigator.share({
-          files: [II]
+          files: [ss]
         }), "shared"
-      } catch (RI) {
-        if (RI instanceof DOMException && "AbortError" === RI.name) return "AI";
-        if (RI instanceof DOMException && "NotAllowedError" === RI.name) return "needsTap";
-        throw RI
+      } catch (ds) {
+        if (ds instanceof DOMException && "AbortError" === ds.name) return "Wj";
+        if (ds instanceof DOMException && "NotAllowedError" === ds.name) return "needsTap";
+        throw ds
       }
     }
   },
-  36476: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => JI,
-      i: () => qI,
-      m: () => XI,
-      o: () => wI
+  36535: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ls,
+      g: () => Vs,
+      h: () => Fs,
+      k: () => is
     });
-    var WI = sI(30),
-      QI = sI(36452),
-      TI = sI(2068),
-      eI = sI(36484);
-    const gI = 64,
-      MI = 8;
-    async function OI(II) {
+    var fs = xs(16),
+      Bs = xs(36508),
+      Gs = xs(1956),
+      Ys = xs(36538);
+    const Xs = 64,
+      rs = 8;
+    async function Es(ss) {
       try {
-        const RI = await createImageBitmap(II, {
-          resizeWidth: gI,
-          resizeHeight: gI,
+        const ds = await createImageBitmap(ss, {
+          resizeWidth: Xs,
+          resizeHeight: Xs,
           resizeQuality: "high"
         });
         try {
-          const II = document.createElement("canvas");
-          II.width = gI, II.height = gI;
-          const sI = II.getContext("2d", {
+          const ss = document.createElement("canvas");
+          ss.width = Xs, ss.height = Xs;
+          const xs = ss.getContext("2d", {
             willReadFrequently: !0
           });
-          return sI.drawImage(RI, 0, 0, gI, gI),
-            function(II) {
-              for (let RI = 0; RI < II.length; RI += 4)
-                if (II[RI] > MI || II[RI + 1] > MI || II[RI + 2] > MI) return !1;
+          return xs.drawImage(ds, 0, 0, Xs, Xs),
+            function(ss) {
+              for (let ds = 0; ds < ss.length; ds += 4)
+                if (ss[ds] > rs || ss[ds + 1] > rs || ss[ds + 2] > rs) return !1;
               return !0
-            }(sI.getImageData(0, 0, gI, gI).data)
+            }(xs.getImageData(0, 0, Xs, Xs).data)
         } finally {
-          RI.close()
+          ds.close()
         }
-      } catch (RI) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", RI), !1
+      } catch (ds) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", ds), !1
       }
     }
-    var lI = sI(36489);
-    const AI = 8294400,
-      cI = .92,
-      zI = 3;
-    class JI extends Error {
-      constructor(II) {
-        super(`The photo came out blank ${II} times`), this.name = "BlankPhotoError"
+    var qs = xs(36540);
+    const Ns = 8294400,
+      Ks = .92,
+      ws = 3;
+    class Ls extends Error {
+      constructor(ss) {
+        super(`The photo came out blank ${ss} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function qI() {
-      (0, TI.c)(), WI.b.set({
+    function Vs() {
+      (0, Gs.f)(), fs.c.set({
         screenshotMode: !0
       })
     }
 
-    function XI() {
-      WI.b.set({
+    function Fs() {
+      fs.c.set({
         screenshotMode: !1
       })
     }
-    async function wI() {
-      const II = performance.now(),
-        RI = await async function(II, RI) {
-          let sI = 0;
-          for (; sI < zI;) {
-            let QI;
+    async function is() {
+      const ss = performance.now(),
+        ds = await async function(ss, ds) {
+          let xs = 0;
+          for (; xs < ws;) {
+            let Bs;
             try {
-              QI = await II()
-            } catch (WI) {
-              if (0 === sI) throw WI;
+              Bs = await ss()
+            } catch (fs) {
+              if (0 === xs) throw fs;
               return {
                 outcome: "failed",
-                error: WI,
-                blanks: sI
+                error: fs,
+                blanks: xs
               }
             }
-            if (!await RI(QI)) return {
+            if (!await ds(Bs)) return {
               outcome: "saved",
-              blob: QI,
-              blanks: sI
+              blob: Bs,
+              blanks: xs
             };
-            sI++
+            xs++
           }
           return {
             outcome: "refused",
-            blanks: sI
+            blanks: xs
           }
         }((async () => {
           const {
-            width: II,
-            height: RI,
-            scale: sI
-          } = function(II, RI, sI) {
-            const WI = Math.max(1, II),
-              QI = Math.max(1, RI),
-              TI = Math.min(Math.max(1, sI), Math.sqrt(AI / (WI * QI)));
+            width: ss,
+            height: ds,
+            scale: xs
+          } = function(ss, ds, xs) {
+            const fs = Math.max(1, ss),
+              Bs = Math.max(1, ds),
+              Gs = Math.min(Math.max(1, xs), Math.sqrt(Ns / (fs * Bs)));
             return {
-              width: Math.round(WI * TI),
-              height: Math.round(QI * TI),
-              scale: TI
+              width: Math.round(fs * Gs),
+              height: Math.round(Bs * Gs),
+              scale: Gs
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await QI.devTools.capturePhoto(II, RI, {
-            scale: sI,
-            type: lI.c,
-            quality: cI
+          return (await Bs.devTools.capturePhoto(ss, ds, {
+            scale: xs,
+            type: qs.c,
+            quality: Ks
           })).blob
-        }), OI);
-      if (RI.blanks > 0) {
-        const WI = (0, eI.d)();
-        sI.e(340).then((() => sI(44659))).then((sI => {
+        }), Es);
+      if (ds.blanks > 0) {
+        const fs = (0, Ys.b)();
+        xs.e(340).then((() => xs(44789))).then((xs => {
           let {
-            reportBlankPhoto: QI
-          } = sI;
-          QI(RI.blanks, RI.outcome, II, WI)
-        })).catch((II => {
-          console.warn("Screenshot mode: couldn't report a blank photo", II)
+            reportBlankPhoto: Bs
+          } = xs;
+          Bs(ds.blanks, ds.outcome, ss, fs)
+        })).catch((ss => {
+          console.warn("Screenshot mode: couldn't report a blank photo", ss)
         }))
       }
-      switch (RI.outcome) {
+      switch (ds.outcome) {
         case "saved":
-          return new File([RI.blob], function(II) {
-            const RI = II => String(II).padStart(2, "0"),
-              sI = `${II.getFullYear()}${RI(II.getMonth()+1)}${RI(II.getDate())}`,
-              WI = `${RI(II.getHours())}${RI(II.getMinutes())}${RI(II.getSeconds())}`;
-            return `bloxd-${sI}-${WI}.${lI.b}`
+          return new File([ds.blob], function(ss) {
+            const ds = ss => String(ss).padStart(2, "0"),
+              xs = `${ss.getFullYear()}${ds(ss.getMonth()+1)}${ds(ss.getDate())}`,
+              fs = `${ds(ss.getHours())}${ds(ss.getMinutes())}${ds(ss.getSeconds())}`;
+            return `bloxd-${xs}-${fs}.${qs.b}`
           }(new Date), {
-            type: lI.c
+            type: qs.c
           });
         case "refused":
-          throw new JI(RI.blanks);
+          throw new Ls(ds.blanks);
         case "failed":
-          throw RI.error
+          throw ds.error
       }
     }
   },
-  36619: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => gI,
-      e: () => TI,
-      f: () => QI,
-      i: () => MI,
-      j: () => eI
+  36685: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Xs,
+      g: () => Gs,
+      j: () => Bs,
+      l: () => rs,
+      p: () => Ys
     });
-    var WI = sI(744);
+    var fs = xs(744);
 
-    function QI(II, RI) {
-      return !(0, WI.L)(RI) && !(0, WI.L)(II) && RI in II
+    function Bs(ss, ds) {
+      return !(0, fs.P)(ds) && !(0, fs.P)(ss) && ds in ss
     }
 
-    function TI(II, RI, sI) {
-      var QI, TI;
-      return (isNaN(sI) || (0, WI.L)(RI.currency) || !(0, WI.L)(II) && RI.currency in II && sI <= II[RI.currency].amount) && (null === (QI = RI.canBuy) || void 0 === QI || QI) && !(null !== (TI = RI.hidden) && void 0 !== TI && TI)
+    function Gs(ss, ds, xs) {
+      var Bs, Gs;
+      return (isNaN(xs) || (0, fs.P)(ds.currency) || !(0, fs.P)(ss) && ds.currency in ss && xs <= ss[ds.currency].amount) && (null === (Bs = ds.canBuy) || void 0 === Bs || Bs) && !(null !== (Gs = ds.hidden) && void 0 !== Gs && Gs)
     }
 
-    function eI(II) {
-      return II ? Object.keys(II).sort(((RI, sI) => {
-        var WI, QI, TI, eI;
-        const gI = (null !== (WI = null === (QI = II[sI]) || void 0 === QI ? void 0 : QI.sortPriority) && void 0 !== WI ? WI : 0) - (null !== (TI = null === (eI = II[RI]) || void 0 === eI ? void 0 : eI.sortPriority) && void 0 !== TI ? TI : 0);
-        return 0 !== gI ? gI : RI.localeCompare(sI)
+    function Ys(ss) {
+      return ss ? Object.keys(ss).sort(((ds, xs) => {
+        var fs, Bs, Gs, Ys;
+        const Xs = (null !== (fs = null === (Bs = ss[xs]) || void 0 === Bs ? void 0 : Bs.sortPriority) && void 0 !== fs ? fs : 0) - (null !== (Gs = null === (Ys = ss[ds]) || void 0 === Ys ? void 0 : Ys.sortPriority) && void 0 !== Gs ? Gs : 0);
+        return 0 !== Xs ? Xs : ds.localeCompare(xs)
       })) : []
     }
-    const gI = 3e3,
-      MI = "openShopOnCategory"
+    const Xs = 3e3,
+      rs = "openShopOnCategory"
   },
-  36454: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => WI
+  36745: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Gs
     });
-    const WI = new Set(["chunkBorders"])
+    const fs = {
+        yaw: .61 * Math.PI,
+        pitch: Math.PI / 2.05,
+        radius: 30,
+        target: [0, 0, 0]
+      },
+      Bs = {
+        ...fs,
+        radius: 33,
+        target: [0, 3.9, 0]
+      },
+      Gs = {
+        player: fs,
+        store: Bs,
+        showcase: {
+          ...Bs,
+          target: [0, 1.9, 0]
+        }
+      }
   },
-  36452: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      ALL_DEV_TOOLS: () => eI,
-      coreDevTools: () => OI,
-      devTools: () => MI
+  36512: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => fs
     });
-    var WI = sI(777),
-      QI = sI(1605),
-      TI = sI(36454);
-    const eI = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function gI() {
+    const fs = new Set(["chunkBorders"])
+  },
+  36508: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      ALL_DEV_TOOLS: () => Ys,
+      coreDevTools: () => Es,
+      devTools: () => rs
+    });
+    var fs = xs(1015),
+      Bs = xs(1536),
+      Gs = xs(36512);
+    const Ys = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function Xs() {
       const {
-        noaDevTools: II
-      } = await sI.e(297).then((() => sI(44655)));
-      return II
+        noaDevTools: ss
+      } = await xs.e(297).then((() => xs(44785)));
+      return ss
     }
-    const MI = new class {
+    const rs = new class {
         constructor() {
-          this.loadHost = gI, this.tools = eI
+          this.loadHost = Xs, this.tools = Ys
         }
-        setHost(II) {
-          this.tools = null === II ? eI : II.tools, this.loadHost = null === II ? gI : async () => II
+        setHost(ss) {
+          this.tools = null === ss ? Ys : ss.tools, this.loadHost = null === ss ? Xs : async () => ss
         }
-        supports(II) {
-          return this.tools.has(II)
+        supports(ss) {
+          return this.tools.has(ss)
         }
-        async downloadScene(II, RI) {
-          const sI = await this.loadHost();
-          await sI.downloadScene(II, RI)
+        async downloadScene(ss, ds) {
+          const xs = await this.loadHost();
+          await xs.downloadScene(ss, ds)
         }
-        async setAmbientLightIntensity(II) {
-          const RI = await this.loadHost();
-          await RI.setAmbientLightIntensity(II)
+        async setAmbientLightIntensity(ss) {
+          const ds = await this.loadHost();
+          await ds.setAmbientLightIntensity(ss)
         }
-        async capturePhoto(II, RI, sI) {
-          return (await this.loadHost()).capturePhoto(II, RI, sI)
+        async capturePhoto(ss, ds, xs) {
+          return (await this.loadHost()).capturePhoto(ss, ds, xs)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      OI = {
-        tools: TI.c,
+      Es = {
+        tools: Gs.c,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -1006,127 +1027,109 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    WI.H && MI.setHost(OI), (0, QI.U)((() => {
-      MI.setHost(OI)
+    fs.D && rs.setHost(Es), (0, Bs.U)((() => {
+      rs.setHost(Es)
     }))
   },
-  36669: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => gI,
-      h: () => QI,
-      j: () => AI
+  36742: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Bs.d,
+      f: () => Gs,
+      h: () => Es
     });
-    var WI = sI(1976);
+    var fs = xs(1890),
+      Bs = xs(36745);
 
-    function QI(II) {
-      var RI;
+    function Gs(ss) {
+      var ds;
       return {
-        ...gI.store,
-        yaw: gI.store.yaw + (null !== (RI = WI.d[II].previewYaw) && void 0 !== RI ? RI : 0)
+        ...Bs.d.store,
+        yaw: Bs.d.store.yaw + (null !== (ds = fs.d[ss].previewYaw) && void 0 !== ds ? ds : 0)
       }
     }
-    const TI = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      eI = {
-        ...TI,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      gI = {
-        player: TI,
-        store: eI,
-        showcase: {
-          ...eI,
-          target: [0, 1.9, 0]
-        }
-      };
 
-    function MI(II, RI) {
-      II instanceof Promise ? II.then(RI).catch((II => {
-        console.error("Couldn't open the preview", II)
-      })) : RI(II)
+    function Ys(ss, ds) {
+      ss instanceof Promise ? ss.then(ds).catch((ss => {
+        console.error("Couldn't open the preview", ss)
+      })) : ds(ss)
     }
-    class OI {
-      constructor(II) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, MI(II, (II => {
-          this.closed ? II.close() : (this.opened = II, null !== this.size && II.resize(this.size.width, this.size.height), null !== this.view && II.show(this.view))
+    class Xs {
+      constructor(ss) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Ys(ss, (ss => {
+          this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(this.size.width, this.size.height), null !== this.view && ss.show(this.view))
         }))
       }
-      show(II) {
-        var RI;
-        this.view = II, null === (RI = this.opened) || void 0 === RI || RI.show(II)
+      show(ss) {
+        var ds;
+        this.view = ss, null === (ds = this.opened) || void 0 === ds || ds.show(ss)
       }
-      resize(II, RI) {
-        var sI;
+      resize(ss, ds) {
+        var xs;
         this.size = {
-          width: II,
-          height: RI
-        }, null === (sI = this.opened) || void 0 === sI || sI.resize(II, RI)
+          width: ss,
+          height: ds
+        }, null === (xs = this.opened) || void 0 === xs || xs.resize(ss, ds)
       }
       close() {
-        var II;
-        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
+        var ss;
+        this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
       }
     }
-    class lI {
-      constructor(II) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(II).then((II => II.ready)), MI(II, (II => {
-          this.closed ? II.close() : (this.opened = II, null !== this.size && II.resize(...this.size))
+    class rs {
+      constructor(ss) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(ss).then((ss => ss.ready)), Ys(ss, (ss => {
+          this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(...this.size))
         }))
       }
       get dev() {
         return this.opened.dev
       }
       isReady() {
-        var II, RI;
-        return null !== (II = null === (RI = this.opened) || void 0 === RI ? void 0 : RI.isReady()) && void 0 !== II && II
+        var ss, ds;
+        return null !== (ss = null === (ds = this.opened) || void 0 === ds ? void 0 : ds.isReady()) && void 0 !== ss && ss
       }
-      setCosmetic(II, RI) {
-        var sI;
-        null === (sI = this.opened) || void 0 === sI || sI.setCosmetic(II, RI)
+      setCosmetic(ss, ds) {
+        var xs;
+        null === (xs = this.opened) || void 0 === xs || xs.setCosmetic(ss, ds)
       }
-      setNametag(II) {
-        var RI;
-        null === (RI = this.opened) || void 0 === RI || RI.setNametag(II)
+      setNametag(ss) {
+        var ds;
+        null === (ds = this.opened) || void 0 === ds || ds.setNametag(ss)
       }
-      playEmote(II) {
-        var RI;
-        null === (RI = this.opened) || void 0 === RI || RI.playEmote(II)
+      playEmote(ss) {
+        var ds;
+        null === (ds = this.opened) || void 0 === ds || ds.playEmote(ss)
       }
-      setOrbit(II) {
-        var RI;
-        null === (RI = this.opened) || void 0 === RI || RI.setOrbit(II)
+      setOrbit(ss) {
+        var ds;
+        null === (ds = this.opened) || void 0 === ds || ds.setOrbit(ss)
       }
       resetCamera() {
-        var II;
-        null === (II = this.opened) || void 0 === II || II.resetCamera()
+        var ss;
+        null === (ss = this.opened) || void 0 === ss || ss.resetCamera()
       }
-      async untilDrawn(II) {
-        var RI;
-        await this.ready, await (null === (RI = this.opened) || void 0 === RI ? void 0 : RI.untilDrawn(II))
+      async untilDrawn(ss) {
+        var ds;
+        await this.ready, await (null === (ds = this.opened) || void 0 === ds ? void 0 : ds.untilDrawn(ss))
       }
       resize() {
-        for (var II, RI = arguments.length, sI = new Array(RI), WI = 0; WI < RI; WI++) sI[WI] = arguments[WI];
-        this.size = sI, null === (II = this.opened) || void 0 === II || II.resize(...sI)
+        for (var ss, ds = arguments.length, xs = new Array(ds), fs = 0; fs < ds; fs++) xs[fs] = arguments[fs];
+        this.size = xs, null === (ss = this.opened) || void 0 === ss || ss.resize(...xs)
       }
       close() {
-        var II;
-        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
+        var ss;
+        this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
       }
     }
-    const AI = new class {
+    const Es = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(II) {
-        this.host = II
+      setHost(ss) {
+        this.host = ss
       }
-      setDefaultHost(II) {
-        this.makeDefault = II
+      setDefaultHost(ss) {
+        this.makeDefault = ss
       }
       current() {
         if (null === this.host) {
@@ -1135,14 +1138,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(II) {
-        return new OI(this.current().openMob(II))
+      openMob(ss) {
+        return new Xs(this.current().openMob(ss))
       }
-      openPet(II) {
-        return new OI(this.current().openPet(II))
+      openPet(ss) {
+        return new Xs(this.current().openPet(ss))
       }
-      openMobLineup(II) {
-        return new OI(this.current().openMobLineup(II))
+      openMobLineup(ss) {
+        return new Xs(this.current().openMobLineup(ss))
       }
       client() {
         return this.current().client
@@ -1150,107 +1153,115 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(II, RI) {
-        return new lI(this.current().openCharacter(II, RI))
+      openCharacter(ss, ds) {
+        return new rs(this.current().openCharacter(ss, ds))
       }
     }
   },
-  36667: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => WI.d,
-      e: () => WI.h,
-      i: () => WI.j
+  36740: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => fs.e,
+      f: () => fs.f,
+      j: () => fs.h
     });
-    var WI = sI(36669);
-    class QI {
-      constructor(II) {
-        this.load = II, this.loaded = null, this.loading = null
+    var fs = xs(36742);
+    class Bs {
+      constructor(ss) {
+        this.load = ss, this.loaded = null, this.loading = null
       }
-      run(II) {
-        return null !== this.loaded ? II(this.loaded) : (this.loading ??= this.load().then((II => (this.loaded = II, II)), (II => {
-          throw this.loading = null, II
-        })), this.loading.then(II))
+      run(ss) {
+        return null !== this.loaded ? ss(this.loaded) : (this.loading ??= this.load().then((ss => (this.loaded = ss, ss)), (ss => {
+          throw this.loading = null, ss
+        })), this.loading.then(ss))
       }
     }
-    class TI {
+    class Gs {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new QI((() => Promise.all([sI.e(92), sI.e(292), sI.e(291), sI.e(316), sI.e(123), sI.e(317), sI.e(96), sI.e(93), sI.e(97), sI.e(314), sI.e(94), sI.e(95), sI.e(324), sI.e(318), sI.e(323), sI.e(321), sI.e(313), sI.e(341), sI.e(288), sI.e(304), sI.e(319), sI.e(322), sI.e(99), sI.e(281), sI.e(122), sI.e(294), sI.e(224), sI.e(140), sI.e(98), sI.e(186)]).then((() => sI(44679))))), this.characterScene = new QI((() => Promise.all([sI.e(92), sI.e(292), sI.e(291), sI.e(316), sI.e(123), sI.e(317), sI.e(96), sI.e(93), sI.e(97), sI.e(314), sI.e(94), sI.e(95), sI.e(324), sI.e(318), sI.e(323), sI.e(321), sI.e(313), sI.e(341), sI.e(176), sI.e(288), sI.e(304), sI.e(319), sI.e(322), sI.e(99), sI.e(242), sI.e(281), sI.e(122), sI.e(294), sI.e(224), sI.e(140), sI.e(269), sI.e(98), sI.e(305), sI.e(184)]).then((() => sI(44795)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Bs((() => Promise.all([xs.e(92), xs.e(292), xs.e(291), xs.e(316), xs.e(123), xs.e(317), xs.e(96), xs.e(93), xs.e(97), xs.e(314), xs.e(94), xs.e(95), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(341), xs.e(288), xs.e(304), xs.e(319), xs.e(322), xs.e(99), xs.e(281), xs.e(122), xs.e(294), xs.e(224), xs.e(140), xs.e(98), xs.e(186)]).then((() => xs(44802))))), this.characterScene = new Bs((() => Promise.all([xs.e(92), xs.e(292), xs.e(291), xs.e(316), xs.e(123), xs.e(317), xs.e(96), xs.e(93), xs.e(97), xs.e(314), xs.e(94), xs.e(95), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(341), xs.e(176), xs.e(288), xs.e(304), xs.e(319), xs.e(322), xs.e(99), xs.e(242), xs.e(281), xs.e(122), xs.e(294), xs.e(224), xs.e(140), xs.e(269), xs.e(98), xs.e(305), xs.e(184)]).then((() => xs(44916)))))
       }
-      openMob(II) {
-        return this.mobScene.run((RI => RI.openMobPreview(II)))
+      openMob(ss) {
+        return this.mobScene.run((ds => ds.openMobPreview(ss)))
       }
-      openPet(II) {
-        return this.mobScene.run((RI => RI.openPetPreview(II)))
+      openPet(ss) {
+        return this.mobScene.run((ds => ds.openPetPreview(ss)))
       }
-      openMobLineup(II) {
-        return this.mobScene.run((RI => RI.openMobLineupPreview(II)))
+      openMobLineup(ss) {
+        return this.mobScene.run((ds => ds.openMobLineupPreview(ss)))
       }
-      openCharacter(II, RI) {
-        return this.characterScene.run((sI => sI.openCharacterPreview(II, RI)))
+      openCharacter(ss, ds) {
+        return this.characterScene.run((xs => xs.openCharacterPreview(ss, ds)))
       }
     }
-    WI.j.setDefaultHost((() => new TI))
+    fs.h.setDefaultHost((() => new Gs))
   },
-  36484: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => TI,
-      h: () => QI
+  36538: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Gs,
+      c: () => Bs
     });
-    let WI = null;
+    let fs = null;
 
-    function QI() {
-      WI = performance.now()
+    function Bs() {
+      fs = performance.now()
     }
 
-    function TI() {
-      return WI
+    function Gs() {
+      return fs
     }
   },
-  36719: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => cI,
-      d: () => lI,
-      h: () => AI,
-      i: () => OI,
-      j: () => MI
+  36802: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ks,
+      g: () => qs,
+      j: () => Ns,
+      m: () => Es,
+      q: () => rs
     });
-    var WI = sI(1511),
-      QI = sI(4055),
-      TI = sI(1976);
-    const eI = WI.s.filter((II => !TI.i.includes(II)));
+    var fs = xs(776),
+      Bs = xs(4029),
+      Gs = xs(1890);
+    const Ys = fs.v.filter((ss => !Gs.g.includes(ss)));
 
-    function gI(II, RI) {
-      return eI.includes(II) && "string" === typeof RI && (0, QI.g)(II, RI)
+    function Xs(ss, ds) {
+      return Ys.includes(ss) && "string" === typeof ds && (0, Bs.d)(ss, ds)
     }
 
-    function MI(II) {
-      const RI = {};
-      for (const sI of eI) {
-        const WI = II[sI];
-        void 0 !== WI && gI(sI, WI) && (RI[sI] = WI)
+    function rs(ss) {
+      const ds = {};
+      for (const xs of Ys) {
+        const fs = ss[xs];
+        void 0 !== fs && Xs(xs, fs) && (ds[xs] = fs)
       }
-      return RI
+      return ds
     }
 
-    function OI(II) {
-      return 0 === Object.keys(II).length
+    function Es(ss) {
+      return 0 === Object.keys(ss).length
     }
 
-    function lI(II, RI) {
-      return Object.entries(II).every((II => {
-        let [sI, WI] = II;
-        return RI[sI] === WI
+    function qs(ss, ds) {
+      return Object.entries(ss).every((ss => {
+        let [xs, fs] = ss;
+        return ds[xs] === fs
       }))
     }
 
-    function AI(II, RI) {
-      return lI(II, RI) && lI(RI, II)
+    function Ns(ss, ds) {
+      return qs(ss, ds) && qs(ds, ss)
     }
 
-    function cI(II, RI, sI) {
-      return II.some(((II, WI) => WI !== sI && !OI(II) && AI(II, RI)))
+    function Ks(ss, ds, xs) {
+      return ss.some(((ss, fs) => fs !== xs && !Es(ss) && Ns(ss, ds)))
     }
+  },
+  36710: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs,
+      h: () => Bs
+    });
+    const fs = "bedwarsQuickBuy",
+      Bs = ["damage", "protection", "generator"]
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

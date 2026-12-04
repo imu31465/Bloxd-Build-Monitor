@@ -1,986 +1,986 @@
 export const id = 303;
 export const ids = [303];
 export const modules = {
-  56508: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => TI
+  56512: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs
     });
-    var WI = sI(43738),
-      QI = sI(56512);
-    class TI {
-      constructor(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2;
-        this.maxDepth = sI, this.WOI = [], this._maxBlockCapacity = RI || 64, this._selectionContent = new WI.d(1024), this._creationFunc = II
+    var fs = xs(43834),
+      Bs = xs(56518);
+    class Gs {
+      constructor(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2;
+        this.maxDepth = xs, this.crs = [], this._maxBlockCapacity = ds || 64, this._selectionContent = new fs.b(1024), this._creationFunc = ss
       }
-      update(II, RI, sI) {
-        QI.b._CreateBlocks(II, RI, sI, this._maxBlockCapacity, 0, this.maxDepth, this, this._creationFunc)
+      update(ss, ds, xs) {
+        Bs.e._CreateBlocks(ss, ds, xs, this._maxBlockCapacity, 0, this.maxDepth, this, this._creationFunc)
       }
-      MeI(II) {
-        for (let RI = 0; RI < this.blocks.length; RI++) {
-          this.blocks[RI].addEntry(II)
+      SGs(ss) {
+        for (let ds = 0; ds < this.blocks.length; ds++) {
+          this.blocks[ds].addEntry(ss)
         }
       }
-      lG(II) {
-        for (let RI = 0; RI < this.blocks.length; RI++) {
-          this.blocks[RI].removeEntry(II)
+      N_(ss) {
+        for (let ds = 0; ds < this.blocks.length; ds++) {
+          this.blocks[ds].removeEntry(ss)
         }
       }
-      select(II, RI) {
+      select(ss, ds) {
         this._selectionContent.reset();
-        for (let sI = 0; sI < this.blocks.length; sI++) {
-          this.blocks[sI].select(II, this._selectionContent, RI)
+        for (let xs = 0; xs < this.blocks.length; xs++) {
+          this.blocks[xs].select(ss, this._selectionContent, ds)
         }
-        return RI ? this._selectionContent.concat(this.WOI) : this._selectionContent.concatWithNoDuplicate(this.WOI), this._selectionContent
+        return ds ? this._selectionContent.concat(this.crs) : this._selectionContent.concatWithNoDuplicate(this.crs), this._selectionContent
       }
-      intersects(II, RI, sI) {
+      intersects(ss, ds, xs) {
         this._selectionContent.reset();
-        for (let WI = 0; WI < this.blocks.length; WI++) {
-          this.blocks[WI].intersects(II, RI, this._selectionContent, sI)
+        for (let fs = 0; fs < this.blocks.length; fs++) {
+          this.blocks[fs].intersects(ss, ds, this._selectionContent, xs)
         }
-        return sI ? this._selectionContent.concat(this.WOI) : this._selectionContent.concatWithNoDuplicate(this.WOI), this._selectionContent
+        return xs ? this._selectionContent.concat(this.crs) : this._selectionContent.concatWithNoDuplicate(this.crs), this._selectionContent
       }
-      intersectsRay(II) {
+      intersectsRay(ss) {
         this._selectionContent.reset();
-        for (let RI = 0; RI < this.blocks.length; RI++) {
-          this.blocks[RI].intersectsRay(II, this._selectionContent)
+        for (let ds = 0; ds < this.blocks.length; ds++) {
+          this.blocks[ds].intersectsRay(ss, this._selectionContent)
         }
-        return this._selectionContent.concatWithNoDuplicate(this.WOI), this._selectionContent
+        return this._selectionContent.concatWithNoDuplicate(this.crs), this._selectionContent
       }
     }
-    TI.CreationFuncForMeshes = (II, RI) => {
-      const sI = II.kN();
-      !II.isBlocked && sI.boundingBox.intersectsMinMax(RI.aMI, RI.NMI) && RI.entries.push(II)
-    }, TI.CreationFuncForSubMeshes = (II, RI) => {
-      II.kN().boundingBox.intersectsMinMax(RI.aMI, RI.NMI) && RI.entries.push(II)
+    Gs.CreationFuncForMeshes = (ss, ds) => {
+      const xs = ss.A_();
+      !ss.isBlocked && xs.boundingBox.intersectsMinMax(ds.Lrs, ds.wrs) && ds.entries.push(ss)
+    }, Gs.CreationFuncForSubMeshes = (ss, ds) => {
+      ss.A_().boundingBox.intersectsMinMax(ds.Lrs, ds.wrs) && ds.entries.push(ss)
     }
   },
-  56512: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => TI
+  56518: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs
     });
-    var WI = sI(40244),
-      QI = sI(43954);
-    class TI {
-      constructor(II, RI, sI, WI, QI, TI) {
-        this.entries = [], this.QOI = new Array, this._capacity = sI, this._depth = WI, this._maxDepth = QI, this._creationFunc = TI, this._minPoint = II, this._maxPoint = RI, this.QOI.push(II.clone()), this.QOI.push(RI.clone()), this.QOI.push(II.clone()), this.QOI[2].x = RI.x, this.QOI.push(II.clone()), this.QOI[3].y = RI.y, this.QOI.push(II.clone()), this.QOI[4].z = RI.z, this.QOI.push(RI.clone()), this.QOI[5].z = II.z, this.QOI.push(RI.clone()), this.QOI[6].x = II.x, this.QOI.push(RI.clone()), this.QOI[7].y = II.y
+    var fs = xs(40273),
+      Bs = xs(44047);
+    class Gs {
+      constructor(ss, ds, xs, fs, Bs, Gs) {
+        this.entries = [], this.Hrs = new Array, this._capacity = xs, this._depth = fs, this._maxDepth = Bs, this._creationFunc = Gs, this._minPoint = ss, this._maxPoint = ds, this.Hrs.push(ss.clone()), this.Hrs.push(ds.clone()), this.Hrs.push(ss.clone()), this.Hrs[2].x = ds.x, this.Hrs.push(ss.clone()), this.Hrs[3].y = ds.y, this.Hrs.push(ss.clone()), this.Hrs[4].z = ds.z, this.Hrs.push(ds.clone()), this.Hrs[5].z = ss.z, this.Hrs.push(ds.clone()), this.Hrs[6].x = ss.x, this.Hrs.push(ds.clone()), this.Hrs[7].y = ss.y
       }
       get capacity() {
         return this._capacity
       }
-      get aMI() {
+      get Lrs() {
         return this._minPoint
       }
-      get NMI() {
+      get wrs() {
         return this._maxPoint
       }
-      addEntry(II) {
+      addEntry(ss) {
         if (this.blocks)
-          for (let RI = 0; RI < this.blocks.length; RI++) {
-            this.blocks[RI].addEntry(II)
-          } else this._creationFunc(II, this), this.entries.length > this.capacity && this._depth < this._maxDepth && this.createInnerBlocks()
+          for (let ds = 0; ds < this.blocks.length; ds++) {
+            this.blocks[ds].addEntry(ss)
+          } else this._creationFunc(ss, this), this.entries.length > this.capacity && this._depth < this._maxDepth && this.createInnerBlocks()
       }
-      removeEntry(II) {
+      removeEntry(ss) {
         if (this.blocks) {
-          for (let RI = 0; RI < this.blocks.length; RI++) {
-            this.blocks[RI].removeEntry(II)
+          for (let ds = 0; ds < this.blocks.length; ds++) {
+            this.blocks[ds].removeEntry(ss)
           }
           return
         }
-        const RI = this.entries.indexOf(II);
-        RI > -1 && this.entries.splice(RI, 1)
+        const ds = this.entries.indexOf(ss);
+        ds > -1 && this.entries.splice(ds, 1)
       }
-      addEntries(II) {
-        for (let RI = 0; RI < II.length; RI++) {
-          const sI = II[RI];
-          this.addEntry(sI)
+      addEntries(ss) {
+        for (let ds = 0; ds < ss.length; ds++) {
+          const xs = ss[ds];
+          this.addEntry(xs)
         }
       }
-      select(II, RI, sI) {
-        if (QI.d.IsInFrustum(this.QOI, II)) {
+      select(ss, ds, xs) {
+        if (Bs.e.IsInFrustum(this.Hrs, ss)) {
           if (this.blocks) {
-            for (let WI = 0; WI < this.blocks.length; WI++) {
-              this.blocks[WI].select(II, RI, sI)
+            for (let fs = 0; fs < this.blocks.length; fs++) {
+              this.blocks[fs].select(ss, ds, xs)
             }
             return
           }
-          sI ? RI.concat(this.entries) : RI.concatWithNoDuplicate(this.entries)
+          xs ? ds.concat(this.entries) : ds.concatWithNoDuplicate(this.entries)
         }
       }
-      intersects(II, RI, sI, WI) {
-        if (QI.d.IntersectsSphere(this._minPoint, this._maxPoint, II, RI)) {
+      intersects(ss, ds, xs, fs) {
+        if (Bs.e.IntersectsSphere(this._minPoint, this._maxPoint, ss, ds)) {
           if (this.blocks) {
-            for (let QI = 0; QI < this.blocks.length; QI++) {
-              this.blocks[QI].intersects(II, RI, sI, WI)
+            for (let Bs = 0; Bs < this.blocks.length; Bs++) {
+              this.blocks[Bs].intersects(ss, ds, xs, fs)
             }
             return
           }
-          WI ? sI.concat(this.entries) : sI.concatWithNoDuplicate(this.entries)
+          fs ? xs.concat(this.entries) : xs.concatWithNoDuplicate(this.entries)
         }
       }
-      intersectsRay(II, RI) {
-        if (II.intersectsBoxMinMax(this._minPoint, this._maxPoint)) {
+      intersectsRay(ss, ds) {
+        if (ss.intersectsBoxMinMax(this._minPoint, this._maxPoint)) {
           if (this.blocks) {
-            for (let sI = 0; sI < this.blocks.length; sI++) {
-              this.blocks[sI].intersectsRay(II, RI)
+            for (let xs = 0; xs < this.blocks.length; xs++) {
+              this.blocks[xs].intersectsRay(ss, ds)
             }
             return
           }
-          RI.concatWithNoDuplicate(this.entries)
+          ds.concatWithNoDuplicate(this.entries)
         }
       }
       createInnerBlocks() {
-        TI._CreateBlocks(this._minPoint, this._maxPoint, this.entries, this._capacity, this._depth, this._maxDepth, this, this._creationFunc), this.entries.splice(0)
+        Gs._CreateBlocks(this._minPoint, this._maxPoint, this.entries, this._capacity, this._depth, this._maxDepth, this, this._creationFunc), this.entries.splice(0)
       }
-      static _CreateBlocks(II, RI, sI, QI, eI, gI, MI, OI) {
-        MI.blocks = new Array;
-        const lI = new WI.n((RI.x - II.x) / 2, (RI.y - II.y) / 2, (RI.z - II.z) / 2);
-        for (let WI = 0; WI < 2; WI++)
-          for (let RI = 0; RI < 2; RI++)
-            for (let AI = 0; AI < 2; AI++) {
-              const cI = II.add(lI.multiplyByFloats(WI, RI, AI)),
-                zI = II.add(lI.multiplyByFloats(WI + 1, RI + 1, AI + 1)),
-                JI = new TI(cI, zI, QI, eI + 1, gI, OI);
-              JI.addEntries(sI), MI.blocks.push(JI)
+      static _CreateBlocks(ss, ds, xs, Bs, Ys, Xs, rs, Es) {
+        rs.blocks = new Array;
+        const qs = new fs.o((ds.x - ss.x) / 2, (ds.y - ss.y) / 2, (ds.z - ss.z) / 2);
+        for (let fs = 0; fs < 2; fs++)
+          for (let ds = 0; ds < 2; ds++)
+            for (let Ns = 0; Ns < 2; Ns++) {
+              const Ks = ss.add(qs.multiplyByFloats(fs, ds, Ns)),
+                ws = ss.add(qs.multiplyByFloats(fs + 1, ds + 1, Ns + 1)),
+                Ls = new Gs(Ks, ws, Bs, Ys + 1, Xs, Es);
+              Ls.addEntries(xs), rs.blocks.push(Ls)
             }
       }
     }
   },
-  56521: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => lI
+  56526: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => qs
     });
-    var WI = sI(43714),
-      QI = sI(40244),
-      TI = sI(44083),
-      eI = sI(56462),
-      gI = sI(43805),
-      MI = sI(40261),
-      OI = sI(56508);
-    class lI {
-      constructor(II) {
-        this.name = gI.e.NAME_OCTREE, this.checksIsEnabled = !0, this._tempRay = new eI.A(QI.n.Zero(), new QI.n(1, 1, 1)), (II = II || MI.e.LastCreatedScene) && (this.Uq = II, this.Uq.getActiveMeshCandidates = () => this.getActiveMeshCandidates(), this.Uq.getActiveSubMeshCandidates = II => this.getActiveSubMeshCandidates(II), this.Uq.getCollidingSubMeshCandidates = (II, RI) => this.getCollidingSubMeshCandidates(II, RI), this.Uq.getIntersectingSubMeshCandidates = (II, RI) => this.getIntersectingSubMeshCandidates(II, RI))
+    var fs = xs(43818),
+      Bs = xs(40273),
+      Gs = xs(44178),
+      Ys = xs(56462),
+      Xs = xs(43892),
+      rs = xs(40293),
+      Es = xs(56512);
+    class qs {
+      constructor(ss) {
+        this.name = Xs.e.NAME_OCTREE, this.checksIsEnabled = !0, this._tempRay = new Ys.z(Bs.o.Zero(), new Bs.o(1, 1, 1)), (ss = ss || rs.c.LastCreatedScene) && (this.Dw = ss, this.Dw.getActiveMeshCandidates = () => this.getActiveMeshCandidates(), this.Dw.getActiveSubMeshCandidates = ss => this.getActiveSubMeshCandidates(ss), this.Dw.getCollidingSubMeshCandidates = (ss, ds) => this.getCollidingSubMeshCandidates(ss, ds), this.Dw.getIntersectingSubMeshCandidates = (ss, ds) => this.getIntersectingSubMeshCandidates(ss, ds))
       }
       register() {
-        this.Uq.onMeshRemovedObservable.add((II => {
-          const RI = this.Uq.selectionOctree;
-          if (void 0 !== RI && null !== RI) {
-            const sI = RI.WOI.indexOf(II); - 1 !== sI && RI.WOI.splice(sI, 1)
+        this.Dw.onMeshRemovedObservable.add((ss => {
+          const ds = this.Dw.selectionOctree;
+          if (void 0 !== ds && null !== ds) {
+            const xs = ds.crs.indexOf(ss); - 1 !== xs && ds.crs.splice(xs, 1)
           }
-        })), this.Uq.onMeshImportedObservable.add((II => {
-          const RI = this.Uq.selectionOctree;
-          void 0 !== RI && null !== RI && RI.MeI(II)
+        })), this.Dw.onMeshImportedObservable.add((ss => {
+          const ds = this.Dw.selectionOctree;
+          void 0 !== ds && null !== ds && ds.SGs(ss)
         }))
       }
       getActiveMeshCandidates() {
-        return this.Uq.lOI?.select(this.Uq.frustumPlanes) || this.Uq._getDefaultMeshCandidates()
+        return this.Dw.lrs?.select(this.Dw.frustumPlanes) || this.Dw._getDefaultMeshCandidates()
       }
-      getActiveSubMeshCandidates(II) {
-        if (II._submeshesOctree && II.useOctreeForRenderingSelection) {
-          return II._submeshesOctree.select(this.Uq.frustumPlanes)
+      getActiveSubMeshCandidates(ss) {
+        if (ss._submeshesOctree && ss.useOctreeForRenderingSelection) {
+          return ss._submeshesOctree.select(this.Dw.frustumPlanes)
         }
-        return this.Uq._getDefaultSubMeshCandidates(II)
+        return this.Dw._getDefaultSubMeshCandidates(ss)
       }
-      getIntersectingSubMeshCandidates(II, RI) {
-        if (II._submeshesOctree && II.useOctreeForPicking) {
-          eI.A.TransformToRef(RI, II.getWorldMatrix(), this._tempRay);
-          return II._submeshesOctree.intersectsRay(this._tempRay)
+      getIntersectingSubMeshCandidates(ss, ds) {
+        if (ss._submeshesOctree && ss.useOctreeForPicking) {
+          Ys.z.TransformToRef(ds, ss.getWorldMatrix(), this._tempRay);
+          return ss._submeshesOctree.intersectsRay(this._tempRay)
         }
-        return this.Uq._getDefaultSubMeshCandidates(II)
+        return this.Dw._getDefaultSubMeshCandidates(ss)
       }
-      getCollidingSubMeshCandidates(II, RI) {
-        if (II._submeshesOctree && II.useOctreeForCollisions) {
-          const sI = RI._velocityWorldLength + Math.max(RI._radius.x, RI._radius.y, RI._radius.z);
-          return II._submeshesOctree.intersects(RI._basePointWorld, sI)
+      getCollidingSubMeshCandidates(ss, ds) {
+        if (ss._submeshesOctree && ss.useOctreeForCollisions) {
+          const xs = ds._velocityWorldLength + Math.max(ds._radius.x, ds._radius.y, ds._radius.z);
+          return ss._submeshesOctree.intersects(ds._basePointWorld, xs)
         }
-        return this.Uq._getDefaultSubMeshCandidates(II)
+        return this.Dw._getDefaultSubMeshCandidates(ss)
       }
       rebuild() {}
       dispose() {}
     }
-    let AI = !1;
-    AI || (AI = !0, WI.g.prototype.createOrUpdateSelectionOctree = function() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
-        RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2,
-        sI = this._getComponent(gI.e.NAME_OCTREE);
-      sI || (sI = new lI(this), this.fTI(sI)), this.lOI || (this.lOI = new OI.d(OI.d.CreationFuncForMeshes, II, RI));
-      const WI = this.getWorldExtends();
-      return this.lOI.update(WI.min, WI.max, this.meshes), this.lOI
-    }, Object.defineProperty(WI.g.prototype, "selectionOctree", {
+    let Ns = !1;
+    Ns || (Ns = !0, fs.h.prototype.createOrUpdateSelectionOctree = function() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
+        ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2,
+        xs = this._getComponent(Xs.e.NAME_OCTREE);
+      xs || (xs = new qs(this), this.GGs(xs)), this.lrs || (this.lrs = new Es.e(Es.e.CreationFuncForMeshes, ss, ds));
+      const fs = this.getWorldExtends();
+      return this.lrs.update(fs.min, fs.max, this.meshes), this.lrs
+    }, Object.defineProperty(fs.h.prototype, "selectionOctree", {
       get: function() {
-        return this.lOI
+        return this.lrs
       },
       enumerable: !0,
       configurable: !0
-    }), TI.b.prototype.createOrUpdateSubmeshesOctree = function() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
-        RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-      const sI = this.rU();
-      let WI = sI._getComponent(gI.e.NAME_OCTREE);
-      WI || (WI = new lI(sI), sI.fTI(WI)), this._submeshesOctree || (this._submeshesOctree = new OI.d(OI.d.CreationFuncForSubMeshes, II, RI)), this.computeWorldMatrix(!0);
-      const QI = this.kN().boundingBox;
-      return this._submeshesOctree.update(QI.minimumWorld, QI.maximumWorld, this.HZ), this._submeshesOctree
+    }), Gs.c.prototype.createOrUpdateSubmeshesOctree = function() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
+        ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+      const xs = this.x_();
+      let fs = xs._getComponent(Xs.e.NAME_OCTREE);
+      fs || (fs = new qs(xs), xs.GGs(fs)), this._submeshesOctree || (this._submeshesOctree = new Es.e(Es.e.CreationFuncForSubMeshes, ss, ds)), this.computeWorldMatrix(!0);
+      const Bs = this.A_().boundingBox;
+      return this._submeshesOctree.update(Bs.minimumWorld, Bs.maximumWorld, this.KU), this._submeshesOctree
     })
   },
-  56462: (II, RI, sI) => {
-    sI.d(RI, {
-      A: () => AI,
-      e: () => jI,
-      f: () => qI,
-      g: () => JI,
-      i: () => zI,
-      m: () => rI,
-      q: () => KI,
-      r: () => HI,
-      v: () => vI,
-      x: () => pI
+  56462: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => vs,
+      e: () => Vs,
+      f: () => Ls,
+      j: () => ws,
+      n: () => cs,
+      r: () => Ws,
+      u: () => Rs,
+      v: () => bs,
+      y: () => Ss,
+      z: () => Ns
     });
-    var WI = sI(40249),
-      QI = sI(40244),
-      TI = sI(40251),
-      eI = sI(43944),
-      gI = sI(43769),
-      MI = sI(40261),
-      OI = sI(43828);
-    const lI = {
+    var fs = xs(40277),
+      Bs = xs(40273),
+      Gs = xs(40280),
+      Ys = xs(44032),
+      Xs = xs(43862),
+      rs = xs(40293),
+      Es = xs(43912);
+    const qs = {
       internalPickerForMesh: void 0
     };
-    class AI {
-      constructor(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Number.MAX_VALUE,
-          QI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : WI.c;
-        this.origin = II, this.direction = RI, this.length = sI, this.epsilon = QI
+    class Ns {
+      constructor(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Number.MAX_VALUE,
+          Bs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : fs.b;
+        this.origin = ss, this.direction = ds, this.length = xs, this.epsilon = Bs
       }
       clone() {
-        return new AI(this.origin.clone(), this.direction.clone(), this.length)
+        return new Ns(this.origin.clone(), this.direction.clone(), this.length)
       }
-      intersectsBoxMinMax(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const WI = AI._TmpVector3[0].GsI(II.x - sI, II.y - sI, II.z - sI),
-          QI = AI._TmpVector3[1].GsI(RI.x + sI, RI.y + sI, RI.z + sI);
-        let TI, eI, gI, MI, OI = 0,
-          lI = Number.MAX_VALUE;
+      intersectsBoxMinMax(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const fs = Ns._TmpVector3[0].Bfs(ss.x - xs, ss.y - xs, ss.z - xs),
+          Bs = Ns._TmpVector3[1].Bfs(ds.x + xs, ds.y + xs, ds.z + xs);
+        let Gs, Ys, Xs, rs, Es = 0,
+          qs = Number.MAX_VALUE;
         if (Math.abs(this.direction.x) < 1e-7) {
-          if (this.origin.x < WI.x || this.origin.x > QI.x) return !1
-        } else if (TI = 1 / this.direction.x, eI = (WI.x - this.origin.x) * TI, gI = (QI.x - this.origin.x) * TI, gI === -1 / 0 && (gI = 1 / 0), eI > gI && (MI = eI, eI = gI, gI = MI), OI = Math.max(eI, OI), lI = Math.min(gI, lI), OI > lI) return !1;
+          if (this.origin.x < fs.x || this.origin.x > Bs.x) return !1
+        } else if (Gs = 1 / this.direction.x, Ys = (fs.x - this.origin.x) * Gs, Xs = (Bs.x - this.origin.x) * Gs, Xs === -1 / 0 && (Xs = 1 / 0), Ys > Xs && (rs = Ys, Ys = Xs, Xs = rs), Es = Math.max(Ys, Es), qs = Math.min(Xs, qs), Es > qs) return !1;
         if (Math.abs(this.direction.y) < 1e-7) {
-          if (this.origin.y < WI.y || this.origin.y > QI.y) return !1
-        } else if (TI = 1 / this.direction.y, eI = (WI.y - this.origin.y) * TI, gI = (QI.y - this.origin.y) * TI, gI === -1 / 0 && (gI = 1 / 0), eI > gI && (MI = eI, eI = gI, gI = MI), OI = Math.max(eI, OI), lI = Math.min(gI, lI), OI > lI) return !1;
+          if (this.origin.y < fs.y || this.origin.y > Bs.y) return !1
+        } else if (Gs = 1 / this.direction.y, Ys = (fs.y - this.origin.y) * Gs, Xs = (Bs.y - this.origin.y) * Gs, Xs === -1 / 0 && (Xs = 1 / 0), Ys > Xs && (rs = Ys, Ys = Xs, Xs = rs), Es = Math.max(Ys, Es), qs = Math.min(Xs, qs), Es > qs) return !1;
         if (Math.abs(this.direction.z) < 1e-7) {
-          if (this.origin.z < WI.z || this.origin.z > QI.z) return !1
-        } else if (TI = 1 / this.direction.z, eI = (WI.z - this.origin.z) * TI, gI = (QI.z - this.origin.z) * TI, gI === -1 / 0 && (gI = 1 / 0), eI > gI && (MI = eI, eI = gI, gI = MI), OI = Math.max(eI, OI), lI = Math.min(gI, lI), OI > lI) return !1;
+          if (this.origin.z < fs.z || this.origin.z > Bs.z) return !1
+        } else if (Gs = 1 / this.direction.z, Ys = (fs.z - this.origin.z) * Gs, Xs = (Bs.z - this.origin.z) * Gs, Xs === -1 / 0 && (Xs = 1 / 0), Ys > Xs && (rs = Ys, Ys = Xs, Xs = rs), Es = Math.max(Ys, Es), qs = Math.min(Xs, qs), Es > qs) return !1;
         return !0
       }
-      intersectsBox(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.intersectsBoxMinMax(II.minimum, II.maximum, RI)
+      intersectsBox(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.intersectsBoxMinMax(ss.minimum, ss.maximum, ds)
       }
-      intersectsSphere(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const sI = II.center.x - this.origin.x,
-          WI = II.center.y - this.origin.y,
-          QI = II.center.z - this.origin.z,
-          TI = sI * sI + WI * WI + QI * QI,
-          eI = II.radius + RI,
-          gI = eI * eI;
-        if (TI <= gI) return !0;
-        const MI = sI * this.direction.x + WI * this.direction.y + QI * this.direction.z;
-        if (MI < 0) return !1;
-        return TI - MI * MI <= gI
+      intersectsSphere(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const xs = ss.center.x - this.origin.x,
+          fs = ss.center.y - this.origin.y,
+          Bs = ss.center.z - this.origin.z,
+          Gs = xs * xs + fs * fs + Bs * Bs,
+          Ys = ss.radius + ds,
+          Xs = Ys * Ys;
+        if (Gs <= Xs) return !0;
+        const rs = xs * this.direction.x + fs * this.direction.y + Bs * this.direction.z;
+        if (rs < 0) return !1;
+        return Gs - rs * rs <= Xs
       }
-      intersectsTriangle(II, RI, sI) {
-        const WI = AI._TmpVector3[0],
-          TI = AI._TmpVector3[1],
-          gI = AI._TmpVector3[2],
-          MI = AI._TmpVector3[3],
-          OI = AI._TmpVector3[4];
-        RI.subtractToRef(II, WI), sI.subtractToRef(II, TI), QI.n.CrossToRef(this.direction, TI, gI);
-        const lI = QI.n.Dot(WI, gI);
-        if (0 === lI) return null;
-        const cI = 1 / lI;
-        this.origin.subtractToRef(II, MI);
-        const zI = QI.n.Dot(MI, gI) * cI;
-        if (zI < -this.epsilon || zI > 1 + this.epsilon) return null;
-        QI.n.CrossToRef(MI, WI, OI);
-        const JI = QI.n.Dot(this.direction, OI) * cI;
-        if (JI < -this.epsilon || zI + JI > 1 + this.epsilon) return null;
-        const qI = QI.n.Dot(TI, OI) * cI;
-        return qI > this.length || qI < 0 ? null : new eI.e(1 - zI - JI, zI, qI)
+      intersectsTriangle(ss, ds, xs) {
+        const fs = Ns._TmpVector3[0],
+          Gs = Ns._TmpVector3[1],
+          Xs = Ns._TmpVector3[2],
+          rs = Ns._TmpVector3[3],
+          Es = Ns._TmpVector3[4];
+        ds.subtractToRef(ss, fs), xs.subtractToRef(ss, Gs), Bs.o.CrossToRef(this.direction, Gs, Xs);
+        const qs = Bs.o.Dot(fs, Xs);
+        if (0 === qs) return null;
+        const Ks = 1 / qs;
+        this.origin.subtractToRef(ss, rs);
+        const ws = Bs.o.Dot(rs, Xs) * Ks;
+        if (ws < -this.epsilon || ws > 1 + this.epsilon) return null;
+        Bs.o.CrossToRef(rs, fs, Es);
+        const Ls = Bs.o.Dot(this.direction, Es) * Ks;
+        if (Ls < -this.epsilon || ws + Ls > 1 + this.epsilon) return null;
+        const Vs = Bs.o.Dot(Gs, Es) * Ks;
+        return Vs > this.length || Vs < 0 ? null : new Ys.e(1 - ws - Ls, ws, Vs)
       }
-      intersectsPlane(II) {
-        let RI;
-        const sI = QI.n.Dot(II.normal, this.direction);
-        if (Math.abs(sI) < 9.99999997475243e-7) return null;
+      intersectsPlane(ss) {
+        let ds;
+        const xs = Bs.o.Dot(ss.normal, this.direction);
+        if (Math.abs(xs) < 9.99999997475243e-7) return null;
         {
-          const WI = QI.n.Dot(II.normal, this.origin);
-          return RI = (-II.d - WI) / sI, RI < 0 ? RI < -9.99999997475243e-7 ? null : 0 : RI
+          const fs = Bs.o.Dot(ss.normal, this.origin);
+          return ds = (-ss.d - fs) / xs, ds < 0 ? ds < -9.99999997475243e-7 ? null : 0 : ds
         }
       }
-      intersectsAxis(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        switch (II) {
+      intersectsAxis(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        switch (ss) {
           case "y": {
-            const II = (this.origin.y - RI) / this.direction.y;
-            return II > 0 ? null : new QI.n(this.origin.x + this.direction.x * -II, RI, this.origin.z + this.direction.z * -II)
+            const ss = (this.origin.y - ds) / this.direction.y;
+            return ss > 0 ? null : new Bs.o(this.origin.x + this.direction.x * -ss, ds, this.origin.z + this.direction.z * -ss)
           }
           case "x": {
-            const II = (this.origin.x - RI) / this.direction.x;
-            return II > 0 ? null : new QI.n(RI, this.origin.y + this.direction.y * -II, this.origin.z + this.direction.z * -II)
+            const ss = (this.origin.x - ds) / this.direction.x;
+            return ss > 0 ? null : new Bs.o(ds, this.origin.y + this.direction.y * -ss, this.origin.z + this.direction.z * -ss)
           }
           case "z": {
-            const II = (this.origin.z - RI) / this.direction.z;
-            return II > 0 ? null : new QI.n(this.origin.x + this.direction.x * -II, this.origin.y + this.direction.y * -II, RI)
+            const ss = (this.origin.z - ds) / this.direction.z;
+            return ss > 0 ? null : new Bs.o(this.origin.x + this.direction.x * -ss, this.origin.y + this.direction.y * -ss, ds)
           }
           default:
             return null
         }
       }
-      jOI(II, RI, sI) {
-        let WI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          TI = arguments.length > 4 ? arguments[4] : void 0,
-          eI = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const gI = QI.i.Matrix[0];
-        return II.getWorldMatrix().invertToRef(gI), this._tmpRay ? AI.TransformToRef(this, gI, this._tmpRay) : this._tmpRay = AI.Transform(this, gI), II.intersects(this._tmpRay, RI, sI, WI, TI, eI)
+      qEs(ss, ds, xs) {
+        let fs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          Gs = arguments.length > 4 ? arguments[4] : void 0,
+          Ys = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        const Xs = Bs.k.Matrix[0];
+        return ss.getWorldMatrix().invertToRef(Xs), this._tmpRay ? Ns.TransformToRef(this, Xs, this._tmpRay) : this._tmpRay = Ns.Transform(this, Xs), ss.intersects(this._tmpRay, ds, xs, fs, Gs, Ys)
       }
-      intersectsMeshes(II, RI, sI) {
-        sI ? sI.length = 0 : sI = [];
-        for (let WI = 0; WI < II.length; WI++) {
-          const QI = this.jOI(II[WI], RI);
-          QI.hit && sI.push(QI)
+      intersectsMeshes(ss, ds, xs) {
+        xs ? xs.length = 0 : xs = [];
+        for (let fs = 0; fs < ss.length; fs++) {
+          const Bs = this.qEs(ss[fs], ds);
+          Bs.hit && xs.push(Bs)
         }
-        return sI.sort(this._comparePickingInfo), sI
+        return xs.sort(this._comparePickingInfo), xs
       }
-      _comparePickingInfo(II, RI) {
-        return II.distance < RI.distance ? -1 : II.distance > RI.distance ? 1 : 0
+      _comparePickingInfo(ss, ds) {
+        return ss.distance < ds.distance ? -1 : ss.distance > ds.distance ? 1 : 0
       }
-      intersectionSegment(II, RI, sI) {
-        const WI = this.origin,
-          TI = QI.i.VJ[0],
-          eI = QI.i.VJ[1],
-          gI = QI.i.VJ[2],
-          MI = QI.i.VJ[3];
-        RI.subtractToRef(II, TI), this.direction.scaleToRef(AI._Rayl, gI), WI.addToRef(gI, eI), II.subtractToRef(WI, MI);
-        const OI = QI.n.Dot(TI, TI),
-          lI = QI.n.Dot(TI, gI),
-          cI = QI.n.Dot(gI, gI),
-          zI = QI.n.Dot(TI, MI),
-          JI = QI.n.Dot(gI, MI),
-          qI = OI * cI - lI * lI;
-        let XI, wI, EI = qI,
-          kI = qI;
-        qI < AI._Smallnum ? (XI = 0, EI = 1, wI = JI, kI = cI) : (XI = lI * JI - cI * zI, wI = OI * JI - lI * zI, XI < 0 ? (XI = 0, wI = JI, kI = cI) : XI > EI && (XI = EI, wI = JI + lI, kI = cI)), wI < 0 ? (wI = 0, -zI < 0 ? XI = 0 : -zI > OI ? XI = EI : (XI = -zI, EI = OI)) : wI > kI && (wI = kI, -zI + lI < 0 ? XI = 0 : -zI + lI > OI ? XI = EI : (XI = -zI + lI, EI = OI));
-        const bI = Math.abs(XI) < AI._Smallnum ? 0 : XI / EI,
-          xI = Math.abs(wI) < AI._Smallnum ? 0 : wI / kI,
-          SI = QI.i.VJ[4];
-        gI.scaleToRef(xI, SI);
-        const HI = QI.i.VJ[5];
-        TI.scaleToRef(bI, HI), HI.addInPlace(MI);
-        const pI = QI.i.VJ[6];
-        HI.subtractToRef(SI, pI);
-        return xI > 0 && xI <= this.length && pI.lengthSquared() < sI * sI ? HI.length() : -1
+      intersectionSegment(ss, ds, xs) {
+        const fs = this.origin,
+          Gs = Bs.k.kK[0],
+          Ys = Bs.k.kK[1],
+          Xs = Bs.k.kK[2],
+          rs = Bs.k.kK[3];
+        ds.subtractToRef(ss, Gs), this.direction.scaleToRef(Ns._Rayl, Xs), fs.addToRef(Xs, Ys), ss.subtractToRef(fs, rs);
+        const Es = Bs.o.Dot(Gs, Gs),
+          qs = Bs.o.Dot(Gs, Xs),
+          Ks = Bs.o.Dot(Xs, Xs),
+          ws = Bs.o.Dot(Gs, rs),
+          Ls = Bs.o.Dot(Xs, rs),
+          Vs = Es * Ks - qs * qs;
+        let Fs, is, Os = Vs,
+          ps = Vs;
+        Vs < Ns._Smallnum ? (Fs = 0, Os = 1, is = Ls, ps = Ks) : (Fs = qs * Ls - Ks * ws, is = Es * Ls - qs * ws, Fs < 0 ? (Fs = 0, is = Ls, ps = Ks) : Fs > Os && (Fs = Os, is = Ls + qs, ps = Ks)), is < 0 ? (is = 0, -ws < 0 ? Fs = 0 : -ws > Es ? Fs = Os : (Fs = -ws, Os = Es)) : is > ps && (is = ps, -ws + qs < 0 ? Fs = 0 : -ws + qs > Es ? Fs = Os : (Fs = -ws + qs, Os = Es));
+        const us = Math.abs(Fs) < Ns._Smallnum ? 0 : Fs / Os,
+          gs = Math.abs(is) < Ns._Smallnum ? 0 : is / ps,
+          es = Bs.k.kK[4];
+        Xs.scaleToRef(gs, es);
+        const Rs = Bs.k.kK[5];
+        Gs.scaleToRef(us, Rs), Rs.addInPlace(rs);
+        const Ss = Bs.k.kK[6];
+        Rs.subtractToRef(es, Ss);
+        return gs > 0 && gs <= this.length && Ss.lengthSquared() < xs * xs ? Rs.length() : -1
       }
-      update(II, RI, sI, WI, TI, eI, gI) {
+      update(ss, ds, xs, fs, Gs, Ys, Xs) {
         if (arguments.length > 7 && void 0 !== arguments[7] && arguments[7]) {
-          AI._RayDistant || (AI._RayDistant = AI.Zero()), AI._RayDistant.unprojectRayToRef(II, RI, sI, WI, QI.c.IdentityReadOnly, eI, gI);
-          const MI = QI.i.Matrix[0];
-          TI.invertToRef(MI), AI.TransformToRef(AI._RayDistant, MI, this)
-        } else this.unprojectRayToRef(II, RI, sI, WI, TI, eI, gI);
+          Ns._RayDistant || (Ns._RayDistant = Ns.Zero()), Ns._RayDistant.unprojectRayToRef(ss, ds, xs, fs, Bs.d.IdentityReadOnly, Ys, Xs);
+          const rs = Bs.k.Matrix[0];
+          Gs.invertToRef(rs), Ns.TransformToRef(Ns._RayDistant, rs, this)
+        } else this.unprojectRayToRef(ss, ds, xs, fs, Gs, Ys, Xs);
         return this
       }
       static Zero() {
-        return new AI(QI.n.Zero(), QI.n.Zero())
+        return new Ns(Bs.o.Zero(), Bs.o.Zero())
       }
-      static CreateNew(II, RI, sI, WI, QI, TI, eI) {
-        return AI.Zero().update(II, RI, sI, WI, QI, TI, eI)
+      static CreateNew(ss, ds, xs, fs, Bs, Gs, Ys) {
+        return Ns.Zero().update(ss, ds, xs, fs, Bs, Gs, Ys)
       }
-      static CreateNewFromTo(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : QI.c.IdentityReadOnly;
-        const WI = new AI(new QI.n(0, 0, 0), new QI.n(0, 0, 0));
-        return AI.CreateFromToToRef(II, RI, WI, sI)
+      static CreateNewFromTo(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Bs.d.IdentityReadOnly;
+        const fs = new Ns(new Bs.o(0, 0, 0), new Bs.o(0, 0, 0));
+        return Ns.CreateFromToToRef(ss, ds, fs, xs)
       }
-      static CreateFromToToRef(II, RI, sI) {
-        let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : QI.c.IdentityReadOnly;
-        sI.origin.VV(II);
-        const TI = RI.subtractToRef(II, sI.direction),
-          eI = Math.sqrt(TI.x * TI.x + TI.y * TI.y + TI.z * TI.z);
-        return sI.length = eI, sI.direction.normalize(), AI.TransformToRef(sI, WI, sI)
+      static CreateFromToToRef(ss, ds, xs) {
+        let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Bs.d.IdentityReadOnly;
+        xs.origin.Xk(ss);
+        const Gs = ds.subtractToRef(ss, xs.direction),
+          Ys = Math.sqrt(Gs.x * Gs.x + Gs.y * Gs.y + Gs.z * Gs.z);
+        return xs.length = Ys, xs.direction.normalize(), Ns.TransformToRef(xs, fs, xs)
       }
-      static Transform(II, RI) {
-        const sI = new AI(new QI.n(0, 0, 0), new QI.n(0, 0, 0));
-        return AI.TransformToRef(II, RI, sI), sI
+      static Transform(ss, ds) {
+        const xs = new Ns(new Bs.o(0, 0, 0), new Bs.o(0, 0, 0));
+        return Ns.TransformToRef(ss, ds, xs), xs
       }
-      static TransformToRef(II, RI, sI) {
-        QI.n.TransformCoordinatesToRef(II.origin, RI, sI.origin), QI.n.TransformNormalToRef(II.direction, RI, sI.direction), sI.length = II.length, sI.epsilon = II.epsilon;
-        const WI = sI.direction,
-          TI = WI.length();
-        if (0 !== TI && 1 !== TI) {
-          const II = 1 / TI;
-          WI.x *= II, WI.y *= II, WI.z *= II, sI.length *= TI
+      static TransformToRef(ss, ds, xs) {
+        Bs.o.TransformCoordinatesToRef(ss.origin, ds, xs.origin), Bs.o.TransformNormalToRef(ss.direction, ds, xs.direction), xs.length = ss.length, xs.epsilon = ss.epsilon;
+        const fs = xs.direction,
+          Gs = fs.length();
+        if (0 !== Gs && 1 !== Gs) {
+          const ss = 1 / Gs;
+          fs.x *= ss, fs.y *= ss, fs.z *= ss, xs.length *= Gs
         }
-        return sI
+        return xs
       }
-      unprojectRayToRef(II, RI, sI, WI, TI, eI, gI) {
-        const OI = QI.i.Matrix[0];
-        TI.multiplyToRef(eI, OI), OI.multiplyToRef(gI, OI), OI.invert();
-        const lI = MI.e.LastCreatedEngine,
-          AI = QI.i.VJ[0];
-        AI.x = II / sI * 2 - 1, AI.y = -(RI / WI * 2 - 1), AI.z = lI?.OeI ? 1 : lI?.isNDCHalfZRange ? 0 : -1;
-        const cI = QI.i.VJ[1].GsI(AI.x, AI.y, 1 - 1e-8),
-          zI = QI.i.VJ[2],
-          JI = QI.i.VJ[3];
-        QI.n.TransformCoordinatesToRef(AI, OI, zI), QI.n.TransformCoordinatesToRef(cI, OI, JI), this.origin.VV(zI), JI.subtractToRef(zI, this.direction), this.direction.normalize()
+      unprojectRayToRef(ss, ds, xs, fs, Gs, Ys, Xs) {
+        const Es = Bs.k.Matrix[0];
+        Gs.multiplyToRef(Ys, Es), Es.multiplyToRef(Xs, Es), Es.invert();
+        const qs = rs.c.LastCreatedEngine,
+          Ns = Bs.k.kK[0];
+        Ns.x = ss / xs * 2 - 1, Ns.y = -(ds / fs * 2 - 1), Ns.z = qs?.bGs ? 1 : qs?.isNDCHalfZRange ? 0 : -1;
+        const Ks = Bs.k.kK[1].Bfs(Ns.x, Ns.y, 1 - 1e-8),
+          ws = Bs.k.kK[2],
+          Ls = Bs.k.kK[3];
+        Bs.o.TransformCoordinatesToRef(Ns, Es, ws), Bs.o.TransformCoordinatesToRef(Ks, Es, Ls), this.origin.Xk(ws), Ls.subtractToRef(ws, this.direction), this.direction.normalize()
       }
     }
 
-    function cI(II, RI, sI, WI, QI) {
-      let TI = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const eI = AI.Zero();
-      return zI(II, RI, sI, WI, eI, QI, TI), eI
+    function Ks(ss, ds, xs, fs, Bs) {
+      let Gs = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const Ys = Ns.Zero();
+      return ws(ss, ds, xs, fs, Ys, Bs, Gs), Ys
     }
 
-    function zI(II, RI, sI, WI, TI, eI) {
-      let gI = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        MI = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-      const OI = II.iJ();
-      if (!eI && !(eI = II.activeCamera) && !(eI = II.cameraToUseForPointers)) return II;
-      const lI = eI.viewport,
-        AI = OI.getRenderHeight(),
+    function ws(ss, ds, xs, fs, Gs, Ys) {
+      let Xs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        rs = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+      const Es = ss.IK();
+      if (!Ys && !(Ys = ss.activeCamera) && !(Ys = ss.cameraToUseForPointers)) return ss;
+      const qs = Ys.viewport,
+        Ns = Es.getRenderHeight(),
         {
-          x: cI,
-          y: zI,
-          width: JI,
-          height: qI
-        } = lI.toGlobal(OI.getRenderWidth(), AI),
-        XI = 1 / OI.getHardwareScalingLevel();
-      return RI = RI * XI - cI, sI = sI * XI - (AI - zI - qI), TI.update(RI, sI, JI, qI, WI || QI.c.IdentityReadOnly, gI ? QI.c.IdentityReadOnly : eI.getViewMatrix(), eI.getProjectionMatrix(), MI), II
+          x: Ks,
+          y: ws,
+          width: Ls,
+          height: Vs
+        } = qs.toGlobal(Es.getRenderWidth(), Ns),
+        Fs = 1 / Es.getHardwareScalingLevel();
+      return ds = ds * Fs - Ks, xs = xs * Fs - (Ns - ws - Vs), Gs.update(ds, xs, Ls, Vs, fs || Bs.d.IdentityReadOnly, Xs ? Bs.d.IdentityReadOnly : Ys.getViewMatrix(), Ys.getProjectionMatrix(), rs), ss
     }
 
-    function JI(II, RI, sI, WI) {
-      const QI = AI.Zero();
-      return qI(II, RI, sI, QI, WI), QI
+    function Ls(ss, ds, xs, fs) {
+      const Bs = Ns.Zero();
+      return Vs(ss, ds, xs, Bs, fs), Bs
     }
 
-    function qI(II, RI, sI, WI, TI) {
-      if (!gI.c) return II;
-      const eI = II.iJ();
-      if (!TI && !(TI = II.activeCamera) && !(TI = II.cameraToUseForPointers)) throw new Error("Active camera not set");
-      const MI = TI.viewport,
-        OI = eI.getRenderHeight(),
+    function Vs(ss, ds, xs, fs, Gs) {
+      if (!Xs.c) return ss;
+      const Ys = ss.IK();
+      if (!Gs && !(Gs = ss.activeCamera) && !(Gs = ss.cameraToUseForPointers)) throw new Error("Active camera not set");
+      const rs = Gs.viewport,
+        Es = Ys.getRenderHeight(),
         {
-          x: lI,
-          y: AI,
-          width: cI,
-          height: zI
-        } = MI.toGlobal(eI.getRenderWidth(), OI),
-        JI = QI.c.Identity(),
-        qI = 1 / eI.getHardwareScalingLevel();
-      return RI = RI * qI - lI, sI = sI * qI - (OI - AI - zI), WI.update(RI, sI, cI, zI, JI, JI, TI.getProjectionMatrix()), II
+          x: qs,
+          y: Ns,
+          width: Ks,
+          height: ws
+        } = rs.toGlobal(Ys.getRenderWidth(), Es),
+        Ls = Bs.d.Identity(),
+        Vs = 1 / Ys.getHardwareScalingLevel();
+      return ds = ds * Vs - qs, xs = xs * Vs - (Es - Ns - ws), fs.update(ds, xs, Ks, ws, Ls, Ls, Gs.getProjectionMatrix()), ss
     }
 
-    function XI(II, RI, sI, WI, QI, TI, eI, gI) {
-      return wI(II, sI, WI, RI(WI, sI.enableDistantPicking), QI, TI, eI, gI)
+    function Fs(ss, ds, xs, fs, Bs, Gs, Ys, Xs) {
+      return is(ss, xs, fs, ds(fs, xs.enableDistantPicking), Bs, Gs, Ys, Xs)
     }
 
-    function wI(II, RI, sI, WI, QI, TI, eI, gI) {
-      const MI = RI.intersects(WI, QI, eI, TI, sI, gI);
-      return MI && MI.hit ? !QI && null != II && MI.distance >= II.distance ? null : MI : null
+    function is(ss, ds, xs, fs, Bs, Gs, Ys, Xs) {
+      const rs = ds.intersects(fs, Bs, Ys, Gs, xs, Xs);
+      return rs && rs.hit ? !Bs && null != ss && rs.distance >= ss.distance ? null : rs : null
     }
 
-    function EI(II, RI) {
-      return "InstancedLinesMesh" === II || "LinesMesh" === II ? RI.intersectionThreshold : 0
+    function Os(ss, ds) {
+      return "InstancedLinesMesh" === ss || "LinesMesh" === ss ? ds.intersectionThreshold : 0
     }
 
-    function kI(II) {
-      const RI = II.getClassName();
-      if ("GreasedLineMesh" === RI) return {
+    function ps(ss) {
+      const ds = ss.getClassName();
+      if ("GreasedLineMesh" === ds) return {
         rawBoundingInfo: null,
         intersectionThreshold: 0
       };
-      const sI = II.rawBoundingInfo;
+      const xs = ss.rawBoundingInfo;
       return {
-        rawBoundingInfo: sI,
-        intersectionThreshold: sI ? EI(RI, II) : 0
+        rawBoundingInfo: xs,
+        intersectionThreshold: xs ? Os(ds, ss) : 0
       }
     }
 
-    function bI(II, RI, sI, WI, QI) {
-      const TI = II(sI, RI.enableDistantPicking);
-      return TI.intersectsSphere(WI.zOI, QI) && TI.intersectsBox(WI.boundingBox, QI) ? TI : null
+    function us(ss, ds, xs, fs, Bs) {
+      const Gs = ss(xs, ds.enableDistantPicking);
+      return Gs.intersectsSphere(fs.Irs, Bs) && Gs.intersectsBox(fs.boundingBox, Bs) ? Gs : null
     }
 
-    function xI(II, RI, sI, WI, TI, eI) {
-      let MI = null;
-      const OI = !!(II.activeCameras && II.activeCameras.length > 1 && II.cameraToUseForPointers !== II.activeCamera),
-        AI = II.cameraToUseForPointers || II.activeCamera,
-        cI = lI.internalPickerForMesh || XI,
-        zI = cI === XI;
-      for (let gI = 0; gI < II.meshes.length; gI++) {
-        const lI = II.meshes[gI];
-        if (sI) {
-          if (!sI(lI, -1)) continue
-        } else if (!lI.isEnabled() || !lI.isVisible || !lI.uq) continue;
-        const JI = OI && lI.isWorldMatrixCameraDependent(),
-          qI = lI.computeWorldMatrix(JI, AI);
-        if (lI.hasThinInstances && lI.xQI) {
-          const II = cI(MI, RI, lI, qI, !0, !0, eI);
-          if (II) {
-            if (TI) return II;
+    function gs(ss, ds, xs, fs, Gs, Ys) {
+      let rs = null;
+      const Es = !!(ss.activeCameras && ss.activeCameras.length > 1 && ss.cameraToUseForPointers !== ss.activeCamera),
+        Ns = ss.cameraToUseForPointers || ss.activeCamera,
+        Ks = qs.internalPickerForMesh || Fs,
+        ws = Ks === Fs;
+      for (let Xs = 0; Xs < ss.meshes.length; Xs++) {
+        const qs = ss.meshes[Xs];
+        if (xs) {
+          if (!xs(qs, -1)) continue
+        } else if (!qs.isEnabled() || !qs.isVisible || !qs.jL) continue;
+        const Ls = Es && qs.isWorldMatrixCameraDependent(),
+          Vs = qs.computeWorldMatrix(Ls, Ns);
+        if (qs.hasThinInstances && qs.zJs) {
+          const ss = Ks(rs, ds, qs, Vs, !0, !0, Ys);
+          if (ss) {
+            if (Gs) return ss;
             const {
-              rawBoundingInfo: gI,
-              intersectionThreshold: OI
-            } = kI(lI), AI = lI._thinInstanceDataStorage.matrixData;
-            if (AI) {
-              const II = QI.i.Matrix[0],
-                JI = QI.i.Matrix[1],
-                XI = Math.min(lI.SsI, AI.length >> 4);
-              for (let EI = 0; EI < XI; EI++) {
-                if (sI && !sI(lI, EI)) continue;
-                QI.c.FromArrayToRef(AI, EI << 4, II), II.multiplyToRef(qI, JI);
-                const XI = zI && gI ? bI(RI, lI, JI, gI, OI) : null;
-                if (zI && gI && !XI) continue;
-                const kI = zI && XI ? wI(MI, lI, JI, XI, WI, TI, eI, !0) : cI(MI, RI, lI, JI, WI, TI, eI, !0);
-                if (kI && (MI = kI, MI.thinInstanceIndex = EI, WI)) return MI
+              rawBoundingInfo: Xs,
+              intersectionThreshold: Es
+            } = ps(qs), Ns = qs._thinInstanceDataStorage.matrixData;
+            if (Ns) {
+              const ss = Bs.k.Matrix[0],
+                Ls = Bs.k.Matrix[1],
+                Fs = Math.min(qs.Axs, Ns.length >> 4);
+              for (let Os = 0; Os < Fs; Os++) {
+                if (xs && !xs(qs, Os)) continue;
+                Bs.d.FromArrayToRef(Ns, Os << 4, ss), ss.multiplyToRef(Vs, Ls);
+                const Fs = ws && Xs ? us(ds, qs, Ls, Xs, Es) : null;
+                if (ws && Xs && !Fs) continue;
+                const ps = ws && Fs ? is(rs, qs, Ls, Fs, fs, Gs, Ys, !0) : Ks(rs, ds, qs, Ls, fs, Gs, Ys, !0);
+                if (ps && (rs = ps, rs.thinInstanceIndex = Os, fs)) return rs
               }
             }
           }
         } else {
-          const II = cI(MI, RI, lI, qI, WI, TI, eI);
-          if (II && (MI = II, WI)) return MI
+          const ss = Ks(rs, ds, qs, Vs, fs, Gs, Ys);
+          if (ss && (rs = ss, fs)) return rs
         }
       }
-      return MI || new gI.c
+      return rs || new Xs.c
     }
 
-    function SI(II, RI, sI, WI) {
-      if (!gI.c) return null;
-      const TI = [],
-        eI = !!(II.activeCameras && II.activeCameras.length > 1 && II.cameraToUseForPointers !== II.activeCamera),
-        MI = II.cameraToUseForPointers || II.activeCamera,
-        OI = lI.internalPickerForMesh || XI,
-        AI = OI === XI;
-      for (let gI = 0; gI < II.meshes.length; gI++) {
-        const lI = II.meshes[gI];
-        if (sI) {
-          if (!sI(lI, -1)) continue
-        } else if (!lI.isEnabled() || !lI.isVisible || !lI.uq) continue;
-        const cI = eI && lI.isWorldMatrixCameraDependent(),
-          zI = lI.computeWorldMatrix(cI, MI);
-        if (lI.hasThinInstances && lI.xQI) {
-          if (OI(null, RI, lI, zI, !0, !0, WI)) {
+    function es(ss, ds, xs, fs) {
+      if (!Xs.c) return null;
+      const Gs = [],
+        Ys = !!(ss.activeCameras && ss.activeCameras.length > 1 && ss.cameraToUseForPointers !== ss.activeCamera),
+        rs = ss.cameraToUseForPointers || ss.activeCamera,
+        Es = qs.internalPickerForMesh || Fs,
+        Ns = Es === Fs;
+      for (let Xs = 0; Xs < ss.meshes.length; Xs++) {
+        const qs = ss.meshes[Xs];
+        if (xs) {
+          if (!xs(qs, -1)) continue
+        } else if (!qs.isEnabled() || !qs.isVisible || !qs.jL) continue;
+        const Ks = Ys && qs.isWorldMatrixCameraDependent(),
+          ws = qs.computeWorldMatrix(Ks, rs);
+        if (qs.hasThinInstances && qs.zJs) {
+          if (Es(null, ds, qs, ws, !0, !0, fs)) {
             const {
-              rawBoundingInfo: II,
-              intersectionThreshold: eI
-            } = kI(lI), gI = lI._thinInstanceDataStorage.matrixData;
-            if (gI) {
-              const MI = QI.i.Matrix[0],
-                cI = QI.i.Matrix[1],
-                JI = Math.min(lI.SsI, gI.length >> 4);
-              for (let qI = 0; qI < JI; qI++) {
-                if (sI && !sI(lI, qI)) continue;
-                QI.c.FromArrayToRef(gI, qI << 4, MI), MI.multiplyToRef(zI, cI);
-                const JI = AI && II ? bI(RI, lI, cI, II, eI) : null;
-                if (AI && II && !JI) continue;
-                const XI = AI && JI ? wI(null, lI, cI, JI, !1, !1, WI, !0) : OI(null, RI, lI, cI, !1, !1, WI, !0);
-                XI && (XI.thinInstanceIndex = qI, TI.push(XI))
+              rawBoundingInfo: ss,
+              intersectionThreshold: Ys
+            } = ps(qs), Xs = qs._thinInstanceDataStorage.matrixData;
+            if (Xs) {
+              const rs = Bs.k.Matrix[0],
+                Ks = Bs.k.Matrix[1],
+                Ls = Math.min(qs.Axs, Xs.length >> 4);
+              for (let Vs = 0; Vs < Ls; Vs++) {
+                if (xs && !xs(qs, Vs)) continue;
+                Bs.d.FromArrayToRef(Xs, Vs << 4, rs), rs.multiplyToRef(ws, Ks);
+                const Ls = Ns && ss ? us(ds, qs, Ks, ss, Ys) : null;
+                if (Ns && ss && !Ls) continue;
+                const Fs = Ns && Ls ? is(null, qs, Ks, Ls, !1, !1, fs, !0) : Es(null, ds, qs, Ks, !1, !1, fs, !0);
+                Fs && (Fs.thinInstanceIndex = Vs, Gs.push(Fs))
               }
             }
           }
         } else {
-          const II = OI(null, RI, lI, zI, !1, !1, WI);
-          II && TI.push(II)
+          const ss = Es(null, ds, qs, ws, !1, !1, fs);
+          ss && Gs.push(ss)
         }
       }
-      return TI
+      return Gs
     }
 
-    function HI(II, RI, sI, WI, TI, eI) {
-      if (!gI.c) return null;
-      const MI = xI(II, (WI => (II._tempPickingRay || (II._tempPickingRay = AI.Zero()), zI(II, RI, sI, WI, II._tempPickingRay, eI || null), II._tempPickingRay)), WI, TI, !0);
-      return MI && (MI.ray = cI(II, RI, sI, QI.c.Identity(), eI || null)), MI
+    function Rs(ss, ds, xs, fs, Gs, Ys) {
+      if (!Xs.c) return null;
+      const rs = gs(ss, (fs => (ss._tempPickingRay || (ss._tempPickingRay = Ns.Zero()), ws(ss, ds, xs, fs, ss._tempPickingRay, Ys || null), ss._tempPickingRay)), fs, Gs, !0);
+      return rs && (rs.ray = Ks(ss, ds, xs, Bs.d.Identity(), Ys || null)), rs
     }
 
-    function pI(II, RI, sI, WI, TI, eI, gI) {
-      const MI = xI(II, ((WI, QI) => (II._tempPickingRay || (II._tempPickingRay = AI.Zero()), zI(II, RI, sI, WI, II._tempPickingRay, eI || null, !1, QI), II._tempPickingRay)), WI, TI, !1, gI);
-      return MI && (MI.ray = cI(II, RI, sI, QI.c.Identity(), eI || null)), MI
+    function Ss(ss, ds, xs, fs, Gs, Ys, Xs) {
+      const rs = gs(ss, ((fs, Bs) => (ss._tempPickingRay || (ss._tempPickingRay = Ns.Zero()), ws(ss, ds, xs, fs, ss._tempPickingRay, Ys || null, !1, Bs), ss._tempPickingRay)), fs, Gs, !1, Xs);
+      return rs && (rs.ray = Ks(ss, ds, xs, Bs.d.Identity(), Ys || null)), rs
     }
 
-    function vI(II, RI, sI, WI, TI) {
-      const eI = xI(II, (sI => (II._pickWithRayInverseMatrix || (II._pickWithRayInverseMatrix = QI.c.Identity()), sI.invertToRef(II._pickWithRayInverseMatrix), II._cachedRayForTransform || (II._cachedRayForTransform = AI.Zero()), AI.TransformToRef(RI, II._pickWithRayInverseMatrix, II._cachedRayForTransform), II._cachedRayForTransform)), sI, WI, !1, TI);
-      return eI && (eI.ray = RI), eI
+    function bs(ss, ds, xs, fs, Gs) {
+      const Ys = gs(ss, (xs => (ss._pickWithRayInverseMatrix || (ss._pickWithRayInverseMatrix = Bs.d.Identity()), xs.invertToRef(ss._pickWithRayInverseMatrix), ss._cachedRayForTransform || (ss._cachedRayForTransform = Ns.Zero()), Ns.TransformToRef(ds, ss._pickWithRayInverseMatrix, ss._cachedRayForTransform), ss._cachedRayForTransform)), xs, fs, !1, Gs);
+      return Ys && (Ys.ray = ds), Ys
     }
 
-    function KI(II, RI, sI, WI, QI, TI) {
-      return SI(II, (WI => cI(II, RI, sI, WI, QI || null)), WI, TI)
+    function Ws(ss, ds, xs, fs, Bs, Gs) {
+      return es(ss, (fs => Ks(ss, ds, xs, fs, Bs || null)), fs, Gs)
     }
 
-    function rI(II, RI, sI, WI) {
-      return SI(II, (sI => (II._pickWithRayInverseMatrix || (II._pickWithRayInverseMatrix = QI.c.Identity()), sI.invertToRef(II._pickWithRayInverseMatrix), II._cachedRayForTransform || (II._cachedRayForTransform = AI.Zero()), AI.TransformToRef(RI, II._pickWithRayInverseMatrix, II._cachedRayForTransform), II._cachedRayForTransform)), sI, WI)
+    function cs(ss, ds, xs, fs) {
+      return es(ss, (xs => (ss._pickWithRayInverseMatrix || (ss._pickWithRayInverseMatrix = Bs.d.Identity()), xs.invertToRef(ss._pickWithRayInverseMatrix), ss._cachedRayForTransform || (ss._cachedRayForTransform = Ns.Zero()), Ns.TransformToRef(ds, ss._pickWithRayInverseMatrix, ss._cachedRayForTransform), ss._cachedRayForTransform)), xs, fs)
     }
 
-    function dI(II, RI) {
-      let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100,
-        WI = arguments.length > 3 ? arguments[3] : void 0,
-        TI = arguments.length > 4 ? arguments[4] : void 0;
-      WI || (WI = II.getWorldMatrix()), RI.length = sI, TI ? RI.origin.VV(TI) : RI.origin.VV(II.position);
-      const eI = QI.i.VJ[2];
-      eI.set(0, 0, II._scene.useRightHandedSystem ? -1 : 1);
-      const gI = QI.i.VJ[3];
-      return QI.n.TransformNormalToRef(eI, WI, gI), QI.n.NormalizeToRef(gI, RI.direction), RI
+    function Hs(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100,
+        fs = arguments.length > 3 ? arguments[3] : void 0,
+        Gs = arguments.length > 4 ? arguments[4] : void 0;
+      fs || (fs = ss.getWorldMatrix()), ds.length = xs, Gs ? ds.origin.Xk(Gs) : ds.origin.Xk(ss.position);
+      const Ys = Bs.k.kK[2];
+      Ys.set(0, 0, ss._scene.useRightHandedSystem ? -1 : 1);
+      const Xs = Bs.k.kK[3];
+      return Bs.o.TransformNormalToRef(Ys, fs, Xs), Bs.o.NormalizeToRef(Xs, ds.direction), ds
     }
 
-    function jI(II, RI) {
-      RI && (RI.prototype.getForwardRay = function() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 100,
-          RI = arguments.length > 1 ? arguments[1] : void 0,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        return dI(this, new AI(QI.n.Zero(), QI.n.Zero(), II), II, RI, sI)
-      }, RI.prototype.getForwardRayToRef = function(II) {
-        return dI(this, II, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100, arguments.length > 2 ? arguments[2] : void 0, arguments.length > 3 ? arguments[3] : void 0)
-      }), II && (OI.d._IsPickingAvailable = !0, II.prototype.createPickingRay = function(II, RI, sI, WI) {
-        return cI(this, II, RI, sI, WI, arguments.length > 4 && void 0 !== arguments[4] && arguments[4])
+    function vs(ss, ds) {
+      ds && (ds.prototype.getForwardRay = function() {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 100,
+          ds = arguments.length > 1 ? arguments[1] : void 0,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        return Hs(this, new Ns(Bs.o.Zero(), Bs.o.Zero(), ss), ss, ds, xs)
+      }, ds.prototype.getForwardRayToRef = function(ss) {
+        return Hs(this, ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100, arguments.length > 2 ? arguments[2] : void 0, arguments.length > 3 ? arguments[3] : void 0)
+      }), ss && (Es.d._IsPickingAvailable = !0, ss.prototype.createPickingRay = function(ss, ds, xs, fs) {
+        return Ks(this, ss, ds, xs, fs, arguments.length > 4 && void 0 !== arguments[4] && arguments[4])
       })
     }
-    AI._TmpVector3 = (0, TI.c)(6, QI.n.Zero), AI._RayDistant = AI.Zero(), AI._Smallnum = 1e-8, AI._Rayl = 1e9
+    Ns._TmpVector3 = (0, Gs.c)(6, Bs.o.Zero), Ns._RayDistant = Ns.Zero(), Ns._Smallnum = 1e-8, Ns._Rayl = 1e9
   },
-  56458: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => TI.A
+  56455: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs.z
     });
-    var WI = sI(43714),
-      QI = sI(43853),
-      TI = sI(56462);
-    let eI = !1;
-    eI || (eI = !0, (0, TI.e)(WI.g, QI.d), WI.g.prototype.createPickingRayToRef = function(II, RI, sI, WI, QI) {
-      let eI = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        gI = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      return (0, TI.i)(this, II, RI, sI, WI, QI, eI, gI)
-    }, WI.g.prototype.createPickingRayInCameraSpace = function(II, RI, sI) {
-      return (0, TI.g)(this, II, RI, sI)
-    }, WI.g.prototype.createPickingRayInCameraSpaceToRef = function(II, RI, sI, WI) {
-      return (0, TI.f)(this, II, RI, sI, WI)
-    }, WI.g.prototype.pickWithBoundingInfo = function(II, RI, sI, WI, QI) {
-      return (0, TI.r)(this, II, RI, sI, WI, QI)
-    }, WI.g.prototype.qz = function(II, RI, sI, WI, QI, eI) {
-      let gI = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      return (0, TI.x)(this, II, RI, sI, WI, QI, eI, gI)
-    }, WI.g.prototype.pickWithRay = function(II, RI, sI, WI) {
-      return (0, TI.v)(this, II, RI, sI, WI)
-    }, WI.g.prototype.multiPick = function(II, RI, sI, WI, QI) {
-      return (0, TI.q)(this, II, RI, sI, WI, QI)
-    }, WI.g.prototype.multiPickWithRay = function(II, RI, sI) {
-      return (0, TI.m)(this, II, RI, sI)
+    var fs = xs(43818),
+      Bs = xs(43928),
+      Gs = xs(56462);
+    let Ys = !1;
+    Ys || (Ys = !0, (0, Gs.d)(fs.h, Bs.b), fs.h.prototype.createPickingRayToRef = function(ss, ds, xs, fs, Bs) {
+      let Ys = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        Xs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      return (0, Gs.j)(this, ss, ds, xs, fs, Bs, Ys, Xs)
+    }, fs.h.prototype.createPickingRayInCameraSpace = function(ss, ds, xs) {
+      return (0, Gs.f)(this, ss, ds, xs)
+    }, fs.h.prototype.createPickingRayInCameraSpaceToRef = function(ss, ds, xs, fs) {
+      return (0, Gs.e)(this, ss, ds, xs, fs)
+    }, fs.h.prototype.pickWithBoundingInfo = function(ss, ds, xs, fs, Bs) {
+      return (0, Gs.u)(this, ss, ds, xs, fs, Bs)
+    }, fs.h.prototype.RN = function(ss, ds, xs, fs, Bs, Ys) {
+      let Xs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      return (0, Gs.y)(this, ss, ds, xs, fs, Bs, Ys, Xs)
+    }, fs.h.prototype.pickWithRay = function(ss, ds, xs, fs) {
+      return (0, Gs.v)(this, ss, ds, xs, fs)
+    }, fs.h.prototype.multiPick = function(ss, ds, xs, fs, Bs) {
+      return (0, Gs.r)(this, ss, ds, xs, fs, Bs)
+    }, fs.h.prototype.multiPickWithRay = function(ss, ds, xs) {
+      return (0, Gs.n)(this, ss, ds, xs)
     })
   },
-  56465: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => lI
+  56470: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => qs
     });
-    var WI = sI(43623),
-      QI = sI(43626),
-      TI = sI(40244),
-      eI = sI(43897),
-      gI = sI(56468),
-      MI = sI(43859),
-      OI = sI(40277);
-    let lI = (() => {
-        var II;
-        let RI, sI, MI, OI, lI, AI, cI, zI, JI = gI.d,
-          qI = [],
-          XI = [],
-          wI = [],
-          EI = [],
-          kI = [],
-          bI = [],
-          xI = [],
-          SI = [],
-          HI = [],
-          pI = [],
-          vI = [],
-          KI = [],
-          rI = [];
-        return II = class extends JI {
+    var fs = xs(43720),
+      Bs = xs(43723),
+      Gs = xs(40273),
+      Ys = xs(43974),
+      Xs = xs(56472),
+      rs = xs(43930),
+      Es = xs(40317);
+    let qs = (() => {
+        var ss;
+        let ds, xs, rs, Es, qs, Ns, Ks, ws, Ls = Xs.b,
+          Vs = [],
+          Fs = [],
+          is = [],
+          Os = [],
+          ps = [],
+          us = [],
+          gs = [],
+          es = [],
+          Rs = [],
+          Ss = [],
+          bs = [],
+          Ws = [],
+          cs = [];
+        return ss = class extends Ls {
           get shadowFrustumSize() {
             return this._shadowFrustumSize
           }
-          set shadowFrustumSize(II) {
-            this._shadowFrustumSize = II, this.forceProjectionMatrixCompute()
+          set shadowFrustumSize(ss) {
+            this._shadowFrustumSize = ss, this.forceProjectionMatrixCompute()
           }
           get shadowOrthoScale() {
             return this._shadowOrthoScale
           }
-          set shadowOrthoScale(II) {
-            this._shadowOrthoScale = II, this.forceProjectionMatrixCompute()
+          set shadowOrthoScale(ss) {
+            this._shadowOrthoScale = ss, this.forceProjectionMatrixCompute()
           }
           get orthoLeft() {
             return this._orthoLeft
           }
-          set orthoLeft(II) {
-            this._orthoLeft = II
+          set orthoLeft(ss) {
+            this._orthoLeft = ss
           }
           get orthoRight() {
             return this._orthoRight
           }
-          set orthoRight(II) {
-            this._orthoRight = II
+          set orthoRight(ss) {
+            this._orthoRight = ss
           }
           get orthoTop() {
             return this._orthoTop
           }
-          set orthoTop(II) {
-            this._orthoTop = II
+          set orthoTop(ss) {
+            this._orthoTop = ss
           }
           get orthoBottom() {
             return this._orthoBottom
           }
-          set orthoBottom(II) {
-            this._orthoBottom = II
+          set orthoBottom(ss) {
+            this._orthoBottom = ss
           }
-          constructor(II, RI, sI, QI) {
-            super(II, sI, QI), this._shadowFrustumSize = ((0, WI.l)(this, qI), 0), this._shadowOrthoScale = .1, this.autoUpdateExtends = (0, WI.l)(this, XI, !0), this.autoCalcShadowZBounds = ((0, WI.l)(this, wI), (0, WI.l)(this, EI, !1)), this._orthoLeft = ((0, WI.l)(this, kI), (0, WI.l)(this, bI, Number.MAX_VALUE)), this._orthoRight = ((0, WI.l)(this, xI), (0, WI.l)(this, SI, Number.MIN_VALUE)), this._orthoTop = ((0, WI.l)(this, HI), (0, WI.l)(this, pI, Number.MIN_VALUE)), this._orthoBottom = ((0, WI.l)(this, vI), (0, WI.l)(this, KI, Number.MAX_VALUE)), (0, WI.l)(this, rI), this.position = RI.scale(-1), this.direction = RI
+          constructor(ss, ds, xs, Bs) {
+            super(ss, xs, Bs), this._shadowFrustumSize = ((0, fs.l)(this, Vs), 0), this._shadowOrthoScale = .1, this.autoUpdateExtends = (0, fs.l)(this, Fs, !0), this.autoCalcShadowZBounds = ((0, fs.l)(this, is), (0, fs.l)(this, Os, !1)), this._orthoLeft = ((0, fs.l)(this, ps), (0, fs.l)(this, us, Number.MAX_VALUE)), this._orthoRight = ((0, fs.l)(this, gs), (0, fs.l)(this, es, Number.MIN_VALUE)), this._orthoTop = ((0, fs.l)(this, Rs), (0, fs.l)(this, Ss, Number.MIN_VALUE)), this._orthoBottom = ((0, fs.l)(this, bs), (0, fs.l)(this, Ws, Number.MAX_VALUE)), (0, fs.l)(this, cs), this.position = ds.scale(-1), this.direction = ds
           }
           getClassName() {
             return "DirectionalLight"
           }
           getTypeID() {
-            return eI.d.LIGHTTYPEID_DIRECTIONALLIGHT
+            return Ys.e.LIGHTTYPEID_DIRECTIONALLIGHT
           }
-          _setDefaultShadowProjectionMatrix(II, RI, sI) {
-            this.shadowFrustumSize > 0 ? this._setDefaultFixedFrustumShadowProjectionMatrix(II) : this._setDefaultAutoExtendShadowProjectionMatrix(II, RI, sI)
+          _setDefaultShadowProjectionMatrix(ss, ds, xs) {
+            this.shadowFrustumSize > 0 ? this._setDefaultFixedFrustumShadowProjectionMatrix(ss) : this._setDefaultAutoExtendShadowProjectionMatrix(ss, ds, xs)
           }
-          _setDefaultFixedFrustumShadowProjectionMatrix(II) {
-            const RI = this.rU().activeCamera;
-            TI.c.OrthoLHToRef(this.shadowFrustumSize, this.shadowFrustumSize, void 0 !== this.shadowMinZ ? this.shadowMinZ : RI ? RI.minZ : 0, void 0 !== this.shadowMaxZ ? this.shadowMaxZ : RI ? RI.maxZ : 1e4, II, this.rU().iJ().isNDCHalfZRange)
+          _setDefaultFixedFrustumShadowProjectionMatrix(ss) {
+            const ds = this.x_().activeCamera;
+            Gs.d.OrthoLHToRef(this.shadowFrustumSize, this.shadowFrustumSize, void 0 !== this.shadowMinZ ? this.shadowMinZ : ds ? ds.minZ : 0, void 0 !== this.shadowMaxZ ? this.shadowMaxZ : ds ? ds.maxZ : 1e4, ss, this.x_().IK().isNDCHalfZRange)
           }
-          _setDefaultAutoExtendShadowProjectionMatrix(II, RI, sI) {
-            const WI = this.rU().activeCamera;
+          _setDefaultAutoExtendShadowProjectionMatrix(ss, ds, xs) {
+            const fs = this.x_().activeCamera;
             if (this.autoUpdateExtends || this._orthoLeft === Number.MAX_VALUE) {
-              const II = TI.n.Zero();
+              const ss = Gs.o.Zero();
               this._orthoLeft = Number.MAX_VALUE, this._orthoRight = -Number.MAX_VALUE, this._orthoTop = -Number.MAX_VALUE, this._orthoBottom = Number.MAX_VALUE;
-              let WI = Number.MAX_VALUE,
-                QI = -Number.MAX_VALUE;
-              for (let eI = 0; eI < sI.length; eI++) {
-                const gI = sI[eI];
-                if (!gI) continue;
-                const MI = gI.kN().boundingBox;
-                for (let sI = 0; sI < MI.vectorsWorld.length; sI++) TI.n.TransformCoordinatesToRef(MI.vectorsWorld[sI], RI, II), II.x < this._orthoLeft && (this._orthoLeft = II.x), II.y < this._orthoBottom && (this._orthoBottom = II.y), II.x > this._orthoRight && (this._orthoRight = II.x), II.y > this._orthoTop && (this._orthoTop = II.y), this.autoCalcShadowZBounds && (II.z < WI && (WI = II.z), II.z > QI && (QI = II.z))
+              let fs = Number.MAX_VALUE,
+                Bs = -Number.MAX_VALUE;
+              for (let Ys = 0; Ys < xs.length; Ys++) {
+                const Xs = xs[Ys];
+                if (!Xs) continue;
+                const rs = Xs.A_().boundingBox;
+                for (let xs = 0; xs < rs.vectorsWorld.length; xs++) Gs.o.TransformCoordinatesToRef(rs.vectorsWorld[xs], ds, ss), ss.x < this._orthoLeft && (this._orthoLeft = ss.x), ss.y < this._orthoBottom && (this._orthoBottom = ss.y), ss.x > this._orthoRight && (this._orthoRight = ss.x), ss.y > this._orthoTop && (this._orthoTop = ss.y), this.autoCalcShadowZBounds && (ss.z < fs && (fs = ss.z), ss.z > Bs && (Bs = ss.z))
               }
-              this.autoCalcShadowZBounds && (this._shadowMinZ = WI, this._shadowMaxZ = QI)
+              this.autoCalcShadowZBounds && (this._shadowMinZ = fs, this._shadowMaxZ = Bs)
             }
-            const QI = this._orthoRight - this._orthoLeft,
-              eI = this._orthoTop - this._orthoBottom,
-              gI = void 0 !== this.shadowMinZ ? this.shadowMinZ : WI?.minZ || 0,
-              MI = void 0 !== this.shadowMaxZ ? this.shadowMaxZ : WI?.maxZ || 1e4,
-              OI = this.rU().iJ().OeI;
-            TI.c.OrthoOffCenterLHToRef(this._orthoLeft - QI * this.shadowOrthoScale, this._orthoRight + QI * this.shadowOrthoScale, this._orthoBottom - eI * this.shadowOrthoScale, this._orthoTop + eI * this.shadowOrthoScale, OI ? MI : gI, OI ? gI : MI, II, this.rU().iJ().isNDCHalfZRange)
+            const Bs = this._orthoRight - this._orthoLeft,
+              Ys = this._orthoTop - this._orthoBottom,
+              Xs = void 0 !== this.shadowMinZ ? this.shadowMinZ : fs?.minZ || 0,
+              rs = void 0 !== this.shadowMaxZ ? this.shadowMaxZ : fs?.maxZ || 1e4,
+              Es = this.x_().IK().bGs;
+            Gs.d.OrthoOffCenterLHToRef(this._orthoLeft - Bs * this.shadowOrthoScale, this._orthoRight + Bs * this.shadowOrthoScale, this._orthoBottom - Ys * this.shadowOrthoScale, this._orthoTop + Ys * this.shadowOrthoScale, Es ? rs : Xs, Es ? Xs : rs, ss, this.x_().IK().isNDCHalfZRange)
           }
           _buildUniformLayout() {
             this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
           }
-          transferToEffect(II, RI) {
-            return this.computeTransformedInformation() ? (this._uniformBuffer.updateFloat4("vLightData", this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z, 1, RI), this) : (this._uniformBuffer.updateFloat4("vLightData", this.direction.x, this.direction.y, this.direction.z, 1, RI), this)
+          transferToEffect(ss, ds) {
+            return this.computeTransformedInformation() ? (this._uniformBuffer.updateFloat4("vLightData", this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z, 1, ds), this) : (this._uniformBuffer.updateFloat4("vLightData", this.direction.x, this.direction.y, this.direction.z, 1, ds), this)
           }
-          transferToNodeMaterialEffect(II, RI) {
-            return this.computeTransformedInformation() ? (II.setFloat3(RI, this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z), this) : (II.setFloat3(RI, this.direction.x, this.direction.y, this.direction.z), this)
+          transferToNodeMaterialEffect(ss, ds) {
+            return this.computeTransformedInformation() ? (ss.setFloat3(ds, this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z), this) : (ss.setFloat3(ds, this.direction.x, this.direction.y, this.direction.z), this)
           }
-          getDepthMinZ(II) {
-            const RI = this._scene.iJ();
-            return !RI.OeI && RI.isNDCHalfZRange ? 0 : 1
+          getDepthMinZ(ss) {
+            const ds = this._scene.IK();
+            return !ds.bGs && ds.isNDCHalfZRange ? 0 : 1
           }
-          getDepthMaxZ(II) {
-            const RI = this._scene.iJ();
-            return RI.OeI && RI.isNDCHalfZRange ? 0 : 1
+          getDepthMaxZ(ss) {
+            const ds = this._scene.IK();
+            return ds.bGs && ds.isNDCHalfZRange ? 0 : 1
           }
-          prepareLightSpecificDefines(II, RI) {
-            II["DIRLIGHT" + RI] = !0
+          prepareLightSpecificDefines(ss, ds) {
+            ss["DIRLIGHT" + ds] = !0
           }
         }, (() => {
-          const TI = "function" === typeof Symbol && Symbol.metadata ? Object.create(JI[Symbol.metadata] ?? null) : void 0;
-          RI = [(0, QI.D)()], sI = [(0, QI.D)()], MI = [(0, QI.D)()], OI = [(0, QI.D)()], lI = [(0, QI.D)("orthoLeft")], AI = [(0, QI.D)("orthoRight")], cI = [(0, QI.D)("orthoTop")], zI = [(0, QI.D)("orthoBottom")], (0, WI.k)(II, null, RI, {
+          const Gs = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ls[Symbol.metadata] ?? null) : void 0;
+          ds = [(0, Bs.I)()], xs = [(0, Bs.I)()], rs = [(0, Bs.I)()], Es = [(0, Bs.I)()], qs = [(0, Bs.I)("orthoLeft")], Ns = [(0, Bs.I)("orthoRight")], Ks = [(0, Bs.I)("orthoTop")], ws = [(0, Bs.I)("orthoBottom")], (0, fs.h)(ss, null, ds, {
             kind: "getter",
             name: "shadowFrustumSize",
             static: !1,
             private: !1,
             access: {
-              has: II => "shadowFrustumSize" in II,
-              get: II => II.shadowFrustumSize
+              has: ss => "shadowFrustumSize" in ss,
+              get: ss => ss.shadowFrustumSize
             },
-            metadata: TI
-          }, null, qI), (0, WI.k)(II, null, sI, {
+            metadata: Gs
+          }, null, Vs), (0, fs.h)(ss, null, xs, {
             kind: "getter",
             name: "shadowOrthoScale",
             static: !1,
             private: !1,
             access: {
-              has: II => "shadowOrthoScale" in II,
-              get: II => II.shadowOrthoScale
+              has: ss => "shadowOrthoScale" in ss,
+              get: ss => ss.shadowOrthoScale
             },
-            metadata: TI
-          }, null, qI), (0, WI.k)(null, null, MI, {
+            metadata: Gs
+          }, null, Vs), (0, fs.h)(null, null, rs, {
             kind: "field",
             name: "autoUpdateExtends",
             static: !1,
             private: !1,
             access: {
-              has: II => "autoUpdateExtends" in II,
-              get: II => II.autoUpdateExtends,
-              set: (II, RI) => {
-                II.autoUpdateExtends = RI
+              has: ss => "autoUpdateExtends" in ss,
+              get: ss => ss.autoUpdateExtends,
+              set: (ss, ds) => {
+                ss.autoUpdateExtends = ds
               }
             },
-            metadata: TI
-          }, XI, wI), (0, WI.k)(null, null, OI, {
+            metadata: Gs
+          }, Fs, is), (0, fs.h)(null, null, Es, {
             kind: "field",
             name: "autoCalcShadowZBounds",
             static: !1,
             private: !1,
             access: {
-              has: II => "autoCalcShadowZBounds" in II,
-              get: II => II.autoCalcShadowZBounds,
-              set: (II, RI) => {
-                II.autoCalcShadowZBounds = RI
+              has: ss => "autoCalcShadowZBounds" in ss,
+              get: ss => ss.autoCalcShadowZBounds,
+              set: (ss, ds) => {
+                ss.autoCalcShadowZBounds = ds
               }
             },
-            metadata: TI
-          }, EI, kI), (0, WI.k)(null, null, lI, {
+            metadata: Gs
+          }, Os, ps), (0, fs.h)(null, null, qs, {
             kind: "field",
             name: "_orthoLeft",
             static: !1,
             private: !1,
             access: {
-              has: II => "_orthoLeft" in II,
-              get: II => II._orthoLeft,
-              set: (II, RI) => {
-                II._orthoLeft = RI
+              has: ss => "_orthoLeft" in ss,
+              get: ss => ss._orthoLeft,
+              set: (ss, ds) => {
+                ss._orthoLeft = ds
               }
             },
-            metadata: TI
-          }, bI, xI), (0, WI.k)(null, null, AI, {
+            metadata: Gs
+          }, us, gs), (0, fs.h)(null, null, Ns, {
             kind: "field",
             name: "_orthoRight",
             static: !1,
             private: !1,
             access: {
-              has: II => "_orthoRight" in II,
-              get: II => II._orthoRight,
-              set: (II, RI) => {
-                II._orthoRight = RI
+              has: ss => "_orthoRight" in ss,
+              get: ss => ss._orthoRight,
+              set: (ss, ds) => {
+                ss._orthoRight = ds
               }
             },
-            metadata: TI
-          }, SI, HI), (0, WI.k)(null, null, cI, {
+            metadata: Gs
+          }, es, Rs), (0, fs.h)(null, null, Ks, {
             kind: "field",
             name: "_orthoTop",
             static: !1,
             private: !1,
             access: {
-              has: II => "_orthoTop" in II,
-              get: II => II._orthoTop,
-              set: (II, RI) => {
-                II._orthoTop = RI
+              has: ss => "_orthoTop" in ss,
+              get: ss => ss._orthoTop,
+              set: (ss, ds) => {
+                ss._orthoTop = ds
               }
             },
-            metadata: TI
-          }, pI, vI), (0, WI.k)(null, null, zI, {
+            metadata: Gs
+          }, Ss, bs), (0, fs.h)(null, null, ws, {
             kind: "field",
             name: "_orthoBottom",
             static: !1,
             private: !1,
             access: {
-              has: II => "_orthoBottom" in II,
-              get: II => II._orthoBottom,
-              set: (II, RI) => {
-                II._orthoBottom = RI
+              has: ss => "_orthoBottom" in ss,
+              get: ss => ss._orthoBottom,
+              set: (ss, ds) => {
+                ss._orthoBottom = ds
               }
             },
-            metadata: TI
-          }, KI, rI), TI && Object.defineProperty(II, Symbol.metadata, {
+            metadata: Gs
+          }, Ws, cs), Gs && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: TI
+            value: Gs
           })
-        })(), II
+        })(), ss
       })(),
-      AI = !1;
-    AI || (AI = !0, MI.d.AddNodeConstructor("Light_Type_1", ((II, RI) => () => new lI(II, TI.n.Zero(), RI))), (0, OI.e)("BABYLON.DirectionalLight", lI))
+      Ns = !1;
+    Ns || (Ns = !0, rs.e.AddNodeConstructor("Light_Type_1", ((ss, ds) => () => new qs(ss, Gs.o.Zero(), ds))), (0, Es.e)("BABYLON.DirectionalLight", qs))
   },
-  41938: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => QI,
-      f: () => TI,
-      g: () => eI,
-      k: () => gI
+  42036: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Bs,
+      e: () => Gs,
+      g: () => Ys,
+      i: () => Xs
     });
-    var WI = sI(40354);
-    class QI {
-      constructor(II, RI, sI) {
-        this.gradient = II, this.color1 = RI, this.color2 = sI
+    var fs = xs(40390);
+    class Bs {
+      constructor(ss, ds, xs) {
+        this.gradient = ss, this.color1 = ds, this.color2 = xs
       }
-      getColorToRef(II) {
-        this.color2 ? WI.f.LerpToRef(this.color1, this.color2, Math.random(), II) : II.VV(this.color1)
-      }
-    }
-    class TI {
-      constructor(II, RI) {
-        this.gradient = II, this.color = RI
+      getColorToRef(ss) {
+        this.color2 ? fs.d.LerpToRef(this.color1, this.color2, Math.random(), ss) : ss.Xk(this.color1)
       }
     }
-    class eI {
-      constructor(II, RI, sI) {
-        this.gradient = II, this.factor1 = RI, this.factor2 = sI
+    class Gs {
+      constructor(ss, ds) {
+        this.gradient = ss, this.color = ds
+      }
+    }
+    class Ys {
+      constructor(ss, ds, xs) {
+        this.gradient = ss, this.factor1 = ds, this.factor2 = xs
       }
       getFactor() {
         return void 0 === this.factor2 || this.factor2 === this.factor1 ? this.factor1 : this.factor1 + (this.factor2 - this.factor1) * Math.random()
       }
     }
-    class gI {
-      static GetCurrentGradient(II, RI, sI) {
-        if (RI[0].gradient > II) return void sI(RI[0], RI[0], 1);
-        for (let QI = 0; QI < RI.length - 1; QI++) {
-          const WI = RI[QI],
-            TI = RI[QI + 1];
-          if (II >= WI.gradient && II <= TI.gradient) {
-            return void sI(WI, TI, (II - WI.gradient) / (TI.gradient - WI.gradient))
+    class Xs {
+      static GetCurrentGradient(ss, ds, xs) {
+        if (ds[0].gradient > ss) return void xs(ds[0], ds[0], 1);
+        for (let Bs = 0; Bs < ds.length - 1; Bs++) {
+          const fs = ds[Bs],
+            Gs = ds[Bs + 1];
+          if (ss >= fs.gradient && ss <= Gs.gradient) {
+            return void xs(fs, Gs, (ss - fs.gradient) / (Gs.gradient - fs.gradient))
           }
         }
-        const WI = RI.length - 1;
-        sI(RI[WI], RI[WI], 1)
+        const fs = ds.length - 1;
+        xs(ds[fs], ds[fs], 1)
       }
     }
   },
-  41942: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => eI
+  42044: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ys
     });
-    var WI = sI(40244),
-      QI = sI(40271),
-      TI = sI(41901);
-    class eI {
+    var fs = xs(40273),
+      Bs = xs(40301),
+      Gs = xs(42002);
+    class Ys {
       constructor() {
-        this.direction1 = new WI.n(0, 1, 0), this.direction2 = new WI.n(0, 1, 0), this.minEmitBox = new WI.n(-.5, -.5, -.5), this.maxEmitBox = new WI.n(.5, .5, .5)
+        this.direction1 = new fs.o(0, 1, 0), this.direction2 = new fs.o(0, 1, 0), this.minEmitBox = new fs.o(-.5, -.5, -.5), this.maxEmitBox = new fs.o(.5, .5, .5)
       }
-      startDirectionFunction(II, RI, sI, TI) {
-        const eI = (0, QI.RandomRange)(this.direction1.x, this.direction2.x),
-          gI = (0, QI.RandomRange)(this.direction1.y, this.direction2.y),
-          MI = (0, QI.RandomRange)(this.direction1.z, this.direction2.z);
-        if (TI) return RI.x = eI, RI.y = gI, void(RI.z = MI);
-        WI.n.TransformNormalFromFloatsToRef(eI, gI, MI, II, RI)
+      startDirectionFunction(ss, ds, xs, Gs) {
+        const Ys = (0, Bs.RandomRange)(this.direction1.x, this.direction2.x),
+          Xs = (0, Bs.RandomRange)(this.direction1.y, this.direction2.y),
+          rs = (0, Bs.RandomRange)(this.direction1.z, this.direction2.z);
+        if (Gs) return ds.x = Ys, ds.y = Xs, void(ds.z = rs);
+        fs.o.TransformNormalFromFloatsToRef(Ys, Xs, rs, ss, ds)
       }
-      startPositionFunction(II, RI, sI, TI) {
-        const eI = (0, QI.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
-          gI = (0, QI.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
-          MI = (0, QI.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
-        if (TI) return RI.x = eI, RI.y = gI, void(RI.z = MI);
-        WI.n.TransformCoordinatesFromFloatsToRef(eI, gI, MI, II, RI)
+      startPositionFunction(ss, ds, xs, Gs) {
+        const Ys = (0, Bs.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
+          Xs = (0, Bs.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
+          rs = (0, Bs.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
+        if (Gs) return ds.x = Ys, ds.y = Xs, void(ds.z = rs);
+        fs.o.TransformCoordinatesFromFloatsToRef(Ys, Xs, rs, ss, ds)
       }
       clone() {
-        const II = new eI;
-        return TI.c.DeepCopy(this, II), II
+        const ss = new Ys;
+        return Gs.b.DeepCopy(this, ss), ss
       }
-      applyToShader(II) {
-        II.setVector3("direction1", this.direction1), II.setVector3("direction2", this.direction2), II.setVector3("minEmitBox", this.minEmitBox), II.setVector3("maxEmitBox", this.maxEmitBox)
+      applyToShader(ss) {
+        ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2), ss.setVector3("minEmitBox", this.minEmitBox), ss.setVector3("maxEmitBox", this.maxEmitBox)
       }
-      buildUniformLayout(II) {
-        II.addUniform("direction1", 3), II.addUniform("direction2", 3), II.addUniform("minEmitBox", 3), II.addUniform("maxEmitBox", 3)
+      buildUniformLayout(ss) {
+        ss.addUniform("direction1", 3), ss.addUniform("direction2", 3), ss.addUniform("minEmitBox", 3), ss.addUniform("maxEmitBox", 3)
       }
       getEffectDefines() {
         return "#define BOXEMITTER"
@@ -989,54 +989,54 @@ export const modules = {
         return "BoxParticleEmitter"
       }
       serialize() {
-        const II = {};
-        return II.type = this.getClassName(), II.direction1 = this.direction1.AeI(), II.direction2 = this.direction2.AeI(), II.minEmitBox = this.minEmitBox.AeI(), II.maxEmitBox = this.maxEmitBox.AeI(), II
+        const ss = {};
+        return ss.type = this.getClassName(), ss.direction1 = this.direction1.cGs(), ss.direction2 = this.direction2.cGs(), ss.minEmitBox = this.minEmitBox.cGs(), ss.maxEmitBox = this.maxEmitBox.cGs(), ss
       }
-      parse(II) {
-        WI.n.FromArrayToRef(II.direction1, 0, this.direction1), WI.n.FromArrayToRef(II.direction2, 0, this.direction2), WI.n.FromArrayToRef(II.minEmitBox, 0, this.minEmitBox), WI.n.FromArrayToRef(II.maxEmitBox, 0, this.maxEmitBox)
+      parse(ss) {
+        fs.o.FromArrayToRef(ss.direction1, 0, this.direction1), fs.o.FromArrayToRef(ss.direction2, 0, this.direction2), fs.o.FromArrayToRef(ss.minEmitBox, 0, this.minEmitBox), fs.o.FromArrayToRef(ss.maxEmitBox, 0, this.maxEmitBox)
       }
     }
   },
-  41896: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => gI,
-      d: () => eI
+  41998: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Xs,
+      f: () => Ys
     });
-    var WI = sI(40244),
-      QI = sI(40271),
-      TI = sI(41901);
-    class eI {
+    var fs = xs(40273),
+      Bs = xs(40301),
+      Gs = xs(42002);
+    class Ys {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          QI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.radius = II, this.height = RI, this.radiusRange = sI, this.directionRandomizer = QI, this._tempVector = WI.n.Zero()
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          Bs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.radius = ss, this.height = ds, this.radiusRange = xs, this.directionRandomizer = Bs, this._tempVector = fs.o.Zero()
       }
-      startDirectionFunction(II, RI, sI, TI, eI) {
-        sI.position.subtractToRef(II.getTranslation(), this._tempVector), this._tempVector.normalize(), WI.n.TransformNormalToRef(this._tempVector, eI, this._tempVector);
-        const gI = (0, QI.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
-        let MI = Math.atan2(this._tempVector.x, this._tempVector.z);
-        MI += (0, QI.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = gI, this._tempVector.x = Math.sin(MI), this._tempVector.z = Math.cos(MI), this._tempVector.normalize(), TI ? RI.VV(this._tempVector) : WI.n.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, II, RI)
+      startDirectionFunction(ss, ds, xs, Gs, Ys) {
+        xs.position.subtractToRef(ss.getTranslation(), this._tempVector), this._tempVector.normalize(), fs.o.TransformNormalToRef(this._tempVector, Ys, this._tempVector);
+        const Xs = (0, Bs.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
+        let rs = Math.atan2(this._tempVector.x, this._tempVector.z);
+        rs += (0, Bs.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = Xs, this._tempVector.x = Math.sin(rs), this._tempVector.z = Math.cos(rs), this._tempVector.normalize(), Gs ? ds.Xk(this._tempVector) : fs.o.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, ss, ds)
       }
-      startPositionFunction(II, RI, sI, TI) {
-        const eI = (0, QI.RandomRange)(-this.height / 2, this.height / 2),
-          gI = (0, QI.RandomRange)(0, 2 * Math.PI),
-          MI = (0, QI.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
-          OI = Math.sqrt(MI) * this.radius,
-          lI = OI * Math.cos(gI),
-          AI = OI * Math.sin(gI);
-        TI ? RI.GsI(lI, eI, AI) : WI.n.TransformCoordinatesFromFloatsToRef(lI, eI, AI, II, RI)
+      startPositionFunction(ss, ds, xs, Gs) {
+        const Ys = (0, Bs.RandomRange)(-this.height / 2, this.height / 2),
+          Xs = (0, Bs.RandomRange)(0, 2 * Math.PI),
+          rs = (0, Bs.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
+          Es = Math.sqrt(rs) * this.radius,
+          qs = Es * Math.cos(Xs),
+          Ns = Es * Math.sin(Xs);
+        Gs ? ds.Bfs(qs, Ys, Ns) : fs.o.TransformCoordinatesFromFloatsToRef(qs, Ys, Ns, ss, ds)
       }
       clone() {
-        const II = new eI(this.radius, this.directionRandomizer);
-        return TI.c.DeepCopy(this, II), II
+        const ss = new Ys(this.radius, this.directionRandomizer);
+        return Gs.b.DeepCopy(this, ss), ss
       }
-      applyToShader(II) {
-        II.setFloat("radius", this.radius), II.setFloat("height", this.height), II.setFloat("radiusRange", this.radiusRange), II.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(ss) {
+        ss.setFloat("radius", this.radius), ss.setFloat("height", this.height), ss.setFloat("radiusRange", this.radiusRange), ss.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(II) {
-        II.addUniform("radius", 1), II.addUniform("height", 1), II.addUniform("radiusRange", 1), II.addUniform("directionRandomizer", 1)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 1), ss.addUniform("height", 1), ss.addUniform("radiusRange", 1), ss.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER"
@@ -1045,37 +1045,37 @@ export const modules = {
         return "CylinderParticleEmitter"
       }
       serialize() {
-        const II = {};
-        return II.type = this.getClassName(), II.radius = this.radius, II.height = this.height, II.radiusRange = this.radiusRange, II.directionRandomizer = this.directionRandomizer, II
+        const ss = {};
+        return ss.type = this.getClassName(), ss.radius = this.radius, ss.height = this.height, ss.radiusRange = this.radiusRange, ss.directionRandomizer = this.directionRandomizer, ss
       }
-      parse(II) {
-        this.radius = II.radius, this.height = II.height, this.radiusRange = II.radiusRange, this.directionRandomizer = II.directionRandomizer
+      parse(ss) {
+        this.radius = ss.radius, this.height = ss.height, this.radiusRange = ss.radiusRange, this.directionRandomizer = ss.directionRandomizer
       }
     }
-    class gI extends eI {
+    class Xs extends Ys {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          QI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new WI.n(0, 1, 0),
-          TI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new WI.n(0, 1, 0);
-        super(II, RI, sI), this.direction1 = QI, this.direction2 = TI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          Bs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new fs.o(0, 1, 0),
+          Gs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new fs.o(0, 1, 0);
+        super(ss, ds, xs), this.direction1 = Bs, this.direction2 = Gs
       }
-      startDirectionFunction(II, RI, sI, TI) {
-        const eI = (0, QI.RandomRange)(this.direction1.x, this.direction2.x),
-          gI = (0, QI.RandomRange)(this.direction1.y, this.direction2.y),
-          MI = (0, QI.RandomRange)(this.direction1.z, this.direction2.z);
-        TI ? RI.GsI(eI, gI, MI) : WI.n.TransformNormalFromFloatsToRef(eI, gI, MI, II, RI)
+      startDirectionFunction(ss, ds, xs, Gs) {
+        const Ys = (0, Bs.RandomRange)(this.direction1.x, this.direction2.x),
+          Xs = (0, Bs.RandomRange)(this.direction1.y, this.direction2.y),
+          rs = (0, Bs.RandomRange)(this.direction1.z, this.direction2.z);
+        Gs ? ds.Bfs(Ys, Xs, rs) : fs.o.TransformNormalFromFloatsToRef(Ys, Xs, rs, ss, ds)
       }
       clone() {
-        const II = new gI(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
-        return TI.c.DeepCopy(this, II), II
+        const ss = new Xs(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
+        return Gs.b.DeepCopy(this, ss), ss
       }
-      applyToShader(II) {
-        II.setFloat("radius", this.radius), II.setFloat("height", this.height), II.setFloat("radiusRange", this.radiusRange), II.setVector3("direction1", this.direction1), II.setVector3("direction2", this.direction2)
+      applyToShader(ss) {
+        ss.setFloat("radius", this.radius), ss.setFloat("height", this.height), ss.setFloat("radiusRange", this.radiusRange), ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(II) {
-        II.addUniform("radius", 1), II.addUniform("height", 1), II.addUniform("radiusRange", 1), II.addUniform("direction1", 3), II.addUniform("direction2", 3)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 1), ss.addUniform("height", 1), ss.addUniform("radiusRange", 1), ss.addUniform("direction1", 3), ss.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER\n#define DIRECTEDCYLINDEREMITTER"
@@ -1084,51 +1084,51 @@ export const modules = {
         return "CylinderDirectedParticleEmitter"
       }
       serialize() {
-        const II = super.serialize();
-        return II.direction1 = this.direction1.AeI(), II.direction2 = this.direction2.AeI(), II
+        const ss = super.serialize();
+        return ss.direction1 = this.direction1.cGs(), ss.direction2 = this.direction2.cGs(), ss
       }
-      parse(II) {
-        super.parse(II), WI.n.FromArrayToRef(II.direction1, 0, this.direction1), WI.n.FromArrayToRef(II.direction2, 0, this.direction2)
+      parse(ss) {
+        super.parse(ss), fs.o.FromArrayToRef(ss.direction1, 0, this.direction1), fs.o.FromArrayToRef(ss.direction2, 0, this.direction2)
       }
     }
   },
-  56474: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => GR
+  56487: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Pj
     });
-    var WI = sI(41938),
-      QI = sI(40266),
-      TI = sI(40244),
-      eI = sI(43774),
-      gI = sI(56480),
-      MI = sI(40261),
-      OI = sI(43921),
-      lI = sI(40354),
-      AI = sI(41942),
-      cI = sI(41901),
-      zI = sI(40271);
-    class JI {
+    var fs = xs(42036),
+      Bs = xs(40298),
+      Gs = xs(40273),
+      Ys = xs(43867),
+      Xs = xs(56493),
+      rs = xs(40293),
+      Es = xs(43998),
+      qs = xs(40390),
+      Ns = xs(42044),
+      Ks = xs(42002),
+      ws = xs(40301);
+    class Ls {
       constructor() {
-        this.direction1 = new TI.n(0, 1, 0), this.direction2 = new TI.n(0, 1, 0)
+        this.direction1 = new Gs.o(0, 1, 0), this.direction2 = new Gs.o(0, 1, 0)
       }
-      startDirectionFunction(II, RI, sI, WI) {
-        const QI = (0, zI.RandomRange)(this.direction1.x, this.direction2.x),
-          eI = (0, zI.RandomRange)(this.direction1.y, this.direction2.y),
-          gI = (0, zI.RandomRange)(this.direction1.z, this.direction2.z);
-        WI ? RI.GsI(QI, eI, gI) : TI.n.TransformNormalFromFloatsToRef(QI, eI, gI, II, RI)
+      startDirectionFunction(ss, ds, xs, fs) {
+        const Bs = (0, ws.RandomRange)(this.direction1.x, this.direction2.x),
+          Ys = (0, ws.RandomRange)(this.direction1.y, this.direction2.y),
+          Xs = (0, ws.RandomRange)(this.direction1.z, this.direction2.z);
+        fs ? ds.Bfs(Bs, Ys, Xs) : Gs.o.TransformNormalFromFloatsToRef(Bs, Ys, Xs, ss, ds)
       }
-      startPositionFunction(II, RI, sI, WI) {
-        WI ? RI.GsI(0, 0, 0) : TI.n.TransformCoordinatesFromFloatsToRef(0, 0, 0, II, RI)
+      startPositionFunction(ss, ds, xs, fs) {
+        fs ? ds.Bfs(0, 0, 0) : Gs.o.TransformCoordinatesFromFloatsToRef(0, 0, 0, ss, ds)
       }
       clone() {
-        const II = new JI;
-        return cI.c.DeepCopy(this, II), II
+        const ss = new Ls;
+        return Ks.b.DeepCopy(this, ss), ss
       }
-      applyToShader(II) {
-        II.setVector3("direction1", this.direction1), II.setVector3("direction2", this.direction2)
+      applyToShader(ss) {
+        ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(II) {
-        II.addUniform("direction1", 3), II.addUniform("direction2", 3)
+      buildUniformLayout(ss) {
+        ss.addUniform("direction1", 3), ss.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define POINTEMITTER"
@@ -1137,46 +1137,46 @@ export const modules = {
         return "PointParticleEmitter"
       }
       serialize() {
-        const II = {};
-        return II.type = this.getClassName(), II.direction1 = this.direction1.AeI(), II.direction2 = this.direction2.AeI(), II
+        const ss = {};
+        return ss.type = this.getClassName(), ss.direction1 = this.direction1.cGs(), ss.direction2 = this.direction2.cGs(), ss
       }
-      parse(II) {
-        TI.n.FromArrayToRef(II.direction1, 0, this.direction1), TI.n.FromArrayToRef(II.direction2, 0, this.direction2)
+      parse(ss) {
+        Gs.o.FromArrayToRef(ss.direction1, 0, this.direction1), Gs.o.FromArrayToRef(ss.direction2, 0, this.direction2)
       }
     }
-    class qI {
+    class Vs {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.radius = II, this.radiusRange = RI, this.directionRandomizer = sI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.radius = ss, this.radiusRange = ds, this.directionRandomizer = xs
       }
-      startDirectionFunction(II, RI, sI, WI) {
-        const QI = sI.position.subtract(II.getTranslation()).normalize(),
-          eI = (0, zI.RandomRange)(0, this.directionRandomizer),
-          gI = (0, zI.RandomRange)(0, this.directionRandomizer),
-          MI = (0, zI.RandomRange)(0, this.directionRandomizer);
-        QI.x += eI, QI.y += gI, QI.z += MI, QI.normalize(), WI ? RI.VV(QI) : TI.n.TransformNormalFromFloatsToRef(QI.x, QI.y, QI.z, II, RI)
+      startDirectionFunction(ss, ds, xs, fs) {
+        const Bs = xs.position.subtract(ss.getTranslation()).normalize(),
+          Ys = (0, ws.RandomRange)(0, this.directionRandomizer),
+          Xs = (0, ws.RandomRange)(0, this.directionRandomizer),
+          rs = (0, ws.RandomRange)(0, this.directionRandomizer);
+        Bs.x += Ys, Bs.y += Xs, Bs.z += rs, Bs.normalize(), fs ? ds.Xk(Bs) : Gs.o.TransformNormalFromFloatsToRef(Bs.x, Bs.y, Bs.z, ss, ds)
       }
-      startPositionFunction(II, RI, sI, WI) {
-        const QI = this.radius - (0, zI.RandomRange)(0, this.radius * this.radiusRange),
-          eI = (0, zI.RandomRange)(0, 1),
-          gI = (0, zI.RandomRange)(0, 2 * Math.PI),
-          MI = Math.acos(2 * eI - 1),
-          OI = QI * Math.cos(gI) * Math.sin(MI),
-          lI = QI * Math.cos(MI),
-          AI = QI * Math.sin(gI) * Math.sin(MI);
-        WI ? RI.GsI(OI, Math.abs(lI), AI) : TI.n.TransformCoordinatesFromFloatsToRef(OI, Math.abs(lI), AI, II, RI)
+      startPositionFunction(ss, ds, xs, fs) {
+        const Bs = this.radius - (0, ws.RandomRange)(0, this.radius * this.radiusRange),
+          Ys = (0, ws.RandomRange)(0, 1),
+          Xs = (0, ws.RandomRange)(0, 2 * Math.PI),
+          rs = Math.acos(2 * Ys - 1),
+          Es = Bs * Math.cos(Xs) * Math.sin(rs),
+          qs = Bs * Math.cos(rs),
+          Ns = Bs * Math.sin(Xs) * Math.sin(rs);
+        fs ? ds.Bfs(Es, Math.abs(qs), Ns) : Gs.o.TransformCoordinatesFromFloatsToRef(Es, Math.abs(qs), Ns, ss, ds)
       }
       clone() {
-        const II = new qI(this.radius, this.directionRandomizer);
-        return cI.c.DeepCopy(this, II), II
+        const ss = new Vs(this.radius, this.directionRandomizer);
+        return Ks.b.DeepCopy(this, ss), ss
       }
-      applyToShader(II) {
-        II.setFloat("radius", this.radius), II.setFloat("radiusRange", this.radiusRange), II.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(ss) {
+        ss.setFloat("radius", this.radius), ss.setFloat("radiusRange", this.radiusRange), ss.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(II) {
-        II.addUniform("radius", 1), II.addUniform("radiusRange", 1), II.addUniform("directionRandomizer", 1)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 1), ss.addUniform("radiusRange", 1), ss.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define HEMISPHERICEMITTER"
@@ -1185,46 +1185,46 @@ export const modules = {
         return "HemisphericParticleEmitter"
       }
       serialize() {
-        const II = {};
-        return II.type = this.getClassName(), II.radius = this.radius, II.radiusRange = this.radiusRange, II.directionRandomizer = this.directionRandomizer, II
+        const ss = {};
+        return ss.type = this.getClassName(), ss.radius = this.radius, ss.radiusRange = this.radiusRange, ss.directionRandomizer = this.directionRandomizer, ss
       }
-      parse(II) {
-        this.radius = II.radius, this.radiusRange = II.radiusRange, this.directionRandomizer = II.directionRandomizer
+      parse(ss) {
+        this.radius = ss.radius, this.radiusRange = ss.radiusRange, this.directionRandomizer = ss.directionRandomizer
       }
     }
-    class XI {
+    class Fs {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.radius = II, this.radiusRange = RI, this.directionRandomizer = sI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.radius = ss, this.radiusRange = ds, this.directionRandomizer = xs
       }
-      startDirectionFunction(II, RI, sI, WI) {
-        const QI = sI.position.subtract(II.getTranslation()).normalize(),
-          eI = (0, zI.RandomRange)(0, this.directionRandomizer),
-          gI = (0, zI.RandomRange)(0, this.directionRandomizer),
-          MI = (0, zI.RandomRange)(0, this.directionRandomizer);
-        QI.x += eI, QI.y += gI, QI.z += MI, QI.normalize(), WI ? RI.VV(QI) : TI.n.TransformNormalFromFloatsToRef(QI.x, QI.y, QI.z, II, RI)
+      startDirectionFunction(ss, ds, xs, fs) {
+        const Bs = xs.position.subtract(ss.getTranslation()).normalize(),
+          Ys = (0, ws.RandomRange)(0, this.directionRandomizer),
+          Xs = (0, ws.RandomRange)(0, this.directionRandomizer),
+          rs = (0, ws.RandomRange)(0, this.directionRandomizer);
+        Bs.x += Ys, Bs.y += Xs, Bs.z += rs, Bs.normalize(), fs ? ds.Xk(Bs) : Gs.o.TransformNormalFromFloatsToRef(Bs.x, Bs.y, Bs.z, ss, ds)
       }
-      startPositionFunction(II, RI, sI, WI) {
-        const QI = this.radius - (0, zI.RandomRange)(0, this.radius * this.radiusRange),
-          eI = (0, zI.RandomRange)(0, 1),
-          gI = (0, zI.RandomRange)(0, 2 * Math.PI),
-          MI = Math.acos(2 * eI - 1),
-          OI = QI * Math.cos(gI) * Math.sin(MI),
-          lI = QI * Math.cos(MI),
-          AI = QI * Math.sin(gI) * Math.sin(MI);
-        WI ? RI.GsI(OI, lI, AI) : TI.n.TransformCoordinatesFromFloatsToRef(OI, lI, AI, II, RI)
+      startPositionFunction(ss, ds, xs, fs) {
+        const Bs = this.radius - (0, ws.RandomRange)(0, this.radius * this.radiusRange),
+          Ys = (0, ws.RandomRange)(0, 1),
+          Xs = (0, ws.RandomRange)(0, 2 * Math.PI),
+          rs = Math.acos(2 * Ys - 1),
+          Es = Bs * Math.cos(Xs) * Math.sin(rs),
+          qs = Bs * Math.cos(rs),
+          Ns = Bs * Math.sin(Xs) * Math.sin(rs);
+        fs ? ds.Bfs(Es, qs, Ns) : Gs.o.TransformCoordinatesFromFloatsToRef(Es, qs, Ns, ss, ds)
       }
       clone() {
-        const II = new XI(this.radius, this.directionRandomizer);
-        return cI.c.DeepCopy(this, II), II
+        const ss = new Fs(this.radius, this.directionRandomizer);
+        return Ks.b.DeepCopy(this, ss), ss
       }
-      applyToShader(II) {
-        II.setFloat("radius", this.radius), II.setFloat("radiusRange", this.radiusRange), II.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(ss) {
+        ss.setFloat("radius", this.radius), ss.setFloat("radiusRange", this.radiusRange), ss.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(II) {
-        II.addUniform("radius", 1), II.addUniform("radiusRange", 1), II.addUniform("directionRandomizer", 1)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 1), ss.addUniform("radiusRange", 1), ss.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define SPHEREEMITTER"
@@ -1233,35 +1233,35 @@ export const modules = {
         return "SphereParticleEmitter"
       }
       serialize() {
-        const II = {};
-        return II.type = this.getClassName(), II.radius = this.radius, II.radiusRange = this.radiusRange, II.directionRandomizer = this.directionRandomizer, II
+        const ss = {};
+        return ss.type = this.getClassName(), ss.radius = this.radius, ss.radiusRange = this.radiusRange, ss.directionRandomizer = this.directionRandomizer, ss
       }
-      parse(II) {
-        this.radius = II.radius, this.radiusRange = II.radiusRange, this.directionRandomizer = II.directionRandomizer
+      parse(ss) {
+        this.radius = ss.radius, this.radiusRange = ss.radiusRange, this.directionRandomizer = ss.directionRandomizer
       }
     }
-    class wI extends XI {
+    class is extends Fs {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new TI.n(0, 1, 0),
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new TI.n(0, 1, 0);
-        super(II), this.direction1 = RI, this.direction2 = sI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Gs.o(0, 1, 0),
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Gs.o(0, 1, 0);
+        super(ss), this.direction1 = ds, this.direction2 = xs
       }
-      startDirectionFunction(II, RI, sI, WI) {
-        const QI = (0, zI.RandomRange)(this.direction1.x, this.direction2.x),
-          eI = (0, zI.RandomRange)(this.direction1.y, this.direction2.y),
-          gI = (0, zI.RandomRange)(this.direction1.z, this.direction2.z);
-        WI ? RI.GsI(QI, eI, gI) : TI.n.TransformNormalFromFloatsToRef(QI, eI, gI, II, RI)
+      startDirectionFunction(ss, ds, xs, fs) {
+        const Bs = (0, ws.RandomRange)(this.direction1.x, this.direction2.x),
+          Ys = (0, ws.RandomRange)(this.direction1.y, this.direction2.y),
+          Xs = (0, ws.RandomRange)(this.direction1.z, this.direction2.z);
+        fs ? ds.Bfs(Bs, Ys, Xs) : Gs.o.TransformNormalFromFloatsToRef(Bs, Ys, Xs, ss, ds)
       }
       clone() {
-        const II = new wI(this.radius, this.direction1, this.direction2);
-        return cI.c.DeepCopy(this, II), II
+        const ss = new is(this.radius, this.direction1, this.direction2);
+        return Ks.b.DeepCopy(this, ss), ss
       }
-      applyToShader(II) {
-        II.setFloat("radius", this.radius), II.setFloat("radiusRange", this.radiusRange), II.setVector3("direction1", this.direction1), II.setVector3("direction2", this.direction2)
+      applyToShader(ss) {
+        ss.setFloat("radius", this.radius), ss.setFloat("radiusRange", this.radiusRange), ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(II) {
-        II.addUniform("radius", 1), II.addUniform("radiusRange", 1), II.addUniform("direction1", 3), II.addUniform("direction2", 3)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 1), ss.addUniform("radiusRange", 1), ss.addUniform("direction1", 3), ss.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define SPHEREEMITTER\n#define DIRECTEDSPHEREEMITTER"
@@ -1270,103 +1270,103 @@ export const modules = {
         return "SphereDirectedParticleEmitter"
       }
       serialize() {
-        const II = super.serialize();
-        return II.direction1 = this.direction1.AeI(), II.direction2 = this.direction2.AeI(), II
+        const ss = super.serialize();
+        return ss.direction1 = this.direction1.cGs(), ss.direction2 = this.direction2.cGs(), ss
       }
-      parse(II) {
-        super.parse(II), TI.n.FromArrayToRef(II.direction1, 0, this.direction1), TI.n.FromArrayToRef(II.direction2, 0, this.direction2)
+      parse(ss) {
+        super.parse(ss), Gs.o.FromArrayToRef(ss.direction1, 0, this.direction1), Gs.o.FromArrayToRef(ss.direction2, 0, this.direction2)
       }
     }
-    var EI = sI(41896);
-    class kI {
+    var Os = xs(41998);
+    class ps {
       get radius() {
         return this._radius
       }
-      set radius(II) {
-        this._radius = II, this._buildHeight()
+      set radius(ss) {
+        this._radius = ss, this._buildHeight()
       }
       get angle() {
         return this._angle
       }
-      set angle(II) {
-        this._angle = II, this._buildHeight()
+      set angle(ss) {
+        this._angle = ss, this._buildHeight()
       }
       _buildHeight() {
         0 !== this._angle ? this._height = this._radius / Math.tan(this._angle / 2) : this._height = 1
       }
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.directionRandomizer = sI, this.radiusRange = 1, this.heightRange = 1, this.emitFromSpawnPointOnly = !1, this.angle = RI, this.radius = II
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.directionRandomizer = xs, this.radiusRange = 1, this.heightRange = 1, this.emitFromSpawnPointOnly = !1, this.angle = ds, this.radius = ss
       }
-      startDirectionFunction(II, RI, sI, WI) {
-        const QI = sI.position.subtract(II.getTranslation()).normalize(),
-          eI = (0, zI.RandomRange)(0, this.directionRandomizer),
-          gI = (0, zI.RandomRange)(0, this.directionRandomizer),
-          MI = (0, zI.RandomRange)(0, this.directionRandomizer);
-        QI.x += eI, QI.y += gI, QI.z += MI, QI.normalize(), WI ? RI.VV(QI) : TI.n.TransformNormalFromFloatsToRef(QI.x, QI.y, QI.z, II, RI)
+      startDirectionFunction(ss, ds, xs, fs) {
+        const Bs = xs.position.subtract(ss.getTranslation()).normalize(),
+          Ys = (0, ws.RandomRange)(0, this.directionRandomizer),
+          Xs = (0, ws.RandomRange)(0, this.directionRandomizer),
+          rs = (0, ws.RandomRange)(0, this.directionRandomizer);
+        Bs.x += Ys, Bs.y += Xs, Bs.z += rs, Bs.normalize(), fs ? ds.Xk(Bs) : Gs.o.TransformNormalFromFloatsToRef(Bs.x, Bs.y, Bs.z, ss, ds)
       }
-      startPositionFunction(II, RI, sI, WI) {
-        const QI = (0, zI.RandomRange)(0, 2 * Math.PI);
-        let eI;
-        this.emitFromSpawnPointOnly ? eI = 1e-4 : (eI = (0, zI.RandomRange)(0, this.heightRange), eI = 1 - eI * eI);
-        let gI = this._radius - (0, zI.RandomRange)(0, this._radius * this.radiusRange);
-        gI *= eI;
-        const MI = gI * Math.sin(QI),
-          OI = gI * Math.cos(QI),
-          lI = eI * this._height;
-        if (WI) return RI.x = MI, RI.y = lI, void(RI.z = OI);
-        TI.n.TransformCoordinatesFromFloatsToRef(MI, lI, OI, II, RI)
+      startPositionFunction(ss, ds, xs, fs) {
+        const Bs = (0, ws.RandomRange)(0, 2 * Math.PI);
+        let Ys;
+        this.emitFromSpawnPointOnly ? Ys = 1e-4 : (Ys = (0, ws.RandomRange)(0, this.heightRange), Ys = 1 - Ys * Ys);
+        let Xs = this._radius - (0, ws.RandomRange)(0, this._radius * this.radiusRange);
+        Xs *= Ys;
+        const rs = Xs * Math.sin(Bs),
+          Es = Xs * Math.cos(Bs),
+          qs = Ys * this._height;
+        if (fs) return ds.x = rs, ds.y = qs, void(ds.z = Es);
+        Gs.o.TransformCoordinatesFromFloatsToRef(rs, qs, Es, ss, ds)
       }
       clone() {
-        const II = new kI(this._radius, this._angle, this.directionRandomizer);
-        return cI.c.DeepCopy(this, II), II
+        const ss = new ps(this._radius, this._angle, this.directionRandomizer);
+        return Ks.b.DeepCopy(this, ss), ss
       }
-      applyToShader(II) {
-        II.setFloat2("radius", this._radius, this.radiusRange), II.setFloat("coneAngle", this._angle), II.setFloat2("height", this._height, this.heightRange), II.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(ss) {
+        ss.setFloat2("radius", this._radius, this.radiusRange), ss.setFloat("coneAngle", this._angle), ss.setFloat2("height", this._height, this.heightRange), ss.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(II) {
-        II.addUniform("radius", 2), II.addUniform("coneAngle", 1), II.addUniform("height", 2), II.addUniform("directionRandomizer", 1)
+      buildUniformLayout(ss) {
+        ss.addUniform("radius", 2), ss.addUniform("coneAngle", 1), ss.addUniform("height", 2), ss.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
-        let II = "#define CONEEMITTER";
-        return this.emitFromSpawnPointOnly && (II += "\n#define CONEEMITTERSPAWNPOINT"), II
+        let ss = "#define CONEEMITTER";
+        return this.emitFromSpawnPointOnly && (ss += "\n#define CONEEMITTERSPAWNPOINT"), ss
       }
       getClassName() {
         return "ConeParticleEmitter"
       }
       serialize() {
-        const II = {};
-        return II.type = this.getClassName(), II.radius = this._radius, II.angle = this._angle, II.directionRandomizer = this.directionRandomizer, II.radiusRange = this.radiusRange, II.heightRange = this.heightRange, II.emitFromSpawnPointOnly = this.emitFromSpawnPointOnly, II
+        const ss = {};
+        return ss.type = this.getClassName(), ss.radius = this._radius, ss.angle = this._angle, ss.directionRandomizer = this.directionRandomizer, ss.radiusRange = this.radiusRange, ss.heightRange = this.heightRange, ss.emitFromSpawnPointOnly = this.emitFromSpawnPointOnly, ss
       }
-      parse(II) {
-        this.radius = II.radius, this.angle = II.angle, this.directionRandomizer = II.directionRandomizer, this.radiusRange = void 0 !== II.radiusRange ? II.radiusRange : 1, this.heightRange = void 0 !== II.heightRange ? II.heightRange : 1, this.emitFromSpawnPointOnly = void 0 !== II.emitFromSpawnPointOnly && II.emitFromSpawnPointOnly
+      parse(ss) {
+        this.radius = ss.radius, this.angle = ss.angle, this.directionRandomizer = ss.directionRandomizer, this.radiusRange = void 0 !== ss.radiusRange ? ss.radiusRange : 1, this.heightRange = void 0 !== ss.heightRange ? ss.heightRange : 1, this.emitFromSpawnPointOnly = void 0 !== ss.emitFromSpawnPointOnly && ss.emitFromSpawnPointOnly
       }
     }
-    class bI extends kI {
+    class us extends ps {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new TI.n(0, 1, 0),
-          WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new TI.n(0, 1, 0);
-        super(II, RI), this.direction1 = sI, this.direction2 = WI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Gs.o(0, 1, 0),
+          fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Gs.o(0, 1, 0);
+        super(ss, ds), this.direction1 = xs, this.direction2 = fs
       }
-      startDirectionFunction(II, RI, sI, WI) {
-        const QI = (0, zI.RandomRange)(this.direction1.x, this.direction2.x),
-          eI = (0, zI.RandomRange)(this.direction1.y, this.direction2.y),
-          gI = (0, zI.RandomRange)(this.direction1.z, this.direction2.z);
-        WI ? RI.GsI(QI, eI, gI) : TI.n.TransformNormalFromFloatsToRef(QI, eI, gI, II, RI)
+      startDirectionFunction(ss, ds, xs, fs) {
+        const Bs = (0, ws.RandomRange)(this.direction1.x, this.direction2.x),
+          Ys = (0, ws.RandomRange)(this.direction1.y, this.direction2.y),
+          Xs = (0, ws.RandomRange)(this.direction1.z, this.direction2.z);
+        fs ? ds.Bfs(Bs, Ys, Xs) : Gs.o.TransformNormalFromFloatsToRef(Bs, Ys, Xs, ss, ds)
       }
       clone() {
-        const II = new bI(this.radius, this.angle, this.direction1, this.direction2);
-        return cI.c.DeepCopy(this, II), II
+        const ss = new us(this.radius, this.angle, this.direction1, this.direction2);
+        return Ks.b.DeepCopy(this, ss), ss
       }
-      applyToShader(II) {
-        super.applyToShader(II), II.setVector3("direction1", this.direction1), II.setVector3("direction2", this.direction2)
+      applyToShader(ss) {
+        super.applyToShader(ss), ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(II) {
-        super.buildUniformLayout(II), II.addUniform("direction1", 3), II.addUniform("direction2", 3)
+      buildUniformLayout(ss) {
+        super.buildUniformLayout(ss), ss.addUniform("direction1", 3), ss.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define CONEEMITTER\n#define DIRECTEDCONEEMITTER"
@@ -1375,55 +1375,55 @@ export const modules = {
         return "ConeDirectedParticleEmitter"
       }
       serialize() {
-        const II = super.serialize();
-        return II.direction1 = this.direction1.AeI(), II.direction2 = this.direction2.AeI(), II
+        const ss = super.serialize();
+        return ss.direction1 = this.direction1.cGs(), ss.direction2 = this.direction2.cGs(), ss
       }
-      parse(II) {
-        super.parse(II), TI.n.FromArrayToRef(II.direction1, 0, this.direction1), TI.n.FromArrayToRef(II.direction2, 0, this.direction2)
+      parse(ss) {
+        super.parse(ss), Gs.o.FromArrayToRef(ss.direction1, 0, this.direction1), Gs.o.FromArrayToRef(ss.direction2, 0, this.direction2)
       }
     }
-    class xI {
+    class gs {
       get mesh() {
         return this._mesh
       }
-      set mesh(II) {
-        this._mesh !== II && (this._mesh = II, II ? (this._indices = II.ceI(), this._positions = II.getVerticesData(eI.i.PositionKind), this._normals = II.getVerticesData(eI.i.NormalKind)) : (this._indices = null, this._positions = null, this._normals = null))
+      set mesh(ss) {
+        this._mesh !== ss && (this._mesh = ss, ss ? (this._indices = ss.HGs(), this._positions = ss.getVerticesData(Ys.l.PositionKind), this._normals = ss.getVerticesData(Ys.l.NormalKind)) : (this._indices = null, this._positions = null, this._normals = null))
       }
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        this._indices = null, this._positions = null, this._normals = null, this._storedNormal = TI.n.Zero(), this._mesh = null, this.direction1 = new TI.n(0, 1, 0), this.direction2 = new TI.n(0, 1, 0), this.useMeshNormalsForDirection = !0, this.mesh = II
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        this._indices = null, this._positions = null, this._normals = null, this._storedNormal = Gs.o.Zero(), this._mesh = null, this.direction1 = new Gs.o(0, 1, 0), this.direction2 = new Gs.o(0, 1, 0), this.useMeshNormalsForDirection = !0, this.mesh = ss
       }
-      startDirectionFunction(II, RI, sI, WI) {
-        if (this.useMeshNormalsForDirection && this._normals) return void TI.n.TransformNormalToRef(this._storedNormal, II, RI);
-        const QI = (0, zI.RandomRange)(this.direction1.x, this.direction2.x),
-          eI = (0, zI.RandomRange)(this.direction1.y, this.direction2.y),
-          gI = (0, zI.RandomRange)(this.direction1.z, this.direction2.z);
-        WI ? RI.GsI(QI, eI, gI) : TI.n.TransformNormalFromFloatsToRef(QI, eI, gI, II, RI)
+      startDirectionFunction(ss, ds, xs, fs) {
+        if (this.useMeshNormalsForDirection && this._normals) return void Gs.o.TransformNormalToRef(this._storedNormal, ss, ds);
+        const Bs = (0, ws.RandomRange)(this.direction1.x, this.direction2.x),
+          Ys = (0, ws.RandomRange)(this.direction1.y, this.direction2.y),
+          Xs = (0, ws.RandomRange)(this.direction1.z, this.direction2.z);
+        fs ? ds.Bfs(Bs, Ys, Xs) : Gs.o.TransformNormalFromFloatsToRef(Bs, Ys, Xs, ss, ds)
       }
-      startPositionFunction(II, RI, sI, WI) {
+      startPositionFunction(ss, ds, xs, fs) {
         if (!this._indices || !this._positions) return;
-        const QI = 3 * (Math.random() * (this._indices.length / 3) | 0),
-          eI = Math.random(),
-          gI = Math.random() * (1 - eI),
-          MI = 1 - eI - gI,
-          OI = this._indices[QI],
-          lI = this._indices[QI + 1],
-          AI = this._indices[QI + 2],
-          cI = TI.i.VJ[0],
-          zI = TI.i.VJ[1],
-          JI = TI.i.VJ[2],
-          qI = TI.i.VJ[3];
-        TI.n.FromArrayToRef(this._positions, 3 * OI, cI), TI.n.FromArrayToRef(this._positions, 3 * lI, zI), TI.n.FromArrayToRef(this._positions, 3 * AI, JI), qI.x = eI * cI.x + gI * zI.x + MI * JI.x, qI.y = eI * cI.y + gI * zI.y + MI * JI.y, qI.z = eI * cI.z + gI * zI.z + MI * JI.z, WI ? RI.GsI(qI.x, qI.y, qI.z) : TI.n.TransformCoordinatesFromFloatsToRef(qI.x, qI.y, qI.z, II, RI), this.useMeshNormalsForDirection && this._normals && (TI.n.FromArrayToRef(this._normals, 3 * OI, cI), TI.n.FromArrayToRef(this._normals, 3 * lI, zI), TI.n.FromArrayToRef(this._normals, 3 * AI, JI), this._storedNormal.x = eI * cI.x + gI * zI.x + MI * JI.x, this._storedNormal.y = eI * cI.y + gI * zI.y + MI * JI.y, this._storedNormal.z = eI * cI.z + gI * zI.z + MI * JI.z)
+        const Bs = 3 * (Math.random() * (this._indices.length / 3) | 0),
+          Ys = Math.random(),
+          Xs = Math.random() * (1 - Ys),
+          rs = 1 - Ys - Xs,
+          Es = this._indices[Bs],
+          qs = this._indices[Bs + 1],
+          Ns = this._indices[Bs + 2],
+          Ks = Gs.k.kK[0],
+          ws = Gs.k.kK[1],
+          Ls = Gs.k.kK[2],
+          Vs = Gs.k.kK[3];
+        Gs.o.FromArrayToRef(this._positions, 3 * Es, Ks), Gs.o.FromArrayToRef(this._positions, 3 * qs, ws), Gs.o.FromArrayToRef(this._positions, 3 * Ns, Ls), Vs.x = Ys * Ks.x + Xs * ws.x + rs * Ls.x, Vs.y = Ys * Ks.y + Xs * ws.y + rs * Ls.y, Vs.z = Ys * Ks.z + Xs * ws.z + rs * Ls.z, fs ? ds.Bfs(Vs.x, Vs.y, Vs.z) : Gs.o.TransformCoordinatesFromFloatsToRef(Vs.x, Vs.y, Vs.z, ss, ds), this.useMeshNormalsForDirection && this._normals && (Gs.o.FromArrayToRef(this._normals, 3 * Es, Ks), Gs.o.FromArrayToRef(this._normals, 3 * qs, ws), Gs.o.FromArrayToRef(this._normals, 3 * Ns, Ls), this._storedNormal.x = Ys * Ks.x + Xs * ws.x + rs * Ls.x, this._storedNormal.y = Ys * Ks.y + Xs * ws.y + rs * Ls.y, this._storedNormal.z = Ys * Ks.z + Xs * ws.z + rs * Ls.z)
       }
       clone() {
-        const II = new xI(this.mesh);
-        return cI.c.DeepCopy(this, II), II
+        const ss = new gs(this.mesh);
+        return Ks.b.DeepCopy(this, ss), ss
       }
-      applyToShader(II) {
-        II.setVector3("direction1", this.direction1), II.setVector3("direction2", this.direction2)
+      applyToShader(ss) {
+        ss.setVector3("direction1", this.direction1), ss.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(II) {
-        II.addUniform("direction1", 3), II.addUniform("direction2", 3)
+      buildUniformLayout(ss) {
+        ss.addUniform("direction1", 3), ss.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return ""
@@ -1432,19 +1432,19 @@ export const modules = {
         return "MeshParticleEmitter"
       }
       serialize() {
-        const II = {};
-        return II.type = this.getClassName(), II.direction1 = this.direction1.AeI(), II.direction2 = this.direction2.AeI(), II.meshId = this.mesh?.id, II.useMeshNormalsForDirection = this.useMeshNormalsForDirection, II
+        const ss = {};
+        return ss.type = this.getClassName(), ss.direction1 = this.direction1.cGs(), ss.direction2 = this.direction2.cGs(), ss.meshId = this.mesh?.id, ss.useMeshNormalsForDirection = this.useMeshNormalsForDirection, ss
       }
-      parse(II, RI) {
-        TI.n.FromArrayToRef(II.direction1, 0, this.direction1), TI.n.FromArrayToRef(II.direction2, 0, this.direction2), II.meshId && RI && (this.mesh = RI.getLastMeshById(II.meshId)), this.useMeshNormalsForDirection = II.useMeshNormalsForDirection
+      parse(ss, ds) {
+        Gs.o.FromArrayToRef(ss.direction1, 0, this.direction1), Gs.o.FromArrayToRef(ss.direction2, 0, this.direction2), ss.meshId && ds && (this.mesh = ds.getLastMeshById(ss.meshId)), this.useMeshNormalsForDirection = ss.useMeshNormalsForDirection
       }
     }
-    class SI {
+    class es {
       get targetStopDuration() {
         return this._targetStopDuration
       }
-      set targetStopDuration(II) {
-        this._targetStopDuration !== II && (this._targetStopDuration = II)
+      set targetStopDuration(ss) {
+        this._targetStopDuration !== ss && (this._targetStopDuration = ss)
       }
       get isNodeGenerated() {
         return !1
@@ -1452,62 +1452,62 @@ export const modules = {
       get noiseTexture() {
         return this._noiseTexture
       }
-      set noiseTexture(II) {
-        this._noiseTexture !== II && (this._noiseTexture = II, this._reset())
+      set noiseTexture(ss) {
+        this._noiseTexture !== ss && (this._noiseTexture = ss, this._reset())
       }
       get attractors() {
         return this._attractors.slice(0)
       }
-      addAttractor(II) {
-        this._attractors.push(II)
+      addAttractor(ss) {
+        this._attractors.push(ss)
       }
-      removeAttractor(II) {
-        const RI = this._attractors.indexOf(II); - 1 !== RI && this._attractors.splice(RI, 1)
+      removeAttractor(ss) {
+        const ds = this._attractors.indexOf(ss); - 1 !== ds && this._attractors.splice(ds, 1)
       }
       get _isAnimationSheetEnabled() {
         return this._animationSheetEnabled
       }
-      set _isAnimationSheetEnabled(II) {
-        this._animationSheetEnabled !== II && (this._animationSheetEnabled = II)
+      set _isAnimationSheetEnabled(ss) {
+        this._animationSheetEnabled !== ss && (this._animationSheetEnabled = ss)
       }
       get isAnimationSheetEnabled() {
         return this._isAnimationSheetEnabled
       }
-      set isAnimationSheetEnabled(II) {
-        this._isAnimationSheetEnabled != II && (this._isAnimationSheetEnabled = II, this._reset())
+      set isAnimationSheetEnabled(ss) {
+        this._isAnimationSheetEnabled != ss && (this._isAnimationSheetEnabled = ss, this._reset())
       }
       get useLogarithmicDepth() {
         return this._useLogarithmicDepth
       }
-      set useLogarithmicDepth(II) {
-        this._useLogarithmicDepth = II && this.rU().iJ().getCaps().fragmentDepthSupported
+      set useLogarithmicDepth(ss) {
+        this._useLogarithmicDepth = ss && this.x_().IK().getCaps().fragmentDepthSupported
       }
-      rU() {
+      x_() {
         return this._scene
       }
       _hasTargetStopDurationDependantGradient() {
         return this._startSizeGradients && this._startSizeGradients.length > 0 || this._emitRateGradients && this._emitRateGradients.length > 0 || this._lifeTimeGradients && this._lifeTimeGradients.length > 0
       }
-      _setEngineBasedOnBlendMode(II) {
-        switch (II) {
-          case SI.BLENDMODE_MULTIPLYADD:
+      _setEngineBasedOnBlendMode(ss) {
+        switch (ss) {
+          case es.BLENDMODE_MULTIPLYADD:
             return;
-          case SI.BLENDMODE_ADD:
-            II = 1;
+          case es.BLENDMODE_ADD:
+            ss = 1;
             break;
-          case SI.BLENDMODE_ONEONE:
-            II = 6;
+          case es.BLENDMODE_ONEONE:
+            ss = 6;
             break;
-          case SI.BLENDMODE_STANDARD:
-            II = 2;
+          case es.BLENDMODE_STANDARD:
+            ss = 2;
             break;
-          case SI.BLENDMODE_MULTIPLY:
-            II = 4;
+          case es.BLENDMODE_MULTIPLY:
+            ss = 4;
             break;
-          case SI.BLENDMODE_SUBTRACT:
-            II = 3
+          case es.BLENDMODE_SUBTRACT:
+            ss = 3
         }
-        this._engine.setAlphaMode(II)
+        this._engine.setAlphaMode(ss)
       }
       getDragGradients() {
         return this._dragGradients
@@ -1542,216 +1542,216 @@ export const modules = {
       getEmitRateGradients() {
         return this._emitRateGradients
       }
-      addEmitRateGradient(II, RI, sI) {
-        return this._emitRateGradients || (this._emitRateGradients = []), this._addFactorGradient(this._emitRateGradients, II, RI, sI), this
+      addEmitRateGradient(ss, ds, xs) {
+        return this._emitRateGradients || (this._emitRateGradients = []), this._addFactorGradient(this._emitRateGradients, ss, ds, xs), this
       }
-      removeEmitRateGradient(II) {
-        return this._removeFactorGradient(this._emitRateGradients, II), this
+      removeEmitRateGradient(ss) {
+        return this._removeFactorGradient(this._emitRateGradients, ss), this
       }
       get direction1() {
-        return this.particleEmitterType.direction1 ? this.particleEmitterType.direction1 : TI.n.Zero()
+        return this.particleEmitterType.direction1 ? this.particleEmitterType.direction1 : Gs.o.Zero()
       }
-      set direction1(II) {
-        this.particleEmitterType.direction1 && (this.particleEmitterType.direction1 = II)
+      set direction1(ss) {
+        this.particleEmitterType.direction1 && (this.particleEmitterType.direction1 = ss)
       }
       get direction2() {
-        return this.particleEmitterType.direction2 ? this.particleEmitterType.direction2 : TI.n.Zero()
+        return this.particleEmitterType.direction2 ? this.particleEmitterType.direction2 : Gs.o.Zero()
       }
-      set direction2(II) {
-        this.particleEmitterType.direction2 && (this.particleEmitterType.direction2 = II)
+      set direction2(ss) {
+        this.particleEmitterType.direction2 && (this.particleEmitterType.direction2 = ss)
       }
       get minEmitBox() {
-        return this.particleEmitterType.minEmitBox ? this.particleEmitterType.minEmitBox : TI.n.Zero()
+        return this.particleEmitterType.minEmitBox ? this.particleEmitterType.minEmitBox : Gs.o.Zero()
       }
-      set minEmitBox(II) {
-        this.particleEmitterType.minEmitBox && (this.particleEmitterType.minEmitBox = II)
+      set minEmitBox(ss) {
+        this.particleEmitterType.minEmitBox && (this.particleEmitterType.minEmitBox = ss)
       }
       get maxEmitBox() {
-        return this.particleEmitterType.maxEmitBox ? this.particleEmitterType.maxEmitBox : TI.n.Zero()
+        return this.particleEmitterType.maxEmitBox ? this.particleEmitterType.maxEmitBox : Gs.o.Zero()
       }
-      set maxEmitBox(II) {
-        this.particleEmitterType.maxEmitBox && (this.particleEmitterType.maxEmitBox = II)
+      set maxEmitBox(ss) {
+        this.particleEmitterType.maxEmitBox && (this.particleEmitterType.maxEmitBox = ss)
       }
       get billboardMode() {
         return this._billboardMode
       }
-      set billboardMode(II) {
-        this._billboardMode !== II && (this._billboardMode = II, this._reset())
+      set billboardMode(ss) {
+        this._billboardMode !== ss && (this._billboardMode = ss, this._reset())
       }
       get isBillboardBased() {
         return this._isBillboardBased
       }
-      set isBillboardBased(II) {
-        this._isBillboardBased !== II && (this._isBillboardBased = II, this._reset())
+      set isBillboardBased(ss) {
+        this._isBillboardBased !== ss && (this._isBillboardBased = ss, this._reset())
       }
       get imageProcessingConfiguration() {
         return this._imageProcessingConfiguration
       }
-      set imageProcessingConfiguration(II) {
-        this._attachImageProcessingConfiguration(II)
+      set imageProcessingConfiguration(ss) {
+        this._attachImageProcessingConfiguration(ss)
       }
-      _attachImageProcessingConfiguration(II) {
-        II !== this._imageProcessingConfiguration && (!II && this._scene ? this._imageProcessingConfiguration = this._scene.imageProcessingConfiguration : this._imageProcessingConfiguration = II)
+      _attachImageProcessingConfiguration(ss) {
+        ss !== this._imageProcessingConfiguration && (!ss && this._scene ? this._imageProcessingConfiguration = this._scene.imageProcessingConfiguration : this._imageProcessingConfiguration = ss)
       }
       _reset() {}
-      _addFactorGradient(II, RI, sI, QI) {
-        const TI = new WI.g(RI, sI, QI);
-        II.push(TI), II.sort(((II, RI) => II.gradient < RI.gradient ? -1 : II.gradient > RI.gradient ? 1 : 0))
+      _addFactorGradient(ss, ds, xs, Bs) {
+        const Gs = new fs.g(ds, xs, Bs);
+        ss.push(Gs), ss.sort(((ss, ds) => ss.gradient < ds.gradient ? -1 : ss.gradient > ds.gradient ? 1 : 0))
       }
-      _removeFactorGradient(II, RI) {
-        if (!II) return;
-        let sI = 0;
-        for (const WI of II) {
-          if (WI.gradient === RI) {
-            II.splice(sI, 1);
+      _removeFactorGradient(ss, ds) {
+        if (!ss) return;
+        let xs = 0;
+        for (const fs of ss) {
+          if (fs.gradient === ds) {
+            ss.splice(xs, 1);
             break
           }
-          sI++
+          xs++
         }
       }
-      _removeGradientAndTexture(II, RI, sI) {
-        if (!RI) return this;
-        let WI = 0;
-        for (const QI of RI) {
-          if (QI.gradient === II) {
-            RI.splice(WI, 1);
+      _removeGradientAndTexture(ss, ds, xs) {
+        if (!ds) return this;
+        let fs = 0;
+        for (const Bs of ds) {
+          if (Bs.gradient === ss) {
+            ds.splice(fs, 1);
             break
           }
-          WI++
+          fs++
         }
-        return sI && sI.dispose(), this
+        return xs && xs.dispose(), this
       }
-      constructor(II) {
-        this.animations = [], this.renderingGroupId = 0, this.emitter = TI.n.Zero(), this.emitRate = 10, this.manualEmitCount = -1, this.updateSpeed = .01, this._targetStopDuration = 0, this.disposeOnStop = !1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minSize = 1, this.maxSize = 1, this.minScaleX = 1, this.maxScaleX = 1, this.minScaleY = 1, this.maxScaleY = 1, this.minInitialRotation = 0, this.maxInitialRotation = 0, this.minAngularSpeed = 0, this.maxAngularSpeed = 0, this.layerMask = 268435455, this.customShader = null, this.preventAutoStart = !1, this.applyFog = !1, this._wasDispatched = !1, this._rootUrl = "", this.noiseStrength = new TI.n(10, 10, 10), this._attractors = [], this.onAnimationEnd = null, this.blendMode = SI.BLENDMODE_ONEONE, this.forceDepthWrite = !1, this.preWarmCycles = 0, this.preWarmStepOffset = 1, this.spriteCellChangeSpeed = 1, this.startSpriteCellID = 0, this.endSpriteCellID = 0, this.spriteCellWidth = 0, this.spriteCellHeight = 0, this.spriteCellLoop = !0, this.spriteRandomStartCell = !1, this.translationPivot = new TI.j(0, 0), this._animationSheetEnabled = !1, this.beginAnimationOnStart = !1, this.beginAnimationFrom = 0, this.beginAnimationTo = 60, this.beginAnimationLoop = !1, this.worldOffset = new TI.n(0, 0, 0), this._useLogarithmicDepth = !1, this.gravity = TI.n.Zero(), this._colorGradients = null, this._sizeGradients = null, this._lifeTimeGradients = null, this._angularSpeedGradients = null, this._velocityGradients = null, this._limitVelocityGradients = null, this._dragGradients = null, this._emitRateGradients = null, this._startSizeGradients = null, this._rampGradients = null, this._colorRemapGradients = null, this._alphaRemapGradients = null, this.startDelay = 0, this.limitVelocityDamping = .4, this.color1 = new lI.f(1, 1, 1, 1), this.color2 = new lI.f(1, 1, 1, 1), this.colorDead = new lI.f(0, 0, 0, 1), this.textureMask = new lI.f(1, 1, 1, 1), this._isSubEmitter = !1, this._billboardMode = 7, this._isBillboardBased = !0, this._imageProcessingConfigurationDefines = new OI.e, this.id = II, this.name = II
+      constructor(ss) {
+        this.animations = [], this.renderingGroupId = 0, this.emitter = Gs.o.Zero(), this.emitRate = 10, this.manualEmitCount = -1, this.updateSpeed = .01, this._targetStopDuration = 0, this.disposeOnStop = !1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minSize = 1, this.maxSize = 1, this.minScaleX = 1, this.maxScaleX = 1, this.minScaleY = 1, this.maxScaleY = 1, this.minInitialRotation = 0, this.maxInitialRotation = 0, this.minAngularSpeed = 0, this.maxAngularSpeed = 0, this.layerMask = 268435455, this.customShader = null, this.preventAutoStart = !1, this.applyFog = !1, this._wasDispatched = !1, this._rootUrl = "", this.noiseStrength = new Gs.o(10, 10, 10), this._attractors = [], this.onAnimationEnd = null, this.blendMode = es.BLENDMODE_ONEONE, this.forceDepthWrite = !1, this.preWarmCycles = 0, this.preWarmStepOffset = 1, this.spriteCellChangeSpeed = 1, this.startSpriteCellID = 0, this.endSpriteCellID = 0, this.spriteCellWidth = 0, this.spriteCellHeight = 0, this.spriteCellLoop = !0, this.spriteRandomStartCell = !1, this.translationPivot = new Gs.m(0, 0), this._animationSheetEnabled = !1, this.beginAnimationOnStart = !1, this.beginAnimationFrom = 0, this.beginAnimationTo = 60, this.beginAnimationLoop = !1, this.worldOffset = new Gs.o(0, 0, 0), this._useLogarithmicDepth = !1, this.gravity = Gs.o.Zero(), this._colorGradients = null, this._sizeGradients = null, this._lifeTimeGradients = null, this._angularSpeedGradients = null, this._velocityGradients = null, this._limitVelocityGradients = null, this._dragGradients = null, this._emitRateGradients = null, this._startSizeGradients = null, this._rampGradients = null, this._colorRemapGradients = null, this._alphaRemapGradients = null, this.startDelay = 0, this.limitVelocityDamping = .4, this.color1 = new qs.d(1, 1, 1, 1), this.color2 = new qs.d(1, 1, 1, 1), this.colorDead = new qs.d(0, 0, 0, 1), this.textureMask = new qs.d(1, 1, 1, 1), this._isSubEmitter = !1, this._billboardMode = 7, this._isBillboardBased = !0, this._imageProcessingConfigurationDefines = new Es.d, this.id = ss, this.name = ss
       }
-      createPointEmitter(II, RI) {
-        const sI = function(II, RI) {
-          const sI = new JI;
-          return sI.direction1 = II, sI.direction2 = RI, sI
-        }(II, RI);
-        return this.particleEmitterType = sI, sI
+      createPointEmitter(ss, ds) {
+        const xs = function(ss, ds) {
+          const xs = new Ls;
+          return xs.direction1 = ss, xs.direction2 = ds, xs
+        }(ss, ds);
+        return this.particleEmitterType = xs, xs
       }
       createHemisphericEmitter() {
-        const II = function() {
-          return new qI(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
+        const ss = function() {
+          return new Vs(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1);
-        return this.particleEmitterType = II, II
+        return this.particleEmitterType = ss, ss
       }
       createSphereEmitter() {
-        const II = function() {
-          return new XI(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
+        const ss = function() {
+          return new Fs(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1);
-        return this.particleEmitterType = II, II
+        return this.particleEmitterType = ss, ss
       }
       createDirectedSphereEmitter() {
-        const II = function() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new TI.n(0, 1, 0),
-            sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new TI.n(0, 1, 0);
-          return new wI(II, RI, sI)
-        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new TI.n(0, 1, 0), arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new TI.n(0, 1, 0));
-        return this.particleEmitterType = II, II
+        const ss = function() {
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Gs.o(0, 1, 0),
+            xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Gs.o(0, 1, 0);
+          return new is(ss, ds, xs)
+        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Gs.o(0, 1, 0), arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Gs.o(0, 1, 0));
+        return this.particleEmitterType = ss, ss
       }
       createCylinderEmitter() {
-        const II = function() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-            sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-          return new EI.d(II, RI, sI, WI)
+        const ss = function() {
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+            xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+          return new Os.f(ss, ds, xs, fs)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
-        return this.particleEmitterType = II, II
+        return this.particleEmitterType = ss, ss
       }
       createDirectedCylinderEmitter() {
-        const II = function() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-            sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new TI.n(0, 1, 0),
-            QI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new TI.n(0, 1, 0);
-          return new EI.c(II, RI, sI, WI, QI)
-        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new TI.n(0, 1, 0), arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new TI.n(0, 1, 0));
-        return this.particleEmitterType = II, II
+        const ss = function() {
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+            xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Gs.o(0, 1, 0),
+            Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new Gs.o(0, 1, 0);
+          return new Os.d(ss, ds, xs, fs, Bs)
+        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Gs.o(0, 1, 0), arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new Gs.o(0, 1, 0));
+        return this.particleEmitterType = ss, ss
       }
       createConeEmitter() {
-        const II = function() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4;
-          return new kI(II, RI)
+        const ss = function() {
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4;
+          return new ps(ss, ds)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4);
-        return this.particleEmitterType = II, II
+        return this.particleEmitterType = ss, ss
       }
       createDirectedConeEmitter() {
-        const II = function() {
-          let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4,
-            sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new TI.n(0, 1, 0),
-            WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new TI.n(0, 1, 0);
-          return new bI(II, RI, sI, WI)
-        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new TI.n(0, 1, 0), arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new TI.n(0, 1, 0));
-        return this.particleEmitterType = II, II
+        const ss = function() {
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4,
+            xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Gs.o(0, 1, 0),
+            fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Gs.o(0, 1, 0);
+          return new us(ss, ds, xs, fs)
+        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Gs.o(0, 1, 0), arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Gs.o(0, 1, 0));
+        return this.particleEmitterType = ss, ss
       }
-      createBoxEmitter(II, RI, sI, WI) {
-        const QI = new AI.e;
-        return this.particleEmitterType = QI, this.direction1 = II, this.direction2 = RI, this.minEmitBox = sI, this.maxEmitBox = WI, QI
+      createBoxEmitter(ss, ds, xs, fs) {
+        const Bs = new Ns.c;
+        return this.particleEmitterType = Bs, this.direction1 = ss, this.direction2 = ds, this.minEmitBox = xs, this.maxEmitBox = fs, Bs
       }
       createMeshEmitter() {
-        const II = function() {
-          return new xI(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null)
+        const ss = function() {
+          return new gs(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null);
-        return this.particleEmitterType = II, II
+        return this.particleEmitterType = ss, ss
       }
     }
-    SI.BLENDMODE_ONEONE = 0, SI.BLENDMODE_STANDARD = 1, SI.BLENDMODE_ADD = 2, SI.BLENDMODE_MULTIPLY = 3, SI.BLENDMODE_MULTIPLYADD = 4, SI.BLENDMODE_SUBTRACT = -1;
-    class HI {
+    es.BLENDMODE_ONEONE = 0, es.BLENDMODE_STANDARD = 1, es.BLENDMODE_ADD = 2, es.BLENDMODE_MULTIPLY = 3, es.BLENDMODE_MULTIPLYADD = 4, es.BLENDMODE_SUBTRACT = -1;
+    class Rs {
       constructor() {
-        this.attachedSubEmitters = null, this.currentColor1 = new lI.f(0, 0, 0, 0), this.currentColor2 = new lI.f(0, 0, 0, 0), this.currentSize1 = 0, this.currentSize2 = 0, this.currentAngularSpeed1 = 0, this.currentAngularSpeed2 = 0, this.currentVelocity1 = 0, this.currentVelocity2 = 0, this.scaledDirection = TI.n.Zero(), this.currentLimitVelocity1 = 0, this.currentLimitVelocity2 = 0, this.currentDrag1 = 0, this.currentDrag2 = 0
+        this.attachedSubEmitters = null, this.currentColor1 = new qs.d(0, 0, 0, 0), this.currentColor2 = new qs.d(0, 0, 0, 0), this.currentSize1 = 0, this.currentSize2 = 0, this.currentAngularSpeed1 = 0, this.currentAngularSpeed2 = 0, this.currentVelocity1 = 0, this.currentVelocity2 = 0, this.scaledDirection = Gs.o.Zero(), this.currentLimitVelocity1 = 0, this.currentLimitVelocity2 = 0, this.currentDrag1 = 0, this.currentDrag2 = 0
       }
       reset() {
         this.currentColorGradient = null, this.currentSizeGradient = null, this.currentAngularSpeedGradient = null, this.currentVelocityGradient = null, this.currentLimitVelocityGradient = null, this.currentDragGradient = null, this.randomCellOffset = void 0, this.randomNoiseCoordinates1 = null, this.randomNoiseCoordinates2 = null
       }
     }
-    class pI {
-      constructor(II) {
-        this.particleSystem = II, this.position = TI.n.Zero(), this.direction = TI.n.Zero(), this.color = new lI.f(0, 0, 0, 0), this.colorStep = new lI.f(0, 0, 0, 0), this.initialColor = new lI.f(0, 0, 0, 0), this.colorDead = new lI.f(0, 0, 0, 0), this.lifeTime = 1, this.age = 0, this.size = 0, this.scale = new TI.j(1, 1), this.angle = 0, this.angularSpeed = 0, this.cellIndex = 0, this.metadata = null, this._properties = new HI, this.id = pI._Count++, this.particleSystem.isAnimationSheetEnabled && this._updateCellInfoFromSystem()
+    class Ss {
+      constructor(ss) {
+        this.particleSystem = ss, this.position = Gs.o.Zero(), this.direction = Gs.o.Zero(), this.color = new qs.d(0, 0, 0, 0), this.colorStep = new qs.d(0, 0, 0, 0), this.initialColor = new qs.d(0, 0, 0, 0), this.colorDead = new qs.d(0, 0, 0, 0), this.lifeTime = 1, this.age = 0, this.size = 0, this.scale = new Gs.m(1, 1), this.angle = 0, this.angularSpeed = 0, this.cellIndex = 0, this.metadata = null, this._properties = new Rs, this.id = Ss._Count++, this.particleSystem.isAnimationSheetEnabled && this._updateCellInfoFromSystem()
       }
       _updateCellInfoFromSystem() {
         this.cellIndex = this.particleSystem.startSpriteCellID
       }
       updateCellIndex() {
-        let II = this.age,
-          RI = this.particleSystem.spriteCellChangeSpeed;
-        this.particleSystem.spriteRandomStartCell && (void 0 === this._properties.randomCellOffset && (this._properties.randomCellOffset = Math.random() * this.lifeTime), 0 === RI ? (RI = 1, II = this._properties.randomCellOffset) : II += this._properties.randomCellOffset);
-        const sI = this._properties.initialEndSpriteCellId - this._properties.initialStartSpriteCellId + 1;
-        let WI;
-        WI = this._properties.initialSpriteCellLoop ? (0, zI.Clamp)(II * RI % this.lifeTime / this.lifeTime) : (0, zI.Clamp)(II * RI / this.lifeTime), this.cellIndex = this._properties.initialStartSpriteCellId + WI * sI | 0
+        let ss = this.age,
+          ds = this.particleSystem.spriteCellChangeSpeed;
+        this.particleSystem.spriteRandomStartCell && (void 0 === this._properties.randomCellOffset && (this._properties.randomCellOffset = Math.random() * this.lifeTime), 0 === ds ? (ds = 1, ss = this._properties.randomCellOffset) : ss += this._properties.randomCellOffset);
+        const xs = this._properties.initialEndSpriteCellId - this._properties.initialStartSpriteCellId + 1;
+        let fs;
+        fs = this._properties.initialSpriteCellLoop ? (0, ws.Clamp)(ss * ds % this.lifeTime / this.lifeTime) : (0, ws.Clamp)(ss * ds / this.lifeTime), this.cellIndex = this._properties.initialStartSpriteCellId + fs * xs | 0
       }
-      _inheritParticleInfoToSubEmitter(II) {
-        if (II.particleSystem.emitter.position) {
-          const RI = II.particleSystem.emitter;
-          if (RI.position.VV(this.position), II.inheritDirection) {
-            const II = TI.i.VJ[0];
-            this.direction.normalizeToRef(II), RI.setDirection(II, 0, Math.PI / 2)
+      _inheritParticleInfoToSubEmitter(ss) {
+        if (ss.particleSystem.emitter.position) {
+          const ds = ss.particleSystem.emitter;
+          if (ds.position.Xk(this.position), ss.inheritDirection) {
+            const ss = Gs.k.kK[0];
+            this.direction.normalizeToRef(ss), ds.setDirection(ss, 0, Math.PI / 2)
           }
         } else {
-          II.particleSystem.emitter.VV(this.position)
+          ss.particleSystem.emitter.Xk(this.position)
         }
-        this.direction.scaleToRef(II.inheritedVelocityAmount / 2, TI.i.VJ[0]), II.particleSystem._inheritedVelocityOffset.VV(TI.i.VJ[0])
+        this.direction.scaleToRef(ss.inheritedVelocityAmount / 2, Gs.k.kK[0]), ss.particleSystem._inheritedVelocityOffset.Xk(Gs.k.kK[0])
       }
       _inheritParticleInfoToSubEmitters() {
         if (this._properties.attachedSubEmitters && this._properties.attachedSubEmitters.length > 0)
-          for (const II of this._properties.attachedSubEmitters) this._inheritParticleInfoToSubEmitter(II)
+          for (const ss of this._properties.attachedSubEmitters) this._inheritParticleInfoToSubEmitter(ss)
       }
       _reset() {
-        this._properties.onReset && this._properties.onReset(), this.age = 0, this.id = pI._Count++, this._properties.reset(), this.metadata = null, this.cellIndex = this.particleSystem.startSpriteCellID
+        this._properties.onReset && this._properties.onReset(), this.age = 0, this.id = Ss._Count++, this._properties.reset(), this.metadata = null, this.cellIndex = this.particleSystem.startSpriteCellID
       }
-      copyTo(II) {
-        II.position.VV(this.position), this._properties.initialDirection ? II._properties.initialDirection ? II._properties.initialDirection.VV(this._properties.initialDirection) : II._properties.initialDirection = this._properties.initialDirection.clone() : II._properties.initialDirection = null, II.direction.VV(this.direction), this._properties.localPosition && (II._properties.localPosition ? II._properties.localPosition.VV(this._properties.localPosition) : II._properties.localPosition = this._properties.localPosition.clone()), II.color.VV(this.color), II.colorStep.VV(this.colorStep), II.initialColor.VV(this.initialColor), II.colorDead.VV(this.colorDead), II.lifeTime = this.lifeTime, II.age = this.age, II._properties.randomCellOffset = this._properties.randomCellOffset, II.size = this.size, II.scale.VV(this.scale), II.angle = this.angle, II.angularSpeed = this.angularSpeed, II.particleSystem = this.particleSystem, II.cellIndex = this.cellIndex, II.id = this.id, II._properties.attachedSubEmitters = this._properties.attachedSubEmitters, this._properties.currentColorGradient && (II._properties.currentColorGradient = this._properties.currentColorGradient, II._properties.currentColor1.VV(this._properties.currentColor1), II._properties.currentColor2.VV(this._properties.currentColor2)), this._properties.currentSizeGradient && (II._properties.currentSizeGradient = this._properties.currentSizeGradient, II._properties.currentSize1 = this._properties.currentSize1, II._properties.currentSize2 = this._properties.currentSize2), this._properties.currentAngularSpeedGradient && (II._properties.currentAngularSpeedGradient = this._properties.currentAngularSpeedGradient, II._properties.currentAngularSpeed1 = this._properties.currentAngularSpeed1, II._properties.currentAngularSpeed2 = this._properties.currentAngularSpeed2), this._properties.currentVelocityGradient && (II._properties.currentVelocityGradient = this._properties.currentVelocityGradient, II._properties.currentVelocity1 = this._properties.currentVelocity1, II._properties.currentVelocity2 = this._properties.currentVelocity2), this._properties.currentLimitVelocityGradient && (II._properties.currentLimitVelocityGradient = this._properties.currentLimitVelocityGradient, II._properties.currentLimitVelocity1 = this._properties.currentLimitVelocity1, II._properties.currentLimitVelocity2 = this._properties.currentLimitVelocity2), this._properties.currentDragGradient && (II._properties.currentDragGradient = this._properties.currentDragGradient, II._properties.currentDrag1 = this._properties.currentDrag1, II._properties.currentDrag2 = this._properties.currentDrag2), this.particleSystem.isAnimationSheetEnabled && (II._properties.initialStartSpriteCellId = this._properties.initialStartSpriteCellId, II._properties.initialEndSpriteCellId = this._properties.initialEndSpriteCellId, II._properties.initialSpriteCellLoop = this._properties.initialSpriteCellLoop), this.particleSystem.useRampGradients && (II.remapData && this.remapData ? II.remapData.VV(this.remapData) : II.remapData = new TI.r(0, 0, 0, 0)), this._properties.randomNoiseCoordinates1 && this._properties.randomNoiseCoordinates2 && (II._properties.randomNoiseCoordinates1 && II._properties.randomNoiseCoordinates2 ? (II._properties.randomNoiseCoordinates1.VV(this._properties.randomNoiseCoordinates1), II._properties.randomNoiseCoordinates2.VV(this._properties.randomNoiseCoordinates2)) : (II._properties.randomNoiseCoordinates1 = this._properties.randomNoiseCoordinates1.clone(), II._properties.randomNoiseCoordinates2 = this._properties.randomNoiseCoordinates2.clone())), II.metadata = this.metadata
+      copyTo(ss) {
+        ss.position.Xk(this.position), this._properties.initialDirection ? ss._properties.initialDirection ? ss._properties.initialDirection.Xk(this._properties.initialDirection) : ss._properties.initialDirection = this._properties.initialDirection.clone() : ss._properties.initialDirection = null, ss.direction.Xk(this.direction), this._properties.localPosition && (ss._properties.localPosition ? ss._properties.localPosition.Xk(this._properties.localPosition) : ss._properties.localPosition = this._properties.localPosition.clone()), ss.color.Xk(this.color), ss.colorStep.Xk(this.colorStep), ss.initialColor.Xk(this.initialColor), ss.colorDead.Xk(this.colorDead), ss.lifeTime = this.lifeTime, ss.age = this.age, ss._properties.randomCellOffset = this._properties.randomCellOffset, ss.size = this.size, ss.scale.Xk(this.scale), ss.angle = this.angle, ss.angularSpeed = this.angularSpeed, ss.particleSystem = this.particleSystem, ss.cellIndex = this.cellIndex, ss.id = this.id, ss._properties.attachedSubEmitters = this._properties.attachedSubEmitters, this._properties.currentColorGradient && (ss._properties.currentColorGradient = this._properties.currentColorGradient, ss._properties.currentColor1.Xk(this._properties.currentColor1), ss._properties.currentColor2.Xk(this._properties.currentColor2)), this._properties.currentSizeGradient && (ss._properties.currentSizeGradient = this._properties.currentSizeGradient, ss._properties.currentSize1 = this._properties.currentSize1, ss._properties.currentSize2 = this._properties.currentSize2), this._properties.currentAngularSpeedGradient && (ss._properties.currentAngularSpeedGradient = this._properties.currentAngularSpeedGradient, ss._properties.currentAngularSpeed1 = this._properties.currentAngularSpeed1, ss._properties.currentAngularSpeed2 = this._properties.currentAngularSpeed2), this._properties.currentVelocityGradient && (ss._properties.currentVelocityGradient = this._properties.currentVelocityGradient, ss._properties.currentVelocity1 = this._properties.currentVelocity1, ss._properties.currentVelocity2 = this._properties.currentVelocity2), this._properties.currentLimitVelocityGradient && (ss._properties.currentLimitVelocityGradient = this._properties.currentLimitVelocityGradient, ss._properties.currentLimitVelocity1 = this._properties.currentLimitVelocity1, ss._properties.currentLimitVelocity2 = this._properties.currentLimitVelocity2), this._properties.currentDragGradient && (ss._properties.currentDragGradient = this._properties.currentDragGradient, ss._properties.currentDrag1 = this._properties.currentDrag1, ss._properties.currentDrag2 = this._properties.currentDrag2), this.particleSystem.isAnimationSheetEnabled && (ss._properties.initialStartSpriteCellId = this._properties.initialStartSpriteCellId, ss._properties.initialEndSpriteCellId = this._properties.initialEndSpriteCellId, ss._properties.initialSpriteCellLoop = this._properties.initialSpriteCellLoop), this.particleSystem.useRampGradients && (ss.remapData && this.remapData ? ss.remapData.Xk(this.remapData) : ss.remapData = new Gs.p(0, 0, 0, 0)), this._properties.randomNoiseCoordinates1 && this._properties.randomNoiseCoordinates2 && (ss._properties.randomNoiseCoordinates1 && ss._properties.randomNoiseCoordinates2 ? (ss._properties.randomNoiseCoordinates1.Xk(this._properties.randomNoiseCoordinates1), ss._properties.randomNoiseCoordinates2.Xk(this._properties.randomNoiseCoordinates2)) : (ss._properties.randomNoiseCoordinates1 = this._properties.randomNoiseCoordinates1.clone(), ss._properties.randomNoiseCoordinates2 = this._properties.randomNoiseCoordinates2.clone())), ss.metadata = this.metadata
       }
     }
-    pI._Count = 0;
-    var vI = sI(44704);
-    class KI {
+    Ss._Count = 0;
+    var bs = xs(44815);
+    class Ws {
       get currentFrame() {
         return this._currentFrame
       }
@@ -1785,247 +1785,247 @@ export const modules = {
       get isAdditive() {
         return this._host && this._host.isAdditive
       }
-      constructor(II, RI, sI, WI) {
-        if (this._events = new Array, this._currentFrame = 0, this._originalValue = new Array, this._originalBlendValue = null, this._offsetsCache = {}, this._highLimitsCache = {}, this._stopped = !1, this._blendingFactor = 0, this._currentValue = null, this._currentActiveTarget = null, this._directTarget = null, this._targetPath = "", this._weight = 1, this._absoluteFrameOffset = 0, this._previousElapsedTime = 0, this._yoyoDirection = 1, this._previousAbsoluteFrame = 0, this._playbackFrom = 0, this._playbackTo = 0, this._playbackFrames = 0, this._playbackProgress = 0, this._playbackSyncRoot = null, this._playbackJumped = !1, this._playbackSyncMasterPlayed = 0, this._playbackSyncMasterFrame = 0, this._targetIsArray = !1, this._coreRuntimeAnimation = null, this._animation = RI, this.ZA = II, this._scene = sI, this._host = WI, this._activeTargets = [], RI._runtimeAnimations.push(this), this._animationState = {
+      constructor(ss, ds, xs, fs) {
+        if (this._events = new Array, this._currentFrame = 0, this._originalValue = new Array, this._originalBlendValue = null, this._offsetsCache = {}, this._highLimitsCache = {}, this._stopped = !1, this._blendingFactor = 0, this._currentValue = null, this._currentActiveTarget = null, this._directTarget = null, this._targetPath = "", this._weight = 1, this._absoluteFrameOffset = 0, this._previousElapsedTime = 0, this._yoyoDirection = 1, this._previousAbsoluteFrame = 0, this._playbackFrom = 0, this._playbackTo = 0, this._playbackFrames = 0, this._playbackProgress = 0, this._playbackSyncRoot = null, this._playbackJumped = !1, this._playbackSyncMasterPlayed = 0, this._playbackSyncMasterFrame = 0, this._targetIsArray = !1, this._coreRuntimeAnimation = null, this._animation = ds, this.aE = ss, this._scene = xs, this._host = fs, this._activeTargets = [], ds._runtimeAnimations.push(this), this._animationState = {
             key: 0,
             repeatCount: 0,
-            iI: this._getCorrectLoopMode()
-          }, this._animation.dataType === vI.d.ANIMATIONTYPE_MATRIX && (this._animationState.workValue = TI.c.Zero()), this._keys = this._animation.getKeys(), this._minFrame = this._keys[0].frame, this._maxFrame = this._keys[this._keys.length - 1].frame, 0 !== this._minFrame) {
-          const II = {
+            gJ: this._getCorrectLoopMode()
+          }, this._animation.dataType === bs.c.ANIMATIONTYPE_MATRIX && (this._animationState.workValue = Gs.d.Zero()), this._keys = this._animation.getKeys(), this._minFrame = this._keys[0].frame, this._maxFrame = this._keys[this._keys.length - 1].frame, 0 !== this._minFrame) {
+          const ss = {
             frame: 0,
             value: this._keys[0].value
           };
-          this._keys.splice(0, 0, II)
+          this._keys.splice(0, 0, ss)
         }
-        if (this.ZA instanceof Array) {
-          let II = 0;
-          for (const RI of this.ZA) this._preparePath(RI, II), this._getOriginalValues(II), II++;
+        if (this.aE instanceof Array) {
+          let ss = 0;
+          for (const ds of this.aE) this._preparePath(ds, ss), this._getOriginalValues(ss), ss++;
           this._targetIsArray = !0
-        } else this._preparePath(this.ZA), this._getOriginalValues(), this._targetIsArray = !1, this._directTarget = this._activeTargets[0];
-        const QI = RI.getEvents();
-        if (QI && QI.length > 0)
-          for (const TI of QI) this._events.push(TI._clone());
-        this._enableBlending = II && II.animationPropertiesOverride ? II.animationPropertiesOverride.enableBlending : this._animation.enableBlending
+        } else this._preparePath(this.aE), this._getOriginalValues(), this._targetIsArray = !1, this._directTarget = this._activeTargets[0];
+        const Bs = ds.getEvents();
+        if (Bs && Bs.length > 0)
+          for (const Gs of Bs) this._events.push(Gs._clone());
+        this._enableBlending = ss && ss.animationPropertiesOverride ? ss.animationPropertiesOverride.enableBlending : this._animation.enableBlending
       }
-      _preparePath(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const sI = this._animation.targetPropertyPath;
-        if (sI.length > 1) {
-          let WI = II;
-          for (let II = 0; II < sI.length - 1; II++) {
-            const RI = sI[II];
-            if (WI = WI[RI], void 0 === WI) throw new Error(`Invalid property (${RI}) in property path (${sI.join(".")})`)
+      _preparePath(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const xs = this._animation.targetPropertyPath;
+        if (xs.length > 1) {
+          let fs = ss;
+          for (let ss = 0; ss < xs.length - 1; ss++) {
+            const ds = xs[ss];
+            if (fs = fs[ds], void 0 === fs) throw new Error(`Invalid property (${ds}) in property path (${xs.join(".")})`)
           }
-          this._targetPath = sI[sI.length - 1], this._activeTargets[RI] = WI
-        } else this._targetPath = sI[0], this._activeTargets[RI] = II;
-        if (void 0 === this._activeTargets[RI][this._targetPath]) throw new Error(`Invalid property (${this._targetPath}) in property path (${sI.join(".")})`)
+          this._targetPath = xs[xs.length - 1], this._activeTargets[ds] = fs
+        } else this._targetPath = xs[0], this._activeTargets[ds] = ss;
+        if (void 0 === this._activeTargets[ds][this._targetPath]) throw new Error(`Invalid property (${this._targetPath}) in property path (${xs.join(".")})`)
       }
       get animation() {
         return this._animation
       }
       reset() {
         if (arguments.length > 0 && void 0 !== arguments[0] && arguments[0])
-          if (this.ZA instanceof Array) {
-            let II = 0;
-            for (const RI of this.ZA) void 0 !== this._originalValue[II] && this._setValue(RI, this._activeTargets[II], this._originalValue[II], -1, II), II++
-          } else void 0 !== this._originalValue[0] && this._setValue(this.ZA, this._directTarget, this._originalValue[0], -1, 0);
+          if (this.aE instanceof Array) {
+            let ss = 0;
+            for (const ds of this.aE) void 0 !== this._originalValue[ss] && this._setValue(ds, this._activeTargets[ss], this._originalValue[ss], -1, ss), ss++
+          } else void 0 !== this._originalValue[0] && this._setValue(this.aE, this._directTarget, this._originalValue[0], -1, 0);
         this._offsetsCache = {}, this._highLimitsCache = {}, this._currentFrame = 0, this._blendingFactor = 0;
-        for (let II = 0; II < this._events.length; II++) this._events[II].isDone = !1
+        for (let ss = 0; ss < this._events.length; ss++) this._events[ss].isDone = !1
       }
       isStopped() {
         return this._stopped
       }
       dispose() {
-        const II = this._animation.runtimeAnimations.indexOf(this);
-        II > -1 && this._animation.runtimeAnimations.splice(II, 1)
+        const ss = this._animation.runtimeAnimations.indexOf(this);
+        ss > -1 && this._animation.runtimeAnimations.splice(ss, 1)
       }
-      setValue(II, RI) {
+      setValue(ss, ds) {
         if (this._targetIsArray)
-          for (let sI = 0; sI < this.ZA.length; sI++) {
-            const WI = this.ZA[sI];
-            this._setValue(WI, this._activeTargets[sI], II, RI, sI)
-          } else this._setValue(this.ZA, this._directTarget, II, RI, 0)
+          for (let xs = 0; xs < this.aE.length; xs++) {
+            const fs = this.aE[xs];
+            this._setValue(fs, this._activeTargets[xs], ss, ds, xs)
+          } else this._setValue(this.aE, this._directTarget, ss, ds, 0)
       }
       _getOriginalValues() {
-        let II, RI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        const sI = this._activeTargets[RI];
-        if (vI.d.InheritOriginalValueFromActiveAnimations) {
-          const II = this._scene._activeAnimatables;
-          for (let WI = 0; WI < II.length; WI++) {
-            const QI = II[WI]._runtimeAnimations;
-            for (let II = 0; II < QI.length; II++) {
-              const WI = QI[II];
-              if (WI !== this && WI._targetPath === this._targetPath)
-                for (let II = 0; II < WI._activeTargets.length; II++)
-                  if (WI._activeTargets[II] === sI && void 0 !== WI._originalValue[II]) return void(WI._originalValue[II] && WI._originalValue[II].clone ? this._originalValue[RI] = WI._originalValue[II].clone() : this._originalValue[RI] = WI._originalValue[II])
+        let ss, ds = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        const xs = this._activeTargets[ds];
+        if (bs.c.InheritOriginalValueFromActiveAnimations) {
+          const ss = this._scene._activeAnimatables;
+          for (let fs = 0; fs < ss.length; fs++) {
+            const Bs = ss[fs]._runtimeAnimations;
+            for (let ss = 0; ss < Bs.length; ss++) {
+              const fs = Bs[ss];
+              if (fs !== this && fs._targetPath === this._targetPath)
+                for (let ss = 0; ss < fs._activeTargets.length; ss++)
+                  if (fs._activeTargets[ss] === xs && void 0 !== fs._originalValue[ss]) return void(fs._originalValue[ss] && fs._originalValue[ss].clone ? this._originalValue[ds] = fs._originalValue[ss].clone() : this._originalValue[ds] = fs._originalValue[ss])
             }
           }
         }
-        II = sI.getLocalMatrix && "_matrix" === this._targetPath ? sI.getLocalMatrix() : sI[this._targetPath], II && II.clone ? this._originalValue[RI] = II.clone() : this._originalValue[RI] = II
+        ss = xs.getLocalMatrix && "_matrix" === this._targetPath ? xs.getLocalMatrix() : xs[this._targetPath], ss && ss.clone ? this._originalValue[ds] = ss.clone() : this._originalValue[ds] = ss
       }
-      _registerTargetForLateAnimationBinding(II, RI) {
-        const sI = II.target;
-        this._scene._registeredForLateAnimationBindings.pushNoDuplicate(sI), sI._lateAnimationHolders || (sI._lateAnimationHolders = {}), sI._lateAnimationHolders[II.targetPath] || (sI._lateAnimationHolders[II.targetPath] = {
+      _registerTargetForLateAnimationBinding(ss, ds) {
+        const xs = ss.target;
+        this._scene._registeredForLateAnimationBindings.pushNoDuplicate(xs), xs._lateAnimationHolders || (xs._lateAnimationHolders = {}), xs._lateAnimationHolders[ss.targetPath] || (xs._lateAnimationHolders[ss.targetPath] = {
           totalWeight: 0,
           totalAdditiveWeight: 0,
           animations: [],
           additiveAnimations: [],
-          originalValue: RI
-        }), II.isAdditive ? (sI._lateAnimationHolders[II.targetPath].additiveAnimations.push(II), sI._lateAnimationHolders[II.targetPath].totalAdditiveWeight += II.weight) : (sI._lateAnimationHolders[II.targetPath].animations.push(II), sI._lateAnimationHolders[II.targetPath].totalWeight += II.weight)
+          originalValue: ds
+        }), ss.isAdditive ? (xs._lateAnimationHolders[ss.targetPath].additiveAnimations.push(ss), xs._lateAnimationHolders[ss.targetPath].totalAdditiveWeight += ss.weight) : (xs._lateAnimationHolders[ss.targetPath].animations.push(ss), xs._lateAnimationHolders[ss.targetPath].totalWeight += ss.weight)
       }
-      _setValue(II, RI, sI, WI, QI) {
-        const eI = this._scene._animationWrites,
-          gI = this._scene._animationWriteCount++;
-        let MI = eI[gI];
-        if (MI || (MI = eI[gI] = {
+      _setValue(ss, ds, xs, fs, Bs) {
+        const Ys = this._scene._animationWrites,
+          Xs = this._scene._animationWriteCount++;
+        let rs = Ys[Xs];
+        if (rs || (rs = Ys[Xs] = {
             runtimeAnimation: this,
-            target: II,
-            weight: WI,
+            target: ss,
+            weight: fs,
             additive: !1,
             blendingFactor: 1,
-            XX: !1
-          }), MI.runtimeAnimation = this, MI.target = II, MI.weight = WI, MI.additive = this.isAdditive, MI.XX = !1, this._currentActiveTarget = RI, this._weight = WI, this._enableBlending && this._blendingFactor <= 1) {
+            SL: !1
+          }), rs.runtimeAnimation = this, rs.target = ss, rs.weight = fs, rs.additive = this.isAdditive, rs.SL = !1, this._currentActiveTarget = ds, this._weight = fs, this._enableBlending && this._blendingFactor <= 1) {
           if (!this._originalBlendValue) {
-            const II = RI[this._targetPath];
-            II.clone ? this._originalBlendValue = II.clone() : this._originalBlendValue = II
+            const ss = ds[this._targetPath];
+            ss.clone ? this._originalBlendValue = ss.clone() : this._originalBlendValue = ss
           }
-          this._originalBlendValue.m ? vI.d.AllowMatrixDecomposeForInterpolation ? this._currentValue ? TI.c.DecomposeLerpToRef(this._originalBlendValue, sI, this._blendingFactor, this._currentValue) : this._currentValue = TI.c.DecomposeLerp(this._originalBlendValue, sI, this._blendingFactor) : this._currentValue ? TI.c.LerpToRef(this._originalBlendValue, sI, this._blendingFactor, this._currentValue) : this._currentValue = TI.c.Lerp(this._originalBlendValue, sI, this._blendingFactor) : this._currentValue = vI.d._UniversalLerp(this._originalBlendValue, sI, this._blendingFactor);
-          const WI = II && II.animationPropertiesOverride ? II.animationPropertiesOverride.blendingSpeed : this._animation.blendingSpeed;
-          MI.blendingFactor = this._blendingFactor, this._blendingFactor += WI
-        } else MI.blendingFactor = 1, this._currentValue ? this._currentValue.VV ? this._currentValue.VV(sI) : this._currentValue = sI : this._currentValue = sI?.clone ? sI.clone() : sI; - 1 !== WI ? this._registerTargetForLateAnimationBinding(this, this._originalValue[QI]) : this._animationState.iI === vI.d.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT ? this._currentValue.addToRef ? this._currentValue.addToRef(this._originalValue[QI], RI[this._targetPath]) : RI[this._targetPath] = this._originalValue[QI] + this._currentValue : RI[this._targetPath] = this._currentValue, II.ZQI && II.ZQI(this._animation.targetProperty)
+          this._originalBlendValue.m ? bs.c.AllowMatrixDecomposeForInterpolation ? this._currentValue ? Gs.d.DecomposeLerpToRef(this._originalBlendValue, xs, this._blendingFactor, this._currentValue) : this._currentValue = Gs.d.DecomposeLerp(this._originalBlendValue, xs, this._blendingFactor) : this._currentValue ? Gs.d.LerpToRef(this._originalBlendValue, xs, this._blendingFactor, this._currentValue) : this._currentValue = Gs.d.Lerp(this._originalBlendValue, xs, this._blendingFactor) : this._currentValue = bs.c._UniversalLerp(this._originalBlendValue, xs, this._blendingFactor);
+          const fs = ss && ss.animationPropertiesOverride ? ss.animationPropertiesOverride.blendingSpeed : this._animation.blendingSpeed;
+          rs.blendingFactor = this._blendingFactor, this._blendingFactor += fs
+        } else rs.blendingFactor = 1, this._currentValue ? this._currentValue.Xk ? this._currentValue.Xk(xs) : this._currentValue = xs : this._currentValue = xs?.clone ? xs.clone() : xs; - 1 !== fs ? this._registerTargetForLateAnimationBinding(this, this._originalValue[Bs]) : this._animationState.gJ === bs.c.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT ? this._currentValue.addToRef ? this._currentValue.addToRef(this._originalValue[Bs], ds[this._targetPath]) : ds[this._targetPath] = this._originalValue[Bs] + this._currentValue : ds[this._targetPath] = this._currentValue, ss.MJs && ss.MJs(this._animation.targetProperty)
       }
       _getCorrectLoopMode() {
-        if (this.ZA && this.ZA.animationPropertiesOverride) {
-          return "MorphTarget" === this.ZA.getClassName?.() && null == this.ZA._animationPropertiesOverride ? this._animation.iI : this.ZA.animationPropertiesOverride.iI
+        if (this.aE && this.aE.animationPropertiesOverride) {
+          return "MorphTarget" === this.aE.getClassName?.() && null == this.aE._animationPropertiesOverride ? this._animation.gJ : this.aE.animationPropertiesOverride.gJ
         }
-        return this._animation.iI
+        return this._animation.gJ
       }
-      goToFrame(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        const sI = this._animation.getKeys();
-        II < sI[0].frame ? II = sI[0].frame : II > sI[sI.length - 1].frame && (II = sI[sI.length - 1].frame);
-        const WI = this._events;
-        if (WI.length)
-          for (let TI = 0; TI < WI.length; TI++) WI[TI].onlyOnce || (WI[TI].isDone = WI[TI].frame < II);
-        this._currentFrame = II;
-        const QI = this._animation._interpolate(II, this._animationState);
-        this.setValue(QI, RI)
+      goToFrame(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        const xs = this._animation.getKeys();
+        ss < xs[0].frame ? ss = xs[0].frame : ss > xs[xs.length - 1].frame && (ss = xs[xs.length - 1].frame);
+        const fs = this._events;
+        if (fs.length)
+          for (let Gs = 0; Gs < fs.length; Gs++) fs[Gs].onlyOnce || (fs[Gs].isDone = fs[Gs].frame < ss);
+        this._currentFrame = ss;
+        const Bs = this._animation._interpolate(ss, this._animationState);
+        this.setValue(Bs, ds)
       }
-      _prepareForSpeedRatioChange(II) {
-        const RI = this._previousElapsedTime * (this._animation.framePerSecond * II) / 1e3;
-        this._absoluteFrameOffset = this._previousAbsoluteFrame - RI
+      _prepareForSpeedRatioChange(ss) {
+        const ds = this._previousElapsedTime * (this._animation.framePerSecond * ss) / 1e3;
+        this._absoluteFrameOffset = this._previousAbsoluteFrame - ds
       }
-      animate(II, RI, sI, WI, QI) {
-        let TI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : -1;
-        const eI = this._animation,
-          gI = eI.targetPropertyPath;
-        if (!gI || gI.length < 1) return this._stopped = !0, !1;
-        let MI, OI = !0;
-        const lI = this._events;
-        let AI;
-        if (this._coreRuntimeAnimation) AI = sI - RI, MI = this._coreRuntimeAnimation.currentFrame, this._currentFrame = MI, this._animationState.repeatCount = this._coreRuntimeAnimation._animationState.repeatCount, this._animationState.highLimitValue = this._coreRuntimeAnimation._animationState.highLimitValue, this._animationState.offsetValue = this._coreRuntimeAnimation._animationState.offsetValue, this._playbackFrom = this._coreRuntimeAnimation._playbackFrom, this._playbackTo = this._coreRuntimeAnimation._playbackTo, this._playbackFrames = this._coreRuntimeAnimation._playbackFrames, this._playbackProgress = this._coreRuntimeAnimation._playbackProgress, this._playbackJumped = this._coreRuntimeAnimation._playbackJumped, this._playbackSyncRoot = this._coreRuntimeAnimation._playbackSyncRoot;
+      animate(ss, ds, xs, fs, Bs) {
+        let Gs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : -1;
+        const Ys = this._animation,
+          Xs = Ys.targetPropertyPath;
+        if (!Xs || Xs.length < 1) return this._stopped = !0, !1;
+        let rs, Es = !0;
+        const qs = this._events;
+        let Ns;
+        if (this._coreRuntimeAnimation) Ns = xs - ds, rs = this._coreRuntimeAnimation.currentFrame, this._currentFrame = rs, this._animationState.repeatCount = this._coreRuntimeAnimation._animationState.repeatCount, this._animationState.highLimitValue = this._coreRuntimeAnimation._animationState.highLimitValue, this._animationState.offsetValue = this._coreRuntimeAnimation._animationState.offsetValue, this._playbackFrom = this._coreRuntimeAnimation._playbackFrom, this._playbackTo = this._coreRuntimeAnimation._playbackTo, this._playbackFrames = this._coreRuntimeAnimation._playbackFrames, this._playbackProgress = this._coreRuntimeAnimation._playbackProgress, this._playbackJumped = this._coreRuntimeAnimation._playbackJumped, this._playbackSyncRoot = this._coreRuntimeAnimation._playbackSyncRoot;
         else {
-          let TI;
-          (RI < this._minFrame || RI > this._maxFrame) && (RI = this._minFrame), (sI < this._minFrame || sI > this._maxFrame) && (sI = this._maxFrame), AI = sI - RI;
-          let gI = II * (eI.framePerSecond * QI) / 1e3 + this._absoluteFrameOffset,
-            cI = 0,
-            zI = !1;
-          const JI = WI && this._animationState.iI === vI.d.ANIMATIONLOOPMODE_YOYO;
-          if (JI) {
-            const II = (gI - RI) / AI,
-              sI = Math.sin(II * Math.PI);
-            gI = Math.abs(sI) * AI + RI;
-            const WI = sI >= 0 ? 1 : -1;
-            this._yoyoDirection !== WI && (zI = !0), this._yoyoDirection = WI
+          let Gs;
+          (ds < this._minFrame || ds > this._maxFrame) && (ds = this._minFrame), (xs < this._minFrame || xs > this._maxFrame) && (xs = this._maxFrame), Ns = xs - ds;
+          let Xs = ss * (Ys.framePerSecond * Bs) / 1e3 + this._absoluteFrameOffset,
+            Ks = 0,
+            ws = !1;
+          const Ls = fs && this._animationState.gJ === bs.c.ANIMATIONLOOPMODE_YOYO;
+          if (Ls) {
+            const ss = (Xs - ds) / Ns,
+              xs = Math.sin(ss * Math.PI);
+            Xs = Math.abs(xs) * Ns + ds;
+            const fs = xs >= 0 ? 1 : -1;
+            this._yoyoDirection !== fs && (ws = !0), this._yoyoDirection = fs
           }
-          if (this._previousElapsedTime = II, this._previousAbsoluteFrame = gI, !WI && sI >= RI && (gI >= AI && QI > 0 || gI <= 0 && QI < 0)) OI = !1, cI = eI.evaluate(sI);
-          else if (!WI && RI >= sI && (gI <= AI && QI < 0 || gI >= 0 && QI > 0)) OI = !1, cI = eI.evaluate(RI);
-          else if (this._animationState.iI !== vI.d.ANIMATIONLOOPMODE_CYCLE) {
-            const II = sI.toString() + RI.toString();
-            if (!this._offsetsCache[II]) {
-              this._animationState.repeatCount = 0, this._animationState.iI = vI.d.ANIMATIONLOOPMODE_CYCLE;
-              const WI = eI._interpolate(RI, this._animationState),
-                QI = eI._interpolate(sI, this._animationState);
-              switch (this._animationState.iI = this._getCorrectLoopMode(), eI.dataType) {
-                case vI.d.ANIMATIONTYPE_FLOAT:
-                  this._offsetsCache[II] = QI - WI;
+          if (this._previousElapsedTime = ss, this._previousAbsoluteFrame = Xs, !fs && xs >= ds && (Xs >= Ns && Bs > 0 || Xs <= 0 && Bs < 0)) Es = !1, Ks = Ys.evaluate(xs);
+          else if (!fs && ds >= xs && (Xs <= Ns && Bs < 0 || Xs >= 0 && Bs > 0)) Es = !1, Ks = Ys.evaluate(ds);
+          else if (this._animationState.gJ !== bs.c.ANIMATIONLOOPMODE_CYCLE) {
+            const ss = xs.toString() + ds.toString();
+            if (!this._offsetsCache[ss]) {
+              this._animationState.repeatCount = 0, this._animationState.gJ = bs.c.ANIMATIONLOOPMODE_CYCLE;
+              const fs = Ys._interpolate(ds, this._animationState),
+                Bs = Ys._interpolate(xs, this._animationState);
+              switch (this._animationState.gJ = this._getCorrectLoopMode(), Ys.dataType) {
+                case bs.c.ANIMATIONTYPE_FLOAT:
+                  this._offsetsCache[ss] = Bs - fs;
                   break;
-                case vI.d.ANIMATIONTYPE_QUATERNION:
-                case vI.d.ANIMATIONTYPE_VECTOR3:
-                case vI.d.ANIMATIONTYPE_VECTOR2:
-                case vI.d.ANIMATIONTYPE_SIZE:
-                case vI.d.ANIMATIONTYPE_COLOR3:
-                case vI.d.ANIMATIONTYPE_COLOR4:
-                  this._offsetsCache[II] = QI.subtract(WI)
+                case bs.c.ANIMATIONTYPE_QUATERNION:
+                case bs.c.ANIMATIONTYPE_VECTOR3:
+                case bs.c.ANIMATIONTYPE_VECTOR2:
+                case bs.c.ANIMATIONTYPE_SIZE:
+                case bs.c.ANIMATIONTYPE_COLOR3:
+                case bs.c.ANIMATIONTYPE_COLOR4:
+                  this._offsetsCache[ss] = Bs.subtract(fs)
               }
-              this._highLimitsCache[II] = QI
+              this._highLimitsCache[ss] = Bs
             }
-            cI = this._highLimitsCache[II], TI = this._offsetsCache[II]
+            Ks = this._highLimitsCache[ss], Gs = this._offsetsCache[ss]
           }
-          if (void 0 === TI) switch (eI.dataType) {
-            case vI.d.ANIMATIONTYPE_FLOAT:
-              TI = 0;
+          if (void 0 === Gs) switch (Ys.dataType) {
+            case bs.c.ANIMATIONTYPE_FLOAT:
+              Gs = 0;
               break;
-            case vI.d.ANIMATIONTYPE_QUATERNION:
-              TI = vI.m;
+            case bs.c.ANIMATIONTYPE_QUATERNION:
+              Gs = bs.m;
               break;
-            case vI.d.ANIMATIONTYPE_VECTOR3:
-              TI = vI.r;
+            case bs.c.ANIMATIONTYPE_VECTOR3:
+              Gs = bs.w;
               break;
-            case vI.d.ANIMATIONTYPE_VECTOR2:
-              TI = vI.q;
+            case bs.c.ANIMATIONTYPE_VECTOR2:
+              Gs = bs.s;
               break;
-            case vI.d.ANIMATIONTYPE_SIZE:
-              TI = vI.o;
+            case bs.c.ANIMATIONTYPE_SIZE:
+              Gs = bs.p;
               break;
-            case vI.d.ANIMATIONTYPE_COLOR3:
-              TI = vI.i;
+            case bs.c.ANIMATIONTYPE_COLOR3:
+              Gs = bs.f;
               break;
-            case vI.d.ANIMATIONTYPE_COLOR4:
-              TI = vI.k
+            case bs.c.ANIMATIONTYPE_COLOR4:
+              Gs = bs.j
           }
-          const qI = this._host ? this._host.syncRoot : null;
-          let XI, wI = this._playbackFrames,
-            EI = !1;
-          if (qI) {
-            const II = qI.toFrame - qI.fromFrame,
-              sI = qI.masterFrame,
-              WI = (sI - qI.fromFrame) / II;
-            MI = RI + AI * WI;
-            const QI = qI.getAnimations()[0];
-            if (QI && 0 !== II) {
-              const II = AI * WI,
-                RI = QI._playbackTo - QI._playbackFrom;
-              if (0 !== RI && QI._playbackFrom <= qI.fromFrame && QI._playbackTo >= qI.toFrame) {
-                wI = AI * Math.round((QI._playbackFrames - (QI._currentFrame - QI._playbackFrom)) / RI) + II
-              } else EI = (sI - this._playbackSyncMasterFrame) * (QI._playbackFrames - this._playbackSyncMasterPlayed) < 0, wI = II;
-              EI = EI || QI._playbackJumped, this._playbackSyncMasterPlayed = QI._playbackFrames, this._playbackSyncMasterFrame = sI
+          const Vs = this._host ? this._host.syncRoot : null;
+          let Fs, is = this._playbackFrames,
+            Os = !1;
+          if (Vs) {
+            const ss = Vs.toFrame - Vs.fromFrame,
+              xs = Vs.masterFrame,
+              fs = (xs - Vs.fromFrame) / ss;
+            rs = ds + Ns * fs;
+            const Bs = Vs.getAnimations()[0];
+            if (Bs && 0 !== ss) {
+              const ss = Ns * fs,
+                ds = Bs._playbackTo - Bs._playbackFrom;
+              if (0 !== ds && Bs._playbackFrom <= Vs.fromFrame && Bs._playbackTo >= Vs.toFrame) {
+                is = Ns * Math.round((Bs._playbackFrames - (Bs._currentFrame - Bs._playbackFrom)) / ds) + ss
+              } else Os = (xs - this._playbackSyncMasterFrame) * (Bs._playbackFrames - this._playbackSyncMasterPlayed) < 0, is = ss;
+              Os = Os || Bs._playbackJumped, this._playbackSyncMasterPlayed = Bs._playbackFrames, this._playbackSyncMasterFrame = xs
             }
-          } else MI = gI > 0 && RI > sI || gI < 0 && RI < sI ? OI && 0 !== AI ? sI + gI % AI : RI : OI && 0 !== AI ? RI + gI % AI : sI;
-          if (!JI && (QI > 0 && this.currentFrame > MI || QI < 0 && this.currentFrame < MI) || JI && zI) {
+          } else rs = Xs > 0 && ds > xs || Xs < 0 && ds < xs ? Es && 0 !== Ns ? xs + Xs % Ns : ds : Es && 0 !== Ns ? ds + Xs % Ns : xs;
+          if (!Ls && (Bs > 0 && this.currentFrame > rs || Bs < 0 && this.currentFrame < rs) || Ls && ws) {
             this._onLoop();
-            for (let II = 0; II < lI.length; II++) lI[II].onlyOnce || (lI[II].isDone = !1);
-            this._animationState.key = QI > 0 ? 0 : eI.getKeys().length - 1
+            for (let ss = 0; ss < qs.length; ss++) qs[ss].onlyOnce || (qs[ss].isDone = !1);
+            this._animationState.key = Bs > 0 ? 0 : Ys.getKeys().length - 1
           }
-          if (this._currentFrame = MI, this._animationState.repeatCount = 0 === AI ? 0 : gI / AI | 0, this._animationState.highLimitValue = cI, this._animationState.offsetValue = TI, this._playbackFrom = RI, this._playbackTo = sI, this._playbackJumped = EI, this._playbackSyncRoot = qI, qI) XI = wI;
-          else if (OI) XI = JI ? MI === RI && gI === sI ? AI : MI - RI : gI;
+          if (this._currentFrame = rs, this._animationState.repeatCount = 0 === Ns ? 0 : Xs / Ns | 0, this._animationState.highLimitValue = Ks, this._animationState.offsetValue = Gs, this._playbackFrom = ds, this._playbackTo = xs, this._playbackJumped = Os, this._playbackSyncRoot = Vs, Vs) Fs = is;
+          else if (Es) Fs = Ls ? rs === ds && Xs === xs ? Ns : rs - ds : Xs;
           else {
-            const II = 0 !== AI ? Math.floor(this._playbackFrames / AI) : 0;
-            XI = (MI === sI ? II + 1 : II) * AI
+            const ss = 0 !== Ns ? Math.floor(this._playbackFrames / Ns) : 0;
+            Fs = (rs === xs ? ss + 1 : ss) * Ns
           }
-          this._playbackFrames = XI, this._playbackProgress = this._animationState.iI === vI.d.ANIMATIONLOOPMODE_CONSTANT && this._animationState.repeatCount > 0 ? AI : XI
+          this._playbackFrames = Fs, this._playbackProgress = this._animationState.gJ === bs.c.ANIMATIONLOOPMODE_CONSTANT && this._animationState.repeatCount > 0 ? Ns : Fs
         }
-        const cI = eI._interpolate(MI, this._animationState);
-        if (this.setValue(cI, TI), lI.length)
-          for (let zI = 0; zI < lI.length; zI++)
-            if (AI >= 0 && MI >= lI[zI].frame && lI[zI].frame >= RI || AI < 0 && MI <= lI[zI].frame && lI[zI].frame <= RI) {
-              const II = lI[zI];
-              II.isDone || (II.onlyOnce && (lI.splice(zI, 1), zI--), II.isDone = !0, II.action(MI))
-            } return OI || (this._stopped = !0), OI
+        const Ks = Ys._interpolate(rs, this._animationState);
+        if (this.setValue(Ks, Gs), qs.length)
+          for (let ws = 0; ws < qs.length; ws++)
+            if (Ns >= 0 && rs >= qs[ws].frame && qs[ws].frame >= ds || Ns < 0 && rs <= qs[ws].frame && qs[ws].frame <= ds) {
+              const ss = qs[ws];
+              ss.isDone || (ss.onlyOnce && (qs.splice(ws, 1), ws--), ss.isDone = !0, ss.action(rs))
+            } return Es || (this._stopped = !0), Es
       }
     }
-    var rI = sI(43529);
-    class dI {
+    var cs = xs(43625);
+    class Hs {
       get syncRoot() {
         return this._syncRoot
       }
@@ -2035,412 +2035,412 @@ export const modules = {
       get weight() {
         return this._weight
       }
-      set weight(II) {
-        this._weight = -1 !== II ? Math.min(Math.max(II, 0), 1) : -1
+      set weight(ss) {
+        this._weight = -1 !== ss ? Math.min(Math.max(ss, 0), 1) : -1
       }
       get speedRatio() {
         return this._speedRatio
       }
-      set speedRatio(II) {
-        for (let RI = 0; RI < this._runtimeAnimations.length; RI++) {
-          this._runtimeAnimations[RI]._prepareForSpeedRatioChange(II)
+      set speedRatio(ss) {
+        for (let ds = 0; ds < this._runtimeAnimations.length; ds++) {
+          this._runtimeAnimations[ds]._prepareForSpeedRatioChange(ss)
         }
-        this._speedRatio = II, null !== this._goToFrame && this.goToFrame(this._goToFrame)
+        this._speedRatio = ss, null !== this._goToFrame && this.goToFrame(this._goToFrame)
       }
       get elapsedTime() {
         return null === this._localDelayOffset ? 0 : this._scene._animationTime - this._localDelayOffset
       }
-      constructor(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 100,
-          TI = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          eI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-          gI = arguments.length > 6 ? arguments[6] : void 0,
-          MI = arguments.length > 7 ? arguments[7] : void 0,
-          OI = arguments.length > 8 ? arguments[8] : void 0,
-          lI = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-          AI = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0;
-        this.target = RI, this.fromFrame = sI, this.toFrame = WI, this.loopAnimation = TI, this.onAnimationEnd = gI, this.onAnimationLoop = OI, this.isAdditive = lI, this.playOrder = AI, this._localDelayOffset = null, this._pausedDelay = null, this._manualJumpDelay = null, this._runtimeAnimations = new Array, this.jA = !1, this._speedRatio = 1, this._weight = -1, this._previousWeight = -1, this._syncRoot = null, this._frameToSyncFromJump = null, this._goToFrame = null, this.disposeOnEnd = !0, this.animationStarted = !1, this.onAnimationEndObservable = new QI.d, this.onAnimationLoopObservable = new QI.d, this._scene = II, MI && this.appendAnimations(RI, MI), this._speedRatio = eI, II._activeAnimatables.push(this)
+      constructor(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 100,
+          Gs = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+          Xs = arguments.length > 6 ? arguments[6] : void 0,
+          rs = arguments.length > 7 ? arguments[7] : void 0,
+          Es = arguments.length > 8 ? arguments[8] : void 0,
+          qs = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+          Ns = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0;
+        this.target = ds, this.fromFrame = xs, this.toFrame = fs, this.loopAnimation = Gs, this.onAnimationEnd = Xs, this.onAnimationLoop = Es, this.isAdditive = qs, this.playOrder = Ns, this._localDelayOffset = null, this._pausedDelay = null, this._manualJumpDelay = null, this._runtimeAnimations = new Array, this.AE = !1, this._speedRatio = 1, this._weight = -1, this._previousWeight = -1, this._syncRoot = null, this._frameToSyncFromJump = null, this._goToFrame = null, this.disposeOnEnd = !0, this.animationStarted = !1, this.onAnimationEndObservable = new Bs.c, this.onAnimationLoopObservable = new Bs.c, this._scene = ss, rs && this.appendAnimations(ds, rs), this._speedRatio = Ys, ss._activeAnimatables.push(this)
       }
-      syncWith(II) {
-        if (this._syncRoot = II, II) {
-          const II = this._scene._activeAnimatables.indexOf(this);
-          II > -1 && (this._scene._activeAnimatables.splice(II, 1), this._scene._activeAnimatables.push(this))
+      syncWith(ss) {
+        if (this._syncRoot = ss, ss) {
+          const ss = this._scene._activeAnimatables.indexOf(this);
+          ss > -1 && (this._scene._activeAnimatables.splice(ss, 1), this._scene._activeAnimatables.push(this))
         }
         return this
       }
       getAnimations() {
         return this._runtimeAnimations
       }
-      appendAnimations(II, RI) {
-        for (let sI = 0; sI < RI.length; sI++) {
-          const WI = RI[sI],
-            QI = new KI(II, WI, this._scene, this);
-          QI._onLoop = () => {
+      appendAnimations(ss, ds) {
+        for (let xs = 0; xs < ds.length; xs++) {
+          const fs = ds[xs],
+            Bs = new Ws(ss, fs, this._scene, this);
+          Bs._onLoop = () => {
             this.onAnimationLoopObservable.notifyObservers(this), this.onAnimationLoop && this.onAnimationLoop()
-          }, this._runtimeAnimations.push(QI)
+          }, this._runtimeAnimations.push(Bs)
         }
       }
-      getAnimationByTargetProperty(II) {
-        const RI = this._runtimeAnimations;
-        for (let sI = 0; sI < RI.length; sI++)
-          if (RI[sI].animation.targetProperty === II) return RI[sI].animation;
+      getAnimationByTargetProperty(ss) {
+        const ds = this._runtimeAnimations;
+        for (let xs = 0; xs < ds.length; xs++)
+          if (ds[xs].animation.targetProperty === ss) return ds[xs].animation;
         return null
       }
-      getRuntimeAnimationByTargetProperty(II) {
-        const RI = this._runtimeAnimations;
-        for (let sI = 0; sI < RI.length; sI++)
-          if (RI[sI].animation.targetProperty === II) return RI[sI];
+      getRuntimeAnimationByTargetProperty(ss) {
+        const ds = this._runtimeAnimations;
+        for (let xs = 0; xs < ds.length; xs++)
+          if (ds[xs].animation.targetProperty === ss) return ds[xs];
         return null
       }
       reset() {
-        const II = this._runtimeAnimations;
-        for (let RI = 0; RI < II.length; RI++) II[RI].reset(!0);
+        const ss = this._runtimeAnimations;
+        for (let ds = 0; ds < ss.length; ds++) ss[ds].reset(!0);
         this._localDelayOffset = null, this._pausedDelay = null
       }
-      enableBlending(II) {
-        const RI = this._runtimeAnimations;
-        for (let sI = 0; sI < RI.length; sI++) RI[sI].animation.enableBlending = !0, RI[sI].animation.blendingSpeed = II
+      enableBlending(ss) {
+        const ds = this._runtimeAnimations;
+        for (let xs = 0; xs < ds.length; xs++) ds[xs].animation.enableBlending = !0, ds[xs].animation.blendingSpeed = ss
       }
       disableBlending() {
-        const II = this._runtimeAnimations;
-        for (let RI = 0; RI < II.length; RI++) II[RI].animation.enableBlending = !1
+        const ss = this._runtimeAnimations;
+        for (let ds = 0; ds < ss.length; ds++) ss[ds].animation.enableBlending = !1
       }
-      goToFrame(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const sI = this._runtimeAnimations;
-        if (sI[0]) {
-          const RI = sI[0].animation.framePerSecond;
-          this._frameToSyncFromJump = this._frameToSyncFromJump ?? sI[0].currentFrame;
-          const WI = 0 === this.speedRatio ? 0 : (II - this._frameToSyncFromJump) / RI * 1e3 / this.speedRatio;
-          this._manualJumpDelay = -WI
+      goToFrame(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const xs = this._runtimeAnimations;
+        if (xs[0]) {
+          const ds = xs[0].animation.framePerSecond;
+          this._frameToSyncFromJump = this._frameToSyncFromJump ?? xs[0].currentFrame;
+          const fs = 0 === this.speedRatio ? 0 : (ss - this._frameToSyncFromJump) / ds * 1e3 / this.speedRatio;
+          this._manualJumpDelay = -fs
         }
-        for (let WI = 0; WI < sI.length; WI++) sI[WI].goToFrame(II, RI ? this._weight : -1);
-        this._goToFrame = II
+        for (let fs = 0; fs < xs.length; fs++) xs[fs].goToFrame(ss, ds ? this._weight : -1);
+        this._goToFrame = ss
       }
       get paused() {
-        return this.jA
+        return this.AE
       }
       pause() {
-        this.jA || (this.jA = !0)
+        this.AE || (this.AE = !0)
       }
       restart() {
-        this.jA = !1
+        this.AE = !1
       }
       _raiseOnAnimationEnd() {
         this.onAnimationEnd && this.onAnimationEnd(), this.onAnimationEndObservable.notifyObservers(this)
       }
-      stop(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          WI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (II || RI) {
-          const QI = this._scene._activeAnimatables.indexOf(this);
-          if (QI > -1) {
-            const TI = this._runtimeAnimations;
-            for (let sI = TI.length - 1; sI >= 0; sI--) {
-              const WI = TI[sI];
-              II && WI.animation.name != II || (RI && !RI(WI.target) || (WI.dispose(), TI.splice(sI, 1)))
+      stop(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          fs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (ss || ds) {
+          const Bs = this._scene._activeAnimatables.indexOf(this);
+          if (Bs > -1) {
+            const Gs = this._runtimeAnimations;
+            for (let xs = Gs.length - 1; xs >= 0; xs--) {
+              const fs = Gs[xs];
+              ss && fs.animation.name != ss || (ds && !ds(fs.target) || (fs.dispose(), Gs.splice(xs, 1)))
             }
-            0 == TI.length && (sI || this._scene._activeAnimatables.splice(QI, 1), WI || this._raiseOnAnimationEnd())
+            0 == Gs.length && (xs || this._scene._activeAnimatables.splice(Bs, 1), fs || this._raiseOnAnimationEnd())
           }
         } else {
-          const II = this._scene._activeAnimatables.indexOf(this);
-          if (II > -1) {
-            sI || this._scene._activeAnimatables.splice(II, 1);
-            const RI = this._runtimeAnimations;
-            for (let II = 0; II < RI.length; II++) RI[II].dispose();
-            this._runtimeAnimations.length = 0, WI || this._raiseOnAnimationEnd()
+          const ss = this._scene._activeAnimatables.indexOf(this);
+          if (ss > -1) {
+            xs || this._scene._activeAnimatables.splice(ss, 1);
+            const ds = this._runtimeAnimations;
+            for (let ss = 0; ss < ds.length; ss++) ds[ss].dispose();
+            this._runtimeAnimations.length = 0, fs || this._raiseOnAnimationEnd()
           }
         }
       }
       async waitAsync() {
-        return await new Promise((II => {
+        return await new Promise((ss => {
           this.onAnimationEndObservable.add((() => {
-            II(this)
+            ss(this)
           }), void 0, void 0, this, !0)
         }))
       }
-      _animate(II) {
-        if (this.jA) return this.animationStarted = !1, null === this._pausedDelay && (this._pausedDelay = II), !0;
-        if (null === this._localDelayOffset ? (this._localDelayOffset = II, this._pausedDelay = null) : null !== this._pausedDelay && (this._localDelayOffset += II - this._pausedDelay, this._pausedDelay = null), null !== this._manualJumpDelay && (this._localDelayOffset += this.speedRatio < 0 ? -this._manualJumpDelay : this._manualJumpDelay, this._manualJumpDelay = null, this._frameToSyncFromJump = null), this._goToFrame = null, !dI.ProcessPausedAnimatables && 0 === this._weight && 0 === this._previousWeight) return !0;
+      _animate(ss) {
+        if (this.AE) return this.animationStarted = !1, null === this._pausedDelay && (this._pausedDelay = ss), !0;
+        if (null === this._localDelayOffset ? (this._localDelayOffset = ss, this._pausedDelay = null) : null !== this._pausedDelay && (this._localDelayOffset += ss - this._pausedDelay, this._pausedDelay = null), null !== this._manualJumpDelay && (this._localDelayOffset += this.speedRatio < 0 ? -this._manualJumpDelay : this._manualJumpDelay, this._manualJumpDelay = null, this._frameToSyncFromJump = null), this._goToFrame = null, !Hs.ProcessPausedAnimatables && 0 === this._weight && 0 === this._previousWeight) return !0;
         this._previousWeight = this._weight;
-        let RI = !1;
-        const sI = this._runtimeAnimations;
-        let WI;
-        for (WI = 0; WI < sI.length; WI++) {
-          const QI = sI[WI].animate(II - this._localDelayOffset, this.fromFrame, this.toFrame, this.loopAnimation, this._speedRatio, this._weight);
-          RI = RI || QI
+        let ds = !1;
+        const xs = this._runtimeAnimations;
+        let fs;
+        for (fs = 0; fs < xs.length; fs++) {
+          const Bs = xs[fs].animate(ss - this._localDelayOffset, this.fromFrame, this.toFrame, this.loopAnimation, this._speedRatio, this._weight);
+          ds = ds || Bs
         }
-        if (this.animationStarted = RI, !RI) {
+        if (this.animationStarted = ds, !ds) {
           if (this.disposeOnEnd)
-            for (WI = this._scene._activeAnimatables.indexOf(this), this._scene._activeAnimatables.splice(WI, 1), WI = 0; WI < sI.length; WI++) sI[WI].dispose();
+            for (fs = this._scene._activeAnimatables.indexOf(this), this._scene._activeAnimatables.splice(fs, 1), fs = 0; fs < xs.length; fs++) xs[fs].dispose();
           this._raiseOnAnimationEnd(), this.disposeOnEnd && (this.onAnimationEnd = null, this.onAnimationLoop = null, this.onAnimationLoopObservable.clear(), this.onAnimationEndObservable.clear())
         }
-        return RI
+        return ds
       }
     }
 
-    function jI(II) {
-      if (0 === II.totalWeight && 0 === II.totalAdditiveWeight) return II.originalValue;
-      let RI = 1;
-      const sI = TI.i.VJ[0],
-        WI = TI.i.VJ[1],
-        QI = TI.i.Quaternion[0];
-      let eI = 0;
-      const gI = II.animations[0],
-        MI = II.originalValue;
-      let OI, lI = !1;
-      if (II.totalWeight < 1) OI = 1 - II.totalWeight, MI.decompose(WI, QI, sI);
+    function vs(ss) {
+      if (0 === ss.totalWeight && 0 === ss.totalAdditiveWeight) return ss.originalValue;
+      let ds = 1;
+      const xs = Gs.k.kK[0],
+        fs = Gs.k.kK[1],
+        Bs = Gs.k.Quaternion[0];
+      let Ys = 0;
+      const Xs = ss.animations[0],
+        rs = ss.originalValue;
+      let Es, qs = !1;
+      if (ss.totalWeight < 1) Es = 1 - ss.totalWeight, rs.decompose(fs, Bs, xs);
       else {
-        if (eI = 1, RI = II.totalWeight, OI = gI.weight / RI, 1 == OI) {
-          if (!II.totalAdditiveWeight) return gI.currentValue;
-          lI = !0
+        if (Ys = 1, ds = ss.totalWeight, Es = Xs.weight / ds, 1 == Es) {
+          if (!ss.totalAdditiveWeight) return Xs.currentValue;
+          qs = !0
         }
-        gI.currentValue.decompose(WI, QI, sI)
+        Xs.currentValue.decompose(fs, Bs, xs)
       }
-      if (!lI) {
-        WI.scaleInPlace(OI), sI.scaleInPlace(OI), QI.scaleInPlace(OI);
-        for (let gI = eI; gI < II.animations.length; gI++) {
-          const eI = II.animations[gI];
-          if (0 === eI.weight) continue;
-          OI = eI.weight / RI;
-          const MI = TI.i.VJ[2],
-            lI = TI.i.VJ[3],
-            AI = TI.i.Quaternion[1];
-          eI.currentValue.decompose(lI, AI, MI), lI.scaleAndAddToRef(OI, WI), AI.scaleAndAddToRef(TI.d.Dot(QI, AI) > 0 ? OI : -OI, QI), MI.scaleAndAddToRef(OI, sI)
+      if (!qs) {
+        fs.scaleInPlace(Es), xs.scaleInPlace(Es), Bs.scaleInPlace(Es);
+        for (let Xs = Ys; Xs < ss.animations.length; Xs++) {
+          const Ys = ss.animations[Xs];
+          if (0 === Ys.weight) continue;
+          Es = Ys.weight / ds;
+          const rs = Gs.k.kK[2],
+            qs = Gs.k.kK[3],
+            Ns = Gs.k.Quaternion[1];
+          Ys.currentValue.decompose(qs, Ns, rs), qs.scaleAndAddToRef(Es, fs), Ns.scaleAndAddToRef(Gs.f.Dot(Bs, Ns) > 0 ? Es : -Es, Bs), rs.scaleAndAddToRef(Es, xs)
         }
-        QI.normalize()
+        Bs.normalize()
       }
-      for (let cI = 0; cI < II.additiveAnimations.length; cI++) {
-        const RI = II.additiveAnimations[cI];
-        if (0 === RI.weight) continue;
-        const eI = TI.i.VJ[2],
-          gI = TI.i.VJ[3],
-          MI = TI.i.Quaternion[1];
-        RI.currentValue.decompose(gI, MI, eI), gI.multiplyToRef(WI, gI), TI.n.LerpToRef(WI, gI, RI.weight, WI), QI.multiplyToRef(MI, MI), TI.d.SlerpToRef(QI, MI, RI.weight, QI), eI.scaleAndAddToRef(RI.weight, sI)
+      for (let Ks = 0; Ks < ss.additiveAnimations.length; Ks++) {
+        const ds = ss.additiveAnimations[Ks];
+        if (0 === ds.weight) continue;
+        const Ys = Gs.k.kK[2],
+          Xs = Gs.k.kK[3],
+          rs = Gs.k.Quaternion[1];
+        ds.currentValue.decompose(Xs, rs, Ys), Xs.multiplyToRef(fs, Xs), Gs.o.LerpToRef(fs, Xs, ds.weight, fs), Bs.multiplyToRef(rs, rs), Gs.f.SlerpToRef(Bs, rs, ds.weight, Bs), Ys.scaleAndAddToRef(ds.weight, xs)
       }
-      const AI = gI ? gI._animationState.workValue : TI.i.Matrix[0].clone();
-      return TI.c.ComposeToRef(WI, QI, sI, AI), AI
+      const Ns = Xs ? Xs._animationState.workValue : Gs.k.Matrix[0].clone();
+      return Gs.d.ComposeToRef(fs, Bs, xs, Ns), Ns
     }
 
-    function nI(II, RI) {
-      if (0 === II.totalWeight && 0 === II.totalAdditiveWeight) return RI;
-      const sI = II.animations[0],
-        WI = II.originalValue;
-      let QI = RI;
-      if (0 === II.totalWeight && II.totalAdditiveWeight > 0) QI.VV(WI);
-      else if (1 === II.animations.length) {
-        if (TI.d.SlerpToRef(WI, sI.currentValue, Math.min(1, II.totalWeight), QI), 0 === II.totalAdditiveWeight) return QI
-      } else if (II.animations.length > 1) {
-        let sI, eI, gI = 1;
-        if (II.totalWeight < 1) {
-          const RI = 1 - II.totalWeight;
-          sI = [], eI = [], sI.push(WI), eI.push(RI)
+    function Us(ss, ds) {
+      if (0 === ss.totalWeight && 0 === ss.totalAdditiveWeight) return ds;
+      const xs = ss.animations[0],
+        fs = ss.originalValue;
+      let Bs = ds;
+      if (0 === ss.totalWeight && ss.totalAdditiveWeight > 0) Bs.Xk(fs);
+      else if (1 === ss.animations.length) {
+        if (Gs.f.SlerpToRef(fs, xs.currentValue, Math.min(1, ss.totalWeight), Bs), 0 === ss.totalAdditiveWeight) return Bs
+      } else if (ss.animations.length > 1) {
+        let xs, Ys, Xs = 1;
+        if (ss.totalWeight < 1) {
+          const ds = 1 - ss.totalWeight;
+          xs = [], Ys = [], xs.push(fs), Ys.push(ds)
         } else {
-          if (2 === II.animations.length && (TI.d.SlerpToRef(II.animations[0].currentValue, II.animations[1].currentValue, II.animations[1].weight / II.totalWeight, RI), 0 === II.totalAdditiveWeight)) return RI;
-          sI = [], eI = [], gI = II.totalWeight
+          if (2 === ss.animations.length && (Gs.f.SlerpToRef(ss.animations[0].currentValue, ss.animations[1].currentValue, ss.animations[1].weight / ss.totalWeight, ds), 0 === ss.totalAdditiveWeight)) return ds;
+          xs = [], Ys = [], Xs = ss.totalWeight
         }
-        for (let RI = 0; RI < II.animations.length; RI++) {
-          const WI = II.animations[RI];
-          sI.push(WI.currentValue), eI.push(WI.weight / gI)
+        for (let ds = 0; ds < ss.animations.length; ds++) {
+          const fs = ss.animations[ds];
+          xs.push(fs.currentValue), Ys.push(fs.weight / Xs)
         }
-        let MI = 0;
-        for (let II = 0; II < sI.length;) II ? (MI += eI[II], TI.d.SlerpToRef(QI, sI[II], eI[II] / MI, QI), II++) : (TI.d.SlerpToRef(sI[II], sI[II + 1], eI[II + 1] / (eI[II] + eI[II + 1]), RI), QI = RI, MI = eI[II] + eI[II + 1], II += 2)
+        let rs = 0;
+        for (let ss = 0; ss < xs.length;) ss ? (rs += Ys[ss], Gs.f.SlerpToRef(Bs, xs[ss], Ys[ss] / rs, Bs), ss++) : (Gs.f.SlerpToRef(xs[ss], xs[ss + 1], Ys[ss + 1] / (Ys[ss] + Ys[ss + 1]), ds), Bs = ds, rs = Ys[ss] + Ys[ss + 1], ss += 2)
       }
-      for (let eI = 0; eI < II.additiveAnimations.length; eI++) {
-        const RI = II.additiveAnimations[eI];
-        0 !== RI.weight && (QI.multiplyToRef(RI.currentValue, TI.i.Quaternion[0]), TI.d.SlerpToRef(QI, TI.i.Quaternion[0], RI.weight, QI))
+      for (let Ys = 0; Ys < ss.additiveAnimations.length; Ys++) {
+        const ds = ss.additiveAnimations[Ys];
+        0 !== ds.weight && (Bs.multiplyToRef(ds.currentValue, Gs.k.Quaternion[0]), Gs.f.SlerpToRef(Bs, Gs.k.Quaternion[0], ds.weight, Bs))
       }
-      return QI
+      return Bs
     }
 
-    function ZI(II, RI) {
-      RI && (RI.prototype.copyAnimationRange = function(II, RI, sI) {
-        let WI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          QI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-        0 === this.animations.length && (this.animations.push(new vI.d(this.name, "_matrix", II.animations[0].framePerSecond, vI.d.ANIMATIONTYPE_MATRIX, 0)), this.animations[0].setKeys([]));
-        const TI = II.animations[0].getRange(RI);
-        if (!TI) return !1;
-        const eI = TI.from,
-          gI = TI.to,
-          MI = II.animations[0].getKeys(),
-          OI = II.length,
-          lI = II.getParent(),
-          AI = this.getParent(),
-          cI = WI && lI && OI && this.length && OI !== this.length,
-          zI = cI && AI && lI ? AI.length / lI.length : 1,
-          JI = WI && !AI && QI && (1 !== QI.x || 1 !== QI.y || 1 !== QI.z),
-          qI = this.animations[0].getKeys();
-        let XI, wI, EI;
-        for (let kI = 0, bI = MI.length; kI < bI; kI++) XI = MI[kI], XI.frame >= eI && XI.frame <= gI && (WI ? (EI = XI.value.clone(), cI ? (wI = EI.getTranslation(), EI.setTranslation(wI.scaleInPlace(zI))) : JI && QI ? (wI = EI.getTranslation(), EI.setTranslation(wI.multiplyInPlace(QI))) : EI = XI.value) : EI = XI.value, qI.push({
-          frame: XI.frame + sI,
-          value: EI
+    function Ts(ss, ds) {
+      ds && (ds.prototype.copyAnimationRange = function(ss, ds, xs) {
+        let fs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+        0 === this.animations.length && (this.animations.push(new bs.c(this.name, "_matrix", ss.animations[0].framePerSecond, bs.c.ANIMATIONTYPE_MATRIX, 0)), this.animations[0].setKeys([]));
+        const Gs = ss.animations[0].getRange(ds);
+        if (!Gs) return !1;
+        const Ys = Gs.from,
+          Xs = Gs.to,
+          rs = ss.animations[0].getKeys(),
+          Es = ss.length,
+          qs = ss.getParent(),
+          Ns = this.getParent(),
+          Ks = fs && qs && Es && this.length && Es !== this.length,
+          ws = Ks && Ns && qs ? Ns.length / qs.length : 1,
+          Ls = fs && !Ns && Bs && (1 !== Bs.x || 1 !== Bs.y || 1 !== Bs.z),
+          Vs = this.animations[0].getKeys();
+        let Fs, is, Os;
+        for (let ps = 0, us = rs.length; ps < us; ps++) Fs = rs[ps], Fs.frame >= Ys && Fs.frame <= Xs && (fs ? (Os = Fs.value.clone(), Ks ? (is = Os.getTranslation(), Os.setTranslation(is.scaleInPlace(ws))) : Ls && Bs ? (is = Os.getTranslation(), Os.setTranslation(is.multiplyInPlace(Bs))) : Os = Fs.value) : Os = Fs.value, Vs.push({
+          frame: Fs.frame + xs,
+          value: Os
         }));
-        return this.animations[0].createRange(RI, eI + sI, gI + sI), !0
-      }), II && (II.prototype._animate = function(II) {
-        const RI = this._animationWrites,
-          sI = this._animationWriteCount;
-        let WI = 0;
-        for (let TI = this._animationStepWriteCount; TI < sI; TI++) {
-          const II = RI[TI];
-          II.XX && -1 === II.weight || (II.XX = !0, RI[TI] = RI[WI], RI[WI] = II, WI++)
+        return this.animations[0].createRange(ds, Ys + xs, Xs + xs), !0
+      }), ss && (ss.prototype._animate = function(ss) {
+        const ds = this._animationWrites,
+          xs = this._animationWriteCount;
+        let fs = 0;
+        for (let Gs = this._animationStepWriteCount; Gs < xs; Gs++) {
+          const ss = ds[Gs];
+          ss.SL && -1 === ss.weight || (ss.SL = !0, ds[Gs] = ds[fs], ds[fs] = ss, fs++)
         }
-        for (let TI = WI; TI < sI; TI++) {
-          const II = RI[TI];
-          II.runtimeAnimation = null, II.target = null
+        for (let Gs = fs; Gs < xs; Gs++) {
+          const ss = ds[Gs];
+          ss.runtimeAnimation = null, ss.target = null
         }
-        if (this._animationWriteCount = WI, this._animationStepWriteCount = 0, this._animationStepEvaluated = !1, !this.animationsEnabled) return;
-        const QI = rI.d.Now;
+        if (this._animationWriteCount = fs, this._animationStepWriteCount = 0, this._animationStepEvaluated = !1, !this.animationsEnabled) return;
+        const Bs = cs.c.Now;
         if (!this._animationTimeLast) {
           if (this._pendingData.length > 0) return;
-          this._animationTimeLast = QI
+          this._animationTimeLast = Bs
         }
-        this.deltaTime = void 0 !== II ? II : this.useConstantAnimationDeltaTime ? 16 : (QI - this._animationTimeLast) * this.animationTimeScale, this._animationTimeLast = QI;
-        const eI = this._activeAnimatables;
-        if (0 === eI.length) return;
+        this.deltaTime = void 0 !== ss ? ss : this.useConstantAnimationDeltaTime ? 16 : (Bs - this._animationTimeLast) * this.animationTimeScale, this._animationTimeLast = Bs;
+        const Ys = this._activeAnimatables;
+        if (0 === Ys.length) return;
         this._animationTime += this.deltaTime;
-        const gI = this._animationTime;
+        const Xs = this._animationTime;
         this._animationStepEvaluated = !0;
-        for (let TI = 0; TI < eI.length; TI++) {
-          const II = eI[TI];
-          !II._animate(gI) && II.disposeOnEnd && TI--
-        }! function(II) {
-          if (II._registeredForLateAnimationBindings.length) {
-            for (let RI = 0; RI < II._registeredForLateAnimationBindings.length; RI++) {
-              const sI = II._registeredForLateAnimationBindings.data[RI];
-              for (const II in sI._lateAnimationHolders) {
-                const RI = sI._lateAnimationHolders[II],
-                  WI = RI.animations[0],
-                  QI = RI.originalValue;
-                if (void 0 === QI || null === QI) continue;
-                const eI = vI.d.AllowMatrixDecomposeForInterpolation && QI.m;
-                let gI = sI[II];
-                if (eI) gI = jI(RI);
-                else if (void 0 !== QI.w) gI = nI(RI, gI || TI.d.Identity());
+        for (let Gs = 0; Gs < Ys.length; Gs++) {
+          const ss = Ys[Gs];
+          !ss._animate(Xs) && ss.disposeOnEnd && Gs--
+        }! function(ss) {
+          if (ss._registeredForLateAnimationBindings.length) {
+            for (let ds = 0; ds < ss._registeredForLateAnimationBindings.length; ds++) {
+              const xs = ss._registeredForLateAnimationBindings.data[ds];
+              for (const ss in xs._lateAnimationHolders) {
+                const ds = xs._lateAnimationHolders[ss],
+                  fs = ds.animations[0],
+                  Bs = ds.originalValue;
+                if (void 0 === Bs || null === Bs) continue;
+                const Ys = bs.c.AllowMatrixDecomposeForInterpolation && Bs.m;
+                let Xs = xs[ss];
+                if (Ys) Xs = vs(ds);
+                else if (void 0 !== Bs.w) Xs = Us(ds, Xs || Gs.f.Identity());
                 else {
-                  let II = 0,
-                    sI = 1;
-                  const TI = WI && WI._animationState.iI === vI.d.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT;
-                  if (RI.totalWeight < 1) gI = TI ? QI.clone ? QI.clone() : QI : WI && QI.scale ? QI.scale(1 - RI.totalWeight) : WI ? QI * (1 - RI.totalWeight) : QI.clone ? QI.clone() : QI;
-                  else if (WI) {
-                    sI = RI.totalWeight;
-                    const eI = WI.weight / sI;
-                    gI = 1 !== eI ? WI.currentValue.scale ? WI.currentValue.scale(eI) : WI.currentValue * eI : (RI.animations.length > 1 || RI.additiveAnimations.length > 0) && WI.currentValue.clone ? WI.currentValue.clone() : WI.currentValue, TI && (gI.addToRef ? gI.addToRef(QI, gI) : gI += QI), II = 1
+                  let ss = 0,
+                    xs = 1;
+                  const Gs = fs && fs._animationState.gJ === bs.c.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT;
+                  if (ds.totalWeight < 1) Xs = Gs ? Bs.clone ? Bs.clone() : Bs : fs && Bs.scale ? Bs.scale(1 - ds.totalWeight) : fs ? Bs * (1 - ds.totalWeight) : Bs.clone ? Bs.clone() : Bs;
+                  else if (fs) {
+                    xs = ds.totalWeight;
+                    const Ys = fs.weight / xs;
+                    Xs = 1 !== Ys ? fs.currentValue.scale ? fs.currentValue.scale(Ys) : fs.currentValue * Ys : (ds.animations.length > 1 || ds.additiveAnimations.length > 0) && fs.currentValue.clone ? fs.currentValue.clone() : fs.currentValue, Gs && (Xs.addToRef ? Xs.addToRef(Bs, Xs) : Xs += Bs), ss = 1
                   }
-                  for (let WI = II; WI < RI.animations.length; WI++) {
-                    const II = RI.animations[WI],
-                      QI = II.weight / sI;
-                    QI && (II.currentValue.scaleAndAddToRef ? II.currentValue.scaleAndAddToRef(QI, gI) : gI += II.currentValue * QI)
+                  for (let fs = ss; fs < ds.animations.length; fs++) {
+                    const ss = ds.animations[fs],
+                      Bs = ss.weight / xs;
+                    Bs && (ss.currentValue.scaleAndAddToRef ? ss.currentValue.scaleAndAddToRef(Bs, Xs) : Xs += ss.currentValue * Bs)
                   }
-                  for (let WI = 0; WI < RI.additiveAnimations.length; WI++) {
-                    const II = RI.additiveAnimations[WI],
-                      sI = II.weight;
-                    sI && (II.currentValue.scaleAndAddToRef ? II.currentValue.scaleAndAddToRef(sI, gI) : gI += II.currentValue * sI)
+                  for (let fs = 0; fs < ds.additiveAnimations.length; fs++) {
+                    const ss = ds.additiveAnimations[fs],
+                      xs = ss.weight;
+                    xs && (ss.currentValue.scaleAndAddToRef ? ss.currentValue.scaleAndAddToRef(xs, Xs) : Xs += ss.currentValue * xs)
                   }
                 }
-                sI[II] = gI
+                xs[ss] = Xs
               }
-              sI._lateAnimationHolders = {}
+              xs._lateAnimationHolders = {}
             }
-            II._registeredForLateAnimationBindings.reset()
+            ss._registeredForLateAnimationBindings.reset()
           }
         }(this), this._animationStepWriteCount = this._animationWriteCount
-      }, II.prototype.sortActiveAnimatables = function() {
-        this._activeAnimatables.sort(((II, RI) => II.playOrder - RI.playOrder))
-      }, II.prototype.beginWeightedAnimation = function(II, RI, sI) {
-        let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-          QI = arguments.length > 4 ? arguments[4] : void 0,
-          TI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-          eI = arguments.length > 6 ? arguments[6] : void 0,
-          gI = arguments.length > 7 ? arguments[7] : void 0,
-          MI = arguments.length > 8 ? arguments[8] : void 0,
-          OI = arguments.length > 9 ? arguments[9] : void 0,
-          lI = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
-        const AI = this.beginAnimation(II, RI, sI, QI, TI, eI, gI, !1, MI, OI, lI);
-        return AI.weight = WI, AI
-      }, II.prototype.beginAnimation = function(II, RI, sI, WI) {
-        let QI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-          TI = arguments.length > 5 ? arguments[5] : void 0,
-          eI = arguments.length > 6 ? arguments[6] : void 0,
-          gI = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          MI = arguments.length > 8 ? arguments[8] : void 0,
-          OI = arguments.length > 9 ? arguments[9] : void 0,
-          lI = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
-        if (QI < 0) {
-          const II = RI;
-          RI = sI, sI = II, QI = -QI
+      }, ss.prototype.sortActiveAnimatables = function() {
+        this._activeAnimatables.sort(((ss, ds) => ss.playOrder - ds.playOrder))
+      }, ss.prototype.beginWeightedAnimation = function(ss, ds, xs) {
+        let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+          Bs = arguments.length > 4 ? arguments[4] : void 0,
+          Gs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+          Ys = arguments.length > 6 ? arguments[6] : void 0,
+          Xs = arguments.length > 7 ? arguments[7] : void 0,
+          rs = arguments.length > 8 ? arguments[8] : void 0,
+          Es = arguments.length > 9 ? arguments[9] : void 0,
+          qs = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
+        const Ns = this.beginAnimation(ss, ds, xs, Bs, Gs, Ys, Xs, !1, rs, Es, qs);
+        return Ns.weight = fs, Ns
+      }, ss.prototype.beginAnimation = function(ss, ds, xs, fs) {
+        let Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+          Gs = arguments.length > 5 ? arguments[5] : void 0,
+          Ys = arguments.length > 6 ? arguments[6] : void 0,
+          Xs = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
+          rs = arguments.length > 8 ? arguments[8] : void 0,
+          Es = arguments.length > 9 ? arguments[9] : void 0,
+          qs = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
+        if (Bs < 0) {
+          const ss = ds;
+          ds = xs, xs = ss, Bs = -Bs
         }
-        RI > sI && (QI = -QI), gI && this.stopAnimation(II, void 0, MI), eI || (eI = new dI(this, II, RI, sI, WI, QI, TI, void 0, OI, lI));
-        const AI = !MI || MI(II);
-        if (II.animations && AI && eI.appendAnimations(II, II.animations), II.getAnimatables) {
-          const lI = II.getAnimatables();
-          for (let II = 0; II < lI.length; II++) this.beginAnimation(lI[II], RI, sI, WI, QI, TI, eI, gI, MI, OI)
+        ds > xs && (Bs = -Bs), Xs && this.stopAnimation(ss, void 0, rs), Ys || (Ys = new Hs(this, ss, ds, xs, fs, Bs, Gs, void 0, Es, qs));
+        const Ns = !rs || rs(ss);
+        if (ss.animations && Ns && Ys.appendAnimations(ss, ss.animations), ss.getAnimatables) {
+          const qs = ss.getAnimatables();
+          for (let ss = 0; ss < qs.length; ss++) this.beginAnimation(qs[ss], ds, xs, fs, Bs, Gs, Ys, Xs, rs, Es)
         }
-        return eI.reset(), eI
-      }, II.prototype.beginHierarchyAnimation = function(II, RI, sI, WI, QI) {
-        let TI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-          eI = arguments.length > 6 ? arguments[6] : void 0,
-          gI = arguments.length > 7 ? arguments[7] : void 0,
-          MI = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          OI = arguments.length > 9 ? arguments[9] : void 0,
-          lI = arguments.length > 11 && void 0 !== arguments[11] && arguments[11];
-        const AI = II.getDescendants(RI),
-          cI = [];
-        cI.push(this.beginAnimation(II, sI, WI, QI, TI, eI, gI, MI, OI, void 0, lI));
-        for (const zI of AI) cI.push(this.beginAnimation(zI, sI, WI, QI, TI, eI, gI, MI, OI, void 0, lI));
-        return cI
-      }, II.prototype.beginDirectAnimation = function(II, RI, sI, WI, QI) {
-        let TI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1;
-        if (TI < 0) {
-          const II = sI;
-          sI = WI, WI = II, TI = -TI
+        return Ys.reset(), Ys
+      }, ss.prototype.beginHierarchyAnimation = function(ss, ds, xs, fs, Bs) {
+        let Gs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+          Ys = arguments.length > 6 ? arguments[6] : void 0,
+          Xs = arguments.length > 7 ? arguments[7] : void 0,
+          rs = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          Es = arguments.length > 9 ? arguments[9] : void 0,
+          qs = arguments.length > 11 && void 0 !== arguments[11] && arguments[11];
+        const Ns = ss.getDescendants(ds),
+          Ks = [];
+        Ks.push(this.beginAnimation(ss, xs, fs, Bs, Gs, Ys, Xs, rs, Es, void 0, qs));
+        for (const ws of Ns) Ks.push(this.beginAnimation(ws, xs, fs, Bs, Gs, Ys, Xs, rs, Es, void 0, qs));
+        return Ks
+      }, ss.prototype.beginDirectAnimation = function(ss, ds, xs, fs, Bs) {
+        let Gs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1;
+        if (Gs < 0) {
+          const ss = xs;
+          xs = fs, fs = ss, Gs = -Gs
         }
-        sI > WI && (TI = -TI);
-        return new dI(this, II, sI, WI, QI, TI, arguments.length > 6 ? arguments[6] : void 0, RI, arguments.length > 7 ? arguments[7] : void 0, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
-      }, II.prototype.beginDirectHierarchyAnimation = function(II, RI, sI, WI, QI, TI, eI, gI, MI) {
-        let OI = arguments.length > 9 && void 0 !== arguments[9] && arguments[9];
-        const lI = II.getDescendants(RI),
-          AI = [];
-        AI.push(this.beginDirectAnimation(II, sI, WI, QI, TI, eI, gI, MI, OI));
-        for (const cI of lI) AI.push(this.beginDirectAnimation(cI, sI, WI, QI, TI, eI, gI, MI, OI));
-        return AI
-      }, II.prototype.getAnimatableByTarget = function(II) {
-        for (let RI = 0; RI < this._activeAnimatables.length; RI++)
-          if (this._activeAnimatables[RI].target === II) return this._activeAnimatables[RI];
+        xs > fs && (Gs = -Gs);
+        return new Hs(this, ss, xs, fs, Bs, Gs, arguments.length > 6 ? arguments[6] : void 0, ds, arguments.length > 7 ? arguments[7] : void 0, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
+      }, ss.prototype.beginDirectHierarchyAnimation = function(ss, ds, xs, fs, Bs, Gs, Ys, Xs, rs) {
+        let Es = arguments.length > 9 && void 0 !== arguments[9] && arguments[9];
+        const qs = ss.getDescendants(ds),
+          Ns = [];
+        Ns.push(this.beginDirectAnimation(ss, xs, fs, Bs, Gs, Ys, Xs, rs, Es));
+        for (const Ks of qs) Ns.push(this.beginDirectAnimation(Ks, xs, fs, Bs, Gs, Ys, Xs, rs, Es));
+        return Ns
+      }, ss.prototype.getAnimatableByTarget = function(ss) {
+        for (let ds = 0; ds < this._activeAnimatables.length; ds++)
+          if (this._activeAnimatables[ds].target === ss) return this._activeAnimatables[ds];
         return null
-      }, II.prototype.getAllAnimatablesByTarget = function(II) {
-        const RI = [];
-        for (let sI = 0; sI < this._activeAnimatables.length; sI++) this._activeAnimatables[sI].target === II && RI.push(this._activeAnimatables[sI]);
-        return RI
-      }, II.prototype.stopAnimation = function(II, RI, sI) {
-        const WI = this.getAllAnimatablesByTarget(II);
-        for (const QI of WI) QI.stop(RI, sI)
-      }, II.prototype.stopAllAnimations = function() {
+      }, ss.prototype.getAllAnimatablesByTarget = function(ss) {
+        const ds = [];
+        for (let xs = 0; xs < this._activeAnimatables.length; xs++) this._activeAnimatables[xs].target === ss && ds.push(this._activeAnimatables[xs]);
+        return ds
+      }, ss.prototype.stopAnimation = function(ss, ds, xs) {
+        const fs = this.getAllAnimatablesByTarget(ss);
+        for (const Bs of fs) Bs.stop(ds, xs)
+      }, ss.prototype.stopAllAnimations = function() {
         if (this._activeAnimatables) {
-          for (let II = 0; II < this._activeAnimatables.length; II++) this._activeAnimatables[II].stop(void 0, void 0, !0);
+          for (let ss = 0; ss < this._activeAnimatables.length; ss++) this._activeAnimatables[ss].stop(void 0, void 0, !0);
           this._activeAnimatables.length = 0
         }
-        for (const II of this.animationGroups) II.stop()
+        for (const ss of this.animationGroups) ss.stop()
       })
     }
-    dI.ProcessPausedAnimatables = !1;
-    var LI, CI = sI(40251),
-      FI = sI(43859),
-      iI = sI(43516);
-    class mI extends FI.d {
+    Hs.ProcessPausedAnimatables = !1;
+    var ys, Zs = xs(40280),
+      Cs = xs(43930),
+      As = xs(43610);
+    class zs extends Cs.e {
       get _matrix() {
         return this._compose(), this._localMatrix
       }
-      set _matrix(II) {
-        (II.updateFlag !== this._localMatrix.updateFlag || this._needToCompose) && (this._needToCompose = !1, this._localMatrix.VV(II), this._markAsDirtyAndDecompose())
+      set _matrix(ss) {
+        (ss.updateFlag !== this._localMatrix.updateFlag || this._needToCompose) && (this._needToCompose = !1, this._localMatrix.Xk(ss), this._markAsDirtyAndDecompose())
       }
-      constructor(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          QI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          eI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          gI = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
-        super(II, RI.rU(), !1), this.name = II, this.children = [], this.animations = [], this._index = null, this._scalingDeterminant = 1, this._needToDecompose = !0, this._needToCompose = !1, this._linkedTransformNode = null, this._waitingTransformNodeId = null, this._waitingTransformNodeUniqueId = null, this._skeleton = RI, this._localMatrix = WI?.clone() ?? TI.c.Identity(), this._restMatrix = QI ?? this._localMatrix.clone(), this._bindMatrix = eI ?? this._localMatrix.clone(), this._index = gI, this._absoluteMatrix = new TI.c, this._absoluteBindMatrix = new TI.c, this._absoluteInverseBindMatrix = new TI.c, this._finalMatrix = new TI.c, RI.bones.push(this), this.setParent(sI, !1), this._updateAbsoluteBindMatrices()
+      constructor(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          Bs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          Xs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
+        super(ss, ds.x_(), !1), this.name = ss, this.children = [], this.animations = [], this._index = null, this._scalingDeterminant = 1, this._needToDecompose = !0, this._needToCompose = !1, this._linkedTransformNode = null, this._waitingTransformNodeId = null, this._waitingTransformNodeUniqueId = null, this._skeleton = ds, this._localMatrix = fs?.clone() ?? Gs.d.Identity(), this._restMatrix = Bs ?? this._localMatrix.clone(), this._bindMatrix = Ys ?? this._localMatrix.clone(), this._index = Xs, this._absoluteMatrix = new Gs.d, this._absoluteBindMatrix = new Gs.d, this._absoluteInverseBindMatrix = new Gs.d, this._finalMatrix = new Gs.d, ds.bones.push(this), this.setParent(xs, !1), this._updateAbsoluteBindMatrices()
       }
       getClassName() {
         return "Bone"
@@ -2460,16 +2460,16 @@ export const modules = {
       getIndex() {
         return null === this._index ? this.getSkeleton().bones.indexOf(this) : this._index
       }
-      set parent(II) {
-        this.setParent(II)
+      set parent(ss) {
+        this.setParent(ss)
       }
-      setParent(II) {
-        let RI = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (this.parent !== II) {
+      setParent(ss) {
+        let ds = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (this.parent !== ss) {
           if (this.parent) {
-            const II = this.parent.children.indexOf(this); - 1 !== II && this.parent.children.splice(II, 1)
+            const ss = this.parent.children.indexOf(this); - 1 !== ss && this.parent.children.splice(ss, 1)
           }
-          this._parentNode = II, this.parent && this.parent.children.push(this), RI && this._updateAbsoluteBindMatrices(), this.ZQI()
+          this._parentNode = ss, this.parent && this.parent.children.push(this), ds && this._updateAbsoluteBindMatrices(), this.MJs()
         }
       }
       getLocalMatrix() {
@@ -2487,20 +2487,20 @@ export const modules = {
       getRestPose() {
         return this.getRestMatrix()
       }
-      setRestMatrix(II) {
-        this._restMatrix.VV(II)
+      setRestMatrix(ss) {
+        this._restMatrix.Xk(ss)
       }
-      setRestPose(II) {
-        this.setRestMatrix(II)
+      setRestPose(ss) {
+        this.setRestMatrix(ss)
       }
       getBindPose() {
         return this.getBindMatrix()
       }
-      setBindMatrix(II) {
-        this.nsI(II)
+      setBindMatrix(ss) {
+        this.Qxs(ss)
       }
-      setBindPose(II) {
-        this.setBindMatrix(II)
+      setBindPose(ss) {
+        this.setBindMatrix(ss)
       }
       getFinalMatrix() {
         return this._finalMatrix
@@ -2510,10 +2510,10 @@ export const modules = {
       }
       returnToRest() {
         if (this._linkedTransformNode) {
-          const II = TI.i.VJ[0],
-            RI = TI.i.Quaternion[0],
-            sI = TI.i.VJ[1];
-          this.getRestMatrix().decompose(II, RI, sI), this._linkedTransformNode.position.VV(sI), this._linkedTransformNode.rotationQuaternion = this._linkedTransformNode.rotationQuaternion ?? TI.d.Identity(), this._linkedTransformNode.rotationQuaternion.VV(RI), this._linkedTransformNode.KA.VV(II)
+          const ss = Gs.k.kK[0],
+            ds = Gs.k.Quaternion[0],
+            xs = Gs.k.kK[1];
+          this.getRestMatrix().decompose(ss, ds, xs), this._linkedTransformNode.position.Xk(xs), this._linkedTransformNode.rotationQuaternion = this._linkedTransformNode.rotationQuaternion ?? Gs.f.Identity(), this._linkedTransformNode.rotationQuaternion.Xk(ds), this._linkedTransformNode.yE.Xk(ss)
         } else this._matrix = this._restMatrix
       }
       getAbsoluteInverseBindMatrix() {
@@ -2528,565 +2528,565 @@ export const modules = {
       getAbsoluteTransform() {
         return this.getAbsoluteMatrix()
       }
-      linkTransformNode(II) {
-        this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode--, this._linkedTransformNode = II, this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode++
+      linkTransformNode(ss) {
+        this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode--, this._linkedTransformNode = ss, this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode++
       }
       getTransformNode() {
         return this._linkedTransformNode
       }
       get position() {
-        return this._decompose(), this.uWI
+        return this._decompose(), this.rJs
       }
-      set position(II) {
-        this._decompose(), this.uWI.VV(II), this._markAsDirtyAndCompose()
+      set position(ss) {
+        this._decompose(), this.rJs.Xk(ss), this._markAsDirtyAndCompose()
       }
       get rotation() {
         return this.getRotation()
       }
-      set rotation(II) {
-        this.setRotation(II)
+      set rotation(ss) {
+        this.setRotation(ss)
       }
       get rotationQuaternion() {
         return this._decompose(), this._localRotation
       }
-      set rotationQuaternion(II) {
-        this.setRotationQuaternion(II)
+      set rotationQuaternion(ss) {
+        this.setRotationQuaternion(ss)
       }
-      get KA() {
+      get yE() {
         return this.getScale()
       }
-      set KA(II) {
-        this.setScale(II)
+      set yE(ss) {
+        this.setScale(ss)
       }
       get animationPropertiesOverride() {
         return this._skeleton.animationPropertiesOverride
       }
       _decompose() {
-        this._needToDecompose && (this._needToDecompose = !1, this._localScaling || (this._localScaling = TI.n.Zero(), this._localRotation = TI.d.Zero(), this.uWI = TI.n.Zero()), this._localMatrix.decompose(this._localScaling, this._localRotation, this.uWI))
+        this._needToDecompose && (this._needToDecompose = !1, this._localScaling || (this._localScaling = Gs.o.Zero(), this._localRotation = Gs.f.Zero(), this.rJs = Gs.o.Zero()), this._localMatrix.decompose(this._localScaling, this._localRotation, this.rJs))
       }
       _compose() {
-        this._needToCompose && (this._localScaling ? (this._needToCompose = !1, TI.c.ComposeToRef(this._localScaling, this._localRotation, this.uWI, this._localMatrix)) : this._needToCompose = !1)
+        this._needToCompose && (this._localScaling ? (this._needToCompose = !1, Gs.d.ComposeToRef(this._localScaling, this._localRotation, this.rJs, this._localMatrix)) : this._needToCompose = !1)
       }
-      nsI(II) {
-        let RI = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          sI = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this._bindMatrix.VV(II), RI && this._updateAbsoluteBindMatrices(), sI ? this._matrix = II : this.ZQI()
+      Qxs(ss) {
+        let ds = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          xs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this._bindMatrix.Xk(ss), ds && this._updateAbsoluteBindMatrices(), xs ? this._matrix = ss : this.MJs()
       }
-      _updateAbsoluteBindMatrices(II) {
-        let RI = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (II || (II = this._bindMatrix), this.parent ? II.multiplyToRef(this.parent._absoluteBindMatrix, this._absoluteBindMatrix) : this._absoluteBindMatrix.VV(II), this._absoluteBindMatrix.invertToRef(this._absoluteInverseBindMatrix), RI)
-          for (let sI = 0; sI < this.children.length; sI++) this.children[sI]._updateAbsoluteBindMatrices();
+      _updateAbsoluteBindMatrices(ss) {
+        let ds = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (ss || (ss = this._bindMatrix), this.parent ? ss.multiplyToRef(this.parent._absoluteBindMatrix, this._absoluteBindMatrix) : this._absoluteBindMatrix.Xk(ss), this._absoluteBindMatrix.invertToRef(this._absoluteInverseBindMatrix), ds)
+          for (let xs = 0; xs < this.children.length; xs++) this.children[xs]._updateAbsoluteBindMatrices();
         this._scalingDeterminant = this._absoluteBindMatrix.determinant() < 0 ? -1 : 1
       }
-      ZQI() {
+      MJs() {
         return this._currentRenderId++, this._childUpdateId++, this._skeleton._markAsDirty(), this
       }
       _markAsDirtyAndCompose() {
-        this.ZQI(), this._needToCompose = !0
+        this.MJs(), this._needToCompose = !0
       }
       _markAsDirtyAndDecompose() {
-        this.ZQI(), this._needToDecompose = !0
+        this.MJs(), this._needToDecompose = !0
       }
-      _updatePosition(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 ? arguments[2] : void 0,
-          WI = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const QI = this.getLocalMatrix();
-        if (0 == RI) WI ? (QI.addAtIndex(12, II.x), QI.addAtIndex(13, II.y), QI.addAtIndex(14, II.z)) : QI.setTranslationFromFloats(II.x, II.y, II.z);
+      _updatePosition(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 ? arguments[2] : void 0,
+          fs = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const Bs = this.getLocalMatrix();
+        if (0 == ds) fs ? (Bs.addAtIndex(12, ss.x), Bs.addAtIndex(13, ss.y), Bs.addAtIndex(14, ss.z)) : Bs.setTranslationFromFloats(ss.x, ss.y, ss.z);
         else {
-          const RI = mI._TmpMats[0],
-            eI = mI._TmpVecs[0];
-          this.parent ? (RI.VV(this.parent.getAbsoluteMatrix()), sI && RI.multiplyToRef(sI.getWorldMatrix(), RI)) : TI.c.IdentityToRef(RI), WI && RI.setTranslationFromFloats(0, 0, 0), RI.invert(), TI.n.TransformCoordinatesToRef(II, RI, eI), WI ? (QI.addAtIndex(12, eI.x), QI.addAtIndex(13, eI.y), QI.addAtIndex(14, eI.z)) : QI.setTranslationFromFloats(eI.x, eI.y, eI.z)
+          const ds = zs._TmpMats[0],
+            Ys = zs._TmpVecs[0];
+          this.parent ? (ds.Xk(this.parent.getAbsoluteMatrix()), xs && ds.multiplyToRef(xs.getWorldMatrix(), ds)) : Gs.d.IdentityToRef(ds), fs && ds.setTranslationFromFloats(0, 0, 0), ds.invert(), Gs.o.TransformCoordinatesToRef(ss, ds, Ys), fs ? (Bs.addAtIndex(12, Ys.x), Bs.addAtIndex(13, Ys.y), Bs.addAtIndex(14, Ys.z)) : Bs.setTranslationFromFloats(Ys.x, Ys.y, Ys.z)
         }
         this._markAsDirtyAndDecompose()
       }
-      translate(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        this._updatePosition(II, RI, sI, !0)
+      translate(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        this._updatePosition(ss, ds, xs, !0)
       }
-      setPosition(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        this._updatePosition(II, RI, sI, !1)
+      setPosition(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        this._updatePosition(ss, ds, xs, !1)
       }
-      setAbsolutePosition(II, RI) {
-        this.setPosition(II, 1, RI)
+      setAbsolutePosition(ss, ds) {
+        this.setPosition(ss, 1, ds)
       }
-      scale(II, RI, sI) {
-        let WI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const QI = this.getLocalMatrix(),
-          eI = mI._TmpMats[0];
-        TI.c.ScalingToRef(II, RI, sI, eI), eI.multiplyToRef(QI, QI), eI.invert();
-        for (const TI of this.children) {
-          const WI = TI.getLocalMatrix();
-          WI.multiplyToRef(eI, WI), WI.multiplyAtIndex(12, II), WI.multiplyAtIndex(13, RI), WI.multiplyAtIndex(14, sI), TI._markAsDirtyAndDecompose()
+      scale(ss, ds, xs) {
+        let fs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const Bs = this.getLocalMatrix(),
+          Ys = zs._TmpMats[0];
+        Gs.d.ScalingToRef(ss, ds, xs, Ys), Ys.multiplyToRef(Bs, Bs), Ys.invert();
+        for (const Gs of this.children) {
+          const fs = Gs.getLocalMatrix();
+          fs.multiplyToRef(Ys, fs), fs.multiplyAtIndex(12, ss), fs.multiplyAtIndex(13, ds), fs.multiplyAtIndex(14, xs), Gs._markAsDirtyAndDecompose()
         }
-        if (this._markAsDirtyAndDecompose(), WI)
-          for (const TI of this.children) TI.scale(II, RI, sI, WI)
+        if (this._markAsDirtyAndDecompose(), fs)
+          for (const Gs of this.children) Gs.scale(ss, ds, xs, fs)
       }
-      setScale(II) {
-        this._decompose(), this._localScaling.VV(II), this._markAsDirtyAndCompose()
+      setScale(ss) {
+        this._decompose(), this._localScaling.Xk(ss), this._markAsDirtyAndCompose()
       }
       getScale() {
         return this._decompose(), this._localScaling
       }
-      getScaleToRef(II) {
-        this._decompose(), II.VV(this._localScaling)
+      getScaleToRef(ss) {
+        this._decompose(), ss.Xk(this._localScaling)
       }
-      setYawPitchRoll(II, RI, sI) {
-        let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          QI = arguments.length > 4 ? arguments[4] : void 0;
-        if (0 === WI) {
-          const eI = mI._TmpQuat;
-          return TI.d.RotationYawPitchRollToRef(II, RI, sI, eI), void this.setRotationQuaternion(eI, WI, QI)
+      setYawPitchRoll(ss, ds, xs) {
+        let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          Bs = arguments.length > 4 ? arguments[4] : void 0;
+        if (0 === fs) {
+          const Ys = zs._TmpQuat;
+          return Gs.f.RotationYawPitchRollToRef(ss, ds, xs, Ys), void this.setRotationQuaternion(Ys, fs, Bs)
         }
-        const eI = mI._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(eI, QI)) return;
-        const gI = mI._TmpMats[1];
-        TI.c.RotationYawPitchRollToRef(II, RI, sI, gI), eI.multiplyToRef(gI, gI), this._rotateWithMatrix(gI, WI, QI)
+        const Ys = zs._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(Ys, Bs)) return;
+        const Xs = zs._TmpMats[1];
+        Gs.d.RotationYawPitchRollToRef(ss, ds, xs, Xs), Ys.multiplyToRef(Xs, Xs), this._rotateWithMatrix(Xs, fs, Bs)
       }
-      rotate(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          WI = arguments.length > 3 ? arguments[3] : void 0;
-        const QI = mI._TmpMats[0];
-        QI.setTranslationFromFloats(0, 0, 0), TI.c.RotationAxisToRef(II, RI, QI), this._rotateWithMatrix(QI, sI, WI)
+      rotate(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          fs = arguments.length > 3 ? arguments[3] : void 0;
+        const Bs = zs._TmpMats[0];
+        Bs.setTranslationFromFloats(0, 0, 0), Gs.d.RotationAxisToRef(ss, ds, Bs), this._rotateWithMatrix(Bs, xs, fs)
       }
-      setAxisAngle(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          WI = arguments.length > 3 ? arguments[3] : void 0;
-        if (0 === sI) {
-          const QI = mI._TmpQuat;
-          return TI.d.RotationAxisToRef(II, RI, QI), void this.setRotationQuaternion(QI, sI, WI)
+      setAxisAngle(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          fs = arguments.length > 3 ? arguments[3] : void 0;
+        if (0 === xs) {
+          const Bs = zs._TmpQuat;
+          return Gs.f.RotationAxisToRef(ss, ds, Bs), void this.setRotationQuaternion(Bs, xs, fs)
         }
-        const QI = mI._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(QI, WI)) return;
-        const eI = mI._TmpMats[1];
-        TI.c.RotationAxisToRef(II, RI, eI), QI.multiplyToRef(eI, eI), this._rotateWithMatrix(eI, sI, WI)
+        const Bs = zs._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(Bs, fs)) return;
+        const Ys = zs._TmpMats[1];
+        Gs.d.RotationAxisToRef(ss, ds, Ys), Bs.multiplyToRef(Ys, Ys), this._rotateWithMatrix(Ys, xs, fs)
       }
-      setRotation(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        this.setYawPitchRoll(II.y, II.x, II.z, RI, sI)
+      setRotation(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        this.setYawPitchRoll(ss.y, ss.x, ss.z, ds, xs)
       }
-      setRotationQuaternion(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 === RI) return this._decompose(), this._localRotation.VV(II), void this._markAsDirtyAndCompose();
-        const WI = mI._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(WI, sI)) return;
-        const QI = mI._TmpMats[1];
-        TI.c.FromQuaternionToRef(II, QI), WI.multiplyToRef(QI, QI), this._rotateWithMatrix(QI, RI, sI)
+      setRotationQuaternion(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 === ds) return this._decompose(), this._localRotation.Xk(ss), void this._markAsDirtyAndCompose();
+        const fs = zs._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(fs, xs)) return;
+        const Bs = zs._TmpMats[1];
+        Gs.d.FromQuaternionToRef(ss, Bs), fs.multiplyToRef(Bs, Bs), this._rotateWithMatrix(Bs, ds, xs)
       }
-      setRotationMatrix(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 === RI) {
-          const WI = mI._TmpQuat;
-          return TI.d.FromRotationMatrixToRef(II, WI), void this.setRotationQuaternion(WI, RI, sI)
+      setRotationMatrix(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 === ds) {
+          const fs = zs._TmpQuat;
+          return Gs.f.FromRotationMatrixToRef(ss, fs), void this.setRotationQuaternion(fs, ds, xs)
         }
-        const WI = mI._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(WI, sI)) return;
-        const QI = mI._TmpMats[1];
-        QI.VV(II), WI.multiplyToRef(II, QI), this._rotateWithMatrix(QI, RI, sI)
+        const fs = zs._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(fs, xs)) return;
+        const Bs = zs._TmpMats[1];
+        Bs.Xk(ss), fs.multiplyToRef(ss, Bs), this._rotateWithMatrix(Bs, ds, xs)
       }
-      _rotateWithMatrix(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        const WI = this.getLocalMatrix(),
-          QI = WI.m[12],
-          TI = WI.m[13],
-          eI = WI.m[14],
-          gI = this.getParent(),
-          MI = mI._TmpMats[3],
-          OI = mI._TmpMats[4];
-        gI && 1 == RI ? (sI ? (MI.VV(sI.getWorldMatrix()), gI.getAbsoluteMatrix().multiplyToRef(MI, MI)) : MI.VV(gI.getAbsoluteMatrix()), OI.VV(MI), OI.invert(), WI.multiplyToRef(MI, WI), WI.multiplyToRef(II, WI), WI.multiplyToRef(OI, WI)) : 1 == RI && sI ? (MI.VV(sI.getWorldMatrix()), OI.VV(MI), OI.invert(), WI.multiplyToRef(MI, WI), WI.multiplyToRef(II, WI), WI.multiplyToRef(OI, WI)) : WI.multiplyToRef(II, WI), WI.setTranslationFromFloats(QI, TI, eI), this._markAsDirtyAndDecompose()
+      _rotateWithMatrix(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        const fs = this.getLocalMatrix(),
+          Bs = fs.m[12],
+          Gs = fs.m[13],
+          Ys = fs.m[14],
+          Xs = this.getParent(),
+          rs = zs._TmpMats[3],
+          Es = zs._TmpMats[4];
+        Xs && 1 == ds ? (xs ? (rs.Xk(xs.getWorldMatrix()), Xs.getAbsoluteMatrix().multiplyToRef(rs, rs)) : rs.Xk(Xs.getAbsoluteMatrix()), Es.Xk(rs), Es.invert(), fs.multiplyToRef(rs, fs), fs.multiplyToRef(ss, fs), fs.multiplyToRef(Es, fs)) : 1 == ds && xs ? (rs.Xk(xs.getWorldMatrix()), Es.Xk(rs), Es.invert(), fs.multiplyToRef(rs, fs), fs.multiplyToRef(ss, fs), fs.multiplyToRef(Es, fs)) : fs.multiplyToRef(ss, fs), fs.setTranslationFromFloats(Bs, Gs, Ys), this._markAsDirtyAndDecompose()
       }
-      _getAbsoluteInverseMatrixUnscaledToRef(II, RI) {
-        const sI = mI._TmpMats[2];
-        return II.VV(this.getAbsoluteMatrix()), RI ? (II.multiplyToRef(RI.getWorldMatrix(), II), TI.c.ScalingToRef(RI.KA.x, RI.KA.y, RI.KA.z, sI)) : TI.c.IdentityToRef(sI), II.invert(), !isNaN(II.m[0]) && (sI.multiplyAtIndex(0, this._scalingDeterminant), II.multiplyToRef(sI, II), !0)
+      _getAbsoluteInverseMatrixUnscaledToRef(ss, ds) {
+        const xs = zs._TmpMats[2];
+        return ss.Xk(this.getAbsoluteMatrix()), ds ? (ss.multiplyToRef(ds.getWorldMatrix(), ss), Gs.d.ScalingToRef(ds.yE.x, ds.yE.y, ds.yE.z, xs)) : Gs.d.IdentityToRef(xs), ss.invert(), !isNaN(ss.m[0]) && (xs.multiplyAtIndex(0, this._scalingDeterminant), ss.multiplyToRef(xs, ss), !0)
       }
-      Fk() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const sI = TI.n.Zero();
-        return this.getPositionToRef(II, RI, sI), sI
+      JR() {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const xs = Gs.o.Zero();
+        return this.getPositionToRef(ss, ds, xs), xs
       }
       getPositionToRef() {
-        let II = arguments.length > 1 ? arguments[1] : void 0,
-          RI = arguments.length > 2 ? arguments[2] : void 0;
+        let ss = arguments.length > 1 ? arguments[1] : void 0,
+          ds = arguments.length > 2 ? arguments[2] : void 0;
         if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) {
-          const II = this.getLocalMatrix();
-          RI.x = II.m[12], RI.y = II.m[13], RI.z = II.m[14]
+          const ss = this.getLocalMatrix();
+          ds.x = ss.m[12], ds.y = ss.m[13], ds.z = ss.m[14]
         } else {
-          const sI = mI._TmpMats[0].VV(this.getAbsoluteMatrix());
-          II && sI.multiplyToRef(II.getWorldMatrix(), sI), RI.x = sI.m[12], RI.y = sI.m[13], RI.z = sI.m[14]
+          const xs = zs._TmpMats[0].Xk(this.getAbsoluteMatrix());
+          ss && xs.multiplyToRef(ss.getWorldMatrix(), xs), ds.x = xs.m[12], ds.y = xs.m[13], ds.z = xs.m[14]
         }
       }
       getAbsolutePosition() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        const RI = TI.n.Zero();
-        return this.getPositionToRef(1, II, RI), RI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        const ds = Gs.o.Zero();
+        return this.getPositionToRef(1, ss, ds), ds
       }
-      getAbsolutePositionToRef(II, RI) {
-        this.getPositionToRef(1, II, RI)
+      getAbsolutePositionToRef(ss, ds) {
+        this.getPositionToRef(1, ss, ds)
       }
       computeAbsoluteMatrices() {
         if (this._compose(), this.parent) this._localMatrix.multiplyToRef(this.parent._absoluteMatrix, this._absoluteMatrix);
         else {
-          this._absoluteMatrix.VV(this._localMatrix);
-          const II = this._skeleton.getPoseMatrix();
-          II && this._absoluteMatrix.multiplyToRef(II, this._absoluteMatrix)
+          this._absoluteMatrix.Xk(this._localMatrix);
+          const ss = this._skeleton.getPoseMatrix();
+          ss && this._absoluteMatrix.multiplyToRef(ss, this._absoluteMatrix)
         }
-        const II = this.children,
-          RI = II.length;
-        for (let sI = 0; sI < RI; sI++) II[sI].computeAbsoluteMatrices()
+        const ss = this.children,
+          ds = ss.length;
+        for (let xs = 0; xs < ds; xs++) ss[xs].computeAbsoluteMatrices()
       }
       computeAbsoluteTransforms() {
         this.computeAbsoluteMatrices()
       }
-      oII(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const sI = TI.n.Zero();
-        return this.getDirectionToRef(II, RI, sI), sI
+      Gds(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const xs = Gs.o.Zero();
+        return this.getDirectionToRef(ss, ds, xs), xs
       }
-      getDirectionToRef(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        const WI = mI._TmpMats[0].VV(this.getAbsoluteMatrix());
-        RI && WI.multiplyToRef(RI.getWorldMatrix(), WI), TI.n.TransformNormalToRef(II, WI, sI), sI.normalize()
+      getDirectionToRef(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        const fs = zs._TmpMats[0].Xk(this.getAbsoluteMatrix());
+        ds && fs.multiplyToRef(ds.getWorldMatrix(), fs), Gs.o.TransformNormalToRef(ss, fs, xs), xs.normalize()
       }
       getRotation() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const sI = TI.n.Zero();
-        return this.getRotationToRef(II, RI, sI), sI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const xs = Gs.o.Zero();
+        return this.getRotationToRef(ss, ds, xs), xs
       }
       getRotationToRef() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        const WI = mI._TmpQuat;
-        this.getRotationQuaternionToRef(II, RI, WI), WI.toEulerAnglesToRef(sI)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        const fs = zs._TmpQuat;
+        this.getRotationQuaternionToRef(ss, ds, fs), fs.toEulerAnglesToRef(xs)
       }
       getRotationQuaternion() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const sI = TI.d.Identity();
-        return this.getRotationQuaternionToRef(II, RI, sI), sI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const xs = Gs.f.Identity();
+        return this.getRotationQuaternionToRef(ss, ds, xs), xs
       }
       getRotationQuaternionToRef() {
-        let II = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          RI = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this._decompose(), RI.VV(this._localRotation);
+        let ss = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          ds = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this._decompose(), ds.Xk(this._localRotation);
         else {
-          const sI = mI._TmpMats[0],
-            WI = this.getAbsoluteMatrix();
-          II ? WI.multiplyToRef(II.getWorldMatrix(), sI) : sI.VV(WI), sI.multiplyAtIndex(0, this._scalingDeterminant), sI.multiplyAtIndex(1, this._scalingDeterminant), sI.multiplyAtIndex(2, this._scalingDeterminant), sI.decompose(void 0, RI, void 0)
+          const xs = zs._TmpMats[0],
+            fs = this.getAbsoluteMatrix();
+          ss ? fs.multiplyToRef(ss.getWorldMatrix(), xs) : xs.Xk(fs), xs.multiplyAtIndex(0, this._scalingDeterminant), xs.multiplyAtIndex(1, this._scalingDeterminant), xs.multiplyAtIndex(2, this._scalingDeterminant), xs.decompose(void 0, ds, void 0)
         }
       }
       getRotationMatrix() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          RI = arguments.length > 1 ? arguments[1] : void 0;
-        const sI = TI.c.Identity();
-        return this.getRotationMatrixToRef(II, RI, sI), sI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ds = arguments.length > 1 ? arguments[1] : void 0;
+        const xs = Gs.d.Identity();
+        return this.getRotationMatrixToRef(ss, ds, xs), xs
       }
       getRotationMatrixToRef() {
-        let II = arguments.length > 1 ? arguments[1] : void 0,
-          RI = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this.getLocalMatrix().getRotationMatrixToRef(RI);
+        let ss = arguments.length > 1 ? arguments[1] : void 0,
+          ds = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this.getLocalMatrix().getRotationMatrixToRef(ds);
         else {
-          const sI = mI._TmpMats[0],
-            WI = this.getAbsoluteMatrix();
-          II ? WI.multiplyToRef(II.getWorldMatrix(), sI) : sI.VV(WI), sI.multiplyAtIndex(0, this._scalingDeterminant), sI.multiplyAtIndex(1, this._scalingDeterminant), sI.multiplyAtIndex(2, this._scalingDeterminant), sI.getRotationMatrixToRef(RI)
+          const xs = zs._TmpMats[0],
+            fs = this.getAbsoluteMatrix();
+          ss ? fs.multiplyToRef(ss.getWorldMatrix(), xs) : xs.Xk(fs), xs.multiplyAtIndex(0, this._scalingDeterminant), xs.multiplyAtIndex(1, this._scalingDeterminant), xs.multiplyAtIndex(2, this._scalingDeterminant), xs.getRotationMatrixToRef(ds)
         }
       }
-      getAbsolutePositionFromLocal(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const sI = TI.n.Zero();
-        return this.getAbsolutePositionFromLocalToRef(II, RI, sI), sI
+      getAbsolutePositionFromLocal(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const xs = Gs.o.Zero();
+        return this.getAbsolutePositionFromLocalToRef(ss, ds, xs), xs
       }
-      getAbsolutePositionFromLocalToRef(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        const WI = mI._TmpMats[0].VV(this.getAbsoluteMatrix());
-        RI && WI.multiplyToRef(RI.getWorldMatrix(), WI), TI.n.TransformCoordinatesToRef(II, WI, sI)
+      getAbsolutePositionFromLocalToRef(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        const fs = zs._TmpMats[0].Xk(this.getAbsoluteMatrix());
+        ds && fs.multiplyToRef(ds.getWorldMatrix(), fs), Gs.o.TransformCoordinatesToRef(ss, fs, xs)
       }
-      getLocalPositionFromAbsolute(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const sI = TI.n.Zero();
-        return this.getLocalPositionFromAbsoluteToRef(II, RI, sI), sI
+      getLocalPositionFromAbsolute(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const xs = Gs.o.Zero();
+        return this.getLocalPositionFromAbsoluteToRef(ss, ds, xs), xs
       }
-      getLocalPositionFromAbsoluteToRef(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          sI = arguments.length > 2 ? arguments[2] : void 0;
-        const WI = mI._TmpMats[0].VV(this.getAbsoluteMatrix());
-        RI && WI.multiplyToRef(RI.getWorldMatrix(), WI), WI.invert(), TI.n.TransformCoordinatesToRef(II, WI, sI)
+      getLocalPositionFromAbsoluteToRef(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          xs = arguments.length > 2 ? arguments[2] : void 0;
+        const fs = zs._TmpMats[0].Xk(this.getAbsoluteMatrix());
+        ds && fs.multiplyToRef(ds.getWorldMatrix(), fs), fs.invert(), Gs.o.TransformCoordinatesToRef(ss, fs, xs)
       }
       setCurrentPoseAsRest() {
         this.setRestMatrix(this.getLocalMatrix())
       }
       dispose() {
         this._linkedTransformNode = null;
-        const II = this._skeleton.bones.indexOf(this);
-        if (-1 !== II && this._skeleton.bones.splice(II, 1), this._parentNode && this._parentNode.children) {
-          const II = this._parentNode.children,
-            RI = II.indexOf(this); - 1 !== RI && II.splice(RI, 1)
+        const ss = this._skeleton.bones.indexOf(this);
+        if (-1 !== ss && this._skeleton.bones.splice(ss, 1), this._parentNode && this._parentNode.children) {
+          const ss = this._parentNode.children,
+            ds = ss.indexOf(this); - 1 !== ds && ss.splice(ds, 1)
         }
         super.dispose()
       }
     }
-    mI._TmpVecs = (0, CI.c)(2, TI.n.Zero), mI._TmpQuat = TI.d.Identity(), mI._TmpMats = (0, CI.c)(5, TI.c.Identity), (LI = mI.prototype).copyAnimationRange ?? (LI.copyAnimationRange = (0, iI.h)("Bone", "copyAnimationRange"));
-    var VI = sI(43714);
-    let DI = !1;
-    var BI = sI(43581),
-      tI = sI(43965),
-      fI = sI(43982),
-      YI = sI(43974),
-      UI = sI(43761);
+    zs._TmpVecs = (0, Zs.c)(2, Gs.o.Zero), zs._TmpQuat = Gs.f.Identity(), zs._TmpMats = (0, Zs.c)(5, Gs.d.Identity), (ys = zs.prototype).copyAnimationRange ?? (ys.copyAnimationRange = (0, As.g)("Bone", "copyAnimationRange"));
+    var as = xs(43818);
+    let ls = !1;
+    var os = xs(43686),
+      ms = xs(44051),
+      Is = xs(44066),
+      Qs = xs(44060),
+      ks = xs(43849);
 
-    function GI(II, RI) {
-      const sI = (0, zI.RandomRange)(0, 1);
-      lI.f.LerpToRef(RI.color1, RI.color2, sI, II.color)
+    function Ps(ss, ds) {
+      const xs = (0, ws.RandomRange)(0, 1);
+      qs.d.LerpToRef(ds.color1, ds.color2, xs, ss.color)
     }
 
-    function uI(II, RI) {
-      RI.colorDead.subtractToRef(II.color, RI._colorDiff), RI._colorDiff.scaleToRef(1 / II.lifeTime, II.colorStep)
+    function ns(ss, ds) {
+      ds.colorDead.subtractToRef(ss.color, ds._colorDiff), ds._colorDiff.scaleToRef(1 / ss.lifeTime, ss.colorStep)
     }
 
-    function NI(II, RI) {
-      II._properties.currentColorGradient = RI._colorGradients[0], II._properties.currentColorGradient.getColorToRef(II.color), II._properties.currentColor1.VV(II.color), RI._colorGradients.length > 1 ? RI._colorGradients[1].getColorToRef(II._properties.currentColor2) : II._properties.currentColor2.VV(II.color)
+    function Ms(ss, ds) {
+      ss._properties.currentColorGradient = ds._colorGradients[0], ss._properties.currentColorGradient.getColorToRef(ss.color), ss._properties.currentColor1.Xk(ss.color), ds._colorGradients.length > 1 ? ds._colorGradients[1].getColorToRef(ss._properties.currentColor2) : ss._properties.currentColor2.Xk(ss.color)
     }
 
-    function aI(II, RI) {
-      const sI = RI._colorGradients;
-      WI.k.GetCurrentGradient(RI._ratio, sI, ((RI, sI, WI) => {
-        RI !== II._properties.currentColorGradient && (II._properties.currentColor1.VV(II._properties.currentColor2), sI.getColorToRef(II._properties.currentColor2), II._properties.currentColorGradient = RI), lI.f.LerpToRef(II._properties.currentColor1, II._properties.currentColor2, WI, II.color), II.color.a < 0 && (II.color.a = 0)
+    function ts(ss, ds) {
+      const xs = ds._colorGradients;
+      fs.i.GetCurrentGradient(ds._ratio, xs, ((ds, xs, fs) => {
+        ds !== ss._properties.currentColorGradient && (ss._properties.currentColor1.Xk(ss._properties.currentColor2), xs.getColorToRef(ss._properties.currentColor2), ss._properties.currentColorGradient = ds), qs.d.LerpToRef(ss._properties.currentColor1, ss._properties.currentColor2, fs, ss.color), ss.color.a < 0 && (ss.color.a = 0)
       }))
     }
 
-    function oI(II, RI) {
-      II.colorStep.scaleToRef(RI._scaledUpdateSpeed, RI._scaledColorStep), II.color.addInPlace(RI._scaledColorStep), II.color.a < 0 && (II.color.a = 0)
+    function hs(ss, ds) {
+      ss.colorStep.scaleToRef(ds._scaledUpdateSpeed, ds._scaledColorStep), ss.color.addInPlace(ds._scaledColorStep), ss.color.a < 0 && (ss.color.a = 0)
     }
 
-    function PI(II, RI) {
-      WI.k.GetCurrentGradient(RI._ratio, RI._angularSpeedGradients, ((RI, sI, WI) => {
-        RI !== II._properties.currentAngularSpeedGradient && (II._properties.currentAngularSpeed1 = II._properties.currentAngularSpeed2, II._properties.currentAngularSpeed2 = sI.getFactor(), II._properties.currentAngularSpeedGradient = RI), II.angularSpeed = (0, zI.Lerp)(II._properties.currentAngularSpeed1, II._properties.currentAngularSpeed2, WI)
+    function Ds(ss, ds) {
+      fs.i.GetCurrentGradient(ds._ratio, ds._angularSpeedGradients, ((ds, xs, fs) => {
+        ds !== ss._properties.currentAngularSpeedGradient && (ss._properties.currentAngularSpeed1 = ss._properties.currentAngularSpeed2, ss._properties.currentAngularSpeed2 = xs.getFactor(), ss._properties.currentAngularSpeedGradient = ds), ss.angularSpeed = (0, ws.Lerp)(ss._properties.currentAngularSpeed1, ss._properties.currentAngularSpeed2, fs)
       }))
     }
 
-    function yI(II, RI) {
-      II.angle += II.angularSpeed * RI._scaledUpdateSpeed
+    function sj(ss, ds) {
+      ss.angle += ss.angularSpeed * ds._scaledUpdateSpeed
     }
 
-    function hI(II, RI) {
-      RI.particleEmitterType.startDirectionFunction(RI._emitterWorldMatrix, II.direction, II, RI.isLocal, RI._emitterInverseWorldMatrix)
+    function jj(ss, ds) {
+      ds.particleEmitterType.startDirectionFunction(ds._emitterWorldMatrix, ss.direction, ss, ds.isLocal, ds._emitterInverseWorldMatrix)
     }
 
-    function IR(II, RI) {
-      RI.startDirectionFunction(RI._emitterWorldMatrix, II.direction, II, RI.isLocal)
+    function dj(ss, ds) {
+      ds.startDirectionFunction(ds._emitterWorldMatrix, ss.direction, ss, ds.isLocal)
     }
 
-    function RR(II, RI) {
-      II._properties.currentVelocityGradient = RI._velocityGradients[0], II._properties.currentVelocity1 = II._properties.currentVelocityGradient.getFactor(), RI._velocityGradients.length > 1 ? II._properties.currentVelocity2 = RI._velocityGradients[1].getFactor() : II._properties.currentVelocity2 = II._properties.currentVelocity1
+    function xj(ss, ds) {
+      ss._properties.currentVelocityGradient = ds._velocityGradients[0], ss._properties.currentVelocity1 = ss._properties.currentVelocityGradient.getFactor(), ds._velocityGradients.length > 1 ? ss._properties.currentVelocity2 = ds._velocityGradients[1].getFactor() : ss._properties.currentVelocity2 = ss._properties.currentVelocity1
     }
 
-    function sR(II, RI) {
-      II._properties.currentLimitVelocityGradient = RI._limitVelocityGradients[0], II._properties.currentLimitVelocity1 = II._properties.currentLimitVelocityGradient.getFactor(), RI._limitVelocityGradients.length > 1 ? II._properties.currentLimitVelocity2 = RI._limitVelocityGradients[1].getFactor() : II._properties.currentLimitVelocity2 = II._properties.currentLimitVelocity1
+    function fj(ss, ds) {
+      ss._properties.currentLimitVelocityGradient = ds._limitVelocityGradients[0], ss._properties.currentLimitVelocity1 = ss._properties.currentLimitVelocityGradient.getFactor(), ds._limitVelocityGradients.length > 1 ? ss._properties.currentLimitVelocity2 = ds._limitVelocityGradients[1].getFactor() : ss._properties.currentLimitVelocity2 = ss._properties.currentLimitVelocity1
     }
 
-    function WR(II, RI) {
-      WI.k.GetCurrentGradient(RI._ratio, RI._velocityGradients, ((RI, sI, WI) => {
-        RI !== II._properties.currentVelocityGradient && (II._properties.currentVelocity1 = II._properties.currentVelocity2, II._properties.currentVelocity2 = sI.getFactor(), II._properties.currentVelocityGradient = RI), II._properties.directionScale *= (0, zI.Lerp)(II._properties.currentVelocity1, II._properties.currentVelocity2, WI)
+    function Jj(ss, ds) {
+      fs.i.GetCurrentGradient(ds._ratio, ds._velocityGradients, ((ds, xs, fs) => {
+        ds !== ss._properties.currentVelocityGradient && (ss._properties.currentVelocity1 = ss._properties.currentVelocity2, ss._properties.currentVelocity2 = xs.getFactor(), ss._properties.currentVelocityGradient = ds), ss._properties.directionScale *= (0, ws.Lerp)(ss._properties.currentVelocity1, ss._properties.currentVelocity2, fs)
       }))
     }
 
-    function QR(II, RI) {
-      WI.k.GetCurrentGradient(RI._ratio, RI._limitVelocityGradients, ((sI, WI, QI) => {
-        sI !== II._properties.currentLimitVelocityGradient && (II._properties.currentLimitVelocity1 = II._properties.currentLimitVelocity2, II._properties.currentLimitVelocity2 = WI.getFactor(), II._properties.currentLimitVelocityGradient = sI);
-        const TI = (0, zI.Lerp)(II._properties.currentLimitVelocity1, II._properties.currentLimitVelocity2, QI);
-        II.direction.length() > TI && II.direction.scaleInPlace(RI.limitVelocityDamping)
+    function Bj(ss, ds) {
+      fs.i.GetCurrentGradient(ds._ratio, ds._limitVelocityGradients, ((xs, fs, Bs) => {
+        xs !== ss._properties.currentLimitVelocityGradient && (ss._properties.currentLimitVelocity1 = ss._properties.currentLimitVelocity2, ss._properties.currentLimitVelocity2 = fs.getFactor(), ss._properties.currentLimitVelocityGradient = xs);
+        const Gs = (0, ws.Lerp)(ss._properties.currentLimitVelocity1, ss._properties.currentLimitVelocity2, Bs);
+        ss.direction.length() > Gs && ss.direction.scaleInPlace(ds.limitVelocityDamping)
       }))
     }
 
-    function TR(II) {
-      II.direction.scaleToRef(II._properties.directionScale, II._properties.scaledDirection)
+    function Gj(ss) {
+      ss.direction.scaleToRef(ss._properties.directionScale, ss._properties.scaledDirection)
     }
 
-    function eR(II, RI) {
-      RI.particleEmitterType.startPositionFunction(RI._emitterWorldMatrix, II.position, II, RI.isLocal)
+    function Yj(ss, ds) {
+      ds.particleEmitterType.startPositionFunction(ds._emitterWorldMatrix, ss.position, ss, ds.isLocal)
     }
 
-    function gR(II, RI) {
-      RI.startPositionFunction(RI._emitterWorldMatrix, II.position, II, RI.isLocal)
+    function Xj(ss, ds) {
+      ds.startPositionFunction(ds._emitterWorldMatrix, ss.position, ss, ds.isLocal)
     }
 
-    function MR(II, RI) {
-      II._properties.localPosition ? II._properties.localPosition.VV(II.position) : II._properties.localPosition = II.position.clone(), TI.n.TransformCoordinatesToRef(II._properties.localPosition, RI._emitterWorldMatrix, II.position)
+    function rj(ss, ds) {
+      ss._properties.localPosition ? ss._properties.localPosition.Xk(ss.position) : ss._properties.localPosition = ss.position.clone(), Gs.o.TransformCoordinatesToRef(ss._properties.localPosition, ds._emitterWorldMatrix, ss.position)
     }
 
-    function OR(II, RI) {
-      RI.isLocal && II._properties.localPosition ? (II._properties.localPosition.addInPlace(II._properties.scaledDirection), TI.n.TransformCoordinatesToRef(II._properties.localPosition, RI._emitterWorldMatrix, II.position)) : II.position.addInPlace(II._properties.scaledDirection)
+    function Ej(ss, ds) {
+      ds.isLocal && ss._properties.localPosition ? (ss._properties.localPosition.addInPlace(ss._properties.scaledDirection), Gs.o.TransformCoordinatesToRef(ss._properties.localPosition, ds._emitterWorldMatrix, ss.position)) : ss.position.addInPlace(ss._properties.scaledDirection)
     }
 
-    function lR(II, RI) {
-      II._properties.currentDragGradient = RI._dragGradients[0], II._properties.currentDrag1 = II._properties.currentDragGradient.getFactor(), RI._dragGradients.length > 1 ? II._properties.currentDrag2 = RI._dragGradients[1].getFactor() : II._properties.currentDrag2 = II._properties.currentDrag1
+    function qj(ss, ds) {
+      ss._properties.currentDragGradient = ds._dragGradients[0], ss._properties.currentDrag1 = ss._properties.currentDragGradient.getFactor(), ds._dragGradients.length > 1 ? ss._properties.currentDrag2 = ds._dragGradients[1].getFactor() : ss._properties.currentDrag2 = ss._properties.currentDrag1
     }
 
-    function AR(II, RI) {
-      WI.k.GetCurrentGradient(RI._ratio, RI._dragGradients, ((RI, sI, WI) => {
-        RI !== II._properties.currentDragGradient && (II._properties.currentDrag1 = II._properties.currentDrag2, II._properties.currentDrag2 = sI.getFactor(), II._properties.currentDragGradient = RI);
-        const QI = (0, zI.Lerp)(II._properties.currentDrag1, II._properties.currentDrag2, WI);
-        II._properties.scaledDirection.scaleInPlace(1 - QI)
+    function Nj(ss, ds) {
+      fs.i.GetCurrentGradient(ds._ratio, ds._dragGradients, ((ds, xs, fs) => {
+        ds !== ss._properties.currentDragGradient && (ss._properties.currentDrag1 = ss._properties.currentDrag2, ss._properties.currentDrag2 = xs.getFactor(), ss._properties.currentDragGradient = ds);
+        const Bs = (0, ws.Lerp)(ss._properties.currentDrag1, ss._properties.currentDrag2, fs);
+        ss._properties.scaledDirection.scaleInPlace(1 - Bs)
       }))
     }
 
-    function cR(II, RI) {
-      II._properties.randomNoiseCoordinates1 && II._properties.randomNoiseCoordinates2 ? (II._properties.randomNoiseCoordinates1.GsI(Math.random(), Math.random(), Math.random()), II._properties.randomNoiseCoordinates2.GsI(Math.random(), Math.random(), Math.random())) : (II._properties.randomNoiseCoordinates1 = new TI.n(Math.random(), Math.random(), Math.random()), II._properties.randomNoiseCoordinates2 = new TI.n(Math.random(), Math.random(), Math.random()))
+    function Kj(ss, ds) {
+      ss._properties.randomNoiseCoordinates1 && ss._properties.randomNoiseCoordinates2 ? (ss._properties.randomNoiseCoordinates1.Bfs(Math.random(), Math.random(), Math.random()), ss._properties.randomNoiseCoordinates2.Bfs(Math.random(), Math.random(), Math.random())) : (ss._properties.randomNoiseCoordinates1 = new Gs.o(Math.random(), Math.random(), Math.random()), ss._properties.randomNoiseCoordinates2 = new Gs.o(Math.random(), Math.random(), Math.random()))
     }
 
-    function zR(II, RI) {
-      const sI = RI._noiseTextureData,
-        WI = RI._noiseTextureSize;
-      if (sI && WI && II._properties.randomNoiseCoordinates1 && II._properties.randomNoiseCoordinates2) {
-        const QI = RI._fetchR(II._properties.randomNoiseCoordinates1.x, II._properties.randomNoiseCoordinates1.y, WI.width, WI.height, sI),
-          eI = RI._fetchR(II._properties.randomNoiseCoordinates1.z, II._properties.randomNoiseCoordinates2.x, WI.width, WI.height, sI),
-          gI = RI._fetchR(II._properties.randomNoiseCoordinates2.y, II._properties.randomNoiseCoordinates2.z, WI.width, WI.height, sI),
-          MI = TI.i.VJ[0],
-          OI = TI.i.VJ[1];
-        MI.GsI((2 * QI - 1) * RI.noiseStrength.x, (2 * eI - 1) * RI.noiseStrength.y, (2 * gI - 1) * RI.noiseStrength.z), MI.scaleToRef(RI._tempScaledUpdateSpeed, OI), II.direction.addInPlace(OI)
+    function wj(ss, ds) {
+      const xs = ds._noiseTextureData,
+        fs = ds._noiseTextureSize;
+      if (xs && fs && ss._properties.randomNoiseCoordinates1 && ss._properties.randomNoiseCoordinates2) {
+        const Bs = ds._fetchR(ss._properties.randomNoiseCoordinates1.x, ss._properties.randomNoiseCoordinates1.y, fs.width, fs.height, xs),
+          Ys = ds._fetchR(ss._properties.randomNoiseCoordinates1.z, ss._properties.randomNoiseCoordinates2.x, fs.width, fs.height, xs),
+          Xs = ds._fetchR(ss._properties.randomNoiseCoordinates2.y, ss._properties.randomNoiseCoordinates2.z, fs.width, fs.height, xs),
+          rs = Gs.k.kK[0],
+          Es = Gs.k.kK[1];
+        rs.Bfs((2 * Bs - 1) * ds.noiseStrength.x, (2 * Ys - 1) * ds.noiseStrength.y, (2 * Xs - 1) * ds.noiseStrength.z), rs.scaleToRef(ds._tempScaledUpdateSpeed, Es), ss.direction.addInPlace(Es)
       }
     }
 
-    function JR(II, RI) {
-      RI.gravity.scaleToRef(RI._tempScaledUpdateSpeed, RI._scaledGravity), II.direction.addInPlace(RI._scaledGravity)
+    function Lj(ss, ds) {
+      ds.gravity.scaleToRef(ds._tempScaledUpdateSpeed, ds._scaledGravity), ss.direction.addInPlace(ds._scaledGravity)
     }
 
-    function qR(II, RI) {
-      II.size = (0, zI.RandomRange)(RI.minSize, RI.maxSize), II.scale.GsI((0, zI.RandomRange)(RI.minScaleX, RI.maxScaleX), (0, zI.RandomRange)(RI.minScaleY, RI.maxScaleY))
+    function Vj(ss, ds) {
+      ss.size = (0, ws.RandomRange)(ds.minSize, ds.maxSize), ss.scale.Bfs((0, ws.RandomRange)(ds.minScaleX, ds.maxScaleX), (0, ws.RandomRange)(ds.minScaleY, ds.maxScaleY))
     }
 
-    function XR(II, RI) {
-      II._properties.currentSizeGradient = RI._sizeGradients[0], II._properties.currentSize1 = II._properties.currentSizeGradient.getFactor(), II.size = II._properties.currentSize1, RI._sizeGradients.length > 1 ? II._properties.currentSize2 = RI._sizeGradients[1].getFactor() : II._properties.currentSize2 = II._properties.currentSize1, II.scale.GsI((0, zI.RandomRange)(RI.minScaleX, RI.maxScaleX), (0, zI.RandomRange)(RI.minScaleY, RI.maxScaleY))
+    function Fj(ss, ds) {
+      ss._properties.currentSizeGradient = ds._sizeGradients[0], ss._properties.currentSize1 = ss._properties.currentSizeGradient.getFactor(), ss.size = ss._properties.currentSize1, ds._sizeGradients.length > 1 ? ss._properties.currentSize2 = ds._sizeGradients[1].getFactor() : ss._properties.currentSize2 = ss._properties.currentSize1, ss.scale.Bfs((0, ws.RandomRange)(ds.minScaleX, ds.maxScaleX), (0, ws.RandomRange)(ds.minScaleY, ds.maxScaleY))
     }
 
-    function wR(II, RI) {
-      const sI = RI._actualFrame / RI.targetStopDuration;
-      WI.k.GetCurrentGradient(sI, RI._startSizeGradients, ((sI, WI, QI) => {
-        sI !== RI._currentStartSizeGradient && (RI._currentStartSize1 = RI._currentStartSize2, RI._currentStartSize2 = WI.getFactor(), RI._currentStartSizeGradient = sI);
-        const TI = (0, zI.Lerp)(RI._currentStartSize1, RI._currentStartSize2, QI);
-        II.scale.scaleInPlace(TI)
+    function ij(ss, ds) {
+      const xs = ds._actualFrame / ds.targetStopDuration;
+      fs.i.GetCurrentGradient(xs, ds._startSizeGradients, ((xs, fs, Bs) => {
+        xs !== ds._currentStartSizeGradient && (ds._currentStartSize1 = ds._currentStartSize2, ds._currentStartSize2 = fs.getFactor(), ds._currentStartSizeGradient = xs);
+        const Gs = (0, ws.Lerp)(ds._currentStartSize1, ds._currentStartSize2, Bs);
+        ss.scale.scaleInPlace(Gs)
       }))
     }
 
-    function ER(II, RI) {
-      WI.k.GetCurrentGradient(RI._ratio, RI._sizeGradients, ((RI, sI, WI) => {
-        RI !== II._properties.currentSizeGradient && (II._properties.currentSize1 = II._properties.currentSize2, II._properties.currentSize2 = sI.getFactor(), II._properties.currentSizeGradient = RI), II.size = (0, zI.Lerp)(II._properties.currentSize1, II._properties.currentSize2, WI)
+    function Oj(ss, ds) {
+      fs.i.GetCurrentGradient(ds._ratio, ds._sizeGradients, ((ds, xs, fs) => {
+        ds !== ss._properties.currentSizeGradient && (ss._properties.currentSize1 = ss._properties.currentSize2, ss._properties.currentSize2 = xs.getFactor(), ss._properties.currentSizeGradient = ds), ss.size = (0, ws.Lerp)(ss._properties.currentSize1, ss._properties.currentSize2, fs)
       }))
     }
 
-    function kR(II, RI) {
-      II.remapData = new TI.r(0, 1, 0, 1)
+    function pj(ss, ds) {
+      ss.remapData = new Gs.p(0, 1, 0, 1)
     }
 
-    function bR(II, RI) {
-      RI._colorRemapGradients && RI._colorRemapGradients.length > 0 && WI.k.GetCurrentGradient(RI._ratio, RI._colorRemapGradients, ((RI, sI, WI) => {
-        const QI = (0, zI.Lerp)(RI.factor1, sI.factor1, WI),
-          TI = (0, zI.Lerp)(RI.factor2, sI.factor2, WI);
-        II.remapData.x = QI, II.remapData.y = TI - QI
-      })), RI._alphaRemapGradients && RI._alphaRemapGradients.length > 0 && WI.k.GetCurrentGradient(RI._ratio, RI._alphaRemapGradients, ((RI, sI, WI) => {
-        const QI = (0, zI.Lerp)(RI.factor1, sI.factor1, WI),
-          TI = (0, zI.Lerp)(RI.factor2, sI.factor2, WI);
-        II.remapData.z = QI, II.remapData.w = TI - QI
+    function uj(ss, ds) {
+      ds._colorRemapGradients && ds._colorRemapGradients.length > 0 && fs.i.GetCurrentGradient(ds._ratio, ds._colorRemapGradients, ((ds, xs, fs) => {
+        const Bs = (0, ws.Lerp)(ds.factor1, xs.factor1, fs),
+          Gs = (0, ws.Lerp)(ds.factor2, xs.factor2, fs);
+        ss.remapData.x = Bs, ss.remapData.y = Gs - Bs
+      })), ds._alphaRemapGradients && ds._alphaRemapGradients.length > 0 && fs.i.GetCurrentGradient(ds._ratio, ds._alphaRemapGradients, ((ds, xs, fs) => {
+        const Bs = (0, ws.Lerp)(ds.factor1, xs.factor1, fs),
+          Gs = (0, ws.Lerp)(ds.factor2, xs.factor2, fs);
+        ss.remapData.z = Bs, ss.remapData.w = Gs - Bs
       }))
     }
 
-    function xR(II, RI) {
-      const sI = (0, zI.Clamp)(RI._actualFrame / RI.targetStopDuration);
-      WI.k.GetCurrentGradient(sI, RI._lifeTimeGradients, ((RI, WI) => {
-        const QI = RI,
-          TI = WI,
-          eI = QI.getFactor(),
-          gI = TI.getFactor(),
-          MI = (sI - QI.gradient) / (TI.gradient - QI.gradient);
-        II.lifeTime = (0, zI.Lerp)(eI, gI, MI)
-      })), RI._emitPower = (0, zI.RandomRange)(RI.minEmitPower, RI.maxEmitPower)
+    function gj(ss, ds) {
+      const xs = (0, ws.Clamp)(ds._actualFrame / ds.targetStopDuration);
+      fs.i.GetCurrentGradient(xs, ds._lifeTimeGradients, ((ds, fs) => {
+        const Bs = ds,
+          Gs = fs,
+          Ys = Bs.getFactor(),
+          Xs = Gs.getFactor(),
+          rs = (xs - Bs.gradient) / (Gs.gradient - Bs.gradient);
+        ss.lifeTime = (0, ws.Lerp)(Ys, Xs, rs)
+      })), ds._emitPower = (0, ws.RandomRange)(ds.minEmitPower, ds.maxEmitPower)
     }
 
-    function SR(II, RI) {
-      II.lifeTime = (0, zI.RandomRange)(RI.minLifeTime, RI.maxLifeTime), RI._emitPower = (0, zI.RandomRange)(RI.minEmitPower, RI.maxEmitPower)
+    function ej(ss, ds) {
+      ss.lifeTime = (0, ws.RandomRange)(ds.minLifeTime, ds.maxLifeTime), ds._emitPower = (0, ws.RandomRange)(ds.minEmitPower, ds.maxEmitPower)
     }
 
-    function HR(II, RI) {
-      0 === RI._emitPower ? (II._properties.initialDirection ? II._properties.initialDirection.VV(II.direction) : II._properties.initialDirection = II.direction.clone(), II.direction.set(0, 0, 0)) : (II._properties.initialDirection = null, II.direction.scaleInPlace(RI._emitPower)), II.direction.addInPlace(RI._inheritedVelocityOffset)
+    function Rj(ss, ds) {
+      0 === ds._emitPower ? (ss._properties.initialDirection ? ss._properties.initialDirection.Xk(ss.direction) : ss._properties.initialDirection = ss.direction.clone(), ss.direction.set(0, 0, 0)) : (ss._properties.initialDirection = null, ss.direction.scaleInPlace(ds._emitPower)), ss.direction.addInPlace(ds._inheritedVelocityOffset)
     }
 
-    function pR(II, RI) {
-      II.angularSpeed = (0, zI.RandomRange)(RI.minAngularSpeed, RI.maxAngularSpeed), II.angle = (0, zI.RandomRange)(RI.minInitialRotation, RI.maxInitialRotation)
+    function Sj(ss, ds) {
+      ss.angularSpeed = (0, ws.RandomRange)(ds.minAngularSpeed, ds.maxAngularSpeed), ss.angle = (0, ws.RandomRange)(ds.minInitialRotation, ds.maxInitialRotation)
     }
 
-    function vR(II, RI) {
-      II._properties.currentAngularSpeedGradient = RI._angularSpeedGradients[0], II.angularSpeed = II._properties.currentAngularSpeedGradient.getFactor(), II._properties.currentAngularSpeed1 = II.angularSpeed, RI._angularSpeedGradients.length > 1 ? II._properties.currentAngularSpeed2 = RI._angularSpeedGradients[1].getFactor() : II._properties.currentAngularSpeed2 = II._properties.currentAngularSpeed1, II.angle = (0, zI.RandomRange)(RI.minInitialRotation, RI.maxInitialRotation)
+    function bj(ss, ds) {
+      ss._properties.currentAngularSpeedGradient = ds._angularSpeedGradients[0], ss.angularSpeed = ss._properties.currentAngularSpeedGradient.getFactor(), ss._properties.currentAngularSpeed1 = ss.angularSpeed, ds._angularSpeedGradients.length > 1 ? ss._properties.currentAngularSpeed2 = ds._angularSpeedGradients[1].getFactor() : ss._properties.currentAngularSpeed2 = ss._properties.currentAngularSpeed1, ss.angle = (0, ws.RandomRange)(ds.minInitialRotation, ds.maxInitialRotation)
     }
 
-    function KR(II, RI) {
-      II._properties.initialStartSpriteCellId = RI.startSpriteCellID, II._properties.initialEndSpriteCellId = RI.endSpriteCellID, II._properties.initialSpriteCellLoop = RI.spriteCellLoop
+    function Wj(ss, ds) {
+      ss._properties.initialStartSpriteCellId = ds.startSpriteCellID, ss._properties.initialEndSpriteCellId = ds.endSpriteCellID, ss._properties.initialSpriteCellLoop = ds.spriteCellLoop
     }
 
-    function rR(II, RI) {
-      II.previousItem = RI.previousItem, II.nextItem = RI, RI.previousItem && (RI.previousItem.nextItem = II), RI.previousItem = II
+    function cj(ss, ds) {
+      ss.previousItem = ds.previousItem, ss.nextItem = ds, ds.previousItem && (ds.previousItem.nextItem = ss), ds.previousItem = ss
     }
 
-    function dR(II, RI) {
-      II.previousItem = RI, II.nextItem = RI.nextItem, RI.nextItem && (RI.nextItem.previousItem = II), RI.nextItem = II
+    function Hj(ss, ds) {
+      ss.previousItem = ds, ss.nextItem = ds.nextItem, ds.nextItem && (ds.nextItem.previousItem = ss), ds.nextItem = ss
     }
 
-    function jR(II) {
-      II.previousItem && (II.previousItem.nextItem = II.nextItem), II.nextItem && (II.nextItem.previousItem = II.previousItem)
+    function vj(ss) {
+      ss.previousItem && (ss.previousItem.nextItem = ss.nextItem), ss.nextItem && (ss.nextItem.previousItem = ss.previousItem)
     }
-    var nR = sI(44025);
-    class ZR extends SI {
+    var Uj = xs(44114);
+    class Tj extends es {
       get startDirectionFunction() {
         return this._startDirectionFunction
       }
-      set startDirectionFunction(II) {
-        this._startDirectionFunction !== II && (this._startDirectionFunction = II, this._directionCreation.process = II ? IR : hI)
+      set startDirectionFunction(ss) {
+        this._startDirectionFunction !== ss && (this._startDirectionFunction = ss, this._directionCreation.process = ss ? dj : jj)
       }
       get startPositionFunction() {
         return this._startPositionFunction
       }
-      set startPositionFunction(II) {
-        this._startPositionFunction !== II && (this._startPositionFunction = II, this._positionCreation.process = II ? gR : eR)
+      set startPositionFunction(ss) {
+        this._startPositionFunction !== ss && (this._startPositionFunction = ss, this._positionCreation.process = ss ? Xj : Yj)
       }
-      set onDispose(II) {
-        this._onDisposeObserver && this.aU.remove(this._onDisposeObserver), this._onDisposeObserver = this.aU.add(II)
+      set onDispose(ss) {
+        this._onDisposeObserver && this.f_.remove(this._onDisposeObserver), this._onDisposeObserver = this.f_.add(ss)
       }
-      get rC() {
+      get vy() {
         return this._isDisposed
       }
       get useRampGradients() {
         return this._useRampGradients
       }
-      set useRampGradients(II) {
-        this._useRampGradients !== II && (this._useRampGradients = II, this._resetEffect(), II ? (this._rampCreation = {
-          process: kR,
+      set useRampGradients(ss) {
+        this._useRampGradients !== ss && (this._useRampGradients = ss, this._resetEffect(), ss ? (this._rampCreation = {
+          process: pj,
           previousItem: null,
           nextItem: null
-        }, dR(this._rampCreation, this._colorDeadCreation), this._gravityProcessing && (this._remapGradientProcessing = {
-          process: bR,
+        }, Hj(this._rampCreation, this._colorDeadCreation), this._gravityProcessing && (this._remapGradientProcessing = {
+          process: uj,
           previousItem: null,
           nextItem: null
-        }, dR(this._remapGradientProcessing, this._gravityProcessing))) : (jR(this._rampCreation), jR(this._remapGradientProcessing)))
+        }, Hj(this._remapGradientProcessing, this._gravityProcessing))) : (vj(this._rampCreation), vj(this._remapGradientProcessing)))
       }
       get isLocal() {
         return this._isLocal
       }
-      set isLocal(II) {
-        this._isLocal !== II && (this._isLocal = II, II ? (this._isLocalCreation = {
-          process: MR,
+      set isLocal(ss) {
+        this._isLocal !== ss && (this._isLocal = ss, ss ? (this._isLocalCreation = {
+          process: rj,
           previousItem: null,
           nextItem: null
-        }, dR(this._isLocalCreation, this._positionCreation)) : jR(this._isLocalCreation))
+        }, Hj(this._isLocalCreation, this._positionCreation)) : vj(this._isLocalCreation))
       }
       get particles() {
         return this._particles
@@ -3097,12 +3097,12 @@ export const modules = {
       get _isAnimationSheetEnabled() {
         return this._animationSheetEnabled
       }
-      set _isAnimationSheetEnabled(II) {
-        this._animationSheetEnabled !== II && (this._animationSheetEnabled = II, II ? (this._sheetCreation = {
-          process: KR,
+      set _isAnimationSheetEnabled(ss) {
+        this._animationSheetEnabled !== ss && (this._animationSheetEnabled = ss, ss ? (this._sheetCreation = {
+          process: Wj,
           previousItem: null,
           nextItem: null
-        }, dR(this._sheetCreation, this._colorDeadCreation)) : jR(this._sheetCreation), this._reset())
+        }, Hj(this._sheetCreation, this._colorDeadCreation)) : vj(this._sheetCreation), this._reset())
       }
       getActiveCount() {
         return this._particles.length
@@ -3114,19 +3114,19 @@ export const modules = {
         return this._stopped && this.isAlive()
       }
       getCustomEffect() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return this._customWrappers[II]?.effect ?? this._customWrappers[0].effect
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return this._customWrappers[ss]?.effect ?? this._customWrappers[0].effect
       }
       _getCustomDrawWrapper() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return this._customWrappers[II] ?? this._customWrappers[0]
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return this._customWrappers[ss] ?? this._customWrappers[0]
       }
-      setCustomEffect(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this._customWrappers[RI] = new tI.e(this._engine), this._customWrappers[RI].effect = II, this._customWrappers[RI].drawContext && (this._customWrappers[RI].drawContext.useInstancing = this._useInstancing)
+      setCustomEffect(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this._customWrappers[ds] = new ms.c(this._engine), this._customWrappers[ds].effect = ss, this._customWrappers[ds].drawContext && (this._customWrappers[ds].drawContext.useInstancing = this._useInstancing)
       }
       get onBeforeDrawParticlesObservable() {
-        return this._onBeforeDrawParticlesObservable || (this._onBeforeDrawParticlesObservable = new QI.d), this._onBeforeDrawParticlesObservable
+        return this._onBeforeDrawParticlesObservable || (this._onBeforeDrawParticlesObservable = new Bs.c), this._onBeforeDrawParticlesObservable
       }
       get vertexShaderName() {
         return "particles"
@@ -3140,231 +3140,231 @@ export const modules = {
       get noiseTexture() {
         return this._noiseTexture
       }
-      set noiseTexture(II) {
-        if (this.noiseTexture !== II) {
-          if (this._noiseTexture = II, !II) return jR(this._noiseCreation), void jR(this._noiseProcessing);
+      set noiseTexture(ss) {
+        if (this.noiseTexture !== ss) {
+          if (this._noiseTexture = ss, !ss) return vj(this._noiseCreation), void vj(this._noiseProcessing);
           this._noiseCreation = {
-            process: cR,
+            process: Kj,
             previousItem: null,
             nextItem: null
-          }, dR(this._noiseCreation, this._colorDeadCreation), this._noiseProcessing = {
-            process: zR,
+          }, Hj(this._noiseCreation, this._colorDeadCreation), this._noiseProcessing = {
+            process: wj,
             previousItem: null,
             nextItem: null
-          }, dR(this._noiseProcessing, this._positionProcessing)
+          }, Hj(this._noiseProcessing, this._positionProcessing)
         }
       }
-      constructor(II, RI, sI) {
-        let WI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          eI = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          gI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : .01,
-          OI = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        DI || (DI = !0, ZI(VI.g, mI)), (0, BI.d)(), super(II), this._emitterInverseWorldMatrix = TI.c.Identity(), this._startDirectionFunction = null, this._startPositionFunction = null, this._inheritedVelocityOffset = new TI.n, this.aU = new QI.d, this.onStoppedObservable = new QI.d, this.onStartedObservable = new QI.d, this._noiseTextureSize = null, this._noiseTextureData = null, this._particles = new Array, this._stockParticles = new Array, this._newPartsExcess = 0, this._vertexBuffers = {}, this._renderPassObserver = null, this._scaledColorStep = new lI.f(0, 0, 0, 0), this._colorDiff = new lI.f(0, 0, 0, 0), this._scaledGravity = TI.n.Zero(), this._currentRenderId = -1, this._useInstancing = !1, this._useFixedCapacityForSnapshot = !1, this._fixedCapacityHighWaterMark = 0, this._isDisposed = !1, this._started = !1, this._stopped = !1, this._actualFrame = 0, this._currentEmitRate1 = 0, this._currentEmitRate2 = 0, this._currentStartSize1 = 0, this._currentStartSize2 = 0, this.updateInAnimate = !0, this._rawTextureWidth = 256, this._useRampGradients = !1, this._updateQueueStart = null, this._startSizeCreation = null, this._createQueueStart = null, this._isLocal = !1, this.isGPU = !1, this._shaderLanguage = 0, this._onBeforeDrawParticlesObservable = null, this._emitFromParticle = II => {}, this.recycleParticle = II => {
-          const RI = this._particles.pop();
-          RI !== II && RI.copyTo(II), RI.metadata = null, this._stockParticles.push(RI)
+      constructor(ss, ds, xs) {
+        let fs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          Ys = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          Xs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : .01,
+          Es = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        ls || (ls = !0, Ts(as.h, zs)), (0, os.d)(), super(ss), this._emitterInverseWorldMatrix = Gs.d.Identity(), this._startDirectionFunction = null, this._startPositionFunction = null, this._inheritedVelocityOffset = new Gs.o, this.f_ = new Bs.c, this.onStoppedObservable = new Bs.c, this.onStartedObservable = new Bs.c, this._noiseTextureSize = null, this._noiseTextureData = null, this._particles = new Array, this._stockParticles = new Array, this._newPartsExcess = 0, this._vertexBuffers = {}, this._renderPassObserver = null, this._scaledColorStep = new qs.d(0, 0, 0, 0), this._colorDiff = new qs.d(0, 0, 0, 0), this._scaledGravity = Gs.o.Zero(), this._currentRenderId = -1, this._useInstancing = !1, this._useFixedCapacityForSnapshot = !1, this._fixedCapacityHighWaterMark = 0, this._isDisposed = !1, this._started = !1, this._stopped = !1, this._actualFrame = 0, this._currentEmitRate1 = 0, this._currentEmitRate2 = 0, this._currentStartSize1 = 0, this._currentStartSize2 = 0, this.updateInAnimate = !0, this._rawTextureWidth = 256, this._useRampGradients = !1, this._updateQueueStart = null, this._startSizeCreation = null, this._createQueueStart = null, this._isLocal = !1, this.isGPU = !1, this._shaderLanguage = 0, this._onBeforeDrawParticlesObservable = null, this._emitFromParticle = ss => {}, this.recycleParticle = ss => {
+          const ds = this._particles.pop();
+          ds !== ss && ds.copyTo(ss), ds.metadata = null, this._stockParticles.push(ds)
         }, this._createParticle = () => {
-          let II;
-          return 0 !== this._stockParticles.length ? (II = this._stockParticles.pop(), II._reset()) : II = new pI(this), this._prepareParticle(II), II
-        }, this.paused = !1, this._shadersLoaded = !1, this._capacity = RI, this._epsilon = gI, sI && "Scene" !== sI.getClassName() ? (this._engine = sI, this.defaultProjectionMatrix = TI.c.PerspectiveFovLH(.8, 1, .1, 100, this._engine.isNDCHalfZRange)) : (this._scene = sI || MI.e.LastCreatedScene, this._engine = this._scene.iJ(), this.uniqueId = this._scene.getUniqueId(), this.layerMask = this._scene.defaultRenderableLayerMask, this._scene.uZ.push(this)), this._engine.getCaps().vertexArrayObject && (this._vertexArrayObject = null), this._initShaderSourceAsync(), this._lifeTimeCreation = {
-          process: SR,
+          let ss;
+          return 0 !== this._stockParticles.length ? (ss = this._stockParticles.pop(), ss._reset()) : ss = new Ss(this), this._prepareParticle(ss), ss
+        }, this.paused = !1, this._shadersLoaded = !1, this._capacity = ds, this._epsilon = Xs, xs && "Scene" !== xs.getClassName() ? (this._engine = xs, this.defaultProjectionMatrix = Gs.d.PerspectiveFovLH(.8, 1, .1, 100, this._engine.isNDCHalfZRange)) : (this._scene = xs || rs.c.LastCreatedScene, this._engine = this._scene.IK(), this.uniqueId = this._scene.getUniqueId(), this.layerMask = this._scene.defaultRenderableLayerMask, this._scene.pU.push(this)), this._engine.getCaps().vertexArrayObject && (this._vertexArrayObject = null), this._initShaderSourceAsync(), this._lifeTimeCreation = {
+          process: ej,
           previousItem: null,
           nextItem: null
         }, this._positionCreation = {
-          process: eR,
+          process: Yj,
           previousItem: null,
           nextItem: null
-        }, dR(this._positionCreation, this._lifeTimeCreation), this._directionCreation = {
-          process: hI,
+        }, Hj(this._positionCreation, this._lifeTimeCreation), this._directionCreation = {
+          process: jj,
           previousItem: null,
           nextItem: null
-        }, dR(this._directionCreation, this._positionCreation), this._emitPowerCreation = {
-          process: HR,
+        }, Hj(this._directionCreation, this._positionCreation), this._emitPowerCreation = {
+          process: Rj,
           previousItem: null,
           nextItem: null
-        }, dR(this._emitPowerCreation, this._directionCreation), this._sizeCreation = {
-          process: qR,
+        }, Hj(this._emitPowerCreation, this._directionCreation), this._sizeCreation = {
+          process: Vj,
           previousItem: null,
           nextItem: null
-        }, dR(this._sizeCreation, this._emitPowerCreation), this._angleCreation = {
-          process: pR,
+        }, Hj(this._sizeCreation, this._emitPowerCreation), this._angleCreation = {
+          process: Sj,
           previousItem: null,
           nextItem: null
-        }, dR(this._angleCreation, this._sizeCreation), this._colorCreation = {
-          process: GI,
+        }, Hj(this._angleCreation, this._sizeCreation), this._colorCreation = {
+          process: Ps,
           previousItem: null,
           nextItem: null
-        }, dR(this._colorCreation, this._angleCreation), this._colorDeadCreation = {
-          process: uI,
+        }, Hj(this._colorCreation, this._angleCreation), this._colorDeadCreation = {
+          process: ns,
           previousItem: null,
           nextItem: null
-        }, dR(this._colorDeadCreation, this._colorCreation), this._createQueueStart = this._lifeTimeCreation, OI || (this._colorProcessing = {
-          process: oI,
+        }, Hj(this._colorDeadCreation, this._colorCreation), this._createQueueStart = this._lifeTimeCreation, Es || (this._colorProcessing = {
+          process: hs,
           previousItem: null,
           nextItem: null
         }, this._angularSpeedProcessing = {
-          process: yI,
+          process: sj,
           previousItem: null,
           nextItem: null
-        }, dR(this._angularSpeedProcessing, this._colorProcessing), this._directionProcessing = {
-          process: TR,
+        }, Hj(this._angularSpeedProcessing, this._colorProcessing), this._directionProcessing = {
+          process: Gj,
           previousItem: null,
           nextItem: null
-        }, dR(this._directionProcessing, this._angularSpeedProcessing), this._positionProcessing = {
-          process: OR,
+        }, Hj(this._directionProcessing, this._angularSpeedProcessing), this._positionProcessing = {
+          process: Ej,
           previousItem: null,
           nextItem: null
-        }, dR(this._positionProcessing, this._directionProcessing), this._gravityProcessing = {
-          process: JR,
+        }, Hj(this._positionProcessing, this._directionProcessing), this._gravityProcessing = {
+          process: Lj,
           previousItem: null,
           nextItem: null
-        }, dR(this._gravityProcessing, this._positionProcessing), this._updateQueueStart = this._colorProcessing), this._isAnimationSheetEnabled = eI, this._attachImageProcessingConfiguration(null), this._customWrappers = {
-          0: new tI.e(this._engine)
-        }, this._customWrappers[0].effect = WI, this._drawWrappers = [], this._useInstancing = this._engine.getCaps().instancedArrays, this._createIndexBuffer(), this._createVertexBuffers(), this.particleEmitterType = new AI.e, this.updateFunction = II => {
-          this.noiseTexture && (this._noiseTextureSize = this.noiseTexture.getSize(), this.noiseTexture.getContent()?.then((II => {
-            this._noiseTextureData = II
+        }, Hj(this._gravityProcessing, this._positionProcessing), this._updateQueueStart = this._colorProcessing), this._isAnimationSheetEnabled = Ys, this._attachImageProcessingConfiguration(null), this._customWrappers = {
+          0: new ms.c(this._engine)
+        }, this._customWrappers[0].effect = fs, this._drawWrappers = [], this._useInstancing = this._engine.getCaps().instancedArrays, this._createIndexBuffer(), this._createVertexBuffers(), this.particleEmitterType = new Ns.c, this.updateFunction = ss => {
+          this.noiseTexture && (this._noiseTextureSize = this.noiseTexture.getSize(), this.noiseTexture.getContent()?.then((ss => {
+            this._noiseTextureData = ss
           })));
-          const RI = II === this._particles;
-          for (let sI = 0; sI < II.length; sI++) {
-            const WI = II[sI];
+          const ds = ss === this._particles;
+          for (let xs = 0; xs < ss.length; xs++) {
+            const fs = ss[xs];
             this._tempScaledUpdateSpeed = this._scaledUpdateSpeed;
-            const QI = WI.age;
-            if (WI.age += this._tempScaledUpdateSpeed, WI.age > WI.lifeTime) {
-              const II = WI.age - QI,
-                RI = WI.lifeTime - QI;
-              this._tempScaledUpdateSpeed = RI * this._tempScaledUpdateSpeed / II, WI.age = WI.lifeTime
+            const Bs = fs.age;
+            if (fs.age += this._tempScaledUpdateSpeed, fs.age > fs.lifeTime) {
+              const ss = fs.age - Bs,
+                ds = fs.lifeTime - Bs;
+              this._tempScaledUpdateSpeed = ds * this._tempScaledUpdateSpeed / ss, fs.age = fs.lifeTime
             }
-            this._ratio = WI.age / WI.lifeTime, WI._properties.directionScale = this._tempScaledUpdateSpeed;
-            let TI = this._updateQueueStart;
-            for (; TI;) TI.process(WI, this), TI = TI.nextItem;
-            if (this._isAnimationSheetEnabled && !OI && WI.updateCellIndex(), WI._inheritParticleInfoToSubEmitters(), WI.age >= WI.lifeTime) {
-              if (this._emitFromParticle(WI), WI._properties.attachedSubEmitters) {
-                for (const II of WI._properties.attachedSubEmitters) II.particleSystem.disposeOnStop = !0, II.particleSystem.stop();
-                WI._properties.attachedSubEmitters = null
+            this._ratio = fs.age / fs.lifeTime, fs._properties.directionScale = this._tempScaledUpdateSpeed;
+            let Gs = this._updateQueueStart;
+            for (; Gs;) Gs.process(fs, this), Gs = Gs.nextItem;
+            if (this._isAnimationSheetEnabled && !Es && fs.updateCellIndex(), fs._inheritParticleInfoToSubEmitters(), fs.age >= fs.lifeTime) {
+              if (this._emitFromParticle(fs), fs._properties.attachedSubEmitters) {
+                for (const ss of fs._properties.attachedSubEmitters) ss.particleSystem.disposeOnStop = !0, ss.particleSystem.stop();
+                fs._properties.attachedSubEmitters = null
               }
-              this.recycleParticle(WI), RI && sI--
+              this.recycleParticle(fs), ds && xs--
             } else;
           }
         }
       }
-      serialize(II) {
+      serialize(ss) {
         throw new Error("Method not implemented.")
       }
-      clone(II, RI) {
+      clone(ss, ds) {
         throw new Error("Method not implemented.")
       }
       _syncLifeTimeCreation() {
-        this.targetStopDuration && this._lifeTimeGradients && this._lifeTimeGradients.length > 0 ? this._lifeTimeCreation.process = xR : this._lifeTimeCreation.process = SR
+        this.targetStopDuration && this._lifeTimeGradients && this._lifeTimeGradients.length > 0 ? this._lifeTimeCreation.process = gj : this._lifeTimeCreation.process = ej
       }
       _syncStartSizeCreation() {
         this._startSizeGradients && this._startSizeGradients[0] && this.targetStopDuration ? this._startSizeCreation || (this._startSizeCreation = {
-          process: wR,
+          process: ij,
           previousItem: null,
           nextItem: null
-        }, dR(this._startSizeCreation, this._sizeCreation)) : this._startSizeCreation && (jR(this._startSizeCreation), this._startSizeCreation = null)
+        }, Hj(this._startSizeCreation, this._sizeCreation)) : this._startSizeCreation && (vj(this._startSizeCreation), this._startSizeCreation = null)
       }
       get targetStopDuration() {
         return this._targetStopDuration
       }
-      set targetStopDuration(II) {
-        this.targetStopDuration !== II && (this._targetStopDuration = II, this._syncLifeTimeCreation(), this._syncStartSizeCreation())
+      set targetStopDuration(ss) {
+        this.targetStopDuration !== ss && (this._targetStopDuration = ss, this._syncLifeTimeCreation(), this._syncStartSizeCreation())
       }
-      addLifeTimeGradient(II, RI, sI) {
-        return this._lifeTimeGradients || (this._lifeTimeGradients = []), this._addFactorGradient(this._lifeTimeGradients, II, RI, sI), this._syncLifeTimeCreation(), this
+      addLifeTimeGradient(ss, ds, xs) {
+        return this._lifeTimeGradients || (this._lifeTimeGradients = []), this._addFactorGradient(this._lifeTimeGradients, ss, ds, xs), this._syncLifeTimeCreation(), this
       }
-      removeLifeTimeGradient(II) {
-        return this._removeFactorGradient(this._lifeTimeGradients, II), this._syncLifeTimeCreation(), this
+      removeLifeTimeGradient(ss) {
+        return this._removeFactorGradient(this._lifeTimeGradients, ss), this._syncLifeTimeCreation(), this
       }
-      addSizeGradient(II, RI, sI) {
-        return this._sizeGradients || (this._sizeGradients = []), 0 === this._sizeGradients.length && (this._sizeCreation.process = XR, this._sizeGradientProcessing = {
-          process: ER,
+      addSizeGradient(ss, ds, xs) {
+        return this._sizeGradients || (this._sizeGradients = []), 0 === this._sizeGradients.length && (this._sizeCreation.process = Fj, this._sizeGradientProcessing = {
+          process: Oj,
           previousItem: null,
           nextItem: null
-        }, rR(this._sizeGradientProcessing, this._gravityProcessing)), this._addFactorGradient(this._sizeGradients, II, RI, sI), this
+        }, cj(this._sizeGradientProcessing, this._gravityProcessing)), this._addFactorGradient(this._sizeGradients, ss, ds, xs), this
       }
-      removeSizeGradient(II) {
-        return this._removeFactorGradient(this._sizeGradients, II), 0 === this._sizeGradients?.length && (jR(this._sizeGradientProcessing), this._sizeCreation.process = qR), this
+      removeSizeGradient(ss) {
+        return this._removeFactorGradient(this._sizeGradients, ss), 0 === this._sizeGradients?.length && (vj(this._sizeGradientProcessing), this._sizeCreation.process = Vj), this
       }
-      addColorRemapGradient(II, RI, sI) {
-        return this._colorRemapGradients || (this._colorRemapGradients = []), this._addFactorGradient(this._colorRemapGradients, II, RI, sI), this
+      addColorRemapGradient(ss, ds, xs) {
+        return this._colorRemapGradients || (this._colorRemapGradients = []), this._addFactorGradient(this._colorRemapGradients, ss, ds, xs), this
       }
-      removeColorRemapGradient(II) {
-        return this._removeFactorGradient(this._colorRemapGradients, II), this
+      removeColorRemapGradient(ss) {
+        return this._removeFactorGradient(this._colorRemapGradients, ss), this
       }
-      addAlphaRemapGradient(II, RI, sI) {
-        return this._alphaRemapGradients || (this._alphaRemapGradients = []), this._addFactorGradient(this._alphaRemapGradients, II, RI, sI), this
+      addAlphaRemapGradient(ss, ds, xs) {
+        return this._alphaRemapGradients || (this._alphaRemapGradients = []), this._addFactorGradient(this._alphaRemapGradients, ss, ds, xs), this
       }
-      removeAlphaRemapGradient(II) {
-        return this._removeFactorGradient(this._alphaRemapGradients, II), this
+      removeAlphaRemapGradient(ss) {
+        return this._removeFactorGradient(this._alphaRemapGradients, ss), this
       }
-      addAngularSpeedGradient(II, RI, sI) {
-        return this._angularSpeedGradients || (this._angularSpeedGradients = []), 0 === this._angularSpeedGradients.length && (this._angleCreation.process = vR, this._angularSpeedGradientProcessing = {
-          process: PI,
+      addAngularSpeedGradient(ss, ds, xs) {
+        return this._angularSpeedGradients || (this._angularSpeedGradients = []), 0 === this._angularSpeedGradients.length && (this._angleCreation.process = bj, this._angularSpeedGradientProcessing = {
+          process: Ds,
           previousItem: null,
           nextItem: null
-        }, rR(this._angularSpeedGradientProcessing, this._angularSpeedProcessing)), this._addFactorGradient(this._angularSpeedGradients, II, RI, sI), this
+        }, cj(this._angularSpeedGradientProcessing, this._angularSpeedProcessing)), this._addFactorGradient(this._angularSpeedGradients, ss, ds, xs), this
       }
-      removeAngularSpeedGradient(II) {
-        return this._removeFactorGradient(this._angularSpeedGradients, II), 0 === this._angularSpeedGradients?.length && (this._angleCreation.process = pR, jR(this._angularSpeedGradientProcessing)), this
+      removeAngularSpeedGradient(ss) {
+        return this._removeFactorGradient(this._angularSpeedGradients, ss), 0 === this._angularSpeedGradients?.length && (this._angleCreation.process = Sj, vj(this._angularSpeedGradientProcessing)), this
       }
-      addVelocityGradient(II, RI, sI) {
+      addVelocityGradient(ss, ds, xs) {
         return this._velocityGradients || (this._velocityGradients = []), 0 === this._velocityGradients.length && (this._velocityCreation = {
-          process: RR,
+          process: xj,
           previousItem: null,
           nextItem: null
-        }, dR(this._velocityCreation, this._angleCreation), this._velocityGradientProcessing = {
-          process: WR,
+        }, Hj(this._velocityCreation, this._angleCreation), this._velocityGradientProcessing = {
+          process: Jj,
           previousItem: null,
           nextItem: null
-        }, rR(this._velocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._velocityGradients, II, RI, sI), this
+        }, cj(this._velocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._velocityGradients, ss, ds, xs), this
       }
-      removeVelocityGradient(II) {
-        return this._removeFactorGradient(this._velocityGradients, II), 0 === this._velocityGradients?.length && (jR(this._velocityCreation), jR(this._velocityGradientProcessing)), this
+      removeVelocityGradient(ss) {
+        return this._removeFactorGradient(this._velocityGradients, ss), 0 === this._velocityGradients?.length && (vj(this._velocityCreation), vj(this._velocityGradientProcessing)), this
       }
-      addLimitVelocityGradient(II, RI, sI) {
+      addLimitVelocityGradient(ss, ds, xs) {
         return this._limitVelocityGradients || (this._limitVelocityGradients = []), 0 === this._limitVelocityGradients.length && (this._limitVelocityCreation = {
-          process: sR,
+          process: fj,
           previousItem: null,
           nextItem: null
-        }, dR(this._limitVelocityCreation, this._angleCreation), this._limitVelocityGradientProcessing = {
-          process: QR,
+        }, Hj(this._limitVelocityCreation, this._angleCreation), this._limitVelocityGradientProcessing = {
+          process: Bj,
           previousItem: null,
           nextItem: null
-        }, dR(this._limitVelocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._limitVelocityGradients, II, RI, sI), this
+        }, Hj(this._limitVelocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._limitVelocityGradients, ss, ds, xs), this
       }
-      removeLimitVelocityGradient(II) {
-        return this._removeFactorGradient(this._limitVelocityGradients, II), 0 === this._limitVelocityGradients?.length && (jR(this._limitVelocityCreation), jR(this._limitVelocityGradientProcessing)), this
+      removeLimitVelocityGradient(ss) {
+        return this._removeFactorGradient(this._limitVelocityGradients, ss), 0 === this._limitVelocityGradients?.length && (vj(this._limitVelocityCreation), vj(this._limitVelocityGradientProcessing)), this
       }
-      addDragGradient(II, RI, sI) {
+      addDragGradient(ss, ds, xs) {
         return this._dragGradients || (this._dragGradients = []), 0 === this._dragGradients.length && (this._dragCreation = {
-          process: lR,
+          process: qj,
           previousItem: null,
           nextItem: null
-        }, rR(this._dragCreation, this._colorDeadCreation), this._dragGradientProcessing = {
-          process: AR,
+        }, cj(this._dragCreation, this._colorDeadCreation), this._dragGradientProcessing = {
+          process: Nj,
           previousItem: null,
           nextItem: null
-        }, rR(this._dragGradientProcessing, this._positionProcessing)), this._addFactorGradient(this._dragGradients, II, RI, sI), this
+        }, cj(this._dragGradientProcessing, this._positionProcessing)), this._addFactorGradient(this._dragGradients, ss, ds, xs), this
       }
-      removeDragGradient(II) {
-        return this._removeFactorGradient(this._dragGradients, II), 0 === this._dragGradients?.length && (jR(this._dragCreation), jR(this._dragGradientProcessing)), this
+      removeDragGradient(ss) {
+        return this._removeFactorGradient(this._dragGradients, ss), 0 === this._dragGradients?.length && (vj(this._dragCreation), vj(this._dragGradientProcessing)), this
       }
-      addStartSizeGradient(II, RI, sI) {
-        return this._startSizeGradients || (this._startSizeGradients = []), this._addFactorGradient(this._startSizeGradients, II, RI, sI), this._syncStartSizeCreation(), this
+      addStartSizeGradient(ss, ds, xs) {
+        return this._startSizeGradients || (this._startSizeGradients = []), this._addFactorGradient(this._startSizeGradients, ss, ds, xs), this._syncStartSizeCreation(), this
       }
-      removeStartSizeGradient(II) {
-        return this._removeFactorGradient(this._startSizeGradients, II), this._syncStartSizeCreation(), this
+      removeStartSizeGradient(ss) {
+        return this._removeFactorGradient(this._startSizeGradients, ss), this._syncStartSizeCreation(), this
       }
       _createRampGradientTexture() {
         if (!this._rampGradients || !this._rampGradients.length || this._rampGradientsTexture || !this._scene) return;
-        const II = new Uint8Array(4 * this._rawTextureWidth),
-          RI = lI.k.Color3[0];
-        for (let sI = 0; sI < this._rawTextureWidth; sI++) {
-          const QI = sI / this._rawTextureWidth;
-          WI.k.GetCurrentGradient(QI, this._rampGradients, ((WI, QI, TI) => {
-            lI.e.LerpToRef(WI.color, QI.color, TI, RI), II[4 * sI] = 255 * RI.r, II[4 * sI + 1] = 255 * RI.g, II[4 * sI + 2] = 255 * RI.b, II[4 * sI + 3] = 255
+        const ss = new Uint8Array(4 * this._rawTextureWidth),
+          ds = qs.k.Color3[0];
+        for (let xs = 0; xs < this._rawTextureWidth; xs++) {
+          const Bs = xs / this._rawTextureWidth;
+          fs.i.GetCurrentGradient(Bs, this._rampGradients, ((fs, Bs, Gs) => {
+            qs.c.LerpToRef(fs.color, Bs.color, Gs, ds), ss[4 * xs] = 255 * ds.r, ss[4 * xs + 1] = 255 * ds.g, ss[4 * xs + 2] = 255 * ds.b, ss[4 * xs + 3] = 255
           }))
         }
-        this._rampGradientsTexture = gI.b.CreateRGBATexture(II, this._rawTextureWidth, 1, this._scene, !1, !1, 1)
+        this._rampGradientsTexture = Xs.c.CreateRGBATexture(ss, this._rawTextureWidth, 1, this._scene, !1, !1, 1)
       }
       getRampGradients() {
         return this._rampGradients
@@ -3373,43 +3373,43 @@ export const modules = {
         this._syncRampGradientTexture()
       }
       _syncRampGradientTexture() {
-        this._rampGradients && (this._rampGradients.sort(((II, RI) => II.gradient < RI.gradient ? -1 : II.gradient > RI.gradient ? 1 : 0)), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._createRampGradientTexture())
+        this._rampGradients && (this._rampGradients.sort(((ss, ds) => ss.gradient < ds.gradient ? -1 : ss.gradient > ds.gradient ? 1 : 0)), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._createRampGradientTexture())
       }
-      addRampGradient(II, RI) {
+      addRampGradient(ss, ds) {
         this._rampGradients || (this._rampGradients = []);
-        const sI = new WI.f(II, RI);
-        return this._rampGradients.push(sI), this._syncRampGradientTexture(), this
+        const xs = new fs.e(ss, ds);
+        return this._rampGradients.push(xs), this._syncRampGradientTexture(), this
       }
-      removeRampGradient(II) {
-        return this._removeGradientAndTexture(II, this._rampGradients, this._rampGradientsTexture), this._rampGradientsTexture = null, this._rampGradients && this._rampGradients.length > 0 && this._createRampGradientTexture(), this
+      removeRampGradient(ss) {
+        return this._removeGradientAndTexture(ss, this._rampGradients, this._rampGradientsTexture), this._rampGradientsTexture = null, this._rampGradients && this._rampGradients.length > 0 && this._createRampGradientTexture(), this
       }
-      addColorGradient(II, RI, sI) {
-        this._colorGradients || (this._colorGradients = []), 0 === this._colorGradients.length && (this._colorCreation.process = NI, this._colorProcessing.process = aI);
-        const QI = new WI.d(II, RI, sI);
-        return this._colorGradients.push(QI), this._colorGradients.sort(((II, RI) => II.gradient < RI.gradient ? -1 : II.gradient > RI.gradient ? 1 : 0)), this
+      addColorGradient(ss, ds, xs) {
+        this._colorGradients || (this._colorGradients = []), 0 === this._colorGradients.length && (this._colorCreation.process = Ms, this._colorProcessing.process = ts);
+        const Bs = new fs.c(ss, ds, xs);
+        return this._colorGradients.push(Bs), this._colorGradients.sort(((ss, ds) => ss.gradient < ds.gradient ? -1 : ss.gradient > ds.gradient ? 1 : 0)), this
       }
-      removeColorGradient(II) {
+      removeColorGradient(ss) {
         if (!this._colorGradients) return this;
-        let RI = 0;
-        for (const sI of this._colorGradients) {
-          if (sI.gradient === II) {
-            this._colorGradients.splice(RI, 1);
+        let ds = 0;
+        for (const xs of this._colorGradients) {
+          if (xs.gradient === ss) {
+            this._colorGradients.splice(ds, 1);
             break
           }
-          RI++
+          ds++
         }
-        return 0 === this._colorGradients.length && (this._colorCreation.process = GI, this._colorProcessing.process = oI), this
+        return 0 === this._colorGradients.length && (this._colorCreation.process = Ps, this._colorProcessing.process = hs), this
       }
       resetDrawCache() {
         if (this._drawWrappers) {
-          for (const II of this._drawWrappers)
-            if (II)
-              for (const RI of II) RI?.dispose();
+          for (const ss of this._drawWrappers)
+            if (ss)
+              for (const ds of ss) ds?.dispose();
           this._drawWrappers = []
         }
       }
-      _fetchR(II, RI, sI, WI, QI) {
-        return QI[4 * (((II = .5 * Math.abs(II) + .5) * sI % sI | 0) + ((RI = .5 * Math.abs(RI) + .5) * WI % WI | 0) * sI)] / 255
+      _fetchR(ss, ds, xs, fs, Bs) {
+        return Bs[4 * (((ss = .5 * Math.abs(ss) + .5) * xs % xs | 0) + ((ds = .5 * Math.abs(ds) + .5) * fs % fs | 0) * xs)] / 255
       }
       _reset() {
         this._resetEffect()
@@ -3419,43 +3419,43 @@ export const modules = {
       }
       _createVertexBuffers() {
         this._vertexBufferSize = this._useInstancing ? 10 : 12, this._isAnimationSheetEnabled && (this._vertexBufferSize += 1), this._isBillboardBased && 8 !== this.billboardMode && 9 !== this.billboardMode || (this._vertexBufferSize += 3), this._useRampGradients && (this._vertexBufferSize += 4);
-        const II = this._engine,
-          RI = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
-        this._vertexData = new Float32Array(this._capacity * RI), this._vertexBuffer = new eI.c(II, this._vertexData, !0, RI);
-        let sI = 0;
-        const WI = this._vertexBuffer.createVertexBuffer(eI.i.PositionKind, sI, 3, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers[eI.i.PositionKind] = WI, sI += 3;
-        const QI = this._vertexBuffer.createVertexBuffer(eI.i.ColorKind, sI, 4, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers[eI.i.ColorKind] = QI, sI += 4;
-        const TI = this._vertexBuffer.createVertexBuffer("angle", sI, 1, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers.angle = TI, sI += 1;
-        const gI = this._vertexBuffer.createVertexBuffer("size", sI, 2, this._vertexBufferSize, this._useInstancing);
-        if (this._vertexBuffers.size = gI, sI += 2, this._isAnimationSheetEnabled) {
-          const II = this._vertexBuffer.createVertexBuffer("cellIndex", sI, 1, this._vertexBufferSize, this._useInstancing);
-          this._vertexBuffers.cellIndex = II, sI += 1
+        const ss = this._engine,
+          ds = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
+        this._vertexData = new Float32Array(this._capacity * ds), this._vertexBuffer = new Ys.c(ss, this._vertexData, !0, ds);
+        let xs = 0;
+        const fs = this._vertexBuffer.createVertexBuffer(Ys.l.PositionKind, xs, 3, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers[Ys.l.PositionKind] = fs, xs += 3;
+        const Bs = this._vertexBuffer.createVertexBuffer(Ys.l.ColorKind, xs, 4, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers[Ys.l.ColorKind] = Bs, xs += 4;
+        const Gs = this._vertexBuffer.createVertexBuffer("angle", xs, 1, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers.angle = Gs, xs += 1;
+        const Xs = this._vertexBuffer.createVertexBuffer("size", xs, 2, this._vertexBufferSize, this._useInstancing);
+        if (this._vertexBuffers.size = Xs, xs += 2, this._isAnimationSheetEnabled) {
+          const ss = this._vertexBuffer.createVertexBuffer("cellIndex", xs, 1, this._vertexBufferSize, this._useInstancing);
+          this._vertexBuffers.cellIndex = ss, xs += 1
         }
         if (!this._isBillboardBased || 8 === this.billboardMode || 9 === this.billboardMode) {
-          const II = this._vertexBuffer.createVertexBuffer("direction", sI, 3, this._vertexBufferSize, this._useInstancing);
-          this._vertexBuffers.direction = II, sI += 3
+          const ss = this._vertexBuffer.createVertexBuffer("direction", xs, 3, this._vertexBufferSize, this._useInstancing);
+          this._vertexBuffers.direction = ss, xs += 3
         }
         if (this._useRampGradients) {
-          const II = this._vertexBuffer.createVertexBuffer("remapData", sI, 4, this._vertexBufferSize, this._useInstancing);
-          this._vertexBuffers.remapData = II, sI += 4
+          const ss = this._vertexBuffer.createVertexBuffer("remapData", xs, 4, this._vertexBufferSize, this._useInstancing);
+          this._vertexBuffers.remapData = ss, xs += 4
         }
-        let MI;
+        let rs;
         if (this._useInstancing) {
-          const RI = new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]);
-          this._spriteBuffer = new eI.c(II, RI, !1, 2), MI = this._spriteBuffer.createVertexBuffer("offset", 0, 2)
-        } else MI = this._vertexBuffer.createVertexBuffer("offset", sI, 2, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers.offset = MI, this.resetDrawCache()
+          const ds = new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]);
+          this._spriteBuffer = new Ys.c(ss, ds, !1, 2), rs = this._spriteBuffer.createVertexBuffer("offset", 0, 2)
+        } else rs = this._vertexBuffer.createVertexBuffer("offset", xs, 2, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers.offset = rs, this.resetDrawCache()
       }
       _createIndexBuffer() {
         if (this._useInstancing) return void(this._linesIndexBufferUseInstancing = this._engine.createIndexBuffer(new Uint32Array([0, 1, 1, 3, 3, 2, 2, 0, 0, 3])));
-        const II = [],
-          RI = [];
-        let sI = 0;
-        for (let WI = 0; WI < this._capacity; WI++) II.push(sI), II.push(sI + 1), II.push(sI + 2), II.push(sI), II.push(sI + 2), II.push(sI + 3), RI.push(sI, sI + 1, sI + 1, sI + 2, sI + 2, sI + 3, sI + 3, sI, sI, sI + 3), sI += 4;
-        this._indexBuffer = this._engine.createIndexBuffer(II), this._linesIndexBuffer = this._engine.createIndexBuffer(RI)
+        const ss = [],
+          ds = [];
+        let xs = 0;
+        for (let fs = 0; fs < this._capacity; fs++) ss.push(xs), ss.push(xs + 1), ss.push(xs + 2), ss.push(xs), ss.push(xs + 2), ss.push(xs + 3), ds.push(xs, xs + 1, xs + 1, xs + 2, xs + 2, xs + 3, xs + 3, xs, xs, xs + 3), xs += 4;
+        this._indexBuffer = this._engine.createIndexBuffer(ss), this._linesIndexBuffer = this._engine.createIndexBuffer(ds)
       }
       getCapacity() {
         return this._capacity
@@ -3468,171 +3468,171 @@ export const modules = {
       }
       _preStart() {}
       start() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
         if (!this.targetStopDuration && this._hasTargetStopDurationDependantGradient()) throw "Particle system started with a targetStopDuration dependant gradient (eg. startSizeGradients) but no targetStopDuration set";
-        if (II) return this.startDelay = II, void setTimeout((() => {
+        if (ss) return this.startDelay = ss, void setTimeout((() => {
           this.start(0)
-        }), II);
+        }), ss);
         if (this._started = !0, this._stopped = !1, this._actualFrame = 0, this._preStart(), this._emitRateGradients && (this._emitRateGradients.length > 0 && (this._currentEmitRateGradient = this._emitRateGradients[0], this._currentEmitRate1 = this._currentEmitRateGradient.getFactor(), this._currentEmitRate2 = this._currentEmitRate1), this._emitRateGradients.length > 1 && (this._currentEmitRate2 = this._emitRateGradients[1].getFactor())), this._startSizeGradients && (this._startSizeGradients.length > 0 && (this._currentStartSizeGradient = this._startSizeGradients[0], this._currentStartSize1 = this._currentStartSizeGradient.getFactor(), this._currentStartSize2 = this._currentStartSize1), this._startSizeGradients.length > 1 && (this._currentStartSize2 = this._startSizeGradients[1].getFactor())), this.preWarmCycles) {
           -1 !== this.emitter?.getClassName().indexOf("Mesh") && this.emitter.computeWorldMatrix(!0), this._scene?.updateTransformMatrix();
-          const II = this.noiseTexture;
-          if (II && II.onGeneratedObservable) II.onGeneratedObservable.addOnce((() => {
+          const ss = this.noiseTexture;
+          if (ss && ss.onGeneratedObservable) ss.onGeneratedObservable.addOnce((() => {
             setTimeout((() => {
-              for (let RI = 0; RI < this.preWarmCycles; RI++) this.animate(!0), II.render()
+              for (let ds = 0; ds < this.preWarmCycles; ds++) this.animate(!0), ss.render()
             }))
           }));
           else
-            for (let RI = 0; RI < this.preWarmCycles; RI++) this.animate(!0)
+            for (let ds = 0; ds < this.preWarmCycles; ds++) this.animate(!0)
         }
         this.beginAnimationOnStart && this.animations && this.animations.length > 0 && this._scene && this._scene.beginAnimation(this, this.beginAnimationFrom, this.beginAnimationTo, this.beginAnimationLoop), this.onStartedObservable.notifyObservers(this)
       }
       stop() {
-        let II = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        this._stopped || (this.onStoppedObservable.notifyObservers(this), this._stopped = !0, this._postStop(II))
+        let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        this._stopped || (this.onStoppedObservable.notifyObservers(this), this._stopped = !0, this._postStop(ss))
       }
-      _postStop(II) {}
+      _postStop(ss) {}
       reset() {
         this._stockParticles.length = 0, this._particles.length = 0
       }
-      _appendParticleVertex(II, RI, sI, WI) {
-        let QI = II * this._vertexBufferSize;
-        const eI = TI.i.VJ[0].VV(this._scene?.floatingOriginOffset || TI.n.ZeroReadOnly);
-        if (this._vertexData[QI++] = RI.position.x + this.worldOffset.x - eI.x, this._vertexData[QI++] = RI.position.y + this.worldOffset.y - eI.y, this._vertexData[QI++] = RI.position.z + this.worldOffset.z - eI.z, this._vertexData[QI++] = RI.color.r, this._vertexData[QI++] = RI.color.g, this._vertexData[QI++] = RI.color.b, this._vertexData[QI++] = RI.color.a, this._vertexData[QI++] = RI.angle, this._vertexData[QI++] = RI.scale.x * RI.size, this._vertexData[QI++] = RI.scale.y * RI.size, this._isAnimationSheetEnabled && (this._vertexData[QI++] = RI.cellIndex), this._isBillboardBased) 8 !== this.billboardMode && 9 !== this.billboardMode || (this._vertexData[QI++] = RI.direction.x, this._vertexData[QI++] = RI.direction.y, this._vertexData[QI++] = RI.direction.z);
-        else if (RI._properties.initialDirection) {
-          let II = RI._properties.initialDirection;
-          this.isLocal && (TI.n.TransformNormalToRef(II, this._emitterWorldMatrix, TI.i.VJ[0]), II = TI.i.VJ[0]), 0 === II.x && 0 === II.z && (II.x = .001), this._vertexData[QI++] = II.x, this._vertexData[QI++] = II.y, this._vertexData[QI++] = II.z
+      _appendParticleVertex(ss, ds, xs, fs) {
+        let Bs = ss * this._vertexBufferSize;
+        const Ys = Gs.k.kK[0].Xk(this._scene?.floatingOriginOffset || Gs.o.ZeroReadOnly);
+        if (this._vertexData[Bs++] = ds.position.x + this.worldOffset.x - Ys.x, this._vertexData[Bs++] = ds.position.y + this.worldOffset.y - Ys.y, this._vertexData[Bs++] = ds.position.z + this.worldOffset.z - Ys.z, this._vertexData[Bs++] = ds.color.r, this._vertexData[Bs++] = ds.color.g, this._vertexData[Bs++] = ds.color.b, this._vertexData[Bs++] = ds.color.a, this._vertexData[Bs++] = ds.angle, this._vertexData[Bs++] = ds.scale.x * ds.size, this._vertexData[Bs++] = ds.scale.y * ds.size, this._isAnimationSheetEnabled && (this._vertexData[Bs++] = ds.cellIndex), this._isBillboardBased) 8 !== this.billboardMode && 9 !== this.billboardMode || (this._vertexData[Bs++] = ds.direction.x, this._vertexData[Bs++] = ds.direction.y, this._vertexData[Bs++] = ds.direction.z);
+        else if (ds._properties.initialDirection) {
+          let ss = ds._properties.initialDirection;
+          this.isLocal && (Gs.o.TransformNormalToRef(ss, this._emitterWorldMatrix, Gs.k.kK[0]), ss = Gs.k.kK[0]), 0 === ss.x && 0 === ss.z && (ss.x = .001), this._vertexData[Bs++] = ss.x, this._vertexData[Bs++] = ss.y, this._vertexData[Bs++] = ss.z
         } else {
-          let II = RI.direction;
-          this.isLocal && (TI.n.TransformNormalToRef(II, this._emitterWorldMatrix, TI.i.VJ[0]), II = TI.i.VJ[0]), 0 === II.x && 0 === II.z && (II.x = .001), this._vertexData[QI++] = II.x, this._vertexData[QI++] = II.y, this._vertexData[QI++] = II.z
+          let ss = ds.direction;
+          this.isLocal && (Gs.o.TransformNormalToRef(ss, this._emitterWorldMatrix, Gs.k.kK[0]), ss = Gs.k.kK[0]), 0 === ss.x && 0 === ss.z && (ss.x = .001), this._vertexData[Bs++] = ss.x, this._vertexData[Bs++] = ss.y, this._vertexData[Bs++] = ss.z
         }
-        this._useRampGradients && RI.remapData && (this._vertexData[QI++] = RI.remapData.x, this._vertexData[QI++] = RI.remapData.y, this._vertexData[QI++] = RI.remapData.z, this._vertexData[QI++] = RI.remapData.w), this._useInstancing || (this._isAnimationSheetEnabled && (0 === sI ? sI = this._epsilon : 1 === sI && (sI = 1 - this._epsilon), 0 === WI ? WI = this._epsilon : 1 === WI && (WI = 1 - this._epsilon)), this._vertexData[QI++] = sI, this._vertexData[QI] = WI)
+        this._useRampGradients && ds.remapData && (this._vertexData[Bs++] = ds.remapData.x, this._vertexData[Bs++] = ds.remapData.y, this._vertexData[Bs++] = ds.remapData.z, this._vertexData[Bs++] = ds.remapData.w), this._useInstancing || (this._isAnimationSheetEnabled && (0 === xs ? xs = this._epsilon : 1 === xs && (xs = 1 - this._epsilon), 0 === fs ? fs = this._epsilon : 1 === fs && (fs = 1 - this._epsilon)), this._vertexData[Bs++] = xs, this._vertexData[Bs] = fs)
       }
-      _prepareParticle(II) {}
-      _createNewOnes(II) {
-        let RI;
-        for (let sI = 0; sI < II && this._particles.length !== this._capacity; sI++) {
-          RI = this._createParticle(), this._particles.push(RI);
-          let II = this._createQueueStart;
-          for (; II;) II.process(RI, this), II = II.nextItem;
-          RI._inheritParticleInfoToSubEmitters()
+      _prepareParticle(ss) {}
+      _createNewOnes(ss) {
+        let ds;
+        for (let xs = 0; xs < ss && this._particles.length !== this._capacity; xs++) {
+          ds = this._createParticle(), this._particles.push(ds);
+          let ss = this._createQueueStart;
+          for (; ss;) ss.process(ds, this), ss = ss.nextItem;
+          ds._inheritParticleInfoToSubEmitters()
         }
       }
-      _update(II) {
+      _update(ss) {
         if (this._alive = this._particles.length > 0, this.emitter.position) {
-          const II = this.emitter;
-          this._emitterWorldMatrix = II.getWorldMatrix()
+          const ss = this.emitter;
+          this._emitterWorldMatrix = ss.getWorldMatrix()
         } else {
-          const II = this.emitter;
-          this._emitterWorldMatrix = TI.c.Translation(II.x, II.y, II.z)
+          const ss = this.emitter;
+          this._emitterWorldMatrix = Gs.d.Translation(ss.x, ss.y, ss.z)
         }
-        this._emitterWorldMatrix.invertToRef(this._emitterInverseWorldMatrix), this.updateFunction(this._particles), this._createNewOnes(II)
+        this._emitterWorldMatrix.invertToRef(this._emitterInverseWorldMatrix), this.updateFunction(this._particles), this._createNewOnes(ss)
       }
       static _GetAttributeNamesOrOptions() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          sI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const WI = [eI.i.PositionKind, eI.i.ColorKind, "angle", "offset", "size"];
-        return II && WI.push("cellIndex"), RI || WI.push("direction"), sI && WI.push("remapData"), WI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const fs = [Ys.l.PositionKind, Ys.l.ColorKind, "angle", "offset", "size"];
+        return ss && fs.push("cellIndex"), ds || fs.push("direction"), xs && fs.push("remapData"), fs
       }
       static _GetEffectCreationOptions() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          sI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const WI = ["invView", "view", "projection", "textureMask", "translationPivot", "eyePosition"];
-        return (0, fI.d)(WI), II && WI.push("particlesInfos"), RI && WI.push("logarithmicDepthConstant"), sI && (WI.push("vFogInfos"), WI.push("vFogColor")), WI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const fs = ["invView", "view", "projection", "textureMask", "translationPivot", "eyePosition"];
+        return (0, Is.e)(fs), ss && fs.push("particlesInfos"), ds && fs.push("logarithmicDepthConstant"), xs && (fs.push("vFogInfos"), fs.push("vFogColor")), fs
       }
-      fillDefines(II, RI) {
-        let sI = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        if (this._scene && ((0, fI.m)(this, this._scene, II), this.applyFog && this._scene.fogEnabled && 0 !== this._scene.fogMode && II.push("#define FOG")), this._isAnimationSheetEnabled && II.push("#define ANIMATESHEET"), this.useLogarithmicDepth && II.push("#define LOGARITHMICDEPTH"), RI === SI.BLENDMODE_MULTIPLY && II.push("#define BLENDMULTIPLYMODE"), this.isLocal && II.push("#define LOCAL"), this._useRampGradients && II.push("#define RAMPGRADIENT"), this._isBillboardBased) switch (II.push("#define BILLBOARD"), this.billboardMode) {
+      fillDefines(ss, ds) {
+        let xs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        if (this._scene && ((0, Is.n)(this, this._scene, ss), this.applyFog && this._scene.fogEnabled && 0 !== this._scene.fogMode && ss.push("#define FOG")), this._isAnimationSheetEnabled && ss.push("#define ANIMATESHEET"), this.useLogarithmicDepth && ss.push("#define LOGARITHMICDEPTH"), ds === es.BLENDMODE_MULTIPLY && ss.push("#define BLENDMULTIPLYMODE"), this.isLocal && ss.push("#define LOCAL"), this._useRampGradients && ss.push("#define RAMPGRADIENT"), this._isBillboardBased) switch (ss.push("#define BILLBOARD"), this.billboardMode) {
           case 2:
-            II.push("#define BILLBOARDY");
+            ss.push("#define BILLBOARDY");
             break;
           case 8:
           case 9:
-            II.push("#define BILLBOARDSTRETCHED"), 9 === this.billboardMode && II.push("#define BILLBOARDSTRETCHED_LOCAL");
+            ss.push("#define BILLBOARDSTRETCHED"), 9 === this.billboardMode && ss.push("#define BILLBOARDSTRETCHED_LOCAL");
             break;
           case 7:
-            II.push("#define BILLBOARDMODE_ALL")
+            ss.push("#define BILLBOARDMODE_ALL")
         }
-        sI && this._imageProcessingConfiguration && (this._imageProcessingConfiguration.prepareDefines(this._imageProcessingConfigurationDefines), II.push(this._imageProcessingConfigurationDefines.toString()))
+        xs && this._imageProcessingConfiguration && (this._imageProcessingConfiguration.prepareDefines(this._imageProcessingConfigurationDefines), ss.push(this._imageProcessingConfigurationDefines.toString()))
       }
-      fillUniformsAttributesAndSamplerNames(II, RI, sI) {
-        RI.push(...ZR._GetAttributeNamesOrOptions(this._isAnimationSheetEnabled, this._isBillboardBased && 8 !== this.billboardMode && 9 !== this.billboardMode, this._useRampGradients)), II.push(...ZR._GetEffectCreationOptions(this._isAnimationSheetEnabled, this.useLogarithmicDepth, this.applyFog)), sI.push("diffuseSampler", "rampSampler"), this._imageProcessingConfiguration && ((0, UI.d)(II, this._imageProcessingConfigurationDefines), (0, UI.b)(sI, this._imageProcessingConfigurationDefines))
+      fillUniformsAttributesAndSamplerNames(ss, ds, xs) {
+        ds.push(...Tj._GetAttributeNamesOrOptions(this._isAnimationSheetEnabled, this._isBillboardBased && 8 !== this.billboardMode && 9 !== this.billboardMode, this._useRampGradients)), ss.push(...Tj._GetEffectCreationOptions(this._isAnimationSheetEnabled, this.useLogarithmicDepth, this.applyFog)), xs.push("diffuseSampler", "rampSampler"), this._imageProcessingConfiguration && ((0, ks.f)(ss, this._imageProcessingConfigurationDefines), (0, ks.d)(xs, this._imageProcessingConfigurationDefines))
       }
-      _getWrapper(II) {
-        var RI;
-        const sI = this._getCustomDrawWrapper(II);
-        if (sI?.effect) return sI;
-        const WI = [];
-        this.fillDefines(WI, II);
-        const TI = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
-          eI = nR.c._PrepareStringDefines(TI, WI),
-          gI = eI ? nR.c.GetConfiguration(TI) : void 0;
-        let MI = this._drawWrappers[TI];
-        MI || (MI = this._drawWrappers[TI] = [], 0 === TI || this._renderPassObserver || (this._renderPassObserver = ((RI = this._engine)._onReleaseRenderPassObservable ?? (RI._onReleaseRenderPassObservable = new QI.d)).add((II => {
-          const RI = this._drawWrappers[II];
-          if (RI) {
-            for (const II of RI) II?.dispose();
-            delete this._drawWrappers[II]
+      _getWrapper(ss) {
+        var ds;
+        const xs = this._getCustomDrawWrapper(ss);
+        if (xs?.effect) return xs;
+        const fs = [];
+        this.fillDefines(fs, ss);
+        const Gs = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
+          Ys = Uj.b._PrepareStringDefines(Gs, fs),
+          Xs = Ys ? Uj.b.GetConfiguration(Gs) : void 0;
+        let rs = this._drawWrappers[Gs];
+        rs || (rs = this._drawWrappers[Gs] = [], 0 === Gs || this._renderPassObserver || (this._renderPassObserver = ((ds = this._engine)._onReleaseRenderPassObservable ?? (ds._onReleaseRenderPassObservable = new Bs.c)).add((ss => {
+          const ds = this._drawWrappers[ss];
+          if (ds) {
+            for (const ss of ds) ss?.dispose();
+            delete this._drawWrappers[ss]
           }
         }))));
-        let OI = MI[II];
-        OI || (OI = new tI.e(this._engine), OI.drawContext && (OI.drawContext.useInstancing = this._useInstancing), MI[II] = OI);
-        const lI = WI.join("\n");
-        if (OI.defines !== lI) {
-          const II = [],
-            RI = [],
-            sI = [];
-          this.fillUniformsAttributesAndSamplerNames(RI, II, sI), eI && (RI.push("cameraInfo", "objectId", "meshBlendTag", "geometryZeroAlphaDiscard"), this.isLocal && void 0 !== gI?.defines.PREPASS_LOCAL_POSITION_INDEX && RI.push("inverseEmitterWM", "geometryWorldOffset")), OI.setEffect(this._engine.createEffect("particles", {
-            attributes: II,
-            uniformsNames: RI,
-            samplers: sI,
-            defines: lI,
+        let Es = rs[ss];
+        Es || (Es = new ms.c(this._engine), Es.drawContext && (Es.drawContext.useInstancing = this._useInstancing), rs[ss] = Es);
+        const qs = fs.join("\n");
+        if (Es.defines !== qs) {
+          const ss = [],
+            ds = [],
+            xs = [];
+          this.fillUniformsAttributesAndSamplerNames(ds, ss, xs), Ys && (ds.push("cameraInfo", "objectId", "meshBlendTag", "geometryZeroAlphaDiscard"), this.isLocal && void 0 !== Xs?.defines.PREPASS_LOCAL_POSITION_INDEX && ds.push("inverseEmitterWM", "geometryWorldOffset")), Es.setEffect(this._engine.createEffect("particles", {
+            attributes: ss,
+            uniformsNames: ds,
+            samplers: xs,
+            defines: qs,
             shaderLanguage: this._shaderLanguage,
-            multiTarget: eI,
-            indexParameters: eI ? {
-              buffersCount: gI?._mrtCount ?? 0
+            multiTarget: Ys,
+            indexParameters: Ys ? {
+              buffersCount: Xs?._mrtCount ?? 0
             } : void 0
-          }, this._engine), lI)
+          }, this._engine), qs)
         }
-        return OI
+        return Es
       }
-      _bindGeometryRendering(II) {
-        const RI = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
-          sI = nR.c.GetConfiguration(RI);
-        if (!sI?._defines) return;
-        II.setFloat("objectId", 0), II.setInt("meshBlendTag", 0);
-        const WI = this._scene?.activeCamera;
-        if (II.setFloat2("cameraInfo", WI?.minZ ?? 0, WI?.maxZ ?? 1), this.isLocal && void 0 !== sI.defines.PREPASS_LOCAL_POSITION_INDEX) {
-          II.setMatrix("inverseEmitterWM", this._emitterInverseWorldMatrix);
-          const RI = this.worldOffset.subtractToRef(this._scene?.floatingOriginOffset || TI.n.ZeroReadOnly, TI.i.VJ[0]);
-          II.setVector3("geometryWorldOffset", RI)
+      _bindGeometryRendering(ss) {
+        const ds = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
+          xs = Uj.b.GetConfiguration(ds);
+        if (!xs?._defines) return;
+        ss.setFloat("objectId", 0), ss.setInt("meshBlendTag", 0);
+        const fs = this._scene?.activeCamera;
+        if (ss.setFloat2("cameraInfo", fs?.minZ ?? 0, fs?.maxZ ?? 1), this.isLocal && void 0 !== xs.defines.PREPASS_LOCAL_POSITION_INDEX) {
+          ss.setMatrix("inverseEmitterWM", this._emitterInverseWorldMatrix);
+          const ds = this.worldOffset.subtractToRef(this._scene?.floatingOriginOffset || Gs.o.ZeroReadOnly, Gs.k.kK[0]);
+          ss.setVector3("geometryWorldOffset", ds)
         }
       }
       animate() {
-        let II, RI = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let ss, ds = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (this._started && !this.paused) {
-          if (!RI && this._scene) {
+          if (!ds && this._scene) {
             if (!this.isReady()) return;
             if (this._currentRenderId === this._scene.getFrameId()) return;
             this._currentRenderId = this._scene.getFrameId()
           }
-          if (this._scaledUpdateSpeed = this.updateSpeed * (RI ? this.preWarmStepOffset : this._scene?.getAnimationRatio() || 1), this.manualEmitCount > -1) II = this.manualEmitCount, this._newPartsExcess = 0, this.manualEmitCount = 0;
+          if (this._scaledUpdateSpeed = this.updateSpeed * (ds ? this.preWarmStepOffset : this._scene?.getAnimationRatio() || 1), this.manualEmitCount > -1) ss = this.manualEmitCount, this._newPartsExcess = 0, this.manualEmitCount = 0;
           else {
-            const RI = this._calculateEmitRate();
-            II = RI * this._scaledUpdateSpeed | 0, this._newPartsExcess += RI * this._scaledUpdateSpeed - II
+            const ds = this._calculateEmitRate();
+            ss = ds * this._scaledUpdateSpeed | 0, this._newPartsExcess += ds * this._scaledUpdateSpeed - ss
           }
-          if (this._newPartsExcess > 1 && (II += this._newPartsExcess | 0, this._newPartsExcess -= this._newPartsExcess | 0), this._alive = !1, this._stopped ? II = 0 : (this._actualFrame += this._scaledUpdateSpeed, this.targetStopDuration && this._actualFrame >= this.targetStopDuration && this.stop()), this._update(II), this._stopped && (this._alive || (this._started = !1, this.onAnimationEnd && this.onAnimationEnd(), this.disposeOnStop && this._scene && this._scene._toBeDisposed.push(this))), !RI) {
-            let II = 0;
-            for (let RI = 0; RI < this._particles.length; RI++) {
-              const sI = this._particles[RI];
-              this._appendParticleVertices(II, sI), II += this._useInstancing ? 1 : 4
+          if (this._newPartsExcess > 1 && (ss += this._newPartsExcess | 0, this._newPartsExcess -= this._newPartsExcess | 0), this._alive = !1, this._stopped ? ss = 0 : (this._actualFrame += this._scaledUpdateSpeed, this.targetStopDuration && this._actualFrame >= this.targetStopDuration && this.stop()), this._update(ss), this._stopped && (this._alive || (this._started = !1, this.onAnimationEnd && this.onAnimationEnd(), this.disposeOnStop && this._scene && this._scene._toBeDisposed.push(this))), !ds) {
+            let ss = 0;
+            for (let ds = 0; ds < this._particles.length; ds++) {
+              const xs = this._particles[ds];
+              this._appendParticleVertices(ss, xs), ss += this._useInstancing ? 1 : 4
             }
             if (this._vertexBuffer)
               if (this._useFixedCapacityForSnapshot) {
-                const II = this._vertexBufferSize * (this._useInstancing ? 1 : 4),
-                  RI = this._particles.length;
-                RI < this._fixedCapacityHighWaterMark && this._vertexData.fill(0, RI * II, this._fixedCapacityHighWaterMark * II), this._fixedCapacityHighWaterMark = RI, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
+                const ss = this._vertexBufferSize * (this._useInstancing ? 1 : 4),
+                  ds = this._particles.length;
+                ds < this._fixedCapacityHighWaterMark && this._vertexData.fill(0, ds * ss, this._fixedCapacityHighWaterMark * ss), this._fixedCapacityHighWaterMark = ds, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
               } else this._vertexBuffer.updateDirectly(this._vertexData, 0, this._particles.length)
           }
           0 === this.manualEmitCount && this.disposeOnStop && this.stop()
@@ -3643,151 +3643,151 @@ export const modules = {
       }
       _clearFixedCapacitySnapshotData() {
         if (!this._useFixedCapacityForSnapshot || !this._vertexBuffer || 0 === this._fixedCapacityHighWaterMark) return;
-        const II = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
-        this._vertexData.fill(0, 0, this._fixedCapacityHighWaterMark * II), this._fixedCapacityHighWaterMark = 0, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
+        const ss = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
+        this._vertexData.fill(0, 0, this._fixedCapacityHighWaterMark * ss), this._fixedCapacityHighWaterMark = 0, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
       }
       _calculateEmitRate() {
-        let II = this.emitRate;
+        let ss = this.emitRate;
         if (this._emitRateGradients && this._emitRateGradients.length > 0 && this.targetStopDuration) {
-          const RI = this._actualFrame / this.targetStopDuration;
-          WI.k.GetCurrentGradient(RI, this._emitRateGradients, ((RI, sI, WI) => {
-            RI !== this._currentEmitRateGradient && (this._currentEmitRate1 = this._currentEmitRate2, this._currentEmitRate2 = sI.getFactor(), this._currentEmitRateGradient = RI), II = (0, zI.Lerp)(this._currentEmitRate1, this._currentEmitRate2, WI)
+          const ds = this._actualFrame / this.targetStopDuration;
+          fs.i.GetCurrentGradient(ds, this._emitRateGradients, ((ds, xs, fs) => {
+            ds !== this._currentEmitRateGradient && (this._currentEmitRate1 = this._currentEmitRate2, this._currentEmitRate2 = xs.getFactor(), this._currentEmitRateGradient = ds), ss = (0, ws.Lerp)(this._currentEmitRate1, this._currentEmitRate2, fs)
           }))
         }
-        return II
+        return ss
       }
-      _appendParticleVertices(II, RI) {
-        this._appendParticleVertex(II++, RI, 0, 0), this._useInstancing || (this._appendParticleVertex(II++, RI, 1, 0), this._appendParticleVertex(II++, RI, 1, 1), this._appendParticleVertex(II, RI, 0, 1))
+      _appendParticleVertices(ss, ds) {
+        this._appendParticleVertex(ss++, ds, 0, 0), this._useInstancing || (this._appendParticleVertex(ss++, ds, 1, 0), this._appendParticleVertex(ss++, ds, 1, 1), this._appendParticleVertex(ss, ds, 0, 1))
       }
       rebuild() {
         this._engine.getCaps().vertexArrayObject && (this._vertexArrayObject = null), this._createIndexBuffer(), this._spriteBuffer?._rebuild(), this._createVertexBuffers(), this.resetDrawCache()
       }
       async _initShaderSourceAsync() {
-        this._engine.isWebGPU && !ZR.ForceGLSL ? (this._shaderLanguage = 1, await Promise.all([sI.e(699).then((() => sI(67121))), sI.e(693).then((() => sI(67129)))])) : await Promise.all([sI.e(682).then((() => sI(67131))), Promise.all([sI.e(675), sI.e(709)]).then((() => sI(67140)))]), this._shadersLoaded = !0
+        this._engine.isWebGPU && !Tj.ForceGLSL ? (this._shaderLanguage = 1, await Promise.all([xs.e(699).then((() => xs(67229))), xs.e(693).then((() => xs(67234)))])) : await Promise.all([xs.e(682).then((() => xs(67237))), Promise.all([xs.e(675), xs.e(709)]).then((() => xs(67239)))]), this._shadersLoaded = !0
       }
       isReady() {
         if (!this._shadersLoaded) return !1;
         if (!this.emitter || this._imageProcessingConfiguration && !this._imageProcessingConfiguration.isReady() || !this.particleTexture || !this.particleTexture.isReady()) return !1;
-        if (this.blendMode !== SI.BLENDMODE_MULTIPLYADD) {
+        if (this.blendMode !== es.BLENDMODE_MULTIPLYADD) {
           if (!this._getWrapper(this.blendMode).effect.isReady()) return !1
         } else {
-          if (!this._getWrapper(SI.BLENDMODE_MULTIPLY).effect.isReady()) return !1;
-          if (!this._getWrapper(SI.BLENDMODE_ADD).effect.isReady()) return !1
+          if (!this._getWrapper(es.BLENDMODE_MULTIPLY).effect.isReady()) return !1;
+          if (!this._getWrapper(es.BLENDMODE_ADD).effect.isReady()) return !1
         }
         return !0
       }
-      _render(II) {
-        const RI = this._getWrapper(II),
-          sI = RI.effect,
-          WI = this._engine;
-        WI.enableEffect(RI);
-        const QI = this.defaultViewMatrix ?? this._scene.getViewMatrix();
-        sI.setTexture("diffuseSampler", this.particleTexture), sI.setMatrix("view", QI);
-        const eI = this.defaultProjectionMatrix ?? this._scene.getProjectionMatrix();
-        if (sI.setMatrix("projection", eI), this._isAnimationSheetEnabled && this.particleTexture) {
-          const II = this.particleTexture.getBaseSize();
-          sI.setFloat3("particlesInfos", this.spriteCellWidth / II.width, this.spriteCellHeight / II.height, this.spriteCellWidth / II.width)
+      _render(ss) {
+        const ds = this._getWrapper(ss),
+          xs = ds.effect,
+          fs = this._engine;
+        fs.enableEffect(ds);
+        const Bs = this.defaultViewMatrix ?? this._scene.getViewMatrix();
+        xs.setTexture("diffuseSampler", this.particleTexture), xs.setMatrix("view", Bs);
+        const Ys = this.defaultProjectionMatrix ?? this._scene.getProjectionMatrix();
+        if (xs.setMatrix("projection", Ys), this._isAnimationSheetEnabled && this.particleTexture) {
+          const ss = this.particleTexture.getBaseSize();
+          xs.setFloat3("particlesInfos", this.spriteCellWidth / ss.width, this.spriteCellHeight / ss.height, this.spriteCellWidth / ss.width)
         }
-        if (sI.setVector2("translationPivot", this.translationPivot), sI.setFloat4("textureMask", this.textureMask.r, this.textureMask.g, this.textureMask.b, this.textureMask.a), this._isBillboardBased && this._scene) {
-          const II = this._scene.activeCamera;
-          sI.setVector3("eyePosition", II.globalPosition)
+        if (xs.setVector2("translationPivot", this.translationPivot), xs.setFloat4("textureMask", this.textureMask.r, this.textureMask.g, this.textureMask.b, this.textureMask.a), this._isBillboardBased && this._scene) {
+          const ss = this._scene.activeCamera;
+          xs.setVector3("eyePosition", ss.globalPosition)
         }
-        this._rampGradientsTexture && (this._rampGradients && this._rampGradients.length || (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), sI.setTexture("rampSampler", this._rampGradientsTexture));
-        const gI = sI.defines;
-        this._scene && ((0, fI.h)(sI, this, this._scene), this.applyFog && (0, YI.g)(this._scene, void 0, sI)), gI.indexOf("#define BILLBOARDMODE_ALL") >= 0 && (QI.invertToRef(TI.i.Matrix[0]), sI.setMatrix("invView", TI.i.Matrix[0])), sI._multiTarget && this._bindGeometryRendering(sI), void 0 !== this._vertexArrayObject ? this._scene?.forceWireframe ? WI.bindBuffers(this._vertexBuffers, this._linesIndexBufferUseInstancing, sI) : (this._vertexArrayObject || (this._vertexArrayObject = this._engine.recordVertexArrayObject(this._vertexBuffers, this._indexBuffer, sI)), this._engine.bindVertexArrayObject(this._vertexArrayObject, this._indexBuffer)) : this._indexBuffer ? WI.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBuffer : this._indexBuffer, sI) : WI.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBufferUseInstancing : null, sI), this.useLogarithmicDepth && this._scene && (0, YI.p)(gI, sI, this._scene), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(sI), this._setEngineBasedOnBlendMode(II), sI._multiTarget && nR.c._BindZeroAlphaDiscard(WI, sI);
-        let MI = !1;
+        this._rampGradientsTexture && (this._rampGradients && this._rampGradients.length || (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), xs.setTexture("rampSampler", this._rampGradientsTexture));
+        const Xs = xs.defines;
+        this._scene && ((0, Is.f)(xs, this, this._scene), this.applyFog && (0, Qs.l)(this._scene, void 0, xs)), Xs.indexOf("#define BILLBOARDMODE_ALL") >= 0 && (Bs.invertToRef(Gs.k.Matrix[0]), xs.setMatrix("invView", Gs.k.Matrix[0])), xs._multiTarget && this._bindGeometryRendering(xs), void 0 !== this._vertexArrayObject ? this._scene?.forceWireframe ? fs.bindBuffers(this._vertexBuffers, this._linesIndexBufferUseInstancing, xs) : (this._vertexArrayObject || (this._vertexArrayObject = this._engine.recordVertexArrayObject(this._vertexBuffers, this._indexBuffer, xs)), this._engine.bindVertexArrayObject(this._vertexArrayObject, this._indexBuffer)) : this._indexBuffer ? fs.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBuffer : this._indexBuffer, xs) : fs.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBufferUseInstancing : null, xs), this.useLogarithmicDepth && this._scene && (0, Qs.z)(Xs, xs, this._scene), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(xs), this._setEngineBasedOnBlendMode(ss), xs._multiTarget && Uj.b._BindZeroAlphaDiscard(fs, xs);
+        let rs = !1;
         try {
-          nR.c._BindAttachmentsForEffect(WI, sI) && (this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.notifyObservers(sI), this._useInstancing ? this._scene?.forceWireframe ? WI.drawElementsType(6, 0, 10, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : WI.drawArraysType(7, 0, 4, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : this._scene?.forceWireframe ? WI.drawElementsType(1, 0, 10 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)) : WI.drawElementsType(0, 0, 6 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)), MI = !0)
+          Uj.b._BindAttachmentsForEffect(fs, xs) && (this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.notifyObservers(xs), this._useInstancing ? this._scene?.forceWireframe ? fs.drawElementsType(6, 0, 10, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : fs.drawArraysType(7, 0, 4, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : this._scene?.forceWireframe ? fs.drawElementsType(1, 0, 10 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)) : fs.drawElementsType(0, 0, 6 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)), rs = !0)
         } finally {
-          nR.c._RestoreAttachments(WI)
+          Uj.b._RestoreAttachments(fs)
         }
-        return MI ? this._particles.length : 0
+        return rs ? this._particles.length : 0
       }
       render() {
         if (!this.isReady() || !this._particles.length && !this._useFixedCapacityForSnapshot) return 0;
-        const II = this._engine;
-        let RI;
-        return II.setState && (II.setState(!1), this.forceDepthWrite && II.setDepthWrite(!0)), RI = this.blendMode === SI.BLENDMODE_MULTIPLYADD ? this._render(SI.BLENDMODE_MULTIPLY) + this._render(SI.BLENDMODE_ADD) : this._render(this.blendMode), this._engine.unbindInstanceAttributes(), this._engine.setAlphaMode(0), RI
+        const ss = this._engine;
+        let ds;
+        return ss.setState && (ss.setState(!1), this.forceDepthWrite && ss.setDepthWrite(!0)), ds = this.blendMode === es.BLENDMODE_MULTIPLYADD ? this._render(es.BLENDMODE_MULTIPLY) + this._render(es.BLENDMODE_ADD) : this._render(this.blendMode), this._engine.unbindInstanceAttributes(), this._engine.setAlphaMode(0), ds
       }
       _onDispose() {}
       dispose() {
-        let II = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          sI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (this._engine._onReleaseRenderPassObservable?.remove(this._renderPassObserver), this._renderPassObserver = null, this.resetDrawCache(), this._vertexBuffer && (this._vertexBuffer.dispose(), this._vertexBuffer = null), this._spriteBuffer && (this._spriteBuffer.dispose(), this._spriteBuffer = null), this._indexBuffer && (this._engine._releaseBuffer(this._indexBuffer), this._indexBuffer = null), this._linesIndexBuffer && (this._engine._releaseBuffer(this._linesIndexBuffer), this._linesIndexBuffer = null), this._linesIndexBufferUseInstancing && (this._engine._releaseBuffer(this._linesIndexBufferUseInstancing), this._linesIndexBufferUseInstancing = null), this._vertexArrayObject && (this._engine.releaseVertexArrayObject(this._vertexArrayObject), this._vertexArrayObject = null), II && this.particleTexture && (this.particleTexture.dispose(), this.particleTexture = null), II && this.noiseTexture && (this.noiseTexture.dispose(), this.noiseTexture = null), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._onDispose(RI, sI), this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.clear(), this._scene) {
-          const II = this._scene.uZ.indexOf(this);
-          II > -1 && this._scene.uZ.splice(II, 1), this._scene._activeParticleSystems.dispose()
+        let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+          ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (this._engine._onReleaseRenderPassObservable?.remove(this._renderPassObserver), this._renderPassObserver = null, this.resetDrawCache(), this._vertexBuffer && (this._vertexBuffer.dispose(), this._vertexBuffer = null), this._spriteBuffer && (this._spriteBuffer.dispose(), this._spriteBuffer = null), this._indexBuffer && (this._engine._releaseBuffer(this._indexBuffer), this._indexBuffer = null), this._linesIndexBuffer && (this._engine._releaseBuffer(this._linesIndexBuffer), this._linesIndexBuffer = null), this._linesIndexBufferUseInstancing && (this._engine._releaseBuffer(this._linesIndexBufferUseInstancing), this._linesIndexBufferUseInstancing = null), this._vertexArrayObject && (this._engine.releaseVertexArrayObject(this._vertexArrayObject), this._vertexArrayObject = null), ss && this.particleTexture && (this.particleTexture.dispose(), this.particleTexture = null), ss && this.noiseTexture && (this.noiseTexture.dispose(), this.noiseTexture = null), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._onDispose(ds, xs), this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.clear(), this._scene) {
+          const ss = this._scene.pU.indexOf(this);
+          ss > -1 && this._scene.pU.splice(ss, 1), this._scene._activeParticleSystems.dispose()
         }
-        this.aU.notifyObservers(this), this.aU.clear(), this.onStoppedObservable.clear(), this.onStartedObservable.clear(), this.reset(), this._isDisposed = !0
+        this.f_.notifyObservers(this), this.f_.clear(), this.onStoppedObservable.clear(), this.onStartedObservable.clear(), this.reset(), this._isDisposed = !0
       }
     }
-    ZR.ForceGLSL = !1;
-    var LR, CR = sI(40277);
-    ! function(II) {
-      II[II.ATTACHED = 0] = "ATTACHED", II[II.END = 1] = "END"
-    }(LR || (LR = {}));
-    class FR {
-      constructor(II) {
-        if (this.particleSystem = II, this.type = 1, this.inheritDirection = !1, this.inheritedVelocityAmount = 0, !II.emitter || !II.emitter.dispose) {
-          const RI = (0, CR.c)("BABYLON.AbstractMesh");
-          II.emitter = new RI("SubemitterSystemEmitter", II.rU()), II._disposeEmitterOnDispose = !0
+    Tj.ForceGLSL = !1;
+    var yj, Zj = xs(40317);
+    ! function(ss) {
+      ss[ss.ATTACHED = 0] = "ATTACHED", ss[ss.END = 1] = "END"
+    }(yj || (yj = {}));
+    class Cj {
+      constructor(ss) {
+        if (this.particleSystem = ss, this.type = 1, this.inheritDirection = !1, this.inheritedVelocityAmount = 0, !ss.emitter || !ss.emitter.dispose) {
+          const ds = (0, Zj.c)("BABYLON.AbstractMesh");
+          ss.emitter = new ds("SubemitterSystemEmitter", ss.x_()), ss._disposeEmitterOnDispose = !0
         }
       }
       clone() {
-        let II = this.particleSystem.emitter;
-        if (II) {
-          if (II instanceof TI.n) II = II.clone();
-          else if (-1 !== II.getClassName().indexOf("Mesh")) {
-            II = new((0, CR.c)("BABYLON.Mesh"))("", II.rU()), II.isVisible = !1
+        let ss = this.particleSystem.emitter;
+        if (ss) {
+          if (ss instanceof Gs.o) ss = ss.clone();
+          else if (-1 !== ss.getClassName().indexOf("Mesh")) {
+            ss = new((0, Zj.c)("BABYLON.Mesh"))("", ss.x_()), ss.isVisible = !1
           }
-        } else II = new TI.n;
-        const RI = new FR(this.particleSystem.clone(this.particleSystem.name, II));
-        return RI.particleSystem.name += "Clone", RI.type = this.type, RI.inheritDirection = this.inheritDirection, RI.inheritedVelocityAmount = this.inheritedVelocityAmount, RI.particleSystem._disposeEmitterOnDispose = !0, RI.particleSystem.disposeOnStop = !0, RI
+        } else ss = new Gs.o;
+        const ds = new Cj(this.particleSystem.clone(this.particleSystem.name, ss));
+        return ds.particleSystem.name += "Clone", ds.type = this.type, ds.inheritDirection = this.inheritDirection, ds.inheritedVelocityAmount = this.inheritedVelocityAmount, ds.particleSystem._disposeEmitterOnDispose = !0, ds.particleSystem.disposeOnStop = !0, ds
       }
       serialize() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const RI = {};
-        return RI.type = this.type, RI.inheritDirection = this.inheritDirection, RI.inheritedVelocityAmount = this.inheritedVelocityAmount, RI.particleSystem = this.particleSystem.serialize(II), RI
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ds = {};
+        return ds.type = this.type, ds.inheritDirection = this.inheritDirection, ds.inheritedVelocityAmount = this.inheritedVelocityAmount, ds.particleSystem = this.particleSystem.serialize(ss), ds
       }
-      static _ParseParticleSystem(II, RI, sI) {
-        throw (0, iI.l)("ParseParticle")
+      static _ParseParticleSystem(ss, ds, xs) {
+        throw (0, As.h)("ParseParticle")
       }
-      static Parse(II, RI, sI) {
-        const WI = II.particleSystem,
-          QI = new FR(FR._ParseParticleSystem(WI, RI, sI, !0));
-        return QI.type = II.type, QI.inheritDirection = II.inheritDirection, QI.inheritedVelocityAmount = II.inheritedVelocityAmount, QI.particleSystem._isSubEmitter = !0, QI
+      static Parse(ss, ds, xs) {
+        const fs = ss.particleSystem,
+          Bs = new Cj(Cj._ParseParticleSystem(fs, ds, xs, !0));
+        return Bs.type = ss.type, Bs.inheritDirection = ss.inheritDirection, Bs.inheritedVelocityAmount = ss.inheritedVelocityAmount, Bs.particleSystem._isSubEmitter = !0, Bs
       }
       dispose() {
         this.particleSystem.dispose()
       }
     }
-    var iR = sI(43527),
-      mR = sI(43645);
-    const VR = () => {};
-    class DR {
+    var Aj = xs(43623),
+      zj = xs(43740);
+    const aj = () => {};
+    class lj {
       constructor() {
-        this.particlePositionGenerator = VR, this.particleDestinationGenerator = VR, this.particleDirectionGenerator = VR
+        this.particlePositionGenerator = aj, this.particleDestinationGenerator = aj, this.particleDirectionGenerator = aj
       }
-      startDirectionFunction(II, RI, sI, WI) {
-        const QI = TI.i.VJ[0];
-        if (this.particleDirectionGenerator && this.particleDirectionGenerator !== VR) this.particleDirectionGenerator(-1, sI, QI);
-        else if (this.particleDestinationGenerator && this.particleDestinationGenerator !== VR) {
-          this.particleDestinationGenerator(-1, sI, QI);
-          const II = TI.i.VJ[1];
-          QI.subtractToRef(sI.position, II), II.scaleToRef(1 / sI.lifeTime, QI)
-        } else QI.set(0, 0, 0);
-        WI ? RI.VV(QI) : TI.n.TransformNormalToRef(QI, II, RI)
+      startDirectionFunction(ss, ds, xs, fs) {
+        const Bs = Gs.k.kK[0];
+        if (this.particleDirectionGenerator && this.particleDirectionGenerator !== aj) this.particleDirectionGenerator(-1, xs, Bs);
+        else if (this.particleDestinationGenerator && this.particleDestinationGenerator !== aj) {
+          this.particleDestinationGenerator(-1, xs, Bs);
+          const ss = Gs.k.kK[1];
+          Bs.subtractToRef(xs.position, ss), ss.scaleToRef(1 / xs.lifeTime, Bs)
+        } else Bs.set(0, 0, 0);
+        fs ? ds.Xk(Bs) : Gs.o.TransformNormalToRef(Bs, ss, ds)
       }
-      startPositionFunction(II, RI, sI, WI) {
-        const QI = TI.i.VJ[0];
-        this.particlePositionGenerator && this.particlePositionGenerator !== VR ? this.particlePositionGenerator(-1, sI, QI) : QI.set(0, 0, 0), WI ? RI.VV(QI) : TI.n.TransformCoordinatesToRef(QI, II, RI)
+      startPositionFunction(ss, ds, xs, fs) {
+        const Bs = Gs.k.kK[0];
+        this.particlePositionGenerator && this.particlePositionGenerator !== aj ? this.particlePositionGenerator(-1, xs, Bs) : Bs.set(0, 0, 0), fs ? ds.Xk(Bs) : Gs.o.TransformCoordinatesToRef(Bs, ss, ds)
       }
       clone() {
-        const II = new DR;
-        return cI.c.DeepCopy(this, II), II
+        const ss = new lj;
+        return Ks.b.DeepCopy(this, ss), ss
       }
-      applyToShader(II) {}
-      buildUniformLayout(II) {}
+      applyToShader(ss) {}
+      buildUniformLayout(ss) {}
       getEffectDefines() {
         return "#define CUSTOMEMITTER"
       }
@@ -3795,42 +3795,42 @@ export const modules = {
         return "CustomParticleEmitter"
       }
       serialize() {
-        const II = {};
-        return II.type = this.getClassName(), II.particlePositionGenerator = this.particlePositionGenerator, II.particleDestinationGenerator = this.particleDestinationGenerator, II
+        const ss = {};
+        return ss.type = this.getClassName(), ss.particlePositionGenerator = this.particlePositionGenerator, ss.particleDestinationGenerator = this.particleDestinationGenerator, ss
       }
-      parse(II) {
-        II.particlePositionGenerator && (this.particlePositionGenerator = II.particlePositionGenerator), II.particleDestinationGenerator && (this.particleDestinationGenerator = II.particleDestinationGenerator)
+      parse(ss) {
+        ss.particlePositionGenerator && (this.particlePositionGenerator = ss.particlePositionGenerator), ss.particleDestinationGenerator && (this.particleDestinationGenerator = ss.particleDestinationGenerator)
       }
     }
-    const BR = TI.n.Zero(),
-      tR = TI.n.Zero(),
-      fR = TI.n.Zero();
-    class YR {
+    const oj = Gs.o.Zero(),
+      mj = Gs.o.Zero(),
+      Ij = Gs.o.Zero();
+    class Qj {
       constructor() {
-        this.strength = 0, this.position = TI.n.Zero()
+        this.strength = 0, this.position = Gs.o.Zero()
       }
-      _processParticle(II, RI) {
-        this.position.subtractToRef(II.position, BR);
-        const sI = BR.lengthSquared() + 1;
-        BR.normalize().scaleToRef(this.strength / sI, tR), tR.scaleToRef(RI._tempScaledUpdateSpeed, fR), II.direction.addInPlace(fR)
+      _processParticle(ss, ds) {
+        this.position.subtractToRef(ss.position, oj);
+        const xs = oj.lengthSquared() + 1;
+        oj.normalize().scaleToRef(this.strength / xs, mj), mj.scaleToRef(ds._tempScaledUpdateSpeed, Ij), ss.direction.addInPlace(Ij)
       }
       serialize() {
         return {
-          position: this.position.AeI(),
+          position: this.position.cGs(),
           strength: this.strength
         }
       }
     }
-    const UR = ["level", "hasAlpha", "getAlphaFromRGB", "gammaSpace", "coordinatesIndex", "coordinatesMode", "wrapU", "wrapV", "wrapR", "anisotropicFilteringLevel", "uOffset", "vOffset", "uScale", "vScale", "uAng", "vAng", "wAng", "uRotationCenter", "vRotationCenter", "wRotationCenter"];
-    class GR extends ZR {
+    const kj = ["level", "hasAlpha", "getAlphaFromRGB", "gammaSpace", "coordinatesIndex", "coordinatesMode", "wrapU", "wrapV", "wrapR", "anisotropicFilteringLevel", "uOffset", "vOffset", "uScale", "vScale", "uAng", "vAng", "wAng", "uRotationCenter", "vRotationCenter", "wRotationCenter"];
+    class Pj extends Tj {
       constructor() {
-        super(...arguments), this._disposeEmitterOnDispose = !1, this.doNotSerialize = !1, this.canStart = () => !0, this._flowMap = null, this._flowMapUpdate = null, this._source = null, this._blockReference = 0, this.flowMapStrength = 1, this._attractorUpdate = null, this.metadata = null, this._emitFromParticle = II => {
+        super(...arguments), this._disposeEmitterOnDispose = !1, this.doNotSerialize = !1, this.canStart = () => !0, this._flowMap = null, this._flowMapUpdate = null, this._source = null, this._blockReference = 0, this.flowMapStrength = 1, this._attractorUpdate = null, this.metadata = null, this._emitFromParticle = ss => {
           if (!this._subEmitters || 0 === this._subEmitters.length) return;
-          const RI = Math.floor(Math.random() * this._subEmitters.length);
-          for (const sI of this._subEmitters[RI])
-            if (1 === sI.type) {
-              const RI = sI.clone();
-              II._inheritParticleInfoToSubEmitter(RI), RI.particleSystem._rootParticleSystem = this, this.activeSubSystems.push(RI.particleSystem), RI.particleSystem.start()
+          const ds = Math.floor(Math.random() * this._subEmitters.length);
+          for (const xs of this._subEmitters[ds])
+            if (1 === xs.type) {
+              const ds = xs.clone();
+              ss._inheritParticleInfoToSubEmitter(ds), ds.particleSystem._rootParticleSystem = this, this.activeSubSystems.push(ds.particleSystem), ds.particleSystem.start()
             }
         }
       }
@@ -3843,465 +3843,465 @@ export const modules = {
       get flowMap() {
         return this._flowMap
       }
-      set flowMap(II) {
-        this._flowMap !== II && (this._flowMap = II, this._flowMapUpdate && (jR(this._flowMapUpdate), this._flowMapUpdate = null), II && (this._flowMapUpdate = {
-          process: II => {
-            const RI = this.rU()?.getTransformMatrix();
-            this._flowMap._processParticle(II, this.flowMapStrength * this._tempScaledUpdateSpeed, RI)
+      set flowMap(ss) {
+        this._flowMap !== ss && (this._flowMap = ss, this._flowMapUpdate && (vj(this._flowMapUpdate), this._flowMapUpdate = null), ss && (this._flowMapUpdate = {
+          process: ss => {
+            const ds = this.x_()?.getTransformMatrix();
+            this._flowMap._processParticle(ss, this.flowMapStrength * this._tempScaledUpdateSpeed, ds)
           },
           previousItem: null,
           nextItem: null
-        }, dR(this._flowMapUpdate, this._directionProcessing)))
+        }, Hj(this._flowMapUpdate, this._directionProcessing)))
       }
-      addAttractor(II) {
-        super.addAttractor(II), 1 === this._attractors.length && (this._attractorUpdate = {
-          process: II => {
-            for (const RI of this._attractors) RI._processParticle(II, this)
+      addAttractor(ss) {
+        super.addAttractor(ss), 1 === this._attractors.length && (this._attractorUpdate = {
+          process: ss => {
+            for (const ds of this._attractors) ds._processParticle(ss, this)
           },
           previousItem: null,
           nextItem: null
-        }, dR(this._attractorUpdate, this._directionProcessing))
+        }, Hj(this._attractorUpdate, this._directionProcessing))
       }
-      removeAttractor(II) {
-        super.removeAttractor(II), 0 === this._attractors.length && this._attractorUpdate && jR(this._attractorUpdate)
+      removeAttractor(ss) {
+        super.removeAttractor(ss), 0 === this._attractors.length && this._attractorUpdate && vj(this._attractorUpdate)
       }
       start() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
-        this.canStart() && super.start(II)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
+        this.canStart() && super.start(ss)
       }
       _prepareSubEmitterInternalArray() {
         if (this._subEmitters = new Array, this.subEmitters)
-          for (const II of this.subEmitters) II instanceof GR ? this._subEmitters.push([new FR(II)]) : II instanceof FR ? this._subEmitters.push([II]) : II instanceof Array && this._subEmitters.push(II)
+          for (const ss of this.subEmitters) ss instanceof Pj ? this._subEmitters.push([new Cj(ss)]) : ss instanceof Cj ? this._subEmitters.push([ss]) : ss instanceof Array && this._subEmitters.push(ss)
       }
       _stopSubEmitters() {
         if (this.activeSubSystems) {
-          for (const II of this.activeSubSystems) II.stop(!0);
+          for (const ss of this.activeSubSystems) ss.stop(!0);
           this.activeSubSystems = []
         }
       }
       _removeFromRoot() {
         if (!this._rootParticleSystem) return;
-        const II = this._rootParticleSystem.activeSubSystems.indexOf(this); - 1 !== II && this._rootParticleSystem.activeSubSystems.splice(II, 1), this._rootParticleSystem = null
+        const ss = this._rootParticleSystem.activeSubSystems.indexOf(this); - 1 !== ss && this._rootParticleSystem.activeSubSystems.splice(ss, 1), this._rootParticleSystem = null
       }
       _preStart() {
         this._prepareSubEmitterInternalArray(), this._subEmitters && 0 != this._subEmitters.length && (this.activeSubSystems = [])
       }
-      _postStop(II) {
-        II && this._stopSubEmitters()
+      _postStop(ss) {
+        ss && this._stopSubEmitters()
       }
-      _prepareParticle(II) {
+      _prepareParticle(ss) {
         if (this._subEmitters && this._subEmitters.length > 0) {
-          const RI = this._subEmitters[Math.floor(Math.random() * this._subEmitters.length)];
-          II._properties.attachedSubEmitters = [];
-          for (const sI of RI)
-            if (0 === sI.type) {
-              const RI = sI.clone();
-              II._properties.attachedSubEmitters.push(RI), RI.particleSystem.start()
+          const ds = this._subEmitters[Math.floor(Math.random() * this._subEmitters.length)];
+          ss._properties.attachedSubEmitters = [];
+          for (const xs of ds)
+            if (0 === xs.type) {
+              const ds = xs.clone();
+              ss._properties.attachedSubEmitters.push(ds), ds.particleSystem.start()
             }
         }
       }
       _onDispose() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          RI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this._removeFromRoot(), this.subEmitters && !this._subEmitters && this._prepareSubEmitterInternalArray(), II && this.particles)
-          for (const sI of this.particles)
-            if (sI._properties.attachedSubEmitters)
-              for (let II = sI._properties.attachedSubEmitters.length - 1; II >= 0; II -= 1) sI._properties.attachedSubEmitters[II].dispose();
-        if (RI && this.activeSubSystems)
-          for (let sI = this.activeSubSystems.length - 1; sI >= 0; sI -= 1) this.activeSubSystems[sI].dispose();
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          ds = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this._removeFromRoot(), this.subEmitters && !this._subEmitters && this._prepareSubEmitterInternalArray(), ss && this.particles)
+          for (const xs of this.particles)
+            if (xs._properties.attachedSubEmitters)
+              for (let ss = xs._properties.attachedSubEmitters.length - 1; ss >= 0; ss -= 1) xs._properties.attachedSubEmitters[ss].dispose();
+        if (ds && this.activeSubSystems)
+          for (let xs = this.activeSubSystems.length - 1; xs >= 0; xs -= 1) this.activeSubSystems[xs].dispose();
         if (this._subEmitters && this._subEmitters.length) {
-          for (let II = 0; II < this._subEmitters.length; II++)
-            for (const RI of this._subEmitters[II]) RI.dispose();
+          for (let ss = 0; ss < this._subEmitters.length; ss++)
+            for (const ds of this._subEmitters[ss]) ds.dispose();
           this._subEmitters = [], this.subEmitters = []
         }
         this._disposeEmitterOnDispose && this.emitter && this.emitter.dispose && this.emitter.dispose(!0)
       }
-      static _Parse(II, RI, sI, WI) {
-        let QI;
-        QI = sI instanceof iR.e ? null : sI;
-        const eI = (0, CR.c)("BABYLON.Texture");
-        if (eI && QI)
-          if (II.texture) RI.particleTexture = eI.Parse(II.texture, QI, WI);
-          else if (II.textureName) {
-          const sI = II.textureSettings;
-          if (RI.particleTexture = new eI(WI + II.textureName, QI, !1, void 0 === II.invertY || II.invertY, sI ? sI.samplingMode : void 0), RI.particleTexture.name = II.textureName, sI) {
-            const II = RI.particleTexture;
-            for (const RI of UR) void 0 !== sI[RI] && (II[RI] = sI[RI])
+      static _Parse(ss, ds, xs, fs) {
+        let Bs;
+        Bs = xs instanceof Aj.e ? null : xs;
+        const Ys = (0, Zj.c)("BABYLON.Texture");
+        if (Ys && Bs)
+          if (ss.texture) ds.particleTexture = Ys.Parse(ss.texture, Bs, fs);
+          else if (ss.textureName) {
+          const xs = ss.textureSettings;
+          if (ds.particleTexture = new Ys(fs + ss.textureName, Bs, !1, void 0 === ss.invertY || ss.invertY, xs ? xs.samplingMode : void 0), ds.particleTexture.name = ss.textureName, xs) {
+            const ss = ds.particleTexture;
+            for (const ds of kj) void 0 !== xs[ds] && (ss[ds] = xs[ds])
           }
         }
-        if (II.emitterId || 0 === II.emitterId || void 0 !== II.emitter ? (II.emitterId || 0 === II.emitterId) && QI ? (RI.emitter = QI.getLastMeshById(II.emitterId), RI.emitter || (RI.emitter = TI.n.Zero())) : RI.emitter = TI.n.FromArray(II.emitter) : RI.emitter = TI.n.Zero(), RI.isLocal = !!II.isLocal, void 0 !== II.renderingGroupId && (RI.renderingGroupId = II.renderingGroupId), void 0 !== II.isBillboardBased && (RI.isBillboardBased = II.isBillboardBased), void 0 !== II.billboardMode && (RI.billboardMode = II.billboardMode), void 0 !== II.useLogarithmicDepth && (RI.useLogarithmicDepth = II.useLogarithmicDepth), II.animations) {
-          for (let sI = 0; sI < II.animations.length; sI++) {
-            const WI = II.animations[sI],
-              QI = (0, CR.c)("BABYLON.Animation");
-            QI && RI.animations.push(QI.Parse(WI))
+        if (ss.emitterId || 0 === ss.emitterId || void 0 !== ss.emitter ? (ss.emitterId || 0 === ss.emitterId) && Bs ? (ds.emitter = Bs.getLastMeshById(ss.emitterId), ds.emitter || (ds.emitter = Gs.o.Zero())) : ds.emitter = Gs.o.FromArray(ss.emitter) : ds.emitter = Gs.o.Zero(), ds.isLocal = !!ss.isLocal, void 0 !== ss.renderingGroupId && (ds.renderingGroupId = ss.renderingGroupId), void 0 !== ss.isBillboardBased && (ds.isBillboardBased = ss.isBillboardBased), void 0 !== ss.billboardMode && (ds.billboardMode = ss.billboardMode), void 0 !== ss.useLogarithmicDepth && (ds.useLogarithmicDepth = ss.useLogarithmicDepth), ss.animations) {
+          for (let xs = 0; xs < ss.animations.length; xs++) {
+            const fs = ss.animations[xs],
+              Bs = (0, Zj.c)("BABYLON.Animation");
+            Bs && ds.animations.push(Bs.Parse(fs))
           }
-          RI.beginAnimationOnStart = II.beginAnimationOnStart, RI.beginAnimationFrom = II.beginAnimationFrom, RI.beginAnimationTo = II.beginAnimationTo, RI.beginAnimationLoop = II.beginAnimationLoop
+          ds.beginAnimationOnStart = ss.beginAnimationOnStart, ds.beginAnimationFrom = ss.beginAnimationFrom, ds.beginAnimationTo = ss.beginAnimationTo, ds.beginAnimationLoop = ss.beginAnimationLoop
         }
-        if (II.autoAnimate && QI && QI.beginAnimation(RI, II.autoAnimateFrom, II.autoAnimateTo, II.autoAnimateLoop, II.autoAnimateSpeed || 1), RI.startDelay = 0 | II.startDelay, RI.minAngularSpeed = II.minAngularSpeed, RI.maxAngularSpeed = II.maxAngularSpeed, RI.minSize = II.minSize, RI.maxSize = II.maxSize, II.minScaleX && (RI.minScaleX = II.minScaleX, RI.maxScaleX = II.maxScaleX, RI.minScaleY = II.minScaleY, RI.maxScaleY = II.maxScaleY), void 0 !== II.preWarmCycles && (RI.preWarmCycles = II.preWarmCycles, RI.preWarmStepOffset = II.preWarmStepOffset), void 0 !== II.minInitialRotation && (RI.minInitialRotation = II.minInitialRotation, RI.maxInitialRotation = II.maxInitialRotation), RI.minLifeTime = II.minLifeTime, RI.maxLifeTime = II.maxLifeTime, RI.minEmitPower = II.minEmitPower, RI.maxEmitPower = II.maxEmitPower, RI.emitRate = II.emitRate, RI.gravity = TI.n.FromArray(II.gravity), II.noiseStrength && (RI.noiseStrength = TI.n.FromArray(II.noiseStrength)), RI.color1 = lI.f.FromArray(II.color1), RI.color2 = lI.f.FromArray(II.color2), RI.colorDead = lI.f.FromArray(II.colorDead), RI.updateSpeed = II.updateSpeed, RI.targetStopDuration = II.targetStopDuration, RI.blendMode = II.blendMode, II.colorGradients)
-          for (const TI of II.colorGradients) RI.addColorGradient(TI.gradient, lI.f.FromArray(TI.color1), TI.color2 ? lI.f.FromArray(TI.color2) : void 0);
-        if (II.rampGradients) {
-          for (const sI of II.rampGradients) RI.addRampGradient(sI.gradient, lI.e.FromArray(sI.color));
-          RI.useRampGradients = II.useRampGradients
+        if (ss.autoAnimate && Bs && Bs.beginAnimation(ds, ss.autoAnimateFrom, ss.autoAnimateTo, ss.autoAnimateLoop, ss.autoAnimateSpeed || 1), ds.startDelay = 0 | ss.startDelay, ds.minAngularSpeed = ss.minAngularSpeed, ds.maxAngularSpeed = ss.maxAngularSpeed, ds.minSize = ss.minSize, ds.maxSize = ss.maxSize, ss.minScaleX && (ds.minScaleX = ss.minScaleX, ds.maxScaleX = ss.maxScaleX, ds.minScaleY = ss.minScaleY, ds.maxScaleY = ss.maxScaleY), void 0 !== ss.preWarmCycles && (ds.preWarmCycles = ss.preWarmCycles, ds.preWarmStepOffset = ss.preWarmStepOffset), void 0 !== ss.minInitialRotation && (ds.minInitialRotation = ss.minInitialRotation, ds.maxInitialRotation = ss.maxInitialRotation), ds.minLifeTime = ss.minLifeTime, ds.maxLifeTime = ss.maxLifeTime, ds.minEmitPower = ss.minEmitPower, ds.maxEmitPower = ss.maxEmitPower, ds.emitRate = ss.emitRate, ds.gravity = Gs.o.FromArray(ss.gravity), ss.noiseStrength && (ds.noiseStrength = Gs.o.FromArray(ss.noiseStrength)), ds.color1 = qs.d.FromArray(ss.color1), ds.color2 = qs.d.FromArray(ss.color2), ds.colorDead = qs.d.FromArray(ss.colorDead), ds.updateSpeed = ss.updateSpeed, ds.targetStopDuration = ss.targetStopDuration, ds.blendMode = ss.blendMode, ss.colorGradients)
+          for (const Gs of ss.colorGradients) ds.addColorGradient(Gs.gradient, qs.d.FromArray(Gs.color1), Gs.color2 ? qs.d.FromArray(Gs.color2) : void 0);
+        if (ss.rampGradients) {
+          for (const xs of ss.rampGradients) ds.addRampGradient(xs.gradient, qs.c.FromArray(xs.color));
+          ds.useRampGradients = ss.useRampGradients
         }
-        if (II.colorRemapGradients)
-          for (const TI of II.colorRemapGradients) RI.addColorRemapGradient(TI.gradient, void 0 !== TI.factor1 ? TI.factor1 : TI.factor, TI.factor2);
-        if (II.alphaRemapGradients)
-          for (const TI of II.alphaRemapGradients) RI.addAlphaRemapGradient(TI.gradient, void 0 !== TI.factor1 ? TI.factor1 : TI.factor, TI.factor2);
-        if (II.sizeGradients)
-          for (const TI of II.sizeGradients) RI.addSizeGradient(TI.gradient, void 0 !== TI.factor1 ? TI.factor1 : TI.factor, TI.factor2);
-        if (II.angularSpeedGradients)
-          for (const TI of II.angularSpeedGradients) RI.addAngularSpeedGradient(TI.gradient, void 0 !== TI.factor1 ? TI.factor1 : TI.factor, TI.factor2);
-        if (II.velocityGradients)
-          for (const TI of II.velocityGradients) RI.addVelocityGradient(TI.gradient, void 0 !== TI.factor1 ? TI.factor1 : TI.factor, TI.factor2);
-        if (II.dragGradients)
-          for (const TI of II.dragGradients) RI.addDragGradient(TI.gradient, void 0 !== TI.factor1 ? TI.factor1 : TI.factor, TI.factor2);
-        if (II.emitRateGradients)
-          for (const TI of II.emitRateGradients) RI.addEmitRateGradient(TI.gradient, void 0 !== TI.factor1 ? TI.factor1 : TI.factor, TI.factor2);
-        if (II.startSizeGradients)
-          for (const TI of II.startSizeGradients) RI.addStartSizeGradient(TI.gradient, void 0 !== TI.factor1 ? TI.factor1 : TI.factor, TI.factor2);
-        if (II.lifeTimeGradients)
-          for (const TI of II.lifeTimeGradients) RI.addLifeTimeGradient(TI.gradient, void 0 !== TI.factor1 ? TI.factor1 : TI.factor, TI.factor2);
-        if (II.limitVelocityGradients) {
-          for (const sI of II.limitVelocityGradients) RI.addLimitVelocityGradient(sI.gradient, void 0 !== sI.factor1 ? sI.factor1 : sI.factor, sI.factor2);
-          RI.limitVelocityDamping = II.limitVelocityDamping
+        if (ss.colorRemapGradients)
+          for (const Gs of ss.colorRemapGradients) ds.addColorRemapGradient(Gs.gradient, void 0 !== Gs.factor1 ? Gs.factor1 : Gs.factor, Gs.factor2);
+        if (ss.alphaRemapGradients)
+          for (const Gs of ss.alphaRemapGradients) ds.addAlphaRemapGradient(Gs.gradient, void 0 !== Gs.factor1 ? Gs.factor1 : Gs.factor, Gs.factor2);
+        if (ss.sizeGradients)
+          for (const Gs of ss.sizeGradients) ds.addSizeGradient(Gs.gradient, void 0 !== Gs.factor1 ? Gs.factor1 : Gs.factor, Gs.factor2);
+        if (ss.angularSpeedGradients)
+          for (const Gs of ss.angularSpeedGradients) ds.addAngularSpeedGradient(Gs.gradient, void 0 !== Gs.factor1 ? Gs.factor1 : Gs.factor, Gs.factor2);
+        if (ss.velocityGradients)
+          for (const Gs of ss.velocityGradients) ds.addVelocityGradient(Gs.gradient, void 0 !== Gs.factor1 ? Gs.factor1 : Gs.factor, Gs.factor2);
+        if (ss.dragGradients)
+          for (const Gs of ss.dragGradients) ds.addDragGradient(Gs.gradient, void 0 !== Gs.factor1 ? Gs.factor1 : Gs.factor, Gs.factor2);
+        if (ss.emitRateGradients)
+          for (const Gs of ss.emitRateGradients) ds.addEmitRateGradient(Gs.gradient, void 0 !== Gs.factor1 ? Gs.factor1 : Gs.factor, Gs.factor2);
+        if (ss.startSizeGradients)
+          for (const Gs of ss.startSizeGradients) ds.addStartSizeGradient(Gs.gradient, void 0 !== Gs.factor1 ? Gs.factor1 : Gs.factor, Gs.factor2);
+        if (ss.lifeTimeGradients)
+          for (const Gs of ss.lifeTimeGradients) ds.addLifeTimeGradient(Gs.gradient, void 0 !== Gs.factor1 ? Gs.factor1 : Gs.factor, Gs.factor2);
+        if (ss.limitVelocityGradients) {
+          for (const xs of ss.limitVelocityGradients) ds.addLimitVelocityGradient(xs.gradient, void 0 !== xs.factor1 ? xs.factor1 : xs.factor, xs.factor2);
+          ds.limitVelocityDamping = ss.limitVelocityDamping
         }
-        if (II.noiseTexture && QI) {
-          const sI = (0, CR.c)("BABYLON.ProceduralTexture");
-          RI.noiseTexture = sI.Parse(II.noiseTexture, QI, WI)
+        if (ss.noiseTexture && Bs) {
+          const xs = (0, Zj.c)("BABYLON.ProceduralTexture");
+          ds.noiseTexture = xs.Parse(ss.noiseTexture, Bs, fs)
         }
-        let gI;
-        if (II.particleEmitterType) {
-          switch (II.particleEmitterType.type) {
+        let Xs;
+        if (ss.particleEmitterType) {
+          switch (ss.particleEmitterType.type) {
             case "SphereParticleEmitter":
-              gI = new XI;
+              Xs = new Fs;
               break;
             case "SphereDirectedParticleEmitter":
-              gI = new wI;
+              Xs = new is;
               break;
             case "ConeEmitter":
             case "ConeParticleEmitter":
-              gI = new kI;
+              Xs = new ps;
               break;
             case "ConeDirectedParticleEmitter":
-              gI = new bI;
+              Xs = new us;
               break;
             case "CylinderParticleEmitter":
-              gI = new EI.d;
+              Xs = new Os.f;
               break;
             case "CylinderDirectedParticleEmitter":
-              gI = new EI.c;
+              Xs = new Os.d;
               break;
             case "HemisphericParticleEmitter":
-              gI = new qI;
+              Xs = new Vs;
               break;
             case "PointParticleEmitter":
-              gI = new JI;
+              Xs = new Ls;
               break;
             case "MeshParticleEmitter":
-              gI = new xI;
+              Xs = new gs;
               break;
             case "CustomParticleEmitter":
-              gI = new DR;
+              Xs = new lj;
               break;
             default:
-              gI = new AI.e
+              Xs = new Ns.c
           }
-          gI.parse(II.particleEmitterType, QI)
-        } else gI = new AI.e, gI.parse(II, QI);
-        RI.particleEmitterType = gI, RI.startSpriteCellID = II.startSpriteCellID, RI.endSpriteCellID = II.endSpriteCellID, RI.spriteCellLoop = II.spriteCellLoop ?? !0, RI.spriteCellWidth = II.spriteCellWidth, RI.spriteCellHeight = II.spriteCellHeight, RI.spriteCellChangeSpeed = II.spriteCellChangeSpeed, RI.spriteRandomStartCell = II.spriteRandomStartCell, RI.disposeOnStop = II.disposeOnStop ?? !1, RI.manualEmitCount = II.manualEmitCount ?? -1
+          Xs.parse(ss.particleEmitterType, Bs)
+        } else Xs = new Ns.c, Xs.parse(ss, Bs);
+        ds.particleEmitterType = Xs, ds.startSpriteCellID = ss.startSpriteCellID, ds.endSpriteCellID = ss.endSpriteCellID, ds.spriteCellLoop = ss.spriteCellLoop ?? !0, ds.spriteCellWidth = ss.spriteCellWidth, ds.spriteCellHeight = ss.spriteCellHeight, ds.spriteCellChangeSpeed = ss.spriteCellChangeSpeed, ds.spriteRandomStartCell = ss.spriteRandomStartCell, ds.disposeOnStop = ss.disposeOnStop ?? !1, ds.manualEmitCount = ss.manualEmitCount ?? -1
       }
-      static Parse(II, RI, sI) {
-        let WI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          QI = arguments.length > 4 ? arguments[4] : void 0;
-        const eI = II.name;
-        let gI, MI, OI = null,
-          AI = null;
-        if (RI instanceof iR.e ? gI = RI : (MI = RI, gI = MI.iJ()), II.customShader && (0, iI.c)(gI.createEffectForParticles)) {
-          AI = II.customShader;
-          const RI = AI.shaderOptions.defines.length > 0 ? AI.shaderOptions.defines.join("\n") : "";
-          OI = gI.createEffectForParticles(AI.shaderPath.fragmentElement, AI.shaderOptions.uniforms, AI.shaderOptions.samplers, RI)
+      static Parse(ss, ds, xs) {
+        let fs = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          Bs = arguments.length > 4 ? arguments[4] : void 0;
+        const Ys = ss.name;
+        let Xs, rs, Es = null,
+          Ns = null;
+        if (ds instanceof Aj.e ? Xs = ds : (rs = ds, Xs = rs.IK()), ss.customShader && (0, As.b)(Xs.createEffectForParticles)) {
+          Ns = ss.customShader;
+          const ds = Ns.shaderOptions.defines.length > 0 ? Ns.shaderOptions.defines.join("\n") : "";
+          Es = Xs.createEffectForParticles(Ns.shaderPath.fragmentElement, Ns.shaderOptions.uniforms, Ns.shaderOptions.samplers, ds)
         }
-        const cI = new GR(eI, QI || II.capacity, RI, OI, II.isAnimationSheetEnabled);
-        if (cI.customShader = AI, cI._rootUrl = sI, II.id && (cI.id = II.id), II.subEmitters) {
-          cI.subEmitters = [];
-          for (const WI of II.subEmitters) {
-            const II = [];
-            for (const QI of WI) II.push(FR.Parse(QI, RI, sI));
-            cI.subEmitters.push(II)
+        const Ks = new Pj(Ys, Bs || ss.capacity, ds, Es, ss.isAnimationSheetEnabled);
+        if (Ks.customShader = Ns, Ks._rootUrl = xs, ss.id && (Ks.id = ss.id), ss.subEmitters) {
+          Ks.subEmitters = [];
+          for (const fs of ss.subEmitters) {
+            const ss = [];
+            for (const Bs of fs) ss.push(Cj.Parse(Bs, ds, xs));
+            Ks.subEmitters.push(ss)
           }
         }
-        if (II.attractors)
-          for (const lI of II.attractors) {
-            const II = new YR;
-            II.position = TI.n.FromArray(lI.position), II.strength = lI.strength, cI.addAttractor(II)
+        if (ss.attractors)
+          for (const qs of ss.attractors) {
+            const ss = new Qj;
+            ss.position = Gs.o.FromArray(qs.position), ss.strength = qs.strength, Ks.addAttractor(ss)
           }
-        return GR._Parse(II, cI, RI, sI), II.textureMask && (cI.textureMask = lI.f.FromArray(II.textureMask)), II.worldOffset && (cI.worldOffset = TI.n.FromArray(II.worldOffset)), II.preventAutoStart && (cI.preventAutoStart = II.preventAutoStart), II.metadata && (cI.metadata = II.metadata), WI || cI.preventAutoStart || cI.start(), cI
+        return Pj._Parse(ss, Ks, ds, xs), ss.textureMask && (Ks.textureMask = qs.d.FromArray(ss.textureMask)), ss.worldOffset && (Ks.worldOffset = Gs.o.FromArray(ss.worldOffset)), ss.preventAutoStart && (Ks.preventAutoStart = ss.preventAutoStart), ss.metadata && (Ks.metadata = ss.metadata), fs || Ks.preventAutoStart || Ks.start(), Ks
       }
       serialize() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const RI = {};
-        if (GR._Serialize(RI, this, II), RI.textureMask = this.textureMask.AeI(), RI.customShader = this.customShader, RI.preventAutoStart = this.preventAutoStart, RI.worldOffset = this.worldOffset.AeI(), this.metadata && (RI.metadata = this.metadata), this.subEmitters) {
-          RI.subEmitters = [], this._subEmitters || this._prepareSubEmitterInternalArray();
-          for (const sI of this._subEmitters) {
-            const WI = [];
-            for (const RI of sI) RI.particleSystem.doNotSerialize || WI.push(RI.serialize(II));
-            RI.subEmitters.push(WI)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const ds = {};
+        if (Pj._Serialize(ds, this, ss), ds.textureMask = this.textureMask.cGs(), ds.customShader = this.customShader, ds.preventAutoStart = this.preventAutoStart, ds.worldOffset = this.worldOffset.cGs(), this.metadata && (ds.metadata = this.metadata), this.subEmitters) {
+          ds.subEmitters = [], this._subEmitters || this._prepareSubEmitterInternalArray();
+          for (const xs of this._subEmitters) {
+            const fs = [];
+            for (const ds of xs) ds.particleSystem.doNotSerialize || fs.push(ds.serialize(ss));
+            ds.subEmitters.push(fs)
           }
         }
         if (this._attractors && this._attractors.length) {
-          RI.attractors = [];
-          for (const II of this._attractors) RI.attractors.push(II.serialize())
+          ds.attractors = [];
+          for (const ss of this._attractors) ds.attractors.push(ss.serialize())
         }
-        return RI
+        return ds
       }
-      static _Serialize(II, RI, sI) {
-        if (II.name = RI.name, II.id = RI.id, II.capacity = RI.getCapacity(), II.disposeOnStop = RI.disposeOnStop, II.manualEmitCount = RI.manualEmitCount, RI.emitter.position) {
-          const sI = RI.emitter;
-          II.emitterId = sI.id
+      static _Serialize(ss, ds, xs) {
+        if (ss.name = ds.name, ss.id = ds.id, ss.capacity = ds.getCapacity(), ss.disposeOnStop = ds.disposeOnStop, ss.manualEmitCount = ds.manualEmitCount, ds.emitter.position) {
+          const xs = ds.emitter;
+          ss.emitterId = xs.id
         } else {
-          const sI = RI.emitter;
-          II.emitter = sI.AeI()
+          const xs = ds.emitter;
+          ss.emitter = xs.cGs()
         }
-        if (RI.particleEmitterType && (II.particleEmitterType = RI.particleEmitterType.serialize()), RI.particleTexture)
-          if (sI) II.texture = RI.particleTexture.serialize();
+        if (ds.particleEmitterType && (ss.particleEmitterType = ds.particleEmitterType.serialize()), ds.particleTexture)
+          if (xs) ss.texture = ds.particleTexture.serialize();
           else {
-            const sI = RI.particleTexture;
-            II.textureName = RI.particleTexture.name, II.invertY = !!sI._invertY;
-            const WI = {};
-            for (const II of UR) WI[II] = sI[II];
-            WI.samplingMode = sI.samplingMode, II.textureSettings = WI
-          } II.isLocal = RI.isLocal, mR.c.AppendSerializedAnimations(RI, II), II.beginAnimationOnStart = RI.beginAnimationOnStart, II.beginAnimationFrom = RI.beginAnimationFrom, II.beginAnimationTo = RI.beginAnimationTo, II.beginAnimationLoop = RI.beginAnimationLoop, II.startDelay = RI.startDelay, II.renderingGroupId = RI.renderingGroupId, II.isBillboardBased = RI.isBillboardBased, II.billboardMode = RI.billboardMode, II.minAngularSpeed = RI.minAngularSpeed, II.maxAngularSpeed = RI.maxAngularSpeed, II.minSize = RI.minSize, II.maxSize = RI.maxSize, II.minScaleX = RI.minScaleX, II.maxScaleX = RI.maxScaleX, II.minScaleY = RI.minScaleY, II.maxScaleY = RI.maxScaleY, II.minEmitPower = RI.minEmitPower, II.maxEmitPower = RI.maxEmitPower, II.minLifeTime = RI.minLifeTime, II.maxLifeTime = RI.maxLifeTime, II.emitRate = RI.emitRate, II.gravity = RI.gravity.AeI(), II.noiseStrength = RI.noiseStrength.AeI(), II.color1 = RI.color1.AeI(), II.color2 = RI.color2.AeI(), II.colorDead = RI.colorDead.AeI(), II.updateSpeed = RI.updateSpeed, II.targetStopDuration = RI.targetStopDuration, II.blendMode = RI.blendMode, II.preWarmCycles = RI.preWarmCycles, II.preWarmStepOffset = RI.preWarmStepOffset, II.minInitialRotation = RI.minInitialRotation, II.maxInitialRotation = RI.maxInitialRotation, II.startSpriteCellID = RI.startSpriteCellID, II.spriteCellLoop = RI.spriteCellLoop, II.endSpriteCellID = RI.endSpriteCellID, II.spriteCellChangeSpeed = RI.spriteCellChangeSpeed, II.spriteCellWidth = RI.spriteCellWidth, II.spriteCellHeight = RI.spriteCellHeight, II.spriteRandomStartCell = RI.spriteRandomStartCell, II.isAnimationSheetEnabled = RI.isAnimationSheetEnabled, II.useLogarithmicDepth = RI.useLogarithmicDepth;
-        const WI = RI.getColorGradients();
-        if (WI) {
-          II.colorGradients = [];
-          for (const RI of WI) {
-            const sI = {
-              gradient: RI.gradient,
-              color1: RI.color1.AeI()
+            const xs = ds.particleTexture;
+            ss.textureName = ds.particleTexture.name, ss.invertY = !!xs._invertY;
+            const fs = {};
+            for (const ss of kj) fs[ss] = xs[ss];
+            fs.samplingMode = xs.samplingMode, ss.textureSettings = fs
+          } ss.isLocal = ds.isLocal, zj.b.AppendSerializedAnimations(ds, ss), ss.beginAnimationOnStart = ds.beginAnimationOnStart, ss.beginAnimationFrom = ds.beginAnimationFrom, ss.beginAnimationTo = ds.beginAnimationTo, ss.beginAnimationLoop = ds.beginAnimationLoop, ss.startDelay = ds.startDelay, ss.renderingGroupId = ds.renderingGroupId, ss.isBillboardBased = ds.isBillboardBased, ss.billboardMode = ds.billboardMode, ss.minAngularSpeed = ds.minAngularSpeed, ss.maxAngularSpeed = ds.maxAngularSpeed, ss.minSize = ds.minSize, ss.maxSize = ds.maxSize, ss.minScaleX = ds.minScaleX, ss.maxScaleX = ds.maxScaleX, ss.minScaleY = ds.minScaleY, ss.maxScaleY = ds.maxScaleY, ss.minEmitPower = ds.minEmitPower, ss.maxEmitPower = ds.maxEmitPower, ss.minLifeTime = ds.minLifeTime, ss.maxLifeTime = ds.maxLifeTime, ss.emitRate = ds.emitRate, ss.gravity = ds.gravity.cGs(), ss.noiseStrength = ds.noiseStrength.cGs(), ss.color1 = ds.color1.cGs(), ss.color2 = ds.color2.cGs(), ss.colorDead = ds.colorDead.cGs(), ss.updateSpeed = ds.updateSpeed, ss.targetStopDuration = ds.targetStopDuration, ss.blendMode = ds.blendMode, ss.preWarmCycles = ds.preWarmCycles, ss.preWarmStepOffset = ds.preWarmStepOffset, ss.minInitialRotation = ds.minInitialRotation, ss.maxInitialRotation = ds.maxInitialRotation, ss.startSpriteCellID = ds.startSpriteCellID, ss.spriteCellLoop = ds.spriteCellLoop, ss.endSpriteCellID = ds.endSpriteCellID, ss.spriteCellChangeSpeed = ds.spriteCellChangeSpeed, ss.spriteCellWidth = ds.spriteCellWidth, ss.spriteCellHeight = ds.spriteCellHeight, ss.spriteRandomStartCell = ds.spriteRandomStartCell, ss.isAnimationSheetEnabled = ds.isAnimationSheetEnabled, ss.useLogarithmicDepth = ds.useLogarithmicDepth;
+        const fs = ds.getColorGradients();
+        if (fs) {
+          ss.colorGradients = [];
+          for (const ds of fs) {
+            const xs = {
+              gradient: ds.gradient,
+              color1: ds.color1.cGs()
             };
-            RI.color2 ? sI.color2 = RI.color2.AeI() : sI.color2 = RI.color1.AeI(), II.colorGradients.push(sI)
+            ds.color2 ? xs.color2 = ds.color2.cGs() : xs.color2 = ds.color1.cGs(), ss.colorGradients.push(xs)
           }
         }
-        const QI = RI.getRampGradients();
-        if (QI) {
-          II.rampGradients = [];
-          for (const RI of QI) {
-            const sI = {
-              gradient: RI.gradient,
-              color: RI.color.AeI()
+        const Bs = ds.getRampGradients();
+        if (Bs) {
+          ss.rampGradients = [];
+          for (const ds of Bs) {
+            const xs = {
+              gradient: ds.gradient,
+              color: ds.color.cGs()
             };
-            II.rampGradients.push(sI)
+            ss.rampGradients.push(xs)
           }
-          II.useRampGradients = RI.useRampGradients
+          ss.useRampGradients = ds.useRampGradients
         }
-        const TI = RI.getColorRemapGradients();
-        if (TI) {
-          II.colorRemapGradients = [];
-          for (const RI of TI) {
-            const sI = {
-              gradient: RI.gradient,
-              factor1: RI.factor1
+        const Gs = ds.getColorRemapGradients();
+        if (Gs) {
+          ss.colorRemapGradients = [];
+          for (const ds of Gs) {
+            const xs = {
+              gradient: ds.gradient,
+              factor1: ds.factor1
             };
-            void 0 !== RI.factor2 ? sI.factor2 = RI.factor2 : sI.factor2 = RI.factor1, II.colorRemapGradients.push(sI)
-          }
-        }
-        const eI = RI.getAlphaRemapGradients();
-        if (eI) {
-          II.alphaRemapGradients = [];
-          for (const RI of eI) {
-            const sI = {
-              gradient: RI.gradient,
-              factor1: RI.factor1
-            };
-            void 0 !== RI.factor2 ? sI.factor2 = RI.factor2 : sI.factor2 = RI.factor1, II.alphaRemapGradients.push(sI)
+            void 0 !== ds.factor2 ? xs.factor2 = ds.factor2 : xs.factor2 = ds.factor1, ss.colorRemapGradients.push(xs)
           }
         }
-        const gI = RI.getSizeGradients();
-        if (gI) {
-          II.sizeGradients = [];
-          for (const RI of gI) {
-            const sI = {
-              gradient: RI.gradient,
-              factor1: RI.factor1
+        const Ys = ds.getAlphaRemapGradients();
+        if (Ys) {
+          ss.alphaRemapGradients = [];
+          for (const ds of Ys) {
+            const xs = {
+              gradient: ds.gradient,
+              factor1: ds.factor1
             };
-            void 0 !== RI.factor2 ? sI.factor2 = RI.factor2 : sI.factor2 = RI.factor1, II.sizeGradients.push(sI)
+            void 0 !== ds.factor2 ? xs.factor2 = ds.factor2 : xs.factor2 = ds.factor1, ss.alphaRemapGradients.push(xs)
           }
         }
-        const MI = RI.getAngularSpeedGradients();
-        if (MI) {
-          II.angularSpeedGradients = [];
-          for (const RI of MI) {
-            const sI = {
-              gradient: RI.gradient,
-              factor1: RI.factor1
+        const Xs = ds.getSizeGradients();
+        if (Xs) {
+          ss.sizeGradients = [];
+          for (const ds of Xs) {
+            const xs = {
+              gradient: ds.gradient,
+              factor1: ds.factor1
             };
-            void 0 !== RI.factor2 ? sI.factor2 = RI.factor2 : sI.factor2 = RI.factor1, II.angularSpeedGradients.push(sI)
+            void 0 !== ds.factor2 ? xs.factor2 = ds.factor2 : xs.factor2 = ds.factor1, ss.sizeGradients.push(xs)
           }
         }
-        const OI = RI.getVelocityGradients();
-        if (OI) {
-          II.velocityGradients = [];
-          for (const RI of OI) {
-            const sI = {
-              gradient: RI.gradient,
-              factor1: RI.factor1
+        const rs = ds.getAngularSpeedGradients();
+        if (rs) {
+          ss.angularSpeedGradients = [];
+          for (const ds of rs) {
+            const xs = {
+              gradient: ds.gradient,
+              factor1: ds.factor1
             };
-            void 0 !== RI.factor2 ? sI.factor2 = RI.factor2 : sI.factor2 = RI.factor1, II.velocityGradients.push(sI)
+            void 0 !== ds.factor2 ? xs.factor2 = ds.factor2 : xs.factor2 = ds.factor1, ss.angularSpeedGradients.push(xs)
           }
         }
-        const lI = RI.getDragGradients();
-        if (lI) {
-          II.dragGradients = [];
-          for (const RI of lI) {
-            const sI = {
-              gradient: RI.gradient,
-              factor1: RI.factor1
+        const Es = ds.getVelocityGradients();
+        if (Es) {
+          ss.velocityGradients = [];
+          for (const ds of Es) {
+            const xs = {
+              gradient: ds.gradient,
+              factor1: ds.factor1
             };
-            void 0 !== RI.factor2 ? sI.factor2 = RI.factor2 : sI.factor2 = RI.factor1, II.dragGradients.push(sI)
+            void 0 !== ds.factor2 ? xs.factor2 = ds.factor2 : xs.factor2 = ds.factor1, ss.velocityGradients.push(xs)
           }
         }
-        const AI = RI.getEmitRateGradients();
-        if (AI) {
-          II.emitRateGradients = [];
-          for (const RI of AI) {
-            const sI = {
-              gradient: RI.gradient,
-              factor1: RI.factor1
+        const qs = ds.getDragGradients();
+        if (qs) {
+          ss.dragGradients = [];
+          for (const ds of qs) {
+            const xs = {
+              gradient: ds.gradient,
+              factor1: ds.factor1
             };
-            void 0 !== RI.factor2 ? sI.factor2 = RI.factor2 : sI.factor2 = RI.factor1, II.emitRateGradients.push(sI)
+            void 0 !== ds.factor2 ? xs.factor2 = ds.factor2 : xs.factor2 = ds.factor1, ss.dragGradients.push(xs)
           }
         }
-        const cI = RI.getStartSizeGradients();
-        if (cI) {
-          II.startSizeGradients = [];
-          for (const RI of cI) {
-            const sI = {
-              gradient: RI.gradient,
-              factor1: RI.factor1
+        const Ns = ds.getEmitRateGradients();
+        if (Ns) {
+          ss.emitRateGradients = [];
+          for (const ds of Ns) {
+            const xs = {
+              gradient: ds.gradient,
+              factor1: ds.factor1
             };
-            void 0 !== RI.factor2 ? sI.factor2 = RI.factor2 : sI.factor2 = RI.factor1, II.startSizeGradients.push(sI)
+            void 0 !== ds.factor2 ? xs.factor2 = ds.factor2 : xs.factor2 = ds.factor1, ss.emitRateGradients.push(xs)
           }
         }
-        const zI = RI.getLifeTimeGradients();
-        if (zI) {
-          II.lifeTimeGradients = [];
-          for (const RI of zI) {
-            const sI = {
-              gradient: RI.gradient,
-              factor1: RI.factor1
+        const Ks = ds.getStartSizeGradients();
+        if (Ks) {
+          ss.startSizeGradients = [];
+          for (const ds of Ks) {
+            const xs = {
+              gradient: ds.gradient,
+              factor1: ds.factor1
             };
-            void 0 !== RI.factor2 ? sI.factor2 = RI.factor2 : sI.factor2 = RI.factor1, II.lifeTimeGradients.push(sI)
+            void 0 !== ds.factor2 ? xs.factor2 = ds.factor2 : xs.factor2 = ds.factor1, ss.startSizeGradients.push(xs)
           }
         }
-        const JI = RI.getLimitVelocityGradients();
-        if (JI) {
-          II.limitVelocityGradients = [];
-          for (const RI of JI) {
-            const sI = {
-              gradient: RI.gradient,
-              factor1: RI.factor1
+        const ws = ds.getLifeTimeGradients();
+        if (ws) {
+          ss.lifeTimeGradients = [];
+          for (const ds of ws) {
+            const xs = {
+              gradient: ds.gradient,
+              factor1: ds.factor1
             };
-            void 0 !== RI.factor2 ? sI.factor2 = RI.factor2 : sI.factor2 = RI.factor1, II.limitVelocityGradients.push(sI)
+            void 0 !== ds.factor2 ? xs.factor2 = ds.factor2 : xs.factor2 = ds.factor1, ss.lifeTimeGradients.push(xs)
           }
-          II.limitVelocityDamping = RI.limitVelocityDamping
         }
-        RI.noiseTexture && (II.noiseTexture = RI.noiseTexture.serialize())
+        const Ls = ds.getLimitVelocityGradients();
+        if (Ls) {
+          ss.limitVelocityGradients = [];
+          for (const ds of Ls) {
+            const xs = {
+              gradient: ds.gradient,
+              factor1: ds.factor1
+            };
+            void 0 !== ds.factor2 ? xs.factor2 = ds.factor2 : xs.factor2 = ds.factor1, ss.limitVelocityGradients.push(xs)
+          }
+          ss.limitVelocityDamping = ds.limitVelocityDamping
+        }
+        ds.noiseTexture && (ss.noiseTexture = ds.noiseTexture.serialize())
       }
-      clone(II, RI) {
-        let sI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const WI = {
+      clone(ss, ds) {
+        let xs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const fs = {
           ...this._customWrappers
         };
-        let QI = null;
-        const TI = this._engine;
-        if ((0, iI.c)(TI.createEffectForParticles) && null != this.customShader) {
-          QI = this.customShader;
-          const II = QI.shaderOptions.defines.length > 0 ? QI.shaderOptions.defines.join("\n") : "",
-            RI = TI.createEffectForParticles(QI.shaderPath.fragmentElement, QI.shaderOptions.uniforms, QI.shaderOptions.samplers, II);
-          WI[0] ? WI[0].effect = RI : this.setCustomEffect(RI, 0)
+        let Bs = null;
+        const Gs = this._engine;
+        if ((0, As.b)(Gs.createEffectForParticles) && null != this.customShader) {
+          Bs = this.customShader;
+          const ss = Bs.shaderOptions.defines.length > 0 ? Bs.shaderOptions.defines.join("\n") : "",
+            ds = Gs.createEffectForParticles(Bs.shaderPath.fragmentElement, Bs.shaderOptions.uniforms, Bs.shaderOptions.samplers, ss);
+          fs[0] ? fs[0].effect = ds : this.setCustomEffect(ds, 0)
         }
-        const eI = this.serialize(sI),
-          gI = !1 === sI && this.particleTexture ? this.particleTexture.clone() : null;
-        gI && (eI.textureName = void 0);
-        const MI = GR.Parse(eI, this._scene || this._engine, this._rootUrl);
-        return MI.name = II, MI.customShader = QI, MI._customWrappers = WI, gI && (MI.particleTexture = gI), void 0 === RI && (RI = this.emitter), this.noiseTexture && (MI.noiseTexture = this.noiseTexture.clone()), MI.emitter = RI, this.preventAutoStart || MI.start(), MI
+        const Ys = this.serialize(xs),
+          Xs = !1 === xs && this.particleTexture ? this.particleTexture.clone() : null;
+        Xs && (Ys.textureName = void 0);
+        const rs = Pj.Parse(Ys, this._scene || this._engine, this._rootUrl);
+        return rs.name = ss, rs.customShader = Bs, rs._customWrappers = fs, Xs && (rs.particleTexture = Xs), void 0 === ds && (ds = this.emitter), this.noiseTexture && (rs.noiseTexture = this.noiseTexture.clone()), rs.emitter = ds, this.preventAutoStart || rs.start(), rs
       }
     }
-    GR.BILLBOARDMODE_Y = 2, GR.BILLBOARDMODE_ALL = 7, GR.BILLBOARDMODE_STRETCHED = 8, GR.BILLBOARDMODE_STRETCHED_LOCAL = 9;
-    let uR = !1;
-    uR || (uR = !0, FR._ParseParticleSystem = GR.Parse)
+    Pj.BILLBOARDMODE_Y = 2, Pj.BILLBOARDMODE_ALL = 7, Pj.BILLBOARDMODE_STRETCHED = 8, Pj.BILLBOARDMODE_STRETCHED_LOCAL = 9;
+    let nj = !1;
+    nj || (nj = !0, Cj._ParseParticleSystem = Pj.Parse)
   },
-  56541: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      SkyMaterial: () => kI,
-      _MaxColorValueForRenderTarget: () => EI
+  56554: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      SkyMaterial: () => ps,
+      _MaxColorValueForRenderTarget: () => Os
     });
-    var WI = sI(43623),
-      QI = sI(43626),
-      TI = sI(43645),
-      eI = sI(40238),
-      gI = sI(43927),
-      MI = sI(43993),
-      OI = sI(56486),
-      lI = sI(44778),
-      AI = sI(43707),
-      cI = sI(40277),
-      zI = sI(44021),
-      JI = sI(44e3),
-      qI = sI(43982),
-      XI = sI(43974);
-    class wI extends gI.c {
+    var fs = xs(43720),
+      Bs = xs(43723),
+      Gs = xs(43740),
+      Ys = xs(40271),
+      Xs = xs(44005),
+      rs = xs(44082),
+      Es = xs(56500),
+      qs = xs(44897),
+      Ns = xs(43812),
+      Ks = xs(40317),
+      ws = xs(44108),
+      Ls = xs(44086),
+      Vs = xs(44066),
+      Fs = xs(44060);
+    class is extends Xs.e {
       constructor() {
         super(), this.CLIPPLANE = !1, this.CLIPPLANE2 = !1, this.CLIPPLANE3 = !1, this.CLIPPLANE4 = !1, this.CLIPPLANE5 = !1, this.CLIPPLANE6 = !1, this.POINTSIZE = !1, this.FOG = !1, this.VERTEXCOLOR = !1, this.VERTEXALPHA = !1, this.IMAGEPROCESSINGPOSTPROCESS = !1, this.SKIPFINALCOLORCLAMP = !1, this.DITHER = !1, this.LOGARITHMICDEPTH = !1, this.SKY_RAW_HDR_OUTPUT = !1, this.rebuild()
       }
     }
 
-    function EI(II) {
-      switch (II) {
-        case OI.b.TEXTURETYPE_HALF_FLOAT:
+    function Os(ss) {
+      switch (ss) {
+        case Es.b.TEXTURETYPE_HALF_FLOAT:
           return 65504;
-        case OI.b.TEXTURETYPE_FLOAT:
+        case Es.b.TEXTURETYPE_FLOAT:
           return 3e38;
         default:
           return 1
       }
     }
-    let kI = (() => {
-      var II;
-      let RI, gI, OI, cI, kI, bI, xI, SI, HI, pI, vI, KI, rI, dI, jI, nI = MI.e,
-        ZI = [],
-        LI = [],
-        CI = [],
-        FI = [],
-        iI = [],
-        mI = [],
-        VI = [],
-        DI = [],
-        BI = [],
-        tI = [],
-        fI = [],
-        YI = [],
-        UI = [],
-        GI = [],
-        uI = [],
-        NI = [],
-        aI = [],
-        oI = [],
-        PI = [],
-        yI = [],
-        hI = [],
-        IR = [],
-        RR = [],
-        sR = [],
-        WR = [],
-        QR = [],
-        TR = [],
-        eR = [],
-        gR = [],
-        MR = [];
-      return II = class extends nI {
-        constructor(II, RI) {
-          super(II, RI, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), this.luminance = (0, WI.l)(this, ZI, 1), this.turbidity = ((0, WI.l)(this, LI), (0, WI.l)(this, CI, 10)), this.rayleigh = ((0, WI.l)(this, FI), (0, WI.l)(this, iI, 2)), this.mieCoefficient = ((0, WI.l)(this, mI), (0, WI.l)(this, VI, .005)), this.mieDirectionalG = ((0, WI.l)(this, DI), (0, WI.l)(this, BI, .8)), this.distance = ((0, WI.l)(this, tI), (0, WI.l)(this, fI, 500)), this.inclination = ((0, WI.l)(this, YI), (0, WI.l)(this, UI, .49)), this.azimuth = ((0, WI.l)(this, GI), (0, WI.l)(this, uI, .25)), this.sunPosition = ((0, WI.l)(this, NI), (0, WI.l)(this, aI, new eI.VJ(0, 100, 0))), this.useSunPosition = ((0, WI.l)(this, oI), (0, WI.l)(this, PI, !1)), this.cameraOffset = ((0, WI.l)(this, yI), (0, WI.l)(this, hI, eI.VJ.Zero())), this.up = ((0, WI.l)(this, IR), (0, WI.l)(this, RR, eI.VJ.Up())), this.dithering = ((0, WI.l)(this, sR), (0, WI.l)(this, WR, !1)), this.rawHdrOutput = ((0, WI.l)(this, QR), (0, WI.l)(this, TR, !1)), this.cloudiness = ((0, WI.l)(this, eR), (0, WI.l)(this, gR, 0)), this._cameraPosition = ((0, WI.l)(this, MR), eI.VJ.Zero()), this._skyOrientation = new eI.Quaternion
+    let ps = (() => {
+      var ss;
+      let ds, Xs, Es, Ks, ps, us, gs, es, Rs, Ss, bs, Ws, cs, Hs, vs, Us = rs.d,
+        Ts = [],
+        ys = [],
+        Zs = [],
+        Cs = [],
+        As = [],
+        zs = [],
+        as = [],
+        ls = [],
+        os = [],
+        ms = [],
+        Is = [],
+        Qs = [],
+        ks = [],
+        Ps = [],
+        ns = [],
+        Ms = [],
+        ts = [],
+        hs = [],
+        Ds = [],
+        sj = [],
+        jj = [],
+        dj = [],
+        xj = [],
+        fj = [],
+        Jj = [],
+        Bj = [],
+        Gj = [],
+        Yj = [],
+        Xj = [],
+        rj = [];
+      return ss = class extends Us {
+        constructor(ss, ds) {
+          super(ss, ds, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), this.luminance = (0, fs.l)(this, Ts, 1), this.turbidity = ((0, fs.l)(this, ys), (0, fs.l)(this, Zs, 10)), this.rayleigh = ((0, fs.l)(this, Cs), (0, fs.l)(this, As, 2)), this.mieCoefficient = ((0, fs.l)(this, zs), (0, fs.l)(this, as, .005)), this.mieDirectionalG = ((0, fs.l)(this, ls), (0, fs.l)(this, os, .8)), this.distance = ((0, fs.l)(this, ms), (0, fs.l)(this, Is, 500)), this.inclination = ((0, fs.l)(this, Qs), (0, fs.l)(this, ks, .49)), this.azimuth = ((0, fs.l)(this, Ps), (0, fs.l)(this, ns, .25)), this.sunPosition = ((0, fs.l)(this, Ms), (0, fs.l)(this, ts, new Ys.kK(0, 100, 0))), this.useSunPosition = ((0, fs.l)(this, hs), (0, fs.l)(this, Ds, !1)), this.cameraOffset = ((0, fs.l)(this, sj), (0, fs.l)(this, jj, Ys.kK.Zero())), this.up = ((0, fs.l)(this, dj), (0, fs.l)(this, xj, Ys.kK.Up())), this.dithering = ((0, fs.l)(this, fj), (0, fs.l)(this, Jj, !1)), this.rawHdrOutput = ((0, fs.l)(this, Bj), (0, fs.l)(this, Gj, !1)), this.cloudiness = ((0, fs.l)(this, Yj), (0, fs.l)(this, Xj, 0)), this._cameraPosition = ((0, fs.l)(this, rj), Ys.kK.Zero()), this._skyOrientation = new Ys.Quaternion
         }
         needAlphaBlending() {
           return this.alpha < 1
@@ -4312,287 +4312,287 @@ export const modules = {
         getAlphaTestTexture() {
           return null
         }
-        isReadyForSubMesh(RI, sI) {
-          const WI = sI._drawWrapper;
-          if (this.isFrozen && WI.effect && WI._wasPreviouslyReady) return !0;
-          sI.materialDefines || (sI.materialDefines = new wI);
-          const QI = sI.materialDefines,
-            TI = this.rU();
-          if (this._isReadyForSubMesh(sI)) return !0;
-          if ((0, XI.cb)(RI, TI, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, !1, QI, void 0, void 0, void 0, this._isVertexOutputInvariant), (0, XI.T)(RI, QI, !0, !1), QI.IMAGEPROCESSINGPOSTPROCESS !== TI.imageProcessingConfiguration.applyByPostProcess && QI.markAsMiscDirty(), QI.DITHER !== this.dithering && QI.markAsMiscDirty(), QI.SKY_RAW_HDR_OUTPUT !== this.rawHdrOutput && QI.markAsMiscDirty(), QI.isDirty) {
-            QI.markAsProcessed(), TI.resetCachedMaterial();
-            const RI = new JI.d;
-            QI.FOG && RI.addFallback(1, "FOG"), QI.IMAGEPROCESSINGPOSTPROCESS = TI.imageProcessingConfiguration.applyByPostProcess, QI.DITHER = this.dithering, QI.SKY_RAW_HDR_OUTPUT = this.rawHdrOutput;
-            const WI = [lI.g.PositionKind];
-            QI.VERTEXCOLOR && WI.push(lI.g.ColorKind);
-            const eI = "sky",
-              gI = ["world", "viewProjection", "view", "vFogInfos", "vFogColor", "logarithmicDepthConstant", "pointSize", "luminance", "turbidity", "rayleigh", "mieCoefficient", "mieDirectionalG", "sunPosition", "cameraPosition", "cameraOffset", "up", "cloudiness", "maxColorValue"];
-            (0, qI.d)(gI);
-            const MI = QI.toString();
-            sI.setEffect(TI.iJ().createEffect(eI, {
-              attributes: WI,
-              uniformsNames: gI,
+        isReadyForSubMesh(ds, xs) {
+          const fs = xs._drawWrapper;
+          if (this.isFrozen && fs.effect && fs._wasPreviouslyReady) return !0;
+          xs.materialDefines || (xs.materialDefines = new is);
+          const Bs = xs.materialDefines,
+            Gs = this.x_();
+          if (this._isReadyForSubMesh(xs)) return !0;
+          if ((0, Fs.mb)(ds, Gs, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, !1, Bs, void 0, void 0, void 0, this._isVertexOutputInvariant), (0, Fs.Z)(ds, Bs, !0, !1), Bs.IMAGEPROCESSINGPOSTPROCESS !== Gs.imageProcessingConfiguration.applyByPostProcess && Bs.markAsMiscDirty(), Bs.DITHER !== this.dithering && Bs.markAsMiscDirty(), Bs.SKY_RAW_HDR_OUTPUT !== this.rawHdrOutput && Bs.markAsMiscDirty(), Bs.isDirty) {
+            Bs.markAsProcessed(), Gs.resetCachedMaterial();
+            const ds = new Ls.c;
+            Bs.FOG && ds.addFallback(1, "FOG"), Bs.IMAGEPROCESSINGPOSTPROCESS = Gs.imageProcessingConfiguration.applyByPostProcess, Bs.DITHER = this.dithering, Bs.SKY_RAW_HDR_OUTPUT = this.rawHdrOutput;
+            const fs = [qs.f.PositionKind];
+            Bs.VERTEXCOLOR && fs.push(qs.f.ColorKind);
+            const Ys = "sky",
+              Xs = ["world", "viewProjection", "view", "vFogInfos", "vFogColor", "logarithmicDepthConstant", "pointSize", "luminance", "turbidity", "rayleigh", "mieCoefficient", "mieDirectionalG", "sunPosition", "cameraPosition", "cameraOffset", "up", "cloudiness", "maxColorValue"];
+            (0, Vs.e)(Xs);
+            const rs = Bs.toString();
+            xs.setEffect(Gs.IK().createEffect(Ys, {
+              attributes: fs,
+              uniformsNames: Xs,
               uniformBuffersNames: [],
               samplers: [],
-              defines: MI,
-              fallbacks: RI,
+              defines: rs,
+              fallbacks: ds,
               onCompiled: this.onCompiled,
               onError: this.onError,
               shaderLanguage: this._shaderLanguage,
-              extraInitializationsAsync: II._ShaderLoader.getLoadCallback(this._shaderLanguage)
-            }, TI.iJ()), QI, this._materialContext)
+              extraInitializationsAsync: ss._ShaderLoader.getLoadCallback(this._shaderLanguage)
+            }, Gs.IK()), Bs, this._materialContext)
           }
-          return !(!sI.effect || !sI.effect.isReady()) && (QI._renderId = TI.getRenderId(), WI._wasPreviouslyReady = !0, !0)
+          return !(!xs.effect || !xs.effect.isReady()) && (Bs._renderId = Gs.getRenderId(), fs._wasPreviouslyReady = !0, !0)
         }
-        bindForSubMesh(II, RI, sI) {
-          const WI = this.rU(),
-            QI = sI.materialDefines;
-          if (!QI) return;
-          const TI = sI.effect;
-          if (!TI) return;
-          this._activeEffect = TI, this.bindOnlyWorldMatrix(II), this._activeEffect.setMatrix("viewProjection", WI.getTransformMatrix()), this._mustRebind(WI, TI, sI) && ((0, qI.h)(TI, this, WI), this.pointsCloud && this._activeEffect.setFloat("pointSize", this.pointSize), this._useLogarithmicDepth && (0, XI.p)(QI, TI, WI)), WI.fogEnabled && RI.applyFog && WI.fogMode !== AI.c.FOGMODE_NONE && this._activeEffect.setMatrix("view", WI.getViewMatrix()), (0, XI.g)(WI, RI, this._activeEffect, this.rawHdrOutput);
-          const gI = WI.activeCamera;
-          if (gI) {
-            const II = gI.getWorldMatrix();
-            this._cameraPosition.x = II.m[12], this._cameraPosition.y = II.m[13], this._cameraPosition.z = II.m[14], this._activeEffect.setVector3("cameraPosition", eI.TmpVectors.VJ[0].VV(this._cameraPosition).MOI(WI.floatingOriginOffset))
+        bindForSubMesh(ss, ds, xs) {
+          const fs = this.x_(),
+            Bs = xs.materialDefines;
+          if (!Bs) return;
+          const Gs = xs.effect;
+          if (!Gs) return;
+          this._activeEffect = Gs, this.bindOnlyWorldMatrix(ss), this._activeEffect.setMatrix("viewProjection", fs.getTransformMatrix()), this._mustRebind(fs, Gs, xs) && ((0, Vs.f)(Gs, this, fs), this.pointsCloud && this._activeEffect.setFloat("pointSize", this.pointSize), this._useLogarithmicDepth && (0, Fs.z)(Bs, Gs, fs)), fs.fogEnabled && ds.applyFog && fs.fogMode !== Ns.d.FOGMODE_NONE && this._activeEffect.setMatrix("view", fs.getViewMatrix()), (0, Fs.l)(fs, ds, this._activeEffect, this.rawHdrOutput);
+          const Xs = fs.activeCamera;
+          if (Xs) {
+            const ss = Xs.getWorldMatrix();
+            this._cameraPosition.x = ss.m[12], this._cameraPosition.y = ss.m[13], this._cameraPosition.z = ss.m[14], this._activeEffect.setVector3("cameraPosition", Ys.TmpVectors.kK[0].Xk(this._cameraPosition).yrs(fs.floatingOriginOffset))
           }
           if (this._activeEffect.setVector3("cameraOffset", this.cameraOffset), this._activeEffect.setVector3("up", this.up), (this.rawHdrOutput || this.luminance > 0) && this._activeEffect.setFloat("luminance", this.luminance), this._activeEffect.setFloat("turbidity", this.turbidity), this._activeEffect.setFloat("rayleigh", this.rayleigh), this._activeEffect.setFloat("mieCoefficient", this.mieCoefficient), this._activeEffect.setFloat("mieDirectionalG", this.mieDirectionalG), this._activeEffect.setFloat("cloudiness", this.cloudiness), this.rawHdrOutput) {
-            const II = WI.iJ()._currentRenderTarget;
-            this._activeEffect.setFloat("maxColorValue", EI(II?.texture?.type))
+            const ss = fs.IK()._currentRenderTarget;
+            this._activeEffect.setFloat("maxColorValue", Os(ss?.texture?.type))
           }
           if (!this.useSunPosition) {
-            const II = Math.PI * (this.inclination - .5),
-              RI = 2 * Math.PI * (this.azimuth - .5);
-            this.sunPosition.x = this.distance * Math.cos(RI) * Math.cos(II), this.sunPosition.y = this.distance * Math.sin(-II), this.sunPosition.z = this.distance * Math.sin(RI) * Math.cos(II), eI.Quaternion.FromUnitVectorsToRef(eI.VJ.UpReadOnly, this.up, this._skyOrientation), this.sunPosition.rotateByQuaternionToRef(this._skyOrientation, this.sunPosition)
+            const ss = Math.PI * (this.inclination - .5),
+              ds = 2 * Math.PI * (this.azimuth - .5);
+            this.sunPosition.x = this.distance * Math.cos(ds) * Math.cos(ss), this.sunPosition.y = this.distance * Math.sin(-ss), this.sunPosition.z = this.distance * Math.sin(ds) * Math.cos(ss), Ys.Quaternion.FromUnitVectorsToRef(Ys.kK.UpReadOnly, this.up, this._skyOrientation), this.sunPosition.rotateByQuaternionToRef(this._skyOrientation, this.sunPosition)
           }
-          this._activeEffect.setVector3("sunPosition", this.sunPosition), this._afterBind(RI, this._activeEffect, sI)
+          this._activeEffect.setVector3("sunPosition", this.sunPosition), this._afterBind(ds, this._activeEffect, xs)
         }
         getAnimatables() {
           return []
         }
-        dispose(II) {
-          super.dispose(II)
+        dispose(ss) {
+          super.dispose(ss)
         }
-        clone(RI) {
-          return TI.c.Clone((() => new II(RI, this.rU())), this)
+        clone(ds) {
+          return Gs.b.Clone((() => new ss(ds, this.x_())), this)
         }
         serialize() {
-          const II = super.serialize();
-          return II.customType = "BABYLON.SkyMaterial", II
+          const ss = super.serialize();
+          return ss.customType = "BABYLON.SkyMaterial", ss
         }
         getClassName() {
           return "SkyMaterial"
         }
-        static Parse(RI, sI, WI) {
-          return TI.c.Parse((() => new II(RI.name, sI)), RI, sI, WI)
+        static Parse(ds, xs, fs) {
+          return Gs.b.Parse((() => new ss(ds.name, xs)), ds, xs, fs)
         }
       }, (() => {
-        const sI = "function" === typeof Symbol && Symbol.metadata ? Object.create(nI[Symbol.metadata] ?? null) : void 0;
-        RI = [(0, QI.D)()], gI = [(0, QI.D)()], OI = [(0, QI.D)()], cI = [(0, QI.D)()], kI = [(0, QI.D)()], bI = [(0, QI.D)()], xI = [(0, QI.D)()], SI = [(0, QI.D)()], HI = [(0, QI.z)()], pI = [(0, QI.D)()], vI = [(0, QI.z)()], KI = [(0, QI.z)()], rI = [(0, QI.D)()], dI = [(0, QI.D)()], jI = [(0, QI.D)()], (0, WI.k)(null, null, RI, {
+        const xs = "function" === typeof Symbol && Symbol.metadata ? Object.create(Us[Symbol.metadata] ?? null) : void 0;
+        ds = [(0, Bs.I)()], Xs = [(0, Bs.I)()], Es = [(0, Bs.I)()], Ks = [(0, Bs.I)()], ps = [(0, Bs.I)()], us = [(0, Bs.I)()], gs = [(0, Bs.I)()], es = [(0, Bs.I)()], Rs = [(0, Bs.H)()], Ss = [(0, Bs.I)()], bs = [(0, Bs.H)()], Ws = [(0, Bs.H)()], cs = [(0, Bs.I)()], Hs = [(0, Bs.I)()], vs = [(0, Bs.I)()], (0, fs.h)(null, null, ds, {
           kind: "field",
           name: "luminance",
           static: !1,
           private: !1,
           access: {
-            has: II => "luminance" in II,
-            get: II => II.luminance,
-            set: (II, RI) => {
-              II.luminance = RI
+            has: ss => "luminance" in ss,
+            get: ss => ss.luminance,
+            set: (ss, ds) => {
+              ss.luminance = ds
             }
           },
-          metadata: sI
-        }, ZI, LI), (0, WI.k)(null, null, gI, {
+          metadata: xs
+        }, Ts, ys), (0, fs.h)(null, null, Xs, {
           kind: "field",
           name: "turbidity",
           static: !1,
           private: !1,
           access: {
-            has: II => "turbidity" in II,
-            get: II => II.turbidity,
-            set: (II, RI) => {
-              II.turbidity = RI
+            has: ss => "turbidity" in ss,
+            get: ss => ss.turbidity,
+            set: (ss, ds) => {
+              ss.turbidity = ds
             }
           },
-          metadata: sI
-        }, CI, FI), (0, WI.k)(null, null, OI, {
+          metadata: xs
+        }, Zs, Cs), (0, fs.h)(null, null, Es, {
           kind: "field",
           name: "rayleigh",
           static: !1,
           private: !1,
           access: {
-            has: II => "rayleigh" in II,
-            get: II => II.rayleigh,
-            set: (II, RI) => {
-              II.rayleigh = RI
+            has: ss => "rayleigh" in ss,
+            get: ss => ss.rayleigh,
+            set: (ss, ds) => {
+              ss.rayleigh = ds
             }
           },
-          metadata: sI
-        }, iI, mI), (0, WI.k)(null, null, cI, {
+          metadata: xs
+        }, As, zs), (0, fs.h)(null, null, Ks, {
           kind: "field",
           name: "mieCoefficient",
           static: !1,
           private: !1,
           access: {
-            has: II => "mieCoefficient" in II,
-            get: II => II.mieCoefficient,
-            set: (II, RI) => {
-              II.mieCoefficient = RI
+            has: ss => "mieCoefficient" in ss,
+            get: ss => ss.mieCoefficient,
+            set: (ss, ds) => {
+              ss.mieCoefficient = ds
             }
           },
-          metadata: sI
-        }, VI, DI), (0, WI.k)(null, null, kI, {
+          metadata: xs
+        }, as, ls), (0, fs.h)(null, null, ps, {
           kind: "field",
           name: "mieDirectionalG",
           static: !1,
           private: !1,
           access: {
-            has: II => "mieDirectionalG" in II,
-            get: II => II.mieDirectionalG,
-            set: (II, RI) => {
-              II.mieDirectionalG = RI
+            has: ss => "mieDirectionalG" in ss,
+            get: ss => ss.mieDirectionalG,
+            set: (ss, ds) => {
+              ss.mieDirectionalG = ds
             }
           },
-          metadata: sI
-        }, BI, tI), (0, WI.k)(null, null, bI, {
+          metadata: xs
+        }, os, ms), (0, fs.h)(null, null, us, {
           kind: "field",
           name: "distance",
           static: !1,
           private: !1,
           access: {
-            has: II => "distance" in II,
-            get: II => II.distance,
-            set: (II, RI) => {
-              II.distance = RI
+            has: ss => "distance" in ss,
+            get: ss => ss.distance,
+            set: (ss, ds) => {
+              ss.distance = ds
             }
           },
-          metadata: sI
-        }, fI, YI), (0, WI.k)(null, null, xI, {
+          metadata: xs
+        }, Is, Qs), (0, fs.h)(null, null, gs, {
           kind: "field",
           name: "inclination",
           static: !1,
           private: !1,
           access: {
-            has: II => "inclination" in II,
-            get: II => II.inclination,
-            set: (II, RI) => {
-              II.inclination = RI
+            has: ss => "inclination" in ss,
+            get: ss => ss.inclination,
+            set: (ss, ds) => {
+              ss.inclination = ds
             }
           },
-          metadata: sI
-        }, UI, GI), (0, WI.k)(null, null, SI, {
+          metadata: xs
+        }, ks, Ps), (0, fs.h)(null, null, es, {
           kind: "field",
           name: "azimuth",
           static: !1,
           private: !1,
           access: {
-            has: II => "azimuth" in II,
-            get: II => II.azimuth,
-            set: (II, RI) => {
-              II.azimuth = RI
+            has: ss => "azimuth" in ss,
+            get: ss => ss.azimuth,
+            set: (ss, ds) => {
+              ss.azimuth = ds
             }
           },
-          metadata: sI
-        }, uI, NI), (0, WI.k)(null, null, HI, {
+          metadata: xs
+        }, ns, Ms), (0, fs.h)(null, null, Rs, {
           kind: "field",
           name: "sunPosition",
           static: !1,
           private: !1,
           access: {
-            has: II => "sunPosition" in II,
-            get: II => II.sunPosition,
-            set: (II, RI) => {
-              II.sunPosition = RI
+            has: ss => "sunPosition" in ss,
+            get: ss => ss.sunPosition,
+            set: (ss, ds) => {
+              ss.sunPosition = ds
             }
           },
-          metadata: sI
-        }, aI, oI), (0, WI.k)(null, null, pI, {
+          metadata: xs
+        }, ts, hs), (0, fs.h)(null, null, Ss, {
           kind: "field",
           name: "useSunPosition",
           static: !1,
           private: !1,
           access: {
-            has: II => "useSunPosition" in II,
-            get: II => II.useSunPosition,
-            set: (II, RI) => {
-              II.useSunPosition = RI
+            has: ss => "useSunPosition" in ss,
+            get: ss => ss.useSunPosition,
+            set: (ss, ds) => {
+              ss.useSunPosition = ds
             }
           },
-          metadata: sI
-        }, PI, yI), (0, WI.k)(null, null, vI, {
+          metadata: xs
+        }, Ds, sj), (0, fs.h)(null, null, bs, {
           kind: "field",
           name: "cameraOffset",
           static: !1,
           private: !1,
           access: {
-            has: II => "cameraOffset" in II,
-            get: II => II.cameraOffset,
-            set: (II, RI) => {
-              II.cameraOffset = RI
+            has: ss => "cameraOffset" in ss,
+            get: ss => ss.cameraOffset,
+            set: (ss, ds) => {
+              ss.cameraOffset = ds
             }
           },
-          metadata: sI
-        }, hI, IR), (0, WI.k)(null, null, KI, {
+          metadata: xs
+        }, jj, dj), (0, fs.h)(null, null, Ws, {
           kind: "field",
           name: "up",
           static: !1,
           private: !1,
           access: {
-            has: II => "up" in II,
-            get: II => II.up,
-            set: (II, RI) => {
-              II.up = RI
+            has: ss => "up" in ss,
+            get: ss => ss.up,
+            set: (ss, ds) => {
+              ss.up = ds
             }
           },
-          metadata: sI
-        }, RR, sR), (0, WI.k)(null, null, rI, {
+          metadata: xs
+        }, xj, fj), (0, fs.h)(null, null, cs, {
           kind: "field",
           name: "dithering",
           static: !1,
           private: !1,
           access: {
-            has: II => "dithering" in II,
-            get: II => II.dithering,
-            set: (II, RI) => {
-              II.dithering = RI
+            has: ss => "dithering" in ss,
+            get: ss => ss.dithering,
+            set: (ss, ds) => {
+              ss.dithering = ds
             }
           },
-          metadata: sI
-        }, WR, QR), (0, WI.k)(null, null, dI, {
+          metadata: xs
+        }, Jj, Bj), (0, fs.h)(null, null, Hs, {
           kind: "field",
           name: "rawHdrOutput",
           static: !1,
           private: !1,
           access: {
-            has: II => "rawHdrOutput" in II,
-            get: II => II.rawHdrOutput,
-            set: (II, RI) => {
-              II.rawHdrOutput = RI
+            has: ss => "rawHdrOutput" in ss,
+            get: ss => ss.rawHdrOutput,
+            set: (ss, ds) => {
+              ss.rawHdrOutput = ds
             }
           },
-          metadata: sI
-        }, TR, eR), (0, WI.k)(null, null, jI, {
+          metadata: xs
+        }, Gj, Yj), (0, fs.h)(null, null, vs, {
           kind: "field",
           name: "cloudiness",
           static: !1,
           private: !1,
           access: {
-            has: II => "cloudiness" in II,
-            get: II => II.cloudiness,
-            set: (II, RI) => {
-              II.cloudiness = RI
+            has: ss => "cloudiness" in ss,
+            get: ss => ss.cloudiness,
+            set: (ss, ds) => {
+              ss.cloudiness = ds
             }
           },
-          metadata: sI
-        }, gR, MR), sI && Object.defineProperty(II, Symbol.metadata, {
+          metadata: xs
+        }, Xj, rj), xs && Object.defineProperty(ss, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: sI
+          value: xs
         })
-      })(), II._ShaderLoader = new zI.b((() => [sI.e(683).then((() => sI(67146))), sI.e(676).then((() => sI(67155)))]), (() => [sI.e(700).then((() => sI(67159))), sI.e(694).then((() => sI(67166)))])), II
+      })(), ss._ShaderLoader = new ws.c((() => [xs.e(683).then((() => xs(67244))), xs.e(676).then((() => xs(67251)))]), (() => [xs.e(700).then((() => xs(67253))), xs.e(694).then((() => xs(67260)))])), ss
     })();
-    (0, cI.e)("BABYLON.SkyMaterial", kI)
+    (0, Ks.e)("BABYLON.SkyMaterial", ps)
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

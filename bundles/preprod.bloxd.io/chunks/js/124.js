@@ -1,26 +1,26 @@
 export const id = 124;
 export const ids = [124];
 export const modules = {
-  6525: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      default: () => bI
+  6683: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      default: () => us
     });
-    var WI = sI(1934),
-      QI = sI(73),
-      TI = sI(1468),
-      eI = sI(1388),
-      gI = sI(1379),
-      MI = sI(2648),
-      OI = sI(1918),
-      lI = sI(1845),
-      AI = sI(1374),
-      cI = sI(30),
-      zI = sI(1829),
-      JI = sI(1747),
-      qI = sI(4148),
-      XI = sI(1954),
-      wI = sI(1575);
-    const EI = [{
+    var fs = xs(1861),
+      Bs = xs(66),
+      Gs = xs(1418),
+      Ys = xs(1331),
+      Xs = xs(1325),
+      rs = xs(2583),
+      Es = xs(1852),
+      qs = xs(1787),
+      Ns = xs(1318),
+      Ks = xs(16),
+      ws = xs(1774),
+      Ls = xs(1676),
+      Vs = xs(4121),
+      Fs = xs(1877),
+      is = xs(1518);
+    const Os = [{
         id: "myGames",
         icon: "joystick",
         title: "studio:myGames"
@@ -33,77 +33,77 @@ export const modules = {
         icon: "file-lines",
         title: "general:docs"
       }],
-      kI = {
+      ps = {
         myGames: "/studio",
         leaderboard: "/studio/leaderboard",
         docs: "/studio/docs"
       };
 
-    function bI() {
+    function us() {
       const {
-        t: II
-      } = (0, TI.H)(), RI = (0, OI.useNavigatePreserveSearch)(), sI = (0, WI.w)(), {
-        isUserContextUpdating: bI
-      } = (0, eI.b)(), xI = (0, MI.e)("studio"), SI = (0, gI.g)(), HI = (pI = sI.pathname).startsWith(XI.u) ? null : pI.startsWith(kI.docs) ? "docs" : pI.startsWith(kI.leaderboard) ? "leaderboard" : "myGames";
-      var pI;
-      const vI = function(II) {
-        return II.startsWith(XI.u) ? {
+        t: ss
+      } = (0, Gs.I)(), ds = (0, Es.useNavigatePreserveSearch)(), xs = (0, fs.v)(), {
+        isUserContextUpdating: us
+      } = (0, Ys.d)(), gs = (0, rs.c)("studio"), es = (0, Xs.i)(), Rs = (Ss = xs.pathname).startsWith(Fs.r) ? null : Ss.startsWith(ps.docs) ? "docs" : Ss.startsWith(ps.leaderboard) ? "leaderboard" : "myGames";
+      var Ss;
+      const bs = function(ss) {
+        return ss.startsWith(Fs.r) ? {
           title: "studio:backToStudio",
           icon: "arrow-left",
-          to: kI.myGames
+          to: ps.myGames
         } : {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         }
-      }(sI.pathname);
-      return (0, QI.useEffect)((() => {
-        cI.b.set({
+      }(xs.pathname);
+      return (0, Bs.useEffect)((() => {
+        Ks.c.set({
           gameState: "studio",
           openEverythingMenuName: null
         })
-      }), []), (0, wI.jsxs)("div", {
+      }), []), (0, is.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [xI && (0, wI.jsx)("aside", {
+        children: [gs && (0, is.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, wI.jsx)(qI.c, {})
-        }), (0, wI.jsxs)("div", {
+          children: (0, is.jsx)(Vs.b, {})
+        }), (0, is.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, wI.jsxs)("div", {
+          children: [(0, is.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, wI.jsx)(AI.b, {
+            children: [(0, is.jsx)(Ns.d, {
               show: !0,
-              socialBarIsDocked: xI
-            }), (0, wI.jsxs)("nav", {
+              socialBarIsDocked: gs
+            }), (0, is.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, wI.jsx)(zI.c, {
-                icon: vI.icon,
+              children: [(0, is.jsx)(ws.d, {
+                icon: bs.icon,
                 onClick: () => {
-                  RI(vI.to)
+                  ds(bs.to)
                 },
-                children: II(vI.title)
-              }), (0, wI.jsx)("div", {
+                children: ss(bs.title)
+              }), (0, is.jsx)("div", {
                 className: "StudioNavTabs",
-                children: EI.map((sI => (0, wI.jsxs)(zI.V, {
-                  active: HI === sI.id,
-                  href: kI[sI.id],
+                children: Os.map((xs => (0, is.jsxs)(ws.Z, {
+                  active: Rs === xs.id,
+                  href: ps[xs.id],
                   onClick: () => {
-                    RI(kI[sI.id])
+                    ds(ps[xs.id])
                   },
-                  children: [(0, wI.jsx)(JI.b, {
-                    name: sI.icon
-                  }), !SI && II(sI.title)]
-                }, sI.id)))
+                  children: [(0, is.jsx)(Ls.e, {
+                    name: xs.icon
+                  }), !es && ss(xs.title)]
+                }, xs.id)))
               })]
             })]
-          }), (0, wI.jsxs)("main", {
+          }), (0, is.jsxs)("main", {
             className: "StudioBottom",
-            children: [bI && (0, wI.jsx)("div", {
+            children: [us && (0, is.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, wI.jsx)(lI.b, {})
-            }), !bI && (0, wI.jsx)("div", {
+              children: (0, is.jsx)(qs.d, {})
+            }), !us && (0, is.jsx)("div", {
               className: "StudioContent",
-              children: (0, wI.jsx)(WI.i, {})
+              children: (0, is.jsx)(fs.h, {})
             })]
           })]
         })]
@@ -112,4 +112,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

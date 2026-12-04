@@ -1,56 +1,56 @@
 export const id = 168;
 export const ids = [168];
 export const modules = {
-  8488: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      BloxdMsnAccountSdk: () => AI,
-      MsnSdkAdaptor: () => qI
+  8498: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      BloxdMsnAccountSdk: () => Ns,
+      MsnSdkAdaptor: () => Vs
     });
-    var WI = sI(1678),
-      QI = sI(1448),
-      TI = sI(5450),
-      eI = sI(744),
-      gI = sI(2181);
-    const MI = "https://assets.msn.com/staticsb/statics/latest/msstart-games-sdk/msstart-v1.0.0-rc.23.min.js";
-    let OI = null;
+    var fs = xs(1613),
+      Bs = xs(1403),
+      Gs = xs(5372),
+      Ys = xs(744),
+      Xs = xs(2087);
+    const rs = "https://assets.msn.com/staticsb/statics/latest/msstart-games-sdk/msstart-v1.0.0-rc.23.min.js";
+    let Es = null;
 
-    function lI() {
-      return OI ??= async function() {
-        await (0, QI.b)(MI, {}, !1);
-        for (let II = 0; II < 50 && !window.$msstart; II++) await (0, eI.V)(100)
-      }(), OI
+    function qs() {
+      return Es ??= async function() {
+        await (0, Bs.d)(rs, {}, !1);
+        for (let ss = 0; ss < 50 && !window.$msstart; ss++) await (0, Ys.Z)(100)
+      }(), Es
     }
-    class AI {
+    class Ns {
       constructor() {}
       static async setup() {
-        if (null !== (0, gI.b)()) return new AI;
+        if (null !== (0, Xs.c)()) return new Ns;
         try {
-          await Promise.race([lI(), (0, eI.V)(1e4).then((() => {
+          await Promise.race([qs(), (0, Ys.Z)(1e4).then((() => {
             throw new Error("Not loaded after 10000ms")
           }))])
-        } catch (II) {
-          return console.error("MSN Play SDK failed to load, so MSN Play accounts are unavailable:", II), null
+        } catch (ss) {
+          return console.error("MSN Play SDK failed to load, so MSN Play accounts are unavailable:", ss), null
         }
-        return window.$msstart ? new AI : (console.error("MSN Play SDK script loaded but window.$msstart is missing, so MSN Play accounts are unavailable"), null)
+        return window.$msstart ? new Ns : (console.error("MSN Play SDK script loaded but window.$msstart is missing, so MSN Play accounts are unavailable"), null)
       }
       async getSignedInUser() {
-        const II = (0, gI.b)();
-        if (null !== II) return II;
+        const ss = (0, Xs.c)();
+        if (null !== ss) return ss;
         try {
-          return await Promise.race([window.$msstart.getSignedInUserAsync(), (0, eI.V)(1e4).then((() => {
+          return await Promise.race([window.$msstart.getSignedInUserAsync(), (0, Ys.Z)(1e4).then((() => {
             throw new Error("No answer after 10000ms")
           }))])
-        } catch (RI) {
-          return "USER_NOT_CONSENTED" !== (null === RI || void 0 === RI ? void 0 : RI.code) && console.error("Failed to get the signed-in MSN Play player:", RI), null
+        } catch (ds) {
+          return "USER_NOT_CONSENTED" !== (null === ds || void 0 === ds ? void 0 : ds.code) && console.error("Failed to get the signed-in MSN Play player:", ds), null
         }
       }
       async signIn() {
-        var II;
-        return null !== (II = (0, gI.b)()) && void 0 !== II ? II : await window.$msstart.signInAsync()
+        var ss;
+        return null !== (ss = (0, Xs.c)()) && void 0 !== ss ? ss : await window.$msstart.signInAsync()
       }
     }
-    const cI = 20,
-      zI = {
+    const Ks = 20,
+      ws = {
         top: [{
           width: 970,
           height: 250
@@ -88,7 +88,7 @@ export const modules = {
           height: 50
         }]
       },
-      JI = {
+      Ls = {
         leaderboard: {
           1: ["right", "left"],
           5: ["top", "left"]
@@ -100,115 +100,115 @@ export const modules = {
           2: []
         }
       };
-    class qI extends WI.b {
+    class Vs extends fs.c {
       constructor() {
         super(), this.name = "msn", this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
       }
       static async setup() {
-        return await lI(), new qI
+        return await qs(), new Vs
       }
-      playVideoAd(II, RI) {
-        this.playVideoOrRewarded("video", II, II)
+      playVideoAd(ss, ds) {
+        this.playVideoOrRewarded("video", ss, ss)
       }
-      playRewarded(II, RI) {
-        this.playVideoOrRewarded("rewarded", II, RI)
+      playRewarded(ss, ds) {
+        this.playVideoOrRewarded("rewarded", ss, ds)
       }
-      canShowBloxdAd(II) {
-        for (const RI in JI)
-          if (II.adId in JI[RI]) return !1;
+      canShowBloxdAd(ss) {
+        for (const ds in Ls)
+          if (ss.adId in Ls[ds]) return !1;
         return !0
       }
-      async renderBanner(II) {
-        if (null !== this.currentlyShowingBannerPlacement) return void console.log(`AD ${(0,TI.b)(II)}: msn placement is already showing so not requesting`);
-        const RI = JI[II.adType][II.adId];
-        if ((0, eI.L)(RI)) return void console.warn(`AD ${(0,TI.b)(II)}: no msn placement is configured for this bloxd placement so not showing any ad`);
-        const sI = [];
-        for (const WI of RI)
-          for (const II of zI[WI])
-            if (II.width <= window.innerWidth - 40 && II.height <= window.innerHeight - 40) {
-              const RI = {
-                placement: WI,
-                width: II.width,
-                height: II.height
+      async renderBanner(ss) {
+        if (null !== this.currentlyShowingBannerPlacement) return void console.log(`AD ${(0,Gs.e)(ss)}: msn placement is already showing so not requesting`);
+        const ds = Ls[ss.adType][ss.adId];
+        if ((0, Ys.P)(ds)) return void console.warn(`AD ${(0,Gs.e)(ss)}: no msn placement is configured for this bloxd placement so not showing any ad`);
+        const xs = [];
+        for (const fs of ds)
+          for (const ss of ws[fs])
+            if (ss.width <= window.innerWidth - 40 && ss.height <= window.innerHeight - 40) {
+              const ds = {
+                placement: fs,
+                width: ss.width,
+                height: ss.height
               };
-              if (!sI.some((II => wI(RI, II)))) {
-                sI.push(RI);
+              if (!xs.some((ss => is(ds, ss)))) {
+                xs.push(ds);
                 break
               }
-            } if (sI.length > 0) {
-          console.log(`AD ${(0,TI.b)(II)}: Attempting to show msn units: `, sI);
-          const RI = sI.map((II => `${II.placement}:${II.width}x${II.height}`));
+            } if (xs.length > 0) {
+          console.log(`AD ${(0,Gs.e)(ss)}: Attempting to show msn units: `, xs);
+          const ds = xs.map((ss => `${ss.placement}:${ss.width}x${ss.height}`));
           this.currentlyShowingBannerPlacement = {
-            placementId: (0, TI.b)(II),
-            renderPromise: window.$msstart.showDisplayAdsAsync(RI).then((() => {
-              console.log(`AD ${(0,TI.b)(II)}: Successfully request msn banner ad`)
-            })).catch((RI => {
-              console.log(`AD ${(0,TI.b)(II)}: Error while requesting msn banner ad`, RI)
+            placementId: (0, Gs.e)(ss),
+            renderPromise: window.$msstart.showDisplayAdsAsync(ds).then((() => {
+              console.log(`AD ${(0,Gs.e)(ss)}: Successfully request msn banner ad`)
+            })).catch((ds => {
+              console.log(`AD ${(0,Gs.e)(ss)}: Error while requesting msn banner ad`, ds)
             }))
           }
-        } else console.warn(`AD ${(0,TI.b)(II)}: couldn't find an msn unit that fit screen size`)
+        } else console.warn(`AD ${(0,Gs.e)(ss)}: couldn't find an msn unit that fit screen size`)
       }
-      async clearBanner(II) {
-        null !== this.currentlyShowingBannerPlacement && (0, TI.b)(II) === this.currentlyShowingBannerPlacement.placementId && (console.log(`AD ${(0,TI.b)(II)}: Attempting to clear msn banner ads for banner`, II), await this.clearAllBannerAds())
+      async clearBanner(ss) {
+        null !== this.currentlyShowingBannerPlacement && (0, Gs.e)(ss) === this.currentlyShowingBannerPlacement.placementId && (console.log(`AD ${(0,Gs.e)(ss)}: Attempting to clear msn banner ads for banner`, ss), await this.clearAllBannerAds())
       }
       async clearAllBannerAds() {
         try {
           if (this.isCurrentlyClearingAllBanners) return;
           this.isCurrentlyClearingAllBanners = !0, null !== this.currentlyShowingBannerPlacement && await this.currentlyShowingBannerPlacement.renderPromise, await window.$msstart.hideDisplayAdsAsync(), console.log("AD: Successfully cleared all msn banner ads")
-        } catch (II) {
-          console.log("AD: Error while clearing all msn banner ads", II)
+        } catch (ss) {
+          console.log("AD: Error while clearing all msn banner ads", ss)
         } finally {
           this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
         }
       }
-      playVideoOrRewarded(II, RI, sI) {
-        const WI = RI => {
-          console.error(`AD: Error while playing MSN ${II} ad: `, RI), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), sI()
+      playVideoOrRewarded(ss, ds, xs) {
+        const fs = ds => {
+          console.error(`AD: Error while playing MSN ${ss} ad: `, ds), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), xs()
         };
         if (window.$msstart) {
-          console.log(`AD: Attempting to play MSN ${II} ad`), document.getElementById("GenericVideoWrapper").style.display = "flex";
-          const sI = async () => {
+          console.log(`AD: Attempting to play MSN ${ss} ad`), document.getElementById("GenericVideoWrapper").style.display = "flex";
+          const xs = async () => {
             try {
-              const sI = await window.$msstart.loadAdsAsync("rewarded" === II),
-                WI = await window.$msstart.showAdsAsync(sI.instanceId);
-              this.clearAllBannerAds(), await WI.showAdsCompletedAsync, console.log(`AD: Successfully finished MSN ${II} ad`), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), RI()
-            } catch (sI) {
-              WI(sI)
+              const xs = await window.$msstart.loadAdsAsync("rewarded" === ss),
+                fs = await window.$msstart.showAdsAsync(xs.instanceId);
+              this.clearAllBannerAds(), await fs.showAdsCompletedAsync, console.log(`AD: Successfully finished MSN ${ss} ad`), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), ds()
+            } catch (xs) {
+              fs(xs)
             }
           };
           window.adStartSoPause(null, {
             preventMovement: !0
-          }), sI()
-        } else WI(`AD: Can't play MSN ${II} ad because sdk is not loaded`)
+          }), xs()
+        } else fs(`AD: Can't play MSN ${ss} ad because sdk is not loaded`)
       }
     }
 
-    function XI(II) {
-      let RI, sI;
-      switch (II.placement) {
+    function Fs(ss) {
+      let ds, xs;
+      switch (ss.placement) {
         case "top":
-          RI = (window.innerWidth - II.width) / 2, sI = cI;
+          ds = (window.innerWidth - ss.width) / 2, xs = Ks;
           break;
         case "right":
-          RI = window.innerWidth - II.width - cI, sI = window.innerHeight / 2 - II.height / 2 - 10;
+          ds = window.innerWidth - ss.width - Ks, xs = window.innerHeight / 2 - ss.height / 2 - 10;
           break;
         case "left":
-          RI = cI, sI = window.innerHeight / 2 - II.height / 2 - 10
+          ds = Ks, xs = window.innerHeight / 2 - ss.height / 2 - 10
       }
       return {
-        x1: RI,
-        y1: sI,
-        x2: RI + II.width,
-        y2: sI + II.height
+        x1: ds,
+        y1: xs,
+        x2: ds + ss.width,
+        y2: xs + ss.height
       }
     }
 
-    function wI(II, RI) {
-      const sI = XI(II),
-        WI = XI(RI);
-      return !(sI.x2 <= WI.x1 || WI.x2 <= sI.x1 || sI.y2 <= WI.y1 || WI.y2 <= sI.y1)
+    function is(ss, ds) {
+      const xs = Fs(ss),
+        fs = Fs(ds);
+      return !(xs.x2 <= fs.x1 || fs.x2 <= xs.x1 || xs.y2 <= fs.y1 || fs.y2 <= xs.y1)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,405 +1,407 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  39761: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => XI,
-      d: () => wI,
-      h: () => cI,
-      j: () => AI
+  39810: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Fs,
+      h: () => is,
+      j: () => Ks,
+      m: () => Ns
     });
-    var WI = sI(36594),
-      QI = sI(3878),
-      TI = sI(3880),
-      eI = sI(10712),
-      gI = sI(1825),
-      MI = sI(73),
-      OI = sI(95),
-      lI = sI(1575);
+    var fs = xs(36659),
+      Bs = xs(3872),
+      Gs = xs(3875),
+      Ys = xs(10785),
+      Xs = xs(1765),
+      rs = xs(66),
+      Es = xs(88),
+      qs = xs(1518);
 
-    function AI() {
-      var II;
-      return (0, gI.i)(QI.f, (0, QI.z)()), (0, lI.jsx)(lI.Fragment, {
-        children: null === (II = (0, QI.z)()) || void 0 === II ? void 0 : II.content
+    function Ns() {
+      var ss;
+      return (0, Xs.f)(Bs.i, (0, Bs.A)()), (0, qs.jsx)(qs.Fragment, {
+        children: null === (ss = (0, Bs.A)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function cI(II) {
-      var RI;
+    function Ks(ss) {
+      var ds;
       let {
-        show: sI
-      } = II;
-      (0, gI.i)(QI.f, (0, QI.z)());
-      const OI = null === (RI = (0, QI.z)()) || void 0 === RI ? void 0 : RI.menu;
-      return (0, MI.useEffect)((() => {
-        var II;
-        sI || (null === OI || void 0 === OI || null === (II = OI.onClose) || void 0 === II || II.call(OI), (0, TI.p)())
-      }), [sI, OI]), (0, MI.useEffect)((() => sI ? (0, eI.f)(TI.y, TI.h) : void 0), [sI]), (0, lI.jsx)(WI.b, {
-        showing: sI,
+        show: xs
+      } = ss;
+      (0, Xs.f)(Bs.i, (0, Bs.A)());
+      const Es = null === (ds = (0, Bs.A)()) || void 0 === ds ? void 0 : ds.menu;
+      return (0, rs.useEffect)((() => {
+        var ss;
+        xs || (null === Es || void 0 === Es || null === (ss = Es.onClose) || void 0 === ss || ss.call(Es), (0, Gs.r)())
+      }), [xs, Es]), (0, rs.useEffect)((() => xs ? (0, Ys.i)(Gs.A, Gs.f) : void 0), [xs]), (0, qs.jsx)(fs.e, {
+        showing: xs,
         globallyUniqueKey: "clientGameMenu",
-        children: null === OI || void 0 === OI ? void 0 : OI.content
+        children: null === Es || void 0 === Es ? void 0 : Es.content
       })
     }
-    const zI = new Map,
-      JI = new Set;
+    const ws = new Map,
+      Ls = new Set;
 
-    function qI(II, RI) {
-      RI ? zI.set(II, RI) : zI.delete(II);
-      for (const sI of JI) sI()
+    function Vs(ss, ds) {
+      ds ? ws.set(ss, ds) : ws.delete(ss);
+      for (const xs of Ls) xs()
     }
 
-    function XI(II) {
+    function Fs(ss) {
       let {
-        placement: RI = "bottom"
-      } = II;
-      const sI = (0, MI.useRef)(null);
-      return (0, MI.useLayoutEffect)((() => {
-        const II = sI.current;
-        return qI(RI, II), () => {
-          zI.get(RI) === II && qI(RI, null)
+        placement: ds = "bottom"
+      } = ss;
+      const xs = (0, rs.useRef)(null);
+      return (0, rs.useLayoutEffect)((() => {
+        const ss = xs.current;
+        return Vs(ds, ss), () => {
+          ws.get(ds) === ss && Vs(ds, null)
         }
-      }), [RI]), (0, lI.jsx)("div", {
-        ref: sI,
-        id: `clientGameHud-${RI}`,
+      }), [ds]), (0, qs.jsx)("div", {
+        ref: xs,
+        id: `clientGameHud-${ds}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function wI(II) {
+    function is(ss) {
       let {
-        children: RI,
-        placement: sI = "bottom"
-      } = II;
-      const [WI, QI] = (0, MI.useState)((() => {
-        var II;
-        return null !== (II = zI.get(sI)) && void 0 !== II ? II : null
+        children: ds,
+        placement: xs = "bottom"
+      } = ss;
+      const [fs, Bs] = (0, rs.useState)((() => {
+        var ss;
+        return null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null
       }));
-      return (0, MI.useEffect)((() => {
-        const II = () => {
-          var II;
-          QI(null !== (II = zI.get(sI)) && void 0 !== II ? II : null)
+      return (0, rs.useEffect)((() => {
+        const ss = () => {
+          var ss;
+          Bs(null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null)
         };
-        return JI.add(II), II(), () => {
-          JI.delete(II)
+        return Ls.add(ss), ss(), () => {
+          Ls.delete(ss)
         }
-      }), [sI]), WI ? (0, OI.createPortal)(RI, WI) : null
+      }), [xs]), fs ? (0, Es.createPortal)(ds, fs) : null
     }
   },
-  39766: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => HI,
-      f: () => wI,
-      g: () => xI
+  39815: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ss,
+      g: () => Os,
+      j: () => es
     });
-    const WI = !0;
-    var QI = sI(329),
-      TI = sI(1692),
-      eI = (sI(2473), sI(2452), sI(1650)),
-      gI = sI(1825),
-      MI = sI(3453),
-      OI = sI(3850);
-    const lI = "postMatchShownChanged";
-    let AI, cI = !1,
-      zI = 0,
-      JI = 0;
-    const qI = 3e4;
+    const fs = !0;
+    var Bs = xs(910),
+      Gs = xs(2771),
+      Ys = xs(1630),
+      Xs = (xs(2396), xs(2367), xs(1580)),
+      rs = xs(1765),
+      Es = xs(3426),
+      qs = xs(3847);
+    const Ns = "postMatchShownChanged";
+    let Ks, ws = !1,
+      Ls = 0,
+      Vs = 0;
+    const Fs = 3e4;
 
-    function XI(II) {
-      const RI = ++zI;
-      return (0, eI.f)("post_match_screen_v1", {
-        maxAgeMs: II
-      }).catch((II => (console.warn("Couldn't read the post-match screen's live flag", II), null))).then((II => {
-        if (null !== II && RI > JI) {
-          JI = RI;
-          const sI = AI !== II;
-          AI = II, sI && TI.b.QA(lI, !II, !0)
+    function is(ss) {
+      const ds = ++Ls;
+      return (0, Xs.c)("post_match_screen_v1", {
+        maxAgeMs: ss
+      }).catch((ss => (console.warn("Couldn't read the post-match screen's live flag", ss), null))).then((ss => {
+        if (null !== ss && ds > Vs) {
+          Vs = ds;
+          const xs = Ks !== ss;
+          Ks = ss, xs && Ys.e.EE(Ns, !ss, !0)
         }
       }))
     }
 
-    function wI() {
-      WI && XI(null === EI ? qI : 0)
+    function Os() {
+      fs && is(null === ps ? Fs : 0)
     }
-    let EI = null;
+    let ps = null;
 
-    function kI(II) {
-      var RI;
-      return (null === (RI = EI) || void 0 === RI ? void 0 : RI.matchKey) !== II && (EI = {
-        matchKey: II,
-        off: AI,
+    function us(ss) {
+      var ds;
+      return (null === (ds = ps) || void 0 === ds ? void 0 : ds.matchKey) !== ss && (ps = {
+        matchKey: ss,
+        off: Ks,
         noted: !1
-      }), EI
+      }), ps
     }
 
-    function bI(II) {
-      if (cI) return !0;
-      if (!WI || "results" !== QI.b.post_match_screen_v1) return !1;
-      const RI = null === II ? AI : kI(II).off;
-      return void 0 === RI ? void 0 : !RI
+    function gs(ss) {
+      if (ws) return !0;
+      if (!fs || "results" !== Bs.d.post_match_screen_v1) return !1;
+      const ds = null === ss ? Ks : us(ss).off;
+      return void 0 === ds ? void 0 : !ds
     }
 
-    function xI() {
-      var II, RI;
-      const sI = null !== (II = null === (RI = (0, OI.f)("postMatchReport")) || void 0 === RI ? void 0 : RI.matchKey) && void 0 !== II ? II : null,
-        WI = (0, MI.c)();
-      return (0, gI.g)(lI, WI), bI(sI)
+    function es() {
+      var ss, ds;
+      const xs = null !== (ss = null === (ds = (0, qs.g)("postMatchReport")) || void 0 === ds ? void 0 : ds.matchKey) && void 0 !== ss ? ss : null,
+        fs = (0, Es.b)();
+      return (0, rs.e)(Ns, fs), gs(xs)
     }
 
-    function SI(II) {
-      II.off || (0, QI.k)("post_match_screen_v1")
+    function Rs(ss) {
+      ss.off || ((0, Bs.l)("post_match_screen_v1"), (0, Gs.i)("post_match_screen_v1", "post_match.reached"))
     }
 
-    function HI(II) {
-      if (!WI) return;
-      const RI = kI(II);
-      RI.noted || (RI.noted = !0, void 0 === RI.off ? XI(qI).then((() => {
-        var sI;
-        EI === RI && (RI.off = null !== (sI = AI) && void 0 !== sI && sI, SI(RI), TI.b.QA(lI, !0 === bI(II), !0))
-      })).catch((II => {
-        console.warn("Couldn't apply the post-match screen's live flag", II)
-      })) : SI(RI))
+    function Ss(ss) {
+      if (!fs) return;
+      const ds = us(ss);
+      ds.noted || (ds.noted = !0, void 0 === ds.off ? is(Fs).then((() => {
+        var xs;
+        ps === ds && (ds.off = null !== (xs = Ks) && void 0 !== xs && xs, Rs(ds), Ys.e.EE(Ns, !0 === gs(ss), !0))
+      })).catch((ss => {
+        console.warn("Couldn't apply the post-match screen's live flag", ss)
+      })) : Rs(ds))
     }
   },
-  6546: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => cI
+  6705: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ks
     });
-    var WI = sI(1368),
-      QI = sI.n(WI),
-      TI = sI(1747),
-      eI = sI(1845),
-      gI = sI(5471),
-      MI = sI(157),
-      OI = sI(4409),
-      lI = sI(5499),
-      AI = sI(1575);
+    var fs = xs(1311),
+      Bs = xs.n(fs),
+      Gs = xs(1676),
+      Ys = xs(1787),
+      Xs = xs(5402),
+      rs = xs(803),
+      Es = xs(4400),
+      qs = xs(5422),
+      Ns = xs(1518);
 
-    function cI(II) {
+    function Ks(ss) {
       let {
-        game: RI
-      } = II;
-      const sI = (0, MI.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        WI = (0, OI.h)(RI, sI),
-        cI = (0, gI.f)(WI),
-        zI = void 0 !== cI.blurhash;
-      return (0, AI.jsxs)("div", {
+        game: ds
+      } = ss;
+      const xs = (0, rs.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        fs = (0, Es.e)(ds, xs),
+        Ks = (0, Xs.d)(fs),
+        ws = void 0 !== Ks.blurhash;
+      return (0, Ns.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [cI.isLoading && !zI && (0, AI.jsx)(eI.b, {
+        children: [Ks.isLoading && !ws && (0, Ns.jsx)(Ys.d, {
           loaderType: "Secondary"
-        }), !cI.failed && (null !== cI.src || zI) && (0, AI.jsx)("div", {
-          className: QI()("SchematicImage", lI.f, {
-            SchematicImageFadeIn: cI.fadeIn && !zI
+        }), !Ks.failed && (null !== Ks.src || ws) && (0, Ns.jsx)("div", {
+          className: Bs()("SchematicImage", qs.m, {
+            SchematicImageFadeIn: Ks.fadeIn && !ws
           }),
-          style: (0, lI.e)(cI),
-          children: (0, AI.jsx)(lI.d, {
-            image: cI
+          style: (0, qs.i)(Ks),
+          children: (0, Ns.jsx)(qs.e, {
+            image: Ks
           })
-        }), cI.failed && (0, AI.jsx)("div", {
+        }), Ks.failed && (0, Ns.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, AI.jsx)(TI.b, {
+          children: (0, Ns.jsx)(Gs.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6555: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => gI
+  6708: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Xs
     });
-    var WI = sI(73),
-      QI = sI(1368),
-      TI = sI.n(QI),
-      eI = sI(1575);
+    var fs = xs(66),
+      Bs = xs(1311),
+      Gs = xs.n(Bs),
+      Ys = xs(1518);
 
-    function gI(II) {
+    function Xs(ss) {
       let {
-        columns: RI,
-        rows: sI,
-        getRowKey: QI,
-        renderRow: gI,
-        className: MI
-      } = II;
-      return (0, eI.jsxs)("table", {
-        className: TI()("Table", MI),
-        children: [(0, eI.jsx)("thead", {
-          children: (0, eI.jsx)("tr", {
-            children: RI.map((II => (0, eI.jsx)("th", {
-              children: II.header
-            }, II.key)))
+        columns: ds,
+        rows: xs,
+        getRowKey: Bs,
+        renderRow: Xs,
+        className: rs
+      } = ss;
+      return (0, Ys.jsxs)("table", {
+        className: Gs()("Table", rs),
+        children: [(0, Ys.jsx)("thead", {
+          children: (0, Ys.jsx)("tr", {
+            children: ds.map((ss => (0, Ys.jsx)("th", {
+              children: ss.header
+            }, ss.key)))
           })
-        }), (0, eI.jsx)("tbody", {
-          children: sI.map(((II, RI) => (0, eI.jsx)(WI.Fragment, {
-            children: gI(II, RI)
-          }, QI(II))))
+        }), (0, Ys.jsx)("tbody", {
+          children: xs.map(((ss, ds) => (0, Ys.jsx)(fs.Fragment, {
+            children: Xs(ss, ds)
+          }, Bs(ss))))
         })]
       })
     }
   },
-  39850: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => TI
+  39876: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Gs
     });
-    var WI = sI(2488),
-      QI = sI(1825);
+    var fs = xs(2421),
+      Bs = xs(1765);
 
-    function TI(II) {
-      (0, WI.b)("shotDamageToShow", II), (0, QI.g)("yourAttackHit", II), (0, QI.g)("localGunHitmarker", II), (0, QI.g)("damagedByOtherPlayer", II)
+    function Gs(ss) {
+      (0, fs.d)("shotDamageToShow", ss), (0, Bs.e)("yourAttackHit", ss), (0, Bs.e)("localGunHitmarker", ss), (0, Bs.e)("damagedByOtherPlayer", ss)
     }
   },
-  39796: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => eI,
-      g: () => QI,
-      k: () => TI
+  39838: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ys,
+      d: () => Bs,
+      f: () => Gs
     });
-    var WI = sI(73);
+    var fs = xs(66);
 
-    function QI(II) {
-      return gI(II, MI)
+    function Bs(ss) {
+      return Xs(ss, rs)
     }
 
-    function TI(II) {
-      return gI(II, OI)
+    function Gs(ss) {
+      return Xs(ss, Es)
     }
 
-    function eI(II) {
-      return `${Math.floor(II/60)}:${String(II%60).padStart(2,"0")}`
+    function Ys(ss) {
+      return `${Math.floor(ss/60)}:${String(ss%60).padStart(2,"0")}`
     }
 
-    function gI(II, RI) {
-      const [, sI] = (0, WI.useState)(null);
-      return (0, WI.useEffect)((() => {
-        if (0 === II) return;
-        const WI = window.setInterval((() => {
-          const WI = RI(II);
-          sI((RI => (null === RI || void 0 === RI ? void 0 : RI.endsAt) === II && RI.value === WI ? RI : {
-            endsAt: II,
-            value: WI
+    function Xs(ss, ds) {
+      const [, xs] = (0, fs.useState)(null);
+      return (0, fs.useEffect)((() => {
+        if (0 === ss) return;
+        const fs = window.setInterval((() => {
+          const fs = ds(ss);
+          xs((ds => (null === ds || void 0 === ds ? void 0 : ds.endsAt) === ss && ds.value === fs ? ds : {
+            endsAt: ss,
+            value: fs
           }))
         }), 250);
         return () => {
-          window.clearInterval(WI)
+          window.clearInterval(fs)
         }
-      }), [II, RI]), RI(II)
+      }), [ss, ds]), ds(ss)
     }
 
-    function MI(II) {
-      return (II - performance.now()) / 1e3
+    function rs(ss) {
+      return (ss - performance.now()) / 1e3
     }
 
-    function OI(II) {
-      return Math.max(0, Math.ceil(MI(II)))
+    function Es(ss) {
+      return Math.max(0, Math.ceil(rs(ss)))
     }
   },
-  39774: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => MI
+  39821: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => rs
     });
-    var WI = sI(1697),
-      QI = sI(30),
-      TI = sI(2488),
-      eI = sI(1672),
-      gI = sI(1918);
+    var fs = xs(133),
+      Bs = xs(16),
+      Gs = xs(2421),
+      Ys = xs(1607),
+      Xs = xs(1852);
 
-    function MI() {
-      const II = (0, gI.useNavigatePreserveSearch)(),
+    function rs() {
+      const ss = (0, Xs.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: RI
-        } = (0, TI.g)("connectedGame");
+          gameNameWithVariation: ds,
+          review: xs
+        } = (0, Gs.j)("connectedGame");
       return () => {
-        (0, eI.ab)((() => {
-          (0, QI.j)("inGameReplay"), II((0, WI.c)(RI))
+        xs ? (0, Xs.navigateToHomePage)() : (0, Ys.ib)((() => {
+          (0, Bs.l)("inGameReplay"), ss((0, fs.c)(ds))
         }), "video_start")
       }
     }
   },
-  10712: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => TI,
-      f: () => QI
+  10785: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      i: () => Bs
     });
-    let WI = null;
-    const QI = function(II) {
-        const RI = {
-          cycle: II,
+    let fs = null;
+    const Bs = function(ss) {
+        const ds = {
+          cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return WI = RI, () => {
-          WI === RI && (WI = null)
+        return fs = ds, () => {
+          fs === ds && (fs = null)
         }
       },
-      TI = () => {
-        var II;
-        return null !== (II = WI) && void 0 !== II && II.canCycle() ? WI.cycle : null
+      Gs = () => {
+        var ss;
+        return null !== (ss = fs) && void 0 !== ss && ss.canCycle() ? fs.cycle : null
       }
   },
-  39672: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => lI,
-      i: () => TI,
-      j: () => cI,
-      l: () => gI,
-      m: () => MI,
-      q: () => zI,
-      r: () => OI
+  39711: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => qs,
+      d: () => Gs,
+      e: () => Ks,
+      f: () => Xs,
+      g: () => rs,
+      i: () => ws,
+      k: () => Es
     });
-    var WI = sI(35),
-      QI = sI(1686);
-    const TI = "clientGameKillfeedChanged";
-    let eI = null;
+    var fs = xs(19),
+      Bs = xs(1621);
+    const Gs = "clientGameKillfeedChanged";
+    let Ys = null;
 
-    function gI() {
-      return (0, QI.e)() ? null : eI
+    function Xs() {
+      return (0, Bs.e)() ? null : Ys
     }
 
-    function MI() {
-      WI.m.QA(TI)
+    function rs() {
+      fs.k.EE(Gs)
     }
 
-    function OI(II) {
-      return eI = II, MI(), () => {
-        eI === II && (eI = null, MI())
+    function Es(ss) {
+      return Ys = ss, rs(), () => {
+        Ys === ss && (Ys = null, rs())
       }
     }
-    const lI = "clientGameHeldItemLabelChanged";
-    let AI = null;
+    const qs = "clientGameHeldItemLabelChanged";
+    let Ns = null;
 
-    function cI() {
-      return (0, QI.e)() ? null : AI
+    function Ks() {
+      return (0, Bs.e)() ? null : Ns
     }
 
-    function zI(II) {
-      return AI = II, WI.m.QA(lI), () => {
-        AI === II && (AI = null, WI.m.QA(lI))
+    function ws(ss) {
+      return Ns = ss, fs.k.EE(qs), () => {
+        Ns === ss && (Ns = null, fs.k.EE(qs))
       }
     }
   },
-  40078: (II, RI, sI) => {
-    function WI(II) {
-      return II.includes("Leaf Bed")
+  40110: (ss, ds, xs) => {
+    function fs(ss) {
+      return ss.includes("Leaf Bed")
     }
 
-    function QI(II) {
-      return / Bed(?: Head)?(?:\||$)/.test(II) && !WI(II)
+    function Bs(ss) {
+      return / Bed(?: Head)?(?:\||$)/.test(ss) && !fs(ss)
     }
 
-    function TI(II) {
-      return II.includes(" Strongbed")
+    function Gs(ss) {
+      return ss.includes(" Strongbed")
     }
 
-    function eI(II) {
-      return WI(II) || QI(II) || TI(II)
+    function Ys(ss) {
+      return fs(ss) || Bs(ss) || Gs(ss)
     }
-    sI.d(RI, {
-      d: () => eI,
-      g: () => WI,
-      j: () => TI,
-      m: () => QI
+    xs.d(ds, {
+      c: () => Ys,
+      e: () => fs,
+      h: () => Gs,
+      k: () => Bs
     })
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

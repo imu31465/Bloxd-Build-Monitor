@@ -1,167 +1,213 @@
 export const id = 50;
 export const ids = [50];
 export const modules = {
-  6304: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      LEAVE_POINTER_MARGIN_PX: () => eI,
-      RECHECK_MS: () => TI,
-      iframeHost: () => lI,
-      isNear: () => qI,
-      leaveCoverLine: () => cI,
-      overlaps: () => JI,
-      resetLeaveCoverDebugForTest: () => EI,
-      startLeaveCoverDebug: () => bI,
-      startLeaveCoverProbe: () => kI,
-      whereIs: () => AI
+  6473: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      LEAVE_POINTER_MARGIN_PX: () => Xs,
+      RECHECK_MS: () => Ys,
+      iframeHost: () => Ks,
+      isNear: () => Ss,
+      leaveCoverLine: () => gs,
+      overlaps: () => Rs,
+      resetLeaveCoverDebugForTest: () => cs,
+      startLeaveCoverDebug: () => vs,
+      startLeaveCoverProbe: () => Hs,
+      whereIs: () => us
     });
-    var WI = sI(6307),
-      QI = sI(4371);
-    const TI = 2e3,
-      eI = 32,
-      gI = 80,
-      MI = ".EverythingMenuBannerDiv";
+    var fs = xs(6481),
+      Bs = xs(4348),
+      Gs = xs(2078);
+    const Ys = 2e3,
+      Xs = 32,
+      rs = 80,
+      Es = ".EverythingMenuBannerDiv",
+      qs = "preroll";
 
-    function OI(II) {
-      const RI = II.trim().replace(/[\s=]+/g, ".").slice(0, gI);
-      return "" === RI ? "-" : RI
+    function Ns(ss) {
+      const ds = ss.trim().replace(/[\s=]+/g, ".").slice(0, rs);
+      return "" === ds ? "-" : ds
     }
 
-    function lI(II, RI) {
-      const sI = II.getAttribute("src");
-      if (null === sI || "" === sI.trim()) return "none";
+    function Ks(ss, ds) {
+      const xs = ss.getAttribute("src");
+      if (null === xs || "" === xs.trim()) return "none";
       try {
-        const II = new URL(sI, RI);
-        return "http:" === II.protocol || "https:" === II.protocol ? II.hostname : II.protocol.replace(":", "")
+        const ss = new URL(xs, ds);
+        return "http:" === ss.protocol || "https:" === ss.protocol ? ss.hostname : ss.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function AI(II, RI) {
-      return null !== II.closest(MI) ? "banner" : null !== RI && RI.contains(II) ? "app" : "body"
+    function ws(ss) {
+      const ds = ss.closest(`#${qs}`);
+      return null === ds ? "no" : ds === ss ? "self" : "inside"
     }
 
-    function cI(II, RI, sI, WI) {
-      var QI, TI, eI, gI;
-      if (null === II || II === RI || RI.contains(II)) return null;
-      const MI = null === (QI = II.ownerDocument.defaultView) || void 0 === QI ? void 0 : QI.getComputedStyle(II),
-        cI = II.getBoundingClientRect();
-      return `leave covered ${[["trigger",WI],["where",AI(II,sI)],["tag",II.tagName.toLowerCase()],["id",OI(II.id)],["class",OI(null!==(TI=II.getAttribute("class"))&&void 0!==TI?TI:"")],["z",OI(null!==(eI=null===MI||void 0===MI?void 0:MI.zIndex)&&void 0!==eI?eI:"")],["position",OI(null!==(gI=null===MI||void 0===MI?void 0:MI.position)&&void 0!==gI?gI:"")],["size",`${Math.round(cI.width)}x${Math.round(cI.height)}`],["iframe","IFRAME"===II.tagName?OI(lI(II,II.ownerDocument.baseURI)):"-"]].map((II=>{let[RI,sI]=II;return`${RI}=${sI}`})).join(" ")}`
+    function Ls(ss) {
+      const ds = Number.parseFloat(ss.opacity);
+      return Number.isNaN(ds) ? 1 : ds
     }
 
-    function zI(II) {
-      const RI = II.getBoundingClientRect();
-      return 0 === RI.width || 0 === RI.height ? null : {
-        x: RI.left + RI.width / 2,
-        y: RI.top + RI.height / 2
+    function Vs(ss, ds) {
+      return String(Number(ss.toFixed(ds)))
+    }
+    const Fs = {
+      opacity: "-",
+      visibility: "-",
+      display: "-"
+    };
+
+    function is(ss, ds) {
+      const xs = ds.getComputedStyle(ss);
+      let fs = Ls(xs);
+      for (let Bs = ss.parentElement; null !== Bs; Bs = Bs.parentElement) fs *= Ls(ds.getComputedStyle(Bs));
+      return {
+        opacity: `${Ns(xs.opacity)}/${Vs(fs,2)}`,
+        visibility: Ns(xs.visibility),
+        display: Ns(xs.display)
       }
     }
 
-    function JI(II, RI) {
-      const sI = II.getBoundingClientRect(),
-        WI = RI.getBoundingClientRect();
-      return Math.max(sI.left, WI.left) < Math.min(sI.right, WI.right) && Math.max(sI.top, WI.top) < Math.min(sI.bottom, WI.bottom)
+    function Os(ss) {
+      const ds = ss.getBoundingClientRect();
+      return `${Math.round(ds.width)}x${Math.round(ds.height)}`
     }
 
-    function qI(II, RI, sI, WI) {
-      const QI = II.getBoundingClientRect();
-      return RI >= QI.left - WI && RI <= QI.right + WI && sI >= QI.top - WI && sI <= QI.bottom + WI
+    function ps() {
+      if ((0, Gs.f)()) return "showing";
+      const ss = (0, Gs.b)();
+      return null === ss ? "-" : Vs(Math.max(0, performance.now() - ss.endedAt) / 1e3, 1)
     }
 
-    function XI(II) {
-      (0, QI.o)("leavecover", II)
-    }
-    const wI = new Set;
-
-    function EI() {
-      wI.clear()
+    function us(ss, ds) {
+      return null !== ss.closest(Es) ? "banner" : null !== ds && ds.contains(ss) ? "app" : "body"
     }
 
-    function kI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XI;
-      const sI = II.ownerDocument,
-        WI = sI.defaultView;
-      if (null === WI) return () => {};
-      const QI = (II, sI) => {
-          null === II || wI.has(sI) || (wI.add(sI), RI(II))
+    function gs(ss, ds, xs, fs) {
+      var Bs, Gs, Ys;
+      if (null === ss || ss === ds || ds.contains(ss)) return null;
+      const Xs = ss.ownerDocument.defaultView,
+        rs = null === Xs || void 0 === Xs ? void 0 : Xs.getComputedStyle(ss),
+        Es = null === Xs ? Fs : is(ss, Xs),
+        qs = "IFRAME" === ss.tagName ? ss : ss.contains(ds) ? null : ss.querySelector("iframe"),
+        Ls = null === qs || null === Xs ? Fs : is(qs, Xs);
+      return `leave covered ${[["trigger",fs],["where",us(ss,xs)],["tag",ss.tagName.toLowerCase()],["id",Ns(ss.id)],["class",Ns(null!==(Bs=ss.getAttribute("class"))&&void 0!==Bs?Bs:"")],["z",Ns(null!==(Gs=null===rs||void 0===rs?void 0:rs.zIndex)&&void 0!==Gs?Gs:"")],["position",Ns(null!==(Ys=null===rs||void 0===rs?void 0:rs.position)&&void 0!==Ys?Ys:"")],["size",Os(ss)],["iframe",null===qs?"-":Ns(Ks(qs,ss.ownerDocument.baseURI))],["preroll",ws(ss)],["opacity",Es.opacity],["visibility",Es.visibility],["display",Es.display],["frameSize",null===qs?"-":Os(qs)],["frameOpacity",Ls.opacity],["frameVisibility",Ls.visibility],["frameDisplay",Ls.display],["adEndedAgo",ps()]].map((ss=>{let[ds,xs]=ss;return`${ds}=${xs}`})).join(" ")}`
+    }
+
+    function es(ss) {
+      const ds = ss.getBoundingClientRect();
+      return 0 === ds.width || 0 === ds.height ? null : {
+        x: ds.left + ds.width / 2,
+        y: ds.top + ds.height / 2
+      }
+    }
+
+    function Rs(ss, ds) {
+      const xs = ss.getBoundingClientRect(),
+        fs = ds.getBoundingClientRect();
+      return Math.max(xs.left, fs.left) < Math.min(xs.right, fs.right) && Math.max(xs.top, fs.top) < Math.min(xs.bottom, fs.bottom)
+    }
+
+    function Ss(ss, ds, xs, fs) {
+      const Bs = ss.getBoundingClientRect();
+      return ds >= Bs.left - fs && ds <= Bs.right + fs && xs >= Bs.top - fs && xs <= Bs.bottom + fs
+    }
+
+    function bs(ss) {
+      (0, Bs.k)("leavecover", ss)
+    }
+    const Ws = new Set;
+
+    function cs() {
+      Ws.clear()
+    }
+
+    function Hs(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bs;
+      const xs = ss.ownerDocument,
+        fs = xs.defaultView;
+      if (null === fs) return () => {};
+      const Bs = (ss, xs) => {
+          null === ss || Ws.has(xs) || (Ws.add(xs), ds(ss))
         },
-        gI = RI => {
-          const WI = II.isConnected ? zI(II) : null;
-          if (null === WI) return;
-          const TI = sI.elementFromPoint(WI.x, WI.y);
-          if (null !== TI) {
-            const WI = sI.getElementById("root");
-            QI(cI(TI, II, WI, RI), AI(TI, WI))
+        Gs = ds => {
+          const fs = ss.isConnected ? es(ss) : null;
+          if (null === fs) return;
+          const Gs = xs.elementFromPoint(fs.x, fs.y);
+          if (null !== Gs) {
+            const fs = xs.getElementById("root");
+            Bs(gs(Gs, ss, fs, ds), us(Gs, fs))
           }
         };
-      let MI = null;
-      const OI = II => {
-        MI = {
-          x: II.clientX,
-          y: II.clientY
+      let rs = null;
+      const Es = ss => {
+        rs = {
+          x: ss.clientX,
+          y: ss.clientY
         }
       };
-      let lI = null;
-      const EI = () => {
-          lI = setTimeout((() => {
-            lI = null;
-            const RI = sI.activeElement;
-            if ("IFRAME" !== (null === RI || void 0 === RI ? void 0 : RI.tagName) || !II.isConnected) return;
-            const WI = zI(II),
-              TI = null !== WI && qI(RI, WI.x, WI.y, 0),
-              gI = MI,
-              OI = null !== gI && qI(II, gI.x, gI.y, eI);
-            if (JI(RI, II) && (TI || OI)) {
-              const WI = sI.getElementById("root");
-              QI(cI(RI, II, WI, "blurIframe"), AI(RI, WI))
+      let qs = null;
+      const Ns = () => {
+          qs = setTimeout((() => {
+            qs = null;
+            const ds = xs.activeElement;
+            if ("IFRAME" !== (null === ds || void 0 === ds ? void 0 : ds.tagName) || !ss.isConnected) return;
+            const fs = es(ss),
+              Gs = null !== fs && Ss(ds, fs.x, fs.y, 0),
+              Ys = rs,
+              Es = null !== Ys && Ss(ss, Ys.x, Ys.y, Xs);
+            if (Rs(ds, ss) && (Gs || Es)) {
+              const fs = xs.getElementById("root");
+              Bs(gs(ds, ss, fs, "blurIframe"), us(ds, fs))
             }
           }), 0)
         },
-        kI = WI.requestAnimationFrame((() => {
-          gI("open")
+        Ks = fs.requestAnimationFrame((() => {
+          Gs("open")
         })),
-        bI = setTimeout((() => {
-          gI("recheck")
-        }), TI);
-      return WI.addEventListener("pointermove", OI, {
+        ws = setTimeout((() => {
+          Gs("recheck")
+        }), Ys);
+      return fs.addEventListener("pointermove", Es, {
         capture: !0,
         passive: !0
-      }), WI.addEventListener("pointerdown", OI, {
+      }), fs.addEventListener("pointerdown", Es, {
         capture: !0,
         passive: !0
-      }), WI.addEventListener("blur", EI), () => {
-        WI.cancelAnimationFrame(kI), clearTimeout(bI), null !== lI && clearTimeout(lI), WI.removeEventListener("pointermove", OI, {
+      }), fs.addEventListener("blur", Ns), () => {
+        fs.cancelAnimationFrame(Ks), clearTimeout(ws), null !== qs && clearTimeout(qs), fs.removeEventListener("pointermove", Es, {
           capture: !0
-        }), WI.removeEventListener("pointerdown", OI, {
+        }), fs.removeEventListener("pointerdown", Es, {
           capture: !0
-        }), WI.removeEventListener("blur", EI)
+        }), fs.removeEventListener("blur", Ns)
       }
     }
 
-    function bI() {
-      (0, WI.h)(kI)
+    function vs() {
+      (0, fs.h)(Hs)
     }
   },
-  6307: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => eI,
-      e: () => TI,
-      h: () => QI
+  6481: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ys,
+      g: () => Gs,
+      h: () => Bs
     });
-    let WI = null;
+    let fs = null;
 
-    function QI(II) {
-      WI = II
+    function Bs(ss) {
+      fs = ss
     }
 
-    function TI() {
-      return WI
+    function Gs() {
+      return fs
     }
 
-    function eI(II) {
-      return "bloxd" === II.site && !II.isMobileApp && !II.isTouchScreen
+    function Ys(ss) {
+      return "bloxd" === ss.site && !ss.isMobileApp && !ss.isTouchScreen
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

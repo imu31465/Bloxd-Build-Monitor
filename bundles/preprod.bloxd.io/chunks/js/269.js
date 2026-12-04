@@ -1,96 +1,96 @@
 export const id = 269;
 export const ids = [269];
 export const modules = {
-  39103: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => gI,
-      g: () => eI
+  39091: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Xs,
+      d: () => Ys
     });
-    var WI = sI(5221);
-    let QI = null,
-      TI = null;
+    var fs = xs(5169);
+    let Bs = null,
+      Gs = null;
 
-    function eI() {
-      return TI ??= sI.e(267).then((() => sI(38946))).then((II => {
+    function Ys() {
+      return Gs ??= xs.e(267).then((() => xs(38923))).then((ss => {
         let {
-          ITEM_SPRITES: RI,
-          ITEM_SPRITES_WITHOUT_FILE: sI,
-          ITEM_FILES_WITHOUT_SPRITE: TI
-        } = II;
-        QI = function(II, RI, sI) {
-          const QI = new Set,
-            TI = (0, WI.A)(RI);
-          let eI = 0;
-          for (const [WI, gI] of II.entries()) WI === TI[eI] ? eI++ : QI.add(gI);
-          if ("" !== sI)
-            for (const gI of sI.split(WI.w)) QI.add(gI);
-          return QI
-        }(RI.split(WI.w), sI, TI)
-      }), (II => {
-        throw TI = null, II
-      })), TI
+          ITEM_SPRITES: ds,
+          ITEM_SPRITES_WITHOUT_FILE: xs,
+          ITEM_FILES_WITHOUT_SPRITE: Gs
+        } = ss;
+        Bs = function(ss, ds, xs) {
+          const Bs = new Set,
+            Gs = (0, fs.u)(ds);
+          let Ys = 0;
+          for (const [fs, Xs] of ss.entries()) fs === Gs[Ys] ? Ys++ : Bs.add(Xs);
+          if ("" !== xs)
+            for (const Xs of xs.split(fs.r)) Bs.add(Xs);
+          return Bs
+        }(ds.split(fs.r), xs, Gs)
+      }), (ss => {
+        throw Gs = null, ss
+      })), Gs
     }
 
-    function gI(II) {
-      var RI, sI;
-      return null !== (RI = null === (sI = QI) || void 0 === sI ? void 0 : sI.has(II)) && void 0 !== RI && RI
+    function Xs(ss) {
+      var ds, xs;
+      return null !== (ds = null === (xs = Bs) || void 0 === xs ? void 0 : xs.has(ss)) && void 0 !== ds && ds
     }
   },
-  39004: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => SI,
-      e: () => rI,
-      f: () => dI,
-      j: () => jI
+  38990: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => es,
+      f: () => cs,
+      i: () => Hs,
+      k: () => vs
     });
-    var WI = sI(39009),
-      QI = sI(8729),
-      TI = sI(8824),
-      eI = sI(39012),
-      gI = sI(39016),
-      MI = sI(39024),
-      OI = sI(9130),
-      lI = sI(9259),
-      AI = sI(39029),
-      cI = sI(9457),
-      zI = sI(8566),
-      JI = sI(9723),
-      qI = sI(39037),
-      XI = sI(39041),
-      wI = sI(9751),
-      EI = sI(39048),
-      kI = sI(39055),
-      bI = sI(421);
-    const xI = {
-        redTeam: TI.f,
-        blueTeam: XI.g,
-        greenTeam: kI.h,
-        yellowTeam: wI.i,
-        cyanTeam: MI.f,
-        whiteTeam: zI.faPlus,
-        pinkTeam: lI.i,
-        grayTeam: AI.d,
-        blackTeam: qI.f,
-        orangeTeam: EI.e,
-        lilacTeam: eI.c,
-        purpleTeam: cI.c,
-        magentaTeam: gI.f,
-        brownTeam: WI.g,
-        limeTeam: QI.faBolt,
-        lightGrayTeam: OI.g,
-        lightBlueTeam: JI.e
+    var fs = xs(38998),
+      Bs = xs(8712),
+      Gs = xs(8806),
+      Ys = xs(39002),
+      Xs = xs(39010),
+      rs = xs(39015),
+      Es = xs(9147),
+      qs = xs(9277),
+      Ns = xs(39024),
+      Ks = xs(9495),
+      ws = xs(8559),
+      Ls = xs(9772),
+      Vs = xs(39026),
+      Fs = xs(39033),
+      is = xs(9800),
+      Os = xs(39040),
+      ps = xs(39043),
+      us = xs(456);
+    const gs = {
+        redTeam: Gs.d,
+        blueTeam: Fs.f,
+        greenTeam: ps.g,
+        yellowTeam: is.i,
+        cyanTeam: rs.d,
+        whiteTeam: ws.faPlus,
+        pinkTeam: qs.g,
+        grayTeam: Ns.i,
+        blackTeam: Vs.i,
+        orangeTeam: Os.f,
+        lilacTeam: Ys.e,
+        purpleTeam: Ks.d,
+        magentaTeam: Xs.d,
+        brownTeam: fs.g,
+        limeTeam: Bs.faBolt,
+        lightGrayTeam: Es.d,
+        lightBlueTeam: Ls.f
       },
-      SI = Object.fromEntries(Object.values(xI).map((II => [HI(II), II])));
+      es = Object.fromEntries(Object.values(gs).map((ss => [Rs(ss), ss])));
 
-    function HI(II) {
-      return `team-${II.iconName}`
+    function Rs(ss) {
+      return `team-${ss.iconName}`
     }
-    const pI = new Map;
-    for (const [nI, ZI] of Object.entries(xI)) {
-      const II = HI(ZI),
-        RI = bI.L[nI];
-      RI && pI.set(RI.toLowerCase(), {
-        icon: II,
+    const Ss = new Map;
+    for (const [Us, Ts] of Object.entries(gs)) {
+      const ss = Rs(Ts),
+        ds = us.M[Us];
+      ds && Ss.set(ds.toLowerCase(), {
+        icon: ss,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -100,118 +100,118 @@ export const modules = {
         visible: !0
       })
     }
-    let vI = !1;
-    const KI = new Set;
+    let bs = !1;
+    const Ws = new Set;
 
-    function rI(II) {
-      if (II !== vI) {
-        vI = II;
-        for (const II of KI) II()
+    function cs(ss) {
+      if (ss !== bs) {
+        bs = ss;
+        for (const ss of Ws) ss()
       }
     }
 
-    function dI(II) {
-      var RI;
-      return "string" === typeof II && vI && null !== (RI = pI.get(II.toLowerCase())) && void 0 !== RI ? RI : null
+    function Hs(ss) {
+      var ds;
+      return "string" === typeof ss && bs && null !== (ds = Ss.get(ss.toLowerCase())) && void 0 !== ds ? ds : null
     }
 
-    function jI(II) {
-      return KI.add(II), () => {
-        KI.delete(II)
+    function vs(ss) {
+      return Ws.add(ss), () => {
+        Ws.delete(ss)
       }
     }
   },
-  38999: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => QI,
-      c: () => eI
+  38980: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Bs,
+      h: () => Ys
     });
-    var WI = sI(9838);
+    var fs = xs(9890);
 
-    function QI(II) {
-      const [RI, sI, , , WI] = II.icon;
+    function Bs(ss) {
+      const [ds, xs, , , fs] = ss.icon;
       return {
-        width: RI,
-        height: sI,
-        path: "string" === typeof WI ? WI : WI.join(" ")
+        width: ds,
+        height: xs,
+        path: "string" === typeof fs ? fs : fs.join(" ")
       }
     }
-    const TI = new Map([
-      ["trophy", QI(WI.f)]
+    const Gs = new Map([
+      ["trophy", Bs(fs.f)]
     ]);
 
-    function eI(II) {
-      var RI;
-      return null !== (RI = TI.get(II)) && void 0 !== RI ? RI : null
+    function Ys(ss) {
+      var ds;
+      return null !== (ds = Gs.get(ss)) && void 0 !== ds ? ds : null
     }
   },
-  39083: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => lI,
-      f: () => MI,
-      i: () => gI,
-      m: () => OI
+  39062: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => qs,
+      f: () => rs,
+      g: () => Xs,
+      h: () => Es
     });
-    var WI = sI(2461);
-    let QI = null,
-      TI = 0;
-    const eI = new Set;
+    var fs = xs(2379);
+    let Bs = null,
+      Gs = 0;
+    const Ys = new Set;
 
-    function gI() {
-      return QI
+    function Xs() {
+      return Bs
     }
 
-    function MI() {
-      return TI
+    function rs() {
+      return Gs
     }
 
-    function OI(II) {
-      QI = II, TI++, (0, WI.e)();
-      for (const RI of eI) RI()
+    function Es(ss) {
+      Bs = ss, Gs++, (0, fs.b)();
+      for (const ds of Ys) ds()
     }
 
-    function lI(II) {
-      eI.add(II)
+    function qs(ss) {
+      Ys.add(ss)
     }
   },
-  39101: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => eI,
-      d: () => gI
+  39085: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ys,
+      i: () => Xs
     });
-    var WI = sI(39103);
-    let QI = null,
-      TI = null;
+    var fs = xs(39091);
+    let Bs = null,
+      Gs = null;
 
-    function eI() {
-      return QI ??= sI.e(81).then((() => sI(44809))).catch((II => {
-        throw QI = null, II
-      })), QI
+    function Ys() {
+      return Bs ??= xs.e(81).then((() => xs(44936))).catch((ss => {
+        throw Bs = null, ss
+      })), Bs
     }
 
-    function gI() {
-      return TI ??= Promise.all([eI(), (0, WI.g)()]).then((II => {
-        let [RI] = II;
-        return RI
-      }), (II => {
-        throw TI = null, II
-      })), TI
+    function Xs() {
+      return Gs ??= Promise.all([Ys(), (0, fs.d)()]).then((ss => {
+        let [ds] = ss;
+        return ds
+      }), (ss => {
+        throw Gs = null, ss
+      })), Gs
     }
   },
-  39001: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => xI
+  38987: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => gs
     });
-    var WI = sI(5978),
-      QI = sI(1541),
-      TI = sI(724),
-      eI = sI(2506),
-      gI = sI(39004),
-      MI = sI(38997);
-    const OI = 10,
-      lI = 3,
-      AI = 3,
-      cI = [{
+    var fs = xs(5875),
+      Bs = xs(1495),
+      Gs = xs(721),
+      Ys = xs(2432),
+      Xs = xs(38990),
+      rs = xs(38971);
+    const Es = 10,
+      qs = 3,
+      Ns = 3,
+      Ks = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -221,194 +221,194 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      zI = 64,
-      JI = 69;
+      ws = 64,
+      Ls = 69;
 
-    function qI(II) {
-      return "object" !== typeof II || null === II || Array.isArray(II) ? void 0 : II
+    function Vs(ss) {
+      return "object" !== typeof ss || null === ss || Array.isArray(ss) ? void 0 : ss
     }
-    const XI = new Set(WI.d);
+    const Fs = new Set(fs.b);
 
-    function wI(II, RI) {
-      return "string" === typeof II ? (0, MI.o)(II, RI) : RI
-    }
-
-    function EI(II) {
-      return wI(II.width, lI)
+    function is(ss, ds) {
+      return "string" === typeof ss ? (0, rs.w)(ss, ds) : ds
     }
 
-    function kI(II, RI) {
-      var sI;
-      const WI = null !== (sI = II.applyTo) && void 0 !== sI ? sI : "both";
-      return "both" === WI || WI === RI
+    function Os(ss) {
+      return is(ss.width, qs)
     }
 
-    function bI(II) {
-      const RI = EI(II);
-      return "glow" === II.style ? RI * AI : Math.ceil(RI / 2) + 1
+    function ps(ss, ds) {
+      var xs;
+      const fs = null !== (xs = ss.applyTo) && void 0 !== xs ? xs : "both";
+      return "both" === fs || fs === ds
     }
 
-    function xI(II, RI, sI) {
-      var WI, lI;
-      const xI = null !== (WI = qI(II.info)) && void 0 !== WI ? WI : {},
-        SI = "string" === typeof II.name ? II.name : "",
-        HI = xI.subtitle;
-      if (Array.isArray(xI.content) && 0 === xI.content.length && !(Array.isArray(HI) && HI.length > 0)) return null;
-      const pI = "number" === typeof II.hideNameSeed ? II.hideNameSeed : null,
-        vI = "" === SI || !0 === II.mesh ? SI : (0, QI.b)(SI, !sI.canSeeRealPlayerNames, pI);
-      if (!vI && !xI.content) return null;
-      const KI = "string" === typeof II.colour ? II.colour : "default",
-        rI = Object.hasOwn(TI.u, KI) ? TI.u[KI] : void 0,
-        dI = xI.content ? (0, MI.i)(xI.content, MI.c.DEFAULT_FONT_SIZE, sI, rI) : [{
+    function us(ss) {
+      const ds = Os(ss);
+      return "glow" === ss.style ? ds * Ns : Math.ceil(ds / 2) + 1
+    }
+
+    function gs(ss, ds, xs) {
+      var fs, qs;
+      const gs = null !== (fs = Vs(ss.info)) && void 0 !== fs ? fs : {},
+        es = "string" === typeof ss.name ? ss.name : "",
+        Rs = gs.subtitle;
+      if (Array.isArray(gs.content) && 0 === gs.content.length && !(Array.isArray(Rs) && Rs.length > 0)) return null;
+      const Ss = "number" === typeof ss.hideNameSeed ? ss.hideNameSeed : null,
+        bs = "" === es || !0 === ss.mesh ? es : (0, Bs.c)(es, !xs.canSeeRealPlayerNames, Ss);
+      if (!bs && !gs.content) return null;
+      const Ws = "string" === typeof ss.colour ? ss.colour : "default",
+        cs = Object.hasOwn(Gs.x, Ws) ? Gs.x[Ws] : void 0,
+        Hs = gs.content ? (0, rs.l)(gs.content, rs.d.DEFAULT_FONT_SIZE, xs, cs) : [{
           kind: "text",
-          text: vI,
-          size: MI.c.DEFAULT_FONT_SIZE,
-          colour: rI
+          text: bs,
+          size: rs.d.DEFAULT_FONT_SIZE,
+          colour: cs
         }],
-        jI = [],
-        nI = "boolean" === typeof II.player ? II.player : Array.isArray(II.ranks),
-        ZI = nI ? (0, gI.f)(xI.backgroundColor) : null;
-      ZI && jI.push({
+        vs = [],
+        Us = "boolean" === typeof ss.player ? ss.player : Array.isArray(ss.ranks),
+        Ts = Us ? (0, Xs.i)(gs.backgroundColor) : null;
+      Ts && vs.push({
         kind: "rank",
-        rank: ZI
+        rank: Ts
       });
-      for (const QI of Array.isArray(II.ranks) ? II.ranks : []) {
-        const II = (0, MI.r)(QI);
-        null !== II && void 0 !== II && II.nameTag && II.visible && jI.push({
+      for (const Bs of Array.isArray(ss.ranks) ? ss.ranks : []) {
+        const ss = (0, rs.x)(Bs);
+        null !== ss && void 0 !== ss && ss.nameTag && ss.visible && vs.push({
           kind: "rank",
-          rank: II
+          rank: ss
         })
       }
-      jI.push(...dI);
-      const LI = nI && "" !== SI ? sI.socialBadge(SI) : null;
-      null !== LI && jI.push({
+      vs.push(...Hs);
+      const ys = Us && "" !== es ? xs.socialBadge(es) : null;
+      null !== ys && vs.push({
         kind: "rank",
-        rank: eI.g[LI]
-      }), "number" === typeof II.Ge && jI.push({
+        rank: Ys.j[ys]
+      }), "number" === typeof ss.FX && vs.push({
         kind: "text",
-        text: ` ${II.Ge}m`,
-        size: MI.c.DEFAULT_FONT_SIZE,
+        text: ` ${ss.FX}m`,
+        size: rs.d.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const CI = HI ? (0, MI.i)(HI, MI.c.DEFAULT_SUBTITLE_FONT_SIZE, sI) : null,
-        FI = "string" === typeof xI.backgroundColor ? xI.backgroundColor : "#22283b",
-        iI = "string" === typeof xI.subtitleBackgroundColor ? xI.subtitleBackgroundColor : "#1a1e2d",
-        mI = qI(xI.healthbar),
-        VI = qI(xI.border),
-        DI = Array.isArray(II.effects) ? II.effects.filter((II => "string" === typeof II && XI.has(II))) : [],
-        BI = "number" === typeof II.health ? Math.max(0, Math.min(1, II.health)) : null,
-        tI = (0, MI.f)(jI, RI, sI),
-        fI = (0, MI.f)(null !== CI && void 0 !== CI ? CI : [], RI, sI),
-        YI = {
-          width: MI.c.EFFECT_ICON_SIZE * DI.length,
-          height: DI.length > 0 ? MI.c.EFFECT_ICON_SIZE : 0
+      const Zs = Rs ? (0, rs.l)(Rs, rs.d.DEFAULT_SUBTITLE_FONT_SIZE, xs) : null,
+        Cs = "string" === typeof gs.backgroundColor ? gs.backgroundColor : "#22283b",
+        As = "string" === typeof gs.subtitleBackgroundColor ? gs.subtitleBackgroundColor : "#1a1e2d",
+        zs = Vs(gs.healthbar),
+        as = Vs(gs.border),
+        ls = Array.isArray(ss.effects) ? ss.effects.filter((ss => "string" === typeof ss && Fs.has(ss))) : [],
+        os = "number" === typeof ss.health ? Math.max(0, Math.min(1, ss.health)) : null,
+        ms = (0, rs.h)(vs, ds, xs),
+        Is = (0, rs.h)(null !== Zs && void 0 !== Zs ? Zs : [], ds, xs),
+        Qs = {
+          width: rs.d.EFFECT_ICON_SIZE * ls.length,
+          height: ls.length > 0 ? rs.d.EFFECT_ICON_SIZE : 0
         },
-        UI = VI && kI(VI, "nametag") ? bI(VI) : 0,
-        GI = wI(null === mI || void 0 === mI ? void 0 : mI.height, OI),
-        uI = VI && kI(VI, "healthbar") ? bI(VI) : 0,
-        NI = "never" === (null !== (lI = null === mI || void 0 === mI ? void 0 : mI.display) && void 0 !== lI ? lI : "onDamage") ? 0 : GI + uI,
-        aI = Math.max(YI.height, UI),
-        oI = Math.max(MI.c.VERTICAL_PADDING, NI, UI);
-      let PI = Math.max(tI.width, fI.width, YI.width);
-      if (VI) {
-        const II = bI(VI) + MI.c.HORIZONTAL_PADDING / 2;
-        PI = Math.max(PI, Math.max(tI.width, fI.width) + MI.c.HORIZONTAL_PADDING + 2 * II)
+        ks = as && ps(as, "nametag") ? us(as) : 0,
+        Ps = is(null === zs || void 0 === zs ? void 0 : zs.height, Es),
+        ns = as && ps(as, "healthbar") ? us(as) : 0,
+        Ms = "never" === (null !== (qs = null === zs || void 0 === zs ? void 0 : zs.display) && void 0 !== qs ? qs : "onDamage") ? 0 : Ps + ns,
+        ts = Math.max(Qs.height, ks),
+        hs = Math.max(rs.d.VERTICAL_PADDING, Ms, ks);
+      let Ds = Math.max(ms.width, Is.width, Qs.width);
+      if (as) {
+        const ss = us(as) + rs.d.HORIZONTAL_PADDING / 2;
+        Ds = Math.max(Ds, Math.max(ms.width, Is.width) + rs.d.HORIZONTAL_PADDING + 2 * ss)
       }
-      const yI = tI.height + fI.height + aI + oI,
-        hI = tI.width + MI.c.HORIZONTAL_PADDING,
-        IR = fI.width + MI.c.HORIZONTAL_PADDING,
-        RR = Math.max(hI, IR),
-        sR = (PI - RR) / 2,
-        WR = Math.max(YI.height, UI);
+      const sj = ms.height + Is.height + ts + hs,
+        jj = ms.width + rs.d.HORIZONTAL_PADDING,
+        dj = Is.width + rs.d.HORIZONTAL_PADDING,
+        xj = Math.max(jj, dj),
+        fj = (Ds - xj) / 2,
+        Jj = Math.max(Qs.height, ks);
       return {
-        width: PI,
-        height: yI,
-        draw: II => {
-          const RI = [];
-          if (II.fillStyle = FI, II.fillRect(sR, WR, RR, tI.height), (0, MI.n)(jI, (PI - hI) / 2 + MI.c.HORIZONTAL_PADDING / 2, WR, tI.height, II, sI, RI), CI) {
-            const WI = WR + tI.height;
-            II.fillStyle = iI, II.fillRect(sR, WI, RR, fI.height), (0, MI.n)(CI, (PI - IR) / 2 + MI.c.HORIZONTAL_PADDING / 2, WI, fI.height, II, sI, RI)
+        width: Ds,
+        height: sj,
+        draw: ss => {
+          const ds = [];
+          if (ss.fillStyle = Cs, ss.fillRect(fj, Jj, xj, ms.height), (0, rs.t)(vs, (Ds - jj) / 2 + rs.d.HORIZONTAL_PADDING / 2, Jj, ms.height, ss, xs, ds), Zs) {
+            const fs = Jj + ms.height;
+            ss.fillStyle = As, ss.fillRect(fj, fs, xj, Is.height), (0, rs.t)(Zs, (Ds - dj) / 2 + rs.d.HORIZONTAL_PADDING / 2, fs, Is.height, ss, xs, ds)
           }
-          let WI = null;
-          if (null !== BI) {
-            const RI = yI - GI - uI;
-            null !== mI && void 0 !== mI && mI.backgroundColour && (II.fillStyle = mI.backgroundColour, II.fillRect(sR, RI, RR, GI)), II.fillStyle = function(II, RI) {
-              const sI = null === II || void 0 === II ? void 0 : II.foregroundColour;
-              if ("string" === typeof sI) return sI;
-              const WI = [...Array.isArray(sI) && sI.length > 0 ? sI : cI].sort(((II, RI) => II.healthFraction - RI.healthFraction)),
-                QI = WI.find((II => RI <= II.healthFraction));
-              return (null !== QI && void 0 !== QI ? QI : WI[WI.length - 1]).colour
-            }(mI, BI), II.fillRect(sR, RI, Math.round(RR * BI), GI), WI = {
-              x: sR,
-              y: RI,
-              width: RR,
-              height: GI
+          let fs = null;
+          if (null !== os) {
+            const ds = sj - Ps - ns;
+            null !== zs && void 0 !== zs && zs.backgroundColour && (ss.fillStyle = zs.backgroundColour, ss.fillRect(fj, ds, xj, Ps)), ss.fillStyle = function(ss, ds) {
+              const xs = null === ss || void 0 === ss ? void 0 : ss.foregroundColour;
+              if ("string" === typeof xs) return xs;
+              const fs = [...Array.isArray(xs) && xs.length > 0 ? xs : Ks].sort(((ss, ds) => ss.healthFraction - ds.healthFraction)),
+                Bs = fs.find((ss => ds <= ss.healthFraction));
+              return (null !== Bs && void 0 !== Bs ? Bs : fs[fs.length - 1]).colour
+            }(zs, os), ss.fillRect(fj, ds, Math.round(xj * os), Ps), fs = {
+              x: fj,
+              y: ds,
+              width: xj,
+              height: Ps
             }
           }
-          if (VI) {
-            const RI = [];
-            kI(VI, "nametag") && RI.push({
-              x: sR,
-              y: WR,
-              width: RR,
-              height: tI.height + (CI ? fI.height : 0)
-            }), WI && kI(VI, "healthbar") && RI.push(WI), RI.length > 0 && function(II, RI, sI) {
-              const WI = EI(RI),
-                QI = WI / 2,
-                TI = II => II.width > 0 && II.height > 0,
-                eI = sI.map((II => ({
-                  x: II.x + QI,
-                  y: II.y + QI,
-                  width: II.width - WI,
-                  height: II.height - WI
-                }))).filter(TI);
-              if (0 === eI.length) return;
-              const gI = RI => {
-                const sI = RI.filter(TI);
-                if (0 !== sI.length) {
-                  II.beginPath();
-                  for (const RI of sI) II.rect(RI.x, RI.y, RI.width, RI.height);
-                  II.stroke()
+          if (as) {
+            const ds = [];
+            ps(as, "nametag") && ds.push({
+              x: fj,
+              y: Jj,
+              width: xj,
+              height: ms.height + (Zs ? Is.height : 0)
+            }), fs && ps(as, "healthbar") && ds.push(fs), ds.length > 0 && function(ss, ds, xs) {
+              const fs = Os(ds),
+                Bs = fs / 2,
+                Gs = ss => ss.width > 0 && ss.height > 0,
+                Ys = xs.map((ss => ({
+                  x: ss.x + Bs,
+                  y: ss.y + Bs,
+                  width: ss.width - fs,
+                  height: ss.height - fs
+                }))).filter(Gs);
+              if (0 === Ys.length) return;
+              const Xs = ds => {
+                const xs = ds.filter(Gs);
+                if (0 !== xs.length) {
+                  ss.beginPath();
+                  for (const ds of xs) ss.rect(ds.x, ds.y, ds.width, ds.height);
+                  ss.stroke()
                 }
               };
-              if (II.save(), II.strokeStyle = RI.colour, II.lineWidth = WI, II.lineJoin = "round", "glow" === RI.style) II.shadowColor = RI.colour, II.shadowBlur = WI * AI, gI(eI), gI(eI);
-              else if ("double" === RI.style) {
-                gI(eI);
-                const II = WI + 2;
-                gI(eI.map((RI => ({
-                  x: RI.x + II,
-                  y: RI.y + II,
-                  width: RI.width - 2 * II,
-                  height: RI.height - 2 * II
+              if (ss.save(), ss.strokeStyle = ds.colour, ss.lineWidth = fs, ss.lineJoin = "round", "glow" === ds.style) ss.shadowColor = ds.colour, ss.shadowBlur = fs * Ns, Xs(Ys), Xs(Ys);
+              else if ("double" === ds.style) {
+                Xs(Ys);
+                const ss = fs + 2;
+                Xs(Ys.map((ds => ({
+                  x: ds.x + ss,
+                  y: ds.y + ss,
+                  width: ds.width - 2 * ss,
+                  height: ds.height - 2 * ss
                 }))))
-              } else gI(eI);
-              II.restore()
-            }(II, VI, RI)
-          }(0, MI.j)(RI, II);
-          for (let QI = 0; QI < DI.length; QI++) {
-            const RI = sI.effectImage(DI[QI]);
-            RI && (II.imageSmoothingEnabled = !1, II.drawImage(RI, 5 + JI * QI, 5, zI, zI))
+              } else Xs(Ys);
+              ss.restore()
+            }(ss, as, ds)
+          }(0, rs.o)(ds, ss);
+          for (let Bs = 0; Bs < ls.length; Bs++) {
+            const ds = xs.effectImage(ls[Bs]);
+            ds && (ss.imageSmoothingEnabled = !1, ss.drawImage(ds, 5 + Ls * Bs, 5, ws, ws))
           }
         }
       }
     }
   },
-  38997: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => gI,
-      f: () => bI,
-      i: () => qI,
-      j: () => HI,
-      k: () => SI,
-      n: () => xI,
-      o: () => AI,
-      r: () => zI
+  38971: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Xs,
+      h: () => us,
+      l: () => Vs,
+      o: () => Rs,
+      r: () => es,
+      t: () => gs,
+      w: () => Ns,
+      x: () => ws
     });
-    var WI = sI(724),
-      QI = sI(406),
-      TI = sI(2598),
-      eI = sI(38999);
-    const gI = {
+    var fs = xs(721),
+      Bs = xs(447),
+      Gs = xs(2524),
+      Ys = xs(38980);
+    const Xs = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -417,509 +417,509 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      MI = 41;
+      rs = 41;
 
-    function OI(II) {
-      return `bolder ${II}px 'Jetbrains Mono'`
+    function Es(ss) {
+      return `bolder ${ss}px 'Jetbrains Mono'`
     }
 
-    function lI(II) {
-      return "object" === typeof II && null !== II
+    function qs(ss) {
+      return "object" === typeof ss && null !== ss
     }
 
-    function AI(II, RI) {
-      const sI = "number" === typeof II ? II : "string" === typeof II ? Number(II.replace("px", "")) : NaN;
-      return Number.isFinite(sI) && sI > 0 ? sI : RI
+    function Ns(ss, ds) {
+      const xs = "number" === typeof ss ? ss : "string" === typeof ss ? Number(ss.replace("px", "")) : NaN;
+      return Number.isFinite(xs) && xs > 0 ? xs : ds
     }
 
-    function cI(II) {
-      return lI(II) ? II : void 0
+    function Ks(ss) {
+      return qs(ss) ? ss : void 0
     }
 
-    function zI(II) {
-      const RI = "number" === typeof II ? WI.y[II] : II;
-      return "string" === typeof RI && Object.hasOwn(WI.h, RI) ? WI.h[RI] : void 0
+    function ws(ss) {
+      const ds = "number" === typeof ss ? fs.A[ss] : ss;
+      return "string" === typeof ds && Object.hasOwn(fs.m, ds) ? fs.m[ds] : void 0
     }
 
-    function JI(II, RI) {
-      return "string" === typeof II ? II : lI(II) ? "string" === typeof II.translationKey ? RI.translate(II.translationKey, II.params).map((II => "string" === typeof II ? II : II.icon)).join("") : "string" === typeof II.entityName ? RI.shownPlayerName(II.entityName) : "" : void 0 === II || null === II ? "" : String(II)
+    function Ls(ss, ds) {
+      return "string" === typeof ss ? ss : qs(ss) ? "string" === typeof ss.translationKey ? ds.translate(ss.translationKey, ss.params).map((ss => "string" === typeof ss ? ss : ss.icon)).join("") : "string" === typeof ss.entityName ? ds.shownPlayerName(ss.entityName) : "" : void 0 === ss || null === ss ? "" : String(ss)
     }
 
-    function qI(II, RI, sI, WI) {
-      if (!Array.isArray(II)) return [];
-      const TI = [];
-      for (const OI of II) {
-        var eI, MI;
-        if (lI(OI) && "chatTag" in OI) {
-          TI.push({
+    function Vs(ss, ds, xs, fs) {
+      if (!Array.isArray(ss)) return [];
+      const Gs = [];
+      for (const Es of ss) {
+        var Ys, rs;
+        if (qs(Es) && "chatTag" in Es) {
+          Gs.push({
             kind: "rank",
-            rank: OI
+            rank: Es
           });
           continue
         }
-        if (lI(OI) && "icon" in OI && !("mainRGB" in OI)) {
-          const II = cI(OI.style);
-          TI.push({
+        if (qs(Es) && "icon" in Es && !("mainRGB" in Es)) {
+          const ss = Ks(Es.style);
+          Gs.push({
             kind: "icon",
-            icon: String(OI.icon),
-            size: AI(null === II || void 0 === II ? void 0 : II.fontSize, gI.DEFAULT_FONT_SIZE),
-            colour: (0, QI.qc)(II)
+            icon: String(Es.icon),
+            size: Ns(null === ss || void 0 === ss ? void 0 : ss.fontSize, Xs.DEFAULT_FONT_SIZE),
+            colour: (0, Bs.zc)(ss)
           });
           continue
         }
-        if (lI(OI) && (0, QI.Mb)(OI)) {
-          TI.push({
+        if (qs(Es) && (0, Bs.Qb)(Es)) {
+          Gs.push({
             kind: "text",
             text: "",
-            size: RI,
-            colour: WI
+            size: ds,
+            colour: fs
           });
           continue
         }
-        let II, zI;
-        lI(OI) && (0, QI.Jb)(OI) ? (II = sI.keyBindingText(String(OI.action)), zI = cI(OI.style)) : lI(OI) && "str" in OI ? (II = OI.str, zI = cI(OI.style)) : II = OI;
-        const qI = AI(null === (eI = zI) || void 0 === eI ? void 0 : eI.fontSize, RI),
-          XI = null !== (MI = (0, QI.qc)(zI)) && void 0 !== MI ? MI : WI;
-        if (lI(II) && "string" === typeof II.translationKey) {
-          const RI = sI.translate(II.translationKey, II.params);
-          if (RI.some((II => "string" !== typeof II))) {
-            for (const II of RI) TI.push("string" === typeof II ? {
+        let ss, ws;
+        qs(Es) && (0, Bs.Nb)(Es) ? (ss = xs.keyBindingText(String(Es.action)), ws = Ks(Es.style)) : qs(Es) && "str" in Es ? (ss = Es.str, ws = Ks(Es.style)) : ss = Es;
+        const Vs = Ns(null === (Ys = ws) || void 0 === Ys ? void 0 : Ys.fontSize, ds),
+          Fs = null !== (rs = (0, Bs.zc)(ws)) && void 0 !== rs ? rs : fs;
+        if (qs(ss) && "string" === typeof ss.translationKey) {
+          const ds = xs.translate(ss.translationKey, ss.params);
+          if (ds.some((ss => "string" !== typeof ss))) {
+            for (const ss of ds) Gs.push("string" === typeof ss ? {
               kind: "text",
-              text: II,
-              size: qI,
-              colour: XI
+              text: ss,
+              size: Vs,
+              colour: Fs
             } : {
               kind: "icon",
-              icon: II.icon,
-              size: qI
+              icon: ss.icon,
+              size: Vs
             });
             continue
           }
         }
-        TI.push({
+        Gs.push({
           kind: "text",
-          text: JI(II, sI),
-          size: qI,
-          colour: XI
+          text: Ls(ss, xs),
+          size: Vs,
+          colour: Fs
         })
       }
-      return TI
+      return Gs
     }
 
-    function XI(II) {
-      return void 0 !== II && "rank" !== II.kind
+    function Fs(ss) {
+      return void 0 !== ss && "rank" !== ss.kind
     }
 
-    function wI(II, RI) {
-      const sI = XI(II),
-        WI = XI(RI);
-      return void 0 === II && !WI || !sI && void 0 === RI ? 0 : sI !== WI ? .5 * gI.HORIZONTAL_PADDING : 0
+    function is(ss, ds) {
+      const xs = Fs(ss),
+        fs = Fs(ds);
+      return void 0 === ss && !fs || !xs && void 0 === ds ? 0 : xs !== fs ? .5 * Xs.HORIZONTAL_PADDING : 0
     }
 
-    function EI(II) {
-      return "rank" === II.kind ? gI.DEFAULT_FONT_SIZE : II.size
+    function Os(ss) {
+      return "rank" === ss.kind ? Xs.DEFAULT_FONT_SIZE : ss.size
     }
 
-    function kI(II, RI, sI) {
-      return "icon" === II.kind ? II.size : "rank" === II.kind ? II.rank.icon === WI.n ? TI.b + gI.HORIZONTAL_PADDING : function(II, RI) {
-        const sI = RI.rankIcon(II.rank.icon);
-        return sI ? MI * (sI.width / sI.height) : MI
-      }(II, sI) + gI.HORIZONTAL_PADDING : (sI.glyphsShown(II.text), RI.font = OI(II.size), RI.measureText(II.text).width)
+    function ps(ss, ds, xs) {
+      return "icon" === ss.kind ? ss.size : "rank" === ss.kind ? ss.rank.icon === fs.t ? Gs.e + Xs.HORIZONTAL_PADDING : function(ss, ds) {
+        const xs = ds.rankIcon(ss.rank.icon);
+        return xs ? rs * (xs.width / xs.height) : rs
+      }(ss, xs) + Xs.HORIZONTAL_PADDING : (xs.glyphsShown(ss.text), ds.font = Es(ss.size), ds.measureText(ss.text).width)
     }
 
-    function bI(II, RI, sI) {
-      if (0 === II.length) return {
+    function us(ss, ds, xs) {
+      if (0 === ss.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let WI = 0;
-      for (const eI of II) WI = Math.max(WI, EI(eI));
-      const QI = [];
-      let TI = wI(void 0, II[0]);
-      for (let eI = 0; eI < II.length; eI++) {
-        const WI = TI;
-        TI += kI(II[eI], RI, sI), TI += wI(II[eI], II[eI + 1]), QI.push({
-          x: WI,
-          width: TI - WI
+      let fs = 0;
+      for (const Ys of ss) fs = Math.max(fs, Os(Ys));
+      const Bs = [];
+      let Gs = is(void 0, ss[0]);
+      for (let Ys = 0; Ys < ss.length; Ys++) {
+        const fs = Gs;
+        Gs += ps(ss[Ys], ds, xs), Gs += is(ss[Ys], ss[Ys + 1]), Bs.push({
+          x: fs,
+          width: Gs - fs
         })
       }
       return {
-        width: TI,
-        height: WI + gI.VERTICAL_PADDING,
-        sizes: QI
+        width: Gs,
+        height: fs + Xs.VERTICAL_PADDING,
+        sizes: Bs
       }
     }
 
-    function xI(II, RI, sI, WI, QI, TI, eI) {
-      RI += wI(void 0, II[0]);
-      for (let gI = 0; gI < II.length; gI++) {
-        const MI = SI(II[gI], RI, sI, WI, QI, TI, eI);
-        RI += 0 === MI ? 0 : MI + wI(II[gI], II[gI + 1])
+    function gs(ss, ds, xs, fs, Bs, Gs, Ys) {
+      ds += is(void 0, ss[0]);
+      for (let Xs = 0; Xs < ss.length; Xs++) {
+        const rs = es(ss[Xs], ds, xs, fs, Bs, Gs, Ys);
+        ds += 0 === rs ? 0 : rs + is(ss[Xs], ss[Xs + 1])
       }
     }
 
-    function SI(II, RI, sI, QI, lI, AI, cI, zI) {
-      var JI;
-      if ("icon" === II.kind) {
-        const WI = (0, eI.c)(II.icon);
-        var qI;
-        if (WI) return function(II, RI, sI, WI, QI, TI) {
-          const eI = WI / Math.max(II.width, II.height);
-          pI(TI, new Path2D(II.path), RI + (WI - II.width * eI) / 2, sI + (WI - II.height * eI) / 2, eI, QI, "black")
-        }(WI, RI, sI + gI.VERTICAL_PADDING / 2, II.size, null !== (qI = II.colour) && void 0 !== qI ? qI : "white", lI), II.size;
-        const QI = AI.iconImage(II.icon);
-        return QI && cI.push({
-          image: QI,
-          x: RI,
-          y: sI + gI.VERTICAL_PADDING / 2,
-          size: II.size
-        }), II.size
+    function es(ss, ds, xs, Bs, qs, Ns, Ks, ws) {
+      var Ls;
+      if ("icon" === ss.kind) {
+        const fs = (0, Ys.h)(ss.icon);
+        var Vs;
+        if (fs) return function(ss, ds, xs, fs, Bs, Gs) {
+          const Ys = fs / Math.max(ss.width, ss.height);
+          Ss(Gs, new Path2D(ss.path), ds + (fs - ss.width * Ys) / 2, xs + (fs - ss.height * Ys) / 2, Ys, Bs, "black")
+        }(fs, ds, xs + Xs.VERTICAL_PADDING / 2, ss.size, null !== (Vs = ss.colour) && void 0 !== Vs ? Vs : "white", qs), ss.size;
+        const Bs = Ns.iconImage(ss.icon);
+        return Bs && Ks.push({
+          image: Bs,
+          x: ds,
+          y: xs + Xs.VERTICAL_PADDING / 2,
+          size: ss.size
+        }), ss.size
       }
-      if ("rank" === II.kind) {
-        const eI = null !== zI && void 0 !== zI ? zI : kI(II, lI, AI);
-        return function(II, RI, sI, QI, eI, gI, OI) {
-          var lI, AI;
+      if ("rank" === ss.kind) {
+        const Ys = null !== ws && void 0 !== ws ? ws : ps(ss, qs, Ns);
+        return function(ss, ds, xs, Bs, Ys, Xs, Es) {
+          var qs, Ns;
           const {
-            rank: cI
-          } = II;
-          if (cI.icon === WI.n) return void(0, TI.e)(gI, RI, sI, QI, eI, ((II, RI, sI, WI, QI, TI) => {
-            pI(gI, II, RI, sI, WI, QI, TI)
+            rank: Ks
+          } = ss;
+          if (Ks.icon === fs.t) return void(0, Gs.j)(Xs, ds, xs, Bs, Ys, ((ss, ds, xs, fs, Bs, Gs) => {
+            Ss(Xs, ss, ds, xs, fs, Bs, Gs)
           }));
-          gI.fillStyle = cI.mainRGB, gI.fillRect(RI, sI, QI, eI);
-          const zI = OI.rankIcon(cI.icon);
-          if (!zI) return;
-          const JI = MI / zI.height,
-            qI = RI + (QI - zI.width * JI) / 2,
-            XI = sI + (eI - MI) / 2;
-          pI(gI, new Path2D(zI.path), qI, XI, JI, (null === (lI = cI.nameTag) || void 0 === lI ? void 0 : lI.iconRGB) || "white", (null === (AI = cI.nameTag) || void 0 === AI ? void 0 : AI.iconShadowRGB) || "black")
-        }(II, RI, sI, eI, QI, lI, AI), eI
+          Xs.fillStyle = Ks.mainRGB, Xs.fillRect(ds, xs, Bs, Ys);
+          const ws = Es.rankIcon(Ks.icon);
+          if (!ws) return;
+          const Ls = rs / ws.height,
+            Vs = ds + (Bs - ws.width * Ls) / 2,
+            Fs = xs + (Ys - rs) / 2;
+          Ss(Xs, new Path2D(ws.path), Vs, Fs, Ls, (null === (qs = Ks.nameTag) || void 0 === qs ? void 0 : qs.iconRGB) || "white", (null === (Ns = Ks.nameTag) || void 0 === Ns ? void 0 : Ns.iconShadowRGB) || "black")
+        }(ss, ds, xs, Ys, Bs, qs, Ns), Ys
       }
-      if (0 === II.text.length) return 0;
-      const XI = OI(II.size);
-      lI.font = XI;
-      const wI = null !== zI && void 0 !== zI ? zI : lI.measureText(II.text).width;
-      return function(II, RI, sI, WI, QI, TI) {
-        const eI = gI.TEXT_SHADOW_WIDTH;
-        TI.font = WI, TI.fillStyle = "black";
-        for (const gI of [-1, 1])
-          for (const WI of [-1, 1]) TI.fillText(II, RI + eI * gI, sI + eI * WI);
-        TI.fillStyle = QI, TI.fillText(II, RI, sI)
-      }(II.text, RI, sI + QI - gI.VERTICAL_PADDING + 5, XI, null !== (JI = II.colour) && void 0 !== JI ? JI : "white", lI), wI
+      if (0 === ss.text.length) return 0;
+      const Fs = Es(ss.size);
+      qs.font = Fs;
+      const is = null !== ws && void 0 !== ws ? ws : qs.measureText(ss.text).width;
+      return function(ss, ds, xs, fs, Bs, Gs) {
+        const Ys = Xs.TEXT_SHADOW_WIDTH;
+        Gs.font = fs, Gs.fillStyle = "black";
+        for (const Xs of [-1, 1])
+          for (const fs of [-1, 1]) Gs.fillText(ss, ds + Ys * Xs, xs + Ys * fs);
+        Gs.fillStyle = Bs, Gs.fillText(ss, ds, xs)
+      }(ss.text, ds, xs + Bs - Xs.VERTICAL_PADDING + 5, Fs, null !== (Ls = ss.colour) && void 0 !== Ls ? Ls : "white", qs), is
     }
 
-    function HI(II, RI) {
+    function Rs(ss, ds) {
       for (const {
-          image: sI,
-          x: WI,
-          y: QI,
-          size: TI
+          image: xs,
+          x: fs,
+          y: Bs,
+          size: Gs
         }
-        of II) RI.imageSmoothingEnabled = !1, RI.drawImage(sI, WI, QI, TI, TI)
+        of ss) ds.imageSmoothingEnabled = !1, ds.drawImage(xs, fs, Bs, Gs, Gs)
     }
 
-    function pI(II, RI, sI, WI, QI, TI, eI) {
-      const MI = gI.TEXT_SHADOW_WIDTH;
-      for (const gI of [-1, 1])
-        for (const TI of [-1, 1]) vI(II, RI, sI + MI * gI, WI + MI * TI, QI, eI);
-      vI(II, RI, sI, WI, QI, TI)
+    function Ss(ss, ds, xs, fs, Bs, Gs, Ys) {
+      const rs = Xs.TEXT_SHADOW_WIDTH;
+      for (const Xs of [-1, 1])
+        for (const Gs of [-1, 1]) bs(ss, ds, xs + rs * Xs, fs + rs * Gs, Bs, Ys);
+      bs(ss, ds, xs, fs, Bs, Gs)
     }
 
-    function vI(II, RI, sI, WI, QI, TI) {
-      II.save(), II.translate(sI, WI), II.scale(QI, QI), II.fillStyle = TI, II.fill(RI), II.restore()
+    function bs(ss, ds, xs, fs, Bs, Gs) {
+      ss.save(), ss.translate(xs, fs), ss.scale(Bs, Bs), ss.fillStyle = Gs, ss.fill(ds), ss.restore()
     }
   },
-  39074: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => RR,
-      i: () => gR,
-      j: () => oI,
-      k: () => yI,
-      n: () => hI,
-      r: () => IR,
-      s: () => lR,
-      t: () => PI,
-      u: () => NI
+  39059: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => xj,
+      e: () => Xj,
+      f: () => hs,
+      h: () => sj,
+      k: () => jj,
+      m: () => dj,
+      p: () => qj,
+      r: () => Ds,
+      u: () => Ms
     });
-    var WI = sI(5978),
-      QI = sI(5996),
-      TI = sI(36625),
-      eI = sI(5214),
-      gI = sI(5211),
-      MI = sI(1759),
-      OI = sI(38984),
-      lI = sI(117),
-      AI = sI(1535),
-      cI = sI(39004),
-      zI = sI(39083),
-      JI = sI(421),
-      qI = sI(39086);
-    const XI = "Jetbrains Mono",
-      wI = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      EI = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    var fs = xs(5875),
+      Bs = xs(5900),
+      Gs = xs(36692),
+      Ys = xs(5161),
+      Xs = xs(5154),
+      rs = xs(1698),
+      Es = xs(38959),
+      qs = xs(117),
+      Ns = xs(1492),
+      Ks = xs(38990),
+      ws = xs(39062),
+      Ls = xs(456),
+      Vs = xs(39070);
+    const Fs = "Jetbrains Mono",
+      is = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      Os = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
 
-    function kI(II) {
-      return II.split(",").map((II => {
-        const [RI, sI = RI] = II.slice(2).split("-");
-        return [parseInt(RI, 16), parseInt(sI, 16)]
+    function ps(ss) {
+      return ss.split(",").map((ss => {
+        const [ds, xs = ds] = ss.slice(2).split("-");
+        return [parseInt(ds, 16), parseInt(xs, 16)]
       }))
     }
-    const bI = {
-        latin: kI(wI),
-        rest: kI(EI)
+    const us = {
+        latin: ps(is),
+        rest: ps(Os)
       },
-      xI = new RegExp(`[${bI.rest.map((II=>{let[RI,sI]=II;return`\\u{${RI.toString(16)}}-\\u{${sI.toString(16)}}`})).join("")}]`, "u");
+      gs = new RegExp(`[${us.rest.map((ss=>{let[ds,xs]=ss;return`\\u{${ds.toString(16)}}-\\u{${xs.toString(16)}}`})).join("")}]`, "u");
 
-    function SI(II) {
-      return RI => {
-        console.warn(`[bloxd-wasm-client] the text font's ${II} file did not load`, RI)
+    function es(ss) {
+      return ds => {
+        console.warn(`[bloxd-wasm-client] the text font's ${ss} file did not load`, ds)
       }
     }
-    const HI = ["latin", "rest"];
-    const pI = new Set,
-      vI = new Set;
-    let KI = !1;
-    var rI = sI(39101),
-      dI = sI(10154),
-      jI = sI(9553),
-      nI = sI(9733),
-      ZI = sI(9865),
-      LI = sI(10001),
-      CI = sI(10015),
-      FI = sI(10028),
-      iI = sI(38999);
-    const mI = {
-        youtube: dI.g,
-        "person-military-pointing": jI.e,
-        sparkle: nI.h,
-        user: ZI.f,
-        wifi: LI.faWifi,
-        wrench: CI.h,
-        zap: FI.c,
-        ...cI.b
+    const Rs = ["latin", "rest"];
+    const Ss = new Set,
+      bs = new Set;
+    let Ws = !1;
+    var cs = xs(39085),
+      Hs = xs(10180),
+      vs = xs(9578),
+      Us = xs(9780),
+      Ts = xs(9912),
+      ys = xs(10044),
+      Zs = xs(10060),
+      Cs = xs(10080),
+      As = xs(38980);
+    const zs = {
+        youtube: Hs.f,
+        "person-military-pointing": vs.d,
+        sparkle: Us.e,
+        user: Ts.i,
+        wifi: ys.faWifi,
+        wrench: Zs.f,
+        zap: Cs.e,
+        ...Ks.e
       },
-      VI = new Map(Object.entries(mI).map((II => {
-        let [RI, sI] = II;
-        return [RI, (0, iI.b)(sI)]
+      as = new Map(Object.entries(zs).map((ss => {
+        let [ds, xs] = ss;
+        return [ds, (0, As.d)(xs)]
       })));
-    let DI = !1;
-    const BI = new Set;
-    const tI = 397,
-      fI = 1,
-      YI = {
-        translate: II => [II],
-        keyBindingText: II => II,
+    let ls = !1;
+    const os = new Set;
+    const ms = 397,
+      Is = 1,
+      Qs = {
+        translate: ss => [ss],
+        keyBindingText: ss => ss,
         socialBadge: () => null,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let UI = null,
-      GI = 0,
-      uI = "none";
+    let ks = null,
+      Ps = 0,
+      ns = "none";
 
-    function NI() {
-      return GI
+    function Ms() {
+      return Ps
     }
-    const aI = new Set;
+    const ts = new Set;
 
-    function oI(II) {
-      return aI.add(II), () => {
-        aI.delete(II)
+    function hs(ss) {
+      return ts.add(ss), () => {
+        ts.delete(ss)
       }
     }
 
-    function PI() {
-      GI++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (pI.clear(), vI.clear(), KI = !1, uI = "all") : "none" === uI && (uI = "notBoards");
-      for (const II of aI) II()
-    }(0, cI.j)((() => {
-      PI(!1)
-    })), (0, MI.w)((() => {
+    function Ds() {
+      Ps++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (Ss.clear(), bs.clear(), Ws = !1, ns = "all") : "none" === ns && (ns = "notBoards");
+      for (const ss of ts) ss()
+    }(0, Ks.k)((() => {
+      Ds(!1)
+    })), (0, rs.r)((() => {
       (function() {
-        const II = DI;
-        return DI = !1, II
-      })() && PI(!1)
+        const ss = ls;
+        return ls = !1, ss
+      })() && Ds(!1)
     }));
-    const yI = new class {
-      constructor(II) {
-        this.loaded = II, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
+    const sj = new class {
+      constructor(ss) {
+        this.loaded = ss, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(XI, `url(${(0,qI.f)()}) format("woff2")`, {
-            unicodeRange: wI
-          }).load().then((II => {
-            document.fonts.add(II), this.land("latin")
-          }), SI("Latin"));
-          const II = new FontFace(XI, `url(${(0,qI.i)()}) format("woff2")`, {
-            unicodeRange: EI,
+          this.latin = new FontFace(Fs, `url(${(0,Vs.f)()}) format("woff2")`, {
+            unicodeRange: is
+          }).load().then((ss => {
+            document.fonts.add(ss), this.land("latin")
+          }), es("Latin"));
+          const ss = new FontFace(Fs, `url(${(0,Vs.h)()}) format("woff2")`, {
+            unicodeRange: Os,
             display: "swap"
           });
-          document.fonts.add(II), II.loaded.then((() => {
+          document.fonts.add(ss), ss.loaded.then((() => {
             this.land("rest")
-          }), SI("rest")), this.rest = II, this.restWanted && II.load()
+          }), es("rest")), this.rest = ss, this.restWanted && ss.load()
         }
         return this.latin
       }
-      land(II) {
-        this.landed.add(II), this.loaded(II)
+      land(ss) {
+        this.landed.add(ss), this.loaded(ss)
       }
-      drawsWithout(II, RI) {
-        return !this.landed.has(II) && ("latin" === II || xI.test(RI) || RI.includes("\\u"))
+      drawsWithout(ss, ds) {
+        return !this.landed.has(ss) && ("latin" === ss || gs.test(ds) || ds.includes("\\u"))
       }
       loadRest() {
-        var II;
-        this.restWanted || (this.restWanted = !0, null === (II = this.rest) || void 0 === II || II.load())
+        var ss;
+        this.restWanted || (this.restWanted = !0, null === (ss = this.rest) || void 0 === ss || ss.load())
       }
-      async untilLoadedFor(II) {
-        await this.load(), this.loadFor(II), await document.fonts.load(`16px '${XI}'`, II).catch((RI => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", II, RI)
+      async untilLoadedFor(ss) {
+        await this.load(), this.loadFor(ss), await document.fonts.load(`16px '${Fs}'`, ss).catch((ds => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", ss, ds)
         }))
       }
-      loadFor(II) {
-        !this.restWanted && xI.test(II) && this.loadRest()
+      loadFor(ss) {
+        !this.restWanted && gs.test(ss) && this.loadRest()
       }
-    }((II => {
-      PI(function(II) {
-        return pI.has(II)
-      }(II))
+    }((ss => {
+      Ds(function(ss) {
+        return Ss.has(ss)
+      }(ss))
     }));
 
-    function hI(II) {
-      Object.assign(YI, II), YI.loadsFontRest && yI.loadRest(), PI(!1)
+    function jj(ss) {
+      Object.assign(Qs, ss), Qs.loadsFontRest && sj.loadRest(), Ds(!1)
     }
 
-    function IR(II) {
-      if (II === UI) return;
-      const RI = UI;
-      UI = II,
-        function(II) {
-          if (KI) return !0;
-          const RI = II.flatMap((II => null === II ? [] : [(0, JI.Kc)(II)]));
-          for (const sI of vI)
-            for (const II of RI)
-              if (sI.includes(II)) return !0;
+    function dj(ss) {
+      if (ss === ks) return;
+      const ds = ks;
+      ks = ss,
+        function(ss) {
+          if (Ws) return !0;
+          const ds = ss.flatMap((ss => null === ss ? [] : [(0, Ls.Wc)(ss)]));
+          for (const xs of bs)
+            for (const ss of ds)
+              if (xs.includes(ss)) return !0;
           return !1
-        }([RI, II]) && PI()
+        }([ds, ss]) && Ds()
     }
 
-    function RR(II) {
-      if ("none" === uI || null === II) return;
-      II(tI, "all" === uI ? 0 : fI, new Uint8Array(0)) && (uI = "none")
+    function xj(ss) {
+      if ("none" === ns || null === ss) return;
+      ss(ms, "all" === ns ? 0 : Is, new Uint8Array(0)) && (ns = "none")
     }
-    const sR = new Map,
-      WR = new Map;
+    const fj = new Map,
+      Jj = new Map;
 
-    function QR(II, RI, sI) {
-      var WI;
-      const QI = sI ? `${II}#${sI.join(",")}` : II,
-        TI = sR.get(QI);
-      if (TI) return TI.image;
-      const eI = {
-        image: null !== (WI = WR.get(QI)) && void 0 !== WI ? WI : null
+    function Bj(ss, ds, xs) {
+      var fs;
+      const Bs = xs ? `${ss}#${xs.join(",")}` : ss,
+        Gs = fj.get(Bs);
+      if (Gs) return Gs.image;
+      const Ys = {
+        image: null !== (fs = Jj.get(Bs)) && void 0 !== fs ? fs : null
       };
-      return sR.set(QI, eI), RI().then((async II => {
-        if (null === II) return null;
-        const RI = new Image;
-        RI.crossOrigin = "anonymous", RI.src = II, await RI.decode();
-        const WI = await createImageBitmap(RI);
-        if (!sI) return WI;
+      return fj.set(Bs, Ys), ds().then((async ss => {
+        if (null === ss) return null;
+        const ds = new Image;
+        ds.crossOrigin = "anonymous", ds.src = ss, await ds.decode();
+        const fs = await createImageBitmap(ds);
+        if (!xs) return fs;
         try {
-          return function(II, RI) {
-            let [sI, WI, QI] = RI;
-            const TI = (0, OI.f)(II.width, II.height),
+          return function(ss, ds) {
+            let [xs, fs, Bs] = ds;
+            const Gs = (0, Es.f)(ss.width, ss.height),
               {
-                canvas: eI
-              } = TI;
-            return TI.drawImage(II, 0, 0), TI.globalCompositeOperation = "multiply", TI.fillStyle = `rgb(${sI}, ${WI}, ${QI})`, TI.fillRect(0, 0, eI.width, eI.height), TI.globalCompositeOperation = "destination-in", TI.drawImage(II, 0, 0), eI
-          }(WI, sI)
+                canvas: Ys
+              } = Gs;
+            return Gs.drawImage(ss, 0, 0), Gs.globalCompositeOperation = "multiply", Gs.fillStyle = `rgb(${xs}, ${fs}, ${Bs})`, Gs.fillRect(0, 0, Ys.width, Ys.height), Gs.globalCompositeOperation = "destination-in", Gs.drawImage(ss, 0, 0), Ys
+          }(fs, xs)
         } finally {
-          WI.close()
+          fs.close()
         }
-      })).then((II => {
-        sR.get(QI) === eI && WR.delete(QI), II !== eI.image && (eI.image = II, PI(!1))
-      }), (RI => {
-        console.warn(`[bloxd-wasm-client] text icon ${II} did not load`, RI), sR.get(QI) === eI && (sR.delete(QI), WR.delete(QI), null !== eI.image && PI(!1))
-      })), eI.image
-    }(0, zI.b)((() => {
-      WR.clear();
-      for (const [II, {
-          image: RI
-        }] of sR) null !== RI && WR.set(II, RI);
-      sR.clear(), PI(!1)
+      })).then((ss => {
+        fj.get(Bs) === Ys && Jj.delete(Bs), ss !== Ys.image && (Ys.image = ss, Ds(!1))
+      }), (ds => {
+        console.warn(`[bloxd-wasm-client] text icon ${ss} did not load`, ds), fj.get(Bs) === Ys && (fj.delete(Bs), Jj.delete(Bs), null !== Ys.image && Ds(!1))
+      })), Ys.image
+    }(0, ws.b)((() => {
+      Jj.clear();
+      for (const [ss, {
+          image: ds
+        }] of fj) null !== ds && Jj.set(ss, ds);
+      fj.clear(), Ds(!1)
     }));
-    const TR = new Set(WI.d),
-      eR = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+    const Gj = new Set(fs.b),
+      Yj = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function gR() {
-      (0, rI.d)().catch((() => {}))
+    function Xj() {
+      (0, cs.i)().catch((() => {}))
     }
 
-    function MR(II) {
-      return TR.has(II) ? QR(`icon:${II}`, (async () => {
-        var RI, sI;
-        return null !== (RI = null === (sI = (0, zI.i)()) || void 0 === sI ? void 0 : sI.textureUrl(II)) && void 0 !== RI ? RI : (await (0, rI.c)()).ingameIconUrl(II)
+    function rj(ss) {
+      return Gj.has(ss) ? Bj(`icon:${ss}`, (async () => {
+        var ds, xs;
+        return null !== (ds = null === (xs = (0, ws.g)()) || void 0 === xs ? void 0 : xs.textureUrl(ss)) && void 0 !== ds ? ds : (await (0, cs.e)()).ingameIconUrl(ss)
       })) : null
     }
-    let OR = "unasked";
-    const lR = {
+    let Ej = "unasked";
+    const qj = {
       get canSeeRealPlayerNames() {
-        return lI.featureFlags.canSeeRealPlayerNames
+        return qs.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return lI.featureFlags.canSeePlayerWrittenText
+        return qs.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return UI
+        return ks
       },
-      shownPlayerName: II => (0, AI.e)(II, YI.hiddenNames),
-      translate: (II, RI) => {
-        const sI = "object" === typeof RI && null !== RI ? RI : void 0;
-        return YI.translate(II, (0, AI.f)(sI, YI.hiddenNames))
+      shownPlayerName: ss => (0, Ns.e)(ss, Qs.hiddenNames),
+      translate: (ss, ds) => {
+        const xs = "object" === typeof ds && null !== ds ? ds : void 0;
+        return Qs.translate(ss, (0, Ns.i)(xs, Qs.hiddenNames))
       },
-      keyBindingText: II => YI.keyBindingText(II),
-      socialBadge: II => YI.socialBadge(II, YI.hiddenNames),
-      iconImage: function(II) {
-        if (TR.has(II)) return MR(II);
-        if ("unasked" === OR && (OR = "loading", (0, gI.f)().then((() => {
-            OR = "in", PI(!1)
-          }), (II => {
-            OR = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", II)
-          }))), "in" !== OR) return null;
-        const RI = (0, eI.d)(II),
-          sI = void 0 === RI ? void 0 : (0, TI.itemTypeNameOf)(RI);
-        if ("Gun" === sI) return null;
-        const WI = (0, gI.b)(II),
-          MI = void 0 !== sI && eR.has(sI);
-        if (MI && void 0 === WI) return null;
-        const OI = void 0 !== RI && "GrayscaleArmour" === (0, TI.itemTypeOf)(RI) || Object.hasOwn(QI.e, II),
-          lI = null !== WI && void 0 !== WI ? WI : II;
-        return QR(MI ? `block:${lI}` : `item:${lI}`, (async () => {
-          var II, RI;
-          const sI = (0, zI.i)(),
-            WI = await (0, rI.d)();
-          return null !== (II = null !== (RI = null === sI || void 0 === sI ? void 0 : sI.textureUrl(lI)) && void 0 !== RI ? RI : WI.itemSpriteUrl(lI)) && void 0 !== II ? II : MI ? null : WI.notFoundUrl()
-        }), OI ? (0, QI.h)(II) : void 0)
+      keyBindingText: ss => Qs.keyBindingText(ss),
+      socialBadge: ss => Qs.socialBadge(ss, Qs.hiddenNames),
+      iconImage: function(ss) {
+        if (Gj.has(ss)) return rj(ss);
+        if ("unasked" === Ej && (Ej = "loading", (0, Xs.e)().then((() => {
+            Ej = "in", Ds(!1)
+          }), (ss => {
+            Ej = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", ss)
+          }))), "in" !== Ej) return null;
+        const ds = (0, Ys.b)(ss),
+          xs = void 0 === ds ? void 0 : (0, Gs.itemTypeNameOf)(ds);
+        if ("Gun" === xs) return null;
+        const fs = (0, Xs.b)(ss),
+          rs = void 0 !== xs && Yj.has(xs);
+        if (rs && void 0 === fs) return null;
+        const Es = void 0 !== ds && "GrayscaleArmour" === (0, Gs.itemTypeOf)(ds) || Object.hasOwn(Bs.d, ss),
+          qs = null !== fs && void 0 !== fs ? fs : ss;
+        return Bj(rs ? `block:${qs}` : `item:${qs}`, (async () => {
+          var ss, ds;
+          const xs = (0, ws.g)(),
+            fs = await (0, cs.i)();
+          return null !== (ss = null !== (ds = null === xs || void 0 === xs ? void 0 : xs.textureUrl(qs)) && void 0 !== ds ? ds : fs.itemSpriteUrl(qs)) && void 0 !== ss ? ss : rs ? null : fs.notFoundUrl()
+        }), Es ? (0, Bs.g)(ss) : void 0)
       },
-      effectImage: MR,
-      rankIcon: function(II) {
-        const RI = VI.get(II);
-        if (RI) return RI;
-        const sI = (0, MI.e)(II, (0, MI.m)(II));
-        if (!sI) return (0, MI.i)("brands") && (0, MI.i)("solid") ? BI.has(II) || (BI.add(II), console.warn(`[bloxd-wasm-client] unknown rank icon "${II}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : DI = !0, null;
-        const WI = (0, iI.b)(sI);
-        return VI.set(II, WI), WI
+      effectImage: rj,
+      rankIcon: function(ss) {
+        const ds = as.get(ss);
+        if (ds) return ds;
+        const xs = (0, rs.e)(ss, (0, rs.g)(ss));
+        if (!xs) return (0, rs.f)("brands") && (0, rs.f)("solid") ? os.has(ss) || (os.add(ss), console.warn(`[bloxd-wasm-client] unknown rank icon "${ss}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : ls = !0, null;
+        const fs = (0, As.d)(xs);
+        return as.set(ss, fs), fs
       },
-      glyphsShown: II => {
-        yI.loadFor(II)
+      glyphsShown: ss => {
+        sj.loadFor(ss)
       },
-      boardDrawn: (II, RI) => {
-        ! function(II, RI, sI) {
-          for (const WI of HI) sI.drawsWithout(WI, II) && pI.add(WI);
-          !RI || KI || vI.has(II) || (vI.add(II), vI.size > 64 && (vI.clear(), KI = !0))
-        }(II, RI, yI)
+      boardDrawn: (ss, ds) => {
+        ! function(ss, ds, xs) {
+          for (const fs of Rs) xs.drawsWithout(fs, ss) && Ss.add(fs);
+          !ds || Ws || bs.has(ss) || (bs.add(ss), bs.size > 64 && (bs.clear(), Ws = !0))
+        }(ss, ds, sj)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

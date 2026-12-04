@@ -1,378 +1,378 @@
 export const id = 115;
 export const ids = [115];
 export const modules = {
-  44175: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      startWasmPadGameplay: () => DI
+  44303: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      startWasmPadGameplay: () => ls
     });
-    sI(44177);
-    var WI = sI(44181),
-      QI = sI(44192),
-      TI = sI(2473),
-      eI = sI(44198),
-      gI = sI(6453),
-      MI = sI(6431),
-      OI = sI(44202),
-      lI = sI(39247),
-      AI = sI(6461),
-      cI = sI(44273),
-      zI = sI(3826),
-      JI = sI(10856),
-      qI = sI(44187),
-      XI = sI(10838),
-      wI = sI(42313);
-    const EI = II => {
-        const RI = AI.d.indexOf(II);
-        if (RI < 0) throw new Error(`No core action "${II}"`);
-        return RI
+    xs(44309);
+    var fs = xs(44311),
+      Bs = xs(44327),
+      Gs = xs(2396),
+      Ys = xs(44340),
+      Xs = xs(6612),
+      rs = xs(6592),
+      Es = xs(44345),
+      qs = xs(39226),
+      Ns = xs(6624),
+      Ks = xs(44422),
+      ws = xs(3825),
+      Ls = xs(10906),
+      Vs = xs(44319),
+      Fs = xs(10880),
+      is = xs(42425);
+    const Os = ss => {
+        const ds = Ns.b.indexOf(ss);
+        if (ds < 0) throw new Error(`No core action "${ss}"`);
+        return ds
       },
-      kI = EI("primary-fire"),
-      bI = EI("alt-fire"),
-      xI = EI("mid-fire"),
-      SI = EI("jump"),
-      HI = EI("ReloadGun"),
-      pI = EI("SwapCameraZoom"),
-      vI = EI("Zoom"),
-      KI = EI("TouchAction1"),
-      rI = {
-        SpecialAction1: EI("SpecialAction1"),
-        SpecialAction2: EI("SpecialAction2")
+      ps = Os("primary-fire"),
+      us = Os("alt-fire"),
+      gs = Os("mid-fire"),
+      es = Os("jump"),
+      Rs = Os("ReloadGun"),
+      Ss = Os("SwapCameraZoom"),
+      bs = Os("Zoom"),
+      Ws = Os("TouchAction1"),
+      cs = {
+        SpecialAction1: Os("SpecialAction1"),
+        SpecialAction2: Os("SpecialAction2")
       },
-      dI = (II, RI) => {
-        (0, zI.A)(gI.M.PadAction, II, 0, 0, (0, zI.w)(RI, performance.now()))
+      Hs = (ss, ds) => {
+        (0, ws.r)(Xs.S.PadAction, ss, 0, 0, (0, ws.q)(ds, performance.now()))
       },
-      jI = II => {
-        dI(II, eI.Zc.Down)
+      vs = ss => {
+        Hs(ss, Ys.pd.Down)
       },
-      nI = II => {
-        dI(II, 0)
+      Us = ss => {
+        Hs(ss, 0)
       },
-      ZI = II => {
-        jI(II), nI(II)
+      Ts = ss => {
+        vs(ss), Us(ss)
       },
-      LI = () => {
-        const II = (0, lI.k)();
-        return null !== II && void 0 !== II && II.isCoreRunning ? II : null
+      ys = () => {
+        const ss = (0, qs.g)();
+        return null !== ss && void 0 !== ss && ss.isCoreRunning ? ss : null
       },
-      CI = II => eI.p.playerFlags(II.api.apiView, 0),
-      FI = II => null !== II && eI.p.targetBlockId(II.api.apiView, 0) !== eI.Hc,
-      iI = () => {
-        const II = (0, JI.d)(),
-          RI = new qI.c;
-        let sI = !1;
-        const WI = (II, RI) => {
-            (0, zI.A)(gI.M.PadLook, eI.hd.Rate, II, RI, 0)
+      Zs = ss => Ys.s.playerFlags(ss.api.apiView, 0),
+      Cs = ss => null !== ss && Ys.s.targetBlockId(ss.api.apiView, 0) !== Ys._c,
+      As = () => {
+        const ss = (0, Ls.c)(),
+          ds = new Vs.b;
+        let xs = !1;
+        const fs = (ss, ds) => {
+            (0, ws.r)(Xs.S.PadLook, Ys.vd.Rate, ss, ds, 0)
           },
-          QI = () => {
-            sI = !1, RI.reset(), WI(0, 0)
+          Bs = () => {
+            xs = !1, ds.reset(), fs(0, 0)
           };
         return {
-          update: (QI, TI, MI) => {
-            sI || (II.discardPending(), sI = !0);
-            const OI = (0, qI.n)(RI, QI, TI, MI, performance.now());
-            WI(OI.yawRadPerSec, OI.pitchRadPerSec);
-            const lI = II.drainLookDelta();
-            0 === lI.jB && 0 === lI.YB || (0, zI.A)(gI.M.PadLook, eI.hd.Gyro, lI.jB, lI.YB, 0)
+          update: (Bs, Gs, rs) => {
+            xs || (ss.discardPending(), xs = !0);
+            const Es = (0, Vs.o)(ds, Bs, Gs, rs, performance.now());
+            fs(Es.yawRadPerSec, Es.pitchRadPerSec);
+            const qs = ss.drainLookDelta();
+            0 === qs.bD && 0 === qs.zD || (0, ws.r)(Xs.S.PadLook, Ys.vd.Gyro, qs.bD, qs.zD, 0)
           },
-          release: QI,
-          uninstall: QI
+          release: Bs,
+          uninstall: Bs
         }
       },
-      mI = () => {
-        const II = LI();
-        return null !== II && 0 !== (CI(II) & eI.od.PadSneakToggled)
+      zs = () => {
+        const ss = ys();
+        return null !== ss && 0 !== (Zs(ss) & Ys.Cd.PadSneakToggled)
       },
-      VI = () => {
-        const II = (II => {
-          const RI = II => function() {
-            return (0, cI.e)(), II(...arguments)
+      as = () => {
+        const ss = (ss => {
+          const ds = ss => function() {
+            return (0, Ks.c)(), ss(...arguments)
           };
           return {
-            primaryFireDown: RI((II => (dI(kI, eI.Zc.Down | (II ? eI.Zc.Repeat : 0)), 0))),
-            primaryFireUp: RI((() => {
-              nI(kI)
+            primaryFireDown: ds((ss => (Hs(ps, Ys.pd.Down | (ss ? Ys.pd.Repeat : 0)), 0))),
+            primaryFireUp: ds((() => {
+              Us(ps)
             })),
-            altFireDown: RI((() => (jI(bI), 0))),
-            altFireUp: RI((() => {
-              nI(bI)
+            altFireDown: ds((() => (vs(us), 0))),
+            altFireUp: ds((() => {
+              Us(us)
             })),
-            jumpDown: RI((() => {
-              ZI(SI)
+            jumpDown: ds((() => {
+              Ts(es)
             })),
-            specialActionDown: RI((II => {
-              jI(rI[II])
+            specialActionDown: ds((ss => {
+              vs(cs[ss])
             })),
-            specialActionUp: RI((II => {
-              nI(rI[II])
+            specialActionUp: ds((ss => {
+              Us(cs[ss])
             })),
-            reloadGun: RI((() => {
-              ZI(HI)
+            reloadGun: ds((() => {
+              Ts(Rs)
             })),
-            dropItem: RI((II => {
-              dI(eI.bd.Drop, eI.Zc.Down | (II ? eI.Zc.Stack : 0))
+            dropItem: ds((ss => {
+              Hs(Ys.td.Drop, Ys.pd.Down | (ss ? Ys.pd.Stack : 0))
             })),
-            swapCameraZoom: RI((() => {
-              ZI(pI)
+            swapCameraZoom: ds((() => {
+              Ts(Ss)
             })),
-            zoom: RI((II => {
-              II ? jI(vI) : nI(vI)
+            zoom: ds((ss => {
+              ss ? vs(bs) : Us(bs)
             })),
-            pickBlock: RI((() => (ZI(xI), FI(II()))))
+            pickBlock: ds((() => (Ts(gs), Cs(ss()))))
           }
-        })(LI);
-        let RI = !1,
-          sI = null;
-        const WI = () => {
-          var II;
-          null === (II = sI) || void 0 === II || II(), sI = null
+        })(ys);
+        let ds = !1,
+          xs = null;
+        const fs = () => {
+          var ss;
+          null === (ss = xs) || void 0 === ss || ss(), xs = null
         };
         return {
-          bodies: () => II,
-          look: iI(),
-          move: (II, sI) => {
-            var QI;
-            WI();
+          bodies: () => ss,
+          look: As(),
+          move: (ss, xs) => {
+            var Bs;
+            fs();
             const {
-              bits: TI,
-              flips: gI
-            } = (II => {
-              if (null === II) return {
-                bits: eI.dd.Peek,
+              bits: Gs,
+              flips: Xs
+            } = (ss => {
+              if (null === ss) return {
+                bits: Ys.ud.Peek,
                 flips: 0
               };
-              const RI = II.sneakHeld ? eI.dd.SneakHeld : 0;
-              return "hold" === II.mode ? {
-                bits: RI | eI.dd.SneakHoldMode,
-                flips: II.sneakTogglePressed ? 1 : 0
+              const ds = ss.sneakHeld ? Ys.ud.SneakHeld : 0;
+              return "hold" === ss.mode ? {
+                bits: ds | Ys.ud.SneakHoldMode,
+                flips: ss.sneakTogglePressed ? 1 : 0
               } : {
-                bits: RI,
-                flips: II.sneakPressed || II.sneakTogglePressed ? 1 : 0
+                bits: ds,
+                flips: ss.sneakPressed || ss.sneakTogglePressed ? 1 : 0
               }
-            })(sI);
-            null !== (QI = LI()) && void 0 !== QI && QI.padMove(II.x, II.y, II.magnitude, II.headingOffset, (II => eI.dd.Active | (II.jumpHeld ? eI.dd.JumpHeld : 0) | (II.jumpPressed ? eI.dd.JumpPressed : 0) | (II.running ? eI.dd.Running : 0) | (II.sprintHeld ? eI.dd.SprintHeld : 0))(II) | TI, gI) && (RI = !0), (0, XI.e)(mI())
+            })(xs);
+            null !== (Bs = ys()) && void 0 !== Bs && Bs.padMove(ss.x, ss.y, ss.magnitude, ss.headingOffset, (ss => Ys.ud.Active | (ss.jumpHeld ? Ys.ud.JumpHeld : 0) | (ss.jumpPressed ? Ys.ud.JumpPressed : 0) | (ss.running ? Ys.ud.Running : 0) | (ss.sprintHeld ? Ys.ud.SprintHeld : 0))(ss) | Gs, Xs) && (ds = !0), (0, Fs.e)(zs())
           },
           stopMoving: () => {
-            var II;
-            RI && (RI = !(null !== (II = LI()) && void 0 !== II && II.padMove(0, 0, 0, 0, 0, 0)), WI(), sI = (0, MI.v)((() => {
-              WI(), (0, XI.e)(mI())
+            var ss;
+            ds && (ds = !(null !== (ss = ys()) && void 0 !== ss && ss.padMove(0, 0, 0, 0, 0, 0)), fs(), xs = (0, rs.u)((() => {
+              fs(), (0, Fs.e)(zs())
             })))
           },
-          uninstall: WI,
-          deviceChanged: II => {
-            var sI;
-            "touch" === II ? ((0, XI.e)(!1), null !== (sI = LI()) && void 0 !== sI && sI.padMove(0, 0, 0, 0, eI.dd.EndToggle, 0) && (RI = !1)) : "gamepad" === II && (0, XI.e)(mI())
+          uninstall: fs,
+          deviceChanged: ss => {
+            var xs;
+            "touch" === ss ? ((0, Fs.e)(!1), null !== (xs = ys()) && void 0 !== xs && xs.padMove(0, 0, 0, 0, Ys.ud.EndToggle, 0) && (ds = !1)) : "gamepad" === ss && (0, Fs.e)(zs())
           },
-          hasPlayer: () => null !== LI(),
+          hasPlayer: () => null !== ys(),
           isPlayerDead: () => {
-            var II;
-            return !1 === (null === (II = LI()) || void 0 === II ? void 0 : II.localPlayerAlive())
+            var ss;
+            return !1 === (null === (ss = ys()) || void 0 === ss ? void 0 : ss.localPlayerAlive())
           },
           isReplayMode: () => {
-            const II = LI();
-            return null !== II && 0 !== (CI(II) & eI.od.Replay)
+            const ss = ys();
+            return null !== ss && 0 !== (Zs(ss) & Ys.Cd.Replay)
           },
           isFreeCameraOn: () => {
-            const II = LI();
-            return null !== II && 0 !== (CI(II) & eI.od.FreeCam)
+            const ss = ys();
+            return null !== ss && 0 !== (Zs(ss) & Ys.Cd.FreeCam)
           },
-          targetsBlock: () => FI(LI()),
+          targetsBlock: () => Cs(ys()),
           selectedSlotEmpty: () => {
-            var II;
-            return !(null !== (II = LI()) && void 0 !== II && II.items.GO())
+            var ss;
+            return !(null !== (ss = ys()) && void 0 !== ss && ss.items.er())
           },
-          pickBlockAllowed: () => !!TI.c.get("creative") && !!TI.c.get("canPickBlocks"),
-          zoomAllowed: () => !!TI.c.get("canUseZoomKey"),
-          scrollHotbar: II => {
-            dI(eI.bd.Hotbar, eI.Zc.Down | (II > 0 ? eI.Zc.Next : 0))
+          pickBlockAllowed: () => !!Gs.c.get("creative") && !!Gs.c.get("canPickBlocks"),
+          zoomAllowed: () => !!Gs.c.get("canUseZoomKey"),
+          scrollHotbar: ss => {
+            Hs(Ys.td.Hotbar, Ys.pd.Down | (ss > 0 ? Ys.pd.Next : 0))
           },
-          hasFullInventory: OI.k,
-          hasLobbyTab: () => (0, wI.e)({
-            lobbyLeaderboardInfo: TI.c.get("lobbyLeaderboardInfo"),
-            lobbyManage: TI.c.get("lobbyManage")
+          hasFullInventory: Es.l,
+          hasLobbyTab: () => (0, is.d)({
+            lobbyLeaderboardInfo: Gs.c.get("lobbyLeaderboardInfo"),
+            lobbyManage: Gs.c.get("lobbyManage")
           }),
           contextActionInputs: () => {
-            var II, RI, sI, WI;
-            const QI = LI();
+            var ss, ds, xs, fs;
+            const Bs = ys();
             return {
-              holdingGun: !1 !== (null === QI || void 0 === QI ? void 0 : QI.localPlayerAlive()) && "Gun" === (null === QI || void 0 === QI || null === (II = QI.items.GO()) || void 0 === II || null === (RI = II.typeObj) || void 0 === RI ? void 0 : RI.type),
-              customButtons: null !== (sI = TI.c.get("customButtons")) && void 0 !== sI ? sI : null,
-              touchscreenActionButton: null !== (WI = TI.c.get("touchscreenActionButton")) && void 0 !== WI ? WI : null
+              holdingGun: !1 !== (null === Bs || void 0 === Bs ? void 0 : Bs.localPlayerAlive()) && "Gun" === (null === Bs || void 0 === Bs || null === (ss = Bs.items.er()) || void 0 === ss || null === (ds = ss.typeObj) || void 0 === ds ? void 0 : ds.type),
+              customButtons: null !== (xs = Gs.c.get("customButtons")) && void 0 !== xs ? xs : null,
+              touchscreenActionButton: null !== (fs = Gs.c.get("touchscreenActionButton")) && void 0 !== fs ? fs : null
             }
           },
-          pressTouchButton: II => {
-            II ? jI(KI) : nI(KI)
+          pressTouchButton: ss => {
+            ss ? vs(Ws) : Us(Ws)
           }
         }
       },
-      DI = () => {
-        const II = (0, QI.e)(VI()),
-          RI = (0, WI.b)(),
-          sI = null;
+      ls = () => {
+        const ss = (0, Bs.b)(as()),
+          ds = (0, fs.e)(),
+          xs = null;
         return () => {
-          II(), RI(), null === sI || void 0 === sI || sI()
+          ss(), ds(), null === xs || void 0 === xs || xs()
         }
       }
   },
-  6431: (II, RI, sI) => {
-    sI.d(RI, {
-      D: () => dI,
-      F: () => EI,
-      J: () => eI,
-      K: () => gI,
-      O: () => vI,
-      b: () => pI,
-      e: () => bI,
-      g: () => nI,
-      i: () => jI,
-      j: () => wI,
-      k: () => SI,
-      n: () => kI,
-      r: () => xI,
-      v: () => KI,
-      z: () => rI
+  6592: (ss, ds, xs) => {
+    xs.d(ds, {
+      B: () => Os,
+      E: () => Ys,
+      G: () => Xs,
+      J: () => bs,
+      d: () => Ss,
+      h: () => us,
+      i: () => Us,
+      j: () => vs,
+      l: () => is,
+      m: () => es,
+      p: () => ps,
+      t: () => gs,
+      u: () => Ws,
+      w: () => cs,
+      x: () => Hs
     });
-    var WI = sI(6439);
-    const QI = {
+    var fs = xs(6595);
+    const Bs = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let TI = QI;
+    let Gs = Bs;
 
-    function eI(II) {
-      TI = null !== II && void 0 !== II ? II : QI
+    function Ys(ss) {
+      Gs = null !== ss && void 0 !== ss ? ss : Bs
     }
 
-    function gI() {
-      return TI
+    function Xs() {
+      return Gs
     }
-    const MI = new Set,
-      OI = new Set;
-    let lI = -1;
-    const AI = new Set,
-      cI = new Set;
-    let zI = 0,
-      JI = 0;
-    const qI = new Set,
-      XI = new Set;
+    const rs = new Set,
+      Es = new Set;
+    let qs = -1;
+    const Ns = new Set,
+      Ks = new Set;
+    let ws = 0,
+      Ls = 0;
+    const Vs = new Set,
+      Fs = new Set;
 
-    function wI(II) {
-      return MI.add(II), () => {
-        MI.delete(II)
+    function is(ss) {
+      return rs.add(ss), () => {
+        rs.delete(ss)
       }
     }
 
-    function EI(II, RI) {
-      for (const WI of MI) try {
-        WI(II)
-      } catch (sI) {
-        RI(sI)
+    function Os(ss, ds) {
+      for (const fs of rs) try {
+        fs(ss)
+      } catch (xs) {
+        ds(xs)
       }
     }
 
-    function kI(II) {
-      return OI.add(II), () => {
-        OI.delete(II)
+    function ps(ss) {
+      return Es.add(ss), () => {
+        Es.delete(ss)
       }
     }
 
-    function bI(II, RI) {
-      const sI = lI < 0 ? 0 : II - lI;
-      lI = II;
-      for (const QI of OI) try {
-        QI(sI)
-      } catch (WI) {
-        RI(WI)
+    function us(ss, ds) {
+      const xs = qs < 0 ? 0 : ss - qs;
+      qs = ss;
+      for (const Bs of Es) try {
+        Bs(xs)
+      } catch (fs) {
+        ds(fs)
       }
     }
 
-    function xI(II) {
-      return AI.add(II), () => {
-        AI.delete(II)
+    function gs(ss) {
+      return Ns.add(ss), () => {
+        Ns.delete(ss)
       }
     }
 
-    function SI(II) {
-      return cI.add(II), () => {
-        cI.delete(II)
+    function es(ss) {
+      return Ks.add(ss), () => {
+        Ks.delete(ss)
       }
     }
-    let HI = 0;
+    let Rs = 0;
 
-    function pI(II) {
-      HI += II
+    function Ss(ss) {
+      Rs += ss
     }
 
-    function vI() {
-      const II = HI;
-      return HI = 0, II
+    function bs() {
+      const ss = Rs;
+      return Rs = 0, ss
     }
 
-    function KI(II) {
-      return qI.add(II), () => {
-        qI.delete(II)
-      }
-    }
-
-    function rI(II) {
-      return XI.add(II), () => {
-        XI.delete(II)
+    function Ws(ss) {
+      return Vs.add(ss), () => {
+        Vs.delete(ss)
       }
     }
 
-    function dI() {
-      zI = 0, JI = 0, lI = -1
+    function cs(ss) {
+      return Fs.add(ss), () => {
+        Fs.delete(ss)
+      }
     }
 
-    function jI(II, RI) {
-      if ("paced" === II) return JI += RI, null;
-      if ("drawn" !== II && "skipped" !== II) return null;
-      const sI = RI + JI;
-      return JI = 0, sI
+    function Hs() {
+      ws = 0, Ls = 0, qs = -1
     }
 
-    function nI(II, RI, sI, QI) {
-      const TI = (0, WI.j)(RI),
-        eI = II > 0 ? performance.now() : 0;
-      for (let WI = 0; WI < II; WI++)
-        for (const II of qI) try {
-          II()
-        } catch (gI) {
-          QI(gI)
+    function vs(ss, ds) {
+      if ("paced" === ss) return Ls += ds, null;
+      if ("drawn" !== ss && "skipped" !== ss) return null;
+      const xs = ds + Ls;
+      return Ls = 0, xs
+    }
+
+    function Us(ss, ds, xs, Bs) {
+      const Gs = (0, fs.l)(ds),
+        Ys = ss > 0 ? performance.now() : 0;
+      for (let fs = 0; fs < ss; fs++)
+        for (const ss of Vs) try {
+          ss()
+        } catch (Xs) {
+          Bs(Xs)
         }
-      if (II > 0 && pI(performance.now() - eI), null !== sI) {
-        for (const II of AI) try {
-          II(sI)
-        } catch (gI) {
-          QI(gI)
+      if (ss > 0 && Ss(performance.now() - Ys), null !== xs) {
+        for (const ss of Ns) try {
+          ss(xs)
+        } catch (Xs) {
+          Bs(Xs)
         }
-        zI += sI
+        ws += xs
       }
-      if ("drawn" === RI) {
-        const II = zI;
-        zI = 0;
-        for (const RI of cI) try {
-          RI(II)
-        } catch (gI) {
-          QI(gI)
+      if ("drawn" === ds) {
+        const ss = ws;
+        ws = 0;
+        for (const ds of Ks) try {
+          ds(ss)
+        } catch (Xs) {
+          Bs(Xs)
         }
       }
-      for (const WI of XI) try {
-        WI(II, TI)
-      } catch (gI) {
-        QI(gI)
+      for (const fs of Fs) try {
+        fs(ss, Gs)
+      } catch (Xs) {
+        Bs(Xs)
       }
     }
   },
-  6461: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => QI,
-      g: () => TI,
-      k: () => eI,
-      o: () => WI,
-      s: () => gI
+  6624: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Bs,
+      e: () => Gs,
+      h: () => Ys,
+      i: () => fs,
+      m: () => Xs
     });
-    const WI = {
+    const fs = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -570,8 +570,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      QI = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      TI = {
+      Bs = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      Gs = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -634,7 +634,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      eI = {
+      Ys = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -642,153 +642,153 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      gI = [16]
+      Xs = [16]
   },
-  44273: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => eI,
-      h: () => TI,
-      i: () => QI
+  44422: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ys,
+      e: () => Gs,
+      f: () => Bs
     });
-    let WI = null;
+    let fs = null;
 
-    function QI(II) {
-      WI = II
+    function Bs(ss) {
+      fs = ss
     }
 
-    function TI(II) {
-      WI === II && (WI = null)
+    function Gs(ss) {
+      fs === ss && (fs = null)
     }
 
-    function eI() {
-      var II;
-      null === (II = WI) || void 0 === II || II()
+    function Ys() {
+      var ss;
+      null === (ss = fs) || void 0 === ss || ss()
     }
   },
-  6466: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => gI,
-      e: () => eI,
-      h: () => OI
+  6629: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Xs,
+      h: () => Ys,
+      j: () => Es
     });
-    var WI = sI(3823),
-      QI = sI(3826);
-    const TI = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+    var fs = xs(3820),
+      Bs = xs(3825);
+    const Gs = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function eI(II) {
-      return II instanceof HTMLElement && (!!(II.isContentEditable || II instanceof HTMLTextAreaElement || II instanceof HTMLSelectElement) || II instanceof HTMLInputElement && !TI.has(II.type))
+    function Ys(ss) {
+      return ss instanceof HTMLElement && (!!(ss.isContentEditable || ss instanceof HTMLTextAreaElement || ss instanceof HTMLSelectElement) || ss instanceof HTMLInputElement && !Gs.has(ss.type))
     }
 
-    function gI(II) {
-      let RI = null;
-      const sI = sI => {
-          const QI = eI(sI);
-          QI !== RI && (RI = QI, II(WI.i.UiCapture, WI.x.Keyboard, 0, 0, QI ? WI.x.Keyboard : 0))
+    function Xs(ss) {
+      let ds = null;
+      const xs = xs => {
+          const Bs = Ys(xs);
+          Bs !== ds && (ds = Bs, ss(fs.j.UiCapture, fs.u.Keyboard, 0, 0, Bs ? fs.u.Keyboard : 0))
         },
-        QI = II => {
-          sI(II.target)
+        Bs = ss => {
+          xs(ss.target)
         },
-        TI = II => {
-          sI(II.relatedTarget)
+        Gs = ss => {
+          xs(ss.relatedTarget)
         },
-        gI = () => {
-          sI(document.activeElement)
+        Xs = () => {
+          xs(document.activeElement)
         },
-        MI = {
+        rs = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", QI, MI), document.addEventListener("focusout", TI, MI), document.addEventListener("keydown", gI, MI), sI(document.activeElement), () => {
-        document.removeEventListener("focusin", QI, MI), document.removeEventListener("focusout", TI, MI), document.removeEventListener("keydown", gI, MI)
+      return document.addEventListener("focusin", Bs, rs), document.addEventListener("focusout", Gs, rs), document.addEventListener("keydown", Xs, rs), xs(document.activeElement), () => {
+        document.removeEventListener("focusin", Bs, rs), document.removeEventListener("focusout", Gs, rs), document.removeEventListener("keydown", Xs, rs)
       }
     }
-    const MI = new Map;
+    const rs = new Map;
 
-    function OI(II, RI) {
-      var sI;
-      let WI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      MI.set(WI, (null !== (sI = MI.get(WI)) && void 0 !== sI ? sI : 0) & ~II | RI & II);
-      let TI = 0;
-      for (const QI of MI.values()) TI |= QI;
-      return (0, QI.L)(II, TI & II)
+    function Es(ss, ds) {
+      var xs;
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      rs.set(fs, (null !== (xs = rs.get(fs)) && void 0 !== xs ? xs : 0) & ~ss | ds & ss);
+      let Gs = 0;
+      for (const Bs of rs.values()) Gs |= Bs;
+      return (0, Bs.x)(ss, Gs & ss)
     }
   },
-  40078: (II, RI, sI) => {
-    function WI(II) {
-      return II.includes("Leaf Bed")
+  40110: (ss, ds, xs) => {
+    function fs(ss) {
+      return ss.includes("Leaf Bed")
     }
 
-    function QI(II) {
-      return / Bed(?: Head)?(?:\||$)/.test(II) && !WI(II)
+    function Bs(ss) {
+      return / Bed(?: Head)?(?:\||$)/.test(ss) && !fs(ss)
     }
 
-    function TI(II) {
-      return II.includes(" Strongbed")
+    function Gs(ss) {
+      return ss.includes(" Strongbed")
     }
 
-    function eI(II) {
-      return WI(II) || QI(II) || TI(II)
+    function Ys(ss) {
+      return fs(ss) || Bs(ss) || Gs(ss)
     }
-    sI.d(RI, {
-      d: () => eI,
-      g: () => WI,
-      j: () => TI,
-      m: () => QI
+    xs.d(ds, {
+      c: () => Ys,
+      e: () => fs,
+      h: () => Gs,
+      k: () => Bs
     })
   },
-  40075: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => OI
+  40106: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Es
     });
-    var WI = sI(40078),
-      QI = sI(11309);
-    const TI = [],
-      eI = [],
-      gI = [],
-      MI = [];
-    for (const lI of Object.keys(QI.t))(0, WI.g)(lI) ? TI.push(lI) : (0, WI.m)(lI) && eI.push(lI), (0, WI.j)(lI) && gI.push(lI), (lI.includes(" Bed Head") || lI.includes(" Strongbed Head")) && MI.push(lI);
-    const OI = {
-      leafBeds: TI,
-      woolBeds: eI,
-      strongBeds: gI,
-      beds: [...TI, ...eI, ...gI],
-      bedHeads: MI,
+    var fs = xs(40110),
+      Bs = xs(11351);
+    const Gs = [],
+      Ys = [],
+      Xs = [],
+      rs = [];
+    for (const qs of Object.keys(Bs.k))(0, fs.e)(qs) ? Gs.push(qs) : (0, fs.k)(qs) && Ys.push(qs), (0, fs.h)(qs) && Xs.push(qs), (qs.includes(" Bed Head") || qs.includes(" Strongbed Head")) && rs.push(qs);
+    const Es = {
+      leafBeds: Gs,
+      woolBeds: Ys,
+      strongBeds: Xs,
+      beds: [...Gs, ...Ys, ...Xs],
+      bedHeads: rs,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  8205: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => eI,
-      e: () => QI,
-      h: () => MI,
-      j: () => TI,
-      m: () => OI,
-      q: () => WI,
-      t: () => gI
+  8215: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys,
+      h: () => Bs,
+      j: () => rs,
+      k: () => Gs,
+      l: () => Es,
+      p: () => fs,
+      r: () => Xs
     });
-    let WI = function(II) {
-        return II[II.DEFAULT = 0] = "DEFAULT", II[II.BOAT = 1] = "BOAT", II[II.GLIDER = 2] = "GLIDER", II[II.BALLOON = 3] = "BALLOON", II[II.SLEEPING = 4] = "SLEEPING", II[II.RIDING_MOB = 5] = "RIDING_MOB", II[II.CAR = 6] = "CAR", II[II.HOVERCRAFT = 7] = "HOVERCRAFT", II
+    let fs = function(ss) {
+        return ss[ss.DEFAULT = 0] = "DEFAULT", ss[ss.BOAT = 1] = "BOAT", ss[ss.GLIDER = 2] = "GLIDER", ss[ss.BALLOON = 3] = "BALLOON", ss[ss.SLEEPING = 4] = "SLEEPING", ss[ss.RIDING_MOB = 5] = "RIDING_MOB", ss[ss.CAR = 6] = "CAR", ss[ss.HOVERCRAFT = 7] = "HOVERCRAFT", ss
       }({}),
-      QI = function(II) {
-        return II[II.WOOD = 0] = "WOOD", II[II.OBSIDIAN = 1] = "OBSIDIAN", II[II.SPEED = 2] = "SPEED", II
+      Bs = function(ss) {
+        return ss[ss.WOOD = 0] = "WOOD", ss[ss.OBSIDIAN = 1] = "OBSIDIAN", ss[ss.SPEED = 2] = "SPEED", ss
       }({}),
-      TI = function(II) {
-        return II[II.WOOD = 0] = "WOOD", II[II.IRON = 1] = "IRON", II[II.GOLD = 2] = "GOLD", II[II.DIAMOND = 3] = "DIAMOND", II
+      Gs = function(ss) {
+        return ss[ss.WOOD = 0] = "WOOD", ss[ss.IRON = 1] = "IRON", ss[ss.GOLD = 2] = "GOLD", ss[ss.DIAMOND = 3] = "DIAMOND", ss
       }({}),
-      eI = function(II) {
-        return II[II.YELLOW = 0] = "YELLOW", II[II.WHITE = 1] = "WHITE", II[II.RED = 2] = "RED", II[II.PURPLE = 3] = "PURPLE", II[II.PINK = 4] = "PINK", II[II.ORANGE = 5] = "ORANGE", II[II.MAGENTA = 6] = "MAGENTA", II[II.LIME = 7] = "LIME", II[II.LIGHT_GRAY = 8] = "LIGHT_GRAY", II[II.LIGHT_BLUE = 9] = "LIGHT_BLUE", II[II.GREEN = 10] = "GREEN", II[II.GRAY = 11] = "GRAY", II[II.CYAN = 12] = "CYAN", II[II.BROWN = 13] = "BROWN", II[II.BLUE = 14] = "BLUE", II[II.BLACK = 15] = "BLACK", II
+      Ys = function(ss) {
+        return ss[ss.YELLOW = 0] = "YELLOW", ss[ss.WHITE = 1] = "WHITE", ss[ss.RED = 2] = "RED", ss[ss.PURPLE = 3] = "PURPLE", ss[ss.PINK = 4] = "PINK", ss[ss.ORANGE = 5] = "ORANGE", ss[ss.MAGENTA = 6] = "MAGENTA", ss[ss.LIME = 7] = "LIME", ss[ss.LIGHT_GRAY = 8] = "LIGHT_GRAY", ss[ss.LIGHT_BLUE = 9] = "LIGHT_BLUE", ss[ss.GREEN = 10] = "GREEN", ss[ss.GRAY = 11] = "GRAY", ss[ss.CYAN = 12] = "CYAN", ss[ss.BROWN = 13] = "BROWN", ss[ss.BLUE = 14] = "BLUE", ss[ss.BLACK = 15] = "BLACK", ss
       }({}),
-      gI = function(II) {
-        return II[II.ROTATION_1 = 0] = "ROTATION_1", II[II.ROTATION_2 = 1] = "ROTATION_2", II[II.ROTATION_3 = 2] = "ROTATION_3", II[II.ROTATION_4 = 3] = "ROTATION_4", II
+      Xs = function(ss) {
+        return ss[ss.ROTATION_1 = 0] = "ROTATION_1", ss[ss.ROTATION_2 = 1] = "ROTATION_2", ss[ss.ROTATION_3 = 2] = "ROTATION_3", ss[ss.ROTATION_4 = 3] = "ROTATION_4", ss
       }({}),
-      MI = function(II) {
-        return II[II.KART = 0] = "KART", II[II.OFF_ROADER = 1] = "OFF_ROADER", II[II.CAR = 2] = "CAR", II[II.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", II[II.ARMORED_CAR = 4] = "ARMORED_CAR", II[II.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", II[II.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", II[II.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", II
+      rs = function(ss) {
+        return ss[ss.KART = 0] = "KART", ss[ss.OFF_ROADER = 1] = "OFF_ROADER", ss[ss.CAR = 2] = "CAR", ss[ss.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ss[ss.ARMORED_CAR = 4] = "ARMORED_CAR", ss[ss.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ss[ss.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ss[ss.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ss
       }({});
-    WI.DEFAULT, WI.BOAT, QI.SPEED, WI.GLIDER, TI.DIAMOND, WI.BALLOON, eI.BLACK, WI.SLEEPING, gI.ROTATION_4, WI.RIDING_MOB, WI.CAR, MI.MOONSTONE_MINING_DRILL, WI.HOVERCRAFT;
-    let OI = function(II) {
-      return II[II.NORMAL = 0] = "NORMAL", II[II.GLIDING = 1] = "GLIDING", II[II.FLOATING = 2] = "FLOATING", II
+    fs.DEFAULT, fs.BOAT, Bs.SPEED, fs.GLIDER, Gs.DIAMOND, fs.BALLOON, Ys.BLACK, fs.SLEEPING, Xs.ROTATION_4, fs.RIDING_MOB, fs.CAR, rs.MOONSTONE_MINING_DRILL, fs.HOVERCRAFT;
+    let Es = function(ss) {
+      return ss[ss.NORMAL = 0] = "NORMAL", ss[ss.GLIDING = 1] = "GLIDING", ss[ss.FLOATING = 2] = "FLOATING", ss
     }({})
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

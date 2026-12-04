@@ -1,80 +1,80 @@
 export const id = 656;
 export const ids = [656];
 export const modules = {
-  56408: (II, RI, sI) => {
-    sI.d(RI, {
-      ensureLocalBloxdTypes: () => wI
+  56423: (ss, ds, xs) => {
+    xs.d(ds, {
+      ensureLocalBloxdTypes: () => is
     });
-    var WI = sI(6401),
-      QI = sI(56124),
-      TI = sI(56121),
-      eI = sI(39969),
-      gI = sI(39984),
-      MI = sI(39991);
-    const OI = JSON.stringify({
+    var fs = xs(6570),
+      Bs = xs(56131),
+      Gs = xs(56124),
+      Ys = xs(40003),
+      Xs = xs(40014),
+      rs = xs(40025);
+    const Es = JSON.stringify({
       name: "@bloxd",
       types: "index.d.ts"
     }, null, "\t") + "\n";
 
-    function lI(II) {
-      return II.replace(/^\//, "")
+    function qs(ss) {
+      return ss.replace(/^\//, "")
     }
 
-    function AI(II) {
-      return lI((0, gI.r)(II.name, "")).replace(/\/$/, "")
+    function Ns(ss) {
+      return qs((0, Xs.v)(ss.name, "")).replace(/\/$/, "")
     }
 
-    function cI(II) {
-      return II.typesVfsPath.slice(II.typesVfsPath.lastIndexOf("/") + 1)
+    function Ks(ss) {
+      return ss.typesVfsPath.slice(ss.typesVfsPath.lastIndexOf("/") + 1)
     }
 
-    function zI(II) {
+    function ws(ss) {
       return JSON.stringify({
-        name: II.specifier,
-        types: cI(II)
+        name: ss.specifier,
+        types: Ks(ss)
       }, null, "\t") + "\n"
     }
-    async function JI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-      const sI = [];
-      for await (const [WI, QI] of II.entries()) {
-        const II = RI ? `${RI}/${WI}` : WI;
-        "directory" !== QI.kind ? sI.push(II) : sI.push(...await JI(QI, II))
+    async function Ls(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+      const xs = [];
+      for await (const [fs, Bs] of ss.entries()) {
+        const ss = ds ? `${ds}/${fs}` : fs;
+        "directory" !== Bs.kind ? xs.push(ss) : xs.push(...await Ls(Bs, ss))
       }
-      return sI
+      return xs
     }
-    async function qI(II, RI, sI) {
-      const WI = AI(RI),
-        QI = await (0, MI.m)(II, WI);
-      if (!QI) return;
-      const TI = new Set([cI(RI), "package.json"]);
-      if (sI)
-        for (const MI of Object.keys(RI.files)) TI.add(MI);
-      const eI = await JI(QI),
-        gI = new Set;
-      for (const AI of eI) {
-        if (TI.has(AI)) continue;
-        await (0, MI.E)(II, `${WI}/${AI}`);
-        const RI = AI.split("/");
-        for (let II = 1; II < RI.length; II++) gI.add(RI.slice(0, II).join("/"))
+    async function Vs(ss, ds, xs) {
+      const fs = Ns(ds),
+        Bs = await (0, rs.o)(ss, fs);
+      if (!Bs) return;
+      const Gs = new Set([Ks(ds), "package.json"]);
+      if (xs)
+        for (const rs of Object.keys(ds.files)) Gs.add(rs);
+      const Ys = await Ls(Bs),
+        Xs = new Set;
+      for (const Ns of Ys) {
+        if (Gs.has(Ns)) continue;
+        await (0, rs.H)(ss, `${fs}/${Ns}`);
+        const ds = Ns.split("/");
+        for (let ss = 1; ss < ds.length; ss++) Xs.add(ds.slice(0, ss).join("/"))
       }
-      const OI = [...gI].sort(((II, RI) => RI.split("/").length - II.split("/").length));
-      for (const AI of OI) try {
-        await (0, MI.E)(II, `${WI}/${AI}`)
-      } catch (lI) {
-        if (lI instanceof DOMException && "InvalidModificationError" === lI.name) continue;
-        throw lI
+      const Es = [...Xs].sort(((ss, ds) => ds.split("/").length - ss.split("/").length));
+      for (const Ns of Es) try {
+        await (0, rs.H)(ss, `${fs}/${Ns}`)
+      } catch (qs) {
+        if (qs instanceof DOMException && "InvalidModificationError" === qs.name) continue;
+        throw qs
       }
     }
 
-    function XI(II) {
-      const RI = {
+    function Fs(ss) {
+      const ds = {
         "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
       };
-      for (const WI of Object.values(eI.f)) RI[WI.specifier] = [`.${WI.typesVfsPath}`];
-      const sI = [];
-      for (const WI of II)
-        for (const II of Object.keys(WI.files)) sI.push(lI((0, gI.r)(WI.name, II)));
+      for (const fs of Object.values(Ys.f)) ds[fs.specifier] = [`.${fs.typesVfsPath}`];
+      const xs = [];
+      for (const fs of ss)
+        for (const ss of Object.keys(fs.files)) xs.push(qs((0, Xs.v)(fs.name, ss)));
       return JSON.stringify({
         compilerOptions: {
           allowJs: !0,
@@ -87,26 +87,26 @@ export const modules = {
           noLib: !0,
           skipLibCheck: !0,
           baseUrl: ".",
-          paths: RI
+          paths: ds
         },
         include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
-        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...sI]
+        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...xs]
       }, null, "\t") + "\n"
     }
-    async function wI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-      const sI = new Set(RI.map((II => II.name))),
-        cI = Object.values(eI.f).flatMap((RI => {
-          const WI = lI(RI.typesVfsPath),
-            QI = `${AI(RI)}/package.json`;
-          return [...sI.has(RI.name) ? Object.entries(RI.files).map((sI => {
-            let [WI, QI] = sI;
-            return (0, MI.I)(II, lI((0, gI.r)(RI.name, WI)), QI)
-          })) : [], (0, MI.I)(II, WI, RI.types), (0, MI.I)(II, QI, zI(RI))]
+    async function is(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+      const xs = new Set(ds.map((ss => ss.name))),
+        Ks = Object.values(Ys.f).flatMap((ds => {
+          const fs = qs(ds.typesVfsPath),
+            Bs = `${Ns(ds)}/package.json`;
+          return [...xs.has(ds.name) ? Object.entries(ds.files).map((xs => {
+            let [fs, Bs] = xs;
+            return (0, rs.O)(ss, qs((0, Xs.v)(ds.name, fs)), Bs)
+          })) : [], (0, rs.O)(ss, fs, ds.types), (0, rs.O)(ss, Bs, ws(ds))]
         }));
-      await Promise.all([(0, MI.I)(II, "node_modules/@bloxd/index.d.ts", WI.default), (0, MI.I)(II, "node_modules/@bloxd/globals.d.ts", TI.b), (0, MI.I)(II, "node_modules/@bloxd/lib.d.ts", QI.d), (0, MI.I)(II, "node_modules/@bloxd/package.json", OI), (0, MI.I)(II, "tsconfig.json", XI(RI)), ...cI]), await Promise.all(Object.values(eI.f).map((RI => qI(II, RI, sI.has(RI.name)))))
+      await Promise.all([(0, rs.O)(ss, "node_modules/@bloxd/index.d.ts", fs.default), (0, rs.O)(ss, "node_modules/@bloxd/globals.d.ts", Gs.c), (0, rs.O)(ss, "node_modules/@bloxd/lib.d.ts", Bs.c), (0, rs.O)(ss, "node_modules/@bloxd/package.json", Es), (0, rs.O)(ss, "tsconfig.json", Fs(ds)), ...Ks]), await Promise.all(Object.values(Ys.f).map((ds => Vs(ss, ds, xs.has(ds.name)))))
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

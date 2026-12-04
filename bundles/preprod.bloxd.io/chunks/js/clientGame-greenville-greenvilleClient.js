@@ -1,75 +1,75 @@
 export const id = 22;
 export const ids = [22];
 export const modules = {
-  36594: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => TI
+  36659: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs
     });
-    var WI = sI(6034),
-      QI = sI(6036);
+    var fs = xs(5946),
+      Bs = xs(5948);
 
-    function TI(II) {
+    function Gs(ss) {
       let {
-        children: RI,
-        showing: sI,
-        globallyUniqueKey: TI,
-        alwaysMountChildren: eI = !1,
-        doGameplayStartStopOnShow: gI = !0,
-        keepsMovement: MI = !1
-      } = II;
-      return (0, QI.d)(!0, sI, TI, MI), (0, WI.c)(gI, sI), sI || eI ? RI : null
+        children: ds,
+        showing: xs,
+        globallyUniqueKey: Gs,
+        alwaysMountChildren: Ys = !1,
+        doGameplayStartStopOnShow: Xs = !0,
+        keepsMovement: rs = !1
+      } = ss;
+      return (0, Bs.c)(!0, xs, Gs, rs), (0, fs.d)(Xs, xs), xs || Ys ? ds : null
     }
   },
-  39796: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => eI,
-      g: () => QI,
-      k: () => TI
+  39838: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ys,
+      d: () => Bs,
+      f: () => Gs
     });
-    var WI = sI(73);
+    var fs = xs(66);
 
-    function QI(II) {
-      return gI(II, MI)
+    function Bs(ss) {
+      return Xs(ss, rs)
     }
 
-    function TI(II) {
-      return gI(II, OI)
+    function Gs(ss) {
+      return Xs(ss, Es)
     }
 
-    function eI(II) {
-      return `${Math.floor(II/60)}:${String(II%60).padStart(2,"0")}`
+    function Ys(ss) {
+      return `${Math.floor(ss/60)}:${String(ss%60).padStart(2,"0")}`
     }
 
-    function gI(II, RI) {
-      const [, sI] = (0, WI.useState)(null);
-      return (0, WI.useEffect)((() => {
-        if (0 === II) return;
-        const WI = window.setInterval((() => {
-          const WI = RI(II);
-          sI((RI => (null === RI || void 0 === RI ? void 0 : RI.endsAt) === II && RI.value === WI ? RI : {
-            endsAt: II,
-            value: WI
+    function Xs(ss, ds) {
+      const [, xs] = (0, fs.useState)(null);
+      return (0, fs.useEffect)((() => {
+        if (0 === ss) return;
+        const fs = window.setInterval((() => {
+          const fs = ds(ss);
+          xs((ds => (null === ds || void 0 === ds ? void 0 : ds.endsAt) === ss && ds.value === fs ? ds : {
+            endsAt: ss,
+            value: fs
           }))
         }), 250);
         return () => {
-          window.clearInterval(WI)
+          window.clearInterval(fs)
         }
-      }), [II, RI]), RI(II)
+      }), [ss, ds]), ds(ss)
     }
 
-    function MI(II) {
-      return (II - performance.now()) / 1e3
+    function rs(ss) {
+      return (ss - performance.now()) / 1e3
     }
 
-    function OI(II) {
-      return Math.max(0, Math.ceil(MI(II)))
+    function Es(ss) {
+      return Math.max(0, Math.ceil(rs(ss)))
     }
   },
-  39841: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => QI
+  39872: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Bs
     });
-    const WI = [{
+    const fs = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -86,178 +86,178 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function QI(II, RI, sI) {
-      const QI = Math.abs(II - RI),
-        TI = Date.now() - sI;
-      for (const eI of WI)
-        if (II < eI.maxDist) return QI >= eI.hardUpdateDist || TI > eI.timeBetweenSoftChecks && QI >= eI.softUpdateDist;
+    function Bs(ss, ds, xs) {
+      const Bs = Math.abs(ss - ds),
+        Gs = Date.now() - xs;
+      for (const Ys of fs)
+        if (ss < Ys.maxDist) return Bs >= Ys.hardUpdateDist || Gs > Ys.timeBetweenSoftChecks && Bs >= Ys.softUpdateDist;
       return !1
     }
   },
-  41718: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => MI,
-      g: () => eI,
-      i: () => gI,
-      m: () => OI,
-      o: () => AI,
-      q: () => cI,
-      s: () => lI
+  41798: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => rs,
+      e: () => Ys,
+      h: () => Xs,
+      l: () => Es,
+      n: () => Ns,
+      o: () => Ks,
+      q: () => qs
     });
-    const WI = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      QI = [0, 1, 2, 0, 2, 3],
-      TI = [4, 5];
+    const fs = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      Bs = [0, 1, 2, 0, 2, 3],
+      Gs = [4, 5];
 
-    function eI(II, RI, sI, WI, QI) {
-      for (let eI = 0; eI < 6; eI++) TI.includes(eI) === QI && zI(II, RI, sI, WI, eI)
+    function Ys(ss, ds, xs, fs, Bs) {
+      for (let Ys = 0; Ys < 6; Ys++) Gs.includes(Ys) === Bs && ws(ss, ds, xs, fs, Ys)
     }
 
-    function gI(II, RI, sI, WI) {
-      for (let QI = 0; QI < 6; QI++) zI(II, RI, sI, WI, QI)
+    function Xs(ss, ds, xs, fs) {
+      for (let Bs = 0; Bs < 6; Bs++) ws(ss, ds, xs, fs, Bs)
     }
 
-    function MI(II, RI, sI, WI, QI) {
-      for (let TI = 0; TI < 3; TI++) {
-        const [eI, MI] = [(TI + 1) % 3, (TI + 2) % 3];
-        for (const OI of [-1, 1])
-          for (const lI of [-1, 1]) {
-            const AI = [sI[0], sI[1], sI[2]];
-            AI[eI] += OI * WI[eI] / 2, AI[MI] += lI * WI[MI] / 2;
-            const cI = [QI, QI, QI];
-            cI[TI] = WI[TI] + QI, gI(II, RI, AI, cI)
+    function rs(ss, ds, xs, fs, Bs) {
+      for (let Gs = 0; Gs < 3; Gs++) {
+        const [Ys, rs] = [(Gs + 1) % 3, (Gs + 2) % 3];
+        for (const Es of [-1, 1])
+          for (const qs of [-1, 1]) {
+            const Ns = [xs[0], xs[1], xs[2]];
+            Ns[Ys] += Es * fs[Ys] / 2, Ns[rs] += qs * fs[rs] / 2;
+            const Ks = [Bs, Bs, Bs];
+            Ks[Gs] = fs[Gs] + Bs, Xs(ss, ds, Ns, Ks)
           }
       }
     }
 
-    function OI(II, RI, sI, TI, eI) {
-      for (let gI = 0; gI < 6; gI++)
-        for (const MI of [0, 1]) {
-          const [OI, lI, AI] = [MI + 2, MI + 1, (MI + 3) % 4], cI = II.length / 3;
-          for (const [RI, QI] of [
-              [MI, lI],
-              [OI, lI],
-              [OI, AI],
-              [MI, AI]
+    function Es(ss, ds, xs, Gs, Ys) {
+      for (let Xs = 0; Xs < 6; Xs++)
+        for (const rs of [0, 1]) {
+          const [Es, qs, Ns] = [rs + 2, rs + 1, (rs + 3) % 4], Ks = ss.length / 3;
+          for (const [ds, Bs] of [
+              [rs, qs],
+              [Es, qs],
+              [Es, Ns],
+              [rs, Ns]
             ])
-            for (let MI = 0; MI < 3; MI++) {
-              const OI = WI[3 * (4 * gI + RI) + MI],
-                lI = WI[3 * (4 * gI + QI) + MI];
-              II.push((OI + (lI - OI) * eI) * TI / 2 + sI[MI])
+            for (let rs = 0; rs < 3; rs++) {
+              const Es = fs[3 * (4 * Xs + ds) + rs],
+                qs = fs[3 * (4 * Xs + Bs) + rs];
+              ss.push((Es + (qs - Es) * Ys) * Gs / 2 + xs[rs])
             }
-          for (const II of QI) RI.push(cI + II)
+          for (const ss of Bs) ds.push(Ks + ss)
         }
     }
 
-    function lI(II, RI, sI) {
-      const WI = [RI[0] - II[0], RI[1] - II[1], RI[2] - II[2]],
-        QI = [(II[0] + RI[0]) / 2, (II[1] + RI[1]) / 2, (II[2] + RI[2]) / 2],
-        TI = [];
-      for (let eI = 0; eI < 3; eI++) {
-        const gI = (eI + 1) % 3,
-          MI = (eI + 2) % 3;
-        for (const OI of [II[gI], RI[gI]])
-          for (const lI of [II[MI], RI[MI]]) {
-            const II = [0, 0, 0],
-              RI = [sI, sI, sI];
-            II[eI] = QI[eI], RI[eI] = WI[eI] + sI, II[gI] = OI, II[MI] = lI, TI.push([II, RI])
+    function qs(ss, ds, xs) {
+      const fs = [ds[0] - ss[0], ds[1] - ss[1], ds[2] - ss[2]],
+        Bs = [(ss[0] + ds[0]) / 2, (ss[1] + ds[1]) / 2, (ss[2] + ds[2]) / 2],
+        Gs = [];
+      for (let Ys = 0; Ys < 3; Ys++) {
+        const Xs = (Ys + 1) % 3,
+          rs = (Ys + 2) % 3;
+        for (const Es of [ss[Xs], ds[Xs]])
+          for (const qs of [ss[rs], ds[rs]]) {
+            const ss = [0, 0, 0],
+              ds = [xs, xs, xs];
+            ss[Ys] = Bs[Ys], ds[Ys] = fs[Ys] + xs, ss[Xs] = Es, ss[rs] = qs, Gs.push([ss, ds])
           }
       }
-      return TI
+      return Gs
     }
 
-    function AI(II, RI, sI) {
-      const WI = RI[0][0],
-        QI = [],
-        TI = [];
-      for (const [eI, MI] of RI) gI(QI, TI, [eI[0] - WI[0], eI[1] - WI[1], eI[2] - WI[2]], MI);
-      return II.createGameMesh({
-        positions: QI,
-        indices: TI
-      }, sI, WI)
+    function Ns(ss, ds, xs) {
+      const fs = ds[0][0],
+        Bs = [],
+        Gs = [];
+      for (const [Ys, rs] of ds) Xs(Bs, Gs, [Ys[0] - fs[0], Ys[1] - fs[1], Ys[2] - fs[2]], rs);
+      return ss.createGameMesh({
+        positions: Bs,
+        indices: Gs
+      }, xs, fs)
     }
 
-    function cI(II, RI, sI, WI) {
-      const QI = [],
-        TI = [];
-      for (const [eI, MI, OI, lI, AI, cI] of RI) gI(QI, TI, [lI + .5, AI + .5, cI + .5], [eI, MI, OI]);
-      return II.createGameMesh({
-        positions: QI,
-        indices: TI
-      }, sI, WI)
+    function Ks(ss, ds, xs, fs) {
+      const Bs = [],
+        Gs = [];
+      for (const [Ys, rs, Es, qs, Ns, Ks] of ds) Xs(Bs, Gs, [qs + .5, Ns + .5, Ks + .5], [Ys, rs, Es]);
+      return ss.createGameMesh({
+        positions: Bs,
+        indices: Gs
+      }, xs, fs)
     }
 
-    function zI(II, RI, sI, TI, eI) {
-      let [gI, MI, OI] = sI, [lI, AI, cI] = TI;
-      const zI = II.length / 3;
-      for (let QI = 4 * eI; QI < 4 * eI + 4; QI++) II.push(WI[3 * QI] * lI / 2 + gI, WI[3 * QI + 1] * AI / 2 + MI, WI[3 * QI + 2] * cI / 2 + OI);
-      for (const WI of QI) RI.push(zI + WI)
-    }
-  },
-  41677: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => eI,
-      i: () => gI
-    });
-    var WI = sI(421),
-      QI = sI(36625),
-      TI = sI(5214);
-
-    function eI(II) {
-      const RI = (0, TI.d)(II);
-      return (0, WI.ic)(II, void 0 === RI ? void 0 : (0, QI.displayNameOf)(RI))
-    }
-
-    function gI(II, RI) {
-      return II(eI(RI))
+    function ws(ss, ds, xs, Gs, Ys) {
+      let [Xs, rs, Es] = xs, [qs, Ns, Ks] = Gs;
+      const ws = ss.length / 3;
+      for (let Bs = 4 * Ys; Bs < 4 * Ys + 4; Bs++) ss.push(fs[3 * Bs] * qs / 2 + Xs, fs[3 * Bs + 1] * Ns / 2 + rs, fs[3 * Bs + 2] * Ks / 2 + Es);
+      for (const fs of Bs) ds.push(ws + fs)
     }
   },
-  41679: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => TI,
-      g: () => gI,
-      h: () => eI
+  41754: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Ys,
+      h: () => Xs
     });
-    var WI = sI(950);
-    const QI = "(max-height: 420px), (max-width: 650px)";
+    var fs = xs(456),
+      Bs = xs(36692),
+      Gs = xs(5161);
 
-    function TI() {
-      return (0, WI.b)(QI)
+    function Ys(ss) {
+      const ds = (0, Gs.b)(ss);
+      return (0, fs.vc)(ss, void 0 === ds ? void 0 : (0, Bs.displayNameOf)(ds))
     }
 
-    function eI(II) {
-      return (0, WI.g)(QI, II)
-    }
-
-    function gI() {
-      return (0, WI.f)(QI)
+    function Xs(ss, ds) {
+      return ss(Ys(ds))
     }
   },
-  41687: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => eI,
-      d: () => TI
+  41760: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Gs,
+      d: () => Xs,
+      f: () => Ys
     });
-    const WI = new WeakMap;
+    var fs = xs(1201);
+    const Bs = "(max-height: 420px), (max-width: 650px)";
 
-    function QI(II) {
-      let RI = WI.get(II);
-      return RI || (RI = {
-        hidden: II.hidden,
+    function Gs() {
+      return (0, fs.e)(Bs)
+    }
+
+    function Ys(ss) {
+      return (0, fs.h)(Bs, ss)
+    }
+
+    function Xs() {
+      return (0, fs.g)(Bs)
+    }
+  },
+  41767: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ys,
+      g: () => Gs
+    });
+    const fs = new WeakMap;
+
+    function Bs(ss) {
+      let ds = fs.get(ss);
+      return ds || (ds = {
+        hidden: ss.hidden,
         x: NaN,
         y: NaN
-      }, WI.set(II, RI)), RI
+      }, fs.set(ss, ds)), ds
     }
 
-    function TI(II, RI) {
-      const sI = QI(II);
-      sI.hidden !== RI && (sI.hidden = RI, II.hidden = RI)
+    function Gs(ss, ds) {
+      const xs = Bs(ss);
+      xs.hidden !== ds && (xs.hidden = ds, ss.hidden = ds)
     }
 
-    function eI(II, RI, sI) {
-      const WI = QI(II);
-      WI.x === RI && WI.y === sI || (WI.x = RI, WI.y = sI, II.style.translate = `${RI}vw ${sI}vh`)
+    function Ys(ss, ds, xs) {
+      const fs = Bs(ss);
+      fs.x === ds && fs.y === xs || (fs.x = ds, fs.y = xs, ss.style.translate = `${ds}vw ${xs}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

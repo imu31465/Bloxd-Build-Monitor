@@ -1,136 +1,136 @@
 export const id = 24;
 export const ids = [24];
 export const modules = {
-  39761: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => XI,
-      d: () => wI,
-      h: () => cI,
-      j: () => AI
+  39810: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Fs,
+      h: () => is,
+      j: () => Ks,
+      m: () => Ns
     });
-    var WI = sI(36594),
-      QI = sI(3878),
-      TI = sI(3880),
-      eI = sI(10712),
-      gI = sI(1825),
-      MI = sI(73),
-      OI = sI(95),
-      lI = sI(1575);
+    var fs = xs(36659),
+      Bs = xs(3872),
+      Gs = xs(3875),
+      Ys = xs(10785),
+      Xs = xs(1765),
+      rs = xs(66),
+      Es = xs(88),
+      qs = xs(1518);
 
-    function AI() {
-      var II;
-      return (0, gI.i)(QI.f, (0, QI.z)()), (0, lI.jsx)(lI.Fragment, {
-        children: null === (II = (0, QI.z)()) || void 0 === II ? void 0 : II.content
+    function Ns() {
+      var ss;
+      return (0, Xs.f)(Bs.i, (0, Bs.A)()), (0, qs.jsx)(qs.Fragment, {
+        children: null === (ss = (0, Bs.A)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function cI(II) {
-      var RI;
+    function Ks(ss) {
+      var ds;
       let {
-        show: sI
-      } = II;
-      (0, gI.i)(QI.f, (0, QI.z)());
-      const OI = null === (RI = (0, QI.z)()) || void 0 === RI ? void 0 : RI.menu;
-      return (0, MI.useEffect)((() => {
-        var II;
-        sI || (null === OI || void 0 === OI || null === (II = OI.onClose) || void 0 === II || II.call(OI), (0, TI.p)())
-      }), [sI, OI]), (0, MI.useEffect)((() => sI ? (0, eI.f)(TI.y, TI.h) : void 0), [sI]), (0, lI.jsx)(WI.b, {
-        showing: sI,
+        show: xs
+      } = ss;
+      (0, Xs.f)(Bs.i, (0, Bs.A)());
+      const Es = null === (ds = (0, Bs.A)()) || void 0 === ds ? void 0 : ds.menu;
+      return (0, rs.useEffect)((() => {
+        var ss;
+        xs || (null === Es || void 0 === Es || null === (ss = Es.onClose) || void 0 === ss || ss.call(Es), (0, Gs.r)())
+      }), [xs, Es]), (0, rs.useEffect)((() => xs ? (0, Ys.i)(Gs.A, Gs.f) : void 0), [xs]), (0, qs.jsx)(fs.e, {
+        showing: xs,
         globallyUniqueKey: "clientGameMenu",
-        children: null === OI || void 0 === OI ? void 0 : OI.content
+        children: null === Es || void 0 === Es ? void 0 : Es.content
       })
     }
-    const zI = new Map,
-      JI = new Set;
+    const ws = new Map,
+      Ls = new Set;
 
-    function qI(II, RI) {
-      RI ? zI.set(II, RI) : zI.delete(II);
-      for (const sI of JI) sI()
+    function Vs(ss, ds) {
+      ds ? ws.set(ss, ds) : ws.delete(ss);
+      for (const xs of Ls) xs()
     }
 
-    function XI(II) {
+    function Fs(ss) {
       let {
-        placement: RI = "bottom"
-      } = II;
-      const sI = (0, MI.useRef)(null);
-      return (0, MI.useLayoutEffect)((() => {
-        const II = sI.current;
-        return qI(RI, II), () => {
-          zI.get(RI) === II && qI(RI, null)
+        placement: ds = "bottom"
+      } = ss;
+      const xs = (0, rs.useRef)(null);
+      return (0, rs.useLayoutEffect)((() => {
+        const ss = xs.current;
+        return Vs(ds, ss), () => {
+          ws.get(ds) === ss && Vs(ds, null)
         }
-      }), [RI]), (0, lI.jsx)("div", {
-        ref: sI,
-        id: `clientGameHud-${RI}`,
+      }), [ds]), (0, qs.jsx)("div", {
+        ref: xs,
+        id: `clientGameHud-${ds}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function wI(II) {
+    function is(ss) {
       let {
-        children: RI,
-        placement: sI = "bottom"
-      } = II;
-      const [WI, QI] = (0, MI.useState)((() => {
-        var II;
-        return null !== (II = zI.get(sI)) && void 0 !== II ? II : null
+        children: ds,
+        placement: xs = "bottom"
+      } = ss;
+      const [fs, Bs] = (0, rs.useState)((() => {
+        var ss;
+        return null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null
       }));
-      return (0, MI.useEffect)((() => {
-        const II = () => {
-          var II;
-          QI(null !== (II = zI.get(sI)) && void 0 !== II ? II : null)
+      return (0, rs.useEffect)((() => {
+        const ss = () => {
+          var ss;
+          Bs(null !== (ss = ws.get(xs)) && void 0 !== ss ? ss : null)
         };
-        return JI.add(II), II(), () => {
-          JI.delete(II)
+        return Ls.add(ss), ss(), () => {
+          Ls.delete(ss)
         }
-      }), [sI]), WI ? (0, OI.createPortal)(RI, WI) : null
+      }), [xs]), fs ? (0, Es.createPortal)(ds, fs) : null
     }
   },
-  36594: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => TI
+  36659: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs
     });
-    var WI = sI(6034),
-      QI = sI(6036);
+    var fs = xs(5946),
+      Bs = xs(5948);
 
-    function TI(II) {
+    function Gs(ss) {
       let {
-        children: RI,
-        showing: sI,
-        globallyUniqueKey: TI,
-        alwaysMountChildren: eI = !1,
-        doGameplayStartStopOnShow: gI = !0,
-        keepsMovement: MI = !1
-      } = II;
-      return (0, QI.d)(!0, sI, TI, MI), (0, WI.c)(gI, sI), sI || eI ? RI : null
+        children: ds,
+        showing: xs,
+        globallyUniqueKey: Gs,
+        alwaysMountChildren: Ys = !1,
+        doGameplayStartStopOnShow: Xs = !0,
+        keepsMovement: rs = !1
+      } = ss;
+      return (0, Bs.c)(!0, xs, Gs, rs), (0, fs.d)(Xs, xs), xs || Ys ? ds : null
     }
   },
-  10712: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => TI,
-      f: () => QI
+  10785: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Gs,
+      i: () => Bs
     });
-    let WI = null;
-    const QI = function(II) {
-        const RI = {
-          cycle: II,
+    let fs = null;
+    const Bs = function(ss) {
+        const ds = {
+          cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return WI = RI, () => {
-          WI === RI && (WI = null)
+        return fs = ds, () => {
+          fs === ds && (fs = null)
         }
       },
-      TI = () => {
-        var II;
-        return null !== (II = WI) && void 0 !== II && II.canCycle() ? WI.cycle : null
+      Gs = () => {
+        var ss;
+        return null !== (ss = fs) && void 0 !== ss && ss.canCycle() ? fs.cycle : null
       }
   },
-  42846: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      default: () => IR
+  42934: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      default: () => dj
     });
-    const WI = {
+    const fs = {
       trader: {
         name: "Lucky Trader",
         shopTab: "Basic Blocks"
@@ -140,271 +140,271 @@ export const modules = {
         shopTab: "Team Upgrades"
       }
     };
-    var QI = sI(73),
-      TI = sI(41202),
-      eI = sI(421);
-    const gI = ["Basic", "Rare", "Super"];
+    var Bs = xs(66),
+      Gs = xs(41280),
+      Ys = xs(456);
+    const Xs = ["Basic", "Rare", "Super"];
 
-    function MI(II, RI) {
-      return `${"Basic"===RI?"":`${RI} `}${"Simple"===II?"":`${II} `}Lucky Block`
+    function rs(ss, ds) {
+      return `${"Basic"===ds?"":`${ds} `}${"Simple"===ss?"":`${ss} `}Lucky Block`
     }
-    const OI = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((II => gI.map((RI => [MI(II, RI), {
-      category: II,
-      rarity: RI
+    const Es = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((ss => Xs.map((ds => [rs(ss, ds), {
+      category: ss,
+      rarity: ds
     }])))));
-    OI.keys();
+    Es.keys();
 
-    function lI(II) {
-      return OI.get(II)
+    function qs(ss) {
+      return Es.get(ss)
     }
-    const AI = "Obsidian",
-      cI = ["Cobweb"],
-      zI = [...["Red", "Blue", "Green", "Yellow"].map((II => `${(0,eI.bb)(II)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", AI, ...cI];
+    const Ns = "Obsidian",
+      Ks = ["Cobweb"],
+      ws = [...["Red", "Blue", "Green", "Yellow"].map((ss => `${(0,Ys.eb)(ss)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", Ns, ...Ks];
 
-    function JI(II) {
-      return zI.includes(II)
+    function Ls(ss) {
+      return ws.includes(ss)
     }
-    var qI = sI(744);
+    var Vs = xs(744);
 
-    function XI(II, RI) {
-      const sI = lI(II);
-      if (sI) {
-        const II = lI(RI);
-        if (!II) return;
-        const WI = gI.length - 1 - gI.indexOf(II.rarity);
-        return (II.category === sI.category ? 0 : 1) * gI.length + WI
+    function Fs(ss, ds) {
+      const xs = qs(ss);
+      if (xs) {
+        const ss = qs(ds);
+        if (!ss) return;
+        const fs = Xs.length - 1 - Xs.indexOf(ss.rarity);
+        return (ss.category === xs.category ? 0 : 1) * Xs.length + fs
       }
-      if (!JI(II)) return;
-      if (RI === II) return 0;
-      const WI = II => JI(II) && !cI.includes(II) && II !== AI;
-      return WI(II) && WI(RI) ? 1 : void 0
+      if (!Ls(ss)) return;
+      if (ds === ss) return 0;
+      const fs = ss => Ls(ss) && !Ks.includes(ss) && ss !== Ns;
+      return fs(ss) && fs(ds) ? 1 : void 0
     }
-    const wI = [...Array.from({
-      length: qI.r - qI.o
-    }, ((II, RI) => qI.o + RI)), ...Array.from({
-      length: qI.o
-    }, ((II, RI) => RI))];
-    class EI {
-      constructor(II) {
-        this.inventory = II, this.pending = new Map
+    const is = [...Array.from({
+      length: Vs.q - Vs.o
+    }, ((ss, ds) => Vs.o + ds)), ...Array.from({
+      length: Vs.o
+    }, ((ss, ds) => ds))];
+    class Os {
+      constructor(ss) {
+        this.inventory = ss, this.pending = new Map
       }
-      onPlace(II) {
-        var RI;
-        const sI = this.inventory.selectedSlot(),
-          WI = this.inventory.itemAt(sI);
-        (null === WI || void 0 === WI ? void 0 : WI.name) === II && (null !== (RI = WI.amount) && void 0 !== RI ? RI : 1) <= 1 && kI(II) && this.pending.set(sI, II)
+      onPlace(ss) {
+        var ds;
+        const xs = this.inventory.selectedSlot(),
+          fs = this.inventory.itemAt(xs);
+        (null === fs || void 0 === fs ? void 0 : fs.name) === ss && (null !== (ds = fs.amount) && void 0 !== ds ? ds : 1) <= 1 && ps(ss) && this.pending.set(xs, ss)
       }
-      onDrop(II, RI) {
-        RI < qI.o && null === this.inventory.itemAt(RI) && kI(II) && this.refill(RI, II)
+      onDrop(ss, ds) {
+        ds < Vs.o && null === this.inventory.itemAt(ds) && ps(ss) && this.refill(ds, ss)
       }
-      nA() {
-        const II = [...this.pending];
+      zE() {
+        const ss = [...this.pending];
         this.pending.clear();
-        for (const [RI, sI] of II) null === this.inventory.itemAt(RI) && this.refill(RI, sI)
+        for (const [ds, xs] of ss) null === this.inventory.itemAt(ds) && this.refill(ds, xs)
       }
-      refill(II, RI) {
-        const sI = function(II, RI, sI, WI) {
-          let QI, TI = 1 / 0;
-          for (const eI of wI) {
-            if (eI === RI) continue;
-            const gI = WI(eI);
-            if (!gI || eI < qI.o && RI !== sI) continue;
-            const MI = XI(II, gI.name);
-            void 0 !== MI && MI < TI && (QI = eI, TI = MI)
+      refill(ss, ds) {
+        const xs = function(ss, ds, xs, fs) {
+          let Bs, Gs = 1 / 0;
+          for (const Ys of is) {
+            if (Ys === ds) continue;
+            const Xs = fs(Ys);
+            if (!Xs || Ys < Vs.o && ds !== xs) continue;
+            const rs = Fs(ss, Xs.name);
+            void 0 !== rs && rs < Gs && (Bs = Ys, Gs = rs)
           }
-          return QI
-        }(RI, II, this.inventory.selectedSlot(), this.inventory.itemAt);
-        void 0 !== sI && this.inventory.swap(II, sI)
+          return Bs
+        }(ds, ss, this.inventory.selectedSlot(), this.inventory.itemAt);
+        void 0 !== xs && this.inventory.swap(ss, xs)
       }
     }
 
-    function kI(II) {
-      return !!lI(II) || JI(II)
+    function ps(ss) {
+      return !!qs(ss) || Ls(ss)
     }
-    var bI = sI(3878),
-      xI = sI(95),
-      SI = sI(1368),
-      HI = sI.n(SI);
-    const pI = "Lucky Clover",
-      vI = {
+    var us = xs(3872),
+      gs = xs(88),
+      es = xs(1311),
+      Rs = xs.n(es);
+    const Ss = "Lucky Clover",
+      bs = {
         Basic: [35, 45],
         Rare: [100, 130],
         Super: [250, 330]
       };
 
-    function KI(II) {
-      return vI[II][0]
+    function Ws(ss) {
+      return bs[ss][0]
     }
 
-    function rI(II) {
-      return gI.filter((RI => II >= KI(RI)))
+    function cs(ss) {
+      return Xs.filter((ds => ss >= Ws(ds)))
     }
-    var dI = sI(406),
-      jI = sI(3850),
-      nI = sI(30),
-      ZI = sI(4157),
-      LI = sI(2579),
-      CI = sI(39761),
-      FI = sI(1747);
-    var iI = sI(5038),
-      mI = sI(1575);
-    const VI = {
-      Basic: eI.L.whiteUiText,
-      Rare: eI.L.goldUiText,
-      Super: eI.L.cyanUiText
+    var Hs = xs(447),
+      vs = xs(3847),
+      Us = xs(16),
+      Ts = xs(4126),
+      ys = xs(2492),
+      Zs = xs(39810),
+      Cs = xs(1676);
+    var As = xs(4989),
+      zs = xs(1518);
+    const as = {
+      Basic: Ys.M.whiteUiText,
+      Rare: Ys.M.goldUiText,
+      Super: Ys.M.cyanUiText
     };
-    let DI = 1;
+    let ls = 1;
 
-    function BI() {
-      const II = (0, jI.f)("currencyAmounts"),
-        RI = null === II || void 0 === II ? void 0 : II.Clovers;
-      return !RI || RI.hidden ? null : (0, mI.jsx)(CI.d, {
-        children: (0, mI.jsx)(tI, {
-          amount: RI.amount
+    function os() {
+      const ss = (0, vs.g)("currencyAmounts"),
+        ds = null === ss || void 0 === ss ? void 0 : ss.Clovers;
+      return !ds || ds.hidden ? null : (0, zs.jsx)(Zs.h, {
+        children: (0, zs.jsx)(ms, {
+          amount: ds.amount
         })
       })
     }
 
-    function tI(II) {
-      var RI, sI, WI;
+    function ms(ss) {
+      var ds, xs, fs;
       let {
-        amount: TI
-      } = II;
+        amount: Gs
+      } = ss;
       const {
-        openEverythingMenuName: MI
-      } = (0, nI.n)(["openEverythingMenuName"]), OI = (0, ZI.e)(), [lI, AI] = (0, QI.useState)(TI), [cI, zI] = (0, QI.useState)(null), [JI, qI] = (0, QI.useState)(0), [XI, wI] = (0, QI.useState)([]), EI = (0, QI.useRef)(TI), kI = (0, QI.useRef)(!1), bI = (0, QI.useRef)(null), SI = MI === dI.p.SHOP;
-      (0, QI.useEffect)((() => {
-        const II = EI.current;
-        if (EI.current = TI, TI <= II || SI) return void AI(TI);
-        const RI = OI || XI.length > 0 || (0, iI.e)() ? 0 : (sI = TI - II, WI = !kI.current, sI <= 0 || !WI && sI < 40 ? 0 : Math.min(4, Math.ceil(sI / 30)));
-        var sI, WI;
-        if (kI.current = !0, rI(TI).length > rI(II).length && qI(DI++), RI > 0) {
-          const II = [];
-          for (let sI = 0; sI < RI; sI++) II.push({
-            id: DI++,
+        openEverythingMenuName: rs
+      } = (0, Us.o)(["openEverythingMenuName"]), Es = (0, Ts.b)(), [qs, Ns] = (0, Bs.useState)(Gs), [Ks, ws] = (0, Bs.useState)(null), [Ls, Vs] = (0, Bs.useState)(0), [Fs, is] = (0, Bs.useState)([]), Os = (0, Bs.useRef)(Gs), ps = (0, Bs.useRef)(!1), us = (0, Bs.useRef)(null), es = rs === Hs.u.SHOP;
+      (0, Bs.useEffect)((() => {
+        const ss = Os.current;
+        if (Os.current = Gs, Gs <= ss || es) return void Ns(Gs);
+        const ds = Es || Fs.length > 0 || (0, As.c)() ? 0 : (xs = Gs - ss, fs = !ps.current, xs <= 0 || !fs && xs < 40 ? 0 : Math.min(4, Math.ceil(xs / 30)));
+        var xs, fs;
+        if (ps.current = !0, cs(Gs).length > cs(ss).length && Vs(ls++), ds > 0) {
+          const ss = [];
+          for (let xs = 0; xs < ds; xs++) ss.push({
+            id: ls++,
             x: window.innerWidth / 2 + 60 * (Math.random() - .5),
             y: .58 * window.innerHeight + 30 * (Math.random() - .5),
-            delayMs: 70 * sI
+            delayMs: 70 * xs
           });
-          wI((RI => [...RI, ...II]))
+          is((ds => [...ds, ...ss]))
         }
-        const QI = RI > 0 ? 600 : 0;
-        zI({
-          id: DI++,
-          delayMs: QI
+        const Bs = ds > 0 ? 600 : 0;
+        ws({
+          id: ls++,
+          delayMs: Bs
         });
-        const gI = performance.now() + QI;
-        let MI = 0;
-        const lI = RI => {
-          const sI = eI.b.clamp((RI - gI) / 600, 0, 1);
-          AI(Math.round(II + (TI - II) * sI)), sI < 1 && (MI = requestAnimationFrame(lI))
+        const Xs = performance.now() + Bs;
+        let rs = 0;
+        const qs = ds => {
+          const xs = Ys.e.clamp((ds - Xs) / 600, 0, 1);
+          Ns(Math.round(ss + (Gs - ss) * xs)), xs < 1 && (rs = requestAnimationFrame(qs))
         };
-        return MI = requestAnimationFrame(lI), () => {
-          cancelAnimationFrame(MI)
+        return rs = requestAnimationFrame(qs), () => {
+          cancelAnimationFrame(rs)
         }
-      }), [TI, SI]);
-      const vI = function(II) {
-          var RI;
-          const sI = null !== (RI = gI.find((RI => II < KI(RI)))) && void 0 !== RI ? RI : "Super";
+      }), [Gs, es]);
+      const bs = function(ss) {
+          var ds;
+          const xs = null !== (ds = Xs.find((ds => ss < Ws(ds)))) && void 0 !== ds ? ds : "Super";
           return {
-            rarity: sI,
-            progress: eI.b.clamp(II / KI(sI), 0, 1)
+            rarity: xs,
+            progress: Ys.e.clamp(ss / Ws(xs), 0, 1)
           }
-        }(lI),
-        jI = rI(lI).at(-1);
-      return (0, mI.jsxs)(mI.Fragment, {
-        children: [(0, mI.jsx)("div", {
+        }(qs),
+        vs = cs(qs).at(-1);
+      return (0, zs.jsxs)(zs.Fragment, {
+        children: [(0, zs.jsx)("div", {
           className: "LuckyCloverWalletAnchor",
-          children: (0, mI.jsxs)("div", {
-            className: HI()("LuckyCloverWallet", {
-              Capped: jI && "Basic" !== jI
+          children: (0, zs.jsxs)("div", {
+            className: Rs()("LuckyCloverWallet", {
+              Capped: vs && "Basic" !== vs
             }),
-            style: jI && {
-              "--luckyTierColour": VI[jI]
+            style: vs && {
+              "--luckyTierColour": as[vs]
             },
-            children: [(0, mI.jsx)("div", {
+            children: [(0, zs.jsx)("div", {
               className: "LuckyCloverWalletFill",
               style: {
-                transform: `scaleX(${vI.progress})`
+                transform: `scaleX(${bs.progress})`
               }
-            }), JI > 0 && (0, mI.jsx)("div", {
+            }), Ls > 0 && (0, zs.jsx)("div", {
               className: "LuckyCloverWalletReached",
               style: {
-                animationDelay: `${null!==(RI=null===cI||void 0===cI?void 0:cI.delayMs)&&void 0!==RI?RI:0}ms`
+                animationDelay: `${null!==(ds=null===Ks||void 0===Ks?void 0:Ks.delayMs)&&void 0!==ds?ds:0}ms`
               }
-            }, JI), (0, mI.jsx)("div", {
-              ref: bI,
-              className: HI()("LuckyCloverWalletIcon", cI && "Bounce"),
+            }, Ls), (0, zs.jsx)("div", {
+              ref: us,
+              className: Rs()("LuckyCloverWalletIcon", Ks && "Bounce"),
               style: {
-                animationDelay: `${null!==(WI=null===cI||void 0===cI?void 0:cI.delayMs)&&void 0!==WI?WI:0}ms`
+                animationDelay: `${null!==(fs=null===Ks||void 0===Ks?void 0:Ks.delayMs)&&void 0!==fs?fs:0}ms`
               },
-              children: (0, mI.jsx)(LI.d, {
-                itemName: pI,
+              children: (0, zs.jsx)(ys.d, {
+                itemName: Ss,
                 amount: 0
               })
-            }, null !== (sI = null === cI || void 0 === cI ? void 0 : cI.id) && void 0 !== sI ? sI : 0), (0, mI.jsx)("span", {
+            }, null !== (xs = null === Ks || void 0 === Ks ? void 0 : Ks.id) && void 0 !== xs ? xs : 0), (0, zs.jsx)("span", {
               className: "LuckyCloverWalletAmount SmallTextBold",
-              children: lI
-            }), jI && (0, mI.jsx)(FI.b, {
+              children: qs
+            }), vs && (0, zs.jsx)(Cs.e, {
               className: "LuckyCloverWalletShop",
               name: "cart-shopping"
             })]
           })
-        }), (0, xI.createPortal)(XI.map((II => (0, mI.jsx)(fI, {
-          flyer: II,
-          target: bI,
+        }), (0, gs.createPortal)(Fs.map((ss => (0, zs.jsx)(Is, {
+          flyer: ss,
+          target: us,
           onDone: () => {
-            wI((RI => RI.filter((RI => RI.id !== II.id))))
+            is((ds => ds.filter((ds => ds.id !== ss.id))))
           }
-        }, II.id))), document.body)]
+        }, ss.id))), document.body)]
       })
     }
 
-    function fI(II) {
+    function Is(ss) {
       let {
-        flyer: RI,
-        target: sI,
-        onDone: WI
-      } = II;
-      const TI = (0, QI.useRef)(null);
-      return (0, QI.useEffect)((() => {
-        var II;
-        const QI = null === (II = sI.current) || void 0 === II ? void 0 : II.getBoundingClientRect();
-        if (!TI.current || !QI) return void WI();
+        flyer: ds,
+        target: xs,
+        onDone: fs
+      } = ss;
+      const Gs = (0, Bs.useRef)(null);
+      return (0, Bs.useEffect)((() => {
+        var ss;
+        const Bs = null === (ss = xs.current) || void 0 === ss ? void 0 : ss.getBoundingClientRect();
+        if (!Gs.current || !Bs) return void fs();
         const {
-          x: eI,
-          y: gI
-        } = RI, MI = eI + 140 * (Math.random() - .5), OI = gI - 30 - 40 * Math.random(), lI = TI.current.animate([{
-          transform: `translate(${eI}px, ${gI}px) scale(0.3)`,
+          x: Ys,
+          y: Xs
+        } = ds, rs = Ys + 140 * (Math.random() - .5), Es = Xs - 30 - 40 * Math.random(), qs = Gs.current.animate([{
+          transform: `translate(${Ys}px, ${Xs}px) scale(0.3)`,
           opacity: 0
         }, {
-          transform: `translate(${MI}px, ${OI}px) scale(1.3)`,
+          transform: `translate(${rs}px, ${Es}px) scale(1.3)`,
           opacity: 1,
           offset: .3
         }, {
-          transform: `translate(${QI.left}px, ${QI.top}px) scale(0.8)`,
+          transform: `translate(${Bs.left}px, ${Bs.top}px) scale(0.8)`,
           opacity: .9
         }], {
           duration: 750,
           easing: "ease-in",
-          delay: RI.delayMs,
+          delay: ds.delayMs,
           fill: "backwards"
         });
-        return lI.onfinish = WI, () => {
-          lI.cancel()
+        return qs.onfinish = fs, () => {
+          qs.cancel()
         }
-      }), []), (0, mI.jsx)("div", {
-        ref: TI,
+      }), []), (0, zs.jsx)("div", {
+        ref: Gs,
         className: "LuckyCloverFlying",
-        children: (0, mI.jsx)(LI.d, {
-          itemName: pI,
+        children: (0, zs.jsx)(ys.d, {
+          itemName: Ss,
           amount: 0
         })
       })
     }
-    var YI = sI(35);
-    const UI = "luckyGearUpgradeView",
-      GI = {
+    var Qs = xs(19);
+    const ks = "luckyGearUpgradeView",
+      Ps = {
         Wood: "#c8964f",
         Stone: "#b4b4b4",
         Iron: "#f2f2f2",
@@ -412,13 +412,13 @@ export const modules = {
         Diamond: "#5cf2ea"
       };
 
-    function uI(II) {
-      var RI;
-      return null !== (RI = GI[II.split(" ")[0]]) && void 0 !== RI ? RI : "#e07bff"
+    function ns(ss) {
+      var ds;
+      return null !== (ds = Ps[ss.split(" ")[0]]) && void 0 !== ds ? ds : "#e07bff"
     }
-    class NI {
-      constructor(II, RI) {
-        this.selectedSlot = II, this.itemAt = RI, this.rings = [], this.unseen = new Map, this.view = {
+    class Ms {
+      constructor(ss, ds) {
+        this.selectedSlot = ss, this.itemAt = ds, this.rings = [], this.unseen = new Map, this.view = {
           rings: [],
           unseenSlots: []
         }, this.nextId = 0
@@ -426,208 +426,208 @@ export const modules = {
       getView() {
         return this.view
       }
-      rA(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        for (const [sI, WI, QI] of II) this.rings.push({
+      ZE(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        for (const [xs, fs, Bs] of ss) this.rings.push({
           id: this.nextId++,
-          slot: sI,
-          colour: uI(QI),
-          until: RI + 1200
-        }), sI !== this.selectedSlot() && this.unseen.set(sI, {
-          from: WI,
-          to: QI
+          slot: xs,
+          colour: ns(Bs),
+          until: ds + 1200
+        }), xs !== this.selectedSlot() && this.unseen.set(xs, {
+          from: fs,
+          to: Bs
         });
-        this.QA()
+        this.EE()
       }
-      nA() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
+      zE() {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
         if (!this.rings.length && !this.unseen.size) return;
-        const RI = this.rings.filter((RI => RI.until > II));
-        let sI = RI.length !== this.rings.length;
-        this.rings = RI;
-        for (const [WI, {
-            from: QI,
-            to: TI
+        const ds = this.rings.filter((ds => ds.until > ss));
+        let xs = ds.length !== this.rings.length;
+        this.rings = ds;
+        for (const [fs, {
+            from: Bs,
+            to: Gs
           }] of this.unseen) {
-          const II = this.itemAt(WI);
-          (WI === this.selectedSlot() || II !== TI && II !== QI) && (this.unseen.delete(WI), sI = !0)
+          const ss = this.itemAt(fs);
+          (fs === this.selectedSlot() || ss !== Gs && ss !== Bs) && (this.unseen.delete(fs), xs = !0)
         }
-        sI && this.QA()
+        xs && this.EE()
       }
-      QA() {
+      EE() {
         this.view = {
           rings: [...this.rings],
           unseenSlots: [...this.unseen.keys()]
-        }, YI.m.QA(UI, this.view)
+        }, Qs.k.EE(ks, this.view)
       }
     }
-    var aI = sI(1825),
-      oI = sI(42807);
+    var ts = xs(1765),
+      hs = xs(42893);
 
-    function PI(II) {
+    function Ds(ss) {
       let {
-        ring: RI
-      } = II;
-      const [sI, WI] = (0, QI.useState)(null);
-      return (0, QI.useLayoutEffect)((() => {
-        var II, sI;
-        WI(null !== (II = null === (sI = (0, oI.c)(RI.slot)) || void 0 === sI ? void 0 : sI.getBoundingClientRect()) && void 0 !== II ? II : null)
-      }), [RI]), sI ? (0, mI.jsx)("div", {
+        ring: ds
+      } = ss;
+      const [xs, fs] = (0, Bs.useState)(null);
+      return (0, Bs.useLayoutEffect)((() => {
+        var ss, xs;
+        fs(null !== (ss = null === (xs = (0, hs.c)(ds.slot)) || void 0 === xs ? void 0 : xs.getBoundingClientRect()) && void 0 !== ss ? ss : null)
+      }), [ds]), xs ? (0, zs.jsx)("div", {
         className: "LuckyGearRing",
         style: {
-          left: sI.left,
-          top: sI.top,
-          width: sI.width,
-          height: sI.height,
-          "--ringColour": RI.colour,
+          left: xs.left,
+          top: xs.top,
+          width: xs.width,
+          height: xs.height,
+          "--ringColour": ds.colour,
           "--ringMs": "1200ms"
         }
       }) : null
     }
 
-    function yI(II) {
+    function sj(ss) {
       let {
-        slot: RI
-      } = II;
-      const [sI, WI] = (0, QI.useState)(null);
-      return (0, QI.useLayoutEffect)((() => {
-        const II = new MutationObserver((() => {
-          QI()
+        slot: ds
+      } = ss;
+      const [xs, fs] = (0, Bs.useState)(null);
+      return (0, Bs.useLayoutEffect)((() => {
+        const ss = new MutationObserver((() => {
+          Bs()
         }));
-        let sI = null;
-        const QI = () => {
-          var QI, TI;
-          const eI = null !== (QI = null !== (TI = document.querySelector(".BottomMiddleElements")) && void 0 !== TI ? TI : document.querySelector(".InGameUi")) && void 0 !== QI ? QI : document.body;
-          eI !== sI && (II.disconnect(), II.observe(eI, {
+        let xs = null;
+        const Bs = () => {
+          var Bs, Gs;
+          const Ys = null !== (Bs = null !== (Gs = document.querySelector(".BottomMiddleElements")) && void 0 !== Gs ? Gs : document.querySelector(".InGameUi")) && void 0 !== Bs ? Bs : document.body;
+          Ys !== xs && (ss.disconnect(), ss.observe(Ys, {
             childList: !0,
             subtree: !0
-          }), sI = eI), WI((0, oI.c)(RI))
+          }), xs = Ys), fs((0, hs.c)(ds))
         };
-        return QI(), () => {
-          II.disconnect()
+        return Bs(), () => {
+          ss.disconnect()
         }
-      }), [RI]), sI ? (0, xI.createPortal)((0, mI.jsx)("div", {
+      }), [ds]), xs ? (0, gs.createPortal)((0, zs.jsx)("div", {
         className: "LuckyGearUnseen"
-      }), sI) : null
+      }), xs) : null
     }
 
-    function hI(II) {
+    function jj(ss) {
       let {
-        controller: RI
-      } = II;
-      const sI = (0, aI.i)(UI, RI.getView());
-      return (0, mI.jsxs)(mI.Fragment, {
-        children: [sI.rings.map((II => (0, mI.jsx)(PI, {
-          ring: II
-        }, II.id))), sI.unseenSlots.map((II => (0, mI.jsx)(yI, {
-          slot: II
-        }, II)))]
+        controller: ds
+      } = ss;
+      const xs = (0, ts.f)(ks, ds.getView());
+      return (0, zs.jsxs)(zs.Fragment, {
+        children: [xs.rings.map((ss => (0, zs.jsx)(Ds, {
+          ring: ss
+        }, ss.id))), xs.unseenSlots.map((ss => (0, zs.jsx)(sj, {
+          slot: ss
+        }, ss)))]
       })
     }
-    const IR = function(II, RI, sI, eI) {
-      let gI, {
-          localPlayerId: MI
-        } = eI,
-        OI = null;
-      const lI = new EI({
-          itemAt: II => gI.getItemSlot(MI, II),
-          selectedSlot: () => gI.getSelectedInventorySlotI(MI),
-          swap: (II, RI) => {
-            gI.swapInventorySlots(II, RI)
+    const dj = function(ss, ds, xs, Ys) {
+      let Xs, {
+          localPlayerId: rs
+        } = Ys,
+        Es = null;
+      const qs = new Os({
+          itemAt: ss => Xs.getItemSlot(rs, ss),
+          selectedSlot: () => Xs.getSelectedInventorySlotI(rs),
+          swap: (ss, ds) => {
+            Xs.swapInventorySlots(ss, ds)
           }
         }),
-        AI = new NI((() => gI.getSelectedInventorySlotI(MI)), (II => {
-          var RI;
-          return null === (RI = gI.getItemSlot(MI, II)) || void 0 === RI ? void 0 : RI.name
+        Ns = new Ms((() => Xs.getSelectedInventorySlotI(rs)), (ss => {
+          var ds;
+          return null === (ds = Xs.getItemSlot(rs, ss)) || void 0 === ds ? void 0 : ds.name
         }));
       return {
         plugins: {
-          placeAgainstBeds: (0, TI.e)()
+          placeAgainstBeds: (0, Gs.d)()
         },
-        onCreate: II => {
-          gI = II, OI = (0, bI.N)((0, QI.createElement)(QI.Fragment, null, (0, QI.createElement)(BI), (0, QI.createElement)(hI, {
-            controller: AI
+        onCreate: ss => {
+          Xs = ss, Es = (0, us.P)((0, Bs.createElement)(Bs.Fragment, null, (0, Bs.createElement)(os), (0, Bs.createElement)(jj, {
+            controller: Ns
           })))
         },
         onClose: () => {
-          var II;
-          null === (II = OI) || void 0 === II || II()
+          var ss;
+          null === (ss = Es) || void 0 === ss || ss()
         },
-        nA: () => {
-          lI.nA(), AI.nA()
+        zE: () => {
+          qs.zE(), Ns.zE()
         },
-        onReceivedMessageFromServer: (II, RI) => {
-          "luckyGearUpgrade" === II && AI.rA(RI)
+        onReceivedMessageFromServer: (ss, ds) => {
+          "luckyGearUpgrade" === ss && Ns.ZE(ds)
         },
-        onPlayerChangeBlock: (II, RI, sI, WI, QI, TI) => {
-          "Air" !== TI && lI.onPlace(TI)
+        onPlayerChangeBlock: (ss, ds, xs, fs, Bs, Gs) => {
+          "Air" !== Gs && qs.onPlace(Gs)
         },
-        onPlayerDropItem: (II, RI, sI, WI) => {
-          lI.onDrop(RI, WI)
+        onPlayerDropItem: (ss, ds, xs, fs) => {
+          qs.onDrop(ds, fs)
         },
-        onPlayerAltAction: (II, RI, sI, QI, TI, eI) => {
-          if (!eI || "Mesh" !== gI.getEntityType(eI)) return;
-          const MI = gI.getEntityName(eI),
-            OI = Object.values(WI).find((II => II.name === MI));
-          OI && gI.openShop(II, !1, OI.shopTab)
+        onPlayerAltAction: (ss, ds, xs, Bs, Gs, Ys) => {
+          if (!Ys || "Mesh" !== Xs.getEntityType(Ys)) return;
+          const rs = Xs.getEntityName(Ys),
+            Es = Object.values(fs).find((ss => ss.name === rs));
+          Es && Xs.openShop(ss, !1, Es.shopTab)
         }
       }
     }
   },
-  41202: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => gI
+  41280: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Xs
     });
-    var WI = sI(421),
-      QI = sI(40078),
-      TI = sI(5984);
-    const eI = ["Leaf Bed", "_Leaf Bed Head", ...WI.fd.flatMap((II => [`${II} Bed`, `_${II} Bed Head`, `${II} Strongbed`, `_${II} Strongbed Head`]))];
+    var fs = xs(456),
+      Bs = xs(40110),
+      Gs = xs(5881);
+    const Ys = ["Leaf Bed", "_Leaf Bed Head", ...fs.ld.flatMap((ss => [`${ss} Bed`, `_${ss} Bed Head`, `${ss} Strongbed`, `_${ss} Strongbed Head`]))];
 
-    function gI() {
-      let II;
+    function Xs() {
+      let ss;
       return {
-        onCreate(RI) {
-          II = RI
+        onCreate(ds) {
+          ss = ds
         },
-        altVetoBlocks: eI,
-        onPlayerAttemptAltAction(RI, sI, WI, eI, gI, MI) {
-          var OI;
-          if ((0, QI.d)(II.getMetaInfo(gI).rootName) && !II.isEntityInteractable(MI) && (0, TI.f)(null === (OI = II.VQI(RI)) || void 0 === OI ? void 0 : OI.typeObj.type)) return "preventAction"
+        altVetoBlocks: Ys,
+        onPlayerAttemptAltAction(ds, xs, fs, Ys, Xs, rs) {
+          var Es;
+          if ((0, Bs.c)(ss.getMetaInfo(Xs).rootName) && !ss.isEntityInteractable(rs) && (0, Gs.c)(null === (Es = ss.dBs(ds)) || void 0 === Es ? void 0 : Es.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  42807: (II, RI, sI) => {
-    function WI(II) {
-      return document.querySelector(`.HotBar [data-inven-idx="${II}"]`)
+  42893: (ss, ds, xs) => {
+    function fs(ss) {
+      return document.querySelector(`.HotBar [data-inven-idx="${ss}"]`)
     }
-    sI.d(RI, {
-      c: () => WI
+    xs.d(ds, {
+      c: () => fs
     })
   },
-  40078: (II, RI, sI) => {
-    function WI(II) {
-      return II.includes("Leaf Bed")
+  40110: (ss, ds, xs) => {
+    function fs(ss) {
+      return ss.includes("Leaf Bed")
     }
 
-    function QI(II) {
-      return / Bed(?: Head)?(?:\||$)/.test(II) && !WI(II)
+    function Bs(ss) {
+      return / Bed(?: Head)?(?:\||$)/.test(ss) && !fs(ss)
     }
 
-    function TI(II) {
-      return II.includes(" Strongbed")
+    function Gs(ss) {
+      return ss.includes(" Strongbed")
     }
 
-    function eI(II) {
-      return WI(II) || QI(II) || TI(II)
+    function Ys(ss) {
+      return fs(ss) || Bs(ss) || Gs(ss)
     }
-    sI.d(RI, {
-      d: () => eI,
-      g: () => WI,
-      j: () => TI,
-      m: () => QI
+    xs.d(ds, {
+      c: () => Ys,
+      e: () => fs,
+      h: () => Gs,
+      k: () => Bs
     })
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

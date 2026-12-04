@@ -1,575 +1,534 @@
 export const id = 245;
 export const ids = [245, 271];
 export const modules = {
-  38950: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      capturePreviewPicture: () => UI,
-      holdPreviewsLow: () => eI.i,
-      openLiveFigure: () => YI,
-      pageRenderBackend: () => iI.J,
-      rasterNametag: () => aI
+  38926: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      capturePreviewPicture: () => Qs,
+      holdPreviewsLow: () => Ys.g,
+      openLiveFigure: () => Is,
+      pageRenderBackend: () => Cs.F,
+      rasterNametag: () => Ms
     });
-    var WI = sI(1511),
-      QI = sI(4055),
-      TI = sI(36667),
-      eI = sI(38959),
-      gI = sI(38968),
-      MI = sI(4380),
-      OI = sI(38970),
-      lI = sI(38975),
-      AI = sI(39074),
-      cI = sI(5413);
-    var zI = sI(5433);
-    var JI = sI(5422);
-    const qI = new(sI(39111).b)(new URL(sI.p + sI.u(43), sI.b), {
+    var fs = xs(776),
+      Bs = xs(4029),
+      Gs = xs(36740),
+      Ys = xs(38935),
+      Xs = xs(38941),
+      rs = xs(4357),
+      Es = xs(38950),
+      qs = xs(38952),
+      Ns = xs(39059),
+      Ks = xs(5348);
+    var ws = xs(5354);
+    const Ls = new(xs(39095).e)(new URL(xs.p + xs.u(43), xs.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var XI = sI(928),
-      wI = sI(117);
-    const EI = 3e4,
-      kI = 1e4;
-    let bI = null,
-      xI = !1,
-      SI = 0;
-    const HI = new Map;
-    const pI = !1;
+    var Vs = xs(1176),
+      Fs = xs(117);
+    const is = 3e4,
+      Os = 1e4;
+    let ps = null,
+      us = !1,
+      gs = 0;
+    const es = new Map;
+    const Rs = !1;
 
-    function vI() {
-      return !xI && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, wI.isWebKit)()
+    function Ss() {
+      return !us && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, Fs.isWebKit)()
     }
 
-    function KI(II) {
-      var RI;
-      xI || console.warn(`[loading-character] pictures are taken on the page, as their worker ${II}`), xI = !0, null === (RI = bI) || void 0 === RI || RI.then((II => {
-        II.terminate()
-      }), (() => {})), bI = null;
-      for (const sI of HI.values()) sI("failed");
-      HI.clear()
+    function bs(ss) {
+      var ds;
+      us || console.warn(`[loading-character] pictures are taken on the page, as their worker ${ss}`), us = !0, null === (ds = ps) || void 0 === ds || ds.then((ss => {
+        ss.terminate()
+      }), (() => {})), ps = null;
+      for (const xs of es.values()) xs("failed");
+      es.clear()
     }
 
-    function rI() {
-      return bI ??= (async () => {
-        const II = await async function() {
-          return await qI.ready(), qI.start()
-        }(), RI = new Promise(((RI, sI) => {
-          II.onmessage = sI => {
-            var WI;
+    function Ws() {
+      return ps ??= (async () => {
+        const ss = await async function() {
+          return await Ls.ready(), Ls.start()
+        }(), ds = new Promise(((ds, xs) => {
+          ss.onmessage = xs => {
+            var fs;
             let {
-              data: QI
-            } = sI;
-            "started" !== QI.type ? "failed" !== QI.type ? (null === (WI = HI.get(QI.id)) || void 0 === WI || WI(QI.url), HI.delete(QI.id)) : KI(`failed a picture (${QI.message})`) : RI(II)
-          }, II.onerror = II => {
-            II.preventDefault();
-            const RI = II.message || "its script did not load or run";
-            KI(`stopped (${RI})`), sI(new Error(RI))
+              data: Bs
+            } = xs;
+            "started" !== Bs.type ? "failed" !== Bs.type ? (null === (fs = es.get(Bs.id)) || void 0 === fs || fs(Bs.url), es.delete(Bs.id)) : bs(`failed a picture (${Bs.message})`) : ds(ss)
+          }, ss.onerror = ss => {
+            ss.preventDefault();
+            const ds = ss.message || "its script did not load or run";
+            bs(`stopped (${ds})`), xs(new Error(ds))
           }
         }));
-        return (0, XI.o)(RI, EI, `did not start in ${EI/1e3} s`).catch((RI => {
-          throw II.terminate(), RI
+        return (0, Vs.j)(ds, is, `did not start in ${is/1e3} s`).catch((ds => {
+          throw ss.terminate(), ds
         }))
-      })(), bI
+      })(), ps
     }
-    const dI = 480,
-      jI = {
+    const cs = 480,
+      Hs = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function nI(II, RI) {
+    function vs(ss, ds) {
       try {
-        performance.measure(II, {
-          start: RI,
+        performance.measure(ss, {
+          start: ds,
           end: performance.now()
         })
       } catch {}
     }
 
-    function ZI(II) {
-      const RI = Math.min(II.width, Math.round(II.height * cI.e));
+    function Us(ss) {
+      const ds = Math.min(ss.width, Math.round(ss.height * Ks.i));
       return {
-        canvas: II,
-        x: Math.round((II.width - RI) / 2),
-        width: RI
+        canvas: ss,
+        x: Math.round((ss.width - ds) / 2),
+        width: ds
       }
     }
 
-    function LI(II, RI, sI, WI) {
-      return new Promise((QI => {
-        let TI = !1;
-        const gI = WI => {
-          (0, eI.e)((() => {
-            if (!RI() || !II.isConnected) return void QI();
-            const eI = ZI(II),
-              MI = CI(eI);
-            if (null === MI) return void QI();
-            const OI = sI.wanted(MI.height);
-            if ("take" !== OI) return "gA" === OI && sI.gA(), void QI();
-            const lI = (0, JI.m)(),
-              AI = () => {
-                WI > 1 && RI() ? gI(WI - 1) : QI()
+    function Ts(ss, ds, xs, fs) {
+      return new Promise((Bs => {
+        let Gs = !1;
+        const Xs = fs => {
+          (0, Ys.c)((() => {
+            if (!ds() || !ss.isConnected) return void Bs();
+            const Ys = Us(ss),
+              rs = ys(Ys);
+            if (null === rs) return void Bs();
+            if ("KE" === xs.wanted(rs.height)) return xs.KE(), void Bs();
+            const Es = (0, ws.p)(),
+              qs = () => {
+                fs > 1 && ds() ? Xs(fs - 1) : Bs()
               },
-              cI = II => {
-                const RI = performance.now();
-                sI.taken(II, MI.height, lI), nI(jI.keep, RI)
+              Ns = ss => {
+                const ds = performance.now();
+                xs.taken(ss, rs.height, Es), vs(Hs.keep, ds)
               },
-              zI = performance.now(),
-              qI = !TI && sI.offThread() && pI && vI() ? function(II, RI) {
+              Ks = performance.now(),
+              Ls = !Gs && Rs && Ss() ? function(ss, ds) {
                 const {
-                  canvas: sI,
-                  x: WI,
-                  width: QI
-                } = II;
+                  canvas: xs,
+                  x: fs,
+                  width: Bs
+                } = ss;
                 try {
-                  if ((0, wI.isBlink)()) {
-                    const II = {
-                      resizeWidth: RI.width,
-                      resizeHeight: RI.height,
+                  if ((0, Fs.isBlink)()) {
+                    const ss = {
+                      resizeWidth: ds.width,
+                      resizeHeight: ds.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(sI, WI, 0, QI, sI.height, II).then((II => ({
-                      bitmap: II,
+                    return createImageBitmap(xs, fs, 0, Bs, xs.height, ss).then((ss => ({
+                      bitmap: ss,
                       crop: {
                         x: 0,
-                        width: II.width
+                        width: ss.width
                       }
                     })))
                   }
-                  return createImageBitmap(sI).then((II => ({
-                    bitmap: II,
+                  return createImageBitmap(xs).then((ss => ({
+                    bitmap: ss,
                     crop: {
-                      x: WI,
-                      width: QI
+                      x: fs,
+                      width: Bs
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(eI, MI) : null;
-            if (null === qI) {
-              const II = FI(eI);
-              return nI(jI.page, zI), null === II ? void AI() : (cI(II), void QI())
+              }(Ys, rs) : null;
+            if (null === Ls) {
+              const ss = Zs(Ys);
+              return vs(Hs.page, Ks), null === ss ? void qs() : (Ns(ss), void Bs())
             }
-            nI(jI.snapshot, zI);
+            vs(Hs.snapshot, Ks);
             (async () => {
-              let II;
+              let ss;
               try {
-                II = await qI
+                ss = await Ls
               } catch {
-                return TI = !0, void AI()
+                return Gs = !0, void qs()
               }
-              const RI = await async function(II, RI, sI, WI) {
-                let QI = null;
-                if (!xI) try {
-                  QI = await rI()
-                } catch (OI) {
-                  KI(`did not start (${String(OI)})`)
+              const ds = await async function(ss, ds, xs, fs) {
+                let Bs = null;
+                if (!us) try {
+                  Bs = await Ws()
+                } catch (Es) {
+                  bs(`did not start (${String(Es)})`)
                 }
-                if (null === QI || xI) return II.close(), "failed";
-                const TI = ++SI,
-                  eI = new Promise((II => {
-                    HI.set(TI, II)
+                if (null === Bs || us) return ss.close(), "failed";
+                const Gs = ++gs,
+                  Ys = new Promise((ss => {
+                    es.set(Gs, ss)
                   })),
-                  gI = {
+                  Xs = {
                     type: "picture",
-                    id: TI,
-                    bitmap: II,
-                    crop: RI,
-                    width: sI,
-                    height: WI
+                    id: Gs,
+                    bitmap: ss,
+                    crop: ds,
+                    width: xs,
+                    height: fs
                   };
                 try {
-                  QI.postMessage(gI, [II])
-                } catch (OI) {
-                  return HI.delete(TI), II.close(), KI(`refused a picture (${String(OI)})`), "failed"
+                  Bs.postMessage(Xs, [ss])
+                } catch (Es) {
+                  return es.delete(Gs), ss.close(), bs(`refused a picture (${String(Es)})`), "failed"
                 }
-                const MI = `did not answer in ${kI/1e3} s`;
-                return (0, XI.o)(eI, kI, MI).catch((() => (KI(MI), "failed")))
-              }(II.bitmap, II.crop, MI.width, MI.height).catch((() => "failed"));
-              nI(jI.worker, zI), null !== RI && "failed" !== RI ? (cI(RI), QI()) : AI()
+                const rs = `did not answer in ${Os/1e3} s`;
+                return (0, Vs.j)(Ys, Os, rs).catch((() => (bs(rs), "failed")))
+              }(ss.bitmap, ss.crop, rs.width, rs.height).catch((() => "failed"));
+              vs(Hs.worker, Ks), null !== ds && "failed" !== ds ? (Ns(ds), Bs()) : qs()
             })()
           }))
         };
-        gI(WI)
+        Xs(fs)
       }))
     }
 
-    function CI(II) {
+    function ys(ss) {
       let {
-        canvas: RI,
-        width: sI
-      } = II;
-      if (0 === sI || 0 === RI.height) return null;
-      const WI = Math.min(1, dI / RI.height);
+        canvas: ds,
+        width: xs
+      } = ss;
+      if (0 === xs || 0 === ds.height) return null;
+      const fs = Math.min(1, cs / ds.height);
       return {
-        width: Math.max(1, Math.round(sI * WI)),
-        height: Math.max(1, Math.round(RI.height * WI))
+        width: Math.max(1, Math.round(xs * fs)),
+        height: Math.max(1, Math.round(ds.height * fs))
       }
     }
 
-    function FI(II) {
-      const RI = CI(II);
-      if (null === RI) return null;
+    function Zs(ss) {
+      const ds = ys(ss);
+      if (null === ds) return null;
       const {
-        canvas: sI,
-        x: WI,
-        width: QI
-      } = II, TI = document.createElement("canvas");
-      TI.width = RI.width, TI.height = RI.height;
-      const eI = TI.getContext("2d", {
+        canvas: xs,
+        x: fs,
+        width: Bs
+      } = ss, Gs = document.createElement("canvas");
+      Gs.width = ds.width, Gs.height = ds.height;
+      const Ys = Gs.getContext("2d", {
         willReadFrequently: !0
       });
-      return eI ? (eI.drawImage(sI, WI, 0, QI, sI.height, 0, 0, TI.width, TI.height), function(II) {
-        for (let RI = 3; RI < II.length; RI += 4)
-          if (0 !== II[RI]) return !0;
+      return Ys ? (Ys.drawImage(xs, fs, 0, Bs, xs.height, 0, 0, Gs.width, Gs.height), function(ss) {
+        for (let ds = 3; ds < ss.length; ds += 4)
+          if (0 !== ss[ds]) return !0;
         return !1
-      }(eI.getImageData(0, 0, TI.width, TI.height).data) ? TI.toDataURL("image/webp", .85) : null) : null
+      }(Ys.getImageData(0, 0, Gs.width, Gs.height).data) ? Gs.toDataURL("image/webp", .85) : null) : null
     }
-    var iI = sI(39115);
-    const mI = 16,
-      VI = {
+    var Cs = xs(39097);
+    const As = 16,
+      zs = {
         minGapMs: 250,
         now: () => performance.now(),
-        skip: eI.v
+        skip: Ys.q
       },
-      DI = 30,
-      BI = 1e4,
-      tI = gI.d * cI.e / cI.b,
-      fI = 40;
+      as = 30,
+      ls = 1e4,
+      os = Xs.e * Ks.i / Ks.e,
+      ms = 40;
 
-    function YI(II, RI, sI, OI) {
-      let lI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => ({
-        dx: 0,
-        dy: 0
-      });
-      const AI = TI.i.openCharacter(II, "player");
-      let cI = !1,
-        JI = !1,
-        qI = null;
-      const XI = {
-        alpha: TI.c.player.yaw,
-        beta: TI.c.player.pitch
-      };
-      let wI = XI,
-        EI = null;
-      const kI = () => {
-          var II;
-          null === (II = EI) || void 0 === II || II(), EI = null
-        },
-        bI = (II, RI) => {
-          wI = (0, MI.h)(wI, II, RI), AI.setOrbit({
-            yaw: wI.alpha,
-            pitch: wI.beta
-          })
+    function Is(ss, ds, xs, Es) {
+      const qs = Gs.j.openCharacter(ss, "player");
+      let Ns = !1,
+        Ks = !1,
+        ws = null,
+        Ls = {
+          alpha: Gs.b.player.yaw,
+          beta: Gs.b.player.pitch
         };
-      let xI = null,
-        SI = null;
-      const HI = (II, RI) => {
-          (0, zI.n)((() => cI ? {
-            dx: 0,
-            dy: 0
-          } : II()), ((II, RI) => {
-            cI || bI(II, RI)
-          }), eI.e, (() => {
-            cI || RI()
-          }))
-        },
-        pI = async () => {
-          const II = AI.dev.canvas(),
-            RI = await (WI = () => II.isConnected && function(II) {
-              const RI = uI(ZI(II), mI);
-              return null !== RI && NI(RI.pixels)
-            }(II), QI = eI.e, TI = () => !cI && AI.isReady(), gI = VI, new Promise((II => {
-              let RI = Number.NEGATIVE_INFINITY;
-              const sI = () => {
-                QI((() => {
-                  try {
-                    if (!TI()) return void II(!1);
-                    if (gI.skip()) return void II(!0);
-                    const QI = gI.now();
-                    if (QI - RI >= gI.minGapMs && (RI = QI, WI())) return void II(!0);
-                    sI()
-                  } catch (QI) {
-                    console.warn("[loading-character] couldn't read a figure's frame", QI), II(!1)
-                  }
-                }))
-              };
-              sI()
-            })));
-          var WI, QI, TI, gI;
-          return !RI || cI || JI || (JI = !0, HI(lI, (() => {
-            JI && sI(!0)
-          }))), RI
-        };
-      return AI.ready.then((() => {
-        if (cI) return !1;
-        for (const eI of WI.s) {
-          var II;
-          AI.setCosmetic(eI, null !== (II = RI.cosmetics[eI]) && void 0 !== II ? II : (0, QI.c)(eI))
-        }
-        const sI = Promise.all(WI.s.map((II => AI.untilDrawn(II)))).then((() => !0)),
-          TI = new Promise((II => {
-            setTimeout((() => {
-              (0, eI.e)((() => {
-                II(!1)
+      let Vs = null,
+        Fs = null;
+      const is = async () => {
+        const ss = qs.dev.canvas(),
+          ds = await (fs = () => ss.isConnected && function(ss) {
+            const ds = Ps(Us(ss), As);
+            return null !== ds && ns(ds.pixels)
+          }(ss), Bs = Ys.c, Gs = () => !Ns && qs.isReady(), Xs = zs, new Promise((ss => {
+            let ds = Number.NEGATIVE_INFINITY;
+            const xs = () => {
+              Bs((() => {
+                try {
+                  if (!Gs()) return void ss(!1);
+                  if (Xs.skip()) return void ss(!0);
+                  const Bs = Xs.now();
+                  if (Bs - ds >= Xs.minGapMs && (ds = Bs, fs())) return void ss(!0);
+                  xs()
+                } catch (Bs) {
+                  console.warn("[loading-character] couldn't read a figure's frame", Bs), ss(!1)
+                }
               }))
-            }), BI)
+            };
+            xs()
+          })));
+        var fs, Bs, Gs, Xs;
+        return !ds || Ns || Ks || (Ks = !0, xs(!0)), ds
+      };
+      return qs.ready.then((() => {
+        if (Ns) return !1;
+        for (const Ys of fs.v) {
+          var ss;
+          qs.setCosmetic(Ys, null !== (ss = ds.cosmetics[Ys]) && void 0 !== ss ? ss : (0, Bs.b)(Ys))
+        }
+        const xs = Promise.all(fs.v.map((ss => qs.untilDrawn(ss)))).then((() => !0)),
+          Gs = new Promise((ss => {
+            setTimeout((() => {
+              (0, Ys.c)((() => {
+                ss(!1)
+              }))
+            }), ls)
           }));
-        return Promise.race([sI, TI])
-      })).then((async II => {
-        if (!cI && AI.isReady() && await pI() && II) return LI(AI.dev.canvas(), (() => !cI && AI.isReady()), OI, DI)
-      })).catch((II => {
-        console.warn("[loading-character] a figure couldn't draw", II)
+        return Promise.race([xs, Gs])
+      })).then((async ss => {
+        if (!Ns && qs.isReady() && await is() && ss) return Ts(qs.dev.canvas(), (() => !Ns && qs.isReady()), Es, as)
+      })).catch((ss => {
+        console.warn("[loading-character] a figure couldn't draw", ss)
       })), {
-        resize: (II, RI) => {
-          const WI = (0, gI.g)(II, RI, window.devicePixelRatio, void 0, tI),
-            QI = null !== qI && (qI[0] !== WI[0] || qI[1] !== WI[1]);
-          qI = WI, AI.resize(II, RI, tI), QI && JI && (JI = !1, sI(!1), pI())
+        resize: (ss, ds) => {
+          const fs = (0, Xs.i)(ss, ds, window.devicePixelRatio, void 0, os),
+            Bs = null !== ws && (ws[0] !== fs[0] || ws[1] !== fs[1]);
+          ws = fs, qs.resize(ss, ds, os), Bs && Ks && (Ks = !1, xs(!1), is())
         },
-        turn: (II, RI) => {
-          kI(), !cI && AI.isReady() && bI(II, RI)
+        turn: (ss, ds) => {
+          !Ns && qs.isReady() && ((ss, ds) => {
+            Ls = (0, rs.i)(Ls, ss, ds), qs.setOrbit({
+              yaw: Ls.alpha,
+              pitch: Ls.beta
+            })
+          })(ss, ds)
         },
-        settle: II => {
-          if (kI(), cI || !AI.isReady()) return;
-          const RI = wI,
-            sI = {
-              alpha: (0, zI.g)(wI.alpha, XI.alpha),
-              beta: XI.beta
-            },
-            WI = performance.now();
-          let QI = 0;
-          const TI = () => {
-            const eI = (performance.now() - WI) / II;
-            wI = (0, zI.j)(RI, sI, eI), AI.setOrbit({
-              yaw: wI.alpha,
-              pitch: wI.beta
-            }), QI = eI < 1 ? requestAnimationFrame(TI) : 0
-          };
-          QI = requestAnimationFrame(TI), EI = () => {
-            cancelAnimationFrame(QI)
-          }
-        },
-        stopSettle: kI,
-        showTurned: HI,
         readHitMask: () => {
-          var II;
-          null === (II = SI) || void 0 === II || II();
-          const RI = II => {
-            SI = (0, eI.e)((() => {
-              SI = null;
-              const sI = AI.dev.canvas(),
-                WI = !cI && AI.isReady() && sI.isConnected ? function(II) {
-                  const RI = uI({
-                    canvas: II,
+          var ss;
+          null === (ss = Fs) || void 0 === ss || ss();
+          const ds = ss => {
+            Fs = (0, Ys.c)((() => {
+              Fs = null;
+              const xs = qs.dev.canvas(),
+                fs = !Ns && qs.isReady() && xs.isConnected ? function(ss) {
+                  const ds = Ps({
+                    canvas: ss,
                     x: 0,
-                    width: II.width
-                  }, fI);
-                  if (null === RI || !NI(RI.pixels)) return null;
-                  const sI = new Uint8Array(RI.cols * RI.rows);
-                  for (let WI = 0; WI < sI.length; WI++) sI[WI] = 0 !== RI.pixels[4 * WI + 3] ? 1 : 0;
+                    width: ss.width
+                  }, ms);
+                  if (null === ds || !ns(ds.pixels)) return null;
+                  const xs = new Uint8Array(ds.cols * ds.rows);
+                  for (let fs = 0; fs < xs.length; fs++) xs[fs] = 0 !== ds.pixels[4 * fs + 3] ? 1 : 0;
                   return {
-                    cols: RI.cols,
-                    rows: RI.rows,
-                    drawn: sI
+                    cols: ds.cols,
+                    rows: ds.rows,
+                    drawn: xs
                   }
-                }(sI) : null;
-              null !== WI ? xI = WI : II > 1 && !cI && RI(II - 1)
+                }(xs) : null;
+              null !== fs ? Vs = fs : ss > 1 && !Ns && ds(ss - 1)
             }))
           };
-          RI(DI)
+          ds(as)
         },
-        hitMask: () => xI,
+        hitMask: () => Vs,
         close: () => {
-          var II;
-          cI = !0, kI(), null === (II = SI) || void 0 === II || II(), AI.close()
+          var ss;
+          Ns = !0, null === (ss = Fs) || void 0 === ss || ss(), qs.close()
         }
       }
     }
 
-    function UI(II, RI) {
-      return new Promise((sI => {
-        const WI = QI => {
-          (0, eI.e)((() => {
-            if (!RI()) return void sI(null);
-            const TI = II.isConnected ? FI(ZI(II)) : null;
-            null !== TI || QI <= 1 || !II.isConnected ? sI(TI) : WI(QI - 1)
+    function Qs(ss, ds) {
+      return new Promise((xs => {
+        const fs = Bs => {
+          (0, Ys.c)((() => {
+            if (!ds()) return void xs(null);
+            const Gs = ss.isConnected ? Zs(Us(ss)) : null;
+            null !== Gs || Bs <= 1 || !ss.isConnected ? xs(Gs) : fs(Bs - 1)
           }))
         };
-        WI(DI)
+        fs(as)
       }))
     }
-    let GI = null;
+    let ks = null;
 
-    function uI(II, RI) {
+    function Ps(ss, ds) {
       let {
-        canvas: sI,
-        x: WI,
-        width: QI
-      } = II;
-      if (0 === QI || 0 === sI.height) return null;
-      if (GI ??= document.createElement("canvas").getContext("2d", {
+        canvas: xs,
+        x: fs,
+        width: Bs
+      } = ss;
+      if (0 === Bs || 0 === xs.height) return null;
+      if (ks ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === GI) return null;
-      const TI = GI.canvas;
-      TI.height = Math.min(sI.height, RI), TI.width = Math.max(1, Math.round(QI * TI.height / sI.height));
-      const eI = GI;
-      return eI.imageSmoothingQuality = "high", eI.drawImage(sI, WI, 0, QI, sI.height, 0, 0, TI.width, TI.height), {
-        cols: TI.width,
-        rows: TI.height,
-        pixels: eI.getImageData(0, 0, TI.width, TI.height).data
+        }), null === ks) return null;
+      const Gs = ks.canvas;
+      Gs.height = Math.min(xs.height, ds), Gs.width = Math.max(1, Math.round(Bs * Gs.height / xs.height));
+      const Ys = ks;
+      return Ys.imageSmoothingQuality = "high", Ys.drawImage(xs, fs, 0, Bs, xs.height, 0, 0, Gs.width, Gs.height), {
+        cols: Gs.width,
+        rows: Gs.height,
+        pixels: Ys.getImageData(0, 0, Gs.width, Gs.height).data
       }
     }
 
-    function NI(II) {
-      for (let RI = 3; RI < II.length; RI += 4)
-        if (0 !== II[RI]) return !0;
+    function ns(ss) {
+      for (let ds = 3; ds < ss.length; ds += 4)
+        if (0 !== ss[ds]) return !0;
       return !1
     }
-    async function aI(II) {
-      var RI;
-      await AI.k.load();
-      const sI = {
-          name: II.name,
+    async function Ms(ss) {
+      var ds;
+      await Ns.h.load();
+      const xs = {
+          name: ss.name,
           info: null,
-          colour: null !== (RI = II.nameColour) && void 0 !== RI ? RI : "default",
-          ranks: II.ranks,
+          colour: null !== (ds = ss.nameColour) && void 0 !== ds ? ds : "default",
+          ranks: ss.ranks,
           effects: [],
           health: null,
-          Ge: null,
+          FX: null,
           hideNameSeed: null,
-          player: !II.isYou && void 0 === II.relation
+          player: !ss.isYou && void 0 === ss.relation
         },
-        WI = document.createElement("canvas");
-      WI.getContext("2d", {
+        fs = document.createElement("canvas");
+      fs.getContext("2d", {
         willReadFrequently: !0
       });
-      const [QI, TI] = (0, lI.b)((0, lI.d)(OI.e.Nametag, sI), WI, !0);
-      return 0 === QI || 0 === TI ? null : {
-        src: WI.toDataURL("image/png"),
-        width: QI,
-        height: TI
+      const [Bs, Gs] = (0, qs.b)((0, qs.f)(Es.c.Nametag, xs), fs, !0);
+      return 0 === Bs || 0 === Gs ? null : {
+        src: fs.toDataURL("image/png"),
+        width: Bs,
+        height: Gs
       }
     }
   },
-  36669: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => gI,
-      h: () => QI,
-      j: () => AI
+  36745: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Gs
     });
-    var WI = sI(1976);
-
-    function QI(II) {
-      var RI;
-      return {
-        ...gI.store,
-        yaw: gI.store.yaw + (null !== (RI = WI.d[II].previewYaw) && void 0 !== RI ? RI : 0)
-      }
-    }
-    const TI = {
+    const fs = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      eI = {
-        ...TI,
+      Bs = {
+        ...fs,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      gI = {
-        player: TI,
-        store: eI,
+      Gs = {
+        player: fs,
+        store: Bs,
         showcase: {
-          ...eI,
+          ...Bs,
           target: [0, 1.9, 0]
         }
-      };
+      }
+  },
+  36742: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Bs.d,
+      f: () => Gs,
+      h: () => Es
+    });
+    var fs = xs(1890),
+      Bs = xs(36745);
 
-    function MI(II, RI) {
-      II instanceof Promise ? II.then(RI).catch((II => {
-        console.error("Couldn't open the preview", II)
-      })) : RI(II)
+    function Gs(ss) {
+      var ds;
+      return {
+        ...Bs.d.store,
+        yaw: Bs.d.store.yaw + (null !== (ds = fs.d[ss].previewYaw) && void 0 !== ds ? ds : 0)
+      }
     }
-    class OI {
-      constructor(II) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, MI(II, (II => {
-          this.closed ? II.close() : (this.opened = II, null !== this.size && II.resize(this.size.width, this.size.height), null !== this.view && II.show(this.view))
+
+    function Ys(ss, ds) {
+      ss instanceof Promise ? ss.then(ds).catch((ss => {
+        console.error("Couldn't open the preview", ss)
+      })) : ds(ss)
+    }
+    class Xs {
+      constructor(ss) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Ys(ss, (ss => {
+          this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(this.size.width, this.size.height), null !== this.view && ss.show(this.view))
         }))
       }
-      show(II) {
-        var RI;
-        this.view = II, null === (RI = this.opened) || void 0 === RI || RI.show(II)
+      show(ss) {
+        var ds;
+        this.view = ss, null === (ds = this.opened) || void 0 === ds || ds.show(ss)
       }
-      resize(II, RI) {
-        var sI;
+      resize(ss, ds) {
+        var xs;
         this.size = {
-          width: II,
-          height: RI
-        }, null === (sI = this.opened) || void 0 === sI || sI.resize(II, RI)
+          width: ss,
+          height: ds
+        }, null === (xs = this.opened) || void 0 === xs || xs.resize(ss, ds)
       }
       close() {
-        var II;
-        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
+        var ss;
+        this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
       }
     }
-    class lI {
-      constructor(II) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(II).then((II => II.ready)), MI(II, (II => {
-          this.closed ? II.close() : (this.opened = II, null !== this.size && II.resize(...this.size))
+    class rs {
+      constructor(ss) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(ss).then((ss => ss.ready)), Ys(ss, (ss => {
+          this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(...this.size))
         }))
       }
       get dev() {
         return this.opened.dev
       }
       isReady() {
-        var II, RI;
-        return null !== (II = null === (RI = this.opened) || void 0 === RI ? void 0 : RI.isReady()) && void 0 !== II && II
+        var ss, ds;
+        return null !== (ss = null === (ds = this.opened) || void 0 === ds ? void 0 : ds.isReady()) && void 0 !== ss && ss
       }
-      setCosmetic(II, RI) {
-        var sI;
-        null === (sI = this.opened) || void 0 === sI || sI.setCosmetic(II, RI)
+      setCosmetic(ss, ds) {
+        var xs;
+        null === (xs = this.opened) || void 0 === xs || xs.setCosmetic(ss, ds)
       }
-      setNametag(II) {
-        var RI;
-        null === (RI = this.opened) || void 0 === RI || RI.setNametag(II)
+      setNametag(ss) {
+        var ds;
+        null === (ds = this.opened) || void 0 === ds || ds.setNametag(ss)
       }
-      playEmote(II) {
-        var RI;
-        null === (RI = this.opened) || void 0 === RI || RI.playEmote(II)
+      playEmote(ss) {
+        var ds;
+        null === (ds = this.opened) || void 0 === ds || ds.playEmote(ss)
       }
-      setOrbit(II) {
-        var RI;
-        null === (RI = this.opened) || void 0 === RI || RI.setOrbit(II)
+      setOrbit(ss) {
+        var ds;
+        null === (ds = this.opened) || void 0 === ds || ds.setOrbit(ss)
       }
       resetCamera() {
-        var II;
-        null === (II = this.opened) || void 0 === II || II.resetCamera()
+        var ss;
+        null === (ss = this.opened) || void 0 === ss || ss.resetCamera()
       }
-      async untilDrawn(II) {
-        var RI;
-        await this.ready, await (null === (RI = this.opened) || void 0 === RI ? void 0 : RI.untilDrawn(II))
+      async untilDrawn(ss) {
+        var ds;
+        await this.ready, await (null === (ds = this.opened) || void 0 === ds ? void 0 : ds.untilDrawn(ss))
       }
       resize() {
-        for (var II, RI = arguments.length, sI = new Array(RI), WI = 0; WI < RI; WI++) sI[WI] = arguments[WI];
-        this.size = sI, null === (II = this.opened) || void 0 === II || II.resize(...sI)
+        for (var ss, ds = arguments.length, xs = new Array(ds), fs = 0; fs < ds; fs++) xs[fs] = arguments[fs];
+        this.size = xs, null === (ss = this.opened) || void 0 === ss || ss.resize(...xs)
       }
       close() {
-        var II;
-        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
+        var ss;
+        this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
       }
     }
-    const AI = new class {
+    const Es = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(II) {
-        this.host = II
+      setHost(ss) {
+        this.host = ss
       }
-      setDefaultHost(II) {
-        this.makeDefault = II
+      setDefaultHost(ss) {
+        this.makeDefault = ss
       }
       current() {
         if (null === this.host) {
@@ -578,14 +537,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(II) {
-        return new OI(this.current().openMob(II))
+      openMob(ss) {
+        return new Xs(this.current().openMob(ss))
       }
-      openPet(II) {
-        return new OI(this.current().openPet(II))
+      openPet(ss) {
+        return new Xs(this.current().openPet(ss))
       }
-      openMobLineup(II) {
-        return new OI(this.current().openMobLineup(II))
+      openMobLineup(ss) {
+        return new Xs(this.current().openMobLineup(ss))
       }
       client() {
         return this.current().client
@@ -593,143 +552,143 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(II, RI) {
-        return new lI(this.current().openCharacter(II, RI))
+      openCharacter(ss, ds) {
+        return new rs(this.current().openCharacter(ss, ds))
       }
     }
   },
-  36667: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => WI.d,
-      e: () => WI.h,
-      i: () => WI.j
+  36740: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => fs.e,
+      f: () => fs.f,
+      j: () => fs.h
     });
-    var WI = sI(36669);
-    class QI {
-      constructor(II) {
-        this.load = II, this.loaded = null, this.loading = null
+    var fs = xs(36742);
+    class Bs {
+      constructor(ss) {
+        this.load = ss, this.loaded = null, this.loading = null
       }
-      run(II) {
-        return null !== this.loaded ? II(this.loaded) : (this.loading ??= this.load().then((II => (this.loaded = II, II)), (II => {
-          throw this.loading = null, II
-        })), this.loading.then(II))
+      run(ss) {
+        return null !== this.loaded ? ss(this.loaded) : (this.loading ??= this.load().then((ss => (this.loaded = ss, ss)), (ss => {
+          throw this.loading = null, ss
+        })), this.loading.then(ss))
       }
     }
-    class TI {
+    class Gs {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new QI((() => Promise.all([sI.e(92), sI.e(292), sI.e(291), sI.e(316), sI.e(123), sI.e(317), sI.e(96), sI.e(93), sI.e(97), sI.e(314), sI.e(94), sI.e(95), sI.e(324), sI.e(318), sI.e(323), sI.e(321), sI.e(313), sI.e(341), sI.e(288), sI.e(304), sI.e(319), sI.e(322), sI.e(99), sI.e(281), sI.e(122), sI.e(294), sI.e(224), sI.e(140), sI.e(98), sI.e(186)]).then((() => sI(44679))))), this.characterScene = new QI((() => Promise.all([sI.e(92), sI.e(292), sI.e(291), sI.e(316), sI.e(123), sI.e(317), sI.e(96), sI.e(93), sI.e(97), sI.e(314), sI.e(94), sI.e(95), sI.e(324), sI.e(318), sI.e(323), sI.e(321), sI.e(313), sI.e(341), sI.e(176), sI.e(288), sI.e(304), sI.e(319), sI.e(322), sI.e(99), sI.e(242), sI.e(281), sI.e(122), sI.e(294), sI.e(224), sI.e(140), sI.e(269), sI.e(98), sI.e(305), sI.e(184)]).then((() => sI(44795)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Bs((() => Promise.all([xs.e(92), xs.e(292), xs.e(291), xs.e(316), xs.e(123), xs.e(317), xs.e(96), xs.e(93), xs.e(97), xs.e(314), xs.e(94), xs.e(95), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(341), xs.e(288), xs.e(304), xs.e(319), xs.e(322), xs.e(99), xs.e(281), xs.e(122), xs.e(294), xs.e(224), xs.e(140), xs.e(98), xs.e(186)]).then((() => xs(44802))))), this.characterScene = new Bs((() => Promise.all([xs.e(92), xs.e(292), xs.e(291), xs.e(316), xs.e(123), xs.e(317), xs.e(96), xs.e(93), xs.e(97), xs.e(314), xs.e(94), xs.e(95), xs.e(324), xs.e(318), xs.e(323), xs.e(321), xs.e(313), xs.e(341), xs.e(176), xs.e(288), xs.e(304), xs.e(319), xs.e(322), xs.e(99), xs.e(242), xs.e(281), xs.e(122), xs.e(294), xs.e(224), xs.e(140), xs.e(269), xs.e(98), xs.e(305), xs.e(184)]).then((() => xs(44916)))))
       }
-      openMob(II) {
-        return this.mobScene.run((RI => RI.openMobPreview(II)))
+      openMob(ss) {
+        return this.mobScene.run((ds => ds.openMobPreview(ss)))
       }
-      openPet(II) {
-        return this.mobScene.run((RI => RI.openPetPreview(II)))
+      openPet(ss) {
+        return this.mobScene.run((ds => ds.openPetPreview(ss)))
       }
-      openMobLineup(II) {
-        return this.mobScene.run((RI => RI.openMobLineupPreview(II)))
+      openMobLineup(ss) {
+        return this.mobScene.run((ds => ds.openMobLineupPreview(ss)))
       }
-      openCharacter(II, RI) {
-        return this.characterScene.run((sI => sI.openCharacterPreview(II, RI)))
+      openCharacter(ss, ds) {
+        return this.characterScene.run((xs => xs.openCharacterPreview(ss, ds)))
       }
     }
-    WI.j.setDefaultHost((() => new TI))
+    fs.h.setDefaultHost((() => new Gs))
   },
-  38968: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => WI,
-      g: () => TI
+  38941: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs,
+      i: () => Gs
     });
-    const WI = 4e5,
-      QI = 2;
+    const fs = 4e5,
+      Bs = 2;
 
-    function TI(II, RI, sI) {
-      let [TI, eI] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [II, RI], gI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : WI, MI = Math.min(Number.isFinite(sI) && sI > 0 ? sI : 1, QI);
-      const OI = Math.max(0, TI, II) * Math.max(0, eI, RI) * MI * MI;
-      return OI > gI && (MI *= Math.sqrt(gI / OI)), [Math.max(1, Math.floor(Math.max(0, II) * MI)), Math.max(1, Math.floor(Math.max(0, RI) * MI))]
+    function Gs(ss, ds, xs) {
+      let [Gs, Ys] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ss, ds], Xs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : fs, rs = Math.min(Number.isFinite(xs) && xs > 0 ? xs : 1, Bs);
+      const Es = Math.max(0, Gs, ss) * Math.max(0, Ys, ds) * rs * rs;
+      return Es > Xs && (rs *= Math.sqrt(Xs / Es)), [Math.max(1, Math.floor(Math.max(0, ss) * rs)), Math.max(1, Math.floor(Math.max(0, ds) * rs))]
     }
   },
-  38959: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => XI,
-      i: () => lI,
-      k: () => zI,
-      o: () => AI,
-      p: () => wI,
-      r: () => JI,
-      u: () => qI,
-      v: () => cI
+  38935: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Fs,
+      g: () => qs,
+      h: () => ws,
+      i: () => Ns,
+      j: () => is,
+      k: () => Ls,
+      o: () => Vs,
+      q: () => Ks
     });
-    const WI = 30,
-      QI = 4;
-    let TI = 0,
-      eI = !1,
-      gI = !1,
-      MI = Number.NEGATIVE_INFINITY,
-      OI = [];
+    const fs = 30,
+      Bs = 4;
+    let Gs = 0,
+      Ys = !1,
+      Xs = !1,
+      rs = Number.NEGATIVE_INFINITY,
+      Es = [];
 
-    function lI() {
-      0 === TI && (eI = !1, gI = !1), TI++;
-      let II = !1;
+    function qs() {
+      0 === Gs && (Ys = !1, Xs = !1), Gs++;
+      let ss = !1;
       return () => {
-        II || (II = !0, TI--)
+        ss || (ss = !0, Gs--)
       }
     }
 
-    function AI(II) {
-      II && (gI = !0)
+    function Ns(ss) {
+      ss && (Xs = !0)
     }
 
-    function cI() {
-      return gI
+    function Ks() {
+      return Xs
     }
 
-    function zI(II) {
-      eI = II
+    function ws(ss) {
+      Ys = ss
     }
 
-    function JI() {
-      return TI > 0
+    function Ls() {
+      return Gs > 0
     }
 
-    function qI(II) {
-      return !(TI > 0 && (eI || II - MI < 1e3 / WI - QI)) && (MI = II, !0)
+    function Vs(ss) {
+      return !(Gs > 0 && (Ys || ss - rs < 1e3 / fs - Bs)) && (rs = ss, !0)
     }
 
-    function XI(II) {
-      return OI.push(II), () => {
-        OI = OI.filter((RI => RI !== II))
+    function Fs(ss) {
+      return Es.push(ss), () => {
+        Es = Es.filter((ds => ds !== ss))
       }
     }
 
-    function wI() {
-      if (0 === OI.length) return;
-      const II = OI;
-      OI = [];
-      for (const sI of II) try {
-        sI()
-      } catch (RI) {
-        console.warn("[bloxd-previews] an after-draw callback threw", RI)
+    function is() {
+      if (0 === Es.length) return;
+      const ss = Es;
+      Es = [];
+      for (const xs of ss) try {
+        xs()
+      } catch (ds) {
+        console.warn("[bloxd-previews] an after-draw callback threw", ds)
       }
     }
   },
-  39303: (II, RI, sI) => {
-    function WI(II) {
-      return "fetch" === II || "timeout" === II || "integrity" === II ? "download" : "browser"
+  39299: (ss, ds, xs) => {
+    function fs(ss) {
+      return "fetch" === ss || "timeout" === ss || "integrity" === ss ? "download" : "browser"
     }
-    sI.d(RI, {
-      e: () => QI,
-      h: () => MI,
-      i: () => lI,
-      k: () => gI,
-      l: () => eI,
-      n: () => OI,
-      p: () => WI,
-      s: () => TI
+    xs.d(ds, {
+      d: () => Bs,
+      f: () => rs,
+      h: () => qs,
+      k: () => Xs,
+      l: () => Ys,
+      m: () => Es,
+      n: () => fs,
+      p: () => Gs
     });
-    const QI = "https://discord.gg/playbloxd";
+    const Bs = "https://discord.gg/playbloxd";
 
-    function TI(II, RI) {
-      return "download" === II ? {
+    function Gs(ss, ds) {
+      return "download" === ss ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -737,18 +696,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === II || "noContext" === II || "graphicsLost" === II ? {
+      } : "memory" === ss || "noContext" === ss || "graphicsLost" === ss ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${II}Title`,
-        help: `wasmUnsupported:${II}Help${RI?"App":""}`,
+        title: `wasmUnsupported:${ss}Title`,
+        help: `wasmUnsupported:${ss}Help${ds?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: RI ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: RI ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === II ? "noWebAssemblyHelp" : "help"),
+        title: ds ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: ds ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === ss ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -756,17 +715,17 @@ export const modules = {
       }
     }
 
-    function eI(II, RI) {
+    function Ys(ss, ds) {
       return {
-        ...TI(II, RI),
-        help: RI ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${II}StillHelp`
+        ...Gs(ss, ds),
+        help: ds ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${ss}StillHelp`
       }
     }
 
-    function gI(II) {
+    function Xs(ss) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${II}Title`,
+        title: `wasmUnsupported:${ss}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -775,21 +734,21 @@ export const modules = {
       }
     }
 
-    function MI(II, RI) {
+    function rs(ss, ds) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: RI ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: ds ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: II.code
+          code: ss.code
         },
-        discordLink: RI,
+        discordLink: ds,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function OI() {
+    function Es() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -801,42 +760,42 @@ export const modules = {
       }
     }
 
-    function lI(II, RI, sI) {
+    function qs(ss, ds, xs) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: sI ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: xs ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: II.reason
+          reason: ss.reason
         },
-        discordLink: null === II.name,
-        confirm: RI ? "general:reconnect" : II.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === ss.name,
+        confirm: ds ? "general:reconnect" : ss.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   },
-  39111: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => QI
+  39095: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Bs
     });
-    const WI = {
-      wait: function(II) {
-        return new Promise((RI => {
-          setTimeout(RI, II)
+    const fs = {
+      wait: function(ss) {
+        return new Promise((ds => {
+          setTimeout(ds, ss)
         }))
       },
       stallMs: 2e4
     };
-    class QI {
-      constructor(II) {
-        let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : WI;
-        this.url = II, this.options = RI, this.timing = sI, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = II
+    class Bs {
+      constructor(ss) {
+        let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fs;
+        this.url = ss, this.options = ds, this.timing = xs, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ss
       }
       ready() {
         if (null === this.fetched) {
-          const II = new AbortController;
-          this.fetchAbort = II, this.fetched = this.fetchWithRetries(II.signal).then((RI => (this.fetchAbort === II && (this.fetchAbort = null), RI)))
+          const ss = new AbortController;
+          this.fetchAbort = ss, this.fetched = this.fetchWithRetries(ss.signal).then((ds => (this.fetchAbort === ss && (this.fetchAbort = null), ds)))
         }
         return this.fetched
       }
@@ -852,51 +811,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(II) {
-        for (let RI = 0;; RI++) {
-          const sI = new URL(this.url);
-          if (RI > 0 && sI.searchParams.set("cache-bust", `${Date.now()}-${RI}`), await this.fetchWhole(sI, II)) return this.scriptUrl = sI, !0;
-          if (RI >= 3 || II.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** RI), II.aborted) return !1
+      async fetchWithRetries(ss) {
+        for (let ds = 0;; ds++) {
+          const xs = new URL(this.url);
+          if (ds > 0 && xs.searchParams.set("cache-bust", `${Date.now()}-${ds}`), await this.fetchWhole(xs, ss)) return this.scriptUrl = xs, !0;
+          if (ds >= 3 || ss.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** ds), ss.aborted) return !1
         }
       }
-      async fetchWhole(II, RI) {
-        const sI = new AbortController;
-        let WI;
-        const QI = () => {
-            clearTimeout(WI), WI = setTimeout((() => {
-              sI.abort()
+      async fetchWhole(ss, ds) {
+        const xs = new AbortController;
+        let fs;
+        const Bs = () => {
+            clearTimeout(fs), fs = setTimeout((() => {
+              xs.abort()
             }), this.timing.stallMs)
           },
-          TI = () => {
-            sI.abort()
+          Gs = () => {
+            xs.abort()
           };
-        RI.addEventListener("abort", TI, {
+        ds.addEventListener("abort", Gs, {
           once: !0
-        }), QI();
+        }), Bs();
         try {
-          var eI;
-          const RI = await fetch(II, {
-            signal: sI.signal
+          var Ys;
+          const ds = await fetch(ss, {
+            signal: xs.signal
           });
-          if (!RI.ok) return !1;
-          const WI = null === (eI = RI.body) || void 0 === eI ? void 0 : eI.getReader();
-          if (!WI) return !1;
+          if (!ds.ok) return !1;
+          const fs = null === (Ys = ds.body) || void 0 === Ys ? void 0 : Ys.getReader();
+          if (!fs) return !1;
           for (;;) {
             const {
-              done: II
-            } = await WI.read();
-            if (II) return !0;
-            QI()
+              done: ss
+            } = await fs.read();
+            if (ss) return !0;
+            Bs()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(WI), RI.removeEventListener("abort", TI)
+          clearTimeout(fs), ds.removeEventListener("abort", Gs)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

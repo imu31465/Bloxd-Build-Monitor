@@ -1,105 +1,105 @@
 export const id = 662;
 export const ids = [662];
 export const modules = {
-  56660: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      _IESTextureLoader: () => gI
+  56686: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      _IESTextureLoader: () => Xs
     });
-    var WI = sI(40271);
+    var fs = xs(40301);
 
-    function QI(II) {
-      return II.split(" ").filter((II => "" !== II)).map((II => parseFloat(II)))
+    function Bs(ss) {
+      return ss.split(" ").filter((ss => "" !== ss)).map((ss => parseFloat(ss)))
     }
 
-    function TI(II, RI, sI) {
-      for (; sI.length !== RI;) {
-        const RI = QI(II.lines[II.index++]);
-        sI.push(...RI)
+    function Gs(ss, ds, xs) {
+      for (; xs.length !== ds;) {
+        const ds = Bs(ss.lines[ss.index++]);
+        xs.push(...ds)
       }
     }
 
-    function eI(II, RI, sI) {
-      let QI = 0,
-        TI = 0,
-        eI = 0,
-        gI = 0,
-        MI = 0,
-        OI = 0;
-      for (let WI = 0; WI < II.numberOfHorizontalAngles - 1; WI++)
-        if (sI < II.horizontalAngles[WI + 1] || WI === II.numberOfHorizontalAngles - 2) {
-          TI = WI, eI = II.horizontalAngles[WI], gI = II.horizontalAngles[WI + 1];
+    function Ys(ss, ds, xs) {
+      let Bs = 0,
+        Gs = 0,
+        Ys = 0,
+        Xs = 0,
+        rs = 0,
+        Es = 0;
+      for (let fs = 0; fs < ss.numberOfHorizontalAngles - 1; fs++)
+        if (xs < ss.horizontalAngles[fs + 1] || fs === ss.numberOfHorizontalAngles - 2) {
+          Gs = fs, Ys = ss.horizontalAngles[fs], Xs = ss.horizontalAngles[fs + 1];
           break
-        } for (let WI = 0; WI < II.numberOfVerticalAngles - 1; WI++)
-        if (RI < II.verticalAngles[WI + 1] || WI === II.numberOfVerticalAngles - 2) {
-          QI = WI, MI = II.verticalAngles[WI], OI = II.verticalAngles[WI + 1];
+        } for (let fs = 0; fs < ss.numberOfVerticalAngles - 1; fs++)
+        if (ds < ss.verticalAngles[fs + 1] || fs === ss.numberOfVerticalAngles - 2) {
+          Bs = fs, rs = ss.verticalAngles[fs], Es = ss.verticalAngles[fs + 1];
           break
-        } const lI = gI - eI,
-        AI = OI - MI;
-      if (0 === AI) return 0;
-      const cI = 0 === lI ? 0 : (sI - eI) / lI,
-        zI = (RI - MI) / AI,
-        JI = 0 === lI ? TI : TI + 1,
-        qI = (0, WI.Lerp)(II.candelaValues[TI][QI], II.candelaValues[JI][QI], cI),
-        XI = (0, WI.Lerp)(II.candelaValues[TI][QI + 1], II.candelaValues[JI][QI + 1], cI);
-      return (0, WI.Lerp)(qI, XI, zI)
+        } const qs = Xs - Ys,
+        Ns = Es - rs;
+      if (0 === Ns) return 0;
+      const Ks = 0 === qs ? 0 : (xs - Ys) / qs,
+        ws = (ds - rs) / Ns,
+        Ls = 0 === qs ? Gs : Gs + 1,
+        Vs = (0, fs.Lerp)(ss.candelaValues[Gs][Bs], ss.candelaValues[Ls][Bs], Ks),
+        Fs = (0, fs.Lerp)(ss.candelaValues[Gs][Bs + 1], ss.candelaValues[Ls][Bs + 1], Ks);
+      return (0, fs.Lerp)(Vs, Fs, ws)
     }
-    class gI {
+    class Xs {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".ies not supported in Cube."
       }
-      loadData(II, RI, sI) {
-        const WI = function(II) {
-          const RI = {
-              lines: new TextDecoder("utf-8").decode(II).split("\n"),
+      loadData(ss, ds, xs) {
+        const fs = function(ss) {
+          const ds = {
+              lines: new TextDecoder("utf-8").decode(ss).split("\n"),
               index: 0
             },
-            sI = {
-              version: RI.lines[0],
+            xs = {
+              version: ds.lines[0],
               candelaValues: [],
               horizontalAngles: [],
               verticalAngles: [],
               numberOfHorizontalAngles: 0,
               numberOfVerticalAngles: 0
             };
-          for (RI.index = 1; RI.lines.length > 0 && !RI.lines[RI.index].includes("TILT=");) RI.index++;
-          RI.lines[RI.index].includes("INCLUDE"), RI.index++;
-          const WI = QI(RI.lines[RI.index++]);
-          sI.numberOfLights = WI[0], sI.lumensPerLamp = WI[1], sI.numberOfVerticalAngles = WI[3], sI.numberOfHorizontalAngles = WI[4], sI.photometricType = WI[5], sI.unitsType = WI[6], sI.width = WI[7], sI.length = WI[8], sI.height = WI[9], RI.index++;
-          for (let QI = 0; QI < sI.numberOfHorizontalAngles; QI++) sI.candelaValues[QI] = [];
-          TI(RI, sI.numberOfVerticalAngles, sI.verticalAngles), TI(RI, sI.numberOfHorizontalAngles, sI.horizontalAngles);
-          for (let QI = 0; QI < sI.numberOfHorizontalAngles; QI++) TI(RI, sI.numberOfVerticalAngles, sI.candelaValues[QI]);
-          let gI = -1;
-          for (let QI = 0; QI < sI.numberOfHorizontalAngles; QI++)
-            for (let II = 0; II < sI.numberOfVerticalAngles; II++) gI = Math.max(gI, sI.candelaValues[QI][II]);
-          if (gI > 0)
-            for (let QI = 0; QI < sI.numberOfHorizontalAngles; QI++)
-              for (let II = 0; II < sI.numberOfVerticalAngles; II++) sI.candelaValues[QI][II] /= gI;
-          const MI = 180,
-            OI = 360,
-            lI = new Float32Array(64800),
-            AI = sI.horizontalAngles[0],
-            cI = sI.horizontalAngles[sI.numberOfHorizontalAngles - 1];
-          for (let QI = 0; QI < 64800; QI++) {
-            let II = QI % OI;
-            const RI = Math.floor(QI / OI);
-            cI - AI !== 0 && (II < AI || II >= cI) && (II %= 2 * cI, II > cI && (II = 2 * cI - II)), lI[RI + II * MI] = eI(sI, RI, II)
+          for (ds.index = 1; ds.lines.length > 0 && !ds.lines[ds.index].includes("TILT=");) ds.index++;
+          ds.lines[ds.index].includes("INCLUDE"), ds.index++;
+          const fs = Bs(ds.lines[ds.index++]);
+          xs.numberOfLights = fs[0], xs.lumensPerLamp = fs[1], xs.numberOfVerticalAngles = fs[3], xs.numberOfHorizontalAngles = fs[4], xs.photometricType = fs[5], xs.unitsType = fs[6], xs.width = fs[7], xs.length = fs[8], xs.height = fs[9], ds.index++;
+          for (let Bs = 0; Bs < xs.numberOfHorizontalAngles; Bs++) xs.candelaValues[Bs] = [];
+          Gs(ds, xs.numberOfVerticalAngles, xs.verticalAngles), Gs(ds, xs.numberOfHorizontalAngles, xs.horizontalAngles);
+          for (let Bs = 0; Bs < xs.numberOfHorizontalAngles; Bs++) Gs(ds, xs.numberOfVerticalAngles, xs.candelaValues[Bs]);
+          let Xs = -1;
+          for (let Bs = 0; Bs < xs.numberOfHorizontalAngles; Bs++)
+            for (let ss = 0; ss < xs.numberOfVerticalAngles; ss++) Xs = Math.max(Xs, xs.candelaValues[Bs][ss]);
+          if (Xs > 0)
+            for (let Bs = 0; Bs < xs.numberOfHorizontalAngles; Bs++)
+              for (let ss = 0; ss < xs.numberOfVerticalAngles; ss++) xs.candelaValues[Bs][ss] /= Xs;
+          const rs = 180,
+            Es = 360,
+            qs = new Float32Array(64800),
+            Ns = xs.horizontalAngles[0],
+            Ks = xs.horizontalAngles[xs.numberOfHorizontalAngles - 1];
+          for (let Bs = 0; Bs < 64800; Bs++) {
+            let ss = Bs % Es;
+            const ds = Math.floor(Bs / Es);
+            Ks - Ns !== 0 && (ss < Ns || ss >= Ks) && (ss %= 2 * Ks, ss > Ks && (ss = 2 * Ks - ss)), qs[ds + ss * rs] = Ys(xs, ds, ss)
           }
           return {
             width: 180,
             height: 1,
-            data: lI
+            data: qs
           }
-        }(new Uint8Array(II.buffer, II.byteOffset, II.byteLength));
-        sI(WI.width, WI.height, !!RI.useMipMaps, !1, (() => {
-          const II = RI.iJ();
-          RI.type = 1, RI.format = 6, RI._gammaSpace = !1, II._uploadDataToTextureDirectly(RI, WI.data)
+        }(new Uint8Array(ss.buffer, ss.byteOffset, ss.byteLength));
+        xs(fs.width, fs.height, !!ds.useMipMaps, !1, (() => {
+          const ss = ds.IK();
+          ds.type = 1, ds.format = 6, ds._gammaSpace = !1, ss._uploadDataToTextureDirectly(ds, fs.data)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

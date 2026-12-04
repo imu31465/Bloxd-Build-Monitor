@@ -1,51 +1,51 @@
 export const id = 280;
 export const ids = [280];
 export const modules = {
-  39430: (II, RI, sI) => {
-    sI.d(RI, {
-      showInterestPopup: () => MI
+  39466: (ss, ds, xs) => {
+    xs.d(ds, {
+      showInterestPopup: () => rs
     });
-    sI(6145);
-    var WI = sI(73),
-      QI = sI(1703),
-      TI = sI(6152),
-      eI = sI(5726),
-      gI = sI(1575);
+    xs(6055);
+    var fs = xs(66),
+      Bs = xs(1636),
+      Gs = xs(6057),
+      Ys = xs(5627),
+      Xs = xs(1518);
 
-    function MI() {
-      const II = {
+    function rs() {
+      const ss = {
         saved: !1
       };
-      return QI.NotificationProvider.showCustomPopup({
-        body: RI => (0, gI.jsx)(OI, {
-          onSave: sI => {
-            II.saved = !0, (0, eI.l)(sI), RI()
+      return Bs.NotificationProvider.showCustomPopup({
+        body: ds => (0, Xs.jsx)(Es, {
+          onSave: xs => {
+            ss.saved = !0, (0, Ys.p)(xs), ds()
           },
-          onSkip: RI
+          onSkip: ds
         }),
         middleScreenPopupClassName: "InterestPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         onClose: () => {
-          II.saved || (0, eI.o)("popup")
+          ss.saved || (0, Ys.s)("popup")
         }
       })
     }
 
-    function OI(II) {
+    function Es(ss) {
       let {
-        onSave: RI,
-        onSkip: sI
-      } = II;
-      return (0, WI.useEffect)((() => {
-        (0, eI.k)()
-      }), []), (0, gI.jsx)(TI.c, {
-        onSave: RI,
-        onSkip: sI,
+        onSave: ds,
+        onSkip: xs
+      } = ss;
+      return (0, fs.useEffect)((() => {
+        (0, Ys.l)()
+      }), []), (0, Xs.jsx)(Gs.e, {
+        onSave: ds,
+        onSkip: xs,
         padDefaultFocus: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

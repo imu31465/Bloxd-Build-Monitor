@@ -1,106 +1,106 @@
 export const id = 283;
 export const ids = [283];
 export const modules = {
-  42451: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      reportShaderPackCouldntRun: () => AI,
-      reportShaderPackFailedInGame: () => cI,
-      reportShaderPackSession: () => zI
+  42548: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      reportShaderPackCouldntRun: () => Ns,
+      reportShaderPackFailedInGame: () => Ks,
+      reportShaderPackSession: () => ws
     });
-    var WI = sI(197),
-      QI = sI(226),
-      TI = sI(1881),
-      eI = sI(2254),
-      gI = sI(1895),
-      MI = sI(39601),
-      OI = sI(795),
-      lI = sI(4503);
+    var fs = xs(724),
+      Bs = xs(849),
+      Gs = xs(1820),
+      Ys = xs(2156),
+      Xs = xs(1831),
+      rs = xs(39642),
+      Es = xs(1034),
+      qs = xs(4495);
 
-    function AI(II) {
-      (0, eI.reportClientError)("matchmake_failed", II, WI.k[WI.k.SHADER_PACK])
+    function Ns(ss) {
+      (0, Ys.reportClientError)("matchmake_failed", ss, fs.i[fs.i.SHADER_PACK])
     }
 
-    function cI() {
-      AI("shaderPack:failedToCompile"), lI.shaderPackPage.loadActive().then((async II => {
-        if (null !== II && void 0 !== II && II.presetCopy) {
+    function Ks() {
+      Ns("shaderPack:failedToCompile"), qs.shaderPackPage.loadActive().then((async ss => {
+        if (null !== ss && void 0 !== ss && ss.presetCopy) {
           const {
-            turnOffFailedPreset: RI
-          } = await sI.e(157).then((() => sI(8421)));
-          await RI(II.presetCopy)
+            turnOffFailedPreset: ds
+          } = await xs.e(157).then((() => xs(8421)));
+          await ds(ss.presetCopy)
         }
-      })).catch((II => {
-        console.error("Failed to turn off the shader pack preset", II)
+      })).catch((ss => {
+        console.error("Failed to turn off the shader pack preset", ss)
       }))
     }
-    async function zI(II, RI) {
-      var sI;
-      const WI = null === (sI = await lI.shaderPackPage.preload()) || void 0 === sI ? void 0 : sI.listing,
-        eI = (0, MI.b)();
-      WI && null !== eI && await gI.c.reportShaderPackSession(II, {
-        packId: WI.packId,
-        sourceHash: WI.sourceHash,
-        game: (0, TI.d)(RI, QI.B, "other"),
-        playSessionId: eI,
-        visitSessionId: (0, OI.getVisitSessionId)()
+    async function ws(ss, ds) {
+      var xs;
+      const fs = null === (xs = await qs.shaderPackPage.preload()) || void 0 === xs ? void 0 : xs.listing,
+        Ys = (0, rs.c)();
+      fs && null !== Ys && await Xs.b.reportShaderPackSession(ss, {
+        packId: fs.packId,
+        sourceHash: fs.sourceHash,
+        game: (0, Gs.f)(ds, Bs.C, "other"),
+        playSessionId: Ys,
+        visitSessionId: (0, Es.getVisitSessionId)()
       })
     }
   },
-  39601: (II, RI, sI) => {
-    sI.d(RI, {
-      b: () => cI,
-      e: () => lI,
-      h: () => zI,
-      l: () => AI
+  39642: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ks,
+      e: () => qs,
+      f: () => ws,
+      g: () => Ns
     });
-    var WI = sI(421),
-      QI = sI(786),
-      TI = sI(803),
-      eI = sI(43);
-    const gI = {
+    var fs = xs(456),
+      Bs = xs(1026),
+      Gs = xs(1037),
+      Ys = xs(31);
+    const Xs = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      MI = "playSessionGameNameWithVariation",
-      OI = "wasMatchmakePlayer";
+      rs = "playSessionGameNameWithVariation",
+      Es = "wasMatchmakePlayer";
 
-    function lI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eI.n;
-      (0, TI.h)(II, gI)
+    function qs() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ys.m;
+      (0, Gs.k)(ss, Xs)
     }
 
-    function AI() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eI.n).setItem(OI, !0)
+    function Ns() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ys.m).setItem(Es, !0)
     }
 
-    function cI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eI.n;
-      return (0, TI.b)(II, gI)
+    function Ks() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ys.m;
+      return (0, Gs.d)(ss, Xs)
     }
 
-    function zI(II) {
-      let RI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eI.n;
-      const sI = (0, TI.b)(RI, gI),
-        lI = function(II) {
-          const RI = II.getItem(MI);
-          return "string" !== typeof RI ? null : RI
-        }(RI),
-        AI = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eI.n).getItem(OI)
-        }(RI);
-      let cI;
-      return cI = null !== sI && null !== lI && (0, TI.d)(RI, gI) && function(II, RI, sI) {
-          const QI = (0, WI.gc)(II),
-            TI = (0, WI.gc)(RI),
-            eI = (0, WI.bc)(II),
-            gI = (0, WI.bc)(RI);
-          return !(QI !== TI || !sI) || QI === TI && eI === gI
-        }(lI, II, AI) ? sI : (0, QI.h)(), (0, TI.i)(RI, gI, cI), RI.setItem(MI, II),
+    function ws(ss) {
+      let ds = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ys.m;
+      const xs = (0, Gs.d)(ds, Xs),
+        qs = function(ss) {
+          const ds = ss.getItem(rs);
+          return "string" !== typeof ds ? null : ds
+        }(ds),
+        Ns = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ys.m).getItem(Es)
+        }(ds);
+      let Ks;
+      return Ks = null !== xs && null !== qs && (0, Gs.h)(ds, Xs) && function(ss, ds, xs) {
+          const Bs = (0, fs.rc)(ss),
+            Gs = (0, fs.rc)(ds),
+            Ys = (0, fs.mc)(ss),
+            Xs = (0, fs.mc)(ds);
+          return !(Bs !== Gs || !xs) || Bs === Gs && Ys === Xs
+        }(qs, ss, Ns) ? xs : (0, Bs.f)(), (0, Gs.m)(ds, Xs, Ks), ds.setItem(rs, ss),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eI.n).removeItem(OI)
-        }(RI), cI
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ys.m).removeItem(Es)
+        }(ds), Ks
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

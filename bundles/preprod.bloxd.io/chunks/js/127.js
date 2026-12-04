@@ -1,506 +1,506 @@
 export const id = 127;
 export const ids = [127];
 export const modules = {
-  6546: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => cI
+  6705: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => Ks
     });
-    var WI = sI(1368),
-      QI = sI.n(WI),
-      TI = sI(1747),
-      eI = sI(1845),
-      gI = sI(5471),
-      MI = sI(157),
-      OI = sI(4409),
-      lI = sI(5499),
-      AI = sI(1575);
+    var fs = xs(1311),
+      Bs = xs.n(fs),
+      Gs = xs(1676),
+      Ys = xs(1787),
+      Xs = xs(5402),
+      rs = xs(803),
+      Es = xs(4400),
+      qs = xs(5422),
+      Ns = xs(1518);
 
-    function cI(II) {
+    function Ks(ss) {
       let {
-        game: RI
-      } = II;
-      const sI = (0, MI.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        WI = (0, OI.h)(RI, sI),
-        cI = (0, gI.f)(WI),
-        zI = void 0 !== cI.blurhash;
-      return (0, AI.jsxs)("div", {
+        game: ds
+      } = ss;
+      const xs = (0, rs.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        fs = (0, Es.e)(ds, xs),
+        Ks = (0, Xs.d)(fs),
+        ws = void 0 !== Ks.blurhash;
+      return (0, Ns.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [cI.isLoading && !zI && (0, AI.jsx)(eI.b, {
+        children: [Ks.isLoading && !ws && (0, Ns.jsx)(Ys.d, {
           loaderType: "Secondary"
-        }), !cI.failed && (null !== cI.src || zI) && (0, AI.jsx)("div", {
-          className: QI()("SchematicImage", lI.f, {
-            SchematicImageFadeIn: cI.fadeIn && !zI
+        }), !Ks.failed && (null !== Ks.src || ws) && (0, Ns.jsx)("div", {
+          className: Bs()("SchematicImage", qs.m, {
+            SchematicImageFadeIn: Ks.fadeIn && !ws
           }),
-          style: (0, lI.e)(cI),
-          children: (0, AI.jsx)(lI.d, {
-            image: cI
+          style: (0, qs.i)(Ks),
+          children: (0, Ns.jsx)(qs.e, {
+            image: Ks
           })
-        }), cI.failed && (0, AI.jsx)("div", {
+        }), Ks.failed && (0, Ns.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, AI.jsx)(TI.b, {
+          children: (0, Ns.jsx)(Gs.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6687: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => XI
+  6833: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Fs
     });
-    var WI = sI(73),
-      QI = sI(1368),
-      TI = sI.n(QI),
-      eI = sI(6615),
-      gI = sI(1845),
-      MI = sI(1468),
-      OI = sI(5114),
-      lI = sI(5229),
-      AI = sI(1747),
-      cI = sI(5116),
-      zI = sI(6691),
-      JI = sI(6698),
-      qI = sI(1575);
+    var fs = xs(66),
+      Bs = xs(1311),
+      Gs = xs.n(Bs),
+      Ys = xs(6764),
+      Xs = xs(1787),
+      rs = xs(1418),
+      Es = xs(5051),
+      qs = xs(5172),
+      Ns = xs(1676),
+      Ks = xs(5054),
+      ws = xs(6841),
+      Ls = xs(6843),
+      Vs = xs(1518);
 
-    function XI(II) {
+    function Fs(ss) {
       let {
-        folderName: RI,
-        onTexturePackUpdated: QI,
-        disabled: XI = !1,
-        maxFileSizeMb: wI,
-        packOwner: EI
-      } = II;
+        folderName: ds,
+        onTexturePackUpdated: Bs,
+        disabled: Fs = !1,
+        maxFileSizeMb: is,
+        packOwner: Os
+      } = ss;
       const {
-        t: kI
-      } = (0, MI.H)(), [bI, xI] = (0, WI.useState)(!1), [SI, HI] = (0, WI.useState)(null), [pI, vI] = (0, WI.useState)(null), KI = (0, WI.useRef)(null);
-      async function rI(II) {
-        xI(!0);
+        t: ps
+      } = (0, rs.I)(), [us, gs] = (0, fs.useState)(!1), [es, Rs] = (0, fs.useState)(null), [Ss, bs] = (0, fs.useState)(null), Ws = (0, fs.useRef)(null);
+      async function cs(ss) {
+        gs(!0);
         try {
-          const RI = await (0, OI.n)(II);
-          if ("customGame" === EI && (0, lI.l)(RI)) return void HI(kI(lI.d));
-          if (void 0 !== wI) {
-            const II = JSON.stringify(RI).length / 1048576;
-            if (II > wI) return void HI(kI("customTexturePack:packTooBig", {
-              size: II.toFixed(1),
-              max: wI
+          const ds = await (0, Es.u)(ss);
+          if ("customGame" === Os && (0, qs.m)(ds)) return void Rs(ps(qs.d));
+          if (void 0 !== is) {
+            const ss = JSON.stringify(ds).length / 1048576;
+            if (ss > is) return void Rs(ps("customTexturePack:packTooBig", {
+              size: ss.toFixed(1),
+              max: is
             }))
           }
-          HI(null), vI(null), QI(RI), KI.current = RI,
-            function(II, RI) {
-              const WI = II.modelOverrides;
-              WI && Promise.all([sI.e(258), sI.e(257)]).then((() => sI(36809))).then((sI => {
+          Rs(null), bs(null), Bs(ds), Ws.current = ds,
+            function(ss, ds) {
+              const fs = ss.modelOverrides;
+              fs && Promise.all([xs.e(258), xs.e(257)]).then((() => xs(36898))).then((xs => {
                 let {
-                  packDisplayName: QI,
-                  refusedPackModels: TI,
-                  packModelSummary: eI
-                } = sI;
-                const gI = QI(II.metaData);
-                RI(eI(gI, TI(gI, WI, !1)))
-              })).catch((II => {
-                console.error("Checking the texture pack's models failed:", II)
+                  packDisplayName: Bs,
+                  refusedPackModels: Gs,
+                  packModelSummary: Ys
+                } = xs;
+                const Xs = Bs(ss.metaData);
+                ds(Ys(Xs, Gs(Xs, fs, !1)))
+              })).catch((ss => {
+                console.error("Checking the texture pack's models failed:", ss)
               }))
-            }(RI, (II => {
-              KI.current === RI && vI(II)
+            }(ds, (ss => {
+              Ws.current === ds && bs(ss)
             }))
-        } catch (RI) {
-          if (RI instanceof cI.e) {
-            const II = "customTexturePack:invalidPack" !== RI.translationKey || (0, JI.i)() ? RI.translationKey : "customTexturePack:invalidPackZip";
-            HI((0, zI.l)(kI, II, RI.params))
-          } else console.error("Couldn't read the texture pack", RI), HI(kI("customTexturePack:errorTitle"))
+        } catch (ds) {
+          if (ds instanceof Ks.d) {
+            const ss = "customTexturePack:invalidPack" !== ds.translationKey || (0, Ls.f)() ? ds.translationKey : "customTexturePack:invalidPackZip";
+            Rs((0, ws.j)(ps, ss, ds.params))
+          } else console.error("Couldn't read the texture pack", ds), Rs(ps("customTexturePack:errorTitle"))
         } finally {
-          xI(!1)
+          gs(!1)
         }
       }
       const {
-        getRootProps: dI,
-        getInputProps: jI,
-        isDragActive: nI,
-        open: ZI
-      } = (0, eI.d)({
-        onDrop: rI,
+        getRootProps: Hs,
+        getInputProps: vs,
+        isDragActive: Us,
+        open: Ts
+      } = (0, Ys.d)({
+        onDrop: cs,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: XI
+        disabled: Fs
       });
-      return (0, qI.jsxs)("div", {
+      return (0, Vs.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, qI.jsxs)("div", {
+        children: [(0, Vs.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [kI("settingsMenu:customTextureWarning"), ".", (0, qI.jsx)("br", {}), kI("settingsMenu:viewDocumentation"), ":", " ", (0, qI.jsx)("a", {
+          children: [ps("settingsMenu:customTextureWarning"), ".", (0, Vs.jsx)("br", {}), ps("settingsMenu:viewDocumentation"), ":", " ", (0, Vs.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), SI && (0, qI.jsxs)("div", {
+        }), es && (0, Vs.jsxs)("div", {
           className: "CustomTextureError",
-          children: [kI("general:error"), ": ", SI]
-        }), pI && (0, qI.jsx)("div", {
+          children: [ps("general:error"), ": ", es]
+        }), Ss && (0, Vs.jsx)("div", {
           className: "CustomTextureError",
-          children: pI
-        }), (0, qI.jsxs)("div", {
-          ...dI({
-            className: TI()("CustomTextureFolderUpload", {
-              ActiveDrag: nI,
-              Disabled: XI
+          children: Ss
+        }), (0, Vs.jsxs)("div", {
+          ...Hs({
+            className: Gs()("CustomTextureFolderUpload", {
+              ActiveDrag: Us,
+              Disabled: Fs
             })
           }),
-          children: [(0, qI.jsx)("input", {
-            ...jI({
+          children: [(0, Vs.jsx)("input", {
+            ...vs({
               webkitdirectory: "true"
             })
-          }), bI && (0, qI.jsx)("div", {
+          }), us && (0, Vs.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, qI.jsx)(gI.b, {})
-          }), !bI && !nI && RI && (0, qI.jsxs)(qI.Fragment, {
-            children: [(0, qI.jsx)("div", {
+            children: (0, Vs.jsx)(Xs.d, {})
+          }), !us && !Us && ds && (0, Vs.jsxs)(Vs.Fragment, {
+            children: [(0, Vs.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, qI.jsx)(AI.b, {
+              children: (0, Vs.jsx)(Ns.e, {
                 name: "folder-image"
               })
-            }), (0, qI.jsx)("div", {
+            }), (0, Vs.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: RI
+              children: ds
             })]
-          }), !bI && (nI || !RI) && (0, qI.jsxs)(qI.Fragment, {
-            children: [(0, qI.jsx)("div", {
+          }), !us && (Us || !ds) && (0, Vs.jsxs)(Vs.Fragment, {
+            children: [(0, Vs.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, qI.jsx)(AI.b, {
+              children: (0, Vs.jsx)(Ns.e, {
                 name: "up-from-bracket"
               })
-            }), (0, qI.jsx)("div", {
+            }), (0, Vs.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: kI((0, JI.i)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: ps((0, Ls.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !bI && (0, qI.jsx)(JI.e, {
-            disabled: XI,
-            openFolderPicker: ZI,
-            onFiles: II => {
-              rI(II)
+          }), !us && (0, Vs.jsx)(Ls.b, {
+            disabled: Fs,
+            openFolderPicker: Ts,
+            onFiles: ss => {
+              cs(ss)
             }
           })]
         })]
       })
     }
   },
-  6698: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => lI,
-      i: () => OI
+  6843: (ss, ds, xs) => {
+    xs.d(ds, {
+      b: () => qs,
+      f: () => Es
     });
-    var WI = sI(73),
-      QI = sI(1829),
-      TI = sI(1468),
-      eI = sI(117),
-      gI = sI(5075),
-      MI = sI(1575);
+    var fs = xs(66),
+      Bs = xs(1774),
+      Gs = xs(1418),
+      Ys = xs(117),
+      Xs = xs(5027),
+      rs = xs(1518);
 
-    function OI() {
-      return !(0, eI.isMobile)()
+    function Es() {
+      return !(0, Ys.isMobile)()
     }
 
-    function lI(II) {
+    function qs(ss) {
       let {
-        disabled: RI,
-        openFolderPicker: sI,
-        onFiles: eI
-      } = II;
+        disabled: ds,
+        openFolderPicker: xs,
+        onFiles: Ys
+      } = ss;
       const {
-        t: lI
-      } = (0, TI.H)(), AI = (0, WI.useRef)(null);
-      return (0, MI.jsxs)("div", {
+        t: qs
+      } = (0, Gs.I)(), Ns = (0, fs.useRef)(null);
+      return (0, rs.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, MI.jsx)("input", {
-          ref: AI,
+        children: [(0, rs.jsx)("input", {
+          ref: Ns,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(II) {
-            const RI = Array.from(II.target.files);
-            II.target.value = "", eI(RI)
+          onChange: function(ss) {
+            const ds = Array.from(ss.target.files);
+            ss.target.value = "", Ys(ds)
           }
-        }), OI() && (0, MI.jsx)(QI.g, {
-          disabled: RI,
-          onClick: sI,
-          children: lI("general:chooseFolder")
-        }), (0, MI.jsx)(QI.g, {
-          disabled: RI,
+        }), Es() && (0, rs.jsx)(Bs.e, {
+          disabled: ds,
+          onClick: xs,
+          children: qs("general:chooseFolder")
+        }), (0, rs.jsx)(Bs.e, {
+          disabled: ds,
           onClick: () => {
-            (0, gI.g)(AI.current)
+            (0, Xs.e)(Ns.current)
           },
-          children: lI("general:chooseZip")
+          children: qs("general:chooseZip")
         })]
       })
     }
   },
-  6658: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => JI,
-      g: () => bI,
-      j: () => qI,
-      m: () => kI
+  6799: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Ls,
+      i: () => us,
+      l: () => Vs,
+      o: () => ps
     });
-    var WI = sI(73),
-      QI = sI(6661),
-      TI = sI(5778),
-      eI = sI(1714),
-      gI = sI(4885),
-      MI = sI(1368),
-      OI = sI.n(MI),
-      lI = sI(1703),
-      AI = sI(2200),
-      cI = sI(6678),
-      zI = sI(1575);
+    var fs = xs(66),
+      Bs = xs(6802),
+      Gs = xs(5695),
+      Ys = xs(1646),
+      Xs = xs(4846),
+      rs = xs(1311),
+      Es = xs.n(rs),
+      qs = xs(1636),
+      Ns = xs(2102),
+      Ks = xs(6824),
+      ws = xs(1518);
 
-    function JI(II) {
+    function Ls(ss) {
       let {
-        label: RI,
-        onClick: sI,
-        checked: WI,
-        circleInfoText: QI,
-        className: gI,
-        disabled: MI,
-        note: lI
-      } = II;
-      return (0, zI.jsxs)("div", {
-        "aria-disabled": MI || void 0,
+        label: ds,
+        onClick: xs,
+        checked: fs,
+        circleInfoText: Bs,
+        className: Xs,
+        disabled: rs,
+        note: qs
+      } = ss;
+      return (0, ws.jsxs)("div", {
+        "aria-disabled": rs || void 0,
         "data-pad-focusable": !0,
-        className: OI()("SettingBox CheckboxContainer", {
-          [gI]: gI,
-          SettingBoxDisabled: MI
+        className: Es()("SettingBox CheckboxContainer", {
+          [Xs]: Xs,
+          SettingBoxDisabled: rs
         }),
         onClick: () => {
-          MI || sI(!WI)
+          rs || xs(!fs)
         },
-        children: [(0, zI.jsxs)("div", {
+        children: [(0, ws.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, zI.jsx)("label", {
+          children: [(0, ws.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, zI.jsx)(TI.b, {
+            children: (0, ws.jsx)(Gs.e, {
               className: "SettingsCheckbox",
-              checked: WI,
-              disabled: MI,
+              checked: fs,
+              disabled: rs,
               onChange: () => {}
             })
-          }), (0, zI.jsxs)("div", {
+          }), (0, ws.jsxs)("div", {
             className: "CheckboxText",
-            children: [RI, QI && (0, zI.jsx)("span", {
-              onClick: II => II.stopPropagation(),
-              children: (0, zI.jsx)(eI.d, {
+            children: [ds, Bs && (0, ws.jsx)("span", {
+              onClick: ss => ss.stopPropagation(),
+              children: (0, ws.jsx)(Ys.b, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: QI
+                hoverInfo: Bs
               })
             })]
           })]
-        }), lI && (0, zI.jsx)("div", {
+        }), qs && (0, ws.jsx)("div", {
           className: "SettingNote",
-          children: lI
+          children: qs
         })]
       })
     }
 
-    function qI(II) {
+    function Vs(ss) {
       let {
-        name: RI,
-        onChange: sI,
-        min: QI,
-        max: TI,
-        step: gI,
-        initValue: MI,
-        circleInfoText: lI,
-        format: AI,
-        className: cI,
-        padStep: JI,
-        disabled: qI = !1,
-        selectableMax: XI,
-        cappedNote: wI,
-        note: kI,
-        onChangeComplete: bI,
-        labelAction: xI
-      } = II;
-      const [SI, HI] = (0, WI.useState)(MI), pI = (0, WI.useRef)(MI);
-      (0, WI.useEffect)((() => {
-        pI.current = MI, HI(MI)
-      }), [MI]);
-      const vI = void 0 !== XI && XI < TI,
-        KI = vI ? {
-          "--slider-selectable": (XI - QI) / (TI - QI)
+        name: ds,
+        onChange: xs,
+        min: Bs,
+        max: Gs,
+        step: Xs,
+        initValue: rs,
+        circleInfoText: qs,
+        format: Ns,
+        className: Ks,
+        padStep: Ls,
+        disabled: Vs = !1,
+        selectableMax: Fs,
+        cappedNote: is,
+        note: ps,
+        onChangeComplete: us,
+        labelAction: gs
+      } = ss;
+      const [es, Rs] = (0, fs.useState)(rs), Ss = (0, fs.useRef)(rs);
+      (0, fs.useEffect)((() => {
+        Ss.current = rs, Rs(rs)
+      }), [rs]);
+      const bs = void 0 !== Fs && Fs < Gs,
+        Ws = bs ? {
+          "--slider-selectable": (Fs - Bs) / (Gs - Bs)
         } : void 0,
-        rI = vI && wI ? wI : kI,
-        dI = (0, zI.jsxs)("div", {
+        cs = bs && is ? is : ps,
+        Hs = (0, ws.jsxs)("div", {
           className: "SliderText",
-          children: [`${RI}: ${AI?AI(SI):SI}`, lI && (0, zI.jsx)(eI.d, {
+          children: [`${ds}: ${Ns?Ns(es):es}`, qs && (0, ws.jsx)(Ys.b, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: lI
+            hoverInfo: qs
           })]
         });
-      return (0, zI.jsxs)("div", {
-        className: OI()("SettingBox SettingsSliderDiv", {
-          [cI]: cI,
-          SettingBoxDisabled: qI,
-          SliderCapped: vI
+      return (0, ws.jsxs)("div", {
+        className: Es()("SettingBox SettingsSliderDiv", {
+          [Ks]: Ks,
+          SettingBoxDisabled: Vs,
+          SliderCapped: bs
         }),
-        style: KI,
-        children: [void 0 === xI && dI, void 0 !== xI && (0, zI.jsxs)("div", {
+        style: Ws,
+        children: [void 0 === gs && Hs, void 0 !== gs && (0, ws.jsxs)("div", {
           className: "SliderHeader",
-          children: [dI, xI]
-        }), (0, zI.jsx)("div", {
+          children: [Hs, gs]
+        }), (0, ws.jsx)("div", {
           className: "SliderDiv",
-          children: (0, zI.jsx)(EI, {
-            value: SI,
-            min: QI,
-            max: TI,
-            step: gI,
-            onChange: II => {
-              if (vI && II >= XI && SI === XI) return;
-              const RI = vI ? Math.min(II, XI) : II;
-              pI.current = RI, HI(RI), sI(RI)
+          children: (0, ws.jsx)(Os, {
+            value: es,
+            min: Bs,
+            max: Gs,
+            step: Xs,
+            onChange: ss => {
+              if (bs && ss >= Fs && es === Fs) return;
+              const ds = bs ? Math.min(ss, Fs) : ss;
+              Ss.current = ds, Rs(ds), xs(ds)
             },
-            onChangeComplete: bI && (() => {
-              bI(pI.current)
+            onChangeComplete: us && (() => {
+              us(Ss.current)
             }),
-            format: AI,
-            padStep: JI,
-            disabled: qI
+            format: Ns,
+            padStep: Ls,
+            disabled: Vs
           })
-        }), rI && (0, zI.jsx)("div", {
+        }), cs && (0, ws.jsx)("div", {
           className: "SettingNote",
-          children: rI
+          children: cs
         })]
       })
     }
-    const XI = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const Fs = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function wI(II) {
-      var RI;
-      return (null !== (RI = String(II).split(".")[1]) && void 0 !== RI ? RI : "").length
+    function is(ss) {
+      var ds;
+      return (null !== (ds = String(ss).split(".")[1]) && void 0 !== ds ? ds : "").length
     }
 
-    function EI(II) {
+    function Os(ss) {
       let {
-        value: RI,
-        min: sI,
-        max: TI,
-        step: eI,
-        onChange: gI,
-        orientation: MI,
-        reverse: OI,
-        setIsChanging: lI,
-        tooltip: AI,
-        labels: JI,
-        handleLabel: qI,
-        format: EI,
-        onChangeStart: kI,
-        onChangeComplete: bI,
-        padStep: xI,
-        disabled: SI = !1
-      } = II;
-      const HI = (0, WI.useRef)(null),
-        pI = (0, WI.useRef)(null);
-      (0, WI.useLayoutEffect)((() => {
-        var II, RI, sI;
-        const WI = null !== (II = null === (RI = HI.current) || void 0 === RI ? void 0 : RI.querySelector(".rangeslider")) && void 0 !== II ? II : null;
-        null === WI || void 0 === WI || WI.setAttribute("data-pad-slider", ""), null === WI || void 0 === WI || WI.setAttribute("data-pad-focusable", ""), null === WI || void 0 === WI || null === (sI = WI.querySelector(".rangeslider__handle")) || void 0 === sI || sI.setAttribute("data-pad-slider-handle", ""), pI.current = WI
-      }), []), (0, WI.useLayoutEffect)((() => {
-        var II, RI;
-        SI ? null === (II = pI.current) || void 0 === II || II.setAttribute("aria-disabled", "true") : null === (RI = pI.current) || void 0 === RI || RI.removeAttribute("aria-disabled")
-      }), [SI]);
-      const vI = Math.max(wI(eI), wI(sI)),
-        KI = II => {
-          if (II >= TI) return TI;
-          if (II <= sI) return sI;
-          const RI = Number((Math.round((II - sI) / eI) * eI + sI).toFixed(vI));
-          return Math.min(TI, Math.max(sI, RI))
+        value: ds,
+        min: xs,
+        max: Gs,
+        step: Ys,
+        onChange: Xs,
+        orientation: rs,
+        reverse: Es,
+        setIsChanging: qs,
+        tooltip: Ns,
+        labels: Ls,
+        handleLabel: Vs,
+        format: Os,
+        onChangeStart: ps,
+        onChangeComplete: us,
+        padStep: gs,
+        disabled: es = !1
+      } = ss;
+      const Rs = (0, fs.useRef)(null),
+        Ss = (0, fs.useRef)(null);
+      (0, fs.useLayoutEffect)((() => {
+        var ss, ds, xs;
+        const fs = null !== (ss = null === (ds = Rs.current) || void 0 === ds ? void 0 : ds.querySelector(".rangeslider")) && void 0 !== ss ? ss : null;
+        null === fs || void 0 === fs || fs.setAttribute("data-pad-slider", ""), null === fs || void 0 === fs || fs.setAttribute("data-pad-focusable", ""), null === fs || void 0 === fs || null === (xs = fs.querySelector(".rangeslider__handle")) || void 0 === xs || xs.setAttribute("data-pad-slider-handle", ""), Ss.current = fs
+      }), []), (0, fs.useLayoutEffect)((() => {
+        var ss, ds;
+        es ? null === (ss = Ss.current) || void 0 === ss || ss.setAttribute("aria-disabled", "true") : null === (ds = Ss.current) || void 0 === ds || ds.removeAttribute("aria-disabled")
+      }), [es]);
+      const bs = Math.max(is(Ys), is(xs)),
+        Ws = ss => {
+          if (ss >= Gs) return Gs;
+          if (ss <= xs) return xs;
+          const ds = Number((Math.round((ss - xs) / Ys) * Ys + xs).toFixed(bs));
+          return Math.min(Gs, Math.max(xs, ds))
         },
-        rI = (0, WI.useRef)(bI);
-      rI.current = bI, (0, WI.useEffect)((() => {
-        const II = HI.current;
-        if (!II) return;
-        const RI = II => {
-          var RI;
-          XI.has(II.key) && (null === (RI = rI.current) || void 0 === RI || RI.call(rI))
+        cs = (0, fs.useRef)(us);
+      cs.current = us, (0, fs.useEffect)((() => {
+        const ss = Rs.current;
+        if (!ss) return;
+        const ds = ss => {
+          var ds;
+          Fs.has(ss.key) && (null === (ds = cs.current) || void 0 === ds || ds.call(cs))
         };
-        return II.addEventListener("keyup", RI), () => {
-          II.removeEventListener("keyup", RI)
+        return ss.addEventListener("keyup", ds), () => {
+          ss.removeEventListener("keyup", ds)
         }
       }), []);
-      const dI = (0, WI.useRef)(null),
-        jI = (0, WI.useRef)((() => {}));
-      jI.current = () => {
-        null === lI || void 0 === lI || lI(!1), null === bI || void 0 === bI || bI()
-      }, (0, WI.useLayoutEffect)((() => {
-        const II = dI.current,
-          RI = HI.current;
-        let sI = !1;
-        const WI = () => {
-            II.state.active && II.handleEnd()
+      const Hs = (0, fs.useRef)(null),
+        vs = (0, fs.useRef)((() => {}));
+      vs.current = () => {
+        null === qs || void 0 === qs || qs(!1), null === us || void 0 === us || us()
+      }, (0, fs.useLayoutEffect)((() => {
+        const ss = Hs.current,
+          ds = Rs.current;
+        let xs = !1;
+        const fs = () => {
+            ss.state.active && ss.handleEnd()
           },
-          QI = II => {
-            sI = Array.from(II.touches).some((II => II.target instanceof Node && RI.contains(II.target))), "touchcancel" !== II.type || sI || WI()
+          Bs = ss => {
+            xs = Array.from(ss.touches).some((ss => ss.target instanceof Node && ds.contains(ss.target))), "touchcancel" !== ss.type || xs || fs()
           },
-          TI = () => {
-            sI || document.hasFocus() || WI()
+          Gs = () => {
+            xs || document.hasFocus() || fs()
           },
-          eI = II => {
-            sI || II.buttons !== 1 << [0, 2, 1][II.button] || WI()
+          Ys = ss => {
+            xs || ss.buttons !== 1 << [0, 2, 1][ss.button] || fs()
           };
-        return RI.addEventListener("touchstart", QI, !0), RI.addEventListener("touchend", QI, !0), RI.addEventListener("touchcancel", QI, !0), window.addEventListener("blur", TI), document.addEventListener("mousedown", eI, !0), () => {
-          RI.removeEventListener("touchstart", QI, !0), RI.removeEventListener("touchend", QI, !0), RI.removeEventListener("touchcancel", QI, !0), window.removeEventListener("blur", TI), document.removeEventListener("mousedown", eI, !0), document.removeEventListener("mousemove", II.handleDrag), document.removeEventListener("mouseup", II.handleEnd), II.state.active && jI.current()
+        return ds.addEventListener("touchstart", Bs, !0), ds.addEventListener("touchend", Bs, !0), ds.addEventListener("touchcancel", Bs, !0), window.addEventListener("blur", Gs), document.addEventListener("mousedown", Ys, !0), () => {
+          ds.removeEventListener("touchstart", Bs, !0), ds.removeEventListener("touchend", Bs, !0), ds.removeEventListener("touchcancel", Bs, !0), window.removeEventListener("blur", Gs), document.removeEventListener("mousedown", Ys, !0), document.removeEventListener("mousemove", ss.handleDrag), document.removeEventListener("mouseup", ss.handleEnd), ss.state.active && vs.current()
         }
       }), []);
-      const nI = (0, WI.useRef)(!1);
-      return (0, cI.e)(pI, {
-        adjust: II => {
-          if (SI) return;
-          const WI = null !== xI && void 0 !== xI ? xI : Math.max(eI, Math.round((TI - sI) / 20 / eI) * eI),
-            QI = KI(RI + II * WI * (OI ? -1 : 1));
-          QI !== RI && (null === kI || void 0 === kI || kI(), gI(QI), null === bI || void 0 === bI || bI())
+      const Us = (0, fs.useRef)(!1);
+      return (0, Ks.f)(Ss, {
+        adjust: ss => {
+          if (es) return;
+          const fs = null !== gs && void 0 !== gs ? gs : Math.max(Ys, Math.round((Gs - xs) / 20 / Ys) * Ys),
+            Bs = Ws(ds + ss * fs * (Es ? -1 : 1));
+          Bs !== ds && (null === ps || void 0 === ps || ps(), Xs(Bs), null === us || void 0 === us || us())
         },
-        setFraction: II => {
-          if (SI) return;
-          const WI = KI(sI + (OI ? 1 - II : II) * (TI - sI));
-          WI !== RI && (nI.current || (nI.current = !0, null === kI || void 0 === kI || kI()), gI(WI))
+        setFraction: ss => {
+          if (es) return;
+          const fs = Ws(xs + (Es ? 1 - ss : ss) * (Gs - xs));
+          fs !== ds && (Us.current || (Us.current = !0, null === ps || void 0 === ps || ps()), Xs(fs))
         },
         endDrag: () => {
-          nI.current && (nI.current = !1, null === bI || void 0 === bI || bI())
+          Us.current && (Us.current = !1, null === us || void 0 === us || us())
         }
-      }), (0, zI.jsx)("div", {
-        ref: HI,
+      }), (0, ws.jsx)("div", {
+        ref: Rs,
         style: {
           display: "contents"
         },
-        children: (0, zI.jsx)(QI.c, {
-          ref: dI,
-          value: RI,
-          min: sI,
-          max: TI,
-          step: eI,
-          onChange: (II, RI) => {
-            if ("keydown" !== RI.type) {
-              if ("mousemove" === RI.type && 0 === RI.buttons) return void dI.current.handleEnd();
-              if (dI.current.state.limit <= 0) return
+        children: (0, ws.jsx)(Bs.b, {
+          ref: Hs,
+          value: ds,
+          min: xs,
+          max: Gs,
+          step: Ys,
+          onChange: (ss, ds) => {
+            if ("keydown" !== ds.type) {
+              if ("mousemove" === ds.type && 0 === ds.buttons) return void Hs.current.handleEnd();
+              if (Hs.current.state.limit <= 0) return
             }
-            gI(KI(II))
+            Xs(Ws(ss))
           },
-          orientation: MI,
-          reverse: OI,
-          tooltip: AI,
-          labels: JI,
-          handleLabel: qI,
-          format: EI,
+          orientation: rs,
+          reverse: Es,
+          tooltip: Ns,
+          labels: Ls,
+          handleLabel: Vs,
+          format: Os,
           onChangeStart: () => {
-            null === kI || void 0 === kI || kI(), null === lI || void 0 === lI || lI(!0)
+            null === ps || void 0 === ps || ps(), null === qs || void 0 === qs || qs(!0)
           },
           onChangeComplete: () => {
-            jI.current()
+            vs.current()
           }
         })
       })
     }
-    async function kI() {
-      const II = lI.NotificationProvider.showPromptPopup({
+    async function ps() {
+      const ss = qs.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -508,75 +508,75 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await II.getResult() && (0, AI.reloadBloxd)()
+      !0 === await ss.getResult() && (0, Ns.reloadBloxd)()
     }
 
-    function bI(II) {
+    function us(ss) {
       let {
-        label: RI,
-        options: sI,
-        value: WI,
-        onChange: QI,
-        circleInfoText: TI
-      } = II;
-      return (0, zI.jsxs)("div", {
+        label: ds,
+        options: xs,
+        value: fs,
+        onChange: Bs,
+        circleInfoText: Gs
+      } = ss;
+      return (0, ws.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, zI.jsxs)("div", {
+        children: [(0, ws.jsxs)("div", {
           className: "SliderText",
-          children: [RI, TI && (0, zI.jsx)(eI.d, {
+          children: [ds, Gs && (0, ws.jsx)(Ys.b, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: TI
+            hoverInfo: Gs
           })]
-        }), (0, zI.jsx)(gI.c, {
-          ariaLabel: RI,
-          options: sI,
-          value: WI,
-          onChange: QI
+        }), (0, ws.jsx)(Xs.d, {
+          ariaLabel: ds,
+          options: xs,
+          value: fs,
+          onChange: Bs
         })]
       })
     }
   },
-  6649: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => XI,
-      g: () => wI
+  6790: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => Fs,
+      g: () => is
     });
-    var WI = sI(5114),
-      QI = sI(2784),
-      TI = sI(73),
-      eI = sI(1368),
-      gI = sI.n(eI),
-      MI = sI(1845),
-      OI = sI(5109),
-      lI = sI(1703),
-      AI = sI(6658),
-      cI = sI(6687),
-      zI = sI(777),
-      JI = sI(6706),
-      qI = sI(1575);
+    var fs = xs(5051),
+      Bs = xs(2732),
+      Gs = xs(66),
+      Ys = xs(1311),
+      Xs = xs.n(Ys),
+      rs = xs(1787),
+      Es = xs(5046),
+      qs = xs(1636),
+      Ns = xs(6799),
+      Ks = xs(6833),
+      ws = xs(1015),
+      Ls = xs(6847),
+      Vs = xs(1518);
 
-    function XI(II) {
-      var RI;
+    function Fs(ss) {
+      var ds;
       let {
-        setApplySettingsCallback: sI
-      } = II;
-      const [, eI] = (0, TI.useReducer)((II => II + 1), 0), gI = (0, TI.useRef)(!1), MI = (0, TI.useRef)(null);
+        setApplySettingsCallback: xs
+      } = ss;
+      const [, Ys] = (0, Gs.useReducer)((ss => ss + 1), 0), Xs = (0, Gs.useRef)(!1), rs = (0, Gs.useRef)(null);
 
-      function XI(II, RI) {
-        OI.c.setFromJson(II, "player");
-        const WI = OI.c.saveTexturePack();
-        if (zI.H) {
-          const II = OI.c.toJson();
-          WI.then((RI => {
-            RI && (0, JI.d)(II)
+      function Fs(ss, ds) {
+        Es.c.setFromJson(ss, "player");
+        const fs = Es.c.saveTexturePack();
+        if (ws.D) {
+          const ss = Es.c.toJson();
+          fs.then((ds => {
+            ds && (0, Ls.c)(ss)
           }))
-        } else gI.current ||= RI, MI.current !== OI.c.getId() || OI.c.getId() === QI.n.CUSTOM && gI.current ? sI((() => AI.m)) : sI(null);
-        eI()
+        } else Xs.current ||= ds, rs.current !== Es.c.getId() || Es.c.getId() === Bs.m.CUSTOM && Xs.current ? xs((() => Ns.o)) : xs(null);
+        Ys()
       }
-      async function EI(II) {
-        if (OI.c.getId() !== II.metaData.id) {
-          if (OI.c.getId() === QI.n.CUSTOM && OI.c.getFromFolderName()) {
-            const II = lI.NotificationProvider.showPromptPopup({
+      async function Os(ss) {
+        if (Es.c.getId() !== ss.metaData.id) {
+          if (Es.c.getId() === Bs.m.CUSTOM && Es.c.getFromFolderName()) {
+            const ss = qs.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -585,29 +585,29 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await II.getResult()) return
+            if (!0 !== await ss.getResult()) return
           }
-          XI(II, !1)
+          Fs(ss, !1)
         }
-      }(0, TI.useEffect)((() => {
-        MI.current = OI.c.getId()
+      }(0, Gs.useEffect)((() => {
+        rs.current = Es.c.getId()
       }), []);
-      const kI = WI.c,
-        bI = [kI, ...Object.values(QI.n).filter((II => II !== kI))];
-      return (0, qI.jsx)(qI.Fragment, {
-        children: (0, qI.jsxs)("div", {
+      const ps = fs.e,
+        us = [ps, ...Object.values(Bs.m).filter((ss => ss !== ps))];
+      return (0, Vs.jsx)(Vs.Fragment, {
+        children: (0, Vs.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, qI.jsx)("div", {
+          children: [(0, Vs.jsx)("div", {
             className: "TexturePackList",
-            children: bI.map((II => (0, qI.jsx)(wI, {
-              id: II,
-              isSelected: II === OI.c.getId(),
-              setSelected: EI
-            }, II)))
-          }), OI.c.getId() === QI.n.CUSTOM && (0, qI.jsx)(cI.e, {
-            folderName: null !== (RI = OI.c.getFromFolderName()) && void 0 !== RI ? RI : null,
-            onTexturePackUpdated: function(II) {
-              XI(II, !0)
+            children: us.map((ss => (0, Vs.jsx)(is, {
+              id: ss,
+              isSelected: ss === Es.c.getId(),
+              setSelected: Os
+            }, ss)))
+          }), Es.c.getId() === Bs.m.CUSTOM && (0, Vs.jsx)(Ks.c, {
+            folderName: null !== (ds = Es.c.getFromFolderName()) && void 0 !== ds ? ds : null,
+            onTexturePackUpdated: function(ss) {
+              Fs(ss, !0)
             },
             packOwner: "player"
           })]
@@ -615,192 +615,192 @@ export const modules = {
       })
     }
 
-    function wI(II) {
+    function is(ss) {
       let {
-        id: RI,
-        isSelected: sI,
-        setSelected: eI,
-        disabled: OI = !1
-      } = II;
-      const [lI, AI] = (0, TI.useState)(!0), [cI, zI] = (0, TI.useState)(""), [JI, XI] = (0, TI.useState)(""), [wI, EI] = (0, TI.useState)(""), kI = (0, TI.useRef)({});
-      return (0, TI.useEffect)((() => {
-        (0, WI.m)(RI).then((II => {
-          var RI;
-          II && (kI.current = II, AI(!1), zI(kI.current.metaData.name), XI(kI.current.metaData.author), EI(null !== (RI = kI.current.metaData.previewImage) && void 0 !== RI ? RI : ""))
-        })).catch((II => {
-          console.warn(`Failed to fetch texture pack ${RI}`, II)
+        id: ds,
+        isSelected: xs,
+        setSelected: Ys,
+        disabled: Es = !1
+      } = ss;
+      const [qs, Ns] = (0, Gs.useState)(!0), [Ks, ws] = (0, Gs.useState)(""), [Ls, Fs] = (0, Gs.useState)(""), [is, Os] = (0, Gs.useState)(""), ps = (0, Gs.useRef)({});
+      return (0, Gs.useEffect)((() => {
+        (0, fs.q)(ds).then((ss => {
+          var ds;
+          ss && (ps.current = ss, Ns(!1), ws(ps.current.metaData.name), Fs(ps.current.metaData.author), Os(null !== (ds = ps.current.metaData.previewImage) && void 0 !== ds ? ds : ""))
+        })).catch((ss => {
+          console.warn(`Failed to fetch texture pack ${ds}`, ss)
         }))
-      }), [RI]), (0, qI.jsxs)("div", {
+      }), [ds]), (0, Vs.jsxs)("div", {
         "data-pad-focusable": !0,
-        "aria-disabled": OI || void 0,
-        className: gI()("TexturePack", {
-          Selected: sI,
-          Custom: RI === QI.n.CUSTOM,
-          Disabled: OI
+        "aria-disabled": Es || void 0,
+        className: Xs()("TexturePack", {
+          Selected: xs,
+          Custom: ds === Bs.m.CUSTOM,
+          Disabled: Es
         }),
         onClick: () => {
-          lI || OI || eI(kI.current)
+          qs || Es || Ys(ps.current)
         },
-        children: [(0, qI.jsx)("div", {
+        children: [(0, Vs.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: wI ? `url(${wI})` : void 0
+            backgroundImage: is ? `url(${is})` : void 0
           }
-        }), lI && (0, qI.jsx)("div", {
+        }), qs && (0, Vs.jsx)("div", {
           className: "TexturePackName",
-          children: (0, qI.jsx)(MI.b, {})
-        }), !lI && cI && (0, qI.jsx)("div", {
+          children: (0, Vs.jsx)(rs.d, {})
+        }), !qs && Ks && (0, Vs.jsx)("div", {
           className: "TexturePackName",
-          children: cI
-        }), !lI && JI && (0, qI.jsx)("div", {
+          children: Ks
+        }), !qs && Ls && (0, Vs.jsx)("div", {
           className: "TexturePackAuthor",
-          children: JI
+          children: Ls
         })]
       })
     }
   },
-  6691: (II, RI, sI) => {
-    sI.d(RI, {
-      e: () => gI,
-      i: () => eI,
-      l: () => TI
+  6841: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => Xs,
+      g: () => Ys,
+      j: () => Gs
     });
-    var WI = sI(4527);
-    const QI = [II => II.strict ? "strict" : "nonStrict", II => II.program];
+    var fs = xs(4507);
+    const Bs = [ss => ss.strict ? "strict" : "nonStrict", ss => ss.program];
 
-    function TI(II, RI) {
-      let sI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const WI = {};
-      for (const QI in sI) WI[QI] = `\0${QI}\0`;
-      return II(RI, WI).replace(/\0(\w+)\0/g, ((II, RI) => sI[RI]))
+    function Gs(ss, ds) {
+      let xs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const fs = {};
+      for (const Bs in xs) fs[Bs] = `\0${Bs}\0`;
+      return ss(ds, fs).replace(/\0(\w+)\0/g, ((ss, ds) => xs[ds]))
     }
 
-    function eI(II) {
-      return null === II.file ? null : II.line > 0 ? `${II.file}:${II.line}` : II.file
+    function Ys(ss) {
+      return null === ss.file ? null : ss.line > 0 ? `${ss.file}:${ss.line}` : ss.file
     }
 
-    function gI(II) {
-      const RI = new Map(II.map((II => [MI(II).join("."), II])));
-      if (0 === RI.size) return [];
-      const sI = lI([...RI.values()]);
-      return 0 === sI[0].length ? [] : sI
+    function Xs(ss) {
+      const ds = new Map(ss.map((ss => [rs(ss).join("."), ss])));
+      if (0 === ds.size) return [];
+      const xs = qs([...ds.values()]);
+      return 0 === xs[0].length ? [] : xs
     }
 
-    function MI(II) {
-      return QI.map((RI => RI(II)))
+    function rs(ss) {
+      return Bs.map((ds => ds(ss)))
     }
-    const OI = QI.map((II => new Set(WI.f.map(II)).size));
+    const Es = Bs.map((ss => new Set(fs.f.map(ss)).size));
 
-    function lI(II) {
-      const RI = QI.map((RI => new Set(II.map(RI)))),
-        sI = RI.reduce(((II, RI) => II * RI.size), 1),
-        WI = RI.every(((II, RI) => 1 === II.size || II.size === OI[RI]));
-      if (sI === II.length && WI) return [QI.filter(((II, sI) => 1 === RI[sI].size)).map((RI => RI(II[0])))];
-      let TI = null;
-      for (let eI = 0; eI < QI.length; eI++) {
-        if (1 === RI[eI].size) continue;
-        const sI = AI(II, QI[eI]).flatMap(lI);
-        (null === TI || sI.length < TI.length) && (TI = sI)
+    function qs(ss) {
+      const ds = Bs.map((ds => new Set(ss.map(ds)))),
+        xs = ds.reduce(((ss, ds) => ss * ds.size), 1),
+        fs = ds.every(((ss, ds) => 1 === ss.size || ss.size === Es[ds]));
+      if (xs === ss.length && fs) return [Bs.filter(((ss, xs) => 1 === ds[xs].size)).map((ds => ds(ss[0])))];
+      let Gs = null;
+      for (let Ys = 0; Ys < Bs.length; Ys++) {
+        if (1 === ds[Ys].size) continue;
+        const xs = Ns(ss, Bs[Ys]).flatMap(qs);
+        (null === Gs || xs.length < Gs.length) && (Gs = xs)
       }
-      return TI
+      return Gs
     }
 
-    function AI(II, RI) {
-      const sI = new Map;
-      for (const QI of II) {
-        var WI;
-        const II = RI(QI);
-        sI.set(II, [...null !== (WI = sI.get(II)) && void 0 !== WI ? WI : [], QI])
+    function Ns(ss, ds) {
+      const xs = new Map;
+      for (const Bs of ss) {
+        var fs;
+        const ss = ds(Bs);
+        xs.set(ss, [...null !== (fs = xs.get(ss)) && void 0 !== fs ? fs : [], Bs])
       }
-      return [...sI.values()]
+      return [...xs.values()]
     }
   },
-  6678: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => TI,
-      e: () => eI
+  6824: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Gs,
+      f: () => Ys
     });
-    var WI = sI(73);
-    const QI = new WeakMap,
-      TI = II => {
-        var RI;
-        const sI = II.closest("[data-pad-slider]");
-        return sI && null !== (RI = QI.get(sI)) && void 0 !== RI ? RI : null
+    var fs = xs(66);
+    const Bs = new WeakMap,
+      Gs = ss => {
+        var ds;
+        const xs = ss.closest("[data-pad-slider]");
+        return xs && null !== (ds = Bs.get(xs)) && void 0 !== ds ? ds : null
       },
-      eI = (II, RI) => {
-        const sI = (0, WI.useRef)(RI);
-        sI.current = RI, (0, WI.useEffect)((() => {
-          if (II.current) return ((II, RI) => (QI.set(II, RI), () => {
-            QI.get(II) === RI && QI.delete(II)
-          }))(II.current, {
-            adjust: II => {
-              sI.current.adjust(II)
+      Ys = (ss, ds) => {
+        const xs = (0, fs.useRef)(ds);
+        xs.current = ds, (0, fs.useEffect)((() => {
+          if (ss.current) return ((ss, ds) => (Bs.set(ss, ds), () => {
+            Bs.get(ss) === ds && Bs.delete(ss)
+          }))(ss.current, {
+            adjust: ss => {
+              xs.current.adjust(ss)
             },
-            setFraction: II => {
-              sI.current.setFraction(II)
+            setFraction: ss => {
+              xs.current.setFraction(ss)
             },
             endDrag: () => {
-              sI.current.endDrag()
+              xs.current.endDrag()
             }
           })
-        }), [II])
+        }), [ss])
       }
   },
-  6715: (II, RI, sI) => {
-    function WI(II, RI) {
-      return eI(II, RI)
+  6853: (ss, ds, xs) => {
+    function fs(ss, ds) {
+      return Ys(ss, ds)
     }
 
-    function QI(II, RI) {
-      return eI(TI(II), TI(RI))
+    function Bs(ss, ds) {
+      return Ys(Gs(ss), Gs(ds))
     }
 
-    function TI(II) {
-      var RI, sI, WI, QI, TI;
+    function Gs(ss) {
+      var ds, xs, fs, Bs, Gs;
       return {
-        textureOverrides: null !== (RI = II.textureOverrides) && void 0 !== RI ? RI : {},
-        modelOverrides: null !== (sI = II.modelOverrides) && void 0 !== sI ? sI : {},
-        skyBoxes: null !== (WI = II.skyBoxes) && void 0 !== WI ? WI : {},
-        customCss: null !== (QI = II.customCss) && void 0 !== QI ? QI : {
+        textureOverrides: null !== (ds = ss.textureOverrides) && void 0 !== ds ? ds : {},
+        modelOverrides: null !== (xs = ss.modelOverrides) && void 0 !== xs ? xs : {},
+        skyBoxes: null !== (fs = ss.skyBoxes) && void 0 !== fs ? fs : {},
+        customCss: null !== (Bs = ss.customCss) && void 0 !== Bs ? Bs : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (TI = II.animations) && void 0 !== TI ? TI : {}
+        animations: null !== (Gs = ss.animations) && void 0 !== Gs ? Gs : {}
       }
     }
 
-    function eI(II, RI) {
-      if (II === RI) return !0;
-      if ("object" !== typeof II || "object" !== typeof RI || null === II || null === RI || Array.isArray(II) !== Array.isArray(RI)) return !1;
-      const sI = II,
-        WI = RI,
-        QI = Object.keys(sI);
-      return QI.length === Object.keys(WI).length && QI.every((II => Object.prototype.hasOwnProperty.call(WI, II) && eI(sI[II], WI[II])))
+    function Ys(ss, ds) {
+      if (ss === ds) return !0;
+      if ("object" !== typeof ss || "object" !== typeof ds || null === ss || null === ds || Array.isArray(ss) !== Array.isArray(ds)) return !1;
+      const xs = ss,
+        fs = ds,
+        Bs = Object.keys(xs);
+      return Bs.length === Object.keys(fs).length && Bs.every((ss => Object.prototype.hasOwnProperty.call(fs, ss) && Ys(xs[ss], fs[ss])))
     }
-    sI.d(RI, {
-      d: () => QI,
-      f: () => WI
+    xs.d(ds, {
+      e: () => Bs,
+      g: () => fs
     })
   },
-  6706: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => eI,
-      g: () => gI
+  6847: (ss, ds, xs) => {
+    xs.d(ds, {
+      c: () => Ys,
+      g: () => Xs
     });
-    var WI = sI(2784),
-      QI = sI(6715);
-    let TI = null;
+    var fs = xs(2732),
+      Bs = xs(6853);
+    let Gs = null;
 
-    function eI(II) {
-      TI = {
-        pack: II.metaData.id === WI.c ? null : II
+    function Ys(ss) {
+      Gs = {
+        pack: ss.metaData.id === fs.d ? null : ss
       }
     }
 
-    function gI(II) {
-      return !(null === TI || !(0, QI.f)(TI.pack, II)) && (TI = null, !0)
+    function Xs(ss) {
+      return !(null === Gs || !(0, Bs.g)(Gs.pack, ss)) && (Gs = null, !0)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

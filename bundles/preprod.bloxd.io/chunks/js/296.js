@@ -1,95 +1,95 @@
 export const id = 296;
 export const ids = [296];
 export const modules = {
-  67074: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      DEVTOOLS_SHADERS: () => TI,
-      registerDevtoolsShader: () => eI
+  67195: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      DEVTOOLS_SHADERS: () => Gs,
+      registerDevtoolsShader: () => Ys
     });
-    var WI = sI(43483),
-      QI = sI(40378);
-    const TI = {
-      devtoolsNormal: function(II) {
+    var fs = xs(43583),
+      Bs = xs(40406);
+    const Gs = {
+      devtoolsNormal: function(ss) {
         return {
-          vertex: `\n\t\t\t${(0,QI.f)(II,"position","vec3")}\n\t\t\t${(0,QI.f)(II,"normal","vec3")}\n\t\t\t${(0,QI.Db)(II,"worldViewProjection","mat4")}\n\t\t\t${(0,QI.Db)(II,"world","mat4")}\n\t\t\t${(0,QI.Jb)(II,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,QI.Kb)(II,`\n\t\t\t\t${(0,QI.k)(II)} = ${(0,QI.Fb)(II,"worldViewProjection")} * ${(0,QI.l)(II,"vec4",(0,QI.Lb)(II,"position"),"1.0")};\n\t\t\t\t${(0,QI.Pb)(II,"vNormal")} = normalize((${(0,QI.Fb)(II,"world")} * ${(0,QI.l)(II,"vec4",(0,QI.Lb)(II,"normal"),"0.0")}).xyz);\n\t\t\t`)}\n\t\t`,
-          fragment: `\n\t\t\t${(0,QI.Jb)(II,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,QI.S)(II,`\n\t\t\t\t\n\t\t\t\t${(0,QI.E)(II,"vec3","normalColor",`abs(${(0,QI.W)(II,"vNormal")})`)}\n\t\t\t\t${(0,QI.N)(II)} = ${(0,QI.l)(II,"vec4","normalColor","1.0")};\n\t\t\t`)}\n\t\t`
+          vertex: `\n\t\t\t${(0,Bs.f)(ss,"position","vec3")}\n\t\t\t${(0,Bs.f)(ss,"normal","vec3")}\n\t\t\t${(0,Bs.tb)(ss,"worldViewProjection","mat4")}\n\t\t\t${(0,Bs.tb)(ss,"world","mat4")}\n\t\t\t${(0,Bs.Bb)(ss,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,Bs.Cb)(ss,`\n\t\t\t\t${(0,Bs.k)(ss)} = ${(0,Bs.xb)(ss,"worldViewProjection")} * ${(0,Bs.o)(ss,"vec4",(0,Bs.Gb)(ss,"position"),"1.0")};\n\t\t\t\t${(0,Bs.Hb)(ss,"vNormal")} = normalize((${(0,Bs.xb)(ss,"world")} * ${(0,Bs.o)(ss,"vec4",(0,Bs.Gb)(ss,"normal"),"0.0")}).xyz);\n\t\t\t`)}\n\t\t`,
+          fragment: `\n\t\t\t${(0,Bs.Bb)(ss,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,Bs.Q)(ss,`\n\t\t\t\t\n\t\t\t\t${(0,Bs.C)(ss,"vec3","normalColor",`abs(${(0,Bs.R)(ss,"vNormal")})`)}\n\t\t\t\t${(0,Bs.M)(ss)} = ${(0,Bs.o)(ss,"vec4","normalColor","1.0")};\n\t\t\t`)}\n\t\t`
         }
       },
-      devtoolsWhite: function(II) {
+      devtoolsWhite: function(ss) {
         return {
-          vertex: `\n\t\t\t${(0,QI.f)(II,"position","vec3")}\n\t\t\t${(0,QI.Db)(II,"worldViewProjection","mat4")}\n\n\t\t\t${(0,QI.Kb)(II,`\n\t\t\t\t${(0,QI.k)(II)} = ${(0,QI.Fb)(II,"worldViewProjection")} * ${(0,QI.l)(II,"vec4",(0,QI.Lb)(II,"position"),"1.0")};\n\t\t\t`)}\n\t\t`,
-          fragment: `\n\t\t\t${(0,QI.S)(II,`\n\t\t\t\t${(0,QI.N)(II)} = ${(0,QI.l)(II,"vec4","1.0","1.0","1.0","1.0")};\n\t\t\t`)}\n\t\t`
+          vertex: `\n\t\t\t${(0,Bs.f)(ss,"position","vec3")}\n\t\t\t${(0,Bs.tb)(ss,"worldViewProjection","mat4")}\n\n\t\t\t${(0,Bs.Cb)(ss,`\n\t\t\t\t${(0,Bs.k)(ss)} = ${(0,Bs.xb)(ss,"worldViewProjection")} * ${(0,Bs.o)(ss,"vec4",(0,Bs.Gb)(ss,"position"),"1.0")};\n\t\t\t`)}\n\t\t`,
+          fragment: `\n\t\t\t${(0,Bs.Q)(ss,`\n\t\t\t\t${(0,Bs.M)(ss)} = ${(0,Bs.o)(ss,"vec4","1.0","1.0","1.0","1.0")};\n\t\t\t`)}\n\t\t`
         }
       },
-      devtoolsDepth: function(II) {
+      devtoolsDepth: function(ss) {
         return {
-          vertex: `\n\t\t\t${(0,QI.f)(II,"position","vec3")}\n\t\t\t${(0,QI.Db)(II,"worldViewProjection","mat4")}\n\t\t\t${(0,QI.Db)(II,"world","mat4")}\n\t\t\t${(0,QI.Db)(II,"cameraPosition","vec3")}\n\t\t\t${(0,QI.Jb)(II,"vDepth","float","mediump")}\n\n\t\t\t${(0,QI.Kb)(II,`\n\t\t\t\t${(0,QI.k)(II)} = ${(0,QI.Fb)(II,"worldViewProjection")} * ${(0,QI.l)(II,"vec4",(0,QI.Lb)(II,"position"),"1.0")};\n\t\t\t\t${(0,QI.E)(II,"vec3","worldPosition",`(${(0,QI.Fb)(II,"world")} * ${(0,QI.l)(II,"vec4",(0,QI.Lb)(II,"position"),"1.0")}).xyz`)}\n\t\t\t\t${(0,QI.Pb)(II,"vDepth")} = distance(worldPosition, ${(0,QI.Fb)(II,"cameraPosition")});\n\t\t\t`)}\n\t\t`,
-          fragment: `\n\t\t\t${(0,QI.Jb)(II,"vDepth","float","mediump")}\n\t\t\t${(0,QI.Db)(II,"maxDepth","float")}\n\t\t\t${(0,QI.Db)(II,"minDepth","float")}\n\n\t\t\t${(0,QI.S)(II,`\n\t\t\t\t\n\t\t\t\t${(0,QI.E)(II,"float","normalizedDepth",`clamp((${(0,QI.W)(II,"vDepth")} - ${(0,QI.Fb)(II,"minDepth")}) / (${(0,QI.Fb)(II,"maxDepth")} - ${(0,QI.Fb)(II,"minDepth")}), 0.0, 1.0)`)}\n\t\t\t\t${(0,QI.E)(II,"float","gray","1.0 - normalizedDepth")}\n\t\t\t\t${(0,QI.N)(II)} = ${(0,QI.l)(II,"vec4","gray","gray","gray","1.0")};\n\t\t\t`)}\n\t\t`
+          vertex: `\n\t\t\t${(0,Bs.f)(ss,"position","vec3")}\n\t\t\t${(0,Bs.tb)(ss,"worldViewProjection","mat4")}\n\t\t\t${(0,Bs.tb)(ss,"world","mat4")}\n\t\t\t${(0,Bs.tb)(ss,"cameraPosition","vec3")}\n\t\t\t${(0,Bs.Bb)(ss,"vDepth","float","mediump")}\n\n\t\t\t${(0,Bs.Cb)(ss,`\n\t\t\t\t${(0,Bs.k)(ss)} = ${(0,Bs.xb)(ss,"worldViewProjection")} * ${(0,Bs.o)(ss,"vec4",(0,Bs.Gb)(ss,"position"),"1.0")};\n\t\t\t\t${(0,Bs.C)(ss,"vec3","worldPosition",`(${(0,Bs.xb)(ss,"world")} * ${(0,Bs.o)(ss,"vec4",(0,Bs.Gb)(ss,"position"),"1.0")}).xyz`)}\n\t\t\t\t${(0,Bs.Hb)(ss,"vDepth")} = distance(worldPosition, ${(0,Bs.xb)(ss,"cameraPosition")});\n\t\t\t`)}\n\t\t`,
+          fragment: `\n\t\t\t${(0,Bs.Bb)(ss,"vDepth","float","mediump")}\n\t\t\t${(0,Bs.tb)(ss,"maxDepth","float")}\n\t\t\t${(0,Bs.tb)(ss,"minDepth","float")}\n\n\t\t\t${(0,Bs.Q)(ss,`\n\t\t\t\t\n\t\t\t\t${(0,Bs.C)(ss,"float","normalizedDepth",`clamp((${(0,Bs.R)(ss,"vDepth")} - ${(0,Bs.xb)(ss,"minDepth")}) / (${(0,Bs.xb)(ss,"maxDepth")} - ${(0,Bs.xb)(ss,"minDepth")}), 0.0, 1.0)`)}\n\t\t\t\t${(0,Bs.C)(ss,"float","gray","1.0 - normalizedDepth")}\n\t\t\t\t${(0,Bs.M)(ss)} = ${(0,Bs.o)(ss,"vec4","gray","gray","gray","1.0")};\n\t\t\t`)}\n\t\t`
         }
       }
     };
 
-    function eI(II, RI) {
+    function Ys(ss, ds) {
       const {
-        vertex: sI,
-        fragment: QI
-      } = TI[II](RI), eI = WI.d.GetShadersStore(RI);
-      eI[`${II}VertexShader`] = sI, eI[`${II}FragmentShader`] = QI
+        vertex: xs,
+        fragment: Bs
+      } = Gs[ss](ds), Ys = fs.d.GetShadersStore(ds);
+      Ys[`${ss}VertexShader`] = xs, Ys[`${ss}FragmentShader`] = Bs
     }
   },
-  40378: (II, RI, sI) => {
-    sI.d(RI, {
-      A: () => AI,
-      Db: () => wI,
-      E: () => lI,
-      Fb: () => jI,
-      G: () => pI,
-      Jb: () => XI,
-      K: () => ZI,
-      Kb: () => kI,
-      L: () => TI,
-      Lb: () => KI,
-      N: () => FI,
-      O: () => CI,
-      Pb: () => rI,
-      S: () => bI,
-      W: () => dI,
-      X: () => nI,
-      _: () => VI,
-      bb: () => QI,
-      cb: () => LI,
-      d: () => WI,
-      db: () => BI,
-      eb: () => fI,
-      f: () => qI,
-      h: () => vI,
-      ib: () => HI,
-      jb: () => SI,
-      k: () => EI,
-      l: () => MI,
-      mb: () => tI,
-      o: () => iI,
-      pb: () => YI,
-      r: () => mI,
-      sb: () => DI,
-      v: () => cI,
-      wb: () => xI,
-      x: () => zI,
-      zb: () => OI
+  40406: (ss, ds, xs) => {
+    xs.d(ds, {
+      $: () => os,
+      A: () => ws,
+      B: () => Ns,
+      Bb: () => Fs,
+      C: () => qs,
+      Cb: () => ps,
+      E: () => Ss,
+      G: () => Ts,
+      Gb: () => Ws,
+      Hb: () => cs,
+      K: () => Gs,
+      M: () => Cs,
+      O: () => Zs,
+      Q: () => us,
+      R: () => Hs,
+      S: () => Us,
+      T: () => as,
+      V: () => Bs,
+      X: () => ys,
+      c: () => fs,
+      cb: () => Is,
+      db: () => Rs,
+      f: () => Vs,
+      fb: () => es,
+      hb: () => ms,
+      j: () => bs,
+      jb: () => Qs,
+      k: () => Os,
+      lb: () => ls,
+      o: () => rs,
+      ob: () => gs,
+      q: () => As,
+      sb: () => Es,
+      tb: () => is,
+      u: () => zs,
+      xb: () => vs,
+      y: () => Ks
     });
-    const WI = {
+    const fs = {
       GLSL: 0,
       WGSL: 1
     };
 
-    function QI(II) {
-      return II === WI.WGSL
+    function Bs(ss) {
+      return ss === fs.WGSL
     }
 
-    function TI(II, RI, sI) {
-      return QI(II) ? sI : RI
+    function Gs(ss, ds, xs) {
+      return Bs(ss) ? xs : ds
     }
-    const eI = new Map([
+    const Ys = new Map([
       ["int", "i32"],
       ["float", "f32"],
       ["vec2", "vec2f"],
@@ -100,185 +100,185 @@ export const modules = {
       ["mat4", "mat4x4f"]
     ]);
 
-    function gI(II, RI) {
-      if (!QI(II)) return RI;
-      const sI = eI.get(RI);
-      if (!sI) throw new Error(`No WGSL name for shader type "${RI}"`);
-      return sI
+    function Xs(ss, ds) {
+      if (!Bs(ss)) return ds;
+      const xs = Ys.get(ds);
+      if (!xs) throw new Error(`No WGSL name for shader type "${ds}"`);
+      return xs
     }
 
-    function MI(II, RI) {
-      for (var sI = arguments.length, WI = new Array(sI > 2 ? sI - 2 : 0), QI = 2; QI < sI; QI++) WI[QI - 2] = arguments[QI];
-      return `${gI(II,RI)}(${WI.join(", ")})`
+    function rs(ss, ds) {
+      for (var xs = arguments.length, fs = new Array(xs > 2 ? xs - 2 : 0), Bs = 2; Bs < xs; Bs++) fs[Bs - 2] = arguments[Bs];
+      return `${Xs(ss,ds)}(${fs.join(", ")})`
     }
 
-    function OI(II, RI) {
-      return MI(II, "int", RI)
+    function Es(ss, ds) {
+      return rs(ss, "int", ds)
     }
 
-    function lI(II, RI, sI, WI, TI) {
-      return QI(II) ? `var ${sI}: ${gI(II,RI)} = ${WI};` : `${JI(II,TI)}${RI} ${sI} = ${WI};`
+    function qs(ss, ds, xs, fs, Gs) {
+      return Bs(ss) ? `var ${xs}: ${Xs(ss,ds)} = ${fs};` : `${Ls(ss,Gs)}${ds} ${xs} = ${fs};`
     }
 
-    function AI(II, RI, sI) {
-      return QI(II) ? `var ${sI}: ${gI(II,RI)};` : `${RI} ${sI};`
+    function Ns(ss, ds, xs) {
+      return Bs(ss) ? `var ${xs}: ${Xs(ss,ds)};` : `${ds} ${xs};`
     }
 
-    function cI(II, RI, sI, WI) {
-      return QI(II) ? `const ${sI}: ${gI(II,RI)} = ${WI};` : `const ${RI} ${sI} = ${WI};`
+    function Ks(ss, ds, xs, fs) {
+      return Bs(ss) ? `const ${xs}: ${Xs(ss,ds)} = ${fs};` : `const ${ds} ${xs} = ${fs};`
     }
 
-    function zI(II, RI, sI, WI, TI) {
-      if (QI(II)) {
-        return `fn ${sI}(${WI.map((RI=>`${RI.name}: ${gI(II,RI.type)}`)).join(", ")}) -> ${gI(II,RI)} {${TI}}`
+    function ws(ss, ds, xs, fs, Gs) {
+      if (Bs(ss)) {
+        return `fn ${xs}(${fs.map((ds=>`${ds.name}: ${Xs(ss,ds.type)}`)).join(", ")}) -> ${Xs(ss,ds)} {${Gs}}`
       }
-      return `${RI} ${sI}(${WI.map((II=>`${II.type} ${II.name}`)).join(", ")}) {${TI}}`
+      return `${ds} ${xs}(${fs.map((ss=>`${ss.type} ${ss.name}`)).join(", ")}) {${Gs}}`
     }
 
-    function JI(II, RI) {
-      return !RI || QI(II) ? "" : `${RI} `
+    function Ls(ss, ds) {
+      return !ds || Bs(ss) ? "" : `${ds} `
     }
 
-    function qI(II, RI, sI, WI) {
-      return QI(II) ? `attribute ${RI}: ${gI(II,sI)};` : `attribute ${JI(II,WI)}${sI} ${RI};`
+    function Vs(ss, ds, xs, fs) {
+      return Bs(ss) ? `attribute ${ds}: ${Xs(ss,xs)};` : `attribute ${Ls(ss,fs)}${xs} ${ds};`
     }
 
-    function XI(II, RI, sI, WI) {
-      return QI(II) ? `varying ${RI}: ${gI(II,sI)};` : `varying ${JI(II,WI)}${sI} ${RI};`
+    function Fs(ss, ds, xs, fs) {
+      return Bs(ss) ? `varying ${ds}: ${Xs(ss,xs)};` : `varying ${Ls(ss,fs)}${xs} ${ds};`
     }
 
-    function wI(II, RI, sI) {
-      return QI(II) ? `uniform ${RI}: ${gI(II,sI)};` : `uniform ${sI} ${RI};`
+    function is(ss, ds, xs) {
+      return Bs(ss) ? `uniform ${ds}: ${Xs(ss,xs)};` : `uniform ${xs} ${ds};`
     }
 
-    function EI(II) {
-      return QI(II) ? "vertexOutputs.position" : "gl_Position"
+    function Os(ss) {
+      return Bs(ss) ? "vertexOutputs.position" : "gl_Position"
     }
 
-    function kI(II, RI) {
-      return QI(II) ? `@vertex\nfn main(input: VertexInputs) -> FragmentInputs {${RI}}` : `void main() {${RI}}`
+    function ps(ss, ds) {
+      return Bs(ss) ? `@vertex\nfn main(input: VertexInputs) -> FragmentInputs {${ds}}` : `void main() {${ds}}`
     }
 
-    function bI(II, RI) {
-      return QI(II) ? `@fragment\nfn main(input: FragmentInputs) -> FragmentOutputs {${RI}}` : `void main() {${RI}}`
+    function us(ss, ds) {
+      return Bs(ss) ? `@fragment\nfn main(input: FragmentInputs) -> FragmentOutputs {${ds}}` : `void main() {${ds}}`
     }
 
-    function xI(II, RI, sI) {
-      if (QI(II)) {
-        return [`var ${RI}Sampler: sampler;`, `var ${RI}: ${"2dArray"===sI?"texture_2d_array<f32>":"texture_2d<f32>"};`].join("\n")
+    function gs(ss, ds, xs) {
+      if (Bs(ss)) {
+        return [`var ${ds}Sampler: sampler;`, `var ${ds}: ${"2dArray"===xs?"texture_2d_array<f32>":"texture_2d<f32>"};`].join("\n")
       }
-      return `uniform highp ${"2dArray"===sI?"sampler2DArray":"sampler2D"} ${RI};`
+      return `uniform highp ${"2dArray"===xs?"sampler2DArray":"sampler2D"} ${ds};`
     }
 
-    function SI(II, RI, sI) {
-      return QI(II) ? `textureSample(${RI}, ${RI}Sampler, ${sI})` : `texture2D(${RI}, ${sI})`
+    function es(ss, ds, xs) {
+      return Bs(ss) ? `textureSample(${ds}, ${ds}Sampler, ${xs})` : `texture2D(${ds}, ${xs})`
     }
 
-    function HI(II, RI, sI, WI, TI) {
-      if (QI(II)) {
-        return `${TI?"textureSampleLevel":"textureSample"}(${RI}, ${RI}Sampler, ${sI}, ${OI(II,`round(${WI})`)}${TI?`, ${TI}`:""})`
+    function Rs(ss, ds, xs, fs, Gs) {
+      if (Bs(ss)) {
+        return `${Gs?"textureSampleLevel":"textureSample"}(${ds}, ${ds}Sampler, ${xs}, ${Es(ss,`round(${fs})`)}${Gs?`, ${Gs}`:""})`
       }
-      const eI = MI(II, "vec3", sI, WI);
-      return TI ? `textureLod(${RI}, ${eI}, ${TI})` : `texture(${RI}, ${eI})`
+      const Ys = rs(ss, "vec3", xs, fs);
+      return Gs ? `textureLod(${ds}, ${Ys}, ${Gs})` : `texture(${ds}, ${Ys})`
     }
 
-    function pI(II) {
-      return QI(II) ? "!baseColor\\=\\w+\\(diffuseSampler,diffuseSamplerSampler,fragmentInputs\\.vDiffuseUV\\+uvOffset\\);" : "!baseColor\\=\\w+\\(diffuseSampler,vDiffuseUV\\+uvOffset\\);"
+    function Ss(ss) {
+      return Bs(ss) ? "!baseColor\\=\\w+\\(diffuseSampler,diffuseSamplerSampler,fragmentInputs\\.vDiffuseUV\\+uvOffset\\);" : "!baseColor\\=\\w+\\(diffuseSampler,vDiffuseUV\\+uvOffset\\);"
     }
 
-    function vI(II) {
-      return QI(II) ? {
+    function bs(ss) {
+      return Bs(ss) ? {
         "!varying vMainUV1: vec2f;": "centroid varying vMainUV1: vec2f;"
       } : {
         "!varying vec2 vMainUV1;": "#ifdef WEBGL2\ncentroid varying vec2 vMainUV1;\n#else\nvarying vec2 vMainUV1;\n#endif"
       }
     }
 
-    function KI(II, RI) {
-      return QI(II) ? `vertexInputs.${RI}` : RI
+    function Ws(ss, ds) {
+      return Bs(ss) ? `vertexInputs.${ds}` : ds
     }
 
-    function rI(II, RI) {
-      return QI(II) ? `vertexOutputs.${RI}` : RI
+    function cs(ss, ds) {
+      return Bs(ss) ? `vertexOutputs.${ds}` : ds
     }
 
-    function dI(II, RI) {
-      return QI(II) ? `fragmentInputs.${RI}` : RI
+    function Hs(ss, ds) {
+      return Bs(ss) ? `fragmentInputs.${ds}` : ds
     }
 
-    function jI(II, RI) {
-      return QI(II) ? `uniforms.${RI}` : RI
+    function vs(ss, ds) {
+      return Bs(ss) ? `uniforms.${ds}` : ds
     }
 
-    function nI(II, RI, sI) {
-      return QI(II) ? `frame.${RI}` : sI
+    function Us(ss, ds, xs) {
+      return Bs(ss) ? `frame.${ds}` : xs
     }
 
-    function ZI(II) {
-      return QI(II) ? "scene.vEyePosition" : "vEyePosition"
+    function Ts(ss) {
+      return Bs(ss) ? "scene.vEyePosition" : "vEyePosition"
     }
 
-    function LI(II) {
-      return QI(II) ? "mesh.visibility" : "visibility"
+    function ys(ss) {
+      return Bs(ss) ? "mesh.visibility" : "visibility"
     }
 
-    function CI(II) {
-      return QI(II) ? "fragmentInputs.position" : "gl_FragCoord"
+    function Zs(ss) {
+      return Bs(ss) ? "fragmentInputs.position" : "gl_FragCoord"
     }
 
-    function FI(II) {
-      return QI(II) ? "fragmentOutputs.color" : "gl_FragColor"
+    function Cs(ss) {
+      return Bs(ss) ? "fragmentOutputs.color" : "gl_FragColor"
     }
 
-    function iI(II, RI) {
-      return QI(II) ? `dpdx(${RI})` : `dFdx(${RI})`
+    function As(ss, ds) {
+      return Bs(ss) ? `dpdx(${ds})` : `dFdx(${ds})`
     }
 
-    function mI(II, RI) {
-      return QI(II) ? `dpdy(${RI})` : `dFdy(${RI})`
+    function zs(ss, ds) {
+      return Bs(ss) ? `dpdy(${ds})` : `dFdy(${ds})`
     }
 
-    function VI(II, RI) {
-      return QI(II) ? `inverseSqrt(${RI})` : `inversesqrt(${RI})`
+    function as(ss, ds) {
+      return Bs(ss) ? `inverseSqrt(${ds})` : `inversesqrt(${ds})`
     }
 
-    function DI(II, RI, sI, WI) {
-      return QI(II) ? `select(${WI}, ${sI}, ${RI})` : `((${RI}) ? (${sI}) : (${WI}))`
+    function ls(ss, ds, xs, fs) {
+      return Bs(ss) ? `select(${fs}, ${xs}, ${ds})` : `((${ds}) ? (${xs}) : (${fs}))`
     }
 
-    function BI(II, RI, sI) {
-      return QI(II) ? `((${RI}) - (${sI}) * floor((${RI}) / (${sI})))` : `mod(${RI}, ${sI})`
+    function os(ss, ds, xs) {
+      return Bs(ss) ? `((${ds}) - (${xs}) * floor((${ds}) / (${xs})))` : `mod(${ds}, ${xs})`
     }
 
-    function tI(II, RI, sI) {
-      return QI(II) ? `${RI} = vec4f(${sI}, ${RI}.a);` : `${RI}.rgb = ${sI};`
+    function ms(ss, ds, xs) {
+      return Bs(ss) ? `${ds} = vec4f(${xs}, ${ds}.a);` : `${ds}.rgb = ${xs};`
     }
 
-    function fI(II, RI, sI) {
-      return QI(II) ? `${RI} = vec4f(${RI}.rgb * (${sI}), ${RI}.a);` : `${RI}.rgb *= ${sI};`
+    function Is(ss, ds, xs) {
+      return Bs(ss) ? `${ds} = vec4f(${ds}.rgb * (${xs}), ${ds}.a);` : `${ds}.rgb *= ${xs};`
     }
 
-    function YI(II, RI, sI) {
-      return QI(II) ? `${RI} = vec4f(${sI}, ${RI}.w);` : `${RI}.xyz = ${sI};`
+    function Qs(ss, ds, xs) {
+      return Bs(ss) ? `${ds} = vec4f(${xs}, ${ds}.w);` : `${ds}.xyz = ${xs};`
     }
   },
-  43483: (II, RI, sI) => {
-    sI.d(RI, {
-      d: () => WI
+  43583: (ss, ds, xs) => {
+    xs.d(ds, {
+      d: () => fs
     });
-    class WI {
+    class fs {
       static GetShadersRepository() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? WI.ShadersRepository : WI.ShadersRepositoryWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? fs.ShadersRepository : fs.ShadersRepositoryWGSL
       }
       static GetShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? WI.ShadersStore : WI.ShadersStoreWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? fs.ShadersStore : fs.ShadersStoreWGSL
       }
       static GetIncludesShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? WI.IncludesShadersStore : WI.IncludesShadersStoreWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? fs.IncludesShadersStore : fs.IncludesShadersStoreWGSL
       }
     }
-    WI.ShadersRepository = "src/Shaders/", WI.ShadersStore = {}, WI.IncludesShadersStore = {}, WI.ShadersRepositoryWGSL = "src/ShadersWGSL/", WI.ShadersStoreWGSL = {}, WI.IncludesShadersStoreWGSL = {}
+    fs.ShadersRepository = "src/Shaders/", fs.ShadersStore = {}, fs.IncludesShadersStore = {}, fs.ShadersRepositoryWGSL = "src/ShadersWGSL/", fs.ShadersStoreWGSL = {}, fs.IncludesShadersStoreWGSL = {}
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

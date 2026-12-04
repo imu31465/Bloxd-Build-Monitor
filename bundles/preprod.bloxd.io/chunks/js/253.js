@@ -1,93 +1,96 @@
 export const id = 253;
 export const ids = [250, 253];
 export const modules = {
-  54018: (II, RI, sI) => {
-    sI.r(RI), sI.d(RI, {
-      GameAchievementsPanel: () => rI,
-      default: () => KI
+  53958: (ss, ds, xs) => {
+    xs.r(ds), xs.d(ds, {
+      GameAchievementsPanel: () => Hs,
+      default: () => cs
     });
-    sI(39347);
-    var WI = sI(73),
-      QI = sI(1368),
-      TI = sI.n(QI),
-      eI = sI(1339),
-      gI = sI(39369),
-      MI = sI(44534),
-      OI = sI(1468),
-      lI = sI(44521),
-      AI = sI(1829),
-      cI = sI(1747),
-      zI = sI(44549),
-      JI = sI(44587),
-      qI = (sI(44618), sI(39358)),
-      XI = sI(44573),
-      wI = sI(44596),
-      EI = sI(44605),
-      kI = sI(39373),
-      bI = sI(44568),
-      xI = sI(1575);
+    xs(39358);
+    var fs = xs(66),
+      Bs = xs(1311),
+      Gs = xs.n(Bs),
+      Ys = xs(1294),
+      Xs = xs(39389),
+      rs = xs(44669),
+      Es = xs(1418),
+      qs = xs(44657),
+      Ns = xs(1774),
+      Ks = xs(1676),
+      ws = xs(44677),
+      Ls = xs(44725),
+      Vs = (xs(44745), xs(39366)),
+      Fs = xs(44706),
+      is = xs(44710),
+      Os = xs(44727),
+      ps = xs(44735),
+      us = xs(39398),
+      gs = xs(44691),
+      es = xs(1518);
 
-    function SI(II) {
+    function Rs(ss) {
       let {
-        view: RI,
-        context: sI
-      } = II;
+        view: ds,
+        context: xs
+      } = ss;
       const {
-        t: WI,
-        selectedLanguage: QI
-      } = (0, OI.H)(), eI = null === RI.unlockedAt, gI = (0, kI.e)(WI, RI), MI = eI || RI.toClaim ? (0, kI.K)(WI, QI.code, RI.xp) : null, lI = sI.rarities.get(RI.key);
-      return (0, xI.jsxs)("div", {
-        className: TI()("AchievementRow", (0, XI.g)(RI.difficulty), {
-          Locked: eI
+        t: fs,
+        selectedLanguage: Bs
+      } = (0, Es.I)(), Ys = null === ds.unlockedAt, Xs = (0, us.g)(fs, ds), rs = Ys || ds.toClaim ? (0, us.N)(fs, Bs.code, ds.xp) : null, qs = xs.rarities.get(ds.key), Ns = (0, is.m)(fs, Bs.code, ds, Date.now());
+      return (0, es.jsxs)("div", {
+        className: Gs()("AchievementRow", (0, Fs.g)(ds.difficulty), {
+          Locked: Ys
         }),
-        children: [(0, xI.jsx)(qI.c, {
+        children: [(0, es.jsx)(Vs.d, {
           className: "AchievementRowIcon",
-          scope: RI.scope,
-          id: RI.id,
-          locked: eI,
-          hidden: RI.hidden
-        }), (0, xI.jsxs)("div", {
+          scope: ds.scope,
+          id: ds.id,
+          locked: Ys,
+          hidden: ds.hidden
+        }), (0, es.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, xI.jsxs)("div", {
+          children: [(0, es.jsxs)("div", {
             className: "AchievementRowHeading",
-            children: [(0, xI.jsxs)("span", {
+            children: [(0, es.jsxs)("span", {
               className: "AchievementRowTitle",
-              children: [(0, kI.B)(WI, RI), RI.tier && (0, xI.jsx)("span", {
+              children: [(0, us.C)(fs, ds), ds.tier && (0, es.jsx)("span", {
                 className: "AchievementRowTier",
-                title: (0, kI.x)(WI, RI.tier),
-                children: `${(0,bI.u)(RI.tier.index)}/${(0,bI.u)(RI.tier.count)}`
+                title: (0, us.v)(fs, ds.tier),
+                children: `${(0,gs.z)(ds.tier.index)}/${(0,gs.z)(ds.tier.count)}`
               })]
-            }), null !== MI && (0, xI.jsx)("span", {
+            }), null !== rs && (0, es.jsx)("span", {
               className: "AchievementRowXp",
-              children: MI
-            }), (0, xI.jsx)(XI.d, {
-              difficulty: RI.difficulty
+              children: rs
+            }), (0, es.jsx)(Fs.e, {
+              difficulty: ds.difficulty
             })]
-          }), gI && (0, xI.jsx)("span", {
+          }), Xs && (0, es.jsx)("span", {
             className: "AchievementRowDescription",
-            children: gI
-          }), (0, xI.jsx)(EI.e, {
-            view: RI
-          }), (0, xI.jsxs)("div", {
+            children: Xs
+          }), (0, es.jsx)(ps.d, {
+            view: ds
+          }), (0, es.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [RI.progress && (0, xI.jsx)(JI.e, {
-              value: RI.progress.value,
-              target: RI.progress.target
-            }), !eI && (0, xI.jsx)("span", {
-              children: WI("achievements:unlockedOn", {
-                date: (0, kI.b)(QI.code, RI.unlockedAt)
+            children: [ds.progress && (0, es.jsx)(Ls.d, {
+              value: ds.progress.value,
+              target: ds.progress.target
+            }), !Ys && (0, es.jsx)("span", {
+              children: fs("achievements:unlockedOn", {
+                date: (0, us.b)(Bs.code, ds.unlockedAt)
               })
-            }), RI.toClaim && (0, xI.jsx)("span", {
+            }), ds.toClaim && (0, es.jsx)("span", {
               className: "AchievementRowToClaim",
-              children: WI("achievements:toClaimTag")
-            }), lI && (0, xI.jsx)(wI.b, {
-              rarity: lI
-            }), null !== RI.companion && (0, xI.jsxs)("span", {
+              children: fs("achievements:toClaimTag")
+            }), null !== Ns && (0, es.jsx)("span", {
+              children: Ns
+            }), qs && (0, es.jsx)(Os.c, {
+              rarity: qs
+            }), null !== ds.companion && (0, es.jsxs)("span", {
               className: "AchievementRowCompanion",
-              children: [(0, xI.jsx)(cI.b, {
+              children: [(0, es.jsx)(Ks.e, {
                 name: "user-group"
-              }), WI("achievements:earnedWith", {
-                name: RI.companion
+              }), fs("achievements:earnedWith", {
+                name: ds.companion
               })]
             })]
           })]
@@ -95,148 +98,148 @@ export const modules = {
       })
     }
 
-    function HI(II) {
+    function Ss(ss) {
       let {
-        secrets: RI
-      } = II;
+        secrets: ds
+      } = ss;
       const {
-        t: sI,
-        selectedLanguage: WI
-      } = (0, OI.H)();
-      return (0, xI.jsxs)("div", {
+        t: xs,
+        selectedLanguage: fs
+      } = (0, Es.I)();
+      return (0, es.jsxs)("div", {
         className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, xI.jsx)(qI.c, {
+        children: [(0, es.jsx)(Vs.d, {
           className: "AchievementRowIcon",
-          scope: RI[0].scope,
-          id: RI[0].id,
+          scope: ds[0].scope,
+          id: ds[0].id,
           locked: !0,
           hidden: !0
-        }), (0, xI.jsxs)("div", {
+        }), (0, es.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, xI.jsx)("span", {
+          children: [(0, es.jsx)("span", {
             className: "AchievementRowTitle",
-            children: 1 === RI.length ? sI("achievements:secretCountOne") : sI("achievements:secretCountMany", {
-              count: RI.length.toLocaleString(WI.code)
+            children: 1 === ds.length ? xs("achievements:secretCountOne") : xs("achievements:secretCountMany", {
+              count: ds.length.toLocaleString(fs.code)
             })
-          }), (0, bI.j)(RI).map((II => {
-            let [RI, QI] = II;
-            return (0, xI.jsx)("span", {
+          }), (0, gs.o)(ds).map((ss => {
+            let [ds, Bs] = ss;
+            return (0, es.jsx)("span", {
               className: "AchievementRowDescription",
-              children: 1 === QI ? sI("achievements:secretHint", {
-                hint: RI
-              }) : sI("achievements:secretHintShared", {
-                hint: RI,
-                count: QI.toLocaleString(WI.code)
+              children: 1 === Bs ? xs("achievements:secretHint", {
+                hint: ds
+              }) : xs("achievements:secretHintShared", {
+                hint: ds,
+                count: Bs.toLocaleString(fs.code)
               })
-            }, RI)
+            }, ds)
           }))]
         })]
       })
     }
-    var pI = sI(39398);
-    const vI = 6;
+    var bs = xs(39424);
+    const Ws = 6;
 
-    function KI(II) {
-      var RI;
+    function cs(ss) {
+      var ds;
       let {
-        gameNameWithVariation: sI,
-        inEventPanel: WI
-      } = II;
-      const QI = function(II) {
-          var RI;
-          return null !== (RI = gI.i.getAchievementSetsForGame((0, eI.f)(II, !0))[0]) && void 0 !== RI ? RI : null
-        }(sI),
-        TI = (0, pI.f)(QI && {
-          achScope: QI.scope
+        gameNameWithVariation: xs,
+        inEventPanel: fs
+      } = ss;
+      const Bs = function(ss) {
+          var ds;
+          return null !== (ds = Xs.f.getAchievementSetsForGame((0, Ys.g)(ss, !0))[0]) && void 0 !== ds ? ds : null
+        }(xs),
+        Gs = (0, bs.i)(Bs && {
+          achScope: Bs.scope
         }),
-        OI = "loaded" === TI.status ? TI.response : null;
-      return QI && null !== (null === OI || void 0 === OI ? void 0 : OI.achView) && (0, MI.h)(null !== (RI = null === OI || void 0 === OI ? void 0 : OI.achReleasedScopes) && void 0 !== RI ? RI : MI.c.releasedSets, QI.scope) ? (0, xI.jsx)(rI, {
-        set: QI,
-        response: OI,
-        inEventPanel: WI
+        Es = "loaded" === Gs.status ? Gs.response : null;
+      return Bs && null !== (null === Es || void 0 === Es ? void 0 : Es.achView) && (0, rs.l)(null !== (ds = null === Es || void 0 === Es ? void 0 : Es.achReleasedScopes) && void 0 !== ds ? ds : rs.d.releasedSets, Bs.scope) ? (0, es.jsx)(Hs, {
+        set: Bs,
+        response: Es,
+        inEventPanel: fs
       }) : null
     }
 
-    function rI(II) {
+    function Hs(ss) {
       let {
-        set: RI,
-        response: sI,
-        inEventPanel: QI
-      } = II;
+        set: ds,
+        response: xs,
+        inEventPanel: Bs
+      } = ss;
       const {
-        t: eI,
-        selectedLanguage: gI
-      } = (0, OI.H)(), [qI, XI] = (0, WI.useState)(!1), wI = (0, WI.useMemo)((() => function(II) {
-        var RI, sI, WI, QI, TI, eI, gI, OI;
-        return (0, lI.b)({
-          hasRecord: null !== II,
-          releasedScopes: null !== (RI = null === II || void 0 === II ? void 0 : II.achReleasedScopes) && void 0 !== RI ? RI : MI.c.releasedSets,
+        t: Ys,
+        selectedLanguage: Xs
+      } = (0, Es.I)(), [Vs, Fs] = (0, fs.useState)(!1), is = (0, fs.useMemo)((() => function(ss) {
+        var ds, xs, fs, Bs, Gs, Ys, Xs, Es;
+        return (0, qs.b)({
+          hasRecord: null !== ss,
+          releasedScopes: null !== (ds = null === ss || void 0 === ss ? void 0 : ss.achReleasedScopes) && void 0 !== ds ? ds : rs.d.releasedSets,
           scopes: [],
           rewardScopes: [],
-          unlocks: null !== (sI = null === II || void 0 === II || null === (WI = II.achOwnSet) || void 0 === WI ? void 0 : WI.achUnlocks) && void 0 !== sI ? sI : {},
-          claims: null !== (QI = null === II || void 0 === II || null === (TI = II.achOwnSet) || void 0 === TI ? void 0 : TI.achClaims) && void 0 !== QI ? QI : {},
-          counters: null !== (eI = null === II || void 0 === II || null === (gI = II.achOwnSet) || void 0 === gI ? void 0 : gI.achCounters) && void 0 !== eI ? eI : {},
-          showcase: null !== (OI = null === II || void 0 === II ? void 0 : II.achView.achShowcase) && void 0 !== OI ? OI : [],
+          unlocks: null !== (xs = null === ss || void 0 === ss || null === (fs = ss.achOwnSet) || void 0 === fs ? void 0 : fs.achUnlocks) && void 0 !== xs ? xs : {},
+          claims: null !== (Bs = null === ss || void 0 === ss || null === (Gs = ss.achOwnSet) || void 0 === Gs ? void 0 : Gs.achClaims) && void 0 !== Bs ? Bs : {},
+          counters: null !== (Ys = null === ss || void 0 === ss || null === (Xs = ss.achOwnSet) || void 0 === Xs ? void 0 : Xs.achCounters) && void 0 !== Ys ? Ys : {},
+          showcase: null !== (Es = null === ss || void 0 === ss ? void 0 : ss.achView.achShowcase) && void 0 !== Es ? Es : [],
           creatorGames: [],
           creatorSet: null,
           companions: {}
         })
-      }(sI)), [sI]), EI = (0, bI.m)(wI, RI), kI = EI.filter((II => !II.hidden)), pI = EI.filter((II => II.hidden)), KI = (0, bI.s)(wI, RI), rI = {
+      }(xs)), [xs]), Os = (0, gs.s)(is, ds), ps = Os.filter((ss => !ss.hidden)), us = Os.filter((ss => ss.hidden)), bs = (0, gs.y)(is, ds), cs = {
         claims: null,
         saveShowcase: null,
-        rarities: (0, zI.c)(),
+        rarities: (0, ws.c)(),
         friends: null
-      }, dI = kI.length > vI || pI.length > 0;
-      return (0, xI.jsx)("section", {
-        className: TI()("GameAchievementsPanel", {
-          InEventPanel: QI
+      }, Hs = ps.length > Ws || us.length > 0;
+      return 0 === Os.length ? null : (0, es.jsx)("section", {
+        className: Gs()("GameAchievementsPanel", {
+          InEventPanel: Bs
         }),
-        children: (0, xI.jsxs)("div", {
+        children: (0, es.jsxs)("div", {
           className: "GameAchievementsPanelCard",
-          children: [(0, xI.jsxs)("div", {
+          children: [(0, es.jsxs)("div", {
             className: "GameAchievementsPanelHeader",
-            children: [(0, xI.jsxs)("h2", {
+            children: [(0, es.jsxs)("h2", {
               className: "GameAchievementsPanelTitle",
-              children: [(0, xI.jsx)(cI.b, {
+              children: [(0, es.jsx)(Ks.e, {
                 name: "trophy"
-              }), eI("achievements:tab")]
-            }), null !== sI && (0, xI.jsx)(JI.e, {
-              value: KI.unlocked,
-              target: KI.total,
+              }), Ys("achievements:tab")]
+            }), null !== xs && bs.total > 0 && (0, es.jsx)(Ls.d, {
+              value: bs.unlocked,
+              target: bs.total,
               compact: !0
-            }), null === sI && (0, xI.jsx)("span", {
+            }), null === xs && bs.total > 0 && (0, es.jsx)("span", {
               className: "GameAchievementsPanelCount",
-              children: eI("achievements:gameToEarn", {
-                count: KI.total.toLocaleString(gI.code)
+              children: Ys("achievements:gameToEarn", {
+                count: bs.total.toLocaleString(Xs.code)
               })
             })]
-          }), (0, xI.jsxs)("div", {
+          }), (0, es.jsxs)("div", {
             className: "GameAchievementsPanelList",
-            children: [(qI ? kI : kI.slice(0, vI)).map((II => (0, xI.jsx)(SI, {
-              view: II,
-              context: rI
-            }, II.key))), qI && pI.length > 0 && (0, xI.jsx)(HI, {
-              secrets: pI
+            children: [(Vs ? ps : ps.slice(0, Ws)).map((ss => (0, es.jsx)(Rs, {
+              view: ss,
+              context: cs
+            }, ss.key))), Vs && us.length > 0 && (0, es.jsx)(Ss, {
+              secrets: us
             })]
-          }), dI && (0, xI.jsx)(AI.V, {
+          }), Hs && (0, es.jsx)(Ns.Z, {
             className: "GameAchievementsPanelMore SmallTextLight",
             onClick: () => {
-              XI(!qI)
+              Fs(!Vs)
             },
-            children: qI ? eI("achievements:showLess") : eI("achievements:showAll", {
-              count: EI.length.toLocaleString(gI.code)
+            children: Vs ? Ys("achievements:showLess") : Ys("achievements:showAll", {
+              count: Os.length.toLocaleString(Xs.code)
             })
           })]
         })
       })
     }
   },
-  36703: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => WI
+  36778: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs
     });
-    const WI = 10
+    const fs = 10
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

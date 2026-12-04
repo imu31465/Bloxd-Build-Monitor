@@ -1,15 +1,15 @@
 export const id = 705;
 export const ids = [705];
 export const modules = {
-  67056: (II, RI, sI) => {
-    var WI;
-    sI.r(RI), sI.d(RI, {
-        ShaderLanguage: () => WI
+  67188: (ss, ds, xs) => {
+    var fs;
+    xs.r(ds), xs.d(ds, {
+        ShaderLanguage: () => fs
       }),
-      function(II) {
-        II[II.GLSL = 0] = "GLSL", II[II.WGSL = 1] = "WGSL"
-      }(WI || (WI = {}))
+      function(ss) {
+        ss[ss.GLSL = 0] = "GLSL", ss[ss.WGSL = 1] = "WGSL"
+      }(fs || (fs = {}))
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);

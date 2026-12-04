@@ -1,12 +1,12 @@
 export const id = 250;
 export const ids = [250];
 export const modules = {
-  36703: (II, RI, sI) => {
-    sI.d(RI, {
-      c: () => WI
+  36778: (ss, ds, xs) => {
+    xs.d(ds, {
+      e: () => fs
     });
-    const WI = 10
+    const fs = 10
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ss in modules) Object.freeze(modules[ss]);
