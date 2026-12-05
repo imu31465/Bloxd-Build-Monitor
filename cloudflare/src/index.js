@@ -1,5 +1,5 @@
 const OWNER = "imu31465";
-const ENTRIES_REPO = "Bloxd-Entries-Data";
+const ENTRIES_REPO = "Bloxd-Data"; // renamed from Bloxd-Entries-Data (GitHub redirects the old name, but dispatch POSTs must target the new one)
 const MONITOR_REPO = "Bloxd-Build-Monitor";
 const API = "https://api.github.com";
 const RAW = "https://raw.githubusercontent.com";
