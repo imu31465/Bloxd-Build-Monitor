@@ -13,6 +13,7 @@ import {
   productionNoUpdateLogNotification,
   buildDiscordPayload,
   workflowFailureStateChanged,
+  dispatchIfNeeded,
 } from "../src/index.js";
 
 test("mainJsName extracts the exact hashed main bundle", () => {
@@ -167,11 +168,11 @@ test("readRepoJson falls back to the authenticated GitHub raw contents API", asy
   };
   globalThis.fetch = async (input, options = {}) => {
     const url = String(input);
-    if (url.startsWith("https://raw.githubusercontent.com/imu31465/Bloxd-Entries-Data/")) {
+    if (url.startsWith("https://raw.githubusercontent.com/imu31465/Bloxd-Data/")) {
       rawAttempts++;
       return new Response("temporary upstream failure", { status: 503 });
     }
-    if (url.startsWith("https://api.github.com/repos/imu31465/Bloxd-Entries-Data/contents/update-state.json?ref=main")) {
+    if (url.startsWith("https://api.github.com/repos/imu31465/Bloxd-Data/contents/update-state.json?ref=main")) {
       apiAttempts++;
       assert.equal(options.headers.Authorization, "Bearer test-token");
       assert.equal(options.headers.Accept, "application/vnd.github.raw+json");
@@ -180,7 +181,7 @@ test("readRepoJson falls back to the authenticated GitHub raw contents API", asy
     throw new Error("Unexpected URL: " + url);
   };
   try {
-    const state = await readRepoJson("Bloxd-Entries-Data", "update-state.json", "test-token");
+    const state = await readRepoJson("Bloxd-Data", "update-state.json", "test-token");
     assert.equal(state.lastRunAt, "2026-11-30T11:00:00Z");
     assert.equal(rawAttempts, 4);
     assert.equal(apiAttempts, 1);
@@ -314,4 +315,80 @@ test("GitHub Actions failure cursor is persisted only when its state changes", (
     baselineRunId: 100,
     pending: [],
   }), true);
+});
+
+test("dispatchIfNeeded POSTs repository_dispatch to imu31465/Bloxd-Data (rename regression)", async () => {
+  const originalFetch = globalThis.fetch;
+  const originalSetTimeout = globalThis.setTimeout;
+  const posts = [];
+  const gets = [];
+  globalThis.setTimeout = (callback, _delay, ...args) => {
+    queueMicrotask(() => callback(...args));
+    return 0;
+  };
+  globalThis.fetch = async (input, options = {}) => {
+    const url = String(input);
+    const method = options.method || "GET";
+    if (url === "https://api.github.com/repos/imu31465/Bloxd-Data/actions/runs?event=repository_dispatch&per_page=10") {
+      gets.push(url);
+      return new Response(JSON.stringify({ workflow_runs: [] }), { status: 200 });
+    }
+    if (url === "https://api.github.com/repos/imu31465/Bloxd-Data/dispatches" && method === "POST") {
+      posts.push({ url, options });
+      assert.equal(options.headers.Authorization, "Bearer test-token");
+      assert.equal(options.headers.Accept, "application/vnd.github+json");
+      assert.equal(options.headers["X-GitHub-Api-Version"], "2022-11-28");
+      assert.equal(options.headers["User-Agent"], "bloxd-build-dispatcher/3.0");
+      const body = JSON.parse(options.body);
+      assert.equal(body.event_type, "bloxd-build-changed");
+      assert.equal(body.client_payload.source, "cloudflare-cron");
+      assert.equal(body.client_payload.reason, "bloxd.io old.js -> new.js");
+      assert.ok(body.client_payload.detected_at);
+      return new Response(null, { status: 204 });
+    }
+    if (url.startsWith("https://api.github.com/repos/imu31465/Bloxd-Entries-Data/")) {
+      throw new Error("Old repository name must not be used anymore: " + url);
+    }
+    throw new Error("Unexpected URL: " + method + " " + url);
+  };
+  try {
+    const dispatched = await dispatchIfNeeded("Bloxd-Data", "bloxd.io old.js -> new.js", "test-token");
+    assert.equal(dispatched, true);
+    assert.equal(posts.length, 1);
+    assert.equal(gets.length, 1);
+    assert.equal(posts[0].url, "https://api.github.com/repos/imu31465/Bloxd-Data/dispatches");
+  } finally {
+    globalThis.fetch = originalFetch;
+    globalThis.setTimeout = originalSetTimeout;
+  }
+});
+
+test("dispatchIfNeeded skips the POST while a recent dispatch is still active", async () => {
+  const originalFetch = globalThis.fetch;
+  const originalSetTimeout = globalThis.setTimeout;
+  let posts = 0;
+  globalThis.setTimeout = (callback, _delay, ...args) => {
+    queueMicrotask(() => callback(...args));
+    return 0;
+  };
+  globalThis.fetch = async (input, options = {}) => {
+    const url = String(input);
+    if (url === "https://api.github.com/repos/imu31465/Bloxd-Data/actions/runs?event=repository_dispatch&per_page=10") {
+      const created = new Date(Date.now() - 60_000).toISOString();
+      return new Response(JSON.stringify({ workflow_runs: [{ status: "queued", created_at: created }] }), { status: 200 });
+    }
+    if (url === "https://api.github.com/repos/imu31465/Bloxd-Data/dispatches") {
+      posts++;
+      return new Response(null, { status: 204 });
+    }
+    throw new Error("Unexpected URL: " + url);
+  };
+  try {
+    const dispatched = await dispatchIfNeeded("Bloxd-Data", "bloxd.io old.js -> new.js", "test-token");
+    assert.equal(dispatched, false);
+    assert.equal(posts, 0);
+  } finally {
+    globalThis.fetch = originalFetch;
+    globalThis.setTimeout = originalSetTimeout;
+  }
 });

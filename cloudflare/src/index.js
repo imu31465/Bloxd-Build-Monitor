@@ -654,7 +654,7 @@ async function getRecentDispatch(repo, token) {
     .sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at))[0] || null;
 }
 
-async function dispatchIfNeeded(repo, reason, token) {
+export async function dispatchIfNeeded(repo, reason, token) {
   const latest = await getRecentDispatch(repo, token);
   if (latest) {
     const ageMs = Date.now() - Date.parse(latest.created_at);

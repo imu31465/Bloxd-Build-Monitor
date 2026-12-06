@@ -13,7 +13,7 @@ Cloudflare Cron Triggers run once per minute. The Worker checks live bundle file
 
 The Worker uses exactly two Discord webhook secrets:
 
-- `DISCORD_ENTRIES_WEBHOOK`: Entries-specific notifications: changes to the `bloxd.io` Entries bundle URL and data-diff summaries from `Bloxd-Entries-Data/update-state.json`, when a complete, non-baseline diff is available.
+- `DISCORD_ENTRIES_WEBHOOK`: Entries-specific notifications: changes to the `bloxd.io` Entries bundle URL and data-diff summaries from `Bloxd-Data/update-state.json`, when a complete, non-baseline diff is available.
 - `DISCORD_BUNDLE_WEBHOOK`: other build and monitoring notifications, including production/preprod Update Log notices and scheduled-release reminders, Build Monitor bundle-change batches, GitHub Actions failures, frontend/social incidents and recovery, and monitoring errors.
 
 The Entries-Data GitHub Actions workflow performs extraction and commits the resulting `update-state.json`; it does not send Discord messages. The Worker reads that file once per Cron run and shares the same parsed snapshot between the Entries bundle and data-diff monitors. Build Monitor repository dispatches and Discord delivery are separate operations.
@@ -103,7 +103,7 @@ The existing `NOTIFICATION_STATE` Workers KV namespace stores monitoring state, 
 
 Secrets (never commit their values):
 
-- `GITHUB_TOKEN`: fine-grained token scoped to `Bloxd-Entries-Data` and `Bloxd-Build-Monitor`, with Contents read/write and Actions read.
+- `GITHUB_TOKEN`: fine-grained token scoped to `Bloxd-Data` (formerly `Bloxd-Entries-Data`, renamed 2026-12) and `Bloxd-Build-Monitor`, with Contents read/write and Actions read. repository_dispatch POSTs target `imu31465/Bloxd-Data` at `/repos/imu31465/Bloxd-Data/dispatches`.
 - `DISCORD_BUNDLE_WEBHOOK`: Discord incoming webhook for bundle/incident alerts.
 - `DISCORD_ENTRIES_WEBHOOK`: Discord incoming webhook for Entries alerts.
 
